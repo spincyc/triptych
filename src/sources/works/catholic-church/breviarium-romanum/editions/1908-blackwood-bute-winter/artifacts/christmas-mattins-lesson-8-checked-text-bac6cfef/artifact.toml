@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.christmas-mattins-lesson-8-checked-text-bac6cfef"
+edition_id = "edition.catholic-church.breviarium-romanum.blackwood-bute-winter-1908"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces lessons of the Marquess of Bute's English Breviary, in a printing that is dated 1908 and is in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-24 from the page images ia-leaf-n360-a499373e, registered in this edition; derived_from names the first of them. The tracked optical text ia-djvu-text-4f48bba8 was used to find the place and to surface slips; where it differs, the page governs."
+retrieved = "2026-12-24"
+sha256 = "bac6cfef3edcdce4a018c32513e56119f17a3e286da0b6d1e362af03ff2bf655"
+byte_size = 669
+path = "src/sources/works/catholic-church/breviarium-romanum/editions/1908-blackwood-bute-winter/artifacts/christmas-mattins-lesson-8-checked-text-bac6cfef/christmas-mattins-lesson-8.txt"
+derived_from = "artifact.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.ia-leaf-n360-a499373e"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the lessons the locators name with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the page or column; preserve the printed wording, spelling, ligatures, capitalization, punctuation and inline references, and the misprints the passage notes name; join line-end hyphenation; omit italics, running heads, column letters and footnotes. Drop capitals and the small capitals after them are given in uppercase; headings, responsories and chapter titles are omitted."
+indexable = true
+encoding = "utf-8"

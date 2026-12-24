@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-circumcisione-2-names-of-isaiah-checked-text-2ea4c503"
+edition_id = "edition.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces paragraphs of the Mount Melleray translation of Bernard, in a printing that is dated 1921 and is in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-24 from the page images ia-leaf-n453-fb7c05a7, ia-leaf-n454-c998e9b9, ia-leaf-n455-d0b9d314, registered in this edition; derived_from names the first of them. The tracked optical text ia-djvu-text-a66ad9a3 was used to find the place and to surface slips; where it differs, the page governs."
+retrieved = "2026-12-24"
+sha256 = "2ea4c503828d4a1ba41c1734b7302e28c2e99747137cca5af025dfeda58466c1"
+byte_size = 3357
+path = "src/sources/works/bernard-of-clairvaux/st-bernards-sermons-for-the-seasons-volume-1/editions/1921-dublin-browne-and-nolan/artifacts/bernard-in-circumcisione-2-names-of-isaiah-checked-text-2ea4c503/bernard-in-circumcisione-2-names-of-isaiah.txt"
+derived_from = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.ia-leaf-n453-fb7c05a7"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the named paragraphs with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the page or column; preserve the printed wording, spelling, ligatures, capitalization, punctuation and inline references, and the misprints the passage notes name; join line-end hyphenation; omit italics, running heads, column letters and footnotes. The quotation marks are printed as the page has them; footnotes of Scripture references are omitted."
+indexable = true
+encoding = "utf-8"

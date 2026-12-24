@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.darts-of-fire-4-checked-text-fd0a610d"
+edition_id = "edition.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces one paragraph of the Grimm translation of Alphonsus, in a printing that is dated 1886 and is in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-24 from the page images ia-leaf-n366-1bec1ec5, registered in this edition; derived_from names the first of them. The tracked optical text ia-djvu-text-571b32b3 was used to find the place and to surface slips; where it differs, the page governs."
+retrieved = "2026-12-24"
+sha256 = "fd0a610d289c3901c30ff27bf3e4f8588ee209d22a25dd5f784b84dd845d06b8"
+byte_size = 900
+path = "src/sources/works/alphonsus-liguori/the-incarnation-birth-and-infancy-of-jesus-christ/editions/1886-grimm-benziger-volume-4/artifacts/darts-of-fire-4-checked-text-fd0a610d/liguori-darts-of-fire-4.txt"
+derived_from = "artifact.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.ia-leaf-n366-1bec1ec5"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the text and first paragraph of the fourth dart with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the page or column; preserve the printed wording, spelling, ligatures, capitalization, punctuation and inline references, and the misprints the passage notes name; join line-end hyphenation; omit italics, running heads, column letters and footnotes. "
+indexable = true
+encoding = "utf-8"

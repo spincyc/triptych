@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.13-secunda-missa-checked-text-489aa72b"
+edition_id = "edition.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces sentences of William Durandus's Latin in the Lyon printing of 1612, in a printing that is dated 1612 and is in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-24 from the page images ia-leaf-n57-eb147f5f, ia-leaf-n58-e3f5f7bb, ia-leaf-n59-480c033f, registered in this edition; derived_from names the first of them. The tracked optical text ia-djvu-ocr-b9b266dd was used to find the place and to surface slips; where it differs, the page governs."
+retrieved = "2026-12-24"
+sha256 = "489aa72b3db5616d86cb2caffda4e9e1325381ff3018c09be8bdcc6437bb5fc8"
+byte_size = 3028
+path = "src/sources/works/william-durandus/rationale-divinorum-officiorum/editions/1612-lyon-tomus-secundus/artifacts/vi.13-secunda-missa-checked-text-489aa72b/durandus-rationale-vi-13-secunda-missa.txt"
+derived_from = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-leaf-n57-eb147f5f"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the sentences on the second Mass at the marginal numbers 21, 23 and 26 with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the page or column; preserve the printed wording, spelling, ligatures, capitalization, punctuation and inline references, and the misprints the passage notes name; join line-end hyphenation; omit italics, running heads, column letters and footnotes. "
+indexable = true
+encoding = "utf-8"

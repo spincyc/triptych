@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.bernard-of-clairvaux.sermons-of-st-bernard-on-advent-and-christmas.1909-london-washbourne.bernard-in-epiphania-1-opening-checked-text-527cccab"
+edition_id = "edition.bernard-of-clairvaux.sermons-of-st-bernard-on-advent-and-christmas.1909-london-washbourne"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces one page of the 1909 English of Bernard, in a printing that is dated 1909 and is in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-24 from the page images ia-leaf-n162-b4735873, registered in this edition; derived_from names the first of them. The tracked optical text ia-djvu-text-15cf4394 was used to find the place and to surface slips; where it differs, the page governs."
+retrieved = "2026-12-24"
+sha256 = "527cccabf4e89400664c21e08d0420137c328e77bfac63fcae047cf0c2d21a25"
+byte_size = 1200
+path = "src/sources/works/bernard-of-clairvaux/sermons-of-st-bernard-on-advent-and-christmas/editions/1909-london-washbourne/artifacts/bernard-in-epiphania-1-opening-checked-text-527cccab/bernard-in-epiphania-1-opening.txt"
+derived_from = "artifact.bernard-of-clairvaux.sermons-of-st-bernard-on-advent-and-christmas.1909-london-washbourne.ia-leaf-n162-b4735873"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the heading and text of the page with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the page or column; preserve the printed wording, spelling, ligatures, capitalization, punctuation and inline references, and the misprints the passage notes name; join line-end hyphenation; omit italics, running heads, column letters and footnotes. The drop capital and small capitals of the first word are given in uppercase."
+indexable = true
+encoding = "utf-8"

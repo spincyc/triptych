@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.iii.21-checked-text-94a966a9"
+edition_id = "edition.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces one chapter of Rupert of Deutz's Latin as Migne prints it in Patrologia Latina volume 170, in a printing that is that of Garnier and Migne's successors, published long before 1931, and is in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-24 from the page images ia-leaf-n45-10654e5c, ia-leaf-n46-df343125, registered in this edition; derived_from names the first of them. The tracked optical text ia-djvu-ocr-2e2ca850 was used to find the place and to surface slips; where it differs, the page governs."
+retrieved = "2026-12-24"
+sha256 = "94a966a9bfa262790d6ece0f3087d145c9d0a158f9c0fbbe528a271976d7f550"
+byte_size = 2875
+path = "src/sources/works/rupert-of-deutz/de-divinis-officiis/editions/latin-migne-pl-170/artifacts/iii.21-checked-text-94a966a9/rupert-de-div-off-iii-21.txt"
+derived_from = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-leaf-n45-10654e5c"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the whole chapter with its heading with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the page or column; preserve the printed wording, spelling, ligatures, capitalization, punctuation and inline references, and the misprints the passage notes name; join line-end hyphenation; omit italics, running heads, column letters and footnotes. "
+indexable = true
+encoding = "utf-8"

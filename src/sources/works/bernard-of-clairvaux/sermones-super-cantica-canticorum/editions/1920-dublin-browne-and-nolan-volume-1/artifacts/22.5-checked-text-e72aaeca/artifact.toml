@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.bernard-of-clairvaux.sermones-super-cantica-canticorum.1920-dublin-browne-and-nolan-volume-1.22.5-checked-text-e72aaeca"
+edition_id = "edition.bernard-of-clairvaux.sermones-super-cantica-canticorum.1920-dublin-browne-and-nolan-volume-1"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces a few sentences of the Mount Melleray translation of Bernard, in a printing that is dated 1920 and is in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-24 from the page images ia-leaf-n253-50d0e87f, ia-leaf-n254-3198ade3, registered in this edition; derived_from names the first of them. The item's optical text was used to find the place and to surface slips; where it differs, the page governs."
+retrieved = "2026-12-24"
+sha256 = "e72aaecadd6421760fd025dc9a88d48028ec0581fa1958df2d80fb02d5ddd724"
+byte_size = 1805
+path = "src/sources/works/bernard-of-clairvaux/sermones-super-cantica-canticorum/editions/1920-dublin-browne-and-nolan-volume-1/artifacts/22.5-checked-text-e72aaeca/bernard-canticle-22-5-english.txt"
+derived_from = "artifact.bernard-of-clairvaux.sermones-super-cantica-canticorum.1920-dublin-browne-and-nolan-volume-1.ia-leaf-n253-50d0e87f"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe one paragraph of Sermon XXII with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the page or column; preserve the printed wording, spelling, ligatures, capitalization, punctuation and inline references, and the misprints the passage notes name; join line-end hyphenation; omit italics, running heads, column letters and footnotes. "
+indexable = true
+encoding = "utf-8"

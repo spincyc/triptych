@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.peter-chrysologus.sermones.1894-garnier-migne-pl-52.sermo-159-checked-text-8e88201a"
+edition_id = "edition.peter-chrysologus.sermones.1894-garnier-migne-pl-52"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces one sermon of Peter Chrysologus's Latin as Migne prints it in Patrologia Latina volume 52, in a printing that is dated 1894 and is in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-24 from the page images ia-leaf-n311-39fcc12d, registered in this edition; derived_from names the first of them. The tracked optical text ia-djvu-ocr-098e5136 was used to find the place and to surface slips; where it differs, the page governs."
+retrieved = "2026-12-24"
+sha256 = "8e88201ac4373b20d8f1eacb5300f850b112447dec2ebfd35ded2b02008926d2"
+byte_size = 2876
+path = "src/sources/works/peter-chrysologus/sermones/editions/1894-garnier-migne-pl-52/artifacts/sermo-159-checked-text-8e88201a/chrysologus-sermo-159.txt"
+derived_from = "artifact.peter-chrysologus.sermones.1894-garnier-migne-pl-52.ia-leaf-n311-39fcc12d"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the whole sermon with its heading with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the page or column; preserve the printed wording, spelling, ligatures, capitalization, punctuation and inline references, and the misprints the passage notes name; join line-end hyphenation; omit italics, running heads, column letters and footnotes. "
+indexable = true
+encoding = "utf-8"

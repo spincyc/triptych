@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.iv.105-checked-text-b47c7fae"
+edition_id = "edition.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces one chapter of Honorius Augustodunensis's Latin as Migne prints it in Patrologia Latina volume 172, in a printing that is dated 1895 and is in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-24 from the page images ia-leaf-n364-b0b459b2, registered in this edition; derived_from names the first of them. The tracked optical text ia-djvu-ocr-2ebfcb5f was used to find the place and to surface slips; where it differs, the page governs."
+retrieved = "2026-12-24"
+sha256 = "b47c7faedc4502c555da0b07c0a9fac5d34dcc5d8f3ef8de6bdc37d92e203b29"
+byte_size = 836
+path = "src/sources/works/honorius-augustodunensis/gemma-animae/editions/1895-garnier-migne-pl-172/artifacts/iv.105-checked-text-b47c7fae/honorius-gemma-iv-105.txt"
+derived_from = "artifact.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.ia-leaf-n364-b0b459b2"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the whole chapter with its heading with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the page or column; preserve the printed wording, spelling, ligatures, capitalization, punctuation and inline references, and the misprints the passage notes name; join line-end hyphenation; omit italics, running heads, column letters and footnotes. "
+indexable = true
+encoding = "utf-8"

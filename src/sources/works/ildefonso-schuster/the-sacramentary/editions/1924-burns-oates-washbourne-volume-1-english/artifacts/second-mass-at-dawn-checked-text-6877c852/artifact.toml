@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.second-mass-at-dawn-checked-text-6877c852"
+edition_id = "edition.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces paragraphs of the English translation of Schuster, in a printing that is dated 1924 and is in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-24 from printed pp. 369-372 (PDF pages 385-388) of the volume registered as ia-original-volume-1-13aa55ad, fetched whole that day with the registered hash and rendered with pdftoppm. The tracked machine text isidore-machine-text-e78f3515 was used to find the place; where it differs, the page governs."
+retrieved = "2026-12-24"
+sha256 = "6877c85249644b76d353408be4d2e214d129e5dc72654e26ed892021956ebb74"
+byte_size = 5592
+path = "src/sources/works/ildefonso-schuster/the-sacramentary/editions/1924-burns-oates-washbourne-volume-1-english/artifacts/second-mass-at-dawn-checked-text-6877c852/schuster-second-mass-at-dawn.txt"
+derived_from = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.ia-original-volume-1-13aa55ad"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the named paragraphs with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the page or column; preserve the printed wording, spelling, ligatures, capitalization, punctuation and inline references, and the misprints the passage notes name; join line-end hyphenation; omit italics, running heads, column letters and footnotes. The page prints names of prayers, Latin words and Scripture in italics, which are not kept."
+indexable = true
+encoding = "utf-8"

@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.december-21-meditation-6-checked-text-542b0ae7"
+edition_id = "edition.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces part of one meditation in the Grimm translation of Alphonsus, in a printing that is dated 1886 and is in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-24 from the page images ia-leaf-n312-f593dc95, ia-leaf-n313-7e3d02f4, registered in this edition; derived_from names the first of them. The tracked optical text ia-djvu-text-571b32b3 was used to find the place and to surface slips; where it differs, the page governs."
+retrieved = "2026-12-24"
+sha256 = "542b0ae7e027249385f7d498acbbab25dea57f8e56cb125bae89b3df06b2794e"
+byte_size = 1743
+path = "src/sources/works/alphonsus-liguori/the-incarnation-birth-and-infancy-of-jesus-christ/editions/1886-grimm-benziger-volume-4/artifacts/december-21-meditation-6-checked-text-542b0ae7/liguori-december-21-meditation-6.txt"
+derived_from = "artifact.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.ia-leaf-n312-f593dc95"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the heading and the paragraphs on pp. 309-310 with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the page or column; preserve the printed wording, spelling, ligatures, capitalization, punctuation and inline references, and the misprints the passage notes name; join line-end hyphenation; omit italics, running heads, column letters and footnotes. "
+indexable = true
+encoding = "utf-8"

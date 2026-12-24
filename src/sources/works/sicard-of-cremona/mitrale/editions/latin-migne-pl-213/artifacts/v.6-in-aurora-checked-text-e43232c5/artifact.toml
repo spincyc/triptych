@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.v.6-in-aurora-checked-text-e43232c5"
+edition_id = "edition.sicard-of-cremona.mitrale.latin-migne-pl-213"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces sentences of Sicard of Cremona's Latin as Migne prints it in Patrologia Latina volume 213, in a printing that is that of Garnier and Migne's successors, published long before 1931, and is in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-24 from the page images ia-leaf-n116-90d04bcf, ia-leaf-n117-9d34bd73, registered in this edition; derived_from names the first of them. The tracked optical text ia-djvu-ocr-ea9fd813 was used to find the place and to surface slips; where it differs, the page governs."
+retrieved = "2026-12-24"
+sha256 = "e43232c5ef261d3b66c777911961e2fb2ff6fcdd7caad7a17370322d307f7d41"
+byte_size = 2725
+path = "src/sources/works/sicard-of-cremona/mitrale/editions/latin-migne-pl-213/artifacts/v.6-in-aurora-checked-text-e43232c5/sicard-mitrale-v-6-in-aurora.txt"
+derived_from = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-leaf-n116-90d04bcf"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the sentences on the three Masses and on the second Mass with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the page or column; preserve the printed wording, spelling, ligatures, capitalization, punctuation and inline references, and the misprints the passage notes name; join line-end hyphenation; omit italics, running heads, column letters and footnotes. "
+indexable = true
+encoding = "utf-8"

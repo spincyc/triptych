@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.luke-2-15-20-checked-text-1c720cae"
+edition_id = "edition.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces comments from the Oxford English Catena Aurea on Luke, Part I, in a printing that has a first part dated 1843 and is in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-24 from the page images ia-leaf-n95-1c6a2a80, ia-leaf-n96-269bcafa, ia-leaf-n97-b6c7ebbe, registered in this edition; derived_from names the first of them. The tracked optical text ocr-1455eb5f was used to find the place and to surface slips; where it differs, the page governs."
+retrieved = "2026-12-24"
+sha256 = "1c720caee26ccf2d2a8e7d4b954e9857442380655cc17c07694ae18b84e4b2a8"
+byte_size = 3361
+path = "src/sources/works/thomas-aquinas/catena-aurea-in-lucam/editions/1843-1865-english-oxford-composite-ia/artifacts/luke-2-15-20-checked-text-1c720cae/catena-luke-2-15-20.txt"
+derived_from = "artifact.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.ia-leaf-n95-1c6a2a80"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the comments the locators name with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the page or column; preserve the printed wording, spelling, ligatures, capitalization, punctuation and inline references, and the misprints the passage notes name; join line-end hyphenation; omit italics, running heads, column letters and footnotes. "
+indexable = true
+encoding = "utf-8"
