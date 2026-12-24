@@ -1,0 +1,38 @@
+{
+  "schema": "triptych-latin-admission-receipt/v1",
+  "recorded_on": "2026-12-24",
+  "calendar": "roman-pre-1955",
+  "provenance_ledger": "src/sources/inventories/roman-pre-1955-proper-latin-provenance-v1.toml",
+  "latin_reading": {
+    "collating_agent": "One agent read every text in full on the page images of both printings.",
+    "independent_agent": "A second agent, who had not seen this transcription, typed the Latin and the English from the same page images: the words agree."
+  },
+  "suppression_of_1962_english_removed": [],
+  "suppression_of_1962_english_added": 0,
+  "texts": [
+    {
+      "mass": "mass-of-the-lords-supper",
+      "proper": "Hymn at the Procession",
+      "bonn": "printed p. 206, PDF p. 310",
+      "tours": "printed pp. 1042-1043, PDF pp. 1076-1077",
+      "text_sha256": "f86aa83feb7c472d3506342615ea48c434663a6a6ac10f063af0196177e422b0",
+      "corrected_misprint": null,
+      "differences": [
+        "here «Pange, lingua,», Lefebvre «Pange lingua»",
+        "here «legalibus,», Lefebvre «egalibus,»",
+        "here «verum», Lefebvre «verum.»"
+      ]
+    },
+    {
+      "mass": "good-friday",
+      "proper": "Hymn at the Return of the Sacrament",
+      "bonn": "printed p. 226, PDF p. 330",
+      "tours": "printed pp. 681-682, PDF pp. 715-716",
+      "text_sha256": "2047f8f3aac8248992983f0a474899d8494bd2a342a64b142d93ca7fce0f3061",
+      "corrected_misprint": null,
+      "differences": [
+        "here «Qua», Lefebvre «qua»"
+      ]
+    }
+  ]
+}

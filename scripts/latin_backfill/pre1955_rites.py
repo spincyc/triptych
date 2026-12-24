@@ -22,8 +22,8 @@ sentence that says which Bonn misprint yields to 1922.  `tours_slips` maps a wor
 misprinted in 1922 to the word meant.  `witness` is "lefebvre-1925", or Lasance 1946
 when absent.  `antecedent` is "tours", or "lefebvre" when the words stand in
 Lefebvre's book of 1925 and the 1922 Missal only names them; `tours` and `tours_page`
-then give the wording and the place of that book, and `appointed` says in a sentence
-where the Missal names the text.
+then give the wording and the place of that book.  `appointed` marks a text of which
+the Missal prints only first words, and says in a sentence where it stands.
 
 The words of the calendar and of 1922 must be the same, apart from the spellings in
 `SAME`, the length of the cue that repeats an Introit or antiphon, and how much of the usual ending is
@@ -106,7 +106,7 @@ def same_but_ending(ours: list[str], theirs: list[str]) -> bool:
                for tag, i, j, k, m in SequenceMatcher(None, ours, theirs, autojunk=False).get_opcodes())
 
 
-def differences(bonn: str, tours: str, name: str) -> list[str]:
+def differences(bonn: str, tours: str, name: str, ours: str = "Bonn") -> list[str]:
     """Each place where spelling, pointing or conclusion differ, with a word of context."""
     a, b = bonn.replace("℣.", "V.").replace("℟.", "R.").split(), tours.split()
     found = []
@@ -114,7 +114,7 @@ def differences(bonn: str, tours: str, name: str) -> list[str]:
         if tag != "equal":
             if i == j or k == m:
                 i, k = max(i - 1, 0), max(k - 1, 0)
-            found.append(f"Bonn «{' '.join(a[i:j])}», {name} «{' '.join(b[k:m])}»")
+            found.append(f"{ours} «{' '.join(a[i:j])}», {name} «{' '.join(b[k:m])}»")
     return found
 
 
@@ -175,7 +175,7 @@ def main(path: str) -> None:
             theirs = ours  # one printing gives the repeat and the doxology in full, the other their first words
         if not same_but_ending(ours, theirs):
             raise SystemExit(f"{key}: the words differ: {[(ours[i:j], theirs[k:m]) for t, i, j, k, m in SequenceMatcher(None, ours, theirs, autojunk=False).get_opcodes() if t != 'equal']}")
-        row["differences"] = differences(row["latin"], row["tours"], old["short"])
+        row["differences"] = differences(row["latin"], row["tours"], old["short"], "here" if row.get("appointed") else "Bonn")
 
     # The 1922 wording, a tracked transcription.
     data = ("source_key\ttext\n" + "".join(
@@ -242,7 +242,7 @@ def main(path: str) -> None:
           ("provenance", f"{read} No text was taken from an uncorrected machine reading."), ("retrieved", day), ("sha256", shown),
           ("byte_size", len(data)), ("path", str(file.relative_to(ROOT))),
           ("projected_from", [f"artifact.{BONN}.ia-reimpressio-pdf-b676ce5c", old["scan"]]),
-          ("transformation", "Join line wraps, remove stress accents, expand ligatures and correct the misprints that the provenance ledger names. Keep Bonn’s pointing, spelling and printed conclusion. No abbreviated conclusion is expanded."),
+          ("transformation", f"Join line wraps, remove stress accents, expand ligatures and correct the misprints that the provenance ledger names. Keep the pointing, spelling and printed conclusion of {old['short'] if all(r.get('appointed') for r in texts) else 'Bonn'}. No abbreviated conclusion is expanded."),
           ("indexable", True), ("encoding", "utf-8"))
     write(folder / "passages/all-prayers.toml", ("schema", 1), ("record_type", "passage"), ("id", f"passage.{stem}.all-prayers"),
           ("edition_id", f"edition.{stem}"), ("artifact_id", f"artifact.{stem}.prayers-{shown[:8]}"), ("artifact_sha256", shown),
@@ -264,8 +264,10 @@ def main(path: str) -> None:
             ("locator", f"editorial-projection artifact physical lines {span(row['lines'])}; antecedent {tours}"),
             ("relationship", "editorial-projection-exact-to-target"), ("verification_source_id", f"passage.{BONN}.{name}-page-images"),
             ("verification_locator", bonn),
-            ("transformations", ["join printed line wraps", "remove stress accents", "expand printed ligatures to ae, or to oe in poena and coetus", "write alleluia with the calendar’s i", "keep Bonn’s other spelling, pointing and conclusion"]),
-            ("provenance_evidence", evidence), ("provenance_authority", f"Triptych editorial projection verified by page-image collation of the Bonn and {old['short']} printings"),
+            ("transformations", ["join printed line wraps", "remove stress accents", "expand printed ligatures to ae, or to oe in poena and coetus", "write alleluia with the calendar’s i",
+                                 f"keep the other spelling and the pointing of {old['short']}" if row.get("appointed") else "keep Bonn’s other spelling, pointing and conclusion"]),
+            ("provenance_evidence", evidence), ("provenance_authority", f"Triptych editorial projection verified on the page images of {old['name']}" if row.get("appointed")
+             else f"Triptych editorial projection verified by page-image collation of the Bonn and {old['short']} printings"),
             ("provenance_confidence", "high"), ("publication_status", "permitted"), ("publication_basis", "public-domain"),
             ("surfaces", ["web", "download", "print", "cli", "corpus-data", "public-git"]),
             ("publication_source_ids", [f"artifact.{old['stem']}.{latin}", f"artifact.{stem}.prayers-{shown[:8]}"]),

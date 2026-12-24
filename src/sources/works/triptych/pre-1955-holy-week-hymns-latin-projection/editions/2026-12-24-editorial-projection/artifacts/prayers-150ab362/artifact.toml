@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.triptych.pre-1955-holy-week-hymns-latin-projection.editorial-projection-2026-12-24.prayers-150ab362"
+edition_id = "edition.triptych.pre-1955-holy-week-hymns-latin-projection.editorial-projection-2026-12-24"
+artifact_type = "editorial-projection"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "project-created"
+rights_jurisdiction = "United States"
+rights_basis = "Triptych licenses this editorial transcription and normalization under CC BY 4.0. The words of every text are printed in the public-domain book Lefebvre, Daily Missal with Vespers, 1925."
+provenance = "One agent read every text in full on the page images of both printings. A second agent, who had not seen this transcription, typed the Latin and the English from the same page images: the words agree. No text was taken from an uncorrected machine reading."
+retrieved = "2026-12-24"
+sha256 = "150ab3622716ac5bf3f6645cd4ca2ff49443d89e9ecd2f8bffe21d060f0485de"
+byte_size = 1505
+path = "src/sources/works/triptych/pre-1955-holy-week-hymns-latin-projection/editions/2026-12-24-editorial-projection/artifacts/prayers-150ab362/prayers.txt"
+projected_from = ["artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c", "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"]
+transformation = "Join line wraps, remove stress accents, expand ligatures and correct the misprints that the provenance ledger names. Keep the pointing, spelling and printed conclusion of Lefebvre. No abbreviated conclusion is expanded."
+indexable = true
+encoding = "utf-8"

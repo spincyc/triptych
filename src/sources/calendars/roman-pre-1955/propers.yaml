@@ -4015,10 +4015,65 @@ sections:
         source: composed
         consultation_page: 310
         notes: >-
-          The Missal prints only these first words of the hymn. The priest carries the
-          sacrament under a canopy, with incense, to the altar prepared for it.
-        text: |
-          Pange, lingua, gloriosi Corporis mysterium.
+          The priest carries the sacrament under a canopy, with incense, to the altar
+          prepared for it. The Missal prints only the first words of the hymn, Pange,
+          lingua, gloriosi Corporis mysterium. The full hymn stands here from another
+          book: the Daily Missal with Vespers of Dom Gaspar Lefebvre (1925), printed pp.
+          1042-1043, at Vespers of Corpus Christi, where that book sends the reader of
+          Holy Thursday.
+        text: |-
+          Pange, lingua, gloriosi
+          Corporis mysterium,
+          Sanguinisque pretiosi,
+          Quem in mundi pretium
+          Fructus ventris generosi
+          Rex effudit gentium.
+
+          Nobis datus, nobis natus
+          Ex intacta Virgine,
+          Et in mundo conversatus,
+          Sparso verbi semine,
+          Sui moras incolatus
+          Miro clausit ordine.
+
+          In supremae nocte coenae,
+          Recumbens cum fratribus,
+          Observata lege plene
+          Cibis in legalibus,
+          Cibum turbae duodenae
+          Se dat suis manibus.
+
+          Verbum caro, panem verum
+          Verbo carnem efficit,
+          Fitque sanguis Christi merum,
+          Et si sensus deficit,
+          Ad firmandum cor sincerum
+          Sola fides sufficit.
+
+          Tantum ergo Sacramentum
+          Veneremur cernui;
+          Et antiquum documentum
+          Novo cedat ritui:
+          Praestet fides supplementum
+          Sensuum defectui.
+
+          Genitori, Genitoque
+          Laus et jubilatio;
+          Salus, honor, virtus quoque
+          Sit et benedictio:
+          Procedenti ab utroque
+          Compar sit laudatio.
+          Amen.
+        text_structure:
+          text_sha256: f86aa83feb7c472d3506342615ea48c434663a6a6ac10f063af0196177e422b0
+          checked: "Lefebvre 1925, printed p. 1042-1043, PDF p. 1076-1077, read on the page image on 2026-12-24; stanzas and verses as printed."
+          stanzas:
+          - {offset: 0, opens: "Pange, lingua, gloriosi"}
+          - {offset: 136, opens: "Nobis datus, nobis"}
+          - {offset: 269, opens: "In supremae nocte"}
+          - {offset: 405, opens: "Verbum caro, panem"}
+          - {offset: 552, opens: "Tantum ergo Sacramentum"}
+          - {offset: 682, opens: "Genitori, Genitoque Laus"}
       - name: Antiphon at the Stripping of the Altars
         ordinary_disposition:
           kind: unplaced
@@ -4463,7 +4518,7 @@ sections:
       part_titles:
       - {before: Solemn Prayer for the Church, la: 'Orationes', en: 'The Solemn Prayers', from: rubric, at: 'Tours 1922, printed p. 218, PDF 332'}
       - {before: Showing of the Cross, la: 'Adoratio Crucis', en: 'The Adoration of the Cross', from: rubric, at: 'Tours 1922, printed p. 222, PDF 336'}
-      - {before: Incensing of the Offerings, la: 'Processio', en: 'The Return of the Blessed Sacrament', from: rubric, at: 'Tours 1922, printed p. 222, PDF 336'}
+      - {before: Hymn at the Return of the Sacrament, la: 'Processio', en: 'The Return of the Blessed Sacrament', from: rubric, at: 'Tours 1922, printed p. 222, PDF 336'}
       propers:
       - name: First Lesson
         source: scripture
@@ -4824,8 +4879,7 @@ sections:
         consultation_page: 329
         notes: >-
           Crux fidelis and Dulce lignum are answered in turn after the verses of the
-          hymn Pange, lingua. When the sacrament is brought back to the altar, the hymn
-          Vexilla Regis is sung; the Missal prints its first words only.
+          hymn Pange, lingua.
         text: |-
           ℟. Crux fidelis, inter omnes arbor una nobilis: nulla silva talem profert fronde, flore, germine. * Dulce lignum dulces clavos, dulce pondus sustinet.
 
@@ -4893,6 +4947,65 @@ sections:
           - {offset: 2047, opens: "℟. Crux fidelis,"}
           - {offset: 2146, opens: "℣. Sempiterna sit"}
           - {offset: 2280, opens: "℟. Dulce lignum"}
+      - name: Hymn at the Return of the Sacrament
+        incipit: Vexilla Regis prodeunt
+        source: composed
+        consultation_page: 330
+        notes: >-
+          After the adoration of the cross the clergy go in procession to the place
+          where the sacrament was laid. The priest carries it back to the altar under a
+          canopy, with incense, while this hymn is sung. The Missal prints only its
+          first words, Vexilla Regis prodeunt. The full hymn stands here from another
+          book: the Daily Missal with Vespers of Dom Gaspar Lefebvre (1925), printed pp.
+          681-682, at Vespers of Passion Sunday, where that book sends the reader of
+          Good Friday.
+        text: |-
+          Vexilla Regis prodeunt:
+          Fulget crucis mysterium,
+          Qua vita mortem pertulit,
+          Et morte vitam protulit.
+
+          Quae vulnerata lanceae
+          Mucrone diro, criminum
+          Ut nos lavaret sordibus,
+          Manavit unda et sanguine.
+
+          Impleta sunt quae concinit
+          David fideli carmine,
+          Dicendo nationibus:
+          Regnavit a ligno Deus.
+
+          Arbor decora et fulgida,
+          Ornata Regis purpura,
+          Electa digno stipite
+          Tam sancta membra tangere.
+
+          Beata, cujus brachiis
+          Pretium pependit saeculi:
+          Statera facta corporis,
+          Tulitque praedam tartari.
+
+          O crux, ave, spes unica,
+          Hoc Passionis tempore
+          Piis adauge gratiam,
+          Reisque dele crimina.
+
+          Te, fons salutis, Trinitas,
+          Collaudet omnis spiritus:
+          Quibus Crucis victoriam
+          Largiris, adde praemium.
+          Amen.
+        text_structure:
+          text_sha256: 2047f8f3aac8248992983f0a474899d8494bd2a342a64b142d93ca7fce0f3061
+          checked: "Lefebvre 1925, printed p. 681-682, PDF p. 715-716, read on the page image on 2026-12-24; stanzas and verses as printed."
+          stanzas:
+          - {offset: 0, opens: "Vexilla Regis prodeunt:"}
+          - {offset: 101, opens: "Quae vulnerata lanceae"}
+          - {offset: 199, opens: "Impleta sunt quae"}
+          - {offset: 292, opens: "Arbor decora et"}
+          - {offset: 388, opens: "Beata, cujus brachiis"}
+          - {offset: 487, opens: "O crux, ave,"}
+          - {offset: 578, opens: "Te, fons salutis,"}
       - name: Incensing of the Offerings
         incipit: Incensum istud
         source: composed
