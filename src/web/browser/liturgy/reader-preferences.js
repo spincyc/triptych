@@ -93,6 +93,20 @@
     }
   }
 
+  // Read before a controller completes the address: did the reader come with a missal?
+  const cameWithMissal = typeof window === 'object' && Boolean(window.location) &&
+    new URLSearchParams(window.location.hash.replace(/^#/, '')).has('missal');
+
+  /**
+   * What a reader on a first visit has not been asked: nothing in this browser
+   * says which missal or which languages, and the address named no missal.
+   */
+  function unasked(window) {
+    const held = read(window);
+    if (cameWithMissal) return { missal: false, languages: false };
+    return { missal: !held.missal, languages: !held.orations && !held.bible };
+  }
+
   function forget(window) {
     try {
       window.localStorage.removeItem(KEY);
@@ -330,7 +344,7 @@
   }
 
   return Object.freeze({ KEY: KEY, LEGACY_KEY: LEGACY_KEY, FIELDS: Object.freeze(Object.keys(FIELDS)),
-    LATIN_BIBLE: LATIN_BIBLE, read: read, remember: remember, forget: forget, selection: selection,
+    LATIN_BIBLE: LATIN_BIBLE, read: read, unasked: unasked, remember: remember, forget: forget, selection: selection,
     presentation: presentation, rememberChange: rememberChange, bibleLanguage: bibleLanguage,
     translationLanguage: translationLanguage, languageChoice: languageChoice,
     languageUpdates: languageUpdates, addressWith: addressWith, linkTo: linkTo, todayLink: todayLink, carrySetup: carrySetup });

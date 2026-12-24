@@ -260,3 +260,43 @@
 @media print {
   .reader-instrument :is(.settings-surface, .settings-row) { display: none !important; }
 }
+
+/* A first visit: which missal and languages these are, and the others, in the
+   voice of the date and class above it. */
+.reader-instrument .reader-first {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.1rem 1.35rem;
+  margin-top: 0.55rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid color-mix(in srgb, var(--instrument-line) 65%, transparent);
+  font: 0.82rem/1.5 var(--instrument-sans);
+}
+.reader-instrument .reader-first[hidden],
+.reader-instrument .reader-first [hidden] { display: none; }
+.reader-instrument .reader-first-now { flex: 1 0 100%; margin: 0; color: var(--instrument-ink); }
+.reader-instrument .reader-first-part { display: inline-flex; flex-wrap: wrap; gap: 0 0.9rem; }
+.reader-instrument .reader-first button {
+  min-height: 1.9rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--instrument-accent);
+  font: inherit;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+  text-underline-offset: 0.22em;
+  cursor: pointer;
+}
+.reader-instrument .reader-first button[aria-pressed="true"] { color: var(--instrument-ink); font-weight: 600; text-decoration: none; }
+.reader-instrument .reader-first .reader-first-keep { margin-left: auto; color: var(--instrument-soft); }
+@media (pointer: coarse) {
+  .reader-instrument .reader-first button { min-height: 44px; }
+}
+@media (hover: hover) {
+  .reader-instrument .reader-first button:hover { text-decoration-color: currentColor; }
+}
+@media print {
+  .reader-instrument .reader-first { display: none; }
+}

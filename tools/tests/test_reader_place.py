@@ -225,6 +225,40 @@ class ReaderKeepsThePageTest(unittest.TestCase):
         # Half a year is no date to open.
         self.assertEqual(seen["short"][1:], [seen["after"]["renders"], "date-surface"])
 
+    def test_a_first_visit_says_which_missal_this_is_until_the_reader_chooses(self):
+        line = ("(() => { const at = document.querySelector('.reader-first'); return !at || at.hidden ? null : "
+                "[at.querySelector('p').textContent, Array.from(at.querySelectorAll('button')).filter(one => "
+                "one.getClientRects().length).map(one => one.textContent + (one.getAttribute('aria-pressed') === 'true' "
+                "? '*' : ''))]; })()")
+        press = ("Array.from(document.querySelectorAll('.reader-first button'))"
+                 ".find(one => one.textContent === '%s').click(); true")
+        saved = "JSON.parse(localStorage.getItem('triptych:liturgy:preferences:v1') || '{}')"
+        again = [*opening(DAY + "#date=2026-12-13", "later"), pause(600)]
+        seen = play([
+            *opening(DAY + "#date=2026-12-06", "before"), pause(600), act(line, "first"),
+            act(press % "Latin"), pause(), act(line, "language"), act(saved, "savedLanguage"),
+            act(press % "Present Missal (2008)"), pause(), act(line, "missal"), act(saved, "savedMissal"),
+            act("document.activeElement.id", "focus"), *again, act(line, "again"),
+            act("localStorage.clear(); true"), *again, act(line, "asked"),
+            act(press % "Keep this"), act(line, "kept"), act(saved, "savedAll"),
+            act("localStorage.clear(); true"), *opening(DAY + "#" + ADVENT, "named"), pause(600), act(line, "shared"),
+        ])
+        reading = "You are reading the postconciliar, with the prayers in Latin and Scripture in English."
+        missals = ["Present Missal (2008)*", "Missal of 1962"]
+        self.assertEqual(seen["first"], [reading, [*missals, "English", "Latin", "Both", "Keep this"]])
+        self.assertEqual(seen["language"], [reading, [*missals, "Keep this"]], "an answered part goes")
+        self.assertEqual(seen["savedLanguage"]["orations"], "la")
+        self.assertNotIn("missal", seen["savedLanguage"])
+        self.assertIsNone(seen["missal"])
+        self.assertEqual(seen["savedMissal"]["missal"], "postconciliar")
+        self.assertEqual(seen["focus"], "reader-document")
+        self.assertIsNone(seen["again"], "a chosen missal is not asked about again")
+        self.assertEqual(seen["asked"], seen["first"])
+        self.assertIsNone(seen["kept"])
+        self.assertEqual({key: seen["savedAll"][key] for key in ("missal", "bible", "orations")},
+                         {"missal": "postconciliar", "bible": "douay-rheims", "orations": "la"})
+        self.assertIsNone(seen["shared"], "an address that names its missal stands as it is")
+
     def test_quick_steps_each_count(self):
         """Five steps, four of them asked for while the new year is still loading."""
         seen = play([

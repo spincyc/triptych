@@ -409,6 +409,10 @@ Ordinary variants and every Compare key are never remembered.
   and only for the keys that differ from what the page shows. Opening, sharing
   or stepping from a link saves nothing. Changing one thing on someone else's
   link saves that one thing.
+- **A first visit.** While the record holds neither a missal nor a language and
+  the address that was opened named no missal, the Day page says under its title
+  which missal and languages it shows and offers the others. Each answer, or
+  *Keep this*, is saved like any other choice, and the answered part goes.
 - **Without storage.** Reads give an empty setup and writes report failure; the
   reader and its URLs work unchanged.
 

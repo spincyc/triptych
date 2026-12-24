@@ -603,7 +603,7 @@
     const oneRowQuery = typeof win.matchMedia === 'function'
       ? win.matchMedia('(min-width: 72rem)') : { matches: true };
     function placeChips() {
-      const coverage = identity && identity.querySelector('.reader-by-name, .reader-coverage');
+      const coverage = identity && identity.querySelector('.reader-first, .reader-by-name, .reader-coverage');
       if (oneRowQuery.matches || !identity) leftAxis.appendChild(chips);
       else identity.insertBefore(chips, coverage);
     }
