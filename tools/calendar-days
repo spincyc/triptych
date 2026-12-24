@@ -278,6 +278,10 @@ UNPLACEABLE: dict[tuple[str, str], str] = {
         "the Mass of the Vigil of Pentecost and are not a Mass with a day of "
         "their own; `vigil-of-pentecost` places the day"
     ),
+    ("roman-pre-1955", "blessing-of-ashes"): (
+        "the blessing of ashes comes before the Mass of Ash Wednesday and is "
+        "not a Mass with a day of its own; `ash-wednesday` places the day"
+    ),
 }
 
 # The Ember weeks, from the one sentence in the guidance's Ember table: the

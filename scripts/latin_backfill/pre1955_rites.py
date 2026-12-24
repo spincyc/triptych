@@ -56,9 +56,10 @@ BONN_DIR = MISSAL / "2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920
 BONN_SHA = "b676ce5c9598b434ac6b356dd48a49c7e864deb49a45480db1f2a5068738ca1d"
 SAME = (("eumdem", "eundem"), ("eamdem", "eandem"), ("solemn", "sollemn"), ("quatuor", "quattuor"),
         ("foecund", "fecund"), ("genitric", "genetric"), ("genitrix", "genetrix"), ("quotidian", "cotidian"),
-        ("praeli", "proeli"), ("inclyt", "inclit"), ("intellig", "intelleg"), ("adstant", "astant"), ("foen", "faen"), ("oboed", "obed"))
-ENDING = {"dominum", "nostrum", "jesum", "christum", "vivit", "et", "regnat", "cum", "deo", "patre", "in", "unitate", "ejusdem"}  # words one book prints of an ending and the other leaves out
+        ("praeli", "proeli"), ("inclyt", "inclit"), ("intellig", "intelleg"), ("adstant", "astant"), ("foen", "faen"), ("oboed", "obed"), ("condicion", "condition"), ("poenit", "paenit"))
+ENDING = {"dominum", "nostrum", "jesum", "christum", "vivit", "et", "regnat", "cum", "deo", "patre", "in", "unitate", "ejusdem", "etc", "amen"}  # words one book prints of an ending and the other leaves out
 RESPONSE = {"ora", "orate", "pro", "nobis", "libera", "nos", "domine", "te", "rogamus", "audi"}
+REPEAT = {"domine", "et", "filio", "spiritui", "sancto"}
 SAME_WORDS = {"pene": "paene", "alleluja": "alleluia"}
 PARENT = ROOT / "src/sources/inventories/roman-1962-proper-translations-v1.toml"
 LASANCE_NAME, LEFEBVRE_NAME = "lasance-1945-printing-1946", "lefebvre-1925"
@@ -153,6 +154,8 @@ def main(path: str) -> None:
             theirs = ours  # the cue that repeats the chant is shorter in 1922
         if row["proper"].startswith("Litany") and [w for w in ours if w not in RESPONSE] == [w for w in theirs if w not in RESPONSE]:
             theirs = ours  # a response stands in full in one printing and as one word in the other
+        if row["proper"].startswith("Responsory") and [w for w in ours if w not in REPEAT] == [w for w in theirs if w not in REPEAT]:
+            theirs = ours  # one printing gives the repeat and the doxology in full, the other their first words
         if not same_but_ending(ours, theirs):
             raise SystemExit(f"{key}: the words differ: {[(ours[i:j], theirs[k:m]) for t, i, j, k, m in SequenceMatcher(None, ours, theirs, autojunk=False).get_opcodes() if t != 'equal']}")
         row["differences"] = differences(row["latin"], row["tours"])

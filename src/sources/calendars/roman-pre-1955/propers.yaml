@@ -1467,8 +1467,8 @@ recension_coverage:
         service of Good Friday and Holy Saturday with its Mass and Vespers are
         stated whole, read on the page images of both printings. The Missal
         names the Magnificat of Holy Saturday and does not print it.
-        The blessing of candles stands before the Mass of 2 February in
-        the same way, and the Prophecies before that of the Vigil of Pentecost.
+        The blessing of ashes stands before the Mass of Ash Wednesday and the
+        blessing of candles before that of 2 February in the same way, and the Prophecies before that of the Vigil of Pentecost.
     commons:
       state: partial
       basis: >-
@@ -2668,6 +2668,212 @@ sections:
           Haec nos communio, Domine, purget a crimine: et, intercedente beata Virgine Dei
           Genetrice Maria, caelestis remedii faciat esse consortes. Per eundem Dominum
           nostrum.
+
+    - key: blessing-of-ashes
+      name: Benedictio Cinerum
+      registry: pre-1955-T-blessing-of-ashes
+      season: lent
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          This is the blessing and imposition of ashes before the Mass of Ash
+          Wednesday, not a Mass formulary to be seated in the Ordo Missae.
+      departure: added
+      basis: >-
+        The inherited entry for Ash Wednesday holds five chants of this rite in
+        front of the Introit and none of its prayers. The older book prints the
+        whole rite before the Mass, Bonn PDF 180–182 and Tours 1922, PDF
+        183–185. It stands here in its printed order, and the five chants stand
+        with it and no longer in the Mass.
+      precedes:
+        mass: ash-wednesday
+        label: Blessing and Imposition of Ashes
+        basis: >-
+          Bonn PDF 180–182, printed pp. 76–78: the ashes are blessed before the
+          Mass, and after the last prayer the page says «Deinde dicitur Missa».
+        takes:
+        - Antiphon at the Blessing of Ashes
+        - First Antiphon at the Imposition of Ashes
+        - Second Antiphon at the Imposition of Ashes
+        - Responsory at the Imposition of Ashes
+        - Formula at the Imposition of Ashes
+      propers:
+      - name: Antiphon at the Blessing of Ashes
+        incipit: Exaudi nos, Domine
+        source: mixed
+        consultation_page: 180
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 68, verse: 17}
+            end: {chapter: 68, verse: 17}
+          ref: Psalm 68:17
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 68, verse: 2}
+            end: {chapter: 68, verse: 2}
+          ref: Psalm 68:2
+        notes: >-
+          The ashes are made from the branches blessed the year before. After None the
+          priest, in a violet cope or without a chasuble, goes with the ministers to the
+          altar, where the ashes stand in a vessel. The choir sings this and repeats it
+          as far as the psalm.
+        text: |
+          Exaudi nos, Domine, quoniam benigna est misericordia tua: secundum
+          multitudinem miserationum tuarum respice nos, Domine. Salvum me fac, Deus:
+          quoniam intraverunt aquae usque ad animam meam. ℣. Gloria Patri.
+      - name: First Blessing Prayer
+        incipit: Omnipotens sempiterne Deus, parce
+        source: composed
+        consultation_page: 180
+        notes: >-
+          The four prayers are said at the Epistle corner, with hands joined, and
+          without turning to the people.
+        text: |-
+          ℣. Dominus vobiscum. ℟. Et cum spiritu tuo.
+
+          Oremus. Omnipotens sempiterne Deus, parce paenitentibus, propitiare supplicantibus: et mittere digneris sanctum Angelum tuum de caelis, qui bene ✠ dicat et sancti ✠ ficet hos cineres, ut sint remedium salubre omnibus nomen sanctum tuum humiliter implorantibus, ac semetipsos pro conscientia delictorum suorum accusantibus, ante conspectum divinae clementiae tuae facinora sua deplorantibus, vel serenissimam pietatem tuam suppliciter obnixeque flagitantibus: et praesta per invocationem sanctissimi nominis tui; ut, quicumque per eos aspersi fuerint, pro redemptione peccatorum suorum, corporis sanitatem et animae tutelam percipiant. Per Christum, Dominum nostrum. ℟. Amen.
+        text_structure:
+          text_sha256: 236c8a5f800fdeed0c864f4b068c36b456435a0e54dcd869a28117ff9501cbbf
+          checked: Tours 1922 PDF p. 183 and Bonn PDF p. 180-181, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "℣. Dominus vobiscum."}
+          - {offset: 45, opens: "Oremus. Omnipotens sempiterne"}
+      - name: Second Blessing Prayer
+        incipit: Deus, qui non mortem
+        source: composed
+        consultation_page: 181
+        text: |
+          Oremus. Deus, qui non mortem, sed paenitentiam desideras peccatorum:
+          fragilitatem condicionis humanae benignissime respice; et hos cineres, quos,
+          causa proferendae humilitatis atque promerendae veniae, capitibus nostris
+          imponi decernimus, bene ✠ dicere pro tua pietate dignare: ut, qui nos cinerem
+          esse, et ob pravitatis nostrae demeritum in pulverem reversuros cognoscimus;
+          peccatorum omnium veniam, et praemia paenitentibus repromissa, misericorditer
+          consequi mereamur. Per Christum, Dominum nostrum. ℟. Amen.
+      - name: Third Blessing Prayer
+        incipit: Deus, qui humiliatione flecteris
+        source: composed
+        consultation_page: 181
+        text: |
+          Oremus. Deus, qui humiliatione flecteris, et satisfactione placaris: aurem
+          tuae pietatis inclina precibus nostris; et capitibus servorum tuorum, horum
+          cinerum aspersione contactis, effunde propitius gratiam tuae benedictionis: ut
+          eos et spiritu compunctionis repleas et, quae juste postulaverint, efficaciter
+          tribuas; et concessa perpetuo stabilita et intacta manere decernas. Per
+          Christum, Dominum nostrum. ℟. Amen.
+      - name: Fourth Blessing Prayer
+        incipit: Omnipotens sempiterne Deus, qui Ninivitis
+        source: composed
+        consultation_page: 181
+        notes: >-
+          The priest then puts incense in the censer, sprinkles the ashes three times
+          with holy water, saying «Asperges me» without chant or psalm, and censes them
+          three times.
+        text: |
+          Oremus. Omnipotens sempiterne Deus, qui Ninivitis, in cinere et cilicio
+          paenitentibus, indulgentiae tuae remedia praestitisti: concede propitius; ut
+          sic eos imitemur habitu, quatenus veniae prosequamur obtentu. Per Dominum.
+      - name: First Antiphon at the Imposition of Ashes
+        incipit: Immutemur habitu
+        source: mixed
+        consultation_page: 181
+        verses:
+        - book: Joel
+          ranges:
+          - begin: {chapter: 2, verse: 13}
+            end: {chapter: 2, verse: 13}
+          ref: Joel 2:13
+        notes: >-
+          The highest priest of the clergy puts ashes on the celebrant, who does not
+          kneel. If there is no other priest, the celebrant kneels before the altar and
+          puts ashes on his own head in silence. The choir begins to sing at once.
+        text: |
+          Immutemur habitu, in cinere et cilicio: jejunemus, et ploremus ante Dominum:
+          quia multum misericors est dimittere peccata nostra Deus noster.
+      - name: Second Antiphon at the Imposition of Ashes
+        incipit: Inter vestibulum et altare
+        source: mixed
+        consultation_page: 182
+        verses:
+        - book: Joel
+          ranges:
+          - begin: {chapter: 2, verse: 17}
+            end: {chapter: 2, verse: 17}
+          ref: Joel 2:17
+        - book: Esther
+          ranges:
+          - begin: {chapter: 13, verse: 17}
+            end: {chapter: 13, verse: 17}
+          ref: Esther 13:17
+        text: |
+          Inter vestibulum et altare plorabunt sacerdotes ministri Domini, et dicent:
+          Parce, Domine, parce populo tuo: et ne claudas ora canentium te, Domine.
+      - name: Responsory at the Imposition of Ashes
+        incipit: Emendemus in melius
+        source: mixed
+        consultation_page: 182
+        verses:
+        - book: Esther
+          ranges:
+          - begin: {chapter: 13}
+            end: {chapter: 13}
+          ref: Esther 13
+        - book: Joel
+          ranges:
+          - begin: {chapter: 2}
+            end: {chapter: 2}
+          ref: Joel 2
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 78, verse: 9}
+            end: {chapter: 78, verse: 9}
+          ref: Psalm 78:9
+        text: |-
+          Emendemus in melius, quae ignoranter peccavimus: ne, subito praeoccupati die mortis, quaeramus spatium paenitentiae, et invenire non possimus. Attende, Domine, et miserere: quia peccavimus tibi.
+
+          ℣. Adjuva nos, Deus, salutaris noster: et propter honorem nominis tui, Domine, libera nos. Attende, Domine.
+
+          ℣. Gloria Patri, et Filio, et Spiritui Sancto. Attende, Domine.
+        text_structure:
+          text_sha256: 280e92e7659692f809691fe59071bda3a5caae9d82db518efa2e839947253f8e
+          checked: Tours 1922 PDF p. 184 and Bonn PDF p. 182, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Emendemus in melius,"}
+          - {offset: 196, opens: "℣. Adjuva nos,"}
+          - {offset: 305, opens: "℣. Gloria Patri,"}
+      - name: Formula at the Imposition of Ashes
+        incipit: Memento, homo, quia pulvis es
+        source: mixed
+        consultation_page: 182
+        verses:
+        - book: Genesis
+          ranges:
+          - begin: {chapter: 3, verse: 19}
+            end: {chapter: 3, verse: 19}
+          ref: Genesis 3:19
+        notes: >-
+          The priest, with head uncovered, says this at each person while the choir
+          sings: first to the priest from whom he received the ashes, then to the
+          ministers, the clergy and the people, who kneel before the altar.
+        text: |
+          Memento, homo, quia pulvis es, et in pulverem reverteris.
+      - name: Prayer after the Imposition of Ashes
+        incipit: Concede nobis, Domine, praesidia
+        source: composed
+        consultation_page: 182
+        notes: >-
+          The Mass then begins.
+        text: |-
+          ℣. Dominus vobiscum. ℟. Et cum spiritu tuo.
+
+          Oremus. Concede nobis, Domine, praesidia militiae christianae sanctis inchoare jejuniis: ut, contra spiritales nequitias pugnaturi, continentiae muniamur auxiliis. Per Christum, Dominum nostrum. ℟. Amen.
+        text_structure:
+          text_sha256: 6f0f06912c5784ec2f3c19ff3715e727dd5429aa5da3eb9b27763f56abc12cef
+          checked: Tours 1922 PDF p. 185 and Bonn PDF p. 182, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "℣. Dominus vobiscum."}
+          - {offset: 45, opens: "Oremus. Concede nobis,"}
 
     - key: palm-sunday
       name: Dominica in Palmis

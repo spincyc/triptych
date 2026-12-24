@@ -893,6 +893,7 @@ class TrackedRecensionTest(unittest.TestCase):
         masses = _calendars.mass_index(_calendars.load_document(self.root, edition))
         relations = _calendars.preceding_services(masses, edition)
         for mass, service in {
+            "ash-wednesday": "blessing-of-ashes",
             "purificatione-beatae-mariae-virginis": "blessing-of-candles",
             "vigil-of-pentecost": "vigil-of-pentecost-rites",
         }.items():
@@ -923,6 +924,32 @@ class TrackedRecensionTest(unittest.TestCase):
         ):
             with self.subTest(name), self.assertRaisesRegex(ValueError, "precedes"):
                 _calendars.preceding_services({"candles": first, "candlemas": second}, edition)
+
+    def test_a_rite_takes_its_chants_out_of_the_inherited_mass(self):
+        """The 1962 calendar holds the ash chants in the Mass; the older book states them in the rite."""
+        taken = [
+            "Antiphon at the Blessing of Ashes", "First Antiphon at the Imposition of Ashes",
+            "Second Antiphon at the Imposition of Ashes", "Responsory at the Imposition of Ashes",
+            "Formula at the Imposition of Ashes",
+        ]
+        older = _calendars.mass_index(_calendars.load_document(self.root, "roman-pre-1955"))
+        later = _calendars.mass_index(_calendars.load_document(self.root, "roman-1962"))
+
+        def names(masses, key):
+            return [proper["name"] for proper in masses[key]["propers"]]
+
+        self.assertEqual(names(later, "ash-wednesday"), taken + names(older, "ash-wednesday"))
+        self.assertEqual([name for name in names(older, "blessing-of-ashes") if name in taken], taken)
+
+        service = {"key": "ashes", "propers": [{"name": "A"}, {"name": "B"}],
+                   "precedes": {"mass": "day", "label": "x", "basis": "x", "takes": ["A"]}}
+        self.assertEqual(_calendars._taken_by_services({"ashes": service}), {"day": ("ashes", ["A"])})
+        for names_taken in ([], "A", ["A", "A"], ["C"]):
+            with self.subTest(names_taken), self.assertRaisesRegex(ValueError, "takes"):
+                _calendars._taken_by_services(
+                    {"ashes": {**service, "precedes": {**service["precedes"], "takes": names_taken}}})
+        with self.assertRaisesRegex(ValueError, "takes"):
+            _calendars._without_taken({"key": "day", "propers": [{"name": "B"}]}, "ashes", ["A"])
 
     def test_holy_week_departure_stations_are_exact(self):
         document = _calendars.load_document(self.root, "roman-pre-1955", effective=False)

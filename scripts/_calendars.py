@@ -1648,8 +1648,9 @@ def preceding_services(masses: dict, calendar: str) -> dict:
         if "precedes" not in service:
             continue
         row = service["precedes"]
-        if (not isinstance(row, dict) or set(row) != {"mass", "label", "basis"}
-                or not all(isinstance(v, str) and v.strip() for v in row.values()) or row["mass"] == key):
+        if (not isinstance(row, dict) or set(row) - {"takes"} != {"mass", "label", "basis"}
+                or not all(isinstance(row[field], str) and row[field].strip() for field in ("mass", "label", "basis"))
+                or row["mass"] == key):
             raise ValueError(f"{key}: invalid precedes")
         mass = masses.get(row["mass"], {})
         native = (service.get(RECENSION) or {}).get("calendar") == calendar
@@ -1927,6 +1928,35 @@ def _state_recension_rules(document: dict, base: dict, base_name: str) -> None:
                 *reference.get("appointment_overrides", []), *restated]}
 
 
+def _taken_by_services(stated: dict[str, dict]) -> dict[str, tuple[dict, list[str]]]:
+    """The parts each rite takes over from the inherited Mass it precedes, by Mass.
+
+    The base may hold a rite's chants inside the Mass; the older book then
+    states them with the rite, and serving both would print them twice.
+    """
+    taken = {}
+    for key, service in stated.items():
+        row = service.get("precedes")
+        if not isinstance(row, dict) or "takes" not in row:
+            continue
+        names = row["takes"]
+        if not isinstance(names, list) or not names or not all(isinstance(name, str) for name in names) \
+                or len(set(names)) != len(names) or row.get("mass") in taken:
+            raise ValueError(f"{key}: precedes.takes must list each part once")
+        held = [proper.get("name") for proper in service.get("propers") or []]
+        if any(held.count(name) != 1 for name in names):
+            raise ValueError(f"{key}: precedes.takes names a part the service does not state once")
+        taken[row.get("mass")] = (key, names)
+    return taken
+
+
+def _without_taken(mass: dict, service: str, names: list[str]) -> dict:
+    held = [proper.get("name") for proper in mass.get("propers") or []]
+    if any(held.count(name) != 1 for name in names):
+        raise ValueError(f"{service}: precedes.takes names a part {mass.get('key')} does not hold once")
+    return dict(mass, propers=[proper for proper in mass["propers"] if proper.get("name") not in names])
+
+
 def _apply_departures(document: dict, base: dict, base_name: str) -> dict:
     calendar = str(document.get("calendar") or "")
     stated: dict[str, dict] = {}
@@ -1934,6 +1964,7 @@ def _apply_departures(document: dict, base: dict, base_name: str) -> dict:
         key = str(mass.get("key") or "")
         if key:
             stated[key] = mass
+    taken = _taken_by_services(stated)
 
     merged: dict[str, dict] = {}
     for section, body in sorted((base.get("sections") or {}).items()):
@@ -1945,6 +1976,8 @@ def _apply_departures(document: dict, base: dict, base_name: str) -> dict:
                 continue
             key = str(mass.get("key") or "")
             inherited_mass = _without_inherited_proper_appointments(mass, base_name, calendar)
+            if key in taken:
+                inherited_mass = _without_taken(inherited_mass, *taken[key])
             departure = stated.pop(key, None)
             if departure is None:
                 # A multi-hop recension must retain the calendar in which the
@@ -2019,7 +2052,8 @@ def _apply_departures(document: dict, base: dict, base_name: str) -> dict:
     # on, so an added mass follows the nearest earlier row's mass that its
     # section serves; only where none is served does it go to the section's
     # end. Appending them all put the pre-1955 Benedictio Palmarum after the
-    # Last Sunday after Pentecost instead of beside Palm Sunday.
+    # Last Sunday after Pentecost instead of beside Palm Sunday. A rite that
+    # names the Mass it precedes stands beside that Mass.
     rows = [(section, str(mass.get("key") or "")) for section, _, mass in departures_of(document)]
     for key, departure in stated.items():
         section = _section_for(document, key) or "seasonal"
@@ -2028,7 +2062,8 @@ def _apply_departures(document: dict, base: dict, base_name: str) -> dict:
         at = len(masses)
         mine = [row for row_section, row in rows if row_section == section]
         served = [str(mass.get("key") or "") for mass in masses]
-        for before in reversed(mine[:mine.index(key)] if key in mine else []):
+        beside = (departure.get("precedes") or {}).get("mass")
+        for before in [beside, *reversed(mine[:mine.index(key)] if key in mine else [])]:
             if before in served:
                 at = served.index(before) + 1
                 break

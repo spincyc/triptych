@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pre-1955-blessing-of-ashes-latin-e716a8c5"
+edition_id = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Faithful transcriptions of complete Latin prayers and chants printed in this 1922 book, which is in the public domain in the United States by its publication before 1931. The basis covers these historical words only."
+derived_from = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+transformation = "Join line wraps and division hyphens. Remove stress accents and expand ligatures and short forms of Dominum. Keep the spelling, pointing and conclusions of 1922. Leave out headings and the rubrics between texts. V. stands for the versicle sign and R. for the response sign. A misprint is kept."
+retrieved = "2026-12-23"
+notes = "One agent read every text in full on the page images of both printings. No second reading is recorded here."
+sha256 = "e716a8c5de4a4f0546543cebe601064abc396712d441489212166bd138e8627b"
+byte_size = 3549
+path = "src/sources/works/catholic-church/missale-romanum/editions/1922-tours-mame-editio-quarta-iuxta-typicam/artifacts/pre-1955-blessing-of-ashes-latin-e716a8c5/text.tsv"
+encoding = "utf-8"
+indexable = true
