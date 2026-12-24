@@ -40,7 +40,6 @@ PRE_1955_GENERATED_NONFULL_ORDINARY_FRAMES = {
     "lent-1-ember-wednesday": "unavailable",
     "lent-4-wednesday": "unavailable",
     "holy-wednesday": "unavailable",
-    "mass-of-the-lords-supper": "unavailable",
     "pentecost-ember-wednesday": "unavailable",
     "september-ember-wednesday": "unavailable",
     **PRE_1955_EXCEPTIONAL_ORDINARY_FRAMES,
@@ -66,7 +65,7 @@ PLACEHOLDER_PROSE_PREFIX = "This entry is a placeholder"
 HOLY_WEEK_READINGS = {
     "blessing-of-palms": ["Lesson", "Gospel"],
     "palm-sunday": ["Epistle", "Passion according to Matthew"],
-    "mass-of-the-lords-supper": ["Epistle", "Gospel"],
+    "mass-of-the-lords-supper": ["Epistle", "Gospel", "Psalm at the Stripping of the Altars", "Gospel at the Mandatum"],
     "good-friday": ["First Lesson", "Second Lesson", "Passion according to John"],
     "easter-vigil": [
         f"{ordinal} Prophecy" for ordinal in (
@@ -76,7 +75,7 @@ HOLY_WEEK_READINGS = {
     ] + ["Epistle", "Gospel"],
 }
 # These services are stated whole, with their chants and prayers.
-HOLY_WEEK_WHOLE = {"palm-sunday", "blessing-of-palms", "good-friday"}
+HOLY_WEEK_WHOLE = {"palm-sunday", "blessing-of-palms", "mass-of-the-lords-supper", "good-friday"}
 PRE_1955_WITNESS_GAP = (
     "artifact.catholic-church.missale-romanum.vatican-typica-1920."
     "missale-romanum-1920-text-aa646196"

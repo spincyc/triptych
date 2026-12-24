@@ -586,36 +586,6 @@ basis = "calendar-departure"
 record = "entry"
 mass = "mass-of-the-lords-supper"
 form_id = "main"
-proper = "Collect"
-cycle = "all"
-occurrence = 1
-reason = "recension-replaced"
-basis = "calendar-departure"
-
-[[inherited_inapplicable]]
-record = "entry"
-mass = "mass-of-the-lords-supper"
-form_id = "main"
-proper = "Postcommunion"
-cycle = "all"
-occurrence = 1
-reason = "recension-replaced"
-basis = "calendar-departure"
-
-[[inherited_inapplicable]]
-record = "entry"
-mass = "mass-of-the-lords-supper"
-form_id = "main"
-proper = "Secret"
-cycle = "all"
-occurrence = 1
-reason = "recension-replaced"
-basis = "calendar-departure"
-
-[[inherited_inapplicable]]
-record = "entry"
-mass = "mass-of-the-lords-supper"
-form_id = "main"
 proper = "Mandatum Antiphon 8"
 cycle = "all"
 occurrence = 1
@@ -768,46 +738,6 @@ reason = "recension-replaced"
 basis = "calendar-departure"
 
 # English from the early Daily Missal with Vespers for these exact native appointments.
-
-[[inherited_inapplicable]]
-record = "entry"
-mass = "mass-of-the-lords-supper"
-form_id = "main"
-proper = "Introit"
-cycle = "all"
-occurrence = 1
-reason = "recension-replaced"
-basis = "calendar-departure"
-
-[[inherited_inapplicable]]
-record = "entry"
-mass = "mass-of-the-lords-supper"
-form_id = "main"
-proper = "Gradual"
-cycle = "all"
-occurrence = 1
-reason = "recension-replaced"
-basis = "calendar-departure"
-
-[[inherited_inapplicable]]
-record = "entry"
-mass = "mass-of-the-lords-supper"
-form_id = "main"
-proper = "Offertory"
-cycle = "all"
-occurrence = 1
-reason = "recension-replaced"
-basis = "calendar-departure"
-
-[[inherited_inapplicable]]
-record = "entry"
-mass = "mass-of-the-lords-supper"
-form_id = "main"
-proper = "Communion"
-cycle = "all"
-occurrence = 1
-reason = "recension-replaced"
-basis = "calendar-departure"
 
 [[inherited_inapplicable]]
 record = "entry"
@@ -3353,6 +3283,416 @@ rights = "public-domain"
 source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
 text = "As our Lord entered the holy city, the Hebrew children, declaring the resurrection of life, * With palm branches, cried out: Hosanna in the highest.\n\nV. When the people heard that Jesus was coming to Jerusalem, they went forth to meet Him, and * With palm branches . . ."
 text_structure = {text_sha256 = "663a861da16ab59caceed38339517adfe2149b7a503354fac91e9a1a3f10a69c", checked = "Lefebvre 1925, printed p. 730, PDF p. 764, read on the page image on 2026-12-23; paragraphs and directions as printed.", stanzas = [{offset = 0, opens = "As our Lord"}, {offset = 150, opens = "V. When the"}]}
+
+[[entries]]
+mass = "mass-of-the-lords-supper"
+form_id = "main"
+proper = "Communicantes"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "785"
+ia_leaf = 818
+ia_leaf_range = [818, 818]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-pdf-819-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 785, PDF p. 819) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en"
+publication_artifact_sha256 = "aa0126a6eb72205849ba44d995ecdb5377d8e32c404001c1702dafda87062db2"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-mass-of-the-lords-supper--main--communicantes--1-publish"
+witness_note = "The page prints this as far as «likewise of Thy blessed». The rest is on printed pp. 59-60 of the Ordinary (PDF pp. 93-94), where the page sends the reader."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "Communicating and celebrating the most sacred day on which our Lord Jesus Christ was delivered up for us: and also honouring in the first place the memory of the ever glorious Virgin Mary, Mother of the same God, and our Lord Jesus Christ: likewise of Thy blessed Apostles and Martyrs, Peter and Paul, Andrew, James, John, Thomas, James, Philip, Bartholomew, Matthew, Simon and Thaddeus, Linus, Cletus, Clement, Xystus, Cornelius, Cyprian, Lawrence, Chrysogonus, John and Paul, Cosmas and Damian, and of all Thy Saints; by whose merits and prayers grant that in all things we may be defended by the help of Thy protection. Through the same Christ our Lord. Amen."
+
+[[entries]]
+mass = "mass-of-the-lords-supper"
+form_id = "main"
+proper = "Hanc igitur"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "786"
+ia_leaf = 819
+ia_leaf_range = [819, 819]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-pdf-820-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 786, PDF p. 820) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en"
+publication_artifact_sha256 = "aa0126a6eb72205849ba44d995ecdb5377d8e32c404001c1702dafda87062db2"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-mass-of-the-lords-supper--main--hanc-igitur--1-publish"
+witness_note = "The page prints this as far as «to be celebrated». The rest is on printed p. 61 of the Ordinary (PDF p. 95), where the page sends the reader."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "We therefore beseech Thee, O Lord, graciously to accept this offering of our service, and that of Thy whole family, which we make to Thee in memory of the day on which our Lord Jesus Christ gave to His disciples the mysteries of His body and blood to be celebrated, and to dispose our days in Thy peace; and bid us to be delivered from eternal damnation, and to be numbered among the flock of Thy elect. Through Christ our Lord. Amen."
+
+[[entries]]
+mass = "mass-of-the-lords-supper"
+form_id = "main"
+proper = "Quam oblationem"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "62"
+ia_leaf = 95
+ia_leaf_range = [95, 95]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-pdf-96-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 62, PDF p. 96) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en"
+publication_artifact_sha256 = "aa0126a6eb72205849ba44d995ecdb5377d8e32c404001c1702dafda87062db2"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-mass-of-the-lords-supper--main--quam-oblationem--1-publish"
+witness_note = "Lefebvre prints these words in the Ordinary only."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "Which oblation do Thou, O God, vouchsafe in all things to bless ✠, approve ✠, ratify ✠, make worthy and acceptable: that it may become for us the Body ✠ and Blood ✠ of Thy most beloved Son our Lord Jesus Christ."
+
+[[entries]]
+mass = "mass-of-the-lords-supper"
+form_id = "main"
+proper = "Qui pridie"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "786"
+ia_leaf = 819
+ia_leaf_range = [819, 819]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-pdf-820-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 786, PDF p. 820) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en"
+publication_artifact_sha256 = "aa0126a6eb72205849ba44d995ecdb5377d8e32c404001c1702dafda87062db2"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-mass-of-the-lords-supper--main--qui-pridie--1-publish"
+witness_note = "The page prints this as far as «took bread». The rest is on printed pp. 62-63 of the Ordinary (PDF pp. 96-97), where the page sends the reader. The words of consecration follow there."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "Who, the day before He suffered for the salvation of us and of all men, that is, on this day, took bread into His holy and venerable hands, and with His eyes lifted up towards heaven, unto Thee, God, His almighty Father, giving thanks to Thee, blessed ✠, broke and gave to His disciples, saying: Take and eat ye all of this,"
+
+[[entries]]
+mass = "mass-of-the-lords-supper"
+form_id = "main"
+proper = "Hymn at the Procession"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1042"
+ia_leaf = 1075
+ia_leaf_range = [1075, 1075]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-pdf-1076-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 1042, PDF p. 1076) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en"
+publication_artifact_sha256 = "aa0126a6eb72205849ba44d995ecdb5377d8e32c404001c1702dafda87062db2"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-mass-of-the-lords-supper--main--hymn-at-the-procession--1-publish"
+witness_note = "From Vespers of Corpus Christi, where Lefebvre sends the reader of Holy Thursday, printed p. 787."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "Sing, my tongue, the Saviour's glory, Of His Flesh the mystery sing;"
+
+[[entries]]
+mass = "mass-of-the-lords-supper"
+form_id = "main"
+proper = "Antiphon at the Stripping of the Altars"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "796"
+ia_leaf = 829
+ia_leaf_range = [829, 829]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-pdf-830-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 796, PDF p. 830) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en"
+publication_artifact_sha256 = "aa0126a6eb72205849ba44d995ecdb5377d8e32c404001c1702dafda87062db2"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-mass-of-the-lords-supper--main--antiphon-at-the-stripping-of-the-altars--1-publish"
+witness_note = "The facing Latin has the words of the 1922 Tours missal."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "They parted my garments amongst them: and upon my vesture they cast lots."
+
+[[entries]]
+mass = "mass-of-the-lords-supper"
+form_id = "main"
+proper = "Mandatum Antiphon 1"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "796-797"
+ia_leaf = 829
+ia_leaf_range = [829, 830]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-pdf-830-831-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 796-797, PDF p. 830-831) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en"
+publication_artifact_sha256 = "aa0126a6eb72205849ba44d995ecdb5377d8e32c404001c1702dafda87062db2"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-mass-of-the-lords-supper--main--mandatum-antiphon-1--1-publish"
+witness_note = "The facing Latin has the words of the 1922 Tours missal."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "A new commandment I give unto you: That you love one another, as I have loved you, says the Lord.\n\nBlessed are the undefiled in the way: who walk in the law of the Lord.—A new commandment."
+text_structure = {text_sha256 = "59ba158d57d5aef11d21d8be8a86bded3dbebacc87fbcbb89c81843d06c38c42", checked = "Lefebvre 1925, printed p. 796-797, PDF p. 830-831, read on the page image on 2026-12-23; paragraphs and directions as printed.", stanzas = [{offset = 0, opens = "A new commandment"}, {offset = 99, opens = "Blessed are the"}]}
+
+[[entries]]
+mass = "mass-of-the-lords-supper"
+form_id = "main"
+proper = "Mandatum Antiphon 2"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "797"
+ia_leaf = 830
+ia_leaf_range = [830, 830]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-pdf-831-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 797, PDF p. 831) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en"
+publication_artifact_sha256 = "aa0126a6eb72205849ba44d995ecdb5377d8e32c404001c1702dafda87062db2"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-mass-of-the-lords-supper--main--mandatum-antiphon-2--1-publish"
+witness_note = "The facing Latin has the words of the 1922 Tours missal."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "After our Lord was risen from supper, He put water into a basin, and began to wash the feet of His disciples: to whom He gave that example.\n\nGreat is the Lord, and exceedingly to be praised in the city of our God, in His holy mountain.—After."
+text_structure = {text_sha256 = "0b826150decf649182dedff67f6d5ac752c3833984af1ef58fdd0112cdef3c46", checked = "Lefebvre 1925, printed p. 797, PDF p. 831, read on the page image on 2026-12-23; paragraphs and directions as printed.", stanzas = [{offset = 0, opens = "After our Lord"}, {offset = 141, opens = "Great is the"}]}
+
+[[entries]]
+mass = "mass-of-the-lords-supper"
+form_id = "main"
+proper = "Mandatum Antiphon 3"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "797"
+ia_leaf = 830
+ia_leaf_range = [830, 830]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-pdf-831-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 797, PDF p. 831) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en"
+publication_artifact_sha256 = "aa0126a6eb72205849ba44d995ecdb5377d8e32c404001c1702dafda87062db2"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-mass-of-the-lords-supper--main--mandatum-antiphon-3--1-publish"
+witness_note = "The facing Latin has the words of the 1922 Tours missal."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "Our Lord Jesus, after He had supped with His disciples, washed their feet, and said to them: Know you what I your Lord and Master have done to you? I have given you an example, that ye also may do likewise.\n\nThou hast blessed, O Lord, Thy land: Thou hast turned away the captivity of Jacob.—Our Lord Jesus."
+text_structure = {text_sha256 = "8a704cd331d2fef26e6b613f61932db0cb871ec6a04393eab564d25436ae60d6", checked = "Lefebvre 1925, printed p. 797, PDF p. 831, read on the page image on 2026-12-23; paragraphs and directions as printed.", stanzas = [{offset = 0, opens = "Our Lord Jesus,"}, {offset = 208, opens = "Thou hast blessed,"}]}
+
+[[entries]]
+mass = "mass-of-the-lords-supper"
+form_id = "main"
+proper = "Mandatum Antiphon 4"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "797"
+ia_leaf = 830
+ia_leaf_range = [830, 830]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-pdf-831-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 797, PDF p. 831) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en"
+publication_artifact_sha256 = "aa0126a6eb72205849ba44d995ecdb5377d8e32c404001c1702dafda87062db2"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-mass-of-the-lords-supper--main--mandatum-antiphon-4--1-publish"
+witness_note = "Lefebvre prints the last repetition by its first word only."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "Lord, dost Thou wash my feet? Jesus answered and said to him: If I shall not wash thy feet, thou shalt have no part with Me.\n\nV. He came to Simon Peter, and Peter said to him:\n\nLord, dost Thou wash my feet? Jesus answered and said to him: If I shall not wash thy feet, thou shalt have no part with Me.\n\nV. What I do, thou knowest not now; but thou shalt know hereafter.—Lord."
+text_structure = {text_sha256 = "d73cdd49eaeebd07b5489b376fcee4ab4fd9be3b9cb2e51ff3771f4699dcadcf", checked = "Lefebvre 1925, printed p. 797, PDF p. 831, read on the page image on 2026-12-23; paragraphs and directions as printed.", stanzas = [{offset = 0, opens = "Lord, dost Thou"}, {offset = 126, opens = "V. He came"}, {offset = 177, opens = "Lord, dost Thou"}, {offset = 303, opens = "V. What I"}]}
+
+[[entries]]
+mass = "mass-of-the-lords-supper"
+form_id = "main"
+proper = "Mandatum Antiphon 5"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "798"
+ia_leaf = 831
+ia_leaf_range = [831, 831]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-pdf-832-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 798, PDF p. 832) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en"
+publication_artifact_sha256 = "aa0126a6eb72205849ba44d995ecdb5377d8e32c404001c1702dafda87062db2"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-mass-of-the-lords-supper--main--mandatum-antiphon-5--1-publish"
+witness_note = "The facing Latin has the words of the 1922 Tours missal."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "If I your Lord and Master have washed your feet: how much more ought you to wash one another's feet.\n\nHear these things, all ye nations: give ear, ye that inhabit the world.—If I."
+text_structure = {text_sha256 = "4ffa996478403c46018acf8bf82e1a5f8376a9ced6337e39a10012555e99b684", checked = "Lefebvre 1925, printed p. 798, PDF p. 832, read on the page image on 2026-12-23; paragraphs and directions as printed.", stanzas = [{offset = 0, opens = "If I your"}, {offset = 102, opens = "Hear these things,"}]}
+
+[[entries]]
+mass = "mass-of-the-lords-supper"
+form_id = "main"
+proper = "Mandatum Antiphon 6"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "798"
+ia_leaf = 831
+ia_leaf_range = [831, 831]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-pdf-832-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 798, PDF p. 832) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en"
+publication_artifact_sha256 = "aa0126a6eb72205849ba44d995ecdb5377d8e32c404001c1702dafda87062db2"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-mass-of-the-lords-supper--main--mandatum-antiphon-6--1-publish"
+witness_note = "The facing Latin has the words of the 1922 Tours missal."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "By this shall all men know that you are My disciples, if you have love one for another.\n\nV. Said Jesus to His disciples.—By this shall all men know."
+text_structure = {text_sha256 = "8abc396ae97d527aa3764776824fac47b546d19c49a43dcb3365dcf69a064edf", checked = "Lefebvre 1925, printed p. 798, PDF p. 832, read on the page image on 2026-12-23; paragraphs and directions as printed.", stanzas = [{offset = 0, opens = "By this shall"}, {offset = 89, opens = "V. Said Jesus"}]}
+
+[[entries]]
+mass = "mass-of-the-lords-supper"
+form_id = "main"
+proper = "Mandatum Antiphon 7"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "798"
+ia_leaf = 831
+ia_leaf_range = [831, 831]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-pdf-832-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 798, PDF p. 832) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en"
+publication_artifact_sha256 = "aa0126a6eb72205849ba44d995ecdb5377d8e32c404001c1702dafda87062db2"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-mass-of-the-lords-supper--main--mandatum-antiphon-7--1-publish"
+witness_note = "The facing Latin has the words of the 1922 Tours missal."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "Let these three, faith, hope and charity remain in you; but the greatest of these is charity.\n\nV. And now there remain faith, hope and charity, these three: but the greatest of these is charity.—Let these three."
+text_structure = {text_sha256 = "f38f1d22c9cf100be3148e2adb657345a56ba1dbbfd40eb68cce85185114c0e8", checked = "Lefebvre 1925, printed p. 798, PDF p. 832, read on the page image on 2026-12-23; paragraphs and directions as printed.", stanzas = [{offset = 0, opens = "Let these three,"}, {offset = 95, opens = "V. And now"}]}
+
+[[entries]]
+mass = "mass-of-the-lords-supper"
+form_id = "main"
+proper = "Mandatum Antiphon 8"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "798"
+ia_leaf = 831
+ia_leaf_range = [831, 831]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-pdf-832-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 798, PDF p. 832) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en"
+publication_artifact_sha256 = "aa0126a6eb72205849ba44d995ecdb5377d8e32c404001c1702dafda87062db2"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-mass-of-the-lords-supper--main--mandatum-antiphon-8--1-publish"
+witness_note = "The facing Latin has the words of the 1922 Tours missal."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "Blessed be the holy Trinity and undivided Unity: we will praise Him, because He has shown us His mercy.\n\nV. Let us bless the Father, and the Son, with the Holy Ghost.\n\nHow lovely are Thy tabernacles, O Lord of hosts! My soul longeth and fainteth for the courts of the Lord.—Blessed be."
+text_structure = {text_sha256 = "86c2d97bba4b4a545a570a9c33981222f0b9dab1b4f9e6f7b640f5f238c24e45", checked = "Lefebvre 1925, printed p. 798, PDF p. 832, read on the page image on 2026-12-23; paragraphs and directions as printed.", stanzas = [{offset = 0, opens = "Blessed be the"}, {offset = 105, opens = "V. Let us"}, {offset = 168, opens = "How lovely are"}]}
+
+[[entries]]
+mass = "mass-of-the-lords-supper"
+form_id = "main"
+proper = "Mandatum Antiphon 9"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "798-799"
+ia_leaf = 831
+ia_leaf_range = [831, 832]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-pdf-832-833-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 798-799, PDF p. 832-833) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en"
+publication_artifact_sha256 = "aa0126a6eb72205849ba44d995ecdb5377d8e32c404001c1702dafda87062db2"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-mass-of-the-lords-supper--main--mandatum-antiphon-9--1-publish"
+witness_note = "The facing Latin has the words of the 1922 Tours missal."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "Where charity and love are, there is God.\n\nV. The love of Christ has gathered us together. V. Let us rejoice in Him and be glad. V. Let us fear and love the living God. V. And let us love one another with a sincere heart.\n\nWhere charity and love are, there is God.\n\nV. When, therefore, we are assembled. V. Let us take heed, that we be not divided in mind. V. Let malicious quarrels and contentions cease. V. And let Christ our God dwell among us.\n\nWhere charity and love are, there is God.\n\nV. Let us also with the blessed see. V. Thy face in glory, O Christ our God. V. There to possess an immense and happy joy. V. For infinite ages of ages. Amen."
+text_structure = {text_sha256 = "4ea05407ed2ddd798d19caef51be96d26be3f7b7805d51da8b38a52430085b64", checked = "Lefebvre 1925, printed p. 798-799, PDF p. 832-833, read on the page image on 2026-12-23; paragraphs and directions as printed.", stanzas = [{offset = 0, opens = "Where charity and"}, {offset = 43, opens = "V. The love"}, {offset = 223, opens = "Where charity and"}, {offset = 266, opens = "V. When, therefore,"}, {offset = 449, opens = "Where charity and"}, {offset = 492, opens = "V. Let us"}]}
+
+[[entries]]
+mass = "mass-of-the-lords-supper"
+form_id = "main"
+proper = "Prayer of the Mandatum"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "799-800"
+ia_leaf = 832
+ia_leaf_range = [832, 833]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-pdf-833-834-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 799-800, PDF p. 833-834) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en"
+publication_artifact_sha256 = "aa0126a6eb72205849ba44d995ecdb5377d8e32c404001c1702dafda87062db2"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-thursday-en-mass-of-the-lords-supper--main--prayer-of-the-mandatum--1-publish"
+witness_note = "Lefebvre says of the Our Father only that it is said in secret, and has no English for Oremus here."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "V. And lead us not into temptation. R. But deliver us from evil. V. Thou hast commanded Thy precepts, O Lord. R. To be exactly observed. V. Thou hast washed the feet of Thy disciples. R. Despise not the work of Thy hands. V. O Lord, hear my prayer. R. And let my cry come unto Thee. V. The Lord be with you. R. And with thy spirit.\n\nAssist, O Lord, we beseech Thee, this duty of our service: and since Thou didst vouchsafe to wash the feet of Thy disciples, despise not the work of Thy hands, which Thou hast commanded us to imitate: that as here the outward stains are washed away by us and from us, so the inward sins of us all may be blotted out by Thee. Which do Thou vouchsafe to grant, Who livest and reignest God for ever and ever. Amen."
+text_structure = {text_sha256 = "3b821dcdb81e5f636e0885f3c80ed55f5d4267b4b2d618149dd2b50c559ced33", checked = "Lefebvre 1925, printed p. 799-800, PDF p. 833-834, read on the page image on 2026-12-23; paragraphs and directions as printed.", stanzas = [{offset = 0, opens = "V. And lead"}, {offset = 333, opens = "Assist, O Lord,"}]}
 
 [[untranslated]]
 mass = "vigil-saint-matthew"

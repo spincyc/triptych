@@ -406,6 +406,7 @@ vigil-nativity-saint-john-baptist = {gloria = false, creed = false, dismissal = 
 vigil-saints-peter-paul = {gloria = false, creed = false, dismissal = "benedicamus", locus = "Bonn PDF 765, printed p. 661: 'Non dicitur Gloria in excelsis.' General Rubrics XIII, PDF 43: Benedicamus Domino when the Gloria is omitted. A Vigil has no Creed."}
 vigil-saint-lawrence = {gloria = false, creed = false, dismissal = "benedicamus", locus = "Bonn PDF 838, printed p. 734: 'Non dicitur Gloria in excelsis.' General Rubrics XIII, PDF 43: Benedicamus Domino when the Gloria is omitted. A Vigil has no Creed."}
 vigil-assumption = {gloria = false, creed = false, dismissal = "benedicamus", locus = "Bonn PDF 843, printed p. 739: 'Non dicitur Gloria in excelsis.' General Rubrics XIII, PDF 43: Benedicamus Domino when the Gloria is omitted. A Vigil has no Creed."}
+mass-of-the-lords-supper = {gloria = true, creed = true, preface = "sancta-cruce", dismissal = "ite", locus = "Bonn PDF 307–310, printed pp. 203–206, and Tours Mame 1922, PDF 315–318: 'Dicitur Gloria in excelsis', 'Credo' after the Gospel, 'Praefatio de Cruce', and 'Dicitur Ite, Missa est, et datur benedictio, et legitur Evangelium sancti Joannis'."}
 
 [nativity_vigil_ordinary]
 mass = "vigil-nativity-lord"
@@ -413,6 +414,19 @@ form_id = "main"
 locus = "Bonn, 28th edition conformed to the 1920 typical edition, 2004 reprint, PDF 121–122 (printed 17–18), and Tours Mame 1922, PDF 132. The Vigil on Sunday takes the Creed and Preface of the Trinity. On a weekday it omits the Creed and takes the Common Preface."
 sunday-nativity-vigil = { creed = true, preface = "trinitate" }
 weekday-nativity-vigil = { creed = false, preface = "communis" }
+
+[[special_mass_frames]]
+mass = "mass-of-the-lords-supper"
+form_id = "main"
+locus = "Bonn PDF 309–310, printed pp. 205–206, and Tours Mame 1922, PDF 317–318: the day has its own Communicantes, Hanc igitur, Quam oblationem and Qui pridie. Then 'Et reliqua ut in Canone'. The Agnus Dei and the three prayers before Communion are said; the kiss of peace is not given."
+exclude = []
+exclude_ranges = [{first = "canon/communicantes-nativitate", last = "canon/qui-pridie"}]
+
+[[special_mass_frames.seats]]
+id = "holy-thursday-canon"
+anchor = "canon/et-omnium-circumstantium"
+where = "after"
+propers = ["Communicantes", "Hanc igitur", "Quam oblationem", "Qui pridie"]
 
 [[appointments]]
 variable = "preface"

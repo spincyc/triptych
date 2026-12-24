@@ -15,13 +15,14 @@ is one JSON object:
 
 `occurrence` counts bodies in `texts`, and every appointment of the name in
 `english`, as the two ledgers do.  `tours` is the 1922 wording on one line, without
-accents.  A page is [[printed, printed], [PDF, PDF]].  `corrected` is null, or the
+accents.  A page is [[printed, printed], [PDF, PDF]].  `tours_also` is a second
+place in 1922 that completes the text.  `corrected` is null, or the
 sentence that says which Bonn misprint yields to 1922.  `tours_slips` maps a word
 misprinted in 1922 to the word meant.  `witness` is "lefebvre-1925", or Lasance 1946
 when absent.
 
 The words of the calendar and of 1922 must be the same, apart from the spellings in
-`SAME`, the length of the Introit's closing cue, and how much of the usual ending is
+`SAME`, the length of the cue that repeats an Introit or antiphon, and how much of the usual ending is
 printed.  Any other word stops the run before anything is written.
 
 A place filled here takes the 1962 English of the same place again, unless the batch
@@ -147,8 +148,8 @@ def main(path: str) -> None:
         if missing := set(slips) - set(theirs):
             raise SystemExit(f"{key}: no such slip in the 1922 wording: {missing}")
         theirs = [slips.get(w, w) for w in theirs]
-        if row["proper"] == "Introit" and len(ours) - len(theirs) < 5 and ours[:len(theirs)] == theirs:
-            theirs = ours  # the cue that repeats the Introit is shorter in 1922
+        if ("Antiphon" in row["proper"] or row["proper"] == "Introit") and len(ours) - len(theirs) < 5 and ours[:len(theirs)] == theirs:
+            theirs = ours  # the cue that repeats the chant is shorter in 1922
         if not same_but_ending(ours, theirs):
             raise SystemExit(f"{key}: the words differ: {[(ours[i:j], theirs[k:m]) for t, i, j, k, m in SequenceMatcher(None, ours, theirs, autojunk=False).get_opcodes() if t != 'equal']}")
         row["differences"] = differences(row["latin"], row["tours"])
@@ -179,7 +180,7 @@ def main(path: str) -> None:
           ("verified_on", DATE), ("context", f"Each line names its Mass and place. {read}"))
     write(TOURS_DIR / "passages" / f"{name}-page-images.toml", *passage, ("id", f"passage.{TOURS}.{name}-page-images"),
           ("edition_id", f"edition.{TOURS}"), ("artifact_id", f"artifact.{TOURS}.ia-scan-pdf-9873693a"), ("artifact_sha256", TOURS_SHA),
-          ("locus", f"{locus}."), ("artifact_page_ranges", ranges([r["tours_page"][1] for r in texts])), ("states", STATES),
+          ("locus", f"{locus}."), ("artifact_page_ranges", ranges([p[1] for r in texts for p in (r["tours_page"], r.get("tours_also")) if p])), ("states", STATES),
           ("verified_on", DATE), ("context", f"{read} The reading covers those texts, not the whole pages."))
     write(BONN_DIR / "passages" / f"{name}-page-images.toml", ("schema", 1), ("record_type", "passage"), ("id", f"passage.{BONN}.{name}-page-images"),
           ("edition_id", f"edition.{BONN}"), ("artifact_id", f"artifact.{BONN}.ia-reimpressio-pdf-b676ce5c"), ("artifact_sha256", BONN_SHA),

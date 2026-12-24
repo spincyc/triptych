@@ -1463,10 +1463,10 @@ recension_coverage:
         Apparition of Michael and Pope Mark. All of these were read on the page
         images of the same two printings.
         Other unstated wording is supplied by the 1962 typical edition.
-        The blessing of palms, the Mass of Palm Sunday and the service of Good
-        Friday are stated whole, read on the page images of both printings.
-        Holy Thursday and Holy Saturday carry the Scripture readings
-        appointed in the Bonn printing. Their remaining Missal text and
+        The blessing of palms, the Mass of Palm Sunday, Holy Thursday and the
+        service of Good Friday are stated whole, read on the page images of
+        both printings. Holy Saturday carries the Scripture readings
+        appointed in the Bonn printing. Its remaining Missal text and
         ceremonial keep a partial status.
     commons:
       state: partial
@@ -3373,7 +3373,7 @@ sections:
       ordinary_appointments:
         preface: {option: sancta-cruce, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Proprium de Tempore, artifact p. 309, printed p. 205; expected-target row roman-pre-1955:temporal:slot:feria-5-in-cena-domini:preface-cross"}
       ordinary_frame:
-        applicability: unavailable
+        applicability: full
         basis: >-
           The pre-reform Mass ends with the blessing and Last Gospel. Transfer
           of the Blessed Sacrament, stripping the altars and the Mandatum belong
@@ -3390,8 +3390,8 @@ sections:
         blessing and the transfer after Mass. De Mandato follows the stripping
         of the altars at printed p. 205. The 1962 Mass places the optional
         Mandatum after the Gospel and its solemn dismissal before the transfer
-        (rubrics 15 and 34–36). The earlier form has its own facsimile and
-        retains its source-declared incomplete formulary.
+        (rubrics 15 and 34–36). The whole day stands here in its printed
+        order, from Bonn PDF 307–313 and Tours 1922, PDF 315–321.
       also:
       - departure: moved
         act: maxima-redemptionis-1955
@@ -3406,6 +3406,39 @@ sections:
           moved, and the origin is left unstated rather than inferred from the
           general rubric on the hours of Mass.
       propers:
+      - name: Introit
+        incipit: Nos autem gloriari oportet
+        source: mixed
+        consultation_page: 307
+        verses:
+        - book: Galatians
+          ranges:
+          - begin: {chapter: 6, verse: 14}
+            end: {chapter: 6, verse: 14}
+          ref: Galatians 6:14
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 66, verse: 2}
+            end: {chapter: 66, verse: 2}
+          ref: Psalm 66:2
+        text: |
+          Nos autem gloriari oportet in Cruce Domini nostri Jesu Christi: in quo est
+          salus, vita et resurrectio nostra: per quem salvati et liberati sumus. Deus
+          misereatur nostri, et benedicat nobis: illuminet vultum suum super nos, et
+          misereatur nostri. Nos autem.
+      - name: Collect
+        incipit: Deus, a quo et Judas
+        source: composed
+        consultation_page: 307
+        notes: >-
+          The Gloria is said before this prayer. The bells ring at its beginning, and
+          are then silent until Holy Saturday.
+        text: |
+          Deus, a quo et Judas reatus sui poenam, et confessionis suae latro praemium
+          sumpsit, concede nobis tuae propitiationis effectum: ut, sicut in passione sua
+          Jesus Christus, Dominus noster, diversa utrisque intulit stipendia meritorum;
+          ita nobis, ablato vetustatis errore, resurrectionis suae gratiam largiatur:
+          Qui tecum.
       - name: Epistle
         source: scripture
         verses:
@@ -3416,6 +3449,26 @@ sections:
           ref: 1 Corinthians 11:20-32
         notes: >-
           Bonn conformed missal, PDF 307–308. At the Mass of the Lord’s Supper.
+      - name: Gradual
+        incipit: Christus factus est pro nobis
+        source: mixed
+        consultation_page: 308
+        verses:
+        - book: Philippians
+          ranges:
+          - begin: {chapter: 2, verse: 8}
+            end: {chapter: 2, verse: 9}
+          ref: Philippians 2:8-9
+        text: |-
+          Christus factus est pro nobis oboediens usque ad mortem, mortem autem crucis.
+
+          ℣. Propter quod et Deus exaltavit illum: et dedit illi nomen, quod est super omne nomen.
+        text_structure:
+          text_sha256: 8a0cd0dbf7bc05635136841442adfed23d0710e32d58b05018e9b2ba50dfbc34
+          checked: Tours 1922 PDF p. 316 and Bonn PDF p. 308, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Christus factus est"}
+          - {offset: 79, opens: "℣. Propter quod"}
       - name: Gospel
         source: scripture
         verses:
@@ -3427,12 +3480,529 @@ sections:
         notes: >-
           Bonn conformed missal, PDF 308. The washing of feet is read in the Gospel. The
           Mandatum ceremony follows the stripping of the altars later in the book.
-      text_status:
-        state: partial
-        scope: missal-formulary
-        reasons:
-        - kind: witness-gap
-          source_id: artifact.catholic-church.missale-romanum.vatican-typica-1920.missale-romanum-1920-text-aa646196
+      - name: Offertory
+        incipit: Dextera Domini fecit virtutem
+        source: mixed
+        consultation_page: 308
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 117, verse: 16}
+            end: {chapter: 117, verse: 17}
+          ref: Psalm 117:16-17
+        notes: >-
+          The Creed is said before this.
+        text: |
+          Dextera Domini fecit virtutem, dextera Domini exaltavit me: non moriar, sed
+          vivam, et narrabo opera Domini.
+      - name: Secret
+        incipit: Ipse tibi, quaesumus
+        source: composed
+        consultation_page: 309
+        notes: >-
+          The Preface of the Holy Cross follows.
+        text: |
+          Ipse tibi, quaesumus, Domine sancte, Pater omnipotens, aeterne Deus,
+          sacrificium nostrum reddat acceptum, qui discipulis suis in sui
+          commemorationem hoc fieri hodierna traditione monstravit, Jesus Christus,
+          Filius tuus, Dominus noster: Qui tecum vivit et regnat.
+      - name: Communicantes
+        incipit: Communicantes et diem sacratissimum
+        source: composed
+        consultation_page: 309
+        text: |-
+          Communicantes et diem sacratissimum celebrantes, quo Dominus noster Jesus Christus pro nobis est traditus: sed et memoriam venerantes, in primis gloriosae semper Virginis Mariae, Genetricis ejusdem Dei et Domini nostri Jesu Christi: sed et beatorum Apostolorum ac Martyrum tuorum, Petri et Pauli, Andreae, Jacobi, Joannis, Thomae, Jacobi, Philippi, Bartholomaei, Matthaei, Simonis et Thaddaei: Lini, Cleti, Clementis, Xysti, Cornelii, Cypriani, Laurentii, Chrysogoni, Joannis et Pauli, Cosmae et Damiani: et omnium Sanctorum tuorum; quorum meritis precibusque concedas, ut in omnibus protectionis tuae muniamur auxilio. Jungit manus. Per eundem Christum, Dominum nostrum. Amen.
+        text_structure:
+          text_sha256: eb73c80e8ab96cfa3dba47ee2f8fd7c9342b0afd7294a04b57b5403d47d26528
+          checked: Tours 1922 PDF p. 317 and Bonn PDF p. 309, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          actions:
+          - {kind: "rubric", offset: 620, text: "Jungit manus."}
+      - name: Hanc igitur
+        incipit: Hanc igitur oblationem
+        source: composed
+        consultation_page: 309
+        notes: >-
+          The priest says this with his hands spread over the offerings.
+        text: |-
+          Hanc igitur oblationem servitutis nostrae, sed et cunctae familiae tuae, quam tibi offerimus ob diem, in qua Dominus noster Jesus Christus tradidit discipulis suis Corporis et Sanguinis sui mysteria celebranda: quaesumus, Domine, ut placatus accipias: diesque nostros in tua pace disponas, atque ab aeterna damnatione nos eripi et in electorum tuorum jubeas grege numerari. Jungit manus. Per eundem Christum, Dominum nostrum. Amen.
+        text_structure:
+          text_sha256: a82b0a3f3d32121d5b9796004101a5a5412c9dc37b376c6ff54c8d1211521760
+          checked: Tours 1922 PDF p. 317-318 and Bonn PDF p. 309, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          actions:
+          - {kind: "rubric", offset: 374, text: "Jungit manus."}
+      - name: Quam oblationem
+        incipit: Quam oblationem tu, Deus
+        source: composed
+        consultation_page: 309
+        text: |-
+          Quam oblationem tu, Deus, in omnibus, quaesumus, Signat ter super Oblata, bene ✠ dictam, adscrip ✠ tam, ra ✠ tam, rationabilem acceptabilemque facere digneris: Signat semel super Hostiam, ut nobis Cor ✠ pus, et semel super Calicem, et San ✠ guis fiat dilectissimi Filii tui, Jungit manus, Domini nostri Jesu Christi.
+        text_structure:
+          text_sha256: 1ae5285a7982d9292028b87b06fe3b7224e0215b8b062af90e9e66842d368ae0
+          checked: Tours 1922 PDF p. 318 and Bonn PDF p. 309, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          actions:
+          - {kind: "rubric", offset: 49, text: "Signat ter super Oblata,"}
+          - {kind: "rubric", offset: 160, text: "Signat semel super Hostiam,"}
+          - {kind: "rubric", offset: 208, text: "et semel super Calicem,"}
+          - {kind: "rubric", offset: 275, text: "Jungit manus,"}
+      - name: Qui pridie
+        incipit: Qui pridie, quam pro nostra
+        source: composed
+        consultation_page: 309
+        notes: >-
+          Only today are the words «for the salvation of us and of all men, that is, on
+          this day» added. The rest of the Canon is as usual. The Agnus Dei and the
+          three prayers before Communion are said, but the kiss of peace is not given.
+        text: |-
+          Qui pridie, quam pro nostra omniumque salute pateretur, hoc est hodie, Accipit Hostiam, accepit panem in sanctas ac venerabiles manus suas, Elevat oculos ad caelum, et elevatis oculis in caelum ad te Deum, Patrem suum omnipotentem, Caput inclinat, tibi gratias agens, Signat super Hostiam, bene ✠ dixit, fregit, deditque discipulis suis, dicens: Accipite, et manducate ex hoc omnes.
+        text_structure:
+          text_sha256: d8694fea50136df4b5c8ce24acc4d45c4dd0e4031723062d08c01895378ce482
+          checked: Tours 1922 PDF p. 318 and Bonn PDF p. 309-310, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          actions:
+          - {kind: "rubric", offset: 71, text: "Accipit Hostiam,"}
+          - {kind: "rubric", offset: 140, text: "Elevat oculos ad caelum,"}
+          - {kind: "rubric", offset: 232, text: "Caput inclinat,"}
+          - {kind: "rubric", offset: 268, text: "Signat super Hostiam,"}
+      - name: Communion
+        incipit: Dominus Jesus, postquam coenavit
+        source: mixed
+        consultation_page: 310
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 13, verse: 12}
+            end: {chapter: 13, verse: 13}
+          - begin: {chapter: 13, verse: 15}
+            end: {chapter: 13, verse: 15}
+          ref: John 13:12-13, 15
+        notes: >-
+          The priest has consecrated two hosts. He receives one, and keeps the other in
+          a covered chalice for Good Friday.
+        text: |
+          Dominus Jesus, postquam coenavit cum discipulis suis, lavit pedes eorum, et
+          ait illis: Scitis, quid fecerim vobis ego, Dominus et Magister? Exemplum dedi
+          vobis, ut et vos ita faciatis.
+      - name: Postcommunion
+        incipit: Refecti vitalibus alimentis
+        source: composed
+        consultation_page: 310
+        notes: >-
+          Ite, missa est and the blessing follow. At the Last Gospel the priest signs
+          himself but not the altar.
+        text: |
+          Refecti vitalibus alimentis, quaesumus, Domine, Deus noster: ut, quod tempore
+          nostrae mortalitatis exsequimur, immortalitatis tuae munere consequamur. Per
+          Dominum nostrum.
+      - name: Hymn at the Procession
+        ordinary_disposition:
+          kind: unplaced
+          group: procession
+          region: after-frame
+          basis: >-
+            Tours Mame 1922, printed pp. 204-205, PDF pp. 318-319, and Bonn, printed p.
+            206, PDF p. 310. When Mass is over, the host for Good Friday is carried in
+            procession to its place.
+        incipit: Pange, lingua, gloriosi
+        source: composed
+        consultation_page: 310
+        notes: >-
+          The Missal prints only these first words of the hymn. The priest carries the
+          sacrament under a canopy, with incense, to the altar prepared for it.
+        text: |
+          Pange, lingua, gloriosi Corporis mysterium.
+      - name: Antiphon at the Stripping of the Altars
+        ordinary_disposition:
+          kind: unplaced
+          group: stripping
+          region: after-frame
+          basis: >-
+            Tours Mame 1922, printed p. 205, PDF p. 319, and Bonn, printed p. 206, PDF
+            p. 310. After Vespers, which are said without singing, the priest and
+            ministers strip the altars.
+        incipit: Diviserunt sibi vestimenta mea
+        source: mixed
+        consultation_page: 310
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 21, verse: 19}
+            end: {chapter: 21, verse: 19}
+          ref: Psalm 21:19
+        notes: >-
+          The priest wears an alb and a violet stole.
+        text: |
+          Diviserunt sibi vestimenta mea: et super vestem meam miserunt sortem.
+      - name: Psalm at the Stripping of the Altars
+        ordinary_disposition:
+          kind: unplaced
+          group: stripping
+          region: after-frame
+          basis: >-
+            Tours Mame 1922, printed p. 205, PDF p. 319, and Bonn, printed p. 206, PDF
+            p. 310. After Vespers, which are said without singing, the priest and
+            ministers strip the altars.
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 21, verse: 1}
+            end: {chapter: 21, verse: 32}
+          ref: Psalm 21
+        notes: >-
+          Bonn conformed missal, PDF 310. The whole psalm Deus, Deus meus, respice in me
+          is said while the altars are stripped.
+      - name: Gospel at the Mandatum
+        ordinary_disposition:
+          kind: unplaced
+          group: mandatum
+          region: after-frame
+          basis: >-
+            Tours Mame 1922, printed pp. 205-207, PDF pp. 319-321, and Bonn, printed pp.
+            206-209, PDF pp. 310-313. After the altars are stripped, the clergy meet at
+            a suitable hour for the washing of feet.
+        source: scripture
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 13, verse: 1}
+            end: {chapter: 13, verse: 15}
+          ref: John 13:1-15
+        notes: >-
+          Bonn conformed missal, PDF 311. The deacon sings the Gospel of the Mass again,
+          with candles and incense, before the feet are washed.
+      - name: Mandatum Antiphon 1
+        ordinary_disposition:
+          kind: unplaced
+          group: mandatum
+          region: after-frame
+          basis: >-
+            Tours Mame 1922, printed pp. 205-207, PDF pp. 319-321, and Bonn, printed pp.
+            206-209, PDF pp. 310-313. After the altars are stripped, the clergy meet at
+            a suitable hour for the washing of feet.
+        incipit: Mandatum novum do vobis
+        source: mixed
+        consultation_page: 311
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 13, verse: 34}
+            end: {chapter: 13, verse: 34}
+          ref: John 13:34
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 118, verse: 1}
+            end: {chapter: 118, verse: 1}
+          ref: Psalm 118:1
+        notes: >-
+          The choir sings these antiphons while the feet are washed. The antiphon is
+          repeated after its psalm verse, and only the first verse of each psalm is
+          said.
+        text: |-
+          Mandatum novum do vobis: ut diligatis invicem, sicut dilexi vos, dicit Dominus.
+
+          Beati immaculati in via: qui ambulant in lege Domini.
+        text_structure:
+          text_sha256: ffbc5b3db2b3f3a987c2620f27dbef701a56a393819798643538bbe32f1922c6
+          checked: Tours 1922 PDF p. 319 and Bonn PDF p. 311, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Mandatum novum do"}
+          - {offset: 81, opens: "Beati immaculati in"}
+      - name: Mandatum Antiphon 2
+        ordinary_disposition:
+          kind: unplaced
+          group: mandatum
+          region: after-frame
+          basis: >-
+            Tours Mame 1922, printed pp. 205-207, PDF pp. 319-321, and Bonn, printed pp.
+            206-209, PDF pp. 310-313. After the altars are stripped, the clergy meet at
+            a suitable hour for the washing of feet.
+        incipit: Postquam surrexit Dominus a coena
+        source: mixed
+        consultation_page: 311
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 13, verse: 4}
+            end: {chapter: 13, verse: 5}
+          - begin: {chapter: 13, verse: 15}
+            end: {chapter: 13, verse: 15}
+          ref: John 13:4-5, 15
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 47, verse: 2}
+            end: {chapter: 47, verse: 2}
+          ref: Psalm 47:2
+        text: |-
+          Postquam surrexit Dominus a coena, misit aquam in pelvim, et coepit lavare pedes discipulorum suorum: hoc exemplum reliquit eis.
+
+          Magnus Dominus, et laudabilis nimis: in civitate Dei nostri, in monte sancto ejus. Postquam surrexit Dominus.
+        text_structure:
+          text_sha256: 02584ef3d0ac401970101ffc1382ed22cf2eb3d69293848095fbf2996b8208f9
+          checked: Tours 1922 PDF p. 320 and Bonn PDF p. 311, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Postquam surrexit Dominus"}
+          - {offset: 130, opens: "Magnus Dominus, et"}
+      - name: Mandatum Antiphon 3
+        ordinary_disposition:
+          kind: unplaced
+          group: mandatum
+          region: after-frame
+          basis: >-
+            Tours Mame 1922, printed pp. 205-207, PDF pp. 319-321, and Bonn, printed pp.
+            206-209, PDF pp. 310-313. After the altars are stripped, the clergy meet at
+            a suitable hour for the washing of feet.
+        incipit: Dominus Jesus, postquam coenavit
+        source: mixed
+        consultation_page: 311
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 13, verse: 12}
+            end: {chapter: 13, verse: 13}
+          - begin: {chapter: 13, verse: 15}
+            end: {chapter: 13, verse: 15}
+          ref: John 13:12-13, 15
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 84, verse: 2}
+            end: {chapter: 84, verse: 2}
+          ref: Psalm 84:2
+        text: |-
+          Dominus Jesus, postquam coenavit cum discipulis suis, lavit pedes eorum, et ait illis: Scitis, quid fecerim vobis ego, Dominus et Magister? Exemplum dedi vobis, ut et vos ita faciatis.
+
+          Benedixisti, Domine, terram tuam: avertisti captivitatem Jacob. Dominus Jesus.
+        text_structure:
+          text_sha256: 11ccc5b885c5e0ca11213e009a97f53a19610f256b2c606acfb858398d624190
+          checked: Tours 1922 PDF p. 320 and Bonn PDF p. 311, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Dominus Jesus, postquam"}
+          - {offset: 186, opens: "Benedixisti, Domine, terram"}
+      - name: Mandatum Antiphon 4
+        ordinary_disposition:
+          kind: unplaced
+          group: mandatum
+          region: after-frame
+          basis: >-
+            Tours Mame 1922, printed pp. 205-207, PDF pp. 319-321, and Bonn, printed pp.
+            206-209, PDF pp. 310-313. After the altars are stripped, the clergy meet at
+            a suitable hour for the washing of feet.
+        incipit: Domine, tu mihi lavas pedes?
+        source: mixed
+        consultation_page: 311
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 13, verse: 6}
+            end: {chapter: 13, verse: 8}
+          ref: John 13:6-8
+        text: |-
+          Domine, tu mihi lavas pedes? Respondit Jesus et dixit ei: Si non lavero tibi pedes, non habebis partem mecum.
+
+          ℣. Venit ergo ad Simonem Petrum, et dixit ei Petrus.
+
+          Et repetitur Antiphona. Domine, tu mihi lavas pedes? Respondit Jesus et dixit ei: Si non lavero tibi pedes, non habebis partem mecum.
+
+          ℣. Quod ego facio, tu nescis modo: scies autem postea.
+
+          Tertio repetitur Antiphona. Domine, tu mihi lavas pedes? Respondit Jesus et dixit ei: Si non lavero tibi pedes, non habebis partem mecum.
+        text_structure:
+          text_sha256: 63782879da2194991be50a3fb93898b5056e4567dc4e2148f772a8431c272ca0
+          checked: Tours 1922 PDF p. 320 and Bonn PDF p. 311, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Domine, tu mihi"}
+          - {offset: 111, opens: "℣. Venit ergo"}
+          - {offset: 165, opens: "Et repetitur Antiphona."}
+          - {offset: 300, opens: "℣. Quod ego"}
+          - {offset: 356, opens: "Tertio repetitur Antiphona."}
+          actions:
+          - {kind: "rubric", offset: 165, text: "Et repetitur Antiphona."}
+          - {kind: "rubric", offset: 356, text: "Tertio repetitur Antiphona."}
+      - name: Mandatum Antiphon 5
+        ordinary_disposition:
+          kind: unplaced
+          group: mandatum
+          region: after-frame
+          basis: >-
+            Tours Mame 1922, printed pp. 205-207, PDF pp. 319-321, and Bonn, printed pp.
+            206-209, PDF pp. 310-313. After the altars are stripped, the clergy meet at
+            a suitable hour for the washing of feet.
+        incipit: Si ego, Dominus et Magister vester
+        source: mixed
+        consultation_page: 312
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 13, verse: 14}
+            end: {chapter: 13, verse: 14}
+          ref: John 13:14
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 48, verse: 2}
+            end: {chapter: 48, verse: 2}
+          ref: Psalm 48:2
+        text: |-
+          Si ego, Dominus et Magister vester, lavi vobis pedes: quanto magis debetis alter alterius lavare pedes?
+
+          Audite haec, omnes gentes: auribus percipite, qui habitatis orbem. Si ego, Dominus.
+        text_structure:
+          text_sha256: c9493def05cf4946bc36930ee6a5a5ebe0a9e910da8e6267cee3f305ff0c56d7
+          checked: Tours 1922 PDF p. 320 and Bonn PDF p. 312, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Si ego, Dominus"}
+          - {offset: 105, opens: "Audite haec, omnes"}
+      - name: Mandatum Antiphon 6
+        ordinary_disposition:
+          kind: unplaced
+          group: mandatum
+          region: after-frame
+          basis: >-
+            Tours Mame 1922, printed pp. 205-207, PDF pp. 319-321, and Bonn, printed pp.
+            206-209, PDF pp. 310-313. After the altars are stripped, the clergy meet at
+            a suitable hour for the washing of feet.
+        incipit: In hoc cognoscent omnes
+        source: mixed
+        consultation_page: 312
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 13, verse: 35}
+            end: {chapter: 13, verse: 35}
+          ref: John 13:35
+        text: |-
+          In hoc cognoscent omnes, quia discipuli mei estis, si dilectionem habueritis ad invicem.
+
+          ℣. Dixit Jesus discipulis suis. In hoc cognoscent.
+        text_structure:
+          text_sha256: 0295562db9d8baf3c2497e00c9d73f8c22edb7080c35f4e3afa744f70895b951
+          checked: Tours 1922 PDF p. 320 and Bonn PDF p. 312, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "In hoc cognoscent"}
+          - {offset: 90, opens: "℣. Dixit Jesus"}
+      - name: Mandatum Antiphon 7
+        ordinary_disposition:
+          kind: unplaced
+          group: mandatum
+          region: after-frame
+          basis: >-
+            Tours Mame 1922, printed pp. 205-207, PDF pp. 319-321, and Bonn, printed pp.
+            206-209, PDF pp. 310-313. After the altars are stripped, the clergy meet at
+            a suitable hour for the washing of feet.
+        incipit: Maneant in vobis fides, spes, caritas
+        source: mixed
+        consultation_page: 312
+        verses:
+        - book: 1 Corinthians
+          ranges:
+          - begin: {chapter: 13, verse: 13}
+            end: {chapter: 13, verse: 13}
+          ref: 1 Corinthians 13:13
+        text: |-
+          Maneant in vobis fides, spes, caritas, tria haec: major autem horum est caritas.
+
+          ℣. Nunc autem manent fides, spes, caritas, tria haec: major horum est caritas. Maneant in vobis.
+        text_structure:
+          text_sha256: b6a69a3eb3c78999f97f48a50f74bd1e5ab1d31dc0e674a967d1ab79a5239fb5
+          checked: Tours 1922 PDF p. 320 and Bonn PDF p. 312, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Maneant in vobis"}
+          - {offset: 82, opens: "℣. Nunc autem"}
+      - name: Mandatum Antiphon 8
+        ordinary_disposition:
+          kind: unplaced
+          group: mandatum
+          region: after-frame
+          basis: >-
+            Tours Mame 1922, printed pp. 205-207, PDF pp. 319-321, and Bonn, printed pp.
+            206-209, PDF pp. 310-313. After the altars are stripped, the clergy meet at
+            a suitable hour for the washing of feet.
+        incipit: Benedicta sit sancta Trinitas
+        source: mixed
+        consultation_page: 312
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 83, verse: 2}
+            end: {chapter: 83, verse: 3}
+          ref: Psalm 83:2-3
+        text: |-
+          Benedicta sit sancta Trinitas atque indivisa Unitas: confitebimur ei, quia fecit nobiscum misericordiam suam.
+
+          ℣. Benedicamus Patrem, et Filium, cum Sancto Spiritu.
+
+          Quam dilecta tabernacula tua, Domine virtutum! concupiscit, et deficit anima mea in atria Domini. Benedicta sit.
+        text_structure:
+          text_sha256: cecfecaf01fbc84fa571573443d99aab32919e8bb90c5f63af32bea23f1dce05
+          checked: Tours 1922 PDF p. 320 and Bonn PDF p. 312, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Benedicta sit sancta"}
+          - {offset: 111, opens: "℣. Benedicamus Patrem,"}
+          - {offset: 166, opens: "Quam dilecta tabernacula"}
+      - name: Mandatum Antiphon 9
+        ordinary_disposition:
+          kind: unplaced
+          group: mandatum
+          region: after-frame
+          basis: >-
+            Tours Mame 1922, printed pp. 205-207, PDF pp. 319-321, and Bonn, printed pp.
+            206-209, PDF pp. 310-313. After the altars are stripped, the clergy meet at
+            a suitable hour for the washing of feet.
+        incipit: Ubi caritas et amor
+        source: composed
+        consultation_page: 312
+        text: |-
+          Ubi caritas et amor, Deus ibi est.
+
+          ℣. Congregavit nos in unum Christi amor. ℣. Exsultemus et in ipso jucundemur. ℣. Timeamus et amemus Deum vivum. ℣. Et ex corde diligamus nos sincero.
+
+          Et repetitur Antiphona. Ubi caritas et amor, Deus ibi est.
+
+          ℣. Simul ergo cum in unum congregamur: ℣. Ne nos mente dividamur, caveamus. ℣. Cessent jurgia maligna, cessent lites. ℣. Et in medio nostri sit Christus Deus.
+
+          Et repetitur Antiphona. Ubi caritas et amor, Deus ibi est.
+
+          ℣. Simul quoque cum Beatis videamus ℣. Glorianter vultum tuum, Christe Deus: ℣. Gaudium, quod est immensum atque probum. ℣. Saecula per infinita saeculorum. Amen.
+        text_structure:
+          text_sha256: 46b022ddd72a86bc5b4ef6453464cae58c4f92b885c4fa9448c205fc88aa69b5
+          checked: Tours 1922 PDF p. 320-321 and Bonn PDF p. 312, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Ubi caritas et"}
+          - {offset: 36, opens: "℣. Congregavit nos"}
+          - {offset: 187, opens: "Et repetitur Antiphona."}
+          - {offset: 247, opens: "℣. Simul ergo"}
+          - {offset: 407, opens: "Et repetitur Antiphona."}
+          - {offset: 467, opens: "℣. Simul quoque"}
+          actions:
+          - {kind: "rubric", offset: 187, text: "Et repetitur Antiphona."}
+          - {kind: "rubric", offset: 407, text: "Et repetitur Antiphona."}
+      - name: Prayer of the Mandatum
+        ordinary_disposition:
+          kind: unplaced
+          group: mandatum
+          region: after-frame
+          basis: >-
+            Tours Mame 1922, printed pp. 205-207, PDF pp. 319-321, and Bonn, printed pp.
+            206-209, PDF pp. 310-313. After the altars are stripped, the clergy meet at
+            a suitable hour for the washing of feet.
+        incipit: Adesto, Domine, quaesumus
+        source: composed
+        consultation_page: 312
+        notes: >-
+          The priest has washed and dried his hands. He puts on his cope again and says
+          this with his head uncovered.
+        text: |-
+          Pater noster, secreto.
+
+          ℣. Et ne nos inducas in tentationem. ℟. Sed libera nos a malo. ℣. Tu mandasti mandata tua, Domine. ℟. Custodiri nimis. ℣. Tu lavasti pedes discipulorum tuorum. ℟. Opera manuum tuarum ne despicias. ℣. Domine, exaudi orationem meam. ℟. Et clamor meus ad te veniat. ℣. Dominus vobiscum. ℟. Et cum spiritu tuo.
+
+          Oremus. Adesto, Domine, quaesumus, officio servitutis nostrae: et quia tu discipulis tuis pedes lavare dignatus es, ne despicias opera manuum tuarum, quae nobis retinenda mandasti: ut, sicut hic nobis et a nobis exteriora abluuntur inquinamenta; sic a te omnium nostrum interiora laventur peccata. Quod ipse praestare digneris, qui vivis et regnas Deus: per omnia saecula saeculorum. ℟. Amen.
+        text_structure:
+          text_sha256: 6bc91f329e24647d720f118e947ea422fedc784ce0d8c6ec8e3687fe88ba0416
+          checked: Tours 1922 PDF p. 321 and Bonn PDF p. 312-313, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Pater noster, secreto."}
+          - {offset: 24, opens: "℣. Et ne"}
+          - {offset: 332, opens: "Oremus. Adesto, Domine,"}
+          actions:
+          - {kind: "rubric", offset: 14, text: "secreto."}
 
     - key: good-friday
       name: Feria VI in Parasceve
