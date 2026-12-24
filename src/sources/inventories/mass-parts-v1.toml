@@ -21969,3 +21969,58 @@ steps = [
   { at = "maronite/2005.anaphoras" },
   { at = "malabar/2018.anaphora" },
 ]
+
+[[stories]]
+id = "people-peace"
+title = "Do the people share in the kiss of peace?"
+one_sentence = "In the second century all gave it to one another; in 1502 a server carried it to them on a small plate; the directions of 1570 that we compared no longer name the people, and since 1969 all may share a sign of peace again."
+certainty = "Each step is read in a book or in a writer of the time. Four chapters of the directions of 1570 were compared, not the whole Missal, and what people really did after 1570 is not shown."
+theme = "peace"
+steps = [
+  { at = "roman/150.rubrics" },
+  { at = "roman/1502.communion", says = "The server brings" },
+  { at = "roman/1570.communion", says = "The directions we compared" },
+  { at = "local-forms/1583.peace" },
+  { at = "roman/1969.communion", says = "All may be invited" },
+]
+
+[[stories]]
+id = "kneel-or-bow"
+title = "Kneel, or stand and bow?"
+one_sentence = "Cistercians in 1437 and Carmelites in 1587 were told to kneel at the consecration, and later so were the Copts; the Syriac bishops of 1888 kept to a deep bow, and the people of Pittsburgh have stood again since 2007."
+certainty = "Each step is a rule in a book or an act of bishops. How far people followed it is not shown."
+theme = "gestures"
+steps = [
+  { at = "cistercian/1437.raising" },
+  { at = "roman/1502.rubrics", says = "At a read Mass" },
+  { at = "carmelite/1574.raising" },
+  { at = "carmelite/1587.raising" },
+  { at = "syriac/1888.institution" },
+  { at = "coptic/cairo.directions", says = "The people are to kneel" },
+  { at = "cistercian/1971.rubrics" },
+  { at = "pittsburgh/2007.directions", says = "The people are no longer" },
+]
+
+[[stories]]
+id = "peoples-gifts"
+title = "The people bring their gifts"
+one_sentence = "Bishops of Gaul in 585 told every man and woman to bring bread and wine; in 1502 those who wished still came to the altar with gifts; in Congo since 1988 people bring them in the rhythm of a song."
+certainty = "Each step is told by a law or a book of that place. The three customs did not grow out of one another as far as is known."
+theme = "gifts"
+steps = [
+  { at = "gaul/585.gifts" },
+  { at = "mozarabic/636.names" },
+  { at = "roman/1502.offertory" },
+  { at = "zaire/1988.gifts" },
+]
+
+[[stories]]
+id = "dry-mass"
+title = "A Mass without the consecration"
+one_sentence = "In 1502 a “dry Mass” was said for the people on ships and before the sick; a council in Mexico in 1555 forbade it in villages without a priest."
+certainty = "Both are read in the sources. That the custom of the villages came from the ships is not said anywhere."
+theme = "consecration"
+steps = [
+  { at = "roman/1502.canon", says = "On ships" },
+  { at = "local-forms/1555.people", says = "In some villages" },
+]
