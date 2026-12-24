@@ -83,7 +83,7 @@ const document = {
   createTextNode(value) { return new Node('#text', '', String(value)); }
 };
 const T = { el(tag, className, value) { return new Node(tag, className, value); },
-  titleText(row) { return row.name || row; },
+  titleText(row) { return row.name || row; }, rulePlace(value) { return String(value || ""); }, plainNote(value) { return String(value || ""); },
   nameNode(name) { return new Node('#text', '', name); },
   titleNode(tag, row, className) { return new Node(tag, className, T.titleText(row)); } };
 const window = {TriptychSourceChoiceControls: require('./src/web/browser/liturgy/source-choice-controls.js')};
@@ -375,7 +375,7 @@ class DayReaderIntegrationTests(unittest.TestCase):
             "readerShell.setContents([",
             "focus: { kind: 'day-choice-result' }",
             "(branch || reading).querySelector('[data-unresolved-choice], [data-semantic-event-id]')",
-            "['Mass form', state.form ||",
+            "['Form', form && window.TriptychSourceChoiceControls.dayFormLabel(form)]",
         ):
             self.assertIn(token, source)
         self.assertIn(

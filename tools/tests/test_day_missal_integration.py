@@ -31,10 +31,8 @@ class DayMissalIntegrationTests(unittest.TestCase):
         source = text(JS)
         for token in (
             "return runtime.structure && T.recensionContext(",
-            "['Historical boundary — stands before', recension && recension.boundaryLabel]",
-            "['Proper recension basis', recension && recension.coverageBasis]",
-            "['Proper text source', recension && recension.textSource]",
-            "['Inheritance basis', recension && recension.inheritanceBasis]",
+            "return [recension && recension.notice, text]",
+            "['Texts taken from', recension && recension.textSource]",
         ):
             self.assertIn(token, source)
 

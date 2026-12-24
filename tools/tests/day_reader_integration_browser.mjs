@@ -1009,7 +1009,7 @@ async function copiedProper(cdp, name) {
   })()`);
 }
 
-const HIDDEN_LABELS = /Verse \d|Versicle\.|Response\.|Rubric:|Composed text|Missal text|Bible text|Set from the Bible/;
+const HIDDEN_LABELS = /Verse \d|Versicle\.|Response\.|Rubric:|Prayer · |Missal text|Bible text|Set from the Bible/;
 
 function assertCopied(row, label) {
   assert.ok(row && row.copied === true, label + ' copy command: ' + JSON.stringify(row));
@@ -1075,9 +1075,7 @@ function assertMixedClaims(value, label) {
       assert.deepEqual(row.claims, [], where);
     }
   }
-  assert.doesNotMatch(value.notice, /Bible reconstructions/, label + ' notice: ' + value.notice);
-  assert.match(value.notice, new RegExp(mixed.length + ' cited Bible passages beside Missal texts'),
-    label + ' notice: ' + value.notice);
+  assert.doesNotMatch(value.notice, /taken from the chosen Bible/, label + ' notice: ' + value.notice);
 }
 
 async function claimsSurvivePrint(cdp) {
@@ -1548,10 +1546,10 @@ async function runAssertions(cdp, base) {
     // Availability does not establish exact target wording or liturgical
     // Scripture fragments; C1 keeps that qualification visible.
     assert.equal(value.noticeHidden, false);
-    assert.match(value.notice, /represented texts/);
+    assert.match(value.notice, /texts proper to this Mass are here in Latin/);
     assert.equal(/Not all of it is this Missal’s own wording/.test(value.notice),
       await latinExactIncomplete(cdp, 'roman-1962'), value.notice);
-    assert.match(value.notice, /Bible reconstructions/);
+    assert.match(value.notice, /taken from the chosen Bible, not from the Missal/);
     assert.equal(value.events.length, 10);
     assert.deepEqual(value.actions.map(row => row.replace(/\s+/g, ' ')),
       ['Date', 'Contents', 'Mode Read', 'Study']);
@@ -1649,7 +1647,7 @@ async function runAssertions(cdp, base) {
       completeness: dayReaderDebug.semantic.coverage.map(row => row.completeness)
     })`);
     assert.equal(value.hidden, false);
-    assert.match(value.notice, /Some appointed text is not held in this repository/i);
+    assert.match(value.notice, /Some texts of this Mass are not here/);
     assert.ok(value.completeness.includes('partial'));
   });
 
@@ -2168,7 +2166,7 @@ async function runAssertions(cdp, base) {
     assert.equal(await evaluate(cdp, 'dayReaderDebug.outcome'), 'ready');
     assert.match(await evaluate(cdp,
       'document.querySelector("#coverage-notice").textContent'),
-      /Some appointed text is not held in this repository/i);
+      /Some texts of this Mass are not here/);
     await navigateCandidate(cdp, base, STATES.ashBeforeFrame);
     const ash = await evaluate(cdp, `(() => {
       const events = dayReaderDebug.semantic.events;
@@ -2256,7 +2254,7 @@ async function runAssertions(cdp, base) {
       assert.equal(state.requestedMode, 'read');
       assert.equal(await evaluate(cdp, 'document.querySelector("#coverage-notice").hidden'), false);
       assert.match(await evaluate(cdp,
-        'document.querySelector("#coverage-notice").textContent'), /Latin Propers: 3\/3 represented texts.*Bible reconstructions/i);
+        'document.querySelector("#coverage-notice").textContent'), /All 3 texts proper to this Mass are here in Latin.*taken from the chosen Bible/);
     } finally {
       await cdp.send('Page.removeScriptToEvaluateOnNewDocument', {
         identifier: fixedClock.identifier
@@ -2764,7 +2762,7 @@ async function runAssertions(cdp, base) {
     }
   });
 
-  await test('C2 G11: pre-1955 Day states the inherited, uncollated recension caveat on screen, in Details and in print', async () => {
+  await test('C2 G11: pre-1955 Day states that the texts are the 1962 ones, not compared with this missal, on screen, in Details and in print', async () => {
     await navigateCandidate(cdp, base, STATES.pentecostPre1955);
     const value = await evaluate(cdp, `(async () => {
       const idx = await window.Triptych.loadJSON('structure/propers/index.json');
@@ -2779,11 +2777,7 @@ async function runAssertions(cdp, base) {
     })()`);
     assert.ok(value.coverage && value.coverage.inheritance, 'pre-1955 structure carries recension coverage');
     assert.equal(value.hidden, false);
-    assert.ok(value.notice.startsWith('This edition surface is a ' + value.coverage.status + ' finding aid'),
-      value.notice);
-    assert.match(value.notice, new RegExp('Proper wording coverage is ' + value.coverage.domains.propers.state + '\\.'));
-    assert.match(value.notice, new RegExp('Inherited material from Roman Missal, 1962 typical edition remains ' +
-      value.coverage.inheritance.status + '\\.'));
+    assert.match(value.notice, /^This Mass is given as in the .*1962.*Its wording has not been fully compared with this missal\./);
     assert.ok(value.notes.length > 0);
     assert.ok(value.notes.every(row => row.text !== 'Latin text unavailable'), JSON.stringify(value.notes));
     assert.ok(value.notes.filter(row => /unavailable/.test(row.text)).every(row => row.typed), JSON.stringify(value.notes));
@@ -2797,10 +2791,8 @@ async function runAssertions(cdp, base) {
       await cdp.send('Emulation.setEmulatedMedia', { media: '' });
     }
     const details = await detailsText(cdp);
-    assert.match(details, /RECENSION COVERAGE|Recension coverage/);
-    assert.match(details, /Proper text source[\s\S]*Roman Missal, 1962 typical edition · inherited/i);
-    assert.match(details, /Inheritance basis/i);
-    assert.match(details, /remains uncollated|remains inherited/);
+    assert.match(details, /Texts taken from[\s\S]*Roman Missal, 1962 typical edition/i);
+    assert.doesNotMatch(details, /recension|inheritance|uncollated/i);
   });
 
   await test('C2 G12: every absent Proper body states each typed reason', async () => {

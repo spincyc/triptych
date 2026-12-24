@@ -903,7 +903,7 @@ async function testTranslationWitnesses(cdp, base) {
   assert.equal(dolorsOrations.outcome, 'ready', JSON.stringify(dolorsOrations.error));
   assert.deepEqual(dolorsOrations.witnessChoices, []);
   assert.equal(dolorsOrations.englishComposed, 6);
-  assert.match(dolorsOrations.coverageNotice, /6\/11 uses available from the selected witness/);
+  assert.match(dolorsOrations.coverageNotice, /6 of 11 texts proper to this Mass are here in English, in the version you chose/);
   const sequence = await evaluate(cdp,
     `(dayReaderDebug.semantic.events || []).find(row => row.editionSlotLabel === 'Sequence').selected`);
   assert.equal(sequence.reason, 'absent-in-witness');
@@ -914,7 +914,7 @@ async function testTranslationWitnesses(cdp, base) {
   assert.equal(study.outcome, 'ready', JSON.stringify(study.error));
   assert.deepEqual(study.witnessChoices, []);
   assert.equal(study.englishComposed, 1);
-  assert.match(study.coverageNotice, /1\/11 uses available from the selected witness/);
+  assert.match(study.coverageNotice, /1 of 11 texts proper to this Mass is here in English, in the version you chose/);
   const studyBodies = await evaluate(cdp,
     `(dayReaderDebug.semantic.events || []).filter(row => row.selected?.kind === 'composed' && row.selected.language === 'en' && !row.selected.missing).map(row => [row.editionSlotLabel, row.selected.sourceId, row.selected.rights])`);
   assert.deepEqual(studyBodies, ['Alleluia']
@@ -953,7 +953,7 @@ async function testTranslationWitnesses(cdp, base) {
     .map((node) => node.name?.value).filter(Boolean);
   for (const [name, count] of [['Lyra Catholica', 1], ['Cummiskey', 3],
       ['Lasance & Walsh (1945/55)', 2], ['1946 Benziger', 1], ['Hymns A&M', 1], ['Triptych Study English', 2]]) {
-    assert.ok(witnessButtonNames.some(label => label.includes(name) && label.includes(count + ' of 9 uses')),
+    assert.ok(witnessButtonNames.some(label => label.includes(name) && label.includes(count + ' of 9 texts')),
       'Missing accessible witness and count: ' + name + ' in ' + JSON.stringify(witnessButtonNames));
   }
   await click(cdp, `#workspace-witness-popover [data-translation-witness="${editionWitness}"]`);
@@ -971,7 +971,7 @@ async function testTranslationWitnesses(cdp, base) {
   assert.equal(selectedNotes.filter(text =>
     /The chosen book does not have this text in English/.test(text)).length, 8);
   assert.ok(!selectedNotes.some(text => /No English or Latin body is held here/.test(text)));
-  assert.match(selected.coverageNotice, /1\/9 uses available from the selected witness/);
+  assert.match(selected.coverageNotice, /1 of 9 texts proper to this Mass is here in English, in the version you chose/);
 
   for (const [witness, roles] of Object.entries(allSoulsEnglishRoles)) {
     if (witness !== editionWitness) await navigate(cdp, base, allSouls + '&translation-witness=' + witness);
@@ -979,7 +979,7 @@ async function testTranslationWitnesses(cdp, base) {
     assert.equal(choice.outcome, 'ready', JSON.stringify(choice.error));
     assert.equal(choice.englishComposed, roles.length);
     assert.equal(choice.absentInWitness, 9 - roles.length);
-    assert.ok(choice.coverageNotice.includes(roles.length + '/9 uses available from the selected witness'));
+    assert.ok(choice.coverageNotice.includes(roles.length + ' of 9 texts proper to this Mass'));
     const heldRoles = await evaluate(cdp, `dayReaderDebug.semantic.events.filter(row =>
       row.selected?.kind === 'composed' && row.selected.language === 'en' && !row.selected.missing
     ).map(row => row.editionSlotLabel)`);

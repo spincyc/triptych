@@ -2300,7 +2300,7 @@ window.Triptych = (function () {
         : entry.available_targets >= entry.targets ? ''
           : ' — ' + entry.available_targets + ' de ' + entry.targets + ' textos disponibles');
     return languageName(entry.lang) + (!Number.isInteger(entry.targets)
-      ? ''
+      ? ' — texts not counted'
       : entry.targets === 0 ? ' — no texts'
         : entry.available_targets >= entry.targets ? ''
           : ' — ' + entry.available_targets + ' of ' + entry.targets + ' texts');
