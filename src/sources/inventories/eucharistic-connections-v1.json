@@ -633,6 +633,28 @@
       "certainty": "Mostly the judgement of one scholar, Charles de Clercq. The Syrian acts themselves cite the Maronite synod.",
       "what_would_change_our_mind": "A comparison of the acts, rule by rule.",
       "note": "The step to the Melkites is only possible. What travelled were rules, not prayers."
+    },
+    {
+      "id": "ot-chain-teutonic",
+      "title": "From Jerusalem through the Dominicans to the Teutonic Missal",
+      "one_sentence": "The Teutonic Order began with the use of the Holy Sepulchre, took the Dominican one in 1244, reworked it by 1257, and printed its own Missal about 1499.",
+      "links": [
+        "ot-jerusalem-to-teutonic",
+        "ot-dominican-to-teutonic",
+        "ot-teutonic-to-1499"
+      ],
+      "certainty": "The first two steps stand in papal letters. The last one rests on the title of the Missal and on one prayer that it shares with the Dominicans.",
+      "what_would_change_our_mind": "A manuscript Missal of the Order from the fourteenth century that agrees with another church more than with the Dominicans."
+    },
+    {
+      "id": "ot-chain-all-souls",
+      "title": "All Souls’ Day goes out from Cluny",
+      "one_sentence": "Between 1024 and 1048 Abbot Odilo gave the dead a day of their own; other monks and then the whole Latin Church took it over.",
+      "links": [
+        "ot-all-souls-cluny-latin"
+      ],
+      "certainty": "Odilo’s statute was read. How the day spread is told by historians.",
+      "what_would_change_our_mind": "A dated calendar with 2 November as the day of all the dead from before 1024."
     }
   ],
   "parallels": [
@@ -2492,6 +2514,116 @@
             "roman": "Offerimus tibi Domine calicem salutaris"
           },
           "english": "Over the cup. Toledo, Seville and Narbonne: “We offer you, Lord, the cup of Christ your Son.” Tarragona and Rome: “We offer you, Lord, the cup of salvation.”"
+        }
+      ]
+    },
+    {
+      "id": "ot-par-end-of-mass",
+      "title": "The same prayers in Bamberg 1481 and Bursfelde 1518",
+      "relationship_ids": [
+        "ot-bamberg-bursfelde"
+      ],
+      "witnesses": [
+        {
+          "key": "bamberg",
+          "label": "Missal for Benedictines, Bamberg 1481",
+          "language": "la",
+          "locus": "scan images 261 and 302–304",
+          "source_id": "rel-benedictine-1481",
+          "read_from": "page image"
+        },
+        {
+          "key": "bursfelde",
+          "label": "Missal of the Bursfelde group, Hagenau 1518",
+          "language": "la",
+          "locus": "scan images 290 and 328–329",
+          "source_id": "rel-bsb-1518-book",
+          "read_from": "page image"
+        }
+      ],
+      "rows": [
+        {
+          "text": {
+            "bamberg": "Fiat hec commixtio vini et aque pariter salutare sacramentum",
+            "bursfelde": "Fiat hec commixtio vini et aque pariter salutare sacramentum"
+          },
+          "english": "May this mixing of wine and water together become a sacrament that saves"
+        },
+        {
+          "text": {
+            "bamberg": "Tuam crucem adoramus domine tuam gloriosam recolimus passionem miserere nostri qui passus es pro nobis",
+            "bursfelde": "Tuam crucem adoramus domine tuam gloriosam recolimus passionem miserere nostri qui passus es pro nobis"
+          },
+          "english": "We adore your cross, Lord, we recall your glorious passion; have mercy on us, you who suffered for us"
+        },
+        {
+          "text": {
+            "bamberg": "Deus propicius esto michi peccatori",
+            "bursfelde": "Deus propicius esto mihi peccatori"
+          },
+          "english": "God, be merciful to me, a sinner"
+        },
+        {
+          "text": {
+            "bamberg": "Celesti benedictione benedicat nos omnipotens pater et filius et spiritus sanctus",
+            "bursfelde": "Celesti benedictione benedicat nos omnipotens pater et filius et spiritus sanctus"
+          },
+          "english": "With heavenly blessing may the almighty Father bless us, and the Son and the Holy Spirit"
+        }
+      ]
+    },
+    {
+      "id": "ot-par-gloria",
+      "title": "Words about Mary in the Gloria",
+      "relationship_ids": [
+        "ot-gloria-of-mary"
+      ],
+      "witnesses": [
+        {
+          "key": "hermits",
+          "label": "Missal of the Augustinian Hermits, 1491",
+          "language": "la",
+          "locus": "scan image 211",
+          "source_id": "rel-osa-1491-pages",
+          "read_from": "page image"
+        },
+        {
+          "key": "teutonic",
+          "label": "Missal of the Teutonic Order, about 1499",
+          "language": "la",
+          "locus": "leaf CXXXIV verso, scan image 303",
+          "source_id": "rel-teutonic-1499-pages",
+          "read_from": "page image"
+        }
+      ],
+      "rows": [
+        {
+          "text": {
+            "hermits": "Ad marie gloriam",
+            "teutonic": "Ad marie gloriam"
+          },
+          "english": "to the glory of Mary"
+        },
+        {
+          "text": {
+            "hermits": "Quoniam tu solus sanctus Mariam sanctificans",
+            "teutonic": "Quoniam tu solus sanctus Mariam sanctificans"
+          },
+          "english": "For you alone are holy, making Mary holy"
+        },
+        {
+          "text": {
+            "hermits": "Tu solus dominus Mariam gubernans",
+            "teutonic": "Tu solus dominus Mariam gubernans"
+          },
+          "english": "you alone are Lord, ruling Mary"
+        },
+        {
+          "text": {
+            "hermits": "Tu solus altissimus mariam coronans",
+            "teutonic": "Tu solus altissimus Mariam coronans"
+          },
+          "english": "you alone are most high, crowning Mary"
         }
       ]
     }

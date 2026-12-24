@@ -14852,14 +14852,19 @@ id = "benedictine"
 title = "Benedictine"
 called = "the Mass of the Benedictines"
 group = "Religious orders"
-about = "The Mass in monasteries that follow the Rule of Saint Benedict. There was no single Benedictine Mass: groups of monasteries had their own books."
+about = "The Mass in monasteries that follow the Rule of Saint Benedict, from the Rule to our time. There was no single Benedictine Mass: Cluny, the Bursfelde group, Monte Cassino and others had their own customs and books."
 open = "1580.opening"
-traditions = ["benedictine-monastic"]
+traditions = ["benedictine-monastic", "cluniac-round3", "bursfelde-observance", "ocso-round2"]
 
 [[uses.parts]]
 id = "opening"
 name = "Confession"
 group = "Opening"
+
+[[uses.parts]]
+id = "bread"
+name = "The bread for the altar"
+group = "Offering"
 
 [[uses.parts]]
 id = "cup"
@@ -14873,9 +14878,44 @@ original = "Offertory"
 group = "Offering"
 
 [[uses.parts]]
+id = "peace"
+name = "Kiss of peace"
+group = "Communion"
+
+[[uses.parts]]
 id = "communion"
 name = "Prayers at Communion"
 group = "Communion"
+
+[[uses.parts]]
+id = "receiving"
+name = "Who receives, and how"
+group = "Communion"
+
+[[uses.parts]]
+id = "end"
+name = "End of Mass"
+group = "Conclusion"
+
+[[uses.parts]]
+id = "masses"
+name = "How often Mass is said"
+group = "The whole book"
+
+[[uses.parts]]
+id = "dead"
+name = "Masses for the dead"
+group = "The whole book"
+
+[[uses.parts]]
+id = "prayers"
+name = "Prayers of the day"
+group = "The whole book"
+
+[[uses.parts]]
+id = "chant"
+name = "Songs of the Mass"
+group = "The whole book"
 
 [[uses.parts]]
 id = "calendar"
@@ -14885,6 +14925,26 @@ group = "The whole book"
 [[uses.parts]]
 id = "feasts"
 name = "Feasts and their Masses"
+group = "The whole book"
+
+[[uses.parts]]
+id = "altar"
+name = "The altar and its vessels"
+group = "The whole book"
+
+[[uses.parts]]
+id = "rubrics"
+name = "Directions and rules"
+group = "The whole book"
+
+[[uses.parts]]
+id = "language"
+name = "Language"
+group = "The whole book"
+
+[[uses.parts]]
+id = "book"
+name = "The altar book"
 group = "The whole book"
 
 # ---- Benedictine, 1580
@@ -14983,6 +15043,397 @@ pin = "d5a0be7a079e"
 transition = "central-orders-2026-12:benedictine-1765-1937-calendar"
 change = 1
 
+# ---- Benedictine, rule
+
+[[events]]
+use = "benedictine"
+id = "rule"
+title = "The Rule of Saint Benedict, sixth century"
+stages = ["orders-two-2026-12:rule-benedict"]
+
+# ---- Benedictine, 816
+
+[[events]]
+use = "benedictine"
+id = "816"
+title = "A letter about a model monastery"
+stages = ["orders-two-2026-12:reichenau-letter"]
+
+# ---- Benedictine, 1030
+
+[[events]]
+use = "benedictine"
+id = "1030"
+title = "All Souls’ Day at Cluny, between 1024 and 1048"
+stages = ["orders-two-2026-12:odilo-all-souls"]
+
+# ---- Benedictine, 1080
+
+[[events]]
+use = "benedictine"
+id = "1080"
+title = "The customs of Cluny, 1079–1087"
+stages = ["orders-two-2026-12:ulrich-cluny"]
+
+# ---- Benedictine, 1140
+
+[[events]]
+use = "benedictine"
+id = "1140"
+title = "The statutes of Abbot Peter of Cluny"
+stages = ["orders-two-2026-12:peter-statutes"]
+
+# ---- Benedictine, 1270
+
+[[events]]
+use = "benedictine"
+id = "1270"
+title = "Abbot Bernard of Monte Cassino"
+stages = ["orders-two-2026-12:cassino-peace"]
+
+# ---- Benedictine, 1340
+
+[[events]]
+use = "benedictine"
+id = "1340"
+title = "Pope Benedict XII and the monks"
+stages = ["orders-two-2026-12:benedict12-priests"]
+
+# ---- Benedictine, 1481
+
+[[events]]
+use = "benedictine"
+id = "1481"
+title = "The Missal of Bamberg for monks"
+stages = ["western-uses-orders-2026-11:benedictine-1481-usuarium469"]
+
+# ---- Benedictine, 1493
+
+[[events]]
+use = "benedictine"
+id = "1493"
+title = "A printed Missal of Cluny"
+stages = ["residual-orders-round3:cluny-1493"]
+
+# ---- Benedictine, 1518
+
+[[events]]
+use = "benedictine"
+id = "1518"
+title = "The Missal of the Bursfelde monasteries"
+stages = ["bursfelde:1518"]
+
+# ---- Benedictine, 1781
+
+[[events]]
+use = "benedictine"
+id = "1781"
+title = "The Missal of Saint-Vanne"
+stages = ["orders-two-2026-12:vanne-1781"]
+
+# ---- Benedictine, 1965
+
+[[events]]
+use = "benedictine"
+id = "1965"
+title = "New rules after the Council"
+stages = ["orders-two-2026-12:monastic-1965"]
+
+# ---- Benedictine, 1974
+
+[[events]]
+use = "benedictine"
+id = "1974"
+title = "Own Masses for all Benedictines"
+stages = ["western-orders-2026-12:benedictine-1974-1975-confederation-proper"]
+
+# ---- Benedictine, 1975
+
+[[events]]
+use = "benedictine"
+id = "1975"
+title = "Own Masses of the Trappists"
+stages = ["ocso-next:proper1975"]
+
+[[changes]]
+use = "benedictine"
+part = "receiving"
+state = "first"
+says = "Monks go to the kiss of peace and to Communion in the order in which they entered the monastery. Age makes no difference."
+pin = "5a011f821107"
+transition = "orders-two-2026-12:innocent-to-rule"
+change = 0
+
+[[changes]]
+use = "benedictine"
+part = "masses"
+state = "first"
+says = "A priest who joins the monastery may give blessings and say Mass, but only if the abbot tells him to."
+pin = "718189bc6bc3"
+transition = "orders-two-2026-12:innocent-to-rule"
+change = 1
+
+[[changes]]
+use = "benedictine"
+part = "bread"
+state = "first"
+says = "Six brothers, named on a list each day, bring the offering for Mass. The list begins with the abbot."
+pin = "da4134d1b3f8"
+transition = "orders-two-2026-12:rule-to-reichenau"
+change = 0
+
+[[changes]]
+use = "benedictine"
+part = "receiving"
+state = "rubric"
+says = "On Sundays all monks go to the kiss of peace and to Communion. The abbot has to find out why anyone stays away."
+pin = "c8ff448da000"
+transition = "orders-two-2026-12:rule-to-reichenau"
+change = 1
+
+[[changes]]
+use = "benedictine"
+part = "dead"
+state = "first"
+says = "Each morning a public Mass is said for the dead, and all monks bring an offering to it."
+pin = "b30644d47382"
+transition = "orders-two-2026-12:rule-to-reichenau"
+change = 2
+
+[[changes]]
+use = "benedictine"
+part = "dead"
+state = "added"
+says = "Abbot Odilo of Cluny sets 2 November apart for all the dead, not only those of the house. All brothers offer Mass, and twelve poor people are fed. From Cluny the day spread to other monks."
+pin = "d9a64ab53417"
+transition = "orders-two-2026-12:reichenau-to-odilo"
+change = 0
+
+[[changes]]
+use = "benedictine"
+part = "receiving"
+state = "rubric"
+says = "Monks of Cluny may receive every day if they wish. The priest dips each host in the cup before he gives it. A dish is held under the mouth, so that nothing is lost."
+pin = "68d0241bce1d"
+transition = "orders-two-2026-12:concordia-to-ulrich"
+change = 0
+
+[[changes]]
+use = "benedictine"
+part = "cup"
+state = "first"
+says = "At the high Mass of Cluny the brothers bring their offering one by one. Then the deacon pours a little water into the wine."
+pin = "077abdf74c09"
+transition = "orders-two-2026-12:concordia-to-ulrich"
+change = 1
+
+[[changes]]
+use = "benedictine"
+part = "peace"
+state = "rubric"
+says = "At Cluny the kiss of peace goes on weekdays to one half of the choir for three days, then to the other half. On Sundays all receive it."
+pin = "85aa098d2f21"
+transition = "orders-two-2026-12:concordia-to-ulrich"
+change = 2
+
+[[changes]]
+use = "benedictine"
+part = "altar"
+state = "first"
+says = "A golden dove hangs over the altar of Cluny. In it lie four hosts for the sick, and the deacon changes them every Sunday."
+pin = "0eca7236e0b6"
+transition = "orders-two-2026-12:concordia-to-ulrich"
+change = 3
+
+[[changes]]
+use = "benedictine"
+part = "masses"
+state = "first"
+says = "Two Masses are sung at Cluny every day. Other priests may say a quiet Mass of their own as soon as it is light."
+pin = "9432487f4097"
+transition = "orders-two-2026-12:odilo-to-ulrich"
+change = 0
+
+[[changes]]
+use = "benedictine"
+part = "dead"
+state = "rubric"
+says = "On ordinary days one of the two sung Masses at Cluny is for the dead. It may have up to ten prayers, among them one for the kings of Spain and one for the queen and for women friends of the house."
+pin = "d860ff655810"
+transition = "orders-two-2026-12:odilo-to-ulrich"
+change = 1
+
+[[changes]]
+use = "benedictine"
+part = "bread"
+state = "first"
+says = "At Cluny the grain for the altar bread is picked one by one and washed. The miller wears white, and the mill is hung with curtains. The hosts are baked in an iron with letters, while psalms are sung."
+pin = "a2864cee71d8"
+transition = "orders-two-2026-12:odilo-to-ulrich"
+change = 2
+
+[[changes]]
+use = "benedictine"
+part = "rubrics"
+state = "rubric"
+says = "On Sundays monks of Cluny are to kneel only at a few moments. Two of them are at Mass: at the words “and was made man” in the Creed, and before Communion."
+pin = "e3e1a5d1fa41"
+transition = "orders-two-2026-12:ulrich-to-peter"
+change = 0
+
+[[changes]]
+use = "benedictine"
+part = "masses"
+state = "rubric"
+says = "While the monks of Cluny sing the high Mass, no one may say another Mass in the house. So many had done this that scarcely a quarter of the monks came to the high Mass."
+pin = "3bb9ce755731"
+transition = "orders-two-2026-12:ulrich-to-peter"
+change = 1
+
+[[changes]]
+use = "benedictine"
+part = "feasts"
+state = "added"
+says = "All houses of Cluny are to keep the Transfiguration of Christ, the day when his face shone on the mountain. Many churches kept it already, says the statute."
+pin = "c951f6aa738d"
+transition = "orders-two-2026-12:ulrich-to-peter"
+change = 2
+
+[[changes]]
+use = "benedictine"
+part = "peace"
+state = "rubric"
+says = "At Monte Cassino all monks give each other the kiss of peace only at Christmas, Easter and Pentecost."
+pin = "a1c25ca29c2d"
+transition = "orders-two-2026-12:peter-to-cassino"
+change = 0
+
+[[changes]]
+use = "benedictine"
+part = "masses"
+state = "rubric"
+says = "Pope Benedict XII wants every monk who is a priest to say Mass two or three times a week. In 1303 a Paris abbey had asked for one Mass a month at least."
+pin = "3dbba38aba40"
+transition = "orders-two-2026-12:peter-to-benedict12"
+change = 0
+
+[[changes]]
+use = "benedictine"
+part = "book"
+state = "first"
+says = "Cluny has its own printed Missal in 1493. Library lists name later printings of 1510, 1717 and 1733."
+pin = "93689b899c86"
+transition = "orders-two-2026-12:peter-to-cluny-1493"
+change = 0
+
+[[changes]]
+use = "benedictine"
+part = "cup"
+state = "rubric"
+says = "The priest makes the cup ready before Mass begins. He says: “May this mixing of wine and water be a sacrament that saves.” At Cluny the deacon had done this in the middle of the Mass."
+pin = "df77dc0dca24"
+transition = "orders-two-2026-12:ulrich-to-1481"
+change = 0
+
+[[changes]]
+use = "benedictine"
+part = "opening"
+state = "first"
+says = "The priest confesses to God, to Mary, to all the saints and to “you, brother”. Then he kisses a cross marked on the altar and says: “We adore your cross, Lord.”"
+pin = "5afbe7cc9b0b"
+transition = "orders-two-2026-12:ulrich-to-1481"
+change = 1
+
+[[changes]]
+use = "benedictine"
+part = "communion"
+state = "first"
+says = "Before Communion the priest says one long prayer to Christ. Then he says three times “God, be merciful to me, a sinner” and once “Lord, I am not worthy”."
+pin = "e073fde5a7d1"
+transition = "orders-two-2026-12:ulrich-to-1481"
+change = 2
+
+[[changes]]
+use = "benedictine"
+part = "end"
+state = "first"
+says = "After Communion the priest says the hymn “Jesus, our redemption”. After the blessing he reads the start of John’s Gospel. Then he says the song of the three young men in the furnace."
+pin = "7549278237b6"
+transition = "orders-two-2026-12:ulrich-to-1481"
+change = 3
+
+[[changes]]
+use = "benedictine"
+part = "book"
+state = "rubric"
+says = "The Missal of Bursfelde, a group of reformed German monasteries, has the same words at the start of Mass, at Communion and at the end as the monks’ Missal printed at Bamberg in 1481."
+pin = "6c4cd63363ad"
+transition = "orders-two-2026-12:1481-to-bursfelde-1518"
+change = 0
+
+[[changes]]
+use = "benedictine"
+part = "chant"
+state = "replaced"
+says = "All songs of the Mass are taken from the Bible. The Benedictines of Saint-Vanne had this Missal printed at Nancy for their own houses."
+pin = "cf9096827ab5"
+transition = "orders-two-2026-12:1765-to-vanne"
+change = 0
+
+[[changes]]
+use = "benedictine"
+part = "prayers"
+state = "replaced"
+says = "The monks of Saint-Vanne take the prayers of the day from old Roman Mass books, from other rites and from good Missals of the time, says their preface."
+pin = "784564a8cf98"
+transition = "orders-two-2026-12:1765-to-vanne"
+change = 1
+
+[[changes]]
+use = "benedictine"
+part = "calendar"
+state = "first"
+says = "The calendar of Saint-Vanne prints beside each saint the year of the saint’s death."
+pin = "3bfdc849d85d"
+transition = "orders-two-2026-12:1765-to-vanne"
+change = 2
+
+[[changes]]
+use = "benedictine"
+part = "masses"
+state = "added"
+says = "From 15 April 1965 several priests may say one Mass together. By July the Benedictine abbey of Saint John in Minnesota did so every day."
+pin = "9b3e801a39ea"
+transition = "orders-two-2026-12:1937-to-1965"
+change = 0
+
+[[changes]]
+use = "benedictine"
+part = "language"
+state = "rubric"
+says = "From 6 February 1966 orders of priests with daily choir prayer, monks among them, keep Latin at the Mass of the community. The readings may be in the language of the people."
+pin = "2823b618a067"
+transition = "orders-two-2026-12:1937-to-1965"
+change = 1
+
+[[changes]]
+use = "benedictine"
+part = "feasts"
+state = "replaced"
+says = "Rome approves one calendar of saints for all Benedictines in 1972 and their own Latin Masses in 1974."
+pin = "8d543852e0d7"
+transition = "orders-two-2026-12:1937-to-1974"
+change = 0
+
+[[changes]]
+use = "benedictine"
+part = "feasts"
+state = "first"
+says = "Rome approves the Trappists’ own Latin Masses in 1975. Trappists are Cistercians of the stricter branch and live by the Rule of Saint Benedict."
+pin = "51d75e7328c1"
+transition = "orders-two-2026-12:cistercian-to-ocso-1975"
+change = 0
+
 # ============================================================================
 # Gilbertine
 # ============================================================================
@@ -14992,7 +15443,7 @@ id = "gilbertine"
 title = "Gilbertine"
 called = "the Mass of the Gilbertines"
 group = "Religious orders"
-about = "The Mass of the order that Gilbert of Sempringham founded in England in 1131. Its editor knew of only two of its Mass books, from the twelfth and thirteenth centuries."
+about = "The Mass of the order that Gilbert of Sempringham founded in England in 1131, with canons and nuns in double houses. Two of its Mass books and its rule book are known here."
 open = "1260.communion"
 traditions = ["gilbertine"]
 
@@ -15007,8 +15458,23 @@ name = "Prayers at Communion"
 group = "Communion"
 
 [[uses.parts]]
+id = "receiving"
+name = "Who receives, and how"
+group = "Communion"
+
+[[uses.parts]]
 id = "feasts"
 name = "Feasts and their Masses"
+group = "The whole book"
+
+[[uses.parts]]
+id = "altar"
+name = "The altar and its vessels"
+group = "The whole book"
+
+[[uses.parts]]
+id = "book"
+name = "The altar book"
 group = "The whole book"
 
 # ---- Gilbertine, 1230
@@ -15079,6 +15545,1032 @@ says = "In the prayer before Communion, “deliver me” becomes “deliver us�
 pin = "47523fe45e1c"
 transition = "central-orders-2026-12:gilbertine-communion"
 change = 2
+
+# ---- Gilbertine, 1190
+
+[[events]]
+use = "gilbertine"
+id = "1190"
+title = "The rule book of the order, after 1189"
+stages = ["orders-two-2026-12:gilbertine-institutes"]
+
+[[changes]]
+use = "gilbertine"
+part = "receiving"
+state = "first"
+says = "Canons who are not priests receive Communion every Sunday. Lay brothers and nuns receive eight times a year, among others at Christmas, Easter and Pentecost."
+pin = "a4b5808f258b"
+transition = "orders-two-2026-12:lincoln-to-institutes"
+change = 0
+
+[[changes]]
+use = "gilbertine"
+part = "receiving"
+state = "first"
+says = "Nuns receive Communion through a window. One of three older priests gives it, not the priest at the altar. Two nuns hold a white cloth under the chin of the one who receives."
+pin = "9c6c0ca6ac3f"
+transition = "orders-two-2026-12:lincoln-to-institutes"
+change = 1
+
+[[changes]]
+use = "gilbertine"
+part = "altar"
+state = "first"
+says = "Churches of the order have no needless carvings or pictures. Their crosses are of painted wood."
+pin = "b1455816ae2d"
+transition = "orders-two-2026-12:lincoln-to-institutes"
+change = 2
+
+# ============================================================================
+# Friars and Jesuits
+# ============================================================================
+
+[[uses]]
+id = "friars"
+title = "Friars and Jesuits"
+called = "the Mass of the friars and the Jesuits"
+group = "Religious orders"
+about = "Franciscans, Capuchins, Augustinian Hermits, Servites, Trinitarians, Mercedarians, Discalced Carmelites, Minims and Jesuits. They used the Roman Missal, some from the start, some later. What was their own were rules and feasts."
+open = "1529.masses"
+traditions = ["orders-two-2026-12:franciscans", "orders-two-2026-12:jesuits", "osa-hermits-round2", "servite-round2", "trinitarian-round2", "mercedarian-round2", "ocd-round3", "minim-round3"]
+
+[[uses.parts]]
+id = "gloria"
+name = "Gloria"
+group = "Opening"
+
+[[uses.parts]]
+id = "cup"
+name = "Preparing the cup"
+group = "Offering"
+
+[[uses.parts]]
+id = "raising"
+name = "During the Canon and the lifting of the host"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "receiving"
+name = "Who receives, and how often"
+group = "Communion"
+
+[[uses.parts]]
+id = "masses"
+name = "How often Mass is said"
+group = "The whole book"
+
+[[uses.parts]]
+id = "dead"
+name = "Masses for the dead and for benefactors"
+group = "The whole book"
+
+[[uses.parts]]
+id = "chant"
+name = "Songs of the Mass"
+group = "The whole book"
+
+[[uses.parts]]
+id = "feasts"
+name = "Feasts and their Masses"
+group = "The whole book"
+
+[[uses.parts]]
+id = "altar"
+name = "The altar and its vessels"
+group = "The whole book"
+
+[[uses.parts]]
+id = "book"
+name = "The altar book"
+group = "The whole book"
+
+# ---- Friars and Jesuits, 1220
+
+[[events]]
+use = "friars"
+id = "1220"
+title = "Letters of Francis of Assisi"
+stages = ["orders-two-2026-12:francis-letter"]
+
+# ---- Friars and Jesuits, 1250
+
+[[events]]
+use = "friars"
+id = "1250"
+title = "Franciscans: John of Parma"
+stages = ["orders-two-2026-12:john-parma"]
+
+# ---- Friars and Jesuits, 1260
+
+[[events]]
+use = "friars"
+id = "1260"
+title = "Franciscans: the statutes of Narbonne"
+stages = ["orders-two-2026-12:narbonne-1260"]
+
+# ---- Friars and Jesuits, 1269
+
+[[events]]
+use = "friars"
+id = "1269"
+title = "Franciscans: three chapters, 1263 to 1269"
+stages = ["orders-two-2026-12:chapters-1263-1269"]
+
+# ---- Friars and Jesuits, 1375
+
+[[events]]
+use = "friars"
+id = "1375"
+title = "Servites: a Missal of the fourteenth century"
+stages = ["other-orders:servite-medieval"]
+
+# ---- Friars and Jesuits, 1466
+
+[[events]]
+use = "friars"
+id = "1466"
+title = "Augustinian Hermits: an added Mass"
+stages = ["other-orders:osa-pal500-1466"]
+
+# ---- Friars and Jesuits, 1491
+
+[[events]]
+use = "friars"
+id = "1491"
+title = "Augustinian Hermits: the printed Missal"
+stages = ["other-orders:osa-early-print"]
+
+# ---- Friars and Jesuits, 1500
+
+[[events]]
+use = "friars"
+id = "1500"
+title = "Franciscans: the statutes of 1500"
+stages = ["orders-two-2026-12:ofm-1500"]
+
+# ---- Friars and Jesuits, 1529
+
+[[events]]
+use = "friars"
+id = "1529"
+title = "Capuchins: the first rules"
+stages = ["orders-two-2026-12:capuchin-1529"]
+
+# ---- Friars and Jesuits, 1529-trinitarians
+
+[[events]]
+use = "friars"
+id = "1529-trinitarians"
+title = "Trinitarians: the printed Missal"
+stages = ["other-orders:trinitarian-1529"]
+
+# ---- Friars and Jesuits, 1536
+
+[[events]]
+use = "friars"
+id = "1536"
+title = "Capuchins: the constitutions"
+stages = ["orders-two-2026-12:capuchin-1536"]
+
+# ---- Friars and Jesuits, 1548
+
+[[events]]
+use = "friars"
+id = "1548"
+title = "Jesuits: the Spiritual Exercises in print"
+stages = ["orders-two-2026-12:exercises-1548"]
+
+# ---- Friars and Jesuits, 1551
+
+[[events]]
+use = "friars"
+id = "1551"
+title = "Augustinian Hermits: the constitutions"
+stages = ["orders-two-2026-12:osa-1551"]
+
+# ---- Friars and Jesuits, 1558
+
+[[events]]
+use = "friars"
+id = "1558"
+title = "Jesuits: the Constitutions in print"
+stages = ["orders-two-2026-12:jesuit-constitutions"]
+
+# ---- Friars and Jesuits, 1573
+
+[[events]]
+use = "friars"
+id = "1573"
+title = "Trinitarians: the constitutions"
+stages = ["orders-two-2026-12:trinitarian-1573"]
+
+# ---- Friars and Jesuits, 1575
+
+[[events]]
+use = "friars"
+id = "1575"
+title = "Teresa of Ávila on Communion, after 1573"
+stages = ["orders-two-2026-12:teresa-communion"]
+
+# ---- Friars and Jesuits, 1586
+
+[[events]]
+use = "friars"
+id = "1586"
+title = "Discalced Carmelites: the Roman Missal"
+stages = ["central-orders-2026-12:discalced-1586"]
+
+# ---- Friars and Jesuits, 1588
+
+[[events]]
+use = "friars"
+id = "1588"
+title = "Mercedarians: the constitutions"
+stages = ["orders-two-2026-12:merced-1588"]
+
+# ---- Friars and Jesuits, 1617
+
+[[events]]
+use = "friars"
+id = "1617"
+title = "Mercedarians: their own Masses"
+stages = ["western-orders-2026-12:merced-1617-madrid"]
+
+# ---- Friars and Jesuits, 1668
+
+[[events]]
+use = "friars"
+id = "1668"
+title = "Servites: the Seven Sorrows"
+stages = ["orders-two-2026-12:servite-sorrows-1668"]
+
+# ---- Friars and Jesuits, 1694
+
+[[events]]
+use = "friars"
+id = "1694"
+title = "Discalced Trinitarians: the constitutions"
+stages = ["orders-two-2026-12:trinitarian-1694"]
+
+# ---- Friars and Jesuits, 1756
+
+[[events]]
+use = "friars"
+id = "1756"
+title = "Minims: their own Masses"
+stages = ["residual-orders-round3:minim-1756"]
+
+# ---- Friars and Jesuits, 1972
+
+[[events]]
+use = "friars"
+id = "1972"
+title = "Discalced Carmelites: their own Masses"
+stages = ["residual-orders-round3:ocd-1972-latin-proper"]
+
+[[changes]]
+use = "friars"
+part = "masses"
+state = "first"
+says = "Francis of Assisi asks his brothers to say one Mass a day in each house. If there are more priests, one should be glad to hear the Mass of another. What he meant was later disputed."
+pin = "41c90461bd34"
+transition = "orders-two-2026-12:innocent3-to-francis"
+change = 0
+
+[[changes]]
+use = "friars"
+part = "raising"
+state = "rubric"
+says = "Francis of Assisi wants people to kneel when the priest consecrates the Body of Christ at the altar, and when it is carried anywhere."
+pin = "81cb8fdff254"
+transition = "orders-two-2026-12:innocent3-to-francis"
+change = 1
+
+[[changes]]
+use = "friars"
+part = "altar"
+state = "rubric"
+says = "Francis of Assisi wants the cups, the cloths and all that serves the altar to be precious."
+pin = "4ec37cbecc29"
+transition = "orders-two-2026-12:innocent3-to-francis"
+change = 2
+
+[[changes]]
+use = "friars"
+part = "masses"
+state = "rubric"
+says = "Some Franciscan houses had dropped the Mass of the day when a Mass for the dead was said at dawn. The head of the Order, John of Parma, forbids it."
+pin = "f413e51dab04"
+transition = "orders-two-2026-12:haymo-to-parma"
+change = 0
+
+[[changes]]
+use = "friars"
+part = "cup"
+state = "rubric"
+says = "Among the Franciscans the host lies at the left hand of the priest, and the cup has a cloth cover of its own. One manuscript calls this the Roman way."
+pin = "c12367ef2350"
+transition = "orders-two-2026-12:haymo-to-parma"
+change = 1
+
+[[changes]]
+use = "friars"
+part = "book"
+state = "rubric"
+says = "Every Franciscan house must correct its Missals from a better copy."
+pin = "eaf618f97f6f"
+transition = "orders-two-2026-12:parma-to-narbonne"
+change = 0
+
+[[changes]]
+use = "friars"
+part = "altar"
+state = "removed"
+says = "Silver censers, crosses and little jugs have to leave Franciscan altars. Cups are plain and weigh no more than a set limit. A house may have one cup for each altar and one more."
+pin = "b739fa26dff1"
+transition = "orders-two-2026-12:parma-to-narbonne"
+change = 1
+
+[[changes]]
+use = "friars"
+part = "receiving"
+state = "first"
+says = "Franciscan brothers receive Communion fifteen times a year, on the days on which their heads are shaved."
+pin = "2914680fc2c1"
+transition = "orders-two-2026-12:parma-to-narbonne"
+change = 2
+
+[[changes]]
+use = "friars"
+part = "feasts"
+state = "added"
+says = "The Franciscans take up the feast of the Conception of Mary at a meeting of 1263, as later writers tell. The act itself was not found."
+pin = "1b405eb2ae16"
+transition = "orders-two-2026-12:narbonne-to-1269"
+change = 0
+
+[[changes]]
+use = "friars"
+part = "feasts"
+state = "added"
+says = "Franciscans sing a Mass in honour of Mary every Saturday, wherever it can be done well."
+pin = "2de65465ec6a"
+transition = "orders-two-2026-12:narbonne-to-1269"
+change = 1
+
+[[changes]]
+use = "friars"
+part = "raising"
+state = "rubric"
+says = "At the Mass of a Franciscan community two candles are lit for the lifting of the host."
+pin = "a2e69ebdaaef"
+transition = "orders-two-2026-12:narbonne-to-1269"
+change = 2
+
+[[changes]]
+use = "friars"
+part = "receiving"
+state = "rubric"
+says = "On Easter Day Franciscans may not give Communion to lay people, unless their parish priest agrees."
+pin = "c1d19e359492"
+transition = "orders-two-2026-12:narbonne-to-1269"
+change = 3
+
+[[changes]]
+use = "friars"
+part = "receiving"
+state = "rubric"
+says = "Franciscans who are not priests confess and receive Communion every two weeks. On that day the hosts kept in church are changed too."
+pin = "d87bb44c0835"
+transition = "orders-two-2026-12:1269-to-1500"
+change = 0
+
+[[changes]]
+use = "friars"
+part = "masses"
+state = "replaced"
+says = "The Capuchins, a stricter branch of the Franciscans, go back to one Mass a day in each house, as Francis had asked. They take no money for it."
+pin = "dd276d75ca58"
+transition = "orders-two-2026-12:1500-to-albacina"
+change = 0
+
+[[changes]]
+use = "friars"
+part = "masses"
+state = "removed"
+says = "The Capuchins drop the rule of one Mass a day in each house. The care of the people asked for more Masses, says a history of the Order."
+pin = "9a132f200efb"
+transition = "orders-two-2026-12:albacina-to-1536"
+change = 0
+
+[[changes]]
+use = "friars"
+part = "receiving"
+state = "first"
+says = "Ignatius of Loyola, founder of the Jesuits, advises people to confess and receive Communion every two weeks, or better every week."
+pin = "ae4ca1523c49"
+transition = "orders-two-2026-12:1502-to-exercises"
+change = 0
+
+[[changes]]
+use = "friars"
+part = "receiving"
+state = "rubric"
+says = "No Jesuit should let more than a week pass without receiving Communion or, if he is a priest, saying Mass."
+pin = "5318c231f119"
+transition = "orders-two-2026-12:exercises-to-jesuits"
+change = 0
+
+[[changes]]
+use = "friars"
+part = "masses"
+state = "rubric"
+says = "Jesuits take no pay for Masses and do not bind themselves to Masses for all time, so that they stay free for their work."
+pin = "05c2c2d4f8ff"
+transition = "orders-two-2026-12:exercises-to-jesuits"
+change = 1
+
+[[changes]]
+use = "friars"
+part = "chant"
+state = "rubric"
+says = "Jesuits have no duty to sing Mass or the daily prayers together. They should be free to go where they are needed."
+pin = "f1c706109df6"
+transition = "orders-two-2026-12:exercises-to-jesuits"
+change = 2
+
+[[changes]]
+use = "friars"
+part = "dead"
+state = "first"
+says = "Each Jesuit college has Mass said every week for its founder and its friends, living or dead."
+pin = "c16c0da68596"
+transition = "orders-two-2026-12:exercises-to-jesuits"
+change = 3
+
+[[changes]]
+use = "friars"
+part = "book"
+state = "first"
+says = "The Missal of the Augustinian Hermits says in its first line that it follows the custom of the papal court. Its prayers over bread and wine are the Roman ones."
+pin = "c5f091b8ae8c"
+transition = "orders-two-2026-12:1474-to-osa-1491"
+change = 0
+
+[[changes]]
+use = "friars"
+part = "gloria"
+state = "first"
+says = "For Masses of Mary the Gloria has added words: Christ makes Mary holy, rules her and crowns her. The Missal belongs to the Augustinian Hermits."
+pin = "0980d78e2fe3"
+transition = "orders-two-2026-12:1474-to-osa-1491"
+change = 1
+
+[[changes]]
+use = "friars"
+part = "feasts"
+state = "added"
+says = "In 1466 someone adds a Mass of the Fourteen Helpers to an old Augustinian Missal, “to be said in any trouble”. They are saints such as George, Barbara and Christopher. The prayer names fifteen."
+pin = "5180b6242bd1"
+transition = "orders-two-2026-12:osa-to-1466"
+change = 0
+
+[[changes]]
+use = "friars"
+part = "raising"
+state = "rubric"
+says = "Among the Augustinian Hermits other priests say Mass at side altars during the Mass of the community. A brother who sees the host lifted there bares his head and kneels, then goes on with the choir."
+pin = "110f6ed81d3a"
+transition = "orders-two-2026-12:osa-to-1551"
+change = 0
+
+[[changes]]
+use = "friars"
+part = "receiving"
+state = "rubric"
+says = "Augustinian Hermits who are not priests receive sixteen times a year. One of the days is the feast of Saint Augustine."
+pin = "0dee7a7d1fd7"
+transition = "orders-two-2026-12:osa-to-1551"
+change = 1
+
+[[changes]]
+use = "friars"
+part = "book"
+state = "first"
+says = "The Missal of the Servites, the “servants of Mary”, says in its first line that it follows the custom of the papal court. A rule in red adds a prayer to honour Mary every day."
+pin = "59bd0b315784"
+transition = "orders-two-2026-12:haymo-to-servites"
+change = 0
+
+[[changes]]
+use = "friars"
+part = "feasts"
+state = "added"
+says = "Rome allows the Servites a feast of the Seven Sorrows of Mary in September. It means her grief over the death of her son. In 1814 the whole Latin Church got the feast."
+pin = "a383d7ef971e"
+transition = "orders-two-2026-12:servites-to-1668"
+change = 0
+
+[[changes]]
+use = "friars"
+part = "feasts"
+state = "first"
+says = "28 January is a feast of the highest rank for the Trinitarians, because their order was founded on that day. They bought back Christians who had been taken captive."
+pin = "910039c75e41"
+transition = "orders-two-2026-12:trinitarian-1022-to-1529"
+change = 0
+
+[[changes]]
+use = "friars"
+part = "receiving"
+state = "rubric"
+says = "Trinitarian brothers who are not priests receive every two weeks, and every Sunday in Advent and in Lent."
+pin = "09b564b81507"
+transition = "orders-two-2026-12:trinitarian-1529-to-1573"
+change = 0
+
+[[changes]]
+use = "friars"
+part = "masses"
+state = "rubric"
+says = "Trinitarian priests of the reformed branch say Mass every day. A sung Mass takes about three quarters of an hour, a spoken Mass half an hour. Every Monday there is a Mass for the dead."
+pin = "6a751362ca05"
+transition = "orders-two-2026-12:trinitarian-1573-to-1694"
+change = 0
+
+[[changes]]
+use = "friars"
+part = "book"
+state = "replaced"
+says = "The Mercedarians, who ransomed captives like the Trinitarians, now follow the Roman Missal. Their own directions stay where the Roman ones do not go against them."
+pin = "70f4c04192c2"
+transition = "orders-two-2026-12:merced-1560-to-1588"
+change = 0
+
+[[changes]]
+use = "friars"
+part = "raising"
+state = "rubric"
+says = "On plain weekdays Mercedarian brothers lie face down from the “Holy, holy” to the “Lamb of God”. On small feasts they do so from the lifting of the host to the Our Father."
+pin = "a7876484281d"
+transition = "orders-two-2026-12:merced-1560-to-1588"
+change = 1
+
+[[changes]]
+use = "friars"
+part = "dead"
+state = "first"
+says = "Each Mercedarian priest says twelve Masses a year for dead brothers. Lay brothers pray instead. One day a year is kept for dead benefactors."
+pin = "b4714e53440c"
+transition = "orders-two-2026-12:merced-1560-to-1588"
+change = 2
+
+[[changes]]
+use = "friars"
+part = "feasts"
+state = "first"
+says = "A booklet of 40 pages, printed at Madrid, gives the Masses for the Mercedarians’ own feasts."
+pin = "ba0c358de9c9"
+transition = "orders-two-2026-12:merced-1588-to-1617"
+change = 0
+
+[[changes]]
+use = "friars"
+part = "receiving"
+state = "rubric"
+says = "Teresa of Ávila tells of two nuns who thought that they would die unless they received Communion every day. She told them to wait until all received, and within days they grew calm."
+pin = "195c77cab384"
+transition = "orders-two-2026-12:carmelite-1574-to-teresa"
+change = 0
+
+[[changes]]
+use = "friars"
+part = "book"
+state = "replaced"
+says = "The friars of Teresa’s reform, the Discalced Carmelites, give up the old Carmelite Mass for the Roman one. Their head, Nicolás Doria, did it against the wishes of the friars, says a historian of the order."
+pin = "7e033f91f320"
+transition = "orders-two-2026-12:carmelite-1574-to-discalced"
+change = 0
+
+[[changes]]
+use = "friars"
+part = "feasts"
+state = "added"
+says = "Rome approves new Latin Masses for the Discalced Carmelites. A feast of Teresa of Ávila, the piercing of her heart, is added to their calendar."
+pin = "cdd0b2997b1b"
+transition = "orders-two-2026-12:ocd-1959-to-1972"
+change = 0
+
+[[changes]]
+use = "friars"
+part = "feasts"
+state = "first"
+says = "The Minims have a booklet of their own Masses with music. Their founder, Francis of Paola, has a feast on 2 April that lasts eight days."
+pin = "5f61e4f2e1de"
+transition = "orders-two-2026-12:1634-to-minims"
+change = 0
+
+# ============================================================================
+# Canons and knights
+# ============================================================================
+
+[[uses]]
+id = "canons-knights"
+title = "Canons and knights"
+called = "the Mass of the canons and the knightly orders"
+group = "Religious orders"
+about = "Canons living by a rule in England and the Low Countries, the Humiliati of Lombardy, and the knights: Hospitallers, Templars, Teutonic Order and Santiago. Each took the Mass of another church and fitted it to its own life."
+open = "1499.offertory"
+traditions = ["orders-two-2026-12:austin-canons", "windesheim", "humiliati-round3", "hospitaller-round2", "orders-two-2026-12:templars", "santiago-round3", "teutonic"]
+
+[[uses.parts]]
+id = "gloria"
+name = "Gloria"
+group = "Opening"
+
+[[uses.parts]]
+id = "creed"
+name = "Creed"
+group = "Word"
+
+[[uses.parts]]
+id = "cup"
+name = "Preparing the cup"
+group = "Offering"
+
+[[uses.parts]]
+id = "offertory"
+name = "Prayers over the bread and wine"
+original = "Offertory"
+group = "Offering"
+
+[[uses.parts]]
+id = "canon"
+name = "During the Canon"
+original = "Canon"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "raising"
+name = "Showing the host and the cup"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "receiving"
+name = "Who receives, and how often"
+group = "Communion"
+
+[[uses.parts]]
+id = "masses"
+name = "How often Mass is said"
+group = "The whole book"
+
+[[uses.parts]]
+id = "dead"
+name = "Masses for the dead"
+group = "The whole book"
+
+[[uses.parts]]
+id = "feasts"
+name = "Feasts and their Masses"
+group = "The whole book"
+
+[[uses.parts]]
+id = "altar"
+name = "The altar and its vessels"
+group = "The whole book"
+
+[[uses.parts]]
+id = "book"
+name = "The altar book"
+group = "The whole book"
+
+# ---- Canons and knights, 1140
+
+[[events]]
+use = "canons-knights"
+id = "1140"
+title = "Hospitallers: the Rule of Raymond du Puy"
+stages = ["orders-two-2026-12:hospitaller-raymond"]
+
+# ---- Canons and knights, 1175
+
+[[events]]
+use = "canons-knights"
+id = "1175"
+title = "Santiago: the Rule"
+stages = ["orders-two-2026-12:santiago-rule"]
+
+# ---- Canons and knights, 1177
+
+[[events]]
+use = "canons-knights"
+id = "1177"
+title = "Hospitallers: the statutes of Master Jobert"
+stages = ["orders-two-2026-12:hospitaller-jobert"]
+
+# ---- Canons and knights, 1200
+
+[[events]]
+use = "canons-knights"
+id = "1200"
+title = "Templars: the Rule and later articles, 1128 to about 1265"
+stages = ["orders-two-2026-12:templar-rule"]
+
+# ---- Canons and knights, 1244
+
+[[events]]
+use = "canons-knights"
+id = "1244"
+title = "Teutonic Order: the letter of Innocent IV"
+stages = ["orders-two-2026-12:teutonic-1244"]
+
+# ---- Canons and knights, 1245
+
+[[events]]
+use = "canons-knights"
+id = "1245"
+title = "Teutonic Order: the Rule, soon after 1244"
+stages = ["orders-two-2026-12:teutonic-rule"]
+
+# ---- Canons and knights, 1257
+
+[[events]]
+use = "canons-knights"
+id = "1257"
+title = "Teutonic Order: the letter of Alexander IV"
+stages = ["orders-two-2026-12:teutonic-1257"]
+
+# ---- Canons and knights, 1280
+
+[[events]]
+use = "canons-knights"
+id = "1280"
+title = "Humiliati: one use for all houses, 1249 to 1288"
+stages = ["orders-two-2026-12:humiliati-one-use"]
+
+# ---- Canons and knights, 1296
+
+[[events]]
+use = "canons-knights"
+id = "1296"
+title = "Canons of Barnwell: the customs"
+stages = ["orders-two-2026-12:barnwell-1296"]
+
+# ---- Canons and knights, 1310
+
+[[events]]
+use = "canons-knights"
+id = "1310"
+title = "Humiliati: the constitutions"
+stages = ["orders-two-2026-12:humiliati-1310"]
+
+# ---- Canons and knights, 1499
+
+[[events]]
+use = "canons-knights"
+id = "1499"
+title = "Teutonic Order: the printed Missal"
+stages = ["canonical-orders:teutonic-ca1499"]
+
+# ---- Canons and knights, 1500
+
+[[events]]
+use = "canons-knights"
+id = "1500"
+title = "Canons of Windesheim: a rule book"
+stages = ["canonical-orders:windesheim-pal479"]
+
+# ---- Canons and knights, 1505
+
+[[events]]
+use = "canons-knights"
+id = "1505"
+title = "Hospitallers: the printed Missal"
+stages = ["western-orders-2026-12:hospitaller-1505-strasbourg"]
+
+# ---- Canons and knights, 1598
+
+[[events]]
+use = "canons-knights"
+id = "1598"
+title = "Santiago: the Rule explained"
+stages = ["orders-two-2026-12:santiago-gloss-1598"]
+
+# ---- Canons and knights, 1631
+
+[[events]]
+use = "canons-knights"
+id = "1631"
+title = "Humiliati sisters after 1571"
+stages = ["orders-two-2026-12:humiliati-nuns"]
+
+[[changes]]
+use = "canons-knights"
+part = "canon"
+state = "first"
+says = "At their morning Mass the canons of Barnwell, near Cambridge, lie face down while the priest says the Canon, the long prayer over bread and wine. At the lifting of the host they bow the knee."
+pin = "45d56c1fc1e8"
+transition = "orders-two-2026-12:innocent3-to-barnwell"
+change = 0
+
+[[changes]]
+use = "canons-knights"
+part = "cup"
+state = "first"
+says = "At Barnwell the two helpers at the altar pour wine and water into the cup right after the first reading. Later the deacon hands cup and bread to the priest together."
+pin = "324ad8c1ea8a"
+transition = "orders-two-2026-12:innocent3-to-barnwell"
+change = 1
+
+[[changes]]
+use = "canons-knights"
+part = "creed"
+state = "first"
+says = "At Barnwell, while the Creed is said, the Gospel book and relics are carried round the choir, and the canons kiss them."
+pin = "5323268c7fa4"
+transition = "orders-two-2026-12:innocent3-to-barnwell"
+change = 2
+
+[[changes]]
+use = "canons-knights"
+part = "masses"
+state = "first"
+says = "The canons of Barnwell keep three Masses every day: one in the morning, one of Mary, and the high Mass."
+pin = "56731e4ee9c0"
+transition = "orders-two-2026-12:innocent3-to-barnwell"
+change = 3
+
+[[changes]]
+use = "canons-knights"
+part = "canon"
+state = "first"
+says = "A rule book of the canons of Windesheim, a group of Dutch and German houses, has a chapter of warnings for the priest: things to take care of while he says the Canon."
+pin = "ea72fc5f017e"
+transition = "orders-two-2026-12:barnwell-to-windesheim"
+change = 0
+
+[[changes]]
+use = "canons-knights"
+part = "receiving"
+state = "first"
+says = "In the hospital of the knights of Saint John, a sick person confesses and receives Communion before being put to bed. The priest brings it in white clothes, with a lantern before him."
+pin = "4692c0473792"
+transition = "orders-two-2026-12:micrologus-to-raymond"
+change = 0
+
+[[changes]]
+use = "canons-knights"
+part = "dead"
+state = "first"
+says = "For each dead brother of the Hospital Mass is said on thirty days. At the first Mass every brother offers a candle and a coin. The coins go to the poor."
+pin = "f1eb25ae1b1a"
+transition = "orders-two-2026-12:micrologus-to-raymond"
+change = 1
+
+[[changes]]
+use = "canons-knights"
+part = "masses"
+state = "rubric"
+says = "Priests of the Hospital of Saint John may not begin Mass before daylight. They may say only one Mass a day, except at a burial."
+pin = "947e03602909"
+transition = "orders-two-2026-12:raymond-to-jobert"
+change = 0
+
+[[changes]]
+use = "canons-knights"
+part = "feasts"
+state = "first"
+says = "The printed Missal of the knights of Saint John keeps the day of Saint Pantaleon, in memory of the defence of the island of Rhodes in 1480."
+pin = "4636d40dea20"
+transition = "orders-two-2026-12:raymond-to-1505"
+change = 0
+
+[[changes]]
+use = "canons-knights"
+part = "dead"
+state = "first"
+says = "When a Templar dies, Mass is sung for his soul. A poor man gets his food and wine for forty days."
+pin = "ab4b464e5693"
+transition = "orders-two-2026-12:micrologus-to-templars"
+change = 0
+
+[[changes]]
+use = "canons-knights"
+part = "altar"
+state = "rubric"
+says = "Templar priests may wear leather gloves. Other brothers may not, apart from masons at work. The gloves honour the Body of Christ, which the priests often hold in their hands."
+pin = "22dee3740655"
+transition = "orders-two-2026-12:micrologus-to-templars"
+change = 1
+
+[[changes]]
+use = "canons-knights"
+part = "book"
+state = "replaced"
+says = "The priests of the Teutonic Order had followed the use of the church of the Holy Sepulchre in Jerusalem. The pope now lets them follow the Dominicans."
+pin = "35da0e404e8f"
+transition = "orders-two-2026-12:templars-to-teutonic-1244"
+change = 0
+
+[[changes]]
+use = "canons-knights"
+part = "book"
+state = "reworded"
+says = "The Teutonic Order has fitted the use of the Dominicans to its own life. The pope confirms this and forbids further change."
+pin = "ce8df2a49bb7"
+transition = "orders-two-2026-12:1244-to-1257"
+change = 0
+
+[[changes]]
+use = "canons-knights"
+part = "receiving"
+state = "first"
+says = "The Teutonic knights receive Communion on seven days a year, among them Maundy Thursday, Easter, Christmas and Candlemas. The other two orders of knights had only three."
+pin = "7377c5df1270"
+transition = "orders-two-2026-12:1244-to-teutonic-rule"
+change = 0
+
+[[changes]]
+use = "canons-knights"
+part = "offertory"
+state = "added"
+says = "The Teutonic Missal offers bread and wine with two prayers. The Dominicans, whose use the Order had taken over in 1244, have only the second one. The extra prayer asks the Holy Spirit to bless the gift."
+pin = "35df27ffd4cb"
+transition = "orders-two-2026-12:dominican-to-teutonic-1499"
+change = 0
+
+[[changes]]
+use = "canons-knights"
+part = "gloria"
+state = "first"
+says = "The Teutonic Missal has a Gloria with added words for Masses of Mary. They call the Holy Spirit “comforter of orphans” and Christ the firstborn of the Virgin Mary."
+pin = "a526dd5ed9f9"
+transition = "orders-two-2026-12:dominican-to-teutonic-1499"
+change = 1
+
+[[changes]]
+use = "canons-knights"
+part = "receiving"
+state = "first"
+says = "The knights of Santiago in Spain may receive Communion every Sunday if they wish, in the convent and on the frontier."
+pin = "c23bcf2c77df"
+transition = "orders-two-2026-12:micrologus-to-santiago"
+change = 0
+
+[[changes]]
+use = "canons-knights"
+part = "receiving"
+state = "replaced"
+says = "The knights now receive only three times a year: at Easter, at Christmas and on 15 August. The gloss says that Pope Clement VI had eased the rule."
+pin = "cc49fe8dd29d"
+transition = "orders-two-2026-12:santiago-to-gloss"
+change = 0
+
+[[changes]]
+use = "canons-knights"
+part = "book"
+state = "replaced"
+says = "The houses of the Humiliati in Milan had kept the Ambrosian rite of that city. From 1249 on the popes tell them to follow the use of their order. Around 1288 they gave in, it seems."
+pin = "8f4583de3bf0"
+transition = "orders-two-2026-12:innocent3-to-humiliati"
+change = 0
+
+[[changes]]
+use = "canons-knights"
+part = "raising"
+state = "added"
+says = "A priest of the Humiliati may lift the cup so high that people behind him can see it. The order’s older rule book did not have this."
+pin = "90d336aa693b"
+transition = "orders-two-2026-12:one-use-to-1310"
+change = 0
+
+[[changes]]
+use = "canons-knights"
+part = "raising"
+state = "rubric"
+says = "In churches of the Humiliati a small bell is rung once when the host is lifted. All in church kneel and stay so until the end of the Canon."
+pin = "65b3ff5580a2"
+transition = "orders-two-2026-12:one-use-to-1310"
+change = 1
+
+[[changes]]
+use = "canons-knights"
+part = "receiving"
+state = "first"
+says = "Brothers and sisters of the Humiliati receive the host six times a year. Afterwards all get plain wine. Only the priest at the altar drinks from the consecrated cup, because some of it could be spilled."
+pin = "fabcf0c2d499"
+transition = "orders-two-2026-12:one-use-to-1310"
+change = 2
+
+[[changes]]
+use = "canons-knights"
+part = "book"
+state = "rubric"
+says = "The pope closed the men’s order of the Humiliati in 1571. The sisters kept its use, and Cardinal Federico Borromeo of Milan confirmed this in 1631. Their prayer book was printed again in 1751."
+pin = "aaf20b8af0f9"
+transition = "orders-two-2026-12:suppression-to-nuns"
+change = 0
 
 # ============================================================================
 # Braga
@@ -30088,7 +31580,7 @@ also = [
 id = "communion"
 title = "Communion"
 about = "Who receives, how often, in one form or in both, and what is said before and after."
-parts = ["communion", "blessing", "post", "chalice"]
+parts = ["communion", "blessing", "post", "chalice", "receiving"]
 
 [[themes]]
 id = "end"
@@ -30127,7 +31619,7 @@ parts = ["book", "order", "mass", "liturgy", "who", "where"]
 id = "feasts"
 title = "Feasts and the calendar"
 about = "Feasts that come, move and go, and the prayers of the day."
-parts = ["feasts", "calendar", "collect", "prayers", "muenster/season", "france/texts", "rorate", "marian", "iberia/dead"]
+parts = ["feasts", "calendar", "collect", "prayers", "muenster/season", "france/texts", "rorate", "marian", "iberia/dead", "dead"]
 
 [[themes]]
 id = "holy-week"
@@ -30139,7 +31631,7 @@ parts = ["holyweek", "goodfriday", "easter", "presanctified"]
 id = "gestures"
 title = "Directions and gestures"
 about = "What priest and people do: standing, kneeling, moving, and the rules printed for them."
-parts = ["directions", "rubrics", "rules", "gestures", "movement", "people", "deacon", "private", "colours"]
+parts = ["directions", "rubrics", "rules", "gestures", "movement", "people", "deacon", "private", "colours", "masses", "friars/altar", "canons-knights/altar", "benedictine/altar", "gilbertine/altar"]
 
 [[stories]]
 id = "people-prayer"
@@ -31192,4 +32684,64 @@ steps = [
   { at = "ambrosian/1579.communion" },
   { at = "roman/1964-communion.communion", says = "The priest says only" },
   { at = "ambrosian/1965.communion" },
+]
+
+[[stories]]
+id = "one-mass-or-many"
+title = "One Mass a day, or one for every priest"
+one_sentence = "Rules of monks and friars give different answers: should every priest say his own Mass, or should the house share one?"
+certainty = "Each step is a rule or a report of its time. How far each house kept it is not shown. What Francis meant by one Mass a day is disputed."
+steps = [
+  { at = "benedictine/1080.masses" },
+  { at = "benedictine/1140.masses" },
+  { at = "friars/1220.masses" },
+  { at = "benedictine/1340.masses" },
+  { at = "friars/1529.masses" },
+  { at = "friars/1536.masses" },
+  { at = "friars/1694.masses" },
+  { at = "benedictine/1965.masses" },
+]
+
+[[stories]]
+id = "how-often-orders-receive"
+title = "How often monks, nuns, friars and knights receive"
+one_sentence = "The rules of the orders name the days of Communion: every Sunday in some, three days a year in others."
+certainty = "The rules are read in the books of the orders. They say what was asked, not how many came. No order took its number from another as far as is known."
+steps = [
+  { at = "benedictine/816.receiving" },
+  { at = "canons-knights/1245.receiving" },
+  { at = "friars/1260.receiving" },
+  { at = "canons-knights/1310.receiving" },
+  { at = "friars/1551.receiving" },
+  { at = "friars/1558.receiving" },
+  { at = "canons-knights/1598.receiving" },
+]
+
+[[stories]]
+id = "masses-for-the-dead"
+title = "Praying for the dead"
+one_sentence = "Monks, knights and friars had Mass said for their dead: each morning, on one day for all, or for thirty days after a death."
+certainty = "Each step is read in a rule or a letter. That All Souls’ Day spread from Cluny is told by later historians."
+steps = [
+  { at = "benedictine/816.dead" },
+  { at = "benedictine/1030.dead" },
+  { at = "benedictine/1080.dead" },
+  { at = "canons-knights/1140.dead" },
+  { at = "canons-knights/1200.dead" },
+  { at = "friars/1588.dead" },
+]
+
+[[stories]]
+id = "borrowed-mass-books"
+title = "Orders that took the Mass of others"
+one_sentence = "The Teutonic knights left the use of Jerusalem for that of the Dominicans; friars took the Missal of the papal court or gave up their own for it."
+certainty = "The two papal letters for the Teutonic Order and the headings of the Missals were read. For the Discalced Carmelites a later historian is followed."
+steps = [
+  { at = "canons-knights/1244.book" },
+  { at = "canons-knights/1257.book" },
+  { at = "friars/1375.book" },
+  { at = "friars/1491.book" },
+  { at = "canons-knights/1499.offertory" },
+  { at = "friars/1586.book" },
+  { at = "friars/1588.book" },
 ]
