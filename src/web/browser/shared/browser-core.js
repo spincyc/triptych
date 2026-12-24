@@ -4062,11 +4062,12 @@ window.Triptych = (function () {
   /**
    * The ending a text prints short, or null. English takes the table's English only
    * where it too says "Thee", and where the Latin, if held, names the same ending.
+   * A prayer that names the Holy Spirit ends "in unitate ejusdem": its cue stays shut.
    */
   function shortEnding(text, language, latin) {
     const body = String(text).trimEnd();
     const row = PRAYER_ENDINGS.find(function (one) { return one[language] && one[language].test(body); });
-    if (!row || language === 'en' && (!/\b(?:Thee|Thou|Thy|Thine)\b/i.test(body) ||
+    if (!row || /\bsp[ií]rit(?:us|um|ui?)?(?![a-zà-ÿ])|\bGhost\b/i.test(body + ' ' + (latin || '')) || language === 'en' && (!/\b(?:Thee|Thou|Thy|Thine)\b/i.test(body) ||
         latin && !row.la.test(String(latin).trimEnd()))) return null;
     return { start: body.search(row[language]), whole: row.whole[language] };
   }
@@ -4766,12 +4767,19 @@ window.Triptych = (function () {
     return {direction: parts.direction.join(' '), remark: parts.remark.join(' '), page: parts.page.join(' ')};
   }
 
+  function repeatsItsOpening(text) {
+    const words = String(text || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().match(/[a-zæœ]+/g) || [];
+    return words.length > 10 && (' ' + words.slice(5).join(' ') + ' ').includes(' ' + words.slice(0, 5).join(' ') + ' ');
+  }
+
   /**
    * After the psalm verse of an Introit the antiphon is said again (1962 rubrics,
    * n. 427): a direction says so. Where the book prints the Gloria Patri by its
    * first words only, the notes on the text give what it prints.
    */
   function appendRepeatedAntiphon(section, proper, held) {
+    // The Requiem of 1962 prints the whole antiphon a second time.
+    if ([proper].concat(proper.translations || []).some((side) => repeatsItsOpening(side.text))) return;
     const line = el('p', 'rite-direction', SPANISH ? 'Se repite la antífona.' : 'The antiphon is repeated.');
     const cues = [proper].concat(proper.translations || []).filter(function (side) {
       const lang = side === proper ? SOURCE_LANGUAGE : side.lang;

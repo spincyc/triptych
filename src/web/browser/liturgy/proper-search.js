@@ -376,6 +376,9 @@
   // Words of a saint's title that both missals may put differently.
   const RANKS = new Set(['confessor', 'priest', 'religious', 'widow', 'deacon', 'virgin', 'and', 'of', 'the', 'church']);
 
+  // Two saints of one name are told apart by these.
+  const OFFICES = ['pope', 'bishop', 'abbot', 'king', 'queen'];
+
   function titled(mass) {
     const parts = String(mass.titles && mass.titles.en || mass.name || '').split(',');
     return { lead: normalized(parts[0]).replace(/^the /, ''),
@@ -404,7 +407,8 @@
     const alike = masses.filter(function (one) { return titled(one).lead === own.lead; });
     const ranks = alike.length === 1 ? titled(alike[0]).ranks : [];
     const agrees = alike.length === 1 && (!ranks.length || !own.ranks.length ||
-      ranks.some(function (word) { return own.ranks.includes(word); }));
+      ranks.some(function (word) { return own.ranks.includes(word); }) &&
+      OFFICES.every(function (word) { return ranks.includes(word) === own.ranks.includes(word); }));
     return { mass: agrees ? alike[0] : null, notHere: null };
   }
 

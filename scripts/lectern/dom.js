@@ -17,6 +17,7 @@ class Node {
     this.childNodes = [];
     this.parentNode = null;
   }
+  get parentElement() { return this.parentNode && this.parentNode.nodeType === 1 ? this.parentNode : null; }
   get firstChild() { return this.childNodes[0] || null; }
   get lastChild() { return this.childNodes[this.childNodes.length - 1] || null; }
   get children() { return this.childNodes.filter((one) => one.nodeType === 1); }

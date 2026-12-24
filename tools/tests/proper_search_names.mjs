@@ -98,7 +98,7 @@ const mass = (key, en) => ({ key, name: en, titles: { en } });
 const older = [mass('easter-2', 'Second Sunday after Easter'), mass('lent-1', 'First Sunday of Lent')];
 const newer = [mass('easter-2', 'Second Sunday of Easter'), mass('lent-1', 'First Sunday of Lent'),
   mass('burial-new', 'Burial'), mass('mark-new', 'Saint Mark, Evangelist'),
-  mass('dominic-new', 'Saint Dominic, Priest')];
+  mass('dominic-new', 'Saint Dominic, Priest'), mass('boniface-new', 'Saint Boniface, Bishop and Martyr')];
 const heldNames = [{ words: ['funeral'], masses: ['burial'], not_here: null }, { words: ['wedding'], masses: ['spouses'], not_here: null }];
 const answered = [{ words: ['funeral'], masses: ['burial-new'], not_here: null }, { words: ['wedding'], masses: [], not_here: absent }];
 const other = (one) => {
@@ -111,4 +111,6 @@ assert.equal(other(mass('burial', 'Mass on the Day of the Burial')), 'burial-new
 assert.equal(other(mass('spouses', 'Mass for Bride and Bridegroom')), absent);
 assert.equal(other(mass('dominici', 'Saint Dominic, Confessor')), 'dominic-new');
 assert.equal(other(mass('marci', 'Saint Mark, Pope, Confessor')), null, 'a namesake of another rank');
+assert.equal(other(mass('bonifatii', 'Saint Boniface, Martyr')), null, 'the martyr of 14 May is not the bishop');
+assert.equal(other(mass('bonifatii-ep', 'Saint Boniface, Bishop and Martyr')), 'boniface-new');
 console.log('proper search name assertions passed');
