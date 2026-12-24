@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-es-1962-pustet-vigil-jerome-checked-217a4626"
+edition_id = "edition.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Public domain in the United States by publication date: the title page of this copy (PDF p. 11 of the registered facsimile) dates it Ratisbon, New York and Cincinnati, Pustet, 1888; a work published before 1931 is out of United States copyright on the line guidance/missals.md records for calendar year 2026, and restoration under 17 U.S.C. 104A ended with 1983. This focused transcription reproduces only Latin text and rubrics printed in that book and adds no authorship."
+rights_jurisdiction = "United States"
+source_url = "https://archive.org/download/p1breviariumroma00cathuoft/p1breviariumroma00cathuoft.pdf"
+provenance = "Prepared on 2026-12-16 for the U.S. Spanish 1962 Christmas handbook by reading the page images of printed pp. 174-175 (PDF pp. 228-229), rendered with pdftoppm at 150 dpi from the registered whole PDF artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.english-completion-20261029-postconciliar-latin1888-pdf, matched with sha256sum (a8a789d4c48003cbfaeb440cc22a6970b96d18d9cb19ea60b2a02c83a53582f0) before use. The PDF text layer was used to find the page and was compared word by word with the result."
+retrieved = "2026-12-16"
+sha256 = "217a46262c7811dc10fdb4f9bc82b1f157aa0480d7f9087d7bc8f1e31b0e14a7"
+byte_size = 1218
+path = "src/sources/works/catholic-church/breviarium-romanum/editions/1888-pustet-ratisbon-pars-hiemalis/artifacts/christmas-es-1962-pustet-vigil-jerome-checked-217a4626/latin.txt"
+derived_from = "artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.english-completion-20261029-postconciliar-latin1888-pdf"
+transformation = "One heading or sentence per LF-terminated UTF-8 line, prefixed by the printed page, in the order printed (left column, then right; a sentence that runs across the page break carries both pages). Removed: the acute stress accents and the drop capitals' ornament. Expanded: the ligatures ae and oe. Joined: line-end hyphenation. Kept as printed: spelling, capitalization, abbreviations and pointing. Rubrics and headings printed in red are transcribed as plain text."
+indexable = true
+encoding = "utf-8"
+notes = "Printed pp. 174-175, In Vigilia Nativitatis Domini, Ad Matutinum: the Gospel heading and incipit of lesson i (Mt 1, 18), the heading of St Jerome's homily (Lib. I Comment. in c. 1 Matth.) and the whole of lessons i and iii. Lesson ii and the responsories were read and not transcribed. Pre-1911 Breviary; not a 1962 witness. 11 LF-terminated lines."

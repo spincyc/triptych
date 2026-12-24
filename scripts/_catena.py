@@ -45,6 +45,7 @@ from collections import Counter
 from collections.abc import MutableMapping
 from concurrent.futures import ThreadPoolExecutor
 from contextvars import ContextVar
+import bisect
 import copy
 import csv
 import functools
@@ -1181,6 +1182,155 @@ def load_edges(root: Path = ROOT) -> dict[str, Any]:
     return {**data, "fragments": merged_fragments}
 
 
+_SHARD_ROW = re.compile(rb"^- ", re.M)
+
+
+def _shard_rows(body: bytes, names: set[str], works: set[str]) -> dict[int, dict[str, Any]] | None:
+    """One shard's rows whose text holds a wanted name, by position.
+
+    A shard is a two-key mapping whose `fragments` is a block sequence, so a
+    line opening with "- " opens a row and each row parses alone. `works` asks
+    only whether some row of that work carries a `work_alias`, so one is
+    enough. None means the text is not laid out that way and the caller must
+    parse the whole shard.
+    """
+    head, marker, rows = body.partition(b"\nfragments:\n")
+    if not marker or not rows.startswith(b"- "):
+        return None
+    yaml_mod = _yaml()
+    loader = getattr(yaml_mod, "CSafeLoader", yaml_mod.SafeLoader)
+    starts = [match.start() for match in _SHARD_ROW.finditer(rows)]
+    parsed: dict[int, dict[str, Any]] = {}
+
+    def places(needle: bytes):
+        at, last = rows.find(needle), -1
+        while at >= 0:
+            index = bisect.bisect_right(starts, at) - 1
+            if index != last:
+                yield index
+            last = index
+            at = rows.find(needle, at + len(needle))
+
+    def row(index: int) -> dict[str, Any]:
+        if index not in parsed:
+            end = starts[index + 1] if index + 1 < len(starts) else len(rows)
+            one = yaml_mod.load(rows[starts[index]:end].decode("utf-8"), Loader=loader)
+            if not isinstance(one, list) or len(one) != 1 or not isinstance(one[0], dict):
+                raise ValueError("a shard row did not parse alone")
+            parsed[index] = one[0]
+        return parsed[index]
+
+    try:
+        header = yaml_mod.load(head.decode("utf-8"), Loader=loader)
+        if not isinstance(header, dict) or header.get("schema") != SCHEMA:
+            return None
+        for name in names:
+            for index in places(name.encode("utf-8")):
+                row(index)
+        for work in works:
+            for index in places(b"work_id: " + work.encode("utf-8")):
+                end = starts[index + 1] if index + 1 < len(starts) else len(rows)
+                if rows.find(b"\n  work_alias:", starts[index], end) < 0:
+                    continue
+                found = row(index)
+                if found.get("work_id") == work and isinstance(found.get("work_alias"), dict):
+                    break
+    except (ValueError, yaml_mod.YAMLError):
+        # An alias to another row, or anything else a row alone cannot mean.
+        return None
+    return parsed
+
+
+def edges_naming(root: Path, identifiers: Iterable[str]) -> dict[str, Any]:
+    """The register with only the rows that bear on *identifiers*.
+
+    A row prints its passage id, its work id and its English versions
+    literally, so text that holds none of the wanted names holds no wanted row.
+    The shards are 90 MB of YAML and one leaf admits a few dozen rows. The
+    closure follows what validating a wanted row consults in other rows: its
+    English versions, the other members of a declared parallel, and, for a row
+    that claims no harvest alias, whether another row of its work has one.
+    """
+    root = Path(root)
+    register, *shards = edges_paths(root)
+    data = _load_yaml(root / register)
+    if not isinstance(data, dict) or data.get("schema") != SCHEMA or not shards:
+        return load_edges(root)
+    names = {str(one) for one in identifiers}
+    works: set[str] = set()
+    for entry in data.get("parallels") or ():
+        members = entry.get("passage_ids") if isinstance(entry, dict) else None
+        if isinstance(members, list) and names & {str(one) for one in members}:
+            names.update(str(one) for one in members)
+    bodies = {rel: (root / rel).read_bytes() for rel in shards}
+    held: dict[Path, dict[int, dict[str, Any]]] = {rel: {} for rel in shards}
+    whole: set[Path] = set()
+    new_names, new_works = set(names), set()
+    while new_names or new_works:
+        found: list[dict[str, Any]] = []
+        for rel in shards:
+            if rel in whole:
+                continue
+            rows = _shard_rows(bodies[rel], new_names, new_works)
+            if rows is None:
+                shard = _load_yaml(root / rel)
+                if (not isinstance(shard, dict) or shard.get("schema") != SCHEMA
+                        or not isinstance(shard.get("fragments"), list)):
+                    return load_edges(root)
+                whole.add(rel)
+                rows = dict(enumerate(shard["fragments"]))
+            held[rel].update(rows)
+        for row in (row for rows in held.values() for row in rows.values()):
+            if isinstance(row, dict) and row.get("passage_id") in names:
+                found.append(row)
+        new_names, new_works = set(), set()
+        for row in found:
+            versions = row.get("english_versions")
+            if isinstance(versions, list):
+                new_names |= {str(one.get("passage_id")) for one in versions if isinstance(one, dict)}
+            if "no_harvest_alias" in row:
+                new_works.add(str(row.get("work_id")))
+        new_names -= names
+        new_works -= works
+        names |= new_names
+        works |= new_works
+    return {**data, "fragments": [*(data.get("fragments") or []),
+                                  *(held[rel][at] for rel in shards for at in sorted(held[rel]))]}
+
+
+class _NamedSourceData(dict):
+    """One kind of source record's data, read by id through the source library."""
+
+    def __init__(self, records, kind: str):
+        super().__init__()
+        self._records, self._kind = records, kind
+
+    def get(self, key, default=None):
+        record = self._records.get(key)
+        return record.data if record is not None and record.record_type == self._kind else default
+
+    def __contains__(self, key: object) -> bool:
+        return self.get(key) is not None
+
+    def __getitem__(self, key: str) -> dict[str, Any]:
+        value = self.get(key)
+        if value is None:
+            raise KeyError(key)
+        return value
+
+    def _whole(self, *_):
+        raise CatenaError("a named source view cannot be enumerated; use load_sources")
+
+    __iter__ = __len__ = keys = values = items = _whole
+
+
+def _named_sources(root: Path) -> Sources:
+    """`load_sources` for a caller that asks about known records only."""
+    records = _source_library(root).named_library(Path(root)).records
+    return Sources(*(_NamedSourceData(records, kind)
+                     for kind in ("work", "edition", "artifact", "segment", "passage")))
+
+
 def load_absences(root: Path = ROOT) -> dict[str, Any]:
     """Where a held work does not reach a language, and why."""
     path = root / ABSENCES_RELATIVE
@@ -1526,11 +1676,22 @@ def _publication_link_errors(root, sources, fragments, *, passage_ids=None, is_e
     return errors
 
 
-def validate(root: Path = ROOT) -> list[str]:
-    """Every reason the edge cannot be rendered, in a deterministic order."""
+def validate(root: Path = ROOT, *, passage_ids: Iterable[str] | None = None,
+             edges: dict[str, Any] | None = None) -> list[str]:
+    """Every reason the edge cannot be rendered, in a deterministic order.
+
+    `passage_ids` asks about those rows alone, reading only the rows and source
+    records they reach; `edges` is their `edges_naming`, when already read. Each named row meets every row-level rule. The
+    rules about the corpus as a whole, such as recorded absences, belong to the
+    unscoped call, which `make check-sources` runs.
+    """
+    selected = None if passage_ids is None else frozenset(str(one) for one in passage_ids)
     errors: list[str] = _catena_scope.validate(root)
     where = EDGES_RELATIVE.as_posix()
-    data = load_edges(root)
+    if selected is None:
+        data = load_edges(root)
+    else:
+        data = edges_naming(root, selected) if edges is None else edges
 
     declared = data.get("numbering")
     if declared != _projection.CANONICAL:
@@ -1539,7 +1700,7 @@ def validate(root: Path = ROOT) -> list[str]:
             f"{_projection.CANONICAL!r} and to nothing else (Rule 3)"
         )
 
-    sources = load_sources(root)
+    sources = load_sources(root) if selected is None else _named_sources(root)
     scope = _catena_scope.Scope(root, works=sources.works)
     forms = book_forms(root)
     equivalent = _author_equivalences(data, where, errors)
@@ -1575,6 +1736,11 @@ def validate(root: Path = ROOT) -> list[str]:
     seen: set[str] = set()
     for ordinal, fragment in enumerate(fragments, start=1):
         label = f"{where}: fragments[{ordinal}]"
+        if selected is not None and (
+                not isinstance(fragment, dict) or str(fragment.get("passage_id")) not in selected):
+            if isinstance(fragment, dict):
+                seen.add(str(fragment.get("passage_id")))
+            continue
         if not isinstance(fragment, dict):
             errors.append(f"{label} must be a mapping")
             continue
@@ -1660,6 +1826,22 @@ def validate(root: Path = ROOT) -> list[str]:
                     )
 
         errors.extend(_passage_errors(sources, label, passage_id, work_id, fragment, root=root))
+
+    if selected is not None:
+        def naming(field):
+            return {**data, field: [
+                entry for entry in data.get(field) or ()
+                if isinstance(entry, dict) and isinstance(entry.get("passage_ids"), list)
+                and selected & {str(one) for one in entry["passage_ids"]}]}
+
+        # A parallel is read against every blocked entry: its other members
+        # are blocked under their own names, not under the selected one.
+        errors.extend(_blocked_errors(sources, naming("blocked"), where, seen))
+        errors.extend(_parallel_errors(sources, naming("parallels"), where))
+        errors.extend(_english_version_errors(sources, fragments, passage_ids=selected))
+        errors.extend(_catena_snippets.reviewed(
+            root, sources, data, passage_ids=selected, only_selected=True)[1])
+        return sorted(errors)
 
     errors.extend(_blocked_errors(sources, data, where, seen))
     errors.extend(_parallel_errors(sources, data, where))

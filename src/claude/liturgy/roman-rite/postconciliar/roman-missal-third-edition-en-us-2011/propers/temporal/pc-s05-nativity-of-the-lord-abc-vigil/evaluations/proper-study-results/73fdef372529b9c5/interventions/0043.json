@@ -1,0 +1,6 @@
+{
+  "encoded": false,
+  "stage": "artifact-gates",
+  "text": "Artifact gates 1 passed. Before advancing, the driver ran the strict source projection outside the run: its first --check refused only because the projection predated the two source records registered in iteration 3; it was rebuilt with --strict (exit 0) and checked again (exit 0, 861 files current), and the gate was then advanced. The coordinator had released this projection from the shared heavy lock. The driver then committed the reviewed source checkpoint dd82644faf; all three editions report uncommitted: false at that commit (stamp 2026-12-24T11:26:52Z).",
+  "timestamp": "2026-12-24T11:29:29Z"
+}

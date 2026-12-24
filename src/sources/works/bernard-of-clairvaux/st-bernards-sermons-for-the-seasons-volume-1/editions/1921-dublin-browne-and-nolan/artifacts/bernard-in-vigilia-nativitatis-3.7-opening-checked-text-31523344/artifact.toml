@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-3.7-opening-checked-text-31523344"
+edition_id = "edition.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces part of one sermon in the Mount Melleray English translation of Bernard of Clairvaux published at Dublin in 1921, which is in the United States public domain by date of publication (the parent facsimile's rights_basis gives the evidence). It contains no Internet Archive markup or text-layer bytes."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-23 from page images of the facsimile ia-pdf-a943f64a, fetched whole again that day with the registered SHA-256. The tracked optical text ia-djvu-text-a66ad9a3 was the starting text and was corrected against the page. Printed pages 336-337, PDF pages 358-359."
+retrieved = "2026-12-23"
+sha256 = "3152334423a6de7cef65e9593297a737e0edac89e63a3565edb3b6da8007f445"
+byte_size = 844
+path = "src/sources/works/bernard-of-clairvaux/st-bernards-sermons-for-the-seasons-volume-1/editions/1921-dublin-browne-and-nolan/artifacts/bernard-in-vigilia-nativitatis-3.7-opening-checked-text-31523344/bernard-in-vigilia-nativitatis-3.7-opening.txt"
+derived_from = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.ia-pdf-a943f64a"
+transformation = "Read the named printed pages as images rendered at 250 dots per inch from the hashed facsimile with pdftoppm, and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced constituent-sermon-and-section locator; preserve the printed wording, capitalization, spelling, punctuation and typographic quotation marks; join line-end hyphenation and close the printer's spaces before punctuation and inside quotation marks; omit running heads, page numbers, footnotes and footnote markers. The English carries no section numbers: the section in each locator is assigned by collation with Patrologia Latina 183."
+indexable = true
+encoding = "utf-8"

@@ -1,0 +1,7 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/web-edition.toml",
+  "disposition": "PASS",
+  "iteration": 0,
+  "stage": "install-publication",
+  "summary": "Recorded the passed web review of the expansive study in web-edition.toml, created the three alpha release records under the standing authorization perpetual-public-repository-2026, linked the three readers in the Claude cell of the Nativity of the Lord row of library/novus-ordo-liturgy.md (Vigil Mass) with one claude: marker, gave the matching Claude cell of es/library/novus-ordo-liturgy.md its planned entry with a link to the English study, as the catalogue parity test requires, and added the publication entry to research/production-review.md. There is no Spanish edition, so no Spanish marker or release record was added. A fresh conversion is byte-identical to the reviewed one (SHA-256 141c77b8132ba81501b544fb8b7fa5bbb582b80554f62408c9ff6892fa768d8c); the inputs of the four accepted reviews and the web review, and the source identities, are the same before and after. The leaf web-edition check, the publication-phase proper-study check, the document-library check and the English/Spanish catalogue parity test pass. The scoped public-alpha check exits 1 only because the shared browser data are not built ('missing browser data output: bibles.json'). Owed to the push: tools/browser-products record and check, make check-sources, and the deployment gates in AGENTS.md. No PDF was built."
+}

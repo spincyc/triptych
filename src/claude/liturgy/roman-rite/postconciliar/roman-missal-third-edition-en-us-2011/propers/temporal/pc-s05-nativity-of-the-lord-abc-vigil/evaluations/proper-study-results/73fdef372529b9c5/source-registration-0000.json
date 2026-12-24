@@ -1,0 +1,62 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/source-dispositions.toml",
+  "disposition": "PASS",
+  "iteration": 0,
+  "notes": {
+    "checks": [
+      "source-library validate --bindings: exit 0, 151 bindings",
+      "source-dispositions --mode source: exit 0",
+      "check --phase research --require-source-dispositions --mode source --date 2026-12-24: exit 0",
+      "proper-chronology record --check and annotations --presentation orientation-v4 --check: exit 0",
+      "check-content-preflight bindings-valid, chronology-record-current, chronology-annotations-current, identifiers-resolve: exit 0",
+      "source-library validate, unscoped: exit 1 on ten errors in records this stage did not touch"
+    ],
+    "deferred": {
+      "durandus-rationale-vi-12-1568 (146)": [
+        "verified-transcription",
+        "passage-record"
+      ],
+      "durandus-rationale-vi-12-leaf-n50 (151)": [
+        "tracked-text-controller"
+      ],
+      "durandus-rationale-vi-13 (149)": [
+        "verified-transcription",
+        "passage-record"
+      ],
+      "older deferrals": "bindings 73, 74, 84, 85, 87, 88, 90, 113-115, 121, 123-125 and 148, unchanged; criteria in their rows"
+    },
+    "files_changed": [
+      "src/sources/works/william-durandus/rationale-divinorum-officiorum/editions/1612-lyon-tomus-secundus/artifacts/ia-leaf-n49-e7733255/artifact.toml",
+      "src/sources/works/william-durandus/rationale-divinorum-officiorum/editions/1612-lyon-tomus-secundus/artifacts/ia-leaf-n50-dd2922ff/artifact.toml",
+      "src/sources/works/william-durandus/rationale-divinorum-officiorum/editions/1612-lyon-tomus-secundus/artifacts/vi.12-checked-text-f631b8a4/",
+      "src/sources/works/william-durandus/rationale-divinorum-officiorum/editions/1612-lyon-tomus-secundus/passages/vi.12.toml",
+      "src/sources/commentary/fragment-loci/Ex.yaml",
+      "src/sources/commentary/translation-absences.yaml",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/source-bindings.toml",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/source-dispositions.toml",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/scope.md",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/interpretations.md"
+    ],
+    "ignored_binaries": [],
+    "newly_admitted_passages": [
+      "passage.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.12"
+    ],
+    "owed": [
+      "source inventory refresh for the four new records",
+      "make check-sources with the whole Catena and containment checks",
+      "src/sources/inventories/source-containment-v1.toml near line 314 lists the Lyon 1612 optical text under not_containers, but the volume also prints Beleth"
+    ],
+    "registered": [
+      "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-leaf-n49-e7733255",
+      "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-leaf-n50-dd2922ff",
+      "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.12-checked-text-f631b8a4",
+      "passage.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.12"
+    ],
+    "unscoped_validate_errors": [
+      "pc-s07-mary-holy-mother-of-god-abc source-bindings.toml: bindings[70].source_fingerprint is stale",
+      "nine tracked artifact files absent from the checkout: Augustine PL 44 n490 and n491; Pustet 1862 leaves 99, 100 and 101; Gregory of Nyssa PG 46 n351, n352 and n353, and the McCambley PDF"
+    ]
+  },
+  "stage": "source-registration",
+  "summary": "Durandus's Rationale VI.12 is registered (two page images, a checked transcription, a passage with its Catena edge and an absent-translation row) and admitted. The guide's 151 bindings now stand at 86 admitted, 47 not commentary and 18 deferred with their missing criteria, and scope.md agrees with them."
+}

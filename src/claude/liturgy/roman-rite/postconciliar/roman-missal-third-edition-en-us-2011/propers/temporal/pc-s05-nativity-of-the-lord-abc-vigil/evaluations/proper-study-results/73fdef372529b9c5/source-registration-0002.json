@@ -1,0 +1,62 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/source-dispositions.toml",
+  "disposition": "PASS",
+  "iteration": 2,
+  "notes": {
+    "bindings_changed": {
+      "115": "moved from the optical text to the passage; admitted",
+      "171": "added: page image n113, admitted as the parent of the transcription",
+      "172": "added: page image n114, deferred for want of a tracked text controller only",
+      "83": "fingerprint renewed"
+    },
+    "checks": [
+      "source-library validate --bindings: exit 0, 172 bindings",
+      "source-dispositions --mode source: exit 0",
+      "check --phase research --require-source-dispositions --mode source --date 2026-12-24: exit 0",
+      "proper-chronology record --check and annotations --presentation orientation-v4 --check: exit 0",
+      "check-content-preflight bindings-valid, chronology-record-current, chronology-annotations-current, identifiers-resolve: exit 0",
+      "source-library validate, unscoped, once after the last record edit: exit 1, output identical to iteration 1's ten errors, none in records this stage wrote"
+    ],
+    "confirmed": "Bindings 162-170: each passage is verified and has a Scripture edge that agrees with its row.",
+    "deferred": {
+      "older deferrals": "bindings 73, 74, 84, 85, 87, 88, 90, 113, 114, 121, 123-125, 146, 148, 149, 151 and 161, unchanged; criteria in their rows",
+      "sicard-mitrale-5-5-leaf-n114 (172)": [
+        "tracked-text-controller"
+      ]
+    },
+    "edges": {
+      "v.5": "Exodus 16:4-7, with Exodus 16:12-13, 2 Paralipomenon 20:1-17, Matthew 1:18, Isaiah 40:5, and Psalms 79:2, 23:1, 125:1-3, 131:11 and 143:5-7"
+    },
+    "files_changed": [
+      "src/sources/works/rupert-of-deutz/de-divinis-officiis/editions/latin-migne-pl-170/passages/iii.13.toml",
+      "src/sources/works/sicard-of-cremona/mitrale/editions/latin-migne-pl-213/artifacts/ia-leaf-n113-d25dc256/artifact.toml",
+      "src/sources/works/sicard-of-cremona/mitrale/editions/latin-migne-pl-213/artifacts/ia-leaf-n114-7d365e1e/artifact.toml",
+      "src/sources/works/sicard-of-cremona/mitrale/editions/latin-migne-pl-213/artifacts/v.5-checked-text-32122068/",
+      "src/sources/works/sicard-of-cremona/mitrale/editions/latin-migne-pl-213/passages/v.5.toml",
+      "src/sources/commentary/fragment-loci/Ex.yaml",
+      "src/sources/commentary/translation-absences.yaml",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/source-bindings.toml",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/source-dispositions.toml",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/scope.md",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/interpretations.md"
+    ],
+    "ignored_binaries": [],
+    "limits": "No English translation of the Mitrale was found in a bounded search; Open Library could not be reached. The work's composition date is recorded as not established. A web search summary reported a dating before 1195, which was not confirmed on a page and is not recorded.",
+    "newly_admitted_passages": [
+      "passage.sicard-of-cremona.mitrale.latin-migne-pl-213.v.5"
+    ],
+    "owed": [
+      "source inventory refresh for the four new Sicard records and the changed Rupert note, with the records of registrations 0 and 1",
+      "make check-sources with the whole Catena and containment checks"
+    ],
+    "registered": [
+      "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-leaf-n113-d25dc256",
+      "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-leaf-n114-7d365e1e",
+      "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.v.5-checked-text-32122068",
+      "passage.sicard-of-cremona.mitrale.latin-migne-pl-213.v.5"
+    ],
+    "rupert_note": "The sentence was checked against the transcription (lines 11, 14, 15 and 20) and replaced exactly as given; nothing else in the file changed. Binding 83 is the only binding in the checkout that names the passage; it was renewed after the chapter was reread."
+  },
+  "stage": "source-registration",
+  "summary": "Sicard's Mitrale V.5 is registered whole (two page images, a checked transcription, a passage with Scripture edges) and admitted, and the note of Rupert III.13 is corrected and its binding renewed. The guide's 172 bindings stand at 106 admitted, 47 not commentary and 19 deferred, and scope.md agrees with them."
+}

@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-2.8-3.10-checked-text-2372970f"
+edition_id = "edition.jacques-paul-migne.patrologia-latina-volume-183.1854-paris"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces eight sections of Bernard of Clairvaux's twelfth-century Latin as printed in the 1854 Paris volume of the Patrologia Latina, which is in the United States public domain by date of publication (the parent scan's rights_basis gives the reasoning). It is transcribed from page images rendered from the hashed Internet Archive scan and contains no Internet Archive markup, no optical-text bytes and none of the editors' notes."
+rights_jurisdiction = "United States"
+provenance = "Triptych manual transcription made from the page images of the hashed Internet Archive scan internet-archive-pdf-7a1e1e7a (SHA-256 7a1e1e7a...5fd1), fetched whole and re-hashed on 2026-12-23. The tracked optical text ia-djvu-text-44995734 was used to find the pages and was compared word by word afterwards; every difference was settled on the image. Columns 94-100, PDF pages 53-56."
+retrieved = "2026-12-23"
+sha256 = "2372970fdc97a15c2f8b93e1acff64eeabab38e28b9dc7e8d01b545d1d42ee81"
+byte_size = 14412
+path = "src/sources/works/jacques-paul-migne/patrologia-latina-volume-183/editions/1854-paris/artifacts/bernard-in-vigilia-nativitatis-2.8-3.10-checked-text-2372970f/bernard-in-vigilia-nativitatis-2.8-3.10.txt"
+derived_from = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.internet-archive-pdf-7a1e1e7a"
+transformation = "Read the named columns as images rendered at 300 dots per inch from the hashed scan with pdftoppm, cropped to half a print column at a time, and transcribe sermo II section 8 and sermo III sections 2-7 and 10, each section whole, with one sense unit, of one or more sentences, per LF-terminated UTF-8 line, each prefixed by a braced locator. The printed wording, spelling, capitals, punctuation and ligatures are kept, the printer's spaces before punctuation are closed and line-end hyphens are joined. Running heads, column numbers and letters, section numbers, note marks, inline Scripture references and italics are omitted. The bold marginal page numbers of the earlier edition and the editors' footnote are omitted too."
+indexable = true
+encoding = "utf-8"

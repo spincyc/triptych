@@ -237,6 +237,17 @@ APOSTROPHE_WORD_SLASH = re.compile(
     r"media|mnt|opt|proc|root|run|sbin|srv|sys|tmp|usr|var)\b)[A-Za-z]{2,})+"
     r"(?![\w/\\'-]|\.\w)"
 )
+# A quoted foreign word joined by a slash to its one-word gloss, as in
+# "'palaestae'/wrestling" in an admitted Catena edge, is a definition, not a
+# POSIX root path. Both words need three letters or more and nothing but
+# letters. A system or user root on either side ('word'/tmp, 'home'/name), a
+# further segment ('word'/gloss/file), an extension, a digit, a hyphen and a
+# path before the quote still fail the path scan.
+_ROOT_WORD = (r"(?:app|bin|boot|data|dev|etc|home|lib|lib32|lib64|media|mnt|nix|opt|private|proc|"
+              r"root|run|sbin|srv|sys|tmp|users?|usr|var|volumes|workspaces?)")
+QUOTED_WORD_GLOSS = re.compile(
+    r"(?<![\w./\\'])'(?!" + _ROOT_WORD + r"')[^\W\d_]{3,}'/(?!" + _ROOT_WORD
+    + r"\b)[^\W\d_]{3,}(?![\w/\\'-]|\.\w)", re.I)
 # A relative glob segment such as gpt-*/CYCLES.md or pustet-*/p400 is not a
 # root path, so `*` joins the word characters, dots and separators that a root
 # slash may not follow; /tmp/*/x and a slash after a space still refuse.
@@ -576,15 +587,16 @@ def public_files(files: dict[str, bytes], root: Path) -> None:
             # Keep wrapped raw tokens visible alongside decoded header values.
             operation_strings = [*strings, text]
         if any(root.resolve().as_posix() in value
-               or FILESYSTEM_PATH.search(APOSTROPHE_WORD_SLASH.sub(
-                   " ", CITATION_SUBITEM_SLASH.sub(
-                       " ", TRANSCRIPTION_LINE_BREAK.sub(
-                           "- ", QUOTED_SLASH_SUFFIX.sub(
-                               " ", URL_LANGUAGE_SEGMENT.sub(
-                                   " ", BARE_SYSTEM_ROOT.sub(
-                                       " ", HTML_CLOSING_TAG.sub(
-                                           " ", PLACEHOLDER_PATH.sub(
-                                               " ", HTTP_URL.sub(" ", value))))))))))
+               or FILESYSTEM_PATH.search(QUOTED_WORD_GLOSS.sub(
+                   " ", APOSTROPHE_WORD_SLASH.sub(
+                       " ", CITATION_SUBITEM_SLASH.sub(
+                           " ", TRANSCRIPTION_LINE_BREAK.sub(
+                               "- ", QUOTED_SLASH_SUFFIX.sub(
+                                   " ", URL_LANGUAGE_SEGMENT.sub(
+                                       " ", BARE_SYSTEM_ROOT.sub(
+                                           " ", HTML_CLOSING_TAG.sub(
+                                               " ", PLACEHOLDER_PATH.sub(
+                                                   " ", HTTP_URL.sub(" ", value)))))))))))
                for value in strings if not PREFLIGHT_TIMEOUT.fullmatch(value)):
             raise ArchiveError(f"private absolute filesystem path in {name}; "
                                "only result notes support --redact-repository-paths")

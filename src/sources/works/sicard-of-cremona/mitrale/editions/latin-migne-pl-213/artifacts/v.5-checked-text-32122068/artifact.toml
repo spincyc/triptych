@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.v.5-checked-text-32122068"
+edition_id = "edition.sicard-of-cremona.mitrale.latin-migne-pl-213"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces one chapter of Sicard of Cremona's Latin as printed in Migne's Patrologia Latina volume 213 (Paris: J.-P. Migne), a printing published long before 1931 and in the public domain in the United States (guidance/missals.md section 5, Cornell's chart as current on 1 January 2026); the underlying medieval text is likewise public domain. A faithful transcription adds no original authorship, and nothing of the Internet Archive's delivery is reproduced."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-23 from the page images artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-leaf-n113-d25dc256 (col. 216) and artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-leaf-n114-7d365e1e (cols. 217-218), registered in this edition; derived_from names the first. The page governs. The retained optical text layer artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813 (the chapter begins at line 15826) was compared word by word afterwards, to find slips, and every difference was settled on the images."
+retrieved = "2026-12-23"
+sha256 = "3212206816d3564fa723d07fdb3aa53221fa57afdcc42127f0e4f0aeddaef3ce"
+byte_size = 6804
+path = "src/sources/works/sicard-of-cremona/mitrale/editions/latin-migne-pl-213/artifacts/v.5-checked-text-32122068/sicard-mitrale-v-5.txt"
+derived_from = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-leaf-n113-d25dc256"
+transformation = "Read the named columns on the page images, in local crops of the unmodified fetched bytes, and transcribe the chapter after its heading with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume column or columns; preserve the printing's wording, spelling (including j and the ae/oe ligatures as printed), capitalization and punctuation; join line-end hyphenation; close up the space the printing sets before colons and semicolons and inside parentheses and quotation marks; italics are not marked; the raised numerals of the reference notes, the notes themselves and the marginal section letters are omitted; expand nothing."
+indexable = true
+encoding = "utf-8"

@@ -9,6 +9,7 @@ import copy
 import hashlib
 import io
 import json
+import re
 import os
 import sys
 import tempfile
@@ -165,9 +166,32 @@ path="{target}"
                 else:
                     row.pop("source_fingerprint", None)
 
-    def check(self):
+    def check(self, *, source_mode=True):
+        """Both modes answer alike: source mode reads records as they are named.
+
+        Only the print mode reads witness payloads, so a test about their bytes
+        asks it alone.
+        """
         self.save_rows()
-        return study.source_dispositions(self.root, "gpt", DOCUMENT)
+        if not source_mode:
+            return study.source_dispositions(self.root, "gpt", DOCUMENT)
+
+        def answer(metadata_only):
+            try:
+                return study.source_dispositions(
+                    self.root, "gpt", DOCUMENT, metadata_only=metadata_only), None
+            except ValueError as error:
+                return None, error
+
+        paths, refusal = answer(True)
+        whole, whole_refusal = answer(False)
+        self.assertEqual(str(refusal), str(whole_refusal))
+        if whole_refusal is not None:
+            raise whole_refusal
+        # The whole load also seals witness payloads, which source mode leaves out.
+        self.assertLessEqual(paths, whole)
+        self.assertEqual({path for path in whole - paths if path.suffix == ".toml"}, set())
+        return whole
 
     def admit(self):
         self.rows[0].update(disposition="admitted", passage_ids=[PASSAGE_ID],
@@ -185,6 +209,21 @@ path="{target}"
         return self.write("src/sources/commentary/fragment-loci.yaml", yaml.safe_dump({
             "schema": _catena.SCHEMA, "updated": "2026-07-22", "numbering": "vulgate",
             "fragments": [fragment]}))
+
+    def test_source_mode_never_loads_the_whole_library(self):
+        with patch.object(study, "_source_library", wraps=study._source_library) as opened:
+            self.save_rows()
+            study.source_dispositions(self.root, "gpt", DOCUMENT, metadata_only=True)
+        tool, library = study._source_library(self.root, metadata_only=True)
+        self.assertTrue(opened.called)
+        with self.assertRaises(tool.WholeLibraryRequired):
+            list(library.records)
+
+    def test_source_mode_reports_a_defect_in_an_unbound_ancestor(self):
+        self.edition.write_text(self.edition.read_text() + 'unknown_field = "stray"\n')
+        self.pin_bindings()
+        with self.assertRaisesRegex(ValueError, "unknown_field"):
+            self.check()
 
     def test_missing_handoff_fails_even_with_valid_checked_bindings(self):
         (self.leaf / study.SOURCE_DISPOSITIONS).unlink()
@@ -372,7 +411,7 @@ composed_basis="Synthetic fixture date only."
         payload = self.artifact.parent / "city-of-god.txt"
         payload.write_text("Different bytes, same false metadata.\n")
         with self.assertRaisesRegex(ValueError, "invalid reusable-source evidence"):
-            self.check()
+            self.check(source_mode=False)
 
     def test_restricted_text_cannot_be_admitted_even_with_refreshed_identity_pins(self):
         self.admit()
@@ -480,17 +519,40 @@ class WorkflowHandoffTests(unittest.TestCase):
     def test_new_runs_must_register_sources_then_pass_the_engine_gate_and_v6_seal(self):
         pipeline = json.loads((ROOT / "workflows/pipelines/proper-study.json").read_text())
         stages = {stage["id"]: stage for stage in pipeline["stages"]}
-        self.assertGreaterEqual(pipeline["version"], 23)
+        self.assertGreaterEqual(pipeline["version"], 24)
         self.assertEqual(stages["research"]["next"], "source-registration")
         self.assertEqual(stages["source-registration"]["next"], "research-preflight")
         checks = stages["research-preflight"]["checks"]
         self.assertIn("--require-source-dispositions", checks[0]["command"])
-        self.assertTrue(any("source-reader structure --strict --check" in check["command"] for check in checks))
         self.assertIn("--review-contract proper-study-v6", stages["research-review"]["review_input_command"])
         self.assertIn("--review-contract proper-study-v6", stages["web-review"]["review_input_command"])
         pub_checks = {c["id"]: c["command"] for c in stages["publication-gates"]["checks"]}
         self.assertNotIn("release-bindings", pub_checks)
         self.assertNotIn("document-library structure --check", pub_checks["document-catalogue"])
+
+    def test_nothing_covers_the_repository_until_the_homily_is_accepted(self):
+        pipeline = json.loads((ROOT / "workflows/pipelines/proper-study.json").read_text())
+        order = [stage["id"] for stage in pipeline["stages"]]
+        stages = {stage["id"]: stage for stage in pipeline["stages"]}
+        accepted = order.index("homily-review")
+        wide = re.compile(r"\bmake \w|source-reader|browser-(?:products|data)|public-(?:alpha|site)|"
+                          r"document-library|release-check|corpus-index|unittest|native-print")
+        for name in order[:accepted + 1]:
+            for check in stages[name].get("checks", []):
+                with self.subTest(stage=name, check=check["id"]):
+                    self.assertIsNone(wide.search(check["command"]))
+                    self.assertRegex(check["command"], r"\{proper\}|\{provider\}")
+            fragments = list(stages[name].get("fragments", []))
+            for extra in stages[name].get("fragments_when", []):
+                fragments += extra["fragments"]
+            for fragment in fragments:
+                text = (ROOT / "workflows/fragments" / fragment).read_text()
+                commands = "\n".join(re.findall(r"^```sh\n(.*?)^```", text, re.M | re.S))
+                with self.subTest(stage=name, fragment=fragment):
+                    self.assertIsNone(wide.search(commands))
+        strict = [name for name in order for check in stages[name].get("checks", [])
+                  if "source-reader structure --strict" in check["command"]]
+        self.assertEqual(["artifact-gates"], strict)
 
     def test_research_check_enforces_dispositions_when_the_pipeline_requests_it(self):
         with patch.object(study, "scope"), patch.object(study, "reference_only_contract"), \

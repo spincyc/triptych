@@ -1,0 +1,179 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/source-dispositions.toml",
+  "disposition": "PASS",
+  "iteration": 0,
+  "notes": {
+    "admitted_already_registered": [
+      "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-11-john-16-23-28"
+    ],
+    "bindings_changed": [
+      "108: now the Gregory passage, not the New Advent text",
+      "109: now the Ambrose passage",
+      "114: now the Bernard English passage",
+      "115: new, the Bernard Latin as textual control"
+    ],
+    "catena_edges_added": [
+      "Is.yaml: Gregory at Is 9:6, also Heb 13:8",
+      "Heb.yaml: Ambrose at Heb 13:8, also Ps 2:7 and Acts 13:32-33",
+      "Heb.yaml: Bernard, Latin and English, at Heb 13:8, also Is 9:6"
+    ],
+    "checks": [
+      "tools/source-library validate --bindings (this leaf): valid, 115 bindings",
+      "_proper_study.py source-dispositions --mode source: exit without errors",
+      "_proper_study.py check --phase research --mode source with authority, orientation-v4 and source-dispositions, --date 2027-01-01: no errors",
+      "scripts/_catena.py check, once: valid, 94350 fragments",
+      "check-content-preflight: bindings-valid, restricted-not-reproduced, chronology-record-current, chronology-annotations-current pass; references-used cannot run yet, since no References section is written",
+      "git diff --check: clean",
+      "tools/source-library validate, unscoped, once after the last record edit: valid"
+    ],
+    "checks_owed": [],
+    "chronology": "Not regenerated: this stage did not change verified.md or context.md, and both chronology checks report the files current.",
+    "cleanup": "Downloaded PDFs, page crops and the restricted Marialis cultus page were deleted. No __pycache__ remains under scripts, tools or src.",
+    "containment_inventory_updated": "src/sources/inventories/source-containment-v1.toml: constituent rows for De fide in NPNF II.10 and for the Vigil sermons in the 1909 anthology; three basis notes and one list of open items brought up to date.",
+    "corrections_for_the_reviewer": [
+      "Gregory had been quoted as 'the 1894 English' from New Advent's modernised text ('today, and forever'). Printed p. 345 has 'to-day, and for ever'. Binding 108, scope.md and interpretations.md now follow the print.",
+      "Bernard's passage was unnumbered and in optical text. It is In vigilia Nativitatis VI.3. 'So that we may say' and 'of the old law' are the 1909 translator's; the Latin has Siquidem and nemo sanctorum.",
+      "scope.md section 10: the list of rows owed is replaced by an account of what was done."
+    ],
+    "deferred": [
+      {
+        "binding_index": 31,
+        "id": "bede-homiliae-evangelii-1-7",
+        "missing_criteria": [
+          "clean-text: a checked transcription of Homily I.7 from the PL 94 OCR collated against the page images of its columns, retained as its own derived text artifact, or a cleaner public-domain witness",
+          "passage-record",
+          "text-date: the work record carries no composition date and none was checked here"
+        ]
+      },
+      {
+        "binding_index": 31,
+        "id": "bede-homiliae-evangelii-1-11",
+        "missing_criteria": [
+          "clean-text: a checked transcription of Homily I.11 (PL 94 cols. 54-58) collated against the page images, retained as its own derived text artifact, or a cleaner public-domain witness",
+          "passage-record",
+          "text-date: the work record carries no composition date and none was checked here"
+        ]
+      },
+      {
+        "binding_index": 33,
+        "id": "catena-aurea-lucam-2-15-20",
+        "missing_criteria": [
+          "clean-text: a checked transcription of the Catena on Luke 2:15-20 from this OCR collated against its page images, margins included",
+          "passage-record",
+          "quoted-text-attribution: the Greek expositor on 2:19 must be carried as the Catena's attribution to Metaphrastes, once its margin is read on the page image, and not resolved to an earlier Father"
+        ]
+      },
+      {
+        "binding_index": 34,
+        "id": "bernard-in-circumcisione-1-2-ocr",
+        "missing_criteria": [
+          "clean-text: a checked transcription of sermon 1 and of the rest of sermon 2 from the OCR, collated with the page images",
+          "passage-record",
+          "original-link: this English was not compared with the Latin; the library identifies a Latin and Spanish artifact and holds Spanish passages of both sermons"
+        ]
+      },
+      {
+        "binding_index": 41,
+        "id": "aquinas-super-galatas-4-l2-l3",
+        "missing_criteria": [
+          "clean-text: a checked transcription of Super Galatas cap. 4 lect. 2-3 from the 1857 printing (artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.dessain-volume-2-1857.book-facsimile-e8b81493, printed pp. 205-209)",
+          "passage-record"
+        ]
+      },
+      {
+        "binding_index": 45,
+        "id": "aquinas-super-hebraeos-1-l1",
+        "missing_criteria": [
+          "clean-text: a checked transcription of Super Hebraeos cap. 1 lect. 1 from the 1858 printing (edition.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.1858-dessain-volume-3)",
+          "passage-record"
+        ]
+      },
+      {
+        "binding_index": 50,
+        "id": "augustine-de-sancta-virginitate-5-6",
+        "missing_criteria": [
+          "work-record: a work record for De sancta virginitate and its constituent entry for NPNF I.3",
+          "passage-record",
+          "original-link: the Latin is not held or checked",
+          "scripture-extent"
+        ]
+      },
+      {
+        "binding_index": 106,
+        "id": "aquinas-super-hebraeos-13-l1",
+        "missing_criteria": [
+          "clean-text: a checked transcription of Super Hebraeos cap. 13 lect. 1 on v. 8 from the 1858 printing (edition.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.1858-dessain-volume-3, printed p. 397), from a copy whose columns are whole",
+          "passage-record"
+        ]
+      },
+      {
+        "binding_index": 113,
+        "id": "cassian-de-incarnatione-6-19",
+        "missing_criteria": [
+          "work-record: De incarnatione Domini contra Nestorium has no work record, and the containment entry for NPNF II.11 names Cassian by author only",
+          "author-standing: John Cassian has no row in the author-standing inventory",
+          "passage-record: a bounded constituent of the volume and a passage for VI.19",
+          "original-link: the English was not compared with the Latin, which was not read",
+          "text-date: no date for the treatise was established from a held source"
+        ]
+      }
+    ],
+    "git_ignored_files": [],
+    "leads": [
+      "cassiodorus-expositio-psalmorum-66-lead (63)"
+    ],
+    "limits": [
+      "Ambrose was read in the CCEL text only, not against the printed page or the Latin.",
+      "Gregory's Greek was not read.",
+      "The margin naming Metaphrastes in the Catena reads only 'Meta-' in the optical text; the page image was not read."
+    ],
+    "registered_and_admitted_passages": [
+      "passage.gregory-of-nazianzus.oration-38.1894-npnf2-7-ccel.2",
+      "passage.ambrose.de-fide.1896-npnf2-10-ccel.5.1.23-24",
+      "passage.bernard-of-clairvaux.sermons-of-st-bernard-on-advent-and-christmas.1909-london-washbourne.bernard-vigil-nativity-6.3",
+      "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-6.3"
+    ],
+    "registered_sources": [
+      "edition.gregory-of-nazianzus.oration-38.1894-npnf2-7-ccel",
+      "segment.gregory-of-nazianzus.oration-38.1894-npnf2-7-ccel.complete-oration",
+      "edition.ambrose.de-fide.1896-npnf2-10-ccel",
+      "segment.ambrose.de-fide.1896-npnf2-10-ccel.complete-work",
+      "artifact.bernard-of-clairvaux.sermons-of-st-bernard-on-advent-and-christmas.1909-london-washbourne.bernard-vigil-nativity-6.3-checked-text-e427e658",
+      "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-6.3-checked-text-4beca2d2"
+    ],
+    "row_counts": "116 rows for 115 bindings: 62 admitted, 44 not-commentary, 9 deferred, 1 lead, 0 rejected",
+    "rows_added": [
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115
+    ],
+    "rows_renewed": [
+      33,
+      34,
+      52,
+      63,
+      70,
+      73,
+      74,
+      104,
+      105
+    ],
+    "shared_defects_reported_not_repaired": [
+      "Theodoret, Quaestiones in Numeros 11: its Catena edge omits Num 6:22-27, which the question expounds.",
+      "author-standing-v1.toml has no row for John Cassian, Sedulius or Paul VI.",
+      "src/sources/calendars/postconciliar/propers.yaml misstates this Mass (Preface wording, order of the Entrance antiphons, missing proper Communicantes and solemn blessing).",
+      "tools/source-library fingerprint for one id loads the whole library; two such loads were started and stopped, and the scoped validator gave the values."
+    ],
+    "stale_inventories": [
+      "docs/catena-collection.md: the Isaiah and Hebrews counts, after four new edges",
+      "any generated source inventory that counts editions, artifacts, segments or passages"
+    ]
+  },
+  "stage": "source-registration",
+  "summary": "Reread and rewrote the nine rows whose bindings had changed, and gave rows to the new bindings, so all 115 bindings have current rows. Registered Gregory of Nazianzus Or. 38.2, Ambrose De fide V.1.23-24 and Bernard's Vigil sermon VI.3 in English and Latin with Catena edges; Cassian VI.19 is deferred."
+}

@@ -1,0 +1,11 @@
+schema = 1
+record_type = "passage"
+id = "passage.catholic-church.missale-romanum.vatican-typica-1962.christmas-es-1962-13-ianuarii-rubric"
+edition_id = "edition.catholic-church.missale-romanum.vatican-typica-1962"
+artifact_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+artifact_sha256 = "648fdb8fe830ed65a08aa4a95de6f94424c533ddf2398c8fc26b18735fd3518a"
+locus = "Proprium de Tempore, Die 13 ianuarii, In Commemoratione Baptismatis D. N. I. C., II classis, opening rubric, printed p. 42 (artifact PDF p. 123)"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-16"
+context = "Text-free visual-collation control: the page image of the CMAA 1962 facsimile rendered with pdftoppm at 150 dpi from the whole PDF, fetched whole from its source_url with curl on 2026-12-16 and matched with sha256sum before use. Read on the image, p. 42, right column, under the title of 13 January: the rubric beginning 'Si occurrat eodem die dominica I post Epiphaniam' appoints the Mass of the Holy Family when the first Sunday after the Epiphany falls on 13 January, with no commemoration of the Baptism of the Lord or of the Sunday; the Introit Ecce advenit and the Collect Deus, cuius Unigenitus follow."
+notes = "No PDF or PNG bytes are retained; the rubric incipit is quoted as a finding aid only. The repository calendar carries the same rule as the override baptism-is-omitted-when-holy-family-occurs in src/sources/calendars/roman-1962/rubrics.yaml."

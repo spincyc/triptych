@@ -13,6 +13,19 @@ Each study's `main.tex` is generated from the `theology-reference-v1`
 [document type](../document-schemas.md#document-types): change the leaf's
 `[document]` table or `format.tex`, never the entrypoint.
 
+A U.S. Spanish edition sits at `src/<provider>/theology/es-us/mariology/<slug>/`
+under [language paths](../repository.md#language-paths) and is cataloged in
+`es/library/mariology.md`. It is the same provider's study of the same subject
+as its English leaf, keeps that leaf's section architecture, and may read that
+leaf's research records only as leads to re-verify; it is written natively in
+Spanish and never translates the English prose. It follows
+[Natural, authentically Catholic Spanish prose (es-US)](../editorial.md#natural-authentically-catholic-spanish-prose-es-us),
+takes every quotation from an identified Spanish witness or the original
+language (`spanishwitness` backed by `research/renderings.toml`; never an
+English-mediated translation), prefers Spanish or original-language primary
+links and editions, and composes or translates no text for vocal prayer.
+(Maintainer decision, 2026-12-14, with the first Spanish Mariology work.)
+
 ## Governing priorities
 
 1. Preserve Christ's unique mediation and the completeness of public Revelation.

@@ -744,6 +744,76 @@ own calendar, with Year B in the U.S. postconciliar editions.
 - Authorized 2026-12-21: provider `gpt`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b`.
 - Authorized 2026-12-21: provider `gpt`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b`.
 
+On 14 December 2026 the maintainer opened Claude's second wave of U.S.
+Spanish editions on `feature/triptych/spanish`, on the terms stated for
+12 December 2026. It covers the U.S. postconciliar Third and Fourth Sundays of
+Advent, Year B (`pc-s03` for Sunday 13 December and `pc-s04` for Sunday
+20 December 2026), under the current three-document contract. Each is the
+Spanish edition of Claude's own accepted English study of the same identity.
+The same decision covers four more Claude works under their own profiles:
+- the postconciliar Christmas handbook
+  (`liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas`);
+- the 1962 Advent and Christmas handbooks
+  (`liturgy/roman-rite/1962/es-us/seasons/{advent,christmas}`);
+- the Guadalupe apparition study (`theology/es-us/mariology/guadalupe`).
+
+Each is written natively in Spanish with its English counterpart's section
+architecture. It opens these identities for that one provider and nothing else.
+On 23 December 2026 the maintainer asked for the wave to be completed and
+pushed to `main`, which the decision of 14 December had left out.
+
+- Authorized 2026-12-14: provider `claude`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b`.
+- Authorized 2026-12-14: provider `claude`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b`.
+
+The maintainer's 16 December 2026 request opens Claude's Christmas proper
+studies in both Missals and both languages: the Vigil of the Nativity, the
+Nativity, the Octave of the Nativity, Mary, the Holy Mother of God, and the
+Holy Family. In the 1962 Missal these are identities `05` (Thursday, 24
+December 2026), `06` (Friday, 25 December 2026, one identity, for which the
+Missal prints three Masses), `08`, the Octave of
+the Nativity (Friday, 1 January 2027), and `11`, the Holy Family on the first
+Sunday after the Epiphany (10 January 2027). The 1962 calendar keeps no
+separate feast of Mary, the Mother of God, on 1 January, so its 1 January
+study is the Octave of the Nativity. In the U.S. postconciliar Missal they
+are the four Christmas formula targets `PC-S05-ABC-VIGIL`, `PC-S05-ABC-NIGHT`,
+`PC-S05-ABC-DAWN` and `PC-S05-ABC-DAY` (24 and 25 December 2026), `PC-S06-B`
+(Sunday, 27 December 2026) and `PC-S07-ABC`, the Solemnity of Mary, the Holy
+Mother of God, on the Octave Day of the Nativity (Friday, 1 January 2027).
+Each identity has an English study and a U.S. Spanish edition under the
+current three-document contract. The Spanish editions follow the terms stated
+above for 12 and 13 December 2026: each is the Spanish edition of Claude's own
+English study of the same identity, keeps its section architecture, reads its
+research records only as leads to re-verify, and is written natively in
+Spanish, never translated from the English prose; the 1962 Spanish editions
+keep the Latin appointments. Each is an independent Claude production; no
+other provider's leaf of these identities, including GPT's `11` and Year B
+`pc-s06`, is an input. On 23 December 2026 the maintainer extended the decision
+from preparation on the feature branch to publication on `main`: each set may be
+pushed once its run is accepted, its record archived and the deploy gates pass.
+These authorizations open the twenty identities for that one provider and
+nothing else.
+
+- Authorized 2026-12-16: provider `claude`, identity `liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity`.
+- Authorized 2026-12-16: provider `claude`, identity `liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord`.
+- Authorized 2026-12-16: provider `claude`, identity `liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity`.
+- Authorized 2026-12-16: provider `claude`, identity `liturgy/roman-rite/1962/propers/temporal/11-holy-family`.
+- Authorized 2026-12-16: provider `claude`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil`.
+- Authorized 2026-12-16: provider `claude`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night`.
+- Authorized 2026-12-16: provider `claude`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn`.
+- Authorized 2026-12-16: provider `claude`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day`.
+- Authorized 2026-12-16: provider `claude`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b`.
+- Authorized 2026-12-16: provider `claude`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc`.
+- Authorized 2026-12-16: provider `claude`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity`.
+- Authorized 2026-12-16: provider `claude`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord`.
+- Authorized 2026-12-16: provider `claude`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity`.
+- Authorized 2026-12-16: provider `claude`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family`.
+- Authorized 2026-12-16: provider `claude`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil`.
+- Authorized 2026-12-16: provider `claude`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night`.
+- Authorized 2026-12-16: provider `claude`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn`.
+- Authorized 2026-12-16: provider `claude`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day`.
+- Authorized 2026-12-16: provider `claude`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b`.
+- Authorized 2026-12-16: provider `claude`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc`.
+
 ### Reference-only publication scope
 
 An additional authorization here replaces full appointed-text reproduction

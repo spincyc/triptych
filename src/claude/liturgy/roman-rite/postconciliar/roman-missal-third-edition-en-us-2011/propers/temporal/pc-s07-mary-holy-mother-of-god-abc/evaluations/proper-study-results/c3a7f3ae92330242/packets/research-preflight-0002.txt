@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v24
+WORKFLOW_DIGEST: a9ad3266dd87928c1db2cfdb7b4dee20cec7a5c07b8d1e20fe064190ef84d823
+RUN_ID: c3a7f3ae92330242
+COMMIT: 3e73679d11e48be8cf0720b93dc8f890823ca5c9
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-01","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc","provider":"claude","research_handoff":"workflows/handoffs/claude-christmas-propers-2026-12-23/s07.md"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-11","location":"src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/scope.md \u00a75 item 6 (lines 309-310)","problem":"The record says that Hilary 'reads the fruit of the earth as the Lord's sinless earthly body'. In the bound passage of the Tractatus on Psalm 66 the earth is our body, Adam's earth, and its fruit is the knowledge of God with the virtues that go with it, which Adam lost. That fruit was shown first in the Lord, who took an earthly body and did not sin ('fructum, qui ei in cognitione dei est, exhibuit in ipso illo primum domino nostro, qui terrenum corpus adsumpsit nihil peccans'), and then in patriarchs, prophets and apostles. The Lord's body is where the fruit first appears; it is not the fruit. The binding's own wording is accurate, the verse is not sung and no reading uses the point.","required_result":"State Hilary's sense: the earth is our human body, and its fruit, the knowledge of God that Adam lost, appeared first in the Lord, who took an earthly body without sin.","severity":"advisory"},{"id":"RES-12","location":"src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/scope.md \u00a79, Standing (lines 455-463)","problem":"The paragraph names nine ecclesiastical writers and then says 'Origen's row records censures', as if his were the only one. In src/sources/inventories/author-standing-v1.toml the rows of Theodoret (Second Council of Constantinople, his writings against Cyril and Ephesus) and of Didymus also record censures. Theodoret matters most here, because the record sets him beside Cyril on the Virgin and the Incarnation. His row adds that his exegesis is not what was condemned.","required_result":"Say that the rows of Origen, Theodoret and Didymus record censures, and that Theodoret's concerns his writings against Cyril and the Council of Ephesus, not his exegesis. Their structural-only use does not change.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

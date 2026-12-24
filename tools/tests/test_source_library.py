@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import contextlib
 import hashlib
 import importlib.machinery
 import importlib.util
@@ -12,6 +13,7 @@ import subprocess
 import sys
 import tempfile
 import textwrap
+import time
 import unittest
 from pathlib import Path
 from unittest.mock import patch
@@ -93,6 +95,97 @@ class SourceLibraryTests(unittest.TestCase):
             capture_output=True,
             check=False,
         )
+
+    def test_one_bindings_file_gets_the_same_errors_alone_as_in_a_whole_load(self) -> None:
+        """`validate --bindings` may read less; it may not find less."""
+        self.add_valid_vertical_fixture()
+        path = self.root / "src/gpt/theology/demo/research/source-bindings.toml"
+        clean = path.read_text(encoding="utf-8")
+        manifests = {
+            one: one.read_text(encoding="utf-8") for one in self.root.rglob("*.toml") if one != path
+        }
+        passage = next(one for one in manifests if one.name == "10-6.toml")
+        edition = next(one for one in manifests if one.name == "edition.toml")
+
+        def rebind(old: str, new: str):
+            self.assertIn(old, clean)
+            return lambda: path.write_text(clean.replace(old, new, 1), encoding="utf-8")
+
+        cases = {
+            "clean": lambda: None,
+            "unknown source": rebind(f'source_id = "{PASSAGE_ID}"', 'source_id = "passage.nobody.nothing.none.1"'),
+            "work bound as inspected": rebind(f'source_id = "{PASSAGE_ID}"', 'source_id = "work.augustine.de-civitate-dei"'),
+            "locus outside the work's pattern": rebind(f'loci = ["{LOCUS}"]', 'loci = ["chapter six"]'),
+            "wrong search count": rebind("matching_line_count = 0", "matching_line_count = 3"),
+            "duplicate state": rebind('states = ["inspected", "verified"]', 'states = ["inspected", "inspected"]'),
+            "wrong document": rebind('document = "theology/demo"', 'document = "theology/other"'),
+            "ancestor changed under a pin": lambda: edition.write_text(
+                manifests[edition].replace("Marcus Dods", "Another Hand"), encoding="utf-8"),
+            "cited record removed": passage.unlink,
+            "no main.tex": (self.root / "src/gpt/theology/demo/main.tex").unlink,
+        }
+        prefix = path.relative_to(self.root).as_posix() + ": "
+        for name, break_it in cases.items():
+            with self.subTest(name):
+                break_it()
+                whole = [e for e in SOURCE_LIBRARY.load_library(self.root).errors if e.startswith(prefix)]
+                alone = [e for e in SOURCE_LIBRARY.load_bound_library(self.root, path).errors if e.startswith(prefix)]
+                self.assertEqual(alone, whole)
+                self.assertEqual(bool(whole), name != "clean", whole)
+                result = self.run_cli("validate", "--bindings", str(path))
+                self.assertEqual(result.returncode, int(name != "clean"), result.stderr)
+                path.write_text(clean, encoding="utf-8")
+                for one, text in manifests.items():
+                    one.write_text(text, encoding="utf-8")
+
+    def test_records_read_by_name_refuse_to_be_enumerated(self) -> None:
+        self.add_valid_vertical_fixture()
+        library = SOURCE_LIBRARY.named_library(self.root)
+        whole = SOURCE_LIBRARY.load_library(self.root)
+        for source_id, record in whole.records.items():
+            self.assertEqual(library.records[source_id], record)
+            self.assertEqual(SOURCE_LIBRARY.source_fingerprint(library, source_id),
+                             SOURCE_LIBRARY.source_fingerprint(whole, source_id))
+        self.assertNotIn("work.nobody.nothing", library.records)
+        self.assertNotIn("artifact.augustine.de-civitate-dei.npnf-dods", library.records)
+        for enumerate_it in (list, len, lambda r: list(r.values()), lambda r: list(r.items())):
+            with self.assertRaises(SOURCE_LIBRARY.WholeLibraryRequired):
+                enumerate_it(library.records)
+
+    def test_a_passage_filed_under_a_padded_name_is_found_without_a_library_walk(self) -> None:
+        from unittest.mock import patch
+
+        import _document_schema
+
+        self.add_valid_vertical_fixture()
+        passages = (self.root / "src/sources/works/augustine/de-civitate-dei/editions/npnf-dods/passages")
+        (passages / "10-6.toml").rename(passages / "010-006.toml")
+        with patch.object(_document_schema, "_scan_source_index", side_effect=AssertionError("walked")):
+            library = SOURCE_LIBRARY.named_library(self.root)
+            self.assertEqual(library.records[PASSAGE_ID].path.name, "010-006.toml")
+
+    def test_ids_that_omit_their_directory_are_found_without_a_library_walk(self) -> None:
+        from unittest.mock import patch
+
+        import _document_schema
+
+        works = "src/sources/works"
+        acta = f"{works}/holy-see/acta-apostolicae-sedis/editions/1958-acta-aas-050"
+        kept = {
+            "edition.book-of-jubilees.charles-1913":
+                f"{works}/anonymous/book-of-jubilees/editions/charles-1913/edition.toml",
+            "edition.acta-papal-archives.aas.050.1958-acta-aas-050": f"{acta}/edition.toml",
+            "artifact.acta-papal-archives.aas.050.historical-text-1a": f"{acta}/artifacts/acta-historical-text-1a/artifact.toml",
+            "artifact.acta-papal-archives.ass.025.vatican-pdf-2b":
+                f"{works}/holy-see/acta-sanctae-sedis/editions/1892-acta-ass-025/artifacts/vatican-pdf-2b/artifact.toml",
+        }
+        for source_id, path in kept.items():
+            self.write(path, f'id = "{source_id}"\n')
+        with patch.object(_document_schema, "_scan_source_index", side_effect=AssertionError("walked")):
+            index = _document_schema._LazySourceIndex(self.root)
+            for source_id, path in kept.items():
+                with self.subTest(source_id):
+                    self.assertEqual(index[source_id], self.root / path)
 
     def add_valid_vertical_fixture(self, passage_text: str = "The City offers Sacrifice.") -> bytes:
         artifact_bytes = (
@@ -711,6 +804,9 @@ class SourceLibraryTests(unittest.TestCase):
 
         good = f'work_id = "{WORK_ID}"\npattern = "preface"\nbasis = "It stands before Book 1."'
         self.assertNotIn("locus does not match", complaints(good))
+        bindings = next((self.root / "src").glob("*/**/research/source-bindings.toml"))
+        self.assertNotIn("locus does not match", "\n".join(
+            SOURCE_LIBRARY.load_bound_library(self.root, bindings).errors))
         self.assertIn("locus does not match", complaints(good.replace('"preface"', '"prefaces"')))
         for wrong, said in (
             ((good.replace(WORK_ID, "work.nobody.nothing"),), "is not a work with a locus_pattern"),
@@ -3634,6 +3730,106 @@ class SourceLibraryTests(unittest.TestCase):
         self.assertIn(f"{paths[3]}: text: set", result.stdout)
         self.assertIn(f"{paths[3]}: eol: lf", result.stdout)
         self.assertIn(f"{paths[3]}: whitespace: unspecified", result.stdout)
+
+    def uncached(self, **options):
+        with patch.dict(os.environ, {"TRIPTYCH_LIBRARY_CACHE": "0"}):
+            return SOURCE_LIBRARY.load_library(self.root, **options)
+
+    def test_one_error_free_entry_serves_both_validation_modes(self) -> None:
+        self.add_valid_vertical_fixture()
+        for first, second in ((True, False), (False, True)):
+            with self.subTest(built_with_fingerprints=first):
+                directory = self.cached()
+                shutil.rmtree(directory, ignore_errors=True)
+                built = SOURCE_LIBRARY.load_library(self.root, check_binding_fingerprints=first)
+                with patch.object(SOURCE_LIBRARY, "_load_from_manifests", side_effect=AssertionError("second build")):
+                    other = SOURCE_LIBRARY.load_library(self.root, check_binding_fingerprints=second)
+                self.assertEqual(built, other)
+                self.assertTrue(os.path.samefile(
+                    SOURCE_LIBRARY._library_cache_entry(self.root, True),
+                    SOURCE_LIBRARY._library_cache_entry(self.root, False)))
+
+    def test_an_unchecked_entry_never_hides_a_stale_binding_fingerprint(self) -> None:
+        self.add_valid_vertical_fixture()
+        self.cached()
+        work = self.root / "src/sources/works/augustine/de-civitate-dei/work.toml"
+        work.write_text(work.read_text().replace("De civitate Dei", "Changed title!!"))
+        self.assertEqual([], SOURCE_LIBRARY.load_library(self.root, check_binding_fingerprints=False).errors)
+        for _ in range(2):  # built from the unchecked entry's tables, then read back
+            checked = SOURCE_LIBRARY.load_library(self.root)
+            self.assertIn("source_fingerprint must be", "\n".join(checked.errors))
+            self.assertEqual(self.uncached(), checked)
+        self.assertEqual([], SOURCE_LIBRARY.load_library(self.root, check_binding_fingerprints=False).errors)
+        # Nor does the checked entry lend its refusal to an unchecked load.
+        SOURCE_LIBRARY._library_cache_entry(self.root, False).unlink()
+        self.assertEqual([], SOURCE_LIBRARY.load_library(self.root, check_binding_fingerprints=False).errors)
+
+    def test_simultaneous_loads_after_an_edit_build_one_entry(self) -> None:
+        import threading
+
+        self.add_valid_vertical_fixture()
+        self.cached()
+        original, builds, inside = SOURCE_LIBRARY._load_from_manifests, [], threading.Event()
+
+        def slow(*args, **options):
+            builds.append(threading.current_thread().name)
+            inside.set()
+            time.sleep(0.3)
+            return original(*args, **options)
+
+        results: list[object] = []
+        with patch.object(SOURCE_LIBRARY, "_load_from_manifests", side_effect=slow):
+            threads = [threading.Thread(target=lambda: results.append(SOURCE_LIBRARY.load_library(self.root)))
+                       for _ in range(3)]
+            threads[0].start()
+            self.assertTrue(inside.wait(30))
+            for thread in threads[1:]:
+                thread.start()
+            for thread in threads:
+                thread.join(60)
+        self.assertEqual(1, len(builds))
+        self.assertEqual([self.uncached()] * 3, results)
+
+    def test_a_builder_clears_what_an_interrupted_builder_left(self) -> None:
+        self.add_valid_vertical_fixture()
+        directory = self.cached()
+        directory.mkdir(parents=True)
+        aside = directory / f"{SOURCE_LIBRARY.LIBRARY_CACHE_VERSION}-killed-fp.1.tmp"
+        aside.write_text("partial")
+        kept = directory / "notes.txt"
+        kept.write_text("not a builder's file")
+        SOURCE_LIBRARY.load_library(self.root)
+        self.assertFalse(aside.exists())
+        self.assertTrue(kept.exists())
+
+    def test_validate_and_prepare_report_the_same_from_a_build_and_an_entry(self) -> None:
+        self.add_valid_vertical_fixture()
+        self.cached()
+
+        def run(*arguments):
+            output, trouble = io.StringIO(), io.StringIO()
+            with contextlib.redirect_stdout(output), contextlib.redirect_stderr(trouble):
+                code = SOURCE_LIBRARY.main(["--root", str(self.root), *arguments])
+            return code, output.getvalue(), trouble.getvalue()
+
+        built = run("validate")
+        self.assertEqual(0, built[0])
+        self.assertIn("bindings=2", built[1])
+        with patch.object(SOURCE_LIBRARY, "_load_from_manifests", side_effect=AssertionError("second build")):
+            self.assertEqual(built, run("validate"))
+            self.assertEqual((0, "source-library cache: current\n", ""), run("prepare"))
+        work = self.root / "src/sources/works/augustine/de-civitate-dei/work.toml"
+        work.write_text(work.read_text().replace("De civitate Dei", "Changed title!!"))
+        # Preparation leaves the refusal to the checks that own it.
+        code, output, trouble = run("prepare")
+        self.assertEqual((0, ""), (code, trouble))
+        self.assertIn("built; ", output)
+        refused = run("validate")
+        self.assertEqual(1, refused[0])
+        self.assertIn("source_fingerprint must be", refused[2])
+        with patch.dict(os.environ, {"TRIPTYCH_LIBRARY_CACHE": "0"}):
+            self.assertEqual(refused, run("validate"))
+            self.assertIn("not kept", run("prepare")[1])
 
 
 if __name__ == "__main__":

@@ -1,0 +1,47 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Adviento: manual para el tiempo de la venida del Señor"
+pdfsubject = 'Manual para vivir el Adviento según el rito romano de 1962: las tres venidas del Señor; cómo aprendió la Iglesia a guardar este tiempo; la vela, la oración, el ayuno y la limosna, una regla para el tiempo y la confesión; las semanas, las Témporas, las grandes antífonas y la Vigilia, con los Padres en cada paso; Belén, la casa del pan, los pañales y el pesebre, el admirable intercambio y la noche santa; con lecturas para cada día, las oraciones e himnos del tiempo y la ley de entonces y de ahora.'
+pdfkeywords = 'Adviento, rito romano de 1962, Padres de la Iglesia, Témporas, grandes antífonas, Rorate, ayuno, oración, confesión'
+title-style = "series-detail"
+series-line = 'Un manual de Triptych para los tiempos litúrgicos'
+title = 'Adviento'
+subtitle = "Manual para el tiempo de la venida del Señor"
+title-detail = '''\textit{Missale Romanum} y \textit{Breviarium Romanum} de 1962\\[0.35em]
+según las \textit{Rubricae Breviarii et Missalis Romani} del 26 de julio de 1960'''
+title-notice = '''Para la ley de la Iglesia y los oficios de su propia iglesia, sigan a su
+parroquia y su calendario; el apéndice \textit{Fechas, fuentes y límites} da las fuentes y sus límites.'''
+body = [
+  'sections/05-al-lector',
+  'sections/10-conoce-el-buey-a-su-dueno',
+  'sections/12-las-tres-venidas',
+  'sections/14-como-aprendio-la-iglesia',
+  'sections/20-velar',
+  'sections/22-la-oracion',
+  'sections/24-ayuno-y-limosna',
+  'sections/26-una-regla-para-el-adviento',
+  'sections/28-la-confesion',
+  'sections/30-primera-semana',
+  'sections/31-segunda-semana',
+  'sections/32-tercera-semana',
+  'sections/33-las-temporas',
+  'sections/34-cuarta-semana',
+  'sections/35-las-grandes-antifonas',
+  'sections/36-la-vigilia',
+  'sections/40-la-casa-del-pan',
+  'sections/42-envuelto-en-panales',
+  'sections/44-el-admirable-intercambio',
+  'sections/48-la-noche-santa',
+]
+apparatus = [
+  'sections/90-lecturas-de-cada-dia',
+  'sections/92-oraciones',
+  { source = 'sections/95-acerca-de-este-libro', roles = ['scope-appendix'] },
+  { source = 'sections/99-referencias', roles = ['references'] },
+]

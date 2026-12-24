@@ -1,0 +1,246 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/source-dispositions.toml",
+  "disposition": "PASS",
+  "iteration": 2,
+  "notes": {
+    "accidental_exposure": "No closed file was opened. A process listing showed the command line of a source-registration worker in another lane (paths only).",
+    "admitted_passages_new_rows": [
+      "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-66-explanation-3",
+      "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-66-explanation-4",
+      "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-66-explanation-5-6",
+      "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-1-reply-2",
+      "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-03-john-06-05-09",
+      "passage.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-csel50-latin.q-011",
+      "passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.228"
+    ],
+    "advisories": "RES-11 and RES-12 were already cleared by research in scope.md sections 5 and 9; both passages were read here and nothing was changed.",
+    "catena_edges_added": [],
+    "checks": [
+      "packet SHA-256: matches",
+      "tools/source-library validate --bindings (this leaf): valid, 172 bindings",
+      "_proper_study.py source-dispositions --mode source: exit 0",
+      "_proper_study.py check --phase research --mode source with authority, orientation-v4 and source-dispositions, --date 2027-01-01: exit 0",
+      "check-content-preflight --edition research: exit 1, for chronology-claims-supported, references-used and unquoted-not-quoted only; each error says that a study page (the orientation table or the References section) is missing, and no study is written yet. bindings-valid, restricted-not-reproduced and the chronology currency checks pass",
+      "git diff --check on the leaf: clean",
+      "tools/source-library validate, unscoped, once, after the last record edit: valid, exit 0"
+    ],
+    "checks_owed": [],
+    "chronology": "Not regenerated: it pins neither changed file, and the preflight reports the record and annotations current.",
+    "deferred_unchanged": [
+      {
+        "binding": 31,
+        "id": "bede-homiliae-evangelii-1-7",
+        "missing_criteria": [
+          "clean-text: a checked transcription of Homily I.7 from the PL 94 OCR collated against the page images of its columns, retained as its own derived text artifact, or a cleaner public-domain witness",
+          "passage-record",
+          "text-date: the work record carries no composition date and none was checked here"
+        ]
+      },
+      {
+        "binding": 31,
+        "id": "bede-homiliae-evangelii-1-11",
+        "missing_criteria": [
+          "clean-text: a checked transcription of Homily I.11 (PL 94 cols. 54-58) collated against the page images, retained as its own derived text artifact, or a cleaner public-domain witness",
+          "passage-record",
+          "text-date: the work record carries no composition date and none was checked here"
+        ]
+      },
+      {
+        "binding": 33,
+        "id": "catena-aurea-lucam-2-15-20",
+        "missing_criteria": [
+          "clean-text: a checked transcription of the Catena on Luke 2:15-20 from this OCR collated against its page images, margins included",
+          "passage-record",
+          "quoted-text-attribution: the Greek expositor on 2:19 must be carried as the Catena's attribution to Metaphrastes, once its margin is read on the page image, and not resolved to an earlier Father"
+        ]
+      },
+      {
+        "binding": 34,
+        "id": "bernard-in-circumcisione-1-2-ocr",
+        "missing_criteria": [
+          "clean-text: a checked transcription of sermon 1 and of the rest of sermon 2 from the OCR, collated with the page images",
+          "passage-record",
+          "original-link: this English was not compared with the Latin; the library identifies a Latin and Spanish artifact and holds Spanish passages of both sermons"
+        ]
+      },
+      {
+        "binding": 41,
+        "id": "aquinas-super-galatas-4-l2-l3",
+        "missing_criteria": [
+          "clean-text: a checked transcription of Super Galatas cap. 4 lect. 2-3 from the 1857 printing (artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.dessain-volume-2-1857.book-facsimile-e8b81493, printed pp. 205-209)",
+          "passage-record"
+        ]
+      },
+      {
+        "binding": 45,
+        "id": "aquinas-super-hebraeos-1-l1",
+        "missing_criteria": [
+          "clean-text: a checked transcription of Super Hebraeos cap. 1 lect. 1 from the 1858 printing (edition.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.1858-dessain-volume-3)",
+          "passage-record"
+        ]
+      },
+      {
+        "binding": 50,
+        "id": "augustine-de-sancta-virginitate-5-6",
+        "missing_criteria": [
+          "work-record: a work record for De sancta virginitate and its constituent entry for NPNF I.3",
+          "passage-record",
+          "original-link: the Latin is not held or checked",
+          "scripture-extent"
+        ]
+      },
+      {
+        "binding": 106,
+        "id": "aquinas-super-hebraeos-13-l1",
+        "missing_criteria": [
+          "clean-text: a checked transcription of Super Hebraeos cap. 13 lect. 1 on v. 8 from the 1858 printing (edition.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.1858-dessain-volume-3, printed p. 397), from a copy whose columns are whole",
+          "passage-record"
+        ]
+      },
+      {
+        "binding": 113,
+        "id": "cassian-de-incarnatione-6-19",
+        "missing_criteria": [
+          "work-record: De incarnatione Domini contra Nestorium has no work record, and the containment entry for NPNF II.11 names Cassian by author only",
+          "author-standing: John Cassian has no row in the author-standing inventory",
+          "passage-record: a bounded constituent of the volume and a passage for VI.19",
+          "original-link: the English was not compared with the Latin, which was not read",
+          "text-date: no date for the treatise was established from a held source"
+        ]
+      },
+      {
+        "binding": 128,
+        "id": "theophilus-paschal-letter-leo-165",
+        "missing_criteria": [
+          "clean-text: a checked transcription of the extract from the 1881 volume, collated with its page image",
+          "work-record: the paschal letters of Theophilus of Alexandria have no work record",
+          "author-standing: Theophilus of Alexandria has no row in the author-standing inventory",
+          "passage-record: a passage for the extract in cap. VII of the testimonies",
+          "quoted-text-attribution: the extract must be carried as the testimonies give it, until the letter itself is identified"
+        ]
+      },
+      {
+        "binding": 156,
+        "id": "gregory-nazianzen-oration-38-setting",
+        "missing_criteria": [
+          "passage-record: passages for sections 1, 3, 4, 13, 17 and 18 in the bound CCEL edition, if a study comes to use them",
+          "original-link: the English was not compared with the Greek, which was not read"
+        ]
+      },
+      {
+        "binding": 161,
+        "id": "athanasius-ad-epictetum-7",
+        "missing_criteria": [
+          "clean-text: a checked transcription of section 7 from this OCR, collated with the images of printed pp. 572-573",
+          "passage-record"
+        ]
+      }
+    ],
+    "downloads": "The 2002 Missal PDF and the 2027 USCCB calendar PDF were fetched from their recorded addresses, matched to their registered SHA-256, read and deleted.",
+    "for_the_reviewer": [
+      "166, 167 and 168 are admitted on edges at John 6:5-9, Gen 27:1-33 and Gen 27:33. None records the verse of Numbers it quotes (6:26, 6:27, 6:27), and the rows say so, as rows 138 and 152-155 do. Num.yaml was not changed.",
+      "166: the held Greek passage was read whole at this stage, where the binding says that research read around the quotation.",
+      "168: Alcuin repeats Ambrosiaster nearly word for word, so the row does not count him as a separate witness.",
+      "162-164: read in O'Sullivan's abridged English only."
+    ],
+    "git_ignored_files": "none of this stage's; the nine ignored binaries of another guide are still there",
+    "leads": [
+      "cassiodorus-expositio-psalmorum-66-lead"
+    ],
+    "limits": [
+      "Robertson's table and note (170) were read in the optical text.",
+      "The 2002 Missal pages (171) were read in the PDF's text layer, not as page images.",
+      "guidance/sources.md, guidance/catena.md and guidance/reading-plan-for-agents.md were read. guidance/liturgy/propers-three-documents.md, guidance/editorial.md and guidance/document-schemas.md, which the shared contract also names, were not read in this pass."
+    ],
+    "records_changed": [
+      "research/source-dispositions.toml (eleven rows appended)",
+      "research/scope.md section 10, Bindings 162-172 (one paragraph on the rows)"
+    ],
+    "registered_sources_new": [],
+    "rejected": [],
+    "row_counts": "173 rows for 172 bindings: 110 admitted, 12 deferred, 1 lead, 50 not-commentary, 0 rejected",
+    "rows_added": [
+      {
+        "binding_index": 162,
+        "disposition": "admitted",
+        "id": "bellarmine-psalm-66-explanation-3",
+        "relationship": "direct-exegesis",
+        "source_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-66-explanation-3"
+      },
+      {
+        "binding_index": 163,
+        "disposition": "admitted",
+        "id": "bellarmine-psalm-66-explanation-4",
+        "relationship": "direct-exegesis",
+        "source_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-66-explanation-4"
+      },
+      {
+        "binding_index": 164,
+        "disposition": "admitted",
+        "id": "bellarmine-psalm-66-explanation-5-6",
+        "relationship": "direct-exegesis",
+        "source_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-66-explanation-5-6"
+      },
+      {
+        "binding_index": 165,
+        "disposition": "admitted",
+        "id": "aquinas-st-3-37-1-ad-2",
+        "relationship": "direct-exegesis",
+        "source_id": "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-1-reply-2"
+      },
+      {
+        "binding_index": 166,
+        "disposition": "admitted",
+        "id": "cyril-in-ioannem-6-5-9",
+        "relationship": "analogue",
+        "source_id": "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-03-john-06-05-09"
+      },
+      {
+        "binding_index": 167,
+        "disposition": "admitted",
+        "id": "ambrosiaster-quaestio-11",
+        "relationship": "analogue",
+        "source_id": "passage.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-csel50-latin.q-011"
+      },
+      {
+        "binding_index": 168,
+        "disposition": "admitted",
+        "id": "alcuin-in-genesim-228",
+        "relationship": "analogue",
+        "source_id": "passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.228"
+      },
+      {
+        "binding_index": 169,
+        "disposition": "not-commentary",
+        "id": "payne-smith-notes-cyril-luke-sermons-1-3",
+        "relationship": "not-commentary",
+        "source_id": "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-01-sermons-01-11-text-3081e336"
+      },
+      {
+        "binding_index": 170,
+        "disposition": "not-commentary",
+        "id": "robertson-notes-athanasius-letter-59",
+        "relationship": "not-commentary",
+        "source_id": "artifact.nicene-and-post-nicene-fathers.series-2-volume-4.new-york-1892.ia-djvu-text-ae54c8ba"
+      },
+      {
+        "binding_index": 171,
+        "disposition": "not-commentary",
+        "id": "missale-romanum-2002-further-pages",
+        "relationship": "not-commentary",
+        "source_id": "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944"
+      },
+      {
+        "binding_index": 172,
+        "disposition": "not-commentary",
+        "id": "usccb-calendar-2027-further-pages",
+        "relationship": "not-commentary",
+        "source_id": "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57"
+      }
+    ],
+    "stale_inventories": [],
+    "tool_or_shared_defects": []
+  },
+  "stage": "source-registration",
+  "summary": "Eleven rows were added, for bindings 162-172: seven admitted passages and four controls that are not commentary. All 172 bindings now have current rows; no earlier row changed. No source record, passage or Catena edge was added or needed."
+}

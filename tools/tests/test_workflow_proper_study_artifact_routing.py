@@ -113,7 +113,10 @@ class EngineFixture:
         (self.root / 'check.py').write_text(
             'import pathlib,sys\n'
             'pathlib.Path("artifact-check-ran").write_text("checked")\n'
-            'sys.exit(int(pathlib.Path("artifact-check-fails").exists()))\n')
+            'fails = pathlib.Path("artifact-check-fails")\n'
+            '# An empty file fails every check at the gate; otherwise it names them.\n'
+            'named = fails.read_text().split() if fails.exists() else None\n'
+            'sys.exit(int(named is not None and (not named or sys.argv[1] in named)))\n')
         self.inputs = {}
         for stage in self.workflow['stages']:
             if 'review_input_command' in stage:
@@ -122,7 +125,7 @@ class EngineFixture:
                 self.inputs[stage['id']].write_text('original reviewed fixture bytes\n')
                 stage['review_input_command'] = f'python3 seal.py {name}'
             for check in stage.get('checks', []):
-                check['command'] = 'python3 check.py' if stage['id'] == 'artifact-gates' else 'true'
+                check['command'] = f"python3 check.py {check['id']}" if stage['id'] == 'artifact-gates' else 'true'
         if mutate:
             mutate(self.workflow)
         path.write_text(json.dumps(self.workflow))

@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.iii.13-checked-text-5c659cff"
+edition_id = "edition.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces one chapter of Rupert of Deutz's Latin as printed in Migne's Patrologia Latina volume 170, a printing published long before 1931 and in the public domain in the United States (guidance/missals.md section 5); the medieval text is likewise public domain. A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-23 from the page images ia-leaf-n39 (col. 68), ia-leaf-n40 (cols. 69-70) and ia-leaf-n41 (col. 71), registered in this edition and fetched again that day with the registered hashes; derived_from names the first of the three. The tracked optical text ia-djvu-ocr-2e2ca850 (lines 4618-4778) was the starting text and was corrected against the page."
+retrieved = "2026-12-23"
+sha256 = "5c659cfff841a5e9e5db01454dfad008cd4b0f8006c51648ab34dcf9b7cb11d5"
+byte_size = 7212
+path = "src/sources/works/rupert-of-deutz/de-divinis-officiis/editions/latin-migne-pl-170/artifacts/iii.13-checked-text-5c659cff/rupert-de-div-off-iii-13.txt"
+derived_from = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-leaf-n39-d84d6c27"
+transformation = "Read the named columns on the page images, in local crops of the unmodified fetched bytes, and transcribe the chapter with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume column or columns; preserve the printing's wording, spelling (including j and the ae and oe ligatures as printed), capitalization, punctuation, guillemets and inline references, and its misprints; close the printer's spaces before punctuation and inside guillemets, and join line-end hyphenation; omit italics, column letters and running heads."
+indexable = true
+encoding = "utf-8"

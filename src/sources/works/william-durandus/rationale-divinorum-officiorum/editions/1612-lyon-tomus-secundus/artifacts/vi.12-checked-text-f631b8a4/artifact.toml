@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.12-checked-text-f631b8a4"
+edition_id = "edition.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces one chapter of William Durandus's Latin as printed in the Lyon 1612 edition of the Rationale divinorum officiorum, tomus secundus, a printing published long before 1931 and in the public domain in the United States (guidance/missals.md section 5, Cornell's chart as current on 1 January 2026); the underlying medieval text is likewise public domain. A faithful transcription adds no original authorship, and nothing of the Internet Archive's delivery is reproduced."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-23 from the page images artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-leaf-n49-e7733255 (fol. 272v) and artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-leaf-n50-dd2922ff (fol. 273r), registered in this edition; derived_from names the first. The page governs. The retained optical text layers of this volume (artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-djvu-ocr-b9b266dd, lines 2264-2329) and of the 1568 printing (artifact.william-durandus.rationale-divinorum-officiorum.1568-durandus-and-beleth-composite.ia-djvu-ocr-2bd5ccb5, lines 40189-40313) were compared for doubtful letters only."
+retrieved = "2026-12-23"
+sha256 = "f631b8a4d46a4d2537f7e55c69a465a59153661a1ad03002d92cb8ee1f67ada8"
+byte_size = 4150
+path = "src/sources/works/william-durandus/rationale-divinorum-officiorum/editions/1612-lyon-tomus-secundus/artifacts/vi.12-checked-text-f631b8a4/durandus-rationale-vi-12.txt"
+derived_from = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-leaf-n49-e7733255"
+transformation = "Read the named folio pages on the page images, in local crops of the unmodified fetched bytes, and transcribe the chapter after its heading with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the folio page or pages. Long s is transcribed as s and the large initial with its capital N as 'In'; every other letterform is kept as printed: u/v and i/j as printed, ae/oe ligatures and e-caudata (ę), grave accents, the ampersand, and misprints. Abbreviations are NOT expanded: a suspension stroke over a letter is given by the corresponding Unicode tilde letter (ã ẽ õ ũ ñ), and q with a stroke through the descender by U+A757 ꝗ. Line-end division is joined, and inter-word spacing after punctuation is normalized to one space where the compressed setting omits it. The daggers and marginal numerals that mark the articles, the marginal references, the catchword and the running heads are omitted."
+indexable = true
+encoding = "utf-8"

@@ -1,0 +1,264 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"
+provider = "claude"
+run_id = "73fdef372529b9c5"
+workflow = "proper-study"
+workflow_version = 24
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 17
+observation_count = 2
+
+[[stages]]
+stage = "homily-review"
+iteration = 1
+disposition = "PASS"
+run_id = "73fdef372529b9c5"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 3
+disposition = "PASS"
+run_id = "73fdef372529b9c5"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 5
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 4
+disposition = "PASS"
+run_id = "73fdef372529b9c5"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 3
+disposition = "PASS"
+run_id = "73fdef372529b9c5"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "73fdef372529b9c5"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 5
+observation_count = 2
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-101"
+severity = "advisory"
+location = "sections/homily/90-note.tex, lines 53-54 (\"Knowing that the Lord is coming\")"
+problem = "The note says that Bernard \"does not name Joseph there\" (III.3), which is true, and that Joseph as an example of this knowledge is the study's inference. It leaves out that Bernard does name Joseph at the end of the same sermon (III.10), and places him the other way: with Mary among those whose eye saw (\"cognovit et Joseph non minus testis, quam custos tantae virginitatis\"), while believing \"magis oraculo quam oculo\" is said of others. Both studies tell their readers this (sections/30-joseph-the-just.tex, \"Knowing today\"; sections/concise/10-commentary.tex, \"Today and the morning\"), and research/interpretations.md says that III.10 does not support the inference. The note gives the same kind of difference for Bede and Eusebius. It does not block: the speech credits Bernard with nothing about Joseph, and the note calls the link an inference."
+required_result = "The note also tells its reader that later in the same sermon (III.10) Bernard counts Joseph with Mary among those who saw. The speech needs no change. Owner if taken up: homily."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-102"
+severity = "advisory"
+location = "sections/homily/10-homily.tex, lines 115-117 (last paragraph)"
+problem = "\"Until that morning he stays with us\" has nothing near it to point to. The sentence before it reports Isaiah's promise, which mentions no morning. The morning meant is Bernard's, at lines 88-89, five paragraphs earlier, and since then the listener has been told about someone who will be alone \"tomorrow\". Heard once on Christmas Eve, \"that morning\" can be taken for Christmas morning. The quotation before it is also cut before its object: the Douay-Rheims reads \"all flesh together shall see, that the mouth of the Lord hath spoken\", and the speech closes the sentence at \"see\", so the listener has to supply what will be seen. The last sentence, \"we shall see him\", recovers most of the sense, so this does not block."
+required_result = "Someone hearing the last paragraph once knows that the morning meant is the day of the Lord's coming in glory, and what all flesh will see, with no new claim and no added maxim. Owner if taken up: homily."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-103"
+severity = "advisory"
+location = "sections/10-texts-in-setting.tex, lines 109-111; sections/concise/04-themes.tex, lines 70-71"
+problem = "Judgment on the upstream question. Both studies say that betrothal was in the law a bond that only a formal dismissal could end, and name no source. The statement is sound as it stands. Deuteronomy 22:23-24 calls a betrothed woman her man's wife, 24:1 requires a bill of divorce from a man who sends his wife away, and Matthew 1:18-20 calls the espoused Mary Joseph's wife and has him minded \"to put her away\". No one of these verses says it in so many words; it is the ordinary conclusion from them together, and a reader of either study is not told where to check it. The homily does not depend on the stronger wording: it says only that a betrothed woman already counted as a wife, which Deuteronomy 22:24 says directly, and its note gives the places."
+required_result = "Nothing is needed for truth. If taken up, each study gives the places at the statement (Deuteronomy 22:23-24 with 24:1, beside Matthew 1:18-20), so that a reader can check it. Owners: study for sections/10-texts-in-setting.tex, synthesis for sections/concise/04-themes.tex."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-301"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/interpretations.md lines 137, 234, 601-607, 711, 713 and 927; research/scope.md lines 198, 631 and 1023; propers/verified.md line 163; research/source-bindings.toml line 884; research/source-dispositions.toml line 1318"
+problem = "Ambrose's whole passage on Ruth is cited as In Lucam 3.30, but most of the words quoted stand in later sections. In the library's own text (complete-normalized-238cea36, lines 179-184, one section to a line) only 'in her went before the figure of all of us who have been gathered from the nations' is in 3.30. 'This marriage was a type' is in 3.33, and 'He looses his shoe who does not receive the church ... He alone does not loose it who is the true bridegroom. And therefore John says' is in 3.34. The records are not consistent: scope.md line 494 already puts the elders' blessing of Ruth at 3.33. The author, words and bound passage are right, and the binding's context says that the passage runs to 3.35, so no conclusion changes; but a citation drafted from these records would send a reader to the wrong section."
+required_result = "Each use of the passage gives the section where its words stand: 3.30 for the figure of the nations, 3.33 for the marriage as a type, 3.34 for the shoe, the bridegroom and John's words, or 3.30-35 where the whole passage is meant. The passage record's identifier may stay as it is."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-302"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/interpretations.md lines 356-368 and 440-452; research/scope.md line 215"
+problem = "The second interpretation asks what Matthew means by calling Joseph just, and the records report Ambrose on this from 2.2, 2.4 and 2.5 only. In 2.6, inside the range the records say was read, Ambrose draws his own conclusion from the evangelist's word: 'Certainly, when he taught that Joseph was just, he declared clearly enough that Joseph could not violate the temple of the Holy Spirit, the mother of the Lord, the womb of the mystery' (certe quando iustum docuit Ioseph, satis declarauit quod sancti spiritus templum, matrem domini, uterum mysterii uiolare non potuit). It is said of Joseph after the marriage, on verse 25, and it does not settle what he knew when he resolved. Neither file mentions it, and the list of what the justice is (mercy, silence, faith or reverence) is drawn up without it."
+required_result = "The account of Ambrose on Joseph's justice includes 2.6, kept to what he uses it for (Mary's lasting virginity, verse 25) and kept apart from the question of what Joseph knew at verse 19; the summary list of what the justice is takes it into account."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-303"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/propers/verified.md, header, 'Collated' line (and, outside REVIEW_SCOPE, research/review-dependencies.toml lines 3-5)"
+problem = "The header says the record was checked and corrected on 2026-12-23 in iterations 0, 1 and 2 of this run. Finding 4 of the same file now carries the correction of 24 December, iteration 3, that 4 Esdras 16:53 is nearer to the Alleluia verse than Zechariah 3:9 (scope.md section 21 records that change). The header therefore misdates the state of the record. The comment in review-dependencies.toml likewise stops at iteration 2."
+required_result = "The header states the date and pass that made the file's latest correction, and the comment in review-dependencies.toml agrees with what was last checked."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-304"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/chronology-inputs.toml line 85 (printed in research/chronology.toml line 45 and research/chronology-annotations.tex line 28); src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md finding 8 (line 83)"
+problem = "Both places still give Zechariah 3:9 as the Alleluia verse's only verbal resemblance. The leaf's own records now say that 4 Esdras 16:53 is nearer in wording (et tolletur iniquitas a terra, et iustitia regnabit in vos, read on the page image) and that a modern index of chants names it as the verse's text. Owner finding 8 also cites only Durandus for the verse's age, where the leaf now has Sicard, who is earlier. Nothing stated is false, since both call Zechariah a resemblance and not a source, but the two accounts of one verse differ."
+required_result = "The appointment note and owner finding 8 agree with propers/verified.md finding 4 on the nearer parallel, still without naming either verse as the established source, and the owner names the earlier witness. The generated chronology files are then produced again by their tool, not edited by hand."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-305"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/source-dispositions.toml lines 129 and 173 (rows 6 and 10)"
+problem = "Two rows give a shorter locus than the bindings they dispose of. Row 6 (General Instruction, chapter II) omits no. 69, which the binding lists. Row 10 (Nova Vulgata Psalms) omits Psalm 98 (97):3, which the binding lists and its context explains as a second verse with the Communion antiphon's last words. Both sources are Bible or law, not commentary, so no reading depends on it."
+required_result = "The locus of each row covers every locus of its binding."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-401"
+severity = "advisory"
+location = "sections/20-son-of-david.tex, lines 35-41 (Chrysostom on Paul's sermon at Antioch)"
+problem = "The study quotes two remarks of Chrysostom, 'It is no small thing, this, that Christ is from David' and 'The name of David was very dear to them; that is why he sets it down', and then goes on, 'Later in the sermon, after the verses read at the Vigil, Paul says ... and there Chrysostom comments'. The reader takes both earlier remarks as comments on the verses read at the Vigil. Only the first is: in Homily 29 it follows Acts 13:22. The second comes in the homily's later pass, after 'the fathers received the promise, but you the deed', where Chrysostom is explaining why Paul brings David in as a witness to the resurrection ('You will not let your Holy One see corruption', 'the holy and sure things of David', Acts 13:34-35). The point about David's name is Chrysostom's and is truly reported; the place given to it is not."
+required_result = "The remark on the name of David stands with its real occasion, Paul's appeal to David's words about the resurrection later in the sermon, or the passage no longer implies that Chrysostom made it on the verses read at the Vigil. The first remark and the comment on the promise and the deed may stay as they are."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-402"
+severity = "advisory"
+location = "sections/85-liturgical-resolution.tex, lines 43-45 (row psalm-or-acclamation-chant-substitution)"
+problem = "The row says that 'the Alleluia verse too may be replaced by one common to the season' and cites GIRM 61-62 and Ordo nos. 173-174. Those numbers do not say so. Nos. 173-174 are common responses and psalms for the responsorial psalm only; GIRM 62 a says that the Alleluia verses are taken from the Lectionary or the Graduale. The Ordo's Praenotanda 90 says that the chant before the Gospel is either fixed in a Mass and paired with its Gospel or left to be chosen from the common series of a season or a Common, and no. 13 fixes one, Crastina die; the seasonal series before Epiphany, no. 211, stands among the weekdays. research/context.md records a common text for the psalm only. The opening's more general statement, that another approved chant may take the verse's place, is supported by GIRM 62 a."
+required_result = "The row says of the Alleluia verse only what the places cited support, for instance that the verse may also be taken from the Graduale (GIRM 62 a), or it cites a provision that allows a seasonal common verse where the Lectionary appoints a proper one. What it says of the psalm is correct and may stay."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-301"
+severity = "advisory"
+location = "sections/concise/04-themes.tex, lines 32-39"
+problem = "The note says that the study text differs from what is heard in the United States 'at three places that matter in this Mass', and then gives four differences in four sentences: persons or things in verses 1 and 2; brightness and a lamp or the dawn and a torch in verse 1; the land's name in verse 4; and the city's children or her Builder in the first half of verse 5. Each difference is stated correctly; all four were compared with the bishops' page. The number holds only if the reader takes the second sentence as part of the first place, and nothing says so. The expansive study counts 'two places' for the same facts (sections/05-appointed-texts.tex, line 72), so a reader who has both studies finds two numbers."
+required_result = "Remove the number, for example: 'In several verses that matter in this Mass the study text differs from what is heard in the United States.' If a number is kept, the sentences after it should show as many places as it says, for example by joining the dawn and the torch to the sentence on verses 1 and 2."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-302"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex, lines 226-230"
+problem = "After naming John, Peter, the centurion and Joseph, the paragraph ends: 'if Bernard is right about Joseph, each of these men thinks himself unworthy to be near Christ and is given a service close to him.' As written, that includes the centurion. Neither source gives him a service. Chrysostom (Homilies on Matthew 3) says that he became worthy and was admired above all the Jews, and Bernard (Super Missus est 2.14) says only that he kept the Lord from his house. The expansive study says it of two men only, John in the second reading and Joseph in the Gospel (sections/30-joseph-the-just.tex, lines 175-178). The shortening has widened the claim."
+required_result = "Limit the sentence to the two men of whom it is true, for example: 'Neither of them puts John and Joseph side by side; but if Bernard is right about Joseph, both men think themselves unworthy to be near Christ, and both are given a service close to him.'"
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "Page lines 487, 527 and 537: 'Communion Antiphon: Is. 40:5' in the date table, in 'Evidence for each date' and in 'As under Communion Antiphon: Is. 40:5'. Owner: the shared chronology generator (scripts/_proper_chronology.py, rows split from one element)."
+problem = "The Missal cites this verse with 'Cf.' because the antiphon adapts it, and research/chronology-inputs.toml records ref = 'Cf. Isaiah 40:5', kind = 'adaptation'. The generated appendix drops the 'Cf.' in all three places, while the Entrance Antiphon row keeps it ('Cf. Ex. 16:6-7'). A reader comparing the two rows would take Isaiah 40:5 for quoted wording. The page states the relation correctly where the antiphon is printed, and its note at line 640 says which verse the Missal cites, so no one who reads the study is misled for long."
+required_result = "When one element's citations split into separate rows, each row keeps the 'Cf.' of its own citation, in the table, the evidence heading and the cross-reference."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-002"
+severity = "advisory"
+location = "Page line 523, the Responsorial Psalm entry in 'Evidence for each date'. Owner: the shared chronology record (src/sources/chronology/orientation.yaml, the label at line 1517) and the generator (scripts/_proper_chronology_page.py, line 733)."
+problem = "The entry prints 'Place: a captive may lament the fall, or David may speak as Ethan the Ezrahite. The occasion is unknown. The dates are for the fall.' None of that is a place. The generator writes 'Place:' before any setting label that has no context label, and this record's label describes the speaker and occasion. The statement itself is sound and its sources are cited."
+required_result = "The sentence stands under a word that fits it, such as 'Occasion:', or the record separates occasion from place, so that 'Place:' introduces only places."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-003"
+severity = "advisory"
+location = "Page lines 485 and 521: 'Responsorial Psalm: Ps. 89:4-5, 16-17, 27, 29, Ps. 89:2a (Heb.; Vg. 88)'. Owner: the shared chronology generator."
+problem = "Verse 2a is the people's response, and research/chronology-inputs.toml records it with kind = 'response'. The row prints it as one more verse out of order after 29, with nothing to say why. The three-document profile asks that response roles be named explicitly, as the Gospel rows name the longer and shorter forms. The page does identify the response where the psalm is printed."
+required_result = "The row and the evidence heading name verse 2a as the response."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-004"
+severity = "advisory"
+location = "Page lines 547, 553, 559, 565, 571 and 577, the event entries for Matthew 1:1-15, 1:16, 1:17, 1:18-21, 1:22-23 and 1:24. Owner: the shared chronology generator (scripts/_proper_chronology_page.py, line 132)."
+problem = "Six entries end 'No date: no date for this has yet been drawn from the sources.' The words 'has yet' report how far the project's research has got, not what the sources say, and the sentence repeats its own label. It is honest and leads no one to a wrong date."
+required_result = "The entry says plainly, once, that this study gives no date for the event, without reporting the state of the research."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-005"
+severity = "advisory"
+location = "Page lines 748 and 750, References, 'Chronology sources'; source sections/90-apparatus.tex lines 150 and 151. Owner: the study source."
+problem = "The list is narrower than the evidence it serves. It gives Haydock's notes 'on Exodus 16 and Psalm 70, for the years of the world', but line 523 also cites that edition at Ps. 88:1-51, for the psalm's speaker and occasion. The evidence names the edition only by its long title (Douay Rheims Edition of the Holy Catholic Bible with a Comprehensive Catholic Commentary, William Peter Feeney 2014 Memorial Edition), which the list never connects with Haydock. The New American Bible entry names the introductions to Isaiah and the Psalms, but line 531 also cites the introduction to the Song of Songs."
+required_result = "The Haydock entry adds Psalm 88 with its use and gives the title under which the evidence cites the edition; the New American Bible entry adds the introduction to the Song of Songs."
+
+[[observations]]
+stage = "web-review"
+location = "Page lines 21 and 23; source sections/00-opening.tex lines 16 to 22"
+note = "The TeX sets the notice about the Douay-Rheims text in small type with a space after it. On the page it is an ordinary paragraph, so 'The Church sings that promise' seems at first to follow from the notice instead of from the Exodus passage before it. No words are lost."
+
+[[observations]]
+stage = "web-review"
+location = "Page lines 529, 535 and 541, the Isaiah entries in 'Evidence for each date'"
+note = "The generator joins the place to the description with only a semicolon, as in 'rejoices at her redemption; Judah and Jerusalem', so the last words read as a loose end. This belongs to the shared generator."

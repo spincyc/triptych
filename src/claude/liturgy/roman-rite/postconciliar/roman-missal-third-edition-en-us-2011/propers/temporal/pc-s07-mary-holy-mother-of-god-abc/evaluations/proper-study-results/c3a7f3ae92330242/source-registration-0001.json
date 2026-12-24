@@ -1,0 +1,286 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/source-dispositions.toml",
+  "disposition": "PASS",
+  "iteration": 1,
+  "notes": {
+    "admitted_already_registered": [
+      "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-04",
+      "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-claude.homily-04",
+      "passage.theodoret-of-cyrus.interpretatio-epistolae-ad-galatas.2026-sophia-scriptura-pg82-greek.4-1",
+      "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-galatas.lapide-org-latin.chapter-4-verse-4",
+      "passage.marius-victorinus.commentarii-in-epistulam-ad-galatas.2026-sophia-scriptura-pl8-latin.4-4",
+      "passage.jerome.commentariorum-in-epistolam-ad-galatas.2026-sophia-scriptura-pl26-latin.liber-2-4-7",
+      "passage.augustine.epistolae-ad-galatas-expositio.2026-09-05-wikisource-migne.32",
+      "passage.origen.homiliae-in-leviticum.2026-sophia-scriptura-pg12-latin.8-2",
+      "passage.theodoret-of-cyrus.quaestiones-in-octateuchum.sophia-scriptura-pg80-greek.6-1",
+      "passage.didymus-the-blind.fragmenta-in-psalmos.2026-sophia-scriptura-pg39-greek.psalm-066",
+      "passage.hesychius-of-jerusalem.fragmenta-in-psalmos.2026-sophia-scriptura-pg93-greek.65",
+      "passage.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-pg27-greek.21",
+      "passage.theodoret-of-cyrus.interpretatio-epistolae-ad-galatas.2026-sophia-scriptura-pg82-greek.4-6",
+      "passage.theodoret-of-cyrus.interpretatio-epistolae-ad-galatas.2026-sophia-scriptura-pg82-greek.4-7",
+      "passage.ambrosiaster.commentarius-in-epistolam-ad-galatas.2026-sophia-scriptura-pl17-latin.4-3",
+      "passage.ambrosiaster.commentarius-in-epistolam-ad-galatas.2026-sophia-scriptura-pl17-latin.4-6",
+      "passage.ambrosiaster.commentarius-in-epistolam-ad-galatas.2026-sophia-scriptura-pl17-latin.4-7",
+      "passage.marius-victorinus.commentarii-in-epistulam-ad-galatas.2026-sophia-scriptura-pl8-latin.4-7",
+      "passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.9",
+      "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-latin-hebrews.chapter-1-verse-1",
+      "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-latin-hebrews.chapter-1-verse-2",
+      "passage.theodoret-of-cyrus.interpretatio-epistolae-ad-hebraeos.2026-sophia-scriptura-pg82-greek.hypothesis",
+      "passage.origen.homiliae-in-lucam.2026-sophia-scriptura-pl26-latin.13",
+      "passage.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-csel50-latin.q-050",
+      "passage.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-csel50-latin.q-086",
+      "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-081-4",
+      "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-2.18",
+      "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.3-9-1",
+      "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-5-22",
+      "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.3.14",
+      "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.4.1",
+      "passage.eusebius-of-caesarea.quaestiones-ad-stephanum.2026-sophia-scriptura-pg22-greek.15",
+      "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.7-212",
+      "passage.ambrose.expositio-psalmi-cxviii.2026-sophia-scriptura-csel62-latin.sermon-05-he",
+      "passage.ambrose.enarrationes-in-xii-psalmos-davidicos.2026-sophia-scriptura-csel64-latin.38-5-7",
+      "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-11-john-17-09-11",
+      "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.4.11",
+      "passage.severian-of-gabala.in-cosmogoniam-homiliae.pta-grc1-2018.homilia-4",
+      "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.prooemium-question-2"
+    ],
+    "bindings_changed": [
+      "116: now the Athanasius passage, section 5",
+      "120: now the Cyril passage; its context no longer says the text is from Aubert",
+      "161: new, Athanasius, Letter 59.7, read and not used; it was part of binding 116, whose recorded line range stopped short of it"
+    ],
+    "catena_edges_added": [
+      "Luke.yaml: Athanasius, Letter 59.5, at Luke 2:21, with 11 additional extents that include Luke 1:35, 2:7 and Heb 13:8",
+      "Luke.yaml: Cyril, Sermon III, the circumcision, at Luke 2:21, also Col 2:11-12, Rom 6:10 and 2:29, 2 Tim 2:11, 1 Pet 2:22, John 9:29"
+    ],
+    "checks": [
+      "packet SHA-256: matches",
+      "tools/source-library validate --bindings (this leaf): valid, 161 bindings",
+      "_proper_study.py source-dispositions --mode source: exit 0",
+      "_proper_study.py check --phase research --mode source with authority, orientation-v4 and source-dispositions, --date 2027-01-01: exit 0",
+      "scripts/_catena.py check, once, after the edges were added: valid, 94352 fragments",
+      "scripts/_containment.py validate(): 0 errors",
+      "check-content-preflight: bindings-valid (161), restricted-not-reproduced and the three chronology checks pass; references-used and unquoted-not-quoted report errors only because no References section is written yet",
+      "git diff --check: clean",
+      "tools/source-library validate, unscoped, after the last record edit: valid, exit 0. It was run without heavy.lock on the coordinator's instruction; an earlier queued run of mine was stopped before it started."
+    ],
+    "checks_owed": [],
+    "chronology": "Not regenerated: verified.md and context.md were not changed here, and the chronology checks report the files current.",
+    "cleanup": "The NPNF II.4 PDF, the restricted 2026 calendar (matched to its registered hash, read for December) and all page images were deleted.",
+    "containment_inventory_updated": "src/sources/inventories/source-containment-v1.toml, NPNF II.4: a constituent row for Epistula ad Epictetum, and the note of unlisted works reworded.",
+    "corrections_for_the_reviewer": [
+      "Cyril: binding 120 and scope.md section 4 said that all of Sermon III is from Aubert's Greek. Payne Smith's note 23 says that the paragraphs on the circumcision, Baptism and adoption are not in Aubert and come from Mai's manuscript E. Binding 120, scope.md section 4 and one sentence in interpretations.md (Reading 2) now say so. A study that quotes 'God's adopted family' as Cyril's relies on that manuscript.",
+      "Row 44 gave Chrysostom's Hom. 1 on Hebrews, and its edge, as Heb 1:1-2. The edge is Heb 1:1-4; the row now says so.",
+      "Bindings 138 and 152-155: the passages are admitted on edges that do not record Gal 4:4 (138) or Heb 13:8 (152-155), which they cite. The rows say so, and none is used in a reading.",
+      "scope.md section 10: the statement that the rows of 116-160 were still to come is replaced by an account of what was done; section 7 of Letter 59 has its own table line."
+    ],
+    "deferred": [
+      {
+        "binding": 31,
+        "id": "bede-homiliae-evangelii-1-7",
+        "missing_criteria": [
+          "clean-text: a checked transcription of Homily I.7 from the PL 94 OCR collated against the page images of its columns, retained as its own derived text artifact, or a cleaner public-domain witness",
+          "passage-record",
+          "text-date: the work record carries no composition date and none was checked here"
+        ],
+        "new_or_renewed_here": false
+      },
+      {
+        "binding": 31,
+        "id": "bede-homiliae-evangelii-1-11",
+        "missing_criteria": [
+          "clean-text: a checked transcription of Homily I.11 (PL 94 cols. 54-58) collated against the page images, retained as its own derived text artifact, or a cleaner public-domain witness",
+          "passage-record",
+          "text-date: the work record carries no composition date and none was checked here"
+        ],
+        "new_or_renewed_here": false
+      },
+      {
+        "binding": 33,
+        "id": "catena-aurea-lucam-2-15-20",
+        "missing_criteria": [
+          "clean-text: a checked transcription of the Catena on Luke 2:15-20 from this OCR collated against its page images, margins included",
+          "passage-record",
+          "quoted-text-attribution: the Greek expositor on 2:19 must be carried as the Catena's attribution to Metaphrastes, once its margin is read on the page image, and not resolved to an earlier Father"
+        ],
+        "new_or_renewed_here": false
+      },
+      {
+        "binding": 34,
+        "id": "bernard-in-circumcisione-1-2-ocr",
+        "missing_criteria": [
+          "clean-text: a checked transcription of sermon 1 and of the rest of sermon 2 from the OCR, collated with the page images",
+          "passage-record",
+          "original-link: this English was not compared with the Latin; the library identifies a Latin and Spanish artifact and holds Spanish passages of both sermons"
+        ],
+        "new_or_renewed_here": true
+      },
+      {
+        "binding": 41,
+        "id": "aquinas-super-galatas-4-l2-l3",
+        "missing_criteria": [
+          "clean-text: a checked transcription of Super Galatas cap. 4 lect. 2-3 from the 1857 printing (artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.dessain-volume-2-1857.book-facsimile-e8b81493, printed pp. 205-209)",
+          "passage-record"
+        ],
+        "new_or_renewed_here": false
+      },
+      {
+        "binding": 45,
+        "id": "aquinas-super-hebraeos-1-l1",
+        "missing_criteria": [
+          "clean-text: a checked transcription of Super Hebraeos cap. 1 lect. 1 from the 1858 printing (edition.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.1858-dessain-volume-3)",
+          "passage-record"
+        ],
+        "new_or_renewed_here": false
+      },
+      {
+        "binding": 50,
+        "id": "augustine-de-sancta-virginitate-5-6",
+        "missing_criteria": [
+          "work-record: a work record for De sancta virginitate and its constituent entry for NPNF I.3",
+          "passage-record",
+          "original-link: the Latin is not held or checked",
+          "scripture-extent"
+        ],
+        "new_or_renewed_here": false
+      },
+      {
+        "binding": 106,
+        "id": "aquinas-super-hebraeos-13-l1",
+        "missing_criteria": [
+          "clean-text: a checked transcription of Super Hebraeos cap. 13 lect. 1 on v. 8 from the 1858 printing (edition.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.1858-dessain-volume-3, printed p. 397), from a copy whose columns are whole",
+          "passage-record"
+        ],
+        "new_or_renewed_here": false
+      },
+      {
+        "binding": 113,
+        "id": "cassian-de-incarnatione-6-19",
+        "missing_criteria": [
+          "work-record: De incarnatione Domini contra Nestorium has no work record, and the containment entry for NPNF II.11 names Cassian by author only",
+          "author-standing: John Cassian has no row in the author-standing inventory",
+          "passage-record: a bounded constituent of the volume and a passage for VI.19",
+          "original-link: the English was not compared with the Latin, which was not read",
+          "text-date: no date for the treatise was established from a held source"
+        ],
+        "new_or_renewed_here": false
+      },
+      {
+        "binding": 128,
+        "id": "theophilus-paschal-letter-leo-165",
+        "missing_criteria": [
+          "clean-text: a checked transcription of the extract from the 1881 volume, collated with its page image",
+          "work-record: the paschal letters of Theophilus of Alexandria have no work record",
+          "author-standing: Theophilus of Alexandria has no row in the author-standing inventory",
+          "passage-record: a passage for the extract in cap. VII of the testimonies",
+          "quoted-text-attribution: the extract must be carried as the testimonies give it, until the letter itself is identified"
+        ],
+        "new_or_renewed_here": true
+      },
+      {
+        "binding": 156,
+        "id": "gregory-nazianzen-oration-38-setting",
+        "missing_criteria": [
+          "passage-record: passages for sections 1, 3, 4, 13, 17 and 18 in the bound CCEL edition, if a study comes to use them",
+          "original-link: the English was not compared with the Greek, which was not read"
+        ],
+        "new_or_renewed_here": true
+      },
+      {
+        "binding": 161,
+        "id": "athanasius-ad-epictetum-7",
+        "missing_criteria": [
+          "clean-text: a checked transcription of section 7 from this OCR, collated with the images of printed pp. 572-573",
+          "passage-record"
+        ],
+        "new_or_renewed_here": true
+      }
+    ],
+    "edge_not_needed": "Chrysostom, Hom. 4 on Matthew: both edges (Matt.yaml, Greek and English) already have Gal 4:4 as an additional extent under Matt 1:16-21. The research note that asked for one was mistaken. Bindings 117 and 118 are admitted.",
+    "git_ignored_files": [],
+    "leads": [
+      "cassiodorus-expositio-psalmorum-66-lead (63)"
+    ],
+    "limits": [
+      "Athanasius: section 5 was read on the page image; the Greek was not read. The volume gives his date as 369 with a question mark and calls it very doubtful, so the edge states no year.",
+      "Read only around the place used: 117, 118, 138, 141, 152-155, 158 and 159; 123 as far as Gal 4:4-5; 133 at Gal 4:7; 130 at Ps 66:2-3.",
+      "Theophilus (128) and Athanasius 59.7 (161) rest on optical text; part of 59.7 was also seen on the page images.",
+      "The second half of guidance/liturgy/propers-three-documents.md was read except its last 6,000 bytes or so, on print checks and review; the 'Say what the texts say, plainly' section of guidance/editorial.md was not reread."
+    ],
+    "registered_and_admitted_passages": [
+      "passage.nicene-and-post-nicene-fathers.series-2-volume-4.new-york-1892.athanasius-ad-epictetum-5",
+      "passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.sermon-3-luke-2-21-circumcision"
+    ],
+    "registered_sources": [
+      "work.athanasius-of-alexandria.epistula-ad-epictetum",
+      "artifact.nicene-and-post-nicene-fathers.series-2-volume-4.new-york-1892.athanasius-ad-epictetum-5-checked-text-9c18844a"
+    ],
+    "row_counts": "162 rows for 161 bindings: 103 admitted, 12 deferred, 1 lead, 46 not-commentary, 0 rejected",
+    "rows_added": [
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161
+    ],
+    "rows_renewed": [
+      34,
+      44,
+      55,
+      76
+    ],
+    "shared_defects_reported_not_repaired": [
+      "Num.yaml, Theodoret, Quaestiones in Numeros 11: the edge omits Num 6:22-27, which the question expounds; the maintainer decides.",
+      "author-standing-v1.toml has no row for Theophilus of Alexandria or John Cassian.",
+      "_proper_study.py source-dispositions without --mode source fails in this checkout: 'missing tracked source payload: src/sources/works/catholic-church/sacramentarium-gregorianum-hadrianum/editions/wilson-1915/artifacts/ia-pdf-96fd93c7/source.pdf'. The PDF is ignored by .gitignore line 11 and absent here. The source mode, which the workflow uses, passes.",
+      "src/sources/calendars/postconciliar/propers.yaml misstates this Mass, as reported before."
+    ],
+    "stale_inventories": [
+      "docs/catena-collection.md: the Luke counts, after two new edges",
+      "any generated source inventory that counts works, artifacts or passages"
+    ]
+  },
+  "stage": "source-registration",
+  "summary": "All 161 bindings have current rows. Rows were written for bindings 116-161 and renewed for 34, 44, 55 and 76. Athanasius, Letter 59.5, and the rest of Cyril's Sermon III on Luke 2:21 are registered with Catena edges. Three of the new rows are deferred: Theophilus, the setting of Gregory's oration, and Athanasius, Letter 59.7."
+}

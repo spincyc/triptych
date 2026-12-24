@@ -1,0 +1,79 @@
+% Guadalupe, edición en español de los Estados Unidos: primitivas tipográficas
+% propias de la hoja. Este archivo solo gobierna la presentación; todo juicio
+% histórico, doctrinal, filológico o probatorio queda en las secciones y en los
+% registros de investigación.
+
+\usepackage{endnotes}
+% Las direcciones largas de archivos y repositorios deben poder cortarse en
+% las referencias sin desbordar la caja.
+\usepackage{xurl}
+
+% Títulos de obras y términos técnicos sin traducir: órdenes semánticas, para
+% que un cambio de estilo no obligue a tocar la prosa.
+\newcommand{\work}[1]{\textit{#1}}
+\newcommand{\term}[1]{\textit{#1}}
+% El náhuatl va en la misma cursiva que los demás términos sin traducir; la
+% orden existe para poder cambiar ese registro en un solo lugar.
+\newcommand{\nah}[1]{\textit{#1}}
+% Texto náhuatl citado en bloque, en la grafía del impreso: sangrado y en
+% cursiva, sin rótulo, porque su traducción propia va en la prosa que sigue.
+\newenvironment{textonahuatl}{\begin{quote}\itshape}{\end{quote}}
+
+% Las notas finales llevan las citas y el detalle probatorio subordinado; su
+% encabezado entra en el índice como una sección numerada más.
+\renewcommand{\enoteheading}{\section{Notas}}
+\renewcommand{\enoteformat}{%
+  \noindent\footnotesize\makebox[2.4em][l]{\theenmark.}\hangindent=2.4em}
+
+% Ficha de estado: el resumen del estado que rige, en un bloque enmarcado con
+% título. massbox admite cortes de página.
+\newenvironment{fichaestado}[1]{%
+  \begin{massbox}{#1}\small}{\end{massbox}}
+\newcommand{\campo}[2]{\par\textbf{#1:} #2}
+
+% Inventario de estratos documentales: testimonio, fecha y lengua, género y
+% techo probatorio que se le reconoce.
+\newenvironment{tablaestratos}
+{\footnotesize\begin{longtable}{>{\raggedright\arraybackslash}p{0.21\linewidth}>{\raggedright\arraybackslash}p{0.15\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.34\linewidth}}
+\toprule
+\textbf{Testimonio} & \textbf{Fecha} & \textbf{Género} & \textbf{Hasta dónde llega como prueba}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot}
+{\end{longtable}}
+
+% Inventario de afirmaciones sobre la imagen: lo que se afirma, de dónde
+% procede la afirmación y lo que establecen los testigos.
+\newenvironment{tablaafirmaciones}
+{\footnotesize\begin{longtable}{>{\raggedright\arraybackslash}p{0.28\linewidth}>{\raggedright\arraybackslash}p{0.32\linewidth}>{\raggedright\arraybackslash}p{0.33\linewidth}}
+\toprule
+\textbf{Lo que se afirma} & \textbf{Origen de la afirmación} & \textbf{Lo que establecen los testigos}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot}
+{\end{longtable}}
+
+% Inventario de actos: fecha, autoridad, acto y objeto exacto de lo juzgado o
+% concedido.
+\newenvironment{tablaactos}
+{\footnotesize\begin{longtable}{>{\raggedright\arraybackslash}p{0.115\linewidth}>{\raggedright\arraybackslash}p{0.215\linewidth}>{\raggedright\arraybackslash}p{0.28\linewidth}>{\raggedright\arraybackslash}p{0.32\linewidth}}
+\toprule
+\textbf{Fecha} & \textbf{Autoridad} & \textbf{Acto} & \textbf{Objeto exacto}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot}
+{\end{longtable}}
+
+% Inventario de posiciones en la disputa sobre la historicidad.
+\newenvironment{tablaposiciones}
+{\footnotesize\begin{longtable}{>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.34\linewidth}>{\raggedright\arraybackslash}p{0.35\linewidth}}
+\toprule
+\textbf{Autor} & \textbf{Obra principal} & \textbf{Argumento que sostiene la posición}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot}
+{\end{longtable}}

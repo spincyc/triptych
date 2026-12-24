@@ -109,6 +109,52 @@ class CorpusReadingTests(unittest.TestCase):
                 self.assertEqual(document.provenance.contributions, ())
 
 
+class ScopedReadingTests(unittest.TestCase):
+    """A check of one guide opens that guide and what it inherits from."""
+
+    def setUp(self):
+        import _document_schema
+
+        real, self.asked = _document_schema.discover, []
+        unfinished = {"id": "claude/liturgy/unfinished", "provider": "claude",
+                      "leaf": "liturgy/unfinished", "source_dir": "src/claude/liturgy/unfinished",
+                      "entrypoint": "main.tex", "outputs": []}
+
+        def discover(root=ROOT, *, assembly=None, owners=None):
+            self.asked.append(owners)
+            found = real(root, assembly=assembly, owners=owners)
+            if owners is None or unfinished["id"] in owners:
+                found = [*found, unfinished]
+            return found
+
+        for target in (patch.object(_document_schema, "discover", discover),):
+            target.start()
+            self.addCleanup(target.stop)
+        _corpus.documents.cache_clear()
+        self.addCleanup(_corpus.documents.cache_clear)
+        self.tool = _load_tool()
+
+    def _select(self, document, provider="claude"):
+        return self.tool.selected(SimpleNamespace(provider=provider, document=document))
+
+    def test_an_unfinished_guide_fails_the_whole_read_but_not_a_scoped_one(self):
+        with self.assertRaisesRegex(_corpus.CorpusError, "unfinished"):
+            _corpus.documents(providers=("claude",))
+        rows, _ = self._select("articles/faith/ontological-vertigo")
+        self.assertEqual(["articles/faith/ontological-vertigo"], [row.leaf for row in rows])
+        self.assertNotIn(None, self.asked[1:])
+
+    def test_a_scoped_read_follows_an_inheritance_pointer(self):
+        provider, leaf = next(
+            path.parent.relative_to(ROOT / "src").as_posix().split("/", 1)
+            for path in sorted((ROOT / "src").glob("*/**/generation-metadata.tex"))
+            if _corpus.INHERITANCE_RE.search(path.read_text(encoding="utf-8")))
+        rows, by_key = self._select(leaf, provider)
+        self.assertEqual([leaf], [row.leaf for row in rows])
+        self.assertIn((provider, rows[0].provenance.inherits), by_key)
+        self.assertTrue(self.tool.resolved_models(rows[0], by_key))
+
+
 class TitleAbsenceTests(unittest.TestCase):
     """A document with no title is carried, by path, with the reason.
 

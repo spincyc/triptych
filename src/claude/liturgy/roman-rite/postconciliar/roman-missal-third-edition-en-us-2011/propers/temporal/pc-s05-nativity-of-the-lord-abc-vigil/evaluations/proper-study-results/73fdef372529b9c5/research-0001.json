@@ -1,0 +1,26 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-004",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Changed: research/interpretations.md, scope.md (new sections 3.12 and 17), source-bindings.toml and source-dispositions.toml (160 bindings: 94 admitted, 47 not-commentary, 19 deferred), review-dependencies.toml (comment only), propers/verified.md; chronology.toml and chronology-annotations.tex re-rendered, where only the digest of propers/verified.md moved. For source registration: Augustine, Sermo 51.16-21 and 51.26-30 in MacMullen's English (binding 154, tracked text lines 23073-24494) need passage records and Matthew 1:16-25 edges; their Latin (PL 38) was not read. Open for the shared tool: split chronology rows drop the Cf. of an antiphon's citation. scope.md section 8 explains it. The preflight's two remaining errors concern a References section, which a leaf without prose does not yet have.",
+  "stage": "research",
+  "summary": "All four blocking findings were true in their witnesses and are repaired across the readings, the source matrix, the composition audit and the binding contexts; the four advisories are cleared too. Bernard's Joseph now stands among those who saw, Gregory's correction of his marriage formula governs Reading 3, every held work on an appointed verse is read or has a stated reason, and Augustine's Sermo 51 has been read. The research check passes."
+}

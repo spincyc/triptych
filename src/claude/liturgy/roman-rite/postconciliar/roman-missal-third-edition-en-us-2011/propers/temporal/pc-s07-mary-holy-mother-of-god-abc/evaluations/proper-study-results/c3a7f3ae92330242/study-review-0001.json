@@ -1,0 +1,584 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "STU-20",
+      "location": "sections/10-texts-in-setting.tex ll. 106-107",
+      "problem": "The study says that the Missal 'takes notice of the civil new year in one place only, the title of the solemn blessing'. That is not so. The blessing's own first part asks for protection through the whole year (2002 Missal, 'per totum annum'), as the study itself says at sections/05 l. 248, sections/00 l. 87 and sections/20 ll. 147-149. The Missal also has a whole Mass 'Initio anni civilis' (Masses for Various Needs, no. 25), which sections/85 ll. 58-59 lists as excluded on this day. It is a side remark and no argument rests on it.",
+      "required_result": "Limit the sentence to this Mass and to the blessing as a whole. For example: 'In the texts of this Mass only the solemn blessing takes notice of the civil new year. Its title is for the beginning of the year, and its first part asks for protection through all of it.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-21",
+      "location": "sections/10-texts-in-setting.tex ll. 14-21; compare sections/30-his-name-was-called-jesus.tex ll. 125-126",
+      "problem": "Only half of Praenotanda 123 is reported. The number says that a title is chosen to point out the chief theme of the reading and, where necessary, so that the connection between the readings of the same Mass may appear from the titles themselves ('et, ubi necessarium est, nexus inter lectiones eiusdem Missae ex ipsis titulis appareat'). research/context.md records both purposes. The study notices that nomen stands in the first title and the third, and the second interpretation joins Numbers to Luke partly on that ground, but the reader is not told that showing such connections is one of the things the titles are for.",
+      "required_result": "Give both purposes. For example: 'The Ordo also sets a short title over each reading, to point out its chief subject and, where it is needed, to show how the readings of one Mass are connected (Praenotanda 123).' Keep the statement that the Ordo does not say which reading serves which subject, and do not claim that it explains the word nomen in these two titles.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-22",
+      "location": "sections/90-apparatus.tex l. 112; sections/40-mary-kept-all-these-words.tex l. 87",
+      "problem": "Bede's homily for the Circumcision is cited as Homilies on the Gospels I.11 in 'the Migne printing (PL 94)'. In Migne it is Homily X of the first book; Migne's Homily XI is for the Theophany. The binding in research/source-bindings.toml records this ('Migne's Hom. X'), but the References do not, so a reader who opens the edition named at the number given finds the wrong homily. The passage itself is quoted correctly.",
+      "required_result": "Give the edition's own number in the References entry, for example 'I.11 (Homily 10 of the first book in Migne), for the Circumcision'. The short citation in the body may stay as it is.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-23",
+      "location": "sections/20-made-of-a-woman.tex ll. 124-125",
+      "problem": "After quoting Cyril's 'the Immanuel, Who is Life', the study says that the Collect 'also calls him by this name'. The Collect does not call him Life; it calls him the author of life (auctorem vitae), as the end of the same sentence shows.",
+      "required_result": "Say what the Collect says. For example: 'The Collect comes close to this name when it says that through Mary we received ``the author of life''.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-24",
+      "location": "sections/50-comparison.tex ll. 33-34",
+      "problem": "'If the child's flesh were only apparent, his circumcision would be apparent too, and Aquinas puts that at the head of his reasons for it.' Aquinas's first reason (Summa theologiae III.37.1) is that Christ was circumcised to show the truth of his human flesh. He argues from the circumcision to the flesh. The conditional from the flesh to the circumcision is the study's own way of showing that the second interpretation needs the first, and 'puts that' hands it to him. sections/30 l. 57 reports him correctly.",
+      "required_result": "Keep the two apart. For example: 'The second interpretation needs the first. Only a child with real flesh can really be circumcised, and the first reason that Aquinas gives for the circumcision is that it showed Christ's flesh to be real.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-25",
+      "location": "sections/30-his-name-was-called-jesus.tex ll. 41-46 and 54-55",
+      "problem": "In the subsection 'A remedy for one who was not sick' authors are strung together in one-line verdicts: Cyril and Aquinas on Abraham's stock, 'For Ambrose it signifies', 'Bede says that God gave through it', 'Aquinas too calls it', and then 'Cyril also takes', 'For Ambrose it foretells'. The reader gets names faster than the thought that joins them, which is why a remedy for sin is strange in this child. The fault is confined to this one subsection, where Bede's own reasoning (ll. 48-54) is well explained.",
+      "required_result": "Let the question carry the paragraph and use fewer names, keeping each statement with its author. For ll. 41-46, for example: 'Circumcision was a sign of belonging, and Cyril and Aquinas both say that Christ received it to show that he was of Abraham's stock. But it also had to do with sin. Bede says that before Christ came God used it to take away the sin of Adam, as he now uses baptism. Why then was it done to this child, who, as Ambrose says, is the very child that Isaiah foretold?' For ll. 52-55, for example: 'The Sabbath is the seventh day, and Christ rose on the day after it, so Bede and Cyril both connect the day of circumcision with the day of his rising. At the end of time, Bede adds, we shall rise as if on an eighth day ourselves, and then, says Ambrose, all guilt will be cleansed.' Keep the citations now given.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-26",
+      "location": "sections/00-opening.tex l. 81 (table, Communion Antiphon)",
+      "problem": "The description of the Communion Antiphon, 'Jesus Christ is the same yesterday, today and for ever', is word for word the antiphon of the approved English Missal, apart from one comma (compared with the text of the day's Mass as printed at catholicculture.org, read 24 December 2026). The study says at sections/05 ll. 8-9 that the approved English is not reproduced, and at sections/90 ll. 16-20 that the wording proclaimed at Mass is not used. The sentence is a short verse of Scripture and little hangs on it, but the study's own statement is not true of this cell.",
+      "required_result": "Describe the verse in other words, or quote the Douay-Rheims. For example: 'Jesus Christ does not change: what he was yesterday he is today, and he will be so for ever.'",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "observations": [
+    {
+      "location": "sections/30-his-name-was-called-jesus.tex ll. 35-36",
+      "note": "'Cyril's sermon adds' follows directly on the Alleluia verse and could be heard as if Cyril were commenting on that verse; the statement itself (the Legislator subject to his own decrees) is his, in sermon III on Luke 2:21."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon-a",
+            "entrance-antiphon-b",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon-a",
+            "entrance-antiphon-b",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "appointed-texts",
+          "kind": "appointed-text",
+          "path": "sections/05-appointed-texts.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "appointed-texts"
+          ],
+          "element_keys": [
+            "entrance-antiphon-a",
+            "entrance-antiphon-b",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "each-element",
+          "kind": "proper-treatment",
+          "path": "sections/10-texts-in-setting.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "entrance-antiphon-a",
+            "entrance-antiphon-b",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "made-of-a-woman",
+          "kind": "interpretive-lane",
+          "path": "sections/20-made-of-a-woman.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "entrance-antiphon-a",
+            "entrance-antiphon-b",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "his-name-was-called-jesus",
+          "kind": "interpretive-lane",
+          "path": "sections/30-his-name-was-called-jesus.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "entrance-antiphon-a",
+            "entrance-antiphon-b",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "mary-kept-all-these-words",
+          "kind": "interpretive-lane",
+          "path": "sections/40-mary-kept-all-these-words.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "made-of-a-woman",
+            "his-name-was-called-jesus",
+            "mary-kept-all-these-words"
+          ],
+          "element_keys": [
+            "entrance-antiphon-a",
+            "entrance-antiphon-b",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon-b",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "communion-antiphon"
+          ],
+          "key": "scriptural-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "format.tex",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon-a",
+            "entrance-antiphon-b",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "liturgical-resolution",
+          "kind": "terminal-apparatus",
+          "path": "sections/85-liturgical-resolution.tex",
+          "references": [
+            "format.tex",
+            "instance/manifest.md",
+            "research/context.md",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon-a",
+            "entrance-antiphon-b",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+      "element_keys": [
+        "entrance-antiphon-a",
+        "entrance-antiphon-b",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "gospel-acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface",
+        "communicantes",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Jerome",
+            "Augustine of Hippo",
+            "Irenaeus of Lyons",
+            "John Chrysostom",
+            "Athanasius of Alexandria",
+            "Cyril of Alexandria",
+            "Ambrose of Milan",
+            "Gregory of Nazianzus",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Augustine of Hippo",
+            "Irenaeus of Lyons",
+            "John Chrysostom",
+            "Athanasius of Alexandria",
+            "Cyril of Alexandria",
+            "Ambrose of Milan",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "made-of-a-woman"
+          ],
+          "element_keys": [
+            "entrance-antiphon-a",
+            "entrance-antiphon-b",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "made-of-a-woman",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Cyril of Alexandria",
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "Hilary of Poitiers"
+          ],
+          "carrying_authors": [
+            "Cyril of Alexandria",
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "Hilary of Poitiers"
+          ],
+          "component_keys": [
+            "his-name-was-called-jesus"
+          ],
+          "element_keys": [
+            "entrance-antiphon-a",
+            "entrance-antiphon-b",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "his-name-was-called-jesus",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "Bede",
+            "Ambrose of Milan",
+            "Jerome",
+            "John Chrysostom",
+            "Irenaeus of Lyons",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "Bede",
+            "Ambrose of Milan",
+            "Jerome",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "mary-kept-all-these-words"
+          ],
+          "element_keys": [
+            "entrance-antiphon-a",
+            "entrance-antiphon-b",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "mary-kept-all-these-words",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/format.tex": "c68c3785d01585e6d1d86f0bae10f5dc21fd9d2435b1fb1c8abb66d123c5c530",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/generated/scriptural-date-location.tex": "da9169d493c175e64d66acfbb04f26715633851e5f7d6f4903be212330a47224",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/instance/manifest.md": "a95112a5bbc152558dd5467b5a95dac7f1c2e0a94573d065ef93228c77a83a0f",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/main.tex": "3d04f6a2acfea7e5dc87d79e9c632bf4aefb12a6a5893bb8984c21fb358c0ca1",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md": "72a3efafdd7582c82c2d3c344a2599c18c802c34bd3e1ea0796c8cf667a1bae6",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology-annotations.tex": "741e9a6d48c203e049222219841b53db09927853c8b15595b5b97f5465670749",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology-table.tex": "50622cb44f7fc5a0875d973a649ea375e30a46db0ba34594e3e6163e2ab85a40",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology.toml": "4531ce28a588866862e0ab9b6c3e785ebe2d37bbd1458abf8e6e85f834f35b7c",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/context.md": "e463a72bf161e53dec8e6a66ceda177cc287085186e80616e292775e82f9ae15",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/interpretations.md": "84f4de5d1063857946f21b6a21a4948e6a82557e4c1f1e548d02dea580287bdb",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/scope.md": "a32f58cbce3c577445641aed2ab139e8b4d174b524ca1b23116f8bdb87cbe202",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/source-bindings.toml": "c34366a481f84ec4a05c08f9c304b8501e09cafe380d34365e3fcf171e8c8307",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/00-opening.tex": "1ee84be04ec96908d8b7cc66cc08ebdf5ed3fec504d44096188098037536e32b",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/05-appointed-texts.tex": "9c2daa6c1017b54cebecb5749e1cb085139f49a602cb1b98b113ae73b61ff995",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/10-texts-in-setting.tex": "4637726dd31f2625ab3b2586fe9ab1edd6f7229c6c4f89ebbcacc3db596d7a86",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/20-made-of-a-woman.tex": "264d5249b12850e32ab69ed8449b610e36a774a418253c070822a33f595046d4",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/30-his-name-was-called-jesus.tex": "f45382dd76f2fc8c818c74db83677fe2caf7041f7c8072a79fa2d4ec2366a8a4",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/40-mary-kept-all-these-words.tex": "af0b34b3d82b581e8e51dde5b7824bb54fe61f1f290ce0aba5ef978103412a8c",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/50-comparison.tex": "db85d7933b620762cb4dcbbb9d9f8c8279d6707ab459dc62aa5b78899168d840",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/85-liturgical-resolution.tex": "948f9beb3260a5c1915e8cb604c854452da099b3918ff417c3da0e52e5d0c015",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/90-apparatus.tex": "0336e60f08ea0537fdacee5f1da254cbf8ec4a4cd20ea11bee60e697da3757db",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "24",
+            "a9ad3266dd87928c1db2cfdb7b4dee20cec7a5c07b8d1e20fe064190ef84d823",
+            "c3a7f3ae92330242",
+            "3e73679d11e48be8cf0720b93dc8f890823ca5c9",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Reviewed the complete expansive study of Mary, the Holy Mother of God (PC-S07-ABC), sections 00 to 90, by comparing its quotations and reported arguments with the cited witnesses: every author in the References from Irenaeus to Bellarmine, with Theodoret, Eusebius, the Catena, Lapide, Lumen gentium 53, Marialis cultus 5, the 2002 Missal, the 2008 change list, the 1981 Ordo, Sedulius, the Hadrianum and the Douay-Rheims. The three interpretations are distinct, each treats all fourteen elements where its argument uses them and has its own four senses, and each explains the reasoning of several Fathers or saints. Consequential-difficulty test, passed at two loci. (1) Gal 4:4-5, how adoption follows from 'made of a woman': Augustine, Exp. Gal. 30, says Paul answers in changed order, redemption to 'under the law' and adoption to 'of a woman'; sections/40 ll. 65-70 teaches the question and that inference correctly. (2) Gal 4:4, how 'made of a woman' yields Mother of God: Aquinas, Super Gal. 4 lect. 2, argues from the Son who is sent and made of a woman to the mother of the Son of God; sections/20 ll. 77-107 gives it correctly, with the ex/material-cause, tree-and-chest and white-shield arguments, and says that the made/born argument belongs to the Latin. Limits: Bernard's Circumcision sermons, Bede's homily and the Catena were read in machine transcriptions, not page images; the printed United States Missal and Lectionary were not seen; the USCCB page was served with a different hash from the registered one, though the same length and with the same citations; research/production-review.md was closed to this review; the generated date appendix was not reviewed as prose. Seven advisory findings, none blocking. Verdict: PASS."
+}

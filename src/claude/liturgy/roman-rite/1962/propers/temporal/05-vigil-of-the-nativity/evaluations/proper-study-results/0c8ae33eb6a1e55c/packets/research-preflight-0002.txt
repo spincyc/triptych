@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v24
+WORKFLOW_DIGEST: a9ad3266dd87928c1db2cfdb7b4dee20cec7a5c07b8d1e20fe064190ef84d823
+RUN_ID: 0c8ae33eb6a1e55c
+COMMIT: 3e73679d11e48be8cf0720b93dc8f890823ca5c9
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-24","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity","provider":"claude","research_handoff":"workflows/handoffs/claude-christmas-propers-2026-12-23/t05.md"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-104","location":"research/interpretations.md reading 1, controlling claim (lines 59-61) and lines 179-181; research/scope.md section 4, Chrysostom row (line 151), and section 8.4 (lines 423-425)","problem":"Reading 1 marks 'dawn' and 'first light' as the editor's image and names only Bernard's candle and Sicard's sun of justice beside it. Chrysostom, in the homily on this Gospel already bound (Hom. in Matt. 4, binding 43), has the image nearly as it is wanted: as the sun lights most of the world before it shows its rays, so Christ, about to rise (\u1f00\u03bd\u03af\u03c3\u03c7\u03b5\u03b9\u03bd) from that womb, lit the whole world before he came forth. The record paraphrases this for reading 2 and does not bring it to reading 1. He says it of Joseph's conduct, not of the chant's mane.","required_result":"Reading 1 and scope.md 8.4 take account of Chrysostom's image where they discuss the birth as first light, with its limit (said on Mt 1:19, not on the chant), or say why it is not used.","severity":"advisory"},{"id":"RES-105","location":"research/scope.md section 6, element table, Gu\u00e9ranger column (lines 291, 294, 295)","problem":"The table's rule is that a dash means the commentator 'does not mention' the element. Gu\u00e9ranger's column has a dash for the Introit psalm, the Gradual and its verse, and the Alleluia. The registered text (The Liturgical Year I, 1870, pp. 538-540) prints all three in Latin and English, the Alleluia under 'If the Vigil of Christmas fall on a Sunday, the following is added'. The same column says 'printed, no comment' for the Offertory, Secret and Postcommunion.","required_result":"The three cells show that Gu\u00e9ranger's Mass contains the elements and that he makes no comment on them, in the form the column already uses.","severity":"advisory"},{"id":"RES-106","location":"research/source-bindings.toml, comment header (lines 5-31)","problem":"The header records who added each group of bindings and stops at 129-131. The file has 136. Bindings 132-136 (Chrysostom's fifth homily, the two Sicard passages, Didymus and the 1888 Breviary) have no such entry.","required_result":"The header accounts for bindings 132-136 in the same way as the earlier groups.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

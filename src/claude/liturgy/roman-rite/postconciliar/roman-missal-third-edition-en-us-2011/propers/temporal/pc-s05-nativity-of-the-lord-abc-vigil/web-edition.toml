@@ -1,0 +1,10 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"
+
+eligibility = "eligible"
+blocking_constructs = []
+reviewed = "2026-12-24"
+inspected = "2026-12-24"
+inspected_by = "Anthropic Claude (claude-opus-5-6): proper-study v24 run 73fdef372529b9c5 independent web-review iteration 0"
+inspection = "The reviewer first confirmed that the conversion is the bytes recorded in research/web-artifact.json, read the whole page as a reader of the site meets it, and then compared it with all ten TeX parts of the study. The words and punctuation of the authored prose are identical to the source; the only differences are markup, the input of the generated table, and the revision and rights lines. All 26 rows of the date table match the generated table, the marks for works, Latin and unread verses are italic, the heading order is sound, the three interpretations keep their four senses, and no TeX command, brace or production metadata remains. The verses in the eight Douay-Rheims blocks were matched with the tracked text; quotations of four words or more from published translations in sections 10 to 50 were found in their sources; and the study's own renderings and paraphrases were compared with the Latin by sample. Presentation was judged from still images of the Markdown, rendered with the repository's renderer in a hand-made wrapper: the opening, two quotation blocks, one set of four senses, the comparison, the date and options tables and the end matter. The built site page was not looked at, so its toolbar, contents panel, column width and scrolling were not seen. No blocking defect was found; five advisories were left (WEB-001 to WEB-005) (conversion SHA-256 141c77b8132ba81501b544fb8b7fa5bbb582b80554f62408c9ff6892fa768d8c). The synthesis and homily readers and all PDFs were outside this inspection."

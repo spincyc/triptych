@@ -1,0 +1,10 @@
+schema = 1
+record_type = "web-edition"
+document = "theology/es-us/mariology/guadalupe"
+
+eligibility = "eligible"
+blocking_constructs = []
+reviewed = "2026-12-16"
+inspected = "2026-12-23"
+inspected_by = "Anthropic Claude Opus 5.6, U.S. Spanish integration review"
+inspection = "Automated headless Chromium inspection, by DevTools device emulation, of the body tools/public-alpha renders from the tools/web-edition conversion, inside the reader page shell and site stylesheets, at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 92 heading elements, 4 tables and 27 blockquotes; all 277 fragment links resolved, no duplicate IDs, page width equal to the viewport and no page overflow; the rights notice and revision label are present. At 390 px three of the tables are wider than the column (454, 424 and 350 px in 342 px) and scroll sideways inside their own box, as the site's reading-table rule provides. Conversion SHA-256 f332234030c77d93a6fc1a5715790dbee7c8c84dfa9510256afeefb5b916758e."

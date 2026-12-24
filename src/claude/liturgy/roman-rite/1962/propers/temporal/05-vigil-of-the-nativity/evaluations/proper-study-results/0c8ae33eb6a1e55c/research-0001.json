@@ -1,0 +1,40 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-DURANDUS-RESPONSORY",
+      "note": "Read on fol. 272v (page image and binding 130). 'Prima non est sumpta de aliquo libro' is said of the night Office responsory Sanctificamini; of Hodie scietis Durandus says 'est transumptum de Exod. 16'. Corrected in scope 4, 6 and 8.1, interpretations reading 1, propers/verified.md and the context of binding 55. The supposed dispute about the Introit's source is withdrawn.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-JEROME-ISA-40",
+      "note": "Read on PL 24:401-402. The words are the Churches' teachers' exhortation to straighten the ways in the heart, 'et sic ... videre mereamur', not a prayer. The whole sentence and its condition now stand in scope 4; interpretations reading 1, its bounds, binding 36 and disposition row 36 follow. The link to the chant's 'know' is marked editorial.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-SAVE-JOIN",
+      "note": "Sicard (PL 213:217-218, page images) and Durandus say he was born 'ut populum salvum faceret' and that Introit, Gradual, Alleluia and Communion show it. Credited to them, as support, in scope 4 and 6 and interpretations reading 2; it is noted that neither cites Matthew there. Rupert's own joining of Introit and Gospel by the manna and the Virgin is added. Only the link to the name Jesus remains editorial.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-BIBLICAL-CONTEXT",
+      "note": "Exod 16, Ps 23, Ps 79, Rom 1:1-18, Mt 1, Lk 1:24-38 and Isa 40:1-11 read in the tracked Clementine and Douay. New scope 4.1 gives, passage by passage, what precedes and follows and what it contributes; the literal senses and difficulties in interpretations use it. The manna as the glory is credited to Cornelius, since the text does not say it.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-READING-2-CONSENSUS",
+      "note": "The claim of agreement on Joseph's obedience is withdrawn. The common ground now stated is that each writer cited gives him the part of a witness, each with his own clause. His obedience is on v. 24, after the lesson, and among the passages read only Chrysostom, Hom. in Matt. 5, speaks of it (new binding 132).",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-CONCORDANCE-SEAL",
+      "note": "The psalm-numbering artifact (SHA-256 confirmed) is declared in review-dependencies.toml. A line-by-line comparison with context.md's authorities found also undeclared, and now declared, four Ordo Missae passages, three editorial-projection passages, and the chapters and two artifacts read only for context or resemblance.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "BINDINGS CHANGED: 16-27 (loci widened to the chapters read; context), 36, 50, 54, 55 (context). ADDED: 132, Chrysostom Hom. in Matt. 5 on Mt 1:22-25. No source_fingerprint of an existing binding changed. DISPOSITIONS: digests renewed in rows 16-27, 36, 50, 54, 55 (loci too in 16-27); reasons corrected in rows 35, 36, 50, 54; row 132 added as admitted on its existing edge. Source registration should confirm these. FOR REGISTRATION: Sicard V.5, PL 213, Internet Archive patrologiaecursu0213mign, fetched 2026-12-23: page/n113_w1700.jpg (cols. 215-216, SHA-256 d25dc2566f7ad8a44b7b5e4d2a7c712e33915a3914327db64b7885c82006cb88) and page/n114_w1700.jpg (cols. 217-218, SHA-256 7d365e1ef4a4c7ef650de2f8828965ed37458aec5311a080b2e6fdb1dfce549a). Read: col. 216 from Caput V, the lower half of col. 217, the head of col. 218. No passage record exists; row 54 stays deferred. ADVISORIES CLEARED: RES-INTRO-CREDITS (Bernard never quotes 'et salvabit nos'; Chrysostom names Paul only for Gal 4:4 and Rom 9:5); RES-NEAR-MORNING (Durandus's literal morning is on the responsory's verse; Honorius keeps the morning for the end; Sicard has an earlier sense, the new morning of the time of grace, which he ranks second); RES-READING-2-ELEMENTS (the missing elements added, marked editorial or light); RES-RABANUS-CHASTITY (scope 8.2, row 35; Rabanus known only through the Catena; Bernard too holds Joseph sure of her purity); RES-SCOPE-BOUNDS (Sermo II 8 is used; leads list completed). ALSO FOUND AND REPAIRED: clauses cut from Rupert, Bernard ('fortassis'), the Expositiones on Ps 79, Cyril and Bellarmine; Schuster's double view of Joseph; Rupert lumped with Sicard on the Gospel and on Ps 79; 'most of the Fathers' on Ps 23:7 replaced by names. QUOTATIONS: the new Latin and Greek quotations were compared by script or by eye with the bound texts or page images; differences are abbreviations, OCR spelling and one Migne misprint, noted. CHECKS: source-library validate --bindings: pass, 132 bindings. _proper_study.py source-dispositions: pass (an earlier run failed on binding 16's digest, because it overlapped the edit). check --phase research --mode source --require-source-dispositions --date 2026-12-24: pass. check-content-preflight --edition research: exit 1 with three errors, all about the study not yet written (no orientation table on page two; no References section, twice), as before this stage; bindings and chronology current. Exposures to closed material: none. Refused fetches: none. Tool defects and shared-record errors: none found. Owed to the driver: every site, browser-data, test and release check; none was run.",
+  "stage": "research",
+  "summary": "All six blocking findings were borne out at the witnesses and are repaired wherever they occurred in the leaf's records; all five advisories are cleared. The three readings stand, with reading 2's controlling claim narrowed. The appointed passages were read in their chapters and scope.md 4.1 records what each context contributes."
+}

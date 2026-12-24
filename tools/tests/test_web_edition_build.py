@@ -197,6 +197,22 @@ class ReaderUniverseTests(unittest.TestCase):
                 provider = path.relative_to(ROOT / "src").parts[0]
                 self.assertNotIn(f"publication:{provider}/{declaration['document']}", ids)
 
+    def test_a_scoped_read_never_opens_an_unfinished_guide(self):
+        # A guide still being written has main.tex and no web-edition.toml.
+        # The whole-corpus read must refuse it; a check of another leaf must not.
+        import _print_document
+        real = _print_document.recipes(ROOT, family="publication")
+        finished = next(row for row in DRIVER.reader_outputs() if row["edition"] == "main")
+        leaf = f"{finished['provider']}/{finished['canonical']}"
+        unfinished = {**next(row for row in real if row["provider"] == finished["provider"]),
+                      "canonical": "liturgy/unfinished", "document": "liturgy/unfinished"}
+        with mock.patch.object(_print_document, "recipes", return_value=[*real, unfinished]):
+            scoped = DRIVER.reader_outputs({leaf})
+            with self.assertRaises(FileNotFoundError):
+                DRIVER.reader_outputs()
+        self.assertIn(finished["id"], {row["id"] for row in scoped})
+        self.assertEqual({leaf}, {f"{row['provider']}/{row['canonical']}" for row in scoped})
+
     def test_curriculum_readers_take_their_kind_from_the_owning_path(self):
         # Manifests state no kind once the schema derives it from the path; a
         # curriculum leaf read as kind-less would reach the generic converter,

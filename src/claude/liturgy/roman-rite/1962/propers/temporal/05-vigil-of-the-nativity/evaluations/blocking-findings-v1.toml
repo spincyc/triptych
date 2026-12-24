@@ -1,0 +1,211 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"
+provider = "claude"
+run_id = "0c8ae33eb6a1e55c"
+workflow = "proper-study"
+workflow_version = 24
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 11
+observation_count = 1
+
+[[stages]]
+stage = "homily-review"
+iteration = 1
+disposition = "PASS"
+run_id = "0c8ae33eb6a1e55c"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 1
+
+[[stages]]
+stage = "research-review"
+iteration = 3
+disposition = "PASS"
+run_id = "0c8ae33eb6a1e55c"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 2
+disposition = "PASS"
+run_id = "0c8ae33eb6a1e55c"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "PASS"
+run_id = "0c8ae33eb6a1e55c"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "0c8ae33eb6a1e55c"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily/10-homily.tex lines 49-54 (paragraph beginning 'He has already called Joseph')"
+problem = "The paragraph raises a question that it does not settle. It quotes St Paul that God's Son was made 'of the seed of David, according to the flesh', brings David's line down to Joseph, and says that the line breaks there because Joseph did not beget the child. The only thing then offered is that Joseph, David's son, gives the name. A careful listener is left asking how the child is of David's seed according to the flesh, or may suppose that the naming supplies it. Nothing said is false, and the naming does give Joseph a father's place, but the words 'according to the flesh' point to Mary. The accepted study says that she was of David's stock as Joseph was (sections/40-son-of-david-king-of-glory.tex line 193, from Jerome on Matt 1:20), and Bernard says it two sections after the passage the homily follows: 'Ambo igitur erant de domo David; sed in altera completa est veritas, quam juravit Dominus David' (Super Missus est 2.16, PL 183:70)."
+required_result = "The listener can tell in one hearing how the child is David's son, by his flesh from Mary, who was of David's house, and by Joseph's place as father in the royal line; or the paragraph no longer sets 'according to the flesh' beside the broken list. If Mary's descent is mentioned, the note gives its locus."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-002"
+severity = "advisory"
+location = "sections/homily/10-homily.tex lines 18-21 and 49"
+problem = "In two places a listener without the page can attach 'he' to the wrong man. At lines 18-21 the subject passes from Joseph ('He meant to leave her because of what he thought of himself') to Bernard ('he had this from the Fathers. He thinks of St Peter ... He thinks of the centurion') and back to Joseph with no name at the change into 'He thinks', so that Joseph may be heard thinking of St Peter. At line 49 'He has already called Joseph' means the angel, but the last person introduced by name is St John Chrysostom, and the sentences between are the angel's speech in the first person."
+required_result = "Each change of subject in these two places is audible: Bernard is named where he begins to think of Peter and the centurion, and the angel is named where line 49 returns to his greeting."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-SECRET-TWO-CONSTRUALS"
+severity = "advisory"
+location = "research/context.md, proper inventory row 8 (secret); research/interpretations.md, reading 1 and reading 2, Secret"
+problem = "The Secret's sic eius munera capiamus sempiterna gaudentes is construed in two ways without notice. context.md takes sempiterna with gaudentes ('receive his gifts, rejoicing for ever'); interpretations.md takes it with munera ('his eternal gifts'), as Lasance does ('His everlasting rewards', propers/verified.md). The Latin allows either, and reading 2 rests a sentence on the second."
+required_result = "The records name one construal as the one followed, or say that the Latin allows both, so that the study does not explain a sense its printed English does not carry."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-DISPOSITION-NOTES-STALE"
+severity = "advisory"
+location = "research/source-dispositions.toml, reasons for bindings 75 and 76 (Augustine, En. in Ps. 23.1-2 and 23.7-8) and 83 (Ambrosiaster, In Rom. 1:2-4)"
+problem = "The reasons for 75 and 76 say that the Wikisource Latin 'was not collated with a page image here'. The reason for binding 42 and research/scope.md say that all five sections were compared with PL 36:183-184 without a difference. The reason for 83 says the Latin 'is not quoted exactly', while research/scope.md section 4 quotes in virtute manifestari Filius Dei, cum resurgit a mortuis."
+required_result = "Each of the three reasons agrees with the collation and quotation recorded in scope.md and in the row for binding 42."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-AMBROSIASTER-95-MANNA"
+severity = "advisory"
+location = "research/scope.md section 4, Ambrosiaster QVNT 95 row; research/source-dispositions.toml, reason for binding 100"
+problem = "Question 95 is recorded only as a calendar argument. The registered English also calls the manna a type of the spiritual food which by the Lord's resurrection became truth in the mystery of the Eucharist. That bears on the manna typology of the Introit's source passage and on the Postcommunion. Context only; no reading depends on it."
+required_result = "The record of question 95 states its Eucharistic typology as well as its calendar argument, or states why it is left aside."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-001"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/20-today-and-morning.tex:113"
+problem = "The study's own comparison of the two mornings to one light is packed into an awkward sentence ('one light at two hours, with the birth as the first of a day whose noon is the glory') and is marked as the study's only by denying it to two authors: 'Bernard and Rupert do not put it so.' No one has said that they do, and the listener cannot tell from the denial whose thought it is. The attribution itself is sound, and the scope appendix states it (90-apparatus.tex:14)."
+required_result = "The comparison stands in short sentences that read aloud cleanly and is marked once, in ordinary words, as drawn here; the sentence about Bernard and Rupert goes. Chrysostom stays credited only with his own image of the sun before it shows its beams."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-002"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/50-comparison.tex:15"
+problem = "'The three share a Saviour and part over where they stand to look at him' is a turned phrase that tells the reader nothing the next three sentences do not say plainly (the first stands with the congregation, the second with Joseph, the third asks who is coming)."
+required_result = "The comparison opens with the plain difference between the three interpretations, and the figurative lead sentence is cut or replaced by a statement of fact."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-003"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/10-each-element.tex:102-103"
+problem = "'Jerome remarks that Scripture gives betrothed women that name' says more than the place cited. On Matt 1:20 Jerome writes only 'Jam et supra diximus sponsas uxores appellari, quod plenius liber adversus Helvidium docet': that betrothed women are called wives, as he has said before and shows more fully in his book against Helvidius. The appeal to scriptural usage belongs to that other book, which the note does not cite."
+required_result = "The sentence credits Jerome at this place only with saying that betrothed women are called wives. If scriptural usage is kept as his ground, the note cites the place where he argues it, once that place has been read."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-001"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/concise/10-commentary.tex:239-240 (Which morning?)"
+problem = "'Bernard divides all time into two days. The first began when Adam fell' says more than the sermon. In the Third Sermon for Christmas Eve, 2, Bernard finds two days signified in the Introit's words; the first runs from the first man's fall to the end of the world, and before it he puts the 'lucidissima dies' in which Adam was made and from which he was cast out. So the two days are not a division of all time, and the next sentence of the guide already implies something before the fall."
+required_result = "The sentence says only that Bernard finds two days in the Introit's words, the first beginning with Adam's fall, and does not present them as a division of all time."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-002"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/concise/10-commentary.tex:86-90 (How can the Son of God be predestinated?)"
+problem = "'None of the three makes him God's Son by his resurrection' has no clear reference: the sentence before names two authors, and the section has discussed four (Irenaeus, Chrysostom, Augustine, Aquinas). 'That is why the Collect can call him the Only-begotten' then makes the prayer's wording depend on these commentators. The study says less: 'On none of these explanations did he become God's Son by rising. So the Collect can say ...' (sections/40-son-of-david-king-of-glory.tex:49)."
+required_result = "The reader can tell which authors or explanations are meant, and the Collect and Secret are shown to agree with these explanations without being said to rest on them."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "Web page lines 347 and 251; sections/40-son-of-david-king-of-glory.tex lines 16-17 and sections/20-today-and-morning.tex lines 138-142"
+problem = "Two quotations in the study's own English have no note in their own paragraph. Gregory of Nyssa's 'out of the pits of sin' follows note 51, which closes the paragraph before it; Jerome's 'But after the glory of the Lord appeared...' is covered only by note 30, which closes the paragraph after it. Both quotations are accurate (PG 46:692, Ina se ton barathron tes hamartias ekbalon; Jerome on Isa 40:3-5, 'Sed postquam apparuit gloria Domini'), the author is named in each sentence, and the notes nearby give the right loci. The conversion reproduces the source exactly, so this is a matter of the study's note placement and not of the page."
+required_result = "If these sections are opened for another reason, each of the two paragraphs carries a note giving the author, work and locus of its quotation and saying that it is rendered here. Nothing in the conversion needs to change."
+
+[[observations]]
+stage = "homily-review"
+location = "src/sources/works/bernard-of-clairvaux/homiliae-super-missus-est/editions/1854-paris-migne-pl183/passages/2.14.toml, text and transcription_segments"
+note = "Shared record: the transcription reads 'hujus tanti: novitatem; mysterii profunditatem', but the page image of PL 183, col. 68, has 'hujus tanti miraculi novitatem, mysterii profunditatem'; the word 'miraculi' has dropped out. Nothing in the homily or the studies depends on it."
