@@ -1594,6 +1594,17 @@ recension_coverage:
     witnesses:
     - edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920
     - edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam
+  - id: attested-nuptial-mass
+    domains: [propers]
+    grade: page-image-collated
+    record: src/sources/inventories/roman-pre-1955-proper-target-attestations-nuptial-mass-v1.toml
+    basis: >-
+      Two readers read each of the six inherited prayers in full on the page images of
+      both printings. The second reader worked from typed texts with three altered words,
+      and reported all three. The chants were not compared.
+    witnesses:
+    - edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920
+    - edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam
   - id: bonn-holy-week-scripture
     domains: [propers]
     grade: page-image-collated
@@ -9373,3 +9384,13 @@ sections:
         text: |
           ℣. Requiem aeternam dona eis, Domine. ℟. Et lux perpetua luceat eis.
           ℣. Requiescant in pace. ℟. Amen.
+  votive:
+    kind: votive
+    label: Missae votivae
+    masses:
+    - key: votive-spouses
+      name: Missa votiva pro Sponso et Sponsa
+      departure: renamed
+      basis: >-
+        Bonn PDF 1051-1053 and Tours 1922 PDF 962-965 print this Mass under the title pro
+        Sponso et Sponsa, with the same texts.

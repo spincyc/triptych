@@ -75157,3 +75157,258 @@ sections:
           ℣. Requiescat (Requiescant) in pace. ℟. Amen.
           ℣. Anima ejus (Animae eorum vel earum) et animae omnium fidelium defunctorum
           per misericordiam Dei requiescant in pace. ℟. Amen.
+  votive:
+    kind: votive
+    label: Missae votivae
+    masses:
+    - key: votive-spouses
+      name: Missa votiva pro sponsis
+      registry: 1962-M-votive-spouses
+      notes: >-
+        Missa votiva pro sponsis, no. 11 of its series, printed pp. [75]-[77], artifact
+        PDF pp. 883-885, nos. 4757-4771, read on the page images of the CMAA facsimile.
+        The Gloria is said. On a Sunday or a first-class day the Mass of the day is said
+        instead, with a commemoration of this Mass and with the blessing. Neither the Mass
+        nor the blessing is allowed on All Souls’ Day or in the three last days of Holy
+        Week. No day appoints this Mass; the reader chooses it.
+      propers:
+      - name: Introit
+        source: mixed
+        verses:
+        - book: Tobit
+          ranges:
+          - begin: {chapter: 7, verse: 15}
+            end: {chapter: 7, verse: 15}
+          ref: Tobit 7:15
+        - book: Tobit
+          ranges:
+          - begin: {chapter: 8, verse: 19}
+            end: {chapter: 8, verse: 19}
+          ref: Tobit 8:19
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 127, verse: 1}
+            end: {chapter: 127, verse: 1}
+          ref: Psalm 127:1
+        notes: >-
+          Printed p. [75], artifact PDF p. 883, no. 4757.
+        text: |
+          Deus Israel conjungat vos: et ipse sit vobiscum, qui misertus est duobus
+          unicis: et nunc, Domine, fac eos plenius benedicere te. (T. P. Alleluia,
+          alleluia.) Beati omnes qui timent Dominum: qui ambulant in viis ejus. ℣.
+          Gloria Patri.
+      - name: Collect
+        incipit: "Exaudi nos, omnipotens et misericors Deus"
+        source: composed
+        notes: >-
+          Printed p. [75], artifact PDF p. 883, no. 4758.
+        text: |
+          Exaudi nos, omnipotens et misericors Deus: ut, quod nostro ministratur
+          officio, tua benedictione potius impleatur. Per Dominum.
+      - name: Epistle
+        source: scripture
+        verses:
+        - book: Ephesians
+          ranges:
+          - begin: {chapter: 5, verse: 22}
+            end: {chapter: 5, verse: 33}
+          ref: Ephesians 5:22-33
+        notes: >-
+          Printed pp. [75]-[76], artifact PDF pp. 883-884, no. 4759, printed reference
+          Ephes. 5, 22-33.
+      - name: Gradual
+        source: mixed
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 127, verse: 3}
+            end: {chapter: 127, verse: 3}
+          ref: Psalm 127:3
+        notes: >-
+          Printed p. [76], artifact PDF p. 884, no. 4760. It is left out in Eastertide.
+        text: |
+          Uxor tua sicut vitis abundans in lateribus domus tuae. ℣. Filii tui sicut
+          novellae olivarum in circuitu mensae tuae.
+      - name: Alleluia
+        source: mixed
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 19, verse: 3}
+            end: {chapter: 19, verse: 3}
+          ref: Psalm 19:3
+        notes: >-
+          Printed p. [76], artifact PDF p. 884, no. 4761.
+        text: |
+          Alleluia, alleluia. ℣. Mittat vobis Dominus auxilium de sancto: et de Sion
+          tueatur vos. Alleluia.
+        ordinary_disposition:
+          kind: alternative
+          group: spouses-chant
+          option: regular
+          basis: >-
+            1962 Missal, artifact PDF p. 884, printed p. [76], nos. 4760-4763: after
+            Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Tract
+        source: mixed
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 127, verse: 4}
+            end: {chapter: 127, verse: 6}
+          ref: Psalm 127:4-6
+        notes: >-
+          Printed p. [76], artifact PDF p. 884, no. 4762.
+        text: |
+          Ecce sic benedicetur omnis homo, qui timet Dominum. ℣. Benedicat tibi Dominus
+          ex Sion: et videas bona Jerusalem omnibus diebus vitae tuae. ℣. Et videas
+          filios filiorum tuorum: pax super Israel.
+        ordinary_disposition:
+          kind: alternative
+          group: spouses-chant
+          option: tract
+          basis: >-
+            1962 Missal, artifact PDF p. 884, printed p. [76], nos. 4760-4763: after
+            Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Alleluia (Tempore paschali)
+        source: mixed
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 19, verse: 3}
+            end: {chapter: 19, verse: 3}
+          ref: Psalm 19:3
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 133, verse: 3}
+            end: {chapter: 133, verse: 3}
+          ref: Psalm 133:3
+        notes: >-
+          Printed p. [76], artifact PDF p. 884, no. 4763.
+        text: |
+          Alleluia, alleluia. ℣. Mittat vobis Dominus auxilium de sancto: et de Sion
+          tueatur vos. Alleluia. ℣. Benedicat vobis Dominus ex Sion: qui fecit caelum et
+          terram. Alleluia.
+        ordinary_disposition:
+          kind: alternative
+          group: spouses-chant
+          option: paschal
+          basis: >-
+            1962 Missal, artifact PDF p. 884, printed p. [76], nos. 4760-4763: after
+            Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 19, verse: 3}
+            end: {chapter: 19, verse: 6}
+          ref: Matthew 19:3-6
+        notes: >-
+          Printed p. [76], artifact PDF p. 884, no. 4764, printed reference Mt. 19, 3-6.
+      - name: Offertory
+        source: mixed
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 30, verse: 15}
+            end: {chapter: 30, verse: 16}
+          ref: Psalm 30:15-16
+        notes: >-
+          Printed p. [76], artifact PDF p. 884, no. 4765.
+        text: |
+          In te speravi, Domine: dixi: Tu es Deus meus: in manibus tuis tempora mea. (T.
+          P. Alleluia.)
+      - name: Secret
+        incipit: "Suscipe, quaesumus, Domine, pro sacra connubii"
+        source: composed
+        notes: >-
+          Printed p. [76], artifact PDF p. 884, no. 4766.
+        text: |
+          Suscipe, quaesumus, Domine, pro sacra connubii lege munus oblatum: et, cujus
+          largitor es operis, esto dispositor. Per Dominum.
+      - name: Prayer over the Spouses
+        incipit: "Propitiare, Domine, supplicationibus nostris, et institutis"
+        source: composed
+        notes: >-
+          Printed p. [76], artifact PDF p. 884, no. 4767. The priest says it after the Our
+          Father, before Libera nos, standing at the Epistle side and turned to the
+          spouses, who kneel before the altar.
+        text: |
+          Propitiare, Domine, supplicationibus nostris, et institutis tuis, quibus
+          propagationem humani generis ordinasti, benignus assiste: ut, quod te auctore
+          jungitur, te auxiliante servetur. Per Dominum nostrum.
+      - name: Nuptial Blessing
+        incipit: "Deus, qui potestate virtutis tuae de"
+        source: composed
+        notes: >-
+          Printed pp. [76]-[77], artifact PDF pp. 884-885, no. 4768. It follows at once on
+          the prayer before it. The priest then goes on with Libera nos, and gives
+          Communion to the spouses after he has received the Precious Blood.
+        text: |
+          Deus, qui potestate virtutis tuae de nihilo cuncta fecisti: qui, dispositis
+          universitatis exordiis, homini, ad imaginem Dei facto, ideo inseparabile
+          mulieris adjutorium condidisti, ut femineo corpori de virili dares carne
+          principium, docens, quod ex uno placuisset institui, numquam licere disjungi:
+          Deus, qui tam excellenti mysterio conjugalem copulam consecrasti, ut Christi
+          et Ecclesiae sacramentum praesignares in foedere nuptiarum: Deus, per quem
+          mulier jungitur viro, et societas principaliter ordinata ea benedictione
+          donatur, quae sola nec per originalis peccati poenam nec per diluvii est
+          ablata sententiam: respice propitius super hanc famulam tuam, quae, maritali
+          jungenda consortio, tua se expetit protectione muniri: sit in ea jugum
+          dilectionis et pacis: fidelis et casta nubat in Christo, imitatrixque
+          sanctarum permaneat feminarum: sit amabilis viro suo, ut Rachel: sapiens, ut
+          Rebecca: longaeva et fidelis, ut Sara: nihil in ea ex actibus suis ille auctor
+          praevaricationis usurpet: nexa fidei mandatisque permaneat: uni thoro juncta,
+          contactus illicitos fugiat: muniat infirmitatem suam robore disciplinae: sit
+          verecundia gravis, pudore venerabilis, doctrinis caelestibus erudita: sit
+          fecunda in subole, sit probata et innocens: et ad beatorum requiem atque ad
+          caelestia regna perveniat: et videant ambo filios filiorum suorum usque in
+          tertiam et quartam generationem, et ad optatam perveniant senectutem. Per
+          eundem Dominum.
+      - name: Communion
+        source: mixed
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 127, verse: 4}
+            end: {chapter: 127, verse: 4}
+          ref: Psalm 127:4
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 127, verse: 6}
+            end: {chapter: 127, verse: 6}
+          ref: Psalm 127:6
+        notes: >-
+          Printed p. [77], artifact PDF p. 885, no. 4769.
+        text: |
+          Ecce sic benedicetur omnis homo, qui timet Dominum: et videas filios filiorum
+          tuorum: pax super Israel. (T. P. Alleluia.)
+      - name: Postcommunion
+        incipit: "Quaesumus, omnipotens Deus: instituta providentiae tuae"
+        source: composed
+        notes: >-
+          Printed p. [77], artifact PDF p. 885, no. 4770.
+        text: |
+          Quaesumus, omnipotens Deus: instituta providentiae tuae pio favore comitare;
+          ut, quos legitima societate connectis, longaeva pace custodias. Per Dominum
+          nostrum.
+      - name: Blessing of the Spouses
+        incipit: "Deus Abraham, Deus Isaac, et Deus"
+        source: composed
+        notes: >-
+          Printed p. [77], artifact PDF p. 885, no. 4771. The priest says it to the
+          spouses after Ite, missa est, before he blesses the people. He then speaks to
+          them of their duties and sprinkles them with holy water.
+        text: |
+          Deus Abraham, Deus Isaac, et Deus Jacob sit vobiscum: et ipse adimpleat
+          benedictionem suam in vobis: ut videatis filios filiorum vestrorum usque ad
+          tertiam et quartam generationem, et postea vitam aeternam habeatis sine fine:
+          adjuvante Domino nostro Jesu Christo, qui cum Patre et Spiritu Sancto vivit et
+          regnat Deus, per omnia saecula saeculorum. ℟. Amen.

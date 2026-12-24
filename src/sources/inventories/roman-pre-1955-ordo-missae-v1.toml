@@ -4494,6 +4494,12 @@ qualified = true
 locus = "Ritus servandus VII, 7, which names `orationem, vel orationes secretas` and locates the first and the last at the one place"
 
 [[slots]]
+key = "benedictio-nuptialis"
+before = "communio/libera-nos"
+propers = ["Prayer over the Spouses", "Nuptial Blessing"]
+locus = "Missa pro Sponso et Sponsa, Bonn PDF p. 1052, printed p. [86], and Tours 1922 PDF p. 964: the priest says these prayers after the Our Father, before Libera nos"
+
+[[slots]]
 key = "communio"
 before = "conclusio/dominus-vobiscum-ante-postcommunionem"
 propers = ["Communion"]
@@ -4505,6 +4511,12 @@ after = "conclusio/dominus-vobiscum-ante-postcommunionem"
 propers = ["Postcommunion"]
 qualified = true
 locus = "Ritus servandus XI, 1, which appoints the prayers after Communion `eisdem modo, numero et ordine` as the orations at the beginning of Mass"
+
+[[slots]]
+key = "benedictio-sponsorum"
+before = "conclusio/rubrica-inclinatus-ante-altare"
+propers = ["Blessing of the Spouses"]
+locus = "Missa pro Sponso et Sponsa, Bonn PDF p. 1053, printed p. [87], and Tours 1922 PDF p. 965: after the dismissal, before the blessing of the people"
 
 # Spanish Ordinary studies, 2026-12-16. The source and the reader limits are
 # recorded in liturgical-spanish-us-rights-v1.toml. Every key is a complete
@@ -5101,9 +5113,19 @@ slot = "secreta"
 label = "Secret"
 
 [[undated.places]]
+slot = "benedictio-nuptialis"
+label = "Nuptial Blessing"
+note = "Only in the Nuptial Mass."
+
+[[undated.places]]
 slot = "communio"
 label = "Communion"
 
 [[undated.places]]
 slot = "postcommunio"
 label = "Postcommunion"
+
+[[undated.places]]
+slot = "benedictio-sponsorum"
+label = "Blessing of the Spouses"
+note = "Only in the Nuptial Mass."

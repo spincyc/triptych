@@ -6931,6 +6931,12 @@ qualified = true
 locus = "Ritus servandus VII, 7, which places `orationem, vel orationes secretas` after the minister's Suscipiat response and before the Preface's Per omnia saecula saeculorum, and locates the first and the last Secret at the one place"
 
 [[slots]]
+key = "benedictio-nuptialis"
+before = "communio/libera-nos"
+propers = ["Prayer over the Spouses", "Nuptial Blessing"]
+locus = "Missale Romanum 1962, Missa votiva pro sponsis, rubric before no. 4767, printed p. [76], artifact PDF p. 884: the priest says these prayers after the Our Father, before Libera nos"
+
+[[slots]]
 key = "agnus-dei-chrismatis"
 after = "communio/rubrica-agnus-dei"
 propers = ["Agnus Dei (Chrism Mass)"]
@@ -7401,6 +7407,12 @@ before = "conclusio/dominus-vobiscum-ite-missa-est"
 rite = "oratio-super-populum"
 locus = "passage.catholic-church.missale-romanum.vatican-typica-1962.oratio-super-populum-placement-actors-20261112; RGMR 506; Ritus servandus XI.2-3"
 
+[[slots]]
+key = "benedictio-sponsorum"
+before = "conclusio/rubrica-inclinatus-ante-altare"
+propers = ["Blessing of the Spouses"]
+locus = "Missale Romanum 1962, Missa votiva pro sponsis, rubric before no. 4771, printed p. [77], artifact PDF p. 885: after Ite, missa est, before the blessing of the people"
+
 # Preliminary Lessons intervene immediately after the Kyrie, before the greeting
 # that introduces the final Collect. Each sequence names this form's Proper
 # occurrences in printed order, including each distinct Oratio. The Pentecost
@@ -7614,6 +7626,9 @@ ritual_gloria_only = [
 ]
 rogation_votive = [
   "rogation-mass",
+]
+votive_gloria = [
+  "votive-spouses",
 ]
 requiem = [
   "commemoratione-omnium-fidelium-defunctorum",
@@ -8593,6 +8608,11 @@ slot = "secreta"
 label = "Secret"
 
 [[undated.places]]
+slot = "benedictio-nuptialis"
+label = "Nuptial Blessing"
+note = "Only in the Nuptial Mass."
+
+[[undated.places]]
 slot = "agnus-dei-chrismatis"
 said_at = "communio/agnus-dei"
 
@@ -8607,3 +8627,8 @@ label = "Postcommunion"
 [[undated.places]]
 slot = "oratio-super-populum"
 said_at = "conclusio/oratio-super-populum-cues"
+
+[[undated.places]]
+slot = "benedictio-sponsorum"
+label = "Blessing of the Spouses"
+note = "Only in the Nuptial Mass."

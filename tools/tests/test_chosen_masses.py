@@ -6,6 +6,7 @@ from importlib.util import module_from_spec, spec_from_loader
 import json
 from pathlib import Path
 import sys
+import tomllib
 import unittest
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -89,6 +90,19 @@ class ChosenMassTests(unittest.TestCase):
             for key, mass in rites.items():
                 with self.subTest(calendar=name, mass=key):
                     self.assertEqual(mass["ordinary_frame"]["applicability"], "none")
+
+    def test_the_nuptial_blessing_has_its_seat_in_both_missals(self):
+        wanted = {"benedictio-nuptialis": ["Prayer over the Spouses", "Nuptial Blessing"],
+                  "benedictio-sponsorum": ["Blessing of the Spouses"]}
+        for name, masses in self.masses.items():
+            source = tomllib.loads((ROOT / f"src/sources/inventories/{name}-ordo-missae-v1.toml").read_text(encoding="utf-8"))
+            seats = {slot["key"]: slot.get("propers") for slot in source["slots"]}
+            names = [proper["name"] for proper in masses["votive-spouses"]["propers"]]
+            with self.subTest(calendar=name):
+                self.assertEqual({key: seats.get(key) for key in wanted}, wanted)
+                self.assertLess(names.index("Secret"), names.index("Nuptial Blessing"))
+                self.assertLess(names.index("Nuptial Blessing"), names.index("Communion"))
+                self.assertEqual(names[-1], "Blessing of the Spouses")
 
 
 if __name__ == "__main__":

@@ -1559,6 +1559,7 @@ def hymn_rule_table(source: dict, sources: Path, name: str) -> dict:
         "ferial_only": ("feria", None, None),
         "ritual_gloria_only": ("ritual", True, False),
         "rogation_votive": ("votive", False, False),
+        "votive_gloria": ("votive", True, False),
         "requiem": ("requiem", False, False),
         "no_mass": ("undetermined", None, None),
     }

@@ -1414,6 +1414,7 @@ class OrdinaryTool(unittest.TestCase):
             "s-annae-matris-beatae-mariae-virginis": ("office", True, False),
             "vigil-of-pentecost": ("ritual", True, False),
             "rogation-mass": ("votive", False, False),
+            "votive-spouses": ("votive", True, False),
             "commemoratione-omnium-fidelium-defunctorum": ("requiem", False, False),
             "missa-de-s-maria-in-sabbato-3": ("office", True, False),
             "mass-of-the-first-sunday-after-epiphany": ("feria", None, None),

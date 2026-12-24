@@ -1,0 +1,29 @@
+schema = "triptych-proper-target-attestation-review/v1"
+batch = "nuptial-mass"
+disposition = "accepted"
+independent = true
+reviewer = "An independent Claude reading agent, page-image review on 23 December 2026. It did not take part in the transcription."
+method = "The collating agent read each prayer in full on both page images, and compared its words by script with the typeset text of Bonn. The independent reader then read all six in full on both page images against typed texts. Three words had been altered on purpose, and the reader reported all three. Every other word agreed, apart from the Bonn misprints that the rows name."
+entries_sha256 = "e4483c0f1e8734ac7312e09ee7601e8d2e09330531b96f9003d9b892055185f8"
+page_reads = [
+  "votive-spouses|main|Collect|||1",
+  "votive-spouses|main|Secret|||1",
+  "votive-spouses|main|Prayer over the Spouses|||1",
+  "votive-spouses|main|Nuptial Blessing|||1",
+  "votive-spouses|main|Postcommunion|||1",
+  "votive-spouses|main|Blessing of the Spouses|||1",
+]
+spot_reads = [
+]
+
+[sample]
+selection = "The independent reader read every row of the batch, so the sample is the whole batch."
+rows = [
+  "votive-spouses|main|Collect|||1",
+  "votive-spouses|main|Secret|||1",
+  "votive-spouses|main|Prayer over the Spouses|||1",
+  "votive-spouses|main|Nuptial Blessing|||1",
+  "votive-spouses|main|Postcommunion|||1",
+  "votive-spouses|main|Blessing of the Spouses|||1",
+]
+misses = []
