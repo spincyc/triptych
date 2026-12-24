@@ -367,11 +367,11 @@
     {
       "id": "central-orders-chain-corpus-christi",
       "title": "Corpus Christi, from Liège to Rome",
-      "one_sentence": "The synod of Liège ordered the feast in 1246, and Urban IV, once archdeacon of Liège, ordered it for the whole Latin Church on 8 September 1264.",
+      "one_sentence": "The bishop of Liège ordered the feast in 1246, and Urban IV, once archdeacon of Liège, ordered it for the whole Latin Church by a bull of August 1264.",
       "links": [
         "central-orders-corpus-christi-liege-rome"
       ],
-      "certainty": "The step is taken from a source. The decrees themselves were not opened.",
+      "certainty": "The bull was read in Latin, the bishop’s letter in an English translation of 1873.",
       "what_would_change_our_mind": "Proof that the feast was kept elsewhere before 1246."
     },
     {
@@ -701,6 +701,18 @@
       ],
       "certainty": "Shown by a scholar who compared the books.",
       "what_would_change_our_mind": "A manuscript from Bosnia that has the wording of 1613 without the print of Split."
+    },
+    {
+      "id": "lc-chain-bell",
+      "title": "One rule for the bell in four dioceses",
+      "one_sentence": "The rule that the bell should strike three times for all who hear it stands in nearly the same words at Münster, Cologne, Liège and Cambrai.",
+      "links": [
+        "lc-bell-muenster-cologne",
+        "lc-bell-cologne-liege",
+        "lc-bell-liege-cambrai"
+      ],
+      "certainty": "The likeness of the words is certain. The way from one diocese to the next is not known.",
+      "what_would_change_our_mind": "An older book of rules with the same sentence, or an act that names the book it was taken from."
     }
   ],
   "parallels": [
@@ -2707,6 +2719,119 @@
         }
       ],
       "note": "In both books “Pax tecum” comes just before."
+    },
+    {
+      "id": "lc-par-bell",
+      "title": "The rule on the bell in four dioceses",
+      "relationship_ids": [
+        "lc-bell-muenster-cologne",
+        "lc-bell-cologne-liege",
+        "lc-bell-liege-cambrai"
+      ],
+      "witnesses": [
+        {
+          "key": "muenster",
+          "label": "Münster, 1279",
+          "language": "la",
+          "locus": "vol. 3, p. 647",
+          "source_id": "rel-hartzheim-3",
+          "read_from": "printed edition"
+        },
+        {
+          "key": "cologne",
+          "label": "Cologne, 1281",
+          "language": "la",
+          "locus": "vol. 3, p. 662",
+          "source_id": "rel-hartzheim-3",
+          "read_from": "printed edition"
+        },
+        {
+          "key": "liege",
+          "label": "Liège, 1287",
+          "language": "la",
+          "locus": "vol. 3, p. 691",
+          "source_id": "rel-hartzheim-3",
+          "read_from": "printed edition"
+        },
+        {
+          "key": "cambrai",
+          "label": "Cambrai, 1300–1310",
+          "language": "la",
+          "locus": "vol. 4, p. 71",
+          "source_id": "rel-hartzheim-4",
+          "read_from": "printed edition"
+        }
+      ],
+      "rows": [
+        {
+          "text": {
+            "muenster": "Item nullus Sacerdos elevet hostiam ad ostendendum populo, nisi postquam dixerit haec verba: Hoc est enim corpus meum",
+            "cologne": "Item nullus Sacerdos elevet hostiam ad ostendendum populo, nisi postquam dixerit haec verba: Hoc est enim corpus meum",
+            "liege": "Sacerdos non elevet hostiam ad ostendendum populo, nisi postquam dixerit haec verba: Hoc est enim corpus meum",
+            "cambrai": "Sacerdos non elevet Hostiam ad levandum populo nisi prius dixerit haec verba: Hoc est enim Corpus meum"
+          },
+          "english": "No priest is to lift the host and show it to the people before he has said the words “This is my body”"
+        },
+        {
+          "text": {
+            "muenster": "et pulsetur campana tribus vicibus",
+            "cologne": "et pulsetur nola tribus ictibus ex una parte",
+            "liege": "et tunc pulsetur campana magna tribus ictibus ex una parte",
+            "cambrai": "et tunc pulsetur campana magna ex una parte tribus vicibus"
+          },
+          "english": "and the bell is to be struck three times (Cologne: on one side; Liège and Cambrai: the great bell, on one side)"
+        },
+        {
+          "text": {
+            "muenster": "ut fideles, qui audierint, ubicunque fuerint adorent",
+            "cologne": "ut fideles, qui audierint, ubicunque fuerint, veniant, et adorent",
+            "liege": "ut fideles, qui audiverint, ubicumque fuerint, adorent",
+            "cambrai": "ut fideles, qui audierint, ubicumque fuerint, adorent"
+          },
+          "english": "so that the faithful who hear it may worship wherever they are (Cologne: may come and worship)"
+        }
+      ]
+    },
+    {
+      "id": "lc-par-basel-mainz",
+      "title": "Two prayers at Mainz and Basel",
+      "relationship_ids": [
+        "lc-mainz-basel"
+      ],
+      "witnesses": [
+        {
+          "key": "mainz",
+          "label": "Mainz, 1249–1251",
+          "language": "la",
+          "locus": "Ordo XVII, pp. 216–217",
+          "source_id": "rel-martene-1763-book",
+          "read_from": "printed edition"
+        },
+        {
+          "key": "basel",
+          "label": "Basel, about 1480",
+          "language": "la",
+          "locus": "canvases 289 and 308",
+          "source_id": "rel-basel-old-book",
+          "read_from": "page image"
+        }
+      ],
+      "rows": [
+        {
+          "text": {
+            "mainz": "Sanctifica, quaesumus Domine, hanc oblationem, et praesta ut nobis Unigeniti Filii tui Corpus fiat",
+            "basel": "Sanctifica quesumus domine hunc panem et presta ut unigeniti filii tui domini nostri ihesu christi corpus fiat"
+          },
+          "english": "Make this offering (Basel: this bread) holy, Lord, and grant that it may become the Body of your only Son"
+        },
+        {
+          "text": {
+            "mainz": "Habete vinculum pacis et caritatis, ut apti sitis sacrosanctis mysteriis",
+            "basel": "Habete vinculum pacis et caritatis ut apti sitis sacrosanctis misteriis christi"
+          },
+          "english": "Have the bond of peace and love, that you may be fit for the most holy mysteries (Basel: of Christ)"
+        }
+      ]
     }
   ],
   "families": [

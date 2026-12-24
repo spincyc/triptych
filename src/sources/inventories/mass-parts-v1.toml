@@ -3411,6 +3411,32 @@ pin = "2e9132f8b4a2"
 transition = "sources-of-1970:paris-1738-to-roman-2020"
 change = 0
 
+# ---- Roman, 1264
+
+[[events]]
+use = "roman"
+id = "1264"
+title = "Urban IV orders the feast of Corpus Christi"
+stages = ["low-countries-2026-12:transiturus-1264"]
+
+[[changes]]
+use = "roman"
+part = "feasts"
+state = "added"
+says = "The pope orders a yearly feast of the Body and Blood of Christ for every church, on the Thursday after the first Sunday after Pentecost. He sends the Mass and the other services of the day with his letter."
+pin = "6ca47d7e2264"
+transition = "low-countries-2026-12:liege-corpus-to-transiturus"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "holyweek"
+state = "first"
+says = "The pope says why Holy Thursday, the day of the Last Supper, is not enough to honour the Sacrament. On that day the Church is busy: it forgives penitents, blesses the holy oil and washes feet."
+pin = "76e341ac0bd9"
+transition = "low-countries-2026-12:liege-corpus-to-transiturus"
+change = 1
+
 [[set_aside]]
 transition = "roman-stages-burchard-1502-to-1570"
 change = 0
@@ -21903,6 +21929,23 @@ pin = "eda3720bf5e0"
 transition = "germany-2026-12:cologne-1975-to-2002"
 change = 0
 
+# ---- Cologne, 1281
+
+[[events]]
+use = "cologne"
+id = "1281"
+title = "A bell when the host is lifted"
+stages = ["low-countries-2026-12:cologne-1281"]
+
+[[changes]]
+use = "cologne"
+part = "raising"
+state = "rubric"
+says = "When the priest lifts the host after the words “This is my body”, a bell is to strike three times on one side. The faithful who hear it are to come and worship."
+pin = "f637836a9a4b"
+transition = "low-countries-2026-12:muenster-1279-to-cologne-1281"
+change = 0
+
 # ============================================================================
 # Münster
 # ============================================================================
@@ -21915,6 +21958,11 @@ group = "Dioceses and countries"
 about = "The Mass of the diocese of Münster in Westphalia. In 1835 it was the last German diocese to print a Missal of its own. German songs were ordered here in 1675; in 1865 the bishop called people back to Latin chant."
 open = "1784.chant"
 traditions = ["german-regional:muenster", "german-regional:muenster-propers"]
+
+[[uses.parts]]
+id = "raising"
+name = "Raising of the Host and the cup"
+group = "Eucharistic Prayer"
 
 [[uses.parts]]
 id = "order"
@@ -22154,6 +22202,23 @@ state = "added"
 says = "Rome confirms the Masses that Münster keeps for its own saints. They are used beside the new German Missal."
 pin = "73d92252a138"
 transition = "germany-2026-12:german-missal-to-muenster-1975"
+change = 0
+
+# ---- Münster, 1279
+
+[[events]]
+use = "muenster"
+id = "1279"
+title = "A bell when the host is lifted"
+stages = ["low-countries-2026-12:muenster-1279"]
+
+[[changes]]
+use = "muenster"
+part = "raising"
+state = "rubric"
+says = "A priest may lift the host before the people only after the words “This is my body”. Then the bell is to sound three times, so that the faithful who hear it worship wherever they are."
+pin = "455679dfec68"
+transition = "low-countries-2026-12:odo-elevation-to-muenster-1279"
 change = 0
 
 # ============================================================================
@@ -27132,7 +27197,7 @@ id = "germany"
 title = "Germany and its neighbours"
 called = "the Mass in the German lands and the Low Countries"
 group = "Dioceses and countries"
-about = "The Mass in the dioceses of Germany, Austria, Switzerland, Luxembourg and the Netherlands. Bishops and councils argued for centuries about German songs, silence and the cup for lay people. Mainz, Cologne, Trier, Münster, Augsburg and Salzburg have their own pages."
+about = "The Mass in the dioceses of Germany, Austria, Switzerland, Luxembourg and the Netherlands. Bishops and councils argued for centuries about German songs, silence and the cup for lay people. Mainz, Cologne, Trier, Münster, Augsburg and Salzburg have their own pages, and so have the Low Countries, and Basel and Chur."
 open = "1783.songs"
 traditions = ["germany-2026-12:german-dioceses", "central-europe-round3:eichstatt", "central-europe-round3:bamberg", "central-europe-round3:utrecht", "central-orders-2026-12:constance", "central-orders-2026-12:passau", "northern-central-regional:halberstadt", "lubeck-use", "merseburg-use", "german-regional:speyer", "german-regional:swiss", "german-regional:austrian-calendars", "german-regional:aachen-propers", "german-regional:bamberg-propers", "german-regional:bozen-brixen-propers", "german-regional:eichstatt-propers", "german-regional:essen-propers", "german-regional:freiburg-propers", "german-regional:fulda-propers", "german-regional:hildesheim-propers", "german-regional:limburg-propers", "german-regional:luxembourg-propers", "german-regional:munich-freising-propers", "german-regional:osnabrueck-propers", "german-regional:paderborn-propers", "german-regional:passau-propers", "german-regional:regensburg-propers", "german-regional:rottenburg-propers", "german-regional:wuerzburg-propers"]
 
@@ -30567,6 +30632,1404 @@ state = "removed"
 says = "Bishop Vrhovac forbids the old rite in the cathedral of Zagreb."
 pin = "361adad5cc86"
 transition = "england-north:zagreb-1689-to-1788"
+change = 0
+
+# ============================================================================
+# The Low Countries
+# ============================================================================
+
+[[uses]]
+id = "low-countries"
+title = "The Low Countries"
+called = "the Mass in the old dioceses of the Low Countries"
+group = "Dioceses and countries"
+about = "The Mass at Liège, Cambrai, Tournai, Arras, Saint-Omer, Utrecht and in the dioceses founded in 1559. The feast of Corpus Christi began here. After the Council of Trent each diocese found its own way to the Roman Missal."
+open = "1246.feasts"
+traditions = ["low-countries-2026-12:low-countries", "historic-liege-use", "historic-tournai-use", "french-local-round2-cambrai", "historic-arras-use", "french-dioceses-b-batch4:therouanne", "french-dioceses-b-batch4:saint-omer", "central-europe-round3:utrecht"]
+
+[[uses.parts]]
+id = "gloria"
+name = "“Glory to God”"
+group = "Opening"
+
+[[uses.parts]]
+id = "readings"
+name = "Readings and the Gospel book"
+group = "Word"
+
+[[uses.parts]]
+id = "creed"
+name = "Creed"
+group = "Word"
+
+[[uses.parts]]
+id = "offertory"
+name = "Offering the bread and wine"
+group = "Offering"
+
+[[uses.parts]]
+id = "pray"
+name = "“Pray for me”"
+group = "Offering"
+
+[[uses.parts]]
+id = "canon"
+name = "The great prayer over the bread and wine"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "raising"
+name = "Raising of the host and the bell"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "peace"
+name = "Kiss of peace"
+group = "Communion"
+
+[[uses.parts]]
+id = "communion"
+name = "Communion"
+group = "Communion"
+
+[[uses.parts]]
+id = "end"
+name = "The end of Mass"
+group = "Conclusion"
+
+[[uses.parts]]
+id = "people"
+name = "What the people do"
+group = "The whole book"
+
+[[uses.parts]]
+id = "holyweek"
+name = "Holy Week"
+group = "The whole book"
+
+[[uses.parts]]
+id = "chant"
+name = "Songs and organ"
+group = "The whole book"
+
+[[uses.parts]]
+id = "feasts"
+name = "Feasts and their Masses"
+group = "The whole book"
+
+[[uses.parts]]
+id = "rules"
+name = "Rules and customs"
+group = "The whole book"
+
+[[uses.parts]]
+id = "book"
+name = "Which Missal is used"
+group = "The whole book"
+
+# ---- The Low Countries, 1080
+
+[[events]]
+use = "low-countries"
+id = "1080"
+title = "A feast of the Trinity comes from Liège"
+stages = ["low-countries-2026-12:trinity-stephen"]
+
+# ---- The Low Countries, 1246
+
+[[events]]
+use = "low-countries"
+id = "1246"
+title = "Bishop Robert orders a new feast"
+stages = ["low-countries-2026-12:liege-1246"]
+
+# ---- The Low Countries, 1247
+
+[[events]]
+use = "low-countries"
+id = "1247"
+title = "One church keeps the new feast"
+stages = ["low-countries-2026-12:liege-1247"]
+
+# ---- The Low Countries, 1253
+
+[[events]]
+use = "low-countries"
+id = "1253"
+title = "A cardinal spreads the feast of Liège"
+stages = ["low-countries-2026-12:liege-1253"]
+
+# ---- The Low Countries, 1254
+
+[[events]]
+use = "low-countries"
+id = "1254"
+title = "Confirmed, and then forbidden"
+stages = ["low-countries-2026-12:liege-1254"]
+
+# ---- The Low Countries, 1264
+
+[[events]]
+use = "low-countries"
+id = "1264"
+title = "The pope writes to Eva of Liège"
+stages = ["low-countries-2026-12:eva-1264"]
+
+# ---- The Low Countries, 1285
+
+[[events]]
+use = "low-countries"
+id = "1285"
+title = "The monks of Saint James at Liège"
+stages = ["low-countries-2026-12:st-james-1285"]
+
+# ---- The Low Countries, 1287
+
+[[events]]
+use = "low-countries"
+id = "1287"
+title = "The rules of the bishop of Liège"
+stages = ["low-countries-2026-12:liege-1287"]
+
+# ---- The Low Countries, 1305
+
+[[events]]
+use = "low-countries"
+id = "1305"
+title = "The rules of the diocese of Cambrai"
+stages = ["low-countries-2026-12:cambrai-1305"]
+
+# ---- The Low Countries, 1397
+
+[[events]]
+use = "low-countries"
+id = "1397"
+title = "A dean of Tongeren defends the old books"
+stages = ["low-countries-2026-12:radulph-1397"]
+
+# ---- The Low Countries, 1496
+
+[[events]]
+use = "low-countries"
+id = "1496"
+title = "The printed Missal of Cambrai"
+stages = ["french-local-round2-cambrai:book-1496"]
+
+# ---- The Low Countries, 1499
+
+[[events]]
+use = "low-countries"
+id = "1499"
+title = "The printed Missal of Liège"
+stages = ["western-originals-batch3:liege-1499"]
+
+# ---- The Low Countries, 1514
+
+[[events]]
+use = "low-countries"
+id = "1514"
+title = "The printed Missal of Utrecht"
+stages = ["low-countries-2026-12:utrecht-1514"]
+
+# ---- The Low Countries, 1540
+
+[[events]]
+use = "low-countries"
+id = "1540"
+title = "Four Masses at the end of the Missal of Liège"
+stages = ["western-originals-batch3:liege-1540"]
+
+# ---- The Low Countries, 1565
+
+[[events]]
+use = "low-countries"
+id = "1565"
+title = "The council of the province of Cambrai"
+stages = ["low-countries-2026-12:cambrai-council-1565"]
+
+# ---- The Low Countries, 1570
+
+[[events]]
+use = "low-countries"
+id = "1570"
+title = "The council of the province of Mechlin"
+stages = ["low-countries-2026-12:mechlin-council-1570"]
+
+# ---- The Low Countries, 1571
+
+[[events]]
+use = "low-countries"
+id = "1571"
+title = "A synod at Ghent"
+stages = ["low-countries-2026-12:ghent-1571"]
+
+# ---- The Low Countries, 1574
+
+[[events]]
+use = "low-countries"
+id = "1574"
+title = "The Roman Missal is printed at Liège"
+stages = ["low-countries-2026-12:liege-1574"]
+
+# ---- The Low Countries, 1583
+
+[[events]]
+use = "low-countries"
+id = "1583"
+title = "Saint-Omer takes the Roman Missal"
+stages = ["low-countries-2026-12:saint-omer-1583"]
+
+# ---- The Low Countries, 1584
+
+[[events]]
+use = "low-countries"
+id = "1584"
+title = "A synod at Arras"
+stages = ["low-countries-2026-12:arras-1584"]
+
+# ---- The Low Countries, 1586
+
+[[events]]
+use = "low-countries"
+id = "1586"
+title = "The council of Mons"
+stages = ["low-countries-2026-12:mons-1586"]
+
+# ---- The Low Countries, 1600
+
+[[events]]
+use = "low-countries"
+id = "1600"
+title = "A synod at Tournai"
+stages = ["low-countries-2026-12:tournai-1600"]
+
+# ---- The Low Countries, 1610
+
+[[events]]
+use = "low-countries"
+id = "1610"
+title = "A synod at Antwerp"
+stages = ["low-countries-2026-12:antwerp-1610"]
+
+# ---- The Low Countries, 1612
+
+[[events]]
+use = "low-countries"
+id = "1612"
+title = "A synod at ’s-Hertogenbosch"
+stages = ["low-countries-2026-12:den-bosch-1612"]
+
+# ---- The Low Countries, 1618
+
+[[events]]
+use = "low-countries"
+id = "1618"
+title = "A synod at Liège"
+stages = ["low-countries-2026-12:liege-1618"]
+
+# ---- The Low Countries, 1639
+
+[[events]]
+use = "low-countries"
+id = "1639"
+title = "A synod at Namur"
+stages = ["low-countries-2026-12:namur-1639"]
+
+# ---- The Low Countries, 1640
+
+[[events]]
+use = "low-countries"
+id = "1640"
+title = "Saint-Omer puts Holy Week in order"
+stages = ["low-countries-2026-12:saint-omer-1640"]
+
+[[changes]]
+use = "low-countries"
+part = "feasts"
+state = "first"
+says = "A guide to the Mass, written shortly before 1100, tells that Stephen of Liège composed services for a feast of the Trinity. It adds that the Roman see refuses them, since at Rome no special day is given to the Trinity."
+pin = "ed50c7a91978"
+transition = "low-countries-2026-12:alcuin-votive-masses-to-trinity-stephen"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "feasts"
+state = "added"
+says = "The bishop of Liège orders a new feast every year in honour of Christ’s Body and Blood in the Sacrament. It falls on the Thursday after Trinity Sunday. Later it is known as Corpus Christi, “the Body of Christ”."
+pin = "9da01c7c4deb"
+transition = "low-countries-2026-12:trinity-stephen-to-liege-1246"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "people"
+state = "first"
+says = "On the new feast no one is to do heavy work. The people of Liège are to fast the day before and to make themselves ready for Communion. The bishop adds that in this he forces nobody."
+pin = "e767b7983597"
+transition = "low-countries-2026-12:trinity-stephen-to-liege-1246"
+change = 1
+
+[[changes]]
+use = "low-countries"
+part = "feasts"
+state = "rubric"
+says = "In 1247 only one church in the whole diocese of Liège obeys and keeps the new feast: Saint Martin’s in the city. Others call it a novelty."
+pin = "41811e5ee8a9"
+transition = "low-countries-2026-12:liege-1246-to-liege-1247"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "feasts"
+state = "rubric"
+says = "A cardinal sent by the pope orders the feast of Liège for all the lands in his charge. On Holy Thursday, he explains, the Church thinks of the Passion of Christ and has no room to honour the Sacrament fully."
+pin = "2e9f03bb57fa"
+transition = "low-countries-2026-12:liege-1247-to-liege-1253"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "feasts"
+state = "rubric"
+says = "A second envoy of the pope confirms the feast in 1254. After he has left, some of the leading clergy of Liège publish a decree of their own that forbids it. So tells the Life of Juliana, who had asked for the feast."
+pin = "512a5db602d4"
+transition = "low-countries-2026-12:liege-1253-to-liege-1254"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "feasts"
+state = "rubric"
+says = "Pope Urban IV writes to Eva, who lived shut in beside Saint Martin’s church at Liège and had long worked for the feast. He has kept it himself with the bishops around him. He sends her the services to copy for all who ask."
+pin = "57c82f1e3c59"
+transition = "low-countries-2026-12:transiturus-1264-to-eva-1264"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "readings"
+state = "first"
+says = "After the Gospel the priest kisses the book, and so does the abbot. During the Creed a Gospel book is carried round the choir: to the singers, the prior, the right side and last the left side."
+pin = "6710a364648a"
+transition = "low-countries-2026-12:micrologus-ordo-to-st-james-1285"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "offertory"
+state = "first"
+says = "At Saint James’s the priest offers bread and wine in one act. He lifts the cup a little and says a single prayer to the Trinity. Then he lays the bread at the foot of the cup."
+pin = "87c92af85f2c"
+transition = "low-countries-2026-12:micrologus-ordo-to-st-james-1285"
+change = 1
+
+[[changes]]
+use = "low-countries"
+part = "canon"
+state = "first"
+says = "In the season of flies the deacon stands with a fan. He keeps them from troubling the priest and drives them away from the bread and the cup."
+pin = "7912f80bd04d"
+transition = "low-countries-2026-12:micrologus-ordo-to-st-james-1285"
+change = 2
+
+[[changes]]
+use = "low-countries"
+part = "raising"
+state = "first"
+says = "Shortly before the priest lifts up the host, a helper rings a small bell with a few strokes."
+pin = "8159a500456f"
+transition = "low-countries-2026-12:micrologus-ordo-to-st-james-1285"
+change = 3
+
+[[changes]]
+use = "low-countries"
+part = "raising"
+state = "first"
+says = "The priest lifts the host with both hands, so that those who stand behind him can see it. He does not carry it round or hold it up for long. The cup he lifts only a little."
+pin = "f371a5ed98ec"
+transition = "low-countries-2026-12:micrologus-ordo-to-st-james-1285"
+change = 4
+
+[[changes]]
+use = "low-countries"
+part = "peace"
+state = "first"
+says = "The kiss of peace begins at the cup. The priest kisses it and gives the peace to the deacon. It passes to the subdeacon, to a helper and from him to the guests. At Masses for the dead there is none."
+pin = "20e679144c98"
+transition = "low-countries-2026-12:micrologus-ordo-to-st-james-1285"
+change = 5
+
+[[changes]]
+use = "low-countries"
+part = "raising"
+state = "rubric"
+says = "The great bell is to strike three times on one side when the host is lifted after the words “This is my body”. The faithful who hear it are to worship wherever they are."
+pin = "e77d6d453b25"
+transition = "low-countries-2026-12:cologne-1281-to-liege-1287"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "canon"
+state = "rubric"
+says = "If the priest finds at the consecration that the cup is empty, he signals for wine and water. When they are poured in, he begins again at the words “In like manner, after supper”."
+pin = "7c2112d3b6bd"
+transition = "low-countries-2026-12:cologne-1281-to-liege-1287"
+change = 1
+
+[[changes]]
+use = "low-countries"
+part = "communion"
+state = "first"
+says = "Children are not to receive Communion before they can tell what faith is, at about ten years of age."
+pin = "45ba009eabe9"
+transition = "low-countries-2026-12:cologne-1281-to-liege-1287"
+change = 2
+
+[[changes]]
+use = "low-countries"
+part = "people"
+state = "first"
+says = "Hosts that have not been consecrated are called “blessed bread”. The bishop of Liège wants them given to nobody, not even to small children."
+pin = "031edfde40a6"
+transition = "low-countries-2026-12:cologne-1281-to-liege-1287"
+change = 3
+
+[[changes]]
+use = "low-countries"
+part = "gloria"
+state = "first"
+says = "In the weeks before Lent the joyful hymn “Glory to God” is silent. At Liège it is sung all the same when a feast of Mary, 2 February or 25 March, falls in this time."
+pin = "d6f37b673384"
+transition = "low-countries-2026-12:cologne-1281-to-liege-1287"
+change = 4
+
+[[changes]]
+use = "low-countries"
+part = "feasts"
+state = "rubric"
+says = "Two feasts of Liège stand side by side in the bishop’s rules: the Trinity on the Sunday after Pentecost week, and the Eucharist on the Thursday after that, “as our predecessors ordered”."
+pin = "171a37c24f42"
+transition = "low-countries-2026-12:eva-to-liege-1287"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "raising"
+state = "rubric"
+says = "In the churches of Cambrai too the great bell is to strike three times on one side after the words “This is my body”. It calls the faithful who hear it to worship wherever they are."
+pin = "90d67b9dd890"
+transition = "low-countries-2026-12:liege-1287-to-cambrai-1305"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "readings"
+state = "first"
+says = "A learned dean at Tongeren complains that the friars’ Mass book leaves out readings. In the old Roman books, he says, the seasons had Epistles and Gospels of their own on weekdays."
+pin = "c549db49351a"
+transition = "low-countries-2026-12:curial-assisi607-base-to-radulph-1397"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "feasts"
+state = "first"
+says = "In the friars’ Mass book, the dean of Tongeren complains, many saints have lost their own Masses. Their texts are sorted into a store of common ones, from which a priest picks."
+pin = "afea811c68db"
+transition = "low-countries-2026-12:curial-assisi607-base-to-radulph-1397"
+change = 1
+
+[[changes]]
+use = "low-countries"
+part = "chant"
+state = "first"
+says = "Radulph found only a few Sequences, long songs before the Gospel, in old Roman books. Many people had added more. He thinks it safer to follow the Carthusian and Cistercian monks in this."
+pin = "2ec3e9a9ba52"
+transition = "low-countries-2026-12:curial-assisi607-base-to-radulph-1397"
+change = 2
+
+[[changes]]
+use = "low-countries"
+part = "offertory"
+state = "first"
+says = "The prayer over the gifts should not name the birth of Christ, writes the dean of Tongeren. Mass proclaims Christ’s death, as Saint Paul says."
+pin = "b53c1434446b"
+transition = "low-countries-2026-12:curial-assisi607-base-to-radulph-1397"
+change = 3
+
+[[changes]]
+use = "low-countries"
+part = "offertory"
+state = "first"
+says = "At Cambrai the priest lifts the cup with the plate and the bread on it and offers both in a single prayer to the Trinity."
+pin = "c793d132c338"
+transition = "low-countries-2026-12:micrologus-to-cambrai-1496"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "pray"
+state = "first"
+says = "The priest turns to the people and says: “Pray for me, brothers and sisters, and I for you.” The book prints no answer."
+pin = "ada9fdc2c4fc"
+transition = "low-countries-2026-12:micrologus-to-cambrai-1496"
+change = 1
+
+[[changes]]
+use = "low-countries"
+part = "raising"
+state = "first"
+says = "The people see the host twice. At Cambrai the priest lifts it after the words of Christ, and he shows it to them once more at the end of the great prayer, just before the Our Father."
+pin = "2b021a34dd84"
+transition = "low-countries-2026-12:micrologus-to-cambrai-1496"
+change = 2
+
+[[changes]]
+use = "low-countries"
+part = "canon"
+state = "first"
+says = "After the consecration the priest of Cambrai stretches out his arms in the shape of a cross."
+pin = "dd1f3669b935"
+transition = "low-countries-2026-12:micrologus-to-cambrai-1496"
+change = 3
+
+[[changes]]
+use = "low-countries"
+part = "peace"
+state = "first"
+says = "Kissing the cup, the priest wishes that the peace of Christ and the Church may abound in our hearts. He passes the kiss of peace on with: “Have the bond of love and peace, that you may be fit for the holy mysteries.”"
+pin = "91c69cb3629f"
+transition = "low-countries-2026-12:micrologus-to-cambrai-1496"
+change = 4
+
+[[changes]]
+use = "low-countries"
+part = "communion"
+state = "first"
+says = "Before Communion the priest greets the Body of Christ as one greets a person: “Hail for ever, most holy flesh of Christ, my greatest sweetness.” A greeting to the “heavenly drink” follows."
+pin = "0ddb1a98ebd8"
+transition = "low-countries-2026-12:micrologus-to-cambrai-1496"
+change = 5
+
+[[changes]]
+use = "low-countries"
+part = "gloria"
+state = "first"
+says = "On feasts of Mary the priests of Liège sing the “Glory to God” with words about her put in between the old lines."
+pin = "5593f8da864d"
+transition = "low-countries-2026-12:micrologus-to-liege-1499"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "offertory"
+state = "first"
+says = "At Liège the priest lifts the cup high with both hands and says one prayer to the Trinity. It names Christ’s birth, death and rising and the coming of the Holy Spirit."
+pin = "7f37a6d01d3e"
+transition = "low-countries-2026-12:micrologus-to-liege-1499"
+change = 1
+
+[[changes]]
+use = "low-countries"
+part = "pray"
+state = "first"
+says = "“Pray for me, brothers and sisters, an unworthy servant of God”, says the priest of Liège before the prayer over the gifts."
+pin = "0b8a14070bc4"
+transition = "low-countries-2026-12:micrologus-to-liege-1499"
+change = 2
+
+[[changes]]
+use = "low-countries"
+part = "canon"
+state = "first"
+says = "When the priest names the saints in the middle of the great prayer, the Missal of Liège tells him to raise his hands high."
+pin = "925ecfd3083e"
+transition = "low-countries-2026-12:micrologus-to-liege-1499"
+change = 3
+
+[[changes]]
+use = "low-countries"
+part = "peace"
+state = "first"
+says = "The priest of Liège passes on the kiss of peace with the words “Have the bond of peace and love, that you may be fit for the most holy mysteries of Christ”."
+pin = "6460370d4d37"
+transition = "low-countries-2026-12:micrologus-to-liege-1499"
+change = 4
+
+[[changes]]
+use = "low-countries"
+part = "communion"
+state = "first"
+says = "A “greeting of the Body of Christ” stands before Communion in the Missal of Liège: “Hail for ever, most holy flesh of Christ, highest sweetness of my life.”"
+pin = "fa1a926d7d21"
+transition = "low-countries-2026-12:micrologus-to-liege-1499"
+change = 5
+
+[[changes]]
+use = "low-countries"
+part = "end"
+state = "first"
+says = "After Mass the priest of Liège is to read a Mass of Our Lady that suits the season, and then the beginning of Saint John’s Gospel."
+pin = "fcafa903621c"
+transition = "low-countries-2026-12:micrologus-to-liege-1499"
+change = 6
+
+[[changes]]
+use = "low-countries"
+part = "end"
+state = "first"
+says = "The last words at Liège are a blessing against sudden death: “From a sudden and unforeseen death may the Father, the Son and the Holy Spirit free us and you.”"
+pin = "b8f296562e00"
+transition = "low-countries-2026-12:micrologus-to-liege-1499"
+change = 7
+
+[[changes]]
+use = "low-countries"
+part = "gloria"
+state = "first"
+says = "In the Missal of Utrecht the “Glory to God” has lines about Mary printed in red between the old ones. It calls Christ “Mary’s firstborn”."
+pin = "89fb65c7dee9"
+transition = "low-countries-2026-12:micrologus-ordo-to-utrecht-1514"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "offertory"
+state = "first"
+says = "At Utrecht one bow and one prayer to the Trinity serve for bread and cup together. It is offered for all the faithful, living and dead."
+pin = "609bce4be603"
+transition = "low-countries-2026-12:micrologus-ordo-to-utrecht-1514"
+change = 1
+
+[[changes]]
+use = "low-countries"
+part = "pray"
+state = "first"
+says = "The priest of Utrecht turns to the people and says: “Pray for me, a sinner, brothers and sisters.” The book prints no answer."
+pin = "fdae93e8e4e2"
+transition = "low-countries-2026-12:micrologus-ordo-to-utrecht-1514"
+change = 2
+
+[[changes]]
+use = "low-countries"
+part = "peace"
+state = "first"
+says = "Kissing the cup, the priest of Utrecht says “Peace to you and to the Church of God”. He passes the peace on with “Have the bond of peace and love”."
+pin = "11476a689a40"
+transition = "low-countries-2026-12:micrologus-ordo-to-utrecht-1514"
+change = 3
+
+[[changes]]
+use = "low-countries"
+part = "end"
+state = "first"
+says = "After Mass the Missal of Utrecht offers prayers before a picture of the suffering Christ, with an indulgence of 56,000 years. Lay people who do not know them may say fifteen times the Our Father and the Hail Mary."
+pin = "9513f4853994"
+transition = "low-countries-2026-12:micrologus-ordo-to-utrecht-1514"
+change = 4
+
+[[changes]]
+use = "low-countries"
+part = "feasts"
+state = "first"
+says = "Four Masses stand at the very end of the Missal of Liège of July 1540. They are for the Seven Sorrows of Mary, the memory of all her feasts on 11 October, her Presentation in the Temple, and the Holy Tear of Christ."
+pin = "0220e24c0af2"
+transition = "low-countries-2026-12:liege-1499-to-1540-appended-masses"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "feasts"
+state = "first"
+says = "The Mass of the Holy Tear honours a tear that Christ shed over his dead friend Lazarus. Its prayer recalls how he raised him, and asks for tears that wash away our sins."
+pin = "8f7accb8e7f5"
+transition = "low-countries-2026-12:liege-1499-to-1540-appended-masses"
+change = 1
+
+[[changes]]
+use = "low-countries"
+part = "creed"
+state = "first"
+says = "The words of the Creed are there to teach the people. So the bishops around Cambrai want no organ and no part-singing in it, unless the music is so simple that each word is understood without being repeated."
+pin = "294be232ef0c"
+transition = "low-countries-2026-12:roman-stages-1474-to-cambrai-council-1565"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "chant"
+state = "first"
+says = "The organ may play at four places: the Sequence (a long song before the Gospel), the offertory, the “Holy, holy, holy” and the “Lamb of God”. Where the people are to be taught, the bishops around Cambrai want a living voice."
+pin = "01e388e0bb8b"
+transition = "low-countries-2026-12:roman-stages-1474-to-cambrai-council-1565"
+change = 1
+
+[[changes]]
+use = "low-countries"
+part = "chant"
+state = "first"
+says = "The bishops of the province of Cambrai are to look through the Sequences, the long songs before the Gospel. Old and tried ones stay. Those that came in without permission are to be examined."
+pin = "bbf5f860578a"
+transition = "low-countries-2026-12:roman-stages-1474-to-cambrai-council-1565"
+change = 2
+
+[[changes]]
+use = "low-countries"
+part = "rules"
+state = "first"
+says = "Around Cambrai no church is to begin new ceremonies without its bishop. Superstitions are to go. The council names one: a fixed number of candles that must burn."
+pin = "517e38a19347"
+transition = "low-countries-2026-12:roman-stages-1474-to-cambrai-council-1565"
+change = 3
+
+[[changes]]
+use = "low-countries"
+part = "rules"
+state = "first"
+says = "Portable altars had been allowed widely in a time of need. Now the altars in the churches are to be consecrated again. As soon as that is done, portable ones are forbidden there."
+pin = "5a34f61c295f"
+transition = "low-countries-2026-12:roman-stages-1474-to-mechlin-council-1570"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "feasts"
+state = "first"
+says = "Saint Rumbold, the patron of the cathedral at Mechlin, is to have a feast in all dioceses of the province. It falls on 1 July, the day of his death as a martyr."
+pin = "b8855184586a"
+transition = "low-countries-2026-12:roman-stages-1474-to-mechlin-council-1570"
+change = 1
+
+[[changes]]
+use = "low-countries"
+part = "readings"
+state = "first"
+says = "On Sundays and feasts all preachers in the diocese of Ghent are to explain the Epistles and Gospels of one list, which follows the Roman prayer book of the clergy. The same texts are to be taught in the Latin schools."
+pin = "ef85d4312aa8"
+transition = "low-countries-2026-12:mechlin-council-1570-to-ghent-1571"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "book"
+state = "rubric"
+says = "The Roman Missal of Pope Pius V comes off the press at Liège in 1574. Two years before, the Roman prayer book for the clergy had been printed there."
+pin = "292d45a3c85d"
+transition = "low-countries-2026-12:roman-stages-1570-to-liege-1574"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "book"
+state = "rubric"
+says = "The priests of Saint-Omer are to follow the newly edited Roman Missal in everything. The cathedral, the order says, does so already."
+pin = "023e78e4866b"
+transition = "low-countries-2026-12:roman-stages-1570-to-saint-omer-1583"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "book"
+state = "rubric"
+says = "New priests at Arras are to keep to the Roman Missal as closely as they can at their first Mass. Things that go against the custom of the land and the diocese are left out as strange and new."
+pin = "f92790dec4f9"
+transition = "low-countries-2026-12:roman-stages-1570-to-arras-1584"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "canon"
+state = "first"
+says = "Some priests breathed on the bread or into the cup, as if their breath gave life to the Sacrament. The synod of Arras forbids this “old ceremony”: life comes there only by the words of Christ."
+pin = "bf7b3bec5014"
+transition = "low-countries-2026-12:roman-stages-1570-to-arras-1584"
+change = 1
+
+[[changes]]
+use = "low-countries"
+part = "canon"
+state = "first"
+says = "When the priest says that Christ “broke” the bread, he is not to break the lower part of the host at that word. The synod of Arras forbids it."
+pin = "2c7651d1b4d0"
+transition = "low-countries-2026-12:roman-stages-1570-to-arras-1584"
+change = 2
+
+[[changes]]
+use = "low-countries"
+part = "book"
+state = "rubric"
+says = "In the church province of Cambrai every parish is to follow its cathedral. If the cathedral has become Roman, so do the parishes, also in the ceremonies of Mass. If it keeps its old use, so do they, and the old books are to be corrected and printed anew."
+pin = "37624e5eea5c"
+transition = "low-countries-2026-12:cambrai-council-1565-to-mons-1586"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "canon"
+state = "first"
+says = "The council of Mons lets no priest mix anything of his own into the Mass, not even out of piety, and least of all into the great prayer over bread and wine. That prayer is to be said quietly."
+pin = "c579bd642e1c"
+transition = "low-countries-2026-12:cambrai-council-1565-to-mons-1586"
+change = 1
+
+[[changes]]
+use = "low-countries"
+part = "rules"
+state = "first"
+says = "A “dry Mass” had the readings and prayers of a Mass but no bread and wine. The council of Mons does away with it, whatever the pretext."
+pin = "200be9e43d35"
+transition = "low-countries-2026-12:cambrai-council-1565-to-mons-1586"
+change = 2
+
+[[changes]]
+use = "low-countries"
+part = "people"
+state = "first"
+says = "All parishes of the church province of Cambrai are to have their Mass at the same hour: about eight o’clock from Easter to the feast of Saint Remigius, and about nine for the rest of the year. This is to end complaints."
+pin = "4c2f5bfccd28"
+transition = "low-countries-2026-12:cambrai-council-1565-to-mons-1586"
+change = 3
+
+[[changes]]
+use = "low-countries"
+part = "chant"
+state = "first"
+says = "At high Mass in the diocese of Tournai the priest is to sing the whole Preface and Our Father, and the clergy the whole “Glory to God” and Creed. The organ is not to swallow them up."
+pin = "1b09346ec798"
+transition = "low-countries-2026-12:roman-stages-1570-to-tournai-1600"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "book"
+state = "rubric"
+says = "The synod of Tournai allows no other ceremonies at high Mass than those of the Roman Missal."
+pin = "e5b811af4589"
+transition = "low-countries-2026-12:roman-stages-1570-to-tournai-1600"
+change = 1
+
+[[changes]]
+use = "low-countries"
+part = "chant"
+state = "first"
+says = "Every village of the diocese of Antwerp is to buy the books for the singing or have them copied by hand. Everywhere the singing and the ceremonies of the Mass are to agree with the Roman Missal."
+pin = "e14692afbaa2"
+transition = "low-countries-2026-12:roman-stages-1570-to-antwerp-1610"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "people"
+state = "first"
+says = "In the villages around Antwerp high Mass is to begin at eight in summer and at nine in winter. It may not wait for a wedding or for a person of rank. A priest who is clearly early or late pays three florins."
+pin = "4081b074983c"
+transition = "low-countries-2026-12:roman-stages-1570-to-antwerp-1610"
+change = 1
+
+[[changes]]
+use = "low-countries"
+part = "people"
+state = "first"
+says = "In some places near ’s-Hertogenbosch the bridegroom was beaten with hands. After Mass, while the couple knelt at the altar under the Missal, the two were lifted up. The synod forbids both, with a fine of one florin."
+pin = "0562bb3ebf4e"
+transition = "low-countries-2026-12:roman-stages-1570-to-den-bosch-1612"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "book"
+state = "rubric"
+says = "No priest of ’s-Hertogenbosch is to use ceremonies of his own liking at Mass, but only those of the Roman Missal. New priests are to learn them from a teacher before their first Mass."
+pin = "22c585420d5d"
+transition = "low-countries-2026-12:roman-stages-1570-to-den-bosch-1612"
+change = 1
+
+[[changes]]
+use = "low-countries"
+part = "rules"
+state = "rubric"
+says = "The bishop of Liège finds that priests say Mass with “varied and unlike” ceremonies. A few skilled priests are to teach the new ones the Roman ceremonies and those the bishop will order."
+pin = "e02be8711564"
+transition = "low-countries-2026-12:liege-1574-to-liege-1618"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "book"
+state = "rubric"
+says = "In the diocese of Namur every Mass is to be said from the Roman Missal. A parish priest who has no Roman books must buy them within half a year or pay twenty-five florins."
+pin = "11d969e13f3d"
+transition = "low-countries-2026-12:roman-stages-1570-to-namur-1639"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "feasts"
+state = "rubric"
+says = "If a Mass of Saint Roch or of the Rosary is wanted at Namur, its texts are to be taken from the common Masses of the Roman Missal, not from any other book."
+pin = "1015e30eda30"
+transition = "low-countries-2026-12:roman-stages-1570-to-namur-1639"
+change = 1
+
+[[changes]]
+use = "low-countries"
+part = "holyweek"
+state = "rubric"
+says = "On Holy Thursday no food or drink is to be offered in the churches of Saint-Omer. Nothing is to be done there but what the Roman Missal says."
+pin = "028d91a1f87d"
+transition = "low-countries-2026-12:saint-omer-1583-to-saint-omer-1640"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "holyweek"
+state = "rubric"
+says = "On Good Friday no priest of Saint-Omer may hold the service twice, not even one who serves two churches. On Holy Saturday each church has one Mass only."
+pin = "579853e188b8"
+transition = "low-countries-2026-12:saint-omer-1583-to-saint-omer-1640"
+change = 1
+
+# ============================================================================
+# Basel, Chur, Lausanne and Geneva
+# ============================================================================
+
+[[uses]]
+id = "switzerland-savoy"
+title = "Basel, Chur, Lausanne and Geneva"
+called = "the Mass in the dioceses of Switzerland and Savoy"
+group = "Dioceses and countries"
+about = "The Mass in four old dioceses between France, Germany and Italy. Basel made its Missal Roman in 1586. Chur printed its own again three years later. At Lausanne the Roman liturgy was ordered in 1854."
+open = "1586.offertory"
+traditions = ["low-countries-2026-12:basel", "low-countries-2026-12:chur", "low-countries-2026-12:lausanne", "low-countries-2026-12:geneva", "german-regional:swiss", "french-dioceses-b-batch4:tarentaise"]
+
+[[uses.parts]]
+id = "gloria"
+name = "“Glory to God”"
+group = "Opening"
+
+[[uses.parts]]
+id = "offertory"
+name = "Offering the bread and wine"
+group = "Offering"
+
+[[uses.parts]]
+id = "pray"
+name = "“Pray for me”"
+group = "Offering"
+
+[[uses.parts]]
+id = "peace"
+name = "Kiss of peace"
+group = "Communion"
+
+[[uses.parts]]
+id = "communion"
+name = "Prayers at Communion"
+group = "Communion"
+
+[[uses.parts]]
+id = "after"
+name = "After Mass"
+group = "Conclusion"
+
+[[uses.parts]]
+id = "end"
+name = "Blessing"
+group = "Conclusion"
+
+[[uses.parts]]
+id = "songs"
+name = "Christmas carols"
+group = "The whole book"
+
+[[uses.parts]]
+id = "chant"
+name = "Sequences"
+group = "The whole book"
+
+[[uses.parts]]
+id = "calendar"
+name = "Calendar"
+group = "The whole book"
+
+[[uses.parts]]
+id = "feasts"
+name = "Feasts of local saints"
+group = "The whole book"
+
+[[uses.parts]]
+id = "book"
+name = "Which Missal is used"
+group = "The whole book"
+
+# ---- Basel, Chur, Lausanne and Geneva, 1480
+
+[[events]]
+use = "switzerland-savoy"
+id = "1480"
+title = "The old Missal of Basel"
+stages = ["low-countries-2026-12:basel-1480"]
+
+# ---- Basel, Chur, Lausanne and Geneva, 1497
+
+[[events]]
+use = "switzerland-savoy"
+id = "1497"
+title = "The printed Missal of Chur"
+stages = ["low-countries-2026-12:chur-1497"]
+
+# ---- Basel, Chur, Lausanne and Geneva, 1522
+
+[[events]]
+use = "switzerland-savoy"
+id = "1522"
+title = "The last Missal of Lausanne"
+stages = ["low-countries-2026-12:lausanne-1522"]
+
+# ---- Basel, Chur, Lausanne and Geneva, 1586
+
+[[events]]
+use = "switzerland-savoy"
+id = "1586"
+title = "Basel makes its Missal Roman"
+stages = ["low-countries-2026-12:basel-1586"]
+
+# ---- Basel, Chur, Lausanne and Geneva, 1589
+
+[[events]]
+use = "switzerland-savoy"
+id = "1589"
+title = "Chur prints its own Missal again"
+stages = ["low-countries-2026-12:chur-1589"]
+
+# ---- Basel, Chur, Lausanne and Geneva, 1603
+
+[[events]]
+use = "switzerland-savoy"
+id = "1603"
+title = "Francis de Sales and the new Missals"
+stages = ["low-countries-2026-12:geneva-1603"]
+
+# ---- Basel, Chur, Lausanne and Geneva, 1605
+
+[[events]]
+use = "switzerland-savoy"
+id = "1605"
+title = "The bishop of Chur turns to the Roman Missal"
+stages = ["low-countries-2026-12:chur-1605"]
+
+# ---- Basel, Chur, Lausanne and Geneva, 1646
+
+[[events]]
+use = "switzerland-savoy"
+id = "1646"
+title = "Chur keeps its saints"
+stages = ["low-countries-2026-12:chur-1646"]
+
+# ---- Basel, Chur, Lausanne and Geneva, 1854
+
+[[events]]
+use = "switzerland-savoy"
+id = "1854"
+title = "Lausanne becomes Roman"
+stages = ["low-countries-2026-12:lausanne-1854"]
+
+# ---- Basel, Chur, Lausanne and Geneva, 1879
+
+[[events]]
+use = "switzerland-savoy"
+id = "1879"
+title = "Chur corrects its book of saints"
+stages = ["low-countries-2026-12:chur-1879"]
+
+[[changes]]
+use = "switzerland-savoy"
+part = "offertory"
+state = "first"
+says = "The priest of Basel asks God to make the bread the Body of Christ, and in the same words to make the wine his Blood."
+pin = "26508ec7386c"
+transition = "low-countries-2026-12:micrologus-ordo-to-basel-1480"
+change = 0
+
+[[changes]]
+use = "switzerland-savoy"
+part = "offertory"
+state = "first"
+says = "One prayer to the Trinity closes the offering at Basel. The priest asks for the help of the saints “whose names and relics are here”, that is, those kept in his own church."
+pin = "19f657f85075"
+transition = "low-countries-2026-12:micrologus-ordo-to-basel-1480"
+change = 1
+
+[[changes]]
+use = "switzerland-savoy"
+part = "pray"
+state = "first"
+says = "The priest of Basel says: “Pray for me, brothers and sisters, that my sacrifice and yours may be welcome to almighty God.” The book prints no answer."
+pin = "66711cdeed09"
+transition = "low-countries-2026-12:micrologus-ordo-to-basel-1480"
+change = 2
+
+[[changes]]
+use = "switzerland-savoy"
+part = "peace"
+state = "first"
+says = "“Peace to you and to the Church of God”, says the priest of Basel. “Have the bond of peace and love, that you may be fit for the most holy mysteries of Christ.”"
+pin = "6f9159dc4862"
+transition = "low-countries-2026-12:micrologus-ordo-to-basel-1480"
+change = 3
+
+[[changes]]
+use = "switzerland-savoy"
+part = "communion"
+state = "first"
+says = "“Lord, I am not worthy” is printed once before the priest’s Communion in the old Missal of Basel. After it he says: “And the Word became flesh and lived among us.”"
+pin = "7ccdabeddf80"
+transition = "low-countries-2026-12:micrologus-ordo-to-basel-1480"
+change = 4
+
+[[changes]]
+use = "switzerland-savoy"
+part = "after"
+state = "first"
+says = "After the blessing the priest of Basel reads the opening of John’s Gospel. On the way back to the sacristy he says the song of the three young men in the fiery furnace."
+pin = "4d19ff17714f"
+transition = "low-countries-2026-12:micrologus-ordo-to-basel-1480"
+change = 5
+
+[[changes]]
+use = "switzerland-savoy"
+part = "gloria"
+state = "first"
+says = "For feasts of Mary the Missal of Chur has a second “Glory to God”, with words in her honour put in between the old lines."
+pin = "3b372f70f4bf"
+transition = "low-countries-2026-12:micrologus-ordo-to-chur-1497"
+change = 0
+
+[[changes]]
+use = "switzerland-savoy"
+part = "offertory"
+state = "first"
+says = "At Chur the priest lays the plate and the host on top of the cup, raises his arms and says: “May this sacrifice become acceptable to almighty God.”"
+pin = "821ab38e8ceb"
+transition = "low-countries-2026-12:micrologus-ordo-to-chur-1497"
+change = 1
+
+[[changes]]
+use = "switzerland-savoy"
+part = "offertory"
+state = "first"
+says = "The priest of Chur offers bread and cup each with a prayer of its own: “Receive, holy Father” and “We offer you, Lord, the cup of salvation”. Both prayers later stand in the Roman Missal of 1570."
+pin = "e926b70e1b90"
+transition = "low-countries-2026-12:micrologus-ordo-to-chur-1497"
+change = 2
+
+[[changes]]
+use = "switzerland-savoy"
+part = "peace"
+state = "first"
+says = "Chur passes on the kiss of peace with “Peace to you and to the Church of God” and “Have the bond of peace”."
+pin = "c72b1c9d9dda"
+transition = "low-countries-2026-12:micrologus-ordo-to-chur-1497"
+change = 3
+
+[[changes]]
+use = "switzerland-savoy"
+part = "communion"
+state = "first"
+says = "Before his Communion the priest of Chur adds the tax collector’s prayer from the Gospel: “Lord, be gracious to me, a most wretched sinner.” He prays that Christ’s Body may help him “and all who stand around”."
+pin = "e3ac3f08b02d"
+transition = "low-countries-2026-12:micrologus-ordo-to-chur-1497"
+change = 4
+
+[[changes]]
+use = "switzerland-savoy"
+part = "communion"
+state = "first"
+says = "After Communion at Chur the priest greets Mary: “Blessed are you, daughter, by the Lord, for through you we have shared the fruit of life.” Then he says the song of old Simeon."
+pin = "5b3084543711"
+transition = "low-countries-2026-12:micrologus-ordo-to-chur-1497"
+change = 5
+
+[[changes]]
+use = "switzerland-savoy"
+part = "end"
+state = "first"
+says = "The priest of Chur ends the Mass with a blessing: “May the divine Majesty and one Godhead, Father, Son and Holy Spirit, bless and keep you.”"
+pin = "36b6f4ef1eef"
+transition = "low-countries-2026-12:micrologus-ordo-to-chur-1497"
+change = 6
+
+[[changes]]
+use = "switzerland-savoy"
+part = "book"
+state = "first"
+says = "The bishop of Lausanne has a Missal for his diocese printed at Lyon in 1522 by Gabriel Pomard of Geneva. Others had come out in 1493 and 1505. This one seems to be the last."
+pin = "ecfe6b030132"
+transition = "low-countries-2026-12:micrologus-ordo-to-lausanne-1522"
+change = 0
+
+[[changes]]
+use = "switzerland-savoy"
+part = "offertory"
+state = "replaced"
+says = "The old prayers of Basel, “make this bread the Body” and “this wine the Blood”, are gone. The priest now offers bread and cup with the Roman prayers, from “Receive, holy Father” to the psalm at the washing of hands."
+pin = "19245e7eeb3c"
+transition = "low-countries-2026-12:basel-1480-to-basel-1586"
+change = 0
+
+[[changes]]
+use = "switzerland-savoy"
+part = "pray"
+state = "replaced"
+says = "The priest of Basel now says “Pray, brothers”; the sisters are no longer named. The new book prints an answer, which the old one did not. Those around him, or the priest himself, say: “May the Lord receive the sacrifice.”"
+pin = "8207d64266b6"
+transition = "low-countries-2026-12:basel-1480-to-basel-1586"
+change = 1
+
+[[changes]]
+use = "switzerland-savoy"
+part = "peace"
+state = "replaced"
+says = "“Have the bond of peace” has disappeared at Basel. If someone is there to receive the kiss of peace, the priest says “Peace be with you”, and the answer is “And with your spirit”."
+pin = "b990f50e0796"
+transition = "low-countries-2026-12:basel-1480-to-basel-1586"
+change = 2
+
+[[changes]]
+use = "switzerland-savoy"
+part = "communion"
+state = "reworded"
+says = "The priest of Basel is now told to say “Lord, I am not worthy” three times and to strike his breast. In the old book these words are printed once."
+pin = "776fcaf87ccd"
+transition = "low-countries-2026-12:basel-1480-to-basel-1586"
+change = 3
+
+[[changes]]
+use = "switzerland-savoy"
+part = "after"
+state = "rubric"
+says = "Here the old book of Basel and the Roman one agree. After the opening of John’s Gospel the priest says the song of the three young men in the fiery furnace."
+pin = "1e8ffb33027c"
+transition = "low-countries-2026-12:basel-1480-to-basel-1586"
+change = 4
+
+[[changes]]
+use = "switzerland-savoy"
+part = "chant"
+state = "moved"
+says = "The old Sequences of Basel, long songs before the Gospel, leave their Masses. Those for some feasts stand in an appendix, “for each one’s private use and devotion”."
+pin = "ed80bac9c734"
+transition = "low-countries-2026-12:basel-1480-to-basel-1586"
+change = 5
+
+[[changes]]
+use = "switzerland-savoy"
+part = "calendar"
+state = "rubric"
+says = "The saints of the land stay on their old days in the Roman Missal of Basel: Fridolin on 6 March, Himerius on 12 November, Othmar on 16 November and Conrad on 26 November."
+pin = "0182cfaf9f3d"
+transition = "low-countries-2026-12:basel-1480-to-basel-1586"
+change = 6
+
+[[changes]]
+use = "switzerland-savoy"
+part = "book"
+state = "replaced"
+says = "The bishop of Basel has his diocese’s Missal rewritten “to the form and norm of the Roman one”. All priests are to lay every other Missal aside, however old and honoured, and to add no prayers or ceremonies of their own."
+pin = "d6def7dc85e7"
+transition = "low-countries-2026-12:basel-1480-to-basel-1586"
+change = 7
+
+[[changes]]
+use = "switzerland-savoy"
+part = "end"
+state = "rubric"
+says = "At the end of a sung Mass the priest of Basel blesses the people with three signs of the cross, at a private Mass with one. Then he reads the opening of John’s Gospel."
+pin = "4f93c5274df9"
+transition = "low-countries-2026-12:roman-1570-to-basel-1586"
+change = 0
+
+[[changes]]
+use = "switzerland-savoy"
+part = "book"
+state = "rubric"
+says = "Nineteen years after the pope’s Roman Missal the bishop of Chur prints his own diocese’s book again, hardly changed. In 1598 he orders that only the books of Chur be used."
+pin = "1d0266109b83"
+transition = "low-countries-2026-12:chur-1497-to-chur-1589"
+change = 0
+
+[[changes]]
+use = "switzerland-savoy"
+part = "book"
+state = "rubric"
+says = "At his synod of 1603 Bishop Francis de Sales orders every parish priest in the diocese of Geneva to buy the Missal and the other books “after the use of the Council of Trent”."
+pin = "786c85e904f8"
+transition = "low-countries-2026-12:roman-stages-1570-to-geneva-1603"
+change = 0
+
+[[changes]]
+use = "switzerland-savoy"
+part = "songs"
+state = "first"
+says = "Some Christmas carols in the diocese of Geneva had words that were unworthy of a church. At Christmas “ridiculous words” were even added to the psalms. Parish priests are to see that neither is sung."
+pin = "dd6a54c2d393"
+transition = "low-countries-2026-12:roman-stages-1570-to-geneva-1603"
+change = 1
+
+[[changes]]
+use = "switzerland-savoy"
+part = "book"
+state = "replaced"
+says = "A new bishop of Chur changes course. Seven years after only the books of Chur were allowed, priests must follow the rules of the Roman Missal exactly."
+pin = "1fdfd75f0f9b"
+transition = "low-countries-2026-12:chur-1589-to-chur-1605"
+change = 0
+
+[[changes]]
+use = "switzerland-savoy"
+part = "feasts"
+state = "added"
+says = "With the Roman books in use, the bishop of Chur writes a separate book for the saints of his diocese. It is printed in 1646. Six local saints whom the old daily prayer book did not have are added."
+pin = "125bada23c2a"
+transition = "low-countries-2026-12:chur-1605-to-chur-1646"
+change = 0
+
+[[changes]]
+use = "switzerland-savoy"
+part = "calendar"
+state = "rubric"
+says = "Saint Lucius and Saint Florin had both been days of rest in the whole diocese of Chur. From 1646 each region keeps only one. Graubünden and the lower Vinschgau choose Lucius, the upper Vinschgau Florin."
+pin = "d079612ce960"
+transition = "low-countries-2026-12:chur-1605-to-chur-1646"
+change = 1
+
+[[changes]]
+use = "switzerland-savoy"
+part = "book"
+state = "replaced"
+says = "From 29 June 1854 public worship in the whole diocese of Lausanne must follow the Roman liturgy. This goes for the daily prayers of the clergy and for all other parts."
+pin = "b07979c8d842"
+transition = "low-countries-2026-12:lausanne-1522-to-lausanne-1854"
+change = 0
+
+[[changes]]
+use = "switzerland-savoy"
+part = "feasts"
+state = "added"
+says = "Pope Pius IX approves a book for the saints of the diocese of Lausanne on 27 January 1853. It stands beside the Roman books and does not replace them."
+pin = "e373ff02b038"
+transition = "low-countries-2026-12:lausanne-1522-to-lausanne-1854"
+change = 1
+
+[[changes]]
+use = "switzerland-savoy"
+part = "feasts"
+state = "reworded"
+says = "Chur’s own book of saints is corrected, and Rome approves it on 30 January 1879. Saint Gaudentius, whom the book of 1646 had confused with a bishop of Novara, gets his older story back."
+pin = "334a4fad6364"
+transition = "low-countries-2026-12:chur-1646-to-chur-1879"
 change = 0
 
 # ============================================================================
@@ -39170,6 +40633,8 @@ one_sentence = "Many dioceses sang a poem before the Gospel on most feasts; book
 certainty = "The numbers come from modern studies and from the books. Each step is one diocese or order, not one common decision."
 steps = [
   { at = "trier/1608.chant" },
+  { at = "low-countries/1565.chant", says = "The bishops of the province" },
+  { at = "switzerland-savoy/1586.chant" },
   { at = "cologne/1625.chant" },
   { at = "muenster/1784.chant" },
   { at = "dominican/1687.sequences" },
@@ -39183,14 +40648,17 @@ certainty = "Each step has a source; for Venice in 1456 and Zagreb in 1689 only 
 theme = "which-book"
 steps = [
   { at = "aquileia/1456.book" },
+  { at = "switzerland-savoy/1586.book" },
   { at = "aquileia/1596.book" },
   { at = "augsburg/1597.book" },
+  { at = "switzerland-savoy/1605.book" },
   { at = "esztergom/1630.book" },
   { at = "croatia/1689.book" },
   { at = "mainz/1698.order" },
   { at = "croatia/1788.book" },
   { at = "aquileia/1807.book" },
   { at = "cologne/1852.book" },
+  { at = "switzerland-savoy/1854.book" },
   { at = "paris/1856.book" },
   { at = "trier/1888.book" },
 ]
@@ -39410,12 +40878,15 @@ steps = [
 [[stories]]
 id = "one-offering"
 title = "Bread and cup offered together"
-one_sentence = "Carthusians, Cistercians, Dominicans, Premonstratensians, Carmelites and Lyon lifted the bread and the cup together; the Premonstratensians and the Cistercians gave this up for the Roman way in the seventeenth century."
+one_sentence = "Carthusians, Cistercians, Dominicans, Premonstratensians, Carmelites, the monks of Saint James at Liège, and the dioceses of Lyon, Cambrai and Utrecht offered the bread and the cup together; the Premonstratensians and the Cistercians gave this up for the Roman way in the seventeenth century."
 certainty = "Each step was read in a book of that use, except Lyon, where a visitor describes it. Who began it is not known; the likeness does not show that one took it from another."
 steps = [
   { at = "dominican/1256.offertory" },
   { at = "carthusian/1259.offertory" },
+  { at = "low-countries/1285.offertory" },
   { at = "premonstratensian/1485.offertory" },
+  { at = "low-countries/1496.offertory" },
+  { at = "low-countries/1514.offertory" },
   { at = "carmelite/1574.offertory" },
   { at = "lyon/1718.offertory" },
   { at = "premonstratensian/1622.offertory" },
@@ -39451,6 +40922,8 @@ steps = [
   { at = "cistercian/1232.raising" },
   { at = "dominican/1256.raising" },
   { at = "north/1269.canon" },
+  { at = "low-countries/1285.raising", says = "The priest lifts the host" },
+  { at = "low-countries/1287.raising" },
   { at = "cistercian/1444.raising" },
   { at = "dominican/1551.raising" },
   { at = "carmelite/1587.raising" },
@@ -39672,12 +41145,13 @@ steps = [
 [[stories]]
 id = "dry-mass"
 title = "A Mass without the consecration"
-one_sentence = "In 1502 a “dry Mass” was said for the people on ships and before the sick; a council in Mexico in 1555 forbade it in villages without a priest, and a handbook printed at Nagasaki in 1605 still allows it on ships."
+one_sentence = "In 1502 a “dry Mass” was said for the people on ships and before the sick; a council in Mexico in 1555 forbade it in villages without a priest and one at Mons in 1586 altogether, and a handbook printed at Nagasaki in 1605 still allows it on ships."
 certainty = "Each step is read in the sources. That the custom of the villages came from the ships is not said anywhere."
 theme = "consecration"
 steps = [
   { at = "roman/1502.canon", says = "On ships" },
   { at = "missions/1555.people", says = "In some villages" },
+  { at = "low-countries/1586.rules" },
   { at = "missions/1605.place" },
 ]
 
@@ -39930,7 +41404,7 @@ steps = [
 [[stories]]
 id = "bond-of-peace"
 title = "“Have the bond of peace”"
-one_sentence = "From the eleventh century the kiss of peace is given with the words “Have the bond of peace and love” at Monte Cassino and Minden, later at Salisbury, York, Hereford, Aosta, Mainz, Troyes and Kraków, and as far north as Strängnäs and Nidaros; Kraków by 1532, Milan in 1582 and Salzburg in 1605 leave only “Peace be with you”, and Trier still has the old words in 1608."
+one_sentence = "From the eleventh century the kiss of peace is given with the words “Have the bond of peace and love” at Monte Cassino and Minden, later in the dioceses from Salisbury and Liège to Basel, Mainz and Kraków, and as far north as Nidaros; Kraków by 1532, Milan in 1582 and Basel in 1586 leave only “Peace be with you”, and Trier still has the old words in 1608."
 certainty = "The words were read in each book or in an edition of it. Other books have them too, for example the Premonstratensian Missal of 1578. Which church took them from which is not known."
 theme = "peace"
 steps = [
@@ -39938,6 +41412,7 @@ steps = [
   { at = "italy/cassino.peace" },
   { at = "italy/1150.peace" },
   { at = "mainz/1249.peace" },
+  { at = "switzerland-savoy/1480.peace" },
   { at = "poland/1484.peace" },
   { at = "bohemia/1488.peace" },
   { at = "north/1487.peace" },
@@ -39945,8 +41420,13 @@ steps = [
   { at = "france/1489-troyes.peace", says = "The priest at Troyes" },
   { at = "salzburg/1498.peace" },
   { at = "trier/1498.peace" },
+  { at = "low-countries/1496.peace" },
+  { at = "switzerland-savoy/1497.peace" },
+  { at = "low-countries/1499.peace" },
+  { at = "low-countries/1514.peace" },
   { at = "poland/1532.peace" },
   { at = "ambrosian/1582.peace" },
+  { at = "switzerland-savoy/1586.peace" },
   { at = "salzburg/1605.peace" },
   { at = "trier/1608.peace" },
   { at = "england/1250.peace" },
@@ -39957,7 +41437,7 @@ steps = [
 [[stories]]
 id = "hail-most-holy-flesh"
 title = "“Hail for ever, most holy flesh”"
-one_sentence = "Before he receives, the priest greets the Body of Christ: in Sicily, at Mainz and Salisbury about 1250, at Augsburg, in Hungary, at Strängnäs in Sweden, at Trier and in Portugal. The Roman prayers of 1570 have no such greeting, and Trier and Hungary gave it up for them."
+one_sentence = "Before he receives, the priest greets the Body of Christ: in Sicily, at Mainz and Salisbury about 1250, at Augsburg, in Hungary, at Strängnäs in Sweden, at Cambrai and Liège, at Trier and in Portugal. The Roman prayers of 1570 have no such greeting, and Trier and Hungary gave it up for them."
 certainty = "Each greeting was read in the book or in a study that prints it. The wording differs a little. That one book took it from another is not shown."
 theme = "communion"
 steps = [
@@ -39967,6 +41447,8 @@ steps = [
   { at = "esztergom/1484.communion" },
   { at = "north/1487.communion", says = "Before Communion" },
   { at = "trier/1498.communion", says = "Before he receives" },
+  { at = "low-countries/1496.communion" },
+  { at = "low-countries/1499.communion" },
   { at = "iberia/evora.communion" },
   { at = "trier/1608.communion", says = "The three Roman prayers" },
   { at = "esztergom/1630.communion", says = "The priest’s greeting" },
@@ -39977,7 +41459,7 @@ steps = [
 [[stories]]
 id = "arms-like-a-cross"
 title = "The priest’s arms, stretched out like a cross"
-one_sentence = "After the words of Christ, priests at Mainz, Salisbury, Hereford, Augsburg, Cologne, Kraków, Milan, in Hungary, Sweden and Norway, and in the Premonstratensian order, held out their arms like Christ on the cross; at York only manuscripts say so; the Premonstratensians later thought it too strange for a public church."
+one_sentence = "After the words of Christ, priests at Mainz, Salisbury, Hereford, Augsburg, Cologne, Cambrai, Kraków, Milan, in Hungary, Sweden and Norway, and in the Premonstratensian order, held out their arms like Christ on the cross; at York only manuscripts say so; the Premonstratensians later thought it too strange for a public church."
 certainty = "Each is a direction in a book of that church. No source read here says where it began."
 theme = "gestures"
 steps = [
@@ -39987,6 +41469,7 @@ steps = [
   { at = "premonstratensian/1485.canon", says = "After the consecration" },
   { at = "north/1487.canon" },
   { at = "cologne/1494.canon" },
+  { at = "low-countries/1496.canon" },
   { at = "north/1519.canon", says = "After the cup" },
   { at = "ambrosian/1582.canon" },
   { at = "premonstratensian/1949.rubrics", says = "A new rule book" },
@@ -39999,19 +41482,21 @@ steps = [
 [[stories]]
 id = "song-of-three"
 title = "The song of the three young men in the fire"
-one_sentence = "In Spain and Gaul this song from the Book of Daniel belonged to the readings; from about 1030 books of Minden, Salisbury, York, Hereford, Kraków, Trier and Rome give it to the bishop or priest for the time after Mass."
+one_sentence = "In Spain and Gaul this song from the Book of Daniel belonged to the readings; from about 1030 books of Minden, Salisbury, York, Hereford, Basel, Kraków, Trier and Rome give it to the bishop or priest for the time after Mass."
 certainty = "Each place is read in a law, a letter or a book. The later use did not grow out of the older one as far as is known."
 theme = "songs"
 steps = [
   { at = "mozarabic/633.song-of-three" },
   { at = "gaul/720.song-of-three" },
   { at = "germany/1030.after" },
+  { at = "switzerland-savoy/1480.after" },
   { at = "poland/1484.closing" },
   { at = "trier/1498.closing" },
   { at = "england/1250.closing" },
   { at = "england/york-prints.closing" },
   { at = "england/1502.closing" },
   { at = "roman/1502.last" },
+  { at = "switzerland-savoy/1586.after" },
 ]
 
 [[stories]]
@@ -40355,19 +41840,24 @@ steps = [
 [[stories]]
 id = "brothers-and-sisters"
 title = "“Pray, brothers and sisters”"
-one_sentence = "In many dioceses the priest asked “brothers and sisters” to pray for him before the great prayer; the Roman Missals of 1474 and 1570 have only “brothers”, and by 1608 Trier had dropped the sisters and printed the Roman answer."
+one_sentence = "In many dioceses the priest asked “brothers and sisters” to pray for him before the great prayer; the Roman Missals of 1474 and 1570 have only “brothers”; Basel dropped the sisters in 1586 and Trier by 1608, and both then printed the Roman answer."
 certainty = "The words were read in each book. Why some books name the sisters and others do not is not told by any source read here."
 theme = "gifts"
 steps = [
   { at = "england/customary.offertory", says = "The priest turns" },
   { at = "poland/1484.offertory", says = "When the cup" },
   { at = "bohemia/1488.offertory" },
+  { at = "low-countries/1496.pray" },
   { at = "north/1487.answer" },
   { at = "england/york-prints.offertory", says = "“Pray, brothers" },
+  { at = "low-countries/1499.pray" },
+  { at = "low-countries/1514.pray" },
+  { at = "switzerland-savoy/1480.pray" },
   { at = "north/1519.offertory", says = "Bread and chalice" },
   { at = "france/1524.offertory", says = "The priest at Coutances" },
   { at = "italy/1527.offering", says = "The priest turns" },
   { at = "trier/1608.pray" },
+  { at = "switzerland-savoy/1586.pray" },
 ]
 
 [[stories]]
@@ -40541,4 +42031,66 @@ steps = [
   { at = "croatia/1824.language" },
   { at = "esztergom/1966.language" },
   { at = "croatia/1969.language" },
+]
+
+[[stories]]
+id = "corpus-christi-from-liege"
+title = "A feast from Liège for the whole Church"
+one_sentence = "In 1246 the bishop of Liège orders a feast in honour of Christ’s Body and Blood. One church obeys, leading clergy forbid it, and in 1264 a pope who knew Liège orders it for the whole Church."
+certainty = "The pope’s bull was read in Latin. The letters from Liège were read in an English translation of 1873, whose author also tells of the resistance."
+steps = [
+  { at = "low-countries/1246.feasts" },
+  { at = "low-countries/1247.feasts" },
+  { at = "low-countries/1253.feasts" },
+  { at = "low-countries/1254.feasts" },
+  { at = "roman/1264.feasts" },
+  { at = "low-countries/1264.feasts" },
+  { at = "low-countries/1287.feasts" },
+  { at = "england/1319.feasts", says = "Corpus Christi is kept" },
+  { at = "sacramentaries/1474.feasts", says = "Corpus Christi has a Mass" },
+]
+
+[[stories]]
+id = "three-strokes-of-the-bell"
+title = "Three strokes of the bell"
+one_sentence = "When the host is lifted, three strokes of the bell call all who hear them to worship wherever they are. Münster, Cologne, Liège and Cambrai order it in nearly the same words between 1279 and about 1310."
+certainty = "The four rules were read in one printed edition, whose years are used here. Who wrote the sentence first is not known. The small bell at Saint James’s is another custom."
+steps = [
+  { at = "muenster/1279.raising" },
+  { at = "cologne/1281.raising" },
+  { at = "low-countries/1285.raising", says = "Shortly before the priest" },
+  { at = "low-countries/1287.raising" },
+  { at = "low-countries/1305.raising" },
+]
+
+[[stories]]
+id = "basel-and-chur"
+title = "Two neighbours and the Roman Missal"
+one_sentence = "In 1586 the bishop of Basel has his Missal rewritten after the Roman one. Three years later the bishop of Chur prints his own again, until another bishop turns to the Roman book in 1605."
+certainty = "The two Missals of Basel were compared on page images. The story of Chur after 1497 is told by two historians."
+steps = [
+  { at = "switzerland-savoy/1480.offertory", says = "The priest of Basel asks" },
+  { at = "switzerland-savoy/1586.book" },
+  { at = "switzerland-savoy/1586.offertory" },
+  { at = "switzerland-savoy/1586.peace" },
+  { at = "switzerland-savoy/1586.chant" },
+  { at = "switzerland-savoy/1589.book" },
+  { at = "switzerland-savoy/1605.book" },
+  { at = "switzerland-savoy/1646.feasts" },
+]
+
+[[stories]]
+id = "roman-missal-in-the-low-countries"
+title = "Diocese by diocese to the Roman Missal"
+one_sentence = "No single day made the Low Countries Roman: Saint-Omer orders the new Missal in 1583, Arras leaves room for local custom, Mons lets old and Roman uses stand side by side, and Liège sees many different ceremonies as late as 1618."
+certainty = "All but the printing of 1574 were read in the printed acts of the synods. An order does not show that it was obeyed. No act of adoption was found for Liège or Utrecht."
+steps = [
+  { at = "low-countries/1574.book" },
+  { at = "low-countries/1583.book" },
+  { at = "low-countries/1584.book" },
+  { at = "low-countries/1586.book" },
+  { at = "low-countries/1600.book" },
+  { at = "low-countries/1612.book" },
+  { at = "low-countries/1618.rules" },
+  { at = "low-countries/1639.book" },
 ]

@@ -3266,6 +3266,46 @@ inspection_status = "inspected"
 inspection = "Pages 295–300 read in the PDF text."
 checked_on = "2026-12-23"
 
+[[sources]]
+id = "rel-basel-1586-book"
+title = "Missale Basiliense iuxta formam Romanam restitutum (Munich: Berg, 1586), Munich, BSB, bsb10202336"
+url = "https://www.digitale-sammlungen.de/en/view/bsb10202336"
+inspection_status = "inspected"
+inspection = "Read on page images: the bishop’s letter (canvases 5–6), the calendar (14–25), the Order of Mass (319–328 and 398–403) and the head of the appendix (783)."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "rel-basel-old-book"
+title = "Missale Basiliense (Basel, about 1480), Munich, BSB, bsb00053416"
+url = "https://www.digitale-sammlungen.de/en/view/bsb00053416"
+inspection_status = "inspected"
+inspection = "Read on page images: calendar (canvases 9 and 17), Order of Mass (288–290 and 307–310) and the feasts of Andrew, Nicholas and the Assumption (312, 313 and 366)."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "rel-hartzheim-3"
+title = "J. F. Schannat and J. Hartzheim, Concilia Germaniae, vol. 3"
+url = "https://archive.org/details/gri_33125010872378"
+inspection_status = "inspected"
+inspection = "Read: Münster 1279 (p. 647), Cologne 1281 (p. 662) and Liège 1287 (pp. 684–699). Read in the scan’s text layer, which has reading errors."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "rel-hartzheim-4"
+title = "J. F. Schannat and J. Hartzheim, Concilia Germaniae, vol. 4"
+url = "https://archive.org/details/gri_33125010872436"
+inspection_status = "inspected"
+inspection = "Read: the synodal rules of Cambrai dated 1300–1310 (pp. 66–71). Read in the scan’s text layer, which has reading errors."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "rel-volk-1923"
+title = "P. Volk, Der Liber ordinarius des Lütticher St. Jakobs-Klosters (Münster, 1923)"
+url = "https://archive.org/details/volkderliberordinarius"
+inspection_status = "inspected"
+inspection = "Read: the chapter on the service at the altar, pp. 91–97 (scan leaves 180–186). Read in the scan’s text layer, which has reading errors."
+checked_on = "2026-12-23"
+
 [[entities]]
 id = "pre-tridentine-roman-curial-tradition"
 kind = "textual-tradition"
@@ -4113,7 +4153,7 @@ kind = "textual-tradition"
 family = "historic-liege-use"
 scope = "The feast ordered by the synod of Liège in 1246."
 basis = "Mershman tells the story of Juliana of Cornillon and Bishop Robert."
-limitations = "The decree was not opened."
+limitations = "The bishop’s letter was read in an English translation of 1873, not in Latin."
 evidence = [
   { source_id = "central-orders-ce-corpus-christi", locus = "whole article" },
 ]
@@ -4123,9 +4163,9 @@ id = "central-orders-roman-corpus"
 label = "Corpus Christi in the whole Latin Church"
 kind = "textual-tradition"
 family = "Roman"
-scope = "The feast ordered by Urban IV on 8 September 1264 and again by Clement V in 1311."
+scope = "The feast ordered by Urban IV in August 1264 and again by Clement V in 1311."
 basis = "Mershman."
-limitations = "The papal letters were not opened."
+limitations = "The bull of Urban IV was read; the act of Clement V was not opened."
 evidence = [
   { source_id = "central-orders-ce-corpus-christi", locus = "whole article" },
 ]
@@ -5562,6 +5602,90 @@ basis = "Its history is told by Watzatka."
 limitations = "A song and not a book. The booklet of 1749 was not opened."
 evidence = [
   { source_id = "rel-watzatka-2015", locus = "p. 296" },
+]
+
+[[entities]]
+id = "lc-muenster-1279"
+label = "Synodal rules of Münster, 1279"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The rule on lifting the host and on the bell."
+basis = "Printed in Concilia Germaniae."
+limitations = "Read in the edition of the eighteenth century, whose years are used."
+evidence = [
+  { source_id = "rel-hartzheim-3", locus = "vol. 3, p. 647" },
+]
+
+[[entities]]
+id = "lc-cologne-1281"
+label = "Rules of the archbishop of Cologne, 1281"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The rule on lifting the host and on the bell."
+basis = "Printed in Concilia Germaniae."
+limitations = "Read in the edition of the eighteenth century, whose years are used."
+evidence = [
+  { source_id = "rel-hartzheim-3", locus = "vol. 3, p. 662" },
+]
+
+[[entities]]
+id = "lc-liege-1287"
+label = "Synodal rules of Liège, 1287"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The rule on lifting the host and on the bell."
+basis = "Printed in Concilia Germaniae."
+limitations = "Read in the edition of the eighteenth century, whose years are used."
+evidence = [
+  { source_id = "rel-hartzheim-3", locus = "vol. 3, p. 691" },
+]
+
+[[entities]]
+id = "lc-cambrai-1305"
+label = "Synodal rules of Cambrai, 1300–1310"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The rule on lifting the host and on the bell."
+basis = "Printed in Concilia Germaniae."
+limitations = "Read in the edition of the eighteenth century, whose years are used."
+evidence = [
+  { source_id = "rel-hartzheim-4", locus = "vol. 4, p. 71" },
+]
+
+[[entities]]
+id = "lc-saint-james"
+label = "Order of Mass of Saint James’s abbey at Liège, 1284–1287"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The acts of priest, deacon, subdeacon and helpers at high Mass."
+basis = "Edited by Paulus Volk in 1923."
+limitations = "Read in the scan of the edition. The years are the editor’s."
+evidence = [
+  { source_id = "rel-volk-1923", locus = "pp. 91–97" },
+]
+
+[[entities]]
+id = "lc-basel-1480"
+label = "Missal of Basel, about 1480"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The priest’s prayers from the offering to the end of Mass."
+basis = "Read on page images of the copy in Munich."
+limitations = "The book has no year."
+evidence = [
+  { source_id = "rel-basel-old-book", locus = "canvases 288–290 and 307–310" },
+]
+
+[[entities]]
+id = "lc-basel-1586"
+label = "Missal of Basel “restored to the Roman form”, 1586"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The Order of Mass, the calendar and the bishop’s letter."
+basis = "Read on page images of the copy in Munich."
+limitations = "The Masses of the year were not compared."
+evidence = [
+  { source_id = "rel-basel-1586-book", locus = "canvases 5–6, 14–25, 319–328 and 398–403" },
 ]
 
 [[relationships]]
@@ -9385,6 +9509,112 @@ basis = "Watzatka reports the Hungarian translation from 1734 and its full text 
 limitations = "From which German print the translation was made is not said."
 evidence = [
   { source_id = "rel-watzatka-2015", locus = "p. 296" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "lc-bell-muenster-cologne"
+kind = "shared-text"
+label = "Münster and Cologne have the same rule on the bell"
+from = "eucharistic-books:entity:lc-muenster-1279"
+to = "eucharistic-books:entity:lc-cologne-1281"
+certainty = "sourced"
+scope = "The rule on lifting the host after “This is my body” and on the bell of three strokes."
+basis = "Both rules stand in the same edition and were compared there."
+limitations = "Who wrote the sentence first is not known. Shared words and the order of the years do not prove that one bishop took the rule from the other. Cologne has “nola” for the bell and adds that people should come."
+evidence = [
+  { source_id = "rel-hartzheim-3", locus = "vol. 3, p. 647" },
+  { source_id = "rel-hartzheim-3", locus = "vol. 3, p. 662" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "lc-bell-cologne-liege"
+kind = "shared-text"
+label = "Cologne and Liège have the same rule on the bell"
+from = "eucharistic-books:entity:lc-cologne-1281"
+to = "eucharistic-books:entity:lc-liege-1287"
+certainty = "sourced"
+scope = "The rule on lifting the host after “This is my body” and on the bell of three strokes."
+basis = "Both rules stand in the same edition and were compared there. Both add the same rule on an empty cup."
+limitations = "Who wrote the sentence first is not known. Shared words and the order of the years do not prove that one bishop took the rule from the other. Liège belonged to the church province of Cologne; the act does not name the archbishop’s rules in the parts read."
+evidence = [
+  { source_id = "rel-hartzheim-3", locus = "vol. 3, p. 662" },
+  { source_id = "rel-hartzheim-3", locus = "vol. 3, p. 691" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "lc-bell-liege-cambrai"
+kind = "shared-text"
+label = "Liège and Cambrai have the same rule on the bell"
+from = "eucharistic-books:entity:lc-liege-1287"
+to = "eucharistic-books:entity:lc-cambrai-1305"
+certainty = "sourced"
+scope = "The rule on lifting the host after “This is my body” and on the bell of three strokes."
+basis = "Both rules stand in the same edition and were compared there. Both have the great bell strike on one side."
+limitations = "Who wrote the sentence first is not known. Shared words and the order of the years do not prove that one bishop took the rule from the other."
+evidence = [
+  { source_id = "rel-hartzheim-3", locus = "vol. 3, p. 691" },
+  { source_id = "rel-hartzheim-4", locus = "vol. 4, p. 71" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "lc-dominicans-to-saint-james"
+kind = "borrowing"
+label = "The monks of Saint James take their altar directions from the Dominican friars"
+from = "western:dominican-correctorium-1256"
+to = "eucharistic-books:entity:lc-saint-james"
+certainty = "sourced"
+scope = "The acts of the ministers at high Mass, among them the fan against flies, the lifting of the host and the path of the kiss of peace."
+basis = "The editor marks the borrowed words and gives the pages of the Dominican Ordinary."
+limitations = "The monks also use the customs of the Cistercians and a book of Liège, and change single points. The Dominican book was not opened here."
+evidence = [
+  { source_id = "rel-volk-1923", locus = "pp. 92–97, text and notes" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "lc-mainz-basel"
+kind = "shared-text"
+label = "Mainz and Basel ask with nearly the same words that the gifts become Body and Blood"
+from = "eucharistic-books:entity:gm-mainz-pontifical-1249"
+to = "eucharistic-books:entity:lc-basel-1480"
+certainty = "sourced"
+scope = "The prayer “Sanctifica … corpus fiat” and the words at the peace, “Habete vinculum pacis”."
+basis = "The Missal of Basel was read on page images, the bishop’s book of Mainz in Martène’s edition as quoted on this site."
+limitations = "Shared words do not prove that Basel took them from Mainz. Basel belonged to the church province of Besançon."
+evidence = [
+  { source_id = "rel-basel-old-book", locus = "canvases 289 and 308" },
+  { source_id = "rel-martene-1763-book", locus = "Ordo XVII, pp. 216–217" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "lc-rome-basel-1586"
+kind = "reception"
+label = "The Roman Missal of 1570 becomes the Missal of Basel"
+from = "western:roman-1570-rome-faletti-varisco"
+to = "eucharistic-books:entity:lc-basel-1586"
+certainty = "sourced"
+scope = "The Order of Mass."
+basis = "The title calls the book “restored to the Roman form”, and the bishop’s letter says that the old one was drawn back to the norm of the Roman."
+limitations = "Which printing of the Roman Missal the editors used is not told. The calendar keeps local saints, and old Sequences stand in an appendix."
+evidence = [
+  { source_id = "rel-basel-1586-book", locus = "title and bishop’s letter, canvases 5–6; pp. 262–264 and 334–339" },
 ]
 comparison_ids = []
 git_ancestry = false
