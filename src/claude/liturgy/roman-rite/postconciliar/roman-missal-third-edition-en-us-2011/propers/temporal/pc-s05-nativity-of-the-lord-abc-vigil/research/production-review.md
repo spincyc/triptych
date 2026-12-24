@@ -734,3 +734,58 @@ files of the outside witnesses.
 conversion that is to be published and its review belong to later stages. No print
 export was requested: no PDF was built at this stage, and the printed extent of all
 three texts, with the concise study's fixed first four pages, is not proved.
+
+## Install-publication, iteration 0
+
+Recorded 24 December 2026 in the same run by `claude-opus-5-6` in a fresh Claude Code
+harness subagent (dispatched reasoning effort high). No finding was forwarded. No text,
+component manifest, research evidence or generation record was changed.
+
+**The reviews that accepted this guide.** Each was a cold review in this run. The
+SHA-256 is that of the accepting result.
+
+| Review | Passed at | Advisories left | Accepting result |
+| --- | --- | --- | --- |
+| Research records | iteration 3 | RES-301 to RES-305 | `e5de4d316d8c12447a97d807aff57e10abca4eb62216ee30e4d309b802753b23` |
+| Expansive study | iteration 4 | STU-401, STU-402 | `99309957c687aefa2db58148a30044e6a125e11bee930f152feac75b781a4669` |
+| Concise study | iteration 3 | SYN-301, SYN-302 | `1c7db543f4a3afcd3526d608e1f9212faf1481072ebeaaa6213072746d0758db` |
+| Homily | iteration 1 | HOM-101 to HOM-103 | `f71d30728cc27be830f14a0672ba8291e9681eaadb06cb1f7bc188f70af816f9` |
+| Web conversion of the expansive study | iteration 0 | WEB-001 to WEB-005 | `d5c3648861d75318b8d5b49d2d5a8e20aad7e44592a0c3c996086e9832182da0` |
+
+WEB-001 to WEB-004 concern the shared chronology records and the program that sets the
+date pages. WEB-005 concerns two entries in the References of the expansive study, which
+are narrower than the evidence they serve. None of the advisories was acted on at this
+stage.
+
+**The web edition.** The study was converted again from the committed sources. The result
+is byte for byte the conversion that was reviewed (SHA-256
+`141c77b8132ba81501b544fb8b7fa5bbb582b80554f62408c9ff6892fa768d8c`, as in
+`research/web-artifact.json`). `web-edition.toml` now records that review as the
+inspection of the study's page, with its method and its limit: the reviewer looked at
+still images of the page set in a hand-made wrapper, and did not see the built site page.
+The concise study and the homily convert with every check of the converter, but no one has
+reviewed their pages, and no inspection is recorded for them.
+
+**Release records and catalogue.** The study, the concise study and the homily each have a
+release record, `alpha` under the standing authorization
+`perpetual-public-repository-2026`. The maintainer opened this guide on 16 December 2026
+and extended that decision to publication on `main` on 23 December, once its run is
+accepted, its record archived and the deployment checks passed
+(`guidance/liturgy/propers-production-plan.md`). In `library/novus-ordo-liturgy.md` the
+Claude cell of the Nativity of the Lord now links the three texts under the Vigil Mass, and
+the page carries one marker for the guide. In `es/library/novus-ordo-liturgy.md` the Claude
+cell of the same row says that the Spanish edition is planned and links the English study.
+There is no Spanish edition of this guide, so that page has no marker or release record for
+it. No other cell or marker was changed in either catalogue.
+
+**Checks.** The leaf check of the web edition (three texts converted), the
+publication-phase check of the three documents, the check of the web declaration, the
+comparison of the English and Spanish catalogues and the check of the document library
+passed. The inputs of the four accepting reviews and of the web review were computed
+before and after these edits and are the same, and so are the source identities listed
+under Build-artifacts, iteration 1. The release check of this guide could not be
+completed, because it needs the shared browser data, which had not yet been built.
+
+**Not done here.** The shared browser data, the checks of the whole repository, the site and
+the deployment checks belong to the push that publishes this guide. No PDF was built, and
+the printed extent of the three texts is not proved.
