@@ -567,7 +567,7 @@ def validated_ordinary_frame(value: object = _ABSENT_ORDINARY_FRAME) -> dict:
         return {"applicability": "full"}
     if not isinstance(value, dict):
         raise Refused("mass-propers returned non-mapping ordinary_frame")
-    unknown = sorted(str(key) for key in value if key not in {"applicability", "basis"})
+    unknown = sorted(str(key) for key in value if key not in {"applicability", "basis", "public_note"})
     if unknown:
         raise Refused(
             "mass-propers returned ordinary_frame with unknown field(s) "
@@ -588,9 +588,14 @@ def validated_ordinary_frame(value: object = _ABSENT_ORDINARY_FRAME) -> dict:
         )
     if "basis" in value and (not isinstance(basis, str) or not basis.strip()):
         raise Refused("mass-propers returned ordinary_frame with an invalid basis")
+    note = value.get("public_note")
+    if "public_note" in value and (not isinstance(note, str) or not note.strip()):
+        raise Refused("mass-propers returned ordinary_frame with an invalid public note")
     frame = {"applicability": applicability}
     if "basis" in value:
         frame["basis"] = basis
+    if "public_note" in value:
+        frame["public_note"] = note
     return frame
 
 
@@ -2834,8 +2839,9 @@ def render_unresolved_formulary(mass: dict, indent: str, style: Style) -> None:
     if frame.get("applicability") != "full":
         applicability = str(frame.get("applicability") or "unavailable").replace("-", " ")
         print(indent + style.note(f"Ordinary frame {applicability} for this rite."))
-        if frame.get("basis"):
-            for line in wrap_lines(str(frame["basis"]), indent + "  ", WIDTH):
+        said = frame.get("public_note") or frame.get("basis")
+        if said:
+            for line in wrap_lines(str(said), indent + "  ", WIDTH):
                 print(style.note(line))
     if mass.get("form_choice_required"):
         print(indent + style.note("form choice required; select one with --form:"))

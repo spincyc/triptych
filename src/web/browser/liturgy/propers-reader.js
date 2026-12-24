@@ -253,10 +253,6 @@
     ) || null : null;
   }
 
-  function rightsLabel(value) {
-    return value ? T.titleCase(String(value).replace(/-/g, ' ')) : null;
-  }
-
   /** Shared with Day, so both entrances state the same recension caveat. */
   function recensionContext(structure, mass) {
     return T.recensionContext(structure, mass, editionName);
@@ -265,15 +261,13 @@
   /** One missal's place in the book's history, a fact to a line. */
   function recensionLines(recension) {
     if (!recension) return [];
-    const station = act => act ? ' · Act-history station: ' + act : '';
-    return [
-      recension.boundaryLabel && 'Historical boundary — stands before: ' + recension.boundaryLabel,
-      recension.coverage && 'Recension coverage: ' + recension.coverage,
-      recension.textSource && 'Proper text source: ' + recension.textSource,
-      recension.departure && 'Departure: ' + rightsLabel(recension.departure) + station(recension.departureAct),
-      recension.additional.length && 'Also: ' +
-        recension.additional.map(row => rightsLabel(row.kind) + station(row.act)).join(', ')
-    ];
+    return [recension.textSource && 'Text from the ' + recension.textSource];
+  }
+
+  /** What the record says of a Mass that differs from the later book, where it says so plainly. */
+  function recensionDifferences(recension) {
+    return !recension ? [] : [recension.departureBasis].concat(recension.additional.map(row => row.basis))
+      .map(T.plainNote).filter(Boolean);
   }
 
   function setSourceContext(parts) {
@@ -584,10 +578,10 @@
     resetBrowseSurface();
     detailsBody.replaceChildren(T.el('p', 'surface-note', 'Details load when this surface is opened.'));
     replaceReading(place.refusal({ errors, load, heading,
-      explanation: 'The reader did not substitute another missal, type, formulary, Bible, language, cycle, alternative, or witness.' }));
+      explanation: 'Some part of it is not known here. Nothing else was put in its place.' }));
     T.showTitle(title, 'Selection unavailable');
     typeLine.textContent = '';
-    metaLine.textContent = 'Propers · explicit state rejected';
+    metaLine.textContent = 'Propers · this link cannot be opened';
     coverageNotice.hidden = true;
     document.title = 'Selection unavailable — Propers — Triptych';
     window.propersReaderDebug.error = (errors || []).map(function (row) {
@@ -729,15 +723,15 @@
       return event.kind === 'proper-choice' && event.selection &&
         event.selection.state === 'required';
     })) {
-      return 'A source-appointed Proper choice is shown inline. Its alternatives remain separate, and no option was selected by order.';
+      return 'This Mass offers a choice. Every text to choose from is shown.';
     }
     if (events.some(function (event) { return event.kind === 'proper-choice'; })) {
-      return 'A source-appointed Proper choice is shown inline with its explicit selection; the other alternatives are not cumulative.';
+      return 'This Mass offers a choice. The text you chose is shown, and the others stand beside it.';
     }
     if (events.some(function (event) {
       return event.selected && event.selected.kind === 'cycle-alternatives';
     })) {
-      return 'Several cycles remain valid. Each is preserved separately at its Proper until a cycle is chosen.';
+      return 'The readings of every year are shown. Choose a year to see only its own.';
     }
     if ((result.unresolvedChoices || []).length) {
       return 'The book leaves a choice here, or this edition holds more than one translation. Every text is on the page.';
@@ -747,22 +741,20 @@
       return row.state === 'supported' && row.completeness === 'complete';
     })) return null;
     if (rows.some(function (row) { return row.state === 'unavailable'; })) {
-      return 'Some Proper text is unavailable in the selected edition or language; available material remains identified.';
+      return 'Some texts of this Mass are not here in this missal or language.';
     }
     if (rows.some(function (row) { return row.state === 'unsupported'; })) {
       return 'Part of this Mass cannot be shown here.';
     }
     if (rows.some(function (row) { return row.completeness === 'partial'; })) {
-      if (rows.some(function (row) {
-        return (row.reasons || []).some(function (reason) {
+      // Texts not yet compared with this missal are here; the notice above says so.
+      return rows.every(function (row) {
+        return row.completeness !== 'partial' || (row.reasons || []).length && row.reasons.every(function (reason) {
           return reason && reason.kind === 'partial-recension';
         });
-      })) {
-        return 'Some Proper material has not been collated against the selected recension; available portions remain identified.';
-      }
-      return 'Some Proper text is not held in this repository; the available portions are shown.';
+      }) ? null : 'Some texts of this Mass are not here yet.';
     }
-    return rows.length ? 'Not all texts of this Mass are held yet.' : null;
+    return rows.length ? 'Some texts of this Mass may be missing.' : null;
   }
 
   function coverageMessage(result, mass, structure, detail) {
@@ -791,7 +783,7 @@
     const recension = recensionContext(runtime.structure, mass);
     setSourceContext(recensionLines(recension));
     coverageNotice.textContent = [
-      'No form was selected automatically.',
+      'Choose a form.',
       recension && recension.notice
     ].filter(Boolean).join(' ');
     coverageNotice.hidden = false;
@@ -938,8 +930,8 @@
       cycle
     ].filter(Boolean).join(' · ');
     setSourceContext([
-      witnessId && versionLabel(state) + ': ' + (witness && witness.label || witnessId),
-      witness && witness.rights && 'Rights: ' + rightsLabel(witness.rights),
+      witnessId && versionLabel(state) + ': ' + (witness && T.bookLabel(witness.label) || 'not named'),
+      witness && witness.rights && 'Rights: ' + T.rightsWords(witness.rights),
       ...recensionLines(recension)
     ]);
     const notice = result.partialReading ? null : coverageMessage(result, mass, runtime.structure);
@@ -1076,7 +1068,7 @@
       T.fillSelect(witnessSelect, witnessState.choices.map(function (row) {
         return { value: row.id, label: Choices.compactWitnessOptionLabel(row.label, row.id), title: row.label };
       }));
-      placeholder(witnessSelect, 'All versions held');
+      placeholder(witnessSelect, Choices.ANY_VERSION);
       const selectedWitness = witness && witnessState.choices.find(function (row) {
         return row.id === witness || (row.aliases || []).indexOf(witness) >= 0;
       });
@@ -1181,7 +1173,8 @@
 
   function actStationLink(actId) {
     if (!actId) return null;
-    const stationLink = T.el('a', null, actId);
+    const year = /^(.+)-(\d{4})$/.exec(actId);
+    const stationLink = T.el('a', null, year ? T.titleCase(year[1]) + ' (' + year[2] + ')' : T.titleCase(actId));
     stationLink.href = '../history/?view=map&slice=roman-holy-week#station=' + encodeURIComponent(actId);
     return stationLink;
   }
@@ -1196,12 +1189,12 @@
         });
       }
     });
-    return cycles.length ? 'Choice unresolved: ' + cycles.map(T.cycleLabel).join(', ') : 'Not applicable';
+    return cycles.length ? 'Not chosen yet: ' + cycles.map(T.cycleLabel).join(', ') : 'Not applicable';
   }
 
   function coverageSummary(result, mass, structure) {
     if (!result) return null;
-    return coverageMessage(result, mass, structure, true) || 'Complete for the selected production state';
+    return coverageMessage(result, mass, structure, true);
   }
 
   function populateDetails() {
@@ -1215,13 +1208,13 @@
     detailsBody.replaceChildren();
     if (runtime.outcome === 'loading') {
       detailsBody.appendChild(T.el('p', 'surface-note',
-        'The current selection is still loading. Details will follow the committed result.'));
+        'The page is still loading.'));
       return;
     }
     const state = runtime.normalized?.state;
     if (!state) {
       detailsBody.appendChild(T.el('p', 'surface-note',
-        'No validated selection is available for the current ' + runtime.outcome + ' outcome.'));
+        'No Mass is open.'));
       runtime.detailsLoaded = true;
       window.propersReaderDebug.detailsBuilds += 1;
       return;
@@ -1232,38 +1225,27 @@
     const witnessId = state.languages.translationWitness || null;
     const witness = translationWitnessRow(runtime.structure, witnessId);
     const recension = recensionContext(runtime.structure, runtime.mass);
-    const additionalDepartures = recension?.additional.map(row =>
-      rightsLabel(row.kind) +
-        (row.act ? ' · Act-history station: ' + row.act : '') +
-        (row.basis ? ' — ' + row.basis : '')
-    ).join(' | ');
     const selection = T.el('section', 'details-section');
-    selection.appendChild(T.el('h3', null, 'Selection'));
+    selection.appendChild(T.el('h3', null, 'On this page'));
     selection.appendChild(Choices.definitionList(T, [
       ['Missal', T.missalLabel(missal)],
-      ['Missal qualification', missal?.qualification],
+      ['About this missal', missal?.qualification],
       ['Kind of Mass', state.formulary && groupRow(state.formulary.type)?.label],
       ['Mass', runtime.mass && T.titleText(runtime.mass)],
       ['Mass form', selectedForm ? Choices.dayFormLabel(selectedForm) :
-        ((runtime.mass?.forms || []).length > 1 ? 'Choice required' : null)],
+        ((runtime.mass?.forms || []).length > 1 ? 'Not chosen yet' : null)],
       ['Scripture', bible?.label || state.bible.id],
       ['Prayers', T.languageName(state.languages.orations)],
-      [versionLabel(state), witnessId && (witness?.public_label || witness?.label || witnessId)],
-      ['Translation rights', witness && rightsLabel(witness.rights)],
-      ['About this translation', witness?.public_note || witness?.caution],
+      [versionLabel(state), witnessId && (witness?.public_label || witness?.label || 'Not known')],
+      ['Rights in the translation', witness && T.rightsWords(witness.rights)],
+      ['About this translation', witness && (witness.public_note || T.plainNote(witness.caution))],
       ['Cycle', runtime.result ? cycleSummary(runtime.result, state) : 'Not selected'],
-      ['Historical boundary — stands before', recension?.boundaryLabel],
-      ['Recension coverage', recension?.coverage],
-      ['Proper recension basis', recension?.coverageBasis],
-      ['Proper text source', recension?.textSource],
-      ['Inheritance basis', recension?.inheritanceBasis],
-      ['Departure', recension?.departure &&
-        (rightsLabel(recension.departure) + (recension.departureBasis ? ' — ' + recension.departureBasis : ''))],
-      ['Departure act-history station', recension && actStationLink(recension.departureAct)],
-      ['Additional departures', additionalDepartures],
-      ['Coverage', runtime.result
+      ['Texts taken from', recension?.textSource],
+      ['How this Mass differs from the later missal', recensionDifferences(recension).join(' ')],
+      ['Changed by', recension && actStationLink(recension.departureAct)],
+      ['Texts', runtime.result
         ? coverageSummary(runtime.result, runtime.mass, runtime.structure)
-        : (recension?.notice || 'No Mass selected')]
+        : (recension?.notice || 'No Mass is open.')]
     ]));
     detailsBody.appendChild(selection);
 
@@ -1348,7 +1330,7 @@
       readerShell.setContents([]);
       T.showTitle(title, 'Loading the Mass…');
       typeLine.textContent = '';
-      metaLine.textContent = 'Propers · selection loading';
+      metaLine.textContent = 'Propers · loading';
       document.title = 'Propers — Triptych';
       coverageNotice.textContent = '';
       coverageNotice.hidden = true;

@@ -203,7 +203,7 @@ export function verifyRealWitnesses(structure, root) {
   for (const { id: witness, available, label } of witnesses) {
     const roles = allSoulsEnglishRoles[witness];
     assert.equal(available, roles.length);
-    assert.ok(label.includes(roles.length + ' of 9 uses'));
+    assert.ok(label.includes(roles.length + ' of 9 texts'));
     const request = { ...base, languages: { orations: 'en', translationWitness: witness } };
     const result = A.adaptPropers({ request, structure });
     const heldRoles = result.events.filter(row =>
@@ -222,19 +222,20 @@ export function verifyRealWitnesses(structure, root) {
         entry.lang === 'en' && entry.state === 'rights-restricted')).length);
     assert.ok(bodies.filter(row => row.missing).every(row => row.text === null && !row.fallback));
     assert.match(T.coverageNoticeText(report, 'en', witness),
-      new RegExp(roles.length + '/9 uses available from the selected witness'));
+      new RegExp((roles.length === 9 ? 'All 9' : roles.length + ' of 9') +
+        ' texts proper to this Mass are here in English, in the version you chose\\.'));
   }
   const english = T.orationLanguagesOf(structure).find(row => row.lang === 'en');
   assert.equal(T.orationLanguageLabel(english),
     english.available_targets >= english.targets && english.targets > 0
       ? 'English'
-      : `English — ${english.available_targets} of ${english.targets} represented texts available`);
+      : `English — ${english.available_targets} of ${english.targets} texts`);
   assert.equal(T.orationOptionLabel(english),
     english.available_targets >= english.targets && english.targets > 0
       ? 'English'
       : `English (${english.available_targets.toLocaleString('en-US')}/${english.targets.toLocaleString('en-US')})`);
   assert.equal(T.orationLanguageLabel({ lang: 'en', targets: 10, available_targets: 4 }),
-    'English — 4 of 10 represented texts available');
+    'English — 4 of 10 texts');
   assert.equal(T.orationOptionLabel({ lang: 'en', targets: 10, available_targets: 4 }),
     'English (4/10)');
   return ['canonical-witness-aliases', 'partial-witness-no-fallback', 'report-language-labels'];

@@ -272,13 +272,13 @@ bases:
   why: a day of the Sacred Triduum
   locus: RG 91 row 2
 - id: row-3-feast-of-the-lord
-  label: a first-class feast of the Lord named in row 3
+  label: one of the great feasts of the Lord, of the first class
   of_the_lord: true
   row: 3
   nature: feast
   commemoration: privileged
   commemoration_locus: RG 109 b
-  why: one of the six feasts row 3 names by name
+  why: one of the six feasts of the Lord that the table of precedence names
   locus: RG 91 row 3
 - id: row-4-our-lady
   label: the Immaculate Conception or the Assumption
@@ -356,8 +356,8 @@ bases:
   nature: feast
   commemoration: privileged
   commemoration_locus: RG 109 b
-  why: a first-class feast of the Lord of the universal Church not named in row 3;
-    occurring on a Sunday, it excludes commemoration of the Sunday under RG 112 b
+  why: a first-class feast of the Lord of the universal Church. When it falls on a
+    Sunday, the Sunday is not commemorated
   locus: RG 39; RG 91 row 11; RG 112 b
 - id: row-11-universal-first-class-feast
   label: a first-class feast of the universal calendar
@@ -515,13 +515,13 @@ bases:
   why: 'The Greater Litanies are commemorated in the Mass, with no Office and no commemoration de Tempore; their privileged commemoration is distinct from the feast of St Mark.'
   locus: 'RG 80-81; RG 108-109 f'
 - id: alternative-formulary
-  label: a formulary the Missal prints for a slot another day occupies
+  label: a Mass the Missal prints for a day that another celebration occupies
   row: null
   nature: alternative-formulary
   commemoration: none
   competes: false
-  why: a formulary the Missal prints for a slot another celebration occupies. It is
-    a formulary, not a liturgical day, and it competes for nothing
+  why: a Mass the Missal prints for a day that another celebration occupies. It is a
+    Mass and not a liturgical day of its own, so it never takes the day
   locus: RG 17; the Missal's own heading at the formulary
 - id: not-classified
   label: not classified here
@@ -930,7 +930,7 @@ mass_choices:
     locus: the Missal's own rubric at the Friday after Passion Sunday
     why: >-
       Where the devotions are held, the Missal permits two festive Masses of the
-      Seven Sorrows. Their texts are printed at pp. 499-501.
+      Seven Sorrows. Their texts stand on pp. 499-501 of the 1962 Missal.
 
 # ---------------------------------------------------------------------------
 # Decision three. What becomes of the day that lost.
@@ -1115,7 +1115,7 @@ commemoration:
       locus: 'RG 110 b-c; Missale Romanum 1962, 30 June, printed pp. 571-572, artifact pp. 652-653, nos. 2923-2924, 2932-2933, 2935-2936'
   order:
     locus: RG 113
-    gloss: The season first, then the table order.
+    gloss: The commemoration of the season comes first, then the others by rank.
   surplus:
     locus: RG 114
   abolished:
@@ -1280,9 +1280,9 @@ orations:
       in principio Missae'}
   prayer_over_the_people:
     locus: RGMR 506
-    what: Added after the last postcommunion in Masses OF the ferias of Lent and Passiontide,
-      the Sacred Triduum excepted; under its own conclusion; said even when three postcommunions
-      have preceded.
+    what: Added after the last Postcommunion in the Masses of the weekdays of Lent
+      and Passiontide, outside the Sacred Triduum, with a conclusion of its own. It
+      is said even when three Postcommunions have gone before.
     applies_when_winner_basis: [row-22-lenten-feria]
   imposed_prayer:
     locus: RGMR 454; RGMR 457 d

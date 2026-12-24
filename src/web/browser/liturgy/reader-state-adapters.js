@@ -243,9 +243,9 @@
       throw new Error('Mass Ordinary frame must be an exact mapping');
     }
     const keys = Object.keys(frame).sort();
-    if (keys.some(function (key) { return ['applicability', 'basis'].indexOf(key) < 0; }) ||
+    if (keys.some(function (key) { return ['applicability', 'basis', 'public_note'].indexOf(key) < 0; }) ||
         !Object.prototype.hasOwnProperty.call(frame, 'applicability')) {
-      throw new Error('present Ordinary frame may carry only applicability and basis');
+      throw new Error('present Ordinary frame may carry only applicability, basis and a public note');
     }
     if (!frame || ['full', 'none', 'unavailable'].indexOf(frame.applicability) < 0) {
       throw new Error('Mass carries an unsupported Ordinary-frame applicability');
@@ -2238,7 +2238,7 @@
       }
       out.push(Contract.unresolvedChoice(
         choice.id || 'authorized-formulary-choice',
-        choice.openBecause || choice.what || 'the source authorizes coequal options',
+        choice.openBecause || choice.what || 'The Missal leaves this choice free.',
         choice.among.map(function (one) { return {
           id: one.key || one.id,
           identity: { id: one.key || one.id }
@@ -2251,7 +2251,7 @@
         !(branch.massChoices || []).length && branch.settled === false && branch.winner === null &&
         candidates.length > 1 && candidates.every(function (row) { return row.state === 'unresolved'; })) {
       const reasons = (branch.unsettled || []).map(function (row) {
-        return [row.what, row.why].filter(Boolean).join(' — ');
+        return [row.what, row.why].filter(Boolean).join('. ');
       }).filter(Boolean);
       if (reasons.length) out.push(Contract.unresolvedChoice(
         'calendar-reading', reasons.join(' '),
@@ -2421,8 +2421,8 @@
     return {
       resolved: resolved,
       formularyGap: {
-        kind: 'source-applicability', title: 'Appointment unverified in this edition',
-        reasons: ['This formulary includes a conditional text from another missal. The sources do not establish when it applies in this edition.'],
+        kind: 'source-applicability', title: 'The use of a text is uncertain',
+        reasons: ['One text of this Mass comes from another missal and is said only at certain times. It is not certain when this missal uses it.'],
         source: source
       },
       coverage: [Contract.coverage('unsupported', 'proper-appointment', null,
@@ -2563,15 +2563,16 @@
         frame.applicability === 'full' || !events.length || !events.every(event =>
           event.kind === 'proper' && event.selected?.kind === 'scripture')) return null;
     const wholeVerseContext = events.some(event => event.selected.references.some(ref => /\d[a-d]\b/.test(ref)));
-    return {kind: 'rite-scripture', targetEdition: edition, basis: frame.basis, wholeVerseContext, withheld: []};
+    const said = mass.ordinary_frame && mass.ordinary_frame.public_note;
+    return {kind: 'rite-scripture', targetEdition: edition, basis: said || frame.basis, wholeVerseContext, withheld: []};
   }
 
   function unavailableFormularyText(mass, frame, events) {
     const status = massTextStatus(mass);
     if (events.length || status?.scope !== 'missal-formulary' || status.state !== 'unavailable') return null;
-    return {kind: 'formulary-text', title: 'Text unavailable for this rite',
-      reasons: ['The reader has no local text for this rite in the selected edition.'],
-      ...(frame.basis ? {basis: frame.basis} : {})};
+    return {kind: 'formulary-text', title: 'The texts of this rite are not here',
+      reasons: ['This missal has the rite, but its texts are not on this page yet.'],
+      ...(frame.basis ? {basis: mass.ordinary_frame && mass.ordinary_frame.public_note || frame.basis} : {})};
   }
 
   function unresolvedDayResult(request, calendar, date, branch, choices, restriction) {
@@ -2604,12 +2605,11 @@
         throw new Error('Day branch has no deterministic or explicitly selected formulary');
       }
       result.formularyGap = missingAppointment ? {
-        kind: 'calendar-appointment', title: 'Mass appointment unresolved',
+        kind: 'calendar-appointment', title: 'The Mass of this day is not settled',
         reasons: branch.unsettled.map(row => [row.what, row.why].filter(Boolean).join(': '))
       } : {
-        kind: 'principal-formulary', title: 'Principal Mass formulary unavailable',
-        reasons: ['The calendar identifies ' + branch.winner.name +
-          ' but provides no principal Mass formulary for this date.']
+        kind: 'principal-formulary', title: 'The Mass of this day is not here',
+        reasons: ['The day is ' + branch.winner.name + ', but its Mass is not here yet.']
       };
     }
     return result;

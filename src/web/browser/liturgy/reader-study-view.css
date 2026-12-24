@@ -111,18 +111,7 @@
   color: var(--instrument-accent);
   text-underline-offset: 0.16em;
 }
-.reader-instrument .reader-document .study-record { margin-top: 0.4rem; }
-.reader-instrument .reader-document .study-record-summary {
-  width: fit-content;
-  padding-block: 0.25rem;
-  color: var(--instrument-soft);
-  font: 500 0.8rem/1.4 var(--instrument-sans);
-  cursor: pointer;
-}
-.reader-instrument .reader-document .study-record-summary:hover { color: var(--instrument-accent); }
-.reader-instrument .reader-document .study-record[open] > .study-record-summary { margin-bottom: 0.35rem; }
 @media (pointer: coarse) {
-  .reader-instrument .reader-document .study-record-summary,
   .reader-instrument .reader-document .study-event-summary {
     display: flex;
     align-items: center;
@@ -170,10 +159,6 @@
 .reader-instrument .reader-document .study-event-disclosure[open] > .study-event-summary > h3 {
   color: var(--instrument-ink);
 }
-.reader-instrument .reader-document .study-source-link {
-  font-family: var(--instrument-mono);
-  font-size: 0.84em;
-}
 
 .reader-instrument .reader-document .study-calendar,
 .reader-instrument .reader-document .study-coverage,
@@ -201,33 +186,6 @@
   line-height: 1.6;
 }
 
-.reader-instrument .reader-document .study-facts {
-  display: grid;
-  grid-template-columns: minmax(7.5rem, 10rem) minmax(0, 1fr);
-  gap: 0.35rem 1rem;
-  margin: 0;
-}
-
-.reader-instrument .reader-document .study-facts dt,
-.reader-instrument .reader-document .study-facts dd {
-  min-width: 0;
-  margin: 0;
-  padding-block: 0.3rem;
-  border-bottom: 1px solid color-mix(in srgb, var(--instrument-line) 55%, transparent);
-}
-
-.reader-instrument .reader-document .study-facts dt {
-  color: var(--instrument-faint);
-  font: 600 0.76rem/1.5 var(--instrument-sans);
-}
-
-.reader-instrument .reader-document .study-facts dd {
-  color: var(--instrument-ink);
-  font: 400 0.9rem/1.5 var(--instrument-sans);
-  overflow-wrap: anywhere;
-}
-
-.reader-instrument .reader-document .study-coverage-row + .study-coverage-row,
 .reader-instrument .reader-document .study-choice + .study-choice {
   margin-top: 1rem;
 }
@@ -242,20 +200,6 @@
   .reader-instrument[data-reader-mode="study"] .reader-document {
     width: 100%;
     padding-inline: max(1.25rem, var(--reader-safe-left)) max(1.25rem, var(--reader-safe-right));
-  }
-}
-
-@media (max-width: 32rem) {
-  .reader-instrument .reader-document .study-facts {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 0;
-  }
-  .reader-instrument .reader-document .study-facts dt {
-    border-bottom: 0;
-    padding-bottom: 0;
-  }
-  .reader-instrument .reader-document .study-facts dd {
-    padding-top: 0;
   }
 }
 
@@ -279,7 +223,6 @@
     margin-bottom: 0.18in;
     break-inside: auto;
   }
-  .reader-instrument .reader-document .study-coverage-row,
   .reader-instrument .reader-document .study-event {
     break-inside: avoid;
   }
@@ -287,32 +230,16 @@
   .reader-instrument .reader-document .study-event h3 {
     break-after: avoid;
   }
-  .reader-instrument .reader-document .study-facts {
-    grid-template-columns: 1.2in minmax(0, 1fr);
-  }
   .reader-instrument .reader-document .study-sentence {
     margin-bottom: 0.03in;
     font-size: 9.5pt;
     line-height: 1.35;
     break-before: avoid-page;
   }
-  .reader-instrument .reader-document .study-record { margin-top: 0.04in; }
-  .reader-instrument .reader-document .study-record-summary {
-    min-height: 0;
-    padding-block: 0;
-    font-size: 8.5pt;
-    break-after: avoid-page;
-  }
-  .reader-instrument .reader-document .study-record .study-facts dt,
-  .reader-instrument .reader-document .study-record .study-facts dd { font-size: 8.5pt; }
   /* A note belongs to the text above it. One too tall to travel whole breaks
      inside its record, never between the text and its first sentence. */
   .reader-instrument .reader-document .proper > .study-event {
     break-before: avoid-page;
     break-inside: auto;
-  }
-  .reader-instrument .reader-document .study-facts dt,
-  .reader-instrument .reader-document .study-facts dd {
-    border-bottom-color: #999;
   }
 }

@@ -217,7 +217,7 @@
           return element.translations.map(function (row) { return T.languageName(row.lang); });
         }));
         limits.push((unheld.length === 1 ? '1 heading or rubric' : unheld.length + ' headings and rubrics') +
-          ', held here only in ' + Array.from(held).join(' and ') + '.');
+          ', which we have only in ' + Array.from(held).join(' and ') + '.');
       }
       if (limits.length) {
         const list = T.el('ul');

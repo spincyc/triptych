@@ -451,7 +451,7 @@ body:has(.reader-instrument) > .site-footer,
     .text-side-meta {
     display: none;
   }
-  /* Visually hide routine "Composed text — not scripture" stamps in Read & Missal
+  /* Visually hide routine "Prayer" stamps in Read & Missal
      while keeping exact DOM text for assistive technology and semantic checks. */
   .reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]) .reader-document .proper .composed-label,
   .reader-instrument .reader-document .proper .text-side[data-text-availability="held"] .composed-label {

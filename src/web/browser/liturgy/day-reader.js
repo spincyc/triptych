@@ -307,11 +307,11 @@
 
   function outcomeMetadata(mode, outcomeClass) {
     const labels = {
-      loading: 'selection loading',
-      invalid: 'explicit state rejected',
-      deferred: 'valid state deferred',
-      unresolved: 'valid state unresolved',
-      unrenderable: 'valid selection unrenderable'
+      loading: 'loading',
+      invalid: 'this link cannot be opened',
+      deferred: 'not ready yet',
+      unresolved: 'not settled',
+      unrenderable: 'cannot be shown'
     };
     return ['Day', modeLabel(mode), labels[outcomeClass] || outcomeClass]
       .filter(Boolean).join(' · ');
@@ -605,19 +605,20 @@
     detailsBody.replaceChildren();
     if (runtime.outcome === 'loading') {
       detailsBody.appendChild(T.el('p', 'surface-note',
-        'The current selection is still loading. Details will follow the committed result.'));
+        'The page is still loading.'));
       return;
     }
     const state = runtime.normalized && runtime.normalized.state;
     if (runtime.compareView) {
-      DayCompare.populateDetails({ body: detailsBody, view: runtime.compareView, T: T });
+      DayCompare.populateDetails({ body: detailsBody, view: runtime.compareView, T: T,
+        longDate: function (iso) { return longDate(iso, Model.weekdayOf(iso)); } });
       runtime.detailsLoaded = true;
       window.dayReaderDebug.detailsBuilds += 1;
       return;
     }
     if (!state) {
       detailsBody.appendChild(T.el('p', 'surface-note',
-        'No validated selection is available for the current ' + runtime.outcome + ' outcome.'));
+        'No Mass is open.'));
       if (window.dayReaderDebug.error && window.dayReaderDebug.error.length) {
         const errors = T.el('ul');
         window.dayReaderDebug.error.forEach(function (error) {
@@ -635,30 +636,30 @@
       return row.result;
     }).find(Boolean) || null;
     const recension = recensionFor(firstResult);
+    const mass = resultMass(runtime.result);
+    const forms = mass && mass.forms || [];
+    const form = forms.length > 1 && forms.find(function (row) {
+      return row.id === (state.form || runtime.result.resolved.form);
+    });
     const selection = T.el('section', 'details-section');
-    selection.appendChild(T.el('h3', null, 'Selection'));
+    selection.appendChild(T.el('h3', null, 'On this page'));
     selection.appendChild(definitionList([
-      ['Date', state.civilDate],
+      ['Date', longDate(state.civilDate, Model.weekdayOf(state.civilDate))],
       ['Missal', T.missalLabel(missal)],
-      ['Missal qualification', missal && missal.qualification],
+      ['About this missal', missal && missal.qualification],
       ['Region', window.TriptychSourceChoiceControls.regionWords(T, runtime.branch && runtime.branch.option)],
       ['Scripture', bible && bible.label || state.bible.id],
       ['Prayers', humanLanguage(state.languages.orations)],
       ['Mode', modeLabel(runtime.mode)],
-      ['Ordinary', state.options.ordinary
+      ['Order of Mass', state.options.ordinary
         ? humanLanguage(state.languages.ordinary || 'en') : null],
-      ['Chosen in the Ordinary', state.options.ordinary
+      ['Chosen in the Order of Mass', state.options.ordinary
         ? selectedOrdinaryOptionLabel(state, runtime.ordinary,
           runtime.branches.map(function (row) { return row.result; })) : null],
-      ['Mass', runtime.result && runtime.result.resolved && runtime.result.resolved.formulary],
-      ['Mass form', state.form ||
-        (runtime.result && runtime.result.resolved && runtime.result.resolved.form)],
-      ['Historical boundary — stands before', recension && recension.boundaryLabel],
-      ['Recension coverage', recension && recension.coverage],
-      ['Proper recension basis', recension && recension.coverageBasis],
-      ['Proper text source', recension && recension.textSource],
-      ['Inheritance basis', recension && recension.inheritanceBasis],
-      ['Text coverage', withRecensionNotice(firstResult, runtime.branches.map(function (row) {
+      ['Mass', mass && T.titleText(mass)],
+      ['Form', form && window.TriptychSourceChoiceControls.dayFormLabel(form)],
+      ['Texts taken from', recension && recension.textSource],
+      ['Texts', withRecensionNotice(firstResult, runtime.branches.map(function (row) {
         return row.result && coverageMessage(row.result, true);
       }).filter(Boolean).join(' '))]
     ]));
@@ -673,11 +674,11 @@
         ['Celebration', winner && window.TriptychReaderPlace.displayName(winner.name)],
         ['Rank', winner && (winner.rank || winner.grade || winner.class)],
         ['Vestments', runtime.colour && window.TriptychReaderPlace.colourText(runtime.colour)],
-        ['Rule for the vestments', runtime.colour && runtime.colour.rule],
+        ['Rule for the vestments', runtime.colour && T.rulePlace(runtime.colour.rule)],
         ['Season', (function (season) { return season && T.titleCase(season); })(
           runtime.branch && runtime.branch.season !== undefined
             ? runtime.branch.season : runtime.derived && runtime.derived.season)],
-        ['Standing', runtime.result.resolved && runtime.result.resolved.standing]
+        ['This Mass', window.TriptychSourceChoiceControls.dayStanding[runtime.result.resolved.standing]]
       ]));
       detailsBody.appendChild(calendar);
     }
@@ -695,7 +696,7 @@
       const messages = {
         deferred: 'This selection is kept, but not shown yet.',
         unresolved: [selected, open].filter(Boolean).join(' '),
-        unrenderable: 'This page cannot be built from the texts held here.'
+        unrenderable: 'This page cannot be shown.'
       };
       outcome.appendChild(T.el('p', 'surface-note', messages[runtime.outcome] || 'This selection is not settled.'));
       detailsBody.appendChild(outcome);
@@ -861,18 +862,19 @@
       return row.state === 'supported' && row.completeness === 'complete';
     }) && !(result.unresolvedChoices || []).length) return null;
     if ((result.unresolvedChoices || []).length) {
-      return 'This Day result contains an unresolved choice. The reader has not selected one silently.';
+      return result.resolved && result.resolved.formulary
+        ? 'This Mass offers a choice. Every text to choose from is shown.' : 'Choose a Mass first.';
     }
     if (rows.some(function (row) { return row.state === 'unavailable'; })) {
-      return 'Some appointed text is unavailable in the selected edition or language; each held portion remains identified.';
+      return 'Some texts of this Mass are not here in this missal or language.';
     }
     if (rows.some(function (row) { return row.state === 'unsupported'; })) {
-      return 'Part of this selection is outside the supported ' + modeLabel(runtime.mode) + ' boundary.';
+      return 'Part of this Mass cannot be shown here yet.';
     }
     if (rows.some(function (row) { return row.completeness === 'partial'; })) {
-      return 'Some appointed text is not held in this repository; the available portions are shown.';
+      return 'Some texts of this Mass are not here yet.';
     }
-    return 'This selection has a material coverage limitation.';
+    return 'Some texts of this Mass may be missing.';
   }
 
   function coverageMessage(result, detail) {
@@ -887,312 +889,155 @@
       .filter(Boolean).join(' ');
   }
 
-  function reasoningParagraph(text, locus) {
-    const paragraph = T.el('p', 'reasoning-note', text || '');
-    if (locus) {
+  function reasoningParagraph(lead, text, locus) {
+    const paragraph = T.el('p', 'reasoning-note');
+    if (lead) paragraph.appendChild(T.titleNode('strong', lead.charAt(0).toUpperCase() + lead.slice(1)));
+    paragraph.appendChild(document.createTextNode(text));
+    const place = T.rulePlace(locus);
+    if (place) {
       paragraph.appendChild(document.createTextNode(' '));
-      paragraph.appendChild(T.el('cite', 'reasoning-locus', locus));
+      paragraph.appendChild(T.el('cite', 'reasoning-locus', '(' + place + ')'));
     }
     return paragraph;
   }
 
-  function reasoningLatin(text) {
-    const paragraph = T.el('p', 'reasoning-latin', text);
-    paragraph.lang = 'la';
-    return paragraph;
+  function reasoningSentence(text) {
+    const said = String(text || '').trim();
+    return said ? ' ' + said.charAt(0).toUpperCase() + said.slice(1) + (/[.!?”)]$/.test(said) ? '' : '.') : '';
   }
 
-  const REASONING_SOURCE_WORDS = Object.freeze({
-    index: 'in the calendar',
-    implied: 'constituted from the season',
-    arrived: 'transferred here'
-  });
-
-  const REASONING_ORDINALS = Object.freeze({ 2: 'Second', 3: 'Third' });
-
-  function reasoningOrdinal(position) {
-    return REASONING_ORDINALS[position] || 'Oration ' + position;
+  function reasoningRank(day) {
+    const label = String(day.basisLabel || '');
+    if (/^Ash Wednesday, /.test(label)) return 'day that ranks above every feast';
+    // A table that names several kinds of day at once does not say which this is.
+    const said = day.grade || / or /.test(label) && window.TriptychSourceChoiceControls.dayRank(day);
+    return said ? said.charAt(0).toLowerCase() + said.slice(1) : label.replace(/^(?:an?|the) /, '');
   }
 
-  function appendOrationRuleReasoning(item, oration, branch) {
-    if (oration.members) {
-      item.appendChild(reasoningParagraph(oration.members.map(function (member) {
-        return T.titleOf(member.of_name).text;
-      }).join(' and ') + ': two inseparable prayers count as one.', oration.group_locus));
+  /** The day's own rank, and the Mass it takes where it has none. */
+  function reasoningWinner(winner, rubrics) {
+    const rank = reasoningRank(winner);
+    // The Office of Our Lady on Saturday is its own rank.
+    const kind = rank && !String(winner.name).toLowerCase().endsWith(rank.toLowerCase()) ? ' Its rank: ' + rank + '.' : '';
+    const rows = [reasoningParagraph(winner.name, ' has this day.' + kind +
+      (winner.arrivedFrom ? ' It was moved here from ' +
+        longDate(winner.arrivedFrom, Model.weekdayOf(winner.arrivedFrom)) + '.' : '') +
+      (winner.optional ? ' It is optional: the day below it may be kept instead.' : ''), winner.locus)];
+    if (winner.territorial) rows.push(reasoningParagraph(null,
+      window.TriptychSourceChoiceControls.regionWords(T, winner.territorial) + '.'));
+    const taken = winner.formulary;
+    if (taken && taken.kind === 'borrowed') {
+      const rule = taken.rule || {};
+      // The 1960 rubric (RGMR) governs the 1962 Missal only.
+      const said = rubrics.calendar === 'roman-1962' ? String(rule.rule || '') : '';
+      const page = /provided otherwise.*?printed (p\. \d+)/.exec(said);
+      rows.push(reasoningParagraph(null, 'This weekday has no Mass of its own and takes another: ' +
+        T.titleText(taken.name) + '.', page ? 'RGMR 299; Roman Missal 1962, ' + page[1]
+          : (/^RGMR \d+/.exec(said) || [''])[0]));
+    } else if (taken && taken.kind === 'own' && taken.printed) {
+      rows.push(reasoningParagraph(null, 'The Missal has several Masses of Our Lady for Saturdays. ' +
+        'This is the one headed “' + taken.printed + '”.', taken.locus));
     }
-    if (oration.why) item.appendChild(reasoningParagraph(oration.why, oration.locus));
-    if (oration.conclusion) {
-      item.appendChild(reasoningParagraph('Said under ' + oration.conclusion + '.'));
+    return rows;
+  }
+
+  /** Another day on the same date, and what became of it. */
+  function reasoningOther(candidate, lost, branch) {
+    const winner = branch.winner;
+    const name = T.titleOf(candidate.name).text;
+    const entry = /^comm/i.test(name) || /commemoration/.test(candidate.basisLabel || '');
+    const rank = reasoningRank(candidate);
+    const lower = winner && Number.isInteger(candidate.row) && Number.isInteger(winner.row) && candidate.row > winner.row;
+    const falls = (entry || !rank ? '' : ' (' + rank + ')') + ' falls on the same day' + (lower ? ', but ranks lower' : '');
+    if (!lost || !lost.disposition) {
+      return reasoningParagraph(candidate.name, ' is on the same date' +
+        (candidate.basisLabel ? ': ' + candidate.basisLabel : '') + '.', candidate.locus);
     }
-    if (oration.alternative) {
-      item.appendChild(reasoningParagraph(
-        'The collect of ' + T.titleOf(oration.alternative.of_name).text +
-        ' may be said in its place: ' + oration.alternative.what,
-        oration.alternative.locus));
-    }
-    if (oration.private_only) item.appendChild(reasoningParagraph(oration.private_only));
+    const oration = (branch.orations && (branch.orations.all || branch.orations.low_mass) || []).find(function (one) {
+      return one.of === candidate.id || one.of === candidate.key && Boolean(candidate.key);
+    });
     const sung = branch.orations && branch.orations.sung_non_conventual;
-    if (!oration.private_only && branch.sungDiffers && sung && !sung.some(function (one) { return one.of === oration.of; })) {
-      item.appendChild(reasoningParagraph(
-        'Not said at a sung Mass that is not the conventual Mass.'));
-    }
+    const texts = {
+      commemorated: (entry ? ' is commemorated today' : falls + (lower ? ', and' : ' and') + ' is commemorated') +
+        '. Its prayers follow those of the Mass.' +
+        (oration && oration.private_only ? reasoningSentence(oration.private_only)
+          : oration && branch.sungDiffers && sung && !sung.some(function (one) { return one.of === oration.of; })
+            ? ' At a sung Mass that is not the conventual Mass they are left out.' : ''),
+      attached: falls + '. Its prayer is joined to that of the feast, and the two count as one.',
+
+      transferred: falls + '. ' + (lost.destination
+        ? 'It is kept on ' + longDate(lost.destination, Model.weekdayOf(lost.destination)) + ' instead.'
+        : 'It is moved to another day, which this page does not work out.')
+    };
+    return reasoningParagraph(candidate.name, texts[lost.disposition] ||
+      falls + '.' + reasoningSentence(lost.why), lost.locus || candidate.locus);
   }
 
-  function appendProperReasoning(body, branch, rubrics, structure, result) {
-    const series = branch.orations && (branch.orations.all || branch.orations.low_mass) || [];
-    const subordinate = series.filter(function (row) { return row.position > 1 || row.members; });
-    if (!subordinate.length) return;
-    const slots = [];
-    if (series[0] && series[0].label) {
-      slots.push({ slot: series[0].label, what: null, locus: null });
-    }
-    ((rubrics.orations || {}).tracked_by || []).forEach(function (row) {
-      if (row && row.slot) slots.push(row);
-    });
-    if (!slots.length) return;
-    const mass = (structure.masses || []).find(function (row) {
-      return result && result.resolved && row.key === result.resolved.formulary;
-    });
-    const heldNames = new Set(mass && !T.massIsUncompiled(mass)
-      ? (mass.propers || []).filter(function (row) { return !T.isPlaceholder(row); })
-        .map(function (row) { return row.name; }) : []);
-    let applicableSlots = slots.filter(function (slot) { return heldNames.has(slot.slot); });
-    const withoutHeldSlot = applicableSlots.length === 0;
-    body.appendChild(T.el('h3', null, 'Appointed commemorations'));
-    if (withoutHeldSlot) {
-      body.appendChild(reasoningParagraph(
-        'This corpus carries no oration slot for the day’s own Mass, so the reader ' +
-        'cannot say which Proper each follows. They are appointed, not absent.'));
-      const list = T.el('ul', 'reasoning-list');
-      subordinate.forEach(function (oration) {
-        const item = T.el('li');
-        item.appendChild(T.el('strong', null,
-          reasoningOrdinal(oration.position) + ' oration of ' + T.titleOf(oration.of_name).text));
-        if (oration.kind) item.appendChild(document.createTextNode(' — ' + oration.kind + '.'));
-        const orationMass = (structure.masses || []).find(function (row) {
-          return row.key === (oration.source_key || oration.of);
-        });
-        const namedSlot = String(oration.label || '').replace(
-          /^(?:second|third|oration \d+)\s+/i, '');
-        const sourceSlot = namedSlot || series[0] && series[0].label || 'Collect';
-        const matching = orationMass && (orationMass.propers || []).find(function (row) {
-          return String(row.name).toLowerCase() === String(sourceSlot).toLowerCase() ||
-            String(row.name).toLowerCase() === 'collect';
-        });
-        if (matching && matching.incipit) item.appendChild(reasoningLatin(matching.incipit));
-        appendOrationRuleReasoning(item, oration, branch);
-        list.appendChild(item);
-      });
-      body.appendChild(list);
-      return;
-    }
-    applicableSlots.forEach(function (slot) {
-      body.appendChild(T.el('h4', null, 'What follows the ' + String(slot.slot).toLowerCase()));
-      if (slot.what) body.appendChild(reasoningParagraph(slot.what, slot.locus));
-      const list = T.el('ul', 'reasoning-list');
-      subordinate.forEach(function (oration) {
-        const item = T.el('li');
-        item.appendChild(T.el('strong', null,
-          reasoningOrdinal(oration.position) + ' ' + String(slot.slot).toLowerCase() +
-          ' of ' + T.titleOf(oration.of_name).text));
-        if (oration.kind) item.appendChild(document.createTextNode(' — ' + oration.kind + '.'));
-        const orationMass = (structure.masses || []).find(function (row) {
-          return row.key === (oration.source_key || oration.of);
-        });
-        const matching = orationMass && (orationMass.propers || []).find(function (row) {
-          return row.name === slot.slot;
-        });
-        if (matching && matching.incipit) {
-          item.appendChild(reasoningLatin(matching.incipit));
-        } else if (orationMass && !T.massIsUncompiled(orationMass)) {
-          item.appendChild(reasoningParagraph(
-            'Its ' + String(slot.slot).toLowerCase() + ' is appointed and is not transcribed here.'));
-        }
-        appendOrationRuleReasoning(item, oration, branch);
-        list.appendChild(item);
-      });
-      body.appendChild(list);
-    });
+  /** The days left out for one and the same reason, in one sentence. */
+  function reasoningOmitted(days) {
+    const paragraph = reasoningParagraph(null, 'Left out today: ' + days.map(function (day) {
+      const name = T.titleText(day.candidate.name);
+      const rank = /^comm/i.test(name) || /commemoration/.test(day.candidate.basisLabel || '') ? '' : reasoningRank(day.candidate);
+      return name + (rank ? ' (' + rank + ')' : '');
+    }).join('; ') + '.' + reasoningSentence(days[0].lost.why), days[0].lost.locus);
+    return paragraph;
   }
 
-  function appendOrdinaryReasoning(body, result, ordinary) {
-    if (!ordinary || !result) return;
-    const placements = (result.events || []).filter(function (event) {
-      return event.kind === 'proper' && event.seat && event.seat.locus;
-    });
-    if (placements.length) {
-      body.appendChild(T.el('h3', null, 'Placement in the Ordinary'));
-      const list = T.el('ul', 'reasoning-list');
-      placements.forEach(function (event) {
-        const item = T.el('li');
-        item.appendChild(T.el('strong', null, event.editionSlotLabel || event.id));
-        item.appendChild(reasoningParagraph('Seated here by ' + event.seat.locus + '.'));
-        list.appendChild(item);
-      });
-      body.appendChild(list);
-    }
-    if (ordinary.derived_from || ordinary.slots_derived_from) {
-      const notes = T.el('details', 'edition-transcription-notes');
-      notes.appendChild(T.el('summary', null, 'Ordinary resolution — edition & transcription notes'));
-      if (ordinary.derived_from) notes.appendChild(reasoningParagraph(ordinary.derived_from));
-      if (ordinary.slots_derived_from) {
-        notes.appendChild(reasoningParagraph(ordinary.slots_derived_from));
-      }
-      body.appendChild(notes);
-    }
-    const shownElements = new Set((result.events || []).filter(function (event) {
-      return event.kind === 'ordinary-element' || event.kind === 'ordinary_element';
-    }).map(function (event) {
-      return event.id.replace(/^ordinary-element\//, '');
-    }));
-    const notes = [];
-    (ordinary.sections || []).forEach(function (section) {
-      (section.elements || []).forEach(function (element) {
-        if (element.note && shownElements.has(element.key)) notes.push(element);
-      });
-    });
-    if (notes.length) {
-      body.appendChild(T.el('h3', null, 'Ordinary source notes'));
-      const list = T.el('ul', 'reasoning-list');
-      notes.forEach(function (element) {
-        const item = T.el('li');
-        item.dataset.reasoningOrdinaryElement = element.key;
-        item.appendChild(T.el('strong', null, element.name || element.key));
-        item.appendChild(reasoningParagraph(element.note));
-        list.appendChild(item);
-      });
-      body.appendChild(list);
-    }
-  }
-
-  function reasoningApparatus(branch, rubrics, structure, result, ordinary) {
+  /** Why this Mass and not another, what is commemorated, and where the rule stands. */
+  function reasoningApparatus(branch, rubrics) {
     const apparatus = document.createElement('details');
     apparatus.className = 'day-reasoning';
     apparatus.dataset.reasoningBranch = branch.option || 'universal';
     apparatus.appendChild(T.el('summary', null, 'Why this Mass'));
     const body = T.el('div', 'day-reasoning-body');
-    const winner = branch.winner;
+    const candidates = branch.candidates || [];
+    const open = (branch.unsettled || [])[0];
+    const winner = branch.winner ||
+      open && open.scope === 'oration-owner' && candidates.length === 1 && candidates[0] || null;
     if (winner) {
-      const lead = T.el('p', 'reasoning-lead');
-      lead.appendChild(T.titleNode('strong', winner.name));
-      lead.appendChild(document.createTextNode(winner.row !== null && winner.row !== undefined
-        ? (winner.optional ? ' stands highest at ' : ' takes the day at ') +
-          Model.placeWord(rubrics) + ' ' + winner.row +
-          (winner.class && !winner.grade ? ', class ' + winner.class : '') + '.'
-        : ' takes the day.'));
-      body.appendChild(lead);
-      if (winner.rowLabel) body.appendChild(reasoningParagraph(winner.rowLabel, winner.locus));
-      if (winner.why && winner.why !== winner.rowLabel) {
-        body.appendChild(reasoningParagraph(winner.why, winner.locus));
-      }
-      if (winner.source) {
-        body.appendChild(reasoningParagraph(
-          REASONING_SOURCE_WORDS[winner.source] || winner.source));
-      }
-      if (winner.optional) {
-        body.appendChild(reasoningParagraph(
-          'It is optional; the day below it may be kept instead.', winner.locus));
-      }
-      if (winner.territorial) {
-        body.appendChild(reasoningParagraph(
-          window.TriptychSourceChoiceControls.regionWords(T, winner.territorial) + '.'));
-      }
-      if (winner.formulary && winner.formulary.kind === 'own') {
-        if (winner.formulary.why) {
-          body.appendChild(reasoningParagraph(winner.formulary.why, winner.formulary.locus));
-        }
-        if (winner.formulary.latin) body.appendChild(reasoningLatin(winner.formulary.latin));
-        if (winner.formulary.printed) {
-          body.appendChild(reasoningParagraph(
-            'The Missal prints it under the heading “' + winner.formulary.printed + '”.'));
-        }
-        if (winner.formulary.note) body.appendChild(reasoningParagraph(winner.formulary.note));
-      } else if (winner.formulary && winner.formulary.kind === 'borrowed') {
-        body.appendChild(reasoningParagraph(
-          'This day takes ' + T.titleText(winner.formulary.name) + '.',
-          winner.formulary.rule && winner.formulary.rule.locus));
-        if (winner.formulary.rule && winner.formulary.rule.rule) {
-          body.appendChild(reasoningParagraph(winner.formulary.rule.rule));
-        }
-      }
+      const placed = candidates.find(function (one) { return one.id === winner.id; });
+      reasoningWinner(Object.assign({}, winner, placed && placed.arrivedFrom ? {arrivedFrom: placed.arrivedFrom} : null), rubrics)
+        .forEach(function (row) { body.appendChild(row); });
+      if (!branch.winner) body.appendChild(reasoningParagraph(null, reasoningSentence(open.why).trim(), open.locus));
     } else if (branch.choice) {
-      body.appendChild(reasoningParagraph(
-        branch.choice.what + ': ' + (branch.choice.among || []).map(function (row) {
-          return T.titleText(row.name);
-        }).join('; '), branch.choice.locus));
+      body.appendChild(reasoningParagraph(null, reasoningSentence(branch.choice.what).trim() + ' Here: ' +
+        (branch.choice.among || []).map(function (row) { return T.titleText(row.name); }).join('; ') + '.',
+      branch.choice.locus));
     }
-
-    const others = (branch.candidates || []).filter(function (candidate) {
-      return !winner || candidate.id !== winner.id;
+    // An ordinary weekday under a feast is not a second celebration.
+    const losers = branch.losers || [];
+    const omitted = new Map();
+    candidates.forEach(function (candidate) {
+      if (winner && candidate.id === winner.id ||
+          branch.choice && (branch.choice.among || []).some(function (row) { return row.key && row.key === candidate.key; })) return;
+      const lost = losers.find(function (row) { return row.id === candidate.id; });
+      const gone = lost && lost.disposition === 'omitted';
+      if (candidate.source === 'implied' && (!lost || gone) || gone && /weekday/.test(candidate.nature)) return;
+      if (!gone) { body.appendChild(reasoningOther(candidate, lost, branch)); return; }
+      const reason = lost.why + '\n' + (lost.locus || '');
+      omitted.set(reason, (omitted.get(reason) || []).concat({candidate: candidate, lost: lost}));
     });
-    if (others.length) {
-      body.appendChild(T.el('h3', null, 'Also on this date'));
-      const list = T.el('ul', 'reasoning-list');
-      others.forEach(function (candidate) {
-        const loser = (branch.losers || []).find(function (row) {
-          return row.id === candidate.id;
-        });
-        const item = T.el('li');
-        item.appendChild(T.titleNode('strong', candidate.name));
-        if (loser && loser.disposition) {
-          item.appendChild(document.createTextNode(' — ' + loser.disposition + '.'));
-        }
-        item.appendChild(reasoningParagraph(
-          loser && loser.why || candidate.why,
-          loser && loser.locus || candidate.locus
-        ));
-        if (loser && loser.destination) {
-          item.appendChild(reasoningParagraph(
-            'Kept on ' + longDate(loser.destination, Model.weekdayOf(loser.destination)) + '.'));
-        }
-        if (loser && loser.destinationNotComputed) {
-          item.appendChild(reasoningParagraph(
-            'This reader does not compute where it goes. ' + loser.destinationNotComputed));
-        }
-        list.appendChild(item);
-      });
-      body.appendChild(list);
-    }
-    const ceiling = branch.ceilings && branch.ceilings.low_mass;
-    if (ceiling) {
-      body.appendChild(reasoningParagraph(ceiling.what ||
-        ('This day admits ' + ceiling.max + ' commemoration' +
-          (ceiling.max === 1 ? '' : 's') + '.'), ceiling.locus));
-    }
-    const category = rubrics.mass_category || {};
-    if (category.assumed) {
-      body.appendChild(reasoningParagraph(
-        'This result assumes ' + category.assumed +
-        '; it does not test whether a votive, ritual, requiem or festive Mass is admitted.',
-        category.locus));
+    omitted.forEach(function (days) { body.appendChild(reasoningOmitted(days)); });
+    const seasonal = (branch.orations && branch.orations.low_mass || []).filter(function (one) {
+      return one.kind === 'seasonal prayer';
+    });
+    if (seasonal.length) {
+      body.appendChild(reasoningParagraph(null, 'The Missal adds the prayers of the season to a day of this rank: ' +
+        seasonal.map(function (one) {
+          return T.titleOf(one.of_name).text + (one.private_only ? ' (' + one.private_only.replace(/\.$/, '') + ')' : '');
+        }).join('; ') + '.', seasonal[0].locus));
     }
     (branch.extras || []).forEach(function (extra) {
-      body.appendChild(reasoningParagraph(extra.slot + ': ' + extra.what, extra.locus));
-    });
-    (branch.remarks || []).forEach(function (remark) {
-      body.appendChild(reasoningParagraph(remark.what, remark.locus));
+      body.appendChild(reasoningParagraph(null, extra.slot + '.' + reasoningSentence(extra.what), extra.locus));
     });
     (branch.massChoices || []).forEach(function (choice) {
-      body.appendChild(T.el('h3', null, choice.label || 'Source-defined Mass choice'));
-      body.appendChild(reasoningParagraph(choice.why || choice.what, choice.locus));
-      if (choice.latin) body.appendChild(reasoningLatin(choice.latin));
-      if (choice.openBecause) body.appendChild(reasoningParagraph(choice.openBecause));
-      if ((choice.among || []).length) {
-        const options = T.el('ul', 'reasoning-list');
-        choice.among.forEach(function (option) {
-          const item = T.el('li');
-          item.appendChild(T.el('strong', null, option.label || option.name || option.id));
-          if (choice.preferred === option.id) {
-            item.appendChild(document.createTextNode(' — ordinarily said.'));
-          }
-          item.appendChild(reasoningParagraph(option.why, option.locus));
-          options.appendChild(item);
-        });
-        body.appendChild(options);
-      }
+      body.appendChild(reasoningParagraph(null, reasoningSentence(choice.label || choice.what).trim() +
+        reasoningSentence(choice.openBecause), choice.locus));
     });
-    appendProperReasoning(body, branch, rubrics, structure, result);
-    appendOrdinaryReasoning(body, result, ordinary);
+    if ((rubrics.mass_category || {}).assumed) {
+      body.appendChild(reasoningParagraph(null, 'Whether another Mass, such as a votive Mass or a Mass for the dead, ' +
+        'may be said today is not worked out here.', rubrics.mass_category.locus));
+    }
     apparatus.appendChild(body);
     return apparatus;
   }
@@ -1629,7 +1474,7 @@
     documentFragment.appendChild(row.fragment);
     if (showWhy) {
       // Asked for, the explanation stands open above the Mass; Study keeps it below.
-      const why = reasoningApparatus(row.branch, assembled.rubrics, assembled.structure, result, runtime.ordinary);
+      const why = reasoningApparatus(row.branch, assembled.rubrics);
       why.open = runtime.mode !== 'study';
       if (why.open) documentFragment.prepend(why);
       else documentFragment.appendChild(why);
@@ -1647,7 +1492,7 @@
     dateLine.textContent = longDate(assembled.derived.date, assembled.derived.weekday);
     const selected = result && result.request.selectedReadableFormulary && result.resolved;
     if (selected && selected.standing && ['said', 'option'].indexOf(selected.standing) < 0) {
-      dateLine.textContent += ' · ' + T.titleCase(selected.standing);
+      dateLine.textContent += ' · ' + (window.TriptychSourceChoiceControls.dayStanding[selected.standing] || T.titleCase(selected.standing));
     }
     const colour = dayColour(row, selected, assembled);
     runtime.colour = colour || null;
@@ -2493,7 +2338,7 @@
         outcomeClass: 'unrenderable',
         preserveSelection: Boolean(runtime.normalized),
         load: error,
-        explanation: 'The requested mode is valid, but the reader could not obtain a required production resource and did not substitute another one.'
+        explanation: 'Part of this page could not be loaded. Nothing else was put in its place.'
       });
     } finally {
       if (serial === runtime.serial) {

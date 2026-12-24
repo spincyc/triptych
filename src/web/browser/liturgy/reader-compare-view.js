@@ -1,8 +1,7 @@
 /* Shared two-side Proper Compare presentation over independently resolved results.
  * Calendar resolution and semantic pairing belong to the adapters and
  * reader-comparison.js. This module only presents their typed result, in plain
- * sentences: a side with no text says why, and the identifiers that support a
- * unit stay in its "Record details".
+ * sentences: a side with no text says why. Identifiers stay in the records.
  */
 'use strict';
 
@@ -228,27 +227,6 @@
         ? T.titleCase(cleaned)
         : cleaned.charAt(0).toUpperCase() + cleaned.slice(1);
     }
-    // Printing opens every `study-event-disclosure`, so paper keeps the record.
-    function record(parent, rows) {
-      if (!rows.length) return;
-      const details = T.el('details', 'compare-record study-event-disclosure');
-      details.appendChild(T.el('summary', 'compare-record-summary', 'Record details'));
-      rows.forEach(function (fact) {
-        const p = T.el('p', 'compare-evidence');
-        const witnessMatch = /^(Witness: )((?:edition|passage)\.[a-z0-9_.-]+)$/i.exec(fact);
-        if (witnessMatch) {
-          p.appendChild(T.el('span', null, witnessMatch[1]));
-          const link = T.el('a', 'study-source-link', witnessMatch[2]);
-          const sourceKey = /^passage\./i.test(witnessMatch[2]) ? 'passage=' : 'edition=';
-          link.href = '../sources/#' + sourceKey + encodeURIComponent(witnessMatch[2]);
-          p.appendChild(link);
-        } else {
-          p.textContent = fact;
-        }
-        details.appendChild(p);
-      });
-      parent.appendChild(details);
-    }
 
     const spoken = input.view.sides[0].result.request && input.view.sides[0].result.request.languages;
     function partName(label) {
@@ -321,7 +299,7 @@
     const fragment = root.document.createDocumentFragment();
     const contents = [];
     const intro = T.el('section', 'compare-intro');
-    intro.appendChild(T.el('h2', null, 'Compare corresponding Propers'));
+    intro.appendChild(T.el('h2', null, 'The same parts of the Mass, side by side'));
     intro.appendChild(T.el('p', null,
       projected.dimension === 'bible-edition'
         ? 'The same passages of this Mass in two Bibles. Each keeps its own verse numbering. Neither is claimed as the wording printed in the Missal or Lectionary.'
@@ -333,19 +311,16 @@
         'Both books are opened at ' + longDate(projected.anchor.civilDate) +
         (projected.anchor.territorialContext === 'universal' ? ', in the calendar kept throughout the Church.'
           : ', as kept in ' + humanSlug(projected.anchor.territorialContext) + '.')));
-      record(intro, ['Date: ' + projected.anchor.civilDate,
-        'Territory: ' + projected.anchor.territorialContext]);
     } else {
       const formularyTitle = sides[0] && sides[0].mass && sides[0].mass.name && T.titleText(sides[0].mass);
       intro.appendChild(T.el('p', 'compare-anchor',
         (formularyTitle || humanSlug(projected.anchor.correspondingFormulary)) +
         ', opened by its name, not by a date.'));
-      record(intro, ['Formulary: ' + projected.anchor.correspondingFormulary]);
     }
     if (projected.dimension === 'bible-edition') sides.forEach(function (side) {
       intro.appendChild(T.el('p', 'compare-evidence',
         'Bible: ' + (side.bible.label || side.bible.id) + ' · ' + side.bible.edition + ' · ' +
-        T.numberingLabel(side.bible) + ' · Rights: ' + side.bible.rights));
+        T.numberingLabel(side.bible) + ' · Rights: ' + T.rightsWords(side.bible.rights)));
     });
     if (['translation-witness', 'bible-edition'].includes(projected.dimension)) {
       const formId = input.view.sides[0].result.resolved.form || 'main';
@@ -354,7 +329,7 @@
       intro.appendChild(T.el('p', 'compare-anchor', 'Edition: ' + T.missalLabel(sides[0].structure) +
         ' · Form: ' + (form && form.name || humanSlug(formId)) + ' · Bible: ' +
         (sides[0].bible.name || sides[0].bible.label || sides[0].bible.id) +
-        ' · Orations: ' + (typeof T.languageName === 'function' ? T.languageName(orationLang) : orationLang)));
+        ' · Prayers: ' + (typeof T.languageName === 'function' ? T.languageName(orationLang) : orationLang)));
     }
     fragment.appendChild(intro);
 
@@ -363,7 +338,7 @@
       calendar.dataset.semanticLocation = 'compare/calendar-result';
       calendar.dataset.semanticEventId = 'compare/calendar-result';
       calendar.tabIndex = -1;
-      calendar.appendChild(T.el('h2', null, 'Calendar results on this date'));
+      calendar.appendChild(T.el('h2', null, 'The day in each calendar'));
       const named = sides.map(function (side) { return String(side.mass.name || '').trim().toLowerCase(); });
       const same = projected.calendars[0].winner === projected.calendars[1].winner &&
         projected.calendars[0].formulary === projected.calendars[1].formulary ||
@@ -381,16 +356,17 @@
           item.appendChild(T.el('p', 'compare-calendar-meta', 'The calendar leaves this day open.'));
         } else if (row.formulary && row.formulary !== row.winner) {
           item.appendChild(T.el('p', 'compare-calendar-meta',
-            'The day itself is ' + humanSlug(row.winner) + ', which takes its texts from this Mass.'));
+            /^implied:.*(?:feria|weekday)/.test(row.winner)
+              ? 'The day itself is a weekday without a Mass of its own. It takes its texts from this Mass.'
+              : 'The day itself is ' + humanSlug(row.winner.replace(/^implied:/, '')) +
+                ', which takes its texts from this Mass.'));
         }
-        record(item, ['Calendar: ' + row.calendar, 'Appointed: ' + (row.winner || 'unresolved'),
-          'Formulary: ' + (row.formulary || 'none')]);
         list.appendChild(item);
       });
       calendar.appendChild(list);
       fragment.appendChild(calendar);
       contents.push({
-        id: 'compare/calendar-result', label: 'Calendar results', element: calendar
+        id: 'compare/calendar-result', label: 'The day in each calendar', element: calendar
       });
     }
 
@@ -424,13 +400,13 @@
         if (projected.dimension === 'bible-edition') {
           column.dataset.bibleEdition = side.bible.id;
           column.appendChild(T.el('p', 'compare-evidence',
-            ((cell.bibleCitations || []).length ? 'Bible rendering · ' : 'Bible context (no citation in this unit) · ') + T.numberingLabel(side.bible) +
+            ((cell.bibleCitations || []).length ? '' : 'No Bible passage in this part · ') + T.numberingLabel(side.bible) +
             (side.bible.psalter ? ' · ' + side.bible.psalter + ' psalter' : '') +
-            ' · ' + T.languageName(side.bible.language) + ' · Rights: ' + side.bible.rights));
+            ' · ' + T.languageName(side.bible.language) + ' · Rights: ' + T.rightsWords(side.bible.rights)));
           const refused = (cell.bibleCitations || []).filter(function (citation) { return citation.state === 'refused'; });
           column.dataset.bibleCitations = !(cell.bibleCitations || []).length ? 'not-scriptural' : refused.length ? 'refused' : 'resolved';
           if (refused.length) column.appendChild(T.el('p', 'compare-status',
-            'Some cited Bible text cannot be rendered in this edition; the precise reason is stated with the passage.'));
+            'Some of the passage cannot be shown from this Bible; the reason stands with it.'));
         }
         if (cell.status === 'choice-open') {
           openTexts(column, cell.event, side, index, unit);
@@ -448,22 +424,6 @@
         } else {
           column.appendChild(T.el('p', 'compare-status',
             silence(T, cell, side, unit, projected.entrance === 'day')));
-        }
-        if (cell.event) {
-          const selected = cell.event.selected;
-          const facts = [
-            cell.event.editionSlotLabel && 'Edition slot: ' + cell.event.editionSlotLabel,
-            selected && selected.language && 'Language: ' + selected.language,
-            side.witness && 'Witness: ' + side.witness.id,
-            side.witness && 'Target relationship: ' + (side.witness.relationships || []).join(', '),
-            side.witness && 'Target collation: ' + (side.witness.collations || []).join(', '),
-            side.witness && 'Publication basis: ' + (side.witness.publication_bases || []).join(', '),
-            selected && selected.reason && 'Availability reason: ' + selected.reason,
-            selected && typeof selected.rights === 'string' && 'Rights: ' + selected.rights,
-            (cell.event.sourceHooks || []).length && 'Source records: ' +
-              cell.event.sourceHooks.map(function (one) { return one.id; }).filter(Boolean).join('; ')
-          ].filter(Boolean);
-          record(column, facts);
         }
         otherTexts(column, cell, side, index, unit);
         pair.appendChild(column);

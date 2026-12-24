@@ -187,7 +187,7 @@ try {
   assert.deepEqual(await evaluate(cdp, `[document.getElementById('reader-compare-alternative').value, document.getElementById('reader-compare-peer-alternative').value]`), ['', '']);
   await choose('#reader-compare-alternative', shorter); await choose('#reader-compare-peer-alternative', shorter); await click('#compare-setup .surface-apply');
   assert.equal(await evaluate(cdp, 'propersReaderDebug.state.requestedMode'), 'read');
-  assert.match(await evaluate(cdp, 'document.getElementById("compare-setup-note").textContent'), /different source reading alternatives/);
+  assert.match(await evaluate(cdp, 'document.getElementById("compare-setup-note").textContent'), /different readings/);
   await choose('#reader-compare-peer-alternative', longer); await click('#compare-setup .surface-apply'); await ready();
   assert.equal(await evaluate(cdp, 'propersReaderDebug.state.comparison.dimension'), 'reading-alternative');
   assert.equal(await evaluate(cdp, 'propersReaderDebug.state.semanticLocation.eventId'), 'compare/proper/gospel');

@@ -447,6 +447,8 @@ TEXT_STATUS_REASON_KINDS = frozenset(
 )
 ORDINARY_FRAME = "ordinary_frame"
 ORDINARY_FRAME_FIELDS = frozenset({"applicability", "basis"})
+# What the page says of the frame, where its basis speaks of the records.
+ORDINARY_FRAME_NOTE = "public_note"
 # What a formulary prints about the Ordinary variables the day takes: "Praefatio,
 # Communicantes et Hanc igitur propria", "Praefatio: De mysterio Pentecostes".
 # Each row names the variable, the option the formulary appoints and the printed
@@ -975,7 +977,7 @@ def check_ordinary_frame(where: str, value: object, problems: list[str]) -> None
     if not isinstance(value, dict):
         problems.append(f"{where}: {ORDINARY_FRAME} must be a mapping")
         return
-    unknown = field_names(set(value) - ORDINARY_FRAME_FIELDS)
+    unknown = field_names(set(value) - ORDINARY_FRAME_FIELDS - {ORDINARY_FRAME_NOTE})
     missing = sorted(ORDINARY_FRAME_FIELDS - set(value))
     if unknown:
         problems.append(
@@ -995,6 +997,11 @@ def check_ordinary_frame(where: str, value: object, problems: list[str]) -> None
     basis = value.get("basis")
     if not isinstance(basis, str) or not basis.strip():
         problems.append(f"{where}: {ORDINARY_FRAME}.basis must be a nonempty string")
+    note = value.get(ORDINARY_FRAME_NOTE, "said")
+    if not isinstance(note, str) or not note.strip():
+        problems.append(
+            f"{where}: {ORDINARY_FRAME}.{ORDINARY_FRAME_NOTE} must be a nonempty string"
+        )
 
 
 def check_cycle_mapping(

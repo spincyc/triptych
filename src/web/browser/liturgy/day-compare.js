@@ -302,7 +302,7 @@
       return unit.sides.some(function (cell) { return cell.status === 'text-unavailable'; });
     });
     input.coverageNotice.textContent = unavailable
-      ? 'Some appointed text is unavailable on a compared side; each unavailable slot is identified below.' : '';
+      ? 'Some texts are not here in one of the two missals. Each is named below.' : '';
     input.coverageNotice.hidden = !unavailable;
     document.title = 'Calendar comparison — Day — Triptych';
     input.refreshDetailsAfterOutcome();
@@ -436,21 +436,19 @@
     selection.appendChild(input.T.el('h3', null, 'Compare selection'));
     selection.appendChild(input.T.el('p', null,
       'Both books are opened at the same date and place, and each follows its own calendar. Sharing a place in the Mass does not mean that the words are the same, or that one text came from the other.'));
-    const plain = function (id) {
-      return id ? input.T.titleCase(String(id).replace(/-/g, ' ')) : 'no celebration the calendar settles';
-    };
+    // The page names the Mass of each book; the view has only its key.
+    const shown = document.querySelectorAll('.compare-calendar-side');
     const list = input.T.el('dl');
-    [['Date', view.anchor.civilDate], ['Territory', view.anchor.territorialContext === 'universal'
-      ? 'The whole Church' : plain(view.anchor.territorialContext)]].forEach(function (row) {
+    [['Date', input.longDate(view.anchor.civilDate)], ['Place', view.anchor.territorialContext === 'universal'
+      ? 'The whole Church' : input.T.titleCase(String(view.anchor.territorialContext).replace(/-/g, ' '))]].forEach(function (row) {
       list.appendChild(input.T.el('dt', null, row[0]));
       list.appendChild(input.T.el('dd', null, row[1]));
     });
-    view.calendarResults.forEach(function (row) {
+    view.calendarResults.forEach(function (row, index) {
       const missal = offered.find(function (one) { return one.id === row.id; });
       list.appendChild(input.T.el('dt', null, missal ? input.T.missalLabel(missal) : row.id));
-      list.appendChild(input.T.el('dd', null,
-        'Keeps ' + plain(row.calendarResult.winner) + (row.resolved.formulary === row.calendarResult.winner ? ''
-          : ', with the texts of ' + plain(row.resolved.formulary))));
+      const name = shown[index] && shown[index].querySelector('.compare-calendar-name');
+      list.appendChild(input.T.el('dd', null, name ? name.textContent : 'No Mass is settled here'));
     });
     selection.appendChild(list);
     body.appendChild(selection);

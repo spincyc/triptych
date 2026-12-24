@@ -19761,6 +19761,9 @@ sections:
           been represented by a specialized frame, so the normal Order of Mass
           is withheld rather than seating those units as though they belonged
           inside it.
+        public_note: >-
+          The blessing of branches, the procession and the Mass of the day are
+          given here in turn. The Order of Mass is not set around them yet.
       notes: 'The Lectionary citations were read at 200 dpi in the page images of the
         Ordo lectionum Missae, editio typica altera 1981, artifact
         internet-archive-scan-pdf-ed4bc14e, at artifact page 80, printed page 26, nn.
@@ -20719,6 +20722,10 @@ sections:
           Order-of-Mass frame cannot represent both exceptional boundaries, and
           a specialized frame has not yet been modeled, so the generic frame is
           withheld while every source row remains in order.
+        public_note: >-
+          The washing of feet comes after the Gospel, and after Communion the
+          Sacrament is carried to the place of repose. The Order of Mass with
+          these changes is not here yet; the texts of the day are.
       notes: 'The Lectionary citations were read at 200 dpi in the page images of the
         Ordo lectionum Missae, editio typica altera 1981, artifact
         internet-archive-scan-pdf-ed4bc14e, at artifact page 83, printed page 29, n. 39.
@@ -20962,6 +20969,10 @@ sections:
           Order-of-Mass inventory explicitly leaves the whole Good Friday
           liturgy unseated, so applying the normal full Order of Mass would
           invent a frame the source does not appoint.
+        public_note: >-
+          Good Friday has no Mass. This is the Celebration of the Lord's
+          Passion: the Liturgy of the Word, the Solemn Intercessions, the
+          Adoration of the Holy Cross and Holy Communion.
       notes: 'The Lectionary citations were read at 200 dpi in the page images of the
         Ordo lectionum Missae, editio typica altera 1981, artifact
         internet-archive-scan-pdf-ed4bc14e, at artifact page 83, printed page 29, n. 40.
@@ -21362,6 +21373,8 @@ sections:
           not this partial branch-sensitive order, so the normal frame is
           withheld until the exceptional rite can be represented without
           invention.
+        public_note: >-
+          The full order of the Vigil is not here yet; only its own texts are.
       notes: 'The Lectionary citations were read at 200 dpi in the page images of the
         Ordo lectionum Missae, editio typica altera 1981, artifact
         internet-archive-scan-pdf-ed4bc14e, at artifact pages 84-85, printed pages
@@ -24791,6 +24804,9 @@ sections:
             with silence, and the unselected Vespers branches remain unmodeled. No normal frame, opening branch or
             complete Vigil formulary is inferred from this excerpt. The Lectionary readings are appointed ad libitum:
             this records the source order, not an obligation to use all four. Reading-omission pathways remain unmodeled.'
+          public_note: >-
+            In the longer form of this Vigil four readings from the Old Testament, each with its
+            prayer, come before the reading from Romans. The full order is not here yet.
         propers:
         - name: Collect (before the readings)
           source: composed
@@ -74451,7 +74467,7 @@ sections:
       kind: sanctoral
       forms:
       - id: first
-        name: First formulary
+        name: First Mass
         ordinary_appointments:
           preface:
             option: dead-i
@@ -74509,7 +74525,7 @@ sections:
               source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gls-9f3b0bff
           notes: "Biblia Clerus, https://www.clerus.org/bibliaclerusonline/en/gls.htm#xp (The Commemoration of All the Faithful Departed (All Souls) / 1 Ant. ad introitum); Prayer after Communion. The separately registered 2002 digital Missal confirms the prayer at artifact page 515. Correspondence with the 2008 reprint remains unverified."
       - id: second
-        name: Second formulary
+        name: Second Mass
         ordinary_appointments:
           preface:
             option: dead-i
@@ -74566,7 +74582,7 @@ sections:
               source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gls-9f3b0bff
           notes: "Biblia Clerus, https://www.clerus.org/bibliaclerusonline/en/gls.htm#cj0 (The Commemoration of All the Faithful Departed (All Souls) / 2 Ant. ad introitum); Prayer after Communion. The separately registered 2002 digital Missal confirms the prayer at artifact page 515. Correspondence with the 2008 reprint remains unverified."
       - id: third
-        name: Third formulary
+        name: Third Mass
         ordinary_appointments:
           preface:
             option: dead-i
@@ -77762,6 +77778,9 @@ sections:
           The Missal prints these three prayers for weekdays in this week. IGMR
           363 permits their election with the weekday readings. This source
           formulary has no appointed Sunday or independent readings.
+        public_note: >-
+          The Missal prints these three prayers for the weekdays of this week,
+          to be used with the readings of the day.
       propers:
       - name: Collect
         source: "composed"
@@ -77784,6 +77803,9 @@ sections:
           The Missal prints these three prayers for weekdays in this week. IGMR
           363 permits their election with the weekday readings. This source
           formulary has no appointed Sunday or independent readings.
+        public_note: >-
+          The Missal prints these three prayers for the weekdays of this week,
+          to be used with the readings of the day.
       propers:
       - name: Collect
         source: "composed"

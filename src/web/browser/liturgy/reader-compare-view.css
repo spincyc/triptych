@@ -152,23 +152,6 @@
   font: 500 0.75rem/1.45 var(--instrument-sans);
 }
 
-.reader-instrument .reader-document .compare-record { margin-top: 0.5rem; }
-.reader-instrument .reader-document .compare-record-summary {
-  width: fit-content;
-  padding-block: 0.25rem;
-  color: var(--instrument-soft);
-  font: 500 0.8rem/1.4 var(--instrument-sans);
-  cursor: pointer;
-}
-.reader-instrument .reader-document .compare-record-summary:hover { color: var(--instrument-accent); }
-@media (pointer: coarse) {
-  .reader-instrument .reader-document .compare-record-summary {
-    display: flex;
-    align-items: center;
-    min-height: 44px;
-  }
-}
-
 .reader-instrument .reader-document .compare-calendar-results:focus-visible,
 .reader-instrument .reader-document .compare-unit:focus-visible {
   outline: 2px solid var(--instrument-focus);

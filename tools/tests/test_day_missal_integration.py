@@ -31,10 +31,8 @@ class DayMissalIntegrationTests(unittest.TestCase):
         source = text(JS)
         for token in (
             "return runtime.structure && T.recensionContext(",
-            "['Historical boundary — stands before', recension && recension.boundaryLabel]",
-            "['Proper recension basis', recension && recension.coverageBasis]",
-            "['Proper text source', recension && recension.textSource]",
-            "['Inheritance basis', recension && recension.inheritanceBasis]",
+            "return [recension && recension.notice, text]",
+            "['Texts taken from', recension && recension.textSource]",
         ):
             self.assertIn(token, source)
 
@@ -80,9 +78,8 @@ class DayMissalIntegrationTests(unittest.TestCase):
         for token in (
             "validateExplicitVariants", "invalid-explicit-variant",
             "the explicit option is not applicable", "ordinary-lang",
-            "function reasoningApparatus(branch, rubrics, structure, result, ordinary)",
-            "appendProperReasoning(body, branch, rubrics, structure, result)",
-            "appendOrdinaryReasoning(body, result, ordinary)",
+            "function reasoningApparatus(branch, rubrics)",
+            "reasoningApparatus(row.branch, assembled.rubrics)",
             "Boolean(normalized.state.apparatus && normalized.state.apparatus.why)",
             "apparatus.className = 'day-reasoning'", "renderOrdinaryChoice",
             "window.OrdinarySeating.selectionMap", "group.options || []",
@@ -164,7 +161,7 @@ class DayMissalIntegrationTests(unittest.TestCase):
         self.assertIn("function failedBranchDocument(branch, prefix, error)", source)
         self.assertIn("if (branchFailures === rendered.length)", source)
         self.assertIn("throw branchErrors[0]", source)
-        self.assertIn("invalid: 'explicit state rejected'", source)
+        self.assertIn("invalid: 'this link cannot be opened'", source)
         self.assertNotIn("Read candidate limitation", source)
 
     def test_accessible_continuous_and_print_presentation_is_bounded(self) -> None:

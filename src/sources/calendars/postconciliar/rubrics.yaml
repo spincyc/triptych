@@ -81,8 +81,8 @@ precedence:
   stated: true
   locus: NUALC 59
   unresolved_tie: >-
-    No applicable same-place occurrence disposition is established here for this
-    tie. This repository does not choose between them.
+    The table does not order them, and no rule that does is known here, so
+    neither is preferred.
   gloss: >-
     Unice - solely. There is no residual customary precedence, no appeal to the
     dignity of a titular, and no general principle that a solemnity always wins.
@@ -807,17 +807,14 @@ impediment:
   omission:
     locus: NUALC 60
     gloss: >-
-      Everything else that lost is omitted for that year. Not anticipated, not
-      deferred, not commemorated - omitted. Transfer does not reach downwards:
-      nothing below a solemnity is ever moved by the general law.
+      Such a day is neither moved nor commemorated. Only a solemnity is moved.
   reduction:
     locus: NUALC 14; NUALC 59 table 12
     applies_when_loser_basis: [place-10-obligatory-memorial]
     applies_when_winner_basis: [place-9-privileged-weekday]
     only_in_season: [lent]
-    what: An obligatory memorial that falls on a weekday of Lent is not omitted outright
-      but kept as an optional memorial, and in practice survives as the collect IGMR
-      355 a permits.
+    what: An obligatory memorial that falls on a weekday of Lent may be kept as an optional
+      memorial. Its Collect may then take the place of the Collect of the weekday.
 
 # ---------------------------------------------------------------------------
 # The contrast that is the whole point of putting the two missals side by side.
@@ -989,17 +986,18 @@ not_decided_here:
 # below, which now asserts the Mass is offered and never ranked.
 
 unsettled:
-- what: 'the oration owner for an Ordinary Time weekday'
+- what: 'The prayers of a weekday in Ordinary Time'
   when:
     candidate_key_matches: '^ot-\d+-(monday|tuesday|wednesday|thursday|friday|saturday)$'
     candidate_wins: true
   scope: 'oration-owner'
+  # The weekday key carries the ferial Lectionary readings and no orations.
+  # IGMR 363 permits several sources and selects none; a collect owned by the
+  # weekday would assert a choice the source does not make.
   why: >-
-    The explicit weekday key carries the ferial Lectionary readings but no
-    oration owner. IGMR 363 permits the orations of the preceding Sunday, of
-    another Sunday in Ordinary Time, or prayers for various needs; it does not
-    select one of those sources for this date. A synthetic collect owned by the
-    weekday would assert a choice the source does not make.
+    The Missal prints no prayers for this weekday. Those of the Sunday before,
+    of another Sunday in Ordinary Time, or of a Mass for various needs may be
+    said; the rubrics choose none of them.
 - what: two candidates that land on the same place
   why: 'the table orders within several places - and at place 12 it does not order at
     all, because NUALC 14 leaves the choice to the celebrant. Where two candidates tie
