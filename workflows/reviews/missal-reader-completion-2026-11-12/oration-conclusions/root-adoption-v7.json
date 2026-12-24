@@ -1,0 +1,25 @@
+{
+  "schema": "triptych-oration-conclusion-successor-activation/v1",
+  "date": "2026-12-24",
+  "independent_review": "None is claimed. The builder compares every pinned record with v6 and stops at any difference other than the declared file and the places of identical rows.",
+  "authority": {
+    "path": "workflows/reviews/missal-reader-completion-2026-11-12/oration-conclusions/authority-v7.json",
+    "sha256": "9e9cc292e4a0c3ad9d9f507dd06d3fb6ba65eb656928578116ac6b5bbf34be8c",
+    "predecessor": {
+      "path": "workflows/reviews/missal-reader-completion-2026-11-12/oration-conclusions/authority-v6.json",
+      "sha256": "b8ade886ea495177020f0ff9d97c87a7212a3bc113f2dd154c25defe3cb45ea7"
+    }
+  },
+  "editorial_display_authority": {
+    "path": "workflows/reviews/missal-reader-resume-2026-11-12/english-editorial-readings/authority-v5.json",
+    "sha256": "0ee479eb39362bdaecafc69467c40dfc076d818fca240a711398873165d1e639"
+  },
+  "receipt": {
+    "path": "workflows/reviews/missal-source-corrections-2026-12-24/oration-conclusions/v7-successor-receipt.json",
+    "sha256": "c5e70a52311855b857d13fe2890dd721bbbf9f27e578cc7e7717dafd6ecae022"
+  },
+  "limits": [
+    "No prayer, proof, translation or formula changes; v6's scope and execution rules are unchanged.",
+    "The corrected spellings in src/web/browser/liturgy/oration-conclusions.js are generated from the editorial display authority; the publishing gate refuses any other."
+  ]
+}
