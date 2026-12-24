@@ -239,3 +239,77 @@ text was read through silently. It was not spoken aloud or timed.
   edition and the leaf, with provenance; `source-library validate` on the leaf's bindings:
   all passed.
 - No native print, public site, test suite or browser product was run.
+
+## Build-artifacts, iteration 0
+
+- The three source outputs passed the schema check with its owning gates, the content checks
+  of each edition, the artifacts-phase check, `document-types refresh --check`,
+  `source-library validate` on the leaf's 172 bindings, and `check-content-preflight` for the
+  leaf and each edition with provenance. All 14 text anchors were present in a probe
+  conversion.
+- `reviewed = "2026-12-24"` was added to `web-edition.toml` after the declaration was checked
+  against the three outputs. No other accepted file was changed.
+- No native print, public site or test suite was run.
+
+## Install-publication, iteration 0
+
+Recorded 24 December 2026 by `claude-opus-5-6` in a fresh Claude Code harness subagent, at
+reasoning effort `high`, in the same run. No accepted text, evidence record, manifest,
+entrypoint or generation record was changed.
+
+### Completed reviews
+
+| Review | Iterations and dispositions | SHA-256 of the passing result |
+| --- | --- | --- |
+| Research | 0 changes required (4 blocking, 5 advisories, 2 observations); 1 changes required (1 blocking, 2 advisories, 2 observations); 2 pass (6 advisories, 5 observations) | `6524844956d59c3132b03b9653e51f1d5ccaa8d5b4a2b68a4c159bc24cfe89d6` |
+| Study | 0 changes required (4 blocking, 9 advisories, 2 observations); 1 pass (7 advisories, 1 observation) | `7476e289c4314e9a46824a5bfa3ca76abe2911619f495c348f69b298511b9e92` |
+| Synthesis | 0 pass (5 advisories, 2 observations) | `598b1b6339bfc5e8f88fad97900aee043cc5ac296cebc3c931894cf512b95c9c` |
+| Homily | 0 pass (6 advisories, 2 observations) | `0d6522d895558738f0f907a5d536949e7aa5fc5939c3d51db1a5973507272bb6` |
+| Web, canonical study only | 0 pass (5 advisories) | `3122cdc57894cc5886d5d629a7201afb16bf6d975c8790cb72f5dddef0f60edd` |
+
+### Open advisories
+
+None blocks publication and none was repaired here, because the passed reviews are sealed
+over the files concerned. They are for a later revision.
+
+- Research: RES-20 to RES-25. Study: STU-20 to STU-26. Synthesis: SYN-001 to SYN-005.
+  Homily: HOM-001 to HOM-006.
+- Web, all in the study's appendices and references:
+  - WEB-01: the entry for *The Catholic Encyclopedia* omits volume 9, which the date appendix
+    cites.
+  - WEB-02: the abbreviation GIRM is used once before it is expanded.
+  - WEB-03: the entry for Chrysostom on Galatians does not name the published translation
+    quoted.
+  - WEB-04: the date appendix and the References give the Haydock Bible different titles.
+  - WEB-05: the entry for Lapide on Luke 2:19 names no edition.
+
+### Web edition
+
+- A fresh conversion of the study is byte-identical to the reviewed one, SHA-256
+  `0191e97e95f7f69b49b5d66582351104667a2532c889a97c406ada83cbe88473`, as in
+  `research/web-artifact.json`.
+- The derived revision stamp of all three editions is 2026-12-24T10:19:35Z, from committed
+  sources.
+- `web-edition.toml` records the web review as the study reader's inspection. The synthesis
+  and homily conversions have had no review of their own, so those two readers are
+  converter-verified only.
+
+### Release records and catalog
+
+- `make add-publication` created the three release records (study, `-synthesis`, `-homily`),
+  each `alpha` under `perpetual-public-repository-2026`.
+- In `library/novus-ordo-liturgy.md` the Claude cell of the row "Mary, the Holy Mother of
+  God", until now `Planned`, links the three readers for Years A, B and C, and the page has
+  one `claude:` marker for the leaf. No other cell, row or marker changed, and no PDF is
+  linked.
+
+### Checks
+
+- `_proper_study.py check`, publication phase, with the options of the publication gate;
+  `document-library check` for the leaf; `web-edition check --leaf` (three readers, every
+  fidelity audit); `check-web-edition` for the leaf: all passed.
+- `public-alpha check` for the leaf gave no verdict at this stage, because the browser data it
+  reads had not finished building. The publication gate of the run repeats it.
+- Owed to the push that publishes this guide: `make check-sources`, `tools/browser-products
+  record` and `check`, the inventory refreshes, and the deployment gates.
+- No native print, public site or test suite was run.
