@@ -39,7 +39,10 @@ class Element {
     }};
   }
   appendChild(node) { this.children.push(node); node.parentElement = this; return node; }
-  append(...nodes) { nodes.forEach((node) => this.appendChild(node)); }
+  append(...nodes) {
+    nodes.forEach((node) => this.appendChild(typeof node === 'string'
+      ? Object.assign(new Element('#text'), {textContent: node}) : node));
+  }
   get firstChild() { return this.children[0] || null; }
   insertBefore(node, before) {
     const at = before ? this.children.indexOf(before) : this.children.length;
@@ -733,6 +736,52 @@ test('a January weekday has the one name its way of keeping the Epiphany gives i
   assert.equal(nameKept(both, 'epiphany-transferred-to-sunday'), 'Wednesday after the Epiphany');
   assert.equal(nameKept(both, null), both);
   assert.equal(nameKept('The Epiphany of the Lord', 'epiphany-january-6'), 'The Epiphany of the Lord');
+});
+
+const controlsSource = source('source-choice-controls.js');
+test('the note on a moved feast names the settings only where the page follows them', () => {
+  const {context, T} = environment();
+  const saved = {};
+  Object.assign(context, {root: context, Preferences: {read: () => saved, addressWith: () => '#'}});
+  T.nameNode = (name) => context.document.createTextNode(name);
+  ['sameDay', 'nameKept', 'regionNote'].forEach((name) => vm.runInContext(exactFunction(controlsSource, name), context));
+  const options = [{option: 'epiphany-january-6', winner: {name: 'A'}}, {option: 'epiphany-transferred-to-sunday', winner: {name: 'B'}}];
+  const said = (at, setting) => {
+    saved.epiphany = setting;
+    return context.regionNote(T, {derived: {options}, branch: options[at]}).textContent.split('. ')[0];
+  };
+  assert.equal(said(0, 'sunday'), 'This page keeps the Epiphany on 6 January, its day in the general calendar');
+  assert.equal(said(0, 'january-6'), 'This page keeps the Epiphany on 6 January, as in your settings');
+  assert.equal(said(1, 'sunday'), 'This page keeps the Epiphany on Sunday, as in your settings');
+  assert.equal(said(1, undefined), 'This page keeps the Epiphany on Sunday');
+});
+
+test('the Date panel asks for a Mass only where the Mass is open', () => {
+  const {context} = environment();
+  vm.runInContext(exactFunction(controlsSource, 'dateNote'), context);
+  const said = (outcome, open) => context.dateNote({outcome, result: {}, branch: {}}, () => open);
+  assert.match(said('unresolved', {id: 'calendar-formulary'}), /a Mass is still to be chosen/);
+  assert.match(said('unresolved', null), /^This is the calendar of the whole Roman rite/);
+  assert.match(said('ready', null), /^This is the calendar of the whole Roman rite/);
+});
+
+test('this evening follows the address where it names the feast, else the saved setting', () => {
+  const {context} = environment();
+  const saved = {ascension: 'sunday'};
+  const days = {'2026-05-14': ['ascension', 'weekday'], '2026-05-17': ['easter-7', 'ascension']};
+  Object.assign(context, {Adapters: A, Preferences: {read: () => saved}, Model: {
+    shift: (date) => date.slice(0, 8) + (Number(date.slice(8)) + 1),
+    derive: ({date}) => ({date, options: ['ascension-thursday', 'ascension-transferred-to-sunday']
+      .map((option, index) => ({option, winner: {key: days[date][index]}}))})
+  }});
+  vm.runInContext(exactFunction(daySource, 'eveningMass'), context);
+  const vigil = {id: 'vigil', celebrated: {when: 'evening-before'}};
+  const structure = {masses: [{key: 'ascension', forms: [vigil]}, {key: 'easter-7'}, {key: 'weekday'}]};
+  const evening = (date, observance) => context.eveningMass({structure, derived: {date}}, {observance});
+  assert.equal(evening('2026-05-13'), null);
+  assert.equal(evening('2026-05-16').mass.key, 'ascension');
+  assert.equal(evening('2026-05-13', {ascension: 'thursday'}).mass.key, 'ascension');
+  assert.equal(evening('2026-05-16', {ascension: 'thursday'}), null);
 });
 
 test('an Ordinary part answered by its Proper is not listed beside it in Contents', () => {

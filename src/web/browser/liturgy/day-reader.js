@@ -535,7 +535,9 @@
     if (date.slice(0, 4) !== assembled.derived.date.slice(0, 4) ||
         !(assembled.structure.masses || []).some(function (mass) { return (mass.forms || []).some(early); })) return null;
     const next = Model.derive({ date: date, rubrics: assembled.rubrics, year: assembled.year });
-    const branch = Adapters.regionalBranch({ observance: state.observance }, next.options);
+    // Tomorrow is kept as this page's address says, else as the reader has set it.
+    const branch = Adapters.regionalBranch({ observance: Object.assign({},
+      Preferences ? Preferences.read(window) : {}, state.observance) }, next.options);
     const mass = branch && branch.winner && assembled.structure.masses.find(function (one) { return one.key === branch.winner.key; });
     const forms = (mass && mass.forms || []).filter(early);
     return forms.length ? { date: date, mass: mass, forms: forms } : null;
@@ -543,7 +545,7 @@
 
   const dateControls = window.TriptychSourceChoiceControls.createDayDateControls({
     T: T, runtime: runtime, resultMass: resultMass, Adapters: Adapters,
-    resolvableWitnessState: resolvableTranslationWitnessState,
+    resolvableWitnessState: resolvableTranslationWitnessState, primaryDayChoice: primaryDayChoice,
     ordinaryVariantGroups: ordinaryVariantGroups, ordinarySelectionMap: ordinarySelectionMap,
     selectReading: readDaySelection, load: load,
     structurePath: function (id) { return structurePath(id, true); }

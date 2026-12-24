@@ -918,11 +918,10 @@
     if (!other) return null;
     const feast = shown[1] === 'corpus-christi' ? 'Corpus Christi' : 'the ' + T.titleCase(shown[1]);
     const day = function (option) { return option === 'transferred-to-sunday' ? 'Sunday' : option === 'thursday' ? 'Thursday' : '6 January'; };
-    const observance = held.state && held.state.observance || {};
     const saved = Preferences.read(root)[shown[1]];
     const moved = shown[2] === 'transferred-to-sunday';
-    const why = observance[shown[1]] && observance[shown[1]] === saved || !observance[shown[1]] && saved && !moved
-      ? ', as in your settings' : !moved && !observance[shown[1]] ? ', its day in the general calendar' : '';
+    const why = saved && (saved === 'sunday') === moved ? ', as in your settings'
+      : moved ? '' : ', its day in the general calendar';
     const note = T.el('p', null, 'This page keeps ' + feast + ' on ' + day(shown[2]) + why + '. Where it is kept on ' +
       day(at.exec(other.option)[2]) + ', this day is ');
     const name = other.winner && other.winner.name || (other.choice && other.choice.among.find(function (one) { return one.underlying; }) || {}).name;
@@ -1020,6 +1019,13 @@
     if (otherForms) optionGroup('Forms of this Mass', forms, resolved.form, 'form');
     if (readable.length > 1) optionGroup('Masses for this day', readable, mass.key, 'mass');
     return details;
+  }
+
+  /** An open chant is chosen where it stands; only an open Mass is said beside the date. */
+  function dateNote(runtime, primaryDayChoice) {
+    return runtime.outcome === 'unresolved' && runtime.result && primaryDayChoice(runtime.result, runtime.branch)
+      ? 'On this day a Mass is still to be chosen in the page.'
+      : 'This is the calendar of the whole Roman rite. Feasts of a single diocese are not in it.';
   }
 
   /** Date-surface presentation over the Day controller's validated result. */
@@ -1463,13 +1469,7 @@
         ordinaryLangField.hidden = true;
         ordinaryOptionField.hidden = true;
       }
-      if (runtime.outcome === 'unresolved') {
-        dateStatus.textContent = 'On this day a Mass is still to be chosen in the page.';
-      } else {
-        dateStatus.textContent = runtime.branches.length > 1
-          ? 'Some places keep this feast on another day. Choose yours under Settings, Calendar.'
-          : 'This is the calendar of the whole Roman rite. Feasts of a single diocese are not in it.';
-      }
+      dateStatus.textContent = dateNote(runtime, input.primaryDayChoice);
       setDateSurfaceEnabled(true);
     }
 
