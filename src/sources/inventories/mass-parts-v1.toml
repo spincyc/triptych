@@ -8401,6 +8401,21 @@ name = "Opening prayers"
 group = "Opening"
 
 [[uses.parts]]
+id = "readings"
+name = "Readings and first part"
+group = "Word and offering"
+
+[[uses.parts]]
+id = "dismissals"
+name = "Sending out the learners"
+group = "Word and offering"
+
+[[uses.parts]]
+id = "offering"
+name = "Bringing the gifts"
+group = "Word and offering"
+
+[[uses.parts]]
 id = "creed"
 name = "Creed"
 group = "Word and offering"
@@ -8462,6 +8477,11 @@ group = "Eucharistic Prayer"
 units = ["anaphora/epiclesis-and-qanona"]
 
 [[uses.parts]]
+id = "bread"
+name = "The kind of bread"
+group = "Communion"
+
+[[uses.parts]]
 id = "communion"
 name = "Communion"
 group = "Communion"
@@ -8479,6 +8499,11 @@ group = "The whole book"
 [[uses.parts]]
 id = "book"
 name = "The altar book"
+group = "The whole book"
+
+[[uses.parts]]
+id = "language"
+name = "Language"
 group = "The whole book"
 
 # ---- Chaldean, 650
@@ -8523,6 +8548,7 @@ id = "1767"
 title = "Rome prints the first Chaldean Missal"
 acts = ["eastern-liturgies/chaldean-propaganda-1767"]
 texts = ["chaldean/1767"]
+stages = ["chaldean-east-syriac:rome1767"]
 
 # ---- Chaldean, 1901
 
@@ -8799,6 +8825,183 @@ state = "rubric"
 says = "The vestments include the amice, a Latin linen cloth for the neck, and a chasuble of Latin shape. Many Latin customs had come in before the synod."
 pin = "72e212f8d830"
 transition = "eastern-councils-2026-12:chal-1767-to-1853"
+change = 1
+
+# ---- Chaldean, arbel
+
+[[events]]
+use = "chaldean"
+id = "arbel"
+title = "An explanation under the name of George of Arbel"
+stages = ["oriental-depth-2026-12:george-arbel"]
+
+# ---- Chaldean, 1850
+
+[[events]]
+use = "chaldean"
+id = "1850"
+title = "A visitor compares two Churches"
+stages = ["oriental-depth-2026-12:church-of-east-1850", "oriental-depth-2026-12:chaldeans-1850"]
+
+# ---- Chaldean, 1952
+
+[[events]]
+use = "chaldean"
+id = "1952"
+title = "A historian sums up the custom"
+stages = ["oriental-depth-2026-12:chaldean-1952"]
+
+[[changes]]
+use = "chaldean"
+part = "dismissals"
+state = "removed"
+says = "Learners are no longer sent out before the great prayer. The deacons still call the old words, “Whoever has not received baptism, go out”, and the explanation gives them a new meaning for the baptised."
+pin = "5c1d1fd9c2a1"
+transition = "oriental-depth-2026-12:gabriel-qatar-to-arbel"
+change = 0
+
+[[changes]]
+use = "chaldean"
+part = "readings"
+state = "first"
+says = "The first part of the Mass is held on a high platform in the middle of the nave. It has a kind of altar of its own."
+pin = "089395a6fafb"
+transition = "oriental-depth-2026-12:gabriel-qatar-to-arbel"
+change = 1
+
+[[changes]]
+use = "chaldean"
+part = "offering"
+state = "first"
+says = "The people sing a chant, the anthem of the mysteries, and the deacons repeat it. The bishop and the priests sit on the floor of the platform meanwhile. Then all go in procession to the sanctuary."
+pin = "40da61ee82a6"
+transition = "oriental-depth-2026-12:gabriel-qatar-to-arbel"
+change = 2
+
+[[changes]]
+use = "chaldean"
+part = "communion"
+state = "first"
+says = "On feasts the hymn “Terrible art Thou” is sung before Communion. On ordinary Sundays it is not sung."
+pin = "f8ee6bbcd7a3"
+transition = "oriental-depth-2026-12:gabriel-qatar-to-arbel"
+change = 3
+
+[[changes]]
+use = "chaldean"
+part = "communion"
+state = "replaced"
+says = "In the Church of the East the priest puts the bread into people’s mouths. It used to be laid in their hands, as a hymn sung by the deacons still says."
+pin = "de8751772d3f"
+transition = "oriental-depth-2026-12:arbel-to-east-1850"
+change = 0
+
+[[changes]]
+use = "chaldean"
+part = "rules"
+state = "replaced"
+says = "The Church of the East now has Mass only on Sundays and great feasts, and some churches have none for weeks. The old books ask for many more days, among them every Friday."
+pin = "34f744318832"
+transition = "oriental-depth-2026-12:arbel-to-east-1850"
+change = 1
+
+[[changes]]
+use = "chaldean"
+part = "rules"
+state = "first"
+says = "When no full Mass is held, the priest usually reads the service without the prayer of consecration. The Church of the East calls this the “simple” service."
+pin = "658ac4a35074"
+transition = "oriental-depth-2026-12:arbel-to-east-1850"
+change = 2
+
+[[changes]]
+use = "chaldean"
+part = "bread"
+state = "replaced"
+says = "Catholic Chaldeans use thin bread without yeast, in the shape of hosts. The Church of the East uses cakes made with yeast."
+pin = "d4fe68964a3d"
+transition = "oriental-depth-2026-12:east-1850-to-chaldeans-1850"
+change = 0
+
+[[changes]]
+use = "chaldean"
+part = "institution"
+state = "added"
+says = "Catholic Chaldeans have put in the words of Jesus over the bread, after the prayer for the Holy Spirit. In the Church of the East the great prayer of Addai and Mari does not have these words."
+pin = "6351e5915547"
+transition = "oriental-depth-2026-12:east-1850-to-chaldeans-1850"
+change = 1
+
+[[changes]]
+use = "chaldean"
+part = "institution"
+state = "added"
+says = "After the words over the bread the Catholic priest lifts the host above the head, and the people worship. The words over the cup are said later in a low voice, and the cup is lifted too."
+pin = "6becd30e4677"
+transition = "oriental-depth-2026-12:east-1850-to-chaldeans-1850"
+change = 2
+
+[[changes]]
+use = "chaldean"
+part = "communion"
+state = "replaced"
+says = "Catholic Chaldeans receive the bread dipped in the wine. In the Church of the East clergy and people receive the bread and the wine one after the other."
+pin = "6fb729ba4e0c"
+transition = "oriental-depth-2026-12:east-1850-to-chaldeans-1850"
+change = 3
+
+[[changes]]
+use = "chaldean"
+part = "rules"
+state = "replaced"
+says = "Among Catholic Chaldeans every priest says a Mass alone, and there is Mass every day. The rules of the Church of the East allow a church only one Mass a day, except in great need."
+pin = "98fef124976c"
+transition = "oriental-depth-2026-12:east-1850-to-chaldeans-1850"
+change = 4
+
+[[changes]]
+use = "chaldean"
+part = "anaphoras"
+state = "removed"
+says = "The Missal has one great prayer, that of Addai and Mari. The prayers of Theodore and Nestorius, which stand in the old manuscripts, are not in it."
+pin = "7d72b9d426f2"
+transition = "oriental-depth-2026-12:mar-eshaya-to-1767-anaphoras"
+change = 0
+
+[[changes]]
+use = "chaldean"
+part = "language"
+state = "first"
+says = "The Epistles and Gospels are printed in Syriac and in Arabic. The Arabic is written with Syriac letters. The great prayer is in Syriac."
+pin = "8d1a10f8ed30"
+transition = "oriental-depth-2026-12:arbel-to-1767-language"
+change = 0
+
+[[changes]]
+use = "chaldean"
+part = "anaphoras"
+state = "added"
+says = "The great prayers of Theodore and Nestorius are in the Missal beside that of Addai and Mari. They are called only “the second Mass” and “the third Mass”."
+pin = "e677c319d932"
+transition = "oriental-depth-2026-12:1767-to-1901-anaphoras"
+change = 0
+
+[[changes]]
+use = "chaldean"
+part = "bread"
+state = "rubric"
+says = "Chaldeans use bread made with yeast, the historian Charles de Clercq writes in 1952. About 1850 an English visitor had seen Catholic Chaldeans use thin bread without yeast."
+pin = "c539f327bd5a"
+transition = "oriental-depth-2026-12:chaldeans-1850-to-1952"
+change = 0
+
+[[changes]]
+use = "chaldean"
+part = "communion"
+state = "removed"
+says = "Among Catholic Chaldeans lay people almost never drink from the cup any more. By the custom of the rite they receive a piece of the bread first and then drink from the cup."
+pin = "4a1649031053"
+transition = "oriental-depth-2026-12:chaldeans-1850-to-1952"
 change = 1
 
 # ============================================================================
@@ -9882,6 +10085,11 @@ name = "Entrance prayers"
 group = "Opening"
 
 [[uses.parts]]
+id = "readings"
+name = "Readings"
+group = "Word and offering"
+
+[[uses.parts]]
 id = "dismissals"
 name = "Sending out of the learners"
 group = "Word and offering"
@@ -9946,6 +10154,11 @@ group = "Eucharistic Prayer"
 id = "councils"
 name = "Councils named"
 group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "bread"
+name = "The kind of bread"
+group = "Communion"
 
 [[uses.parts]]
 id = "fraction"
@@ -10013,6 +10226,7 @@ id = "1843"
 title = "Rome prints the first Syriac Catholic Missal"
 acts = ["eastern-liturgies/syriac-catholic-rome-missale-1843"]
 texts = ["syriac/1843"]
+stages = ["west-syriac-stages-rome1843"]
 
 # ---- Syriac Catholic, 1881
 
@@ -10268,8 +10482,8 @@ change = 3
 [[changes]]
 use = "syriac"
 part = "creed"
-state = "first"
-says = "The Creed in this book has “and the Son”: the Holy Spirit proceeds from the Father and the Son. The Syrian Orthodox do not say this."
+state = "rubric"
+says = "The Creed in the deacon’s book too has “and the Son”: the Holy Spirit proceeds from the Father and the Son. The Missal printed at Rome in 1843 already had these words. The Syrian Orthodox do not say them."
 pin = "e696cbf1db28"
 transition = "eastern-thin-2026-12:syr-orthodox-to-1881"
 change = 0
@@ -10349,8 +10563,8 @@ change = 5
 [[changes]]
 use = "syriac"
 part = "opening"
-state = "removed"
-says = "The bishops confirm that “Holy God” is sung without the words “who was crucified for us”. Earlier Catholic leaders had taken them out."
+state = "rubric"
+says = "The bishops confirm that “Holy God” is sung without the words “who was crucified for us”. The Missal printed at Rome in 1843 already left them out."
 pin = "63bd726ae7e2"
 transition = "eastern-thin-2026-12:syr-peter-to-1888-holy-god"
 change = 0
@@ -10359,9 +10573,283 @@ change = 0
 use = "syriac"
 part = "creed"
 state = "rubric"
-says = "The bishops approve “and the Son” in the Creed. The book printed at Mosul in 1881 already had it."
+says = "The bishops approve “and the Son” in the Creed. The Missal printed at Rome in 1843 already had it, and so had the deacon’s book of Mosul of 1881."
 pin = "205df502121a"
 transition = "eastern-thin-2026-12:syr-1881-to-1888-creed"
+change = 0
+
+# ---- Syriac Catholic, george
+
+[[events]]
+use = "syriac"
+id = "george"
+title = "An explanation by a Bishop George"
+stages = ["oriental-depth-2026-12:george-arabs"]
+
+# ---- Syriac Catholic, 785
+
+[[events]]
+use = "syriac"
+id = "785"
+title = "Patriarch George on some disputed words"
+stages = ["oriental-depth-2026-12:patriarch-george-letter"]
+
+# ---- Syriac Catholic, 794
+
+[[events]]
+use = "syriac"
+id = "794"
+title = "Patriarch Cyriacus wants the words gone"
+stages = ["oriental-depth-2026-12:beit-botin-794"]
+
+# ---- Syriac Catholic, 818
+
+[[events]]
+use = "syriac"
+id = "818"
+title = "A synod makes the words free"
+stages = ["oriental-depth-2026-12:callinicum-818"]
+
+# ---- Syriac Catholic, bar-salibi
+
+[[events]]
+use = "syriac"
+id = "bar-salibi"
+title = "Dionysius bar Salibi explains the Mass"
+stages = ["oriental-depth-2026-12:bar-salibi-1170"]
+
+[[changes]]
+use = "syriac"
+part = "readings"
+state = "first"
+says = "The Old Testament is read before the New. This shows that the New Testament has fulfilled what the Old one said, a Bishop George explains."
+pin = "4e00c198d2f6"
+transition = "oriental-depth-2026-12:jacob-to-george"
+change = 0
+
+[[changes]]
+use = "syriac"
+part = "naming"
+state = "first"
+says = "The Book of Life is read at the altar before the consecration. It is a list of names of the saints and the dead."
+pin = "1e331a310f53"
+transition = "oriental-depth-2026-12:jacob-to-george"
+change = 1
+
+[[changes]]
+use = "syriac"
+part = "communion"
+state = "first"
+says = "People receive Communion in the stretched-out right hand, with the left hand under it."
+pin = "8e97177e602d"
+transition = "oriental-depth-2026-12:jacob-to-george"
+change = 2
+
+[[changes]]
+use = "syriac"
+part = "directions"
+state = "first"
+says = "On Sundays and in the seven weeks after Easter people do not kneel, because these are the days of the resurrection."
+pin = "a06545c58ad2"
+transition = "oriental-depth-2026-12:jacob-to-george"
+change = 3
+
+[[changes]]
+use = "syriac"
+part = "fraction"
+state = "first"
+says = "Some priests say “We break the heavenly bread” when they break the consecrated bread. Patriarch George finds these words in none of the great prayers, but neither orders nor forbids them."
+pin = "099d63b55e62"
+transition = "oriental-depth-2026-12:george-arabs-to-patriarch-george"
+change = 0
+
+[[changes]]
+use = "syriac"
+part = "presanctified"
+state = "first"
+says = "In the fast no bread and wine are offered, except on Saturdays and Sundays. The priest signs the cup and puts in a piece of bread that is already consecrated. The people receive in the evening."
+pin = "f7ff4bc2bf92"
+transition = "oriental-depth-2026-12:george-arabs-to-patriarch-george"
+change = 1
+
+[[changes]]
+use = "syriac"
+part = "fraction"
+state = "rubric"
+says = "Patriarch Cyriacus tells newly ordained priests not to say “We break the heavenly bread”. This stirs up trouble. A synod decides that each priest may say the words or leave them out."
+pin = "39ce945ea306"
+transition = "oriental-depth-2026-12:patriarch-george-to-794"
+change = 0
+
+[[changes]]
+use = "syriac"
+part = "fraction"
+state = "rubric"
+says = "Forty-five bishops decide that a priest may say “We break the heavenly bread” or leave it out. Nobody may quarrel with another about this. Before, the dispute had divided towns and families."
+pin = "92870612f218"
+transition = "oriental-depth-2026-12:794-to-818"
+change = 0
+
+[[changes]]
+use = "syriac"
+part = "communion"
+state = "removed"
+says = "Priests have given up the custom of leaving pieces of the consecrated bread in the cup that is carried to the people. Moses calls the old custom good. The followers of the Council of Chalcedon still have it, Moses writes."
+pin = "9724e6cd4c09"
+transition = "oriental-depth-2026-12:george-arabs-to-moses-more"
+change = 0
+
+[[changes]]
+use = "syriac"
+part = "institution"
+state = "rubric"
+says = "People should not answer “Amen” when the priest says “for life everlasting” over the bread, Moses bar Kepha writes. The priest is telling a story there and not saying a prayer."
+pin = "6849ea702055"
+transition = "oriental-depth-2026-12:george-arabs-to-moses-more"
+change = 1
+
+[[changes]]
+use = "syriac"
+part = "naming"
+state = "rubric"
+says = "Deacons often leave out the prayer for kings in the Mass of Saint James. It should be said, Moses bar Kepha writes, because there are still Christian kings, among them those of the Ethiopians and the Iberians."
+pin = "d35fc8cc4079"
+transition = "oriental-depth-2026-12:george-arabs-to-moses-more"
+change = 2
+
+[[changes]]
+use = "syriac"
+part = "readings"
+state = "first"
+says = "The readings follow in this order: Prophets, Acts, Paul, Gospel. After the Gospel there is a procession through the church, with lights, incense, fans and a cross."
+pin = "beb5d47459d1"
+transition = "oriental-depth-2026-12:moses-to-bar-salibi"
+change = 0
+
+[[changes]]
+use = "syriac"
+part = "creed"
+state = "reworded"
+says = "The Creed says that Christ “was incarnate and became body and became man”. Greek and Latin copies do not have “became body”. Dionysius says that it stands against a false teaching about the body of Christ."
+pin = "4f8411a8e715"
+transition = "oriental-depth-2026-12:moses-to-bar-salibi"
+change = 1
+
+[[changes]]
+use = "syriac"
+part = "deacon"
+state = "rubric"
+says = "After the Creed the deacon calls out a long invitation to pray and to stand well. The Syrians of the East keep this. Among those of the West Dionysius does not find it."
+pin = "72346d6cd96f"
+transition = "oriental-depth-2026-12:moses-to-bar-salibi"
+change = 2
+
+[[changes]]
+use = "syriac"
+part = "naming"
+state = "removed"
+says = "The Book of Life, a list of names of the saints and the dead, is no longer read anywhere. In the 9th century it could still be read at the altar."
+pin = "52bea37da05e"
+transition = "oriental-depth-2026-12:moses-to-bar-salibi"
+change = 3
+
+[[changes]]
+use = "syriac"
+part = "institution"
+state = "rubric"
+says = "People answer “Amen” to the words over the bread and again to the words over the cup. Moses bar Kepha had not wanted an “Amen” at this place."
+pin = "cae8adf7a8b0"
+transition = "oriental-depth-2026-12:moses-to-bar-salibi"
+change = 4
+
+[[changes]]
+use = "syriac"
+part = "deacon"
+state = "removed"
+says = "The deacon no longer calls “Let us ask mercy of the Lord” before the litany. Teachers had judged these words to be needless."
+pin = "e738126caa28"
+transition = "oriental-depth-2026-12:moses-to-bar-salibi"
+change = 5
+
+[[changes]]
+use = "syriac"
+part = "fraction"
+state = "rubric"
+says = "The priest breaks the bread in silence, Dionysius writes. The book calls the people of Cyrrhus foolish, who had once taught priests to cry “We break the heavenly bread” aloud."
+pin = "7a2ea228b48f"
+transition = "oriental-depth-2026-12:moses-to-bar-salibi"
+change = 6
+
+[[changes]]
+use = "syriac"
+part = "bread"
+state = "first"
+says = "The bread is made of flour, water, yeast and salt, and olive oil is added. The book defends the yeast against the Armenians, who use none."
+pin = "426b6829b7cc"
+transition = "oriental-depth-2026-12:moses-to-bar-salibi"
+change = 7
+
+[[changes]]
+use = "syriac"
+part = "last"
+state = "rubric"
+says = "In the East the deacon ends the Mass with “Bless, Lord. Go in peace”, and the people answer. In the West the deacon says only “Bless, Lord”."
+pin = "23f76575e98b"
+transition = "oriental-depth-2026-12:moses-to-bar-salibi"
+change = 8
+
+[[changes]]
+use = "syriac"
+part = "opening"
+state = "removed"
+says = "“Holy God, Holy Mighty, Holy Immortal” is printed without the words “who was crucified for us”. The Syrian Orthodox sing these words."
+pin = "a7815ae6e323"
+transition = "oriental-depth-2026-12:syrian-orthodox-to-1843"
+change = 0
+
+[[changes]]
+use = "syriac"
+part = "creed"
+state = "first"
+says = "The Creed has “and the Son”, in Syriac and in Arabic: the Holy Spirit proceeds from the Father and the Son."
+pin = "3b394f74545b"
+transition = "oriental-depth-2026-12:syrian-orthodox-to-1843"
+change = 1
+
+[[changes]]
+use = "syriac"
+part = "institution"
+state = "first"
+says = "After the words over the bread the priest bows down, and again after the words over the cup. From then on the priest keeps thumb and forefinger together, except to touch the bread."
+pin = "055425d023c9"
+transition = "oriental-depth-2026-12:syrian-orthodox-to-1843"
+change = 2
+
+[[changes]]
+use = "syriac"
+part = "communion"
+state = "rubric"
+says = "Priests, deacons and subdeacons receive both the bread and the wine. For lay people the directions name only the bread, which the priest gives them by hand."
+pin = "e4b001104b93"
+transition = "oriental-depth-2026-12:syrian-orthodox-to-1843"
+change = 3
+
+[[changes]]
+use = "syriac"
+part = "language"
+state = "first"
+says = "The directions are in Arabic, written with Syriac letters. Many prayers, the Our Father and the Creed stand in two columns, Syriac and Arabic."
+pin = "9d153ed99418"
+transition = "oriental-depth-2026-12:syrian-orthodox-to-1843"
+change = 4
+
+[[changes]]
+use = "syriac"
+part = "anaphoras"
+state = "first"
+says = "The Missal has seven great prayers: that of Saint James and six others. Until then Catholic Syrians had used Missals written by hand."
+pin = "c56b76aa46c5"
+transition = "oriental-depth-2026-12:short-james-to-1843-anaphoras"
 change = 0
 
 # ============================================================================
@@ -10375,7 +10863,7 @@ called = "the Syro-Malankara Qurbana"
 group = "West Syriac"
 about = "The Mass of the Syro-Malankara Church in India, in communion with Rome since 1930. It has the West Syriac form. Its books were in Syriac, and since 1966 also in Malayalam."
 open = "1987.anaphora"
-traditions = ["syro-malankara-catholic"]
+traditions = ["syro-malankara-catholic", "west-syriac-ancestral"]
 
 [[uses.parts]]
 id = "holy-god"
@@ -10401,6 +10889,11 @@ group = "Eucharistic Prayer"
 id = "naming"
 name = "Naming the pope and the bishops"
 group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "communion"
+name = "Communion"
+group = "Communion"
 
 [[uses.parts]]
 id = "directions"
@@ -10606,6 +11099,67 @@ says = "“Holy God” is sung with the words “who was crucified for us”."
 pin = "2972fe8c559d"
 transition = "eastern-thin-2026-12:mal-1930-to-2023-creed"
 change = 1
+
+# ---- Syro-Malankara, 1751
+
+[[events]]
+use = "malankara"
+id = "1751"
+title = "Bishops from Antioch come to Cochin"
+stages = ["oriental-depth-2026-12:malankara-1751"]
+
+# ---- Syro-Malankara, 1929
+
+[[events]]
+use = "malankara"
+id = "1929"
+title = "Mar Ivanios writes to the pope’s delegate"
+stages = ["oriental-depth-2026-12:malankara-letter-1929"]
+
+[[changes]]
+use = "malankara"
+part = "anaphora"
+state = "added"
+says = "Bishops sent by the patriarch of Antioch bring great prayers to Kerala, among them that of Saint James, and spread them. The older Chaldean Mass is not wholly given up."
+pin = "b594ed3622bd"
+transition = "oriental-depth-2026-12:1665-to-1751"
+change = 0
+
+[[changes]]
+use = "malankara"
+part = "language"
+state = "first"
+says = "Some of the prayers of the services are said in Malayalam, the language of Kerala. This is an old custom in Malabar, Mar Ivanios writes to the pope’s delegate."
+pin = "260f237e051b"
+transition = "oriental-depth-2026-12:pampakuda-to-1929"
+change = 0
+
+[[changes]]
+use = "malankara"
+part = "creed"
+state = "rubric"
+says = "Rome wants “and the Son” said at Mass, because the Antiochene books have it. In the prayers that people say every day the Creed may stay as it was, without these words."
+pin = "f9be42044b93"
+transition = "oriental-depth-2026-12:1929-to-1930-conditions"
+change = 0
+
+[[changes]]
+use = "malankara"
+part = "directions"
+state = "rubric"
+says = "The Antiochene service books are to be kept, Rome decides. Two bishops, James Kalacherry and Aloysius Benziger, are to examine them, and wrong or foreign expressions are to be taken out."
+pin = "ad0474d8ebfd"
+transition = "oriental-depth-2026-12:1929-to-1930-conditions"
+change = 1
+
+[[changes]]
+use = "malankara"
+part = "communion"
+state = "first"
+says = "People come to Communion one by one and stand. The priest gives each of them the Body and the Blood of Christ with one set of words."
+pin = "8bd7b2481c15"
+transition = "oriental-depth-2026-12:2012-to-2023-communion"
+change = 0
 
 # ============================================================================
 # Armenian
@@ -11165,6 +11719,11 @@ name = "Creed"
 group = "Word and offering"
 
 [[uses.parts]]
+id = "peace"
+name = "Kiss of peace"
+group = "Word and offering"
+
+[[uses.parts]]
 id = "intercession"
 name = "Intercessions"
 group = "Eucharistic Prayer"
@@ -11190,6 +11749,16 @@ name = "The bread"
 group = "Communion"
 
 [[uses.parts]]
+id = "elevation"
+name = "The bread is lifted up"
+group = "Communion"
+
+[[uses.parts]]
+id = "confession"
+name = "Confession of faith before Communion"
+group = "Communion"
+
+[[uses.parts]]
 id = "communion"
 name = "Communion"
 group = "Communion"
@@ -11210,7 +11779,7 @@ group = "The whole book"
 use = "coptic"
 id = "1131"
 title = "Patriarch Gabriel II allows three anaphoras"
-stages = ["alexandrian-stages-gabriel-ii-1131-1145"]
+stages = ["alexandrian-stages-gabriel-ii-1131-1145", "oriental-depth-2026-12:gabriel-ii-words"]
 
 [[changes]]
 use = "coptic"
@@ -11530,6 +12099,289 @@ pin = "6fec7bda230f"
 transition = "eastern-thin-2026-12:coptic-tuki-to-synod-language"
 change = 0
 
+# ---- Coptic Catholic, severus
+
+[[events]]
+use = "coptic"
+id = "severus"
+title = "Bishop Severus writes about the Mass"
+stages = ["oriental-depth-2026-12:severus-ashmunein"]
+
+# ---- Coptic Catholic, christodoulos
+
+[[events]]
+use = "coptic"
+id = "christodoulos"
+title = "Patriarch Christodoulos gives rules"
+stages = ["oriental-depth-2026-12:christodoulos-1048"]
+
+# ---- Coptic Catholic, john-v
+
+[[events]]
+use = "coptic"
+id = "john-v"
+title = "A quarrel over the word “life-giving”"
+stages = ["oriental-depth-2026-12:john-v-life-giving"]
+
+# ---- Coptic Catholic, ibn-kabar
+
+[[events]]
+use = "coptic"
+id = "ibn-kabar"
+title = "A guide for the clergy"
+stages = ["oriental-depth-2026-12:ibn-kabar-guide"]
+
+# ---- Coptic Catholic, vansleb
+
+[[events]]
+use = "coptic"
+id = "vansleb"
+title = "A visitor describes the Mass in Egypt"
+stages = ["oriental-depth-2026-12:vansleb-1677"]
+
+[[changes]]
+use = "coptic"
+part = "elevation"
+state = "first"
+says = "Before Communion the priest lifts up the consecrated bread over all the people. They cry: “Have mercy on me, Lord, when you come into your kingdom.” Bishop Severus writes this in the 10th century."
+pin = "dab61713fc53"
+transition = "oriental-depth-2026-12:balyzeh-to-severus"
+change = 0
+
+[[changes]]
+use = "coptic"
+part = "anaphora"
+state = "first"
+says = "The opening of the great prayer is short in a text under the name of Bishop Severus: it names angels, cherubim and seraphim. The text of today names six more choirs of angels."
+pin = "e4b2aae4eb62"
+transition = "oriental-depth-2026-12:balyzeh-to-severus"
+change = 1
+
+[[changes]]
+use = "coptic"
+part = "peace"
+state = "rubric"
+says = "Patriarch Christodoulos orders a Mass without the kiss of peace on Maundy Thursday. On Holy Saturday too the kiss is to be left out."
+pin = "d86349eab408"
+transition = "oriental-depth-2026-12:severus-to-christodoulos"
+change = 0
+
+[[changes]]
+use = "coptic"
+part = "directions"
+state = "rubric"
+says = "A priest who was not there when the Mass began may not go to the altar. This priest may not break the consecrated bread or even touch it, Patriarch Christodoulos orders."
+pin = "7c71059f3a44"
+transition = "oriental-depth-2026-12:severus-to-christodoulos"
+change = 1
+
+[[changes]]
+use = "coptic"
+part = "readings"
+state = "rubric"
+says = "After the Gospel the priest is not to carry the incense out to the people, Patriarch Christodoulos orders. It is to be burned only round the altar."
+pin = "417e6a46aced"
+transition = "oriental-depth-2026-12:severus-to-christodoulos"
+change = 2
+
+[[changes]]
+use = "coptic"
+part = "communion"
+state = "rubric"
+says = "Baptism may not be given without Communion, Patriarch Christodoulos orders. If possible, the baby takes no milk before it has received both."
+pin = "402d87d7f166"
+transition = "oriental-depth-2026-12:severus-to-christodoulos"
+change = 3
+
+[[changes]]
+use = "coptic"
+part = "bread"
+state = "rubric"
+says = "Patriarch Christodoulos asks the faithful to make the bread for the altar at home and to bring it to church, each as they can afford it."
+pin = "8a707a88418d"
+transition = "oriental-depth-2026-12:severus-to-christodoulos"
+change = 4
+
+[[changes]]
+use = "coptic"
+part = "confession"
+state = "added"
+says = "The priest’s Confession gets the words “without division, mixture or confusion”. Monks had objected when the new patriarch, Gabriel II, said that Christ made his body one with his Godhead. Some people in Upper Egypt keep the older text."
+pin = "51aeaab05bd7"
+transition = "oriental-depth-2026-12:christodoulos-to-gabriel-ii"
+change = 0
+
+[[changes]]
+use = "coptic"
+part = "language"
+state = "rubric"
+says = "Patriarch Gabriel II orders that the Creed and the Our Father be explained to the people in their own language."
+pin = "a94bc7489692"
+transition = "oriental-depth-2026-12:christodoulos-to-gabriel-ii"
+change = 1
+
+[[changes]]
+use = "coptic"
+part = "confession"
+state = "added"
+says = "The word “life-giving” is added to the Confession: “this is the life-giving body”. One bishop complains that this is new. A meeting of bishops accepts the word, but the priests of Saint Macarius refuse to say it."
+pin = "82c6a98376cd"
+transition = "oriental-depth-2026-12:gabriel-ii-to-john-v"
+change = 0
+
+[[changes]]
+use = "coptic"
+part = "language"
+state = "first"
+says = "Only the readings are in Arabic. All prayers and songs are in Coptic, and priests say the prayers by heart. At the monastery of Saint Macarius nothing at all is in Arabic."
+pin = "dde495ec5c41"
+transition = "oriental-depth-2026-12:john-v-to-ibn-kabar"
+change = 0
+
+[[changes]]
+use = "coptic"
+part = "communion"
+state = "first"
+says = "More than one cup may stand on the altar. After the priests have received, the celebrant pours three spoons from the consecrated cup into each of the others and adds pieces of the consecrated bread."
+pin = "33926fd5d4c4"
+transition = "oriental-depth-2026-12:john-v-to-ibn-kabar"
+change = 1
+
+[[changes]]
+use = "coptic"
+part = "anaphora"
+state = "rubric"
+says = "At the prayer for the Holy Spirit the priest makes three crosses over the bread and three over the cup. After this the priest may give no blessing and may not turn to look at anyone, not even at a prince."
+pin = "25068a4b7a82"
+transition = "oriental-depth-2026-12:ibn-kabar-to-gabriel-v"
+change = 0
+
+[[changes]]
+use = "coptic"
+part = "elevation"
+state = "rubric"
+says = "The priest lifts up the middle piece of the bread, and candles and a cross are lifted with it. The people uncover their heads. On Sundays they kneel, on other days they bow down to the ground."
+pin = "898f7271c17d"
+transition = "oriental-depth-2026-12:ibn-kabar-to-gabriel-v"
+change = 1
+
+[[changes]]
+use = "coptic"
+part = "communion"
+state = "rubric"
+says = "The celebrant, the assisting priest and the deacon drink from the cup. Other priests receive the bread from the priest and then the wine from the deacon, with a spoon."
+pin = "fb6a28b0fa61"
+transition = "oriental-depth-2026-12:ibn-kabar-to-gabriel-v"
+change = 2
+
+[[changes]]
+use = "coptic"
+part = "communion"
+state = "rubric"
+says = "Lower clergy and lay people receive pieces of the bread that lie in the cup. The deacon gives them with a spoon."
+pin = "e2d2e9ea90b9"
+transition = "oriental-depth-2026-12:ibn-kabar-to-gabriel-v"
+change = 3
+
+[[changes]]
+use = "coptic"
+part = "anaphoras"
+state = "rubric"
+says = "Three great prayers are in use. Basil’s is said on ordinary days and for the dead, Gregory’s on feasts of the Lord and other solemn days, and Cyril’s in Lent and in the fast before Christmas."
+pin = "ee7d1acbb4f9"
+transition = "oriental-depth-2026-12:gabriel-v-to-vansleb"
+change = 0
+
+[[changes]]
+use = "coptic"
+part = "language"
+state = "rubric"
+says = "Priests must say the Mass by heart and in Coptic. The readings are read in Coptic first and then in Arabic, the language of the country."
+pin = "d51e44f4cb56"
+transition = "oriental-depth-2026-12:gabriel-v-to-vansleb"
+change = 1
+
+[[changes]]
+use = "coptic"
+part = "directions"
+state = "rubric"
+says = "One altar has only one Mass a day. When several Masses are said in one church on the same day, all begin together and end together."
+pin = "559d13da8fa2"
+transition = "oriental-depth-2026-12:gabriel-v-to-vansleb"
+change = 2
+
+[[changes]]
+use = "coptic"
+part = "directions"
+state = "rubric"
+says = "On Sundays the Mass must be over by the third hour of the day, about nine in the morning. In Lent and on other fast days it is said after the ninth hour, about three in the afternoon."
+pin = "dc9dc3e757b2"
+transition = "oriental-depth-2026-12:gabriel-v-to-vansleb"
+change = 3
+
+[[changes]]
+use = "coptic"
+part = "communion"
+state = "rubric"
+says = "People always stand to receive Communion. In church they kneel only on the day of Pentecost."
+pin = "90e129bb4049"
+transition = "oriental-depth-2026-12:gabriel-v-to-vansleb"
+change = 4
+
+[[changes]]
+use = "coptic"
+part = "bread"
+state = "rubric"
+says = "The sacristan bakes the bread on the day of the Mass, inside the church grounds, and says seven psalms meanwhile. It has yeast in it and is stamped with twelve crosses round a larger one."
+pin = "0487fbdc611a"
+transition = "oriental-depth-2026-12:gabriel-v-to-vansleb"
+change = 5
+
+[[changes]]
+use = "coptic"
+part = "anaphora"
+state = "first"
+says = "In all three great prayers Jesus tastes the cup before he gives it to his disciples. Some Coptic manuscripts have had this word since the 12th century."
+pin = "fc9b8cd4384d"
+transition = "oriental-depth-2026-12:vat17-to-1736-tasted"
+change = 0
+
+[[changes]]
+use = "coptic"
+part = "confession"
+state = "first"
+says = "Before Communion the priest confesses that this is the life-giving flesh of Christ, and that Christ made it one with his Godhead “without mingling and without confusion and without alteration”."
+pin = "1f8233bea048"
+transition = "oriental-depth-2026-12:1736-to-1882-daily-use"
+change = 0
+
+[[changes]]
+use = "coptic"
+part = "language"
+state = "first"
+says = "The readings are read in Coptic and then in Arabic. Some prayers of the priest are in Arabic too, among them one just before Communion."
+pin = "3d944672a6f4"
+transition = "oriental-depth-2026-12:1736-to-1882-daily-use"
+change = 1
+
+[[changes]]
+use = "coptic"
+part = "communion"
+state = "removed"
+says = "Catholics no longer use a spoon at Communion. The directions of the Mass still name it."
+pin = "0c23951a11a7"
+transition = "oriental-depth-2026-12:1736-to-1882-daily-use"
+change = 2
+
+[[changes]]
+use = "coptic"
+part = "anaphoras"
+state = "rubric"
+says = "Basil’s prayer is said on all days of the year but four. Gregory’s is kept for the night Masses of Christmas, Epiphany and Easter, and Cyril’s for the Friday before Palm Sunday."
+pin = "a158b21558f5"
+transition = "oriental-depth-2026-12:1736-to-1882-daily-use"
+change = 3
+
 # ============================================================================
 # Ge’ez (Ethiopian and Eritrean)
 # ============================================================================
@@ -11542,6 +12394,16 @@ group = "Alexandrian"
 about = "The Mass in Ge’ez, the old language of Ethiopia and Eritrea: its first translations from Greek, its own prayers, and the Missal of the Catholics. Eritrea has had a Catholic Church of its own since 2015; both Churches use one Missal."
 open = "1945.epiclesis"
 traditions = ["geez-catholic", "global-mission-keren-blin-geez", "geez-aksumite-euchologion", "geez-orthodox-manuscripts", "geez-rome-1548-print"]
+
+[[uses.parts]]
+id = "opening"
+name = "Opening"
+group = "Opening"
+
+[[uses.parts]]
+id = "readings"
+name = "Readings"
+group = "Word and offering"
 
 [[uses.parts]]
 id = "creed"
@@ -11562,6 +12424,11 @@ group = "Eucharistic Prayer"
 id = "epiclesis"
 name = "Calling down of the Spirit"
 group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "bread"
+name = "Bread and wine"
+group = "Communion"
 
 [[uses.parts]]
 id = "communion"
@@ -11965,6 +12832,173 @@ says = "Seven anaphoras can be read in Tigrinya. The book of 1988 had one."
 pin = "7b76952d31d0"
 transition = "eastern-thin-2026-12:geez-1988-to-2002"
 change = 0
+
+# ---- Ge’ez (Ethiopian and Eritrean), alvares
+
+[[events]]
+use = "geez"
+id = "alvares"
+title = "A Portuguese priest describes the Mass"
+stages = ["oriental-depth-2026-12:alvares-1520"]
+
+# ---- Ge’ez (Ethiopian and Eritrean), gregory
+
+[[events]]
+use = "geez"
+id = "gregory"
+title = "An Ethiopian priest tells a German scholar about the Mass"
+stages = ["oriental-depth-2026-12:gregory-1649"]
+
+# ---- Ge’ez (Ethiopian and Eritrean), 1670
+
+[[events]]
+use = "geez"
+id = "1670"
+title = "A handwritten Missal of about 1670"
+stages = ["alexandrian-stages-geez1670-bl-or545"]
+
+# ---- Ge’ez (Ethiopian and Eritrean), 1914
+
+[[events]]
+use = "geez"
+id = "1914"
+title = "A manuscript from Addis Ababa"
+stages = ["oriental-depth-2026-12:mercer3-1914"]
+
+[[changes]]
+use = "geez"
+part = "readings"
+state = "first"
+says = "One minister reads the Epistle and another the Gospel at the main door of the church, fast and loud. A cross, incense and a bell go with the Gospel."
+pin = "ed677616a354"
+transition = "oriental-depth-2026-12:aksum-to-alvares"
+change = 0
+
+[[changes]]
+use = "geez"
+part = "directions"
+state = "first"
+says = "The priest says the words of Jesus over the bread and the cup in the language of the country. The priest does not lift them up, a Portuguese visitor writes."
+pin = "11567cf6d859"
+transition = "oriental-depth-2026-12:aksum-to-alvares"
+change = 1
+
+[[changes]]
+use = "geez"
+part = "bread"
+state = "first"
+says = "In one monastery the bread is made of wheat without yeast, just before the Mass. The wine is pressed from raisins that have lain in water."
+pin = "330b515cb99d"
+transition = "oriental-depth-2026-12:aksum-to-alvares"
+change = 2
+
+[[changes]]
+use = "geez"
+part = "communion"
+state = "first"
+says = "All who are in church receive the bread and then a little wine from a spoon. They stand and hold up their hands. Lay people, men and women, receive at the main door."
+pin = "eedb9cffcecb"
+transition = "oriental-depth-2026-12:aksum-to-alvares"
+change = 3
+
+[[changes]]
+use = "geez"
+part = "communion"
+state = "first"
+says = "Every child receives Communion at its baptism. Water helps a baby to swallow the small piece of bread."
+pin = "5c276abd684c"
+transition = "oriental-depth-2026-12:aksum-to-alvares"
+change = 4
+
+[[changes]]
+use = "geez"
+part = "mass"
+state = "first"
+says = "A church or monastery has no more than one Mass a day. At least three ministers stand at the altar, or five or seven."
+pin = "74778534fd9a"
+transition = "oriental-depth-2026-12:aksum-to-alvares"
+change = 5
+
+[[changes]]
+use = "geez"
+part = "mass"
+state = "first"
+says = "On fast days the Mass is said at night, because people then eat only at night. In that season the Portuguese visitors may not say theirs by day."
+pin = "b817ec71158a"
+transition = "oriental-depth-2026-12:aksum-to-alvares"
+change = 6
+
+[[changes]]
+use = "geez"
+part = "communion"
+state = "rubric"
+says = "Clergy and lay people alike receive the bread and the wine. Nothing turned Ethiopians more against the Jesuits than that the Latins kept the cup from lay people, Hiob Ludolf writes."
+pin = "4aa1ac881fc1"
+transition = "oriental-depth-2026-12:alvares-to-gregory"
+change = 0
+
+[[changes]]
+use = "geez"
+part = "communion"
+state = "rubric"
+says = "Babies receive Communion at baptism. A fingertip is dipped into the wine and moistens the child’s tongue, the Ethiopian priest Gregory says."
+pin = "e3ff6ab31a07"
+transition = "oriental-depth-2026-12:alvares-to-gregory"
+change = 1
+
+[[changes]]
+use = "geez"
+part = "directions"
+state = "rubric"
+says = "People take off their shoes at the church door and stand through the whole service. They neither sit nor kneel, but may lean on a crutch."
+pin = "42a75f15c4b0"
+transition = "oriental-depth-2026-12:alvares-to-gregory"
+change = 2
+
+[[changes]]
+use = "geez"
+part = "opening"
+state = "first"
+says = "When the priest comes in, six whole psalms are to be said. The book printed at Rome in 1548 has single verses from several psalms instead."
+pin = "7e8c4d009660"
+transition = "oriental-depth-2026-12:gregory-to-1670-opening"
+change = 0
+
+[[changes]]
+use = "geez"
+part = "opening"
+state = "first"
+says = "The priest says a prayer for forgiveness before the curtain is drawn back. The manuscripts have it, the book printed at Rome in 1548 does not."
+pin = "e82087272aa8"
+transition = "oriental-depth-2026-12:gregory-to-1670-opening"
+change = 1
+
+[[changes]]
+use = "geez"
+part = "readings"
+state = "first"
+says = "More prayers and greetings with incense stand before the readings. Samuel Mercer, who compared older manuscripts, found them in none of these."
+pin = "197b4df76bdc"
+transition = "oriental-depth-2026-12:1670-to-1914"
+change = 0
+
+[[changes]]
+use = "geez"
+part = "creed"
+state = "rubric"
+says = "The manuscripts have the Creed without “and the Son”. These words stand only in the book printed at Rome in 1548. Otherwise the Creed is nearly the same in all."
+pin = "e624affe2095"
+transition = "oriental-depth-2026-12:1670-to-1914"
+change = 1
+
+[[changes]]
+use = "geez"
+part = "anaphoras"
+state = "first"
+says = "This manuscript has fourteen great prayers: that of the Apostles, which is the usual one, and thirteen others."
+pin = "1ae1e97d36d4"
+transition = "oriental-depth-2026-12:1670-to-1914"
+change = 2
 
 # ============================================================================
 # Ambrosian
@@ -34315,6 +35349,22 @@ parts = ["hungarian/language", "hungarian/communion"]
 relationship = "byzantine-small-petrograd-1917-to-lviv-1940"
 parts = ["russian/directions", "russian/songs"]
 
+[[connections]]
+relationship = "oriental-depth-filioque-to-rome-1843"
+parts = ["syriac/creed"]
+
+[[connections]]
+relationship = "oriental-depth-moses-to-bar-salibi"
+parts = ["syriac/institution", "syriac/communion", "syriac/deacon"]
+
+[[connections]]
+relationship = "oriental-depth-heavenly-bread-to-1922"
+parts = ["syriac/fraction"]
+
+[[connections]]
+relationship = "oriental-depth-cup-words-to-heavenly-bread"
+parts = ["syriac/fraction", "syriac/presanctified"]
+
 [[directions]]
 book = "ambrosian-biasca-ordo-missae"
 
@@ -36663,7 +37713,7 @@ parts = ["holyweek", "goodfriday", "easter", "presanctified"]
 id = "gestures"
 title = "Directions and gestures"
 about = "What priest and people do: standing, kneeling, moving, and the rules printed for them."
-parts = ["directions", "rubrics", "rules", "gestures", "movement", "people", "deacon", "private", "colours", "masses", "friars/altar", "canons-knights/altar", "benedictine/altar", "gilbertine/altar", "head", "place"]
+parts = ["directions", "rubrics", "rules", "gestures", "movement", "people", "deacon", "private", "colours", "masses", "friars/altar", "canons-knights/altar", "benedictine/altar", "gilbertine/altar", "head", "place", "elevation"]
 
 [[stories]]
 id = "people-prayer"
@@ -37129,7 +38179,7 @@ steps = [
   { at = "syriac/1866.communion" },
   { at = "italo-albanian/1881.anaphora" },
   { at = "coptic/1882.bread" },
-  { at = "coptic/1882.communion" },
+  { at = "coptic/1882.communion", says = "Lay people kneel" },
   { at = "syriac/1888.lamb" },
   { at = "syriac/1888.last" },
   { at = "coptic/cairo.bread" },
@@ -37176,13 +38226,15 @@ steps = [
 [[stories]]
 id = "filioque-egypt-syria"
 title = "“And the Son” in Ge’ez, Coptic and Syriac"
-one_sentence = "Three Catholic books, of 1548, 1736 and 1881, print these words in the Creed; in 1934 Rome decided not to ask the Syro-Malankara Church for them, and its English book of 2023 leaves them out."
-certainty = "Each step has its own source. The Syriac book of 1881 is the first that we could read, not the first that had the words."
+one_sentence = "Three Catholic books, of 1548, 1736 and 1843, print these words in the Creed; Rome wanted them from the Syro-Malankara Church in 1930 and gave the wish up in 1934, and its English book of 2023 leaves them out."
+certainty = "Each step has its own source. The Syriac Missal of 1843 is the first that we could read, not the first that had the words."
 steps = [
   { at = "geez/1548.creed" },
   { at = "coptic/1736.creed" },
+  { at = "syriac/1843.creed" },
   { at = "syriac/1881.creed" },
-  { at = "malankara/1930.creed" },
+  { at = "malankara/1930.creed", says = "The Catholic missal" },
+  { at = "malankara/1930.creed", says = "Rome wants" },
   { at = "malankara/creed-1934.creed" },
   { at = "malankara/2023.creed" },
 ]
@@ -38032,4 +39084,60 @@ steps = [
   { at = "greek/1745.preparation", says = "Nine small" },
   { at = "greek/1745.preparation", says = "The deacon too" },
   { at = "greek/1756.preparation", says = "Some wanted" },
+]
+
+[[stories]]
+id = "heavenly-bread-quarrel"
+title = "A few words that divided a Church"
+one_sentence = "Syrian priests quarrelled for a generation over the words “We break the heavenly bread”; two synods left them free, a later teacher rejected them, and the Catholic Missal of 1922 prints them."
+certainty = "The patriarch’s letter and the synods are known from a chronicle of the 12th century. How the words lived on between about 1170 and 1922 is not known here."
+steps = [
+  { at = "syriac/785.fraction" },
+  { at = "syriac/794.fraction" },
+  { at = "syriac/818.fraction" },
+  { at = "syriac/bar-salibi.fraction" },
+  { at = "syriac/1922.fraction" },
+]
+
+[[stories]]
+id = "coptic-confession-grows"
+title = "A Confession that grew by quarrels"
+one_sentence = "The Confession of faith that a Coptic priest says before Communion gained some of its words in two disputes of the 12th century, and a book of 1882 gives them still."
+certainty = "Both disputes are told in the History of the Patriarchs, read here in Renaudot’s Latin. The book of 1882, by a visitor to Cairo, describes Catholics and Orthodox together."
+steps = [
+  { at = "coptic/1131.confession" },
+  { at = "coptic/john-v.confession" },
+  { at = "coptic/1882.confession" },
+]
+
+[[stories]]
+id = "oriental-people-receive"
+title = "In the hand, on a spoon, dipped, or bread only"
+one_sentence = "Syrians, Copts, Ethiopians and Chaldeans have given Communion to the people in different ways, and some Catholics among them came to give lay people only the bread."
+certainty = "Each step has its own witness, and many are visitors or explanations, not service books. They do not show one line of growth from Church to Church."
+steps = [
+  { at = "syriac/george.communion" },
+  { at = "syriac/moses.communion" },
+  { at = "coptic/gabriel-v.communion", says = "Lower clergy" },
+  { at = "geez/alvares.communion", says = "All who are" },
+  { at = "geez/gregory.communion", says = "Clergy and lay" },
+  { at = "syriac/1843.communion" },
+  { at = "chaldean/1850.communion", says = "Catholic Chaldeans receive" },
+  { at = "coptic/1882.communion", says = "Lay people kneel" },
+  { at = "coptic/cairo.communion" },
+  { at = "chaldean/1952.communion" },
+]
+
+[[stories]]
+id = "arabic-beside-the-old-tongue"
+title = "Arabic comes in beside Coptic and Syriac"
+one_sentence = "In Egypt the readings were in Arabic by the 14th century; the Catholic Missals of 1767 and 1843 print Arabic in Syriac letters, and in 1888 the Syrian bishops say where it is allowed."
+certainty = "Each step tells what one book or witness has. When Arabic was first heard at Mass is not known here."
+steps = [
+  { at = "coptic/ibn-kabar.language" },
+  { at = "coptic/vansleb.language" },
+  { at = "chaldean/1767.language" },
+  { at = "syriac/1843.language" },
+  { at = "coptic/1882.language" },
+  { at = "syriac/1888.language" },
 ]

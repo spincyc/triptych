@@ -3194,6 +3194,38 @@ inspection_status = "inspected"
 inspection = "Read in the text layer: pp. 950–960 and 969–978."
 checked_on = "2026-12-23"
 
+[[sources]]
+id = "oriental-depth-connolly-codrington1913"
+title = "R. H. Connolly and H. W. Codrington, Two Commentaries on the Jacobite Liturgy, London 1913"
+url = "https://archive.org/details/twocommentarieso00conn"
+inspection_status = "inspected"
+inspection = "English translation read in the text layer: introduction p. 1, and pp. 16–20 and 43–72 in parts."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "oriental-depth-michael-syrian-iii"
+title = "J.-B. Chabot, Chronique de Michel le Syrien III, Paris 1905"
+url = "https://archive.org/details/MichelLeSyrien3"
+inspection_status = "inspected"
+inspection = "French translation read in the text layer: pp. 14–20, 34 and 48–49."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "oriental-depth-bar-salibi1903"
+title = "Dionysius bar Salibi, Expositio liturgiae, ed. H. Labourt, CSCO 1903"
+url = "https://archive.org/details/expositioliturgi0000dion"
+inspection_status = "inspected"
+inspection = "Latin translation read in the text layer: pp. 45–100 in parts."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "oriental-depth-missal1843"
+title = "Missale Syriacum juxta ritum Ecclesiae Antiochenae Syrorum, Rome 1843"
+url = "https://books.google.com/books?id=AoxG4JWD4VkC"
+inspection_status = "inspected"
+inspection = "Page images read: printed pp. 13, 16–17, 21–22 and 34."
+checked_on = "2026-12-23"
+
 [[entities]]
 id = "pre-tridentine-roman-curial-tradition"
 kind = "textual-tradition"
@@ -5358,6 +5390,66 @@ basis = "Known from de Clercq’s summary."
 limitations = "A set of rules, not a service book. The acts were not opened."
 evidence = [
   { source_id = "byzantine-small-declercq1952", locus = "pp. 969–976" },
+]
+
+[[entities]]
+id = "oriental-depth-bishop-george-exposition"
+kind = "textual-tradition"
+label = "Explanation of the Mass by a Bishop George, before 724"
+scope = "A short explanation of Baptism, Mass and holy oil."
+family = "West Syriac"
+basis = "Read in English translation."
+limitations = "An explanation and not a service book. That the writer is George, bishop of the Arabs, is probable."
+evidence = [
+  { source_id = "oriental-depth-connolly-codrington1913", locus = "pp. 1 and 11–23" },
+]
+
+[[entities]]
+id = "oriental-depth-moses-bar-kepha-exposition"
+kind = "textual-tradition"
+label = "Explanation of the Mass by Moses bar Kepha, before 903"
+scope = "A longer explanation of the Mass of Saint James."
+family = "West Syriac"
+basis = "Read in parts in English translation."
+limitations = "An explanation and not a service book."
+evidence = [
+  { source_id = "oriental-depth-connolly-codrington1913", locus = "pp. 24–90" },
+]
+
+[[entities]]
+id = "oriental-depth-bar-salibi-exposition"
+kind = "textual-tradition"
+label = "Explanation of the Mass by Dionysius bar Salibi, 1166–1171"
+scope = "An explanation of the whole Mass, made for talks with the Franks."
+family = "West Syriac"
+basis = "Read in parts in Latin translation."
+limitations = "An explanation and not a service book."
+evidence = [
+  { source_id = "oriental-depth-bar-salibi1903", locus = "pp. 33–101" },
+]
+
+[[entities]]
+id = "oriental-depth-fast-day-cup-words"
+kind = "textual-tradition"
+label = "Words for signing the cup on fast days"
+scope = "The words with which a Syrian priest signs the cup on fast days, before 790."
+family = "West Syriac"
+basis = "Patriarch George quotes them in a letter."
+limitations = "Known only from this letter."
+evidence = [
+  { source_id = "oriental-depth-michael-syrian-iii", locus = "p. 16" },
+]
+
+[[entities]]
+id = "oriental-depth-heavenly-bread-words"
+kind = "textual-tradition"
+label = "“We break the heavenly bread”"
+scope = "Words at the breaking of the bread, disputed among the Syrians from the 8th century."
+family = "West Syriac"
+basis = "The letter of Patriarch George and the synods of 794/795 and 818 speak of them."
+limitations = "No service book of that time was opened."
+evidence = [
+  { source_id = "oriental-depth-michael-syrian-iii", locus = "pp. 14–20, 34 and 48–49" },
 ]
 
 [[relationships]]
@@ -9007,6 +9099,93 @@ basis = "Canon 39 of 1940 approves the statutes of 1917 and holds them up as a m
 limitations = "Known from de Clercq’s summary, not from the acts."
 evidence = [
   { source_id = "byzantine-small-declercq1952", locus = "pp. 969–975" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "oriental-depth-filioque-to-rome-1843"
+kind = "borrowing"
+label = "“And the Son” stands in the first Missal printed for the Catholic Syrians"
+from = "eucharistic-books:entity:dc-roman-creed"
+to = "eastern:syr-rome-1843"
+certainty = "sourced"
+scope = "The words “and the Son” in the Creed, in Syriac and in Arabic."
+basis = "The Missal has the words in both columns. The Syrian Orthodox Creed does not have them."
+limitations = "The first Syrian Catholic Mass book that was read here. Older manuscripts may have the words too."
+evidence = [
+  { source_id = "oriental-depth-missal1843", locus = "pp. 16–17" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "oriental-depth-bishop-george-to-moses"
+kind = "borrowing"
+label = "Moses bar Kepha uses the explanation by Bishop George"
+from = "eucharistic-books:entity:oriental-depth-bishop-george-exposition"
+to = "eucharistic-books:entity:oriental-depth-moses-bar-kepha-exposition"
+certainty = "sourced"
+scope = "Explanations of single acts of the Mass."
+basis = "The editors say that Moses used the older explanation freely."
+limitations = "The judgement of the editors. It is about explanations and not about prayers."
+evidence = [
+  { source_id = "oriental-depth-connolly-codrington1913", locus = "p. 1" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "oriental-depth-moses-to-bar-salibi"
+kind = "borrowing"
+label = "Dionysius bar Salibi uses the explanation by Moses bar Kepha"
+from = "eucharistic-books:entity:oriental-depth-moses-bar-kepha-exposition"
+to = "eucharistic-books:entity:oriental-depth-bar-salibi-exposition"
+certainty = "sourced"
+scope = "Explanations of single acts of the Mass, for example the Amens at the words of Jesus and the pieces in the cup."
+basis = "Dionysius names Moses several times and then says what is done “today”."
+limitations = "Dionysius does not follow Moses in all things."
+evidence = [
+  { source_id = "oriental-depth-bar-salibi1903", locus = "pp. 77 and 88–89" },
+  { source_id = "oriental-depth-connolly-codrington1913", locus = "pp. 56 and 69" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "oriental-depth-cup-words-to-heavenly-bread"
+kind = "borrowing"
+label = "The words over the bread may copy words over the cup"
+from = "eucharistic-books:entity:oriental-depth-fast-day-cup-words"
+to = "eucharistic-books:entity:oriental-depth-heavenly-bread-words"
+certainty = "attributed"
+scope = "The form “in the name of the Father and of the Son and of the Holy Spirit”."
+basis = "Patriarch George thinks that simple people made the words after those for signing the cup on fast days."
+limitations = "The guess of one patriarch, who did not like the words. No older text was found."
+evidence = [
+  { source_id = "oriental-depth-michael-syrian-iii", locus = "pp. 15–17" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "oriental-depth-heavenly-bread-to-1922"
+kind = "shared-text"
+label = "The Missal of 1922 has the disputed words of the 8th century"
+from = "eucharistic-books:entity:oriental-depth-heavenly-bread-words"
+to = "eastern:syr-1922"
+certainty = "sourced"
+scope = "The opening words at the breaking of the bread."
+basis = "The Missal of 1922 prints “We break the heavenly bread, in the name of the Father…”, the same words that the patriarchs and synods talked about."
+limitations = "No line from the 8th century to 1922 was followed. The Missal of 1843 has another prayer there."
+evidence = [
+  { source_id = "oriental-depth-michael-syrian-iii", locus = "pp. 14–20" },
+  { source_id = "r3-rel-sharfeh1922", locus = "James, printed p. 81" },
 ]
 comparison_ids = []
 git_ancestry = false
