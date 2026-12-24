@@ -2,15 +2,16 @@
  "schema": "triptych-original-study-translations/v1",
  "recorded_on": "2026-12-24",
  "calendar": "roman-pre-1955",
- "route": "28 study translations that follow a printed English, and 7 prayers transcribed from a printed book.",
+ "route": "28 study translations that follow a printed English, and 8 texts transcribed from printed books.",
  "who_made_and_read": {
   "study_translations": "An AI agent, not a person, took each text from the English named in its row and changed it only where the older Latin differs. It read each result against that Latin.",
   "printed_translations": "The same agent transcribed the English from the page images and compared the facing Latin with the older Latin.",
-  "independent_review": "None. No second reader, human or agent, has checked these entries."
+  "independent_review": "On 2026-12-24 a second AI agent read the first 25 study translations against their Latin, and the seven Lefebvre prayers on the page images. The list it was given held 164 texts, 14 of them with a word altered on purpose, and it found all 14. It found one word missing here: the Collect for a cardinal deacon said «the saints» for «Sanctorum tuorum»; this is corrected. The three texts for the sacristy after the Absolution and the Offertory of Saint John Damascene were added after that reading, and no second reader has checked them. No person has checked any entry."
  },
  "counts": {
   "study": 28,
-  "lefebvre": 7
+  "lefebvre": 7,
+  "lasance": 1
  },
  "rows": [
   {
@@ -423,8 +424,8 @@
     "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pre-1955-own-masses-for-the-dead-latin-2b651ec3",
     "artifact.triptych.pre-1955-own-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.prayers-5f62d4b7"
    ],
-   "english_sha256": "925dfe128235708adf674ed09006018a634a0e5049edfd83c34f47c05c52fa71",
-   "change": "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1513, changed only where this Latin differs: the cardinal's rank is named.",
+   "english_sha256": "a5dceaf3530d9e20bf9c1e1114a4baccfe1edf4c2568618dd597884eadbee13a",
+   "change": "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1513, changed only where this Latin differs: the cardinal's rank is named, and «the saints» became «Thy saints» (Sanctorum tuórum) after the second reading.",
    "taken_from_1962": {
     "mass": "requiem-man",
     "proper": "Collect",
@@ -686,6 +687,19 @@
    "printed_page": "176-177",
    "pdf_page": "210-211",
    "english_sha256": "e5b83202c920250f21ea84970f60aaca377948f23673cdcafa7192d535f143dd"
+  },
+  {
+   "target": [
+    "s-ioannis-damasceni-confessoris-ecclesiae-doctoris",
+    "main",
+    "Offertory",
+    "all",
+    2
+   ],
+   "book": "Lasance (1945)",
+   "printed_page": "962",
+   "pdf_page": "955",
+   "english_sha256": "5cf4a3e776bb05fb4510c84ba5e02b8108bfb795212ba664efed2717a96e65d9"
   }
  ]
 }

@@ -17,7 +17,7 @@ masses = [
   "votive-cross",
   "votive-passion",
 ]
-evidence_sha256 = "3796291ff3a0ff1659fb6357c74b83734c2a657ef7d0a1111f3d25db8627d617"
+evidence_sha256 = "b7caaa10c1490b87add73acb7041c0e9a9aaf7530c6ad4f515e4add9ed0e932d"
 transformations = [
   "join printed line wraps",
   "regularize initials",
@@ -29,7 +29,7 @@ transformations = [
 
 [body]
 passage_id = "passage.triptych.pre-1955-weekday-votive-masses-latin-projection.editorial-projection-2026-12-23.all-prayers"
-artifact_id = "artifact.triptych.pre-1955-weekday-votive-masses-latin-projection.editorial-projection-2026-12-23.prayers-e4516fa9"
+artifact_id = "artifact.triptych.pre-1955-weekday-votive-masses-latin-projection.editorial-projection-2026-12-23.prayers-af2ba616"
 
 [witness]
 edition_id = "edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920"
@@ -51,7 +51,7 @@ page_images = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-qu
 
 [review]
 path = "src/sources/inventories/reviews/pre-1955-attestations-weekday-votive-masses-review-v1.toml"
-sha256 = "a8e0fe2b97291e286b383e1d3fc5e83ec4a9575b702cc2da673431024a1656b2"
+sha256 = "e99b6d95ce162e012971542b2f6c7c21d2f541d9ceedaf7cd6b41d089249b86e"
 
 [[entries]]
 mass = "votive-trinity"
@@ -683,13 +683,14 @@ course = ""
 cycle = ""
 occurrence = 1
 base_text_sha256 = "110f1db293ac99d2ce281fa52c0245d19006f4040d79d433fb3f265cdc6ec832"
-text_sha256 = "4ae5974daa2884514d66c7ad9bb6d09d4dbd586ab12c3b2468071aeaf4e5a46c"
+text_sha256 = "e902d908794853017b5cc013133b1e6be3a2baa6a107dc577538b1afbf6d8dac"
 line = 39
 evidence = "page-images-read"
 witness_place = "printed p. [71], PDF p. 1037, left column"
 control_place = "printed p. [72], PDF p. 950, left column"
 conclusion = ""
 inherited_conclusion = ""
+corrections = [{ printed = "mánducat", read = "mandúcat", basis = "control-page-image" }]
 
 [[entries]]
 mass = "votive-eucharist"
@@ -715,13 +716,14 @@ course = ""
 cycle = ""
 occurrence = 1
 base_text_sha256 = "a5540da25b258c1329fb47b9537a3fa5860087f11c34718db0391db726cd24a1"
-text_sha256 = "e1dba1a360b8e59a3a3cbf361021076d0d952fd17f2905fa68a25417129d1147"
+text_sha256 = "10ed1a989184ed7ec6ad78f7d3f5c6b830f3b8a7a3fbb585c253de251a9c11c1"
 line = 41
 evidence = "page-images-read"
 witness_place = "printed p. [71], PDF p. 1037, right column"
 control_place = "printed p. [72], PDF p. 950, left column, continuing in the right column"
 conclusion = ""
 inherited_conclusion = ""
+corrections = [{ printed = "mánducat", read = "mandúcat", basis = "control-page-image" }]
 
 [[entries]]
 mass = "votive-eucharist"

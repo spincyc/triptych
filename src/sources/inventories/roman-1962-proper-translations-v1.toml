@@ -16,6 +16,8 @@ recorded_on = "2026-08-02"
 merge = """
 Dated 2026-12-24: every text of this calendar now has English. The last 135 gaps are filled. Lefebvre (1925) prints 43 of them, which earlier notes denied; those are entered from its page images. The other 92 are study translations by Triptych: 47 follow the English of Lasance or Lefebvre for a prayer that differs only in number, in the persons named, in the ending or in a like detail, and say so; 45 are new. An AI agent made them and a second AI agent read every one against the Latin; no person has reviewed them. workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json gives the finding and its settlement for each text, and the note of each gap that was replaced.
 
+Dated 2026-12-24, later the same day: the Introit of the three Masses of All Souls, until then a study translation, now has the English that Lasance prints for the Mass for the Dead (printed p. 1501). An AI agent read it on the page image; no second reader has.
+
 Dated 2026-10-29: 141 independently reviewed original English study translations now render the actual held public-domain Latin, with exact source-body hashes, registered passage and publication-artifact bindings. They preserve each actual conclusion extent and any rubric-only cue, and do not claim approved or historical English. The earlier historical-witness refusals are preserved in workflows/reviews/missal-english-completion-2026-10-29/roman-1962/replaced-absences.json; remaining whole-body gaps retain their original dictionaries.
 
 Dated2026-10-26 closed eighteen-context source composition:17 own-source receiving owners and one separately approved one-semicolon Jan1 donor relation. Literal source English/cues and complete target proofs remain unchanged. This batch adds16 distinct physical historical prayer bodies,17 receiving source-verification records and18 recipient publication proofs. Two receiving associations reuse a historical body: the second Saturday form shares a newly recovered printed prayer, and Jan1 retains one already-admitted donor body. Global legacy source-body counters continue to count distinct source-verification IDs. No general conclusion, punctuation or donor rule is introduced.
@@ -37252,15 +37254,24 @@ form_id = "first"
 proper = "Introit"
 cycle = "all"
 occurrence = 1
-source_latin_sha256 = "ce029ed78ae092de0876d3328094516253684da821e2f40b602a5381df357692"
-source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-11-24-four-esdras-chants.requiem-introit-la"
-source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-11-24-four-esdras-chants.four-esdras-chants-fc0518ed", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+witness = "lasance-1945-printing-1946"
+printed_page = "1501"
+ia_leaf = 1524
+ia_leaf_range = [1524, 1524]
+artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ia-google-facsimile-pdf-4573991d"
+passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.requiem-introit-english-all-souls-first-verify"
+collated = "Requiem Introit. English and facing Latin, printed p. 1501, artifact PDF p. 1525 (IA leaf 1524)."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.requiem-introit-english-7bff585f"
+publication_artifact_sha256 = "7bff585f92c57171ca75033266dab9bffed170b8a006429b3fef968cdef0d423"
+publication_passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.requiem-introit-english-all-souls-first-publish"
+witness_note = "The Introit of the Common or Daily Mass for the Dead, which the book prints beside the same Latin; All Souls takes its Introit from there. The English adds “O Lord” before “hear my prayer”. The Latin and the English both give only the first words of the repeated antiphon; they are kept as printed."
 
 [[entries.translations]]
 lang = "en"
-rights = "project-created"
-text = "Grant them eternal rest, O Lord, and let perpetual light shine on them. Ps. 64:2–3. A hymn is fitting for you, O God, in Zion, and to you a vow will be fulfilled in Jerusalem. Hear my prayer. All flesh will come to you. Grant them eternal rest, O Lord, and let perpetual light shine on them."
-notice = "Original English study translation by Triptych from the 1922 Tours Mame on the stated 1962 chant appointment."
+rights = "public-domain"
+source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
+text = "Eternal rest give to them, O Lord; and let perpetual light shine upon them. Ps. 64, 2, 3. A hymn, O God, becometh Thee in Sion; and a vow shall be paid to Thee in Jerusalem: O Lord, hear my prayer; all flesh shall come to Thee. Eternal rest, etc."
 
 [[entries]]
 mass = "commemoratione-omnium-fidelium-defunctorum"
@@ -37268,15 +37279,24 @@ form_id = "second"
 proper = "Introit"
 cycle = "all"
 occurrence = 1
-source_latin_sha256 = "ce029ed78ae092de0876d3328094516253684da821e2f40b602a5381df357692"
-source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-11-24-four-esdras-chants.requiem-introit-la"
-source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-11-24-four-esdras-chants.four-esdras-chants-fc0518ed", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+witness = "lasance-1945-printing-1946"
+printed_page = "1501"
+ia_leaf = 1524
+ia_leaf_range = [1524, 1524]
+artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ia-google-facsimile-pdf-4573991d"
+passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.requiem-introit-english-all-souls-second-verify"
+collated = "Requiem Introit. English and facing Latin, printed p. 1501, artifact PDF p. 1525 (IA leaf 1524)."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.requiem-introit-english-7bff585f"
+publication_artifact_sha256 = "7bff585f92c57171ca75033266dab9bffed170b8a006429b3fef968cdef0d423"
+publication_passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.requiem-introit-english-all-souls-second-publish"
+witness_note = "The Introit of the Common or Daily Mass for the Dead, which the book prints beside the same Latin; All Souls takes its Introit from there. The English adds “O Lord” before “hear my prayer”. The Latin and the English both give only the first words of the repeated antiphon; they are kept as printed."
 
 [[entries.translations]]
 lang = "en"
-rights = "project-created"
-text = "Grant them eternal rest, O Lord, and let perpetual light shine on them. Ps. 64:2–3. A hymn is fitting for you, O God, in Zion, and to you a vow will be fulfilled in Jerusalem. Hear my prayer. All flesh will come to you. Grant them eternal rest, O Lord, and let perpetual light shine on them."
-notice = "Original English study translation by Triptych from the 1922 Tours Mame on the stated 1962 chant appointment."
+rights = "public-domain"
+source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
+text = "Eternal rest give to them, O Lord; and let perpetual light shine upon them. Ps. 64, 2, 3. A hymn, O God, becometh Thee in Sion; and a vow shall be paid to Thee in Jerusalem: O Lord, hear my prayer; all flesh shall come to Thee. Eternal rest, etc."
 
 [[entries]]
 mass = "commemoratione-omnium-fidelium-defunctorum"
@@ -37284,15 +37304,24 @@ form_id = "third"
 proper = "Introit"
 cycle = "all"
 occurrence = 1
-source_latin_sha256 = "ce029ed78ae092de0876d3328094516253684da821e2f40b602a5381df357692"
-source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-11-24-four-esdras-chants.requiem-introit-la"
-source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-11-24-four-esdras-chants.four-esdras-chants-fc0518ed", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+witness = "lasance-1945-printing-1946"
+printed_page = "1501"
+ia_leaf = 1524
+ia_leaf_range = [1524, 1524]
+artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ia-google-facsimile-pdf-4573991d"
+passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.requiem-introit-english-all-souls-third-verify"
+collated = "Requiem Introit. English and facing Latin, printed p. 1501, artifact PDF p. 1525 (IA leaf 1524)."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.requiem-introit-english-7bff585f"
+publication_artifact_sha256 = "7bff585f92c57171ca75033266dab9bffed170b8a006429b3fef968cdef0d423"
+publication_passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.requiem-introit-english-all-souls-third-publish"
+witness_note = "The Introit of the Common or Daily Mass for the Dead, which the book prints beside the same Latin; All Souls takes its Introit from there. The English adds “O Lord” before “hear my prayer”. The Latin and the English both give only the first words of the repeated antiphon; they are kept as printed."
 
 [[entries.translations]]
 lang = "en"
-rights = "project-created"
-text = "Grant them eternal rest, O Lord, and let perpetual light shine on them. Ps. 64:2–3. A hymn is fitting for you, O God, in Zion, and to you a vow will be fulfilled in Jerusalem. Hear my prayer. All flesh will come to you. Grant them eternal rest, O Lord, and let perpetual light shine on them."
-notice = "Original English study translation by Triptych from the 1922 Tours Mame on the stated 1962 chant appointment."
+rights = "public-domain"
+source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
+text = "Eternal rest give to them, O Lord; and let perpetual light shine upon them. Ps. 64, 2, 3. A hymn, O God, becometh Thee in Sion; and a vow shall be paid to Thee in Jerusalem: O Lord, hear my prayer; all flesh shall come to Thee. Eternal rest, etc."
 
 [[entries]]
 mass = "commemoratione-omnium-fidelium-defunctorum"

@@ -21,7 +21,7 @@ masses = [
   "votive-good-death",
   "votive-any-necessity",
 ]
-evidence_sha256 = "a663ebc6e0b397a61a4711e096ea8716e61c7f650aeecf6e990f142fb6c5ea8f"
+evidence_sha256 = "a3298f8d86ed78f69cee77926dbbe7f36f5227731c4774b6c5d68bb96fe46896"
 transformations = [
   "join printed line wraps",
   "regularize initials",
@@ -33,7 +33,7 @@ transformations = [
 
 [body]
 passage_id = "passage.triptych.pre-1955-votive-masses-for-needs-latin-projection.editorial-projection-2026-12-23.all-prayers"
-artifact_id = "artifact.triptych.pre-1955-votive-masses-for-needs-latin-projection.editorial-projection-2026-12-23.prayers-bb952539"
+artifact_id = "artifact.triptych.pre-1955-votive-masses-for-needs-latin-projection.editorial-projection-2026-12-23.prayers-848347f4"
 
 [witness]
 edition_id = "edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920"
@@ -55,7 +55,7 @@ page_images = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-qu
 
 [review]
 path = "src/sources/inventories/reviews/pre-1955-attestations-votive-masses-for-needs-review-v1.toml"
-sha256 = "ae87c702dce4fa4b6e58adfa96a0d10fb3be4bb47d5bcabe74a078ba7ead4d3d"
+sha256 = "cd25582449a3af1afdca1c6ad39b6a6c04ca8e1f06d9823226b3463418f32dd9"
 
 [[entries]]
 mass = "votive-pope-election"
@@ -1404,15 +1404,15 @@ course = ""
 cycle = ""
 occurrence = 1
 base_text_sha256 = "cc2ee416122700b6a07642a754da0a11dad233d26ae31f8db72447c1a0734e83"
-text_sha256 = "44cc70b3f6659e45f8f0eaed1d61fcfb37a564206eda6779a1944615e8c9a4df"
+text_sha256 = "23e552e71f8b6277367bc25c3882a47b077d1d322fa76785430a8eaa8c8153e3"
 line = 83
 evidence = "page-images-read"
 witness_place = "printed p. [106], PDF p. 1072, right column"
 control_place = "printed p. [105], PDF p. 983, right column"
 conclusion = ""
 inherited_conclusion = ""
-corrections = [{ printed = "avertis", read = "avértis", basis = "pointing" }]
-note = "The 1922 printing gives this chant without the Paschal-time alleluia in brackets; the Bonn printing has it. The 1922 printing stresses «obliviscéris», the future; Bonn stresses «oblivísceris»."
+corrections = [{ printed = "avertis", read = "avértis", basis = "pointing" }, { printed = "oblivísceris", read = "obliviscéris", basis = "control-page-image" }]
+note = "The 1922 printing gives this chant without the Paschal-time alleluia in brackets; the Bonn printing has it. Bonn stresses «oblivísceris», the present; the 1922 printing stresses «obliviscéris», the future, which is kept here."
 
 [[entries]]
 mass = "votive-good-death"

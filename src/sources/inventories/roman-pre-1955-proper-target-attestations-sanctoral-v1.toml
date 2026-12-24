@@ -271,7 +271,7 @@ masses = [
   "comm-s-thomae-episcopi-martyris",
   "comm-s-silvestri-i-papae-confessoris",
 ]
-evidence_sha256 = "51b2c9c87c62ed37c162f0c8b62fecabfaf62f2bd8b1dcbfc5b41cf24fc9d453"
+evidence_sha256 = "632a782cc2b4fbbcc7f07a381ff5a85c57254420152c52b5e537b4651234130c"
 transformations = [
   "join printed line wraps",
   "regularize initials",
@@ -283,7 +283,7 @@ transformations = [
 
 [body]
 passage_id = "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers"
-artifact_id = "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-663b4768"
+artifact_id = "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-ff1324b4"
 
 [witness]
 edition_id = "edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920"
@@ -316,7 +316,7 @@ page_images = "passage.anselm-schott.das-vollstandige-romische-messbuch.herder-s
 
 [review]
 path = "src/sources/inventories/reviews/pre-1955-attestations-sanctoral-review-v1.toml"
-sha256 = "d0cb04dfca66b8217225aad2ce2fed3900cfbee5df616a5c50b32b722f109925"
+sha256 = "b5f852840690afbee56f2f3c6d348d4c5cfd7f017a5fd534b8de97fdc213a6d3"
 
 [[entries]]
 mass = "purificatione-beatae-mariae-virginis"
@@ -2034,11 +2034,10 @@ text_sha256 = "eaa8d5974c1a737b39824e975427e4c8373ad69ca8b88541b4daae5de68e45dd"
 line = 96
 evidence = "typeset-and-scan-text-spots-read"
 witness_place = "printed p. 529, PDF p. 633, left column, continuing in the right column"
-control_place = "printed p. 541, PDF p. 655, right column"
+control_place = "printed p. 522, PDF p. 636, left column, continuing in the right column"
 conclusion = "Per Dóminum."
 inherited_conclusion = "Per Dominum nostrum Jesum Christum, Filium tuum: Qui tecum vivit et regnat\nin unitate."
 spots_read = ["hostias", "beati"]
-note = "The place named in the 1922 missal belongs to another Mass, which prints the same words. Where this prayer names the saint, that place prints «Lúcii»."
 corrections = [{ printed = "Martyris", read = "Mártyris", basis = "control-page-image" }, { printed = "dicatas", read = "dicátas", basis = "control-page-image" }]
 
 [[entries]]
@@ -4691,7 +4690,7 @@ course = ""
 cycle = ""
 occurrence = 1
 base_text_sha256 = "7978e4b6df9c1a15926849c3eefed4aa438e8d00895cb9011a3e04bd5226fd01"
-text_sha256 = "abec0059bd370022a4f5ba649eeec0d783e29baf63a437d627fbe842b15ce476"
+text_sha256 = "c8a4f9354d45b2b2d3849b734b35c1c5a8ff859ed1d0c4215ea756bf24ddfdb6"
 line = 247
 evidence = "typeset-and-scan-text-spots-read"
 witness_place = "printed p. 634, PDF p. 738, right column"
@@ -4704,6 +4703,7 @@ corrections = [
   { printed = "mysterio", read = "mystério", basis = "control-page-image" },
   { printed = "Martyris", read = "Mártyris", basis = "control-page-image" },
   { printed = "gubernari", read = "gubernári", basis = "control-page-image" },
+  { printed = "quæsumus", read = "quǽsumus", basis = "control-page-image" },
 ]
 
 [[entries]]

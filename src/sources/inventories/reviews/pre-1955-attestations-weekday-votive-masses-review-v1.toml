@@ -2,9 +2,9 @@ schema = "triptych-proper-target-attestation-review/v1"
 batch = "weekday-votive-masses"
 disposition = "accepted"
 independent = true
-reviewer = "An independent Claude reading agent, page-image review on 23 December 2026. It did not take part in the transcription."
-method = "The collating agent read each prayer in full on the page image of Tours, and compared its words by script with the typeset text of Bonn. The independent reader then read all 22 in full on both page images against typed texts. Five words had been altered on purpose, and the reader reported all five. Every other word agreed, apart from the word Apóstoli that Tours lacks in one prayer, which its row names. The two misprints of Bonn that the rows correct are full stops for commas. The 36 chants were added on 24 December 2026. The collating agent read each in full on both page images, and compared its words by script with the typeset text of Bonn. The independent reader has not read the chants."
-entries_sha256 = "0dfd1d0837145272b89e5152a8990a7433cf55f928a7c2dd3444072f38993eb3"
+reviewer = "An independent Claude reading agent, page-image review on 23 December 2026. It did not take part in the transcription. Another AI agent, which did not take part either, read the chants on 24 December 2026."
+method = "The collating agent read each prayer in full on the page image of Tours, and compared its words by script with the typeset text of Bonn. The independent reader then read all 22 in full on both page images against typed texts. Five words had been altered on purpose, and the reader reported all five. Every other word agreed, apart from the word Apóstoli that Tours lacks in one prayer, which its row names. The two misprints of Bonn that the rows correct are full stops for commas. The 36 chants were added on 24 December 2026. The collating agent read each in full on both page images, and compared its words by script with the typeset text of Bonn. On 24 December 2026 a second AI agent read all 36 in full on the page images of both printings, against typed texts; 14 of the 164 texts of that reading had a word altered on purpose, and the agent reported all 14. No person has read them. Every other word agreed, apart from the differences between the printings that the rows name. The agent pointed out one accent, mandúcat in the two forms of the Alleluia of the Eucharist, which now follows the 1922 page."
+entries_sha256 = "fdeceeaba3a8c2546676c959fb4a291c79bb844cfaa75684d922ed0a394ff7c2"
 page_reads = [
   "votive-trinity|main|Tract|||1",
   "votive-trinity|main|Alleluia (Tempore paschali)|||1",
@@ -68,7 +68,7 @@ page_reads = [
 spot_reads = []
 
 [sample]
-selection = "The independent reader read every prayer of the batch, and none of its chants. The sample is all the prayers."
+selection = "The independent reader read every prayer of the batch. The sample is all the prayers. A second AI agent later read every chant."
 rows = [
   "votive-angels|main|Postcommunion|||1",
   "votive-joseph|main|Collect|||1",
