@@ -35,7 +35,7 @@ masses = [
   "missa-de-s-maria-in-sabbato-4",
   "missa-de-s-maria-in-sabbato-5",
 ]
-evidence_sha256 = "d90d6ba86f2dadb60021dd03e823bb7942d6fbd998e48767965949be2d6c4d9a"
+evidence_sha256 = "94a2702fca95374217d31cdf32b04432711b14286fed90db69147f452ae7d35b"
 transformations = [
   "join printed line wraps",
   "regularize initials",
@@ -47,7 +47,7 @@ transformations = [
 
 [body]
 passage_id = "passage.triptych.pre-1955-commons-latin-projection.editorial-projection-2026-12-23.all-prayers"
-artifact_id = "artifact.triptych.pre-1955-commons-latin-projection.editorial-projection-2026-12-23.prayers-a5017341"
+artifact_id = "artifact.triptych.pre-1955-commons-latin-projection.editorial-projection-2026-12-23.prayers-b2e912fb"
 
 [witness]
 edition_id = "edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920"
@@ -71,7 +71,7 @@ text_layers = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-qu
 
 [review]
 path = "src/sources/inventories/reviews/pre-1955-attestations-commons-review-v1.toml"
-sha256 = "b51fb1f24bbaed1cd27cd87ba59eb29d8c9b9832f188b6c628fbbd415e36c078"
+sha256 = "5581be4d8101b8d8c4c6a005a004982f581fe9b736b73218ed4c2b526934ddf2"
 
 [[entries]]
 mass = "commune-unius-martyris-1"
@@ -81,7 +81,7 @@ course = ""
 cycle = ""
 occurrence = 1
 base_text_sha256 = "8ea87dff0e938627fd30710a37dc20eab6a80b7a1d830adef7898e5488eac9d1"
-text_sha256 = "2337a46634c487d8021fdfaa287e0424433dee4ed9092dd411e2cc09a6faa9a4"
+text_sha256 = "0fa037bb77c20684bbeeb0e39bd37d9172985d50b1df442c5f73ed4904a9f3da"
 line = 1
 evidence = "page-images-read"
 witness_place = "printed p. [3], PDF p. 969, left column"
@@ -89,6 +89,7 @@ control_place = "printed p. [16], PDF p. 894, left column"
 conclusion = "Per Dóminum."
 inherited_conclusion = "Per Dominum."
 note = "The place named in the 1922 missal belongs to another Mass, which prints the same words."
+corrections = [{ printed = "Martyris", read = "Mártyris", basis = "control-page-image" }]
 
 [[entries]]
 mass = "commune-unius-martyris-1"
@@ -134,13 +135,14 @@ course = ""
 cycle = ""
 occurrence = 1
 base_text_sha256 = "cad66fd0084404e147448d4938c924839bb005ad0035a98a93166b623941a9ab"
-text_sha256 = "fd668de6fb8935fbe15365e783dac9b71b4d221f45f784165d0ab34479da3b42"
+text_sha256 = "df095cc74c514f3c398c0c40d1d1fe4fbcd7ffdbc4389b92a8c9b39beba43e2b"
 line = 4
 evidence = "page-images-read"
 witness_place = "printed p. [16], PDF p. 982, left column"
 control_place = "printed p. [16], PDF p. 894, left column"
 conclusion = "Per Dóminum."
 inherited_conclusion = "Per Dominum nostrum Jesum Christum, Filium tuum: Qui\ntecum vivit et regnat in unitate."
+corrections = [{ printed = "cólímus", read = "cólimus", basis = "control-page-image" }]
 
 [[entries]]
 mass = "commune-unius-martyris-2"
@@ -390,7 +392,7 @@ course = ""
 cycle = ""
 occurrence = 1
 base_text_sha256 = "59b0bdb4319ca305233c629223f74e5504399f9d5a9895b4e5e664b0f6e19e7c"
-text_sha256 = "4fa3240019edcfe6e90d456ab94e4f118b1cb5782b0529d8a789304f1b71aff6"
+text_sha256 = "802df8215b0be5c1cc9a92554c8f55705d477f60f8ff97f165cc9b15c2ebbecb"
 line = 19
 evidence = "typeset-and-scan-text-spots-read"
 witness_place = "printed p. [18], PDF p. 984, left column, continuing in the right column"
@@ -398,6 +400,7 @@ control_place = "printed p. [18], PDF p. 896, right column"
 conclusion = "Per Dóminum nostrum."
 inherited_conclusion = "Per Dominum."
 spots_read = ["deus"]
+corrections = [{ printed = "tuorum", read = "tuórum", basis = "control-page-image" }]
 
 [[entries]]
 mass = "commune-plurimorum-martyrum-3"
@@ -441,13 +444,14 @@ course = ""
 cycle = ""
 occurrence = 1
 base_text_sha256 = "6a8bb0221634314ca1d5d206761b970f7fbc4fb1ac405b99a3db666defd75662"
-text_sha256 = "fd668de6fb8935fbe15365e783dac9b71b4d221f45f784165d0ab34479da3b42"
+text_sha256 = "df095cc74c514f3c398c0c40d1d1fe4fbcd7ffdbc4389b92a8c9b39beba43e2b"
 line = 22
 evidence = "page-images-read"
 witness_place = "printed p. [16], PDF p. 982, left column"
 control_place = "printed p. [16], PDF p. 894, left column"
 conclusion = "Per Dóminum."
 inherited_conclusion = "Per Dominum."
+corrections = [{ printed = "cólímus", read = "cólimus", basis = "control-page-image" }]
 
 [[entries]]
 mass = "commune-martyrum-tempore-paschali-1"
@@ -1173,7 +1177,7 @@ course = ""
 cycle = ""
 occurrence = 1
 base_text_sha256 = "9402b810fe17d2007811f23f4ef2af2191c2e89b6e79a500a5214a8fc857f727"
-text_sha256 = "93911cf2ff2a341259c57fa64235fb15c41230f6c77ef7d240f51320a47f75df"
+text_sha256 = "95fe9c0d0459b0c36edc831922522aa5da172ce67de9919e3239e44caa4bf5c4"
 line = 63
 evidence = "typeset-and-scan-text-spots-read"
 witness_place = "printed p. [37], PDF p. 1003, right column"
@@ -1181,6 +1185,7 @@ control_place = "printed p. [37], PDF p. 915, right column"
 conclusion = "Per Dóminum nostrum."
 inherited_conclusion = "Per Dominum\nnostrum Jesum Christum."
 spots_read = ["exaudi"]
+corrections = [{ printed = "affectu", read = "afféctu", basis = "control-page-image" }]
 
 [[entries]]
 mass = "commune-virginum-3"
@@ -1222,7 +1227,7 @@ course = ""
 cycle = ""
 occurrence = 1
 base_text_sha256 = "41f67809f1aa5bcab0a7534f161a38b69eca31944dc4686f75d63df7fe6b1b7b"
-text_sha256 = "93911cf2ff2a341259c57fa64235fb15c41230f6c77ef7d240f51320a47f75df"
+text_sha256 = "95fe9c0d0459b0c36edc831922522aa5da172ce67de9919e3239e44caa4bf5c4"
 line = 66
 evidence = "typeset-and-scan-text-spots-read"
 witness_place = "printed p. [37], PDF p. 1003, right column"
@@ -1230,6 +1235,7 @@ control_place = "printed p. [37], PDF p. 915, right column"
 conclusion = "Per Dóminum nostrum."
 inherited_conclusion = "Per Dominum."
 spots_read = ["exaudi"]
+corrections = [{ printed = "affectu", read = "afféctu", basis = "control-page-image" }]
 
 [[entries]]
 mass = "commune-non-virginum-1"
@@ -1388,7 +1394,7 @@ course = ""
 cycle = ""
 occurrence = 1
 base_text_sha256 = "e03058364810bffbd72566abfbed41e5527875fc6b63e226f7f81df07f036451"
-text_sha256 = "fc23bba172782540a6df28a18efd7b6fef88d0c6613421a328ed2d883ac1c907"
+text_sha256 = "41dc458402112838ca031bb32e5848ae378b9cecdbb350d6d024c5053f72b91b"
 line = 75
 evidence = "typeset-and-scan-text-spots-read"
 witness_place = "printed p. [45], PDF p. 1011, right column, continuing on PDF p. 1012"
@@ -1396,6 +1402,7 @@ control_place = "printed p. [47], PDF p. 925, right column"
 conclusion = "Per Dóminum."
 inherited_conclusion = "Per Dominum nostrum Jesum Christum, Filium tuum: Qui tecum vivit\net regnat in unitate."
 spots_read = ["domine", "praemia"]
+corrections = [{ printed = "adjuvante", read = "adjuvánte", basis = "control-page-image" }]
 
 [[entries]]
 mass = "commune-dedicationis-ecclesiae"

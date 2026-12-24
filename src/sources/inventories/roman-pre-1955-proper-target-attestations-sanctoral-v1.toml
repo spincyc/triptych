@@ -271,7 +271,7 @@ masses = [
   "comm-s-thomae-episcopi-martyris",
   "comm-s-silvestri-i-papae-confessoris",
 ]
-evidence_sha256 = "a490bc91fbf46c92be7c8fe551ebc1f3e488bf0d39f18f6a042c887774789540"
+evidence_sha256 = "51b2c9c87c62ed37c162f0c8b62fecabfaf62f2bd8b1dcbfc5b41cf24fc9d453"
 transformations = [
   "join printed line wraps",
   "regularize initials",
@@ -283,7 +283,7 @@ transformations = [
 
 [body]
 passage_id = "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers"
-artifact_id = "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-49c39457"
+artifact_id = "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-663b4768"
 
 [witness]
 edition_id = "edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920"
@@ -316,7 +316,7 @@ page_images = "passage.anselm-schott.das-vollstandige-romische-messbuch.herder-s
 
 [review]
 path = "src/sources/inventories/reviews/pre-1955-attestations-sanctoral-review-v1.toml"
-sha256 = "d96e249fcb8ac55db6cf70ca9ff9e5faed87bf352fc382c785e0b5f59b6773a0"
+sha256 = "aa5061b802350a7631dfd2b2932f45c530003fcd66bc8cb1583afcf1e62dc3af"
 
 [[entries]]
 mass = "purificatione-beatae-mariae-virginis"
@@ -1608,7 +1608,7 @@ course = ""
 cycle = ""
 occurrence = 1
 base_text_sha256 = "4beeffcce351f10c0318560a3072f37c3e50ddce5221062f849137cb957f3e05"
-text_sha256 = "a4c413b4238891bbee6dbbd19aaf89fe3b2323ed099ff141bd57bcbd21553f2f"
+text_sha256 = "d3421592ab4837358d18e0c1eaeb87975a074f80a0782f93f1a83c39784be426"
 line = 73
 evidence = "page-images-read"
 witness_place = "printed p. [3], PDF p. 969, left column"
@@ -1617,6 +1617,7 @@ conclusion = "Per Dóminum."
 inherited_conclusion = "Per Dominum."
 printed_under = "the first Mass of the Common of One Martyr, to which this feast's entry refers"
 note = "The place named in the 1922 missal belongs to another Mass, which prints the same words. Both printings give the Common's «N.»; the name is filled in as the 1962 text has it."
+corrections = [{ printed = "Martyris", read = "Mártyris", basis = "control-page-image" }]
 
 [[entries]]
 mass = "s-timothei-episcopi-martyris"
@@ -1763,7 +1764,7 @@ course = ""
 cycle = ""
 occurrence = 1
 base_text_sha256 = "5af10ff8f0a15733f772fdfb6bb8b47b25ab536023c2fa78f4c074223ee80f77"
-text_sha256 = "64063347c8c532f9ba2dc53c5d1e5fdc99588357063e2af25c41d0b5cb0fe2ef"
+text_sha256 = "9b93ab44275e61ddf314869e54382e352492b669c31dbbfba84afedef105a2fa"
 line = 82
 evidence = "typeset-and-scan-text-spots-read"
 witness_place = "printed p. 520, PDF p. 624, left column, continuing in the right column"
@@ -1779,6 +1780,7 @@ spots_read = [
   "etiam",
   "gaudeamus",
 ]
+corrections = [{ printed = "Polycarpi", read = "Polycárpi", basis = "control-page-image" }, { printed = "Martyris", read = "Mártyris", basis = "control-page-image" }]
 
 [[entries]]
 mass = "s-polycarpi-episcopi-martyris"
@@ -1997,7 +1999,7 @@ course = ""
 cycle = ""
 occurrence = 1
 base_text_sha256 = "ad83876a6bbb6cc0019f4350312005f38049aafbc85f9a14c92879de3df3f654"
-text_sha256 = "51e13eaa2af26883ec35a1389e38ef978ce1b8852d8033d66a685ecfe8bd0356"
+text_sha256 = "eb85622adce99008c2ae374fb2b4467a4f13a3829b3275d06d76573292efe10d"
 line = 95
 evidence = "typeset-and-scan-text-spots-read"
 witness_place = "printed p. 528, PDF p. 632, left column"
@@ -2011,7 +2013,13 @@ spots_read = [
   "tui",
   "pontificis",
 ]
-corrections = [{ printed = "Martyristui", read = "Martyris tui", basis = "control-page-image" }]
+corrections = [
+  { printed = "Martyristui", read = "Mártyris tui", basis = "control-page-image" },
+  { printed = "respice", read = "réspice", basis = "control-page-image" },
+  { printed = "actionis", read = "actiónis", basis = "control-page-image" },
+  { printed = "Pontificis", read = "Pontíficis", basis = "control-page-image" },
+  { printed = "gloriosa", read = "gloriósa", basis = "control-page-image" },
+]
 note = "The 1922 missal misprints «non prótegat» there."
 
 [[entries]]
@@ -2022,7 +2030,7 @@ course = ""
 cycle = ""
 occurrence = 1
 base_text_sha256 = "d7cd4da788ea7900b4c2221aa185aff7ec78f5a29915f62f44b39c452df3f72a"
-text_sha256 = "37d43828c481248681546fbba3516956b5c9bb859d363bd7b61cd0d97390e29e"
+text_sha256 = "eaa8d5974c1a737b39824e975427e4c8373ad69ca8b88541b4daae5de68e45dd"
 line = 96
 evidence = "typeset-and-scan-text-spots-read"
 witness_place = "printed p. 529, PDF p. 633, left column, continuing in the right column"
@@ -2031,6 +2039,7 @@ conclusion = "Per Dóminum."
 inherited_conclusion = "Per Dominum nostrum Jesum Christum, Filium tuum: Qui tecum vivit et regnat\nin unitate."
 spots_read = ["hostias", "beati"]
 note = "The place named in the 1922 missal belongs to another Mass, which prints the same words. Where this prayer names the saint, that place prints «Lúcii»."
+corrections = [{ printed = "Martyris", read = "Mártyris", basis = "control-page-image" }, { printed = "dicatas", read = "dicátas", basis = "control-page-image" }]
 
 [[entries]]
 mass = "s-ignatii-episcopi-martyris"
@@ -4682,7 +4691,7 @@ course = ""
 cycle = ""
 occurrence = 1
 base_text_sha256 = "7978e4b6df9c1a15926849c3eefed4aa438e8d00895cb9011a3e04bd5226fd01"
-text_sha256 = "28383c5444fce5bb6e49071b53739bd4cd6064fa41d9003ca923e15f24396cf4"
+text_sha256 = "abec0059bd370022a4f5ba649eeec0d783e29baf63a437d627fbe842b15ce476"
 line = 247
 evidence = "typeset-and-scan-text-spots-read"
 witness_place = "printed p. 634, PDF p. 738, right column"
@@ -4690,6 +4699,12 @@ control_place = "printed p. 612, PDF p. 726, left column"
 conclusion = "Per Dóminum."
 inherited_conclusion = "Per Dominum nostrum Jesum Christum, Filium\ntuum: Qui tecum vivit et regnat in unitate."
 spots_read = ["sanctificati", "salutari", "quaesumus"]
+corrections = [
+  { printed = "Sanctificati", read = "Sanctificáti", basis = "control-page-image" },
+  { printed = "mysterio", read = "mystério", basis = "control-page-image" },
+  { printed = "Martyris", read = "Mártyris", basis = "control-page-image" },
+  { printed = "gubernari", read = "gubernári", basis = "control-page-image" },
+]
 
 [[entries]]
 mass = "s-norberti-episcopi-confessoris"
@@ -6723,7 +6738,7 @@ course = ""
 cycle = ""
 occurrence = 1
 base_text_sha256 = "17b610e6d2ec67a59f0d39a88df79222c8749c519a9d1bbf574b6c65c8135e13"
-text_sha256 = "9dc401156907e5f46f321c5cc17025b9bac0189e94db68a89d18652816838de6"
+text_sha256 = "f5967740a3525cd55fba29ec5e2c7808b753f25ccfd447bfcd50bd6a03ee9db7"
 line = 361
 evidence = "typeset-and-scan-text-spots-read"
 witness_place = "printed p. 713, PDF p. 817, left column"
@@ -6732,6 +6747,7 @@ conclusion = "Per Dóminum."
 inherited_conclusion = "Per Dominum."
 spots_read = ["exaudi"]
 note = "The place named in the 1922 missal belongs to another Mass, which prints the same words. Where this prayer names the saint, that place prints «Petroníllæ»."
+corrections = [{ printed = "affectu", read = "afféctu", basis = "control-page-image" }]
 
 [[entries]]
 mass = "s-marthae-virginis"
@@ -9485,7 +9501,7 @@ course = ""
 cycle = ""
 occurrence = 1
 base_text_sha256 = "c4f0dd127033ab6842554d9ae3f39bf267cad403effd276c9b02d46a692f299a"
-text_sha256 = "63d599fa75d5de3baad7208ec62db95f618dcb62f4b866824bbfbc40916c9d3e"
+text_sha256 = "78a7c84af6fef64fb2bf1daff5ad29ee877a38226f41cc34924ad8f838bb0741"
 line = 520
 evidence = "typeset-and-scan-text-spots-read"
 witness_place = "printed p. 811, PDF p. 915, right column"
@@ -9494,6 +9510,7 @@ conclusion = "Per Dóminum nostrum."
 inherited_conclusion = "Per Dominum nostrum Jesum Christum,\nFilium tuum: Qui tecum vivit et regnat in unitate."
 spots_read = ["exaudi"]
 note = "The 1922 missal misprints «festiváte» there."
+corrections = [{ printed = "affectu", read = "afféctu", basis = "control-page-image" }]
 
 [[entries]]
 mass = "s-hedwigis-viduae"
