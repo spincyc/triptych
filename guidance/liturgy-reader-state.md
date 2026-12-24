@@ -268,7 +268,7 @@ The v1 inventory is:
 
 | Route | Hash keys | Query keys |
 | --- | --- | --- |
-| Day | `date`, `missal`, `bible`, `orations`, `why`, `ordinary`, `ordinary-lang`, `rubrics`, `mass`, `form`, `translation-witness`, `mode`, `location`, `text-display`, `scripture-companion`, `compare`, `peer-missal`, `territory`, `proper-choices`, `oration-mass`, `oration-territory`, `source-notes`, `sprinkling`, `low-mass-prayers`, and manifest-declared Ordinary variant keys | `data` |
+| Day | `date`, `missal`, `bible`, `orations`, `why`, `ordinary`, `ordinary-lang`, `rubrics`, `mass`, `form`, `translation-witness`, `mode`, `location`, `text-display`, `scripture-companion`, `compare`, `peer-missal`, `territory`, `proper-choices`, `oration-mass`, `oration-territory`, `source-notes`, `sprinkling`, `low-mass-prayers`, `epiphany`, `ascension`, `corpus-christi`, `memorials`, and manifest-declared Ordinary variant keys | `data` |
 | Propers | `missal`, `type`, `mass`, `bible`, `orations`, `form`, `cycle`, `alternative`, `translation-witness`, `mode`, `location`, `text-display`, `scripture-companion`, `ordinary-lang`, `compare`, `peer-orations`, `peer-cycle`, `peer-alternative`, `peer-witness`, `peer-bible`, `proper-choices`, `rubrics`, `source-notes` | `data`, `missals` |
 
 The Order of Mass page (`order-of-mass.html`) names no date and no Mass, so it is
@@ -331,13 +331,38 @@ on which days and in which Masses a part is never used (`days`, `except_days`,
 `except_masses` in the inventory), and the index's `occasions` say which books
 hold these parts.
 
+On Day, four keys say what the reader keeps where the present calendar leaves it
+to the place or to the celebrant: `epiphany` (`january-6` or `sunday`),
+`ascension` and `corpus-christi` (`thursday` or `sunday`), and `memorials`
+(`weekday`, `memorial` or `ask`). The first value of each is the calendar's own
+and is what an absent key means; serialization leaves it out. State holds them
+as `observance`. They choose which Mass opens on a day where the calendar gives
+more than one, and the page names the other with a link. An explicit `mass`
+outranks them. They never change the calendar result and never infer a place.
+
+- The three days are published as two territorial branches. The setting opens
+  one of them; without it the page opens the day the General Roman Calendar
+  prints and says so.
+- On a day with optional memorials the weekday constitutes the day in the
+  published rubrics and the memorials are optional (Universal Norms on the
+  Liturgical Year, 14), so the weekday opens. `memorials=memorial` opens the
+  memorial where there is just one; `memorials=ask` opens the choice.
+
+These are choices of the browser pages. `adaptDayReading` and
+`adaptPropersReading`, which the terminal reader uses, still return the open
+choice. `adaptDayPage` and `adaptPropersPage` build on them: where the source
+ranks one reading as principal they show it and return the others as
+`otherReadings`, for their place in the Mass. Texts the source joins as equals
+are returned unselected, and the page sets out all of them.
+
 ## Remembered setup
 
 A reader's setup is remembered in this browser by `reader-preferences.js` under
-`triptych:liturgy:preferences:v1`. The record holds the twelve setup keys in URL
+`triptych:liturgy:preferences:v1`. The record holds the sixteen setup keys in URL
 spelling: `missal`, `bible`, `orations`, `mode` (`read` or `missal` only),
 `ordinary-lang`, `text-display`, `scripture-companion`, `rubrics`, `why`,
-`source-notes`, `sprinkling` and `low-mass-prayers`. It also holds `translation-language` and `translation-bible`,
+`source-notes`, `sprinkling`, `low-mass-prayers`, `epiphany`, `ascension`,
+`corpus-christi` and `memorials`. It also holds `translation-language` and `translation-bible`,
 the translation to return to from an all-Latin page; no URL carries those two.
 The former record `triptych:liturgy:propers` is still read when the new one is
 absent. Dates, Masses, forms, choices, territory, locations, witnesses,

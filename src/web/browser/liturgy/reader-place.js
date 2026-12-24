@@ -177,7 +177,9 @@
     sprinkling: 'sprinkling setting', 'low-mass-prayers': 'prayers after Low Mass setting',
     'text-display': 'Latin setting', 'scripture-companion': 'Latin Bible setting',
     compare: 'comparison', 'peer-missal': 'second missal', 'peer-bible': 'second Bible',
-    territory: 'region', 'oration-territory': 'region'
+    territory: 'region', 'oration-territory': 'region',
+    epiphany: 'day of the Epiphany', ascension: 'day of the Ascension',
+    'corpus-christi': 'day of Corpus Christi', memorials: 'setting for optional memorials'
   };
   const STATE_PATHS = { civilDate: 'date', edition: 'missal', formulary: 'mass', semanticLocation: 'location',
     selectedReadableFormulary: 'mass', requestedMode: 'mode', textDisplay: 'text-display',

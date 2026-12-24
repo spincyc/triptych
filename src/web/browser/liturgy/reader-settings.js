@@ -360,6 +360,30 @@
       return Object.assign(held, { field: field, occasion: occasion });
     }
 
+    // --- Calendar -------------------------------------------------------------
+    // What the calendar leaves to the place or to the celebrant. The first value
+    // is its own; a missal without such days has no such rows.
+    const calendar = entrance === 'day' ? section('Calendar') : null;
+    const observances = !calendar ? [] : [
+      ['epiphany', 'Epiphany', [['january-6', '6 January'], ['sunday', 'Sunday']]],
+      ['ascension', 'Ascension', [['thursday', 'Thursday'], ['sunday', 'Sunday']]],
+      ['corpus-christi', 'Corpus Christi', [['thursday', 'Thursday'], ['sunday', 'Sunday']]],
+      ['memorials', 'Optional memorials', [['weekday', 'Weekday'], ['memorial', 'Memorial'], ['ask', 'Ask']]]
+    ].map(function (one) {
+      return Object.assign(choiceRow(calendar, 'settings-' + one[0], one[1], one[2], function (value) {
+        observe(one[0], value, value === one[2][0][0]);
+      }), { key: one[0], first: one[2][0][0] });
+    });
+    if (calendar) calendar.appendChild(el('p', 'surface-note',
+      'What opens on the days your place or your parish may keep differently. The other Mass stays one link away.'));
+    function observe(key, value, own) {
+      // Only a day that turns on the choice opens anew; another keeps its address.
+      const turns = ((debug().observances || {}).today || []).indexOf(key) >= 0;
+      navigate(turns ? { [key]: own ? null : value } : {}, { saved: { [key]: value }, place: turns ? false : undefined,
+        removals: turns ? ['mass', 'form', 'territory', 'location', 'proper-choices', 'translation-witness',
+          'oration-mass', 'oration-territory'] : [] });
+    }
+
     // --- Languages ----------------------------------------------------------
     const languages = section('Languages');
     const language = choiceRow(languages, 'settings-language', 'Language',
@@ -601,6 +625,12 @@
         one.input.checked = apparatus[one.field] === true;
         one.input.disabled = !state || comparing;
         one.row.hidden = !state || (debug().occasions || []).indexOf(one.occasion) < 0;
+      });
+      const offered = state && !comparing && (debug().observances || {}).offered || [];
+      if (calendar) calendar.hidden = !offered.length;
+      observances.forEach(function (one) {
+        one.row.hidden = offered.indexOf(one.key) < 0;
+        one.set((state && state.observance || {})[one.key] || Preferences.read(win)[one.key] || one.first);
       });
       if (why) {
         why.input.checked = apparatus.why === true;

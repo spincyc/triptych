@@ -1102,7 +1102,7 @@ class ContractTests(unittest.TestCase):
              "ordinary-lang", "rubrics", "mass", "form", "translation-witness",
              "mode", "location", "text-display", "scripture-companion", "compare", "peer-missal", "territory", "proper-choices",
              "oration-mass", "oration-territory", "source-notes", "sprinkling", "low-mass-prayers",
-             "eucharistic-prayer"],
+             "epiphany", "ascension", "corpus-christi", "memorials", "eucharistic-prayer"],
         )
         self.assertEqual(
             propers["hash"],

@@ -28,7 +28,7 @@
   const STATE_FIELDS = Object.freeze([
     'schema', 'entrance', 'civilDate', 'edition', 'calendar', 'formulary', 'browse',
     'bible', 'languages', 'selectedReadableFormulary', 'requestedMode', 'options',
-    'apparatus', 'form', 'cycle', 'alternative', 'properChoices', 'orationMass', 'orationTerritory', 'semanticLocation', 'sourceHooks',
+    'apparatus', 'form', 'cycle', 'alternative', 'properChoices', 'orationMass', 'orationTerritory', 'semanticLocation', 'sourceHooks', 'observance',
     'coverage', 'unresolvedChoices', 'explicitAbsences', 'comparison', 'textDisplay', 'scriptureCompanion'
   ]);
 
@@ -68,8 +68,14 @@
     'date', 'missal', 'bible', 'orations', 'why', 'ordinary',
     'ordinary-lang', 'rubrics', 'mass', 'form', 'translation-witness', 'mode', 'location', 'text-display', 'scripture-companion',
     'compare', 'peer-missal', 'territory', 'proper-choices', 'oration-mass', 'oration-territory',
-    'source-notes', 'sprinkling', 'low-mass-prayers'
+    'source-notes', 'sprinkling', 'low-mass-prayers', 'epiphany', 'ascension', 'corpus-christi', 'memorials'
   ]);
+  // What the reader keeps where the calendar leaves it to the place or to the
+  // celebrant. The first value is the calendar's own and is never spelled out.
+  const OBSERVANCES = Object.freeze({
+    epiphany: Object.freeze(['january-6', 'sunday']), ascension: Object.freeze(['thursday', 'sunday']),
+    'corpus-christi': Object.freeze(['thursday', 'sunday']), memorials: Object.freeze(['weekday', 'memorial', 'ask'])
+  });
   // Two parts that only some Masses have, shown when the reader asks.
   const OCCASIONS = Object.freeze([['sprinkling', 'sprinkling'], ['low-mass-prayers', 'lowMassPrayers']]);
   const PROPERS_KEYS = Object.freeze([
@@ -824,6 +830,15 @@
         });
       }
     }
+    if (has(value, 'observance')) {
+      if (value.entrance !== 'day' || !object(value.observance)) {
+        errors.push(issue('observance-object', 'observance', 'observances belong to the Day entrance'));
+      } else Object.keys(value.observance).forEach(function (key) {
+        if (!has(OBSERVANCES, key) || OBSERVANCES[key].indexOf(value.observance[key]) < 0) {
+          errors.push(issue('observance-field', 'observance.' + key, 'unknown observance or value'));
+        }
+      });
+    }
     if (has(value, 'sourceHooks')) {
       errors.push.apply(errors, validateSourceHooks(value.sourceHooks, 'sourceHooks', true));
     }
@@ -1203,6 +1218,23 @@
     return filled;
   }
 
+  /**
+   * The saved observances this day asks about. They are filled once the day is
+   * derived, so that no other day's address carries them.
+   */
+  function withObservances(parsed, remembered, keys) {
+    const filled = Object.assign({}, parsed, {
+      recognized: Object.assign({}, parsed.recognized), remembered: (parsed.remembered || []).slice()
+    });
+    (keys || []).forEach(function (key) {
+      const saved = object(remembered) ? remembered[key] : null;
+      if (has(filled.recognized, key) || !has(OBSERVANCES, key) || OBSERVANCES[key].indexOf(saved) < 1) return;
+      filled.recognized[key] = saved;
+      filled.remembered.push(key);
+    });
+    return filled;
+  }
+
   function sourceValue(parsed, remembered, defaults, key) {
     if (has(parsed.recognized, key)) {
       return valuesOf(parsed.remembered).indexOf(key) >= 0
@@ -1353,6 +1385,10 @@
       OCCASIONS.forEach(function (pair) {
         const asked = validOrDefault(pair[0], binary, false);
         if (asked !== null) state.apparatus[pair[1]] = asked === '1';
+      });
+      Object.keys(OBSERVANCES).forEach(function (key) {
+        const kept = validOrDefault(key, function (one) { return OBSERVANCES[key].indexOf(one) >= 0; }, false);
+        if (kept !== null) state.observance = Object.assign(state.observance || {}, { [key]: kept });
       });
       const legacyMode = ordinary === '1' ? 'missal' : 'read';
       if (mode !== null && (mode === 'read' || mode === 'missal') &&
@@ -1784,6 +1820,9 @@
     if (state.entrance === 'day') OCCASIONS.forEach(function (pair) {
       if (has(state.apparatus, pair[1])) pairs.push([pair[0], state.apparatus[pair[1]] ? '1' : '0']);
     });
+    Object.keys(OBSERVANCES).forEach(function (key) {
+      if (has(state.observance, key)) pairs.push([key, state.observance[key]]);
+    });
     for (const row of normalized.legacy.unknown || []) pairs.push([row.key, row.value]);
     return '#' + pairs.filter(function (one) {
       return one[1] !== null && one[1] !== undefined;
@@ -2143,6 +2182,8 @@
     parseLegacy: parseLegacy,
     safeRemembered: safeRemembered,
     withRemembered: withRemembered,
+    withObservances: withObservances,
+    OBSERVANCES: OBSERVANCES,
     withDisclosures: withDisclosures,
     defaultBibleId: defaultBibleId,
     normalizeLegacy: normalizeLegacy,

@@ -2,8 +2,9 @@
  *
  * One record in this browser holds the choices a reader has made: missal,
  * Bible, prayer language, Read or Missal, Ordinary language, Latin beside the
- * translation, rubrics, "Why this Mass", source notes, the sprinkling and the
- * prayers after Low Mass. The contract in
+ * translation, rubrics, "Why this Mass", source notes, the sprinkling, the
+ * prayers after Low Mass, the day this reader's place keeps three feasts, and
+ * what opens on an optional memorial. The contract in
  * reader-state.js decides how a saved value yields to an explicit address.
  *
  * A change is saved when the reader makes it, one key at a time, and only the
@@ -27,7 +28,7 @@
   function code(value) { return typeof value === 'string' && /^[a-z0-9][a-z0-9._-]{0,127}$/i.test(value); }
   function oneOf(values) { return function (value) { return values.indexOf(value) >= 0; }; }
   const binary = oneOf(['0', '1']);
-  // The first twelve are URL keys. The last two are the translation to return to
+  // All but the last two are URL keys. Those are the translation to return to
   // from an all-Latin page; no address carries them.
   const FIELDS = Object.freeze({
     missal: code, bible: code, orations: code,
@@ -35,9 +36,11 @@
     'text-display': oneOf(['selected', 'latin-and-selected']), 'scripture-companion': code,
     rubrics: binary, why: binary, 'source-notes': binary,
     sprinkling: binary, 'low-mass-prayers': binary,
+    epiphany: oneOf(['january-6', 'sunday']), ascension: oneOf(['thursday', 'sunday']),
+    'corpus-christi': oneOf(['thursday', 'sunday']), memorials: oneOf(['weekday', 'memorial', 'ask']),
     'translation-language': code, 'translation-bible': code
   });
-  const URL_FIELDS = Object.freeze(Object.keys(FIELDS).slice(0, 12));
+  const URL_FIELDS = Object.freeze(Object.keys(FIELDS).slice(0, -2));
 
   function clean(value) {
     const held = {};

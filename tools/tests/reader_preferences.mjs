@@ -69,6 +69,19 @@ test('the sprinkling and the prayers after Low Mass are saved, and fill the day 
   assert.equal(link('propers').sprinkling, undefined);
 });
 
+test('what the reader keeps on a regional or free day fills only a day that turns on it', () => {
+  const win = browser();
+  Preferences.rememberChange(win, { ascension: 'sunday', memorials: 'ask' }, page());
+  const saved = Preferences.read(win);
+  assert.deepEqual(saved, { ascension: 'sunday', memorials: 'ask' });
+  const parsed = Contract.parseLegacy('day', '#date=2026-05-14');
+  assert.equal(Contract.withRemembered(parsed, saved).recognized.ascension, undefined);
+  assert.deepEqual(Contract.withObservances(parsed, saved, ['ascension']).recognized,
+    { date: '2026-05-14', ascension: 'sunday' });
+  assert.equal(Contract.withObservances(Contract.parseLegacy('day', '#ascension=thursday'), saved, ['ascension'])
+    .recognized.ascension, 'thursday');
+});
+
 test('stepping, choosing a Mass, and passing modes save nothing', () => {
   const win = browser();
   Preferences.rememberChange(win, { date: '2026-12-26', mass: 'x', form: 'y', location: 'z', territory: 'us' }, page());
