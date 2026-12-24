@@ -605,7 +605,7 @@
     detailsBody.replaceChildren();
     if (runtime.outcome === 'loading') {
       detailsBody.appendChild(T.el('p', 'surface-note',
-        'The current selection is still loading. Details will follow the committed result.'));
+        'The page is still loading.'));
       return;
     }
     const state = runtime.normalized && runtime.normalized.state;
@@ -617,7 +617,7 @@
     }
     if (!state) {
       detailsBody.appendChild(T.el('p', 'surface-note',
-        'No validated selection is available for the current ' + runtime.outcome + ' outcome.'));
+        'No Mass is open.'));
       if (window.dayReaderDebug.error && window.dayReaderDebug.error.length) {
         const errors = T.el('ul');
         window.dayReaderDebug.error.forEach(function (error) {
@@ -635,30 +635,30 @@
       return row.result;
     }).find(Boolean) || null;
     const recension = recensionFor(firstResult);
+    const mass = resultMass(runtime.result);
+    const forms = mass && mass.forms || [];
+    const form = forms.length > 1 && forms.find(function (row) {
+      return row.id === (state.form || runtime.result.resolved.form);
+    });
     const selection = T.el('section', 'details-section');
-    selection.appendChild(T.el('h3', null, 'Selection'));
+    selection.appendChild(T.el('h3', null, 'On this page'));
     selection.appendChild(definitionList([
       ['Date', state.civilDate],
       ['Missal', T.missalLabel(missal)],
-      ['Missal qualification', missal && missal.qualification],
+      ['About this missal', missal && missal.qualification],
       ['Region', window.TriptychSourceChoiceControls.regionWords(T, runtime.branch && runtime.branch.option)],
       ['Scripture', bible && bible.label || state.bible.id],
       ['Prayers', humanLanguage(state.languages.orations)],
       ['Mode', modeLabel(runtime.mode)],
-      ['Ordinary', state.options.ordinary
+      ['Order of Mass', state.options.ordinary
         ? humanLanguage(state.languages.ordinary || 'en') : null],
-      ['Chosen in the Ordinary', state.options.ordinary
+      ['Chosen in the Order of Mass', state.options.ordinary
         ? selectedOrdinaryOptionLabel(state, runtime.ordinary,
           runtime.branches.map(function (row) { return row.result; })) : null],
-      ['Mass', runtime.result && runtime.result.resolved && runtime.result.resolved.formulary],
-      ['Mass form', state.form ||
-        (runtime.result && runtime.result.resolved && runtime.result.resolved.form)],
-      ['Historical boundary — stands before', recension && recension.boundaryLabel],
-      ['Recension coverage', recension && recension.coverage],
-      ['Proper recension basis', recension && recension.coverageBasis],
-      ['Proper text source', recension && recension.textSource],
-      ['Inheritance basis', recension && recension.inheritanceBasis],
-      ['Text coverage', withRecensionNotice(firstResult, runtime.branches.map(function (row) {
+      ['Mass', mass && T.titleText(mass)],
+      ['Form', form && window.TriptychSourceChoiceControls.dayFormLabel(form)],
+      ['Texts taken from', recension && recension.textSource],
+      ['Texts', withRecensionNotice(firstResult, runtime.branches.map(function (row) {
         return row.result && coverageMessage(row.result, true);
       }).filter(Boolean).join(' '))]
     ]));
@@ -673,11 +673,11 @@
         ['Celebration', winner && window.TriptychReaderPlace.displayName(winner.name)],
         ['Rank', winner && (winner.rank || winner.grade || winner.class)],
         ['Vestments', runtime.colour && window.TriptychReaderPlace.colourText(runtime.colour)],
-        ['Rule for the vestments', runtime.colour && runtime.colour.rule],
+        ['Rule for the vestments', runtime.colour && T.rulePlace(runtime.colour.rule)],
         ['Season', (function (season) { return season && T.titleCase(season); })(
           runtime.branch && runtime.branch.season !== undefined
             ? runtime.branch.season : runtime.derived && runtime.derived.season)],
-        ['Standing', runtime.result.resolved && runtime.result.resolved.standing]
+        ['This Mass', window.TriptychSourceChoiceControls.dayStanding[runtime.result.resolved.standing]]
       ]));
       detailsBody.appendChild(calendar);
     }
@@ -695,7 +695,7 @@
       const messages = {
         deferred: 'This selection is kept, but not shown yet.',
         unresolved: [selected, open].filter(Boolean).join(' '),
-        unrenderable: 'This page cannot be built from the texts held here.'
+        unrenderable: 'This page cannot be shown.'
       };
       outcome.appendChild(T.el('p', 'surface-note', messages[runtime.outcome] || 'This selection is not settled.'));
       detailsBody.appendChild(outcome);
@@ -861,18 +861,19 @@
       return row.state === 'supported' && row.completeness === 'complete';
     }) && !(result.unresolvedChoices || []).length) return null;
     if ((result.unresolvedChoices || []).length) {
-      return 'This Day result contains an unresolved choice. The reader has not selected one silently.';
+      return result.resolved && result.resolved.formulary
+        ? 'This Mass offers a choice. Every text to choose from is shown.' : 'Choose a Mass first.';
     }
     if (rows.some(function (row) { return row.state === 'unavailable'; })) {
-      return 'Some appointed text is unavailable in the selected edition or language; each held portion remains identified.';
+      return 'Some texts of this Mass are not here in this missal or language.';
     }
     if (rows.some(function (row) { return row.state === 'unsupported'; })) {
-      return 'Part of this selection is outside the supported ' + modeLabel(runtime.mode) + ' boundary.';
+      return 'Part of this Mass cannot be shown here yet.';
     }
     if (rows.some(function (row) { return row.completeness === 'partial'; })) {
-      return 'Some appointed text is not held in this repository; the available portions are shown.';
+      return 'Some texts of this Mass are not here yet.';
     }
-    return 'This selection has a material coverage limitation.';
+    return 'Some texts of this Mass may be missing.';
   }
 
   function coverageMessage(result, detail) {
@@ -1485,7 +1486,7 @@
     dateLine.textContent = longDate(assembled.derived.date, assembled.derived.weekday);
     const selected = result && result.request.selectedReadableFormulary && result.resolved;
     if (selected && selected.standing && ['said', 'option'].indexOf(selected.standing) < 0) {
-      dateLine.textContent += ' · ' + T.titleCase(selected.standing);
+      dateLine.textContent += ' · ' + (window.TriptychSourceChoiceControls.dayStanding[selected.standing] || T.titleCase(selected.standing));
     }
     const colour = dayColour(row, selected, assembled);
     runtime.colour = colour || null;

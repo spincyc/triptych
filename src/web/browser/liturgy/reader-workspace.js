@@ -1053,7 +1053,7 @@
       list.className = 'ws-witness-cards';
       const held = (witnessInfo && witnessInfo.choices) || [];
       const choices = reading && held.length > 1
-        ? [{ id: '', shortTitle: 'All versions held', countText: 'Each text from the book that has it',
+        ? [{ id: '', shortTitle: 'Whichever has the text', countText: 'Each text from a book that has it',
           active: witnessInfo.unresolved }].concat(held) : held;
       choices.forEach(function (item) {
         const active = Boolean(reading && item.active);
@@ -1482,7 +1482,7 @@
       const dl = doc.createElement('dl');
       dl.className = 'ws-kv';
       addKv(dl, 'Missal', win.Triptych.missalLabel(snap.missal));
-      if (snap.missal && snap.missal.qualification) addKv(dl, 'Qualification', snap.missal.qualification);
+      if (snap.missal && snap.missal.qualification) addKv(dl, 'About this missal', snap.missal.qualification);
       const active = snap.witnesses && snap.witnesses.active;
       const books = doc.createElement('div');
       const named = new Set();

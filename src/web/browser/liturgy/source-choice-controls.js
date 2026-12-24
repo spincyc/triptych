@@ -126,6 +126,15 @@
     return button;
   }
 
+  /** The Missal's reason for a choice, folded; null when the record says nothing a reader can use. */
+  function choiceNote(T, name, summary, basis, more) {
+    const text = [T.plainNote(basis), more].filter(Boolean).join('');
+    if (!text) return null;
+    const node = T.el('details', 'text-note ' + name);
+    node.append(T.el('summary', null, summary), T.el('p', null, text));
+    return node;
+  }
+
   /**
    * One place in the Mass with more than one text. The text on the page stands as
    * any other; what may be read instead follows it, closed. Texts the book joins
@@ -155,11 +164,7 @@
     const live = event.options.filter(function (option) { return !closed.has(option.id); });
     const shown = event.options.find(function (option) { return option.id === selected; }) ||
       (live.length === 1 ? live[0] : null);
-    const basis = function (words) {
-      const node = T.el('details', 'text-note proper-choice-basis');
-      node.append(T.el('summary', null, words), T.el('p', null, event.choiceBasis));
-      return node;
-    };
+    const basis = function (words) { return choiceNote(T, 'proper-choice-basis', words, event.choiceBasis); };
     const reading = isReading.test(input.label);
 
     function show(option) {
@@ -195,12 +200,15 @@
       const others = live.filter(function (option) { return option !== shown; });
       const named = ['principal', 'common'].indexOf(shown.id) >= 0;
       others.forEach(function (option) {
-        if (option.omission) { wrapper.appendChild(basis('This may be left out.')); return; }
+        if (option.omission) {
+          wrapper.appendChild(basis('This may be left out.') || T.el('p', 'text-note', 'This may be left out.'));
+          return;
+        }
         const name = names.get(option.id);
         wrapper.appendChild(otherText(T, / form(?:$|:)/.test(name) || shown.omission ? name
           : (named ? 'May be ' + (reading ? 'read' : 'used') + ' instead: ' : 'Or: ') + name, function (node) {
           fill(node, option, undefined, true);
-          node.append(choiceButton(T, 'Show this in its place', function () { show(option); }), basis('About this choice'));
+          node.append(...[choiceButton(T, 'Show this in its place', function () { show(option); }), basis('About this choice')].filter(Boolean));
         }));
       });
     } else {
@@ -238,10 +246,11 @@
         node.appendChild(only);
         options.appendChild(node);
       });
-      wrapper.append(options, basis('About this choice'));
+      wrapper.append(...[options, basis('About this choice')].filter(Boolean));
     }
     if (study && closed.size) {
-      const unused = basis('Not used on this day');
+      const unused = basis('Not used on this day') || T.el('details', 'text-note proper-choice-basis');
+      if (!unused.firstChild) unused.appendChild(T.el('summary', null, 'Not used on this day'));
       event.options.filter(function (option) { return closed.has(option.id); }).forEach(function (option) {
         unused.appendChild(otherText(T, names.get(option.id), function (node) { fill(node, option, undefined, true); }));
       });
@@ -297,10 +306,9 @@
       });
     }
     (input.result.otherReadings || []).forEach(function (relation) {
-      const basis = function () {
-        const node = T.el('details', 'text-note source-path-note');
-        node.append(T.el('summary', null, 'About this choice'), T.el('p', null, relation.basis));
-        return node;
+      const basis = function (parent) {
+        const node = choiceNote(T, 'source-path-note', 'About this choice', relation.basis);
+        if (node) parent.appendChild(node);
       };
       function fill(node, path, heading) {
         path.events.forEach(function (event) { node.appendChild(input.renderMember(plainlyHeaded(event), heading)); });
@@ -317,7 +325,7 @@
           const node = otherText(T, title(path, relation.chosen), function (inner) {
             fill(inner, path, 'h3');
             if (path.selectable) inner.appendChild(choiceButton(T, 'Show this in its place', function () { show(relation, path); }));
-            inner.appendChild(basis());
+            basis(inner);
           });
           node.dataset.sourcePathChoice = relation.id;
           node.dataset.sourcePathOption = path.id;
@@ -341,7 +349,7 @@
         if (path.selectable) option.appendChild(choiceButton(T, 'Show only this one', function () { show(relation, path); }));
         wrapper.appendChild(option);
       });
-      wrapper.appendChild(basis());
+      basis(wrapper);
       if (at) at.before(wrapper);
       else input.root.appendChild(wrapper);
     });
@@ -384,9 +392,7 @@
       const wrapper = T.el('section', 'source-path-choice');
       wrapper.dataset.sourcePathChoice = relation.id;
       const selected = relation.paths.find(function (path) { return path.id === relation.selection.option; });
-      const basis = T.el('details', 'text-note source-path-note');
-      basis.append(T.el('summary', null, 'About this choice'),
-        T.el('p', null, relation.basis + condition(selected)));
+      const basis = choiceNote(T, 'source-path-note', 'About this choice', relation.basis, condition(selected));
       const controls = T.el('fieldset', 'ordinary-choice source-path-controls');
       controls.dataset.optionGroup = relation.id;
       controls.dataset.optionBranch = prefix;
@@ -440,7 +446,7 @@
         options.appendChild(option);
       });
       controls.appendChild(options);
-      wrapper.append(controls, basis);
+      wrapper.append(...[controls, basis].filter(Boolean));
       if (relation.beforeEventId) {
         const target = Array.from(input.root.querySelectorAll('[data-semantic-event-id]')).find(
           function (node) { return node.dataset.semanticEventId === relation.beforeEventId; }
@@ -794,9 +800,12 @@
     return title;
   }
 
+  /** The version of the prayers when no one book is chosen: each text from a book that has it. */
+  const ANY_VERSION = 'Whichever has the text';
+
   const dayStanding = {
     said: 'Mass of the day', option: 'May also be said', additional: 'Additional Mass',
-    commemorated: 'Commemorated', displaced: 'Displaced', unresolved: 'Order not settled'
+    commemorated: 'Commemorated', displaced: 'Not said on this day', unresolved: 'Order not settled'
   };
 
   function readableLabel(row) {
@@ -839,7 +848,8 @@
       section.appendChild(line);
     });
     const loci = new Set((choice.sourceHooks || []).filter(function (one) { return one.kind === 'locus'; })
-      .map(function (one) { return one.id; }).concat(input.offered.map(function (row) { return row.locus; })).filter(Boolean));
+      .map(function (one) { return one.id; }).concat(input.offered.map(function (row) { return row.locus; }))
+      .map(T.rulePlace).filter(Boolean));
     if (loci.size) {
       const sources = T.el('details', 'text-note candidate-choice-locus');
       sources.appendChild(T.el('summary', null, 'Sources'));
@@ -927,7 +937,7 @@
     const name = other.winner && other.winner.name || (other.choice && other.choice.among.find(function (one) { return one.underlying; }) || {}).name;
     const kept = nameKept(name, other.option);
     note.append(sameDay({ [shown[1]]: moved ? (shown[1] === 'epiphany' ? 'january-6' : 'thursday') : 'sunday' },
-      kept !== name ? kept : name ? T.nameNode(name, held.state && held.state.languages.orations) : 'another day'), '.');
+      kept !== name ? kept : name ? T.nameNode(name, held.state && held.state.languages.orations) : 'an ordinary weekday'), '.');
     return note;
   }
 
@@ -1083,7 +1093,7 @@
       witnessSelect.replaceChildren();
       witnessField.hidden = true;
       if (choices.length > 1) {
-        witnessSelect.appendChild(new Option('All versions held', ''));
+        witnessSelect.appendChild(new Option(ANY_VERSION, ''));
         choices.forEach(function (row) {
           const option = new Option(compactWitnessOptionLabel(row.label, row.id), row.id);
           option.title = row.label || row.id;
@@ -1517,8 +1527,8 @@
     section.dataset.weekdayOrationChoice = choices.id;
     section.append(T.el('summary', null, result.orationSelection
       ? 'Prayers from ' + result.orationSelection.label : 'Choose the Mass whose prayers are said today'),
-    T.el('p', 'candidate-choice-reason', 'On this weekday the prayers may be taken from another Mass (' + choices.locus +
-      '). The readings stay those of the day.'));
+    T.el('p', 'candidate-choice-reason', 'On this weekday the prayers may be taken from another Mass' +
+      (T.rulePlace(choices.locus) ? ' (' + T.rulePlace(choices.locus) + ')' : '') + '. The readings stay those of the day.'));
     const form = T.el('form', 'candidate-choice-form');
     const label = T.el('label', null, 'Prayers from');
     const select = T.el('select');
@@ -1763,11 +1773,11 @@
     if (reading.kind === 'rite-scripture') {
       return 'These Scripture passages follow the appointments in this rite and use the selected Bible.' +
         (reading.wholeVerseContext ? ' Where the printed reading starts or ends within a verse, the Bible gives the whole verse.' : '') +
-        ' The remaining prayers and ceremonies are not transcribed here.';
+        ' The other prayers and ceremonies are not here yet.';
     }
     const referral = reading.referral ? 'This edition takes this Mass from ' + root.Triptych.titleText(reading.referral.name) + '. ' : '';
-    return referral + 'The following texts come through the ' + (reading.sourceLabel || editionName(reading.sourceEdition)) +
-      '. Their wording has not been fully compared with this edition. Sections whose use is uncertain are marked in place.';
+    return referral + 'The texts are given as in the ' + (reading.sourceLabel || editionName(reading.sourceEdition)) +
+      '. Their wording has not been fully compared with this missal. Where it is uncertain whether a part belongs here, a note says so.';
   }
 
   function withheldPositions(reading) {
@@ -1785,26 +1795,27 @@
     if (!reading) return;
     const intro = T.el('section', 'candidate-choice');
     intro.dataset.partialReading = reading.kind;
-    intro.appendChild(T.el('h2', null, reading.kind === 'rite-scripture' ? 'Scripture from this rite' : 'Partial formulary'));
+    intro.appendChild(T.el('h2', null, reading.kind === 'rite-scripture' ? 'Scripture from this rite' : 'Part of this Mass'));
     intro.appendChild(T.el('p', null, partialReadingDescription(reading, editionName)));
     const sources = T.el('details');
     sources.appendChild(T.el('summary', null, 'Sources for these texts'));
-    if (reading.referral) sources.appendChild(T.el('p', null, reading.referral.citation + ' · ' + reading.referral.basis));
-    sources.appendChild(T.el('p', null, reading.basis));
+    [reading.referral && reading.referral.citation, reading.referral && reading.referral.basis, reading.basis].forEach(function (text) {
+      if (T.plainNote(text)) sources.appendChild(T.el('p', null, T.plainNote(text)));
+    });
     for (const witness of T.missalWitnessLinks(mass, result.resolved.form)) {
-      const link = T.el('a', null, witness.edition_label + ' · ' + witness.locus);
+      const link = T.el('a', null, [T.bookLabel(witness.edition_label), T.plainNote(witness.locus)].filter(Boolean).join(' · '));
       T.pointTo(link, witness.url);
       const paragraph = T.el('p');
       paragraph.appendChild(link);
       sources.appendChild(paragraph);
     }
-    intro.appendChild(sources);
+    if (sources.childElementCount !== 1) intro.appendChild(sources);
     fragment.prepend(intro);
     for (const group of withheldPositions(reading)) {
       const note = T.el('aside', 'candidate-choice-reason');
       note.dataset.withheldPropers = group.rows.map(row => row.id).join(' ');
       note.appendChild(T.el('strong', null, group.label));
-      note.appendChild(T.el('p', null, 'Use in this edition is unverified.'));
+      note.appendChild(T.el('p', null, 'It is not certain that this missal uses this text here.'));
       for (const row of group.rows) {
         if (row.sourceComparison) {
           const source = row.sourceComparison;
@@ -1813,16 +1824,17 @@
           const paragraph = T.el('p'); paragraph.appendChild(link); note.appendChild(paragraph);
         }
         for (const witness of row.historicalSources || []) {
-          const passage = T.el('a', null, row.label + ' · ' + witness.edition_label);
+          const passage = T.el('a', null, row.label + ' · ' + T.bookLabel(witness.edition_label));
           passage.href = '../sources/index.html' + root.location.search + '#' + T.historicalPassageHash(witness);
-          const scan = T.el('a', null, witness.locus); T.pointTo(scan, witness.url);
+          const scan = T.el('a', null, T.plainNote(witness.locus) || 'See the page'); T.pointTo(scan, witness.url);
           const paragraph = T.el('p'); paragraph.append(passage, ' · ', scan); note.appendChild(paragraph);
         }
       }
       const details = T.el('details');
-      details.appendChild(T.el('summary', null, 'Appointment sources'));
-      for (const basis of new Set(group.rows.map(row => row.basis))) details.appendChild(T.el('p', null, basis));
-      note.appendChild(details);
+      details.appendChild(T.el('summary', null, 'Why this is uncertain'));
+      const reasons = new Set(group.rows.map(row => T.plainNote(row.basis)).filter(Boolean));
+      for (const basis of reasons) details.appendChild(T.el('p', null, basis));
+      if (reasons.size) note.appendChild(details);
       const next = group.beforeEventId && contents.find(row => row.id === (prefix || '') + group.beforeEventId);
       fragment.insertBefore(note, next ? next.element : null);
     }
@@ -1846,22 +1858,23 @@
     for (const witness of witnesses) {
       if (!editions.has(witness.edition_label)) {
         const references = T.el('div', 'formulary-gap-sources');
-        references.appendChild(T.el('h3', 'entry-meta', witness.edition_label));
+        references.appendChild(T.el('h3', 'entry-meta', T.bookLabel(witness.edition_label)));
         const list = T.el('ul');
         references.appendChild(list);
         section.appendChild(references);
         editions.set(witness.edition_label, list);
       }
       const entry = T.el('li');
-      const link = T.el('a', null, witness.locus);
+      const link = T.el('a', null, T.plainNote(witness.locus) || 'See the page');
       T.pointTo(link, witness.url);
       entry.appendChild(link);
       editions.get(witness.edition_label).appendChild(entry);
     }
-    if (gap.basis || gap.source) {
+    const about = T.plainNote(gap.basis || gap.source && gap.source.basis);
+    if (about) {
       const details = T.el('details');
-      details.appendChild(T.el('summary', null, gap.source ? 'Source for this appointment' : 'Source notes for this rite'));
-      details.appendChild(T.el('p', null, gap.basis || gap.source.basis));
+      details.appendChild(T.el('summary', null, gap.source ? 'Where this text comes from' : 'About this rite'));
+      details.appendChild(T.el('p', null, about));
       section.appendChild(details);
     }
     return section;
@@ -2037,7 +2050,7 @@
     const dash = text.lastIndexOf(' — ');
     const title = dash >= 0 ? text.slice(0, dash).trim() : text;
     const rest = dash >= 0 ? text.slice(dash + 3).trim() : '';
-    const match = /^(\d+\s+of\s+\d+\s+uses)(?:;\s*(.*))?$/i.exec(rest);
+    const match = /^(\d+\s+of\s+\d+\s+texts)(?:;\s*(.*))?$/i.exec(rest);
     if (match) return { title: title, count: match[1], detail: (match[2] || '').trim() };
     return { title: title, count: '', detail: rest };
   }
@@ -2176,7 +2189,7 @@
       const isActive = Boolean(activeId && (row.id === activeId || (row.aliases || []).indexOf(activeId) >= 0)) ||
         (!activeId && baseChoices.length === 1);
       const ratioText = (available !== null && totalUses > 0) ? (available + '/' + totalUses) : '';
-      const countText = parts.count || (ratioText ? available + ' of ' + totalUses + ' uses' : '');
+      const countText = parts.count || (ratioText ? available + ' of ' + totalUses + ' texts' : '');
       const sourceId = [row.id].concat(row.aliases || []).find(function (id) {
         return /^edition\.[a-z0-9_.-]+$/i.test(id);
       }) || null;
@@ -2357,6 +2370,6 @@
     weekdayOrationControl: weekdayOrationControl,
     createDayIdentityBar: createDayIdentityBar, createPropersOrdinaryControls: createPropersOrdinaryControls,
     formularyOptionLabel: formularyOptionLabel, projectSemanticResult: projectSemanticResult,
-    dayChoiceOptions: dayChoiceOptions, dayChoiceSection: dayChoiceSection, regionWords: regionWords, choiceOptionName: choiceOptionName, nameKept: nameKept, dayWitnessLinks: dayWitnessLinks, definitionList: definitionList,
+    dayStanding: dayStanding, ANY_VERSION: ANY_VERSION, dayChoiceOptions: dayChoiceOptions, dayChoiceSection: dayChoiceSection, regionWords: regionWords, choiceOptionName: choiceOptionName, nameKept: nameKept, dayWitnessLinks: dayWitnessLinks, definitionList: definitionList,
     detailsLinkSection: detailsLinkSection, detailsElsewhere: detailsElsewhere });
 }));

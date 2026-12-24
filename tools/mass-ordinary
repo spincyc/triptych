@@ -5050,7 +5050,7 @@ def effective_ordinary_frame(mass: dict, form: dict | None, where: str) -> dict:
     )
     if not isinstance(value, dict):
         raise SourceError(f"{where}: ordinary_frame is not a mapping")
-    unknown = sorted(set(value) - {"applicability", "basis"})
+    unknown = sorted(set(value) - {"applicability", "basis", "public_note"})
     if unknown:
         raise SourceError(
             f"{where}: ordinary_frame carries unknown fields {', '.join(unknown)}"
