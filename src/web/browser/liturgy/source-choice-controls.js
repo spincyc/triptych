@@ -897,6 +897,14 @@
     return link;
   }
 
+  /* "7 January, or the Monday after the Epiphany" names one set of readings by
+   * both ways of keeping the feast. A day that keeps it one way has one name. */
+  function nameKept(name, option) {
+    const both = /^(\d+ January), or the (\w+ after the Epiphany)$/.exec(name || '');
+    if (!both || !/^epiphany-/.test(option || '')) return name;
+    return option === 'epiphany-january-6' ? both[1] + ', a Weekday of Christmas Time' : both[2];
+  }
+
   /** Which place's calendar the page follows, and the way to the other. */
   function regionNote(T, held) {
     const options = held.derived && held.derived.options || [];
@@ -914,8 +922,9 @@
     const note = T.el('p', null, 'This page keeps ' + feast + ' on ' + day(shown[2]) + why + '. Where it is kept on ' +
       day(at.exec(other.option)[2]) + ', this day is ');
     const name = other.winner && other.winner.name || (other.choice && other.choice.among.find(function (one) { return one.underlying; }) || {}).name;
+    const kept = nameKept(name, other.option);
     note.append(sameDay({ [shown[1]]: moved ? (shown[1] === 'epiphany' ? 'january-6' : 'thursday') : 'sunday' },
-      name ? T.nameNode(name, held.state && held.state.languages.orations) : 'another day'), '.');
+      kept !== name ? kept : name ? T.nameNode(name, held.state && held.state.languages.orations) : 'another day'), '.');
     return note;
   }
 
@@ -2302,6 +2311,6 @@
     weekdayOrationControl: weekdayOrationControl,
     createDayIdentityBar: createDayIdentityBar, createPropersOrdinaryControls: createPropersOrdinaryControls,
     formularyOptionLabel: formularyOptionLabel, projectSemanticResult: projectSemanticResult,
-    dayChoiceOptions: dayChoiceOptions, dayChoiceSection: dayChoiceSection, regionWords: regionWords, dayWitnessLinks: dayWitnessLinks, definitionList: definitionList,
+    dayChoiceOptions: dayChoiceOptions, dayChoiceSection: dayChoiceSection, regionWords: regionWords, nameKept: nameKept, dayWitnessLinks: dayWitnessLinks, definitionList: definitionList,
     detailsLinkSection: detailsLinkSection, detailsElsewhere: detailsElsewhere });
 }));

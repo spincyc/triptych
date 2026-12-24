@@ -1572,7 +1572,9 @@
 
     const missal = missalRow(state.edition.id);
     const bible = row.bible;
-    const named = T.showTitle(title, resultHeading(row, assembled.structure));
+    const heading = resultHeading(row, assembled.structure);
+    const kept = window.TriptychSourceChoiceControls.nameKept(heading.name, row.branch.option);
+    const named = T.showTitle(title, kept === heading.name ? heading : { name: kept, titles: { en: kept } });
     dateLine.textContent = longDate(assembled.derived.date, assembled.derived.weekday);
     const selected = result && result.request.selectedReadableFormulary && result.resolved;
     if (selected && selected.standing && ['said', 'option'].indexOf(selected.standing) < 0) {

@@ -436,7 +436,7 @@ test('dedicated CommonJS controls retain browser DOM, legacy migration, and disa
     'dayReadingSelector', 'dayWitnessLinks', 'definitionList',
     'detailsElsewhere', 'detailsLinkSection',
     'formularyGapDocument', 'formularyGapSection', 'formularyOptionLabel', 'januaryPrayerChooser',
-    'parseWitnessOptionLabel', 'partialReadingDescription', 'precedingServiceHref', 'projectSemanticResult',
+    'nameKept', 'parseWitnessOptionLabel', 'partialReadingDescription', 'precedingServiceHref', 'projectSemanticResult',
     'properChoiceRemovals', 'readableLabel', 'regionWords', 'renderProperChoice', 'renderTranslationWitnessChoice',
     'replaceReading', 'shortWitnessTitle', 'syncPropers', 'votiveChantChooser', 'weekdayOrationControl',
     'withheldPositions'
@@ -724,6 +724,15 @@ test('a link to another formulary keeps the whole setup and the mode', () => {
   // The version chosen for one Mass may not be held for another.
   assert(!hash.includes('translation-witness'));
   assert.match(controls.precedingServiceHref({calendar: 'x', kind: 'y', mass: 'z', form: 'solemn'}, state), /&form=solemn&/);
+});
+
+test('a January weekday has the one name its way of keeping the Epiphany gives it', () => {
+  const {nameKept} = require(path.join(uiModuleRoot, 'source-choice-controls.js'));
+  const both = '9 January, or the Wednesday after the Epiphany';
+  assert.equal(nameKept(both, 'epiphany-january-6'), '9 January, a Weekday of Christmas Time');
+  assert.equal(nameKept(both, 'epiphany-transferred-to-sunday'), 'Wednesday after the Epiphany');
+  assert.equal(nameKept(both, null), both);
+  assert.equal(nameKept('The Epiphany of the Lord', 'epiphany-january-6'), 'The Epiphany of the Lord');
 });
 
 test('an Ordinary part answered by its Proper is not listed beside it in Contents', () => {
