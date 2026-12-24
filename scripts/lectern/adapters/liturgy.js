@@ -1182,7 +1182,7 @@ module.exports = function liturgy(realm) {
       return {refused: 'Clear the stated celebration location before comparing calendars; confirm it again when returning to this Mass.', territories: []};
     }
     ['liturgy/reader-state.js', 'liturgy/reader-comparison.js', 'liturgy/reader-compare-view.js',
-      'liturgy/day-compare.js'].forEach(realm.script);
+      'liturgy/source-choice-controls.js', 'liturgy/day-compare.js'].forEach(realm.script);
     const D = globalThis.TriptychDayCompare;
     const bible = bibleFor(state.bible);
     const offered = new Set((data('structure/propers/index.json').missals || []).map((one) => one.id));
@@ -1192,6 +1192,11 @@ module.exports = function liturgy(realm) {
     const derived = derive(primary, iso);
     const peerDerived = derive(peer, iso);
     const territories = D.territoryCodes(derived, peerDerived);
+    const places = Object.fromEntries(territories.map((id) => [id, D.placeWords(T, id)]));
+    if (territories.length && territories.indexOf(state.territory || 'universal') < 0) {
+      return { refused: 'On this day a feast is kept on one date in some places and on another in others. '
+        + 'Choose a place first.', territories, places };
+    }
     const asked = Object.assign(request('day', primary, state, bible), {
       civilDate: iso, calendar: { id: primary }, requestedMode: 'compare',
       apparatus: { why: false, rubrics: true },
@@ -1205,7 +1210,8 @@ module.exports = function liturgy(realm) {
     let built;
     try {
       built = await D.build({
-        state: asked, derived, structures: {
+        state: asked, derived, rubrics: data('structure/rubrics/' + primary + '.json'), offerChoices: true,
+        structures: {
           [primary]: structure(primary, Payload.dayRoots(derived)),
           [peer]: structure(peer, Payload.dayRoots(peerDerived)),
         },
@@ -1213,7 +1219,14 @@ module.exports = function liturgy(realm) {
         bibles: bibles(), missals, isCurrent: () => true,
       });
     } catch (error) {
-      return { refused: String(error && error.message || error), territories };
+      return { refused: String(error && error.message || error), territories, places };
+    }
+    // The page asks which Mass; here each missal is read on its own instead.
+    if (built.open) {
+      const named = built.open.map((id) => T.missalLabel(missals.find((one) => one.id === id), true));
+      return { refused: (named.length > 1 ? 'Both missals have' : 'The ' + named[0] + ' has')
+        + ' more than one Mass on this day, and Compare cannot ask here which one you mean. '
+        + 'Read the day in each missal on its own to choose, or compare it on the website.', territories, places };
     }
     const view = built.view;
     const editions = view.sides.map((side) => {
@@ -1225,7 +1238,7 @@ module.exports = function liturgy(realm) {
       title: 'Two missals, side by side', // day-compare.js, showTitle
       longDate: dayReader().longDate(built.derived[0].date, built.derived[0].weekday),
       // day-compare.js:219-222
-      metadata: editions.join(' · ') + ' · ' + view.anchor.territorialContext + ' · ' +
+      metadata: editions.join(' · ') + ' · ' + places[view.anchor.territorialContext] + ' · ' +
         T.languageName(state.orations) + ' orations',
       // day-compare.js:224-226
       notice: unavailable
@@ -1234,7 +1247,7 @@ module.exports = function liturgy(realm) {
       request: asked,
       lead: realm.dom.read(built.rendered.fragment.firstChild),
       sections: built.rendered.contents.map((one) => ({ id: one.id, label: one.label, blocks: realm.dom.read(one.element) })),
-      territories,
+      territories, places,
     };
   }
 

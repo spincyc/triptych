@@ -260,15 +260,21 @@ class LiturgyAdapterTests(unittest.TestCase):
         said = " ".join(run["text"] for block in view["rows"][0]["reasoning"] for run in block["runs"])
         self.assertIn("This day takes Twenty-first Sunday after Pentecost.", said)
 
-    def test_compare_is_the_pages_and_refuses_as_the_page_refuses(self) -> None:
+    def test_compare_is_the_pages_and_says_what_to_choose_first(self) -> None:
         built = bridge.call("liturgy", "compare", "roman-1962", "roman-pre-1955", "2026-10-25", {})
         said = [" ".join(run["text"] for run in block["runs"]) for block in built["blocks"]]
         self.assertEqual(built["title"], "Two missals, side by side")
-        self.assertIn("The day in each calendar", said)
+        self.assertIn("Roman Missal, 1920 typical edition", said)
         self.assertTrue(any(one.startswith("Both missals are opened at this day") for one in said))
-        refused = bridge.call("liturgy", "compare", "roman-1962", "postconciliar", "2026-08-02", {})
-        self.assertIn("remain unresolved", refused["refused"])
-        self.assertNotIn("blocks", refused)
+        for peer, date, said in (("roman-1962", "2026-01-04", "Choose a place first."),
+                                 ("roman-1962", "2026-12-25", "more than one Mass on this day")):
+            refused = bridge.call("liturgy", "compare", "postconciliar", peer, date, {})
+            self.assertIn(said, refused["refused"])
+            self.assertNotIn("blocks", refused)
+        kept = bridge.call("liturgy", "compare", "postconciliar", "roman-1962", "2026-01-04",
+                           {"territory": "epiphany-january-6"})
+        self.assertIn("Where the Epiphany is kept on 6 January", kept["metadata"])
+        self.assertEqual(sorted(kept["places"]), ["epiphany-january-6", "epiphany-transferred-to-sunday"])
 
     def test_the_defaults_are_the_pages(self) -> None:
         opening = bridge.call("liturgy", "opening")

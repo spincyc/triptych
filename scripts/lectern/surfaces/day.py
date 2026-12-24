@@ -882,7 +882,8 @@ class Day(MissalSurface):
 
     def action_choose(self) -> None:
         if self.comparing:
-            held = (getattr(self, "compared", None) or {}).get("territories") or []
+            compared = getattr(self, "compared", None) or {}
+            held, places = compared.get("territories") or [], compared.get("places") or {}
             if not held:
                 self.app.notify("No territory is held by both missals on this date.")
                 return
@@ -892,8 +893,8 @@ class Day(MissalSurface):
                     self.compare_territory = "" if value == "universal" else value
                     self.load()
 
-            self.app.push_screen(Pick("Compare Under", [(one, one.replace("-", " ").title()) for one in held],
-                                      "The territorial context both sides are read in."), chosen)
+            self.app.push_screen(Pick("Choose a Place", [(one, places.get(one) or one) for one in held],
+                                      "Both missals are read as the day is kept there."), chosen)
             return
         offers, sections, hint = self.offers(self.calendar)
         if not offers:
@@ -1186,17 +1187,18 @@ class Day(MissalSurface):
         box.retitle(f"{compared.get('title') or 'Compare'} · {edition} & {peer}")
         language = missal.LANGUAGE_NAMES[self.orations]
         territory = self.compare_territory or "universal"
-        box.border_subtitle = f"Compare · {language} orations · {territory} · V another missal · s territory"
+        place = (compared.get("places") or {}).get(territory) or territory
+        box.border_subtitle = f"Compare · {language} orations · {place} · V another missal · s place"
         widgets = []
         if compared.get("refused"):
             # The page fails closed, and says why (day-reader.js renderFailure).
             ink = Ink().line("This comparison cannot be made as asked", "bold $warning")
             ink.line(compared["refused"], "italic $warning").line()
-            ink.line("Compare reads each missal's own result for the date and pairs their Propers; it does not "
-                     "choose for either side. Leave compare (v) to make a choice on the missal that holds one.",
-                     "italic $text-muted")
-            if compared.get("territories"):
-                ink.line(f"Territories both sides hold: {', '.join(compared['territories'])}", "$text-muted")
+            places = compared.get("places") or {}
+            if places and (self.compare_territory or "universal") not in places:
+                ink.line(f"Press s to choose: {'; '.join(places.values())}.", "$text-muted")
+            else:
+                ink.line("Press v to leave Compare and read each missal on its own.", "$text-muted")
             widgets.append(Static(ink.content()))
         else:
             head = Ink().line(compared.get("longDate") or "", "bold $day-color")
