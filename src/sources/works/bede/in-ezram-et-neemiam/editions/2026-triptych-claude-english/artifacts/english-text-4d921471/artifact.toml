@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.bede.in-ezram-et-neemiam.2026-triptych-claude-english.english-text-4d921471"
+edition_id = "edition.bede.in-ezram-et-neemiam.2026-triptych-claude-english"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+license = "CC-BY-4.0"
+rights_jurisdiction = "International"
+rights_basis = "Translated for Triptych by Claude (Anthropic AI model, claude-opus-5-6) from the public-domain Latin of Migne, PL 91. Triptych contributors offer it under CC BY 4.0. https://creativecommons.org/licenses/by/4.0/"
+provenance = "Written by the model while reading each Latin passage. A script then compared passage ids, length and bracketed references with the Latin."
+retrieved = "2026-12-23"
+sha256 = "4d921471c70304ff4b602e2ee18cc8cec3dde5f24c71cfc815927be5c43570b4"
+byte_size = 193730
+path = "src/sources/works/bede/in-ezram-et-neemiam/editions/2026-triptych-claude-english/artifacts/english-text-4d921471/source.txt"
+indexable = true
+projected_from = ["artifact.bede.in-ezram-et-neemiam.2026-12-23-migne-pl91-wikisource.latin-text-a17f36f2"]
+transformation = "Translate each Latin passage in full, in order, into modern English. The passages follow the order of the Latin, with a blank line between them."
+encoding = "utf-8"
