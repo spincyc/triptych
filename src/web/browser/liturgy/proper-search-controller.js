@@ -24,10 +24,11 @@
       const mass = held && (held.masses || []).find(function (one) {
         return one.key === row.key && one.kind === row.kind;
       });
-      if (!mass) throw new Error('the search result is absent from this missal');
-      const form = (mass.forms || []).some(function (one) {
+      if (held && !mass) throw new Error('the search result is absent from this missal');
+      // Another missal's list is not loaded here; its index names the form.
+      const form = (held ? (mass.forms || []).some(function (one) {
         return one.id === row.form_id;
-      }) ? row.form_id : null;
+      }) : row.form_id !== 'main') ? row.form_id : null;
       const updates = {
         missal: edition, type: row.kind, mass: row.key, form: form,
         bible: bible.value, orations: orations.value,
@@ -48,6 +49,10 @@
         const row = input.missalRow(id); return root.Triptych.missalLabel(row, true);
       },
       structure: structure,
+      others: function (id) {
+        const raw = runtime.manifests && runtime.manifests.properIndexRaw;
+        return (raw && raw.missals || []).map(function (one) { return one.id; }).filter(function (one) { return one !== id; });
+      },
       recension: function (id) {
         const context = T.recensionContext(structure(id), null, input.editionName);
         return context && context.notice || null;
@@ -74,6 +79,11 @@
         });
       }
     };
+    function listOnly() {
+      const state = runtime.normalized && runtime.normalized.state;
+      return !root.document.getElementById('reader-formulary').value &&
+        missal.value !== (state ? state.edition.id : runtime.structure && runtime.structure.calendar);
+    }
     const mounted = Search.mount(Object.assign({}, shared, {
       form: form,
       input: root.document.getElementById('proper-search-input'),
@@ -83,6 +93,34 @@
     }));
     return Object.freeze({
       clear: mounted.clear,
+      /** In a missal being chosen, the Mass that answers to the one on the page. */
+      answer: async function (id, masses) {
+        const current = runtime.mass;
+        if (!current) return { mass: null, status: 'Choose a Mass to read, or see the whole list.' };
+        let found = { mass: null, notHere: null };
+        try {
+          const indexes = await Promise.all([shared.loadIndex(runtime.structure.calendar), shared.loadIndex(id)]);
+          found = Search.counterpart(current, indexes[0], indexes[1], masses);
+        } catch (_error) { /* Without the indexes nothing is found, and the page says so. */ }
+        return { mass: found.mass, status: found.mass
+          ? 'This missal has this Mass too: ' + T.titleText(found.mass) + '.'
+          : (found.notHere || 'This Mass was not found in the ' + shared.editionLabel(id) + '.') +
+            ' Choose another, or see the whole list.' };
+      },
+      /** The button of Browse opens the chosen Mass, or the list of a missal just chosen. */
+      showAction: function () {
+        root.document.querySelector('#browse-form .surface-apply').textContent = listOnly()
+          ? 'See this missal’s Masses' : 'Read this Mass';
+      },
+      openList: function (removals) {
+        if (!listOnly()) return false;
+        input.readerShell.close({ restoreFocus: false });
+        input.navigate({ missal: missal.value, bible: bible.value, orations: orations.value, mode: 'read' },
+          ['type', 'mass', 'form', 'location', 'cycle', 'alternative', 'translation-witness', 'ordinary-lang',
+            aliases.cycle, aliases.alternative, aliases.translationWitness].concat(removals),
+          { location: null, focus: 'title' });
+        return true;
+      },
       /** The search box and seasonal index of one edition's loaded catalogue. */
       landing: function (edition) {
         const held = structure(edition);

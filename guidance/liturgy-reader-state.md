@@ -215,7 +215,20 @@ attests an evening celebration, an Ascension arrangement or previous reading
 use. See the [source contract](../src/sources/calendars/README.md#correlated-source-paths).
 
 Day Compare fixes the state's civil date and a named territorial context, then
-resolves each edition side independently before comparing semantic units.
+resolves each edition side independently before comparing semantic units. Every
+part of both Masses has a row, in the order each book says them. Parts with the
+same known slot share a row; a part with no known slot shares one only with a
+part of the same printed name (`printed-name-only`), and otherwise stands alone.
+That is a place on the page and claims no relation between the texts. A choice
+the book leaves open inside a Mass shows all its texts. Where a side has several
+Masses on the day, or a Mass several forms, the page asks which one to compare.
+`mass` and `form` name it for the first missal, `peer-mass` and `peer-form` for
+the second; a second Mass that missal does not offer on the date refuses. The
+last two are valid only in Compare, and go with a change of date, place or
+either missal. A `territory` that divides neither calendar on the date, as after
+stepping away from a transferred feast, is settled by the observance in force
+and the address is corrected; a name neither calendar knows refuses. When a
+comparison cannot be opened, the page that stands puts its own address back.
 Propers Compare fixes corresponding edition-qualified formularies and rejects
 a civil-date anchor.
 
@@ -272,7 +285,7 @@ The v1 inventory is:
 
 | Route | Hash keys | Query keys |
 | --- | --- | --- |
-| Day | `date`, `missal`, `bible`, `orations`, `why`, `ordinary`, `ordinary-lang`, `rubrics`, `mass`, `form`, `translation-witness`, `mode`, `location`, `text-display`, `scripture-companion`, `compare`, `peer-missal`, `territory`, `proper-choices`, `oration-mass`, `oration-territory`, `source-notes`, `sprinkling`, `low-mass-prayers`, `epiphany`, `ascension`, `corpus-christi`, `memorials`, and manifest-declared Ordinary variant keys | `data` |
+| Day | `date`, `missal`, `bible`, `orations`, `why`, `ordinary`, `ordinary-lang`, `rubrics`, `mass`, `form`, `translation-witness`, `mode`, `location`, `text-display`, `scripture-companion`, `compare`, `peer-missal`, `territory`, `proper-choices`, `oration-mass`, `oration-territory`, `source-notes`, `sprinkling`, `low-mass-prayers`, `epiphany`, `ascension`, `corpus-christi`, `memorials`, `peer-mass`, `peer-form`, and manifest-declared Ordinary variant keys | `data` |
 | Propers | `missal`, `type`, `mass`, `bible`, `orations`, `form`, `cycle`, `alternative`, `translation-witness`, `mode`, `location`, `text-display`, `scripture-companion`, `ordinary-lang`, `compare`, `peer-orations`, `peer-cycle`, `peer-alternative`, `peer-witness`, `peer-bible`, `proper-choices`, `rubrics`, `source-notes` | `data`, `missals` |
 
 The Order of Mass page (`order-of-mass.html`) names no date and no Mass, so it is
@@ -304,6 +317,11 @@ or an invalid form, fails closed without substituting or concatenating text.
 `mode` uses the closed reader-mode vocabulary. `location` names an exact
 semantic event and is restored only inside the selected result.
 
+A step to the previous or next day drops `mass` and `form`. A step back to a day
+on which the reader read a Mass by name in this visit writes that `mass` and
+`form` again, for the same edition and territory. Nothing is stored, and no other
+way of opening a date does this.
+
 `oration-mass` is valid only on the Day entrance and names one exact Mass,
 offered by the weekday's own source-permitted choice, whose prayers are read
 with that weekday's readings. `oration-territory` is valid only beside an
@@ -327,7 +345,8 @@ shown, notes hidden) and stays absent.
 
 On Day, `sprinkling=1` and `low-mass-prayers=1` add two parts that only some
 Masses have to Missal mode: the sprinkling with holy water before a Sunday Mass,
-and the prayers after Low Mass at its end. Each stands closed under its label.
+and the prayers after Low Mass at its end. Each stands open under its label, on
+paper too, and the reader may close it for as long as the page stays.
 These do change the events and Contents. An absent key means that the reader has
 not asked, and stays absent. The people's Communion needs no key: it stands at its
 place under the statement of when it is given. The Ordinary's own conditions say
@@ -396,6 +415,10 @@ Ordinary variants and every Compare key are never remembered.
   and only for the keys that differ from what the page shows. Opening, sharing
   or stepping from a link saves nothing. Changing one thing on someone else's
   link saves that one thing.
+- **A first visit.** While the record holds neither a missal nor a language and
+  the address that was opened named no missal, the Day page says under its title
+  which missal and languages it shows and offers the others. Each answer, or
+  *Keep this*, is saved like any other choice, and the answered part goes.
 - **Without storage.** Reads give an empty setup and writes report failure; the
   reader and its URLs work unchanged.
 

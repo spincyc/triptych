@@ -1128,11 +1128,20 @@
       ? 'Another missal or kind may not have this Mass.'
       : 'Choose a Mass to read.';
     setBrowseEnabled(true);
+    properSearch?.showAction();
   }
 
   async function draftMissal(id) {
     if (properSearch) properSearch.clear();
+    if (runtime.normalized && id === runtime.structure?.calendar) {
+      runtime.browseSerial += 1;
+      runtime.draftStructure = null;
+      runtime.draftGroups = [];
+      populateBrowseSurface();
+      return;
+    }
     const serial = ++runtime.browseSerial;
+    const orations = orationsSelect.value;
     typeSelect.replaceChildren();
     formularySelect.replaceChildren();
     showFormularyNotes([]);
@@ -1156,13 +1165,18 @@
     }
     if (serial !== runtime.browseSerial) return;
     const groups = groupByKind(structure.masses || []);
+    // The Mass being read, where this missal has it too.
+    const { mass, status = '' } = await properSearch?.answer(id, structure.masses || []) || {};
+    if (serial !== runtime.browseSerial) return;
     runtime.draftStructure = structure;
     runtime.draftGroups = groups;
-    fillTypes(groups, groups[0] && groups[0].kind);
-    fillFormularies(groups, typeSelect.value, null);
-    fillOrations(structure, null, T.SOURCE_LANGUAGE, null);
-    browseStatus.textContent = 'This missal does not have that Mass. Choose another.';
+    fillTypes(groups, mass ? mass.kind : groups[0] && groups[0].kind);
+    fillFormularies(groups, typeSelect.value, mass && mass.key);
+    fillMassForms(mass, null);
+    fillOrations(structure, mass, orations || T.SOURCE_LANGUAGE, null);
+    browseStatus.textContent = status;
     setBrowseEnabled(true);
+    properSearch?.showAction();
   }
 
   function actStationLink(actId) {
@@ -1567,6 +1581,7 @@
     fillMassForms(null, null);
     if (structure) fillOrations(structure, null, orationsSelect.value, null);
     browseStatus.textContent = 'Choose a Mass of this kind.';
+    properSearch?.showAction();
   });
   formularySelect.addEventListener('change', () => {
     const { structure, groups } = browseSource();
@@ -1575,6 +1590,7 @@
       fillMassForms(mass, browseKeepsCurrentFormulary() && runtime.normalized?.state?.form);
       fillOrations(structure, mass, orationsSelect.value, null);
     }
+    properSearch?.showAction();
   });
   massFormSelect?.addEventListener('change', () => {
     const current = runtime.normalized?.state;
@@ -1601,6 +1617,7 @@
 
   browseForm.addEventListener('submit', event => {
     event.preventDefault();
+    if (properSearch?.openList([...variantKeys(), ...(Compare?.URL_KEYS || [])])) return;
     if (!formularySelect.value) {
       browseStatus.textContent = 'Choose a Mass first.';
       formularySelect.focus();

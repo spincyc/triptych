@@ -61,6 +61,12 @@ for (const lang of ['en', 'la']) for (const display of ['selected', 'latin-and-s
     if (both || lang === 'la') assert.ok(why.includes('New target wording has no publication basis here'));
     assert.ok(node.textContent.includes(unavailable.latin_incipit));
   });
+  check('a text of the day is named as missing in Latin too ' + state, () => {
+    const node = render(elements.find(element => element.key === 'prex-eucharistica/praefatio'), ordinary, lang, display);
+    assert.ok(node.textContent.includes('This text changes with the day and is not given here yet.'));
+    const homily = render(elements.find(element => element.key === 'liturgia-verbi/homilia'), ordinary, lang, display);
+    assert.ok(homily.textContent.includes('has no fixed text'));
+  });
   check('actual language-specific rights gap ' + state, () => {
     // The reader of Latin alone has no English gap to be told of.
     const node = render(reading, ordinary, lang, display);

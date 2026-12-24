@@ -378,7 +378,7 @@ class DayReaderIntegrationTests(unittest.TestCase):
             "window.TriptychSourceChoiceControls.dayChoiceSection(T,",
             "optionIds.indexOf('main') >= 0",
             "source choice options do not match the readable identities",
-            "readDaySelection(branch, properForm ? mass.key : id, properForm ? id : null)",
+            "open(properForm ? mass.key : id, properForm ? id : null)",
             "readerShell.setContents([",
             "focus: { kind: 'day-choice-result' }",
             "(branch || reading).querySelector('[data-unresolved-choice], [data-semantic-event-id]')",

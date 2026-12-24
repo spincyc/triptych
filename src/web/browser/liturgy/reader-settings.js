@@ -649,22 +649,110 @@
         why.input.disabled = !state;
       }
       Object.keys(pageRows).forEach(function (key) { pageRows[key].set(display[key]); });
+      first.sync(bibles.length ? state : null);
       win.dispatchEvent(new win.Event('triptych:settings-change'));
+    }
+
+    /** The languages of the prayers and of Scripture on this page, in words. */
+    function spoken(state) {
+      const name = function (id) { return languageName(id || 'la'); };
+      return {
+        prayers: name(state.languages.orations) +
+          (state.textDisplay === 'latin-and-selected' && state.languages.orations !== 'la' ? ' and Latin' : ''),
+        scripture: name(Preferences.bibleLanguage(bibles, state.bible.id)) +
+          (state.scriptureCompanion ? ' and Latin' : '')
+      };
     }
 
     function describe(state) {
       const name = function (id) { return languageName(id || 'la'); };
       const paired = state.textDisplay === 'latin-and-selected';
-      const prayers = name(state.languages.orations) +
-        (paired && state.languages.orations !== 'la' ? ' and Latin' : '');
-      const scripture = name(Preferences.bibleLanguage(bibles, state.bible.id)) +
-        (state.scriptureCompanion ? ' and Latin' : '');
-      const parts = ['Prayers in ' + prayers, 'Scripture in ' + scripture];
+      const said = spoken(state);
+      const parts = ['Prayers in ' + said.prayers, 'Scripture in ' + said.scripture];
       if (state.options && state.options.ordinary) {
         parts.push('Ordinary in ' + name(state.languages.ordinary) +
           (paired && state.languages.ordinary !== 'la' ? ' and Latin' : ''));
       }
       return 'Now: ' + parts.join('; ') + '.';
+    }
+
+    // --- A first visit ------------------------------------------------------------
+    // One line under the title, until this browser holds a choice: what is shown,
+    // and the other missals and languages. Each part goes when it is answered.
+    const first = entrance === 'day' && Preferences.unasked ? firstLine() : { sync: function () {} };
+    function firstLine() {
+      const PLAIN = { postconciliar: 'Present Missal (2008)', 'roman-1962': 'Missal of 1962', 'roman-pre-1955': 'Missal of 1920' };
+      const open = Preferences.unasked(win);
+      if (!(open.missal && open.languages)) return { sync: function () {} };
+      const box = el('div', 'reader-first');
+      box.setAttribute('role', 'group');
+      box.setAttribute('aria-label', 'Missal and languages');
+      box.hidden = true;
+      const now = el('p', 'reader-first-now');
+      const missals = el('span', 'reader-first-part');
+      const languages = el('span', 'reader-first-part');
+      const choice = function (text, onClick) {
+        const button = el('button', null, text);
+        button.type = 'button';
+        button.addEventListener('click', onClick);
+        return button;
+      };
+      const answered = function (key) {
+        open[key] = false;
+        const next = Array.from(box.querySelectorAll('button')).find(function (one) {
+          return !one.closest('.reader-first-part') || open[one.parentNode === missals ? 'missal' : 'languages'];
+        });
+        if (open.missal || open.languages) next.focus({ preventScroll: true });
+        else leave();
+      };
+      const leave = function () {
+        open.missal = open.languages = false;
+        box.hidden = true;
+        reading.focus({ preventScroll: true });
+      };
+      const buttons = new Map([['translation', 'English'], ['latin', 'Latin'], ['both', 'Both']].map(function (one) {
+        const button = choice(one[1], function () { answered('languages'); chooseLanguage(one[0]); });
+        languages.appendChild(button);
+        return [one[0], button];
+      }));
+      const keep = choice('Keep this', function () {
+        const shown = Preferences.presentation(currentState());
+        const saved = {};
+        ['missal', 'bible', 'orations', 'text-display', 'scripture-companion'].forEach(function (key) {
+          if (shown[key]) saved[key] = shown[key];
+        });
+        Preferences.remember(win, saved);
+        leave();
+      });
+      keep.className = 'reader-first-keep';
+      box.append(now, missals, languages, keep);
+      shell.querySelector('.reader-by-name, .reader-coverage').before(box);
+      return { sync: function (state) {
+        const held = Preferences.unasked(win);
+        open.missal = open.missal && held.missal;
+        open.languages = open.languages && held.languages;
+        box.hidden = !state || state.requestedMode === 'compare' || !(open.missal || open.languages);
+        if (box.hidden) return;
+        const offered = Array.from(doc.getElementById('reader-missal').options);
+        missals.hidden = !open.missal || offered.length < 2;
+        languages.hidden = !open.languages;
+        missals.replaceChildren.apply(missals, offered.map(function (option) {
+          const button = choice(PLAIN[option.value] || option.textContent, function () {
+            Preferences.remember(win, { missal: option.value });
+            answered('missal');
+            chooseMissal(option.value);
+          });
+          button.setAttribute('aria-pressed', String(option.value === state.edition.id));
+          return button;
+        }));
+        buttons.get('translation').textContent = languageName(Preferences.translationLanguage(state, bibles, Preferences.read(win)));
+        const chosen = Preferences.languageChoice(state, bibles);
+        buttons.forEach(function (button, key) { button.setAttribute('aria-pressed', String(key === chosen)); });
+        const missal = (offered.find(function (option) { return option.value === state.edition.id; }) || {}).textContent || '';
+        const said = spoken(state);
+        now.textContent = 'You are reading the ' + missal + (said.prayers === said.scripture ? ' in ' + said.prayers
+          : ', with the prayers in ' + said.prayers + ' and Scripture in ' + said.scripture) + '.';
+      } };
     }
 
     // --- Opening and closing --------------------------------------------------------

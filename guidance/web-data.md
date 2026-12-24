@@ -815,6 +815,12 @@ English readers see `en`, Latin readers `la`, Spanish readers `en` over `la`,
 and Latin beside a translation sets `la` first, as the page does. A missing
 title falls back to the other language. Search matches both titles and `name`.
 
+`names` holds the everyday words of the edition: each row has `words`, the Mass
+keys they mean in the order to show them, and `not_here`, a sentence for a Mass
+the edition has and the library does not. They come from
+[`everyday-names.yaml`](../src/sources/calendars/README.md#what-people-call-a-mass)
+and only widen what is found.
+
 The index carries no Proper body, source-side absence note, rights record,
 page locus, or citation conversion. It supplies only search and result-preview
 facts already admitted in the served structure. `public-alpha` enforces its

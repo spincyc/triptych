@@ -51,6 +51,13 @@ assert.match(extent, /^Prayers in Latin/);
 for (const [index, asked, key] of [
   [roman, 'Requiem', 'commemoratione-omnium-fidelium-defunctorum'],
   [roman, 'All Souls', 'commemoratione-omnium-fidelium-defunctorum'],
+  [roman, 'Wedding', 'votive-spouses'], [earlier, 'marriage', 'votive-spouses'],
+  [roman, 'funeral', 'requiem-burial'], [earlier, 'burial', 'requiem-burial'],
+  [roman, 'dead', 'requiem-burial'], [roman, 'Holy Orders', 'prayers-ordination'],
+  [roman, 'St Joseph', 's-ioseph-sponsi-beatae-mariae-virginis'],
+  [post, 'St Joseph', 'saint-joseph-spouse-blessed-virgin-mary'],
+  [roman, 'Little Flower', 's-teresiae-a-iesu-infante-virginis'],
+  [post, 'Thérèse', 'saint-therese-child-jesus-virgin-doctor'],
   [roman, 'Rorate', 'advent-4'], [roman, 'Gaudete', 'advent-3'],
   [roman, 'Corpus Christi', 'corpus-christi'],
   [post, 'Requiem', 'commemoration-all-faithful-departed-all-souls'],
@@ -59,6 +66,24 @@ for (const [index, asked, key] of [
   assert.ok(search.find(index, asked).slice(0, 3).some((hit) => hit.row.key === key), `${index.calendar}: ${asked}`);
 }
 assert.match(search.find(post, 'Corpus Christi')[0].row.name, /Body and Blood of Christ/);
+// "Day of the Dead" and "dead" are one question; a word may stand in one entry only.
+for (const index of [roman, post, earlier]) for (const name of index.names) for (const word of name.words) {
+  assert.equal(search.named(index, word), name, `${index.calendar}: ${word}`);
+}
+// The Mass of another missal that a reader finds when changing the missal there.
+const answer = (from, key, to) => {
+  const { mass, notHere } = search.counterpart(from.rows.find((row) => row.key === key), from, to, to.rows);
+  return mass ? mass.key : notHere;
+};
+assert.equal(answer(roman, 'nativitate-domini-octave', post), 'nativity');
+assert.equal(answer(post, 'nativity', roman), 'nativitate-domini-octave');
+assert.equal(answer(post, 'commemoration-all-faithful-departed-all-souls', roman), 'commemoratione-omnium-fidelium-defunctorum');
+assert.equal(answer(roman, 'corpus-christi', post), 'corpus-christi');
+assert.equal(answer(roman, 's-benedicti-abbatis', post), 'saint-benedict-abbot');
+assert.equal(answer(roman, 'easter-3', post), null, 'Sundays after Easter are counted from another day');
+assert.equal(answer(roman, 'missa-de-s-maria-in-sabbato-1', post), null);
+assert.equal(answer(roman, 'votive-spouses', earlier), 'votive-spouses');
+assert.match(answer(roman, 'votive-spouses', post), /^The present Missal’s wedding and funeral Masses are not here yet\.$/);
 assert.doesNotMatch(extent, /complete Missal/i);
 // Formulary-list presentation arrives with the data (roman-1962-propers.md
 // § Reader list presentation): the after-Pentecost run ends at the Last

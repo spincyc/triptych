@@ -479,9 +479,12 @@
       const offset = loadsOrdinary ? 3 : 2;
       peerDerived = Model.derive({ date: preliminary.date,
         rubrics: rows[offset], year: rows[offset + 1] });
+      // The second book opens its own Mass, never the one named for the first.
+      const peerParsed = Object.assign({}, parsed, { recognized: Object.assign({}, parsed.recognized,
+        { mass: parsed.recognized['peer-mass'], 'oration-mass': undefined }) });
       peerStructure = DayReadPayload ? DayReadPayload.loadStructure({
         load: load, index: manifests.propersIndex, missal: peer,
-        parsed: parsed, derived: peerDerived, mode: requestedMode, needsOrdinary: false
+        parsed: peerParsed, derived: peerDerived, mode: requestedMode, needsOrdinary: false
       }) : load(structurePath(peer));
     }
     const selectedStructures = await Promise.all([primaryStructure, peerStructure]);
@@ -496,14 +499,17 @@
     }
     // A memorial takes the weekday's readings unless it has proper ones.
     const memorials = window.LiturgyMemorialReadings;
-    if (memorials) structure = await memorials.prepare({
-      structure: structure, derived: derived, load: load,
-      hydrate: window.LiturgyReaderProperPayload && window.LiturgyReaderProperPayload.hydrate,
-      choice: runtime.memorialReadings && runtime.memorialReadings[preliminary.date]
-    });
+    const withWeekday = function (held, day) {
+      return memorials ? memorials.prepare({
+        structure: held, derived: day, load: load,
+        hydrate: window.LiturgyReaderProperPayload && window.LiturgyReaderProperPayload.hydrate,
+        choice: runtime.memorialReadings && runtime.memorialReadings[preliminary.date]
+      }) : held;
+    };
+    structure = await withWeekday(structure, derived);
     const structures = {};
     structures[missal] = structure;
-    if (peer) structures[peer] = selectedStructures[1];
+    if (peer) structures[peer] = await withWeekday(selectedStructures[1], peerDerived);
     const ordinaries = {};
     if (loadsOrdinary && rows[2]) ordinaries[missal] = rows[2];
     const context = Adapters.validationContext({
@@ -524,6 +530,7 @@
       structure: structure,
       structures: structures,
       ordinary: loadsOrdinary ? rows[2] : null,
+      ordinaries: ordinaries,
       context: context
     };
   }
@@ -557,9 +564,22 @@
       runtime.normalized && runtime.normalized.state.civilDate;
     if (!from) return;
     readerShell.close({ restoreFocus: false });
-    navigate({ date: Model.shift(from, delta), mass: null,
-      form: null, 'translation-witness': null, location: null },
-      ['mass', 'form', 'translation-witness', 'location']);
+    const date = Model.shift(from, delta);
+    const held = runtime.mode !== 'compare' && chosenMasses.get(chosenKey(runtime.normalized && runtime.normalized.state, date));
+    navigate({ date: date, mass: held ? held.mass : null,
+      form: held ? held.form : null, 'translation-witness': null, location: null },
+      ['translation-witness', 'location'].concat(held ? [] : ['mass'], held && held.form ? [] : ['form']));
+  }
+  // The Mass last read on each day of this visit. A step back to the day opens
+  // it again, by name in the address; no other day and no later visit has it.
+  const chosenMasses = new Map();
+  function chosenKey(state, date) {
+    return state ? [date, state.edition.id, state.calendar.territory && state.calendar.territory.id || ''].join('|') : '';
+  }
+  function keepChosenMass(state) {
+    const mass = state.selectedReadableFormulary && state.selectedReadableFormulary.id;
+    if (mass) chosenMasses.set(chosenKey(state, state.civilDate), { mass: mass, form: state.form || null });
+    else chosenMasses.delete(chosenKey(state, state.civilDate));
   }
   const dayIdentity = window.TriptychSourceChoiceControls.createDayIdentityBar({
     T: T, onStep: stepDate
@@ -723,6 +743,14 @@
   function refreshDetailsAfterOutcome() {
     T.displayMissalWitnessLinks(shellRoot,
       window.TriptychSourceChoiceControls.dayWitnessLinks(T, runtime, sourceProper, resultMass));
+    // The list of Masses opens in the missal and languages of this page.
+    if (Preferences && runtime.normalized) shellRoot.querySelectorAll('.reader-by-name, .reader-ways').forEach(function (node) {
+      const links = node.matches('a') ? [node] : Array.from(node.querySelectorAll('a[href^="index.html"]'));
+      links.forEach(function (link) {
+        link.href = 'index.html';
+        Preferences.carrySetup(link.parentElement, window, runtime.normalized.state);
+      });
+    });
     runtime.detailsLoaded = false;
     place.refill(detailsBody, function () {
       detailsBody.replaceChildren(T.el('p', 'surface-note',
@@ -741,8 +769,14 @@
     onContentsJump: writeContentsLocation,
     isHidden: function (node) { return Boolean(node.closest('.order-fold:not([open])')); }
   });
-  // The folded parts the reader has opened, for as long as the page stays.
-  const openFolds = new Set();
+  // Only parts the reader asked for in Settings fold here, so they stand open.
+  // One that the reader closes stays closed for as long as the page stays.
+  const closedFolds = new Set();
+  const folds = Object.freeze({
+    has: function (text) { return !closedFolds.has(text); },
+    add: function (text) { closedFolds.delete(text); },
+    delete: function (text) { closedFolds.add(text); }
+  });
 
   function ordinaryVariantGroups(ordinary, results) {
     return ordinary ? window.OrdinarySeating.availableVariantGroups(ordinary, results) : [];
@@ -1284,7 +1318,7 @@
   }
 
   /** A valid Day whose source authorizes several identities and no default. */
-  function unresolvedChoiceDocument(result, branch, structure, prefix) {
+  function unresolvedChoiceDocument(result, branch, structure, prefix, pick) {
     let choice = primaryDayChoice(result, branch);
     if (!choice || !choice.options || choice.options.length < 2) {
       throw new Error('an unresolved Day needs its complete authorized formulary choice');
@@ -1333,17 +1367,16 @@
       throw new Error('source choice options do not match the readable identities');
     }
 
+    const open = pick ? pick.read : function (key, form) { readDaySelection(branch, key, form); };
     return window.TriptychSourceChoiceControls.dayChoiceSection(T, {
       choice: choice, offered: offered, readable: readable, properForm: properForm, before: before,
-      suffix: prefix ? '-' + String(branch.option || 'universal').replace(/[^a-z0-9]+/gi, '-') : '',
+      suffix: pick ? pick.suffix : prefix ? '-' + String(branch.option || 'universal').replace(/[^a-z0-9]+/gi, '-') : '',
       others: !properForm && !sourceChoice ? [] : (branch.readable || []).filter(function (row) {
         return properForm ? row.key !== mass.key : !readable.has(row.key);
       }),
       language: runtime.normalized.state.languages.orations,
-      read: function (id) {
-        readDaySelection(branch, properForm ? mass.key : id, properForm ? id : null);
-      },
-      readOther: function (id) { readDaySelection(branch, id, null); }
+      read: function (id) { open(properForm ? mass.key : id, properForm ? id : null); },
+      readOther: function (id) { open(id, null); }
     });
   }
 
@@ -1367,6 +1400,14 @@
       prefix: prefix,
       unresolved: true
     };
+  }
+
+  /** Before a Mass is chosen: the colour they share, or each Mass's own. */
+  function offeredColour(keys, winner, assembled) {
+    const offered = keys.map(function (key) {
+      return window.TriptychReaderPlace.coloursOf(assembled.rubrics, winner, key, assembled.derived.date);
+    });
+    return window.TriptychReaderPlace.eitherColour(offered);
   }
 
   /** The vestments of the Mass on the page: the day's, unless another was chosen. */
@@ -1395,13 +1436,16 @@
         return row.key === result.resolved.formulary;
       });
     // The page is still the day's, whichever of its Masses is opened.
-    const winner = branch.winner;
+    const winner = branch.winner ||
+      (branch.choice && branch.choice.among || []).find(function (one) { return one.underlying; });
     const kept = winner && (winner.key && (assembled.structure.masses || []).find(function (row) {
       return row.key === winner.key;
     }) || winner.name);
     const named = T.showTitle(title, resolvedMass || kept || documentChoice.title);
     dateLine.textContent = longDate(assembled.derived.date, assembled.derived.weekday);
-    dayIdentity.update({ canStep: true, derived: assembled.derived, branch: branch, result: result,
+    runtime.colour = offeredColour(resolvedMass ? [resolvedMass.key]
+      : documentChoice.choice.options.map(function (one) { return one.id; }), branch.winner, assembled);
+    dayIdentity.update({ canStep: true, derived: assembled.derived, colour: runtime.colour, branch: branch, result: result,
       structure: assembled.structure, state: state, evening: eveningMass(assembled, state) });
     commitOutcomePresentation({
       mode: runtime.mode,
@@ -2062,7 +2106,7 @@
         if (event.items) {
           return OrdinaryRenderer.renderStatement(event.group,
             OrdinaryRenderer.renderSemanticFrame(event.items, presenters),
-            (prefix || '').replace(/\W+/g, '-') + 'order-when-' + (statements += 1), openFolds,
+            (prefix || '').replace(/\W+/g, '-') + 'order-when-' + (statements += 1), folds,
             function () { readerShell.refreshLocation(); });
         }
         const ordinal = ordinals.get(event.id);
@@ -2309,9 +2353,15 @@
       window.dayReaderDebug.observances = { offered: Adapters.observances(assembled.derived),
         today: Adapters.observances(assembled.derived, true) };
 
-      const normalized = Contract.normalizeLegacy(Contract.withObservances(parsed,
-        Preferences ? Preferences.read(window) : {}, Adapters.observances(assembled.derived, true),
-        assembled.derived.options), {
+      const settle = function (address) {
+        return Contract.withObservances(address,
+          Preferences ? Preferences.read(window) : {}, Adapters.observances(assembled.derived, true),
+          assembled.derived.options);
+      };
+      const normalized = Contract.normalizeLegacy(requestedMode === 'compare' && assembled.peerDerived
+        ? DayCompare.settlePlace(parsed, { derived: assembled.derived, peerDerived: assembled.peerDerived,
+          Adapters: Adapters, settle: settle })
+        : settle(parsed), {
         context: assembled.context,
         remembered: remembered,
         defaults: Object.assign({
@@ -2387,7 +2437,8 @@
         await DayCompare.present({ state: normalized.state, assembled: assembled,
           runtime: runtime, load: load, readerShell: readerShell,
           isCurrent: function () { return serial === runtime.serial; },
-          pendingNavigation: pendingNavigation,
+          pendingNavigation: pendingNavigation, navigate: navigate,
+          choiceDocument: unresolvedChoiceDocument,
           modeStartedAt: modeStartedAt, longDate: longDate,
           renderFailure: renderFailure,
           populateDateSurface: populateDateSurface,
@@ -2420,6 +2471,7 @@
       if (row.unresolved && runtime.mode !== 'study') {
         commitUnresolvedChoice(result, branch, assembled, normalized.state);
       } else {
+        keepChosenMass(normalized.state);
         if (row.unresolved) Object.assign(row, unresolvedBranchDocument(result, branch, structure, prefix));
         if (runtime.mode === 'study' && row.fragment) DayStudy.attach(row);
         commitResultDocument(row, assembled, normalized.state,
@@ -2433,6 +2485,7 @@
       }
     } catch (error) {
       if (serial !== runtime.serial) return;
+      if (error.refusal) { renderFailure(error.refusal, { mode: requestedMode }); return; }
       if (place.keepAfterFailure(error)) return;
       renderFailure([{ code: 'candidate-load', path: '', message: String(error.message || error) }], {
         mode: requestedMode,
@@ -2491,6 +2544,11 @@
     });
     if (!Object.prototype.hasOwnProperty.call(updates, 'oration-mass') &&
         scopeChanged) removals = (removals || []).concat(['oration-mass', 'oration-territory']);
+    // The Mass chosen in the second missal belongs to that missal, day and place.
+    const asked = new URLSearchParams(window.location.hash.slice(1));
+    if (updates.mode && updates.mode !== 'compare' || ['date', 'missal', 'peer-missal', 'territory'].some(function (key) {
+      return Object.prototype.hasOwnProperty.call(updates, key) && (updates[key] || '') !== (asked.get(key) || '');
+    })) removals = (removals || []).concat(['peer-mass', 'peer-form']);
     const navigation = arguments.length > 2 && arguments[2] || {};
     if (Preferences) Preferences.rememberChange(window, updates, state);
     const currentLocation = readerShell.captureSemanticLocation();
@@ -2642,6 +2700,7 @@
 
   dateForm.addEventListener('submit', function (event) {
     event.preventDefault();
+    if (!dateControls.whole()) return;
     const previous = runtime.normalized && runtime.normalized.state;
     const hasFormControl = massFormField && !massFormField.hidden;
     const resolved = runtime.result && runtime.result.resolved;
@@ -2721,7 +2780,7 @@
       return row.dataset.semanticLocation === id;
     });
     const event = node && node.dataset.semanticEventId;
-    if (runtime.mode === 'compare' && /^compare\/proper\//.test(id) ||
+    if (runtime.mode === 'compare' && /^compare\/(?:proper|part)\//.test(id) ||
         event && (normalized.state.options.ordinary || /^proper(?:-choice)?\//.test(event))) {
       normalized.state.semanticLocation = { eventId: id };
     } else delete normalized.state.semanticLocation;

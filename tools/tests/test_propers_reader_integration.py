@@ -231,11 +231,13 @@ class PropersReaderIntegrationTests(unittest.TestCase):
         for phrase in (
             "the explicit formulary is not held in the requested missal and type",
             "the current Propers identity requires both type and mass",
-            "This missal does not have that Mass",
             "Choose a Mass of this kind",
             "Choose a Mass first.",
         ):
             self.assertIn(phrase, source)
+        controller = text(LITURGY / "proper-search-controller.js")
+        self.assertIn("This Mass was not found in the ", controller)
+        self.assertIn("See this missal’s Masses", controller)
         self.assertIn("fillFormularies(groups, typeSelect.value, null)", source)
         self.assertIn("placeholder(formularySelect, 'Choose a Mass…')", source)
 

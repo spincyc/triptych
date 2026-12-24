@@ -3915,7 +3915,7 @@ def validate_proper_search_payload(payload: object, label: str, calendar: str) -
         if not isinstance(value, int) or isinstance(value, bool) or value < 0:
             fail(location, "requires a nonnegative count")
 
-    root = fields(payload, {"schema", "calendar", "edition", "edition_short", "rows"}, "$")
+    root = fields(payload, {"schema", "calendar", "edition", "edition_short", "names", "rows"}, "$")
     if root["schema"] != "triptych-propers-search/v1" or root["calendar"] != calendar:
         fail("$", "schema or calendar does not match its path")
     key(root["calendar"], "$.calendar")
@@ -4002,6 +4002,21 @@ def validate_proper_search_payload(payload: object, label: str, calendar: str) -
                     or entry["available"] != partition["available"]
                     or entry["exact_target"] > entry["available"]):
                 fail(here, "coverage counts do not reconcile")
+    masses = {key for key, _ in identities}
+    if not isinstance(root["names"], list) or len(root["names"]) > 500:
+        fail("$.names", "requires a bounded list of everyday names")
+    for ordinal, candidate in enumerate(root["names"]):
+        where = f"$.names[{ordinal}]"
+        name = fields(candidate, {"words", "masses", "not_here"}, where)
+        if not isinstance(name["words"], list) or not name["words"] or len(name["words"]) > 50:
+            fail(f"{where}.words", "requires a bounded word list")
+        for word in name["words"]:
+            prose(word, f"{where}.words", 60)
+        if not isinstance(name["masses"], list) or not all(
+                isinstance(one, str) and one in masses for one in name["masses"]):
+            fail(f"{where}.masses", "must name Masses of this index")
+        if name["not_here"] is not None:
+            prose(name["not_here"], f"{where}.not_here", 200)
 
 
 def validate_propers_read_payload_sources(

@@ -434,7 +434,7 @@ test('dedicated CommonJS controls retain browser DOM, legacy migration, and disa
   const commonJS = require(path.join(uiModuleRoot, 'source-choice-controls.js'));
   assert.deepEqual(Object.keys(commonJS).sort(), [
     'adaptProperChoiceRequest', 'attachMemorialPrayers', 'attachOtherReadings', 'attachPartialReading', 'attachSourcePathChoices',
-    'compactWitnessOptionLabel', 'createDayDateControls', 'createDayIdentityBar',
+    'choiceOptionName', 'compactWitnessOptionLabel', 'createDayDateControls', 'createDayIdentityBar',
     'createPropersOrdinaryControls', 'dayChoiceOptions', 'dayChoiceSection', 'dayFormLabel', 'dayFormTitle',
     'dayReadingSelector', 'dayWitnessLinks', 'definitionList',
     'detailsElsewhere', 'detailsLinkSection',

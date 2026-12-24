@@ -175,6 +175,7 @@ body:has(.reader-instrument) > .site-footer,
 }
 
 .reader-instrument .reader-identity {
+  display: flow-root;
   position: relative;
   z-index: 1;
   box-sizing: border-box;
@@ -316,6 +317,7 @@ body:has(.reader-instrument) > .site-footer,
   border: 1px solid rgb(44 40 36 / 26%);
   flex: none;
 }
+.reader-instrument .vestment-swatch:not(:first-child) { margin-left: 0.3em; }
 .reader-instrument .vestment-swatch[data-color="violet"],
 .reader-instrument .vestment-swatch[data-color="purple"] { background: #643678; }
 .reader-instrument .vestment-swatch[data-color="red"] { background: #8c2c35; }
@@ -342,6 +344,27 @@ body:has(.reader-instrument) > .site-footer,
 .reader-instrument .reader-coverage {
   margin-top: 0.35rem;
   border-top: 1px solid color-mix(in srgb, var(--instrument-line) 65%, transparent);
+}
+/* The way from a day to any other Mass, at the end of the line under the title. */
+.reader-instrument .reader-by-name {
+  float: right;
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.35rem;
+  margin: 0.45rem 0 0 1rem;
+  color: var(--instrument-soft);
+  font: 500 0.78rem/1.4 var(--instrument-sans);
+  text-decoration-color: var(--instrument-line);
+  text-underline-offset: 0.2em;
+}
+@media (pointer: coarse) {
+  .reader-instrument .reader-by-name { min-height: 44px; }
+}
+@media (hover: hover) {
+  .reader-instrument .reader-by-name:hover { color: var(--instrument-accent); }
+}
+@media print {
+  .reader-instrument .reader-by-name { display: none; }
 }
 .reader-instrument .reader-coverage:not(:has(.entry-meta:not(:empty):not([hidden]), .coverage-notice:not([hidden]), .reader-witness-links a, .reader-text-display-context:not([hidden]))) { display: none; }
 .reader-instrument .reader-witness-links a {
@@ -1485,6 +1508,13 @@ body:has(.reader-instrument) > .site-footer,
   padding-top: 0.5rem;
   border-top: 1px solid var(--instrument-line);
 }
+.reader-instrument .candidate-other-readings > summary::before {
+  content: "\25B8";
+  content: "\25B8" / "";
+  margin-inline-end: 0.5rem;
+  color: var(--instrument-soft);
+}
+.reader-instrument .candidate-other-readings[open] > summary::before { transform: rotate(90deg); }
 .reader-instrument .candidate-other-readings .candidate-choice-apply {
   margin: 0.35rem 0.45rem 0 0;
   border-color: var(--instrument-control-line);

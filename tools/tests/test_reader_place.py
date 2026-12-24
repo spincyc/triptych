@@ -204,6 +204,94 @@ class ReaderKeepsThePageTest(unittest.TestCase):
                     self.assertEqual(seen["fragment"][part], seen["before"][part], part)
                 self.assertNotIn("main-content", seen["fragment"]["hash"])
 
+    def test_a_date_is_typed_whole_and_opens_on_enter(self):
+        def typed(digits: str) -> list[dict]:
+            return [{"do": "key", "key": one, "code": "Digit" + one, "text": one,
+                     "virtualKeyCode": 48 + int(one)} for one in digits]
+        enter = {"do": "key", "key": "Enter", "code": "Enter", "text": "\r", "virtualKeyCode": 13}
+        field = ("(() => { const at = document.getElementById('reader-date');"
+                 " return [at.value, dayReaderDebug.renders, document.querySelector('dialog[open]')?.id]; })()")
+        seen = play([
+            *opening(DAY + "#" + ADVENT, "before"),
+            act(click("[data-reader-action=date]") + "; document.getElementById('reader-date').focus(); true"),
+            act(field, "open"), *typed("12132026"), act(field, "typed"),
+            act("window.before = dayReaderDebug.renders; true"), enter,
+            wait(f"{READY} && dayReaderDebug.renders > window.before"), act(STATE, "after"),
+            act(click("[data-reader-action=date]") + "; document.getElementById('reader-date').focus(); true"),
+            *typed("122420"), enter, pause(), act(field, "short"),
+        ])
+        self.assertEqual(seen["typed"], ["2026-12-13", seen["open"][1], "date-surface"])
+        self.assertEqual(seen["after"]["date"], "Sunday 13 December 2026")
+        # Half a year is no date to open.
+        self.assertEqual(seen["short"][1:], [seen["after"]["renders"], "date-surface"])
+
+    def test_a_first_visit_says_which_missal_this_is_until_the_reader_chooses(self):
+        line = ("(() => { const at = document.querySelector('.reader-first'); return !at || at.hidden ? null : "
+                "[at.querySelector('p').textContent, Array.from(at.querySelectorAll('button')).filter(one => "
+                "one.getClientRects().length).map(one => one.textContent + (one.getAttribute('aria-pressed') === 'true' "
+                "? '*' : ''))]; })()")
+        press = ("Array.from(document.querySelectorAll('.reader-first button'))"
+                 ".find(one => one.textContent === '%s').click(); true")
+        saved = "JSON.parse(localStorage.getItem('triptych:liturgy:preferences:v1') || '{}')"
+        again = [*opening(DAY + "#date=2026-12-13", "later"), pause(600)]
+        seen = play([
+            *opening(DAY + "#date=2026-12-06", "before"), pause(600), act(line, "first"),
+            act(press % "Latin"), pause(), act(line, "language"), act(saved, "savedLanguage"),
+            act(press % "Present Missal (2008)"), pause(), act(line, "missal"), act(saved, "savedMissal"),
+            act("document.activeElement.id", "focus"), *again, act(line, "again"),
+            act("localStorage.clear(); true"), *again, act(line, "asked"),
+            act(press % "Keep this"), act(line, "kept"), act(saved, "savedAll"),
+            act("localStorage.clear(); true"), *opening(DAY + "#" + ADVENT, "named"), pause(600), act(line, "shared"),
+        ])
+        reading = "You are reading the postconciliar, with the prayers in Latin and Scripture in English."
+        missals = ["Present Missal (2008)*", "Missal of 1962"]
+        self.assertEqual(seen["first"], [reading, [*missals, "English", "Latin", "Both", "Keep this"]])
+        self.assertEqual(seen["language"], [reading, [*missals, "Keep this"]], "an answered part goes")
+        self.assertEqual(seen["savedLanguage"]["orations"], "la")
+        self.assertNotIn("missal", seen["savedLanguage"])
+        self.assertIsNone(seen["missal"])
+        self.assertEqual(seen["savedMissal"]["missal"], "postconciliar")
+        self.assertEqual(seen["focus"], "reader-document")
+        self.assertIsNone(seen["again"], "a chosen missal is not asked about again")
+        self.assertEqual(seen["asked"], seen["first"])
+        self.assertIsNone(seen["kept"])
+        self.assertEqual({key: seen["savedAll"][key] for key in ("missal", "bible", "orations")},
+                         {"missal": "postconciliar", "bible": "douay-rheims", "orations": "la"})
+        self.assertIsNone(seen["shared"], "an address that names its missal stands as it is")
+
+    def test_the_side_panels_open_and_close_by_keyboard(self):
+        key = {name: {"do": "key", "key": name, "code": name, "virtualKeyCode": code}
+               for name, code in (("Escape", 27), ("Tab", 9))}
+        at = ("(() => { const at = document.activeElement; return [at.id || at.textContent || at.tagName, "
+              "[...document.querySelectorAll('[data-workspace-panel]')].map(one => !one.hidden)]; })()")
+        button = "document.querySelector('[aria-controls=workspace-%s-wing]')"
+        seen = play([
+            *opening(DAY + "#" + ADVENT, "before"),
+            *[step for name in ("contents", "inspector") for step in (
+                act(f"{button % name}.focus(); {button % name}.click(); true"), act(at, name),
+                key["Tab"], act(f"document.getElementById('workspace-{name}-wing').contains(document.activeElement)",
+                                name + "Tab"),
+                key["Escape"], act(at, name + "Closed"))],
+        ])
+        self.assertEqual(seen["contents"], ["workspace-contents-wing", [True, False]])
+        self.assertEqual(seen["contentsClosed"], ["Contents", [False, False]])
+        self.assertEqual(seen["inspector"], ["workspace-inspector-wing", [False, True]])
+        self.assertEqual(seen["inspectorClosed"], ["Sources", [False, False]])
+        self.assertTrue(seen["contentsTab"] and seen["inspectorTab"])
+
+    def test_the_missal_menu_does_not_deny_a_version_before_a_mass_is_chosen(self):
+        menu = ("(() => { document.querySelector('.ws-witness-chip').click(); const text = "
+                "document.querySelector('.workspace-popover:not([hidden])').textContent;"
+                " document.querySelector('.ws-witness-chip').click(); return text; })()")
+        seen = play([
+            *opening(DAY + "#date=2026-12-25&missal=postconciliar", "choice"), act(menu, "open"),
+            *doing(click("[data-choice-option=dawn]"), "chosen"), act(menu, "after"),
+        ])
+        self.assertEqual(seen["choice"]["outcome"], "unresolved")
+        self.assertIn("Choose a Mass first.", seen["open"])
+        self.assertNotIn("No English version", seen["open"])
+        self.assertIn("No English version of these prayers is held.", seen["after"])
+
     def test_quick_steps_each_count(self):
         """Five steps, four of them asked for while the new year is still loading."""
         seen = play([
@@ -251,6 +339,45 @@ class ReaderKeepsThePageTest(unittest.TestCase):
         self.assertTrue(failed["stepsLive"])
         self.assertEqual(seen["retried"]["date"], "Friday 1 January 2027")
         self.assertIsNone(seen["retried"]["notice"])
+
+    def test_compare_that_does_not_open_leaves_the_address_of_the_page_that_stands(self):
+        compare = ("date=2026-12-06&missal=postconciliar&mode=compare&compare=recension"
+                   "&peer-missal=roman-1962&territory=universal")
+        seen = play([
+            *opening(DAY + "#" + ADVENT, "before"),
+            {"do": "network", "urls": ["*reader-comparison.js*"]},
+            act(f"location.hash = {json.dumps(compare)}; true"),
+            wait("document.querySelector('.reader-notice button')"), wait(READY), act(STATE, "failed"),
+            {"do": "network", "urls": []},
+            *doing(click(".reader-notice button"), "retried"),
+            act("document.querySelectorAll('.compare-unit').length", "units"),
+        ])
+        self.same_reading(seen["before"], seen["failed"], place=False)
+        self.assertIn("could not be opened. The site did not send a usable answer.", seen["failed"]["notice"])
+        self.assertIsNone(seen["retried"]["notice"])
+        self.assertIn("mode=compare", seen["retried"]["hash"])
+        self.assertEqual(seen["units"], len(PARTS))
+
+    def test_compare_asks_which_mass_where_a_book_has_several(self):
+        seen = play([
+            *opening(DAY + "#date=2026-12-25&missal=postconciliar&mode=compare&compare=recension"
+                     "&peer-missal=roman-1962&territory=universal", "open"),
+            act("[...document.querySelectorAll('.compare-choices [data-compare-side]')]"
+                ".map(n => n.querySelectorAll('.candidate-choice-option').length)", "offers"),
+            *doing("document.querySelectorAll('.compare-choices [data-choice-option=dawn]')[1].click()", "one"),
+            *doing(click(".compare-choices [data-choice-option=night]"), "both"),
+            act("document.querySelectorAll('.compare-unit').length", "units"),
+            *doing(click("#next-date"), "next"),
+        ])
+        self.assertEqual(seen["open"]["outcome"], "unresolved")
+        self.assertEqual(seen["offers"], [3, 3])
+        self.assertIn("peer-mass=nativity&peer-form=dawn", seen["one"]["hash"])
+        self.assertNotRegex(seen["one"]["hash"], "&mass=")
+        self.assertEqual((seen["both"]["outcome"], seen["units"]), ("ready", len(PARTS)))
+        self.assertIn("&mass=nativity&form=night", seen["both"]["hash"])
+        # The Mass of one day is no choice for the next.
+        self.assertNotRegex(seen["next"]["hash"], "peer-mass|peer-form|&mass=")
+        self.assertEqual(seen["next"]["outcome"], "ready")
 
     def test_an_unpublished_year_is_said_in_plain_words(self):
         seen = play(opening(DAY + "#date=2015-05-05&missal=postconciliar", "refused"))["refused"]
@@ -346,6 +473,19 @@ class ReaderKeepsThePageTest(unittest.TestCase):
         self.assertIn("The Nativity dawn Collect", seen["dawn"]["reading"])
 
 
+    def test_a_step_away_and_back_opens_the_mass_that_was_chosen(self):
+        seen = play([
+            *opening(DAY + "#date=2026-12-25&missal=postconciliar", "before"),
+            *doing(click("[data-choice-option=dawn]"), "chosen"), *doing(click("#next-date"), "next"),
+            *doing(click("[data-day-step=prev]"), "back"),
+            *doing(click("[data-day-step=prev]"), "earlier"),
+        ])
+        self.assertEqual(seen["before"]["outcome"], "unresolved")
+        self.assertNotRegex(seen["next"]["hash"], "&(?:mass|form)=")
+        self.assertIn("&mass=nativity&form=dawn", seen["back"]["hash"])
+        self.assertEqual(seen["back"]["reading"], seen["chosen"]["reading"])
+        self.assertNotRegex(seen["earlier"]["hash"], "&(?:mass|form)=")
+
     def test_a_link_that_names_a_place_still_opens_there(self):
         """The remembered place is for coming back; a link's own place wins."""
         seen = play([
@@ -426,6 +566,17 @@ class VestmentColoursTest(unittest.TestCase):
                   f"{json.dumps(key)},{json.dumps(date)})))")
         return subprocess.run(["node", "-e", script], text=True, capture_output=True,
                               check=True).stdout.strip()
+
+    def test_before_a_mass_is_chosen_the_colours_of_all_are_said_or_none(self):
+        white, violet = ({"uses": [{"colour": one}]} for one in ("white", "violet"))
+        parts = {"uses": [{"colour": "red", "part": "Procession"}, {"colour": "violet", "part": "Mass"}]}
+        for offered, words in (([white, white], "White"), ([violet, white], "Violet or white"),
+                               ([parts], "Red (Procession), violet (Mass)"), ([parts, white], ""),
+                               ([white, None], ""), ([], "")):
+            script = (f"const P=require({json.dumps(str(PLACE))});"
+                      f"console.log(P.colourText(P.eitherColour({json.dumps(offered)})))")
+            self.assertEqual(subprocess.run(["node", "-e", script], text=True, capture_output=True,
+                                            check=True).stdout.strip(), words)
 
     def test_a_mass_has_its_own_colours_and_a_feria_the_days(self):
         feria = {"id": "implied:epiphanytide-feria"}

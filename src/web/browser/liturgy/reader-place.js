@@ -177,6 +177,7 @@
     sprinkling: 'sprinkling setting', 'low-mass-prayers': 'prayers after Low Mass setting',
     'text-display': 'Latin setting', 'scripture-companion': 'Latin Bible setting',
     compare: 'comparison', 'peer-missal': 'second missal', 'peer-bible': 'second Bible',
+    'peer-mass': 'Mass of the second missal', 'peer-form': 'form of the second Mass',
     territory: 'region', 'oration-territory': 'region',
     epiphany: 'day of the Epiphany', ascension: 'day of the Ascension',
     'corpus-christi': 'day of Corpus Christi', memorials: 'setting for optional memorials'
@@ -193,9 +194,11 @@
     type: [],
     mass: ['form', 'location', 'translation-witness', 'oration-mass', 'oration-territory', 'cycle', 'alternative'],
     form: ['location'], orations: ['translation-witness'],
-    mode: ['ordinary', 'location', 'compare', 'peer-missal', 'peer-bible', 'territory'],
-    ordinary: ['mode'], compare: ['peer-missal', 'peer-bible', 'territory', 'mode', 'location'],
-    'peer-missal': ['compare', 'territory', 'mode', 'location'], territory: ['compare', 'peer-missal', 'mode', 'location']
+    mode: ['ordinary', 'location', 'compare', 'peer-missal', 'peer-bible', 'territory', 'peer-mass', 'peer-form'],
+    ordinary: ['mode'], compare: ['peer-missal', 'peer-bible', 'territory', 'mode', 'location', 'peer-mass', 'peer-form'],
+    'peer-missal': ['compare', 'territory', 'mode', 'location', 'peer-mass', 'peer-form'],
+    'peer-mass': ['peer-form', 'location'], 'peer-form': ['location'],
+    territory: ['compare', 'peer-missal', 'mode', 'location', 'peer-mass', 'peer-form']
   };
 
   /** The address keys a list of validation errors is about, most telling first. */
@@ -244,7 +247,11 @@
     if (offline || /could not be reached|failed to fetch|networkerror|load failed/i.test(message)) {
       return { kind: 'offline', text: offline ? 'You are offline.' : 'The connection failed.' };
     }
-    return { kind: 'server', text: 'The site did not send a usable answer.' };
+    if (/HTTP \d{3}|not valid JSON|could not (?:be )?(?:decoded?|loaded)|did not initialize|decompression/i.test(message)) {
+      return { kind: 'server', text: 'The site did not send a usable answer.' };
+    }
+    // The files came; the reader could not set them out.
+    return { kind: 'page', text: 'The reader could not put this page together.' };
   }
 
   /** `civil_years` in the rubrics index, when the data publishes it. */
@@ -267,6 +274,16 @@
     const days = rubrics.colours && rubrics.colours.days || {};
     const row = days[winner.office ? 'saturday_office' : String(winner.id || '').replace(/^implied:/, '')];
     return row && row.before && date.slice(5) < row.before.date ? row.before : row || null;
+  }
+
+  /** The colour of a day whose Mass is still to be chosen: `Violet or white`. None if one is not known. */
+  function eitherColour(offered) {
+    const texts = offered.map(colourText);
+    if (!offered.length || texts.some(function (one) { return !one; })) return null;
+    const apart = offered.filter(function (one, index) { return texts.indexOf(texts[index]) === index; });
+    if (apart.length === 1) return apart[0];
+    if (apart.some(function (one) { return one.uses.length !== 1 || one.uses[0].part || one.uses[0].when; })) return null;
+    return { uses: apart.map(function (one, index) { return { colour: one.uses[0].colour, optional: index > 0 }; }) };
   }
 
   /** `Red (Blessing and procession of palms), violet (Mass)`, `Violet or rose`. */
@@ -639,10 +656,14 @@
       Object.assign(input.runtime, shown.runtime);
       Object.assign(input.debug, shown.debug);
       failed = { hash: root.location.hash, at: root.scrollY, kind: problem.kind };
+      const wanted = input.describe(failed.hash);
+      // Two books beside each other are not what stands here, so the address
+      // says at once what does. Another day's stays, to be tried again.
+      const compared = params(failed.hash).get('mode') === 'compare';
       if (shell.openSurface()) shell.close();
       reading.setAttribute('aria-busy', 'false');
-      input.sync();
-      const wanted = input.describe(failed.hash);
+      if (compared) stay(true);
+      else input.sync();
       const again = problem.kind === 'uncovered' ? [] : [['Try again', retry]];
       showNotice((wanted ? displayName(wanted) : 'That selection') + ' could not be opened. ' + problem.text +
         ' You are still reading ' + shown.title + '.', again.concat([['Keep reading this Mass', function () { stay(false); }]]));
@@ -757,7 +778,7 @@
   }
 
   return Object.freeze({
-    colourNode: colourNode, colourText: colourText, coloursOf: coloursOf,
+    colourNode: colourNode, colourText: colourText, coloursOf: coloursOf, eitherColour: eitherColour,
     create: create, createStore: createStore, displayName: displayName, hashWithout: hashWithout,
     LANDMARKS: LANDMARKS, loadProblem: loadProblem, moduleFailure: moduleFailure, publishedYears: publishedYears,
     refusedKeys: refusedKeys, sameSelection: sameSelection, selectionKey: selectionKey,

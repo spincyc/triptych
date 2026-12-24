@@ -1226,7 +1226,34 @@
     }
     if (typeof missalSelect.addEventListener === 'function') {
       missalSelect.addEventListener('change', redraft);
-      dateInput.addEventListener('change', redraft);
+      // Each key in the field makes a date of some kind, and writing to the field
+      // then would take it from under the reader's hand. The rest of the form
+      // follows a typed date once the reader has left the field.
+      let typing = false;
+      dateForm.noValidate = true; // A year without data gets the reader's own words.
+      dateInput.addEventListener('keydown', function (event) {
+        if (event.key !== 'Enter') { typing = true; return; }
+        event.preventDefault();
+        typing = false;
+        dateForm.requestSubmit();
+      });
+      dateInput.addEventListener('change', function () { if (!typing) redraft(); });
+      dateInput.addEventListener('blur', function () {
+        if (!typing) return;
+        typing = false;
+        if (wholeDate()) redraft();
+      });
+    }
+
+    /** Whether the field holds a finished date; when it is `asked` for, say what is wanted. */
+    function wholeDate(asked) {
+      const whole = Number(dateInput.value.slice(0, 4)) >= 1000;
+      if (!whole && asked && typeof dateInput.reportValidity === 'function') {
+        dateInput.setCustomValidity('Type the whole date: day, month and a year of four figures.');
+        dateInput.reportValidity();
+        dateInput.setCustomValidity('');
+      }
+      return whole;
     }
 
     // Keep Date, missal, Apply, and Today live after an invalid day.
@@ -1473,7 +1500,7 @@
       setDateSurfaceEnabled(true);
     }
 
-    return Object.freeze({ setEnabled: setDateSurfaceEnabled,
+    return Object.freeze({ setEnabled: setDateSurfaceEnabled, whole: function () { return wholeDate(true); },
       reset: resetDateSurface, populate: populateDateSurface });
   }
 
@@ -2330,6 +2357,6 @@
     weekdayOrationControl: weekdayOrationControl,
     createDayIdentityBar: createDayIdentityBar, createPropersOrdinaryControls: createPropersOrdinaryControls,
     formularyOptionLabel: formularyOptionLabel, projectSemanticResult: projectSemanticResult,
-    dayChoiceOptions: dayChoiceOptions, dayChoiceSection: dayChoiceSection, regionWords: regionWords, nameKept: nameKept, dayWitnessLinks: dayWitnessLinks, definitionList: definitionList,
+    dayChoiceOptions: dayChoiceOptions, dayChoiceSection: dayChoiceSection, regionWords: regionWords, choiceOptionName: choiceOptionName, nameKept: nameKept, dayWitnessLinks: dayWitnessLinks, definitionList: definitionList,
     detailsLinkSection: detailsLinkSection, detailsElsewhere: detailsElsewhere });
 }));

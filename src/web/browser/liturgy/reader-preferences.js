@@ -14,10 +14,10 @@
 'use strict';
 
 (function (root, factory) {
-  const api = factory();
+  const api = factory(root);
   if (typeof module === 'object' && module && module.exports) module.exports = api;
   else root.TriptychReaderPreferences = api;
-}(typeof globalThis !== 'undefined' ? globalThis : this, function () {
+}(typeof globalThis !== 'undefined' ? globalThis : this, function (root) {
   const KEY = 'triptych:liturgy:preferences:v1';
   const LEGACY_KEY = 'triptych:liturgy:propers';
   const SOURCE_LANGUAGE = 'la';
@@ -91,6 +91,20 @@
       // The address still carries the complete selection without storage.
       return false;
     }
+  }
+
+  // Read before a controller completes the address: did the reader come with a missal?
+  const cameWithMissal = Boolean(root.location && root.location.hash) &&
+    new URLSearchParams(root.location.hash.replace(/^#/, '')).has('missal');
+
+  /**
+   * What a reader on a first visit has not been asked: nothing in this browser
+   * says which missal or which languages, and the address named no missal.
+   */
+  function unasked(window) {
+    const held = read(window);
+    if (cameWithMissal) return { missal: false, languages: false };
+    return { missal: !held.missal, languages: !held.orations && !held.bible };
   }
 
   function forget(window) {
@@ -330,7 +344,7 @@
   }
 
   return Object.freeze({ KEY: KEY, LEGACY_KEY: LEGACY_KEY, FIELDS: Object.freeze(Object.keys(FIELDS)),
-    LATIN_BIBLE: LATIN_BIBLE, read: read, remember: remember, forget: forget, selection: selection,
+    LATIN_BIBLE: LATIN_BIBLE, read: read, unasked: unasked, remember: remember, forget: forget, selection: selection,
     presentation: presentation, rememberChange: rememberChange, bibleLanguage: bibleLanguage,
     translationLanguage: translationLanguage, languageChoice: languageChoice,
     languageUpdates: languageUpdates, addressWith: addressWith, linkTo: linkTo, todayLink: todayLink, carrySetup: carrySetup });

@@ -32,11 +32,15 @@ eval(fs.readFileSync(process.env.TRIPTYCH_CORE_PATH,'utf8'));
 const cases=JSON.parse(fs.readFileSync(0,'utf8'));
 function hasClass(node,wanted){return String(node.className||'').split(/\s+/).includes(wanted);}
 function report(root){
-  const marks=[],breaks=[],rubrics=[],stanzas=[];
+  const marks=[],breaks=[],rubrics=[],stanzas=[],heard=[];
   function text(node){
     if ('data' in node) return node.data;
     if (hasClass(node,'visually-hidden')) return '';
     return node.tagName==='BR' ? '\n' : (node.textContent||'')+(node.children||[]).map(text).join('');
+  }
+  function spoken(node){
+    if ('data' in node) return node.data;
+    return node.attrs['aria-hidden']==='true' ? '' : (node.textContent||'')+(node.children||[]).map(spoken).join('');
   }
   function visit(node){
     if (hasClass(node,'vr-mark')) {
@@ -45,12 +49,12 @@ function report(root){
       marks.push({glyph:glyph.textContent,hidden:glyph.attrs['aria-hidden'],label:label.textContent,lang:label.lang});
     }
     if (node.tagName==='BR') breaks.push(true);
-    if (hasClass(node,'inline-rubric')) rubrics.push(text(node));
+    if (hasClass(node,'inline-rubric')) { rubrics.push(text(node)); heard.push(spoken(node).trim()); }
     if (hasClass(node,'stanza')) stanzas.push(text(node));
     for (const child of node.children||[]) visit(child);
   }
   visit(root);
-  return {text:text(root),marks,breaks:breaks.length,rubrics,stanzas};
+  return {text:text(root),marks,breaks:breaks.length,rubrics,stanzas,heard};
 }
 process.stdout.write(JSON.stringify(cases.map(row=>report(window.Triptych.composedBody(row.text,row.structure||null,null)))));
 """
@@ -144,6 +148,27 @@ class ProperDialogueTests(unittest.TestCase):
         self.assertEqual(found["rubrics"], ["(bow)"])
         self.assertEqual(found["breaks"], 1)
         self.assertEqual(found["text"], "℣ First call. (bow) \n℟ First answer.")
+
+    def test_a_part_whose_record_is_latin_has_its_english_name_in_english(self) -> None:
+        script = HARNESS.split("const cases=")[0] + (
+            "console.log(JSON.stringify(['en','la','es'].map(one=>"
+            "window.Triptych.massPartName('Oratio super populum',one))));")
+        found = subprocess.run(["node", "-e", script], env={**os.environ, "TRIPTYCH_CORE_PATH": str(CORE)},
+                               text=True, capture_output=True, check=True, timeout=15).stdout
+        self.assertEqual(json.loads(found),
+                         ["Prayer over the People", "Oratio super populum", "Oración sobre el pueblo"])
+
+    def test_a_response_is_heard_as_a_response_and_only_a_direction_as_a_rubric(self) -> None:
+        source = "Omnes R. Amen. R. Amen. 1 et 2 Cantant. Celebrans: Oremus. (Hic genuflectitur) Flectamus."
+        cues = ("Omnes R.", "R.", "1 et 2", "Celebrans:", "(Hic genuflectitur)")
+        actions, at = [], 0
+        for cue in cues:
+            start = source.index(cue, at)
+            at = start + len(cue)
+            actions.append({"kind": "rubric", "start": start, "end": at})
+        found, = render({"text": source, "structure": {"actions": actions}})
+        self.assertEqual([one.rstrip(".") for one in found["heard"]],
+                         ["Response, all:", "Response", "1 et 2", "Celebrans:", "Rubric: (Hic genuflectitur)"])
 
 if __name__ == "__main__":
     unittest.main()

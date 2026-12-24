@@ -23,7 +23,8 @@
     'offertory-chant': 'Offertory chant',
     'prayer-over-offerings': 'Prayer over the offerings',
     'communion-antiphon': 'Communion antiphon',
-    'prayer-after-communion': 'Prayer after Communion'
+    'prayer-after-communion': 'Prayer after Communion',
+    'prayer-over-people': 'Prayer over the people'
   });
   const REASONS = Object.freeze({
     'not-publishable': function (what) {
@@ -37,9 +38,11 @@
 
   /** Why this side shows no text for this part of the Mass, in one sentence. */
   function silence(T, cell, side, unit, day) {
-    const part = unit.label.charAt(0).toLowerCase() + unit.label.slice(1);
+    // A printed name keeps its capitals; the reader's own word for a slot is common.
+    const part = unit.printed ? unit.label : unit.label.charAt(0).toLowerCase() + unit.label.slice(1);
     const book = side.shortLabel || side.label || side.id;
     if (cell.status === 'no-event-in-selected-formulary') {
+      if (cell.elsewhere) return 'Nothing stands here in the ' + book + '. Its ' + part + ' has another place in this Mass.';
       return day ? 'The Mass of this day in the ' + book + ' has no ' + part + '.'
         : 'This Mass has no ' + part + ' on this side (' + book + ').';
     }
@@ -107,19 +110,22 @@
       const coordinate = unit && unit.sourceCoordinate;
       const sameSource = view.entrance === 'propers' && ['translation-witness', 'bible-edition'].includes(view.dimension) && unit.relation === 'same-source-event';
       const identity = sameSource && coordinate ? coordinate.eventId : slot;
+      const ofDay = view.entrance === 'day' && unit && unit.key;
+      const place = ofDay ? unit.key : slot;
       if ((sameSource ? !coordinate || !coordinate.eventId || !unit.label ||
           coordinate.edition !== view.sides[0].result.resolved.edition ||
           coordinate.formulary !== view.anchor.correspondingFormulary ||
           coordinate.form !== (view.sides[0].result.resolved.form || 'main') :
-          !SLOT_LABELS[slot] || unit.relation !== 'functional-slot-only') || seen.has(identity) ||
+          ofDay && !slot ? !unit.label || unit.relation !== 'printed-name-only' :
+            !SLOT_LABELS[slot] || unit.relation !== 'functional-slot-only') || seen.has(sameSource ? identity : place) ||
           !Array.isArray(unit.sides) || unit.sides.length !== 2) {
         fail('units must be distinct mapped functional Proper slots');
       }
-      seen.add(identity);
+      seen.add(sameSource ? identity : place);
       const cells = unit.sides.map(function (cell, index) {
         if (!cell || cell.id !== ids[index] ||
             ['text-held', 'no-event-in-selected-formulary', 'text-unavailable',
-              'selected-material-absent', 'choice-required'].indexOf(cell.status) < 0 ||
+              'selected-material-absent', 'choice-required'].concat(ofDay ? ['choice-open'] : []).indexOf(cell.status) < 0 ||
             (cell.status === 'no-event-in-selected-formulary') !== (cell.event === null)) {
           fail('a unit cell has an inconsistent side, event, or status');
         }
@@ -135,11 +141,14 @@
                   typeof citation.reason !== 'string' || !citation.reason);
             }))) fail('Bible comparison needs precise per-citation resolution evidence');
         return Object.assign(cell.bibleCitations ? { bibleCitations: cell.bibleCitations } : {},
+          cell.elsewhere ? { elsewhere: true } : {}, cell.others ? { others: cell.others } : {},
           { id: cell.id, status: cell.status, event: cell.event });
       });
       return {
-        slot: slot, label: sameSource ? unit.label : SLOT_LABELS[slot],
-        location: sameSource ? 'compare/source/' + coordinate.eventId : 'compare/proper/' + slot, sides: cells
+        slot: slot, printed: Boolean(ofDay && unit.label),
+        label: sameSource || ofDay && unit.label ? unit.label : SLOT_LABELS[slot],
+        location: sameSource ? 'compare/source/' + coordinate.eventId
+          : ofDay && !slot ? 'compare/part/' + place : 'compare/proper/' + place, sides: cells
       };
     });
     return {
@@ -166,13 +175,13 @@
     const hook = (event.sourceHooks || []).find(function (one) {
       return one && one.kind === 'proper-structure';
     });
-    const prefix = side.structure.calendar + '/' + side.mass.key + '/';
-    if (!hook || typeof hook.id !== 'string' || !hook.id.startsWith(prefix)) {
-      fail('held Proper event has no matching source structure hook');
-    }
-    const ordinal = hook.id.slice(prefix.length);
-    if (!/^\d{3}$/.test(ordinal)) fail('Proper source hook has no stable ordinal');
-    const proper = (side.mass.propers || [])[Number(ordinal) - 1];
+    // A weekday may take a prayer from another Mass of the same book.
+    const at = /^([^/]+)\/([^/]+)\/(.+)$/.exec(hook && typeof hook.id === 'string' ? hook.id : '');
+    const mass = at && at[1] === side.structure.calendar && (at[2] === side.mass.key ? side.mass
+      : (side.structure.masses || []).find(function (one) { return one.key === at[2]; }));
+    if (!mass) fail('held Proper event has no matching source structure hook');
+    if (!/^\d{3}$/.test(at[3])) fail('Proper source hook has no stable ordinal');
+    const proper = (mass.propers || [])[Number(at[3]) - 1];
     if (!proper) fail('held Proper source hook does not resolve');
     return proper;
   }
@@ -239,6 +248,74 @@
         details.appendChild(p);
       });
       parent.appendChild(details);
+    }
+
+    const spoken = input.view.sides[0].result.request && input.view.sides[0].result.request.languages;
+    function partName(label) {
+      return typeof T.massPartName === 'function' ? T.massPartName(label, spoken && spoken.orations) : label;
+    }
+
+    /** One text as Read sets it, under a heading the row does not repeat. */
+    function text(event, side, index, unit) {
+      const request = input.view.sides[index].result.request;
+      const node = T.renderProper(properFor(side, event), side.bible, { fragments: side.fragments, companion: side.companion }, {
+        numbering: side.structure.numbering || null,
+        orations: request.languages.orations,
+        textDisplay: request.textDisplay,
+        translationWitness: request.languages.translationWitness || null,
+        heading: 'h4', cycle: event.selected && event.selected.cycle || null, unsaid: event.unsaid || null,
+        orationGroups: event.orationGroups || null, orationContext: event.orationContext || null,
+        eventId: event.id, structure: side.structure
+      });
+      if (node && typeof node.querySelector === 'function' && node.classList) {
+        const head = node.querySelector(':scope > .proper-name');
+        const name = head && head.firstChild && String(head.firstChild.textContent || '').trim();
+        if (name && name.toLowerCase() === String(unit.label || '').trim().toLowerCase()) {
+          node.classList.add('compare-proper-redundant-head');
+        }
+      }
+      return node;
+    }
+
+    function optionName(event, option, side) {
+      const Controls = root.TriptychSourceChoiceControls;
+      return Controls && Controls.choiceOptionName
+        ? Controls.choiceOptionName(T, event, option, function (one) { return properFor(side, one); })
+        : humanSlug(option.id);
+    }
+
+    function closedText(column, name, event, option, side, index, unit) {
+      const details = T.el('details', 'other-text');
+      details.appendChild(T.el('summary', null, name));
+      (option.events || []).forEach(function (one) { details.appendChild(text(one, side, index, unit)); });
+      column.appendChild(details);
+    }
+
+    // Texts the book leaves equal are all set out; Compare takes none of them.
+    function openTexts(column, event, side, index, unit) {
+      const options = event.options || [];
+      column.appendChild(T.el('p', 'rite-direction', 'One of these is ' +
+        (/reading|gospel|lesson|epistle/i.test(unit.label) ? 'read.' : 'used.')));
+      options.forEach(function (option) {
+        if (option.omission) { column.appendChild(T.el('p', 'rite-direction', 'Or this is left out.')); return; }
+        const name = optionName(event, option, side);
+        if (options.length > 3) { closedText(column, name, event, option, side, index, unit); return; }
+        const node = T.el('section', 'proper-choice-option');
+        node.appendChild(T.el('p', 'proper-choice-option-title', name));
+        (option.events || []).forEach(function (one) { node.appendChild(text(one, side, index, unit)); });
+        column.appendChild(node);
+      });
+    }
+
+    // The text on the page stands first; what may be read instead follows it, closed.
+    function otherTexts(column, cell, side, index, unit) {
+      const choice = cell.others;
+      if (!choice) return;
+      choice.options.forEach(function (option) {
+        if (option.id === choice.selection.option) return;
+        if (option.omission) { column.appendChild(T.el('p', 'composed-note', 'This may be left out.')); return; }
+        closedText(column, 'Or: ' + optionName(choice, option, side), choice, option, side, index, unit);
+      });
     }
 
     const fragment = root.document.createDocumentFragment();
@@ -334,9 +411,9 @@
       section.dataset.semanticLocation = unit.location;
       section.dataset.semanticEventId = unit.location;
       section.dataset.readerLocusMajor = 'Compare';
-      section.dataset.readerLocusUnit = unit.label;
+      section.dataset.readerLocusUnit = partName(unit.label);
       section.tabIndex = -1;
-      section.appendChild(T.el('h2', 'compare-unit-title', unit.label));
+      section.appendChild(T.el('h2', 'compare-unit-title', partName(unit.label)));
       const pair = T.el('div', 'compare-pair');
       unit.sides.forEach(function (cell, index) {
         const side = sides[index];
@@ -355,30 +432,18 @@
           if (refused.length) column.appendChild(T.el('p', 'compare-status',
             'Some cited Bible text cannot be rendered in this edition; the precise reason is stated with the passage.'));
         }
-        if (cell.status === 'text-held' || cell.status === 'text-unavailable' &&
+        if (cell.status === 'choice-open') {
+          openTexts(column, cell.event, side, index, unit);
+        } else if (cell.event && cell.event.kind === 'january-prayer') {
+          column.appendChild(T.renderJanuaryPrayer(cell.event.prayer, cell.event.januarySource,
+            input.view.sides[index].result.request, 'h4'));
+        } else if (cell.status === 'text-held' || cell.status === 'text-unavailable' &&
             (input.view.sides[index].result.request.textDisplay === 'latin-and-selected' ||
               (input.view.sides[index].result.request.languages.orations === 'es' &&
                 cell.event.selected.kind === 'composed') ||
               input.view.sides[index].result.request.scriptureCompanion ||
               (cell.event.orationGroups || []).length || cell.event.orationContext)) {
-          const proper = properFor(side, cell.event);
-          const selected = cell.event.selected;
-          const renderedProper = T.renderProper(proper, side.bible, { fragments: side.fragments, companion: side.companion }, {
-            numbering: side.structure.numbering || null,
-            orations: input.view.sides[index].result.request.languages.orations,
-            textDisplay: input.view.sides[index].result.request.textDisplay,
-            translationWitness: input.view.sides[index].result.request.languages.translationWitness || null,
-            heading: 'h4', cycle: selected.cycle || null, unsaid: cell.event.unsaid || null,
-            orationGroups: cell.event.orationGroups || null, orationContext: cell.event.orationContext || null,
-            eventId: cell.event.id, structure: side.structure
-          });
-          if (renderedProper && typeof renderedProper.querySelector === 'function' && renderedProper.classList) {
-            const innerHead = renderedProper.querySelector(':scope > .proper-name');
-            const innerName = innerHead && innerHead.firstChild && String(innerHead.firstChild.textContent || '').trim();
-            if (innerName && innerName.toLowerCase() === String(unit.label || '').trim().toLowerCase()) {
-              renderedProper.classList.add('compare-proper-redundant-head');
-            }
-          }
+          const renderedProper = text(cell.event, side, index, unit);
           column.appendChild(renderedProper);
         } else {
           column.appendChild(T.el('p', 'compare-status',
@@ -400,11 +465,12 @@
           ].filter(Boolean);
           record(column, facts);
         }
+        otherTexts(column, cell, side, index, unit);
         pair.appendChild(column);
       });
       section.appendChild(pair);
       fragment.appendChild(section);
-      contents.push({ id: unit.location, label: unit.label, element: section });
+      contents.push({ id: unit.location, label: partName(unit.label), element: section });
     });
     if (!projected.units.length) {
       fragment.appendChild(T.el('p', 'compare-status',

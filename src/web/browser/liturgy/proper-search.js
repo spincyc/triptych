@@ -1,9 +1,10 @@
 /* Public, form-qualified Proper discovery. The index contains no body text.
  *
  * A reader may ask by English or Latin title, first words, saint, Bible
- * passage, day of the month, or a common name such as "Requiem" or "Low
- * Sunday". Common names only widen what is found; they never rename a Mass or
- * decide which Mass belongs to a civil date.
+ * passage, day of the month, or an everyday name such as "wedding" or "Low
+ * Sunday". The everyday names arrive with the index (`names`; their table is
+ * src/sources/calendars/everyday-names.yaml). They only help to find a Mass;
+ * they never rename it or decide which Mass belongs to a civil date.
  */
 'use strict';
 
@@ -54,34 +55,37 @@
   });
   const SMALL_WORDS = new Set(['the', 'of', 'a', 'an', 'and', 'on', 'in', 'for', 'feast', 'day']);
 
-  // Names people use for a Mass that its title or incipit may not contain. Each
-  // is looked for in titles only, under any of the wordings beside it.
-  const NAMES = [
-    [['requiem', 'requiem mass', 'all souls', 'all souls day', 'mass for the dead', 'masses for the dead'],
-      ['omnium fidelium defunctorum', 'faithful departed']],
-    [['all saints', 'all saints day', 'all hallows'], ['omnium sanctorum', 'all saints']],
-    [['christmas', 'christmas day', 'midnight mass'], ['in nativitate domini', 'nativity of the lord']],
-    [['corpus christi'], ['corpus christi', 'body and blood of christ']],
-    [['christ the king', 'christ king'], ['iesu christi regis', 'king of the universe']],
-    [['low sunday', 'quasimodo', 'quasimodo sunday', 'divine mercy', 'divine mercy sunday'],
-      ['low sunday', 'second sunday of easter']],
-    [['gaudete', 'gaudete sunday'], ['third sunday of advent']],
-    [['laetare', 'laetare sunday', 'mothering sunday'], ['fourth sunday of lent']],
-    [['rorate', 'rorate mass', 'rorate caeli'], ['fourth sunday of advent', 'sabbato i tempore adventus']],
-    [['candlemas'], ['purificatione', 'presentation of the lord']],
-    [['lady day'], ['annuntiatio', 'annunciation of the lord']],
-    [['holy thursday', 'maundy thursday'], ['mass of the lord s supper', 'cena domini']],
-    [['good friday'], ['passion and death of the lord', 'celebration of the lord s passion', 'parasceve']],
-    [['holy saturday'], ['easter vigil', 'sabbato sancto']],
-    [['whitsun', 'whit sunday', 'whitsunday'], ['pentecost sunday']],
-    [['michaelmas'], ['michaelis archangeli', 'michael gabriel']],
-    [['sacred heart'], ['sacred heart of iesus', 'cordis iesu']],
-    [['queenship of mary', 'mary queen'], ['mariae virginis reginae', 'queenship of the blessed']],
-    [['our lady'], ['beatae mariae', 'blessed virgin mary', 'our lady', 'holy mother of god']],
-    [['our lady of sorrows', 'seven sorrows'], ['septem dolorum', 'our lady of sorrows']]
-  ];
-  const ALIASES = new Map();
-  NAMES.forEach(function (entry) { entry[0].forEach(function (name) { ALIASES.set(name, entry[1]); }); });
+  /** The words of an everyday name, without what makes no difference to it. */
+  function spoken(value) {
+    return folded(value).split(' ').filter(function (word) {
+      return word && !SMALL_WORDS.has(word) && !/^(?:s|mass|masses|missa|missae)$/.test(word);
+    }).map(function (word) {
+      if (/^(?:st|sts|ss|saints)$/.test(word)) return 'saint';
+      return word.length > 4 ? word.replace(/s$/, '') : word;
+    });
+  }
+
+  const nameCache = new WeakMap();
+
+  /** The everyday name a query is, or with `loosely` the longest one inside it. */
+  function named(index, query, loosely) {
+    const names = index && index.names || [];
+    if (!names.length) return null;
+    if (!nameCache.has(index)) {
+      nameCache.set(index, names.flatMap(function (row) {
+        return row.words.map(function (word) { return { row: row, words: spoken(word) }; });
+      }));
+    }
+    const asked = spoken(query);
+    if (!asked.length) return null;
+    const held = nameCache.get(index);
+    const same = held.find(function (one) { return one.words.join(' ') === asked.join(' '); });
+    if (same || !loosely) return same ? same.row : null;
+    const within = held.filter(function (one) {
+      return one.words.length && one.words.every(function (word) { return asked.includes(word); });
+    }).sort(function (left, right) { return right.words.length - left.words.length; })[0];
+    return within ? within.row : null;
+  }
 
   const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September',
     'October', 'November', 'December'];
@@ -174,25 +178,39 @@
     return 7;
   }
 
+  /** The rows a name means, in the order of its table. */
+  function meantRows(index, name) {
+    const meant = name ? name.masses : [];
+    return index.rows.map(function (row, ordinal) {
+      return { row: row, ordinal: ordinal, score: meant.indexOf(row.key) - meant.length };
+    }).filter(function (hit) { return meant.includes(hit.row.key); }).sort(function (left, right) {
+      return left.score - right.score || left.ordinal - right.ordinal;
+    });
+  }
+
   function find(index, query) {
     if (!index || !Array.isArray(index.rows)) return [];
     const wanted = folded(query);
     if (!wanted) return [];
     const tokens = tokensOf(query);
-    const named = ALIASES.get(normalized(query)) || [];
+    const name = named(index, query);
+    const meant = name ? name.masses : [];
     const date = monthDay(wanted);
     const results = [];
     index.rows.forEach(function (row, ordinal) {
       const entry = prepared(row);
       let score = null;
-      if (named.some(function (title) { return entry.name.includes(folded(title)); }) ||
-          date && entry.date === date) score = 0.5;
+      // The Masses a name means come first, in the order of its table.
+      if (meant.includes(row.key)) score = meant.indexOf(row.key) - meant.length;
+      else if (date && entry.date === date) score = 0.5;
       if (matchesPrepared(entry, tokens)) {
         const own = scorePrepared(entry, wanted, tokens);
         score = score === null ? own : Math.min(score, own);
       }
       if (score !== null) results.push({ row: row, ordinal: ordinal, score: score });
     });
+    // "Funeral readings" and "Catholic wedding" still ask for a Mass.
+    if (!results.length) return meantRows(index, named(index, query, true));
     return results.sort(function (left, right) {
       return left.score - right.score || left.ordinal - right.ordinal;
     });
@@ -204,25 +222,33 @@
     return T && T.titleOf ? T.titleOf(row) : { text: row.name || row.key, lang: null };
   }
 
-  /** The title, and the second one where the page shows both languages. */
-  function titleSpan(row) {
+  /** The title in the page's other language, where the row has one. */
+  function otherTitle(row, title) {
+    const lang = title.lang === 'la' ? 'en' : 'la';
+    const text = title.lang && row.titles && row.titles[lang];
+    return text && text !== title.text ? { text: text, lang: lang } : null;
+  }
+
+  /** The title, and the second one where the page or its caller shows both. */
+  function titleSpan(row, both) {
     const T = window.Triptych;
     const title = shownTitle(row);
     const span = document.createElement('span');
     if (!title.lang) { span.textContent = title.text; return span; }
     span.appendChild(T.titleNode('span', row));
-    if (title.second) {
+    const beside = title.second || both && otherTitle(row, title);
+    if (beside) {
       const second = document.createElement('span');
       second.className = 'proper-title-second';
-      second.textContent = title.second.text;
-      second.lang = title.second.lang;
+      second.textContent = beside.text;
+      second.lang = beside.lang;
       span.append(' · ', second);
     }
     return span;
   }
 
   /** Why a row was found, where its title and date do not already show it. */
-  function preview(row, query) {
+  function preview(row, query, name) {
     const wanted = folded(query);
     const year = function (item) { return item.cycle ? ' (Year ' + item.cycle + ')' : ''; };
     const shown = shownTitle(row);
@@ -241,9 +267,12 @@
         return { value: item.label, label: (LANGUAGES[item.lang] || item.lang) + ' translation' };
       })
     ];
-    return hits.find(function (hit) {
-      return hit.value && folded(hit.value).includes(wanted);
-    }) || null;
+    const hit = hits.find(function (one) {
+      return one.value && folded(one.value).includes(wanted);
+    });
+    if (hit || !name || !name.masses.includes(row.key) || shown.lang !== 'la') return hit || null;
+    // "Wedding" found "Missa votiva pro sponsis": the English title says why.
+    return hits.find(function (one) { return one.lang === 'en'; }) || null;
   }
 
   const LANGUAGES = { la: 'Latin', en: 'English', es: 'Spanish' };
@@ -337,6 +366,48 @@
     else select.setAttribute('aria-describedby', element.id);
   }
 
+  /** What a name asks for and this missal has, but the library does not hold yet. */
+  function notHere(index, query) {
+    const name = named(index, query) || (find(index, query).length ? null : named(index, query, true));
+    return name && name.not_here || null;
+  }
+
+  const ORDINAL = /^(?:first|second|third|[a-z]+th)\b/;
+  // Words of a saint's title that both missals may put differently.
+  const RANKS = new Set(['confessor', 'priest', 'religious', 'widow', 'deacon', 'virgin', 'and', 'of', 'the', 'church']);
+
+  function titled(mass) {
+    const parts = String(mass.titles && mass.titles.en || mass.name || '').split(',');
+    return { lead: normalized(parts[0]).replace(/^the /, ''),
+      ranks: normalized(parts.slice(1).join(' ')).split(' ').filter(function (word) { return word && !RANKS.has(word); }) };
+  }
+
+  /**
+   * The Mass of another missal that answers to this one: the same key, else the
+   * same everyday name, else one saint or feast of the same title. A Sunday
+   * numbered from another day, and a namesake of another rank, are not it.
+   * `held` and `other` are the two search indexes; `masses` the other's list.
+   */
+  function counterpart(mass, held, other, masses) {
+    const own = titled(mass);
+    const same = masses.find(function (one) { return one.key === mass.key; });
+    if (same) {
+      const lead = titled(same).lead;
+      if (lead === own.lead || !ORDINAL.test(lead) || !ORDINAL.test(own.lead)) return { mass: same, notHere: null };
+    }
+    const name = (held && held.names || []).find(function (one) { return one.masses[0] === mass.key; });
+    const answer = name && named(other, name.words[0]);
+    if (answer) {
+      const meant = answer.not_here ? null : masses.find(function (one) { return one.key === answer.masses[0]; });
+      return { mass: meant || null, notHere: answer.not_here };
+    }
+    const alike = masses.filter(function (one) { return titled(one).lead === own.lead; });
+    const ranks = alike.length === 1 ? titled(alike[0]).ranks : [];
+    const agrees = alike.length === 1 && (!ranks.length || !own.ranks.length ||
+      ranks.some(function (word) { return own.ranks.includes(word); }));
+    return { mass: agrees ? alike[0] : null, notHere: null };
+  }
+
   const HINT = 'Search by title, saint, Bible passage, date, or the first words of a chant or prayer, in English or Latin.';
 
   /* The seasonal index: every Mass of the loaded missal once under its season,
@@ -351,6 +422,7 @@
   ];
   // Masses no day appoints, by the kind of their section.
   const CHOSEN = [['requiem', 'Masses for the dead'], ['votive', 'Wedding and votive Masses'], ['occasional-prayers', 'Occasional prayers']];
+  const CHOSEN_LABEL = 'Wedding, funeral and votive Masses';
   const WEEKDAY = /\bweekday\b|\b(?:mon|tues|wednes|thurs|fri|satur)day\b|\bferia\b/i;
 
   function seasonalIndex(masses) {
@@ -395,7 +467,7 @@
       }) };
     }) });
     groups.push({ id: 'commons', label: 'Commons', sections: [{ label: null, entries: held.common }] });
-    groups.push({ id: 'other', label: 'Requiem, wedding and votive Masses', sections: CHOSEN.map(function (one) {
+    groups.push({ id: 'other', label: CHOSEN_LABEL, sections: CHOSEN.map(function (one) {
       return { label: one[1], entries: held.other.filter(function (mass) { return mass.kind === one[0]; }) };
     }).concat({ label: null, entries: held.other.filter(function (mass) {
       return !CHOSEN.some(function (one) { return one[0] === mass.kind; });
@@ -443,24 +515,57 @@
     mount(Object.assign({}, options, { form: form, input: input, status: status, caveat: caveat, results: results }));
 
     const notes = listNotes(options.masses);
-    const link = function (mass, dated) {
+    const link = function (mass, dated, other) {
+      const home = other || edition;
       const row = { key: mass.key, kind: mass.kind, form_id: 'main' };
       const item = make('li');
       if (dated) item.appendChild(make('span', 'proper-landing-date', String(Number((mass.date || mass.fixed_date).slice(3)))));
       const anchor = make('a');
-      anchor.append(titleSpan(mass), listMark(mass, notes) ? ' ' + listMark(mass, notes) : '');
-      anchor.href = options.href(edition, row);
+      anchor.append(titleSpan(mass, !!other), !other && listMark(mass, notes) ? ' ' + listMark(mass, notes) : '');
+      anchor.href = options.href(home, row);
       anchor.addEventListener('click', function (click) {
         if (click.button !== 0 || click.metaKey || click.ctrlKey || click.altKey || click.shiftKey) return;
         click.preventDefault();
-        options.select(edition, row);
+        options.select(home, row);
       });
       item.appendChild(anchor);
       return item;
     };
+    /** One line for each everyday name whose Mass another missal has. */
+    const missingGroup = function () {
+      const details = make('details', 'proper-landing-group');
+      details.dataset.group = 'other';
+      details.appendChild(make('summary', null, CHOSEN_LABEL));
+      details.addEventListener('toggle', async function () {
+        if (!details.open || details.dataset.filled) return;
+        details.dataset.filled = 'true';
+        try {
+          const own = await options.loadIndex(edition);
+          const absent = (own.names || []).filter(function (name) { return name.not_here; });
+          const said = notHere(own, 'votive');
+          if (said) details.appendChild(make('p', 'proper-not-here', said));
+          for (const other of options.others(edition)) {
+            const held = await options.loadIndex(other);
+            const rows = absent.map(function (name) {
+              return (meantRows(held, named(held, name.words[0]))[0] || {}).row;
+            }).filter(function (row, at, all) { return row && all.indexOf(row) === at; });
+            if (!rows.length) continue;
+            details.appendChild(make('h3', null, 'In the ' + options.editionLabel(other)));
+            const list = make('ul');
+            rows.forEach(function (row) { list.appendChild(link(row, false, other)); });
+            details.appendChild(list);
+          }
+        } catch (_error) {
+          delete details.dataset.filled;
+          details.appendChild(make('p', 'surface-note', 'This list could not be loaded.'));
+        }
+      });
+      return details;
+    };
     const index = make('nav', 'proper-landing-index');
     index.setAttribute('aria-label', 'Masses by season');
-    seasonalIndex(options.masses).forEach(function (group) {
+    const groups = seasonalIndex(options.masses);
+    groups.forEach(function (group) {
       const details = make('details', 'proper-landing-group');
       details.dataset.group = group.id;
       const summary = make('summary', null, group.label);
@@ -485,6 +590,7 @@
       });
       index.appendChild(details);
     });
+    if (!groups.some(function (group) { return group.id === 'other'; })) index.appendChild(missingGroup());
     node.appendChild(index);
     return node;
   }
@@ -503,6 +609,7 @@
       results.replaceChildren();
       caveat.textContent = '';
       caveat.hidden = true;
+      status.classList.remove('proper-not-here');
       status.textContent = HINT;
     }
 
@@ -513,6 +620,7 @@
       const request = ++serial;
       results.replaceChildren();
       caveat.hidden = true;
+      status.classList.remove('proper-not-here');
       if (!query) {
         status.textContent = 'Type a title, a saint, a Bible passage or the first words of a chant.';
         input.focus();
@@ -541,7 +649,8 @@
         caveat.hidden = false;
       }
       const found = find(index, query);
-      if (!found.length) {
+      const missing = notHere(index, query);
+      if (!found.length && !missing) {
         status.textContent = 'No results in the ' + options.editionLabel(edition) +
           ' for “' + query + '”. ' + (/\d{4}/.test(query)
           ? 'Search does not know which Mass falls on a day of a particular year; open Day for that.'
@@ -549,14 +658,43 @@
         return;
       }
       const shown = found.slice(0, LIMIT);
-      status.textContent = found.length + (found.length === 1 ? ' Mass' : ' Masses') + ' in the ' +
-        options.editionLabel(edition) + (found.length > LIMIT
-        ? '; the closest ' + LIMIT + ' are shown. Add a word to narrow the search.' : '.');
+      status.textContent = !found.length ? missing
+        : found.length + (found.length === 1 ? ' Mass' : ' Masses') + ' in the ' +
+          options.editionLabel(edition) + (found.length > LIMIT
+          ? '; the closest ' + LIMIT + ' are shown. Add a word to narrow the search.' : '.');
+      status.classList.toggle('proper-not-here', !found.length);
+      if (found.length && missing) {
+        const line = document.createElement('p');
+        line.className = 'proper-not-here';
+        line.textContent = missing;
+        results.appendChild(line);
+      }
+      if (found.length) results.appendChild(resultList(index, edition, shown, query));
+      if (missing) await elsewhere(edition, query, request);
+    }
+
+    /** What other missals have under a name whose Masses are not here for this one. */
+    async function elsewhere(edition, query, request) {
+      for (const other of options.others(edition)) {
+        let index = null;
+        try { index = await options.loadIndex(other); } catch (_error) { continue; }
+        if (request !== serial || edition !== options.edition()) return;
+        const found = meantRows(index, named(index, query, true));
+        if (!found.length) continue;
+        const heading = document.createElement('h3');
+        heading.className = 'proper-search-elsewhere';
+        heading.textContent = 'In the ' + options.editionLabel(other);
+        results.append(heading, resultList(index, other, found.slice(0, LIMIT), query));
+      }
+    }
+
+    function resultList(index, edition, matches, query) {
       // Marks are the browse list's own: numbered over the whole edition.
       const notes = listNotes(index.rows);
+      const name = named(index, query, true);
       const list = document.createElement('ol');
       list.className = 'proper-search-results';
-      shown.forEach(function (match) {
+      matches.forEach(function (match) {
         const row = match.row;
         const item = document.createElement('li');
         const link = document.createElement('a');
@@ -574,7 +712,7 @@
         identity.className = 'proper-search-identity';
         identity.textContent = [index.edition_short, occasion(row)].filter(Boolean).join(' · ');
         item.appendChild(identity);
-        const hit = preview(row, query);
+        const hit = preview(row, query, name);
         if (hit) {
           const line = document.createElement('span');
           line.className = 'proper-search-hit';
@@ -597,7 +735,7 @@
         }
         list.appendChild(item);
       });
-      results.appendChild(list);
+      return list;
     }
 
     form.addEventListener('submit', run);
@@ -605,7 +743,7 @@
     return Object.freeze({ clear: clear });
   }
 
-  return Object.freeze({ normalized: normalized, matches: matches, find: find,
+  return Object.freeze({ normalized: normalized, matches: matches, find: find, named: named, notHere: notHere, counterpart: counterpart,
     coverage: coverage, occasion: occasion, seasonalIndex: seasonalIndex, landing: landing, listSeason: listSeason, listNotes: listNotes, listMark: listMark,
     showListNotes: showListNotes, mount: mount });
 });

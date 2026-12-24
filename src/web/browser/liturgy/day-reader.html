@@ -38,6 +38,7 @@
     <p class="reader-context">Day · Read</p>
     <h1 id="celebration-title" class="celebration-title">Loading the Mass…</h1>
     <p id="celebration-date" class="entry-title"></p>
+    <a class="reader-by-name" href="index.html">Masses by name</a>
     <details class="reader-coverage">
       <summary>Edition, texts and sources</summary>
       <label class="reader-inline-sources"><input type="checkbox"> Show source notes beside the prayers</label>
@@ -99,7 +100,7 @@
           <label for="reader-missal">Missal</label>
           <select id="reader-missal" name="missal"></select>
         </div>
-        <p class="reader-ways is-wide"><a href="editions.html">Rites and editions</a> · <a href="order-of-mass.html">Order of Mass without a date</a></p>
+        <p class="reader-ways is-wide"><a href="index.html">Masses by name</a> · <a href="editions.html">Rites and editions</a> · <a href="order-of-mass.html">Order of Mass without a date</a></p>
         <div class="surface-field is-wide" id="reader-formulary-field" hidden>
           <label for="reader-formulary">Mass</label>
           <select id="reader-formulary" name="mass"></select>
@@ -176,10 +177,10 @@
         <select id="reader-compare-peer" required><option value="">Choose an edition</option></select>
       </div>
       <div class="surface-field">
-        <label for="reader-compare-territory">Territory for both calendars</label>
-        <select id="reader-compare-territory" required disabled><option value="">Choose a territory</option></select>
+        <label for="reader-compare-territory">Where the Mass is said</label>
+        <select id="reader-compare-territory" required disabled><option value="">Choose a place</option></select>
       </div>
-      <p id="compare-setup-note" class="surface-note" role="status">Choose both editions and a territory. Each calendar will be resolved independently.</p>
+      <p id="compare-setup-note" class="surface-note" role="status">Choose the missal to set beside this one. Each follows its own calendar.</p>
       <button class="surface-apply" type="submit">Open Compare</button>
     </form>
     <div class="surface-body surface-secondary-actions" data-reader-secondary-actions>
