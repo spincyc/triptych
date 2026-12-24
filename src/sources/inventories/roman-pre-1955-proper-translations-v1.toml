@@ -5816,7 +5816,7 @@ text = "Forth comes the Standard of the King:\nAll hail, thou Mystery ador'd!\nH
 text_structure = {text_sha256 = "e4bbf538d827c663eac056d8605fcfbfdf69f6004c3ee73a8f46762e4c4d758e", checked = "Lefebvre 1925, printed p. 681-682, PDF p. 715-716, read on the page image; stanzas and verses as printed.", stanzas = [{offset = 0, opens = "Forth comes the"}, {offset = 147, opens = "On which our"}, {offset = 282, opens = "O sacred wood!"}, {offset = 424, opens = "Most royally empurpled"}, {offset = 557, opens = "Thrice blest, upon"}, {offset = 704, opens = "Hail Cross! thou"}, {offset = 848, opens = "Salvation's spring, blest"}]}
 
 # English for prayers whose words or ending differ from the 1962 Missal.
-# The printed English comes from Lefebvre (1925) and Lasance (1945). Nine prayers have our own study translation.
+# The printed English comes from Lefebvre (1925) and Lasance (1945). The others have our own study translation, which says so.
 
 [[entries]]
 mass = "comm-s-theclae-virginis-martyris"
@@ -7417,125 +7417,465 @@ publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5c
 publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-bartholomaei-apostoli-secret-english"
 translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Celebrating the festival-day of blessed Bartholomew, Thine apostle, we beg of Thee, O Lord, that we who offer up this sacrifice in his honour, may by his help, share in the good gifts Thou bestowest. Through our Lord."}]
 
-[[untranslated]]
+[[entries]]
+mass = "prayers-emperor"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "164-165"
+ia_leaf = 197
+ia_leaf_range = [197, 198]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-prayers-emperor-collect-source"
+collated = "Prayers for the Emperor. Collect. English and facing Latin, printed pp. 164-165, physical PDF pp. 198-199."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-occasional-prayers-english-215d1cb7"
+publication_artifact_sha256 = "215d1cb709f778b36dabfa9354f13487c8ea92c940e10fe021c144b9488fc12c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-prayers-emperor-collect-english"
+witness_note = "For an Emperor who is not yet crowned the page has «the Emperor elect»."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "O God, the Protector of all kingdoms and in particular of the Christian Empire, grant to Thy servant our Emperor N. always to work wisely for the triumph of Thy power, that being a prince in virtue of Thy institution he may always continue mighty by virtue of Thy grace. Through our Lord."}]
+
+[[entries]]
+mass = "prayers-emperor"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "165"
+ia_leaf = 198
+ia_leaf_range = [198, 198]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-prayers-emperor-secret-source"
+collated = "Prayers for the Emperor. Secret. English and facing Latin, printed p. 165, physical PDF p. 199."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-occasional-prayers-english-215d1cb7"
+publication_artifact_sha256 = "215d1cb709f778b36dabfa9354f13487c8ea92c940e10fe021c144b9488fc12c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-prayers-emperor-secret-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Accept, O Lord, the prayers and offerings of Thy Church for the safety of Thy suppliant servant, and work prodigies habitual to Thine arm for the protection of nations faithful to Thee: that, the enemies of peace having been overcome, Christian peace may allow of Thy being served in security. Through our Lord."}]
+
+[[entries]]
+mass = "prayers-emperor"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "165"
+ia_leaf = 198
+ia_leaf_range = [198, 198]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-prayers-emperor-postcommunion-source"
+collated = "Prayers for the Emperor. Postcommunion. English and facing Latin, printed p. 165, physical PDF p. 199."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-occasional-prayers-english-215d1cb7"
+publication_artifact_sha256 = "215d1cb709f778b36dabfa9354f13487c8ea92c940e10fe021c144b9488fc12c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-prayers-emperor-postcommunion-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "O God, Who hast prepared the Roman Empire to serve for the preaching of the Gospel of the Eternal King: present Thy servant our Emperor N. with heavenly weapons, that the peace of the Churches may not be disturbed by the storms of war. Through our Lord."}]
+
+[[entries]]
+mass = "prayers-king"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "165"
+ia_leaf = 198
+ia_leaf_range = [198, 198]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-prayers-king-collect-source"
+collated = "Prayers for the King. Collect. English and facing Latin, printed p. 165, physical PDF p. 199."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-occasional-prayers-english-215d1cb7"
+publication_artifact_sha256 = "215d1cb709f778b36dabfa9354f13487c8ea92c940e10fe021c144b9488fc12c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-prayers-king-collect-english"
+witness_note = "The facing Latin ends «Per Dóminum.», as the older missal does. The English leaves out the word «gratiósus»."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "We beseech Thee, O almighty God, that Thy servant N. our King, who by Thy mercy has undertaken the government of this realm, may advance in all virtues; that, being meetly adorned therewith, he may be able to avoid the enormity of sin and to come to Thee, Who art the way, the truth and the life. Through our Lord."}]
+
+[[entries]]
+mass = "prayers-public-penitents"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "176"
+ia_leaf = 209
+ia_leaf_range = [209, 209]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-prayers-public-penitents-collect-source"
+collated = "Prayers for public penitents. Collect. English and facing Latin, printed p. 176, physical PDF p. 210."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-occasional-prayers-english-215d1cb7"
+publication_artifact_sha256 = "215d1cb709f778b36dabfa9354f13487c8ea92c940e10fe021c144b9488fc12c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-prayers-public-penitents-collect-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "O almighty and eternal God, in Thy compassion release from their sins Thy servants who confess unto Thee, that Thy merciful indulgence may avail them for pardon rather than that their evil-doing should expose them to punishment. Through our Lord."}]
+
+[[entries]]
+mass = "prayers-public-penitents"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "176"
+ia_leaf = 209
+ia_leaf_range = [209, 209]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-prayers-public-penitents-secret-source"
+collated = "Prayers for public penitents. Secret. English and facing Latin, printed p. 176, physical PDF p. 210."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-occasional-prayers-english-215d1cb7"
+publication_artifact_sha256 = "215d1cb709f778b36dabfa9354f13487c8ea92c940e10fe021c144b9488fc12c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-prayers-public-penitents-secret-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Grant, we beseech Thee, O almighty and merciful God, that this salutary oblation may incessantly free Thy servants from the consequences of their transgressions and preserve them from all harm. Through our Lord."}]
+
+[[entries]]
+mass = "prayers-public-penitents"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "176-177"
+ia_leaf = 209
+ia_leaf_range = [209, 210]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-prayers-public-penitents-postcommunion-source"
+collated = "Prayers for public penitents. Postcommunion. English and facing Latin, printed pp. 176-177, physical PDF pp. 210-211."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-occasional-prayers-english-215d1cb7"
+publication_artifact_sha256 = "215d1cb709f778b36dabfa9354f13487c8ea92c940e10fe021c144b9488fc12c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-prayers-public-penitents-postcommunion-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "O almighty and merciful God, Who wouldest rather that every penitent soul confessing unto Thee should be converted than be lost: look down upon these Thy servants, and by the power of these holy sacraments which we have received turn away from them the wrath of Thy displeasure and forgive them all their sins. Through our Lord."}]
+
+[[entries]]
+mass = "requiem-bishops"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "580691c8eeb301d7e324b94f638942f2d611783c8093e0a51363c10ed212e22f"
+source_latin_passage_id = "passage.triptych.pre-1955-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.pre-1955-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.prayers-de1e3c39", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-masses-for-the-dead-page-images"]
+translation_review = "workflows/reviews/pre-1955-older-wordings-english-2026-12-24/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed pp. 1510-1511, changed only where this Latin differs: several bishops are named instead of one. The same English as for the 1962 Missal: the two missals differ here only in how much of the ending they print."
+translations = [{lang = "en", rights = "project-created", text = "O God, Who in the apostolic priesthood didst cause Thy servants N. and N. to be honored with the pontifical dignity, grant, we beseech Thee, that they may be joined forevermore to the fellowship of Thine apostles. Through our Lord.", notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."}]
+
+[[entries]]
+mass = "requiem-bishops-other"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "b1b672c83fd846ff58d79de7f5083fb309ac811468debb4aba47e91861c359df"
+source_latin_passage_id = "passage.triptych.pre-1955-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.pre-1955-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.prayers-de1e3c39", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-masses-for-the-dead-page-images"]
+translation_review = "workflows/reviews/pre-1955-older-wordings-english-2026-12-24/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1511, changed only where this Latin differs: several bishops are named instead of one. The same English as for the 1962 Missal: the two missals differ here only in how much of the ending they print."
+translations = [{lang = "en", rights = "project-created", text = "Grant us, O Lord, that Thou give to be companions of Thy saints the souls of Thy servants N. and N., bishops, whom Thou hast taken out of the toilsome struggle of this world. Through our Lord.", notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."}]
+
+[[entries]]
+mass = "requiem-bishops-other"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "d81a4742e357d3cc3a50ca4fc54bf31eb1558f85e1693f6894e73da29c9b8f67"
+source_latin_passage_id = "passage.triptych.pre-1955-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.pre-1955-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.prayers-de1e3c39", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-masses-for-the-dead-page-images"]
+translation_review = "workflows/reviews/pre-1955-older-wordings-english-2026-12-24/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1512, changed only where this Latin differs: several bishops are named instead of one. The same English as for the 1962 Missal: the two missals differ here only in how much of the ending they print."
+translations = [{lang = "en", rights = "project-created", text = "Purged by this sacrifice, we beseech Thee, O almighty God, may the souls of Thy servants N. and N., bishops, be worthy to be pardoned and enter into everlasting rest. Through our Lord.", notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."}]
+
+[[entries]]
+mass = "requiem-priests"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "e355ec314aa807b17082bb8d58c1f7b485d00c4e01ecdc336ddd6040bb265aec"
+source_latin_passage_id = "passage.triptych.pre-1955-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.pre-1955-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.prayers-de1e3c39", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-masses-for-the-dead-page-images"]
+translation_review = "workflows/reviews/pre-1955-older-wordings-english-2026-12-24/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed pp. 1507 and 1512, changed only where this Latin differs: the priests are named. The same English as for the 1962 Missal: the two missals differ here only in how much of the ending they print."
+translations = [{lang = "en", rights = "project-created", text = "May Thy clemency, which we implore, O Lord, benefit the souls of Thy servants N. and N., Thy priests, that by Thy mercy they may attain to everlasting fellowship with Him in Whom they hoped and believed. Through our Lord.", notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."}]
+
+[[entries]]
+mass = "requiem-priests-other"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "628ae9087a39dd8618641e0a8ab5a5a667d3787baf41c8031456c40fb444d778"
+source_latin_passage_id = "passage.triptych.pre-1955-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.pre-1955-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.prayers-de1e3c39", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-masses-for-the-dead-page-images"]
+translation_review = "workflows/reviews/pre-1955-older-wordings-english-2026-12-24/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1513, changed only where this Latin differs: several priests are named instead of one. The same English as for the 1962 Missal: the two missals differ here only in how much of the ending they print."
+translations = [{lang = "en", rights = "project-created", text = "Receive, we beseech Thee, O Lord, the sacrifice we offer for the souls of Thy servants N. and N., Thy priests, that as Thou didst grant them the dignity of the priesthood Thou wilt also grant them its reward. Through our Lord.", notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."}]
+
+[[entries]]
+mass = "requiem-several-named"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "e1d55f371f3c037521afa0af6bfe02c75fb2b4ed36cccacc0d46b7f462e0f354"
+source_latin_passage_id = "passage.triptych.pre-1955-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.pre-1955-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.prayers-de1e3c39", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-masses-for-the-dead-page-images"]
+translation_review = "workflows/reviews/pre-1955-older-wordings-english-2026-12-24/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1514, changed only where this Latin differs: several persons are named instead of one. The same English as for the 1962 Missal: the two missals differ here only in how much of the ending they print."
+translations = [{lang = "en", rights = "project-created", text = "Absolve, we beseech Thee, O Lord, the souls of Thy servants N. and N. from every bond of sin, that, in the glory of the resurrection, they may rise to a new and better life with Thy saints and elect. Through our Lord.", notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."}]
+
+[[entries]]
+mass = "requiem-father"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "d2911fd41ca477ed11614ac3ee2dbef3554e0a732b47d4173714eb498be758e9"
+source_latin_passage_id = "passage.triptych.pre-1955-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.pre-1955-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.prayers-de1e3c39", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-masses-for-the-dead-page-images"]
+translation_review = "workflows/reviews/pre-1955-older-wordings-english-2026-12-24/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1515, changed only where this Latin differs: the father alone is named instead of both parents, and the plural forms in brackets are given. The same English as for the 1962 Missal: the two missals differ here only in how much of the ending they print."
+translations = [{lang = "en", rights = "project-created", text = "Receive, O Lord, the sacrifice which I offer Thee for the soul of my (our) father, and grant him everlasting joy in the land of the living; and make me (us) to share with him in the happiness of the saints. Through our Lord.", notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."}]
+
+[[entries]]
+mass = "requiem-father"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "eaf3888bb2a7f226003a072622d690f6786413dd8e2d27f5529ee0b179db4291"
+source_latin_passage_id = "passage.triptych.pre-1955-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.pre-1955-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.prayers-de1e3c39", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-masses-for-the-dead-page-images"]
+translation_review = "workflows/reviews/pre-1955-older-wordings-english-2026-12-24/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1515, changed only where this Latin differs: the father alone is named instead of both parents, and the plural forms in brackets are given. The same English as for the 1962 Missal: the two missals differ here only in how much of the ending they print."
+translations = [{lang = "en", rights = "project-created", text = "May the partaking of the heavenly sacrament, we beseech Thee, O Lord, obtain rest and light everlasting for the soul of my (our) father; and may Thy eternal grace crown me (us) with him. Through our Lord.", notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."}]
+
+[[entries]]
+mass = "requiem-mother"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "2b338e639ab4b12eda9eaaa2a70847da0799efb9bb36e9c35196e74feebbacb6"
+source_latin_passage_id = "passage.triptych.pre-1955-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.pre-1955-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.prayers-de1e3c39", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-masses-for-the-dead-page-images"]
+translation_review = "workflows/reviews/pre-1955-older-wordings-english-2026-12-24/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1515, changed only where this Latin differs: the mother alone is named instead of both parents, and the plural forms in brackets are given. The same English as for the 1962 Missal: the two missals differ here only in how much of the ending they print."
+translations = [{lang = "en", rights = "project-created", text = "May the partaking of the heavenly sacrament, we beseech Thee, O Lord, obtain rest and light everlasting for the soul of my (our) mother; and may Thy eternal grace crown me (us) with her. Through our Lord.", notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."}]
+
+[[entries]]
+mass = "requiem-anniversary"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "dac07e9b607f1511bd31a58081378fa376689c2dae09a67061a57db8386d6b4f"
+source_latin_passage_id = "passage.triptych.pre-1955-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.pre-1955-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.prayers-de1e3c39", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-masses-for-the-dead-page-images"]
+translation_review = "workflows/reviews/pre-1955-older-wordings-english-2026-12-24/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1532, changed only where this Latin differs: one person is named, and the older missal gives the words for several people in brackets."
+translations = [{lang = "en", rights = "project-created", text = "O God, the Lord of mercies, grant to the soul of Thy servant N. (Thy handmaid N., or the souls of Thy servants and handmaids), the anniversary of whose burial we commemorate, an abode of refreshment, the beatitude of rest, and the brightness of light. Through our Lord.", notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."}]
+
+[[entries]]
+mass = "requiem-anniversary"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "ee44d7d9bd47e0819714071271ef7fe43e88a2557bd727360058c4d7a2f67abb"
+source_latin_passage_id = "passage.triptych.pre-1955-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.pre-1955-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.prayers-de1e3c39", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-masses-for-the-dead-page-images"]
+translation_review = "workflows/reviews/pre-1955-older-wordings-english-2026-12-24/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1534, changed only where this Latin differs: one person is named, and the older missal gives the words for several people in brackets."
+translations = [{lang = "en", rights = "project-created", text = "Be propitiated, O Lord, by our supplications for the soul of Thy servant N. (Thy handmaid N., or the souls of Thy servants and handmaids), whose anniversary is kept to-day, for whom we offer Thee the sacrifice of praise, that Thou vouchsafe to join it (them) to the company of Thy saints. Through our Lord.", notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."}]
+
+[[entries]]
+mass = "requiem-anniversary"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "c0dadcaf017b59dd20a708e363517444b16e8363325cb958b64bcf59532c6305"
+source_latin_passage_id = "passage.triptych.pre-1955-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.pre-1955-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.prayers-de1e3c39", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-masses-for-the-dead-page-images"]
+translation_review = "workflows/reviews/pre-1955-older-wordings-english-2026-12-24/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1534, changed only where this Latin differs: one person is named, and the older missal gives the words for several people in brackets."
+translations = [{lang = "en", rights = "project-created", text = "Grant, we beseech Thee, O Lord, that the soul of Thy servant N. (Thy handmaid N., or the souls of Thy servants and handmaids), the anniversary of whose burial we commemorate, may be purged by this sacrifice and obtain alike forgiveness and everlasting rest. Through our Lord.", notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."}]
+
+[[entries]]
+mass = "requiem-cardinal"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "1a1ad86416e86ff1a34ad9bff7deb3b3c9f38e8f27e2c63a6181d9a529b53877"
+source_latin_passage_id = "passage.triptych.pre-1955-own-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = ["artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pre-1955-own-masses-for-the-dead-latin-2b651ec3", "artifact.triptych.pre-1955-own-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.prayers-5f62d4b7"]
+translation_review = "workflows/reviews/pre-1955-older-wordings-english-2026-12-24/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed pp. 1510-1511, changed only where this Latin differs: the cardinal's rank is named."
+translations = [{lang = "en", rights = "project-created", text = "O God, Who in the apostolic priesthood didst cause Thy servant N., Cardinal Bishop (Priest), to be honored with the pontifical dignity, grant, we beseech Thee, that he may be joined forevermore to the fellowship of Thine apostles. Through our Lord.", notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."}]
+
+[[entries]]
+mass = "requiem-cardinal"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "b061c4ea95675b0d36a2e00238eb05d7ca2cbd40ac6f8a7688c9e8c4ede9e191"
+source_latin_passage_id = "passage.triptych.pre-1955-own-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = ["artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pre-1955-own-masses-for-the-dead-latin-2b651ec3", "artifact.triptych.pre-1955-own-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.prayers-5f62d4b7"]
+translation_review = "workflows/reviews/pre-1955-older-wordings-english-2026-12-24/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1510, changed only where this Latin differs: the cardinal's rank is named."
+translations = [{lang = "en", rights = "project-created", text = "Receive, we beseech Thee, O Lord, the sacrifice which we offer for the soul of Thy servant N., Cardinal Bishop (Priest), that Thou mayst command him, whom on earth Thou didst invest with the pontifical dignity, to be joined to the fellowship of Thy saints in the kingdom of heaven. Through our Lord.", notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."}]
+
+[[entries]]
+mass = "requiem-cardinal"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "ae9ca09ea75bf6b7014e993701d0c8e8e3cea4d21d6406cc118dab4a0b80e35d"
+source_latin_passage_id = "passage.triptych.pre-1955-own-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = ["artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pre-1955-own-masses-for-the-dead-latin-2b651ec3", "artifact.triptych.pre-1955-own-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.prayers-5f62d4b7"]
+translation_review = "workflows/reviews/pre-1955-older-wordings-english-2026-12-24/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1511, changed only where this Latin differs: the cardinal's rank is named."
+translations = [{lang = "en", rights = "project-created", text = "May Thy clemency, which we implore, O Lord, benefit the soul of Thy servant N., Cardinal Bishop (Priest), that, by Thy mercy, he may attain to everlasting fellowship with Him in Whom he hoped and believed. Through our Lord.", notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."}]
+
+[[entries]]
+mass = "requiem-cardinal-priest"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "e7556d6307ae0f4c27794b9ee4d1ff61ca04b992eea505f5a5a9824cf7267d35"
+source_latin_passage_id = "passage.triptych.pre-1955-own-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = ["artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pre-1955-own-masses-for-the-dead-latin-2b651ec3", "artifact.triptych.pre-1955-own-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.prayers-5f62d4b7"]
+translation_review = "workflows/reviews/pre-1955-older-wordings-english-2026-12-24/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1512, changed only where this Latin differs: the cardinal's rank is named."
+translations = [{lang = "en", rights = "project-created", text = "O God, Who didst will that Thy servant N., Cardinal Priest (Deacon), should flourish with the sacerdotal dignity in the apostolic priesthood, grant, we beseech Thee, that he may be joined forevermore to the fellowship of Thine apostles. Through our Lord.", notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."}]
+
+[[entries]]
+mass = "requiem-cardinal-priest"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "4b663ce39aeced2af8f58b3f0f5f2eb7c4bd8b0d09b2c8b6ad689fceffbc4d62"
+source_latin_passage_id = "passage.triptych.pre-1955-own-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = ["artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pre-1955-own-masses-for-the-dead-latin-2b651ec3", "artifact.triptych.pre-1955-own-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.prayers-5f62d4b7"]
+translation_review = "workflows/reviews/pre-1955-older-wordings-english-2026-12-24/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1512, changed only where this Latin differs: the cardinal's rank is named."
+translations = [{lang = "en", rights = "project-created", text = "Receive, we beseech Thee, O Lord, the sacrifices which we offer for the soul of Thy servant N., Cardinal Priest (Deacon), that Thou mayst command him, whom on earth Thou didst invest with the sacerdotal dignity, to be joined to the fellowship of Thy saints in the kingdom of heaven. Through our Lord.", notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."}]
+
+[[entries]]
+mass = "requiem-cardinal-priest"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "8e2426a31203739a7134b329bc81ca00065dec6936c534567a658e6f33dfe9ca"
+source_latin_passage_id = "passage.triptych.pre-1955-own-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = ["artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pre-1955-own-masses-for-the-dead-latin-2b651ec3", "artifact.triptych.pre-1955-own-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.prayers-5f62d4b7"]
+translation_review = "workflows/reviews/pre-1955-older-wordings-english-2026-12-24/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1511, changed only where this Latin differs: the cardinal's rank is named."
+translations = [{lang = "en", rights = "project-created", text = "May Thy clemency, which we implore, O Lord, benefit the soul of Thy servant N., Cardinal Priest (Deacon), that, by Thy mercy, he may attain to everlasting fellowship with Him in Whom he hoped and believed. Through our Lord.", notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."}]
+
+[[entries]]
+mass = "requiem-cardinal-deacon"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "03e2e9dcfe578c08c5d010c9daa8434b98461075d30645e440910c5c5a3d8959"
+source_latin_passage_id = "passage.triptych.pre-1955-own-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = ["artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pre-1955-own-masses-for-the-dead-latin-2b651ec3", "artifact.triptych.pre-1955-own-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.prayers-5f62d4b7"]
+translation_review = "workflows/reviews/pre-1955-older-wordings-english-2026-12-24/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1513, changed only where this Latin differs: the cardinal's rank is named."
+translations = [{lang = "en", rights = "project-created", text = "Incline Thine ear, O Lord, to our prayers, with which we supplicate Thy mercy that Thou set the soul of Thy servant N., Cardinal Deacon, which Thou hast commanded to pass from this world, in a region of peace and light, and order that it be of the fellowship of the saints. Through our Lord.", notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."}]
+
+[[entries]]
+mass = "requiem-cardinal-deacon"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "4d146a7ff61e324cb0ed9580c50944f7d0767cd6a2de5b193a3035e92504c9fd"
+source_latin_passage_id = "passage.triptych.pre-1955-own-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = ["artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pre-1955-own-masses-for-the-dead-latin-2b651ec3", "artifact.triptych.pre-1955-own-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.prayers-5f62d4b7"]
+translation_review = "workflows/reviews/pre-1955-older-wordings-english-2026-12-24/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1513, changed only where this Latin differs: the cardinal's rank is named."
+translations = [{lang = "en", rights = "project-created", text = "Consent, we beseech Thee, O Lord, that the soul of Thy servant N., Cardinal Deacon, may be benefited by this oblation, by the offering of which Thou hast granted the sins of the whole world to be forgiven. Through our Lord.", notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."}]
+
+[[entries]]
+mass = "requiem-cardinal-deacon"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "27debd5c512478b7000fa8e70c7470bf86733f0ed7dd32b0998fdc8afb09a0bf"
+source_latin_passage_id = "passage.triptych.pre-1955-own-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = ["artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pre-1955-own-masses-for-the-dead-latin-2b651ec3", "artifact.triptych.pre-1955-own-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.prayers-5f62d4b7"]
+translation_review = "workflows/reviews/pre-1955-older-wordings-english-2026-12-24/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1514, changed only where this Latin differs: the cardinal's rank is named."
+translations = [{lang = "en", rights = "project-created", text = "Absolve, we beseech Thee, O Lord, the soul of Thy servant N., Cardinal Deacon, from every bond of sin, that, in the glory of the resurrection, he may rise to a new and better life with Thy saints and elect. Through our Lord.", notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."}]
+
+[[entries]]
 mass = "vigil-saint-matthew"
 form_id = "main"
 proper = "Collect"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "The Latin of this Vigil calls Matthew Apostle and Evangelist. Lefebvre (printed p. 1656, PDF p. 1692) and Lasance (1945) both send the reader to the Common Mass Ego autem, whose English has no “and Evangelist”. A search of the text of Cummiskey (1861) did not find this Vigil. The English of the Common is not altered to fit."
-reason = { kind = "witness-gap", source_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf" }
+source_latin_sha256 = "2380bab131567c2ff909cae6d50d6383c2bf4129460144ad2b350121d1bdff75"
+source_latin_passage_id = "passage.triptych.pre-1955-own-vigils-feasts-and-octaves-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = ["artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pre-1955-own-vigils-feasts-and-octaves-latin-a06527e6", "artifact.triptych.pre-1955-own-vigils-feasts-and-octaves-latin-projection.editorial-projection-2026-12-23.prayers-60504f80"]
+translation_review = "workflows/reviews/pre-1955-older-wordings-english-2026-12-24/translation-review.json"
+translation_note = "Follows the English of Lefebvre, Daily Missal with Vespers (1925), printed p. 203, the Common Mass Ego autem to which his page for this Vigil (printed p. 1656) sends the reader. Only the name and the words «and Evangelist» are added, as this Latin has them."
+translations = [{lang = "en", rights = "project-created", text = "Grant, we beseech Thee, Almighty God, that the worshipful solemnity of blessed Matthew, Thine Apostle and Evangelist, to which we look forward, may both increase our devotion and advance our salvation. Through our Lord.", notice = "Study translation by Triptych, after the English of Lefebvre, Daily Missal with Vespers (1925); not an approved liturgical translation."}]
 
-[[untranslated]]
+[[entries]]
 mass = "vigil-saint-matthew"
 form_id = "main"
 proper = "Secret"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "The Latin of this Vigil calls Matthew Apostle and Evangelist. Lefebvre (printed p. 1656, PDF p. 1692) and Lasance (1945) both send the reader to the Common Mass Ego autem, whose English has no “and Evangelist”. A search of the text of Cummiskey (1861) did not find this Vigil. The English of the Common is not altered to fit."
-reason = { kind = "witness-gap", source_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf" }
+source_latin_sha256 = "ccc86369e6aa071325b76a82bdec2ad029dd536aee27913b97ca67610ef521d5"
+source_latin_passage_id = "passage.triptych.pre-1955-own-vigils-feasts-and-octaves-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = ["artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pre-1955-own-vigils-feasts-and-octaves-latin-a06527e6", "artifact.triptych.pre-1955-own-vigils-feasts-and-octaves-latin-projection.editorial-projection-2026-12-23.prayers-60504f80"]
+translation_review = "workflows/reviews/pre-1955-older-wordings-english-2026-12-24/translation-review.json"
+translation_note = "Follows the English of Lefebvre, Daily Missal with Vespers (1925), printed p. 205, the Common Mass Ego autem to which his page for this Vigil (printed p. 1656) sends the reader. Only the name and the words «and Evangelist» are added, as this Latin has them."
+translations = [{lang = "en", rights = "project-created", text = "Whilst offering unto Thee the sacred Mysteries in reverence of the exalted dignity of the apostleship, we beseech Thee, O Lord, that through the prayers of blessed Matthew, Thine Apostle and Evangelist, to whose heavenly birthday we look forward, Thy people may ever pour out their desires, and obtain what they seek. Through our Lord.", notice = "Study translation by Triptych, after the English of Lefebvre, Daily Missal with Vespers (1925); not an approved liturgical translation."}]
 
-[[untranslated]]
+[[entries]]
 mass = "vigil-saint-matthew"
 form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "The Latin of this Vigil calls Matthew Apostle and Evangelist. Lefebvre (printed p. 1656, PDF p. 1692) and Lasance (1945) both send the reader to the Common Mass Ego autem, whose English has no “and Evangelist”. A search of the text of Cummiskey (1861) did not find this Vigil. The English of the Common is not altered to fit."
-reason = { kind = "witness-gap", source_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf" }
+source_latin_sha256 = "50d220351b6d57de45ec03ffb646b3fd77b3e22bf3b81b258a864bb6edf4d6e7"
+source_latin_passage_id = "passage.triptych.pre-1955-own-vigils-feasts-and-octaves-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = ["artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pre-1955-own-vigils-feasts-and-octaves-latin-a06527e6", "artifact.triptych.pre-1955-own-vigils-feasts-and-octaves-latin-projection.editorial-projection-2026-12-23.prayers-60504f80"]
+translation_review = "workflows/reviews/pre-1955-older-wordings-english-2026-12-24/translation-review.json"
+translation_note = "Follows the English of Lefebvre, Daily Missal with Vespers (1925), printed p. 205, the Common Mass Ego autem to which his page for this Vigil (printed p. 1656) sends the reader. Only the name and the words «and Evangelist» are added, as this Latin has them."
+translations = [{lang = "en", rights = "project-created", text = "We beseech Thee, O Lord, that, appeased by the supplication of Thy blessed Apostle and Evangelist Matthew, Thou wouldst both grant us pardon and also confer upon us everlasting remedies. Through our Lord.", notice = "Study translation by Triptych, after the English of Lefebvre, Daily Missal with Vespers (1925); not an approved liturgical translation."}]
 
-[[untranslated]]
+[[entries]]
 mass = "easter-vigil"
 form_id = "main"
 proper = "Communicantes"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lefebvre 1925 and Lasance 1946 print this prayer in English for Easter Day only, with «day». Lefebvre’s page for Holy Saturday sends the reader there and gives the change to «night» in Latin alone."
-reason = {kind = "witness-gap", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"}
-
-[[untranslated]]
-mass = "requiem-cardinal-priest"
-form_id = "main"
-proper = "Collect"
-cycle = "all"
-occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance 1945 (printed p. 1510) says only that a cardinal has the prayers of a bishop, priest or deacon with his rank named, and prints no English for them. Lefebvre (1925) does the same."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
-
-[[untranslated]]
-mass = "requiem-cardinal-priest"
-form_id = "main"
-proper = "Secret"
-cycle = "all"
-occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance 1945 (printed p. 1510) says only that a cardinal has the prayers of a bishop, priest or deacon with his rank named, and prints no English for them. Lefebvre (1925) does the same."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
-
-[[untranslated]]
-mass = "requiem-cardinal-priest"
-form_id = "main"
-proper = "Postcommunion"
-cycle = "all"
-occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance 1945 (printed p. 1510) says only that a cardinal has the prayers of a bishop, priest or deacon with his rank named, and prints no English for them. Lefebvre (1925) does the same."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
-
-[[untranslated]]
-mass = "requiem-cardinal-deacon"
-form_id = "main"
-proper = "Collect"
-cycle = "all"
-occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance 1945 (printed p. 1510) says only that a cardinal has the prayers of a bishop, priest or deacon with his rank named, and prints no English for them. Lefebvre (1925) does the same."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
-
-[[untranslated]]
-mass = "requiem-cardinal-deacon"
-form_id = "main"
-proper = "Secret"
-cycle = "all"
-occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance 1945 (printed p. 1510) says only that a cardinal has the prayers of a bishop, priest or deacon with his rank named, and prints no English for them. Lefebvre (1925) does the same."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
-
-[[untranslated]]
-mass = "requiem-cardinal-deacon"
-form_id = "main"
-proper = "Postcommunion"
-cycle = "all"
-occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance 1945 (printed p. 1510) says only that a cardinal has the prayers of a bishop, priest or deacon with his rank named, and prints no English for them. Lefebvre (1925) does the same."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "4073a07b4cc46c422ece36b43f9d2f7199629e3a7e5a504ba9a4d71d3378895c"
+source_latin_passage_id = "passage.triptych.pre-1955-holy-saturday-mass-and-vespers-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = ["artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pre-1955-holy-saturday-mass-and-vespers-latin-6d807497", "artifact.triptych.pre-1955-holy-saturday-mass-and-vespers-latin-projection.editorial-projection-2026-12-23.prayers-a9395480"]
+translation_review = "workflows/reviews/pre-1955-older-wordings-english-2026-12-24/translation-review.json"
+translation_note = "Follows the English of Lefebvre, Daily Missal with Vespers (1925), for Easter Day, printed pp. 60-61, with the rest from pp. 59-60. Only «day» is changed to «night», as his page for Holy Saturday (printed p. 868) directs in Latin."
+translations = [{lang = "en", rights = "project-created", text = "Communicating, and keeping the most holy night of the resurrection of our Lord Jesus Christ according to the flesh; and also reverencing the memory, first, of the glorious Mary, ever a virgin, mother of the same our God and Lord Jesus Christ; likewise of Thy blessed Apostles and Martyrs, Peter and Paul, Andrew, James, John, Thomas, James, Philip, Bartholomew, Matthew, Simon and Thaddeus, Linus, Cletus, Clement, Xystus, Cornelius, Cyprian, Lawrence, Chrysogonus, John and Paul, Cosmas and Damian, and of all Thy Saints; by whose merits and prayers grant that in all things we may be defended by the help of Thy protection. Through the same Christ our Lord. Amen.", notice = "Study translation by Triptych, after the English of Lefebvre, Daily Missal with Vespers (1925); not an approved liturgical translation."}]
 
 [[untranslated]]
 mass = "absolution-over-the-bier"
@@ -8053,74 +8393,3 @@ occurrence = 1
 reason = "recension-absent"
 basis = "calendar-departure"
 
-[[untranslated]]
-mass = "prayers-emperor"
-form_id = "main"
-proper = "Collect"
-cycle = "all"
-occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
-
-[[untranslated]]
-mass = "prayers-emperor"
-form_id = "main"
-proper = "Secret"
-cycle = "all"
-occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
-
-[[untranslated]]
-mass = "prayers-emperor"
-form_id = "main"
-proper = "Postcommunion"
-cycle = "all"
-occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
-
-[[untranslated]]
-mass = "prayers-public-penitents"
-form_id = "main"
-proper = "Collect"
-cycle = "all"
-occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
-
-[[untranslated]]
-mass = "prayers-public-penitents"
-form_id = "main"
-proper = "Secret"
-cycle = "all"
-occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
-
-[[untranslated]]
-mass = "prayers-public-penitents"
-form_id = "main"
-proper = "Postcommunion"
-cycle = "all"
-occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
