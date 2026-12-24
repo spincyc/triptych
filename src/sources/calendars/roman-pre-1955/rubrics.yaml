@@ -928,7 +928,7 @@ assignment:
 - {basis: within-octave-common, keys: [within-octave-solemnity-saint-joseph, within-octave-saint-john-baptist, within-octave-saints-peter-paul, within-octave-assumption, within-octave-all-saints, within-octave-immaculate-conception]}
 - {basis: octave-day-simple, keys: [octave-saint-stephen, octave-saint-john, octave-holy-innocents, octave-day-saint-lawrence]}
 - {basis: displaced-sunday, keys: [mass-of-the-first-sunday-after-pentecost, mass-of-the-first-sunday-after-epiphany]}
-- {basis: alternative-formulary, keys: [blessing-of-palms], note: 'The blessing precedes the Palm Sunday Mass and does not compete for the day.'}
+- {basis: alternative-formulary, keys: [blessing-of-palms, blessing-of-candles], note: 'Each of these rites comes before the Mass of its day and does not compete for the day.'}
 - {basis: additional-mass, keys: [rogation-mass], note: 'The Rogation Mass is a further Mass appointed on the day, not a competitor for it.'}
 
 # ---------------------------------------------------------------------------
@@ -1589,6 +1589,7 @@ colours:
   locus: Rubricae generales XVIII, De coloribus paramentorum, Bonn PDF 45-46
   rules:
   - {keys: [palm-sunday, blessing-of-palms], uses: [{colour: violet}], rule: 'Rubricae generales XVIII, 5 (Bonn PDF 45-46)', note: 'The blessing, the procession and the Mass.'}
+  - {keys: [blessing-of-candles], uses: [{colour: violet}], rule: 'Rubricae generales XVIII, 5 (Bonn PDF 45-46)', note: 'The five prayers, the distribution and the procession.'}
   - {keys: [good-friday, commemoratione-omnium-fidelium-defunctorum], uses: [{colour: black}], rule: 'Rubricae generales XVIII, 6 (Bonn PDF 45-46)'}
   - {keys: [easter-vigil], uses: [{colour: violet, part: 'Blessing of the fire, prophecies and blessing of the font'}, {colour: white, part: 'The deacon at the blessing of the candle'}, {colour: white, part: Mass}], rule: 'Rubricae generales XVIII, 2 and 5 (Bonn PDF 45-46)'}
   - {keys: [vigil-of-pentecost], uses: [{colour: violet, part: 'Prophecies and blessing of the font'}, {colour: red, part: Mass}], rule: 'Rubricae generales XVIII, 3 and 5 (Bonn PDF 45-46)'}

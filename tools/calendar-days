@@ -268,6 +268,11 @@ UNPLACEABLE: dict[tuple[str, str], str] = {
         "date and not the hour, so the day is placed by `palm-sunday` and "
         "nothing places this separately"
     ),
+    ("roman-pre-1955", "blessing-of-candles"): (
+        "the blessing of candles and its procession come before the Mass of 2"
+        " February and are not a Mass with a day of their own; "
+        "`purificatione-beatae-mariae-virginis` places the day"
+    ),
 }
 
 # The Ember weeks, from the one sentence in the guidance's Ember table: the

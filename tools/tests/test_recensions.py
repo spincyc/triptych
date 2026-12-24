@@ -888,6 +888,17 @@ class TrackedRecensionTest(unittest.TestCase):
         self.assertEqual(_calendars.preceding_services(
             _calendars.mass_index(_calendars.load_document(self.root, "roman-1962")), "roman-1962"), {})
 
+    def test_the_rites_of_the_older_book_stand_before_their_inherited_masses(self):
+        edition = "roman-pre-1955"
+        masses = _calendars.mass_index(_calendars.load_document(self.root, edition))
+        relations = _calendars.preceding_services(masses, edition)
+        for mass, service in {
+            "purificatione-beatae-mariae-virginis": "blessing-of-candles",
+        }.items():
+            with self.subTest(mass=mass):
+                self.assertEqual(relations[mass]["mass"], service)
+                self.assertTrue(all(p["text"].strip() for p in masses[service]["propers"] if p["source"] != "scripture"))
+
     def test_a_native_service_names_the_inherited_mass_it_precedes(self):
         """The Mass has no row in this calendar, so the relation stands on the service."""
         edition = "roman-pre-1955"
