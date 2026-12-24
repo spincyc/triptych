@@ -951,7 +951,8 @@ class TrackedRecensionTest(unittest.TestCase):
         headed = {
             "roman-pre-1955": {"blessing-of-palms": 2, "mass-of-the-lords-supper": 3, "good-friday": 3, "easter-vigil": 6,
                                "vigil-of-pentecost-rites": 3, "blessing-of-candles": 2, "blessing-of-ashes": 1},
-            "roman-1962": {"good-friday": 4, "easter-vigil": 8, "blessing-of-candles": 3, "ash-wednesday": 3},
+            "roman-1962": {"good-friday": 4, "easter-vigil": 8, "blessing-of-candles": 3, "ash-wednesday": 3,
+                           "palm-sunday": 5, "mass-of-the-lords-supper": 3},
         }
         for calendar, expected in headed.items():
             masses = _calendars.mass_index(_calendars.load_document(self.root, calendar))
