@@ -268,6 +268,61 @@ class Dates(unittest.TestCase):
                 self.assertEqual(parts._years({"start_year": start, "end_year": end, "date_label": said}), short)
 
 
+def constructed_page(use: str, *cells: dict) -> dict:
+    """One use with one event for each cell: (year, part, state, sentence)."""
+    return {"id": use, "parts": [{"id": "creed", "name": "Creed"}, {"id": "canon", "name": "Canon"}],
+            "events": [{"id": str(year), "date": f"{year:04d}", "when": str(year), "title": f"The book of {year}",
+                        "changes": [{"part": part, "state": state, "says": says}]} for year, part, state, says in cells]}
+
+
+class Threads(unittest.TestCase):
+    """Stories and themes are told in the sentences of the rows, and add none."""
+    THEMES = [{"id": "creed", "title": "The Creed", "about": "Said.", "parts": ["creed"]},
+              {"id": "prayer", "title": "The great prayer", "about": "Said.", "parts": ["canon"]}]
+
+    def setUp(self):
+        self.uses = [constructed_page("east", (512, "creed", "added", "The Creed is said."), (900, "canon", "base", "Read in full.")),
+                     constructed_page("west", (589, "creed", "added", "The people say it."), (512, "creed", "added", "The Creed is said."),
+                                      (1014, "canon", "rubric", "It is said aloud."))]
+
+    def story(self, *steps, **row):
+        return {"stories": [{"id": "s", "title": "T", "one_sentence": "One.", "certainty": "Sure.", "steps": list(steps), **row}],
+                "themes": self.THEMES}
+
+    def test_a_story_takes_the_sentence_and_the_theme_of_its_rows(self):
+        made, = parts.stories(self.story({"at": "east/512.creed"}, {"at": "west/589.creed"}, {"at": "west/1014.canon"}), self.uses)
+        self.assertEqual([step["says"] for step in made["steps"]], ["The Creed is said.", "The people say it.", "It is said aloud."])
+        self.assertEqual(made["theme"], "creed")
+        made, = parts.stories(self.story({"at": "east/512.creed"}, theme="prayer"), self.uses)
+        self.assertEqual(made["theme"], "prayer")
+
+    def test_a_step_names_one_sentence(self):
+        for step in ({"at": "east/600.creed"}, {"at": "east/512.creed", "says": "Another"}):
+            with self.subTest(step=step), self.assertRaisesRegex(parts.MassPartsError, "one with a sentence is needed"):
+                parts.stories(self.story(step), self.uses)
+
+    def test_one_decision_on_two_pages_is_one_line_by_year(self):
+        creed, prayer = parts.themes({"themes": self.THEMES}, self.uses)
+        self.assertEqual([(row["when"], [seat[0] for seat in row["seats"]]) for row in creed["rows"]],
+                         [("512", ["east", "west"]), ("589", ["west"])])
+        self.assertEqual([row["says"] for row in prayer["rows"]], ["It is said aloud."])  # a book read in full is no change
+
+    def test_a_theme_may_add_a_row_of_another_part(self):
+        extra = [{**self.THEMES[0], "also": [{"at": "west/1014.canon", "says": "It is"}]}, self.THEMES[1]]
+        self.assertEqual([row["when"] for row in parts.themes({"themes": extra}, self.uses)[0]["rows"]], ["512", "589", "1014"])
+        with self.assertRaisesRegex(parts.MassPartsError, "one with a sentence is needed"):
+            parts.themes({"themes": [{**extra[0], "also": [{"at": "west/1015.canon"}]}, extra[1]]}, self.uses)
+
+    def test_every_part_has_one_theme(self):
+        for themes, words in (([self.THEMES[0]], "is in no theme"), ([*self.THEMES, {**self.THEMES[0], "id": "x"}], "is in two themes"),
+                              ([{**self.THEMES[0], "parts": ["creed", "peace"]}, self.THEMES[1]], "no page has the part")):
+            with self.subTest(words=words), self.assertRaisesRegex(parts.MassPartsError, words):
+                parts.themes({"themes": themes}, self.uses)
+        wins = [{**self.THEMES[0]}, {**self.THEMES[1], "parts": ["canon", "west/creed"]}]
+        self.assertEqual(parts.theme_of({"themes": wins}, "west", "creed"), "prayer")
+        self.assertEqual(parts.theme_of({"themes": wins}, "east", "creed"), "creed")
+
+
 @unittest.skipUnless((ROOT / parts.INVENTORY).is_file(), "the inventory is not in the repository yet")
 class TrackedInventory(unittest.TestCase):
     def test_every_row_agrees_with_its_record(self):

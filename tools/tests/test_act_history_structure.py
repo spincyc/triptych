@@ -60,11 +60,12 @@ def expected_file_count() -> int:
 
 
 def mass_paths() -> set[str]:
-    """The pages about the parts of the Mass: four files, one for each use, one for each shelf of books."""
+    """The pages about the parts of the Mass: four files, then one for each use, each shelf of books and each theme."""
     held = tomllib.loads((ROOT / "src/sources/inventories/mass-parts-v1.toml").read_text(encoding="utf-8"))
     return {f"mass-{name}.json.gz" for name in ("parts", "churches", "texts", "links")} | {
         f"mass-parts/{row['id']}.json.gz" for row in held["uses"]} | {
-        f"mass-texts/{row['id']}.json.gz" for row in held["shelves"]}
+        f"mass-texts/{row['id']}.json.gz" for row in held["shelves"]} | {
+        f"mass-themes/{row['id']}.json.gz" for row in held.get("themes", [])}
 
 
 def native_text_paths() -> set[str]:

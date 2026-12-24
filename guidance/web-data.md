@@ -1392,7 +1392,10 @@ static-hosting limits:
     `mass-links.json.gz`. `scripts/_mass_parts.py` joins them, last, from the
     records above and `mass-parts-v1.toml`, which only classifies those records;
     `index.json` names each as `mass_*_path`. A story (`[[stories]]`) is a list of
-    rows and is told in their own sentences, so a claim is written once. A
+    rows and is told in their own sentences, so a claim is written once. A theme
+    (`[[themes]]`, one file each in `mass-themes/*.json.gz`) gathers one part of
+    the Mass from every use by year, also in the sentences of the rows; every part
+    belongs to one theme, and `also` adds single rows from other parts. A
     family (`families` in `eucharistic-connections-v1.json`) says for each book and
     each place whether it has the wording of the base, another one, or cannot be
     read. The kind `first` marks the oldest record of a practice, `added` a

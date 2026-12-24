@@ -756,7 +756,7 @@ def project(data: Mapping[str, object], records: Records, *, evolution=None, sta
     return {
         "schema": SCHEMA, "form": mass.FORM_ID, "default_use": data["default_use"],
         "states": [{key: limits[one][key] for key in ("id", "label") } for one in limits],
-        "uses": out_uses, "stories": stories(data, out_uses), "names": [_names(records, row) for row in data.get("names", [])],
+        "uses": out_uses, "stories": stories(data, out_uses), "themes": themes(data, out_uses), "names": [_names(records, row) for row in data.get("names", [])],
     }
 
 
@@ -783,7 +783,57 @@ def stories(data: Mapping[str, object], uses: Iterable[Mapping[str, object]]) ->
                 raise MassPartsError(f"story {story['id']!r}: {step['at']}: {len(found)} rows, one with a sentence is needed")
             steps.append(found[0])
         held[story["id"]] = {**{key: story[key] for key in ("id", "title", "one_sentence", "certainty")}, "steps": steps}
+        # It is listed under the theme most of its steps belong to, unless it names another.
+        of = [theme_of(data, step["at"].split("/")[0], step["at"].rsplit(".", 1)[1]) for step in story["steps"]]
+        held[story["id"]]["theme"] = story.get("theme") or max(of, key=of.count)
+        if held[story["id"]]["theme"] not in {theme["id"] for theme in data.get("themes", [])} and data.get("themes"):
+            raise MassPartsError(f"story {story['id']!r}: no theme {held[story['id']]['theme']!r}")
     return list(held.values())
+
+
+def theme_of(data: Mapping[str, object], use: str, part: str) -> str:
+    """The theme a part belongs to: the one that names this use, else the one that names the part."""
+    themes_ = data.get("themes", [])
+    return next((theme["id"] for name in (f"{use}/{part}", part) for theme in themes_ if name in theme["parts"]), "")
+
+
+def themes(data: Mapping[str, object], uses: Iterable[Mapping[str, object]]) -> list[dict]:
+    """One part of the Mass through every rite: the rows of all pages, by year. It adds no claim of its own."""
+    declared, uses = data.get("themes", []), list(uses)
+    if not declared:
+        return []
+    named = [name for theme in declared for name in theme["parts"]]
+    if twice := {name for name in named if named.count(name) > 1}:
+        raise MassPartsError(f"themes: {sorted(twice)[0]!r} is in two themes")
+    parts = {f"{use['id']}/{part['id']}": part["name"] for use in uses for part in use["parts"]}
+    if lost := [name for name in parts if not theme_of(data, *name.split("/"))]:
+        raise MassPartsError(f"themes: {lost[0]!r} is in no theme")
+    if idle := set(named) - set(parts) - {name.split("/")[1] for name in parts}:
+        raise MassPartsError(f"themes: no page has the part {sorted(idle)[0]!r}")
+    rows: dict[str, dict[tuple, dict]] = {theme["id"]: {} for theme in declared}
+
+    def put(theme: str, use: str, event: Mapping[str, object], cell: Mapping[str, object]) -> None:
+        # One decision told on the pages of several Churches is one line here, with all of them named.
+        row = rows[theme].setdefault((event["when"], cell["state"], cell["says"]), {
+            "seats": [], "date": event["date"], **{key: event[key] for key in ("when", "title")},
+            **{key: cell[key] for key in ("state", "says", "reported") if cell.get(key)}})
+        row["seats"].append([use, f"{event['id']}.{cell['part']}", parts[f"{use}/{cell['part']}"]])
+
+    extra = {(theme["id"], one["at"], one.get("says", "")): 0 for theme in declared for one in theme.get("also", [])}
+    for use in uses:
+        for event in use["events"]:
+            for cell in event["changes"]:
+                if cell["state"] in ("base", "unchanged") or not cell.get("says"):
+                    continue
+                put(theme_of(data, use["id"], cell["part"]), use["id"], event, cell)
+                for theme, at, says in extra:
+                    if at == f"{use['id']}/{event['id']}.{cell['part']}" and cell["says"].startswith(says):
+                        put(theme, use["id"], event, cell)
+                        extra[theme, at, says] += 1
+    if wrong := [one for one, found in extra.items() if found != 1]:
+        raise MassPartsError(f"themes: {wrong[0][0]}: {wrong[0][1]}: {extra[wrong[0]]} rows, one with a sentence is needed")
+    year = lambda row: (int(row["date"].split("-")[0]) if row["date"] else 9999, row["date"] or "")
+    return [{**{key: theme[key] for key in ("id", "title", "about", "parts")}, "rows": sorted(rows[theme["id"]].values(), key=year)} for theme in declared]
 
 
 def is_church_event(stage: Mapping[str, object]) -> bool:
@@ -1158,7 +1208,7 @@ def write_products(built: Path, root: Path, *, inventory: Path | None = None, co
     made = compare_books(data, evolution, states, payloads, directions)
     parts = project(data, records, evolution=evolution, states=states, shelves_=made, strict=False)
     catalogue = _load(built, "catalogue.json")
-    told = parts.pop("stories")
+    told, across = parts.pop("stories"), parts.pop("themes")
     titles = {row["id"]: row.get("title") or row["source_record"].get("title") or row["id"] for row in catalogue["entries"]}
     for use in parts["uses"]:
         file = _write(built / "mass-parts" / f"{use['id']}.json", use, compressed)
@@ -1192,10 +1242,16 @@ def write_products(built: Path, root: Path, *, inventory: Path | None = None, co
     out["texts"] = _write(built / "mass-texts.json", {"schema": SCHEMA, "shelves": index}, compressed)
     form = mass.Form.from_record(evolution["comparison_form"])
     connections = connections or root / CONNECTIONS
+    for theme in across:
+        rows = theme.pop("rows")
+        file = _write(built / "mass-themes" / f"{theme['id']}.json", {"schema": SCHEMA, "id": theme["id"], "rows": rows}, compressed)
+        dated = [row["when"] for row in rows if row["date"]]
+        theme |= {"path": f"mass-themes/{file}", "changes": len(rows), "uses": len({seat[0] for row in rows for seat in row["seats"]}),
+                  "years": [dated[0], dated[-1]] if dated else []}
     if connections.is_file():
         tables = relationship_table(root / RELATIONSHIPS, *relationships)
         out["links"] = _write(built / "mass-links.json", {**links(data, load_connections(connections, tables[0]), tables, titles, seats, form),
-                                                                "stories": told}, compressed)
+                                                                "stories": told, "themes": across}, compressed)
     compared, jobs, answers, titled = [], [], [], {}
     for path in sorted((built / "comparisons").iterdir()):
         payload = read_json_or_gz(path)

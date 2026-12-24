@@ -7,7 +7,8 @@
  *   Through time      what changed in this Mass, when, and by whose act
  *   Side by side      how one prayer reads in several books
  *   Find your Church  what is here for a Church, an order or a diocese
- *   Shared            which prayers passed between rites, and how we know
+ *   Shared            one part of the Mass through every rite, one change through
+ *                     the centuries, and which prayers passed between rites
  *
  * This file draws; it decides nothing. Every sentence, state, date and source
  * comes from `structure/act-history/mass-*.json`, which `scripts/_mass_parts.py`
@@ -28,7 +29,7 @@ window.MassPages = (function () {
     time: { link: 'history-changes-link', keys: ['use', 'part', 'at', 'from', 'to', 'events'] },
     books: { link: 'history-books-link', keys: ['use', 'books', 'prayer', 'spell', 'rubrics'] },
     churches: { link: 'history-churches-link', keys: ['q'] },
-    connections: { link: 'history-connections-link', keys: ['story', 'family', 'chain', 'step', 'text', 'part'] }
+    connections: { link: 'history-connections-link', keys: ['theme', 'rite', 'from', 'to', 'story', 'family', 'chain', 'step', 'text', 'part'] }
   };
   const SVG = 'http://www.w3.org/2000/svg';
 
@@ -162,7 +163,8 @@ window.MassPages = (function () {
       spell: hash.get('spell') === '1' ? '1' : '', rubrics: hash.get('rubrics') === '1' ? '1' : '' };
   }
   function readShared(hash) {
-    return { story: hash.get('story') || '', family: hash.get('family') || '', chain: hash.get('chain') || '', step: hash.get('step') || '', text: hash.get('text') || '', part: hash.get('part') || '' };
+    return { theme: hash.get('theme') || '', rite: hash.get('rite') || '', from: hash.get('from') || '', to: hash.get('to') || '',
+      story: hash.get('story') || '', family: hash.get('family') || '', chain: hash.get('chain') || '', step: hash.get('step') || '', text: hash.get('text') || '', part: hash.get('part') || '' };
   }
 
   /* ---------------------------------------------------------------- years */
@@ -183,6 +185,7 @@ window.MassPages = (function () {
     const a = earlier && yearOf(earlier), b = yearOf(later);
     return a && b && b - a >= 60 ? (b - a) + ' years with no change recorded' : '';
   }
+  const ordinal = function (n) { return n + (n % 100 > 10 && n % 100 < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th'); };
   /** Whole years, given either way round; one alone is enough. */
   function years(state) {
     const whole = function (text) { return /^\d{1,4}$/.test(text) ? Number(text) : null; };
@@ -410,11 +413,28 @@ window.MassPages = (function () {
     });
     return out;
   }
+  /** From and to, in whole years; empty means the whole time. */
+  function yearsForm(now, move) {
+    const from = E('input', { type: 'number', step: 1, min: 1, max: 2100, value: now.from, inputmode: 'numeric' });
+    const to = E('input', { type: 'number', step: 1, min: 1, max: 2100, value: now.to, inputmode: 'numeric' });
+    return foldout(now.from || now.to ? 'Years: ' + (now.from || 'the first') + ' to ' + (now.to || 'now') : 'Years', { class: 'mass-years' },
+      E('form', { onsubmit: function (event) { event.preventDefault(); move({ from: from.value.trim(), to: to.value.trim(), at: '' }, true); } },
+        E('label', {}, E('span', {}, 'From'), from), E('label', {}, E('span', {}, 'to'), to), E('button', { type: 'submit' }, 'Show')));
+  }
   function sources(rows) {
     if (!rows || !rows.length) return null;
     return E('ul', {}, rows.map(function (row) {
       return E('li', {}, row.url ? E('a', { href: row.url, rel: 'noopener' }, row.title) : row.title, row.at ? '. ' + upper(sentence(row.at)) : '');
     }));
+  }
+
+  /* --------------------------------------------------------------- themes */
+
+  /** The theme a part belongs to: one that names this use, else one that names the part in every use. */
+  function themeOf(links, use, part) {
+    const all = (links && links.themes) || [];
+    const holds = function (name) { return all.find(function (one) { return one.parts.indexOf(name) >= 0; }); };
+    return holds(use + '/' + part) || holds(part) || null;
   }
 
   /* ---------------------------------------------------------- connections */
@@ -526,7 +546,8 @@ window.MassPages = (function () {
           onchange: function (event) { focus = 'events'; const on = event.target.checked; move({ events: on === !part ? '' : on ? '1' : '0' }); } }), 'Show Church events'),
         yearsForm(now, move), anew(now));
       const said = part ? E('p', { class: 'mass-count' }, parts.get(part).name + ': ' + count(rows.length, 'date', 'dates') + ' of ' + use.events.length + ' record something here. ',
-        button('Show the whole Mass', function () { move({ part: '', at: chosen === first ? '' : chosen, events: '' }, true); })) : null;
+        button('Show the whole Mass', function () { move({ part: '', at: chosen === first ? '' : chosen, events: '' }, true); }),
+        links && themeOf(links, use.id, part) ? [' ', E('a', { href: address('connections', { theme: themeOf(links, use.id, part).id }) }, 'In every rite: ' + themeOf(links, use.id, part).title)] : null) : null;
       const foot = [
         E('p', { class: 'mass-note' }, 'A blank means that we have recorded no change there. It does not prove that nothing changed. ' +
           'The rows are set in the order of their dates. Nothing here claims that one book was copied from another.'),
@@ -550,14 +571,6 @@ window.MassPages = (function () {
 
     // `after 1244` and `about 780–800` open at the year; a century stays a century.
     const bare = function (event) { return !event ? '' : /century/.test(event.when) ? 'the ' + event.when : String(yearOf(event)); };
-
-    function yearsForm(now, move) {
-      const from = E('input', { type: 'number', step: 1, min: 1, max: 2100, value: now.from, inputmode: 'numeric' });
-      const to = E('input', { type: 'number', step: 1, min: 1, max: 2100, value: now.to, inputmode: 'numeric' });
-      return foldout(now.from || now.to ? 'Years: ' + (now.from || 'the first') + ' to ' + (now.to || 'now') : 'Years', { class: 'mass-years' },
-        E('form', { onsubmit: function (event) { event.preventDefault(); move({ from: from.value.trim(), to: to.value.trim(), at: '' }, true); } },
-          E('label', {}, E('span', {}, 'From'), from), E('label', {}, E('span', {}, 'to'), to), E('button', { type: 'submit' }, 'Show')));
-    }
 
     function table(use, rows, life, part, opened, openPart, pick, move, inline) {
       const groups = [];
@@ -681,6 +694,15 @@ window.MassPages = (function () {
             (here.indexOf(id) >= 0 || !elsewhere);
         });
         if (near.length) out.push(E('section', { class: 'mass-near' }, E('h3', {}, 'Shared with another book'), near.map(function (id) { return linkCard(id, links); })));
+        const told = links.stories.filter(function (one) {
+          return one.steps.some(function (step) { return step.use === use.id && step.at === event.id + '.' + partId; });
+        });
+        const theme = themeOf(links, use.id, partId);
+        if (told.length || theme) {
+          out.push(E('p', { class: 'mass-onward' },
+            told.map(function (one) { return E('a', { href: address('connections', { story: one.id }) }, 'Part of a longer story: ' + one.title); }),
+            theme ? E('a', { href: address('connections', { theme: theme.id }) }, 'In every rite: ' + theme.title) : null));
+        }
       }
       if (seats && seats.length > 1) {
         out.push(E('div', { class: 'mass-pager' },
@@ -1054,11 +1076,13 @@ window.MassPages = (function () {
 
     async function draw(state) {
       const chain = links.chains.find(function (one) { return one.id === state.chain; });
+      const theme = links.themes.find(function (one) { return one.id === state.theme; });
       const story = links.stories.find(function (one) { return one.id === state.story; });
       const family = links.families.find(function (one) { return one.id === state.family; });
       const text = links.texts.find(function (one) { return one.id === state.text; });
       const place = placed.find(function (one) { return one.key === state.part; });
-      const lost = (state.story && !story) || (state.family && !family) || (state.chain && !chain) || (state.text && !text) || (state.part && !place) ? 'everything the rites share' : '';
+      const lost = (state.theme && !theme) || (state.story && !story) || (state.family && !family) || (state.chain && !chain) || (state.text && !text) || (state.part && !place) ? 'everything the rites share' : '';
+      if (theme) return across(state, theme);
       if (story) return thread(story);
       if (family) return relatives(family);
       if (chain) return walk(state, chain);
@@ -1066,27 +1090,102 @@ window.MassPages = (function () {
       if (place) return byPart(place);
       return all(lost);
     }
+    const from = function (years) { return years.length ? years[0] === years[1] ? years[0] : years[0] + ' to ' + years[1] : ''; };
+    const storyLine = function (one) {
+      return E('li', {}, E('a', { href: address('connections', { story: one.id }) }, one.title), ' ',
+        E('small', {}, count(one.steps.length, 'step') + ', ' + from([one.steps[0].when, one.steps[one.steps.length - 1].when])));
+    };
     function all(lost) {
-      heading('What the rites share', 'Prayers that passed from one book to another, or stand in several. Each step says how sure it is, and what it does not prove.');
+      heading('What the rites share', 'One part of the Mass through every rite, one change through the centuries, and prayers that passed from one book to another.');
+      const linked = function (rows, key, small) {
+        return E('ul', { class: 'mass-lines' }, rows.map(function (one) {
+          const state = {}; state[key] = one.id;
+          return E('li', {}, E('a', { href: address('connections', state) }, one.title), ' ', E('small', {}, small(one)));
+        }));
+      };
+      const sections = [
+        ['One part of the Mass in every rite', links.themes, function () {
+          return E('ul', { class: 'mass-stories' }, links.themes.map(function (one) {
+            return E('li', {}, E('h3', {}, E('a', { href: address('connections', { theme: one.id }) }, one.title)), E('p', {}, one.about),
+              E('p', { class: 'mass-quiet' }, count(one.changes, 'change') + ' on ' + count(one.uses, 'page') + ', ' + from(one.years)));
+          }));
+        }],
+        ['One change through the centuries', links.stories, function () {
+          return links.themes.map(function (theme) {
+            const own = links.stories.filter(function (one) { return one.theme === theme.id; });
+            return own.length ? [E('h3', { class: 'mass-under' }, theme.title), E('ul', { class: 'mass-lines' }, own.map(storyLine))] : null;
+          });
+        }],
+        ['A prayer from book to book', links.chains, function () { return linked(links.chains, 'chain', function (one) { return one.one_sentence; }); }],
+        ['The same prayer in several books', links.texts, function () {
+          return linked(links.texts, 'text', function (one) { return one.books.map(function (book) { return book.label; }).join(', '); });
+        }],
+        ['Which old books belong together', links.families, function () {
+          return linked(links.families, 'family', function (one) { return one.books.length + ' books, ' + one.places.length + ' words'; });
+        }],
+        ['By page and part', placed, function () {
+          return E('ul', { class: 'mass-lines' }, placed.map(function (one) {
+            return E('li', {}, E('a', { href: address('connections', { part: one.key }) }, one.use.title + ': ' + partName(one)), ' ', E('small', {}, count(links.parts[one.key].length, 'connection')));
+          }));
+        }]
+      ].filter(function (one) { return one[1].length; }).map(function (one) { return { rows: one[1], title: E('h2', { tabindex: '-1' }, one[0]), name: one[0], body: one[2] }; });
       put([lost ? notHere(lost) : null,
-        links.stories.length ? E('h2', {}, 'Follow one change through the centuries') : null, E('ul', { class: 'mass-stories' }, links.stories.map(function (one) {
-          return E('li', {}, E('h3', {}, E('a', { href: address('connections', { story: one.id }) }, one.title)), E('p', {}, one.one_sentence),
-            E('p', { class: 'mass-quiet' }, one.steps[0].when + ' to ' + one.steps[one.steps.length - 1].when + ', ' + count(one.steps.length, 'step')));
+        E('nav', { class: 'mass-onpage', 'aria-label': 'On this page' }, sections.map(function (one) {
+          return button(one.name + ' (' + one.rows.length + ')', function () { one.title.scrollIntoView({ block: 'start' }); one.title.focus({ preventScroll: true }); });
         })),
-        E('h2', {}, 'Follow a prayer from book to book'), E('ul', { class: 'mass-stories' }, links.chains.map(function (one) {
-          return E('li', {}, E('h3', {}, E('a', { href: address('connections', { chain: one.id }) }, one.title)), E('p', {}, one.one_sentence),
-            E('p', { class: 'mass-quiet' }, count(one.links.length, 'step') + '. How sure: ' + sentence(one.certainty)));
-        })),
-        E('h2', {}, 'Read the same prayer in several books'), E('ul', { class: 'mass-lines' }, links.texts.map(function (one) {
-          return E('li', {}, E('a', { href: address('connections', { text: one.id }) }, one.title), ' ', E('small', {}, one.books.map(function (book) { return book.label; }).join(', ')));
-        })),
-        links.families.length ? E('h2', {}, 'See which old books belong together') : null, E('ul', { class: 'mass-lines' }, links.families.map(function (one) {
-          return E('li', {}, E('a', { href: address('connections', { family: one.id }) }, one.title), ' ', E('small', {}, one.books.length + ' books, ' + one.places.length + ' words'));
-        })),
-        E('h2', {}, 'By part of the Mass'), E('ul', { class: 'mass-lines' }, placed.map(function (one) {
-          return E('li', {}, E('a', { href: address('connections', { part: one.key }) }, one.use.title + ': ' + partName(one)), ' ', E('small', {}, count(links.parts[one.key].length, 'connection')));
-        })),
+        sections.map(function (one) { return [one.title, one.body()]; }),
         E('p', { class: 'mass-note' }, 'Two books that share words need not have copied one another. Only “adopted” and “received” claim that a prayer passed from one to the other, and an arrow is drawn only then.')]);
+    }
+
+    /** One part of the Mass through every rite, by year. The rows are those of the pages themselves. */
+    async function across(state, theme) {
+      const held = await load(theme.path);
+      if (latest !== state) return;
+      const uses = new Map(index.uses.map(function (one) { return [one.id, one]; })), label = new Map(index.states.map(function (one) { return [one.id, one.label]; }));
+      const groups = Array.from(new Set(index.uses.map(function (one) { return one.group; })))
+        .filter(function (group) { return held.rows.some(function (row) { return row.seats.some(function (seat) { return uses.get(seat[0]).group === group; }); }); });
+      const rite = groups.indexOf(state.rite) >= 0 ? state.rite : '', span = years(state);
+      const now = { theme: theme.id, rite: rite, from: span[0] === null ? '' : String(span[0]), to: span[1] === null ? '' : String(span[1]) };
+      const move = function (change, step) { return go(Object.assign({}, now, change), step); };
+      const rows = held.rows.filter(function (row) {
+        const year = yearOf(row);
+        return (!rite || row.seats.some(function (seat) { return uses.get(seat[0]).group === rite; })) &&
+          (span[0] === null || (year !== null && year >= span[0])) && (span[1] === null || (year !== null && year <= span[1]));
+      });
+      const stories = links.stories.filter(function (one) { return one.theme === theme.id; });
+      heading(theme.title, theme.about + ' Every rite in one line of years.');
+      const lists = [];
+      rows.forEach(function (row) {
+        const year = yearOf(row), name = year === null ? 'Date not known' : ordinal(Math.floor((year - 1) / 100) + 1) + ' century';
+        if (!lists.length || lists[lists.length - 1].name !== name) lists.push({ name: name, rows: [] });
+        lists[lists.length - 1].rows.push(row);
+      });
+      put([back(), E('div', { class: 'mass-tools' },
+        choice('Part of the Mass', theme.id, [{ options: links.themes.map(function (one) { return [one.id, one.title]; }) }], function (value) {
+          focus = 'theme'; move({ theme: value }, true);
+        }, { 'data-k': 'theme' }),
+        choice('Rites', rite, [{ options: [['', 'All rites']].concat(groups.map(function (one) { return [one, one]; })) }], function (value) {
+          focus = 'rite'; move({ rite: value }, true);
+        }, { 'data-k': 'rite' }),
+        yearsForm(now, move),
+        rite || now.from || now.to ? E('a', { class: 'mass-plain', href: address('connections', { theme: theme.id }) }, 'All rites and years') : null),
+      stories.length ? [E('h2', {}, 'Stories'), E('ul', { class: 'mass-lines' }, stories.map(storyLine))] : null,
+      rows.length ? E('p', { class: 'mass-count' }, count(rows.length, 'change') + (rows.length === held.rows.length ? '' : ' of ' + held.rows.length) + ', oldest first') :
+        E('p', { class: 'mass-head' }, 'We have recorded no change here for that choice.'),
+      lists.map(function (list) {
+        return [E('h2', { class: 'mass-century' }, list.name), E('ol', { class: 'mass-thread' }, list.rows.map(function (row) {
+          return E('li', { class: 'is-' + row.state }, E('b', { class: 'mass-when' }, upper(shortWhen(row.when))), mark(row.state),
+            E('div', {}, E('p', { class: 'mass-kind' }, E('b', {}, row.seats.map(function (seat) { return uses.get(seat[0]).title; }).join(', ')),
+              E('span', {}, label.get(row.state))),
+            E('p', {}, row.says),
+            E('p', { class: 'mass-quiet' }, row.reported ? 'Reported by others; not established. ' : null,
+              E('a', { href: address('time', { use: row.seats[0][0] === index.default_use ? '' : row.seats[0][0], at: row.seats[0][1] }) }, row.title),
+              row.seats.slice(1).map(function (seat) {
+                return [' · ', E('a', { href: address('time', { use: seat[0] === index.default_use ? '' : seat[0], at: seat[1] }) }, uses.get(seat[0]).title)];
+              }))));
+        }))];
+      }),
+      E('p', { class: 'mass-note' }, 'The changes stand in the order of their dates. That one follows another does not show that it was caused by it. A rite that is missing here is one for which we have recorded no such change.')]);
     }
     const partName = function (one) { return ((one.use.part_names || {})[one.part]) || upper(one.part.replace(/-/g, ' ')); };
 
@@ -1107,7 +1206,10 @@ window.MassPages = (function () {
             E('p', {}, one.says),
             E('p', { class: 'mass-quiet' }, one.reported ? 'Reported by others; not established. ' : null,
               E('a', { href: address('time', { use: one.use === index.default_use ? '' : one.use, at: one.at }) }, 'See this change: ' + one.title))));
-      })), E('p', { class: 'mass-limit' }, E('b', {}, 'How sure this is. '), sentence(upper(story.certainty)))]);
+      })), E('p', { class: 'mass-limit' }, E('b', {}, 'How sure this is. '), sentence(upper(story.certainty))),
+      links.themes.filter(function (one) { return one.id === story.theme; }).map(function (one) {
+        return E('p', { class: 'mass-onward' }, E('a', { href: address('connections', { theme: one.id }) }, 'In every rite: ' + one.title));
+      })]);
     }
 
     // One line for each book, one column for each word. A full mark agrees with the base; an open one differs.
@@ -1233,5 +1335,5 @@ window.MassPages = (function () {
   }
 
   return { wanted: wanted, start: start, address: address,
-    model: { shortWhen: shortWhen, gapBefore: gapBefore, years: years, merged: merged, cells: cells, pairOf: pairOf, strays: strays, hashOf: hashOf } };
+    model: { shortWhen: shortWhen, ordinal: ordinal, themeOf: themeOf, gapBefore: gapBefore, years: years, merged: merged, cells: cells, pairOf: pairOf, strays: strays, hashOf: hashOf } };
 }());
