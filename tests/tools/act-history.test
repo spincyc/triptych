@@ -39,8 +39,8 @@ cd "$sandbox"
 # The default source is the Holy Week tracer.
 out="$(run_tool check)"
 case "$out" in
-*"ok: 12 acts, 2 lines"*) ;;
-*) echo "check on the default source: expected 12 acts on 2 lines, got: $out" >&2; exit 1 ;;
+*"ok: 13 acts, 2 lines"*) ;;
+*) echo "check on the default source: expected 13 acts on 2 lines, got: $out" >&2; exit 1 ;;
 esac
 
 expect_json() {
@@ -63,7 +63,7 @@ import json
 
 document = json.load(open("missal-check.json"))
 counts = {key: document[key] for key in ("acts", "lines", "station_kinds")}
-assert counts == {"acts": 217, "lines": 20, "station_kinds": {"printed": 67, "promulgated": 150}}, counts
+assert counts == {"acts": 218, "lines": 20, "station_kinds": {"printed": 67, "promulgated": 151}}, counts
 assert len(document["roots"]) == 25, document["roots"]
 PY
 # A use kept in print with no act behind the continuity is still an edge, and it
@@ -189,7 +189,7 @@ missal = json.load(open("missal-check.json"))
 held = {
     "latin-missal": ("liturgy", missal["acts"], missal["lines"]),
     "code-of-canon-law": ("law", 59, 4),
-    "roman-holy-week": ("liturgy", 12, 2),
+    "roman-holy-week": ("liturgy", 13, 2),
 }
 for row in document["slices"]:
     # The row is the path the page composes, so the file must be at it: a
@@ -362,7 +362,7 @@ assert nodes["cartusiense-1620"]["station_kind"] == "promulgated"
 
 # The same shape reads a code, with no lane sharing and no cross-line edge that
 # is not a birth.
-for name, expected in (("code-of-canon-law", 59), ("roman-holy-week", 12)):
+for name, expected in (("code-of-canon-law", 59), ("roman-holy-week", 13)):
     other_nodes, other_edges = read(name)
     assert len(other_nodes) == expected, (name, len(other_nodes))
     for parent, child, attributes in other_edges:

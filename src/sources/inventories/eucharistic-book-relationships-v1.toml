@@ -3226,6 +3226,46 @@ inspection_status = "inspected"
 inspection = "Page images read: printed pp. 13, 16–17, 21–22 and 34."
 checked_on = "2026-12-23"
 
+[[sources]]
+id = "rel-breznik-1917"
+title = "A. Breznik, “Literarna tradicija v ‘Evangelijih in listih’”, extracts reprinted in Stati inu obstati 19–20 (2014)"
+url = "https://zalozba.upr.si/ISSN/1408-8363/19-20-2014/1408-8363_19-20-2014.383-393.pdf"
+inspection_status = "inspected"
+inspection = "Pages 383–393 read in the PDF text."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "rel-erdmann-1996"
+title = "E. von Erdmann-Pandžić, “Das Perikopenbuch von Ivan Bandulavić: Eine kulturhistorische Wertung”, pp. 162–179"
+url = "https://extern.fis.uni-bamberg.de/files/d0dd552f-046c-49a9-9794-ddd2a9e9b1c1/fisba53129.pdf"
+inspection_status = "inspected"
+inspection = "The article read in the PDF text."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "rel-nidrosiense-1519-text"
+title = "Missale Nidrosiense, Copenhagen 1519, edited transcription"
+url = "https://www.bokselskap.no/boker/missale/part1"
+inspection_status = "inspected"
+inspection = "The Canon, Communion, Maundy Thursday, Good Friday and the chapter on accidents read in the transcription."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "rel-strangnas-1487-book"
+title = "Missal of the diocese of Strängnäs, printed 1487, copy of the National Library of Sweden"
+url = "https://digitalt.kb.se/dark-29503498"
+inspection_status = "inspected"
+inspection = "Images 229–231, 244–245, 252–258 read as page images."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "rel-watzatka-2015"
+title = "Á. Watzatka, on the reform of church songs under Maria Theresa in Hungary, Magyar Egyházzene 22 (2014/2015), pp. 275–300"
+url = "https://mez.egyhazzene.hu/pdf/22/22_03_275300.pdf"
+inspection_status = "inspected"
+inspection = "Pages 295–300 read in the PDF text."
+checked_on = "2026-12-23"
+
 [[entities]]
 id = "pre-tridentine-roman-curial-tradition"
 kind = "textual-tradition"
@@ -5450,6 +5490,78 @@ basis = "The letter of Patriarch George and the synods of 794/795 and 818 speak 
 limitations = "No service book of that time was opened."
 evidence = [
   { source_id = "oriental-depth-michael-syrian-iii", locus = "pp. 14–20, 34 and 48–49" },
+]
+
+[[entities]]
+id = "nd-bernardin-readings"
+label = "Epistles and Gospels of Bernardin of Split"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The readings of the Mass in Croatian, printed at Venice in 1495, 1543 and again after the Council of Trent."
+basis = "Described by Erdmann-Pandžić."
+limitations = "Known here only from studies."
+evidence = [
+  { source_id = "rel-erdmann-1996", locus = "pp. 162–179" },
+]
+
+[[entities]]
+id = "nd-bandulavic-readings"
+label = "Epistles and Gospels of Ivan Bandulavić"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The readings of the Mass in Croatian for Bosnia, printed at Venice in 1613."
+basis = "Compared with its models by Erdmann-Pandžić."
+limitations = "Known here only from studies."
+evidence = [
+  { source_id = "rel-erdmann-1996", locus = "pp. 162–179" },
+]
+
+[[entities]]
+id = "nd-dalmatin-bible"
+label = "Slovene Bible of Jurij Dalmatin"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The Lutheran Bible in Slovene of 1584."
+basis = "Used by Breznik in his comparison."
+limitations = "A Protestant Bible and not a book for Mass. Known here only from Breznik."
+evidence = [
+  { source_id = "rel-breznik-1917", locus = "pp. 383–388" },
+]
+
+[[entities]]
+id = "nd-hren-readings"
+label = "Epistles and Gospels of Bishop Tomaž Hren"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The readings of the Mass in Slovene for the diocese of Ljubljana, 1612 and 1613."
+basis = "Compared with Dalmatin’s Bible by Breznik."
+limitations = "Known here only from Breznik."
+evidence = [
+  { source_id = "rel-breznik-1917", locus = "pp. 383–388" },
+]
+
+[[entities]]
+id = "nd-mass-song-german"
+label = "The German Mass song “Kommt, lasset uns Gott ehren”"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "A song with verses for each part of the Mass, in German."
+basis = "Its history is told by Watzatka."
+limitations = "A song and not a book. The early hymn books were not opened."
+evidence = [
+  { source_id = "rel-watzatka-2015", locus = "p. 296" },
+]
+
+[[entities]]
+id = "nd-mass-song-hungarian"
+label = "The Hungarian form of the Mass song"
+kind = "textual-tradition"
+family = "historic-esztergom-use"
+scope = "The Hungarian translation of the German Mass song, known from 1734."
+basis = "Its history is told by Watzatka."
+limitations = "A song and not a book. The booklet of 1749 was not opened."
+evidence = [
+  { source_id = "rel-watzatka-2015", locus = "p. 296" },
 ]
 
 [[relationships]]
@@ -9186,6 +9298,93 @@ limitations = "No line from the 8th century to 1922 was followed. The Missal of 
 evidence = [
   { source_id = "oriental-depth-michael-syrian-iii", locus = "pp. 14–20" },
   { source_id = "r3-rel-sharfeh1922", locus = "James, printed p. 81" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "nd-peace-strangnas-nidaros"
+kind = "shared-text"
+label = "The same words at the kiss of peace in Strängnäs and Nidaros"
+from = "western:strengnense-1487"
+to = "western:nidaros-1519"
+certainty = "sourced"
+scope = "The words “Pax tecum. Habete vinculum pacis et caritatis” and the wish “Pax Christi et sancte matris ecclesie”."
+basis = "Both printed books have both sentences at the kiss of peace. Strängnäs was read as page images and Nidaros in a transcription."
+limitations = "It does not show that one book took them from the other. Many churches had these words."
+evidence = [
+  { source_id = "rel-strangnas-1487-book", locus = "image 253" },
+  { source_id = "rel-nidrosiense-1519-text", locus = "pp. 378–379" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "nd-peace-krakow-strangnas"
+kind = "shared-text"
+label = "The same words at the kiss of peace in Kraków and Strängnäs"
+from = "western:ce-krakow-krakow-1484"
+to = "western:strengnense-1487"
+certainty = "sourced"
+scope = "The words “Habete vinculum pacis et caritatis” with “ut apti sitis sacrosanctis misterijs”."
+basis = "Both printed books have this sentence at the kiss of peace; both were read as page images."
+limitations = "It does not show that one book took it from the other. Kraków ends with “cristi” and Strängnäs with “dei”."
+evidence = [
+  { source_id = "rel-krakow-1484-berlin", locus = "f. 95r" },
+  { source_id = "rel-strangnas-1487-book", locus = "image 253" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "nd-bernardin-to-bandulavic"
+kind = "borrowing"
+label = "Bosnia takes its Croatian readings from Split"
+from = "eucharistic-books:entity:nd-bernardin-readings"
+to = "eucharistic-books:entity:nd-bandulavic-readings"
+certainty = "sourced"
+scope = "The Croatian wording of the Epistles and Gospels of the Mass."
+basis = "Erdmann-Pandžić shows by comparison that Bandulavić worked from the second and third editions of Bernardin; the printing licence names the older book."
+limitations = "Bandulavić changed the dialect and corrected by the Latin. The books were not opened here."
+evidence = [
+  { source_id = "rel-erdmann-1996", locus = "pp. 162–179" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "nd-dalmatin-to-hren"
+kind = "borrowing"
+label = "A Catholic bishop uses the wording of a Lutheran Bible"
+from = "eucharistic-books:entity:nd-dalmatin-bible"
+to = "eucharistic-books:entity:nd-hren-readings"
+certainty = "sourced"
+scope = "The Slovene wording of the Epistles and Gospels of the Mass."
+basis = "Breznik compared the texts and found that about nine tenths of Hren’s wording is Dalmatin’s."
+limitations = "Hren had the text corrected by the Latin Bible. The books were not opened here."
+evidence = [
+  { source_id = "rel-breznik-1917", locus = "pp. 383–388" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "nd-mass-song-to-hungary"
+kind = "borrowing"
+label = "A German Mass song is sung in Hungarian"
+from = "eucharistic-books:entity:nd-mass-song-german"
+to = "eucharistic-books:entity:nd-mass-song-hungarian"
+certainty = "sourced"
+scope = "A song with verses for each part of the Mass."
+basis = "Watzatka reports the Hungarian translation from 1734 and its full text in a Jesuit booklet of Kolozsvár of 1749."
+limitations = "From which German print the translation was made is not said."
+evidence = [
+  { source_id = "rel-watzatka-2015", locus = "p. 296" },
 ]
 comparison_ids = []
 git_ancestry = false

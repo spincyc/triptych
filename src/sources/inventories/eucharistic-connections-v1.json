@@ -679,6 +679,28 @@
       "certainty": "The first link is a patriarch’s guess. The second is only that the words are the same.",
       "what_would_change_our_mind": "Manuscripts that have the words before the 8th century, or an account by Patriarch Rahmani of their source.",
       "note": "Eight centuries between Dionysius bar Salibi and 1922 were not followed."
+    },
+    {
+      "id": "chain-nd-bond-of-peace-north",
+      "title": "“Have the bond of peace” from Kraków to Norway",
+      "one_sentence": "The printed Missals of Kraków (1484), Strängnäs in Sweden (1487) and Nidaros in Norway (1519) have the same words at the kiss of peace.",
+      "links": [
+        "nd-peace-krakow-strangnas",
+        "nd-peace-strangnas-nidaros"
+      ],
+      "certainty": "The words were read in all three books or in a transcription. Which church had them from which is not known.",
+      "what_would_change_our_mind": "An older book from which the northern churches could have taken the words.",
+      "note": "The order of the names is that of the printing years and not a path."
+    },
+    {
+      "id": "chain-nd-readings-from-split",
+      "title": "Croatian readings from Split to Bosnia",
+      "one_sentence": "The Epistles and Gospels printed for Dalmatia in 1495 were reworked for the Catholics of Bosnia in 1613.",
+      "links": [
+        "nd-bernardin-to-bandulavic"
+      ],
+      "certainty": "Shown by a scholar who compared the books.",
+      "what_would_change_our_mind": "A manuscript from Bosnia that has the wording of 1613 without the print of Split."
     }
   ],
   "parallels": [
@@ -2650,6 +2672,41 @@
           "english": "you alone are most high, crowning Mary"
         }
       ]
+    },
+    {
+      "id": "par-nd-bond-of-peace",
+      "title": "The words at the kiss of peace in Strängnäs and Nidaros",
+      "relationship_ids": [
+        "nd-peace-strangnas-nidaros"
+      ],
+      "witnesses": [
+        {
+          "key": "strangnas",
+          "label": "Missal of Strängnäs, 1487",
+          "language": "la",
+          "locus": "image 253",
+          "source_id": "rel-strangnas-1487-book",
+          "read_from": "page image"
+        },
+        {
+          "key": "nidaros",
+          "label": "Missal of Nidaros, 1519",
+          "language": "la",
+          "locus": "pp. 378–379",
+          "source_id": "rel-nidrosiense-1519-text",
+          "read_from": "edited transcription"
+        }
+      ],
+      "rows": [
+        {
+          "text": {
+            "strangnas": "Habete vinculum pacis et caritatis inter vos: ut apti sitis sacrosanctis misterijs dei",
+            "nidaros": "Habete vinculum pacis et charitatis, vt apti sitis misterijs sacrosanctis"
+          },
+          "english": "Have the bond of peace and love (Strängnäs: among you), that you may be fit for the most holy mysteries (Strängnäs: of God)."
+        }
+      ],
+      "note": "In both books “Pax tecum” comes just before."
     }
   ],
   "families": [
