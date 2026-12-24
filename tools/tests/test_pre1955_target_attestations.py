@@ -27,6 +27,7 @@ from test_pre1955_target_overrides import dump
 
 BATCH = "sundays-and-feasts-of-the-lord"
 MASSES = ["epiphany-3", "lent-3"]
+PRAYERS = ("Collect", "Secret", "Postcommunion")
 PAGE, SCAN, SPOTS = "page-images-read", "typeset-and-scan-text", "typeset-and-scan-text-spots-read"
 
 
@@ -53,11 +54,19 @@ class AttestationTests(unittest.TestCase):
         self.doc = copy.deepcopy(self.document)
         self.data = copy.deepcopy({key: value for key, value in self.real.items()
                                    if key not in ("entries", "unresolved")})
+        rows = [dict(row) for row in copy.deepcopy(self.real["entries"]) if row["mass"] in MASSES]
+        # The prayers alone; the chants of these Masses stand unresolved here.
+        chants = [{**{field: row[field] for field in (*attested.COORDINATE, "base_text_sha256")},
+                   "reason": "not-collated", "detail": "Fixture."}
+                  for row in rows if row["proper"] not in PRAYERS]
         self.data.update(masses=list(MASSES), batch="fixture",
-                         entries=[dict(row) for row in copy.deepcopy(self.real["entries"])
-                                  if row["mass"] in MASSES],
+                         entries=[row for row in rows if row["proper"] in PRAYERS],
                          unresolved=[dict(row) for row in copy.deepcopy(self.real["unresolved"])
-                                     if row["mass"] in MASSES])
+                                     if row["mass"] in MASSES] + chants)
+        for side in ("witness", "control"):
+            passages = self.data[side]["passages"]
+            self.data[side]["passages"] = {"page_images": passages["page_images"]}
+        self.data.pop("second_control", None)
         self.lines = [self.real_lines[row["line"] - 1] for row in self.data["entries"]]
         for number, row in enumerate(self.data["entries"], start=1):
             row["line"] = number

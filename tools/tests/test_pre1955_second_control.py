@@ -19,7 +19,6 @@ import test_pre1955_target_attestations as base
 LATER, THREE = "page-images-read-schott-1929", "page-images-read-three-printings"
 EDITION, ARTIFACT, PASSAGE = "edition.fixture.later", "artifact.fixture.later", "passage.fixture.later"
 PLACE = "printed p. [269], PDF p. 1483, left column"
-PRAYERS = ("Collect", "Secret", "Postcommunion")
 
 
 class SecondControlTests(unittest.TestCase):
@@ -29,20 +28,6 @@ class SecondControlTests(unittest.TestCase):
 
     def setUp(self):
         base.AttestationTests.setUp(self)
-        # The prayers alone; the chants of these Masses stand unresolved here.
-        rows = self.data["entries"]
-        self.lines = [line for line, row in zip(self.lines, rows) if row["proper"] in PRAYERS]
-        self.data["unresolved"] += [
-            {**{key: row[key] for key in (*attested.COORDINATE, "base_text_sha256")},
-             "reason": "not-collated", "detail": "Fixture."}
-            for row in rows if row["proper"] not in PRAYERS]
-        self.data["entries"] = [row for row in rows if row["proper"] in PRAYERS]
-        for number, row in enumerate(self.data["entries"], start=1):
-            row["line"] = number
-        self.receipt["page_reads"] = [attested.row_name(row) for row in self.data["entries"]]
-        for side in ("witness", "control"):
-            table = self.data[side]["passages"]
-            self.data[side]["passages"] = {"page_images": table["page_images"]}
         self.extract = [self.lines[0], self.lines[1]]
         self.artifact = {"rights_status": "public-domain", "storage": "tracked"}
         self.passage = {"states": ["cataloged", "acquired", "inspected", "verified"],

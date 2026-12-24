@@ -71,7 +71,7 @@ masses = [
   "christ-the-king",
   "last-sunday-after-pentecost",
 ]
-evidence_sha256 = "d3d056d5d5710da2f571f938fe2572f9ca0d7fd8e14b7e43f66dfa52881e240d"
+evidence_sha256 = "ca2634bf1829c1367cde50906a96a53352c3c58cb740fa6a75e51aa61e13fbdc"
 transformations = [
   "join printed line wraps",
   "regularize initials",
@@ -83,7 +83,7 @@ transformations = [
 
 [body]
 passage_id = "passage.triptych.pre-1955-sundays-and-feasts-of-the-lord-latin-projection.editorial-projection-2026-12-23.all-prayers"
-artifact_id = "artifact.triptych.pre-1955-sundays-and-feasts-of-the-lord-latin-projection.editorial-projection-2026-12-23.prayers-7502410f"
+artifact_id = "artifact.triptych.pre-1955-sundays-and-feasts-of-the-lord-latin-projection.editorial-projection-2026-12-23.prayers-680fcee5"
 
 [witness]
 edition_id = "edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920"
@@ -108,7 +108,7 @@ text_layers = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-qu
 [second_control]
 edition_id = "edition.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929"
 artifact_id = "artifact.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.pre-1955-latin-20261223"
-artifact_sha256 = "ea5512de9ff8c1cac7b40165a0c881e87191fecbc066566ae8b0d4d675f9e7c2"
+artifact_sha256 = "7c485f72b85dd2b863f642edb82de81f396ced84d87d9920033ff93f013feeaf"
 label = "Schott, Das vollständige Römische Meßbuch, second revised edition, Herder 1929"
 
 [second_control.passages]
@@ -116,7 +116,7 @@ page_images = "passage.anselm-schott.das-vollstandige-romische-messbuch.herder-s
 
 [review]
 path = "src/sources/inventories/reviews/pre-1955-attestations-sundays-and-feasts-of-the-lord-review-v1.toml"
-sha256 = "73ed912dce9f6e55c9c6613daf1806e57e2963e4debdfb068fd1facca3d20757"
+sha256 = "4db230dfab64165d284d0f8160a29efdfce513d914102a796a52c6b92652ccd8"
 
 [[entries]]
 mass = "octava-nativitatis-domini"
@@ -8946,7 +8946,7 @@ inherited_conclusion = ""
 note = "The feast dates from 1925."
 second_control_line = 12
 
-[[unresolved]]
+[[entries]]
 mass = "exaltatione-s-crucis"
 form_id = "main"
 proper = "Offertory"
@@ -8954,8 +8954,16 @@ course = ""
 cycle = ""
 occurrence = 1
 base_text_sha256 = "18060fef847e0615136dba2a6e73b16797e3b944665c4e1475dc8643be33fa79"
-reason = "different-words"
-detail = "Bonn (PDF p. 881) and the 1929 Schott missal (PDF p. 1118) print «ab ómnibus insídiis», as the 1962 text does; the 1922 Tours missal prints «ab insídiis». Two printings agree, so the inherited words stand. The row is held back only because the publication check of the 1962 text (method english-completion-20261029-finite-latin-v1) claims this place in every calendar."
+text_sha256 = "94ea9b13c756331b203e6a1f975916203446036b215e1d9637ead257a9462ccb"
+line = 528
+evidence = "page-images-read-three-printings"
+witness_place = "printed p. 776, PDF p. 880, right column, continuing on PDF p. 881"
+control_place = "printed p. 714, PDF p. 828, left column"
+second_control_place = "printed p. 1048, PDF p. 1118, left column"
+conclusion = ""
+inherited_conclusion = ""
+readings = { witness = "ab ómnibus insídiis", control = "Crucis, ab insídiis", second_control = "ab ómnibus insídiis" }
+second_control_line = 15
 
 [[unresolved]]
 mass = "advent-1"
