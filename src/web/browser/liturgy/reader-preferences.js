@@ -14,10 +14,10 @@
 'use strict';
 
 (function (root, factory) {
-  const api = factory();
+  const api = factory(root);
   if (typeof module === 'object' && module && module.exports) module.exports = api;
   else root.TriptychReaderPreferences = api;
-}(typeof globalThis !== 'undefined' ? globalThis : this, function () {
+}(typeof globalThis !== 'undefined' ? globalThis : this, function (root) {
   const KEY = 'triptych:liturgy:preferences:v1';
   const LEGACY_KEY = 'triptych:liturgy:propers';
   const SOURCE_LANGUAGE = 'la';
@@ -94,8 +94,8 @@
   }
 
   // Read before a controller completes the address: did the reader come with a missal?
-  const cameWithMissal = typeof window === 'object' && Boolean(window.location) &&
-    new URLSearchParams(window.location.hash.replace(/^#/, '')).has('missal');
+  const cameWithMissal = Boolean(root.location && root.location.hash) &&
+    new URLSearchParams(root.location.hash.replace(/^#/, '')).has('missal');
 
   /**
    * What a reader on a first visit has not been asked: nothing in this browser

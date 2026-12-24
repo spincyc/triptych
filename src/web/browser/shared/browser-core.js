@@ -1914,9 +1914,6 @@ window.Triptych = (function () {
     'De S. Maria': 'of Our Lady', 'S. Telesphori': 'of Saint Telesphorus'
   });
 
-  /* The only names of parts that the older Missals' records keep in Latin. */
-  const ENGLISH_MASS_PARTS = Object.freeze({ 'Oratio super populum': 'Prayer over the People', 'Oratio': 'Prayer' });
-
   function massPartName(label, language) {
     // The sentence under such a heading says that the text is open.
     label = label && label.replace(/ — appointment not established$/, '');
@@ -1924,7 +1921,9 @@ window.Triptych = (function () {
     if (told && Object.hasOwn(PART_QUALIFIERS, told[1])) {
       return label.slice(0, told.index) + ' (' + PART_QUALIFIERS[told[1]] + ')';
     }
-    if (language === 'en' && Object.hasOwn(ENGLISH_MASS_PARTS, label || '')) return ENGLISH_MASS_PARTS[label];
+    // The two names of parts that the older Missals' records keep in Latin.
+    if (language === 'en' && label === 'Oratio super populum') return 'Prayer over the People';
+    if (language === 'en' && label === 'Oratio') return 'Prayer';
     if (language !== 'es' || !label) return label;
     if (/^Eucharistic Prayer [IV]+\b/.test(label)) return label.replace('Eucharistic Prayer', 'Plegaria eucarística');
     if (label.startsWith('Private preparation — ')) return label.replace('Private preparation', 'Preparación privada');
