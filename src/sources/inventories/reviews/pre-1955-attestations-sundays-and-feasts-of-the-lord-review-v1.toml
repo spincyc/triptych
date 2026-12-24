@@ -3,8 +3,8 @@ batch = "sundays-and-feasts-of-the-lord"
 disposition = "accepted"
 independent = true
 reviewer = "Three independent Claude reading agents, one of them for the chants, page-image review on 23 December 2026. The collating agent prepared the crops and did not take part in the reading, except where the method says so."
-method = "Every prayer was compared word by word, with its printed conclusion, against a crop of its Bonn page and a crop of its 1922 page. Fifteen of the 193 texts handed to the readers had been altered on purpose; the readers reported all fifteen. Every other difference they reported is a correction stated in its row, or a prayer left unresolved: five that the 1922 missal lacks, and the Collect of the Fourth Sunday of Advent, which an earlier review withheld. Chants. The typeset Bonn text of every Introit, Gradual, Tract, Alleluia, Sequence, Offertory and Communion was compared by script with the inherited words and with two machine readings of its place in the 1922 scan. Every word that neither reading had, and every word that corrects a Bonn misprint, was shown on 318 numbered crops of the 1922 page to an independent agent, who transcribed them without seeing any expected text; the transcription was then compared by script. The collating agent read on the page the words that a crop had cut in two or missed. Fifteen chants were transcribed in full, by the same independent agent, from both page images: twelve drawn at random (Python random.Random(20261231)), the two whose words differ from 1962, and the Introit of Passion Sunday, where 1922 has a shorter repeat. The sample found no wrong word. The other chants were not read in full by anyone. The 1929 Schott missal is a second control for the rows whose class names it: Masses later than the 1922 printing, and places where that printing and Bonn differ. Each such text was read in full on the page images by an independent reading agent, which transcribed every printing blind, and then by the collator. Where three printings were read, the text follows the two that agree."
-entries_sha256 = "211ddbbf93d904ed43d7a0488458f70012814d64e336be47bd21d2ffc4e8b157"
+method = "Every prayer was compared word by word, with its printed conclusion, against a crop of its Bonn page and a crop of its 1922 page. Fifteen of the 193 texts handed to the readers had been altered on purpose; the readers reported all fifteen. Every other difference they reported is a correction stated in its row, or a prayer left unresolved: five that the 1922 missal lacks, and the Collect of the Fourth Sunday of Advent, which an earlier review withheld. Chants. The typeset Bonn text of every Introit, Gradual, Tract, Alleluia, Sequence, Offertory and Communion was compared by script with the inherited words and with two machine readings of its place in the 1922 scan. Every word that neither reading had, and every word that corrects a Bonn misprint, was shown on 318 numbered crops of the 1922 page to an independent agent, who transcribed them without seeing any expected text; the transcription was then compared by script. The collating agent read on the page the words that a crop had cut in two or missed. Fifteen chants were transcribed in full, by the same independent agent, from both page images: twelve drawn at random (Python random.Random(20261231)), the two whose words differ from 1962, and the Introit of Passion Sunday, where 1922 has a shorter repeat. The sample found no wrong word. The other chants were not read in full by anyone. The 1929 Schott missal is a second control for the rows whose class names it: Masses later than the 1922 printing, and places where that printing and Bonn differ. Each such text was read in full on the page images by an independent reading agent, which transcribed every printing blind, and then by the collator. Where three printings were read, the text follows the two that agree. The five readings that this batch had left aside as not collated were added on 23 December 2026. The collating agent alone read them in full on both page images; no independent reader has seen them."
+entries_sha256 = "db83f28019cec3fa2e9c902ea1f7d6f415bc87aea2f4886603ddf3b37850f7c8"
 page_reads = [
   "octava-nativitatis-domini|main|Collect|||1",
   "octava-nativitatis-domini|main|Secret|||1",
@@ -193,13 +193,18 @@ page_reads = [
   "last-sunday-after-pentecost|main|Collect|||1",
   "last-sunday-after-pentecost|main|Secret|||1",
   "last-sunday-after-pentecost|main|Postcommunion|||1",
+  "pentecost|main|Lesson|||1",
+  "pentecost|main|Gospel|||1",
   "epiphania-domini|main|Introit|||1",
   "epiphania-domini|main|Alleluia|||1",
   "vigil-nativity-lord|main|Gradual|||1",
   "nativitate-domini-octave|night|Introit|||1",
+  "advent-1|main|Epistle|||1",
   "advent-4|main|Introit|||1",
   "advent-4|main|Communion|||1",
+  "epiphany-2|main|Epistle|||1",
   "epiphany-3|main|Communion|||1",
+  "epiphany-3|main|Epistle|||1",
   "lent-3|main|Introit|||1",
   "lent-4|main|Introit|||1",
   "lent-4|main|Gradual|||1",
