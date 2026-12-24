@@ -47,7 +47,7 @@ same-edition owner. All Souls requires one complete adopted expansion; mixed or
 partial shapes fail closed. Other postconciliar families require an explicit
 registry resolver rather than a grammar-only pass.
 
-### Current source and reader path: version 24
+### Current source and reader path: version 25
 
 Version 24 runs nothing that covers the repository until the study, its concise
 companion and its homily have all passed cold review. Before then every check
@@ -60,12 +60,16 @@ and gigabytes of memory, and again whenever a review sent work back to research.
 | --- | --- |
 | Before the homily is accepted | This leaf's records, bindings, dispositions and preflights; one whole-library `tools/source-library validate` at the end of source registration; the trial web conversion before study review |
 | `artifact-gates`, after it is accepted | The strict source projection, once |
-| Once per push, for every accepted guide it carries | The inventory refreshes, `tools/browser-products record` and `check`, `make check-sources`, and the deployment gates in `AGENTS.md` |
+| Once per push, for every accepted guide it carries | The inventory refreshes, `make prepare-browser-data`, `make check-sources`, and the deployment gates in `AGENTS.md` |
 
 The trial conversion stays early because it judges the writing: it takes half a
 minute, and a study the converter refuses would otherwise pass three reviews
 first. The operator owes the last row and may hold several accepted guides for
 it. A v23 run cannot continue under v24; finish it on its own branch.
+
+Version 25 only corrects the installer's wording: the browser data comes from
+the Make targets that replaced `tools/browser-products`. No stage, check or
+route differs from version 24, and a v24 run finishes on its own branch.
 
 Version 23 narrows `research-review` and `web-review` seals to
 `proper-study-v6` (leaf-local evidence, cited chronology sources, admitted

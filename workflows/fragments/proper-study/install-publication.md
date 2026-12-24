@@ -36,11 +36,11 @@ to absent PDFs.
 
 Once all three output declarations and release decisions exist, run
 `tools/tpt web-edition check --leaf {provider}/{proper}`. Do not build the
-browser products, the site or a release here. They cover the whole repository,
-and the push that publishes this guide builds them once for every guide it
-carries: `tools/browser-products record` and `check` under
-`guidance/web-data.md`, `make check-sources`, then the deployment gates in
-`AGENTS.md`. Say in your result that they are owed. Ordinary leaf
+browser data, the site or a release here. They cover the whole repository, and
+the push that publishes this guide builds them once for every guide it carries:
+`make prepare-browser-data` under `guidance/web-data.md`, `make check-sources`,
+then the deployment gates in `AGENTS.md`. Say in your result that they are
+owed. Ordinary leaf
 publications do not rewrite `release/public-alpha.json` or its rights record.
 Record completed source and web reviews and publication facts in the production
 audit using actual engine results and receipts, never invented acceptance.
