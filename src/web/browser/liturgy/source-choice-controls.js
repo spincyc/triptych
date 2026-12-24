@@ -531,8 +531,8 @@
     function addSource(parent, mass, form, qualification, groupId) {
       const value = [groupId, mass.key, form.id].join('/');
       if (options.has(value)) return;
-      options.set(value, {mass: mass.key, form: form.id, label: form.name, qualification: qualification});
-      appendOption(parent, form.name, value);
+      options.set(value, {mass: mass.key, form: form.id, label: formName(form), qualification: qualification});
+      appendOption(parent, formName(form), value);
     }
     function initialize() {
       if (!control.open || picker.options.length) return;
@@ -797,8 +797,11 @@
     return { label: full, shortLabel: shortLabel, original: null };
   }
 
+  /** A form's name as a reader says it: which witness attests it stands with its sources. */
+  function formName(form) { return (form.name || form.id).replace(/ \(2002 witness\)$/, ''); }
+
   function dayFormLabel(form) {
-    const name = form.name || form.id;
+    const name = formName(form);
     if (formGlosses.has(name)) return formGlosses.get(name) + ' · ' + name;
     return form.celebrated && form.celebrated.when === 'evening-before'
       ? name + ' (preceding evening)' : name;
