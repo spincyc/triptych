@@ -1163,30 +1163,12 @@ class EnglishCoverageTests(unittest.TestCase):
             self.assertCountEqual([(r["mass"], r["form_id"], r["proper"], r["cycle"], r["occurrence"])
                                    for r in bound], attested, record["id"])
             expected += bound
-        self.assertEqual(
-            {
-                (
-                    row["mass"],
-                    row["form_id"],
-                    row["proper"],
-                    row["cycle"],
-                    row["occurrence"],
-                )
-                for row in rows
-            },
-            {
-                (
-                    row["mass"],
-                    row["form_id"],
-                    row["proper"],
-                    row["cycle"],
-                    row["occurrence"],
-                )
-                for row in expected
-            },
+        # Later carriers bind many more; the loader checks each of those itself.
+        identity = propers.translation_record_identity
+        self.assertLessEqual({identity(row) for row in expected}, {identity(row) for row in rows},
             "every Cummiskey positive, checked Lasance Advent body and selected Phase3/Phase4/Phase5 owner must have a publication binding",
         )
-        for row in rows:
+        for row in expected:
             with self.subTest(
                 mass=row.get("mass"),
                 form_id=row.get("form_id"),
@@ -1580,6 +1562,18 @@ class FindingAidCoverageTests(unittest.TestCase):
             "chrism-mass", "s-ioseph-opificis-sponsi-beatae-mariae", "beatae-mariae-virginis-reginae",
             "s-gregorii-barbadici-episcopi-confessoris", "s-laurentii-brundusio-confessoris-ecclesiae-doctoris",
             "s-antonii-mariae-claret-episcopi-confessoris", "s-pii-x-papae-confessoris",
+            # Masses and sets of prayers that only the 1962 book prints so.
+            "absolution-body-absent", "absolution-body-present", "prayers-abbess-blessing",
+            "prayers-abbot-blessing", "prayers-bishop",
+            "prayers-bishop-consecration-easter-pentecost",
+            "prayers-bishop-consecration-easter-pentecost-several",
+            "prayers-bishop-consecration-several", "prayers-captives",
+            "prayers-cemetery-blessing", "prayers-reconciliation", "prayers-rulers",
+            "prayers-virgin-blessing", "prayers-virgins-blessing",
+            "requiem-anniversary-several", "requiem-bishops-priests",
+            "votive-ecclesiastical-perseverance", "votive-ecclesiastical-vocations",
+            "votive-religious-profession-men", "votive-religious-profession-women",
+            "votive-religious-vocations", "votive-sacred-heart", "votive-sick-dying-several",
         }
         raw = propers.load_calendar(calendars, "roman-pre-1955", effective=False)
         departures = {mass["key"]: mass["departure"] for _, mass in propers.masses_of(raw)}
@@ -1592,8 +1586,8 @@ class FindingAidCoverageTests(unittest.TestCase):
         self.assertEqual(departures["litania-maior"], "renamed")
         self.assertEqual(recension["effective_celebrations"],
                          rows["roman-1962"]["effective_celebrations"] + len(restored) - len(absent) - 1)
-        self.assertEqual(rows["roman-1962"]["effective_celebrations"], 493)
-        self.assertEqual(rows["postconciliar"]["effective_celebrations"], 619)
+        self.assertEqual(rows["roman-1962"]["effective_celebrations"], 607)
+        self.assertEqual(rows["postconciliar"]["effective_celebrations"], 628)
         self.assertLess(
             recension["represented_proper_records"],
             recension["resolved_proper_occurrences"],

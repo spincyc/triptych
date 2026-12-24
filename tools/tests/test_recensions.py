@@ -28,6 +28,7 @@ from __future__ import annotations
 
 import sys
 import textwrap
+import tomllib
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory

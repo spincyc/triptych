@@ -115,10 +115,10 @@ RECEIVED_ENGLISH = {
     ("comm-s-sabinae-martyris", "main", "Collect", "all", 1): "lefebvre-1925",  # extra4
     ("comm-ss-symphorosae-septem-eius-filiorum", "main", "Collect", "all", 1): "lefebvre-1925",  # extra4
     ("comm-ss-symphorosae-septem-eius-filiorum", "main", "Postcommunion", "all", 1): "lefebvre-1925",  # next17
-    ("commemoratione-omnium-fidelium-defunctorum", "second", "Collect", "all", 1): "lasance-1945",  # core193
+    ("commemoratione-omnium-fidelium-defunctorum", "second", "Collect", "all", 1): "lefebvre-1925",  # the plural form, "servants and handmaids"
     ("commemoratione-omnium-fidelium-defunctorum", "second", "Secret", "all", 1): "lefebvre-1925",  # lefebvre8
-    ("commemoratione-omnium-fidelium-defunctorum", "second", "Postcommunion", "all", 1): "lasance-1945",  # core193
-    ("commemoratione-omnium-fidelium-defunctorum", "third", "Collect", "all", 1): "lasance-1945",  # core193
+    ("commemoratione-omnium-fidelium-defunctorum", "second", "Postcommunion", "all", 1): "lefebvre-1925",  # the plural form, "servants and handmaids"
+    ("commemoratione-omnium-fidelium-defunctorum", "third", "Collect", "all", 1): "lefebvre-1925",
     ("commemoratione-omnium-fidelium-defunctorum", "third", "Secret", "all", 1): "lefebvre-1925",  # lefebvre8
     ("commemoratione-omnium-fidelium-defunctorum", "third", "Postcommunion", "all", 1): "lefebvre-1925",  # lefebvre8
     ("commune-dedicationis-ecclesiae", "main", "Gradual", "all", 1): "lasance-1945",  # core39
