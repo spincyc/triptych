@@ -122,7 +122,7 @@ class PostconciliarOrdinaryDivergenceRecoveryTests(unittest.TestCase):
         self.assertEqual(invitation["speaker"], "deacon-or-priest")
         self.assertEqual(invitation["english_turns"],
                          [{"key": "invitation", "seq": [1], "speaker": "deacon-or-priest"}])
-        self.assertIn("separate source response is omitted", invitation["latin"]["reading_note"])
+        self.assertIn("without its answer", invitation["latin"]["reading_note"])
         self.assertIn("Not approved", invitation["english"]["reading_note"])
         self.assertEqual(invitation["latin"]["target_wording"], "word-exact")
         self.assertEqual(invitation["absent_english"], "approved-english-publication-restriction")

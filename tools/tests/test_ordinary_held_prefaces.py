@@ -129,9 +129,13 @@ class HeldPrefaceExtents(unittest.TestCase):
         uncollated = [element['key'] for element in self.elements.values()
                       for row in element['translations'] or []
                       if row['lang'] == 'la' and row.get('collation') == 'uncollated']
-        self.assertEqual(uncollated, ['praeparatio/gloria-in-excelsis-heading',
-                                     'conclusio/dominus-vobiscum-ante-postcommunionem'])
-        greeting = self.elements[uncollated[-1]]
+        # The Missal does not print the prayers after Low Mass; 1925 gives them.
+        after_mass = [key for key in uncollated if key.startswith('preces-post-missam/')]
+        self.assertEqual(len(after_mass), 6)
+        self.assertEqual([key for key in uncollated if key not in after_mass],
+                         ['praeparatio/gloria-in-excelsis-heading', 'oblatio/deo-gratias-post-epistolam',
+                          'conclusio/dominus-vobiscum-ante-postcommunionem'])
+        greeting = self.elements['conclusio/dominus-vobiscum-ante-postcommunionem']
         for row in greeting['translations']:
             self.assertNotIn('target_wording', row)
             self.assertTrue(all(turn['dialogue_role'] is None for turn in row['turns']))
@@ -153,7 +157,7 @@ class HeldPrefaceExtents(unittest.TestCase):
         english = self.translation('praefatio-missa-chrismatis', 'en')
         self.assertEqual(english['relation'], 'own')
         self.assertNotIn('target_wording', english)
-        self.assertIn('Triptych study translation', english['reading_note'])
+        self.assertIn('Our own study translation', english['reading_note'])
         self.assertIn('not for recitation', english['reading_note'])
 
 

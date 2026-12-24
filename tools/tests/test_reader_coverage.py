@@ -331,7 +331,9 @@ class ReaderCoverageTests(unittest.TestCase):
             self.assertTrue(any("gk5.htm#ec" in url for url in actual["proper"]))
         friday = node(op="ordinary-links", structure=structure, ordinary=ordinary,
                       key="good-friday", option="ep-ii")
-        self.assertEqual(friday["ordinary"], [])
+        # Good Friday has an order of its own, and no Eucharistic Prayer in it.
+        self.assertTrue(friday["ordinary"])
+        self.assertFalse([url for url in friday["ordinary"] if "/EP" in url])
         self.assertTrue(any("gle.htm#hk" in url for url in friday["proper"]))
 
     def test_both_entrances_offer_union_of_disjoint_partial_witnesses(self):
@@ -399,7 +401,11 @@ class ReaderCoverageTests(unittest.TestCase):
         selected = result["result"]["events"][0]["selected"]
         self.assertEqual(selected["kind"], "composed")
         self.assertEqual(selected["availability"], "held")
-        self.assertEqual(selected["text"], node(op="oration", proper=mixed, witness=witness)["text"])
+        printed = node(op="oration", proper=mixed, witness=witness)["text"]
+        # The reader writes out what the book shortens: its "Ps." and "Glory".
+        opening, psalm = printed.split(" Ps. ")
+        self.assertTrue(selected["text"].startswith(opening), selected["text"])
+        self.assertIn(psalm.split(" V. ")[0].rsplit(". ", 1)[0], selected["text"])
         self.assertEqual(selected["scriptureComponents"]["references"],
                          [row["ref"] for row in mixed["citations"]])
         self.assertEqual(result["report"]["languages"][1]["available"], 1)

@@ -3894,6 +3894,14 @@ def valid_titles(value: object) -> bool:
             and all(line(text) for text in note.values()))
 
 
+def valid_reader_notes(value: object) -> bool:
+    """Plain sentences about a Mass, each with its place in a book; `_calendars.reader_notes` owns them."""
+    return (isinstance(value, list) and bool(value)
+            and all(isinstance(note, dict) and set(note) == {"words", "locus"}
+                    and all(isinstance(text, str) and " ".join(text.split()) == text and 0 < len(text) <= 600
+                            for text in note.values()) for note in value))
+
+
 def validate_proper_search_payload(payload: object, label: str, calendar: str) -> None:
     """Admit only a text-free, edition-qualified Proper discovery projection."""
     def fail(location: str, reason: str) -> None:
@@ -4236,7 +4244,7 @@ def _validate_proper_read_calendar(
     expected_preceding = {}
     reader_mass_keys = {mass.get("key") for mass in masses
                         if isinstance(mass, dict) and isinstance(mass.get("key"), str)}
-    if calendar == "roman-pre-1955":
+    if calendar in {"roman-1962", "roman-pre-1955"}:
         import _calendars
         sources = ROOT / "src/sources/calendars"
         if (sources / calendar / "propers.yaml").is_file():
@@ -4307,6 +4315,16 @@ def _validate_proper_read_calendar(
     # Group references to the monolith by bucket. The duplicate Mass bodies
     # in a pack live only until its final envelope has been checked.
     pack_members = defaultdict(dict)
+    if packed_mode:
+        # Every bucket is a file, so an unknown Mass is never a missing one;
+        # a bucket without a Mass must be empty.
+        from _gzip_packs import bucket_name_at
+        for index in range(packed_mass_descriptor["buckets"]):
+            pack_relative = (f"{packed_mass_descriptor['prefix']}"
+                             f"{bucket_name_at(index, packed_mass_descriptor['buckets'])}"
+                             f"{packed_mass_descriptor['suffix']}")
+            expected_paths.add(pack_relative)
+            pack_members[pack_relative] = {}
     seen_keys = set()
     for ordinal, (mass, descriptor) in enumerate(zip(masses, descriptors)):
         common_mass_fields = {
@@ -4317,11 +4335,11 @@ def _validate_proper_read_calendar(
                                 "listing", "titles"}
         if calendar == "postconciliar":
             optional_mass_fields.update({"proper_source_paths", "memorial_prayer_sources", "memorial_readings",
-                                         "january_prayer_sources"})
+                                         "january_prayer_sources", "reader_notes"})
         if calendar in {"postconciliar", "roman-1962", "roman-pre-1955"}:
             optional_mass_fields.add("missal_witness_links")
         if calendar == "roman-1962":
-            optional_mass_fields.add("off_date_chants")
+            optional_mass_fields.update({"off_date_chants", "preceding_service"})
         if calendar == "roman-pre-1955":
             optional_mass_fields.update({"recension", "preceding_service"})
         if (not isinstance(mass, dict)
@@ -4332,6 +4350,8 @@ def _validate_proper_read_calendar(
             fail(f"source Mass {ordinal} has an invalid formulary-list presentation")
         if "titles" in mass and not valid_titles(mass["titles"]):
             fail(f"source Mass {ordinal} has invalid titles")
+        if "reader_notes" in mass and not valid_reader_notes(mass["reader_notes"]):
+            fail(f"source Mass {ordinal} has invalid reader notes")
         key = mass.get("key")
         if (not isinstance(key, str)
                 or re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", key) is None
@@ -4368,7 +4388,6 @@ def _validate_proper_read_calendar(
         if packed_mode:
             bucket = bucket_name(key, packed_mass_descriptor["buckets"])
             pack_relative = f"{packed_mass_descriptor['prefix']}{bucket}{packed_mass_descriptor['suffix']}"
-            expected_paths.add(pack_relative)
             pack_members[pack_relative][key] = mass
         else:
             relative = f"{mass_prefix}{key}.json"

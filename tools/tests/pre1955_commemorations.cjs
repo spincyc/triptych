@@ -20,7 +20,7 @@ const mass = (key, prayers) => ({key, sourcePaths: [], rows: Object.entries(pray
   ({sourceIndex: index, proper: {name, text}}))});
 const plan = (main, others, more = {}) => {
   const keys = others.map(one => one.key);
-  return seating.orationPlan(main.rows, {
+  return seating.orationPlan(more.rows || main.rows, {
     active: true, calendar: edition, mainKey: more.mainKey || main.key, date: '2026-08-17', facts: {},
     owners: [main, ...others, ...(more.owners || [])],
     series: [main.key, ...keys].map((key, index) => ({source_key: key, of_name: key, position: index + 1,
@@ -74,7 +74,7 @@ const octave = mass('octave', {Collect: 'seven', Secret: 'eight', Postcommunion:
 }
 // The Mass of a commemorated feria commemorates the feast; another Mass has none.
 {
-  const context = {mainKey: 'octave'};
+  const context = {mainKey: 'octave', rows: octave.rows};
   const placed = plan(feast, [saint, octave], context);
   assert.deepEqual(placed[0].groups.map(one => one.members[0].key), ['feast', 'saint']);
   assert.deepEqual(plan(feast, [saint], {mainKey: 'votive'}), []);

@@ -189,7 +189,7 @@ class PostconciliarContentIntegrityTest(unittest.TestCase):
             )
         )
         carried_rules = {
-            row["id"]: re.compile(row["key_matches"])
+            row["id"]: re.compile(row.get("key_matches") or "|".join(map(re.escape, row["keys"])))
             for row in rubrics["assignment"]
             if "weekday" in str(row.get("id") or "")
             and str(row.get("id") or "").endswith("-carried")
@@ -1189,10 +1189,14 @@ process.stdout.write(JSON.stringify(results));
         for section in self.ordinary.get("sections") or []:
             holders = [section, *(section.get("elements") or [])]
             for holder in holders:
-                for side in ("english", "latin"):
+                for side in ("english", "latin", "spanish"):
                     reason = holder.get(f"absent_{side}")
                     if reason:
                         referenced.add(str(reason))
+
+        for frame in self.ordinary.get("special_mass_frames") or []:
+            for part in frame.get("parts") or []:
+                referenced |= {str(part[key]) for key in part if key.startswith("absent_")}
 
         self.assertEqual(referenced, set(declared))
 

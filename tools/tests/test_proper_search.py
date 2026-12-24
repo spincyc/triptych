@@ -54,7 +54,7 @@ class ProperSearchTests(unittest.TestCase):
                 "commemoratione-omnium-fidelium-defunctorum"]
         self.assertEqual([row["form_id"] for row in rows], ["first", "second", "third"])
         self.assertEqual([row["coverage"]["languages"][1]["occurrences"] for row in rows],
-                         [6, 6, 6])
+                         [9, 9, 9])
         self.assertTrue(all(row["fixed_date"] == "11-02" for row in rows))
         self.assertTrue(all(row["form_name"] for row in rows))
         self.assertEqual(len({(row["key"], row["form_id"]) for row in

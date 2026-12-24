@@ -36,6 +36,8 @@ class OlderCommemorations(unittest.TestCase):
         named |= {seasonal["dead"]["source_key"], *seasonal["our_lady_and_all_saints"]["masses"]}
         for prayer in seasonal["prayers"].values():
             named |= {one["source_key"] for one in (prayer, prayer.get("or") or {}) if "source_key" in one}
+        for mass, names in cls.document["orations"]["placed_commemorations"]["printed"]["masses"].items():
+            named |= {mass, *names}
         cls.masses = {key: {} for key in named}
         cls.bases = {basis["id"]: index for index, basis in enumerate(cls.document["bases"])}
 

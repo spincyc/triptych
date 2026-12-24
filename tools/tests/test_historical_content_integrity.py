@@ -12,9 +12,11 @@ from __future__ import annotations
 
 import copy
 import json
+import re
 import subprocess
 import sys
 import tomllib
+import unicodedata
 import unittest
 from importlib.machinery import SourceFileLoader
 from importlib.util import module_from_spec, spec_from_loader
@@ -37,26 +39,17 @@ PRE_1955_EXCEPTIONAL_ORDINARY_FRAMES = {
     "blessing-of-candles": "none",
     "good-friday": "none",
 }
-PRE_1955_GENERATED_NONFULL_ORDINARY_FRAMES = {
-    "advent-ember-wednesday": "unavailable",
-    "lent-1-ember-wednesday": "unavailable",
-    "lent-4-wednesday": "unavailable",
-    "holy-wednesday": "unavailable",
-    "pentecost-ember-wednesday": "unavailable",
-    "september-ember-wednesday": "unavailable",
-    **PRE_1955_EXCEPTIONAL_ORDINARY_FRAMES,
-}
+# The long form has the whole Order of Mass; the short form is not settled.
 PRE_1955_EMBER_SATURDAYS = (
     "advent-ember-saturday",
     "lent-1-ember-saturday",
     "pentecost-ember-saturday",
     "september-ember-saturday",
 )
+# Holy Week states the order of its own rites and needs no exception.
 POSTCONCILIAR_EXCEPTIONAL_ORDINARY_FRAMES = {
-    "palm-sunday": "unavailable",
-    "mass-of-the-lords-supper": "unavailable",
-    "good-friday": "none",
-    "easter-vigil": "unavailable",
+    "ot-1": "none",
+    "ot-34": "none",
 }
 ROMAN_1962_EXCEPTIONAL_ORDINARY_FRAMES = {
     "mass-of-the-lords-supper": "full",
@@ -137,6 +130,11 @@ def load_mass_propers():
     module = module_from_spec(spec)
     loader.exec_module(module)
     return module
+
+
+def plain_words(text: str) -> list[str]:
+    folded = unicodedata.normalize("NFD", text.lower().replace("æ", "ae").replace("œ", "oe").replace("j", "i"))
+    return re.findall(r"[a-z]+", "".join(one for one in folded if not unicodedata.combining(one)))
 
 
 def masses(document: dict):
@@ -224,20 +222,11 @@ class HistoricalProperIntegrityTest(unittest.TestCase):
                             (calendar, name),
                         )
                 else:
-                    for name in ST_AUGUSTINE_LATIN_ORATIONS:
-                        proper = current_by_name[name]
-                        self.assertFalse(
-                            str(proper.get("text") or "").strip(),
-                            (calendar, name),
-                        )
-                        latin = proper.get("latin")
-                        self.assertIsInstance(latin, dict, (calendar, name))
-                        self.assertTrue(latin.get("withheld"), (calendar, name))
-                        self.assertFalse(latin.get("held"), (calendar, name))
-                        self.assertFalse(latin.get("available"), (calendar, name))
-                        self.assertEqual(
-                            latin.get("state"), "unavailable", (calendar, name)
-                        )
+                    # The older book's own spelling and accents, the same words.
+                    for name, expected in ST_AUGUSTINE_LATIN_ORATIONS.items():
+                        held = str(current_by_name[name].get("text") or "")
+                        self.assertNotEqual(held, "", (calendar, name))
+                        self.assertEqual(plain_words(held)[:12], plain_words(expected)[:12], (calendar, name))
                 self.assertEqual(
                     [
                         str(translation["text"]).strip()
@@ -598,10 +587,10 @@ class Pre1955OrdinaryFrameIntegrityTest(unittest.TestCase):
                 if calendar == "roman-pre-1955":
                     for key in PRE_1955_EMBER_SATURDAYS:
                         self.assertNotIn(key, emitted)
-                        for form_id in ("longer", "shorter"):
-                            frame = emitted_forms[key, form_id]
-                            self.assertEqual(frame["applicability"], "unavailable")
-                            self.assertTrue(frame["basis"].strip())
+                        self.assertNotIn((key, "longer"), emitted_forms)
+                        frame = emitted_forms[key, "shorter"]
+                        self.assertEqual(frame["applicability"], "unavailable")
+                        self.assertTrue(frame["basis"].strip())
                 for key, frame in emitted.items():
                     self.assertIn(frame.get("applicability"), ORDINARY_FRAME_APPLICABILITY, key)
                     self.assertTrue(str(frame.get("basis") or "").strip(), key)
@@ -611,7 +600,7 @@ class Pre1955OrdinaryFrameIntegrityTest(unittest.TestCase):
                 expected_applicability = {
                     "postconciliar": POSTCONCILIAR_EXCEPTIONAL_ORDINARY_FRAMES,
                     "roman-1962": ROMAN_1962_EXCEPTIONAL_ORDINARY_FRAMES,
-                    "roman-pre-1955": PRE_1955_GENERATED_NONFULL_ORDINARY_FRAMES,
+                    "roman-pre-1955": PRE_1955_EXCEPTIONAL_ORDINARY_FRAMES,
                 }[calendar]
                 emitted_applicability = {
                     key: frame["applicability"] for key, frame in emitted.items()
@@ -625,7 +614,11 @@ class Pre1955OrdinaryFrameIntegrityTest(unittest.TestCase):
                     self.assertEqual({key for key, value in emitted_applicability.items() if value == "full"},
                                      {frame["mass"] for frame in held["special_mass_frames"]})
                 else:
-                    self.assertNotIn("full", emitted_applicability.values())
+                    # Palm Sunday, Holy Thursday and the Easter Vigil of 1920
+                    # state the whole order of their Mass.
+                    self.assertEqual({key for key, value in emitted_applicability.items() if value == "full"},
+                                     {"palm-sunday", "mass-of-the-lords-supper", "easter-vigil"}
+                                     if calendar == "roman-pre-1955" else set())
 
 
 class HistoricalOrdinaryIntegrityTest(unittest.TestCase):
@@ -644,7 +637,7 @@ class HistoricalOrdinaryIntegrityTest(unittest.TestCase):
                 str(row["key"]): row for row in source.get("absences") or []
             }
             absence_rows = {str(row["key"]): row for row in payload["absences"]}
-            language_sides = {"en": "english", "la": "latin"}
+            language_sides = {"en": "english", "la": "latin", "es": "spanish"}
             references = {key: 0 for key in absence_rows}
 
             for section in payload["sections"]:

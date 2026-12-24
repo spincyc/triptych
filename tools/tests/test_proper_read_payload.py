@@ -71,10 +71,10 @@ class ProperReadPayloadTests(unittest.TestCase):
             key: value for key, value in source.items() if key != "masses"
         })
         descriptors = catalog["masses"]
-        self.assertEqual(len(descriptors), 491)
+        self.assertEqual(len(descriptors), 606)
         self.assertEqual([row["key"] for row in descriptors],
                          [mass["key"] for mass in source["masses"]])
-        self.assertEqual(len({row["key"] for row in descriptors}), 491)
+        self.assertEqual(len({row["key"] for row in descriptors}), 606)
 
         pack_files = sorted((PROPERS / "mass-packs/roman-1962").glob("*.json.gz"))
         self.assertEqual(len(pack_files), self.generator.MASS_PACKS_BUCKETS)
@@ -158,7 +158,9 @@ class ProperReadPayloadTests(unittest.TestCase):
             self.assertTrue(legacy_orphan.is_file())
 
             args.calendar = None
-            with mock.patch.object(self.generator, "calendars", return_value=["roman-1962"]):
+            # The everyday names speak of all three books; this run builds one.
+            with mock.patch.object(self.generator, "calendars", return_value=["roman-1962"]), \
+                    mock.patch.object(self.generator._everyday_names, "names_of", return_value=[]):
                 full = self.generator.run_structure(args)
                 self.assertIn(str(mass), full["drifted"])
                 self.assertIn(str(orphan), full["drifted"])

@@ -930,7 +930,7 @@ def load_fixtures() -> list[dict]:
     return [json.loads(path.read_text(encoding="utf-8")) for path in sorted(FIXTURES.glob("*.json"))]
 
 
-WITHHELD_COLLECT_OWNER = "exaltatione-s-crucis"
+WITHHELD_COLLECT_OWNER = "immaculati-cordis-beatae-mariae-virginis"
 
 
 def fixture_named(name: str) -> dict:
@@ -1836,9 +1836,9 @@ class PropersMissalTests(unittest.TestCase):
         read["options"]["ordinary"] = False
         proper_only = node_call({"op": "adapt-propers-missal", "request": read})
         kinds = [row["kind"] for row in missal["events"]]
-        self.assertEqual(len(missal["events"]), 179)
+        self.assertEqual(len(missal["events"]), 177)
         self.assertEqual(kinds.count("ordinary-section"), 6)
-        self.assertEqual(kinds.count("ordinary-element"), 163)
+        self.assertEqual(kinds.count("ordinary-element"), 161)
         self.assertEqual(kinds.count("proper"), 10)
         self.assertEqual(missal["calendarResult"], None)
         self.assertEqual(
@@ -2686,34 +2686,23 @@ class ParityTests(unittest.TestCase):
             "completeness": "partial",
             "reasons": [recension],
         })
-        self.assertEqual(inherited.get("proper-original:la"), {
-            "state": "unavailable",
-            "scope": "proper-original:la",
-            "reasons": [{"kind": "text-withheld", "count": 3}],
-        })
+        self.assertIsNone(inherited.get("proper-original:la"))
 
-        # New 1962 Advent-use and Common conditions cannot establish pre-1955
-        # applicability. These remain explicit refusals, not body-gap results.
+        # The older book states its own rule for the Advent Alleluia and for the
+        # Commons, so these Masses are read, and never as complete.
         for key, kind in (
             ("advent-1", "seasonal"),
             ("s-ioannis-mariae-vianney-confessoris", "sanctoral"),
         ):
-            with self.subTest(foreign_applicability=key):
-                with self.assertRaisesRegex(
-                    AssertionError,
-                    "unsupported foreign-source Proper applicability from "
-                    "roman-1962 in roman-pre-1955; source condition remains unresolved:",
-                ):
-                    coverage(key, kind)
+            with self.subTest(own_rule=key):
+                self.assertEqual(coverage(key, kind)["formulary:" + key]["state"], "supported")
 
-        # The unsupported inherited Advent view is not executed, but its raw
-        # fourth Latin body must remain withheld, not a new pre-1955 attestation.
+        # Every Latin body of the First Sunday of Advent is now given.
         structure = read_json("structure/propers/roman-pre-1955.json", ROOT)
         advent = next(row for row in structure["masses"] if row["key"] == "advent-1")
-        withheld = [row for row in advent["propers"] if (row.get("latin") or {}).get("withheld")]
-        self.assertEqual([row["name"] for row in withheld],
-                         ["Collect", "Epistle", "Secret", "Postcommunion"])
-        self.assertTrue(all(row["text"] is None for row in withheld))
+        for row in advent["propers"]:
+            self.assertFalse((row.get("latin") or {}).get("withheld"), row["name"])
+            self.assertTrue(row["text"] or row["citations"], row["name"])
 
     def test_propers_cycles_are_structured_not_merged_or_order_selected(self) -> None:
         fixture = fixture_named("propers-postconciliar-transfiguration-cycles")
@@ -3017,7 +3006,8 @@ class ParityTests(unittest.TestCase):
     def test_real_multiform_subsequences_keep_exact_seating_and_event_ids(self) -> None:
         cases = (
             ("2026-12-25", "nativitate-domini-octave", "night", 10),
-            ("2026-12-25", "nativitate-domini-octave", "dawn", 10),
+            # Its three prayers of Saint Anastasia are said at dawn.
+            ("2026-12-25", "nativitate-domini-octave", "dawn", 13),
             # Held 1962 AP102/p21 R, units131-140 include Alleluia135
             # between Gradual134 and Gospel136 in this distinct day form.
             ("2026-12-25", "nativitate-domini-octave", "day", 10),
@@ -3091,6 +3081,7 @@ class ParityTests(unittest.TestCase):
                 ))
 
         for form, proper_count, first_index, oratio_ordinals in (
+            # The long form has the whole Order of Mass around its five lessons.
             ("longer", 24, 1, [5, 8, 11, 14, 17]),
             ("shorter", 12, 25, [5]),
         ):
@@ -3101,41 +3092,26 @@ class ParityTests(unittest.TestCase):
                     "form": form,
                 })
                 self.assertEqual(result["resolved"]["form"], form)
-                self.assertEqual(len(result["events"]), proper_count)
+                propers = [event for event in result["events"] if event["kind"] == "proper"]
+                self.assertEqual(len(propers), proper_count)
                 self.assertEqual(
-                    [event["id"] for event in result["events"]],
+                    [event["id"] for event in propers],
                     [
                         f"proper/roman-1962/advent-ember-saturday/{index:03d}"
                         for index in range(first_index, first_index + proper_count)
                     ],
                 )
-                self.assertTrue(all(
-                    event["kind"] == "proper" and event["seat"] is None
-                    for event in result["events"]
-                ))
                 # Independently collated Oratio appointments retain their
                 # source order in each form; no generic frame seat is inferred.
                 self.assertEqual(
-                    [index for index, event in enumerate(result["events"], 1)
+                    [index for index, event in enumerate(propers, 1)
                      if event["editionSlotLabel"] == "Oratio"],
                     oratio_ordinals,
                 )
-                placement = next(
-                    row for row in result["coverage"]
-                    if row["scope"] == "ordinary-placement:roman-1962"
-                )
-                frame = next(
-                    row for row in result["coverage"]
-                    if row["scope"] == "ordinary-frame:roman-1962"
-                )
-                self.assertEqual(placement["state"], "unsupported")
                 self.assertEqual(
-                    placement["reasons"][0]["kind"],
-                    "ordinary-placement-unavailable",
-                )
-                self.assertEqual(frame["state"], "unavailable")
-                self.assertEqual(
-                    frame["reasons"][0]["applicability"], "unavailable"
+                    {row["scope"]: row["state"] for row in result["coverage"]
+                     if row["scope"].startswith("ordinary")},
+                    {"ordinary:roman-1962:en": "supported"},
                 )
 
     def test_real_exceptional_rites_never_borrow_the_ordinary(self) -> None:
@@ -3191,8 +3167,10 @@ class ParityTests(unittest.TestCase):
             "op": "source-claim-coverage", "id": "postconciliar",
             "mass": "our-lady-fatima",
         })
-        self.assertEqual(fatima["events"], [])
-        self.assertEqual(fatima["coverage"][0]["state"], "unavailable")
+        # The Collect is named, and said to be withheld; no words are given.
+        self.assertEqual([(event["editionSlotLabel"], event["selected"]["availability"], event["selected"]["text"])
+                          for event in fatima["events"]], [("Collect", "unavailable", None)])
+        self.assertEqual(fatima["coverage"][1]["reasons"], [{"kind": "text-withheld", "count": 1}])
         self.assertNotEqual(fatima["coverage"][0].get("completeness"), "complete")
 
         lawrence_key = "s-laurentii-brundusio-confessoris-ecclesiae-doctoris"
@@ -3204,7 +3182,7 @@ class ParityTests(unittest.TestCase):
                          if row["scope"] == f"formulary:{lawrence_key}")
         self.assertEqual((formulary["state"], formulary["completeness"]),
                          ("supported", "partial"))
-        # The own appointment is known; its body remains text-free and withheld.
+        # Its own Collect is given, and an earlier printing's Latin is not called complete.
         self.assertFalse(any(
             row["scope"].endswith("/main/collect")
             and row["repositoryTerm"] == "proper-collect"
@@ -3215,20 +3193,11 @@ class ParityTests(unittest.TestCase):
         self.assertEqual(collect["id"], f"proper/roman-1962/{lawrence_key}/002")
         self.assertEqual(collect["semanticSlot"]["identity"]["id"], "collect")
         selected = collect["selected"]
-        self.assertEqual(
-            (selected["kind"], selected["language"], selected["availability"],
-             selected["unavailableState"], selected["reason"]),
-            ("composed", "la", "unavailable", "unavailable", "latin-withheld"))
-        self.assertEqual((selected["missing"], selected["held"], selected["text"]),
-                         (True, False, None))
+        self.assertEqual((selected["kind"], selected["language"], selected["availability"]),
+                         ("composed", "la", "held"))
+        self.assertIn("Laurenti", selected["text"])
         self.assertEqual(selected["references"], [])
         self.assertIsNone(selected["bible"])
-        self.assertTrue(any(
-            reason["kind"] == "text-not-held"
-            and reason.get("repositoryTerm") == "proper-body"
-            and {"cycle": None, "proper": "Collect"} in reason.get("claims", [])
-            for reason in formulary["reasons"]
-        ))
 
         boniface = node_call({
             "op": "source-claim-coverage", "id": "roman-1962",
@@ -3401,10 +3370,10 @@ class ParityTests(unittest.TestCase):
         request = copy.deepcopy(fixture["requested"])
         # The 1962 reader's Latin is now complete (Vianney's, then Claret's and
         # St Albert's Collects were recovered), so the unavailable-body control
-        # is the 1920 reader's Exaltation of the Cross, whose Collect stays
+        # is the 1920 reader's Immaculate Heart (1944), whose Collect stays
         # withheld and whose day expands without a foreign-source condition.
         request["edition"]["id"] = request["calendar"]["id"] = "roman-pre-1955"
-        request["civilDate"] = "2026-09-14"
+        request["civilDate"] = "2026-08-22"
         request["selectedReadableFormulary"] = {
             "id": WITHHELD_COLLECT_OWNER
         }

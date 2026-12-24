@@ -646,7 +646,16 @@ class RealCorpusCoverageTests(unittest.TestCase):
         document = self.files["roman-pre-1955"]
         self.assertGreater(english(document["coverage"])["available"], 0)
         self.assertTrue(any(mass.get("recension") for mass in document["masses"]))
-        self.assertTrue(all(row["exact_target"] == 0 for row in document["coverage"]["languages"]))
+        # Only what the older book itself was read for is exact, and only its Latin.
+        exact = [(mass, proper, row["lang"]) for mass in document["masses"]
+                 for owner in (mass, *(mass.get("forms") or [])) for proper in owner.get("propers") or []
+                 for row in (proper.get("coverage") or {}).get("languages") or []
+                 if row["relationship"] == "exact-target"]
+        self.assertEqual({lang for *_, lang in exact}, {"la"})
+        for mass, proper, _ in exact:
+            recension = proper.get("recension") or mass["recension"]
+            self.assertEqual((recension["stated"], recension["text_from"]), (True, ""),
+                             (mass["key"], proper["name"]))
 
     def test_pentecost_exemplar_accounts_truthfully(self):
         """The C2 exemplar, 1962 Pentecost (2026-05-24), after G1-G3 and C3."""
@@ -667,8 +676,11 @@ class RealCorpusCoverageTests(unittest.TestCase):
                 self.assertEqual((latin["availability"], latin["relationship"], latin["collation"],
                                   latin["publication_basis"]),
                                  ("available", "exact-target", "collated", "public-domain"))
-                self.assertEqual(spanish["availability"], "not-sourced")
-                self.assertEqual(spanish["witnesses"], [])
+                # Two prayers of the feast stand in a Spanish prayer book of 1923.
+                held = name in {"Secret", "Postcommunion"}
+                self.assertEqual(spanish["availability"], "available" if held else "not-sourced")
+                self.assertEqual([row["id"] for row in spanish["witnesses"]],
+                                 ["edition.remigio-vilarino.devocionario-completo.1923-bilbao-quinta"] if held else [])
         # C3: the chants and readings carry the Missal's own wording, not a
         # Bible reconstruction. Their scriptural constituents stay typed apart,
         # on the unit's scripture component, and no unit is itself a
@@ -707,7 +719,7 @@ class RealCorpusCoverageTests(unittest.TestCase):
                     self.assertEqual([row["relationship"] for row in english_row["witnesses"]],
                                      ["historical-antecedent"])
         latin_summary, english_summary, spanish_summary = mass("roman-1962")["coverage"]["languages"]
-        self.assertEqual((spanish_summary["targets"], spanish_summary["available"]), (10, 0))
+        self.assertEqual((spanish_summary["targets"], spanish_summary["available"]), (10, 2))
         self.assertEqual((latin_summary["targets"], latin_summary["exact_target"]), (10, 10))
         self.assertEqual((english_summary["available"],
                           english_summary["relationships"]["historical-antecedent"]), (10, 10))
@@ -1082,7 +1094,7 @@ state = "unenumerated"
         # The formulary-level join (G4), pinned 2026-10-19: every joined form
         # row names a held Mass (and form). Update these counts only with the
         # inventory's own join rows, never to absorb a not-represented target.
-        for calendar, joined in (("roman-1962", 489), ("roman-pre-1955", 463)):
+        for calendar, joined in (("roman-1962", 490), ("roman-pre-1955", 463)):
             masses = [mass for _, mass in propers.masses_of(propers.load_calendar(root, calendar))]
             for mass in masses:
                 if mass.get("forms"):
@@ -1237,8 +1249,8 @@ state = "unenumerated"
         current = {row["id"]: row["state"] for row in coverage.expectations(
             path, "roman-1962", masses)["targets"]}
         self.assertEqual(Counter(current[row["id"]] for row in joined),
-                         {"represented": 3201,
-                          "not-represented": 239})
+                         {"represented": 3207,
+                          "not-represented": 233})
         gap_id = "roman-1962:sanctoral-form:p511-l46:slot:p511-l62:secret"
         self.assertEqual(current[gap_id], "represented")
 
@@ -1417,8 +1429,8 @@ state = "unenumerated"
             self.assertNotIn("dona nobis pacem", proper["text"].lower())
         published = document["coverage"]["expected_inventory"]
         self.assertEqual(published["target_states"],
-                         {"represented": 4307,
-                          "not-represented": 0, "unresolved": 3685})
+                         {"represented": 4308,
+                          "not-represented": 0, "unresolved": 3684})
         self.assertEqual({row["id"] for row in published["not_represented"]} & joins.keys(), set())
         off_date = {row["id"]: row["off_date_appointment"]
                     for row in published["standalone_off_date"]}
@@ -1470,8 +1482,8 @@ state = "unenumerated"
                 self.assertLess(order.index(role), order.index(after))
         published = document["coverage"]["expected_inventory"]
         self.assertEqual(published["target_states"],
-                         {"represented": 4307,
-                          "not-represented": 0, "unresolved": 3685})
+                         {"represented": 4308,
+                          "not-represented": 0, "unresolved": 3684})
         gaps = {row["id"] for row in published["not_represented"]}
         self.assertTrue(all(f"roman-1962:sanctoral-form:{locus}" not in gaps
                             for locus, *_ in rows))

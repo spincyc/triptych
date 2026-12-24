@@ -7,6 +7,7 @@ import json
 import os
 from pathlib import Path
 import subprocess
+import tempfile
 import unittest
 
 import yaml
@@ -272,7 +273,7 @@ let raw = ''; process.stdin.on('data', s => raw += s); process.stdin.on('end', (
         # with proposed code and source, while retaining canonical filenames.
         preload = r"""
 const fs = require('fs'), zlib = require('zlib'), path = require('path'), Module = require('module');
-const root = process.argv[1], code = process.argv[2], rubrics = JSON.parse(process.argv[3]), relations = JSON.parse(process.argv[4]);
+const root = process.argv[1], code = process.argv[2], {rubrics, relations} = JSON.parse(fs.readFileSync(process.argv[3], 'utf8'));
 const products = require(root + '/tools/tests/_product_data.cjs');
 const dataRoot = products.browserDataRoot(root);
 const rubricsPath = path.join(dataRoot, 'structure/rubrics/roman-1962.json');
@@ -344,9 +345,12 @@ require(root + '/scripts/lectern/bridge.js');
             {"id": "propers", "adapter": "liturgy", "fn": "propers", "args": ["roman-1962", "cathedrae-s-petri-apostoli", {"orations": "la", "ordinary": True, "ordinaryLang": "la"}]},
             {"id": "propers-study", "adapter": "liturgy", "fn": "studyPropers", "args": ["roman-1962", "cathedrae-s-petri-apostoli", {"orations": "la"}]},
         ]
-        done = subprocess.run(["node", "-e", preload, str(ROOT.resolve()), str(CODE.resolve()), json.dumps(self.rubrics), json.dumps(self.relations)],
-                              input="\n".join(json.dumps(command) for command in commands) + "\n",
-                              capture_output=True, text=True)
+        with tempfile.NamedTemporaryFile("w", suffix=".json", encoding="utf-8") as proposed:
+            json.dump({"rubrics": self.rubrics, "relations": self.relations}, proposed)
+            proposed.flush()
+            done = subprocess.run(["node", "-e", preload, str(ROOT.resolve()), str(CODE.resolve()), proposed.name],
+                                  input="\n".join(json.dumps(command) for command in commands) + "\n",
+                                  capture_output=True, text=True)
         self.assertEqual(done.returncode, 0, done.stderr)
         replies = {row["id"]: row for row in map(json.loads, done.stdout.splitlines())}
         for identifier, reply in replies.items():
@@ -363,13 +367,13 @@ require(root + '/scripts/lectern/bridge.js');
                 if identifier != "english": self.assertIn("Pauli", text)
             self.assertTrue(row["branch"]["settled"])
         study = words(replies["study"]["value"][0]["blocks"])
-        self.assertIn("two inseparable prayers count as one", study)
+        self.assertIn("Two prayers are said together here and count as one", study)
         direct = replies['propers']['value']
         self.assertTrue(any(a['scope'] == 'inseparable-oration-assembly' for a in direct['explicitAbsences']))
         for prayer in [e for e in direct['events'] if e.get('slot') in {'Collect', 'Secret', 'Postcommunion'}]:
             self.assertIn('This page has no date and does not settle which Mass is said', words(prayer['blocks']))
             self.assertNotIn('These two prayers are said under one ending', words(prayer['blocks']))
-        self.assertIn('Unresolved prayer assembly', words(replies['propers-study']['value']))
+        self.assertIn('so it shows the prayer alone', words(replies['propers-study']['value']))
 
 
 if __name__ == "__main__":
