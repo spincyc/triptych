@@ -32,6 +32,7 @@ HISTORICAL_CALENDARS = ("roman-1962", "roman-pre-1955")
 ORDINARY_FRAME_APPLICABILITY = {"full", "none", "unavailable"}
 PRE_1955_EXCEPTIONAL_ORDINARY_FRAMES = {
     "blessing-of-palms": "none",
+    "vigil-of-pentecost-rites": "none",
     "blessing-of-candles": "none",
     "good-friday": "none",
 }

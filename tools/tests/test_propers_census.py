@@ -1543,6 +1543,7 @@ class FindingAidCoverageTests(unittest.TestCase):
             "octave-saint-stephen", "octave-saint-john", "octave-holy-innocents",
             "vigil-epiphany", "invention-holy-cross", "apparition-saint-michael",
             "vigil-saint-matthias", "blessing-of-palms",
+            "vigil-of-pentecost-rites",
             "blessing-of-candles",
             # The octaves, vigils and feasts of the Bonn Kalendarium and Proprium.
             "cathedrae-s-petri-apostoli-romae", "comm-s-pauli-apostoli-ad-vincula",

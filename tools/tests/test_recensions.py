@@ -894,10 +894,12 @@ class TrackedRecensionTest(unittest.TestCase):
         relations = _calendars.preceding_services(masses, edition)
         for mass, service in {
             "purificatione-beatae-mariae-virginis": "blessing-of-candles",
+            "vigil-of-pentecost": "vigil-of-pentecost-rites",
         }.items():
             with self.subTest(mass=mass):
                 self.assertEqual(relations[mass]["mass"], service)
-                self.assertTrue(all(p["text"].strip() for p in masses[service]["propers"] if p["source"] != "scripture"))
+                self.assertTrue(all(p.get("text") or p.get("verses") or p.get("takes_from")
+                                    for p in masses[service]["propers"]))
 
     def test_a_native_service_names_the_inherited_mass_it_precedes(self):
         """The Mass has no row in this calendar, so the relation stands on the service."""

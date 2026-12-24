@@ -1468,7 +1468,7 @@ recension_coverage:
         stated whole, read on the page images of both printings. The Missal
         names the Magnificat of Holy Saturday and does not print it.
         The blessing of candles stands before the Mass of 2 February in
-        the same way.
+        the same way, and the Prophecies before that of the Vigil of Pentecost.
     commons:
       state: partial
       basis: >-
@@ -5315,8 +5315,8 @@ sections:
         consultation_page: 367
         notes: >-
           Two cantors sing the litany on the way back to the altar, and the choir
-          repeats each invocation. At «Peccatores» the priest and ministers rise and put
-          on white vestments for the Mass, and the altar candles are lit.
+          repeats each invocation. At «Peccatores» the priest and ministers rise and vest
+          for the Mass, and the altar candles are lit.
         text: |-
           Kyrie, eleison. Christe, eleison. Kyrie, eleison. Christe, audi nos. Christe, exaudi nos.
 
@@ -5620,6 +5620,279 @@ sections:
       takes_from:
         mass: sunday-after-ascension
         citation: 'Bonn PDF 486: the Mass of the preceding Sunday.'
+
+    - key: vigil-of-pentecost-rites
+      name: Prophetiae et Benedictio Fontis in Vigilia Pentecostes
+      registry: pre-1955-T-vigil-of-pentecost-rites
+      season: paschaltide
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are the Prophecies, the blessing of the font and the litany
+          before the Mass of the Vigil, not a Mass formulary to be seated in the
+          Ordo Missae.
+      departure: added
+      basis: >-
+        The inherited entry for the Vigil of Pentecost holds the Mass alone. The
+        older book prints six Prophecies with their prayers and Tracts, the
+        procession to the font and its prayer before it, Bonn PDF 486–493 and
+        Tours 1922, PDF 503–510. For the blessing of the font and the litany it
+        sends the reader to Holy Saturday.
+      precedes:
+        mass: vigil-of-pentecost
+        label: Prophecies and Blessing of the Font
+        basis: >-
+          Bonn PDF 486–493, printed pp. 382–389: the Prophecies are read after
+          None, and the solemn Mass begins as the litany ends. A private Mass of
+          this Vigil leaves out the Prophecies, prayers and litany and begins
+          with the Introit.
+      propers:
+      - name: First Prophecy
+        source: scripture
+        verses:
+        - book: Genesis
+          ranges:
+          - begin: {chapter: 22, verse: 1}
+            end: {chapter: 22, verse: 19}
+          ref: Genesis 22:1-19
+        notes: >-
+          Bonn conformed missal, PDF 487. The altar candles stay unlit until the Mass.
+      - name: Oration after the First Prophecy
+        incipit: Deus, qui in Abrahae famuli tui
+        source: composed
+        consultation_page: 488
+        notes: >-
+          The prayers after these Prophecies are said without «Flectamus genua». No one
+          answers «Deo gratias» to the Prophecies.
+        text: |
+          Oremus. Deus, qui in Abrahae famuli tui opere humano generi oboedientiae
+          exempla praebuisti; concede nobis, et nostrae voluntatis pravitatem frangere,
+          et tuorum praeceptorum rectitudinem in omnibus adimplere. Per Dominum nostrum.
+      - name: Second Prophecy
+        source: scripture
+        verses:
+        - book: Exodus
+          ranges:
+          - begin: {chapter: 14, verse: 24}
+            end: {chapter: 15, verse: 1, part: a}
+          ref: Exodus 14:24-15:1a
+        notes: >-
+          Bonn conformed missal, PDF 488.
+      - name: Tract
+        incipit: Cantemus Domino
+        source: mixed
+        consultation_page: 488
+        verses:
+        - book: Exodus
+          ranges:
+          - begin: {chapter: 15, verse: 1}
+            end: {chapter: 15, verse: 3}
+          ref: Exodus 15:1-3
+        notes: >-
+          The Prophecy ends as Moses and the children of Israel begin this song.
+        text: |-
+          Cantemus Domino: gloriose enim honorificatus est: equum et ascensorem projecit in mare: adjutor et protector factus est mihi in salutem.
+
+          ℣. Hic Deus meus, et honorificabo eum: Deus patris mei, et exaltabo eum.
+
+          ℣. Dominus conterens bella: Dominus nomen est illi.
+        text_structure:
+          text_sha256: 92129f48ff3491c9e25b363d85732933fac8576a836b38da813615a0a1c90bde
+          checked: Tours 1922 PDF p. 505 and Bonn PDF p. 488, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Cantemus Domino: gloriose"}
+          - {offset: 138, opens: "℣. Hic Deus"}
+          - {offset: 212, opens: "℣. Dominus conterens"}
+      - name: Oration after the Second Prophecy
+        incipit: Deus, qui primis temporibus
+        source: composed
+        consultation_page: 488
+        text: |
+          Oremus. Deus, qui primis temporibus impleta miracula novi Testamenti luce
+          reserasti, ut et Mare Rubrum forma sacri fontis exsisteret, et liberata plebs
+          ab Aegyptiaca servitute christiani populi sacramenta praeferret: da, ut omnes
+          gentes, Israelis privilegium merito fidei consecutae, Spiritus tui
+          participatione regenerentur. Per Dominum . . . in unitate ejusdem.
+      - name: Third Prophecy
+        source: scripture
+        verses:
+        - book: Deuteronomy
+          ranges:
+          - begin: {chapter: 31, verse: 22}
+            end: {chapter: 31, verse: 30}
+          ref: Deuteronomy 31:22-30
+        notes: >-
+          Bonn conformed missal, PDF 489.
+      - name: Tract
+        incipit: Attende, caelum, et loquar
+        source: mixed
+        consultation_page: 489
+        verses:
+        - book: Deuteronomy
+          ranges:
+          - begin: {chapter: 32, verse: 1}
+            end: {chapter: 32, verse: 4}
+          ref: Deuteronomy 32:1-4
+        text: |-
+          Attende, caelum, et loquar: et audiat terra verba ex ore meo.
+
+          ℣. Exspectetur sicut pluvia eloquium meum: et descendant sicut ros verba mea.
+
+          ℣. Sicut imber super gramen et sicut nix super faenum: quia nomen Domini invocabo.
+
+          ℣. Date magnitudinem Deo nostro: Deus, vera opera ejus, et omnes viae ejus judicia.
+
+          ℣. Deus fidelis, in quo non est iniquitas: justus et sanctus Dominus.
+        text_structure:
+          text_sha256: 36e561ee197719d3cd3b7cfd362e5e6beadb203cdd6f2ca483c2caf3613faacc
+          checked: Tours 1922 PDF p. 506 and Bonn PDF p. 489, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Attende, caelum, et"}
+          - {offset: 63, opens: "℣. Exspectetur sicut"}
+          - {offset: 142, opens: "℣. Sicut imber"}
+          - {offset: 226, opens: "℣. Date magnitudinem"}
+          - {offset: 311, opens: "℣. Deus fidelis,"}
+      - name: Oration after the Third Prophecy
+        incipit: Deus, glorificatio fidelium
+        source: composed
+        consultation_page: 489
+        text: |
+          Oremus. Deus, glorificatio fidelium et vita justorum, qui per Moysen, famulum
+          tuum, nos quoque modulatione sacri carminis erudisti: universis gentibus
+          misericordiae tuae munus operare, tribuendo beatitudinem, auferendo terrorem;
+          ut, quod pronuntiatum est ad supplicium, in remedium transferatur aeternum.
+          Per Dominum.
+      - name: Fourth Prophecy
+        source: scripture
+        verses:
+        - book: Isaiah
+          ranges:
+          - begin: {chapter: 4, verse: 1}
+            end: {chapter: 4, verse: 6}
+          ref: Isaiah 4:1-6
+        notes: >-
+          Bonn conformed missal, PDF 489–490.
+      - name: Tract
+        incipit: Vinea facta est dilecto
+        source: mixed
+        consultation_page: 490
+        verses:
+        - book: Isaiah
+          ranges:
+          - begin: {chapter: 5, verse: 1}
+            end: {chapter: 5, verse: 2}
+          - begin: {chapter: 5, verse: 7}
+            end: {chapter: 5, verse: 7}
+          ref: Isaiah 5:1-2, 7
+        text: |-
+          Vinea facta est dilecto in cornu, in loco uberi.
+
+          ℣. Et maceriam circumdedit, et circumfodit: et plantavit vineam Sorec, et aedificavit turrim in medio ejus.
+
+          ℣. Et torcular fodit in ea: vinea enim Domini Sabaoth domus Israel est.
+        text_structure:
+          text_sha256: 3bba6d61c65aecb29695e2cee9dda9bf45dcbf614e84d4f87a589d8c04da309f
+          checked: Tours 1922 PDF p. 507 and Bonn PDF p. 490, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Vinea facta est"}
+          - {offset: 50, opens: "℣. Et maceriam"}
+          - {offset: 159, opens: "℣. Et torcular"}
+      - name: Oration after the Fourth Prophecy
+        incipit: Omnipotens sempiterne Deus, qui, per unicum
+        source: composed
+        consultation_page: 490
+        text: |
+          Oremus. Omnipotens sempiterne Deus, qui, per unicum Filium tuum, Ecclesiae
+          tuae demonstrasti te esse cultorem, omnem palmitem, fructum in eodem Christo
+          tuo, qui vera vitis est, afferentem, clementer excolens, ut fructus afferat
+          ampliores: fidelibus tuis, quos velut vineam ex Aegypto per fontem baptismi
+          transtulisti, nullae peccatorum spinae praevaleant; ut, Spiritus tui
+          sanctificatione muniti, perpetua fruge ditentur. Per eundem Dominum . . . in
+          unitate ejusdem.
+      - name: Fifth Prophecy
+        source: scripture
+        verses:
+        - book: Baruch
+          ranges:
+          - begin: {chapter: 3, verse: 9}
+            end: {chapter: 3, verse: 38}
+          ref: Baruch 3:9-38
+        notes: >-
+          Bonn conformed missal, PDF 490–491.
+      - name: Oration after the Fifth Prophecy
+        incipit: Deus, qui nobis per Prophetarum ora
+        source: composed
+        consultation_page: 491
+        text: |
+          Oremus. Deus, qui nobis per Prophetarum ora praecepisti temporalia relinquere
+          atque ad aeterna festinare: da famulis tuis; ut, quae a te jussa cognovimus,
+          implere caelesti inspiratione valeamus. Per Dominum.
+      - name: Sixth Prophecy
+        source: scripture
+        verses:
+        - book: Ezekiel
+          ranges:
+          - begin: {chapter: 37, verse: 1}
+            end: {chapter: 37, verse: 14}
+          ref: Ezekiel 37:1-14
+        notes: >-
+          Bonn conformed missal, PDF 491–492.
+      - name: Oration after the Sixth Prophecy
+        incipit: Domine, Deus virtutum, qui collapsa
+        source: composed
+        consultation_page: 492
+        text: |
+          Oremus. Domine, Deus virtutum, qui collapsa reparas et reparata conservas:
+          auge populos in tui nominis sanctificatione renovandos; ut omnes, qui sacro
+          baptismate diluuntur, tua semper inspiratione dirigantur. Per Dominum nostrum.
+      - name: Tract at the Procession to the Font
+        incipit: Sicut cervus desiderat ad fontes aquarum
+        source: mixed
+        consultation_page: 492
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 41, verse: 2}
+            end: {chapter: 41, verse: 4}
+          ref: Psalm 41:2-4
+        notes: >-
+          The priest puts on a violet cope, and this is sung on the way down to the
+          font. Where there is no font, the litany follows the sixth Prophecy and its
+          prayer.
+        text: |-
+          Sicut cervus desiderat ad fontes aquarum: ita desiderat anima mea ad te, Deus.
+
+          ℣. Sitivit anima mea ad Deum vivum: quando veniam, et apparebo ante faciem Dei?
+
+          ℣. Fuerunt mihi lacrimae meae panes die ac nocte, dum dicitur mihi per singulos dies: Ubi est Deus tuus?
+        text_structure:
+          text_sha256: 191ca335e21ea363caccb7751575fd1f8e6b586c0cd82d063a242a0bd8fa5098
+          checked: Tours 1922 PDF p. 510 and Bonn PDF p. 492, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Sicut cervus desiderat"}
+          - {offset: 80, opens: "℣. Sitivit anima"}
+          - {offset: 161, opens: "℣. Fuerunt mihi"}
+      - name: Prayer at the Font
+        incipit: Concede, quaesumus, omnipotens Deus
+        source: composed
+        consultation_page: 492
+        notes: >-
+          The priest says this beside the font. The blessing then goes on as on Holy
+          Saturday.
+        text: |-
+          ℣. Dominus vobiscum. ℟. Et cum spiritu tuo.
+
+          Oremus. Concede, quaesumus, omnipotens Deus: ut, qui sollemnitatem doni Sancti Spiritus colimus, caelestibus desideriis accensi, fontem vitae sitiamus. Per Dominum . . . in unitate ejusdem.
+        text_structure:
+          text_sha256: f81728548d51e71005ad84fad6adb83a367e70b789863f778084b864e2103772
+          checked: Tours 1922 PDF p. 510 and Bonn PDF p. 492, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "℣. Dominus vobiscum."}
+          - {offset: 45, opens: "Oremus. Concede, quaesumus,"}
+      - name: Blessing of the Baptismal Water
+        takes_from: {mass: easter-vigil, citation: 'Bonn PDF 492: Deinde proceditur ad benedictionem Fontis, ut supra in Sabbato sancto.'}
+      - name: Litany of the Saints
+        takes_from: {mass: easter-vigil, citation: 'Bonn PDF 492–493: the blessing of the font is as on Holy Saturday, with the litany after it. Without a font the litany follows the sixth Prophecy and its prayer.'}
 
     - key: within-octave-corpus-christi
       name: Infra Octavam Corporis Christi
