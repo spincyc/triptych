@@ -1181,6 +1181,31 @@ stated_proper_rules:
   - {proper: Alleluia (Tempore paschali), occurrence: 1, in: [paschal]}
   - {proper: Gradual, occurrence: 1, in: [advent, regular, tract]}
   - {proper: Tract, occurrence: 1, in: [tract]}
+- mass: comm-ss-tiburtii-valeriani-maximi-martyrum
+  form_id: main
+  compared_with: 4e6bfbe7017c3543a549ad1a8c60047669726d55bba3f82658f1e56749b18132
+  fact: roman-pre-1955-common-chant-regime
+  basis: >-
+    Bonn c. 1954, PDF 689 (printed 585), and Mame 1922, PDF 684 (printed 570). Outside
+    Eastertide the Mass Sapientiam, the second for several Martyrs; in Eastertide the
+    Mass Sancti tui, the second for Martyrs, with the Epistle and Gospel of the Mass
+    Protexisti, the first. The three Prayers are the same in both seasons.
+  places:
+  - {proper: Introit, occurrence: 1, in: [paschal]}
+  - {proper: Introit, occurrence: 2, in: [advent, regular, tract]}
+  - {proper: Lesson, occurrence: 1, in: [paschal]}
+  - {proper: Lesson, occurrence: 2, in: [advent, regular, tract]}
+  - {proper: Gradual, occurrence: 1, in: [advent, regular, tract]}
+  - {proper: Alleluia, occurrence: 1, in: [paschal]}
+  - {proper: Alleluia, occurrence: 2, in: [advent, regular]}
+  - {proper: Tract, occurrence: 1, in: [tract]}
+  - {proper: Gospel, occurrence: 1, in: [paschal]}
+  - {proper: Gospel, occurrence: 2, in: [advent, regular, tract]}
+  - {proper: Gospel (alterum in Communi plurimorum Martyrum), occurrence: 1, in: [advent, regular, tract]}
+  - {proper: Offertory, occurrence: 1, in: [paschal]}
+  - {proper: Offertory, occurrence: 2, in: [advent, regular, tract]}
+  - {proper: Communion, occurrence: 1, in: [paschal]}
+  - {proper: Communion, occurrence: 2, in: [advent, regular, tract]}
 - mass: comm-s-georgii-martyris
   form_id: main
   compared_with: 81fb8cf13ff0e8f09b0c2c5212d091ab482fe391e148c02da5760227b0f92230
@@ -4924,6 +4949,11 @@ sections:
         Bonn PDF 29 and 695–697 commemorate Vitalis on 28 April in the Mass of Paul of the
         Cross and print three prayers for him. His own Mass is Protexisti, the first Common
         of Martyrs in Paschaltide.
+      takes_from:
+        mass: commune-martyrum-tempore-paschali-1
+        citation: >-
+          Missa Protexisti, de Communi Martyrum Tempore Paschali 1 loco, cum Orationibus ut supra (Bonn
+          PDF 697)
       propers:
       - name: Collect
         source: composed
