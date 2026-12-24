@@ -2092,7 +2092,8 @@
           return (section.elements || []).some(function (element) { return element.key === anchor; });
         });
         const unplaced = T.typedUnplacedSeat(event);
-        const unplacedDivision = unplaced && event.seat.region === 'before-frame'
+        // The rites of a Vigil stand before the first heading of the Mass, though they are seated in it.
+        const unplacedDivision = unplaced && event.seat.region === 'before-frame' || currentDivision === null
           ? 'Before Mass' : (unplaced ? 'After Mass' : null);
         const label = T.massPartName(event.heading || event.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
         const node = exposeReaderLocus(
