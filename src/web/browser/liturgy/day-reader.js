@@ -756,8 +756,14 @@
     onContentsJump: writeContentsLocation,
     isHidden: function (node) { return Boolean(node.closest('.order-fold:not([open])')); }
   });
-  // The folded parts the reader has opened, for as long as the page stays.
-  const openFolds = new Set();
+  // Only parts the reader asked for in Settings fold here, so they stand open.
+  // One that the reader closes stays closed for as long as the page stays.
+  const closedFolds = new Set();
+  const folds = Object.freeze({
+    has: function (text) { return !closedFolds.has(text); },
+    add: function (text) { closedFolds.delete(text); },
+    delete: function (text) { closedFolds.add(text); }
+  });
 
   function ordinaryVariantGroups(ordinary, results) {
     return ordinary ? window.OrdinarySeating.availableVariantGroups(ordinary, results) : [];
@@ -2076,7 +2082,7 @@
         if (event.items) {
           return OrdinaryRenderer.renderStatement(event.group,
             OrdinaryRenderer.renderSemanticFrame(event.items, presenters),
-            (prefix || '').replace(/\W+/g, '-') + 'order-when-' + (statements += 1), openFolds,
+            (prefix || '').replace(/\W+/g, '-') + 'order-when-' + (statements += 1), folds,
             function () { readerShell.refreshLocation(); });
         }
         const ordinal = ordinals.get(event.id);

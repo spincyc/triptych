@@ -340,7 +340,8 @@ shown, notes hidden) and stays absent.
 
 On Day, `sprinkling=1` and `low-mass-prayers=1` add two parts that only some
 Masses have to Missal mode: the sprinkling with holy water before a Sunday Mass,
-and the prayers after Low Mass at its end. Each stands closed under its label.
+and the prayers after Low Mass at its end. Each stands open under its label, on
+paper too, and the reader may close it for as long as the page stays.
 These do change the events and Contents. An absent key means that the reader has
 not asked, and stays absent. The people's Communion needs no key: it stands at its
 place under the statement of when it is given. The Ordinary's own conditions say

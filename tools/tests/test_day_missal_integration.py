@@ -38,6 +38,13 @@ class DayMissalIntegrationTests(unittest.TestCase):
         ):
             self.assertIn(token, source)
 
+    def test_parts_asked_for_in_settings_stand_open_until_the_reader_closes_them(self) -> None:
+        source = text(JS)
+        self.assertIn("has: function (text) { return !closedFolds.has(text); }", source)
+        self.assertIn("(statements += 1), folds,", source)
+        # The undated Order asks nobody first, so its folds begin closed.
+        self.assertIn("node.open = folds.has(group.text);", text(PUBLIC_RENDERER))
+
     def test_read_default_and_bounded_mode_surface(self) -> None:
         html = text(HTML)
         self.assertIn('data-mode="read"', html)

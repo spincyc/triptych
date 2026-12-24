@@ -719,8 +719,8 @@
 
   /**
    * The statement of when some parts are said, over those parts. A `folded`
-   * statement is a label that closes them; `folds` holds the labels the reader
-   * has opened, so that drawing the page again keeps them open.
+   * statement is a label that closes them; `folds` says which labels stand
+   * open, so that drawing the page again keeps them as the reader left them.
    */
   function renderStatement(group, body, id, folds, onToggle) {
     const node = T.el(group.folded ? 'details' : 'div', group.folded ? 'order-fold' : 'order-when');
