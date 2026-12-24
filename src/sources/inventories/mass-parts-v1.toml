@@ -3422,7 +3422,7 @@ stages = ["low-countries-2026-12:transiturus-1264"]
 [[changes]]
 use = "roman"
 part = "feasts"
-state = "added"
+state = "rubric"
 says = "The pope orders a yearly feast of the Body and Blood of Christ for every church, on the Thursday after the first Sunday after Pentecost. He sends the Mass and the other services of the day with his letter."
 pin = "6ca47d7e2264"
 transition = "low-countries-2026-12:liege-corpus-to-transiturus"
@@ -24644,7 +24644,7 @@ id = "north"
 title = "The North and the Baltic"
 called = "the Mass in the North"
 group = "Dioceses and countries"
-about = "The Mass in Norway, Iceland, Denmark, Sweden, Finland and the old Baltic lands: the first missionaries, the medieval rules and Missals, the Lutheran orders that replaced them, what Rome refused a Swedish king, and the Catholic Mass in Swedish since 1969."
+about = "The Mass in Norway, Iceland, Denmark, Sweden, Finland and the old Baltic lands: the first missionaries, the medieval rules and Missals, the Lutheran orders that replaced them, what Rome refused a Swedish king, and the renewed Catholic Mass in Swedish of 1969."
 open = "1519.offertory"
 traditions = ["nidaros-provincial-missal", "lund-print", "uppsala-1513-print", "turku-aboense-missal", "north-danube-2026-12:mission", "north-danube-2026-12:iceland", "north-danube-2026-12:nordic-letters", "north-danube-2026-12:sweden", "north-danube-2026-12:birgittines", "north-danube-2026-12:strangnas", "north-danube-2026-12:denmark", "north-danube-2026-12:livonia", "north-danube-2026-12:sweden-rome", "north-danube-2026-12:stockholm"]
 
@@ -25149,8 +25149,8 @@ change = 0
 use = "north"
 part = "communion"
 state = "first"
-says = "There is no priest at Birka in Sweden. Frideburg, an old Christian woman, keeps a little wine for almost three years. It is to be dripped into her mouth when she dies, because she cannot have Communion."
-pin = "d7c7daac97b6"
+says = "There is no priest at Birka in Sweden. Frideburg, an old Christian woman, keeps a little wine for almost three years, to be dripped into her mouth when she dies. Then a priest comes after all, and she receives Communion from him before her death."
+pin = "b4e8f6577745"
 transition = "north-danube-2026-12:to-mission-birka"
 change = 0
 
@@ -25473,8 +25473,8 @@ change = 1
 use = "north"
 part = "cup"
 state = "rubric"
-says = "King John asks the pope for the cup for lay people. Rome refuses, because it had led to disorder and contempt in the lands of the emperor."
-pin = "7b9dad9f6942"
+says = "King John asks the pope for the cup for lay people. Rome refuses, because it had led to disorder and contempt in the lands of the emperor. If the king himself insists, he alone may have it, but only in secret."
+pin = "de6ee9320e46"
 transition = "north-danube-2026-12:to-john-1578"
 change = 2
 
@@ -25508,7 +25508,7 @@ change = 5
 [[changes]]
 use = "north"
 part = "language"
-state = "replaced"
+state = "first"
 says = "Catholics in Sweden begin to use the renewed Mass in Swedish, with all four Eucharistic Prayers, about twenty prefaces and the longer cycle of readings."
 pin = "d25c01aedc7e"
 transition = "north-danube-2026-12:to-stockholm-1969"
@@ -30275,7 +30275,7 @@ id = "croatia"
 title = "Croatia and Slovenia"
 called = "the Mass in Croatia and Slovenia"
 group = "Dioceses and countries"
-about = "The Latin Mass at Zagreb, which kept a rite of its own until 1788, on the Dalmatian coast, in Bosnia and in the Slovene lands. Its readings, and later its songs and prayers, were put into the spoken language long before the twentieth century. The Mass in Old Slavonic has a page of its own."
+about = "The Latin Mass at Zagreb, whose cathedral kept a rite of its own until 1788, on the Dalmatian coast, in Bosnia and in the Slovene lands. Its readings, and later its songs and prayers, were put into the spoken language long before the twentieth century. The Mass in Old Slavonic has a page of its own."
 open = "1495.readings"
 traditions = ["zagreb-diocesan-missal", "north-danube-2026-12:zagreb", "north-danube-2026-12:croatia", "north-danube-2026-12:slovenia"]
 
@@ -30541,7 +30541,7 @@ change = 0
 use = "croatia"
 part = "language"
 state = "rubric"
-says = "Pope Benedict XIV allows only the old Slavonic language, written in its own Glagolitic letters, for the liturgy. Books in spoken Croatian and Latin letters, called “šćavet”, are forbidden."
+says = "Where Mass is not said in Latin, Pope Benedict XIV allows only the old Slavonic language, written in its own Glagolitic letters. Books in spoken Croatian and Latin letters, called “šćavet”, are forbidden. They stay in use all the same, says a historian."
 pin = "c88ae7cd9606"
 transition = "north-danube-2026-12:to-ex-pastorali-1754"
 change = 0
@@ -30568,8 +30568,8 @@ change = 1
 use = "croatia"
 part = "language"
 state = "first"
-says = "The bishop of Senj brings out the prayers and readings of the Mass in spoken Croatian. Only the words of consecration, which the priest says over bread and wine, are left out."
-pin = "b5cb0c406f8c"
+says = "The bishop of Senj lets the prayers and readings of the Mass be printed in spoken Croatian. The consecration of bread and wine is left out, says one study. Another says that such books held all that is said aloud at Mass."
+pin = "fce6f0bae22b"
 transition = "north-danube-2026-12:to-jezic-1824"
 change = 0
 
@@ -30643,7 +30643,7 @@ id = "low-countries"
 title = "The Low Countries"
 called = "the Mass in the old dioceses of the Low Countries"
 group = "Dioceses and countries"
-about = "The Mass at Liège, Cambrai, Tournai, Arras, Saint-Omer, Utrecht and in the dioceses founded in 1559. The feast of Corpus Christi began here. After the Council of Trent each diocese found its own way to the Roman Missal."
+about = "The Mass at Liège, Cambrai, Tournai, Arras, Saint-Omer, Utrecht and in the dioceses founded in 1559. The feast of Corpus Christi began here. After the Council of Trent the Roman Missal was ordered in one diocese after another; for Liège and Utrecht no such order was found."
 open = "1246.feasts"
 traditions = ["low-countries-2026-12:low-countries", "historic-liege-use", "historic-tournai-use", "french-local-round2-cambrai", "historic-arras-use", "french-dioceses-b-batch4:therouanne", "french-dioceses-b-batch4:saint-omer", "central-europe-round3:utrecht"]
 
@@ -30955,7 +30955,7 @@ change = 0
 [[changes]]
 use = "low-countries"
 part = "feasts"
-state = "added"
+state = "rubric"
 says = "The bishop of Liège orders a new feast every year in honour of Christ’s Body and Blood in the Sacrament. It falls on the Thursday after Trinity Sunday. Later it is known as Corpus Christi, “the Body of Christ”."
 pin = "9da01c7c4deb"
 transition = "low-countries-2026-12:trinity-stephen-to-liege-1246"
@@ -30974,7 +30974,7 @@ change = 1
 use = "low-countries"
 part = "feasts"
 state = "rubric"
-says = "In 1247 only one church in the whole diocese of Liège obeys and keeps the new feast: Saint Martin’s in the city. Others call it a novelty."
+says = "The Life of Juliana tells that in 1247 only one church in the whole diocese of Liège keeps the new feast: Saint Martin’s in the city. Others call it a novelty."
 pin = "41811e5ee8a9"
 transition = "low-countries-2026-12:liege-1246-to-liege-1247"
 change = 0
@@ -31099,8 +31099,8 @@ change = 3
 [[changes]]
 use = "low-countries"
 part = "gloria"
-state = "first"
-says = "In the weeks before Lent the joyful hymn “Glory to God” is silent. At Liège it is sung all the same when a feast of Mary, 2 February or 25 March, falls in this time."
+state = "rubric"
+says = "From the third Sunday before Lent until Easter the joyful hymn “Glory to God” is silent. The bishop of Liège orders that it be sung all the same on two feasts of Mary, 2 February and 25 March, when they fall in this time."
 pin = "d6f37b673384"
 transition = "low-countries-2026-12:cologne-1281-to-liege-1287"
 change = 4
@@ -31298,8 +31298,8 @@ change = 0
 use = "low-countries"
 part = "offertory"
 state = "first"
-says = "At Utrecht one bow and one prayer to the Trinity serve for bread and cup together. It is offered for all the faithful, living and dead."
-pin = "609bce4be603"
+says = "The Missal of Utrecht has no separate prayers for the bread and for the cup. The same three prayers serve for both: “In a humble spirit”, a call to God to bless the gifts, and, bowing, “Receive, holy Trinity”."
+pin = "f8e978377259"
 transition = "low-countries-2026-12:micrologus-ordo-to-utrecht-1514"
 change = 1
 
@@ -31414,7 +31414,7 @@ change = 0
 [[changes]]
 use = "low-countries"
 part = "book"
-state = "rubric"
+state = "first"
 says = "The Roman Missal of Pope Pius V comes off the press at Liège in 1574. Two years before, the Roman prayer book for the clergy had been printed there."
 pin = "292d45a3c85d"
 transition = "low-countries-2026-12:roman-stages-1570-to-liege-1574"
@@ -31600,7 +31600,7 @@ id = "switzerland-savoy"
 title = "Basel, Chur, Lausanne and Geneva"
 called = "the Mass in the dioceses of Switzerland and Savoy"
 group = "Dioceses and countries"
-about = "The Mass in four old dioceses between France, Germany and Italy. Basel made its Missal Roman in 1586. Chur printed its own again three years later. At Lausanne the Roman liturgy was ordered in 1854."
+about = "The Mass in four old dioceses between France, Germany and Italy. Basel made its Missal Roman in 1586. Chur printed its own again three years later and gave it up in the seventeenth century."
 open = "1586.offertory"
 traditions = ["low-countries-2026-12:basel", "low-countries-2026-12:chur", "low-countries-2026-12:lausanne", "low-countries-2026-12:geneva", "german-regional:swiss", "french-dioceses-b-batch4:tarentaise"]
 
@@ -31717,7 +31717,7 @@ stages = ["low-countries-2026-12:geneva-1603"]
 [[events]]
 use = "switzerland-savoy"
 id = "1605"
-title = "The bishop of Chur turns to the Roman Missal"
+title = "The bishop of Chur orders the rules of the Roman Missal"
 stages = ["low-countries-2026-12:chur-1605"]
 
 # ---- Basel, Chur, Lausanne and Geneva, 1646
@@ -31725,7 +31725,7 @@ stages = ["low-countries-2026-12:chur-1605"]
 [[events]]
 use = "switzerland-savoy"
 id = "1646"
-title = "Chur keeps its saints"
+title = "Chur gives up its Missal and keeps its saints"
 stages = ["low-countries-2026-12:chur-1646"]
 
 # ---- Basel, Chur, Lausanne and Geneva, 1854
@@ -31733,7 +31733,7 @@ stages = ["low-countries-2026-12:chur-1646"]
 [[events]]
 use = "switzerland-savoy"
 id = "1854"
-title = "Lausanne becomes Roman"
+title = "Lausanne gets a new book of its own saints"
 stages = ["low-countries-2026-12:lausanne-1854"]
 
 # ---- Basel, Chur, Lausanne and Geneva, 1879
@@ -31820,7 +31820,7 @@ change = 1
 use = "switzerland-savoy"
 part = "offertory"
 state = "first"
-says = "The priest of Chur offers bread and cup each with a prayer of its own: “Receive, holy Father” and “We offer you, Lord, the cup of salvation”. Both prayers later stand in the Roman Missal of 1570."
+says = "The priest of Chur offers bread and cup each with a prayer of its own: “Receive, holy Father” and “We offer you, Lord, the cup of salvation”. The Roman Missal of 1474 already has both prayers."
 pin = "e926b70e1b90"
 transition = "low-countries-2026-12:micrologus-ordo-to-chur-1497"
 change = 2
@@ -31981,17 +31981,26 @@ change = 1
 [[changes]]
 use = "switzerland-savoy"
 part = "book"
-state = "replaced"
-says = "A new bishop of Chur changes course. Seven years after only the books of Chur were allowed, priests must follow the rules of the Roman Missal exactly."
+state = "rubric"
+says = "A new bishop of Chur changes course. In 1605, seven years after an order that only the books of Chur be used, he orders his priests to follow the rules of the Roman Missal exactly."
 pin = "1fdfd75f0f9b"
 transition = "low-countries-2026-12:chur-1589-to-chur-1605"
 change = 0
 
 [[changes]]
 use = "switzerland-savoy"
+part = "book"
+state = "replaced"
+says = "Bishop Johann VI brings in the Roman Missal and the Roman prayer book for the whole diocese of Chur. The old books of Chur go out of use, says a historian of the diocese. He gives no year; Johann was bishop from 1636 to 1661."
+pin = "d6bf055d49d8"
+transition = "low-countries-2026-12:chur-1605-to-chur-1646"
+change = 2
+
+[[changes]]
+use = "switzerland-savoy"
 part = "feasts"
 state = "added"
-says = "With the Roman books in use, the bishop of Chur writes a separate book for the saints of his diocese. It is printed in 1646. Six local saints whom the old daily prayer book did not have are added."
+says = "The bishop of Chur has a separate book printed in 1646 for the saints of his diocese, to be used beside the Roman books. Six local saints whom the old daily prayer book did not have are added."
 pin = "125bada23c2a"
 transition = "low-countries-2026-12:chur-1605-to-chur-1646"
 change = 0
@@ -32007,19 +32016,10 @@ change = 1
 
 [[changes]]
 use = "switzerland-savoy"
-part = "book"
-state = "replaced"
-says = "From 29 June 1854 public worship in the whole diocese of Lausanne must follow the Roman liturgy. This goes for the daily prayers of the clergy and for all other parts."
-pin = "b07979c8d842"
-transition = "low-countries-2026-12:lausanne-1522-to-lausanne-1854"
-change = 0
-
-[[changes]]
-use = "switzerland-savoy"
 part = "feasts"
-state = "added"
-says = "Pope Pius IX approves a book for the saints of the diocese of Lausanne on 27 January 1853. It stands beside the Roman books and does not replace them."
-pin = "e373ff02b038"
+state = "rubric"
+says = "Pope Pius IX approves a new book for the saints of the diocese of Lausanne on 27 January 1853. The diocese had had such a book since 1672."
+pin = "a579a309dcd1"
 transition = "low-countries-2026-12:lausanne-1522-to-lausanne-1854"
 change = 1
 
@@ -32027,8 +32027,8 @@ change = 1
 use = "switzerland-savoy"
 part = "feasts"
 state = "reworded"
-says = "Chur’s own book of saints is corrected, and Rome approves it on 30 January 1879. Saint Gaudentius, whom the book of 1646 had confused with a bishop of Novara, gets his older story back."
-pin = "334a4fad6364"
+says = "Chur’s own book of saints is corrected, and Rome approves it on 30 January 1879. For Saint Gaudentius, a martyr of the land, it goes back to the readings of the old prayer book of Chur. The book of 1646 had made him a bishop of Novara who died in peace."
+pin = "8b2ec8357844"
 transition = "low-countries-2026-12:chur-1646-to-chur-1879"
 change = 0
 
@@ -34550,6 +34550,11 @@ why = "The record names two lines of the anaphora but not what the words mean, s
 transition = "latin-uses:dominican-1603-1604-witnesses"
 change = 0
 why = "The texts of both books are compared on this page and show it."
+
+[[set_aside]]
+transition = "low-countries-2026-12:lausanne-1522-to-lausanne-1854"
+change = 0
+why = "The order of 1854 is about the Divine Office, the daily prayers of the clergy, and does not speak of the Mass."
 
 [[uses]]
 id = "ordinariates"
@@ -40651,14 +40656,13 @@ steps = [
   { at = "switzerland-savoy/1586.book" },
   { at = "aquileia/1596.book" },
   { at = "augsburg/1597.book" },
-  { at = "switzerland-savoy/1605.book" },
   { at = "esztergom/1630.book" },
+  { at = "switzerland-savoy/1646.book" },
   { at = "croatia/1689.book" },
   { at = "mainz/1698.order" },
   { at = "croatia/1788.book" },
   { at = "aquileia/1807.book" },
   { at = "cologne/1852.book" },
-  { at = "switzerland-savoy/1854.book" },
   { at = "paris/1856.book" },
   { at = "trier/1888.book" },
 ]
@@ -40746,7 +40750,7 @@ steps = [
 [[stories]]
 id = "readings-twice"
 title = "The Gospel in Latin, and then once more"
-one_sentence = "Read the Gospel in Latin, then again in the people’s own language: so said a pope to the Slavs in 880, so did the Catholics of Bosnia by 1658, and so Rome answered again and again. In 1964 it no longer asked for the Latin."
+one_sentence = "Read the Gospel in Latin, then once more in the people’s own language: so said a pope to the Slavs in 880, and so Rome answered again and again. Catholics in Bosnia did the same with parts of the Mass by 1658. In 1964 Rome no longer asked for the Latin."
 certainty = "Each step has its own source. No source shows that a later rule was taken from an earlier one."
 steps = [
   { at = "language/880.readings" },
@@ -40878,7 +40882,7 @@ steps = [
 [[stories]]
 id = "one-offering"
 title = "Bread and cup offered together"
-one_sentence = "Carthusians, Cistercians, Dominicans, Premonstratensians, Carmelites, the monks of Saint James at Liège, and the dioceses of Lyon, Cambrai and Utrecht offered the bread and the cup together; the Premonstratensians and the Cistercians gave this up for the Roman way in the seventeenth century."
+one_sentence = "Carthusians, Cistercians, Dominicans, Premonstratensians, Carmelites, the monks of Saint James at Liège, and the dioceses of Lyon and Cambrai offered the bread and the cup together; at Utrecht the same prayers served for both. The Premonstratensians and the Cistercians gave this up for the Roman way in the seventeenth century."
 certainty = "Each step was read in a book of that use, except Lyon, where a visitor describes it. Who began it is not known; the likeness does not show that one took it from another."
 steps = [
   { at = "dominican/1256.offertory" },
@@ -41977,7 +41981,7 @@ steps = [
 [[stories]]
 id = "bread-and-wine-far-north"
 title = "Bread and wine at the edge of the world"
-one_sentence = "In the far North wine and priests were often lacking: a woman at Birka kept wine for her death, Iceland tried berry wine and went without Mass in some places, and Greenland was left with a cloth from its last Mass."
+one_sentence = "In the far North wine and priests were often lacking: a woman at Birka kept wine for her death until a priest came, Iceland tried berry wine and went without Mass in some places, and Greenland was left with a cloth from its last Mass."
 certainty = "The saga and the Life of Anskar were written after the events, and the letter on Greenland rests on hearsay. No text says that berry wine or beer was used at Mass."
 steps = [
   { at = "north/birka.communion" },
@@ -41991,7 +41995,7 @@ steps = [
 [[stories]]
 id = "what-rome-refused-sweden"
 title = "What Rome refused the court of Sweden"
-one_sentence = "Between 1569 and 1578 the Catholic queen and then King John III asked Rome for the cup and for Mass in Swedish; Rome said no."
+one_sentence = "Between 1572 and 1578 the Catholic queen and then King John III asked Rome for the cup, and the king also for Mass in Swedish. Rome said no; only the king himself might take the cup, and only in secret."
 certainty = "The letters are known here from two historians, Biaudet and Theiner, and the letter of 1578 only in German translation."
 steps = [
   { at = "north/1569.cup", says = "Queen Catherine of Sweden" },
@@ -42053,7 +42057,7 @@ steps = [
 [[stories]]
 id = "three-strokes-of-the-bell"
 title = "Three strokes of the bell"
-one_sentence = "When the host is lifted, three strokes of the bell call all who hear them to worship wherever they are. Münster, Cologne, Liège and Cambrai order it in nearly the same words between 1279 and about 1310."
+one_sentence = "When the host is lifted, three strokes of the bell call all who hear them to worship. Münster, Cologne, Liège and Cambrai order it in nearly the same words between 1279 and about 1310. At Cologne the people are to come and worship; in the other three places they are to worship wherever they are."
 certainty = "The four rules were read in one printed edition, whose years are used here. Who wrote the sentence first is not known. The small bell at Saint James’s is another custom."
 steps = [
   { at = "muenster/1279.raising" },
@@ -42066,8 +42070,8 @@ steps = [
 [[stories]]
 id = "basel-and-chur"
 title = "Two neighbours and the Roman Missal"
-one_sentence = "In 1586 the bishop of Basel has his Missal rewritten after the Roman one. Three years later the bishop of Chur prints his own again, until another bishop turns to the Roman book in 1605."
-certainty = "The two Missals of Basel were compared on page images. The story of Chur after 1497 is told by two historians."
+one_sentence = "In 1586 the bishop of Basel has his Missal rewritten after the Roman one. Three years later the bishop of Chur prints his own again. In 1605 another bishop orders the rules of the Roman book, and a later one gives up the Missal of Chur."
+certainty = "The two Missals of Basel were compared on page images. The story of Chur after 1497 is told by two historians. They do not agree on when the Missal of Chur went out of use: under the bishop of 1605, or only under a bishop of 1636–1661."
 steps = [
   { at = "switzerland-savoy/1480.offertory", says = "The priest of Basel asks" },
   { at = "switzerland-savoy/1586.book" },
@@ -42076,6 +42080,7 @@ steps = [
   { at = "switzerland-savoy/1586.chant" },
   { at = "switzerland-savoy/1589.book" },
   { at = "switzerland-savoy/1605.book" },
+  { at = "switzerland-savoy/1646.book" },
   { at = "switzerland-savoy/1646.feasts" },
 ]
 
