@@ -42,6 +42,13 @@
     return error;
   }
 
+  /** A place in the words a reader is asked with, never its code. */
+  function placeWords(T, id) {
+    const Controls = root.TriptychSourceChoiceControls;
+    return Controls && Controls.regionWords ? Controls.regionWords(T, id)
+      : id === 'universal' ? 'The whole Church' : T.titleCase(id.replace(/-/g, ' '));
+  }
+
   /** The day as one calendar keeps it in the place both sides share. */
   function branchOf(derived, territory) {
     const options = derived.options || [];
@@ -139,6 +146,15 @@
     return (result.events || []).length ? null : (result.unresolvedChoices || [])[0] || null;
   }
 
+  /** Whether the book has a weekday take its prayers from another Mass, as Read asks for them. */
+  async function prayersToChoose(input, side, mass) {
+    const own = (mass.propers || []).some(function (row) { return row.name === 'Collect'; });
+    if (mass.kind !== 'seasonal' || own) return false;
+    const rubrics = await input.load('structure/rubrics/' + side.derived.calendar + '.json');
+    return Boolean(input.Model.weekdayOrationChoices({ derived: side.derived, rubrics: rubrics,
+      structure: side.structure, territory: side.branch.option, mass: mass.key }));
+  }
+
   async function build(input) {
     const { Comparison, View } = requireCompare();
     const comparison = input.state.comparison;
@@ -219,11 +235,15 @@
         structure: side.structure,
         mass: mass,
         bible: bible,
-        fragments: loaded.fragments, companion: loaded.companion
+        fragments: loaded.fragments, companion: loaded.companion,
+        // The service that this book prints apart, before the Mass.
+        before: side.result.precedingService && side.result.precedingService.label || null,
+        prayersToChoose: await prayersToChoose(input, side, mass)
       };
     }));
     if (!input.isCurrent()) return null;
-    const rendered = View.render({ view: view, sides: renderedSides });
+    const rendered = View.render({ view: view, sides: renderedSides,
+      place: territory === 'universal' ? null : placeWords(input.T, territory) });
     return { view: view, rendered: rendered, derived: results.map(function (row) {
       return row.derived;
     }) };
@@ -295,7 +315,7 @@
     });
     input.commitOutcomePresentation({
       mode: 'compare', outcome: 'ready', outcomeClass: 'ready',
-      metadata: editions.join(' · ') + ' · ' + view.anchor.territorialContext +
+      metadata: editions.join(' · ') + ' · ' + placeWords(root.Triptych, view.anchor.territorialContext) +
         ' · ' + input.humanLanguage(state.languages.orations) + ' orations'
     });
     const unavailable = view.units.some(function (unit) {
@@ -327,6 +347,8 @@
       : 'One of these missals has more than one Mass here. Choose the one to compare.');
     const pair = T.el('div', 'compare-calendar-pair');
     built.sides.forEach(function (side, index) {
+      // Each book names its Masses from its own titles.
+      T.useTitles(side.structure, input.state);
       const column = T.el('div', 'compare-calendar-side');
       column.dataset.compareSide = side.id;
       column.appendChild(T.el('h3', null, T.missalLabel(missalOf(side))));
@@ -348,6 +370,7 @@
       }
       pair.appendChild(column);
     });
+    T.useTitles(built.sides[0].structure, input.state);
     page.append(lead, pair);
     root.TriptychSourceChoiceControls.replaceReading(document.getElementById('reader-document'), page, runtime);
     document.getElementById('reader-document').setAttribute('aria-busy', 'false');
@@ -439,8 +462,7 @@
     // The page names the Mass of each book; the view has only its key.
     const shown = document.querySelectorAll('.compare-calendar-side');
     const list = input.T.el('dl');
-    [['Date', input.longDate(view.anchor.civilDate)], ['Place', view.anchor.territorialContext === 'universal'
-      ? 'The whole Church' : input.T.titleCase(String(view.anchor.territorialContext).replace(/-/g, ' '))]].forEach(function (row) {
+    [['Date', input.longDate(view.anchor.civilDate)], ['Place', placeWords(input.T, view.anchor.territorialContext)]].forEach(function (row) {
       list.appendChild(input.T.el('dt', null, row[0]));
       list.appendChild(input.T.el('dd', null, row[1]));
     });
@@ -483,10 +505,8 @@
         });
         if (sequence !== serial) return;
         const codes = territoryCodes(input.runtime.derived, derived);
-        const Controls = root.TriptychSourceChoiceControls;
         fill(territorySelect, codes.map(function (id) {
-          return { id: id, label: Controls && Controls.regionWords ? Controls.regionWords(input.T, id)
-            : id === 'universal' ? 'The whole Church' : input.T.titleCase(id.replace(/-/g, ' ')) };
+          return { id: id, label: placeWords(input.T, id) };
         }), 'Choose a place');
         territorySelect.disabled = !codes.length;
         // Most days are kept alike everywhere, and there is nothing to ask.
@@ -544,6 +564,7 @@
     build: build,
     derivePeer: derivePeer,
     territoryCodes: territoryCodes,
+    placeWords: placeWords,
     sideRequest: sideRequest,
     preflight: preflight,
     settlePlace: settlePlace,

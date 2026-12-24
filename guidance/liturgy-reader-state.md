@@ -218,8 +218,13 @@ Day Compare fixes the state's civil date and a named territorial context, then
 resolves each edition side independently before comparing semantic units. Every
 part of both Masses has a row, in the order each book says them. Parts with the
 same known slot share a row; a part with no known slot shares one only with a
-part of the same printed name (`printed-name-only`), and otherwise stands alone.
-That is a place on the page and claims no relation between the texts. A choice
+part of the same printed name, or of the other name that `SAME_PARTS` in
+`reader-comparison.js` lists for it (`printed-name-only`), and otherwise stands
+alone. That is a place on the page and claims no relation between the texts. An
+empty side says that its Mass has no such part only where the record of that
+Mass is whole and leaves no part without a known slot; otherwise it says that
+nothing is set beside the part, that the book has a separate service before the
+Mass, or that the prayers of the weekday are to be chosen. A choice
 the book leaves open inside a Mass shows all its texts. Where a side has several
 Masses on the day, or a Mass several forms, the page asks which one to compare.
 `mass` and `form` name it for the first missal, `peer-mass` and `peer-form` for
