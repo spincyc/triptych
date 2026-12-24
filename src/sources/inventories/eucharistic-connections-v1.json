@@ -575,6 +575,17 @@
       ],
       "certainty": "The archbishop of Paris named the old book as a source in 1738, and texts agree. The number of dioceses comes from a study of 2009.",
       "what_would_change_our_mind": "A list of the dioceses that shows fewer Missals with the Paris prayers."
+    },
+    {
+      "id": "gm-chain-rhine-prayers",
+      "title": "From a bishop’s book to every priest’s Missal",
+      "one_sentence": "Two prayers that a bishop said at Minden about 1030 stand in the book of an archbishop of Mainz about 1250, and in 1482 in the printed Missal that every priest of Mainz used.",
+      "links": [
+        "gm-minden-to-mainz-1249",
+        "gm-mainz-1249-to-1482"
+      ],
+      "certainty": "The likeness of the words is certain. The way from one book to the next is not known.",
+      "what_would_change_our_mind": "An older book from another region with the same two prayers, or a Mainz Missal from between 1250 and 1480 without them."
     }
   ],
   "parallels": [
@@ -2252,6 +2263,66 @@
             "lyon": "Immola Deo sacrificium laudis et redde altissimo vota tua"
           },
           "english": "Offer to God a sacrifice of praise, and pay your vows to the Most High"
+        }
+      ]
+    },
+    {
+      "id": "gm-par-gifts",
+      "title": "The prayers over the bread and the wine at Minden and Mainz",
+      "relationship_ids": [
+        "gm-minden-to-mainz-1249",
+        "gm-mainz-1249-to-1482"
+      ],
+      "witnesses": [
+        {
+          "key": "minden",
+          "label": "Minden, about 1030",
+          "language": "la",
+          "locus": "Ordo IV, pp. 184–185",
+          "source_id": "rel-martene-1763-book",
+          "read_from": "printed edition"
+        },
+        {
+          "key": "mainz1249",
+          "label": "Mainz, 1249–1251",
+          "language": "la",
+          "locus": "Ordo XVII, pp. 216–217",
+          "source_id": "rel-martene-1763-book",
+          "read_from": "printed edition"
+        },
+        {
+          "key": "mainz1482",
+          "label": "Mainz, printed Missal of 1482",
+          "language": "la",
+          "locus": "images 239 and 269",
+          "source_id": "rel-mainz-1482-order-book",
+          "read_from": "page image"
+        }
+      ],
+      "rows": [
+        {
+          "text": {
+            "minden": "Sanctifica, Domine, hanc oblationem, ut nobis unigeniti Filii tui Domini nostri Jesu Christi corpus fiat",
+            "mainz1249": "Sanctifica, quaesumus Domine, hanc oblationem, et praesta ut nobis Unigeniti Filii tui Corpus fiat",
+            "mainz1482": "Sanctifica quesumus domine hanc oblationem et presta ut nobis vnigeniti filij tui domini nostri ihesu christi verum corpus fiat"
+          },
+          "english": "Make this offering holy, Lord, that it may become for us the Body of your only Son (Mainz 1482: the true Body)"
+        },
+        {
+          "text": {
+            "minden": "Oblatum tibi, Domine, calicem sanctifica, ut nobis unigeniti tui Domini nostri Jesu Christi sanguis fiat",
+            "mainz1249": "Oblatum tibi calicem, quaesumus Domine, sanctifica, et praesta ut nobis Unigeniti Filii tui Sanguis fiat",
+            "mainz1482": "Oblatum tibi hunc calicem quesumus domine sanctifica et presta ut nobis vnigeniti filij tui domini nostri ihesu christi verus sanguis fiat"
+          },
+          "english": "Make holy the cup offered to you, Lord, that it may become for us the Blood of your only Son (Mainz 1482: the true Blood)"
+        },
+        {
+          "text": {
+            "minden": "Habete vinculum pacis, et charitatis, ut apti sitis sacrosanctis Mysteriis",
+            "mainz1249": "Habete vinculum pacis et caritatis, ut apti sitis sacrosanctis mysteriis",
+            "mainz1482": "Habete vinculum pacis et caritatis ut apti sitis sacrosanctis misterijs christi"
+          },
+          "english": "Have the bond of peace and love, that you may be fit for the most holy mysteries"
         }
       ]
     }

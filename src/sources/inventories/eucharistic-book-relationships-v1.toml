@@ -2810,6 +2810,22 @@ inspection_status = "inspected"
 inspection = "Read on the page images of the copy at the Bibliothèque Sainte-Geneviève, Paris. Canon to the end of Mass, images 272–277."
 checked_on = "2026-12-23"
 
+[[sources]]
+id = "rel-mainz-1482-order-book"
+title = "Missale Moguntinum (Würzburg: Georg Reyser, 1482), Bavarian State Library, Rar. 957 (bsb00032958)"
+url = "https://www.digitale-sammlungen.de/en/view/bsb00032958"
+inspection_status = "inspected"
+inspection = "The Order of Mass and the Canon were read on images 239–244 and 257–272."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "rel-martene-1763-book"
+title = "E. Martène, De antiquis Ecclesiae ritibus, new edition, vol. 1 (Antwerp, 1763), book 1, chapter 4, article 12"
+url = "https://archive.org/details/bub_gb_NGhTc2PN5h4C"
+inspection_status = "inspected"
+inspection = "Ordo IV (the bishop’s Mass of Minden), Ordo XIII (a pontifical of Salzburg) and Ordo XVII (the pontifical of Archbishop Christian of Mainz) were read, pp. 176–188, 207–208 and 216–217. Read in the scan’s text layer, which has reading errors."
+checked_on = "2026-12-23"
+
 [[entities]]
 id = "pre-tridentine-roman-curial-tradition"
 kind = "textual-tradition"
@@ -4433,6 +4449,30 @@ basis = "Read on the page."
 limitations = "Only the Canon and the end of the Mass were read."
 evidence = [
   { source_id = "rel-poitiers-1498-book", locus = "image 277" },
+]
+
+[[entities]]
+id = "gm-mainz-pontifical-1249"
+label = "Bishop’s Mass in the pontifical of Archbishop Christian of Mainz, 1249–1251"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The private prayers of the bishop from the offertory to the end of Mass."
+basis = "Printed by Martène as his Ordo XVII."
+limitations = "Read in Martène’s edition, not in the manuscript in Paris."
+evidence = [
+  { source_id = "rel-martene-1763-book", locus = "Ordo XVII, pp. 216–217 (scan leaves 258–259)" },
+]
+
+[[entities]]
+id = "gm-salzburg-pontifical"
+label = "Bishop’s Mass in an old pontifical of Salzburg"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The private prayers of the bishop and his clergy from the offertory to Communion."
+basis = "Printed by Martène as his Ordo XIII."
+limitations = "Martène only says that the book was about six hundred years old. Read in his edition, not in the manuscript."
+evidence = [
+  { source_id = "rel-martene-1763-book", locus = "Ordo XIII, pp. 207–208 (scan leaves 249–250)" },
 ]
 
 [[relationships]]
@@ -7415,6 +7455,59 @@ limitations = "Which had it first is not known. Both may have it from an older h
 evidence = [
   { source_id = "rel-angers-1489-book", locus = "image 279" },
   { source_id = "rel-poitiers-1498-book", locus = "image 277" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "gm-minden-to-mainz-1249"
+kind = "shared-text"
+label = "Minden and Mainz ask with almost the same words that the gifts become Body and Blood"
+from = "eucharistic-books:entity:dc-missa-illyrica"
+to = "eucharistic-books:entity:gm-mainz-pontifical-1249"
+certainty = "sourced"
+scope = "“Sanctifica … hanc oblationem”, “Oblatum tibi … calicem”, “Habete vinculum pacis”, “Pax Christi et Ecclesiae”, and the song of the three young men after Mass."
+basis = "Both texts stand in the same edition and were compared there."
+limitations = "Shared words do not prove that Mainz took them from Minden. Both may follow an older book of the region."
+evidence = [
+  { source_id = "rel-martene-1763-book", locus = "Ordo IV, pp. 184–186" },
+  { source_id = "rel-martene-1763-book", locus = "Ordo XVII, pp. 216–217" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "gm-mainz-1249-to-1482"
+kind = "shared-text"
+label = "The printed Missal of Mainz has the bishop’s prayers of 1249"
+from = "eucharistic-books:entity:gm-mainz-pontifical-1249"
+to = "western:mainz-usuarium-28"
+certainty = "sourced"
+scope = "The two prayers over the gifts, “Habete vinculum pacis”, and the wish at Communion that the Body of Christ “keep me and lead me to eternal life”."
+basis = "The Missal was read on page images and the pontifical in Martène’s edition."
+limitations = "The books of the two hundred years between them were not compared. The Missal adds “our Lord Jesus Christ” and “true”."
+evidence = [
+  { source_id = "rel-martene-1763-book", locus = "Ordo XVII, pp. 216–217" },
+  { source_id = "rel-mainz-1482-order-book", locus = "images 239 and 269–271" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "gm-minden-to-salzburg"
+kind = "shared-text"
+label = "The old bishop’s book of Salzburg has a shorter form of the Mass of Minden"
+from = "eucharistic-books:entity:dc-missa-illyrica"
+to = "eucharistic-books:entity:gm-salzburg-pontifical"
+certainty = "attributed"
+scope = "The order of private prayers from the offertory to Communion."
+basis = "Martène says so in his introduction to the Salzburg text."
+limitations = "The two texts were not compared line by line here. Martène thought that the book of Minden itself came from Salzburg; present-day catalogues place it at Minden."
+evidence = [
+  { source_id = "rel-martene-1763-book", locus = "Ordo XIII, pp. 207–208 and introduction" },
 ]
 comparison_ids = []
 git_ancestry = false

@@ -15117,9 +15117,14 @@ id = "trier"
 title = "Trier"
 called = "the Mass of Trier"
 group = "Dioceses and countries"
-about = "The Mass of the old archdiocese of Trier on the Moselle. In 1608 it took over many Roman prayers, but it had a Missal of its own until 1888."
+about = "The Mass of the old archdiocese of Trier on the Moselle. In 1608 it took over many Roman prayers and kept its own words at the peace. It had a Missal of its own until 1888."
 open = "1608.offertory"
-traditions = ["central-orders-2026-12:trier"]
+traditions = ["central-orders-2026-12:trier", "german-regional:trier-propers"]
+
+[[uses.parts]]
+id = "opening"
+name = "Entrance song"
+group = "Opening"
 
 [[uses.parts]]
 id = "readings"
@@ -15150,6 +15155,16 @@ original = "Orate fratres"
 group = "Offering"
 
 [[uses.parts]]
+id = "raising"
+name = "Raising of the Host and the cup"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "peace"
+name = "Kiss of peace"
+group = "Communion"
+
+[[uses.parts]]
 id = "communion"
 name = "Prayers at Communion"
 group = "Communion"
@@ -15160,8 +15175,18 @@ name = "Blessing and last Gospel"
 group = "Conclusion"
 
 [[uses.parts]]
+id = "people"
+name = "What the people do"
+group = "The whole book"
+
+[[uses.parts]]
 id = "chant"
 name = "Sequences"
+group = "The whole book"
+
+[[uses.parts]]
+id = "songs"
+name = "Latin chant"
 group = "The whole book"
 
 [[uses.parts]]
@@ -15315,6 +15340,207 @@ pin = "6b3fabeca5fb"
 transition = "central-orders-2026-12:trier-1608-to-1888"
 change = 0
 
+# ---- Trier, 1345
+
+[[events]]
+use = "trier"
+id = "1345"
+title = "Archbishop Baldwin’s book of rules"
+stages = ["germany-2026-12:trier-1345"]
+
+# ---- Trier, 1498
+
+[[events]]
+use = "trier"
+id = "1498"
+title = "The printed Missal of Trier"
+stages = ["central-orders-2026-12:trier-1498"]
+
+# ---- Trier, 1549
+
+[[events]]
+use = "trier"
+id = "1549"
+title = "A council of the province of Trier"
+stages = ["germany-2026-12:trier-1549"]
+
+# ---- Trier, 1802
+
+[[events]]
+use = "trier"
+id = "1802"
+title = "Paris books in the cathedral of Trier"
+stages = ["germany-2026-12:trier-1802"]
+
+# ---- Trier, 1863
+
+[[events]]
+use = "trier"
+id = "1863"
+title = "The chant of Trier is printed"
+stages = ["germany-2026-12:trier-1863"]
+
+# ---- Trier, 1975
+
+[[events]]
+use = "trier"
+id = "1975"
+title = "Own Masses beside the German Missal"
+stages = ["german-regional:trier-1975-propers-approval"]
+
+[[changes]]
+use = "trier"
+part = "book"
+state = "first"
+says = "Archbishop Baldwin makes one book of rules for the services, that of Trier cathedral, binding in the whole diocese."
+pin = "349b8f974473"
+transition = "germany-2026-12:micrologus-ordo-to-trier-1345"
+change = 0
+
+[[changes]]
+use = "trier"
+part = "peace"
+state = "first"
+says = "The priest kisses the altar cloth and says “The peace of Christ”, then the book: “and of the Church abound in your hearts”. He passes on the kiss with “Peace be with you. Keep among you the bond of peace and love”."
+pin = "52be5b38d82e"
+transition = "germany-2026-12:micrologus-to-trier-1498"
+change = 0
+
+[[changes]]
+use = "trier"
+part = "communion"
+state = "first"
+says = "Before he receives, the priest greets the Body and then the Blood of Christ: “Hail for ever, highest sweetness”."
+pin = "a90a516d183d"
+transition = "germany-2026-12:micrologus-to-trier-1498"
+change = 1
+
+[[changes]]
+use = "trier"
+part = "communion"
+state = "first"
+says = "While his fingers are washed the priest says “The Lord made clay of spittle and put it on my eyes, and I went and washed and saw and believed in God”. The hymn “Jesus, our redemption” follows."
+pin = "0fbb2920a2c2"
+transition = "germany-2026-12:micrologus-to-trier-1498"
+change = 2
+
+[[changes]]
+use = "trier"
+part = "closing"
+state = "first"
+says = "Back in the sacristy the priest prays the song of the three young men in the furnace, two psalms and the song of old Simeon, “Now, Lord, you let your servant go in peace”."
+pin = "bcbe508ee522"
+transition = "germany-2026-12:micrologus-to-trier-1498"
+change = 3
+
+[[changes]]
+use = "trier"
+part = "raising"
+state = "first"
+says = "From the raising of the Host until “Lamb of God” the organ is silent and nothing is sung, not even against plague or war. All kneel or lie on the ground and thank Christ for his death."
+pin = "de491682b230"
+transition = "germany-2026-12:trier-1498-to-trier-1549"
+change = 0
+
+[[changes]]
+use = "trier"
+part = "people"
+state = "first"
+says = "A bell is rung at the Gospel of the high Mass, so that people who live near can come to see the Host and the cup raised."
+pin = "3acfeba8b572"
+transition = "germany-2026-12:trier-1498-to-trier-1549"
+change = 1
+
+[[changes]]
+use = "trier"
+part = "people"
+state = "rubric"
+says = "A public Mass needs at least two people besides the priest. At a private Mass one person must be there to answer."
+pin = "d9e7001e1680"
+transition = "germany-2026-12:trier-1498-to-trier-1549"
+change = 2
+
+[[changes]]
+use = "trier"
+part = "book"
+state = "rubric"
+says = "Each diocese of the province keeps to its own Missal. A diocese without one takes that of Trier. No foreign Missal may be used, in public or in private."
+pin = "87284ea420ea"
+transition = "germany-2026-12:trier-1498-to-trier-1549"
+change = 3
+
+[[changes]]
+use = "trier"
+part = "peace"
+state = "rubric"
+says = "The words at the kiss of peace stay as they were, word for word: “The peace of Christ and of the Church abound in your hearts. Peace be with you. Keep among you the bond of peace and love”."
+pin = "962b6f3d073a"
+transition = "germany-2026-12:trier-1498-to-1608-communion"
+change = 0
+
+[[changes]]
+use = "trier"
+part = "communion"
+state = "reworded"
+says = "In the prayer after the Our Father the apostle John is no longer named beside Peter, Paul and Andrew."
+pin = "934465d5eb81"
+transition = "germany-2026-12:trier-1498-to-1608-communion"
+change = 1
+
+[[changes]]
+use = "trier"
+part = "communion"
+state = "reworded"
+says = "When a piece of the Host is dropped into the cup, the priest asks only that it lead to eternal life. The older prayer also asked for “health of mind and body”."
+pin = "ded8e216d61a"
+transition = "germany-2026-12:trier-1498-to-1608-communion"
+change = 2
+
+[[changes]]
+use = "trier"
+part = "raising"
+state = "replaced"
+says = "The priest kneels on both knees before and after he raises the Host, and again before and after the cup. Before, he bent one knee after each."
+pin = "8663abe00d5f"
+transition = "germany-2026-12:trier-1549-to-1608"
+change = 0
+
+[[changes]]
+use = "trier"
+part = "opening"
+state = "rubric"
+says = "In Advent the parish Mass of every Sunday opens with the same song, “Drop down dew, heavens”. In Eastertide it is the song of Easter Day, and later the song of the Trinity."
+pin = "690536bd62d8"
+transition = "germany-2026-12:trier-1549-to-1608"
+change = 1
+
+[[changes]]
+use = "trier"
+part = "book"
+state = "replaced"
+says = "Under French rule the cathedral of Trier uses the Mass books of Paris. Napoleon wanted them in the whole empire. Later the cathedral goes back to the books of Trier."
+pin = "ea9e52ea5209"
+transition = "germany-2026-12:trier-1706-to-trier-1802"
+change = 0
+
+[[changes]]
+use = "trier"
+part = "songs"
+state = "first"
+says = "The cathedral organist Michael Hermesdorff prints the old Latin chant of Trier for the Mass. It had not been printed before."
+pin = "1d01680f572c"
+transition = "germany-2026-12:trier-1802-to-trier-1863"
+change = 0
+
+[[changes]]
+use = "trier"
+part = "feasts"
+state = "added"
+says = "Rome confirms the Masses that Trier keeps for its own saints. They are used beside the new German Missal."
+pin = "73d92252a138"
+transition = "germany-2026-12:german-missal-to-trier-1975"
+change = 0
+
 # ============================================================================
 # Cologne
 # ============================================================================
@@ -15324,14 +15550,34 @@ id = "cologne"
 title = "Cologne"
 called = "the Mass of Cologne"
 group = "Dioceses and countries"
-about = "The Mass of the archdiocese of Cologne. Its last Missal of its own came out in 1756. Rome refused a new one in 1850."
+about = "The Mass of the archdiocese of Cologne. Its last Missal of its own came out in 1756. Rome refused a new one in 1850. Today it keeps its own saints in a separate book."
 open = "1625.order"
-traditions = ["central-orders-2026-12:cologne"]
+traditions = ["central-orders-2026-12:cologne", "german-regional:cologne"]
+
+[[uses.parts]]
+id = "readings"
+name = "Readings"
+group = "Word"
+
+[[uses.parts]]
+id = "canon"
+name = "The great prayer over the bread and wine"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "raising"
+name = "Raising of the Host and the cup"
+group = "Eucharistic Prayer"
 
 [[uses.parts]]
 id = "order"
 name = "The fixed prayers of the Mass"
 original = "Ordo Missae"
+group = "The whole book"
+
+[[uses.parts]]
+id = "voice"
+name = "How loudly the priest speaks"
 group = "The whole book"
 
 [[uses.parts]]
@@ -15342,6 +15588,11 @@ group = "The whole book"
 [[uses.parts]]
 id = "chant"
 name = "Sequences"
+group = "The whole book"
+
+[[uses.parts]]
+id = "songs"
+name = "German songs"
 group = "The whole book"
 
 [[uses.parts]]
@@ -15462,6 +15713,178 @@ pin = "ba3c9efb6e9b"
 transition = "central-orders-2026-12:cologne-1852-to-1857"
 change = 0
 
+# ---- Cologne, 1494
+
+[[events]]
+use = "cologne"
+id = "1494"
+title = "A printed Missal for Cologne"
+stages = ["central-orders-2026-12:cologne-1494"]
+
+# ---- Cologne, 1536
+
+[[events]]
+use = "cologne"
+id = "1536"
+title = "A council against abuses"
+stages = ["germany-2026-12:cologne-1536"]
+
+# ---- Cologne, 1612
+
+[[events]]
+use = "cologne"
+id = "1612"
+title = "The Cologne Missal comes first"
+stages = ["germany-2026-12:cologne-1612"]
+
+# ---- Cologne, 1627
+
+[[events]]
+use = "cologne"
+id = "1627"
+title = "All other Missals must go"
+stages = ["germany-2026-12:cologne-1627"]
+
+# ---- Cologne, 1787
+
+[[events]]
+use = "cologne"
+id = "1787"
+title = "German songs by order"
+stages = ["germany-2026-12:cologne-1787"]
+
+# ---- Cologne, 1860
+
+[[events]]
+use = "cologne"
+id = "1860"
+title = "A council brings Latin chant back"
+stages = ["germany-2026-12:cologne-1860"]
+
+# ---- Cologne, 1975
+
+[[events]]
+use = "cologne"
+id = "1975"
+title = "Own Masses beside the German Missal"
+stages = ["german-regional:cologne-1975-propers-approval"]
+
+# ---- Cologne, 2002
+
+[[events]]
+use = "cologne"
+id = "2002"
+title = "A new book of Cologne’s own Masses"
+stages = ["german-regional:cologne-2002-propers"]
+
+[[changes]]
+use = "cologne"
+part = "raising"
+state = "first"
+says = "The priest raises the Body of Christ, sets it down, uncovers the cup and raises that too. Before the words of Christ he cleans his fingers."
+pin = "a3ac2f59f7ee"
+transition = "germany-2026-12:micrologus-to-cologne-1494-canon"
+change = 0
+
+[[changes]]
+use = "cologne"
+part = "canon"
+state = "first"
+says = "After the words of Christ the priest stretches out his arms like a cross. Later he bows with his arms crossed before him."
+pin = "8dd5efd0df53"
+transition = "germany-2026-12:micrologus-to-cologne-1494-canon"
+change = 1
+
+[[changes]]
+use = "cologne"
+part = "voice"
+state = "first"
+says = "The priest is to read everything clearly and aloud up to the great prayer over the bread and wine, so that those who hear can understand and be moved to devotion."
+pin = "7f48bebb7fd3"
+transition = "germany-2026-12:cologne-1494-to-cologne-1536"
+change = 0
+
+[[changes]]
+use = "cologne"
+part = "raising"
+state = "rubric"
+says = "After the raising of Host and cup some churches sing against plague and war. A council at Cologne would have silence instead: all the people lie on the ground and think of the death of Christ."
+pin = "ce110e9996fd"
+transition = "germany-2026-12:cologne-1494-to-cologne-1536"
+change = 1
+
+[[changes]]
+use = "cologne"
+part = "chant"
+state = "rubric"
+says = "Sequences are long sung poems before the Gospel. The council says that unlearned ones have lately been put into the Missals without judgement, and lets them be left out."
+pin = "c4fe2f008724"
+transition = "germany-2026-12:cologne-1494-to-cologne-1536"
+change = 2
+
+[[changes]]
+use = "cologne"
+part = "book"
+state = "rubric"
+says = "Priests of Cologne are to use the Missal of their own diocese. Whoever prefers the Roman Missal may take it for private Masses, not for solemn ones."
+pin = "2510e6d8eb1d"
+transition = "germany-2026-12:cologne-1536-to-cologne-1612"
+change = 0
+
+[[changes]]
+use = "cologne"
+part = "readings"
+state = "rubric"
+says = "At Christmas a passage from the prophet Isaiah is read before the Epistle, as in the older Cologne books. The Easter night has four readings from the Old Testament, not twelve as at Rome."
+pin = "f9ce31a93394"
+transition = "germany-2026-12:cologne-1494-to-1625-readings"
+change = 0
+
+[[changes]]
+use = "cologne"
+part = "book"
+state = "replaced"
+says = "The archbishop has the Cologne Missal renewed after the Roman model. All other Missals, old, foreign or of single churches, are to be put away."
+pin = "a5493760bd80"
+transition = "germany-2026-12:cologne-1612-to-cologne-1627"
+change = 0
+
+[[changes]]
+use = "cologne"
+part = "songs"
+state = "replaced"
+says = "In the district of Meschede the priest sings his parts of the high Mass in Latin and the choir answers him in Latin. Everything else is sung in German by the people."
+pin = "bae64a61c561"
+transition = "germany-2026-12:cologne-1627-to-cologne-1787"
+change = 0
+
+[[changes]]
+use = "cologne"
+part = "songs"
+state = "replaced"
+says = "A council of the bishops around Cologne prescribes Latin chant at high Mass for the greater part of the year."
+pin = "31868176870a"
+transition = "germany-2026-12:cologne-1787-to-cologne-1860"
+change = 0
+
+[[changes]]
+use = "cologne"
+part = "feasts"
+state = "added"
+says = "Rome confirms the Masses that the archdiocese of Cologne keeps for its own saints. They are used beside the new German Missal."
+pin = "73d92252a138"
+transition = "germany-2026-12:german-missal-to-cologne-1975"
+change = 0
+
+[[changes]]
+use = "cologne"
+part = "feasts"
+state = "replaced"
+says = "Rome confirms a new Latin and German book with Cologne’s own Masses. The archdiocese lists it as a binding part of its Missal."
+pin = "eda3720bf5e0"
+transition = "germany-2026-12:cologne-1975-to-2002"
+change = 0
+
 # ============================================================================
 # Münster
 # ============================================================================
@@ -15471,14 +15894,19 @@ id = "muenster"
 title = "Münster"
 called = "the Mass of Münster"
 group = "Dioceses and countries"
-about = "The Mass of the diocese of Münster in Westphalia. In 1835 it was the last German diocese to print a Missal of its own."
+about = "The Mass of the diocese of Münster in Westphalia. In 1835 it was the last German diocese to print a Missal of its own. German songs were ordered here in 1675 and sent away in 1865."
 open = "1784.chant"
-traditions = ["german-regional:muenster"]
+traditions = ["german-regional:muenster", "german-regional:muenster-propers"]
 
 [[uses.parts]]
 id = "order"
 name = "The fixed prayers of the Mass"
 original = "Ordo Missae"
+group = "The whole book"
+
+[[uses.parts]]
+id = "directions"
+name = "Directions for the priest"
 group = "The whole book"
 
 [[uses.parts]]
@@ -15489,6 +15917,11 @@ group = "The whole book"
 [[uses.parts]]
 id = "chant"
 name = "Sequences"
+group = "The whole book"
+
+[[uses.parts]]
+id = "songs"
+name = "German songs"
 group = "The whole book"
 
 [[uses.parts]]
@@ -15536,7 +15969,7 @@ stages = ["central-orders-2026-12:muenster-1835"]
 use = "muenster"
 id = "1865"
 title = "An appendix to the Roman Missal"
-stages = ["central-orders-2026-12:muenster-1865"]
+stages = ["central-orders-2026-12:muenster-1865", "germany-2026-12:muenster-1865-chant"]
 
 [[changes]]
 use = "muenster"
@@ -15619,6 +16052,92 @@ pin = "8e14eda6c58a"
 transition = "central-orders-2026-12:muenster-1835-to-1865"
 change = 0
 
+# ---- Münster, 1520
+
+[[events]]
+use = "muenster"
+id = "1520"
+title = "A printed Missal for the diocese"
+stages = ["central-orders-2026-12:muenster-1520"]
+
+# ---- Münster, 1652
+
+[[events]]
+use = "muenster"
+id = "1652"
+title = "German songs at the raising of the Host"
+stages = ["germany-2026-12:muenster-1652"]
+
+# ---- Münster, 1675
+
+[[events]]
+use = "muenster"
+id = "1675"
+title = "German songs in every parish"
+stages = ["germany-2026-12:muenster-1675"]
+
+# ---- Münster, 1975
+
+[[events]]
+use = "muenster"
+id = "1975"
+title = "Own Masses beside the German Missal"
+stages = ["german-regional:muenster-1975-propers-approval"]
+
+[[changes]]
+use = "muenster"
+part = "book"
+state = "first"
+says = "Only in the fifteenth century, and above all through printing, do the churches of the diocese come to share one Missal. Before, they had books that differed from place to place."
+pin = "b03f8edb588b"
+transition = "germany-2026-12:micrologus-to-muenster-1520"
+change = 0
+
+[[changes]]
+use = "muenster"
+part = "songs"
+state = "first"
+says = "In smaller places of the diocese German songs may be sung when the Host is raised and at Communion."
+pin = "8b39e7d20a2e"
+transition = "germany-2026-12:muenster-1632-to-muenster-1652"
+change = 0
+
+[[changes]]
+use = "muenster"
+part = "directions"
+state = "rubric"
+says = "Priests may add nothing of their own to the Mass, neither prayers nor gestures, “not even under the pretext of devotion”. The directions come from the Roman Missal."
+pin = "1b230faec746"
+transition = "germany-2026-12:muenster-1632-to-muenster-1652"
+change = 1
+
+[[changes]]
+use = "muenster"
+part = "songs"
+state = "replaced"
+says = "German songs are to be sung at every parish Mass. Where no strong choir is found, the priest begins the Gloria and the Creed in Latin and the people go on in German."
+pin = "96eb24649573"
+transition = "germany-2026-12:muenster-1652-to-muenster-1675"
+change = 0
+
+[[changes]]
+use = "muenster"
+part = "songs"
+state = "replaced"
+says = "The bishop orders Latin chant at high Mass again. German songs had taken its place in the early years of the nineteenth century."
+pin = "45f369754f51"
+transition = "germany-2026-12:muenster-1675-to-muenster-1865-chant"
+change = 0
+
+[[changes]]
+use = "muenster"
+part = "feasts"
+state = "added"
+says = "Rome confirms the Masses that Münster keeps for its own saints. They are used beside the new German Missal."
+pin = "73d92252a138"
+transition = "germany-2026-12:german-missal-to-muenster-1975"
+change = 0
+
 # ============================================================================
 # Augsburg
 # ============================================================================
@@ -15628,9 +16147,29 @@ id = "augsburg"
 title = "Augsburg"
 called = "the Mass of Augsburg"
 group = "Dioceses and countries"
-about = "The Mass of the diocese of Augsburg in the south of Germany. The bishop gave it up for the Roman Missal in 1597."
+about = "The Mass of the diocese of Augsburg in the south of Germany. It had readings, songs and prayers of its own. The bishop gave it up for the Roman Missal in 1597."
 open = "1597.book"
-traditions = ["central-europe-round3:augsburg"]
+traditions = ["central-europe-round3:augsburg", "german-regional:augsburg-propers"]
+
+[[uses.parts]]
+id = "opening"
+name = "Entrance song"
+group = "Opening"
+
+[[uses.parts]]
+id = "confession"
+name = "Confession of sins"
+group = "Opening"
+
+[[uses.parts]]
+id = "readings"
+name = "Readings"
+group = "Word"
+
+[[uses.parts]]
+id = "cup"
+name = "Preparing the cup"
+group = "Offering"
 
 [[uses.parts]]
 id = "offertory"
@@ -15656,14 +16195,44 @@ original = "Lavabo"
 group = "Offering"
 
 [[uses.parts]]
+id = "preface"
+name = "Prefaces"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "raising"
+name = "Raising of the Host and the cup"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
 id = "peace"
 name = "Kiss of peace"
+group = "Communion"
+
+[[uses.parts]]
+id = "communion"
+name = "Prayers at Communion"
 group = "Communion"
 
 [[uses.parts]]
 id = "closing"
 name = "Blessing and last Gospel"
 group = "Conclusion"
+
+[[uses.parts]]
+id = "voice"
+name = "How loudly the priest speaks"
+group = "The whole book"
+
+[[uses.parts]]
+id = "chant"
+name = "Sequences"
+group = "The whole book"
+
+[[uses.parts]]
+id = "songs"
+name = "German songs"
+group = "The whole book"
 
 [[uses.parts]]
 id = "feasts"
@@ -15780,6 +16349,251 @@ pin = "1cb3c4e1b876"
 transition = "central-orders-2026-12:augsburg-1555-to-1597"
 change = 1
 
+# ---- Augsburg, 1150
+
+[[events]]
+use = "augsburg"
+id = "1150"
+title = "The chant book of the twelfth century"
+stages = ["germany-2026-12:augsburg-chant-12c"]
+
+# ---- Augsburg, 1321
+
+[[events]]
+use = "augsburg"
+id = "1321"
+title = "A synod on the raising of the Host"
+stages = ["germany-2026-12:augsburg-1321"]
+
+# ---- Augsburg, 1386
+
+[[events]]
+use = "augsburg"
+id = "1386"
+title = "A Missal of Augsburg"
+stages = ["central-orders-2026-12:augsburg-1386"]
+
+# ---- Augsburg, 1489
+
+[[events]]
+use = "augsburg"
+id = "1489"
+title = "The printed Missal"
+stages = ["germany-2026-12:augsburg-1489"]
+
+# ---- Augsburg, 1548
+
+[[events]]
+use = "augsburg"
+id = "1548"
+title = "A synod on the Canon and the peace"
+stages = ["germany-2026-12:augsburg-1548"]
+
+# ---- Augsburg, 1567
+
+[[events]]
+use = "augsburg"
+id = "1567"
+title = "A synod on old songs"
+stages = ["germany-2026-12:augsburg-1567"]
+
+# ---- Augsburg, 1975
+
+[[events]]
+use = "augsburg"
+id = "1975"
+title = "Own Masses beside the German Missal"
+stages = ["german-regional:augsburg-1975-propers-approval"]
+
+[[changes]]
+use = "augsburg"
+part = "chant"
+state = "first"
+says = "The chant book has 47 sequences, long sung poems before the Gospel. Most are by the monk Notker. None is sung in Advent or from the third Sunday before Lent until Easter."
+pin = "b9223b11b5dd"
+transition = "germany-2026-12:admonition-789-to-augsburg-chant-12c"
+change = 0
+
+[[changes]]
+use = "augsburg"
+part = "opening"
+state = "first"
+says = "On the fourth Sunday of Advent the Mass opens with the song “Remember us, Lord”. The Roman Mass opens with “Drop down dew, heavens”."
+pin = "d67201832900"
+transition = "germany-2026-12:admonition-789-to-augsburg-chant-12c"
+change = 1
+
+[[changes]]
+use = "augsburg"
+part = "raising"
+state = "first"
+says = "A synod forbids priests to raise the Host before they have finished the words of Christ, “This is my Body”."
+pin = "c324c1353876"
+transition = "germany-2026-12:micrologus-ordo-to-augsburg-1321"
+change = 0
+
+[[changes]]
+use = "augsburg"
+part = "offertory"
+state = "first"
+says = "The priest lifts the plate with the bread and says “To you, Lord, my Creator, I offer the host of salvation for the forgiveness of all my sins and those of all the faithful”. Two more prayers ask that the gifts become Christ’s Body and Blood."
+pin = "4097cc637440"
+transition = "germany-2026-12:micrologus-to-augsburg-1386"
+change = 0
+
+[[changes]]
+use = "augsburg"
+part = "raising"
+state = "rubric"
+says = "The priest raises the Host and then the cup, and covers the cup again. Then he holds his arms like a cross."
+pin = "d144a465636c"
+transition = "germany-2026-12:micrologus-to-augsburg-1386"
+change = 1
+
+[[changes]]
+use = "augsburg"
+part = "communion"
+state = "first"
+says = "Before he receives, the priest greets the Host: “Hail for ever, most holy Flesh, to me the highest sweetness for ever”. He greets the cup in the same way."
+pin = "283043aa9871"
+transition = "germany-2026-12:micrologus-to-augsburg-1386"
+change = 2
+
+[[changes]]
+use = "augsburg"
+part = "communion"
+state = "first"
+says = "“Lord, I am not worthy” has an ending of its own: “but heal me and I shall be healed, for you are my praise”. After Communion the priest washes four fingers and says “Milk and honey have I taken from his mouth”."
+pin = "2413918af0f9"
+transition = "germany-2026-12:micrologus-to-augsburg-1386"
+change = 3
+
+[[changes]]
+use = "augsburg"
+part = "preface"
+state = "first"
+says = "The feast of the Transfiguration has a Preface of its own. It says that God is to be praised above all on the day when Christ, our head, was seen in glory."
+pin = "7a63a7680168"
+transition = "germany-2026-12:micrologus-to-augsburg-1386"
+change = 4
+
+[[changes]]
+use = "augsburg"
+part = "readings"
+state = "first"
+says = "Every Wednesday and Friday of the year has an Epistle and a Gospel of its own. The rest of the Mass is that of Sunday. Many German churches did so until they took the Roman Missal."
+pin = "06a372b3b5f2"
+transition = "germany-2026-12:augsburg-1386-to-augsburg-1489"
+change = 0
+
+[[changes]]
+use = "augsburg"
+part = "preface"
+state = "replaced"
+says = "The own Preface of the Transfiguration is gone. The Preface of the Trinity takes its place."
+pin = "0a07d1a4fe27"
+transition = "germany-2026-12:augsburg-1386-to-augsburg-1489"
+change = 1
+
+[[changes]]
+use = "augsburg"
+part = "chant"
+state = "added"
+says = "The Missal has 90 sequences, the long sung poems before the Gospel. The chant book of the twelfth century has 47."
+pin = "54ae262a3804"
+transition = "germany-2026-12:augsburg-chant-to-1489"
+change = 0
+
+[[changes]]
+use = "augsburg"
+part = "voice"
+state = "first"
+says = "The great prayer over the bread and wine is said in a low voice “as Catholics have done until now”. The rest is to be loud and clear. Someone must always answer the priest in the name of the Church."
+pin = "0617532935f3"
+transition = "germany-2026-12:stage-augsburg-1510-to-augsburg-1548"
+change = 0
+
+[[changes]]
+use = "augsburg"
+part = "peace"
+state = "rubric"
+says = "At solemn Masses the peace goes from the priest to the people by a small picture of Christ on the cross. The priest kisses it and it is carried round to those present."
+pin = "e7398967c28e"
+transition = "germany-2026-12:stage-augsburg-1510-to-augsburg-1548"
+change = 1
+
+[[changes]]
+use = "augsburg"
+part = "raising"
+state = "rubric"
+says = "Songs at the raising of the Host may speak only of this sacrifice. Better still, says the synod, all lie on the ground and look on the Body of the Lord in deepest silence."
+pin = "e14ba672a75e"
+transition = "germany-2026-12:stage-augsburg-1510-to-augsburg-1548"
+change = 2
+
+[[changes]]
+use = "augsburg"
+part = "confession"
+state = "first"
+says = "Kneeling at the foot of the altar, the priest confesses his sins to God, to Mary and to saints such as Ulrich and Afra of Augsburg. The Missal names no other kneeling in the whole Mass."
+pin = "a422a2324b54"
+transition = "germany-2026-12:augsburg-1386-to-1555"
+change = 0
+
+[[changes]]
+use = "augsburg"
+part = "cup"
+state = "first"
+says = "Some priests prepare the cup before the Gospel, some after the offertory chant and some after offering the bread. The Missal says “Prepare it as you wish”."
+pin = "4c6a4b3720df"
+transition = "germany-2026-12:augsburg-1386-to-1555"
+change = 1
+
+[[changes]]
+use = "augsburg"
+part = "raising"
+state = "rubric"
+says = "Bishop Otto tells his priests to add nothing to the words of the Missal at the raising of the Host. He himself used to say aloud “We adore you, Christ”, to teach the people, and gave it up."
+pin = "2e7db41a80d9"
+transition = "germany-2026-12:augsburg-1386-to-1555"
+change = 2
+
+[[changes]]
+use = "augsburg"
+part = "chant"
+state = "added"
+says = "“Dies irae”, the poem on the Last Judgement, may be sung at Masses for the dead “out of devotion”. The Missal of 1489 lacks it. The number of sequences has grown to 98."
+pin = "572ffbdeb9a0"
+transition = "germany-2026-12:augsburg-1489-to-1555"
+change = 0
+
+[[changes]]
+use = "augsburg"
+part = "songs"
+state = "first"
+says = "Old Catholic songs in German may be sung in church and in processions. Songs by the Reformers are to be kept out."
+pin = "fbf22fd88f43"
+transition = "germany-2026-12:augsburg-1548-to-augsburg-1567"
+change = 0
+
+[[changes]]
+use = "augsburg"
+part = "raising"
+state = "replaced"
+says = "Nothing is to be sung when the Host is raised. All keep silence."
+pin = "93b26a03e7f6"
+transition = "germany-2026-12:augsburg-1548-to-augsburg-1567"
+change = 1
+
+[[changes]]
+use = "augsburg"
+part = "feasts"
+state = "added"
+says = "Rome confirms the Masses that Augsburg keeps for its own saints. They are used beside the new German Missal."
+pin = "73d92252a138"
+transition = "germany-2026-12:german-missal-to-augsburg-1975"
+change = 0
+
 # ============================================================================
 # Mainz
 # ============================================================================
@@ -15789,9 +16603,9 @@ id = "mainz"
 title = "Mainz"
 called = "the Mass of Mainz"
 group = "Dioceses and countries"
-about = "The Mass of the archdiocese of Mainz. It became Roman in two steps, in 1602 and in 1698."
+about = "The Mass of the archdiocese of Mainz. Its old prayers over the bread and wine stood beside those of Minden. It became Roman in two steps, in 1602 and in 1698, and later fought over German songs."
 open = "1602.offertory"
-traditions = ["central-europe-round3:mainz"]
+traditions = ["central-europe-round3:mainz", "german-regional:mainz-propers"]
 
 [[uses.parts]]
 id = "offertory"
@@ -15806,6 +16620,26 @@ original = "Lavabo"
 group = "Offering"
 
 [[uses.parts]]
+id = "raising"
+name = "Raising of the Host and the cup"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "grapes"
+name = "Blessing of new grapes"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "peace"
+name = "Kiss of peace"
+group = "Communion"
+
+[[uses.parts]]
+id = "communion"
+name = "Prayers at Communion"
+group = "Communion"
+
+[[uses.parts]]
 id = "order"
 name = "The fixed prayers of the Mass"
 original = "Ordo Missae"
@@ -15817,8 +16651,18 @@ name = "Directions for the priest"
 group = "The whole book"
 
 [[uses.parts]]
+id = "people"
+name = "What the people do"
+group = "The whole book"
+
+[[uses.parts]]
 id = "chant"
 name = "Sequences"
+group = "The whole book"
+
+[[uses.parts]]
+id = "songs"
+name = "German songs"
 group = "The whole book"
 
 [[uses.parts]]
@@ -15854,9 +16698,9 @@ change = 0
 [[changes]]
 use = "mainz"
 part = "hands"
-state = "added"
-says = "The priest washes his fingers after the “Holy, holy, holy”. At Rome this is done earlier, at the offertory."
-pin = "971d6d9251ad"
+state = "rubric"
+says = "As in the Missal of 1482, the priest washes his fingers after the “Holy, holy, holy”. At Rome this is done earlier, at the offertory."
+pin = "57c19f2c8661"
 transition = "central-orders-2026-12:mainz-1482-to-1602"
 change = 1
 
@@ -15905,6 +16749,197 @@ pin = "53b636a6ccd0"
 transition = "central-orders-2026-12:mainz-1602-to-1698"
 change = 1
 
+# ---- Mainz, 1249
+
+[[events]]
+use = "mainz"
+id = "1249"
+title = "The pontifical of Archbishop Christian"
+stages = ["germany-2026-12:mainz-pontifical-1249"]
+
+# ---- Mainz, 1482
+
+[[events]]
+use = "mainz"
+id = "1482"
+title = "The printed Missal of Mainz"
+stages = ["central-europe-round3:stage-mainz-1482"]
+
+# ---- Mainz, 1549
+
+[[events]]
+use = "mainz"
+id = "1549"
+title = "A council of the province of Mainz"
+stages = ["germany-2026-12:mainz-1549"]
+
+# ---- Mainz, 1605
+
+[[events]]
+use = "mainz"
+id = "1605"
+title = "The song book of Mainz"
+stages = ["germany-2026-12:mainz-1605"]
+
+# ---- Mainz, 1656
+
+[[events]]
+use = "mainz"
+id = "1656"
+title = "Archbishop Johann Philipp’s order for songs"
+stages = ["germany-2026-12:mainz-1656"]
+
+# ---- Mainz, 1788
+
+[[events]]
+use = "mainz"
+id = "1788"
+title = "German song is ordered at high Mass"
+stages = ["germany-2026-12:mainz-1788"]
+
+# ---- Mainz, 1975
+
+[[events]]
+use = "mainz"
+id = "1975"
+title = "Own Masses beside the German Missal"
+stages = ["german-regional:mainz-1975-propers-approval"]
+
+[[changes]]
+use = "mainz"
+part = "offertory"
+state = "first"
+says = "Two short prayers ask God to make the bread the Body and the wine the Blood of Christ. A book for the bishop of Minden has almost the same words two hundred years earlier."
+pin = "680c570494e5"
+transition = "germany-2026-12:minden-1030-to-mainz-pontifical-1249"
+change = 0
+
+[[changes]]
+use = "mainz"
+part = "raising"
+state = "first"
+says = "The bishop raises the Host and then the cup at the words of Christ. After that he prays with his arms stretched out like a cross."
+pin = "9ed1e15b9f0b"
+transition = "germany-2026-12:minden-1030-to-mainz-pontifical-1249"
+change = 1
+
+[[changes]]
+use = "mainz"
+part = "peace"
+state = "first"
+says = "The bishop kisses the altar and the book and says “Have the bond of peace and love … Peace be with you. The peace of Christ and of the Church abound in our hearts”."
+pin = "0c2998fe5815"
+transition = "germany-2026-12:minden-1030-to-mainz-pontifical-1249"
+change = 2
+
+[[changes]]
+use = "mainz"
+part = "communion"
+state = "first"
+says = "Before he receives, the bishop greets the Sacrament: “Hail, Blood of Christ and most holy Flesh, in which are the salvation of the world and its life”."
+pin = "71a750b57d19"
+transition = "germany-2026-12:minden-1030-to-mainz-pontifical-1249"
+change = 3
+
+[[changes]]
+use = "mainz"
+part = "offertory"
+state = "reworded"
+says = "The two prayers over the gifts now ask for the “true” Body and the “true” Blood of Christ. The book of 1249 lacks that word."
+pin = "f2b6f50d0dd0"
+transition = "germany-2026-12:mainz-1249-to-1482"
+change = 0
+
+[[changes]]
+use = "mainz"
+part = "hands"
+state = "first"
+says = "When the choir’s “Holy, holy, holy” is over, the priest washes his hands and goes back to the middle of the altar. Only then does he begin the great prayer over the bread and wine."
+pin = "2f4cc73335f3"
+transition = "germany-2026-12:mainz-1249-to-1482"
+change = 1
+
+[[changes]]
+use = "mainz"
+part = "communion"
+state = "first"
+says = "While his fingers are washed after Communion the priest says “The Lord made clay of his spittle and put it on the eyes of the blind man. He went, washed, saw and believed in God”."
+pin = "05091ca4e1e2"
+transition = "germany-2026-12:mainz-1249-to-1482"
+change = 2
+
+[[changes]]
+use = "mainz"
+part = "grapes"
+state = "first"
+says = "On 6 August, the feast of Pope Sixtus, new grapes are blessed near the end of the great prayer over the bread and wine. A book of about 1444 even puts some drops of new grapes into the cup that day."
+pin = "d3ed955e2e0f"
+transition = "germany-2026-12:mainz-1249-to-1482"
+change = 3
+
+[[changes]]
+use = "mainz"
+part = "people"
+state = "first"
+says = "A council at Mainz tells the people to stand during the public prayers. From the start of the great prayer over the bread and wine they are to bow to the ground in silence and think of the death of Christ."
+pin = "4ddad9d3ebf2"
+transition = "germany-2026-12:stage-mainz-1482-to-mainz-1549"
+change = 0
+
+[[changes]]
+use = "mainz"
+part = "people"
+state = "rubric"
+says = "No priest may say Mass quite alone. At least one or two people must be there to answer him."
+pin = "b32bda976ef6"
+transition = "germany-2026-12:stage-mainz-1482-to-mainz-1549"
+change = 1
+
+[[changes]]
+use = "mainz"
+part = "songs"
+state = "first"
+says = "A song book for Mainz allows German songs at sung Mass: at the offertory, at the long sung poem before the Gospel, during Communion and at the end. After the raising of the Host one is always sung."
+pin = "b72cff54d298"
+transition = "germany-2026-12:mainz-1549-to-mainz-1605"
+change = 0
+
+[[changes]]
+use = "mainz"
+part = "songs"
+state = "added"
+says = "The archbishop has the readings of the Mass turned into German songs in rhyme. Where no Latin singers are found and Mass is only read, the people sing in German from the beginning to the end."
+pin = "efbb32f9c528"
+transition = "germany-2026-12:mainz-1605-to-mainz-1656"
+change = 0
+
+[[changes]]
+use = "mainz"
+part = "songs"
+state = "replaced"
+says = "The archbishop orders the people to sing German songs at high Mass. At Rüdesheim a year before, people drowned out the German song with the Latin Gloria, and he sent soldiers. Thirty were condemned to prison."
+pin = "b5fc053dba14"
+transition = "germany-2026-12:mainz-1656-to-mainz-1788"
+change = 0
+
+[[changes]]
+use = "mainz"
+part = "songs"
+state = "moved"
+says = "After many petitions the diocese of Mainz allows the Latin chant again on feast days in 1791."
+pin = "16bac7bed3d4"
+transition = "germany-2026-12:mainz-1656-to-mainz-1788"
+change = 1
+
+[[changes]]
+use = "mainz"
+part = "feasts"
+state = "added"
+says = "Rome confirms the Masses that Mainz keeps for its own saints. They are used beside the new German Missal."
+pin = "73d92252a138"
+transition = "germany-2026-12:german-missal-to-mainz-1975"
+change = 0
+
 # ============================================================================
 # Salzburg
 # ============================================================================
@@ -15914,7 +16949,7 @@ id = "salzburg"
 title = "Salzburg"
 called = "the Mass of Salzburg"
 group = "Dioceses and countries"
-about = "The Mass of the archdiocese of Salzburg. In 1605 the archbishop printed the Roman Missal with the feasts of Salzburg."
+about = "The Mass of the archdiocese of Salzburg. In 1605 the archbishop printed the Roman Missal with the feasts of Salzburg. In 1782 another archbishop ordered German songs at every Mass."
 open = "1605.offertory"
 traditions = ["german-regional:salzburg"]
 
@@ -15930,10 +16965,20 @@ original = "Offertory"
 group = "Offering"
 
 [[uses.parts]]
+id = "pray"
+name = "“Pray for me”"
+group = "Offering"
+
+[[uses.parts]]
 id = "hands"
 name = "Washing of the hands"
 original = "Lavabo"
 group = "Offering"
+
+[[uses.parts]]
+id = "canon"
+name = "The great prayer over the bread and wine"
+group = "Eucharistic Prayer"
 
 [[uses.parts]]
 id = "peace"
@@ -15941,8 +16986,23 @@ name = "Kiss of peace"
 group = "Communion"
 
 [[uses.parts]]
+id = "people"
+name = "What the people do"
+group = "The whole book"
+
+[[uses.parts]]
+id = "songs"
+name = "German songs"
+group = "The whole book"
+
+[[uses.parts]]
 id = "calendar"
 name = "Calendar"
+group = "The whole book"
+
+[[uses.parts]]
+id = "book"
+name = "Which Missal is used"
 group = "The whole book"
 
 # ---- Salzburg, 1605
@@ -16006,6 +17066,126 @@ says = "September loses local feasts such as Erentrude, Emmeram and Lambert."
 pin = "0178dc74ef8b"
 transition = "german-regional:salzburg-1498-1605-calendar"
 change = 2
+
+# ---- Salzburg, 1100
+
+[[events]]
+use = "salzburg"
+id = "1100"
+title = "A bishop’s book of Salzburg"
+stages = ["germany-2026-12:salzburg-pontifical"]
+
+# ---- Salzburg, 1498
+
+[[events]]
+use = "salzburg"
+id = "1498"
+title = "The printed Missal of Salzburg"
+stages = ["german-regional:salzburg-1498"]
+
+# ---- Salzburg, 1561
+
+[[events]]
+use = "salzburg"
+id = "1561"
+title = "A report on German songs"
+stages = ["germany-2026-12:salzburg-1561"]
+
+# ---- Salzburg, 1616
+
+[[events]]
+use = "salzburg"
+id = "1616"
+title = "Two Missals are allowed"
+stages = ["germany-2026-12:salzburg-1616"]
+
+# ---- Salzburg, 1782
+
+[[events]]
+use = "salzburg"
+id = "1782"
+title = "Archbishop Colloredo orders German songs"
+stages = ["germany-2026-12:salzburg-1782"]
+
+# ---- Salzburg, 1937
+
+[[events]]
+use = "salzburg"
+id = "1937"
+title = "A monthly Mass with common prayer"
+stages = ["germany-2026-12:salzburg-1937"]
+
+[[changes]]
+use = "salzburg"
+part = "offertory"
+state = "first"
+says = "Priests and deacons who take the people’s gifts say “I offer this gift to you, Lord God, my Creator, for the forgiveness of all my sins and those of your faithful”. The answer is “May this sacrifice be pleasing to almighty God”."
+pin = "2f4be65f2ab6"
+transition = "germany-2026-12:micrologus-ordo-to-salzburg-pontifical"
+change = 0
+
+[[changes]]
+use = "salzburg"
+part = "pray"
+state = "first"
+says = "The bishop asks “Pray for me, a poor sinner”. Each one answers with a wish of his own, such as “May all the saints of God pray for you” or “May the Lord hear you as you pray for us”."
+pin = "6e03d23e1bef"
+transition = "germany-2026-12:micrologus-ordo-to-salzburg-pontifical"
+change = 1
+
+[[changes]]
+use = "salzburg"
+part = "canon"
+state = "first"
+says = "While the bishop prays the great prayer in silence, the deacons sing psalms for him. Prayers for the priest and for all follow."
+pin = "2db8238cba57"
+transition = "germany-2026-12:micrologus-ordo-to-salzburg-pontifical"
+change = 2
+
+[[changes]]
+use = "salzburg"
+part = "peace"
+state = "first"
+says = "The priest says “The peace of Christ and of the Church abound in our hearts. Peace be with you. Keep the bond of peace and love, that you may be fit for the holy mysteries of Jesus Christ”."
+pin = "2c239a3f738c"
+transition = "germany-2026-12:salzburg-pontifical-to-1498"
+change = 0
+
+[[changes]]
+use = "salzburg"
+part = "songs"
+state = "first"
+says = "A report says that in the archdiocese of Salzburg people sing German songs in place of parts of the Mass. For the Creed they sing “In the midst of life”, at the offertory the Our Father, at Communion “Out of the depths”."
+pin = "b011d843fbf2"
+transition = "germany-2026-12:admonition-789-to-salzburg-1561"
+change = 0
+
+[[changes]]
+use = "salzburg"
+part = "book"
+state = "first"
+says = "Priests may use the new Missal of Salzburg or the Roman Missal, and no other. The rule was made for one part of the archdiocese."
+pin = "6c435788f90b"
+transition = "germany-2026-12:salzburg-1605-to-salzburg-1616"
+change = 0
+
+[[changes]]
+use = "salzburg"
+part = "songs"
+state = "replaced"
+says = "Archbishop Colloredo orders that from 1783 only German songs from one new song book be sung at Mass in every church without a choir. Officials checked this for years."
+pin = "b8dae8987583"
+transition = "germany-2026-12:salzburg-1561-to-salzburg-1782"
+change = 0
+
+[[changes]]
+use = "salzburg"
+part = "people"
+state = "added"
+says = "Once a month the main Sunday Mass is to be one where all pray aloud and sing in German while the priest says the Latin Mass. The rule is for parishes with more than one priest."
+pin = "8da2f870d85d"
+transition = "germany-2026-12:salzburg-1782-to-salzburg-1937"
+change = 0
 
 # ============================================================================
 # Paris
@@ -18369,6 +19549,807 @@ state = "replaced"
 says = "French dioceses use the Roman Missal in French. Each may have a supplement with Masses for its own saints; Nantes, Marseille, Saint-Dié and Paris have printed one."
 pin = "0cbe0e97a3a4"
 transition = "france-2026-12:france-1962-to-today"
+change = 0
+
+# ============================================================================
+# Germany and its neighbours
+# ============================================================================
+
+[[uses]]
+id = "germany"
+title = "Germany and its neighbours"
+called = "the Mass in the German lands and the Low Countries"
+group = "Dioceses and countries"
+about = "The Mass in the dioceses of Germany, Austria, Switzerland, Luxembourg and the Netherlands. Bishops and councils argued for centuries about German songs, silence and the cup for lay people. Mainz, Cologne, Trier, Münster, Augsburg and Salzburg have their own pages."
+open = "1783.songs"
+traditions = ["germany-2026-12:german-dioceses", "central-europe-round3:eichstatt", "central-europe-round3:bamberg", "central-europe-round3:utrecht", "central-orders-2026-12:constance", "central-orders-2026-12:passau", "northern-central-regional:halberstadt", "lubeck-use", "merseburg-use", "german-regional:speyer", "german-regional:swiss", "german-regional:austrian-calendars", "german-regional:aachen-propers", "german-regional:bamberg-propers", "german-regional:bozen-brixen-propers", "german-regional:eichstatt-propers", "german-regional:essen-propers", "german-regional:freiburg-propers", "german-regional:fulda-propers", "german-regional:hildesheim-propers", "german-regional:limburg-propers", "german-regional:luxembourg-propers", "german-regional:munich-freising-propers", "german-regional:osnabrueck-propers", "german-regional:paderborn-propers", "german-regional:passau-propers", "german-regional:regensburg-propers", "german-regional:rottenburg-propers", "german-regional:wuerzburg-propers"]
+
+[[uses.parts]]
+id = "creed"
+name = "Creed"
+group = "Word"
+
+[[uses.parts]]
+id = "offertory"
+name = "Offering the bread and wine"
+group = "Offering"
+
+[[uses.parts]]
+id = "canon"
+name = "Eucharistic Prayer"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "raising"
+name = "Raising of the Host and the cup"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "peace"
+name = "Kiss of peace"
+group = "Communion"
+
+[[uses.parts]]
+id = "communion"
+name = "Communion"
+group = "Communion"
+
+[[uses.parts]]
+id = "after"
+name = "After Mass"
+group = "Conclusion"
+
+[[uses.parts]]
+id = "people"
+name = "What the people do"
+group = "The whole book"
+
+[[uses.parts]]
+id = "voice"
+name = "How loudly the priest speaks"
+group = "The whole book"
+
+[[uses.parts]]
+id = "songs"
+name = "German songs"
+group = "The whole book"
+
+[[uses.parts]]
+id = "language"
+name = "Language"
+group = "The whole book"
+
+[[uses.parts]]
+id = "altar"
+name = "Where the priest stands"
+group = "The whole book"
+
+[[uses.parts]]
+id = "calendar"
+name = "Calendar"
+group = "The whole book"
+
+[[uses.parts]]
+id = "feasts"
+name = "Feasts and their Masses"
+group = "The whole book"
+
+[[uses.parts]]
+id = "book"
+name = "Which Missal is used"
+group = "The whole book"
+
+# ---- Germany and its neighbours, 1030
+
+[[events]]
+use = "germany"
+id = "1030"
+title = "A Mass book for the bishop of Minden"
+stages = ["germany-2026-12:minden-1030"]
+
+# ---- Germany and its neighbours, 1435
+
+[[events]]
+use = "germany"
+id = "1435"
+title = "The Council of Basel on careless Masses"
+stages = ["germany-2026-12:basel-1435"]
+
+# ---- Germany and its neighbours, 1447
+
+[[events]]
+use = "germany"
+id = "1447"
+title = "A synod at Eichstätt"
+stages = ["germany-2026-12:eichstatt-1447"]
+
+# ---- Germany and its neighbours, 1492
+
+[[events]]
+use = "germany"
+id = "1492"
+title = "A synod at Schwerin"
+stages = ["germany-2026-12:schwerin-1492"]
+
+# ---- Germany and its neighbours, 1498
+
+[[events]]
+use = "germany"
+id = "1498"
+title = "A printed Missal for Halberstadt"
+stages = ["northern-central-regional:halberstadt-c1498"]
+
+# ---- Germany and its neighbours, 1494
+
+[[events]]
+use = "germany"
+id = "1494"
+title = "A new printing at Eichstätt"
+stages = ["central-europe-round3:stage-eichstatt-1494"]
+
+# ---- Germany and its neighbours, 1499
+
+[[events]]
+use = "germany"
+id = "1499"
+title = "A new printing at Bamberg"
+stages = ["central-europe-round3:stage-bamberg-1499"]
+
+# ---- Germany and its neighbours, 1503
+
+[[events]]
+use = "germany"
+id = "1503"
+title = "A synod at Basel"
+stages = ["germany-2026-12:basel-1503"]
+
+# ---- Germany and its neighbours, 1517
+
+[[events]]
+use = "germany"
+id = "1517"
+title = "Another printing at Eichstätt"
+stages = ["central-europe-round3:stage-eichstatt-1517"]
+
+# ---- Germany and its neighbours, 1519
+
+[[events]]
+use = "germany"
+id = "1519"
+title = "Christmas at Schwerin"
+stages = ["germany-2026-12:schwerin-1519"]
+
+# ---- Germany and its neighbours, 1564
+
+[[events]]
+use = "germany"
+id = "1564"
+title = "Rome lets lay people drink from the cup"
+stages = ["germany-2026-12:lay-cup-1564"]
+
+# ---- Germany and its neighbours, 1567
+
+[[events]]
+use = "germany"
+id = "1567"
+title = "A synod at Constance"
+stages = ["germany-2026-12:constance-1567"]
+
+# ---- Germany and its neighbours, 1568
+
+[[events]]
+use = "germany"
+id = "1568"
+title = "The pope refuses the cup"
+stages = ["germany-2026-12:lay-cup-1568"]
+
+# ---- Germany and its neighbours, 1571
+
+[[events]]
+use = "germany"
+id = "1571"
+title = "A synod at Haarlem"
+stages = ["germany-2026-12:haarlem-1571"]
+
+# ---- Germany and its neighbours, 1603
+
+[[events]]
+use = "germany"
+id = "1603"
+title = "Brixen and Constance follow the Roman Missal"
+stages = ["germany-2026-12:brixen-1603", "central-orders-2026-12:constance-1603"]
+
+# ---- Germany and its neighbours, 1626
+
+[[events]]
+use = "germany"
+id = "1626"
+title = "A synod at Sion in the Valais"
+stages = ["germany-2026-12:sion-1626"]
+
+# ---- Germany and its neighbours, 1628
+
+[[events]]
+use = "germany"
+id = "1628"
+title = "A synod at Osnabrück"
+stages = ["germany-2026-12:osnabrueck-1628"]
+
+# ---- Germany and its neighbours, 1693
+
+[[events]]
+use = "germany"
+id = "1693"
+title = "Bishop Johann Gottfried’s rules for Würzburg"
+stages = ["germany-2026-12:wuerzburg-1693"]
+
+# ---- Germany and its neighbours, 1783
+
+[[events]]
+use = "germany"
+id = "1783"
+title = "Emperor Joseph II orders the services of Vienna"
+stages = ["germany-2026-12:vienna-1783"]
+
+# ---- Germany and its neighbours, 1785
+
+[[events]]
+use = "germany"
+id = "1785"
+title = "Paderborn ends Latin chant"
+stages = ["germany-2026-12:paderborn-1785"]
+
+# ---- Germany and its neighbours, 1786
+
+[[events]]
+use = "germany"
+id = "1786"
+title = "German at the altar in Stuttgart"
+stages = ["germany-2026-12:stuttgart-1786"]
+
+# ---- Germany and its neighbours, 1802
+
+[[events]]
+use = "germany"
+id = "1802"
+title = "Aachen takes the Roman books"
+stages = ["germany-2026-12:aachen-1802"]
+
+# ---- Germany and its neighbours, 1838
+
+[[events]]
+use = "germany"
+id = "1838"
+title = "Songs for the high Mass in Rottenburg"
+stages = ["germany-2026-12:rottenburg-1838"]
+
+# ---- Germany and its neighbours, 1867
+
+[[events]]
+use = "germany"
+id = "1867"
+title = "Latin chant returns"
+stages = ["germany-2026-12:luxembourg-1867"]
+
+# ---- Germany and its neighbours, 1920
+
+[[events]]
+use = "germany"
+id = "1920"
+title = "Young people answer the priest at Rothenfels"
+stages = ["germany-2026-12:rothenfels-1920"]
+
+# ---- Germany and its neighbours, 1921
+
+[[events]]
+use = "germany"
+id = "1921"
+title = "The crypt of Maria Laach"
+stages = ["germany-2026-12:laach-1921"]
+
+# ---- Germany and its neighbours, 1922
+
+[[events]]
+use = "germany"
+id = "1922"
+title = "Pius Parsch at Klosterneuburg"
+stages = ["germany-2026-12:klosterneuburg-1922"]
+
+# ---- Germany and its neighbours, 1933
+
+[[events]]
+use = "germany"
+id = "1933"
+title = "A Mass for the Catholic Day in Vienna"
+stages = ["germany-2026-12:vienna-1933"]
+
+# ---- Germany and its neighbours, 1965
+
+[[events]]
+use = "germany"
+id = "1965"
+title = "German and Sorbian after the Council"
+stages = ["germany-2026-12:german-texts-1965"]
+
+# ---- Germany and its neighbours, 1969
+
+[[events]]
+use = "germany"
+id = "1969"
+title = "Communion in the hand, and Dutch prayers"
+stages = ["germany-2026-12:hand-1969", "germany-2026-12:dutch-prayers-1969"]
+
+# ---- Germany and its neighbours, 1974
+
+[[events]]
+use = "germany"
+id = "1974"
+title = "The Missal in German and in Dutch"
+stages = ["germany-2026-12:german-missal-1974", "germany-2026-12:flanders-missal-1974"]
+
+# ---- Germany and its neighbours, 1975
+
+[[events]]
+use = "germany"
+id = "1975"
+title = "Prayers for children, and the dioceses’ own Masses"
+stages = ["germany-2026-12:own-masses-1975"]
+
+# ---- Germany and its neighbours, 1988
+
+[[events]]
+use = "germany"
+id = "1988"
+title = "Our Lady of Heiloo"
+stages = ["germany-2026-12:haarlem-1988"]
+
+# ---- Germany and its neighbours, 2023
+
+[[events]]
+use = "germany"
+id = "2023"
+title = "New books for Speyer"
+stages = ["german-regional:speyer-2023-propers"]
+
+[[changes]]
+use = "germany"
+part = "offertory"
+state = "first"
+says = "In a book for the bishop of Minden two short prayers ask God to make the bread the Body and the wine the Blood of Christ. The bishop says them himself at the altar."
+pin = "5769df32ec22"
+transition = "germany-2026-12:hadrian-order-to-minden-1030"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "peace"
+state = "first"
+says = "The bishop says “Have the bond of peace and love, that you may be fit for the holy mysteries”. The answer is “The peace of Christ and of the Church abound in our hearts”."
+pin = "ddaeb95f90c5"
+transition = "germany-2026-12:hadrian-order-to-minden-1030"
+change = 1
+
+[[changes]]
+use = "germany"
+part = "communion"
+state = "first"
+says = "Priests and deacons take the Body of Christ in their hands. The bishop then gives them the cup, saying “May this most holy mixing of the Body and Blood of our Lord be of good to you for eternal life”."
+pin = "484d6981fee9"
+transition = "germany-2026-12:hadrian-order-to-minden-1030"
+change = 2
+
+[[changes]]
+use = "germany"
+part = "communion"
+state = "first"
+says = "The people receive with the words “The Body and Blood of our Lord Jesus Christ be of good to you for the forgiveness of all sins and for eternal life”."
+pin = "e5216ab2cdb4"
+transition = "germany-2026-12:hadrian-order-to-minden-1030"
+change = 3
+
+[[changes]]
+use = "germany"
+part = "after"
+state = "first"
+says = "On the way back from the altar the bishop and his clergy sing “Bless the Lord, all works of the Lord”, the hymn of the three young men in the fiery furnace."
+pin = "971837fe397c"
+transition = "germany-2026-12:hadrian-order-to-minden-1030"
+change = 4
+
+[[changes]]
+use = "germany"
+part = "creed"
+state = "first"
+says = "The Council of Basel condemns churches that break off the Creed, the Preface or the Our Father halfway, or that only say these parts where they should be sung."
+pin = "66be792989e1"
+transition = "germany-2026-12:admonition-789-to-basel-1435"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "songs"
+state = "first"
+says = "The Council of Basel forbids songs in the people’s language during solemn Mass."
+pin = "e3ca97c1eb86"
+transition = "germany-2026-12:admonition-789-to-basel-1435"
+change = 1
+
+[[changes]]
+use = "germany"
+part = "voice"
+state = "first"
+says = "At a private Mass the priest must say everything in a loud and clear voice, except the prayers that are always silent. The Council of Basel orders this."
+pin = "470392f52f72"
+transition = "germany-2026-12:admonition-789-to-basel-1435"
+change = 2
+
+[[changes]]
+use = "germany"
+part = "creed"
+state = "rubric"
+says = "Before almost seven hundred clerics the bishop of Eichstätt forbids cutting the Creed short or leaving out the Preface or the Our Father. Whoever does so is to be punished."
+pin = "3cd18b4beeaf"
+transition = "germany-2026-12:basel-1435-to-eichstatt-1447"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "songs"
+state = "rubric"
+says = "A synod at Schwerin forbids putting a German song in the place of the Gloria, the Creed, the offertory chant, the Preface or the Our Father."
+pin = "66220c2f4dde"
+transition = "germany-2026-12:basel-1435-to-schwerin-1492"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "creed"
+state = "added"
+says = "All kneel when the choir sings that Christ was born of the Virgin Mary “and was made man”. These words are to be sung slowly."
+pin = "3112c303f5d9"
+transition = "germany-2026-12:basel-1435-to-schwerin-1492"
+change = 1
+
+[[changes]]
+use = "germany"
+part = "calendar"
+state = "added"
+says = "Eichstätt celebrates on 12 October the day when the body of Saint Walburga was brought to the city. The Missal of 1486 leaves that day empty."
+pin = "b0e336fa0494"
+transition = "central-europe-round3:trans-eichstatt-1486-1494"
+change = 1
+
+[[changes]]
+use = "germany"
+part = "book"
+state = "first"
+says = "The head of the diocese of Halberstadt writes that the handwritten Mass books differ and are full of mistakes. He orders all to follow one printed Missal."
+pin = "a13682d43495"
+transition = "germany-2026-12:micrologus-to-halberstadt-mandate"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "calendar"
+state = "added"
+says = "The calendar of Bamberg gains rules for finding the date of Easter and the place of the leap day."
+pin = "f82350113f8e"
+transition = "central-europe-round3:trans-bamberg-1490-1499"
+change = 2
+
+[[changes]]
+use = "germany"
+part = "creed"
+state = "rubric"
+says = "A synod at Basel wants the Creed sung whole. It forbids the tune that pilgrims and beggars sing on the road to Saint James in Spain."
+pin = "45944c753a79"
+transition = "germany-2026-12:schwerin-1492-to-basel-1503"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "calendar"
+state = "added"
+says = "Eichstätt adds the feast of the Transfiguration of Christ on 6 August."
+pin = "3456591236f5"
+transition = "central-europe-round3:trans-eichstatt-1494-1517"
+change = 2
+
+[[changes]]
+use = "germany"
+part = "songs"
+state = "added"
+says = "At Christmas in Schwerin the priest takes the Host and shows it to the people during the long sung poem before the Gospel. Three times they answer in German: “Praised be you, Jesus Christ”."
+pin = "fc68cddaa36e"
+transition = "germany-2026-12:schwerin-1492-to-schwerin-1519"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "communion"
+state = "added"
+says = "Pope Pius IV lets bishops chosen by Emperor Ferdinand I give lay people the cup. Those who receive must first confess, and must declare that the Church is not wrong to give the bread alone."
+pin = "a54b16648935"
+transition = "germany-2026-12:lay-cup-to-lay-cup-1564"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "voice"
+state = "rubric"
+says = "A synod at Constance orders the great prayer over the bread and wine to be said in a low voice, “as Catholics have done until now”. All other parts are to be loud and clear. Luther had struck this prayer out."
+pin = "e6729609bf4d"
+transition = "germany-2026-12:eichstatt-1447-to-constance-1567"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "communion"
+state = "removed"
+says = "Pope Pius V refuses the bishop of Passau the cup for his people. The permission of 1564 lasted only a few years; Pius V took it back, and Pope Gregory XIII did so again."
+pin = "b79212a8bf40"
+transition = "germany-2026-12:lay-cup-1564-to-lay-cup-1568"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "people"
+state = "added"
+says = "A synod at Haarlem would like a short lesson from the Catechism inside the early Sunday Mass, above all in Lent. It comes after the offertory, for the young and for maids, and the priest waits until it is over."
+pin = "6105d448058d"
+transition = "germany-2026-12:constance-1567-to-haarlem-1571"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "raising"
+state = "rubric"
+says = "A synod at Brixen in the Tyrol forbids songs while the priest raises the Host. It follows the directions of the Roman Missal."
+pin = "dd28a30a5092"
+transition = "germany-2026-12:constance-1567-to-brixen-1603"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "book"
+state = "replaced"
+says = "The bishop of Constance orders a Missal in the Roman form, with Masses for the saints of the diocese. Pope Clement VIII had approved it. No other Missal may be used."
+pin = "6bca8f99f945"
+transition = "germany-2026-12:constance-1567-to-1603"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "book"
+state = "replaced"
+says = "A synod at Sion in Switzerland wants the Roman Mass in the whole diocese. It says that the other Swiss lands have it already or are taking it up."
+pin = "f06d6f3797a4"
+transition = "germany-2026-12:constance-1603-to-sion-1626"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "book"
+state = "replaced"
+says = "Few old Mass books of Osnabrück are left, and some priests use the Roman Missal while others do not. The bishop tells all to buy the Roman Missal between Easter and Christmas."
+pin = "750c49b348b5"
+transition = "germany-2026-12:sion-1626-to-osnabrueck-1628"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "songs"
+state = "added"
+says = "Where a parish near Würzburg has no singers and Mass is only read, German songs from approved song books are to be sung. At a sung Mass the music stays Latin."
+pin = "68dbe4dfb48f"
+transition = "germany-2026-12:schwerin-1519-to-wuerzburg-1693"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "songs"
+state = "added"
+says = "Emperor Joseph II orders one Mass a day with German songs in each parish of Vienna. Only the songs printed for this may be used. The priest himself goes on praying in Latin."
+pin = "a6645c89ce85"
+transition = "germany-2026-12:wuerzburg-1693-to-vienna-1783"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "songs"
+state = "replaced"
+says = "In a part of the diocese of Paderborn Latin chant is abolished. The people sing German songs instead."
+pin = "04637928a904"
+transition = "germany-2026-12:vienna-1783-to-paderborn-1785"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "language"
+state = "added"
+says = "In the Catholic chapel of the duke of Württemberg in Stuttgart the priest says the Mass in German. Only the great prayer over the bread and wine stays Latin. Rome did not approve such Masses."
+pin = "653240c31f49"
+transition = "germany-2026-12:vienna-1783-to-stuttgart-1786"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "book"
+state = "replaced"
+says = "After the French conquest a new diocese of Aachen takes the place of Cologne west of the Rhine. Its bishop at once binds the priests to the Roman rite for the time being."
+pin = "0bd233bd1458"
+transition = "germany-2026-12:osnabrueck-1628-to-aachen-1802"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "songs"
+state = "replaced"
+says = "The diocese of Rottenburg orders German songs for the people at the Latin high Mass. The king of Württemberg had agreed. The rule was withdrawn in 1859."
+pin = "809e578f0337"
+transition = "germany-2026-12:paderborn-1785-to-rottenburg-1838"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "songs"
+state = "removed"
+says = "The bishop of Luxembourg orders Latin chant at high Mass and shuts out all German songs there. Before, whole parishes sang German hymns at Masses that were only read."
+pin = "ce436e38c706"
+transition = "germany-2026-12:rottenburg-1838-to-luxembourg-1867"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "people"
+state = "added"
+says = "At Rothenfels castle on the Main young Catholics say their part of the Mass aloud in Latin, in answer to the priest."
+pin = "9ba433077a14"
+transition = "germany-2026-12:luxembourg-1867-to-rothenfels-1920"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "altar"
+state = "first"
+says = "The priest at Rothenfels stands facing the people. The young people bring the gifts to the altar in procession."
+pin = "7768411c0d85"
+transition = "germany-2026-12:luxembourg-1867-to-rothenfels-1920"
+change = 1
+
+[[changes]]
+use = "germany"
+part = "offertory"
+state = "added"
+says = "At the abbey of Maria Laach each student walks up at the offertory and lays a host on the plate. All then answer the priest in Latin."
+pin = "c1a392144a35"
+transition = "germany-2026-12:rothenfels-1920-to-laach-1921"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "people"
+state = "added"
+says = "In a small church near Vienna the priest Pius Parsch lets the whole people answer. All say the Gloria and the Creed and give each other the hand at the peace."
+pin = "6e5ee3328d85"
+transition = "germany-2026-12:laach-1921-to-klosterneuburg-1922"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "songs"
+state = "added"
+says = "“Lord, have mercy”, “Holy, holy, holy” and “Lamb of God” are sung in German in Pius Parsch’s church near Vienna. These are the words of the Mass itself, not songs beside it."
+pin = "e9e3d50a0a6f"
+transition = "germany-2026-12:laach-1921-to-klosterneuburg-1922"
+change = 1
+
+[[changes]]
+use = "germany"
+part = "people"
+state = "added"
+says = "At the Catholic Day in Vienna 200,000 people or more answer the priest aloud. A reader says in German what the priest prays in Latin."
+pin = "ea3cba3e825a"
+transition = "germany-2026-12:klosterneuburg-1922-to-vienna-1933"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "altar"
+state = "replaced"
+says = "From 7 March 1965 the new forms begin in Austria. A bishop reports that many simple altars now stand nearer to the people, and the priest faces them."
+pin = "89b5a7a59d07"
+transition = "germany-2026-12:vienna-1933-to-german-texts-1965"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "language"
+state = "added"
+says = "Rome lets priests in Germany sing or say the Preface in German. This is the prayer of thanks that opens the great prayer over the bread and wine."
+pin = "5fd74b4b5fce"
+transition = "germany-2026-12:vienna-1933-to-german-texts-1965"
+change = 1
+
+[[changes]]
+use = "germany"
+part = "language"
+state = "added"
+says = "Rome confirms a Sorbian translation for the Mass. The Sorbs are a Slavic people in the east of Germany."
+pin = "9da15659942d"
+transition = "germany-2026-12:vienna-1933-to-german-texts-1965"
+change = 2
+
+[[changes]]
+use = "germany"
+part = "communion"
+state = "added"
+says = "Rome lets the bishops of Germany allow people to receive the Host in the hand. The Netherlands follow in September."
+pin = "fbff827efb5c"
+transition = "germany-2026-12:german-texts-1965-to-hand-1969"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "canon"
+state = "added"
+says = "The bishops of the Netherlands publish eleven new Eucharistic Prayers, the great prayers said over the bread and wine. The Flemish bishops had published five some days before."
+pin = "2f00bf429aaf"
+transition = "germany-2026-12:german-texts-1965-to-dutch-prayers-1969"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "language"
+state = "replaced"
+says = "Rome confirms “Das Messbuch”, the Roman Missal in German, for all lands of the German language. Before, only some parts of the Mass were allowed in German."
+pin = "8243f8a592dc"
+transition = "germany-2026-12:german-texts-1965-to-german-missal-1974"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "language"
+state = "replaced"
+says = "Rome confirms a Roman Missal in Dutch for the Sundays and feasts of the Dutch-speaking dioceses of Belgium."
+pin = "4a066dd7a38c"
+transition = "germany-2026-12:german-texts-1965-to-flanders-missal-1974"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "canon"
+state = "added"
+says = "German-speaking dioceses may try out special Eucharistic Prayers for Masses with children and for Masses of reconciliation."
+pin = "5ca4fd4e2b81"
+transition = "germany-2026-12:german-missal-1974-to-own-masses-1975"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "feasts"
+state = "added"
+says = "Rome confirms in one decree the Masses that German-speaking dioceses keep for their own saints. They are added to the German Missal."
+pin = "b1f1b0e0626e"
+transition = "germany-2026-12:german-missal-1974-to-own-masses-1975"
+change = 1
+
+[[changes]]
+use = "germany"
+part = "feasts"
+state = "added"
+says = "The Dutch diocese of Haarlem gains a Mass of Mary as “Refuge in our needs”. It is kept on the last Saturday of May and at the shrine of Heiloo."
+pin = "eedbb8bd6195"
+transition = "germany-2026-12:own-masses-1975-to-haarlem-1988"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "feasts"
+state = "added"
+says = "The diocese of Speyer prints a second, larger edition of the Masses for its own saints, and with it a book of their readings."
+pin = "49250bc28866"
+transition = "germany-2026-12:own-masses-to-speyer-2023"
 change = 0
 
 # ============================================================================
@@ -22697,7 +24678,7 @@ parts = ["opening", "start", "foot", "confession", "penance", "entrance", "greet
 id = "songs"
 title = "The songs of the Mass"
 about = "The Gloria, “Holy God”, psalms and long sung poems, and who may sing and play."
-parts = ["gloria", "kyrie", "holy-god", "benedictus", "song-of-three", "antiphons", "chant", "sequences", "music"]
+parts = ["gloria", "kyrie", "holy-god", "benedictus", "song-of-three", "antiphons", "chant", "sequences", "music", "songs"]
 
 [[themes]]
 id = "readings"
@@ -22734,7 +24715,7 @@ parts = ["offertory", "offerings", "gifts", "preparation", "cup", "hands", "pray
 id = "great-prayer"
 title = "The great prayer over bread and wine"
 about = "The Canon of the West and the anaphoras of the East: their words, their number, and the prefaces before them."
-parts = ["canon", "anaphora", "anaphoras", "preface", "prefaces", "dialogue", "sanctus", "thanksgiving", "second", "after", "invocation", "offering", "remembrance", "doxology", "aloud", "cistercian/season"]
+parts = ["canon", "anaphora", "anaphoras", "preface", "prefaces", "dialogue", "sanctus", "thanksgiving", "second", "after", "invocation", "offering", "remembrance", "doxology", "aloud", "cistercian/season", "voice", "grapes"]
 
 [[themes]]
 id = "consecration"
@@ -22901,13 +24882,15 @@ steps = [
 [[stories]]
 id = "peoples-cup"
 title = "The cup is given, withdrawn, and offered again"
-one_sentence = "At first everyone drank from the cup; in the Middle Ages lay people slowly stopped."
+one_sentence = "At first everyone drank from the cup; in the Middle Ages lay people slowly stopped; a permission of 1564 for lands of the emperor lasted only a few years."
 certainty = "Scholars disagree on how fast the cup was withdrawn. No law began it."
 steps = [
   { at = "roman/150.communion" },
   { at = "roman/492.communion" },
   { at = "roman/700.communion", says = "The pope and the bishops" },
   { at = "roman/1110.communion" },
+  { at = "germany/1564.communion" },
+  { at = "germany/1568.communion" },
   { at = "roman/2002.rubrics", says = "The General" },
 ]
 
@@ -23488,4 +25471,65 @@ steps = [
   { at = "france/1767.texts", says = "Poitiers prints a list" },
   { at = "france/1774.texts" },
   { at = "france/1831.texts" },
+]
+
+[[stories]]
+id = "rhine-gift-prayers"
+title = "Two short prayers over the bread and the wine"
+one_sentence = "A bishop at Minden asks about 1030 that the bread become the Body and the wine the Blood of Christ; Mainz and Augsburg have nearly the same words until the Roman prayers take their place."
+certainty = "The words were read in Martène’s edition, in Hoeynck’s extracts and in the Missal of Mainz of 1482. No source read here says who took them from whom."
+steps = [
+  { at = "germany/1030.offertory" },
+  { at = "mainz/1249.offertory" },
+  { at = "augsburg/1386.offertory" },
+  { at = "mainz/1482.offertory" },
+  { at = "mainz/1602.offertory" },
+]
+
+[[stories]]
+id = "german-songs-at-mass"
+title = "May the people sing in German?"
+one_sentence = "The answer goes back and forth for five hundred years: forbidden in 1435, allowed at some moments, ordered by bishops and an emperor, and sent out of the high Mass again."
+certainty = "The oldest rules were read in the printed acts of the councils. Most later ones were read only in the extracts of the scholar Wilhelm Bäumker. How far each rule was obeyed is not known."
+steps = [
+  { at = "germany/1435.songs" },
+  { at = "germany/1519.songs" },
+  { at = "mainz/1605.songs" },
+  { at = "muenster/1675.songs" },
+  { at = "salzburg/1782.songs" },
+  { at = "germany/1783.songs" },
+  { at = "mainz/1788.songs", says = "The archbishop orders the people" },
+  { at = "muenster/1865.songs" },
+  { at = "germany/1867.songs" },
+  { at = "germany/1922.songs" },
+]
+
+[[stories]]
+id = "silence-when-the-host-is-raised"
+title = "Song or silence when the Host is raised?"
+one_sentence = "Many churches sang against plague and war at this moment; within thirty years synods at Cologne, Augsburg and Trier asked for silence, while Mainz and Münster later put a German song there."
+certainty = "The rules of 1536 to 1549 were read in the printed acts. The rule of Mainz is known from an extract. What the churches did in practice is not shown."
+steps = [
+  { at = "cologne/1536.raising" },
+  { at = "augsburg/1548.raising" },
+  { at = "trier/1549.raising" },
+  { at = "augsburg/1567.raising" },
+  { at = "germany/1603.raising" },
+  { at = "mainz/1605.songs" },
+  { at = "muenster/1652.songs" },
+]
+
+[[stories]]
+id = "people-answer-the-priest"
+title = "The people answer the priest"
+one_sentence = "In 1549 a council was content if one or two people answered; between 1920 and 1933 small groups and then a great crowd in Vienna answered aloud."
+certainty = "The council was read in its printed acts. The steps of the twentieth century are told by modern scholars. Each group had its own reasons, and the first step did not lead to the others."
+steps = [
+  { at = "mainz/1549.people", says = "No priest may say Mass" },
+  { at = "germany/1920.people" },
+  { at = "germany/1921.offertory" },
+  { at = "germany/1922.people" },
+  { at = "germany/1933.people" },
+  { at = "salzburg/1937.people" },
+  { at = "germany/1965.altar" },
 ]

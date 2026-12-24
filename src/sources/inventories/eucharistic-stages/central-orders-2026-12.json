@@ -655,7 +655,9 @@
       "scope": "One manuscript Missal, Munich, clm 3903.",
       "components": [
         "ordinary",
-        "anaphoras"
+        "anaphoras",
+        "rubrics",
+        "propers"
       ],
       "witness_ids": [],
       "witness_label": "Bavarian State Library, clm 3903",
@@ -2133,20 +2135,25 @@
         },
         {
           "component": "rubrics",
-          "before": "No washing of the hands is printed at the offertory.",
+          "before": "After the Sanctus the priest washes his hands and goes back to the middle of the altar. No washing is printed at the offertory.",
           "after": "The priest washes his fingers after the Sanctus, at the Benedictus. Nothing is washed at the offertory.",
-          "locus_before": "Image 239",
+          "locus_before": "Images 239 and 257",
           "locus_after": "Reifenberg, pp. 99–103",
           "evidence": [
             {
               "source_id": "central-europe-round3:source-mdz-mainz1482",
               "locus": "image 239",
-              "claim": "No washing of hands."
+              "claim": "No washing of hands at the offertory."
             },
             {
               "source_id": "central-orders-2026-12:reifenberg-1960",
               "locus": "pp. 99–103",
               "claim": "Places the washing after the Sanctus."
+            },
+            {
+              "source_id": "germany-2026-12:mainz-1482-order-book",
+              "locus": "image 257",
+              "claim": "“Quo finito lavat manus et tunc revertitur ad medium altaris.”"
             }
           ]
         },
