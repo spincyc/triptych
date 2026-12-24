@@ -74,7 +74,7 @@ class PrintedPageLabels(unittest.TestCase):
             with self.subTest(label=label):
                 self.assertFalse(helper.approved_lasance_printed_page({"witness": "lasance-1945", "printed_page": label}))
 
-    def source_problems(self, printed, *, context=None, artifact_pages=None, states=None, witness="lefebvre-1925", artifact_sha256=None):
+    def source_problems(self, printed, *, context=None, passage_locus="", artifact_pages=None, states=None, witness="lefebvre-1925", artifact_sha256=None):
         entry = dict(artifact_id="artifact.page", passage_id="passage.page", ia_leaf=1747,
                      ia_leaf_range=[1747, 1747], printed_page=printed, witness=witness,
                      translations=[dict(source_id="edition.lefebvre", rights="public-domain")])
@@ -82,7 +82,8 @@ class PrintedPageLabels(unittest.TestCase):
         passage = dict(artifact_id="artifact.page", artifact_sha256="a" * 64 if artifact_sha256 is None else artifact_sha256,
                        artifact_page_ranges=artifact_pages or [[1748, 1748]],
                        states=["inspected", "verified"] if states is None else states,
-                       verified_on="2026-10-26", context=locus if context is None else context)
+                       verified_on="2026-10-26", locus=passage_locus,
+                       context=locus if context is None else context)
         record = lambda kind, **data: SimpleNamespace(record_type=kind, data=data)
         records = {"artifact.page": record("artifact", sha256="a" * 64),
                    "passage.page": record("passage", **passage),
@@ -95,6 +96,17 @@ class PrintedPageLabels(unittest.TestCase):
         for printed in ("1711²", "1711²–⁴", "1711²-1711⁴"):
             with self.subTest(printed=printed):
                 self.assertEqual(self.source_problems(printed), [])
+
+    def test_the_page_may_stand_in_the_locus_of_the_passage(self):
+        context = "Read in full on the page image."
+        for printed, locus in (("103", "Printed p. 103; artifact PDF p. 113 (IA leaf 112)."),
+                               ("681-682", "Printed pp. 681-682; artifact PDF pp. 715-716.")):
+            with self.subTest(printed=printed):
+                self.assertEqual(self.source_problems(printed, context=context, passage_locus=locus), [])
+        for locus in ("Printed p. 104; artifact PDF p. 113.", "Printed pp. 103-104.", "Artifact PDF p. 103."):
+            with self.subTest(locus=locus):
+                self.assertIn("does not record 'printed p. 103'", "\n".join(
+                    self.source_problems("103", context=context, passage_locus=locus)))
 
     def test_actual_checker_keeps_context_and_physical_page_proofs_separate(self):
         for context in ("printed p. 1711", "printed p. 17112", "No printed page stated"):
