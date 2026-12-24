@@ -8,7 +8,8 @@ opened the witness behind every quotation and attribution again, corrected what
 was wrong, and read further witnesses; section 15 lists what it changed. The
 same run's second pass, also on 23 December, answered the first review of this
 record; section 17 lists its changes. A third pass, the same day, answered the
-second review; section 19 lists its changes. Elsewhere, *this stage* in
+second review; section 19 lists its changes. A fourth, on 24 December, corrected
+two points after the studies had been written; section 21 lists them. Elsewhere, *this stage* in
 sections 1–6 and 13 means the v23 research, unless v24 is named. The record
 relies on [`context.md`](context.md), the leaf's
 [`../instance/manifest.md`](../instance/manifest.md) and
@@ -124,9 +125,19 @@ sections 16, 18 and 20.
   Consolation; the voice in the desert (v. 3) is applied to John the Baptist
   in all four Gospels. **Isaiah 52:10**, the antiphon's ending, closes the
   oracle of the messenger on the mountains (52:7–10).
-- **The Alleluia verse** has no citation (finding 4; owner finding 8).
-  Zechariah 3:8–9, the branch and the stone, ends *auferam iniquitatem terrae
-  illius in die una*; that verbal resemblance is this stage's observation.
+- **The Alleluia verse** has no citation (finding 4; owner finding 8). Two
+  passages are close to it in wording. Zechariah 3:8–9, the branch and the
+  stone, ends *auferam iniquitatem terrae illius in die una*. The nearer is
+  4 Esdras 16:53, *quoniam adhuc pusillum, et tolletur iniquitas a terra, et
+  iustitia regnabit in vos*, read on the page of Hetzenauer's 1914 Clementine
+  Vulgate (p. 1233), which prints the book in an appendix outside the canon. Like
+  the verse, it has both halves, iniquity taken from the earth and then a reign;
+  but there justice reigns, and in the verse the Saviour. The King James and
+  Revised Versions number it 2 Esdras 16:52; the first has justice reign *among
+  you*, the second *over us*, as the verse has *super nos*. This is closeness of
+  wording. One modern index of chants, the *Gregorian Repertory*, does name
+  4 Esdras 16:53 as the verse's text, and gives no reason; no older witness read
+  here says so, and the verse is not called a quotation.
 
 ## 3. Reception matrix, passage by passage
 
@@ -201,10 +212,10 @@ means the library holds the work and this research did not open it; section
 | Jerome, *In Matthaeum* I | liber 1.2 (PL 26) | Latin | Why a betrothed virgin: Joseph's genealogy shows Mary's; she is not stoned; she has a comforter in Egypt; the birth is hidden from the devil. On v. 19: *hoc testimonium Mariae est, quod Joseph sciens illius castitatem, et admirans quod evenerat, celat silentio, cujus mysterium nesciebat*; the angel approves *justitiam silentii*; *fili David* shows Mary of David's stock; *Jesus Hebraico sermone Salvator dicitur*; *primogenitus* is the first-born, not one followed by brothers | Readings 1 and 2 |
 | John Chrysostom, *Hom. in Matth.* 4 | on 1:18–21 | English (claude) | Joseph is brought in as witness; *righteous* means virtuous in everything; *here it was not even suspicion, since the swelling of the womb was convicting her*, yet he would neither keep her against the law nor expose her to death, and *already lives above the law*; the angel's *son of David* reminds him of the promise, and *do not fear* shows *that he was afraid lest he offend God by keeping her as an adulteress* | Reading 2 |
 | John Chrysostom, *Hom. in Matth.* 5 | on 1:22–25 | English (claude) | Joseph would not keep her when he suspected wrong, nor cast her out when *freed from this suspicion*, but *keeps her and serves the whole dispensation*; *until* in v. 25 sets no limit; *Emmanuel* is the event given as a name, as *Quickly spoil* is in Isaiah 8. The angel brings in Isaiah because Joseph, a just man, had studied the prophets | Reading 2 |
-| Ambrose, *Expositio in Lucam* II | 2.1 and following | English (claude) | *The Lord preferred that some should doubt about his own origin rather than about his mother's chastity*; Joseph *saw pregnant the woman he had not known* and wished to put her away; as a just man *who has discovered the disgrace of his wife* he keeps clear of bloodshed and adultery, and is a witness to be honoured (2.5). That Scripture calls her his wife is *not the taking away of virginity but the testimony of marriage* (2.5). The betrothal hid the birth from the prince of this world (2.3). 2.7: Mary is *rightly betrothed, yet a virgin, because she is a type of the church, which is spotless yet married*, and *perhaps* she is married to one and filled by another because each church is filled by the Spirit and joined for a time to its priest | Readings 2 and 3 |
+| Ambrose, *Expositio in Lucam* II | 2.1–7 | English (claude), compared with the Latin (CSEL 32.4) | *The Lord preferred that some should doubt about his own origin rather than about his mother's chastity* (2.1). A husband is brought in as *a richer witness to her chastity, one who could both resent the injury and avenge the disgrace if he did not recognize the sacrament* (2.2). Joseph *saw pregnant the woman he had not known* and wished to put her away (2.4). Matthew teaches *what a just man ought to do who has discovered the disgrace of his wife*: keep clear of bloodshed and adultery; so the witness is honoured (2.5). Ambrose does not bring 2.2 and 2.5 together, or say what Joseph knew when he made up his mind (section 7). That Scripture calls her his wife is *not the taking away of virginity but the testimony of marriage* (2.5). The betrothal hid the birth from the prince of this world (2.3). 2.7: Mary is *rightly betrothed, yet a virgin, because she is a type of the church, which is spotless yet married*, and *perhaps* she is married to one and filled by another because each church is filled by the Spirit and joined for a time to its priest | Readings 2 and 3 |
 | Hilary, *In Matthaeum* 1 | on 1:18–25 | English (claude) | *Being just, he did not wish the law to be applied against her*; he is taken as witness of the conception. Mary is called mother, *not the wife of Joseph, because she was not*; yet the angel calls her wife because she was betrothed, after the birth she is *recognized as wife*, and *a marriage with the same Mary in virginity was assigned to the just Joseph* | Reading 2, supporting; section 7 |
 | Eusebius, *Quaestiones ad Stephanum* 1 | on 1:18–19 | English (claude) | Joseph learned from the Holy Spirit whose child it was; *struck with awe, he resolved to send her away secretly*, thinking the event too great for her to go on living with him; the angel teaches him *not what he did not know, but the cause of what he already knew*; no righteous man would conceal a crime | Reading 2, supporting: the reverence view long before Bernard |
-| Aquinas, *Catena aurea* on Matthew | units 1:19, 1:20, 1:21, 1:22–23 and 1:24–25 | English (Oxford 1842) | On 1:19 it sets several views side by side. Chrysostom, Augustine and Ambrose: suspicion. Jerome: he was sure of her purity and covered in silence a mystery he could not explain. Rabanus: he knew her to be chaste, had read Isaiah, and *did not doubt that this prophecy should be fulfilled in her*. Under Origen's name: awe before *a great sacrament*. A gloss at the end joins belief and awe: *he believed that Christ should be born of a virgin; wherefore he wished to humble himself before so great a favour*. On 1:24, Remigius: *By Adam's disobedience we were ruined, by Joseph's obedience we all begin to be recalled to our former condition*. On 1:21, a gloss: Joseph, not needed for the conception, was needed to guard mother and child and to give the name | Reading 2, supporting; a chain, so a lead for the works it names |
+| Aquinas, *Catena aurea* on Matthew | units 1:19, 1:20, 1:21, 1:22–23 and 1:24–25 | English (Oxford 1842) | On 1:19 it sets several views side by side. Chrysostom and Augustine: suspicion. Ambrose: only from his 2.5, on the just man *who has detected his wife's disgrace*. Jerome: he was sure of her purity and covered in silence a mystery he could not explain. Rabanus: he knew her to be chaste, had read Isaiah, and *did not doubt that this prophecy should be fulfilled in her*. Under Origen's name: awe before *a great sacrament*. A gloss at the end joins belief and awe: *he believed that Christ should be born of a virgin; wherefore he wished to humble himself before so great a favour*. On 1:24, Remigius: *By Adam's disobedience we were ruined, by Joseph's obedience we all begin to be recalled to our former condition*. On 1:21, a gloss: Joseph, not needed for the conception, was needed to guard mother and child and to give the name | Reading 2, supporting; a chain, so a lead for the works it names |
 | Bede, *Hom.* I.5, *In vigilia Nativitatis Domini* | on 1:18–25, PL 94 (optical lines 1791–2049) | Latin OCR | Titled for the Vigil of the Nativity (paraphrase). Joseph knew she had been touched by no man, had read in Isaiah that a virgin of David's house would conceive, and knew Mary was of that house; so he did not disbelieve that the prophecy was fulfilled in her. Being just, he meant neither to make it known nor to take her as his wife, but to change the plan of the marriage quietly and leave her betrothed as she was. That would have exposed her to be thought unchaste, so the plan was changed for a better one. The angel taught him what he had not known, how she had conceived and who the child was. He took her as wife in name, to guard her name and her life, and kept her chaste. Bede allows that the verse may be explained otherwise. *Jesus* is *Salvator*; *Christus* the anointed, whose anointing Christians share; Emmanuel shows both natures; *donec* and *primogenitus* against heretics who held that Joseph knew her after the birth, whom Bede does not name; the firstborn among many brethren | Readings 1 and 2 |
 | Bernard, *Super Missus est* 2.13–15 | PL 183 cols. 67–69 | Latin | Mary was betrothed so that the mystery was hidden from the devil, the Virgin's chastity proved by her spouse and her name protected. On v. 19, Bernard gives *non meam, sed Patrum sententiam*: Joseph wished to put her away for the reason Peter said *Exi a me* and the centurion *non sum dignus*: he judged himself unworthy of her. He saw in her the surest sign of God's presence, *et quia mysterium penetrare non poterat, volebat dimittere eam*; secretly, lest he be forced *aut mentiri aut diffamare … innoxiam*. If anyone holds that he doubted, that doubt was needed, *quae divino meruit certificari oraculo* (2.15) | Reading 2 |
 | Bernard, *Super Missus est* 3.11 | PL 183 | Latin and English (Luddy) | On *he shall save his people from their sins*: two before him bore the name Jesus and led the people, but did not save them from sins. Many claim to be of his people whom he does not own; whoever wishes to be of it should do what Jesus commands, and learn of him to be meek and humble of heart | Reading 1 |
@@ -290,8 +301,9 @@ antiphon's principal source and is no evidence for the ending.
 
 ### 3.8 Alleluia verse
 
-No source of *Crastina die delebitur iniquitas terrae* was found (section 6).
-The verse is treated as composed. The older rubric was read in the page image
+No book read gives a source for *Crastina die delebitur iniquitas terrae*
+(section 6), and the verse is treated as composed. The passages nearest to it in
+wording, and a modern index's reference, are in section 2. The older rubric was read in the page image
 of the 1862 Missal, printed p. 15 (binding 127): *Non dicitur Alleluja, cum
 seq. V., nisi hæc Vigilia venerit in Dominica*, and then the verse, with no
 locator. The earliest witness to the verse among the books read here is Sicard
@@ -568,6 +580,15 @@ ignored scratch space:
 | Sicard, *Mitrale* V.5, PL 213 (Paris, 1855), Internet Archive item `patrologiaecursu0213mign` (the scan behind the registered optical text), leaf n113 (cols. 215–216), `https://archive.org/download/patrologiaecursu0213mign/page/n113.jpg?fit=cover&quality=100` | HTTP 200, 1,081,246 bytes, SHA-256 `d25dc2566f7ad8a44b7b5e4d2a7c712e33915a3914327db64b7885c82006cb88`. Read. Registered since; binding 171 |
 | The same, leaf n114 (cols. 217–218) | HTTP 200, 1,062,730 bytes, SHA-256 `7d365e1ef4a4c7ef650de2f8828965ed37458aec5311a080b2e6fdb1dfce549a`. Read. Registered since; binding 172 |
 
+The fourth pass of the v24 research fetched, on 24 December, into ignored scratch
+space:
+
+| Source | Result |
+| --- | --- |
+| *Biblia Sacra Vulgatae Editionis*, ed. Hetzenauer (1914), SacredBible's page image 1233 (4 Esdras 15:53–16:57), `https://www.sacredbible.org/hetzenauer1914/scans/1233.jpg` | HTTP 200, 795,652 bytes, SHA-256 `6d90f0dabb794966ca293ecb88bb66a13c39d3f95c98e3031bae21cc625e1235`. Read at 16:50–54. Registered since; binding 176 |
+| *The Gregorian Repertory*, entry 1569, the Alleluia verse, `https://gregorien.info/chant/id/1569/0/en` | HTTP 200, 17,980 bytes, SHA-256 `416bcd865686080b04d9f419b3133ed950fb92d93240f96455e4792c9f767e99`; the same bytes twice. Registered since; binding 177 |
+| The same volume's page 1209, whose heading sets 3 and 4 Esdras outside the canonical books; the same site's entry 1568, an invitatory with the same opening, and its page for 4 Esdras 16:53 | HTTP 200. Looked at as checks; no statement rests on them alone |
+
 The page image of the 1862 Missal's p. 15 (binding 127) and that of the
 *Ordo*'s no. 13 (binding 2) were read in the copies context resolution fetched
 the same day, which match their records. The v24 source-registration stage
@@ -600,7 +621,8 @@ results for his name, in a search for an English translation, which found none
   its owner and other providers' publications (not opened), only Missal witnesses
   and finding aids: the 1862 transcription, the Tours 1922 Missal's Vigil
   Alleluia, the propers search indexes, the three calendar files and the
-  translations inventory. Antiphoners and the Office were not searched.
+  translations inventory. Antiphoners and the Office were not searched. The one
+  reference found is a modern index's (section 2).
 - **The antiphon's *Hodie* among exegetes of Exodus.** Of the authors read on
   Exodus 16 itself (section 3.6: Augustine, Rabanus, Hilary, Lapide, Gregory of
   Nyssa), none glosses the antiphon or applies Exodus 16:6–7 to the Vigil. This
@@ -629,8 +651,14 @@ results for his name, in a search for an English translation, which found none
 - **Matthew 1:19, what Joseph knew.** Chrysostom: he thought her at fault and
   was freed from the suspicion; his justice was a mercy above the law.
   Augustine (*Sermo* 51.9): he thought her an adulteress, spared her in mercy,
-  and was made sure by divine authority. Ambrose speaks of a man who saw
-  pregnant one he had not known. Jerome: he knew her chastity and kept silent
+  and was made sure by divine authority. Ambrose says two things and does not
+  bring them together. The just man in Matthew *has discovered the disgrace of
+  his wife* (*In Lucam* 2.5), which suits a Joseph who thought himself wronged.
+  But a husband was given her as the richer witness to her chastity, able to
+  resent the injury and avenge the disgrace *if he did not recognize the
+  sacrament* (2.2), which seems to imply that Joseph did recognize it. He does
+  not say when, and no settled view of what Joseph knew should be given as his.
+  Jerome: he knew her chastity and kept silent
   about a mystery he did not understand. Bede (and Rabanus in the *Catena*)
   stands between Jerome and Eusebius: he knew she was untouched, had read
   Isaiah, and did not doubt that the prophecy was being fulfilled in her; what
@@ -761,7 +789,8 @@ The studies should carry these limits in their own words:
 
 Scripture is quoted from the Clementine Vulgate and the Douay–Rheims
 (Challoner), both public domain, and the *Nova Vulgata* by locus and short
-phrase. The Missal's Latin and the approved English are treated as protected
+phrase. Two phrases of 2 Esdras 16:52 are from the King James and Revised
+Versions, public domain in the United States. The Missal's Latin and the approved English are treated as protected
 (owner, *Rights*). The v22 record gave several antiphon, Alleluia and Preface
 phrases in English close to the approved text; they now stand in Latin or in
 the editor's own description. Antiphons and the Alleluia verse may be given in
@@ -789,7 +818,11 @@ Wikisource text is recorded as licensed; only short phrases are quoted.
   and Lapide names Origen, Basil and Theophylact, none of whom was opened.
 - Lyra and the *Glossa* on Isaiah 62:5, now known only through Lapide.
 - The source of the Alleluia verse (antiphoners, the Office of the Vigil).
-  Among the books read, Sicard's is the earliest that has it.
+  Among the books read, Sicard's is the earliest that has it. The *Gregorian
+  Repertory*'s entry lists it for the Vigil in the Senlis manuscript of Hesbert's
+  *Antiphonale Missarum Sextuplex* (no. 8), and an Office antiphon in the same
+  words. Neither the manuscript nor Hesbert was opened, and whether the verse was
+  drawn from 4 Esdras 16:53 remains open.
 - The *Graduale Romanum* text of the antiphons, and whether the Communion's
   ending is older than Rupert, who quotes it whole.
 - The blessing's *noctem (diem)*: no rubric read decides it.
@@ -829,18 +862,27 @@ Scripture edge. The note of Rupert's passage record (binding 83), which said tha
 his Gradual and Offertory were other than the Vigil Mass's, now says which they
 are; his text did not change, and the binding was renewed after it was read again.
 
+The fourth research pass left two items to registration, and it is done.
+Hetzenauer's page 1233, with the Latin of 4 Esdras 16:53, is recorded under the
+edition the library already had (binding 176). The *Gregorian Repertory*'s entry
+1569 is recorded under a new state of that index, dated 24 December 2026 (binding
+177). Neither file is kept here: the page image can be fetched again, and the
+index states no licence. The two English versions of the verse are bound at 174
+and 175, and the Latin of Ambrose at 173, a registered passage already verified
+and with its Scripture edges.
+
 The present state of the readings page (section 5) and the second state of
 General Instruction chapter II named in `context.md` are rechecks of sources
 already bound; they changed no reading, and no new record was made.
 
 ## 12. Checked witnesses and their Catena dispositions
 
-`source-dispositions.toml` gives each of the 172 bindings one row.
+`source-dispositions.toml` gives each of the 177 bindings one row.
 
 | Disposition | Rows | Bindings |
 | --- | --- | --- |
-| not-commentary | 47 | 1–35, 76–82, 89, 126 and 127 (official controls, Bibles, sacramentaries and Missals); 112 (Leo, *Sermo* 26.2, which expounds no verse); 147 (Beleth, cap. 68, which expounds no text) |
-| admitted | 106 | 36–72, 91–111, 128–144, 152, 153, 155–160 and 162–170: passage records read whole, each verified and already carrying a Catena edge. 75, 83, 115–119, 145 and 154: passages and edges made at source registration. 86, 120, 122, 150 and 171: the page images those transcriptions derive from |
+| not-commentary | 51 | 1–35, 76–82, 89, 126, 127 and 174–176 (official controls, Bibles, sacramentaries and Missals); 177 (a modern index of chants); 112 (Leo, *Sermo* 26.2, which expounds no verse); 147 (Beleth, cap. 68, which expounds no text) |
+| admitted | 107 | 36–72, 91–111, 128–144, 152, 153, 155–160, 162–170 and 173: passage records read whole, each verified and already carrying a Catena edge. 75, 83, 115–119, 145 and 154: passages and edges made at source registration. 86, 120, 122, 150 and 171: the page images those transcriptions derive from |
 | deferred | 19 | 73, 74, 84, 85, 90, 113, 114, 146, 148, 149 and 161, below; and the page images 87, 88, 121, 123–125, 151 and 172 |
 
 | Witness | Candidate extent | Still needed |
@@ -1000,4 +1042,28 @@ author.
 | Sicard, *Mitrale* V.5 | Two page images recorded; the whole chapter transcribed from them, made a passage and given its Scripture edges. Binding 115 moved from the optical text to the passage; bindings 171 and 172 added for the images. Every phrase these records quote from the chapter agrees with it. A bounded search found no English translation |
 | Rupert, *De divinis officiis* III.13 | The note of the passage record corrected: his Gradual and Offertory are those of the 1962 Vigil Mass. Binding 83 renewed |
 | Bindings 162–170 | Confirmed: each is a verified passage with a Scripture edge that agrees with its row |
+| Readings | None changed |
+
+## 21. What the fourth v24 research pass changed
+
+This pass took up two points that reviewers of the research and the study had
+raised. Each was checked in its witness.
+
+| Matter | Change |
+| --- | --- |
+| Ambrose on Matthew 1:19 | The record gave his view from *In Lucam* 2.5 alone. In 2.2 he also calls the husband a richer witness to Mary's chastity, able to avenge the disgrace if he did not recognize the sacrament. Both places are now given wherever his view is stated, and no settled view of what Joseph knew is ascribed to him (sections 3.5 and 7; Reading 2) |
+| The *Catena* on Matthew 1:19 | It excerpts Ambrose from 2.5 only, and is no longer cited for him as holding suspicion (section 3.5) |
+| The Alleluia verse | 4 Esdras 16:53 is nearer to it in wording than Zechariah 3:9. A modern index of chants gives that verse as its text, without a reason (sections 2, 3.8, 5, 6 and 10) |
+| Bindings 104 and 106 | Contexts corrected |
+| Bindings 173–175 | Added: the Latin of Ambrose 2.1–7, and 2 Esdras 16:52 in the King James and Revised Versions |
+| Readings | None changed |
+
+## 22. What the fourth v24 source registration changed
+
+| Matter | Change |
+| --- | --- |
+| Hetzenauer's 1914 Clementine Vulgate, p. 1233 (4 Esdras 16:53) | Page image recorded, not kept here; binding 176 |
+| *The Gregorian Repertory*, entry 1569 | Recorded under a new state of the index, dated 24 December 2026; its licence is not stated, so only its identity is kept; binding 177 |
+| Bindings 173–175 | Confirmed: each record was read again and its fingerprint is current. Ambrose's passage has the Scripture edges its row states, Luke 1:26–27 with Matthew 1:18–25 |
+| Counts | Sections 11 and 12 brought into agreement with the records: 177 bindings |
 | Readings | None changed |

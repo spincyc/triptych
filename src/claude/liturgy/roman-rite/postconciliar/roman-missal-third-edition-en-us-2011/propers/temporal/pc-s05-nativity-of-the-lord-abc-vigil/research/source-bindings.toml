@@ -65,8 +65,21 @@ document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-20
 #   it was read on;
 # - renewed the fingerprint of binding 83, after a correction to the note of
 #   Rupert's passage record (scope.md section 20).
-# Bindings 1-35, 76-82, 86-89, 120-127, 150, 151, 171 and 172 are controls; the rest are
-# witnesses.
+# Revised a ninth time on 2026-12-24 by the research stage (iteration 3) of the
+# same v24 run, which
+# - corrected the contexts of bindings 104 and 106, on Ambrose and Matthew 1:19;
+# - added binding 173, the Latin of Ambrose, In Lucam 2.1-7, and bindings 174 and
+#   175, 2 Esdras 16:52 in two English versions (scope.md section 21).
+# Revised a tenth time on 2026-12-24 by the source-registration stage
+# (iteration 3) of the same v24 run, which confirmed bindings 173-175 and added
+# - binding 176, the page of the 1914 Clementine Vulgate with 4 Esdras 16:53;
+# - binding 177, a modern chant index's entry for the Alleluia verse
+#   (scope.md section 11).
+#   Binding 176 fixes the Latin wording, but has the role "context" and names its
+#   verse in its context: the library's locus form for this Bible has no place
+#   for a fourth book of Esdras.
+# Bindings 1-35, 76-82, 86-89, 120-127, 150, 151, 171, 172 and 174-176 are
+# controls, and 177 is a finding aid; the rest are witnesses.
 
 [[bindings]]
 source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944"
@@ -847,7 +860,7 @@ source_id = "passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxfor
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:7a4db9c080e7b38a926a88300a8962e52b780b2f855616e2ed7f3d22ca2e4bce"
-context = "Aquinas, Catena aurea on Matthew 1:19, Oxford English: Chrysostom, Augustine and Ambrose (suspicion), Jerome (trust, the mystery unexplained), Rabanus (he did not doubt that Isaiah's prophecy should be fulfilled in her), a piece under Origen's name (awe) and a gloss that joins faith with awe, side by side. A chain, used to show the range of views and not as proof of the works it names. Reading 2, supporting."
+context = "Aquinas, Catena aurea on Matthew 1:19, Oxford English: Chrysostom and Augustine (suspicion), Ambrose (only from In Lucam 2.5, on the just man who has detected his wife's disgrace), Jerome (trust, the mystery unexplained), Rabanus (he did not doubt that Isaiah's prophecy should be fulfilled in her), a piece under Origen's name (awe) and a gloss that joins faith with awe, side by side. A chain, used to show the range of views and not as proof of the works it names. Reading 2, supporting."
 
 [[bindings]]
 source_id = "passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.01-24-25"
@@ -861,7 +874,7 @@ source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scri
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:1d4fb80cc6850ff9b4ccff3dcf13148a10c983f1d688adc0b366a5311b9bbece"
-context = "Ambrose, Expositio in Lucam 2.1 and following, library English: why a betrothed virgin; the Lord preferred doubt about his origin to doubt about his mother's chastity; Joseph saw pregnant the woman he had not known; the just man and witness. Section 2.5: what a just man ought to do who has discovered the disgrace of his wife; she is called wife in testimony of the marriage, not of the loss of virginity. Section 2.7: Mary, rightly betrothed yet a virgin, is a type of the Church, spotless yet married. Readings 2 and 3."
+context = "Ambrose, Expositio in Lucam 2.1 and following, library English: why a betrothed virgin; the Lord preferred doubt about his origin to doubt about his mother's chastity. Section 2.2: the husband is a richer witness to her chastity, one who could resent the injury and avenge the disgrace if he did not recognize the sacrament. Section 2.4: Joseph saw pregnant the woman he had not known. Section 2.5: what a just man ought to do who has discovered the disgrace of his wife; she is called wife in testimony of the marriage, not of the loss of virginity. Section 2.7: Mary, rightly betrothed yet a virgin, is a type of the Church, spotless yet married. Readings 2 and 3."
 
 [[bindings]]
 source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-claude.3-30"
@@ -1359,3 +1372,41 @@ states = ["acquired", "inspected", "verified"]
 source_fingerprint = "sha256:6e6711c420838a84a958921a47d3538ae0413ed5aa7b0ae9cf101013c09dc7ff"
 verified_on = "2026-12-23"
 context = "Page image of PL 213 cols. 217-218: Mitrale V.5 from cras egrediemini to its end in col. 218, with the Mass of the day in both columns. Fetched by the research stage and again at source registration, with identical bytes. The rest of the transcription of binding 115 was read on it."
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.2-1"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:be6510ab6af658d3775f7670a6ee77eaddfd51d8054baaa2538a3847977b2813"
+context = "Ambrose, Expositio in Lucam 2.1-7, Latin (CSEL 32.4), read whole beside the library's English (binding 106). Section 2.2: locupletior testis pudoris maritus adhibetur, qui posset et dolere iniuriam et uindicare obprobrium, si non agnosceret sacramentum. Section 2.5: quid facere debeat iustus, qui probrum coniugis deprehenderit. The two are not brought together, and he does not say what Joseph knew when he resolved to put her away. Reading 2."
+
+[[bindings]]
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-41-2-esdras-2a0b513a"
+loci = ["2Esdras.16.52"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ae15c322a9af79b4df82b028535bcb257d6e946004cafd8557c9806acd37617f"
+context = "King James Version, 2 Esdras 16:52, which is 4 Esdras 16:53 in the Clementine appendix, outside the canon: iniquity taken away out of the earth, and righteousness reigning among you. Close in wording to the Alleluia verse; not shown to be its source (scope.md section 2)."
+
+[[bindings]]
+source_id = "artifact.convocation-of-canterbury.revised-version.ebible-eng-rv.verse-text-41-2-esdras-894dbba0"
+loci = ["2Esdras.16.52"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b9c94274eed88089eda416f6ed3989982f85f2394e8594bee095a0ceee8597db"
+context = "Revised Version, 2 Esdras 16:52, the same verse as at binding 174: righteousness shall reign over us, where the King James Version has among you. Close in wording to the Alleluia verse; not shown to be its source (scope.md section 2)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.hetzenauer-1914.sacredbible-scan-1233-6d90f0da"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3292f1b6644ab0ffd58ead89479ec8033c6ab144c2924f07a62383d8f531d31e"
+context = "Page image of p. 1233 of Hetzenauer's 1914 Clementine Vulgate, read at 4 Esdras 16:50-54, in the appendix outside the canon. Verse 53: quoniam adhuc pusillum, et tolletur iniquitas a terra, et iustitia regnabit in vos. Close in wording to the Alleluia verse; not shown to be its source (scope.md section 2)."
+
+[[bindings]]
+source_id = "artifact.gregorien-info.gregorian-repertory.web-state-2026-12-24.gregorien-info-chant-1569-416bcd86"
+loci = ["chant-1569"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:dce642a7b20e579b61b01279d860976b9509bc6e62303b67e4eb90ee997f16fd"
+context = "The Gregorian Repertory, a modern index of chants, entry 1569, the Alleluia verse Crastina die delebitur iniquitas terrae. It names 4 Esdras 16:53 as the verse's text and gives no reason. It lists the verse for the Vigil in the Senlis manuscript, no. 8 in Hesbert's Antiphonale Missarum Sextuplex, and an Office antiphon in the same words. A finding aid: neither the manuscript nor Hesbert was opened, and the index does not prove the verse's source (scope.md sections 2 and 10)."

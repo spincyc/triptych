@@ -8,8 +8,9 @@ subagent. The three readings were first proposed by the v22 run
 in the United States. This stage read every quotation again in its witness,
 corrected Reading 1's inference, and added the disagreements and witnesses
 listed in `scope.md` §15. Iteration 1, the same day, revised the record after
-its first review, and iteration 2, also the same day, after its second: what
-changed is in `scope.md` §§17 and 19. Evidence, loci and forms read are in
+its first review, and iteration 2, also the same day, after its second;
+iteration 3, on 24 December, corrected the account of Ambrose on Matthew 1:19.
+What changed is in `scope.md` §§17, 19 and 21. Evidence, loci and forms read are in
 [`scope.md`](scope.md); text control is in
 [`../propers/verified.md`](../propers/verified.md) and the
 [owner](../../shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md).
@@ -352,12 +353,18 @@ says so.
   was coming. The angel's *do not fear* shows *that he was afraid lest he offend
   God by keeping her as an adulteress* (Hom. 4). Then his obedience: *freed from
   this suspicion*, he *keeps her and serves the whole dispensation* (Hom. 5).
-- **Ambrose** (*Exp. in Lucam* 2.1 and following, English). Joseph *saw
-  pregnant the woman he had not known* and wished to put her away. Matthew
-  teaches here, he says, *what a just man ought to do who has discovered the
-  disgrace of his wife*: keep himself clear both of bloodshed and of adultery;
-  and so he is a witness to be honoured (2.5). *The Lord preferred that some
-  should doubt about his own origin rather than about his mother's chastity.*
+- **Ambrose** (*Exp. in Lucam* 2.1–5, English, compared with the Latin). *The
+  Lord preferred that some should doubt about his own origin rather than about
+  his mother's chastity* (2.1). One reason why Mary had a husband is that he is
+  *a richer witness to her chastity, one who could both resent the injury and
+  avenge the disgrace if he did not recognize the sacrament* (*si non agnosceret
+  sacramentum*, 2.2). Joseph *saw pregnant the woman he had not known* and wished
+  to put her away (2.4). Matthew teaches here, he says, *what a just man ought to
+  do who has discovered the disgrace of his wife*: keep himself clear both of
+  bloodshed and of adultery; and so he is a witness to be honoured (2.5). The
+  last place speaks of a man who believes himself wronged; 2.2 seems to imply
+  that Joseph recognized the mystery. Ambrose does not bring the two together, or
+  say what Joseph knew when he made up his mind.
 - **Bede** (*Hom.* I.5, *In vigilia Nativitatis Domini*, Latin OCR). Joseph
   knew she had been touched by no man, had read in Isaiah that a virgin of
   David's house would conceive, and knew her lineage; so he did not disbelieve
@@ -429,14 +436,17 @@ says so.
 **The inference.** The authors read agree that Joseph acted justly before the
 angel spoke, and that he obeyed when it did. They do not agree about what he
 knew. The accounts can be set in order by how much he understood. On
-Augustine's and Chrysostom's, which Ambrose's words also suit, he thought her
-at fault, and the angel freed him from an error. On Jerome's he trusted her,
+Augustine's and Chrysostom's he thought her at fault, and the angel freed him
+from an error. On Jerome's he trusted her,
 and the mystery was unknown to him. On Bede's and Rabanus's he trusted her and
 also believed that Isaiah's prophecy was being fulfilled in her; the angel
 taught him the rest, how it had come about and who the child was. On Bernard's
 report of the Fathers he saw in her the sign of God's presence, could not
 penetrate the mystery, and was afraid; on Eusebius's he already knew whose
-child it was, and withdrew in awe. The justice Matthew names is therefore
+child it was, and withdrew in awe. Ambrose has no one place in this order: what
+he says of the just man (2.5) suits the first account, and what he says of the
+husband as witness (2.2) suits one who recognized the mystery, and he does not
+say which Joseph was when he resolved. The justice Matthew names is therefore
 mercy, or silence, or faith, or reverence. What holds for all of them is that
 he exposed no one and that he obeyed when he was told.
 
@@ -487,7 +497,7 @@ III.2; Rupert).
 - *The Fathers disagree on Joseph's knowledge.* The reading must not present one
   view as the Church's, and must not say that the angel merely confirmed what
   Joseph already thought: on Augustine's and Chrysostom's account he corrected
-  it.
+  it. It must not count Ambrose with those two on the strength of 2.5 alone.
 - *The title does not fit every view.* On Eusebius's account the secret had
   been told: Joseph already knew whose child it was, and withdrew for that
   reason. What the angel adds is leave to take her. On Bede's and Rabanus's
@@ -807,8 +817,11 @@ Matthew 1:19, Reading 3 without Isaiah 62:5.
   knew that the child was not his and so thought her an adulteress; he would
   not keep her, and would not punish or betray her, and spared her in mercy;
   the angel made him sure. Chrysostom: the evidence convicted her, he feared to
-  keep her as an adulteress, and he showed mercy above the law. Ambrose: he saw
-  her with child and would neither shed blood nor live in adultery. Jerome: he
+  keep her as an adulteress, and he showed mercy above the law. Ambrose: the just
+  man who has discovered his wife's disgrace will neither shed blood nor live in
+  adultery (2.5); yet a husband is the richer witness to her chastity, since he
+  could avenge the disgrace if he did not recognize the sacrament (2.2). He does
+  not say what Joseph knew when he resolved to put her away. Jerome: he
   knew her chastity and kept silent about a mystery he did not understand.
   Bede, and Rabanus in the *Catena*: he knew she was untouched, had read Isaiah
   and knew her lineage, and did not doubt that the prophecy was being fulfilled

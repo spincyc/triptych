@@ -35,6 +35,11 @@
 # (iteration 2) of the same v24 run: row 115 became admitted when its passage
 # and edge were made, rows 171 and 172 were added, and row 83 was pinned to the
 # corrected record.
+# Revised a ninth time on 2026-12-24 by the research stage (iteration 3) of the
+# same v24 run: the reason of row 106, the digests of rows 104 and 106, and rows
+# 173-175.
+# Revised a tenth time on 2026-12-24 by the source-registration stage
+# (iteration 3) of the same v24 run: rows 176 and 177 were added.
 #
 # admitted        each passage named is verified and has a canonical Scripture
 #                 edge in src/sources/commentary/fragment-loci/
@@ -43,7 +48,7 @@
 #                 151 and 172 are page images whose text is admitted through
 #                 another row
 # not-commentary  Bible text, liturgical text or law, calendar, sacramentary,
-#                 or preaching that comments on no verse
+#                 chant index, or preaching that comments on no verse
 #
 # Missing criteria used below:
 #   passage-record            no passage record holds the excerpt
@@ -1271,7 +1276,7 @@ passage_ids = ["passage.augustine.de-civitate-dei.dods-1871.17.9"]
 [[sources]]
 id = "catena-aurea-matthew-1-19"
 binding_index = 104
-binding_sha256 = "145845104367e24b3d3546c9ed69d5381680138b61f8d4ef875f72bae3647e88"
+binding_sha256 = "9dd2b683722e48c8229a1cb7977f895502504615c5886cd6c4839be84e201ee0"
 source_id = "passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.01-19-19"
 source_fingerprint = "sha256:7a4db9c080e7b38a926a88300a8962e52b780b2f855616e2ed7f3d22ca2e4bce"
 locus = "Catena aurea on Matthew 1:19, read whole"
@@ -1295,13 +1300,13 @@ passage_ids = ["passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-ox
 [[sources]]
 id = "ambrose-in-lucam-2-1"
 binding_index = 106
-binding_sha256 = "084233e0934379bb04aafb4de2b1c8b587ce95df9f7425e1091966a949489c66"
+binding_sha256 = "e3602bb206ca20a724aa67a533ed457a3d8de43f23799d0b968dda10c24be043"
 source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-claude.2-1"
 source_fingerprint = "sha256:1d4fb80cc6850ff9b4ccff3dcf13148a10c983f1d688adc0b366a5311b9bbece"
 locus = "Expositio in Lucam 2.1 and following, read whole"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "Joseph the just man and witness; the Lord's preference that his own origin rather than his mother's chastity be doubted; the betrothed virgin a type of the Church (2.7). Its Catena edge is Matthew 1:18-25 with Luke."
+reason = "Joseph the just man (2.5), and the husband as witness who could avenge the disgrace if he did not recognize the sacrament (2.2); the Lord's preference that his own origin rather than his mother's chastity be doubted; the betrothed virgin a type of the Church (2.7). Its Catena edge is Matthew 1:18-25 with Luke."
 passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-claude.2-1"]
 
 [[sources]]
@@ -2142,3 +2147,59 @@ scripture_extents = [
   { token = "Ps", first_chapter = 131, first_verse = 11, last_chapter = 131, last_verse = 11 },
   { token = "Ps", first_chapter = 143, first_verse = 5, last_chapter = 143, last_verse = 7 },
 ]
+
+[[sources]]
+id = "ambrose-in-lucam-2-1-latin"
+binding_index = 173
+binding_sha256 = "9dba936b9c1399a4e0cbc49908c6bdc585056b8661df051b58d2c4dd047f5907"
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.2-1"
+source_fingerprint = "sha256:be6510ab6af658d3775f7670a6ee77eaddfd51d8054baaa2538a3847977b2813"
+locus = "Expositio in Lucam 2.1-7 (CSEL 32.4), Latin, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Latin of row 106, read to test the English at 2.2 and 2.5. Its existing Catena edge is Luke 1:26-27 with Matthew 1:18-25."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.2-1"]
+
+[[sources]]
+id = "kjv-2-esdras"
+binding_index = 174
+binding_sha256 = "0e589b3670ad7ae506432e9e87d07ea05564725715b751be12f71990fb6f30ff"
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-41-2-esdras-2a0b513a"
+source_fingerprint = "sha256:ae15c322a9af79b4df82b028535bcb257d6e946004cafd8557c9806acd37617f"
+locus = "2 Esdras 16:52 (4 Esdras 16:53 in the Clementine appendix)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text, from a book outside the Catholic canon. It fixes wording and makes no comment."
+
+[[sources]]
+id = "revised-version-2-esdras"
+binding_index = 175
+binding_sha256 = "59b8c1c79c798295249d5a58f27db1ddea44799740e03dc40c9578e6da42dcf3"
+source_id = "artifact.convocation-of-canterbury.revised-version.ebible-eng-rv.verse-text-41-2-esdras-894dbba0"
+source_fingerprint = "sha256:b9c94274eed88089eda416f6ed3989982f85f2394e8594bee095a0ceee8597db"
+locus = "2 Esdras 16:52 (4 Esdras 16:53 in the Clementine appendix)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text, from a book outside the Catholic canon. It fixes wording and makes no comment."
+
+[[sources]]
+id = "hetzenauer-1914-p1233"
+binding_index = 176
+binding_sha256 = "6a77a4a85d1b70f09e042448e8ffcc377cc7911b04ea3ad233b2c0bc35ba7c6c"
+source_id = "artifact.catholic-church.vulgata-clementina.hetzenauer-1914.sacredbible-scan-1233-6d90f0da"
+source_fingerprint = "sha256:3292f1b6644ab0ffd58ead89479ec8033c6ab144c2924f07a62383d8f531d31e"
+locus = "p. 1233, 4 Esdras 16:53, read with 16:50-54"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text, from a book the volume prints outside the canon. It fixes the Latin wording and makes no comment."
+
+[[sources]]
+id = "gregorian-repertory-1569"
+binding_index = 177
+binding_sha256 = "8fe65a88dc8428e2e2455d707dd32fdcf590f8e322a06e79302cb71e88b07aa7"
+source_id = "artifact.gregorien-info.gregorian-repertory.web-state-2026-12-24.gregorien-info-chant-1569-416bcd86"
+source_fingerprint = "sha256:dce642a7b20e579b61b01279d860976b9509bc6e62303b67e4eb90ee997f16fd"
+locus = "entry 1569, Crastina die delebitur iniquitas terrae"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A modern index of chants. It names 4 Esdras 16:53 as the verse's text and explains nothing."

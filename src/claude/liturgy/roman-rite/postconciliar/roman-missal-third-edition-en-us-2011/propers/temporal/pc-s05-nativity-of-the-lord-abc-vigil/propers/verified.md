@@ -109,7 +109,10 @@ Lectionary is reproduced nowhere in this leaf.
 4. **The Alleluia verse** has no citation in the *Ordo*, the readings page or
    the 1862 Missal. Its words *iniquitatem terrae* stand in Zechariah 3:9
    (*auferam iniquitatem terrae illius in die una*); that is a verbal
-   resemblance noted by this stage, not an identified source. The verse is
+   resemblance noted by this stage, not an identified source. Nearer in wording
+   is 4 Esdras 16:53, outside the canon, where iniquity is taken from the earth
+   and justice reigns; a modern index of chants names it as the verse's text, and
+   no older witness read does (`research/scope.md` §2). The verse is
    treated as composed. The 1862 Missal prints before it *Non dicitur Alleluja,
    cum seq. V., nisi hæc Vigilia venerit in Dominica*, read in the page image:
    it was said only when the Vigil fell on a Sunday (owner finding 8). Sicard
