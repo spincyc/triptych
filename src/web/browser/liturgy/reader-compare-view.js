@@ -164,12 +164,6 @@
     return hook && (side.mass.propers || [])[Number(hook.id.slice(prefix.length)) - 1] || null;
   }
 
-  function longDate(value) {
-    const date = new Date(value + 'T00:00:00Z');
-    return Number.isNaN(date.getTime()) ? value : date.toLocaleDateString('en-GB', {
-      weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).replace(',', '');
-  }
-
   function properFor(side, event) {
     const hook = (event.sourceHooks || []).find(function (one) {
       return one && one.kind === 'proper-structure';
@@ -299,19 +293,18 @@
     const fragment = root.document.createDocumentFragment();
     const contents = [];
     const intro = T.el('section', 'compare-intro');
-    intro.appendChild(T.el('h2', null, 'The same parts of the Mass, side by side'));
+    // A day's page has this as its title.
+    if (projected.entrance !== 'day') intro.appendChild(T.el('h2', null, 'The same parts of the Mass, side by side'));
     intro.appendChild(T.el('p', null,
       projected.dimension === 'bible-edition'
         ? 'The same passages of this Mass in two Bibles. Each keeps its own verse numbering. Neither is claimed as the wording printed in the Missal or Lectionary.'
         : projected.dimension === 'translation-witness'
         ? 'The same prayers of this Mass in two translations. Where the translations differ, the Latin behind them may still be the same.'
-        : 'Each row sets the same part of the Mass side by side. Sharing a place in the Mass does not mean that the words are the same, or that one text came from the other.'));
-    if (projected.entrance === 'day') {
-      intro.appendChild(T.el('p', 'compare-anchor',
-        'Both books are opened at ' + longDate(projected.anchor.civilDate) +
-        (projected.anchor.territorialContext === 'universal' ? ', in the calendar kept throughout the Church.'
-          : ', as kept in ' + humanSlug(projected.anchor.territorialContext) + '.')));
-    } else {
+        : (projected.entrance === 'day' ? 'Both missals are opened at this day' +
+          (projected.anchor.territorialContext === 'universal' ? ', in the calendar kept throughout the Church. '
+            : ', as kept in ' + humanSlug(projected.anchor.territorialContext) + '. ') : '') +
+          'Texts that share a place in the Mass need not have the same words, and one need not come from the other.'));
+    if (projected.entrance !== 'day') {
       const formularyTitle = sides[0] && sides[0].mass && sides[0].mass.name && T.titleText(sides[0].mass);
       intro.appendChild(T.el('p', 'compare-anchor',
         (formularyTitle || humanSlug(projected.anchor.correspondingFormulary)) +
@@ -338,14 +331,14 @@
       calendar.dataset.semanticLocation = 'compare/calendar-result';
       calendar.dataset.semanticEventId = 'compare/calendar-result';
       calendar.tabIndex = -1;
-      calendar.appendChild(T.el('h2', null, 'The day in each calendar'));
+      calendar.appendChild(T.el('h2', 'visually-hidden', 'The day in each calendar'));
       const named = sides.map(function (side) { return String(side.mass.name || '').trim().toLowerCase(); });
       const same = projected.calendars[0].winner === projected.calendars[1].winner &&
         projected.calendars[0].formulary === projected.calendars[1].formulary ||
         Boolean(named[0]) && named[0] === named[1];
-      calendar.appendChild(T.el('p', 'compare-calendar-relation', same
-        ? 'Both calendars keep the same celebration on this date.'
-        : 'The two calendars keep different celebrations on this date.'));
+      // Two names say for themselves that the days differ; one day under two names does not.
+      if (same && named[0] !== named[1]) calendar.appendChild(T.el('p', 'compare-calendar-relation',
+        'Both calendars keep the same celebration on this date.'));
       const list = T.el('div', 'compare-calendar-pair');
       projected.calendars.forEach(function (row, index) {
         const side = sides[index];

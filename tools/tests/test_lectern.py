@@ -249,9 +249,9 @@ class LiturgyAdapterTests(unittest.TestCase):
     def test_compare_is_the_pages_and_refuses_as_the_page_refuses(self) -> None:
         built = bridge.call("liturgy", "compare", "roman-1962", "roman-pre-1955", "2026-10-25", {})
         said = [" ".join(run["text"] for run in block["runs"]) for block in built["blocks"]]
-        self.assertEqual(built["title"], "Compare calendar results")
+        self.assertEqual(built["title"], "Two missals, side by side")
         self.assertIn("The day in each calendar", said)
-        self.assertIn("The same parts of the Mass, side by side", said)
+        self.assertTrue(any(one.startswith("Both missals are opened at this day") for one in said))
         refused = bridge.call("liturgy", "compare", "roman-1962", "postconciliar", "2026-08-02", {})
         self.assertIn("remain unresolved", refused["refused"])
         self.assertNotIn("blocks", refused)

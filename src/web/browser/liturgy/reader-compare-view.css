@@ -26,9 +26,11 @@
   color: var(--instrument-soft);
   line-height: 1.55;
 }
-.reader-instrument .reader-document .compare-calendar-name {
+.reader-instrument .reader-document .compare-intro p { max-width: 46rem; }
+.reader-instrument .reader-document .compare-calendar-results .compare-calendar-name {
+  margin: 0;
   color: var(--instrument-ink);
-  font: 500 1.08rem/1.35 var(--instrument-serif);
+  font: 600 clamp(1.3rem, 2.2vw, 1.65rem)/1.22 var(--instrument-display, var(--instrument-serif));
 }
 .reader-instrument .reader-document .compare-calendar-meta {
   color: var(--instrument-faint);
@@ -68,8 +70,9 @@
   font: 600 0.84rem/1.4 var(--instrument-sans);
 }
 
-/* The two book names stay in view above their columns. The side headings are
-   then for screen readers only; stacked and printed layouts show them again. */
+/* The two book names stay in view above their columns, under the Mass that each
+   has on the day. The side headings are then for screen readers only; stacked
+   and printed layouts show them again. */
 .reader-instrument .reader-document .compare-heads { display: none; }
 @media screen and (min-width: 52.0625rem) {
   .reader-instrument .reader-document .compare-heads {
@@ -94,6 +97,8 @@
   }
   .reader-instrument .reader-document .compare-heads ~ .compare-unit { scroll-margin-top: 4rem; }
   .reader-instrument .reader-document .compare-heads + .compare-unit { border-top: 0; padding-top: 0; }
+  .reader-instrument .reader-document .compare-calendar-results:not(.compare-choices) { margin-bottom: 0.4rem; }
+  .reader-instrument .reader-document .compare-calendar-results:not(.compare-choices) h3,
   .reader-instrument .reader-document .compare-side-title {
     position: absolute;
     width: 1px;

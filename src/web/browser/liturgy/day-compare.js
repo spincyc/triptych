@@ -283,7 +283,7 @@
     root.TriptychSourceChoiceControls.replaceReading(input.reading, input.built.rendered.fragment, input.runtime);
     input.reading.setAttribute('aria-busy', 'false');
     input.readerShell.setContents(input.built.rendered.contents);
-    root.Triptych.showTitle(input.title, 'Compare calendar results');
+    root.Triptych.showTitle(input.title, 'Two missals, side by side');
     input.dateLine.textContent = input.longDate(
       input.built.derived[0].date, input.built.derived[0].weekday
     );
@@ -352,7 +352,7 @@
     root.TriptychSourceChoiceControls.replaceReading(document.getElementById('reader-document'), page, runtime);
     document.getElementById('reader-document').setAttribute('aria-busy', 'false');
     input.readerShell.setContents([{ id: 'compare/calendar-result', label: 'Masses to choose from', element: page }]);
-    T.showTitle(document.getElementById('celebration-title'), 'Compare calendar results');
+    T.showTitle(document.getElementById('celebration-title'), 'Two missals, side by side');
     document.getElementById('celebration-date').textContent =
       input.longDate(built.derived[0].date, built.derived[0].weekday);
     input.commitOutcomePresentation({ mode: 'compare', outcome: 'unresolved', outcomeClass: 'unresolved',

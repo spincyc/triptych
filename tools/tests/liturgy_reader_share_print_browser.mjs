@@ -452,7 +452,7 @@ try {
       assert.match(pdfText, /Sunday 22 November 2026/);
       if (state.requestedMode === 'compare') {
         assert.match(pdfText, /calendar kept throughout the\s+Church/);
-        assert.match(pdfText, /The day in each calendar/);
+        assert.match(pdfText, /Two missals, side by side/);
       } else assert.match(pdfText, /this calendar appoints/);
     } else if (state.requestedMode === 'compare') {
       assert.match(pdfText, /Trinity Sunday/);
@@ -469,7 +469,7 @@ try {
       assert.match(pdfText, /What is shown/);
     } else {
       assert.doesNotMatch(pdfText, /Source records|Record details/);
-      assert.match(pdfText, /The same parts of the Mass, side by side/);
+      if (entrance !== 'day') assert.match(pdfText, /The same parts of the Mass, side by side/);
       assert.match(pdfText, /Entrance antiphon/);
       assert.match(pages.at(-1), /Prayer after Communion/);
     }

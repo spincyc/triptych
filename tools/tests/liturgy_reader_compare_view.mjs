@@ -99,18 +99,21 @@ test('Day presents calendar differences before slot pairs and separates absent e
   assert.deepEqual(result.contents.map((one) => one.element.dataset.semanticLocation),
     result.semanticIds);
   assert.equal(result.fragment.children[1].className, 'compare-calendar-results');
-  // Two celebrations with one name are the same celebration, whatever the keys.
-  assert.match(textOf(result.fragment.children[1]), /Both calendars keep the same celebration/);
+  // One name on both sides says by itself that the celebration is the same.
+  assert.doesNotMatch(textOf(result.fragment.children[1]), /calendars keep/);
   assert.match(textOf(result.fragment), /The Latin wording of this collect has not been confirmed yet, so none is shown\./);
   assert.match(textOf(result.fragment), /The Mass of this day in the Postconciliar has no gradual\./);
   assert.equal(rendered.length, 2, 'only held cells reach the production text renderer');
   assert.ok(rendered.every((one) => one.options.orations === 'la'));
 });
 
-test('differently named celebrations are said to differ', () => {
+test('one celebration under two names is said to be one', () => {
   const named = input();
   named.sides[1].mass.name = 'Another Mass';
-  assert.match(textOf(View.render(named).fragment.children[1]), /keep different celebrations/);
+  assert.doesNotMatch(textOf(View.render(named).fragment.children[1]), /calendars keep/);
+  const [first, second] = named.view.calendarResults;
+  second.calendarResult.winner = first.calendarResult.winner;
+  assert.match(textOf(View.render(named).fragment.children[1]), /Both calendars keep the same celebration/);
 });
 
 test('each book is named once above the columns and no record is shown', () => {

@@ -1221,7 +1221,7 @@ module.exports = function liturgy(realm) {
     });
     const unavailable = view.units.some((unit) => unit.sides.some((cell) => cell.status === 'text-unavailable'));
     return {
-      title: 'Compare calendar results', // day-compare.js:209
+      title: 'Two missals, side by side', // day-compare.js, showTitle
       longDate: dayReader().longDate(built.derived[0].date, built.derived[0].weekday),
       // day-compare.js:219-222
       metadata: editions.join(' · ') + ' · ' + view.anchor.territorialContext + ' · ' +
