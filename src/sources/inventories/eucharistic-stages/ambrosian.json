@@ -26,12 +26,12 @@
     {
       "id": "ambrosian-duplex-1913",
       "title": "Ratti and Magistretti, Missale ambrosianum duplex (1913)",
-      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k15031331",
+      "url": "https://archive.org/details/missaleambrosian0000antm",
       "kind": "critical-edition",
-      "inspection": "Gallica item, complete PDF, texteBrut, IIIF and services resolver requests returned 403 in this environment; IA title search found no institutional copy of this critical edition.",
-      "checked_on": "2026-10-17",
-      "status": "lead",
-      "limitations": "The BnF catalogue shows that the book was published in 1913 with XXIV+475 pages. No page of it was seen. The year 1913 is not treated as the date of a revision."
+      "inspection": "Page images read: pp. 216–223 (Holy Thursday), 233–248 (Order of Mass and Canon of 1751 and 1902 side by side), 413–419 (Ceriani’s text of the oldest manuscripts, with notes on the printings) and 453–455 (approval of 1901 and edict of 1902), and the list of editions. The two columns on pp. 233–248 were compared word by word.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "The rest of the book was not read. It gives the missals of 1751 and 1902 at second hand. Ceriani fills gaps in the manuscript of Biasca from other manuscripts and says where. The year 1913 is not the date of a revision."
     },
     {
       "id": "ambrosian-calloni",
@@ -288,16 +288,19 @@
     {
       "id": "ambrosian-1475",
       "tradition_id": "ambrosian-milan",
-      "label": "Early printed Masses of the saints",
+      "label": "The first printed Missal of Milan",
       "date_label": "1475",
       "start_year": 1475,
       "end_year": 1475,
       "date_kind": "publication",
       "status": "documented",
-      "scope": "Some items of the Masses of the saints; not a reconstruction of the whole book.",
+      "scope": "The Order of Mass, the Canon and some items of the Masses of the saints; not a reconstruction of the whole book.",
       "components": [
         "calendar",
-        "propers"
+        "propers",
+        "ordinary",
+        "anaphoras",
+        "rubrics"
       ],
       "witness_ids": [
         "western:ambrosian-1475"
@@ -361,7 +364,8 @@
       "components": [
         "calendar",
         "propers",
-        "rubrics"
+        "rubrics",
+        "anaphoras"
       ],
       "witness_ids": [
         "western:ambrosian-1609-prague-33b22"
@@ -398,11 +402,14 @@
       "end_year": 1640,
       "date_kind": "publication",
       "status": "documented",
-      "scope": "Archiepiscopal edition whose opening letter states its revision programme; calendar of February and the Masses of the saints around 3-5 February checked.",
+      "scope": "Archiepiscopal edition whose opening letter states its revision programme; calendar of February and the Masses of the saints around 3-5 February checked. The Order of Mass and the Canon, pp. 191–211, were read too, except p. 204, which is missing in the scan.",
       "components": [
         "calendar",
         "propers",
-        "chant"
+        "chant",
+        "ordinary",
+        "anaphoras",
+        "rubrics"
       ],
       "witness_ids": [
         "western:ambrosian-1640-print"
@@ -433,21 +440,24 @@
     {
       "id": "ambrosian-1751",
       "tradition_id": "ambrosian-milan",
-      "label": "Pozzobonelli's Masses of the seasons",
+      "label": "Archbishop Pozzobonelli’s missal",
       "date_label": "1751",
       "start_year": 1751,
       "end_year": 1751,
       "date_kind": "publication",
       "status": "documented",
-      "scope": "Proprium de tempore represented in the 1913 parallel critical edition.",
+      "scope": "The Order of Mass, the Canon and the Masses of the seasons, as printed in the edition of 1913 beside the text of 1902.",
       "components": [
-        "propers"
+        "propers",
+        "ordinary",
+        "anaphoras",
+        "rubrics"
       ],
       "witness_ids": [
         "western:ambrosian-1751-1902"
       ],
       "witness_label": "Pozzobonelli 1751 edition, mediated by Ratti/Magistretti 1913.",
-      "summary": "An older form of the Masses of the seasons, identified but not yet compared.",
+      "summary": "The missal that was in use until 1902. Its Order of Mass and Canon were compared with 1712 and with 1902; between 1712 and 1751 no prayer changed.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -467,7 +477,7 @@
     {
       "id": "ambrosian-1902",
       "tradition_id": "ambrosian-milan",
-      "label": "Ceriani–Ferrari revised missal",
+      "label": "The restored missal of Ceriani and Cardinal Ferrari",
       "date_label": "1902",
       "start_year": 1902,
       "end_year": 1902,
@@ -475,7 +485,9 @@
       "status": "documented",
       "scope": "Identified typical edition; evidence for the Masses of the seasons and selected prefaces of saints.",
       "components": [
-        "propers"
+        "propers",
+        "ordinary",
+        "anaphoras"
       ],
       "witness_ids": [
         "western:ambrosian-1751-1902"
@@ -495,7 +507,7 @@
           "claim": "Identifies 1902 pp. 401–402."
         }
       ],
-      "limitations": "The full book was not read. What changed from 1751 to 1902 was not compared. That this book comes next before that of 1974 in time does not show that it was its source.",
+      "limitations": "The book itself was not read. The Order of Mass, the Canon and Holy Thursday were compared with 1751 in the edition of 1913; the rest was not. Rome approved the book on 21 December 1901 after a meeting on 10 December; Cardinal Ferrari’s edict is dated Epiphany 1902 and allows older approved copies to be used until further notice. That this book comes next before that of 1974 in time does not show that it was its source.",
       "reception": "Historical Latin Ambrosian use of the Milanese Church; no claim of universal Roman reception or continuous unchanged use."
     },
     {
@@ -509,7 +521,10 @@
       "status": "documented",
       "scope": "Conformed printing of the 1902 typical edition with an approved appendix of Masses for some congregations; three prefaces of saints were checked.",
       "components": [
-        "propers"
+        "propers",
+        "ordinary",
+        "anaphoras",
+        "rubrics"
       ],
       "witness_ids": [
         "western:ambrosian-1954-fifth"
@@ -601,7 +616,9 @@
       "components": [
         "propers",
         "anaphoras",
-        "rubrics"
+        "rubrics",
+        "ordinary",
+        "calendar"
       ],
       "witness_ids": [],
       "witness_label": "Decree of Giovanni Colombo, Milan, Palm Sunday 11 April 1976, printed V-VII in the 1981 Missale Ambrosianum",
@@ -635,7 +652,8 @@
       "components": [
         "propers",
         "calendar",
-        "anaphoras"
+        "anaphoras",
+        "ordinary"
       ],
       "witness_ids": [
         "western:ambrosian-1981-latin"
@@ -692,7 +710,8 @@
         "calendar",
         "propers",
         "ordinary",
-        "chant"
+        "chant",
+        "anaphoras"
       ],
       "witness_ids": [
         "western:ambrosian-2024",
@@ -767,7 +786,8 @@
       "components": [
         "anaphoras",
         "propers",
-        "rubrics"
+        "rubrics",
+        "ordinary"
       ],
       "witness_ids": [],
       "witness_label": "Milan, Biblioteca Ambrosiana, MS A 24 bis inf. (Sacramentary of Biasca; USUARIUM 5961)",
@@ -785,7 +805,7 @@
           "claim": "Identifies Biasca among the foundational early Ambrosian sacramentaries consulted in the manuscript tradition and the Ceriani restoration."
         }
       ],
-      "limitations": "USUARIUM gives 901–955, while some scholars allow a copying date late in the 9th century; images of the leaves were not seen here.",
+      "limitations": "USUARIUM gives 901–955, while some scholars allow a copying date late in the 9th century; images of the leaves were not seen here. Its Order of Mass and Canon were read in Ceriani’s text, printed in 1913 (pp. 413–418); he fills gaps from other manuscripts at marked places and dates the book to the ninth century.",
       "reception": "An early Ambrosian sacramentary of Ticino and Milan; modern scholars and the restoration of 1902 used it as a standard."
     },
     {
@@ -915,7 +935,10 @@
       "scope": "A second printing of the Missale Ambrosianum from before 1501 that can be read online. Whether its text differs from that of 1475 was not compared.",
       "components": [
         "calendar",
-        "propers"
+        "propers",
+        "ordinary",
+        "anaphoras",
+        "rubrics"
       ],
       "witness_ids": [
         "western:ambrosian-1499-print"
@@ -930,7 +953,7 @@
           "claim": "Gives Milan, Leonardus Pachel and 27 August 1499. The verses above it claim a corrected text."
         }
       ],
-      "limitations": "What was corrected is not known: the text has not been compared with the edition of 1475.",
+      "limitations": "What was corrected is known only in part. Le Brun read its Order of Mass and says what is found first in it; the rest of the text has not been compared with the edition of 1475.",
       "reception": "A Milan printing from before Trent. No act of an archbishop promulgating it is known."
     },
     {
@@ -944,13 +967,16 @@
       "status": "documented",
       "scope": "Catalogued 1560 printing bridging the incunable/early-16th-century prints and Visconti's 1594 post-Tridentine edition.",
       "components": [
-        "propers"
+        "propers",
+        "ordinary",
+        "anaphoras",
+        "rubrics"
       ],
       "witness_ids": [
         "western:amiet-usuarium-6039"
       ],
       "witness_label": "Missale iuxta morem sanctissimi doctoris et pontificis Ambrosii, 1560 (Amiet 0038 / USUARIUM 6039)",
-      "summary": "An Ambrosian missal printed at Milan in 1560, before the revised missal of 1594. A copy is in the British Library (C.35.k.2). Its text has not been compared with the earlier or later books.",
+      "summary": "An Ambrosian missal printed at Milan in 1560, before the revised missal of 1594. A copy is in the British Library (C.35.k.2). The prayer for “our king and duke” in the Canon is found first in it.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -959,7 +985,7 @@
           "claim": "Lists the missal of 1560 with Milan as its place and the British Library copy C.35.k.2. It names no printer."
         }
       ],
-      "limitations": "Known from a catalogue only. The copy was not read, and no archbishop's decree of reform is claimed. St. Charles Borromeo's books of 1582 and 1588 were Ambrosian Breviaries, not Missals.",
+      "limitations": "Known from a catalogue only. The copy was not read. What is said of its Order of Mass comes from Le Brun and from the editors of 1913, who compared it. They also say that it was wrongly called a missal made by order of Charles Borromeo. St. Charles Borromeo's books of 1582 and 1588 were Ambrosian Breviaries, not Missals.",
       "reception": "A printing from before 1594. That parishes adopted it is not confirmed."
     },
     {
@@ -986,7 +1012,7 @@
           "claim": "Quotes the 17 July 1877 Sacred Congregation of Rites authorization for manuscript-based Ambrosian restoration and links it to Ceriani's work and the 1902 typical edition."
         }
       ],
-      "limitations": "Known through Calloni's scholarly citation and the 1902 title formula ('ex decreto Pii IX P.M. restitutum'); the decree of the Congregation of Rites of 1877 itself was not read.",
+      "limitations": "The decree itself was not read. It is quoted by Calloni, by Ceriani (1913, p. 2) and in Cardinal Ferrari’s edict (1913, p. 455). Ceriani’s quotation goes on: a manuscript may be the model “except for those changes that for just reasons were brought into it in the course of time”. The first words differ: Ceriani has “Nil autem vetat”, the edict “Nil vetat”.",
       "reception": "Formed the canonical basis for Ceriani's decades-long critical revision and Cardinal Ferrari's 1902 typical edition."
     }
   ],
@@ -1133,7 +1159,7 @@
       "kind": "revision",
       "status": "provisional",
       "evidence_level": "scholarly-description",
-      "summary": "Older readings were sought through manuscript comparison; exact changed units remain unidentified here.",
+      "summary": "Older readings were sought through the comparison of manuscripts. For the Order of Mass, the Canon and Holy Thursday the changes are known and stand in a transition of their own (ambrosian-italy-2026-12:1751-to-1902-order). For the rest of the book they are not yet known.",
       "components": [
         "propers"
       ],
@@ -1150,7 +1176,7 @@
           "claim": "Identifies the Masses of the seasons that are compared."
         }
       ],
-      "limitations": "It is established that there was a work of revision, but no single text has been checked before and after. The link must not be counted as a proved change. The permission of 1877 is not a complete text, and the edition of 1913 is not a reform.",
+      "limitations": "This entry stands for the parts of the book that have not been compared. The permission of 1877 is not a complete text, and the edition of 1913 is not a reform.",
       "comparison_ids": [],
       "historical_parentage": "attributed"
     },
@@ -1582,7 +1608,7 @@
           "claim": "Directly connects the 17 July 1877 SRC permission to Ceriani's manuscript-based revision promulgated as the 1902 editio typica."
         }
       ],
-      "limitations": "What changed in the single prayers between Pozzobonelli 1751 and Ferrari 1902 can be known only from the Missale Ambrosianum duplex of Ratti & Magistretti, 1913, which has still to be read.",
+      "limitations": "What changed between Pozzobonelli’s missal of 1751 and that of 1902 was read in the edition of 1913 for the Order of Mass, the Canon and Holy Thursday only. The rest has still to be compared.",
       "comparison_ids": [],
       "historical_parentage": "attributed"
     }
@@ -1592,15 +1618,15 @@
       "id": "ambrosian-gap-duplex",
       "tradition_id": "ambrosian-milan",
       "period": "1751–1902",
-      "missing": "Actual 1913 parallel pages and apparatus; exact original editions and substantive departures.",
-      "next_source": "BnF cb 368140989; Gallica bpt 6 k 15031331; entire XXIV + 475-page critical edition, then the books of 1751 / 1902 themselves. Gallica refused automated access again on 21 October 2026. The 1981 Institutio n. 8 only states that the 1609 and 1902 editions followed older models more faithfully.",
-      "consequence": "The books of 1751 and 1902 are identified, but the change from one to the other is not confirmed. No separate entry is made for 1913."
+      "missing": "The rest of the edition of 1913, and the missals of 1751 and 1902 themselves. The pages for the Order of Mass, the Canon and Holy Thursday have been read and compared.",
+      "next_source": "The other pages of the edition of 1913 at https://archive.org/details/missaleambrosian0000antm; the missal of 1751 in Madrid, Biblioteca Nacional, 3/49617; any copy of the missal of 1902.",
+      "consequence": "For the Order of Mass, the Canon and Holy Thursday it is known what changed between 1751 and 1902. For the Masses of the rest of the year it is not. No separate entry is made for 1913."
     },
     {
       "id": "ambrosian-gap-1594",
       "tradition_id": "ambrosian-milan",
       "period": "1475–1751",
-      "missing": "The book of 1594 itself (the removal of Veronica, the two printers' names and what was taken from Pius V), and exactly which Masses changed among 1594, 1609, 1640, 1712 and 1751. Federico Borromeo's edition of 1609 now has its own entry (Prague 33 B 22). Its letter says that Archbishop Gaspar, the successor of Charles Borromeo, had the missal corrected, printed and promulgated. (The letter gives no year; that this is the printing of 1594 rests on the years when Gaspare Visconti was archbishop and on Lang's report for 1594.) The letter lists the kinds of change made in 1609, and the book lacks the Mass of Veronica. Archinto's edition of 1712 is identified in an exact copy (BSB Res/2 Liturg. 182), whose letter describes a corrected reprint.",
+      "missing": "The book of 1594 itself (the removal of Veronica, the two printers' names and what was taken from Pius V), and exactly which Masses changed among 1594, 1609, 1640, 1712 and 1751. Federico Borromeo's edition of 1609 now has its own entry (Prague 33 B 22). Its letter says that Archbishop Gaspar, the successor of Charles Borromeo, had the missal corrected, printed and promulgated. (The letter gives no year; that this is the printing of 1594 rests on the years when Gaspare Visconti was archbishop and on Lang's report for 1594.) The letter lists the kinds of change made in 1609, and the book lacks the Mass of Veronica. Archinto's edition of 1712 now has its own entry; its Order of Mass was compared with 1640 and 1751 (copy BSB Res/2 Liturg. 182), and its letter describes a corrected reprint.",
       "next_source": "BL Legg 137 or Alessandrina Y g 5 (1594); the 1609 prefaces named as restored, compared with 1594 and 1640; 1751 title photographs on archive.org (exsultet-1669, unidentified copy) are not confirmed. Searches of B3Kat, archive.org and Europeana on 22 October 2026 found no digital copy of 1594, 1751 or 1902.",
       "consequence": "The Mass of Veronica was removed between 1499 (Lang) and the book of 1609, which was read. There is no complete line from 1475 to 1751."
     },

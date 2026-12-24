@@ -10866,14 +10866,69 @@ id = "ambrosian"
 title = "Ambrosian"
 called = "the Ambrosian Mass"
 group = "Other Latin rites"
-about = "The Mass of the Church of Milan."
-open = "1981.prefaces"
+about = "The Mass of the Church of Milan, from Bishop Ambrose in the fourth century to the Missal of 2024. It has its own order of acts and its own readings, and it is used today in most parishes of the diocese and in some places outside it."
+open = "1475.canon"
 traditions = ["ambrosian-milan"]
+
+[[uses.parts]]
+id = "opening"
+name = "Beginning of Mass"
+group = "Opening"
+
+[[uses.parts]]
+id = "kyrie"
+name = "Lord, have mercy"
+group = "Opening"
+
+[[uses.parts]]
+id = "readings"
+name = "Readings"
+group = "Word"
+
+[[uses.parts]]
+id = "offering"
+name = "Bringing bread and wine"
+group = "Offering"
+
+[[uses.parts]]
+id = "creed"
+name = "Creed"
+group = "Offering"
 
 [[uses.parts]]
 id = "prefaces"
 name = "Prefaces"
 group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "names"
+name = "Names in the great prayer"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "canon"
+name = "The great prayer over bread and wine (Canon)"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "breaking"
+name = "Breaking of the bread"
+group = "Communion"
+
+[[uses.parts]]
+id = "peace"
+name = "The peace"
+group = "Communion"
+
+[[uses.parts]]
+id = "communion"
+name = "Communion"
+group = "Communion"
+
+[[uses.parts]]
+id = "end"
+name = "End of Mass"
+group = "Conclusion"
 
 [[uses.parts]]
 id = "feasts"
@@ -10883,6 +10938,16 @@ group = "The whole book"
 [[uses.parts]]
 id = "calendar"
 name = "Calendar"
+group = "The whole book"
+
+[[uses.parts]]
+id = "language"
+name = "Language and wording"
+group = "The whole book"
+
+[[uses.parts]]
+id = "rubrics"
+name = "Directions and rules"
 group = "The whole book"
 
 [[uses.parts]]
@@ -11000,6 +11065,731 @@ says = "The year has seasons after Epiphany and after Pentecost."
 pin = "b89295c8841e"
 transition = "ambrosian-second-recension"
 change = 0
+
+# ---- Ambrosian, 386
+
+[[events]]
+use = "ambrosian"
+id = "386"
+title = "Bishop Ambrose"
+stages = ["ambrosian-italy-2026-12:ambrose-386"]
+
+# ---- Ambrosian, 800
+
+[[events]]
+use = "ambrosian"
+id = "800"
+title = "The Frankish kings and the books of Milan"
+stages = ["ambrosian-italy-2026-12:milan-carolingian"]
+
+# ---- Ambrosian, biasca
+
+[[events]]
+use = "ambrosian"
+id = "biasca"
+title = "The oldest Mass books"
+stages = ["ambrosian-biasca-a24bis"]
+
+# ---- Ambrosian, 1130
+
+[[events]]
+use = "ambrosian"
+id = "1130"
+title = "Beroldus describes the archbishop’s Mass"
+stages = ["ambrosian-italy-2026-12:beroldus-1130"]
+
+# ---- Ambrosian, 1475
+
+[[events]]
+use = "ambrosian"
+id = "1475"
+title = "The first printed Missal"
+stages = ["ambrosian-1475"]
+
+# ---- Ambrosian, 1499
+
+[[events]]
+use = "ambrosian"
+id = "1499"
+title = "The Missal of 1499"
+stages = ["ambrosian-1499"]
+
+# ---- Ambrosian, 1560
+
+[[events]]
+use = "ambrosian"
+id = "1560"
+title = "The last Missal before Charles Borromeo’s reform"
+stages = ["ambrosian-1560"]
+
+# ---- Ambrosian, 1572
+
+[[events]]
+use = "ambrosian"
+id = "1572"
+title = "Charles Borromeo keeps the two rites apart"
+stages = ["ambrosian-italy-2026-12:borromeo-1572"]
+
+# ---- Ambrosian, 1573
+
+[[events]]
+use = "ambrosian"
+id = "1573"
+title = "Charles Borromeo’s council of 1573"
+stages = ["ambrosian-italy-2026-12:borromeo-1573"]
+
+# ---- Ambrosian, 1576
+
+[[events]]
+use = "ambrosian"
+id = "1576"
+title = "Charles Borromeo’s council of 1576"
+stages = ["ambrosian-italy-2026-12:borromeo-1576"]
+
+# ---- Ambrosian, 1579
+
+[[events]]
+use = "ambrosian"
+id = "1579"
+title = "Charles Borromeo’s council of 1579"
+stages = ["ambrosian-italy-2026-12:borromeo-1579"]
+
+# ---- Ambrosian, 1582
+
+[[events]]
+use = "ambrosian"
+id = "1582"
+title = "Charles Borromeo tells priests how to say Mass"
+stages = ["ambrosian-italy-2026-12:borromeo-1582"]
+
+# ---- Ambrosian, 1712
+
+[[events]]
+use = "ambrosian"
+id = "1712"
+title = "Cardinal Archinto’s Missal"
+stages = ["ambrosian-italy-2026-12:milan-1712"]
+
+# ---- Ambrosian, 1751
+
+[[events]]
+use = "ambrosian"
+id = "1751"
+title = "Archbishop Pozzobonelli’s Missal"
+stages = ["ambrosian-1751"]
+
+# ---- Ambrosian, 1902
+
+[[events]]
+use = "ambrosian"
+id = "1902"
+title = "The restored Missal"
+stages = ["ambrosian-1902"]
+
+# ---- Ambrosian, 1962
+
+[[events]]
+use = "ambrosian"
+id = "1962"
+title = "Saint Joseph in the Canon"
+stages = ["ambrosian-italy-2026-12:joseph-1962"]
+
+# ---- Ambrosian, 1965
+
+[[events]]
+use = "ambrosian"
+id = "1965"
+title = "The first changes after the Council"
+stages = ["ambrosian-italy-2026-12:leave-1965"]
+
+# ---- Ambrosian, 1966
+
+[[events]]
+use = "ambrosian"
+id = "1966"
+title = "A Missal in Latin and Italian"
+stages = ["ambrosian-italy-2026-12:missal-1966"]
+
+# ---- Ambrosian, 1970
+
+[[events]]
+use = "ambrosian"
+id = "1970"
+title = "Milan follows the Roman calendar"
+stages = ["ambrosian-italy-2026-12:calendar-1970"]
+
+# ---- Ambrosian, 1976
+
+[[events]]
+use = "ambrosian"
+id = "1976"
+title = "The new Missal"
+stages = ["ambrosian-1976-promulgated"]
+
+# ---- Ambrosian, 2008
+
+[[events]]
+use = "ambrosian"
+id = "2008"
+title = "The new book of readings"
+stages = ["ambrosian-italy-2026-12:lectionary-2008"]
+
+# ---- Ambrosian, 2014
+
+[[events]]
+use = "ambrosian"
+id = "2014"
+title = "Saint Joseph in all eucharistic prayers"
+stages = ["ambrosian-italy-2026-12:joseph-2014"]
+
+[[changes]]
+use = "ambrosian"
+part = "readings"
+state = "first"
+says = "In 386 Bishop Ambrose writes that the books of Job and Jonah are read in Holy Week “according to custom”. Milan already had a fixed plan of readings then."
+pin = "7e5cc19f1dc9"
+transition = "ambrosian-italy-2026-12:ambrosiaster-to-ambrose"
+change = 0
+
+[[changes]]
+use = "ambrosian"
+part = "readings"
+state = "replaced"
+says = "After the Franks had conquered Italy, the Sundays after Pentecost received other Gospels. From Advent to Pentecost Milan kept its older readings."
+pin = "b41e389f5e84"
+transition = "ambrosian-italy-2026-12:ambrose-to-carolingian"
+change = 0
+
+[[changes]]
+use = "ambrosian"
+part = "book"
+state = "first"
+says = "The old Mass goes on. Milanese writers tell much later that Charlemagne wanted to destroy its books, and that two sealed Mass books on Saint Peter’s altar opened by themselves. No writer of that time says so."
+pin = "a58a8b593203"
+transition = "ambrosian-italy-2026-12:ambrose-to-carolingian"
+change = 1
+
+[[changes]]
+use = "ambrosian"
+part = "canon"
+state = "first"
+says = "After the words over the cup the priest adds, in Christ’s name: you will preach my death, proclaim my resurrection and hope for my coming, until I come to you again from heaven."
+pin = "855e65f26e2a"
+transition = "ambrosian-italy-2026-12:de-sacramentis-to-biasca"
+change = 0
+
+[[changes]]
+use = "ambrosian"
+part = "names"
+state = "first"
+says = "The great prayer names Milan’s own saints: its martyrs and its bishops, Ambrose among them. Some manuscripts do not name the pope."
+pin = "e69c15a68208"
+transition = "ambrosian-italy-2026-12:de-sacramentis-to-biasca"
+change = 1
+
+[[changes]]
+use = "ambrosian"
+part = "breaking"
+state = "first"
+says = "The bread is broken before the Our Father, while the choir sings a chant. The Roman Mass breaks it after the Our Father."
+pin = "8d89a2b075f4"
+transition = "ambrosian-italy-2026-12:de-sacramentis-to-biasca"
+change = 2
+
+[[changes]]
+use = "ambrosian"
+part = "creed"
+state = "first"
+says = "The Creed is said after bread and wine have been brought to the altar. In Rome it later came straight after the Gospel."
+pin = "2df41889a3b0"
+transition = "ambrosian-italy-2026-12:de-sacramentis-to-biasca"
+change = 3
+
+[[changes]]
+use = "ambrosian"
+part = "peace"
+state = "first"
+says = "Before the gifts are brought the deacon calls: “Have peace!” The people answer: “To you, O Lord.” The words come from another old manuscript of the rite."
+pin = "a9984d3e8ae5"
+transition = "ambrosian-italy-2026-12:de-sacramentis-to-biasca"
+change = 4
+
+[[changes]]
+use = "ambrosian"
+part = "opening"
+state = "first"
+says = "The archbishop comes in between two deacons and makes a confession of sins with his clergy before the altar."
+pin = "60a6783d556a"
+transition = "ambrosian-italy-2026-12:biasca-to-beroldus"
+change = 0
+
+[[changes]]
+use = "ambrosian"
+part = "kyrie"
+state = "first"
+says = "“Lord, have mercy” is sung three times after the Gloria and three times after the Gospel. Milan does not sing “Christ, have mercy”."
+pin = "bf17cf2a2699"
+transition = "ambrosian-italy-2026-12:biasca-to-beroldus"
+change = 1
+
+[[changes]]
+use = "ambrosian"
+part = "readings"
+state = "first"
+says = "There are three readings, each by another person. A boy sings from ivory tablets. Before the Gospel a deacon calls: “Stop talking!” The guards add: “Keep silence!”"
+pin = "aea79569a5f2"
+transition = "ambrosian-italy-2026-12:biasca-to-beroldus"
+change = 2
+
+[[changes]]
+use = "ambrosian"
+part = "offering"
+state = "first"
+says = "Old men and old women, chosen for this service, bring bread and wine in the name of all. The men enter the choir. The archbishop goes out to the women."
+pin = "2779b8ffa231"
+transition = "ambrosian-italy-2026-12:biasca-to-beroldus"
+change = 3
+
+[[changes]]
+use = "ambrosian"
+part = "names"
+state = "removed"
+says = "The kings with their wives and children are no longer named in the Canon, the great prayer over bread and wine. The bishop and the emperor are. The pope is not."
+pin = "50c9684f1158"
+transition = "ambrosian-italy-2026-12:biasca-to-1475"
+change = 0
+
+[[changes]]
+use = "ambrosian"
+part = "canon"
+state = "added"
+says = "In the middle of the great prayer, just before he tells of the Last Supper, the priest washes his fingers with the words “I wash my hands among the innocent”."
+pin = "2914aec91b0d"
+transition = "ambrosian-italy-2026-12:biasca-to-1475"
+change = 1
+
+[[changes]]
+use = "ambrosian"
+part = "breaking"
+state = "moved"
+says = "“Your Body is broken, O Christ, the cup is blessed” was a Communion chant. Now the priest says it himself while he breaks the host."
+pin = "0f2cd88b6dcb"
+transition = "ambrosian-italy-2026-12:biasca-to-1475"
+change = 2
+
+[[changes]]
+use = "ambrosian"
+part = "offering"
+state = "added"
+says = "The priest can choose from some sixteen prayers of offering: for himself, for the sick, for travellers, for enemies and others."
+pin = "5b81a5676b2d"
+transition = "ambrosian-italy-2026-12:biasca-to-1475"
+change = 3
+
+[[changes]]
+use = "ambrosian"
+part = "opening"
+state = "first"
+says = "The priest’s confession of sins is printed in the book. It names Ambrose, “our patron”."
+pin = "4df59c19bb19"
+transition = "ambrosian-italy-2026-12:1475-to-1499-order"
+change = 0
+
+[[changes]]
+use = "ambrosian"
+part = "names"
+state = "added"
+says = "The pope is named in the Canon. The older books name him in other prayers, but not here."
+pin = "050a7abb2d70"
+transition = "ambrosian-italy-2026-12:1475-to-1499-order"
+change = 1
+
+[[changes]]
+use = "ambrosian"
+part = "readings"
+state = "added"
+says = "Several readings from the Old Testament return. The oldest printed book had left nearly all of them out. About 1390 several churches of the city had already given them up; the cathedral had not."
+pin = "0f354e711958"
+transition = "ambrosian-italy-2026-12:1475-to-1499-order"
+change = 2
+
+[[changes]]
+use = "ambrosian"
+part = "end"
+state = "added"
+says = "After the blessing the priest reads the beginning of the Gospel of John: “In the beginning was the Word.”"
+pin = "c4b6b96b3e4f"
+transition = "ambrosian-italy-2026-12:1499-to-1560-order"
+change = 0
+
+[[changes]]
+use = "ambrosian"
+part = "names"
+state = "added"
+says = "The Canon prays for “our king and duke”, the ruler of Milan at that time."
+pin = "bb13aaa856a9"
+transition = "ambrosian-italy-2026-12:1499-to-1560-order"
+change = 1
+
+[[changes]]
+use = "ambrosian"
+part = "rubrics"
+state = "first"
+says = "Archbishop Charles Borromeo forbids mixing. A church uses either the Ambrosian or the Roman Mass, not both. The decrees of his councils do not touch the old rites of Milan."
+pin = "8831ff5a9f6a"
+transition = "ambrosian-italy-2026-12:1560-to-borromeo-1572"
+change = 0
+
+[[changes]]
+use = "ambrosian"
+part = "readings"
+state = "rubric"
+says = "At the chief Mass of the larger churches three readings must be kept: the one before the letter of the apostle may not be left out, nor the psalm that belongs to it."
+pin = "20e93478c341"
+transition = "ambrosian-italy-2026-12:1560-to-borromeo-1572"
+change = 1
+
+[[changes]]
+use = "ambrosian"
+part = "calendar"
+state = "rubric"
+says = "No Mass is said on the Fridays of Lent, not even at a funeral. The old books had no Mass for these days either."
+pin = "248ce1ec2121"
+transition = "ambrosian-italy-2026-12:1560-to-borromeo-1572"
+change = 2
+
+[[changes]]
+use = "ambrosian"
+part = "communion"
+state = "rubric"
+says = "On feast days, when many people receive Communion, psalms are to be sung again “according to the old custom”."
+pin = "a3fac11efcf5"
+transition = "ambrosian-italy-2026-12:1572-to-1573"
+change = 0
+
+[[changes]]
+use = "ambrosian"
+part = "opening"
+state = "added"
+says = "Before the confession priest and server say a whole psalm, “Judge me, O God”. Until then they said one verse of it."
+pin = "e0e7fdb5bc93"
+transition = "ambrosian-italy-2026-12:1572-to-1576"
+change = 0
+
+[[changes]]
+use = "ambrosian"
+part = "offering"
+state = "rubric"
+says = "On Sundays and feasts everybody should bring a gift to the altar while the offertory is sung, first the men and then the women. The council calls this a custom from the time of the apostles."
+pin = "6dc351ff42ae"
+transition = "ambrosian-italy-2026-12:1572-to-1576"
+change = 1
+
+[[changes]]
+use = "ambrosian"
+part = "calendar"
+state = "moved"
+says = "Lent now begins on a Sunday. Until then it began on the Monday after, and on the Sunday people sang Alleluia, the song of joy that is silent in Lent."
+pin = "8b7d05d59a3c"
+transition = "ambrosian-italy-2026-12:1572-to-1576"
+change = 2
+
+[[changes]]
+use = "ambrosian"
+part = "communion"
+state = "added"
+says = "Each person answers “Amen” before receiving Communion. Charles Borromeo brings this back because Ambrose had written of it."
+pin = "33afe5a775ba"
+transition = "ambrosian-italy-2026-12:1576-to-1579"
+change = 0
+
+[[changes]]
+use = "ambrosian"
+part = "canon"
+state = "first"
+says = "After the words of Christ the priest prays with his arms stretched out like a cross."
+pin = "093d1154dcf0"
+transition = "ambrosian-italy-2026-12:1579-to-1582"
+change = 0
+
+[[changes]]
+use = "ambrosian"
+part = "peace"
+state = "replaced"
+says = "The old words “Peace in heaven, peace on earth” and “Have the bond of peace” give way to “Peace be with you”. The priest kisses a small tablet, and the server carries the kiss to the others."
+pin = "40622c15a3c5"
+transition = "ambrosian-italy-2026-12:1579-to-1582"
+change = 1
+
+[[changes]]
+use = "ambrosian"
+part = "names"
+state = "removed"
+says = "Ten names leave the great prayer, and Ambrose himself is one of them. The list of saints now stops at Calimerius, an early bishop of Milan."
+pin = "d0c0edcb3411"
+transition = "ambrosian-italy-2026-12:1560-to-1609-order"
+change = 0
+
+[[changes]]
+use = "ambrosian"
+part = "readings"
+state = "added"
+says = "Nearly all the old readings that came before the letter of the apostle are back in the book. At a Mass without singing the priest may choose between the two."
+pin = "4ddfd0e622fc"
+transition = "ambrosian-italy-2026-12:1560-to-1609-order"
+change = 1
+
+[[changes]]
+use = "ambrosian"
+part = "opening"
+state = "removed"
+says = "The psalm “Judge me, O God”, which Charles Borromeo had brought in, is no longer in the book. Milan goes back to its short beginning."
+pin = "c874b3e59077"
+transition = "ambrosian-italy-2026-12:1582-to-1640-judica"
+change = 0
+
+[[changes]]
+use = "ambrosian"
+part = "offering"
+state = "removed"
+says = "Of some sixteen prayers of offering, four are left. The others, for the sick, for travellers and for enemies, are gone."
+pin = "cf67ca59dc0a"
+transition = "ambrosian-italy-2026-12:1475-to-1640-order"
+change = 0
+
+[[changes]]
+use = "ambrosian"
+part = "prefaces"
+state = "removed"
+says = "A Sunday preface is gone. It told that even Judas in hell hopes for one hour of rest on this day."
+pin = "73669007a5ca"
+transition = "ambrosian-italy-2026-12:1475-to-1640-order"
+change = 1
+
+[[changes]]
+use = "ambrosian"
+part = "communion"
+state = "rubric"
+says = "“Lamb of God” is sung before Communion only at Masses for the dead. At all other Masses Milan does not sing it."
+pin = "ae5c60e0167e"
+transition = "ambrosian-italy-2026-12:1475-to-1640-order"
+change = 2
+
+[[changes]]
+use = "ambrosian"
+part = "book"
+state = "rubric"
+says = "The prayers of the Order of Mass are the same as in 1640. One page of the older book is missing, so a few prayers could not be compared."
+pin = "55d505c640a2"
+transition = "ambrosian-italy-2026-12:1640-to-1712"
+change = 0
+
+[[changes]]
+use = "ambrosian"
+part = "rubrics"
+state = "rubric"
+says = "Before each kiss of the altar the priest makes a small cross on it."
+pin = "46bc7e808c1a"
+transition = "ambrosian-italy-2026-12:1640-to-1712"
+change = 1
+
+[[changes]]
+use = "ambrosian"
+part = "creed"
+state = "rubric"
+says = "During the Creed the priest bows his head at “in one God”, at “Jesus Christ” and at “is adored together with the Father and the Son”."
+pin = "a813f51861df"
+transition = "ambrosian-italy-2026-12:1712-to-1751-order"
+change = 0
+
+[[changes]]
+use = "ambrosian"
+part = "names"
+state = "removed"
+says = "The emperor and “our king and duke” are no longer prayed for in the Canon. Of the living only the pope and the bishop are named."
+pin = "10818b86278c"
+transition = "ambrosian-italy-2026-12:1751-to-1902-order"
+change = 0
+
+[[changes]]
+use = "ambrosian"
+part = "prefaces"
+state = "reworded"
+says = "On Holy Thursday the words of the oldest manuscripts are put back. One line now says that nobody need despair of God’s kindness."
+pin = "0980a0c8c146"
+transition = "ambrosian-italy-2026-12:1751-to-1902-order"
+change = 1
+
+[[changes]]
+use = "ambrosian"
+part = "book"
+state = "rubric"
+says = "Scholars had worked for decades to restore the old book. The daily Order of Mass hardly changes: Ambrose, for example, does not return to the Canon."
+pin = "be98ef496ef9"
+transition = "ambrosian-italy-2026-12:1751-to-1902-order"
+change = 2
+
+[[changes]]
+use = "ambrosian"
+part = "names"
+state = "added"
+says = "Saint Joseph is named after Mary in the Canon, as Pope John XXIII had ordered for Rome in 1962."
+pin = "15c86d676f48"
+transition = "ambrosian-italy-2026-12:1954-to-joseph"
+change = 0
+
+[[changes]]
+use = "ambrosian"
+part = "end"
+state = "removed"
+says = "Rome allows Milan to end the Mass with the blessing. The beginning of John’s Gospel, read after it until now, is left out."
+pin = "043570167bfe"
+transition = "ambrosian-italy-2026-12:1954-to-1965"
+change = 0
+
+[[changes]]
+use = "ambrosian"
+part = "communion"
+state = "reworded"
+says = "The priest may say only “The body of Christ”, and each person answers “Amen”. A bishop of northern Italy gives the same words about the year 390."
+pin = "55cd843b4ad6"
+transition = "ambrosian-italy-2026-12:1954-to-1965"
+change = 1
+
+[[changes]]
+use = "ambrosian"
+part = "readings"
+state = "rubric"
+says = "Milan may now have the readings given facing the people, and at a simple Mass by a reader in place of the priest. On Sundays there must be a sermon."
+pin = "7e9ff509d42a"
+transition = "ambrosian-italy-2026-12:1954-to-1965"
+change = 2
+
+[[changes]]
+use = "ambrosian"
+part = "language"
+state = "added"
+says = "The altar book now gives the prayers in Latin and Italian. From which day the Canon too could be said in Italian was not found."
+pin = "2024b9e41b1f"
+transition = "ambrosian-italy-2026-12:1965-to-1966"
+change = 0
+
+[[changes]]
+use = "ambrosian"
+part = "calendar"
+state = "replaced"
+says = "Milan takes over the new Roman calendar. Advent shrinks from six weeks to four. Some wish to give up the rite altogether; Pope Paul VI says no."
+pin = "27ccc49be857"
+transition = "ambrosian-italy-2026-12:1966-to-calendar-1970"
+change = 0
+
+[[changes]]
+use = "ambrosian"
+part = "calendar"
+state = "replaced"
+says = "Advent has six weeks again. Pope Paul VI, who had been archbishop of Milan, had asked for it."
+pin = "7869fccf09ea"
+transition = "ambrosian-italy-2026-12:calendar-1970-to-1976"
+change = 0
+
+[[changes]]
+use = "ambrosian"
+part = "opening"
+state = "replaced"
+says = "The priest greets the people, and all ask for forgiveness together. The old confession of priest and server at the foot of the altar is gone."
+pin = "7b1f62e0b6d5"
+transition = "ambrosian-italy-2026-12:1954-to-1976-order"
+change = 0
+
+[[changes]]
+use = "ambrosian"
+part = "readings"
+state = "added"
+says = "After the sermon the people pray for the Church and the world. An old prayer of Milan, once said as the altar cloth was spread, now closes these petitions."
+pin = "533838258ea3"
+transition = "ambrosian-italy-2026-12:1954-to-1976-order"
+change = 1
+
+[[changes]]
+use = "ambrosian"
+part = "peace"
+state = "moved"
+says = "The people give each other the sign of peace before bread and wine are brought. It may also be done before Communion."
+pin = "4deca5243986"
+transition = "ambrosian-italy-2026-12:1954-to-1976-order"
+change = 2
+
+[[changes]]
+use = "ambrosian"
+part = "canon"
+state = "added"
+says = "The priest can choose among six eucharistic prayers. Two belong to Milan alone: one for Holy Thursday, one for Easter night."
+pin = "03afa9a236c9"
+transition = "ambrosian-italy-2026-12:1954-to-1976-order"
+change = 3
+
+[[changes]]
+use = "ambrosian"
+part = "calendar"
+state = "replaced"
+says = "The seasons after Epiphany and after Pentecost return. Ascension Day goes back to its Thursday, forty days after Easter."
+pin = "f68de6186dba"
+transition = "ambrosian-italy-2026-12:1976-to-lectionary"
+change = 0
+
+[[changes]]
+use = "ambrosian"
+part = "opening"
+state = "added"
+says = "On Saturday evening the Mass can open with a Gospel of the Resurrection, read as at a vigil. The asking for forgiveness is then left out."
+pin = "d0bea565e9f5"
+transition = "ambrosian-italy-2026-12:1976-to-lectionary"
+change = 1
+
+[[changes]]
+use = "ambrosian"
+part = "readings"
+state = "replaced"
+says = "Milan again has a full book of readings of its own. Every Sunday has three. On Saturdays a passage from the books of Moses is read."
+pin = "8e590120c13f"
+transition = "ambrosian-italy-2026-12:1976-to-lectionary"
+change = 2
+
+[[changes]]
+use = "ambrosian"
+part = "names"
+state = "added"
+says = "Saint Joseph is named beside Mary in all the eucharistic prayers, not only in the first."
+pin = "8c119f8a5612"
+transition = "ambrosian-italy-2026-12:joseph-1962-to-2014"
+change = 0
+
+[[changes]]
+use = "ambrosian"
+part = "canon"
+state = "added"
+says = "A further eucharistic prayer in four forms is added, for Masses in various needs. It was first written for the dioceses of Switzerland in the 1970s."
+pin = "308c0198e5fc"
+transition = "ambrosian-italy-2026-12:1981-to-2024-order"
+change = 0
+
+[[changes]]
+use = "ambrosian"
+part = "language"
+state = "reworded"
+says = "In Italian the Gloria and the Our Father have the wording that all Italy received in 2020."
+pin = "26d200ee8bc6"
+transition = "ambrosian-italy-2026-12:1981-to-2024-order"
+change = 1
+
+[[changes]]
+use = "ambrosian"
+part = "book"
+state = "first"
+says = "Nearly a thousand parishes of the diocese of Milan use this Mass, and about a hundred outside it: around Bergamo, Como, Lodi, Novara and Pavia, and in Switzerland in the diocese of Lugano."
+pin = "45b354cc4cab"
+transition = "ambrosian-italy-2026-12:1981-to-2024-order"
+change = 2
 
 [[set_aside]]
 transition = "ambrosian-nativity-preface-revision"
@@ -22998,6 +23788,563 @@ transition = "central-europe-2026-12:to-slovakia-2021"
 change = 0
 
 # ============================================================================
+# Italy from Aosta to Sicily
+# ============================================================================
+
+[[uses]]
+id = "italy"
+title = "Italy from Aosta to Sicily"
+called = "the old local Masses of Italy"
+group = "Dioceses and countries"
+about = "Local forms of the Roman Mass in Italy: the abbey of Monte Cassino, Naples, Siena, Florence, the mountain diocese of Aosta, the Norman Mass of Sicily, and Monza, which would not become Ambrosian. Milan, Aquileia and Venice have pages of their own."
+open = "cassino.offering"
+traditions = ["ambrosian-italy-2026-12:ravenna-church", "italian-local-round2:benevento", "ambrosian-italy-2026-12:monte-cassino", "ambrosian-italy-2026-12:naples", "ambrosian-italy-2026-12:sicily-norman", "italian-local-round2:messina", "ambrosian-italy-2026-12:siena", "ambrosian-italy-2026-12:florence", "italian-local-round2:aosta", "monza-local-next:monza-local-roman-order"]
+
+[[uses.parts]]
+id = "opening"
+name = "Beginning of Mass"
+group = "Opening"
+
+[[uses.parts]]
+id = "sermon"
+name = "Sermon and prayers with the people"
+group = "Word"
+
+[[uses.parts]]
+id = "offering"
+name = "Bringing bread and wine"
+group = "Offering"
+
+[[uses.parts]]
+id = "canon"
+name = "The great prayer over bread and wine"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "peace"
+name = "Breaking of the bread and kiss of peace"
+group = "Communion"
+
+[[uses.parts]]
+id = "communion"
+name = "Communion"
+group = "Communion"
+
+[[uses.parts]]
+id = "end"
+name = "End of Mass"
+group = "Conclusion"
+
+[[uses.parts]]
+id = "chant"
+name = "Songs of the Mass"
+group = "The whole book"
+
+[[uses.parts]]
+id = "holyweek"
+name = "Holy Week and Easter"
+group = "The whole book"
+
+[[uses.parts]]
+id = "book"
+name = "Which book and which Mass is used"
+group = "The whole book"
+
+# ---- Italy from Aosta to Sicily, 546
+
+[[events]]
+use = "italy"
+id = "546"
+title = "Ravenna: Archbishop Maximian’s books"
+stages = ["ambrosian-italy-2026-12:ravenna-546"]
+
+# ---- Italy from Aosta to Sicily, 1050
+
+[[events]]
+use = "italy"
+id = "1050"
+title = "Benevento: two Masses for one feast"
+stages = ["ambrosian-italy-2026-12:benevento-1050"]
+
+# ---- Italy from Aosta to Sicily, cassino
+
+[[events]]
+use = "italy"
+id = "cassino"
+title = "Monte Cassino: the abbey’s Order of Mass"
+stages = ["ambrosian-italy-2026-12:cassino-1100"]
+
+# ---- Italy from Aosta to Sicily, naples
+
+[[events]]
+use = "italy"
+id = "naples"
+title = "Naples: a bishop’s Mass"
+stages = ["ambrosian-italy-2026-12:naples-1100"]
+
+# ---- Italy from Aosta to Sicily, brusson
+
+[[events]]
+use = "italy"
+id = "brusson"
+title = "Aosta: the bishop’s Mass"
+stages = ["ambrosian-italy-2026-12:aosta-1090"]
+
+# ---- Italy from Aosta to Sicily, palermo
+
+[[events]]
+use = "italy"
+id = "palermo"
+title = "Palermo: the Norman Mass"
+stages = ["ambrosian-italy-2026-12:palermo-1100"]
+
+# ---- Italy from Aosta to Sicily, 1150
+
+[[events]]
+use = "italy"
+id = "1150"
+title = "Aosta: a Mass book of Saint-Ours"
+stages = ["ambrosian-italy-2026-12:aosta-1150"]
+
+# ---- Italy from Aosta to Sicily, 1213
+
+[[events]]
+use = "italy"
+id = "1213"
+title = "Siena: a canon explains the Mass"
+stages = ["ambrosian-italy-2026-12:siena-1213"]
+
+# ---- Italy from Aosta to Sicily, 1230
+
+[[events]]
+use = "italy"
+id = "1230"
+title = "Florence: baptistery and cathedral"
+stages = ["ambrosian-italy-2026-12:florence-1230"]
+
+# ---- Italy from Aosta to Sicily, 1300
+
+[[events]]
+use = "italy"
+id = "1300"
+title = "Aosta: a later Mass book of Saint-Ours"
+stages = ["ambrosian-italy-2026-12:aosta-1300"]
+
+# ---- Italy from Aosta to Sicily, 1346
+
+[[events]]
+use = "italy"
+id = "1346"
+title = "Sicily: Nicosia and Palermo"
+stages = ["ambrosian-italy-2026-12:nicosia-1346"]
+
+# ---- Italy from Aosta to Sicily, 1391
+
+[[events]]
+use = "italy"
+id = "1391"
+title = "Aosta: the offering is shortened"
+stages = ["ambrosian-italy-2026-12:aosta-1391"]
+
+# ---- Italy from Aosta to Sicily, 1527
+
+[[events]]
+use = "italy"
+id = "1527"
+title = "Messina: the printed Missals"
+stages = ["ambrosian-italy-2026-12:messina-1527"]
+
+# ---- Italy from Aosta to Sicily, 1553
+
+[[events]]
+use = "italy"
+id = "1553"
+title = "Sicily: the synods of Syracuse and Monreale"
+stages = ["ambrosian-italy-2026-12:synods-1553"]
+
+# ---- Italy from Aosta to Sicily, 1569
+
+[[events]]
+use = "italy"
+id = "1569"
+title = "Sicily takes the Roman Missal"
+stages = ["ambrosian-italy-2026-12:sicily-1569"]
+
+# ---- Italy from Aosta to Sicily, 1578-june
+
+[[events]]
+use = "italy"
+id = "1578-june"
+title = "Monza: Charles Borromeo brings the Ambrosian Mass"
+stages = ["ambrosian-italy-2026-12:monza-june-1578"]
+
+# ---- Italy from Aosta to Sicily, 1578-october
+
+[[events]]
+use = "italy"
+id = "1578-october"
+title = "Monza: the Roman Mass stays"
+stages = ["ambrosian-italy-2026-12:monza-october-1578"]
+
+# ---- Italy from Aosta to Sicily, 1617
+
+[[events]]
+use = "italy"
+id = "1617"
+title = "Aosta: the printed Missal"
+stages = ["italian-local-round2:italian-aosta-1617"]
+
+# ---- Italy from Aosta to Sicily, 1828
+
+[[events]]
+use = "italy"
+id = "1828"
+title = "Aosta: the local use ends"
+stages = ["ambrosian-italy-2026-12:aosta-1828"]
+
+[[changes]]
+use = "italy"
+part = "book"
+state = "first"
+says = "Archbishop Maximian of Ravenna is said to have left Mass books for the whole year, with weekdays, Lent and all the saints, “a large volume”. This was between 546 and 557. No page of them is known."
+pin = "7573015a2cdf"
+transition = "ambrosian-italy-2026-12:leo-to-ravenna"
+change = 0
+
+[[changes]]
+use = "italy"
+part = "chant"
+state = "first"
+says = "For some great feasts the chant books of Benevento give two Masses: first the Roman songs, then those of the older southern Mass."
+pin = "d0b102a9816c"
+transition = "ambrosian-italy-2026-12:vi33-to-benevento-double"
+change = 0
+
+[[changes]]
+use = "italy"
+part = "offering"
+state = "first"
+says = "The priest takes the gift of each person in turn and prays: “Receive, holy Trinity, this gift that your servant offers you.”"
+pin = "f1026a9b7077"
+transition = "ambrosian-italy-2026-12:micrologus-to-cassino"
+change = 0
+
+[[changes]]
+use = "italy"
+part = "peace"
+state = "first"
+says = "The priest gives the peace with the words: “Have the bond of love and peace, that you may be fit for the most holy mysteries.” The others say quietly: “May the peace of Christ and of the Church abound in our hearts.”"
+pin = "0f3b5983844e"
+transition = "ambrosian-italy-2026-12:micrologus-to-cassino"
+change = 1
+
+[[changes]]
+use = "italy"
+part = "communion"
+state = "first"
+says = "The deacon and the others receive Communion under both forms. The priest says one sentence for the Body and another at the cup."
+pin = "7921f2b2387f"
+transition = "ambrosian-italy-2026-12:micrologus-to-cassino"
+change = 2
+
+[[changes]]
+use = "italy"
+part = "opening"
+state = "first"
+says = "After the confession the subdeacon holds out the open Gospel book, and the priest kisses it: “May the peace of Christ, which he gave us through his Gospel, keep our hearts.”"
+pin = "e980bdd88aaf"
+transition = "ambrosian-italy-2026-12:micrologus-to-naples"
+change = 0
+
+[[changes]]
+use = "italy"
+part = "canon"
+state = "first"
+says = "While the first prayer of the Canon is said, deacons and subdeacons sing psalms for the priest: “May the Lord hear you.” A book of the same age now at Milan has the same custom."
+pin = "a3077a8fe96b"
+transition = "ambrosian-italy-2026-12:micrologus-to-naples"
+change = 1
+
+[[changes]]
+use = "italy"
+part = "opening"
+state = "first"
+says = "The priest confesses his sins to God alone, in a short prayer before the altar. No saint is named, and no words of forgiveness follow."
+pin = "9959df544701"
+transition = "ambrosian-italy-2026-12:micrologus-to-palermo"
+change = 0
+
+[[changes]]
+use = "italy"
+part = "canon"
+state = "first"
+says = "In the middle of the Canon, after the names of Abel, Abraham and Melchizedek, the priest says three times: “Holy of holies, God, have mercy on us.”"
+pin = "b595c7b33785"
+transition = "ambrosian-italy-2026-12:micrologus-to-palermo"
+change = 1
+
+[[changes]]
+use = "italy"
+part = "communion"
+state = "first"
+says = "Before Communion the priest greets the host, “Hail for ever, most holy flesh”, and the cup, “Hail for ever, heavenly drink”."
+pin = "279eb4dcefe3"
+transition = "ambrosian-italy-2026-12:micrologus-to-palermo"
+change = 2
+
+[[changes]]
+use = "italy"
+part = "end"
+state = "first"
+says = "After the last prayer the priest leaves the altar. The book names no blessing of the people."
+pin = "9eca00193cfc"
+transition = "ambrosian-italy-2026-12:micrologus-to-palermo"
+change = 3
+
+[[changes]]
+use = "italy"
+part = "chant"
+state = "added"
+says = "After the first prayer the choir of Palermo sings to the king: “Christ conquers, Christ reigns, Christ commands. To Frederick, our king, life and victory.”"
+pin = "dd300c4a6dcb"
+transition = "ambrosian-italy-2026-12:palermo-to-nicosia"
+change = 0
+
+[[changes]]
+use = "italy"
+part = "opening"
+state = "replaced"
+says = "The priest says a psalm and confesses his sins to God, Mary, Peter, Paul and all the saints, and words of forgiveness follow. The old Mass of Palermo had only a short confession to God."
+pin = "cb59c5b33318"
+transition = "ambrosian-italy-2026-12:palermo-to-messina"
+change = 0
+
+[[changes]]
+use = "italy"
+part = "offering"
+state = "added"
+says = "Before he fills the cup, the priest pours a few drops of wine and water on the ground."
+pin = "79e16c2a611a"
+transition = "ambrosian-italy-2026-12:palermo-to-messina"
+change = 1
+
+[[changes]]
+use = "italy"
+part = "offering"
+state = "reworded"
+says = "The priest turns to the people and says: “Brothers and sisters, pray for me.” In the old Mass of Palermo he asked only the brothers."
+pin = "29d6ab472c47"
+transition = "ambrosian-italy-2026-12:palermo-to-messina"
+change = 2
+
+[[changes]]
+use = "italy"
+part = "canon"
+state = "first"
+says = "In the Canon the priest asks that the offering be carried to heaven “by the hands of your holy angel Michael”. The Roman Canon says only “your holy angel”."
+pin = "bc7a51318b65"
+transition = "ambrosian-italy-2026-12:palermo-to-messina"
+change = 3
+
+[[changes]]
+use = "italy"
+part = "peace"
+state = "added"
+says = "During the prayer for peace the priest kisses four things, one after another: the host, the cup, and the left and right corners of the altar."
+pin = "0d8b581090fa"
+transition = "ambrosian-italy-2026-12:palermo-to-messina"
+change = 4
+
+[[changes]]
+use = "italy"
+part = "end"
+state = "added"
+says = "At the end the priest reads the beginning of John’s Gospel and says the “Hail, holy Queen” to Mary, with a prayer."
+pin = "41003b1aca72"
+transition = "ambrosian-italy-2026-12:palermo-to-messina"
+change = 5
+
+[[changes]]
+use = "italy"
+part = "canon"
+state = "added"
+says = "In the diocese of Syracuse the church bell must be rung when the host and the cup are lifted at high Mass. No older trace of this is known in Sicily."
+pin = "26c17ba50e10"
+transition = "ambrosian-italy-2026-12:messina-to-synods"
+change = 0
+
+[[changes]]
+use = "italy"
+part = "sermon"
+state = "added"
+says = "At Monreale the priest says with the people the Hail Mary, the Our Father, the Creed and the Ten Commandments, first in Latin and then in their own language."
+pin = "a1e78a1e871e"
+transition = "ambrosian-italy-2026-12:messina-to-synods"
+change = 1
+
+[[changes]]
+use = "italy"
+part = "end"
+state = "rubric"
+says = "At Monreale every Mass ends in the same way: the blessing, the beginning of John’s Gospel, and the “Hail, holy Queen” sung aloud by the choir."
+pin = "155c8302cc73"
+transition = "ambrosian-italy-2026-12:messina-to-synods"
+change = 2
+
+[[changes]]
+use = "italy"
+part = "book"
+state = "replaced"
+says = "Syracuse and Monreale give up the Norman Mass in 1569; the other dioceses follow. The pope’s law would have let them keep it, for it was some five hundred years old."
+pin = "50e7aa9fdf5b"
+transition = "ambrosian-italy-2026-12:synods-to-rome"
+change = 0
+
+[[changes]]
+use = "italy"
+part = "sermon"
+state = "first"
+says = "After the sermon all the people say a confession of sins together. It names Siena’s own martyrs. The priest answers with words of forgiveness and a blessing."
+pin = "a7980f55dd75"
+transition = "ambrosian-italy-2026-12:micrologus-to-siena"
+change = 0
+
+[[changes]]
+use = "italy"
+part = "offering"
+state = "first"
+says = "When bread and wine are ready on the altar, the people bring their gifts to its right side: first the men, then the women."
+pin = "2015de48042d"
+transition = "ambrosian-italy-2026-12:micrologus-to-siena"
+change = 1
+
+[[changes]]
+use = "italy"
+part = "canon"
+state = "first"
+says = "At “Holy, holy, holy” the organ and other instruments sometimes play."
+pin = "6352ef0a2a5c"
+transition = "ambrosian-italy-2026-12:micrologus-to-siena"
+change = 2
+
+[[changes]]
+use = "italy"
+part = "holyweek"
+state = "first"
+says = "On Good Friday whoever wishes may receive Communion. At the Easter Vigil no song is sung at the offering, “because the women who came with spices kept silent”."
+pin = "cb577397ae09"
+transition = "ambrosian-italy-2026-12:micrologus-to-siena"
+change = 3
+
+[[changes]]
+use = "italy"
+part = "holyweek"
+state = "first"
+says = "On Holy Thursday everyone who wishes receives Communion. At Siena, a few years before, only the ministers at the altar did so on that day."
+pin = "132371d5d422"
+transition = "ambrosian-italy-2026-12:siena-to-florence"
+change = 0
+
+[[changes]]
+use = "italy"
+part = "offering"
+state = "first"
+says = "Whoever brings bread lays it in the bishop’s hand and says: “To you, Lord, my creator, I offer this gift for the forgiveness of all my sins.” The bishop prays for the giver."
+pin = "8614271e2791"
+transition = "ambrosian-italy-2026-12:micrologus-to-aosta"
+change = 0
+
+[[changes]]
+use = "italy"
+part = "communion"
+state = "first"
+says = "Those who wish to receive come up to the altar in procession and take both the Body and the Blood of Christ. Each says a prayer quietly on the way."
+pin = "b2dc00b797d8"
+transition = "ambrosian-italy-2026-12:micrologus-to-aosta"
+change = 1
+
+[[changes]]
+use = "italy"
+part = "peace"
+state = "first"
+says = "The priest kisses the altar, turns round and gives the peace: “Have the bond of peace and love.” Those who receive it answer: “May the peace of Christ and of the Church always abound in our hearts.”"
+pin = "da5a92f36e0a"
+transition = "ambrosian-italy-2026-12:aosta-1090-to-1150"
+change = 0
+
+[[changes]]
+use = "italy"
+part = "peace"
+state = "rubric"
+says = "The priest kisses the altar and the plate, and himself says the words that others used to answer: “May the peace of Christ and of the Church abound in our hearts.” Then he kisses the server, who says nothing."
+pin = "eae57d3a2277"
+transition = "ambrosian-italy-2026-12:aosta-1150-to-1300"
+change = 0
+
+[[changes]]
+use = "italy"
+part = "end"
+state = "added"
+says = "The priest now blesses the people at the very end of the Mass."
+pin = "05b4d3e25f8e"
+transition = "ambrosian-italy-2026-12:aosta-1150-to-1300"
+change = 1
+
+[[changes]]
+use = "italy"
+part = "offering"
+state = "removed"
+says = "The people no longer bring bread to the altar in procession, and the priest’s long prayers of unworthiness are gone. A server hands him bread and wine together."
+pin = "7655fc54c79a"
+transition = "ambrosian-italy-2026-12:aosta-1300-to-1391"
+change = 0
+
+[[changes]]
+use = "italy"
+part = "book"
+state = "replaced"
+says = "The last of Aosta’s own feasts, prayers and songs give way to the Roman books. After the Council of Trent the use had been allowed to go on because of its great age."
+pin = "dc18ee58c75c"
+transition = "ambrosian-italy-2026-12:aosta-1391-to-1828"
+change = 0
+
+[[changes]]
+use = "italy"
+part = "book"
+state = "replaced"
+says = "Charles Borromeo sings an Ambrosian Mass at Monza on 11 June and orders the rite of Milan there. The people of the town protest and send envoys to the pope."
+pin = "edb604d957a3"
+transition = "ambrosian-italy-2026-12:h14-to-monza-june"
+change = 0
+
+[[changes]]
+use = "italy"
+part = "book"
+state = "replaced"
+says = "After four months the pope wants the people of Monza to have their wish. The town keeps the Roman Mass, but has to give up its own old ceremonies and its handwritten order book."
+pin = "f7fa4361eb03"
+transition = "ambrosian-italy-2026-12:monza-june-to-october"
+change = 0
+
+[[changes]]
+use = "italy"
+part = "book"
+state = "first"
+says = "Treviglio and other places follow Monza. Today 44 parishes of the diocese of Milan say the Roman Mass, most of them around Monza, Treviglio and Trezzo."
+pin = "2dda2c81dede"
+transition = "ambrosian-italy-2026-12:monza-june-to-october"
+change = 1
+
+[[changes]]
+use = "italy"
+part = "book"
+state = "replaced"
+says = "The printed missal of Aosta takes over the Order of Mass of Pope Pius V. The old local prayers before the altar and at the peace are gone. Aosta’s own feasts stay in the book."
+pin = "964885fe706c"
+transition = "italian-local-round2:aosta-pian-ordo-1617"
+change = 0
+
+# ============================================================================
 # Gaul
 # ============================================================================
 
@@ -28695,7 +30042,7 @@ also = [
 id = "gifts"
 title = "Bread and wine are made ready"
 about = "What is brought, who prepares it, and what the priest says over it."
-parts = ["offertory", "offerings", "gifts", "preparation", "cup", "hands", "pray", "incense", "secret", "entrances", "bread"]
+parts = ["offertory", "offerings", "gifts", "preparation", "cup", "hands", "pray", "incense", "secret", "entrances", "bread", "ambrosian/offering", "italy/offering"]
 
 [[themes]]
 id = "great-prayer"
@@ -28723,7 +30070,7 @@ also = [
 id = "our-father"
 title = "The Our Father and the breaking of the bread"
 about = "Who says it, what follows it, and what is said while the bread is broken."
-parts = ["pater", "fraction", "lamb", "mixing"]
+parts = ["pater", "fraction", "lamb", "mixing", "breaking"]
 
 [[themes]]
 id = "peace"
@@ -29386,12 +30733,16 @@ steps = [
 [[stories]]
 id = "peoples-gifts"
 title = "The people bring their gifts"
-one_sentence = "Bishops of Gaul in 585 told every man and woman to bring bread and wine; around 1500 those who wished still came with gifts, and at Autun, Rome and Salamanca the priest promised them “a hundredfold”; in Congo since 1988 people bring gifts in the rhythm of a song."
+one_sentence = "Bishops of Gaul in 585 told every man and woman to bring bread and wine; at Aosta people still brought bread about 1100, but no longer in 1391; around 1500 those who wished came with gifts, and at Autun, Rome and Salamanca the priest promised them “a hundredfold”; in Congo since 1988 people bring gifts in the rhythm of a song."
 certainty = "Each step is told by a law or a book of that place. The promise is from the Gospel; no source read here says how it came into the three books."
 theme = "gifts"
 steps = [
   { at = "gaul/585.gifts" },
   { at = "mozarabic/636.names" },
+  { at = "italy/brusson.offering" },
+  { at = "ambrosian/1130.offering" },
+  { at = "italy/1213.offering" },
+  { at = "italy/1391.offering" },
   { at = "france/1493.gifts" },
   { at = "roman/1502.offertory" },
   { at = "iberia/1533.offertory" },
@@ -29656,11 +31007,13 @@ steps = [
 [[stories]]
 id = "bond-of-peace"
 title = "“Have the bond of peace”"
-one_sentence = "About 1030 a bishop at Minden gave the kiss of peace with the words “Have the bond of peace and love”; for five hundred years books from Troyes to Kraków have them too, until Kraków by 1532 and Salzburg in 1605 leave only “Peace be with you”, and Trier alone keeps them in 1608."
+one_sentence = "From the eleventh century the kiss of peace is given with the words “Have the bond of peace and love” at Monte Cassino and Minden, later at Aosta, Mainz, Troyes and Kraków; Kraków by 1532, Milan in 1582 and Salzburg in 1605 leave only “Peace be with you”, and Trier still has the old words in 1608."
 certainty = "The words were read in each book or in an edition of it. Which church took them from which is not known."
 theme = "peace"
 steps = [
   { at = "germany/1030.peace" },
+  { at = "italy/cassino.peace" },
+  { at = "italy/1150.peace" },
   { at = "mainz/1249.peace" },
   { at = "poland/1484.peace" },
   { at = "bohemia/1488.peace" },
@@ -29668,6 +31021,7 @@ steps = [
   { at = "salzburg/1498.peace" },
   { at = "trier/1498.peace" },
   { at = "poland/1532.peace" },
+  { at = "ambrosian/1582.peace" },
   { at = "salzburg/1605.peace" },
   { at = "trier/1608.peace" },
 ]
@@ -29675,10 +31029,11 @@ steps = [
 [[stories]]
 id = "hail-most-holy-flesh"
 title = "“Hail for ever, most holy flesh”"
-one_sentence = "Before he receives, the priest greets the Body of Christ: at Mainz about 1250, at Augsburg, in Hungary, at Trier and in Portugal. The Roman prayers of 1570 have no such greeting, and Trier and Hungary gave it up for them."
+one_sentence = "Before he receives, the priest greets the Body of Christ: in Sicily, at Mainz about 1250, at Augsburg, in Hungary, at Trier and in Portugal. The Roman prayers of 1570 have no such greeting, and Trier and Hungary gave it up for them."
 certainty = "Each greeting was read in the book or in a study that prints it. The wording differs a little. That one book took it from another is not shown."
 theme = "communion"
 steps = [
+  { at = "italy/palermo.communion" },
   { at = "mainz/1249.communion" },
   { at = "augsburg/1386.communion", says = "Before he receives" },
   { at = "esztergom/1484.communion" },
@@ -29691,7 +31046,7 @@ steps = [
 [[stories]]
 id = "arms-like-a-cross"
 title = "The priest’s arms, stretched out like a cross"
-one_sentence = "After the words of Christ, priests at Mainz, Augsburg, Cologne and in Hungary, and among the Dominicans and Premonstratensians, held out their arms like Christ on the cross; the Premonstratensians later thought it too strange for a public church."
+one_sentence = "After the words of Christ, priests at Mainz, Augsburg, Cologne, Milan and in Hungary, and among the Dominicans and Premonstratensians, held out their arms like Christ on the cross; the Premonstratensians later thought it too strange for a public church."
 certainty = "Each is a direction in a book of that church. No source read here says where it began."
 theme = "gestures"
 steps = [
@@ -29701,6 +31056,7 @@ steps = [
   { at = "esztergom/1484.canon", says = "The priest lifts" },
   { at = "premonstratensian/1485.canon", says = "After the consecration" },
   { at = "cologne/1494.canon" },
+  { at = "ambrosian/1582.canon" },
   { at = "premonstratensian/1949.rubrics", says = "A new rule book" },
 ]
 
@@ -29769,4 +31125,71 @@ steps = [
   { at = "melkite/1806.liturgy" },
   { at = "melkite/1849.liturgy", says = "Mass may be repeated" },
   { at = "romanian/1900.liturgy" },
+]
+
+[[stories]]
+id = "names-in-milan-canon"
+title = "Kings, saints and Ambrose himself leave Milan’s great prayer"
+one_sentence = "The oldest books of Milan prayed for kings with their wives and children and named Ambrose; since 1902 the Canon names no ruler, and Ambrose has been missing from it since about 1600."
+certainty = "Each name was checked in a book or in the edition of 1913, except those of 1499, 1560 and 1609, which rest on Le Brun and the editors of 1913. The names may have been changed already in 1594, in a missal that was not seen."
+steps = [
+  { at = "ambrosian/biasca.names" },
+  { at = "ambrosian/1475.names" },
+  { at = "ambrosian/1499.names" },
+  { at = "ambrosian/1560.names" },
+  { at = "ambrosian/1609.names" },
+  { at = "ambrosian/1902.names" },
+  { at = "ambrosian/1962.names" },
+]
+
+[[stories]]
+id = "milan-readings"
+title = "Milan loses its readings and gets them back"
+one_sentence = "Milan read three texts at Mass; in the late Middle Ages most churches read only two, and the full plan came back step by step, in the end in 2008."
+certainty = "The oldest and the newest steps are well attested. How much was read in ordinary parishes in the Middle Ages is known mainly from one traveller of about 1390 and from Le Brun."
+steps = [
+  { at = "ambrosian/386.readings" },
+  { at = "ambrosian/1130.readings" },
+  { at = "ambrosian/1499.readings" },
+  { at = "ambrosian/1572.readings" },
+  { at = "ambrosian/1609.readings" },
+  { at = "ambrosian/2008.readings" },
+]
+
+[[stories]]
+id = "monza-says-no"
+title = "The town that would not become Ambrosian"
+one_sentence = "In June 1578 Charles Borromeo brought the Ambrosian Mass to Monza; the people went to the pope, and in October he had to give way."
+certainty = "The story is told by friends of Charles. His letter of 16 October 1578 is printed. What the people of Monza wrote was not found."
+steps = [
+  { at = "italy/1578-june.book" },
+  { at = "italy/1578-october.book", says = "After four months" },
+  { at = "italy/1578-october.book", says = "Treviglio" },
+]
+
+[[stories]]
+id = "norman-mass-of-sicily"
+title = "The Norman Mass of Sicily"
+one_sentence = "The Normans brought their Mass to Sicily after 1060; it grew longer over four centuries and was given up from 1569 on, though it could have stayed."
+certainty = "The two Orders of Mass were read in an edition of 1736. That the Mass came from France is the judgement of its editor; no French book was compared."
+steps = [
+  { at = "italy/palermo.opening" },
+  { at = "italy/palermo.end" },
+  { at = "italy/1527.opening" },
+  { at = "italy/1527.end" },
+  { at = "italy/1553.end" },
+  { at = "italy/1569.book" },
+]
+
+[[stories]]
+id = "amen-at-communion"
+title = "“The body of Christ.” “Amen.”"
+one_sentence = "Late in the fourth century people in northern Italy answered “Amen” when they received Communion; Charles Borromeo brought the answer back at Milan in 1579, and Rome in 1964."
+certainty = "The old custom is told in the work On the Sacraments, written in northern Italy; whether at Milan is disputed. The rule of 1579 is known here from the historian Le Brun, who says that Borromeo had Ambrose in mind. That Rome in 1964 looked to Milan is not shown."
+theme = "communion"
+steps = [
+  { at = "roman/390.communion" },
+  { at = "ambrosian/1579.communion" },
+  { at = "roman/1964-communion.communion", says = "The priest says only" },
+  { at = "ambrosian/1965.communion" },
 ]
