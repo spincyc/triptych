@@ -4594,8 +4594,9 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
 
     state_said_words = said_words_stater(root, calendar, titles, owner_masses, publish)
     hints = _reading_hints.read_reading_hints(root)
-    section_notes = {body.get("kind"): _calendars.reader_notes(body)
-                     for body in (document.get("sections") or {}).values() if isinstance(body, dict)}
+    section_notes = {mass["key"]: _calendars.reader_notes(body)
+                     for body in (document.get("sections") or {}).values() if isinstance(body, dict)
+                     for mass in body.get("masses") or [] if isinstance(mass, dict)}
     masses = []
     for kind, mass in (selected if selected is not None else masses_of(document)):
         propers = []
@@ -4954,7 +4955,7 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
             ),
             "propers": propers,
         }
-        if notes := section_notes.get(kind, []) + _calendars.reader_notes(mass):
+        if notes := section_notes.get(mass["key"], []) + _calendars.reader_notes(mass):
             built[_calendars.READER_NOTES] = notes
         if mass["key"] in votive_chants:
             built["off_date_chants"] = votive_chants[mass["key"]]

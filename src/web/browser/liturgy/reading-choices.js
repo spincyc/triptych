@@ -40,8 +40,8 @@
   /** A long reference breaks between its verses, never inside a span of them. */
   function reference(T, words) {
     const node = T.el('span', 'offer-ref');
-    words.split(', ').forEach(function (part, index) {
-      if (index) node.append(', ');
+    words.replace(/([,;]) /g, '$1\n').split('\n').forEach(function (part, index) {
+      if (index) node.append(' ');
       node.appendChild(T.el('span', null, part));
     });
     return node;

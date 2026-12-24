@@ -1274,7 +1274,7 @@ body:has(.reader-instrument) > .site-footer,
 .reader-instrument .reader-document .offer-from { margin: 1rem 0 0.2rem; color: var(--instrument-faint); font: 600 0.76rem/1.4 var(--instrument-sans); letter-spacing: 0.035em; }
 .reader-instrument .reader-document .offer { position: relative; border-bottom: 1px solid color-mix(in srgb, var(--instrument-line) 60%, transparent); }
 .reader-instrument .reader-document .offer-text > summary {
-  display: grid; grid-template-columns: minmax(8.5rem, 0.42fr) 1fr; gap: 0 1rem; align-items: baseline;
+  display: grid; grid-template-columns: minmax(8.5rem, 0.6fr) 1fr; gap: 0 1rem; align-items: baseline;
   margin: 0; padding: 0.5rem 4.6rem 0.5rem 0; color: var(--instrument-ink); font: 1.02rem/1.4 var(--instrument-serif); cursor: pointer; list-style: none;
 }
 .reader-instrument .reader-document .offer-text > summary::before { content: none; }
