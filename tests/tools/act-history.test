@@ -63,7 +63,7 @@ import json
 
 document = json.load(open("missal-check.json"))
 counts = {key: document[key] for key in ("acts", "lines", "station_kinds")}
-assert counts == {"acts": 218, "lines": 20, "station_kinds": {"printed": 67, "promulgated": 151}}, counts
+assert counts == {"acts": 219, "lines": 20, "station_kinds": {"printed": 67, "promulgated": 152}}, counts
 assert len(document["roots"]) == 25, document["roots"]
 PY
 # A use kept in print with no act behind the continuity is still an edge, and it

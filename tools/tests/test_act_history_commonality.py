@@ -43,7 +43,7 @@ class CommonalityTests(unittest.TestCase):
     def test_real_roman_comparison_counts_units_and_order_changes_separately(self):
         row = self.pair("typica", "usus-antiquior")
         self.assertEqual(["sancti-ioseph-canoni-1962"], row["shared_base"])
-        self.assertEqual((28, 37, 16, 32), tuple(len(row["units"][key]) for key in KEYS))
+        self.assertEqual((28, 40, 16, 32), tuple(len(row["units"][key]) for key in KEYS))
         self.assertEqual((9, 1, 0, 0), tuple(len(row["structural_files"][key]) for key in KEYS))
         self.assertEqual(
             ["ordo-missae/ordo-missae/order.txt"],
@@ -56,7 +56,7 @@ class CommonalityTests(unittest.TestCase):
             differing,
         )
         # Preserve the existing file-level JSON contract, including its order diff.
-        self.assertEqual((37, 38, 16, 32), tuple(len(row[key]) for key in KEYS))
+        self.assertEqual((37, 41, 16, 32), tuple(len(row[key]) for key in KEYS))
         for key in KEYS:
             self.assertEqual(set(row[key]), set(row["units"][key]) | set(row["structural_files"][key]))
             self.assertFalse(set(row["units"][key]) & set(row["structural_files"][key]))
@@ -64,7 +64,7 @@ class CommonalityTests(unittest.TestCase):
     def test_an_empty_text_line_does_not_acquire_units_from_structure(self):
         row = self.pair("sarum", "typica")
         self.assertEqual([], row["shared_base"])
-        self.assertEqual((0, 0, 0, 81), tuple(len(row["units"][key]) for key in KEYS))
+        self.assertEqual((0, 0, 0, 84), tuple(len(row["units"][key]) for key in KEYS))
         self.assertEqual((0, 0, 0, 10), tuple(len(row["structural_files"][key]) for key in KEYS))
 
     def test_a_group_title_change_changes_no_unit(self):
@@ -83,7 +83,7 @@ class CommonalityTests(unittest.TestCase):
         repo = self.root / "title-change"
         self.tool.emit(data, repo)
         row = self.tool.commonality(data, repo, ("constructed", "usus-antiquior"))["pairs"][0]
-        self.assertEqual((97, 0, 0, 0), tuple(len(row["units"][key]) for key in KEYS))
+        self.assertEqual((100, 0, 0, 0), tuple(len(row["units"][key]) for key in KEYS))
         self.assertEqual(
             ["ordo-missae/ordo-missae/mass.txt"],
             row["structural_files"]["differing_text"],
@@ -114,7 +114,7 @@ class CommonalityTests(unittest.TestCase):
                 {"pairs": [self.pair("typica", "usus-antiquior")]},
                 argparse.Namespace(command="commonality", json=False),
             )
-        self.assertIn("units       : 28 identical, 37 differing", output.getvalue())
+        self.assertIn("units       : 28 identical, 40 differing", output.getvalue())
         self.assertIn("structure   : 9 identical, 1 differing", output.getvalue())
         self.assertNotIn("units       : 27", output.getvalue())
 

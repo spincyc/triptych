@@ -1020,6 +1020,9 @@ class TimelineControllerTests(unittest.TestCase):
         # Retain source-owned rows; these two projection-only safety flags add
         # no historical claim. Backend tests validate the actual projection.
         history={key:dossier[key] for key in ("traditions","sources","stages","transitions","gaps")}
+        # A dossier may cite a source that another dossier owns; the projection carries them all.
+        history["sources"]=[source for path in sorted((ROOT / "src/sources/inventories/eucharistic-stages").glob("*.json"))
+                            for source in json.loads(path.read_text())["sources"]]
         history.update(schema="triptych-eucharistic-stages/v1",default_tradition_id="roman-stages-pian")
         history["transitions"]=[dict(t,git_ancestry=False,text_inheritance=False) for t in history["transitions"]]
         start="#tradition=roman-stages-pian&stage=roman-stages-1962-june"

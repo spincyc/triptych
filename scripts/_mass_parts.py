@@ -739,11 +739,12 @@ def project(data: Mapping[str, object], records: Records, *, evolution=None, sta
         cited |= {f"{row['transition']}/{row.get('change', 0)}" for row in data.get("set_aside", []) if "transition" in row}
         cited |= {f"{row['act']}#{unit}" for row in [one["row"] for one in checked if one["row"]["use"] == use["id"]]
                   + data.get("set_aside", []) for unit in row.get("units", []) if "act" in row}
+        lines = {one["row"]["act"] for one in checked if one["row"]["use"] == use["id"] and "act" in one["row"]}
         ranked = sorted(events.values(), key=lambda one: (int(one["date"].split("-")[0]) if one["date"] else 9999, one["date"]))
         out_uses.append({
             **{key: use[key] for key in ("id", "title", "called", "group", "about", "open", "traditions") if key in use},
             "parts": parts, "events": ranked, "shelves": sorted({shelf["id"] for shelf in shown.values()}),
-            "unplaced": unplaced(use, records, cited), "life": life(use, records),
+            "unplaced": unplaced(use, records, cited, lines), "life": life(use, records),
             "gaps": [{key: gap[key] for key in ("period", "missing", "consequence")}
                      for gap in records.gaps if gap["tradition_id"] in use["traditions"]],
         })
@@ -883,7 +884,7 @@ def life(use: Mapping[str, object], records: Records) -> list[dict]:
              "title": one["label"], "about": one["summary"]} for one in rows]
 
 
-def unplaced(use: Mapping[str, object], records: Records, cited: set[str]) -> list[dict]:
+def unplaced(use: Mapping[str, object], records: Records, cited: set[str], acts: set[str] | None = None) -> list[dict]:
     """Recorded changes no row has classified yet. They are shown, not hidden."""
     out = []
     for identifier, row in records.transitions.items():
@@ -896,7 +897,9 @@ def unplaced(use: Mapping[str, object], records: Records, cited: set[str]) -> li
                             "year": stage["start_year"], "title": stage["label"], "component": change["component"],
                             "before": change["before"], "after": change["after"]})
     # An act that has a line in the table must be told whole: a difference it lists and no row shows is a gap.
-    for act in sorted({one.split("#")[0] for one in cited if "#" in one}):
+    # A change set aside by `set_aside` counts as told, but gives its act no line in other tables.
+    lines = acts if acts is not None else {one.split("#")[0] for one in cited if "#" in one}
+    for act in sorted(lines):
         for one in records.departures.get(act, []):
             unit = one.get("unit") or one.get("mass")
             if f"{act}#{unit}" in cited or f"{act}#{one['kind']}:{unit}" in cited:

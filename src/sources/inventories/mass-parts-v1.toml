@@ -5899,14 +5899,6 @@ id = "1990"
 title = "The Church is free again"
 stages = ["eastern-thin-2026-12:romanian-free-1990"]
 
-# ---- Romanian, 1996
-
-[[events]]
-use = "romanian"
-id = "1996"
-title = "A new book is printed at Rome"
-stages = ["eastern-expansion-2026-11:romanian-rome-1996"]
-
 [[changes]]
 use = "romanian"
 part = "creed"
@@ -12001,12 +11993,6 @@ title = "The bishops meet at Cairo"
 stages = ["eastern-thin-2026-12:coptic-synod-cairo-1898"]
 
 # ---- Coptic Catholic, 1902
-
-[[events]]
-use = "coptic"
-id = "1902"
-title = "The Cairo Missal is said to be printed again"
-stages = ["eastern-thin-2026-12:coptic-missal-1902"]
 
 [[changes]]
 use = "coptic"
@@ -34512,6 +34498,11 @@ change = 0
 why = "Nothing changed: Basil’s prayer was already the one of ordinary days in 1898, and that row tells it."
 
 [[set_aside]]
+act = "latin-missal/celebrationis-eucharisticae-1970"
+units = ["parasceve.orationes.pro-iudaeis-invitatorium", "parasceve.orationes.pro-iudaeis-oratio"]
+why = "Told in the row on the five great prayers of Good Friday that are newly written."
+
+[[set_aside]]
 transition = "eastern-thin-2026-12:ro-1931-to-1996-words"
 change = 0
 why = "Nothing changed: the words are those of 1931, and that row tells them."
@@ -40982,7 +40973,7 @@ theme = "gestures"
 steps = [
   { at = "armenian/latin.opening" },
   { at = "armenian/latin.last" },
-  { at = "maronite/1594.institution" },
+  { at = "maronite/1594.institution", says = "One form of the words" },
   { at = "malabar/1599.anaphora", says = "The words of consecration" },
   { at = "melkite/saifi.communion", says = "Euthymios Saifi" },
   { at = "maronite/1736.communion", says = "Lay people receive" },

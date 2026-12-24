@@ -623,8 +623,8 @@ basis and the effect are as the base recorded them.
 """
 attested_in = ["1962-missale-romanum-cmaa", "benziger-iuxta-typicam-1962"]
 locus = "1962-missale-romanum-cmaa at page 2 of the facsimile PDF, where the decree Novo rubricarum corpore is printed entire; benziger-iuxta-typicam-1962 OCR, Holy Week at lines 34462-43654."
-parents = ["ordinationes-hebdomadae-sanctae-1957", "codex-rubricarum-1960"]
-parent_basis = "Two lines of descent on the Roman line: the 1955–1957 Holy Week restoration (Maxima redemptionis 1955 as clarified by Declaratio 1956 and Ordinationes 1957) and the 1960 Code of Rubrics (Rubricarum instructum). Neither alone accounts for the 1962 typical book."
+parents = ["pro-iudaeis-1959", "codex-rubricarum-1960"]
+parent_basis = "Two lines of descent on the Roman line: the Holy Week of 1955 to 1959 (Maxima redemptionis 1955 as clarified by Declaratio 1956 and Ordinationes 1957, and the change of 1959 in the prayer for the Jews) and the 1960 Code of Rubrics (Rubricarum instructum). Neither alone accounts for the 1962 typical book."
 reception_basis = """
 The merge is drawn because reception from both sides is visible in the 1962 book itself.
 
@@ -981,6 +981,26 @@ effect = "No departure. It regulates which book may be used and by whom."
 effect_established = true
 
 [[acts]]
+id = "oratio-pro-iudaeis-2008"
+line = "usus-antiquior"
+station_kind = "promulgated"
+kind = "liturgical-decree"
+date = "2008-02-04"
+authority = "Benedict XVI, through the Secretariat of State"
+instrument = "Note of the Secretariat of State on the new provisions of Pope Benedict XVI for the celebration of the Good Friday liturgy (4 February 2008)"
+title = "Benedict XVI gives the Missal of 1962 a new prayer for the Jews"
+parents = ["summorum-pontificum-2007"]
+parent_kind = "act-states-it"
+parent_basis = "The note speaks of the Missal of 1962 as Summorum Pontificum of 7 July 2007 allows it, and changes one prayer in it."
+act_citation = "cited-externally"
+citation = "Secretariat of State, Note, 4 February 2008, on the Holy See's site: https://www.vatican.va/roman_curia/secretariat_state/2008/documents/rc_seg-st_20080204_nota-missale-romanum_en.html"
+attested_in = []
+read_from = "not-read"
+locus = "The whole note was read as a web page of the Holy See, not on a page image; recorded in roman.json (roman-stages-good-friday-2008-change)."
+effect = "The Good Friday prayer for the Jews in the Missal of 1962 is replaced. The Missal of 1970 keeps its own prayer."
+effect_established = true
+
+[[acts]]
 id = "universae-ecclesiae-2011"
 line = "usus-antiquior"
 station_kind = "promulgated"
@@ -989,9 +1009,9 @@ date = "2011-04-30"
 authority = "Pontifical Commission Ecclesia Dei, with the approval of Benedict XVI"
 instrument = "Instruction Universae Ecclesiae"
 title = "Norms are given for applying Summorum Pontificum"
-parents = ["summorum-pontificum-2007"]
-parent_kind = "act-states-it"
-parent_basis = "The instruction's own title and subject are the application of the motu proprio Summorum Pontificum of 7 July 2007."
+parents = ["oratio-pro-iudaeis-2008"]
+parent_kind = "line-order"
+parent_basis = "The instruction's own title and subject are the application of the motu proprio Summorum Pontificum of 7 July 2007. The new prayer of 4 February 2008 came between the two."
 act_citation = "cited-externally"
 citation = "Pontifical Commission Ecclesia Dei, Universae Ecclesiae, 30 April 2011, in Acta Apostolicae Sedis 103 (2011) 413-420; registered as work.holy-see.universae-ecclesiae."
 attested_in = []
@@ -5202,6 +5222,105 @@ withheld = "words added by the Holy Week Order of 1955, described in the note; n
 note = "The prayer stays, and is now the only prayer of the blessing. The older books bless “palms or olive branches”; the new Order adds “or of other trees”."
 basis = "benziger-iuxta-typicam-1962, p. 134, text layer, against pustet-1862, p. 134."
 
+[[departures]]
+act = "variationes-hebdomadae-sanctae-1965"
+kind = "replaced"
+unit = "parasceve.orationes.titulus-pro-conversione"
+incipit = ""
+text = ""
+withheld = "new wording of 1965, described in the note; no rights basis for printing its words is recorded"
+note = "The heading no longer speaks of conversion; it names only the Jews."
+basis = """
+The old and the new prayer stand in English in a report of the Jewish Telegraphic
+Agency of 1965; D. Mielnik, Poznanskie Studia Teologiczne 39 (2021), p. 87, tells
+of the same change. The Latin of 1965 was not compared
+(roman-stages-recast-good-friday-1965).
+"""
+
+[[departures]]
+act = "variationes-hebdomadae-sanctae-1965"
+kind = "replaced"
+unit = "parasceve.orationes.pro-iudaeis-invitatorium"
+incipit = ""
+text = ""
+withheld = "new wording of 1965, described in the note; no rights basis for printing its words is recorded"
+note = "The invitation no longer speaks of a veil over their hearts. It asks God to let his face shine on them, so that they too may recognise the Redeemer of all."
+basis = """
+The old and the new prayer stand in English in a report of the Jewish Telegraphic
+Agency of 1965; D. Mielnik, Poznanskie Studia Teologiczne 39 (2021), p. 87, tells
+of the same change. The Latin of 1965 was not compared
+(roman-stages-recast-good-friday-1965).
+"""
+
+[[departures]]
+act = "variationes-hebdomadae-sanctae-1965"
+kind = "replaced"
+unit = "parasceve.orationes.pro-iudaeis-oratio"
+incipit = ""
+text = ""
+withheld = "new wording of 1965, described in the note; no rights basis for printing its words is recorded"
+note = "The prayer recalls the promises that God made to Abraham and his descendants. It no longer speaks of blindness and darkness."
+basis = """
+The old and the new prayer stand in English in a report of the Jewish Telegraphic
+Agency of 1965; D. Mielnik, Poznanskie Studia Teologiczne 39 (2021), p. 87, tells
+of the same change. The Latin of 1965 was not compared
+(roman-stages-recast-good-friday-1965).
+"""
+
+[[departures]]
+act = "celebrationis-eucharisticae-1970"
+kind = "replaced"
+unit = "parasceve.orationes.pro-iudaeis-invitatorium"
+incipit = ""
+text = ""
+withheld = "a text of the 1970 typical edition, which this project may read and may not publish"
+note = "Written anew for the Missal of 1970."
+basis = """
+M. Johnson (1996), pp. 61-62, marks the prayer of 1970 as newly written
+(sources-of-1970:where-the-prayers-of-1970-come-from).
+"""
+
+[[departures]]
+act = "celebrationis-eucharisticae-1970"
+kind = "replaced"
+unit = "parasceve.orationes.pro-iudaeis-oratio"
+incipit = ""
+text = ""
+withheld = "a text of the 1970 typical edition, which this project may read and may not publish"
+note = "Written anew for the Missal of 1970."
+basis = """
+M. Johnson (1996), pp. 61-62, marks the prayer of 1970 as newly written
+(sources-of-1970:where-the-prayers-of-1970-come-from).
+"""
+
+[[departures]]
+act = "oratio-pro-iudaeis-2008"
+kind = "replaced"
+unit = "parasceve.orationes.pro-iudaeis-invitatorium"
+incipit = ""
+text = ""
+withheld = "a text of the Holy See of 2008, which this project may read and may not publish"
+note = "The invitation asks God to enlighten their hearts so that they acknowledge Jesus Christ, the Saviour of all."
+basis = """
+The note of 4 February 2008 gives the new Latin text and orders it for every
+celebration of Good Friday with the Missal of 1962
+(roman-stages-good-friday-2008-change).
+"""
+
+[[departures]]
+act = "oratio-pro-iudaeis-2008"
+kind = "replaced"
+unit = "parasceve.orationes.pro-iudaeis-oratio"
+incipit = ""
+text = ""
+withheld = "a text of the Holy See of 2008, which this project may read and may not publish"
+note = "The prayer ends with the hope that all Israel may be saved."
+basis = """
+The note of 4 February 2008 gives the new Latin text and orders it for every
+celebration of Good Friday with the Missal of 1962
+(roman-stages-good-friday-2008-change).
+"""
+
 # --- Corrections to records already in this repository -----------------------
 
 [[corrections]]
@@ -6670,6 +6789,13 @@ amends = "Re-linked on 2026-12-08 through the 1951–1952 experimental Easter Vi
 parents = ["ordo-sabbati-sancti-1952"]
 parent_kind = "line-order"
 parent_basis = "Builds on the 1951–1952 experimental Easter Vigil restoration (which itself descends from editio-typica-1920) to extend Holy Week reform across Palm Sunday, Holy Thursday, Good Friday, and the Easter Vigil."
+
+[[acts]]
+id = "pro-iudaeis-1959"
+amends = "The base slice has no acts between 1955 and 1959. This slice carries the clarifications of 1956 and 1957 on the same line, so the change of 1959 follows them here."
+parents = ["ordinationes-hebdomadae-sanctae-1957"]
+parent_kind = "line-order"
+parent_basis = "Follows the Ordinationes of 1957 in time on the typica line. The letter of 1959 itself was not read, so what it says of the earlier acts is not known."
 
 [[acts]]
 id = "ambrosianum-mediolani-1475"
@@ -9335,15 +9461,15 @@ date = "1965-03-07"
 authority = "Sacred Congregation of Rites and Consilium"
 instrument = "Decree Variationes in Ordinem Hebdomadae sanctae inducendae (7 March 1965)"
 title = "1965 Holy Week variations revise Good Friday solemn prayers and rubrics"
-parents = ["inter-oecumenici-1964"]
-parent_kind = "act-states-it"
-parent_basis = "Implements postconciliar interim revisions to Holy Week parallel to the 1965 Order of Mass."
+parents = ["ordo-missae-1965"]
+parent_kind = "line-order"
+parent_basis = "The next act in date after the Order of Mass of 27 January 1965. It changes Holy Week and does not name that booklet."
 act_citation = "cited-externally"
 citation = "Variationes in Ordinem Hebdomadae sanctae inducendae (Vatican, decree 7 March 1965), inspected in roman.json (roman-stages-source-1965-holyweek)."
 attested_in = []
 read_from = "page-image"
 locus = "Variationes in Ordinem Hebdomadae sanctae inducendae (Vatican, 1965), inspected in roman.json."
-effect = "Recasts Good Friday Solemn Prayers (e.g. prayer for Christian unity) and Holy Week rubrics (documented in roman.json)."
+effect = "Three of the great prayers of Good Friday are written anew: for the unity of Christians, for the Jews, and for those who do not believe in Christ. Only the prayer for the Jews is followed word by word in this history."
 effect_established = true
 
 [[acts]]
@@ -9355,9 +9481,9 @@ date = "1967-05-04"
 authority = "Sacred Congregation of Rites and Consilium"
 instrument = "Second Instruction Tres abhinc annos (4 May 1967) and implementing Variationes (18 May 1967)"
 title = "Tres abhinc annos permits an audible Roman Canon and simplifies Mass gestures"
-parents = ["ordo-missae-1965"]
-parent_kind = "act-states-it"
-parent_basis = "Further revises the 1965 transitional Order of Mass; implementing Variationes in Ordinem Missae inducendae (18 May 1967, Notitiae 3 [1967] pp. 195-211) print synoptic 1965 vs. 1967 columns."
+parents = ["variationes-hebdomadae-sanctae-1965"]
+parent_kind = "line-order"
+parent_basis = "Further revises the Order of Mass of 1965; the decree on Holy Week of 7 March 1965 came between the two, so that its changes are carried on. The implementing Variationes in Ordinem Missae inducendae (18 May 1967, Notitiae 3 [1967] pp. 195-211) print synoptic 1965 vs. 1967 columns."
 act_citation = "cited-externally"
 citation = "Sacred Congregation of Rites and Consilium, Tres abhinc annos, 4 May 1967, in AAS 59 (1967), pp. 442-448 (registered edition volume-59-1967), and Variationes (18 May 1967) in Notitiae 3, no. 30 (1967), pp. 195-211 (inspected in roman.json)."
 attested_in = []

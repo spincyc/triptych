@@ -470,13 +470,13 @@ All seven of `recensions.md` §3 were exercised [verified]:
 
 | kind | count | hardest instance |
 | --- | ---: | --- |
-| `absent` | 20 | eight of twelve prophecies suppressed |
+| `absent` | 22 | eight of twelve prophecies suppressed |
 | `added` | 1 | the numbered titles over the solemn prayers |
 | `moved` | 3 | the Vigil from Saturday morning to midnight |
 | `renamed` | 5 | *Feria VI in Parasceve* → *in Passione et Morte Domini* |
-| `replaced` | 2 | Isaiah 4,1-6 → 4,2-6, verse 1 dropped |
+| `replaced` | 5 | Isaiah 4,1-6 → 4,2-6, verse 1 dropped |
 | `reslotted` | 8 | *Spiritum nobis* — the case this whole apparatus exists for |
-| `unrecorded` | 3 | the Good Friday prayer for the Jews |
+| `unrecorded` | 0, once 3 | the Good Friday prayer for the Jews, until its acts were found (§7.3) |
 
 **`reslotted` needed to be split from `replaced`.** The Isaiah lesson both moves
 and changes, and it is recorded as two rows because they are two different
@@ -654,7 +654,10 @@ established. On 2026-12-23 two studies settled it. The kneeling and the titles
 of the prayers came with the Holy Week of 1955; the two words went in 1959, at
 Rome for 27 March and for the whole Church by a letter of the Congregation of
 Rites in May. The rows now stand at `maxima-redemptionis-1955` and at the new act
-`pro-iudaeis-1959`, and each says what was not read. **A gap that is named can be
+`pro-iudaeis-1959`, and each says what was not read. In the wider file the prayer
+is followed on to the new wordings of 1965, 1970 and 2008, whose words are withheld.
+**An act with nothing after it changes no later book**: for a day the act of 1959
+stood loose beside the line of 1955–1962, and the book of 1962 kept `perfidis`. **A gap that is named can be
 filled; a guess would have put all three at the wrong act.**
 
 ### 7.4 The encoding the brief asked for cannot be derived from these scans
@@ -786,7 +789,7 @@ match what follows, because a report that quietly grows to fit a later finding
 stops being evidence of what was known when.
 
 The wider slice is `src/sources/inventories/latin-missal-acts-v1.toml`. It
-**extends** the Holy Week file rather than copying it, and brings the two to 218
+**extends** the Holy Week file rather than copying it, and brings the two to 219
 stations on twenty lines: the Tridentine acts that stand before Quo primum,
 the Roman line down to the emended reprint of 2008, the acts governing which
 missal may be used, the whole Order of Mass and Roman Canon as base units with
@@ -794,12 +797,12 @@ what each act changed in them, and the lines for the uses and the order rites.
 
 | | |
 | --- | --- |
-| stations | 218 — 151 promulgated, 67 printed |
+| stations | 219 — 152 promulgated, 67 printed |
 | lines | 20, with 25 roots |
-| edges | 193 — line-order 91, act-states-it 43, use-continuity 35, attributed 16, book-states-it 8 |
+| edges | 195 — line-order 95, act-states-it 41, use-continuity 35, attributed 16, book-states-it 8 |
 | witnesses | 133 |
 | base units | 123 — 39 of Holy Week and 84 of the Order of Mass and Canon |
-| departures | 165 — 44 of Holy Week and 121 of the Order of Mass and Canon |
+| departures | 174 — 44 of Holy Week and 130 of the later file |
 | repositories searched | Internet Archive, Bavarian State Library; Gallica unreachable |
 
 ## 11. The rule is amended, and the amendment is narrow
@@ -1093,9 +1096,9 @@ Rule 2 grammar fall out rather than be drawn: a fork is the one place a line
 touches another line's station, an interchange is a station two edges of one
 line arrive at — a documented reception, and `check` refuses one that cites
 nothing — and every other crossing on the plate is two lines that meet nowhere.
-`latin-missal` has 217 stations on 20 lines, 193 edges, 25 roots, 37 termini, two
+`latin-missal` has 219 stations on 20 lines, 195 edges, 25 roots, 35 termini, two
 forks, one interchange and one line that is a single station and nothing
-more. [verified 2026-12-23]
+more. [verified 2026-12-24]
 
 ### The one choice §9 said must be made explicitly
 

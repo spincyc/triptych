@@ -74,7 +74,7 @@ RECOGNISED_HASH_KEYS = {
   "history/history.js": sorted({key for keys in HISTORY_VIEW_HASH_KEYS.values() for key in keys}),
   # The four pages of the Mass share this file; `MassPagesAddressTest` says which page owns which key.
   "history/mass.js": [
-    "at", "books", "chain", "events", "from", "part", "prayer", "q", "rubrics", "spell", "step", "text", "to", "use",
+    "at", "books", "chain", "events", "family", "from", "part", "prayer", "q", "rite", "rubrics", "spell", "step", "story", "text", "theme", "to", "use",
   ],
   "law/law.js": ["act", "canon", "lang", "line", "par", "q", "station", "unit"],
   "liturgy/day.js": [

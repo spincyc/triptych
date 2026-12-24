@@ -122,7 +122,7 @@ The tables from 2.1 on are the audit of 2026-12-03 and are kept as it was taken.
 | Transitions with texts compared | 38 | 68 |
 | Declared gaps | 318 | 551 |
 | Relationships between rites | 92 | 287 |
-| Latin acts | 59 | 218 |
+| Latin acts | 59 | 219 |
 | Eastern acts | not counted | 235 |
 | Checked texts in the timeline | 47 | 71 |
 | Sentences that say what changed | 0 | 2,466 on 66 pages |
