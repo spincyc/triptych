@@ -5300,6 +5300,8 @@ window.Triptych = (function () {
         // The antecedent may be the source this project translated from.
         if (ours) return latin ? 'edited by Triptych from older printings' : 'Triptych study translation';
         return latin ? 'older printing' : 'older translation';
+      case 'historical-latin-projection': return 'older printing';
+      case 'original-study-translation': return 'Triptych study translation';
       case 'study-translation': return ours ? 'Triptych study translation' : 'study translation';
       case 'bible-reconstruction': return 'from the Bible';
       case 'derived-name-execution': return 'older translation, with the name supplied';
