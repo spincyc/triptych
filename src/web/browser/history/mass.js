@@ -1131,7 +1131,7 @@ window.MassPages = (function () {
           return linked(links.texts, 'text', function (one) { return one.books.map(function (book) { return book.label; }).join(', '); });
         }],
         ['Which old books belong together', links.families, function () {
-          return linked(links.families, 'family', function (one) { return one.books.length + ' books, ' + one.places.length + ' words'; });
+          return linked(links.families, 'family', function (one) { return one.books.length + ' books, ' + one.places.length + (one.kind === 'customs' ? ' customs' : ' words'); });
         }],
         ['By page and part', placed, function () {
           return E('ul', { class: 'mass-lines' }, placed.map(function (one) {
@@ -1229,10 +1229,13 @@ window.MassPages = (function () {
     function relatives(family) {
       const same = function (book) { return book.cells.filter(function (cell) { return cell === 1; }).length; };
       const read = function (book) { return book.cells.filter(function (cell) { return cell !== null; }).length; };
-      const said = function (place, cell) { return cell === null ? 'cannot be read here' : (cell ? place.rome : place.other) || 'nothing at this place'; };
+      // A table of customs is told in plain English; a table of words gives the Latin of the books.
+      const customs = family.kind === 'customs', blank = customs ? 'not found in this book' : 'cannot be read here';
+      const said = function (place, cell) { return cell === null ? blank : (cell ? place.rome : place.other) || 'nothing at this place'; };
+      const quoted = function (words) { return !words ? 'nothing' : customs ? words : E('i', { lang: 'la' }, words); };
       heading(family.title, family.one_sentence);
-      put([back(), E('div', { class: 'mass-scroll', tabindex: '0', role: 'region', 'aria-label': 'The words of each book' }, E('table', { class: 'mass-family' },
-        E('caption', {}, mark('same'), 'As in ' + family.base + '. ', mark('other'), 'Another wording. A blank: the place cannot be read in this copy.'),
+      put([back(), E('div', { class: 'mass-scroll', tabindex: '0', role: 'region', 'aria-label': customs ? 'The customs of each book' : 'The words of each book' }, E('table', { class: 'mass-family' },
+        E('caption', {}, mark('same'), 'As in ' + family.base + '. ', mark('other'), customs ? 'Another custom. A blank: the book has no such place, says nothing about it, or lacks the page.' : 'Another wording. A blank: the place cannot be read in this copy.'),
         E('thead', {}, E('tr', {}, E('th', { scope: 'col' }, 'Book'), family.places.map(function (place, n) {
           return E('th', { scope: 'col' }, E('abbr', { title: place.where + ': ' + place.english }, String(n + 1)));
         }), E('th', { scope: 'col' }, 'As ' + family.base))),
@@ -1242,9 +1245,9 @@ window.MassPages = (function () {
             return E('td', { title: words }, cell === null ? null : mark(cell ? 'same' : 'other'), E('span', { class: 'visually-hidden' }, words));
           }), E('td', { class: 'mass-count' }, same(book) + ' of ' + read(book)));
         })))),
-      E('h2', {}, 'The words'), E('ol', { class: 'mass-places' }, family.places.map(function (place) {
+      E('h2', {}, customs ? 'The customs' : 'The words'), E('ol', { class: 'mass-places' }, family.places.map(function (place) {
         return E('li', {}, E('span', { class: 'mass-quiet' }, place.where + ': '), place.english + '. ', E('br'),
-          mark('same'), place.rome ? E('i', { lang: 'la' }, place.rome) : 'nothing', ' ', mark('other'), place.other ? E('i', { lang: 'la' }, place.other) : 'nothing');
+          mark('same'), quoted(place.rome), ' ', mark('other'), quoted(place.other));
       })),
       family.note ? E('p', {}, family.note) : null,
       E('p', { class: 'mass-limit' }, E('b', {}, 'How sure this is. '), sentence(family.certainty)),

@@ -1505,11 +1505,27 @@
       "evidence_level": "scholarly-description",
       "summary": "This early Dominican missal printed at Venice follows Humbert's master copy of the 13th century in the same Order. From which copy it was set is not known.",
       "components": [
-        "propers",
+        "calendar",
         "lectionary",
-        "calendar"
+        "ordinary",
+        "propers"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The words of the confession in the thirteenth-century copies were not compared here.",
+          "after": "The confession names thought, speech, deed and omission.",
+          "locus_before": "Not compared.",
+          "locus_after": "Order of Mass unit praeparatio/confiteor; f. 106r col. 2; leaf n238; page file p. 2; reading lines 5-6.",
+          "evidence": [
+            {
+              "source_id": "western-uses-orders-2026-11:src-op-1484-archive",
+              "locus": "Order of Mass unit praeparatio/confiteor; f. 106r col. 2; leaf n238; page file p. 2; reading lines 5-6.",
+              "claim": "“peccavi nimis cogitatione locutione opere et omissione: mea culpa”."
+            }
+          ]
+        }
+      ],
       "evidence": [
         {
           "source_id": "western-uses-orders-2026-11:src-ocarroll1979",

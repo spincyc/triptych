@@ -1415,10 +1415,12 @@
       "end_year": 1400,
       "date_kind": "attestation",
       "status": "documented",
-      "scope": "Selected calendar and Mass proper features in Henderson’s University College manuscript.",
+      "scope": "Selected calendar and Mass proper features in Henderson’s University College manuscript, and the directions of its Order of Mass as Henderson prints them beside the book of 1502.",
       "components": [
         "calendar",
-        "propers"
+        "ordinary",
+        "propers",
+        "rubrics"
       ],
       "witness_ids": [
         "western:hereford-whitchurch-university-college"
@@ -3889,6 +3891,566 @@
         }
       ],
       "limitations": "The text of the decrees of the synod of Nagyszombat of 1629/1630 has not been read yet.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "latin-uses:consuetudinary-to-crawford-order",
+      "from_stage": "england-north:consuetudinary",
+      "to_stage": "latin-uses:sarum-crawford",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The customs of Salisbury tell what priest and ministers do; the Crawford manuscript of the middle of the thirteenth century is the oldest book used here that gives the prayers.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "No older text of this part was compared.",
+          "after": "Before he goes up to the altar the priest kisses deacon and subdeacon.",
+          "locus_before": "Not described in the older source.",
+          "locus_after": "p. 217",
+          "evidence": [
+            {
+              "source_id": "latin-uses:legg1916",
+              "locus": "p. 217",
+              "claim": "“Deinde osculetur diaconum et subdiaconum dicens. Habete pacis osculum ut apti sitis sacrosancti altaris domini ministerio.”"
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "No older text of this part was compared.",
+          "after": "The people answer “Orate fratres” in a low voice.",
+          "locus_before": "Not described in the older source.",
+          "locus_after": "p. 219",
+          "evidence": [
+            {
+              "source_id": "latin-uses:legg1916",
+              "locus": "p. 219",
+              "claim": "“Responsio populi tacita uoce. Sancti spiritus gracia illuminet cor tuum et labia tua.”"
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "No older text of this part was compared.",
+          "after": "The host is lifted high so that all may see it; the chalice is lifted before the breast.",
+          "locus_before": "Not described in the older source.",
+          "locus_after": "p. 222",
+          "evidence": [
+            {
+              "source_id": "latin-uses:legg1916",
+              "locus": "p. 222",
+              "claim": "“Hic eleuet alcius corpus ut uideatur ab omnibus.” “Hic eleuet calicem contra pectus.”"
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "No older text of this part was compared.",
+          "after": "Hands stretched out like a cross after the consecration, crossed at “Supplices te rogamus”.",
+          "locus_before": "Not described in the older source.",
+          "locus_after": "p. 223",
+          "evidence": [
+            {
+              "source_id": "latin-uses:legg1916",
+              "locus": "p. 223",
+              "claim": "“extendat manus in modum crucis”; “Hic cancellatis manibus et corpore inclinato”."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "No older text of this part was compared.",
+          "after": "Words at the kiss of peace.",
+          "locus_before": "Not described in the older source.",
+          "locus_after": "p. 226",
+          "evidence": [
+            {
+              "source_id": "latin-uses:legg1916",
+              "locus": "p. 226",
+              "claim": "“Habete uinculum caritatis et pacis ut apti sitis sacrosanctis misteriis.”"
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "No older text of this part was compared.",
+          "after": "Greetings to the Body and the Blood before they are received.",
+          "locus_before": "Not described in the older source.",
+          "locus_after": "pp. 227–228",
+          "evidence": [
+            {
+              "source_id": "latin-uses:legg1916",
+              "locus": "pp. 227–228",
+              "claim": "“Quidam dicunt ad percepcionem corporis: hanc oracionem. Aue ineternum sanctissima caro.” “Ad sanguinem percipiendum: oracio. Aue ineternum celestis potus.”"
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "No older text of this part was compared.",
+          "after": "A prayer to Mary while fingers and chalice are washed.",
+          "locus_before": "Not described in the older source.",
+          "locus_after": "p. 228",
+          "evidence": [
+            {
+              "source_id": "latin-uses:legg1916",
+              "locus": "p. 228",
+              "claim": "“Benedicta a filio tuo domina quia per te fructum uite communicauimus.”"
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "No older text of this part was compared.",
+          "after": "Thanks after Mass with the song of the three young men, Psalm 150 and the song of Simeon.",
+          "locus_before": "Not described in the older source.",
+          "locus_after": "p. 230",
+          "evidence": [
+            {
+              "source_id": "latin-uses:legg1916",
+              "locus": "p. 230",
+              "claim": "“Trium puerorum. Ps. Benedicite sacerdotes. Ps. Laudate dominum in sanctis eius. Ps. Nunc dimittis.” Two other manuscripts leave this out."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "latin-uses:legg1916",
+          "locus": "p. 217",
+          "claim": "“Deinde osculetur diaconum et subdiaconum dicens. Habete pacis osculum ut apti sitis sacrosancti altaris domini ministerio.”"
+        },
+        {
+          "source_id": "latin-uses:legg1916",
+          "locus": "p. 219",
+          "claim": "“Responsio populi tacita uoce. Sancti spiritus gracia illuminet cor tuum et labia tua.”"
+        },
+        {
+          "source_id": "latin-uses:legg1916",
+          "locus": "p. 222",
+          "claim": "“Hic eleuet alcius corpus ut uideatur ab omnibus.” “Hic eleuet calicem contra pectus.”"
+        },
+        {
+          "source_id": "latin-uses:legg1916",
+          "locus": "p. 223",
+          "claim": "“extendat manus in modum crucis”; “Hic cancellatis manibus et corpore inclinato”."
+        },
+        {
+          "source_id": "latin-uses:legg1916",
+          "locus": "p. 226",
+          "claim": "“Habete uinculum caritatis et pacis ut apti sitis sacrosanctis misteriis.”"
+        },
+        {
+          "source_id": "latin-uses:legg1916",
+          "locus": "pp. 227–228",
+          "claim": "“Quidam dicunt ad percepcionem corporis: hanc oracionem. Aue ineternum sanctissima caro.” “Ad sanguinem percipiendum: oracio. Aue ineternum celestis potus.”"
+        },
+        {
+          "source_id": "latin-uses:legg1916",
+          "locus": "p. 228",
+          "claim": "“Benedicta a filio tuo domina quia per te fructum uite communicauimus.”"
+        },
+        {
+          "source_id": "latin-uses:legg1916",
+          "locus": "p. 230",
+          "claim": "“Trium puerorum. Ps. Benedicite sacerdotes. Ps. Laudate dominum in sanctis eius. Ps. Nunc dimittis.” Two other manuscripts leave this out."
+        }
+      ],
+      "limitations": "What is first seen here can be older. Legg prints the manuscript with the readings of three others, which differ in places.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "latin-uses:york-mss-to-printed-order",
+      "from_stage": "latin-uses:york-medieval-mss",
+      "to_stage": "latin-uses:york-printed-sequence",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The Order of Mass of York as the printed books have it, beside the manuscripts that Henderson prints with them.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "No older text of this part was compared.",
+          "after": "A short confession that names four ways of sinning.",
+          "locus_before": "Not described in the older source.",
+          "locus_after": "p. 165",
+          "evidence": [
+            {
+              "source_id": "latin-uses:henderson-york1874",
+              "locus": "p. 165",
+              "claim": "“peccavi nimis corde, ore, opere, omissione, mea culpa”."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "No older text of this part was compared.",
+          "after": "The hands are washed before the host is laid down and again after the chalice.",
+          "locus_before": "Not described in the older source.",
+          "locus_after": "p. 171",
+          "evidence": [
+            {
+              "source_id": "latin-uses:henderson-york1874",
+              "locus": "p. 171",
+              "claim": "“Postea lavet manus, et componat Hostiam super corporales pannos”; “Iterum lavet manus”."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "No older text of this part was compared.",
+          "after": "The priest asks brothers and sisters for their prayer; the choir answers with a psalm.",
+          "locus_before": "Not described in the older source.",
+          "locus_after": "p. 171",
+          "evidence": [
+            {
+              "source_id": "latin-uses:henderson-york1874",
+              "locus": "p. 171",
+              "claim": "“Orate, fratres et sorores, pro me peccatore”; “Chorus secrete respondeat. Exaudiat te Dominus in die tribulationis”."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "York manuscripts: the priest lifts or stretches out his arms like a cross after the consecration.",
+          "after": "The printed books have no such direction.",
+          "locus_before": "pp. 186–187",
+          "locus_after": "pp. 186–187",
+          "evidence": [
+            {
+              "source_id": "latin-uses:henderson-york1874",
+              "locus": "pp. 186–187",
+              "claim": "Manuscript D: “elevet brachia in modum crucis”; the breviary: “Hic Sacerdos elevet brachia ad modum crucis”; in manuscript B the edge of the page is cut off in the scan. The column of the printed books has no direction here."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "No older text of this part was compared.",
+          "after": "Words at the kiss of peace.",
+          "locus_before": "Not described in the older source.",
+          "locus_after": "p. 198",
+          "evidence": [
+            {
+              "source_id": "latin-uses:henderson-york1874",
+              "locus": "p. 198",
+              "claim": "“Habete vinculum pacis et caritatis, ut apti sitis sacrosanctis mysteriis Dei.”"
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "York, a breviary of the fourteenth century: greetings to the Body and the Blood before they are received.",
+          "after": "The printed books do not have them.",
+          "locus_before": "pp. 200–201",
+          "locus_after": "pp. 200–201",
+          "evidence": [
+            {
+              "source_id": "latin-uses:henderson-york1874",
+              "locus": "pp. 200–201",
+              "claim": "The breviary: “Sacerdos dicat hoc ante perceptionem Corporis: Ave in æternum, Sanctissima caro”. The column of the printed books does not have it."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "No older text of this part was compared.",
+          "after": "Thanks after Mass with the song of the three young men.",
+          "locus_before": "Not described in the older source.",
+          "locus_after": "p. 206",
+          "evidence": [
+            {
+              "source_id": "latin-uses:henderson-york1874",
+              "locus": "p. 206",
+              "claim": "“Trium puerorum cantemus hymnum”, in the manuscripts and in the printed books."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "No older text of this part was compared.",
+          "after": "On weekdays a psalm and a prayer for the Holy Land follow the Our Father.",
+          "locus_before": "Not described in the older source.",
+          "locus_after": "p. 206",
+          "evidence": [
+            {
+              "source_id": "latin-uses:henderson-york1874",
+              "locus": "p. 206",
+              "claim": "“post Pater noster dicantur Psalmi sequentes. Deus venerunt gentes”; “ut terram quam Unigenitus Filius tuus … proprio sanguine consecravit, de manibus inimicorum crucis Christi eripiens, restituas cultui Christiano”."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "latin-uses:henderson-york1874",
+          "locus": "p. 165",
+          "claim": "“peccavi nimis corde, ore, opere, omissione, mea culpa”."
+        },
+        {
+          "source_id": "latin-uses:henderson-york1874",
+          "locus": "p. 171",
+          "claim": "“Postea lavet manus, et componat Hostiam super corporales pannos”; “Iterum lavet manus”."
+        },
+        {
+          "source_id": "latin-uses:henderson-york1874",
+          "locus": "p. 171",
+          "claim": "“Orate, fratres et sorores, pro me peccatore”; “Chorus secrete respondeat. Exaudiat te Dominus in die tribulationis”."
+        },
+        {
+          "source_id": "latin-uses:henderson-york1874",
+          "locus": "pp. 186–187",
+          "claim": "Manuscript D: “elevet brachia in modum crucis”; the breviary: “Hic Sacerdos elevet brachia ad modum crucis”; in manuscript B the edge of the page is cut off in the scan. The column of the printed books has no direction here."
+        },
+        {
+          "source_id": "latin-uses:henderson-york1874",
+          "locus": "p. 198",
+          "claim": "“Habete vinculum pacis et caritatis, ut apti sitis sacrosanctis mysteriis Dei.”"
+        },
+        {
+          "source_id": "latin-uses:henderson-york1874",
+          "locus": "pp. 200–201",
+          "claim": "The breviary: “Sacerdos dicat hoc ante perceptionem Corporis: Ave in æternum, Sanctissima caro”. The column of the printed books does not have it."
+        },
+        {
+          "source_id": "latin-uses:henderson-york1874",
+          "locus": "p. 206",
+          "claim": "“Trium puerorum cantemus hymnum”, in the manuscripts and in the printed books."
+        },
+        {
+          "source_id": "latin-uses:henderson-york1874",
+          "locus": "p. 206",
+          "claim": "“post Pater noster dicantur Psalmi sequentes. Deus venerunt gentes”; “ut terram quam Unigenitus Filius tuus … proprio sanguine consecravit, de manibus inimicorum crucis Christi eripiens, restituas cultui Christiano”."
+        }
+      ],
+      "limitations": "Henderson does not say which printing has each word. The manuscripts differ from one another, and none is shown to be the source of the prints.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "latin-uses:hereford-whitchurch-to-1502-order",
+      "from_stage": "latin-uses:hereford-whitchurch",
+      "to_stage": "latin-uses:hereford-1502",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The Order of Mass in the one printed Missal of Hereford.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "No older text of this part was compared.",
+          "after": "Lines about Mary in the Gloria.",
+          "locus_before": "Not described in the older source.",
+          "locus_after": "pp. 115–116",
+          "evidence": [
+            {
+              "source_id": "latin-uses:henderson-hereford1874",
+              "locus": "pp. 115–116",
+              "claim": "“Hic cantus sequens dicitur in Festis, et in Commemorationibus beatæ Mariæ”; “Primogenitus Mariæ virginis matris”; “Ad Mariæ gloriam”."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "No older text of this part was compared.",
+          "after": "The water is blessed with words about the side of Christ; bread and chalice are offered with one prayer.",
+          "locus_before": "Not described in the older source.",
+          "locus_after": "p. 117",
+          "evidence": [
+            {
+              "source_id": "latin-uses:henderson-hereford1874",
+              "locus": "p. 117",
+              "claim": "“Ab ipso sis benedicta, de cujus latere exivit sanguis et aqua”; “Suscipe, Sancta Trinitas, hanc oblationem”."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "No older text of this part was compared.",
+          "after": "“Veni Creator” on the way to wash the hands, then a prayer to the Holy Spirit.",
+          "locus_before": "Not described in the older source.",
+          "locus_after": "p. 118",
+          "evidence": [
+            {
+              "source_id": "latin-uses:henderson-hereford1874",
+              "locus": "p. 118",
+              "claim": "“in eundo dicat totum hymnum, Veni, Creator”; “Ure igni Sancti Spiritus renes nostros et cor nostrum, Domine”."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "No older text of this part was compared.",
+          "after": "A prayer before the crucifix after the Sanctus.",
+          "locus_before": "Not described in the older source.",
+          "locus_after": "p. 137",
+          "evidence": [
+            {
+              "source_id": "latin-uses:henderson-hereford1874",
+              "locus": "p. 137",
+              "claim": "“Postea Sacerdos adorans Crucifixum, dicat: Adoramus te, Christe, et benedicimus tibi”."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "No older text of this part was compared.",
+          "after": "The words of Christ in one breath; the host is shown, not for long, and not kissed.",
+          "locus_before": "Not described in the older source.",
+          "locus_after": "p. 128",
+          "evidence": [
+            {
+              "source_id": "latin-uses:henderson-hereford1874",
+              "locus": "p. 128",
+              "claim": "“tam sub uno spiritu quam sub una prolatione”; “ut videatur ab omnibus: nec nimis diu teneat elevatum”; “Nec aliquo modo Corpus Christi osculetur”."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "No older text of this part was compared.",
+          "after": "Arms like the crucified after the consecration, crossed at “Supplices te rogamus”.",
+          "locus_before": "Not described in the older source.",
+          "locus_after": "p. 129",
+          "evidence": [
+            {
+              "source_id": "latin-uses:henderson-hereford1874",
+              "locus": "p. 129",
+              "claim": "“Tunc extendat brachia sua in modum crucifixi”; “Tunc cancellatis brachiis in modum crucis”."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "No older text of this part was compared.",
+          "after": "The paten touches both eyes and is kissed.",
+          "locus_before": "Not described in the older source.",
+          "locus_after": "p. 132",
+          "evidence": [
+            {
+              "source_id": "latin-uses:henderson-hereford1874",
+              "locus": "p. 132",
+              "claim": "“tangat ambos oculos suos cum ea, et osculetur eam”."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "No older text of this part was compared.",
+          "after": "Words at the kiss of peace.",
+          "locus_before": "Not described in the older source.",
+          "locus_after": "p. 133",
+          "evidence": [
+            {
+              "source_id": "latin-uses:henderson-hereford1874",
+              "locus": "p. 133",
+              "claim": "“Habete vinculum caritatis et pacis, ut apti sitis sacrosanctis mysteriis Dei.”"
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "No older text of this part was compared.",
+          "after": "Psalms and prayers for the king, the people and peace before “Pax Domini”.",
+          "locus_before": "Not described in the older source.",
+          "locus_after": "p. 139",
+          "evidence": [
+            {
+              "source_id": "latin-uses:henderson-hereford1874",
+              "locus": "p. 139",
+              "claim": "“postquam Pater noster dixerit … antequam dicat Pax Domini, dicantur hi Psalmi”; “Domine, salvum fac regem”."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "No older text of this part was compared.",
+          "after": "The song of the three young men while the vestments are taken off or on the way back.",
+          "locus_before": "Not described in the older source.",
+          "locus_after": "p. 136",
+          "evidence": [
+            {
+              "source_id": "latin-uses:henderson-hereford1874",
+              "locus": "p. 136",
+              "claim": "“Dum deponit vestimenta sua, vel in eundo ab Altari … Trium puerorum cantemus hymnum”."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "latin-uses:henderson-hereford1874",
+          "locus": "pp. 115–116",
+          "claim": "“Hic cantus sequens dicitur in Festis, et in Commemorationibus beatæ Mariæ”; “Primogenitus Mariæ virginis matris”; “Ad Mariæ gloriam”."
+        },
+        {
+          "source_id": "latin-uses:henderson-hereford1874",
+          "locus": "p. 117",
+          "claim": "“Ab ipso sis benedicta, de cujus latere exivit sanguis et aqua”; “Suscipe, Sancta Trinitas, hanc oblationem”."
+        },
+        {
+          "source_id": "latin-uses:henderson-hereford1874",
+          "locus": "p. 118",
+          "claim": "“in eundo dicat totum hymnum, Veni, Creator”; “Ure igni Sancti Spiritus renes nostros et cor nostrum, Domine”."
+        },
+        {
+          "source_id": "latin-uses:henderson-hereford1874",
+          "locus": "p. 137",
+          "claim": "“Postea Sacerdos adorans Crucifixum, dicat: Adoramus te, Christe, et benedicimus tibi”."
+        },
+        {
+          "source_id": "latin-uses:henderson-hereford1874",
+          "locus": "p. 128",
+          "claim": "“tam sub uno spiritu quam sub una prolatione”; “ut videatur ab omnibus: nec nimis diu teneat elevatum”; “Nec aliquo modo Corpus Christi osculetur”."
+        },
+        {
+          "source_id": "latin-uses:henderson-hereford1874",
+          "locus": "p. 129",
+          "claim": "“Tunc extendat brachia sua in modum crucifixi”; “Tunc cancellatis brachiis in modum crucis”."
+        },
+        {
+          "source_id": "latin-uses:henderson-hereford1874",
+          "locus": "p. 132",
+          "claim": "“tangat ambos oculos suos cum ea, et osculetur eam”."
+        },
+        {
+          "source_id": "latin-uses:henderson-hereford1874",
+          "locus": "p. 133",
+          "claim": "“Habete vinculum caritatis et pacis, ut apti sitis sacrosanctis mysteriis Dei.”"
+        },
+        {
+          "source_id": "latin-uses:henderson-hereford1874",
+          "locus": "p. 139",
+          "claim": "“postquam Pater noster dixerit … antequam dicat Pax Domini, dicantur hi Psalmi”; “Domine, salvum fac regem”."
+        },
+        {
+          "source_id": "latin-uses:henderson-hereford1874",
+          "locus": "p. 136",
+          "claim": "“Dum deponit vestimenta sua, vel in eundo ab Altari … Trium puerorum cantemus hymnum”."
+        }
+      ],
+      "limitations": "A manuscript of Hereford has much of the same Order. Its beginning and some leaves are lost, so what is first seen here can be older.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,

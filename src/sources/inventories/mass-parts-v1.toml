@@ -339,6 +339,15 @@ change = 5
 
 [[changes]]
 use = "roman"
+part = "last"
+state = "first"
+says = "After the last Gospel, back in the sacristy, the priest prays the song of the three young men in the fire and Psalm 150."
+pin = "3980cb1369a8"
+transition = "roman-stages-1474-to-burchard-1502"
+change = 6
+
+[[changes]]
+use = "roman"
 part = "rubrics"
 state = "rubric"
 says = "The short directions of 1501 become long ones, and some are new."
@@ -13301,6 +13310,23 @@ pin = "2e64c1f43f88"
 transition = "orders-lyon:salamanca-to-1589"
 change = 0
 
+# ---- Dominican, 1484
+
+[[events]]
+use = "dominican"
+id = "1484"
+title = "An early Dominican Missal in print"
+stages = ["western-uses-orders-2026-11:dominican-1484-venice"]
+
+[[changes]]
+use = "dominican"
+part = "start"
+state = "first"
+says = "The priest’s confession names four ways of sinning: in thought, in speech, in deed, and by leaving good undone. The Roman confession of 1570 names only the first three."
+pin = "dfc6a00dac63"
+transition = "western-uses-orders-2026-11:dominican-1256-to-1484"
+change = 0
+
 # ============================================================================
 # Cistercian
 # ============================================================================
@@ -17426,7 +17452,7 @@ title = "England: Sarum, York, Hereford"
 called = "the Mass in medieval England"
 group = "Dioceses and countries"
 about = "The Mass in England before the break with Rome, and how it ended: the uses of Salisbury (Sarum), York and Hereford, and what Scotland and Ireland took from them."
-open = "1502.feasts"
+open = "1250.communion"
 traditions = ["sarum", "york", "hereford", "england-north:england-general", "england-north:scotland", "england-north:rouen-palm-sunday"]
 
 [[uses.parts]]
@@ -17455,9 +17481,19 @@ name = "Names in the Canon"
 group = "Eucharistic Prayer"
 
 [[uses.parts]]
+id = "peace"
+name = "Our Father and kiss of peace"
+group = "Communion"
+
+[[uses.parts]]
 id = "communion"
 name = "Communion"
 group = "Communion"
+
+[[uses.parts]]
+id = "closing"
+name = "After Mass"
+group = "The end"
 
 [[uses.parts]]
 id = "feasts"
@@ -18083,6 +18119,256 @@ says = "At the English college of Douai the new priests learn the Roman Mass of 
 pin = "00e059615a71"
 transition = "england-north:1559-to-douai"
 change = 0
+
+# ---- England, 1250
+
+[[events]]
+use = "england"
+id = "1250"
+title = "Salisbury: a Mass book with the priest’s prayers"
+stages = ["latin-uses:sarum-crawford"]
+
+[[changes]]
+use = "england"
+part = "opening"
+state = "first"
+says = "Before he goes up to the altar the priest kisses the deacon and the subdeacon. He says: “Have the kiss of peace, so that you may be fit to serve at the holy altar of the Lord.”"
+pin = "fc88fc7318cc"
+transition = "latin-uses:consuetudinary-to-crawford-order"
+change = 0
+
+[[changes]]
+use = "england"
+part = "offertory"
+state = "first"
+says = "When the priest asks for their prayers, the people answer in a low voice: “May the grace of the Holy Spirit light up your heart and your lips.”"
+pin = "66bf5a82309e"
+transition = "latin-uses:consuetudinary-to-crawford-order"
+change = 1
+
+[[changes]]
+use = "england"
+part = "canon"
+state = "first"
+says = "The priest lifts the host high so that all can see it. The book has no such direction for the cup, which he lifts only before his breast."
+pin = "02aa123d4b33"
+transition = "latin-uses:consuetudinary-to-crawford-order"
+change = 2
+
+[[changes]]
+use = "england"
+part = "canon"
+state = "first"
+says = "After the words of Christ the priest stretches out his hands like a cross. Later he bows with his hands crossed."
+pin = "32ca72f97441"
+transition = "latin-uses:consuetudinary-to-crawford-order"
+change = 3
+
+[[changes]]
+use = "england"
+part = "peace"
+state = "first"
+says = "The kiss of peace is given with the words: “Have the bond of love and peace, so that you may be fit for the most holy mysteries.”"
+pin = "6938ddedf40d"
+transition = "latin-uses:consuetudinary-to-crawford-order"
+change = 4
+
+[[changes]]
+use = "england"
+part = "communion"
+state = "first"
+says = "Some priests greet the Body of Christ before they receive it: “Hail for ever, most holy flesh.” A like greeting stands before the cup: “Hail for ever, drink of heaven.”"
+pin = "f723e01b3ac7"
+transition = "latin-uses:consuetudinary-to-crawford-order"
+change = 5
+
+[[changes]]
+use = "england"
+part = "communion"
+state = "first"
+says = "While he rinses his fingers and the cup, the priest turns to Mary: “Blessed are you by your Son, Lady, for through you we have shared the fruit of life.”"
+pin = "964dd8841b50"
+transition = "latin-uses:consuetudinary-to-crawford-order"
+change = 6
+
+[[changes]]
+use = "england"
+part = "closing"
+state = "first"
+says = "After Mass the priest prays the song of the three young men in the fire, Psalm 150 and the song of old Simeon. Two other manuscripts do not have this."
+pin = "9b95599f28ef"
+transition = "latin-uses:consuetudinary-to-crawford-order"
+change = 7
+
+# ---- England, york-prints
+
+[[events]]
+use = "england"
+id = "york-prints"
+title = "York: the printed Missals"
+stages = ["latin-uses:york-printed-sequence"]
+
+[[changes]]
+use = "england"
+part = "opening"
+state = "first"
+says = "The priest’s confession is short. It names Mary and all the saints, and four ways of sinning: with the heart, with the mouth, in deeds, and by leaving good undone."
+pin = "7a2015fd61c4"
+transition = "latin-uses:york-mss-to-printed-order"
+change = 0
+
+[[changes]]
+use = "england"
+part = "offertory"
+state = "first"
+says = "The priest washes his hands twice: before he lays the host on the altar cloths, and again after he has set down the cup."
+pin = "42ca26afadac"
+transition = "latin-uses:york-mss-to-printed-order"
+change = 1
+
+[[changes]]
+use = "england"
+part = "offertory"
+state = "first"
+says = "“Pray, brothers and sisters, for me, a sinner,” the priest says to the people. The choir answers quietly with a psalm: “May the Lord hear you in the day of trouble.”"
+pin = "241d50df0e50"
+transition = "latin-uses:york-mss-to-printed-order"
+change = 2
+
+[[changes]]
+use = "england"
+part = "canon"
+state = "rubric"
+says = "In York manuscripts the priest holds his arms like a cross after the words of Christ. The printed Missals give no such direction."
+pin = "a42d505c3682"
+transition = "latin-uses:york-mss-to-printed-order"
+change = 3
+
+[[changes]]
+use = "england"
+part = "peace"
+state = "first"
+says = "The kiss of peace is given with the words: “Have the bond of peace and love, so that you may be fit for the most holy mysteries of God.”"
+pin = "6938ddedf40d"
+transition = "latin-uses:york-mss-to-printed-order"
+change = 4
+
+[[changes]]
+use = "england"
+part = "communion"
+state = "rubric"
+says = "A York breviary of the 14th century has the priest greet the host before he receives it: “Hail for ever, most holy flesh.” The printed Missals do not have the greeting."
+pin = "15ac400fb3da"
+transition = "latin-uses:york-mss-to-printed-order"
+change = 5
+
+[[changes]]
+use = "england"
+part = "closing"
+state = "first"
+says = "After Mass the priest prays the song of the three young men in the fire, Psalm 150 and the song of old Simeon."
+pin = "376ec07fdc8e"
+transition = "latin-uses:york-mss-to-printed-order"
+change = 6
+
+[[changes]]
+use = "england"
+part = "peace"
+state = "first"
+says = "On most weekdays a psalm and a prayer follow the Our Father. They ask God to take the Holy Land out of the hands of the enemies of the cross."
+pin = "507ccd255568"
+transition = "latin-uses:york-mss-to-printed-order"
+change = 7
+
+[[changes]]
+use = "england"
+part = "opening"
+state = "first"
+says = "On feasts of Mary the Gloria has added lines about her, such as “firstborn of Mary, the virgin mother”."
+pin = "2babad6887b1"
+transition = "latin-uses:hereford-whitchurch-to-1502-order"
+change = 0
+
+[[changes]]
+use = "england"
+part = "offertory"
+state = "first"
+says = "Bread and cup are offered together with one prayer. The water is blessed with words about the blood and water that flowed from the side of Christ."
+pin = "dd3d1bdd4f6c"
+transition = "latin-uses:hereford-whitchurch-to-1502-order"
+change = 1
+
+[[changes]]
+use = "england"
+part = "offertory"
+state = "first"
+says = "On the way to wash his hands the priest says the hymn “Come, Creator Spirit”. Then he asks that the fire of the Holy Spirit may burn his heart clean."
+pin = "8e7f9db65204"
+transition = "latin-uses:hereford-whitchurch-to-1502-order"
+change = 2
+
+[[changes]]
+use = "england"
+part = "canon"
+state = "first"
+says = "Before the Canon the priest prays to Christ before the crucifix: “We adore you, O Christ, and we bless you.”"
+pin = "c7d24a52d25e"
+transition = "latin-uses:hereford-whitchurch-to-1502-order"
+change = 3
+
+[[changes]]
+use = "england"
+part = "canon"
+state = "first"
+says = "The words of Christ are to be said in one breath, without a pause. The host is lifted so that all can see it, but not for long. It may not be kissed."
+pin = "1279e725db3a"
+transition = "latin-uses:hereford-whitchurch-to-1502-order"
+change = 4
+
+[[changes]]
+use = "england"
+part = "canon"
+state = "first"
+says = "After the words of Christ the priest stretches out his arms like Christ on the cross. Later he bows with his arms crossed."
+pin = "d6bc1a188ad2"
+transition = "latin-uses:hereford-whitchurch-to-1502-order"
+change = 5
+
+[[changes]]
+use = "england"
+part = "peace"
+state = "first"
+says = "After the Our Father the priest touches both eyes with the paten, the plate for the host, and kisses it."
+pin = "329f5250c655"
+transition = "latin-uses:hereford-whitchurch-to-1502-order"
+change = 6
+
+[[changes]]
+use = "england"
+part = "peace"
+state = "first"
+says = "The kiss of peace is given with the words: “Have the bond of love and peace, so that you may be fit for the most holy mysteries of God.”"
+pin = "6938ddedf40d"
+transition = "latin-uses:hereford-whitchurch-to-1502-order"
+change = 7
+
+[[changes]]
+use = "england"
+part = "peace"
+state = "first"
+says = "In some Masses the priest and the choir add psalms and prayers for the king, the people and peace, just before the greeting “The peace of the Lord”."
+pin = "d6f62394a010"
+transition = "latin-uses:hereford-whitchurch-to-1502-order"
+change = 8
+
+[[changes]]
+use = "england"
+part = "closing"
+state = "first"
+says = "While he takes off his vestments or walks back from the altar, the priest prays the song of the three young men in the fire."
+pin = "9e9afbcdaed1"
+transition = "latin-uses:hereford-whitchurch-to-1502-order"
+change = 9
 
 # ============================================================================
 # Esztergom
@@ -25469,6 +25755,15 @@ says = "New saints and the changed borders of the dioceses make a larger part fo
 pin = "6c8474bd5a6d"
 transition = "central-europe-2026-12:to-poland-2009"
 change = 0
+
+[[changes]]
+use = "poland"
+part = "canon"
+state = "added"
+says = "After the words of Christ the priest at Kraków now stretches out his hands like a cross. The book of 1484 says only that he stretches them out."
+pin = "a59fef31b12e"
+transition = "western-collations-2026-12:krakow-1484-to-1532"
+change = 7
 
 # ============================================================================
 # Bohemia and Moravia
@@ -36105,7 +36400,7 @@ steps = [
 [[stories]]
 id = "bond-of-peace"
 title = "“Have the bond of peace”"
-one_sentence = "From the eleventh century the kiss of peace is given with the words “Have the bond of peace and love” at Monte Cassino and Minden, later at Aosta, Mainz, Troyes and Kraków; Kraków by 1532, Milan in 1582 and Salzburg in 1605 leave only “Peace be with you”, and Trier still has the old words in 1608."
+one_sentence = "From the eleventh century the kiss of peace is given with the words “Have the bond of peace and love” at Monte Cassino and Minden, later at Salisbury, York, Hereford, Aosta, Mainz, Troyes and Kraków; Kraków by 1532, Milan in 1582 and Salzburg in 1605 leave only “Peace be with you”, and Trier still has the old words in 1608."
 certainty = "The words were read in each book or in an edition of it. Other books have them too, for example the Premonstratensian Missal of 1578. Which church took them from which is not known."
 theme = "peace"
 steps = [
@@ -36122,12 +36417,15 @@ steps = [
   { at = "ambrosian/1582.peace" },
   { at = "salzburg/1605.peace" },
   { at = "trier/1608.peace" },
+  { at = "england/1250.peace" },
+  { at = "england/york-prints.peace", says = "The kiss of peace" },
+  { at = "england/1502.peace", says = "The kiss of peace" },
 ]
 
 [[stories]]
 id = "hail-most-holy-flesh"
 title = "“Hail for ever, most holy flesh”"
-one_sentence = "Before he receives, the priest greets the Body of Christ: in Sicily, at Mainz about 1250, at Augsburg, in Hungary, at Trier and in Portugal. The Roman prayers of 1570 have no such greeting, and Trier and Hungary gave it up for them."
+one_sentence = "Before he receives, the priest greets the Body of Christ: in Sicily, at Mainz and Salisbury about 1250, at Augsburg, in Hungary, at Trier and in Portugal. The Roman prayers of 1570 have no such greeting, and Trier and Hungary gave it up for them."
 certainty = "Each greeting was read in the book or in a study that prints it. The wording differs a little. That one book took it from another is not shown."
 theme = "communion"
 steps = [
@@ -36139,12 +36437,14 @@ steps = [
   { at = "iberia/evora.communion" },
   { at = "trier/1608.communion", says = "The three Roman prayers" },
   { at = "esztergom/1630.communion", says = "The priest’s greeting" },
+  { at = "england/1250.communion", says = "Some priests greet" },
+  { at = "england/york-prints.communion" },
 ]
 
 [[stories]]
 id = "arms-like-a-cross"
 title = "The priest’s arms, stretched out like a cross"
-one_sentence = "After the words of Christ, priests at Mainz, Augsburg, Cologne, Milan and in Hungary, and among the Dominicans and Premonstratensians, held out their arms like Christ on the cross; the Premonstratensians later thought it too strange for a public church."
+one_sentence = "After the words of Christ, priests at Mainz, Salisbury, Hereford, Augsburg, Cologne, Kraków, Milan and in Hungary, and among the Dominicans and Premonstratensians, held out their arms like Christ on the cross; the Premonstratensians later thought it too strange for a public church."
 certainty = "Each is a direction in a book of that church. No source read here says where it began."
 theme = "gestures"
 steps = [
@@ -36156,12 +36456,16 @@ steps = [
   { at = "cologne/1494.canon" },
   { at = "ambrosian/1582.canon" },
   { at = "premonstratensian/1949.rubrics", says = "A new rule book" },
+  { at = "england/1250.canon", says = "After the words" },
+  { at = "england/york-prints.canon" },
+  { at = "england/1502.canon", says = "After the words" },
+  { at = "poland/1532.canon", says = "After the words of Christ" },
 ]
 
 [[stories]]
 id = "song-of-three"
 title = "The song of the three young men in the fire"
-one_sentence = "In Spain and Gaul this song from the Book of Daniel belonged to the readings; from about 1030 books of Minden, Kraków and Trier give it to the bishop or priest for his way back from the altar."
+one_sentence = "In Spain and Gaul this song from the Book of Daniel belonged to the readings; from about 1030 books of Minden, Salisbury, York, Hereford, Kraków, Trier and Rome give it to the bishop or priest for the time after Mass."
 certainty = "Each place is read in a law, a letter or a book. The later use did not grow out of the older one as far as is known."
 theme = "songs"
 steps = [
@@ -36170,6 +36474,10 @@ steps = [
   { at = "germany/1030.after" },
   { at = "poland/1484.closing" },
   { at = "trier/1498.closing" },
+  { at = "england/1250.closing" },
+  { at = "england/york-prints.closing" },
+  { at = "england/1502.closing" },
+  { at = "roman/1502.last" },
 ]
 
 [[stories]]
@@ -36487,4 +36795,35 @@ steps = [
   { at = "missions/1677-seville.dawn" },
   { at = "missions/1680.dawn" },
   { at = "missions/1771.dawn" },
+]
+
+[[stories]]
+id = "good-left-undone"
+title = "Confessing the good left undone"
+one_sentence = "Dominican priests by 1484, the printed Missals of York and Italian Benedictines in 1580 confessed what they had left undone; the Roman confession named only thought, word and deed until 1969."
+certainty = "The words were read in each book, and the Roman confession in the Missals of 1570, 1604, 1635 and 1922. Three later Dominican Missals, of 1553, 1603 and 1604, keep the word. That the makers of the Mass of 1969 took it from one of these books is not shown by any source read here."
+theme = "opening"
+steps = [
+  { at = "dominican/1484.start" },
+  { at = "england/york-prints.opening" },
+  { at = "benedictine/1580.opening" },
+  { at = "benedictine/1765.opening" },
+  { at = "roman/1969.foot", says = "Priest and people say" },
+]
+
+[[stories]]
+id = "brothers-and-sisters"
+title = "“Pray, brothers and sisters”"
+one_sentence = "In many dioceses the priest asked “brothers and sisters” to pray for him before the great prayer; the Roman Missals of 1474 and 1570 have only “brothers”, and by 1608 Trier had dropped the sisters and printed the Roman answer."
+certainty = "The words were read in each book. Why some books name the sisters and others do not is not told by any source read here."
+theme = "gifts"
+steps = [
+  { at = "england/customary.offertory", says = "The priest turns" },
+  { at = "poland/1484.offertory", says = "When the cup" },
+  { at = "bohemia/1488.offertory" },
+  { at = "england/york-prints.offertory", says = "“Pray, brothers" },
+  { at = "north/1519.offertory", says = "Bread and chalice" },
+  { at = "france/1524.offertory", says = "The priest at Coutances" },
+  { at = "italy/1527.offering", says = "The priest turns" },
+  { at = "trier/1608.pray" },
 ]

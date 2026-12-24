@@ -2635,7 +2635,7 @@
       "one_sentence": "The Canon is almost the same in every old Latin Missal, but small words differ; two orders with a Mass of their own changed several of them to Rome’s wording, the Dominicans by 1603 and the Cistercians by 1657, and both went on praying for the king.",
       "certainty": "Each word was read in the text of each book as registered here, spelling set aside. The table shows which books agree. It does not show who copied whom, and no source read here gives the reason for the changes.",
       "what_would_change_our_mind": "A misreading in one of the texts, or older books of the same Church that already have the later wording.",
-      "note": "Rome’s own books were not always alike: that of 1570 still had “tibi reddunt”, and the one printed at Milan in 1474 lacked three of the later readings. Almost every other book says “our Lord God” where Rome’s say “our Lord”. The Cistercian chapters of 1601 and 1605 had asked for Roman forms, yet the Missal of 1606 still has six of the other readings; that of 1657 has only one, the prayer for the king.",
+      "note": "Rome’s own books were not always alike: that of 1570 still had “tibi reddunt”, and the one printed at Milan in 1474 lacked three of the later readings. Most books outside Rome say “our Lord God” where Rome’s say “our Lord”; Milan’s do not. The printed Missals of York and the Dominican Missal of 1484 agree in all eleven places, which shows likeness and not who copied whom. The Cistercian chapters of 1601 and 1605 had asked for Roman forms, yet the Missal of 1606 still has six of the other readings; that of 1657 has only one, the prayer for the king.",
       "base": "Rome 1604",
       "places": [
         {
@@ -2725,6 +2725,25 @@
           "text": "gregorian-wilson-1915-canon-missae"
         },
         {
+          "label": "Milan, Sacramentary of Biasca",
+          "when": "9th or 10th century",
+          "use": "ambrosian",
+          "cells": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            null,
+            1,
+            0
+          ],
+          "text": "ambrosian-biasca-ordo-missae"
+        },
+        {
           "label": "Gilbertine order, England",
           "when": "about 1200",
           "use": "gilbertine",
@@ -2742,6 +2761,25 @@
             0
           ],
           "text": "gilbertine-woolley-1921-canon-missae"
+        },
+        {
+          "label": "Salisbury (Sarum), a manuscript",
+          "when": "about 1250",
+          "use": "england",
+          "cells": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text": "sarum-crawford-ordo-missae"
         },
         {
           "label": "Mainz, first printed Canon",
@@ -2872,6 +2910,63 @@
             0
           ],
           "text": "tarazona-1500-canon-missae"
+        },
+        {
+          "label": "Hereford",
+          "when": "1502",
+          "use": "england",
+          "cells": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text": "hereford-1502-ordo-missae"
+        },
+        {
+          "label": "Burchard, Rome",
+          "when": "1502",
+          "use": "roman",
+          "cells": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          "text": "burchard-1502-ordo-missae"
+        },
+        {
+          "label": "York, printed books",
+          "when": "about 1509 to 1533",
+          "use": "england",
+          "cells": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "text": "york-printed-ordo-missae"
         },
         {
           "label": "Bremen",
@@ -3043,6 +3138,25 @@
           "text": "roman-1635-canon-missae"
         },
         {
+          "label": "Milan",
+          "when": "1640",
+          "use": "ambrosian",
+          "cells": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            null,
+            null,
+            null,
+            0
+          ],
+          "text": "ambrosian-1640-ordo-missae"
+        },
+        {
           "label": "Cistercian",
           "when": "1657",
           "use": "cistercian",
@@ -3060,6 +3174,262 @@
             1
           ],
           "text": "cistercian-1657-canon"
+        },
+        {
+          "label": "Milan",
+          "when": "1712",
+          "use": "ambrosian",
+          "cells": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            null,
+            1,
+            0
+          ],
+          "text": "ambrosian-1712-ordo-missae"
+        },
+        {
+          "label": "Milan",
+          "when": "1902",
+          "use": "ambrosian",
+          "cells": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            null,
+            1,
+            0
+          ],
+          "text": "ambrosian-1902-ordo-missae"
+        }
+      ]
+    },
+    {
+      "id": "family-order-customs",
+      "kind": "customs",
+      "title": "Six customs that tell the old Latin books apart",
+      "one_sentence": "Salisbury and Hereford had the same six customs; Kraków gave up some of its old ones between 1484 and 1532 and took over Roman ones, and Milan went a way of its own.",
+      "certainty": "Each custom was looked for in the whole Order of Mass of each book as registered here. That a book does not mention a custom does not prove that it was unknown there. The table shows which books agree, not who learned from whom.",
+      "what_would_change_our_mind": "Another book of the same Church that has the custom, or a place misread in one of the texts.",
+      "note": "In 1532 Kraków prints two orders for the gifts, the Roman one first; the table shows the Roman one. York’s manuscripts have the arms like a cross and one of them the prayer “fount and source”, but the printed books do not. The Dominican book of 1484 gives few directions; the Order’s book of 1256 has the arms like a cross.",
+      "base": "Rome 1570",
+      "places": [
+        {
+          "where": "Over the bread",
+          "rome": "“Receive, holy Father”",
+          "other": "another prayer",
+          "english": "the prayer with which the priest offers the bread"
+        },
+        {
+          "where": "Before the great prayer",
+          "rome": "“brothers”",
+          "other": "“brothers and sisters”",
+          "english": "whom the priest asks to pray for him"
+        },
+        {
+          "where": "After the words of Christ",
+          "rome": "no such direction",
+          "other": "arms stretched out like a cross",
+          "english": "how the priest holds his arms"
+        },
+        {
+          "where": "Kiss of peace",
+          "rome": "“Peace be with you”",
+          "other": "“Have the bond of peace and love”",
+          "english": "the words with which it is given"
+        },
+        {
+          "where": "Before Communion",
+          "rome": "no such prayer",
+          "other": "“God the Father, fount and source of all goodness”",
+          "english": "a prayer the priest says with the host in his hands"
+        },
+        {
+          "where": "After Mass",
+          "rome": "the song of the three young men",
+          "other": "not in the book",
+          "english": "the priest’s thanks"
+        }
+      ],
+      "books": [
+        {
+          "label": "Salisbury (Sarum), a manuscript",
+          "when": "about 1250",
+          "use": "england",
+          "cells": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "text": "sarum-crawford-ordo-missae"
+        },
+        {
+          "label": "Rome, printed at Milan",
+          "when": "1474",
+          "use": "roman",
+          "cells": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "text": "roman-1474-ordo-missae"
+        },
+        {
+          "label": "Dominican",
+          "when": "1484",
+          "use": "dominican",
+          "cells": [
+            0,
+            1,
+            null,
+            null,
+            1,
+            0
+          ],
+          "text": "dominican-1484-ordo-missae"
+        },
+        {
+          "label": "Kraków",
+          "when": "1484",
+          "use": "poland",
+          "cells": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          "text": "krakow-1484-ordo-missae"
+        },
+        {
+          "label": "Burchard, Rome",
+          "when": "1502",
+          "use": "roman",
+          "cells": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "text": "burchard-1502-ordo-missae"
+        },
+        {
+          "label": "Hereford",
+          "when": "1502",
+          "use": "england",
+          "cells": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "text": "hereford-1502-ordo-missae"
+        },
+        {
+          "label": "York, printed books",
+          "when": "about 1509 to 1533",
+          "use": "england",
+          "cells": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          "text": "york-printed-ordo-missae"
+        },
+        {
+          "label": "Kraków",
+          "when": "1532",
+          "use": "poland",
+          "cells": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "text": "krakow-1532-ordo-missae"
+        },
+        {
+          "label": "Rome",
+          "when": "1570",
+          "use": "roman",
+          "cells": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "text": "roman-1570-ordo-missae"
+        },
+        {
+          "label": "Milan",
+          "when": "1640",
+          "use": "ambrosian",
+          "cells": [
+            0,
+            null,
+            null,
+            1,
+            1,
+            0
+          ],
+          "text": "ambrosian-1640-ordo-missae"
+        },
+        {
+          "label": "Milan",
+          "when": "1712",
+          "use": "ambrosian",
+          "cells": [
+            0,
+            null,
+            0,
+            1,
+            1,
+            0
+          ],
+          "text": "ambrosian-1712-ordo-missae"
+        },
+        {
+          "label": "Milan",
+          "when": "1902",
+          "use": "ambrosian",
+          "cells": [
+            0,
+            null,
+            0,
+            1,
+            1,
+            0
+          ],
+          "text": "ambrosian-1902-ordo-missae"
         }
       ]
     }
