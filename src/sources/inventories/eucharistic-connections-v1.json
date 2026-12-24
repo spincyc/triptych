@@ -608,6 +608,17 @@
       ],
       "certainty": "The rule of 1744 is quoted in Latin by Zdeb; that the leave of 1864 extends it is said by Slavický.",
       "what_would_change_our_mind": "The words of the leave of 1864, if they named another rule."
+    },
+    {
+      "id": "spain-portugal-chain-all-souls",
+      "title": "From Aragon to the whole Church",
+      "one_sentence": "Two or three Masses on All Souls’ Day were a custom of Aragon; Spain and Portugal got three in 1748, and every priest in 1915.",
+      "links": [
+        "spain-portugal-aragon-to-1748",
+        "spain-portugal-1748-to-1915"
+      ],
+      "certainty": "The act of 1915 tells the whole story itself.",
+      "what_would_change_our_mind": "An older witness that shows the custom outside Aragon first."
     }
   ],
   "parallels": [
@@ -2389,6 +2400,86 @@
         }
       ],
       "note": "In Kraków “Habete vinculum” comes first; in Olomouc it comes last."
+    },
+    {
+      "id": "spain-portugal-par-offering",
+      "title": "Offering the bread and the cup in six Missals",
+      "relationship_ids": [
+        "spain-portugal-narbonne-seville",
+        "spain-portugal-tarragona-valencia"
+      ],
+      "witnesses": [
+        {
+          "key": "toledo",
+          "label": "Toledo, 1551",
+          "language": "la",
+          "locus": "f. 116r–v",
+          "source_id": "spain-portugal-toledo-1551-book",
+          "read_from": "page image"
+        },
+        {
+          "key": "seville",
+          "label": "Seville, 1565",
+          "language": "la",
+          "locus": "f. 167v",
+          "source_id": "spain-portugal-seville-1565-book",
+          "read_from": "transcription"
+        },
+        {
+          "key": "narbonne",
+          "label": "Narbonne, about 1500",
+          "language": "la",
+          "locus": "p. 298 of the scan",
+          "source_id": "spain-portugal-narbonne-1500-book",
+          "read_from": "transcription"
+        },
+        {
+          "key": "tarragona",
+          "label": "Tarragona, 1499",
+          "language": "la",
+          "locus": "p. 335 of the scan",
+          "source_id": "spain-portugal-tarragona-1499-book",
+          "read_from": "transcription"
+        },
+        {
+          "key": "valencia",
+          "label": "Valencia, 1492",
+          "language": "la",
+          "locus": "p. 250 of the scan",
+          "source_id": "spain-portugal-valencia-1492-book",
+          "read_from": "transcription"
+        },
+        {
+          "key": "roman",
+          "label": "Rome, 1570",
+          "language": "la",
+          "locus": "p. 346",
+          "source_id": "spain-portugal-roman-1570-book",
+          "read_from": "transcription"
+        }
+      ],
+      "rows": [
+        {
+          "text": {
+            "toledo": "Acceptabilis sit maiestati tuae omnipotens Deus haec nostra oblatio",
+            "seville": "Acceptabilis sit maiestati tuae omnipotens Deus haec oblatio",
+            "tarragona": "Grata sit tibi Domine haec oblatio",
+            "valencia": "Grata tibi sit Domine haec oblatio",
+            "roman": "Suscipe sancte Pater omnipotens aeterne Deus hanc immaculatam hostiam"
+          },
+          "english": "Over the bread. Toledo and Seville: “May this offering be acceptable to your majesty, almighty God.” Tarragona and Valencia: “May this offering be pleasing to you, Lord.” Rome: “Receive, holy Father, almighty eternal God, this spotless host.”"
+        },
+        {
+          "text": {
+            "toledo": "Offerimus tibi Domine Iesu Christi Filii tui calicem",
+            "seville": "Offerimus tibi Domine calicem Christi Filii tui",
+            "narbonne": "Offerimus tibi Domine Christi Filii tui calicem",
+            "tarragona": "Offerimus tibi Domine calicem salutaris",
+            "roman": "Offerimus tibi Domine calicem salutaris"
+          },
+          "english": "Over the cup. Toledo, Seville and Narbonne: “We offer you, Lord, the cup of Christ your Son.” Tarragona and Rome: “We offer you, Lord, the cup of salvation.”"
+        }
+      ]
     }
   ],
   "families": [

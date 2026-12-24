@@ -2882,6 +2882,86 @@ inspection_status = "inspected"
 inspection = "Page images read on 2026-12-23 by two readers: ff. 87r-88v (images 0181-0184), Offertory, prefaces and Sanctus; ff. 91r-96r (images 0189-0199), Canon and communion rite; f. 96v (image 0200), thanksgiving. The text is registered as krakow-1484-ordo-missae."
 checked_on = "2026-12-23"
 
+[[sources]]
+id = "spain-portugal-molitor-1901"
+title = "Raphael Molitor, Die nach-tridentinische Choral-Reform zu Rom, vol. I (Leipzig, 1901)"
+url = "https://archive.org/details/dienachtridentin00moli"
+inspection_status = "inspected"
+inspection = "Pages 14–18, 38–39, 263 and 285 were read in the text layer of the scan."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "spain-portugal-incruentum"
+title = "Benedict XV, Incruentum altaris, 10 August 1915"
+url = "https://www.vatican.va/content/benedict-xv/la/bulls/documents/hf_ben-xv_bulls_19150810_incruentum-altaris.html"
+inspection_status = "inspected"
+inspection = "The whole Latin text was read."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "spain-portugal-rubio-2022"
+title = "Juan Pablo Rubio Sadia, La incorporación del santoral hispano-mozárabe en la liturgia romana de Toledo (2022), pp. 249–285"
+url = "https://ddd.uab.cat/pub/caplli/2022/268786/carcismusmeccullit_a2022p249.pdf"
+inspection_status = "inspected"
+inspection = "Pages 249–254 and 267–268 were read."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "spain-portugal-narbonne-1500-book"
+title = "Missale Narbonense, about 1500 (USUARIUM 744)"
+url = "https://usuarium.elte.hu/book/744/view"
+inspection_status = "inspected"
+inspection = "The conspectus of the book was read: its rubrics and the opening words of its prayers, in the transcription of the USUARIUM project (licence CC BY-NC 4.0)."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "spain-portugal-seville-1565-book"
+title = "Missale Hispalense, 1565 (USUARIUM 57)"
+url = "https://usuarium.elte.hu/book/57/view"
+inspection_status = "inspected"
+inspection = "The conspectus of the book was read: its rubrics and the opening words of its prayers, in the transcription of the USUARIUM project (licence CC BY-NC 4.0)."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "spain-portugal-tarragona-1499-book"
+title = "Missale Tarraconense, 1499 (USUARIUM 59)"
+url = "https://usuarium.elte.hu/book/59/view"
+inspection_status = "inspected"
+inspection = "The conspectus of the book was read: its rubrics and the opening words of its prayers, in the transcription of the USUARIUM project (licence CC BY-NC 4.0)."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "spain-portugal-barcelona-1521-book"
+title = "Missale Barcinonense, 1521 (USUARIUM 811)"
+url = "https://usuarium.elte.hu/book/811/view"
+inspection_status = "inspected"
+inspection = "The conspectus of the book was read: its rubrics and the opening words of its prayers, in the transcription of the USUARIUM project (licence CC BY-NC 4.0)."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "spain-portugal-valencia-1492-book"
+title = "Missale Valentinum, 1492 (USUARIUM 62)"
+url = "https://usuarium.elte.hu/book/62/view"
+inspection_status = "inspected"
+inspection = "The conspectus of the book was read: its rubrics and the opening words of its prayers, in the transcription of the USUARIUM project (licence CC BY-NC 4.0)."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "spain-portugal-toledo-1551-book"
+title = "Missale mixtum secundum ordinem almae primatis Ecclesiae Toletanae (Lyon, title page 1551, colophon 1550)"
+url = "https://books.google.com/books?id=hrsbdnfW1NIC"
+inspection_status = "inspected"
+inspection = "Read on page images: folios 13v, 30v, 80r–81v, 114v–117v, 214v, 223r, 226v, 246r, 276v, 285r, 287v and the order of celebrating at the end of the book. The USUARIUM transcription (book 60) served as a guide."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "spain-portugal-roman-1570-book"
+title = "Missale Romanum, 1570 (USUARIUM 480)"
+url = "https://usuarium.elte.hu/book/480/view"
+inspection_status = "inspected"
+inspection = "The conspectus of the book was read: its rubrics and the opening words of its prayers, in the transcription of the USUARIUM project (licence CC BY-NC 4.0). For the saints’ days the transcription covers December and January only."
+checked_on = "2026-12-23"
+
 [[entities]]
 id = "pre-tridentine-roman-curial-tradition"
 kind = "textual-tradition"
@@ -4601,6 +4681,150 @@ basis = "Described by Földváry."
 limitations = "Known here only from his study."
 evidence = [
   { source_id = "rel-foldvary-2025", locus = "pp. 114–121" },
+]
+
+[[entities]]
+id = "spain-portugal-toledo-tones-1370"
+label = "The Toledo book of tones of 1370"
+kind = "textual-tradition"
+family = "historic-toledo-roman-use"
+scope = "Melodies for the priest’s sung prayers."
+basis = "The Missal of 1572 names it."
+limitations = "The manuscript was not found."
+evidence = [
+  { source_id = "spain-portugal-molitor-1901", locus = "p. 15, note" },
+]
+
+[[entities]]
+id = "spain-portugal-missal-for-spain-1572"
+label = "The Roman Missal for Spain, Antwerp 1572"
+kind = "textual-tradition"
+family = "Roman"
+scope = "The melodies in the Missal."
+basis = "Molitor’s description."
+limitations = "The Missal was not opened."
+evidence = [
+  { source_id = "spain-portugal-molitor-1901", locus = "pp. 15–16" },
+]
+
+[[entities]]
+id = "spain-portugal-all-souls-aragon"
+label = "Two or three Masses on All Souls’ Day in Aragon"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "2 November only."
+basis = "An act of 1915 tells of it."
+limitations = "Its beginning is not known."
+evidence = [
+  { source_id = "spain-portugal-incruentum", locus = "the part on the history" },
+]
+
+[[entities]]
+id = "spain-portugal-all-souls-1748"
+label = "Three Masses on All Souls’ Day in Spain and Portugal"
+kind = "textual-tradition"
+family = "Roman"
+scope = "2 November only."
+basis = "The grant of 26 August 1748."
+limitations = "The grant was read only in later sources."
+evidence = [
+  { source_id = "spain-portugal-incruentum", locus = "the part on Benedict XIV" },
+]
+
+[[entities]]
+id = "spain-portugal-all-souls-1915"
+label = "Three Masses on All Souls’ Day in the whole Church"
+kind = "textual-tradition"
+family = "Roman"
+scope = "2 November only."
+basis = "The act of 10 August 1915."
+limitations = "None for this point."
+evidence = [
+  { source_id = "spain-portugal-incruentum", locus = "rules I–III" },
+]
+
+[[entities]]
+id = "spain-portugal-french-books"
+label = "Mass books from the south of France"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The saints in the books."
+basis = "Rubio Sadia’s study."
+limitations = "A group of books, not one."
+evidence = [
+  { source_id = "spain-portugal-rubio-2022", locus = "p. 251" },
+]
+
+[[entities]]
+id = "spain-portugal-sahagun-book"
+label = "The Sahagún sacramentary"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The saints in the book."
+basis = "Rubio Sadia’s study."
+limitations = "The manuscript was not seen."
+evidence = [
+  { source_id = "spain-portugal-rubio-2022", locus = "p. 252" },
+]
+
+[[entities]]
+id = "spain-portugal-offering-narbonne"
+label = "The offering in the Narbonne Missal of about 1500"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The prayer over the cup."
+basis = "The opening words in the USUARIUM transcription."
+limitations = "Opening words only."
+evidence = [
+  { source_id = "spain-portugal-narbonne-1500-book", locus = "p. 298 of the scan" },
+]
+
+[[entities]]
+id = "spain-portugal-offering-seville"
+label = "The offering in the Seville Missal of 1565"
+kind = "textual-tradition"
+family = "historic-seville-use"
+scope = "The prayer over the cup."
+basis = "The opening words in the USUARIUM transcription."
+limitations = "Opening words only."
+evidence = [
+  { source_id = "spain-portugal-seville-1565-book", locus = "f. 167v" },
+]
+
+[[entities]]
+id = "spain-portugal-offering-tarragona"
+label = "The offering in the Tarragona Missal of 1499"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The prayers over host and gifts."
+basis = "The opening words in the USUARIUM transcription."
+limitations = "Opening words only."
+evidence = [
+  { source_id = "spain-portugal-tarragona-1499-book", locus = "pp. 335–336 of the scan" },
+]
+
+[[entities]]
+id = "spain-portugal-offering-barcelona"
+label = "The offering in the Barcelona Missal of 1521"
+kind = "textual-tradition"
+family = "historic-barcelona-use"
+scope = "The prayers over host and gifts."
+basis = "The opening words in the USUARIUM transcription."
+limitations = "Opening words only."
+evidence = [
+  { source_id = "spain-portugal-barcelona-1521-book", locus = "pp. 379–381 of the scan" },
+]
+
+[[entities]]
+id = "spain-portugal-offering-valencia"
+label = "The offering in the Valencia Missal of 1492"
+kind = "textual-tradition"
+family = "historic-valencia-use"
+scope = "The prayers over host and gifts."
+basis = "The opening words in the USUARIUM transcription."
+limitations = "Opening words only."
+evidence = [
+  { source_id = "spain-portugal-valencia-1492-book", locus = "pp. 250–251 of the scan" },
 ]
 
 [[relationships]]
@@ -7742,6 +7966,128 @@ basis = "Földváry argues that early Hungarian customs had a part in the making
 limitations = "This is the view of one scholar of 2025. The shared verse alone does not show which country had it first."
 evidence = [
   { source_id = "rel-foldvary-2025", locus = "pp. 114–121" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "spain-portugal-tones-to-missal"
+kind = "borrowing"
+label = "The Missal for Spain takes its melodies from a Toledo book"
+from = "eucharistic-books:entity:spain-portugal-toledo-tones-1370"
+to = "eucharistic-books:entity:spain-portugal-missal-for-spain-1572"
+certainty = "sourced"
+scope = "The priest’s sung prayers."
+basis = "The Missal itself says so."
+limitations = "Neither the Missal nor the older book was opened."
+evidence = [
+  { source_id = "spain-portugal-molitor-1901", locus = "p. 15, note" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "spain-portugal-aragon-to-1748"
+kind = "reception"
+label = "A custom of Aragon is given to Spain and Portugal"
+from = "eucharistic-books:entity:spain-portugal-all-souls-aragon"
+to = "eucharistic-books:entity:spain-portugal-all-souls-1748"
+certainty = "sourced"
+scope = "Masses on 2 November."
+basis = "Benedict XV tells the history in his act of 1915."
+limitations = "A look back after 167 years."
+evidence = [
+  { source_id = "spain-portugal-incruentum", locus = "the parts on the history and on Benedict XIV" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "spain-portugal-1748-to-1915"
+kind = "reception"
+label = "The custom of Spain and Portugal is given to all"
+from = "eucharistic-books:entity:spain-portugal-all-souls-1748"
+to = "eucharistic-books:entity:spain-portugal-all-souls-1915"
+certainty = "sourced"
+scope = "Masses on 2 November."
+basis = "The act of 1915 names the older grant and keeps its forms of Mass."
+limitations = "The rules on gifts of money differ."
+evidence = [
+  { source_id = "spain-portugal-incruentum", locus = "the part on Benedict XIV and rules I–III" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "spain-portugal-french-to-sahagun"
+kind = "borrowing"
+label = "The saints of southern France in a Spanish Mass book"
+from = "eucharistic-books:entity:spain-portugal-french-books"
+to = "eucharistic-books:entity:spain-portugal-sahagun-book"
+certainty = "attributed"
+scope = "The calendar of saints."
+basis = "Rubio Sadia finds the saints of the book to be French, with two local martyrs added."
+limitations = "The model of the book is not named."
+evidence = [
+  { source_id = "spain-portugal-rubio-2022", locus = "pp. 251–252" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "spain-portugal-narbonne-seville"
+kind = "shared-text"
+label = "One prayer over the cup in Narbonne and Seville"
+from = "eucharistic-books:entity:spain-portugal-offering-narbonne"
+to = "eucharistic-books:entity:spain-portugal-offering-seville"
+certainty = "sourced"
+scope = "One prayer at the offering."
+basis = "Both have “we offer you, Lord, the cup of Christ your Son”."
+limitations = "A shared text does not show who had it first, or how it travelled."
+evidence = [
+  { source_id = "spain-portugal-narbonne-1500-book", locus = "p. 298 of the scan" },
+  { source_id = "spain-portugal-seville-1565-book", locus = "f. 167v" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "spain-portugal-tarragona-barcelona"
+kind = "shared-text"
+label = "Two offering prayers in Tarragona and Barcelona"
+from = "eucharistic-books:entity:spain-portugal-offering-tarragona"
+to = "eucharistic-books:entity:spain-portugal-offering-barcelona"
+certainty = "sourced"
+scope = "The prayer over the host and the prayer to the Holy Spirit."
+basis = "The opening words agree."
+limitations = "A shared text does not show who had it first, or how it travelled."
+evidence = [
+  { source_id = "spain-portugal-tarragona-1499-book", locus = "pp. 335–336 of the scan" },
+  { source_id = "spain-portugal-barcelona-1521-book", locus = "pp. 379–381 of the scan" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "spain-portugal-tarragona-valencia"
+kind = "shared-text"
+label = "Two offering prayers in Tarragona and Valencia"
+from = "eucharistic-books:entity:spain-portugal-offering-tarragona"
+to = "eucharistic-books:entity:spain-portugal-offering-valencia"
+certainty = "sourced"
+scope = "The prayer over the host and the prayer to the Holy Spirit."
+basis = "The opening words agree."
+limitations = "A shared text does not show who had it first, or how it travelled."
+evidence = [
+  { source_id = "spain-portugal-tarragona-1499-book", locus = "pp. 335–336 of the scan" },
+  { source_id = "spain-portugal-valencia-1492-book", locus = "pp. 250–251 of the scan" },
 ]
 comparison_ids = []
 git_ancestry = false
