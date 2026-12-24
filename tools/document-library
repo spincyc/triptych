@@ -466,7 +466,19 @@ def resolved_models(document: Document, by_key: dict[tuple[str, str], Document])
 def selected(arguments: argparse.Namespace) -> tuple[tuple[Document, ...], dict]:
     """Read the corpus and narrow it to what the invocation asked for."""
     providers = (arguments.provider,) if arguments.provider else PROVIDERS
-    found = documents(providers=providers)
+    if getattr(arguments, "document", None):
+        # Read the named work and whatever its provenance inherits from, and
+        # nothing else: another guide in the checkout may be unfinished.
+        leaves: tuple[str, ...] = (arguments.document,)
+        while True:
+            found = documents(providers=providers, leaves=leaves)
+            inherited = {document.provenance.inherits for document in found
+                         if document.provenance.inherits} - set(leaves)
+            if not inherited:
+                break
+            leaves = (*leaves, *sorted(inherited))
+    else:
+        found = documents(providers=providers)
     by_key = {document.key: document for document in found}
     rows = list(found)
     if getattr(arguments, "document", None):

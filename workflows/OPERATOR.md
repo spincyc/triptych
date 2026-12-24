@@ -257,8 +257,11 @@ identities and exact generated Markdown. Publication gates verify the current
 source and reader identities, authorization, release records and family catalog.
 They do not compare or require installed PDFs. Global source-projection and
 release concerns remain checked, while document-specific checks stay scoped to
-the owner. These are currentness checks against their declared inputs, not a new
-scholarly review or a clearance of inherited chronology/currentness findings.
+the owner. `document-library check --document` and `web-edition check --leaf`
+read only the owner's own leaf (and a leaf it inherits provenance from), so an
+unfinished guide beside it cannot fail them. These are currentness checks
+against their declared inputs, not a new scholarly review or a clearance of
+inherited chronology/currentness findings.
 
 Two driver practices hold for every source-and-reader run. Run every stage,
 gate and worker with `PYTHONDONTWRITEBYTECODE=1`, the workspace

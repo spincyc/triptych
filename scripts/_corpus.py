@@ -859,9 +859,13 @@ def _catalog_of(provider: str, leaf: str, root: Path = ROOT) -> str | None:
 @functools.lru_cache(maxsize=8)
 def documents(
     *, providers: tuple[str, ...] = PROVIDERS, extents: bool = False,
-    root: Path | None = None,
+    root: Path | None = None, leaves: tuple[str, ...] | None = None,
 ) -> tuple[Document, ...]:
     """Read every document under the given providers, in (provider, leaf) order.
+
+    ``leaves`` narrows the read itself, not only its result: a leaf outside it
+    is never opened, so an unfinished guide elsewhere in the checkout cannot
+    fail a check of a finished one. Without it every leaf must be complete.
 
     ``publication.toml`` is the output inventory. The schema adapter handles
     unmigrated legacy leaves and is the sole owner of that compatibility walk.
@@ -875,7 +879,8 @@ def documents(
     repository = ROOT if root is None else root
     revisions = _Revisions(repository)
     try:
-        publications = discover(repository)
+        publications = discover(repository, owners=None if leaves is None else frozenset(
+            f"{provider}/{leaf}" for provider in providers for leaf in leaves))
     except SchemaError as error:
         raise CorpusError(str(error)) from error
     for provider in providers:
