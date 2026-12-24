@@ -86,8 +86,10 @@ assert.deepEqual(held('saints'), [['March', ['s1', 's2']], ['December', ['n']]])
 assert.deepEqual(held('christmas'), [[null, ['n']]], 'Christmas also points to the dated feast');
 assert.equal(groups.find((group) => group.id === 'other').label, 'Wedding, funeral and votive Masses');
 assert.deepEqual(held('other'), [
-  ['Masses for the dead', ['q']], ['Wedding and votive Masses', ['v']], ['Occasional prayers', ['o']],
+  ['Masses for the dead', ['q']], ['Votive Masses', ['v']], ['Occasional prayers', ['o']],
 ]);
+assert.equal(search.chosenLabel('votive', [{ key: 'votive-spouses', name: 'Missa votiva pro sponsis' }]),
+  'Wedding and votive Masses', 'weddings are named only where a wedding Mass is');
 for (const mass of masses) {
   assert.ok(groups.some((group) => group.sections.some((section) => section.entries.includes(mass))), mass.key);
 }

@@ -105,6 +105,7 @@ function environment() {
     typedUnplacedSeat: context.Triptych.typedUnplacedSeat, decorateUnplacedProper: context.Triptych.decorateUnplacedProper,
     plainNote: context.Triptych.plainNote, bookLabel: context.Triptych.bookLabel});
   context.Triptych = T;
+  vm.runInContext(source('reading-choices.js'), context);
   vm.runInContext(source('source-choice-controls.js'), context);
   vm.runInContext(source('reader-shell.js'), context);
   vm.runInContext(source('propers-events.js'), context);
@@ -159,8 +160,9 @@ function derived() {
       winner: {id: massKey, nature: 'feast'}, readable: [{key: massKey, state: 'said'}], absent: []}]};
 }
 const eventOf = (result, group) => result.events.find((event) => event.kind === 'proper-choice' && event.group === group);
-function propersView(state, wanted = 'common-acclamation') {
+function propersView(state, wanted = 'common-acclamation', change = () => {}) {
   const structure = fixture(), env = environment(), navigation = [];
+  change(structure.masses[0].propers);
   const result = A.adaptPropers({request: state, structure});
   const renderer = env.context.TriptychPropersEvents.create({
     navigate: (...args) => navigation.push(clone(args)), sourceIndex: (event) => {
@@ -237,6 +239,32 @@ test('choices at separate places accumulate and migrate the legacy scalar', () =
   assert.deepEqual(changed, {[gospel]: 'principal', [acclamation]: 'paschal'});
   assert.equal(eventOf(A.adaptPropers({request: {...request(), properChoices: changed}, structure: fixture()}),
     'common-acclamation').selection.option, 'paschal');
+});
+test('readings with plain hints are listed closed, and a chosen one takes its place', () => {
+  const hinted = (propers) => [[8, 'Micah 6:6-8', 'What God asks'], [13, 'Philippians 3:8-14', 'Paul gives up all things']]
+    .forEach(([index, ref, hint]) => Object.assign(propers[index], {hint, citations: [{ref}]}));
+  const byClass = (node, name) => descendants(node).filter((child) => child.className.split(' ').includes(name));
+  const words = (node) => node.textContent + node.children.map(words).join('');
+  const open = propersView(request(), 'gospel-reading', hinted);
+  assert.deepEqual(byClass(open.node, 'offer-text').map((node) => [node.tagName, Boolean(node.open)]), [['DETAILS', false], ['DETAILS', false]]);
+  assert.deepEqual(byClass(open.node, 'offer-ref').map(words), ['Micah 6:6-8', 'Philippians 3:8-14']);
+  assert.deepEqual(byClass(open.node, 'offer-hint').map(words), ['What God asks', 'Paul gives up all things']);
+  assert.equal(open.node.dataset.offerChosen, undefined, 'none is taken for the reader');
+  assert.equal(open.rendered.length, 2, 'every text can be read before choosing');
+  byClass(open.node, 'offer-choose')[1].dispatch('click');
+  const chosen = JSON.parse(open.navigation[0][0]['proper-choices']);
+  assert.deepEqual(chosen, {[gospel]: 'additional'});
+  const kept = {...chosen, [acclamation]: 'paschal'};
+  const view = propersView({...request(), properChoices: kept}, 'gospel-reading', hinted);
+  assert.equal(view.node.dataset.offerChosen, 'Philippians 3:8-14');
+  assert.equal(view.rendered[0].proper.citations[0].ref, 'Philippians 3:8-14', 'the chosen text comes first');
+  assert.equal(byClass(view.node, 'offer-others')[0].children[0].textContent, 'Choose another gospel (1 more)');
+  button(view.node, 'Take this choice back').dispatch('click');
+  assert.deepEqual(JSON.parse(view.navigation[0][0]['proper-choices']), {[acclamation]: 'paschal'});
+  // One text without a hint: the place keeps the open form that shows them all.
+  const half = propersView(request(), 'gospel-reading', (propers) => { hinted(propers); delete propers[8].hint; });
+  assert.equal(byClass(half.node, 'offer').length, 0);
+  assert.equal(options(half.node).length, 2);
 });
 test('a chosen text stands as any other, and what may be read instead follows it closed', () => {
   const state = request(); state.properChoices = {[acclamation]: 'paschal'};
@@ -391,6 +419,9 @@ test('both entrances load the single control owner before the thin shell', () =>
     assert.equal(page.split(helperTag).length - 1, 1);
     assert(page.indexOf(helperTag) < page.indexOf(shellTag));
   }
+  // The lists of readings belong to the page where a Mass is put together.
+  for (const name of ['index.html', 'propers-reader.html'])
+    assert.equal(source(name).split('<script src="reading-choices.js"></script>').length - 1, 1, name);
   for (const name of ['properChoiceRequest', 'properChoiceRemovals', 'renderProperChoice'])
     assert.equal(source('reader-shell.js').includes('function ' + name + '('), false);
 });

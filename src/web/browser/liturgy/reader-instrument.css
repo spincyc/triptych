@@ -885,7 +885,7 @@ body:has(.reader-instrument) > .site-footer,
   color: var(--instrument-faint);
   font: 0.76rem/1.48 var(--instrument-sans);
 }
-.reader-instrument .reader-document details:not(.day-reading-selector):not(.candidate-choice):not(.other-text) > summary {
+.reader-instrument .reader-document details:not(.day-reading-selector):not(.candidate-choice):not(.other-text):not(.offer-text) > summary {
   color: var(--instrument-soft);
   font: 500 0.76rem/1.4 var(--instrument-sans);
   cursor: pointer;
@@ -1251,6 +1251,49 @@ body:has(.reader-instrument) > .site-footer,
 @media (pointer: coarse) {
   .reader-instrument .reader-document .other-text > summary,
   .reader-instrument .other-text-action { min-height: 44px; align-items: center; }
+}
+/* A Mass the reader puts together: the readings of each place, listed closed. */
+.reader-instrument .reader-document :is(.reader-notes, .offer-overview) {
+  max-width: var(--instrument-measure);
+  margin: 0 0 1.6rem;
+}
+.reader-instrument .reader-document .reader-notes > p { margin: 0 0 0.4rem; color: var(--instrument-soft); font: 1rem/1.5 var(--instrument-serif); }
+.reader-instrument .reader-document .reader-note-locus { color: var(--instrument-faint); font-size: 0.86em; }
+.reader-instrument .reader-document .offer-overview { padding: 0.9rem 1.1rem 1rem; border: 1px solid var(--instrument-line); border-radius: 4px; }
+.reader-instrument .reader-document .offer-overview-title { margin: 0 0 0.35rem; color: var(--instrument-ink); font: 600 0.86rem/1.4 var(--instrument-sans); letter-spacing: 0.025em; }
+.reader-instrument .reader-document .offer-overview ul { margin: 0; padding: 0; list-style: none; }
+.reader-instrument .reader-document .offer-place {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 1rem;
+  width: 100%; padding: 0.35rem 0; border: 0; border-bottom: 1px solid color-mix(in srgb, var(--instrument-line) 60%, transparent);
+  background: none; color: var(--instrument-ink); font: 1.02rem/1.4 var(--instrument-serif); text-align: left; cursor: pointer;
+}
+.reader-instrument .reader-document .offer-place-ref { color: var(--instrument-soft); font-style: italic; }
+.reader-instrument .reader-document .offer-place-open { color: var(--instrument-accent); font: 500 0.8rem/1.4 var(--instrument-sans); text-decoration: underline; text-underline-offset: 0.2em; }
+.reader-instrument .reader-document .offer-overview-note { margin: 0.7rem 0 0; color: var(--instrument-soft); font: 0.8rem/1.5 var(--instrument-sans); }
+.reader-instrument .reader-document .offer-unchosen { display: none; }
+.reader-instrument .reader-document .offer-from { margin: 1rem 0 0.2rem; color: var(--instrument-faint); font: 600 0.76rem/1.4 var(--instrument-sans); letter-spacing: 0.035em; }
+.reader-instrument .reader-document .offer { position: relative; border-bottom: 1px solid color-mix(in srgb, var(--instrument-line) 60%, transparent); }
+.reader-instrument .reader-document .offer-text > summary {
+  display: grid; grid-template-columns: minmax(8.5rem, 0.6fr) 1fr; gap: 0 1rem; align-items: baseline;
+  margin: 0; padding: 0.5rem 4.6rem 0.5rem 0; color: var(--instrument-ink); font: 1.02rem/1.4 var(--instrument-serif); cursor: pointer; list-style: none;
+}
+.reader-instrument .reader-document .offer-text > summary::before { content: none; }
+.reader-instrument .reader-document .offer-text > summary::-webkit-details-marker { display: none; }
+.reader-instrument .reader-document .offer-ref { color: var(--instrument-accent); }
+.reader-instrument .reader-document .offer-ref > span { white-space: nowrap; }
+.reader-instrument .reader-document .offer-hint { color: var(--instrument-soft); }
+.reader-instrument .reader-document .offer-text[open] { padding-bottom: 0.8rem; }
+.reader-instrument .reader-document .offer-text .proper { margin: 0.4rem 0 0.6rem; }
+/* The line above an opened text already names it. */
+.reader-instrument .reader-document .offer-text .proper-name { display: none; }
+.reader-instrument .reader-document .offer-choose { position: absolute; top: 0.25rem; right: 0; }
+.reader-instrument .reader-document .offer-others > .offer-list { margin-bottom: 0.7rem; }
+@media (max-width: 560px) {
+  .reader-instrument .reader-document .offer-text > summary { grid-template-columns: 1fr; }
+}
+@media (pointer: coarse) {
+  .reader-instrument .reader-document .offer-place { min-height: 44px; align-items: center; }
+  .reader-instrument .reader-document .offer-choose { top: 0; }
 }
 .reader-instrument .reader-day-notes { margin: 0.9rem 0 0; font: 1rem/1.5 var(--instrument-serif); }
 .reader-instrument .reader-day-notes[hidden] { display: none; }
@@ -2221,6 +2264,10 @@ body:has(.reader-instrument) > .site-footer,
   .reader-instrument .reader-document .unit-claim { break-after: avoid; }
   .reader-instrument .day-step-controls { display: none !important; }
   .reader-instrument .other-text-action { display: none; }
+  /* Only the chosen texts are printed; a place still open says so. */
+  .reader-instrument .reader-document :is(.reader-notes, .offer-overview, .offer-list) { display: none; }
+  .reader-instrument .reader-document .offer-unchosen { display: block; margin: 0; }
+  .reader-instrument .reader-document .reading-offer:not(.is-settled) .proper-ref { display: none; }
   .reader-instrument details:not([open]):not(.reader-coverage, .publication-note, .source-note, .scripture-basis-more, .text-note[data-names-witness]) { display: none; }
   /* Links to other sites are closed on screen and dead on paper; the editions
      and the coverage notice beside them are printed. */

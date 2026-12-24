@@ -21,7 +21,7 @@ schema: triptych-everyday-names/v1
 not_here:
   weddings-and-funerals: The present Missal’s wedding and funeral Masses are not here yet.
   confirmation-and-ordination: The present Missal’s Masses for Confirmation and for ordinations are not here yet.
-  votive: The present Missal’s wedding, funeral and votive Masses, and its Masses for the sick, for peace and for other needs, are not here yet.
+  votive: The present Missal’s wedding and funeral Masses, some of its votive Masses, and its Masses for the sick, for peace and for other needs are not here yet.
   no-confirmation: There is no Mass for Confirmation here.
 
 names:
@@ -83,12 +83,12 @@ names:
   - words: [votive, votive Mass]
     roman-1962: [{kind: votive}]
     roman-pre-1955: [{kind: votive}]
+    postconciliar: [{kind: votive}]
     not_here: {postconciliar: votive}
   - words: [Holy Spirit, Holy Ghost, Spiritu Sancto]
     roman-1962: [votive-holy-spirit, votive-holy-spirit-grace, pentecost]
     roman-pre-1955: [votive-holy-spirit, votive-holy-spirit-grace, pentecost]
-    postconciliar: [pentecost]
-    not_here: {postconciliar: votive}
+    postconciliar: [votive-holy-spirit, pentecost]
 
   # Our Lord and the year
   - words: [Rorate, Rorate caeli]
@@ -154,7 +154,7 @@ names:
   - words: [Trinity, Trinity Sunday]
     roman-1962: [trinity, votive-trinity]
     roman-pre-1955: [trinity, votive-trinity]
-    postconciliar: [most-holy-trinity]
+    postconciliar: [most-holy-trinity, votive-most-holy-trinity]
   - words: [Corpus Christi, Blessed Sacrament]
     roman-1962: [corpus-christi, votive-eucharist]
     roman-pre-1955: [corpus-christi, votive-eucharist]
@@ -193,15 +193,15 @@ names:
   - words: [All Saints, All Hallows]
     roman-1962: [omnium-sanctorum]
     roman-pre-1955: [omnium-sanctorum, vigil-all-saints]
-    postconciliar: [all-saints]
+    postconciliar: [all-saints, votive-all-saints]
   - words: [Michaelmas, Archangels]
     roman-1962: [dedicatione-s-michaelis-archangeli, s-gabrielis-archangeli, s-raphaelis-archangeli]
     roman-pre-1955: [dedicatione-s-michaelis-archangeli, s-gabrielis-archangeli, s-raphaelis-archangeli]
-    postconciliar: [saints-michael-gabriel-raphael-archangels]
+    postconciliar: [saints-michael-gabriel-raphael-archangels, votive-holy-angels]
   - words: [Joseph, St Joseph]
     roman-1962: [s-ioseph-sponsi-beatae-mariae-virginis, s-ioseph-opificis-sponsi-beatae-mariae, votive-joseph]
     roman-pre-1955: [s-ioseph-sponsi-beatae-mariae-virginis, solemnity-saint-joseph, votive-joseph]
-    postconciliar: [saint-joseph-spouse-blessed-virgin-mary, saint-joseph-worker]
+    postconciliar: [saint-joseph-spouse-blessed-virgin-mary, saint-joseph-worker, votive-saint-joseph]
   - words: [St Joseph the Worker]
     roman-1962: [s-ioseph-opificis-sponsi-beatae-mariae]
     postconciliar: [saint-joseph-worker]

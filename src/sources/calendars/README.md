@@ -1079,6 +1079,27 @@ such as the wedding Mass of the present Missal. The search and the list of
 Masses then show that sentence and offer the older missals' Masses under their
 own names. When the Mass comes, give its key and take the sentence away.
 
+## Helping a reader to choose
+
+The Commons, and the Masses that no day appoints, are put together by the reader:
+the Missal offers several readings for one place. `reading-hints.yaml` says in a
+few plain words what each of them is about, keyed by the reference as the
+calendar writes it. The words are this project's own and not the headings of the
+Lectionary. When a reading joins such a choice, add its hint; a place where one
+reading has none sets out every text instead of a list.
+`scripts/_reading_hints.py` reads the file.
+
+```yaml
+reader_notes:
+- words: These are some of the readings of this Common. The Lectionary has more, and any of them may be chosen.
+  locus: Ordo Lectionum Missae (1981), 71 and 83
+```
+
+`reader_notes`, on a section or on a Mass, are the plain sentences a reader needs
+before choosing: when such a Mass may be said, or that the book offers more than
+stands here. `locus` is the place in the book that says so. The notes of a section
+stand on all its Masses, before a Mass's own.
+
 ## A form may be celebrated on the evening before
 
 ```yaml

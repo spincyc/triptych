@@ -107,12 +107,15 @@ class ProperSearchTests(unittest.TestCase):
 
     def test_a_mass_that_is_not_here_is_not_called_missing_once_it_is(self) -> None:
         # When these Masses come into the present missal, the table must follow.
-        chosen = {"requiem", "votive", "occasional-prayers"}
         for calendar, structure in self.structures.items():
-            absent = [name["words"][0] for name in self.search[calendar]["names"] if name["not_here"]]
+            absent = {name["words"][0] for name in self.search[calendar]["names"] if name["not_here"]}
+            keys = " ".join(mass["key"] for mass in structure["masses"])
             kinds = {mass["kind"] for mass in structure["masses"]}
-            with self.subTest(calendar=calendar):
-                self.assertEqual(absent == ["confirmation"], bool(chosen & kinds))
+            here = {"wedding": "spouses" in keys or "marriage" in keys, "funeral": "requiem" in kinds,
+                    "Holy Spirit": "votive-holy-spirit" in keys}
+            for word, held in here.items():
+                with self.subTest(calendar=calendar, word=word):
+                    self.assertEqual(word in absent, not held)
 
     def test_the_table_of_names_refuses_a_mass_or_missal_it_does_not_know(self) -> None:
         table = _everyday_names.read_everyday_names(CALENDARS)

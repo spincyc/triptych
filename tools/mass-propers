@@ -38,6 +38,7 @@ import _oration_endings  # noqa: E402
 import _source_local_actor_sequences  # noqa: E402
 import _proper_qualified_latin  # noqa: E402
 import _psalm_responses  # noqa: E402
+import _reading_hints  # noqa: E402
 import _qualified_public_domain  # noqa: E402
 from _psalms import (  # noqa: E402
     PSALMS,
@@ -4598,6 +4599,10 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
         return apply_appointed_latin_ending(carried, taken_from)
 
     state_said_words = said_words_stater(root, calendar, titles, owner_masses, publish)
+    hints = _reading_hints.read_reading_hints(root)
+    section_notes = {mass["key"]: _calendars.reader_notes(body)
+                     for body in (document.get("sections") or {}).values() if isinstance(body, dict)
+                     for mass in body.get("masses") or [] if isinstance(mass, dict)}
     masses = []
     for kind, mass in (selected if selected is not None else masses_of(document)):
         propers = []
@@ -4848,6 +4853,8 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
                         carried[_calendars.ORDINARY_DISPOSITION]
                     )
                 )
+            if hint := _reading_hints.hint_for(hints, kind, carried):
+                built_proper["hint"] = hint
             for field in (_calendars.UNSAID_RUBRIC, _said_words.HEADING, _said_words.DIRECTION):
                 if field in carried:
                     built_proper[field] = carried[field]
@@ -4954,6 +4961,8 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
             ),
             "propers": propers,
         }
+        if notes := section_notes.get(mass["key"], []) + _calendars.reader_notes(mass):
+            built[_calendars.READER_NOTES] = notes
         if mass["key"] in votive_chants:
             built["off_date_chants"] = votive_chants[mass["key"]]
         if mass["key"] in january_sources:

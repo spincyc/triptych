@@ -29,6 +29,8 @@ EDITION = "Clementine Vulgate (Latin) — vulgate numbering · Gallican psalter"
 RECASTS = (("Gradual", "Psalm 25:1-3", "Ps 24:1-3 in this edition's Vulgate numbering"),
            ("Offertory", "Psalm 85:8", "Ps 84:8 in this edition's Vulgate numbering"))
 GRANT = "Copyright of the publisher. Required acknowledgement."
+# One of several readings a page offers: its numbering stands with it, not at the head.
+OFFERED = "Ps 127:1-2 in this edition's Vulgate numbering"
 
 
 def side(lang: str, relation: str, words: str, relationship: str, rights: str = "public-domain") -> str:
@@ -76,6 +78,8 @@ def page(mode: str) -> str:
           f'<p class="text-side-label scripture-edition">{EDITION}</p><div class="citation">'
           f'<p class="citation-ref citation-ref-recast-only">{recast}</p><p class="passage" lang="la">Ad te.</p>'
           f'</div></section></div></section>' for name, ref, recast in RECASTS),
+        f'<section class="proper reading-offer"><details class="offer-text" open><summary>Psalm 128:1-2</summary>'
+        f'<p class="citation-ref citation-ref-recast-only">{OFFERED}</p></details></section>',
     ])
     reading += "".join(
         f'<section class="proper"><h3 class="proper-name">{part}<span class="{kind}">{name}</span></h3></section>'
@@ -185,7 +189,7 @@ class ReaderComposition(unittest.TestCase):
              "Psalm 85:8 (Hebrew numbering): Ps 84:8 in this edition's Vulgate numbering"]]])
         lines = [line for _name, _ref, recast in RECASTS for line in (EDITION, recast)]
         self.assertEqual([[text, seen] for text, seen, _display in self.missal["numbering"]],
-                         [[line, False] for line in lines])
+                         [[line, False] for line in lines] + [[OFFERED, True]])
         self.assertNotIn("none", [display for *_rest, display in self.missal["numbering"]])  # still spoken
         # Study repeats them at each passage and needs no summary.
         self.assertEqual(self.study["editions"], [])

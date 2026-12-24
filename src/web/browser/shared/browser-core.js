@@ -5702,6 +5702,8 @@ window.Triptych = (function () {
       said.add(line.textContent);
     });
     root.querySelectorAll('.citation-ref-recast-only').forEach(function (line) {
+      // Of many readings offered, the head speaks only of those the reader chose.
+      if (line.closest('.offer-text')) return;
       line.setAttribute('data-said-above', '');
       const owner = line.closest('.proper');
       const ref = owner && owner.querySelector('.proper-name > .proper-ref');

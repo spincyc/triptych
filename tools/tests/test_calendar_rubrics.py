@@ -62,10 +62,11 @@ class DiscoveryTests(unittest.TestCase):
         self.assertTrue(all(path.name == "propers.yaml" for path in indexes))
         self.assertEqual(
             sorted(row["path"].rsplit("/", 2)[-2] for row in companions),
-            # The pre-1955 calendar has two: its rubrics and its Kalendarium record.
-            ["postconciliar", "roman-1962", "roman-pre-1955", "roman-pre-1955"],
+            # Each calendar has its rubrics and its titles, and the pre-1955 one its
+            # Kalendarium record. The names and the hints stand beside all three.
+            ["calendars"] * 3 + ["postconciliar"] * 2 + ["roman-1962"] * 2 + ["roman-pre-1955"] * 3,
         )
-        self.assertTrue(all(row["owner"] == "calendar-rubrics" for row in companions))
+        self.assertEqual({row["owner"] for row in companions}, {"calendar-rubrics", "mass-propers"})
 
     def test_an_unclaimed_schema_is_a_hard_problem(self) -> None:
         import tempfile

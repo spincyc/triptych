@@ -740,6 +740,12 @@ The first Proper of a part of a long rite may carry
 `"part_title": {"la": "…", "en": "…"}`. The reader sets it as a heading above
 that Proper. `src/sources/calendars/README.md` owns the source rows.
 
+In a Common, and in a Mass that no day appoints, a reading offered beside others
+carries `"hint"`: a few plain words of this project on what the reading is about.
+`reading-choices.js` lists the readings of a place where each has its hint; where
+one has none, the page sets out every text. Such a Mass may carry
+`"reader_notes": [{"words": "…", "locus": "…"}]`, which stand above its first text.
+
 A source-side translation-absence audit is richer than its public projection.
 Generated Proper absence rows expose exactly `{target, lang, state}`. `target`
 contains only `{mass, form_id, proper, cycle, occurrence, extent}`; `state` is

@@ -421,8 +421,16 @@
     ['ordinary-time', 'Ordinary Time', ['ordinary-time', 'solemnities-of-the-lord']]
   ];
   // Masses no day appoints, by the kind of their section.
-  const CHOSEN = [['requiem', 'Masses for the dead'], ['votive', 'Wedding and votive Masses'], ['occasional-prayers', 'Occasional prayers']];
+  const CHOSEN = [['requiem', 'Masses for the dead'], ['votive', 'Votive Masses'], ['occasional-prayers', 'Occasional prayers']];
   const CHOSEN_LABEL = 'Wedding, funeral and votive Masses';
+
+  /** The heading of such a section. It speaks of weddings only where a wedding Mass is in it. */
+  function chosenLabel(kind, masses) {
+    const one = CHOSEN.find(function (row) { return row[0] === kind; });
+    const wedding = kind === 'votive' && masses.some(function (mass) { return /spous|spons|marriage/i.test(mass.key + ' ' + mass.name); });
+    return wedding ? 'Wedding and votive Masses' : one ? one[1] : null;
+  }
+
   const WEEKDAY = /\bweekday\b|\b(?:mon|tues|wednes|thurs|fri|satur)day\b|\bferia\b/i;
 
   function seasonalIndex(masses) {
@@ -468,7 +476,8 @@
     }) });
     groups.push({ id: 'commons', label: 'Commons', sections: [{ label: null, entries: held.common }] });
     groups.push({ id: 'other', label: CHOSEN_LABEL, sections: CHOSEN.map(function (one) {
-      return { label: one[1], entries: held.other.filter(function (mass) { return mass.kind === one[0]; }) };
+      const entries = held.other.filter(function (mass) { return mass.kind === one[0]; });
+      return { label: chosenLabel(one[0], entries), entries: entries };
     }).concat({ label: null, entries: held.other.filter(function (mass) {
       return !CHOSEN.some(function (one) { return one[0] === mass.kind; });
     }) }) });
@@ -532,18 +541,16 @@
       return item;
     };
     /** One line for each everyday name whose Mass another missal has. */
-    const missingGroup = function () {
-      const details = make('details', 'proper-landing-group');
-      details.dataset.group = 'other';
-      details.appendChild(make('summary', null, CHOSEN_LABEL));
+    const addMissing = function (details) {
       details.addEventListener('toggle', async function () {
-        if (!details.open || details.dataset.filled) return;
-        details.dataset.filled = 'true';
+        if (!details.open || details.dataset.missing) return;
+        details.dataset.missing = 'true';
         try {
           const own = await options.loadIndex(edition);
           const absent = (own.names || []).filter(function (name) { return name.not_here; });
           const said = notHere(own, 'votive');
-          if (said) details.appendChild(make('p', 'proper-not-here', said));
+          if (!said) return;
+          details.appendChild(make('p', 'proper-not-here', said));
           for (const other of options.others(edition)) {
             const held = await options.loadIndex(other);
             const rows = absent.map(function (name) {
@@ -556,7 +563,7 @@
             details.appendChild(list);
           }
         } catch (_error) {
-          delete details.dataset.filled;
+          delete details.dataset.missing;
           details.appendChild(make('p', 'surface-note', 'This list could not be loaded.'));
         }
       });
@@ -588,9 +595,14 @@
         });
         used.forEach(function (note) { details.appendChild(make('p', 'surface-note', note.mark + ' ' + note.text)); });
       });
-      index.appendChild(details);
+      index.appendChild(group.id === 'other' ? addMissing(details) : details);
     });
-    if (!groups.some(function (group) { return group.id === 'other'; })) index.appendChild(missingGroup());
+    if (!groups.some(function (group) { return group.id === 'other'; })) {
+      const details = make('details', 'proper-landing-group');
+      details.dataset.group = 'other';
+      details.appendChild(make('summary', null, CHOSEN_LABEL));
+      index.appendChild(addMissing(details));
+    }
     node.appendChild(index);
     return node;
   }
@@ -743,7 +755,7 @@
     return Object.freeze({ clear: clear });
   }
 
-  return Object.freeze({ normalized: normalized, matches: matches, find: find, named: named, notHere: notHere, counterpart: counterpart,
+  return Object.freeze({ normalized: normalized, matches: matches, find: find, named: named, notHere: notHere, chosenLabel: chosenLabel, counterpart: counterpart,
     coverage: coverage, occasion: occasion, seasonalIndex: seasonalIndex, landing: landing, listSeason: listSeason, listNotes: listNotes, listMark: listMark,
     showListNotes: showListNotes, mount: mount });
 });
