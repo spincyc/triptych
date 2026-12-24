@@ -359,7 +359,7 @@
     const calendar = ((manifests.ordinaryIndex && manifests.ordinaryIndex.calendars) || [])
       .find(function (row) { return row.calendar === selectedMissal; });
     const structures = calendar
-      ? [await load('structure/ordinary/' + selectedMissal + '.json')]
+      ? [await load('structure/ordinary/' + selectedMissal + '.json.gz')]
       : [];
     const allowed = {};
     structures.forEach(function (structure) {
@@ -452,7 +452,7 @@
     const ordRow = loadsOrdinary && !needsOrdinary &&
       (manifests.ordinaryIndex.calendars || []).find(r => r.calendar === missal);
     const paths = ['structure/rubrics/' + missal + '.json', 'structure/calendar/' + missal + '/' + year + '.json.gz'];
-    if (loadsOrdinary) paths.push(ordRow?.proper_rites_file || 'structure/ordinary/' + missal + '.json');
+    if (loadsOrdinary) paths.push(ordRow?.proper_rites_file || 'structure/ordinary/' + missal + '.json.gz');
     const peer = requestedMode === 'compare' ? parsed.recognized['peer-missal'] : null;
     if (peer) paths.push('structure/rubrics/' + peer + '.json',
       'structure/calendar/' + peer + '/' + year + '.json.gz');

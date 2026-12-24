@@ -1100,7 +1100,7 @@ asserts are listed on every run.
 
 ## The Ordinary layer
 
-`structure/ordinary/<calendar>.json`, written by `mass-ordinary structure`, is
+`structure/ordinary/<calendar>.json.gz`, written by `mass-ordinary structure`, is
 the unvarying frame the propers are set into. It is a layer of its own and not a
 mass, because a mass index entry needs a `registry` and either `propers` or
 `forms`, `calendar-spine` would read it as a celebration with no date, and
@@ -1543,6 +1543,8 @@ static-hosting limits:
     (`directions_run_on`). A section that a state carries from the book before it was
     not read in that book, and nothing is said of it. Words supplied where a book
     prints a cue or a leaf is torn are listed in `supplied` and named on the page.
+  - `ordinary`: one packed file per book; its index, `editions.json` and the
+    `<calendar>-rites.json` files stay plain.
   - `propers`: 128-bucket `structure/propers/mass-packs/<cal>/<000..127>.json.gz`
     plus gzipped `<cal>.json.gz`, `reader/<cal>.json.gz`, `catalog/<cal>.json.gz`,
     and `search/<cal>.json.gz`.

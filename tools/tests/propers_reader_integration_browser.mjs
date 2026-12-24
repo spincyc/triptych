@@ -1511,7 +1511,7 @@ async function assertions(cdp, base) {
     assert.equal(missal.loads['structure/propers/reader/roman-1962.json.gz'], 1);
     assert.equal(missal.loads[romanPack('trinity')], 1);
     assert.equal(missal.loads['structure/propers/roman-1962.json.gz'] || 0, 0);
-    assert.equal(missal.loads['structure/ordinary/roman-1962.json'], 1);
+    assert.equal(missal.loads['structure/ordinary/roman-1962.json.gz'], 1);
     assert.ok(missal.ordinary > 0);
     const cases = [
       [STATES.missing, 'browse'],
@@ -1554,7 +1554,7 @@ async function assertions(cdp, base) {
         .map(row => [...row.querySelectorAll('.compare-side')]
           .map(side => [side.dataset.compareSide, side.dataset.compareStatus])),
       ordinaryLoads: (propersReaderDebug.loads['structure/ordinary/roman-1962-rites.json'] ||
-        propersReaderDebug.loads['structure/ordinary/roman-1962.json'] || 0),
+        propersReaderDebug.loads['structure/ordinary/roman-1962.json.gz'] || 0),
       hash: location.hash
     }))()`);
     assert.equal(value.outcome, 'ready');
@@ -1777,7 +1777,7 @@ async function assertions(cdp, base) {
       ordinaryCount: document.querySelectorAll('#reader-document .ordinary-element').length,
       properCount: document.querySelectorAll('#reader-document > .ordinary-frame > .proper:not(.ordinary-element)').length,
       ordinaryLoads: (propersReaderDebug.loads['structure/ordinary/roman-1962-rites.json'] ||
-        propersReaderDebug.loads['structure/ordinary/roman-1962.json'] || 0),
+        propersReaderDebug.loads['structure/ordinary/roman-1962.json.gz'] || 0),
       hash: location.hash
     }))()`);
     assert.equal(value.outcome, 'ready');
@@ -1810,7 +1810,7 @@ async function assertions(cdp, base) {
     const read = await evaluate(cdp, `({
       state: propersReaderDebug.state,
       ordinaryLoads: (propersReaderDebug.loads['structure/ordinary/roman-1962-rites.json'] ||
-        propersReaderDebug.loads['structure/ordinary/roman-1962.json'] || 0),
+        propersReaderDebug.loads['structure/ordinary/roman-1962.json.gz'] || 0),
       ordinaryNodes: document.querySelectorAll('#reader-document .ordinary-element').length,
       hash: location.hash
     })`);

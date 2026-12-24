@@ -12,7 +12,7 @@ from pathlib import Path
 
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, read_json
 
 ROOT = Path(__file__).resolve().parents[2]
 LITURGY = ROOT / "src/web/browser/liturgy"
@@ -94,8 +94,8 @@ class DayMissalIntegrationTests(unittest.TestCase):
         self.assertNotIn(".sort()[0]", source)
 
     def test_real_edition_structures_remain_distinct_and_source_default_is_explicit(self) -> None:
-        roman = json.loads((browser_data_root(ROOT) / 'structure/ordinary/roman-1962.json').read_text())
-        post = json.loads((browser_data_root(ROOT) / 'structure/ordinary/postconciliar.json').read_text())
+        roman = read_json('structure/ordinary/roman-1962.json', ROOT)
+        post = read_json('structure/ordinary/postconciliar.json', ROOT)
         roman_elements = sum(len(section["elements"]) for section in roman["sections"])
         post_elements = sum(len(section["elements"]) for section in post["sections"])
         # 2026-10-19 (C3): the Holy Spirit Preface's opening and the

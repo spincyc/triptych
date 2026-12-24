@@ -9,7 +9,7 @@ import unittest
 
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, read_json
 from _artifact_store import resolve
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -19,7 +19,6 @@ PUS = (
     / "pustet-ratisbon-1862"
 )
 INVENTORY = ROOT / "src/sources/inventories/postconciliar-ordo-missae-v1.toml"
-STRUCTURE = browser_data_root(ROOT) / 'structure/ordinary/postconciliar.json'
 TARGET_CANON = (
     ROOT
     / "src/sources/works/catholic-church/missale-romanum/editions"
@@ -192,7 +191,7 @@ class PostconciliarOrdinaryDivergenceRecoveryTests(unittest.TestCase):
         self.assertEqual(target["verified_on"], "2026-08-27")
 
     def test_generated_structure_has_the_settled_coverage(self) -> None:
-        structure = json.loads(STRUCTURE.read_text(encoding="utf-8"))
+        structure = read_json('structure/ordinary/postconciliar.json', ROOT)
         # The represented elements include the eight additional prefaces and
         # all four ordinary dismissal formulas. Language coverage counts the
         # two publisher-only dismissals as missing local wording. The seven

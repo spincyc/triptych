@@ -9,7 +9,7 @@ import unittest
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, read_json
 
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / 'src/sources/calendars/postconciliar/propers.yaml'
@@ -46,7 +46,7 @@ class AlternateEntranceFormsTests(unittest.TestCase):
         cls.check = tool('check-calendar-masses')
         cls.canon = tool('citations')
         cls.ordinary = tool('mass-ordinary')
-        cls.frame = json.loads((browser_data_root(ROOT) / 'structure/ordinary/postconciliar.json').read_text())
+        cls.frame = read_json('structure/ordinary/postconciliar.json', ROOT)
         cls.overlay, cls.absences, cls.stale, cls.witnesses = cls.propers.translation_overlay('postconciliar', CALENDARS)
 
     def holder(self, key, form):
@@ -63,9 +63,9 @@ class AlternateEntranceFormsTests(unittest.TestCase):
                                  ['Prayer over the Offerings', 'Communion Antiphon', 'Prayer after Communion'])
                 for row, reference in zip([*rows[:2], rows[-2]], (first, second, communion)):
                     self.assertIn(f'artifact page {ap} / printed page {pp}', row['notes'])
-                    self.assertNotIn('incipit', row)
                     admitted = isinstance(row.get('text'), str)  # gap campaign 2026-11-14 Latin admission
                     if not admitted:
+                        self.assertNotIn('incipit', row)
                         self.assertNotIn('text', row)
                     if reference:
                         self.assertEqual(row['source'], 'mixed' if admitted else 'scripture')
@@ -73,7 +73,10 @@ class AlternateEntranceFormsTests(unittest.TestCase):
                     else:
                         self.assertEqual(row['source'], 'composed')
                         self.assertNotIn('verses', row)
-                        self.assertEqual(row['text_status'], {'state': 'unavailable', 'scope': 'proper-body', 'reasons': [{'kind': 'witness-gap', 'source_id': TARGET}]})
+                        if admitted:
+                            self.assertNotIn('text_status', row)
+                        else:
+                            self.assertEqual(row['text_status'], {'state': 'unavailable', 'scope': 'proper-body', 'reasons': [{'kind': 'witness-gap', 'source_id': TARGET}]})
                 self.assertEqual([r['ordinary_disposition']['option'] for r in rows[:2]], ['source-first', 'source-second'])
                 self.assertEqual(rows[0]['ordinary_disposition']['basis'], rows[1]['ordinary_disposition']['basis'])
                 for row in rows[:2]:

@@ -8,10 +8,10 @@ import {createRequire} from 'node:module';
 const require = createRequire(import.meta.url);
 const ROOT = process.env.TRIPTYCH_REVIEW_ROOT || path.resolve(import.meta.dirname, '../..');
 const CODE = process.env.TRIPTYCH_ORDINARY_MODULE_ROOT || ROOT;
-const {repositoryPath} = require(path.join(ROOT, 'tools/tests/_product_data.cjs'));
-const dataPath = process.env.TRIPTYCH_ORDINARY_DATA || repositoryPath(ROOT,
-  'src/web/data/structure/ordinary/postconciliar.json');
-const ordinary = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
+const {readProductJSON} = require(path.join(ROOT, 'tools/tests/_product_data.cjs'));
+const ordinary = process.env.TRIPTYCH_ORDINARY_DATA
+  ? JSON.parse(fs.readFileSync(process.env.TRIPTYCH_ORDINARY_DATA, 'utf8'))
+  : readProductJSON(ROOT, 'src/web/data/structure/ordinary/postconciliar.json');
 const elements = ordinary.sections.flatMap(section => section.elements);
 const invitation = elements.find(element => element.key === 'ritus-communionis/ecce-agnus-dei');
 // 2026-11-14: Perceptio now holds study English, so the wholly absent quiet

@@ -2009,9 +2009,7 @@ class ParityTests(unittest.TestCase):
         request["requestedMode"] = "study"
         request["options"]["ordinary"] = True
         request["languages"]["ordinary"] = "en"
-        ordinary = json.loads(
-            (DATA / "structure/ordinary/roman-1962.json").read_text(encoding="utf-8")
-        )
+        ordinary = read_json("structure/ordinary/roman-1962.json", ROOT)
         initial = node_call({"op": "ordinary-coverage", "request": request})
         witnesses = {
             event["selected"]["sourceId"]

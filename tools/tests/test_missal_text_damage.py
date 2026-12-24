@@ -17,7 +17,7 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root  # noqa: E402
+from _product_data import browser_data_root, read_json  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 PROPERS = ROOT / "src/sources/calendars/roman-1962/propers.yaml"
@@ -134,7 +134,7 @@ class OrdinaryTextDamage(unittest.TestCase):
     def setUpClass(cls):
         cls.rows, cls.elements = [], {}
         for calendar in ("roman-1962", "roman-pre-1955"):
-            document = json.loads((browser_data_root(ROOT) / f"structure/ordinary/{calendar}.json").read_text(encoding="utf-8"))
+            document = read_json(f"structure/ordinary/{calendar}.json", ROOT)
             for section in document["sections"]:
                 for element in section["elements"]:
                     for text in element.get("translations") or ():

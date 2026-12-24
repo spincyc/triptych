@@ -349,7 +349,7 @@ try {
   assert.ok(await evaluate(cdp, `document.querySelector('[data-study-event-id="ordinary-element/canon/canon-heading"]')`));
   checks += 1;
 
-  blockedPath = 'src/web/data/structure/ordinary/roman-1962.json';
+  blockedPath = 'src/web/data/structure/ordinary/roman-1962.json.gz';
   const unavailable = await visit(cdp, base, DAY, ordinaryState + '&mode=study&ordinary=1');
   blockedPath = null;
   assert.equal(unavailable.outcome, 'unrenderable');

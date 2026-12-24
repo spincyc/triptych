@@ -24,6 +24,7 @@ from collections import Counter
 from copy import deepcopy
 
 import csv
+import gzip
 import hashlib
 import importlib.machinery
 import importlib.util
@@ -95,7 +96,18 @@ PUBLISHABLE = {"public-domain", "project-created", "qualified-public-domain"}
 
 
 def load(name: str) -> dict:
-    return json.loads((DATA / (name + ".json")).read_text(encoding="utf-8"))
+    return read_json(f"structure/ordinary/{name}.json", ROOT)
+
+
+_PLAIN = tempfile.TemporaryDirectory(prefix="ordinary-plain-")
+
+
+def plain_book(name: str) -> str:
+    """The book's file unpacked, for a script that opens it itself."""
+    path = Path(_PLAIN.name) / (name + ".json")
+    if not path.is_file():
+        path.write_bytes(gzip.decompress((DATA / (name + ".json.gz")).read_bytes()))
+    return str(path)
 
 
 def elements(file: dict):
@@ -1376,7 +1388,7 @@ class OrdinaryTool(unittest.TestCase):
             assemble(selection=None)
 
     def test_special_mass_chants_and_optional_prayers_use_their_appointed_seats(self):
-        ordinary = json.loads((DATA / "postconciliar.json").read_text())
+        ordinary = json.loads(gzip.decompress((DATA / "postconciliar.json.gz").read_bytes()))
         for key in ("presentation-lord", "ash-wednesday", "lent-1-saturday"):
             with self.subTest(mass=key):
                 propers = read_proper_mass("postconciliar", key)["propers"]
@@ -1558,7 +1570,7 @@ assert.deepEqual(Object.fromEntries(request.translations.map(row => [row.lang, r
 assert(!S.shownElements(ordinary).some(row => row.element.key === request.key));
 """
         completed = subprocess.run(
-            ["node", "-e", script, str(DATA / "roman-1962.json"),
+            ["node", "-e", script, plain_book("roman-1962"),
              str(PROPERS), "roman-1962", "holy-wednesday"],
             cwd=ROOT, capture_output=True, text=True)
         self.assertEqual(completed.returncode, 0, completed.stdout + completed.stderr)
@@ -1618,7 +1630,7 @@ for (const lighting of ['printed-antiphon', 'other-suitable-chant']) {
 }
 """
         result = subprocess.run(
-            ["node", "-e", script, str(DATA / "postconciliar.json"),
+            ["node", "-e", script, plain_book("postconciliar"),
              str(PROPERS)],
             cwd=ROOT, capture_output=True, text=True)
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
@@ -1679,7 +1691,7 @@ for (const choice of [null, 'solemn', 'authorized-low-mass']) {
 }
 """
         completed = subprocess.run(
-            ["node", "-e", script, str(DATA / "roman-1962.json"),
+            ["node", "-e", script, plain_book("roman-1962"),
              str(PROPERS), "roman-1962", "mass-of-the-lords-supper"],
             cwd=ROOT, capture_output=True, text=True)
         self.assertEqual(completed.returncode, 0, completed.stdout + completed.stderr)
@@ -3499,7 +3511,7 @@ process.stdout.write(JSON.stringify({
             "579cf4d0bced21a791a9d69fb9eb7cbadb2b3460d7610e7580df59a1e2f5cafb",
         )
         self.assertNotIn("ordinary_element:ritus-initiales/greeting-bishop", sequence)
-        pc = json.loads((DATA / "postconciliar.json").read_text())
+        pc = json.loads(gzip.decompress((DATA / "postconciliar.json.gz").read_bytes()))
         new_children = {event.removeprefix("ordinary_element:") for event in inserted} | {
             "ritus-initiales/greeting-grace-peace",
             "ritus-initiales/greeting-lord",

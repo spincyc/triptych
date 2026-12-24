@@ -2512,6 +2512,8 @@ def ordinary_predicate_context_for(day: dict, mass: dict, date: str) -> dict:
         "season": day.get("season"),
         "nature": winner.get("nature") if isinstance(winner, dict) else None,
         "date": date,
+        # Asks for no optional part; the people's Communion stands on every dated Mass.
+        "occasions": {},
         "anchors": day.get("anchors"),
         "calendarCycles": getattr(mass, "_calendar_cycles", mass.get("_calendar_cycles") or {}),
         "properRows": getattr(mass, "_ordinary_source_rows", None),

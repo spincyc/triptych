@@ -44,7 +44,7 @@ SNAPSHOT = """(() => {
     readings: [...document.querySelectorAll('a[href*="/es/bible/lecturas/"]')].map(a => a.href),
     music: notice?.querySelector('a[href*="musica-para-el-misal-romano"]')?.href,
     notice: notice?.textContent || '',
-    loadedOrdinary: !!reader.loads['structure/ordinary/postconciliar.json'],
+    loadedOrdinary: !!reader.loads['structure/ordinary/postconciliar.json.gz'],
     ordinary: reader.state?.languages?.ordinary,
     sign: sign?.lang, signText: sign?.textContent,
     edition: document.querySelector('#reader-bible').selectedOptions[0]?.textContent,
@@ -86,11 +86,12 @@ class SpanishMissal(unittest.TestCase):
             *change("next", "document.querySelector('#next-date').click()"),
         ]
         for name, selection in {
-            "thursday": "date=2026-04-02&missal=postconciliar",
-            "wednesday": "date=2026-12-16&missal=postconciliar",
-            "vigil": "date=2026-12-25&missal=postconciliar&mass=nativity&form=vigil",
-            "day": "date=2026-12-25&missal=postconciliar&mass=nativity&form=day",
-            "future": "date=2120-12-25&missal=postconciliar&mass=nativity&form=day",
+            # An address that names no view keeps the reader's last one.
+            "thursday": "date=2026-04-02&missal=postconciliar&mode=read",
+            "wednesday": "date=2026-12-16&missal=postconciliar&mode=read",
+            "vigil": "date=2026-12-25&missal=postconciliar&mass=nativity&form=vigil&mode=read",
+            "day": "date=2026-12-25&missal=postconciliar&mass=nativity&form=day&mode=read",
+            "future": "date=2120-12-25&missal=postconciliar&mass=nativity&form=day&mode=read",
             "1962": "date=2026-11-29&missal=roman-1962&mode=missal",
             "older": "date=2026-11-29&missal=roman-pre-1955&mode=missal",
             "latin": "date=2026-11-29&missal=postconciliar&mode=missal&ordinary-lang=la",
@@ -108,7 +109,7 @@ class SpanishMissal(unittest.TestCase):
                 form.requestSubmit();
             """),
             {"do": "navigate", "url": PROPERS + "#missal=postconciliar&type=seasonal"
-                                       "&mass=advent-1&cycle=B&" + SPANISH},
+                                       "&mass=advent-1&cycle=B&mode=read&" + SPANISH},
             wait(READY), act(SNAPSHOT, "propers"),
             *change("propers-missal", MISSAL),
             *change("compare", "location.hash = 'missal=roman-1962&type=seasonal&mass=trinity"
@@ -166,7 +167,7 @@ class SpanishMissal(unittest.TestCase):
                     self.assertIn("Lecturas del día en español (USCCB)", row["notice"])
 
     def test_advent_prayers_distinguish_translations_and_missing_text(self):
-        self.assertIn("en español", self.rows["read"]["withheld"])
+        self.assertIn("Todavía no está traducido aquí.", self.rows["read"]["withheld"])
         self.assertIsNone(self.rows["read"].get("collect"))
         self.assertTrue(self.rows["read"]["latinOriginal"])
         for name in ("1962", "older"):

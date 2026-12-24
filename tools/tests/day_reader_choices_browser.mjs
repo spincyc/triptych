@@ -177,8 +177,8 @@ function staticServer() {
       if (relative === 'src/web/data/structure/ordinary/index.json') {
         body = Buffer.from(withMultipleOrdinaryIndexGroups(body.toString('utf8')));
       }
-      if (relative === 'src/web/data/structure/ordinary/roman-1962.json') {
-        body = Buffer.from(withMultipleOrdinaryGroups(body.toString('utf8')));
+      if (relative === 'src/web/data/structure/ordinary/roman-1962.json.gz') {
+        body = gzipSync(Buffer.from(withMultipleOrdinaryGroups(gunzipSync(body).toString('utf8'))));
       }
       response.writeHead(200, {
         'content-type': mime(file), 'cache-control': 'no-store',
@@ -722,7 +722,7 @@ async function testColdRead(cdp, base) {
   const held = await snapshot(cdp);
   assert.equal(held.outcome, 'unresolved');
   assert.ok(held.contents.includes('Communion Antiphon'));
-  assert.deepEqual(held.ordinaryLoads, ['structure/ordinary/postconciliar.json']);
+  assert.deepEqual(held.ordinaryLoads, ['structure/ordinary/postconciliar.json.gz']);
   assert.equal(held.ordinaryPresentations, 0);
   const params = new URLSearchParams(held.hash.slice(1));
   assert.equal(params.get('mode'), 'read');

@@ -7,6 +7,7 @@ statement, and the other two folded, when the reader asks.
 from __future__ import annotations
 
 import csv
+import gzip
 import hashlib
 import json
 from pathlib import Path
@@ -52,6 +53,8 @@ class OccasionalParts(unittest.TestCase):
         subprocess.run([sys.executable, str(ROOT / "tools/mass-ordinary"), "structure", "--out", held],
                        cwd=ROOT, check=True, capture_output=True, text=True)
         cls.paths = {key: Path(held) / f"structure/ordinary/{key}.json" for key in BOOKS}
+        for path in cls.paths.values():  # unpacked for the scripts that open it themselves
+            path.write_bytes(gzip.decompress(path.with_name(path.name + ".gz").read_bytes()))
         cls.files = {key: json.loads(path.read_text(encoding="utf-8")) for key, path in cls.paths.items()}
         cls.parts = {key: {one["key"]: one for section in file["sections"] for one in section["elements"]}
                      for key, file in cls.files.items()}

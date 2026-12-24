@@ -2540,7 +2540,7 @@ async function runAssertions(cdp, base) {
   await test('a superseded slow Missal cannot overwrite a newer Read result', async () => {
     const gate = await beginGatedCandidate(
       cdp, base, STATES.romanMissal,
-      (relative) => relative.endsWith('/structure/ordinary/roman-1962.json'),
+      (relative) => relative.endsWith('/structure/ordinary/roman-1962.json.gz'),
       'slow Roman Ordinary response'
     );
     try {

@@ -359,7 +359,7 @@
     const paths = ['bibles.json', 'structure/propers/index.json', 'structure/ordinary/index.json',
       'structure/propers/reader/' + missal + '.json.gz'];
     if (mode === 'missal' || params.get('ordinary') === '1') {
-      paths.push('structure/ordinary/' + missal + '.json');
+      paths.push('structure/ordinary/' + missal + '.json.gz');
     }
     if (input.entrance === 'day') {
       const date = params.get('date') || '';

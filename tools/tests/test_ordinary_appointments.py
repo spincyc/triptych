@@ -19,7 +19,7 @@ from pathlib import Path
 
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, read_json
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -299,9 +299,7 @@ class OrdinaryAppointments(unittest.TestCase):
 
     def test_proper_canon_forms_hold_their_bodies_across_their_spans(self) -> None:
         """C3, 2026-10-19: the proper bodies, never the common forms."""
-        structure = json.loads(
-            (browser_data_root(ROOT) / 'structure/ordinary/roman-1962.json').read_text(encoding="utf-8")
-        )
+        structure = read_json('structure/ordinary/roman-1962.json', ROOT)
         by_key = {
             element["key"]: element
             for section in structure["sections"] for element in section["elements"]
@@ -355,9 +353,7 @@ class OrdinaryAppointments(unittest.TestCase):
 
     def test_1962_holy_spirit_preface_is_whole_with_its_conditional_words(self) -> None:
         """C3, 2026-10-19: the opening up to the junction, then the clause."""
-        structure = json.loads(
-            (browser_data_root(ROOT) / 'structure/ordinary/roman-1962.json').read_text(encoding="utf-8")
-        )
+        structure = read_json('structure/ordinary/roman-1962.json', ROOT)
         by_key = {
             element["key"]: element
             for section in structure["sections"] for element in section["elements"]
@@ -445,9 +441,7 @@ class OrdinaryAppointments(unittest.TestCase):
                 self.assertNotIn("ioseph", words(" ".join(texts)), key)
         # In the served frame only the continuation carries them, and only its
         # provenance cites the basis.
-        structure = json.loads(
-            (browser_data_root(ROOT) / 'structure/ordinary/roman-1962.json').read_text(encoding="utf-8")
-        )
+        structure = read_json('structure/ordinary/roman-1962.json', ROOT)
         carriers, citers = set(), set()
         for section in structure["sections"]:
             for element in section["elements"]:

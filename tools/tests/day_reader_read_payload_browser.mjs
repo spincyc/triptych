@@ -249,7 +249,7 @@ try {
   assert.equal(missal.loads['structure/propers/catalog/roman-1962.json.gz'], 1);
   assert.equal(missal.loads[lastSundayPack], 1);
   assert.equal(missal.loads['structure/propers/roman-1962.json.gz'], undefined);
-  assert.equal(missal.loads['structure/ordinary/roman-1962.json'], 1);
+  assert.equal(missal.loads['structure/ordinary/roman-1962.json.gz'], 1);
   assert.ok(await evaluate(cdp, `document.querySelectorAll('#reader-document .ordinary-element').length > 0`));
 
   // The Visitation has commemorated Propers and keeps the full source structure.

@@ -11,6 +11,7 @@ emitted pre-1955 structure retains its recension stamp and aggregate coverage.
 from __future__ import annotations
 
 import copy
+import gzip
 import json
 import re
 import subprocess
@@ -626,7 +627,7 @@ class HistoricalOrdinaryIntegrityTest(unittest.TestCase):
         """No empty translation cell may be mistaken for a liturgical omission."""
         for calendar in HISTORICAL_CALENDARS:
             payload = json.loads(
-                (ORDINARY_STRUCTURES / f"{calendar}.json").read_text(encoding="utf-8")
+                gzip.decompress((ORDINARY_STRUCTURES / f"{calendar}.json.gz").read_bytes())
             )
             source = tomllib.loads(
                 (ORDINARY_INVENTORIES / f"{calendar}-ordo-missae-v1.toml").read_text(

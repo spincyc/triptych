@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { repositoryPath } from './_product_data.cjs';
+import { readProductJSON, repositoryPath } from './_product_data.cjs';
 
 /* Source-served native clipboard and accessibility checks for divided Ordinary rows. */
 import assert from 'node:assert/strict';
@@ -181,7 +181,7 @@ async function visit(cdp, base, entrance, lang, options={}) {
   return evaluate(cdp, `({outcome:${entrance}ReaderDebug.outcome,error:${entrance}ReaderDebug.error,
     events:${entrance}ReaderDebug.semantic?.events?.map(row=>row.id) || null,hash:location.hash})`);
 }
-const data = JSON.parse(await source('src/web/data/structure/ordinary/roman-1962.json'));
+const data = readProductJSON(ROOT, 'src/web/data/structure/ordinary/roman-1962.json');
 const elements = new Map(data.sections.flatMap(section=>section.elements.map(element=>[element.key,element])));
 const turns = (key,lang) => {
   if (key===GLOSS_KEY) {assert.equal(lang,'en');return GLOSS_TURNS;}

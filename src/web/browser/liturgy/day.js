@@ -2,7 +2,7 @@
  * and Compare, loaded on demand by reader-optional-runtime.js.
  *
  * WHERE EACH PROPER SITS IS NOT DECIDED HERE. It is declared in the missal's own
- * ordo-missae inventory, carried through `structure/ordinary/<calendar>.json`
+ * ordo-missae inventory, carried through `structure/ordinary/<calendar>.json.gz`
  * as `slots`, and each slot cites the rubric that puts it there. This file
  * resolves those declarations against the elements actually on screen and
  * refuses to invent a seat for a proper that has none.

@@ -1281,7 +1281,7 @@
       dateStatus.textContent = 'Loading the languages of this missal…';
       try {
         const loaded = await Promise.all([input.load(input.structurePath(chosen.missal)),
-          wantsOrdinary ? input.load('structure/ordinary/' + chosen.missal + '.json') : null]);
+          wantsOrdinary ? input.load('structure/ordinary/' + chosen.missal + '.json.gz') : null]);
         if (serial !== draftSerial) return;
         const missing = [];
         if (!fillLanguages(orationsSelect, loaded[0], chosen.orations || T.SOURCE_LANGUAGE)) {

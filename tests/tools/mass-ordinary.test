@@ -64,16 +64,17 @@ if [ ! -d "$root" ]; then
 fi
 
 python3 - "$root" <<'PY'
-import hashlib, json, pathlib, re, sys
+import gzip, hashlib, json, pathlib, re, sys
 
 root = pathlib.Path(sys.argv[1])
 index = json.loads((root / "index.json").read_text(encoding="utf-8"))
 assert index["calendars"], "the index names no calendar"
-files = sorted(p for p in root.glob("*.json") if p.name != "index.json")
+files = sorted(p for p in root.glob("*.json*") if p.name != "index.json")
 assert files, "structure wrote no calendar file"
 
 for path in files:
-    payload = json.loads(path.read_text(encoding="utf-8"))
+    raw = path.read_bytes()
+    payload = json.loads(gzip.decompress(raw) if path.suffix == ".gz" else raw)
     assert payload["schema"] == "triptych-ordinary-structure/v1", payload["schema"]
     assert payload["advisory"], f"{path.name}: no caution about itself"
     serialized = json.dumps(payload, ensure_ascii=False).lower()
@@ -751,7 +752,7 @@ fi
 # disappear from the audit instead of recording why they are not 1962 members.
 run_tool coverage --json >"$sandbox/coverage.json"
 python3 - "$sandbox/coverage.json" "$root" <<'PY'
-import json, pathlib, sys
+import gzip, json, pathlib, sys
 
 coverage = {
     row["calendar"]: row
@@ -786,7 +787,7 @@ assert old["elements"] == 231, old
 assert {row["key"] for row in old["exclusions"]} == expected, old["exclusions"]
 assert all(row["state"] == "not-in-target-recension" for row in old["exclusions"])
 assert old["exclusions"] == json.loads(
-    (structures / "roman-1962.json").read_text(encoding="utf-8")
+    gzip.decompress((structures / "roman-1962.json.gz").read_bytes())
 )["exclusions"]
 languages = {row["lang"]: row for row in old["language_coverage"]}
 assert languages["en"] == {
@@ -1007,12 +1008,12 @@ esac
 # says in terms that the identity is not established, and the elements where a
 # comparison found a divergence carry nothing at all.
 python3 - "$root" "$repo" <<'PY'
-import hashlib, json, pathlib, sys, tomllib
+import gzip, hashlib, json, pathlib, sys, tomllib
 
 root = pathlib.Path(sys.argv[1])
-pc = json.loads((root / "postconciliar.json").read_text(encoding="utf-8"))
-old = json.loads((root / "roman-1962.json").read_text(encoding="utf-8"))
-pre = json.loads((root / "roman-pre-1955.json").read_text(encoding="utf-8"))
+pc = json.loads(gzip.decompress((root / "postconciliar.json.gz").read_bytes()))
+old = json.loads(gzip.decompress((root / "roman-1962.json.gz").read_bytes()))
+pre = json.loads(gzip.decompress((root / "roman-pre-1955.json.gz").read_bytes()))
 
 def by_key(payload):
     return {element["key"]: element

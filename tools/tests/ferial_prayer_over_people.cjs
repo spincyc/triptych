@@ -91,11 +91,14 @@ if (testCase === 'exact-appointments') {
     assert.equal(binding.descriptor.ownConclusion, true);
     assert.equal(context.properRows[binding.descriptor.sourceIndex], binding.proper);
     const seating = S.seats(book, shown(book), context);
-    assert.equal(S.usableSlotOf(seating, binding.proper), book.slots.indexOf(slot));
+    // A day with preliminary lessons has one seat more before this one.
+    assert.equal(seating.slots[S.usableSlotOf(seating, binding.proper)].key, slot.key);
     assert.equal(S.usableSlotOf(seating, appointment.proper), -1, 'a name alone cannot bind the rite');
     if (appointment.proper === 'Oratio') {
       for (const proper of context.properRows.filter(row => row.name === 'Oratio' && row !== binding.proper)) {
-        assert.equal(S.usableSlotOf(seating, proper), -1, 'earlier Ember prayers stay unclaimed');
+        const seat = seating.slots[S.usableSlotOf(seating, proper)];
+        assert(!seat || ['preliminary-lessons', 'collecta'].includes(seat.key),
+          'earlier Ember prayers stand before the readings, never at this rite');
       }
     }
     checks++;

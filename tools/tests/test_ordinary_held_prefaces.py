@@ -8,7 +8,7 @@ import unittest
 
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, read_json
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[2]
 class HeldPrefaceExtents(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.file = json.loads((browser_data_root(ROOT) / 'structure/ordinary/roman-1962.json').read_text())
+        cls.file = read_json('structure/ordinary/roman-1962.json', ROOT)
         cls.elements = {e['key']: e for s in cls.file['sections'] for e in s['elements']}
         cls.inventory = tomllib.loads((ROOT / 'src/sources/inventories/roman-1962-ordo-missae-v1.toml').read_text())
         cls.sources = {}
@@ -99,7 +99,7 @@ class HeldPrefaceExtents(unittest.TestCase):
             reread = {row['element_key']: row['english'] for row in csv.DictReader(stream, delimiter='	')}
         bodies = {**self.complete_english, 'praefatio-de-apostolis': reread['praefatio-de-apostolis']}
         for calendar in ('roman-1962', 'roman-pre-1955'):
-            document = json.loads((browser_data_root(ROOT) / f'structure/ordinary/{calendar}.json').read_text())
+            document = read_json(f'structure/ordinary/{calendar}.json', ROOT)
             elements = {element['key']: element for section in document['sections']
                         for element in section['elements']}
             for key, source in bodies.items():

@@ -122,6 +122,7 @@ async function observe(cdp, url, debug) {
       calendarResult: debug.semantic.calendarResult || null,
       title: document.querySelector('.celebration-title')?.textContent || '',
       lesson: document.querySelector('[data-semantic-event-id="proper/roman-1962/pentecost/003"]')?.innerText || '',
+      books: document.querySelector('main, #reader-document')?.innerText || '',
       variableNodes: [...document.querySelectorAll('#reader-document [data-semantic-event-id]')]
         .filter(node => /praefatio-de-spiritu-sancto|communicantes-pentecoste|hanc-igitur-pascha-pentecoste/.test(node.dataset.semanticEventId))
         .map(node => ({ id: node.dataset.semanticEventId, text: node.innerText })),

@@ -9,7 +9,10 @@ import { createRequire } from 'node:module';
 
 const [root, data] = process.argv.slice(2);
 const read = path => fs.readFileSync(`${root}/src/web/browser/${path}`, 'utf8');
-const json = path => JSON.parse(fs.readFileSync(`${data}/structure/${path}`, 'utf8'));
+const json = path => {
+  const file = `${data}/structure/${path}`;
+  return JSON.parse(fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : zlib.gunzipSync(fs.readFileSync(file + '.gz')).toString('utf8'));
+};
 const Model = createRequire(import.meta.url)(`${root}/src/web/browser/liturgy/assembly-model.js`);
 const TECHNICAL = /_|`|\b(?:rows?|records?|recensions?|formular(?:y|ies)|source-\w+|witness\w*|unresolved|unverified|seated|artifact|projection|repository|PDF|OCR|schema|keys?|undefined|null|NaN)\b|\d{4}-\d\d-\d\d/;
 

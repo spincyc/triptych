@@ -151,7 +151,7 @@
     return row?.structure_file || ('structure/propers/' + id + '.json');
   }
 
-  function ordinaryPath(id) { return 'structure/ordinary/' + id + '.json'; }
+  function ordinaryPath(id) { return 'structure/ordinary/' + id + '.json.gz'; }
 
   function described(entry) {
     if (typeof entry === 'string') {

@@ -52,10 +52,13 @@ def _route(relative):
     return relative
 
 
-def _logical_years(document: dict) -> dict:
-    """The site packs its year files; here a year is a plain logical record."""
-    return {**document, "calendars": [{**row, "path": row["path"].removesuffix(".gz")}
-                                      for row in document["calendars"]]}
+def _logical(value):
+    """The site packs its large files; here each is a plain logical record."""
+    if isinstance(value, dict):
+        return {key: _logical(one) for key, one in value.items()}
+    if isinstance(value, list):
+        return [_logical(one) for one in value]
+    return value.removesuffix(".gz") if isinstance(value, str) and value.startswith("structure/") else value
 
 
 @contextmanager
@@ -151,10 +154,10 @@ def build_reader_indexes(root: Path, index=None) -> dict[str, bytes]:
         manifests = {
             "bibles.json": bible.manifest_document(servable),
             "structure/propers/index.json": {"default": propers.LANDING_MISSAL, "missals": offers},
-            "structure/calendar/index.json": _logical_years(days.index_document(indexes)),
+            "structure/calendar/index.json": _logical(days.index_document(indexes)),
             "structure/rubrics/index.json": rubrics.index_document(built_rubrics),
-            "structure/ordinary/index.json": ordinary.index_file(built_ordinary),
-            "structure/ordinary/editions.json": ordinary.editions_file(built_ordinary),
+            "structure/ordinary/index.json": _logical(ordinary.index_file(built_ordinary)),
+            "structure/ordinary/editions.json": _logical(ordinary.editions_file(built_ordinary)),
         }
         for one in built_ordinary:
             rites = ordinary.proper_rites_structure(one)

@@ -12,7 +12,7 @@ import tomllib
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, read_json
 
 ROOT = Path(os.environ.get('TRIPTYCH_REVIEW_ROOT', Path(__file__).resolve().parents[2]))
 SOURCE_ROOT = Path(os.environ.get('TRIPTYCH_COMMON_SOURCE_ROOT', ROOT))
@@ -37,7 +37,7 @@ class CommonGospelSeats(unittest.TestCase):
     def setUpClass(cls):
         cls.source = C.read_yaml(SOURCE_ROOT / 'src/sources/calendars/roman-1962/propers.yaml')
         cls.inventory = tomllib.loads((ORDINARY_ROOT / 'src/sources/inventories/roman-1962-ordo-missae-v1.toml').read_text())
-        cls.ordinary = json.loads((browser_data_root(ROOT) / 'structure/ordinary/roman-1962.json').read_text())
+        cls.ordinary = read_json('structure/ordinary/roman-1962.json', ROOT)
         # The inventory now declares a rite-held slot (oratio-super-populum);
         # slot_table validates it only against the generated ordinary's own
         # declared proper_rites, as the producer itself does.

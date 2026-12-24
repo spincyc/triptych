@@ -9,7 +9,7 @@ import unittest
 
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, read_json
 
 ROOT = Path(__file__).resolve().parents[2]
 LITURGY = ROOT / "src/web/browser/liturgy"
@@ -242,9 +242,7 @@ class LiturgyReaderVisualResetTest(unittest.TestCase):
     def test_instrument_response_safe_areas_and_print_reset_are_exact(self) -> None:
         css = held(INSTRUMENT)
 
-        ordinary = json.loads(held(
-            browser_data_root(ROOT) / 'structure/ordinary/postconciliar.json'
-        ))
+        ordinary = read_json('structure/ordinary/postconciliar.json', ROOT)
         elements = [
             element
             for section in ordinary["sections"]

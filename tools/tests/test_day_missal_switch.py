@@ -26,7 +26,7 @@ from pathlib import Path
 
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, read_json
 
 ROOT = Path(__file__).resolve().parents[2]
 READER = ROOT / "src/web/browser/liturgy/day-reader.js"
@@ -472,8 +472,7 @@ class DayMissalSwitchTests(unittest.TestCase):
         self.assertEqual(resolved["resolved"], EASTER_4)
 
     def test_edition_changes_clear_all_ordinary_variants_but_date_changes_keep_them(self) -> None:
-        ordinary = json.loads((browser_data_root(ROOT) / 'structure/ordinary/postconciliar.json')
-                              .read_text(encoding="utf-8"))
+        ordinary = read_json('structure/ordinary/postconciliar.json', ROOT)
         variants = {
             group["group"]: group["options"][-1]["id"]
             for group in ordinary["variants"]

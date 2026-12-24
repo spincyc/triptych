@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import csv
+import gzip
 import hashlib
 import json
 import re
@@ -98,6 +99,8 @@ class GeneratedDataTests(unittest.TestCase):
         subprocess.run([sys.executable, str(ROOT / "tools/mass-ordinary"), "structure", "--out", held],
                        cwd=ROOT, check=True, capture_output=True, text=True)
         cls.data = Path(held) / "structure/ordinary"
+        for packed in sorted(cls.data.glob("*.json.gz")):  # unpacked for the scripts that open it themselves
+            packed.with_suffix("").write_bytes(gzip.decompress(packed.read_bytes()))
         cls.editions = json.loads((cls.data / "editions.json").read_text(encoding="utf-8"))
         cls.listed = {row["id"]: row for rite in cls.editions["rites"] for row in rite["editions"]}
 
@@ -123,7 +126,7 @@ class GeneratedDataTests(unittest.TestCase):
             with self.subTest(key=row["key"]):
                 shown = self.listed[row["key"]]
                 file = json.loads((self.data / f"{row['key']}.json").read_text(encoding="utf-8"))
-                self.assertEqual(shown["file"], f"structure/ordinary/{row['key']}.json")
+                self.assertEqual(shown["file"], f"structure/ordinary/{row['key']}.json.gz")
                 self.assertEqual(shown["languages"], ["la"])
                 self.assertEqual((file["capability"], file["slots"]), ("ordinary-only", []))
                 for section in file["sections"]:
@@ -139,7 +142,7 @@ class GeneratedDataTests(unittest.TestCase):
                 file = json.loads((self.data / f"{calendar}.json").read_text(encoding="utf-8"))
                 shown = self.listed[calendar]
                 self.assertEqual("undated" in file, calendar in UNDATED)
-                self.assertEqual(shown.get("file"), f"structure/ordinary/{calendar}.json" if calendar in UNDATED else None)
+                self.assertEqual(shown.get("file"), f"structure/ordinary/{calendar}.json.gz" if calendar in UNDATED else None)
 
     def undated(self, tool, calendar: str, **change: object) -> dict:
         """The compiled table, or the refusal, for one inventory's table with a change."""

@@ -16,7 +16,7 @@ test('settled Read URLs hint only their bounded manifests and selected data', ()
   assert.equal(day.length, 7);
   assert.ok(day.includes('https://reader.example/browse/structure/calendar/roman-1962/2026.json.gz'));
   assert.ok(day.includes('https://reader.example/browse/structure/propers/reader/roman-1962.json.gz'));
-  assert.ok(day.every(url => !url.includes('structure/ordinary/roman-1962.json')));
+  assert.ok(day.every(url => !url.includes('structure/ordinary/roman-1962.json.gz')));
   const propers = hints('propers', PROPERS);
   assert.equal(propers.length, 5);
   assert.ok(propers.includes('https://reader.example/browse/structure/propers/mass-packs/roman-1962/' +
@@ -34,7 +34,7 @@ test('the addresses the reader itself writes are hinted, for every edition and b
     assert.ok(read.includes('https://reader.example/browse/structure/rubrics/' + missal + '.json'));
     assert.ok(read.every(url => !url.includes('structure/ordinary/' + missal)));
     const full = hints('day', written.replace('MISSAL', missal).replace('MODE', 'missal'));
-    assert.ok(full.includes('https://reader.example/browse/structure/ordinary/' + missal + '.json'));
+    assert.ok(full.includes('https://reader.example/browse/structure/ordinary/' + missal + '.json.gz'));
     const propers = hints('propers', PROPERS.replace('roman-1962', missal) + '&mode=missal&rubrics=0');
     assert.equal(propers.length, 6);
     assert.ok(propers.some(url => url.includes('/mass-packs/' + missal + '/')));

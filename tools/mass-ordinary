@@ -5137,7 +5137,7 @@ def index_file(built: list[dict]) -> dict:
     built = [one for one in built if one.get("capability") != _missal_designators.ORDINARY_ONLY]
     return {
         "schema": OUT_SCHEMA,
-        "path": "structure/ordinary/{calendar}.json",
+        "path": "structure/ordinary/{calendar}.json.gz",
         "calendars": [
             {
                 "calendar": one["calendar"],
@@ -5189,7 +5189,7 @@ def editions_file(built: list[dict]) -> dict:
                 out["extent"] = ordinary["extent"]
             # Only a book that can be read without a date names its file here.
             if "extent" in ordinary or "undated" in ordinary:
-                out |= {"title": ordinary["title"], "file": f"structure/ordinary/{key}.json"}
+                out |= {"title": ordinary["title"], "file": book_path(key)}
         return out
 
     rows = [edition(row) for row in document.get("missals") or []]
@@ -5230,11 +5230,16 @@ def relative_paths(built: list[dict], whole: bool) -> dict[str, dict]:
         "structure/ordinary/editions.json": editions_file(built),
     } if whole else {}
     for one in built:
-        files["structure/ordinary/" + one["calendar"] + ".json"] = one
+        files[book_path(one["calendar"])] = one
         rites = proper_rites_structure(one)
         if rites is not None:
             files["structure/ordinary/" + one["calendar"] + "-rites.json"] = rites
     return files
+
+
+def book_path(calendar: str) -> str:
+    """One book's whole Order of Mass. The three large ones took 3.4 MB unpacked."""
+    return f"structure/ordinary/{calendar}.json.gz"
 
 
 def refuse_symlink_output(root: Path, target: Path) -> None:
@@ -5257,7 +5262,7 @@ def owned_orphans(out: Path, expected: set[str]) -> list[str]:
         return []
     found = []
     for path in directory.iterdir():
-        if path.suffix != ".json" or not (path.is_file() or path.is_symlink()):
+        if not path.name.endswith((".json", ".json.gz")) or not (path.is_file() or path.is_symlink()):
             continue
         relative = "structure/ordinary/" + path.name
         if relative not in expected:
@@ -5267,6 +5272,11 @@ def owned_orphans(out: Path, expected: set[str]) -> list[str]:
 
 def serialise(payload: dict) -> str:
     return json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n"
+
+
+def file_bytes(relative: str, payload: dict) -> bytes:
+    raw = serialise(payload).encode("utf-8")
+    return _gzip_packs.gzip_bytes(raw) if relative.endswith(".gz") else raw
 
 
 def build(arguments: argparse.Namespace) -> list[dict]:
@@ -5722,8 +5732,8 @@ def run_check(arguments: argparse.Namespace) -> dict:
     for relative, payload in files.items():
         target = out / relative
         refuse_symlink_output(out, target)
-        current = target.read_text(encoding="utf-8") if target.is_file() else None
-        if current != serialise(payload):
+        current = target.read_bytes() if target.is_file() else None
+        if current != file_bytes(relative, payload):
             stale.append(relative)
     if arguments.calendar is None:
         stale.extend(owned_orphans(out, set(files)))
@@ -5734,7 +5744,7 @@ def run_check(arguments: argparse.Namespace) -> dict:
     ]
     return {
         "calendars": [
-            summarise(one, "structure/ordinary/" + one["calendar"] + ".json" in stale)
+            summarise(one, book_path(one["calendar"]) in stale)
             for one in built
         ],
         "stale": sorted(stale),
@@ -5757,7 +5767,7 @@ def run_structure(arguments: argparse.Namespace) -> dict:
         target = out / relative
         refuse_symlink_output(out, target)
         target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_text(serialise(payload), encoding="utf-8")
+        target.write_bytes(file_bytes(relative, payload))
         written.append(str(target))
     removed = []
     if arguments.calendar is None:
