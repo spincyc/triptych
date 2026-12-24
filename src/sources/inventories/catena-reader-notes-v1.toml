@@ -1,0 +1,1091 @@
+schema = "triptych-catena-reader-notes/v1"
+reviewed_on = "2026-12-23"
+scope = """
+One line for a reader about an author whose standing or authorship needs saying, and one about an edition whose text is known to be damaged.
+Every author note states only what author-standing-v1.toml records. An empty `works` list means that the note applies to all the author's works.
+A note on who wrote one work may rest on that work's own record instead, and `sources` then names the record.
+Every edition note rests on that edition's own record, except where `basis` says otherwise.
+"""
+
+[[authors]]
+person_id = "origen"
+works = []
+note = "A teacher and priest of the third century, received as a Catholic writer but not as a Father or a saint. Some of his teaching was condemned after his death: his books at Alexandria in 400, and propositions from his On First Principles at Constantinople in 543."
+sources = ["https://www.newadvent.org/cathen/11306b.htm", "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070425.html"]
+
+[[authors]]
+person_id = "origen"
+works = ["work.origen.selecta-in-psalmos"]
+note = "These fragments on the Psalms are printed under Origen's name. They come from collections of comments, where the name set over a fragment does not prove who wrote it."
+sources = ["work.origen.selecta-in-psalmos"]
+
+[[authors]]
+person_id = "athanasius-of-alexandria"
+works = ["work.athanasius-of-alexandria.expositiones-in-psalmos"]
+note = "These expositions of the Psalms are printed under the name of Athanasius. The name is the printed edition's, and it does not settle who wrote them."
+sources = ["work.athanasius-of-alexandria.expositiones-in-psalmos"]
+
+[[authors]]
+person_id = "didymus-the-blind"
+works = []
+note = "Head of the school of Alexandria in the fourth century and a teacher of Jerome. He was condemned with other Origenists in 553 and again in later councils. The censure falls on his Origenist teaching. His teaching on the Trinity and on Christ is orthodox."
+sources = ["https://www.newadvent.org/cathen/04784a.htm"]
+
+[[authors]]
+person_id = "theodoret-of-cyrus"
+works = []
+note = "Bishop of Cyrus in the fifth century. The Second Council of Constantinople (553) condemned what he wrote against Cyril of Alexandria and the Council of Ephesus. His commentaries on Scripture were not condemned."
+sources = ["https://www.newadvent.org/cathen/04308b.htm", "https://www.newadvent.org/cathen/14574b.htm"]
+
+[[authors]]
+person_id = "eusebius-of-caesarea"
+works = []
+note = "Bishop of Caesarea in the fourth century. He signed the Nicene Creed, though his position in the Arian dispute was qualified. Fragments under his name come from later collections, and it is not settled that each one is his."
+sources = ["https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070613.html", "https://doi.org/10.31826/9781463241087-010"]
+
+[[authors]]
+person_id = "severian-of-gabala"
+works = []
+note = "Bishop of Gabala around 400, who preached at Constantinople. He quarrelled with John Chrysostom and was later reconciled with him."
+sources = ["https://www.newadvent.org/fathers/26016.htm"]
+
+[[authors]]
+person_id = "ambrosiaster"
+works = []
+note = "The name given to an unknown writer at Rome in the time of Pope Damasus (366–384). His teaching is orthodox except for a belief in the millennium."
+sources = ["https://www.newadvent.org/cathen/01406a.htm"]
+
+[[authors]]
+person_id = "victorinus-of-pettau"
+works = []
+note = "Bishop and martyr of the third century. An ancient list of approved and rejected books, the Decretum Gelasianum, places his works among the rejected. His own ending to the commentary on the Apocalypse expects an earthly thousand-year reign, and a later editor replaced it."
+sources = ["https://archive.org/details/corpusscriptorum0049unse/page/n30/mode/1up", "https://archive.org/details/gtu_32400004276022", "https://archive.org/details/corpusscriptorum0049unse/page/n10/mode/1up"]
+
+[[authors]]
+person_id = "hesychius-of-jerusalem"
+works = ["work.hesychius-of-jerusalem.commentarius-in-leviticum"]
+note = "Scholars doubt that this Latin commentary on Leviticus is by Hesychius of Jerusalem. Some give it to a later writer of the same name."
+sources = ["https://www.newadvent.org/cathen/07303b.htm"]
+
+[[authors]]
+person_id = "titus-of-bostra"
+works = ["work.titus-of-bostra.commentarius-in-lucam"]
+note = "Some fragments on Luke printed under the name of Titus are taken from Cyril of Alexandria."
+sources = ["https://www.newadvent.org/fathers/26013.htm", "https://www.newadvent.org/fathers/2708.htm", "https://doi.org/10.31826/9781463241087-010"]
+
+[[authors]]
+person_id = "haimo-of-auxerre"
+works = ["work.remigius-of-auxerre.commentarius-in-genesim"]
+note = "Printed under the name of Remigius of Auxerre since 1723. The commentary is by his teacher Haimo."
+sources = ["https://www.brepols.net/products/IS-9782503043616-1", "https://journals.openedition.org/cem/1081"]
+
+[[authors]]
+person_id = "john-of-varzy"
+works = ["work.bonaventure.commentarius-in-librum-sapientiae"]
+note = "Printed under the name of Bonaventure in 1893. Recent scholarship gives it to John of Varzy."
+sources = ["https://www.academia.edu/30380913/Opere_autentiche_e_spurie_edite_inedite_e_mal_edite_di_san_Bonaventura_da_Bagnoregio_bilancio_e_prospettive_in_Collectanea_Franciscana_86_2016_461_544", "work.bonaventure.commentarius-in-librum-sapientiae"]
+
+[[authors]]
+person_id = "walafrid-strabo"
+works = []
+note = "The Glossa ordinaria circulated under his name. That does not show that he wrote it."
+sources = ["https://www.newadvent.org/cathen/15526a.htm"]
+
+[[authors]]
+person_id = "theophylact-of-ohrid"
+works = []
+note = "Archbishop of Ohrid after the breach of 1054 between Rome and Constantinople. Catholic writers, Thomas Aquinas among them, have quoted his commentaries at length."
+sources = ["https://www.newadvent.org/cathen/01103b.htm", "https://www.newadvent.org/cathen/04157a.htm", "https://www.newadvent.org/cathen/05692b.htm", "https://www.corpusthomisticum.org/iopera.html", "work.theophylact-of-ohrid.enarratio-in-evangelium-ioannis"]
+
+[[authors]]
+person_id = "amalarius-of-metz"
+works = []
+note = "A ninth-century writer on the liturgy. A synod at Quierzy in 838 condemned his explanation of the parts of the divided Host."
+sources = ["https://www.newadvent.org/cathen/01376b.htm"]
+
+[[authors]]
+person_id = "maximus-of-turin"
+works = ["work.maximus-of-turin.homiliae"]
+note = "Some of the homilies printed under his name are of doubtful authorship. Homily 108 is also printed as Sermon 50 of Peter Chrysologus."
+sources = ["https://www.newadvent.org/cathen/10081a.htm", "https://www.newadvent.org/cathen/06001a.htm", "https://archive.org/download/romanmartyrology00cathuoft/romanmartyrology00cathuoft_djvu.txt"]
+
+[[authors]]
+person_id = "martin-luther"
+works = []
+note = "Not a Catholic writer. Leo X declared him excommunicated in 1521."
+sources = ["https://www.papalencyclicals.net/leo10/l10decet.htm", "work.martin-luther.lectures-on-genesis"]
+
+[[editions]]
+edition_id = "edition.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-claude"
+note = "Translated from a machine-read scan. An ellipsis or a bracket marks a place that could not be read."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-pg27-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it. Psalm numbers are wrong in sections 21–26, and section 33 is cut short."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.augustine.de-civitate-dei.1610-george-eld-tcp"
+note = "Transcribed from microfilm. Some words are marked as illegible."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.augustine.de-genesi-ad-litteram-imperfectus-liber.zycha-csel-28-1-leipzig-2014"
+note = "Machine-read from a scan of the printed edition and not corrected against it. It has obvious errors, for example “legum Christum” for “Iesum Christum” in chapter 1."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource"
+note = "A digital transcription that has not been compared with the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.augustine.enarrationes-in-psalmos.2026-12-12-latin-migne-wikisource"
+note = "A digital transcription that has not been compared with the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.augustine.enarrationes-in-psalmos.2026-12-16-latin-migne-wikisource"
+note = "A digital transcription that has not been compared with the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.augustine.in-epistulam-iohannis-ad-parthos-tractatus-decem.sophia-scriptura-claude"
+note = "Translated from machine-read Latin that was not corrected against the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.augustine.in-epistulam-iohannis-ad-parthos-tractatus-decem.sophia-scriptura-migne-latin"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.augustine.in-iohannis-evangelium-tractatus.leipzig-2014-migne-pl35"
+note = "Machine-read from a scan. The publisher’s section labels are unreliable."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.basil-of-caesarea.homiliae-in-psalmos.2026-sophia-scriptura-claude"
+note = "Translated from a machine-read scan. An ellipsis or a bracket marks a place that could not be read."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.basil-of-caesarea.homiliae-in-psalmos.2026-sophia-scriptura-pg29-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentaria-in-apocalypsin.2026-lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-abdiam-prophetam.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-acta-apostolorum.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-aggaeum-prophetam.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-amos-prophetam.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-canticum-canticorum.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-danielem-prophetam.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-deuteronomium.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-ecclesiasten.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-ecclesiasticum.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-epistolam-ad-colossenses.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-epistolam-ad-ephesios.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-epistolam-ad-galatas.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-latin-hebrews"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-epistolam-ad-philemonem.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-epistolam-ad-philippenses.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-epistolam-ad-romanos.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-epistolam-ad-titum.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-epistolam-sancti-iudae-apostoli.lapide-org-uanl-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-evangelium-secundum-ioannem.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-evangelium-secundum-marcum.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-exodum.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-ezechielem-prophetam.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-genesim.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-habacuc-prophetam.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-ieremiam-prophetam.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-ioel-prophetam.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-ionam-prophetam.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-lamentationes-ieremiae.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-leviticum.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-librum-esther.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-librum-iosue.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-librum-iudicum.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-librum-iudith.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-librum-ruth.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-librum-sapientiae.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-librum-tobiae.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-malachiam-prophetam.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-michaeam-prophetam.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-nahum-prophetam.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-numeros.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-osee-prophetam.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-primam-epistolam-ad-corinthios.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-primam-epistolam-ad-thessalonicenses.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-primam-epistolam-ad-timotheum.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-primam-sancti-petri-epistolam.lapide-org-uanl-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-primum-librum-esdrae.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-primum-librum-machabaeorum.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-primum-librum-paralipomenon.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-primum-librum-regum.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-prophetiam-baruch.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-proverbia-salomonis.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-quartum-librum-regum.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-secundam-epistolam-ad-corinthios.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-secundam-epistolam-ad-thessalonicenses.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-secundam-epistolam-ad-timotheum.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-secundam-sancti-ioannis-epistolam.lapide-org-uanl-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-secundam-sancti-petri-epistolam.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-secundum-librum-esdrae.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-secundum-librum-machabaeorum.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-secundum-librum-paralipomenon.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-secundum-librum-regum.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-sophoniam-prophetam.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-tertiam-sancti-ioannis-epistolam.lapide-org-uanl-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-tertium-librum-regum.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cornelius-a-lapide.commentarius-in-zachariam-prophetam.lapide-org-latin"
+note = "Machine-read by the publisher from the Paris printing of 1891 and matched to its English afterwards. We compared it by machine with the Paris printing of 1866 and hold back the passages whose wording was not found there."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-claude"
+note = "Translated from a machine-read scan. An ellipsis or a bracket marks a place that could not be read."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cyril-of-alexandria.commentarius-in-matthaeum.2026-sophia-scriptura-pg72-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cyril-of-alexandria.commentarius-in-xii-prophetas-minores.2026-sophia-scriptura-claude"
+note = "Translated from machine-read Greek. An ellipsis marks a place where the reading broke off."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cyril-of-alexandria.commentarius-in-xii-prophetas-minores.2026-sophia-scriptura-pg71-72-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it. Some lines were lost in the scan."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.didymus-the-blind.enarratio-in-epistulas-catholicas.2026-sophia-scriptura-pg39-latin"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.didymus-the-blind.fragmenta-in-psalmos.2026-sophia-scriptura-pg39-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it. About 190 more printed fragments are not included. It is disputed which fragments are by Didymus."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-pg23-24-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.eusebius-of-caesarea.commentarius-in-isaiam.2026-sophia-scriptura-pg24-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.eusebius-of-caesarea.quaestiones-ad-marinum.2026-sophia-scriptura-pg22-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.eusebius-of-caesarea.quaestiones-ad-stephanum.2026-sophia-scriptura-pg22-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.gregory-of-nyssa.apologia-in-hexaemeron.2026-sophia-scriptura-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it. It has gaps."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.gregory-of-nyssa.de-beatitudinibus.2026-sophia-scriptura-pg44-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.gregory-of-nyssa.de-hominis-opificio.2026-sophia-scriptura-claude"
+note = "Translated from a machine-read scan. An ellipsis marks omitted lines, and some sections have gaps."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.gregory-of-nyssa.de-oratione-dominica.2026-sophia-scriptura-pg44-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.gregory-of-nyssa.de-vita-moysis.2026-sophia-scriptura-pg44-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.gregory-of-nyssa.homiliae-in-canticum-canticorum.2026-sophia-scriptura-pg44-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.gregory-of-nyssa.homiliae-in-ecclesiasten.2026-sophia-scriptura-claude"
+note = "Translated from a machine-read scan. An ellipsis or a bracket marks a place that could not be read."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.gregory-of-nyssa.homiliae-in-ecclesiasten.2026-sophia-scriptura-pg44-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.gregory-of-nyssa.in-inscriptiones-psalmorum.2026-sophia-scriptura-pg44-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.gregory-thaumaturgus.metaphrasis-in-ecclesiastem.2026-sophia-scriptura-pg10-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.hesychius-of-jerusalem.capita-in-duodecim-prophetas.2026-sophia-scriptura-pg93-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.hesychius-of-jerusalem.collectio-difficultatum-et-solutionum.2026-sophia-scriptura-pg93-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.hesychius-of-jerusalem.commentarius-in-leviticum.2026-sophia-scriptura-pg93-latin"
+note = "Machine-read from a scan of the printed edition and not corrected against it. The end of 3.12 stands in 4.0, and the end of 4.14 in 5.0."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.hesychius-of-jerusalem.fragmenta-in-acta-et-epistulas.2026-sophia-scriptura-pg93-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.hesychius-of-jerusalem.fragmenta-in-isaiam.2026-sophia-scriptura-pg93-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.hesychius-of-jerusalem.fragmenta-in-psalmos.2026-sophia-scriptura-pg93-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it. Some Psalm headings were lost, so a passage can run on into the next Psalm."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.hilary-of-poitiers.commentarius-in-matthaeum.2026-sophia-scriptura-pl9-latin"
+note = "This digital text has many reading errors."
+basis = "fidelity review, 2026-12"
+
+[[editions]]
+edition_id = "edition.hippolytus-of-rome.commentarium-in-danielem.2026-sophia-scriptura-gcs1-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.hippolytus-of-rome.de-benedictionibus-isaac-iacob-et-moysis.2026-sophia-scriptura-gcs1-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.hippolytus-of-rome.fragmenta-et-homiliae-in-vetus-testamentum.2026-sophia-scriptura-gcs1-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.hippolytus-of-rome.fragmenta-in-scripturam-sacram.2026-sophia-scriptura-gcs1-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.jerome.commentarii-in-ieremiam.2026-sophia-scriptura-claude"
+note = "Translated from a machine reading that captures roughly 85 to 90 per cent of the printed Latin."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.jerome.commentarii-in-ieremiam.2026-sophia-scriptura-csel59-latin"
+note = "Incomplete. The publisher says that its machine reading captures roughly 85 to 90 per cent of the printed text and that some chapter numbers are missing."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin"
+note = "This digital text has many reading errors."
+basis = "fidelity review, 2026-12"
+
+[[editions]]
+edition_id = "edition.john-chrysostom.commentarius-in-isaiam.2026-sophia-scriptura-pg56-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.john-chrysostom.de-davide-et-saule.2026-sophia-scriptura-pg54-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.john-chrysostom.expositio-in-psalmos.2026-sophia-scriptura-pg55-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.john-chrysostom.homiliae-de-anna.2026-sophia-scriptura-pg54-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.john-chrysostom.homiliae-in-genesim.sophia-scriptura-claude-english"
+note = "Translated from machine-read Greek that does not preserve every printed homily in full."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.john-chrysostom.homiliae-in-genesim.sophia-scriptura-pg53-54-greek"
+note = "Machine-read from a scan. It does not preserve every printed homily in full."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.john-chrysostom.homiliae-in-oziam.2026-sophia-scriptura-pg56-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.john-chrysostom.homilies-on-acts.2026-sophia-scriptura-pg60-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.john-chrysostom.homilies-on-ephesians.2026-sophia-scriptura-pg62-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.john-chrysostom.homilies-on-first-corinthians.2026-sophia-scriptura-pg61-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.john-chrysostom.homilies-on-first-timothy.sophia-scriptura-claude-opus-5-5"
+note = "Translated from damaged machine-read Greek."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.john-chrysostom.homilies-on-philemon.sophia-scriptura-claude-opus-5-5"
+note = "Translated from damaged machine-read Greek."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.john-chrysostom.homilies-on-philippians.sophia-scriptura-claude-opus-5-5"
+note = "Translated from damaged machine-read Greek."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.john-chrysostom.homilies-on-romans.2026-sophia-scriptura-pg60-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.john-chrysostom.homilies-on-second-thessalonians.sophia-scriptura-claude-opus-5-5"
+note = "Translated from damaged machine-read Greek. The publisher records gaps, displaced and shortened passages, and readings it supplied."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.john-chrysostom.homilies-on-titus.sophia-scriptura-claude-opus-5-5"
+note = "Translated from damaged machine-read Greek."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.john-chrysostom.in-epistulam-ad-galatas-commentarius.2026-sophia-scriptura-pg61-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.john-chrysostom.in-principium-actorum.2026-sophia-scriptura-pg51-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.methodius-of-olympus.fragmenta-in-iob.2026-sophia-scriptura-gcs27-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.origen.commentariorum-series-in-matthaeum.2026-sophia-scriptura-pg13-latin"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.origen.commentarium-in-matthaeum.2026-sophia-scriptura-pg13-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.origen.commentarius-in-canticum-canticorum.2026-sophia-scriptura-pg13-latin"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.origen.commentarius-in-epistolam-ad-romanos.2026-sophia-scriptura-pg14-latin"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.origen.eclogae-in-exodum-et-iudices.2026-sophia-scriptura-pg12-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.origen.eclogae-in-primum-librum-regnorum.2026-sophia-scriptura-pg12-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.origen.fragmenta-in-canticum-canticorum.2026-sophia-scriptura-pg17-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.origen.fragmenta-in-evangelium-ioannis.2026-sophia-scriptura-gcs10-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.origen.fragmenta-in-evangelium-matthaei.2026-sophia-scriptura-pg17-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.origen.fragmenta-in-iob.2026-sophia-scriptura-pg17-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.origen.fragmenta-in-lucam.2026-sophia-scriptura-pg17-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.origen.fragmenta-in-primam-epistolam-ad-corinthios.2026-sophia-scriptura-jenkins-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.origen.fragmenta-in-proverbia.2026-sophia-scriptura-pg17-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.origen.homilia-in-primum-librum-regnorum.2026-sophia-scriptura-pg12-latin"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.origen.homiliae-in-ezechielem.2026-sophia-scriptura-pg13-latin"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.origen.homiliae-in-iesu-nave.2026-sophia-scriptura-pg12-latin"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.origen.homiliae-in-isaiam.2026-sophia-scriptura-pl24-latin"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.origen.homiliae-in-iudices.2026-sophia-scriptura-pg12-latin"
+note = "Machine-read from a scan. Lines lost in the scan were supplied from another edition, and remaining errors were left as they stand."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.origen.homiliae-in-leviticum.2026-sophia-scriptura-pg12-latin"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.origen.homiliae-in-lucam.2026-12-03-latin-migne-wikisource"
+note = "A digital transcription that has not been compared with the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.origen.homiliae-in-numeros.2026-sophia-scriptura-pg12-latin"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.origen.homiliae-in-psalmos-36-38.2026-sophia-scriptura-pg12-latin"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.origen.selecta-in-psalmos.2026-sophia-scriptura-pg12-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.prosper-of-aquitaine.expositio-psalmorum-c-cl.2026-sophia-scriptura-pl51-latin"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.severian-of-gabala.de-serpente.2026-sophia-scriptura-pg56-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.severian-of-gabala.in-cosmogoniam-homiliae.2026-sophia-scriptura-claude"
+note = "Translated from a machine-read scan. All six homilies have gaps."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.severian-of-gabala.in-illud-in-principio-erat-verbum.2026-sophia-scriptura-pg63-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.severian-of-gabala.in-illud-non-quod-volo-facio.2026-sophia-scriptura-pg59-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.severian-of-gabala.in-illud-quomodo-hic-litteras-scit.2026-sophia-scriptura-pg59-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.theodoret-of-cyrus.commentarius-in-danielem.2026-sophia-scriptura-claude"
+note = "Translated from a machine-read scan. An ellipsis or a bracket marks a place that could not be read."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.theodoret-of-cyrus.commentarius-in-danielem.2026-sophia-scriptura-pg81-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it. An ellipsis marks a gap."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.theodoret-of-cyrus.commentarius-in-ieremiam-baruch-et-lamentationes.2026-sophia-scriptura-pg81-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it. An ellipsis marks a place that could not be read."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.theodoret-of-cyrus.interpretatio-epistolae-ad-colossenses.2026-sophia-scriptura-pg82-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.theodoret-of-cyrus.interpretatio-epistolae-ad-ephesios.2026-sophia-scriptura-pg82-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.theodoret-of-cyrus.interpretatio-epistolae-ad-galatas.2026-sophia-scriptura-pg82-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.theodoret-of-cyrus.interpretatio-epistolae-ad-hebraeos.2026-sophia-scriptura-pg82-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.theodoret-of-cyrus.interpretatio-epistolae-ad-philippenses.2026-sophia-scriptura-pg82-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.2026-sophia-scriptura-pg82-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it. An ellipsis marks a loss in the scan."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.theodoret-of-cyrus.interpretatio-epistolae-i-ad-thessalonicenses.2026-sophia-scriptura-pg82-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.theodoret-of-cyrus.interpretatio-epistolae-ii-ad-timotheum.2026-sophia-scriptura-pg82-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.theodoret-of-cyrus.interpretatio-epistolae-primae-ad-corinthios.2026-sophia-scriptura-pg82-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.theodoret-of-cyrus.interpretatio-epistolae-primae-ad-timotheum.2026-sophia-scriptura-pg82-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.theodoret-of-cyrus.interpretatio-epistolae-secundae-ad-corinthios.2026-sophia-scriptura-pg82-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.theodoret-of-cyrus.interpretatio-epistolae-secundae-ad-thessalonicenses.sophia-scriptura-migne-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.theodoret-of-cyrus.interpretatio-in-canticum-canticorum.2026-sophia-scriptura-pg81-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.theodoret-of-cyrus.interpretatio-in-ezechielem.2026-sophia-scriptura-pg81-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.theodoret-of-cyrus.interpretatio-in-xii-prophetas-minores.2026-sophia-scriptura-pg81-greek"
+note = "Machine-read from a scan of the printed edition and not corrected against it."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.theodoret-of-cyrus.quaestiones-in-libros-regnorum-et-paralipomenon.2026-sophia-scriptura-pg80-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.theodoret-of-cyrus.quaestiones-in-octateuchum.sophia-scriptura-pg80-greek"
+note = "Machine-read from a scan of the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.theophylact-of-ohrid.enarratio-in-evangelium-ioannis.migne-pg-124-latin-column-1864"
+note = "A digital transcription that has not been compared with the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45"
+note = "A digital transcription that has not been compared with the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09"
+note = "A digital transcription that has not been compared with the printed edition."
+basis = "edition record"
+
+[[editions]]
+edition_id = "edition.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03"
+note = "A digital transcription that has not been compared with the printed edition."
+basis = "edition record"

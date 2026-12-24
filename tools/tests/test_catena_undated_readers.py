@@ -5,7 +5,6 @@ import importlib.util
 import json
 import subprocess
 import sys
-import tempfile
 import unittest
 from unittest.mock import patch
 
@@ -61,36 +60,6 @@ def fixture_files(spine):
     return files
 
 
-def run(root, scenarios, extra_inspection=False):
-    harness = production.REPLAY
-    if extra_inspection:
-        marker = "    chapterNames: withClass('chapter-name').map(text),"
-        assert marker in harness
-        harness = harness.replace(marker, marker + """
-    compositionLabels: withClass('fragment-date').map(text),
-    dateReasons: withClass('fragment-basis').map(text),
-    datedIds: withClass('chain').filter((node) =>
-      node.parentNode && new ClassList(node.parentNode).contains('chain-column'))
-      .flatMap((node) => node.descendants().filter((one) =>
-        new ClassList(one).contains('fragment-whole')).map((one) => one.href.split('=')[1])),
-    undatedIds: withClass('aside').filter((node) =>
-      node.getAttribute('data-date-state') === 'unestablished')
-      .flatMap((node) => node.descendants().filter((one) =>
-        new ClassList(one).contains('fragment-whole')).map((one) => one.href.split('=')[1])),
-""")
-    scratch = ROOT / ".scratch"
-    scratch.mkdir(exist_ok=True)
-    with tempfile.TemporaryDirectory(prefix="catena-undated-", dir=scratch) as folder:
-        script, plan = Path(folder) / "replay.cjs", Path(folder) / "plan.json"
-        script.write_text(harness)
-        plan.write_text(json.dumps(scenarios))
-        done = subprocess.run(["node", str(script), str(root), str(plan)], capture_output=True, text=True, timeout=60)
-        if done.returncode:
-            raise AssertionError(done.stderr)
-        return json.loads(done.stdout)
-
-
-
 @unittest.skipUnless(production.NODE, "node is required for the Catena consumer model")
 class UndatedConsumerTest(unittest.TestCase):
     @classmethod
@@ -103,39 +72,43 @@ class UndatedConsumerTest(unittest.TestCase):
         ]
         only = dict(SPINE, fragments=[row for row in SPINE["fragments"] if "unknown" in row["id"]])
         scenarios.append({"name": "only", "hash": production.GEN1, "files": fixture_files(only)})
-        cls.pages = run(ROOT, scenarios, True)
+        cls.pages = production.Pages(scenarios)
+        cls.addClassCleanup(cls.pages.close)
+
+    def listed(self, page, undated):
+        return [one["id"] for one in page["listed"] if one["undated"] == undated]
 
     def test_the_chronological_chain_and_undated_section_are_separate(self):
         page = self.pages["mixed"]
         self.assertNotIn("error", page, page.get("error"))
-        self.assertEqual(page["datedIds"], ["fixture.known-a", "fixture.known-b"])
-        self.assertEqual(page["undatedIds"], ["fixture.unknown-a", "fixture.unknown-z"])
-        self.assertIn(LABEL, page["sectionHeadings"])
+        self.assertEqual(self.listed(page, False), ["fixture.known-a", "fixture.known-b"])
+        self.assertEqual(self.listed(page, True), ["fixture.unknown-a", "fixture.unknown-z"])
+        self.assertEqual([one["id"] for one in page["listed"]][:2], self.listed(page, False), "the dated come first")
+        self.assertEqual(page["undatedHeads"], ["Year of writing not established"])
         self.assertEqual(page["fragmentCount"], 4)
-        self.assertEqual(page["tallyText"], "4 fragments held")
+        self.assertEqual(page["tallyText"], "4 works · 4 passages")
 
-    def test_undated_rows_show_a_label_and_one_reason_even_after_loading(self):
+    def test_undated_works_claim_no_year_and_give_one_reason(self):
         page = self.pages["mixed"]["snapshots"]["opened"]
-        self.assertEqual(page["compositionLabels"], ["300", "500", LABEL, LABEL])
+        self.assertEqual([one["date"] for one in page["works"]], ["300", "500", None, None])
         for reason in (REASON_A, REASON_Z):
-            self.assertEqual(page["dateReasons"].count("Date — " + reason), 1)
+            self.assertEqual(page["fragmentNotes"].count("Date: " + reason), 1)
         self.assertEqual(len(page["fragmentTexts"]), 4)
         self.assertTrue(all("Explicit synthetic test text" in text for text in page["fragmentTexts"]))
-        self.assertTrue(all(href in page["undatedIds"] for href in ("fixture.unknown-a", "fixture.unknown-z")))
 
     def test_voices_include_both_date_classes_without_substitution(self):
         original, english = self.pages["original"], self.pages["english"]
-        self.assertEqual(original["datedIds"], ["fixture.known-a", "fixture.known-b"])
-        self.assertEqual(original["undatedIds"], ["fixture.unknown-a"])
-        self.assertEqual(english["datedIds"], [])
-        self.assertEqual(english["undatedIds"], ["fixture.unknown-z"])
-        self.assertIn("4 fragments held", english["tallyText"])
+        self.assertEqual(self.listed(original, False), ["fixture.known-a", "fixture.known-b"])
+        self.assertEqual(self.listed(original, True), ["fixture.unknown-a"])
+        self.assertEqual(self.listed(english, False), [])
+        self.assertEqual(self.listed(english, True), ["fixture.unknown-z"])
+        self.assertIn("3 more passages in other languages.", " ".join(english["notes"]))
 
     def test_an_undated_only_chapter_has_no_pretend_dated_chain(self):
         page = self.pages["only"]
-        self.assertEqual(page["datedIds"], [])
-        self.assertEqual(page["undatedIds"], ["fixture.unknown-a", "fixture.unknown-z"])
-        self.assertEqual(page["tallyText"], "2 fragments held")
+        self.assertEqual(self.listed(page, False), [])
+        self.assertEqual(self.listed(page, True), ["fixture.unknown-a", "fixture.unknown-z"])
+        self.assertEqual(page["tallyText"], "2 works · 2 passages")
         self.assertEqual(page["busy"], "false")
 
     def test_exact_explicit_metadata_is_required(self):

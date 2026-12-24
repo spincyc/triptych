@@ -120,7 +120,7 @@ class PassageReadersTest(unittest.TestCase):
             destination.parent.mkdir(parents=True, exist_ok=True)
             destination.write_text(json.dumps(value))
         index = json.loads((data / "structure/catena/index.json").read_text(encoding="utf-8"))
-        for key in ("apparatus_packs", "text_packs", "book_packs"):
+        for key in ("chapter_packs", "text_parts"):
             index.pop(key, None)
         (cls.fixture / "structure/catena/index.json").write_text(json.dumps(index), encoding="utf-8")
         for name in ("bibles.json", "structure/catena/scripture", "structure/paragraphs"):
@@ -131,13 +131,11 @@ class PassageReadersTest(unittest.TestCase):
         scenarios = [
             {"name": "focus", "hash": base + "&verses=3-4", "files": files,
              "steps": [{"do": "openEveryFragment", "label": "opened"}]},
-            {"name": "separate", "hash": base + "&verses=11&voice=original", "files": files},
+            {"name": "separate", "hash": base + "&verses=11&voice=original", "files": files,
+             "steps": [{"do": "openFirstFragment", "label": "opened"}]},
             {"name": "voice", "hash": base + "&verses=3-4&voice=original", "files": files},
             {"name": "empty", "hash": base + "&verses=5-6", "files": files},
             {"name": "voice-empty", "hash": base + "&verses=1&voice=translation:en", "files": files},
-            {"name": "hidden", "hash": base + "&verses=3-4", "files": files,
-             "steps": [{"do": "toggleAuthor", "author": "Author A", "label": "hide-a"},
-                       {"do": "toggleAuthor", "author": "Author B", "label": "hidden"}]},
             {"name": "history", "hash": base + "&verses=3-4", "files": files,
              "steps": [{"do": "hash", "value": base + "&verses=1", "label": "back"},
                        {"do": "hash", "value": base + "&verses=3-4", "label": "forward"}]},
@@ -145,18 +143,14 @@ class PassageReadersTest(unittest.TestCase):
             {"name": "duplicate", "hash": base + "&verses=3&verses=4", "files": files},
             {"name": "outside", "hash": base + "&verses=999", "files": files},
             {"name": "input", "hash": base, "files": files,
-             "steps": [{"do": "setVerses", "value": "3-4", "label": "focus"},
-                       {"do": "setVerses", "value": "999", "label": "refused"},
-                       {"do": "clearVerses", "label": "clear"}]},
+             "steps": [{"do": "refer", "value": "Genesis 1:3-4", "label": "focus"},
+                       {"do": "refer", "value": "Genesis 1:999", "label": "refused"},
+                       {"do": "refer", "value": "Genesis 1", "label": "clear"}]},
             {"name": "chapter", "hash": base + "&verses=3-4", "files": files,
              "steps": [{"do": "selectChapter", "value": "2", "label": "next"}]},
         ]
-        script, plan = cls.path / "replay.cjs", cls.path / "plan.json"
-        script.write_text(production.REPLAY)
-        plan.write_text(json.dumps(scenarios))
-        done = subprocess.run([NODE, str(script), str(ROOT), str(plan)], check=True,
-                              capture_output=True, text=True, timeout=60)
-        cls.pages = json.loads(done.stdout)
+        cls.pages = production.Pages(scenarios)
+        cls.addClassCleanup(cls.pages.close)
 
     def adapter(self, fn, *args):
         request = {"id": 1, "adapter": "catena", "fn": fn, "args": args}
@@ -175,16 +169,16 @@ class PassageReadersTest(unittest.TestCase):
                 self.assertNotIn("error", page, page)
                 view = self.adapter("view", "Gen", 1, "douay-rheims", voice, verses)
                 self.assertEqual(page["fragmentIds"], [row["id"] for row in view["chain"]["fragments"]])
-                self.assertEqual(page["referenceText"], view["reference"])
-                for note in view["chain"]["notes"]:
-                    self.assertIn(note, page["asideNotes"])
-                self.assertTrue(all(not group["open"] for group in page["authorGroups"]))
+                self.assertEqual(page["referenceText"], view["reference"].replace("-", "–"))
+                self.assertEqual(page["selectValues"]["chapter"], "1")
+                self.assertEqual(page["snapshots"]["start"]["openIds"], [], "nothing opens by itself")
 
     def test_focusing_a_second_range_preserves_every_address_in_both_readers(self):
-        page = self.pages["separate"]
+        page = self.pages["separate"]["snapshots"]["opened"]
         self.assertEqual(page["fragmentIds"], ["fixture.before"])
+        self.assertEqual([(one["start"], one["end"]) for one in page["listed"][0]["spans"]], [(1, 2), (11, 11)])
+        self.assertEqual([one[0] for one in page["openPassages"][0]["places"]], ["2 Samuel 7:14–15"])
         label = "Genesis 1:1-2; Genesis 1:11; 2 Samuel 7:14-15"
-        self.assertEqual(page["extents"], [label])
         view = self.adapter("view", "Gen", 1, "douay-rheims", "original", "11")
         row, = view["chain"]["fragments"]
         self.assertEqual(row["extent"], label)
@@ -193,11 +187,12 @@ class PassageReadersTest(unittest.TestCase):
 
     def test_empty_focus_is_not_an_empty_chapter_and_does_not_fetch_text(self):
         page = self.pages["empty"]
-        self.assertIn("5 fragments held", page["tallyText"])
-        self.assertIn("0 fragments match", page["tallyText"])
-        self.assertTrue(any("No renderable fragment" in note for note in page["asideNotes"]))
+        self.assertIsNone(page["tallyText"])
+        self.assertEqual(page["empty"].removesuffix("Show the whole chapter"),
+                         "No passage here is recorded on Genesis 1:5–6. The chapter has 5 passages.")
+        self.assertEqual(page["emptyActions"], ["Show the whole chapter"])
         self.assertFalse(any("/catena/text/" in path for path in page["fetched"]))
-        self.assertIn("1 fragment matches", self.pages["voice"]["tallyText"])
+        self.assertEqual(self.pages["voice"]["tallyText"], "1 work · 1 passage")
 
     def test_history_restores_focus_without_new_history_entries(self):
         page = self.pages["history"]
@@ -222,14 +217,11 @@ class PassageReadersTest(unittest.TestCase):
         self.assertEqual(len(page["snapshots"]["clear"]["fragmentIds"]), 5)
         self.assertNotIn("verses=", page["snapshots"]["clear"]["hash"])
 
-    def test_excluding_every_author_has_equivalent_recovery_text(self):
-        page = self.pages["hidden"]
+    def test_excluding_every_author_says_so_in_the_terminal(self):
         view = self.adapter("view", "Gen", 1, "douay-rheims", "", "3-4", ["Author A", "Author B"])
         self.assertEqual(view["chain"]["fragments"], [])
         self.assertEqual(view["chain"]["authors"], ["Author A", "Author B"])
-        self.assertIn(view["chain"]["notes"][0], page["asideNotes"])
-        self.assertTrue(page["authorFilterOpen"])
-        self.assertTrue(all(row["hidden"] for row in page["authorGroups"]))
+        self.assertTrue(view["chain"]["notes"][0])
 
     def test_moving_chapter_clears_the_old_verse_range(self):
         page = self.pages["chapter"]["snapshots"]["next"]
@@ -239,7 +231,7 @@ class PassageReadersTest(unittest.TestCase):
     def test_full_source_text_and_provenance_remain_accessible(self):
         page = self.pages["focus"]["snapshots"]["opened"]
         self.assertEqual(len(page["fragmentTexts"]), 2)
-        self.assertIn("Genesis 1:2-4", page["extents"])
+        self.assertEqual([one["place"] for one in page["rows"]], ["1:2–4", "1:3"])
         for identifier in page["fragmentIds"]:
             body = self.adapter("body", "Gen", 1, "", identifier)
             self.assertFalse(body["missing"])
@@ -347,8 +339,9 @@ class PassageBrowserTest(unittest.TestCase):
 
         route = "/src/web/browser/catena/index.html?data=/src/web/data#book=Gen&chapter=1&bible=douay-rheims&voice=translation%3Aen&verses=1-5"
         seen = drive({"acts": [{"do": "navigate", "url": route},
-            wait("document.querySelector('.author') && document.querySelector('.absence-note')"),
-            act("({author:document.querySelector('.author').textContent,absence:document.querySelector('.absence-note').textContent,order:!!(document.querySelector('.author').compareDocumentPosition(document.querySelector('.absence-note')) & Node.DOCUMENT_POSITION_FOLLOWING)})", "order")]})["order"]
+            wait("document.querySelector('.tier-direct .work-author') && document.querySelector('.tier-absence')"),
+            act("document.querySelector('.tier-absence .tier-toggle').click()"),
+            act("({author:document.querySelector('.tier-direct .work-author').textContent,absence:document.querySelector('.tier-absence').textContent,order:!!(document.querySelector('.tier-direct').compareDocumentPosition(document.querySelector('.tier-absence')) & Node.DOCUMENT_POSITION_FOLLOWING)})", "order")]})["order"]
         self.assertTrue(seen["author"].strip())
         self.assertIn("Augustine", seen["absence"])
         self.assertTrue(seen["order"])
@@ -384,42 +377,40 @@ class PassageBrowserTest(unittest.TestCase):
     def test_real_keyboard_focus_history_bounds_and_lazy_source_text(self):
         from ._cdp_drive import act, drive, wait
 
-        ready = "document.querySelector('#reading[aria-busy=false] .chain')"
+        ready = "document.querySelector('#reading[aria-busy=false] .commentary-head')"
         route = "/src/web/browser/catena/index.html?data=/src/web/data#book=Gen&chapter=1&bible=douay-rheims"
         snapshot = """({hash:location.hash,reference:document.querySelector('#reference').textContent,
-          ids:[...document.querySelectorAll('.fragment-whole')].map(a=>decodeURIComponent(a.hash.slice(9))),
-          opened:document.querySelectorAll('.author-body[open],.fragment-body[open]').length,
+          tally:document.querySelector('.commentary-tally').textContent,
+          opened:document.querySelectorAll('.passage-row.is-open').length,
           errors:document.querySelectorAll('.catena-error').length})"""
+        enter = {"do": "key", "key": "Enter", "code": "Enter", "virtualKeyCode": 13, "text": "\r"}
+        ask = "const box=document.querySelector('#reference-input'); box.focus(); box.value=%s; box.dispatchEvent(new Event('input',{bubbles:true}))"
         result = drive({"acts": [
             {"do": "navigate", "url": route}, wait(ready), act(snapshot, "whole"),
-            act("document.querySelector('#verse-input').value='3-4'; document.querySelector('#verse-input').focus()"),
-            {"do": "key", "key": "Enter", "code": "Enter", "virtualKeyCode": 13, "text": "\r"},
-            wait("document.querySelector('#reference').textContent==='Genesis 1:3-4' && location.hash.includes('verses=3-4')"),
+            act("{" + ask % "'Genesis 1:3-4'" + "}"), enter,
+            wait("document.querySelector('#reference').textContent==='Genesis 1:3–4' && location.hash.includes('verses=3-4') && " + ready),
             act(snapshot, "focus"), act("history.back()"),
             wait("document.querySelector('#reference').textContent==='Genesis 1' && !location.hash.includes('verses=')"),
             act(snapshot, "back"), act("history.forward()"),
-            wait("document.querySelector('#reference').textContent==='Genesis 1:3-4' && location.hash.includes('verses=3-4')"),
+            wait("document.querySelector('#reference').textContent==='Genesis 1:3–4' && location.hash.includes('verses=3-4')"),
             act(snapshot, "forward"),
-            act("document.querySelector('#verse-input').value='999'; document.querySelector('#passage-focus').requestSubmit()"),
-            wait("!document.querySelector('#verse-error').hidden"),
-            act("document.querySelector('#verse-error').textContent", "error"), act(snapshot, "refused"),
-            act("document.querySelector('#read-commentary').focus()"),
-            {"do": "key", "key": "Enter", "code": "Enter", "virtualKeyCode": 13, "text": "\r"},
-            wait("document.activeElement.classList.contains('chain-column')"),
-            act("({hash:location.hash,role:document.activeElement.getAttribute('role'),name:document.activeElement.getAttribute('aria-label'),visibleFocus:getComputedStyle(document.activeElement).outlineStyle!=='none' && parseFloat(getComputedStyle(document.activeElement).outlineWidth)>0})", "commentary-focus"),
-            act("document.querySelector('.author-body').open=true; document.querySelector('.fragment-body').open=true"),
+            act("{" + ask % "'Genesis 1:999'" + "}"), enter,
+            wait("document.querySelector('#reference-message').textContent.includes('31')"),
+            act("document.querySelector('#reference-message').textContent", "error"), act(snapshot, "refused"),
+            act("document.querySelector('.passage-toggle').focus()"), enter,
             wait("document.querySelector('.fragment-text') && document.querySelector('.fragment-text').textContent.length > 30 && !document.querySelector('.fragment-text').classList.contains('missing')"),
+            act("({expanded:document.activeElement.getAttribute('aria-expanded'),outline:getComputedStyle(document.activeElement).outlineStyle!=='none' && parseFloat(getComputedStyle(document.activeElement).outlineWidth)>0})", "opened"),
             act("({text:document.querySelector('.fragment-text').textContent,source:document.querySelector('.fragment-whole').getAttribute('href')})", "source"),
         ]})
-        self.assertGreater(len(result["whole"]["ids"]), len(result["focus"]["ids"]))
-        self.assertGreater(len(result["focus"]["ids"]), 0)
+        passages = lambda name: int(result[name]["tally"].split(" · ")[1].split()[0].replace(",", ""))
+        self.assertGreater(passages("whole"), passages("focus"))
+        self.assertGreater(passages("focus"), 0)
         self.assertEqual(result["whole"]["opened"], 0)
         self.assertEqual(result["whole"], result["back"])
         self.assertEqual(result["focus"], result["forward"])
         self.assertEqual(result["focus"], result["refused"])
-        self.assertIn("1-31", result["error"])
-        self.assertEqual(result["commentary-focus"], {"hash": result["focus"]["hash"],
-                         "role": "region", "name": "Commentary fragments", "visibleFocus": True})
+        self.assertIn("31 verses", result["error"])
+        self.assertEqual(result["opened"], {"expanded": "true", "outline": True})
         self.assertGreater(len(result["source"]["text"]), 30)
         self.assertTrue(result["source"]["source"].startswith("../sources/#passage="))
 

@@ -1,0 +1,778 @@
+schema = "triptych-catena-work-dates/v1"
+reviewed_on = "2026-12-23"
+scope = """
+Dates kept beside the work records, so that adding one does not move a fingerprint that a reviewed binding is pinned to.
+A first-publication row gives the year a work was first printed. It is not a date of composition and must be labelled as publication.
+A composition row gives a range for the whole work where the work record has no `composed` value. It does not date a section.
+`display` is what a reader sees. `sort_year` is the first year of the range and serves for ordering only.
+A row here does not override a work record's own `composed` value.
+"""
+
+[[works]]
+work_id = "work.augustine.epistolae-ad-galatas-expositio"
+kind = "composition"
+display = "c. 394–395"
+sort_year = 394
+last_year = 395
+basis = "The library’s other record of the same commentary dates it from Augustine’s Retractationes I.24, which places it while he was a priest."
+source = "work.augustine.expositio-epistulae-ad-galatas"
+
+[[works]]
+work_id = "work.bede.in-lucae-evangelium-expositio"
+kind = "composition"
+display = "709–716"
+sort_year = 709
+last_year = 716
+basis = "A range for the whole commentary, not for a section of it."
+source = "List of works by Bede, Wikipedia, citing M. L. W. Laistner and H. H. King, A Hand-List of Bede Manuscripts (Ithaca, 1943), p. 44. The Hand-List itself was not opened. https://en.wikipedia.org/wiki/List_of_works_by_Bede"
+
+[[works]]
+work_id = "work.bede.in-marci-evangelium-expositio"
+kind = "composition"
+display = "after 716"
+sort_year = 716
+basis = "Bede’s letter to Acca places it after the commentary on Luke. The sort year is the earliest possible year."
+source = "List of works by Bede, Wikipedia, citing M. L. W. Laistner and H. H. King, A Hand-List of Bede Manuscripts (Ithaca, 1943), p. 50. The Hand-List itself was not opened. https://en.wikipedia.org/wiki/List_of_works_by_Bede"
+
+[[works]]
+work_id = "work.clement-of-rome.first-epistle-to-the-corinthians"
+kind = "composition"
+display = "c. 96"
+sort_year = 96
+basis = "Written in the last year of Domitian or just after it."
+source = "Catholic Encyclopedia, “Pope St. Clement I”. https://www.newadvent.org/cathen/04012c.htm"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentaria-in-apocalypsin"
+kind = "first-publication"
+display = "1627"
+sort_year = 1627
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed with Acts, the Catholic Epistles and the Apocalypse."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentaria-in-epistolam-primam-sancti-ioannis"
+kind = "first-publication"
+display = "1627"
+sort_year = 1627
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed with Acts, the Catholic Epistles and the Apocalypse."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentaria-in-epistolam-sancti-iacobi"
+kind = "first-publication"
+display = "1627"
+sort_year = 1627
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed with Acts, the Catholic Epistles and the Apocalypse."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentaria-in-epistolas-canonicas"
+kind = "first-publication"
+display = "1627"
+sort_year = 1627
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed with Acts, the Catholic Epistles and the Apocalypse."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas"
+kind = "first-publication"
+display = "1614"
+sort_year = 1614
+place = "Antwerp"
+printer = "heirs of Martin Nutius and Jan van Meurs"
+basis = "The earliest printing in Sommervogel’s list of the author’s works."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentaria-in-pentateuchum"
+kind = "first-publication"
+display = "1616"
+sort_year = 1616
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentaria-in-quatuor-evangelia"
+kind = "first-publication"
+display = "1639"
+sort_year = 1639
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Published after the author’s death on 12 March 1637. A library catalogue lists a 1638 printing, which was not seen."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-abdiam-prophetam"
+kind = "first-publication"
+display = "1625"
+sort_year = 1625
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on the twelve minor prophets."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-acta-apostolorum"
+kind = "first-publication"
+display = "1627"
+sort_year = 1627
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed with Acts, the Catholic Epistles and the Apocalypse."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-aggaeum-prophetam"
+kind = "first-publication"
+display = "1625"
+sort_year = 1625
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on the twelve minor prophets."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-amos-prophetam"
+kind = "first-publication"
+display = "1625"
+sort_year = 1625
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on the twelve minor prophets."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-canticum-canticorum"
+kind = "first-publication"
+display = "1637"
+sort_year = 1637
+place = "Lyon"
+printer = "Prost"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. An Antwerp printing followed in 1638."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-danielem-prophetam"
+kind = "first-publication"
+display = "1621"
+sort_year = 1621
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed with the other major prophets except Isaiah."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-deuteronomium"
+kind = "first-publication"
+display = "1616"
+sort_year = 1616
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on the Pentateuch."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-ecclesiasten"
+kind = "first-publication"
+display = "1638"
+sort_year = 1638
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Published after the author’s death on 12 March 1637."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-ecclesiasticum"
+kind = "first-publication"
+display = "1634"
+sort_year = 1634
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. The approbations are dated 1633."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-epistolam-ad-colossenses"
+kind = "first-publication"
+display = "1614"
+sort_year = 1614
+place = "Antwerp"
+printer = "heirs of Martin Nutius and Jan van Meurs"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on all the Pauline Epistles."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-epistolam-ad-ephesios"
+kind = "first-publication"
+display = "1614"
+sort_year = 1614
+place = "Antwerp"
+printer = "heirs of Martin Nutius and Jan van Meurs"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on all the Pauline Epistles."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-epistolam-ad-galatas"
+kind = "first-publication"
+display = "1614"
+sort_year = 1614
+place = "Antwerp"
+printer = "heirs of Martin Nutius and Jan van Meurs"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on all the Pauline Epistles."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos"
+kind = "first-publication"
+display = "1614"
+sort_year = 1614
+place = "Antwerp"
+printer = "heirs of Martin Nutius and Jan van Meurs"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on all the Pauline Epistles."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-epistolam-ad-philemonem"
+kind = "first-publication"
+display = "1614"
+sort_year = 1614
+place = "Antwerp"
+printer = "heirs of Martin Nutius and Jan van Meurs"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on all the Pauline Epistles."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-epistolam-ad-philippenses"
+kind = "first-publication"
+display = "1614"
+sort_year = 1614
+place = "Antwerp"
+printer = "heirs of Martin Nutius and Jan van Meurs"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on all the Pauline Epistles."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-epistolam-ad-romanos"
+kind = "first-publication"
+display = "1614"
+sort_year = 1614
+place = "Antwerp"
+printer = "heirs of Martin Nutius and Jan van Meurs"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on all the Pauline Epistles."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-epistolam-ad-titum"
+kind = "first-publication"
+display = "1614"
+sort_year = 1614
+place = "Antwerp"
+printer = "heirs of Martin Nutius and Jan van Meurs"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on all the Pauline Epistles."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-epistolam-sancti-iudae-apostoli"
+kind = "first-publication"
+display = "1627"
+sort_year = 1627
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed with Acts, the Catholic Epistles and the Apocalypse."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-evangelium-secundum-ioannem"
+kind = "first-publication"
+display = "1639"
+sort_year = 1639
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Published after the author’s death on 12 March 1637. A library catalogue lists a 1638 printing, which was not seen."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam"
+kind = "first-publication"
+display = "1639"
+sort_year = 1639
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Published after the author’s death on 12 March 1637. A library catalogue lists a 1638 printing, which was not seen."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-evangelium-secundum-marcum"
+kind = "first-publication"
+display = "1639"
+sort_year = 1639
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Published after the author’s death on 12 March 1637. A library catalogue lists a 1638 printing, which was not seen."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum"
+kind = "first-publication"
+display = "1639"
+sort_year = 1639
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Published after the author’s death on 12 March 1637. A library catalogue lists a 1638 printing, which was not seen."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-exodum"
+kind = "first-publication"
+display = "1616"
+sort_year = 1616
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on the Pentateuch."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-ezechielem-prophetam"
+kind = "first-publication"
+display = "1621"
+sort_year = 1621
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed with the other major prophets except Isaiah."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-genesim"
+kind = "first-publication"
+display = "1616"
+sort_year = 1616
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on the Pentateuch."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-habacuc-prophetam"
+kind = "first-publication"
+display = "1625"
+sort_year = 1625
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on the twelve minor prophets."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-ieremiam-prophetam"
+kind = "first-publication"
+display = "1621"
+sort_year = 1621
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed with the other major prophets except Isaiah."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-ioel-prophetam"
+kind = "first-publication"
+display = "1625"
+sort_year = 1625
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on the twelve minor prophets."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-ionam-prophetam"
+kind = "first-publication"
+display = "1625"
+sort_year = 1625
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on the twelve minor prophets."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-isaiam-prophetam"
+kind = "first-publication"
+display = "1622"
+sort_year = 1622
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on the four major prophets."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-lamentationes-ieremiae"
+kind = "first-publication"
+display = "1621"
+sort_year = 1621
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed with the other major prophets except Isaiah."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-leviticum"
+kind = "first-publication"
+display = "1616"
+sort_year = 1616
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on the Pentateuch."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-librum-esther"
+kind = "first-publication"
+display = "1645"
+sort_year = 1645
+place = "Antwerp and Paris"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Published after the author’s death on 12 March 1637."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-librum-iosue"
+kind = "first-publication"
+display = "1642"
+sort_year = 1642
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Published after the author’s death on 12 March 1637."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-librum-iudicum"
+kind = "first-publication"
+display = "1642"
+sort_year = 1642
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Published after the author’s death on 12 March 1637."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-librum-iudith"
+kind = "first-publication"
+display = "1645"
+sort_year = 1645
+place = "Antwerp and Paris"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Published after the author’s death on 12 March 1637."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-librum-ruth"
+kind = "first-publication"
+display = "1642"
+sort_year = 1642
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Published after the author’s death on 12 March 1637."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-librum-sapientiae"
+kind = "first-publication"
+display = "1638"
+sort_year = 1638
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Published after the author’s death on 12 March 1637."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-librum-tobiae"
+kind = "first-publication"
+display = "1645"
+sort_year = 1645
+place = "Antwerp and Paris"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Published after the author’s death on 12 March 1637."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-malachiam-prophetam"
+kind = "first-publication"
+display = "1625"
+sort_year = 1625
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on the twelve minor prophets."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-michaeam-prophetam"
+kind = "first-publication"
+display = "1625"
+sort_year = 1625
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on the twelve minor prophets."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-nahum-prophetam"
+kind = "first-publication"
+display = "1625"
+sort_year = 1625
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on the twelve minor prophets."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-numeros"
+kind = "first-publication"
+display = "1616"
+sort_year = 1616
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on the Pentateuch."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-osee-prophetam"
+kind = "first-publication"
+display = "1625"
+sort_year = 1625
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on the twelve minor prophets."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-primam-epistolam-ad-corinthios"
+kind = "first-publication"
+display = "1614"
+sort_year = 1614
+place = "Antwerp"
+printer = "heirs of Martin Nutius and Jan van Meurs"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on all the Pauline Epistles."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-primam-epistolam-ad-thessalonicenses"
+kind = "first-publication"
+display = "1614"
+sort_year = 1614
+place = "Antwerp"
+printer = "heirs of Martin Nutius and Jan van Meurs"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on all the Pauline Epistles."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-primam-epistolam-ad-timotheum"
+kind = "first-publication"
+display = "1614"
+sort_year = 1614
+place = "Antwerp"
+printer = "heirs of Martin Nutius and Jan van Meurs"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on all the Pauline Epistles."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-primam-sancti-petri-epistolam"
+kind = "first-publication"
+display = "1627"
+sort_year = 1627
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed with Acts, the Catholic Epistles and the Apocalypse."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-primum-librum-esdrae"
+kind = "first-publication"
+display = "1645"
+sort_year = 1645
+place = "Antwerp and Paris"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Published after the author’s death on 12 March 1637."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-primum-librum-machabaeorum"
+kind = "first-publication"
+display = "1645"
+sort_year = 1645
+place = "Antwerp and Paris"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Published after the author’s death on 12 March 1637."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-primum-librum-paralipomenon"
+kind = "first-publication"
+display = "1642"
+sort_year = 1642
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Published after the author’s death on 12 March 1637."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-primum-librum-regum"
+kind = "first-publication"
+display = "1642"
+sort_year = 1642
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Published after the author’s death on 12 March 1637."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-prophetiam-baruch"
+kind = "first-publication"
+display = "1621"
+sort_year = 1621
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed with the other major prophets except Isaiah."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-proverbia-salomonis"
+kind = "first-publication"
+display = "1635"
+sort_year = 1635
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Cramoisy also printed it at Paris in 1635."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-quartum-librum-regum"
+kind = "first-publication"
+display = "1642"
+sort_year = 1642
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Published after the author’s death on 12 March 1637."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-secundam-epistolam-ad-corinthios"
+kind = "first-publication"
+display = "1614"
+sort_year = 1614
+place = "Antwerp"
+printer = "heirs of Martin Nutius and Jan van Meurs"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on all the Pauline Epistles."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-secundam-epistolam-ad-thessalonicenses"
+kind = "first-publication"
+display = "1614"
+sort_year = 1614
+place = "Antwerp"
+printer = "heirs of Martin Nutius and Jan van Meurs"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on all the Pauline Epistles."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-secundam-epistolam-ad-timotheum"
+kind = "first-publication"
+display = "1614"
+sort_year = 1614
+place = "Antwerp"
+printer = "heirs of Martin Nutius and Jan van Meurs"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on all the Pauline Epistles."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-secundam-sancti-ioannis-epistolam"
+kind = "first-publication"
+display = "1627"
+sort_year = 1627
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed with Acts, the Catholic Epistles and the Apocalypse."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-secundam-sancti-petri-epistolam"
+kind = "first-publication"
+display = "1627"
+sort_year = 1627
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed with Acts, the Catholic Epistles and the Apocalypse."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-secundum-librum-esdrae"
+kind = "first-publication"
+display = "1645"
+sort_year = 1645
+place = "Antwerp and Paris"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Published after the author’s death on 12 March 1637."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-secundum-librum-machabaeorum"
+kind = "first-publication"
+display = "1645"
+sort_year = 1645
+place = "Antwerp and Paris"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Published after the author’s death on 12 March 1637."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-secundum-librum-paralipomenon"
+kind = "first-publication"
+display = "1642"
+sort_year = 1642
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Published after the author’s death on 12 March 1637."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-secundum-librum-regum"
+kind = "first-publication"
+display = "1642"
+sort_year = 1642
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Published after the author’s death on 12 March 1637."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-sophoniam-prophetam"
+kind = "first-publication"
+display = "1625"
+sort_year = 1625
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on the twelve minor prophets."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-tertiam-sancti-ioannis-epistolam"
+kind = "first-publication"
+display = "1627"
+sort_year = 1627
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed with Acts, the Catholic Epistles and the Apocalypse."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-tertium-librum-regum"
+kind = "first-publication"
+display = "1642"
+sort_year = 1642
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Published after the author’s death on 12 March 1637."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.cornelius-a-lapide.commentarius-in-zachariam-prophetam"
+kind = "first-publication"
+display = "1625"
+sort_year = 1625
+place = "Antwerp"
+basis = "The earliest printing in Sommervogel’s list of the author’s works. Printed in the volume on the twelve minor prophets."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus IV (1893), cols. 1511–1522. https://archive.org/details/bibliothquedelac04back"
+
+[[works]]
+work_id = "work.gregory-the-great.homiliae-in-evangelia"
+kind = "composition"
+display = "590–592"
+sort_year = 590
+last_year = 592
+basis = "The library’s work record gives about 590–592 for the collection. The University of Southern California page dates the preaching to 590 and 591. Neither dates each homily."
+source = "https://scalar.usc.edu/works/reflecting-medieval-manuscripts/ms-9a1-introduction"
+
+[[works]]
+work_id = "work.gregory-the-great.moralia-in-iob"
+kind = "composition"
+display = "578–595"
+sort_year = 578
+last_year = 595
+basis = "Begun at Constantinople, where Gregory was papal envoy, and finished after he became pope."
+source = "Moralia in Job, Wikipedia. https://en.wikipedia.org/wiki/Moralia_in_Job ; Catholic Encyclopedia, “Pope St. Gregory I”. https://www.newadvent.org/cathen/06780a.htm"
+
+[[works]]
+work_id = "work.john-chrysostom.homilies-on-romans"
+kind = "composition"
+display = "c. 391–400 (disputed)"
+sort_year = 391
+last_year = 400
+basis = "The Catholic Encyclopedia gives about 391. Sophia Scriptura gives about 391–400 and says that scholars divide between Antioch before 398 and Constantinople after it."
+source = "Catholic Encyclopedia, “St. John Chrysostom”. https://www.newadvent.org/cathen/08452b.htm ; https://sophiascriptura.com/fathers/chrysostom-hom-romanos/"
+
+[[works]]
+work_id = "work.robert-bellarmine.commentary-on-the-book-of-psalms"
+kind = "first-publication"
+display = "1611"
+sort_year = 1611
+place = "Rome"
+printer = "Bartolomeo Zannetti"
+basis = "The earliest printing Sommervogel accepts for the Explanatio in Psalmos. He doubts a reported edition of 1609."
+source = "Carlos Sommervogel, Bibliothèque de la Compagnie de Jésus I (1890), cols. 1221–1224, no. 29. https://archive.org/details/bibliothquedelac01back"
+
+[[works]]
+work_id = "work.victorinus-of-pettau.commentarii-in-apocalypsin"
+kind = "composition"
+display = "third century"
+basis = "The work record dates it only to the third century. Wikipedia’s “c. 260” carries no citation, so no sort year is given."
+source = "work.victorinus-of-pettau.commentarii-in-apocalypsin"

@@ -1,8 +1,8 @@
 """Real-browser print preparation over bounded source fixtures.
 
 The Catena fixture retains three unmodified production fragment records and
-payloads. Its reduced chapter spine makes fetching all selected bodies explicit
-without loading the complete Genesis commentary during a focused regression.
+payloads. The page prints the chapter with the passages the reader has opened,
+so its tests open them, and hold the print until every one of them is whole.
 """
 
 from __future__ import annotations
@@ -28,6 +28,7 @@ SOURCE_EDITION = (
     "1887-roberts-rambaut-coxe-anf1-1887.json"
 )
 CATENA = "structure/catena/01-gen/001.json"
+OPEN_ALL = "for (const one of document.querySelectorAll('.passage-toggle[aria-expanded=false]')) one.click()"
 
 
 def drive(plan):
@@ -52,10 +53,13 @@ def drive(plan):
         await writeFile(join(ROOT, '.scratch/browser-print', act.name + '.pdf'),
           Buffer.from(printed.data, 'base64'));
       } else if (act.do === 'eval') {""")
+    harness = harness.replace("JSON.parse(process.argv[3])", "JSON.parse(await readFile(process.argv[3], 'utf8'))")
     with tempfile.TemporaryDirectory(dir=SCRATCH) as directory:
         script = Path(directory) / "harness.mjs"
         script.write_text(harness, encoding="utf-8")
-        result = subprocess.run(["node", str(script), str(ROOT), json.dumps(plan), browser()],
+        asked = Path(directory) / "plan.json"
+        asked.write_text(json.dumps(plan), encoding="utf-8")
+        result = subprocess.run(["node", str(script), str(ROOT), str(asked), browser()],
                                 text=True, capture_output=True, timeout=120)
     if result.returncode:
         raise AssertionError(result.stderr)
@@ -138,29 +142,38 @@ class CompleteSelectionPrintTests(unittest.TestCase):
         self.assertIn("Print unavailable", seen["status"])
         self.assertEqual(seen["hash"], seen["originalHash"])
 
-    def catena_plan(self, blocked=False, capture=False):
-        fixture = json.loads((DATA / CATENA).read_text())
-        first_author = fixture["sources"][fixture["fragments"][0]["source"]]["author"]
-        other = next(row for row in fixture["fragments"]
-                     if fixture["sources"][row["source"]]["author"] != first_author)
-        fixture["fragments"] = fixture["fragments"][:2] + [other]
+    def catena_plan(self, blocked=False, capture=False, opened=OPEN_ALL):
+        from tools.tests.test_catena_production import _catena_spine, _catena_text
+
+        fixture = copy.deepcopy(_catena_spine(CATENA))
+        author = lambda row: fixture["sources"][row["source"]]["author"]
+        standing = [row for row in fixture["fragments"] if row["relation"] == "direct" and not row.get("english_versions")]
+        fixture["fragments"] = ([row for row in standing if author(row) == author(standing[0])][:2]
+                                + [row for row in standing if author(row) != author(standing[0])][:1])
+        self.assertEqual(len(fixture["fragments"]), 3)
         fixture["leads"] = []
         fixture["blocked"] = []
-        selected_ids = [row["id"] for row in fixture["fragments"]]
+        index = json.loads((DATA / "structure/catena/index.json").read_text())
+        for packs in ("chapter_packs", "text_parts"):
+            index.pop(packs, None)
+        texts = {row["id"]: _catena_text(row["id"]) for row in fixture["fragments"]}
         plan = {"responses": {
+            "src/web/data/structure/catena/index.json": json.dumps(index),
             "src/web/data/" + CATENA: json.dumps(fixture),
             "src/web/data/douay-rheims/chapters/Gen/1.json":
                 (ROOT / "src/web/browser/fixture/douay-rheims/chapters/Gen/1.json").read_text(),
+            **{f"src/web/data/structure/catena/text/{name}.json": json.dumps(text) for name, text in texts.items()},
         }, "acts": [
             {"do": "navigate", "url": route("catena", "#book=Gen&chapter=1&bible=douay-rheims")},
-            wait("document.querySelectorAll('.fragment-body').length === 3 && document.querySelector('#reading').getAttribute('aria-busy') === 'false'"),
+            wait("document.querySelectorAll('.passage-toggle').length === 3 && document.querySelector('#reading').getAttribute('aria-busy') === 'false'"),
+            eval_js(opened),
             eval_js(PRINT_STUB),
             eval_js("window.beforeHash = location.hash; window.beforeDetails = [...document.querySelectorAll('#reading details')].map(node => ({node, open: node.open})); document.querySelector('.browser-print-actions button').click()"),
             wait("!document.querySelector('.browser-print-actions button').disabled"),
-            eval_js("({calls: printCalls, snapshot: window.printSnapshot, hash: location.hash, beforeHash, restored: beforeDetails.every(({node, open}) => node.isConnected && node.open === open) && [...document.querySelectorAll('#reading details')].filter(node => !beforeDetails.some(saved => saved.node === node)).every(node => !node.open), status: document.querySelector('.browser-print-status').textContent, requested: performance.getEntriesByType('resource').map(r => r.name).filter(n => n.includes('/catena/text/'))})", "result")
+            eval_js("({calls: printCalls, snapshot: window.printSnapshot, hash: location.hash, beforeHash, restored: beforeDetails.every(({node, open}) => node.isConnected && node.open === open), status: document.querySelector('.browser-print-status').textContent, requested: performance.getEntriesByType('resource').map(r => r.name).filter(n => n.includes('/catena/text/'))})", "result")
         ]}
         if blocked:
-            plan["blocked"] = ["*structure/catena/text/" + selected_ids[-1] + ".json"]
+            plan["blocked"] = ["*structure/catena/text/" + list(texts)[-1] + ".json"]
         if capture:
             plan["acts"].extend([
                 {"do": "capture", "name": "catena-screen"},
@@ -171,60 +184,56 @@ class CompleteSelectionPrintTests(unittest.TestCase):
                 {"do": "viewport", "width": 393, "height": 852},
                 {"do": "capture", "name": "catena-narrow"},
             ])
-        return plan, selected_ids
+        return plan, {name: text["text"] for name, text in texts.items()}
 
-    def test_catena_materializes_closed_selected_fragments_and_restores_every_disclosure(self):
-        plan, selected = self.catena_plan(capture=os.environ.get("TRIPTYCH_PRINT_CAPTURES") == "1")
+    def test_catena_prints_every_open_passage_whole_and_restores_every_disclosure(self):
+        capture = os.environ.get("TRIPTYCH_PRINT_CAPTURES") == "1"
+        plan, texts = self.catena_plan(capture=capture)
         seen = drive(plan)["result"]
         self.assertEqual(seen["calls"], 1)
-        self.assertEqual(len(seen["snapshot"]["bodies"]), 3)
         self.assertEqual(seen["snapshot"]["missing"], 0)
         self.assertEqual(seen["snapshot"]["closed"], 0)
         self.assertTrue(seen["restored"])
         self.assertEqual(seen["hash"], seen["beforeHash"])
         self.assertEqual(len(seen["requested"]), 3)
-        for passage in selected:
+        for passage in texts:
             self.assertTrue(any(passage in path for path in seen["requested"]))
-        self.assertTrue(all(body and body != "Loading…" for body in seen["snapshot"]["bodies"]))
-        expected = [json.loads((DATA / ("structure/catena/text/" + passage + ".json")).read_text())["text"]
-                    for passage in selected]
-        self.assertCountEqual(seen["snapshot"]["bodies"], expected)
-        if os.environ.get("TRIPTYCH_PRINT_CAPTURES") == "1" and shutil.which("pdftotext"):
+        self.assertCountEqual([" ".join(one.split()) for one in seen["snapshot"]["bodies"]],
+                              [" ".join(one.split()) for one in texts.values()])
+        if capture and shutil.which("pdftotext"):
             rendered = subprocess.check_output([
                 "pdftotext", "-layout", str(SCRATCH / "catena-complete-selection.pdf"), "-"
             ], text=True)
             words = " ".join(rendered.split())
-            for body in expected:
+            for body in texts.values():
                 self.assertIn(" ".join(body.split()[:12]), words)
                 self.assertIn(" ".join(body.split()[-12:]), words)
 
-    def test_excluded_authors_are_not_requested_for_print(self):
-        plan, _ = self.catena_plan()
-        plan["acts"].insert(2, eval_js("const boxes = [...document.querySelectorAll('.author-filter input')]; boxes[boxes.length - 1].click()"))
+    def test_a_closed_passage_is_listed_and_neither_requested_nor_printed(self):
+        plan, _ = self.catena_plan(opened="document.querySelector('.passage-toggle').click()")
         seen = drive(plan)["result"]
         self.assertEqual(seen["calls"], 1)
-        self.assertEqual(len(seen["snapshot"]["bodies"]), 2)
-        self.assertEqual(len(seen["requested"]), 2)
-        self.assertIn("Excluding authors:", seen["snapshot"]["identity"])
+        self.assertEqual(len(seen["snapshot"]["bodies"]), 1)
+        self.assertEqual(len(seen["requested"]), 1)
+        self.assertIn("3 passages", seen["snapshot"]["text"])
 
-    def test_author_filter_change_during_preparation_refuses_the_old_selection(self):
-        plan, selected = self.catena_plan()
-        plan["delays"] = [{"match": selected[0] + ".json", "ms": 500}]
-        plan["acts"].insert(4, eval_js("document.querySelector('.author-filter input').click()"))
+    def test_choosing_an_author_during_preparation_refuses_the_old_selection(self):
+        plan, texts = self.catena_plan()
+        plan["delays"] = [{"match": list(texts)[0] + ".json", "ms": 900}]
+        plan["acts"].insert(5, eval_js("const select = document.querySelector('#author-select'); select.value = select.options[1].value; select.dispatchEvent(new Event('change', {bubbles: true}))"))
         seen = drive(plan)["result"]
         self.assertEqual(seen["calls"], 0)
-        self.assertEqual(seen["hash"], seen["beforeHash"])
         self.assertIn("selection changed", seen["status"])
 
     def test_navigation_during_preparation_never_prints_the_previous_selection(self):
-        plan, selected = self.catena_plan()
-        plan["delays"] = [{"match": selected[0] + ".json", "ms": 500}]
-        plan["acts"].insert(4, eval_js("const select = document.querySelector('#chapter-select'); select.value = '2'; select.dispatchEvent(new Event('change'))"))
+        plan, texts = self.catena_plan()
+        plan["delays"] = [{"match": list(texts)[0] + ".json", "ms": 900}]
+        plan["acts"].insert(5, eval_js("const select = document.querySelector('#chapter-select'); select.value = '2'; select.dispatchEvent(new Event('change', {bubbles: true}))"))
         seen = drive(plan)["result"]
         self.assertEqual(seen["calls"], 0)
         self.assertIn("selection changed", seen["status"])
 
-    def test_catena_missing_selected_body_prevents_a_partial_print(self):
+    def test_catena_missing_open_body_prevents_a_partial_print(self):
         plan, _ = self.catena_plan(blocked=True)
         seen = drive(plan)["result"]
         self.assertEqual(seen["calls"], 0)
@@ -232,9 +241,10 @@ class CompleteSelectionPrintTests(unittest.TestCase):
         self.assertEqual(seen["hash"], seen["beforeHash"])
         self.assertTrue(seen["restored"])
 
-    def test_native_print_of_lazy_catena_refuses_unprepared_body(self):
-        plan, _ = self.catena_plan()
-        plan["acts"] = plan["acts"][:2] + [
+    def test_native_print_refuses_an_open_passage_that_has_not_arrived(self):
+        plan, texts = self.catena_plan()
+        plan["delays"] = [{"match": list(texts)[0] + ".json", "ms": 4000}]
+        plan["acts"] = plan["acts"][:3] + [
             eval_js("window.dispatchEvent(new Event('beforeprint')); document.body.classList.contains('browser-print-blocked')", "blocked"),
             eval_js("window.dispatchEvent(new Event('afterprint')); document.body.classList.contains('browser-print-blocked')", "restored")
         ]

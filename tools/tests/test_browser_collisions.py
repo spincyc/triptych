@@ -72,7 +72,6 @@ NODE = shutil.which("node")
 # are noted, not endorsed: that tree is an in-progress deliverable and is not
 # this change's to touch.
 TUNED_SHARED_COMPONENTS = {
-  "catena/catena.css": {"tally"},
   "history/history.css": {"held-name"},
   "liturgy/day-missal.css": {"page-browser"},
   "liturgy/liturgy.css": {"proper-name"},

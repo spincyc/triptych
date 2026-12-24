@@ -13,154 +13,92 @@
 <body class="catena-page">
 <a class="skip-link" href="#reading">Skip to the chapter</a>
 
-<!-- The reference is the fact and it is the whole header. What a catena is,
-     and what this page does not yet hold, are in the footer. It is a
-     heading — the primary Scripture locus must stand in heading
-     navigation — styled to the line it always was. As served it names no
-     chapter, and says so in the selects' own words: a static "Loading…"
-     would stand forever, and falsely, for a reader whose scripts do not run,
-     and an empty heading stood in heading navigation with no name at all.
-     The script's first act replaces it with "Loading…", then the chapter. -->
+<!-- As served, the page names no chapter and every control says why it is
+     idle: that is the truth where scripts do not run. The script fills them. -->
 <div class="page-header">
-  <h1><span class="page-mark" aria-hidden="true">✦</span>Catena Omnia</h1>
-  <h2 class="reference-line">
-    <span id="reference">No chapter shown — needs JavaScript</span>
-    <span class="reference-book" id="reference-book"></span>
-  </h2>
-  <p class="tally" id="tally"></p>
+  <h1><a class="catena-home" href="./"><span class="page-mark" aria-hidden="true">✦</span>Catena Omnia</a></h1>
+  <h2 class="reference-line" id="reference" tabindex="-1">No chapter shown — needs JavaScript</h2>
+  <p class="start-intro">Read any chapter of the Bible beside what the Fathers, the medieval schoolmen and later Catholic commentators wrote on it, verse by verse.</p>
 </div>
 
 <div id="banner" class="banner" role="status" hidden></div>
 
-<!-- Unified workspace bar: on wide viewports this pins compactly to a single
-     calm strip with floating supplemental panels; on narrow viewports the
-     controls fold into their disclosure at startup before the first fetch.
+<div class="workspace-bar" id="workspace-bar">
+  <form id="reference-form" class="reference-form" role="search" aria-label="Go to a passage" autocomplete="off">
+    <label class="visually-hidden" for="reference-input">Go to a passage</label>
+    <input id="reference-input" type="text" placeholder="Needs JavaScript" enterkeyhint="go"
+           autocapitalize="words" autocorrect="off" spellcheck="false" role="combobox"
+           aria-expanded="false" aria-autocomplete="list" aria-controls="reference-options"
+           aria-describedby="reference-message" disabled>
+    <button type="submit" id="reference-go" disabled>Go</button>
+    <div id="reference-panel" class="overlay reference-panel" hidden>
+      <p id="reference-message" class="reference-message" role="status"></p>
+      <ul id="reference-options" class="reference-options" role="listbox" aria-label="Passages"></ul>
+    </div>
+  </form>
 
-     The controls live inside a disclosure that is BUILT HERE AND OPEN rather
-     than wrapped around the form by script: a reader with scripts off must
-     be handed the controls where they stand, not a collapsed box with a
-     label on it, and a script that wrapped the form would move it on every
-     load. `catena.js` closes it at startup on a narrow viewport, before its
-     first fetch — one media query read, no observer, nothing re-closes it.
+  <div class="chapter-controls" role="group" aria-label="Book and chapter">
+    <button type="button" id="prev-button" class="icon-button" aria-label="Previous chapter" disabled>‹</button>
+    <label class="visually-hidden" for="book-select">Book</label>
+    <select id="book-select" name="book" disabled><option value="">Needs JavaScript</option></select>
+    <label class="visually-hidden" for="chapter-select">Chapter</label>
+    <select id="chapter-select" name="chapter" disabled><option value="">–</option></select>
+    <button type="button" id="next-button" class="icon-button" aria-label="Next chapter" disabled>›</button>
+  </div>
 
-     The selects say "Needs JavaScript" because, as served, that is the
-     truth; the script's first act is to say "Loading…" instead, and then to
-     fill them. Nothing static claims to be loading. -->
-<div class="workspace-bar">
-  <details id="controls-filter" class="controls-filter" open>
-    <summary>Chapter, verses and translations</summary>
-    <form id="controls" class="controls" aria-labelledby="controls-heading">
-      <h2 id="controls-heading" class="visually-hidden">Choose a book, a chapter and a translation</h2>
+  <!-- The two choices printed with the page. On a narrower screen the script
+       moves them into the View menu. -->
+  <div class="edition-controls" id="edition-controls">
+    <label class="edition-field"><span class="field-label">Bible</span>
+      <select id="bible-select" name="bible" disabled><option value="">Needs JavaScript</option></select></label>
+    <label class="edition-field"><span class="field-label">Commentary</span>
+      <select id="language-select" name="voice" disabled><option value="">Needs JavaScript</option></select></label>
+  </div>
 
-      <div class="field field-book">
-        <label for="book-select">Book</label>
-        <select id="book-select" name="book" disabled>
-          <option value="">Needs JavaScript</option>
-        </select>
+  <div class="view-menu">
+    <button type="button" id="view-button" class="view-button" aria-expanded="false" aria-controls="view-panel" disabled>View</button>
+    <div id="view-panel" class="overlay view-panel" role="group" aria-label="View" hidden>
+      <button type="button" id="view-done" class="text-button view-done">Done</button>
+      <div id="view-editions" class="view-editions"></div>
+      <fieldset>
+        <legend>Show</legend>
+        <label><input type="radio" name="layout" value="split" checked> Scripture and commentary</label>
+        <label><input type="radio" name="layout" value="scripture"> Scripture only</label>
+        <label><input type="radio" name="layout" value="commentary"> Commentary only</label>
+      </fieldset>
+      <fieldset>
+        <legend>Arrange commentary</legend>
+        <label><input type="radio" name="order" value="work" checked> By work, oldest first</label>
+        <label><input type="radio" name="order" value="verse"> By verse</label>
+      </fieldset>
+      <div class="view-actions" id="view-actions">
+        <button type="button" id="open-all" class="text-button">Open every passage</button>
+        <p id="open-all-note" class="field-note"></p>
+        <button type="button" id="close-all" class="text-button">Close all</button>
       </div>
-
-      <div class="field field-narrow">
-        <label for="chapter-select">Chapter</label>
-        <select id="chapter-select" name="chapter" disabled>
-          <option value="">Needs JavaScript</option>
-        </select>
-      </div>
-
-      <div class="field field-steps">
-        <span class="field-legend" id="step-legend">Step</span>
-        <div class="steps" role="group" aria-labelledby="step-legend">
-          <button type="button" id="prev-button" disabled title="Previous chapter">
-            <span aria-hidden="true">←</span><span class="step-label"> Previous</span>
-          </button>
-          <button type="button" id="next-button" disabled title="Next chapter">
-            <span class="step-label">Next </span><span aria-hidden="true">→</span>
-          </button>
-        </div>
-      </div>
-
-      <!-- `print-identity`: the two fields that survive into print, as plain
-           lines — paper needs the edition and the voice, not the controls. -->
-      <div class="field print-identity">
-        <label for="bible-select">Bible translation</label>
-        <select id="bible-select" name="bible" disabled>
-          <option value="">Needs JavaScript</option>
-        </select>
-      </div>
-
-      <!-- Whose words the COMMENTARY is in, which is a different question from
-           the translation of scripture above. The axis is the author's own
-           language against a translation of it, not the bare language code:
-           "Latin" is true of Ambrose writing it and of Eustathius translating
-           Basil into it — one word covering two claims. The control lists what
-           this chapter actually holds, and when it holds nothing in the chosen
-           voice it says so and names what it does hold. -->
-      <div class="field print-identity">
-        <label for="language-select">Commentary in</label>
-        <select id="language-select" name="voice" disabled>
-          <option value="">Needs JavaScript</option>
-        </select>
-      </div>
-    </form>
-
-    <form id="passage-focus" class="passage-focus" aria-label="Focus commentary on verses">
-      <label for="verse-input">Commentary verses <span class="focus-numbering">(Vulgate)</span></label>
-      <input id="verse-input" name="verses" type="text" placeholder="vv. 3 or 3-8"
-             aria-describedby="verse-help verse-error" autocomplete="off" disabled>
-      <button type="submit" id="verse-apply" disabled>Apply</button>
-      <button type="button" id="verse-clear" disabled title="Show whole chapter">Whole chapter</button>
-      <p id="verse-help">One verse or a range in this chapter, such as 3 or 3-8. Scripture keeps its edition’s numbering.</p>
-      <p id="verse-error" role="status" hidden></p>
-    </form>
-  </details>
-
-  <div class="commentary-navigation">
-    <details id="commentary-finder" class="controls-filter" hidden>
-      <summary>Find commentary <span id="finder-count"></span></summary>
-      <form id="finder-form" class="controls" aria-label="Find chapters with commentary">
-        <div class="field">
-          <label for="finder-book">Book with commentary</label>
-          <select id="finder-book"></select>
-        </div>
-        <div class="field">
-          <label for="finder-chapter">Chapter and held excerpts</label>
-          <select id="finder-chapter"></select>
-        </div>
-        <label class="finder-english">
-          <input type="checkbox" id="finder-english"> With English excerpts
-        </label>
-        <div class="steps"><button type="submit" id="finder-open">Open commentary</button></div>
-        <p class="finder-note">Opens the whole chapter with all commentary voices in your selected Bible edition.</p>
-      </form>
-    </details>
-    <button type="button" id="read-commentary" class="link-button" disabled>Read commentary <span aria-hidden="true">↓</span></button>
+    </div>
   </div>
 </div>
 
-<!-- Not a live region: replacing it would read a whole chapter aloud on
-     every change. The shared script announces a one-line summary instead.
-
-     The static content below is TRUE WITHOUT SCRIPTS — what the page is,
-     what it needs, and where its texts can be reached — and the first
-     render replaces it. No static aria-busy, no permanent "Loading…". -->
+<!-- Not a live region: a one-line summary is announced instead of a chapter.
+     The static content is true without scripts; the first render replaces it. -->
 <main id="reading" class="reading" tabindex="-1">
   <section class="static-entry">
     <h2 class="section-heading">About this page</h2>
     <p>
-      Catena Omnia sets a chapter of Scripture beside every commentary
-      fragment this project holds on it, dated voices oldest first and
-      commentary without an established composition date set apart — each excerpt
-      carrying its author, work, date, extent, edition and rights, and
-      nothing shown whose rights forbid showing it.
+      Catena Omnia sets a chapter of Scripture beside every passage of
+      commentary this project has on it, dated writers oldest first and
+      writings without an established date set apart. Each passage carries its
+      author, work, date, verses, edition and rights, and nothing is shown
+      whose rights forbid showing it.
     </p>
     <p>
-      The chain is assembled in your browser, from the same tracked records
-      the project's checks replay; no chapter is pre-rendered. This edition
-      of the page therefore needs JavaScript: if scripts do not run here,
-      the chapter and its commentary cannot be shown, and nothing in this
-      section will change.
+      The page is assembled in your browser and therefore needs JavaScript. If
+      scripts do not run here, the chapter and its commentary cannot be shown,
+      and nothing in this section will change.
     </p>
     <p>
-      The editions the fragments are cut from are catalogued in the
+      The editions the passages are taken from are catalogued in the
       <a href="../sources/">Source Library</a>, and the rest of the site —
       Scripture, liturgy, history, law — is reachable from the links in the
       footer below and from <a href="../">the site's own entrance</a>.
@@ -168,26 +106,25 @@
   </section>
 </main>
 
+<nav id="pane-bar" class="pane-bar" aria-label="Scripture and commentary" hidden>
+  <button type="button" id="pane-prev" class="icon-button" aria-label="Previous chapter">‹</button>
+  <button type="button" id="pane-scripture" class="pane-choice">Scripture</button>
+  <button type="button" id="pane-commentary" class="pane-choice">Commentary</button>
+  <button type="button" id="pane-next" class="icon-button" aria-label="Next chapter">›</button>
+</nav>
+
 <div class="page-footer" role="region" aria-label="Editorial notes and navigation">
   <p>
-    A <em>catena</em> is a chain of excerpted comment running beside the text.
-    This page shows only commentary this project actually holds: the entries
-    its acquisition record merely lists are printed separately, under their
-    own heading, and never beside an excerpt. Fragments are stored at the extent
-    their author addressed and the chapter view is derived from that, so a
-    fragment reaching across a chapter boundary appears under both chapters at
-    its full extent rather than being cut at the seam.
+    A <em>catena</em> is a chain of comment running beside the text. This page
+    shows only commentary this project has. Works it is still looking for are
+    listed separately, under their own heading, and never beside a passage. A
+    passage is kept at the length its author gave it, so one that runs across a
+    chapter’s end appears under both chapters, whole.
   </p>
-  <!-- The interaction note and sibling navigation below are for a reader AT
-       the page — how opening works, where the links go — so print drops them
-       by these classes; the paragraph above states what the page holds and is
-       kept. -->
   <p class="footer-interaction">
-    Choose a linked verse number to read its commentary, or open a fragment and use
-    its Scripture link to return to the verses it discusses. Open an author
-    to see the fragments held here. A chapter with just one author opens that
-    group for you. Each fragment shows its length before you open it.
-    Your browser’s find-in-page searches only the text you have opened.
+    Choose a verse number to see what has been written on it, and choose a
+    passage to read it. Your browser’s find-in-page searches only what is open;
+    to search all of the commentary, type words where you would type a reference.
   </p>
   <nav class="page-footer-nav" aria-label="Other readers">
     <a href="../liturgy/day.html">Today’s Missal</a>
@@ -202,7 +139,13 @@
 </div>
 
 <script src="../shared/browser-core.js"></script>
+<script src="catena-reference.js"></script>
 <script src="catena-model.js"></script>
+<script src="catena-passages.js"></script>
+<script src="catena-store.js"></script>
+<script src="catena-scripture.js"></script>
+<script src="catena-passage.js"></script>
+<script src="catena-list.js"></script>
 <script src="catena.js"></script>
 </body>
 </html>

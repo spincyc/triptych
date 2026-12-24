@@ -869,6 +869,17 @@ The registered tools separate source identity, reading, migration, and physical 
 | `source-family-migration` | the reviewed family-migration ledger |
 | `artifact-store` | verify and explicitly hydrate exact binary delivery |
 
+Parsing every record costs minutes of processor time, so the validator, the
+Catena and the audit share one store of parsed records in `build/parsed-cache`.
+It answers only for the exact bytes of a source file read on that call, never
+for its date or size, and every entry is checked before it is used. The TOML
+records are in `records-v3.sqlite` there; `records-v2.sqlite` and `records.sqlite`
+are earlier forms that nothing reads any more and may be removed. A loaded library leaves the text of each passage there
+until a tool asks for it: a tool that walks all the records should read only
+the fields it needs. A store that has grown to 3 GB with the records of
+changed sources is emptied and filled afresh. It may be deleted at any time, and
+`TRIPTYCH_PARSED_CACHE=off` turns it off.
+
 A work is often held only inside another record: a Migne volume, an Opera
 omnia tome, an anthology, a periodical, or a whole-volume layer filed under one
 of its constituents. Which record holds which works, and how much of each, is

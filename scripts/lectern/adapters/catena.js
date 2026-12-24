@@ -22,7 +22,7 @@ async function chapterDensity(model, book, editionIds, chapterFile) {
 /*
  * Catena Omnia, as `src/web/browser/catena/catena.js` assembles it.
  *
- * Every value below is a return of `catena-model.js` or `browser-core.js`,
+ * Every value below is a return of `catena-model.js`, `catena-passages.js` or `browser-core.js`,
  * called in the order catena.js calls them, except the few sentences marked
  * `page:` — prose that lives in catena.js itself and is repeated here with its
  * line so the terminal says what the page says. The model keeps the dated
@@ -31,8 +31,10 @@ async function chapterDensity(model, book, editionIds, chapterFile) {
 module.exports = function catena(realm) {
   realm.script('shared/browser-core.js');
   realm.script('catena/catena-model.js');
+  realm.script('catena/catena-passages.js');
   const T = globalThis.Triptych;
   const M = globalThis.CatenaModel;
+  const P = globalThis.CatenaPassages;
   M.useLanguageNames(T.languageName); // catena.js:18
 
   /* The page's per-path cache (catena.js:70): the model keys its projections
@@ -59,8 +61,7 @@ module.exports = function catena(realm) {
       }
     };
   }
-  const textPacks = makePackLoader(16);
-  const appPacks = makePackLoader(16);
+  const textParts = makePackLoader(16);
   function cached(where, absent) {
     if (!files.has(where)) {
       files.set(where, T.loadJSON(where).then((file) => file, (error) => {
@@ -128,7 +129,7 @@ module.exports = function catena(realm) {
     if (!target) return { where: target, file: target === null ? unfetched('the index record') : null };
     const where = target.logical || target.path;
     const raw = await cached(target.path, ABSENT);
-    const file = raw === ABSENT ? null : (target.packed ? M.bookChapter(raw, target.key) : raw);
+    const file = raw === ABSENT ? null : raw;
     return { where, file: M.spineUnreadable(file) ? unfetched(where) : file };
   }
 
@@ -196,20 +197,14 @@ module.exports = function catena(realm) {
 
     const refused = M.refusalNote(file, bible.id, chapter);
     const refusal = refused ? ( // page: catena.js:610-624
-      'Boundary not established. ' + refused + ' Commentary on ' + book.name + ' ' + chapter +
+      'Boundary not established. Commentary on ' + book.name + ' ' + chapter +
       ' is anchored in Vulgate numbering, and this page will not guess where the boundary moves to in ' +
       bible.label + '. The commentary keeps its canonical address.'
     ) : '';
 
-    const canonicalAligned = !!(
-      reading.ok &&
-      !refusal &&
-      !reading.note &&
-      reading.parts.length === 1 &&
-      reading.parts[0].book === book.token &&
-      reading.parts[0].chapter === chapter &&
-      !(book.token === 'Ps' && bible.psalm_titles === 'unnumbered')
-    );
+    // The model decides from the generator's verse record; equal chapter numbers
+    // do not make equal verse numbers.
+    const canonicalAligned = !!(reading.ok && !refusal && reading.direct);
 
     let scripture;
     let lastCanonicalVerse = null;
@@ -238,7 +233,7 @@ module.exports = function catena(realm) {
       }
       scripture = {
         ok: true, verseCount: sections.reduce((sum, part) => sum + part.verseCount, 0),
-        sections, note: M.humanRecast(reading.note), canonicalAligned,
+        sections, note: [M.humanRecast(reading.note), reading.linkNote].filter(Boolean).join(' '), canonicalAligned,
       };
     }
 
@@ -267,6 +262,13 @@ module.exports = function catena(realm) {
         return {
           id: row.id, author: row.author, work: row.work, date: row.date,
           ...M.compositionDateMetadata(row),
+          // What a reader is told beside the words: the date as recorded, whose words
+          // these are, and what is to be known of the author and of this text.
+          date_text: row.date_text ? P.recorded(row.date_text) : '',
+          first_published: row.first_published ? P.recorded(row.first_published) : '',
+          standing_note: row.standing_note || '', quality_note: row.quality_note || '',
+          translation_kind: row.translation_kind || '',
+          credit: row.voice === M.TRANSLATION ? P.credit(row) : '',
           language: row.language, voice: row.voice, text_words: row.text_words,
           locator: row.locator, edition: row.edition, edition_published: row.edition_published,
           translators: row.translators, rights: row.rights, attribution: row.attribution,
@@ -348,12 +350,12 @@ module.exports = function catena(realm) {
     else {
       try {
         if (target.mode === 'packed') {
-          const [tp, ap] = await Promise.all([textPacks.load(target.textPath), appPacks.load(target.apparatusPath)]);
-          if (M.packMissing(tp, target.id) || M.packMissing(ap, target.id)) {
+          const part = await textParts.load(target.partPath);
+          if (M.packMissing(part, target.id)) {
             const NotFoundCtor = typeof T.NotFound === 'function' ? T.NotFound : Error;
             throw new NotFoundCtor(target.id);
           }
-          completed = M.textCompleted(owner, M.packedTextPayload(target.id, tp, ap));
+          completed = M.textCompleted(owner, M.packedTextPayload(target.id, part));
         } else {
           completed = M.textCompleted(owner, M.textPayload(await T.loadJSON(target.path)));
         }

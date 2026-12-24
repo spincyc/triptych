@@ -66,7 +66,10 @@ HISTORY_VIEW_HASH_KEYS = {
 }
 
 RECOGNISED_HASH_KEYS = {
-  "catena/catena.js": ["bible", "book", "chapter", "verses", "voice"],
+  # `ref` is a reference as a person writes it, turned into the others on
+  # arrival; `find` opens the search, whose own keys catena-search.js reads.
+  "catena/catena.js": ["at", "bible", "book", "chapter", "find", "layout", "only", "order",
+                       "ref", "verses", "voice"],
   "history/history.js": sorted({key for keys in HISTORY_VIEW_HASH_KEYS.values() for key in keys}),
   "law/law.js": ["act", "canon", "lang", "line", "par", "q", "station", "unit"],
   "liturgy/day.js": [
@@ -87,7 +90,6 @@ RECOGNISED_HASH_KEYS = {
 # emitted. A file whose call is built from a variable instead of a literal is
 # listed in COMPUTED_HASH_WRITERS and pinned by replaying the function.
 WRITTEN_HASH_KEYS = {
-  "catena/catena.js": [["book", "chapter", "bible", "voice", "verses"]],
   "history/history.js": [["station", "unit"], ["station", "unit"],
                          ["family", "q", "record"], ["family", "q"]],
   "law/law.js": [],
@@ -106,12 +108,18 @@ COMPUTED_HASH_WRITERS = {
   "law/law.js": ["pairs"],
   "liturgy/day.js": ["pairs"],
   "scripture/track.js": ["hashPairs()"],
+  # catena.js numbers its history entries, so that Back can return a reader to
+  # the place they left, and writes them itself: CATENA_KEYS and `catenaAddress`.
   # texts.js moved its literal into `const pairs` when the mainline
   # fragment-hygiene fix made the write conditional (an unnarrowed corpus
   # clears the fragment instead of writing nothing); the keys are pinned
   # by test_the_texts_page_preserves_its_filter_keys.
   "texts/texts.js": ["pairs"],
 }
+
+# The order of the Catena's keys in an address. A plain chapter carries the first
+# three; `order` and `layout` appear only when they differ from the usual.
+CATENA_KEYS = ["book", "chapter", "bible", "voice", "verses", "at", "only", "order", "layout"]
 
 # Read as input, never written back out. This is the repository's rule about
 # legacy spellings, and the half that matters is the "never written" half.
@@ -411,6 +419,16 @@ const PROBES = {
     return { literal, computed };
   },
 
+  /** The address the Catena page writes for a state, made by its own code. */
+  catenaAddress(request) {
+    const text = source('catena/catena.js');
+    const page = {};
+    new Function('page', 'state', 'const PLAIN = ' + assignedExpression(text, 'const PLAIN =') +
+      ';\nconst KEYS = ' + assignedExpression(text, 'const KEYS =') + ';\n' + extractFunction(text, 'pairs') +
+      '\npage.keys = KEYS;\npage.address = ' + assignedExpression(text, 'page.address =') + ';')(page, request.state);
+    return { keys: page.keys, address: page.address(request.change || {}) };
+  },
+
   /** Replay a literal writer with real values through the owning shared router. */
   replayWrite(request) {
     const core = loadCore(request);
@@ -581,8 +599,10 @@ def hash_keys_read_by(relative: str) -> list[str]:
   # older map aliases them to `state`. Do not treat every instrument's generic
   # `params` as a hash receiver: some use that name for query parameters.
   catalogue_reads = re.findall(r"\bparams\.get\('([^']+)'\)", text) if relative == "history/history.js" else []
+  # The Catena takes each key through one function that leaves out a refused value.
+  taken = re.findall(r"\b(?:take|hash\.has)\('([^']+)'\)", text) if relative == "catena/catena.js" else []
   return sorted(set(
-    HASH_READ.findall(text) + HASH_VALIDATED_FACET_READ.findall(text) + catalogue_reads
+    HASH_READ.findall(text) + HASH_VALIDATED_FACET_READ.findall(text) + catalogue_reads + taken
   ))
 
 
@@ -659,9 +679,9 @@ class RecognisedHashKeysTest(unittest.TestCase):
   def test_catena_does_not_honour_the_language_key_it_replaced(self):
     """`voice` replaced `language`, and the old key is deliberately not read.
 
-    An old `language=en` link opens on everything held rather than on a guess,
-    which is a decision recorded in the file. Accepting `language` again would
-    be a silent reinterpretation of links already in the wild.
+    An old `language=en` link is told that the key is not used here. Accepting
+    `language` again would be a silent reinterpretation of links already in the
+    wild, and dropping it silently would open more than the link asked for.
     """
     self.assertNotIn("language", hash_keys_read_by("catena/catena.js"))
 
@@ -712,9 +732,19 @@ class CanonicalHashFormTest(unittest.TestCase):
   of the address bar.
   """
 
-  def test_catena_writes_book_chapter_bible_voice_and_verses_in_that_order(self):
-    answer = probe(probe="writtenKeys", file="catena/catena.js")
-    self.assertEqual(answer["literal"][0], ["book", "chapter", "bible", "voice", "verses"])
+  def test_catena_writes_its_keys_in_one_order_and_leaves_out_the_usual(self):
+    state = {"book": "Gen", "chapter": 1, "bible": "douay-rheims", "voice": "", "verses": "", "at": "",
+             "only": "", "order": "work", "layout": "split"}
+    plain = probe(probe="catenaAddress", state=state)
+    self.assertEqual(plain["keys"], CATENA_KEYS)
+    self.assertEqual(plain["address"], "#book=Gen&chapter=1&bible=douay-rheims")
+    full = probe(probe="catenaAddress", state=state, change={
+      "voice": "translation:en", "verses": "1-3", "at": "passage.a", "only": "basil-of-caesarea",
+      "order": "verse", "layout": "commentary"})["address"]
+    self.assertEqual(full, "#book=Gen&chapter=1&bible=douay-rheims&voice=translation:en&verses=1-3"
+                           "&at=passage.a&only=basil-of-caesarea&order=verse&layout=commentary")
+    # The shared router, which every link into the page goes through, reads it back.
+    self.assertEqual(list(probe(probe="core", hash=full)["read"]), CATENA_KEYS)
 
   def test_the_track_writes_a_reading_or_a_period_but_never_both(self):
     state = {
@@ -1133,8 +1163,8 @@ class CrossInstrumentLinkTest(unittest.TestCase):
   def test_catena_links_a_fragment_to_the_passage_the_source_library_opens(self):
     fragment = "basil/hexaemeron/hom 1 §2&3"
     written = probe(
-      probe="assigned", file="catena/catena.js", anchor="whole.href =",
-      bindings={"fragment": {"id": fragment}},
+      probe="assigned", file="catena/catena-passage.js", anchor="whole.href =",
+      bindings={"row": {"id": fragment}},
     )
     url = written["value"]
     self.assertTrue(url.startswith("../sources/#"), url)
@@ -1283,7 +1313,7 @@ class CrossInstrumentLinkTest(unittest.TestCase):
 
   def test_liturgy_workspace_links_scripture_to_catena_and_sources_to_the_source_library(self):
     catena_read = set(hash_keys_read_by("catena/catena.js"))
-    catena_written = set(probe(probe="writtenKeys", file="catena/catena.js")["literal"][0])
+    catena_written = set(CATENA_KEYS)
     catena_link = probe(
       probe="workspaceLink", kind="catena",
       ref={"book": "John", "chapter": 14, "verses": "23-31", "bibleId": "douay-rheims"},
@@ -1370,6 +1400,7 @@ class CrossInstrumentLinkTest(unittest.TestCase):
         if re.search(r"""\.href\s*=\s*['"]\.\./""", line):
           found.append((script.relative_to(BROWSER).as_posix(), line.strip()))
     expected_files = [
+      "catena/catena-passage.js",
       "catena/catena.js",
       "history/history.js",
       "liturgy/day.js",

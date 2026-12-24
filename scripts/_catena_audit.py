@@ -8,7 +8,9 @@ edge establishes neither a commentary gap nor absence of biblical relevance.
 from __future__ import annotations
 
 from collections import Counter
+from collections.abc import Iterator
 import hashlib
+import itertools
 import json
 from pathlib import Path
 import tomllib
@@ -16,7 +18,9 @@ from typing import Any
 import yaml
 
 import _catena
+import _catena_notes
 import _catena_scope
+import _parsed_cache
 import _reviewed_permissions
 import _septuagint
 
@@ -29,26 +33,38 @@ DISPOSITIONS = {
     "redundant-container", "needs-boundary-review", "unresolved-author-or-work",
 }
 KINDS = ("work", "edition", "artifact", "segment", "passage")
+LONG_KINDS = ("segment", "passage")
 
 
-def inventory(root: Path) -> tuple[list[dict], dict[str, dict], list[str]]:
-    """Retain one row per physical manifest even when its identity is unusable."""
-    rows, records, errors = [], {}, []
+def inventory(root: Path) -> tuple[list[dict], dict[str, Any], list[str]]:
+    """Retain one row per physical manifest even when its identity is unusable.
+
+    The records come back by kind. There are too many passages to hold with their
+    text, so those are fetched as they are read and must not be changed.
+    """
+    rows, seen, errors = [], set(), []
+    records = {kind: {} for kind in KINDS}
+    for kind in LONG_KINDS:
+        records[kind] = _parsed_cache.Remembered(_catena._RECORDS)
     works = root / "src/sources/works"
-    for path in sorted(works.rglob("*.toml")):
-        parts = path.relative_to(works).parts
-        # As in source-library, each artifact directory has one manifest. Its
-        # payload can itself be TOML, e.g. a bilingual paragraph concordance.
-        if (len(parts) >= 7 and parts[2] == "editions" and parts[4] == "artifacts"
-                and parts[6:] != ("artifact.toml",)):
-            continue
+    def manifests():
+        for path in sorted(works.rglob("*.toml")):
+            parts = path.relative_to(works).parts
+            # As in source-library, each artifact directory has one manifest. Its
+            # payload can itself be TOML, e.g. a bilingual paragraph concordance.
+            if not (len(parts) >= 7 and parts[2] == "editions" and parts[4] == "artifacts"
+                    and parts[6:] != ("artifact.toml",)):
+                yield path
+
+    for path, raw in _parsed_cache.read_ahead(manifests()):
         relative = path.relative_to(root).as_posix()
         row: dict[str, Any] = {"path": relative}
         rows.append(row)
         try:
-            raw = path.read_bytes()
+            if isinstance(raw, OSError):
+                raise raw
             row["sha256"] = hashlib.sha256(raw).hexdigest()
-            data = tomllib.loads(raw.decode("utf-8"))
+            data, held = _catena._RECORDS.parse(raw)
         except (OSError, UnicodeError, tomllib.TOMLDecodeError) as error:
             row["error"] = f"unreadable manifest: {type(error).__name__}"
             errors.append(f"{relative}: {row['error']}")
@@ -57,7 +73,7 @@ def inventory(root: Path) -> tuple[list[dict], dict[str, dict], list[str]]:
         row.update(id=identifier, record_type=kind)
         if not isinstance(identifier, str) or not identifier or not isinstance(kind, str) or kind not in KINDS:
             row["error"] = "missing identity or unsupported record type"
-        elif identifier in records:
+        elif identifier in seen:
             row["error"] = f"duplicate identity {identifier}"
         elif any(key in data and not isinstance(data[key], str) for key in (
             "work_id", "edition_id", "artifact_id", "segment_id", "text", "language",
@@ -67,7 +83,11 @@ def inventory(root: Path) -> tuple[list[dict], dict[str, dict], list[str]]:
                                      or any(not isinstance(value, str) for value in data["states"])):
             row["error"] = "states must be a list of strings"
         if "error" not in row:
-            records[identifier] = data
+            seen.add(identifier)
+            if kind in LONG_KINDS:
+                records[kind].put(identifier, data, str(path), held)
+            else:
+                records[kind][identifier] = data
         if "error" in row:
             errors.append(f"{relative}: {row['error']}")
         for key in ("work_id", "edition_id", "artifact_id", "segment_id", "language",
@@ -123,12 +143,32 @@ def _reviews(root: Path, manifests: dict, errors: list[str]) -> dict[str, dict]:
     return reviews
 
 
+def _rendered(payload: dict[str, Any]) -> Iterator[bytes]:
+    """The report's text a piece at a time. Whole, it is over 300 MB, and was once held several times over."""
+    parts = json.JSONEncoder(ensure_ascii=False, sort_keys=True, indent=2).iterencode(payload)
+    while piece := "".join(itertools.islice(parts, 20_000)):
+        yield piece.encode("utf-8")
+    yield b"\n"
+
+
+def write(payload: dict[str, Any], path: Path) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("wb") as handle:
+        handle.writelines(_rendered(payload))
+
+
+def is_current(payload: dict[str, Any], path: Path) -> bool:
+    """Whether the file holds exactly this report."""
+    if not path.is_file():
+        return False
+    with path.open("rb") as handle:
+        return all(handle.read(len(piece)) == piece for piece in _rendered(payload)) and not handle.read(1)
+
+
 def report(root: Path = _catena.ROOT) -> dict[str, Any]:
     root = root.resolve()
-    manifests, records, errors = inventory(root)
+    manifests, kinds, errors = inventory(root)
     by_id = {row["id"]: row for row in manifests if "id" in row and "error" not in row}
-    kinds = {kind: {key: data for key, data in records.items()
-                    if data.get("record_type") == kind} for kind in KINDS}
     sources = _catena.Sources(*(kinds[kind] for kind in KINDS))
     scope = _catena_scope.Scope(root, works=kinds["work"])
     errors.extend(scope.errors)
@@ -166,8 +206,16 @@ def report(root: Path = _catena.ROOT) -> dict[str, Any]:
     except (OSError, ValueError, TypeError, KeyError, AttributeError, yaml.YAMLError) as error:
         native = {}
         errors.append(f"{_septuagint.NATIVE_FRAGMENTS}: {error}")
+    try:
+        withdrawn = _catena_notes.load(root).withdrawn
+    except _catena_notes.NotesError as error:
+        withdrawn = {}
+        errors.append(str(error))
+    errors.extend(f"{_catena_notes.MARKS_RELATIVE}: no passage {identifier}"
+                  for identifier in withdrawn if identifier not in kinds["passage"])
     for identifier in native:
-        if identifier not in kinds["passage"] or identifier in blocked or identifier in parallels or identifier in reviews:
+        if (identifier not in kinds["passage"] or identifier in blocked or identifier in parallels
+                or identifier in reviews or identifier in withdrawn):
             errors.append(f"{identifier}: missing passage or conflicting disposition for edition-native Scripture review")
     # The ordinary gate, rather than a weaker local reconstruction, owns edge
     # admission. Report all errors and preserve the inventory on failure.
@@ -180,7 +228,8 @@ def report(root: Path = _catena.ROOT) -> dict[str, Any]:
             row["commentator_scope"] = scope.work_decision(row["id"])
 
     passages = []
-    for identifier, passage in sorted(kinds["passage"].items()):
+    for identifier in sorted(kinds["passage"]):
+        passage = kinds["passage"][identifier]
         edge = mapped.get(identifier)
         native_review = native.get(identifier)
         edition_id = passage.get("edition_id")
@@ -209,7 +258,7 @@ def report(root: Path = _catena.ROOT) -> dict[str, Any]:
         if (review and review.get("disposition") == "direct-commentary"
                 and decision["eligible"] and not edge and state != "parallel"):
             errors.append(f"{identifier}: reviewed direct commentary has no canonical fragment edge; restore the edge or record its specific unresolved admission gates")
-        if (state == "unindexed" and decision["eligible"] and not review
+        if (state == "unindexed" and decision["eligible"] and not review and identifier not in withdrawn
                 and str(passage.get("text") or "").strip()
                 and any(stage in (passage.get("states") or []) for stage in ("inspected", "verified"))):
             errors.append(f"{identifier}: eligible inspected text has neither a fragment edge nor a reviewed Scripture applicability disposition")
@@ -242,7 +291,8 @@ def report(root: Path = _catena.ROOT) -> dict[str, Any]:
             "author": work.get("responsible", ""), "work": work.get("title", ""),
             "language": edition.get("language", ""), "index_state": state,
             "scripture_applicability": "direct-commentary" if edge or native_review else (
-                review["disposition"] if review else "unestablished"),
+                review["disposition"] if review else
+                "withdrawn-translation" if identifier in withdrawn else "unestablished"),
             "commentator_scope": decision,
             "owner_is_container": _catena.is_container_work(kinds["work"].get(owner_id) or {}),
             "recorded_states": passage.get("states") or [],
@@ -257,6 +307,8 @@ def report(root: Path = _catena.ROOT) -> dict[str, Any]:
             row["native_review"] = native_review
         if review:
             row["review"] = review
+        if identifier in withdrawn:
+            row["replaced_by"] = withdrawn[identifier].get("replaced_by")
         if identifier in parallels:
             row["parallel_hung"] = parallels[identifier]
         passages.append(row)
@@ -313,7 +365,7 @@ def report(root: Path = _catena.ROOT) -> dict[str, Any]:
             lead_counts[scope.lead_decision(lead)["status"]] += 1
     totals["chapter_leads_by_scope"] = dict(sorted(lead_counts.items()))
     inputs = [*_catena.edges_paths(root), _catena.ALIASES_RELATIVE, _catena.INDEX_RELATIVE,
-              _catena.ABSENCES_RELATIVE, REVIEW_PATH, _septuagint.NATIVE_FRAGMENTS,
+              _catena.ABSENCES_RELATIVE, REVIEW_PATH, _septuagint.NATIVE_FRAGMENTS, _catena_notes.MARKS_RELATIVE,
               *(Path(path) for path in _catena_scope.INPUTS)]
     return {
         "schema": SCHEMA, "status": "invalid" if errors else "ok", "numbering": _catena._projection.CANONICAL,

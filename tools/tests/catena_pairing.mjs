@@ -50,16 +50,15 @@ test('a chapter with a refused text prefix offers neither direction of a pair', 
 });
 
 test('pack slices hold only the requested entry and preserve missing and refused states', () => {
-  const text = M.packSlice({ one: { id: 'one', text: 'Words' }, two: { id: 'two' } }, 'one');
-  const apparatus = M.packSlice({ one: { id: 'one', text: 'Ignored', basis: 'Reviewed' } }, 'one');
+  const text = M.packSlice({ one: { id: 'one', text: 'Words', basis: 'Reviewed' }, two: { id: 'two' } }, 'one');
   assert.deepEqual(Object.keys(text), ['one']);
-  const body = M.packedTextPayload('one', text, apparatus);
+  const body = M.packedTextPayload('one', text);
   assert.equal(body.text, 'Words');
   assert.equal(body.basis, 'Reviewed');
   assert.equal(M.packMissing(M.packSlice({}, 'one'), 'one'), true);
   for (const pack of [{ one: { id: 'other' } }, { get one() { throw new Error('accessor'); } }]) {
     const refused = M.packSlice(pack, 'one');
     assert.equal(M.packMissing(refused, 'one'), false);
-    assert.equal(M.packedTextPayload('one', refused, apparatus).unreadable, true);
+    assert.equal(M.packedTextPayload('one', refused).unreadable, true);
   }
 });

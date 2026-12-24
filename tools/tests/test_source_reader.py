@@ -368,6 +368,12 @@ class TrackedProjectionTests(unittest.TestCase):
                     cls.edition_map[logical] = reader.hydrate_edition_payload(raw)
             for path in sorted((TRACKED / "text-packs").glob("*.json.gz")):
                 cls.text_map.update(_gzip_packs.read_json_or_gz(path))
+            for path in sorted({one["part"] for one in cls.text_map.values() if "part" in one}):
+                held = _gzip_packs.read_json_or_gz(TRACKED.parents[1] / path)
+                for identifier, entry in held.items():
+                    if cls.text_map.get(identifier) != {"part": path}:
+                        raise AssertionError(f"{path} holds {identifier}, and its library entry does not say so")
+                    cls.text_map[identifier] = {"id": identifier, **entry["source_record"]}
             cls.editions = [(logical, payload) for logical, payload in sorted(cls.edition_map.items())]
         else:
             cls.editions = [
@@ -468,7 +474,6 @@ class TrackedProjectionTests(unittest.TestCase):
         for payload in self.text_map.values():
             with self.subTest(passage=payload["id"]):
                 self.assertIn(payload["edition_id"], known)
-                self.assertTrue(payload["edition_path"])
 
 
 class PageTests(unittest.TestCase):
@@ -558,10 +563,11 @@ class PageTests(unittest.TestCase):
         # Verify JS ReaderModel.hydrateEdition, FNV-1a parity, and Lectern adapter packed mode + #passage deep link.
         logical_ed = "structure/sources/editions/test/one/2020.json"
         ed_bucket = _gzip_packs.bucket_name(logical_ed, 256)
-        tx_bucket = _gzip_packs.bucket_name("passage.test.one.2020.1", 512)
+        tx_bucket = _gzip_packs.bucket_name("passage.test.one.2020.1", reader.TEXT_PACK_BUCKETS)
+        part = "structure/catena/parts/01-gen/001-1.json.gz"
         keys = ["passage.test.one.2020.1", logical_ed, "unicode-λ-ψ-😀"]
         expected_hashes = {k: _gzip_packs.fnv1a32(k) for k in keys}
-        expected_buckets = {k: _gzip_packs.bucket_name(k, 512) for k in keys}
+        expected_buckets = {k: _gzip_packs.bucket_name(k, reader.TEXT_PACK_BUCKETS) for k in keys}
         built = {
             "schema": "triptych-source-reader/v1", "advisory": "",
             "counted": {"works": 1, "editions": 1, "passages": 2, "readable": 1},
@@ -583,11 +589,13 @@ class PageTests(unittest.TestCase):
             "structure/sources/index.json": json.loads(disc["index.json"]),
             "structure/sources/catalogue/0000.json.gz": _gzip_packs.loads_json_or_gz(disc["catalogue/0000.json.gz"]),
             f"structure/sources/edition-packs/{ed_bucket}.json.gz": {logical_ed: compacted},
-            f"structure/sources/text-packs/{tx_bucket}.json.gz": {
+            # The Catena shows this passage too, so its part holds the words and
+            # the library's entry is where to find them.
+            f"structure/sources/text-packs/{tx_bucket}.json.gz": {"passage.test.one.2020.1": {"part": part}},
+            part: {
                 "passage.test.one.2020.1": {
-                    "id": "passage.test.one.2020.1", "locus": "1", "source": "inline",
-                    "language": "en", "text": "Packed source words.", "edition_id": "edition.test.one.2020",
-                    "edition_path": logical_ed, "work_id": "work.test.one",
+                    "id": "passage.test.one.2020.1", "text": "Packed source words.", "basis": "Why it stands in a chapter.",
+                    "source_record": {"edition_id": "edition.test.one.2020"},
                 }
             },
         }
@@ -612,7 +620,7 @@ class PageTests(unittest.TestCase):
           const hashes = {}, buckets = {};
           for (const k of input.keys) {
             hashes[k] = M.fnv1a32(k);
-            buckets[k] = M.bucketName(k, 512);
+            buckets[k] = M.bucketName(k, %BUCKETS%);
           }
           const hostileEd = M.editionPackTarget({ edition_packs: { schema: 'triptych-hash-packs/v1', buckets: 256, prefix: '../evil/', suffix: '.json.gz' } }, input.logicalEd);
           const hostileTx = M.textPackTarget({ text_packs: { schema: 'triptych-hash-packs/v1', buckets: 512, prefix: 'structure/catena/text/', suffix: '.json.gz' } }, 'passage.test.one.2020.1');
@@ -621,7 +629,7 @@ class PageTests(unittest.TestCase):
           const p1 = await api.passage(followed.work, followed.edition, 1);
           process.stdout.write(JSON.stringify({ hydrated, hashes, buckets, hostileEd, hostileTx, followed, p0, p1, loads }));
         })();
-        """
+        """.replace("%BUCKETS%", str(reader.TEXT_PACK_BUCKETS))
         proc = subprocess.run(
             ["node", "-e", harness],
             input=json.dumps({
@@ -647,6 +655,7 @@ class PageTests(unittest.TestCase):
         self.assertEqual(out["p1"]["provenance"]["basis"], "")
         # Each pack fetched at most once (cached by pack loader).
         self.assertEqual(out["loads"].count(f"structure/sources/text-packs/{tx_bucket}.json.gz"), 1)
+        self.assertEqual(out["loads"].count(part), 1)
         self.assertEqual(out["loads"].count(f"structure/sources/edition-packs/{ed_bucket}.json.gz"), 1)
 
 

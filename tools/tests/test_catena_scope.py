@@ -56,6 +56,13 @@ class TrackedScopeTests(unittest.TestCase):
         self.assertFalse(decision["eligible"])
         self.assertIsNone(decision["person_id"])
 
+    def test_a_person_has_one_shown_name_and_an_unknown_one_keeps_what_was_given(self):
+        for name in ("Origen", "Origenes", "Origen of Alexandria, under whose name the fragments are printed"):
+            self.assertEqual(self.scope.shown_name(name), "Origen of Alexandria")
+        self.assertEqual(self.scope.shown_name("Origen the Neoplatonist"), "Origen the Neoplatonist")
+        # Near in name and not the same person.
+        self.assertNotEqual(self.scope.shown_name("Pseudo-Ambrose"), self.scope.shown_name("Ambrose"))
+
     def test_a_catholic_author_label_cannot_launder_a_non_catholic_work(self):
         result = self.scope.lead_decision({"author": "Thomas Aquinas", "work_id": "work.martin-luther.lectures-on-genesis"})
         self.assertEqual(result["status"], "excluded")

@@ -95,7 +95,16 @@ module.exports = function sources(realm) {
     if (!pack || typeof pack !== 'object' || !Object.prototype.hasOwnProperty.call(pack, target.key)) {
       throw new Error(passageId + ' is not in ' + target.path);
     }
-    return pack[target.key];
+    // One text is published once: a passage the Catena shows is kept with its
+    // chapter there, and this bucket says where.
+    const path = M.textPartPath(pack[target.key]);
+    if (path === '') return pack[target.key];
+    if (!path) throw new Error('The text location recorded for ' + passageId + ' cannot be used.');
+    const part = await textPacks.load(path);
+    if (!part || typeof part !== 'object' || !Object.prototype.hasOwnProperty.call(part, target.key)) {
+      throw new Error(passageId + ' is not in ' + path);
+    }
+    return part[target.key];
   }
 
   function titleOf(work) { return work.title || work.id; } // sources.js:66-68
@@ -375,11 +384,7 @@ module.exports = function sources(realm) {
       } catch (error) {
         pointer = null;
       }
-      if (pointer) {
-        const work = (file.works || []).find((one) => one.id === pointer.work_id);
-        const edition = work && (work.editions || []).find((one) => one.id === pointer.edition_id);
-        if (edition) place = editions.get(edition.id);
-      }
+      if (pointer) place = editions.get(M.passageEdition(pointer));
       if (!place) return { problem: notHere(passageId) };
     }
     if (!place) { // page: sources.js:756-760

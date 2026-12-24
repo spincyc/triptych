@@ -24,6 +24,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 import _canon  # noqa: E402
 import _catena  # noqa: E402
+import _catena_scope  # noqa: E402
 import _projection  # noqa: E402
 
 BOOK_INDEX = (
@@ -386,7 +387,9 @@ class IdentityTests(CatenaFixture):
         path = self.root / "src/sources/works/augustine/de-civitate-dei/work.toml"
         path.write_text(path.read_text().replace("Augustine of Hippo", "Unreviewed writer"))
         self.assertTrue(any("commentator scope is unreviewed" in error for error in self.errors()))
-        self.assertEqual(_catena.fragments_for_book(self.root, "Gen"), [])
+        # Refused, not passed over: a build that dropped the author would say nothing.
+        with self.assertRaisesRegex(_catena.CatenaError, "may not be published here"):
+            _catena.fragments_for_book(self.root, "Gen")
 
     def test_an_unresolvable_work_alias_is_refused(self) -> None:
         self.write_edges(
@@ -513,7 +516,8 @@ class IdentityTests(CatenaFixture):
         )
         self.assertEqual(self.errors(), [])
         rows = _catena.fragments_for_book(self.root, "Gen")
-        self.assertEqual(rows[0]["author"], "Basil the Great")
+        # The registry's name for the author whom the work record calls "Basil the Great".
+        self.assertEqual(rows[0]["author"], "Basil of Caesarea")
         self.assertEqual(
             rows[0]["container"], "edition.npnf.volume-8.new-york-1895"
         )
@@ -776,12 +780,11 @@ class VoiceTests(CatenaFixture):
             encoding="utf-8",
         )
         _catena.structure(self.root, self.root / "out")
-        book_pack = self.root / "out" / "structure" / "catena" / "books" / "01-gen.json.gz"
+        shard = self.root / "out/structure/catena/chapters/01-gen/1.json.gz"
         script = f"""
         const fs = require('node:fs'), zlib = require('node:zlib');
         const M = require({str(ROOT / 'src/web/browser/catena/catena-model.js')!r});
-        const pack = JSON.parse(zlib.gunzipSync(fs.readFileSync({str(book_pack)!r})).toString('utf8'));
-        const file = M.bookChapter(pack, '1');
+        const file = JSON.parse(zlib.gunzipSync(fs.readFileSync({str(shard)!r})).toString('utf8'));
         const all = M.chapterFragments(file);
         console.log(JSON.stringify({{
           voices: M.chapterVoices(file).map((one) => one.key),
@@ -1500,7 +1503,23 @@ class LeadTests(CatenaFixture):
         self.assertEqual(list(leads), ["1"])
         for work in leads["1"]:
             self.assertNotIn("confidence", work)
-        self.assertEqual(leads["1"][0]["author"], "Basil the Great")
+        # The harvest says "Basil the Great". The registry's name for him is shown.
+        self.assertEqual(leads["1"][0]["author"], "Basil of Caesarea")
+
+    def test_one_work_cited_under_two_forms_of_a_name_is_one_lead(self) -> None:
+        def lead(author, title, date):
+            return {"author": author, "title": title, "date": date}
+        discovery = {"passages": [{"passage": "Genesis 1", "works": [
+            lead("Origen", "Homiliae in Genesim", 240),
+            lead("Origen of Alexandria", "Homiliae in Genesim", 254),
+            lead("Origen", "De principiis", 230),
+            lead("Bede the Venerable", "Homiliae in Genesim", 735)]}]}
+        scope = _catena_scope.Scope(ROOT, works={})
+        leads = _catena.leads_for_book(self.root, "Gen", "Genesis", scope=scope, discovery=discovery)["1"]
+        self.assertEqual([(row["author"], row["title"], row["date"]) for row in leads], [
+            ("Origen of Alexandria", "De principiis", 230),
+            ("Origen of Alexandria", "Homiliae in Genesim", 240),
+            ("Bede", "Homiliae in Genesim", 735)])
 
 
 class PathTests(CatenaFixture):
@@ -1591,22 +1610,21 @@ class StructureTests(CatenaFixture):
             dict(token="Gen", first_chapter=3, first_verse=8, last_chapter=3, last_verse=8), psalm])
         self.assertEqual(self.errors(), [])
         directory = self.emit()
-        gen_pack = _gzip_packs.read_json_or_gz(directory / "books/01-gen.json.gz")
-        self.assertEqual(gen_pack["schema"], _catena.BOOK_PACK_SCHEMA)
-        genesis = gen_pack["chapters"]["1"]
+        genesis = _gzip_packs.read_json_or_gz(directory / "chapters/01-gen/1.json.gz")
         self.assertEqual(len(genesis["fragments"]), 1)
-        self.assertNotIn("2", gen_pack["chapters"])
-        self.assertIn("3", gen_pack["chapters"])
-        ps_pack = _gzip_packs.read_json_or_gz(directory / "books/02-ps.json.gz")
-        psalms = ps_pack["chapters"]["1"]
+        self.assertFalse((directory / "chapters/01-gen/2.json.gz").exists())
+        self.assertTrue((directory / "chapters/01-gen/3.json.gz").is_file())
+        psalms = _gzip_packs.read_json_or_gz(directory / "chapters/02-ps/1.json.gz")
         self.assertEqual(psalms["fragments"][0]["extent"], psalm)
         self.assertEqual(psalms["fragments"][0]["id"], genesis["fragments"][0]["id"])
         self.assertFalse((directory / "text").exists())
-        app_packs = list((directory / "apparatus-packs").glob("*.json.gz"))
-        self.assertEqual(len(app_packs), 1)
-        app_entries = _gzip_packs.read_json_or_gz(app_packs[0])
-        self.assertEqual(list(app_entries), [genesis["fragments"][0]["id"]])
-        self.assertNotIn("text", app_entries[genesis["fragments"][0]["id"]])
+        # Three chapters in two books show the passage, and one part holds it.
+        self.assertEqual([path.relative_to(directory).as_posix() for path in directory.glob("parts/*/*")],
+                         ["parts/01-gen/1-1.json.gz"])
+        self.assertEqual(genesis["fragments"][0]["part"], "01-gen/1-1")
+        self.assertEqual(psalms["fragments"][0]["part"], "01-gen/1-1")
+        part = _gzip_packs.read_json_or_gz(directory / "parts/01-gen/1-1.json.gz")
+        self.assertEqual(list(part), [genesis["fragments"][0]["id"]])
         probe = """
             const fs = require('fs'), M = require(process.argv[1]);
             const file = JSON.parse(fs.readFileSync(0, 'utf8'));
@@ -1631,29 +1649,23 @@ class StructureTests(CatenaFixture):
     def test_the_chapter_spine_carries_no_prose(self) -> None:
         import _gzip_packs
         directory = self.emit()
-        gen_pack = _gzip_packs.read_json_or_gz(directory / "books" / "01-gen.json.gz")
-        spine = gen_pack["chapters"]["1"]
+        spine = _gzip_packs.read_json_or_gz(directory / "chapters/01-gen/1.json.gz")
         self.assertEqual(len(spine["fragments"]), 1)
         index = json.loads((directory / "index.json").read_text())
-        self.assertEqual(index["apparatus_packs"], {
-            "schema": "triptych-hash-packs/v1",
-            "buckets": 128,
-            "prefix": "structure/catena/apparatus-packs/",
+        self.assertEqual(index["chapter_packs"], {
+            "schema": "triptych-catena-chapter-packs/v1",
+            "prefix": "structure/catena/chapters/",
             "suffix": ".json.gz",
         })
-        self.assertEqual(index["text_packs"], {
-            "schema": "triptych-hash-packs/v1",
-            "buckets": 512,
-            "prefix": "structure/sources/text-packs/",
+        self.assertEqual(index["text_parts"], {
+            "schema": "triptych-catena-text-parts/v1",
+            "prefix": "structure/catena/parts/",
             "suffix": ".json.gz",
         })
-        self.assertEqual(index["book_packs"], {
-            "schema": "triptych-catena-book-packs/v1",
-            "prefix": "structure/catena/books/",
-            "suffix": ".json.gz",
-        })
+        self.assertEqual(index["authors"], "structure/catena/authors.json.gz")
         book = next(row for row in index["held"] if row["token"] == "Gen")
-        self.assertEqual(book["commentary_chapters"], [{"chapter": 1, "fragments": 1, "english": 1}])
+        self.assertEqual(book["commentary_chapters"], [
+            {"chapter": 1, "fragments": 1, "passages": 1, "english": 1}])
         fragment = spine["fragments"][0]
         for absent in ("text", "basis", "date_basis"):
             self.assertNotIn(absent, fragment)
@@ -1665,10 +1677,9 @@ class StructureTests(CatenaFixture):
         self.assertNotIn("author", fragment)
         self.assertTrue(shared["author"])
         self.assertFalse((directory / "text").exists())
-        bucket = _gzip_packs.bucket_name(fragment["id"], index["apparatus_packs"]["buckets"])
-        app_pack = _gzip_packs.read_json_or_gz(directory / "apparatus-packs" / f"{bucket}.json.gz")
-        payload = app_pack[fragment["id"]]
-        self.assertNotIn("text", payload)
+        part = _gzip_packs.read_json_or_gz(directory / "parts" / f"{fragment['part']}.json.gz")
+        payload = part[fragment["id"]]
+        self.assertIn("light was made", payload["text"])
         self.assertIn("light", payload["basis"])
 
     def test_two_fragments_of_one_edition_share_one_source_entry(self) -> None:
@@ -1696,13 +1707,10 @@ class StructureTests(CatenaFixture):
         self.assertEqual(shared[slim[2]["source"]]["date"], 415)
 
     def test_a_chapter_with_nothing_gets_no_file(self) -> None:
-        import _gzip_packs
         directory = self.emit()
         # The fixture's fragment and its one lead both stand on Genesis 1.
         self.assertFalse((directory / "01-gen").exists())
-        gen_pack = _gzip_packs.read_json_or_gz(directory / "books" / "01-gen.json.gz")
-        self.assertIn("1", gen_pack["chapters"])
-        self.assertNotIn("2", gen_pack["chapters"])
+        self.assertEqual([path.name for path in (directory / "chapters/01-gen").iterdir()], ["1.json.gz"])
         index = json.loads((directory / "index.json").read_text(encoding="utf-8"))
         held = {book["token"]: book for book in index["held"]}
         self.assertEqual(held["Gen"]["present"], [1])
@@ -1711,7 +1719,7 @@ class StructureTests(CatenaFixture):
     def test_the_lead_stands_on_its_own_chapter_and_not_in_the_book(self) -> None:
         import _gzip_packs
         directory = self.emit()
-        spine = _gzip_packs.read_json_or_gz(directory / "books" / "01-gen.json.gz")["chapters"]["1"]
+        spine = _gzip_packs.read_json_or_gz(directory / "chapters/01-gen/1.json.gz")
         self.assertTrue(spine["leads"])
         self.assertNotIn("Gen.json", [path.name for path in directory.iterdir()])
 
@@ -1728,12 +1736,16 @@ class StructureTests(CatenaFixture):
         orphan = directory / "text" / "passage.gone.json"
         orphan.parent.mkdir(parents=True, exist_ok=True)
         orphan.write_text("{}", encoding="utf-8")
-        stale_book = directory / "books" / "99-gone.json.gz"
-        stale_book.write_bytes(b"stale")
-        stale_app = directory / "apparatus-packs" / "999.json.gz"
-        stale_app.write_bytes(b"stale")
+        stale_book = directory / "chapters" / "99-gone" / "1.json.gz"
+        stale_app = directory / "parts" / "01-gen" / "1-9.json.gz"
+        for left in (stale_book, stale_app):
+            left.parent.mkdir(parents=True, exist_ok=True)
+            left.write_bytes(b"stale")
         checked, drifted = _catena.structure_drift(self.root, self.root / "out")
-        self.assertEqual({p.resolve() for p in drifted}, {stale.resolve(), orphan.resolve(), stale_book.resolve(), stale_app.resolve()})
+        # The word index is made from the other files, so it is stale when they are.
+        index = directory / "search" / "index.json"
+        self.assertEqual({p.resolve() for p in drifted}, {
+            p.resolve() for p in (stale, orphan, stale_book, stale_app, index)})
         self.emit()
         self.assertFalse(stale.exists())
         self.assertFalse(orphan.exists())
@@ -1916,6 +1928,56 @@ class TextStructureTests(unittest.TestCase):
             _catena._validate_text_structure(
                 {"version": 1, "paragraphs": [{"start": 0, "end": 10, "kind": "plain"}]}, 5
             )
+
+    def oxford(self, text, edition="edition.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia"):
+        found = _catena.text_structure_for_passage(
+            ROOT, {"edition_id": edition}, text, work_id="work.thomas-aquinas.catena-aurea-in-lucam")
+        return [(one["kind"], _u16_slice(text, *one["speaker"]) if "speaker" in one else None,
+                 _u16_slice(text, one["start"], one["end"])) for one in (found or {}).get("paragraphs", ())]
+
+    def test_the_oxford_volumes_set_a_name_and_no_colon_before_each_comment(self) -> None:
+        said = [("lemma", None, "Ver. 5. There was in the days of Herod, 6. And they were both 😀 righteous."),
+                ("commentary", "Ambrose;", "Ambrose; For as many among the Jewish people prophesied."),
+                ("commentary", "Greg. Nyss.", "Greg. Nyss. For the tables of our nature:"),
+                ("commentary", "Tit. Bost.", "Tit. Bost. “It is finished.”"),
+                ("commentary", "Aug.", "Aug. i. e. That Jesus had risen again (and so on.)"),
+                ("commentary", "Bede,", "Bede, Passing by the wickedness of Sodom.")]
+        text = " ".join(words for *_, words in said)
+        self.assertEqual(self.oxford(text), said)
+        # The editions that print a colon are read by the older rule, and only by it.
+        self.assertEqual(self.oxford(text, "edition.thomas-aquinas.catena-aurea-in-lucam.another"), [])
+
+    def test_the_verses_of_an_oxford_section_need_no_number(self) -> None:
+        self.assertEqual(self.oxford("And the Word was God. Hilary. Thou wilt say, that a word is the sound of a voice."),
+                         [("lemma", None, "And the Word was God."),
+                          ("commentary", "Hilary.", "Hilary. Thou wilt say, that a word is the sound of a voice.")])
+
+    def test_a_name_inside_a_sentence_is_not_a_speaker(self) -> None:
+        for text in ("The Roman emperors Vespasian and Titus. Eusebius saw how it was fulfilled.",
+                     "Then said Thomas, which is called Didymus, unto his fellow-disciples.",
+                     "Spoken against the followers of Valentinus, Basil, and Marcion. For what else?",
+                     "He read it in St. Basil. And he believed.", "It ends. Origen, who says that, is wrong.",
+                     "It ends. Gregory. He was a pope."):
+            with self.subTest(text=text):
+                self.assertEqual(self.oxford(text), [])
+
+    def test_every_oxford_section_has_a_speaker_for_each_comment(self) -> None:
+        import tomllib
+
+        for edition in sorted(_catena._CATENA_AUREA_OXFORD_EDITIONS):
+            _, author, work, name = edition.split(".")
+            paths = sorted((ROOT / "src/sources/works" / author / work / "editions" / name / "passages").glob("*.toml"))
+            for path in paths:
+                passage = tomllib.loads(path.read_text(encoding="utf-8"))
+                if "text" not in passage:
+                    continue  # Bounded by lines of the volume, and never published here.
+                with self.subTest(passage=passage["id"]):
+                    found = self.oxford(passage["text"], edition)
+                    self.assertEqual(" ".join(words for *_, words in found), " ".join(passage["text"].split()))
+                    # Some records are one comment out of a section, without its verses.
+                    self.assertTrue(found[0][0] == "lemma" or found[0][1])
+                    self.assertTrue(any(speaker for _, speaker, _ in found))
+                    self.assertTrue(all(speaker for kind, speaker, _ in found if kind == "commentary"))
 
 
 class PipelineConsistencyTests(CatenaFixture):

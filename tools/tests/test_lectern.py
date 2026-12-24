@@ -26,6 +26,7 @@ import datetime as dt
 import io
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -54,24 +55,18 @@ def read_catena_spine(book_folder: str, chapter_key: str) -> dict:
     legacy = structure_path(f"catena/{book_folder}/{chapter_key}.json")
     if legacy.is_file():
         return json.loads(legacy.read_text(encoding="utf-8"))
-    book_pack = structure_path(f"catena/books/{book_folder}.json.gz")
-    return read_json_or_gz(book_pack)["chapters"][chapter_key]
+    return read_json_or_gz(structure_path(f"catena/chapters/{book_folder}/{chapter_key}.json.gz"))
 
 
 def read_catena_text_payload(ident: str) -> dict:
     legacy = structure_path(f"catena/text/{ident}.json")
     if legacy.is_file():
         return json.loads(legacy.read_text(encoding="utf-8"))
-    index = read_json("structure/catena/index.json")
-    apparatus_desc = index["apparatus_packs"]
-    text_desc = index["text_packs"]
-    apparatus = read_json_or_gz(
-        data_path(f"{apparatus_desc['prefix']}{bucket_name(ident, apparatus_desc['buckets'])}{apparatus_desc['suffix']}")
+    packs = read_json("structure/sources/index.json")["text_packs"]
+    pointer = read_json_or_gz(
+        data_path(f"{packs['prefix']}{bucket_name(ident, packs['buckets'])}{packs['suffix']}")
     )[ident]
-    text_record = read_json_or_gz(
-        data_path(f"{text_desc['prefix']}{bucket_name(ident, text_desc['buckets'])}{text_desc['suffix']}")
-    )[ident]
-    return {**apparatus, "text": text_record["text"]}
+    return read_json_or_gz(data_path(pointer["part"]))[ident]
 
 NODE = shutil.which("node")
 TEXTUAL = importlib.util.find_spec("textual") is not None
@@ -189,6 +184,21 @@ class CatenaAdapterTests(unittest.TestCase):
         self.assertEqual(unmatched["said"], payload["text"])
         with self.assertRaisesRegex(Refused, "verse selection is invalid"):
             bridge.call("catena", "body", "Phil", 1, "", ident, "21x")
+
+    def test_a_view_says_all_that_the_chapter_records_of_its_authors_dates_and_texts(self) -> None:
+        spine = read_catena_spine("01-gen", "001")
+        shown = {row["id"]: row for row in bridge.call("catena", "view", "Gen", 1, "", "")["chain"]["fragments"]}
+        told = set()
+        for row in spine["fragments"]:
+            source = spine["sources"][str(row["source"])]
+            for name in ("standing_note", "quality_note", "translation_kind"):
+                self.assertEqual(shown[row["id"]][name], source.get(name) or "", (row["id"], name))
+            for name in ("date_text", "first_published"):  # the year is the same; the page writes "c." and a long dash
+                figures = [re.findall(r"\d+", said or "") for said in (shown[row["id"]][name], source.get(name))]
+                self.assertEqual(*figures, (row["id"], name))
+            self.assertEqual(bool(shown[row["id"]]["credit"]), source["voice"] == "translation")
+            told |= {name for name in ("standing_note", "quality_note", "translation_kind", "date_text") if source.get(name)}
+        self.assertEqual(len(told), 4, "the chapter no longer shows each kind of note")
 
     def test_catena_view_carries_spans_verse_map_by_verse_order_and_human_recast(self) -> None:
         mark = bridge.call("catena", "view", "Mark", 1, "douay-rheims", "")

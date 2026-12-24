@@ -33,6 +33,8 @@ class VerseEntryTests(unittest.TestCase):
             "vv. 3": "3", "v. 3": "3", "v3": "3", "3\u20138": "3-8", "3 - 8": "3-8",
             "verses 3-8": "3-8", "8:28": "28", "8:28-30": "28-30", "03": "3", "10": "10", "": "",
             "7:28": None, "8-3": None, "x": None, "0": None, "3-8-9": None, "vv.": None,
+            # Refused by its length: matched, a long run of spaces took seconds.
+            "1" + " " * 40_000 + "x": None,
         }
         found = model(f"{json.dumps(list(cases))}.map((t) => (M.readVerseEntry(t, 8) || {{key: null}}).key)")
         self.assertEqual(dict(zip(cases, found)), cases)
@@ -50,8 +52,9 @@ class InPageLinkTests(unittest.TestCase):
 
     def test_the_hash_handler_asks_before_reading_an_address(self) -> None:
         source = (CATENA / "catena.js").read_text(encoding="utf-8")
-        handler = source[source.index("addEventListener('hashchange'"):]
-        self.assertLess(handler.index("M.pageAnchor("), handler.index("onArrival(T.readHash())"))
+        self.assertIn("addEventListener('hashchange', arrive)", source)
+        handler = source[source.index("function arrive() {"):]
+        self.assertLess(handler.index("M.pageAnchor("), handler.index("T.readHash()"))
 
 
 @unittest.skipUnless(NODE, "node is required")
