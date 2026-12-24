@@ -4,9 +4,11 @@
 from __future__ import annotations
 
 import argparse
+import contextlib
 import dataclasses
 import datetime as dt
 import functools
+import gc
 import hashlib
 import ipaddress
 import json
@@ -55,6 +57,25 @@ EXAMPLES = {
                 "... 5 more lines",
             ),
             "validation covers the whole library; --full-evidence also checks external witness bytes",
+        ),
+    ),
+    "prepare": (
+        Example(
+            "tools/source-library prepare",
+            (
+                "source-library cache: current",
+            ),
+            "`make source-library` runs this once before the checks that share the entry",
+        ),
+        Example(
+            "tools/source-library prepare --help",
+            (
+                "usage: source-library prepare [-h]",
+                "",
+                "options:",
+                "  -h, --help  show this help message and exit",
+                "... 5 more lines",
+            ),
         ),
     ),
     "fingerprint": (
@@ -396,6 +417,56 @@ class Binding:
     data: dict[str, Any]
 
 
+class _WithheldText:
+    """Stands where passage text was left on disk; any use of it is refused.
+
+    A missing key or a None would let a caller conclude that the passage has no
+    text. This value is neither, and it cannot be printed, compared by content,
+    iterated or serialized into an answer.
+    """
+
+    __slots__ = ()
+
+    def _refuse(self, *_args: Any, **_kwargs: Any) -> Any:
+        raise SourceLibraryQueryError(
+            "passage text was deferred; read it with record_data(library, record)"
+        )
+
+    __str__ = __format__ = __iter__ = __len__ = __getitem__ = __contains__ = _refuse
+    __bool__ = __add__ = __radd__ = __eq__ = __ne__ = _refuse
+    __hash__ = object.__hash__
+
+    def __repr__(self) -> str:
+        return "<passage text deferred>"
+
+
+_WITHHELD_TEXT = _WithheldText()
+_DEFERRED_FIELDS = ("text", "transcription_segments")
+
+
+class _DeferredText:
+    """Exact passage rows, read back from the open cache entry when asked for.
+
+    The descriptor stays open, so an entry pruned or replaced while the library
+    is in use still answers with the bytes that library was loaded from.
+    """
+
+    def __init__(self, handle) -> None:
+        self._descriptor = os.dup(handle.fileno())
+        self.spans: dict[str, tuple[int, int]] = {}
+
+    def __del__(self) -> None:
+        with contextlib.suppress(AttributeError, OSError):
+            os.close(self._descriptor)
+
+    def data(self, record_id: str) -> dict[str, Any]:
+        offset, length = self.spans[record_id]
+        key, row = _cache_row(os.pread(self._descriptor, length, offset))
+        if key != record_id:
+            raise SourceLibraryQueryError(f"deferred passage row is not {record_id}")
+        return _cache_record_data(row)
+
+
 @dataclasses.dataclass
 class Library:
     """Loaded records, bindings, and deterministic validation errors."""
@@ -408,6 +479,10 @@ class Library:
     payload_paths: set[Path] = dataclasses.field(default_factory=set)
     external_payloads: dict[str, dict[str, Any]] = dataclasses.field(default_factory=dict)
     errors: list[str] = dataclasses.field(default_factory=list)
+    # Set only by `load_library(..., defer_text=True)`.
+    deferred_text: _DeferredText | None = dataclasses.field(
+        default=None, compare=False, repr=False
+    )
 
     def relative(self, path: Path) -> str:
         try:
@@ -1121,6 +1196,281 @@ def _parse_toml_batch_forked(
     return stream()
 
 
+def _read_manifest(path: str) -> tuple[bytes, str | None]:
+    try:
+        with open(path, "rb") as handle:
+            return handle.read(), None
+    except OSError as error:
+        return b"", f"cannot parse TOML: {error}"
+
+
+def _parse_manifest(body: bytes) -> tuple[dict[str, Any] | None, str | None]:
+    try:
+        return tomllib.loads(body.decode("utf-8")), None
+    except (UnicodeError, tomllib.TOMLDecodeError, RecursionError) as error:
+        return None, f"cannot parse TOML: {error}"
+
+
+class _ParsedRecords:
+    """TOML parses remembered by content, one file per author directory.
+
+    Parsing is two thirds of a whole load, and one edited record used to repeat
+    it for all 170,000. A parse is named by the digest of the texts it was made
+    from, so checkouts may share a directory. Texts are read again only where a
+    file's size, inode, modification or change time moved; the last of these an
+    edit cannot leave alone. Validation always runs over the result.
+    `TRIPTYCH_LIBRARY_PARSED_DIR` moves the store from
+    `build/source-library/parsed`; `TRIPTYCH_LIBRARY_CACHE=0` turns it off.
+    """
+
+    VERSION = b"1"
+    KEEP_DAYS = 14
+    # A file changed this recently may change again within one clock tick.
+    SETTLED_SECONDS = 1.0
+
+    def __init__(self, directory: Path | None) -> None:
+        self.directory = directory
+
+    @classmethod
+    def beneath(cls, root: Path) -> "_ParsedRecords":
+        if os.environ.get("TRIPTYCH_LIBRARY_CACHE") == "0":
+            return cls(None)
+        override = os.environ.get("TRIPTYCH_LIBRARY_PARSED_DIR") or "build/source-library/parsed"
+        return cls(root / override)
+
+    @classmethod
+    def key(cls, bodies: Sequence[tuple[bytes, str | None]]) -> str:
+        digest = hashlib.sha256(cls.VERSION)
+        for body, error in bodies:
+            digest.update(b"!" if error else b"=")
+            digest.update(hashlib.sha256(error.encode("utf-8") if error else body).digest())
+        return digest.hexdigest()
+
+    def name(self, paths: Sequence[str]) -> str:
+        """The key of these manifests' texts, read only if a stamp has moved."""
+        import time
+
+        digest, newest = hashlib.sha256(self.VERSION), 0.0
+        try:
+            for path in paths:
+                stamp = os.stat(path)
+                newest = max(newest, stamp.st_ctime)
+                digest.update(f"{path}\0{stamp.st_size}\0{stamp.st_ino}\0"
+                              f"{stamp.st_mtime_ns}\0{stamp.st_ctime_ns}\0".encode("utf-8", "surrogateescape"))
+        except OSError:
+            return self.key([_read_manifest(path) for path in paths])
+        note = self.directory / f"{digest.hexdigest()}.key"
+        try:
+            key = note.read_text(encoding="ascii")
+            if re.fullmatch(r"[0-9a-f]{64}", key):
+                os.utime(note)
+                return key
+        except (OSError, UnicodeError):
+            pass
+        settled = newest < time.time() - self.SETTLED_SECONDS
+        key = self.key([_read_manifest(path) for path in paths])
+        if settled:
+            aside = note.with_suffix(f".{os.getpid()}.tmp")
+            try:
+                self.directory.mkdir(parents=True, exist_ok=True)
+                aside.write_text(key, encoding="ascii")
+                os.replace(aside, note)
+            except OSError:
+                pass
+        return key
+
+    def holds(self, key: str) -> bool:
+        return self.directory is not None and (self.directory / f"{key}.pickle").is_file()
+
+    def read(self, key: str, count: int) -> list[tuple[dict[str, Any] | None, str | None]] | None:
+        import pickle
+
+        class Plain(pickle.Unpickler):
+            """TOML yields plain values and four date types; nothing else loads."""
+
+            def find_class(self, module, name):
+                if module == "datetime" and name in {"date", "datetime", "time", "timedelta", "timezone"}:
+                    return getattr(dt, name)
+                raise pickle.UnpicklingError(f"unexpected {module}.{name}")
+
+        if self.directory is None:
+            return None
+        path = self.directory / f"{key}.pickle"
+        try:
+            with path.open("rb") as handle:
+                rows = Plain(handle).load()
+            if not isinstance(rows, list) or len(rows) != count:
+                return None
+            os.utime(path)
+            return rows
+        except (OSError, EOFError, ValueError, TypeError, LookupError, AttributeError, ImportError, pickle.UnpicklingError):
+            return None
+
+    def write(self, key: str, rows: list[tuple[dict[str, Any] | None, str | None]]) -> None:
+        import pickle
+
+        if self.directory is None:
+            return
+        aside = self.directory / f"{key}.{os.getpid()}.tmp"
+        try:
+            self.directory.mkdir(parents=True, exist_ok=True)
+            with aside.open("wb") as handle:
+                pickle.dump(rows, handle, protocol=pickle.HIGHEST_PROTOCOL)
+            os.replace(aside, self.directory / f"{key}.pickle")
+        except (OSError, pickle.PicklingError, RecursionError):
+            try:
+                aside.unlink(missing_ok=True)
+            except OSError:
+                pass
+
+    def prune(self) -> None:
+        """Drop parses no load has used for a fortnight."""
+        if self.directory is None:
+            return
+        import time
+
+        oldest = time.time() - self.KEEP_DAYS * 86400
+        try:
+            with os.scandir(self.directory) as listing:
+                stale = [entry.path for entry in listing if entry.stat().st_mtime < oldest]
+            for path in stale:
+                os.unlink(path)
+        except OSError:
+            pass
+
+
+def _parsed_manifests(
+    store: _ParsedRecords, source_root: Path, manifest_paths: Sequence[Path], workers: int
+) -> Iterable[tuple[dict[str, Any] | None, str | None]]:
+    """Each manifest's data or error, in order, holding one author at a time."""
+    import itertools
+    import threading
+
+    prefix = len(str(source_root)) + 1
+
+    def author(path: str) -> str:
+        parts = path[prefix:].split(os.sep, 2)
+        return parts[1] if parts[0] == "works" and len(parts) > 2 else ""
+
+    def fill(paths: list[str]) -> list[tuple[dict[str, Any] | None, str | None]]:
+        # Keyed by the bytes parsed here, which may be newer than those looked up.
+        bodies = [_read_manifest(path) for path in paths]
+        rows = [(None, error) if error else _parse_manifest(body) for body, error in bodies]
+        store.write(store.key(bodies), rows)
+        return rows
+
+    groups = [list(paths) for _, paths in itertools.groupby(map(str, manifest_paths), key=author)]
+    keys = [store.name(paths) for paths in groups]
+    missing = [paths for key, paths in zip(keys, groups) if not store.holds(key)]
+    # A first load has everything to parse. Forked workers fill the store and
+    # hand nothing back, so no two processes hold the library at once.
+    if (workers > 1 and sum(map(len, missing)) >= 512
+            and hasattr(os, "fork") and threading.active_count() == 1):
+        missing.sort(key=len, reverse=True)
+        count = min(workers, 4, len(missing))
+        pids = []
+        for worker in range(count):
+            pid = os.fork()
+            if pid == 0:
+                try:
+                    for paths in missing[worker::count]:
+                        fill(paths)
+                finally:
+                    os._exit(0)
+            pids.append(pid)
+        for pid in pids:
+            os.waitpid(pid, 0)
+    for key, paths in zip(keys, groups):
+        rows = store.read(key, len(paths))
+        for data, error in fill(paths) if rows is None else rows:
+            yield (None if data is None else _intern_data(data)), error
+    store.prune()
+
+
+def _admit_record(library: Library, path: Path, data: dict[str, Any]) -> Record | None:
+    """Hold one parsed manifest to its own schema, strings and canonical path."""
+    common = _validate_common_record(library, path, data)
+    if common is None:
+        return None
+    record_type, record_id = common
+    record = Record(path=path, record_type=record_type, record_id=record_id, data=data)
+    _validate_strings(library, record)
+    _validate_record_path(library, record)
+    return record
+
+
+class WholeLibraryRequired(SourceLibraryQueryError):
+    """A question reached past the records it named and needs every record."""
+
+
+class NamedRecords(dict):
+    """Source records read when they are named, never enumerated.
+
+    One leaf's bindings name about a hundred of some 170,000 records, and a
+    question about those bindings follows only their declared ancestry.
+    Parsing the rest cost three minutes of CPU and over two gigabytes for each
+    asking. A record read here meets the same per-record validation as in a
+    whole load, and its errors land on the same library.
+
+    Enumeration raises `WholeLibraryRequired`: a partial mapping that iterated
+    would answer a whole-corpus question from the few records already read.
+    Two manifests claiming one id are likewise a whole-corpus fact, which
+    `validate` without a scope reports.
+    """
+
+    def __init__(self, library: Library) -> None:
+        super().__init__()
+        self._library = library
+        self._index: Any = None
+        self._absent: set[str] = set()
+        self._read: dict[Path, Record | None] = {}
+
+    def read(self, path: Path) -> Record | None:
+        """Read and validate one manifest once, wherever its name came from."""
+        if path not in self._read:
+            data = _read_toml(self._library, path)
+            self._read[path] = None if data is None else _admit_record(self._library, path, data)
+        return self._read[path]
+
+    def _resolve(self, source_id: object) -> Record | None:
+        if not isinstance(source_id, str) or source_id in self._absent:
+            return None
+        if dict.__contains__(self, source_id):
+            return dict.__getitem__(self, source_id)
+        if self._index is None:
+            from _document_schema import _LazySourceIndex
+
+            self._index = _LazySourceIndex(self._library.root)
+        path = self._index.get(source_id)
+        record = self.read(path) if path is not None else None
+        if record is None or record.record_id != source_id:
+            self._absent.add(source_id)
+            return None
+        dict.__setitem__(self, source_id, record)
+        return record
+
+    def __contains__(self, source_id: object) -> bool:
+        return self._resolve(source_id) is not None
+
+    def __getitem__(self, source_id: str) -> Record:
+        record = self._resolve(source_id)
+        if record is None:
+            raise KeyError(source_id)
+        return record
+
+    def get(self, source_id: str, default: Any = None) -> Any:
+        record = self._resolve(source_id)
+        return default if record is None else record
+
+    def records_read(self) -> int:
+        return dict.__len__(self)
+
+    def _whole(self, *_: object) -> Any:
+        raise WholeLibraryRequired("this query enumerates the library; load all of it")
+
+    __iter__ = __len__ = keys = values = items = _whole
+
+
 def _load_source_records(library: Library, *, scan: _SourceTreeScan | None = None) -> None:
     if not library.source_root.exists():
         library.errors.append(f"{library.relative(library.source_root)}: source root does not exist")
@@ -1134,8 +1484,13 @@ def _load_source_records(library: Library, *, scan: _SourceTreeScan | None = Non
     counter = getattr(os, "process_cpu_count", None) or os.cpu_count
     workers = min(8, (counter() if callable(counter) else None) or 4)
     parsed_stream = None
-    if workers > 1 and len(manifest_paths) >= 512:
-        parsed_stream = _parse_toml_batch_forked(manifest_paths, workers)
+    # A sandbox library is a handful of manifests; see `LIBRARY_CACHE_FLOOR`.
+    if len(manifest_paths) >= 512:
+        store = _ParsedRecords.beneath(library.root)
+        if store.directory is not None:
+            parsed_stream = _parsed_manifests(store, library.source_root, manifest_paths, workers)
+        elif workers > 1:
+            parsed_stream = _parse_toml_batch_forked(manifest_paths, workers)
 
     try:
         for path in manifest_paths:
@@ -1148,13 +1503,10 @@ def _load_source_records(library: Library, *, scan: _SourceTreeScan | None = Non
                 data = _read_toml(library, path)
                 if data is None:
                     continue
-            common = _validate_common_record(library, path, data)
-            if common is None:
+            record = _admit_record(library, path, data)
+            if record is None:
                 continue
-            record_type, record_id = common
-            record = Record(path=path, record_type=record_type, record_id=record_id, data=data)
-            _validate_strings(library, record)
-            _validate_record_path(library, record)
+            record_id = record.record_id
             if record_id in library.records:
                 prior = library.relative(library.records[record_id].path)
                 library.error(path, f"duplicate id {record_id}; first declared in {prior}")
@@ -1288,14 +1640,13 @@ def _load_bindings(library: Library) -> None:
         )
         library.errors.append(f"{joined}: no publication root exists")
         return
-    pattern = "**/research/source-bindings.toml"
     for publication_root in publication_roots:
         if _path_contains_symlink(publication_root, library.root):
             library.errors.append(
                 f"{library.relative(publication_root)}: publication root path must not contain symbolic links"
             )
             continue
-        _load_bindings_under_root(library, publication_root, pattern)
+        _load_bindings_under_root(library, publication_root)
 
 
 def _discover_bindings_under_root(publication_root: Path) -> list[Path]:
@@ -1365,11 +1716,15 @@ def _discover_leaf_statuses_under_root(publication_root: Path) -> list[Path]:
 
 
 def _load_leaf_statuses_under_root(
-    library: Library, publication_root: Path
+    library: Library, publication_root: Path, *, only: Path | None = None
 ) -> set[str]:
     """Validate research/status.toml records and return valid research-only leaves."""
     research_only: set[str] = set()
-    for path in _discover_leaf_statuses_under_root(publication_root):
+    if only is None:
+        discovered = _discover_leaf_statuses_under_root(publication_root)
+    else:
+        discovered = [only] if only.is_symlink() or only.exists() else []
+    for path in discovered:
         if _path_contains_symlink(path, publication_root):
             library.error(path, "leaf status path must not contain symbolic links")
             continue
@@ -1429,10 +1784,12 @@ def _load_leaf_statuses_under_root(
 
 
 def _load_bindings_under_root(
-    library: Library, publication_root: Path, pattern: str
+    library: Library, publication_root: Path, *, only: Path | None = None
 ) -> None:
-    research_only = _load_leaf_statuses_under_root(library, publication_root)
-    for path in _discover_bindings_under_root(publication_root):
+    research_only = _load_leaf_statuses_under_root(
+        library, publication_root, only=None if only is None else only.with_name("status.toml")
+    )
+    for path in _discover_bindings_under_root(publication_root) if only is None else [only]:
         if _path_contains_symlink(path, publication_root):
             library.error(path, "binding manifest path must not contain symbolic links")
             continue
@@ -1533,6 +1890,14 @@ def _corpus_snapshot(library: Library, members: Sequence[str]) -> str | None:
     return f"sha256:{hashlib.sha256(payload).hexdigest()}"
 
 
+def record_data(library: Library, record: Record) -> dict[str, Any]:
+    """The record's complete table, including text a deferred load left on disk."""
+    deferred = library.deferred_text
+    if deferred is None or record.record_id not in deferred.spans:
+        return record.data
+    return deferred.data(record.record_id)
+
+
 def source_fingerprint(
     library: Library,
     source_id: str,
@@ -1562,7 +1927,7 @@ def source_fingerprint(
         if expanded:
             payload = json.dumps(
                 {
-                    "record": record.data,
+                    "record": record_data(library, record),
                     "dependencies": [
                         {"id": dependency, "fingerprint": _cache[dependency]}
                         for dependency in dependencies
@@ -1836,6 +2201,11 @@ def _validate_relationships(library: Library) -> None:
                         f"snapshot must be {expected_snapshot!r} for the declared artifacts",
                     )
 
+    _validate_binding_targets(library)
+
+
+def _validate_binding_targets(library: Library) -> None:
+    """Hold each binding's role and states to the source record it names."""
     for binding in library.bindings:
         target = library.records.get(binding.source_id)
         if target is None:
@@ -3372,6 +3742,10 @@ def _validate_loci(library: Library) -> None:
             elif "verified_on" in record.data:
                 library.error(record.path, "verified_on requires the verified state")
 
+    _validate_binding_loci(library)
+
+
+def _validate_binding_loci(library: Library) -> None:
     for binding in library.bindings:
         loci = binding.data.get("loci", [])
         if not isinstance(loci, list):
@@ -3830,49 +4204,240 @@ def _library_from_json(held: dict[str, Any], *, consume: bool = False) -> Librar
 _CACHE_HEADER = '{"records":{\n'
 
 
-def _write_library_cache(handle, library: Library) -> None:
-    """Keep one JSON document, with one record per line in manifest order."""
+def _write_library_cache(handle, library: Library) -> dict[str, tuple[int, int]]:
+    """Keep one JSON document, with one record per line in manifest order.
+
+    Returns where each transcribed passage landed. The encoder writes ASCII, so
+    a character count is a byte count.
+    """
     encode = json.JSONEncoder(separators=(",", ":"), allow_nan=False).encode
     handle.write(_CACHE_HEADER)
+    offset = len(_CACHE_HEADER)
+    spans: dict[str, tuple[int, int]] = {}
     for index, (key, record) in enumerate(library.records.items()):
-        if index:
-            handle.write(",")
-        handle.write(encode(key) + ":" + encode(_cache_record(record)) + "\n")
+        line = ("," if index else "") + encode(key) + ":" + encode(_cache_record(record)) + "\n"
+        handle.write(line)
+        if "transcription_segments" in record.data:
+            spans[key] = (offset, len(line))
+        offset += len(line)
     metadata = _library_as_json(library, include_records=False)
     del metadata["records"]
     metadata["record_count"] = len(library.records)
     handle.write("},\n" + encode(metadata)[1:])
+    return spans
 
 
-def _read_library_cache(handle) -> Library:
-    """Restore each record before reading the next, bounding the parse buffer."""
+def _cache_row(line: bytes) -> tuple[str, dict[str, Any]]:
+    """One record line of an entry, with or without its leading separator."""
+    item = json.loads(b"{" + line.removeprefix(b",") + b"}")
+    if len(item) != 1:
+        raise ValueError("expected one library record")
+    return item.popitem()
+
+
+def _cache_rows(handle):
+    """Yield every (id, row, offset, length), then the metadata as (None, ...).
+
+    Every reader goes through this walk, so a missing, repeated, mismatched or
+    truncated record is refused however little of the entry the caller wanted.
+    """
     if handle.readline(len(_CACHE_HEADER)) != _CACHE_HEADER.encode("ascii"):
         raise ValueError("invalid library cache header")
-    records = {}
+    offset = len(_CACHE_HEADER)
+    seen: set[str] = set()
     for line in handle:
         if line == b"},\n":
             break
-        if records:
-            if not line.startswith(b","):
-                raise ValueError("missing library record separator")
-            line = line[1:]
-        item = json.loads(b"{" + line + b"}")
-        if len(item) != 1:
-            raise ValueError("expected one library record")
-        key, row = item.popitem()
-        if (key in records or key != row["record_id"] or key != row["data"]["id"]
+        if seen and not line.startswith(b","):
+            raise ValueError("missing library record separator")
+        key, row = _cache_row(line)
+        if (key in seen or key != row["record_id"] or key != row["data"]["id"]
                 or row["record_type"] != row["data"]["record_type"]):
             raise ValueError("duplicate or mismatched library record")
-        records[key] = _restore_record(row)
+        seen.add(key)
+        yield key, row, offset, len(line)
+        offset += len(line)
     else:
         raise ValueError("truncated library cache")
     metadata = json.loads(b"{" + handle.read())
-    if metadata["record_count"] != len(records) or "records" in metadata:
+    if metadata["record_count"] != len(seen) or "records" in metadata:
         raise ValueError("inconsistent library record count")
-    metadata["records"] = {}
-    library = _library_from_json(metadata, consume=True)
+    yield None, metadata, offset, 0
+
+
+def _read_library_cache(handle, *, deferred: _DeferredText | None = None) -> Library:
+    """Restore each record before reading the next, bounding the parse buffer."""
+    records: dict[str, Record] = {}
+    with _collector_paused():
+        for key, row, offset, length in _cache_rows(handle):
+            if key is None:
+                metadata = row
+                break
+            if deferred is not None and "transcription_segments" in row["data"]:
+                deferred.spans[key] = (offset, length)
+                row.pop("joined_text_sha256", None)
+                for name in _DEFERRED_FIELDS:
+                    if name in row["data"]:
+                        row["data"][name] = _WITHHELD_TEXT
+            records[key] = _restore_record(row)
+        metadata["records"] = {}
+        library = _library_from_json(metadata, consume=True)
     library.records = records
+    library.deferred_text = deferred
     return library
+
+
+@contextlib.contextmanager
+def _collector_paused():
+    """Build a large acyclic graph without rescanning it as it grows.
+
+    A load creates millions of containers and frees almost none, so each
+    collection walks the whole library to find nothing.
+    """
+    enabled = gc.isenabled()
+    gc.disable()
+    try:
+        yield
+    finally:
+        if enabled:
+            gc.enable()
+
+
+_CACHE_READ_ERRORS = (OSError, ValueError, KeyError, TypeError, AttributeError, IndexError)
+
+
+def _open_library_cache(entry: Path, *, defer_text: bool = False) -> Library | None:
+    """The library *entry* holds, or None where it is absent or unreadable."""
+    try:
+        with entry.open("rb") as handle:
+            return _read_library_cache(
+                handle, deferred=_DeferredText(handle) if defer_text else None
+            )
+    except _CACHE_READ_ERRORS:
+        return None
+
+
+@dataclasses.dataclass
+class _LibrarySummary:
+    counts: dict[str, int]
+    bindings: int
+    external_payloads: int
+    errors: list[str]
+
+
+def _cached_summary(entry: Path) -> _LibrarySummary | None:
+    """What `validate` reports, from an entry read one record at a time."""
+    counts: dict[str, int] = defaultdict(int)
+    try:
+        with entry.open("rb") as handle, _collector_paused():
+            for key, row, _offset, _length in _cache_rows(handle):
+                if key is None:
+                    return _LibrarySummary(
+                        counts,
+                        len(row["bindings"]),
+                        len(row["external_payloads"]),
+                        list(row["errors"]),
+                    )
+                counts[row["record_type"]] += 1
+    except _CACHE_READ_ERRORS:
+        pass
+    return None
+
+
+@contextlib.contextmanager
+def _sole_builder(entry: Path):
+    """Let one process build an entry while the others wait to read it.
+
+    Without this, every checker that starts after an edit parses the same
+    corpus beside the others. The lock file sits beside the cache directory,
+    which stays absent until there is an entry to put in it. Where a lock
+    cannot be taken, each process builds for itself as before.
+    """
+    handle = None
+    try:
+        import fcntl
+
+        lock = entry.parent.with_name(entry.parent.name + ".lock")
+        lock.parent.mkdir(parents=True, exist_ok=True)
+        handle = lock.open("a")
+        fcntl.flock(handle, fcntl.LOCK_EX)
+    except (ImportError, OSError):
+        pass
+    else:
+        # Only a builder writes these and this is now the only builder, so
+        # whatever is here was left by one that was killed.
+        for stale in entry.parent.glob(f"{LIBRARY_CACHE_VERSION}-*.tmp"):
+            with contextlib.suppress(OSError):
+                stale.unlink()
+    try:
+        yield
+    finally:
+        if handle is not None:
+            handle.close()
+
+
+def _sibling_library(
+    entry: Path, check_binding_fingerprints: bool, *, defer_text: bool
+) -> Library | None:
+    """Answer from this same tree's other validation mode, where that is exact.
+
+    The two modes differ only in the binding-fingerprint errors. When that last
+    validation finds none, one entry is both, so it is linked under the second
+    name instead of being written again. Otherwise the caller builds.
+    """
+    stem = entry.name.removesuffix("-fp.json").removesuffix("-nofp.json")
+    other = entry.with_name(f"{stem}-{'nofp' if check_binding_fingerprints else 'fp'}.json")
+    library = _open_library_cache(other, defer_text=defer_text)
+    if library is None:
+        return None
+    if check_binding_fingerprints:
+        held = len(library.errors)
+        _validate_binding_fingerprints(library)
+        if len(library.errors) != held:
+            return None
+    elif library.errors:
+        return None
+    with contextlib.suppress(OSError):
+        entry.unlink(missing_ok=True)
+        os.link(other, entry)
+        prune_cache(entry.parent, keep=4)
+    return library
+
+
+def _store_library(entry: Path, library: Library, *, defer_text: bool) -> None:
+    """Keep *library* under *entry* when JSON holds it exactly."""
+    aside: Path | None = None
+    try:
+        if not _library_roundtrips_json(library):
+            return
+        entry.parent.mkdir(parents=True, exist_ok=True)
+        # Written aside and renamed: these run in parallel, and a
+        # half-written entry read by a sibling is a wrong answer.
+        aside = entry.with_suffix(f".{os.getpid()}.tmp")
+        with aside.open("w", encoding="utf-8") as handle:
+            spans = _write_library_cache(handle, library)
+        if defer_text:
+            with aside.open("rb") as handle:
+                deferred = _DeferredText(handle)
+        os.replace(aside, entry)
+        aside = None
+        if defer_text:
+            # A miss hands back the same kind of library a hit does.
+            deferred.spans = spans
+            for record_id in spans:
+                data = library.records[record_id].data
+                for name in _DEFERRED_FIELDS:
+                    if name in data:
+                        data[name] = _WITHHELD_TEXT
+            library.deferred_text = deferred
+        # Four, not two: this cache keeps a `-fp` and a `-nofp` name per
+        # tree, both in active use, so two leaves no spare at all and any
+        # third fingerprint evicts a live entry.
+        prune_cache(entry.parent, keep=4)
+    except (OSError, TypeError, ValueError, RecursionError):
+        if aside is not None:
+            with contextlib.suppress(OSError):
+                aside.unlink(missing_ok=True)
 
 
 _UNSET_CACHE_ENTRY = object()
@@ -3884,17 +4449,24 @@ def load_library(
     check_binding_fingerprints: bool = True,
     check_external_bytes: bool = False,
     fetch: bool = False,
+    defer_text: bool = False,
     _cache_entry: object = _UNSET_CACHE_ENTRY,
 ) -> Library:
     """Load and validate the source graph rooted at *root*.
 
     The result is cached on disk under ignored `build/`, keyed by a stat
-    fingerprint of the trees it reads. Loading parses 8,632 TOML manifests and
-    validates the graph over them: three seconds, and every tool that answers
-    any question about a source pays it in a fresh process. One workflow gate
-    runs the content preflight nine times, of which `bindings-valid` alone
-    was 3.16s of the 3.6s; the shell suite runs hundreds of such tools. The
-    fingerprint costs 60ms and the cached load about 50ms.
+    fingerprint of the trees it reads, because every tool that answers any
+    question about a source asks for it in a fresh process. After an edit, one
+    process builds the new entry while others wait for it, and `_ParsedRecords`
+    parses only the authors whose manifests changed; every validation still
+    runs over the whole graph. For the 173,000 manifests held in December 2026
+    a build from nothing measured 276 CPU seconds.
+
+    `defer_text=True` leaves passage `text` and `transcription_segments`, about
+    three quarters of the library's memory, in the cache entry. Those fields
+    then refuse use; `record_data` reads the exact table back and
+    `source_fingerprint` already does. It changes nothing where no entry can be
+    kept.
 
     A cached library is written only when it survives its own round trip ---
     `_library_from_json(_library_as_json(library)) == library`, compared with
@@ -3930,13 +4502,59 @@ def load_library(
             else _cache_entry
         )
     )
-    if entry is not None:
-        try:
-            with entry.open("rb") as handle:
-                return _read_library_cache(handle)
-        except (OSError, ValueError, KeyError, TypeError):
-            pass
+    if entry is None:
+        return _build_library(
+            root,
+            check_binding_fingerprints=check_binding_fingerprints,
+            check_external_bytes=check_external_bytes,
+            fetch=fetch,
+        )
+    library = _open_library_cache(entry, defer_text=defer_text)
+    if library is not None:
+        return library
+    with _sole_builder(entry):
+        # Another process may have built it while this one waited.
+        library = _open_library_cache(entry, defer_text=defer_text)
+        if library is not None:
+            return library
+        library = _sibling_library(
+            entry, check_binding_fingerprints, defer_text=defer_text
+        )
+        if library is None:
+            library = _build_library(
+                root, check_binding_fingerprints=check_binding_fingerprints, entry=entry
+            )
+            _store_library(entry, library, defer_text=defer_text)
+    return library
 
+
+def _build_library(
+    root: Path,
+    *,
+    check_binding_fingerprints: bool,
+    check_external_bytes: bool = False,
+    fetch: bool = False,
+    entry: Path | None = None,
+) -> Library:
+    """Load and validate every record, reusing parses an earlier *entry* holds."""
+    with _collector_paused():
+        return _build_library_from_sources(
+            root,
+            check_binding_fingerprints=check_binding_fingerprints,
+            check_external_bytes=check_external_bytes,
+            fetch=fetch,
+            entry=entry,
+        )
+
+
+def _build_library_from_sources(
+    root: Path,
+    *,
+    check_binding_fingerprints: bool,
+    check_external_bytes: bool,
+    fetch: bool,
+    entry: Path | None,
+) -> Library:
     library = Library(
         root=root,
         source_root=root / "src/sources",
@@ -3989,30 +4607,45 @@ def load_library(
         _validate_external_witness_bytes(library, fetch=fetch)
         _validate_support_artifact_references(library, check_external_bytes=True)
     library.errors.sort()
+    return library
 
-    if entry is not None:
-        aside: Path | None = None
-        try:
-            if _library_roundtrips_json(library):
-                entry.parent.mkdir(parents=True, exist_ok=True)
-                # Written aside and renamed: these run in parallel, and a
-                # half-written entry read by a sibling is a wrong answer.
-                aside = entry.with_suffix(f".{os.getpid()}.tmp")
-                with aside.open("w", encoding="utf-8") as handle:
-                    _write_library_cache(handle, library)
-                os.replace(aside, entry)
-                aside = None
-                # Four, not two: this cache writes a `-fp` and a `-nofp` variant per
-                # tree, both in active use, so two leaves no spare at all and any
-                # third fingerprint evicts a live entry.
-                prune_cache(entry.parent, keep=4)
-        except (OSError, TypeError, ValueError, RecursionError):
-            if aside is not None:
-                try:
-                    aside.unlink(missing_ok=True)
-                except OSError:
-                    pass
 
+def named_library(root: Path = ROOT) -> Library:
+    """A library whose records are read as they are named; see `NamedRecords`."""
+    root = root.resolve()
+    library = Library(
+        root=root,
+        source_root=root / "src/sources",
+        publication_roots=[root / "src/gpt", root / "src/claude", root / "src/gemini"],
+    )
+    library.records = NamedRecords(library)
+    return library
+
+
+def load_bound_library(root: Path, bindings_path: Path) -> Library:
+    """Validate one publication's bindings over exactly the records they reach.
+
+    Every error a whole load attributes to a bindings file is a function of
+    that file, its leaf, and the declared ancestry of the sources it names, so
+    this reports those same errors without reading the other publications or
+    the records nothing here cites. It proves nothing about the rest of the
+    library: registering a source still ends in an unscoped `validate`.
+    """
+    library = named_library(root)
+    path = bindings_path if bindings_path.is_absolute() else library.root / bindings_path
+    owner = next((one for one in library.publication_roots if path.is_relative_to(one)), None)
+    if owner is None or path.name != "source-bindings.toml" or path.parent.name != "research":
+        library.error(path, "is not a publication's research/source-bindings.toml")
+        return library
+    try:
+        _load_bindings_under_root(library, owner, only=path)
+        _validate_binding_targets(library)
+        _validate_binding_loci(library)
+        _validate_search_receipts(library)
+        _validate_binding_fingerprints(library)
+    except WholeLibraryRequired:
+        return load_library(root)
+    library.errors.sort()
     return library
 
 
@@ -4235,7 +4868,7 @@ def search_rows(library: Library, source_id: str, query: str, *, case_sensitive:
     return rows
 
 
-def _print_errors(library: Library) -> int:
+def _print_errors(library: Library | _LibrarySummary) -> int:
     for error in library.errors:
         print(f"source-library error: {error}", file=sys.stderr)
     return 1
@@ -4256,7 +4889,7 @@ def _print_rows(rows: Sequence[dict[str, Any]], output_format: str, fields: Sequ
 
 
 def _validated_library(args: argparse.Namespace) -> Library | None:
-    library = load_library(Path(args.root))
+    library = load_library(Path(args.root), defer_text=True)
     if library.errors:
         _print_errors(library)
         return None
@@ -4267,20 +4900,60 @@ def command_validate(args: argparse.Namespace) -> int:
     if args.fetch and not args.full_evidence:
         print("source-library error: --fetch requires --full-evidence", file=sys.stderr)
         return 1
-    library = load_library(
-        Path(args.root), check_external_bytes=args.full_evidence, fetch=args.fetch
-    )
-    if library.errors:
-        return _print_errors(library)
-    counts = defaultdict(int)
-    for record in library.records.values():
-        counts[record.record_type] += 1
-    summary = " ".join(f"{kind}={counts[kind]}" for kind in sorted(RECORD_TYPES))
+    if args.bindings:
+        if args.full_evidence:
+            print("source-library error: --bindings reads no witness bytes; omit --full-evidence", file=sys.stderr)
+            return 1
+        library = load_bound_library(Path(args.root), Path(args.bindings))
+        if library.errors:
+            return _print_errors(library)
+        print(f"source-library valid: scope={args.bindings} bindings={len(library.bindings)}; "
+              "the rest of the library was not read")
+        return 0
+    root = Path(args.root).resolve()
+    entry = None if args.full_evidence else _library_cache_entry(root, True)
+    summary = _cached_summary(entry) if entry is not None else None
+    if summary is None:
+        library = load_library(
+            root,
+            check_external_bytes=args.full_evidence,
+            fetch=args.fetch,
+            _cache_entry=entry,
+        )
+        counts: dict[str, int] = defaultdict(int)
+        for record in library.records.values():
+            counts[record.record_type] += 1
+        summary = _LibrarySummary(
+            counts, len(library.bindings), len(library.external_payloads), library.errors
+        )
+    if summary.errors:
+        return _print_errors(summary)
+    described = " ".join(f"{kind}={summary.counts[kind]}" for kind in sorted(RECORD_TYPES))
     external_summary = ""
-    if library.external_payloads:
+    if summary.external_payloads:
         mode = "bytes-verified" if args.full_evidence else "metadata-only"
-        external_summary = f" external-witnesses={len(library.external_payloads)}:{mode}"
-    print(f"source-library valid: {summary} bindings={len(library.bindings)}{external_summary}")
+        external_summary = f" external-witnesses={summary.external_payloads}:{mode}"
+    print(f"source-library valid: {described} bindings={summary.bindings}{external_summary}")
+    return 0
+
+
+def command_prepare(args: argparse.Namespace) -> int:
+    """Build the shared entry once, before the checks that will read it.
+
+    A graph with errors is still prepared: `validate` and each consumer own the
+    refusal, and reporting it here too would hide which check found it.
+    """
+    root = Path(args.root).resolve()
+    entry = _library_cache_entry(root, True)
+    if entry is None:
+        print("source-library cache: not kept for this tree")
+        return 0
+    if entry.is_file():
+        print("source-library cache: current")
+        return 0
+    errors = len(load_library(root, _cache_entry=entry).errors)
+    noted = f"; {errors} validation error(s), reported by validate" if errors else ""
+    print(f"source-library cache: {'built' if entry.is_file() else 'not kept'}{noted}")
     return 0
 
 
@@ -4301,6 +4974,7 @@ def command_fingerprint(args: argparse.Namespace) -> int:
     library = load_library(
         Path(args.root),
         check_binding_fingerprints=False,
+        defer_text=True,
     )
     if library.errors:
         _print_errors(library)
@@ -4371,6 +5045,16 @@ def build_parser() -> argparse.ArgumentParser:
         "--fetch", action="store_true",
         help="explicitly retrieve missing declared witnesses during --full-evidence validation",
     )
+    validate.add_argument(
+        "--bindings", metavar="PATH",
+        help="validate one research/source-bindings.toml over only the records it reaches",
+    )
+
+    prepare = with_examples(
+        subparsers.add_parser("prepare", help="build the shared library cache for later commands"),
+        EXAMPLES["prepare"],
+    )
+    prepare.set_defaults(function=command_prepare)
 
     fingerprint = with_examples(
         subparsers.add_parser(

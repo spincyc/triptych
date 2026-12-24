@@ -316,5 +316,72 @@ class MakefileBrowserDataDagTests(unittest.TestCase):
         self.assertFalse((self.root / "build/browser-data").exists())
 
 
+class MakefileSourceLibraryDagTests(unittest.TestCase):
+    """The shared library has one producer, ahead of everything that reads it."""
+
+    def setUp(self):
+        scratch = ROOT / ".scratch/tests/source-library-make"
+        scratch.mkdir(parents=True, exist_ok=True)
+        temp = tempfile.TemporaryDirectory(dir=scratch, prefix="make-")
+        self.addCleanup(temp.cleanup)
+        self.root = Path(temp.name)
+        (self.root / "make").mkdir()
+        for name in ("browser-data.mk", "source-library.mk"):
+            shutil.copy2(ROOT / "make" / name, self.root / "make" / name)
+        self.log = self.root / "calls.jsonl"
+        recorder = self.root / "record.py"
+        recorder.write_text(
+            "import json, os, sys\n"
+            "with open(os.environ['LIBRARY_MAKE_LOG'], 'a', encoding='utf-8') as log:\n"
+            "    log.write(json.dumps([os.environ.get('PYTHON_CPU_COUNT'), *sys.argv[1:]]) + '\\n')\n",
+            encoding="utf-8",
+        )
+        gates = "check-source-graph check-source-family-migration deployment-calendar-masses deployment-propers"
+        (self.root / "Makefile").write_text(
+            f"PYTHON := {sys.executable} record.py\nPDF_JOBS := 2\n"
+            "SOURCE_LIBRARY_TOOL := tools/tpt source-library\n"
+            f"gates: {gates}\ngates: export PYTHON_CPU_COUNT := 1\n"
+            f"{gates}:\n\t@$(PYTHON) $@\n"
+            "include $(sort $(wildcard make/*.mk))\n",
+            encoding="utf-8",
+        )
+        self.env = {**os.environ, "LIBRARY_MAKE_LOG": str(self.log)}
+        for key in ("MAKEFLAGS", "MFLAGS", "MAKELEVEL", "MAKEOVERRIDES", "PYTHON_CPU_COUNT",
+                    "TRIPTYCH_BROWSER_DATA_ROOT", "TRIPTYCH_BROWSER_DATA_PREPARED"):
+            self.env.pop(key, None)
+
+    def calls(self, *goals, **environment):
+        self.log.unlink(missing_ok=True)
+        subprocess.run(["make", "--no-print-directory", *goals], cwd=self.root, check=True,
+                       env={**self.env, **environment}, capture_output=True, text=True)
+        return [json.loads(line) for line in self.log.read_text(encoding="utf-8").splitlines()]
+
+    PREPARE = ["tools/tpt", "source-library", "prepare"]
+
+    def test_parallel_gates_and_families_share_one_earlier_producer(self):
+        calls = self.calls("-j8", "gates", "browser-data-propers", "browser-data-act-history")
+        self.assertEqual(self.PREPARE, calls[0][1:])
+        self.assertEqual(1, sum(call[1:] == self.PREPARE for call in calls))
+        self.assertEqual(7, len(calls))
+
+    def test_the_producer_keeps_the_callers_cpus_while_gates_reserve_one(self):
+        for given, expected in (({}, "default"), ({"PYTHON_CPU_COUNT": "3"}, "3")):
+            with self.subTest(given=given):
+                calls = self.calls("-j2", "gates", **given)
+                self.assertEqual(expected, calls[0][0])
+                self.assertEqual({"1"}, {call[0] for call in calls[1:]})
+
+    def test_unrelated_families_and_prepared_data_do_not_load_the_library(self):
+        self.assertNotIn(self.PREPARE, [call[1:] for call in self.calls("browser-data-calendar")])
+        stamps = self.root / "build/browser-data/.stamps"
+        stamps.mkdir(parents=True)
+        (stamps / "propers.stamp").write_text("ok\n")
+        self.log.write_text("")
+        result = subprocess.run(
+            ["make", "--no-print-directory", "browser-data-propers"], cwd=self.root, check=True,
+            env={**self.env, "TRIPTYCH_BROWSER_DATA_PREPARED": "1"}, capture_output=True, text=True)
+        self.assertEqual(("", ""), (self.log.read_text(), result.stderr))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -98,9 +98,17 @@ REFERENCE_ONLY_RECORDS = (
 REFERENCE_ONLY_DECLARATION = 'appointed_text_completeness = "reference-only"'
 
 
+# One check this module runs on a gate's behalf. The gate itself allows a
+# command 1800 s (`GATE_TIMEOUT_SECONDS` in `_workflow.py`). The 240 s this limit
+# once was predates that budget: on a loaded host a library-loading check such
+# as `bindings-valid` now runs past it and fails a gate that would pass. This
+# limit sits under the gate's, so a hung check still reports its own name.
+CHECK_TIMEOUT_SECONDS = 1500
+
+
 def run(root: Path, *arguments: str) -> None:
     result = subprocess.run(arguments, cwd=root, capture_output=True, text=True,
-                            check=False, timeout=240)
+                            check=False, timeout=CHECK_TIMEOUT_SECONDS)
     if result.returncode:
         raise ValueError((result.stdout + result.stderr).strip() or
                          f"command failed: {' '.join(arguments)}")
@@ -413,17 +421,37 @@ def bound_evidence(root: Path, bindings: Path, *, metadata_only: bool = False) -
     return source_evidence(root, ids, metadata_only=metadata_only)
 
 
+_SOURCE_LIBRARY_TOOL = None
+_HELD_LIBRARY: dict[Path, object] = {}
+
+
 def _source_library(root: Path, *, metadata_only: bool = False):
-    loader = importlib.machinery.SourceFileLoader("proper_study_sources", str(ROOT / "tools/source-library"))
-    spec = importlib.util.spec_from_loader(loader.name, loader)
-    library_tool = importlib.util.module_from_spec(spec)
-    sys.modules[spec.name] = library_tool
-    spec.loader.exec_module(library_tool)
+    """The owner and its library, held while the exact same tree is asked for.
+
+    One print seal asks several times. The entry name is the tree's identity,
+    so a source edited between two questions is loaded again.
+    """
+    global _SOURCE_LIBRARY_TOOL
+    if _SOURCE_LIBRARY_TOOL is None:
+        loader = importlib.machinery.SourceFileLoader("proper_study_sources", str(ROOT / "tools/source-library"))
+        spec = importlib.util.spec_from_loader(loader.name, loader)
+        library_tool = importlib.util.module_from_spec(spec)
+        sys.modules[spec.name] = library_tool
+        spec.loader.exec_module(library_tool)
+        _SOURCE_LIBRARY_TOOL = library_tool
+    library_tool = _SOURCE_LIBRARY_TOOL
+    root = root.resolve()
     if metadata_only:
-        library = library_tool.Library(root, root / "src/sources", [])
-        library_tool._load_source_records(library)
-    else:
-        library = library_tool.load_library(root, check_binding_fingerprints=False)
+        # Records are read as the caller names them, not all 170,000 up front.
+        return library_tool, library_tool.named_library(root)
+    entry = library_tool._library_cache_entry(root, False)
+    if entry is not None and entry in _HELD_LIBRARY:
+        return library_tool, _HELD_LIBRARY[entry]
+    _HELD_LIBRARY.clear()
+    library = library_tool.load_library(
+        root, check_binding_fingerprints=False, defer_text=True, _cache_entry=entry)
+    if entry is not None:
+        _HELD_LIBRARY[entry] = library
     return library_tool, library
 
 
@@ -532,11 +560,8 @@ def source_dispositions(root: Path, provider: str, document: str, *,
         # These exact canonical bytes bound candidate and admitted Scripture
         # endpoints, including analogues outside this leaf's appointments.
         if vulgata_book_indexes is None:
-            vulgata_book_indexes = [
-                path for path in (root / "src/sources/works").glob(
-                    "*/*/editions/*/artifacts/book-index-*/book-index.tsv")
-                if "vulgata-clementina" in path.as_posix()
-            ]
+            vulgata_book_indexes = list((root / "src/sources/works").glob(
+                "*/*vulgata-clementina*/editions/*/artifacts/book-index-*/book-index.tsv"))
         paths.update(vulgata_book_indexes)
         for chapter in (extent.first_chapter, extent.last_chapter):
             path = root / _catena.BIBLES_RELATIVE / _catena.CANONICAL_BIBLE / "chapters" / extent.token / f"{chapter}.json"
@@ -644,7 +669,7 @@ def source_dispositions(root: Path, provider: str, document: str, *,
                                  metadata_only=metadata_only))
     if admitted:
         import _catena
-        edges = _catena.load_edges(root)
+        edges = _catena.edges_naming(root, admitted)
         mapped = {item.get("passage_id") for item in edges.get("fragments", []) if isinstance(item, dict)}
         if admitted - mapped:
             raise ValueError("admitted passages lack a canonical Scripture edge: " + ", ".join(sorted(admitted - mapped)))
@@ -663,7 +688,9 @@ def source_dispositions(root: Path, provider: str, document: str, *,
             if admitted_edges_out is not None:
                 admitted_edges_out.extend(selected)
         else:
-            errors = _catena.validate(root)
+            # This leaf answers for the rows it admits. The whole register is
+            # held by the repository's own Catena check.
+            errors = _catena.validate(root, passage_ids=admitted, edges=edges)
             if errors:
                 raise ValueError("Catena admission failed:\n" + "\n".join(errors))
         # Anthology passages can name a constituent work outside their source
@@ -676,6 +703,12 @@ def source_dispositions(root: Path, provider: str, document: str, *,
                     canonical_evidence(extent)
             paths.update(root / name for name in (*_catena.edges_paths(root), _catena.ALIASES_RELATIVE,
                                                  _catena.ABSENCES_RELATIVE) if (root / name).is_file())
+    if metadata_only:
+        # An ancestor reached only through the evidence closure is still held
+        # to its own schema, as when every record was loaded.
+        for one in sorted(paths):
+            if one.suffix == ".toml" and one.is_relative_to(library.source_root):
+                library.records.read(one)
     relevant = {str(one.relative_to(root)) + ": " for one in paths | {binding_path}}
     errors = [error for error in library.errors if any(error.startswith(prefix) for prefix in relevant)]
     if errors:

@@ -1339,6 +1339,9 @@ def _search_edition_dirs(editions_dir: str, kind: str, tail_parts: list[str], so
             if hit is not None:
                 return hit
         return None
+    # An id that stops at its edition names nothing within one.
+    if not tail_parts:
+        return None
     if kind == "artifact":
         slugs = [tail_parts[-1]]
         joined_dash = "-".join(tail_parts)
@@ -1444,6 +1447,8 @@ def _canonical_source_path(root: Path, source_id: str) -> Path | None:
                 except OSError:
                     pass
         return None
+    if kind == "edition" and len(parts) == 3:
+        return _search_edition_dirs(os.path.join(works, "anonymous", parts[1], "editions"), kind, [], source_id)
     if len(parts) < 4:
         return None
     # Exact fast-path check first (single stat for canonical unprefixed directories).
@@ -1481,19 +1486,37 @@ def _canonical_source_path(root: Path, source_id: str) -> Path | None:
         hit = _search_edition_dirs(work_editions, kind, tail_parts, source_id)
         if hit is not None:
             return hit
+    # The id names its edition directory exactly but not the file, as where
+    # `…2.82` is kept in `2-082.toml`. That one directory is worth reading
+    # whatever its size; the alternative is every manifest in the library.
+    if kind in {"segment", "passage"} and len(parts) >= 5:
+        try:
+            with os.scandir(os.path.join(work_editions, parts[3], kind + "s")) as listing:
+                for entry in listing:
+                    if (entry.name.endswith(".toml") and entry.is_file(follow_symlinks=False)
+                            and _extract_toml_id(entry.path) == source_id):
+                        return Path(entry.path)
+        except OSError:
+            pass
     # Anonymous works omit "anonymous" from their id (e.g. passage.book-of-jubilees.<ed>.<slug>).
     anon_editions = os.path.join(works, "anonymous", parts[1], "editions")
     if os.path.isdir(anon_editions):
         hit = _search_edition_dirs(anon_editions, kind, parts[3:], source_id)
         if hit is not None:
             return hit
-    # AAS volumes stored under holy-see/acta-apostolicae-sedis (e.g. passage.acta-papal-archives.aas.050.<ed>.<slug>).
-    if parts[1] == "acta-papal-archives" and parts[2] == "aas" and len(parts) >= 6:
-        aas_editions = os.path.join(works, "holy-see", "acta-apostolicae-sedis", "editions")
-        if os.path.isdir(aas_editions):
-            hit = _search_edition_dirs(aas_editions, kind, parts[5:], source_id)
-            if hit is not None:
-                return hit
+    # The Acta are kept under the Holy See, one edition directory to a volume
+    # (e.g. `artifact.acta-papal-archives.aas.050.<slug>` beneath `1958-acta-aas-050`).
+    acta = {"aas": "acta-apostolicae-sedis", "ass": "acta-sanctae-sedis"}.get(parts[2])
+    if parts[1] == "acta-papal-archives" and acta and len(parts) >= 5:
+        acta_editions = os.path.join(works, "holy-see", acta, "editions")
+        hit = _search_edition_dirs(acta_editions, kind, parts[5:] or parts[4:], source_id)
+        if hit is not None:
+            return hit
+        if kind == "artifact":
+            volume = f"*-{parts[2]}-{parts[3]}/artifacts/*/artifact.toml"
+            for path in sorted(Path(acta_editions).glob(volume)):
+                if _extract_toml_id(str(path)) == source_id:
+                    return path
     # Author-scoped fallback when the work directory slug differs from the id segment.
     author_dir = os.path.join(works, parts[1])
     if os.path.isdir(author_dir):

@@ -593,7 +593,28 @@ Hydration from public releases additionally requires explicit `--fetch`.
 `tools/source-library validate` checks the source graph and declared delivery
 metadata without acquiring absent binary witnesses. `--full-evidence` requires
 the exact source payloads; adding `--fetch` explicitly permits their hydration.
-Use it only for registered, affirmatively distributable payloads. A proposed
+`tools/source-library validate --bindings PATH` answers for one publication's
+`research/source-bindings.toml`, reading only the records it reaches. It finds
+every error the whole validation would report against that file and none
+elsewhere, so use it while binding, and the unscoped form after registering or
+changing a source record.
+
+Tools that need the whole library read it from one disposable entry under
+`build/source-library/`, keyed by the path, mtime and size of each file under
+`src/sources` and the publication trees. After an edit the first process
+rebuilds it, parsing again only the authors whose manifests changed and
+running every validation, while other processes wait instead of building beside
+it. `make source-library` (`make/source-library.mk`) is the producer the
+library-reading gates depend on: run it once after a batch of source edits and
+before starting several checks by hand. A new gate that loads the library
+belongs in that file's consumer list. In code, use `named_library` for a few
+named records, and pass `defer_text=True` to `load_library` when the answer
+does not need passage text, which is about three quarters of the memory;
+`record_data` returns the exact table for the records that do. Worktrees can
+share one parse store through `TRIPTYCH_LIBRARY_PARSED_DIR`, and
+`TRIPTYCH_LIBRARY_CACHE=0` forces a full, uncached load.
+
+Use hydration only for registered, affirmatively distributable payloads. A proposed
 archive route is not proof that an upload exists: do not claim a remote pack
 or historical download is available before the actual delivery is verified.
 Keep publication binaries, source evidence and other historical binaries

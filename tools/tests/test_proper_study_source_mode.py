@@ -226,7 +226,7 @@ class SourceFixture(unittest.TestCase):
 class SourceWorkflowTests(unittest.TestCase):
     def test_source_route_finishes_after_independent_source_and_web_reviews(self):
         fixture = EngineFixture(self, source_mode=True)
-        self.assertEqual(fixture.workflow["version"], 23)
+        self.assertEqual(fixture.workflow["version"], 25)
         self.assertNotIn("visual-review", fixture.stages)
         fixture.drive_to("artifact-gates")
         fixture.advance()
@@ -238,7 +238,7 @@ class SourceWorkflowTests(unittest.TestCase):
     def test_source_gate_failure_routes_to_study_owner_and_reopens_dependents(self):
         fixture = EngineFixture(self, source_mode=True)
         fixture.drive_to("artifact-gates")
-        (fixture.root / "artifact-check-fails").touch()
+        (fixture.root / "artifact-check-fails").write_text("source-output-contract")
         fixture.advance()
         self.assertEqual(fixture.state()["current_stage"], "author-study")
         self.assertEqual(fixture.last_result()["findings"][0]["repair_target"], "study")
@@ -246,6 +246,18 @@ class SourceWorkflowTests(unittest.TestCase):
         fixture.drive_to("ACCEPTED")
         self.assertEqual(fixture.visited.count("study-review"), 2)
         self.assertEqual(fixture.visited.count("homily-review"), 2)
+
+    def test_a_record_the_projection_refuses_goes_back_to_research(self):
+        # The projection is first built here, after the text is accepted. What
+        # it refuses is a source record, so its owner is research, not prose.
+        fixture = EngineFixture(self, source_mode=True)
+        fixture.drive_to("artifact-gates")
+        (fixture.root / "artifact-check-fails").write_text("source-projection-strict")
+        fixture.advance()
+        self.assertEqual(fixture.state()["current_stage"], "research")
+        (fixture.root / "artifact-check-fails").unlink()
+        fixture.drive_to("ACCEPTED")
+        self.assertEqual(fixture.visited.count("research-review"), 2)
 
     def test_changed_source_or_web_cannot_accept_under_old_seal(self):
         for reviewer, owner in (("research-review", "research"), ("study-review", "author-study"),
