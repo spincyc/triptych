@@ -3,8 +3,10 @@
 Run `0c8ae33eb6a1e55c`, workflow `proper-study` v24, 24 December 2026: stage
 `author-study`, iterations 0 to 2, stage `derive-synthesis`, iteration 0, and stage
 `derive-homily`, iterations 0 and 1. Written by Claude Opus 5.6 (`claude-opus-5-6`) in the
-Claude Code harness, each iteration by a fresh session. The first sections below concern
-the expansive study; the last two concern the concise study and the homily.
+Claude Code harness, each iteration by a fresh session. The sections from Scope to Limits
+concern the expansive study; the next two concern the concise study and the homily. The last
+two, Reviews and Publication, were added at stage `install-publication`, iteration 0, by the
+same model in another fresh session.
 
 ## Scope
 
@@ -141,3 +143,37 @@ the expansive study; the last two concern the concise study and the homily.
 - Checked by eye against the bound passages: each statement about Augustine, Jerome, Bernard and
   Chrysostom. Quotations were compared by script with the studies.
 - No PDF was built. The two-column print page and the web page were not viewed.
+
+## Reviews
+
+Each review of this run was made by a fresh session that had not written the text under
+review. The hash is the SHA-256 of the result that the workflow engine accepted.
+
+| Review | Iteration and verdict | Result SHA-256 |
+| --- | --- | --- |
+| Research | 3, PASS, after changes were required at 0, 1 and 2 | `365d90ba1447cfc56f0ef86cfe01aa274365915d8f62f2f2cb986de5ae3268d5` |
+| Expansive study | 2, PASS, after changes were required at 0 and 1 | `b87fa080eea1613ae76a8825ab39b15cd6ad92ad94d3eb33e0d1487d343fd17e` |
+| Concise study | 0, PASS | `f0ba6c35bf12da1e8efab8cb08d411428539a0322d0c3a80af4b7bca607877d3` |
+| Homily | 1, PASS, after changes were required at 0 | `a6a67325687aba190b960aacdb370a7464cdcc7f4eea3b2418f0b905e65b2fa8` |
+| Web page of the expansive study | 0, PASS | `6059766b20825f1d623e78faf09938b1c0e23bdba59af9e64fa703e5b22c8d4e` |
+
+- The accepted reviews left advisory findings, none of them blocking: three on the research,
+  three on the expansive study, two on the concise study, two on the homily and one on the web
+  page. They were not acted on at `install-publication`, which changes no reviewed text.
+- The web review read the converted Markdown page, SHA-256
+  `b5999599c40f121dc3385c3ef0b9a83ef5e0092e4debf6aa2b8eba8dd7ffb2f6`, against its source, and
+  converted it again to the same bytes. It did not view the page in a browser.
+- The web readers of the concise study and the homily have not been reviewed. They are checked
+  by the converter only.
+- These are reviews by the same model as the author. No person's review is recorded here.
+
+## Publication
+
+- `web-edition.toml` records the web review as the inspection of the expansive study's page.
+- The three outputs have release records under `release/publications/claude/`, each `alpha`
+  under the standing authorization `perpetual-public-repository-2026`.
+- `library/traditional-latin-mass.md` links the three readers in the Claude cell of row 05 and
+  carries one publication marker for this study.
+- When this section was written the run's publication gates had not run. The browser products,
+  the source inventories, the site build and the deployment checks were still owed.
+- No PDF was built. The print proof of all three outputs is owed.

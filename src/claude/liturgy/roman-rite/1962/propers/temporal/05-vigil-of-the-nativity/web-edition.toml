@@ -4,3 +4,6 @@ document = "liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"
 eligibility = "eligible"
 blocking_constructs = []
 reviewed = "2026-12-24"
+inspected = "2026-12-24"
+inspected_by = "Anthropic Claude (claude-opus-5-6): proper-study v24 run 0c8ae33eb6a1e55c independent web-review iteration 0"
+inspection = "Iteration 0 read the whole converted Markdown page and compared it with main.tex, the seven body sections, the generated date appendix and the apparatus: the words, the 69 notes and their placement, the italics and the 17 date rows agree, and the ten Latin texts agree with propers/verified.md. A fresh conversion of the current sources, with the converter's fidelity audits passing, gave the same bytes (conversion SHA-256 b5999599c40f121dc3385c3ef0b9a83ef5e0092e4debf6aa2b8eba8dd7ffb2f6). In the HTML that the site's own Markdown renderer makes of the page, checked as text, there are ten sections in order, 149 internal links that all resolve, no repeated anchor, the ten appointed-text anchors and three intact tables, with no TeX debris or production metadata; the revision time and the rights notice are present. The page was not viewed in a browser at any width, so layout, narrow-screen reflow, keyboard focus and the print action were not judged. The synthesis and homily readers, a full site build and all PDFs were outside this inspection."
