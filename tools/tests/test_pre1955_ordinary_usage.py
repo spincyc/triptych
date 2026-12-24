@@ -1,0 +1,92 @@
+"""What the older Missal leaves out of the Order of Mass, from its own rubrics."""
+from __future__ import annotations
+
+from copy import deepcopy
+import json
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+import tomllib
+import unittest
+
+from tools.tests._product_data import browser_data_root
+
+ROOT = Path(__file__).resolve().parents[2]
+SOURCES = ROOT / "src/sources"
+INVENTORIES = SOURCES / "inventories"
+sys.path.insert(0, str(ROOT / "scripts"))
+from _reader_publication_products import _tool  # noqa: E402
+
+
+def inventory(key: str) -> dict:
+    return tomllib.loads((INVENTORIES / f"{key}-ordo-missae-v1.toml").read_text(encoding="utf-8"))
+
+
+class OlderUsageRules(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls.tool = _tool(ROOT, "mass-ordinary")
+        cls.source = inventory("roman-pre-1955")
+
+    def table(self, source: dict) -> dict:
+        return self.tool.pre_1955_usage_table(source, SOURCES, "demo").get("ordinary_usage", {})
+
+    def test_the_rules_are_this_books_own(self) -> None:
+        table = self.table(self.source)
+        self.assertEqual(set(table), {"requiem", "passiontide", "no_agnus_dei", "last_gospel"})
+        later = inventory("roman-1962")
+        self.assertEqual(self.table(later), {})
+        self.assertNotIn("pre-1955-", json.dumps(later["sections"]))
+        self.assertNotIn("1962-", json.dumps(
+            [one for section in self.source["sections"] for one in section.get("element_conditions", [])]))
+        # Holy Thursday is inside the span, Holy Saturday and the feast are not.
+        season = table["passiontide"]["masses"]
+        self.assertIn("mass-of-the-lords-supper", season)
+        self.assertTrue({"easter-vigil", "comm-septem-dolorum-beatae-mariae-virginis"}.isdisjoint(season))
+
+    def test_every_requiem_of_the_calendar_is_one_here(self) -> None:
+        masses = self.tool._calendars.mass_index(self.tool._calendars.load_document(
+            SOURCES / "calendars", "roman-pre-1955", effective=True))
+        requiem = self.table(self.source)["requiem"]["masses"]
+        self.assertLessEqual({key for key, mass in masses.items() if mass.get("kind") == "requiem"}, set(requiem))
+        self.assertIn("commemoratione-omnium-fidelium-defunctorum", requiem)
+        self.assertEqual(len(requiem), len(set(requiem)))
+
+    def test_a_rule_without_its_place_or_with_an_unknown_mass_is_refused(self) -> None:
+        def change(path: str, value: object) -> dict:
+            source = deepcopy(self.source)
+            *above, last = path.split(".")
+            at = source["ordinary_usage"]
+            for key in above:
+                at = at[key]
+            at[last] = value
+            return source
+
+        another = self.source["ordinary_usage"]["last_gospel"]["another"]
+        for path, value, words in (
+            ("requiem.locus", " ", "its place in the book"),
+            ("passiontide.masses", ["no-such-mass"], "unknown or repeated Mass"),
+            ("no_agnus_dei.masses", ["easter-vigil", "easter-vigil"], "unknown or repeated Mass"),
+            ("later", {}, "lacks one of the older book's rules"),
+            ("last_gospel.another", [{"mass": "trinity", "form": "main"}], "its place in the book"),
+            ("last_gospel.another", [*another, another[0]], "unknown or repeated Mass"),
+            ("last_gospel.another", [another[0] | {"form": "noon"}], "invalid last Gospel form"),
+            ("last_gospel.commemorated", ["feast"], "unknown kind of day"),
+            ("last_gospel.rogation_monday", "no-such-mass", "unknown kind of day or Rogation Mass"),
+        ):
+            with self.subTest(path=path, words=words), self.assertRaisesRegex(self.tool.SourceError, words):
+                self.table(change(path, value))
+
+    def test_each_rule_shows_and_leaves_out_its_parts(self) -> None:
+        with tempfile.TemporaryDirectory() as held:
+            subprocess.run([sys.executable, str(ROOT / "tools/mass-ordinary"), "structure", "--out", held],
+                           cwd=ROOT, check=True, capture_output=True, text=True)
+            ran = subprocess.run(["node", str(ROOT / "tools/tests/pre1955_ordinary_usage.cjs"),
+                                  held, str(browser_data_root())],
+                                 cwd=ROOT, capture_output=True, text=True, check=False)
+        self.assertEqual(ran.returncode, 0, ran.stderr)
+
+
+if __name__ == "__main__":
+    unittest.main()

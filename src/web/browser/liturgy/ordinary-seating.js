@@ -334,9 +334,45 @@
     return states.includes(null) ? null : false;
   }
 
+  // The older book reads another Gospel in St John's place where it commemorates
+  // a Sunday, feria or vigil, and in the named Masses. That Gospel is not held
+  // here, so the place stays open (null) and St John is never shown for it.
+  function pre1955LastGospelOfJohn(rule, selected, predicates) {
+    const named = (rows) => rows.some((row) =>
+      row.mass === selected.mass && row.form === selected.formId);
+    if (named(rule.another)) return null;
+    if (named(rule.saint_john)) return true;
+    const context = predicates['appointment-context'];
+    const office = context && context.office;
+    if (!office) return true;
+    if (office.settled !== true || !['said', 'additional'].includes(office.standing)) return null;
+    if ((office.commemorated || []).some((day) => rule.commemorated.includes(day.nature))) return null;
+    return selected.mass !== rule.rogation_monday &&
+      offsetFrom(context.anchors, 'easter', context.date) === 36 ? null : true;
+  }
+
+  // The older book's own rules, not the 1962 lists: nothing but the Psalm is
+  // ever left out at the foot of the altar, and a Requiem ends with St John.
+  function pre1955UsageFacts(usage, selected, predicates) {
+    const requiem = usage.requiem.masses.includes(selected.mass);
+    const passiontide = usage.passiontide.masses.includes(selected.mass);
+    return {
+      'pre-1955-requiem': requiem,
+      'pre-1955-outside-requiem': !requiem,
+      'pre-1955-psalm-42': !requiem && !passiontide,
+      'pre-1955-lavabo-doxology': !requiem && !passiontide,
+      'pre-1955-agnus-dei': !requiem && !usage.no_agnus_dei.masses.includes(selected.mass),
+      'pre-1955-last-gospel-of-john': requiem ||
+        pre1955LastGospelOfJohn(usage.last_gospel, selected, predicates)
+    };
+  }
+
   function ordinaryUsageFacts(file, predicates) {
     const usage = file.ordinary_usage;
     const selected = predicates && predicates['proper-rite-context'];
+    if (usage && selected && file.calendar === 'roman-pre-1955') {
+      return selected.calendar === file.calendar ? pre1955UsageFacts(usage, selected, predicates) : {};
+    }
     if (!usage || !selected || !file.hymn_rules) return {};
     const mass = selected.mass;
     const office = file.hymn_rules.primary[mass];
@@ -649,6 +685,8 @@
       if (Object.hasOwn(use, 'gloria')) hymns.gloria = use.gloria;
       if (use.preface) held.preface = use.preface;
     }
+    // Ritus servandus XIII n. 1 of the older book: no Gloria and no Creed.
+    if (held.__usage['pre-1955-requiem'] === true) hymns = {gloria: false, creed: false};
     const lesson = lessonFrameFor(file, predicates && predicates['proper-rite-context']);
     Object.defineProperty(held, '__special', {value: specialMassFrame(file, predicates && predicates['proper-rite-context']), enumerable: false});
     Object.defineProperty(held, '__passion', {value: passionFor(file, predicates && predicates['proper-rite-context']), enumerable: false});

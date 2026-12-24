@@ -709,7 +709,8 @@ class OrdinaryStructure(unittest.TestCase):
                                     turn["action"] is None for turn in turns))
         # The source-specific Agnus Dei of a Requiem has its three petitions
         # and its own ending in both of the admitted language witnesses.
-        expected.update(("roman-1962", "communio/agnus-dei-defunctorum", lang) for lang in ("en", "la"))
+        expected.update((calendar, "communio/agnus-dei-defunctorum", lang)
+                        for calendar in ("roman-1962", "roman-pre-1955") for lang in ("en", "la"))
         # The Spanish study partitions each selected source with turns.
         # Vilariño’s four Prefaces are whole paragraphs from a separate book.
         spanish = {(calendar, key, "es") for calendar, key, lang in expected

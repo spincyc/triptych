@@ -103,12 +103,19 @@ class DatedFormState(unittest.TestCase):
         mass._source_readable = {"key": winner["key"], "state": "said"}
         day = {"weekday": "friday", "season": "christmastide", "branches": []}
         expected = {"settled": True, "winner": winner, "formulary": winner["key"],
-                    "standing": "said", "weekday": "friday"}
+                    "standing": "said", "weekday": "friday", "commemorated": []}
         self.assertEqual(today.ordinary_predicate_context_for(day, mass, "2026-12-25")["office"], expected)
         mass._source_readable = {"key": "another-mass", "state": "displaced"}
         office = today.ordinary_predicate_context_for(day, mass, "2026-12-25")["office"]
         self.assertEqual(office, {**expected, "formulary": "another-mass", "standing": "displaced"})
         self.assertIsNone(today.ordinary_predicate_context_for(day, dict(mass), "2026-12-25")["office"])
+        mass._source_branch = {"settled": True, "winner": winner, "candidates": [
+            {"id": "a", **winner}, {"id": "b", "key": "advent-4", "nature": "sunday"},
+            {"id": "c", "key": None, "nature": "feria"}, {"id": "d", "key": "other", "nature": "feast"}],
+            "losers": [{"id": "b", "disposition": "commemorated"}, {"id": "c", "disposition": "commemorated"},
+                       {"id": "d", "disposition": "omitted"}]}
+        self.assertEqual(today.ordinary_predicate_context_for(day, mass, "2026-12-25")["office"]["commemorated"],
+                         [{"key": "advent-4", "nature": "sunday"}])
 
     def test_owned_form_and_verified_bible_reach_both_day_adapters(self):
         bible = {"id": "clementine-vulgate", "numbering": "vulgate"}

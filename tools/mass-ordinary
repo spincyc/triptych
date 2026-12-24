@@ -560,6 +560,13 @@ CONDITION_PREDICATES = (
     "1962-prayers-at-foot",
     "1962-lavabo-doxology",
     "1962-last-gospel-of-john",
+    # The older book's own rules (`pre_1955_usage_table`), not the 1962 lists.
+    "pre-1955-requiem",
+    "pre-1955-outside-requiem",
+    "pre-1955-psalm-42",
+    "pre-1955-lavabo-doxology",
+    "pre-1955-agnus-dei",
+    "pre-1955-last-gospel-of-john",
     "second-reading-appointed",
     # Exact Gospel headings are selected only from the appointed reading's
     # resolved canonical book; unknown or conflicting citations stay unknown.
@@ -1590,6 +1597,49 @@ def hymn_rule_table(source: dict, sources: Path, name: str) -> dict:
                 raise SourceError(f"{name}: invalid last Gospel form {pair}")
         result["ordinary_usage"] = usage
     return result
+
+
+def pre_1955_usage_table(source: dict, sources: Path, name: str) -> dict:
+    """What the older book leaves out, and in which Masses, each rule with its place."""
+    usage = source.get("ordinary_usage")
+    if usage is None or source["calendar"] != "roman-pre-1955":
+        return {}
+    groups = ("requiem", "passiontide", "no_agnus_dei")
+
+    def placed(row: object, fields: set[str], what: str) -> dict:
+        if (not isinstance(row, dict) or set(row) != fields | {"locus"}
+                or not isinstance(row["locus"], str) or not row["locus"].strip()):
+            raise SourceError(f"{name}: ordinary_usage {what} needs its fields and its place in the book")
+        return row
+
+    if not isinstance(usage, dict) or set(usage) != {*groups, "last_gospel"}:
+        raise SourceError(f"{name}: ordinary_usage lacks one of the older book's rules")
+    masses = _calendars.mass_index(
+        _calendars.load_document(sources / "calendars", source["calendar"], effective=True))
+    result = {}
+    for group in groups:
+        keys = placed(usage[group], {"masses"}, group)["masses"]
+        if not isinstance(keys, list) or not keys or len(set(keys)) != len(keys) or not set(keys) <= masses.keys():
+            raise SourceError(f"{name}: unknown or repeated Mass in ordinary_usage {group}")
+        result[group] = {"locus": usage[group]["locus"], "masses": list(keys)}
+    # A Mass the calendar files as a Requiem needs no second listing.
+    requiem = result["requiem"]["masses"]
+    requiem.extend(key for key, mass in sorted(masses.items())
+                   if mass.get("kind") == "requiem" and key not in requiem)
+    last = placed(usage["last_gospel"], {"another", "saint_john", "commemorated", "rogation_monday"}, "last_gospel")
+    named = set()
+    for pair in [*last["another"], *last["saint_john"]]:
+        placed(pair, {"mass", "form"}, "last_gospel Mass")
+        if pair["mass"] not in masses or (pair["mass"], pair["form"]) in named:
+            raise SourceError(f"{name}: unknown or repeated Mass in ordinary_usage last_gospel")
+        named.add((pair["mass"], pair["form"]))
+        if pair["form"] not in ({form["id"] for form in masses[pair["mass"]].get("forms", [])} or {"main"}):
+            raise SourceError(f"{name}: invalid last Gospel form {pair}")
+    if (not isinstance(last["commemorated"], list) or not last["commemorated"]
+            or not set(last["commemorated"]) <= {"sunday", "feria", "vigil"} or last["rogation_monday"] not in masses):
+        raise SourceError(f"{name}: ordinary_usage last_gospel names an unknown kind of day or Rogation Mass")
+    result["last_gospel"] = last
+    return {"ordinary_usage": result}
 
 
 def lesson_cues(source: dict, library: dict, name: str) -> dict:
@@ -2630,10 +2680,10 @@ def artifact_inserted(
         own_text = [lang for lang, side in SIDE_BLOCKS.items() if entry.get(side)]
         appointed = any(one["kind"] in ("appointed", "unappointed") for one in conditions)
         proper_rite_cue = any(one["kind"] == "include-when-proper-rite" for one in conditions)
-        requiem = any(one["kind"] == "include-when-any" and one["predicates"] == ["1962-requiem"]
-                      for one in conditions)
-        outside_requiem = any(one["kind"] == "include-when-any" and
-                              one["predicates"] == ["1962-ordinary-outside-requiem"] for one in conditions)
+        requiem = any(one["kind"] == "include-when-any" and
+                      one["predicates"] in (["1962-requiem"], ["pre-1955-requiem"]) for one in conditions)
+        outside_requiem = any(one["kind"] == "include-when-any" and one["predicates"] in (
+            ["1962-ordinary-outside-requiem"], ["pre-1955-outside-requiem"]) for one in conditions)
         every_mass = entry.get("every_mass_basis")
         if "every_mass_basis" in entry and (
                 kind != "rubric" or not own_text or conditions
@@ -4494,6 +4544,7 @@ def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> d
         **({"lesson_frames": lesson_frames} if lesson_frames else {}),
         **lesson_cues(source, library, name),
         **hymn_rule_table(source, sources, name),
+        **pre_1955_usage_table(source, sources, name),
         **nativity_vigil_ordinary(source, appointments, name),
         **formulary_ordinary(source, appointments, name),
         **undated_table(source, sections, slots, appointments, name),

@@ -139,7 +139,7 @@ id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
 lang = "en"
 label = "The New Roman Missal in Latin and English, by F. X. Lasance and F. A. Walsh (New York: Benziger Brothers), revised edition of 1945, in a printing of about 1955–56"
 rights = "public-domain"
-caution = "A historical publisher's hand missal, never an altar book or approved translation of the accepted Bonn witness. Supplies the proper Hanc igitur and the historical Preface bodies explicitly joined here. Nothing here may be used for recitation."
+caution = "A historical publisher's hand missal, never an altar book or approved translation of the accepted Bonn witness. Supplies the proper Hanc igitur, the historical Preface bodies, the priest's request for the blessing before the Gospel and the Agnus Dei of Masses of the Dead, explicitly joined here. Nothing here may be used for recitation."
 artifacts = [
   "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.ordo-canon-checked-english-v1",
   "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.ordo-communio-checked-english-v1",
@@ -147,9 +147,22 @@ artifacts = [
   "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.ordo-oblatio-checked-english-v1",
   "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.ordo-praeparatio-checked-english-v1",
   "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.hanc-igitur-easter-pentecost-checked-english",
+  "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.priest-gospel-blessing-request-3fabf5f0",
+  "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.requiem-agnus-dei-a7d3db20",
   "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.english-completion-20261029-ordinary-prefaces-en",
   "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.english-completion-20261029-ordinary-prefaces-complete-a-en",
   "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.english-completion-20261029-ordinary-prefaces-complete-b-en",
+]
+
+[[witnesses]]
+id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
+lang = "la"
+label = "The New Roman Missal in Latin and English, by F. X. Lasance and F. A. Walsh (New York: Benziger Brothers), revised edition of 1945, Latin column"
+rights = "public-domain"
+caution = "The Latin column of a hand missal, never a book to celebrate from. It supplies only the priest's request for the blessing before the Gospel (printed p. 763) and the Agnus Dei of Masses of the Dead (printed p. 788)."
+artifacts = [
+  "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.priest-gospel-blessing-request-3fabf5f0",
+  "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.requiem-agnus-dei-a7d3db20",
 ]
 
 [[witnesses]]
@@ -239,6 +252,53 @@ what = "The 1861 book adds the prayer Et famulos after the last Postcommunion, w
 # The Ordinary variables a DAY appoints (C2 gap G5, 2026-10-19). Each element
 # that prints one option carries an `appointed` condition below; a day whose
 # appointment is not established shows a typed stand-in, never the common form.
+
+# ------------------------------------------------------------ what is left out
+#
+# This book's own rules, read on the page images of the Bonn printing and of
+# Tours 1922 on 2026-12-23. They are not the 1962 lists:
+#
+#   - The prayers at the foot of the altar are said at every Mass, so there is
+#     no rule for them here. Only the Psalm is ever left out (Ritus servandus
+#     III n. 6). After the long services of Holy Saturday and the vigil of
+#     Pentecost the priest still "facit Confessionem" (Bonn PDF 369 and 493;
+#     Tours PDF 381 and 510). For Candlemas, Ash Wednesday, Palm Sunday and the
+#     Rogations no rubric was found that leaves anything out.
+#   - Holy Thursday keeps the Agnus Dei, the blessing and St John.
+#   - A Requiem ends with St John.
+#
+# "In Missis de Tempore" means the season's own Masses: a feast in Passiontide
+# keeps the Psalm and the Gloria Patri, so each Mass is named by its key.
+[ordinary_usage.requiem]
+masses = ["commemoratione-omnium-fidelium-defunctorum"]
+locus = "Ritus servandus XIII, De his quæ omittuntur in Missa pro Defunctis (Bonn PDF 76, printed p. 76*; Tours 1922 PDF 87, printed p. lxxvii). No Psalm, Gloria, Creed, Jube Domine, Dominus sit in corde meo, Gloria Patri at the Lavabo, prayer for peace or blessing; the Agnus Dei and the ending have their own words. A Mass whose kind in the calendar is requiem is added to this list."
+
+[ordinary_usage.passiontide]
+masses = ["passion-sunday", "passion-monday", "passion-tuesday", "passion-wednesday", "passion-thursday", "passion-friday", "passion-saturday", "palm-sunday", "holy-monday", "holy-tuesday", "holy-wednesday", "mass-of-the-lords-supper"]
+locus = "Rubric before Passion Sunday (Bonn PDF 259; Tours 1922 PDF 264, printed p. 150): \"Ab hac Dominica usque ad Feriam V in Cœna Domini inclusive, in Missis de Tempore non dicitur Psalmus Júdica ante Confessionem, neque Glória Patri ad Introitum et post Psalmum Lavábo.\" So also Ritus servandus III n. 6 and VII n. 6."
+
+[ordinary_usage.no_agnus_dei]
+masses = ["easter-vigil"]
+locus = "Holy Saturday (Bonn PDF 371, printed p. 267; Tours 1922 PDF 383-384, printed pp. 269-270): \"Agnus Dei non dicitur, nec Postcommunio: dicuntur tamen tres consuetæ Orationes ante Communionem.\""
+
+# Where another Gospel is read, this Order leaves the place open instead of
+# showing St John: it does not hold the other Gospel yet. The rule for a
+# commemorated feast with a "strictly proper" Gospel (Additiones IX n. 3) is not
+# applied: which feasts those are has not been worked out here.
+[ordinary_usage.last_gospel]
+locus = "General Rubrics XIII n. 2 (Bonn PDF 43, printed p. 43*; Tours 1922 PDF 56, printed p. xliv) and Additiones et Variationes IX nn. 1-2 (Bonn PDF 59, printed p. 59*; the Tours scan lacks printed pp. lx-lxi). The Gospel of a commemorated Sunday, vigil, or feria of Lent, Passiontide, the Ember days or Rogation Monday is read at the end, unless it was the Gospel of the Mass."
+another = [
+  { mass = "nativitate-domini-octave", form = "day", locus = "\"In fine hujus Missæ legitur Evangelium Cum natus esset Jesus\" (Bonn PDF 130, printed p. 26; Tours 1922 PDF 139, printed p. 25). The first two Masses have St John (Bonn PDF 127; Tours PDF 135)." },
+  { mass = "palm-sunday", form = "main", locus = "\"In Missis privatis legitur in fine Evangelium Cum appropinquásset Jesus\" (Bonn PDF 289, printed p. 185; Tours 1922 PDF 298, printed p. 184). The Mass after the procession has St John. The reader does not say which of the two Masses is meant." },
+  { mass = "trinity", form = "main", locus = "The Gospel of the First Sunday after Pentecost, Estote misericordes (Bonn PDF 514, printed p. 410; Tours 1922 PDF 530, printed p. 416)." },
+  { mass = "christ-the-king", form = "main", locus = "\"Et fit Commemoratio Dominicæ occurrentis, cujus Evangelium legitur in fine\" (Bonn PDF 927, printed p. 823). Tours 1922 is older than the feast." },
+]
+saint_john = [
+  { mass = "vigil-nativity-lord", form = "main", locus = "General Rubrics XIII n. 2: the Gospel of the Fourth Sunday of Advent is not read at the end when the Vigil falls on it. So also Bonn PDF 121, printed p. 17." },
+  { mass = "holy-family", form = "main", locus = "\"In fine legitur Evangelium S. Joannis\" (Bonn PDF 161, printed p. 57; Tours 1922 PDF 617, printed p. 503)." },
+]
+commemorated = ["sunday", "feria", "vigil"]
+rogation_monday = "rogation-mass"
 
 # Explicit directions from the earlier book for the formularies recovered here.
 # General Rubrics XIII (Bonn PDF 43) appoints Ite when the Gloria is said and
@@ -449,6 +509,30 @@ note = "ANTECEDENT, NOT THE TARGET EDITION. This English is the anonymous transl
 relation = "antecedent"
 collation = "uncollated"
 note = "ANTECEDENT, NOT THE TARGET EDITION. This Latin is the facing column printed by the 1861 Cummiskey lay hand missal, not the text of the 1920 typical edition. UNCOLLATED: no element-by-element collation against the target edition is asserted."
+
+[[sections.element_conditions]]
+element = "psalmus-xlii-heading"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-psalm-42"], basis = "Ritus servandus III n. 6 (Bonn PDF 62, printed p. 62*; Tours 1922 PDF 73, printed p. lxiii): \"Qui Psalmus numquam prætermittitur, nisi in Missis Defunctorum, et in Missis de Tempore a Dominica Passionis inclusive usque ad Sabbatum sanctum exclusive\". The antiphon is then said once. The Ordo Missae repeats the rule (Bonn PDF 375-376; Tours PDF 386, printed p. 272)." }]
+
+[[sections.element_conditions]]
+element = "judica-me-deus"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-psalm-42"], basis = "Ritus servandus III n. 6 (Bonn PDF 62, printed p. 62*; Tours 1922 PDF 73, printed p. lxiii): \"Qui Psalmus numquam prætermittitur, nisi in Missis Defunctorum, et in Missis de Tempore a Dominica Passionis inclusive usque ad Sabbatum sanctum exclusive\". The antiphon is then said once. The Ordo Missae repeats the rule (Bonn PDF 375-376; Tours PDF 386, printed p. 272)." }]
+
+[[sections.element_conditions]]
+element = "emitte-lucem-tuam"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-psalm-42"], basis = "Ritus servandus III n. 6 (Bonn PDF 62, printed p. 62*; Tours 1922 PDF 73, printed p. lxiii): \"Qui Psalmus numquam prætermittitur, nisi in Missis Defunctorum, et in Missis de Tempore a Dominica Passionis inclusive usque ad Sabbatum sanctum exclusive\". The antiphon is then said once. The Ordo Missae repeats the rule (Bonn PDF 375-376; Tours PDF 386, printed p. 272)." }]
+
+[[sections.element_conditions]]
+element = "confitebor-tibi-in-cithara"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-psalm-42"], basis = "Ritus servandus III n. 6 (Bonn PDF 62, printed p. 62*; Tours 1922 PDF 73, printed p. lxiii): \"Qui Psalmus numquam prætermittitur, nisi in Missis Defunctorum, et in Missis de Tempore a Dominica Passionis inclusive usque ad Sabbatum sanctum exclusive\". The antiphon is then said once. The Ordo Missae repeats the rule (Bonn PDF 375-376; Tours PDF 386, printed p. 272)." }]
+
+[[sections.element_conditions]]
+element = "gloria-patri"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-psalm-42"], basis = "Ritus servandus III n. 6 (Bonn PDF 62, printed p. 62*; Tours 1922 PDF 73, printed p. lxiii): \"Qui Psalmus numquam prætermittitur, nisi in Missis Defunctorum, et in Missis de Tempore a Dominica Passionis inclusive usque ad Sabbatum sanctum exclusive\". The antiphon is then said once. The Ordo Missae repeats the rule (Bonn PDF 375-376; Tours PDF 386, printed p. 272)." }]
+
+[[sections.element_conditions]]
+element = "introibo-ad-altare-dei-repetitio"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-psalm-42"], basis = "Ritus servandus III n. 6 (Bonn PDF 62, printed p. 62*; Tours 1922 PDF 73, printed p. lxiii): \"Qui Psalmus numquam prætermittitur, nisi in Missis Defunctorum, et in Missis de Tempore a Dominica Passionis inclusive usque ad Sabbatum sanctum exclusive\". The antiphon is then said once. The Ordo Missae repeats the rule (Bonn PDF 375-376; Tours PDF 386, printed p. 272)." }]
 
 # Each partition below is one printed single-speaker row. `printed_marker` is
 # the 1861 book's own head letter on that row, reviewed 2026-10-19 against the
@@ -798,6 +882,51 @@ oblatio-hostiae-heading = "lay-apparatus-no-missal-counterpart"
 oblatio-calicis-heading = "lay-apparatus-no-missal-counterpart"
 rubrica-secreta-concede = "lay-apparatus-no-missal-counterpart"
 praefatio-heading = "lay-apparatus-no-missal-counterpart"
+
+[[sections.element_conditions]]
+element = "dominus-sit-in-corde-meo"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-outside-requiem"], basis = "Ritus servandus XIII n. 1 (Bonn PDF 76, printed p. 76*; Tours 1922 PDF 87, printed p. lxxvii): left out or replaced in Masses of the Dead." }]
+
+[[sections.element_conditions]]
+element = "rubrica-cum-sacerdote"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-outside-requiem"], basis = "Ritus servandus XIII n. 1 (Bonn PDF 76, printed p. 76*; Tours 1922 PDF 87, printed p. lxxvii): left out or replaced in Masses of the Dead." }]
+
+[[sections.element_conditions]]
+element = "per-evangelica-dicta"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-outside-requiem"], basis = "Ritus servandus XIII n. 1 (Bonn PDF 76, printed p. 76*; Tours 1922 PDF 87, printed p. lxxvii): left out or replaced in Masses of the Dead." }]
+
+[[sections.element_conditions]]
+element = "gloria-patri"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-lavabo-doxology"], basis = "Ritus servandus VII n. 6 (Bonn PDF 67, printed p. 67*; Tours 1922 PDF 78, printed p. lxviii) and the Ordo Missae after the Psalm (Bonn PDF 381, printed p. 277; Tours PDF 392, printed p. 278): left out in Masses of the Dead, and in Passiontide in the season's own Masses. Holy Saturday has it again (Bonn PDF 371; Tours PDF 383)." }]
+
+[[sections.inserted]]
+key = "iube-domine-benedicere"
+before = "dominus-sit-in-corde-meo"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-outside-requiem"], basis = "Ordo Missae, for the priest who celebrates without sacred ministers (Tours 1922 printed p. 275, PDF p. 389; Bonn printed p. 274, PDF p. 378). Ritus servandus XIII n. 1 (Bonn PDF 76, printed p. 76*; Tours 1922 PDF 87, printed p. lxxvii): not said in Masses of the Dead." }]
+kind = "prayer"
+speaker = "priest"
+name = "The priest asks for the blessing"
+latin_incipit = "Jube, Domine, benedicere"
+note = "The 1861 book does not print these words. The Missal has them between Munda cor meum and Dominus sit in corde meo."
+
+[sections.inserted.latin]
+witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
+artifact = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.priest-gospel-blessing-request-3fabf5f0"
+element = "iube-domine-benedicere"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "Tours 1922 printed p. 275, PDF p. 389; Bonn printed p. 274, PDF p. 378."
+note = "The Latin is Lasance's facing text, printed p. 763, PDF p. 761. Its three words were compared with both Missals on the page images on 2026-12-23. They agree, except for the comma after Jube, which Lasance lacks. No independent review has taken place."
+
+[sections.inserted.english]
+witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
+artifact = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.priest-gospel-blessing-request-3fabf5f0"
+element = "iube-domine-benedicere"
+column = "english"
+relation = "antecedent"
+collation = "uncollated"
+note = "Historical English of Lasance and Walsh, printed p. 763, PDF p. 761. Not an approved liturgical translation."
 
 [[sections.turn_partitions]]
 element = "laus-tibi-christe"
@@ -3002,6 +3131,56 @@ relation = "antecedent"
 collation = "uncollated"
 note = "ANTECEDENT, NOT THE TARGET EDITION. This Latin is the facing column printed by the 1861 Cummiskey lay hand missal, not the text of the 1920 typical edition. UNCOLLATED: no element-by-element collation against the target edition is asserted."
 
+[[sections.element_conditions]]
+element = "rubrica-agnus-dei"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-agnus-dei"], basis = "Ritus servandus XIII n. 1 (Bonn PDF 76, printed p. 76*; Tours 1922 PDF 87, printed p. lxxvii) and the Ordo Missae (Bonn PDF 447, printed p. 343; Tours PDF 464, printed p. 350) change its words in Masses of the Dead. Holy Saturday leaves it out: \"Agnus Dei non dicitur\" (Bonn PDF 371, printed p. 267; Tours PDF 383-384, printed pp. 269-270). In a Requiem the priest does not strike his breast." }]
+
+[[sections.element_conditions]]
+element = "agnus-dei"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-agnus-dei"], basis = "Ritus servandus XIII n. 1 (Bonn PDF 76, printed p. 76*; Tours 1922 PDF 87, printed p. lxxvii) and the Ordo Missae (Bonn PDF 447, printed p. 343; Tours PDF 464, printed p. 350) change its words in Masses of the Dead. Holy Saturday leaves it out: \"Agnus Dei non dicitur\" (Bonn PDF 371, printed p. 267; Tours PDF 383-384, printed pp. 269-270)." }]
+
+[[sections.element_conditions]]
+element = "rubrica-agnus-dei-in-missis-defunctorum"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-requiem"], basis = "The rubric's own words, \"In Missis Defunctorum\" (Bonn PDF 447, printed p. 343; Tours 1922 PDF 464, printed p. 350)." }]
+
+[[sections.element_conditions]]
+element = "rubrica-oratio-omittenda"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-requiem"], basis = "The rubric's own words, \"In Missis Defunctorum\" (Bonn PDF 448, printed p. 344; Tours 1922 PDF 464, printed p. 350)." }]
+
+[[sections.element_conditions]]
+element = "domine-jesu-christe-qui-dixisti"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-outside-requiem"], basis = "\"In Missis Defunctorum non datur pax, neque dicitur præcedens Oratio\" (Bonn PDF 448, printed p. 344; Tours 1922 PDF 464, printed p. 350), and Ritus servandus XIII n. 1 (Bonn PDF 76, printed p. 76*; Tours 1922 PDF 87, printed p. lxxvii). Holy Thursday and Holy Saturday keep the prayer, though the peace is not given (Bonn PDF 310 and 371; Tours PDF 318 and 383-384)." }]
+
+[[sections.inserted]]
+key = "agnus-dei-defunctorum"
+after = "rubrica-agnus-dei-in-missis-defunctorum"
+kind = "prayer"
+name = "Agnus Dei in Missis Defunctorum"
+latin_incipit = "Agnus Dei, qui tollis peccáta mundi"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-requiem"], basis = "Ritus servandus XIII n. 1 (Bonn PDF 76, printed p. 76*; Tours 1922 PDF 87, printed p. lxxvii), and the rubric after the Agnus Dei (Bonn PDF 447, printed p. 343; Tours PDF 464, printed p. 350)." }]
+latin_turns = [{ key = "priest", seq = [1, 2, 3], speaker = "priest" }]
+english_turns = [{ key = "priest", seq = [1, 2, 3], speaker = "priest" }]
+note = "The Missal prints a rubric that changes three endings. Lasance prints the three invocations in full, p. 788."
+
+[sections.inserted.english]
+witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
+artifact = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.requiem-agnus-dei-a7d3db20"
+element = "agnus-dei-defunctorum"
+column = "english"
+relation = "antecedent"
+collation = "uncollated"
+note = "Historical English of Lasance and Walsh, printed p. 788, PDF p. 787. Not an approved liturgical translation."
+
+[sections.inserted.latin]
+witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
+artifact = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.requiem-agnus-dei-a7d3db20"
+element = "agnus-dei-defunctorum"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "Tours 1922 printed p. 350, PDF p. 464; Bonn printed p. 343, PDF p. 447."
+note = "The Latin is Lasance's facing text, printed p. 788, PDF p. 787. On 2026-12-23 it was compared on the page images with the usual Agnus Dei of both Missals and with their rubric for Masses of the Dead. The words agree. No independent review has taken place."
+
 # C4 step 2 (2026-10-19): the same reviewed child rows as roman-1962, with
 # speakers and printed markers only; see each partition's basis.
 # Reviewed incipit cues (C4 step 2, 2026-10-19): the artifact's latin_incipit
@@ -3278,6 +3457,56 @@ rubrica-postcommunio-paschalis = "lay-apparatus-no-missal-counterpart"
 rubrica-oratio-addita = "et-famulos-not-in-the-missal"
 oratio-et-famulos-heading = "et-famulos-not-in-the-missal"
 et-famulos = "et-famulos-not-in-the-missal"
+
+[[sections.element_conditions]]
+element = "dominus-vobiscum-ite-missa-est"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-outside-requiem"], basis = "General Rubrics XIII n. 1 (Bonn PDF 43, printed p. 43*; Tours 1922 PDF 56, printed p. xliv) and Ritus servandus XIII n. 1 (Bonn PDF 76, printed p. 76*; Tours 1922 PDF 87, printed p. lxxvii): Masses of the Dead have Requiescant in pace instead." }]
+
+[[sections.element_conditions]]
+element = "rubrica-in-missis-defunctorum"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-requiem"], basis = "General Rubrics XIII n. 1 (Bonn PDF 43, printed p. 43*; Tours 1922 PDF 56, printed p. xliv) and the Ordo Missae's own rubric (Bonn PDF 449, printed p. 345; Tours PDF 466, printed p. 352)." }]
+
+[[sections.element_conditions]]
+element = "requiescant-in-pace"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-requiem"], basis = "General Rubrics XIII n. 1 (Bonn PDF 43, printed p. 43*; Tours 1922 PDF 56, printed p. xliv) and the Ordo Missae's own rubric (Bonn PDF 449, printed p. 345; Tours PDF 466, printed p. 352)." }]
+
+[[sections.element_conditions]]
+element = "rubrica-benedictio"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-outside-requiem"], basis = "General Rubrics XIII n. 2 (Bonn PDF 43, printed p. 43*; Tours 1922 PDF 56, printed p. xliv): the blessing \"semper datur in Missa, præterquam in Missis Defunctorum\". So also Ritus servandus XII n. 4 (Bonn PDF 75; Tours PDF 86) and XIII n. 1." }]
+
+[[sections.element_conditions]]
+element = "benedicat-vos-omnipotens-deus"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-outside-requiem"], basis = "General Rubrics XIII n. 2 (Bonn PDF 43, printed p. 43*; Tours 1922 PDF 56, printed p. xliv): the blessing \"semper datur in Missa, præterquam in Missis Defunctorum\". So also Ritus servandus XII n. 4 (Bonn PDF 75; Tours PDF 86) and XIII n. 1." }]
+
+[[sections.element_conditions]]
+element = "initium-sancti-evangelii"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-last-gospel-of-john"], basis = "General Rubrics XIII n. 2 (Bonn PDF 43, printed p. 43*; Tours 1922 PDF 56, printed p. xliv): St John is never left out, unless another Gospel is read in his place. The table [ordinary_usage.last_gospel] names the cases." }]
+
+[[sections.element_conditions]]
+element = "in-principio-erat-verbum"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-last-gospel-of-john"], basis = "General Rubrics XIII n. 2 (Bonn PDF 43, printed p. 43*; Tours 1922 PDF 56, printed p. xliv): St John is never left out, unless another Gospel is read in his place. The table [ordinary_usage.last_gospel] names the cases." }]
+
+[[sections.element_conditions]]
+element = "fuit-homo-missus-a-deo"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-last-gospel-of-john"], basis = "General Rubrics XIII n. 2 (Bonn PDF 43, printed p. 43*; Tours 1922 PDF 56, printed p. xliv): St John is never left out, unless another Gospel is read in his place. The table [ordinary_usage.last_gospel] names the cases." }]
+
+[[sections.element_conditions]]
+element = "in-mundo-erat"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-last-gospel-of-john"], basis = "General Rubrics XIII n. 2 (Bonn PDF 43, printed p. 43*; Tours 1922 PDF 56, printed p. xliv): St John is never left out, unless another Gospel is read in his place. The table [ordinary_usage.last_gospel] names the cases." }]
+
+[[sections.element_conditions]]
+element = "deo-gratias"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-last-gospel-of-john"], basis = "General Rubrics XIII n. 2 (Bonn PDF 43, printed p. 43*; Tours 1922 PDF 56, printed p. xliv): St John is never left out, unless another Gospel is read in his place. The table [ordinary_usage.last_gospel] names the cases." }]
+
+[[sections.inserted]]
+key = "dominus-vobiscum-defunctorum"
+before = "rubrica-in-missis-defunctorum"
+text_of = "dominus-vobiscum-ite-missa-est"
+through = { en = "R. And with thy spirit.", la = "R. Et cum spiritu tuo." }
+kind = "prayer"
+name = "Dominus vobiscum"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-requiem"], basis = "Ordo Missae: the greeting stands before each of the three endings (Bonn PDF 449, printed p. 345; Tours 1922 PDF 466, printed p. 352). All Souls says so again (Bonn PDF 941; Tours PDF 1005)." }]
+note = "Only the two turns of the greeting recur here. The words for the Dead follow in their own element."
 
 [[sections.turn_partitions]]
 element = "deo-gratias"
@@ -3785,6 +4014,9 @@ turns_basis = "Each declared Spanish row translates the corresponding identified
 "canon/per-omnia-saecula" = { element = "pre-1955-canon-per-omnia-saecula", basis_sha256 = "35c44a9862d422f8bc3475c57aa3f60a1603b2f80b793ddae1086d1e2bb0643f", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "communio/per-omnia-saecula-post-libera-nos" = { element = "pre-1955-canon-per-omnia-saecula", basis_sha256 = "0ebfc15f5fd9e2f2134754a03c45abec57c1bc9abacd455093250108ff96af5b", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "communio/pater-noster" = { element = "pre-1955-communio-pater-noster", basis_sha256 = "245461313ccd2307468f129bda2ed9276779b0563913a240535607eb349dd91d", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/iube-domine-benedicere" = { element = "oblatio-iube-domine-benedicere", basis_sha256 = "c2855a4d8f1f682663d85edf04ff42c49be6891c4aac2c58b43e10c49682cb22", reading_note = "Traducción de estudio de Triptych del latín de Lasance (1945). Sin aprobación litúrgica." }
+"communio/agnus-dei-defunctorum" = { element = "communio-agnus-dei-defunctorum", basis_sha256 = "b9fdd6b35b8e87cd52828fa188566bcfca77edbd26efd51b299558d6e8ed83b5", reading_note = "Traducción de estudio de Triptych del latín de Lasance (1945). Sin aprobación litúrgica.", turns = [{ seq = [158, 159, 160], key = "priest", speaker = "priest" }] }
+"conclusio/dominus-vobiscum-defunctorum" = { element = "conclusio-dominus-vobiscum-defunctorum", basis_sha256 = "05fc32f4fa03f385c772e2851b58a0b1bca6f336ec474b5eb71e9dad3a65d5bf", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", through = "R. Y con tu espíritu." }
 "communio/agnus-dei" = { element = "communio-agnus-dei", basis_sha256 = "8b89b1b0788d58e8e8223bce4113ce19c36e882e454e36a10ab35e703fd0aba6", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [154, 155, 156], key = "priest-1", speaker = "priest" }] }
 "conclusio/dominus-vobiscum-ante-postcommunionem" = { element = "pre-1955-conclusio-dominus-vobiscum-ante-postcommunionem", basis_sha256 = "9d58d7d613a0b1cf49dfc5f898a3f7bd46812eae7e97903b88241b7dc7acddfe", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "conclusio/requiescant-in-pace" = { element = "pre-1955-conclusio-requiescant-in-pace", basis_sha256 = "e35dd06a5862a52bf588fc3470d615ad562f55453a55275643ea7a418810ee96", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
@@ -3815,14 +4047,18 @@ artifacts = ["artifact.remigio-vilarino.devocionario-completo.1923-bilbao-quinta
 [undated]
 extent = "The whole Order of Mass"
 limits = [
-  "Holy Thursday’s own Communicantes and Hanc igitur.",
-  "When other parts are changed or left out, as in Masses of the Dead. The records of this edition do not say yet, except where a part is marked.",
+  "Holy Thursday’s own Communicantes and Hanc igitur, and the other changes in the Masses of Holy Thursday and Holy Saturday.",
+  "The Gospel that some Masses have at the end instead of St John’s.",
 ]
 
 [[undated.rules]]
+predicate = "pre-1955-psalm-42"
+text = "The psalm is left out in Masses of the Dead, and in the season’s own Masses from Passion Sunday to Holy Thursday. The verse before it is then said once."
+
+[[undated.rules]]
 elements = ["praeparatio/gloria-in-excelsis-heading", "praeparatio/gloria-in-excelsis"]
-text = "Left out in the season’s own Masses in Advent and from Septuagesima to Wednesday of Holy Week, on the September Ember days and on several vigils. The records of this edition do not yet cover every other Mass."
-basis = "[formulary_ordinary]: the rubrics before the First Sunday of Advent (Bonn PDF 105) and Septuagesima (PDF 174), General Rubrics VIII n. 3 (PDF 40), and the vigils’ own rubrics."
+text = "Left out in Masses of the Dead, in the season’s own Masses in Advent and from Septuagesima to Wednesday of Holy Week, on the September Ember days and on several vigils. The records of this edition do not yet cover every other Mass."
+basis = "[formulary_ordinary]: the rubrics before the First Sunday of Advent (Bonn PDF 105) and Septuagesima (PDF 174), General Rubrics VIII n. 3 (PDF 40), and the vigils’ own rubrics; [ordinary_usage.requiem]."
 
 [[undated.rules]]
 predicate = "a-cunctis-season"
@@ -3834,32 +4070,36 @@ text = "In Eastertide after Low Sunday, when the rank of the day allows it. The 
 
 [[undated.rules]]
 elements = ["oblatio/credo-heading", "oblatio/rubrica-credo", "oblatio/credo-in-unum-deum", "oblatio/et-in-unum-dominum", "oblatio/et-in-spiritum-sanctum"]
-text = "Not said in every Mass. The records of this edition do not give a general rule yet."
-basis = "[formulary_ordinary] and [nativity_vigil_ordinary]: some Masses appoint the Creed and others omit it."
+text = "Not said in every Mass, and never in Masses of the Dead. The records of this edition do not give a general rule yet."
+basis = "[formulary_ordinary] and [nativity_vigil_ordinary]: some Masses appoint the Creed and others omit it; [ordinary_usage.requiem]."
+
+[[undated.rules]]
+predicate = "pre-1955-lavabo-doxology"
+text = "Left out in Masses of the Dead, and in the season’s own Masses from Passion Sunday to Holy Thursday."
 
 [[undated.rules]]
 elements = ["praefatio/sanctus-post-praefationem"]
 text = "After each of these Prefaces."
 
 [[undated.rules]]
-elements = ["communio/rubrica-agnus-dei-in-missis-defunctorum", "communio/rubrica-oratio-omittenda"]
-text = "Only in Masses of the Dead."
-basis = "The 1861 book's own rubric: \"In Masses for the DEAD he says twice, Give them rest; and lastly, Give them eternal rest. The following Prayer is then also omitted.\""
+predicate = "pre-1955-outside-requiem"
+text = "Left out in Masses of the Dead."
 
 [[undated.rules]]
-elements = ["communio/domine-jesu-christe-qui-dixisti"]
-text = "Left out in Masses of the Dead."
-basis = "The 1861 book's own rubric before it, for Masses of the Dead: \"The following Prayer is then also omitted.\""
+predicate = "pre-1955-agnus-dei"
+text = "Masses of the Dead have the words below instead. Left out on Holy Saturday."
+
+[[undated.rules]]
+predicate = "pre-1955-requiem"
+text = "Only in Masses of the Dead."
 
 [[undated.rules]]
 elements = ["conclusio/dominus-vobiscum-ite-missa-est"]
 text = "One of the two endings is said: “Go, you are dismissed” when the Gloria is said, otherwise “let us bless the Lord”, with some exceptions. Masses of the Dead end with the words below instead."
-basis = "General Rubrics XIII (Bonn PDF 43), as recorded above [formulary_ordinary]; and the 1861 book's rubric \"In Masses for the Dead\" over Requiescant in pace."
 
 [[undated.rules]]
-elements = ["conclusio/rubrica-in-missis-defunctorum", "conclusio/requiescant-in-pace"]
-text = "Only in Masses of the Dead."
-basis = "The 1861 book's own rubric over these words: \"In Masses for the Dead.\""
+predicate = "pre-1955-last-gospel-of-john"
+text = "Another Gospel is read here at the third Mass of Christmas, on Trinity Sunday, on the feast of Christ the King and at private Masses on Palm Sunday. So too when a Mass commemorates a Sunday, a vigil or a weekday with a Gospel of its own, as in Lent."
 
 # Each option in the words of the 1861 book's heading over that Preface, or of
 # its dated span; an option with neither says only that the Mass appoints it.

@@ -1,0 +1,149 @@
+'use strict';
+// What the older Missal leaves out of the Order of Mass, and when.
+// Arguments: a folder with structure/ordinary, then one with structure/calendar
+// and structure/rubrics (both may be the same).
+
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const zlib = require('node:zlib');
+const seating = require('../../src/web/browser/liturgy/ordinary-seating.js');
+const adapters = require('../../src/web/browser/liturgy/reader-state-adapters.js');
+const model = require('../../src/web/browser/liturgy/assembly-model.js');
+const state = require('../../src/web/browser/liturgy/reader-state.js');
+const edition = 'roman-pre-1955';
+const load = (root, name) => {
+  let file = path.resolve(root, 'structure', name);
+  if (!fs.existsSync(file) && fs.existsSync(file + '.gz')) file += '.gz';
+  let raw = fs.readFileSync(file);
+  if (raw[0] === 0x1f && raw[1] === 0x8b) raw = zlib.gunzipSync(raw);
+  return JSON.parse(raw.toString('utf8'));
+};
+const [built, days] = process.argv.slice(2);
+const ordinary = load(built, 'ordinary/' + edition + '.json');
+
+const PSALM = ['psalmus-xlii-heading', 'judica-me-deus', 'emitte-lucem-tuam', 'confitebor-tibi-in-cithara',
+  'gloria-patri', 'introibo-ad-altare-dei-repetitio'].map(key => 'praeparatio/' + key);
+const FOOT = ['introibo-ad-altare-dei', 'adjutorium-nostrum', 'confiteor-sacerdotis',
+  'confiteor-ministrorum', 'deus-tu-conversus'].map(key => 'praeparatio/' + key);
+const GOSPEL = ['oblatio/iube-domine-benedicere', 'oblatio/dominus-sit-in-corde-meo', 'oblatio/per-evangelica-dicta'];
+const LAVABO = ['oblatio/gloria-patri'];
+const AGNUS = ['communio/rubrica-agnus-dei', 'communio/agnus-dei'];
+const AGNUS_DEAD = ['communio/rubrica-agnus-dei-in-missis-defunctorum', 'communio/agnus-dei-defunctorum'];
+const PEACE = ['communio/domine-jesu-christe-qui-dixisti'];
+const ITE = ['conclusio/dominus-vobiscum-ite-missa-est'];
+const REQUIESCANT = ['conclusio/dominus-vobiscum-defunctorum', 'conclusio/rubrica-in-missis-defunctorum',
+  'conclusio/requiescant-in-pace'];
+const BLESSING = ['conclusio/rubrica-benedictio', 'conclusio/benedicat-vos-omnipotens-deus'];
+const JOHN = ['initium-sancti-evangelii', 'in-principio-erat-verbum', 'fuit-homo-missus-a-deo',
+  'in-mundo-erat', 'deo-gratias'].map(key => 'conclusio/' + key);
+const HYMNS = ['praeparatio/gloria-in-excelsis', 'oblatio/credo-in-unum-deum'];
+
+function resolve(mass, formId, dated) {
+  return seating.resolveElements(ordinary, {}, {
+    'proper-rite-context': {calendar: edition, mass, formId: formId || 'main', properRows: []},
+    'appointment-context': dated || {}
+  });
+}
+function check(mass, formId, present, absent, open, dated) {
+  const result = resolve(mass, formId, dated);
+  const shown = new Set(result.shown.map(row => row.element.key));
+  const unresolved = new Set(result.unresolved.map(row => row.element));
+  const label = mass + '/' + (formId || 'main') + ' ';
+  for (const key of present) assert(shown.has(key), label + 'lacks ' + key);
+  for (const key of absent.concat(open || [])) assert(!shown.has(key), label + 'shows ' + key);
+  for (const key of absent) assert(!unresolved.has(key), label + 'leaves open ' + key);
+  for (const key of open || []) assert(unresolved.has(key), label + 'is silent about ' + key);
+}
+const dated = (date, easter, office) => ({date, anchors: {easter}, appointments: {},
+  office: {settled: true, standing: 'said', commemorated: [], ...office}});
+
+// An ordinary Sunday has every part, and nothing of the Masses of the Dead.
+check('pentecost-10', null, [...PSALM, ...FOOT, ...GOSPEL, ...LAVABO, ...AGNUS, ...PEACE, ...ITE, ...BLESSING, ...JOHN],
+  [...AGNUS_DEAD, ...REQUIESCANT]);
+
+// Psalm 42 and the Gloria Patri at the Lavabo: left out in the season's own
+// Masses from Passion Sunday to Holy Thursday, said on a feast in those weeks.
+for (const mass of ['passion-sunday', 'passion-friday', 'palm-sunday', 'holy-wednesday', 'mass-of-the-lords-supper']) {
+  check(mass, null, [...FOOT, ...AGNUS, ...PEACE, ...ITE, ...BLESSING], [...PSALM, ...LAVABO]);
+}
+for (const mass of ['lent-4', 'comm-septem-dolorum-beatae-mariae-virginis', 'easter-vigil']) {
+  check(mass, null, [...PSALM, ...FOOT, ...LAVABO], []);
+}
+
+// The prayers at the foot after a blessing or a procession are said.
+for (const mass of ['purificatione-beatae-mariae-virginis', 'ash-wednesday', 'palm-sunday', 'rogation-mass',
+  'easter-vigil', 'vigil-of-pentecost']) check(mass, null, [...FOOT, ...BLESSING], []);
+
+// Holy Saturday has no Agnus Dei, but keeps the prayer for peace.
+check('easter-vigil', null, [...PEACE, ...BLESSING, ...JOHN], [...AGNUS, ...AGNUS_DEAD]);
+
+// Masses of the Dead.
+for (const form of ['first', 'second', 'third']) {
+  check('commemoratione-omnium-fidelium-defunctorum', form,
+    [...FOOT, 'oblatio/munda-cor-meum', ...AGNUS_DEAD, 'communio/rubrica-oratio-omittenda', ...REQUIESCANT, ...JOHN],
+    [...PSALM, ...HYMNS, ...GOSPEL, ...LAVABO, ...AGNUS, ...PEACE, ...ITE, ...BLESSING]);
+}
+const requiem = resolve('commemoratione-omnium-fidelium-defunctorum', 'first').shown.map(row => row.element);
+const latin = key => requiem.find(row => row.key === key).translations.find(row => row.lang === 'la').text;
+assert.equal(latin('communio/agnus-dei-defunctorum'), ['réquiem.', 'réquiem.', 'réquiem sempitérnam.']
+  .map(end => 'Agnus Dei, qui tollis peccáta mundi: dona eis ' + end).join('\n'));
+assert.equal(latin('conclusio/dominus-vobiscum-defunctorum'), 'Dominus vobiscum.\nR. Et cum spiritu tuo.');
+
+// The last Gospel. Where another is read the place is open, never silently bare.
+check('nativitate-domini-octave', 'night', JOHN, []);
+check('nativitate-domini-octave', 'dawn', JOHN, []);
+check('nativitate-domini-octave', 'day', [], [], JOHN);
+for (const mass of ['trinity', 'christ-the-king', 'palm-sunday']) check(mass, null, BLESSING, [], JOHN);
+const feria = dated('2027-03-19', '2027-03-28', {commemorated: [{key: 'passion-friday', nature: 'feria'}]});
+check('s-ioseph-sponsi-beatae-mariae-virginis', null, [...PSALM, ...LAVABO], [], JOHN, feria);
+for (const nature of ['sunday', 'vigil']) {
+  check('assumptione-beatae-mariae-virginis', null, [], [], JOHN,
+    dated('2027-08-15', '2027-03-28', {commemorated: [{key: 'x', nature}]}));
+}
+check('assumptione-beatae-mariae-virginis', null, JOHN, [], [],
+  dated('2027-08-16', '2027-03-28', {commemorated: [{key: 'x', nature: 'feast'}]}));
+check('commemoratione-omnium-fidelium-defunctorum', 'first', JOHN, [], [],
+  dated('2027-11-02', '2027-03-28', {commemorated: [{key: 'x', nature: 'sunday'}]}));
+// The vigil of Christmas on the Fourth Sunday of Advent, and the Holy Family.
+for (const mass of ['vigil-nativity-lord', 'holy-family']) {
+  check(mass, null, JOHN, [], [], dated('2028-12-24', '2028-04-16', {commemorated: [{key: 'advent-4', nature: 'sunday'}]}));
+}
+// Rogation Monday: only the Rogation Mass itself keeps St John.
+check('invention-holy-cross', null, [], [], JOHN, dated('2027-05-03', '2027-03-28'));
+check('invention-holy-cross', null, JOHN, [], [], dated('2027-05-04', '2027-03-28'));
+check('rogation-mass', null, JOHN, [], [], dated('2027-05-03', '2027-03-28', {standing: 'additional'}));
+// A day that is not settled decides nothing about it.
+check('pentecost-10', null, [], [], JOHN, dated('2027-07-25', '2027-03-28', {settled: false}));
+
+// These rules never act on another edition's file or Mass.
+const foreign = seating.resolveElements(ordinary, {}, {'proper-rite-context':
+  {calendar: 'roman-1962', mass: 'pentecost-10', formId: 'main', properRows: []}});
+assert(!foreign.shown.some(row => row.element.key === 'conclusio/requiescant-in-pace'));
+assert(!JSON.stringify(load(built, 'ordinary/roman-1962.json')).includes('pre-1955-'));
+
+// The same through the day reader: a feria commemorated on St Joseph's feast,
+// Rogation Monday, Passion Sunday and All Souls.
+if (days) {
+  const structure = load(days, 'propers/' + edition + '.json');
+  const rubrics = load(days, 'rubrics/' + edition + '.json');
+  const day = (date, key) => {
+    const derived = model.derive({date, year: load(days, 'calendar/' + edition + '/' + date.slice(0, 4) + '.json'), rubrics});
+    const request = {
+      schema: state.STATE_SCHEMA, entrance: 'day', edition: {id: edition}, calendar: {id: edition},
+      civilDate: date, requestedMode: 'missal', selectedReadableFormulary: {id: key},
+      bible: {id: 'douay-rheims', numbering: 'vulgate'}, languages: {orations: 'en', ordinary: 'en'},
+      options: {ordinary: true, legitimate: {}}, apparatus: {why: false, rubrics: true},
+      coverage: [], unresolvedChoices: [], sourceHooks: []
+    };
+    const ids = new Set(adapters.adaptDay({request, derived, structure, rubrics, ordinary}).events.map(event => event.id));
+    return element => ids.has('ordinary-element/' + element);
+  };
+  const john = 'conclusio/in-principio-erat-verbum';
+  const passion = day('2027-03-14', 'passion-sunday');
+  assert(!passion('praeparatio/judica-me-deus') && !passion('oblatio/gloria-patri') && passion(john));
+  const joseph = day('2027-03-19', 's-ioseph-sponsi-beatae-mariae-virginis');
+  assert(joseph('praeparatio/judica-me-deus') && joseph('oblatio/gloria-patri') && !joseph(john));
+  assert(!day('2027-05-03', 'invention-holy-cross')(john));
+  assert(day('2027-05-03', 'rogation-mass')(john));
+}

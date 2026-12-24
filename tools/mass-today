@@ -2459,7 +2459,14 @@ def ordinary_predicate_context_for(day: dict, mass: dict, date: str) -> dict:
     if isinstance(branch, dict) and isinstance(readable, dict):
         office = {"settled": branch.get("settled"), "winner": winner,
                   "formulary": readable.get("key"), "standing": readable.get("state"),
-                  "weekday": day.get("weekday")}
+                  "weekday": day.get("weekday"),
+                  # The days commemorated that have a Mass of their own.
+                  "commemorated": [
+                      {"key": one["key"], "nature": one.get("nature")}
+                      for one in branch.get("candidates") or []
+                      if one.get("key") and any(
+                          lost.get("id") == one.get("id") and lost.get("disposition") == "commemorated"
+                          for lost in branch.get("losers") or [])]}
     return {
         "office": office,
         "settled": branch.get("settled") if isinstance(branch, dict) else False,

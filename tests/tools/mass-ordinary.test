@@ -308,7 +308,9 @@ for path in files:
         # No 1920 exclusion is inferred from notes that speak only about 1962.
         # 2026-12-23: seven rows that only point to pages of the 1861 book are
         # excluded, and five rubrics that only the Missal prints are shown (208).
-        assert len(elements) == 208, len(elements)
+        # Three texts of its own rubrics follow: Jube Domine benedicere, and the
+        # Agnus Dei and the greeting of Masses of the Dead (211).
+        assert len(elements) == 211, len(elements)
         assert [one["key"] for one in payload["exclusions"]] == [
             "conclusio/rubrica-communio", "oblatio/nota-incarnationis",
             "oblatio/rubrica-evangelium-proprium", "oblatio/rubrica-offertorium",
@@ -755,7 +757,7 @@ coverage = {
 structures = pathlib.Path(sys.argv[2])
 old = coverage["roman-1962"]
 pre = coverage["roman-pre-1955"]
-# Counts as in the structure pins above (202 and 208 elements).
+# Counts as in the structure pins above (202 and 211 elements).
 expected = {
     "conclusio/et-famulos",
     "conclusio/oratio-et-famulos-heading",
@@ -790,7 +792,7 @@ assert languages["en"] == {
 assert languages["la"] == {
     "lang": "la", "elements": 202, "held": 193, "missing": 9, "absent": 9,
 }, languages
-assert pre["elements"] == 208 and len(pre["exclusions"]) == 7, pre
+assert pre["elements"] == 211 and len(pre["exclusions"]) == 7, pre
 assert coverage["postconciliar"]["exclusions"] == [], coverage["postconciliar"]
 PY
 
@@ -847,7 +849,7 @@ esac
 # through to the English one, which reported the postconciliar Latin restricted:
 # a real reason, for the other text. Since the 1861 printing's
 # facing column was transcribed. As of 2026-12-23 the pre-1955 projection
-# carries Latin for 195 of 208 elements and the 1962 projection for 193 of 202.
+# carries Latin for 198 of 211 elements and the 1962 projection for 193 of 202.
 # The nine left in 1962 are six rows of the lay book's own apparatus and three
 # typed appointment absences.
 latin="$(run_tool show --calendar roman-1962 --lang la)"

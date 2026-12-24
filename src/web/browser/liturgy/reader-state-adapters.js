@@ -2534,6 +2534,16 @@
     return branch && branch.season !== undefined ? branch.season : derived && derived.season;
   }
 
+  /** The days commemorated today that have a Mass of their own, with their kind. */
+  function commemoratedDays(branch) {
+    const ids = (branch.losers || []).filter(function (one) {
+      return one.disposition === 'commemorated';
+    }).map(function (one) { return one.id; });
+    return (branch.candidates || []).filter(function (one) {
+      return one.key && ids.includes(one.id);
+    }).map(function (one) { return {key: one.key, nature: one.nature}; });
+  }
+
   function branchWeek(branch, derived) {
     return branch && branch.week !== undefined ? branch.week : derived && derived.week;
   }
@@ -2627,7 +2637,8 @@
           settled: branch.settled, weekday: derived.weekday,
           season: branchSeason(branch, derived), nature: branch.winner && branch.winner.nature,
           date: derived.date,
-          office: {settled: branch.settled, winner: branch.winner, formulary: readable.key, standing: readable.state, weekday: derived.weekday},
+          office: {settled: branch.settled, winner: branch.winner, formulary: readable.key, standing: readable.state, weekday: derived.weekday,
+            commemorated: commemoratedDays(branch)},
           anchors: derived.liturgicalYear && derived.liturgicalYear.anchors || null,
           appointments: formularyAppointments(mass, formSelection.form, branch.winner)
         }), {date: derived.date, season: branchSeason(branch, derived), formId: formSelection.id || 'main', conditionFacts: input.conditionFacts, usageContext: {
@@ -3792,7 +3803,8 @@
           season: branchSeason(branch, input.derived),
           nature: branch.winner && branch.winner.nature,
           date: input.derived.date,
-          office: {settled: branch.settled, winner: branch.winner, formulary: readable.key, standing: readable.state, weekday: input.derived.weekday},
+          office: {settled: branch.settled, winner: branch.winner, formulary: readable.key, standing: readable.state, weekday: input.derived.weekday,
+            commemorated: commemoratedDays(branch)},
           anchors: input.derived.liturgicalYear &&
             input.derived.liturgicalYear.anchors || null,
           appointments: formularyAppointments(
