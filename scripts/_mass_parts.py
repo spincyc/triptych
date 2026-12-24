@@ -791,7 +791,10 @@ def in_groups(data: Mapping[str, object], uses: list[dict]) -> list[dict]:
 
 def stories(data: Mapping[str, object], uses: Iterable[Mapping[str, object]]) -> list[dict]:
     """One thread through the years. A step names a row of the page and is told in that row's own words."""
-    rows, held = {}, {}
+    rows, held, uses = {}, {}, list(uses)
+    # Steps stand by year, and so do the stories themselves.
+    years_ = {f"{use['id']}/{event['id']}": int((event.get("date") or "9999").split("-")[0]) for use in uses for event in use["events"]}
+    began = lambda step: years_[f"{step['use']}/{step['at'].rsplit('.', 1)[0]}"]
     for use in uses:
         names = {part["id"]: part["name"] for part in use["parts"]}
         for event in use["events"]:
@@ -811,13 +814,14 @@ def stories(data: Mapping[str, object], uses: Iterable[Mapping[str, object]]) ->
             if len(found) != 1 or not found[0].get("says"):
                 raise MassPartsError(f"story {story['id']!r}: {step['at']}: {len(found)} rows, one with a sentence is needed")
             steps.append(found[0])
+        steps.sort(key=began)
         held[story["id"]] = {**{key: story[key] for key in ("id", "title", "one_sentence", "certainty")}, "steps": steps}
         # It is listed under the theme most of its steps belong to, unless it names another.
         of = [theme_of(data, step["at"].split("/")[0], step["at"].rsplit(".", 1)[1]) for step in story["steps"]]
         held[story["id"]]["theme"] = story.get("theme") or max(of, key=of.count)
         if held[story["id"]]["theme"] not in {theme["id"] for theme in data.get("themes", [])} and data.get("themes"):
             raise MassPartsError(f"story {story['id']!r}: no theme {held[story['id']]['theme']!r}")
-    return list(held.values())
+    return sorted(held.values(), key=lambda story: began(story["steps"][0]))
 
 
 def theme_of(data: Mapping[str, object], use: str, part: str) -> str:

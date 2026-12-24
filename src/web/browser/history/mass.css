@@ -185,6 +185,8 @@
 .mass-walk { display: grid; grid-template-columns: minmax(14rem, 22rem) minmax(0, 1fr); gap: 1.5rem; margin: 1rem 0; align-items: start; }
 .mass[data-width=phone] .mass-walk { grid-template-columns: 1fr; }
 .mass-onpage { display: flex; flex-wrap: wrap; gap: 0 1.4rem; border-bottom: 1px solid var(--rule); padding-bottom: .3rem; }
+.mass-centuries { gap: 0 .9rem; max-width: 46rem; }
+.mass-centuries > span { font: 700 .9375rem/2 var(--sans); color: var(--ink-soft); }
 .mass h3.mass-under { margin: 1rem 0 0; font: 700 .9375rem/1.3 var(--sans); color: var(--ink-soft); }
 .mass-century { border-bottom: 1px solid var(--rule-strong); max-width: 46rem; padding-bottom: .2rem; }
 .mass-century + .mass-thread { margin-top: 0; }

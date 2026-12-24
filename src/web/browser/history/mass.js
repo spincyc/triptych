@@ -343,6 +343,8 @@ window.MassPages = (function () {
       focus = null;
     }
   }
+  /** To a heading further down the same page, for the eye and for the keyboard. */
+  function reach(title) { title.scrollIntoView({ block: 'start' }); title.focus({ preventScroll: true }); }
   /** Opening something adds a Back step; typing and switches do not. */
   function go(state, step) {
     if (step) T.writeHash(pairsOf(page, state)); else T.replaceHash(pairsOf(page, state));
@@ -530,7 +532,9 @@ window.MassPages = (function () {
       const dot = chosen.indexOf('.'), openId = chosen.slice(0, dot), openPart = chosen.slice(dot + 1);
       const opened = rows.find(function (event) { return event.id === openId; });
       const ends_ = use.events.filter(function (event) { return event.date; });
-      heading('How the Mass changed', 'Each mark is a change recorded in ' + use.called + ' between ' + bare(ends_[0]) + ' and ' + bare(ends_[ends_.length - 1]) +
+      // Whose Mass this is comes first: a name such as “Canons and knights” does not say it.
+      heading('How the Mass changed' + (use.id === index.default_use ? '' : ': ' + use.title), (use.about ? use.about + ' ' : '') +
+        'Each mark is a change recorded between ' + bare(ends_[0]) + ' and ' + bare(ends_[ends_.length - 1]) +
         (width === 'phone' ? '. Tap one to see what it was.' : '. Read across for one reform, down for one part.'));
 
       const used = new Set(use.events.flatMap(function (event) { return event.changes.map(function (one) { return one.state; }); }));
@@ -1137,7 +1141,7 @@ window.MassPages = (function () {
       ].filter(function (one) { return one[1].length; }).map(function (one) { return { rows: one[1], title: E('h2', { tabindex: '-1' }, one[0]), name: one[0], body: one[2] }; });
       put([lost ? notHere(lost) : null,
         E('nav', { class: 'mass-onpage', 'aria-label': 'On this page' }, sections.map(function (one) {
-          return button(one.name + ' (' + one.rows.length + ')', function () { one.title.scrollIntoView({ block: 'start' }); one.title.focus({ preventScroll: true }); });
+          return button(one.name + ' (' + one.rows.length + ')', function () { reach(one.title); });
         })),
         sections.map(function (one) { return [one.title, one.body()]; }),
         E('p', { class: 'mass-note' }, 'Two books that share words need not have copied one another. Only “adopted” and “received” claim that a prayer passed from one to the other, and an arrow is drawn only then.')]);
@@ -1163,7 +1167,7 @@ window.MassPages = (function () {
       const lists = [];
       rows.forEach(function (row) {
         const year = yearOf(row), name = year === null ? 'Date not known' : ordinal(Math.floor((year - 1) / 100) + 1) + ' century';
-        if (!lists.length || lists[lists.length - 1].name !== name) lists.push({ name: name, rows: [] });
+        if (!lists.length || lists[lists.length - 1].name !== name) lists.push({ name: name, rows: [], title: E('h2', { class: 'mass-century', tabindex: '-1' }, name) });
         lists[lists.length - 1].rows.push(row);
       });
       put([back(), E('div', { class: 'mass-tools' },
@@ -1178,8 +1182,11 @@ window.MassPages = (function () {
       stories.length ? [E('h2', {}, 'Stories'), E('ul', { class: 'mass-lines' }, stories.map(storyLine))] : null,
       rows.length ? E('p', { class: 'mass-count' }, count(rows.length, 'change') + (rows.length === held.rows.length ? '' : ' of ' + held.rows.length) + ', oldest first') :
         E('p', { class: 'mass-head' }, 'We have recorded no change here for that choice.'),
+      lists.length < 4 ? null : E('nav', { class: 'mass-onpage mass-centuries', 'aria-label': 'Go to a century' }, E('span', {}, 'Century'), lists.map(function (list) {
+        return button(list.name.replace(' century', '').replace('Date not known', 'no date'), function () { reach(list.title); }, { 'aria-label': list.name + ', ' + count(list.rows.length, 'change') });
+      })),
       lists.map(function (list) {
-        return [E('h2', { class: 'mass-century' }, list.name), E('ol', { class: 'mass-thread' }, list.rows.map(function (row) {
+        return [list.title, E('ol', { class: 'mass-thread' }, list.rows.map(function (row) {
           return E('li', { class: 'is-' + row.state }, E('b', { class: 'mass-when' }, upper(shortWhen(row.when))), mark(row.state),
             E('div', {}, E('p', { class: 'mass-kind' }, E('b', {}, row.seats.map(function (seat) { return uses.get(seat[0]).title; }).join(', ')),
               E('span', {}, label.get(row.state))),

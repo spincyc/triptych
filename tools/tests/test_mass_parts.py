@@ -310,7 +310,8 @@ class Threads(unittest.TestCase):
                 "themes": self.THEMES}
 
     def test_a_story_takes_the_sentence_and_the_theme_of_its_rows(self):
-        made, = parts.stories(self.story({"at": "east/512.creed"}, {"at": "west/589.creed"}, {"at": "west/1014.canon"}), self.uses)
+        # The steps are given out of order and told by year.
+        made, = parts.stories(self.story({"at": "west/1014.canon"}, {"at": "east/512.creed"}, {"at": "west/589.creed"}), self.uses)
         self.assertEqual([step["says"] for step in made["steps"]], ["The Creed is said.", "The people say it.", "It is said aloud."])
         self.assertEqual(made["theme"], "creed")
         made, = parts.stories(self.story({"at": "east/512.creed"}, theme="prayer"), self.uses)
