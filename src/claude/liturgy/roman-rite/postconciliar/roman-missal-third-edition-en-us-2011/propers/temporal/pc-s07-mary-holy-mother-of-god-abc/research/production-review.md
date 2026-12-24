@@ -302,14 +302,17 @@ over the files concerned. They are for a later revision.
   God", until now `Planned`, links the three readers for Years A, B and C, and the page has
   one `claude:` marker for the leaf. No other cell, row or marker changed, and no PDF is
   linked.
+- In the Spanish catalog, `es/library/novus-ordo-liturgy.md`, the Claude cell of the row
+  "Santa María, Madre de Dios", until now only `Previsto`, also links the English study
+  beside that planned tag. No Spanish edition exists, and no marker was added there.
 
 ### Checks
 
 - `_proper_study.py check`, publication phase, with the options of the publication gate;
   `document-library check` for the leaf; `web-edition check --leaf` (three readers, every
   fidelity audit); `check-web-edition` for the leaf: all passed.
-- `public-alpha check` for the leaf gave no verdict at this stage, because the browser data it
-  reads had not finished building. The publication gate of the run repeats it.
+- `public-alpha check` for the leaf: passed. It first failed because the Spanish catalog's cell
+  did not link the English edition; it passed after that cell was corrected.
 - Owed to the push that publishes this guide: `make check-sources`, `tools/browser-products
   record` and `check`, the inventory refreshes, and the deployment gates.
 - No native print, public site or test suite was run.
