@@ -2881,7 +2881,9 @@
     const additions = selection.prayers.map(function (prayer) {
       const slot = seats[prayer.role].split('/').pop();
       return {id: ['january-prayer', 'postconciliar', selection.weekday, selection.phase, slot].join('/'),
-        kind: 'january-prayer', editionSlotLabel: prayer.role, prayer: prayer, januarySource: source};
+        kind: 'january-prayer', editionSlotLabel: prayer.role, prayer: prayer, januarySource: source,
+        // The frame leaves out the empty place that a seated prayer fills.
+        seat: {id: slot, anchor: seats[prayer.role], where: 'after', placement: 'seated'}};
     });
     if (events.some(event => event.kind === 'ordinary-element')) {
       const anchors = new Map(additions.map(event => ['ordinary-element/' + seats[event.editionSlotLabel], event]));
