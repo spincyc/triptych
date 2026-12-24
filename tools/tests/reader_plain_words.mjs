@@ -67,6 +67,10 @@ for (const calendar of ['roman-1962', 'roman-pre-1955', 'postconciliar']) {
 const [maternity] = whyOn('roman-1962', '2026-10-11');
 assert.match(maternity, /Twentieth Sunday after Pentecost has this day\. Its rank: second-class Sunday\./);
 assert.match(maternity, /Maternitatis .*falls on the same day, but ranks lower, and is commemorated\. Its prayers follow those of the Mass\./);
+// A table of ranks that names several kinds of day does not leave the reader to guess.
+assert.match(whyOn('postconciliar', '2026-05-14').join(' '), /The Ascension of the Lord has this day\. Its rank: solemnity\./);
+assert.match(whyOn('postconciliar', '2026-02-18').join(' '), /Its rank: day that ranks above every feast\./);
+assert.match(whyOn('roman-1962', '2026-04-06').join(' '), /Its rank: first-class day within an octave\./);
 // A rubric of 1960 is never given as the rule of an older Missal.
 assert.doesNotMatch(whyOn('roman-pre-1955', '2026-02-16').join(' '), /General Rubrics of the Missal 299/);
 assert.match(whyOn('roman-1962', '2026-02-16').join(' '), /General Rubrics of the Missal 299/);

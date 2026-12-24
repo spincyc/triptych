@@ -373,7 +373,7 @@ class OrdinaryStructure(unittest.TestCase):
         greek = sides["la"]
         self.assertEqual(greek["target_wording"], "word-exact")
         self.assertIn("glj.htm#b41", greek["collation_finding"])
-        self.assertIn("Greek in Latin characters", greek["reading_note"])
+        self.assertIn("Greek in Latin letters", greek["reading_note"])
         self.assertEqual(greek["text"].splitlines(), ["Kyrie eleison."] * 2
                          + ["Christe eleison."] * 2 + ["Kyrie eleison."] * 2)
         for side in (greek, sides["en"], sides["es"]):
@@ -445,8 +445,9 @@ class OrdinaryStructure(unittest.TestCase):
         self.assertIn("P. Amen.", pater["text"])
         self.assertIn("additional priest P. Amen.", pater["note"])
         self.assertIn("source-only", pater["note"])
-        self.assertIn("SOURCE-ONLY DIVISION AND ENDING", pater["reading_note"])
-        self.assertIn("additional priest Amen", pater["reading_note"])
+        self.assertIn("The older book divides the prayer between priest and server and ends it with an Amen.",
+                      pater["reading_note"])
+        self.assertIn("follows without that Amen", pater["reading_note"])
         self.assertNotIn("turns", pater)
         agnus_element = next(row for row in elements(self.files["postconciliar"])
                              if row["key"] == "ritus-communionis/agnus-dei")
@@ -459,7 +460,7 @@ class OrdinaryStructure(unittest.TestCase):
         self.assertEqual(len(agnus["turns"]), 3)
         self.assertTrue(all(row["speaker"] is None and row["dialogue_role"] is None
                             for row in agnus["turns"]))
-        self.assertIn("not approved Missal English", agnus["reading_note"])
+        self.assertIn("not the approved 2011 translation", agnus["reading_note"])
         # Full English never rewrites the literal abbreviated Latin witness.
         old_latin = next(row for row in agnus_element["translations"] if row["lang"] == "la")
         self.assertEqual(old_latin["text"].count("*"), 3)
@@ -825,7 +826,7 @@ class OrdinaryStructure(unittest.TestCase):
         self.assertEqual((apostles["relation"], apostles["collation"]),
                          ("antecedent", "uncollated"))
         self.assertNotIn("turns", apostles)
-        self.assertIn("not approved", apostles["reading_note"])
+        self.assertIn("not the approved 2011 translation", apostles["reading_note"])
         for calendar in ("roman-pre-1955",):
             opaque = next(
                 element for element in elements(self.files[calendar])
@@ -1105,8 +1106,8 @@ class OrdinaryStructure(unittest.TestCase):
                 self.assertIsNone(prayer["absent"]["english"])
                 self.assertNotIn("target_wording", english)
                 if prayer["key"].endswith("communicantes"):
-                    self.assertIn("common form only", english["reading_note"])
-                    self.assertIn("Seasonal proper forms remain unfilled", english["reading_note"])
+                    self.assertIn("of the common form", english["reading_note"])
+                    self.assertIn("The forms proper to great feasts are not here", english["reading_note"])
             else:
                 self.assertEqual((english["relation"], english["collation"]),
                                  ("antecedent", "uncollated"))
@@ -1142,7 +1143,7 @@ class OrdinaryStructure(unittest.TestCase):
         self.assertIn("perferri", supplices["text"])
         self.assertNotIn("praeferri", supplices["text"])
         self.assertNotIn("Per eumdem", supplices["text"])
-        self.assertIn("conclusion is omitted", supplices["reading_note"])
+        self.assertIn("without its conclusion", supplices["reading_note"])
 
     def test_every_language_names_the_side_that_records_its_absence(self) -> None:
         """A language on offer must be able to say why it is empty.
@@ -4528,20 +4529,17 @@ class ReadingContentsPage(unittest.TestCase):
 class ReaderPageScripts(unittest.TestCase):
     """Each entrance loads its own controller after the modules it needs."""
 
-    def test_day_explains_seats_from_seated_proper_events(self) -> None:
+    def test_each_entrance_loads_its_controller_after_its_modules(self) -> None:
         day = DAY_HTML.read_text(encoding="utf-8")
         self.assertNotIn('<script src="day.js"></script>', day)
         self.assertLess(
             day.index('<script src="reader-optional-runtime.js"></script>'),
             day.index('<script src="day-reader.js"></script>'),
         )
-        # Placement reasoning remains owned by the Day controller and comes
-        # only from actual seated Proper events and their source loci.
+        # Where the records seat a text stays in the data; "Why this Mass" does
+        # not recite it (2026-12-24).
         day_controller = (DAY_HTML.parent / "day-reader.js").read_text(encoding="utf-8")
-        start = day_controller.index("function appendOrdinaryReasoning(")
-        reasoning = day_controller[start:day_controller.index("\n  function ", start + 1)]
-        self.assertIn("event.kind === 'proper' && event.seat && event.seat.locus", reasoning)
-        self.assertIn("'Seated here by ' + event.seat.locus", reasoning)
+        self.assertNotIn("seat.locus", day_controller)
 
         formulary = FORMULARY_HTML.read_text(encoding="utf-8")
         scripts = [

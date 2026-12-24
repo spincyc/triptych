@@ -42,25 +42,22 @@ module.exports = function liturgy(realm) {
         ['  function modeLabel(mode) {', pages.FN],
         ['  function materialCoverageMessage(result) {', pages.FN],
         ['  function coverageMessage(result, detail) {', pages.FN],
-        ['  function reasoningParagraph(text, locus) {', pages.FN],
-        ['  function reasoningLatin(text) {', pages.FN],
-        ['  const REASONING_SOURCE_WORDS = Object.freeze({', '\n  });'],
-        ['  const REASONING_ORDINALS = Object.freeze(', pages.LINE],
-        ['  function reasoningOrdinal(position) {', pages.FN],
-        ['  function appendOrationRuleReasoning(item, oration, branch) {', pages.FN],
-        ['  function appendProperReasoning(body, branch, rubrics, structure, result) {', pages.FN],
-        ['  function appendOrdinaryReasoning(body, result, ordinary) {', pages.FN],
-        ['  function reasoningApparatus(branch, rubrics, structure, result, ordinary) {', pages.FN],
-        ['  function branchHeading(branch, ordinal) {', pages.FN],
+        ['  function reasoningParagraph(lead, text, locus) {', pages.FN],
+        ['  function reasoningSentence(text) {', pages.FN],
+        ['  function reasoningRank(day) {', pages.FN],
+        ['  function reasoningWinner(winner, rubrics) {', pages.FN],
+        ['  function reasoningOther(candidate, lost, branch) {', pages.FN],
+        ['  function reasoningOmitted(days) {', pages.FN],
+        ['  function reasoningApparatus(branch, rubrics) {', pages.FN],
         ['  function resultHeading(row, structure) {', pages.FN],
         ['  function locationPrefix(branch, multiple) {', pages.FN],
         ['  function sourceDayChoice(branch, id) {', pages.FN],
         ['  function primaryDayChoice(result, branch) {', pages.FN],
         ['  function nearestProperLocation(location, events) {', pages.FN],
       ], {
-        params: ['T', 'Model', 'runtime'],
-        args: [T, M, runtime],
-        returns: ['longDate', 'todayISO', 'coverageMessage', 'reasoningApparatus', 'branchHeading', 'resultHeading', 'locationPrefix', 'primaryDayChoice', 'nearestProperLocation'],
+        params: ['T', 'Model', 'runtime', 'window'],
+        args: [T, M, runtime, { TriptychSourceChoiceControls: ChoiceControls }],
+        returns: ['longDate', 'todayISO', 'coverageMessage', 'reasoningApparatus', 'resultHeading', 'locationPrefix', 'primaryDayChoice', 'nearestProperLocation'],
       });
     }
     return dayPage;
@@ -883,11 +880,10 @@ module.exports = function liturgy(realm) {
     return formulary && typeof formulary === 'object' ? formulary.id : formulary || null;
   }
 
-  /* The page's branch heading, read back as its two lines. */
-  function headingOf(page, branch, ordinal) {
-    const lines = realm.dom.read(page.branchHeading(branch, ordinal).node)
-      .map((block) => block.runs.map((run) => run.text).join(''));
-    return { label: lines[0] || '', title: lines[1] || '' };
+  /* Where the feast is kept, in the page's words, over the day kept there. */
+  function headingOf(branch) {
+    return { label: ChoiceControls.regionWords(T, branch.option),
+      title: T.titleText(branch.winner && branch.winner.name || 'No Mass is settled here') };
   }
 
   async function day(calendar, iso, options) {
@@ -908,9 +904,9 @@ module.exports = function liturgy(realm) {
     const multiple = named.length > 1;
     const rows = [];
     let applicability = null;
-    for (const [ordinal, branch] of named.entries()) {
+    for (const branch of named) {
       const asked = branchRequest(calendar, iso, state, bible, branch, named);
-      const heading = multiple ? headingOf(page, branch, ordinal) : null;
+      const heading = multiple ? headingOf(branch) : null;
       let adapted;
       try {
         adapted = A.adaptDayReading({ request: asked, derived, structure: owner, rubrics: rubricsOf(calendar), ordinary, nameExecutionUse: options && options.nameExecutionUse || null });
@@ -931,7 +927,7 @@ module.exports = function liturgy(realm) {
         prefix: page.locationPrefix(branch, multiple),
         heading,
         title: adapted.formularyGap && !branch.winner ? adapted.formularyGap.title
-          : page.resultHeading({ branch, result: adapted }, owner),
+          : T.titleText(page.resultHeading({ branch, result: adapted }, owner)),
         branch: branchSummary(branch),
         mass: context,
         // withRecensionNotice, day-reader.js:195-198
@@ -940,7 +936,7 @@ module.exports = function liturgy(realm) {
         // day-reader.js:1712-1716
         unsettled: adapted.resolved && adapted.resolved.standing === 'unresolved'
           ? (branch.unsettled || []).map((one) => [one.what, one.why].filter(Boolean).join(': ')) : [],
-        reasoning: realm.dom.read(page.reasoningApparatus(branch, rubrics, owner, adapted, ordinary)),
+        reasoning: realm.dom.read(page.reasoningApparatus(branch, rubrics)),
       };
       common(row, adapted);
       row.missalWitnessLinks = T.missalWitnessLinks(mass, adapted.resolved && adapted.resolved.form);

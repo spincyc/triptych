@@ -906,8 +906,11 @@
   }
 
   function reasoningRank(day) {
-    const said = String(day.grade || day.basisLabel || '').replace(/^(?:an?|the) /, '');
-    return /^[A-Z][a-z]/.test(said) && day.grade ? said.charAt(0).toLowerCase() + said.slice(1) : said;
+    const label = String(day.basisLabel || '');
+    if (/^Ash Wednesday, /.test(label)) return 'day that ranks above every feast';
+    // A table that names several kinds of day at once does not say which this is.
+    const said = day.grade || / or /.test(label) && window.TriptychSourceChoiceControls.dayRank(day);
+    return said ? said.charAt(0).toLowerCase() + said.slice(1) : label.replace(/^(?:an?|the) /, '');
   }
 
   /** The day's own rank, and the Mass it takes where it has none. */
