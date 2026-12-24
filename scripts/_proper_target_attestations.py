@@ -125,7 +125,7 @@ SPELLINGS = tuple((re.compile(pattern), to) for pattern, to in (
 FORMULA_WORDS = frozenset(
     "per dominum nostrum iesum christum filium tuum qui tecum uiuit uiuis et regnat regnas "
     "r in unitate eiusdem spiritus sancti deus omnia saecula saeculorum amen eundem cum deo "
-    "patre eodem".split())
+    "patre eodem spiritu sancto".split())
 
 
 def words(text: str) -> list[str]:

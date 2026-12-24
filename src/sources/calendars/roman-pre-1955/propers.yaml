@@ -1605,6 +1605,19 @@ recension_coverage:
     witnesses:
     - edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920
     - edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam
+  - id: attested-weekday-votive-masses
+    domains: [propers]
+    grade: page-image-collated
+    record: src/sources/inventories/roman-pre-1955-proper-target-attestations-weekday-votive-masses-v1.toml
+    basis: >-
+      An independent reader read each of the 22 inherited prayers in full on the page
+      images of both printings, from typed texts with five altered words, and reported all
+      five. The collating agent read them on the 1922 images and compared them by script
+      with the typeset text of Bonn. The chants were not compared. Three prayers first
+      published in 1936 are unresolved.
+    witnesses:
+    - edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920
+    - edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam
   - id: bonn-holy-week-scripture
     domains: [propers]
     grade: page-image-collated
@@ -2480,6 +2493,28 @@ attested_appointments:
     preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1097, printed p. [131], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-daily:preface-referral:1"}
   requiem-several-other:
     preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1097, printed p. [131], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-daily:preface-referral:1"}
+  votive-trinity:
+    preface: {option: trinitate, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae votivae, artifact p. 1026, printed p. [60], Praefatio de Ssma Trinitate; expected-target row roman-pre-1955:body:votive-trinity:preface-referral:1"}
+  votive-joseph:
+    preface: {option: sancto-ioseph, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae votivae, artifact p. 1030, printed p. [64], Praefatio de S. Joseph Et te in Veneratione; expected-target row roman-pre-1955:body:votive-joseph:preface-referral:1"}
+  votive-peter-paul:
+    preface: {option: apostolis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae votivae, artifact p. 1032, printed p. [66], Praefatio de Apostolis; expected-target row roman-pre-1955:body:votive-peter-paul:preface-referral:1"}
+  votive-apostles:
+    preface: {option: apostolis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae votivae, artifact p. 1034, printed p. [68], Praefatio de Apostolis; expected-target row roman-pre-1955:body:votive-apostles:preface-referral:1"}
+  votive-apostle:
+    preface: {option: apostolis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae votivae, artifact p. 1034, printed p. [68], Praefatio de Apostolis; expected-target row roman-pre-1955:body:votive-apostles:preface-referral:1"}
+  votive-holy-spirit:
+    preface: {option: spiritu-sancto, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae votivae, artifact p. 1036, printed p. [70], Praefatio de Spiritu Sancto; expected-target row roman-pre-1955:body:votive-holy-spirit:preface-referral:1"}
+  votive-holy-spirit-grace:
+    preface: {option: spiritu-sancto, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae votivae, artifact p. 1036, printed p. [70], Praefatio de Spiritu Sancto; expected-target row roman-pre-1955:body:votive-holy-spirit:preface-referral:1"}
+  votive-eucharist:
+    preface: {option: nativitate, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae votivae, artifact p. 1038, printed p. [72], Praefatio de Nativitate; expected-target row roman-pre-1955:body:votive-eucharist:preface-referral:1"}
+  votive-high-priest:
+    preface: {option: sancta-cruce, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae votivae, artifact p. 1040, printed p. [74], Praefatio de Cruce; expected-target row roman-pre-1955:body:votive-high-priest:preface-referral:1"}
+  votive-cross:
+    preface: {option: sancta-cruce, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae votivae, artifact p. 1041, printed p. [75], Praefatio de Cruce; expected-target row roman-pre-1955:body:votive-cross:preface-referral:1"}
+  votive-passion:
+    preface: {option: sancta-cruce, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae votivae, artifact p. 1043, printed p. [77], Praefatio de Cruce; expected-target row roman-pre-1955:body:votive-passion:preface-referral:1"}
 withheld_frames:
   basis: >-
     The 1962 edition independently places the Lenten prayer over the people
@@ -9394,3 +9429,48 @@ sections:
       basis: >-
         Bonn PDF 1051-1053 and Tours 1922 PDF 962-965 print this Mass under the title pro
         Sponso et Sponsa, with the same texts.
+    - key: votive-joseph
+      name: Missa de S. Joseph
+      departure: renamed
+      basis: >-
+        Bonn PDF 1028-1030 and Tours 1922 PDF 942-943 print this title with the older
+        spelling.
+
+    - key: votive-cross
+      name: Missa de S. Cruce
+      departure: renamed
+      basis: >-
+        Bonn PDF 1040-1042 prints this title; Tours 1922 PDF 951 prints Missa de sancta
+        Cruce.
+
+    - key: votive-high-priest
+      name: Missa de D. N. Jesu Christo summo et æterno Sacerdote
+      departure: renamed
+      basis: >-
+        Bonn PDF 1038-1040 prints this title. Tours 1922 has no such Mass, for the Holy
+        See first published it in 1936.
+
+    - key: votive-holy-spirit-grace
+      name: Missa ad postulandam gratiam Spiritus Sancti
+      departure: renamed
+      basis: >-
+        Bonn PDF 1065-1066 and Tours 1922 PDF 977 print these prayers as a Mass of its own
+        among the votive Masses for various needs, and send the reader to the Mass of the
+        Holy Ghost for the rest.
+
+    - key: votive-apostle
+      name: Pro uno S. Apostolo
+      departure: renamed
+      basis: >-
+        Bonn PDF 1032-1034 prints the three prayers beside those of all the Apostles under
+        the words Pro uno S. Apostolo. Tours 1922 PDF 947 prints them after that Mass.
+
+    - key: votive-sacred-heart
+      name: Missa de Ssmo Corde Iesu
+      registry: 1962-M-votive-sacred-heart
+      kind: votive
+      departure: absent
+      basis: >-
+        Neither Bonn (PDF 1025-1044) nor Tours 1922 (PDF 938-954) prints a Mass of the
+        Sacred Heart among the votive Masses for the days of the week. Both give it on the
+        feast.

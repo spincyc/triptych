@@ -104,6 +104,27 @@ class ChosenMassTests(unittest.TestCase):
                 self.assertLess(names.index("Nuptial Blessing"), names.index("Communion"))
                 self.assertEqual(names[-1], "Blessing of the Spouses")
 
+    def test_the_votive_masses_of_the_week(self):
+        week = {"votive-" + key for key in (
+            "trinity", "angels", "joseph", "peter-paul", "apostles", "apostle", "holy-spirit",
+            "holy-spirit-grace", "eucharist", "high-priest", "cross", "passion")}
+        self.assertLessEqual(week | {"votive-sacred-heart"}, set(self.masses["roman-1962"]))
+        self.assertLessEqual(week, set(self.masses["roman-pre-1955"]))
+        self.assertNotIn("votive-sacred-heart", self.masses["roman-pre-1955"])
+
+    def test_season_chants_of_a_votive_mass_are_offered_one_at_a_time(self):
+        for name, masses in self.masses.items():
+            for key, mass in masses.items():
+                groups: dict[str, list[str]] = {}
+                for proper in mass.get("propers") or []:
+                    choice = proper.get("ordinary_disposition")
+                    if choice:
+                        groups.setdefault(choice["group"], []).append(choice["option"])
+                for group, options in groups.items():
+                    with self.subTest(calendar=name, mass=key, group=group):
+                        self.assertGreater(len(options), 1)
+                        self.assertEqual(len(options), len(set(options)))
+
 
 if __name__ == "__main__":
     unittest.main()

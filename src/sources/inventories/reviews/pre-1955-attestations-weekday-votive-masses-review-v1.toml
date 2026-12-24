@@ -1,0 +1,61 @@
+schema = "triptych-proper-target-attestation-review/v1"
+batch = "weekday-votive-masses"
+disposition = "accepted"
+independent = true
+reviewer = "An independent Claude reading agent, page-image review on 23 December 2026. It did not take part in the transcription."
+method = "The collating agent read each prayer in full on the page image of Tours, and compared its words by script with the typeset text of Bonn. The independent reader then read all 22 in full on both page images against typed texts. Five words had been altered on purpose, and the reader reported all five. Every other word agreed, apart from the word Apóstoli that Tours lacks in one prayer, which its row names. The two misprints of Bonn that the rows correct are full stops for commas."
+entries_sha256 = "77664cdef7c436485b69b47b47434778c66e8635896e9df1cf25c47bbde8d5e8"
+page_reads = [
+  "votive-angels|main|Postcommunion|||1",
+  "votive-joseph|main|Collect|||1",
+  "votive-joseph|main|Secret|||1",
+  "votive-joseph|main|Postcommunion|||1",
+  "votive-peter-paul|main|Collect|||1",
+  "votive-peter-paul|main|Secret|||1",
+  "votive-peter-paul|main|Postcommunion|||1",
+  "votive-apostles|main|Collect|||1",
+  "votive-apostles|main|Secret|||1",
+  "votive-apostles|main|Postcommunion|||1",
+  "votive-apostle|main|Collect|||1",
+  "votive-apostle|main|Secret|||1",
+  "votive-apostle|main|Postcommunion|||1",
+  "votive-holy-spirit|main|Collect|||1",
+  "votive-holy-spirit-grace|main|Collect|||1",
+  "votive-holy-spirit-grace|main|Secret|||1",
+  "votive-holy-spirit-grace|main|Postcommunion|||1",
+  "votive-cross|main|Collect|||1",
+  "votive-cross|main|Secret|||1",
+  "votive-passion|main|Collect|||1",
+  "votive-passion|main|Secret|||1",
+  "votive-passion|main|Postcommunion|||1",
+]
+spot_reads = [
+]
+
+[sample]
+selection = "The independent reader read every row of the batch, so the sample is the whole batch."
+rows = [
+  "votive-angels|main|Postcommunion|||1",
+  "votive-joseph|main|Collect|||1",
+  "votive-joseph|main|Secret|||1",
+  "votive-joseph|main|Postcommunion|||1",
+  "votive-peter-paul|main|Collect|||1",
+  "votive-peter-paul|main|Secret|||1",
+  "votive-peter-paul|main|Postcommunion|||1",
+  "votive-apostles|main|Collect|||1",
+  "votive-apostles|main|Secret|||1",
+  "votive-apostles|main|Postcommunion|||1",
+  "votive-apostle|main|Collect|||1",
+  "votive-apostle|main|Secret|||1",
+  "votive-apostle|main|Postcommunion|||1",
+  "votive-holy-spirit|main|Collect|||1",
+  "votive-holy-spirit-grace|main|Collect|||1",
+  "votive-holy-spirit-grace|main|Secret|||1",
+  "votive-holy-spirit-grace|main|Postcommunion|||1",
+  "votive-cross|main|Collect|||1",
+  "votive-cross|main|Secret|||1",
+  "votive-passion|main|Collect|||1",
+  "votive-passion|main|Secret|||1",
+  "votive-passion|main|Postcommunion|||1",
+]
+misses = []

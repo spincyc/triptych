@@ -3,10 +3,11 @@ schema: triptych-calendar-masses/v1
 # src/sources/inventories/missal-designators-v1.toml; do not restate it here.
 calendar: roman-1962
 series: deterministic fixed-date feast masses
-ordering: sections in christological, common, marian, requiem, sanctoral, seasonal
-  order; dated masses in civil date order within their kind, seasonal masses in
+ordering: sections in christological, common, marian, requiem, sanctoral, seasonal,
+  votive order; dated masses in civil date order within their kind, seasonal masses in
   liturgical-year order, the Commons in the order the Commune Sanctorum prints
-  them, and the Masses for the dead in the order of the Missae defunctorum
+  them, the Masses for the dead in the order of the Missae defunctorum, and the votive
+  Masses with the Nuptial Mass first and then in the order of the Missae votivae
 registry: guidance/liturgy/roman-1962-propers.md (calendar-spine filtered by kind)
 psalm_numbering: vulgate
 proper_appointment_facts:
@@ -75412,3 +75413,2067 @@ sections:
           tertiam et quartam generationem, et postea vitam aeternam habeatis sine fine:
           adjuvante Domino nostro Jesu Christo, qui cum Patre et Spiritu Sancto vivit et
           regnat Deus, per omnia saecula saeculorum. ℟. Amen.
+    - key: votive-trinity
+      name: Missa de Ssma Trinitate
+      registry: 1962-M-votive-trinity
+      notes: >-
+        Missa de Ssma Trinitate, for Monday, printed pp. [49]-[50], artifact PDF pp.
+        857-858, nos. 4540-4551, read on the page images of the CMAA facsimile. No day
+        appoints this Mass; the reader chooses it.
+      ordinary_appointments:
+        preface: {option: trinitate, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 858 / printed p. [50], Praefatio de Ssma Trinitate"}
+      propers:
+      - name: Introit
+        notes: >-
+          Printed p. [49], artifact PDF p. 857, no. 4540; the words of the Introit of
+          Trinity Sunday (First Sunday after Pentecost), printed out again here. For
+          Eastertide the page adds two Alleluias in brackets.
+        takes_from:
+          mass: trinity
+          proper: Introit
+      - name: Collect
+        notes: >-
+          Printed p. [49], artifact PDF p. 857, no. 4541; the words of the Collect of
+          Trinity Sunday (First Sunday after Pentecost), printed out again here.
+        takes_from:
+          mass: trinity
+          proper: Collect
+      - name: Epistle
+        source: scripture
+        verses:
+        - book: 2 Corinthians
+          ranges:
+          - begin: {chapter: 13, verse: 11}
+            end: {chapter: 13, verse: 11}
+          - begin: {chapter: 13, verse: 13}
+            end: {chapter: 13, verse: 13}
+          ref: 2 Corinthians 13:11,13
+        notes: >-
+          Printed p. [49], artifact PDF p. 857, no. 4542, printed reference 2 Cor. 13, 11
+          et 13.
+      - name: Gradual
+        notes: >-
+          Printed p. [49], artifact PDF p. 857, no. 4543; the words of the Gradual of
+          Trinity Sunday (First Sunday after Pentecost), printed out again here. It is
+          left out in Eastertide.
+        takes_from:
+          mass: trinity
+          proper: Gradual
+      - name: Alleluia
+        notes: >-
+          Printed p. [49], artifact PDF p. 857, no. 4544; the words of the Alleluia of
+          Trinity Sunday (First Sunday after Pentecost), printed out again here.
+        takes_from:
+          mass: trinity
+          proper: Alleluia
+        ordinary_disposition:
+          kind: alternative
+          group: trinity-chant
+          option: regular
+          basis: >-
+            1962 Missal, artifact PDF p. 857-858, printed p. [49]-[50], nos. 4543-4546:
+            after Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Tract
+        incipit: "Te Deum Patrem ingenitum, te Filium"
+        source: composed
+        notes: >-
+          Printed p. [49], artifact PDF p. 857, no. 4545.
+        text: |
+          Te Deum Patrem ingenitum, te Filium unigenitum, te Spiritum Sanctum
+          Paraclitum, sanctam et individuam Trinitatem, toto corde confitemur, laudamus
+          atque benedicimus. ℣. Quoniam magnus es tu, et faciens mirabilia: tu es Deus
+          solus. ℣. Tibi laus, tibi gloria, tibi gratiarum actio in saecula sempiterna,
+          o beata Trinitas.
+        ordinary_disposition:
+          kind: alternative
+          group: trinity-chant
+          option: tract
+          basis: >-
+            1962 Missal, artifact PDF p. 857-858, printed p. [49]-[50], nos. 4543-4546:
+            after Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Alleluia (Tempore paschali)
+        source: mixed
+        verses:
+        - book: Daniel
+          ranges:
+          - begin: {chapter: 3, verse: 52}
+            end: {chapter: 3, verse: 52}
+          ref: Daniel 3:52
+        notes: >-
+          Printed p. [50], artifact PDF p. 858, no. 4546.
+        text: |
+          Alleluia, alleluia. ℣. Benedictus es, Domine, Deus patrum nostrorum, et
+          laudabilis in saecula. Alleluia. ℣. Benedicamus Patrem et Filium cum Sancto
+          Spiritu. Alleluia.
+        ordinary_disposition:
+          kind: alternative
+          group: trinity-chant
+          option: paschal
+          basis: >-
+            1962 Missal, artifact PDF p. 857-858, printed p. [49]-[50], nos. 4543-4546:
+            after Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 15, verse: 26}
+            end: {chapter: 15, verse: 27}
+          - begin: {chapter: 16, verse: 1}
+            end: {chapter: 16, verse: 4}
+          ref: John 15:26-27; 16:1-4
+        notes: >-
+          Printed p. [50], artifact PDF p. 858, no. 4547, printed reference Ioann. 15,
+          26-27; 16, 1-4.
+      - name: Offertory
+        notes: >-
+          Printed p. [50], artifact PDF p. 858, no. 4548; the words of the Offertory of
+          Trinity Sunday (First Sunday after Pentecost), printed out again here. For
+          Eastertide the page adds an Alleluia in brackets.
+        takes_from:
+          mass: trinity
+          proper: Offertory
+      - name: Secret
+        notes: >-
+          Printed p. [50], artifact PDF p. 858, no. 4549; the words of the Secret of
+          Trinity Sunday (First Sunday after Pentecost), printed out again here.
+        takes_from:
+          mass: trinity
+          proper: Secret
+      - name: Communion
+        notes: >-
+          Printed p. [50], artifact PDF p. 858, no. 4550; the words of the Communion of
+          Trinity Sunday (First Sunday after Pentecost), printed out again here. For
+          Eastertide the page adds an Alleluia in brackets.
+        takes_from:
+          mass: trinity
+          proper: Communion
+      - name: Postcommunion
+        notes: >-
+          Printed p. [50], artifact PDF p. 858, no. 4551; the words of the Postcommunion
+          of Trinity Sunday (First Sunday after Pentecost), printed out again here.
+        takes_from:
+          mass: trinity
+          proper: Postcommunion
+    - key: votive-angels
+      name: Missa de Angelis
+      registry: 1962-M-votive-angels
+      notes: >-
+        Missa de Angelis, for Tuesday, printed pp. [50]-[52], artifact PDF pp. 858-860,
+        nos. 4552-4563. The Gloria is always said, read on the page images of the CMAA
+        facsimile. No day appoints this Mass; the reader chooses it.
+      propers:
+      - name: Introit
+        notes: >-
+          Printed p. [50], artifact PDF p. 858, no. 4552; the words of the Introit of S.
+          Gabrielis Archangeli, printed out again here. For Eastertide the page adds two
+          Alleluias in brackets.
+        takes_from:
+          mass: s-gabrielis-archangeli
+          proper: Introit
+      - name: Collect
+        notes: >-
+          Printed p. [50], artifact PDF p. 858, no. 4553; the words of the Collect of In
+          Dedicatione S. Michaelis Archangeli, printed out again here.
+        takes_from:
+          mass: dedicatione-s-michaelis-archangeli
+          proper: Collect
+      - name: Lesson
+        source: scripture
+        verses:
+        - book: Revelation
+          ranges:
+          - begin: {chapter: 5, verse: 11}
+            end: {chapter: 5, verse: 14}
+          ref: Revelation 5:11-14
+        notes: >-
+          Printed p. [50], artifact PDF p. 858, no. 4554, printed reference Apoc. 5,
+          11-14.
+      - name: Gradual
+        source: mixed
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 148, verse: 1}
+            end: {chapter: 148, verse: 2}
+          ref: Psalm 148:1-2
+        notes: >-
+          Printed p. [51], artifact PDF p. 859, no. 4555. It is left out in Eastertide.
+        text: |
+          Laudate Dominum de caelis: laudate eum in excelsis. ℣. Laudate eum, omnes
+          Angeli ejus: laudate eum, omnes virtutes ejus.
+      - name: Alleluia
+        source: mixed
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 137, verse: 1}
+            end: {chapter: 137, verse: 2}
+          ref: Psalm 137:1-2
+        notes: >-
+          Printed p. [51], artifact PDF p. 859, no. 4556.
+        text: |
+          Alleluia, alleluia. ℣. In conspectu Angelorum psallam tibi: adorabo ad templum
+          sanctum tuum, et confitebor nomini tuo. Alleluia.
+        ordinary_disposition:
+          kind: alternative
+          group: angels-chant
+          option: regular
+          basis: >-
+            1962 Missal, artifact PDF p. 859, printed p. [51], nos. 4555-4558: after
+            Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Tract
+        source: mixed
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 102, verse: 20}
+            end: {chapter: 102, verse: 20}
+          ref: Psalm 102:20
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 102, verse: 21}
+            end: {chapter: 102, verse: 22}
+          ref: Psalm 102:21-22
+        notes: >-
+          Printed p. [51], artifact PDF p. 859, no. 4557.
+        text: |
+          Benedicite Dominum, omnes Angeli ejus: potentes virtute, qui facitis verbum
+          ejus. ℣. Benedicite Domino, omnes virtutes ejus: ministri ejus, qui facitis
+          voluntatem ejus. ℣. Benedicite Domino, omnia opera ejus: in omni loco
+          dominationis ejus, benedic, anima mea, Domino.
+        ordinary_disposition:
+          kind: alternative
+          group: angels-chant
+          option: tract
+          basis: >-
+            1962 Missal, artifact PDF p. 859, printed p. [51], nos. 4555-4558: after
+            Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Alleluia (Tempore paschali)
+        source: mixed
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 137, verse: 1}
+            end: {chapter: 137, verse: 2}
+          ref: Psalm 137:1-2
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 28, verse: 2}
+            end: {chapter: 28, verse: 2}
+          ref: Matthew 28:2
+        notes: >-
+          Printed p. [51], artifact PDF p. 859, no. 4558.
+        text: |
+          Alleluia, alleluia. ℣. In conspectu Angelorum psallam tibi: adorabo ad templum
+          sanctum tuum, et confitebor nomini tuo. Alleluia. ℣. Angelus Domini descendit
+          de caelo, et accedens revolvit lapidem, et sedebat super eum. Alleluia.
+        ordinary_disposition:
+          kind: alternative
+          group: angels-chant
+          option: paschal
+          basis: >-
+            1962 Missal, artifact PDF p. 859, printed p. [51], nos. 4555-4558: after
+            Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 1, verse: 47}
+            end: {chapter: 1, verse: 51}
+          ref: John 1:47-51
+        notes: >-
+          Printed p. [51], artifact PDF p. 859, no. 4559, printed reference Io. 1, 47-51.
+      - name: Offertory
+        notes: >-
+          Printed p. [51], artifact PDF p. 859, no. 4560; the words of the Offertory of S.
+          Raphaelis Archangeli, printed out again here. For Eastertide the page adds an
+          Alleluia in brackets.
+        takes_from:
+          mass: s-raphaelis-archangeli
+          proper: Offertory
+      - name: Secret
+        notes: >-
+          Printed p. [51], artifact PDF p. 859, no. 4561; the words of the Secret of In
+          Dedicatione S. Michaelis Archangeli, printed out again here.
+        takes_from:
+          mass: dedicatione-s-michaelis-archangeli
+          proper: Secret
+      - name: Communion
+        incipit: "Angeli, Archangeli, Throni et Dominationes, Principatus"
+        source: composed
+        notes: >-
+          Printed p. [51], artifact PDF p. 859, no. 4562.
+        text: |
+          Angeli, Archangeli, Throni et Dominationes, Principatus et Potestates,
+          Virtutes caelorum, Cherubim atque Seraphim, Dominum benedicite in aeternum.
+          (T. P. Alleluia.)
+      - name: Postcommunion
+        incipit: "Repleti, Domine, benedictione caelesti, suppliciter imploramus"
+        source: composed
+        notes: >-
+          Printed p. [52], artifact PDF p. 860, no. 4563.
+        text: |
+          Repleti, Domine, benedictione caelesti, suppliciter imploramus: ut, quod
+          fragili celebramus officio, sanctorum Angelorum atque Archangelorum nobis
+          prodesse sentiamus auxilio. Per Dominum nostrum.
+    - key: votive-joseph
+      name: Missa de S. Ioseph
+      registry: 1962-M-votive-joseph
+      notes: >-
+        Missa de S. Ioseph, for Wednesday, printed pp. [52]-[53], artifact PDF pp.
+        860-861, nos. 4564-4575, read on the page images of the CMAA facsimile. No day
+        appoints this Mass; the reader chooses it.
+      ordinary_appointments:
+        preface: {option: sancto-ioseph, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 861 / printed p. [53], Praefatio de S. Ioseph Et te in veneratione"}
+      propers:
+      - name: Introit
+        source: mixed
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 32, verse: 20}
+            end: {chapter: 32, verse: 21}
+          ref: Psalm 32:20-21
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 79, verse: 2}
+            end: {chapter: 79, verse: 2}
+          ref: Psalm 79:2
+        notes: >-
+          Printed p. [52], artifact PDF p. 860, no. 4564.
+        text: |
+          Adjutor et protector noster est Dominus: in eo laetabitur cor nostrum, et in
+          nomine sancto ejus speravimus. (T. P. Alleluia, alleluia.) Qui regis Israel,
+          intende: qui deducis, velut ovem, Joseph. ℣. Gloria Patri.
+      - name: Collect
+        incipit: "Deus, qui ineffabili providentia beatum Joseph"
+        source: composed
+        notes: >-
+          Printed p. [52], artifact PDF p. 860, no. 4565.
+        text: |
+          Deus, qui ineffabili providentia beatum Joseph sanctissimae Genetricis tuae
+          sponsum eligere dignatus es: praesta, quaesumus; ut, quem protectorem
+          veneramur in terris, intercessorem habere mereamur in caelis: Qui vivis et
+          regnas cum Deo Patre in unitate.
+      - name: Lesson
+        source: scripture
+        verses:
+        - book: Genesis
+          ranges:
+          - begin: {chapter: 49, verse: 22}
+            end: {chapter: 49, verse: 26}
+          ref: Genesis 49:22-26
+        notes: >-
+          Printed p. [52], artifact PDF p. 860, no. 4566, printed reference Gen. 49,
+          22-26.
+      - name: Gradual
+        notes: >-
+          Printed p. [52], artifact PDF p. 860, no. 4567; the words of the Gradual of S.
+          Antonii Abbatis, printed out again here. It is left out in Eastertide.
+        takes_from:
+          mass: s-antonii-abbatis
+          proper: Gradual
+      - name: Alleluia
+        incipit: "Alleluia, alleluia. ℣. Fac nos innocuam"
+        source: composed
+        notes: >-
+          Printed p. [52], artifact PDF p. 860, no. 4568.
+        text: |
+          Alleluia, alleluia. ℣. Fac nos innocuam, Joseph, decurrere vitam: sitque tuo
+          semper tuta patrocinio. Alleluia.
+        ordinary_disposition:
+          kind: alternative
+          group: joseph-chant
+          option: regular
+          basis: >-
+            1962 Missal, artifact PDF p. 860, printed p. [52], nos. 4567-4570: after
+            Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Tract
+        notes: >-
+          Printed p. [52], artifact PDF p. 860, no. 4569; the words of the Tract of S.
+          Thomae de Aquino Confessoris et Ecclesiae Doctoris, printed out again here.
+        takes_from:
+          mass: s-thomae-aquino-confessoris-ecclesiae-doctoris
+          proper: Tract
+        ordinary_disposition:
+          kind: alternative
+          group: joseph-chant
+          option: tract
+          basis: >-
+            1962 Missal, artifact PDF p. 860, printed p. [52], nos. 4567-4570: after
+            Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Alleluia (Tempore paschali)
+        incipit: "Alleluia, alleluia. ℣. De quacumque tribulatione"
+        source: composed
+        notes: >-
+          Printed p. [52], artifact PDF p. 860, no. 4570.
+        text: |
+          Alleluia, alleluia. ℣. De quacumque tribulatione clamaverint ad me, exaudiam
+          eos, et ero protector eorum semper. Alleluia. ℣. Fac nos innocuam, Joseph,
+          decurrere vitam: sitque tuo semper tuta patrocinio. Alleluia.
+        ordinary_disposition:
+          kind: alternative
+          group: joseph-chant
+          option: paschal
+          basis: >-
+            1962 Missal, artifact PDF p. 860, printed p. [52], nos. 4567-4570: after
+            Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: Luke
+          ranges:
+          - begin: {chapter: 3, verse: 21}
+            end: {chapter: 3, verse: 23}
+          ref: Luke 3:21-23
+        notes: >-
+          Printed p. [52], artifact PDF p. 860, no. 4571, printed reference Luc. 3, 21-23.
+      - name: Offertory
+        source: mixed
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 147, verse: 12}
+            end: {chapter: 147, verse: 13}
+          ref: Psalm 147:12-13
+        notes: >-
+          Printed p. [53], artifact PDF p. 861, no. 4572.
+        text: |
+          Lauda, Jerusalem, Dominum: quoniam confortavit seras portarum tuarum,
+          benedixit filiis tuis in te. (T. P. Alleluia.)
+      - name: Secret
+        incipit: Sanctissimae Genetricis tuae sponsi patrocinio suffulti
+        source: composed
+        notes: >-
+          Printed p. [53], artifact PDF p. 861, no. 4573.
+        text: |
+          Sanctissimae Genetricis tuae sponsi patrocinio suffulti, rogamus, Domine,
+          clementiam tuam: ut corda nostra facias terrena cuncta despicere, ac te verum
+          Deum perfecta caritate diligere: Qui vivis et regnas cum Deo Patre.
+      - name: Communion
+        source: mixed
+        verses:
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 1, verse: 16}
+            end: {chapter: 1, verse: 16}
+          ref: Matthew 1:16
+        notes: >-
+          Printed p. [53], artifact PDF p. 861, no. 4574.
+        text: |
+          Jacob autem genuit Joseph virum Mariae, de qua natus est Jesus, qui vocatur
+          Christus. (T. P. Alleluia.)
+      - name: Postcommunion
+        incipit: "Divini muneris fonte refecti, quaesumus, Domine"
+        source: composed
+        notes: >-
+          Printed p. [53], artifact PDF p. 861, no. 4575.
+        text: |
+          Divini muneris fonte refecti, quaesumus, Domine Deus noster: ut, sicut nos
+          facis beati Joseph protectione gaudere; ita, ejus meritis et intercessione,
+          caelestis gloriae facias esse participes. Per Dominum.
+    - key: votive-peter-paul
+      name: Missa de Ss. Petro et Paulo App.
+      registry: 1962-M-votive-peter-paul
+      notes: >-
+        Missa de Ss. Petro et Paulo App., for Wednesday, printed pp. [53]-[54], artifact
+        PDF pp. 861-862, nos. 4576-4590, read on the page images of the CMAA facsimile. No
+        day appoints this Mass; the reader chooses it.
+      ordinary_appointments:
+        preface: {option: apostolis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 862 / printed p. [54], Praefatio de Apostolis"}
+      propers:
+      - name: Introit
+        notes: >-
+          Printed p. [53], artifact PDF p. 861, no. 4576; the words of the Introit of S.
+          Iacobi Apostoli, printed out again here.
+        takes_from:
+          mass: s-iacobi-apostoli
+          proper: Introit
+        ordinary_disposition:
+          kind: alternative
+          group: peter-paul-introit
+          option: regular
+          basis: >-
+            1962 Missal, artifact PDF p. 861-862, printed p. [53]-[54], nos. 4576 and
+            4587: the second text takes the place of the first in Eastertide.
+      - name: Introit (Tempore paschali)
+        notes: >-
+          Printed p. [54], artifact PDF p. 862, no. 4587; the words of the Introit of
+          Commune Martyrum tempore paschali, Missa I: Protexisti me, Deus, printed out
+          again here.
+        takes_from:
+          mass: commune-martyrum-tempore-paschali-1
+          proper: Introit
+        ordinary_disposition:
+          kind: alternative
+          group: peter-paul-introit
+          option: paschal
+          basis: >-
+            1962 Missal, artifact PDF p. 861-862, printed p. [53]-[54], nos. 4576 and
+            4587: the second text takes the place of the first in Eastertide.
+      - name: Collect
+        incipit: "Deus, cujus dextera beatum Petrum ambulantem"
+        source: composed
+        notes: >-
+          Printed p. [53], artifact PDF p. 861, no. 4577.
+        text: |
+          Deus, cujus dextera beatum Petrum ambulantem in fluctibus, ne mergeretur,
+          erexit, et coapostolum ejus Paulum, tertio naufragantem, de profundo pelagi
+          liberavit: exaudi nos propitius, et concede; ut, amborum meritis, aeternitatis
+          gloriam consequamur: Qui vivis et regnas cum Deo Patre in unitate.
+      - name: Lesson
+        source: scripture
+        verses:
+        - book: Acts
+          ranges:
+          - begin: {chapter: 5, verse: 12}
+            end: {chapter: 5, verse: 16}
+          ref: Acts 5:12-16
+        notes: >-
+          Printed p. [53], artifact PDF p. 861, no. 4578, printed reference Act. 5, 12-16.
+      - name: Gradual
+        notes: >-
+          Printed p. [53], artifact PDF p. 861, no. 4579; the words of the Gradual of Ss.
+          Petri et Pauli Apostolorum, printed out again here. It is left out in
+          Eastertide.
+        takes_from:
+          mass: ss-petri-pauli-apostolorum
+          proper: Gradual
+      - name: Alleluia
+        notes: >-
+          Printed p. [53], artifact PDF p. 861, no. 4580; the words of the Alleluia of Ss.
+          Simonis et Iudae Apostolorum, printed out again here.
+        takes_from:
+          mass: ss-simonis-iudae-apostolorum
+          proper: Alleluia
+        ordinary_disposition:
+          kind: alternative
+          group: peter-paul-chant
+          option: regular
+          basis: >-
+            1962 Missal, artifact PDF p. 861-862, printed p. [53]-[54], nos. 4579-4581 and
+            4588: after Septuagesima the Tract takes the place of the Alleluia and its
+            verse; in Eastertide the Gradual is left out and the two Alleluia verses are
+            said in its place.
+      - name: Tract
+        notes: >-
+          Printed p. [54], artifact PDF p. 862, no. 4581; the words of the Tract of Comm.
+          Ss. Marii, Marthae, Audifacis et Abachum Martyrum, printed out again here.
+        takes_from:
+          mass: comm-ss-marii-marthae-audifacis-abachum
+          proper: Tract
+        ordinary_disposition:
+          kind: alternative
+          group: peter-paul-chant
+          option: tract
+          basis: >-
+            1962 Missal, artifact PDF p. 861-862, printed p. [53]-[54], nos. 4579-4581 and
+            4588: after Septuagesima the Tract takes the place of the Alleluia and its
+            verse; in Eastertide the Gradual is left out and the two Alleluia verses are
+            said in its place.
+      - name: Alleluia (Tempore paschali)
+        notes: >-
+          Printed p. [54], artifact PDF p. 862, no. 4588; the words of the Alleluia of
+          Commune Martyrum tempore paschali, Missa I: Protexisti me, Deus, printed out
+          again here.
+        takes_from:
+          mass: commune-martyrum-tempore-paschali-1
+          proper: Alleluia
+        ordinary_disposition:
+          kind: alternative
+          group: peter-paul-chant
+          option: paschal
+          basis: >-
+            1962 Missal, artifact PDF p. 861-862, printed p. [53]-[54], nos. 4579-4581 and
+            4588: after Septuagesima the Tract takes the place of the Alleluia and its
+            verse; in Eastertide the Gradual is left out and the two Alleluia verses are
+            said in its place.
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 19, verse: 27}
+            end: {chapter: 19, verse: 29}
+          ref: Matthew 19:27-29
+        notes: >-
+          Printed p. [54], artifact PDF p. 862, no. 4582, printed reference Mt. 19, 27-29.
+      - name: Offertory
+        notes: >-
+          Printed p. [54], artifact PDF p. 862, no. 4583; the words of the Offertory of S.
+          Iacobi Apostoli, printed out again here.
+        takes_from:
+          mass: s-iacobi-apostoli
+          proper: Offertory
+        ordinary_disposition:
+          kind: alternative
+          group: peter-paul-offertory
+          option: regular
+          basis: >-
+            1962 Missal, artifact PDF p. 862, printed p. [54], nos. 4583 and 4589: the
+            second text takes the place of the first in Eastertide.
+      - name: Offertory (Tempore paschali)
+        notes: >-
+          Printed p. [54], artifact PDF p. 862, no. 4589; the words of the Offertory of
+          Commune Martyrum tempore paschali, Missa I: Protexisti me, Deus, printed out
+          again here.
+        takes_from:
+          mass: commune-martyrum-tempore-paschali-1
+          proper: Offertory
+        ordinary_disposition:
+          kind: alternative
+          group: peter-paul-offertory
+          option: paschal
+          basis: >-
+            1962 Missal, artifact PDF p. 862, printed p. [54], nos. 4583 and 4589: the
+            second text takes the place of the first in Eastertide.
+      - name: Secret
+        incipit: "Offerimus tibi, Domine, preces et munera"
+        source: composed
+        notes: >-
+          Printed p. [54], artifact PDF p. 862, no. 4584.
+        text: |
+          Offerimus tibi, Domine, preces et munera: quae ut tuo sint digna conspectu,
+          Apostolorum tuorum Petri et Pauli precibus adjuvemur. Per Dominum nostrum
+          Jesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate.
+      - name: Communion
+        notes: >-
+          Printed p. [54], artifact PDF p. 862, no. 4585; the words of the Communion of S.
+          Iacobi Apostoli, printed out again here.
+        takes_from:
+          mass: s-iacobi-apostoli
+          proper: Communion
+        ordinary_disposition:
+          kind: alternative
+          group: peter-paul-communion
+          option: regular
+          basis: >-
+            1962 Missal, artifact PDF p. 862, printed p. [54], nos. 4585 and 4590: the
+            second text takes the place of the first in Eastertide.
+      - name: Communion (Tempore paschali)
+        notes: >-
+          Printed p. [54], artifact PDF p. 862, no. 4590; the words of the Communion of
+          Commune Martyrum tempore paschali, Missa I: Protexisti me, Deus, printed out
+          again here.
+        takes_from:
+          mass: commune-martyrum-tempore-paschali-1
+          proper: Communion
+        ordinary_disposition:
+          kind: alternative
+          group: peter-paul-communion
+          option: paschal
+          basis: >-
+            1962 Missal, artifact PDF p. 862, printed p. [54], nos. 4585 and 4590: the
+            second text takes the place of the first in Eastertide.
+      - name: Postcommunion
+        incipit: "Protege, Domine, populum tuum: et Apostolorum"
+        source: composed
+        notes: >-
+          Printed p. [54], artifact PDF p. 862, no. 4586.
+        text: |
+          Protege, Domine, populum tuum: et Apostolorum tuorum Petri et Pauli patrocinio
+          confidentem, perpetua defensione conserva. Per Dominum.
+    - key: votive-apostles
+      name: Missa de omnibus Ss. Apostolis
+      registry: 1962-M-votive-apostles
+      notes: >-
+        Missa de omnibus Ss. Apostolis, for Wednesday, printed pp. [54]-[56], artifact PDF
+        pp. 862-864, nos. 4591-4605, read on the page images of the CMAA facsimile. No day
+        appoints this Mass; the reader chooses it.
+      ordinary_appointments:
+        preface: {option: apostolis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 863 / printed p. [55], Praefatio de Apostolis"}
+      propers:
+      - name: Introit
+        notes: >-
+          Printed p. [54], artifact PDF p. 862, no. 4591; the words of the Introit of S.
+          Iacobi Apostoli, printed out again here.
+        takes_from:
+          mass: s-iacobi-apostoli
+          proper: Introit
+        ordinary_disposition:
+          kind: alternative
+          group: apostles-introit
+          option: regular
+          basis: >-
+            1962 Missal, artifact PDF p. 862-864, printed p. [54]-[56], nos. 4591 and
+            4602: the second text takes the place of the first in Eastertide.
+      - name: Introit (Tempore paschali)
+        notes: >-
+          Printed p. [56], artifact PDF p. 864, no. 4602; the words of the Introit of
+          Commune Martyrum tempore paschali, Missa I: Protexisti me, Deus, printed out
+          again here.
+        takes_from:
+          mass: commune-martyrum-tempore-paschali-1
+          proper: Introit
+        ordinary_disposition:
+          kind: alternative
+          group: apostles-introit
+          option: paschal
+          basis: >-
+            1962 Missal, artifact PDF p. 862-864, printed p. [54]-[56], nos. 4591 and
+            4602: the second text takes the place of the first in Eastertide.
+      - name: Collect
+        incipit: "Deus, qui nos per beatos Apostolos"
+        source: composed
+        notes: >-
+          Printed p. [55], artifact PDF p. 863, no. 4592.
+        text: |
+          Deus, qui nos per beatos Apostolos tuos ad agnitionem tui nominis venire
+          tribuisti: da nobis; eorum gloriam sempiternam et proficiendo celebrare, et
+          celebrando proficere. Per Dominum nostrum.
+      - name: Epistle
+        source: scripture
+        verses:
+        - book: Ephesians
+          ranges:
+          - begin: {chapter: 4, verse: 7}
+            end: {chapter: 4, verse: 13}
+          ref: Ephesians 4:7-13
+        notes: >-
+          Printed p. [55], artifact PDF p. 863, no. 4593, printed reference Ephes. 4,
+          7-13.
+      - name: Gradual
+        notes: >-
+          Printed p. [55], artifact PDF p. 863, no. 4594; the words of the Gradual of Ss.
+          Petri et Pauli Apostolorum, printed out again here. It is left out in
+          Eastertide.
+        takes_from:
+          mass: ss-petri-pauli-apostolorum
+          proper: Gradual
+      - name: Alleluia
+        notes: >-
+          Printed p. [55], artifact PDF p. 863, no. 4595; the words of the Alleluia of Ss.
+          Simonis et Iudae Apostolorum, printed out again here.
+        takes_from:
+          mass: ss-simonis-iudae-apostolorum
+          proper: Alleluia
+        ordinary_disposition:
+          kind: alternative
+          group: apostles-chant
+          option: regular
+          basis: >-
+            1962 Missal, artifact PDF p. 863-864, printed p. [55]-[56], nos. 4594-4596 and
+            4603: after Septuagesima the Tract takes the place of the Alleluia and its
+            verse; in Eastertide the Gradual is left out and the two Alleluia verses are
+            said in its place.
+      - name: Tract
+        notes: >-
+          Printed p. [55], artifact PDF p. 863, no. 4596; the words of the Tract of Comm.
+          Ss. Marii, Marthae, Audifacis et Abachum Martyrum, printed out again here.
+        takes_from:
+          mass: comm-ss-marii-marthae-audifacis-abachum
+          proper: Tract
+        ordinary_disposition:
+          kind: alternative
+          group: apostles-chant
+          option: tract
+          basis: >-
+            1962 Missal, artifact PDF p. 863-864, printed p. [55]-[56], nos. 4594-4596 and
+            4603: after Septuagesima the Tract takes the place of the Alleluia and its
+            verse; in Eastertide the Gradual is left out and the two Alleluia verses are
+            said in its place.
+      - name: Alleluia (Tempore paschali)
+        source: mixed
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 88, verse: 6}
+            end: {chapter: 88, verse: 6}
+          ref: Psalm 88:6
+        - book: John
+          ranges:
+          - begin: {chapter: 15, verse: 16}
+            end: {chapter: 15, verse: 16}
+          ref: John 15:16
+        notes: >-
+          Printed p. [56], artifact PDF p. 864, no. 4603.
+        text: |
+          Alleluia, alleluia. ℣. Confitebuntur caeli mirabilia tua, Domine: etenim
+          veritatem tuam in ecclesia sanctorum. Alleluia. ℣. Ego vos elegi de mundo, ut
+          eatis, et fructum afferatis, et fructus vester maneat. Alleluia.
+        ordinary_disposition:
+          kind: alternative
+          group: apostles-chant
+          option: paschal
+          basis: >-
+            1962 Missal, artifact PDF p. 863-864, printed p. [55]-[56], nos. 4594-4596 and
+            4603: after Septuagesima the Tract takes the place of the Alleluia and its
+            verse; in Eastertide the Gradual is left out and the two Alleluia verses are
+            said in its place.
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 19, verse: 27}
+            end: {chapter: 19, verse: 29}
+          ref: Matthew 19:27-29
+        notes: >-
+          Printed p. [55], artifact PDF p. 863, no. 4597, printed reference Mt. 19, 27-29.
+      - name: Offertory
+        notes: >-
+          Printed p. [55], artifact PDF p. 863, no. 4598; the words of the Offertory of S.
+          Iacobi Apostoli, printed out again here.
+        takes_from:
+          mass: s-iacobi-apostoli
+          proper: Offertory
+        ordinary_disposition:
+          kind: alternative
+          group: apostles-offertory
+          option: regular
+          basis: >-
+            1962 Missal, artifact PDF p. 863-864, printed p. [55]-[56], nos. 4598 and
+            4604: the second text takes the place of the first in Eastertide.
+      - name: Offertory (Tempore paschali)
+        source: mixed
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 44, verse: 17}
+            end: {chapter: 44, verse: 18}
+          ref: Psalm 44:17-18
+        notes: >-
+          Printed p. [56], artifact PDF p. 864, no. 4604.
+        text: |
+          Constitues eos principes super omnem terram: memores erunt nominis tui,
+          Domine, in omni progenie et generatione, alleluia, alleluia.
+        ordinary_disposition:
+          kind: alternative
+          group: apostles-offertory
+          option: paschal
+          basis: >-
+            1962 Missal, artifact PDF p. 863-864, printed p. [55]-[56], nos. 4598 and
+            4604: the second text takes the place of the first in Eastertide.
+      - name: Secret
+        incipit: "Gloriam, Domine, sanctorum Apostolorum tuorum perpetuam"
+        source: composed
+        notes: >-
+          Printed p. [55], artifact PDF p. 863, no. 4599.
+        text: |
+          Gloriam, Domine, sanctorum Apostolorum tuorum perpetuam venerantes: quaesumus;
+          ut eam, sacris mysteriis expiati, dignius celebremus. Per Dominum.
+      - name: Communion
+        notes: >-
+          Printed p. [55], artifact PDF p. 863, no. 4600; the words of the Communion of S.
+          Iacobi Apostoli, printed out again here.
+        takes_from:
+          mass: s-iacobi-apostoli
+          proper: Communion
+        ordinary_disposition:
+          kind: alternative
+          group: apostles-communion
+          option: regular
+          basis: >-
+            1962 Missal, artifact PDF p. 863-864, printed p. [55]-[56], nos. 4600 and
+            4605: the second text takes the place of the first in Eastertide.
+      - name: Communion (Tempore paschali)
+        source: mixed
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 18, verse: 5}
+            end: {chapter: 18, verse: 5}
+          ref: Psalm 18:5
+        notes: >-
+          Printed p. [56], artifact PDF p. 864, no. 4605.
+        text: |
+          In omnem terram exivit sonus eorum: et in fines orbis terrae verba eorum,
+          alleluia, alleluia.
+        ordinary_disposition:
+          kind: alternative
+          group: apostles-communion
+          option: paschal
+          basis: >-
+            1962 Missal, artifact PDF p. 863-864, printed p. [55]-[56], nos. 4600 and
+            4605: the second text takes the place of the first in Eastertide.
+      - name: Postcommunion
+        incipit: "Perceptis, Domine, sacramentis, suppliciter exoramus: ut"
+        source: composed
+        notes: >-
+          Printed p. [56], artifact PDF p. 864, no. 4601.
+        text: |
+          Perceptis, Domine, sacramentis, suppliciter exoramus: ut, intercedentibus
+          beatis Apostolis tuis; quae pro illorum veneranda gerimus passione, nobis
+          proficiant ad medelam. Per Dominum nostrum.
+    - key: votive-apostle
+      name: Missa votiva alicuius sancti Apostoli
+      registry: 1962-M-votive-apostle
+      notes: >-
+        Missa votiva alicuius sancti Apostoli, printed p. [56], artifact PDF p. 864, nos.
+        4606-4608. It is the Mass of all the Apostles with three prayers for one Apostle
+        whose own Mass the Missal does not have, read on the page images of the CMAA
+        facsimile. No day appoints this Mass; the reader chooses it.
+      takes_from:
+        mass: votive-apostles
+        citation: "printed p. [56], artifact PDF p. 864: these Masses may be said for one Apostle, with the prayers given below"
+      ordinary_appointments:
+        preface: {option: apostolis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 863 / printed p. [55], Praefatio de Apostolis"}
+      propers:
+      - name: Collect
+        incipit: "Majestatem tuam, Domine, suppliciter exoramus: ut"
+        source: composed
+        notes: >-
+          Printed p. [56], artifact PDF p. 864, no. 4606.
+        text: |
+          Majestatem tuam, Domine, suppliciter exoramus: ut, sicut Ecclesiae tuae beatus
+          N. Apostolus exstitit praedicator et rector; ita apud te sit pro nobis
+          perpetuus intercessor. Per Dominum nostrum Jesum Christum, Filium tuum: Qui
+          tecum vivit et regnat in unitate.
+      - name: Secret
+        incipit: "Sacrificium nostrum tibi, Domine, quaesumus, beati"
+        source: composed
+        notes: >-
+          Printed p. [56], artifact PDF p. 864, no. 4607.
+        text: |
+          Sacrificium nostrum tibi, Domine, quaesumus, beati N. Apostoli precatio sancta
+          conciliet: ut, in cujus honore sollemniter exhibetur, ejus meritis efficiatur
+          acceptum. Per Dominum.
+      - name: Postcommunion
+        incipit: "Sumpsimus, Domine, divina mysteria, beati"
+        source: composed
+        notes: >-
+          Printed p. [56], artifact PDF p. 864, no. 4608.
+        text: |
+          Sumpsimus, Domine, divina mysteria, beati N. Apostoli memoria laetantes: quae,
+          sicut tuis Sanctis ad gloriam, ita nobis, quaesumus, ad veniam prodesse
+          perficias. Per Dominum.
+    - key: votive-holy-spirit
+      name: Missa de Spiritu Sancto
+      registry: 1962-M-votive-holy-spirit
+      notes: >-
+        Missa de Spiritu Sancto, for Thursday, printed pp. [56]-[58], artifact PDF pp.
+        864-866, nos. 4609-4622, read on the page images of the CMAA facsimile. No day
+        appoints this Mass; the reader chooses it.
+      ordinary_appointments:
+        preface: {option: spiritu-sancto, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 866 / printed p. [58], Praefatio de Spiritu Sancto"}
+      propers:
+      - name: Introit
+        source: mixed
+        verses:
+        - book: Wisdom
+          ranges:
+          - begin: {chapter: 1, verse: 7}
+            end: {chapter: 1, verse: 7}
+          ref: Wisdom 1:7
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 67, verse: 2}
+            end: {chapter: 67, verse: 2}
+          ref: Psalm 67:2
+        notes: >-
+          Printed p. [56], artifact PDF p. 864, no. 4609.
+        text: |
+          Spiritus Domini replevit orbem terrarum: et hoc, quod continet omnia,
+          scientiam habet vocis. (T. P. Alleluia, alleluia.) Exsurgat Deus, et
+          dissipentur inimici ejus: et fugiant, qui oderunt eum, a facie ejus. ℣. Gloria
+          Patri.
+      - name: Collect
+        incipit: "Deus, qui corda fidelium Sancti Spiritus"
+        source: composed
+        notes: >-
+          Printed p. [56], artifact PDF p. 864, no. 4610.
+        text: |
+          Deus, qui corda fidelium Sancti Spiritus illustratione docuisti: da nobis in
+          eodem Spiritu recta sapere; et de ejus semper consolatione gaudere. Per
+          Dominum nostrum Jesum Christum, Filium tuum: Qui tecum vivit et regnat in
+          unitate ejusdem.
+      - name: Lesson
+        source: scripture
+        verses:
+        - book: Acts
+          ranges:
+          - begin: {chapter: 8, verse: 14}
+            end: {chapter: 8, verse: 17}
+          ref: Acts 8:14-17
+        notes: >-
+          Printed p. [57], artifact PDF p. 865, no. 4612, printed reference Act. 8, 14-17.
+      - name: Gradual
+        notes: >-
+          Printed p. [57], artifact PDF p. 865, no. 4613; the words of the Second Gradual
+          of Wednesday of the Fourth Week of Lent, printed out again here. It is left out
+          in Eastertide.
+        takes_from:
+          mass: lent-4-wednesday
+          proper: Second Gradual
+      - name: Alleluia
+        incipit: "Alleluia, alleluia. (Hic genuflectitur) ℣. Veni"
+        source: composed
+        notes: >-
+          Printed p. [57], artifact PDF p. 865, no. 4614.
+        text: |
+          Alleluia, alleluia. (Hic genuflectitur) ℣. Veni, Sancte Spiritus, reple tuorum
+          corda fidelium: et tui amoris in eis ignem accende. Alleluia.
+        ordinary_disposition:
+          kind: alternative
+          group: holy-spirit-chant
+          option: regular
+          basis: >-
+            1962 Missal, artifact PDF p. 864-865, printed p. [56]-[57], nos. 4613-4616:
+            after Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Tract
+        source: mixed
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 103, verse: 30}
+            end: {chapter: 103, verse: 30}
+          ref: Psalm 103:30
+        notes: >-
+          Printed p. [57], artifact PDF p. 865, no. 4615.
+        text: |
+          Emitte Spiritum tuum, et creabuntur: et renovabis faciem terrae. ℣. O quam
+          bonus et suavis est, Domine, Spiritus tuus in nobis! (Hic genuflectitur) ℣.
+          Veni, Sancte Spiritus, reple tuorum corda fidelium: et tui amoris in eis ignem
+          accende.
+        ordinary_disposition:
+          kind: alternative
+          group: holy-spirit-chant
+          option: tract
+          basis: >-
+            1962 Missal, artifact PDF p. 864-865, printed p. [56]-[57], nos. 4613-4616:
+            after Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Alleluia (Tempore paschali)
+        source: mixed
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 103, verse: 30}
+            end: {chapter: 103, verse: 30}
+          ref: Psalm 103:30
+        notes: >-
+          Printed p. [57], artifact PDF p. 865, no. 4616.
+        text: |
+          Alleluia, alleluia. ℣. Emitte Spiritum tuum, et creabuntur: et renovabis
+          faciem terrae. Alleluia. (Hic genuflectitur) ℣. Veni, Sancte Spiritus, reple
+          tuorum corda fidelium: et tui amoris in eis ignem accende. Alleluia.
+        ordinary_disposition:
+          kind: alternative
+          group: holy-spirit-chant
+          option: paschal
+          basis: >-
+            1962 Missal, artifact PDF p. 864-865, printed p. [56]-[57], nos. 4613-4616:
+            after Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 14, verse: 23}
+            end: {chapter: 14, verse: 31}
+          ref: John 14:23-31
+        notes: >-
+          Printed p. [57], artifact PDF p. 865, no. 4617, printed reference Io. 14, 23-31.
+      - name: Offertory
+        notes: >-
+          Printed p. [58], artifact PDF p. 866, no. 4618; the words of the Offertory of
+          Pentecost Sunday (Whitsunday), printed out again here. After Septuagesima the
+          Alleluia is left out.
+        takes_from:
+          mass: pentecost
+          proper: Offertory
+      - name: Secret
+        notes: >-
+          Printed p. [58], artifact PDF p. 866, no. 4619; the words of the Secret of Vigil
+          of Pentecost, printed out again here.
+        takes_from:
+          mass: vigil-of-pentecost
+          proper: Secret
+      - name: Communion
+        source: mixed
+        verses:
+        - book: Acts
+          ranges:
+          - begin: {chapter: 2, verse: 2}
+            end: {chapter: 2, verse: 2}
+          - begin: {chapter: 2, verse: 4}
+            end: {chapter: 2, verse: 4}
+          ref: Acts 2:2,4
+        notes: >-
+          Printed p. [58], artifact PDF p. 866, no. 4621. After Septuagesima the Alleluia
+          is left out.
+        text: |
+          Factus est repente de caelo sonus, tamquam advenientis spiritus vehementis,
+          ubi erant sedentes: et repleti sunt omnes Spiritu Sancto, loquentes magnalia
+          Dei, alleluia.
+      - name: Postcommunion
+        notes: >-
+          Printed p. [58], artifact PDF p. 866, no. 4622; the words of the Postcommunion
+          of Vigil of Pentecost, printed out again here.
+        takes_from:
+          mass: vigil-of-pentecost
+          proper: Postcommunion
+    - key: votive-holy-spirit-grace
+      name: "Missa de Spiritu Sancto, ad postulandam gratiam Spiritus Sancti"
+      registry: 1962-M-votive-holy-spirit-grace
+      notes: >-
+        Missa de Spiritu Sancto, ad postulandam gratiam Spiritus Sancti, printed pp.
+        [57]-[58], artifact PDF pp. 865-866, nos. 4611, 4620 and 4623. It is the Mass of
+        the Holy Ghost with three prayers to ask His grace, read on the page images of the
+        CMAA facsimile. No day appoints this Mass; the reader chooses it.
+      takes_from:
+        mass: votive-holy-spirit
+        citation: "printed pp. [57]-[58], artifact PDF pp. 865-866: the prayers headed «Ad postulandam gratiam Spiritus Sancti» take the place of the first ones"
+      ordinary_appointments:
+        preface: {option: spiritu-sancto, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 866 / printed p. [58], Praefatio de Spiritu Sancto"}
+      propers:
+      - name: Collect
+        incipit: "Deus, cui omne cor patet, et"
+        source: composed
+        notes: >-
+          Printed p. [57], artifact PDF p. 865, no. 4611.
+        text: |
+          Deus, cui omne cor patet, et omnis voluntas loquitur, et quem nullum latet
+          secretum: purifica per infusionem Sancti Spiritus cogitationes cordis nostri;
+          ut te perfecte diligere et digne laudare mereamur. Per Dominum nostrum Jesum
+          Christum, Filium tuum: Qui tecum vivit et regnat in unitate ejusdem.
+      - name: Secret
+        incipit: "Haec oblatio, quaesumus, Domine, cordis nostri"
+        source: composed
+        notes: >-
+          Printed p. [58], artifact PDF p. 866, no. 4620.
+        text: |
+          Haec oblatio, quaesumus, Domine, cordis nostri maculas emundet: ut Sancti
+          Spiritus digna efficiatur habitatio. Per Dominum nostrum Jesum Christum,
+          Filium tuum: Qui tecum vivit et regnat in unitate ejusdem.
+      - name: Postcommunion
+        incipit: "Concede, quaesumus, omnipotens Deus, Sanctum nos"
+        source: composed
+        notes: >-
+          Printed p. [58], artifact PDF p. 866, no. 4623.
+        text: |
+          Concede, quaesumus, omnipotens Deus, Sanctum nos Spiritum votis promereri
+          sedulis: quatenus, ejus gratia, et ab omnibus liberemur tentationibus, et
+          peccatorum nostrorum indulgentiam percipere mereamur. Per Dominum nostrum
+          Jesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate ejusdem.
+    - key: votive-eucharist
+      name: Missa de sanctissimo Eucharistiae Sacramento
+      registry: 1962-M-votive-eucharist
+      notes: >-
+        Missa de sanctissimo Eucharistiae Sacramento, for Thursday, printed pp. [58]-[60],
+        artifact PDF pp. 866-868, nos. 4624-4635. The page names no Preface, read on the
+        page images of the CMAA facsimile. No day appoints this Mass; the reader chooses
+        it.
+      propers:
+      - name: Introit
+        source: mixed
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 80, verse: 17}
+            end: {chapter: 80, verse: 17}
+          ref: Psalm 80:17
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 80, verse: 2}
+            end: {chapter: 80, verse: 2}
+          ref: Psalm 80:2
+        notes: >-
+          Printed p. [58], artifact PDF p. 866, no. 4624.
+        text: |
+          Cibavit eos ex adipe frumenti: et de petra, melle saturavit eos. (T. P.
+          Alleluia, alleluia.) Exsultate Deo adjutori nostro: jubilate Deo Jacob. ℣.
+          Gloria Patri.
+      - name: Collect
+        notes: >-
+          Printed p. [58], artifact PDF p. 866, no. 4625; the words of the Collect of
+          Corpus Christi, printed out again here.
+        takes_from:
+          mass: corpus-christi
+          proper: Collect
+      - name: Epistle
+        source: scripture
+        verses:
+        - book: 1 Corinthians
+          ranges:
+          - begin: {chapter: 11, verse: 23}
+            end: {chapter: 11, verse: 29}
+          ref: 1 Corinthians 11:23-29
+        notes: >-
+          Printed p. [58], artifact PDF p. 866, no. 4626, printed reference 1 Cor. 11,
+          23-29.
+      - name: Gradual
+        notes: >-
+          Printed p. [59], artifact PDF p. 867, no. 4627; the words of the Gradual of
+          Thursday of the Third Week of Lent, printed out again here. It is left out in
+          Eastertide.
+        takes_from:
+          mass: lent-3-thursday
+          proper: Gradual
+      - name: Alleluia
+        source: mixed
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 6, verse: 56}
+            end: {chapter: 6, verse: 57}
+          ref: John 6:56-57
+        notes: >-
+          Printed p. [59], artifact PDF p. 867, no. 4628.
+        text: |
+          Alleluia, alleluia. ℣. Caro mea vere est cibus, et sanguis meus vere est
+          potus: qui manducat meam carnem, et bibit meum sanguinem, in me manet, et ego
+          in eo. Alleluia.
+        ordinary_disposition:
+          kind: alternative
+          group: eucharist-chant
+          option: regular
+          basis: >-
+            1962 Missal, artifact PDF p. 867, printed p. [59], nos. 4627-4630: after
+            Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Tract
+        source: mixed
+        verses:
+        - book: Malachi
+          ranges:
+          - begin: {chapter: 1, verse: 11}
+            end: {chapter: 1, verse: 11}
+          ref: Malachi 1:11
+        - book: Proverbs
+          ranges:
+          - begin: {chapter: 9, verse: 5}
+            end: {chapter: 9, verse: 5}
+          ref: Proverbs 9:5
+        notes: >-
+          Printed p. [59], artifact PDF p. 867, no. 4629.
+        text: |
+          Ab ortu solis usque ad occasum, magnum est nomen meum in gentibus. ℣. Et in
+          omni loco sacrificatur, et offertur nomini meo oblatio munda: quia magnum est
+          nomen meum in gentibus. ℣. Venite, comedite panem meum: et bibite vinum, quod
+          miscui vobis.
+        ordinary_disposition:
+          kind: alternative
+          group: eucharist-chant
+          option: tract
+          basis: >-
+            1962 Missal, artifact PDF p. 867, printed p. [59], nos. 4627-4630: after
+            Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Alleluia (Tempore paschali)
+        source: mixed
+        verses:
+        - book: Luke
+          ranges:
+          - begin: {chapter: 24, verse: 35}
+            end: {chapter: 24, verse: 35}
+          ref: Luke 24:35
+        - book: John
+          ranges:
+          - begin: {chapter: 6, verse: 56}
+            end: {chapter: 6, verse: 57}
+          ref: John 6:56-57
+        notes: >-
+          Printed p. [59], artifact PDF p. 867, no. 4630.
+        text: |
+          Alleluia, alleluia. ℣. Cognoverunt discipuli Dominum Jesum in fractione panis.
+          Alleluia. ℣. Caro mea vere est cibus, et sanguis meus vere est potus: qui
+          manducat meam carnem, et bibit meum sanguinem, in me manet, et ego in eo.
+          Alleluia.
+        ordinary_disposition:
+          kind: alternative
+          group: eucharist-chant
+          option: paschal
+          basis: >-
+            1962 Missal, artifact PDF p. 867, printed p. [59], nos. 4627-4630: after
+            Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 6, verse: 56}
+            end: {chapter: 6, verse: 59}
+          ref: John 6:56-59
+        notes: >-
+          Printed p. [59], artifact PDF p. 867, no. 4631, printed reference Io. 6, 56-59.
+      - name: Offertory
+        source: mixed
+        verses:
+        - book: Leviticus
+          ranges:
+          - begin: {chapter: 21, verse: 6}
+            end: {chapter: 21, verse: 6}
+          ref: Leviticus 21:6
+        notes: >-
+          Printed p. [59], artifact PDF p. 867, no. 4632.
+        text: |
+          Sacerdotes Domini incensum et panes offerunt Deo: et ideo sancti erunt Deo
+          suo, et non polluent nomen ejus. (T. P. Alleluia.)
+      - name: Secret
+        notes: >-
+          Printed p. [59], artifact PDF p. 867, no. 4633; the words of the Secret of
+          Corpus Christi, printed out again here.
+        takes_from:
+          mass: corpus-christi
+          proper: Secret
+      - name: Communion
+        source: mixed
+        verses:
+        - book: 1 Corinthians
+          ranges:
+          - begin: {chapter: 11, verse: 26}
+            end: {chapter: 11, verse: 27}
+          ref: 1 Corinthians 11:26-27
+        notes: >-
+          Printed p. [59], artifact PDF p. 867, no. 4634.
+        text: |
+          Quotiescumque manducabitis panem hunc, et calicem bibetis, mortem Domini
+          annuntiabitis, donec veniat: itaque quicumque manducaverit panem, vel biberit
+          calicem Domini indigne, reus erit corporis et sanguinis Domini. (T. P.
+          Alleluia.)
+      - name: Postcommunion
+        notes: >-
+          Printed p. [60], artifact PDF p. 868, no. 4635; the words of the Postcommunion
+          of Corpus Christi, printed out again here.
+        takes_from:
+          mass: corpus-christi
+          proper: Postcommunion
+    - key: votive-high-priest
+      name: Missa de D. N. Iesu Christo summo et aeterno Sacerdote
+      registry: 1962-M-votive-high-priest
+      notes: >-
+        Missa de D. N. Iesu Christo summo et aeterno Sacerdote, for Thursday, printed pp.
+        [60]-[61], artifact PDF pp. 868-869, nos. 4636-4647. The Holy See first published
+        this Mass in Acta Apostolicae Sedis 28 (1936), pp. 54-56. The page names no
+        Preface, read on the page images of the CMAA facsimile. No day appoints this Mass;
+        the reader chooses it.
+      propers:
+      - name: Introit
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 109, verse: 4}
+            end: {chapter: 109, verse: 4}
+          ref: Psalms 109:4
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 109, verse: 1}
+            end: {chapter: 109, verse: 1}
+          ref: Psalms 109:1
+        notes: >-
+          Printed p. [60], artifact PDF p. 868, no. 4636, printed reference Ps. 109, 4 and
+          1. The words are Scripture. This Mass was first published in 1936, so no older
+          missal prints the chant, and only its place in Scripture is given.
+      - name: Collect
+        incipit: "Deus, qui, ad majestatis tuae gloriam"
+        source: composed
+        notes: >-
+          Printed p. [60], artifact PDF p. 868, no. 4637.
+        text: |
+          Deus, qui, ad majestatis tuae gloriam et generis humani salutem, Unigenitum
+          tuum summum atque aeternum constituisti Sacerdotem: praesta; ut, quos
+          ministros et mysteriorum suorum dispensatores elegit, in accepto ministerio
+          adimplendo fideles inveniantur. Per eundem Dominum.
+      - name: Epistle
+        source: scripture
+        verses:
+        - book: Hebrews
+          ranges:
+          - begin: {chapter: 5, verse: 1}
+            end: {chapter: 5, verse: 11}
+          ref: Hebrews 5:1-11
+        notes: >-
+          Printed p. [60], artifact PDF p. 868, no. 4638, printed reference Hebr. 5, 1-11.
+      - name: Gradual
+        source: scripture
+        verses:
+        - book: Luke
+          ranges:
+          - begin: {chapter: 4, verse: 18}
+            end: {chapter: 4, verse: 18}
+          ref: Luke 4:18
+        notes: >-
+          Printed p. [60], artifact PDF p. 868, no. 4639, printed reference Luc. 4, 18.
+          The words are Scripture. This Mass was first published in 1936, so no older
+          missal prints the chant, and only its place in Scripture is given.
+      - name: Alleluia
+        source: scripture
+        verses:
+        - book: Hebrews
+          ranges:
+          - begin: {chapter: 7, verse: 24}
+            end: {chapter: 7, verse: 24}
+          ref: Hebrews 7:24
+        notes: >-
+          Printed p. [60], artifact PDF p. 868, no. 4640, printed reference Hebr. 7, 24.
+          The words are Scripture. This Mass was first published in 1936, so no older
+          missal prints the chant, and only its place in Scripture is given.
+        ordinary_disposition:
+          kind: alternative
+          group: high-priest-chant
+          option: regular
+          basis: >-
+            1962 Missal, artifact PDF p. 868-869, printed p. [60]-[61], nos. 4639-4642:
+            after Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Tract
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 9, verse: 33}
+            end: {chapter: 9, verse: 33}
+          - begin: {chapter: 9, verse: 35}
+            end: {chapter: 9, verse: 35}
+          ref: Psalms 9:33,35
+        notes: >-
+          Printed p. [60], artifact PDF p. 868, no. 4641, printed reference Ps. 9, 34-36.
+          The words are Scripture. This Mass was first published in 1936, so no older
+          missal prints the chant, and only its place in Scripture is given.
+        ordinary_disposition:
+          kind: alternative
+          group: high-priest-chant
+          option: tract
+          basis: >-
+            1962 Missal, artifact PDF p. 868-869, printed p. [60]-[61], nos. 4639-4642:
+            after Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Alleluia (Tempore paschali)
+        source: scripture
+        verses:
+        - book: Hebrews
+          ranges:
+          - begin: {chapter: 7, verse: 24}
+            end: {chapter: 7, verse: 24}
+          ref: Hebrews 7:24
+        - book: Luke
+          ranges:
+          - begin: {chapter: 4, verse: 18}
+            end: {chapter: 4, verse: 18}
+          ref: Luke 4:18
+        notes: >-
+          Printed p. [60], artifact PDF p. 868, no. 4642, printed reference Hebr. 7, 24
+          and Luc. 4, 18. The words are Scripture. This Mass was first published in 1936,
+          so no older missal prints the chant, and only its place in Scripture is given.
+        ordinary_disposition:
+          kind: alternative
+          group: high-priest-chant
+          option: paschal
+          basis: >-
+            1962 Missal, artifact PDF p. 868-869, printed p. [60]-[61], nos. 4639-4642:
+            after Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: Luke
+          ranges:
+          - begin: {chapter: 22, verse: 14}
+            end: {chapter: 22, verse: 20}
+          ref: Luke 22:14-20
+        notes: >-
+          Printed p. [61], artifact PDF p. 869, no. 4643, printed reference Luc. 22,
+          14-20.
+      - name: Offertory
+        source: scripture
+        verses:
+        - book: Hebrews
+          ranges:
+          - begin: {chapter: 10, verse: 12}
+            end: {chapter: 10, verse: 12}
+          - begin: {chapter: 10, verse: 14}
+            end: {chapter: 10, verse: 14}
+          ref: Hebrews 10:12,14
+        notes: >-
+          Printed p. [61], artifact PDF p. 869, no. 4644, printed reference Hebr. 10,
+          12-14. The words are Scripture. This Mass was first published in 1936, so no
+          older missal prints the chant, and only its place in Scripture is given.
+      - name: Secret
+        incipit: "Haec munera, Domine, mediator noster Jesus"
+        source: composed
+        notes: >-
+          Printed p. [61], artifact PDF p. 869, no. 4645.
+        text: |
+          Haec munera, Domine, mediator noster Jesus Christus tibi reddat accepta: et
+          nos, una secum, hostias tibi gratas exhibeat: Qui tecum vivit.
+      - name: Communion
+        notes: >-
+          Printed p. [61], artifact PDF p. 869, no. 4646; the words of the Communion of
+          First Sunday of the Passion, printed out again here. For Eastertide the page
+          adds an Alleluia in brackets.
+        takes_from:
+          mass: passion-sunday
+          proper: Communion
+      - name: Postcommunion
+        incipit: "Vivificet nos, quaesumus, Domine, divina quam"
+        source: composed
+        notes: >-
+          Printed p. [61], artifact PDF p. 869, no. 4647.
+        text: |
+          Vivificet nos, quaesumus, Domine, divina quam obtulimus et sumpsimus hostia:
+          ut, perpetua tibi caritate conjuncti, fructum, qui semper maneat, afferamus.
+          Per Dominum nostrum Jesum Christum, Filium tuum: Qui tecum vivit et regnat in
+          unitate.
+    - key: votive-cross
+      name: Missa de sancta Cruce
+      registry: 1962-M-votive-cross
+      notes: >-
+        Missa de sancta Cruce, for Friday, printed pp. [61]-[62], artifact PDF pp.
+        869-870, nos. 4648-4660, read on the page images of the CMAA facsimile. No day
+        appoints this Mass; the reader chooses it.
+      ordinary_appointments:
+        preface: {option: sancta-cruce, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 870 / printed p. [62], Praefatio de sancta Cruce"}
+      propers:
+      - name: Introit
+        notes: >-
+          Printed p. [61], artifact PDF p. 869, no. 4648; the words of the Introit of In
+          Exaltatione S. Crucis, printed out again here. For Eastertide the page adds two
+          Alleluias in brackets.
+        takes_from:
+          mass: exaltatione-s-crucis
+          proper: Introit
+      - name: Collect
+        incipit: "Deus, qui unigeniti Filii tui pretioso"
+        source: composed
+        notes: >-
+          Printed p. [61], artifact PDF p. 869, no. 4649.
+        text: |
+          Deus, qui unigeniti Filii tui pretioso sanguine vivificae Crucis vexillum
+          sanctificare voluisti: concede, quaesumus; eos, qui ejusdem sanctae Crucis
+          gaudent honore, tua quoque ubique protectione gaudere. Per eundem Dominum
+          nostrum Jesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate.
+        ordinary_disposition:
+          kind: alternative
+          group: cross-collect
+          option: regular
+          basis: >-
+            1962 Missal, artifact PDF p. 869, printed p. [61], nos. 4649 and 4650: the
+            second text takes the place of the first in Eastertide.
+      - name: Collect (Tempore paschali)
+        notes: >-
+          Printed p. [61], artifact PDF p. 869, no. 4650; the words of the Oratio of
+          Wednesday of Holy Week, printed out again here.
+        takes_from:
+          mass: holy-wednesday
+          proper: Oratio
+        ordinary_disposition:
+          kind: alternative
+          group: cross-collect
+          option: paschal
+          basis: >-
+            1962 Missal, artifact PDF p. 869, printed p. [61], nos. 4649 and 4650: the
+            second text takes the place of the first in Eastertide.
+      - name: Epistle
+        source: scripture
+        verses:
+        - book: Philippians
+          ranges:
+          - begin: {chapter: 2, verse: 8}
+            end: {chapter: 2, verse: 11}
+          ref: Philippians 2:8-11
+        notes: >-
+          Printed p. [62], artifact PDF p. 870, no. 4651, printed reference Philipp. 2,
+          8-11.
+      - name: Gradual
+        notes: >-
+          Printed p. [62], artifact PDF p. 870, no. 4652; the words of the Gradual of the
+          Exaltation of the Holy Cross, printed out again here with the spelling
+          oboediens. It is left out in Eastertide.
+        takes_from:
+          mass: exaltatione-s-crucis
+          proper: Gradual
+      - name: Alleluia
+        notes: >-
+          Printed p. [62], artifact PDF p. 870, no. 4653; the words of the Alleluia of In
+          Exaltatione S. Crucis, printed out again here.
+        takes_from:
+          mass: exaltatione-s-crucis
+          proper: Alleluia
+        ordinary_disposition:
+          kind: alternative
+          group: cross-chant
+          option: regular
+          basis: >-
+            1962 Missal, artifact PDF p. 870, printed p. [62], nos. 4652-4655: after
+            Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Tract
+        incipit: "Adoramus te, Christe, et benedicimus tibi"
+        source: composed
+        notes: >-
+          Printed p. [62], artifact PDF p. 870, no. 4654.
+        text: |
+          Adoramus te, Christe, et benedicimus tibi: quia per Crucem tuam redemisti
+          mundum. ℣. Tuam Crucem adoramus, Domine, tuam gloriosam recolimus passionem:
+          miserere nostri, qui passus es pro nobis. ℣. O Crux benedicta, quae sola
+          fuisti digna portare Regem caelorum, et Dominum.
+        ordinary_disposition:
+          kind: alternative
+          group: cross-chant
+          option: tract
+          basis: >-
+            1962 Missal, artifact PDF p. 870, printed p. [62], nos. 4652-4655: after
+            Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Alleluia (Tempore paschali)
+        source: mixed
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 95, verse: 10}
+            end: {chapter: 95, verse: 10}
+          ref: Psalm 95:10
+        notes: >-
+          Printed p. [62], artifact PDF p. 870, no. 4655.
+        text: |
+          Alleluia, alleluia. ℣. Dicite in gentibus, quia Dominus regnavit a ligno.
+          Alleluia. ℣. Dulce lignum, dulces clavos, dulcia ferens pondera: quae sola
+          fuisti digna sustinere Regem caelorum, et Dominum. Alleluia.
+        ordinary_disposition:
+          kind: alternative
+          group: cross-chant
+          option: paschal
+          basis: >-
+            1962 Missal, artifact PDF p. 870, printed p. [62], nos. 4652-4655: after
+            Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 20, verse: 17}
+            end: {chapter: 20, verse: 19}
+          ref: Matthew 20:17-19
+        notes: >-
+          Printed p. [62], artifact PDF p. 870, no. 4656, printed reference Mt. 20, 17-19.
+      - name: Offertory
+        incipit: "Protege, Domine, plebem tuam, per signum"
+        source: composed
+        notes: >-
+          Printed p. [62], artifact PDF p. 870, no. 4657.
+        text: |
+          Protege, Domine, plebem tuam, per signum sanctae Crucis, ab omnibus insidiis
+          inimicorum omnium: ut tibi gratam exhibeamus servitutem, et acceptabile fiat
+          sacrificium nostrum. (T. P. Alleluia.)
+      - name: Secret
+        incipit: "Haec oblatio, Domine, quaesumus, ab omnibus"
+        source: composed
+        notes: >-
+          Printed p. [62], artifact PDF p. 870, no. 4658.
+        text: |
+          Haec oblatio, Domine, quaesumus, ab omnibus nos purget offensis: quae in ara
+          Crucis etiam totius mundi tulit offensam. Per eundem Dominum.
+      - name: Communion
+        notes: >-
+          Printed p. [62], artifact PDF p. 870, no. 4659; the words of the Communion of In
+          Exaltatione S. Crucis, printed out again here. For Eastertide the page adds an
+          Alleluia in brackets.
+        takes_from:
+          mass: exaltatione-s-crucis
+          proper: Communion
+      - name: Postcommunion
+        notes: >-
+          Printed p. [62], artifact PDF p. 870, no. 4660; the words of the Postcommunion
+          of In Exaltatione S. Crucis, printed out again here.
+        takes_from:
+          mass: exaltatione-s-crucis
+          proper: Postcommunion
+    - key: votive-passion
+      name: Missa de Passione Domini
+      registry: 1962-M-votive-passion
+      notes: >-
+        Missa de Passione Domini, for Friday, printed pp. [62]-[64], artifact PDF pp.
+        870-872, nos. 4661-4672, read on the page images of the CMAA facsimile. No day
+        appoints this Mass; the reader chooses it.
+      ordinary_appointments:
+        preface: {option: sancta-cruce, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 872 / printed p. [64], Praefatio de sancta Cruce"}
+      propers:
+      - name: Introit
+        source: mixed
+        verses:
+        - book: Philippians
+          ranges:
+          - begin: {chapter: 2, verse: 8}
+            end: {chapter: 2, verse: 9}
+          ref: Philippians 2:8-9
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 88, verse: 2}
+            end: {chapter: 88, verse: 2}
+          ref: Psalm 88:2
+        notes: >-
+          Printed p. [62], artifact PDF p. 870, no. 4661.
+        text: |
+          Humiliavit semetipsum Dominus Jesus Christus usque ad mortem, mortem autem
+          crucis: propter quod et Deus exaltavit illum, et donavit illi nomen, quod est
+          super omne nomen. (T. P. Alleluia, alleluia.) Misericordias Domini in aeternum
+          cantabo: in generationem et generationem. ℣. Gloria Patri.
+      - name: Collect
+        incipit: "Domine Jesu Christe, qui de caelis"
+        source: composed
+        notes: >-
+          Printed p. [63], artifact PDF p. 871, no. 4662.
+        text: |
+          Domine Jesu Christe, qui de caelis ad terram de sinu Patris descendisti, et
+          sanguinem tuum pretiosum in remissionem peccatorum nostrorum fudisti: te
+          humiliter deprecamur; ut in die judicii ad dexteram tuam audire mereamur:
+          Venite, benedicti: Qui cum eodem Deo Patre et Spiritu Sancto vivis et regnas
+          Deus, per omnia.
+      - name: Lesson
+        source: scripture
+        verses:
+        - book: Zechariah
+          ranges:
+          - begin: {chapter: 12, verse: 10}
+            end: {chapter: 12, verse: 11}
+          - begin: {chapter: 13, verse: 6}
+            end: {chapter: 13, verse: 7}
+          ref: Zechariah 12:10-11; 13:6-7
+        notes: >-
+          Printed p. [63], artifact PDF p. 871, no. 4663, printed reference Zach. 12,
+          10-11; 13, 6-7.
+      - name: Gradual
+        source: mixed
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 68, verse: 21}
+            end: {chapter: 68, verse: 22}
+          ref: Psalm 68:21-22
+        notes: >-
+          Printed p. [63], artifact PDF p. 871, no. 4664. It is left out in Eastertide.
+        text: |
+          Improperium exspectavit cor meum, et miseriam: et sustinui, qui simul mecum
+          contristaretur, et non fuit: consolantem me quaesivi, et non inveni. ℣.
+          Dederunt in escam meam fel, et in siti mea potaverunt me aceto.
+      - name: Alleluia
+        incipit: "Alleluia, alleluia. ℣. Ave, Rex noster"
+        source: composed
+        notes: >-
+          Printed p. [63], artifact PDF p. 871, no. 4665.
+        text: |
+          Alleluia, alleluia. ℣. Ave, Rex noster: tu solus nostros es miseratus errores:
+          Patri oboediens, ductus es ad crucifigendum, ut agnus mansuetus ad occisionem.
+          Alleluia.
+        ordinary_disposition:
+          kind: alternative
+          group: passion-chant
+          option: regular
+          basis: >-
+            1962 Missal, artifact PDF p. 871, printed p. [63], nos. 4664-4667: after
+            Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Tract
+        source: mixed
+        verses:
+        - book: Isaiah
+          ranges:
+          - begin: {chapter: 53, verse: 4}
+            end: {chapter: 53, verse: 5}
+          ref: Isaiah 53:4-5
+        notes: >-
+          Printed p. [63], artifact PDF p. 871, no. 4666.
+        text: |
+          Vere languores nostros ipse tulit, et dolores nostros ipse portavit. ℣. Et nos
+          putavimus eum quasi leprosum, et percussum a Deo, et humiliatum. ℣. Ipse autem
+          vulneratus est propter iniquitates nostras, attritus est propter scelera
+          nostra. ℣. Disciplina pacis nostrae super eum: et livore ejus sanati sumus.
+        ordinary_disposition:
+          kind: alternative
+          group: passion-chant
+          option: tract
+          basis: >-
+            1962 Missal, artifact PDF p. 871, printed p. [63], nos. 4664-4667: after
+            Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Alleluia (Tempore paschali)
+        incipit: "Alleluia, alleluia. ℣. Ave, Rex noster"
+        source: composed
+        notes: >-
+          Printed p. [63], artifact PDF p. 871, no. 4667.
+        text: |
+          Alleluia, alleluia. ℣. Ave, Rex noster: tu solus nostros es miseratus errores:
+          Patri oboediens, ductus es ad crucifigendum, ut agnus mansuetus ad occisionem.
+          Alleluia. ℣. Tibi gloria, hosanna: tibi triumphus et victoria: tibi summae
+          laudis et honoris corona. Alleluia.
+        ordinary_disposition:
+          kind: alternative
+          group: passion-chant
+          option: paschal
+          basis: >-
+            1962 Missal, artifact PDF p. 871, printed p. [63], nos. 4664-4667: after
+            Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 19, verse: 28}
+            end: {chapter: 19, verse: 35}
+          ref: John 19:28-35
+        notes: >-
+          Printed p. [63], artifact PDF p. 871, no. 4668, printed reference Io. 19, 28-35.
+      - name: Offertory
+        incipit: "Insurrexerunt in me viri iniqui: absque"
+        source: composed
+        notes: >-
+          Printed p. [64], artifact PDF p. 872, no. 4669.
+        text: |
+          Insurrexerunt in me viri iniqui: absque misericordia quaesierunt me
+          interficere: et non pepercerunt in faciem meam spuere: lanceis suis
+          vulneraverunt me, et concussa sunt omnia ossa mea. (T. P. Alleluia.)
+      - name: Secret
+        incipit: "Oblatum tibi, Domine, sacrificium, intercedente unigeniti"
+        source: composed
+        notes: >-
+          Printed p. [64], artifact PDF p. 872, no. 4670.
+        text: |
+          Oblatum tibi, Domine, sacrificium, intercedente unigeniti Filii tui Passione,
+          vivificet nos semper et muniat: Qui tecum vivit et regnat in unitate.
+      - name: Communion
+        source: mixed
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 21, verse: 17}
+            end: {chapter: 21, verse: 18}
+          ref: Psalm 21:17-18
+        notes: >-
+          Printed p. [64], artifact PDF p. 872, no. 4671.
+        text: |
+          Foderunt manus meas et pedes meos: dinumeraverunt omnia ossa mea. (T. P.
+          Alleluia.)
+      - name: Postcommunion
+        incipit: "Domine Jesu Christe, Fili Dei vivi"
+        source: composed
+        notes: >-
+          Printed p. [64], artifact PDF p. 872, no. 4672.
+        text: |
+          Domine Jesu Christe, Fili Dei vivi, qui hora sexta pro redemptione mundi
+          Crucis patibulum ascendisti, et sanguinem tuum pretiosum in remissionem
+          peccatorum nostrorum fudisti: te humiliter deprecamur; ut, post obitum
+          nostrum, paradisi januas nos gaudenter introire concedas: Qui vivis et regnas
+          cum Deo Patre in unitate.
+    - key: votive-sacred-heart
+      name: Missa de Ssmo Corde Iesu
+      registry: 1962-M-votive-sacred-heart
+      notes: >-
+        Missa de Ssmo Corde Iesu, for Friday, printed pp. [64]-[66], artifact PDF pp.
+        872-874, nos. 4673-4686, read on the page images of the CMAA facsimile. No day
+        appoints this Mass; the reader chooses it.
+      ordinary_appointments:
+        preface: {option: sacro-corde, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 873 / printed p. [65], Praefatio de Ssmo Corde Iesu"}
+      propers:
+      - name: Introit
+        notes: >-
+          Printed p. [64], artifact PDF p. 872, no. 4673; the words of the Introit of the
+          feast, printed out again here.
+        takes_from:
+          mass: sacred-heart
+          proper: Introit
+      - name: Collect
+        notes: >-
+          Printed p. [64], artifact PDF p. 872, no. 4674; the words of the Collect of the
+          feast, printed out again here.
+        takes_from:
+          mass: sacred-heart
+          proper: Collect
+      - name: Epistle
+        source: scripture
+        verses:
+        - book: Ephesians
+          ranges:
+          - begin: {chapter: 3, verse: 8}
+            end: {chapter: 3, verse: 19}
+          ref: Ephesians 3:8-19
+        notes: >-
+          Printed p. [64], artifact PDF p. 872, no. 4675, printed reference Ephes. 3,
+          8-19.
+      - name: Gradual
+        notes: >-
+          Printed p. [65], artifact PDF p. 873, no. 4676; the words of the Gradual of the
+          feast, printed out again here.
+        takes_from:
+          mass: sacred-heart
+          proper: Gradual
+      - name: Alleluia
+        notes: >-
+          Printed p. [65], artifact PDF p. 873, no. 4677; the words of the Alleluia of the
+          feast, printed out again here.
+        takes_from:
+          mass: sacred-heart
+          proper: Alleluia
+        ordinary_disposition:
+          kind: alternative
+          group: sacred-heart-chant
+          option: regular
+          basis: >-
+            1962 Missal, artifact PDF p. 873, printed p. [65], nos. 4676-4679: after
+            Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Tract
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 102, verse: 8}
+            end: {chapter: 102, verse: 10}
+          ref: Psalms 102:8-10
+        notes: >-
+          Printed p. [65], artifact PDF p. 873, no. 4678, printed reference Ps. 102, 8-10.
+          The words are Scripture, and only their place is given.
+        ordinary_disposition:
+          kind: alternative
+          group: sacred-heart-chant
+          option: tract
+          basis: >-
+            1962 Missal, artifact PDF p. 873, printed p. [65], nos. 4676-4679: after
+            Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Alleluia (Tempore paschali)
+        source: scripture
+        verses:
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 11, verse: 29}
+            end: {chapter: 11, verse: 29}
+          ref: Matthew 11:29
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 11, verse: 28}
+            end: {chapter: 11, verse: 28}
+          ref: Matthew 11:28
+        notes: >-
+          Printed p. [65], artifact PDF p. 873, no. 4679, printed reference Matth. 11, 29
+          et 28. The words are Scripture, and only their place is given.
+        ordinary_disposition:
+          kind: alternative
+          group: sacred-heart-chant
+          option: paschal
+          basis: >-
+            1962 Missal, artifact PDF p. 873, printed p. [65], nos. 4676-4679: after
+            Septuagesima the Tract takes the place of the Alleluia and its verse; in
+            Eastertide the Gradual is left out and the two Alleluia verses are said in its
+            place.
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 19, verse: 31}
+            end: {chapter: 19, verse: 37}
+          ref: John 19:31-37
+        notes: >-
+          Printed p. [65], artifact PDF p. 873, no. 4680, printed reference Io. 19, 31-37.
+      - name: Offertory
+        notes: >-
+          Printed p. [65], artifact PDF p. 873, no. 4681; the words of the Offertory of
+          the feast, printed out again here.
+        takes_from:
+          mass: sacred-heart
+          proper: Offertory
+        ordinary_disposition:
+          kind: alternative
+          group: sacred-heart-offertory
+          option: regular
+          basis: >-
+            1962 Missal, artifact PDF p. 873, printed p. [65], nos. 4681 and 4682: the
+            second text takes the place of the first in Eastertide.
+      - name: Offertory (Tempore paschali)
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 39, verse: 7}
+            end: {chapter: 39, verse: 9}
+          ref: Psalms 39:7-9
+        notes: >-
+          Printed p. [65], artifact PDF p. 873, no. 4682, printed reference Ps. 39, 7-9.
+          The words are Scripture, and only their place is given.
+        ordinary_disposition:
+          kind: alternative
+          group: sacred-heart-offertory
+          option: paschal
+          basis: >-
+            1962 Missal, artifact PDF p. 873, printed p. [65], nos. 4681 and 4682: the
+            second text takes the place of the first in Eastertide.
+      - name: Secret
+        notes: >-
+          Printed p. [65], artifact PDF p. 873, no. 4683; the words of the Secret of the
+          feast, printed out again here.
+        takes_from:
+          mass: sacred-heart
+          proper: Secret
+      - name: Communion
+        notes: >-
+          Printed p. [66], artifact PDF p. 874, no. 4684; the words of the Communion of
+          the feast, printed out again here.
+        takes_from:
+          mass: sacred-heart
+          proper: Communion
+        ordinary_disposition:
+          kind: alternative
+          group: sacred-heart-communion
+          option: regular
+          basis: >-
+            1962 Missal, artifact PDF p. 874, printed p. [66], nos. 4684 and 4685: the
+            second text takes the place of the first in Eastertide.
+      - name: Communion (Tempore paschali)
+        source: scripture
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 7, verse: 37}
+            end: {chapter: 7, verse: 37}
+          ref: John 7:37
+        notes: >-
+          Printed p. [66], artifact PDF p. 874, no. 4685, printed reference Io. 7, 37. The
+          words are Scripture, and only their place is given.
+        ordinary_disposition:
+          kind: alternative
+          group: sacred-heart-communion
+          option: paschal
+          basis: >-
+            1962 Missal, artifact PDF p. 874, printed p. [66], nos. 4684 and 4685: the
+            second text takes the place of the first in Eastertide.
+      - name: Postcommunion
+        notes: >-
+          Printed p. [66], artifact PDF p. 874, no. 4686; the words of the Postcommunion
+          of the feast, printed out again here.
+        takes_from:
+          mass: sacred-heart
+          proper: Postcommunion
