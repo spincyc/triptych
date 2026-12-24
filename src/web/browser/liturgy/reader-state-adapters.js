@@ -113,11 +113,12 @@
    * Mass of a solemnity: Normae universales n. 11 and the Missal's rubric at
    * the vigil itself) is not a coequal choice on the solemnity's date, so the
    * Day entrance leaves it out there; it stays reachable by an explicit form.
+   * So does a form that this edition's own book does not print.
    * The Propers entrance is date-independent and offers every form.
    */
   function dayOfferedForms(forms) {
     const own = forms.filter(function (form) {
-      return !(form.celebrated && form.celebrated.when === 'evening-before');
+      return !(form.celebrated && form.celebrated.when === 'evening-before') && !form.absent_from_book;
     });
     return own.length ? own : forms;
   }

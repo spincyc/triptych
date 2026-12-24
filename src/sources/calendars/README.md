@@ -897,8 +897,9 @@ Wednesdays, both forms of each Ember Saturday, and Wednesday of the fourth
 week of Lent. Each `[[lesson_frames]]` entry identifies a Mass and form,
 the consecutive Proper occurrences following the Kyrie, the prayer following
 the greeting, and the final reading and chants. The printed locus establishes
-the posture cues and whether the Gloria intervenes. The calendar of the 1920 typical edition
-has its own `withheld_frames` entries at these coordinates.
+the posture cues and whether the Gloria intervenes. The Ordinary of the 1920 typical edition
+declares its own rows, without the shorter forms, which its book does not print. Its
+calendar names those under `withheld_frames` with `absent_from_book: true`.
 
 A fully seated special 1962 Mass can declare `full` with its source basis.
 The corresponding `special_mass_frames` entry in the Ordinary inventory

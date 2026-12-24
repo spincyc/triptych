@@ -329,6 +329,25 @@ class HistoricalProperIntegrityTest(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "complete foreign groups"):
                     _calendars._apply_departures(changed, base, "roman-1962")
 
+    def test_the_older_book_has_no_shorter_ember_saturday(self):
+        masses = _calendars.mass_index(_calendars.load_document(CALENDARS, "roman-pre-1955"))
+        absent = {(key, form["id"]) for key, mass in masses.items() for form in mass.get("forms") or []
+                  if form.get("absent_from_book")}
+        self.assertEqual(absent, {(f"{season}-ember-saturday", "shorter")
+                                  for season in ("advent", "lent-1", "pentecost", "september")})
+        # No other Mass of the calendar withholds its Order on this ground.
+        withheld = {(key, form.get("id", "main")) for key, mass in masses.items() for form in mass.get("forms") or [mass]
+                    if (form.get("ordinary_frame") or {}).get("applicability") == "unavailable"}
+        self.assertEqual(withheld, absent)
+        later = _calendars.load_document(CALENDARS, "roman-1962")
+        self.assertFalse(any(form.get("absent_from_book") for mass in _calendars.mass_index(later).values()
+                             for form in mass.get("forms") or []))
+        declared = {"basis": "why", "forms": [{"mass": "lent-1-monday", "form_id": "main", "proper": "Collect", "occurrence": 1}]}
+        document = {**_calendars.load_document(CALENDARS, "roman-pre-1955"), "withheld_frames": declared}
+        for change in ({"absent_from_book": True}, {"absent_from_book": False}, {"other": 1}):
+            with self.subTest(change=change), self.assertRaisesRegex(ValueError, "withheld_frames"):
+                _calendars._withhold_inherited_frames({**document, "withheld_frames": declared | change})
+
     def test_the_older_passions_begin_earlier_and_end_with_a_last_part(self):
         raw = _calendars.load_document(CALENDARS, "roman-pre-1955", effective=False)
         base = _calendars.load_document(CALENDARS, "roman-1962")

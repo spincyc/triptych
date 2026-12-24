@@ -1433,28 +1433,32 @@ def without_unsaid_words(proper: dict, date: str) -> dict:
 
 
 # A recension inherits a formulary's words through `text_from`, not a seat its
-# BASE Ordinary declares for them (2026-11-13). The roman-1962 Ordinary seats the
-# Lenten prayer over the people through its finite `proper_rites` declaration
-# (RGMR 506), so those 1962 formularies no longer withhold their frame. A
-# recension whose own Ordinary leaves such a Proper unplaced names each exact
-# inherited coordinate whose generic frame therefore stays withheld:
+# BASE Ordinary declares for them (2026-11-13). A recension whose own Ordinary
+# leaves such a Proper unplaced names each exact inherited coordinate whose
+# generic frame therefore stays withheld:
 #
 #     withheld_frames:
 #       basis: >- why this recension's Ordinary has no seat for these rows
+#       absent_from_book: true
 #       forms:
-#       - {mass: ash-wednesday, form_id: main, proper: Oratio super populum, occurrence: 1}
+#       - {mass: lent-1-ember-saturday, form_id: shorter, proper: Lesson, occurrence: 1}
 #
 # Only an inherited form that holds the named occurrence and has no frame of its
 # own may be named; a stated departure records its frame on its own row.
+# `absent_from_book` says that this recension's book does not print these forms.
+# A day then opens the remaining form without asking; an explicit form still
+# reaches them.
 WITHHELD_FRAMES = "withheld_frames"
+ABSENT_FROM_BOOK = "absent_from_book"
 
 
 def _withhold_inherited_frames(document: dict) -> dict:
     declared = document.get(WITHHELD_FRAMES)
     if declared is None:
         return document
-    if not isinstance(declared, dict) or set(declared) != {"basis", "forms"}:
-        raise ValueError(f"{WITHHELD_FRAMES} requires exactly basis and forms")
+    if (not isinstance(declared, dict) or set(declared) - {ABSENT_FROM_BOOK} != {"basis", "forms"}
+            or declared.get(ABSENT_FROM_BOOK, True) is not True):
+        raise ValueError(f"{WITHHELD_FRAMES} requires exactly basis and forms, and may say {ABSENT_FROM_BOOK}: true")
     basis = declared["basis"]
     rows = declared["forms"]
     if not isinstance(basis, str) or not basis.strip():
@@ -1497,6 +1501,10 @@ def _withhold_inherited_frames(document: dict) -> dict:
                                      f"{coordinate['proper']!r} occurrence {coordinate['occurrence']}")
                 if "ordinary_frame" in holder or "ordinary_frame" in mass:
                     raise ValueError(f"{WITHHELD_FRAMES}.{target[0]}/{target[1]} already declares a frame")
+                if ABSENT_FROM_BOOK in declared:
+                    if holder is mass:
+                        raise ValueError(f"{WITHHELD_FRAMES}.{target[0]}: only one of several forms may be absent")
+                    holder[ABSENT_FROM_BOOK] = True
                 holder["ordinary_frame"] = dict(frame)
                 seen.add(target)
             masses.append(mass)

@@ -976,7 +976,7 @@ def propers_of(
             ),
             **{
                 field: source_form[field]
-                for field in ("ordinary_appointments", "celebrated")
+                for field in ("ordinary_appointments", "celebrated", "absent_from_book")
                 if field in source_form
             },
         })
@@ -1056,10 +1056,11 @@ def propers_of(
     elif forms and len(forms) > 1 and requested_form is None:
         # The same rule as `dayOfferedForms` in reader-state-adapters.js: a
         # vigil Mass its book appoints for the evening BEFORE is not a coequal
-        # choice on the solemnity's own date (Normae universales n. 11).
+        # choice on the solemnity's own date (Normae universales n. 11), and a
+        # form that this edition's book does not print is not a choice at all.
         own = [
             one for one in forms
-            if (one.get("celebrated") or {}).get("when") != "evening-before"
+            if (one.get("celebrated") or {}).get("when") != "evening-before" and not one.get("absent_from_book")
         ]
         if len(own) == 1:
             selected_form = own[0]["id"]

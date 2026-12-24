@@ -304,6 +304,13 @@ if (days) {
   assert.deepEqual(lessons('2026-05-30', 'pentecost-ember-saturday', 'longer').slice(-8), ['Fifth Lesson', 'Fifth Alleluia',
     'Gloria', 'greeting', 'Oratio (Oremus)+', 'Epistle', 'Tract', 'Sequence']);
 
+  // A day opens the one form the book prints. The later book's shorter form stays reachable.
+  for (const [date, key] of [['2026-02-28', 'lent-1-ember-saturday'], ['2026-05-30', 'pentecost-ember-saturday'],
+    ['2026-12-19', 'advent-ember-saturday']]) {
+    assert.equal(read(date, key).resolved.form, 'longer');
+    assert(!read(date, key, 'shorter').events.some(event => event.id.startsWith('ordinary-element/')));
+  }
+
   // The Passion begins at once. The prayers before the Gospel stand before its last part.
   for (const [date, key, name] of [['2026-03-29', 'palm-sunday', 'Matthew'], ['2026-03-31', 'holy-tuesday', 'Mark'],
     ['2026-04-01', 'holy-wednesday', 'Luke']]) {

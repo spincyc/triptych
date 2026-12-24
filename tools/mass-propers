@@ -4899,6 +4899,8 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
                     )
                 if "celebrated" in form:
                     built_form["celebrated"] = public_form_celebrated(form["celebrated"])
+                if form.get("absent_from_book") is True:
+                    built_form["absent_from_book"] = True
                 form_links = [link for link in witness_links.get((mass["key"], form["id"]), [])
                               if link["scope"] == "form"]
                 if form_links:
