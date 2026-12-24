@@ -408,7 +408,7 @@ class LiturgyReaderVisualResetTest(unittest.TestCase):
         self.assertIn("row[PUBLIC_KEYS.cycle] = alternative.cycle", proper_events)
         self.assertIn("updates[PUBLIC_KEYS.translationWitness]", propers)
         self.assertIn("function reasoningApparatus(branch, rubrics)", day)
-        self.assertIn("function commitResultDocuments(rows, assembled, state, showWhy)", day)
+        self.assertIn("function commitResultDocument(row, assembled, state, showWhy)", day)
         self.assertIn("territorial-branch", day)
         self.assertNotIn("TriptychDayApparatus", day)
 

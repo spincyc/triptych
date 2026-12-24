@@ -100,8 +100,8 @@ console.log('PASS source-owned groups and changed-intermediate refusal');
             self.assertTrue(any("conclusion-execution" in block["classes"] for block in blocks))
             self.assertEqual(sum("conclusion-response" in block["classes"] for block in blocks), 1)
             text = " ".join(run["text"] for block in blocks for run in block["runs"])
-            self.assertIn("for this appointed prayer", text)
-            self.assertIn("Source quotation", text)
+            self.assertIn("The ending is written out in full.", text)
+            self.assertIn("The prayer as the book prints it", text)
 
     def test_spaced_proper_name_uses_exact_nested_coverage_identity(self):
         script = r"""

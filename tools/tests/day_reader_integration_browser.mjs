@@ -117,7 +117,7 @@ function staticServer() {
         claimedGate.claim(relative);
         await claimedGate.releasedSignal;
       }
-      if (relative.endsWith('/structure/calendar/roman-1962/2121.json')) {
+      if (relative.endsWith('/structure/calendar/roman-1962/2121.json.gz')) {
         response.writeHead(200, {
           'content-type': 'application/json', 'cache-control': 'no-store'
         });
@@ -2561,7 +2561,7 @@ async function runAssertions(cdp, base) {
   await test('a superseded slow failure cannot replace a newer valid result', async () => {
     const gate = await beginGatedCandidate(
       cdp, base, STATES.loadFailure,
-      (relative) => relative.endsWith('/structure/calendar/roman-1962/2121.json'),
+      (relative) => relative.endsWith('/structure/calendar/roman-1962/2121.json.gz'),
       'slow malformed calendar response'
     );
     try {
@@ -2604,7 +2604,7 @@ async function runAssertions(cdp, base) {
   await test('history navigation owns the final state while an older render is loading', async () => {
     await navigateCandidate(cdp, base, STATES.roman);
     const gate = armResponseGate(
-      (relative) => relative.endsWith('/structure/calendar/roman-1962/2027.json')
+      (relative) => relative.endsWith('/structure/calendar/roman-1962/2027.json.gz')
     );
     try {
       await evaluate(cdp, `location.hash = ${JSON.stringify(STATES.slowYear.replace(/^#/, ''))}`);

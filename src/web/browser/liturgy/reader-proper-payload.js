@@ -367,7 +367,7 @@
       const stamp = Date.parse(date + 'T00:00:00Z');
       if (Number.isNaN(stamp) || new Date(stamp).toISOString().slice(0, 10) !== date) return [];
       paths.push('structure/rubrics/index.json', 'structure/rubrics/' + missal + '.json',
-        'structure/calendar/' + missal + '/' + date.slice(0, 4) + '.json');
+        'structure/calendar/' + missal + '/' + date.slice(0, 4) + '.json.gz');
     } else {
       const mass = params.get('mass') || '';
       if (!HINTED_TYPES.includes(params.get('type')) ||

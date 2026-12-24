@@ -114,7 +114,7 @@ def responses() -> dict[str, str]:
         held[DATA + f"structure/rubrics/{one}.json"] = {"calendar": one, "edition": one}
         held[DATA + f"structure/propers/{one}.json"] = structure(one)
         for year in (2026, 2027):
-            held[DATA + f"structure/calendar/{one}/{year}.json"] = {
+            held[DATA + f"structure/calendar/{one}/{year}.json.gz"] = {
                 "calendar": one, "civil_year": year, "days": {}}
     text = {path: json.dumps(value) for path, value in held.items()}
     text[DATA + "blank.html"] = "<!doctype html><title>Elsewhere</title>"

@@ -17,7 +17,7 @@ REPOSITORY = Path(__file__).resolve().parents[2]
 if str(REPOSITORY / "scripts") not in sys.path:
     sys.path.insert(0, str(REPOSITORY / "scripts"))
 
-from _gzip_packs import MASS_PACKS_BUCKETS, bucket_name, canonical_json_bytes, gzip_bytes, write_gzip_json
+from _gzip_packs import MASS_PACKS_BUCKETS, bucket_name, bucket_name_at, canonical_json_bytes, gzip_bytes, write_gzip_json
 
 try:
     from .test_public_alpha_quarantine import install_test_quarantine
@@ -73,7 +73,7 @@ class PublicAlphaPacksTest(unittest.TestCase):
         write_gzip_json(path, payload)
         return path
 
-    def make_packed_propers(self, *, extra_mass_in_pack: bool = False, mutate_mass=None) -> None:
+    def make_packed_propers(self, *, extra_mass_in_pack: bool = False, mutate_mass=None, stray=None) -> None:
         calendar = "roman-1962"
         mass = {
             "key": "pentecost-sunday",
@@ -156,7 +156,11 @@ class PublicAlphaPacksTest(unittest.TestCase):
         self.write(f"src/web/data/structure/propers/{calendar}.json.gz", gzip_bytes(structure_body.encode("utf-8")))
         self.write_gz_json(f"src/web/data/structure/propers/reader/{calendar}.json.gz", reader)
         self.write_gz_json(f"src/web/data/structure/propers/catalog/{calendar}.json.gz", catalog)
-        self.write_gz_json(f"src/web/data/structure/propers/mass-packs/{calendar}/{bucket}.json.gz", pack)
+        # Every bucket is a file; those without a Mass are empty.
+        for index in range(MASS_PACKS_BUCKETS):
+            name = bucket_name_at(index, MASS_PACKS_BUCKETS)
+            body = pack if name == bucket else stray if stray and index == 0 else {}
+            self.write_gz_json(f"src/web/data/structure/propers/mass-packs/{calendar}/{name}.json.gz", body)
         self.write_json("src/web/data/structure/propers/index.json", {
             "default": calendar,
             "missals": [{
@@ -181,6 +185,10 @@ class PublicAlphaPacksTest(unittest.TestCase):
         self.assertIn(f"browse/structure/propers/mass-packs/roman-1962/{bucket}.json.gz", copied)
 
         self.make_packed_propers(extra_mass_in_pack=True)
+        with self.assertRaisesRegex(self.tool.ReleaseError, "extra Masses"):
+            self.tool.web_data_files()
+
+        self.make_packed_propers(stray={"rogue-mass": {}})
         with self.assertRaisesRegex(self.tool.ReleaseError, "extra Masses"):
             self.tool.web_data_files()
 

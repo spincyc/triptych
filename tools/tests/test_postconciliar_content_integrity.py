@@ -191,10 +191,10 @@ class PostconciliarContentIntegrityTest(unittest.TestCase):
         carried_rules = {
             row["id"]: re.compile(row.get("key_matches") or "|".join(map(re.escape, row["keys"])))
             for row in rubrics["assignment"]
-            if "weekday" in str(row.get("id") or "")
+            if ("weekday" in str(row.get("id") or "") or row.get("id") == "ash-wednesday-carried")
             and str(row.get("id") or "").endswith("-carried")
         }
-        self.assertEqual(len(carried_rules), 9)
+        self.assertEqual(len(carried_rules), 10)
         weekday_keys = {
             mass["key"]
             for _, _, mass in self.rows
@@ -1197,6 +1197,9 @@ process.stdout.write(JSON.stringify(results));
         for frame in self.ordinary.get("special_mass_frames") or []:
             for part in frame.get("parts") or []:
                 referenced |= {str(part[key]) for key in part if key.startswith("absent_")}
+        # The generator itself says of a part of the day that Spanish is found outside.
+        served = read_json("structure/ordinary/postconciliar.json", ROOT)["absences"]
+        referenced |= {row["key"] for row in served if row["count"] and row["kind"] == "outside-layer"}
 
         self.assertEqual(referenced, set(declared))
 

@@ -26,6 +26,7 @@ from __future__ import annotations
 
 import copy
 from dataclasses import dataclass
+import functools
 import hashlib
 import json
 from pathlib import Path
@@ -131,16 +132,23 @@ FORMULA_WORDS = frozenset(
 
 def words(text: str) -> list[str]:
     """The words of a text, folded only by the declared transformations."""
+    return list(_words(text))
+
+
+@functools.lru_cache(maxsize=1 << 15)
+def _words(text: str) -> tuple[str, ...]:
     text = unicodedata.normalize("NFD", text)
     text = "".join(c for c in text if not unicodedata.combining(c)).lower()
     for old, new in (("æ", "ae"), ("œ", "ae"), ("oe", "ae"), ("j", "i"), ("v", "u")):
         text = text.replace(old, new)
-    found = []
-    for word in re.findall(r"[a-z]+", text):
-        for pattern, to in SPELLINGS:
-            word = pattern.sub(to, word)
-        found.append(word)
-    return found
+    return tuple(_spelled(word) for word in re.findall(r"[a-z]+", text))
+
+
+@functools.lru_cache(maxsize=None)
+def _spelled(word: str) -> str:
+    for pattern, to in SPELLINGS:
+        word = pattern.sub(to, word)
+    return word
 
 
 def split(text: str, conclusion: str) -> str:

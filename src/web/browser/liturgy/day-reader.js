@@ -451,11 +451,11 @@
     const loadsOrdinary = needsOrdinary || missal === 'roman-1962';
     const ordRow = loadsOrdinary && !needsOrdinary &&
       (manifests.ordinaryIndex.calendars || []).find(r => r.calendar === missal);
-    const paths = ['structure/rubrics/' + missal + '.json', 'structure/calendar/' + missal + '/' + year + '.json'];
+    const paths = ['structure/rubrics/' + missal + '.json', 'structure/calendar/' + missal + '/' + year + '.json.gz'];
     if (loadsOrdinary) paths.push(ordRow?.proper_rites_file || 'structure/ordinary/' + missal + '.json');
     const peer = requestedMode === 'compare' ? parsed.recognized['peer-missal'] : null;
     if (peer) paths.push('structure/rubrics/' + peer + '.json',
-      'structure/calendar/' + peer + '/' + year + '.json');
+      'structure/calendar/' + peer + '/' + year + '.json.gz');
     window.LiturgyReaderProperPayload?.warmDay({
       load, index: manifests.propersIndex, missal, parsed,
       mode: requestedMode, needsOrdinary

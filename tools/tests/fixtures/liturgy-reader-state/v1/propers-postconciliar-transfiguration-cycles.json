@@ -59,6 +59,8 @@
         "editionSlotLabel": "Entrance Antiphon",
         "selected": {
           "kind": "composed",
+          "language": "la",
+          "missing": false,
           "bible": null,
           "numbering": null,
           "cycle": null,
@@ -85,12 +87,16 @@
         "editionSlotLabel": "Collect",
         "selected": {
           "kind": "composed",
+          "language": "la",
+          "missing": true,
           "bible": null,
           "numbering": null,
           "cycle": null,
           "references": [],
           "availability": "unavailable",
-          "rights": null
+          "rights": null,
+          "held": false,
+          "reason": "latin-withheld"
         },
         "sourceHooks": [
           {
@@ -323,12 +329,16 @@
         "editionSlotLabel": "Prayer over the Offerings",
         "selected": {
           "kind": "composed",
+          "language": "la",
+          "missing": true,
           "bible": null,
           "numbering": null,
           "cycle": null,
           "references": [],
           "availability": "unavailable",
-          "rights": null
+          "rights": null,
+          "held": false,
+          "reason": "latin-withheld"
         },
         "sourceHooks": [
           {
@@ -377,6 +387,8 @@
         "editionSlotLabel": "Prayer after Communion",
         "selected": {
           "kind": "composed",
+          "language": "la",
+          "missing": false,
           "bible": null,
           "numbering": null,
           "cycle": null,
@@ -436,6 +448,6 @@
     ],
     "unresolvedChoices": [],
     "url": null,
-    "semanticHash": "b23925371f56901a4800f08a099023d3a9ac554943b592d5547382eee416503f"
+    "semanticHash": "d9cd20f0f7e24be050624ebd1156ca2e582e0cc6a825ec80d70ca71c16033141"
   }
 }

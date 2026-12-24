@@ -22,6 +22,7 @@ from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _product_data import browser_data_root
+from _gzip_packs import read_json_or_gz
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -407,10 +408,10 @@ class LiturgicalYearUnresolvedScopeTests(unittest.TestCase):
     def setUpClass(cls) -> None:
         if not rubrics.shutil.which("node"):
             raise unittest.SkipTest("node is not installed")
-        year_path = DATA.parent / "calendar" / "postconciliar" / "2026.json"
+        year_path = DATA.parent / "calendar" / "postconciliar" / "2026.json.gz"
         if not year_path.is_file():
             raise unittest.SkipTest(f"no calendar year file at {year_path}")
-        year = json.loads(year_path.read_text(encoding="utf-8"))
+        year = read_json_or_gz(year_path)
         owner = next(
             row
             for row in year["liturgical_years"]
@@ -502,10 +503,10 @@ class ActiveCalendarRefusalTests(unittest.TestCase):
                     "why": "this would choose the last Sunday if the refusal did not stop ranking",
                 }
             ]
-            year_path = DATA.parent / "calendar" / calendar / "2038.json"
+            year_path = DATA.parent / "calendar" / calendar / "2038.json.gz"
             if not year_path.is_file():
                 raise unittest.SkipTest(f"no calendar year file at {year_path}")
-            year = json.loads(year_path.read_text(encoding="utf-8"))
+            year = read_json_or_gz(year_path)
             owner, = (row for row in year["liturgical_years"] if row["begins"] <= cls.DATE <= row["ends"])
             assert owner["unresolved"] == []
             owner["unresolved"] = [{
@@ -969,10 +970,10 @@ class OptionalDayChoiceTests(unittest.TestCase):
             if identifier == "single":
                 year = fresh_2026
             else:
-                year_path = DATA.parent / "calendar" / "postconciliar" / f"{date[:4]}.json"
+                year_path = DATA.parent / "calendar" / "postconciliar" / f"{date[:4]}.json.gz"
                 if not year_path.is_file():
                     raise unittest.SkipTest(f"no calendar year file at {year_path}")
-                year = json.loads(year_path.read_text(encoding="utf-8"))
+                year = read_json_or_gz(year_path)
             cases.append(
                 {
                     "id": identifier,

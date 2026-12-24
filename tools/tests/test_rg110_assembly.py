@@ -16,7 +16,7 @@ from test_rg110_diagnostic import ROOT, SOURCE, run_model, tool
 
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, read_json
 
 CODE = Path(os.environ.get("TRIPTYCH_RG110_TEST_CODE", ROOT))
 
@@ -41,7 +41,7 @@ class Rg110Assembly(unittest.TestCase):
 
     @classmethod
     def case(cls, date, identifier=None):
-        year = json.loads((browser_data_root(ROOT) / f"structure/calendar/roman-1962/{date[:4]}.json").read_text())
+        year = read_json(f"structure/calendar/roman-1962/{date[:4]}.json", ROOT)
         return {"id": identifier or date, "date": date, "year": year, "rubrics": copy.deepcopy(cls.rubrics)}
 
     def branch(self, date):

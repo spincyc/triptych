@@ -193,8 +193,8 @@ try {
   })`);
   assert.match(source.hash, /compare=recension&peer-missal=postconciliar&territory=universal/);
   assert.equal(source.comparison.anchor.territorialContext, 'universal');
-  assert.ok(source.loads['structure/calendar/roman-1962/2026.json']);
-  assert.ok(source.loads['structure/calendar/postconciliar/2026.json']);
+  assert.ok(source.loads['structure/calendar/roman-1962/2026.json.gz']);
+  assert.ok(source.loads['structure/calendar/postconciliar/2026.json.gz']);
   assert.deepEqual(source.ordinary, []);
   checks += 1;
 

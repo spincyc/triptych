@@ -204,17 +204,22 @@ class CommonOrdinaryGate(unittest.TestCase):
 
     def test_foreign_rows_keep_typed_diagnostics_and_execution_still_refuses(self):
         source = copy.deepcopy(self.source)
+        # The older book names its own candle blessing, dropped with the sections.
+        C.mass_index(source)['purificatione-beatae-mariae-virginis'].pop('preceding_service')
         target = C.read_yaml(ROOT / 'src/sources/calendars/roman-pre-1955/propers.yaml')
         target['sections'] = {}
         target.pop('citation_divergences', None)
+        target.pop('citation_recensions', None)
         target.pop('attested_common_chants', None)  # names dated Masses dropped with the sections
         target.pop('stated_proper_rules', None)  # as before the older book's own rules were stated
         base = C._apply_departures(target, source, 'roman-1962')
         with patch.object(MP, 'load_calendar', return_value=base), patch.object(
             MP, 'masses_of', return_value=[('common', mass) for mass in base['sections']['common']['masses']]
         ), patch.object(MP, 'missal_witness_links', return_value={}), patch.object(
-            # Both also cover Masses outside this projection.
-            MP, 'spanish_orations', return_value=[]), patch.object(MP, 'mame_comparison_targets', return_value={}):
+            # These also cover Masses outside this projection.
+            MP, 'spanish_orations', return_value=[]), patch.object(
+            MP, 'mame_comparison_targets', return_value={}), patch.object(
+            MP, 'translation_ledger_calendars', return_value=('roman-1962',)):
             structure = MP.calendar_structure(ROOT / 'src/sources/calendars', 'roman-pre-1955', MP.book_tokens())
         ordinary = without_proper_rites(self.ordinary, 'roman-pre-1955')
         result = O.check_calendar_seating(ordinary, structure)

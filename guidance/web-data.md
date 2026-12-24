@@ -993,7 +993,7 @@ Mass, language, witness and reader mode.
 
 ## The calendar layer
 
-`structure/calendar/<calendar>/<civil-year>.json`, written by `calendar-days
+`structure/calendar/<calendar>/<civil-year>.json.gz`, written by `calendar-days
 structure`, answers the one question the four layers above cannot: which mass
 does a given date point at. It sits beside the structure files rather than
 above them, because it is derived from the calendar's mass index and the

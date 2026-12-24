@@ -13,7 +13,7 @@ import unittest
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, read_json
 
 ROOT = Path(os.environ.get("TRIPTYCH_RG110_TEST_REPOSITORY", Path(__file__).resolve().parents[2]))
 SOURCE = Path(os.environ.get("TRIPTYCH_RG110_TEST_SOURCE", ROOT / "src/sources/calendars/roman-1962/rubrics.yaml"))
@@ -73,7 +73,7 @@ class Rg110Diagnostic(unittest.TestCase):
 
     @classmethod
     def case(cls, date, identifier=None):
-        year = json.loads((browser_data_root(ROOT) / f"structure/calendar/roman-1962/{date[:4]}.json").read_text())
+        year = read_json(f"structure/calendar/roman-1962/{date[:4]}.json", ROOT)
         return {"id": identifier or date, "date": date, "year": year, "rubrics": copy.deepcopy(cls.rubrics)}
 
     def branch(self, date):

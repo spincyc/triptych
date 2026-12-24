@@ -3,6 +3,7 @@ from __future__ import annotations
 
 from importlib.machinery import SourceFileLoader
 from importlib.util import module_from_spec, spec_from_loader
+import gzip
 import json
 from pathlib import Path
 import sys
@@ -76,10 +77,10 @@ class ChosenMassTests(unittest.TestCase):
     def test_no_day_is_given_one(self):
         for name, masses in self.masses.items():
             folder = browser_data_root(ROOT) / "structure/calendar" / name
-            files = sorted(folder.glob("*.json"))
+            files = sorted(folder.glob("*.json.gz"))
             self.assertTrue(files, folder)
             for path in files:
-                text = path.read_text(encoding="utf-8")
+                text = gzip.decompress(path.read_bytes()).decode("utf-8")
                 with self.subTest(file=path.name):
                     self.assertEqual([key for key in masses if json.dumps(key) in text], [])
 

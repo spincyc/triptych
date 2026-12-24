@@ -58,6 +58,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from _browser_data import ProductError, assert_working_output, committed_data_root, working_data_root  # noqa: E402
 
 import _calendars  # noqa: E402
+import _gzip_packs  # noqa: E402
 from _calendars import gregorian_easter  # noqa: E402
 from _tooling import (  # noqa: E402
     Example,
@@ -2728,7 +2729,7 @@ def structure_projection(
         built = build_years(index, list(range(own_first, own_last + 2)))
         with_fixed(index, list(range(own_first, own_last + 1)))
         for civil_year in range(own_first, own_last + 1):
-            documents[Path(name) / f"{civil_year}.json"] = year_document(
+            documents[Path(name) / year_name(civil_year)] = year_document(
                 index,
                 civil_year,
                 {civil_year: built[civil_year], civil_year + 1: built[civil_year + 1]},
@@ -2749,7 +2750,7 @@ def index_document(
                 "civil_years": {"first": own_first, "last": own_last},
                 "edition": index["edition"],
                 "lectionary_cycles": CYCLED[index["builder"]],
-                "path": f"structure/calendar/{name}/{{civil_year}}.json",
+                "path": f"structure/calendar/{name}/{{civil_year}}.json.gz",
                 "territorial": territorial_block(index["builder"], index["directory"]),
             }
         )
@@ -2770,6 +2771,15 @@ def serialise_year(document: dict) -> str:
     ) + "\n"
 
 
+def year_name(civil_year: int) -> str:
+    """The file of one year. Three hundred plain ones took 31 MB of the site."""
+    return f"{civil_year}.json.gz"
+
+
+def pack_year(document: dict) -> bytes:
+    return _gzip_packs.gzip_bytes(serialise_year(document).encode("utf-8"))
+
+
 def serialise_index(document: dict) -> str:
     return json.dumps(
         document, ensure_ascii=False, sort_keys=True, indent=1
@@ -2777,7 +2787,8 @@ def serialise_index(document: dict) -> str:
 
 
 def is_year_json(path: Path) -> bool:
-    return path.suffix == ".json" and path.stem.isdecimal()
+    """A year file, or a plain one from before they were packed."""
+    return path.name.removesuffix(".gz").removesuffix(".json").isdecimal()
 
 
 def owned_year_paths(base: Path, only_names: set[str] | None) -> set[Path]:
@@ -2797,7 +2808,7 @@ def owned_year_paths(base: Path, only_names: set[str] | None) -> set[Path]:
         path.relative_to(base)
         for directory in directories
         if directory.is_dir() and not directory.is_symlink()
-        for path in directory.glob("*.json")
+        for path in directory.glob("*.json*")
         if (path.is_file() or path.is_symlink()) and is_year_json(path)
     }
 
@@ -2835,7 +2846,7 @@ def freshness_of(
         except OSError:
             stale.append(str(display / relative))
             continue
-        if current != serialise_year(documents[relative]).encode("utf-8"):
+        if current != pack_year(documents[relative]):
             stale.append(str(display / relative))
 
     index_path = base / "index.json"
@@ -3035,7 +3046,7 @@ def run_structure(arguments: argparse.Namespace) -> dict:
     for relative, document in documents.items():
         path = base / relative
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(serialise_year(document), encoding="utf-8")
+        path.write_bytes(pack_year(document))
         written.append(str(path))
     only_names = set(indexes) if arguments.calendar else None
     for relative in sorted(owned_year_paths(base, only_names) - set(documents)):
@@ -3066,7 +3077,7 @@ def run_day(arguments: argparse.Namespace) -> dict:
     It took 2.1 seconds, and all but a tenth of that was `yaml.safe_load`
     scanning a megabyte of `propers.yaml` character by character in pure
     Python. The obvious fix — answer from the emitted
-    `structure/calendar/<cal>/<year>.json`, as the rubrics day resolver does —
+    `structure/calendar/<cal>/<year>.json.gz`, as the rubrics day resolver does —
     was examined and NOT taken, because that file deliberately carries a
     candidate's key and nothing else about it: its own note says the title
     lives in the propers structure, and a candidate here carries its name, its

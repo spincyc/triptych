@@ -2501,7 +2501,9 @@ class PublicAlphaTest(unittest.TestCase):
     def test_palm_preceding_service_is_bound_to_its_source_and_distinct_reader_target(self) -> None:
         calendar = "roman-pre-1955"
         source = f"src/sources/calendars/{calendar}/propers.yaml"
-        self.write(source, (REPOSITORY_ROOT / source).read_bytes())
+        # The older book is a recension of the later one, so both are read.
+        for held in (source, "src/sources/calendars/roman-1962/propers.yaml"):
+            self.write(held, (REPOSITORY_ROOT / held).read_bytes())
         product = read_product_json(f"structure/propers/{calendar}.json")
         pair = {m["key"]: m for m in product["masses"] if m["key"] in {"palm-sunday", "blessing-of-palms"}}
         palm, blessing = pair["palm-sunday"], pair["blessing-of-palms"]

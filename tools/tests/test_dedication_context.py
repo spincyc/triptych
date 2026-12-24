@@ -238,7 +238,7 @@ class DedicationContextTests(unittest.TestCase):
                 if entry.name != "roman-1962":
                     (view / "structure/calendar" / entry.name).symlink_to(entry, target_is_directory=entry.is_dir())
             for entry in (data / "structure/calendar/roman-1962").iterdir():
-                if entry.name != "2026.json":
+                if entry.name != "2026.json.gz":
                     (view / "structure/calendar/roman-1962" / entry.name).symlink_to(entry)
             (view / "structure/calendar/roman-1962/2026.json").write_text(json.dumps(self.year))
             requests = []

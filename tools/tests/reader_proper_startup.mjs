@@ -14,7 +14,7 @@ function hints(entrance, rawHash, overrides = {}) {
 test('settled Read URLs hint only their bounded manifests and selected data', () => {
   const day = hints('day', DAY);
   assert.equal(day.length, 7);
-  assert.ok(day.includes('https://reader.example/browse/structure/calendar/roman-1962/2026.json'));
+  assert.ok(day.includes('https://reader.example/browse/structure/calendar/roman-1962/2026.json.gz'));
   assert.ok(day.includes('https://reader.example/browse/structure/propers/reader/roman-1962.json.gz'));
   assert.ok(day.every(url => !url.includes('structure/ordinary/roman-1962.json')));
   const propers = hints('propers', PROPERS);
@@ -30,7 +30,7 @@ test('the addresses the reader itself writes are hinted, for every edition and b
   for (const missal of ['roman-1962', 'postconciliar', 'roman-pre-1955']) {
     const read = hints('day', written.replace('MISSAL', missal).replace('MODE', 'read'));
     assert.equal(read.length, 7);
-    assert.ok(read.includes('https://reader.example/browse/structure/calendar/' + missal + '/2026.json'));
+    assert.ok(read.includes('https://reader.example/browse/structure/calendar/' + missal + '/2026.json.gz'));
     assert.ok(read.includes('https://reader.example/browse/structure/rubrics/' + missal + '.json'));
     assert.ok(read.every(url => !url.includes('structure/ordinary/' + missal)));
     const full = hints('day', written.replace('MISSAL', missal).replace('MODE', 'missal'));

@@ -1773,7 +1773,7 @@ def index_document(built: list[dict]) -> dict:
         ],
         "guidance": GUIDANCE,
         "note": (
-            "structure/calendar/*/<year>.json lists a date's candidates and states that it "
+            "structure/calendar/*/<year>.json.gz lists a date's candidates and states that it "
             "does not rank them. This layer states the ranking, once per calendar rather than "
             "once per day: the file count here grows with calendars and never with years."
         ),
@@ -1919,10 +1919,10 @@ def run_model(payload: dict) -> dict:
 
 
 def year_file(data_root: Path, calendar: str, civil_year: int) -> dict:
-    path = data_root / "structure" / "calendar" / calendar / f"{civil_year}.json"
+    path = data_root / "structure" / "calendar" / calendar / f"{civil_year}.json.gz"
     if not path.is_file():
         raise SourceError(f"no day file at {path}; run `calendar-days structure` first")
-    return json.loads(path.read_text(encoding="utf-8"))
+    return _gzip_packs.read_json_or_gz(path)
 
 
 def name_of(result: dict, key: str) -> str:

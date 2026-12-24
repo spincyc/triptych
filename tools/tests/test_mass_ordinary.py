@@ -3440,11 +3440,13 @@ process.stdout.write(JSON.stringify({
         # praefatio/rubrica-nota-asterisci, conclusio/rubrica-communio), and the
         # Missal's rubrics for the Creed, the Host, the Chalice, the Secret and
         # the Preface entered. Every other event keeps its order.
-        # Re-pinned 2026-12-24: only the Deo gratias after the Epistle is new.
+        # Re-pinned 2026-12-24, diffed against main 83628fcc2: the direction for
+        # the Collect now stands before it, the Collect before the heading of
+        # the lessons, and the Deo gratias follows the Epistle.
         self.assertEqual(len(sequence), 176)
         self.assertEqual(
             digest,
-            "32ffe34a463f2a240bef3a63396b0c97a4092f67087b8c643f8063fae6c2a693",
+            "ee4ab91073e052242bdbc6e3a2aaf4de04032e6aee31efbe0c8b2fbd14f3f694",
         )
 
         sequence = report["ot_18_sequence"]
@@ -3514,9 +3516,14 @@ process.stdout.write(JSON.stringify({
         })
         new_children.update({"ritus-conclusionis/dimissio-" + form
                              for form in ("evangelium", "glorificando", "in-pace")})
+        # The forms of Eucharistic Prayer I for the great feasts.
+        new_children.update({"prex-eucharistica/" + form for form in (
+            "communicantes-nativitate-nocte", "communicantes-nativitate", "communicantes-epiphania",
+            "communicantes-pascha", "communicantes-ascensione", "communicantes-pentecoste",
+            "hanc-igitur-pascha")})
         all_keys = {element["key"] for section in pc["sections"]
                     for element in section["elements"]}
-        self.assertEqual(len(all_keys), 83)
+        self.assertEqual(len(all_keys), 90)
         self.assertEqual(all_keys & new_children, new_children)
         original_keys = sorted(all_keys - new_children)
         self.assertEqual(len(original_keys), 61)
@@ -3618,7 +3625,7 @@ process.stdout.write(JSON.stringify({
             # The current witnesses changed only the Sanctus, Communicantes and final dismissal rows.
             "pentecost_10_text": (
                 176,
-                "1111b5fc68efb9c88c61a17aefbad949b1f6dbed580b751009784fd9f074aecc",
+                "e38cef0cfced7515ece9ce0155536c4062e5fa55451f50f44cb51f19e33677b0",
             ),
             # Re-pinned 2026-10-19 (C4 step 2), diffed against HEAD 1107fdc1a:
             # the sequence is unchanged and only the Preface dialogue and the
@@ -3655,7 +3662,7 @@ process.stdout.write(JSON.stringify({
             # closes the section before them.
             "ot_18_text": (
                 74,
-                "e403cd7e569a0eb2a9786162151464d703e39712977309f37fb167cd4af44535",
+                "b43ef3620aab13d85516b5c0efb3b9503ff666431a00f24922f1d8a498a3f5e3",
             ),
         }
         for key, (count, wanted_digest) in expected.items():
@@ -3806,7 +3813,7 @@ process.stdout.write(JSON.stringify({
         # Chrism supplies one newly held side in each language. The two scoped
         # Joseph English offers occupy one counted element, not two elements.
         elements = report["languages"]["roman-1962"][1]["elements"]
-        self.assertEqual(elements - 192, 9)
+        self.assertEqual(elements, 232)
 
         pater = report["kyrie_in_each"]
         self.assertIn("Padre nuestro, que estás en los cielos", pater["es"])
@@ -3814,8 +3821,7 @@ process.stdout.write(JSON.stringify({
         self.assertNotIn("Our Father, who art in heaven", pater["es"])
         self.assertIn("Our Father, who art in heaven", pater["en"])
         self.assertIn("Historical English (Cummiskey, 1861)", pater["en"])
-        self.assertIn("SOURCE-ONLY DIVISION AND ENDING", pater["en"])
-        self.assertIn("additional priest Amen", pater["en"])
+        self.assertIn("The older book divides the prayer between priest and server and ends it with an Amen.", pater["en"])
         self.assertNotIn("The English text may not be published here.", pater["en"])
         self.assertIn("Pater noster, qui es in cœlis", pater["la"])
         self.assertNotIn("The Latin is not given here yet.", pater["la"])

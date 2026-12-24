@@ -91,7 +91,7 @@ assert document["keys"]["saint-fabian-pope-martyr"]["forms"] == []
 assert document["keys"]["saint-sebastian-martyr"]["forms"] == []
 assert document["keys"]["ot-2"]["forms"] == []
 for key in ("nativity", "saint-fabian-pope-martyr", "saint-sebastian-martyr", "ot-2"):
-    assert set(document["keys"][key]) == {"basis", "forms", "name"}
+    assert set(document["keys"][key]) == {"basis", "colour", "forms", "name"}
 PY
 
 expect_bad_override() {

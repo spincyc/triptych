@@ -111,6 +111,7 @@ class IndexedBridgeTests(unittest.TestCase):
         self.bodies = {
             "structure/rubrics/index.json": {"calendars": [], "advisory": "A reading — verified"},
             "structure/calendar/index.json": {"calendars": [], "span": {"first": 2020, "last": 2120}},
+            "structure/ordinary/index.json": {"calendars": []},
             "structure/propers/index.json": {"missals": [], "default": "roman-1962"},
             "bibles.json": {"bibles": []},
         }

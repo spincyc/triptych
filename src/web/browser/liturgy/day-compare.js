@@ -136,7 +136,7 @@
     const year = input.date.slice(0, 4);
     const rows = await Promise.all([
       input.load('structure/rubrics/' + peer + '.json'),
-      input.load('structure/calendar/' + peer + '/' + year + '.json')
+      input.load('structure/calendar/' + peer + '/' + year + '.json.gz')
     ]);
     return input.Model.derive({ date: input.date, rubrics: rows[0], year: rows[1] });
   }

@@ -192,13 +192,9 @@ class OrdinaryAppointments(unittest.TestCase):
     def test_1962_pentecost_seats_one_preface_and_no_common_canon_form(self) -> None:
         for key in ("pentecost1962", "pentecostPre1955"):
             day = self.report[key]
-            # 2026-10-19 (C3): the 1962 Holy Spirit Preface carries the common
-            # Preface's opening as far as the 1861 asterisk; the pre-1955
-            # frame is unchanged.
-            opening = (
-                ["praefatio/praefatio-de-spiritu-sancto-initium"]
-                if key == "pentecost1962" else []
-            )
+            # The Preface of the Holy Spirit carries the common opening as far
+            # as the words that join its own part, in both books.
+            opening = ["praefatio/praefatio-de-spiritu-sancto-initium"]
             self.assertEqual(
                 self.prefaces(key),
                 [
@@ -373,12 +369,17 @@ class OrdinaryAppointments(unittest.TestCase):
         for lang in ("en", "la"):
             cut = next(row for row in opening["translations"] if row["lang"] == lang)
             whole = next(row for row in common["translations"] if row["lang"] == lang)
-            # An exact prefix of the printed row, ending where the asterisk
-            # that joins the proper clause stands next.
-            self.assertTrue(whole["text"].startswith(cut["text"]), lang)
-            self.assertTrue(whole["text"][len(cut["text"]):].lstrip().startswith("*"), lang)
+            # The opening stops where the proper part begins: "through Christ".
+            # The Latin is an exact prefix of the common Preface; the English
+            # keeps the words of the book that gives this Preface.
+            joined = {"la": "per Christum Dominum nostrum", "en": "Through Christ our Lord"}[lang]
+            self.assertNotIn("*", cut["text"], lang)
+            self.assertTrue(cut["text"].endswith({"la": "æterne Deus:", "en": "eternal God:"}[lang]), lang)
+            if lang == "la":
+                self.assertTrue(whole["text"].startswith(cut["text"]), lang)
+                self.assertTrue(whole["text"][len(cut["text"]):].lstrip().startswith(joined), lang)
             held = next(row for row in clause["translations"] if row["lang"] == lang)
-            self.assertTrue(held["text"].startswith("*"), lang)
+            self.assertTrue(held["text"].startswith(joined), lang)
             spans = held["conditional_spans"]
             self.assertEqual(len(spans), 1, lang)
             self.assertEqual(spans[0]["said"], {"anchor": "pentecost", "from": -1, "to": 6})
@@ -456,7 +457,8 @@ class OrdinaryAppointments(unittest.TestCase):
                     if "the_joseph_clause" in (row.get("note") or ""):
                         citers.add((element["key"], row["lang"]))
         self.assertEqual(carriers, {(key, lang) for key in
-                         ("canon/communicantes-continuatio", "praefatio/praefatio-sancto-ioseph")
+                         ("canon/communicantes-continuatio", "praefatio/praefatio-sancto-ioseph",
+                          "preces-post-missam/deus-refugium")
                          for lang in ("la", "en")})
         self.assertEqual(citers, {("canon/communicantes-continuatio", "la")})
         # Maundy Thursday prints its own Communicantes. Its ledger and artifact
@@ -665,7 +667,9 @@ class OrdinaryAppointments(unittest.TestCase):
         # still stops: test_proper_appointment_foreign_applicability owns that.
         self.assertEqual(finished.returncode, 0, finished.stderr[-2000:])
         self.assertNotIn("unsupported foreign-source Proper applicability", finished.stderr)
-        self.assertIn("The Preface of the day -- appointment not established", finished.stdout)
+        # After the octave of the Epiphany the common Preface is said.
+        self.assertIn("The PREFACE on Festivals and other Days that have none proper", finished.stdout)
+        self.assertNotIn("appointment not established", finished.stdout)
 
 
 if __name__ == "__main__":

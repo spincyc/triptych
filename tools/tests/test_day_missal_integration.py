@@ -61,7 +61,7 @@ class DayMissalIntegrationTests(unittest.TestCase):
         public = text(PUBLIC_RENDERER)
         self.assertIn("let OrdinaryRenderer = window.TriptychOrdinaryRenderer", candidate)
         self.assertIn("await window.TriptychReaderOptionalRuntime?.forState(normalized.state)", candidate)
-        self.assertIn("const frameEvents = (result.events || []).map", candidate)
+        self.assertIn("const frameEvents = OrdinaryRenderer.nestGroups((result.events || []).map(", candidate)
         self.assertIn("event.kind === 'proper-choice'", candidate)
         self.assertIn("OrdinaryRenderer.renderSemanticFrame(frameEvents", candidate)
         self.assertIn("OrdinaryRenderer.renderElement(raw, ordinary, undefined,", candidate)
@@ -104,13 +104,13 @@ class DayMissalIntegrationTests(unittest.TestCase):
         # rubrics that only the Missal prints are shown. The sprinkling and the
         # prayers after Low Mass are two more sections; with the Communion of
         # the faithful they add 29 elements.
-        self.assertEqual((len(roman["sections"]), roman_elements, len(roman["slots"])), (8, 231, 11))
+        self.assertEqual((len(roman["sections"]), roman_elements, len(roman["slots"])), (8, 232, 13))
         self.assertEqual(len(roman["exclusions"]), 19)
         self.assertEqual(
             {row["state"] for row in roman["exclusions"]},
             {"not-in-target-recension"},
         )
-        self.assertEqual((len(post["sections"]), post_elements, len(post["slots"])), (7, 61, 12))  # C2 G5/G7, 2026-10-19
+        self.assertEqual((len(post["sections"]), post_elements, len(post["slots"])), (7, 90, 12))
         self.assertEqual(roman.get("variants", []), [])
         groups = {row["group"]: row for row in post["variants"]}
         self.assertEqual(set(groups), {"penitential-act", "creed", "eucharistic-prayer"})
@@ -129,7 +129,6 @@ class DayMissalIntegrationTests(unittest.TestCase):
         for token in (
             "captureModeLocation", "nearestProperLocation", "restorePendingNavigation",
             "modeStartedAt", "derivations", "if (!row || serial !== runtime.serial) return",
-            "if (!rendered.length || serial !== runtime.serial) return",
             "renderContext", "sourceHooks", "data-semantic-location",
             "ordinary-option", "pendingNavigation", "committedRender",
             "(optionGroup || optionTarget).scrollIntoView({ block: 'start', behavior: 'auto' })",
@@ -157,10 +156,9 @@ class DayMissalIntegrationTests(unittest.TestCase):
         self.assertIn("mode ? modeLabel(mode) : 'Unavailable'", source)
         self.assertIn("outcomeClass: 'unrenderable'", source)
         self.assertIn("outcomeClass: hasUnresolved ? 'unresolved' : 'ready'", source)
-        self.assertIn("function commitResultDocuments(rows, assembled, state, showWhy)", source)
-        self.assertIn("function failedBranchDocument(branch, prefix, error)", source)
-        self.assertIn("if (branchFailures === rendered.length)", source)
-        self.assertIn("throw branchErrors[0]", source)
+        # One Mass is on the page at a time; a day of several offers a choice.
+        self.assertIn("function commitResultDocument(row, assembled, state, showWhy)", source)
+        self.assertIn("function commitUnresolvedChoice(result, branch, assembled, state)", source)
         self.assertIn("invalid: 'this link cannot be opened'", source)
         self.assertNotIn("Read candidate limitation", source)
 

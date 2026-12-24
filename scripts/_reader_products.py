@@ -52,6 +52,12 @@ def _route(relative):
     return relative
 
 
+def _logical_years(document: dict) -> dict:
+    """The site packs its year files; here a year is a plain logical record."""
+    return {**document, "calendars": [{**row, "path": row["path"].removesuffix(".gz")}
+                                      for row in document["calendars"]]}
+
+
 @contextmanager
 def _reading(index, *, reuse=False):
     # The older parser cache uses timestamps. The reader's exact-content owner
@@ -145,7 +151,7 @@ def build_reader_indexes(root: Path, index=None) -> dict[str, bytes]:
         manifests = {
             "bibles.json": bible.manifest_document(servable),
             "structure/propers/index.json": {"default": propers.LANDING_MISSAL, "missals": offers},
-            "structure/calendar/index.json": days.index_document(indexes),
+            "structure/calendar/index.json": _logical_years(days.index_document(indexes)),
             "structure/rubrics/index.json": rubrics.index_document(built_rubrics),
             "structure/ordinary/index.json": ordinary.index_file(built_ordinary),
             "structure/ordinary/editions.json": ordinary.editions_file(built_ordinary),
@@ -240,7 +246,7 @@ def resolve(relative: str, root: Path, index) -> bytes | None:
                 raise ValueError("civil year is outside the indexed calendar span")
             payloads, _ = owner.structure_projection({year[1]: owner.load_calendar(calendars, year[1])},
                                                      civil_year, civil_year)
-            return owner.serialise_year(payloads[Path(year[1]) / f"{civil_year}.json"]).encode()
+            return owner.serialise_year(payloads[Path(year[1]) / owner.year_name(civil_year)]).encode()
         if rubric:
             owner = _tool("calendar-rubrics")
             payloads, problems, _ = owner.build(calendars, rubric[1])
