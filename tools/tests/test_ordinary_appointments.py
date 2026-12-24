@@ -650,10 +650,11 @@ class OrdinaryAppointments(unittest.TestCase):
              "roman-pre-1955", "--expanded", "--plain"],
             cwd=ROOT, capture_output=True, text=True, check=False,
         )
-        # Expanding this day includes a commemoration whose inherited Common
-        # carries a 1962-only condition. It may not be executed as pre-1955.
-        self.assertEqual(finished.returncode, 2, finished.stderr[-2000:])
-        self.assertIn("unsupported foreign-source Proper applicability", finished.stderr)
+        # The commemorated abbot's Common carries the older book's own seasonal
+        # rule, so the day is read whole. A rule that is only the later book's
+        # still stops: test_proper_appointment_foreign_applicability owns that.
+        self.assertEqual(finished.returncode, 0, finished.stderr[-2000:])
+        self.assertNotIn("unsupported foreign-source Proper applicability", finished.stderr)
         self.assertIn("The Preface of the day -- appointment not established", finished.stdout)
 
 

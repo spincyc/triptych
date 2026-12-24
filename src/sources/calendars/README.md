@@ -909,6 +909,31 @@ them from every inherited mass and applies only the recension's top-level
 `attested_appointments`: a mass key mapped to variables, or `forms` mapped to a
 form id and its variables. Each entry cites the recension's own witness.
 
+A recension does not inherit its base's seasonal, optional or replacing rules
+for a proper either. Such a place is marked and its page stops, until the
+recension's `stated_proper_rules` states what its own book appoints:
+
+```yaml
+stated_proper_rules:
+- mass: commune-virginum-1
+  form_id: main
+  compared_with: <sha256>   # the base's rules at exactly these places
+  fact: roman-pre-1955-common-chant-regime
+  basis: "what the recension's own book prescribes, with its pages"
+  places:
+  - {proper: Gradual, occurrence: 1, in: [advent, regular, tract]}
+```
+
+Each place states one of four things. `in` lists the values of the entry's
+`fact` at which it is said, and a season is that of the day of celebration.
+`choice: true` keeps it in a group of alternatives with no season. `always:
+true` appoints it at every season. `appointed: false` drops it. `occurrence`
+counts the base's places of that name, so only the last place of a name can be
+dropped. A group of alternatives is stated whole, in one entry, by season or by
+choice. A place whose words differ is a native entry, never `appointed: false`.
+If the base's rule changes, `compared_with` no longer matches and loading stops.
+Compare the two books again, then take the new value from the message.
+
 A dated span in the Ordinary inventory may name a `weekday`.
 
 ## A form may be celebrated on the evening before

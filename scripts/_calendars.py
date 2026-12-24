@@ -1788,6 +1788,145 @@ def _attest_recension_common_chants(document: dict, base_name: str) -> None:
             mass[TAKES_FROM] = _AttestedCommonChants(reference, appointments)
 
 
+def _form_rows(mass: dict, form_id: str) -> list | None:
+    """The live rows of one form; a Mass without named forms has only `main`."""
+    if mass.get("forms"):
+        return next((form.get("propers") for form in mass["forms"] if form.get("id") == form_id), None)
+    return mass.get("propers") if form_id == "main" else None
+
+
+def _row_index(rows: list, proper: str, occurrence: int) -> int:
+    found = [index for index, row in enumerate(rows) if row.get("name") == proper]
+    return found[occurrence - 1] if 0 < occurrence <= len(found) else -1
+
+
+def compared_rule_sha256(mass: dict, form_id: str, places: list[dict]) -> str:
+    """Identify what one book appoints at these places, and when; never the words."""
+    rows = _form_rows(mass, form_id) or []
+    overrides = (reference_of(mass) or {}).get("appointment_overrides") or []
+    held = []
+    for place in places:
+        coord = {"mass": mass["key"], "form_id": form_id, "proper": place["proper"], "occurrence": place["occurrence"]}
+        index = _row_index(rows, coord["proper"], coord["occurrence"])
+        row = rows[index] if index >= 0 else {}
+        reference = reference_of(row) or {}
+        held.append([coord, row.get(ORDINARY_DISPOSITION), row.get("incipit"),
+                     [verse.get("ref") for verse in row.get("verses") or []],
+                     [reference.get(field) for field in ("mass", "form", "proper")],
+                     [override for override in overrides if coord in override["by"]]])
+    return hashlib.sha256(json.dumps(held, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+
+
+def _state_recension_rules(document: dict, base: dict, base_name: str) -> None:
+    """Give an inherited place the rule its own book states, in place of the base's.
+
+    Each entry covers one form of one Mass. `occurrence` is the inherited count,
+    so a place can be dropped only where no later one of its name would move:
+    text attestations and overrides name a place by that count. A place that no
+    entry names keeps its foreign marker, and its page still stops.
+    """
+    field = "stated_proper_rules"
+    if field not in document:
+        return
+    if not isinstance(document[field], list) or not document[field]:
+        raise ValueError(f"{field} requires a nonempty list")
+    calendar = document["calendar"]
+    masses, originals = mass_index(document), mass_index(base)
+    facts = validate_proper_appointment_facts(document.get(PROPER_APPOINTMENT_FACTS), calendar, masses=masses)
+    settled = set()
+    for entry in document[field]:
+        required = {"mass", "form_id", "compared_with", "basis", "places"}
+        if (not isinstance(entry, dict) or set(entry) - {"fact"} != required
+                or not isinstance(entry["basis"], str) or not entry["basis"].strip()
+                or not isinstance(entry["places"], list) or not entry["places"]):
+            raise ValueError(f"{field} requires a Mass, form_id, compared_with, basis and places")
+        key, form_id, basis = entry["mass"], entry["form_id"], entry["basis"]
+        where = f"{field}: {key}/{form_id}"
+        mass, original = masses.get(key, {}), originals.get(key, {})
+        rows, source_rows = _form_rows(mass, form_id), _form_rows(original, form_id)
+        if rows is None or source_rows is None or (mass.get(RECENSION) or {}).get("text_from") != base_name:
+            raise ValueError(f"{where} is not a form inherited from {base_name}")
+
+        named = {}
+        for place in entry["places"]:
+            modes = set(place) - {"proper", "occurrence"} if isinstance(place, dict) else set()
+            if (len(modes) != 1 or not modes < {"in", "choice", "always", "appointed"}
+                    or ("in" not in modes and place[next(iter(modes))] is not ("appointed" not in modes))):
+                raise ValueError(f"{where}: a place states one of in, choice: true, always: true, appointed: false")
+            coord = validate_appointment_coordinate({"mass": key, "form_id": form_id, **{
+                name: place.get(name) for name in ("proper", "occurrence")}})
+            token = _appointment_token(coord)
+            index = _row_index(rows, coord["proper"], coord["occurrence"])
+            at = _row_index(source_rows, coord["proper"], coord["occurrence"])
+            marker = getattr(rows[index], APPOINTMENT_APPLICABILITY, None) if index >= 0 else None
+            if (token in settled or at < 0 or not marker or marker["source_edition"] != base_name
+                    or getattr(rows[index], SOURCE_PATH_RELATION, None)
+                    or getattr(rows[index], "source_proper", None) != source_rows[at]):
+                raise ValueError(f"{where}: no single unsettled {base_name} rule at {token[2:]}")
+            settled.add(token)
+            named[token] = (coord, index, source_rows[at], next(iter(modes)), place)
+        found = compared_rule_sha256(original, form_id, entry["places"])
+        if entry["compared_with"] != found:
+            raise ValueError(f"{where}: the {base_name} rule compared with this one has changed (now {found}); "
+                             "compare the two books again before restating it")
+
+        groups = {}
+        for token, (_, _, source, mode, place) in named.items():
+            rule = source.get(ORDINARY_DISPOSITION) or {}
+            if mode in {"in", "choice"} and (not rule or (mode == "choice" and rule["kind"] != "alternative")):
+                raise ValueError(f"{where}: {base_name} has no such rule to restate at {token[2:]}")
+            if rule:
+                groups.setdefault(rule["group"], {})[token] = (rule, mode, place)
+        for group, members in groups.items():
+            kept = {token: one for token, one in members.items() if one[1] != "appointed"}
+            if next(iter(members.values()))[0]["kind"] == "conditional":
+                conditions = [one[2]["in"] for one in kept.values() if one[1] == "in"]
+                if any(values != conditions[0] for values in conditions):
+                    raise ValueError(f"{where}: group {group} must keep one condition")
+                continue
+            held = sum((row.get(ORDINARY_DISPOSITION) or {}).get("group") == group for row in source_rows)
+            anchor = next(iter(members.values()))[0].get("anchor")
+            if (len(members) != held or len({one[1] for one in kept.values()}) > 1
+                    or any(one[1] == "always" for one in kept.values())
+                    or kept and (len({one[0]["option"] for one in kept.values()}) < 2
+                                 or anchor and _appointment_token(anchor) not in kept)):
+                raise ValueError(f"{where}: alternative group {group} must be stated whole, by season or by choice, "
+                                 "and keep its anchor and two options")
+
+        for coord, index, source, mode, place in named.values():
+            if mode == "appointed":
+                continue
+            row = {name: value for name, value in rows[index].items() if name != ORDINARY_DISPOSITION}
+            if mode != "always":
+                rule = {**source[ORDINARY_DISPOSITION], "basis": basis}
+                rule.pop("when", None)
+                if mode == "in":
+                    rule["when"] = validate_appointment_when({"fact": entry.get("fact"), "in": place["in"]})
+                    if not set(place["in"]) <= set((facts.get(entry.get("fact")) or {}).get("values") or ()):
+                        raise ValueError(f"{where}: unknown fact or value at {coord['proper']}")
+                row[ORDINARY_DISPOSITION] = validate_ordinary_disposition(rule)
+            rows[index] = _AppointmentProper(row, coord, source)
+        for coord, index, _, mode, _ in sorted(named.values(), key=lambda one: -one[1]):
+            if mode == "appointed":
+                if any(row.get("name") == coord["proper"] for row in rows[index + 1:]):
+                    raise ValueError(f"{where}: dropping {coord['proper']} {coord['occurrence']} would renumber a later one")
+                del rows[index]
+
+        # The base's own readings replace a Common's group by name. The marker
+        # had suspended that replacement, so it returns with this book's basis.
+        restated = []
+        for override in (reference_of(original) or {}).get("appointment_overrides") or []:
+            modes = [named.get(_appointment_token(coord), (None,) * 5)[3] for coord in override["by"]]
+            if any(modes):
+                if None in modes or "appointed" in modes:
+                    raise ValueError(f"{where}: the places replacing {override['group']} must be stated together")
+                restated.append({**override, "basis": basis})
+        if restated:
+            reference = mass[TAKES_FROM]
+            mass[TAKES_FROM] = {**reference, "appointment_overrides": [
+                *reference.get("appointment_overrides", []), *restated]}
+
+
 def _apply_departures(document: dict, base: dict, base_name: str) -> dict:
     calendar = str(document.get("calendar") or "")
     stated: dict[str, dict] = {}
@@ -1912,6 +2051,7 @@ def _apply_departures(document: dict, base: dict, base_name: str) -> dict:
     _replace_recension_chant_groups(out, base_name)
     _attest_recension_conditions(out, base_name)
     _attest_recension_common_chants(out, base_name)
+    _state_recension_rules(out, base, base_name)
     return out
 
 

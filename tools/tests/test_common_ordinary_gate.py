@@ -207,6 +207,7 @@ class CommonOrdinaryGate(unittest.TestCase):
         target['sections'] = {}
         target.pop('citation_divergences', None)
         target.pop('attested_common_chants', None)  # names dated Masses dropped with the sections
+        target.pop('stated_proper_rules', None)  # as before the older book's own rules were stated
         base = C._apply_departures(target, source, 'roman-1962')
         with patch.object(MP, 'load_calendar', return_value=base), patch.object(
             MP, 'masses_of', return_value=[('common', mass) for mass in base['sections']['common']['masses']]
