@@ -134,6 +134,10 @@ class CountingKeyTests(unittest.TestCase):
                 "marian": section("marian", []),
                 "seasonal": section("seasonal", []),
                 "christological": section("christological", []),
+                "occasional-prayers": section("occasional-prayers", []),
+                "votive": section("votive", []),
+                "requiem": section("requiem", []),
+                "common": section("common", []),
             }
         }
         self.assertEqual(

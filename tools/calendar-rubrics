@@ -357,6 +357,8 @@ def load_masses(root: Path, name: str, weekday_formularies: dict | None = None) 
                 "date": mass.get("date"),
                 "forms": forms,
                 "proper_names": [proper.get("name") for proper in mass.get("propers") or []],
+                # A rite with no Order of Mass, such as the blessing of candles.
+                "rite": (mass.get("ordinary_frame") or {}).get("applicability") == "none",
             }
     if not masses:
         raise SourceError(f"{path}: carries no masses")
@@ -658,6 +660,9 @@ def kalendarium_rules(root: Path, name: str, document: dict, masses: dict[str, d
             problems.append(f"{where}: {day} names absent octave {within!r}")
     for key, mass in masses.items():
         held = str(mass["date"]) if mass.get("date") else None
+        # A rite before a Mass has the day of that Mass, which the record names.
+        if mass.get("rite"):
+            continue
         if held and key not in named:
             problems.append(f"{where}: {key} is dated {held} and the record does not name it")
         elif held and named[key] is not None and named[key] != held:

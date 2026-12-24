@@ -5550,7 +5550,7 @@ SCRIPTURE_BEARING = frozenset({"scripture", "mixed"})
 # Section order in the emitted table. The two files list their sections in
 # different orders, and a table that followed file order would reshuffle when a
 # section moved; this order is the one the prose already reads in.
-KIND_ORDER = ("seasonal", "christological", "marian", "sanctoral")
+KIND_ORDER = ("seasonal", "christological", "marian", "sanctoral", "common", *_calendars.CHOSEN_KINDS)
 # Calendar order, oldest book first, matching how every document introduces
 # them. Anything unlisted follows, sorted, so a third calendar still lands
 # somewhere deterministic.
