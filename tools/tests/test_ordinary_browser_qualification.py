@@ -142,6 +142,22 @@ for (const node of [seated, withheld, alone]) {
 }
 """)
 
+    def test_a_january_weekday_prayer_names_the_place_it_fills(self):
+        """Without its seat the empty place would call the prayer beside it missing."""
+        self.run_case(r"""
+const Model = require(path.join(root, 'src/web/browser/liturgy/assembly-model.js'));
+const places = {'Collect': 'ritus-initiales/collecta', 'Prayer over the Offerings': 'praeparatio-donorum/super-oblata',
+  'Prayer after Communion': 'ritus-communionis/post-communionem'};
+const elements = Object.values(places).map(key => ({kind: 'ordinary-element', id: 'ordinary-element/' + key}));
+const events = Model.seatJanuaryPrayers(elements, {weekday: 5, phase: 'after-epiphany',
+  prayers: Object.keys(places).map(role => ({role}))});
+assert.deepEqual(events.map(event => event.kind), Array(3).fill(['ordinary-element', 'january-prayer']).flat());
+events.filter(event => event.kind === 'january-prayer').forEach((event, index) => {
+  assert.equal('ordinary-element/' + event.seat.anchor, elements[index].id);
+  assert.equal(event.seat.placement, 'seated');
+});
+""")
+
     def test_a_heading_is_latin_only_where_the_record_says_so(self):
         self.run_case(r"""
 const named = (name, latin_incipit) => render('selected', false,
