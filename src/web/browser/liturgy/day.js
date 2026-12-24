@@ -351,7 +351,11 @@
 
   /** In a Mass opened by its name, the place of a text that its day decides. */
   function standInOf(element, file) {
-    return !state.dated && ((file.undated || {}).stand_ins || []).find((row) => row.element === element.key) || null;
+    if (state.dated) return null;
+    const undated = file.undated || {};
+    // The Gloria and the Creed have their own place, and stand open only in some Masses.
+    return (element.said && element.said.open ? undated.hymns : undated.stand_ins || [])
+      .find((row) => row.element === element.key) || null;
   }
 
   /** Which texts may come there, with the one that serves most days and the others by their days. */
@@ -370,8 +374,8 @@
     const drawAll = (keys, groups) => draw(Seating.nestGroups(keys.map((key) =>
       ({ kind: 'ordinary_element', element: parts.get(key) })), groups));
     const common = drawAll(row.common_elements, []);
-    section.append(row.common ? renderStatement({ text: row.common, folded: true }, common, null, standInFolds) : common,
-      renderStatement({ text: row.others, folded: true }, drawAll(row.other_elements,
+    section.append(row.common ? renderStatement({ text: row.common, folded: true }, common, null, standInFolds) : common);
+    if (row.others) section.append(renderStatement({ text: row.others, folded: true }, drawAll(row.other_elements,
         file.undated.groups.filter((group) => !group.folded)), null, standInFolds));
     return section;
   }

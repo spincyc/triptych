@@ -812,6 +812,15 @@
     return directions[rite.mass];
   }
 
+  /** What a Mass opened by its name decides of its Gloria and Creed; null where its day does. */
+  function hymnsByName(file, rite, hymns) {
+    const table = file.hymns_by_name;
+    if (!table || rite.calendar !== file.calendar) return hymns;
+    const state = (hymn) => hymns && typeof hymns[hymn] === 'boolean' ? hymns[hymn]
+      : table[hymn].said.includes(rite.mass) ? true : table[hymn].left_out.includes(rite.mass) ? false : null;
+    return {gloria: state('gloria'), creed: state('creed')};
+  }
+
   function appointedIn(file, predicates) {
     const context = predicates && predicates['appointment-context'];
     const held = appointmentsFor(file, context && typeof context === 'object' ? context : null);
@@ -828,6 +837,7 @@
     let hymns = hymnAppointments(file, predicates);
     const rule = file.nativity_vigil_ordinary;
     const rite = predicates && predicates['proper-rite-context'];
+    if (rite && !(context && context.date)) hymns = hymnsByName(file, rite, hymns);
     if (rule && file.calendar === 'roman-pre-1955' && rite && rite.calendar === file.calendar &&
         rule.mass === rite.mass && rule.form_id === rite.formId) {
       // The calendar's selected Office supplies this usage; an undated or
@@ -979,6 +989,14 @@
     return null;
   }
 
+  /** The heading of a hymn that stands in a Mass opened by its name when its day decides the hymn. */
+  function hymnLeftOpen(element, file, predicates, hymns) {
+    const context = predicates && predicates['appointment-context'];
+    const row = context && context.date || !file.hymns_by_name || !hymns ? null
+      : ((file.undated || {}).hymns || []).find((one) => one.element === element.key);
+    return row && hymns[row.hymn] === null ? {open: row.hymn} : null;
+  }
+
   function withTurns(element, words) {
     return {...element, translations: element.translations.map(side => {
       const turns = (side.turns || []).map(turn => {
@@ -1036,6 +1054,7 @@
     }
     const decided = said === undefined ? saidIn(element, file, rite) : said;
     if (!decided) return element;
+    if (decided.open) return {...element, said: decided};
     return {...(decided.words ? withDismissal(element, decided) : namedGospel(element, decided)), said: decided};
   }
 
@@ -1061,6 +1080,8 @@
         }
         shown.push({ section: section, element: appointedFormularyElement(element, file, rite,
           predicates && predicates['appointment-context'], saidIn(element, file, rite, appointed.__hymns)) });
+      } else if (hymnLeftOpen(element, file, predicates, appointed.__hymns)) {
+        shown.push({section, element: {...element, said: hymnLeftOpen(element, file, predicates, appointed.__hymns)}});
       } else if (resolution.unresolved) {
         unresolved.push({
           section: section.key,

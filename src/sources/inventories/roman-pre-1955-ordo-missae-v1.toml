@@ -5659,6 +5659,19 @@ common = "On all other days."
 text = "On a few days of the year this prayer has other words. On all other days it is said as follows."
 others = "Hanc igitur for certain days"
 
+# A Mass opened by its name, where its day decides whether the hymn is said.
+[undated.hymns.gloria]
+heading = "praeparatio/gloria-in-excelsis-heading"
+elements = ["praeparatio/gloria-in-excelsis"]
+text = "Whether the Gloria is said depends on the day of this Mass."
+words = "The Gloria"
+
+[undated.hymns.creed]
+heading = "oblatio/credo-heading"
+elements = ["oblatio/rubrica-credo", "oblatio/credo-in-unum-deum", "oblatio/et-in-unum-dominum", "oblatio/et-in-spiritum-sanctum"]
+text = "Whether the Creed is said depends on the day of this Mass."
+words = "The Creed"
+
 [[undated.places]]
 slot = "introitus"
 label = "Introit"
