@@ -222,7 +222,7 @@ module.exports = function liturgy(realm) {
           const unsettled = option.unsettled || [];
           const weekdayOrationOpen = Boolean(
             !option.settled && !option.winner && unsettled.length > 0 &&
-            unsettled.every((item) => /oration owner for an Ordinary Time weekday/i.test(item.what || ''))
+            unsettled.every((item) => item.scope === 'oration-owner')
           );
           const readable = option.readable || [];
           const preview = option.winner ? option.winner.name

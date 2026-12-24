@@ -80,9 +80,8 @@ class DayMissalIntegrationTests(unittest.TestCase):
         for token in (
             "validateExplicitVariants", "invalid-explicit-variant",
             "the explicit option is not applicable", "ordinary-lang",
-            "function reasoningApparatus(branch, rubrics, structure, result, ordinary)",
-            "appendProperReasoning(body, branch, rubrics, structure, result)",
-            "appendOrdinaryReasoning(body, result, ordinary)",
+            "function reasoningApparatus(branch, rubrics)",
+            "reasoningApparatus(row.branch, assembled.rubrics)",
             "Boolean(normalized.state.apparatus && normalized.state.apparatus.why)",
             "apparatus.className = 'day-reasoning'", "renderOrdinaryChoice",
             "window.OrdinarySeating.selectionMap", "group.options || []",

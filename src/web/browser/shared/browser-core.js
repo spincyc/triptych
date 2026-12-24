@@ -684,6 +684,61 @@ window.Triptych = (function () {
   }
 
   /** Format structured JSON or raw archival locators into clean citation prose. */
+  const RULE_BOOKS = [
+    [/^RGMR\s+/, 'General Rubrics of the Missal'],
+    [/^RG\s+/, 'General Rubrics'],
+    [/^NUALC\s+/, 'Universal Norms on the Liturgical Year'],
+    [/^IGMR\s+/, 'General Instruction of the Roman Missal'],
+    [/^1920 typical edition,\s+(?:Rubricae generales,\s+)?/, 'Roman Missal 1920,'],
+    [/^(?:DA|Divino afflatu),?\s+(?:Titulus\s+)?(?=[IVX])/, 'Divino afflatu (1911), Title'],
+    [/^(?:ADA|Abhinc duos annos),?\s+(?:Titulus\s+)?(?=[IVX])/, 'Abhinc duos annos (1913), Title'],
+    [/^ADA,\s+/, 'Abhinc duos annos (1913),'],
+    [/^(?:Bonn )?General Rubrics\s+(?=[IVX])/, 'General Rubrics of the Missal'],
+    [/^(?:Bonn )?Additions\s+(?=[IVX])/, 'Additions and Variations in the Rubrics of the Missal'],
+    [/^Desclée, Breviarium Romanum, Pars Verna \(approved 1942\)/, 'the tables of the Roman Breviary (Desclée, 1942)']
+  ];
+
+  /**
+   * Where a rule stands, in words a reader can look up. The records also name
+   * scanned files and their leaves; those stay in the records.
+   */
+  function rulePlace(raw) {
+    const books = [];
+    let last = null;
+    String(raw || '').split(/;\s*/).forEach(function (part) {
+      let text = part.trim().replace(/, which .*$/, '');
+      // A leaf of the scanned Missal says where only by its printed page.
+      if (/^(?:Bonn|Tours|PDF|artifact)\b/.test(text) && !RULE_BOOKS.some(function (row) { return row[0].test(text); })) {
+        const pages = (text.match(/\bprinted (?:pp?\. )?\d+[^);,]*/g) || []).map(function (one) {
+          return one.replace(/^printed (?:pp?\. )?/, '').trim();
+        });
+        if (!pages.length) return;
+        text = (/^Tours/.test(text) ? 'Roman Missal (Tours, 1922), ' : 'Roman Missal, ') +
+          (pages.length > 1 || /\D/.test(pages[0]) ? 'pp. ' : 'p. ') + pages.join(', ');
+      }
+      let book = RULE_BOOKS.find(function (row) { return row[0].test(text); });
+      if (book) text = text.replace(book[0], '');
+      else if (last && /^(?:Titulus )?(?:[IVX]+\b|\d+(?:-\d+)?(?: [a-z])?$)/.test(text)) {
+        book = last;
+        text = text.replace(/^Titulus /, '');
+      }
+      last = book || null;
+      text = text.replace(/\(the table has no[^)]*\)/g, '').replace(/\s*\(printed (pp?\. [^)]*)\)/g, ', $1')
+        .replace(/,?\s*(?:and\s+)?(?:artifact |facsimile )*\b(?:PDF|artifact)(?: pp?\.)?\s*\d[\d–-]*(?:(?:, | and )\d[\d–-]*(?! [A-Z]))*/g, '')
+        .replace(/\b(?:row|table) (\d+)/g, '(no. $1)').replace(/\bprinted (?=pp?\.)/g, '')
+        .replace(/, nos\. \d[\d, –-]*$/, '').replace(/\s+/g, ' ').replace(/^[\s,]+|[\s,.]+$/g, '');
+      if (!book && (!text || /\b(?:PDF|artifact|records?|raw|lines?|rows?|unit|column|sources?|formular(?:y|ies))\b|_|`/i.test(text))) return;
+      const name = book ? book[1] : '';
+      const held = name && books.find(function (row) { return row.name === name; });
+      if (!held) books.push({ name: name, at: text ? [text] : [] });
+      else if (text && held.at.indexOf(text) < 0) held.at.push(text);
+    });
+    return books.map(function (row) {
+      const at = row.at.join(', ');
+      return row.name + (row.name && /^[a-z]/.test(at) ? ', ' : ' ') + at;
+    }).map(function (text) { return text.trim(); }).join('; ');
+  }
+
   function formatLocator(raw) {
     if (raw === null || raw === undefined) return '';
     let text = String(raw).replace(/Cummiskey,(\d{4})/g, 'Cummiskey, $1').trim();
@@ -5815,6 +5870,7 @@ window.Triptych = (function () {
     orationLanguageLabel: orationLanguageLabel,
     orationOptionLabel: orationOptionLabel,
     formatLocator: formatLocator,
+    rulePlace: rulePlace,
     coverageUnitsOf: coverageUnitsOf,
     selectedCoverageUnits: selectedCoverageUnits,
     selectedOrdinaryCoverageUnits: selectedOrdinaryCoverageUnits,

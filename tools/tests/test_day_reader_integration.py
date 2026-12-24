@@ -275,25 +275,18 @@ class DayReaderIntegrationTests(unittest.TestCase):
         self.assertIn("async function validateExplicitVariants", source)
         self.assertIn("structure.variants", source)
         for token in (
-            "function reasoningApparatus(branch, rubrics, structure, result, ordinary)",
-            "Model.placeWord(rubrics)",
-            "REASONING_SOURCE_WORDS[winner.source]",
-            "longDate(loser.destination, Model.weekdayOf(loser.destination))",
-            "if (winner.formulary.latin)",
-            "if (choice.latin)",
-            "function appendProperReasoning(body, branch, rubrics, structure, result)",
-            "function appendOrdinaryReasoning(body, result, ordinary)",
-            "ordinary.slots_derived_from",
-            "event.seat.locus",
-            "if (winner.rowLabel)",
-            "winner.why && winner.why !== winner.rowLabel",
+            "function reasoningApparatus(branch, rubrics)",
+            "longDate(lost.destination, Model.weekdayOf(lost.destination))",
+            "T.rulePlace(locus)",
             "winner.locus",
-            "(branch.candidates || [])",
-            "branch.ceilings && branch.ceilings.low_mass",
+            "branch.candidates || []",
             "rubrics.mass_category",
             "Boolean(normalized.state.apparatus && normalized.state.apparatus.why)",
         ):
             self.assertIn(token, source)
+        # The records of the project stay in the data, not in the explanation.
+        for technical in ("slots_derived_from", "event.seat.locus", "ordinary.derived_from", "rowLabel"):
+            self.assertNotIn(technical, source)
         self.assertNotIn("day.html", source)
         self.assertNotIn("Open this selection in the current Day reader", source)
         self.assertIn("window.dayReaderDebug.legacy = normalized.legacy", source)

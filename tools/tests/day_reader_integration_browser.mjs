@@ -321,7 +321,7 @@ const STATES = Object.freeze({
   ashBeforeFrame: hash({ date: '2026-02-18', missal: 'roman-1962', bible: 'douay-rheims', orations: 'la', mass: 'ash-wednesday', ordinary: '1', 'ordinary-lang': 'en', rubrics: '1' }),
   why: hash({ date: '2026-08-02', missal: 'roman-1962', bible: 'douay-rheims', orations: 'la', mass: 'pentecost-10', ordinary: '1', 'ordinary-lang': 'en', why: '1' }),
   whyTransferred: hash({ date: '2024-03-25', missal: 'roman-1962', bible: 'douay-rheims', orations: 'la', why: '1' }),
-  whyLatin: hash({ date: '2020-01-04', missal: 'roman-1962', bible: 'douay-rheims', orations: 'la', why: '1' }),
+
   whySundayOmission: hash({ date: '2026-01-11', missal: 'roman-1962', bible: 'douay-rheims', orations: 'la', why: '1' }),
   whyCommemoration: hash({ date: '2027-01-11', missal: 'roman-1962', bible: 'douay-rheims', orations: 'la', why: '1' }),
   whyCompleteOrationSlots: hash({ date: '2026-01-15', missal: 'roman-1962', bible: 'douay-rheims', orations: 'la', why: '1' }),
@@ -1689,14 +1689,13 @@ async function runAssertions(cdp, base) {
     assert.deepEqual(value.deferred, []);
     assert.ok(value.events > 10, JSON.stringify(value));
     assert.equal(value.title, 'Tenth Sunday after Pentecost');
-    assert.match(value.apparatusText, /in the calendar/);
-    assert.doesNotMatch(value.apparatusText, /Source:\s*index/);
-    assert.match(value.apparatusText, /RG 12; RG 91 row 15/);
-    assert.match(value.apparatusText, /RG 111; RGMR 434 b/);
-    assert.match(value.apparatusText, /RGMR 270/);
-    assert.match(value.apparatusText, /Placement in the Ordinary/);
-    assert.match(value.apparatusText, /Ordinary resolution/);
-    assert.match(value.apparatusText, /Ordinary source notes/);
+    assert.match(value.apparatusText, /Tenth Sunday after Pentecost has this day\. Its rank: second-class Sunday\./);
+    assert.match(value.apparatusText, /General Rubrics 12, 91 \(no\. 15\)/);
+    assert.match(value.apparatusText, /General Rubrics 111; General Rubrics of the Missal 434 b/);
+    assert.match(value.apparatusText, /General Rubrics of the Missal 270/);
+    // Why this Mass, in a few sentences; the project's records are not the reader's.
+    assert.ok(value.apparatusText.length < 1200, value.apparatusText);
+    assert.doesNotMatch(value.apparatusText, /\brows?\b|record|Placement in|Ordinary source|not transcribed|\d{4}-\d\d-\d\d|_/i);
 
     await reloadFreshDocument(cdp, 'Why reload');
     assert.equal(await evaluate(cdp, 'location.hash'), canonicalDayHash(STATES.why));
@@ -1704,46 +1703,16 @@ async function runAssertions(cdp, base) {
       `document.querySelectorAll('details.day-reasoning').length`), 1);
   });
 
-  await test('Why preserves transferred dates, Latin source text, and complete Proper oration apparatus', async () => {
-    await navigateCandidate(cdp, base, STATES.whyTransferred);
-    assert.match(await evaluate(cdp,
-      `document.querySelector('details.day-reasoning').textContent`),
-      /Kept on Monday 8 April 2024\./);
-
-    await navigateCandidate(cdp, base, STATES.whyLatin);
-    const latin = await evaluate(cdp, `[...document.querySelectorAll(
-      'details.day-reasoning .reasoning-latin[lang="la"]')].map(row => row.textContent.trim())`);
-    assert.deepEqual(latin, []);
-
-    await navigateCandidate(cdp, base, STATES.whySundayOmission);
-    const sunday = await evaluate(cdp,
-      `document.querySelector('details.day-reasoning').textContent`);
-    assert.match(sunday, /Hygini.*omitted/i);
-    assert.doesNotMatch(sunday, /Appointed commemorations/);
-
-    await navigateCandidate(cdp, base, STATES.whyCommemoration);
-    const proper = await evaluate(cdp,
-      `document.querySelector('details.day-reasoning').textContent`);
-    assert.match(proper, /Appointed commemorations/);
-    assert.match(proper, /What follows the collect/i);
-    assert.match(proper, /RG|RGMR/);
-
-    await navigateCandidate(cdp, base, STATES.whyCompleteOrationSlots);
-    const completeSlots = await evaluate(cdp,
-      `document.querySelector('details.day-reasoning').textContent`);
-    assert.doesNotMatch(completeSlots, /carries no oration slot/i);
-    assert.match(completeSlots, /What follows the collect/i);
-    assert.match(completeSlots, /What follows the secret/i);
-    assert.match(completeSlots, /What follows the postcommunion/i);
-    const slotLatin = await evaluate(cdp, `[...document.querySelectorAll(
-      'details.day-reasoning .reasoning-latin[lang="la"]')].map(row => row.textContent.trim())`);
-    assert.ok(slotLatin.some(row => /Intercessio nos, quaesumus/.test(row)), JSON.stringify(slotLatin));
-
-    await navigateCandidate(cdp, base, STATES.postWhy);
-    const ordinaryNotes = await evaluate(cdp, `[...document.querySelectorAll(
-      'details.day-reasoning [data-reasoning-ordinary-element]')].map(row => row.dataset.reasoningOrdinaryElement)`);
-    assert.deepEqual(ordinaryNotes.filter(key => /prex-eucharistica\/(?:prex-eucharistica-)?(?:i|ii|iii|iv)$/.test(key)),
-      ['prex-eucharistica/prex-eucharistica-ii']);
+  await test('Why says what became of the other days, and where the rule stands', async () => {
+    const why = async state => {
+      await navigateCandidate(cdp, base, state);
+      return evaluate(cdp, `document.querySelector('details.day-reasoning').textContent`);
+    };
+    assert.match(await why(STATES.whyTransferred), /It is kept on Monday 8 April 2024 instead\./);
+    assert.match(await why(STATES.whySundayOmission), /Left out today: Comm\. S\. Hygini/);
+    assert.match(await why(STATES.whyCommemoration), /Its prayers follow those of the Mass\..*\(General Rubrics/);
+    assert.match(await why(STATES.whyCompleteOrationSlots), /Comm\. S\. Mauri .* is made today\. Its prayers follow/);
+    assert.doesNotMatch(await why(STATES.postWhy), /Eucharistic Prayer|prex-|IGMR/);
   });
 
   await test('fresh and transitioned outcomes commit identical deterministic mode chrome', async () => {
