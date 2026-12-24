@@ -24636,18 +24636,6 @@ mass = "commune-beatae-mariae-virginis"
 form_id = "mary-nativity-1"
 proper = "Collect"
 cycle = "all"
-occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-reason = { kind = "rights-withheld", source_id = "artifact.catholic-church.missale-romanum.australian-liturgy-us-emissal-2021.publisher-html-4ea52314", surfaces = ["corpus-data", "public-git", "command-line", "download"] }
-note = "The U.S. English Roman eMissal published by Australian Liturgy prints this Collect at https://rmhealey.com/docs/RMU/#CBVMC. The ICEL 2010 translation is available for consultation there; no grant covers redistribution on these project surfaces."
-
-[[untranslated]]
-mass = "commune-beatae-mariae-virginis"
-form_id = "mary-nativity-1"
-proper = "Collect"
-cycle = "all"
 occurrence = 2
 lang = "en"
 extent = "body"
@@ -32129,3 +32117,31 @@ lang = "en"
 rights = "public-domain"
 source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
 text = "O almighty and everlasting God, Who didst bestow the Paschal sacrament in the covenant whereby Thou didst forgive mankind, grant that what we celebrate by this festival we may show forth in our lives. Through our Lord."
+
+[[entries]]
+mass = "commune-beatae-mariae-virginis"
+form = "Christmas Time (2002 witness)"
+form_id = "mary-nativity-1"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lasance-1945"
+witness_relation = "antecedent"
+relation = "antecedent-printing"
+printed_page = "1403"
+ia_leaf = 1421
+ia_leaf_range = [1421, 1421]
+artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.old-prayers-20261224-en-verify-commune-beatae-mariae-virginis--mary-nativity-1--collect--all--1"
+collated = "The Latin of both seats compared word for word, 2026-12-24; the English page reading is that of the bound passage."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.old-prayers-20261224-en"
+publication_artifact_sha256 = "d0f3cb190624707b2596f1755d6724dc004d306e6cd676bb7ad7e3343624d702"
+publication_passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.old-prayers-20261224-en-publish-commune-beatae-mariae-virginis--mary-nativity-1--collect--all--1"
+witness_note = "Historical English from Lasance's New Roman Missal (1945), printed p. 1403, for the Collect of the Blessed Virgin Mary from Christmas to the Presentation, the same prayer with the same conclusion cue as in the present Missal after the correction of 2008. The English is that book's own, quoted without change. It is not the approved English of the Missal."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
+text = "O God, Who, by the fruitful virginity of blessed Mary, hast bestowed upon mankind the rewards of eternal salvation, grant, we beseech Thee, that we may evermore experience the intercession in our behalf of her through whom we have been found worthy to receive the author of life, Our Lord Jesus Christ, Thy Son. Who with Thee."
