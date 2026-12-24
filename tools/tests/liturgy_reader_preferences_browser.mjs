@@ -217,7 +217,8 @@ try {
   assert.equal(row.state.civilDate, '2026-08-08');
   assert.deepEqual([row.state.edition.id, row.state.bible.id, row.state.languages.orations,
     row.state.requestedMode], ['roman-1962', 'douay-rheims', 'la', 'read']);
-  assert.equal(await evaluate(cdp, 'Object.keys(dayReaderDebug.loads).some(k => k.startsWith("structure/ordinary/") && !k.endsWith("/index.json"))'), false);
+  // Read asks for no Order of Mass, only for the small file of the proper rites.
+  assert.equal(await evaluate(cdp, 'Object.keys(dayReaderDebug.loads).some(k => /^structure\\/ordinary\\//.test(k) && !/(?:\\/index|-rites)\\.json$/.test(k))'), false);
   checks += 1;
 
   await evaluate(cdp, `localStorage.setItem(${JSON.stringify(PREFERENCES_KEY)}, JSON.stringify({
