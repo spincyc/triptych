@@ -276,6 +276,16 @@
     return row && row.before && date.slice(5) < row.before.date ? row.before : row || null;
   }
 
+  /** The colour of a day whose Mass is still to be chosen: `Violet or white`. None if one is not known. */
+  function eitherColour(offered) {
+    const texts = offered.map(colourText);
+    if (!offered.length || texts.some(function (one) { return !one; })) return null;
+    const apart = offered.filter(function (one, index) { return texts.indexOf(texts[index]) === index; });
+    if (apart.length === 1) return apart[0];
+    if (apart.some(function (one) { return one.uses.length !== 1 || one.uses[0].part || one.uses[0].when; })) return null;
+    return { uses: apart.map(function (one, index) { return { colour: one.uses[0].colour, optional: index > 0 }; }) };
+  }
+
   /** `Red (Blessing and procession of palms), violet (Mass)`, `Violet or rose`. */
   function colourWords(colour) {
     return (colour && colour.uses || []).map(function (use, index) {
@@ -768,7 +778,7 @@
   }
 
   return Object.freeze({
-    colourNode: colourNode, colourText: colourText, coloursOf: coloursOf,
+    colourNode: colourNode, colourText: colourText, coloursOf: coloursOf, eitherColour: eitherColour,
     create: create, createStore: createStore, displayName: displayName, hashWithout: hashWithout,
     LANDMARKS: LANDMARKS, loadProblem: loadProblem, moduleFailure: moduleFailure, publishedYears: publishedYears,
     refusedKeys: refusedKeys, sameSelection: sameSelection, selectionKey: selectionKey,

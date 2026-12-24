@@ -564,9 +564,22 @@
       runtime.normalized && runtime.normalized.state.civilDate;
     if (!from) return;
     readerShell.close({ restoreFocus: false });
-    navigate({ date: Model.shift(from, delta), mass: null,
-      form: null, 'translation-witness': null, location: null },
-      ['mass', 'form', 'translation-witness', 'location']);
+    const date = Model.shift(from, delta);
+    const held = runtime.mode !== 'compare' && chosenMasses.get(chosenKey(runtime.normalized && runtime.normalized.state, date));
+    navigate({ date: date, mass: held ? held.mass : null,
+      form: held ? held.form : null, 'translation-witness': null, location: null },
+      ['translation-witness', 'location'].concat(held ? [] : ['mass'], held && held.form ? [] : ['form']));
+  }
+  // The Mass last read on each day of this visit. A step back to the day opens
+  // it again, by name in the address; no other day and no later visit has it.
+  const chosenMasses = new Map();
+  function chosenKey(state, date) {
+    return state ? [date, state.edition.id, state.calendar.territory && state.calendar.territory.id || ''].join('|') : '';
+  }
+  function keepChosenMass(state) {
+    const mass = state.selectedReadableFormulary && state.selectedReadableFormulary.id;
+    if (mass) chosenMasses.set(chosenKey(state, state.civilDate), { mass: mass, form: state.form || null });
+    else chosenMasses.delete(chosenKey(state, state.civilDate));
   }
   const dayIdentity = window.TriptychSourceChoiceControls.createDayIdentityBar({
     T: T, onStep: stepDate
@@ -1389,6 +1402,14 @@
     };
   }
 
+  /** Before a Mass is chosen: the colour they share, or each Mass's own. */
+  function offeredColour(keys, winner, assembled) {
+    const offered = keys.map(function (key) {
+      return window.TriptychReaderPlace.coloursOf(assembled.rubrics, winner, key, assembled.derived.date);
+    });
+    return window.TriptychReaderPlace.eitherColour(offered);
+  }
+
   /** The vestments of the Mass on the page: the day's, unless another was chosen. */
   function dayColour(row, selected, assembled) {
     const winner = row.branch.winner;
@@ -1415,13 +1436,16 @@
         return row.key === result.resolved.formulary;
       });
     // The page is still the day's, whichever of its Masses is opened.
-    const winner = branch.winner;
+    const winner = branch.winner ||
+      (branch.choice && branch.choice.among || []).find(function (one) { return one.underlying; });
     const kept = winner && (winner.key && (assembled.structure.masses || []).find(function (row) {
       return row.key === winner.key;
     }) || winner.name);
     const named = T.showTitle(title, resolvedMass || kept || documentChoice.title);
     dateLine.textContent = longDate(assembled.derived.date, assembled.derived.weekday);
-    dayIdentity.update({ canStep: true, derived: assembled.derived, branch: branch, result: result,
+    runtime.colour = offeredColour(resolvedMass ? [resolvedMass.key]
+      : documentChoice.choice.options.map(function (one) { return one.id; }), branch.winner, assembled);
+    dayIdentity.update({ canStep: true, derived: assembled.derived, colour: runtime.colour, branch: branch, result: result,
       structure: assembled.structure, state: state, evening: eveningMass(assembled, state) });
     commitOutcomePresentation({
       mode: runtime.mode,
@@ -2447,6 +2471,7 @@
       if (row.unresolved && runtime.mode !== 'study') {
         commitUnresolvedChoice(result, branch, assembled, normalized.state);
       } else {
+        keepChosenMass(normalized.state);
         if (row.unresolved) Object.assign(row, unresolvedBranchDocument(result, branch, structure, prefix));
         if (runtime.mode === 'study' && row.fragment) DayStudy.attach(row);
         commitResultDocument(row, assembled, normalized.state,

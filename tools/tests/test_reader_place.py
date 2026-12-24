@@ -473,6 +473,19 @@ class ReaderKeepsThePageTest(unittest.TestCase):
         self.assertIn("The Nativity dawn Collect", seen["dawn"]["reading"])
 
 
+    def test_a_step_away_and_back_opens_the_mass_that_was_chosen(self):
+        seen = play([
+            *opening(DAY + "#date=2026-12-25&missal=postconciliar", "before"),
+            *doing(click("[data-choice-option=dawn]"), "chosen"), *doing(click("#next-date"), "next"),
+            *doing(click("[data-day-step=prev]"), "back"),
+            *doing(click("[data-day-step=prev]"), "earlier"),
+        ])
+        self.assertEqual(seen["before"]["outcome"], "unresolved")
+        self.assertNotRegex(seen["next"]["hash"], "&(?:mass|form)=")
+        self.assertIn("&mass=nativity&form=dawn", seen["back"]["hash"])
+        self.assertEqual(seen["back"]["reading"], seen["chosen"]["reading"])
+        self.assertNotRegex(seen["earlier"]["hash"], "&(?:mass|form)=")
+
     def test_a_link_that_names_a_place_still_opens_there(self):
         """The remembered place is for coming back; a link's own place wins."""
         seen = play([
@@ -553,6 +566,17 @@ class VestmentColoursTest(unittest.TestCase):
                   f"{json.dumps(key)},{json.dumps(date)})))")
         return subprocess.run(["node", "-e", script], text=True, capture_output=True,
                               check=True).stdout.strip()
+
+    def test_before_a_mass_is_chosen_the_colours_of_all_are_said_or_none(self):
+        white, violet = ({"uses": [{"colour": one}]} for one in ("white", "violet"))
+        parts = {"uses": [{"colour": "red", "part": "Procession"}, {"colour": "violet", "part": "Mass"}]}
+        for offered, words in (([white, white], "White"), ([violet, white], "Violet or white"),
+                               ([parts], "Red (Procession), violet (Mass)"), ([parts, white], ""),
+                               ([white, None], ""), ([], "")):
+            script = (f"const P=require({json.dumps(str(PLACE))});"
+                      f"console.log(P.colourText(P.eitherColour({json.dumps(offered)})))")
+            self.assertEqual(subprocess.run(["node", "-e", script], text=True, capture_output=True,
+                                            check=True).stdout.strip(), words)
 
     def test_a_mass_has_its_own_colours_and_a_feria_the_days(self):
         feria = {"id": "implied:epiphanytide-feria"}

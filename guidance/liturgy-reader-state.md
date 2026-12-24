@@ -317,6 +317,11 @@ or an invalid form, fails closed without substituting or concatenating text.
 `mode` uses the closed reader-mode vocabulary. `location` names an exact
 semantic event and is restored only inside the selected result.
 
+A step to the previous or next day drops `mass` and `form`. A step back to a day
+on which the reader read a Mass by name in this visit writes that `mass` and
+`form` again, for the same edition and territory. Nothing is stored, and no other
+way of opening a date does this.
+
 `oration-mass` is valid only on the Day entrance and names one exact Mass,
 offered by the weekday's own source-permitted choice, whose prayers are read
 with that weekday's readings. `oration-territory` is valid only beside an
