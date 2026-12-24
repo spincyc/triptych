@@ -450,7 +450,7 @@ ELEMENT_KINDS = ("heading", "rubric", "prayer", "form", "dialogue")
 ORDINARY_ONLY_REQUIRED = ("extent", "not_included")
 CALENDAR_ONLY_FIELDS = (
     "slots", "slots_derived_from", "appointments", "proper_rites", "lesson_frames",
-    "lesson_frame_cues", "reading_notes", "special_mass_frames", "undated",
+    "lesson_frame_cues", "reading_notes", "passion_readings", "special_mass_frames", "undated",
 )
 NOT_INCLUDED_KINDS = ("changes-by-day", "not-prepared")
 SLOT_SIDES = ("before", "after")
@@ -1563,6 +1563,8 @@ def formulary_ordinary(source: dict, appointments: dict, name: str) -> dict:
                 "sunday", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday")),
             "palm-sunday", "holy-monday", "holy-tuesday", "holy-wednesday",
             "september-ember-wednesday", "september-ember-friday", "september-ember-saturday",
+            # In the week of Pentecost they have the Gloria and the Creed.
+            "pentecost-ember-wednesday", "pentecost-ember-friday", "pentecost-ember-saturday",
             "vigil-nativity-saint-john-baptist", "vigil-saints-peter-paul",
             "vigil-saint-lawrence", "vigil-assumption",
             # Holy Thursday has the Gloria, the Creed and the Preface of the Cross.
@@ -1863,6 +1865,35 @@ def reading_note_table(source: dict, sources: Path, name: str) -> dict:
     return {"reading_notes": notes}
 
 
+def passion_reading_table(source: dict, sources: Path, sections: list[dict], name: str) -> dict:
+    """The older book's Passion: it begins at once, and its last part is read as the Gospel."""
+    table = source.get("passion_readings")
+    if table is None:
+        return {}
+    if (source.get("calendar") != "roman-pre-1955" or not isinstance(table, dict)
+            or set(table) != {"locus", "reading_after", "omit", "masses"}
+            or not isinstance(table["locus"], str) or not table["locus"].strip()):
+        raise SourceError(f"{name}: passion_readings requires the older book's exact source fields")
+    held = {element["key"] for section in sections for element in section["elements"]}
+    if table["reading_after"] not in held or not table["omit"] or not set(table["omit"]) <= held:
+        raise SourceError(f"{name}: passion_readings names a part the Order does not hold")
+    masses = _calendars.mass_index(_calendars.load_document(sources / "calendars", source["calendar"]))
+    seen = set()
+    for row in table["masses"]:
+        if (not isinstance(row, dict) or set(row) != {"mass", "form_id", "first", "last", "locus"}
+                or not all(isinstance(value, str) and value.strip() for value in row.values())):
+            raise SourceError(f"{name}: a Passion requires its Mass, its two parts and its place in the book")
+        names = proper_names(masses.get(row["mass"], {}), row["form_id"])
+        pair = [one for one in names if one in (row["first"], row["last"])]
+        if row["mass"] in seen or pair != [row["first"], row["last"]] or \
+                names.index(row["last"]) != names.index(row["first"]) + 1:
+            raise SourceError(f"{name}: the Passion of {row['mass']} is repeated or not held in its two parts")
+        seen.add(row["mass"])
+    if not seen:
+        raise SourceError(f"{name}: passion_readings names no Mass")
+    return {"passion_readings": table}
+
+
 def proper_names(mass: dict, form_id: str) -> list[str]:
     """The names of one form's Propers, in the order the book prints them."""
     holder = mass if form_id == "main" and not mass.get("forms") else next(
@@ -1938,8 +1969,10 @@ def lesson_frame_table(source: dict, sources: Path, name: str) -> list[dict]:
                     if (row["group"] != "palm-mass-gospel" or choices != [
                             (proper, row["passion_option"]), (row["gospel_proper"], row["gospel_option"])]):
                         raise SourceError(f"{name}: Palm Passion and substitute Gospel disagree with the Proper")
-        expected = ["Introit", *frame["preliminary"], frame["collect"], frame["reading"],
-                    *frame["chants"], passion["proper"] if passion else "Gospel"]
+        divided = next((row for row in (source.get("passion_readings") or {}).get("masses", [])
+                        if (row["mass"], row["form_id"]) == address), None)
+        expected = ["Introit", *frame["preliminary"], frame["collect"], frame["reading"], *frame["chants"],
+                    passion["proper"] if passion else divided["first"] if divided else "Gospel"]
         if (frame["preliminary"][0] != "Collect" or frame["collect"] != "Oratio"
                 or names[:len(expected)] != expected
                 or effective_ordinary_frame(mass, holder, str(address))["applicability"] != "full"):
@@ -4765,6 +4798,7 @@ def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> d
         **({"lesson_frames": lesson_frames} if lesson_frames else {}),
         **lesson_cues(source, library, name),
         **reading_note_table(source, sources, name),
+        **passion_reading_table(source, sources, sections, name),
         **hymn_rule_table(source, sources, name),
         **pre_1955_usage_table(source, sources, name),
         **day_ordinary_table(source, appointments, sources, name),

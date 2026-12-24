@@ -2864,6 +2864,9 @@ def check_file(path: Path, problems: list[str]) -> dict[str, int]:
             if isinstance(replacement, dict):
                 check_proper(f"{path}/replaced_chant_groups[{i}]", replacement.get("proper"), problems,
                              calendar=calendar)
+    for i, passion in enumerate(document.get("replaced_passions") or []):
+        for j, reading in enumerate((passion.get("propers") or []) if isinstance(passion, dict) else []):
+            check_proper(f"{path}/replaced_passions[{i}].propers[{j}]", reading, problems, calendar=calendar)
     effective_masses = mass_index(effective)
     try:
         preceding_services(effective_masses, calendar)

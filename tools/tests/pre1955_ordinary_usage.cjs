@@ -139,6 +139,15 @@ check('s-matthiae-apostoli', null, [], [OVER], [], dated('2026-02-24', '2026-04-
   {commemorated: [{key: 'lent-1-tuesday', nature: 'feria'}]}));
 check('mass-of-the-lords-supper', null, [], [OVER]);
 
+// One of the two endings: without the Gloria "Benedicamus Domino", with it "Ite, missa est".
+for (const [mass, form, text] of [['advent-ember-saturday', 'longer', 'Benedicámus'], ['lent-1-ember-saturday', 'longer', 'Benedicámus'],
+  ['lent-4-wednesday', 'main', 'Benedicámus'], ['pentecost-ember-wednesday', 'main', 'Ite'], ['pentecost-ember-saturday', 'longer', 'Ite']]) {
+  const end = resolve(mass, form).shown.map(row => row.element).find(row => row.key === ITE[0]);
+  const plain = one => one.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const turn = end.translations.find(row => row.lang === 'la').turns.find(row => row.key === 'priest-2').text;
+  assert(plain(turn).startsWith(plain(text)) && !/\bvel\b/.test(turn), mass + ': ' + turn);
+}
+
 // Whose Gospel stands in St John's place, and where the book leaves it open.
 const source = (mass, office, form = 'main') => {
   const row = seating.lastGospelSource(ordinary, {calendar: edition, mass, formId: form}, office &&
@@ -294,6 +303,21 @@ if (days) {
   assert.deepEqual(saturday.slice(-6), ['Fifth Lesson', 'Hymn (Benedictus es)', 'greeting', 'Oratio (Oremus)+', 'Epistle', 'Tract']);
   assert.deepEqual(lessons('2026-05-30', 'pentecost-ember-saturday', 'longer').slice(-8), ['Fifth Lesson', 'Fifth Alleluia',
     'Gloria', 'greeting', 'Oratio (Oremus)+', 'Epistle', 'Tract', 'Sequence']);
+
+  // The Passion begins at once. The prayers before the Gospel stand before its last part.
+  for (const [date, key, name] of [['2026-03-29', 'palm-sunday', 'Matthew'], ['2026-03-31', 'holy-tuesday', 'Mark'],
+    ['2026-04-01', 'holy-wednesday', 'Luke']]) {
+    const {events} = read(date, key);
+    const at = name => events.findIndex(event => event.editionSlotLabel === name || event.id === 'ordinary-element/oblatio/' + name);
+    const first = at('Passion according to ' + name), last = at('Passion according to ' + name + ' (last part)');
+    assert(first > at('Tract') && first < at('rubrica-munda-cor-meum'), key);
+    assert.equal(last, at('dominus-sit-in-corde-meo') + 1, key);
+    assert.equal(at('laus-tibi-christe') > last, true, key);
+    assert.equal(at('dominus-vobiscum-ante-evangelium'), -1, key);
+    for (const place of [first, last]) assert(events[place].seat.frameNote.text, key);
+  }
+  assert.equal(lessons('2026-04-01', 'holy-wednesday').join('; '), 'Collect (kneel); First Lesson; Gradual; greeting; ' +
+    'Oratio (Oremus)+; Second Lesson; Tract; Passion according to Luke');
 
   // Another Gospel stands after the blessing with its own identity, and the
   // place is no longer open. St John is never beside it.

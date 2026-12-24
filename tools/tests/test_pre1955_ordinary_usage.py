@@ -105,6 +105,21 @@ class OlderUsageRules(unittest.TestCase):
             with self.subTest(change=change), self.assertRaisesRegex(self.tool.SourceError, words):
                 self.tool.lesson_frame_table({**self.source, "lesson_frames": [frames[0] | change]}, SOURCES, "demo")
 
+    def test_the_passion_has_its_two_parts_and_this_books_ceremonies(self) -> None:
+        sections = [{"elements": [{"key": "oblatio/dominus-sit-in-corde-meo"},
+                                  {"key": "oblatio/dominus-vobiscum-ante-evangelium"}]}]
+        read = lambda source: self.tool.passion_reading_table(source, SOURCES, sections, "demo")
+        table = read(self.source)["passion_readings"]
+        self.assertEqual([row["mass"] for row in table["masses"]], ["palm-sunday", "holy-tuesday", "holy-wednesday"])
+        self.assertEqual(read(inventory("roman-1962")), {})
+        first = table["masses"][0]
+        for change, words in (({"locus": " "}, "exact source fields"), ({"omit": ["oblatio/no-such-part"]}, "does not hold"),
+                              ({"masses": []}, "names no Mass"), ({"masses": [first, first]}, "repeated"),
+                              ({"masses": [first | {"last": "Gospel"}]}, "two parts"),
+                              ({"masses": [first | {"mass": "good-friday"}]}, "two parts")):
+            with self.subTest(change=change), self.assertRaisesRegex(self.tool.SourceError, words):
+                read({**self.source, "passion_readings": table | change})
+
     def test_a_note_in_a_reading_names_one_held_part(self) -> None:
         notes = self.tool.reading_note_table(self.source, SOURCES, "demo")["reading_notes"]
         self.assertEqual(self.tool.reading_note_table(inventory("roman-1962"), SOURCES, "demo"), {})

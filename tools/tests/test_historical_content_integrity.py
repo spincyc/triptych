@@ -67,7 +67,7 @@ ROMAN_1962_EXCEPTIONAL_ORDINARY_FRAMES = {
 PLACEHOLDER_PROSE_PREFIX = "This entry is a placeholder"
 HOLY_WEEK_READINGS = {
     "blessing-of-palms": ["Lesson", "Gospel"],
-    "palm-sunday": ["Epistle", "Passion according to Matthew"],
+    "palm-sunday": ["Epistle", "Passion according to Matthew", "Passion according to Matthew (last part)"],
     "mass-of-the-lords-supper": ["Epistle", "Gospel", "Psalm at the Stripping of the Altars", "Gospel at the Mandatum"],
     "good-friday": ["First Lesson", "Second Lesson", "Passion according to John"],
     "easter-vigil": [
@@ -289,7 +289,7 @@ class HistoricalProperIntegrityTest(unittest.TestCase):
                        if proper["name"] == "Passion according to Matthew")["verses"][0]
         self.assertEqual(passion["ranges"], [
             {"begin": {"chapter": 26, "verse": 1, "part": "b"},
-             "end": {"chapter": 27, "verse": 66}}
+             "end": {"chapter": 27, "verse": 61}}
         ])
         flood = next(proper for proper in effective["easter-vigil"]["propers"]
                      if proper["name"] == "Second Prophecy")["verses"][0]
@@ -327,6 +327,29 @@ class HistoricalProperIntegrityTest(unittest.TestCase):
                 changed = copy.deepcopy(raw)
                 changed["replaced_chant_groups"][0][field] = value
                 with self.assertRaisesRegex(ValueError, "complete foreign groups"):
+                    _calendars._apply_departures(changed, base, "roman-1962")
+
+    def test_the_older_passions_begin_earlier_and_end_with_a_last_part(self):
+        raw = _calendars.load_document(CALENDARS, "roman-pre-1955", effective=False)
+        base = _calendars.load_document(CALENDARS, "roman-1962")
+        document = _calendars.mass_index(_calendars._apply_departures(raw, base, "roman-1962"))
+        for key, refs in (("palm-sunday", ["Matthew 26:1b-27:61", "Matthew 27:62-66"]),
+                          ("holy-tuesday", ["Mark 14:1-15:41", "Mark 15:42-46"]),
+                          ("holy-wednesday", ["Luke 22:1-23:49", "Luke 23:50-53"])):
+            with self.subTest(mass=key):
+                rows = [row for row in document[key]["propers"] if row["name"].startswith("Passion")]
+                self.assertEqual([row["verses"][0]["ref"] for row in rows], refs)
+                self.assertEqual(rows[1]["name"], rows[0]["name"] + " (last part)")
+                self.assertIn("Bonn", rows[0]["notes"])
+        # The 1962 readings stay as they are.
+        later = _calendars.mass_index(base)["holy-tuesday"]["propers"]
+        self.assertIn("Mark 14:32-72; 15:1-46", [row["verses"][0]["ref"] for row in later if row.get("verses")])
+        for change in ({"source_proper": "Passion according to John"}, {"mass": "palm-sunday"}, {"basis": " "},
+                       {"propers": []}, {"propers": [{"name": "Gospel", "source": "scripture", "verses": [{}]}]}):
+            with self.subTest(change=change):
+                changed = copy.deepcopy(raw)
+                changed["replaced_passions"][0].update(change)
+                with self.assertRaisesRegex(ValueError, "replaced_passions"):
                     _calendars._apply_departures(changed, base, "roman-1962")
 
     def test_january_octaves_and_epiphany_vigil_show_their_own_ordinary(self):

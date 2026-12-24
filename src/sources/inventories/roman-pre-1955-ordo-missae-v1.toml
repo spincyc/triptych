@@ -235,165 +235,6 @@ artifacts = ["artifact.catholic-church.rituale-romanum.latin-ratisbon-1872.commu
 
 # ---------------------------------------------------------------- absences
 
-# Masses with several lessons. After the Kyrie each prayer but the last has "Flectamus
-# genua" and "Levate", and a lesson and a chant follow it. The greeting stands only
-# before the last prayer, which the commemorations follow. The older book prints one
-# form of each Ember Saturday, the longer.
-[lesson_frame_cues]
-artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.ember-preliminary-lesson-cues-c0a5f412"
-locus = "Lasance/Walsh 1945, printed p. 113 (PDF 114), three opening cues. The Latin agrees with Bonn PDF 111, printed p. 7, and Tours 1922 PDF 122, printed p. 8. Who says them and who kneels: Ritus servandus V nn. 4-5 (Bonn PDF 65, printed p. 65*; Tours PDF 76, printed p. lxvi) and General Rubrics XVII n. 3 (Bonn PDF 45, printed p. 45*)."
-editorial_note_la = "et illico, manibus super Altare extensis, ut se ipsum ad Altare sustineat, genuflectit, et sine mora surgens, eadem voce ministro respondente:"
-editorial_note_en = "At once, his hands on the altar for support, he genuflects, and rises without delay. The server answers in the same tone:"
-solemn_note = "At a solemn Mass the deacon says “Let us kneel” and the subdeacon “Arise”. All kneel except the celebrant."
-
-[[lesson_frames]]
-mass = "advent-ember-wednesday"
-form_id = "main"
-locus = "Bonn PDF 111-112, printed pp. 7-8; Tours 1922 PDF 122-123, printed pp. 8-9."
-preliminary = ["Collect", "First Lesson", "First Gradual"]
-collect = "Oratio"
-reading = "Second Lesson"
-chants = ["Second Gradual"]
-gloria = false
-preparation = "kneel-rise"
-
-[[lesson_frames]]
-mass = "advent-ember-saturday"
-form_id = "longer"
-locus = "Bonn PDF 115-118, printed pp. 11-14; Tours 1922 PDF 125-129, printed pp. 11-15."
-preliminary = ["Collect", "First Lesson", "First Gradual", "Oratio", "Second Lesson", "Second Gradual", "Oratio", "Third Lesson", "Third Gradual", "Oratio", "Fourth Lesson", "Fourth Gradual", "Oratio", "Fifth Lesson", "Hymn (Benedictus es)"]
-collect = "Oratio"
-reading = "Epistle"
-chants = ["Tract"]
-gloria = false
-preparation = "kneel-rise"
-
-[[lesson_frames]]
-mass = "lent-1-ember-wednesday"
-form_id = "main"
-locus = "Bonn PDF 198-200, printed pp. 94-96; Tours 1922 PDF 200-202, printed pp. 86-88."
-preliminary = ["Collect", "First Lesson", "First Gradual"]
-collect = "Oratio"
-reading = "Second Lesson"
-chants = ["Tract"]
-gloria = false
-preparation = "kneel-rise"
-
-[[lesson_frames]]
-mass = "lent-1-ember-saturday"
-form_id = "longer"
-locus = "Bonn PDF 205-208, printed pp. 101-104; Tours 1922 PDF 207-211, printed pp. 93-97."
-preliminary = ["Collect", "First Lesson", "First Gradual", "Oratio", "Second Lesson", "Second Gradual", "Oratio", "Third Lesson", "Third Gradual", "Oratio", "Fourth Lesson", "Fourth Gradual", "Oratio", "Fifth Lesson", "Hymn (Benedictus es)"]
-collect = "Oratio"
-reading = "Epistle"
-chants = ["Tract"]
-gloria = false
-preparation = "kneel-rise"
-
-[[lesson_frames]]
-mass = "lent-4-wednesday"
-form_id = "main"
-locus = "Bonn PDF 247-249, printed pp. 143-145; Tours 1922 PDF 252-254, printed pp. 138-140."
-preliminary = ["Collect", "First Lesson", "First Gradual"]
-collect = "Oratio"
-reading = "Second Lesson"
-chants = ["Second Gradual", "Tract"]
-gloria = false
-preparation = "kneel-rise"
-
-[[lesson_frames]]
-mass = "pentecost-ember-wednesday"
-form_id = "main"
-locus = "Bonn PDF 502-503, printed pp. 398-399; Tours 1922 PDF 518-520, printed pp. 404-406. The first prayer has Oremus \"sine Flectamus genua\". The Gloria and the greeting stand before the second."
-preliminary = ["Collect", "First Lesson", "First Alleluia"]
-collect = "Oratio"
-reading = "Second Lesson"
-chants = ["Second Alleluia", "Sequence"]
-gloria = true
-preparation = "oremus"
-
-[[lesson_frames]]
-mass = "pentecost-ember-saturday"
-form_id = "longer"
-locus = "Bonn PDF 507-511, printed pp. 403-407; Tours 1922 PDF 524-528, printed pp. 410-414. Each prayer has Oremus \"tantum, sine Flectamus genua\". The Gloria follows the verse after the fifth lesson, then the greeting and the last prayer."
-preliminary = ["Collect", "First Lesson", "First Alleluia", "Oratio", "Second Lesson", "Second Alleluia", "Oratio", "Third Lesson", "Third Alleluia", "Oratio", "Fourth Lesson", "Fourth Alleluia", "Oratio", "Fifth Lesson", "Fifth Alleluia"]
-collect = "Oratio"
-reading = "Epistle"
-chants = ["Tract", "Sequence"]
-gloria = true
-preparation = "oremus"
-
-[[lesson_frames]]
-mass = "september-ember-wednesday"
-form_id = "main"
-locus = "Bonn PDF 554-556, printed pp. 450-452; Tours 1922 PDF 565-567, printed pp. 451-453."
-preliminary = ["Collect", "First Lesson", "First Gradual"]
-collect = "Oratio"
-reading = "Second Lesson"
-chants = ["Second Gradual"]
-gloria = false
-preparation = "kneel-rise"
-
-[[lesson_frames]]
-mass = "september-ember-saturday"
-form_id = "longer"
-locus = "Bonn PDF 559-563, printed pp. 455-459; Tours 1922 PDF 570-574, printed pp. 456-460."
-preliminary = ["Collect", "First Lesson", "First Gradual", "Oratio", "Second Lesson", "Second Gradual", "Oratio", "Third Lesson", "Third Gradual", "Oratio", "Fourth Lesson", "Fourth Gradual", "Oratio", "Fifth Lesson", "Hymn (Benedictus es)"]
-collect = "Oratio"
-reading = "Epistle"
-chants = ["Tract"]
-gloria = false
-preparation = "kneel-rise"
-
-# Directions printed inside a reading or a chant that the shown text does not hold.
-[[reading_notes]]
-mass = "advent-ember-saturday"
-form_id = "longer"
-proper = "Fifth Lesson"
-occurrence = 1
-note = "Thanks be to God is not answered here."
-locus = "\"Hic non respondetur Deo gratias\" (Bonn PDF 117, printed p. 13; Tours 1922 PDF 128, printed p. 14)"
-
-[[reading_notes]]
-mass = "lent-1-ember-saturday"
-form_id = "longer"
-proper = "Fifth Lesson"
-occurrence = 1
-note = "Thanks be to God is not answered here."
-locus = "\"Hic non respondetur Deo gratias\" (Bonn PDF 207, printed p. 103; Tours 1922 PDF 210, printed p. 96)"
-
-[[reading_notes]]
-mass = "lent-4-wednesday"
-form_id = "main"
-proper = "Gospel"
-occurrence = 1
-note = "Kneel at the last words of the reading (verse 38)."
-locus = "General Rubrics XVII n. 1 and the Gospel itself, \"(Hic genuflectitur) Et procidens adoravit eum\" (Bonn PDF 44-45, 250, printed pp. 44*-45*, 146)"
-
-[[reading_notes]]
-mass = "pentecost-ember-wednesday"
-form_id = "main"
-proper = "Second Alleluia"
-occurrence = 1
-note = "Kneel at “Come, Holy Spirit.”"
-locus = "\"(Hic genuflectitur)\" before Veni, Sancte Spiritus (Bonn PDF 503, printed p. 399)"
-
-[[reading_notes]]
-mass = "pentecost-ember-saturday"
-form_id = "longer"
-proper = "Fifth Lesson"
-occurrence = 1
-note = "Thanks be to God is not answered here."
-locus = "\"Hic non respondetur Deo gratias\" (Bonn PDF 510, printed p. 406; Tours 1922 PDF 527, printed p. 413)"
-
-[[reading_notes]]
-mass = "september-ember-saturday"
-form_id = "longer"
-proper = "Fifth Lesson"
-occurrence = 1
-note = "Thanks be to God is not answered here."
-locus = "\"Hic non respondetur Deo gratias\" (Bonn PDF 561, printed p. 457; Tours 1922 PDF 573, printed p. 459)"
-
 [[absences]]
 key = "no-facing-latin"
 label = "The 1861 witness prints this block only in English"
@@ -653,6 +494,9 @@ palm-sunday = {gloria = false, creed = true, dismissal = "benedicamus", locus = 
 holy-monday = {gloria = false, creed = false, dismissal = "benedicamus", locus = "Bonn PDF 174, printed p. 70: 'Non dicitur Gloria in excelsis in Missis de Tempore ab hac Dominica usque ad Feriam IV Majoris Hebdomadae inclusive, neque in Dominicis neque in Feriis.' General Rubrics XIII, PDF 43: Benedicamus Domino when the Gloria is omitted."}
 holy-tuesday = {gloria = false, creed = false, dismissal = "benedicamus", locus = "Bonn PDF 174, printed p. 70: 'Non dicitur Gloria in excelsis in Missis de Tempore ab hac Dominica usque ad Feriam IV Majoris Hebdomadae inclusive, neque in Dominicis neque in Feriis.' General Rubrics XIII, PDF 43: Benedicamus Domino when the Gloria is omitted."}
 holy-wednesday = {gloria = false, creed = false, dismissal = "benedicamus", locus = "Bonn PDF 174, printed p. 70: 'Non dicitur Gloria in excelsis in Missis de Tempore ab hac Dominica usque ad Feriam IV Majoris Hebdomadae inclusive, neque in Dominicis neque in Feriis.' General Rubrics XIII, PDF 43: Benedicamus Domino when the Gloria is omitted."}
+pentecost-ember-wednesday = {gloria = true, creed = true, dismissal = "ite", locus = "The Gloria before the second prayer (Bonn PDF 502, printed p. 398) and the Creed (PDF 504, printed p. 400). General Rubrics XIII, PDF 43: 'Ite, Missa est, dicitur quandocumque dictum est Gloria in excelsis.'"}
+pentecost-ember-friday = {gloria = true, creed = true, dismissal = "ite", locus = "The Gloria as through the whole octave (General Rubrics VIII n. 3, Bonn PDF 40) and the Creed (PDF 507, printed p. 403). General Rubrics XIII, PDF 43: 'Ite, Missa est, dicitur quandocumque dictum est Gloria in excelsis.'"}
+pentecost-ember-saturday = {gloria = true, creed = true, dismissal = "ite", locus = "The Gloria after the verse that follows the fifth lesson (Bonn PDF 510, printed p. 406) and the Creed (PDF 511, printed p. 407). General Rubrics XIII, PDF 43: 'Ite, Missa est, dicitur quandocumque dictum est Gloria in excelsis.'"}
 september-ember-wednesday = {gloria = false, creed = false, dismissal = "benedicamus", locus = "Bonn PDF 40, General Rubrics VIII n. 3: the Gloria is said whenever Matins had the Te Deum. The September Ember days are ferias without it. General Rubrics XIII, PDF 43: Benedicamus Domino when the Gloria is omitted."}
 september-ember-friday = {gloria = false, creed = false, dismissal = "benedicamus", locus = "Bonn PDF 40, General Rubrics VIII n. 3: the Gloria is said whenever Matins had the Te Deum. The September Ember days are ferias without it. General Rubrics XIII, PDF 43: Benedicamus Domino when the Gloria is omitted."}
 september-ember-saturday = {gloria = false, creed = false, dismissal = "benedicamus", locus = "Bonn PDF 40, General Rubrics VIII n. 3: the Gloria is said whenever Matins had the Te Deum. The September Ember days are ferias without it. General Rubrics XIII, PDF 43: Benedicamus Domino when the Gloria is omitted."}
@@ -4820,6 +4664,12 @@ qualified = true
 locus = "Ritus servandus VI, 1, which carries the gradual, the Alleluia, the tract `ac sequentiam, si dicenda sint`; and, for the Greater Alleluia, the rubric of the Proprium de Tempore at Sabbato in albis, printed p. 340 between marginal nos. 1208 and 1209, which appoints four Alleluias in place of the gradual from that day to the Ember Saturday of Pentecost. The book prints no heading for that chant; `Greater Alleluia` is this project's label and the declaration rests on the stated position, not on the name"
 
 [[slots]]
+key = "passio"
+before = "oblatio/rubrica-munda-cor-meum"
+propers = ["Passion according to Matthew", "Passion according to Mark", "Passion according to Luke"]
+locus = "The rubric before the Passion of Palm Sunday: it begins \"absolute\", and Munda cor meum is not said before it (Bonn PDF 283, printed p. 179; Tours 1922 PDF 291, printed p. 177)"
+
+[[slots]]
 key = "evangelium"
 after = "oblatio/dominus-vobiscum-ante-evangelium"
 propers = [
@@ -4828,10 +4678,9 @@ propers = [
   "Gospel (alterum in Communi plurimorum Martyrum)",
   "Gospel (alterum in Communi Martyrum tempore paschali)",
   "Gospel (alterum)",
-  "Passion according to Matthew",
-  "Passion according to Mark",
-  "Passion according to Luke",
-  "Passion according to John",
+  "Passion according to Matthew (last part)",
+  "Passion according to Mark (last part)",
+  "Passion according to Luke (last part)",
 ]
 locus = "Ritus servandus VI, 2; the further Gospels of the Commons at Bonn PDF 981, 986 and 1000 (printed [15], [20] and [34]) and Tours 1922 PDF 893, 898 and 914 (printed 15*, 20* and 36*)"
 
@@ -4878,6 +4727,247 @@ key = "benedictio-sponsorum"
 before = "conclusio/rubrica-inclinatus-ante-altare"
 propers = ["Blessing of the Spouses"]
 locus = "Missa pro Sponso et Sponsa, Bonn PDF p. 1053, printed p. [87], and Tours 1922 PDF p. 965: after the dismissal, before the blessing of the people"
+
+# ---------------------------------------------------- lessons and the Passion
+
+# Masses with several lessons. After the Kyrie each prayer but the last has "Flectamus
+# genua" and "Levate", and a lesson and a chant follow it. The greeting stands only
+# before the last prayer, which the commemorations follow. The older book prints one
+# form of each Ember Saturday, the longer.
+[lesson_frame_cues]
+artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.ember-preliminary-lesson-cues-c0a5f412"
+locus = "Lasance/Walsh 1945, printed p. 113 (PDF 114), three opening cues. The Latin agrees with Bonn PDF 111, printed p. 7, and Tours 1922 PDF 122, printed p. 8. Who says them and who kneels: Ritus servandus V nn. 4-5 (Bonn PDF 65, printed p. 65*; Tours PDF 76, printed p. lxvi) and General Rubrics XVII n. 3 (Bonn PDF 45, printed p. 45*)."
+editorial_note_la = "et illico, manibus super Altare extensis, ut se ipsum ad Altare sustineat, genuflectit, et sine mora surgens, eadem voce ministro respondente:"
+editorial_note_en = "At once, his hands on the altar for support, he genuflects, and rises without delay. The server answers in the same tone:"
+solemn_note = "At a solemn Mass the deacon says “Let us kneel” and the subdeacon “Arise”. All kneel except the celebrant."
+
+[[lesson_frames]]
+mass = "advent-ember-wednesday"
+form_id = "main"
+locus = "Bonn PDF 111-112, printed pp. 7-8; Tours 1922 PDF 122-123, printed pp. 8-9."
+preliminary = ["Collect", "First Lesson", "First Gradual"]
+collect = "Oratio"
+reading = "Second Lesson"
+chants = ["Second Gradual"]
+gloria = false
+preparation = "kneel-rise"
+
+[[lesson_frames]]
+mass = "advent-ember-saturday"
+form_id = "longer"
+locus = "Bonn PDF 115-118, printed pp. 11-14; Tours 1922 PDF 125-129, printed pp. 11-15."
+preliminary = ["Collect", "First Lesson", "First Gradual", "Oratio", "Second Lesson", "Second Gradual", "Oratio", "Third Lesson", "Third Gradual", "Oratio", "Fourth Lesson", "Fourth Gradual", "Oratio", "Fifth Lesson", "Hymn (Benedictus es)"]
+collect = "Oratio"
+reading = "Epistle"
+chants = ["Tract"]
+gloria = false
+preparation = "kneel-rise"
+
+[[lesson_frames]]
+mass = "lent-1-ember-wednesday"
+form_id = "main"
+locus = "Bonn PDF 198-200, printed pp. 94-96; Tours 1922 PDF 200-202, printed pp. 86-88."
+preliminary = ["Collect", "First Lesson", "First Gradual"]
+collect = "Oratio"
+reading = "Second Lesson"
+chants = ["Tract"]
+gloria = false
+preparation = "kneel-rise"
+
+[[lesson_frames]]
+mass = "lent-1-ember-saturday"
+form_id = "longer"
+locus = "Bonn PDF 205-208, printed pp. 101-104; Tours 1922 PDF 207-211, printed pp. 93-97."
+preliminary = ["Collect", "First Lesson", "First Gradual", "Oratio", "Second Lesson", "Second Gradual", "Oratio", "Third Lesson", "Third Gradual", "Oratio", "Fourth Lesson", "Fourth Gradual", "Oratio", "Fifth Lesson", "Hymn (Benedictus es)"]
+collect = "Oratio"
+reading = "Epistle"
+chants = ["Tract"]
+gloria = false
+preparation = "kneel-rise"
+
+[[lesson_frames]]
+mass = "lent-4-wednesday"
+form_id = "main"
+locus = "Bonn PDF 247-249, printed pp. 143-145; Tours 1922 PDF 252-254, printed pp. 138-140."
+preliminary = ["Collect", "First Lesson", "First Gradual"]
+collect = "Oratio"
+reading = "Second Lesson"
+chants = ["Second Gradual", "Tract"]
+gloria = false
+preparation = "kneel-rise"
+
+[[lesson_frames]]
+mass = "pentecost-ember-wednesday"
+form_id = "main"
+locus = "Bonn PDF 502-503, printed pp. 398-399; Tours 1922 PDF 518-520, printed pp. 404-406. The first prayer has Oremus \"sine Flectamus genua\". The Gloria and the greeting stand before the second."
+preliminary = ["Collect", "First Lesson", "First Alleluia"]
+collect = "Oratio"
+reading = "Second Lesson"
+chants = ["Second Alleluia", "Sequence"]
+gloria = true
+preparation = "oremus"
+
+[[lesson_frames]]
+mass = "pentecost-ember-saturday"
+form_id = "longer"
+locus = "Bonn PDF 507-511, printed pp. 403-407; Tours 1922 PDF 524-528, printed pp. 410-414. Each prayer has Oremus \"tantum, sine Flectamus genua\". The Gloria follows the verse after the fifth lesson, then the greeting and the last prayer."
+preliminary = ["Collect", "First Lesson", "First Alleluia", "Oratio", "Second Lesson", "Second Alleluia", "Oratio", "Third Lesson", "Third Alleluia", "Oratio", "Fourth Lesson", "Fourth Alleluia", "Oratio", "Fifth Lesson", "Fifth Alleluia"]
+collect = "Oratio"
+reading = "Epistle"
+chants = ["Tract", "Sequence"]
+gloria = true
+preparation = "oremus"
+
+[[lesson_frames]]
+mass = "september-ember-wednesday"
+form_id = "main"
+locus = "Bonn PDF 554-556, printed pp. 450-452; Tours 1922 PDF 565-567, printed pp. 451-453."
+preliminary = ["Collect", "First Lesson", "First Gradual"]
+collect = "Oratio"
+reading = "Second Lesson"
+chants = ["Second Gradual"]
+gloria = false
+preparation = "kneel-rise"
+
+[[lesson_frames]]
+mass = "september-ember-saturday"
+form_id = "longer"
+locus = "Bonn PDF 559-563, printed pp. 455-459; Tours 1922 PDF 570-574, printed pp. 456-460."
+preliminary = ["Collect", "First Lesson", "First Gradual", "Oratio", "Second Lesson", "Second Gradual", "Oratio", "Third Lesson", "Third Gradual", "Oratio", "Fourth Lesson", "Fourth Gradual", "Oratio", "Fifth Lesson", "Hymn (Benedictus es)"]
+collect = "Oratio"
+reading = "Epistle"
+chants = ["Tract"]
+gloria = false
+preparation = "kneel-rise"
+
+[[lesson_frames]]
+mass = "holy-wednesday"
+form_id = "main"
+locus = "Bonn PDF 297-299, printed pp. 193-195; Tours 1922 PDF 306-308, printed pp. 192-194."
+preliminary = ["Collect", "First Lesson", "Gradual"]
+collect = "Oratio"
+reading = "Second Lesson"
+chants = ["Tract"]
+gloria = false
+preparation = "kneel-rise"
+
+# The Passion on Palm Sunday, Tuesday and Wednesday of Holy Week. It begins at once.
+# The prayers before the Gospel come before its last part, which is read without the
+# greeting. Good Friday has its own rite.
+[passion_readings]
+locus = "The two rubrics of Palm Sunday (Bonn PDF 283 and 289, printed pp. 179 and 185; Tours 1922 PDF 291 and 297, printed pp. 177 and 183)"
+reading_after = "oblatio/dominus-sit-in-corde-meo"
+omit = ["oblatio/dominus-vobiscum-ante-evangelium"]
+masses = [
+  { mass = "palm-sunday", form_id = "main", first = "Passion according to Matthew", last = "Passion according to Matthew (last part)", locus = "Bonn PDF 283-289, printed pp. 179-185; Tours 1922 PDF 291-297, printed pp. 177-183" },
+  { mass = "holy-tuesday", form_id = "main", first = "Passion according to Mark", last = "Passion according to Mark (last part)", locus = "Bonn PDF 292-296, printed pp. 188-192; Tours 1922 PDF 300-305, printed pp. 186-191" },
+  { mass = "holy-wednesday", form_id = "main", first = "Passion according to Luke", last = "Passion according to Luke (last part)", locus = "Bonn PDF 299-304, printed pp. 195-200; Tours 1922 PDF 308-313, printed pp. 194-199" },
+]
+
+# Directions printed inside a reading or a chant that the shown text does not hold.
+[[reading_notes]]
+mass = "advent-ember-saturday"
+form_id = "longer"
+proper = "Fifth Lesson"
+occurrence = 1
+note = "Thanks be to God is not answered here."
+locus = "\"Hic non respondetur Deo gratias\" (Bonn PDF 117, printed p. 13; Tours 1922 PDF 128, printed p. 14)"
+
+[[reading_notes]]
+mass = "lent-1-ember-saturday"
+form_id = "longer"
+proper = "Fifth Lesson"
+occurrence = 1
+note = "Thanks be to God is not answered here."
+locus = "\"Hic non respondetur Deo gratias\" (Bonn PDF 207, printed p. 103; Tours 1922 PDF 210, printed p. 96)"
+
+[[reading_notes]]
+mass = "lent-4-wednesday"
+form_id = "main"
+proper = "Gospel"
+occurrence = 1
+note = "Kneel at the last words of the reading (verse 38)."
+locus = "General Rubrics XVII n. 1 and the Gospel itself, \"(Hic genuflectitur) Et procidens adoravit eum\" (Bonn PDF 44-45, 250, printed pp. 44*-45*, 146)"
+
+[[reading_notes]]
+mass = "pentecost-ember-wednesday"
+form_id = "main"
+proper = "Second Alleluia"
+occurrence = 1
+note = "Kneel at “Come, Holy Spirit.”"
+locus = "\"(Hic genuflectitur)\" before Veni, Sancte Spiritus (Bonn PDF 503, printed p. 399)"
+
+[[reading_notes]]
+mass = "pentecost-ember-saturday"
+form_id = "longer"
+proper = "Fifth Lesson"
+occurrence = 1
+note = "Thanks be to God is not answered here."
+locus = "\"Hic non respondetur Deo gratias\" (Bonn PDF 510, printed p. 406; Tours 1922 PDF 527, printed p. 413)"
+
+[[reading_notes]]
+mass = "september-ember-saturday"
+form_id = "longer"
+proper = "Fifth Lesson"
+occurrence = 1
+note = "Thanks be to God is not answered here."
+locus = "\"Hic non respondetur Deo gratias\" (Bonn PDF 561, printed p. 457; Tours 1922 PDF 573, printed p. 459)"
+
+[[reading_notes]]
+mass = "palm-sunday"
+form_id = "main"
+proper = "Epistle"
+occurrence = 1
+note = "Kneel at the name of Jesus (verse 10)."
+locus = "General Rubrics XVII n. 1 and the Epistle itself, \"(hic genuflectitur)\" (Bonn PDF 44-45, 283, printed pp. 44*-45*, 179)"
+
+[[reading_notes]]
+mass = "palm-sunday"
+form_id = "main"
+proper = "Passion according to Matthew"
+occurrence = 1
+note = "The Passion begins at once, without the prayers before the Gospel, the greeting, lights or incense. The reader does not sign the book. Kneel and pause a little after chapter 27, verse 50."
+locus = "Rubric before the Passion of Palm Sunday, \"Quod et in aliis diebus servatur, quando legitur Passio\" (Bonn PDF 283, printed p. 179; Tours 1922 PDF 291, printed p. 177); \"Hic genuflectitur, et pausatur aliquantulum\" (Bonn PDF 288, printed p. 184)"
+
+[[reading_notes]]
+mass = "palm-sunday"
+form_id = "main"
+proper = "Passion according to Matthew (last part)"
+occurrence = 1
+note = "The rest is read as the Gospel, after the prayers above. There is no greeting, no lights and no sign of the cross; incense is brought, and the book is incensed."
+locus = "Rubric before the last part on Palm Sunday, \"Quæ omnia et in aliis Passionibus servantur\" (Bonn PDF 289, printed p. 185; Tours 1922 PDF 297, printed p. 183)"
+
+[[reading_notes]]
+mass = "holy-tuesday"
+form_id = "main"
+proper = "Passion according to Mark"
+occurrence = 1
+note = "The Passion begins at once, without the prayers before the Gospel, the greeting, lights or incense. The reader does not sign the book. Kneel and pause a little after chapter 15, verse 37."
+locus = "Rubric before the Passion of Palm Sunday, \"Quod et in aliis diebus servatur, quando legitur Passio\" (Bonn PDF 283, printed p. 179; Tours 1922 PDF 291, printed p. 177); \"Hic genuflectitur, et pausatur aliquantulum\" (Bonn PDF 296, printed p. 192)"
+
+[[reading_notes]]
+mass = "holy-tuesday"
+form_id = "main"
+proper = "Passion according to Mark (last part)"
+occurrence = 1
+note = "The rest is read as the Gospel, after the prayers above. There is no greeting, no lights and no sign of the cross; incense is brought, and the book is incensed."
+locus = "Rubric before the last part on Palm Sunday, \"Quæ omnia et in aliis Passionibus servantur\" (Bonn PDF 289, printed p. 185; Tours 1922 PDF 297, printed p. 183), and here, \"et alia fiunt ut supra in Dominica\" (Bonn PDF 296, printed p. 192; Tours PDF 305, printed p. 191)"
+
+[[reading_notes]]
+mass = "holy-wednesday"
+form_id = "main"
+proper = "Passion according to Luke"
+occurrence = 1
+note = "The Passion begins at once, without the prayers before the Gospel, the greeting, lights or incense. The reader does not sign the book. Kneel and pause a little after chapter 23, verse 46."
+locus = "Rubric before the Passion of Palm Sunday, \"Quod et in aliis diebus servatur, quando legitur Passio\" (Bonn PDF 283, printed p. 179; Tours 1922 PDF 291, printed p. 177); \"Hic genuflectitur, et pausatur aliquantulum\" (Bonn PDF 304, printed p. 200)"
+
+[[reading_notes]]
+mass = "holy-wednesday"
+form_id = "main"
+proper = "Passion according to Luke (last part)"
+occurrence = 1
+note = "The rest is read as the Gospel, after the prayers above. There is no greeting, no lights and no sign of the cross; incense is brought, and the book is incensed."
+locus = "Rubric before the last part on Palm Sunday, \"Quæ omnia et in aliis Passionibus servantur\" (Bonn PDF 289, printed p. 185; Tours 1922 PDF 297, printed p. 183), and here, \"et alia fiunt ut supra in Dominica\" (Bonn PDF 304, printed p. 200; Tours PDF 313, printed p. 199)"
 
 # Spanish Ordinary studies, 2026-12-16. The source and the reader limits are
 # recorded in liturgical-spanish-us-rights-v1.toml. Every key is a complete
@@ -5457,7 +5547,7 @@ label = "Introit"
 [[undated.places]]
 slot = "collecta"
 label = "Collect"
-note = "On the Ember Wednesdays and Saturdays, and on Wednesday of the fourth week of Lent, other prayers and readings come first."
+note = "On the Ember Wednesdays and Saturdays, and on the Wednesdays of the fourth week of Lent and of Holy Week, other prayers and readings come first."
 
 [[undated.places]]
 slot = "epistola"
@@ -5466,6 +5556,11 @@ label = "Epistle"
 [[undated.places]]
 slot = "graduale"
 label = "Gradual, Alleluia or Tract"
+
+[[undated.places]]
+slot = "passio"
+label = "Passion"
+note = "Only on Palm Sunday, and on Tuesday and Wednesday of Holy Week. Its last part is then read in place of the Gospel, without the greeting."
 
 [[undated.places]]
 slot = "evangelium"

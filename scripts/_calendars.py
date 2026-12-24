@@ -1706,6 +1706,36 @@ def _replace_recension_chant_groups(document: dict, base_name: str) -> None:
         mass[RECENSION] = {**mass[RECENSION], "basis": row["basis"]}
 
 
+def _replace_recension_passions(document: dict, base_name: str) -> None:
+    """Put an earlier book's longer Passion in the place of the later, shorter one."""
+    field = "replaced_passions"
+    if field not in document:
+        return
+    if not isinstance(document[field], list) or not document[field]:
+        raise ValueError(f"{field} must be a nonempty list")
+    masses = mass_index(document)
+    for row in document[field]:
+        if (not isinstance(row, dict) or set(row) != {"mass", "source_proper", "propers", "basis"}
+                or not all(isinstance(row[k], str) and row[k].strip() for k in ("mass", "source_proper", "basis"))):
+            raise ValueError(f"{field} requires mass, source_proper, propers and basis")
+        mass = masses.get(row["mass"], {})
+        rows = mass.get("propers")
+        if ((mass.get(RECENSION) or {}).get("text_from") != base_name or reference_of(mass)
+                or mass.get("forms") or not isinstance(rows, list)):
+            raise ValueError(f"{field}: {row['mass']} must directly inherit its main form")
+        at = [i for i, proper in enumerate(rows) if proper.get("name") == row["source_proper"]]
+        if len(at) != 1 or rows[at[0]].get("source") != "scripture":
+            raise ValueError(f"{field}: {row['mass']} must hold one {row['source_proper']}")
+        readings = row["propers"]
+        if (not isinstance(readings, list) or not readings or not all(
+                isinstance(one, dict) and set(one) == {"name", "source", "verses"} and one["source"] == "scripture"
+                and isinstance(one["name"], str) and one["name"].startswith(row["source_proper"])
+                and isinstance(one["verses"], list) and one["verses"] for one in readings)):
+            raise ValueError(f"{field}: expected the named Scripture readings of the same Passion")
+        mass["propers"] = rows[:at[0]] + [dict(one, notes=row["basis"]) for one in readings] + rows[at[0] + 1:]
+        mass[RECENSION] = {**mass[RECENSION], "basis": row["basis"]}
+
+
 def _attest_recension_conditions(document: dict, base_name: str) -> None:
     """Bind a native rubric to an exact inherited row, without attesting its wording."""
     field = "attested_proper_conditions"
@@ -2269,6 +2299,7 @@ def _apply_departures(document: dict, base: dict, base_name: str) -> dict:
     out = {k: v for k, v in document.items() if k != "sections"}
     out["sections"] = merged
     _replace_recension_chant_groups(out, base_name)
+    _replace_recension_passions(out, base_name)
     _attest_recension_conditions(out, base_name)
     _attest_recension_common_chants(out, base_name)
     _state_recension_rules(out, base, base_name)

@@ -792,7 +792,7 @@
   function formularyOrdinary(file, rite) {
     const directions = file.formulary_ordinary;
     if (!directions || !rite || file.calendar !== 'roman-pre-1955' ||
-        rite.calendar !== file.calendar || rite.formId !== 'main' ||
+        rite.calendar !== file.calendar || !['main', 'longer'].includes(rite.formId) ||
         !Object.hasOwn(directions, rite.mass)) return null;
     return directions[rite.mass];
   }
@@ -951,7 +951,15 @@
   }
 
   function passionFor(file, context) {
-    if (!context || file.calendar !== 'roman-1962' || context.calendar !== file.calendar) return null;
+    if (!context || context.calendar !== file.calendar) return null;
+    // The older book: the Passion begins at once, and its last part is the Gospel.
+    const older = file.passion_readings;
+    if (older) {
+      const own = older.masses.find(one => one.mass === context.mass && one.form_id === context.formId);
+      return own ? {first: own.first, proper: own.last, omit: older.omit, reading_after: older.reading_after,
+        locus: own.locus, substitute: false} : null;
+    }
+    if (file.calendar !== 'roman-1962') return null;
     const frame = (file.lesson_frames || []).find(row => row.passion);
     if (!frame) return null;
     const rite = frame.passion;
@@ -975,6 +983,7 @@
     const passion = passionFor(file, context);
     if (passion && !passion.substitute) {
       for (const [key, anchor] of [['graduale', passion.chant_before], ['evangelium', passion.reading_after]]) {
+        if (!anchor) continue;
         const i = slots.findIndex(slot => slot.key === key);
         if (i < 0 || !where.has(anchor)) throw new Error('Passion reading lost its appointed preparation or seat');
         slots[i] = Object.assign({}, slots[i], {anchor, locus: passion.locus});
@@ -983,7 +992,8 @@
     if (lesson) {
       const rows = context.properRows.map((row, index) => properRow(row, index).proper);
       const first = rows.findIndex(row => row.name === 'Introit') + 1;
-      const gospel = rows.findIndex(row => row.name === (lesson.passion ? lesson.passion.proper : 'Gospel'));
+      const gospel = rows.findIndex(row => row.name === (lesson.passion ? lesson.passion.proper :
+        passion && passion.first || 'Gospel'));
       const ordered = lesson.preliminary.concat([lesson.collect, lesson.reading], lesson.chants);
       if (!first || gospel - first !== ordered.length ||
           !ordered.every((name, i) => rows[first + i].name === name)) {

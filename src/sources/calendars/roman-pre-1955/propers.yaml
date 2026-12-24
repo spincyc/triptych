@@ -1417,6 +1417,55 @@ unsaid_closing_alleluias:
 
 # The two earlier printings place one chant between the Epistle and Gospel
 # of the major and minor Litanies. The four later alternatives have no seat.
+replaced_passions:
+- mass: holy-tuesday
+  source_proper: Passion according to Mark
+  propers:
+  - name: Passion according to Mark
+    source: scripture
+    verses:
+    - book: Mark
+      ranges:
+      - begin: {chapter: 14, verse: 1}
+        end: {chapter: 15, verse: 41}
+      ref: Mark 14:1-15:41
+  - name: Passion according to Mark (last part)
+    source: scripture
+    verses:
+    - book: Mark
+      ranges:
+      - begin: {chapter: 15, verse: 42}
+        end: {chapter: 15, verse: 46}
+      ref: Mark 15:42-46
+  basis: >-
+    The older Missal reads the Passion from Mark 14:1, not from 14:32 as in 1962
+    (Bonn PDF 292-296, printed pp. 188-192; Tours 1922 PDF 300-305, printed
+    pp. 186-191). The last part, from 15:42, is sung in the Gospel tone after
+    the prayers before the Gospel.
+- mass: holy-wednesday
+  source_proper: Passion according to Luke
+  propers:
+  - name: Passion according to Luke
+    source: scripture
+    verses:
+    - book: Luke
+      ranges:
+      - begin: {chapter: 22, verse: 1}
+        end: {chapter: 23, verse: 49}
+      ref: Luke 22:1-23:49
+  - name: Passion according to Luke (last part)
+    source: scripture
+    verses:
+    - book: Luke
+      ranges:
+      - begin: {chapter: 23, verse: 50}
+        end: {chapter: 23, verse: 53}
+      ref: Luke 23:50-53
+  basis: >-
+    The older Missal reads the Passion from Luke 22:1, not from 22:39 as in 1962
+    (Bonn PDF 299-304, printed pp. 195-200; Tours 1922 PDF 308-313, printed
+    pp. 194-199). The last part, from 23:50, is sung in the Gospel tone after
+    the prayers before the Gospel.
 replaced_chant_groups:
 - mass: rogation-mass
   source_groups: [rogation-post-epistle, rogation-gradual]
@@ -2612,12 +2661,10 @@ withheld_frames:
     The older Missal prints one form of each Ember Saturday, the longer (Bonn
     PDF 115-118, 205-208, 507-511 and 559-563; Tours 1922 PDF 125-129, 207-211,
     524-528 and 570-574). The shorter form belongs to the 1962 edition, so this
-    recension's Ordinary has no order for it. The Ordinary has none yet for
-    Wednesday of Holy Week, whose Passion the older book divides.
+    recension's Ordinary has no order for it.
   forms:
   - {mass: advent-ember-saturday, form_id: shorter, proper: Lesson, occurrence: 1}
   - {mass: lent-1-ember-saturday, form_id: shorter, proper: Lesson, occurrence: 1}
-  - {mass: holy-wednesday, form_id: main, proper: First Lesson, occurrence: 1}
   - {mass: pentecost-ember-saturday, form_id: shorter, proper: Lesson, occurrence: 1}
   - {mass: september-ember-saturday, form_id: shorter, proper: Lesson, occurrence: 1}
 sections:
@@ -3191,12 +3238,22 @@ sections:
         - book: Matthew
           ranges:
           - begin: {chapter: 26, verse: 1, part: b}
-            end: {chapter: 27, verse: 66}
-          ref: Matthew 26:1b-27:66
+            end: {chapter: 27, verse: 61}
+          ref: Matthew 26:1b-27:61
         notes: >-
           Bonn conformed missal, PDF 283–289. The Passion begins before the anointing at
-          Bethany and continues through the sealing of the tomb. The book marks its final
-          portion for the Gospel tone.
+          Bethany. Its last part follows as a reading of its own.
+      - name: Passion according to Matthew (last part)
+        source: scripture
+        verses:
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 27, verse: 62}
+            end: {chapter: 27, verse: 66}
+          ref: Matthew 27:62-66
+        notes: >-
+          Bonn conformed missal, PDF 289. The sealing of the tomb is sung in the Gospel
+          tone, after the prayers before the Gospel.
       - name: Offertory
         incipit: Improperium exspectavit cor meum
         source: mixed
