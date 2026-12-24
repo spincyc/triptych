@@ -2309,14 +2309,17 @@
         JSON.stringify(execution.slots) !== JSON.stringify(['Collect', 'Secret', 'Postcommunion']) ||
         !series.length || series[0].source_key !== execution.principal ||
         series.some(function (row, index) { return row.position !== index + 1; }) ||
-        JSON.stringify(series.slice(1, 1 + execution.commemorated.length).map(function (row) { return row.source_key; })) !==
+        JSON.stringify(series.slice(1).filter(function (row) { return row.kind !== 'seasonal prayer'; })
+          .map(function (row) { return row.source_key; })) !==
           JSON.stringify(execution.commemorated)) {
       fail('unsupported-oration-context', 'the older Mass needs its admitted commemorations in their order');
     }
     // A priest who takes the Mass of a commemorated feria or vigil commemorates
     // the Office of the day in its stead.
     if (context.mainKey !== execution.principal) {
-      const chosen = series.find(function (row) { return row.source_key === context.mainKey; });
+      const chosen = series.find(function (row) {
+        return row.source_key === context.mainKey && row.kind !== 'seasonal prayer';
+      });
       if (!chosen) return [];
       series = [chosen].concat(series.filter(function (row) { return row !== chosen; }));
     }
@@ -2331,20 +2334,29 @@
       const anchor = slot === 'Collect' && later || first;
       if (!anchor) return null;
       const said = new Set([prayerIdentity(first.proper)]);
-      const groups = series.slice(1).map(function (unit, index) {
+      const groups = series.slice(1).flatMap(function (unit, index) {
+        // Where the priest may take either of two prayers, both stand.
+        return [unit].concat(unit.or ? [Object.assign({}, unit, {name_note: null}, unit.or, {alternative: true})] : [])
+          .map(function (one) { return place(one, index); });
+      });
+      function place(unit, index) {
         const owner = (context.owners || []).find(function (one) { return one.key === unit.source_key; });
-        const row = owner && firstPrayer(appointedRows(owner, context), slot);
+        const held = owner ? appointedRows(owner, context) : [];
+        const row = unit.prayer ? held.find(function (one) { return one.proper.name === slot + ' (' + unit.prayer + ')'; })
+          : firstPrayer(held, slot);
         const identity = row && prayerIdentity(row.proper);
-        const absent = !row ? 'not-held' : identity && said.has(identity) ? 'said-already' : null;
+        const absent = unit.free ? 'free' : !row ? 'not-held' : identity && said.has(identity) ? 'said-already' : null;
         said.add(identity);
         const last = index === series.length - 2;
-        return {kind: 'commemoration', count: 1, position: index + 2, conclusion: 'a second conclusion',
+        const seasonal = unit.kind === 'seasonal prayer';
+        return {kind: seasonal ? 'seasonal' : 'commemoration', count: 1, position: index + 2, conclusion: 'a second conclusion',
+          ...(seasonal ? {alternative: Boolean(unit.alternative), name_note: unit.name_note || null, basis: unit.locus} : {}),
           locus: execution.locus, placement_locus: anchor === later ? execution.lessons.locus : execution.locus,
           slot: slot, conclusion_group: 2, conclusion_final: last, ending: last ? 'said' : 'not-said',
           of_name: unit.of_name, private_only: unit.private_only || null, absent: absent,
           members: absent ? [] : [{key: unit.source_key, sourceIndex: row.sourceIndex, proper: row.proper, of_name: unit.of_name}],
           execution: {state: 'source-wording', unresolved: [], basis: execution.locus}};
-      });
+      }
       return {sourceIndex: anchor.sourceIndex, slot: slot, groups: groups};
     }).filter(Boolean);
   }

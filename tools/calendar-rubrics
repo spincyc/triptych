@@ -1230,6 +1230,37 @@ def check_commemoration_rules(document: dict, masses: dict[str, dict],
                 or not all(said(placed[part], *fields) and set(placed[part]) == set(fields)
                            for part, fields in parts.items())):
             problems.append(f"{where}: invalid rule for the commemorations placed in the Mass")
+
+    seasonal = (document.get("orations") or {}).get("seasonal")
+    if seasonal is not None:
+        problems.extend(check_seasonal_prayers(seasonal, masses, basis_index, f"{where}: prayers of the season"))
+    return problems
+
+
+def check_seasonal_prayers(rule: dict, masses: dict[str, dict], basis_index: dict[str, int], where: str) -> list[str]:
+    """Each prayer names the Mass that holds it, each period its place in the book."""
+    problems: list[str] = []
+    prayers, special, dead = rule["prayers"], rule["our_lady_and_all_saints"], rule["dead"]
+    for name, entry in [("rule", rule), ("Our Lady", special), ("the dead", dead), *((one.get("id"), one) for one in rule["periods"])]:
+        if not isinstance(entry.get("locus"), str) or not entry["locus"].strip():
+            problems.append(f"{where}: {name} has no place in the book")
+    bases = {*rule["rites"], *rule["octaves"], *rule["vigils"], *special["bases"], *dead["offices"]}
+    if not bases <= set(basis_index):
+        problems.append(f"{where}: unknown basis {sorted(bases - set(basis_index))}")
+    held = [one for entry in prayers.values() for one in (entry, entry.get("or")) if one and not one.get("free")]
+    keys = {str(one.get("source_key")) for one in [*held, dead]} | set(special["masses"])
+    if not keys <= set(masses):
+        problems.append(f"{where}: unknown Mass {sorted(keys - set(masses))}")
+    if not all(one.get("of_name") for one in [*prayers.values(), *held, dead]):
+        problems.append(f"{where}: a prayer has no name")
+    for period in rule["periods"]:
+        if sum(key in period for key in ("dates", "easter_days", "seasons")) != 1:
+            problems.append(f"{where}: {period.get('id')} needs dates, days from Easter or seasons")
+        named = [*period["prayers"], *(period.get("in_octaves_and_vigils") or [])]
+        if not 1 <= len(period["prayers"]) <= 2 or not set(named) <= set(prayers):
+            problems.append(f"{where}: {period.get('id')} names an unknown prayer or too many")
+    if not set(special["prayers"]) <= set(prayers):
+        problems.append(f"{where}: Our Lady names an unknown prayer")
     return problems
 
 

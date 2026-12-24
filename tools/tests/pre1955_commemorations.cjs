@@ -71,6 +71,28 @@ const octave = mass('octave', {Collect: 'seven', Secret: 'eight', Postcommunion:
   assert.deepEqual(plan(feast, [saint], {mainKey: 'votive'}), []);
 }
 
+// The prayers of the season follow. Either of two may be said, one is free, and
+// the prayer for the dead is taken from its own place in the daily Mass.
+{
+  const pope = mass('pope', {Collect: 'ten', Secret: 'eleven', Postcommunion: 'twelve'});
+  const church = mass('church', {Collect: '13', Secret: '14', Postcommunion: '15'});
+  const dead = mass('daily', {Collect: '16', 'Collect (All)': '17', Secret: '18', 'Secret (All)': '19',
+    Postcommunion: '20', 'Postcommunion (All)': '21'});
+  const units = [{kind: 'seasonal prayer', source_key: 'daily', prayer: 'All', of_name: 'the dead', locus: 'a'},
+    {kind: 'seasonal prayer', source_key: 'church', of_name: 'the Church', locus: 'b', or: {source_key: 'pope', of_name: 'the Pope'}},
+    {kind: 'seasonal prayer', free: true, of_name: 'a free prayer', locus: 'c'}];
+  const placed = seating.orationPlan(feast.rows, {active: true, calendar: edition, mainKey: 'feast', date: '2026-07-06', facts: {},
+    owners: [feast, pope, church, dead], series: [{source_key: 'feast', position: 1}, ...units.map((one, index) => ({...one, position: index + 2}))],
+    execution: {scope: 'dated-mass-of-office', occasion: 'commemorations-of-the-day', principal: 'feast', commemorated: [],
+      slots: SLOTS, locus: 'a place'}});
+  for (const {groups} of placed) {
+    assert.deepEqual(groups.map(one => [one.position, one.alternative]), [[2, false], [3, false], [3, true], [4, false]]);
+    assert.deepEqual(groups.map(one => one.absent), [null, null, null, 'free']);
+    assert.deepEqual(groups.map(one => one.kind), Array(4).fill('seasonal'));
+    assert(groups[0].members[0].proper.name.endsWith(' (All)'));
+  }
+}
+
 // The same through the calendar and the day reader.
 const load = name => {
   let file = path.resolve(process.argv[2], 'structure', name);
@@ -81,6 +103,24 @@ const load = name => {
 };
 const structure = load('propers/' + edition + '.json');
 const rubrics = load('rubrics/' + edition + '.json');
+
+// The prayers of the season, day by day, as the Scottish Directory of 1951 has them.
+const seasonal = date => {
+  const {orations} = model.derive({date, year: load('calendar/' + edition + '/' + date.slice(0, 4) + '.json'), rubrics}).options[0];
+  const names = form => (orations[form] || []).filter(one => one.kind === 'seasonal prayer').map(one => one.of_name);
+  assert.deepEqual(names('sung_non_conventual'), names('low_mass'));
+  return names('low_mass').map(name => name.split(',')[0].replace(/^(?:The|A|For the) /, '')).join('; ');
+};
+for (const [date, expected] of [
+  ['1951-01-03', 'Our Lady; Church'], ['1951-01-05', 'Our Lady'], ['1951-01-08', ''], ['1951-01-11', 'Our Lady'],
+  ['1951-02-03', 'Holy Spirit'], ['1951-02-07', ''], ['1951-02-14', 'prayers of the Saints'],
+  ['1951-02-13', 'prayers of the Saints; living and the dead'], ['1951-03-13', 'Church'], ['1951-03-18', ''],
+  ['1951-03-28', ''], ['1951-04-01', ''], ['1951-04-06', 'Our Lady; Church'], ['1951-04-07', 'Holy Spirit; Church'],
+  ['1951-05-06', ''], ['1951-05-12', ''], ['1951-05-21', 'prayers of the Saints; prayer of the priest\'s choice'],
+  ['1951-05-22', 'prayers of the Saints; faithful departed; prayer of the priest\'s choice'], ['1951-06-03', ''],
+  ['1951-08-18', 'Holy Spirit'], ['1951-08-22', ''], ['1951-10-30', 'prayers of the Saints; prayer of the priest\'s choice'],
+  ['1951-10-31', 'Holy Spirit; Church'], ['1951-12-17', 'Our Lady; faithful departed; Church'], ['1951-12-24', '']
+]) assert.equal(seasonal(date), expected, date);
 const read = (date, key, form) => {
   const derived = model.derive({date, year: load('calendar/' + edition + '/' + date.slice(0, 4) + '.json'), rubrics});
   return adapters.adaptDay({derived, structure, rubrics, request: {

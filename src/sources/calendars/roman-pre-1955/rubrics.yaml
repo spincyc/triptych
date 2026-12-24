@@ -1530,14 +1530,10 @@ commemoration:
     locus: DA, Titulus VI
   abolished:
     what: >-
-      The pre-1955 system carries the full commemoration apparatus that the
-      1955 simplification removed: the Suffragium de omnibus Sanctis, the
-      commemoratio de Cruce, and the seasonal second and third orations of
-      Advent, Lent and the Sundays. These are NOT modelled here. A reader
-      holding a pre-1955 hand missal is holding a book whose commemoration
-      apparatus is richer than this file represents, and the printed second
-      and third collects must be checked against the particular calendar
-      before use.
+      The older Office also had the Suffrage of all the Saints and the
+      commemoration of the Cross. They belong to the Office and are not
+      modelled here. The Mass has the prayers of the season instead
+      (`orations.seasonal`).
 
 # ---------------------------------------------------------------------------
 # Decision five, as far as the orations.
@@ -1571,8 +1567,7 @@ orations:
     why_not_applied: >-
       The present finding aid does not carry the older rite, conventual status,
       optional additions or imposed prayers needed to apply this scoped rule.
-      It neither asserts a global maximum of seven nor supplies missing seasonal
-      prayers. Additions V.1 requires the admitted Office commemoration series;
+      It does not assert a global maximum of seven. Additions V.1 requires the admitted Office commemoration series;
       General Rubrics VII.7 governs its conclusions. The former 1960-style cap of three could
       silently truncate that series.
   conclusions:
@@ -1593,6 +1588,68 @@ orations:
       locus: Bonn General Rubrics VII.4 and IX.13, PDF 39 and 41
       # They follow the last of these before the Epistle.
       prayer_name: Oratio
+  # The second and third prayer of semidouble and simple days. One commemoration
+  # takes the place of one of them, two take both. The Masses named here hold the
+  # words; no words stand in this file.
+  seasonal:
+    locus: Bonn Additions VI.1, PDF 56-57; Tours 1922, PDF 69-70
+    why: On semidouble and simple days the Missal adds the prayers of the season.
+    # A Mass or commemoration of any other rank is a double and takes none. Palm
+    # Sunday and the Vigils of Christmas and of Pentecost take none either.
+    rites: [first-class-sunday, second-class-sunday, lesser-sunday, displaced-sunday, easter-pentecost-octave, privileged-feria, greater-feria, advent-feria, simple-feria, vigil-epiphany, common-vigil, within-octave-second-order, within-octave-third-order, within-octave-common, octave-day-simple, our-lady-on-saturday, semiduplex, simplex, calendar-commemoration, additional-mass]
+    # A Sunday and an octave together take none. The Mass of the octave that
+    # commemorates an impeded Sunday is read so too: see `divergences`.
+    octaves: [easter-pentecost-octave, within-octave-second-order, within-octave-third-order, within-octave-common, octave-day-second-order, octave-day-third-order, octave-day-common, octave-day-simple]
+    vigils: [vigil-epiphany, common-vigil]
+    prayers:
+      our-lady-advent: {source_key: missa-de-s-maria-in-sabbato-1, of_name: Our Lady}
+      our-lady-christmas: {source_key: missa-de-s-maria-in-sabbato-2, of_name: Our Lady}
+      our-lady: {source_key: commune-festorum-bmv, of_name: Our Lady}
+      holy-spirit: {source_key: votive-holy-spirit, of_name: The Holy Spirit}
+      saints:
+        source_key: prayers-saints-intercession-other
+        of_name: For the prayers of the Saints
+        name_note: >-
+          In place of N. the saint of the church's title is named. If that saint
+          has the Mass or a commemoration, or is named in the prayer already, or
+          the title is a divine Person or a mystery of the Lord, the words
+          “and blessed N.” are left out.
+      living-dead: {source_key: prayers-living-dead, of_name: For the living and the dead}
+      church-or-pope:
+        source_key: prayers-church-freedom
+        of_name: 'For the Church, against its persecutors'
+        or: {source_key: prayers-pope, of_name: For the Pope, name_note: In place of N. the Pope's name is said.}
+      free: {free: true, of_name: A prayer of the priest's choice}
+    # The first period that holds the day.
+    periods:
+    - {id: christmas, dates: ['12-25', '02-02'], prayers: [our-lady-christmas, church-or-pope], locus: Bonn PDF 141-142}
+    - {id: advent, seasons: [advent], prayers: [our-lady-advent, church-or-pope], locus: Bonn PDF 105-108}
+    - {id: passiontide, seasons: [passiontide], prayers: [church-or-pope], locus: Bonn PDF 259-262}
+    - {id: easter-week, easter_days: [0, 6], prayers: [church-or-pope], locus: Bonn PDF 461-463}
+    - {id: pentecost-week, easter_days: [49, 55], prayers: [church-or-pope], locus: Bonn PDF 503-505}
+    - {id: paschaltide, seasons: [paschaltide], prayers: [our-lady, church-or-pope], locus: Bonn PDF 470}
+    - {id: lent, seasons: [lent], prayers: [saints, living-dead], in_octaves_and_vigils: [our-lady, church-or-pope], locus: Bonn PDF 182-183}
+    - {id: per-annum, seasons: [epiphanytide, septuagesima, after-pentecost], prayers: [saints, free], in_octaves_and_vigils: [our-lady, church-or-pope], locus: 'Bonn PDF 168-169, 514-515 and 521-522'}
+    # Masses of Our Lady and the octave and vigil of All Saints, or a
+    # commemoration of them, outside the periods with a single prayer.
+    our_lady_and_all_saints:
+      bases: [our-lady-on-saturday]
+      masses: [vigil-assumption, within-octave-assumption, vigil-immaculate-conception, within-octave-immaculate-conception, vigil-all-saints, within-octave-all-saints]
+      prayers: [holy-spirit, church-or-pope]
+      locus: Bonn Additions VI.1 no. 8, PDF 57
+    # Fidelium, before the last prayer: every Monday, and the first free feria of
+    # a month. The first feria that takes the Mass of an impeded Sunday is not free.
+    dead:
+      source_key: requiem-daily
+      prayer: Pro omnibus fidelibus defunctis
+      of_name: For the faithful departed
+      offices: [advent-feria, simple-feria]
+      monday_not_in: [lent, passiontide, triduum, paschaltide]
+      month_not_in: [advent, lent, passiontide, triduum, paschaltide]
+      months_without: ['11']
+      note: At a private Mass, and at the conventual Mass of the feria.
+      locus: Bonn Additions III.2-3, PDF 51-52
+      why: The Missal adds this prayer on free Mondays and on the first free day of a month.
   tracked_by:
   - {slot: Secret, locus: "1920 typical edition, De Orationibus", what: 'as many as there were orations at the beginning of Mass'}
   - {slot: Postcommunion, locus: "1920 typical edition, De Orationibus", what: 'the same number and order'}
@@ -1726,6 +1783,17 @@ divergences:
     Within the octaves of John the Baptist and of Peter and Paul an optional
     Sunday Mass and its commemoration are missing.
   reported: true
+- what: the prayers of the season when an octave commemorates an impeded Sunday
+  rule_states: >-
+    One commemoration leaves one prayer of the season; a Sunday that commemorates
+    an octave has none (Bonn Additions VI.1, PDF 56).
+  this_file_reads: >-
+    The Mass of the octave that commemorates the Sunday has none either. The
+    Scottish Directories print it so on 10 January and 3 November 1949 and on 8
+    January, 27 June and 4 July 1951. A diocesan entry of June 1952 adds one.
+  consequence: >-
+    On these few days a priest may find one prayer more in another ordo.
+  reported: true
 - what: private Masses of an impeded feast
   rule_states: >-
     The 1913 decree IV.2 allows private Masses of a commemorated double or
@@ -1750,12 +1818,11 @@ unsettled:
   why: >-
     Whether one excludes a commemoration of the other turns on an identity
     that a mass key does not carry.
-- what: the seasonal second and third orations
+- what: imposed prayers and further prayers of the priest's choice
   why: >-
-    The Suffragium de omnibus Sanctis, the commemoratio de Cruce, and the
-    seasonal orations of Advent, Lent and the Sundays are not modelled here.
-    A page serving this calendar shows fewer orations than a hand missal of
-    the period prints.
+    A bishop may impose a prayer, and on simple days the priest may add others
+    up to five or seven. This file names only the prayer of free choice that the
+    Missal itself counts as the third.
 
 # ---------------------------------------------------------------------------
 # Solved cases. Each is checked by running the browser's own derivation

@@ -1851,6 +1851,103 @@
 
   const ORDINALS = ['Collect', 'Second collect', 'Third collect', 'Fourth collect'];
 
+  /**
+   * The prayers the older Missal adds on semidouble and simple days: up to two
+   * for the season, fewer by each commemoration, and one for the dead on free
+   * Mondays and the first free feria of a month. The Mass that holds the words
+   * is only named here.
+   */
+  function withSeasonalPrayers(input, owner, branch) {
+    const rubrics = input.rubrics, isoDate = input.date;
+    const rule = (rubrics.orations || {}).seasonal;
+    const placed = (rubrics.orations || {}).placed_commemorations;
+    if (!rule || !placed || !branch.winner || !((branch.orations || {}).low_mass || []).length) return branch;
+    const days = branch.orations.low_mass.map(function (row) {
+      return branch.candidates.find(function (one) { return one.id === row.of; }) || {};
+    });
+    days[0] = branch.winner;
+    if (!rule.rites.includes(branch.winner.basis) ||
+        days.some(function (one) { return one.basis && !rule.rites.includes(one.basis); })) return branch;
+    const among = function (list) {
+      return days.some(function (one) { return list.includes(one.basis); });
+    };
+    const commemorated = days.length - 1;
+    const easter = anchor(owner, 'easter');
+    const period = rule.periods.find(function (one) {
+      return one.dates ? inWindow(monthDay(isoDate), one.dates[0], one.dates[1])
+        : one.easter_days ? Boolean(easter) && isoDate >= shift(easter, one.easter_days[0]) && isoDate <= shift(easter, one.easter_days[1])
+          : one.seasons.includes(branch.season);
+    });
+    const units = [];
+    if (period && !(days.some(function (one) { return one.nature === 'sunday'; }) && among(rule.octaves))) {
+      const special = rule.our_lady_and_all_saints;
+      const single = period.prayers.length === 1;
+      const ours = !single && (among(special.bases) || days.some(function (one) { return special.masses.includes(one.key); }));
+      const own = period.in_octaves_and_vigils && (among(rule.octaves) || among(rule.vigils));
+      const list = ours ? special.prayers : own ? period.in_octaves_and_vigils : period.prayers;
+      const locus = [rule.locus, ours ? special.locus : period.locus].join('; ');
+      list.slice(0, Math.max(0, list.length - commemorated)).forEach(function (id) {
+        units.push(Object.assign({kind: 'seasonal prayer', why: rule.why, locus: locus}, rule.prayers[id]));
+      });
+    }
+    const dead = rule.dead;
+    if (freeForTheDead(input, branch, dead, rule.vigils)) {
+      const last = units.length ? units.length - 1 : 0;
+      units.splice(last, 0, {kind: 'seasonal prayer', why: dead.why, locus: dead.locus, source_key: dead.source_key,
+        prayer: dead.prayer, of_name: dead.of_name, private_only: dead.note});
+    }
+    if (!units.length) return branch;
+    ['low_mass', 'sung_non_conventual'].forEach(function (form) {
+      const series = branch.orations[form];
+      if (!series || !series.length) return;
+      units.forEach(function (unit) {
+        series.push(Object.assign({position: series.length + 1, label: ORDINALS[series.length] || 'Further collect',
+          of: null, conclusion: 'a second conclusion'}, unit));
+      });
+    });
+    if (!branch.oration_execution) branch.oration_execution = {
+      scope: 'dated-mass-of-office', occasion: 'commemorations-of-the-day',
+      principal: branch.orations.low_mass[0].source_key, commemorated: [], slots: placed.slots, locus: placed.locus,
+      lessons: placed.multiple_lessons
+    };
+    return branch;
+  }
+
+  /** Whether the prayer for the dead is added: see `dead` in the rules. */
+  function freeForTheDead(input, branch, dead, vigils) {
+    const bare = {};
+    const branchOn = function (date) {
+      if (date === input.date) return branch;
+      if (!bare[date]) {
+        const derived = deriveWithSelection({date: date, year: input.year, rubrics: input.rubrics}, null, {bare: true});
+        bare[date] = derived.options.find(function (one) { return one.option === branch.option; }) || derived.options[0];
+      }
+      return bare[date];
+    };
+    const feria = function (date) {
+      const one = branchOn(date);
+      return Boolean(one.winner) && dead.offices.includes(one.winner.basis);
+    };
+    // The first feria after an impeded Sunday takes the Sunday's Mass.
+    const free = function (date) {
+      if (!feria(date) || branchOn(date).candidates.some(function (one) { return vigils.includes(one.basis); })) return false;
+      const sunday = shift(date, -WEEKDAYS.indexOf(weekdayOf(date)));
+      if (sunday.slice(0, 4) !== date.slice(0, 4)) return true;
+      const office = branchOn(sunday).winner;
+      if (office && office.nature === 'sunday') return true;
+      for (let day = shift(sunday, 1); day < date; day = shift(day, 1)) if (feria(day)) return true;
+      return false;
+    };
+    const date = input.date;
+    if (!feria(date)) return false;
+    if (weekdayOf(date) === WEEKDAYS[1] && !dead.monday_not_in.includes(branch.season) && free(date)) return true;
+    if (dead.months_without.includes(date.slice(5, 7)) || dead.month_not_in.includes(branch.season) || !free(date)) return false;
+    for (let day = date.slice(0, 8) + '01'; day < date; day = shift(day, 1)) {
+      if (!dead.month_not_in.includes(branchOn(day).season) && free(day)) return false;
+    }
+    return true;
+  }
+
   function orationsFrom(rubrics, winner, commemorations, groups) {
     if (!winner) return [];
     const cap = ((rubrics.orations || {}).absolute_cap || {}).value || null;
@@ -2686,7 +2783,10 @@
     // after the Ascension the tag is only ever on the borrowing — so they are
     // read for the branch split even though they are no longer candidates.
     const options = optionsToDerive(year, inscribed.concat(borrowed));
-    const branches = options.length ? options.map(branchOf) : [branchOf(null)];
+    const seasonal = function (branch) {
+      return internalOpts && internalOpts.bare || skipVigil ? branch : withSeasonalPrayers(input, owner, branch);
+    };
+    const branches = (options.length ? options.map(branchOf) : [branchOf(null)]).map(seasonal);
     const epiphanyDates = januaryEpiphanyDates(year, isoDate);
 
     return {

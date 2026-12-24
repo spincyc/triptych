@@ -32,6 +32,10 @@ class OlderCommemorations(unittest.TestCase):
         named = {key for entry in rule["restricted"]["rules"] for key in entry.get("keys") or []}
         for pair in rule["order"]["companions"]["pairs"]:
             named |= {pair["host"], pair["companion"]}
+        seasonal = cls.document["orations"]["seasonal"]
+        named |= {seasonal["dead"]["source_key"], *seasonal["our_lady_and_all_saints"]["masses"]}
+        for prayer in seasonal["prayers"].values():
+            named |= {one["source_key"] for one in (prayer, prayer.get("or") or {}) if "source_key" in one}
         cls.masses = {key: {} for key in named}
         cls.bases = {basis["id"]: index for index, basis in enumerate(cls.document["bases"])}
 
@@ -57,7 +61,20 @@ class OlderCommemorations(unittest.TestCase):
         def ending(document):
             document["orations"]["placed_commemorations"]["ending"] = {}
 
-        for change, words in ((restricted, "unknown one"), (both, "either rows or keys"), (order, "names a row twice"),
+        def season(document):
+            document["orations"]["seasonal"]["periods"][0]["prayers"] = ["no-such-prayer"]
+
+        def prayer(document):
+            document["orations"]["seasonal"]["prayers"]["our-lady"]["source_key"] = "no-such-mass"
+
+        def place(document):
+            document["orations"]["seasonal"]["dead"]["locus"] = " "
+
+        def when(document):
+            document["orations"]["seasonal"]["periods"][0]["seasons"] = ["advent"]
+
+        for change, words in ((season, "unknown prayer"), (prayer, "unknown Mass"), (place, "no place in the book"),
+                              (when, "needs dates"), (restricted, "unknown one"), (both, "either rows or keys"), (order, "names a row twice"),
                               (companion, "do not match"), (ending, "placed in the Mass")):
             with self.subTest(change=change.__name__):
                 document = deepcopy(self.document)
@@ -65,6 +82,19 @@ class OlderCommemorations(unittest.TestCase):
                 found = self.problems(document)
                 self.assertEqual(len(found), 1, found)
                 self.assertIn(words, found[0])
+
+    def test_the_named_masses_hold_the_prayers_of_the_season(self) -> None:
+        calendars = tool("mass-ordinary")._calendars
+        masses = calendars.mass_index(calendars.load_document(CALENDAR.parent, "roman-pre-1955", effective=True))
+        seasonal = self.document["orations"]["seasonal"]
+        wanted = [(seasonal["dead"]["source_key"], " (" + seasonal["dead"]["prayer"] + ")")]
+        for prayer in seasonal["prayers"].values():
+            wanted += [(one["source_key"], "") for one in (prayer, prayer.get("or") or {}) if "source_key" in one]
+        for key, ending in wanted:
+            names = {proper["name"] for proper in masses[key]["propers"]}
+            for slot in ("Collect", "Secret", "Postcommunion"):
+                with self.subTest(mass=key, slot=slot):
+                    self.assertIn(slot + ending, names)
 
     def test_each_commemoration_stands_in_the_mass(self) -> None:
         ran = subprocess.run(["node", str(ROOT / "tools/tests/pre1955_commemorations.cjs"), str(browser_data_root())],

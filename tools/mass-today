@@ -2199,7 +2199,7 @@ def appointed_oration_source_keys(branch: dict) -> list[str]:
     series = (branch.get("orations") or {}).get("all") or (branch.get("orations") or {}).get("low_mass") or []
     keys = []
     for unit in series:
-        for member in unit.get("members") or [unit]:
+        for member in [*(unit.get("members") or [unit]), *([unit["or"]] if unit.get("or") else [])]:
             key = member.get("source_key")
             if isinstance(key, str) and key and key not in keys:
                 keys.append(key)
@@ -2965,20 +2965,25 @@ def render_expanded_mass(
                 aside("Oration execution unresolved: printed ending cues are retained; exact intermediate conclusion spans are not established.")
             if 'source-name-placeholder-unbound' in group['execution'].get('unresolved', []):
                 aside("Oration execution unresolved: the source name placeholder is retained; occurrence-specific wording is not established.")
-            if group.get("absent"):
+            if group.get("absent") == "free":
+                aside(f"{group['slot']} — {group['of_name']}.")
+            elif group.get("absent"):
                 aside(f"{group['slot']} — {group['of_name']}: " + (
                     "this prayer was already said in this Mass; the Missal has another taken."
                     if group["absent"] == "said-already" else "this edition does not hold this prayer yet."))
             for member in group["members"]:
                 if member["key"] == mass.get("key") and member["sourceIndex"] == event["sourceIndex"]:
                     continue
-                aside(str(member.get("of_name") or member["key"]) + "; conclusion group " + str(group["conclusion_group"]))
+                aside(("Or: " if group.get("alternative") else "") + str(member.get("of_name") or member["key"])
+                      + "; conclusion group " + str(group["conclusion_group"]))
                 pour([(member["proper"], seat)], executed.get(event_id(member["key"], member["sourceIndex"])))
+            if group.get("name_note") and "N." in json.dumps([member["proper"] for member in group["members"]]):
+                aside(group["name_note"])
             if group.get("private_only"):
                 aside(group["private_only"])
-            if group.get("ending") and not group.get("absent") and group["position"] == 2 and group["slot"] != "Secret":
+            if group.get("ending") and not group.get("absent") and not group.get("alternative") and group["position"] == 2 and group["slot"] != "Secret":
                 aside("Before it “Let us pray” is said again.")
-            if group.get("ending") == "not-said" and not group.get("absent"):
+            if group.get("ending") == "not-said" and not group.get("absent") and not group.get("alternative"):
                 aside("Its ending is not said: the next prayer follows at once.")
 
     def pour_choice(event):

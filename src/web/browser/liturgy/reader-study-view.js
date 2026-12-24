@@ -173,7 +173,7 @@
         ...(event.orationGroups ? {orationGroups: event.orationGroups.map(function (group) {
           if (group.count !== 1 || !Array.isArray(group.members) ||
               (group.kind === 'inseparable' ? group.members.length !== 2 :
-                group.kind === 'commemoration' ? group.members.length !== (group.absent ? 0 : 1) : true)) {
+                ['commemoration', 'seasonal'].includes(group.kind) ? group.members.length !== (group.absent ? 0 : 1) : true)) {
             fail('a counted oration needs its exact source owners');
           }
           return {kind: group.kind, count: group.count, conclusion: group.conclusion, locus: group.locus,

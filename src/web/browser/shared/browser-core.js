@@ -4706,7 +4706,7 @@ window.Triptych = (function () {
     (groups || []).forEach(function (group) {
       if (group.count !== 1 || !Array.isArray(group.members) ||
           (group.kind === 'inseparable' ? group.members.length !== 2 :
-            group.kind === 'commemoration' ? group.members.length !== (group.absent ? 0 : 1) : true)) {
+            ['commemoration', 'seasonal'].includes(group.kind) ? group.members.length !== (group.absent ? 0 : 1) : true)) {
         throw new Error('invalid counted oration presentation');
       }
       const wrapper = el('div', group.kind === 'inseparable' ? 'inseparable-oration-group' : 'commemorated-oration');
@@ -4740,11 +4740,13 @@ window.Triptych = (function () {
         }));
         const title = rendered.querySelector('.proper-name');
         if (title && member.of_name) {
-          title.textContent = (group.ending ? group.slot : proper.name) + ' — ';
+          title.textContent = (group.alternative ? (SPANISH ? 'O bien: ' : 'Or: ') : '') + (group.ending ? group.slot : proper.name) + ' — ';
           title.appendChild(titleNode('span', member.of_name, null, true));
         }
         wrapper.appendChild(rendered);
-        if (group.ending && nameTheSaint(rendered, saintNames(owner.titles && owner.titles.en || titleOf(member.of_name).text))) {
+        if (group.kind === 'seasonal') {
+          if (group.name_note && /\bN\b/.test(rendered.textContent)) wrapper.appendChild(el('p', 'composed-note', group.name_note));
+        } else if (group.ending && nameTheSaint(rendered, saintNames(owner.titles && owner.titles.en || titleOf(member.of_name).text))) {
           wrapper.appendChild(el('p', 'composed-note', SPANISH ? 'En lugar de N. se dice el nombre del santo.'
             : 'In place of N. the name of the saint is said.'));
         }
@@ -4753,7 +4755,7 @@ window.Triptych = (function () {
         if (group.absent) {
           const line = el('p', 'composed-note unit-absence');
           line.dataset.unitAbsence = 'unresolved:commemoration-' + group.absent;
-          line.append(group.slot + ' — ', titleNode('span', group.of_name, null, true), group.absent === 'said-already'
+          line.append(group.slot + ' — ', titleNode('span', group.of_name, null, true), group.absent === 'free' ? '.' : group.absent === 'said-already'
             ? (SPANISH ? '. Esta oración ya se ha dicho en esta Misa. El Misal manda tomar otra del Común o del propio.'
               : '. This prayer was already said in this Mass. The Missal has another taken from the Common or the proper.')
             : (SPANISH ? '. Esta oración aún falta en esta edición.' : '. This edition does not hold this prayer yet.'));
@@ -4764,8 +4766,8 @@ window.Triptych = (function () {
         if (!group.absent && group.position === 2 && group.slot !== 'Secret') {
           notes.push(SPANISH ? 'Antes de ella se dice de nuevo «Oremos».' : 'Before it “Let us pray” is said again.');
         }
-        if (group.absent) {
-          // The line above has already said what is missing.
+        if (group.absent || group.alternative) {
+          // The line above, or the first of the two prayers, has already said it.
         } else if (group.ending === 'not-said') {
           notes.push(SPANISH ? 'Aquí no se dice la conclusión: sigue enseguida la oración siguiente.'
             : 'Its ending is not said: the next prayer follows at once.');
