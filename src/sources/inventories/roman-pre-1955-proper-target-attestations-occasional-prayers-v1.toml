@@ -1,0 +1,1753 @@
+schema = "triptych-proper-target-attestations/v1"
+calendar = "roman-pre-1955"
+base_calendar = "roman-1962"
+batch = "occasional-prayers"
+collated_on = "2026-12-23"
+masses = [
+  "prayers-bishop-consecration",
+  "prayers-ordination",
+  "prayers-thanksgiving",
+  "prayers-saints-intercession",
+  "prayers-saints-intercession-other",
+  "prayers-saints-intercession-our-lady",
+  "prayers-church-freedom",
+  "prayers-ranks-of-the-church",
+  "prayers-prelates",
+  "prayers-priest-himself",
+  "prayers-king",
+  "prayers-family",
+  "prayers-concord",
+  "prayers-defense-from-enemies",
+  "prayers-famine",
+  "prayers-earthquake",
+  "prayers-rain",
+  "prayers-fair-weather",
+  "prayers-storms",
+  "prayers-animal-plague",
+  "prayers-any-tribulation",
+  "prayers-compunction",
+  "prayers-remission-sins",
+  "prayers-tempted",
+  "prayers-evil-thoughts",
+  "prayers-continence",
+  "prayers-humility",
+  "prayers-patience",
+  "prayers-charity",
+  "prayers-friends",
+  "prayers-enemies",
+  "prayers-captive",
+  "prayers-seafarers",
+  "prayers-living",
+  "prayers-living-dead",
+]
+evidence_sha256 = "5786b0b47efaa68559fd00980948bd6ca9c6ec3d7eaf38a021b359f7d0e45373"
+transformations = ["join printed line wraps", "regularize initials", "retain Bonn stress, ligatures, pointing and literal conclusion"]
+unresolved = []
+
+[body]
+passage_id = "passage.triptych.pre-1955-occasional-prayers-latin-projection.editorial-projection-2026-12-23.all-prayers"
+artifact_id = "artifact.triptych.pre-1955-occasional-prayers-latin-projection.editorial-projection-2026-12-23.prayers-e8664c13"
+
+[witness]
+edition_id = "edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920"
+artifact_id = "artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c"
+artifact_sha256 = "b676ce5c9598b434ac6b356dd48a49c7e864deb49a45480db1f2a5068738ca1d"
+label = "Bonn 2004 reimpressio of a conformed edition of about 1954"
+
+[witness.passages]
+page_images = "passage.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.attested-occasional-prayers-page-images"
+
+[control]
+edition_id = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+artifact_sha256 = "9873693a2937c6a573ed050351b30c545b7464b87b06390785e504fb0aac7005"
+label = "Tours, Mame, 1922"
+
+[control.passages]
+page_images = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-occasional-prayers-page-images"
+
+[review]
+path = "src/sources/inventories/reviews/pre-1955-attestations-occasional-prayers-review-v1.toml"
+sha256 = "74f137c67db0a752fed38e5fd0cd51fdcd49f97229753f8833271eb36cb65b64"
+
+[[entries]]
+mass = "prayers-bishop-consecration"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "3b9293af44ddf45d8562f2878fe27a9f11f8ca3ce3a8763c9b78d35536037bc5"
+text_sha256 = "012baaec829508c819117e10095430bc8e806b435ca5405cac526e1a6b886d74"
+line = 1
+evidence = "page-images-read"
+witness_place = "printed p. [82], PDF p. 1048, left column"
+control_place = "printed p. [81], PDF p. 959, left column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum nostrum\nJesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate."
+
+[[entries]]
+mass = "prayers-bishop-consecration"
+form_id = "main"
+proper = "Secret (Consecrator dicit)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "ad5bdbc5c83e637c78f530d8b0c79fd0dac9e6004de635d48bcda15a08341ccc"
+text_sha256 = "38828b739d404796ef416fd34253c13a9237f4d323effe4f8d120747aa7d1bc1"
+line = 2
+evidence = "page-images-read"
+witness_place = "printed p. [82], PDF p. 1048, left column"
+control_place = "printed p. [81], PDF p. 959, left column, continuing in the right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum Jesum Christum, Filium tuum: Qui\ntecum vivit et regnat in unitate."
+
+[[entries]]
+mass = "prayers-bishop-consecration"
+form_id = "main"
+proper = "Secret (Consecratus dicit)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "3ff2293d9548814a8f86b1f641dcf3e3d7689721e16e8fc2929d4aabe745064e"
+text_sha256 = "016751f71f91c23814d9a3d5bdafabcd813bf519ac36585b05e0b7bf10f55370"
+line = 3
+evidence = "page-images-read"
+witness_place = "printed p. [82], PDF p. 1048, left column, continuing in the right column"
+control_place = "printed p. [81], PDF p. 959, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-bishop-consecration"
+form_id = "main"
+proper = "Hanc igitur (Consecrator dicit)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "62eeca68acfb3eb2ffda6334c7b9f39e27fc9e906b49f34d1ac90363e4d32439"
+text_sha256 = "65eb38423224f9cfb81edc00992fc3d1c02cbae0da60629a150ed74b2542071e"
+line = 4
+evidence = "page-images-read"
+witness_place = "printed p. [82], PDF p. 1048, right column"
+control_place = "printed p. [81], PDF p. 959, right column"
+conclusion = "Per Christum, Dóminum nostrum. Amen."
+inherited_conclusion = "Per Christum Dominum\nnostrum. Amen."
+
+[[entries]]
+mass = "prayers-bishop-consecration"
+form_id = "main"
+proper = "Hanc igitur (Consecratus dicit)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "da0df562a84c78b20d6091c835d09ca16ad2697e015037cc27545d466e963736"
+text_sha256 = "ed9ecef54c966937623062f8c083241bddc1b4037227ef16280226bb54f186c9"
+line = 5
+evidence = "page-images-read"
+witness_place = "printed p. [82], PDF p. 1048, right column"
+control_place = "printed p. [81], PDF p. 959, right column, continuing on PDF p. 960"
+conclusion = "Per Christum, Dóminum nostrum. Amen."
+inherited_conclusion = "Per Christum Dominum\nnostrum. Amen."
+
+[[entries]]
+mass = "prayers-bishop-consecration"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "16ca3f46a2eef3510932aee4736779e777250e083a2902a8e00dbb5539ac4a11"
+text_sha256 = "4678b6155b842e66c77bd115253cb1c595e2aa3107bdf72f1889725d47ac2da3"
+line = 6
+evidence = "page-images-read"
+witness_place = "printed p. [83], PDF p. 1049, left column"
+control_place = "printed p. [82], PDF p. 960, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+corrections = [{ printed = "Penum,", read = "Plenum,", basis = "control-page-image" }]
+
+[[entries]]
+mass = "prayers-ordination"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "624545340648bc5d6c5ddafa984944584f90b84ea2e73bcb4ba1bc88b73baa60"
+text_sha256 = "3a14f6652628cf5a2fe51d977c421139b44cc98e3f099c8e901973c2a9c66e9e"
+line = 7
+evidence = "page-images-read"
+witness_place = "printed p. [84], PDF p. 1050, right column"
+control_place = "printed p. [84], PDF p. 962, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+note = "Bonn prints «de voto» in two words."
+
+[[entries]]
+mass = "prayers-ordination"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "3fc791593edf8aad322314f7f0fefdceb426ce39d5cf8b8e999ee824b4badd88"
+text_sha256 = "6ed3423a6e30bfc80774916b075dded472c510c18ae2f93547931ba5c26ab6c3"
+line = 8
+evidence = "page-images-read"
+witness_place = "printed p. [84], PDF p. 1050, right column, continuing on PDF p. 1051"
+control_place = "printed p. [84], PDF p. 962, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum."
+
+[[entries]]
+mass = "prayers-ordination"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "40eb69e456d762dbda2fc7c100e9d2919f7a7df76e12caf070ba35718735431c"
+text_sha256 = "159417b7cfa8c07bd29fa87dfdd01aa0e7e658ec7604b9c60a8d30e319878798"
+line = 9
+evidence = "page-images-read"
+witness_place = "printed p. [85], PDF p. 1051, left column"
+control_place = "printed p. [84], PDF p. 962, left column"
+conclusion = "Qui vivis."
+inherited_conclusion = "Qui vivis et\nregnas cum Deo Patre."
+
+[[entries]]
+mass = "prayers-thanksgiving"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "6f6b5dff020d4077c0b0f0ea5048dbace5dd41bff8eef495355ba3bb2c85b5d0"
+text_sha256 = "1e79673809f14daf7b10ece6acd4a1c4fa0bcffeef04c04d731a12a6f9c8df46"
+line = 10
+evidence = "page-images-read"
+witness_place = "printed p. [109], PDF p. 1075, right column, continuing on PDF p. 1076"
+control_place = "printed p. [109], PDF p. 987, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-thanksgiving"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "825dec601e032029f6c5f9b4639ed470acb6eb5b0dd188ef2ad72587fa29af51"
+text_sha256 = "11e4e2095ec859d2903baef0cfdcbf93f084d2f6e10c52b7c3365500afec2a87"
+line = 11
+evidence = "page-images-read"
+witness_place = "printed p. [110], PDF p. 1076, left column"
+control_place = "printed p. [109], PDF p. 987, right column"
+conclusion = "Per Dóminum nostrum Jesum Christum, Fílium tuum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-thanksgiving"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c37cfac1174d44359088c86c0f01b88ea37e4d6aaeb1adc8237344c921665a3d"
+text_sha256 = "388d35ce87966decf281c9888a81f46684e5deb9be77c3047823c763fafce2a7"
+line = 12
+evidence = "page-images-read"
+witness_place = "printed p. [110], PDF p. 1076, right column"
+control_place = "printed p. [109], PDF p. 987, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-saints-intercession"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "7a4e490a254ade1818e944640bdbc404ec007715b9f1459038c1631d7c41c40a"
+text_sha256 = "a8fb12e76fd24ffbaef9b04516459ffa5ab5c0bdec9fb4d18171b87ab488b68e"
+line = 13
+evidence = "page-images-read"
+witness_place = "printed p. [110], PDF p. 1076, left column"
+control_place = "printed p. [109], PDF p. 987, left column, continuing in the right column"
+conclusion = "Per eúndem Dóminum nostrum."
+inherited_conclusion = "Per eundem Dominum."
+
+[[entries]]
+mass = "prayers-saints-intercession"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "900a7c71d421996f51c9a406af99beaf1ba6be2492c9ad4267a992d31d99734b"
+text_sha256 = "5216da826637fbe2fe92a57517b8c7fa7cdc5215d7647ea18413c6a7892b6536"
+line = 14
+evidence = "page-images-read"
+witness_place = "printed p. [110], PDF p. 1076, left column"
+control_place = "printed p. [109], PDF p. 987, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per\nDominum."
+
+[[entries]]
+mass = "prayers-saints-intercession"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "77618a6332467882bc1b9e35a8ea0f709b83a7a9db40f0c6800183dd804ff09c"
+text_sha256 = "0865629748ec9b38c8ece17e4bf8f6d3f6d283456e90177f1215b35d3e62c6d3"
+line = 15
+evidence = "page-images-read"
+witness_place = "printed p. [110], PDF p. 1076, right column"
+control_place = "printed p. [110], PDF p. 988, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum."
+
+[[entries]]
+mass = "prayers-saints-intercession-other"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "856d8bf715c0957b77728c661791ea627fb596b7028dc21f361056da1a2efb96"
+text_sha256 = "460734b5727f0de54ea6cabc5b190d513289be8091aa072ad87cdcf7c3f9e743"
+line = 16
+evidence = "page-images-read"
+witness_place = "printed p. [110], PDF p. 1076, right column, continuing on PDF p. 1077"
+control_place = "printed p. [110], PDF p. 988, left column"
+conclusion = "Per eúndem Dóminum."
+inherited_conclusion = "Per eundem\nDominum."
+
+[[entries]]
+mass = "prayers-saints-intercession-other"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "6488583e260c0cb40b65665740464db252ecbbe0aaa4aa663dae41b1d9f4557a"
+text_sha256 = "5cfedd936aecfbfdcbf20e952b11cda8b289b9d5631143bb1a917b1914152ad2"
+line = 17
+evidence = "page-images-read"
+witness_place = "printed p. [111], PDF p. 1077, left column"
+control_place = "printed p. [110], PDF p. 988, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum."
+
+[[entries]]
+mass = "prayers-saints-intercession-other"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "032e18526a8c4a0fe0ec9d25be3275c0d22db4ab1018fea76d5e3710c991df30"
+text_sha256 = "66fe005f9dbd0ac4c03198fcc0606f9686e40843461d74cba43f7897cb02d6b3"
+line = 18
+evidence = "page-images-read"
+witness_place = "printed p. [111], PDF p. 1077, left column"
+control_place = "printed p. [110], PDF p. 988, right column"
+conclusion = "Per eúndem Dóminum."
+inherited_conclusion = "Per\neundem Dominum."
+
+[[entries]]
+mass = "prayers-saints-intercession-our-lady"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "a6d8b4248052287c0368faf48189f22f81b112a47da91abb340eb5240d2e41d2"
+text_sha256 = "782ee0bb1ebabcdace3e05f57ba07c3cff4cd2d427c47a60fb3e1863656c02cc"
+line = 19
+evidence = "page-images-read"
+witness_place = "printed p. [111], PDF p. 1077, left column, continuing in the right column"
+control_place = "printed p. [110], PDF p. 988, right column, continuing on PDF p. 989"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-saints-intercession-our-lady"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "4be06e0a22aab453e8f4136e274dd7b31c2ea8b30ce431cfdabd00dc3da21010"
+text_sha256 = "10908062c7dd8cdcb770e8b0b9f140b173ca38cfb78e7d9268e4e696511c1d03"
+line = 20
+evidence = "page-images-read"
+witness_place = "printed p. [111], PDF p. 1077, right column"
+control_place = "printed p. [111], PDF p. 989, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-church-freedom"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "fa9b812ba6be6fff384b00a412330321b94555a83d18836e76a91d0132c66af6"
+text_sha256 = "728b93f6aed9cc2fb8cd6bfea7887401d23d598097105cbbb8829019f6c8e3d8"
+line = 21
+evidence = "page-images-read"
+witness_place = "printed p. [114], PDF p. 1080, right column"
+control_place = "printed p. [113], PDF p. 991, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per\nDominum nostrum Jesum Christum, Filium tuum: Qui tecum vivit et regnat in\nunitate."
+
+[[entries]]
+mass = "prayers-church-freedom"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "eb99b75808da9f31b109d384e8661d621bc96fedd201cdaf4688d7481d2b32a2"
+text_sha256 = "ac5a31cc769d7139e32094d8ceb419017b180c06ecbfdd195ac2e6c08778c6ae"
+line = 22
+evidence = "page-images-read"
+witness_place = "printed p. [114], PDF p. 1080, right column"
+control_place = "printed p. [113], PDF p. 991, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum Jesum Christum, Filium\ntuum: Qui tecum vivit et regnat in unitate."
+
+[[entries]]
+mass = "prayers-church-freedom"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "6a7290d0b6ab53fcf04f35c136ea990ad228fec4859bc0caecac430ba921a010"
+text_sha256 = "17edcd7fba1b2a4667cbc6dd2903e42a9ca6e416eaebb7aa7515c00218ba6791"
+line = 23
+evidence = "page-images-read"
+witness_place = "printed p. [114], PDF p. 1080, right column"
+control_place = "printed p. [114], PDF p. 992, left column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-ranks-of-the-church"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "7111ae59b6d0d6bffbb73d61a45e2a9563457f235a9c416898c6f5fa9a9fc40c"
+text_sha256 = "81ff5141878ef76bdec3e745431804a9c8c68dff996ae6670c598fd6e51218e9"
+line = 24
+evidence = "page-images-read"
+witness_place = "printed p. [111], PDF p. 1077, right column, continuing on PDF p. 1078"
+control_place = "printed p. [111], PDF p. 989, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum\nJesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate ejusdem."
+
+[[entries]]
+mass = "prayers-ranks-of-the-church"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "cf615a99363b6b04a98fcb0a96a543a715c7f97da02dd6d696079c3113bfd5dc"
+text_sha256 = "58e105a06ac2ad8ec62fcae851ff3ff032812a25cef7af6e808fb2f0ca978ebc"
+line = 25
+evidence = "page-images-read"
+witness_place = "printed p. [112], PDF p. 1078, left column"
+control_place = "printed p. [111], PDF p. 989, left column, continuing in the right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum."
+
+[[entries]]
+mass = "prayers-ranks-of-the-church"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "0bb51920c918abc53c4bfeba6c364006e7d0fc193b13b116286d3d7083f33950"
+text_sha256 = "9549b853233ff9ee1bf98495ce4a7c9fe0612d2ee3c51b102f195e4f021d860c"
+line = 26
+evidence = "page-images-read"
+witness_place = "printed p. [112], PDF p. 1078, left column"
+control_place = "printed p. [111], PDF p. 989, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-prelates"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "96c007dfc4b4af5892966e609dedeada5115f72a480471a811fc313e942f4971"
+text_sha256 = "88429b5c86fa2b1eaca3c8d0162324d0c87d674c247952ff9345cce553f6529e"
+line = 27
+evidence = "page-images-read"
+witness_place = "printed p. [113], PDF p. 1079, right column"
+control_place = "printed p. [112], PDF p. 990, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-prelates"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "a2c68c627f1e66e61befb6b8025a600c186b5deb2ccc7f5929ee7aed109e2409"
+text_sha256 = "dc856f6d567dbf51c5eda46ea7259abe84681cb62b10d7e5feaa03a36097d86a"
+line = 28
+evidence = "page-images-read"
+witness_place = "printed p. [113], PDF p. 1079, right column"
+control_place = "printed p. [113], PDF p. 991, left column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-prelates"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "880c89b6746c04d617b5a6b1866343495894c5c85d1ebbaa85cadfa6c0abcc82"
+text_sha256 = "1342cd53ac3cb0c6e0bb90f607c48cebd8eb5d47ec9eef5d77896765429505f0"
+line = 29
+evidence = "page-images-read"
+witness_place = "printed p. [113], PDF p. 1079, right column"
+control_place = "printed p. [113], PDF p. 991, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-priest-himself"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "b6a64af388b6291a674a47ad8d24d9425c4072dd3bf3bd79620dd19f0fb92049"
+text_sha256 = "007691e7796ab0beb895313b308d710150ad639d202c2d239cf07b21f0b4c399"
+line = 30
+evidence = "page-images-read"
+witness_place = "printed p. [117], PDF p. 1083, right column"
+control_place = "printed p. [117], PDF p. 995, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per\nDominum."
+corrections = [{ printed = "inténde: ei me", read = "inténde: et me", basis = "control-page-image" }]
+
+[[entries]]
+mass = "prayers-priest-himself"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "1a9a1a25e10a241a7caacd6c3f17a88953fba8f1671a816b4cea54efbb124a46"
+text_sha256 = "54017292d4c046cde98a45a6eadf31b50df5947e7158fcc77ace8013418b35fe"
+line = 31
+evidence = "page-images-read"
+witness_place = "printed p. [117], PDF p. 1083, right column"
+control_place = "printed p. [117], PDF p. 995, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum."
+
+[[entries]]
+mass = "prayers-priest-himself"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "fd833a37648de11e34d8e2ce5b2d8c075385c14c618299635ee2d7f69644408e"
+text_sha256 = "5b2407e4affd36eda7b128bf2dd00d5ba3b2f3d947fb8a7e2d7b26aaa7a7adba"
+line = 32
+evidence = "page-images-read"
+witness_place = "printed p. [118], PDF p. 1084, left column"
+control_place = "printed p. [117], PDF p. 995, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum."
+
+[[entries]]
+mass = "prayers-king"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "6c45bcdfa75d50f7b13a23ce0fe73818075e8c46fdac3b93a422fcc1bf03dd34"
+text_sha256 = "fcd2230cf19e3c3b199e7cd696933a0bbc23826ee86f1d1534631fd2f911ad49"
+line = 33
+evidence = "page-images-read"
+witness_place = "printed p. [113], PDF p. 1079, left column"
+control_place = "printed p. [112], PDF p. 990, left column, continuing in the right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Qui vivis et regnas cum Deo Patre."
+
+[[entries]]
+mass = "prayers-king"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "32a911f046fea5ea4f5f812066a6fa2d6dd7d9e6a233aa7013b0dd914588624f"
+text_sha256 = "50921aaa105e15337bef77a41de368134ff07b1707913e6453b87ef059068d66"
+line = 34
+evidence = "page-images-read"
+witness_place = "printed p. [113], PDF p. 1079, left column"
+control_place = "printed p. [112], PDF p. 990, right column"
+conclusion = "Per eúndem Dóminum nostrum."
+inherited_conclusion = "Per\neundem Dominum."
+corrections = [{ printed = "fiant; ei regi", read = "fiant; et regi", basis = "control-page-image" }]
+
+[[entries]]
+mass = "prayers-king"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d5c5256cdd8a6eb270cfbfc398b3b7377f4c3e983d7588a7227e27eece3f773c"
+text_sha256 = "5063b4611b34619cda40cc84530315b733cdeb55c5aecc485512b75249fe1ff0"
+line = 35
+evidence = "page-images-read"
+witness_place = "printed p. [113], PDF p. 1079, left column"
+control_place = "printed p. [112], PDF p. 990, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per\nDominum."
+
+[[entries]]
+mass = "prayers-family"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c5e3b2e1d30c61846bda1c5a3228a1689fd5f07a208eb0c79280f6ab22592b26"
+text_sha256 = "8534b85a34836f7cfc67289a598533a7466701caa01822988e0fdb4c71afe290"
+line = 36
+evidence = "page-images-read"
+witness_place = "printed p. [113], PDF p. 1079, right column"
+control_place = "printed p. [113], PDF p. 991, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-family"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "72ef8399db82504d163c113eebcea5e43f576a541a1f23527501638ce9f3f7ec"
+text_sha256 = "34a32ea2a9eaf187c0c98dd7e12e11d87edcede2b1ab7009bea28085695746d9"
+line = 37
+evidence = "page-images-read"
+witness_place = "printed p. [114], PDF p. 1080, left column"
+control_place = "printed p. [113], PDF p. 991, left column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per\nDominum."
+
+[[entries]]
+mass = "prayers-family"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "064d898fc6c06f45a5024031dcf827ce55dd4880ecf6d7a456130d0f7f175110"
+text_sha256 = "756f1dba54620a90b4202b684b30918892197291961a05d147917ea1791ae8b4"
+line = 38
+evidence = "page-images-read"
+witness_place = "printed p. [114], PDF p. 1080, left column"
+control_place = "printed p. [113], PDF p. 991, left column, continuing in the right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-concord"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "7916af8cdc870c0ac1113f2d4c392d3c30c85fd2c252d74f3667b56f3f731bb8"
+text_sha256 = "d5eefc9b8995b2087634b1fd2aa153102696e6d0a9169857f4373440df2b31c7"
+line = 39
+evidence = "page-images-read"
+witness_place = "printed p. [114], PDF p. 1080, left column"
+control_place = "printed p. [113], PDF p. 991, right column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum."
+corrections = [{ printed = "lárgiter pacis", read = "largítor pacis", basis = "control-page-image" }, { printed = "amátor cantátis", read = "amátor caritátis", basis = "control-page-image" }]
+
+[[entries]]
+mass = "prayers-concord"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d7ca0543a4382776fc439cb97d90a524417b8850adab5e8ef3e9c5d48d8767e1"
+text_sha256 = "28e9f08a04531c7609e2f31127eff2bcff4c11aaf374c5c633e5bc66cdf427f1"
+line = 40
+evidence = "page-images-read"
+witness_place = "printed p. [114], PDF p. 1080, left column"
+control_place = "printed p. [113], PDF p. 991, right column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-defense-from-enemies"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "655df85f861ab8aacb9c9c2b9fe9053091d6569585b1c206293e59d290f77678"
+text_sha256 = "7c6f89d3d154b5df9965efd5f43cfff84ab4fdf1ec03c5bf587b0f797cd7e94d"
+line = 41
+evidence = "page-images-read"
+witness_place = "printed p. [114], PDF p. 1080, right column"
+control_place = "printed p. [114], PDF p. 992, left column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum nostrum Jesum Christum, Filium\ntuum: Qui tecum vivit et regnat in unitate."
+
+[[entries]]
+mass = "prayers-defense-from-enemies"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "a80c01d537a919f54b0fe83d0ad735c85f1e912dbe5a0ac90dfff9b24a217481"
+text_sha256 = "b562c1308eb192a13e9f6bde468476d8473dd67f7d4b6bd4a0c813bdf8efdd2c"
+line = 42
+evidence = "page-images-read"
+witness_place = "printed p. [114], PDF p. 1080, right column"
+control_place = "printed p. [114], PDF p. 992, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum."
+
+[[entries]]
+mass = "prayers-defense-from-enemies"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "7a190f69bb1fe03002ec0791ace5bfefa2ea2af5abf5fcb5c305ce2ca38af33c"
+text_sha256 = "2d71d90e75508bd729a73575a3a7fdee4bab07b1cc3ec5a1eed4e0c4b54ee24d"
+line = 43
+evidence = "page-images-read"
+witness_place = "printed p. [115], PDF p. 1081, left column"
+control_place = "printed p. [114], PDF p. 992, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum\nnostrum."
+corrections = [{ printed = "Potéctor noster, áspice. Deus", read = "Protéctor noster, áspice, Deus", basis = "control-page-image" }]
+
+[[entries]]
+mass = "prayers-famine"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "aae941d051ead4496c6c55013be5c5ca4c499bd7f4450214b65ea1b6e2b6b94e"
+text_sha256 = "bd697775b96b45afc14e229ad8f67d94d0ce14bd6366f07c6862a45b81c5dc95"
+line = 44
+evidence = "page-images-read"
+witness_place = "printed p. [115], PDF p. 1081, right column"
+control_place = "printed p. [114], PDF p. 992, right column, continuing on PDF p. 993"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-famine"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "5d11d9dc353ccaa1fcd5f1377c71cce9ad6e04f44085ba1846db717a0dc42dcc"
+text_sha256 = "5aae0844cb355f8089dec856818c5db449927179101332fabb65e36230d07126"
+line = 45
+evidence = "page-images-read"
+witness_place = "printed p. [115], PDF p. 1081, right column"
+control_place = "printed p. [115], PDF p. 993, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+corrections = [{ printed = "præséntium númerum", read = "præséntium múnerum", basis = "control-page-image" }]
+note = "Tours prints «ut eórum corpóribus nostris», without «et»; Bonn and the 1962 book print «ut eórum et corpóribus nostris»."
+
+[[entries]]
+mass = "prayers-famine"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "de96630301e0aaebf1e65a3bcadc5ac934a5ae6c5cc5beeb90da42a049244e37"
+text_sha256 = "f6457ecdc6ad61e1c92abd9153a0290f094b9bb169404b5ff2cb1030b182561a"
+line = 46
+evidence = "page-images-read"
+witness_place = "printed p. [115], PDF p. 1081, right column"
+control_place = "printed p. [115], PDF p. 993, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum."
+
+[[entries]]
+mass = "prayers-earthquake"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "501a4f0d14c705b24ae6a2dbf3379e7a5e9d10b5dfd57c2bd1782509f8e884e6"
+text_sha256 = "a98c0a46b991824701f38cc81af48e5396aa7b9b6e86dad3dc6838845be178b7"
+line = 47
+evidence = "page-images-read"
+witness_place = "printed p. [116], PDF p. 1082, left column"
+control_place = "printed p. [115], PDF p. 993, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-earthquake"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d789858eb689537053cf3264320c6e7292e1db44981a0257641f25e0ed605da3"
+text_sha256 = "3f9958e4f24733a9f4525d1474c4aa8a35887be583f1aad221c107aa86711c91"
+line = 48
+evidence = "page-images-read"
+witness_place = "printed p. [116], PDF p. 1082, left column"
+control_place = "printed p. [115], PDF p. 993, left column, continuing in the right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+corrections = [{ printed = "pénitus amoris", read = "pénitus amótis", basis = "control-page-image" }]
+
+[[entries]]
+mass = "prayers-earthquake"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "eff6dc03675df0eb626de0753b95e09971bf154ab5a4f920ff1e9002897010f3"
+text_sha256 = "b857992eff027cad21d99b616b269e1df6912cf0768cadcb624a6d7ecdd3117b"
+line = 49
+evidence = "page-images-read"
+witness_place = "printed p. [116], PDF p. 1082, left column"
+control_place = "printed p. [115], PDF p. 993, right column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-rain"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "94d387455b4b90903ed94dd265104d966a1f3d97f1a91395141f6d4b2178475a"
+text_sha256 = "f87b73adbd78f8ef7b2ddbe6f6fd93c7755b7a3576363f834bf3dee6c30f565a"
+line = 50
+evidence = "page-images-read"
+witness_place = "printed p. [116], PDF p. 1082, left column, continuing in the right column"
+control_place = "printed p. [115], PDF p. 993, right column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-rain"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "51932a3272a61c3cfca2538bdb6072e7726c23646b5036a6fa62d14a0a7be1df"
+text_sha256 = "d05a1afb7e8648be0865556bd63694fc95ed2b4819d978d828d20886a233855a"
+line = 51
+evidence = "page-images-read"
+witness_place = "printed p. [116], PDF p. 1082, right column"
+control_place = "printed p. [115], PDF p. 993, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-rain"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "db90753e1372e27b31bc8d66fddaa836aceca0fdec5594196f7faea0b916f94c"
+text_sha256 = "eadc0f9f1aac2c3d2dc7675d991c3033b7ea0cc68eb360ca2bb663a352b42263"
+line = 52
+evidence = "page-images-read"
+witness_place = "printed p. [116], PDF p. 1082, right column"
+control_place = "printed p. [115], PDF p. 993, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-fair-weather"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "359db2c02c925ccaf8c77b5571a7dd198c6cd94614a1b4d6675f5bdff8bb3165"
+text_sha256 = "a29defffb50015b50f17ec3dd8bc728ed0fffaf9c6aca26cf542a3f870642379"
+line = 53
+evidence = "page-images-read"
+witness_place = "printed p. [116], PDF p. 1082, right column"
+control_place = "printed p. [116], PDF p. 994, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-fair-weather"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d25ce159ff11033de4d24d429d89b683f205954fe149c7eab3bcbeb4dacf8964"
+text_sha256 = "6aad56cbf6560cd4b0fcfdc3e0dc21ca85211d14b5aaed9590d982656b215af6"
+line = 54
+evidence = "page-images-read"
+witness_place = "printed p. [116], PDF p. 1082, right column"
+control_place = "printed p. [116], PDF p. 994, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-fair-weather"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c70e842b9529a54047cbeb92df36730c64c9790f5b31fd9e56709676e37cd628"
+text_sha256 = "6d3997c82a3aeda18c3daeb437ecfede2801bb1b8e52081818b90f61c2709f38"
+line = 55
+evidence = "page-images-read"
+witness_place = "printed p. [117], PDF p. 1083, left column"
+control_place = "printed p. [116], PDF p. 994, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum."
+
+[[entries]]
+mass = "prayers-storms"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "b54eb562e42fbb8b5d4070ce457347bc92655b6845246cf4fe5ec9aa99516f9a"
+text_sha256 = "91c2340c9f55baa8c31962c47551ddfadca3c877bf035de8dc9ee1790ff630ee"
+line = 56
+evidence = "page-images-read"
+witness_place = "printed p. [117], PDF p. 1083, left column"
+control_place = "printed p. [116], PDF p. 994, left column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum."
+variants = [{ inherited = "aerearum", witness = "aeriarum" }]
+note = "Bonn prints «aëriárum», a spelling of the same word; Tours and the 1962 book print «aereárum»."
+
+[[entries]]
+mass = "prayers-storms"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "1feed25b00e7bc91d0e2c96df1e6f5e9d0cb008122440997446da38335b271d6"
+text_sha256 = "46013f50418c6260ccc30b6e86fec200cacc676e51f76eec319b10f6c567e7ac"
+line = 57
+evidence = "page-images-read"
+witness_place = "printed p. [117], PDF p. 1083, left column"
+control_place = "printed p. [116], PDF p. 994, left column, continuing in the right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum\nnostrum."
+
+[[entries]]
+mass = "prayers-storms"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "6b7f68cdc457f57afe30d719ecc781f695da118fb67ac272e2752c1c9f896b8d"
+text_sha256 = "bb455de97c05bed35e35ab6f524a9252e9f3fd90dd977384799a952092d40604"
+line = 58
+evidence = "page-images-read"
+witness_place = "printed p. [117], PDF p. 1083, left column"
+control_place = "printed p. [116], PDF p. 994, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-animal-plague"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "531a39b565ed8dd11eb2239b86c3a56c2017632bf1f11154b045dcc1eaf37e2e"
+text_sha256 = "c25d4dbc4f3a9a5050e8d5eb8c29ab8965bac09c963cc670633a1df0e08ed667"
+line = 59
+evidence = "page-images-read"
+witness_place = "printed p. [117], PDF p. 1083, left column, continuing in the right column"
+control_place = "printed p. [116], PDF p. 994, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum."
+
+[[entries]]
+mass = "prayers-animal-plague"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "4b7fd2e2ea8171b0959f986f836b7d53cb13d015e5b277c40d4fe9cdcef45e04"
+text_sha256 = "01f45ef11b2c58d4a8b179a7d55f928e3be033a18ee25e72c7033aa07ea64905"
+line = 60
+evidence = "page-images-read"
+witness_place = "printed p. [117], PDF p. 1083, right column"
+control_place = "printed p. [116], PDF p. 994, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-animal-plague"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "16d47c009d467b6c2c942dc080a9693da3f10b30253a29e80541e1a35071ee1a"
+text_sha256 = "c75b752bb40a0ab94af1303df32a6c55dc8a074a37103b5362f99782d8494cf8"
+line = 61
+evidence = "page-images-read"
+witness_place = "printed p. [117], PDF p. 1083, right column"
+control_place = "printed p. [116], PDF p. 994, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum."
+
+[[entries]]
+mass = "prayers-any-tribulation"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "46ba948ee592716defc8542015adc80c8b8acdb50ed4f2c2a3dd5ab4cf02430c"
+text_sha256 = "f119736638873a87f87d3b486909f54089dfb8028452a3e13b0b353780a3548e"
+line = 62
+evidence = "page-images-read"
+witness_place = "printed p. [115], PDF p. 1081, left column"
+control_place = "printed p. [114], PDF p. 992, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum."
+
+[[entries]]
+mass = "prayers-any-tribulation"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "0a84f4d23bd9f88b9b71024095b12fe9f1fec4c9f62f4502fcfeae6ee808c577"
+text_sha256 = "d091f953250f75ac69646c91196a8d9ad7d604decb5fd8f12dd61dffdb8ba857"
+line = 63
+evidence = "page-images-read"
+witness_place = "printed p. [115], PDF p. 1081, right column"
+control_place = "printed p. [114], PDF p. 992, right column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-compunction"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "f16ffa1882a2f07bb40793c4e3cb7975a60180614d386c359b1c5244f37c59cb"
+text_sha256 = "5ab566164f6f932db40d470bdc562b4b745b4d14bbaa3172e19655a23c4633fa"
+line = 64
+evidence = "page-images-read"
+witness_place = "printed p. [118], PDF p. 1084, left column"
+control_place = "printed p. [117], PDF p. 995, left column, continuing in the right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum."
+
+[[entries]]
+mass = "prayers-compunction"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "673d0fdbf41d39f37052c9ec9520555f3425f5e5a050b927ca7e17d3a2e9bbf9"
+text_sha256 = "51c862429af046741f55403664cb72db2d319c19ef2712f46ac4d41f4d1afbe2"
+line = 65
+evidence = "page-images-read"
+witness_place = "printed p. [118], PDF p. 1084, left column"
+control_place = "printed p. [117], PDF p. 995, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-compunction"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "68f72be2f1749af482c254663903bdfd4c70422d06206a6d85513aba01c2f82a"
+text_sha256 = "62cabfe6e2fecbbb4804a11a605f88d3f29281ec00b853e28c85383d403730c9"
+line = 66
+evidence = "page-images-read"
+witness_place = "printed p. [118], PDF p. 1084, left column, continuing in the right column"
+control_place = "printed p. [117], PDF p. 995, right column"
+conclusion = "Per Dóminum . . . in unitáte ejusdem."
+inherited_conclusion = "Per Dominum\nnostrum Jesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate\nejusdem."
+
+[[entries]]
+mass = "prayers-remission-sins"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "bbd825755aa22cb5027fd26c8f2a411bf66ff6c86b6cfcd5ddd9ebb2d56c61d5"
+text_sha256 = "7a9731387b8c9f70be1ddbf9b6cc15259586098d569ed5f698f70f01558761ad"
+line = 67
+evidence = "page-images-read"
+witness_place = "printed p. [118], PDF p. 1084, right column"
+control_place = "printed p. [117], PDF p. 995, right column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum nostrum."
+
+[[entries]]
+mass = "prayers-remission-sins"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2427b6601faf2738d81e8a197f4b95b481b86ddac48ce17bc4fe0fbff9d704b2"
+text_sha256 = "17c54951d2e284b0a223ebfe1b00b1b8d9c594946bbfac04e8322c7b97d56197"
+line = 68
+evidence = "page-images-read"
+witness_place = "printed p. [118], PDF p. 1084, right column"
+control_place = "printed p. [118], PDF p. 996, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-remission-sins"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "3c7cce4399ee6717e82ab003aee71a8c0fe8d999ac2b0d34f34f13b3c4413286"
+text_sha256 = "3261e18baf0f42bdd0257de66c97acda41b591808caafd02ef518bff3dac58db"
+line = 69
+evidence = "page-images-read"
+witness_place = "printed p. [118], PDF p. 1084, right column"
+control_place = "printed p. [118], PDF p. 996, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum\nnostrum."
+corrections = [{ printed = "te donánte, servántur", read = "te donánte, servéntur", basis = "control-page-image" }]
+
+[[entries]]
+mass = "prayers-tempted"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "33bc237c820e97fb0ab469101b03acf101c1c9e0c246eda222753088b8d5c696"
+text_sha256 = "f9fb162602e83dd33553b07a8b529721e3c500331021d265d567a6c768ae3903"
+line = 70
+evidence = "page-images-read"
+witness_place = "printed p. [119], PDF p. 1085, left column"
+control_place = "printed p. [118], PDF p. 996, right column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum\nnostrum Jesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate."
+
+[[entries]]
+mass = "prayers-tempted"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "edee64698fc4d6135592f27400d8a1ff1f07ba9ae3b86b0987eda8875dda5176"
+text_sha256 = "82127e04b7102b7e62dcc292b52bb241393637f4fb274325fd0dad0e7cf41565"
+line = 71
+evidence = "page-images-read"
+witness_place = "printed p. [119], PDF p. 1085, left column, continuing in the right column"
+control_place = "printed p. [118], PDF p. 996, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum Jesum\nChristum, Filium tuum: Qui tecum vivit et regnat in unitate."
+
+[[entries]]
+mass = "prayers-tempted"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "5a133caa323db3ba27f5dfe278688a1ced3a6d652ea8b1adaa622354f7bdafa0"
+text_sha256 = "8cef0ae11910fadc84fe46f755aac0ee2bb97c2748ad4af3608c847110e075c8"
+line = 72
+evidence = "page-images-read"
+witness_place = "printed p. [119], PDF p. 1085, right column"
+control_place = "printed p. [118], PDF p. 996, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum Jesum Christum,\nFilium tuum: Qui tecum vivit et regnat in unitate."
+
+[[entries]]
+mass = "prayers-evil-thoughts"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "6cc5329648107f2a5a288d9d9411fc2f1e9dc2c4b99bee7fee9a97b43487922b"
+text_sha256 = "3c16358bafc2034d62ab2014131d84fcc8212dde333196f616571065a5a78d11"
+line = 73
+evidence = "page-images-read"
+witness_place = "printed p. [119], PDF p. 1085, right column"
+control_place = "printed p. [119], PDF p. 997, left column"
+conclusion = "Per Dóminum . . . in unitáte ejúsdem Spíritus Sancti."
+inherited_conclusion = "Per Dominum nostrum Jesum Christum, Filium tuum:\nQui tecum vivit et regnat in unitate ejusdem."
+
+[[entries]]
+mass = "prayers-evil-thoughts"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "7639d9cb558690871ea2efd764305c29020c3c50c1139ef9e627b8bdfe225174"
+text_sha256 = "6855a7172cb0936f2219f35824c01a0055ee7d1391c11d576011af4faa14ce22"
+line = 74
+evidence = "page-images-read"
+witness_place = "printed p. [119], PDF p. 1085, right column"
+control_place = "printed p. [119], PDF p. 997, left column"
+conclusion = "Per Dóminum . . . in unitáte ejúsdem Spíritus Sancti."
+inherited_conclusion = "Per Dominum nostrum Jesum Christum,\nFilium tuum: Qui tecum vivit et regnat in unitate ejusdem."
+
+[[entries]]
+mass = "prayers-evil-thoughts"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "b9bf6131d80fb05554ca296d2c3c4680a3966a759a796f6b675128fedfdc8ff6"
+text_sha256 = "bdcf97360341a5b9ec571761d949a926528629efb0588bdb2e088c5d0fc87b43"
+line = 75
+evidence = "page-images-read"
+witness_place = "printed p. [119], PDF p. 1085, right column, continuing on PDF p. 1086"
+control_place = "printed p. [119], PDF p. 997, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-continence"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "55a83e315ea86432dead07ddad066b7e79199346d98675a827428475dc1ec8e2"
+text_sha256 = "38fdcee6940820960dfb11163db694beaacf667ace10c658584ded2888adb198"
+line = 76
+evidence = "page-images-read"
+witness_place = "printed p. [120], PDF p. 1086, left column"
+control_place = "printed p. [119], PDF p. 997, left column, continuing in the right column"
+conclusion = "Per Dóminum . . . in unitáte ejúsdem Spíritus Sancti."
+inherited_conclusion = "Per Dominum nostrum Jesum\nChristum, Filium tuum: Qui tecum vivit et regnat in unitate ejusdem."
+
+[[entries]]
+mass = "prayers-continence"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "041d0b51ca3e22b0ba6ea5d2b6152441cb9061201cbaa0fdf86a9940fb28bc28"
+text_sha256 = "6e894487af52c2c7e13a32a0ccf430f27425dc6497902270b3efd9ee91985dd7"
+line = 77
+evidence = "page-images-read"
+witness_place = "printed p. [120], PDF p. 1086, left column"
+control_place = "printed p. [119], PDF p. 997, right column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-continence"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "1b6581c0bbb14c84d30e3ad76bdbc9a37813fde3cf541642267e41b037fb50fa"
+text_sha256 = "5595b51b987f9b7fbd59d01a1ee3a2a487f85fe0ce147c8e32deede6ad526c7b"
+line = 78
+evidence = "page-images-read"
+witness_place = "printed p. [120], PDF p. 1086, left column"
+control_place = "printed p. [119], PDF p. 997, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum\nnostrum Jesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate."
+
+[[entries]]
+mass = "prayers-humility"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "9b71f325fb32aedad1716b4f2400fa34a921d1c8482260e0b8eb7b7910220e74"
+text_sha256 = "8b50b73185d94386c4fd297e1e63272b3642e437681a5dd140cea45f74445174"
+line = 79
+evidence = "page-images-read"
+witness_place = "printed p. [120], PDF p. 1086, left column, continuing in the right column"
+control_place = "printed p. [119], PDF p. 997, right column"
+conclusion = "Per eúndem Dóminum nostrum."
+inherited_conclusion = "Per eundem Dominum."
+
+[[entries]]
+mass = "prayers-humility"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "011c188a85d75f9e3f4fff6f8d384c7a59504452ddb79258d91437f2ff379cf2"
+text_sha256 = "1c487addda8b58f8369f66c9e633e3d69f0085a5d00e7ff25fef3e26a792e2d9"
+line = 80
+evidence = "page-images-read"
+witness_place = "printed p. [120], PDF p. 1086, right column"
+control_place = "printed p. [119], PDF p. 997, right column, continuing on PDF p. 998"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum."
+
+[[entries]]
+mass = "prayers-humility"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "0eb4cca4e1f05646c9a46690d20eb8a4732a8b4f68e0c67dbe749c0d86779b54"
+text_sha256 = "548fc4749cdf197db230e6e5e0a9d7507a867f4748cf45b5f964f3ff61aadc78"
+line = 81
+evidence = "page-images-read"
+witness_place = "printed p. [120], PDF p. 1086, right column"
+control_place = "printed p. [120], PDF p. 998, left column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-patience"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "09cec10c6c7818a5306449ab42f74f781cb9b64aba5ef3c97c224b6d1d8ba9c0"
+text_sha256 = "2091e9504b86ac2eca387402c2617fc178dc1b32e9ff2e3c88059817d5592d02"
+line = 82
+evidence = "page-images-read"
+witness_place = "printed p. [120], PDF p. 1086, right column"
+control_place = "printed p. [120], PDF p. 998, left column"
+conclusion = "Per eúndem Dóminum nostrum."
+inherited_conclusion = "Per eundem Dominum\nnostrum."
+
+[[entries]]
+mass = "prayers-patience"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "e3688c4cce845aaef05bda9a65051aa0c12f70593a6c2ec1e111d95bb2323a75"
+text_sha256 = "68f368fba6769436a48e5fef745e6c5c55a76f3ad542ca103743e7a5dcc9b111"
+line = 83
+evidence = "page-images-read"
+witness_place = "printed p. [121], PDF p. 1087, left column"
+control_place = "printed p. [120], PDF p. 998, left column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum nostrum Jesum Christum, Filium tuum: Qui tecum vivit et regnat in\nunitate."
+
+[[entries]]
+mass = "prayers-patience"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d70263d0fd63157eacb0dbc52f042177eed2f625936a834466f925363328ce33"
+text_sha256 = "4375d636fba0bd9174ec1ffec8040284f87df9d3f41248f61f9103126573542e"
+line = 84
+evidence = "page-images-read"
+witness_place = "printed p. [121], PDF p. 1087, left column"
+control_place = "printed p. [120], PDF p. 998, left column, continuing in the right column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-charity"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "917de95c5f43998fb13a807cb93f099c4a95fc39968ff16b511b72a41d21ccfe"
+text_sha256 = "f93d39e6f1b51243f0b459d9cdfff8df9cfec1e6b920c4819449fa8345cb86d4"
+line = 85
+evidence = "page-images-read"
+witness_place = "printed p. [121], PDF p. 1087, left column"
+control_place = "printed p. [120], PDF p. 998, right column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum nostrum."
+corrections = [{ printed = "tuæ cantátis", read = "tuæ caritátis", basis = "control-page-image" }, { printed = "tentatióne imitári", read = "tentatióne mutári", basis = "control-page-image" }]
+
+[[entries]]
+mass = "prayers-charity"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "1403c56d21f09abda065b6a4a6c32e098d5ea38d0a00cd811fa2f2d6f287f536"
+text_sha256 = "2cd5907c627c53e6da2bda23b3774bea1802f93779fdda0dbee2fcefa2304932"
+line = 86
+evidence = "page-images-read"
+witness_place = "printed p. [121], PDF p. 1087, left column"
+control_place = "printed p. [120], PDF p. 998, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per\nDominum."
+corrections = [{ printed = "ut cantátis", read = "ut caritátis", basis = "control-page-image" }]
+
+[[entries]]
+mass = "prayers-charity"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "7627aef3efaf27254472988e46bacd5a386e96368ca6df99471a3eb1b722dad0"
+text_sha256 = "7ae663693c7b4ce12e1f8c6c50c7929f6b0d0a58072fde04838b3178803c7d59"
+line = 87
+evidence = "page-images-read"
+witness_place = "printed p. [121], PDF p. 1087, left column, continuing in the right column"
+control_place = "printed p. [120], PDF p. 998, right column"
+conclusion = "Per Dóminum . . . in unitáte ejusdem Spíritus Sancti."
+inherited_conclusion = "Per Dominum nostrum Jesum\nChristum, Filium tuum: Qui tecum vivit et regnat in unitate ejusdem Spiritus\nSancti."
+corrections = [{ printed = "perféctæ cantátis", read = "perféctæ caritátis", basis = "control-page-image" }]
+
+[[entries]]
+mass = "prayers-friends"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "873485189cec7d4ecbd7519ce92a9b07dcc8862a2ad5cd937d8d6a922b478500"
+text_sha256 = "2ee3b4f8bac0befeeb308d2a091b679a5fbf5509047c976e9757fc8f0546460c"
+line = 88
+evidence = "page-images-read"
+witness_place = "printed p. [121], PDF p. 1087, right column"
+control_place = "printed p. [120], PDF p. 998, right column, continuing on PDF p. 999"
+conclusion = "Per Dóminum . . . in unitáte ejúsdem Spíritus Sancti."
+inherited_conclusion = "Per Dominum nostrum Jesum\nChristum, Filium tuum: Qui tecum vivit et regnat in unitate ejusdem."
+corrections = [{ printed = "qui cantátis", read = "qui caritátis", basis = "control-page-image" }]
+
+[[entries]]
+mass = "prayers-friends"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c27e16b06640974b1e325be3b30094948f9bdc09677ae074a4560544d9b682c9"
+text_sha256 = "df4b573679753d6da7e31918c7c751b00e8bd9758a1d3b037fcc85c9b516c63f"
+line = 89
+evidence = "page-images-read"
+witness_place = "printed p. [121], PDF p. 1087, right column"
+control_place = "printed p. [121], PDF p. 999, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-friends"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "51b3c49cc27bb222832a85c8c4f72d5b2c9e5c41a391e77818e3e189e0fca28a"
+text_sha256 = "b0faf0391877e4b8ffdd218c3c94f963d4b31d6cdd78be1347b9c862d0614362"
+line = 90
+evidence = "page-images-read"
+witness_place = "printed p. [121], PDF p. 1087, right column"
+control_place = "printed p. [121], PDF p. 999, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-enemies"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d9e5b18b4b4eecebad1f3dbc2752d0e77e96d69a2f0dc59aaa73b822e50a85fd"
+text_sha256 = "6d0bd90164f78d51ef01cb3fb78babcce008e5ce417051ef748cba5e73d0c7ed"
+line = 91
+evidence = "page-images-read"
+witness_place = "printed p. [121], PDF p. 1087, right column, continuing on PDF p. 1088"
+control_place = "printed p. [121], PDF p. 999, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-enemies"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "685a4e2f87b4da9c27b536dac45980017b73b06925b1c1bfa87c448dec7a2032"
+text_sha256 = "92b99b420cc437f89010dc9413cdffd6d19eb9f21ee7fc38fc96c8ad87670faa"
+line = 92
+evidence = "page-images-read"
+witness_place = "printed p. [122], PDF p. 1088, left column"
+control_place = "printed p. [121], PDF p. 999, left column, continuing in the right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum."
+
+[[entries]]
+mass = "prayers-enemies"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "44bc1393984a03a335d739559433f7ad9aaa791ffd3b18f53532893f32752518"
+text_sha256 = "0b317b2af548952cb9b27147ce93c1cac5a07afa43ea5c1f63b9aab175d4bb3f"
+line = 93
+evidence = "page-images-read"
+witness_place = "printed p. [122], PDF p. 1088, left column"
+control_place = "printed p. [121], PDF p. 999, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-captive"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "528ad468ff81f75430642eea38d2fe3874a6b9c641a2a11a280b96e05276ab09"
+text_sha256 = "b6a75293c9aed994ff9e4e3e5f561ecfe1814a229a49040313df59fdcf94d541"
+line = 94
+evidence = "page-images-read"
+witness_place = "printed p. [122], PDF p. 1088, left column"
+control_place = "printed p. [121], PDF p. 999, right column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum."
+corrections = [{ printed = "absólve; cumque", read = "absólve; eúmque", basis = "control-page-image" }]
+
+[[entries]]
+mass = "prayers-captive"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "3843e6600181d6c42bddb58bd4184887fa9505fddffc9d271df18a97ca227d09"
+text_sha256 = "bf0b26ffa94ba85a84a9b5dd2faadd9f27bf550effb17d4c4444ec77c5e76dbf"
+line = 95
+evidence = "page-images-read"
+witness_place = "printed p. [122], PDF p. 1088, left column"
+control_place = "printed p. [121], PDF p. 999, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per\nDominum nostrum."
+
+[[entries]]
+mass = "prayers-captive"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c97bb1e2dc9188ae98e740d31ef7c5c1f426e8cda5d3ce46331213ac5e5a05b7"
+text_sha256 = "dc30feefa8b5624a7bef47e49954fd2979cde1dccc157d8a226afbb2da7e5d63"
+line = 96
+evidence = "page-images-read"
+witness_place = "printed p. [122], PDF p. 1088, right column"
+control_place = "printed p. [121], PDF p. 999, right column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum\nnostrum Jesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate."
+
+[[entries]]
+mass = "prayers-seafarers"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "9ce5827a640a96ecb84c2afaf9ab2769020eb580779258c3420c0a23a495c74f"
+text_sha256 = "580955941360de3625856e685e5d71a7d0ce3e88714651d77e6d14fcb247d664"
+line = 97
+evidence = "page-images-read"
+witness_place = "printed p. [122], PDF p. 1088, right column"
+control_place = "printed p. [121], PDF p. 999, right column, continuing on PDF p. 1000"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-seafarers"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "e09a80e882dff2a9e4afc6972ed8f482a50e2ed7f03702e3a99f5586ece91322"
+text_sha256 = "197a9a54a838cf20302f0060168769d6cda819a35703c3e91343310f8c9e4a3c"
+line = 98
+evidence = "page-images-read"
+witness_place = "printed p. [122], PDF p. 1088, right column"
+control_place = "printed p. [122], PDF p. 1000, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-seafarers"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "45e38d99585ff30640ea13c20ed85e7441c01807eaf160882970bbbb1ae32d4b"
+text_sha256 = "cc1a3173f180fae41b169e257cffb10b3654adaaa04b48dd025d71c93873b255"
+line = 99
+evidence = "page-images-read"
+witness_place = "printed p. [122], PDF p. 1088, right column"
+control_place = "printed p. [122], PDF p. 1000, left column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-living"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "80411dd09e82b991f69fcc5db86f3aba5921dd76f3ecadadc9f024d564920898"
+text_sha256 = "da51729b60e72dc9196d0cb33fd2df44870419320290ecb09ca2594454bfaab2"
+line = 100
+evidence = "page-images-read"
+witness_place = "printed p. [123], PDF p. 1089, left column"
+control_place = "printed p. [122], PDF p. 1000, left column, continuing in the right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-living"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "ce6f3634e3d532639426622848c58a799f59775e010e133ee53335eb594405f3"
+text_sha256 = "24080b2e567e9e9dee33873cefaa6417576b94c0b31d3934b4ef19e62cb503a0"
+line = 101
+evidence = "page-images-read"
+witness_place = "printed p. [123], PDF p. 1089, left column"
+control_place = "printed p. [122], PDF p. 1000, right column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-living-dead"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "b9fff68b04419a4476136d8c1c87c384730f437ed65110ff84b6537d7e6d038f"
+text_sha256 = "683a7e240f771635339195e697ad47df1372883f995c6ea0ab24e6118dc716e4"
+line = 102
+evidence = "page-images-read"
+witness_place = "printed p. [123], PDF p. 1089, left column, continuing in the right column"
+control_place = "printed p. [122], PDF p. 1000, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "prayers-living-dead"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "17974c51e17ccb693d242e726ebcf53bc75354ff259e9e7ee90b5dce3093c6f3"
+text_sha256 = "59e71172ade6c23291fc0c62997ad862f143fb444025f4f0e578866d496dfdbf"
+line = 103
+evidence = "page-images-read"
+witness_place = "printed p. [123], PDF p. 1089, right column"
+control_place = "printed p. [122], PDF p. 1000, right column, continuing on PDF p. 1001"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+corrections = [{ printed = "commendátas", read = "commendátos", basis = "control-page-image" }]
+
+[[entries]]
+mass = "prayers-living-dead"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "34e64836c73f2f7d959e902562ebe7e730a2f7e23c9b144b20c283ea5df0244a"
+text_sha256 = "295ea9a5ad5ab8e532922ad1a74b7877d468a702c6da2f785c52efe661b92ad9"
+line = 104
+evidence = "page-images-read"
+witness_place = "printed p. [123], PDF p. 1089, right column"
+control_place = "printed p. [123], PDF p. 1001, left column, continuing in the right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum."

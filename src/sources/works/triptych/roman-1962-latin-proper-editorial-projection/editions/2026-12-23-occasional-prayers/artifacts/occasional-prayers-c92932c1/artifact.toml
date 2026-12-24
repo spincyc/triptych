@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers-c92932c1"
+edition_id = "edition.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers"
+artifact_type = "editorial-projection"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "project-created"
+rights_basis = "The words of these texts stand in the registered public-domain printings named in projected_from, except where the Latin provenance ledger names a difference (17 U.S.C. 103(b)). Triptych releases its editorial transcription under CC BY 4.0."
+rights_jurisdiction = "United States"
+retrieved = "2026-12-23"
+sha256 = "c92932c1f6b61476c1d85511e5596061ce64a4682b4f37d944c6515f03b41add"
+byte_size = 28398
+path = "src/sources/works/triptych/roman-1962-latin-proper-editorial-projection/editions/2026-12-23-occasional-prayers/artifacts/occasional-prayers-c92932c1/latin.txt"
+encoding = "utf-8"
+indexable = true
+projected_from = ["artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a", "artifact.catholic-church.pontificale-romanum.latin-leo-xiii-1895.documenta-catholica-pdf", "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"]
+provenance = "127 texts read in full on the page images of the 1962 facsimile. They were also read on the page images of Tours 1922, or in the electronic setting of the Pontifical of 1895, as the Latin provenance ledger names for each."
+transformation = "join printed line wraps; remove stress accents; expand printed ae/oe ligatures to ae/oe; normalise consonantal i to the calendar's j orthography; carry the target's conclusion at its printed length. Texts are divided by one empty line."

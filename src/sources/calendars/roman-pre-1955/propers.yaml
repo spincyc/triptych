@@ -1630,6 +1630,18 @@ recension_coverage:
     witnesses:
     - edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920
     - edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam
+  - id: attested-occasional-prayers
+    domains: [propers]
+    grade: page-image-collated
+    record: src/sources/inventories/roman-pre-1955-proper-target-attestations-occasional-prayers-v1.toml
+    basis: >-
+      An independent reader read each of the 104 inherited prayers in full on the page
+      images of both printings, from typed texts with six altered words, and reported five
+      of the six. The collating agent read them on the images of both printings and
+      compared them by script with the typeset text of Bonn.
+    witnesses:
+    - edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920
+    - edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam
   - id: bonn-holy-week-scripture
     domains: [propers]
     grade: page-image-collated
@@ -9590,3 +9602,278 @@ sections:
       basis: >-
         Bonn (PDF 1070-1072) and Tours 1922 (PDF 983) print the prayers for a sick person
         near death in the singular only.
+  occasional-prayers:
+    kind: occasional-prayers
+    label: Orationes diversae
+    masses:
+    - key: prayers-bishop-consecration-several
+      name: "In consecratione Episcopi: si plures Episcopi sint consecrati"
+      registry: 1962-M-prayers-bishop-consecration-several
+      kind: occasional-prayers
+      departure: absent
+      basis: >-
+        Bonn PDF 1048-1049 and Tours 1922 PDF 959-960 print the Hanc igitur for one new
+        bishop only.
+
+    - key: prayers-bishop-consecration-easter-pentecost
+      name: "In consecratione Episcopi: in solemnitate et per octavam Paschatis vel Pentecostes"
+      registry: 1962-M-prayers-bishop-consecration-easter-pentecost
+      kind: occasional-prayers
+      departure: absent
+      basis: >-
+        Bonn PDF 1048-1049 and Tours 1922 PDF 959-960 do not print a form for Easter and
+        Pentecost.
+
+    - key: prayers-bishop-consecration-easter-pentecost-several
+      name: "In consecratione Episcopi: in solemnitate et per octavam Paschatis vel Pentecostes, si plures Episcopi sint consecrati"
+      registry: 1962-M-prayers-bishop-consecration-easter-pentecost-several
+      kind: occasional-prayers
+      departure: absent
+      basis: >-
+        Bonn PDF 1048-1049 and Tours 1922 PDF 959-960 do not print a form for Easter and
+        Pentecost.
+
+    - key: prayers-ordination
+      name: In Collatione sacrorum Ordinum
+      departure: renamed
+      basis: >-
+        Bonn PDF 1050 and Tours 1922 PDF 961 print this title.
+
+    - key: prayers-abbot-blessing
+      name: In benedictione Abbatis
+      registry: 1962-M-prayers-abbot-blessing
+      kind: occasional-prayers
+      departure: absent
+      basis: >-
+        Neither Bonn nor Tours 1922 prints these prayers in the missal; they stood in the
+        Pontifical (edition of 1895, PDF p. 161-173).
+
+    - key: prayers-abbess-blessing
+      name: In benedictione Abbatissae
+      registry: 1962-M-prayers-abbess-blessing
+      kind: occasional-prayers
+      departure: absent
+      basis: >-
+        Neither Bonn nor Tours 1922 prints these prayers in the missal; they stood in the
+        Pontifical (edition of 1895, PDF p. 181-188).
+
+    - key: prayers-virgins-blessing
+      name: "In benedictione et consecratione Virginum: pro pluribus Virginibus"
+      registry: 1962-M-prayers-virgins-blessing
+      kind: occasional-prayers
+      departure: absent
+      basis: >-
+        Neither Bonn nor Tours 1922 prints these prayers in the missal; they stood in the
+        Pontifical (edition of 1895, PDF p. 191-204).
+
+    - key: prayers-virgin-blessing
+      name: "In benedictione et consecratione Virginum: pro una Virgine"
+      registry: 1962-M-prayers-virgin-blessing
+      kind: occasional-prayers
+      departure: absent
+      basis: >-
+        Neither Bonn nor Tours 1922 prints these prayers in the missal; they stood in the
+        Pontifical (edition of 1895, PDF p. 181-204).
+
+    - key: prayers-cemetery-blessing
+      name: In benedictione coemeterii
+      registry: 1962-M-prayers-cemetery-blessing
+      kind: occasional-prayers
+      departure: absent
+      basis: >-
+        Neither Bonn nor Tours 1922 prints these prayers in the missal; they stood in the
+        Pontifical (edition of 1895, PDF p. 392).
+
+    - key: prayers-reconciliation
+      name: In reconciliatione ecclesiae vel coemeterii
+      registry: 1962-M-prayers-reconciliation
+      kind: occasional-prayers
+      departure: absent
+      basis: >-
+        Neither Bonn nor Tours 1922 prints these prayers in the missal; they stood in the
+        Pontifical (edition of 1895, PDF p. 399).
+
+    - key: prayers-saints-intercession-other
+      name: Alia Oratio ut supra
+      departure: renamed
+      basis: >-
+        Bonn PDF 1076 and Tours 1922 PDF 988 print this title.
+
+    - key: prayers-saints-intercession-our-lady
+      name: "Alia Oratio ut supra: si Missa aut Commemoratio fuerint de sancta Maria"
+      departure: renamed
+      basis: >-
+        Bonn PDF 1077 and Tours 1922 PDF 988 print this title.
+
+    - key: prayers-church-freedom
+      name: Contra persecutores Ecclesiae
+      departure: renamed
+      basis: >-
+        Bonn PDF 1080 and Tours 1922 PDF 991 print this title. The 1962 book prints the
+        same prayers for the freedom of the Church.
+
+    - key: prayers-prelates
+      name: "Pro Praelatis, et congregationibus eis commissis"
+      departure: renamed
+      basis: >-
+        Bonn PDF 1079 and Tours 1922 PDF 990 print this title.
+
+    - key: prayers-bishop
+      name: Pro Episcopo
+      registry: 1962-M-prayers-bishop
+      kind: occasional-prayers
+      departure: absent
+      basis: >-
+        Bonn PDF 1076-1089 and Tours 1922 PDF 987-1001 print no such set among the
+        Orationes diversae. The same prayers stand in votive-bishop-anniversary.
+
+    - key: prayers-rulers
+      name: Pro res publicas moderantibus
+      registry: 1962-M-prayers-rulers
+      kind: occasional-prayers
+      departure: absent
+      basis: >-
+        Bonn PDF 1076-1089 and Tours 1922 PDF 987-1001 print prayers for the emperor
+        (prayers-emperor) and for a king (prayers-king) only.
+
+    - key: prayers-emperor
+      name: Pro Imperatore
+      registry: 1920-M-prayers-emperor
+      kind: occasional-prayers
+      departure: added
+      basis: >-
+        Bonn PDF 1078-1079 (no. 5) and Tours 1922 print these prayers for the Emperor. The
+        1962 edition does not have them.
+      notes: >-
+        No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Deus, regnorum omnium, et christiani maxime"
+        source: composed
+        notes: >-
+          Bonn, printed p. [112], PDF p. 1078. If he is not crowned, the priest says
+          electo imperatori.
+        text: |
+          Deus, regnorum omnium, et christiani maxime protector imperii: da servo tuo
+          imperatori nostro N. triumphum virtutis tuae scienter excolere; ut, qui tua
+          institutione est princeps, tuo sit semper munere potens. Per Dominum nostrum.
+      - name: Secret
+        incipit: "Suscipe, Domine, preces et hostias Ecclesiae"
+        source: composed
+        notes: >-
+          Bonn, printed p. [112], PDF p. 1078.
+        text: |
+          Suscipe, Domine, preces et hostias Ecclesiae tuae, pro salute famuli tui
+          supplicantis: et in protectione fidelium populorum antiqua brachii tui operare
+          miracula; ut, superatis pacis inimicis, secura tibi serviat christiana
+          libertas. Per Dominum.
+      - name: Postcommunion
+        incipit: "Deus, qui ad praedicandum aeterni Regis"
+        source: composed
+        notes: >-
+          Bonn, printed p. [112], PDF p. 1078.
+        text: |
+          Deus, qui ad praedicandum aeterni Regis Evangelium, Romanum imperium
+          praeparasti: praetende famulo tuo imperatori nostro N. arma caelestia; ut pax
+          ecclesiarum nulla turbetur tempestate bellorum. Per Dominum.
+
+    - key: prayers-family
+      name: Pro congregatione et familia
+      departure: renamed
+      basis: >-
+        Bonn PDF 1079 and Tours 1922 PDF 991 print this title.
+
+    - key: prayers-concord
+      name: Pro concordia in congregatione servanda
+      departure: renamed
+      basis: >-
+        Bonn PDF 1080 and Tours 1922 PDF 991 print this title.
+
+    - key: prayers-defense-from-enemies
+      name: Contra persecutores et male agentes
+      departure: renamed
+      basis: >-
+        Bonn PDF 1080 and Tours 1922 PDF 992 print this title.
+
+    - key: prayers-animal-plague
+      name: Pro peste animalium
+      departure: renamed
+      basis: >-
+        Bonn PDF 1083 and Tours 1922 PDF 994 print this title.
+
+    - key: prayers-any-tribulation
+      name: Pro quacumque tribulatione
+      departure: renamed
+      basis: >-
+        Bonn PDF 1081 and Tours 1922 PDF 992 print this title.
+
+    - key: prayers-compunction
+      name: Pro petitione lacrimarum
+      departure: renamed
+      basis: >-
+        Bonn PDF 1084 and Tours 1922 PDF 995 print this title.
+
+    - key: prayers-public-penitents
+      name: Pro publice paenitentibus
+      registry: 1920-M-prayers-public-penitents
+      kind: occasional-prayers
+      departure: added
+      basis: >-
+        Bonn PDF 1084-1085 (no. 23) and Tours 1922 print these prayers for those who do
+        public penance. The 1962 edition does not have them.
+      notes: >-
+        No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Omnipotens sempiterne Deus, confitentibus tibi famulis"
+        source: composed
+        notes: >-
+          Bonn, printed p. [118], PDF p. 1084.
+        text: |
+          Omnipotens sempiterne Deus, confitentibus tibi famulis tuis pro tua pietate
+          relaxa peccata: ut non amplius eis noceat conscientiae reatus ad poenam, quam
+          indulgentia tuae propitiationis prosit ad veniam. Per Dominum.
+      - name: Secret
+        incipit: "Praesta, quaesumus, omnipotens et misericors Deus"
+        source: composed
+        notes: >-
+          Bonn, printed p. [119], PDF p. 1085.
+        text: |
+          Praesta, quaesumus, omnipotens et misericors Deus: ut haec salutaris oblatio
+          famulos tuos et a propriis reatibus indesinenter expediat, et ab omnibus
+          tueatur adversis. Per Dominum.
+      - name: Postcommunion
+        incipit: "Omnipotens et misericors Deus, qui omnem"
+        source: composed
+        notes: >-
+          Bonn, printed p. [119], PDF p. 1085.
+        text: |
+          Omnipotens et misericors Deus, qui omnem animam paenitentem et confitentem
+          tibi magis vis emendare, quam perdere: respice super hos famulos tuos; et per
+          haec sancta sacramenta, quae sumpsimus, averte ab eis iram indignationis tuae,
+          et omnia eorum peccata dimitte. Per Dominum nostrum.
+
+    - key: prayers-captives
+      name: Pro captivis
+      registry: 1962-M-prayers-captives
+      kind: occasional-prayers
+      departure: absent
+      basis: >-
+        Bonn PDF 1088 and Tours 1922 print these prayers for one prisoner only
+        (prayers-captive).
+
+    - key: prayers-captive
+      name: "Pro constituto in carcere, vel in captivitate"
+      departure: renamed
+      basis: >-
+        Bonn PDF 1088 and Tours 1922 PDF 999 print this title.

@@ -126,6 +126,30 @@ class ChosenMassTests(unittest.TestCase):
         self.assertEqual(self.masses["roman-pre-1955"]["votive-defense-church"]["name"], "Missa contra paganos")
         self.assertEqual(self.masses["roman-pre-1955"]["votive-unity-church"]["name"], "Missa ad tollendum schisma")
 
+    def test_the_occasional_prayers_are_sets_of_prayers_and_not_masses(self):
+        slots = {"Collect", "Secret", "Hanc igitur", "Postcommunion"}
+        for name, masses in self.masses.items():
+            sets = {key: mass for key, mass in masses.items() if key.startswith("prayers-")}
+            self.assertGreater(len(sets), 35)
+            for key, mass in sets.items():
+                with self.subTest(calendar=name, mass=key):
+                    self.assertEqual(mass["ordinary_frame"]["applicability"], "none")
+                    self.assertFalse({"season", "date", "forms"} & set(mass))
+                    names = {proper["name"].split(" (")[0] for proper in mass.get("propers") or []}
+                    self.assertLessEqual(names, slots)
+
+    def test_each_calendar_has_its_own_occasional_prayers(self):
+        older, newer = self.masses["roman-pre-1955"], self.masses["roman-1962"]
+        for key in ("prayers-emperor", "prayers-public-penitents"):
+            self.assertIn(key, older)
+            self.assertNotIn(key, newer)
+        for key in ("prayers-rulers", "prayers-bishop", "prayers-captives", "prayers-abbot-blessing",
+                    "prayers-abbess-blessing", "prayers-virgins-blessing", "prayers-virgin-blessing",
+                    "prayers-cemetery-blessing", "prayers-reconciliation"):
+            self.assertIn(key, newer)
+            self.assertNotIn(key, older)
+        self.assertEqual(older["prayers-church-freedom"]["name"], "Contra persecutores Ecclesiae")
+
     def test_season_chants_of_a_votive_mass_are_offered_one_at_a_time(self):
         for name, masses in self.masses.items():
             for key, mass in masses.items():

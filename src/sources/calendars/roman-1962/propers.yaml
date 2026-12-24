@@ -3,11 +3,13 @@ schema: triptych-calendar-masses/v1
 # src/sources/inventories/missal-designators-v1.toml; do not restate it here.
 calendar: roman-1962
 series: deterministic fixed-date feast masses
-ordering: sections in christological, common, marian, requiem, sanctoral, seasonal,
-  votive order; dated masses in civil date order within their kind, seasonal masses in
+ordering: sections in christological, common, marian, occasional-prayers, requiem,
+  sanctoral, seasonal, votive order; dated masses in civil date order within their kind, seasonal masses in
   liturgical-year order, the Commons in the order the Commune Sanctorum prints
-  them, the Masses for the dead in the order of the Missae defunctorum, and the votive
-  Masses with the Nuptial Mass first and then in the order of the Missae votivae
+  them, the Masses for the dead in the order of the Missae defunctorum, the votive
+  Masses with the Nuptial Mass first and then in the order of the Missae votivae,
+  and the occasional prayers with those of the Missae votivae first and then in the
+  order of the Orationes diversae
 registry: guidance/liturgy/roman-1962-propers.md (calendar-spine filtered by kind)
 psalm_numbering: vulgate
 proper_appointment_facts:
@@ -80870,3 +80872,2059 @@ sections:
           Praesta, quaesumus, Domine: ut, terrenis affectibus expiati, ad superni
           plenitudinem sacramenti, cujus libavimus sancta, tendamus. Per Dominum nostrum
           Jesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate.
+  occasional-prayers:
+    kind: occasional-prayers
+    label: Orationes diversae
+    masses:
+    - key: prayers-bishop-consecration
+      name: In consecratione Episcopi
+      registry: 1962-M-prayers-bishop-consecration
+      notes: >-
+        In consecratione Episcopi, printed pp. [69]-[71], artifact PDF pp. 877-879, nos.
+        4711-4720, read on the page images of the CMAA facsimile. They are added to the
+        prayers of the Mass of the day under one conclusion. No day appoints these
+        prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Adesto supplicationibus nostris, omnipotens Deus: ut"
+        source: composed
+        notes: >-
+          Printed p. [69], artifact PDF p. 877, no. 4711.
+        text: |
+          Adesto supplicationibus nostris, omnipotens Deus: ut, quod humilitatis nostrae
+          gerendum est ministerio, tuae virtutis impleatur effectu. Per Dominum nostrum
+          Jesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate.
+      - name: Secret (Consecrator dicit)
+        incipit: "Suscipe, Domine, munera, quae tibi offerimus"
+        source: composed
+        notes: >-
+          Printed p. [69], artifact PDF p. 877, no. 4712.
+        text: |
+          Suscipe, Domine, munera, quae tibi offerimus pro hoc famulo tuo: ut propitius
+          in eo tua dona custodias. Per Dominum nostrum Jesum Christum, Filium tuum: Qui
+          tecum vivit et regnat in unitate.
+      - name: Secret (Consecratus dicit)
+        incipit: "Suscipe, Domine, munera, quae tibi offerimus"
+        source: composed
+        notes: >-
+          Printed p. [69], artifact PDF p. 877, no. 4713.
+        text: |
+          Suscipe, Domine, munera, quae tibi offerimus pro me famulo tuo: ut propitius
+          in me tua dona custodias. Per Dominum.
+      - name: Hanc igitur (Consecrator dicit)
+        incipit: "Hanc igitur oblationem servitutis nostrae, sed"
+        source: composed
+        notes: >-
+          Printed p. [70], artifact PDF p. 878, no. 4714.
+        text: |
+          Hanc igitur oblationem servitutis nostrae, sed et cunctae familiae tuae, quam
+          tibi offerimus etiam pro hoc famulo tuo, quem ad Episcopatus ordinem promovere
+          dignatus es, quaesumus, Domine, ut placatus accipias, et propitius in eo tua
+          dona custodias: ut, quod divino munere consecutus est, divinis effectibus
+          exsequatur: diesque nostros in tua pace disponas, atque ab aeterna damnatione
+          nos eripi, et in electorum tuorum jubeas grege numerari. Per Christum Dominum
+          nostrum. Amen.
+      - name: Hanc igitur (Consecratus dicit)
+        incipit: "Hanc igitur oblationem servitutis nostrae, sed"
+        source: composed
+        notes: >-
+          Printed p. [70], artifact PDF p. 878, no. 4716.
+        text: |
+          Hanc igitur oblationem servitutis nostrae, sed et cunctae familiae tuae, quam
+          tibi offerimus etiam pro me famulo tuo, quem ad Episcopatus ordinem promovere
+          dignatus es, quaesumus, Domine, ut placatus accipias, et propitius in me tua
+          dona custodias: ut, quod divino munere consecutus sum, divinis effectibus
+          exsequar: diesque nostros in tua pace disponas, atque ab aeterna damnatione
+          nos eripi, et in electorum tuorum jubeas grege numerari. Per Christum Dominum
+          nostrum. Amen.
+      - name: Postcommunion
+        incipit: "Plenum, quaesumus, Domine, in nobis remedium"
+        source: composed
+        notes: >-
+          Printed p. [71], artifact PDF p. 879, no. 4720.
+        text: |
+          Plenum, quaesumus, Domine, in nobis remedium tuae miserationis operare: ac
+          tales nos esse perfice propitius, et sic foveri; ut tibi in omnibus placere
+          valeamus. Per Dominum.
+    - key: prayers-bishop-consecration-several
+      name: "In consecratione Episcopi: si plures Episcopi sint consecrati"
+      registry: 1962-M-prayers-bishop-consecration-several
+      notes: >-
+        In consecratione Episcopi: si plures Episcopi sint consecrati, printed p. [70],
+        artifact PDF p. 878, no. 4715, read on the page images of the CMAA facsimile. The
+        Hanc igitur of the consecrating bishop is changed when several bishops are
+        consecrated. No day appoints these prayers; the reader chooses them.
+      takes_from:
+        mass: prayers-bishop-consecration
+        citation: "printed p. [70], artifact PDF p. 878, no. 4715"
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Hanc igitur (Consecrator dicit)
+        incipit: "Hanc igitur oblationem servitutis nostrae, sed"
+        source: composed
+        notes: >-
+          Printed p. [70], artifact PDF p. 878, no. 4715.
+        text: |
+          Hanc igitur oblationem servitutis nostrae, sed et cunctae familiae tuae, quam
+          tibi offerimus etiam pro his famulis tuis, quos ad Episcopatus ordinem
+          promovere dignatus es, quaesumus, Domine, ut placatus accipias, et propitius
+          in eis tua dona custodias: ut, quod divino munere consecuti sunt, divinis
+          effectibus exsequantur: diesque nostros in tua pace disponas, atque ab aeterna
+          damnatione nos eripi, et in electorum tuorum jubeas grege numerari. Per
+          Christum Dominum nostrum. Amen.
+    - key: prayers-bishop-consecration-easter-pentecost
+      name: "In consecratione Episcopi: in solemnitate et per octavam Paschatis vel Pentecostes"
+      registry: 1962-M-prayers-bishop-consecration-easter-pentecost
+      notes: >-
+        In consecratione Episcopi: in solemnitate et per octavam Paschatis vel
+        Pentecostes, printed pp. [70]-[71], artifact PDF pp. 878-879, nos. 4717-4719, read
+        on the page images of the CMAA facsimile. The Hanc igitur is changed on the feasts
+        of Easter and Pentecost and within their octaves. No day appoints these prayers;
+        the reader chooses them.
+      takes_from:
+        mass: prayers-bishop-consecration
+        citation: "printed pp. [70]-[71], artifact PDF pp. 878-879, nos. 4717-4719"
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Hanc igitur (Consecrator dicit)
+        incipit: "Hanc igitur oblationem servitutis nostrae, sed"
+        source: composed
+        notes: >-
+          Printed p. [70], artifact PDF p. 878, no. 4717.
+        text: |
+          Hanc igitur oblationem servitutis nostrae, sed et cunctae familiae tuae, quam
+          tibi offerimus pro his quoque, quos regenerare dignatus es ex aqua et Spiritu
+          Sancto, tribuens eis remissionem omnium peccatorum, ac etiam pro hoc famulo
+          tuo, quem ad Episcopatus ordinem promovere dignatus es, quaesumus, Domine, ut
+          placatus accipias, et propitius in eo tua dona custodias: ut, quod divino
+          munere consecutus est, divinis effectibus exsequatur: diesque nostros in tua
+          pace disponas, atque ab aeterna damnatione nos eripi, et in electorum tuorum
+          jubeas grege numerari. Per Christum Dominum nostrum. Amen.
+      - name: Hanc igitur (Consecratus dicit)
+        incipit: "Hanc igitur oblationem servitutis nostrae, sed"
+        source: composed
+        notes: >-
+          Printed p. [71], artifact PDF p. 879, no. 4719.
+        text: |
+          Hanc igitur oblationem servitutis nostrae, sed et cunctae familiae tuae, quam
+          tibi offerimus pro his quoque, quos regenerare dignatus es ex aqua et Spiritu
+          Sancto, tribuens eis remissionem omnium peccatorum, ac etiam pro me famulo
+          tuo, quem ad Episcopatus ordinem promovere dignatus es, quaesumus, Domine, ut
+          placatus accipias, et propitius in me tua dona custodias: ut, quod divino
+          munere consecutus sum, divinis effectibus exsequar: diesque nostros in tua
+          pace disponas, atque ab aeterna damnatione nos eripi, et in electorum tuorum
+          jubeas grege numerari. Per Christum Dominum nostrum. Amen.
+    - key: prayers-bishop-consecration-easter-pentecost-several
+      name: "In consecratione Episcopi: in solemnitate et per octavam Paschatis vel Pentecostes, si plures Episcopi sint consecrati"
+      registry: 1962-M-prayers-bishop-consecration-easter-pentecost-several
+      notes: >-
+        In consecratione Episcopi: in solemnitate et per octavam Paschatis vel
+        Pentecostes, si plures Episcopi sint consecrati, printed p. [70], artifact PDF p.
+        878, no. 4718, read on the page images of the CMAA facsimile. The Hanc igitur of
+        the consecrating bishop is changed when several bishops are consecrated at Easter
+        or Pentecost. No day appoints these prayers; the reader chooses them.
+      takes_from:
+        mass: prayers-bishop-consecration-easter-pentecost
+        citation: "printed p. [70], artifact PDF p. 878, no. 4718"
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Hanc igitur (Consecrator dicit)
+        incipit: "Hanc igitur oblationem servitutis nostrae, sed"
+        source: composed
+        notes: >-
+          Printed p. [70], artifact PDF p. 878, no. 4718.
+        text: |
+          Hanc igitur oblationem servitutis nostrae, sed et cunctae familiae tuae, quam
+          tibi offerimus pro his quoque, quos regenerare dignatus es ex aqua et Spiritu
+          Sancto, tribuens eis remissionem omnium peccatorum, ac etiam pro his famulis
+          tuis, quos ad Episcopatus ordinem promovere dignatus es, quaesumus, Domine, ut
+          placatus accipias, et propitius in eis tua dona custodias: ut, quod divino
+          munere consecuti sunt, divinis effectibus exsequantur: diesque nostros in tua
+          pace disponas, atque ab aeterna damnatione nos eripi, et in electorum tuorum
+          jubeas grege numerari. Per Christum Dominum nostrum. Amen.
+    - key: prayers-ordination
+      name: In collatione Ordinum
+      registry: 1962-M-prayers-ordination
+      notes: >-
+        In collatione Ordinum, printed p. [72], artifact PDF p. 880, nos. 4733-4735, read
+        on the page images of the CMAA facsimile. They are added to the prayers of the
+        Mass of the day under one conclusion. No day appoints these prayers; the reader
+        chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Exaudi, quaesumus, Domine, supplicum preces, et"
+        source: composed
+        notes: >-
+          Printed p. [72], artifact PDF p. 880, no. 4733.
+        text: |
+          Exaudi, quaesumus, Domine, supplicum preces, et devoto tibi pectore famulantes
+          perpetua defensione custodi: ut, nullis perturbationibus impediti, liberam
+          servitutem tuis semper exhibeamus officiis. Per Dominum.
+      - name: Secret
+        incipit: "Tuis, quaesumus, Domine, operare mysteriis: ut"
+        source: composed
+        notes: >-
+          Printed p. [72], artifact PDF p. 880, no. 4734.
+        text: |
+          Tuis, quaesumus, Domine, operare mysteriis: ut haec tibi munera dignis
+          mentibus offeramus. Per Dominum nostrum.
+      - name: Postcommunion
+        incipit: "Quos tuis, Domine, reficis sacramentis, continuis"
+        source: composed
+        notes: >-
+          Printed p. [72], artifact PDF p. 880, no. 4735.
+        text: |
+          Quos tuis, Domine, reficis sacramentis, continuis attolle benignus auxiliis:
+          ut tuae redemptionis effectum et mysteriis capiamus, et moribus: Qui vivis et
+          regnas cum Deo Patre.
+    - key: prayers-abbot-blessing
+      name: In benedictione Abbatis
+      registry: 1962-M-prayers-abbot-blessing
+      notes: >-
+        In benedictione Abbatis, printed p. [73], artifact PDF p. 881, nos. 4736-4741,
+        read on the page images of the CMAA facsimile. They are added to the prayers of
+        the Mass of the day under one conclusion. No day appoints these prayers; the
+        reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect (Pontifex dicit)
+        incipit: "Concede, quaesumus, Domine, huic famulo tuo"
+        source: composed
+        notes: >-
+          Printed p. [73], artifact PDF p. 881, no. 4736.
+        text: |
+          Concede, quaesumus, Domine, huic famulo tuo: ut, praedicando et exercendo quae
+          recta sunt, per exemplum bonorum operum animos suorum instruat subjectorum; et
+          aeternae remunerationis mercedem a te piissimo Pastore percipiat. Per Dominum.
+      - name: Collect (Electus dicit)
+        incipit: "Concede, quaesumus, Domine, mihi famulo tuo"
+        source: composed
+        notes: >-
+          Printed p. [73], artifact PDF p. 881, no. 4737.
+        text: |
+          Concede, quaesumus, Domine, mihi famulo tuo: ut, praedicando et exercendo quae
+          recta sunt, per exemplum bonorum operum animos meorum instruam subjectorum; et
+          aeternae remunerationis mercedem a te piissimo Pastore percipiam. Per Dominum.
+      - name: Secret (Pontifex dicit)
+        incipit: "Munera nostra, quaesumus, Domine, suscipe placatus"
+        source: composed
+        notes: >-
+          Printed p. [73], artifact PDF p. 881, no. 4738.
+        text: |
+          Munera nostra, quaesumus, Domine, suscipe placatus: et hunc famulum tuum
+          semper et ubique misericorditer protege. Per Dominum.
+      - name: Secret (Abbas dicit)
+        incipit: "Munera nostra, quaesumus, Domine, suscipe placatus"
+        source: composed
+        notes: >-
+          Printed p. [73], artifact PDF p. 881, no. 4739.
+        text: |
+          Munera nostra, quaesumus, Domine, suscipe placatus: et me famulum tuum semper
+          et ubique misericorditer protege. Per Dominum.
+      - name: Postcommunion (Pontifex dicit)
+        incipit: "Haec nos communio, Domine, purget a"
+        source: composed
+        notes: >-
+          Printed p. [73], artifact PDF p. 881, no. 4740.
+        text: |
+          Haec nos communio, Domine, purget a crimine: et hunc famulum tuum benigna
+          pietate conservet. Per Dominum nostrum Jesum Christum, Filium tuum: Qui tecum.
+      - name: Postcommunion (Abbas dicit)
+        incipit: "Haec nos communio, Domine, purget a"
+        source: composed
+        notes: >-
+          Printed p. [73], artifact PDF p. 881, no. 4741.
+        text: |
+          Haec nos communio, Domine, purget a crimine: et me famulum tuum benigna
+          pietate conservet. Per Dominum nostrum Jesum Christum, Filium tuum: Qui tecum
+          vivit et regnat in unitate.
+    - key: prayers-abbess-blessing
+      name: In benedictione Abbatissae
+      registry: 1962-M-prayers-abbess-blessing
+      notes: >-
+        In benedictione Abbatissae, printed p. [73], artifact PDF p. 881, nos. 4742-4744,
+        read on the page images of the CMAA facsimile. They are added to the prayers of
+        the Mass of the day under one conclusion. No day appoints these prayers; the
+        reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Da, quaesumus, Domine, huic famulae tuae"
+        source: composed
+        notes: >-
+          Printed p. [73], artifact PDF p. 881, no. 4742.
+        text: |
+          Da, quaesumus, Domine, huic famulae tuae, quam virginitatis honore dignatus es
+          decorare, inchoati operis consummatum effectum: et, ut perfectam tibi offerat
+          plenitudinem, initia sua perducere mereatur ad finem. Per Dominum.
+      - name: Secret
+        incipit: "Oblatis hostiis, quaesumus, Domine, praesenti famulae"
+        source: composed
+        notes: >-
+          Printed p. [73], artifact PDF p. 881, no. 4743.
+        text: |
+          Oblatis hostiis, quaesumus, Domine, praesenti famulae tuae perseverantiam
+          perpetuae virginitatis accommoda: ut, apertis januis, summi Regis adventu,
+          regnum caeleste cum laetitia mereatur intrare. Per eundem Dominum.
+      - name: Postcommunion
+        incipit: "Respice, Domine, famulae tuae tibi debitam"
+        source: composed
+        notes: >-
+          Printed p. [73], artifact PDF p. 881, no. 4744.
+        text: |
+          Respice, Domine, famulae tuae tibi debitam servitutem: ut, inter humanae
+          fragilitatis incerta, nullis adversitatibus opprimatur, quae de tua
+          protectione confidit. Per Dominum.
+    - key: prayers-virgins-blessing
+      name: "In benedictione et consecratione Virginum: pro pluribus Virginibus"
+      registry: 1962-M-prayers-virgins-blessing
+      notes: >-
+        In benedictione et consecratione Virginum: pro pluribus Virginibus, printed p.
+        [74], artifact PDF p. 882, nos. 4745-4747, read on the page images of the CMAA
+        facsimile. They are added to the prayers of the Mass of the day under one
+        conclusion. No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Da, quaesumus, Domine, his famulabus tuis"
+        source: composed
+        notes: >-
+          Printed p. [74], artifact PDF p. 882, no. 4745.
+        text: |
+          Da, quaesumus, Domine, his famulabus tuis, quas virginitatis honore dignatus
+          es decorare, inchoati operis consummatum effectum: et, ut perfectam tibi
+          offerant plenitudinem, initia sua perducere mereantur ad finem. Per Dominum.
+      - name: Secret
+        incipit: "Oblatis hostiis, quaesumus, Domine, praesentibus famulabus"
+        source: composed
+        notes: >-
+          Printed p. [74], artifact PDF p. 882, no. 4746.
+        text: |
+          Oblatis hostiis, quaesumus, Domine, praesentibus famulabus tuis perseverantiam
+          perpetuae virginitatis accommoda: ut, apertis januis, summi Regis adventu,
+          regnum caeleste cum laetitia mereantur intrare. Per eundem Dominum nostrum.
+      - name: Postcommunion
+        incipit: "Deus, qui habitaculum tuum in corde"
+        source: composed
+        notes: >-
+          Printed p. [74], artifact PDF p. 882, no. 4747.
+        text: |
+          Deus, qui habitaculum tuum in corde pudico fundasti: respice super has famulas
+          tuas; et, quae castigationibus assiduis postulant, tua consolatione
+          percipiant. Per Dominum.
+    - key: prayers-virgin-blessing
+      name: "In benedictione et consecratione Virginum: pro una Virgine"
+      registry: 1962-M-prayers-virgin-blessing
+      notes: >-
+        In benedictione et consecratione Virginum: pro una Virgine, printed p. [74],
+        artifact PDF p. 882, nos. 4748-4750, read on the page images of the CMAA
+        facsimile. They are added to the prayers of the Mass of the day under one
+        conclusion. No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        notes: >-
+          Printed p. [74], artifact PDF p. 882, no. 4748; the words of the Collect of the
+          prayers In benedictione Abbatissae, printed out again here. The page ends the
+          prayer here Per Dominum.
+        takes_from:
+          mass: prayers-abbess-blessing
+          proper: Collect
+      - name: Secret
+        notes: >-
+          Printed p. [74], artifact PDF p. 882, no. 4749; the words of the Secret of the
+          prayers In benedictione Abbatissae, printed out again here. The page ends the
+          prayer here Per eundem Dominum nostrum.
+        takes_from:
+          mass: prayers-abbess-blessing
+          proper: Secret
+      - name: Postcommunion
+        incipit: "Deus, qui habitaculum tuum in corde"
+        source: composed
+        notes: >-
+          Printed p. [74], artifact PDF p. 882, no. 4750.
+        text: |
+          Deus, qui habitaculum tuum in corde pudico fundasti: respice super hanc
+          famulam tuam; et, quae castigationibus assiduis postulat, tua consolatione
+          percipiat. Per Dominum.
+    - key: prayers-cemetery-blessing
+      name: In benedictione coemeterii
+      registry: 1962-M-prayers-cemetery-blessing
+      notes: >-
+        In benedictione coemeterii, printed p. [74], artifact PDF p. 882, nos. 4751-4753,
+        read on the page images of the CMAA facsimile. They are added to the prayers of
+        the Mass of the day under one conclusion. No day appoints these prayers; the
+        reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Deus, cujus miseratione animae fidelium requiescunt"
+        source: composed
+        notes: >-
+          Printed p. [74], artifact PDF p. 882, no. 4751.
+        text: |
+          Deus, cujus miseratione animae fidelium requiescunt: huic coemeterio,
+          quaesumus, Domine, Angelum tuum sanctum deputa custodem, et quorum quarumque
+          corpora hic sepeliuntur, animas eorum ab omnibus absolve vinculis delictorum;
+          ut in te semper cum Sanctis tuis sine fine laetentur. Per Dominum nostrum
+          Jesum Christum, Filium tuum: Qui tecum.
+      - name: Secret
+        incipit: "Munera, Domine, oblata sanctifica: et, qui"
+        source: composed
+        notes: >-
+          Printed p. [74], artifact PDF p. 882, no. 4752.
+        text: |
+          Munera, Domine, oblata sanctifica: et, qui te ipsum in sepulcro poni voluisti,
+          et exemplum resurgendi fidelibus tuis largiri dignatus es, da, quaesumus,
+          fidelium tuorum animabus hic in te quiescentium veniam peccatorum; ut haec
+          salutaris hostia sit remedium et requies animarum eorum et corporum: Qui vivis
+          et regnas cum Deo Patre in unitate.
+      - name: Postcommunion
+        incipit: "Muneribus sacris satiati, quaesumus, Domine Deus"
+        source: composed
+        notes: >-
+          Printed p. [74], artifact PDF p. 882, no. 4753.
+        text: |
+          Muneribus sacris satiati, quaesumus, Domine Deus noster: ut plebs tua, quae in
+          futuro a morte corporis resurrectura creditur, te miserante, a morte animae
+          resurgere mereatur. Per Dominum nostrum.
+    - key: prayers-reconciliation
+      name: In reconciliatione ecclesiae vel coemeterii
+      registry: 1962-M-prayers-reconciliation
+      notes: >-
+        In reconciliatione ecclesiae vel coemeterii, printed p. [75], artifact PDF p. 883,
+        nos. 4754-4756, read on the page images of the CMAA facsimile. They are added to
+        the prayers of the Mass of the day under one conclusion. No day appoints these
+        prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Deus, qui dixisti: Domus mea domus"
+        source: composed
+        notes: >-
+          Printed p. [75], artifact PDF p. 883, no. 4754.
+        text: |
+          Deus, qui dixisti: Domus mea domus orationis vocabitur: domum istam infidelium
+          spurcitiis contaminatam mundare et sanctificare digneris; et omnium preces et
+          vota hoc in loco ad te clamantium clementer exaudias, et benignus suscipias.
+          Per Dominum.
+      - name: Secret
+        incipit: "Haec hostia, quaesumus, Domine, et locum"
+        source: composed
+        notes: >-
+          Printed p. [75], artifact PDF p. 883, no. 4755.
+        text: |
+          Haec hostia, quaesumus, Domine, et locum istum ab omnibus immunditiis
+          expurget: et supplicationes nostras semper et ubique reddat tibi acceptas. Per
+          Dominum.
+      - name: Postcommunion
+        incipit: "Percipientes, Domine, munera salutis aeternae supplices"
+        source: composed
+        notes: >-
+          Printed p. [75], artifact PDF p. 883, no. 4756.
+        text: |
+          Percipientes, Domine, munera salutis aeternae supplices exoramus: ut templum
+          hoc et coemeterium, ab infidelium inquinamentis emundatum, benedictione tua
+          maneat sanctificatum; et pectora nostra ab omni sorde vitiorum alienata
+          tibique devota semper exsistant. Per Dominum.
+    - key: prayers-thanksgiving
+      name: Pro gratiarum actione
+      registry: 1962-M-prayers-thanksgiving
+      notes: >-
+        Pro gratiarum actione, printed p. [103], artifact PDF p. 911, nos. 4974-4976, read
+        on the page images of the CMAA facsimile. They are added under one conclusion to
+        the votive Mass of the Trinity, of the Holy Ghost, of Our Lady or of a canonized
+        saint. No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Deus, cujus misericordiae non est numerus"
+        source: composed
+        notes: >-
+          Printed p. [103], artifact PDF p. 911, no. 4974.
+        text: |
+          Deus, cujus misericordiae non est numerus, et bonitatis infinitus est
+          thesaurus: piissimae majestati tuae pro collatis donis gratias agimus, tuam
+          semper clementiam exorantes; ut, qui petentibus postulata concedis, eosdem non
+          deserens, ad praemia futura disponas. Per Dominum.
+      - name: Secret
+        incipit: "Odorem, Domine, sacrificii hujus cum gratiarum"
+        source: composed
+        notes: >-
+          Printed p. [103], artifact PDF p. 911, no. 4975.
+        text: |
+          Odorem, Domine, sacrificii hujus cum gratiarum actionibus suscipe, et praesta:
+          ut, quos exaudire et incolumes servare dignatus es, ab omni in posterum
+          adversitate custodias; et in tuo servitio et amore concrescant. Per Dominum.
+      - name: Postcommunion
+        incipit: "Deus, qui neminem, in te sperantem"
+        source: composed
+        notes: >-
+          Printed p. [103], artifact PDF p. 911, no. 4976.
+        text: |
+          Deus, qui neminem, in te sperantem, nimium affligi permittis, sed pium
+          precibus praestas auditum: pro postulationibus nostris votisque susceptis
+          gratias agimus, te piissime deprecantes; ut per haec, quae sumpsimus, a
+          cunctis eripi mereamur adversis. Per Dominum.
+    - key: prayers-saints-intercession
+      name: Ad poscenda suffragia Sanctorum
+      registry: 1962-M-prayers-saints-intercession
+      notes: >-
+        Ad poscenda suffragia Sanctorum, printed p. [104], artifact PDF p. 912, nos.
+        4977-4979, read on the page images of the CMAA facsimile. They stand among the
+        Orationes diversae. No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Concede, quaesumus, omnipotens Deus: ut intercessio"
+        source: composed
+        notes: >-
+          Printed p. [104], artifact PDF p. 912, no. 4977.
+        text: |
+          Concede, quaesumus, omnipotens Deus: ut intercessio sanctae Dei Genetricis
+          Mariae, sanctorumque omnium Apostolorum, Martyrum, Confessorum atque Virginum,
+          et omnium electorum tuorum, nos ubique laetificet; ut, dum eorum merita
+          recolimus, patrocinia sentiamus. Per eundem Dominum.
+      - name: Secret
+        incipit: "Oblatis, Domine, placare muneribus: et, intercedente"
+        source: composed
+        notes: >-
+          Printed p. [104], artifact PDF p. 912, no. 4978.
+        text: |
+          Oblatis, Domine, placare muneribus: et, intercedente beata Maria semper
+          Virgine cum omnibus Sanctis tuis, a cunctis nos defende periculis. Per
+          Dominum.
+      - name: Postcommunion
+        incipit: "Sumpsimus, Domine, beatae Mariae semper Virginis"
+        source: composed
+        notes: >-
+          Printed p. [104], artifact PDF p. 912, no. 4979.
+        text: |
+          Sumpsimus, Domine, beatae Mariae semper Virginis et omnium Sanctorum tuorum
+          memoriam recolentes, sacramenta caelestia: praesta, quaesumus; ut, quod
+          temporaliter gerimus, aeternis gaudiis consequamur. Per Dominum nostrum.
+    - key: prayers-saints-intercession-other
+      name: Altera oratio ut supra
+      registry: 1962-M-prayers-saints-intercession-other
+      notes: >-
+        Altera oratio ut supra, printed p. [104], artifact PDF p. 912, nos. 4980-4982,
+        read on the page images of the CMAA facsimile. They stand among the Orationes
+        diversae. No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "A cunctis nos, quaesumus, Domine, mentis"
+        source: composed
+        notes: >-
+          Printed p. [104], artifact PDF p. 912, no. 4980.
+        text: |
+          A cunctis nos, quaesumus, Domine, mentis et corporis defende periculis: et,
+          intercedente beata et gloriosa semper Virgine Dei Genetrice Maria, cum beato
+          Joseph, beatis Apostolis tuis Petro et Paulo, atque beato N. et omnibus
+          Sanctis, salutem nobis tribue benignus et pacem; ut, destructis adversitatibus
+          et erroribus universis, Ecclesia tua secura tibi serviat libertate. Per eundem
+          Dominum.
+      - name: Secret
+        incipit: "Exaudi nos, Deus salutaris noster: ut"
+        source: composed
+        notes: >-
+          Printed p. [104], artifact PDF p. 912, no. 4981.
+        text: |
+          Exaudi nos, Deus salutaris noster: ut, per hujus sacramenti virtutem, a
+          cunctis nos mentis et corporis hostibus tuearis; gratiam tribuens in
+          praesenti, et gloriam in futuro. Per Dominum nostrum.
+      - name: Postcommunion
+        incipit: "Mundet et muniat nos, quaesumus, Domine"
+        source: composed
+        notes: >-
+          Printed p. [104], artifact PDF p. 912, no. 4982.
+        text: |
+          Mundet et muniat nos, quaesumus, Domine, divini sacramenti munus oblatum: et,
+          intercedente beata Virgine Dei Genetrice Maria, cum beato Joseph, beatis
+          Apostolis tuis Petro et Paulo, atque beato N. et omnibus Sanctis; a cunctis
+          nos reddat et perversitatibus expiatos, et adversitatibus expeditos. Per
+          eundem Dominum.
+    - key: prayers-saints-intercession-our-lady
+      name: "Altera oratio ut supra: si Missa aut commemoratio fuerint de B. Maria Virg."
+      registry: 1962-M-prayers-saints-intercession-our-lady
+      notes: >-
+        Altera oratio ut supra: si Missa aut commemoratio fuerint de B. Maria Virg.,
+        printed p. [105], artifact PDF p. 913, nos. 4983-4985, read on the page images of
+        the CMAA facsimile. They stand among the Orationes diversae. No day appoints these
+        prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "A cunctis nos, quaesumus, Domine, mentis"
+        source: composed
+        notes: >-
+          Printed p. [105], artifact PDF p. 913, no. 4983.
+        text: |
+          A cunctis nos, quaesumus, Domine, mentis et corporis defende periculis: et,
+          intercedente beato Joseph, cum beatis Apostolis tuis Petro et Paulo, atque
+          beato N. et omnibus Sanctis, salutem nobis tribue benignus et pacem; ut,
+          destructis adversitatibus et erroribus universis, Ecclesia tua secura tibi
+          serviat libertate. Per Dominum.
+      - name: Secret
+        notes: >-
+          Printed p. [105], artifact PDF p. 913, no. 4984; the words of the Secret of the
+          prayers Altera oratio ut supra, printed out again here. The page ends the prayer
+          here Per Dominum nostrum.
+        takes_from:
+          mass: prayers-saints-intercession-other
+          proper: Secret
+      - name: Postcommunion
+        incipit: "Mundet et muniat nos, quaesumus, Domine"
+        source: composed
+        notes: >-
+          Printed p. [105], artifact PDF p. 913, no. 4985.
+        text: |
+          Mundet et muniat nos, quaesumus, Domine, divini sacramenti munus oblatum: et,
+          intercedente beato Joseph, cum beatis Apostolis tuis Petro et Paulo, atque
+          beato N. et omnibus Sanctis; a cunctis nos reddat et perversitatibus expiatos,
+          et adversitatibus expeditos. Per Dominum.
+    - key: prayers-church-freedom
+      name: Pro Ecclesiae libertate
+      registry: 1962-M-prayers-church-freedom
+      notes: >-
+        Pro Ecclesiae libertate, printed p. [105], artifact PDF p. 913, nos. 4986-4988,
+        read on the page images of the CMAA facsimile. They stand among the Orationes
+        diversae. No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Ecclesiae tuae, quaesumus, Domine, preces placatus"
+        source: composed
+        notes: >-
+          Printed p. [105], artifact PDF p. 913, no. 4986.
+        text: |
+          Ecclesiae tuae, quaesumus, Domine, preces placatus admitte: ut, destructis
+          adversitatibus et erroribus universis, secura tibi serviat libertate. Per
+          Dominum nostrum Jesum Christum, Filium tuum: Qui tecum vivit et regnat in
+          unitate.
+      - name: Secret
+        incipit: "Protege nos, Domine, tuis mysteriis servientes"
+        source: composed
+        notes: >-
+          Printed p. [105], artifact PDF p. 913, no. 4987.
+        text: |
+          Protege nos, Domine, tuis mysteriis servientes: ut, divinis rebus inhaerentes,
+          et corpore tibi famulemur et mente. Per Dominum nostrum Jesum Christum, Filium
+          tuum: Qui tecum vivit et regnat in unitate.
+      - name: Postcommunion
+        incipit: "Quaesumus, Domine Deus noster: ut, quos"
+        source: composed
+        notes: >-
+          Printed p. [105], artifact PDF p. 913, no. 4988.
+        text: |
+          Quaesumus, Domine Deus noster: ut, quos divina tribuis participatione gaudere,
+          humanis non sinas subjacere periculis. Per Dominum.
+    - key: prayers-ranks-of-the-church
+      name: Pro omni gradu Ecclesiae
+      registry: 1962-M-prayers-ranks-of-the-church
+      notes: >-
+        Pro omni gradu Ecclesiae, printed p. [105], artifact PDF p. 913, nos. 4989-4991,
+        read on the page images of the CMAA facsimile. They stand among the Orationes
+        diversae. No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Omnipotens sempiterne Deus, cujus Spiritu totum"
+        source: composed
+        notes: >-
+          Printed p. [105], artifact PDF p. 913, no. 4989.
+        text: |
+          Omnipotens sempiterne Deus, cujus Spiritu totum corpus Ecclesiae sanctificatur
+          et regitur: exaudi nos pro universis ordinibus supplicantes; ut, gratiae tuae
+          munere, ab omnibus tibi gradibus fideliter serviatur. Per Dominum nostrum
+          Jesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate ejusdem.
+      - name: Secret
+        incipit: "Da famulis tuis, Domine, indulgentiam peccatorum"
+        source: composed
+        notes: >-
+          Printed p. [105], artifact PDF p. 913, no. 4990.
+        text: |
+          Da famulis tuis, Domine, indulgentiam peccatorum, consolationem vitae,
+          gubernationem perpetuam: ut, tibi servientes, ad tuam jugiter misericordiam
+          pervenire mereantur. Per Dominum nostrum.
+      - name: Postcommunion
+        incipit: "Libera, quaesumus, Domine, a peccatis et"
+        source: composed
+        notes: >-
+          Printed p. [105], artifact PDF p. 913, no. 4991.
+        text: |
+          Libera, quaesumus, Domine, a peccatis et hostibus famulos tuos, tibi
+          supplicantes: ut, in sancta conversatione viventes, nullis afficiantur
+          adversis. Per Dominum.
+    - key: prayers-pope
+      name: Pro Papa
+      registry: 1962-M-prayers-pope
+      notes: >-
+        Pro Papa, printed p. [106], artifact PDF p. 914, nos. 4992-4994, read on the page
+        images of the CMAA facsimile. They stand among the Orationes diversae. No day
+        appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        notes: >-
+          Printed p. [106], artifact PDF p. 914, no. 4992; the words of the Collect of the
+          votive Mass for the coronation of a Pope, printed out again here. The page ends
+          the prayer here Per Dominum.
+        takes_from:
+          mass: votive-pope-coronation
+          proper: Collect
+      - name: Secret
+        notes: >-
+          Printed p. [106], artifact PDF p. 914, no. 4993; the words of the Secret of the
+          votive Mass for the coronation of a Pope, printed out again here. The page ends
+          the prayer here Per Dominum.
+        takes_from:
+          mass: votive-pope-coronation
+          proper: Secret
+      - name: Postcommunion
+        notes: >-
+          Printed p. [106], artifact PDF p. 914, no. 4994; the words of the Postcommunion
+          of the votive Mass for the coronation of a Pope, printed out again here. The
+          page ends the prayer here Per Dominum.
+        takes_from:
+          mass: votive-pope-coronation
+          proper: Postcommunion
+    - key: prayers-prelates
+      name: Pro praelatis et congregationibus eis commissis
+      registry: 1962-M-prayers-prelates
+      notes: >-
+        Pro praelatis et congregationibus eis commissis, printed p. [106], artifact PDF p.
+        914, nos. 4995-4997, read on the page images of the CMAA facsimile. They stand
+        among the Orationes diversae. No day appoints these prayers; the reader chooses
+        them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Omnipotens sempiterne Deus, qui facis mirabilia"
+        source: composed
+        notes: >-
+          Printed p. [106], artifact PDF p. 914, no. 4995.
+        text: |
+          Omnipotens sempiterne Deus, qui facis mirabilia magna solus: praetende super
+          famulos tuos, et super congregationes illis commissas, spiritum gratiae
+          salutaris; et, ut in veritate tibi complaceant, perpetuum eis rorem tuae
+          benedictionis infunde. Per Dominum.
+      - name: Secret
+        incipit: "Hostias, Domine, famulorum tuorum placatus intende"
+        source: composed
+        notes: >-
+          Printed p. [106], artifact PDF p. 914, no. 4996.
+        text: |
+          Hostias, Domine, famulorum tuorum placatus intende: et, quas in honorem
+          nominis tui devota mente pro eis celebramus, proficere sibi sentiant ad
+          medelam. Per Dominum.
+      - name: Postcommunion
+        incipit: "Quos caelesti recreas munere, perpetuo, Domine"
+        source: composed
+        notes: >-
+          Printed p. [106], artifact PDF p. 914, no. 4997.
+        text: |
+          Quos caelesti recreas munere, perpetuo, Domine, comitare praesidio: et, quos
+          fovere non desinis, dignos fieri sempiterna redemptione concede. Per Dominum.
+    - key: prayers-bishop
+      name: Pro Episcopo
+      registry: 1962-M-prayers-bishop
+      notes: >-
+        Pro Episcopo, printed p. [106], artifact PDF p. 914, nos. 4998-5000, read on the
+        page images of the CMAA facsimile. They stand among the Orationes diversae. No day
+        appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        notes: >-
+          Printed p. [106], artifact PDF p. 914, no. 4998; the words of the Collect of the
+          votive Mass for the anniversary of a bishop, printed out again here. The page
+          ends the prayer here Per Dominum.
+        takes_from:
+          mass: votive-bishop-anniversary
+          proper: Collect
+      - name: Secret
+        notes: >-
+          Printed p. [106], artifact PDF p. 914, no. 4999; the words of the Secret of the
+          votive Mass for the anniversary of a bishop, printed out again here. The page
+          ends the prayer here Per Dominum.
+        takes_from:
+          mass: votive-bishop-anniversary
+          proper: Secret
+      - name: Postcommunion
+        notes: >-
+          Printed p. [106], artifact PDF p. 914, no. 5000; the words of the Postcommunion
+          of the votive Mass for the anniversary of a bishop, printed out again here. The
+          page ends the prayer here Per Dominum.
+        takes_from:
+          mass: votive-bishop-anniversary
+          proper: Postcommunion
+    - key: prayers-priest-himself
+      name: Pro seipso sacerdote
+      registry: 1962-M-prayers-priest-himself
+      notes: >-
+        Pro seipso sacerdote, printed p. [107], artifact PDF p. 915, nos. 5001-5003, read
+        on the page images of the CMAA facsimile. They stand among the Orationes diversae.
+        No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Omnipotens et misericors Deus, humilitatis meae"
+        source: composed
+        notes: >-
+          Printed p. [107], artifact PDF p. 915, no. 5001.
+        text: |
+          Omnipotens et misericors Deus, humilitatis meae preces benignus intende: et me
+          famulum tuum, quem, nullis suffragantibus meritis, sed immensa clementiae tuae
+          largitate caelestibus mysteriis servire tribuisti, dignum sacris altaribus fac
+          ministrum; ut, quod mea voce depromitur, tua sanctificatione firmetur. Per
+          Dominum.
+      - name: Secret
+        incipit: "Hujus, Domine, virtute sacramenti, peccatorum meorum"
+        source: composed
+        notes: >-
+          Printed p. [107], artifact PDF p. 915, no. 5002.
+        text: |
+          Hujus, Domine, virtute sacramenti, peccatorum meorum maculas absterge: et
+          praesta; ut, ad exsequendum injuncti officii ministerium, me tua gratia dignum
+          efficiat. Per Dominum nostrum.
+      - name: Postcommunion
+        incipit: "Omnipotens sempiterne Deus, qui me peccatorem"
+        source: composed
+        notes: >-
+          Printed p. [107], artifact PDF p. 915, no. 5003.
+        text: |
+          Omnipotens sempiterne Deus, qui me peccatorem sacris altaribus astare
+          voluisti, et sancti nominis tui laudare potentiam: concede propitius, per
+          hujus sacramenti mysterium, meorum mihi veniam peccatorum; ut tuae majestati
+          digne merear famulari. Per Dominum nostrum.
+    - key: prayers-rulers
+      name: Pro res publicas moderantibus
+      registry: 1962-M-prayers-rulers
+      notes: >-
+        Pro res publicas moderantibus, printed p. [107], artifact PDF p. 915, nos.
+        5004-5006, read on the page images of the CMAA facsimile. They stand among the
+        Orationes diversae. No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Omnipotens sempiterne Deus, in cujus manu"
+        source: composed
+        notes: >-
+          Printed p. [107], artifact PDF p. 915, no. 5004.
+        text: |
+          Omnipotens sempiterne Deus, in cujus manu sunt omnium potestates et omnium
+          jura populorum: respice benignus ad eos, qui nos in potestate regunt; ut
+          ubique terrarum, dextera tua protegente, et religionis integritas, et patriae
+          securitas indesinenter consistat. Per Dominum.
+      - name: Secret
+        incipit: "Propitiare, Domine, precibus et hostiis famulorum"
+        source: composed
+        notes: >-
+          Printed p. [107], artifact PDF p. 915, no. 5005.
+        text: |
+          Propitiare, Domine, precibus et hostiis famulorum tuorum, et propter nomen
+          tuum patriae defende rectores; ut salus servientium tibi principum pax tuorum
+          possit esse populorum. Per Dominum nostrum Jesum Christum, Filium tuum: Qui
+          tecum.
+      - name: Postcommunion
+        incipit: "Protege, Domine, famulos tuos subsidiis pacis"
+        source: composed
+        notes: >-
+          Printed p. [107], artifact PDF p. 915, no. 5006.
+        text: |
+          Protege, Domine, famulos tuos subsidiis pacis; et, corporis et spiritualibus
+          enutriens alimentis, a cunctis hostibus redde securos. Per Dominum.
+    - key: prayers-king
+      name: Pro rege
+      registry: 1962-M-prayers-king
+      notes: >-
+        Pro rege, printed p. [107], artifact PDF p. 915, nos. 5007-5009, read on the page
+        images of the CMAA facsimile. They stand among the Orationes diversae. No day
+        appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Quaesumus, omnipotens Deus: ut famulus tuus"
+        source: composed
+        notes: >-
+          Printed p. [107], artifact PDF p. 915, no. 5007.
+        text: |
+          Quaesumus, omnipotens Deus: ut famulus tuus N. rex noster, qui tua miseratione
+          suscepit regni gubernacula, virtutum etiam omnium percipiat incrementa; quibus
+          decenter ornatus, et vitiorum monstra devitare, et ad te, qui via, veritas et
+          vita es, gratiosus valeat pervenire. Qui vivis et regnas cum Deo Patre.
+      - name: Secret
+        incipit: "Munera, Domine, quaesumus, oblata sanctifica: ut"
+        source: composed
+        notes: >-
+          Printed p. [107], artifact PDF p. 915, no. 5008.
+        text: |
+          Munera, Domine, quaesumus, oblata sanctifica: ut et nobis Unigeniti tui Corpus
+          et Sanguis fiant; et regi nostro ad obtinendam animae corporisque salutem, et
+          peragendum injunctum officium, te largiente, usquequaque proficiant. Per
+          eundem Dominum.
+      - name: Postcommunion
+        incipit: "Haec, Domine, oblatio salutaris famulum tuum"
+        source: composed
+        notes: >-
+          Printed p. [107], artifact PDF p. 915, no. 5009.
+        text: |
+          Haec, Domine, oblatio salutaris famulum tuum N. regem nostrum ab omnibus
+          tueatur adversis: quatenus et ecclesiasticae pacis obtineat tranquillitatem;
+          et, post hujus temporis decursum, ad aeternam perveniat hereditatem. Per
+          Dominum.
+    - key: prayers-family
+      name: Pro familia
+      registry: 1962-M-prayers-family
+      notes: >-
+        Pro familia, printed p. [108], artifact PDF p. 916, nos. 5010-5012, read on the
+        page images of the CMAA facsimile. They stand among the Orationes diversae. No day
+        appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Defende, quaesumus, Domine, beata Maria semper"
+        source: composed
+        notes: >-
+          Printed p. [108], artifact PDF p. 916, no. 5010.
+        text: |
+          Defende, quaesumus, Domine, beata Maria semper Virgine intercedente, istam ab
+          omni adversitate familiam: et toto corde tibi prostratam, ab hostium propitius
+          tuere clementer insidiis. Per Dominum.
+      - name: Secret
+        incipit: "Suscipe, quaesumus, omnipotens Deus, oblationem nostrae"
+        source: composed
+        notes: >-
+          Printed p. [108], artifact PDF p. 916, no. 5011.
+        text: |
+          Suscipe, quaesumus, omnipotens Deus, oblationem nostrae devotionis: et, per
+          virtutem hujus sacramenti, famulos tuos a cunctis adversitatibus protege. Per
+          Dominum.
+      - name: Postcommunion
+        incipit: "Sumptis redemptionis nostrae muneribus: praesta, quaesumus"
+        source: composed
+        notes: >-
+          Printed p. [108], artifact PDF p. 916, no. 5012.
+        text: |
+          Sumptis redemptionis nostrae muneribus: praesta, quaesumus, misericors Deus;
+          eorum nobis celebratione, tuae protectionis contra omnes adversitates
+          subsidium. Per Dominum.
+    - key: prayers-concord
+      name: Pro concordia servanda
+      registry: 1962-M-prayers-concord
+      notes: >-
+        Pro concordia servanda, printed p. [108], artifact PDF p. 916, nos. 5013-5015,
+        read on the page images of the CMAA facsimile. They stand among the Orationes
+        diversae. No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Deus, largitor pacis et amator caritatis"
+        source: composed
+        notes: >-
+          Printed p. [108], artifact PDF p. 916, no. 5013.
+        text: |
+          Deus, largitor pacis et amator caritatis: da famulis tuis veram cum tua
+          voluntate concordiam; ut ab omnibus, quae nos pulsant, tentationibus
+          liberemur. Per Dominum.
+      - name: Secret
+        incipit: "His sacrificiis, Domine, quaesumus, concede placatus"
+        source: composed
+        notes: >-
+          Printed p. [108], artifact PDF p. 916, no. 5014.
+        text: |
+          His sacrificiis, Domine, quaesumus, concede placatus: ut, qui propriis oramus
+          absolvi delictis, non gravemur externis. Per Dominum.
+      - name: Postcommunion
+        notes: >-
+          Printed p. [108], artifact PDF p. 916, no. 5015; the words of the Postcommunion
+          of Friday after Ash Wednesday, printed out again here. The page ends the prayer
+          here Per Dominum nostrum Jesum Christum, Filium tuum: Qui tecum vivit et regnat
+          in unitate ejusdem.
+        takes_from:
+          mass: friday-after-ash-wednesday
+          proper: Postcommunion
+    - key: prayers-defense-from-enemies
+      name: Pro defensione ab hostibus
+      registry: 1962-M-prayers-defense-from-enemies
+      notes: >-
+        Pro defensione ab hostibus, printed p. [108], artifact PDF p. 916, nos. 5016-5018,
+        read on the page images of the CMAA facsimile. They stand among the Orationes
+        diversae. No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Hostium nostrorum, quaesumus, Domine, elide superbiam"
+        source: composed
+        notes: >-
+          Printed p. [108], artifact PDF p. 916, no. 5016.
+        text: |
+          Hostium nostrorum, quaesumus, Domine, elide superbiam: et eorum contumaciam
+          dexterae tuae virtute prosterne. Per Dominum nostrum Jesum Christum, Filium
+          tuum: Qui tecum vivit et regnat in unitate.
+      - name: Secret
+        incipit: "Hujus, Domine, virtute mysterii, et a"
+        source: composed
+        notes: >-
+          Printed p. [108], artifact PDF p. 916, no. 5017.
+        text: |
+          Hujus, Domine, virtute mysterii, et a propriis mundemur occultis, et ab
+          inimicorum liberemur insidiis. Per Dominum nostrum.
+      - name: Postcommunion
+        incipit: "Protector noster, aspice, Deus, et ab"
+        source: composed
+        notes: >-
+          Printed p. [108], artifact PDF p. 916, no. 5018.
+        text: |
+          Protector noster, aspice, Deus, et ab inimicorum nos defende periculis: ut,
+          omni perturbatione submota, liberis tibi mentibus serviamus. Per Dominum
+          nostrum.
+    - key: prayers-famine
+      name: Tempore famis
+      registry: 1962-M-prayers-famine
+      notes: >-
+        Tempore famis, printed p. [108], artifact PDF p. 916, nos. 5019-5021, read on the
+        page images of the CMAA facsimile. They stand among the Orationes diversae. No day
+        appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Da nobis, quaesumus, Domine, piae supplicationis"
+        source: composed
+        notes: >-
+          Printed p. [108], artifact PDF p. 916, no. 5019.
+        text: |
+          Da nobis, quaesumus, Domine, piae supplicationis effectum: et famem
+          propitiatus averte; ut mortalium corda cognoscant, et te indignante talia
+          flagella prodire, et te miserante cessare. Per Dominum.
+      - name: Secret
+        incipit: "Deus, qui humani generis utramque substantiam"
+        source: composed
+        notes: >-
+          Printed p. [108], artifact PDF p. 916, no. 5020.
+        text: |
+          Deus, qui humani generis utramque substantiam, praesentium munerum et alimento
+          vegetas et renovas sacramento: tribue, quaesumus; ut eorum et corporibus
+          nostris subsidium non desit et mentibus. Per Dominum.
+      - name: Postcommunion
+        incipit: "Guberna, quaesumus, Domine, temporalibus alimentis: quos"
+        source: composed
+        notes: >-
+          Printed p. [108], artifact PDF p. 916, no. 5021.
+        text: |
+          Guberna, quaesumus, Domine, temporalibus alimentis: quos dignaris aeternis
+          informare mysteriis. Per Dominum nostrum.
+    - key: prayers-earthquake
+      name: Tempore terraemotus
+      registry: 1962-M-prayers-earthquake
+      notes: >-
+        Tempore terraemotus, printed p. [109], artifact PDF p. 917, nos. 5022-5024, read
+        on the page images of the CMAA facsimile. They stand among the Orationes diversae.
+        No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Omnipotens sempiterne Deus, qui respicis terram"
+        source: composed
+        notes: >-
+          Printed p. [109], artifact PDF p. 917, no. 5022.
+        text: |
+          Omnipotens sempiterne Deus, qui respicis terram et facis eam tremere: parce
+          metuentibus, propitiare supplicibus; ut, cujus iram terrae fundamenta
+          concutientem expavimus, clementiam contritiones ejus sanantem jugiter
+          sentiamus. Per Dominum.
+      - name: Secret
+        incipit: "Deus, qui fundasti terram super stabilitatem"
+        source: composed
+        notes: >-
+          Printed p. [109], artifact PDF p. 917, no. 5023.
+        text: |
+          Deus, qui fundasti terram super stabilitatem suam, suscipe oblationes et
+          preces populi tui: ac, trementis terrae periculis penitus amotis, divinae tuae
+          iracundiae terrores in humanae salutis remedia converte; ut, qui de terra sunt
+          et in terram revertentur, gaudeant se fieri sancta conversatione caelestes.
+          Per Dominum.
+      - name: Postcommunion
+        incipit: "Tuere nos, Domine, quaesumus, tua sancta"
+        source: composed
+        notes: >-
+          Printed p. [109], artifact PDF p. 917, no. 5024.
+        text: |
+          Tuere nos, Domine, quaesumus, tua sancta sumentes: et terram, quam vidimus
+          nostris iniquitatibus trementem, superno munere firma; ut mortalium corda
+          cognoscant, et te indignante talia flagella prodire, et te miserante cessare.
+          Per Dominum.
+    - key: prayers-rain
+      name: Ad petendam pluviam
+      registry: 1962-M-prayers-rain
+      notes: >-
+        Ad petendam pluviam, printed p. [109], artifact PDF p. 917, nos. 5025-5027, read
+        on the page images of the CMAA facsimile. They stand among the Orationes diversae.
+        No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Deus, in quo vivimus, movemur et"
+        source: composed
+        notes: >-
+          Printed p. [109], artifact PDF p. 917, no. 5025.
+        text: |
+          Deus, in quo vivimus, movemur et sumus: pluviam nobis tribue congruentem; ut,
+          praesentibus subsidiis sufficienter adjuti, sempiterna fiducialius appetamus.
+          Per Dominum.
+      - name: Secret
+        incipit: "Oblatis, quaesumus, Domine, placare muneribus: et"
+        source: composed
+        notes: >-
+          Printed p. [109], artifact PDF p. 917, no. 5026.
+        text: |
+          Oblatis, quaesumus, Domine, placare muneribus: et opportunum nobis tribue
+          pluviae sufficientis auxilium. Per Dominum.
+      - name: Postcommunion
+        incipit: "Da nobis, quaesumus, Domine, pluviam salutarem"
+        source: composed
+        notes: >-
+          Printed p. [109], artifact PDF p. 917, no. 5027.
+        text: |
+          Da nobis, quaesumus, Domine, pluviam salutarem: et aridam terrae faciem
+          fluentis caelestibus dignanter infunde. Per Dominum.
+    - key: prayers-fair-weather
+      name: Ad postulandam serenitatem
+      registry: 1962-M-prayers-fair-weather
+      notes: >-
+        Ad postulandam serenitatem, printed p. [109], artifact PDF p. 917, nos. 5028-5030,
+        read on the page images of the CMAA facsimile. They stand among the Orationes
+        diversae. No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Ad te nos, Domine, clamantes exaudi"
+        source: composed
+        notes: >-
+          Printed p. [109], artifact PDF p. 917, no. 5028.
+        text: |
+          Ad te nos, Domine, clamantes exaudi: et aeris serenitatem nobis tribue
+          supplicantibus; ut, qui juste pro peccatis nostris affligimur, misericordia
+          tua praeveniente, clementiam sentiamus. Per Dominum.
+      - name: Secret
+        incipit: "Praeveniat nos, quaesumus, Domine, gratia tua"
+        source: composed
+        notes: >-
+          Printed p. [109], artifact PDF p. 917, no. 5029.
+        text: |
+          Praeveniat nos, quaesumus, Domine, gratia tua semper et subsequatur: et has
+          oblationes, quas pro peccatis nostris nomini tuo consecrandas deferimus,
+          benignus assume; ut, per intercessionem Sanctorum tuorum, cunctis nobis
+          proficiant ad salutem. Per Dominum.
+      - name: Postcommunion
+        incipit: "Quaesumus, omnipotens Deus, clementiam tuam: ut"
+        source: composed
+        notes: >-
+          Printed p. [109], artifact PDF p. 917, no. 5030.
+        text: |
+          Quaesumus, omnipotens Deus, clementiam tuam: ut inundantiam coerceas imbrium,
+          et hilaritatem vultus tui nobis impertiri digneris. Per Dominum nostrum.
+    - key: prayers-storms
+      name: Ad repellendas tempestates
+      registry: 1962-M-prayers-storms
+      notes: >-
+        Ad repellendas tempestates, printed pp. [109]-[110], artifact PDF pp. 917-918,
+        nos. 5031-5033, read on the page images of the CMAA facsimile. They stand among
+        the Orationes diversae. No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "A domo tua, quaesumus, Domine, spiritales"
+        source: composed
+        notes: >-
+          Printed p. [109], artifact PDF p. 917, no. 5031.
+        text: |
+          A domo tua, quaesumus, Domine, spiritales nequitiae repellantur: et aerearum
+          discedat malignitas tempestatum. Per Dominum.
+      - name: Secret
+        incipit: "Offerimus tibi, Domine, laudes et munera"
+        source: composed
+        notes: >-
+          Printed p. [109], artifact PDF p. 917, no. 5032.
+        text: |
+          Offerimus tibi, Domine, laudes et munera, pro concessis beneficiis gratias
+          referentes, et pro concedendis semper suppliciter deprecantes. Per Dominum
+          nostrum.
+      - name: Postcommunion
+        incipit: "Omnipotens sempiterne Deus, qui nos et"
+        source: composed
+        notes: >-
+          Printed p. [110], artifact PDF p. 918, no. 5033.
+        text: |
+          Omnipotens sempiterne Deus, qui nos et castigando sanas, et ignoscendo
+          conservas: praesta supplicibus tuis; ut et tranquillitatibus hujus optatae
+          consolationis laetemur, et dono tuae pietatis semper utamur. Per Dominum.
+    - key: prayers-animal-plague
+      name: Tempore pestis animalium
+      registry: 1962-M-prayers-animal-plague
+      notes: >-
+        Tempore pestis animalium, printed p. [110], artifact PDF p. 918, nos. 5034-5036,
+        read on the page images of the CMAA facsimile. They stand among the Orationes
+        diversae. No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Deus, qui laboribus hominum etiam de"
+        source: composed
+        notes: >-
+          Printed p. [110], artifact PDF p. 918, no. 5034.
+        text: |
+          Deus, qui laboribus hominum etiam de mutis animalibus solacia subrogasti:
+          supplices te rogamus; ut, sine quibus non alitur humana condicio, nostris
+          facias usibus non perire. Per Dominum nostrum.
+      - name: Secret
+        incipit: "Sacrificiis, Domine, placatus oblatis: opem tuam"
+        source: composed
+        notes: >-
+          Printed p. [110], artifact PDF p. 918, no. 5035.
+        text: |
+          Sacrificiis, Domine, placatus oblatis: opem tuam nostris temporibus clementer
+          impende. Per Dominum.
+      - name: Postcommunion
+        incipit: "Benedictionem tuam, Domine, populus fidelis accipiat"
+        source: composed
+        notes: >-
+          Printed p. [110], artifact PDF p. 918, no. 5036.
+        text: |
+          Benedictionem tuam, Domine, populus fidelis accipiat, qua corpore salvetur et
+          mente: et congruam tibi exhibeat servitutem, et propitiationis tuae beneficia
+          semper inveniat. Per Dominum nostrum.
+    - key: prayers-any-need
+      name: Pro quacumque necessitate
+      registry: 1962-M-prayers-any-need
+      notes: >-
+        Pro quacumque necessitate, printed p. [110], artifact PDF p. 918, nos. 5037-5039,
+        read on the page images of the CMAA facsimile. They stand among the Orationes
+        diversae. No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        notes: >-
+          Printed p. [110], artifact PDF p. 918, no. 5037; the words of the Collect of
+          Twenty-second Sunday after Pentecost, printed out again here. The page ends the
+          prayer here Per Dominum.
+        takes_from:
+          mass: pentecost-22
+          proper: Collect
+      - name: Secret
+        notes: >-
+          Printed p. [110], artifact PDF p. 918, no. 5038; the words of the Secret of
+          Twenty-second Sunday after Pentecost, printed out again here. The page ends the
+          prayer here Per Dominum nostrum Jesum Christum, Filium tuum: Qui tecum vivit et
+          regnat in unitate.
+        takes_from:
+          mass: pentecost-22
+          proper: Secret
+      - name: Postcommunion
+        notes: >-
+          Printed p. [110], artifact PDF p. 918, no. 5039; the words of the Postcommunion
+          of Ember Friday of Pentecost, printed out again here. The page ends the prayer
+          here Qui vivis et regnas cum Deo Patre in unitate.
+        takes_from:
+          mass: pentecost-ember-friday
+          proper: Postcommunion
+    - key: prayers-any-tribulation
+      name: In quacumque tribulatione
+      registry: 1962-M-prayers-any-tribulation
+      notes: >-
+        In quacumque tribulatione, printed p. [110], artifact PDF p. 918, nos. 5040-5042,
+        read on the page images of the CMAA facsimile. They stand among the Orationes
+        diversae. No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Ne despicias, omnipotens Deus, populum tuum"
+        source: composed
+        notes: >-
+          Printed p. [110], artifact PDF p. 918, no. 5040.
+        text: |
+          Ne despicias, omnipotens Deus, populum tuum in afflictione clamantem: sed
+          propter gloriam nominis tui tribulatis succurre placatus. Per Dominum nostrum.
+      - name: Secret
+        notes: >-
+          Printed p. [110], artifact PDF p. 918, no. 5041; the words of the Secret of
+          Twenty-first Sunday after Pentecost, printed out again here. The page ends the
+          prayer here Per Dominum.
+        takes_from:
+          mass: pentecost-21
+          proper: Secret
+      - name: Postcommunion
+        incipit: "Tribulationem nostram, quaesumus, Domine, propitius respice"
+        source: composed
+        notes: >-
+          Printed p. [110], artifact PDF p. 918, no. 5042.
+        text: |
+          Tribulationem nostram, quaesumus, Domine, propitius respice: et iram tuae
+          indignationis, quam juste meremur, averte. Per Dominum.
+    - key: prayers-compunction
+      name: Ad petendam compunctionem cordis
+      registry: 1962-M-prayers-compunction
+      notes: >-
+        Ad petendam compunctionem cordis, printed pp. [110]-[111], artifact PDF pp.
+        918-919, nos. 5043-5045, read on the page images of the CMAA facsimile. They stand
+        among the Orationes diversae. No day appoints these prayers; the reader chooses
+        them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Omnipotens et mitissime Deus, qui sitienti"
+        source: composed
+        notes: >-
+          Printed p. [110], artifact PDF p. 918, no. 5043.
+        text: |
+          Omnipotens et mitissime Deus, qui sitienti populo fontem viventis aquae de
+          petra produxisti: educ de cordis nostri duritia lacrimas compunctionis; ut
+          peccata nostra plangere valeamus, remissionemque eorum, te miserante, mereamur
+          accipere. Per Dominum nostrum.
+      - name: Secret
+        incipit: "Hanc oblationem, quaesumus, Domine Deus, quam"
+        source: composed
+        notes: >-
+          Printed p. [111], artifact PDF p. 919, no. 5044.
+        text: |
+          Hanc oblationem, quaesumus, Domine Deus, quam tuae majestati pro peccatis
+          nostris offerimus, propitius respice: et produc de oculis nostris lacrimarum
+          flumina, quibus debita flammarum incendia valeamus exstinguere. Per Dominum.
+      - name: Postcommunion
+        incipit: "Gratiam Spiritus Sancti, Domine Deus, cordibus"
+        source: composed
+        notes: >-
+          Printed p. [111], artifact PDF p. 919, no. 5045.
+        text: |
+          Gratiam Spiritus Sancti, Domine Deus, cordibus nostris clementer infunde: quae
+          nos gemitibus lacrimarum efficiat maculas nostrorum diluere peccatorum; atque
+          optatae nobis, te largiente, indulgentiae praestet effectum. Per Dominum
+          nostrum Jesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate
+          ejusdem.
+    - key: prayers-remission-sins
+      name: Pro remissione peccatorum
+      registry: 1962-M-prayers-remission-sins
+      notes: >-
+        Pro remissione peccatorum, printed p. [111], artifact PDF p. 919, nos. 5046-5048,
+        read on the page images of the CMAA facsimile. They stand among the Orationes
+        diversae. No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Deus, qui nullum respuis, sed quantumvis"
+        source: composed
+        notes: >-
+          Printed p. [111], artifact PDF p. 919, no. 5046.
+        text: |
+          Deus, qui nullum respuis, sed quantumvis peccantibus per paenitentiam pia
+          miseratione placaris: respice propitius ad preces humilitatis nostrae, et
+          illumina corda nostra; ut tua valeamus implere praecepta. Per Dominum nostrum.
+      - name: Secret
+        incipit: "Praesens sacrificium, Domine, quod tibi pro"
+        source: composed
+        notes: >-
+          Printed p. [111], artifact PDF p. 919, no. 5047.
+        text: |
+          Praesens sacrificium, Domine, quod tibi pro delictis nostris offerimus, sit
+          tibi munus acceptum: et tam viventibus quam defunctis proficiat ad salutem.
+          Per Dominum.
+      - name: Postcommunion
+        incipit: "Exaudi preces familiae tuae, omnipotens Deus"
+        source: composed
+        notes: >-
+          Printed p. [111], artifact PDF p. 919, no. 5048.
+        text: |
+          Exaudi preces familiae tuae, omnipotens Deus: et praesta; ut sancta haec, quae
+          a te sumpsimus, incorrupta in nobis, te donante, serventur. Per Dominum
+          nostrum.
+    - key: prayers-tempted
+      name: Pro tentatis et tribulatis
+      registry: 1962-M-prayers-tempted
+      notes: >-
+        Pro tentatis et tribulatis, printed p. [111], artifact PDF p. 919, nos. 5049-5051,
+        read on the page images of the CMAA facsimile. They stand among the Orationes
+        diversae. No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Deus, qui justificas impium, et non"
+        source: composed
+        notes: >-
+          Printed p. [111], artifact PDF p. 919, no. 5049.
+        text: |
+          Deus, qui justificas impium, et non vis mortem peccatoris, majestatem tuam
+          suppliciter deprecamur: ut famulos tuos de tua misericordia confidentes
+          caelesti protegas benignus auxilio, et assidua protectione conserves; ut tibi
+          jugiter famulentur, et nullis tentationibus a te separentur. Per Dominum
+          nostrum Jesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate.
+      - name: Secret
+        incipit: "Hujus, quaesumus, Domine, virtute mysterii, et"
+        source: composed
+        notes: >-
+          Printed p. [111], artifact PDF p. 919, no. 5050.
+        text: |
+          Hujus, quaesumus, Domine, virtute mysterii, et a propriis nos munda delictis,
+          et famulos tuos ab omnibus absolve peccatis. Per Dominum nostrum Jesum
+          Christum, Filium tuum: Qui tecum vivit et regnat in unitate.
+      - name: Postcommunion
+        incipit: "Purificent nos, quaesumus, Domine, sacramenta quae"
+        source: composed
+        notes: >-
+          Printed p. [111], artifact PDF p. 919, no. 5051.
+        text: |
+          Purificent nos, quaesumus, Domine, sacramenta quae sumpsimus: et famulos tuos
+          ab omni culpa liberos esse concede; ut, qui conscientiae reatu constringuntur,
+          caelestis remedii plenitudine glorientur. Per Dominum nostrum Jesum Christum,
+          Filium tuum: Qui tecum vivit et regnat in unitate.
+    - key: prayers-evil-thoughts
+      name: Ad repellendas malas cogitationes
+      registry: 1962-M-prayers-evil-thoughts
+      notes: >-
+        Ad repellendas malas cogitationes, printed pp. [111]-[112], artifact PDF pp.
+        919-920, nos. 5052-5054, read on the page images of the CMAA facsimile. They stand
+        among the Orationes diversae. No day appoints these prayers; the reader chooses
+        them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Omnipotens et mitissime Deus, respice propitius"
+        source: composed
+        notes: >-
+          Printed p. [111], artifact PDF p. 919, no. 5052.
+        text: |
+          Omnipotens et mitissime Deus, respice propitius ad preces nostras: et libera
+          corda nostra de malarum tentationibus cogitationum; ut Sancti Spiritus dignum
+          fieri habitaculum mereamur. Per Dominum nostrum Jesum Christum, Filium tuum:
+          Qui tecum vivit et regnat in unitate ejusdem.
+      - name: Secret
+        incipit: "Has tibi, Domine, offerimus oblationes pro"
+        source: composed
+        notes: >-
+          Printed p. [112], artifact PDF p. 920, no. 5053.
+        text: |
+          Has tibi, Domine, offerimus oblationes pro salute nostra: quatenus animas
+          nostras ab immundis cogitationibus purges, illaesasque custodias, et Sancti
+          Spiritus gratia illuminare digneris. Per Dominum nostrum Jesum Christum,
+          Filium tuum: Qui tecum vivit et regnat in unitate ejusdem.
+      - name: Postcommunion
+        incipit: "Deus, qui illuminas omnem hominem venientem"
+        source: composed
+        notes: >-
+          Printed p. [112], artifact PDF p. 920, no. 5054.
+        text: |
+          Deus, qui illuminas omnem hominem venientem in hunc mundum: illumina,
+          quaesumus, corda nostra gratiae tuae splendore; ut digna ac placita majestati
+          tuae cogitare semper et te sincere diligere valeamus. Per Dominum.
+    - key: prayers-continence
+      name: Ad postulandam continentiam
+      registry: 1962-M-prayers-continence
+      notes: >-
+        Ad postulandam continentiam, printed p. [112], artifact PDF p. 920, nos.
+        5055-5057, read on the page images of the CMAA facsimile. They stand among the
+        Orationes diversae. No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: Ure igne Sancti Spiritus renes nostros
+        source: composed
+        notes: >-
+          Printed p. [112], artifact PDF p. 920, no. 5055.
+        text: |
+          Ure igne Sancti Spiritus renes nostros et cor nostrum, Domine: ut tibi casto
+          corpore serviamus, et mundo corde placeamus. Per Dominum nostrum Jesum
+          Christum, Filium tuum: Qui tecum vivit et regnat in unitate ejusdem.
+      - name: Secret
+        incipit: "Dirumpe, Domine, vincula peccatorum nostrorum: et"
+        source: composed
+        notes: >-
+          Printed p. [112], artifact PDF p. 920, no. 5056.
+        text: |
+          Dirumpe, Domine, vincula peccatorum nostrorum: et, ut sacrificare tibi hostiam
+          laudis absoluta libertate ac munda mente possimus, retribue quae ante
+          tribuisti; et salva nos per indulgentiam, quos dignatus es salvare per
+          gratiam. Per Dominum.
+      - name: Postcommunion
+        incipit: "Domine, adjutor et protector noster, adjuva"
+        source: composed
+        notes: >-
+          Printed p. [112], artifact PDF p. 920, no. 5057.
+        text: |
+          Domine, adjutor et protector noster, adjuva nos: et refloreat cor et caro
+          nostra vigore pudicitiae et castimoniae novitate; ut per hoc sacrificium, quod
+          tuae obtulimus pietati, ab omnibus tentationibus emundemur. Per Dominum
+          nostrum Jesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate.
+    - key: prayers-humility
+      name: Ad postulandam humilitatem
+      registry: 1962-M-prayers-humility
+      notes: >-
+        Ad postulandam humilitatem, printed p. [112], artifact PDF p. 920, nos. 5058-5060,
+        read on the page images of the CMAA facsimile. They stand among the Orationes
+        diversae. No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Deus, qui superbis resistis et gratiam"
+        source: composed
+        notes: >-
+          Printed p. [112], artifact PDF p. 920, no. 5058.
+        text: |
+          Deus, qui superbis resistis et gratiam praestas humilibus: concede nobis verae
+          humilitatis virtutem, cujus in se formam fidelibus Unigenitus tuus exhibuit;
+          ut numquam indignationem tuam provocemus elati, sed potius gratiae tuae
+          capiamus dona subjecti. Per eundem Dominum.
+      - name: Secret
+        incipit: "Haec oblatio, Domine, quaesumus, verae nobis"
+        source: composed
+        notes: >-
+          Printed p. [112], artifact PDF p. 920, no. 5059.
+        text: |
+          Haec oblatio, Domine, quaesumus, verae nobis humilitatis gratiam obtineat:
+          simulque a cordibus nostris concupiscentiam carnis et oculorum atque
+          ambitionem saeculi auferat; quatenus sobrie, juste pieque viventes, praemia
+          consequamur aeterna. Per Dominum nostrum.
+      - name: Postcommunion
+        incipit: "Hujus, Domine, sacramenti perceptio peccatorum nostrorum"
+        source: composed
+        notes: >-
+          Printed p. [112], artifact PDF p. 920, no. 5060.
+        text: |
+          Hujus, Domine, sacramenti perceptio peccatorum nostrorum maculas abstergat: et
+          nos per humilitatis exhibitionem ad caelestia regna perducat. Per Dominum.
+    - key: prayers-patience
+      name: Ad postulandam patientiam
+      registry: 1962-M-prayers-patience
+      notes: >-
+        Ad postulandam patientiam, printed pp. [112]-[113], artifact PDF pp. 920-921, nos.
+        5061-5063, read on the page images of the CMAA facsimile. They stand among the
+        Orationes diversae. No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Deus, qui Unigeniti tui patientia antiqui"
+        source: composed
+        notes: >-
+          Printed p. [112], artifact PDF p. 920, no. 5061.
+        text: |
+          Deus, qui Unigeniti tui patientia antiqui hostis contrivisti superbiam: da
+          nobis, quaesumus, quae idem pie pro nobis pertulit, digne recolere; sicque,
+          exemplo ejus, nobis adversantia aequanimiter tolerare. Per eundem Dominum
+          nostrum.
+      - name: Secret
+        incipit: "Munera nostrae oblationis, quaesumus, Domine, suscipe"
+        source: composed
+        notes: >-
+          Printed p. [113], artifact PDF p. 921, no. 5062.
+        text: |
+          Munera nostrae oblationis, quaesumus, Domine, suscipe placatus: quae, ut nobis
+          patientiae donum largiri digneris, majestati tuae devota offerimus actione.
+          Per Dominum nostrum Jesum Christum, Filium tuum: Qui tecum vivit et regnat in
+          unitate.
+      - name: Postcommunion
+        incipit: "Mysteria, Domine, sacrosancta quae sumpsimus, amissam"
+        source: composed
+        notes: >-
+          Printed p. [113], artifact PDF p. 921, no. 5063.
+        text: |
+          Mysteria, Domine, sacrosancta quae sumpsimus, amissam nobis, quaesumus,
+          reconcilient gratiam: atque munus patientiae in illatis omnibus, semper et
+          ubique protegendo, impertiant. Per Dominum.
+    - key: prayers-charity
+      name: Ad postulandam caritatem
+      registry: 1962-M-prayers-charity
+      notes: >-
+        Ad postulandam caritatem, printed p. [113], artifact PDF p. 921, nos. 5064-5066,
+        read on the page images of the CMAA facsimile. They stand among the Orationes
+        diversae. No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Deus, qui diligentibus te facis cuncta"
+        source: composed
+        notes: >-
+          Printed p. [113], artifact PDF p. 921, no. 5064.
+        text: |
+          Deus, qui diligentibus te facis cuncta prodesse: da cordibus nostris
+          inviolabilem tuae caritatis affectum; ut desideria, de tua inspiratione
+          concepta, nulla possint tentatione mutari. Per Dominum nostrum.
+      - name: Secret
+        incipit: "Deus, qui nos ad imaginem tuam"
+        source: composed
+        notes: >-
+          Printed p. [113], artifact PDF p. 921, no. 5065.
+        text: |
+          Deus, qui nos ad imaginem tuam sacramentis renovas et praeceptis: perfice
+          gressus nostros in semitis tuis; ut caritatis donum, quod fecisti a nobis
+          sperari, per haec, quae offerimus sacrificia, facias veraciter apprehendi. Per
+          Dominum.
+      - name: Postcommunion
+        incipit: "Sancti Spiritus gratia, quaesumus, Domine, corda"
+        source: composed
+        notes: >-
+          Printed p. [113], artifact PDF p. 921, no. 5066. The page prints «Spiritu
+          Sancti» at the end; the missing letter is supplied.
+        text: |
+          Sancti Spiritus gratia, quaesumus, Domine, corda nostra illuminet: et
+          perfectae caritatis dulcedine abundanter reficiat. Per Dominum nostrum Jesum
+          Christum, Filium tuum: Qui tecum vivit et regnat in unitate ejusdem Spiritus
+          Sancti.
+    - key: prayers-friends
+      name: Pro devotis amicis
+      registry: 1962-M-prayers-friends
+      notes: >-
+        Pro devotis amicis, printed p. [113], artifact PDF p. 921, nos. 5067-5069, read on
+        the page images of the CMAA facsimile. They stand among the Orationes diversae. No
+        day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Deus, qui caritatis dona per gratiam"
+        source: composed
+        notes: >-
+          Printed p. [113], artifact PDF p. 921, no. 5067.
+        text: |
+          Deus, qui caritatis dona per gratiam Sancti Spiritus tuorum fidelium cordibus
+          infudisti: da famulis et famulabus tuis, pro quibus tuam deprecamur
+          clementiam, salutem mentis et corporis; ut te tota virtute diligant et, quae
+          tibi placita sunt, tota dilectione perficiant. Per Dominum nostrum Jesum
+          Christum, Filium tuum: Qui tecum vivit et regnat in unitate ejusdem.
+      - name: Secret
+        incipit: "Miserere, quaesumus, Domine, famulis et famulabus"
+        source: composed
+        notes: >-
+          Printed p. [113], artifact PDF p. 921, no. 5068.
+        text: |
+          Miserere, quaesumus, Domine, famulis et famulabus tuis, pro quibus hoc
+          sacrificium laudis tuae offerimus majestati: ut, per haec sancta, supernae
+          benedictionis gratiam obtineant, et gloriam aeternae beatitudinis acquirant.
+          Per Dominum.
+      - name: Postcommunion
+        incipit: "Divina libantes mysteria, quaesumus, Domine: ut"
+        source: composed
+        notes: >-
+          Printed p. [113], artifact PDF p. 921, no. 5069.
+        text: |
+          Divina libantes mysteria, quaesumus, Domine: ut haec salutaria sacramenta
+          illis proficiant ad prosperitatem et pacem; pro quorum quarumque dilectione
+          haec tuae obtulimus majestati. Per Dominum.
+    - key: prayers-enemies
+      name: Pro inimicis
+      registry: 1962-M-prayers-enemies
+      notes: >-
+        Pro inimicis, printed pp. [113]-[114], artifact PDF pp. 921-922, nos. 5070-5072,
+        read on the page images of the CMAA facsimile. They stand among the Orationes
+        diversae. No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Deus, pacis caritatisque amator et custos"
+        source: composed
+        notes: >-
+          Printed p. [113], artifact PDF p. 921, no. 5070.
+        text: |
+          Deus, pacis caritatisque amator et custos: da omnibus inimicis nostris pacem
+          caritatemque veram; et cunctorum eis remissionem tribue peccatorum, nosque ab
+          eorum insidiis potenter eripe. Per Dominum.
+      - name: Secret
+        incipit: "Oblatis, quaesumus, Domine, placare muneribus: et"
+        source: composed
+        notes: >-
+          Printed p. [113], artifact PDF p. 921, no. 5071.
+        text: |
+          Oblatis, quaesumus, Domine, placare muneribus: et nos ab inimicis nostris
+          clementer eripe, eisque indulgentiam tribue delictorum. Per Dominum nostrum.
+      - name: Postcommunion
+        incipit: "Haec nos communio, Domine, eruat a"
+        source: composed
+        notes: >-
+          Printed p. [114], artifact PDF p. 922, no. 5072.
+        text: |
+          Haec nos communio, Domine, eruat a delictis: et ab inimicorum defendat
+          insidiis. Per Dominum.
+    - key: prayers-captives
+      name: Pro captivis
+      registry: 1962-M-prayers-captives
+      notes: >-
+        Pro captivis, printed p. [114], artifact PDF p. 922, nos. 5073-5075, read on the
+        page images of the CMAA facsimile. They stand among the Orationes diversae. No day
+        appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Deus, qui beatum Petrum Apostolum, a"
+        source: composed
+        notes: >-
+          Printed p. [114], artifact PDF p. 922, no. 5073.
+        text: |
+          Deus, qui beatum Petrum Apostolum, a vinculis absolutum, illaesum abire
+          fecisti: famulorum tuorum in captivitate positorum vincula absolve; eosque
+          ipsius meritis illaesos abire concede. Per Dominum.
+      - name: Secret
+        incipit: "Super has, quaesumus, Domine, hostias benedictio"
+        source: composed
+        notes: >-
+          Printed p. [114], artifact PDF p. 922, no. 5074.
+        text: |
+          Super has, quaesumus, Domine, hostias benedictio copiosa descendat: quae
+          captivorum horum vincula solvat, et de eorum liberatione nos cito laetificet.
+          Per Dominum.
+      - name: Postcommunion
+        incipit: "Preces nostras, quaesumus, Domine, clementer exaudi"
+        source: composed
+        notes: >-
+          Printed p. [114], artifact PDF p. 922, no. 5075.
+        text: |
+          Preces nostras, quaesumus, Domine, clementer exaudi: et per haec sacramenta,
+          quae sumpsimus, famulos tuos a vinculis eorum captivitatis absolve. Per
+          Dominum.
+    - key: prayers-captive
+      name: "Pro captivis: eadem oratio in singulari"
+      registry: 1962-M-prayers-captive
+      notes: >-
+        Pro captivis: eadem oratio in singulari, printed p. [114], artifact PDF p. 922,
+        nos. 5076-5078, read on the page images of the CMAA facsimile. They stand among
+        the Orationes diversae. No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Deus, qui beatum Petrum Apostolum, a"
+        source: composed
+        notes: >-
+          Printed p. [114], artifact PDF p. 922, no. 5076.
+        text: |
+          Deus, qui beatum Petrum Apostolum, a vinculis absolutum, illaesum abire
+          fecisti: famuli tui in captivitate positi vincula absolve; eumque ipsius
+          meritis illaesum abire concede. Per Dominum.
+      - name: Secret
+        incipit: "Super has, quaesumus, Domine, hostias benedictio"
+        source: composed
+        notes: >-
+          Printed p. [114], artifact PDF p. 922, no. 5077.
+        text: |
+          Super has, quaesumus, Domine, hostias benedictio copiosa descendat: quae
+          captivi hujus vincula solvat, et de ejus liberatione nos cito laetificet. Per
+          Dominum nostrum.
+      - name: Postcommunion
+        incipit: "Preces nostras, quaesumus, Domine, clementer exaudi"
+        source: composed
+        notes: >-
+          Printed p. [114], artifact PDF p. 922, no. 5078.
+        text: |
+          Preces nostras, quaesumus, Domine, clementer exaudi: et per haec sacramenta,
+          quae sumpsimus, famulum tuum a vinculis suae captivitatis absolve. Per Dominum
+          nostrum Jesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate.
+    - key: prayers-seafarers
+      name: Pro navigantibus
+      registry: 1962-M-prayers-seafarers
+      notes: >-
+        Pro navigantibus, printed p. [114], artifact PDF p. 922, nos. 5079-5081, read on
+        the page images of the CMAA facsimile. They stand among the Orationes diversae. No
+        day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Deus, qui transtulisti patres nostros per"
+        source: composed
+        notes: >-
+          Printed p. [114], artifact PDF p. 922, no. 5079.
+        text: |
+          Deus, qui transtulisti patres nostros per Mare Rubrum, et transvexisti eos per
+          aquam nimiam, laudem tui nominis decantantes: te suppliciter deprecamur; ut in
+          navi famulos tuos, repulsis adversitatibus, portu semper optabili cursuque
+          tranquillo tuearis. Per Dominum.
+      - name: Secret
+        incipit: "Suscipe, quaesumus, Domine, preces famulorum tuorum"
+        source: composed
+        notes: >-
+          Printed p. [114], artifact PDF p. 922, no. 5080.
+        text: |
+          Suscipe, quaesumus, Domine, preces famulorum tuorum, cum oblationibus
+          hostiarum: et eos, pro quibus tua mysteria celebramus, ab omnibus defende
+          periculis. Per Dominum.
+      - name: Postcommunion
+        incipit: "Sanctificati divino mysterio, majestatem tuam, Domine"
+        source: composed
+        notes: >-
+          Printed p. [114], artifact PDF p. 922, no. 5081.
+        text: |
+          Sanctificati divino mysterio, majestatem tuam, Domine, suppliciter deprecamur
+          et petimus: ut famulos tuos, quos donis facis caelestibus memorari; per lignum
+          sanctae Crucis, et a peccatis abstrahas, et a periculis cunctis miseratus
+          eripias. Per Dominum.
+    - key: prayers-living
+      name: Pro salute vivorum
+      registry: 1962-M-prayers-living
+      notes: >-
+        Pro salute vivorum, printed pp. [114]-[115], artifact PDF pp. 922-923, nos.
+        5082-5084, read on the page images of the CMAA facsimile. They stand among the
+        Orationes diversae. No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        notes: >-
+          Printed p. [114], artifact PDF p. 922, no. 5082; the words of the Oratio super
+          populum of Saturday of the Third Week of Lent, printed out again here. The page
+          ends the prayer here Per Dominum nostrum.
+        takes_from:
+          mass: lent-3-saturday
+          proper: Oratio super populum
+      - name: Secret
+        incipit: "Propitiare, Domine, supplicationibus nostris, et has"
+        source: composed
+        notes: >-
+          Printed p. [115], artifact PDF p. 923, no. 5083.
+        text: |
+          Propitiare, Domine, supplicationibus nostris, et has oblationes fidelium
+          tuorum, quas tibi pro incolumitate eorum offerimus, benignus assume: et, ut
+          nullius sit irritum votum, nullius vacua postulatio, praesta, quaesumus; ut,
+          quod fideliter petimus, efficaciter consequamur. Per Dominum.
+      - name: Postcommunion
+        incipit: "Da fidelibus tuis, quaesumus, Domine, in"
+        source: composed
+        notes: >-
+          Printed p. [115], artifact PDF p. 923, no. 5084.
+        text: |
+          Da fidelibus tuis, quaesumus, Domine, in tua fide et sinceritate constantiam:
+          ut, in caritate divina firmati, nullis tentationibus ab ejus integritate
+          vellantur. Per Dominum.
+    - key: prayers-living-dead
+      name: Pro vivis et defunctis
+      registry: 1962-M-prayers-living-dead
+      notes: >-
+        Pro vivis et defunctis, printed p. [115], artifact PDF p. 923, nos. 5085-5087,
+        read on the page images of the CMAA facsimile. They stand among the Orationes
+        diversae. No day appoints these prayers; the reader chooses them.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          These are prayers added to those of the Mass that is said. They have no Mass
+          around them, and no Mass part is missing from them.
+      propers:
+      - name: Collect
+        incipit: "Omnipotens sempiterne Deus, qui vivorum dominaris"
+        source: composed
+        notes: >-
+          Printed p. [115], artifact PDF p. 923, no. 5085.
+        text: |
+          Omnipotens sempiterne Deus, qui vivorum dominaris simul et mortuorum,
+          omniumque misereris, quos tuos fide et opere futuros esse praenoscis: te
+          supplices exoramus; ut, pro quibus effundere preces decrevimus, quosque vel
+          praesens saeculum adhuc in carne retinet, vel futurum jam exutos corpore
+          suscepit, intercedentibus omnibus Sanctis tuis, pietatis tuae clementia omnium
+          delictorum suorum veniam consequantur. Per Dominum.
+      - name: Secret
+        incipit: "Deus, cui soli cognitus est numerus"
+        source: composed
+        notes: >-
+          Printed p. [115], artifact PDF p. 923, no. 5086.
+        text: |
+          Deus, cui soli cognitus est numerus electorum in superna felicitate locandus:
+          tribue, quaesumus; ut, intercedentibus omnibus Sanctis tuis, universorum, quos
+          in oratione commendatos suscepimus, et omnium fidelium nomina, beatae
+          praedestinationis liber adscripta retineat. Per Dominum.
+      - name: Postcommunion
+        incipit: "Purificent nos, quaesumus, omnipotens et misericors"
+        source: composed
+        notes: >-
+          Printed p. [115], artifact PDF p. 923, no. 5087.
+        text: |
+          Purificent nos, quaesumus, omnipotens et misericors Deus, sacramenta quae
+          sumpsimus: et, intercedentibus omnibus Sanctis tuis, praesta; ut hoc tuum
+          sacramentum non sit nobis reatus ad poenam, sed intercessio salutaris ad
+          veniam: sit ablutio scelerum, sit fortitudo fragilium, sit contra omnia mundi
+          pericula firmamentum: sit vivorum atque mortuorum fidelium remissio omnium
+          delictorum. Per Dominum nostrum.
