@@ -69,7 +69,10 @@ MASS_INDEX = "propers.yaml"
 COMPANION_SCHEMAS = {
     "triptych-calendar-rubrics/v1": "calendar-rubrics",
     "triptych-calendar-titles/v1": "mass-propers",
+    "triptych-everyday-names/v1": "mass-propers",
     "triptych-kalendarium/v1": "calendar-rubrics",
+    "triptych-reading-hints/v1": "mass-propers",
+    "triptych-saint-names/v1": "mass-propers",
 }
 
 # The identity of the book a calendar's masses are printed in. Since
