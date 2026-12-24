@@ -5292,8 +5292,10 @@ window.Triptych = (function () {
     let prayers = true;
     root.querySelectorAll('.proper').forEach(function (proper) {
       const absences = Array.from(proper.querySelectorAll('.unit-absence[data-unit-absence]:not([lang="es"])'));
-      if (!absences.length || proper.querySelector('.composed, .passage') || proper.querySelector('.proper') ||
-          !proper.querySelector('.published-prayer-link, .published-latin-link, .january-missal-source')) return;
+      const links = proper.querySelectorAll('.published-prayer-link, .published-latin-link, .january-missal-source');
+      if (!absences.length || !links.length || proper.querySelector('.composed, .passage') || proper.querySelector('.proper')) return;
+      // Paper prints the address, for it has nothing else to give of this text.
+      links.forEach(function (link) { link.setAttribute('data-only-here', ''); });
       absences.forEach(function (note) {
         note.getAttribute('data-unit-absence').split(' ').forEach(function (one) {
           const pair = one.split(':');
@@ -5309,7 +5311,7 @@ window.Triptych = (function () {
     return 'This Missal’s ' + (prayers ? 'own prayers' : 'other texts') + [
       closed.length ? ' may not be published here in ' + listed(closed, 'or') : '',
       pending.length ? ' are not given here in ' + listed(pending, 'or') + ' yet' : ''
-    ].filter(Boolean).join(' and') + '; the link at each leads to where it can be read.';
+    ].filter(Boolean).join(' and') + '; at each stands where it can be read.';
   }
 
   /** Where the page's words come from: said once at its head, marked at each unit. */

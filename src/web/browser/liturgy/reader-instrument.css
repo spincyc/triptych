@@ -2315,7 +2315,9 @@ body:has(.reader-instrument) > .site-footer,
 }
 .missal-publisher-dialog iframe { width: 100%; flex: 1; border: 0; }
 @media print {
-  .missal-publisher-dialog[open], .published-prayer-link, .published-latin-link { display: none; }
+  .missal-publisher-dialog[open], :is(.published-prayer-link, .published-latin-link):not([data-only-here]) { display: none; }
+  .reader-instrument .reader-document [data-only-here] { display: block; margin: 0.2rem 0; color: inherit; font-size: 0.8rem; text-decoration: none; overflow-wrap: anywhere; }
+  .reader-instrument .reader-document [data-only-here]::after { content: ": " attr(href); }
 }
 /* The statement of when a part is said stands over it; one rule runs beside all it governs. */
 .reader-instrument .order-when {
