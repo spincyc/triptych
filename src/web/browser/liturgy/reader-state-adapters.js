@@ -2534,22 +2534,33 @@
     return branch && branch.season !== undefined ? branch.season : derived && derived.season;
   }
 
-  /** The days commemorated today that have a Mass of their own, with their kind. */
+  /** Every prayer of the day's Mass in order, with the Mass it is taken from. */
+  function orationSeries(branch) {
+    const series = branch.orations && (branch.orations.all || branch.orations.low_mass) || [];
+    return series.flatMap(function (unit) { return unit.members || [unit]; });
+  }
+
+  /**
+   * The days commemorated today, with their kind and the Mass their prayers come
+   * from. An Advent feria has its Sunday's prayers and no Gospel, so it is a kind
+   * of its own.
+   */
   function commemoratedDays(branch) {
     const ids = (branch.losers || []).filter(function (one) {
       return one.disposition === 'commemorated';
     }).map(function (one) { return one.id; });
     return (branch.candidates || []).filter(function (one) {
-      return one.key && ids.includes(one.id);
-    }).map(function (one) { return {key: one.key, nature: one.nature}; });
+      return ids.includes(one.id);
+    }).map(function (one) {
+      const prayer = one.key ? null : orationSeries(branch).find(function (row) { return row.of === one.id; });
+      return {key: one.key || prayer && prayer.source_key || null,
+        nature: one.basis === 'advent-feria' ? one.basis : one.nature};
+    });
   }
 
   /** The commemorated days in the order of their prayers, or null where one has none. */
   function commemorationOrder(branch) {
-    const series = branch.orations && (branch.orations.all || branch.orations.low_mass) || [];
-    const keys = series.flatMap(function (unit) {
-      return (unit.members || [unit]).map(function (one) { return one.source_key; });
-    });
+    const keys = orationSeries(branch).map(function (one) { return one.source_key; });
     const days = commemoratedDays(branch);
     return days.every(function (day) { return keys.includes(day.key); })
       ? days.sort(function (a, b) { return keys.indexOf(a.key) - keys.indexOf(b.key); }) : null;

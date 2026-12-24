@@ -306,9 +306,11 @@ locus = "Holy Saturday (Bonn PDF 371, printed p. 267; Tours 1922 PDF 383-384, pr
 # Where another Gospel is read, St John is never shown. The day page fills the
 # place with the Gospel named here or, when a day is commemorated, with that of
 # the day commemorated first (Additiones IX n. 2). It stays open where that Gospel
-# is not held or begins like the Gospel of the Mass, on Rogation Monday, and for a
-# vigil commemorated on a feria: General Rubrics XIII n. 2 does not read a Lenten
-# or Ember vigil's Gospel at the end, while Additiones IX n. 1 reads every vigil's.
+# is not held or begins like the Gospel of the Mass. A vigil's Gospel is read in a
+# Lenten or Ember ferial Mass too: so Additiones IX n. 1, St Matthias (Bonn PDF
+# 653) and St Matthew (Bonn PDF 888), against General Rubrics XIII n. 2. The
+# Rogations have theirs on the Monday alone (Bonn PDF 694), never on 25 April
+# (Bonn PDF 692).
 # The rule for a commemorated feast with a "strictly proper" Gospel (Additiones IX
 # n. 3) is not applied: which feasts those are has not been worked out here.
 [ordinary_usage.last_gospel]
@@ -325,11 +327,11 @@ saint_john = [
 ]
 commemorated = ["sunday", "feria", "vigil"]
 note = "This day is commemorated in the Mass, so its Gospel is read here in place of the beginning of St John."
-# The book has this Sunday's Mass said later in the week when a feast of
-# 25-28 December takes its day (Additiones I n. 6), and the pages of those feasts
-# say nothing of its commemoration or its Gospel.
-left_open = ["sunday-within-octave-of-nativity"]
-rogation_monday = "rogation-mass"
+# On these days a feast takes the Sunday within the octave. Divino afflatu III.2
+# (AAS 3, 1911, p. 642) commemorates a Sunday under such a feast; Additiones I n. 6
+# and IX n. 1 have this one moved with its Office, and the pages of the feasts say
+# nothing of it. The place stays open when one of them is a Sunday.
+open_sundays = ["12-26", "12-27", "12-28"]
 
 # Explicit directions from the earlier book for the formularies recovered here.
 # General Rubrics XIII (Bonn PDF 43) appoints Ite when the Gloria is said and

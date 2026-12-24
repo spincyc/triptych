@@ -347,9 +347,11 @@
     const office = context && context.office;
     if (!office) return true;
     if (office.settled !== true || !['said', 'additional'].includes(office.standing)) return null;
-    if ((office.commemorated || []).some((day) => rule.commemorated.includes(day.nature))) return null;
-    return selected.mass !== rule.rogation_monday &&
-      offsetFrom(context.anchors, 'easter', context.date) === 36 ? null : true;
+    if ((office.commemorated || []).some((day) =>
+      day.key !== selected.mass && rule.commemorated.includes(day.nature))) return null;
+    const day = isoDay(context.date);
+    return day !== null && new Date(day).getUTCDay() === 0 &&
+      rule.open_sundays.includes(context.date.slice(5)) ? null : true;
   }
 
   /**
@@ -373,8 +375,7 @@
     if (!rule.commemorated || rule.saint_john.some(at) || usage.requiem.masses.includes(selected.mass) ||
         !office || office.settled !== true || office.standing !== 'said') return null;
     const first = (office.commemorated || []).find((day) => rule.commemorated.includes(day.nature));
-    if (!first || rule.left_open.includes(first.key) ||
-        (first.nature === 'vigil' && office.winner && office.winner.nature === 'feria')) return null;
+    if (!first || !first.key) return null;
     return {mass: first.key, proper: 'Gospel', note: rule.note, locus: rule.locus, conditional: false};
   }
 

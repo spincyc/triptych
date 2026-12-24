@@ -1666,7 +1666,7 @@ def pre_1955_usage_table(source: dict, sources: Path, name: str) -> dict:
     requiem = result["requiem"]["masses"]
     requiem.extend(key for key, mass in sorted(masses.items())
                    if mass.get("kind") == "requiem" and key not in requiem)
-    last = placed(usage["last_gospel"], {"another", "saint_john", "commemorated", "note", "left_open", "rogation_monday"}, "last_gospel")
+    last = placed(usage["last_gospel"], {"another", "saint_john", "commemorated", "note", "open_sundays"}, "last_gospel")
     named = set()
     for pair in [*last["another"], *last["saint_john"]]:
         fields = {"mass", "form"}
@@ -1681,10 +1681,11 @@ def pre_1955_usage_table(source: dict, sources: Path, name: str) -> dict:
         if pair["form"] not in ({form["id"] for form in masses[pair["mass"]].get("forms", [])} or {"main"}):
             raise SourceError(f"{name}: invalid last Gospel form {pair}")
     if (not isinstance(last["commemorated"], list) or not last["commemorated"]
-            or not set(last["commemorated"]) <= {"sunday", "feria", "vigil"} or last["rogation_monday"] not in masses
+            or not set(last["commemorated"]) <= {"sunday", "feria", "vigil"}
             or not isinstance(last["note"], str) or not last["note"].strip()
-            or not isinstance(last["left_open"], list) or not set(last["left_open"]) <= masses.keys()):
-        raise SourceError(f"{name}: ordinary_usage last_gospel names an unknown kind of day or Mass, or lacks its note")
+            or not isinstance(last["open_sundays"], list)
+            or not all(isinstance(day, str) and re.fullmatch(r"\d{2}-\d{2}", day) for day in last["open_sundays"])):
+        raise SourceError(f"{name}: ordinary_usage last_gospel names an unknown kind of day or date, or lacks its note")
     result["last_gospel"] = last
     return {"ordinary_usage": result}
 

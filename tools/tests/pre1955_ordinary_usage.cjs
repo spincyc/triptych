@@ -110,10 +110,16 @@ check('commemoratione-omnium-fidelium-defunctorum', 'first', JOHN, [], [],
 for (const mass of ['vigil-nativity-lord', 'holy-family']) {
   check(mass, null, JOHN, [], [], dated('2028-12-24', '2028-04-16', {commemorated: [{key: 'advent-4', nature: 'sunday'}]}));
 }
-// Rogation Monday: only the Rogation Mass itself keeps St John.
-check('invention-holy-cross', null, [], [], JOHN, dated('2027-05-03', '2027-03-28'));
-check('invention-holy-cross', null, JOHN, [], [], dated('2027-05-04', '2027-03-28'));
-check('rogation-mass', null, JOHN, [], [], dated('2027-05-03', '2027-03-28', {standing: 'additional'}));
+// Rogation Monday is a feria with its own Gospel; the Litanies themselves are not.
+check('invention-holy-cross', null, [], [], JOHN,
+  dated('2027-05-03', '2027-03-28', {commemorated: [{key: 'rogation-mass', nature: 'feria'}]}));
+check('s-monicae-viduae', null, JOHN, [], [],
+  dated('2027-05-04', '2027-03-28', {commemorated: [{key: 'rogation-mass', nature: 'additional-mass'}]}));
+check('rogation-mass', null, JOHN, [], [], dated('2027-05-03', '2027-03-28',
+  {standing: 'additional', commemorated: [{key: 'rogation-mass', nature: 'feria'}]}));
+// Of the Sunday that a feast of 26-28 December displaces the books disagree.
+check('third-day-within-octave-s-ioannis', null, [], [], JOHN, dated('2026-12-27', '2027-03-28'));
+check('third-day-within-octave-s-ioannis', null, JOHN, [], [], dated('2027-12-27', '2028-04-16'));
 // A day that is not settled decides nothing about it.
 check('pentecost-10', null, [], [], JOHN, dated('2027-07-25', '2027-03-28', {settled: false}));
 
@@ -136,9 +142,10 @@ assert.equal(source('s-iacobi-apostoli', {commemorated: [sunday]}), 'pentecost-1
 // Two such days: the one commemorated first, whichever it is.
 assert.equal(source('s-petri-damiani', {commemorated: [lent, vigil]}), 'lent-1-monday');
 assert.equal(source('s-petri-damiani', {commemorated: [vigil, lent]}), 'vigil-saint-matthias');
-// The general rubric and the later addition disagree on a vigil in Lent.
-assert.equal(source('lent-2-tuesday', {winner: {nature: 'feria'}, commemorated: [vigil]}), null);
-assert.equal(source('s-ioannis', {commemorated: [{key: 'sunday-within-octave-of-nativity', nature: 'sunday'}]}), null);
+// St Matthias's own page reads his Vigil's Gospel in the Lenten ferial Mass.
+assert.equal(source('lent-2-tuesday', {winner: {nature: 'feria'}, commemorated: [vigil]}), 'vigil-saint-matthias');
+assert.equal(source('invention-holy-cross', {commemorated: [{key: 'rogation-mass', nature: 'feria'}]}), 'rogation-mass');
+assert.equal(source('invention-holy-cross', {commemorated: [{key: null, nature: 'feria'}]}), null);
 assert.equal(source('s-iacobi-apostoli', {commemorated: [{key: 'x', nature: 'feast'}]}), null);
 assert.equal(source('s-iacobi-apostoli', {commemorated: null}), null);
 for (const office of [null, {settled: false, commemorated: [sunday]}, {standing: 'additional', commemorated: [sunday]}]) {
@@ -210,5 +217,23 @@ if (days) {
   assert.equal(last('2026-12-25', 'nativitate-domini-octave', 'day'), 'epiphania-domini Matthew 2:1-12');
   assert.equal(last('2026-12-25', 'nativitate-domini-octave', 'dawn'), null);
   assert.equal(last('2026-12-27', 'third-day-within-octave-s-ioannis'), 'open');
-  assert.equal(last('2027-05-03', 'invention-holy-cross'), 'open');
+  // Palm Sunday: the note tells the private Mass from the one after the procession.
+  const palms = read('2027-03-21', 'palm-sunday');
+  const palmGospel = palms.events.find(event => event.id.startsWith('last-gospel/'));
+  assert.equal(palmGospel.id.split('/')[2], 'blessing-of-palms');
+  assert.match(palmGospel.seat.frameNote.text, /private Masses.*follows the procession ends with St John/);
+  assert(palms.ordinaryUnresolved.some(row => row.element === john));
+  assert.equal(last('2027-05-03', 'invention-holy-cross'), 'rogation-mass Luke 11:5-13');
+  const owners = (date) => model.derive({date, rubrics,
+    year: load(days, 'calendar/' + edition + '/' + date.slice(0, 4) + '.json')}).options[0].orations.low_mass.map(row => row.source_key);
+  // An Advent feria is commemorated with its Sunday's prayers and no last Gospel.
+  assert.equal(last('2027-11-30', 's-andreae-apostoli'), null);
+  assert.deepEqual(owners('2027-11-30'), ['s-andreae-apostoli', 'advent-1']);
+  // 25 April and Rogation Tuesday commemorate the Litanies without their Gospel;
+  // Christmas Eve on a Sunday commemorates the Sunday without its Gospel.
+  for (const [date, key, kept] of [['2026-04-25', 'litania-maior', 'rogation-mass'],
+    ['2027-05-04', 's-monicae-viduae', 'rogation-mass'], ['2028-12-24', 'vigil-nativity-lord', 'advent-4']]) {
+    assert.equal(last(date, key), null);
+    assert.deepEqual(owners(date), [key, kept]);
+  }
 }
