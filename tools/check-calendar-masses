@@ -1672,11 +1672,11 @@ def overlay_entry_source_problems(
             printed_locus = (
                 f"printed pp. {printed}" if last else f"printed p. {first}"
             )
-            # A locus is the exact place, and as a sentence opens with a capital.
-            printed_context = " ".join((
-                re.sub(r"^Printed ", "printed ", str(passage.data.get("locus") or "")),
-                *(str(passage.data.get(field) or "") for field in ("context", "notes")),
-            ))
+            # "Printed p. 103" may open a field; only its first letter is capital.
+            printed_context = " ".join(
+                re.sub(r"^Printed (?=pp?\. )", "printed ", str(passage.data.get(field) or ""))
+                for field in ("locus", "context", "notes")
+            )
             # Recorded citations may omit p./pp.; ranges use either marker.
             # Exact endpoints, suffixes and physical-page binding still control.
             printed_prefix = r"printed (?:pp?\. )?" if last else r"printed (?:p\. )?"

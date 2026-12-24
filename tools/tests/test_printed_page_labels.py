@@ -97,12 +97,14 @@ class PrintedPageLabels(unittest.TestCase):
             with self.subTest(printed=printed):
                 self.assertEqual(self.source_problems(printed), [])
 
-    def test_the_page_may_stand_in_the_locus_of_the_passage(self):
+    def test_the_page_may_open_the_locus_or_the_context_of_the_passage(self):
         context = "Read in full on the page image."
         for printed, locus in (("103", "Printed p. 103; artifact PDF p. 113 (IA leaf 112)."),
                                ("681-682", "Printed pp. 681-682; artifact PDF pp. 715-716.")):
             with self.subTest(printed=printed):
                 self.assertEqual(self.source_problems(printed, context=context, passage_locus=locus), [])
+        self.assertEqual(self.source_problems("1248-1249", passage_locus="blessing-pdf-1282-1283",
+            context="Printed p. 1248-1249; artifact PDF p. 1282-1283. Read in full on the page image."), [])
         for locus in ("Printed p. 104; artifact PDF p. 113.", "Printed pp. 103-104.", "Artifact PDF p. 103."):
             with self.subTest(locus=locus):
                 self.assertIn("does not record 'printed p. 103'", "\n".join(
