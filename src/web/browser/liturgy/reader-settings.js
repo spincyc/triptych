@@ -379,7 +379,7 @@
       navigate({ 'ordinary-lang': value });
     });
     const version = selectRow(customize, 'settings-version', 'English version', function (value) {
-      if (value) navigate({ 'translation-witness': value }, { removals: ['_candidate-translation-witness'] });
+      navigate({ 'translation-witness': value || null }, { removals: ['_candidate-translation-witness'] });
     });
     const pairedPrayers = checkRow(customize, 'settings-text-display',
       'Latin beside translated prayers', function (on) {
@@ -581,7 +581,7 @@
         version.row.querySelector('label').textContent = languageName(state.languages.orations) + ' version';
         version.select.replaceChildren();
         const active = held.find(function (one) { return one.active; });
-        if (!active) version.select.appendChild(new win.Option('Choose a version…', ''));
+        version.select.appendChild(new win.Option('All versions held', ''));
         held.forEach(function (one) {
           version.select.appendChild(new win.Option(one.shortTitle || one.title || one.id, one.id));
         });

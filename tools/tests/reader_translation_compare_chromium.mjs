@@ -222,7 +222,7 @@ try {
   assert.match(text, /Lyra Catholica/); assert.match(text, /Hymns Ancient and Modern/);
   assert.match(text, /historical-antecedent/); assert.match(text, /Target relationship: unresolved/);
   assert.match(text, /Target collation: unresolved/); assert.match(text, /public-domain/);
-  assert.doesNotMatch(text, /Share link|Compare this formulary|Primary translation witness/);
+  assert.doesNotMatch(text, /Share link|Compare this Mass|First translation/);
   await cdp.send('Emulation.setEmulatedMedia', { media: 'screen' });
   assertions.push('printed witness pairs retain form source rights and unresolved target qualifications without controls');
 

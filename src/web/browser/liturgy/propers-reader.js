@@ -48,7 +48,7 @@
     seasonal: 'Seasonal', christological: 'Christological',
     marian: 'Marian', sanctoral: 'Sanctoral', requiem: 'Masses for the dead',
     votive: 'Wedding and votive Masses', 'occasional-prayers': 'Occasional prayers',
-    'weekday-orations': 'Weekday prayer formularies'
+    'weekday-orations': 'Weekday prayers'
   };
   const MODE_LABELS = { read: 'Read', missal: 'Missal', study: 'Study', compare: 'Compare' };
   const MONTHS = [
@@ -750,7 +750,7 @@
       return 'Some Proper text is unavailable in the selected edition or language; available material remains identified.';
     }
     if (rows.some(function (row) { return row.state === 'unsupported'; })) {
-      return 'Part of this formulary is outside the supported Read boundary.';
+      return 'Part of this Mass cannot be shown here.';
     }
     if (rows.some(function (row) { return row.completeness === 'partial'; })) {
       if (rows.some(function (row) {
@@ -762,7 +762,7 @@
       }
       return 'Some Proper text is not held in this repository; the available portions are shown.';
     }
-    return rows.length ? 'This formulary has a material coverage limitation.' : null;
+    return rows.length ? 'Not all texts of this Mass are held yet.' : null;
   }
 
   function coverageMessage(result, mass, structure, detail) {
@@ -851,7 +851,7 @@
           event, mass, bible, held, runtime.normalized.state
         );
         choice.id = 'reader-event-' + String(eventOrdinal + 1).padStart(3, '0');
-        choice.dataset.readerLocusMajor = 'Source alternatives';
+        choice.dataset.readerLocusMajor = 'Propers';
         choice.dataset.readerLocusUnit = properChoiceLabel(event);
         fragment.appendChild(choice);
         contents.push({
@@ -869,7 +869,7 @@
       section.id = 'reader-event-' + String(index + 1).padStart(3, '0');
       section.dataset.readerLocusMajor = 'Propers';
       if (typedUnplacedSeat(event)) {
-        section.dataset.readerLocusMajor = 'Exceptional source-order propers';
+        section.dataset.readerLocusMajor = 'Outside the Order of Mass';
       }
       section.dataset.readerLocusUnit = T.massPartName(event.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
       fragment.appendChild(section);
@@ -998,7 +998,7 @@
         group: massGroup(mass) };
     }));
     showFormularyNotes(notes);
-    placeholder(formularySelect, 'Choose a formulary…');
+    placeholder(formularySelect, 'Choose a Mass…');
     if (value && masses.some(function (mass) { return mass.key === value; })) formularySelect.value = value;
   }
 
@@ -1077,7 +1077,7 @@
       T.fillSelect(witnessSelect, witnessState.choices.map(function (row) {
         return { value: row.id, label: Choices.compactWitnessOptionLabel(row.label, row.id), title: row.label };
       }));
-      placeholder(witnessSelect, 'Choose a translation witness…');
+      placeholder(witnessSelect, 'All versions held');
       const selectedWitness = witness && witnessState.choices.find(function (row) {
         return row.id === witness || (row.aliases || []).indexOf(witness) >= 0;
       });
@@ -1097,7 +1097,7 @@
     witnessField.hidden = true;
     if (massFormField) massFormField.hidden = true;
     ordinaryControls.reset();
-    browseStatus.textContent = 'Choose an edition to begin a new formulary selection.';
+    browseStatus.textContent = 'Choose a missal first.';
     setBrowseEnabled(false);
     if (runtime.manifests) {
       const asked = new URLSearchParams(window.location.hash.replace(/^#/, '')).get('missal');
@@ -1126,8 +1126,8 @@
     fillMassForms(mass, state.form);
     ordinaryControls.populate(state, runtime.ordinary, runtime);
     browseStatus.textContent = currentMass
-      ? 'Changing missal or type revalidates the formulary.'
-      : 'Choose a formulary to read; none is selected automatically.';
+      ? 'Another missal or kind may not have this Mass.'
+      : 'Choose a Mass to read.';
     setBrowseEnabled(true);
   }
 
@@ -1142,7 +1142,7 @@
     orationsSelect.replaceChildren();
     witnessSelect.replaceChildren();
     witnessField.hidden = true;
-    browseStatus.textContent = 'Loading formulary list…';
+    browseStatus.textContent = 'Loading the list of Masses…';
     setBrowseEnabled(false);
     missalSelect.disabled = false;
     let structure;
@@ -1162,7 +1162,7 @@
     fillTypes(groups, groups[0] && groups[0].kind);
     fillFormularies(groups, typeSelect.value, null);
     fillOrations(structure, null, T.SOURCE_LANGUAGE, null);
-    browseStatus.textContent = 'The prior formulary was cleared. Choose one held by this missal.';
+    browseStatus.textContent = 'This missal does not have that Mass. Choose another.';
     setBrowseEnabled(true);
   }
 
@@ -1235,9 +1235,9 @@
         ((runtime.mass?.forms || []).length > 1 ? 'Choice required' : null)],
       ['Scripture', bible?.label || state.bible.id],
       ['Prayers', T.languageName(state.languages.orations)],
-      [versionLabel(state), witnessId && (witness?.label || witnessId)],
+      [versionLabel(state), witnessId && (witness?.public_label || witness?.label || witnessId)],
       ['Translation rights', witness && rightsLabel(witness.rights)],
-      ['Translation caution', witness?.caution],
+      ['About this translation', witness?.public_note || witness?.caution],
       ['Cycle', runtime.result ? cycleSummary(runtime.result, state) : 'Not selected'],
       ['Historical boundary — stands before', recension?.boundaryLabel],
       ['Recension coverage', recension?.coverage],
@@ -1567,7 +1567,7 @@
     fillFormularies(groups, typeSelect.value, null);
     fillMassForms(null, null);
     if (structure) fillOrations(structure, null, orationsSelect.value, null);
-    browseStatus.textContent = 'Choose a formulary of this type; none was selected automatically.';
+    browseStatus.textContent = 'Choose a Mass of this kind.';
   });
   formularySelect.addEventListener('change', () => {
     const { structure, groups } = browseSource();
@@ -1603,15 +1603,11 @@
   browseForm.addEventListener('submit', event => {
     event.preventDefault();
     if (!formularySelect.value) {
-      browseStatus.textContent = 'Choose a formulary before applying this selection.';
+      browseStatus.textContent = 'Choose a Mass first.';
       formularySelect.focus();
       return;
     }
-    if (!witnessField.hidden && !witnessSelect.value) {
-      browseStatus.textContent = 'Choose the translation witness, or choose the missal’s original oration language.';
-      witnessSelect.focus();
-      return;
-    }
+
     const updates = {
       missal: missalSelect.value, type: typeSelect.value, mass: formularySelect.value,
       bible: bibleSelect.value, orations: orationsSelect.value

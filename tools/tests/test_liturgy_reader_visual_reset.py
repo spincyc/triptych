@@ -389,7 +389,7 @@ class LiturgyReaderVisualResetTest(unittest.TestCase):
             self.assertIn(
                 "Parallel editions and recensions." if path == PRODUCTION_DAY else
                 # e28407c80 expanded Propers beyond oration-language pairs.
-                "Translation witnesses, Bible editions, languages or readings for one formulary.",
+                "Translations, Bible editions, languages or readings for one Mass.",
                 source,
             )
 

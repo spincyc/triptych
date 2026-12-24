@@ -164,19 +164,7 @@
   color: var(--instrument-accent);
 }
 
-.reader-instrument .ws-witness-chip.is-unresolved {
-  border-color: color-mix(in srgb, var(--instrument-accent) 60%, var(--instrument-line));
-  background: color-mix(in srgb, var(--instrument-accent-soft) 55%, var(--instrument-panel));
-}
 
-.reader-instrument .ws-dot-attention {
-  display: inline-block;
-  width: calc(var(--ws-u) * 0.45);
-  height: calc(var(--ws-u) * 0.45);
-  border-radius: 50%;
-  background: var(--instrument-accent);
-  flex: none;
-}
 
 .reader-instrument .ws-witness-edition {
   color: var(--instrument-faint);

@@ -233,7 +233,7 @@ try {
   assert.match(text, /douay-rheims/); assert.match(text, /king-james-version/); assert.match(text, /Vulgate numbering/); assert.match(text, /hebrew numbering/i);
   assert.match(text, /Bible reconstruction/); assert.match(text, /public-domain/); assert.match(text, /English Bibles divide Psalm 72/);
   assert.match(text, /exact Missal or Lectionary wording is not established/); assert.match(text, /roman-1962\/epiphania-domini\/007/);
-  assert.doesNotMatch(text, /Share link|Compare this formulary|Choose another Bible edition/);
+  assert.doesNotMatch(text, /Share link|Compare this Mass|Choose another Bible edition/);
   await cdp.send('Emulation.setEmulatedMedia', { media: 'screen' });
   assertions.push('print retains both Bible identities numbering rights source coordinates qualifications and precise refusal');
 

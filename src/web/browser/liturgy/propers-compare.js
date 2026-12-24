@@ -393,7 +393,7 @@
       dimension.querySelector('[value="translation-witness"]').disabled = witnesses.length < 2;
       const compactWitness = root.TriptychSourceChoiceControls && root.TriptychSourceChoiceControls.compactWitnessOptionLabel;
       [witness, peerWitness].forEach(function (control) {
-        control.replaceChildren(new Option('Choose a translation witness', ''));
+        control.replaceChildren(new Option('Choose a translation', ''));
         witnesses.forEach(function (row) {
           const text = compactWitness ? compactWitness(row.label, row.id) : row.label;
           const opt = new Option(text, row.id);
@@ -426,7 +426,7 @@
         note.textContent = 'Choose a different published Bible edition.'; return;
       }
       if (witnesses && (!witness.value || !peerWitness.value || witness.value === peerWitness.value)) {
-        note.textContent = 'Choose two different translation witnesses.'; return;
+        note.textContent = 'Choose two different translations.'; return;
       }
       if (alternatives && (!alternative.value || !peerAlternative.value || alternative.value === peerAlternative.value)) {
         note.textContent = 'Choose two different source reading alternatives.';

@@ -53,7 +53,7 @@ class PropersReaderIntegrationTests(unittest.TestCase):
             "Continuous reading of the appointed texts.",
             "Continuous Ordinary with appointed propers in place.",
             "Expanded notes and apparatus.",
-            "Translation witnesses, Bible editions, languages or readings for one formulary.",
+            "Translations, Bible editions, languages or readings for one Mass.",
         ):
             self.assertEqual(html.count(description), 1)
         self.assertNotIn("prototypes/reader-shell", html)
@@ -231,13 +231,13 @@ class PropersReaderIntegrationTests(unittest.TestCase):
         for phrase in (
             "the explicit formulary is not held in the requested missal and type",
             "the current Propers identity requires both type and mass",
-            "The prior formulary was cleared",
-            "none was selected automatically",
-            "Choose a formulary before applying",
+            "This missal does not have that Mass",
+            "Choose a Mass of this kind",
+            "Choose a Mass first.",
         ):
             self.assertIn(phrase, source)
         self.assertIn("fillFormularies(groups, typeSelect.value, null)", source)
-        self.assertIn("placeholder(formularySelect, 'Choose a formulary…')", source)
+        self.assertIn("placeholder(formularySelect, 'Choose a Mass…')", source)
 
     def test_cycles_and_alternatives_remain_independent(self) -> None:
         source = text(JS) + text(EVENTS_JS)
@@ -272,7 +272,7 @@ class PropersReaderIntegrationTests(unittest.TestCase):
             ("Read", "Continuous reading of the appointed texts."),
             ("Missal", "Continuous Ordinary with appointed propers in place."),
             ("Study", "Expanded notes and apparatus."),
-            ("Compare", "Translation witnesses, Bible editions, languages or readings for one formulary."),
+            ("Compare", "Translations, Bible editions, languages or readings for one Mass."),
         ):
             self.assertIn(f"<strong>{name}</strong><span>{description}</span>", source)
 

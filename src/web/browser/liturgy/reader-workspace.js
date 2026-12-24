@@ -354,7 +354,8 @@
 
     function selectWitness(witnessId, orationLang) {
       closePopover();
-      navigateWithHash({ orations: orationLang || 'en', 'translation-witness': witnessId },
+      // No witness: each text in the version held for it.
+      navigateWithHash({ orations: orationLang || 'en', 'translation-witness': witnessId || null },
         ['_candidate-translation-witness']);
     }
 
@@ -1034,7 +1035,10 @@
     function buildWitnessCards(witnessInfo, targetLang, reading) {
       const list = doc.createElement('div');
       list.className = 'ws-witness-cards';
-      const choices = (witnessInfo && witnessInfo.choices) || [];
+      const held = (witnessInfo && witnessInfo.choices) || [];
+      const choices = reading && held.length > 1
+        ? [{ id: '', shortTitle: 'All versions held', countText: 'Each text from the book that has it',
+          active: witnessInfo.unresolved }].concat(held) : held;
       choices.forEach(function (item) {
         const active = Boolean(reading && item.active);
         const card = doc.createElement('button');
@@ -1284,7 +1288,7 @@
       if (!count) {
         const empty = doc.createElement('p');
         empty.className = 'ws-note';
-        empty.textContent = 'Sections appear once a formulary is loaded.';
+        empty.textContent = 'The parts are listed when a Mass is open.';
         frag.appendChild(empty);
       }
       contentsNav.appendChild(frag);
@@ -1421,7 +1425,7 @@
       openBtn.type = 'button';
       openBtn.className = 'ws-btn';
       openBtn.style.marginTop = '0.55rem';
-      openBtn.textContent = entrance === 'day' ? 'Change date or edition…' : 'Browse or search formularies…';
+      openBtn.textContent = entrance === 'day' ? 'Change date or edition…' : 'Browse or search Masses…';
       openBtn.addEventListener('click', function () {
         forward(entrance === 'day' ? 'date' : 'browse', openBtn);
       });
@@ -1463,17 +1467,20 @@
       addKv(dl, 'Missal', win.Triptych.missalLabel(snap.missal));
       if (snap.missal && snap.missal.qualification) addKv(dl, 'Qualification', snap.missal.qualification);
       const active = snap.witnesses && snap.witnesses.active;
-      if (active) {
-        addKv(dl, versionName(state.languages.orations), active.title || active.shortTitle);
-        if (active.countText) addKv(dl, 'Coverage', active.countText);
-        if (active.rights) addKv(dl, 'Translation rights', humanRights(active.rights));
-        if (active.caution) addKv(dl, 'Caution', active.caution);
-        if (active.sourceId) {
-          const srcLink = makeSourceAnchor(doc, active.sourceId, 'This version in the Source Library ↗', '');
-          if (srcLink) addKv(dl, 'Source record', srcLink);
-        }
-      } else if (snap.witnesses && snap.witnesses.unresolved) {
-        addKv(dl, versionName(state.languages.orations), 'Not chosen (' + snap.witnesses.choices.length + ' held)');
+      const books = doc.createElement('div');
+      const named = new Set();
+      (active ? [active] : snap.witnesses && snap.witnesses.choices || []).forEach(function (book) {
+        const title = book.title || book.shortTitle;
+        if (named.has(title)) return;
+        named.add(title);
+        const line = doc.createElement('p');
+        line.append(title + (active && book.countText ? ' · ' + book.countText : '') + (book.note ? '. ' + book.note : ''));
+        const srcLink = book.sourceId && makeSourceAnchor(doc, book.sourceId, 'Source Library ↗', '');
+        if (srcLink) line.append(' ', srcLink);
+        books.appendChild(line);
+      });
+      if (named.size) {
+        addKv(dl, versionName(state.languages.orations), books);
       } else if (state.languages && state.languages.orations === 'la') {
         addKv(dl, 'Prayer language', 'Latin (source language)');
       }
@@ -1635,7 +1642,7 @@
         k.textContent = 'Counterpart entrance';
         const a = doc.createElement('a');
         a.href = crossing('propers', state, identity);
-        a.textContent = 'Open this formulary in Propers ↗';
+        a.textContent = 'Open this Mass in Propers ↗';
         li.append(k, a);
         ul.appendChild(li);
       } else if (entrance === 'propers') {
@@ -1756,14 +1763,14 @@
       const dl = details && details.querySelector('.details-section .details-list');
       if (!dl) return;
       const dts = Array.from(dl.querySelectorAll('dt'));
-      if (dts.some(function (dt) { return dt.textContent.trim() === 'Translation witness'; })) return;
+      if (dts.some(function (dt) { return dt.textContent.trim() === 'Translation'; })) return;
       const orationsDt = dts.find(function (dt) { return dt.textContent.trim() === 'Orations'; });
       const insertAfter = orationsDt && orationsDt.nextElementSibling;
       const active = snap.witnesses.active;
       const rows = [
-        ['Translation witness', active.title || active.shortTitle],
+        ['Translation', active.title || active.shortTitle],
         ['Translation rights', active.rights ? humanRights(active.rights) : null],
-        ['Translation caution', active.caution || null]
+        ['About this translation', active.note || null]
       ].filter(function (pair) { return Boolean(pair[1]); });
       let cursor = insertAfter;
       rows.forEach(function (pair) {
@@ -1889,14 +1896,6 @@
         const orations = snap.state.languages && snap.state.languages.orations || 'la';
         const w = snap.witnesses;
         witnessChip.replaceChildren();
-        witnessChip.classList.toggle('is-unresolved', Boolean(w && w.unresolved));
-
-        if (w && w.unresolved) {
-          const dot = doc.createElement('span');
-          dot.className = 'ws-dot-attention';
-          dot.setAttribute('aria-hidden', 'true');
-          witnessChip.appendChild(dot);
-        }
         if (shortEd) {
           const edSpan = doc.createElement('span');
           edSpan.className = 'ws-witness-edition';
@@ -1910,22 +1909,15 @@
           nameSpan.hidden = true;
         } else if (w && w.active) {
           nameSpan.textContent = w.active.shortTitle;
-        } else if (w && w.unresolved) {
-          nameSpan.textContent = 'Choose a version';
         } else {
           nameSpan.textContent = win.Triptych.languageName(orations);
         }
         witnessChip.appendChild(nameSpan);
 
-        if (w && w.active && w.active.ratioText) {
+        if (w && w.active && w.active.ratioText && w.active.available < w.active.total) {
           const ratio = doc.createElement('span');
           ratio.className = 'ws-witness-ratio';
           ratio.textContent = w.active.ratioText;
-          witnessChip.appendChild(ratio);
-        } else if (w && w.unresolved) {
-          const ratio = doc.createElement('span');
-          ratio.className = 'ws-witness-ratio';
-          ratio.textContent = String(w.choices.length);
           witnessChip.appendChild(ratio);
         }
         const caret = doc.createElement('span');

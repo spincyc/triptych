@@ -207,7 +207,7 @@ try {
   assert.match(text, /Longer reading/); assert.match(text, /Shorter reading/);
   assert.match(text, /Luke 2:22-40/); assert.match(text, /Luke 2:22-32/); assert.match(text, /Bible reconstruction/);
   assert.match(text, /proper-choice-option|presentation-lord/);
-  assert.doesNotMatch(text, /Share link|Compare this formulary|Primary reading alternative/);
+  assert.doesNotMatch(text, /Share link|Compare this Mass|Primary reading alternative/);
   await cdp.send('Emulation.setEmulatedMedia', { media: 'screen' });
   assertions.push('print preserves independent source identities and Bible-reconstruction qualifications without interactive controls');
 
