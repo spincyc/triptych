@@ -33,7 +33,6 @@ ORDINARY_FRAME_APPLICABILITY = {"full", "none", "unavailable"}
 PRE_1955_EXCEPTIONAL_ORDINARY_FRAMES = {
     "blessing-of-palms": "none",
     "good-friday": "none",
-    "easter-vigil": "unavailable",
 }
 PRE_1955_GENERATED_NONFULL_ORDINARY_FRAMES = {
     "advent-ember-wednesday": "unavailable",
@@ -75,7 +74,7 @@ HOLY_WEEK_READINGS = {
     ] + ["Epistle", "Gospel"],
 }
 # These services are stated whole, with their chants and prayers.
-HOLY_WEEK_WHOLE = {"palm-sunday", "blessing-of-palms", "mass-of-the-lords-supper", "good-friday"}
+HOLY_WEEK_WHOLE = {"palm-sunday", "blessing-of-palms", "mass-of-the-lords-supper", "good-friday", "easter-vigil"}
 PRE_1955_WITNESS_GAP = (
     "artifact.catholic-church.missale-romanum.vatican-typica-1920."
     "missale-romanum-1920-text-aa646196"
@@ -288,11 +287,24 @@ class HistoricalProperIntegrityTest(unittest.TestCase):
             {"begin": {"chapter": 26, "verse": 1, "part": "b"},
              "end": {"chapter": 27, "verse": 66}}
         ])
-        flood = effective["easter-vigil"]["propers"][1]["verses"][0]
+        flood = next(proper for proper in effective["easter-vigil"]["propers"]
+                     if proper["name"] == "Second Prophecy")["verses"][0]
         self.assertEqual(len(flood["ranges"]), 7)
         self.assertEqual(flood["ranges"][-1]["end"], {"chapter": 8, "verse": 21, "part": "a"})
         self.assertEqual(source["chrism-mass"]["departure"], "absent")
         self.assertNotIn("chrism-mass", effective)
+
+    def test_holy_saturday_seats_its_rites_and_vespers_in_the_ordinary(self):
+        """Each part but the four that every Mass has is seated by the day's own frame."""
+        import tomllib
+        source = tomllib.loads((ORDINARY_INVENTORIES / "roman-pre-1955-ordo-missae-v1.toml").read_text(encoding="utf-8"))
+        frame = next(row for row in source["special_mass_frames"] if row["mass"] == "easter-vigil")
+        seated = [name if isinstance(name, str) else name["name"] for seat in frame["seats"] for name in seat["propers"]]
+        mass = _calendars.mass_index(_calendars.load_document(CALENDARS, "roman-pre-1955"))["easter-vigil"]
+        names = [proper["name"] for proper in mass["propers"]]
+        self.assertEqual(seated, [name for name in names if name not in {"Collect", "Epistle", "Gospel", "Secret"}])
+        self.assertEqual(seated[-1], "Easter dismissal")
+        self.assertNotIn("Postcommunion", names)
 
     def test_rogation_has_the_earlier_books_single_chant_between_the_readings(self):
         raw = _calendars.load_document(CALENDARS, "roman-pre-1955", effective=False)

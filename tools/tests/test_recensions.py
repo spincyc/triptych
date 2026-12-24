@@ -839,7 +839,7 @@ class TrackedRecensionTest(unittest.TestCase):
             "palm-sunday", "blessing-of-palms", "chrism-mass",
             "mass-of-the-lords-supper", "good-friday", "easter-vigil",
         }
-        whole = {"palm-sunday", "blessing-of-palms", "mass-of-the-lords-supper", "good-friday"}
+        whole = {"palm-sunday", "blessing-of-palms", "mass-of-the-lords-supper", "good-friday", "easter-vigil"}
         for _, _, mass in _calendars.departures_of(document):
             if mass.get("key") not in holy_week:
                 continue

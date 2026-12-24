@@ -1463,11 +1463,10 @@ recension_coverage:
         Apparition of Michael and Pope Mark. All of these were read on the page
         images of the same two printings.
         Other unstated wording is supplied by the 1962 typical edition.
-        The blessing of palms, the Mass of Palm Sunday, Holy Thursday and the
-        service of Good Friday are stated whole, read on the page images of
-        both printings. Holy Saturday carries the Scripture readings
-        appointed in the Bonn printing. Its remaining Missal text and
-        ceremonial keep a partial status.
+        The blessing of palms, the Mass of Palm Sunday, Holy Thursday, the
+        service of Good Friday and Holy Saturday with its Mass and Vespers are
+        stated whole, read on the page images of both printings. The Missal
+        names the Magnificat of Holy Saturday and does not print it.
     commons:
       state: partial
       basis: >-
@@ -4610,15 +4609,13 @@ sections:
       registry: 1962-T-easter-vigil
       season: triduum
       ordinary_frame:
-        applicability: unavailable
+        applicability: full
         basis: >-
-          The pre-1955 Holy Saturday bundle has twelve prophecies, a Mass with
-          no Postcommunion, and Vespers where the reformed entry has another
-          structure. Its readings appear in their printed order. The complete
-          service has no verified frame that can borrow the
-          1861 Ordinary. The established structure and witness loci are recorded
-          at roman-holy-week-acts-v1.toml under `sabbato.prophetiae.01` through
-          `.12`, `sabbato.missa.*`, and `sabbato.vesperae.*`.
+          Bonn PDF 369–373, printed pp. 265–269, and Tours Mame 1922, PDF
+          381–384, printed pp. 267–270. After the litany the priest says the
+          prayers at the foot of the altar and begins the Gloria. The Mass has
+          no Introit, Creed, Offertory, kiss of peace, Agnus Dei or
+          Postcommunion. Vespers follows the priest’s Communion.
       departure: replaced
       act: maxima-redemptionis-1955
       basis: >-
@@ -4630,7 +4627,7 @@ sections:
         prophecies and both Mass readings. Tours 1922 and Bonn supply the
         blessing of the new fire and the Paschal candle, the Tracts and
         prayers of the Prophecies, the blessing of the font and the litany.
-        Other parts of the service remain untranscribed.
+        They also supply the Mass and Vespers.
       also:
       - departure: moved
         act: maxima-redemptionis-1955
@@ -4899,7 +4896,7 @@ sections:
           Israel begin their song. The Tract follows on the page.
       - name: Tract
         incipit: Cantemus Domino
-        source: scripture
+        source: mixed
         consultation_page: 351
         verses:
         - book: Exodus
@@ -5021,7 +5018,7 @@ sections:
           Bonn conformed missal, PDF 354.
       - name: Tract
         incipit: Vinea facta est dilecto
-        source: scripture
+        source: mixed
         consultation_page: 354
         verses:
         - book: Isaiah
@@ -5118,7 +5115,7 @@ sections:
           Bonn conformed missal, PDF 356–357.
       - name: Tract
         incipit: Attende, caelum, et loquar
-        source: scripture
+        source: mixed
         consultation_page: 357
         verses:
         - book: Deuteronomy
@@ -5182,7 +5179,7 @@ sections:
           quarumlibet incrementa virtutum. Per Dominum.
       - name: Tract at the Procession to the Font
         incipit: Sicut cervus desiderat ad fontes aquarum
-        source: scripture
+        source: mixed
         consultation_page: 359
         verses:
         - book: Psalms
@@ -5355,6 +5352,19 @@ sections:
           - {offset: 1965, opens: "Peccatores, te rogamus,"}
           - {offset: 2792, opens: "Agnus Dei, qui"}
           - {offset: 2961, opens: "Christe, audi nos."}
+      - name: Collect
+        incipit: Deus, qui hanc sacratissimam noctem
+        source: composed
+        consultation_page: 370
+        notes: >-
+          There is no Introit. While the choir sings the last Kyrie of the litany, the
+          priest says the prayers at the foot of the altar with Psalm 42, then kisses
+          and censes the altar. The bells ring at the Gloria.
+        text: |
+          Deus, qui hanc sacratissimam noctem gloria Dominicae Resurrectionis illustras:
+          conserva in nova familiae tuae progenie adoptionis spiritum, quem dedisti; ut,
+          corpore et mente renovati, puram tibi exhibeant servitutem. Per eundem Dominum
+          nostrum.
       - name: Epistle
         source: scripture
         verses:
@@ -5366,6 +5376,51 @@ sections:
         notes: >-
           Bonn conformed missal, PDF 370. At Mass, after the prophecies, blessing of the
           font and litany.
+      - name: Alleluia
+        incipit: Alleluja
+        source: mixed
+        consultation_page: 370
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 117, verse: 1}
+            end: {chapter: 117, verse: 1}
+          ref: Psalm 117:1
+        notes: >-
+          The priest sings the Alleluia three times, each time higher, and the choir
+          repeats it each time in the same tone.
+        text: |-
+          Alleluia.
+
+          ℣. Confitemini Domino, quoniam bonus: quoniam in saeculum misericordia ejus.
+        text_structure:
+          text_sha256: 9e311585f9696849d431dea5377dbcc4b901429fc6d8ef8670e525abf7e53357
+          checked: Tours 1922 PDF p. 382 and Bonn PDF p. 370, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Alleluia. ℣. Confitemini"}
+          - {offset: 11, opens: "℣. Confitemini Domino,"}
+      - name: Tract
+        incipit: Laudate Dominum, omnes gentes
+        source: mixed
+        consultation_page: 370
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 116, verse: 1}
+            end: {chapter: 116, verse: 2}
+          ref: Psalm 116:1-2
+        notes: >-
+          At the Gospel that follows, incense is carried but no lights.
+        text: |-
+          Laudate Dominum, omnes gentes: et collaudate eum, omnes populi.
+
+          ℣. Quoniam confirmata est super nos misericordia ejus: et veritas Domini manet in aeternum.
+        text_structure:
+          text_sha256: 82061f3704df8720646b111e6bd243242d3e8d543a1ed9c01caffd9dfd7ad907
+          checked: Tours 1922 PDF p. 382 and Bonn PDF p. 370, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Laudate Dominum, omnes"}
+          - {offset: 65, opens: "℣. Quoniam confirmata"}
       - name: Gospel
         source: scripture
         verses:
@@ -5376,12 +5431,119 @@ sections:
           ref: Matthew 28:1-7
         notes: >-
           Bonn conformed missal, PDF 370–371. At the Mass of Holy Saturday.
-      text_status:
-        state: partial
-        scope: missal-formulary
-        reasons:
-        - kind: witness-gap
-          source_id: artifact.catholic-church.missale-romanum.vatican-typica-1920.missale-romanum-1920-text-aa646196
+      - name: Secret
+        incipit: Suscipe, quaesumus, Domine, preces populi tui
+        source: composed
+        consultation_page: 371
+        notes: >-
+          There is no Creed and no Offertory chant. The Gloria Patri is said at the
+          Lavabo.
+        text: |
+          Suscipe, quaesumus, Domine, preces populi tui, cum oblationibus hostiarum: ut
+          paschalibus initiata mysteriis, ad aeternitatis nobis medelam, te operante,
+          proficiant. Per Dominum.
+      - name: Communicantes
+        incipit: Communicantes, et noctem sacratissimam
+        source: composed
+        consultation_page: 371
+        text: |-
+          Communicantes, et noctem sacratissimam celebrantes Resurrectionis Domini nostri Jesu Christi secundum carnem: sed et memoriam venerantes, in primis gloriosae semper Virginis Mariae, Genetricis ejusdem Dei et Domini nostri Jesu Christi: sed et beatorum Apostolorum ac Martyrum tuorum, Petri et Pauli, Andreae, Jacobi, Joannis, Thomae, Jacobi, Philippi, Bartholomaei, Matthaei, Simonis et Thaddaei: Lini, Cleti, Clementis, Xysti, Cornelii, Cypriani, Laurentii, Chrysogoni, Joannis et Pauli, Cosmae et Damiani: et omnium Sanctorum tuorum; quorum meritis precibusque concedas, ut in omnibus protectionis tuae muniamur auxilio. Jungit manus. Per eundem Christum, Dominum nostrum. Amen.
+        text_structure:
+          text_sha256: 4073a07b4cc46c422ece36b43f9d2f7199629e3a7e5a504ba9a4d71d3378895c
+          checked: Tours 1922 PDF p. 383 and Bonn PDF p. 371, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          actions:
+          - {kind: "rubric", offset: 623, text: "Jungit manus."}
+      - name: Hanc igitur
+        incipit: Hanc igitur oblationem servitutis nostrae
+        source: composed
+        consultation_page: 371
+        notes: >-
+          The priest says this with his hands spread over the offerings.
+        text: |-
+          Hanc igitur oblationem servitutis nostrae, sed et cunctae familiae tuae, quam tibi offerimus pro his quoque, quos regenerare dignatus es ex aqua et Spiritu Sancto, tribuens eis remissionem omnium peccatorum, quaesumus, Domine, ut placatus accipias: diesque nostros in tua pace disponas, atque ab aeterna damnatione nos eripi, et in electorum tuorum jubeas grege numerari. Jungit manus. Per Christum, Dominum nostrum. Amen.
+        text_structure:
+          text_sha256: 90770cd82857480f9bd126ce87eb5bfc69dd573922991fc149261c82991142e1
+          checked: Tours 1922 PDF p. 383 and Bonn PDF p. 371, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          actions:
+          - {kind: "rubric", offset: 372, text: "Jungit manus."}
+      - name: Antiphon and Psalm at Vespers
+        incipit: Alleluia, * alleluia, alleluia
+        source: mixed
+        consultation_page: 371
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 116, verse: 1}
+            end: {chapter: 116, verse: 2}
+          ref: Psalm 116:1-2
+        notes: >-
+          The choir sings this after the priest’s Communion. The kiss of peace, the
+          Agnus Dei and the Postcommunion are left out.
+        text: |-
+          Alleluia, * alleluia, alleluia.
+
+          Laudate Dominum, omnes gentes: * laudate eum, omnes populi. Quoniam confirmata est super nos misericordia ejus: * et veritas Domini manet in aeternum.
+
+          Gloria Patri, et Filio, * et Spiritui Sancto. Sicut erat in principio, et nunc, et semper, * et in saecula saeculorum. Amen.
+
+          Alleluia, alleluia, alleluia.
+        text_structure:
+          text_sha256: b9ed188cd2d2c1329f5c5b8a205acc215853e0dda59d3233034b46d2d78574a5
+          checked: Tours 1922 PDF p. 384 and Bonn PDF p. 371-372, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Alleluia, * alleluia,"}
+          - {offset: 33, opens: "Laudate Dominum, omnes"}
+          - {offset: 185, opens: "Gloria Patri, et"}
+          - {offset: 311, opens: "Alleluia, alleluia, alleluia."}
+      - name: Antiphon at the Magnificat
+        incipit: Vespere autem sabbati
+        source: mixed
+        consultation_page: 372
+        verses:
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 28, verse: 1}
+            end: {chapter: 28, verse: 1}
+          ref: Matthew 28:1
+        notes: >-
+          There is no chapter, hymn or versicle. The priest begins this antiphon and the
+          choir goes on. The Magnificat follows with the Gloria Patri, while the altar
+          is censed, and the antiphon is repeated. The 1922 Missal names the canticle
+          without printing it.
+        text: |
+          Vespere autem sabbati, * quae lucescit in prima sabbati, venit Maria
+          Magdalene, et altera Maria, videre sepulchrum, alleluia.
+      - name: Prayer at Vespers
+        incipit: Spiritum nobis, Domine, tuae caritatis infunde
+        source: composed
+        consultation_page: 373
+        text: |-
+          ℣. Dominus vobiscum. ℟. Et cum spiritu tuo.
+
+          Oremus. Spiritum nobis, Domine, tuae caritatis infunde: ut, quos sacramentis paschalibus satiasti, tua facias pietate concordes. Per Dominum . . . in unitate ejusdem.
+        text_structure:
+          text_sha256: 85ae6891907da54c582c9de0b6d6b1a07bfb025b80e9a1a9ac4bf732c6c84c3e
+          checked: Tours 1922 PDF p. 384 and Bonn PDF p. 373, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "℣. Dominus vobiscum."}
+          - {offset: 45, opens: "Oremus. Spiritum nobis,"}
+      - name: Easter dismissal
+        incipit: Ite, Missa est, alleluia, alleluia
+        source: composed
+        consultation_page: 373
+        notes: >-
+          The deacon turns to the people to sing this. The priest says the Placeat and
+          gives the blessing in the usual way.
+        text: |-
+          ℣. Dominus vobiscum. ℟. Et cum spiritu tuo.
+
+          ℣. Ite, Missa est, alleluia, alleluia. ℟. Deo gratias, alleluia, alleluia.
+        text_structure:
+          text_sha256: b03d423c92f26c36240b13306659229aebd662a253770a7c38aaa2986d0733b5
+          checked: Tours 1922 PDF p. 384 and Bonn PDF p. 373, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "℣. Dominus vobiscum."}
+          - {offset: 45, opens: "℣. Ite, Missa"}
 
 # --- the octaves of the temporal cycle ---
 

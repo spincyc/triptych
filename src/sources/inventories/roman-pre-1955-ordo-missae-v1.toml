@@ -407,6 +407,7 @@ vigil-saints-peter-paul = {gloria = false, creed = false, dismissal = "benedicam
 vigil-saint-lawrence = {gloria = false, creed = false, dismissal = "benedicamus", locus = "Bonn PDF 838, printed p. 734: 'Non dicitur Gloria in excelsis.' General Rubrics XIII, PDF 43: Benedicamus Domino when the Gloria is omitted. A Vigil has no Creed."}
 vigil-assumption = {gloria = false, creed = false, dismissal = "benedicamus", locus = "Bonn PDF 843, printed p. 739: 'Non dicitur Gloria in excelsis.' General Rubrics XIII, PDF 43: Benedicamus Domino when the Gloria is omitted. A Vigil has no Creed."}
 mass-of-the-lords-supper = {gloria = true, creed = true, preface = "sancta-cruce", dismissal = "ite", locus = "Bonn PDF 307–310, printed pp. 203–206, and Tours Mame 1922, PDF 315–318: 'Dicitur Gloria in excelsis', 'Credo' after the Gospel, 'Praefatio de Cruce', and 'Dicitur Ite, Missa est, et datur benedictio, et legitur Evangelium sancti Joannis'."}
+easter-vigil = {gloria = true, creed = false, preface = "paschalis", dismissal = "ite", locus = "Bonn PDF 369–373, printed pp. 265–269, and Tours Mame 1922, PDF 381–384: 'incipit sollemniter Gloria in excelsis', 'Non dicitur Credo', 'Praefatio Te quidem, Domine, omni tempore, sed in hac potissimum nocte', and 'Ite, Missa est, alleluja, alleluja'."}
 
 [nativity_vigil_ordinary]
 mass = "vigil-nativity-lord"
@@ -427,6 +428,82 @@ id = "holy-thursday-canon"
 anchor = "canon/et-omnium-circumstantium"
 where = "after"
 propers = ["Communicantes", "Hanc igitur", "Quam oblationem", "Qui pridie"]
+
+[[special_mass_frames]]
+mass = "easter-vigil"
+form_id = "main"
+locus = "Bonn PDF 369–373, printed pp. 265–269, and Tours Mame 1922, PDF 381–384, printed pp. 267–270. The rites and the litany come first. The priest says Psalm 42 with the Gloria Patri and the Confiteor at the foot of the altar. 'Non dicitur Credo', 'Non dicitur Offertorium', 'pacis osculum non datur', 'Agnus Dei non dicitur nec Postcommunio: dicuntur tamen tres consuetae Orationes ante Communionem'. The Communicantes and Hanc igitur are printed for the night. Vespers follows Communion."
+exclude = ["praeparatio/rubrica-benedictio-incensi-et-introitus", "oblatio/nota-incarnationis", "oblatio/rubrica-offertorium"]
+exclude_ranges = [
+  {first = "oblatio/credo-heading", last = "oblatio/et-in-spiritum-sanctum"},
+  {first = "canon/communicantes-nativitate", last = "canon/hanc-igitur"},
+  {first = "communio/rubrica-agnus-dei", last = "communio/rubrica-oratio-omittenda"},
+  {first = "conclusio/rubrica-communio", last = "conclusio/requiescant-in-pace"},
+]
+
+[[special_mass_frames.seats]]
+id = "holy-saturday-rites"
+before_section = true
+anchor = "praeparatio/in-nomine-patris"
+where = "before"
+propers = [
+  "Blessing of the New Fire",
+  "Second Prayer over the New Fire",
+  "Third Prayer over the New Fire",
+  "Blessing of the Grains of Incense",
+  "Lumen Christi",
+  "Blessing of the Deacon",
+  "Exsultet (Praeconium paschale)",
+  "First Prophecy",
+  "Oration after the First Prophecy",
+  "Second Prophecy",
+  "Oration after the Second Prophecy",
+  "Third Prophecy",
+  "Oration after the Third Prophecy",
+  "Fourth Prophecy",
+  {name = "Tract", occurrence = 1},
+  "Oration after the Fourth Prophecy",
+  "Fifth Prophecy",
+  "Oration after the Fifth Prophecy",
+  "Sixth Prophecy",
+  "Oration after the Sixth Prophecy",
+  "Seventh Prophecy",
+  "Oration after the Seventh Prophecy",
+  "Eighth Prophecy",
+  {name = "Tract", occurrence = 2},
+  "Oration after the Eighth Prophecy",
+  "Ninth Prophecy",
+  "Oration after the Ninth Prophecy",
+  "Tenth Prophecy",
+  "Oration after the Tenth Prophecy",
+  "Eleventh Prophecy",
+  {name = "Tract", occurrence = 3},
+  "Oration after the Eleventh Prophecy",
+  "Twelfth Prophecy",
+  "Oration after the Twelfth Prophecy",
+  "Tract at the Procession to the Font",
+  "Prayer at the Font",
+  "Blessing of the Baptismal Water",
+  "Litany of the Saints",
+]
+
+[[special_mass_frames.seats]]
+id = "holy-saturday-alleluia"
+anchor = "oblatio/rubrica-munda-cor-meum"
+where = "before"
+propers = ["Alleluia", {name = "Tract", occurrence = 4}]
+
+[[special_mass_frames.seats]]
+id = "holy-saturday-canon"
+anchor = "canon/et-omnium-circumstantium"
+where = "after"
+propers = ["Communicantes", "Hanc igitur"]
+
+[[special_mass_frames.seats]]
+id = "holy-saturday-vespers"
+anchor = "conclusio/corpus-tuum-domine"
+where = "after"
+propers = ["Antiphon and Psalm at Vespers", "Antiphon at the Magnificat", "Prayer at Vespers", "Easter dismissal"]
 
 [[appointments]]
 variable = "preface"

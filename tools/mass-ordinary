@@ -1507,7 +1507,9 @@ def formulary_ordinary(source: dict, appointments: dict, name: str) -> dict:
             "vigil-nativity-saint-john-baptist", "vigil-saints-peter-paul",
             "vigil-saint-lawrence", "vigil-assumption",
             # Holy Thursday has the Gloria, the Creed and the Preface of the Cross.
-            "mass-of-the-lords-supper"}
+            "mass-of-the-lords-supper",
+            # Holy Saturday has the Gloria and the Easter Preface, and no Creed.
+            "easter-vigil"}
     if source["calendar"] != "roman-pre-1955" or not isinstance(rows, dict) or set(rows) != keys:
         raise SourceError(f"{name}: malformed formulary Ordinary appointments")
     prefaces = {option["id"] for option in appointments.get("preface", {}).get("options", [])}

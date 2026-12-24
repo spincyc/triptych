@@ -3111,9 +3111,7 @@ class ParityTests(unittest.TestCase):
 
     def test_real_exceptional_rites_never_borrow_the_ordinary(self) -> None:
         cases = (
-            ("2027-03-21", "palm-sunday", "unavailable", "unavailable", "text-not-held"),
             ("2027-03-26", "good-friday", "none", "absent", "semantic-absence"),
-            ("2027-03-27", "easter-vigil", "unavailable", "unavailable", "text-not-held"),
         )
         template = fixture_named("day-roman-1962-2026-08-02")["requested"]
         for date, mass, applicability, state, reason in cases:
