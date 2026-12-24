@@ -20,7 +20,7 @@
       "title": "C. de Clercq, Histoire des conciles XI/2: Conciles des Orientaux catholiques (Paris, 1952)",
       "url": "https://archive.org/details/histoiredesconci112hefele",
       "kind": "scholarship",
-      "inspection": "Text layer read: pp. 571–586, 599–611, 627, 642–666, 757–782 and 1037–1069 in part.",
+      "inspection": "Text layer read: pp. 571–611, 627, 642–666, 757–782 and 1025, 1037–1069 in part and 1078–1079.",
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "A historian’s account. For the Syriac synod of 1853 it also prints a French translation of the unpublished Arabic acts, pp. 1037–1069."
@@ -124,6 +124,16 @@
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "A general statement about whole countries. It names no Bulgarian Catholic book."
+    },
+    {
+      "id": "eastern-thin-2026-12:baselios",
+      "title": "Cyril Mar Baselios, The Syro-Malankara Church (Malankara Library copy)",
+      "url": "https://res.cloudinary.com/dmstm4yix/image/upload/v1749541861/books/zrsxby9mkh4rv7raff7v.pdf",
+      "kind": "scholarship",
+      "inspection": "Page image of p. 210 read (PDF p. 225), notes 5 and 6.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "The book quotes the letter of 1934 from an archive; the letter itself was not seen."
     }
   ],
   "stages": [
@@ -642,6 +652,39 @@
       "reception": "Never approved by Rome. The synod of 1888 does not mention it."
     },
     {
+      "id": "eastern-thin-2026-12:syriac-synod-1866",
+      "tradition_id": "syriac-catholic-celebrant",
+      "label": "A synod at Aleppo goes back to the old custom",
+      "date_label": "opened 14 May 1866",
+      "start_year": 1866,
+      "end_year": 1866,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Rules for the Mass of the Syriac Catholics.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "The Italian of Bishop Benni, printed by de Clercq",
+      "summary": "The synod orders every priest to keep to the Missal printed at Rome in 1843. Every piece of the consecrated bread is to be touched with the consecrated wine, and the people receive from it.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "eastern-thin-2026-12:declercq1952",
+          "locus": "pp. 586–595",
+          "claim": "Tells of the synod and gives its rules in short form."
+        },
+        {
+          "source_id": "eastern-thin-2026-12:declercq1952",
+          "locus": "pp. 1078–1079",
+          "claim": "Prints the Italian text of the rules on the Eucharist."
+        }
+      ],
+      "limitations": "Read in the text layer of the scan, in de Clercq’s account and in the Italian translation. How far the rules were followed is not known.",
+      "reception": "De Clercq says that the bishops meant this synod to take the place of that of 1853."
+    },
+    {
       "id": "eastern-thin-2026-12:romanian-profession-1697",
       "tradition_id": "romanian-blaj:historical",
       "label": "The Romanian bishop and clergy accept union with Rome",
@@ -963,6 +1006,33 @@
       ],
       "limitations": "No Roman act of approval was found. The printed text was not seen.",
       "reception": "Parishes were set up again in the following years."
+    },
+    {
+      "id": "eastern-thin-2026-12:malankara-creed-1934",
+      "tradition_id": "syro-malankara-catholic",
+      "label": "Rome does not ask for “and the Son”",
+      "date_label": "letter of 16 June 1934",
+      "start_year": 1934,
+      "end_year": 1934,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The words “and the Son” in the Creed.",
+      "components": [
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Letter of the Apostolic Delegate to Mar James Kallachery, as quoted by Baselios",
+      "summary": "The cardinals think that the words should not be asked for. The books of this Church do not have them, and the two bishops had added them only to obey.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "eastern-thin-2026-12:baselios",
+          "locus": "p. 210, notes 5 and 6",
+          "claim": "Quotes the letter."
+        }
+      ],
+      "limitations": "Only the quotation was read. When the words were last said is not known.",
+      "reception": "The English book of 2023 has the Creed without the words."
     }
   ],
   "transitions": [
@@ -2305,6 +2375,44 @@
       "text_inheritance": false
     },
     {
+      "id": "eastern-thin-2026-12:mal-1930-to-1934-creed",
+      "from_stage": "west-syriac-stages-malankara-reception1930",
+      "to_stage": "eastern-thin-2026-12:malankara-creed-1934",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Rome had asked for the words in the belief that the books already had them.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The two bishops say “and the Son” in the Creed, to obey the Holy See.",
+          "after": "“… the ‘Filioque’ should not be imposed, much more so since the two Bishops declare that they added it only in obedience to the Holy See …”",
+          "locus_before": "Baselios p. 210, note 5",
+          "locus_after": "Baselios p. 210, note 5",
+          "evidence": [
+            {
+              "source_id": "eastern-thin-2026-12:baselios",
+              "locus": "p. 210, notes 5 and 6",
+              "claim": "Quotes the letter of 16 June 1934."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "eastern-thin-2026-12:baselios",
+          "locus": "p. 210, notes 5 and 6",
+          "claim": "Quotes the letter."
+        }
+      ],
+      "limitations": "The letter was not seen, only the quotation.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed"
+    },
+    {
       "id": "eastern-thin-2026-12:mal-1930-to-2023-creed",
       "from_stage": "west-syriac-stages-malankara-reception1930",
       "to_stage": "west-syriac-stages-malankara2023-english",
@@ -2357,7 +2465,7 @@
           "claim": "The pages."
         }
       ],
-      "limitations": "The book is for one diocese, in North America. The Malayalam book of 2007 was not seen, so what is prayed in India is not proved. When the words came or went is not known.",
+      "limitations": "The book is for one diocese, in North America. The Malayalam book of 2007 was not seen, so what is prayed in India is not proved. In 1934 Rome no longer asked for “and the Son”; when it was last said is not known.",
       "comparison_ids": [],
       "historical_parentage": "attributed",
       "git_ancestry": false,
@@ -2545,6 +2653,64 @@
       "text_inheritance": false
     },
     {
+      "id": "eastern-thin-2026-12:syr-1853-to-1866",
+      "from_stage": "eastern-thin-2026-12:syriac-synod-1853",
+      "to_stage": "eastern-thin-2026-12:syriac-synod-1866",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Thirteen years later the bishops turn back to their own custom.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "Lay people receive only the bread.",
+          "after": "“Dovendo secondo il rito della nostra chiesa dopo la consacrazione toccarsi col sangue tutte le particelle dell’ostia consecrata”: this is to be done without exception, and the people receive from the bread consecrated at the same Mass.",
+          "locus_before": "de Clercq pp. 575 and 1049",
+          "locus_after": "de Clercq p. 589 with note 5, and p. 1079, rules 2 and 3",
+          "evidence": [
+            {
+              "source_id": "eastern-thin-2026-12:declercq1952",
+              "locus": "p. 589 with note 5",
+              "claim": "Sets the rule against that of 1853."
+            },
+            {
+              "source_id": "eastern-thin-2026-12:declercq1952",
+              "locus": "p. 1079, rules 2 and 3",
+              "claim": "The rule in Italian."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "“Lamb of God” before Communion and the opening of Saint John’s Gospel at the end are added to the Mass.",
+          "after": "All bishops and priests are to follow the Missal printed at Rome in 1843 in every small thing, “senza niente aggiungervi o diminuire qualche cosa”.",
+          "locus_before": "de Clercq p. 1052, rules 13 and 14",
+          "locus_after": "de Clercq p. 1078, rule 1",
+          "evidence": [
+            {
+              "source_id": "eastern-thin-2026-12:declercq1952",
+              "locus": "pp. 1078–1079, rule 1",
+              "claim": "The rule in Italian."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "eastern-thin-2026-12:declercq1952",
+          "locus": "pp. 587–589",
+          "claim": "Says that the synod brings back old traditions in matters of rite."
+        }
+      ],
+      "limitations": "The synod does not name “Lamb of God” or the Gospel at the end. That its first rule shuts them out is a conclusion from its words.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed"
+    },
+    {
       "id": "eastern-thin-2026-12:syr-1853-to-1888",
       "from_stage": "eastern-thin-2026-12:syriac-synod-1853",
       "to_stage": "west-syriac-stages-sharfeh1888-synod",
@@ -2559,9 +2725,9 @@
       "changes": [
         {
           "component": "rubrics",
-          "before": "Lay people receive only the bread.",
-          "after": "Lay people receive pieces of the bread that have been signed with the consecrated wine.",
-          "locus_before": "de Clercq pp. 575 and 1049",
+          "before": "The synod of 1853 lets lay people receive only the bread. The synod of Aleppo in 1866 had already gone back to the old custom.",
+          "after": "Lay people receive pieces of the bread that have been signed with the consecrated wine. The synod says that this custom has long prevailed, and confirms it.",
+          "locus_before": "de Clercq pp. 575, 589 and 1049",
           "locus_after": "Acts, pp. 95–97",
           "evidence": [
             {
@@ -2571,8 +2737,8 @@
             },
             {
               "source_id": "eastern-thin-2026-12:declercq1952",
-              "locus": "pp. 575 and 1049",
-              "claim": "The older rule."
+              "locus": "pp. 575, 589 and 1049",
+              "claim": "The rules of 1853 and 1866."
             }
           ]
         },
@@ -2593,14 +2759,14 @@
         {
           "component": "ordinary",
           "before": "The opening of Saint John’s Gospel is read at the end of Mass.",
-          "after": "No Gospel may be read at the end of Mass.",
+          "after": "No Gospel may be read at the end of Mass for those who were not there for the Gospel of the Mass.",
           "locus_before": "de Clercq p. 1052, rule 14",
           "locus_after": "Acts, p. 110, rule X",
           "evidence": [
             {
               "source_id": "eastern-thin-2026-12:sharfeh-acts",
               "locus": "p. 110, rule X",
-              "claim": "Forbids it."
+              "claim": "Forbids it. The opening of Saint John is not named."
             }
           ]
         },
@@ -2620,15 +2786,20 @@
         },
         {
           "component": "rubrics",
-          "before": "The acts of 1853 that were read say nothing of this.",
-          "after": "After the words of Jesus the priest bows deeply. He does not bend the knee, as priests do at Rome.",
-          "locus_before": "de Clercq pp. 1049–1052",
+          "before": "All who are present are to bow at the consecration.",
+          "after": "After the words of Jesus the priest bows deeply. The synod adds that he does not bend the knee, as priests do at Rome.",
+          "locus_before": "de Clercq p. 1052, rule 12",
           "locus_after": "Acts, pp. 106–107",
           "evidence": [
             {
               "source_id": "eastern-thin-2026-12:sharfeh-acts",
               "locus": "pp. 106–107",
               "claim": "A deep bow, “non per genuflexionem”."
+            },
+            {
+              "source_id": "eastern-thin-2026-12:declercq1952",
+              "locus": "p. 1052, rule 12",
+              "claim": "The rule of 1853."
             }
           ]
         },
@@ -2659,7 +2830,7 @@
           "claim": "Dates of the synod, 22 July to 13 October 1888, and of its approval, 28 March 1896."
         }
       ],
-      "limitations": "The acts of 1888 do not name the synod of 1853. De Clercq says that some rules were not followed.",
+      "limitations": "The acts of 1888 do not name the synods of 1853 and 1866. That the rule on the Gospel at the end undoes the one of 1853 is our conclusion. De Clercq says that some rules were not followed.",
       "comparison_ids": [],
       "historical_parentage": "attributed",
       "git_ancestry": false,
@@ -2854,7 +3025,7 @@
         {
           "component": "ordinary",
           "before": "The book is printed in Cyrillic letters.",
-          "after": "The book is printed in Latin letters. Two scholars call it the first book of an Eastern rite printed in them.",
+          "after": "The Mass book is printed in Latin letters. The Book of Hours had been printed in them at Blaj in 1835.",
           "locus_before": "Blaj 1807",
           "locus_after": "Magdău p. 91",
           "evidence": [
@@ -2862,6 +3033,11 @@
               "source_id": "eastern-thin-2026-12:magdau2007",
               "locus": "p. 91",
               "claim": "Says both."
+            },
+            {
+              "source_id": "eastern-thin-2026-12:magdau2007",
+              "locus": "p. 91, note 75",
+              "claim": "Names the Book of Hours of 1835."
             }
           ]
         },
@@ -2887,7 +3063,7 @@
           "claim": "Compares the words of the books."
         }
       ],
-      "limitations": "The book of 1870 was not read. The claim to be the first in Latin letters is theirs and was not tested.",
+      "limitations": "The book of 1870 was not read. The two scholars call it the first book of an Eastern rite in Latin letters, but their own note names one of 1835.",
       "comparison_ids": [],
       "historical_parentage": "attributed",
       "git_ancestry": false,
@@ -3573,9 +3749,9 @@
       "id": "eastern-thin-2026-12:gap-malankara-creed",
       "tradition_id": "syro-malankara-catholic",
       "period": "1930–2023",
-      "missing": "When “and the Son” left the Creed, and whether the words “who was crucified for us” were ever left out.",
+      "missing": "In which book “and the Son” was last printed, and whether the words “who was crucified for us” were ever left out.",
       "next_source": "The books of 1934, 1960, 1966 and 2007: the pages of “Holy God” and of the Creed.",
-      "consequence": "Only the first and the last step are known."
+      "consequence": "The decision of 1934 and the book of 2023 are known; the books between are not."
     },
     {
       "id": "eastern-thin-2026-12:gap-syriac-1843-pages",
@@ -3584,14 +3760,6 @@
       "missing": "Whether the Missal of Rome 1843 already has “and the Son”, the pope’s name and “Holy God” without the added words.",
       "next_source": "The copy at Bonn or that of the Vatican Library: the pages before the anaphora.",
       "consequence": "The three rows for 1881 give the first book that was read, not the first that had the words."
-    },
-    {
-      "id": "eastern-thin-2026-12:gap-syriac-1866",
-      "tradition_id": "syriac-catholic-celebrant",
-      "period": "1866",
-      "missing": "What a synod of 1866, named by de Clercq, ruled about the Mass.",
-      "next_source": "de Clercq XI/2, the pages after 586.",
-      "consequence": "A step between 1853 and 1888 may be missing."
     },
     {
       "id": "eastern-thin-2026-12:gap-romanian-epiclesis",
