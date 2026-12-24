@@ -1928,6 +1928,35 @@ def _state_recension_rules(document: dict, base: dict, base_name: str) -> None:
                 *reference.get("appointment_overrides", []), *restated]}
 
 
+PART_TITLES = "part_titles"
+PART_TITLE_SOURCES = frozenset({"heading", "running-head", "rubric"})
+
+
+def part_titles(mass: dict) -> dict[str, dict[str, str]]:
+    """The heading of each part of a long rite, by the Proper it stands before.
+
+    The Mass holds them and not the Proper, so a borrowed text never brings
+    the heading of the rite it was borrowed from.
+    """
+    if PART_TITLES not in mass:
+        return {}
+    rows = mass[PART_TITLES]
+    names = [proper.get("name") for proper in mass.get("propers") or [] if isinstance(proper, dict)]
+    if not isinstance(rows, list) or not rows:
+        raise ValueError(f"{PART_TITLES} must be a nonempty list")
+    found, last = {}, -1
+    for row in rows:
+        if (not isinstance(row, dict) or set(row) != {"before", "la", "en", "from", "at"}
+                or not all(isinstance(value, str) and value.strip() for value in row.values())
+                or row["from"] not in PART_TITLE_SOURCES):
+            raise ValueError(f"{PART_TITLES} rows need before, la, en, at and from ({', '.join(sorted(PART_TITLE_SOURCES))})")
+        if names.count(row["before"]) != 1 or names.index(row["before"]) <= last:
+            raise ValueError(f"{PART_TITLES} must name single Propers of the Mass in their order: {row['before']!r}")
+        last = names.index(row["before"])
+        found[row["before"]] = {"la": row["la"], "en": row["en"]}
+    return found
+
+
 def _taken_by_services(stated: dict[str, dict]) -> dict[str, tuple[dict, list[str]]]:
     """The parts each rite takes over from the inherited Mass it precedes, by Mass.
 
