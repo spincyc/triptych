@@ -1386,6 +1386,10 @@ static-hosting limits:
     `stage-history.json.gz`, `units.json.gz`, `state/*.json.gz`,
     `station/*.json.gz`, `comparisons/*.json.gz`, `search/*.json.gz`, and
     `native-texts/*.json.gz`. `edition-cross-references.json` remains plain `.json`.
+    The source files behind the comparisons stand once, in
+    `comparison-inputs.json.gz`: `files` has one row for each file, and `sets`
+    gives the rows of a comparison as `[first, end)` runs. A comparison names its
+    set in `input_set`; `tools/act-history compare` still prints the whole list.
     The pages about the parts of the Mass read `mass-parts.json.gz` with
     `mass-parts/*.json.gz` (one per use), `mass-churches.json.gz`,
     `mass-texts.json.gz` with `mass-texts/*.json.gz` (one per shelf of books), and

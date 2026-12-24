@@ -391,6 +391,27 @@ class Threads(unittest.TestCase):
         self.assertEqual(parts.theme_of({"themes": wins}, "east", "creed"), "creed")
 
 
+class SharedInputs(unittest.TestCase):
+    ROWS = [{"path": f"src/{name}.toml", "sha256": name * 64, "byte_size": 1} for name in "abcdef"]
+
+    def test_every_comparison_finds_its_own_list_again(self):
+        a, b, c, d, e, f = self.ROWS
+        lists = [[a, b, c, f], [b, d, e], [a, b, c, f], [f, a], []]
+        payloads = [{"id": str(at), "inputs": list(rows)} for at, rows in enumerate(lists)]
+        shared = parts.share_inputs(payloads, "comparison-inputs.json.gz")
+        self.assertEqual(shared["files"], self.ROWS)
+        self.assertEqual(len(shared["sets"]), 4)
+        for payload, rows in zip(payloads, lists):
+            self.assertNotIn("inputs", payload)
+            place = payload["input_set"]
+            self.assertEqual((place["path"], place["count"]), ("comparison-inputs.json.gz", len(rows)))
+            self.assertEqual([row for first, end in shared["sets"][place["set"]] for row in shared["files"][first:end]], rows)
+
+    def test_two_stamps_of_one_file_are_refused(self):
+        with self.assertRaisesRegex(parts.MassPartsError, "disagree about the source file src/a.toml"):
+            parts.share_inputs([{"inputs": [self.ROWS[0]]}, {"inputs": [self.ROWS[0] | {"byte_size": 2}]}], "x.json")
+
+
 @unittest.skipUnless((ROOT / parts.INVENTORY).is_file(), "the inventory is not in the repository yet")
 class TrackedInventory(unittest.TestCase):
     def test_every_row_agrees_with_its_record(self):

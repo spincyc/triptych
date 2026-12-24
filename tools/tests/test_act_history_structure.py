@@ -53,9 +53,9 @@ def expected_file_count() -> int:
     # Each act of the four tracked slices has one state and one station. Beside them
     # stand 80 compacted files (4 spines, 4 units.json.gz, 67 unit-packs, 1 search.json,
     # 4 search shards); coverage adds index.json, catalogue.json.gz, stage-history.json.gz,
-    # plain edition-cross-references.json, one gzipped file per comparison, and
-    # one gzipped file per bound native constituent.
-    return 84 + 2 * station_count() + len(comparison_paths()) + len(native_text_paths()) + len(mass_paths())
+    # plain edition-cross-references.json, one gzipped file per comparison with one
+    # for the source files they share, and one gzipped file per bound native constituent.
+    return 85 + 2 * station_count() + len(comparison_paths()) + len(native_text_paths()) + len(mass_paths())
 
 
 @lru_cache(maxsize=1)
@@ -203,8 +203,15 @@ class ActHistoryStructureTests(unittest.TestCase):
                 self.assertEqual(binding["text_binding_sha256"], native["binding_sha256"])
                 self.assertIn(stage["id"], native["stage_ids"])
                 self.assertTrue(native["units"])
+        shared = read_json_or_gz(projected / "comparison-inputs.json.gz")
+        stamped = [row["path"] for row in shared["files"]]
+        self.assertEqual(stamped, sorted(set(stamped)))
         for declaration in catalogue["comparisons"]:
             comparison = read_json_or_gz(projected / declaration["projection_path"])
+            place = comparison["input_set"]
+            self.assertEqual(place["path"], "comparison-inputs.json.gz")
+            self.assertGreater(place["count"], 0)
+            self.assertEqual(place["count"], sum(end - first for first, end in shared["sets"][place["set"]]))
             self.assertEqual(comparison["id"], declaration["id"])
             self.assertFalse(comparison["historical_ancestry_claimed"])
             self.assertTrue(comparison["left"]["members"])

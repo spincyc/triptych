@@ -1291,6 +1291,35 @@ def _write(target: Path, value: object, packed_: bool) -> str:
     return target.name
 
 
+def share_inputs(payloads: Iterable[dict], file: str) -> dict:
+    """Move the file stamps of all comparisons into one table, and leave each its place there.
+
+    Every comparison names each source record behind it, some three thousand rows that
+    differ little from one to the next. `files` holds each row once; a set names its rows,
+    in their order, as [first, end) runs of that table.
+    """
+    payloads = list(payloads)
+    held: dict[str, dict] = {}
+    for payload in payloads:
+        for row in payload["inputs"]:
+            if held.setdefault(row["path"], row) != row:
+                raise MassPartsError(f"comparisons disagree about the source file {row['path']}")
+    place = {path: at for at, path in enumerate(sorted(held))}
+    sets: dict[str, list[list[int]]] = {}
+    for payload in payloads:
+        rows = payload.pop("inputs")
+        name = hashlib.sha256(json.dumps(rows, ensure_ascii=False, separators=(",", ":"), sort_keys=True).encode()).hexdigest()
+        if name not in sets:
+            runs = sets[name] = []
+            for at in (place[row["path"]] for row in rows):
+                if runs and runs[-1][1] == at:
+                    runs[-1][1] = at + 1
+                else:
+                    runs.append([at, at + 1])
+        payload["input_set"] = {"path": file, "set": name, "count": len(rows)}
+    return {"schema": "triptych-comparison-inputs/v1", "files": [held[path] for path in sorted(held)], "sets": sets}
+
+
 def write_products(built: Path, root: Path, *, inventory: Path | None = None, connections: Path | None = None,
                    relationships: Iterable[Path] = (), compressed: bool = True) -> dict:
     """Write the reader's Mass pages into an act-history data folder already holding
@@ -1380,6 +1409,10 @@ def write_products(built: Path, root: Path, *, inventory: Path | None = None, co
         answers += held
     with tempfile.TemporaryDirectory(prefix="mass-words-") as folder:
         found = git_words(Path(folder), jobs)
+    if compared:
+        packed = compared[0][0].name.endswith(".gz")
+        shared = share_inputs((payload for _, payload, *_ in compared), "comparison-inputs.json" + ".gz" * packed)
+        _write(built / "comparison-inputs.json", shared, packed)
     at = 0
     for path, payload, ready, units, count in compared:
         for unit, runs, (left, right) in zip(units, found[at:at + count], answers[at:at + count]):
