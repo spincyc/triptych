@@ -50,13 +50,19 @@ def comparison_paths() -> set[str]:
 
 
 def expected_file_count() -> int:
-    # The four tracked slices (canon-law, roman-holy-week, latin-missal, and
-    # eastern-liturgies) emit 988 compacted files (4 spines, 4 units.json.gz,
-    # 67 unit-packs, 454 states, 454 stations, 1 search.json, 4 search shards);
-    # coverage adds index.json, catalogue.json.gz, stage-history.json.gz,
+    # Each act of the four tracked slices has one state and one station. Beside them
+    # stand 80 compacted files (4 spines, 4 units.json.gz, 67 unit-packs, 1 search.json,
+    # 4 search shards); coverage adds index.json, catalogue.json.gz, stage-history.json.gz,
     # plain edition-cross-references.json, one gzipped file per comparison, and
     # one gzipped file per bound native constituent.
-    return 992 + len(comparison_paths()) + len(native_text_paths()) + len(mass_paths())
+    return 84 + 2 * station_count() + len(comparison_paths()) + len(native_text_paths()) + len(mass_paths())
+
+
+def station_count() -> int:
+    """The acts of the four slices. The Latin file extends the Holy Week file, whose acts stand in both."""
+    held = {name: len(tomllib.loads((ROOT / f"src/sources/inventories/{name}-acts-v1.toml").read_text(encoding="utf-8"))["acts"])
+            for name in ("canon-law", "roman-holy-week", "latin-missal", "eastern-liturgies")}
+    return sum(held.values()) + held["roman-holy-week"]
 
 
 def mass_paths() -> set[str]:

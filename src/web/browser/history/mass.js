@@ -805,11 +805,11 @@ window.MassPages = (function () {
     async function draw(state) {
       const asked = state.books ? state.books.split(',').filter(Boolean) : [];
       const use = byUse.get(state.use);
-      let lost = state.use && !use ? 'the Canon in Latin books' : '';
+      let lost = state.use && !use ? 'the Order of Mass in Latin books' : '';
       let row = asked.length ? shelves.find(function (one) { return asked.every(function (id) { return one.uses.indexOf(id.split('/')[0]) >= 0; }); }) : null;
-      if (asked.length && !row) lost = 'the Canon in Latin books';
+      if (asked.length && !row) lost = 'the Order of Mass in Latin books';
       if (!row && use) row = shelves.find(function (one) { return one.id === use.shelves[0]; });
-      if (!row && use && !use.shelves.length) lost = lost || 'the Canon in Latin books. We have not yet read two books of ' + use.called;
+      if (!row && use && !use.shelves.length) lost = lost || 'the Order of Mass in Latin books. We have not yet read two books of ' + use.called;
       row = row || shelves[0];
       const shelf = await load(row.path);
       if (latest === state) show(state, row, shelf, use, asked, lost);
@@ -819,7 +819,13 @@ window.MassPages = (function () {
       const books = new Map(shelf.books.map(function (one) { return [one.id, one]; }));
       const own = shelf.books.filter(function (one) { return use && (use.reads || []).indexOf(one.use) >= 0; });
       const base = books.get(shelf.base) || shelf.books[0];
-      const line = own.length ? own : shelf.books.filter(function (one) { return one.use === base.use; });
+      // The pair a reader first meets has read the part that most books have.
+      const readIn = function (book, name) { return shelf.parts.some(function (one) { return one.group === name && shelf.texts[book][one.id]; }); };
+      const known = Array.from(new Set(shelf.parts.map(function (one) { return one.group; })));
+      const spread = known.map(function (name) { return shelf.books.filter(function (one) { return readIn(one.id, name); }).length; });
+      const core = known[spread.indexOf(Math.max.apply(null, spread))];
+      const kin = own.length ? own : shelf.books.filter(function (one) { return one.use === base.use; });
+      const sure = kin.filter(function (one) { return readIn(one.id, core); }), line = sure.length ? sure : kin;
       const standard = line.length > 1 ? [line[0].id, line[line.length - 1].id]
         : line[0].id === base.id ? [base.id, shelf.books.find(function (one) { return one.id !== base.id; }).id] : [base.id, line[0].id];
       let chosen = asked.filter(function (id, n) { return books.has(id) && asked.indexOf(id) === n; }).slice(0, 4);
@@ -827,22 +833,39 @@ window.MassPages = (function () {
       if (chosen.length === 1) chosen.push(chosen[0] === standard[0] ? standard[1] : standard[0]);
       if (!chosen.length) chosen = standard;
       const left = chosen[0], options = { spell: Boolean(state.spell), rubrics: Boolean(state.rubrics), lang: shelf.lang };
+      const marked = shelf.marked;
       const has = function (book, path) { return Boolean(shelf.texts[book][path]); };
       const only = function (path) { return shelf.books.every(function (one) { return !has(one.id, path) || !cells(shelf.texts[one.id][path]).some(function (c) { return c.kind === 'p'; }); }); };
       // A book is compared where both were read. Of a section nobody read in it, nothing is said.
       const wasRead = function (book, path) { return Object.keys(shelf.texts[book]).some(function (one) { return one.split('/')[0] === path.split('/')[0]; }); };
       const worth = shelf.parts.filter(function (one) { return options.rubrics || !only(one.id); });
       const paths = worth.filter(function (one) { return has(left, one.id) || one.id === state.prayer; });
-      const beyond = shelf.books.map(function (one) { return { book: one, more: worth.filter(function (path) { return has(one.id, path.id) && !has(left, path.id); }).length }; }).filter(function (one) { return one.more > 5; });
+      // A long book is shown one part of the Mass at a time, first the part that most of the books have.
+      const hasGroup = function (book, name) { return paths.some(function (one) { return one.group === name && has(book, one.id); }); };
+      const groups = paths.length > 24 ? Array.from(new Set(paths.map(function (one) { return one.group; }))) : [''];
+      const reach = groups.map(function (name) { return name ? shelf.books.filter(function (one) { return hasGroup(one.id, name); }).length : 0; });
+      const home = groups[reach.indexOf(Math.max.apply(null, reach))];
+      const beyond = shelf.books.map(function (one) { return { book: one, more: worth.filter(function (path) { return has(one.id, path.id) && !has(left, path.id); }).length }; })
+        .filter(function (one) { return one.more > 5; }).sort(function (a, b) { return b.more - a.more; }).slice(0, 3);
       const tally = function (book, path) {
         if (!has(book, path)) return wasRead(book, path) ? null : undefined;
         if (!has(left, path)) return undefined;
         const found = merged(shelf, left, book, path);
         return { shown: found.words + (options.rubrics ? found.rules : 0) + (options.spell ? found.spelling : 0), found: found };
       };
-      const firstPath = (paths.find(function (one) { const got = tally(chosen[1], one.id); return got && got.shown; }) || paths.find(function (one) { return has(chosen[1], one.id); }) || paths[0]).id;
-      const every = state.prayer === 'all';
-      let prayer = every ? 'all' : paths.some(function (one) { return one.id === state.prayer; }) ? state.prayer : firstPath;
+      const inGroup = function (name) { return name ? paths.filter(function (one) { return one.group === name; }) : paths; };
+      const firstOf = function (name, book) {
+        const list = inGroup(name), differs = function (one) { const got = tally(book, one.id); return got && got.shown; };
+        return (list.find(function (one) { return one.lang && differs(one); }) || list.find(differs) || list.find(function (one) { return has(book, one.id); }) || list[0]).id;
+      };
+      const firstPath = firstOf(home, chosen[1]);
+      // `all` is every prayer; `canon/all` is every prayer of the part to which the canon belongs.
+      const section = (/^(.+)\/all$/.exec(state.prayer) || [])[1], ofSection = section && paths.find(function (one) { return one.id.split('/')[0] === section; });
+      const every = state.prayer === 'all' || Boolean(ofSection);
+      const single = !every && paths.find(function (one) { return one.id === state.prayer; });
+      const group = home && (ofSection || single || { group: home }).group, shown = inGroup(group);
+      const allOf = !group || group === home ? 'all' : shown[0].id.split('/')[0] + '/all';
+      const prayer = every ? allOf : single ? single.id : firstPath;
       if (state.prayer && prayer !== state.prayer) lost = lost || shelf.title;
       const implied = use && use.shelves.indexOf(shelf.id) >= 0 ? use.id : '';
       // The pair a reader gets unasked is left out of the address.
@@ -864,7 +887,13 @@ window.MassPages = (function () {
           else load(target.path).then(function (data) { go({ books: data.books.slice(0, 2).map(function (one) { return one.id; }).join(), spell: state.spell, rubrics: state.rubrics }, true); });
         }, { 'data-k': 'shelf' }),
         choice('Compare with', left, onShelf, setBase, { 'data-k': 'base' }),
-        tick('Show directions to the priest', 'rubrics'), tick('Count spelling and punctuation', 'spell'), anew(now));
+        group ? choice('Part of the Mass', group, [{ options: groups.map(function (name) { return [name, name]; }) }], function (value) {
+          focus = 'group';
+          const kept = chosen.slice(1).filter(function (id) { return hasGroup(id, value); }), others = shelf.books.filter(function (one) { return one.id !== left && hasGroup(one.id, value); });
+          const next = kept.length ? kept : others.length ? [others[others.length - 1].id] : chosen.slice(1);
+          move({ books: [left].concat(next).join(), prayer: firstOf(value, next[0]) }, true);
+        }, { 'data-k': 'group' }) : null,
+        marked ? tick('Show directions to the priest', 'rubrics') : null, tick('Count spelling and punctuation', 'spell'), anew(now));
       function tick(label, name) {
         return E('label', { class: 'mass-tick' }, E('input', { type: 'checkbox', checked: Boolean(state[name]), 'data-k': name,
           onchange: function (event) { focus = name; move({ [name]: event.target.checked ? '1' : '' }); } }), label);
@@ -881,7 +910,8 @@ window.MassPages = (function () {
       };
       const lead = width === 'phone' ? phone() : overview();
       const note = E('p', { class: 'mass-note' }, 'These books are set in the order of their dates. Nothing here claims that one was copied from another, and a date says when the book was made, not when its wording began. ' +
-        (options.rubrics ? '' : 'Directions to the priest and signs of the cross are left out of the count.'));
+        (marked ? options.rubrics ? '' : 'Directions to the priest and signs of the cross are left out of the count.'
+          : 'In these texts the directions to the priest are not marked apart, so they are counted with the prayers.'));
       const read = E(width === 'wide' && chosen.length === 2 ? 'aside' : 'section', { class: 'mass-card mass-side', 'aria-label': 'The chosen prayer', tabindex: '-1' }, pane());
       put([lost ? notHere(lost) : null, tools, width === 'wide' && chosen.length === 2
         ? E('div', { class: 'mass-split' }, E('div', { class: 'mass-main' }, lead, note, more(), order()), read)
@@ -898,13 +928,15 @@ window.MassPages = (function () {
         return got === null ? 'We do not find this prayer here.' : got === undefined ? 'We have not read this part of the book.' : got.shown ? upper(differ(got.shown)) + '.' : 'The same words.';
       }
       function overview() {
-        const body = E('tbody', {}, shelf.books.map(function (book) {
+        const rows = shelf.books.filter(function (book) { return !group || chosen.indexOf(book.id) >= 0 || hasGroup(book.id, group); });
+        const unread = shelf.books.filter(function (book) { return rows.indexOf(book) < 0; });
+        const body = E('tbody', {}, rows.map(function (book) {
           const self = book.id === left, on = chosen.indexOf(book.id) > 0;
           return E('tr', { class: self ? 'is-base' : on ? 'is-open' : null },
             E('th', { scope: 'row', title: book.title }, E('span', {}, book.name)),
             E('td', { class: 'mass-also' }, self ? null : E('input', { type: 'checkbox', checked: on, 'data-k': 'also|' + book.id, 'aria-label': 'Read ' + book.name + ' beside ' + books.get(left).name,
               disabled: !on && chosen.length > 3 || on && chosen.length < 3, onchange: function () { also(book.id); } })),
-            self ? E('td', { colspan: paths.length, class: 'mass-self' }, 'The other books are compared with this one.') : paths.map(function (one) {
+            self ? E('td', { colspan: shown.length, class: 'mass-self' }, 'The other books are compared with this one.') : shown.map(function (one) {
               const got = tally(book.id, one.id), here = on && (one.id === prayer);
               if (got === undefined) return E('td', {}, E('span', { class: 'visually-hidden' }, 'not read'));
               return E('td', {}, E('button', { type: 'button', class: got === null ? 'none' : words(got.shown), 'aria-pressed': String(here), tabindex: here && book.id === chosen[1] ? 0 : -1, 'data-k': book.id + '|' + one.id,
@@ -913,19 +945,19 @@ window.MassPages = (function () {
             }));
         }));
         const made = E('table', { class: 'mass-books' }, E('caption', { class: 'visually-hidden' }, 'How many words of each prayer differ from ' + books.get(left).name + '. The arrow keys move between numbers; Enter opens one.'),
-          E('colgroup', {}, E('col', { class: 'what' }), E('col', { class: 'also' }), paths.map(function () { return E('col'); })),
-          E('thead', {}, E('tr', {}, E('td'), E('td', { class: 'mass-also' }, E('span', {}, 'Read beside')), paths.map(function (one) {
+          E('colgroup', {}, E('col', { class: 'what' }), E('col', { class: 'also' }), shown.map(function () { return E('col'); })),
+          E('thead', {}, E('tr', {}, E('td'), E('td', { class: 'mass-also' }, E('span', {}, 'Read beside')), shown.map(function (one) {
             return E('th', { scope: 'col', title: one.english || null }, E('span', { lang: one.lang || null }, one.name));
           }))), body);
         if (!body.querySelector('td > button[tabindex="0"]')) { const one = body.querySelector('td > button'); if (one) one.tabIndex = 0; }
         arrows(made);
-        return E('div', { class: 'mass-scroll' }, made);
+        return [E('div', { class: 'mass-scroll' }, made), unread.length ? E('p', { class: 'mass-note' }, 'These books have no prayer in this table: ' + unread.map(function (one) { return one.name; }).join('; ') + '.') : null];
       }
       function phone() {
-        const path = every ? firstPath : prayer;
-        return [E('div', { class: 'mass-tools' }, choice('Prayer', prayer, [{ options: paths.map(function (one) { return [one.id, one.name]; }).concat([['all', 'All of them']]) }],
+        const path = every ? firstOf(group, chosen[1]) : prayer;
+        return [E('div', { class: 'mass-tools' }, choice('Prayer', prayer, [{ options: shown.map(function (one) { return [one.id, one.name]; }).concat([[allOf, 'All of them']]) }],
           function (value) { focus = 'prayer'; move({ prayer: value }, true); }, { 'data-k': 'prayer' })),
-        E('ol', { class: 'mass-list' }, shelf.books.map(function (book) {
+        E('ol', { class: 'mass-list' }, shelf.books.filter(function (book) { return !group || chosen.indexOf(book.id) >= 0 || hasGroup(book.id, group); }).map(function (book) {
           const on = chosen.indexOf(book.id) > 0;
           return E('li', {}, book.id === left ? E('p', { class: 'mass-change' }, E('span', {}, E('b', {}, book.name + '. '), saying(book.id, path)))
             : E('button', { type: 'button', class: 'mass-change', 'aria-pressed': String(on), 'data-k': book.id + '|' + path, onclick: function () { open(book.id, path); } },
@@ -933,7 +965,7 @@ window.MassPages = (function () {
         }))];
       }
       function pane() {
-        const list = every ? paths.map(function (one) { return one.id; }) : [prayer], at = paths.findIndex(function (one) { return one.id === prayer; });
+        const list = every ? shown.map(function (one) { return one.id; }) : [prayer], at = paths.findIndex(function (one) { return one.id === prayer; });
         const out = [E('p', { class: 'mass-when' }, chosen.map(function (id) { return books.get(id).name; }).join(' · ')), fontNotice(shelf.lang)];
         list.forEach(function (path) {
           const title = parts.get(path);
@@ -948,13 +980,21 @@ window.MassPages = (function () {
         });
         out.push(E('p', { class: 'mass-quiet' }, 'Struck through: only in ' + books.get(left).name + '. Underlined: ' + (chosen.length === 2 ? 'only in ' + books.get(chosen[1]).name : 'not in ' + books.get(left).name) + '.' +
           (options.spell ? ' Dotted: spelled or pointed in another way.' : '')));
+        // A word that the book itself does not print is never passed off as its own.
+        chosen.forEach(function (id) {
+          list.forEach(function (path) {
+            const gap = ((shelf.supplied || {})[id] || {})[path], book = books.get(id).name;
+            if (gap) out.push(E('p', { class: 'mass-quiet' }, parts.get(path).name + ': ' + (gap[0] === 'lost' ? 'the leaf of ' + book + ' is damaged here. ' : book + ' prints only the first or last words here. ') +
+              'We supplied ' + count(gap[1], 'word') + ' from another book, without capitals or points.'));
+          });
+        });
         out.push(foldout('How we know', { class: 'mass-how' }, E('p', {}, 'We read each book and compared the words. A difference of spelling, capitals or punctuation is not counted unless you ask for it.'),
           E('ul', {}, chosen.map(function (id) {
             const book = books.get(id);
             return E('li', {}, book.title + (book.act ? '. ' : ''), book.act ? E('a', { href: record('map', book.act.split('/')[0], '#station=' + book.act.split('/')[1]) }, 'The act behind it') : null);
           })), E('p', {}, E('a', { href: record('catalogue', '', '') }, 'Every text we have read, with its source'))));
         out.push(E('div', { class: 'mass-pager' }, !every && at > 0 ? button('Earlier prayer', function () { focus = 'pager'; move({ prayer: paths[at - 1].id }, true); }) : E('span'),
-          button(every ? 'One prayer at a time' : 'All of them', function () { move({ prayer: every ? firstPath : 'all' }, true); }),
+          button(every ? 'One prayer at a time' : group ? 'All of this part' : 'All of them', function () { move({ prayer: every ? firstOf(group, chosen[1]) : allOf }, true); }),
           !every && at < paths.length - 1 ? button('Next prayer', function () { focus = 'pager'; move({ prayer: paths[at + 1].id }, true); }) : E('span')));
         return out;
       }

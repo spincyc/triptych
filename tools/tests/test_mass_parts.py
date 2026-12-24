@@ -225,6 +225,53 @@ class Words(unittest.TestCase):
 
 
 @unittest.skipIf(shutil.which("node") is None, "node is not installed")
+class Compared(unittest.TestCase):
+    """What a page may say of two printed books. The books here are constructed."""
+
+    def shelf(self, old: dict, new: dict) -> dict:
+        made = {name: {path: parts.pieces(FORM, lines) for path, lines in book.items()} for name, book in (("x/1", old), ("x/2", new))}
+        both = [path for path in old if path in new]
+        with tempfile.TemporaryDirectory() as held:
+            found = parts.git_words(Path(held), [tuple("".join(f"{w}\n" for _, _, ws in made[name][path] for w in ws) for name in ("x/1", "x/2")) for path in both])
+        pairs = {}
+        for path, runs in zip(both, found):
+            flat, i, j = [], 0, 0
+            for kind, a, b in runs:
+                flat += [i, a, j, b] if kind == "~" else []
+                i, j = i + a, j + b
+            pairs[path] = [*parts.tally(runs, *(parts._kinds(made[name][path]) for name in ("x/1", "x/2"))), *flat]
+        return {"id": "x", "books": [{"id": name, "use": "x", "name": name} for name in made], "pairs": {"x/1|x/2": pairs}, "_printed": made,
+                "_states": {name: SimpleNamespace(units={path: None for path in book}) for name, book in made.items()}}
+
+    def cell(self, old: dict, new: dict, units=("end/*",)) -> dict | None:
+        use = {"parts": [{"id": "end", "units": list(units)}]}
+        return parts.text_cells(use, "x", self.shelf(old, new))["x/2"].get("end")
+
+    def test_a_word_changed_within_a_prayer_adds_and_removes_no_prayer(self):
+        cell = self.cell({"end/placeat": [("p", "Placeat tibi.")]}, {"end/placeat": [("p", "Placeat tibi. Amen.")]})
+        self.assertEqual((cell["state"], cell["words"]), ("reworded", 1))
+        self.assertIn("“Amen” is added", cell["says"])
+
+    def test_a_whole_prayer_gained_is_added(self):
+        cell = self.cell({"end/a": [("p", "Placeat tibi.")]}, {"end/a": [("p", "Placeat tibi.")], "end/b": [("p", "Deo gratias.")]})
+        self.assertEqual((cell["state"], cell["words"]), ("added", 2))
+
+    def test_a_direction_that_changes_or_moves_is_no_change_of_words(self):
+        old = {"end/r": [("d", "Hic genuflectit.")], "end/a": [("p", "Placeat tibi.")], "end/b": [("p", "Deo gratias.")]}
+        new = {"end/a": [("p", "Placeat tibi.")], "end/b": [("p", "Deo gratias.")], "end/r": [("d", "Hic stat.")]}
+        self.assertEqual((self.cell(old, new)["state"], self.cell(old, new)["words"]), ("rubric", 0))
+
+    def test_a_section_nobody_read_in_a_book_gives_no_statement(self):
+        self.assertIsNone(self.cell({"end/a": [("p", "Placeat tibi.")]}, {"start/a": [("p", "Introibo.")]}))
+
+    def test_supplied_words_leave_the_printed_ones_as_they_are(self):
+        made = parts.pieces(FORM, [("d", "Legit:"), ("p", "In principio")])
+        whole = [*(word for piece in made for word in piece[2]), "erat", "verbum"]
+        out = parts.filled(made, whole)
+        self.assertEqual([one[:2] for one in out], [("d", "Legit:"), ("p", "In"), ("p", "principio"), ("p", "erat"), ("p", "verbum")])
+        self.assertEqual([word for piece in out for word in piece[2]], whole)
+
+
 class Page(unittest.TestCase):
     """The page draws the build's word runs; these are the few sums it does itself."""
 

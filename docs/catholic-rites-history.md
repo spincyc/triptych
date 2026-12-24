@@ -1281,7 +1281,7 @@ All aggregate figures cited across Parts I–V reconcile directly against Tripty
 | **Source-hashed witness comparisons** | **218** comparisons *(22 linked directly onto stage transitions)* | [`catholic-eucharistic-history-v1.toml`](../src/sources/inventories/catholic-eucharistic-history-v1.toml) |
 | **Verified edition-parentage receipts** | **8** *(Roman 1570→1604 & 1604→1635, Canon and Order of Mass each; Mozarabic 1500→1755 Ordo & Benedictio; Syriac 1843→1922; Armenian 1677→1823)* | [`src/sources/inventories/eucharistic-books/support/`](../src/sources/inventories/eucharistic-books/support/) |
 | **Act-history ledgers (Latin Missal, Roman Holy Week, Eastern liturgies)** | **219** Latin acts, **13** of them of Holy Week *(84 parts and 130 changes in the Missal, 44 in Holy Week)* · **235** Eastern acts | [`latin-missal-acts-v1.toml`](../src/sources/inventories/latin-missal-acts-v1.toml), [`roman-holy-week-acts-v1.toml`](../src/sources/inventories/roman-holy-week-acts-v1.toml), [`eastern-liturgies-acts-v1.toml`](../src/sources/inventories/eastern-liturgies-acts-v1.toml) |
-| **Sentences that say what changed, each tied to its record** | **2,466** on 66 pages, with **100** stories across rites | [`mass-parts-v1.toml`](../src/sources/inventories/mass-parts-v1.toml) |
+| **Sentences that say what changed, each tied to its record** | **2,467** on 66 pages, with **100** stories across rites | [`mass-parts-v1.toml`](../src/sources/inventories/mass-parts-v1.toml) |
 
 ---
 

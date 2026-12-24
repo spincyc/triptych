@@ -69,7 +69,7 @@
 .mass-groups th { text-align: center; vertical-align: bottom; font-size: .8125rem; line-height: 1.15; color: var(--ink-soft); }
 .mass-groups th span { display: block; overflow-wrap: normal; hyphens: manual; margin-left: 5px; padding: .2rem .1rem; border-bottom: 1px solid var(--rule-strong); }
 .mass-parts th { vertical-align: bottom; }
-.mass-parts button { display: flex; align-items: center; justify-content: flex-start; width: 100%; height: 9.6rem; padding: .45rem .1rem; border: 0; background: none; writing-mode: vertical-rl; transform: rotate(180deg); text-align: left; font-size: .875rem; line-height: 1.12; cursor: pointer; }
+.mass-parts button { display: flex; align-items: center; justify-content: flex-start; width: 100%; height: 9.6rem; padding: .45rem .1rem; border: 0; background: none; writing-mode: vertical-rl; text-orientation: sideways; transform: rotate(180deg); text-align: left; font-size: .875rem; line-height: 1.12; cursor: pointer; }
 .mass-parts button:hover, .mass-parts button[aria-pressed=true] { background: var(--wash); color: var(--section-ink); font-weight: 700; }
 .mass-grid tbody > tr > * { border-bottom: 1px solid var(--rule); height: 2.05rem; vertical-align: middle; }
 .mass-grid tbody th { text-align: left; font-size: .875rem; line-height: 1.12; padding: 0 .5rem 0 0; }
@@ -133,7 +133,7 @@
 .mass-books col.what { width: 13.5rem; }
 .mass-books col.also { width: 2.4rem; }
 .mass-books thead th { height: 9.4rem; vertical-align: bottom; }
-.mass-books thead span { display: inline-block; writing-mode: vertical-rl; transform: rotate(180deg); text-align: left; line-height: 1.15; padding: .35rem 0; max-height: 9.2rem; }
+.mass-books thead span { display: inline-block; writing-mode: vertical-rl; text-orientation: sideways; transform: rotate(180deg); text-align: left; line-height: 1.15; padding: .35rem 0; max-height: 9.2rem; }
 .mass-books thead :is(th, td) { text-align: center; }
 .mass-books tbody > tr > * { border-bottom: 1px solid var(--rule); height: 2.35rem; padding: 1px; vertical-align: middle; }
 .mass-books tbody th { text-align: left; font-size: .9375rem; line-height: 1.18; padding-right: .5rem; font-variant-numeric: lining-nums tabular-nums; }
@@ -266,7 +266,7 @@ p.mass-change { cursor: auto; }
   .mass :is(h2, h3, h4, .mass-head, summary) { break-after: avoid; }
   .mass-grid, .mass-books { width: 100%; }
   .mass-onscreen, .mass-books .mass-also, .mass-books col.also, .mass-parts button { display: none; }
-  .mass-print { display: inline-block; writing-mode: vertical-rl; transform: rotate(180deg); text-align: left; line-height: 1.15; max-height: 30mm; font-weight: 400; }
+  .mass-print { display: inline-block; writing-mode: vertical-rl; text-orientation: sideways; transform: rotate(180deg); text-align: left; line-height: 1.15; max-height: 30mm; font-weight: 400; }
   .mass-parts th { height: 33mm; text-align: center; }
   .mass-grid thead, .mass-books thead { display: table-header-group; }
   .mass-how::details-content, .mass-passage::details-content { content-visibility: visible; display: block; block-size: auto; }

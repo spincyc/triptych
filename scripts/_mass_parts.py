@@ -27,6 +27,7 @@ from __future__ import annotations
 
 import argparse
 from collections.abc import Iterable, Mapping
+from dataclasses import replace
 from difflib import SequenceMatcher
 import hashlib
 import json
@@ -369,20 +370,43 @@ class Directions:
     """Which printed lines are directions to the priest, by book."""
 
     def __init__(self, data: Mapping[str, object]):
-        self.lines = {(row["book"], unit): set(lines) for row in data.get("directions", [])
-                      for unit, lines in row["lines"].items()}
+        self.lines: dict[tuple[str, str], set[str]] = {}
+        for row in data.get("directions", []):
+            for unit, lines in row["lines"].items():
+                self.lines.setdefault((row["book"], unit), set()).update(lines)
         self.used: set[tuple[str, str]] = set()
 
     def of(self, book: str | None, unit: Mapping[str, object], text: str) -> list[tuple[str, str]]:
         key = (book or "", _slug(unit) if unit.get("native_path") else "")
+        # Where one name stands twice in a book, its section is named too.
+        full = (key[0], f"{re.sub(r'^\d+-', '', unit['native_path'][-2])}/{key[1]}") if len(unit.get("native_path") or []) > 1 else key
         lines = [line.strip() for line in text.split("\n") if line.strip()]
         if INSTRUCTION.match(str(unit.get("kind") or "")):
             return [("d", line) for line in lines]
+        key = full if full in self.lines else key
         named = self.lines.get(key, set())
         if named - set(lines):
             raise MassPartsError(f"{key[0]}: {key[1]} has no line {sorted(named - set(lines))[0]!r}")
         self.used.add(key)
         return [("d" if line in named else "p", line) for line in lines]
+
+
+def filled(made: list[tuple[str, str, list[str]]], whole: list[str]) -> list[tuple[str, str, list[str]]]:
+    """The printed words among those that a torn leaf lost or that the book leaves to memory, which stand in the compared form."""
+    held = [(index, word) for index, piece in enumerate(made) for word in piece[2]]
+    if [word for _, word in held] == whole:
+        return made
+    size = [len(piece[2]) for piece in made]
+    out: list[tuple[str, str, list[str]]] = []
+    for kind, a, b, c, d in SequenceMatcher(None, [word for _, word in held], whole, autojunk=False).get_opcodes():
+        if kind == "equal":
+            for index in dict.fromkeys(one for one, _ in held[a:b]):
+                words = [word for one, word in held[a:b] if one == index]
+                here = made[index]
+                out += [here] if len(words) == size[index] else [(here[0], word, [word]) for word in words]
+        else:
+            out += [("p", "N." if word == "n" else word, [word]) for word in whole[c:d]]
+    return out
 
 
 def printed(form: mass.Form, use: Mapping[str, object], state: mass.State,
@@ -401,10 +425,8 @@ def printed(form: mass.Form, use: Mapping[str, object], state: mass.State,
             if path not in state.units:
                 continue
             lines = [line for slug in slugs for line in directions.of(row["id"], by_slug[slug], by_slug[slug]["text"])]
-            made = pieces(own, lines)
-            if [w for piece in made for w in piece[2]] == [token.word for token in state.units[path].tokens]:
-                out[path] = made
-    for path, unit in state.units.items():  # a torn or carried leaf is shown in the compared form
+            out[path] = filled(pieces(own, lines), [token.word for token in state.units[path].tokens])
+    for path, unit in state.units.items():
         out.setdefault(path, [("p", "N." if t.word == "n" else t.word, [t.word]) for t in unit.tokens])
     return {path: out[path] for path in state.units}
 
@@ -466,6 +488,12 @@ def compare_books(data, evolution, states, payloads, directions: Directions) -> 
     for top, names in shelves(evolution, states).items():
         books = [state for name in names for state in states[name] if state.row.get("texts")]
         books.sort(key=lambda one: (int(one.row["date"].split("-")[0]), one.row["date"], one.use))
+        # What a book carries from the one before it was not read in that book, and is not shown as its words.
+        books = [replace(one, units={path: unit for path, unit in one.units.items() if unit.carried_from is None}) for one in books]
+        # One printed book may be compared in two groups of prayers. The fuller reading stands for it.
+        read = [({text["text"] for text in one.witnesses if text["text"]}, set(one.units)) for one in books]
+        books = [one for one, (texts, units) in zip(books, read)
+                 if not any(texts and texts == others and units < more for others, more in read)]
         texts = {f"{one.use}/{one.id}": printed(form, by_use[one.use], one, payloads, directions) for one in books}
         order: list[str] = []
         for one in sorted(books, key=lambda one: (one.use != top, -len(one.units))):
@@ -494,7 +522,7 @@ def compare_books(data, evolution, states, payloads, directions: Directions) -> 
                 i, j = i + old, j + new
             pairs.setdefault(f"{left}|{right}", {})[path] = [*counted, *flat]
         out[top] = {
-            "id": top, "parts": order,
+            "id": top, "parts": order, "marked": any(kind == "d" for held in texts.values() for units in held.values() for kind, _, _ in units),
             "books": [{"id": f"{one.use}/{one.id}", "use": one.use, "date": one.row["date"], "when": one.when,
                        "name": labels[f"{one.use}/{one.id}"],
                        "title": one.witnesses[0]["title"],
@@ -502,6 +530,9 @@ def compare_books(data, evolution, states, payloads, directions: Directions) -> 
                        "act": one.station or "", "order": list(one.units)} for one in books],
             "texts": {name: {path: packed(units) for path, units in held.items()} for name, held in texts.items()},
             "pairs": pairs, "_states": {f"{one.use}/{one.id}": one for one in books}, "_printed": texts, "_runs": kept,
+            # Words that stand in the comparison but not on the page of the book: {book: {prayer: [why, how many]}}
+            "supplied": {f"{one.use}/{one.id}": held for one in books if (held := {
+                unit: [why, len(words)] for why, rows in (("memory", one.cues), ("lost", one.lost)) for unit, words, _ in rows if unit in one.units})},
             "_slots": {f"{one.use}/{one.id}": slots(by_use[one.use], one, payloads) for one in books},
         }
     return out
@@ -510,10 +541,10 @@ def compare_books(data, evolution, states, payloads, directions: Directions) -> 
 # ------------------------------------------------- the rows a comparison gives
 
 def _quoted(units: list, start: int, count: int, *, kind: str) -> str:
-    """The printed words behind some words of the comparison form."""
+    """The printed words behind some words of the comparison form. A printed cross is a gesture and no word."""
     at, out = 0, []
     for own, word, words in units:
-        if at + len(words) > start and at < start + count and own == kind:
+        if own == kind and any(start <= at + step < start + count and one not in mass.SIGNS for step, one in enumerate(words)):
             out.append(word)
         at += len(words)
     return " ".join(out).strip(" ,.;:")
@@ -530,29 +561,40 @@ def text_cells(use: Mapping[str, object], name_: str, shelf: Mapping[str, object
     out: dict[str, dict[str, dict]] = {}
     own = [book["id"] for book in shelf["books"] if book["use"] == name_]
     named = {book["id"]: book["name"] for book in shelf["books"]}
+    spoken = {name: {path: _kinds(units).count("p")
+                     for path, units in shelf["_printed"][name].items()} for name in own}
+    read = {name: {path.split("/")[0] for path in shelf["_states"][name].units} for name in own}
+
+    def strayed(elder: str, name: str) -> set[str]:
+        """The prayers that two books put in different places."""
+        old, new = shelf["_states"][elder].units, shelf["_states"][name].units
+        both = [p for p in old if p in new and spoken[elder][p] and spoken[name][p]]
+        blocks = SequenceMatcher(None, both, [p for p in new if p in both], autojunk=False).get_matching_blocks()
+        return set(both) - {both[b.a + step] for b in blocks for step in range(b.size)}
+
     for number, name in enumerate(own):
         cells = out.setdefault(name, {})
         state = shelf["_states"][name]
-        elder = own[number - 1] if number else None
-        moved = set()
-        if elder:
-            old = shelf["_states"][elder]
-            both = [p for p in old.units if p in state.units]
-            blocks = SequenceMatcher(None, both, [p for p in state.units if p in old.units], autojunk=False).get_matching_blocks()
-            moved = set(both) - {both[b.a + step] for b in blocks for step in range(b.size)}
         for part in use["parts"]:
+            patterns = part.get("units", [])
+            sections = {one.split("/")[0] for one in patterns}
+            if not sections & read[name]:  # nobody read this section in this book
+                continue
+            elder = next((one for one in reversed(own[:number]) if sections & read[one]), None)
             wanted = [p for p in dict.fromkeys([*state.units, *(shelf["_states"][elder].units if elder else ())])
-                      if any(re.fullmatch(one.replace("*", ".*"), p) for one in part.get("units", []))]
+                      if any(re.fullmatch(one.replace("*", ".*"), p) for one in patterns)]
             if not wanted:
                 continue
             if elder is None:
                 cells[part["id"]] = {"state": "base", "says": ""}
                 continue
+            moved = strayed(elder, name)
             here = [p for p in wanted if p in state.units]
             there = [p for p in wanted if p in shelf["_states"][elder].units]
             pair = shelf["pairs"].get(f"{elder}|{name}", {})
-            words = sum(pair[p][0] for p in wanted if p in pair)
-            rules = sum(pair[p][1] for p in wanted if p in pair)
+            alone = {p: spoken[name if p in here else elder][p] for p in wanted if p not in pair}
+            words = sum(pair[p][0] for p in wanted if p in pair) + sum(alone.values())
+            rules = sum(pair[p][1] for p in wanted if p in pair) + sum(1 for count in alone.values() if not count)
             cell = {"compare": [shelf["id"], elder, name, wanted], "words": words, "rules": rules}
             other = named[elder]
             if not there:
@@ -562,8 +604,8 @@ def text_cells(use: Mapping[str, object], name_: str, shelf: Mapping[str, object
             elif moved & set(wanted):
                 cell |= {"state": "moved", "says": ("Printed in another place" if set(here) <= moved else "Some of it is printed in another place")
                          + (f", and {_number(words, 'word')} {_differ(words)} from {other}." if words else ". The words are the same.")}
-            elif words or set(here) != set(there):
-                cell |= {"state": _direction(pair, wanted, here, there), "says": _change_in_words(shelf, elder, name, wanted, words)}
+            elif words:
+                cell |= {"state": _direction(shelf, elder, name, wanted), "says": _change_in_words(shelf, elder, name, wanted, words)}
             elif rules:
                 cell |= {"state": "rubric", "says": "The words of the prayer are the same as in " + other + "; the directions or the signs of the cross are not."}
             else:
@@ -572,12 +614,30 @@ def text_cells(use: Mapping[str, object], name_: str, shelf: Mapping[str, object
     return out
 
 
-def _direction(pair, wanted: list[str], here: list[str], there: list[str]) -> str:
-    """Words only gained, only lost, or changed."""
-    spans = [pair[p][at:at + 4] for p in wanted if p in pair for at in range(2, len(pair[p]), 4)]
-    gained = any(span[3] for span in spans) or set(here) - set(there)
-    lost = any(span[1] for span in spans) or set(there) - set(here)
-    return "reworded" if gained and lost else "added" if gained else "removed"
+def _swaps(shelf, elder: str, name: str, paths: list[str]) -> list[tuple[str, str]]:
+    """(words of the prayer in the elder book, words in its place in the other), directions left out."""
+    out = []
+    for path in paths:
+        left, right = (shelf["_printed"][book].get(path, []) for book in (elder, name))
+        flat = shelf["pairs"].get(f"{elder}|{name}", {}).get(path, [0, 0])[2:]
+        if not (left and right):
+            flat = [0, sum(len(one[2]) for one in left), 0, sum(len(one[2]) for one in right)]
+        for at in range(0, len(flat), 4):
+            i, old, j, new = flat[at:at + 4]
+            both = _quoted(left, i, old, kind="p"), _quoted(right, j, new, kind="p")
+            if any(both):
+                out.append(both)
+    return out
+
+
+def _direction(shelf, elder: str, name: str, paths: list[str]) -> str:
+    """Whole prayers gained or lost, or prayers with other words."""
+    how = set()
+    for path in paths:
+        if _swaps(shelf, elder, name, [path]):
+            before, after = (_kinds(shelf["_printed"][book].get(path, [])).count("p") for book in (elder, name))
+            how.add("reworded" if before and after else "added" if after else "removed")
+    return how.pop() if len(how) == 1 else "reworded"
 
 
 def _differ(count: int) -> str:
@@ -590,19 +650,14 @@ def _number(count: int, noun: str) -> str:
 
 def _change_in_words(shelf, elder: str, name: str, paths: list[str], words: int) -> str:
     """A few changed words are quoted; many are counted."""
+    def cut(text: str) -> str:
+        run = text.split()
+        return text if len(run) < 13 else f"{' '.join(run[:3])} … {' '.join(run[-3:])}"
+
     said = []
-    for path in paths:
-        flat = shelf["pairs"].get(f"{elder}|{name}", {}).get(path, [0, 0])[2:]
-        left, right = shelf["_printed"][elder].get(path), shelf["_printed"][name].get(path)
-        for at in range(0, len(flat), 4):
-            i, old, j, new = flat[at:at + 4]
-            was, now = _quoted(left, i, old, kind="p"), _quoted(right, j, new, kind="p")
-            if was and now:
-                said.append(f"“{was}” becomes “{now}”")
-            elif now:
-                said.append(f"“{now}” is added")
-            elif was:
-                said.append(f"“{was}” is left out")
+    for was, now in _swaps(shelf, elder, name, paths):
+        said.append(f"“{cut(was)}” becomes “{cut(now)}”" if was and now else f"“{cut(now)}” is added" if now else f"“{cut(was)}” is left out")
+    said = [one if said.count(one) == 1 else f"{one} in {said.count(one)} places" for one in dict.fromkeys(said)]
     if said and len(said) <= 3 and max(len(one) for one in said) <= 90:
         text = "; ".join(said)
         return text[0].upper() + text[1:] + "."
@@ -801,7 +856,7 @@ def stories(data: Mapping[str, object], uses: Iterable[Mapping[str, object]]) ->
         for event in use["events"]:
             for cell in event["changes"]:
                 rows.setdefault(f"{use['id']}/{event['id']}.{cell['part']}", []).append(
-                    {"use": use["id"], "at": f"{event['id']}.{cell['part']}", "part": names[cell["part"]], "when": event["when"],
+                    {"use": use["id"], "at": f"{event['id']}.{cell['part']}", "read": cell.get("basis") == "compared", "part": names[cell["part"]], "when": event["when"],
                      "title": event["title"], **{key: cell[key] for key in ("state", "says", "reported") if cell.get(key)}})
     for story in data.get("stories", []):
         for field in ("title", "one_sentence", "certainty", "steps"):
@@ -811,10 +866,11 @@ def stories(data: Mapping[str, object], uses: Iterable[Mapping[str, object]]) ->
             raise MassPartsError(f"story {story['id']!r} is told twice")
         steps = []
         for step in story["steps"]:
-            found = [row for row in rows.get(step["at"], []) if row.get("says", "").startswith(step.get("says", ""))]
-            if len(found) != 1 or not found[0].get("says"):
+            found = [row for row in rows.get(step["at"], []) if row.get("says") and row["says"].startswith(step.get("says", ""))]
+            found = [row for row in found if not row["read"]] or found  # a written sentence before a counted one
+            if len(found) != 1:
                 raise MassPartsError(f"story {story['id']!r}: {step['at']}: {len(found)} rows, one with a sentence is needed")
-            steps.append(found[0])
+            steps.append({key: value for key, value in found[0].items() if key != "read"})
         steps.sort(key=began)
         held[story["id"]] = {**{key: story[key] for key in ("id", "title", "one_sentence", "certainty")}, "steps": steps}
         # It is listed under the theme most of its steps belong to, unless it names another.
@@ -859,6 +915,8 @@ def themes(data: Mapping[str, object], uses: Iterable[Mapping[str, object]]) -> 
             for cell in event["changes"]:
                 if cell["state"] in ("base", "unchanged") or not cell.get("says"):
                     continue
+                if cell.get("basis") == "compared" and any(one["part"] == cell["part"] and one.get("basis") != "compared" for one in event["changes"]):
+                    continue  # the written rows of this part say it better
                 put(theme_of(data, use["id"], cell["part"]), use["id"], event, cell)
                 for theme, at, says in extra:
                     if at == f"{use['id']}/{event['id']}.{cell['part']}" and cell["says"].startswith(says):
@@ -1274,12 +1332,19 @@ def write_products(built: Path, root: Path, *, inventory: Path | None = None, co
     names = {text: book["name"] for shelf in made.values() for book in shelf["books"] for text in book["natives"]}
     index = []
     labels = {row["path"]: row for row in data.get("prayers", [])}
+    sections = {row["id"]: row["name"] for row in data.get("sections", [])}
     for shelf in made.values():
         public = {key: value for key, value in shelf.items() if not key.startswith("_")}
-        public["parts"] = [{"id": path, "name": labels.get(path, {}).get("name") or path.split("/")[1].replace("-", " ").capitalize(),
+        unnamed = {path.split("/")[0] for path in shelf["parts"]} - set(sections)
+        if unnamed:
+            raise MassPartsError(f"{shelf['id']}: these sections have no name for a reader; add a [[sections]] row: {sorted(unnamed)}")
+        public["parts"] = [{"id": path, "group": sections[path.split("/")[0]], "name": labels.get(path, {}).get("name") or path.split("/")[1].replace("-", " ").capitalize(),
                             **{key: labels[path][key] for key in ("english", "lang") if path in labels and key in labels[path]}}
                            for path in shelf["parts"]]
-        declared = next((row for row in data.get("shelves", []) if row["id"] == shelf["id"]), {})
+        declared = next((row for row in data.get("shelves", []) if row["id"] == shelf["id"]), None)
+        if declared is None:
+            raise MassPartsError(f"the compared books of {shelf['id']!r} have no title for a reader; add a [[shelves]] row")
+        public["marked"] = public["marked"] and not declared.get("directions_run_on")
         public |= {key: declared[key] for key in ("title", "about", "base", "lang", "uses") if key in declared}
         file = _write(built / "mass-texts" / f"{shelf['id']}.json", public, compressed)
         index.append({"id": shelf["id"], "path": f"mass-texts/{file}", "title": public.get("title", shelf["id"]),

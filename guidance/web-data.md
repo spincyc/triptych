@@ -1401,7 +1401,12 @@ static-hosting limits:
     family (`families` in `eucharistic-connections-v1.json`) says for each book and
     each place whether it has the wording of the base, another one, or cannot be
     read. The kind `first` marks the oldest record of a practice, `added` a
-    change that a source or two compared books show.
+    change that a source or two compared books show. In the compared books a
+    line that directs the priest is named in `[[directions]]` and never counted as a
+    word of the prayer; a shelf whose books do not set directions apart says so
+    (`directions_run_on`). A section that a state carries from the book before it was
+    not read in that book, and nothing is said of it. Words supplied where a book
+    prints a cue or a leaf is torn are listed in `supplied` and named on the page.
   - `propers`: 16-bucket `structure/propers/mass-packs/<cal>/<00..15>.json.gz`
     plus gzipped `<cal>.json.gz`, `reader/<cal>.json.gz`, `catalog/<cal>.json.gz`,
     and `search/<cal>.json.gz`.

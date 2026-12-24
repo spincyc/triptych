@@ -113,6 +113,7 @@ name = "Prayers at the foot of the altar"
 original = "Psalmus Iudica me, Confiteor"
 lang = "la"
 group = "Opening"
+units = ["praeparatio/rubrica-ingressus", "praeparatio/in-nomine-patris", "praeparatio/antiphona-introibo*", "praeparatio/psalmus-iudica-me", "praeparatio/rubrica-psalmus-iudica-me-omittitur", "praeparatio/adiutorium-nostrum", "praeparatio/confiteor", "praeparatio/misereatur-*", "praeparatio/rubrica-confiteor-ministrorum", "praeparatio/indulgentiam", "praeparatio/versiculi-deus-tu-conversus", "praeparatio/oratio-*"]
 
 [[uses.parts]]
 id = "entrance"
@@ -120,6 +121,7 @@ name = "Entrance chant"
 original = "Introitus"
 lang = "la"
 group = "Opening"
+units = ["praeparatio/incensatio-ad-introitum", "praeparatio/rubrica-introitus"]
 
 [[uses.parts]]
 id = "gloria"
@@ -127,6 +129,7 @@ name = "Kyrie and Gloria"
 original = "Kyrie, Gloria in excelsis"
 lang = "la"
 group = "Opening"
+units = ["praeparatio/kyrie", "praeparatio/*gloria*"]
 
 [[uses.parts]]
 id = "collect"
@@ -134,6 +137,7 @@ name = "Collect"
 original = "Collecta"
 lang = "la"
 group = "Opening"
+units = ["praeparatio/dominus-vobiscum-ad-collectam"]
 
 [[uses.parts]]
 id = "readings"
@@ -141,6 +145,7 @@ name = "Readings"
 original = "Lectiones"
 lang = "la"
 group = "Word"
+units = ["praeparatio/rubrica-lectiones", "evangelium/munda-cor-meum", "evangelium/iube-domne-benedicere", "evangelium/rubrica-evangelium-*", "evangelium/per-evangelica-dicta"]
 
 [[uses.parts]]
 id = "creed"
@@ -148,6 +153,7 @@ name = "Creed"
 original = "Credo"
 lang = "la"
 group = "Word"
+units = ["evangelium/*credo"]
 
 [[uses.parts]]
 id = "faithful"
@@ -162,6 +168,7 @@ name = "Offertory prayers"
 original = "Offertorium"
 lang = "la"
 group = "Offering"
+units = ["offertorium/dominus-vobiscum-ad-offertorium", "offertorium/oratio-*", "offertorium/psalmus-*", "offertorium/rubrica-aqua-defunctorum", "offertorium/rubrica-lavabo-gloria-omittitur", "offertorium/orate-fratres", "offertorium/suscipiat-dominus"]
 
 [[uses.parts]]
 id = "secret"
@@ -169,6 +176,7 @@ name = "Prayer over the offerings"
 original = "Secreta"
 lang = "la"
 group = "Offering"
+units = ["offertorium/rubrica-secretae"]
 
 [[uses.parts]]
 id = "preface"
@@ -176,6 +184,7 @@ name = "Preface"
 original = "Praefatio"
 lang = "la"
 group = "Eucharistic Prayer"
+units = ["praefatio/*"]
 
 [[uses.parts]]
 id = "canon"
@@ -191,6 +200,7 @@ name = "Our Father"
 original = "Pater noster"
 lang = "la"
 group = "Communion"
+units = ["communio/praeceptis-salutaribus", "communio/pater-noster", "communio/rubrica-cantus-ferialis-pater-noster", "communio/libera-nos"]
 
 [[uses.parts]]
 id = "communion"
@@ -198,6 +208,7 @@ name = "Communion"
 original = "Communio"
 lang = "la"
 group = "Communion"
+units = ["communio/pax-*", "communio/haec-commixtio", "communio/*agnus-dei*", "communio/oratio-*", "communio/rubrica-pax-defunctorum", "communio/panem-caelestem", "communio/domine-non-sum-dignus", "communio/corpus-*", "communio/quid-retribuam", "communio/sanguis-domini", "communio/rubrica-communio-populi", "communio/quod-ore-sumpsimus"]
 
 [[uses.parts]]
 id = "post"
@@ -212,6 +223,7 @@ name = "Blessing and dismissal"
 original = "Ite, missa est"
 lang = "la"
 group = "Conclusion"
+units = ["conclusio/dimissio", "conclusio/oratio-placeat-tibi", "conclusio/*benedictio*", "conclusio/rubrica-conclusio-defunctorum"]
 
 [[uses.parts]]
 id = "last"
@@ -219,6 +231,7 @@ name = "Last Gospel"
 original = "Ultimum evangelium"
 lang = "la"
 group = "Conclusion"
+units = ["conclusio/ultimum-evangelium"]
 
 [[uses.parts]]
 id = "rubrics"
@@ -255,6 +268,13 @@ use = "roman"
 id = "1244"
 title = "Haymo of Faversham’s order, written into an older book"
 stages = ["western-uses-orders-2026-11:curial-assisi607-haymo-layer"]
+
+[[changes]]
+use = "roman"
+part = "last"
+state = "reworded"
+text = "roman/1922"
+says = "The greeting, its answers and the title of the Gospel are printed out in full. In 1634 a direction only names them."
 
 [[changes]]
 use = "roman"
@@ -3519,6 +3539,7 @@ group = "Byzantine"
 about = "The Church Slavonic Liturgy: first in manuscripts of Rus’, then in the books of the Ruthenian Greek Catholics, printed at Vilnius, Univ, Supraśl, Pochaiv, Lviv and Rome. For the time before the 12th century, see Greek."
 open = "1692.creed"
 traditions = ["byzantine-ruthenian", "eastern-expansion-2026-11:belarusian-uniate", "eastern-origins-2026-12:slavonic-manuscripts"]
+texts = ["ruthenian", "ruthenian-lviv"]
 
 [[uses.parts]]
 id = "preparation"
@@ -15010,21 +15031,25 @@ texts = "dominican"
 id = "start"
 name = "Prayers at the start"
 group = "Opening"
+units = ["praeparatio/*"]
 
 [[uses.parts]]
 id = "cup"
 name = "Preparing the cup"
 group = "Offering"
+units = ["offertorium/calicem-salutaris"]
 
 [[uses.parts]]
 id = "offertory"
 name = "Prayers over the bread and wine"
 group = "Offering"
+units = ["offertorium/oratio-*", "offertorium/orate-fratres"]
 
 [[uses.parts]]
 id = "preface"
 name = "Preface"
 group = "Eucharistic Prayer"
+units = ["praefatio/*"]
 
 [[uses.parts]]
 id = "canon"
@@ -15045,16 +15070,19 @@ name = "Our Father"
 original = "Pater noster"
 lang = "la"
 group = "Communion"
+units = ["communio/praeceptis-salutaribus", "communio/pater-noster", "communio/libera-nos"]
 
 [[uses.parts]]
 id = "communion"
 name = "Communion"
 group = "Communion"
+units = ["communio/pax-*", "communio/haec-commixtio", "communio/agnus-dei", "communio/oratio-*", "communio/corpus-*", "communio/quod-ore-sumpsimus", "communio/per-omnia"]
 
 [[uses.parts]]
 id = "end"
 name = "End of Mass"
 group = "Conclusion"
+units = ["conclusio/dimissio", "conclusio/oratio-*", "conclusio/*benedictio*", "conclusio/*evangelium*"]
 
 [[uses.parts]]
 id = "prayers"
@@ -37012,6 +37040,30 @@ basis_in = "src/sources/inventories/eucharistic-tradition-taxonomy-v1.toml"
 # --------------------------------------------------------------------------
 
 [[books]]
+state = "mainz/1458"
+name = "Mainz (nine leaves)"
+
+[[books]]
+state = "roman-milan/1474"
+name = "Rome, printed at Milan"
+
+[[books]]
+state = "dominican/1484"
+name = "Dominican"
+
+[[books]]
+state = "krakow/1484"
+name = "Kraków"
+
+[[books]]
+state = "krakow/1532"
+name = "Kraków"
+
+[[books]]
+state = "roman/1922"
+name = "Rome, printed at Tours"
+
+[[books]]
 state = "roman/1570"
 name = "Rome"
 
@@ -37112,6 +37164,30 @@ state = "byzantine-greek/1873"
 name = "Rome"
 
 [[books]]
+state = "ruthenian/1617"
+name = "Vilnius"
+
+[[books]]
+state = "ruthenian-vilnius-1692/1692"
+name = "Vilnius"
+
+[[books]]
+state = "ruthenian/1929"
+name = "Lviv"
+
+[[books]]
+state = "ruthenian/1930"
+name = "Lviv, the bishops’ edition,"
+
+[[books]]
+state = "ruthenian-lviv/1929"
+name = "Lviv"
+
+[[books]]
+state = "ruthenian-lviv/1930"
+name = "Lviv, the bishops’ edition,"
+
+[[books]]
 state = "syriac/1843"
 name = "Rome"
 
@@ -37183,6 +37259,78 @@ name = "Hereford"
 [[books]]
 state = "burchard/1502"
 name = "Burchard, Rome"
+
+[[sections]]
+id = "praeparatio"
+name = "Opening"
+
+[[sections]]
+id = "evangelium"
+name = "Gospel and Creed"
+
+[[sections]]
+id = "offertorium"
+name = "Offertory"
+
+[[sections]]
+id = "offertory"
+name = "Offertory"
+
+[[sections]]
+id = "praefatio"
+name = "Preface"
+
+[[sections]]
+id = "canon"
+name = "Canon"
+
+[[sections]]
+id = "canon-of-the-season"
+name = "Canon"
+
+[[sections]]
+id = "communio"
+name = "Communion"
+
+[[sections]]
+id = "communion"
+name = "Communion"
+
+[[sections]]
+id = "conclusio"
+name = "Conclusion"
+
+[[sections]]
+id = "ektene"
+name = "Petitions"
+
+[[sections]]
+id = "great-entrance"
+name = "Great Entrance"
+
+[[sections]]
+id = "creed"
+name = "Creed"
+
+[[sections]]
+id = "anaphora"
+name = "Eucharistic Prayer"
+
+[[sections]]
+id = "gospel"
+name = "Gospel"
+
+[[sections]]
+id = "deacon"
+name = "The deacon’s calls"
+
+[[sections]]
+id = "ordo-missae"
+name = "Order of Mass"
+
+[[sections]]
+id = "blessing-of-bread"
+name = "Blessing of bread"
 
 [[prayers]]
 path = "canon/heading"
@@ -37737,14 +37885,1203 @@ name = "Offerte vobis pacem"
 english = "Offer each other peace"
 lang = "la"
 
+[[prayers]]
+path = "praeparatio/deus-cui-omne-cor-patet"
+name = "Deus cui omne cor patet"
+english = "God, to whom every heart is open"
+lang = "la"
+
+[[prayers]]
+path = "praeparatio/in-nomine-patris"
+name = "In nomine Patris"
+english = "In the name of the Father"
+lang = "la"
+
+[[prayers]]
+path = "praeparatio/antiphona-introibo"
+name = "Introibo ad altare Dei"
+english = "I will go to the altar of God"
+lang = "la"
+
+[[prayers]]
+path = "praeparatio/versiculus-confitemini"
+name = "Confitemini Domino"
+english = "Give thanks to the Lord, for he is good"
+lang = "la"
+
+[[prayers]]
+path = "praeparatio/psalmus-iudica-me"
+name = "Iudica me, Deus"
+english = "Psalm 42: Judge me, O God"
+lang = "la"
+
+[[prayers]]
+path = "praeparatio/habete-pacis-osculum"
+name = "Habete pacis osculum"
+english = "Have the kiss of peace, at the foot of the altar"
+lang = "la"
+
+[[prayers]]
+path = "praeparatio/actiones-nostras"
+name = "Actiones nostras"
+english = "Go before our actions, Lord"
+lang = "la"
+
+[[prayers]]
+path = "praeparatio/aures-tuae-pietatis"
+name = "Aures tuae pietatis"
+english = "Turn your ear to my prayers"
+lang = "la"
+
+[[prayers]]
+path = "praeparatio/antiphona-introibo-repetita"
+name = "Introibo, said again"
+english = "I will go to the altar of God, after the psalm"
+
+[[prayers]]
+path = "praeparatio/adiutorium-nostrum"
+name = "Adiutorium nostrum"
+english = "Our help is in the name of the Lord"
+lang = "la"
+
+[[prayers]]
+path = "praeparatio/sit-nomen-domini"
+name = "Sit nomen Domini"
+english = "Blessed be the name of the Lord"
+lang = "la"
+
+[[prayers]]
+path = "praeparatio/confiteor"
+name = "Confiteor"
+english = "I confess, said by the priest"
+lang = "la"
+
+[[prayers]]
+path = "praeparatio/confiteor-coram-praelato"
+name = "Confiteor before a prelate"
+english = "I confess, said when a bishop or the pope is present"
+
+[[prayers]]
+path = "praeparatio/misereatur-tui"
+name = "Misereatur tui"
+english = "May God have mercy on you, said to the priest"
+lang = "la"
+
+[[prayers]]
+path = "praeparatio/confiteor-ministri"
+name = "Confiteor of the servers"
+english = "I confess, said by those who serve"
+
+[[prayers]]
+path = "praeparatio/misereatur-vestri"
+name = "Misereatur vestri"
+english = "May God have mercy on you, said by the priest"
+lang = "la"
+
+[[prayers]]
+path = "praeparatio/indulgentiam"
+name = "Indulgentiam"
+english = "Pardon and remission of sins"
+lang = "la"
+
+[[prayers]]
+path = "praeparatio/versiculi-deus-tu-conversus"
+name = "Deus, tu conversus"
+english = "God, turn to us and give us life"
+lang = "la"
+
+[[prayers]]
+path = "praeparatio/oratio-aufer-a-nobis"
+name = "Aufer a nobis"
+english = "Take away our sins, going up to the altar"
+lang = "la"
+
+[[prayers]]
+path = "praeparatio/ante-conspectum-divinae-maiestatis"
+name = "Ante conspectum divinae maiestatis"
+english = "Before the sight of your majesty"
+lang = "la"
+
+[[prayers]]
+path = "praeparatio/incensum-ab-ipso-sanctificetur"
+name = "Ab ipso sanctificetur"
+english = "Blessing of the incense"
+lang = "la"
+
+[[prayers]]
+path = "praeparatio/oratio-oramus-te"
+name = "Oramus te, Domine"
+english = "We pray you, Lord, by the merits of your saints"
+lang = "la"
+
+[[prayers]]
+path = "praeparatio/oratio-ab-illo-benedicaris"
+name = "Ab illo benedicaris"
+english = "Blessing of the incense"
+lang = "la"
+
+[[prayers]]
+path = "praeparatio/incensatio-ad-introitum"
+name = "Dirigatur, at the entrance"
+english = "Let my prayer rise like incense"
+
+[[prayers]]
+path = "praeparatio/dominus-vobiscum-ante-gloriam"
+name = "Dominus vobiscum"
+english = "The Lord be with you, before the Gloria"
+lang = "la"
+
+[[prayers]]
+path = "praeparatio/kyrie"
+name = "Kyrie"
+english = "Lord, have mercy"
+lang = "la"
+
+[[prayers]]
+path = "praeparatio/dominus-vobiscum-ante-gloriam-cum-cantu"
+name = "Dominus vobiscum, sung"
+english = "The Lord be with you, before the Gloria at a sung Mass"
+
+[[prayers]]
+path = "praeparatio/gloria-intonationes"
+name = "Gloria, how it begins"
+english = "The opening words for each rank of feast"
+
+[[prayers]]
+path = "praeparatio/gloria-de-beata-virgine"
+name = "Gloria of Our Lady"
+english = "Glory to God, with words added for Mary"
+
+[[prayers]]
+path = "praeparatio/gloria"
+name = "Gloria"
+english = "Glory to God in the highest"
+lang = "la"
+
+[[prayers]]
+path = "praeparatio/kyrie-post-gloriam"
+name = "Kyrie after the Gloria"
+english = "Lord, have mercy, three times"
+
+[[prayers]]
+path = "praeparatio/super-populum"
+name = "Super populum"
+english = "Prayer over the people, at the start"
+lang = "la"
+
+[[prayers]]
+path = "praeparatio/dominus-vobiscum-ad-collectam"
+name = "Dominus vobiscum"
+english = "The Lord be with you, before the prayer of the day"
+lang = "la"
+
+[[prayers]]
+path = "praeparatio/benedictio-ad-lectionem"
+name = "Blessing before the lesson"
+
+[[prayers]]
+path = "praeparatio/benedictio-ad-epistolam"
+name = "Blessing before the Epistle"
+
+[[prayers]]
+path = "evangelium/dominus-aperiat-tibi-os"
+name = "Dominus aperiat tibi os"
+english = "May the Lord open your mouth to read"
+lang = "la"
+
+[[prayers]]
+path = "evangelium/da-mihi-domine-sermonem"
+name = "Da mihi, Domine, sermonem"
+english = "Give me, Lord, right words"
+lang = "la"
+
+[[prayers]]
+path = "evangelium/benedictus-qui-venit-post-evangelium"
+name = "Benedictus qui venit"
+english = "Blessed is he who comes, after the Gospel"
+lang = "la"
+
+[[prayers]]
+path = "evangelium/munda-cor-meum"
+name = "Munda cor meum"
+english = "Cleanse my heart and my lips"
+lang = "la"
+
+[[prayers]]
+path = "evangelium/iube-domne-benedicere"
+name = "Iube, domne, benedicere"
+english = "Father, give your blessing"
+lang = "la"
+
+[[prayers]]
+path = "evangelium/per-evangelica-dicta"
+name = "Per evangelica dicta"
+english = "By the words of the Gospel may our sins be blotted out"
+lang = "la"
+
+[[prayers]]
+path = "evangelium/kyrie-post-evangelium"
+name = "Kyrie after the Gospel"
+english = "The Lord be with you, and Lord, have mercy"
+
+[[prayers]]
+path = "evangelium/antiphona-post-evangelium"
+name = "Antiphon after the Gospel"
+
+[[prayers]]
+path = "evangelium/credo"
+name = "Credo"
+english = "I believe in one God"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/calicem-salutaris"
+name = "Calicem salutaris"
+english = "I will take the cup of salvation"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/iube-domine-more-antiquo"
+name = "Iube, Domine, in the old way"
+english = "A blessing is asked when the chalice is ready"
+
+[[prayers]]
+path = "offertorium/suscipe-hunc-panem"
+name = "Suscipe hunc Panem"
+english = "Receive, most merciful Father, this bread"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/de-latere-christi"
+name = "De latere Christi"
+english = "From the side of Christ came blood"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/suscipe-hunc-calicem"
+name = "Suscipe hunc Calicem"
+english = "Receive, most merciful Father, this chalice"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/omnipotens-sempiterne-deus-placabilis"
+name = "Omnipotens sempiterne Deus"
+english = "Almighty and eternal God, over the gifts"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/et-suscipe-pro-ecclesia"
+name = "Et suscipe, for the Church"
+english = "Receive this offering for the guidance and care of the Church"
+
+[[prayers]]
+path = "offertorium/dominus-vobiscum-ad-offertorium"
+name = "Dominus vobiscum"
+english = "The Lord be with you, at the offertory"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/super-oblata"
+name = "Super oblata"
+english = "Prayer over the gifts"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/oratio-suscipe-sancte-pater"
+name = "Suscipe, sancte Pater"
+english = "Receive, holy Father, this spotless host"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/oratio-deus-qui-humanae-substantiae"
+name = "Deus, qui humanae substantiae"
+english = "God, who wonderfully made our nature, at the water"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/oratio-offerimus-tibi-calicem"
+name = "Offerimus tibi, Domine, calicem"
+english = "We offer you, Lord, the cup of salvation"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/oratio-in-spiritu-humilitatis"
+name = "In spiritu humilitatis"
+english = "In a humble spirit may we be received"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/sanctifica-quaesumus"
+name = "Sanctifica, quaesumus"
+english = "Make this offering holy, at the host"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/oblatum-tibi-calicem"
+name = "Oblatum tibi calicem"
+english = "Make holy the chalice offered to you"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/veni-sancte-spiritus"
+name = "Veni, Sancte Spiritus"
+english = "Come, Holy Spirit, bless this sacrifice"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/sit-signatum"
+name = "Sit signatum"
+english = "Let this sacrifice be signed, ordered and made holy"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/oratio-veni-sanctificator"
+name = "Veni, sanctificator"
+english = "Come, you who make holy, and bless this sacrifice"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/oratio-per-intercessionem"
+name = "Per intercessionem"
+english = "Blessing of the incense, by the prayer of an archangel"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/oratio-incensum-istud"
+name = "Incensum istud"
+english = "May this incense rise to you"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/psalmus-dirigatur"
+name = "Dirigatur, Domine"
+english = "Let my prayer rise like incense"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/ecce-odor-sanctorum"
+name = "Ecce odor Sanctorum"
+english = "See, the fragrance of the saints of God"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/oratio-accendat-in-nobis"
+name = "Accendat in nobis"
+english = "May the Lord light in us the fire of his love"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/psalmus-lavabo"
+name = "Lavabo"
+english = "Psalm 25: I will wash my hands among the innocent"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/oratio-suscipe-sancta-trinitas"
+name = "Suscipe, sancta Trinitas"
+english = "Receive, holy Trinity, this offering"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/suscipe-sancta-trinitas-altera"
+name = "Suscipe, sancta Trinitas, another form"
+english = "Receive, holy Trinity, this offering"
+
+[[prayers]]
+path = "offertorium/acceptum-sit"
+name = "Acceptum sit"
+english = "May this sacrifice be pleasing to almighty God"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/ure-igni"
+name = "Ure igni"
+english = "Burn our hearts with the fire of the Holy Spirit"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/et-suscipe-pro-emundatione"
+name = "Et suscipe, for cleansing"
+english = "Receive this offering for my cleansing"
+
+[[prayers]]
+path = "offertorium/benedictio-dei-omnipotentis"
+name = "Benedictio Dei omnipotentis"
+english = "The blessing of almighty God come down on the gifts"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/orate-fratres"
+name = "Orate, fratres"
+english = "Pray, brothers, that my sacrifice and yours be accepted"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/sancti-spiritus-gratia"
+name = "Sancti Spiritus gratia"
+english = "May the grace of the Holy Spirit light up your heart"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/orate-fratres-pro-defunctis"
+name = "Orate, fratres, at a Mass for the dead"
+english = "Pray, brothers, for the faithful departed"
+
+[[prayers]]
+path = "offertorium/suscipiat-dominus"
+name = "Suscipiat Dominus"
+english = "May the Lord accept the sacrifice from your hands"
+lang = "la"
+
+[[prayers]]
+path = "offertorium/suscipiat-a-celebrante"
+name = "Suscipiat, said by the priest"
+english = "May the Lord accept the sacrifice, when nobody else answers"
+
+[[prayers]]
+path = "offertorium/oratio-veni-sanctificator-more-antiquo"
+name = "Veni, sanctificator, in the old way"
+english = "Come, unseen one who makes holy"
+
+[[prayers]]
+path = "offertorium/quid-retribuam-more-antiquo"
+name = "Quid retribuam, in the old way"
+english = "What shall I give back to the Lord?"
+
+[[prayers]]
+path = "offertorium/oratio-suscipe-sancta-trinitas-more-antiquo"
+name = "Suscipe, sancta Trinitas, in the old way"
+english = "Receive, holy Trinity, this offering"
+
+[[prayers]]
+path = "offertorium/veni-sancte-spiritus-more-antiquo"
+name = "Veni, Sancte Spiritus, in the old way"
+english = "Come, Holy Spirit"
+
+[[prayers]]
+path = "offertorium/sanctifica-quaesumus-more-antiquo"
+name = "Sanctifica, quaesumus, in the old way"
+english = "Make this offering holy"
+
+[[prayers]]
+path = "offertorium/oratio-in-spiritu-humilitatis-more-antiquo"
+name = "In spiritu humilitatis, in the old way"
+english = "In a humble spirit may we be received"
+
+[[prayers]]
+path = "offertorium/orate-fratres-more-antiquo"
+name = "Orate, fratres et sorores, in the old way"
+english = "Pray for me, brothers and sisters"
+
+[[prayers]]
+path = "praefatio/et-ideo-cum-angelis"
+name = "Et ideo cum angelis"
+english = "And so, with the angels, we sing"
+lang = "la"
+
+[[prayers]]
+path = "praefatio/praefatio-communis-sine-notis"
+name = "Common preface, without notes"
+
+[[prayers]]
+path = "praefatio/sanctus"
+name = "Sanctus"
+english = "Holy, holy, holy"
+lang = "la"
+
+[[prayers]]
+path = "praefatio/dialogus-praefationis-more-romano"
+name = "Greeting before the preface, in the Roman way"
+english = "Lift up your hearts"
+
+[[prayers]]
+path = "praefatio/adoramus-te-christe"
+name = "Adoramus te, Christe"
+english = "We adore you, Christ, and we bless you"
+lang = "la"
+
+[[prayers]]
+path = "communio/per-omnia"
+name = "Per omnia saecula"
+english = "For ever and ever"
+lang = "la"
+
+[[prayers]]
+path = "communio/sanguis-tuus-sit-nobis"
+name = "At the breaking of the host"
+
+[[prayers]]
+path = "communio/praeceptis-salutaribus"
+name = "Praeceptis salutaribus"
+english = "Taught by our Saviour’s command"
+lang = "la"
+
+[[prayers]]
+path = "communio/pater-noster"
+name = "Pater noster"
+english = "Our Father"
+lang = "la"
+
+[[prayers]]
+path = "communio/libera-nos"
+name = "Libera nos"
+english = "Deliver us from every evil"
+lang = "la"
+
+[[prayers]]
+path = "communio/pax-et-communicatio"
+name = "Pax et communicatio"
+english = "The peace and communion of our Lord be with you"
+lang = "la"
+
+[[prayers]]
+path = "communio/pax-domini"
+name = "Pax Domini"
+english = "The peace of the Lord be always with you"
+lang = "la"
+
+[[prayers]]
+path = "communio/haec-commixtio"
+name = "Haec commixtio"
+english = "At the mingling of the Body and the Blood"
+lang = "la"
+
+[[prayers]]
+path = "communio/agnus-dei"
+name = "Agnus Dei"
+english = "Lamb of God"
+lang = "la"
+
+[[prayers]]
+path = "communio/oratio-domine-qui-dixisti"
+name = "Domine, qui dixisti"
+english = "Lord, who said: My peace I give you"
+lang = "la"
+
+[[prayers]]
+path = "communio/habete-vinculum-pacis"
+name = "Habete vinculum pacis"
+english = "Have the bond of love and peace"
+lang = "la"
+
+[[prayers]]
+path = "communio/pax-tecum"
+name = "Pax tecum"
+english = "Peace be with you"
+lang = "la"
+
+[[prayers]]
+path = "communio/domine-sancte-pater"
+name = "Domine, sancte Pater"
+english = "Holy Father, let me receive this Body and Blood"
+lang = "la"
+
+[[prayers]]
+path = "communio/agnus-dei-defunctorum"
+name = "Agnus Dei, at a Mass for the dead"
+english = "Lamb of God, grant them rest"
+
+[[prayers]]
+path = "communio/oratio-domine-fili-dei-vivi"
+name = "Domine, Fili Dei vivi"
+english = "Lord Jesus Christ, Son of the living God"
+lang = "la"
+
+[[prayers]]
+path = "communio/deus-pater-fons-et-origo"
+name = "Deus Pater, fons et origo"
+english = "God the Father, source of all goodness"
+lang = "la"
+
+[[prayers]]
+path = "communio/agimus-tibi-deo-patri"
+name = "Agimus tibi Deo Patri"
+english = "We thank you, Father, for those already blessed"
+lang = "la"
+
+[[prayers]]
+path = "communio/corporis-et-sanguinis-tui"
+name = "Corporis et sanguinis tui"
+english = "May the sacrament not be my judgement"
+lang = "la"
+
+[[prayers]]
+path = "communio/ave-sanctissima-caro"
+name = "Ave, sanctissima caro"
+english = "Hail for ever, most holy flesh"
+lang = "la"
+
+[[prayers]]
+path = "communio/ave-caelestis-potus"
+name = "Ave, caelestis potus"
+english = "Hail for ever, heavenly drink"
+lang = "la"
+
+[[prayers]]
+path = "communio/gratias-tibi-ago"
+name = "Gratias tibi ago"
+english = "I thank you, Lord, holy Father"
+lang = "la"
+
+[[prayers]]
+path = "communio/oratio-perceptio-corporis"
+name = "Perceptio corporis"
+english = "May receiving your Body not bring me judgement"
+lang = "la"
+
+[[prayers]]
+path = "communio/panem-caelestem"
+name = "Panem caelestem"
+english = "I will take the bread of heaven"
+lang = "la"
+
+[[prayers]]
+path = "communio/domine-non-sum-dignus"
+name = "Domine, non sum dignus"
+english = "Lord, I am not worthy"
+lang = "la"
+
+[[prayers]]
+path = "communio/corpus-domini"
+name = "Corpus Domini"
+english = "The Body of our Lord keep me"
+lang = "la"
+
+[[prayers]]
+path = "communio/quid-retribuam"
+name = "Quid retribuam"
+english = "What shall I give back to the Lord?"
+lang = "la"
+
+[[prayers]]
+path = "communio/communicatio"
+name = "Communicatio"
+english = "May this communion profit me"
+lang = "la"
+
+[[prayers]]
+path = "communio/praesta-quaeso"
+name = "Praesta, quaeso"
+english = "Grant, Lord, at the chalice"
+lang = "la"
+
+[[prayers]]
+path = "communio/sanguis-domini"
+name = "Sanguis Domini"
+english = "The Blood of our Lord keep me"
+lang = "la"
+
+[[prayers]]
+path = "communio/corpus-et-sanguis"
+name = "Corpus et sanguis"
+english = "The Body and Blood of our Lord keep me"
+lang = "la"
+
+[[prayers]]
+path = "communio/quod-ore-sumpsimus"
+name = "Quod ore sumpsimus"
+english = "What our mouth has taken, may our mind receive"
+lang = "la"
+
+[[prayers]]
+path = "communio/lutum-fecit"
+name = "Lutum fecit"
+english = "The Lord made clay and touched my eyes"
+lang = "la"
+
+[[prayers]]
+path = "communio/haec-nos-communio"
+name = "Haec nos communio"
+english = "May this communion cleanse us from sin"
+lang = "la"
+
+[[prayers]]
+path = "communio/benedicta-a-filio-tuo"
+name = "Benedicta a filio tuo"
+english = "Blessed are you by your Son, Lady"
+lang = "la"
+
+[[prayers]]
+path = "communio/confirma-hoc"
+name = "Confirma hoc, Deus"
+english = "Strengthen, God, what you have done"
+lang = "la"
+
+[[prayers]]
+path = "communio/corpus-tuum-domine"
+name = "Corpus tuum, Domine"
+english = "May your Body, which I have received, stay in me"
+lang = "la"
+
+[[prayers]]
+path = "communio/verbum-caro"
+name = "Verbum caro"
+english = "The Word became flesh"
+lang = "la"
+
+[[prayers]]
+path = "communio/lavabo-post-communionem"
+name = "Lavabo, after Communion"
+english = "I will wash my hands"
+
+[[prayers]]
+path = "communio/preces-pro-rege-et-pace"
+name = "Psalms and petitions for king and peace"
+
+[[prayers]]
+path = "communio/orationes-pro-rege-et-pace"
+name = "Prayers for king and peace"
+
+[[prayers]]
+path = "communio/dominus-vobiscum-ad-postcommunionem"
+name = "Dominus vobiscum"
+english = "The Lord be with you, before the prayer after Communion"
+lang = "la"
+
+[[prayers]]
+path = "conclusio/dominus-vobiscum-ad-dimissionem"
+name = "Dominus vobiscum"
+english = "The Lord be with you, before the dismissal"
+lang = "la"
+
+[[prayers]]
+path = "conclusio/dimissio"
+name = "Ite, missa est"
+english = "The dismissal"
+lang = "la"
+
+[[prayers]]
+path = "conclusio/oratio-super-populum"
+name = "Oratio super populum"
+english = "Prayer over the people, in Lent"
+lang = "la"
+
+[[prayers]]
+path = "conclusio/dimissio-defunctorum"
+name = "Dismissal at a Mass for the dead"
+
+[[prayers]]
+path = "conclusio/dimissio-cantus"
+name = "Ite, missa est, its melodies"
+
+[[prayers]]
+path = "conclusio/oratio-placeat-tibi"
+name = "Placeat tibi"
+english = "May the homage of my service please you, holy Trinity"
+lang = "la"
+
+[[prayers]]
+path = "conclusio/in-nomine-patris-in-fine"
+name = "In nomine Patris, at the end"
+english = "In the name of the Father"
+
+[[prayers]]
+path = "conclusio/benedictio-finalis"
+name = "The last blessing"
+
+[[prayers]]
+path = "conclusio/dominus-vobiscum-ad-ultimum-evangelium"
+name = "Dominus vobiscum"
+english = "The Lord be with you, before the Last Gospel"
+lang = "la"
+
+[[prayers]]
+path = "conclusio/ultimum-evangelium"
+name = "The Last Gospel"
+english = "In the beginning was the Word"
+
+[[prayers]]
+path = "ektene/petition-pope"
+name = "Petition for the pope"
+
+[[prayers]]
+path = "ektene/petition-rulers"
+name = "Petition for the rulers"
+
+[[prayers]]
+path = "ektene/petition-hierarch"
+name = "Petition for the bishop"
+
+[[prayers]]
+path = "great-entrance/commemorations"
+name = "Names called at the Great Entrance"
+
+[[prayers]]
+path = "creed/symbol-of-faith"
+name = "Creed"
+
+[[prayers]]
+path = "anaphora/dialogue"
+name = "Opening greeting"
+
+[[prayers]]
+path = "anaphora/institution-cup"
+name = "Words over the cup"
+
+[[prayers]]
+path = "anaphora/invocation-gifts"
+name = "Calling down of the Spirit on the gifts"
+
+[[prayers]]
+path = "anaphora/communion-fruits"
+name = "What Communion brings"
+
+[[prayers]]
+path = "anaphora/commemoration-saints"
+name = "Remembrance of the saints"
+
+[[prayers]]
+path = "anaphora/commemoration-theotokos"
+name = "Remembrance of the Mother of God"
+
+[[prayers]]
+path = "anaphora/diptychs-departed"
+name = "Names of the dead"
+
+[[prayers]]
+path = "anaphora/intercession-episcopate"
+name = "Prayer for the bishops"
+
+[[prayers]]
+path = "anaphora/intercession-world"
+name = "Prayer for the world"
+
+[[prayers]]
+path = "anaphora/commemoration-hierarch"
+name = "Naming of the bishop"
+
+[[prayers]]
+path = "anaphora/intercession-city"
+name = "Prayer for the city"
+
+[[prayers]]
+path = "anaphora/closing-ekphonesis"
+name = "Closing words of praise"
+
+[[prayers]]
+path = "communion/holy-things-for-the-holy"
+name = "Holy things for the holy"
+
+[[prayers]]
+path = "communion/fraction"
+name = "Breaking of the bread"
+
+[[prayers]]
+path = "communion/approach-of-the-clergy"
+name = "The clergy come to Communion"
+
+[[prayers]]
+path = "communion/hot-water"
+name = "Hot water"
+
+[[prayers]]
+path = "communion/deacon-receives-the-body"
+name = "The deacon receives the Body"
+
+[[prayers]]
+path = "communion/priest-receives-the-body"
+name = "The priest receives the Body"
+
+[[prayers]]
+path = "communion/prayers-before-communion"
+name = "Prayers before Communion"
+
+[[prayers]]
+path = "communion/priest-receives-the-blood"
+name = "The priest receives the Blood"
+
+[[prayers]]
+path = "communion/deacon-receives-the-blood"
+name = "The deacon receives the Blood"
+
+[[prayers]]
+path = "communion/wiping-of-the-diskos"
+name = "Wiping of the plate"
+
+[[prayers]]
+path = "gospel/announcement-of-the-gospel"
+name = "How the Gospel is announced"
+
+[[prayers]]
+path = "communion/commixture"
+name = "The particle is put into the chalice"
+
+[[prayers]]
+path = "communion/invitation-to-the-people"
+name = "The people are called to Communion"
+
+[[prayers]]
+path = "communion/communion-of-the-people"
+name = "Communion of the people"
+
+[[prayers]]
+path = "praeparatio/rubrica-conclusiones-orationum"
+name = "Direction: how prayers end"
+
+[[prayers]]
+path = "praeparatio/titulus"
+name = "Title"
+
+[[prayers]]
+path = "praeparatio/titulus-ordo-missae"
+name = "Title of the Order of Mass"
+
+[[prayers]]
+path = "praeparatio/rubrica-ingressus"
+name = "Direction: going to the altar"
+
+[[prayers]]
+path = "praeparatio/rubrica-confessio"
+name = "Direction: the confession"
+
+[[prayers]]
+path = "praeparatio/rubrica-interessentes"
+name = "Direction: the people present"
+
+[[prayers]]
+path = "praeparatio/rubrica-ante-incoationem-missae"
+name = "Direction: before Mass begins"
+
+[[prayers]]
+path = "praeparatio/rubrica-psalmus-iudica-me-omittitur"
+name = "Direction: when the psalm “Judge me” is left out"
+
+[[prayers]]
+path = "praeparatio/rubrica-confiteor-ministrorum"
+name = "Direction: the confession of the servers"
+
+[[prayers]]
+path = "praeparatio/rubrica-intelligibili-voce"
+name = "Direction: what is said aloud"
+
+[[prayers]]
+path = "praeparatio/rubrica-ascendit-ad-altare"
+name = "Direction: going up to the altar"
+
+[[prayers]]
+path = "praeparatio/rubrica-osculum-altaris"
+name = "Direction: kissing the altar"
+
+[[prayers]]
+path = "praeparatio/rubrica-introitus"
+name = "Direction: the entrance chant"
+
+[[prayers]]
+path = "praeparatio/rubrica-gloria"
+name = "Direction: the Gloria"
+
+[[prayers]]
+path = "praeparatio/rubrica-missa-canonica"
+name = "Title: the Mass begins"
+
+[[prayers]]
+path = "praeparatio/rubrica-gloria-de-beata-virgine"
+name = "Direction: the Gloria of Our Lady"
+
+[[prayers]]
+path = "praeparatio/rubrica-gloria-dicenda"
+name = "Direction: when the Gloria is said"
+
+[[prayers]]
+path = "praeparatio/rubrica-prophetia"
+name = "Direction: the prophecy"
+
+[[prayers]]
+path = "praeparatio/rubrica-gloria-sine-tropis"
+name = "Direction: the Gloria without added words"
+
+[[prayers]]
+path = "praeparatio/rubrica-oratio-diei"
+name = "Direction: the prayer of the day"
+
+[[prayers]]
+path = "praeparatio/rubrica-altare-versum-ad-populum"
+name = "Direction: an altar that faces the people"
+
+[[prayers]]
+path = "praeparatio/rubrica-numerus-collectarum"
+name = "Direction: how many prayers are said"
+
+[[prayers]]
+path = "praeparatio/rubrica-lectiones"
+name = "Direction: the readings"
+
+[[prayers]]
+path = "evangelium/rubrica-missale-pro-evangelio"
+name = "Direction: the Missal is moved for the Gospel"
+
+[[prayers]]
+path = "evangelium/rubrica-evangelium-pronuntiandum"
+name = "Direction: announcing the Gospel"
+
+[[prayers]]
+path = "evangelium/rubrica-evangelium-lectum"
+name = "Direction: after the Gospel"
+
+[[prayers]]
+path = "evangelium/rubrica-evangelium-sollemne"
+name = "Direction: the Gospel at a solemn Mass"
+
+[[prayers]]
+path = "evangelium/rubrica-de-rubricis-generalibus"
+name = "Direction: where the general rules stand"
+
+[[prayers]]
+path = "evangelium/titulus-symboli"
+name = "Title of the Creed"
+
+[[prayers]]
+path = "evangelium/rubrica-evangelium-sine-ministris"
+name = "Direction: the Gospel without a deacon"
+
+[[prayers]]
+path = "evangelium/rubrica-osculum-evangelii"
+name = "Direction: kissing the Gospel book"
+
+[[prayers]]
+path = "evangelium/rubrica-evangelium-defunctorum"
+name = "Direction: the Gospel at a Mass for the dead"
+
+[[prayers]]
+path = "evangelium/rubrica-credo"
+name = "Direction: the Creed"
+
+[[prayers]]
+path = "offertorium/titulus-offertorii"
+name = "Title of the offertory"
+
+[[prayers]]
+path = "offertorium/rubrica-offertorium"
+name = "Direction: the offertory"
+
+[[prayers]]
+path = "offertorium/rubrica-oblatio-populi"
+name = "Direction: the offering of the people"
+
+[[prayers]]
+path = "offertorium/rubrica-aqua-defunctorum"
+name = "Direction: the water at a Mass for the dead"
+
+[[prayers]]
+path = "offertorium/rubrica-lavabo-gloria-omittitur"
+name = "Direction: when the “Glory be” is left out after the Lavabo"
+
+[[prayers]]
+path = "offertorium/rubrica-veni-creator"
+name = "Direction: the hymn “Come, Creator Spirit”"
+
+[[prayers]]
+path = "offertorium/rubrica-secretae"
+name = "Direction: the prayer said in silence"
+
+[[prayers]]
+path = "offertorium/rubrica-secretae-more-antiquo"
+name = "Direction: the prayer said in silence, in the old way"
+
+[[prayers]]
+path = "praefatio/titulus-praefationum"
+name = "Title of the prefaces"
+
+[[prayers]]
+path = "praefatio/rubrica-praefatio"
+name = "Direction: the preface"
+
+[[prayers]]
+path = "praefatio/rubrica-sanctus"
+name = "Direction: the Sanctus"
+
+[[prayers]]
+path = "praefatio/rubrica-lotio-manuum"
+name = "Direction: washing the hands"
+
+[[prayers]]
+path = "praefatio/rubrica-osculum-libri"
+name = "Direction: kissing the book"
+
+[[prayers]]
+path = "canon/titulus-canonis"
+name = "Title of the Canon"
+
+[[prayers]]
+path = "canon/rubrica-intorticium"
+name = "Direction: the torch at the elevation"
+
+[[prayers]]
+path = "communio/rubrica-cantus-sollemnis"
+name = "Direction: the solemn melody"
+
+[[prayers]]
+path = "communio/rubrica-cantus-ferialis-pater-noster"
+name = "Direction: the weekday melody of the Our Father"
+
+[[prayers]]
+path = "communio/rubrica-agnus-dei"
+name = "Direction: the Lamb of God"
+
+[[prayers]]
+path = "communio/rubrica-confractorium"
+name = "Direction: the chant at the breaking of the bread"
+
+[[prayers]]
+path = "communio/rubrica-agnus-dei-defunctorum"
+name = "Direction: the Lamb of God at a Mass for the dead"
+
+[[prayers]]
+path = "communio/rubrica-pax-defunctorum"
+name = "Direction: when no kiss of peace is given"
+
+[[prayers]]
+path = "communio/rubrica-ante-orationes"
+name = "Direction: before the prayers"
+
+[[prayers]]
+path = "communio/rubrica-communio-populi"
+name = "Direction: the Communion of the people"
+
+[[prayers]]
+path = "communio/rubrica-transitorium"
+name = "Direction: the chant after Communion"
+
+[[prayers]]
+path = "communio/rubrica-preces-pro-pace"
+name = "Direction: prayers for peace"
+
+[[prayers]]
+path = "communio/rubrica-ablutio-et-communio"
+name = "Direction: cleansing the chalice, and Communion"
+
+[[prayers]]
+path = "communio/rubrica-postcommunio"
+name = "Direction: the prayer after Communion"
+
+[[prayers]]
+path = "conclusio/rubrica-benedictio-coram-praelato"
+name = "Direction: the blessing before a prelate"
+
+[[prayers]]
+path = "conclusio/rubrica-benedictio-pontificalis"
+name = "Direction: the blessing of a bishop"
+
+[[prayers]]
+path = "conclusio/rubrica-recessus"
+name = "Direction: leaving the altar"
+
+[[prayers]]
+path = "conclusio/rubrica-conclusio-defunctorum"
+name = "Direction: the end of a Mass for the dead"
+
+[[prayers]]
+path = "conclusio/rubrica-gratiarum-actio"
+name = "Direction: the thanksgiving after Mass"
+
 # --------------------------------------------------------------------------
 # Groups of books that set the same prayers in the same places.
 # --------------------------------------------------------------------------
 
 [[shelves]]
 id = "roman"
-title = "The Canon in Latin books"
-about = "The central prayer of the Latin Mass in books of Rome, of dioceses and of religious orders."
+title = "The Order of Mass in Latin books"
+about = "The prayers of the Latin Mass in books of Rome, of dioceses and of religious orders. All of them were read for the Canon, some for the whole Mass."
 base = "roman/1570"
 lang = "la"
 
@@ -37768,6 +39105,22 @@ title = "The anaphora of Saint John Chrysostom"
 about = "The Eucharistic Prayer in Greek: one early manuscript and three books printed at Rome."
 base = "byzantine-greek/barberini-336"
 lang = "grc"
+
+[[shelves]]
+id = "ruthenian"
+title = "The Ruthenian Liturgy of Saint John Chrysostom"
+about = "From the prayer for the rulers to Communion in four Church Slavonic books. Of the book of 1692 only eleven prayers are set here, because its other leaves are torn."
+base = "ruthenian/1617"
+directions_run_on = true
+lang = "cu"
+
+[[shelves]]
+id = "ruthenian-lviv"
+title = "Gospel and Communion in two books of Lviv"
+about = "How the Gospel is announced and how the people receive Communion. In the older books these leaves are damaged or missing."
+base = "ruthenian-lviv/1929"
+directions_run_on = true
+lang = "cu"
 
 [[shelves]]
 id = "syriac"
@@ -38156,6 +39509,1669 @@ parts = ["syriac/fraction"]
 [[connections]]
 relationship = "oriental-depth-cup-words-to-heavenly-bread"
 parts = ["syriac/fraction", "syriac/presanctified"]
+
+[[directions]]
+book = "roman-1570-ordo-missae"
+
+[directions.lines]
+antiphona-introibo = [
+  "Deinde iunctis manibus ante pectus dicit V.",
+  "R.",
+]
+psalmus-iudica-me = [
+  "Postea alternatim cum ministris dicit sequentem Psalmum.",
+]
+antiphona-introibo-repetita = [
+  "V.",
+  "R.",
+]
+adiutorium-nostrum = [
+  "Signat se dicens. V.",
+  "R.",
+]
+confiteor = [
+  "Deinde iunctis manibus inclinatus facit confessionem.",
+  "percutit sibi pectus dicens",
+]
+misereatur-tui = [
+  "Ministri respondent.",
+  "Sacerdos dicit,",
+]
+misereatur-vestri = [
+  "Postea sacerdos iunctis manibus facit absolutionem, dicens.",
+  "R.",
+]
+indulgentiam = [
+  "Signat se signo crucis dicens.",
+  "R.",
+]
+versiculi-deus-tu-conversus = [
+  "Inclinatus prosequitur. V.",
+  "R.",
+  "V.",
+]
+oratio-aufer-a-nobis = [
+  "Ascendens ad altare dicit.",
+]
+oratio-oramus-te = [
+  "Manibus iunctis super altare, inclinatus dicit.",
+  "osculatur altare dicens",
+]
+oratio-ab-illo-benedicaris = [
+  "In missa sollemni, celebrans antequam legat Introitum, benedicit incensum, dicens,",
+]
+incensatio-ad-introitum = [
+  "Et accepto thuribulo a diacono incensat altare, dicens.",
+  "Deinde diaconus recepto thuribulo a celebrante, incenset illum tantum.",
+]
+dominus-vobiscum-ad-collectam = [
+  "Deinde osculatur altare in medio et versus populum dicit. V.",
+  "R.",
+  "postea dicit,",
+]
+munda-cor-meum = [
+  "His finitis si est missa sollemnis Diaconus deponit librum evangeliorum super altare, et benedicto incenso ut supra, genuflexus manibus iunctis ante medium altaris dicit.",
+]
+iube-domne-benedicere = [
+  "Deinde accipit librum, et rursus genuflexus petit benedictionem a sacerdote dicens:",
+  "Sacerdos respondet.",
+]
+per-evangelica-dicta = [
+  "deinde a diacono sacerdos incensatur.",
+]
+dominus-vobiscum-ad-offertorium = [
+  "Deinde osculatur altare, et versus populum dicit V.",
+  "R.",
+  "Postea dicit",
+  "et Offertorium.",
+]
+oratio-suscipe-sancte-pater = [
+  "Quo dicto, si est missa sollemnis, diaconus porrigit patenam celebranti: si privata, sacerdos ipse accipit patenam cum hostia, quam offerens dicit.",
+]
+oratio-deus-qui-humanae-substantiae = [
+  "Deinde reposita hostia super corporale, ministrat diaconus vinum, subdiaconus vero aquam in calice: vel si privata est missa, utrumque infundit sacerdos, et aquam miscendam in calice benedicit dicens.",
+]
+oratio-offerimus-tibi-calicem = [
+  "Accipiens calicem, offert dicens.",
+]
+oratio-in-spiritu-humilitatis = [
+  "Deinde posito calice super corporale, et palla cooperto, iunctis manibus aliquantulum inclinatus dicit.",
+]
+oratio-veni-sanctificator = [
+  "Erectus expandit manus, easque in altum porrectas iungens, elevatis ad caelum oculis, et statim demissis dicit.",
+  "benedicit oblata prosequendo:",
+]
+oratio-per-intercessionem = [
+  "Postea, si sollemniter celebrat, benedicit incensum, dicens.",
+]
+oratio-incensum-istud = [
+  "et accepto thuribulo a diacono, incensat oblata, dicens.",
+]
+psalmus-dirigatur = [
+  "Deinde incensat altare, dicens.",
+]
+oratio-accendat-in-nobis = [
+  "Dum reddit thuribulum diacono dicit.",
+  "Postea incensatur sacerdos a diacono, deinde alii per ordinem.",
+]
+psalmus-lavabo = [
+  "Interim sacerdos lavat manus, dicens.",
+]
+oratio-suscipe-sancta-trinitas = [
+  "Deinde ad medium altaris, et aliquantulum inclinatus iunctis manibus, dicit.",
+]
+orate-fratres = [
+  "Postea osculatur altare, et versus populum dicit.",
+]
+suscipiat-dominus = [
+  "Circunstantes respondent: alioquin ipsemet sacerdos.",
+  "vel",
+]
+dialogus-praefationis = [
+  "R.",
+  "V.",
+]
+pater-noster = [
+  "Extendit manus.",
+  "R.",
+  "Sacerdos secrete respondit.",
+]
+libera-nos = [
+  "Deinde accipit patenam inter indicem et medium digitos, et dicit.",
+  "signat se cum patena a fronte ad pectus.",
+  "Submittit patenam hostiae, discooperit calicem, genuflectit, surgit, accipit hostiam, frangit eam super calicem per medium, dicens.",
+  "Partem quae in dextera est, ponit super patena. Deinde ex parte quae in sinistra remanserat, frangit particulam dicens.",
+  "Aliam mediam partem cum ipsa sinistra ponit super patenam, et dextera tenens particulam parvam super calice, sinistra calicem, dicit.",
+  "R.",
+]
+pax-domini = [
+  "Cum ipsa particula signat ter super calicem, dicens.",
+  "R.",
+]
+haec-commixtio = [
+  "Particulam ipsam imponit in calicem, dicens secrete.",
+]
+agnus-dei = [
+  "cooperit calicem, genuflectit, surgit, et inclinatus sacramento, iunctis manibus, et ter pectus percutiens dicit.",
+]
+oratio-domine-qui-dixisti = [
+  "Tunc iunctis manibus inclinatus dicit sequentes orationes.",
+]
+pax-tecum = [
+  "si danda est pax, osculatur altare, et dans pacem dicit.",
+  "R.",
+]
+panem-caelestem = [
+  "genuflectit, surgit et dicit.",
+]
+domine-non-sum-dignus = [
+  "accipit ambas partes hostiae inter pollicem et indicem sinistrae manus, et patenam inter eundem indicem et medium, et dextera percutiens pectus, dicit ter.",
+]
+corpus-domini = [
+  "Postea dextera se signans cum hostia super patena, dicit.",
+]
+quid-retribuam = [
+  "sumit ambas partes hostiae, iungit manus, et quiescit aliquantulum. Deinde discooperit calicem, genuflectit, extergit patenam super illum, et dicit.",
+]
+sanguis-domini = [
+  "accipit Calicem, et eo se signans dicit.",
+]
+quod-ore-sumpsimus = [
+  "Postea dicit.",
+]
+corpus-tuum-domine = [
+  "Interim porrigit calicem ministro, qui infundit ei parum vini quo se purificat: deinde prosequitur.",
+  "Sumit ablutionem, extergit, et operit calicem more solito, et prosequitur Missam.",
+]
+oratio-placeat-tibi = [
+  "inclinat se ante medium Altaris, et dicit.",
+]
+benedictio-finalis = [
+  "Deinde benedicit populum.",
+]
+ultimum-evangelium = [
+  "Legit Evangelium secundum Ioannem.",
+]
+dimissio-cantus = [
+  "In festis duplicibus.",
+  "In missis beatae Mariae.",
+  "In festis semiduplicibus: infra octavas: et Dominicis diebus infra annum.",
+  "In festis simplicibus.",
+  "In feriis.",
+  "In missis defunctorum.",
+  "In Dominicis diebus tempore Adventus et Quadragesimae.",
+]
+
+[[directions]]
+book = "roman-1604-ordo-missae"
+
+[directions.lines]
+antiphona-introibo = [
+  "Deinde iunctis manibus ante pectus, incipit Antiphonam.",
+  "Ministri R.",
+]
+psalmus-iudica-me = [
+  "Postea alternatim cum ministris dicit sequentem Psalmum.",
+  "M.",
+  "S.",
+]
+antiphona-introibo-repetita = [
+  "Repetit antiphonam.",
+  "R.",
+]
+adiutorium-nostrum = [
+  "Signat se dicens V.",
+  "R.",
+]
+confiteor = [
+  "Deinde iunctis manibus profunde inclinatus facit Confessionem.",
+  "Percutit sibi pectus ter, dicens:",
+]
+misereatur-tui = [
+  "Ministri R.",
+  "Sacerdos dicit,",
+  "Et erigit se.",
+]
+misereatur-vestri = [
+  "Postea Sacerdos iunctis manibus facit absolutionem, dicens.",
+  "R.",
+]
+indulgentiam = [
+  "Signat se signo crucis, dicens.",
+  "R.",
+]
+versiculi-deus-tu-conversus = [
+  "Et inclinatus prosequitur. V.",
+  "R.",
+  "V.",
+]
+oratio-aufer-a-nobis = [
+  "Et extendens ac iungens manus, clara voce dicit,",
+  "et ascendens ad Altare, dicit secreto.",
+]
+oratio-oramus-te = [
+  "Deinde manibus iunctis super Altare, inclinatus dicit.",
+  "Osculatur Altare in medio,",
+]
+oratio-ab-illo-benedicaris = [
+  "In Missa solemni, Celebrans antequam legat Introitum, benedicit incensum, dicens.",
+]
+dominus-vobiscum-ad-collectam = [
+  "Deinde osculatur altare in medio, et versus ad populum dicit V.",
+  "R.",
+  "postea dicit:",
+]
+munda-cor-meum = [
+  "His finitis, si est Missa solemnis, Diaconus deponit librum Evangeliorum super medium altaris, et Celebrans benedicit incensum, ut supra: deinde Diaconus genuflexus ante altare, manibus iunctis dicit.",
+]
+iube-domne-benedicere = [
+  "Postea accipit librum de altari, et rursus genuflexus petit benedictionem a Sacerdote, dicens:",
+  "Sacerdos respondet.",
+]
+per-evangelica-dicta = [
+  "Deinde Sacerdos incensatur a Diacono.",
+]
+credo = [
+  "Hic genuflectitur.",
+]
+dominus-vobiscum-ad-offertorium = [
+  "Deinde osculatur Altare, et versus ad populum, dicit V.",
+  "R.",
+  "Postea dicit,",
+  "et Offertorium.",
+]
+oratio-suscipe-sancte-pater = [
+  "Quo dicto, si est Missa solemnis, Diaconus porrigit Celebranti patenam cum Hostia: si privata, Sacerdos ipse accipit patenam cum Hostia, quam offerens, dicit.",
+]
+oratio-deus-qui-humanae-substantiae = [
+  "Deinde faciens crucem cum eadem patena, deponit Hostiam super corporale. Diaconus ministrat vinum, Subdiaconus aquam in Calice: vel si privata est Missa, utrumque infundit Sacerdos, et aquam miscendam in Calice benedicit, ✠ dicens.",
+]
+oratio-offerimus-tibi-calicem = [
+  "Postea accipit Calicem, et offert, dicens.",
+]
+oratio-in-spiritu-humilitatis = [
+  "Deinde facit signum crucis cum Calice, et illud ponit super corporale, et palla cooperit: tum iunctis manibus super altare, aliquantulum inclinatus dicit.",
+]
+oratio-veni-sanctificator = [
+  "Erectus expandit manus, easque in altum porrectas iungens, elevatis ad caelum oculis, et statim demissis, dicit.",
+  "Benedicit oblata, prosequendo,",
+]
+oratio-per-intercessionem = [
+  "Postea, si solemniter celebrat, benedicit incensum, dicens.",
+]
+oratio-incensum-istud = [
+  "Et accepto thuribulo a Diacono, incensat oblata, modo in rubricis generalibus praescripto, dicens.",
+]
+psalmus-dirigatur = [
+  "Deinde incensat altare, dicens.",
+]
+oratio-accendat-in-nobis = [
+  "Dum reddit thuribulum Diacono, dicit.",
+  "Postea incensatur Sacerdos a Diacono, deinde alii per ordinem.",
+]
+psalmus-lavabo = [
+  "Interim Sacerdos lavat manus, dicens:",
+]
+oratio-suscipe-sancta-trinitas = [
+  "Deinde aliquantum inclinatus in medio altaris, iunctis manibus super eo, dicit.",
+]
+orate-fratres = [
+  "Postea osculatur altare, et versus ad populum, extendens et iungens manus, voce paululum elevata dicit.",
+]
+suscipiat-dominus = [
+  "Minister, seu circumstantes respondent: alioquin ipsemet Sacerdos.",
+  "(vel, meis)",
+  "Sacerdos submissa voce dicit,",
+]
+dialogus-praefationis = [
+  "R.",
+  "V.",
+]
+pater-noster = [
+  "Extendit manus.",
+  "R.",
+  "Sacerdos secrete dicit,",
+]
+libera-nos = [
+  "Deinde accipit Patenam inter indicem et medium digitos, et dicit.",
+  "Signat se cum Patena a fronte ad pectus:",
+  "Submittit Patenam Hostiae, discooperit Calicem, genuflectit, surgit, accipit Hostiam, frangit eam super Calicem per medium, dicens:",
+  "Partem, quae in dextera est, ponit super Patenam. Deinde ex parte quae in sinistra remansit, frangit particulam, dicens:",
+  "Aliam mediam partem cum ipsa sinistra ponit super Patenam, et dextera tenens particulam super Calice, sinistra Calicem, dicit.",
+  "R.",
+]
+pax-domini = [
+  "Cum ipsa particula signat ter super Calicem, dicens.",
+  "R.",
+]
+haec-commixtio = [
+  "Particulam ipsam immittit in Calicem, dicens secrete.",
+]
+agnus-dei = [
+  "Cooperit Calicem, genuflectit, surgit, et inclinatus Sacramento, iunctis manibus, et ter pectus percutiens, dicit:",
+]
+oratio-domine-qui-dixisti = [
+  "Deinde iunctis manibus super Altare, inclinatus dicit sequentes Orationes.",
+]
+pax-tecum = [
+  "Si danda est pax, osculatur Altare, et dans pacem, dicit:",
+  "R.",
+]
+panem-caelestem = [
+  "Genuflectit, surgit, et dicit.",
+]
+domine-non-sum-dignus = [
+  "Deinde parum inclinatus, accipit ambas partes Hostiae inter pollicem et indicem sinistrae manus, et Patenam inter eumdem indicem et medium, et dextera percutiens pectus, elevata aliquantulum voce dicit ter devote et humiliter.",
+]
+corpus-domini = [
+  "Postea dextera se signans cum Hostia super Patena, dicit.",
+]
+quid-retribuam = [
+  "Sumit reverenter ambas partes Hostiae, iungit manus, et quiescit aliquantulum in meditatione sanctissimi Sacramenti. Deinde discooperit Calicem, genuflectit, colligit fragmenta, si quae sint, extergit Patenam super Calicem, interim dicens.",
+]
+sanguis-domini = [
+  "Accipit Calicem manu dextera, et eo se signans, dicit.",
+]
+quod-ore-sumpsimus = [
+  "Postea dicit.",
+]
+corpus-tuum-domine = [
+  "Interim porrigit Calicem ministro, qui infundit in eo parum vini, quo se purificat: deinde prosequitur.",
+  "Abluit digitos, extergit, et sumit ablutionem: extergit os, et Calicem, quem operit, et plicato Corporali, collocat in Altari ut prius: deinde prosequitur Missam.",
+]
+dimissio-cantus = [
+  "In Festis solemnibus.",
+  "In festis Duplicibus.",
+  "In Missis beatae Mariae.",
+  "In Dominicis infra annum, in festis Semiduplicibus, et infra Octavas, quae non sunt B Mariae.",
+  "In festis Simplicibus.",
+  "In Dominicis Adventus et Quadragesimae.",
+  "In Feriis.",
+  "In Missa Vigiliae Nativitatis Domini, et in festo sanctorum Innocentum.",
+  "In Missis Defunctorum.",
+]
+oratio-placeat-tibi = [
+  "Dicto Ite missa est, vel Benedicamus Domino, inclinat se ante medium Altaris, et manibus iunctis super illud, dicit.",
+]
+benedictio-finalis = [
+  "Deinde osculatur Altare: et elevatis oculis, extendens, elevans, et iungens manus, caputque Cruci inclinans, dicit:",
+  "et versus ad populum, semel tantum benedicens, etiam in Missis solemnibus, prosequitur,",
+  "R.",
+]
+ultimum-evangelium = [
+  "Deinde in cornu Evangelii, dicto, Dominus vobiscum. et Initium vel Sequentia sancti Evangelii, signans Altare, vel librum, et se, ut supra in Evangelio Missae, legit Evangelium secundum Ioannem,",
+  "vel aliud Evangelium, ut dictum est in Rubricis generalibus. Cum dicit, Et Verbum caro factum est, genuflectit: et in fine R. Deo gratias.",
+]
+
+[[directions]]
+book = "roman-1635-ordo-missae"
+
+[directions.lines]
+antiphona-introibo = [
+  "Deinde iunctis manibus ante pectus, incipit Antiphonam.",
+  "Ministri R.",
+]
+psalmus-iudica-me = [
+  "Postea alternatim cum ministris dicit sequentem Psalmum.",
+  "M.",
+  "S.",
+]
+antiphona-introibo-repetita = [
+  "S. repetit Antiphonam.",
+  "R.",
+]
+adiutorium-nostrum = [
+  "Signat se dicens V.",
+  "R.",
+]
+confiteor = [
+  "Deinde iunctis manibus, profunde inclinatus facit Confessionem.",
+  "Percutit sibi pectus ter, dicens:",
+]
+misereatur-tui = [
+  "Ministri R.",
+  "Sacerdos dicit,",
+  "Et erigit se.",
+]
+misereatur-vestri = [
+  "Postea Sacerdos iunctis manibus facit absolutionem, dicens.",
+  "R.",
+]
+indulgentiam = [
+  "Signat se signo crucis, dicens.",
+  "R.",
+]
+versiculi-deus-tu-conversus = [
+  "Et inclinatus prosequitur. V.",
+  "R.",
+  "V.",
+]
+oratio-aufer-a-nobis = [
+  "Et extendens ac iungens manus, clara voce dicit,",
+  "et ascendens ad Altare, dicit secreto.",
+]
+oratio-oramus-te = [
+  "Deinde manibus iunctis super Altare, inclinatus dicit.",
+  "Osculatur Altare in medio,",
+]
+oratio-ab-illo-benedicaris = [
+  "In Missa solemni, Celebrans antequam legat Introitum, benedicit incensum, dicens.",
+]
+dominus-vobiscum-ad-collectam = [
+  "Deinde osculatur Altare in medio, et versus ad populum dicit, V.",
+  "R.",
+  "postea dicit:",
+]
+munda-cor-meum = [
+  "His finitis, si est Missa solemnis, Diaconus deponit librum Evangeliorum super medium Altaris, et Celebrans benedicit incensum, ut supra: deinde Diaconus genuflexus ante Altare, manibus iunctis dicit.",
+]
+iube-domne-benedicere = [
+  "Postea accipit librum de Altari, et rursus genuflexus petit benedictionem a Sacerdote, dicens.",
+  "Sacerdos respondet.",
+]
+per-evangelica-dicta = [
+  "Deinde Sacerdos incensatur a Diacono.",
+]
+credo = [
+  "Hic genuflectitur.",
+]
+dominus-vobiscum-ad-offertorium = [
+  "Deinde osculatur Altare, et versus ad populum, dicit V.",
+  "R.",
+  "Postea dicit,",
+  "et Offertorium.",
+]
+oratio-suscipe-sancte-pater = [
+  "Quo dicto, si est Missa solemnis, Diaconus porrigit Celebranti patenam cum Hostia: si privata, Sacerdos ipse accipit patenam cum Hostia, quam offerens, dicit.",
+]
+oratio-deus-qui-humanae-substantiae = [
+  "Deinde faciens crucem cum eadem patena, deponit Hostiam super corporale. Diaconus ministrat vinum, Subdiaconus aquam in Calice: vel si privata est Missa, utrumque infundit Sacerdos, et aquam miscendam in Calice, benedicit. ✠ dicens.",
+]
+oratio-offerimus-tibi-calicem = [
+  "Postea accipit Calicem, et offert, dicens.",
+]
+oratio-in-spiritu-humilitatis = [
+  "Deinde facit signum Crucis cum Calice, et illud ponit super corporale, et palla cooperit: tum iunctis manibus super Altare, aliquantulum inclinatus dicit.",
+]
+oratio-veni-sanctificator = [
+  "Erectus expandit manus, easque in altum porrectas iungens, elevatis ad caelum oculis, et statim demissis, dicit.",
+  "Benedicit oblata, prosequendo,",
+]
+oratio-per-intercessionem = [
+  "Postea, si solemniter celebrat, benedicit incensum, dicens.",
+]
+oratio-incensum-istud = [
+  "Et accepto thuribulo a Diacono, incensat oblata, modo in rubricis generalibus praescripto, dicens.",
+]
+psalmus-dirigatur = [
+  "Deinde incensat altare, dicens.",
+]
+oratio-accendat-in-nobis = [
+  "Dum reddit thuribulum Diacono, dicit.",
+  "Postea incensatur Sacerdos a Diacono, deinde alii per ordinem.",
+]
+psalmus-lavabo = [
+  "Interim Sacerdos lavat manus, dicens.",
+]
+oratio-suscipe-sancta-trinitas = [
+  "Deinde aliquantum inclinatus in medio Altaris, iunctis manibus super eo, dicit.",
+]
+orate-fratres = [
+  "Postea osculatur Altare, et versus ad populum, extendens et iungens manus, voce paululum elevata dicit.",
+]
+suscipiat-dominus = [
+  "Minister, seu circumstantes respondent: alioquin ipsemet Sacerdos.",
+  "(vel, meis)",
+  "Sacerdos submissa voce dicit,",
+]
+dialogus-praefationis = [
+  "R.",
+  "V.",
+]
+pater-noster = [
+  "Extendit manus.",
+  "R.",
+  "Sacerdos secrete dicit,",
+]
+libera-nos = [
+  "Deinde accipit Patenam inter indicem et medium digitos, et dicitur.",
+  "Signat se cum Patena a fronte ad pectus, et eam osculatur:",
+  "Submittit Patenam Hostiae, discooperit Calicem, genuflectit, surgit, accipit Hostiam, frangit eam super Calicem per medium, dicens:",
+  "Partem, quae in dextera est, ponit super Patenam. Deinde ex parte quae in sinistra remansit, frangit particulam, dicens:",
+  "Aliam mediam partem cum ipsa sinistra ponit super Patenam, et dextera tenens particulam super Calice, sinistra Calicem, dicit:",
+  "R.",
+]
+pax-domini = [
+  "Cum ipsa particula signat ter super Calicem dicens.",
+  "R.",
+]
+haec-commixtio = [
+  "Particulam ipsam immittit in Calicem, dicens secrete.",
+]
+agnus-dei = [
+  "Cooperit Calicem, genuflectit, surgit, et inclinatus Sacramento, iunctis manibus, et ter pectus percutiens, dicit:",
+]
+oratio-domine-qui-dixisti = [
+  "Deinde iunctis manibus super Altare, inclinatus dicit sequentes Orationes.",
+]
+pax-tecum = [
+  "Si danda est pax, osculatur Altare, et dans pacem, dicit:",
+  "R.",
+]
+panem-caelestem = [
+  "Genuflectit, surgit, et dicit.",
+]
+domine-non-sum-dignus = [
+  "Deinde parum inclinatus, accipit ambas partes Hostiae inter pollicem et indicem sinistrae manus, et Patenam inter eumdem indicem et medium, et dextera percutiens pectus, elevata aliquantulum voce dicit ter devote et humiliter.",
+]
+corpus-domini = [
+  "Postea dextera se signans cum Hostia super Patena, dicit.",
+]
+quid-retribuam = [
+  "Sumit reverenter ambas partes Hostiae, iungit manus, et quiescit aliquantulum in meditatione sanctissimi Sacramenti. Deinde discooperit Calicem, genuflectit, colligit fragmenta, si quae sint, extergit Patenam super Calicem, interim dicens.",
+]
+sanguis-domini = [
+  "Accipit Calicem manu dextera, et eo se signans, dicit:",
+]
+quod-ore-sumpsimus = [
+  "Postea dicit.",
+]
+corpus-tuum-domine = [
+  "Interim porrigit Calicem ministro qui infundit in eo parum vini, quo se purificat: deinde prosequitur.",
+  "Abluit digitos, extergit, et sumit ablutionem: extergit os, et Calicem, quem operit, et plicato Corporali, collocat in Altari ut prius: deinde prosequitur Missam.",
+]
+dimissio-cantus = [
+  "In Festis solemnibus.",
+  "In Festis Duplicibus.",
+  "In Missis beatae Mariae.",
+  "In Dominicis infra annum, in Festis Semiduplicibus, et infra Octavas, quae non sunt B. Mariae.",
+  "In Festis Simplicibus.",
+  "In Dominicis Adventus et Quadragesimae.",
+  "In Feriis.",
+  "In Missa Vigiliae Nativitatis Domini, et in festo SS. Innocentium.",
+  "In Missis Defunctorum.",
+]
+oratio-placeat-tibi = [
+  "Dicto, Ite missa est, vel Benedicamus Domino, Sacerdos inclinat se ante medium Altaris, et manibus iunctis super illud, dicit.",
+]
+benedictio-finalis = [
+  "Deinde osculatur Altare: et elevatis oculis, extendens, elevans, et iungens manus. caputque Cruci inclinans, dicit:",
+  "et versus ad populum, semel tantum benedicens, etiam in Missis solemnibus, prosequitur,",
+  "R.",
+]
+ultimum-evangelium = [
+  "Deinde in cornu Evangelii, dicto, Dominus vobiscum. et Initium vel Sequentia sancti Evangelii, signans Altare, vel librum, et se, ut supra in Evangelio Missae, legit Evangelium secundum Ioannem,",
+  "vel aliud Evangelium, ut dictum est in Rubricis generalibus. Cum dicit, Et Verbum caro factum est, genuflectit. In fine R. Deo gratias.",
+]
+
+[[directions]]
+book = "roman-1922-ordo-missae"
+
+[directions.lines]
+antiphona-introibo = [
+  "Deinde, iunctis manibus ante pectus, incipit Antiphonam:",
+  "Ministri respondent:",
+]
+psalmus-iudica-me = [
+  "Postea alternatim cum Ministris dicit sequentem Ps. 42, 1-5",
+  "M.",
+  "S.",
+]
+antiphona-introibo-repetita = [
+  "Sacerdos repetit Antiphonam:",
+  "R.",
+]
+adiutorium-nostrum = [
+  "Signat se, dicens: V.",
+  "R.",
+]
+confiteor = [
+  "Deinde iunctis manibus profunde inclinatus facit Confessionem.",
+  "(Percutit sibi pectus ter, dicens:)",
+]
+misereatur-tui = [
+  "Ministri respondent:",
+  "Sacerdos dicit:",
+  "et erigit se.",
+]
+misereatur-vestri = [
+  "Postea Sacerdos, iunctis manibus, facit absolutionem, dicens:",
+  "R.",
+]
+indulgentiam = [
+  "Signat se signo Crucis, dicens:",
+  "R.",
+]
+versiculi-deus-tu-conversus = [
+  "Et inclinatus prosequitur: V.",
+  "R.",
+  "V.",
+]
+oratio-aufer-a-nobis = [
+  "Et extendens, ac iungens manus, clara voce dicit:",
+  "et ascendens ad Altare, dicit secreto:",
+]
+oratio-oramus-te = [
+  "Deinde, manibus iunctis super Altare, inclinatus dicit:",
+  "(Osculatur Altare in medio)",
+]
+oratio-ab-illo-benedicaris = [
+  "In Missa solemni, Celebrans, antequam legat Introitum, benedicit incensum, dicens:",
+]
+dominus-vobiscum-ad-collectam = [
+  "Deinde osculatur Altare in medio, et versus ad populum dicit: V.",
+  "R.",
+  "Postea dicit:",
+]
+munda-cor-meum = [
+  "His finitis, si est Missa solemnis, Diaconus deponit librum Evangeliorum super medium Altaris, et Celebrans benedicit incensum, ut supra: deinde Diaconus genuflexus ante Altare, manibus iunctis, dicit:",
+]
+iube-domne-benedicere = [
+  "Postea accipit librum de Altari, et rursus genuflexus petit benedictionem a Sacerdote, dicens:",
+  "Sacerdos respondet:",
+]
+per-evangelica-dicta = [
+  "Deinde Sacerdos incensatur a Diacono.",
+]
+credo = [
+  "(Hic genuflectitur.)",
+]
+dominus-vobiscum-ad-offertorium = [
+  "Deinde osculatur Altare, et versus ad populum dicit: V.",
+  "R.",
+  "Postea dicit:",
+  "et Offertorium.",
+]
+oratio-suscipe-sancte-pater = [
+  "Quo dicto, si est Missa solemnis, Diaconus porrigit Celebranti Patenam cum Hostia: si privata, Sacerdos ipse accipit Patenam cum Hostia, quam offerens, dicit:",
+]
+oratio-deus-qui-humanae-substantiae = [
+  "Deinde faciens Crucem cum eadem Patena, deponit Hostiam super Corporale. Diaconus ministrat vinum, Subdiaconus aquam in Calice: vel si privata est Missa, utrumque infundit Sacerdos, et aquam miscendam in Calice benedicit signo Crucis, dicens:",
+]
+oratio-offerimus-tibi-calicem = [
+  "Postea accipit Calicem, et offert dicens:",
+]
+oratio-in-spiritu-humilitatis = [
+  "Deinde facit signum Crucis cum Calice, et illum ponit super Corporale, et Palla cooperit: tum, iunctis manibus super Altare, aliquantulum inclinatus, dicit:",
+]
+oratio-veni-sanctificator = [
+  "Erectus expandit manus, easque in Altum porrectas iungens, elevatis ad caelum oculis, et statim demissis, dicit:",
+  "Benedicit oblata, prosequendo:",
+]
+oratio-per-intercessionem = [
+  "Postea, si solemniter celebrat, benedicit incensum, dicens:",
+]
+oratio-incensum-istud = [
+  "Et, accepto thuribulo a Diacono, incensat oblata, modo in Rubricis generalibus praescripto, dicens:",
+]
+psalmus-dirigatur = [
+  "Deinde incensat Altare, dicens: Ps. 140, 2-4",
+]
+oratio-accendat-in-nobis = [
+  "Dum reddit thuribulum Diacono, dicit:",
+  "Postea incensatur Sacerdos a Diacono, deinde alii per ordinem.",
+]
+psalmus-lavabo = [
+  "Interim Sacerdos lavat manus, dicens: Ps. 25, 6-12",
+]
+oratio-suscipe-sancta-trinitas = [
+  "Deinde, aliquantulum inclinatus in medio Altaris, iunctis manibus super eo, dicit:",
+]
+orate-fratres = [
+  "Postea osculatur Altare, et versus ad populum, extendens et iungens manus, voce paululum elevata, dicit:",
+]
+suscipiat-dominus = [
+  "Minister, seu circumstantes respondent: alioquin ipsemet Sacerdos:",
+  "(vel meis)",
+  "Sacerdos submissa voce dicit:",
+]
+dialogus-praefationis = [
+  "R.",
+  "V.",
+]
+praeceptis-salutaribus = [
+  "Iungit manus",
+]
+pater-noster = [
+  "Extendit manus",
+  "R.",
+  "Sacerdos secrete dicit:",
+]
+libera-nos = [
+  "Deinde manu dextera accipit inter indicem et medium digitos Patenam, quam tenens super Altare erectam, dicit secrete:",
+  "Signat se cum Patena a fronte ad pectus,",
+  "Patenam osculatur,",
+  "Submittit Patenam Hostiae, discooperit Calicem, genuflectit, surgit, accipit Hostiam, et eam super Calicem tenens utraque manu, frangit per medium, dicens:",
+  "Et mediam partem, quam in dextera manu tenet, ponit super Patenam. Deinde ex parte, quae in sinistra remanserat, frangit particulam, dicens:",
+  "Aliam mediam partem quam in sinistra manu habet, adiungit mediae super Patenam positae, et particulam parvam dextera retinens super Calicem, quem sinistra per nodum infra cuppam tenet, intelligibili voce dicit:",
+  "R.",
+]
+pax-domini = [
+  "Cum ipsa particula signat ter super Calicem, dicens:",
+  "R.",
+]
+haec-commixtio = [
+  "Particulam ipsam immittit in Calicem, dicens secrete:",
+]
+agnus-dei = [
+  "Cooperit Calicem, genuflectit, surgit, et inclinatus Sacramento, iunctis manibus, et ter pectus percutiens, intelligibili voce dicit:",
+]
+oratio-domine-qui-dixisti = [
+  "Deinde, iunctis manibus super Altare, inclinatus dicit secrete sequentes Orationes:",
+]
+pax-tecum = [
+  "Si danda est pax, osculatur Altare, et dans pacem, dicit:",
+  "R.",
+]
+panem-caelestem = [
+  "Genuflectit, surgit, et dicit:",
+]
+domine-non-sum-dignus = [
+  "Deinde parum inclinatus, accipit ambas partes Hostiae inter pollicem et indicem sinistrae manus, et Patenam inter eumdem indicem, et medium supponit, et dextera tribus vicibus percutiens pectus, elata aliquantulum voce, ter dicit devote et humiliter:",
+  "Et secrete prosequitur:",
+]
+corpus-domini = [
+  "Postea dextera se signans cum Hostia super Patenam, dicit:",
+]
+quid-retribuam = [
+  "Et se inclinans, reverenter sumit ambas partes Hostiae: quibus sumptis, deponit Patenam super Corporale, et erigens se iungit manus, et quiescit aliquantulum in meditatione sanctissimi Sacramenti. Deinde discooperit Calicem, genuflectit, colligit fragmenta, si quae sint, extergit Patenam super Calicem, interim dicens:",
+]
+sanguis-domini = [
+  "Accipit Calicem manu dextera, et eo se signans, dicit:",
+]
+quod-ore-sumpsimus = [
+  "Postea dicit:",
+]
+corpus-tuum-domine = [
+  "Interim porrigit Calicem ministro, qui infundit in eo parum vini, quo se purificat: deinde prosequitur:",
+  "Abluit et extergit digitos, ac sumit ablutionem: extergit os, et Calicem, quem, plicato Corporali, operit et collocat in Altari ut prius: deinde prosequitur Missam.",
+]
+dimissio-cantus = [
+  "I Tempore Paschali, hoc est a Missa Sabbati sancti usque ad Sabbatum in Albis inclusive in Missis de Tempore",
+  "II In Festis Solemnibus",
+  "III In Festis Duplicibus",
+  "IV In Missis B. Mariae Virginis",
+  "V In Dominicis infra annum, in Festis Semiduplicibus et infra Octavas, quae non sunt B. Mariae Virg.",
+  "VI In Festis Simplicibus",
+  "VII In Feriis per annum",
+  "VIII In Dominicis Adventus, et Quadragesimae usque ad Dominicam Palmarum inclusive",
+  "IX In Feriis Adventus, Quadragesimae a die Cinerum et Passionis ad Feriam IV Maioris Hebdomadae inclusive, Quatuor Temporum Septembris et in Vigiliis communibus extra Tempus Paschale",
+  "X In Dominicis Septuagesimae, Sexagesimae et Quinquagesimae",
+  "XI In Vigilia Nativitatis Domini, etiamsi in Dominica occurrat, in Festo Ss. Innocentium, et in Missis votivis pro re gravi, quando non dicitur Gloria in excelsis Deo.",
+  "XII In Missis Defunctorum",
+]
+oratio-placeat-tibi = [
+  "Dicto Ite, missa est, vel Benedicamus Domino. Sacerdos inclinat se ante medium Altaris, et manibus iunctis super illud, dicit secrete:",
+]
+benedictio-finalis = [
+  "Deinde osculatur Altare: et elevatis oculis, extendens, elevans, et iungens manus, caputque Cruci inclinans, dicit:",
+  "Et versus ad populum, ⟨s⟩emel tantum benedicens, etiam in Missis solemnibus, prosequitur:",
+  "R.",
+]
+ultimum-evangelium = [
+  "Deinde Sacerdos in cornu Evangelii, iunctis manibus dicit: V.",
+  "R.",
+  "Et signans signo Crucis primum Altare, vel librum, deinde se in fronte, ore et pectore, dicit:",
+  "Vel si aliud Evangelium legendum sit:",
+  "etc. R.",
+  "Iunctis manibus prosequitur: Ioann. 1, 1-14",
+  "Genuflectit dicens:",
+  "Et surgens prosequitur:",
+]
+
+[[directions]]
+book = "dominican-1484-ordo-missae"
+
+[directions.lines]
+versiculus-confitemini = [
+  "Sacerdos quando celebraturus accesserit ad altare dicat:",
+  "et responso.",
+]
+confiteor = [
+  "Inclinatus dicat:",
+]
+misereatur-vestri = [
+  "Item sacerdos.",
+  "R.",
+]
+indulgentiam = [
+  "Item sacerdos:",
+  "R.",
+]
+adiutorium-nostrum = [
+  "Confessione facta et absolutione se erigat sacerdos et dicat:",
+  "R.",
+]
+oratio-aufer-a-nobis = [
+  "et appropians ad altare rursus inclinatus dicat orationem.",
+]
+gloria-intonationes = [
+  "In duplicibus et totis duplicibus.",
+  "In semiduplicibus.",
+  "In simplicibus.",
+  "In sabbatis quando fit de beata virgine.",
+  "Infra octavas sanctorum.",
+]
+calicem-salutaris = [
+  "Post offertorium sacerdos accipiens calicem dicat:",
+]
+oratio-suscipe-sancta-trinitas = [
+  "Et tenens cum duabus manibus elevatum aliquantulum dicat:",
+]
+oratio-in-spiritu-humilitatis = [
+  "Post ablutionem sacerdos iunctis manibus ante pectus ad medium altaris veniens: inclinet profunde dicendo.",
+]
+orate-fratres = [
+  "Qua dicta se erigens et ad conventum vel populum se convertens dicat:",
+]
+dialogus-praefationis = [
+  "Cantus ferialis et trium lectionum.",
+]
+
+[[directions]]
+book = "dominican-1553-ordo-missae"
+
+[directions.lines]
+versiculus-confitemini = [
+  "Ordo dicendorum communiter in missis, tam conventualibus, quam privatis. Sacerdos quando celebraturus accesserit ad altare, dicat.",
+  "et responso",
+]
+confiteor = [
+  "inclinatus dicat.",
+]
+misereatur-vestri = [
+  "Item sacerdos.",
+  "R.",
+]
+indulgentiam = [
+  "Item sacerdos",
+  "R.",
+]
+adiutorium-nostrum = [
+  "Confessione facta, et absolutione: se erigat sacerdos, et dicat.",
+  "R.",
+]
+oratio-aufer-a-nobis = [
+  "Et appropians ad altare, rursus inclinatus dicat orationem.",
+]
+gloria-intonationes = [
+  "In festis duplicibus, et totis duplicibus.",
+  "In festis semiduplicibus, et duplicibus, et dominicis diebus.",
+  "In festis simplicibus.",
+  "In sabbatis de beata virgine.",
+  "Infra octavas.",
+]
+calicem-salutaris = [
+  "Post offertorium sacerdos accipiens calicem dicat",
+]
+oratio-suscipe-sancta-trinitas = [
+  "Et tenens cum duabus manibus elevatum aliquantulum dicat.",
+]
+oratio-in-spiritu-humilitatis = [
+  "Post ablutionem digitorum: sacerdos iunctis manibus ante pectus, ad medium altaris veniens inclinet se profunde, dicendo.",
+]
+orate-fratres = [
+  "Qua dicta, se erigens, et ad conventum vel populum se convertens, dicat.",
+]
+dialogus-praefationis = [
+  "Cantus ferialis: et trium lectionum.",
+]
+per-omnia = [
+  "R.",
+]
+libera-nos = [
+  "R.",
+]
+oratio-domine-fili-dei-vivi = [
+  "Oratio.",
+]
+dimissio-cantus = [
+  "In festis duplicibus, et totis duplicibus.",
+  "In festis semiduplicibus, et duplicibus, et dominicis diebus.",
+  "In dominicis diebus, et festis simplicibus: et quando in tertiis feriis agitur de beato Dominico in conventu.",
+  "In sabbatis de beata virgine.",
+  "Infra octavas.",
+  "In missis pro defunctis.",
+  "In quadragesima.",
+  "In profestis diebus, et festis trium lectionum.",
+  "Quando episcopus celebrat.",
+  "Praecedens Benedicamus cantetur in dominicis diebus de adventu, et in vigilia nativitatis domini: et in festo innocentum, nisi dominica fuerit: et in dominica in septuagesima: et deinceps in dominicis, et festis simplicibus et semiduplicibus: usque ad caenam domini inclusive. Dicatur etiam in tertiis feriis, quando de beato Dominico, et in sabbatis quando de beata virgine celebratur missa, infra septuagesimam, in conventu.",
+]
+
+[[directions]]
+book = "dominican-1603-ordo-missae"
+
+[directions.lines]
+versiculus-confitemini = [
+  "Ordo dicendorum communiter in Missis tam conventualibus, quam privatis. Sacerdos quando celebraturus accesserit ad altare, dicat:",
+  "et R.",
+]
+confiteor = [
+  "Inclinatus dicat.",
+]
+misereatur-vestri = [
+  "Item Sacerdos.",
+  "R.",
+]
+indulgentiam = [
+  "Item Sacerdos.",
+  "R.",
+]
+adiutorium-nostrum = [
+  "Confessione facta, et absolutione se erigat Sacerdos, et dicat:",
+  "R.",
+]
+oratio-aufer-a-nobis = [
+  "Et appropians ad altare, rursus inclinatus, dicat Orationem.",
+]
+gloria-intonationes = [
+  "In Festis Totis Duplicibus.",
+  "In Festis Duplicibus, et Dominicis Diebus.",
+  "In Festis Simplicibus.",
+  "In Sabbatis de beata Virgine.",
+  "Infra Octavas.",
+]
+gloria = [
+  "Inclinatur caput.",
+]
+credo = [
+  "Hic genuflectitur.",
+  "Hic inclinatur caput",
+]
+calicem-salutaris = [
+  "Post Offertorium Sacerdos accipiens Calicem dicat:",
+]
+oratio-suscipe-sancta-trinitas = [
+  "Et tenens cum duabus manibus elevatum aliquantulum dicat.",
+]
+oratio-in-spiritu-humilitatis = [
+  "Post ablutionem digitorum: Sacerdos iunctis manibus ante pectus ad medium altaris veniens, inclinet profunde dicendo.",
+]
+orate-fratres = [
+  "Qua dicta, se erigens, et ad Conventum vel populum se convertens, dicat.",
+]
+dialogus-praefationis = [
+  "Cantus Ferialis, et trium Lectionum.",
+]
+pater-noster = [
+  "R.",
+]
+libera-nos = [
+  "R.",
+]
+pax-domini = [
+  "R.",
+]
+dimissio-cantus = [
+  "In Festis Totis Duplicibus.",
+  "In Festis Duplicibus, et Dominicis diebus.",
+  "In Festis Simplicibus: et infra Octavas Solemnissimas, et Solemnes: et quando in tertiis Feriis agitur de B. Dominico, et de Sanctissimo Sacramento in Feria quinta.",
+  "In Sabbatis de B. Virgine.",
+  "Infra Octav. Simplices, et in Missis Votivis extra Octavas.",
+  "Sequens Benedicamus cantetur in Festo Innocentum, nisi fuerit Dominica, et in Festis Simplicibus, et quando agitur de B. Dominico in Feria tertia, de Sanctiss. Christi Corpore in Feria v. et in Sabbatis de B. Virgine, infra Septuagesimam, usque ad Pascha Resurrectionis.",
+  "In Profestis diebus, et Festis trium Lectionum.",
+  "In Missis pro Defunctis.",
+  "In Quadragesima.",
+  "Quando Episcopus celebrat.",
+]
+
+[[directions]]
+book = "dominican-1604-ordo-missae"
+
+[directions.lines]
+versiculus-confitemini = [
+  "Ordo dicendorum communiter in Missis tam Conventualibus, quam privatis. Sacerdos quando celebraturus accesserit ad altare, dicat:",
+  "et R.",
+]
+confiteor = [
+  "Inclinatus dicat.",
+]
+misereatur-vestri = [
+  "Item Sacerdos.",
+  "R.",
+]
+indulgentiam = [
+  "Item Sacerdos.",
+  "R.",
+]
+adiutorium-nostrum = [
+  "Confessione facta, et absolutione, se erigat Sacerdos, et dicat:",
+  "R.",
+]
+oratio-aufer-a-nobis = [
+  "Et appropians ad altare, rursus inclinatus, dicat Orationem.",
+]
+gloria-intonationes = [
+  "In Festis Totis Duplicibus.",
+  "In Festis Duplicibus, et Dominicis diebus.",
+  "In Festis Simplicibus.",
+  "In Sabbatis de beata Virgine.",
+  "Infra Octavas.",
+]
+gloria = [
+  "Inclinatur caput.",
+]
+credo = [
+  "Hic genuflectitur.",
+  "Hic inclinatur caput",
+]
+calicem-salutaris = [
+  "Post Offertorium Sacerdos accipiens Calicem, dicat:",
+]
+oratio-suscipe-sancta-trinitas = [
+  "Et tenens cum duabus manibus elevatum aliquantulum, dicat.",
+]
+oratio-in-spiritu-humilitatis = [
+  "Post ablutionem digitorum, Sacerdos iunctis manibus ante pectus, ad medium altaris veniens, inclinet profunde dicendo.",
+]
+orate-fratres = [
+  "Quo dicto, se erigens, et ad Conventum vel populum se convertens, dicat.",
+]
+dialogus-praefationis = [
+  "Cantus Ferialis, et Trium Lectionum.",
+]
+pater-noster = [
+  "R.",
+]
+libera-nos = [
+  "R.",
+]
+pax-domini = [
+  "R.",
+]
+dimissio-cantus = [
+  "In Festis Totis Duplicibus.",
+  "In Festis Duplicibus, et Dominicis diebus.",
+  "In Festis Simplicibus, et infra Octavas Solemnissimas, et Solemnes: et quando in Tertiis Feriis agitur de B. Dominico, et de Sanctissimo Sacramento in Feria Quinta.",
+  "In Sabbatis de B. Virgine.",
+  "Infra Octav. Simplices, et in Missis Votivis extra Octav.",
+  "Sequens Benedicamus cantetur in Festo Innocentum, nisi fuerit Dominica, et in Festis Simplicibus, et quando agitur de B. Dominico in Feria Tertia, de Sanctissimo Sacramento in Feria v. et in Sabbatis de B. Virgine, infra Septuagesimam, usque ad Pascha Resurrectionis.",
+  "In Profestis diebus, et Festis Trium Lectionum.",
+  "In Missis pro Defunctis.",
+  "In Quadragesima.",
+  "Quando Episcopus celebrat.",
+]
+
+[[directions]]
+book = "roman-1474-ordo-missae"
+
+[directions.lines]
+antiphona-introibo = [
+  "V.",
+  "R.",
+]
+psalmus-iudica-me = [
+  "V.",
+  "totum.",
+]
+antiphona-introibo-repetita = [
+  "deinde repetitur versus. V.",
+  "R.",
+]
+adiutorium-nostrum = [
+  "V.",
+  "R.",
+]
+versiculi-deus-tu-conversus = [
+  "V.",
+  "R.",
+]
+oratio-aufer-a-nobis = [
+  "R.",
+]
+oratio-oramus-te = [
+  "Postea inclinatus dicit secreto hanc orationem.",
+]
+dominus-vobiscum-ad-collectam = [
+  "Quo finito antequam dicat.",
+  "Osculatur altare in medio.",
+]
+munda-cor-meum = [
+  "in fine gradualis aut alleluia aut tractus inclinat se diaconus coram altari. et dicit hanc orationem.",
+]
+iube-domne-benedicere = [
+  "Dicta oratione et accepto testu inclinat se sacerdoti celebraturo. et petit benedictionem dicendo.",
+  "Tunc dicit sacerdos.",
+]
+oratio-suscipe-sancte-pater = [
+  "Quando sacerdos offert hostiam super altare dicat hanc orationem.",
+]
+oratio-deus-qui-humanae-substantiae = [
+  "Quando mittit aquam in calicem dicit orationem.",
+]
+oratio-offerimus-tibi-calicem = [
+  "Quando offert calicem super altare dicit hanc orationem.",
+]
+oratio-in-spiritu-humilitatis = [
+  "Deinde dicit.",
+]
+oratio-veni-sanctificator = [
+  "Sequitur oratio super hostiam et calicem cum signo crucis.",
+]
+oratio-per-intercessionem = [
+  "Cum ponit incensum in turribulum dicit hanc orationem.",
+]
+oratio-incensum-istud = [
+  "Cum incensat oblata dicit.",
+]
+psalmus-dirigatur = [
+  "Cum incensat altare dicit.",
+]
+oratio-accendat-in-nobis = [
+  "Quando reddit turribulum diacono dicit.",
+]
+psalmus-lavabo = [
+  "Quando sacerdos lavat manus dicit.",
+  "usque in finem cum",
+]
+oratio-suscipe-sancta-trinitas = [
+  "Tunc inclinat se ante altare et dicit hanc orationem.",
+]
+orate-fratres = [
+  "Erigens se deosculatur altare et vertens se ad populum dicat.",
+]
+suscipiat-dominus = [
+  "Circonstantes vero respondent.",
+]
+dialogus-praefationis = [
+  "V.",
+  "R.",
+]
+qui-pridie = [
+  "Hic accipiat hostiam in manibus dicendo.",
+]
+simili-modo = [
+  "Hic deponat hostiam. et levet calicem dicens.",
+]
+supplices = [
+  "Hic inclinet se et dicat.",
+]
+nobis-quoque = [
+  "Hic percutiat pectus suum aliquantulum altius dicens.",
+  "Hic non dicitur.",
+]
+concluding-response = [
+  "R.",
+]
+pater-noster = [
+  "R.",
+]
+libera-nos = [
+  "Hic frangit hostiam primo in duas partes dicens.",
+  "Deinde frangit unam partem in duas partes dicens.",
+  "Hic elevet modicum tertiam partem cum calice dicens.",
+]
+pax-domini = [
+  "Hic facit signum crucis super sanguinem dicens.",
+  "R.",
+]
+haec-commixtio = [
+  "Hic ponat particulam hostie in sanguine dicens.",
+]
+agnus-dei = [
+  "Sequitur.",
+]
+oratio-domine-qui-dixisti = [
+  "Hic inclinat se ante corpus domini dicens.",
+]
+pax-tecum = [
+  "Hic deosculatur altare dicens.",
+  "R.",
+]
+panem-caelestem = [
+  "Hic accipitur patena cum corpore christi.",
+]
+domine-non-sum-dignus = [
+  "Hic percutiat ter pectus dicens.",
+]
+corpus-domini = [
+  "Hic sumat corpus reverenter signans se illo dicens.",
+]
+quid-retribuam = [
+  "Hic accipiat calicem et dicat.",
+]
+sanguis-domini = [
+  "Hic sumat sanguinem dicens.",
+]
+quod-ore-sumpsimus = [
+  "Post sumptionem sanguinis dicat.",
+]
+corpus-tuum-domine = [
+  "Hic dicit purificando.",
+]
+oratio-placeat-tibi = [
+  "Finita missa et data benedictione inclinat se ante medium altaris et dicit hanc orationem. qua finita osculatur altare.",
+]
+
+[[directions]]
+book = "krakow-1484-ordo-missae"
+
+[directions.lines]
+iube-domine = [
+  "Cum calix stat paratus dic",
+]
+oratio-suscipe-sancta-trinitas = [
+  "Leva calicem sursum.",
+]
+veni-sancte-spiritus = [
+  "Ponendo calicem in modum crucis dic.",
+]
+oratio-in-spiritu-humilitatis = [
+  "Inclinando se dicat.",
+]
+orate-fratres = [
+  "Vertendo te ad populum dic.",
+]
+dialogus-praefationis = [
+  "Sequuntur prefationes.",
+]
+memento-vivorum = [
+  "Memoria vivorum",
+]
+hanc-igitur = [
+  "Inclinando caput dic.",
+]
+quam-oblationem = [
+  "Erige te",
+]
+qui-pridie = [
+  "Tergendo digitos",
+]
+simili-modo = [
+  "Consecrationis sanguinis",
+  "Hic pone",
+]
+unde-et-memores = [
+  "Hic manus extendat",
+]
+supra-quae = [
+  "Hic erige manus sursum",
+]
+supplices = [
+  "Hic tenet manus in modum ante altare dicens",
+]
+memento-defunctorum = [
+  "Memoria motuorum",
+]
+nobis-quoque = [
+  "Tange pectus tuum",
+]
+concluding-response = [
+  "Hic iterum ponit corpus",
+]
+libera-nos = [
+  "Hic osculetur patenam",
+  "Hic frangat hostiam cum reverentia dicens",
+]
+oratio-domine-qui-dixisti = [
+  "Ad dandam pacem",
+]
+pax-tecum = [
+  "Dans osculum pacis",
+  "Osculando patenam",
+]
+oratio-domine-fili-dei-vivi = [
+  "Priusquam communicet inclinans se dicit",
+]
+panem-caelestem = [
+  "Accipiens corpus domini.",
+]
+domine-non-sum-dignus = [
+  "Ter dicas.",
+]
+corpus-domini = [
+  "sumens corpus domini",
+]
+"communio/quid-retribuam" = [
+  "Ad sumendum calicem",
+]
+communicatio = [
+  "Tenendo dic",
+]
+corpus-et-sanguis = [
+  "Sumens dicit",
+]
+corpus-tuum-domine = [
+  "Hic sumat ablutionem postea tergendo calicem et componendo corporale dicit",
+]
+
+[[directions]]
+book = "krakow-1532-ordo-missae"
+
+[directions.lines]
+oratio-suscipe-sancte-pater-more-romano = [
+  "Canon minor more Romane ecclesie. Sacerdos celebrans, dicto et finito offertorio, ambabus manibus accipiens patenam cum hostia, et usque ad pectus elevatam tenens secrete dicat.",
+]
+oratio-deus-qui-humanae-substantiae-more-romano = [
+  "Deinde facto signo crucis cum patena super corporali, ibidem hostiam deponens, patenam subtus corporale ponat, vel ministranti dalmuciato si adest, porrigat tenendam. Tandem nihil dicens, infundat vinum in calicem. Deinde faciat signum crucis super ampulla aque: et ex ea imponat pusillum aque in calicem, secrete dicens.",
+]
+oratio-offerimus-tibi-calicem-more-romano = [
+  "Qua oratione finita, ambabus manibus calicem discoopertum usque ad pectus elevatum tenens, et in medio altaris stans, secrete dicat.",
+]
+oratio-in-spiritu-humilitatis-more-romano = [
+  "Tum signo crucis super corporali cum calice facto, eum reponat et cooperiat: deinde manibus iunctis, super altare positis, capite inclinato secrete dicat.",
+]
+oratio-veni-sanctificator-more-romano = [
+  "Tandem elevet manus extensas: et iungat illas ante pectus secrete dicens.",
+]
+oratio-per-intercessionem-more-romano = [
+  "Deinde fit altaris thurificatio si solenniter missa cantatur: cumque ponit incensum in thuribulum ad thurificandum dicat.",
+]
+oratio-incensum-istud-more-romano = [
+  "Tandem cum incensat oblata, dicat.",
+]
+psalmus-dirigatur-more-romano = [
+  "Cum incensat altare, dicat hanc orationem.",
+]
+oratio-accendat-in-nobis-more-romano = [
+  "Quando reddit thuribulum diacono.",
+]
+psalmus-lavabo-more-romano = [
+  "Tandem extremitatem digitorum lavet et tergat dicens secrete.",
+  "etc.",
+]
+oratio-suscipe-sancta-trinitas-more-romano = [
+  "Lotis et tersis manibus, ad medium altaris stans, ad deum elevatis oculis, manibusque iunctis super altare positis, inclinato capite dicat secrete.",
+]
+orate-fratres-more-romano = [
+  "Tum altari osculato vertens se ad populum voce aliquantulum elevata dicat.",
+  "secrete prosequatur",
+]
+suscipiat-dominus-more-romano = [
+  "Deinde minister aut interessentes respondeant dicentes.",
+  "Si vero minister aut interessentes non respondeant, solus dicat.",
+]
+dialogus-praefationis-more-romano = [
+  "tum elevando manus extensas dicat.",
+  "Tandem iungat manus ante pectus, et caput inclinet et dicat",
+]
+oratio-veni-sanctificator = [
+  "Sequitur Canon minor in qualibet missa per anni circulum, iuxta antiquam consuetudinem diocesis Cracoviensis. Sacerdos celebrans dicto offertorio, elevatis ad celum manibus dicit secrete orationem.",
+]
+oratio-suscipe-sancta-trinitas = [
+  "Tum levando calicem ambabus manibus sursum usque ad pectus dicit.",
+  "Deponit calicem super altare cum signo crucis, concludens.",
+]
+veni-sancte-spiritus = [
+  "Tum deponendo patenam de calice una cum hostia, in depositione hostie super corporale dicit.",
+  "Osculatur patena: et signando se cum ea prosequitur",
+]
+sanctifica-quaesumus = [
+  "Tum patena sub corporali absconditur, et calix cooperitur. Postea iunctis manibus dicit.",
+  "signat hostiam",
+  "et calicem",
+]
+oratio-in-spiritu-humilitatis = [
+  "Inclinando se dicit.",
+]
+orate-fratres = [
+  "Tum osculatur altare. Et vertendo se ad populum dicit.",
+]
+dialogus-praefationis = [
+  "Ante prefationem dicendo.",
+]
+sanctus = [
+  "Angelicus simul et humanus hymnus.",
+]
+te-igitur = [
+  "Osculetur altare.",
+  "Hic ter signat tam super hostiam quam super calicem.",
+  "Extensis manibus ante pectus dicit",
+]
+memento-vivorum = [
+  "Memoria pro vivis.",
+]
+communicantes = [
+  "Actio.",
+  "Hic signat seipsum.",
+]
+hanc-igitur = [
+  "Extensis manibus versus oblata dicit.",
+  "Hic signat seipsum.",
+]
+quam-oblationem = [
+  "Junctis manibus ante pectus dicit.",
+  "Hic signat ter tam super hostiam quam super calicem",
+  "Hic signat super hostiam semel: et super calicem semel dicens.",
+  "Hic elevat et iungit manus sursum.",
+]
+qui-pridie = [
+  "Tergendo corporali pollices et indices.",
+  "Accipiat hostiam.",
+  "Elevet oculos et cor devote.",
+  "Tundit pectus.",
+  "Signat hostiam tentam.",
+  "Verba consecrationis corporis christi.",
+]
+simili-modo = [
+  "Hic facta reverentia corpus christi levatur: ut a circumstantibus possit videri. Et deposita hostia iterum facit reverentiam. Junctisque manibus dicit.",
+  "Accipit calicem.",
+  "Tundit pectus.",
+  "Signat calicem",
+  "Tenens in manibus calicem consecrat sanguinem.",
+  "Facta reverentia et elevatione reponit calicem super corporale dicens.",
+]
+unde-et-memores = [
+  "Calice deposito, prosequitur extensis manibus in modum crucis.",
+  "Hic manus demittit.",
+  "Hic manus de inferius elevat moderate.",
+  "Junctis manibus dicit.",
+  "Ter signat super corpus et sanguinem. et deinde super corpus semel: et itidem super sanguinem.",
+]
+supra-quae = [
+  "Extensis manibus supra eucharistiam dicit.",
+]
+supplices = [
+  "Inclinando se et manibus iunctis ac super altare positis dicit",
+  "Hic osculatur altare.",
+  "Hic super hostiam et deinde super calicem signat dicens.",
+  "Hic seipsum signat dicens",
+]
+memento-defunctorum = [
+  "Memoria mortuorum.",
+]
+nobis-quoque = [
+  "Tangit pectus suum: et levando vocem paulo altius dicit.",
+  "Et secrete prosequitur extensis manibus.",
+]
+per-quem = [
+  "Junctis manibus dicit.",
+  "Hic signat ter tam super hostiam quam super calicem dicens.",
+]
+per-ipsum = [
+  "Hic discooperiendo calicem accipit hostiam reverenter: et cum ipsa supra calicem facit tres cruces.",
+  "Inter calicem et se duas cruces facit.",
+  "Deposita hostia et calice cooperto reverentiam facit. Tandem extensis manibus in altari positis dicit alta voce.",
+]
+pater-noster = [
+  "Extensas manus elevat: et eis ante pectus iunctis dicit inclinato capite.",
+  "Extensis manibus continuat.",
+  "Respondet minister.",
+  "Celebrans dicit.",
+]
+libera-nos = [
+  "Patenam accipit et sub silentio dicit.",
+  "Osculata patena benedicit se cum ea.",
+  "Hic patenam supponit hostie: et tandem discooperto calice, reverenter hostiam per medium super calicem frangit dicens.",
+  "Et mediam partem quam dextera tenet, deponit in patena. Illam vero quam tenet in sinistra, frangit in duas partes dicens.",
+  "Tenens dextra tertiam particulam super calicem ac parum calice elevato, alta voce dicit.",
+  "Minister respondet.",
+]
+pax-domini = [
+  "Hic facit signa crucis super sanguinem dicens.",
+]
+haec-commixtio = [
+  "Imponens particulam in sanguinem dicit.",
+]
+agnus-dei = [
+  "Cooperto calice inclinatus et intentus super sacramentum dicit.",
+  "Tundit pectus.",
+]
+oratio-domine-qui-dixisti = [
+  "Ad dandam pacem Oratio.",
+]
+pax-tecum = [
+  "Hic osculatur altare et dans pacem ministro dicit.",
+  "Et.",
+]
+agnus-dei-defunctorum = [
+  "Si legit missam pro defunctis omissis precedentibus dicit.",
+]
+oratio-domine-fili-dei-vivi = [
+  "Deinde inclinatus sacerdos dicit has orationes.",
+]
+oratio-perceptio-corporis = [
+  "Oratio.",
+]
+panem-caelestem = [
+  "Accipiens corpus domini cum patena cum maxima humilitate et reverentia dicit.",
+]
+domine-non-sum-dignus = [
+  "Hic percutiat pectus: ter dicens.",
+]
+corpus-domini = [
+  "Hic sumat corpus christi reverenter: signans se illo in modum crucis dicens.",
+]
+quid-retribuam = [
+  "Hic cum reverentia accipit calicem dicens.",
+]
+sanguis-domini = [
+  "Hic sumit sanguinem signans se ipso dicens.",
+]
+corpus-tuum-domine = [
+  "Sumpto sanguine dicit.",
+]
+quod-ore-sumpsimus = [
+  "Post ablutionem.",
+]
+oratio-placeat-tibi = [
+  "Finita missa inclinat se sacerdos ante medium altaris et dicit.",
+]
+
+[[directions]]
+book = "mainz-1458-canon-missae"
+
+[directions.lines]
+acceptum-sit = [
+  "Finito offertorio,",
+  "Sacerdos dicit",
+]
+oratio-in-spiritu-humilitatis = [
+  "Item dicit",
+]
+sanctifica-quaesumus = [
+  "Dum deponit calicem,",
+]
+oblatum-tibi-calicem = [
+  "Similiter ad calicem,",
+]
+oratio-veni-sanctificator = [
+  "Deinde dicit,",
+]
+oratio-suscipe-sancta-trinitas = [
+  "Inclinatus ante altare dicat,",
+  "Hic osculetur altare dicens,",
+]
+orate-fratres = [
+  "Hic erigat se et osculetur altare et vertit se ad populum,",
+]
+dialogus-praefationis = [
+  "Prefacio in nativitate christi,",
+]
+quam-oblationem = [
+  "Hic erigat se dicens",
+]
+qui-pridie = [
+  "Hic accipiat hostiam et elevet eam",
+]
+simili-modo = [
+  "Hic deponat oblatam et elevet calicem.",
+  "Hic deponat calicem. et cooperiat eum,",
+]
+unde-et-memores = [
+  "Hic erigat brachia sua.",
+]
+supra-quae = [
+  "Hic erigat manus",
+]
+supplices = [
+  "Hic inclinet se transpositis manibus",
+  "⟨Hic erigat se⟩ et osculetur altare",
+  "Hic signet seipsum.",
+]
+memento-defunctorum = [
+  "Hic fit memoria mortuorum.",
+]
+nobis-quoque = [
+  "Hic exalta vocem",
+]
+per-quem = [
+  "Hic signet utrumque",
+]
+per-ipsum = [
+  "Hic faciat quatuor cruces super calicem cum hostia et quintam in labra calicis",
+  "Hic tangat calicem cum oblata,",
+]
+libera-nos = [
+  "Sub silentio dicat,",
+  "Hic osculetur patenam",
+  "Hic signet se cum patena.",
+  "Hic deponat corporale dicens",
+  "Hic dividat hostiam per medium et postea dividat maiorem partem,",
+  "Hic levet calicem",
+]
+pax-domini = [
+  "Hic faciat crucem cum tercia parte hostie super calicem",
+]
+haec-commixtio = [
+  "Hic mittat in calicem particulam quam habet in manu dicens,",
+]
+oratio-domine-qui-dixisti = [
+  "Hic inclinet se",
+]
+pax-tecum = [
+  "Hic osculetur altare et textu dicens,",
+]
+oratio-domine-fili-dei-vivi = [
+  "Hic inclinet se",
+]
+oratio-perceptio-corporis = [
+  "Collecta,",
+]
+panem-caelestem = [
+  "Quando corpus domini accipit in manu",
+]
+corpus-domini = [
+  "Quando corpus domini sumpsit,",
+]
+quid-retribuam = [
+  "Quando accipit. calicem domini dicit.",
+]
+sanguis-domini = [
+  "Quando sumpsit sanguinem domini dicat,",
+]
+corpus-tuum-domine = [
+  "Postquam communicaverit.",
+]
+oratio-placeat-tibi = [
+  "Finita missa osculetur altare dicens,",
+]
+
+[[directions]]
+book = "cistercian-1657-offertory"
+
+[directions.lines]
+opening-dialogue-rubric = [
+  "℟.",
+]
+
+[[directions]]
+book = "sarum-crawford-ordo-missae"
+
+[directions.lines]
+qui-pridie = [
+  "fregit. dedit discipulis suis dicens. Accipite et manducate ex hoc omnes. Hoc est enim corpus meum.",
+]
 
 [[directions]]
 book = "ambrosian-biasca-ordo-missae"

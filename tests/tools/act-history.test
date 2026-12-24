@@ -630,7 +630,7 @@ def readme(path):
     return data, tool.render_readme(data, tool.indexed(data["lines"], "id", "lines")[first["line"]])
 
 
-holy_data, open_slice = readme(holy_week)
+holy_data, holy_readme = readme(holy_week)
 missal_data, withholding_slice = readme(missal)
 law_data, law_readme = readme(law)
 
@@ -675,12 +675,19 @@ for phrase in (
 ):
     assert phrase in withholding_slice, f"latin-missal: the README does not say {phrase!r}"
 
-# AND THE SLICE THAT WITHHOLDS NOTHING SAYS SO, in the other direction. It has
-# no `[withheld]` table at all, so a reader must be told that the silence is a
-# silence and not a withholding -- and must not be handed a rights paragraph
-# about words that are all present.
-assert not any(row.get("withheld") for table in ("units", "departures", "interpretations")
-               for row in holy_data.get(table, []))
+# Holy Week withholds the words of ONE row, the prayer of 1959, and says which.
+held_back = [row["act"] for table in ("units", "departures", "interpretations")
+             for row in holy_data.get(table, []) if row.get("withheld")]
+assert held_back == ["pro-iudaeis-1959"], held_back
+assert f"1 of {len(holy_data['departures'])} departures" in holy_readme, holy_readme
+
+# AND THE SLICE THAT WITHHOLDS NOTHING SAYS SO, in the other direction. Without
+# that row the slice holds back no words, so a reader must be told that the
+# silence is a silence and not a withholding -- and must not be handed a rights
+# paragraph about words that are all present.
+holy_data["departures"] = [row for row in holy_data["departures"] if not row.get("withheld")]
+acts = tool.indexed(holy_data["acts"], "id", "acts")
+open_slice = tool.render_readme(holy_data, tool.indexed(holy_data["lines"], "id", "lines")[acts[tool.topological(acts)[0]]["line"]])
 for phrase in (
     "NOTHING IN THIS SLICE IS WITHHELD",
     f"0 of {len(holy_data['units'])} units",
@@ -705,7 +712,7 @@ PY
 run_tool emit --source "$holy_week" --out emitted >/dev/null
 git --git-dir=emitted show typica:README.md >emitted-readme
 for phrase in 'gc.writeCommitGraph false' 'NOTHING MOVES BETWEEN THIS REPOSITORY' \
-	'NOTHING IN THIS SLICE IS WITHHELD' 'NOT A PUBLICATION CLEARANCE'; do
+	'WORDS ARE MISSING FROM THIS HISTORY ON PURPOSE' 'NOT A PUBLICATION CLEARANCE'; do
 	if ! grep -qF "$phrase" emitted-readme; then
 		echo "the emitted README does not carry: $phrase" >&2
 		exit 1
