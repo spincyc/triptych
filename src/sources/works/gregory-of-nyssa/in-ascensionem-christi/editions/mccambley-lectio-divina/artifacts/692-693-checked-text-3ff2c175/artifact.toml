@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.gregory-of-nyssa.in-ascensionem-christi.mccambley-lectio-divina.692-693-checked-text-3ff2c175"
+edition_id = "edition.gregory-of-nyssa.in-ascensionem-christi.mccambley-lectio-divina"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Richard McCambley OCSO states on his site's home page, read on 2026-12-23, 'While the material in this homepage is not subject to copyright, contacting the author for use of any material would be appreciated.' The site lists On The Ascension among his translations of Gregory. https://www.lectio-divina.org/index.php The library's edition of his Hexaemeron rests on the same statement."
+rights_jurisdiction = "United States"
+provenance = "Selected from the text of the hashed PDF artifact.gregory-of-nyssa.in-ascensionem-christi.mccambley-lectio-divina.complete-delivery-98660576 (pages 3-4) and read against its rendered pages on 2026-12-23."
+retrieved = "2026-12-23"
+sha256 = "3ff2c175cf1318f903f3bf294176aa5f2fdddb9ed2e3f4789210b6d6a795036d"
+byte_size = 3358
+path = "src/sources/works/gregory-of-nyssa/in-ascensionem-christi/editions/mccambley-lectio-divina/artifacts/692-693-checked-text-3ff2c175/692-693.txt"
+derived_from = "artifact.gregory-of-nyssa.in-ascensionem-christi.mccambley-lectio-divina.complete-delivery-98660576"
+transformation = "Extract the text of pages 3-4 with pdftotext and select the two passages on Psalm 23, one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator. The published wording, straight quotation marks, bracketed citations and the translator's bracketed page references (M. for Migne, J. for Jaeger's edition) are kept; runs of white space and line ends become one space."
+indexable = true
+encoding = "utf-8"

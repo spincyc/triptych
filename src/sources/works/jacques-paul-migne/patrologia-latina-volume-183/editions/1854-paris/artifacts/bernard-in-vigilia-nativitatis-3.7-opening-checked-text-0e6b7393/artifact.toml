@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-3.7-opening-checked-text-0e6b7393"
+edition_id = "edition.jacques-paul-migne.patrologia-latina-volume-183.1854-paris"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces part of one sermon of Bernard of Clairvaux's twelfth-century Latin as printed in the 1854 Paris volume of the Patrologia Latina, which is in the United States public domain by date of publication. It contains no Internet Archive markup, no optical-text bytes and none of the editors' notes."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-23 from the page image ia-leaf-n54 (cols. 97-98), registered in this edition. The tracked optical text ia-djvu-text-44995734 was used only to find the place and, afterwards, to surface slips; where it differs, the page governs."
+retrieved = "2026-12-23"
+sha256 = "0e6b739307909f854847636ae3c8680bff09e4c218bc08b83ef33b8f3e5d4890"
+byte_size = 630
+path = "src/sources/works/jacques-paul-migne/patrologia-latina-volume-183/editions/1854-paris/artifacts/bernard-in-vigilia-nativitatis-3.7-opening-checked-text-0e6b7393/bernard-in-vigilia-nativitatis-3.7-opening.txt"
+derived_from = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-leaf-n54-9be4c4c0"
+transformation = "Read the named columns on the page images, in local crops of the unmodified fetched bytes, and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced work-sermon-and-section locator; preserve the printed wording, spelling (including j and the ae and oe ligatures as printed), capitalization and punctuation; close the printer's spaces before colons, semicolons, question marks and exclamation marks, and join line-end hyphenation; omit section numbers, italics, the inline scriptural references in parentheses, the bold marginal page numbers of the earlier edition, column letters and footnotes."
+indexable = true
+encoding = "utf-8"

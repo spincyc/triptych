@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.basil-of-caesarea.in-sanctam-christi-generationem.1857-migne-pg31.4-checked-text-0a026cd5"
+edition_id = "edition.basil-of-caesarea.in-sanctam-christi-generationem.1857-migne-pg31"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The Paris printing of 1857 is in the United States public domain by date of publication (guidance/missals.md section 5). The file was transcribed from the page images and contains no Internet Archive markup, text-layer bytes or Google matter."
+rights_jurisdiction = "United States"
+provenance = "Triptych manual transcription made on 2026-12-23 from the page images artifact.basil-of-caesarea.in-sanctam-christi-generationem.1857-migne-pg31.ia-leaf-n745-e6cc92b3 (sha256 e6cc92b32a322be3634d31e0814416eb650cf26b54392bfe7f408557c9049b4c, col. 1464) and artifact.basil-of-caesarea.in-sanctam-christi-generationem.1857-migne-pg31.ia-leaf-n746-c488e6e1 (sha256 c488e6e10a238de06c4672d77977d4b87e8954e84c139de2214e01a7d74be5bc, col. 1465). The item's optical text does not carry the Greek legibly and was not used."
+retrieved = "2026-12-23"
+sha256 = "0a026cd5cd2434c822800da4f2dba2ce57684ba450e5f822ca96216b5bd7e0c2"
+byte_size = 3308
+path = "src/sources/works/basil-of-caesarea/in-sanctam-christi-generationem/editions/1857-migne-pg31/artifacts/4-checked-text-0a026cd5/in-sanctam-christi-generationem-4.txt"
+derived_from = "artifact.basil-of-caesarea.in-sanctam-christi-generationem.1857-migne-pg31.ia-leaf-n745-e6cc92b3"
+transformation = "Read the named columns on the page images (local crops of the unmodified fetched bytes, enlarged) and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume column or columns; preserve the printing's wording, spelling, ligatures, capitalization and punctuation; join line-end hyphenation; regularize the spacing between words and before punctuation; write the letter forms of beta alike; omit the section number, the running heads, the column letters and the signs of the notes. The text runs from the foot of column 1464 on the parent leaf to column 1465 on leaf n746."
+indexable = true
+encoding = "utf-8"
