@@ -2151,6 +2151,43 @@ surfaces = []
         self.assertIn("target-recension", decision.note)
 
 
+    def test_a_recension_may_answer_only_for_the_exact_text_it_inherits(self) -> None:
+        body = "Fixture words of the later book."
+        base = {**demo_document({"name": "Collect", "source": "composed", "text": body}),
+                "calendar": "base"}
+        older = {"schema": "triptych-calendar-masses/v1", "calendar": "older",
+                 "edition": "Older Demo", "psalm_numbering": "vulgate",
+                 "text_from": "base", "sections": {}}
+        with tempfile.TemporaryDirectory() as room:
+            sources = Path(room) / "sources"
+            for document in (base, older):
+                folder = sources / "calendars" / document["calendar"]
+                folder.mkdir(parents=True)
+                (folder / "propers.yaml").write_text(
+                    yaml.safe_dump(document, sort_keys=False), encoding="utf-8")
+            inventories = sources / "inventories"
+            inventories.mkdir()
+
+            def problems(proper: str, *fields: str) -> str:
+                (inventories / f"older{SIDECAR_SUFFIX}").write_text(
+                    toml_ledger("\n".join(fields))
+                    .replace('calendar = "demo"', 'calendar = "older"')
+                    .replace('proper = "Collect"', f'proper = "{proper}"'), encoding="utf-8")
+                return "\n".join(sidecar_problems(
+                    [sources / "calendars/older/propers.yaml"],
+                    inventory_root=inventories, required=True))
+
+            exact = f'text_sha256 = "{text_sha256(body)}"'
+            accepted = problems("Collect", exact)
+            self.assertNotIn("orphan entry", accepted)
+            self.assertNotIn("stale text hash", accepted)
+            self.assertIn("stale text hash for inherited", problems(
+                "Collect", f'text_sha256 = "{text_sha256("Other fixture words.")}"'))
+            self.assertIn("stale text hash for inherited", problems(
+                "Collect", exact, 'body_status = "removed"'))
+            self.assertIn("orphan entry", problems("Secret", exact))
+
+
 class ProjectionTests(unittest.TestCase):
     def setUp(self) -> None:
         self.room = tempfile.TemporaryDirectory()

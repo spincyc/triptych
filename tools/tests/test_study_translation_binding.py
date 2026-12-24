@@ -247,6 +247,25 @@ class StudyTranslationBindingTests(unittest.TestCase):
         self.assertEqual(len(stale), 1)
         self.assertIn("effective Proper body", stale[0])
 
+    def test_an_older_book_may_answer_only_where_the_inherited_study_does_not_fit(self):
+        identity = ("day", "main", "Collect", "all", 2)
+
+        def other_latin(entry):
+            return self.tool.inherited_study_is_for_other_latin(
+                entry, identity, self.document, Path("fixture.toml"))
+
+        self.assertFalse(other_latin(self.entry))
+        source = self.document["sections"]["seasonal"]["masses"][0]["propers"][1]
+        source["text"] = self.text.replace("Per Dominum", "Qui vivis")
+        self.assertTrue(other_latin(self.entry))
+        # A translation from a printed book has no bound Latin: always a duplicate.
+        printed = {key: value for key, value in self.entry.items()
+                   if key not in self.tool.STUDY_TRANSLATION_SOURCE_FIELDS}
+        self.assertFalse(other_latin(printed))
+        # Without a Latin text there is nothing to show that the words differ.
+        del source["text"]
+        self.assertFalse(other_latin(self.entry))
+
     def test_project_study_label_is_carried_without_a_false_human_source_id(self):
         source = self.document["sections"]["seasonal"]["masses"][0]["propers"][1]
         overlay = {("day", "main", "Collect", "all", 2): self.entry}
