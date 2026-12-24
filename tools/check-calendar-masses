@@ -2870,11 +2870,6 @@ def check_file(path: Path, problems: list[str]) -> dict[str, int]:
         )
     if ATTESTED_APPOINTMENTS in document:
         check_attested_appointments(path, document, problems)
-    if PROPER_APPOINTMENT_FACTS in document:
-        try:
-            validate_proper_appointment_facts(document[PROPER_APPOINTMENT_FACTS], str(document.get("calendar") or ""), document=document)
-        except ValueError as error:
-            problems.append(f"{path}: {error}")
     sections = document.get("sections")
     if not isinstance(sections, dict) or not sections:
         problems.append(f"{path}: sections must be a nonempty mapping")
@@ -2951,6 +2946,12 @@ def check_file(path: Path, problems: list[str]) -> dict[str, int]:
         for j, reading in enumerate((passion.get("propers") or []) if isinstance(passion, dict) else []):
             check_proper(f"{path}/replaced_passions[{i}].propers[{j}]", reading, problems, calendar=calendar)
     effective_masses = mass_index(effective)
+    if PROPER_APPOINTMENT_FACTS in document:
+        try:
+            # A fact may name a Mass the calendar inherits.
+            validate_proper_appointment_facts(document[PROPER_APPOINTMENT_FACTS], calendar, masses=effective_masses)
+        except ValueError as error:
+            problems.append(f"{path}: {error}")
     try:
         preceding_services(effective_masses, calendar)
     except ValueError as error:

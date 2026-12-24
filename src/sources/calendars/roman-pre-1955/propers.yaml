@@ -1499,6 +1499,17 @@ replaced_chant_groups:
 # This warning is public data, not renderer-owned copy. Consumers must preserve
 # it beside the coverage record so a projected 1962 formulary cannot be
 # described as a complete transcription of the target recension.
+proper_order_exceptions:
+- mass: good-friday
+  form: ''
+  reason: the first Lesson has its Tract before the Collect and the second Lesson
+    follows both, so the Collect stands behind a chant the Ordinary seats later.
+    That is the book's own arrangement of the Mass of the Presanctified.
+- mass: easter-vigil
+  form: ''
+  reason: the twelve Prophecies, with their Tracts and prayers, come before the
+    litany and the Mass, so the Collect stands behind chants the Ordinary seats
+    later. That is the book's own arrangement.
 advisory: >-
   Partial projection of the 1920 typical edition, in the form printed about 1954.
   Most of its Latin prayers and chants are separately attested, text by text, in
@@ -4143,8 +4154,8 @@ sections:
         verses:
         - book: Psalms
           ranges:
-          - begin: {chapter: 21, verse: 1}
-            end: {chapter: 21, verse: 32}
+          - begin: {chapter: 21}
+            end: {chapter: 21}
           ref: Psalm 21
         notes: >-
           Bonn conformed missal, PDF 310. The whole psalm Deus, Deus meus, respice in me
