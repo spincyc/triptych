@@ -227,6 +227,15 @@
     return !!found && found.kind === 'not-applicable';
   }
 
+  /**
+   * Whether a language is left out here without a word. The Missal prints no
+   * Latin for what a hand missal adds, and "About this Order of Mass" says so
+   * once, with the number of such parts.
+   */
+  function saidInPreamble(element, file, lang) {
+    return lang === 'la' && !state.why && missalPrintsNothing(element, file) && element.absent.latin !== 'not-a-text';
+  }
+
   function hasNoOrdinaryWords(element, file, lang) {
     // Only the explicit structural absence and its matching coverage may
     // silence a warning. Missing or contradictory metadata remains visible.
@@ -416,7 +425,8 @@
     const showLatin = !options && requested?.lang === 'es' && translations.some(row => row.lang === 'la') &&
       !translations.some(row => row.lang === 'es') && !hasNoOrdinaryWords(element, file, 'es');
     if (!options && (state.textDisplay === 'latin-and-selected' || showLatin) && requested && requested.lang !== 'la' &&
-        !['la', requested.lang].every((lang) => hasNoOrdinaryWords(element, file, lang))) {
+        !['la', requested.lang].every((lang) => hasNoOrdinaryWords(element, file, lang)) &&
+        !(saidInPreamble(element, file, 'la') && translations.some((row) => row.lang === requested.lang))) {
       return renderPairedElement(element, file, requested, context);
     }
     const section = T.el('section', (options ? 'text-side-body is-' : 'proper ordinary-element is-') + element.kind);
@@ -557,6 +567,10 @@
       if (!options && language && one.lang !== language.lang &&
           state.textDisplay !== 'latin-and-selected' &&
           !hasNoOrdinaryWords(element, file, language.lang)) continue;
+      if (saidInPreamble(element, file, one.lang)) {
+        if (anywhere && !held) section.hidden = true;
+        continue;
+      }
       const absenceKey = (element.absent || {})[one.absent];
       const foundAbsence = absenceKey && (file.absences || []).find((row) => row.key === absenceKey);
       const notice = ordinaryAbsence(file, one.lang, absenceKey);
