@@ -91116,3 +91116,896 @@ sections:
           notes: 'Holy women, formulary 2, Prayer after Communion, option 1; Missale Romanum (2002), digital PDF artifact
             p. 593. Biblia Clerus: https://www.clerus.org/bibliaclerusonline/en/glv.htm#a03. Correspondence with the 2008
             reprint remains unverified.'
+  votive:
+    kind: votive
+    label: Missae votivae
+    reader_notes:
+    - words: The priest may choose one of these Masses on a weekday in Ordinary Time, even when an optional memorial falls on that day. On other days the rules are stricter.
+      locus: General Instruction of the Roman Missal, 374 to 376
+    masses:
+    - key: votive-most-holy-trinity
+      name: Votive Mass of the Most Holy Trinity
+      registry: pc-V-01
+      notes: >-
+        Missale Romanum (2002), votive Mass 1, digital PDF pp. 724-726: its antiphons and prayers are those of the
+        solemnity, pp. 296-299, compared word for word. The Ordo lectionum Missae 1981, n. 968, artifact p. 481,
+        takes the readings from the solemnity, nn. 164-166, which are its three yearly sets. The page image was read.
+      propers:
+      - name: Entrance Antiphon
+        takes_from: {mass: most-holy-trinity, citation: 'Missale Romanum 2002, votive Mass 1'}
+      - name: Collect
+        takes_from: {mass: most-holy-trinity, citation: 'Missale Romanum 2002, votive Mass 1'}
+      - name: First Reading
+        takes_from: {mass: most-holy-trinity, citation: 'OLM 1981 n. 968: nn. 164-166'}
+      - name: Responsorial Psalm
+        takes_from: {mass: most-holy-trinity, citation: 'OLM 1981 n. 968: nn. 164-166'}
+      - name: Second Reading
+        takes_from: {mass: most-holy-trinity, citation: 'OLM 1981 n. 968: nn. 164-166'}
+      - name: Gospel Acclamation
+        takes_from: {mass: most-holy-trinity, citation: 'OLM 1981 n. 968: nn. 164-166'}
+      - name: Gospel
+        takes_from: {mass: most-holy-trinity, citation: 'OLM 1981 n. 968: nn. 164-166'}
+      - name: Prayer over the Offerings
+        takes_from: {mass: most-holy-trinity, citation: 'Missale Romanum 2002, votive Mass 1'}
+      - name: Communion Antiphon
+        takes_from: {mass: most-holy-trinity, citation: 'Missale Romanum 2002, votive Mass 1'}
+      - name: Prayer after Communion
+        takes_from: {mass: most-holy-trinity, citation: 'Missale Romanum 2002, votive Mass 1'}
+    - key: votive-holy-spirit
+      name: Votive Mass of the Holy Spirit
+      registry: pc-V-09
+      reader_notes:
+      - words: These are the readings of Pentecost Sunday. The Lectionary also allows those of the evening before and those for Confirmation.
+        locus: "Ordo Lectionum Missae (1981), 1001"
+      notes: >-
+        Missale Romanum (2002), votive Mass 9, digital PDF pp. 733-736, prints three sets of antiphons and prayers,
+        A, B and C. The Ordo lectionum Missae 1981, n. 1001, artifact p. 491, takes the readings from Pentecost,
+        nn. 62-63, or from the list for Confirmation, nn. 764-768. Only those of the Mass during the Day, n. 63, are
+        given here. The page image was read.
+      forms:
+      - id: a
+        name: Prayers A
+        propers:
+        - name: Entrance Antiphon
+          source: scripture
+          verses:
+          - book: Romans
+            ranges:
+            - begin: {chapter: 5, verse: 5}
+              end: {chapter: 5, verse: 5}
+            ref: Romans 5:5
+          notes: Missale Romanum (2002), digital PDF p. 733. The citation was read there; the Latin of the antiphon is not carried.
+        - name: Collect
+          source: composed
+          text_status:
+            state: unavailable
+            scope: proper-body
+            body_status: held-unpublished
+            reasons:
+            - kind: rights-withheld
+              source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gl1-c489bc3d
+          notes: Missale Romanum (2002), digital PDF p. 733. Correspondence with the 2008 reprint remains unverified.
+        - name: First Reading
+          takes_from: {mass: pentecost, form: Mass during the Day, citation: 'OLM 1981 n. 1001: n. 63'}
+        - name: Responsorial Psalm
+          takes_from: {mass: pentecost, form: Mass during the Day, citation: 'OLM 1981 n. 1001: n. 63'}
+        - name: Second Reading
+          takes_from: {mass: pentecost, form: Mass during the Day, citation: 'OLM 1981 n. 1001: n. 63'}
+        - name: Gospel Acclamation
+          takes_from: {mass: pentecost, form: Mass during the Day, citation: 'OLM 1981 n. 1001: n. 63'}
+        - name: Gospel
+          takes_from: {mass: pentecost, form: Mass during the Day, citation: 'OLM 1981 n. 1001: n. 63'}
+        - name: Prayer over the Offerings
+          source: composed
+          text_status:
+            state: unavailable
+            scope: proper-body
+            body_status: held-unpublished
+            reasons:
+            - kind: rights-withheld
+              source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gl1-c489bc3d
+          notes: Missale Romanum (2002), digital PDF p. 733. Correspondence with the 2008 reprint remains unverified.
+        - name: Communion Antiphon
+          source: scripture
+          verses:
+          - book: Psalms
+            ranges:
+            - begin: {chapter: 67, verse: 29}
+              end: {chapter: 67, verse: 30}
+            ref: Psalms 67:29-30
+          psalm_numbering: vulgate
+          notes: Missale Romanum (2002), digital PDF p. 734. The citation was read there; the Latin of the antiphon is not carried.
+        - name: Prayer after Communion
+          source: composed
+          text_status:
+            state: unavailable
+            scope: proper-body
+            body_status: held-unpublished
+            reasons:
+            - kind: rights-withheld
+              source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gl1-c489bc3d
+          notes: Missale Romanum (2002), digital PDF p. 734. Correspondence with the 2008 reprint remains unverified.
+      - id: b
+        name: Prayers B
+        propers:
+        - name: Entrance Antiphon
+          source: scripture
+          verses:
+          - book: John
+            ranges:
+            - begin: {chapter: 14, verse: 26}
+              end: {chapter: 14, verse: 26}
+            ref: John 14:26
+          - book: John
+            ranges:
+            - begin: {chapter: 15, verse: 26}
+              end: {chapter: 15, verse: 26}
+            ref: John 15:26
+          notes: Missale Romanum (2002), digital PDF p. 734. The citation was read there; the Latin of the antiphon is not carried.
+        - name: Collect
+          ordinary_disposition:
+            kind: alternative
+            group: collect
+            option: mentes-nostras-quaesumus-domine
+            basis: The Missal prints a second Collect after the first, under Vel.
+          source: composed
+          text_status:
+            state: unavailable
+            scope: proper-body
+            body_status: held-unpublished
+            reasons:
+            - kind: rights-withheld
+              source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gl1-c489bc3d
+          notes: Missale Romanum (2002), digital PDF p. 734. Correspondence with the 2008 reprint remains unverified.
+        - name: Collect
+          ordinary_disposition:
+            kind: alternative
+            group: collect
+            option: deus-cui-omne-cor-patet
+            basis: The Missal prints a second Collect after the first, under Vel.
+          source: composed
+          text_status:
+            state: unavailable
+            scope: proper-body
+            body_status: held-unpublished
+            reasons:
+            - kind: rights-withheld
+              source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gl1-c489bc3d
+          notes: Missale Romanum (2002), digital PDF p. 734-735. Correspondence with the 2008 reprint remains unverified.
+        - name: First Reading
+          takes_from: {mass: pentecost, form: Mass during the Day, citation: 'OLM 1981 n. 1001: n. 63'}
+        - name: Responsorial Psalm
+          takes_from: {mass: pentecost, form: Mass during the Day, citation: 'OLM 1981 n. 1001: n. 63'}
+        - name: Second Reading
+          takes_from: {mass: pentecost, form: Mass during the Day, citation: 'OLM 1981 n. 1001: n. 63'}
+        - name: Gospel Acclamation
+          takes_from: {mass: pentecost, form: Mass during the Day, citation: 'OLM 1981 n. 1001: n. 63'}
+        - name: Gospel
+          takes_from: {mass: pentecost, form: Mass during the Day, citation: 'OLM 1981 n. 1001: n. 63'}
+        - name: Prayer over the Offerings
+          source: composed
+          text_status:
+            state: unavailable
+            scope: proper-body
+            body_status: held-unpublished
+            reasons:
+            - kind: rights-withheld
+              source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gl1-c489bc3d
+          notes: Missale Romanum (2002), digital PDF p. 735. Correspondence with the 2008 reprint remains unverified.
+        - name: Communion Antiphon
+          source: scripture
+          verses:
+          - book: John
+            ranges:
+            - begin: {chapter: 15, verse: 26}
+              end: {chapter: 15, verse: 26}
+            ref: John 15:26
+          - book: John
+            ranges:
+            - begin: {chapter: 16, verse: 14}
+              end: {chapter: 16, verse: 14}
+            ref: John 16:14
+          notes: Missale Romanum (2002), digital PDF p. 735. The citation was read there; the Latin of the antiphon is not carried.
+        - name: Prayer after Communion
+          source: composed
+          text_status:
+            state: unavailable
+            scope: proper-body
+            body_status: held-unpublished
+            reasons:
+            - kind: rights-withheld
+              source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gl1-c489bc3d
+          notes: Missale Romanum (2002), digital PDF p. 735-736. Correspondence with the 2008 reprint remains unverified.
+      - id: c
+        name: Prayers C
+        propers:
+        - name: Entrance Antiphon
+          source: scripture
+          verses:
+          - book: Luke
+            ranges:
+            - begin: {chapter: 4, verse: 18}
+              end: {chapter: 4, verse: 18}
+            ref: Luke 4:18
+          notes: Missale Romanum (2002), digital PDF p. 736. The citation was read there; the Latin of the antiphon is not carried.
+        - name: Collect
+          ordinary_disposition:
+            kind: alternative
+            group: collect
+            option: deus-qui-universam-ecclesiam
+            basis: The Missal prints a second Collect after the first, under Vel.
+          source: composed
+          text_status:
+            state: unavailable
+            scope: proper-body
+            body_status: held-unpublished
+            reasons:
+            - kind: rights-withheld
+              source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gl1-c489bc3d
+          notes: Missale Romanum (2002), digital PDF p. 736. Correspondence with the 2008 reprint remains unverified.
+        - name: Collect
+          ordinary_disposition:
+            kind: alternative
+            group: collect
+            option: deus-cuius-spiritu-regimur
+            basis: The Missal prints a second Collect after the first, under Vel.
+          source: composed
+          text_status:
+            state: unavailable
+            scope: proper-body
+            body_status: held-unpublished
+            reasons:
+            - kind: rights-withheld
+              source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gl1-c489bc3d
+          notes: Missale Romanum (2002), digital PDF p. 736. Correspondence with the 2008 reprint remains unverified.
+        - name: First Reading
+          takes_from: {mass: pentecost, form: Mass during the Day, citation: 'OLM 1981 n. 1001: n. 63'}
+        - name: Responsorial Psalm
+          takes_from: {mass: pentecost, form: Mass during the Day, citation: 'OLM 1981 n. 1001: n. 63'}
+        - name: Second Reading
+          takes_from: {mass: pentecost, form: Mass during the Day, citation: 'OLM 1981 n. 1001: n. 63'}
+        - name: Gospel Acclamation
+          takes_from: {mass: pentecost, form: Mass during the Day, citation: 'OLM 1981 n. 1001: n. 63'}
+        - name: Gospel
+          takes_from: {mass: pentecost, form: Mass during the Day, citation: 'OLM 1981 n. 1001: n. 63'}
+        - name: Prayer over the Offerings
+          source: composed
+          text_status:
+            state: unavailable
+            scope: proper-body
+            body_status: held-unpublished
+            reasons:
+            - kind: rights-withheld
+              source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gl1-c489bc3d
+          notes: Missale Romanum (2002), digital PDF p. 736. Correspondence with the 2008 reprint remains unverified.
+        - name: Communion Antiphon
+          source: scripture
+          verses:
+          - book: Psalms
+            ranges:
+            - begin: {chapter: 103, verse: 30}
+              end: {chapter: 103, verse: 30}
+            ref: Psalms 103:30
+          psalm_numbering: vulgate
+          notes: Missale Romanum (2002), digital PDF p. 736. The citation was read there; the Latin of the antiphon is not carried.
+        - name: Prayer after Communion
+          source: composed
+          text_status:
+            state: unavailable
+            scope: proper-body
+            body_status: held-unpublished
+            reasons:
+            - kind: rights-withheld
+              source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gl1-c489bc3d
+          notes: Missale Romanum (2002), digital PDF p. 736. Correspondence with the 2008 reprint remains unverified.
+    - key: votive-holy-angels
+      name: Votive Mass of the Holy Angels
+      registry: pc-V-11
+      notes: >-
+        Missale Romanum (2002), votive Mass 11, digital PDF pp. 740-741; the Collect is word for word that of
+        29 September, p. 500. The Ordo lectionum Missae 1981, n. 1003, artifact p. 492, takes the readings from the
+        Archangels, n. 647, or from the Guardian Angels, n. 650; each set is a form here. The page image was read. The
+        Missal also allows the Mass of the Guardian Angels, as on 2 October, as a votive Mass.
+      forms:
+      - id: archangels
+        name: Readings of the Archangels
+        propers:
+        - name: Entrance Antiphon
+          source: scripture
+          verses:
+          - book: Psalms
+            ranges:
+            - begin: {chapter: 102, verse: 20}
+              end: {chapter: 102, verse: 20}
+            ref: Psalms 102:20
+          psalm_numbering: vulgate
+          notes: Missale Romanum (2002), digital PDF p. 740. The citation was read there; the Latin of the antiphon is not carried.
+        - name: Collect
+          takes_from: {mass: saints-michael-gabriel-raphael-archangels, citation: 'Missale Romanum 2002, votive Mass 11, the same Collect as on 29 September'}
+        - name: First Reading
+          ordinary_disposition:
+            kind: alternative
+            group: first-reading
+            option: daniel-7
+            basis: The Ordo prints the second reading under Vel.
+          takes_from: {mass: saints-michael-gabriel-raphael-archangels, citation: 'OLM 1981 n. 1003: n. 647'}
+        - name: First Reading (alternative)
+          ordinary_disposition:
+            kind: alternative
+            group: first-reading
+            option: revelation-12
+            basis: The Ordo prints the second reading under Vel.
+          takes_from: {mass: saints-michael-gabriel-raphael-archangels, citation: 'OLM 1981 n. 1003: n. 647'}
+        - name: Responsorial Psalm
+          takes_from: {mass: saints-michael-gabriel-raphael-archangels, citation: 'OLM 1981 n. 1003: n. 647'}
+        - name: Gospel Acclamation
+          takes_from: {mass: saints-michael-gabriel-raphael-archangels, citation: 'OLM 1981 n. 1003: n. 647'}
+        - name: Gospel
+          takes_from: {mass: saints-michael-gabriel-raphael-archangels, citation: 'OLM 1981 n. 1003: n. 647'}
+        - name: Prayer over the Offerings
+          source: composed
+          text_status:
+            state: unavailable
+            scope: proper-body
+            body_status: held-unpublished
+            reasons:
+            - kind: rights-withheld
+              source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gl1-c489bc3d
+          notes: Missale Romanum (2002), digital PDF p. 740-741. Correspondence with the 2008 reprint remains unverified.
+        - name: Communion Antiphon
+          source: scripture
+          verses:
+          - book: Psalms
+            ranges:
+            - begin: {chapter: 137, verse: 1}
+              end: {chapter: 137, verse: 1}
+            ref: Psalms 137:1
+          psalm_numbering: vulgate
+          notes: Missale Romanum (2002), digital PDF p. 741. The citation was read there; the Latin of the antiphon is not carried.
+        - name: Prayer after Communion
+          source: composed
+          text_status:
+            state: unavailable
+            scope: proper-body
+            body_status: held-unpublished
+            reasons:
+            - kind: rights-withheld
+              source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gl1-c489bc3d
+          notes: Missale Romanum (2002), digital PDF p. 741. Correspondence with the 2008 reprint remains unverified.
+      - id: guardian-angels
+        name: Readings of the Guardian Angels
+        propers:
+        - name: Entrance Antiphon
+          source: scripture
+          verses:
+          - book: Psalms
+            ranges:
+            - begin: {chapter: 102, verse: 20}
+              end: {chapter: 102, verse: 20}
+            ref: Psalms 102:20
+          psalm_numbering: vulgate
+          notes: Missale Romanum (2002), digital PDF p. 740. The citation was read there; the Latin of the antiphon is not carried.
+        - name: Collect
+          takes_from: {mass: saints-michael-gabriel-raphael-archangels, citation: 'Missale Romanum 2002, votive Mass 11, the same Collect as on 29 September'}
+        - name: First Reading
+          takes_from: {mass: holy-guardian-angels, citation: 'OLM 1981 n. 1003: n. 650'}
+        - name: Responsorial Psalm
+          takes_from: {mass: holy-guardian-angels, citation: 'OLM 1981 n. 1003: n. 650'}
+        - name: Gospel Acclamation
+          takes_from: {mass: holy-guardian-angels, citation: 'OLM 1981 n. 1003: n. 650'}
+        - name: Gospel
+          takes_from: {mass: holy-guardian-angels, citation: 'OLM 1981 n. 1003: n. 650'}
+        - name: Prayer over the Offerings
+          source: composed
+          text_status:
+            state: unavailable
+            scope: proper-body
+            body_status: held-unpublished
+            reasons:
+            - kind: rights-withheld
+              source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gl1-c489bc3d
+          notes: Missale Romanum (2002), digital PDF p. 740-741. Correspondence with the 2008 reprint remains unverified.
+        - name: Communion Antiphon
+          source: scripture
+          verses:
+          - book: Psalms
+            ranges:
+            - begin: {chapter: 137, verse: 1}
+              end: {chapter: 137, verse: 1}
+            ref: Psalms 137:1
+          psalm_numbering: vulgate
+          notes: Missale Romanum (2002), digital PDF p. 741. The citation was read there; the Latin of the antiphon is not carried.
+        - name: Prayer after Communion
+          source: composed
+          text_status:
+            state: unavailable
+            scope: proper-body
+            body_status: held-unpublished
+            reasons:
+            - kind: rights-withheld
+              source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gl1-c489bc3d
+          notes: Missale Romanum (2002), digital PDF p. 741. Correspondence with the 2008 reprint remains unverified.
+    - key: votive-saint-joseph
+      name: Votive Mass of Saint Joseph
+      registry: pc-V-13
+      notes: >-
+        Missale Romanum (2002), votive Mass 13, digital PDF pp. 743-744. The Ordo lectionum Missae 1981, n. 1004,
+        artifact p. 492, takes the readings from 19 March, n. 543, or from 1 May, n. 559; each set is a form here. The
+        page image was read. The Missal also allows the Mass of the solemnity or of Saint Joseph the Worker.
+      forms:
+      - id: march-19
+        name: Readings of 19 March
+        propers:
+        - name: Entrance Antiphon
+          source: scripture
+          verses:
+          - book: Luke
+            ranges:
+            - begin: {chapter: 12, verse: 42}
+              end: {chapter: 12, verse: 42}
+            ref: Luke 12:42
+          notes: Missale Romanum (2002), digital PDF p. 743. The citation was read there; the Latin of the antiphon is not carried.
+        - name: Collect
+          source: composed
+          text_status:
+            state: unavailable
+            scope: proper-body
+            body_status: held-unpublished
+            reasons:
+            - kind: rights-withheld
+              source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gl1-c489bc3d
+          notes: Missale Romanum (2002), digital PDF p. 743. Correspondence with the 2008 reprint remains unverified.
+        - name: First Reading
+          takes_from: {mass: saint-joseph-spouse-blessed-virgin-mary, citation: 'OLM 1981 n. 1004: n. 543'}
+        - name: Responsorial Psalm
+          takes_from: {mass: saint-joseph-spouse-blessed-virgin-mary, citation: 'OLM 1981 n. 1004: n. 543'}
+        - name: Second Reading
+          takes_from: {mass: saint-joseph-spouse-blessed-virgin-mary, citation: 'OLM 1981 n. 1004: n. 543'}
+        - name: Verse Before the Gospel
+          takes_from: {mass: saint-joseph-spouse-blessed-virgin-mary, citation: 'OLM 1981 n. 1004: n. 543'}
+        - name: Gospel
+          ordinary_disposition:
+            kind: alternative
+            group: gospel
+            option: matthew-1
+            basis: The Ordo prints the second Gospel under Vel.
+          takes_from: {mass: saint-joseph-spouse-blessed-virgin-mary, citation: 'OLM 1981 n. 1004: n. 543'}
+        - name: Gospel (alternative)
+          ordinary_disposition:
+            kind: alternative
+            group: gospel
+            option: luke-2
+            basis: The Ordo prints the second Gospel under Vel.
+          takes_from: {mass: saint-joseph-spouse-blessed-virgin-mary, citation: 'OLM 1981 n. 1004: n. 543'}
+        - name: Prayer over the Offerings
+          source: composed
+          text_status:
+            state: unavailable
+            scope: proper-body
+            body_status: held-unpublished
+            reasons:
+            - kind: rights-withheld
+              source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gl1-c489bc3d
+          notes: Missale Romanum (2002), digital PDF p. 743. Correspondence with the 2008 reprint remains unverified.
+        - name: Communion Antiphon
+          source: scripture
+          verses:
+          - book: Matthew
+            ranges:
+            - begin: {chapter: 25, verse: 21}
+              end: {chapter: 25, verse: 21}
+            ref: Matthew 25:21
+          notes: Missale Romanum (2002), digital PDF p. 744. The citation was read there; the Latin of the antiphon is not carried.
+        - name: Prayer after Communion
+          source: composed
+          text_status:
+            state: unavailable
+            scope: proper-body
+            body_status: held-unpublished
+            reasons:
+            - kind: rights-withheld
+              source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gl1-c489bc3d
+          notes: Missale Romanum (2002), digital PDF p. 744. Correspondence with the 2008 reprint remains unverified.
+      - id: may-1
+        name: Readings of 1 May
+        propers:
+        - name: Entrance Antiphon
+          source: scripture
+          verses:
+          - book: Luke
+            ranges:
+            - begin: {chapter: 12, verse: 42}
+              end: {chapter: 12, verse: 42}
+            ref: Luke 12:42
+          notes: Missale Romanum (2002), digital PDF p. 743. The citation was read there; the Latin of the antiphon is not carried.
+        - name: Collect
+          source: composed
+          text_status:
+            state: unavailable
+            scope: proper-body
+            body_status: held-unpublished
+            reasons:
+            - kind: rights-withheld
+              source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gl1-c489bc3d
+          notes: Missale Romanum (2002), digital PDF p. 743. Correspondence with the 2008 reprint remains unverified.
+        - name: First Reading
+          ordinary_disposition:
+            kind: alternative
+            group: first-reading
+            option: genesis-1
+            basis: The Ordo prints the second reading under Vel.
+          takes_from: {mass: saint-joseph-worker, citation: 'OLM 1981 n. 1004: n. 559'}
+        - name: First Reading (alternative)
+          ordinary_disposition:
+            kind: alternative
+            group: first-reading
+            option: colossians-3
+            basis: The Ordo prints the second reading under Vel.
+          takes_from: {mass: saint-joseph-worker, citation: 'OLM 1981 n. 1004: n. 559'}
+        - name: Responsorial Psalm
+          takes_from: {mass: saint-joseph-worker, citation: 'OLM 1981 n. 1004: n. 559'}
+        - name: Gospel Acclamation
+          takes_from: {mass: saint-joseph-worker, citation: 'OLM 1981 n. 1004: n. 559'}
+        - name: Gospel
+          takes_from: {mass: saint-joseph-worker, citation: 'OLM 1981 n. 1004: n. 559'}
+        - name: Prayer over the Offerings
+          source: composed
+          text_status:
+            state: unavailable
+            scope: proper-body
+            body_status: held-unpublished
+            reasons:
+            - kind: rights-withheld
+              source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gl1-c489bc3d
+          notes: Missale Romanum (2002), digital PDF p. 743. Correspondence with the 2008 reprint remains unverified.
+        - name: Communion Antiphon
+          source: scripture
+          verses:
+          - book: Matthew
+            ranges:
+            - begin: {chapter: 25, verse: 21}
+              end: {chapter: 25, verse: 21}
+            ref: Matthew 25:21
+          notes: Missale Romanum (2002), digital PDF p. 744. The citation was read there; the Latin of the antiphon is not carried.
+        - name: Prayer after Communion
+          source: composed
+          text_status:
+            state: unavailable
+            scope: proper-body
+            body_status: held-unpublished
+            reasons:
+            - kind: rights-withheld
+              source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gl1-c489bc3d
+          notes: Missale Romanum (2002), digital PDF p. 744. Correspondence with the 2008 reprint remains unverified.
+    - key: votive-all-apostles
+      name: Votive Mass of All the Holy Apostles
+      registry: pc-V-14
+      notes: >-
+        Missale Romanum (2002), votive Mass 14, digital PDF pp. 744-745. The Ordo lectionum Missae 1981, n. 1005,
+        artifact p. 492, takes the readings from Saints Simon and Jude, n. 666. The page image was read.
+      propers:
+      - name: Entrance Antiphon
+        source: scripture
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 15, verse: 16}
+            end: {chapter: 15, verse: 16}
+          ref: John 15:16
+        notes: Missale Romanum (2002), digital PDF p. 744. The citation was read there; the Latin of the antiphon is not carried.
+      - name: Collect
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gl1-c489bc3d
+        notes: Missale Romanum (2002), digital PDF p. 744-745. Correspondence with the 2008 reprint remains unverified.
+      - name: First Reading
+        takes_from: {mass: saints-simon-jude-apostles, citation: 'OLM 1981 n. 1005: n. 666'}
+      - name: Responsorial Psalm
+        takes_from: {mass: saints-simon-jude-apostles, citation: 'OLM 1981 n. 1005: n. 666'}
+      - name: Gospel Acclamation
+        takes_from: {mass: saints-simon-jude-apostles, citation: 'OLM 1981 n. 1005: n. 666'}
+      - name: Gospel
+        takes_from: {mass: saints-simon-jude-apostles, citation: 'OLM 1981 n. 1005: n. 666'}
+      - name: Prayer over the Offerings
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gl1-c489bc3d
+        notes: Missale Romanum (2002), digital PDF p. 745. Correspondence with the 2008 reprint remains unverified.
+      - name: Communion Antiphon
+        source: scripture
+        verses:
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 19, verse: 28}
+            end: {chapter: 19, verse: 28}
+          ref: Matthew 19:28
+        notes: Missale Romanum (2002), digital PDF p. 745. The citation was read there; the Latin of the antiphon is not carried.
+      - name: Prayer after Communion
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gl1-c489bc3d
+        notes: Missale Romanum (2002), digital PDF p. 745. Correspondence with the 2008 reprint remains unverified.
+    - key: votive-saints-peter-paul
+      name: Votive Mass of Saints Peter and Paul, Apostles
+      registry: pc-V-15
+      notes: >-
+        Missale Romanum (2002), votive Mass 15, digital PDF pp. 745-746. The Ordo lectionum Missae 1981, n. 1006,
+        artifact p. 492, takes the readings from the Dedication of their Basilicas, n. 679. The page image was read.
+      propers:
+      - name: Entrance Antiphon
+        takes_from: {mass: saints-peter-paul-apostles, form: Vigil Mass, citation: 'Missale Romanum 2002, votive Mass 15, the same antiphon as at the Vigil Mass of 29 June'}
+      - name: Collect
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944
+        notes: Missale Romanum (2002), digital PDF p. 745. Correspondence with the 2008 reprint remains unverified.
+      - name: First Reading
+        takes_from: {mass: dedication-basilicas-saints-peter-paul-apostles, citation: 'OLM 1981 n. 1006: n. 679'}
+      - name: Responsorial Psalm
+        takes_from: {mass: dedication-basilicas-saints-peter-paul-apostles, citation: 'OLM 1981 n. 1006: n. 679'}
+      - name: Gospel Acclamation
+        takes_from: {mass: dedication-basilicas-saints-peter-paul-apostles, citation: 'OLM 1981 n. 1006: n. 679'}
+      - name: Gospel
+        takes_from: {mass: dedication-basilicas-saints-peter-paul-apostles, citation: 'OLM 1981 n. 1006: n. 679'}
+      - name: Prayer over the Offerings
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944
+        notes: Missale Romanum (2002), digital PDF p. 745. Correspondence with the 2008 reprint remains unverified.
+      - name: Communion Antiphon
+        source: scripture
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 21, verse: 15}
+            end: {chapter: 21, verse: 15}
+          - begin: {chapter: 21, verse: 17}
+            end: {chapter: 21, verse: 17}
+          ref: John 21:15, 17
+        notes: Missale Romanum (2002), digital PDF p. 746. The citation was read there; the Latin of the antiphon is not carried.
+      - name: Prayer after Communion
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944
+        notes: Missale Romanum (2002), digital PDF p. 746. Correspondence with the 2008 reprint remains unverified.
+    - key: votive-saint-peter
+      name: Votive Mass of Saint Peter the Apostle
+      registry: pc-V-16
+      notes: >-
+        Missale Romanum (2002), votive Mass 16, digital PDF pp. 746-747. The Ordo lectionum Missae 1981, n. 1007,
+        artifact p. 492, takes the readings from the Chair of Saint Peter, n. 535. The page image was read.
+      propers:
+      - name: Entrance Antiphon
+        source: scripture
+        verses:
+        - book: Luke
+          ranges:
+          - begin: {chapter: 22, verse: 32}
+            end: {chapter: 22, verse: 32}
+          ref: Luke 22:32
+        notes: Missale Romanum (2002), digital PDF p. 746. The citation was read there; the Latin of the antiphon is not carried.
+      - name: Collect
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944
+        notes: Missale Romanum (2002), digital PDF p. 746-747. Correspondence with the 2008 reprint remains unverified.
+      - name: First Reading
+        takes_from: {mass: chair-saint-peter-apostle, citation: 'OLM 1981 n. 1007: n. 535'}
+      - name: Responsorial Psalm
+        takes_from: {mass: chair-saint-peter-apostle, citation: 'OLM 1981 n. 1007: n. 535'}
+      - name: Gospel Acclamation
+        takes_from: {mass: chair-saint-peter-apostle, citation: 'OLM 1981 n. 1007: n. 535'}
+      - name: Gospel
+        takes_from: {mass: chair-saint-peter-apostle, citation: 'OLM 1981 n. 1007: n. 535'}
+      - name: Prayer over the Offerings
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944
+        notes: Missale Romanum (2002), digital PDF p. 747. Correspondence with the 2008 reprint remains unverified.
+      - name: Communion Antiphon
+        source: scripture
+        verses:
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 16, verse: 16}
+            end: {chapter: 16, verse: 16}
+          - begin: {chapter: 16, verse: 18}
+            end: {chapter: 16, verse: 18}
+          ref: Matthew 16:16, 18
+        notes: Missale Romanum (2002), digital PDF p. 747. The citation was read there; the Latin of the antiphon is not carried.
+      - name: Prayer after Communion
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944
+        notes: Missale Romanum (2002), digital PDF p. 747. Correspondence with the 2008 reprint remains unverified.
+    - key: votive-saint-paul
+      name: Votive Mass of Saint Paul the Apostle
+      registry: pc-V-17
+      notes: >-
+        Missale Romanum (2002), votive Mass 17, digital PDF pp. 747-748. The Ordo lectionum Missae 1981, n. 1008,
+        artifact p. 492, takes the readings from the Conversion of Saint Paul, n. 519. The page image was read.
+      propers:
+      - name: Entrance Antiphon
+        source: scripture
+        verses:
+        - book: 2 Timothy
+          ranges:
+          - begin: {chapter: 1, verse: 12}
+            end: {chapter: 1, verse: 12}
+          ref: 2 Timothy 1:12
+        - book: 2 Timothy
+          ranges:
+          - begin: {chapter: 4, verse: 8}
+            end: {chapter: 4, verse: 8}
+          ref: 2 Timothy 4:8
+        notes: Missale Romanum (2002), digital PDF p. 747. The citation was read there; the Latin of the antiphon is not carried.
+      - name: Collect
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944
+        notes: Missale Romanum (2002), digital PDF p. 747. Correspondence with the 2008 reprint remains unverified.
+      - name: First Reading
+        ordinary_disposition:
+          kind: alternative
+          group: first-reading
+          option: acts-22
+          basis: The Ordo prints the second reading under Vel.
+        takes_from: {mass: conversion-saint-paul-apostle, citation: 'OLM 1981 n. 1008: n. 519'}
+      - name: First Reading (alternative)
+        ordinary_disposition:
+          kind: alternative
+          group: first-reading
+          option: acts-9
+          basis: The Ordo prints the second reading under Vel.
+        takes_from: {mass: conversion-saint-paul-apostle, citation: 'OLM 1981 n. 1008: n. 519'}
+      - name: Responsorial Psalm
+        takes_from: {mass: conversion-saint-paul-apostle, citation: 'OLM 1981 n. 1008: n. 519'}
+      - name: Gospel Acclamation
+        takes_from: {mass: conversion-saint-paul-apostle, citation: 'OLM 1981 n. 1008: n. 519'}
+      - name: Gospel
+        takes_from: {mass: conversion-saint-paul-apostle, citation: 'OLM 1981 n. 1008: n. 519'}
+      - name: Prayer over the Offerings
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944
+        notes: Missale Romanum (2002), digital PDF p. 747. Correspondence with the 2008 reprint remains unverified.
+      - name: Communion Antiphon
+        source: scripture
+        verses:
+        - book: Galatians
+          ranges:
+          - begin: {chapter: 2, verse: 20}
+            end: {chapter: 2, verse: 20}
+          ref: Galatians 2:20
+        notes: Missale Romanum (2002), digital PDF p. 748. The citation was read there; the Latin of the antiphon is not carried.
+      - name: Prayer after Communion
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944
+        notes: Missale Romanum (2002), digital PDF p. 748. Correspondence with the 2008 reprint remains unverified.
+    - key: votive-all-saints
+      name: Votive Mass of All Saints
+      registry: pc-V-19
+      notes: >-
+        Missale Romanum (2002), votive Mass 19, digital PDF pp. 749. The Ordo lectionum Missae 1981, n. 1010,
+        artifact p. 492, takes the readings from the solemnity, n. 667. The page image was read.
+      propers:
+      - name: Entrance Antiphon
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944
+        notes: Missale Romanum (2002), digital PDF p. 749. Correspondence with the 2008 reprint remains unverified.
+      - name: Collect
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944
+        notes: Missale Romanum (2002), digital PDF p. 749. Correspondence with the 2008 reprint remains unverified.
+      - name: First Reading
+        takes_from: {mass: all-saints, citation: 'OLM 1981 n. 1010: n. 667'}
+      - name: Responsorial Psalm
+        takes_from: {mass: all-saints, citation: 'OLM 1981 n. 1010: n. 667'}
+      - name: Second Reading
+        takes_from: {mass: all-saints, citation: 'OLM 1981 n. 1010: n. 667'}
+      - name: Gospel Acclamation
+        takes_from: {mass: all-saints, citation: 'OLM 1981 n. 1010: n. 667'}
+      - name: Gospel
+        takes_from: {mass: all-saints, citation: 'OLM 1981 n. 1010: n. 667'}
+      - name: Prayer over the Offerings
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944
+        notes: Missale Romanum (2002), digital PDF p. 749. Correspondence with the 2008 reprint remains unverified.
+      - name: Communion Antiphon
+        source: scripture
+        verses:
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 5, verse: 8}
+            end: {chapter: 5, verse: 10}
+          ref: Matthew 5:8-10
+        notes: Missale Romanum (2002), digital PDF p. 749. The citation was read there; the Latin of the antiphon is not carried.
+      - name: Prayer after Communion
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944
+        notes: Missale Romanum (2002), digital PDF p. 749. Correspondence with the 2008 reprint remains unverified.
