@@ -163,27 +163,7 @@ basis = "calendar-departure"
 record = "entry"
 mass = "good-friday"
 form_id = "main"
-proper = "Collect"
-cycle = "all"
-occurrence = 1
-reason = "recension-replaced"
-basis = "calendar-departure"
-
-[[inherited_inapplicable]]
-record = "entry"
-mass = "good-friday"
-form_id = "main"
 proper = "Improperia"
-cycle = "all"
-occurrence = 1
-reason = "recension-replaced"
-basis = "calendar-departure"
-
-[[inherited_inapplicable]]
-record = "entry"
-mass = "good-friday"
-form_id = "main"
-proper = "Showing of the Cross"
 cycle = "all"
 occurrence = 1
 reason = "recension-replaced"
@@ -814,16 +794,6 @@ record = "entry"
 mass = "mass-of-the-lords-supper"
 form_id = "main"
 proper = "Communion"
-cycle = "all"
-occurrence = 1
-reason = "recension-replaced"
-basis = "calendar-departure"
-
-[[inherited_inapplicable]]
-record = "entry"
-mass = "good-friday"
-form_id = "main"
-proper = "Tract"
 cycle = "all"
 occurrence = 1
 reason = "recension-replaced"
@@ -2125,6 +2095,594 @@ lang = "en"
 rights = "public-domain"
 source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
 text = "O God, my God, look upon me: why hast Thou forsaken me? V. Far from my salvation are the words of my sins. V. O my God, I shall cry by day, and Thou wilt not hear: and by night, and it shall not be reputed as folly in me. V. But Thou dwellest in the holy place, the praise of Israel. V. In Thee have our fathers hoped: they have hoped, and Thou hast delivered them. V. They cried to Thee, and they were saved: they trusted in Thee, and were not confounded. V. But I am a worm and no man: the reproach of men, and the outcast of the people. V. All they that saw Me have laughed Me to scorn: they have spoken with the lips, and wagged the head. V. He hoped in the Lord, let Him deliver Him: let Him save Him, seeing He delighteth in Him. V. But they have looked and stared upon Me: they parted My garments amongst them, and upon my vesture they cast lots. V. Deliver me from the lion's mouth: and my lowness from the horns of the unicorns. V. Ye that fear the Lord, praise Him: all ye the seed of Jacob, glorify Him. V. There shall be declared to the Lord a generation to come: and the heavens shall show forth His justice. V. To a people that shall be born, which the Lord hath made."
+
+[[entries]]
+mass = "good-friday"
+form_id = "main"
+proper = "Solemn Prayer for the Jews"
+cycle = "all"
+occurrence = 1
+witness = "lasance-1945-printing-1946"
+printed_page = "484"
+ia_leaf = 493
+ia_leaf_range = [493, 493]
+artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ia-google-facsimile-pdf-4573991d"
+passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.pre-1955-good-friday-en-pdf-494-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 484, PDF p. 494) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.pre-1955-good-friday-en"
+publication_artifact_sha256 = "f9f6a5aa5ead71d6a38bb59fbb745e14e346a392a4be16076f2284c5457111eb"
+publication_passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.pre-1955-good-friday-en-good-friday--main--solemn-prayer-for-the-jews--1-publish"
+witness_note = "The facing Latin leaves out “et” before “ipsi agnoscant”; the English “they, too” has it. Lasance renders “perfidis” by “unfaithful”, its sense in this prayer."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
+text = "Let us pray, also, for the unfaithful Jews, that our Lord and God may take away the veil from their hearts, so that they, too, may acknowledge Jesus Christ our Lord.\n\nAlmighty, eternal God, Who repellest not even Jewish faithlessness from Thy mercy, harken to our prayers which we make in behalf of the blindness of that people, that, recognizing the light of Thy truth, which is Christ, they may be delivered from their darkness. Through the same. R. Amen."
+text_structure = {text_sha256 = "a99d95bd57173ccae2d9c2e9287e9e65c109846d590eb973aa1a4f4f23701c34", checked = "Lasance 1946, printed p. 484, PDF p. 494, read on the page image on 2026-12-23; paragraphs and directions as printed.", stanzas = [{offset = 0, opens = "Let us pray,"}, {offset = 167, opens = "Almighty, eternal God,"}]}
+
+[[entries]]
+mass = "good-friday"
+form_id = "main"
+proper = "Tract"
+cycle = "all"
+occurrence = 2
+witness = "lefebvre-1925"
+printed_page = "804"
+ia_leaf = 837
+ia_leaf_range = [837, 837]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-pdf-838-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 804, PDF p. 838) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en"
+publication_artifact_sha256 = "fd4f1afb944a6af241f04f3cbe05b1dc481aed373973196c101172faa06aa9e1"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-good-friday--main--tract--2-publish"
+witness_note = "The facing Latin has the words of the 1922 Tours missal."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "Deliver me, O Lord, from the evil man: rescue me from the unjust man. V. Who have devised iniquities in their hearts: all the day long they designed battles. V. They have sharpened their tongues like a serpent: the venom of asps is under their lips. V. Keep me, O Lord, from the hand of the wicked: and from unjust men deliver me. V. Who have proposed to supplant my steps. The proud have hidden a net for me. V. And they have stretched out cords for a snare for my feet: they have laid for me a stumbling-block by the wayside. V. I said to the Lord: Thou art my God. Hear, O Lord, the voice of my supplication. V. O Lord, Lord, the strength of my salvation: overshadow my head in the day of battle. V. Give me not up from my desire to the wicked: they have plotted against me. Do not Thou forsake me, lest at any time they should triumph. V. The head of them compassing me about: the labour of their lips shall overwhelm them. V. But the just shall give glory to Thy name: and the upright shall dwell with Thy countenance."
+
+[[entries]]
+mass = "good-friday"
+form_id = "main"
+proper = "Solemn Prayer for the Church"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "813"
+ia_leaf = 846
+ia_leaf_range = [846, 846]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-pdf-847-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 813, PDF p. 847) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en"
+publication_artifact_sha256 = "fd4f1afb944a6af241f04f3cbe05b1dc481aed373973196c101172faa06aa9e1"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-good-friday--main--solemn-prayer-for-the-church--1-publish"
+witness_note = "The facing Latin has the words of the 1922 Tours missal."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "Let us pray, dearly beloved, for the holy Church of God: that our God and Lord may be pleased to give it peace, and union, and preserve it throughout the world: subjecting to it principalities and powers: and that He may grant us who live in peace and tranquillity grace to glorify God the Father Almighty.\n\nLet us pray. Deacon: Let us kneel down. Subdeacon: Arise.\n\nAlmighty and eternal God, Who in Christ hast revealed Thy glory to all nations, preserve the works of Thy mercy, that Thy Church, spread over all the world, may persevere with a steadfast faith in the confession of Thy name. Through the same our Lord. R. Amen."
+text_structure = {text_sha256 = "8b606a2d91427d23d4b62a79c6b0656dd882c99bcfd43f1621d1693b6f9e915d", checked = "Lefebvre 1925, printed p. 813, PDF p. 847, read on the page image on 2026-12-23; paragraphs and directions as printed.", stanzas = [{offset = 0, opens = "Let us pray,"}, {offset = 308, opens = "Let us pray."}, {offset = 367, opens = "Almighty and eternal"}], actions = [{kind = "rubric", offset = 321, text = "Deacon:"}, {kind = "rubric", offset = 348, text = "Subdeacon:"}]}
+
+[[entries]]
+mass = "good-friday"
+form_id = "main"
+proper = "Solemn Prayer for the Pope"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "814"
+ia_leaf = 847
+ia_leaf_range = [847, 847]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-pdf-848-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 814, PDF p. 848) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en"
+publication_artifact_sha256 = "fd4f1afb944a6af241f04f3cbe05b1dc481aed373973196c101172faa06aa9e1"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-good-friday--main--solemn-prayer-for-the-pope--1-publish"
+witness_note = "The facing Latin has the words of the 1922 Tours missal."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "Let us pray also for our holy Father Pope N., that our God and Lord, Who elected him to the order of the episcopacy, may preserve him in health and safety for the good of His holy Church, to govern the holy people of God.\n\nLet us pray. Let us kneel down. R. Arise.\n\nO Almighty and eternal God, by Whose judgment all things are established: mercifully regard our prayers, and in Thy goodness preserve the Bishop chosen for us: that the Christian people, who are governed by Thy authority, may increase in the merits of their faith under so great a prelate. Through our Lord. R. Amen."
+text_structure = {text_sha256 = "1b355a88bf02de68cb3362c84b7643534cd54039fd84986e703554a695c4d04f", checked = "Lefebvre 1925, printed p. 814, PDF p. 848, read on the page image on 2026-12-23; paragraphs and directions as printed.", stanzas = [{offset = 0, opens = "Let us pray"}, {offset = 223, opens = "Let us pray."}, {offset = 266, opens = "O Almighty and"}]}
+
+[[entries]]
+mass = "good-friday"
+form_id = "main"
+proper = "Solemn Prayer for the Clergy and People"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "814"
+ia_leaf = 847
+ia_leaf_range = [847, 847]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-pdf-848-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 814, PDF p. 848) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en"
+publication_artifact_sha256 = "fd4f1afb944a6af241f04f3cbe05b1dc481aed373973196c101172faa06aa9e1"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-good-friday--main--solemn-prayer-for-the-clergy-and-people--1-publish"
+witness_note = "The facing Latin has the words of the 1922 Tours missal."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "Let us pray also for all Bishops, Priests, Deacons, Subdeacons, Acolytes, Exorcists, Readers, Porters, Confessors, Virgins, Widows, and for all the holy people of God.\n\nLet us pray. Let us kneel down. R. Arise.\n\nO Almighty and eternal God, by Whose spirit the whole body of the Church is sanctified and governed: hear our supplications for all the orders thereof: that by the assistance of Thy grace all in their different grades may render Thee faithful service. Through our Lord. R. Amen."
+text_structure = {text_sha256 = "5e9b9e7a50c90ede97fdc91a19c213c7462bbce21ec122d6ec31f68b3e1376a3", checked = "Lefebvre 1925, printed p. 814, PDF p. 848, read on the page image on 2026-12-23; paragraphs and directions as printed.", stanzas = [{offset = 0, opens = "Let us pray"}, {offset = 169, opens = "Let us pray."}, {offset = 212, opens = "O Almighty and"}]}
+
+[[entries]]
+mass = "good-friday"
+form_id = "main"
+proper = "Solemn Prayer for the Emperor"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "814-815"
+ia_leaf = 847
+ia_leaf_range = [847, 848]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-pdf-848-849-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 814-815, PDF p. 848-849) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en"
+publication_artifact_sha256 = "fd4f1afb944a6af241f04f3cbe05b1dc481aed373973196c101172faa06aa9e1"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-good-friday--main--solemn-prayer-for-the-emperor--1-publish"
+witness_note = "The page marks this prayer “This Collect is no longer said.”"
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "Let us pray also for our most Christian (if not yet crowned say: Emperor elect) Emperor N., that our God and Lord may, for our perpetual peace, subject all barbarous nations to him.\n\nLet us pray. Let us kneel down. R. Arise.\n\nO Almighty and eternal God, in Whose hands are the powers of all men and the rights of all kingdoms: graciously look down upon the Roman Empire, that the nations that confide in their fierceness may be repressed by the power of Thy right hand. Through our Lord. R. Amen."
+text_structure = {text_sha256 = "3933d058099dee89b0bcfbee482e0ea68b34611cc3b26ef190c6ed2e416795ad", checked = "Lefebvre 1925, printed p. 814-815, PDF p. 848-849, read on the page image on 2026-12-23; paragraphs and directions as printed.", stanzas = [{offset = 0, opens = "Let us pray"}, {offset = 183, opens = "Let us pray."}, {offset = 226, opens = "O Almighty and"}], actions = [{kind = "rubric", offset = 40, text = "(if not yet crowned say:"}, {kind = "rubric", offset = 78, text = ")"}]}
+
+[[entries]]
+mass = "good-friday"
+form_id = "main"
+proper = "Solemn Prayer for the Catechumens"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "815"
+ia_leaf = 848
+ia_leaf_range = [848, 848]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-pdf-849-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 815, PDF p. 849) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en"
+publication_artifact_sha256 = "fd4f1afb944a6af241f04f3cbe05b1dc481aed373973196c101172faa06aa9e1"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-good-friday--main--solemn-prayer-for-the-catechumens--1-publish"
+witness_note = "The facing Latin has the words of the 1922 Tours missal."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "Let us pray also for our catechumens: that our God and Lord would open the ears of their hearts and the gate of mercy: that having received, by the laver of regeneration, the remission of all their sins, they also may be found in Christ Jesus our Lord.\n\nLet us pray. Let us kneel down. R. Arise.\n\nO Almighty and eternal God, Who dost always render Thy Church fruitful in new children: increase the faith and understanding of our catechumens; that, being regenerated in the waters of baptism, they may be united to the children of Thy adoption. Through our Lord. R. Amen."
+text_structure = {text_sha256 = "b996b452d467778e22aba4e44db1d2418a4664391ccd9227a59cf9814b09b406", checked = "Lefebvre 1925, printed p. 815, PDF p. 849, read on the page image on 2026-12-23; paragraphs and directions as printed.", stanzas = [{offset = 0, opens = "Let us pray"}, {offset = 254, opens = "Let us pray."}, {offset = 297, opens = "O Almighty and"}]}
+
+[[entries]]
+mass = "good-friday"
+form_id = "main"
+proper = "Solemn Prayer for All in Need"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "815-816"
+ia_leaf = 848
+ia_leaf_range = [848, 849]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-pdf-849-850-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 815-816, PDF p. 849-850) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en"
+publication_artifact_sha256 = "fd4f1afb944a6af241f04f3cbe05b1dc481aed373973196c101172faa06aa9e1"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-good-friday--main--solemn-prayer-for-all-in-need--1-publish"
+witness_note = "The facing Latin has the words of the 1922 Tours missal."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "Let us pray, dearly beloved, to God the Father almighty, that He may cleanse the world of all errors: remove diseases: drive away famine: open prisons: break chains: grant a safe return to travellers: health to the sick, and a port of safety to those who are at sea.\n\nLet us pray. Let us kneel down. R. Arise.\n\nO Almighty and eternal God, the comfort of the afflicted and the strength of those that labour: let the prayers of those that call upon Thee in any tribulation reach Thee: that all may rejoice that in their necessities Thy mercy relieved them. Through our Lord. R. Amen."
+text_structure = {text_sha256 = "e2db7e757ee51f9ceff2464b4cddc054e83cd01191469730cd89a1ab59ce6385", checked = "Lefebvre 1925, printed p. 815-816, PDF p. 849-850, read on the page image on 2026-12-23; paragraphs and directions as printed.", stanzas = [{offset = 0, opens = "Let us pray,"}, {offset = 268, opens = "Let us pray."}, {offset = 311, opens = "O Almighty and"}]}
+
+[[entries]]
+mass = "good-friday"
+form_id = "main"
+proper = "Solemn Prayer for Heretics and Schismatics"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "816"
+ia_leaf = 849
+ia_leaf_range = [849, 849]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-pdf-850-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 816, PDF p. 850) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en"
+publication_artifact_sha256 = "fd4f1afb944a6af241f04f3cbe05b1dc481aed373973196c101172faa06aa9e1"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-good-friday--main--solemn-prayer-for-heretics-and-schismatics--1-publish"
+witness_note = "The facing Latin has the words of the 1922 Tours missal."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "Let us pray also for heretics and schismatics, that our God and Lord would deliver them from all their errors; and vouchsafe to recall them to our holy mother the Catholic and Apostolic Church.\n\nLet us pray. Let us kneel down. R. Arise.\n\nO Almighty and eternal God, Who savest all, and wouldst not that anyone should perish: look down on the souls that are deceived by the fraud of the devil; that the evil of heresy being removed, the hearts of the erring may repent and return to the unity of Thy truth. Through our Lord. R. Amen."
+text_structure = {text_sha256 = "063372181626f609049bc08bd700f55f9b4a4d714ea535852ea39ee81a6aa18f", checked = "Lefebvre 1925, printed p. 816, PDF p. 850, read on the page image on 2026-12-23; paragraphs and directions as printed.", stanzas = [{offset = 0, opens = "Let us pray"}, {offset = 195, opens = "Let us pray."}, {offset = 238, opens = "O Almighty and"}]}
+
+[[entries]]
+mass = "good-friday"
+form_id = "main"
+proper = "Solemn Prayer for the Pagans"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "817"
+ia_leaf = 850
+ia_leaf_range = [850, 850]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-pdf-851-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 817, PDF p. 851) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en"
+publication_artifact_sha256 = "fd4f1afb944a6af241f04f3cbe05b1dc481aed373973196c101172faa06aa9e1"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-good-friday--main--solemn-prayer-for-the-pagans--1-publish"
+witness_note = "The facing Latin has the words of the 1922 Tours missal."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "Let us pray also for the pagans: that Almighty God would remove iniquity from their hearts: that, quitting their idols, they may be converted to the true and living God, and His only Son, Jesus Christ our God and Lord.\n\nLet us pray. Let us kneel down. R. Arise.\n\nAlmighty and eternal God, Who seekest always not the death, but the life of sinners: mercifully hear our prayer, and deliver them from the worship of idols: and for the praise and glory of Thy name, unite them to Thy holy Church. Through our Lord. R. Amen."
+text_structure = {text_sha256 = "2cd788a9c148b4c78eff06211fd3ba05984480bc6773ae8b696f5eb6e3b480f2", checked = "Lefebvre 1925, printed p. 817, PDF p. 851, read on the page image on 2026-12-23; paragraphs and directions as printed.", stanzas = [{offset = 0, opens = "Let us pray"}, {offset = 220, opens = "Let us pray."}, {offset = 263, opens = "Almighty and eternal"}]}
+
+[[entries]]
+mass = "good-friday"
+form_id = "main"
+proper = "Improperia"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "818-821"
+ia_leaf = 851
+ia_leaf_range = [851, 854]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-pdf-852-855-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 818-821, PDF p. 852-855) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en"
+publication_artifact_sha256 = "fd4f1afb944a6af241f04f3cbe05b1dc481aed373973196c101172faa06aa9e1"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-good-friday--main--improperia--1-publish"
+witness_note = "The refrains are shortened as the book prints them. It gives the English of the Greek and of the Latin petitions once."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "V. My people, what have I done to thee? or in what have I grieved thee? Answer me. V. Because I brought thee out of the land of Egypt: thou hast prepared a cross for thy Saviour.\n\nR. O holy God, R. O holy strong One R. O holy immortal One, have mercy upon us.\n\nV. Because I led thee through the desert forty years: and fed thee with manna, and brought thee into a land exceedingly good, thou hast prepared a cross for thy Saviour.\n\nThe two Choirs then repeat alternately as before, Agios o Theos. R. Sanctus Deus, etc.\n\nV. What more ought I to do for thee, that I have not done? I planted thee, indeed, My most beautiful vineyard: and thou hast become exceeding bitter to Me: for in My thirst thou gavest Me vinegar to drink: and with a spear thou hast pierced the side of thy Saviour.\n\nThe two Choirs again respond as before Agios o Theos R. Sanctus Deus, etc.\n\nFor thy sake I scourged Egypt with its first-born: and thou hast scourged Me and delivered Me up. Both Choirs: My people . . .\n\nV. I brought thee out of Egypt, having drowned Pharaoh in the Red Sea: and thou hast delivered Me to the chief priests. R. My people.\n\nV. I opened the sea before thee: and thou with a spear hast opened My side. R. My people.\n\nV. I went before thee in a pillar of a cloud: and thou hast brought Me to the judgment hall of Pilate. R. My people.\n\nV. I fed thee with manna in the desert: and thou hast beaten Me with blows and scourges. R. My people.\n\nV. I gave thee the water of salvation from the rock to drink: and thou hast given Me gall and vinegar. R. My people.\n\nV. For thee I struck the kings of the Chananites: and thou hast struck My head with a reed. R. My people.\n\nV. I gave thee a royal sceptre: and thou hast given to My head a crown of thorns. R. My people.\n\nV. I have exalted thee with great power: and thou hast hanged Me on the gibbet of the Cross. R. My people."
+text_structure = {text_sha256 = "255e4d8bbe701216af6ed2230b60dfa146c4c5d0d924b16dedcd65d20b2b3c89", checked = "Lefebvre 1925, printed p. 818-821, PDF p. 852-855, read on the page image on 2026-12-23; paragraphs and directions as printed.", stanzas = [{offset = 0, opens = "V. My people,"}, {offset = 180, opens = "R. O holy"}, {offset = 261, opens = "V. Because I"}, {offset = 432, opens = "The two Choirs"}, {offset = 520, opens = "V. What more"}, {offset = 787, opens = "The two Choirs"}, {offset = 863, opens = "For thy sake"}, {offset = 991, opens = "V. I brought"}, {offset = 1126, opens = "V. I opened"}, {offset = 1217, opens = "V. I went"}, {offset = 1335, opens = "V. I fed"}, {offset = 1439, opens = "V. I gave"}, {offset = 1557, opens = "V. For thee"}, {offset = 1664, opens = "V. I gave"}, {offset = 1761, opens = "V. I have"}], actions = [{kind = "rubric", offset = 432, text = "The two Choirs then repeat alternately as before, Agios o Theos. R. Sanctus Deus, etc."}, {kind = "rubric", offset = 787, text = "The two Choirs again respond as before Agios o Theos R. Sanctus Deus, etc."}, {kind = "rubric", offset = 961, text = "Both Choirs:"}]}
+
+[[entries]]
+mass = "good-friday"
+form_id = "main"
+proper = "Antiphon of the Cross"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "821"
+ia_leaf = 854
+ia_leaf_range = [854, 854]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-pdf-855-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 821, PDF p. 855) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en"
+publication_artifact_sha256 = "fd4f1afb944a6af241f04f3cbe05b1dc481aed373973196c101172faa06aa9e1"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-good-friday--main--antiphon-of-the-cross--1-publish"
+witness_note = "The repeat of the antiphon is shortened as the book prints it."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "We adore Thy Cross, O Lord: and we praise and glorify Thy holy resurrection: for behold by the wood of the Cross joy came into the whole world.\n\nMay God have mercy on us, and bless us: may He cause the light of His countenance to shine upon us, and have mercy on us.\n\nV. We adore."
+text_structure = {text_sha256 = "0682c70145a7bcff2f30373c374797d720966bcb6f58835b183489d4ea854bad", checked = "Lefebvre 1925, printed p. 821, PDF p. 855, read on the page image on 2026-12-23; paragraphs and directions as printed.", stanzas = [{offset = 0, opens = "We adore Thy"}, {offset = 145, opens = "May God have"}, {offset = 268, opens = "V. We adore."}]}
+
+[[entries]]
+mass = "good-friday"
+form_id = "main"
+proper = "Hymn of the Cross"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "821-824"
+ia_leaf = 854
+ia_leaf_range = [854, 857]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-pdf-855-858-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 821-824, PDF p. 855-858) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en"
+publication_artifact_sha256 = "fd4f1afb944a6af241f04f3cbe05b1dc481aed373973196c101172faa06aa9e1"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-good-friday--main--hymn-of-the-cross--1-publish"
+witness_note = "The refrains are shortened as the book prints them, without its page references."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "Faithful Cross, O tree all beauteous,\nTree all peerless and divine:\nNot a grove on earth can show us\nSuch a leaf and flower as thine.\n* Sweet the nails and sweet the wood,\nLaden with so sweet a load.\n\nV. Sing, my tongue, the Saviour's glory;\nTell His triumph far and wide;\nTell aloud the famous story\nOf His Body crucified;\nHow upon the cross a Victim,\nVanquishing in death, He died.\nR. Faithful cross.\n\nV. Eating of the tree forbidden,\nMan had sunk in Satan's snare,\nWhen his pitying Creator\nDid this second tree prepare,\nDestined, many ages later,\nThat first evil to repair.\nR. * Sweet the nails.\n\nV. Such the order God appointed\nWhen for sin He would atone;\nTo the serpent thus opposing\nSchemes yet deeper than his own:\nThence the remedy procuring\nWhence the fatal wound had come.\nR. Faithful cross.\n\nV. So when now at length the fullness\nOf the sacred time drew nigh,\nThen the Son Who moulded all things\nLeft His Father's throne on high.\nFrom a Virgin's womb appearing,\nClothed in our mortality.\nR. * Sweet the nails.\n\nV. All within a lowly manger,\nLo, a tender babe He lies!\nSee His gentle Virgin-Mother\nLull to sleep His infant cries\nWhile the limbs of God Incarnate;\nRound with swathing-bands she ties.\nR. Faithful Cross.\n\nV. Thus did Christ to perfect manhood\nIn our mortal flesh attain:\nThen of His free choice He goeth\nTo a death of bitter pain;\nAnd, as a lamb, upon the altar\nOf the Cross for us is slain.\nR. Sweet the nails.\n\nV. Lo, with gall His thirst He quenches:\nSee the thorns upon His brow,\nNails His tender flesh are rending:\nSee, His side is opened now,\nWhence to cleanse the whole creation\nStreams of blood and water flow.\nR. Faithful Cross.\n\nV. Lofty Tree, bend down thy branches\nTo embrace thy sacred load;\nOh, relax the native tension\nOf that all too rigid wood:\nGently, gently bear the members\nOf thy dying King and God.\nR. * Sweet the nails.\n\nV. Tree which solely wast found worthy\nEarth's great victim to sustain,\nHarbour from the raging tempest,\nArk, that saved the world again,\nTree with sacred blood anointed\nOf the Lamb for sinners slain.\nR. Faithful Cross.\n\nV. Honour, blessing everlasting\nTo the immortal Deity:\nTo the Father, Son, and Spirit,\nPraise be paid coequally:\nGlory through the earth and heaven\nTo Trinity and Unity. Amen.\nR. * Sweet the nails."
+text_structure = {text_sha256 = "cebc79c0db1e549220cec686df84743a1f8f1774b667927db0b1a74be452167b", checked = "Lefebvre 1925, printed p. 821-824, PDF p. 855-858, read on the page image on 2026-12-23; paragraphs and directions as printed.", stanzas = [{offset = 0, opens = "Faithful Cross, O"}, {offset = 201, opens = "V. Sing, my"}, {offset = 404, opens = "V. Eating of"}, {offset = 600, opens = "V. Such the"}, {offset = 804, opens = "V. So when"}, {offset = 1023, opens = "V. All within"}, {offset = 1230, opens = "V. Thus did"}, {offset = 1438, opens = "V. Lo, with"}, {offset = 1664, opens = "V. Lofty Tree,"}, {offset = 1869, opens = "V. Tree which"}, {offset = 2090, opens = "V. Honour, blessing"}]}
+
+[[entries]]
+mass = "good-friday"
+form_id = "main"
+proper = "Incensing of the Offerings"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "47"
+ia_leaf = 80
+ia_leaf_range = [80, 80]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-pdf-81-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 47, PDF p. 81) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en"
+publication_artifact_sha256 = "fd4f1afb944a6af241f04f3cbe05b1dc481aed373973196c101172faa06aa9e1"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-good-friday--main--incensing-of-the-offerings--1-publish"
+witness_note = "Lefebvre sends the reader of Good Friday, printed p. 825, to this page of the Ordinary."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "May this incense which Thou hast blessed, O Lord, rise up before Thee, and may Thy mercy come down upon us."
+
+[[entries]]
+mass = "good-friday"
+form_id = "main"
+proper = "Incensing of the Altar"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "47"
+ia_leaf = 80
+ia_leaf_range = [80, 80]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-pdf-81-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 47, PDF p. 81) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en"
+publication_artifact_sha256 = "fd4f1afb944a6af241f04f3cbe05b1dc481aed373973196c101172faa06aa9e1"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-good-friday--main--incensing-of-the-altar--1-publish"
+witness_note = "Lefebvre sends the reader of Good Friday, printed p. 825, to this page of the Ordinary."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "Let my prayer, O Lord, be directed as incense in Thy sight; the lifting up of my hands at evening sacrifice. Set a watch, O Lord, before my mouth, and a door round about my lips: Lest my heart incline to evil words, to make excuses in sins."
+
+[[entries]]
+mass = "good-friday"
+form_id = "main"
+proper = "Prayer as the Thurible Is Returned"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "47"
+ia_leaf = 80
+ia_leaf_range = [80, 80]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-pdf-81-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 47, PDF p. 81) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en"
+publication_artifact_sha256 = "fd4f1afb944a6af241f04f3cbe05b1dc481aed373973196c101172faa06aa9e1"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-good-friday--main--prayer-as-the-thurible-is-returned--1-publish"
+witness_note = "Lefebvre sends the reader of Good Friday, printed p. 825, to this page of the Ordinary."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "May the Lord kindle within us the fire of His love, and the flame of everlasting charity. Amen."
+
+[[entries]]
+mass = "good-friday"
+form_id = "main"
+proper = "Prayer Bowed at the Altar"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "825"
+ia_leaf = 858
+ia_leaf_range = [858, 858]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-pdf-859-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 825, PDF p. 859) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en"
+publication_artifact_sha256 = "fd4f1afb944a6af241f04f3cbe05b1dc481aed373973196c101172faa06aa9e1"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-good-friday--main--prayer-bowed-at-the-altar--1-publish"
+witness_note = "The facing Latin has the words of the 1922 Tours missal."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "Accept us, O Lord, in the spirit of humility, and with a contrite heart: and may our sacrifice be so performed this day in Thy sight, as to be pleasing to Thee, O Lord God."
+
+[[entries]]
+mass = "good-friday"
+form_id = "main"
+proper = "Orate Fratres"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "825"
+ia_leaf = 858
+ia_leaf_range = [858, 858]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-pdf-859-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 825, PDF p. 859) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en"
+publication_artifact_sha256 = "fd4f1afb944a6af241f04f3cbe05b1dc481aed373973196c101172faa06aa9e1"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-good-friday--main--orate-fratres--1-publish"
+witness_note = "The facing Latin has the words of the 1922 Tours missal."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "Brethren, pray that my sacrifice and yours may be acceptable to God the Father Almighty."
+
+[[entries]]
+mass = "good-friday"
+form_id = "main"
+proper = "Lord's Prayer"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "67-68"
+ia_leaf = 100
+ia_leaf_range = [100, 101]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-pdf-101-102-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 67-68, PDF p. 101-102) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en"
+publication_artifact_sha256 = "fd4f1afb944a6af241f04f3cbe05b1dc481aed373973196c101172faa06aa9e1"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-good-friday--main--lord-s-prayer--1-publish"
+witness_note = "Lefebvre sends the reader of Good Friday, printed p. 825, to this page of the Ordinary."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "Let us pray. Instructed by the saving precepts of the Redeemer, and following His divine instructions, we make bold to say: Our Father, Who art in heaven, hallowed be Thy name; Thy kingdom come; Thy will be done on earth as it is in heaven. Give us this day our daily bread; and forgive us our trespasses, as we forgive them that trespass against us. And lead us not into temptation. R. But deliver us from evil."
+
+[[entries]]
+mass = "good-friday"
+form_id = "main"
+proper = "Libera Nos"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "68"
+ia_leaf = 101
+ia_leaf_range = [101, 101]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-pdf-102-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 68, PDF p. 102) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en"
+publication_artifact_sha256 = "fd4f1afb944a6af241f04f3cbe05b1dc481aed373973196c101172faa06aa9e1"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-good-friday--main--libera-nos--1-publish"
+witness_note = "Lefebvre sends the reader of Good Friday, printed p. 825, to this page of the Ordinary."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "Deliver us, we beseech Thee, O Lord, from all evils, past, present and to come; and by the intercession of the blessed and glorious Mary ever virgin, Mother of God, together with Thy blessed Apostles Peter and Paul, and Andrew, and all the Saints, mercifully grant peace in our days: that through the bounteous help of Thy mercy we may be always free from sin and secure from all disturbance. Through the same Jesus Christ Thy Son our Lord, Who liveth and reigneth with Thee in the unity of the Holy Ghost, one God, for ever and ever. R. Amen."
+
+[[entries]]
+mass = "good-friday"
+form_id = "main"
+proper = "Prayer before Communion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "70"
+ia_leaf = 103
+ia_leaf_range = [103, 103]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-pdf-104-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 70, PDF p. 104) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en"
+publication_artifact_sha256 = "fd4f1afb944a6af241f04f3cbe05b1dc481aed373973196c101172faa06aa9e1"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-good-friday--main--prayer-before-communion--1-publish"
+witness_note = "Lefebvre sends the reader of Good Friday, printed p. 825, to this page of the Ordinary."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "Let not the partaking of Thy body, O Lord Jesus Christ, which I, unworthy, presume to receive, turn to my judgment and condemnation: but through Thy goodness may it avail me for a safeguard and a remedy of body and soul: Who livest and reignest with God the Father in the unity of the Holy Ghost, God, for ever and ever. Amen."
+
+[[entries]]
+mass = "good-friday"
+form_id = "main"
+proper = "Communion of the Priest"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "70"
+ia_leaf = 103
+ia_leaf_range = [103, 103]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-pdf-104-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 70, PDF p. 104) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en"
+publication_artifact_sha256 = "fd4f1afb944a6af241f04f3cbe05b1dc481aed373973196c101172faa06aa9e1"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-good-friday--main--communion-of-the-priest--1-publish"
+witness_note = "Lefebvre sends the reader of Good Friday, printed p. 825, to this page of the Ordinary."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "I will take the bread of heaven, and call upon the name of the Lord.\n\nLord, I am not worthy that Thou shouldst enter under my roof; say but the word and my soul shall be healed.\n\nMay the Body of our Lord Jesus Christ preserve my soul to life everlasting. Amen."
+text_structure = {text_sha256 = "6ee39b705545dde1ec4d4c815063b2ee692cb299d2aa43865a920f2068a3d41a", checked = "Lefebvre 1925, printed p. 70, PDF p. 104, read on the page image on 2026-12-23; paragraphs and directions as printed.", stanzas = [{offset = 0, opens = "I will take"}, {offset = 70, opens = "Lord, I am"}, {offset = 179, opens = "May the Body"}]}
+
+[[entries]]
+mass = "good-friday"
+form_id = "main"
+proper = "Prayer after Communion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "825"
+ia_leaf = 858
+ia_leaf_range = [858, 858]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-pdf-859-verify"
+collated = "English and facing Latin read in full on the page image (printed p. 825, PDF p. 859) on 2026-12-23."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en"
+publication_artifact_sha256 = "fd4f1afb944a6af241f04f3cbe05b1dc481aed373973196c101172faa06aa9e1"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-good-friday-en-good-friday--main--prayer-after-communion--1-publish"
+witness_note = "The facing Latin has the words of the 1922 Tours missal."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "Grant, O Lord, that what we have taken with our mouth we may receive with a pure heart: and that from a temporal gift it may become to us an eternal remedy."
 
 [[untranslated]]
 mass = "vigil-saint-matthew"
