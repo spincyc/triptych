@@ -99,7 +99,10 @@ class StatedProperRules(unittest.TestCase):
             self.assertEqual(proper["text"], proper.source_proper["text"])
         for name in ("Epistle", "Epistle (altera)", "Gradual", "Secret", "Communion"):
             self.assertEqual(found[name][0].appointment_applicability["reason"], "foreign-source-applicability")
-            self.assertNotIn("ordinary_disposition", found[name][0])
+            # Two Epistles stay marked as a choice; the later rule for it is not carried.
+            left = found[name][0].get("ordinary_disposition", {})
+            self.assertEqual(left.get("kind"), "alternative" if name.startswith("Epistle") else None)
+            self.assertNotIn("when", left)
 
     def test_a_changed_later_rule_stops_loading_and_changed_words_do_not(self):
         changed = source()

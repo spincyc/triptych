@@ -82,7 +82,9 @@ process.stdout.write(JSON.stringify([name(row), name(row, true),
             identity = _missal_designators.calendar_identity(ROOT, key)
             run = subprocess.run(["node", "-e", code, str(core), json.dumps(dict(identity, id=key))],
                                  capture_output=True, text=True, check=True)
-            self.assertEqual(json.loads(run.stdout), [identity["edition"], identity["edition_short"],
+            # Where room is short, the Roman Missal goes by its year.
+            year = re.findall(r"\b\d{4}\b", identity["edition"])[-1]
+            self.assertEqual(json.loads(run.stdout), [identity["edition"], f"Roman Missal ({year})",
                                                       "Missal edition", "Missal edition"])
 
     def test_no_calendar_index_restates_the_name(self) -> None:
@@ -126,8 +128,9 @@ process.stdout.write(JSON.stringify([name(row), name(row, true),
         for script in sorted((browser / "liturgy").glob("*.js")) + sorted((browser / "shared").glob("*.js")):
             source = script.read_text(encoding="utf-8")
             with self.subTest(script=script.name):
+                # An address on another page ("#tradition=...") names no book.
                 named = [found.group(0).strip() for found in table.finditer(source)
-                         if re.search(r"\d{4}|[A-Z]", found["name"])]
+                         if re.search(r"\d{4}|[A-Z]", found["name"]) and not found["name"].startswith("#")]
                 self.assertEqual(named, [])
                 self.assertIsNone(relative.search(source))
 

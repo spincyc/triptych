@@ -545,7 +545,9 @@ class NumberingSurveyTests(unittest.TestCase):
         """
         # The weekday I/II course adds Joel 4:12-21, which the calendar maps
         # to Vulgate Joel 3. It is pending research, not an invented index row.
-        self.assertEqual(sorted(self.survey), ["Esther 4", "Joel 3", "Joel 4"])
+        # `Job 40` joined when `Job 38:1, 12-21; 40:3-5` was resolved to Vulgate
+        # Job 39:33-35, so no citation means Vulgate Job 40.
+        self.assertEqual(sorted(self.survey), ["Esther 4", "Job 40", "Joel 3", "Joel 4"])
         self.assertNotIn("Joel 4", {entry["passage"] for entry in tracked_index()["passages"]})
         for locus in self.survey:
             with self.subTest(locus=locus):

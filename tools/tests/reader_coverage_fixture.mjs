@@ -109,14 +109,14 @@ export function fixtureRequest(structure, mass, extra = {}) {
 }
 
 // First All Souls Mass in the 1962 Missal. Historical sequence editions are
-// alternatives for the same use. The three 4 Esdras chants have study English.
+// alternatives for the same use. The Communion from 4 Esdras has study English.
 export const allSoulsEnglishRoles = {
   'edition.edward-caswall.lyra-catholica.london-1849': ['Sequence'],
   'edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861': ['Collect', 'Secret', 'Postcommunion'],
   'edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945': ['Tract', 'Offertory'],
-  'edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946': ['Gradual'],
+  'edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946': ['Introit', 'Gradual'],
   'edition.hymns-ancient-and-modern-proprietors.hymns-ancient-and-modern.london-complete-edition-1890': ['Sequence'],
-  'project-created': ['Introit', 'Communion']
+  'project-created': ['Communion']
 };
 
 // This path validates data and semantic selection without starting a server or Chromium.
@@ -132,7 +132,7 @@ export function verifyRealWitnesses(structure, root) {
   assert.equal(sequence.translations.filter(row => row.lang === 'en').length, 2);
   const dolorsWitnesses = T.coverageWitnesses(sept15.coverage, 'en');
   assert.deepEqual(dolorsWitnesses.map(row => [row.id, row.available]),
-    [[caswall, 1], [lasance, 3], [lasance1946, 3], [study, 1]]);
+    [[caswall, 1], [lasance, 3], [lasance1946, 4], [study, 1]]);
   const studyChants = ['Alleluia'];
   assert.deepEqual(sept15.propers.filter(row => (row.translations || []).some(
     translation => translation.lang === 'en' && !translation.source_id
@@ -223,7 +223,8 @@ export function verifyRealWitnesses(structure, root) {
     assert.ok(bodies.filter(row => row.missing).every(row => row.text === null && !row.fallback));
     assert.match(T.coverageNoticeText(report, 'en', witness),
       new RegExp((roles.length === 9 ? 'All 9' : roles.length + ' of 9') +
-        ' texts proper to this Mass are here in English, in the version you chose\\.'));
+        (roles.length === 1 ? ' texts proper to this Mass is' : ' texts proper to this Mass are') +
+        ' here in English, in the version you chose\\.'));
   }
   const english = T.orationLanguagesOf(structure).find(row => row.lang === 'en');
   assert.equal(T.orationLanguageLabel(english),

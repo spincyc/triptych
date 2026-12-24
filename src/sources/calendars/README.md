@@ -1322,40 +1322,47 @@ owns the canon. Both run inside `make check` and need PyYAML
 
 | Calendar | Section | Masses | Propers | Masses holding only placeholders |
 | --- | --- | ---: | ---: | ---: |
-| Roman Missal, 1920 typical edition | seasonal | 19 | 69 | 0 |
-| Roman Missal, 1920 typical edition | marian | 5 | 9 | 0 |
-| Roman Missal, 1920 typical edition | sanctoral | 87 | 146 | 0 |
-| Roman Missal, 1962 typical edition | seasonal | 128 | 1440 | 0 |
+| Roman Missal, 1920 typical edition | seasonal | 21 | 221 | 0 |
+| Roman Missal, 1920 typical edition | marian | 6 | 21 | 0 |
+| Roman Missal, 1920 typical edition | sanctoral | 87 | 143 | 0 |
+| Roman Missal, 1920 typical edition | requiem | 10 | 36 | 0 |
+| Roman Missal, 1920 typical edition | votive | 20 | 0 | 0 |
+| Roman Missal, 1920 typical edition | occasional-prayers | 26 | 6 | 0 |
+| Roman Missal, 1962 typical edition | seasonal | 128 | 1451 | 0 |
 | Roman Missal, 1962 typical edition | christological | 8 | 103 | 0 |
-| Roman Missal, 1962 typical edition | marian | 18 | 169 | 0 |
-| Roman Missal, 1962 typical edition | sanctoral | 307 | 1721 | 0 |
+| Roman Missal, 1962 typical edition | marian | 19 | 180 | 0 |
+| Roman Missal, 1962 typical edition | sanctoral | 307 | 1751 | 0 |
 | Roman Missal, 1962 typical edition | common | 30 | 382 | 0 |
+| Roman Missal, 1962 typical edition | requiem | 29 | 120 | 0 |
+| Roman Missal, 1962 typical edition | votive | 36 | 400 | 0 |
+| Roman Missal, 1962 typical edition | occasional-prayers | 49 | 148 | 0 |
 | Roman Missal, 2002 third typical edition, 2008 emended reprint | seasonal | 390 | 2883 | 0 |
-| Roman Missal, 2002 third typical edition, 2008 emended reprint | christological | 7 | 97 | 0 |
-| Roman Missal, 2002 third typical edition, 2008 emended reprint | marian | 14 | 101 | 0 |
+| Roman Missal, 2002 third typical edition, 2008 emended reprint | christological | 7 | 104 | 0 |
+| Roman Missal, 2002 third typical edition, 2008 emended reprint | marian | 14 | 109 | 0 |
 | Roman Missal, 2002 third typical edition, 2008 emended reprint | sanctoral | 201 | 1235 | 0 |
-| Roman Missal, 2002 third typical edition, 2008 emended reprint | common | 7 | 390 | 0 |
+| Roman Missal, 2002 third typical edition, 2008 emended reprint | common | 7 | 1008 | 0 |
+| Roman Missal, 2002 third typical edition, 2008 emended reprint | votive | 9 | 129 | 0 |
 | Roman Missal, 2002 third typical edition, 2008 emended reprint | weekday-orations | 2 | 6 | 0 |
 
 | Calendar | Rank | Entries | Celebrations |
 | --- | --- | ---: | ---: |
-| Roman Missal, 1920 typical edition | (no rank) | 7 | 7 |
-| Roman Missal, 1920 typical edition | Comm. | 6 | 6 |
+| Roman Missal, 1920 typical edition | (no rank) | 68 | 68 |
+| Roman Missal, 1920 typical edition | Comm. | 3 | 3 |
 | Roman Missal, 1920 typical edition | Duplex | 8 | 8 |
 | Roman Missal, 1920 typical edition | Duplex I classis | 1 | 1 |
-| Roman Missal, 1920 typical edition | Duplex II classis | 7 | 7 |
+| Roman Missal, 1920 typical edition | Duplex II classis | 8 | 8 |
 | Roman Missal, 1920 typical edition | Duplex majus | 16 | 16 |
 | Roman Missal, 1920 typical edition | I | 1 | 1 |
 | Roman Missal, 1920 typical edition | II | 1 | 1 |
 | Roman Missal, 1920 typical edition | III | 4 | 4 |
 | Roman Missal, 1920 typical edition | Semiduplex | 19 | 19 |
 | Roman Missal, 1920 typical edition | Simplex | 41 | 41 |
-| Roman Missal, 1962 typical edition | (no rank) | 93 | 93 |
+| Roman Missal, 1962 typical edition | (no rank) | 207 | 207 |
 | Roman Missal, 1962 typical edition | Comm. | 104 | 104 |
 | Roman Missal, 1962 typical edition | I | 37 | 37 |
-| Roman Missal, 1962 typical edition | II | 46 | 47 |
+| Roman Missal, 1962 typical edition | II | 47 | 48 |
 | Roman Missal, 1962 typical edition | III | 211 | 211 |
-| Roman Missal, 2002 third typical edition, 2008 emended reprint | (no rank) | 396 | 394 |
+| Roman Missal, 2002 third typical edition, 2008 emended reprint | (no rank) | 405 | 403 |
 | Roman Missal, 2002 third typical edition, 2008 emended reprint | All Souls commemoration | 1 | 1 |
 | Roman Missal, 2002 third typical edition, 2008 emended reprint | Feast | 24 | 24 |
 | Roman Missal, 2002 third typical edition, 2008 emended reprint | Memorial | 69 | 69 |
@@ -1364,20 +1371,20 @@ owns the canon. Both run inside `make check` and need PyYAML
 
 | Measure | Roman Missal, 1920 typical edition | Roman Missal, 1962 typical edition | Roman Missal, 2002 third typical edition, 2008 emended reprint |
 | --- | ---: | ---: | ---: |
-| Masses | 111 | 491 | 621 |
-| Propers | 224 | 3815 | 4712 |
+| Masses | 170 | 606 | 630 |
+| Propers | 427 | 4535 | 5474 |
 | — named `Placeholder` | 0 | 0 | 0 |
-| — inside a `forms` block | 0 | 214 | 639 |
+| — inside a `forms` block | 0 | 214 | 1329 |
 | — carrying a `cycles` mapping | 0 | 0 | 306 |
 | — carrying a `weekday_cycles` mapping | 0 | 0 | 410 |
 | Masses holding only placeholders | 0 | 0 | 0 |
-| Masses taking a formulary from another entry | 29 | 166 | 0 |
-| Propers taking their text from another entry | 46 | 109 | 51 |
-| Propers that are not placeholders | 224 | 3815 | 4712 |
-| — of those, scripture-bearing | 113 | 2296 | 3061 |
-| Encoded passages | 143 | 2839 | 4040 |
-| Distinct books cited | 25 | 58 | 73 |
-| Distinct slot names | 33 | 143 | 117 |
+| Masses taking a formulary from another entry | 30 | 202 | 0 |
+| Propers taking their text from another entry | 65 | 289 | 754 |
+| Propers that are not placeholders | 427 | 4535 | 5474 |
+| — of those, scripture-bearing | 174 | 2482 | 3083 |
+| Encoded passages | 218 | 3064 | 4065 |
+| Distinct books cited | 29 | 59 | 73 |
+| Distinct slot names | 153 | 189 | 117 |
 
 Counted from `src/sources/calendars/*/propers.yaml` and written here by
 `tools/mass-propers census --write`, which is the only thing that writes the

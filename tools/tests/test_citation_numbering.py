@@ -40,6 +40,9 @@ SERVED = (
 # The older missals cite by the Vulgate's number throughout. (citation, what the
 # Douay serves, what the Bibles in the other numbering serve).
 VULGATE_CITED = (
+    ("2 Corinthians 13:11,13", [(13, 11, 11), (13, 13, 13)], [(13, 11, 11), (13, 14, 14)]),
+    ("Tobit 7:15", [(7, 15, 15)], [(7, 13, 13)]),
+    ("Tobit 8:19", [(8, 19, 19)], [(8, 17, 17)]),
     ("Job 16:20", [(16, 20, 20)], [(16, 19, 19)]),
     ("John 6:1-15", [(6, 1, 15)], [(6, 1, 15)]),
     ("John 6:37-40", [(6, 37, 40)], [(6, 37, 40)]),

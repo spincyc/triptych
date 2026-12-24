@@ -32,6 +32,7 @@ vm.createContext(sandbox);
 // that precede it, and both decline for this fixture (no conclusionExecution,
 // no study-reconstruction provenance).
 vm.runInContext(extract('properBodyUnavailable', '  /* ------------------------------------------------------------------------\n   * Claim-local truth') +
+  extract('saidRows', '  function saidWords(') +
   extract('renderConclusionExecution', '  function renderSingleOrationState(') +
   extract('renderSingleOrationState', '  /** One labelled language side'), sandbox);
 const context = {scope:'witness-state-only',label:'Bonn 2004 reimpressio of a conformed edition of about 1954',civil_date_authority:false};

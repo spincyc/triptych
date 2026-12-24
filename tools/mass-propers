@@ -2242,6 +2242,9 @@ INHERITED_INAPPLICABLE_REASONS = {
     "recension-absent": "absent",
     "recension-replaced": "replaced",
 }
+# A rite the child prints before the Mass: the service that `precedes` the Mass
+# names the parts it takes out of it.
+INHERITED_TAKEN = "recension-taken-before"
 
 
 def translation_record_identity(
@@ -2838,10 +2841,10 @@ def inherited_inapplicable_identity(
             f"{path}: inherited_inapplicable record must be one of "
             f"{sorted(INHERITED_INAPPLICABLE_RECORDS)!r}"
         )
-    if row.get("reason") not in INHERITED_INAPPLICABLE_REASONS:
+    if row.get("reason") not in {*INHERITED_INAPPLICABLE_REASONS, INHERITED_TAKEN}:
         raise ValueError(
             f"{path}: inherited_inapplicable reason must be one of "
-            f"{sorted(INHERITED_INAPPLICABLE_REASONS)!r}"
+            f"{sorted({*INHERITED_INAPPLICABLE_REASONS, INHERITED_TAKEN})!r}"
         )
     if row.get("basis") != "calendar-departure":
         raise ValueError(
@@ -3352,8 +3355,18 @@ def translation_overlay(
                 )
             seen_exclusions.add(target)
             departure = raw_owner_mass_index.get(identity[0])
-            expected_departure = INHERITED_INAPPLICABLE_REASONS[str(row["reason"])]
-            if (
+            expected_departure = INHERITED_INAPPLICABLE_REASONS.get(str(row["reason"]))
+            if expected_departure is None:
+                if not any(
+                    relation.get("mass") == identity[0] and identity[2] in (relation.get("takes") or ())
+                    for service in raw_owner_mass_index.values()
+                    for relation in [service.get("precedes") or {}]
+                ):
+                    raise ValueError(
+                        f"{path}: inherited_inapplicable target {identity!r} is not "
+                        "taken by a service that precedes its Mass"
+                    )
+            elif (
                 not isinstance(departure, dict)
                 or departure.get("departure") != expected_departure
             ):

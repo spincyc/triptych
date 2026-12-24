@@ -753,10 +753,19 @@ class TrackedRecensionTest(unittest.TestCase):
         self.assertEqual(len(attested), len(batches))
         self.assertFalse(expected & attested)
         expected |= attested
-        self.assertEqual(admitted, expected)
+        # Texts this calendar states for itself stand in its own ledger.
+        ledger = ROOT / "src/sources/inventories/roman-pre-1955-proper-latin-provenance-v1.toml"
+        own = {latin.LatinKey(*(row[field] for field in ("mass", "form", "proper", "course", "cycle", "occurrence")))
+               for row in tomllib.loads(ledger.read_text(encoding="utf-8"))["entries"]
+               if row["publication_status"] == "permitted"}
+        self.assertFalse(own & expected)
+        self.assertEqual(admitted, expected | own)
         self.assertGreater(len(decisions), len(admitted))
         for key, decision in decisions:
             projected = decision.projection(latin.STRUCTURE_SURFACES)
+            if key in own:
+                self.assertFalse(projected["withheld"])
+                continue
             relation = missal_coverage.latin_evidence(projected, inherited=True)
             self.assertEqual(relation["relationship"], "unresolved")
             if key in expected:
@@ -870,7 +879,8 @@ class TrackedRecensionTest(unittest.TestCase):
         edition = "roman-pre-1955"
         masses = _calendars.mass_index(_calendars.load_document(self.root, edition))
         relations = _calendars.preceding_services(masses, edition)
-        self.assertEqual(set(relations), {"palm-sunday"})
+        self.assertEqual(set(relations), {"palm-sunday", "ash-wednesday", "vigil-of-pentecost",
+                                          "purificatione-beatae-mariae-virginis"})
         relation = relations["palm-sunday"]
         self.assertEqual((relation["mass"], relation["form_id"]), ("blessing-of-palms", "main"))
         self.assertIn("275-282", relation["basis"])

@@ -128,7 +128,8 @@ class TargetOverrideTests(unittest.TestCase):
         rows, problems = latin.target_overrides(self.calendar_root, target.CALENDAR,
                                                 document=self.document, registered_sources=self.registered)
         self.assertEqual(problems, [])
-        advent = [r for r in rows if r["mass"] == "advent-4"]
+        # Rows of a later attestation batch carry their own context (recensions.md 10.5).
+        advent = [r for r in rows if r["mass"] == "advent-4" and "context" not in r]
         self.assertEqual([r["proper"] for r in advent], ["Secret", "Postcommunion"])
         for row in advent:
             self.assertTrue(row["text"].endswith("Per Dóminum."))

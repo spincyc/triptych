@@ -76,7 +76,7 @@ async function waitGate(gate) {
 function withCycleUntranslated(body) {
   const payload = JSON.parse(body);
   const mass = payload.masses.find((row) => row.key === 'transfiguration-lord');
-  const proper = mass && mass.propers[0];
+  const proper = mass && mass.propers.find((row) => row.name === 'Collect');
   if (!proper) throw new Error('cycle-untranslated fixture target is absent');
   mass.propers.forEach((row) => { row.form_id = 'main'; });
   proper.name = 'Collect';
@@ -94,6 +94,8 @@ function withCycleUntranslated(body) {
   proper.unavailable_translations = null;
   proper.untranslated = null;
   proper.incipit = null;
+  proper.latin = null;
+  proper.text_status = null;
   proper.cycles = {
     A: {
       citations: [], text: 'A Latin sibling sentinel',
@@ -2813,7 +2815,7 @@ if (process.argv.includes('--check-fixtures')) {
     !T.orationFor(row, 'en').missing));
   const cycles = withCycleUntranslated(await read('postconciliar'));
   const mass = cycles.masses.find(row => row.key === 'transfiguration-lord');
-  const proper = mass.propers[0];
+  const proper = mass.propers.find(row => row.name === 'Collect');
   assert.equal(proper.coverage, null);
   assert.deepEqual(['A', 'B', 'C'].map(cycle =>
     proper.cycles[cycle].coverage.languages.find(row => row.lang === 'en').availability),

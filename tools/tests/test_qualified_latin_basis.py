@@ -140,14 +140,22 @@ class QualifiedIntegrationTests(unittest.TestCase):
         pc, problems=L.publication_records(self.calendar_root,"postconciliar",registered_sources=self.sources)
         self.assertEqual(problems, [])
         self.assertTrue(pc)
-        self.assertEqual(len(child),len(roman))
-        expected_overrides, problems=L.target_overrides(self.calendar_root,"roman-pre-1955",registered_sources=self.sources)
+        overrides, problems=L.target_overrides(self.calendar_root,"roman-pre-1955",registered_sources=self.sources)
         self.assertEqual(problems, [])
-        self.assertEqual(len(expected_overrides),14)
-        bonn={L.LatinKey.from_mapping(row["provenance"]):dict(row["provenance"],_target_context=dict(target.CONTEXT)) for row in expected_overrides}
-        self.assertEqual({k:r for k,r in child.items() if r.get("publication_status")=="permitted"},bonn)
+        # Later batches carry their own context; the first fourteen share one.
+        self.assertEqual(sum("context" not in row for row in overrides),14)
+        bonn={L.LatinKey.from_mapping(row["provenance"]):dict(row["provenance"],_target_context=dict(target.CONTEXT))
+              for row in overrides if "context" not in row}
+        attested={L.LatinKey.from_mapping(row["provenance"]) for row in overrides}
+        ledger=tomllib.loads((ROOT/"src/sources/inventories/roman-pre-1955-proper-latin-provenance-v1.toml").read_text(encoding="utf-8"))
+        own={L.LatinKey.from_mapping(row) for row in ledger["entries"]}
+        permitted={L.LatinKey.from_mapping(row) for row in ledger["entries"] if row["publication_status"]=="permitted"}
+        self.assertEqual({k for k,r in child.items() if r.get("publication_status")=="permitted"},attested|permitted)
+        self.assertEqual({k:child[k] for k in bonn},bonn)
         for key,parent in roman.items():
-            expected=bonn.get(key) or dict(parent,publication_status="unresolved",publication_basis="unresolved",surfaces=[],
+            if key in attested|own:
+                continue
+            expected=dict(parent,publication_status="unresolved",publication_basis="unresolved",surfaces=[],
                 note="Provenance inherited from roman-1962; target-recension attestation for roman-pre-1955 is not established.")
             self.assertEqual(child[key],expected)
         for scope in Q.SCOPES:

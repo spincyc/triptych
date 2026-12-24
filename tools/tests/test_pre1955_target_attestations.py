@@ -149,12 +149,14 @@ class AttestationTests(unittest.TestCase):
         before, after = list(latin.body_owners(self.doc)), list(latin.body_owners(changed))
         self.assertEqual([one[0] for one in before], [one[0] for one in after])
         self.assertEqual({one[0].mass for one, other in zip(before, after) if one != other}, set(MASSES))
-        held = attested.owners(changed, set(MASSES))
+        held, older = (attested.owners(one, set(MASSES)) for one in (changed, self.doc))
         for row in rows:
             self.assertIn("1922", row["context"]["evidence"])
             self.assertEqual(row["provenance"]["publication_basis"], "public-domain")
-            owner = held[tuple(row[field] for field in attested.COORDINATE)][0]
-            self.assertEqual(owner["_same_words_as_sha256"], row["base_text_sha256"])
+            place = tuple(row[field] for field in attested.COORDINATE)
+            owner = held[place][0]
+            same = attested.words(older[place][0]["text"]) == attested.words(row["text"])
+            self.assertEqual(owner.get("_same_words_as_sha256"), row["base_text_sha256"] if same else None)
             self.assertEqual(attested.public_context(owner["_target_witness_context"]),
                              attested.public_context(row["context"]))
 
@@ -367,7 +369,8 @@ class LandedBatchTests(unittest.TestCase):
         for row in self.rows:
             public = attested.public_context(row["context"])
             self.assertEqual(set(public), {"scope", "label", "civil_date_authority", "evidence"})
-            self.assertEqual(row["evidence"] != PAGE, "not read for this prayer" in public["evidence"]
+            read = row["evidence"].startswith("page-images-read")
+            self.assertEqual(not read, "not read for this prayer" in public["evidence"]
                              or "only the words the machine missed" in public["evidence"])
 
     def test_no_text_carries_a_stray_line_break_or_unfilled_misprint(self):

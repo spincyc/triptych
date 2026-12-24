@@ -87,9 +87,10 @@ class SectionSeats(unittest.TestCase):
         for name in ("roman-1962", "roman-pre-1955", "postconciliar"):
             with self.subTest(edition=name):
                 document = tomllib.loads((inventories / f"{name}-ordo-missae-v1.toml").read_text(encoding="utf-8"))
-                slot = next(one for one in document["slots"] if "Collect" in one["propers"])
-                opening = document["sections"][0]["key"]
-                self.assertEqual(slot["after"].split("/")[0], opening)
+                # The slots stand in the book's order.
+                place = {name: at for at, one in enumerate(document["slots"]) for name in one.get("propers", [])}
+                self.assertLess(place["Collect"], min(place[name] for name in ("Epistle", "First Reading")
+                                                      if name in place))
 
 
 if __name__ == "__main__":
