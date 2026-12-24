@@ -51,7 +51,6 @@ module.exports = function liturgy(realm) {
         ['  function appendProperReasoning(body, branch, rubrics, structure, result) {', pages.FN],
         ['  function appendOrdinaryReasoning(body, result, ordinary) {', pages.FN],
         ['  function reasoningApparatus(branch, rubrics, structure, result, ordinary) {', pages.FN],
-        ['  function branchHeading(branch, ordinal) {', pages.FN],
         ['  function resultHeading(row, structure) {', pages.FN],
         ['  function locationPrefix(branch, multiple) {', pages.FN],
         ['  function sourceDayChoice(branch, id) {', pages.FN],
@@ -60,7 +59,7 @@ module.exports = function liturgy(realm) {
       ], {
         params: ['T', 'Model', 'runtime'],
         args: [T, M, runtime],
-        returns: ['longDate', 'todayISO', 'coverageMessage', 'reasoningApparatus', 'branchHeading', 'resultHeading', 'locationPrefix', 'primaryDayChoice', 'nearestProperLocation'],
+        returns: ['longDate', 'todayISO', 'coverageMessage', 'reasoningApparatus', 'resultHeading', 'locationPrefix', 'primaryDayChoice', 'nearestProperLocation'],
       });
     }
     return dayPage;
@@ -884,11 +883,12 @@ module.exports = function liturgy(realm) {
     return formulary && typeof formulary === 'object' ? formulary.id : formulary || null;
   }
 
-  /* The page's branch heading, read back as its two lines. */
-  function headingOf(page, branch, ordinal) {
-    const lines = realm.dom.read(page.branchHeading(branch, ordinal).node)
-      .map((block) => block.runs.map((run) => run.text).join(''));
-    return { label: lines[0] || '', title: lines[1] || '' };
+  /* Where a day has more than one place: the place, in the page's words, and its Mass. */
+  function headingOf(branch) {
+    return {
+      label: ChoiceControls.regionWords(T, branch.option),
+      title: T.titleText(branch.winner && branch.winner.name || 'No Mass is named here'),
+    };
   }
 
   async function day(calendar, iso, options) {
@@ -909,9 +909,9 @@ module.exports = function liturgy(realm) {
     const multiple = named.length > 1;
     const rows = [];
     let applicability = null;
-    for (const [ordinal, branch] of named.entries()) {
+    for (const branch of named) {
       const asked = branchRequest(calendar, iso, state, bible, branch, named);
-      const heading = multiple ? headingOf(page, branch, ordinal) : null;
+      const heading = multiple ? headingOf(branch) : null;
       let adapted;
       try {
         adapted = A.adaptDayReading({ request: asked, derived, structure: owner, rubrics: rubricsOf(calendar), ordinary, nameExecutionUse: options && options.nameExecutionUse || null });
