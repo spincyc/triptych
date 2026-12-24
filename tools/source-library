@@ -67,6 +67,16 @@ EXAMPLES = {
             ),
             "`make source-library` runs this once before the checks that share the entry",
         ),
+        Example(
+            "tools/source-library prepare --help",
+            (
+                "usage: source-library prepare [-h]",
+                "",
+                "options:",
+                "  -h, --help  show this help message and exit",
+                "... 5 more lines",
+            ),
+        ),
     ),
     "fingerprint": (
         Example(
