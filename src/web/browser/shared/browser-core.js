@@ -4649,12 +4649,64 @@ window.Triptych = (function () {
       'Open Day to resolve the dated Mass of the Office.';
   }
 
+  /**
+   * The names a prayer from a Common takes, from the English title of the day:
+   * "Saint Giles, Abbot" gives Giles. Companions without a name give none.
+   */
+  function saintNames(title) {
+    const found = /\bSaint(s?) (.+)$/.exec(title || '');
+    if (!found) return [];
+    const parts = found[2].split(/, (?:and )?| and /);
+    if (!found[1]) return / and Companions/.test(found[2]) ? [] : [parts[0].split(' ')[0]];
+    const rank = parts.findIndex(function (part) {
+      return /^(?:Popes?|Bishops?|Martyrs?|Virgins?|Confessors?|Abbots?|Deacons?|Priests?|Doctors?|Apostles?|Widows?)\b/.test(part);
+    });
+    const names = parts.slice(0, rank < 0 ? undefined : rank).map(function (part) { return part.split(' ')[0]; });
+    return names.some(function (name) { return /^(?:Companions?|his|her|their|the)$/i.test(name); }) ? [] : names;
+  }
+
+  /**
+   * Say a prayer from a Common with the saint's name: the book prints N. for it.
+   * Only the shown English changes. True where an N. is left for the priest.
+   */
+  function nameTheSaint(root, names) {
+    const joined = names.length > 2 ? names.slice(0, -1).join(', ') + ' and ' + names[names.length - 1] : names.join(' and ');
+    const marks = /\bN\b\.?(?:(?:,? and|,) N\b\.?)*/g;
+    const texts = [];
+    (function walk(node, lang) {
+      Array.from(node.childNodes).forEach(function (child) {
+        if (child.nodeType === 3) {
+          if (/\bN\b/.test(child.nodeValue)) texts.push({node: child, lang: lang});
+        } else if (child.nodeType === 1 && !['composed-note', 'proper-name', 'composed-label'].some(function (name) {
+          return child.classList.contains(name);
+        })) walk(child, child.lang || lang);
+      });
+    }(root, ''));
+    let left = false;
+    texts.forEach(function (text) {
+      const words = text.node.nodeValue;
+      // "N. and N." asks for several names, a single N. for one.
+      if (text.lang !== 'en' || !names.length || words.match(marks).some(function (mark) {
+        return / N\b/.test(mark) !== names.length > 1;
+      })) { left = true; return; }
+      let end = 0;
+      words.replace(marks, function (mark, at) {
+        const name = el('span', 'supplied-name', joined);
+        name.title = SPANISH ? 'El libro imprime N.' : 'The book prints N.';
+        text.node.before(words.slice(end, at), name);
+        end = at + mark.length;
+      });
+      text.node.nodeValue = words.slice(end);
+    });
+    return left;
+  }
+
   /** Render exact separately attributed bodies, never a synthesized prayer. */
   function appendOrationGroups(section, groups, eventId, structure, bible, fragments, options) {
     (groups || []).forEach(function (group) {
       if (group.count !== 1 || !Array.isArray(group.members) ||
           (group.kind === 'inseparable' ? group.members.length !== 2 :
-            group.kind === 'commemoration' ? group.members.length !== 1 : true)) {
+            group.kind === 'commemoration' ? group.members.length !== (group.absent ? 0 : 1) : true)) {
         throw new Error('invalid counted oration presentation');
       }
       const wrapper = el('div', group.kind === 'inseparable' ? 'inseparable-oration-group' : 'commemorated-oration');
@@ -4688,11 +4740,43 @@ window.Triptych = (function () {
         }));
         const title = rendered.querySelector('.proper-name');
         if (title && member.of_name) {
-          title.textContent = proper.name + ' — ';
+          title.textContent = (group.ending ? group.slot : proper.name) + ' — ';
           title.appendChild(titleNode('span', member.of_name, null, true));
         }
         wrapper.appendChild(rendered);
+        if (group.ending && nameTheSaint(rendered, saintNames(owner.titles && owner.titles.en || titleOf(member.of_name).text))) {
+          wrapper.appendChild(el('p', 'composed-note', SPANISH ? 'En lugar de N. se dice el nombre del santo.'
+            : 'In place of N. the name of the saint is said.'));
+        }
       });
+      if (group.ending) {
+        if (group.absent) {
+          const line = el('p', 'composed-note unit-absence');
+          line.dataset.unitAbsence = 'unresolved:commemoration-' + group.absent;
+          line.append(group.slot + ' — ', titleNode('span', group.of_name, null, true), group.absent === 'said-already'
+            ? (SPANISH ? '. Esta oración ya se ha dicho en esta Misa. El Misal manda tomar otra del Común o del propio.'
+              : '. This prayer was already said in this Mass. The Missal has another taken from the Common or the proper.')
+            : (SPANISH ? '. Esta oración aún falta en esta edición.' : '. This edition does not hold this prayer yet.'));
+          wrapper.appendChild(line);
+        }
+        const notes = [];
+        if (group.private_only) notes.push(SPANISH ? 'Solo en la Misa privada, no en la cantada ni en la conventual.' : group.private_only);
+        if (!group.absent && group.position === 2 && group.slot !== 'Secret') {
+          notes.push(SPANISH ? 'Antes de ella se dice de nuevo «Oremos».' : 'Before it “Let us pray” is said again.');
+        }
+        if (group.absent) {
+          // The line above has already said what is missing.
+        } else if (group.ending === 'not-said') {
+          notes.push(SPANISH ? 'Aquí no se dice la conclusión: sigue enseguida la oración siguiente.'
+            : 'Its ending is not said: the next prayer follows at once.');
+        } else if (group.position > 2) {
+          notes.push(SPANISH ? 'Su conclusión cierra también las oraciones anteriores, desde la segunda.'
+            : 'Its ending also closes the prayers before it, from the second on.');
+        }
+        if (notes.length) wrapper.appendChild(el('p', 'composed-note commemoration-conclusion-note', notes.join(' ')));
+        section.appendChild(wrapper);
+        return;
+      }
       wrapper.appendChild(el('p', group.kind === 'inseparable' ? 'composed-note inseparable-oration-note' : 'composed-note commemoration-conclusion-note',
         group.kind === 'inseparable' ? 'These two prayers count as one and are said under ' + group.conclusion + '.' :
           'This commemoration belongs to the second-conclusion group.'));

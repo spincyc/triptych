@@ -1493,6 +1493,36 @@
     return null;
   }
 
+  /** What the day's Mass leaves out, or keeps for a private Mass alone. */
+  function restricted(rubrics, winner, loser) {
+    const block = (rubrics.commemoration || {}).restricted;
+    const rule = block && winner && block.rules.find((one) =>
+      (one.keys || []).includes(winner.key) || (one.rows || []).includes(winner.row));
+    const kind = !rule ? null
+      : rule.omitted === 'all' || rule.omitted.includes(loser.basis.id) ? 'omitted'
+        : rule.private.includes(loser.basis.id) ? 'private' : null;
+    return kind && {kind, locus: rule.locus || block.locus, why: rule.why};
+  }
+
+  /**
+   * Where a commemoration stands: by the calendar's own list of rows, else by
+   * the table. An entry with no row of its own goes last.
+   */
+  function commemorationPlace(rubrics, eligible) {
+    const LAST = Number.MAX_SAFE_INTEGER;
+    const order = (rubrics.commemoration || {}).order || {};
+    if (!order.rows) return (one) => one.afterRow != null ? one.afterRow + 0.5 : one.row == null ? LAST : one.row;
+    const at = (row) => order.rows.includes(row) ? order.rows.indexOf(row) : LAST;
+    const own = (one) => one.basis.nature === 'sunday' ? -1
+      : one.afterRow != null ? at(one.afterRow) + 0.5 : at(one.row);
+    return (one) => {
+      const pair = ((order.companions || {}).pairs || []).find((row) => row.companion === one.key);
+      if (!pair) return own(one);
+      const host = eligible.find((other) => other.key === pair.host);
+      return host ? own(host) + 0.25 : -2;
+    };
+  }
+
   function nativityVigilCommemoration(rubrics, winner, loser, isoDate) {
     const rule = (rubrics.commemoration || {}).nativity_vigil_on_sunday;
     if (!rule || rubrics.calendar !== 'roman-pre-1955' || !winner || !loser ||
@@ -1541,7 +1571,7 @@
         result.kind = 'ordinary';
         result.why = simple ? 'The simple feast is commemorated at private Mass.' :
           'The Breviary commemorates this feast at the ferial Office. The Missal admits its commemoration at Mass.';
-        admitted.push(Object.assign({}, loser, {basis: Object.assign({}, loser.basis,
+        admitted.push(Object.assign({}, loser, {privateOnly: Boolean(simple), basis: Object.assign({}, loser.basis,
           {commemoration_locus: rule.locus, why: result.why})}));
         if (simple) remarks.push({what: loser.name + ' is commemorated at private Mass. At solemn Mass this requires a commemoration at first Vespers, which is unverified here.', locus: rule.locus});
       } else {
@@ -1556,7 +1586,8 @@
       }
       out.push(result);
     }
-    return {losers: out, commemorations: admitted.sort((a, b) => a.row - b.row), ceiling: null};
+    const place = commemorationPlace(rubrics, admitted);
+    return {losers: out, commemorations: admitted.sort((a, b) => place(a) - place(b)), ceiling: null};
   }
 
   function dispose(rubrics, winner, losers, owner, isoDate, sung, remarks, option, generalDestinations) {
@@ -1653,7 +1684,7 @@
         if (sung) {
           out.push({candidate: loser, id: loser.id, disposition: 'omitted', locus: rosary.locus, why: rosary.why});
         } else {
-          eligible.push(Object.assign({}, loser, {properAdmission: true, properOrder: rosary.ordered.indexOf(loser.key),
+          eligible.push(Object.assign({}, loser, {properAdmission: true, privateOnly: true, properOrder: rosary.ordered.indexOf(loser.key),
             basis: Object.assign({}, loser.basis, {why: rosary.why, commemoration_locus: rosary.locus})}));
         }
         continue;
@@ -1696,14 +1727,16 @@
         });
         continue;
       }
-      eligible.push(loser);
+      const limit = restricted(rubrics, winner, loser);
+      if (limit && (sung || limit.kind === 'omitted')) {
+        out.push({candidate: loser, id: loser.id, disposition: 'omitted', locus: limit.locus, why: limit.why});
+        continue;
+      }
+      eligible.push(limit ? Object.assign({}, loser, {privateOnly: true}) : loser);
     }
 
-    // RG 113: the season first, then the order of the table. An entry with no
-    // row of its own — a commemoration the calendar inscribes — has no place in
-    // the table and goes last.
-    const LAST = Number.MAX_SAFE_INTEGER;
-    const place = (one) => one.afterRow != null ? one.afterRow + 0.5 : one.row == null ? LAST : one.row;
+    // RG 113: the season first, then the order of the table.
+    const place = commemorationPlace(rubrics, eligible);
     eligible.sort(function (a, b) {
       if (Boolean(a.beforeOthers) !== Boolean(b.beforeOthers)) return a.beforeOthers ? -1 : 1;
       const seasonal = (b.basis.de_tempore ? 1 : 0) - (a.basis.de_tempore ? 1 : 0);
@@ -1768,9 +1801,10 @@
         disposition: 'commemorated',
         kind: privileged ? 'privileged' : 'ordinary',
         locus: loser.basis.commemoration_locus || (rubrics.commemoration.privileged || {}).locus || null,
-        why: privileged
-          ? 'a privileged commemoration, made in every Mass'
-          : 'an ordinary commemoration, made at Lauds, at the conventual Mass and at every Low Mass'
+        why: loser.privateOnly ? restricted(rubrics, winner, loser).why
+          : ((rubrics.commemoration || {}).kinds || {}).admitted_why || (privileged
+            ? 'a privileged commemoration, made in every Mass'
+            : 'an ordinary commemoration, made at Lauds, at the conventual Mass and at every Low Mass')
       });
     }
 
@@ -1841,7 +1875,8 @@
         kind: one.basis.commemoration === 'privileged' ? 'privileged commemoration' : 'ordinary commemoration',
         why: one.basis.why,
         locus: one.basis.commemoration_locus || null,
-        conclusion: 'a second conclusion'
+        conclusion: 'a second conclusion',
+        ...(one.privateOnly ? {private_only: ((rubrics.commemoration || {}).restricted || {}).private_note} : {})
       });
     });
     (groups || []).forEach(function (group) {
@@ -2397,8 +2432,6 @@
     const rosaryOffice = rosaryRule && winner && winner.source === 'index' &&
       winner.key === rosaryRule.principal && monthDay(isoDate) === rosaryRule.month_day;
     const placed = winner && (rubrics.orations || {}).placed_commemorations;
-    const inTheMass = placed && low.commemorations.some((one) =>
-      placed.natures.includes(one.basis.nature) || placed.masses.includes(candidateOrationKey(one)));
     const ceilings = commemorates
       ? { low_mass: low.ceiling, sung_non_conventual: sung ? sung.ceiling : null }
       : null;
@@ -2557,9 +2590,10 @@
       }} : rosaryOffice ? {oration_execution: {
         scope: 'dated-mass-of-office', occasion: 'private-mass-of-the-rosary', principal: rosaryRule.principal,
         commemorated: rosaryRule.ordered, slots: ['Collect', 'Secret', 'Postcommunion'], locus: rosaryRule.locus
-      }} : inTheMass ? {oration_execution: {
+      }} : placed && low.commemorations.length ? {oration_execution: {
         scope: 'dated-mass-of-office', occasion: 'commemorations-of-the-day', principal: candidateOrationKey(winner),
-        commemorated: low.commemorations.map(candidateOrationKey), slots: placed.slots, locus: placed.locus
+        commemorated: low.commemorations.map(candidateOrationKey), slots: placed.slots, locus: placed.locus,
+        lessons: placed.multiple_lessons
       }} : {}),
       ceilings: ceilings,
       extras: extras,

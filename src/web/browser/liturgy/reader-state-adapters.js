@@ -3009,7 +3009,11 @@
   }
 
   function withOrationGroups(events, branch, readable, mass, request, structure, projectMember, dayContext) {
-    if (!branch.settled || readable.state !== 'said' || !branch.oration_execution) {
+    // The Mass of a commemorated feria or vigil, taken by the priest's choice,
+    // has the commemorations of the day too.
+    const commemorated = branch.oration_execution && branch.oration_execution.commemorated;
+    const taken = readable.state === 'option' && Array.isArray(commemorated) && commemorated.includes(mass.key);
+    if (!branch.settled || !(readable.state === 'said' || taken) || !branch.oration_execution) {
       return withInseparableGroups(events, branch, readable, mass, request, structure);
     }
     const properEvents = [];

@@ -173,12 +173,13 @@
         ...(event.orationGroups ? {orationGroups: event.orationGroups.map(function (group) {
           if (group.count !== 1 || !Array.isArray(group.members) ||
               (group.kind === 'inseparable' ? group.members.length !== 2 :
-                group.kind === 'commemoration' ? group.members.length !== 1 : true)) {
+                group.kind === 'commemoration' ? group.members.length !== (group.absent ? 0 : 1) : true)) {
             fail('a counted oration needs its exact source owners');
           }
           return {kind: group.kind, count: group.count, conclusion: group.conclusion, locus: group.locus,
             conclusion_group: group.conclusion_group || null,
             execution: group.execution || null,
+            ...(group.absent ? {absent: group.absent, label: root.Triptych?.titleOf ? root.Triptych.titleOf(group.of_name).text : group.of_name} : {}),
             members: group.members.map(function (member) {
               return {id: member.id, label: member.of_name && root.Triptych?.titleOf ? root.Triptych.titleOf(member.of_name).text : member.of_name, selected: selectedFacts(member.selected),
                 sourceHooks: sourceFacts(member.sourceHooks),
@@ -463,7 +464,7 @@
     }
     if (event.orationContext) add(T.orationContextText(event.orationContext));
     (event.orationGroups || []).forEach(function (group) {
-      const names = group.members.map(function (one) { return one.label; }).filter(Boolean);
+      const names = group.members.concat(group.absent ? [group] : []).map(function (one) { return one.label; }).filter(Boolean);
       add(group.kind === 'inseparable'
         ? 'Two prayers are said together here and count as one' + (names.length ? ': ' + joined(names) : '') + '.'
         : 'A commemoration is added' + (names.length ? ': ' + joined(names) : '') + '.');
@@ -855,6 +856,7 @@
         fact(facts, 'Conclusion group', group.conclusion_group);
         fact(facts, 'Execution text', group.execution && group.execution.state);
         fact(facts, 'Group basis', group.locus);
+        if (group.absent) fact(facts, 'Prayer owner', group.label + ': ' + group.absent);
         group.members.forEach(function (member) {
           fact(facts, 'Prayer owner', member.label);
           fact(facts, 'Prayer availability', member.selected && member.selected.availability);

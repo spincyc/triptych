@@ -2270,6 +2270,85 @@
     });
   }
 
+  /** The rows of a Mass that its date appoints, or all of them where no fact decides. */
+  function appointedRows(owner, context) {
+    let prepared;
+    try { prepared = prepareProperAppointments(owner.rows, {
+      calendar: context.calendar, entrance: 'day', mass: owner.key,
+      date: context.date || null, season: context.season || null,
+      facts: context.facts || {}, choices: {}, sourcePaths: owner.sourcePaths || []
+    }); } catch (_error) { return owner.rows; }
+    return prepared.rows.map(function (one) {
+      return owner.rows.find(function (row) { return row.sourceIndex === one.sourceIndex; });
+    });
+  }
+
+  /** The prayer a Mass gives for one slot: the first printed, by its plain name if it has one. */
+  function firstPrayer(rows, slot) {
+    const held = rows.filter(function (row) {
+      return semanticProperId(row.proper, true) === semanticProperId({name: slot}, true);
+    });
+    return held.find(function (row) { return row.proper.name === slot; }) || held[0] || null;
+  }
+
+  /** Which prayer this is, wherever a Mass takes it from. */
+  function prayerIdentity(proper) {
+    const words = proper.text || ((proper.translations || []).find(function (one) { return one.lang === 'en'; }) || {}).text;
+    return words ? words.toLowerCase().replace(/[^\p{L}]+/gu, ' ').trim() : null;
+  }
+
+  /**
+   * The commemorations of an older Mass, each after the prayers before it. A
+   * prayer that is not held, or was already said, is named in its place.
+   */
+  function commemorationPlan(rows, context, fail) {
+    const execution = context.execution;
+    let series = context.series || [];
+    if (context.calendar !== 'roman-pre-1955' || execution.scope !== 'dated-mass-of-office' ||
+        typeof execution.locus !== 'string' || !execution.locus.trim() ||
+        JSON.stringify(execution.slots) !== JSON.stringify(['Collect', 'Secret', 'Postcommunion']) ||
+        !series.length || series[0].source_key !== execution.principal ||
+        series.some(function (row, index) { return row.position !== index + 1; }) ||
+        JSON.stringify(series.slice(1, 1 + execution.commemorated.length).map(function (row) { return row.source_key; })) !==
+          JSON.stringify(execution.commemorated)) {
+      fail('unsupported-oration-context', 'the older Mass needs its admitted commemorations in their order');
+    }
+    // A priest who takes the Mass of a commemorated feria or vigil commemorates
+    // the Office of the day in its stead.
+    if (context.mainKey !== execution.principal) {
+      const chosen = series.find(function (row) { return row.source_key === context.mainKey; });
+      if (!chosen) return [];
+      series = [chosen].concat(series.filter(function (row) { return row !== chosen; }));
+    }
+    const mass = rows.map(properRow);
+    const secret = firstPrayer(mass, 'Secret');
+    const beforeOffertory = mass.filter(function (row) { return !secret || row.sourceIndex < secret.sourceIndex; });
+    const later = execution.lessons && beforeOffertory.filter(function (row) {
+      return row.proper.name === execution.lessons.prayer_name;
+    }).pop();
+    return execution.slots.map(function (slot) {
+      const first = firstPrayer(mass, slot);
+      const anchor = slot === 'Collect' && later || first;
+      if (!anchor) return null;
+      const said = new Set([prayerIdentity(first.proper)]);
+      const groups = series.slice(1).map(function (unit, index) {
+        const owner = (context.owners || []).find(function (one) { return one.key === unit.source_key; });
+        const row = owner && firstPrayer(appointedRows(owner, context), slot);
+        const identity = row && prayerIdentity(row.proper);
+        const absent = !row ? 'not-held' : identity && said.has(identity) ? 'said-already' : null;
+        said.add(identity);
+        const last = index === series.length - 2;
+        return {kind: 'commemoration', count: 1, position: index + 2, conclusion: 'a second conclusion',
+          locus: execution.locus, placement_locus: anchor === later ? execution.lessons.locus : execution.locus,
+          slot: slot, conclusion_group: 2, conclusion_final: last, ending: last ? 'said' : 'not-said',
+          of_name: unit.of_name, private_only: unit.private_only || null, absent: absent,
+          members: absent ? [] : [{key: unit.source_key, sourceIndex: row.sourceIndex, proper: row.proper, of_name: unit.of_name}],
+          execution: {state: 'source-wording', unresolved: [], basis: execution.locus}};
+      });
+      return {sourceIndex: anchor.sourceIndex, slot: slot, groups: groups};
+    }).filter(Boolean);
+  }
+
   /**
    * Locate source-owned orations in an already admitted Day series. This does
    * not admit a commemoration, select a Mass, alter words, or supply endings.
@@ -2287,6 +2366,7 @@
     const privateRosary = execution.occasion === 'private-mass-of-the-rosary';
     const ofTheDay = execution.occasion === 'commemorations-of-the-day';
     if (nativityVigil || privateRosary || ofTheDay) {
+      if (ofTheDay) return commemorationPlan(rows, context, fail);
       const series = context.series || [];
       const sunday = new Date(context.date + 'T00:00:00Z').getUTCDay() === 0;
       const commemorations = series.slice(1);
@@ -2315,48 +2395,9 @@
           fail('unsupported-oration-context', 'the private Rosary Mass needs Mark and the four martyrs in printed order');
         }
       }
-      if (ofTheDay) {
-        if (JSON.stringify(commemorations.map(function (row) { return row.source_key; })) !==
-            JSON.stringify(execution.commemorated)) {
-          fail('unsupported-oration-context', 'the commemorations of the day lost their admitted order');
-        }
-        // A book that lacks one of these prayers places none: the page names them.
-        const held = [rows].concat(execution.commemorated.map(function (key) {
-          return ((context.owners || []).find(function (owner) { return owner.key === key; }) || {}).rows || [];
-        }));
-        if (!held.every(function (list) { return execution.slots.every(function (slot) {
-          const matches = list.map(properRow).filter(function (row) {
-            return row.proper.name === slot && formIdOf(row.proper) === 'main';
-          });
-          return matches.length === 1 && !matches[0].proper.appointment_applicability &&
-            !matches[0].proper.ordinary_disposition && !matches[0].proper.source_path_relation;
-        }); })) return [];
-      }
-      return execution.slots.map(function (slot) {
-        function oneSlot(list) {
-          const matches = list.map(properRow).filter(function (row) {
-            return row.proper.name === slot && formIdOf(row.proper) === 'main';
-          });
-          if (matches.length !== 1 || matches[0].proper.appointment_applicability ||
-              matches[0].proper.ordinary_disposition || matches[0].proper.source_path_relation ||
-              (!ofTheDay && matches[0].proper.taken_from)) {
-            fail('oration-source-slot-unbound', 'the dated Mass needs one proper, unqualified main-form ' + slot);
-          }
-          return matches[0];
-        }
-        const anchor = oneSlot(rows);
-        const groups = commemorations.map(function (unit, index) {
-          const owners = (context.owners || []).filter(function (owner) { return owner.key === unit.source_key; });
-          if (owners.length !== 1) fail('oration-source-slot-unbound', 'the appointed prayer owner is missing or ambiguous');
-          const row = oneSlot(owners[0].rows);
-          const member = {key: unit.source_key, sourceIndex: row.sourceIndex, proper: row.proper, of_name: unit.of_name};
-          return {kind: 'commemoration', count: 1, position: unit.position, conclusion: unit.conclusion,
-            locus: execution.locus, placement_locus: execution.locus, slot: slot,
-            conclusion_group: 2, conclusion_final: index === commemorations.length - 1,
-            members: [member], execution: {state: 'source-wording', unresolved: [], basis: execution.locus}};
-        });
-        return {sourceIndex: anchor.sourceIndex, slot: slot, groups: groups};
-      });
+      return commemorationPlan(rows, Object.assign({}, context, {execution: Object.assign({}, execution, {
+        commemorated: commemorations.map(function (row) { return row.source_key; })
+      })}), fail);
     }
     // This is the source-validated Dedication choice descriptor, not a list
     // of slots a caller may waive. Its unresolved Secret has no source seat

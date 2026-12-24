@@ -1178,6 +1178,61 @@ def check_overrides(document: dict, assigned: dict[str, dict], basis_index: dict
     return problems
 
 
+def check_commemoration_rules(document: dict, masses: dict[str, dict],
+                              basis_index: dict[str, int], where: str) -> list[str]:
+    """What the older Mass commemorates, in which order, and how it is said."""
+    problems: list[str] = []
+    rule = document.get("commemoration") or {}
+    rows = {row.get("row") for row in (document.get("precedence") or {}).get("rows") or []}
+
+    def said(entry: object, *fields: str) -> bool:
+        return isinstance(entry, dict) and all(
+            isinstance(entry.get(field), str) and entry[field].strip() for field in fields)
+
+    restricted = rule.get("restricted")
+    if restricted is not None:
+        if not said(restricted, "locus", "private_note") or not isinstance(restricted.get("rules"), list):
+            problems.append(f"{where}: restricted commemorations need a locus, a private note and rules")
+        else:
+            for index, entry in enumerate(restricted["rules"], 1):
+                label = f"{where}: restricted commemoration rule {index}"
+                if not said(entry, "why") or ("rows" in entry) == ("keys" in entry):
+                    problems.append(f"{label} needs a why and either rows or keys")
+                    continue
+                if not set(entry.get("rows") or []) <= rows or not set(entry.get("keys") or []) <= set(masses):
+                    problems.append(f"{label} names an unknown row or Mass")
+                omitted, private = entry.get("omitted"), entry.get("private")
+                if not isinstance(private, list) or not (omitted == "all" or isinstance(omitted, list)):
+                    problems.append(f"{label} must list what is omitted and what is private")
+                    continue
+                named = private + (omitted if isinstance(omitted, list) else [])
+                if len(named) != len(set(named)) or not set(named) <= set(basis_index):
+                    problems.append(f"{label} names a basis twice or an unknown one")
+
+    order = rule.get("order") or {}
+    if "rows" in order and (len(order["rows"]) != len(set(order["rows"])) or not set(order["rows"]) <= rows):
+        problems.append(f"{where}: the order of commemorations names a row twice or an unknown one")
+    companions = order.get("companions")
+    if companions is not None:
+        pairs = companions.get("pairs") or []
+        named = [pair.get("companion") for pair in pairs]
+        declared = ((document.get("kalendarium_bases") or {}).get("companions") or {}).get("keys") or []
+        if (not said(companions, "locus") or sorted(map(str, named)) != sorted(declared)
+                or not all(pair.get("host") in masses and pair.get("companion") in masses for pair in pairs)):
+            problems.append(f"{where}: the commemorated Apostles and their feasts do not match")
+
+    placed = (document.get("orations") or {}).get("placed_commemorations")
+    if placed is not None:
+        parts = {"ending": ("locus",), "repeated": ("locus",), "multiple_lessons": ("locus", "prayer_name")}
+        if (document.get("calendar") != "roman-pre-1955" or not said(placed, "locus")
+                or set(placed) != {"slots", "locus", *parts}
+                or placed["slots"] != ["Collect", "Secret", "Postcommunion"]
+                or not all(said(placed[part], *fields) and set(placed[part]) == set(fields)
+                           for part, fields in parts.items())):
+            problems.append(f"{where}: invalid rule for the commemorations placed in the Mass")
+    return problems
+
+
 def check_mass_choices(document: dict, masses: dict[str, dict], basis_index: dict[str, int],
                        where: str) -> list[str]:
     """A choice the rubrics create, as against a collision they do not resolve.
@@ -1244,15 +1299,7 @@ def check_mass_choices(document: dict, masses: dict[str, dict], basis_index: dic
                 or not all(isinstance(litanies[key], str) and litanies[key].strip() for key in ("locus", "what"))):
             problems.append(f"{where}: invalid commemoration of the Litanies")
 
-    placed = (document.get("orations") or {}).get("placed_commemorations")
-    if placed is not None:
-        if (document.get("calendar") != "roman-pre-1955" or not isinstance(placed, dict)
-                or set(placed) != {"natures", "masses", "slots", "locus"}
-                or placed["slots"] != ["Collect", "Secret", "Postcommunion"]
-                or not set(placed["natures"]) <= {basis.get("nature") for basis in document.get("bases") or []}
-                or not all(key in masses for key in placed["masses"])
-                or not isinstance(placed["locus"], str) or not placed["locus"].strip()):
-            problems.append(f"{where}: invalid rule for the commemorations placed in the Mass")
+    problems.extend(check_commemoration_rules(document, masses, basis_index, where))
 
     for entry in document.get("mass_choices") or []:
         identifier = entry.get("id")

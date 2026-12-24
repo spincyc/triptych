@@ -45,6 +45,13 @@
   font-style: italic;
 }
 
+/* The saint's name, said where a prayer from a Common prints N. */
+.supplied-name {
+  text-decoration: underline dotted;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
 /* A cycle-varying proper keeps each year apart, on the page as in the data: a
    merged list is one the reader cannot tell apart. */
 .cycle {

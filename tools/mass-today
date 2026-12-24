@@ -2239,8 +2239,12 @@ def private_oration_owners(
 def oration_context_for(day: dict, mass: dict, date: str | None = None) -> dict:
     branch = getattr(mass, "_source_branch", {})
     readable = getattr(mass, "_source_readable", {})
+    commemorated = (branch.get("oration_execution") or {}).get("commemorated")
+    # A commemorated feria or vigil whose Mass the priest takes keeps the day's prayers.
+    taken = readable.get("state") == "option" and isinstance(commemorated, list) and mass.get("key") in commemorated
     return {
-        "active": bool(day.get("selected_mass") == mass.get("key") and branch.get("settled") and readable.get("state") == "said"),
+        "active": bool(day.get("selected_mass") == mass.get("key") and branch.get("settled")
+                       and (readable.get("state") == "said" or taken)),
         "calendar": day.get("calendar"), "mainKey": mass.get("key"),
         "date": date, "season": day.get("season"), "facts": mass.get("proper_appointment_facts") or {},
         "execution": branch.get("oration_execution"),
@@ -2961,11 +2965,21 @@ def render_expanded_mass(
                 aside("Oration execution unresolved: printed ending cues are retained; exact intermediate conclusion spans are not established.")
             if 'source-name-placeholder-unbound' in group['execution'].get('unresolved', []):
                 aside("Oration execution unresolved: the source name placeholder is retained; occurrence-specific wording is not established.")
+            if group.get("absent"):
+                aside(f"{group['slot']} — {group['of_name']}: " + (
+                    "this prayer was already said in this Mass; the Missal has another taken."
+                    if group["absent"] == "said-already" else "this edition does not hold this prayer yet."))
             for member in group["members"]:
                 if member["key"] == mass.get("key") and member["sourceIndex"] == event["sourceIndex"]:
                     continue
                 aside(str(member.get("of_name") or member["key"]) + "; conclusion group " + str(group["conclusion_group"]))
                 pour([(member["proper"], seat)], executed.get(event_id(member["key"], member["sourceIndex"])))
+            if group.get("private_only"):
+                aside(group["private_only"])
+            if group.get("ending") and not group.get("absent") and group["position"] == 2 and group["slot"] != "Secret":
+                aside("Before it “Let us pray” is said again.")
+            if group.get("ending") == "not-said" and not group.get("absent"):
+                aside("Its ending is not said: the next prayer follows at once.")
 
     def pour_choice(event):
         selection = event.get("selection") or {"state": "required", "option": None}

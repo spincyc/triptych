@@ -909,8 +909,9 @@
         ' may be said in its place: ' + oration.alternative.what,
         oration.alternative.locus));
     }
+    if (oration.private_only) item.appendChild(reasoningParagraph(oration.private_only));
     const sung = branch.orations && branch.orations.sung_non_conventual;
-    if (branch.sungDiffers && sung && !sung.some(function (one) { return one.of === oration.of; })) {
+    if (!oration.private_only && branch.sungDiffers && sung && !sung.some(function (one) { return one.of === oration.of; })) {
       item.appendChild(reasoningParagraph(
         'Not said at a sung Mass that is not the conventual Mass.'));
     }
@@ -948,7 +949,7 @@
           reasoningOrdinal(oration.position) + ' oration of ' + T.titleOf(oration.of_name).text));
         if (oration.kind) item.appendChild(document.createTextNode(' — ' + oration.kind + '.'));
         const orationMass = (structure.masses || []).find(function (row) {
-          return row.key === oration.of;
+          return row.key === (oration.source_key || oration.of);
         });
         const namedSlot = String(oration.label || '').replace(
           /^(?:second|third|oration \d+)\s+/i, '');
@@ -975,7 +976,7 @@
           ' of ' + T.titleOf(oration.of_name).text));
         if (oration.kind) item.appendChild(document.createTextNode(' — ' + oration.kind + '.'));
         const orationMass = (structure.masses || []).find(function (row) {
-          return row.key === oration.of;
+          return row.key === (oration.source_key || oration.of);
         });
         const matching = orationMass && (orationMass.propers || []).find(function (row) {
           return row.name === slot.slot;
