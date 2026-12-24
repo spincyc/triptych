@@ -2167,6 +2167,20 @@ def proper_rite_coverage(rites: list[dict], slots: list[dict], sections: list[di
             raise SourceError(f"{name}: proper rite {key} cue must immediately precede its before-anchor")
 
 
+def section_name_without(section: dict, elements: list[dict], name: str) -> dict:
+    """The heading of a section in the Masses without the part its name comes from."""
+    rule = section.get("name_without")
+    if rule is None:
+        return {}
+    if (not isinstance(rule, dict) or set(rule) != {"element", "name"}
+            or not isinstance(rule["name"], str) or not rule["name"].strip()):
+        raise SourceError(f"{name}: section {section['key']} name_without needs an element and a name")
+    key = f"{section['key']}/{rule['element']}"
+    if key not in {element["key"] for element in elements}:
+        raise SourceError(f"{name}: section {section['key']} name_without names no element of the section")
+    return {"name_without": {"element": key, "name": rule["name"]}}
+
+
 def move_elements(source: dict, sections: list[dict], name: str) -> None:
     """Stand an element where the Missal's own order has it.
 
@@ -4641,7 +4655,8 @@ def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> d
                 )
             seen_exclusions.add(exclusion["key"])
             exclusions.append(exclusion)
-        sections.append({"key": key, "name": section.get("name") or key, "elements": elements})
+        sections.append({"key": key, "name": section.get("name") or key,
+                         **section_name_without(section, elements, name), "elements": elements})
 
     attach_spanish_study(source, sections, witnesses, restricted, absences, library, name)
     attach_ordinary_witness_links(source, sections, library, name)

@@ -199,6 +199,17 @@ class OlderUsageRules(unittest.TestCase):
             with self.subTest(change=change), self.assertRaises(self.tool.SourceError):
                 move(**change)
 
+    def test_a_section_without_its_namesake_has_another_name(self) -> None:
+        elements = [{"key": "end/gospel"}, {"key": "end/blessing"}]
+        def name(rule: object) -> dict:
+            return self.tool.section_name_without({"key": "end", "name_without": rule}, elements, "demo")
+        self.assertEqual(name({"element": "gospel", "name": "The End"}),
+                         {"name_without": {"element": "end/gospel", "name": "The End"}})
+        self.assertEqual(self.tool.section_name_without({"key": "end"}, elements, "demo"), {})
+        for rule in ({"element": "gospel"}, {"element": "none", "name": "The End"}, {"element": "gospel", "name": ""}):
+            with self.subTest(rule=rule), self.assertRaisesRegex(self.tool.SourceError, "name_without"):
+                name(rule)
+
     def test_each_rule_shows_and_leaves_out_its_parts(self) -> None:
         with tempfile.TemporaryDirectory() as held:
             subprocess.run([sys.executable, str(ROOT / "tools/mass-ordinary"), "structure", "--out", held],

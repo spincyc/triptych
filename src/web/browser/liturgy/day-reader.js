@@ -1976,6 +1976,11 @@
     const ordinals = new Map((result.events || []).map(function (event, ordinal) {
       return [event.id, ordinal];
     }));
+    // This Mass may have another name for a section than the Order of Mass.
+    const sectionName = function (section) {
+      const event = (result.events || []).find(function (one) { return one.id === 'ordinary-section/' + section.key; });
+      return event && event.name || section.name;
+    };
     let currentDivision = null;
     const frameEvents = OrdinaryRenderer.nestGroups((result.events || []).map(function (event) {
       if (event.kind === 'january-prayer') return Object.assign({}, event, {kind: 'proper', januaryEvent: event});
@@ -1988,7 +1993,7 @@
         const ordinal = ordinals.get(event.id);
         const raw = sections.get(event.id.replace(/^ordinary-section\//, ''));
         if (!raw) throw new Error('production Ordinary section is missing for ' + event.id);
-        currentDivision = T.massPartName(raw.name, state.languages.ordinary);
+        currentDivision = T.massPartName(sectionName(raw), state.languages.ordinary);
         const node = exposeReaderLocus(
           semanticNode(T.el('h2', 'mass-subheading ordinary-division', currentDivision), event, ordinal, prefix),
           currentDivision, null
@@ -2092,7 +2097,7 @@
         const label = T.massPartName(event.heading || event.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
         const node = exposeReaderLocus(
           renderProperEvent(event, proper, ordinal, structure, bible, fragments, state, 'h3', prefix, result),
-          unplacedDivision || seatedSection && T.massPartName(seatedSection.name, state.languages.ordinary) ||
+          unplacedDivision || seatedSection && T.massPartName(sectionName(seatedSection), state.languages.ordinary) ||
             currentDivision || 'Appointed propers',
           label
         );

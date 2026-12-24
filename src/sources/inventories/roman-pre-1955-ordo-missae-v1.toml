@@ -557,7 +557,7 @@ exclude_ranges = [
 [[special_mass_frames.seats]]
 id = "holy-saturday-rites"
 before_section = true
-anchor = "praeparatio/in-nomine-patris"
+anchor = "praeparatio/ordinarium-missae-heading"
 where = "before"
 propers = [
   "Blessing of the New Fire",
@@ -1024,6 +1024,7 @@ locus = '"excepta Dominica de Passione, et Dominica Palmarum, in quibus non dici
 [[sections]]
 key = "praeparatio"
 name = "The Priest at the Foot of the Altar"
+name_without = { element = "in-nomine-patris", name = "The Beginning of Mass" }
 artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-praeparatio-en-turn-divided"
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 artifact_latin = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-praeparatio-la-turn-divided"
@@ -4324,6 +4325,7 @@ note = "THE MISSAL'S OWN TEXT. Printed p. lxxiv, PDF p. 84. Compared with the Bo
 [[sections]]
 key = "conclusio"
 name = "The Ablutions and the Last Gospel"
+name_without = { element = "in-principio-erat-verbum", name = "The Ablutions and the End of Mass" }
 artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-conclusio-en-turn-divided"
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 artifact_latin = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-conclusio-la-turn-divided"

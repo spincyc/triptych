@@ -2396,6 +2396,17 @@
     return count;
   }
 
+  /**
+   * A section as this Mass names it. Some are called after a part that not every
+   * Mass has, the prayers at the foot of the altar or the last Gospel; the source
+   * gives the name for the others.
+   */
+  function namedSection(section, shown) {
+    const without = section.name_without;
+    return !without || shown.some((one) => one.element.key === without.element)
+      ? section : Object.assign({}, section, {name: without.name});
+  }
+
   /** The seated frame in reading order, before either renderer presents it. */
   function massEvents(shown, placed) {
     const events = [];
@@ -2428,7 +2439,7 @@
         const opening = closingRows(bucket);
         for (const row of bucket.slice(0, opening)) proper(row, 'seated');
         current = shown[index].section;
-        events.push({ kind: 'begin_section', section: current });
+        events.push({ kind: 'begin_section', section: namedSection(current, shown) });
         for (const row of bucket.slice(opening)) proper(row, 'seated');
       } else {
         for (const row of bucket) proper(row, 'seated');

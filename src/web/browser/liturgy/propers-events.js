@@ -272,7 +272,7 @@
       section: function (event) {
         const raw = sections.get(event.id.replace(/^ordinary-section\//, ''));
         if (!raw) throw new Error('production Ordinary section is missing for ' + event.id);
-        division = T.massPartName(raw.name, state.languages.ordinary);
+        division = T.massPartName(event.name || raw.name, state.languages.ordinary);
         const node = semanticNode(T.el('h2', 'mass-subheading ordinary-division', division),
           event, ordinals.get(event.id));
         node.dataset.readerLocusMajor = division;

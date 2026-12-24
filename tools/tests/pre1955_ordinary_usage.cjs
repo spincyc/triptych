@@ -176,6 +176,12 @@ assert.match(title('John', 1, 1), /The beginning .*St\. John\.$/);
 assert.match(title('Luke', 1, 5, 'la'), /Initium .* Lucam\.$/);
 assert.match(title('Luke', 1, 26, 'la'), /Sequentia .* Lucam\.$/);
 
+// A section keeps no name for a part that this Mass has not.
+const headings = (mass, form) => seating.massEvents(resolve(mass, form).shown, {before: [], buckets: new Map(), after: []})
+  .filter(event => event.kind === 'begin_section').map(event => event.section.name);
+assert(headings('pentecost-10').includes('The Ablutions and the Last Gospel'));
+assert(headings('trinity').includes('The Ablutions and the End of Mass'));
+
 // Whose Gospel stands in St John's place, and where the book leaves it open.
 const source = (mass, office, form = 'main') => {
   const row = seating.lastGospelSource(ordinary, {calendar: edition, mass, formId: form}, office &&

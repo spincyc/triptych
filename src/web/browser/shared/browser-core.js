@@ -1856,6 +1856,7 @@ window.Triptych = (function () {
     'The Lessons and the Offertory': 'Las lecturas y el ofertorio', 'The Prefaces': 'Los prefacios',
     'The Canon of the Mass': 'Canon de la misa', 'The Communion': 'La comunión',
     'The Ablutions and the Last Gospel': 'Las abluciones y el último Evangelio',
+    'The Beginning of Mass': 'Comienzo de la misa', 'The Ablutions and the End of Mass': 'Las abluciones y el final de la misa',
     'The Introductory Rites': 'Ritos iniciales', 'The Liturgy of the Word': 'Liturgia de la Palabra',
     'The Creed and the Universal Prayer': 'Credo y oración universal',
     'The Preparation of the Gifts': 'Preparación de los dones', 'The Eucharistic Prayer': 'Plegaria eucarística',
