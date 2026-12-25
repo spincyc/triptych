@@ -3073,7 +3073,10 @@ class _MissalBibliography:
         if not isinstance(payload, dict) or not isinstance(payload.get("calendar"), str):
             return public
         calendar = payload["calendar"]
-        ordinary = parts == ("structure", "ordinary", calendar + ".json")
+        ordinary = parts in {
+            ("structure", "ordinary", calendar + ".json"),
+            ("structure", "ordinary", calendar + ".json.gz"),
+        }
         monolith = parts in {
             ("structure", "propers", calendar + ".json"),
             ("structure", "propers", calendar + ".json.gz"),

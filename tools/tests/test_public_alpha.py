@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from contextlib import redirect_stderr, redirect_stdout
+import gzip
 import hashlib
 import html
 import importlib.machinery
@@ -2740,7 +2741,11 @@ class PublicAlphaTest(unittest.TestCase):
                 )
 
     def test_missal_consultation_matches_ordinary_owner_and_preserves_quarantine(self):
-        relative = "src/web/data/structure/ordinary/postconciliar.json"
+        for name in ("postconciliar.json", "postconciliar.json.gz"):
+            with self.subTest(name=name):
+                self.check_ordinary_consultation("src/web/data/structure/ordinary/" + name)
+
+    def check_ordinary_consultation(self, relative):
         link = {"source_id": "artifact.fixture.icel", "edition_label": "ICEL fixture edition",
                 "locus": "The introductory rites, p. 2", "url": "https://example.org/book.pdf#page=2",
                 "language": "en", "languages": ["en"], "scope": "ordinary", "rights_status": "restricted"}
@@ -2748,6 +2753,9 @@ class PublicAlphaTest(unittest.TestCase):
             doc = {"schema": "triptych-ordinary-structure/v1", "calendar": "postconciliar",
                    "sections": [{"elements": [{"key": owner, "missal_witness_links": [candidate]}]}]}
             self.write_json(relative, doc)
+            if relative.endswith(".gz"):
+                packed = self.root / relative
+                packed.write_bytes(gzip.compress(packed.read_bytes(), mtime=0))
             self.tool.validate_liturgical_public_data(self.root / relative)
 
         table = {"introitus/signum": [link]}
