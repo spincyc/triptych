@@ -807,8 +807,13 @@ class PublisherTest(unittest.TestCase):
 
     def test_planned_tokens_become_tags_in_text_only(self):
         marked = self.tool.mark_planned_tags(
-            '<p>Previsto · <a href="x" title="Previsto">a</a> <code>Previsto</code> Previstos</p>', "es-US")
-        self.assertEqual(marked.count('class="planned-tag"'), 1)
+            '<p>Previsto · <a href="x" title="Previsto">a</a> <code>Previsto</code> Previstos</p>'
+            '<table><tbody><tr><td data-label="Claude" class="catalogue-absent">Previsto</td>'
+            '<td data-label="Gemini">Previsto · <a href="../../web/gemini/x.html">en inglés</a></td></tr></tbody></table>',
+            "es-US",
+        )
+        self.assertEqual(marked.count('class="planned-tag"'), 2)
+        self.assertIn('<td data-label="Claude" class="catalogue-absent">Previsto</td>', marked)
         self.assertIn('title="Previsto"', marked)
         self.assertIn("<code>Previsto</code>", marked)
 

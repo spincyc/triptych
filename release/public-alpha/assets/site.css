@@ -387,6 +387,16 @@ a { color: var(--rubric); text-decoration-thickness: 0.07em; text-underline-offs
 a:hover { color: var(--rubric-dark); }
 a:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 3px; }
 
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 .skip-link {
   position: fixed;
   left: 1rem;
@@ -1178,7 +1188,10 @@ html:has(.page-catalog, .page-home) { scroll-behavior: auto; }
    a long descriptive one until a two-word name broke in two (2026-11-16). A
    long title still wraps. Narrow screens reflow the row instead (below). */
 @media (min-width: 761px) {
-  .catalogue-table td:has(> a) { min-width: 10.5rem; }
+  .catalogue-table:not(.catalogue-propers) td:has(> a) { min-width: 10.5rem; }
+}
+@media (min-width: 64rem) {
+  .catalogue-propers td:has(> a) { min-width: 9.5rem; }
 }
 /* A work's title and descriptive notes sit in the reading face; provider links,
    identifiers, and format labels stay in the interface face. */
@@ -1205,8 +1218,8 @@ html:has(.page-catalog, .page-home) { scroll-behavior: auto; }
 }
 /* The links of one cell, in source order, separated by a quiet middle dot. */
 .catalogue-sep { color: var(--hairline-strong); }
-/* Inline Lectionary cycle tag (`Year A`, `Year B`, `Year C`) keeps one row per
-   Sunday in the postconciliar table without repeating the Sunday title. */
+/* Inline Lectionary cycle tag (`Year A`, `Year B`, `Year C`, `Years A–C`) keeps
+   one row per Sunday in the postconciliar table without repeating the Sunday title. */
 .catalogue-cycle {
   display: inline-block;
   margin-right: 0.35em;
@@ -1219,6 +1232,240 @@ html:has(.page-catalog, .page-home) { scroll-behavior: auto; }
 /* Planned or absent editions are a status, set apart from the links in words
    and in tone, never by colour alone. */
 .catalogue-table .catalogue-absent { color: var(--muted); font-size: 0.88rem; font-style: italic; }
+
+/* ---- Condensed propers tables across both rites + postconciliar cycle bar ---- */
+.propers-cycle-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.9rem;
+  margin: 1.15rem 0 0.35rem;
+  padding: 0.55rem 0;
+  border-top: 2px solid var(--section-accent, var(--rubric));
+  border-bottom: 1px solid var(--hairline);
+  font-family: var(--font-ui);
+  font-size: var(--text-ui);
+}
+.propers-cycle-bar[hidden],
+.propers-cycle-notice[hidden] { display: none; }
+.propers-cycle-bar__label {
+  color: var(--section-ink, var(--muted));
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.015em;
+}
+.propers-cycle-bar__group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+.propers-cycle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  min-height: var(--control-compact);
+  padding: 0.2rem 0.65rem;
+  border: 1px solid var(--hairline-strong);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  font-size: var(--text-ui);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+.propers-cycle-btn:hover {
+  border-color: var(--section-accent, var(--rubric));
+  background: color-mix(in srgb, var(--section-accent, var(--rubric)) 8%, var(--surface));
+  color: var(--section-ink, var(--rubric-dark));
+}
+.propers-cycle-btn[aria-pressed="true"] {
+  border-color: var(--section-accent, var(--rubric));
+  background: color-mix(in srgb, var(--section-accent, var(--rubric)) 14%, var(--surface));
+  color: var(--section-ink, var(--rubric-dark));
+  font-weight: 600;
+}
+.propers-cycle-count {
+  color: var(--muted);
+  font-size: 0.85em;
+  font-weight: 500;
+}
+.propers-cycle-btn[aria-pressed="true"] .propers-cycle-count {
+  color: inherit;
+  opacity: 0.85;
+}
+.propers-cycle-notice {
+  flex-basis: 100%;
+  margin: 0.2rem 0 0;
+  padding: 0.35rem 0.6rem;
+  border-left: 3px solid var(--notice);
+  background: var(--notice-bg);
+  color: var(--notice);
+  font-size: var(--text-sm);
+}
+.propers-cycle-btn:focus-visible,
+.catalogue-gap-toggle:focus-visible,
+.catalogue-cycle-jump:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.catalogue-propers {
+  --catalogue-cell-padding: 0.45rem 0.65rem;
+  font-size: 0.9rem;
+  line-height: 1.42;
+}
+.catalogue-propers tbody td:not(:last-child):has(> strong) {
+  font-size: 1.02rem;
+  line-height: 1.32;
+}
+.catalogue-propers tr[hidden] { display: none !important; }
+.catalogue-propers tbody tr.catalogue-row-absent > td { padding-block: 0.28rem; }
+.catalogue-propers tbody tr.catalogue-row-absent > td:has(> strong) {
+  color: var(--ink-soft);
+  font-size: 0.94rem;
+}
+.catalogue-propers tbody tr.catalogue-row-absent > td > strong { font-weight: 500; }
+.catalogue-row-cycle {
+  display: inline-block;
+  margin-left: 0.45em;
+  padding: 0.02rem 0.38rem;
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius);
+  background: var(--panel);
+  color: var(--muted);
+  font-family: var(--font-ui);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.35;
+  white-space: nowrap;
+  vertical-align: 0.08em;
+}
+.catalogue-row-cycle[hidden] { display: none; }
+.catalogue-cycle-entry {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.1rem 0.4rem;
+}
+.catalogue-cycle-entry + .catalogue-cycle-entry {
+  margin-top: 0.25rem;
+  padding-top: 0.25rem;
+  border-top: 1px dotted var(--hairline);
+}
+.catalogue-cycle-entry[hidden] { display: none; }
+.catalogue-cycle-links { min-width: 0; flex: 1 1 auto; }
+.catalogue-row-uniform-cycle .catalogue-cycle { display: none; }
+.catalogue-propers[data-active-cycle]:not([data-active-cycle="all"]) .catalogue-cycle-entry:not([data-cycle="abc"]) > .catalogue-cycle {
+  display: none;
+}
+.catalogue-propers .catalogue-sep { color: color-mix(in srgb, var(--muted) 70%, transparent); }
+.catalogue-mass-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.05rem 0.45rem;
+}
+.catalogue-mass-line + .catalogue-mass-line { margin-top: 0.16rem; }
+.catalogue-mass-label {
+  min-width: 3.3rem;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.catalogue-mass-links { min-width: 0; }
+.catalogue-cycle-fallback {
+  color: var(--muted);
+  font-size: 0.84rem;
+  font-style: italic;
+}
+.catalogue-cycle-other { font-style: normal; font-size: 0.8rem; }
+.catalogue-cycle-jump {
+  padding: 0 0.15rem;
+  border: 0;
+  background: transparent;
+  color: var(--section-ink, var(--rubric-dark));
+  font: 500 0.8rem/1.3 var(--font-ui);
+  font-style: normal;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+  text-underline-offset: 0.14em;
+  cursor: pointer;
+}
+.catalogue-cycle-jump:hover { text-decoration-color: currentColor; }
+
+.catalogue-propers tbody tr.catalogue-season > th {
+  padding: 0.75rem 0.65rem 0.35rem;
+  border-bottom: 1px solid var(--hairline-strong);
+  background: color-mix(in srgb, var(--section-accent, var(--rubric)) 4%, var(--surface));
+  color: var(--section-ink, var(--rubric-dark));
+  font-family: var(--font-ui);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.catalogue-propers tbody tr.catalogue-season:first-child > th { padding-top: 0.45rem; }
+.catalogue-season-count {
+  float: right;
+  color: var(--muted);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.catalogue-propers tbody tr.catalogue-gap-summary > td {
+  width: auto;
+  padding: 0.35rem 0.65rem;
+  background: var(--panel);
+  border-bottom: 1px solid var(--hairline);
+  color: var(--muted);
+  font-family: var(--font-ui);
+  font-size: var(--text-sm);
+  white-space: normal;
+}
+.catalogue-gap-summary__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.35rem 0.75rem;
+}
+.catalogue-gap-summary__inner > * { min-width: 0; overflow-wrap: break-word; }
+.catalogue-gap-summary__range { color: var(--ink-soft); font-weight: 500; }
+.catalogue-gap-summary__count { font-style: italic; font-variant-numeric: tabular-nums; margin-inline-end: auto; }
+.catalogue-gap-toggle {
+  min-height: 1.9rem;
+  padding: 0.1rem 0.55rem;
+  border: 1px solid var(--hairline-strong);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--ink);
+  font: 500 var(--text-sm)/1.25 var(--font-ui);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.catalogue-gap-toggle:hover {
+  border-color: var(--section-accent, var(--rubric));
+  color: var(--section-ink, var(--rubric-dark));
+}
+@media (pointer: coarse), (max-width: 47.5rem) {
+  .catalogue-gap-toggle { min-height: var(--control-min); padding-inline: 0.75rem; }
+}
+@media (forced-colors: active) {
+  .propers-cycle-btn,
+  .catalogue-gap-toggle { border-color: ButtonText; }
+  .propers-cycle-btn[aria-pressed="true"] {
+    forced-color-adjust: none;
+    background: Highlight;
+    color: HighlightText;
+    border-color: Highlight;
+  }
+  .catalogue-row-cycle { border-color: CanvasText; }
+  .propers-cycle-btn:focus-visible,
+  .catalogue-gap-toggle:focus-visible,
+  .catalogue-cycle-jump:focus-visible { outline-color: Highlight; }
+}
 /* An output without a web reader opens its print page, and says so. The mark
    is part of the link's name; as an inline block it takes no underline, and
    its leading space (kept for unstyled text) collapses into the margin. */
@@ -1628,27 +1875,28 @@ a.footnote-backref { text-decoration: none; }
   }
   :is(.catalogue-details-2, .catalogue-details-3, .catalogue-details-4) tbody td:has(> strong) { padding-bottom: 0.1rem; }
   /* In a narrow column a cell's several links stack, one per line, instead of
-     wrapping around their separators. */
-  .catalogue-table td:has(> .catalogue-sep) > a { display: block; width: fit-content; margin-block: 0.1rem 0.3rem; }
-  .catalogue-table td > .catalogue-sep { display: none; }
-  .catalogue-table td > .catalogue-cycle { display: block; margin-top: 0.4rem; margin-right: 0; }
-  .catalogue-table td > .catalogue-cycle:first-child { margin-top: 0; }
-  .catalogue-table td > br:has(+ .catalogue-cycle) { display: none; }
+     wrapping around their separators. Propers tables stack providers at full
+     width below, so their links remain horizontal with separators. */
+  .catalogue-table:not(.catalogue-propers) td:has(> .catalogue-sep) > a { display: block; width: fit-content; margin-block: 0.1rem 0.3rem; }
+  .catalogue-table:not(.catalogue-propers) td > .catalogue-sep { display: none; }
+  .catalogue-table:not(.catalogue-propers) td > .catalogue-cycle { display: block; margin-top: 0.4rem; margin-right: 0; }
+  .catalogue-table:not(.catalogue-propers) td > .catalogue-cycle:first-child { margin-top: 0; }
+  .catalogue-table:not(.catalogue-propers) td > br:has(+ .catalogue-cycle) { display: none; }
   /* The reflowed head is a compact key to the row below, not a second row. */
   :is(.catalogue-details-2, .catalogue-details-3, .catalogue-details-4) thead tr { padding-block: 0.3rem; }
   :is(.catalogue-details-2, .catalogue-details-3, .catalogue-details-4) thead th { padding-block: 0.15rem; }
   .catalogue-table-id tbody td:first-child { width: auto; }
-  :is(.catalogue-details-2, .catalogue-details-3, .catalogue-details-4):not(.catalogue-table-handbooks) tr > :first-child { grid-column: 1 / -1; grid-row: 1; }
-  :is(.catalogue-details-2, .catalogue-details-3, .catalogue-details-4):not(.catalogue-table-handbooks) tr > :nth-child(n + 2) { grid-row: 2; }
-  .catalogue-table-id tr { grid-template-columns: 3rem repeat(var(--catalogue-detail-columns), minmax(0, 1fr)); }
-  .catalogue-table-id tr > :first-child { grid-column: 1; }
-  .catalogue-table-id tr > :nth-child(2) { grid-column: 2 / -1; grid-row: 1; }
+  :is(.catalogue-details-2, .catalogue-details-3, .catalogue-details-4):not(.catalogue-table-handbooks):not(.catalogue-propers) tr > :first-child { grid-column: 1 / -1; grid-row: 1; }
+  :is(.catalogue-details-2, .catalogue-details-3, .catalogue-details-4):not(.catalogue-table-handbooks):not(.catalogue-propers) tr > :nth-child(n + 2) { grid-row: 2; }
+  .catalogue-table-id:not(.catalogue-propers) tr { grid-template-columns: 3rem repeat(var(--catalogue-detail-columns), minmax(0, 1fr)); }
+  .catalogue-table-id:not(.catalogue-propers) tr > :first-child { grid-column: 1; }
+  .catalogue-table-id:not(.catalogue-propers) tr > :nth-child(2) { grid-column: 2 / -1; grid-row: 1; }
   /* Non-propers ID tables keep detail cells aligned under the title column
      instead of auto-placing cell 3 into the narrow 3rem ID track. */
-  :where(.catalogue-table-id:not(.catalogue-table-notes)) tr > :nth-child(3) { grid-column: 2; }
-  :where(.catalogue-table-id:not(.catalogue-table-notes)) tr > :nth-child(4) { grid-column: 3; }
-  :where(.catalogue-table-id:not(.catalogue-table-notes)) tr > :nth-child(5) { grid-column: 4; }
-  :where(.catalogue-table-id:not(.catalogue-table-notes)) tr > :nth-child(6) { grid-column: 5; }
+  :where(.catalogue-table-id:not(.catalogue-table-notes):not(.catalogue-propers)) tr > :nth-child(3) { grid-column: 2; }
+  :where(.catalogue-table-id:not(.catalogue-table-notes):not(.catalogue-propers)) tr > :nth-child(4) { grid-column: 3; }
+  :where(.catalogue-table-id:not(.catalogue-table-notes):not(.catalogue-propers)) tr > :nth-child(5) { grid-column: 4; }
+  :where(.catalogue-table-id:not(.catalogue-table-notes):not(.catalogue-propers)) tr > :nth-child(6) { grid-column: 5; }
   .catalogue-table-notes.catalogue-details-2:not(.catalogue-table-handbooks) tr {
     grid-template-columns: minmax(3rem, 1fr) minmax(0, 3fr);
   }
@@ -1710,27 +1958,74 @@ a.footnote-backref { text-decoration: none; }
     grid-row: auto;
     padding-top: 0.4rem;
   }
-  .catalogue-propers tr > :nth-last-child(2) { grid-column: 1; }
-  .catalogue-propers tr > :last-child { grid-column: 2; }
-  .catalogue-propers-id tr { grid-template-columns: 2.1rem repeat(2, minmax(0, 1fr)); }
-  .catalogue-propers-id tr > :first-child { grid-column: 1; }
-  .catalogue-propers-id tr > :nth-child(2) { grid-column: 2 / -1; grid-row: 1; }
-  .catalogue-propers-id tr > :nth-last-child(2) { grid-column: 2; }
-  .catalogue-propers-id tr > :last-child { grid-column: 3; }
-  .catalogue-propers-3 tr > :nth-last-child(3) { grid-column: 1; }
-  .catalogue-propers-3 tr > :nth-last-child(2) { grid-column: 2; }
-  .catalogue-propers-3 tr > :last-child { grid-column: 3; }
-  .catalogue-propers-3.catalogue-propers-id tr { grid-template-columns: 2.1rem repeat(3, minmax(0, 1fr)); }
-  .catalogue-propers-3.catalogue-propers-id tr > :nth-last-child(3) { grid-column: 2; }
-  .catalogue-propers-3.catalogue-propers-id tr > :nth-last-child(2) { grid-column: 3; }
-  .catalogue-propers-3.catalogue-propers-id tr > :last-child { grid-column: 4; }
-  .catalogue-propers-id.catalogue-propers-id-wide tr {
-    grid-template-columns: 3.7rem repeat(2, minmax(0, 1fr));
+  /* Propers tables stack each provider across the full width with an inline
+     provider label (matching Seasonal Handbooks) so links stay readable and
+     never collapse into narrow slivers at 320px. */
+  .catalogue-propers thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
-  .catalogue-propers-id.catalogue-propers-id-wide tr > :first-child { padding-right: 0.35rem; }
-  .catalogue-propers-3.catalogue-propers-id.catalogue-propers-id-wide tr {
-    grid-template-columns: 3.7rem repeat(3, minmax(0, 1fr));
+  .catalogue-propers tbody tr {
+    grid-template-columns: minmax(0, 1fr);
+    padding-block: 0.42rem;
   }
+  .catalogue-propers tbody tr > :is(th, td) {
+    grid-column: 1 / -1;
+    grid-row: auto;
+    padding: 0.14rem 0.2rem;
+    overflow-wrap: break-word;
+  }
+  .catalogue-propers.catalogue-propers-id tbody tr:not(.catalogue-season):not(.catalogue-gap-summary) {
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: 0.45rem;
+  }
+  .catalogue-propers.catalogue-propers-id tbody tr:not(.catalogue-season):not(.catalogue-gap-summary) > td:first-child {
+    grid-column: 1;
+    grid-row: 1;
+    padding-right: 0.1rem;
+  }
+  .catalogue-propers.catalogue-propers-id tbody tr:not(.catalogue-season):not(.catalogue-gap-summary) > td:nth-child(2) {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .catalogue-propers tbody tr > td[data-label] {
+    display: grid;
+    grid-template-columns: 4.5rem minmax(0, 1fr);
+    align-items: baseline;
+    gap: 0.15rem 0.55rem;
+  }
+  .catalogue-propers tbody tr > td[data-label]::before {
+    grid-column: 1;
+    content: attr(data-label);
+    color: var(--table-head-ink);
+    font-family: var(--font-ui);
+    font-size: 0.78rem;
+    font-weight: 600;
+    font-style: normal;
+    letter-spacing: 0.02em;
+  }
+  .catalogue-propers tbody tr > td[data-label] > * { grid-column: 2; }
+  .catalogue-propers tbody tr > td[data-label] a { padding-block: 0.18rem; }
+  /* Collapse all-Planned rows on narrow screens to one muted status line
+     instead of repeating three identical Planned provider lines. */
+  .catalogue-propers tbody tr.catalogue-row-absent { padding-block: 0.3rem; }
+  .catalogue-propers tbody tr.catalogue-row-absent > td[data-label]:not(.catalogue-absent-filtered) ~ td[data-label]:not(.catalogue-absent-filtered) {
+    display: none;
+  }
+  .catalogue-propers tbody tr.catalogue-row-absent:not(:has(.catalogue-absent-filtered)) > td[data-label] {
+    display: block;
+  }
+  .catalogue-propers tbody tr.catalogue-row-absent:not(:has(.catalogue-absent-filtered)) > td[data-label]::before {
+    display: none;
+  }
+  .catalogue-propers tbody tr.catalogue-season { padding-block: 0; }
+  .catalogue-propers tbody tr.catalogue-season > th { padding: 0.65rem 0.3rem 0.3rem; }
+  .catalogue-propers tbody tr.catalogue-gap-summary { padding-block: 0; }
+  .catalogue-propers tbody tr.catalogue-gap-summary > td { padding: 0.35rem 0.3rem; }
   /* The dossier's four columns need up to about 570px of unbreakable words,
      against 342px of measure at a 390px phone, so each row is set as two lines
      of two: its unit and citation over its location and date, beneath a header
@@ -1788,8 +2083,18 @@ a.footnote-backref { text-decoration: none; }
 }
 
 @media (max-width: 24rem) {
-  .catalogue-table-handbooks tbody tr > td[data-label] {
+  .catalogue-table-handbooks tbody tr > td[data-label],
+  .catalogue-propers tbody tr > td[data-label] {
     grid-template-columns: minmax(0, 1fr);
+  }
+  .catalogue-propers tbody tr > td[data-label] > * {
+    grid-column: 1;
+  }
+  .catalogue-row-cycle,
+  .catalogue-gap-toggle,
+  .propers-cycle-btn {
+    max-width: 100%;
+    white-space: normal;
   }
 }
 
@@ -1983,10 +2288,15 @@ a.footnote-backref { text-decoration: none; }
 }
 
 @media print {
-  .language-switch, .site-header nav, .release-banner, .site-footer, .skip-link, .reading-plan .period-nav, .ics-year-bar { display: none; }
+  .language-switch, .site-header nav, .release-banner, .site-footer, .skip-link, .reading-plan .period-nav, .ics-year-bar, .propers-cycle-bar, .catalogue-gap-summary, .catalogue-cycle-fallback { display: none !important; }
   body, .page-shell { background: #fff; }
   .page-shell { max-width: none; margin: 0; padding: 0; border: 0; box-shadow: none; }
   .catalogue-table thead { position: static; }
+  .catalogue-propers tr[hidden] { display: table-row !important; }
+  .catalogue-propers .catalogue-cycle-entry[hidden] { display: flex !important; }
+  .catalogue-propers[data-active-cycle]:not([data-active-cycle="all"]) .catalogue-cycle-entry > .catalogue-cycle { display: inline-block !important; }
+  .catalogue-propers[data-active-cycle]:not([data-active-cycle="all"]) .catalogue-row-uniform-cycle .catalogue-cycle { display: none !important; }
+  .catalogue-propers[data-active-cycle]:not([data-active-cycle="all"]) .catalogue-row-cycle[hidden] { display: inline-block !important; }
   .section-toned > h1::before,
   .section-toned > h2::before { color: #777; }
 }

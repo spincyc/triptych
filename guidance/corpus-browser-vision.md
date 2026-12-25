@@ -430,7 +430,20 @@ with an inline provider label below the 760px breakpoint so titles wrap cleanly
 without mid-word chopping; absent-edition styling (`catalogue-absent`) covers
 `Planned`, `Planned with Easter Sunday`, `Unresolved`, and `—`; and non-propers
 ID tables align detail cells under the title column rather than the narrow ID
-track.
+track. Since 2026-12-25 propers tables (`catalogue-propers`) across both rites
+use tighter desktop cell rhythm, subordinated all-`Planned` rows, build-time
+season dividers with published counts, compact `Study · Synthesis · Homily`
+(`Estudio · Síntesis · Homilía`) table link labels, inline-label full-width
+provider stacking below 760px (collapsing all-`Planned` narrow rows to a single
+muted line), and progressive collapsible summary bands for streaks of five or
+more consecutive `Planned` rows (expanded without JavaScript and in print); the
+postconciliar Sunday table adds an open-band four-button segmented cycle bar
+(`All | Year A | Year B | Year C`, defaulting to `All`, `?cycle=` query state
+preserving `#sunday-propers-calendar` and scroll restoration, keeping
+cycle-invariant solemnities visible with explicit cross-cycle cues); and
+Spanish `mark_planned_tags` leaves `<td class="catalogue-absent">` cells as
+muted italic text rather than wrapping them in cross-language `.planned-tag`
+pills.
 
 Breakpoints are discovered from content rather than assigned to device names.
 The foundation prototype's breakpoints are starting hypotheses. Real routes

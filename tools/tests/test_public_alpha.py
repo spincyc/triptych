@@ -4648,7 +4648,8 @@ class PublicAlphaTest(unittest.TestCase):
         self.assertIn('class="catalogue-table catalogue-details-3 catalogue-table-id catalogue-propers catalogue-propers-3 catalogue-propers-id"', marked_short)
         self.assertNotIn("catalogue-propers-id-wide", marked_short)
         css = (Path(__file__).resolve().parents[2] / "release/public-alpha/assets/site.css").read_text(encoding="utf-8")
-        self.assertIn(".catalogue-propers-3.catalogue-propers-id.catalogue-propers-id-wide tr", css)
+        self.assertIn(".catalogue-propers tbody tr > td[data-label]", css)
+        self.assertIn(".propers-cycle-bar", css)
         self.assertIn(".catalogue-table-handbooks tbody tr > td[data-label]", css)
         self.assertIn(".section-white .native-print-actions .native-print-actions__download", css)
 
@@ -4788,6 +4789,87 @@ class PublicAlphaTest(unittest.TestCase):
         desc = self.tool.social_description(rendered, "")
         self.assertIn("1962 and postconciliar Roman rites", desc)
         self.assertNotIn("Eucharistic Books Through History", desc)
+
+    def test_propers_table_emits_cycle_bar_hoisting_mass_lines_and_seasons(self) -> None:
+        table = (
+            "<table><thead><tr><th>Sunday</th><th>ChatGPT</th><th>Claude</th><th>Gemini</th></tr></thead>"
+            "<tbody>"
+            "<tr><td><strong>First Sunday of Advent</strong></td>"
+            "<td>Year B: <a href=\"../web/gpt/propers/pc-s01-year-b.html\">Study</a> · "
+            "<a href=\"../web/gpt/propers/pc-s01-year-b-synthesis.html\">Synthesis</a></td>"
+            "<td>Year B: <a href=\"../web/claude/propers/pc-s01-year-b.html\">Study</a></td>"
+            "<td>Planned</td></tr>"
+            "<tr><td><strong>Nativity of the Lord</strong></td>"
+            "<td>Years A, B, and C<br>Vigil · <a href=\"../web/gpt/propers/pc-s05-abc-vigil.html\">Study</a>"
+            "<br>Day · <a href=\"../web/gpt/propers/pc-s05-abc-day.html\">Study</a></td>"
+            "<td>Planned</td>"
+            "<td>Years A, B, and C<br>Vigil · <a href=\"../web/gemini/propers/pc-s05-abc-vigil.html\">Study</a></td></tr>"
+            "<tr><td><strong>Eighteenth Sunday in Ordinary Time</strong></td>"
+            "<td>Year A: <a href=\"../web/gpt/propers/pc-s44-year-a.html\">Study</a>"
+            "<br>Year B: <a href=\"../web/gpt/propers/pc-s44-year-b.html\">Study</a>"
+            "<br>Year C: <a href=\"../web/gpt/propers/pc-s44-year-c.html\">Study</a></td>"
+            "<td>Planned</td><td>Planned</td></tr>"
+            "<tr><td><strong>First Sunday of Lent</strong></td><td>Planned</td><td>Planned</td><td>Planned</td></tr>"
+            "</tbody></table>"
+        )
+        marked = self.tool.mark_catalogue_tables(table, "en-US", "library/novus-ordo-liturgy.md")
+        self.assertIn('data-propers-cycle-bar hidden', marked)
+        self.assertIn('data-cycle-count="all">3<', marked)
+        self.assertIn('data-cycle-count="A">2<', marked)
+        self.assertIn('data-cycle-count="B">3<', marked)
+        self.assertIn('data-cycle-count="C">2<', marked)
+        self.assertIn('data-row-cycle="B"', marked)
+        self.assertIn('data-row-cycle="abc"', marked)
+        self.assertIn('<span class="catalogue-row-cycle">Years A–C</span>', marked)
+        self.assertIn('<span class="catalogue-mass-label">Vigil</span>', marked)
+        self.assertIn('class="catalogue-row-absent" data-propers-absent="true"', marked)
+        # Mixed-cycle row (18th OT) does not hoist a single row-level cycle badge.
+        ot18_row = next(line for line in marked.splitlines() if "Eighteenth Sunday" in line)
+        self.assertNotIn("catalogue-row-uniform-cycle", ot18_row)
+        self.assertIn('data-cycles="A B C"', ot18_row)
+
+    def test_propers_table_adds_season_dividers_on_canonical_rite_catalogs(self) -> None:
+        import markdown
+        for rel, tag, expected_seasons in (
+            ("library/novus-ordo-liturgy.md", "en-US", 6),
+            ("es/library/novus-ordo-liturgy.md", "es-US", 6),
+            ("library/traditional-latin-mass.md", "en-US", 8),
+            ("es/library/traditional-latin-mass.md", "es-US", 8),
+        ):
+            with self.subTest(rel=rel):
+                md_text = (REPOSITORY_ROOT / rel).read_text(encoding="utf-8")
+                rendered = markdown.markdown(md_text, extensions=self.tool.MARKDOWN_EXTENSIONS, output_format="html5")
+                marked = self.tool.mark_catalogue_tables(rendered, tag, rel)
+                self.assertEqual(marked.count('class="catalogue-season"'), expected_seasons)
+                if tag != "en-US":
+                    marked = self.tool.mark_planned_tags(marked, tag)
+                    tds = re.findall(r"<td\b[^>]*>.*?</td>", marked, re.DOTALL)
+                    self.assertEqual([td for td in tds if "catalogue-absent" in td and "planned-tag" in td], [])
+                if "traditional-latin-mass" in rel:
+                    self.assertIn('<div class="catalogue-provider-links">', marked)
+
+    def test_catalogue_document_link_uses_concise_study_label_for_propers(self) -> None:
+        leaf = "liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent"
+        fake_records = {
+            ("gpt", leaf): ({"kind": "proper-1962"}, {"role": "canonical"}),
+            ("gpt", leaf + "-synthesis"): ({"kind": "proper-1962"}, {"role": "synthesis"}),
+            ("gpt", leaf + "-homily"): ({"kind": "proper-1962"}, {"role": "homily"}),
+        }
+        with mock.patch.object(self.tool, "publication_source_records", return_value=fake_records):
+            self.assertEqual(
+                self.tool.catalogue_document_link("Full Study Guide", f"../web/gpt/{leaf}.html", f"../web/gpt/{leaf}.html", "en-US"),
+                f"[Study](../web/gpt/{leaf}.html)",
+            )
+            self.assertEqual(
+                self.tool.catalogue_document_link("Synthesis", f"../web/gpt/{leaf}-synthesis.html", f"../web/gpt/{leaf}-synthesis.html", "en-US"),
+                f"[Synthesis](../web/gpt/{leaf}-synthesis.html)",
+            )
+            es_leaf = "liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"
+            fake_records[("gpt", es_leaf)] = ({"kind": "proper-1962"}, {"role": "canonical"})
+            self.assertEqual(
+                self.tool.catalogue_document_link("Estudio completo", f"../../web/gpt/{es_leaf}.html", f"../../web/gpt/{es_leaf}.html", "es-US"),
+                f"[Estudio](../../web/gpt/{es_leaf}.html)",
+            )
 
 
 if __name__ == "__main__":
