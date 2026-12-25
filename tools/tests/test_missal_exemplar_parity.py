@@ -229,7 +229,7 @@ class MissalExemplarParityTests(unittest.TestCase):
         shown = {row["id"]: row["text"] for row in browser["variableNodes"]}
         self.assertIn("Vere dignum et justum est", shown[
             "ordinary-element/praefatio/praefatio-de-spiritu-sancto-initium"])
-        self.assertIn("promissum Spiritum sanctum", shown[
+        self.assertIn("promissum Spiritum Sanctum", shown[
             "ordinary-element/praefatio/praefatio-de-spiritu-sancto"])
         self.assertIn("diem sacratissimum Pentecostes", shown[
             "ordinary-element/canon/communicantes-pentecoste"])
