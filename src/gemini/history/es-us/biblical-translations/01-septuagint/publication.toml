@@ -1,0 +1,33 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "historical-account-v1"
+
+[document.main]
+pdftitle = "La Septuaginta: de la Torá griega de Alejandría al Antiguo Testamento de la Iglesia"
+pdfsubject = "Relato histórico del Antiguo Testamento griego antiguo, desde la Alejandría ptolemaica hasta las ediciones críticas modernas"
+family-format = "history/es-us/biblical-translations/account-format"
+title = "La Septuaginta"
+subtitle = "De la Torá griega de Alejandría al Antiguo Testamento de la Iglesia"
+description = "Relato histórico del Antiguo Testamento griego antiguo, desde la Alejandría ptolemaica hasta el canon de la Iglesia y las ediciones críticas modernas"
+series-label = "Relatos históricos"
+series = "Historias de las traducciones bíblicas (BT-01)"
+body = [
+  "sections/00-cuestion",
+  "sections/10-alejandria-y-la-tora",
+  "sections/20-aristeas-y-la-leyenda",
+  "sections/30-profetas-y-escritos",
+  "sections/40-qumran-y-la-vorlage",
+  "sections/50-recensiones-y-revisiones",
+  "sections/60-apostoles-y-padres",
+  "sections/70-origenes-hexapla-y-codices",
+  "sections/80-estudios-textuales",
+  "sections/90-ediciones-y-conclusion",
+]
+appendices = [
+  { source = "sections/100-alcance-y-metodo", roles = ["scope-appendix"] },
+  { source = "sections/110-cronologia", roles = ["timeline"] },
+  { source = "sections/120-referencias", roles = ["references"] },
+]

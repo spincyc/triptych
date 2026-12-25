@@ -1,0 +1,543 @@
+schema = 2
+record_type = "bindings"
+document = "history/es-us/biblical-translations/01-septuagint"
+
+# ==============================================================================
+# 1. Controles griegos de la Septuaginta: H. B. Swete (First1KGreek, CC BY-SA 4.0)
+# ==============================================================================
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-github-digitisation-2026-09-05.lxx-swete-psalmi-d9a8fe86"
+loci = ["Ps.9", "Ps.50", "Ps.113-115", "Ps.146-147", "Ps.151"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "Digitalización Open Greek and Latin First1KGreek / lxx-swete (CC BY-SA 4.0) del Salterio de Swete (base Códice Vaticano). Verificado directamente en disco el 2026-12-25 para las uniones y divisiones griegas/Vulgata frente al Salterio hebreo y la rúbrica exothen tou arithmou del Salmo 151."
+source_fingerprint = "sha256:a397778b31439304f932a294673fda1dada3ce33d62705f4c3004297f6ce9881"
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg005.1st1k-grc1-5aae029d"
+loci = ["Deut.32.8"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "TSV derivado del TEI First1KGreek de Swete (CC BY-SA 4.0) para Deuteronomio (tlg005). Verificado el 2026-12-25 en Dt 32, 8 (kata arithmon angelon theou, paralelo a 4QDeut^j bene elohim; la digitalización conserva la errata dria por horia sin afectar el término clave)."
+source_fingerprint = "sha256:4b05aecb3154033068dc4aaecb9573cd06ffd987b24a2e4b7ab3e37dc527f2fb"
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg019.1st1k-grc1-f6b262be"
+loci = ["Esth.10.3", "Esth.10.11"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "TSV derivado del TEI First1KGreek de Swete (CC BY-SA 4.0) para Ester griego (tlg019). Verificado el 2026-12-25 en las adiciones griegas y el colofón jerosolimitano de Lisímaco en Est 10, 11 (correspondiente a Vulgata Est 11, 1)."
+source_fingerprint = "sha256:c1df5fa5052ee06c9c3c5a60daf935f7319abce9d2a9bac54718d1db9dbc7f3d"
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg027.1st1k-grc1-82ff6cdb"
+loci = ["Ps.39.7", "Ps.50.1-3", "Ps.151.1"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "TSV derivado del TEI First1KGreek de Swete (CC BY-SA 4.0) para Salmos (tlg027). Verificado el 2026-12-25 en Sal 39, 7 (soma de katertiso moi), el título numerado de Sal 50, 1-3 (Miserere) y la cabecera exothen tou arithmou del Salmo 151 (renglón 2741)."
+source_fingerprint = "sha256:d76881b21ca060d1196f1d9585ab6ff281c77329cb198786f89752c4e4dc4cab"
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg034.1st1k-grc2-53f53aaa"
+loci = ["SirPrologueRow.3"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "TSV derivado del TEI First1KGreek de Swete (CC BY-SA 4.0) para Sirácida (tlg034). Verificado el 2026-12-25 en el renglón ordinal 3 (Prólogo sin numeración de capítulo): el abuelo Jesús, el año 38 de Ptolomeo Evérgetes y la triple mención de la Ley, los Profetas y los otros libros."
+source_fingerprint = "sha256:61b01d650fd466996b3e17d6d49d73fb9f6c526d77b781bdd889429ee493973a"
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg037.1st1k-grc1-82b05814"
+loci = ["Amos.9.11-12"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "TSV derivado del TEI First1KGreek de Swete (CC BY-SA 4.0) para Amós (tlg037). Verificado el 2026-12-25 en Am 9, 11-12 (hoi kataloipoi ton anthropon kai panta ta ethne), forma griega citada en Hch 15, 16-18."
+source_fingerprint = "sha256:8b60edf9223bbd50d11d0c3f58d3755b40e86dd6968e57f07581e3abb7c4c899"
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg041.1st1k-grc1-19f0fe0b"
+loci = ["Jon.3.4"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "TSV derivado del TEI First1KGreek de Swete (CC BY-SA 4.0) para Jonás (tlg041). Verificado el 2026-12-25 en Jon 3, 4 (eti treis hemerai kai Nineue katastraphesetai), base del contraste con los cuarenta días comentado por san Agustín."
+source_fingerprint = "sha256:154318d250723b0d605940dbf0373d742605b5e544da3701131346d886b06e2d"
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg048.1st1k-grc1-aa37d126"
+loci = ["Isa.7.14"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "TSV derivado del TEI First1KGreek de Swete (CC BY-SA 4.0) para Isaías (tlg048). Verificado el 2026-12-25 en Is 7, 14 (idou he parthenos en gastri lempsetai kai texetai huion)."
+source_fingerprint = "sha256:4e47668b3c8e6354dcb1803b529df3ca5623b80147cfcddf257a7fd55957072b"
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg056.1st1k-grc1-5483b8fb"
+loci = ["Dan.3.24", "Dan.3.52"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "TSV derivado del TEI First1KGreek de Swete (CC BY-SA 4.0) para Daniel en el Griego Antiguo (tlg056). Verificado el 2026-12-25 en Dn 3, 24 y 3, 52 frente a la versión de Teodoción adoptada por las iglesias."
+source_fingerprint = "sha256:5a80efb21438a409d22aadb37e633661e86e24340437abdf4b5d1c59f2dd6a04"
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg057.1st1k-grc1-da397a87"
+loci = ["Dan.3.24", "Dan.3.52"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "TSV derivado del TEI First1KGreek de Swete (CC BY-SA 4.0) para Daniel según Teodoción (tlg057). Verificado el 2026-12-25 en Dn 3, 24 (Kai periepatoun en meso tes phlogos, fuente directa de la Vulgata) y 3, 52 (con pequeña laguna digital en el TEI sobre theos)."
+source_fingerprint = "sha256:059ce5e156b6390acb35683a03bfafa04da8d6317c8a5d727d3a34674055a721"
+
+# ==============================================================================
+# 2. Controles hebreos masoréticos: OSHB / Westminster Leningrad Codex (CC BY 4.0)
+# ==============================================================================
+
+[[bindings]]
+source_id = "artifact.hebrew-bible.masoretic-text.oshb-morphhb-db6c5c9b.wlc-genesis-xml-0526e5c9"
+loci = ["Gen.1.1", "Gen.2.23", "Gen.3.1"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "OSIS XML del texto masorético de Génesis (WLC en dominio público; morfología OSHB bajo CC BY 4.0). Verificado el 2026-12-25 en Gn 1, 1 (bereshit), 2, 23 (ish/ishshah) y 3, 1 (arum) comentados por san Jerónimo frente a Aquila y Símaco."
+source_fingerprint = "sha256:8b79392914413b12b16ee9bb7531f7da09bce1cef5a19e681eb0c1f54d6ca05e"
+
+[[bindings]]
+source_id = "artifact.hebrew-bible.masoretic-text.oshb-morphhb-db6c5c9b.wlc-isaiah-xml-0807678d"
+loci = ["Isa.7.14"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "OSIS XML del texto masorético de Isaías (WLC en dominio público; morfología OSHB bajo CC BY 4.0). Verificado el 2026-12-25 en Is 7, 14 (hinneh ha-almah harah we-yoledet ben)."
+source_fingerprint = "sha256:de9cbcc92161d3a4c7269e297d2054bd1bd79fcf961f1dfc288fc06fc2a7ca8f"
+
+[[bindings]]
+source_id = "artifact.hebrew-bible.masoretic-text.oshb-morphhb-db6c5c9b.wlc-psalms-xml-f8ca52eb"
+loci = ["Ps.9.1", "Ps.10.1", "Ps.40.7", "Ps.51.1-3", "Ps.114.1", "Ps.115.1", "Ps.116.10", "Ps.147.12"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "OSIS XML del texto masorético de los Salmos (WLC en dominio público; morfología OSHB bajo CC BY 4.0). Verificado el 2026-12-25 para Ps 40, 7 (oznayim karita li) y los puntos exactos de divergencia numérica entre el Salterio hebreo y el griego/Vulgata."
+source_fingerprint = "sha256:e5c1e778f26189655c3b388e2d9cd3577a8b2212e347ae88eb90bae999bee5d8"
+
+# ==============================================================================
+# 3. Biblia Sacra Vulgata Clementina (dominio público, eBible latVUC)
+# ==============================================================================
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-05-deuteronomy-d8a18f11"
+loci = ["Deut.32.8"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "Vulgata Clementina (dominio público). Verificado el 2026-12-25 en Dt 32, 8 (juxta numerum filiorum Israel) frente al griego angelon theou y 4QDeut^j."
+source_fingerprint = "sha256:ae1a6fff86f123489da5aaf0ea8d91b55c8c1f5a4a19138d92fa62824f5e8eee"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-19-esther-eabb4220"
+loci = ["Esth.11.1"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "Vulgata Clementina (dominio público). Verificado el 2026-12-25 en Est 11, 1 para la colocación apendicular del colofón jerosolimitano de Lisímaco."
+source_fingerprint = "sha256:7d1a4dff1bd803198a4d2850170f74ad022fc5159a56d6a73c2e1aadd4070007"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+loci = ["Ps.9.22", "Ps.39.7", "Ps.50.1-3"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "Vulgata Clementina, Salterio galicano (dominio público). Verificado el 2026-12-25 en Sal 9, 22 (Ut quid, Domine), Sal 39, 7 (aures autem perfecisti mihi) y Sal 50, 1-3 (Miserere con título numerado)."
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-26-ecclesiasticus-47e0c32c"
+loci = ["Ecclus.1.1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "Vulgata Clementina (dominio público). Verificado el 2026-12-25 en Ecclus 1, 1, que conserva íntegro el Prologus del nieto de Ben Sirá (ausente en Torres Amat); base latina de la traducción propia prologo-siracida-vulgata en research/renderings.toml."
+source_fingerprint = "sha256:4684fa2aecac39a227241c498dc62c7533a1d2a760a7e2040f6ce6383ffa848e"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+loci = ["Is.7.14"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "Vulgata Clementina (dominio público). Verificado el 2026-12-25 en Is 7, 14 (ecce virgo concipiet, et pariet filium, et vocabitur nomen ejus Emmanuel)."
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-32-daniel-3ca259b5"
+loci = ["Dan.3.24-90", "Dan.13.1", "Dan.14.1"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "Vulgata Clementina (dominio público). Verificado el 2026-12-25 en las secciones deuterocanónicas de Daniel procedentes de Teodoción: Dan 3, 24-90 (Oración de Azarías y Benedicite), Dan 13 (Susana) y Dan 14 (Bel y el Dragón)."
+source_fingerprint = "sha256:ae0e4b0004c2512a90fde4b632b6cfa2a0d608a71f9cd58c98d54d3aa0904cb6"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-37-jonas-2039c4b8"
+loci = ["Jon.3.4"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "Vulgata Clementina (dominio público). Verificado el 2026-12-25 en Jon 3, 4 (Adhuc quadraginta dies, et Ninive subvertetur), base del contraste con los tres días de la Septuaginta."
+source_fingerprint = "sha256:e382ddc9fceecd6ca61c2eb07158fe98cab74ca85694fed8fe7f6bbc7e03d6ac"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+loci = ["Matt.1.23", "Matt.2.15"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "Vulgata Clementina (dominio público). Verificado el 2026-12-25 en Mt 1, 23 (Ecce virgo in utero habebit) y Mt 2, 15 (Ex Aegypto vocavi filium meum, alineado con el hebreo de Os 11, 1)."
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-51-acts-d47f5064"
+loci = ["Acts.15.16-18"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "Vulgata Clementina (dominio público). Verificado el 2026-12-25 en Hch 15, 16-18 (cita apostólica de la forma griega de Am 9, 11-12 sobre el resto de los hombres y todas las naciones)."
+source_fingerprint = "sha256:4a21475f42acd74fc5380e8520edad4b6629b27846fba3a830ee351ba50b8baf"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-65-hebrews-86bab25c"
+loci = ["Heb.10.5"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "Vulgata Clementina (dominio público). Verificado el 2026-12-25 en Heb 10, 5 (corpus autem aptasti mihi, procedente de Sal 39, 7 LXX frente a aures autem perfecisti mihi del Salterio galicano)."
+source_fingerprint = "sha256:93020342c4fcb4cf5048061e4033bdf9d92049dc7b3ccfc354c3f892cf14e9bf"
+
+# ==============================================================================
+# 4. Sagrada Biblia de Félix Torres Amat (Barcelona, 1883-1884; Emendatio CC0 1.0)
+# ==============================================================================
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-f5fb50f1"
+loci = ["Ps.79.15", "Is.40.10", "Mark.13.4"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "Informe de colación fotográfica de 191 versículos de Torres Amat contra los facsímiles de Internet Archive (AI158/AI159). Verificado el 2026-12-25 que existe un 0 % de solapamiento con los 20 versículos citados en BT-01, por lo que los libros individuales de Torres Amat permanecen en estado inspected."
+source_fingerprint = "sha256:a29c52805cfec22d34ca4bba79e6ed492cf2f54b95f930649c92d7c030b9c23b"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-26102476"
+loci = ["Ps.79.15", "Is.40.10", "Mark.13.4"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "Tabla de tres divergencias de transcripción respecto de los impresos de 1883-1884 (Sal 79, 15; Is 40, 10; Mc 13, 4). Verificado el 2026-12-25 que ninguna de las tres filas corresponde a versículos usados en BT-01."
+source_fingerprint = "sha256:dcae97418be41f8dee31b480b3e5f54e31f7c0aabacbbb8151f2353d46957e08"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-05-deuteronomio-a85ba49b"
+loci = ["Deut.32.8"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Torres Amat 1883-1884 (dominio público; transcripción Emendatio CC0 1.0, texto de estudio no litúrgico). Inspeccionado en disco el 2026-12-25 en Dt 32, 8 (segun el número de los hijos de Israél; adviértase que Emendatio aplana la glosa en cursiva «de Chanaan»); sin colación fotográfica en scan-collation-f5fb50f1."
+source_fingerprint = "sha256:4a3df13af7429a47d53e799ce7d09de05f43e1854909400a843c84f5f77b2218"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-19-ester-b6cc28fa"
+loci = ["Esth.11.1"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Torres Amat 1883-1884 (dominio público; transcripción Emendatio CC0 1.0, texto de estudio no litúrgico). Inspeccionado en disco el 2026-12-25 para la cita literal ester-11-1-torres-amat en research/renderings.toml (colofón de Lisímaco en Jerusalén); sin colación fotográfica en scan-collation-f5fb50f1."
+source_fingerprint = "sha256:6c127eddc86027375ca68aed289405880447f4cb3a23582d29ee796e43d64dc4"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+loci = ["Ps.9.22", "Ps.39.7", "Ps.50.1-3"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Torres Amat 1883-1884 (dominio público; transcripción Emendatio CC0 1.0, texto de estudio no litúrgico). Inspeccionado en disco el 2026-12-25 en Sal 9, 22; 39, 7 (me has dado oidos perfectos) y 50, 1-3 (Miserere con título numerado); sin colación fotográfica en scan-collation-f5fb50f1."
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-26-eclesiastico-76f3e51f"
+loci = ["Ecclus.1.1"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Torres Amat 1883-1884 (dominio público; transcripción Emendatio CC0 1.0). Inspeccionado el 2026-12-25 confirmando el resultado negativo de que 26-eclesiastico.tsv inicia directamente en Eclo 1, 1 y omite el Prólogo de Sirácida; por ello el Prólogo se traduce directamente de la Vulgata Clementina."
+source_fingerprint = "sha256:fcf54d9648cbf1917d71f0f319e2b56ab494c583196a1f03e0733880ac568ace"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
+loci = ["Is.7.14"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Torres Amat 1883-1884 (dominio público; transcripción Emendatio CC0 1.0, texto de estudio no litúrgico). Inspeccionado en disco el 2026-12-25 para la cita literal isaias-7-14-torres-amat en research/renderings.toml (conserva «os» y la glosa aplanada «ó Dios con nosotros»); sin colación fotográfica en scan-collation-f5fb50f1."
+source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-32-daniel-002a31f1"
+loci = ["Dan.3.24-90", "Dan.13.1", "Dan.14.1"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Torres Amat 1883-1884 (dominio público; transcripción Emendatio CC0 1.0). Inspeccionado en disco el 2026-12-25 para la integración de las secciones deuterocanónicas de Daniel (Dn 3, 24-90; 13; 14); sin colación fotográfica en scan-collation-f5fb50f1."
+source_fingerprint = "sha256:0a4cb641931eef91a9d2e3b7d626d230f93bb1e41c4ac2097e4cc014b4079388"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-37-jonas-8bb35150"
+loci = ["Jon.3.4"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Torres Amat 1883-1884 (dominio público; transcripción Emendatio CC0 1.0). Inspeccionado en disco el 2026-12-25 en Jon 3, 4 (De aquí á cuarenta dias Nínive será destruida); sin colación fotográfica en scan-collation-f5fb50f1."
+source_fingerprint = "sha256:d196bee3139cbd90a60bf81f5bf9c6e058cf6366a2c022262356f3dfc71b3c5e"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-47-mateo-ffe80191"
+loci = ["Matt.1.23", "Matt.2.15"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Torres Amat 1883-1884 (dominio público; transcripción Emendatio CC0 1.0). Inspeccionado en disco el 2026-12-25 en Mt 1, 23 y Mt 2, 15; sin colación fotográfica en scan-collation-f5fb50f1."
+source_fingerprint = "sha256:04e4919b2acb76f233b78b8b6fc6061f4d0fa392334ff054953545c7a7c3e446"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-51-hechos-de-los-apostoles-0b020d02"
+loci = ["Acts.15.16-18"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Torres Amat 1883-1884 (dominio público; transcripción Emendatio CC0 1.0). Inspeccionado en disco el 2026-12-25 en Hch 15, 16-18 (cita de Am 9, 11-12 según la Septuaginta); sin colación fotográfica en scan-collation-f5fb50f1."
+source_fingerprint = "sha256:c0565264b887de9ac76952edbcfae59b77b44ac3cb1918429cb020317c65737a"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-65-hebreos-88555682"
+loci = ["Heb.10.5"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Torres Amat 1883-1884 (dominio público; transcripción Emendatio CC0 1.0). Inspeccionado en disco el 2026-12-25 en Heb 10, 5 (apropiado un cuerpo, con glosas explicativas aplanadas por Emendatio); sin colación fotográfica en scan-collation-f5fb50f1."
+source_fingerprint = "sha256:28aa860831f2f230946bb7bb722600eb678339821abe4be5f1736e91657bd00f"
+
+# ==============================================================================
+# 5. Testigos patrísticos, conciliares, magisteriales y de recepción en disco
+# ==============================================================================
+
+[[bindings]]
+source_id = "artifact.origen.commentarium-in-matthaeum.2026-sophia-scriptura-pg13-greek.complete-normalized-a38bd2f0"
+loci = ["XV.14 (PG 13, cols. 1289c-1296a)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Texto griego de Migne PG 13 (transcripción OCR de Sophia Scriptura, CC0 1.0). Inspeccionado en disco el 2026-12-25 en source.txt línea 156 para la traducción propia directa del griego origenes-mateo-15-14 sobre la divergencia de copias y el uso de óbelos y asteriscos; mantenido en estado inspected por tratarse de OCR sin colación de facsímil."
+source_fingerprint = "sha256:9d61795f426514008aaec1310f663af3d1e704168284c28ae34cef7ea9b3c3b8"
+
+[[bindings]]
+source_id = "artifact.cyril-of-jerusalem.catechetical-lectures.2026-sophia-scriptura-pg33-greek.complete-greek-json-165ed5d1"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Texto griego de Migne PG 33 (transcripción OCR de Sophia Scriptura, CC0 1.0). Inspeccionado exclusivamente el campo griego 'o' (descartando el campo inglés 't') el 2026-12-25 en las unidades JSON 4.33-4.35 (= Catequesis IV, 33-36, PG 33 cols. 493c-501a: 72 cámaras en Faros y canon de 22 libros con Baruc y la Carta en Jeremías). Resumido solo en prosa; el patrón de locus de la obra cubre únicamente Procatechesis y Mystagogical."
+source_fingerprint = "sha256:4691c529723d72c49af2a8f8ad603f22b88925600b7a5506b29253748a392a48"
+
+[[bindings]]
+source_id = "artifact.jerome.quaestiones-hebraicae-in-genesim.latin-vallarsi-migne-pl-23.quaestiones-latin-text-9924ed7b"
+loci = ["praefatio", "1", "2", "3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Texto latino de Migne PL 23 (dominio público, texto tecleado de Corpus Corporum / Wikisource). Inspeccionado en disco el 2026-12-25 en praefatio (línea 1, testimonio de Josefo sobre los cinco libros de Moisés; base de jeronimo-cuestiones-genesis) y en Gn 1, 1; 2, 23; 3, 1 (Aquila, Símaco y Teodoción); limitado a inspected según su manifiesto."
+source_fingerprint = "sha256:4da38c0c3395963bd07f31f7c9cc742d7dfa4afd1b4d0cd113ba519133257bf9"
+
+[[bindings]]
+source_id = "artifact.jerome.commentaria-in-danielem.migne-pl-25-wikisource-1845.latin-text-3fe4ba4f"
+loci = ["Praefatio"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Texto latino de Migne PL 25 (dominio público, transcripción de Wikisource). Inspeccionado en disco el 2026-12-25 en Praefatio para la traducción propia directa del latín jeronimo-daniel-prefacio (lectura eclesial de Daniel según Teodoción, objeción de Porfirio sobre Susana y signos hexaplares); limitado a inspected."
+source_fingerprint = "sha256:af19be1ff491a3bb7234fc7ccf67fe4c99b601c29a77e7ec902c416a4b20e482"
+
+[[bindings]]
+source_id = "artifact.augustine.de-civitate-dei.2026-12-15-diaz-de-beyral-spanish-wikisource.book-18-text-d805dad0"
+loci = ["18.42-45"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Traducción española en dominio público de José Cayetano Díaz de Beyral (publicada para 1893; texto normalizado de Wikisource). Inspeccionado en disco el 2026-12-25 en Libro XVIII, caps. 42-45; base de la cita publicada agustin-ciudad-de-dios-18-43 en research/renderings.toml; limitado a inspected por no existir colación con ejemplar impreso."
+source_fingerprint = "sha256:75ad064261834eb371990734c6a4c07effb3e85c623c9797718bbf6f9b6c765d"
+
+[[bindings]]
+source_id = "artifact.augustine.de-civitate-dei.hoffmann-csel40-2-harvard-1900.chapter-18-44-b80efec4"
+loci = ["18.44"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "Transcripción latina verificada sobre copia de Harvard de Emanuel Hoffmann, CSEL 40/2 (1900, dominio público). Verificada el 2026-12-25 en XVIII, 44 como control latino directo de la exégesis de san Agustín sobre los tres y cuarenta días de Jon 3, 4."
+source_fingerprint = "sha256:461b7737edc4be59b87c500fe0338c7c7ce7f41ff99c767d6e228592be1db04c"
+
+[[bindings]]
+source_id = "artifact.mansi.sacrorum-conciliorum-collectio.florence-1759-tomus-3.ia-djvu-text-246aa1a1"
+loci = ["tomus-3-coll-723-724", "tomus-3-coll-891-892", "tomus-3-col-924", "tomus-3-coll-1041-1042"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Capa OCR DjVu de Mansi, Sacrorum Conciliorum Collectio, Tomus III (Florencia 1759 / Welter 1901, dominio público). Inspeccionada el 2026-12-25 únicamente como control localizador para el Códice Africano c. 24 (cols. 723-724), Cartago III (397) c. 47 (cols. 891-892), Breviario de Hipona (393) c. 36 (col. 924) y la carta de san Inocencio I a Exsuperio (405, cols. 1041-1042)."
+source_fingerprint = "sha256:6225d3ff3f5666128dde8c0083e27c491d3b789e73dc7598478e612b8e8e581c"
+
+[[bindings]]
+source_id = "artifact.first-vatican-council.dei-filius.latin-vatican-web-2026-07-24.historical-latin-text-1577b504"
+loci = ["complete-text"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "Texto latino oficial en dominio público de la constitución dogmática Dei Filius (Concilio Vaticano I, 1870). Verificado el 2026-12-25 en Cap. II (De revelatione) y canon 4 sobre la inspiración divina y la confirmación del canon íntegro definido por Trento."
+source_fingerprint = "sha256:cadfa054445c5ceb7764e430f82ff9e357466ad837f0e874307239e34f4651e4"
+
+[[bindings]]
+source_id = "artifact.papal.leo-xiii.hf-l-xiii-enc-18111893-providentissimus-deus.2026-10-26-vatican-la.latin-text-e09062bc4caf"
+loci = ["Providentissimus Deus (1893, texto latino)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "Texto latino oficial en dominio público de Providentissimus Deus (León XIII, 18 de noviembre de 1893). Verificado el 2026-12-25 como base directa de la traducción propia leon-xiii-providentissimus-lxx sobre las ediciones sixtino-clementinas y la estima debida a las versiones antiguas y códices primigenios."
+source_fingerprint = "sha256:21f7c74e97c4f179c1a673d8accb14cce66da1c990b5cf91a4ffa3d0db3c3847"
+
+[[bindings]]
+source_id = "artifact.lancelot-brenton.septuagint-english-translation.ebible-eng-brenton.verse-text-25-psalms-44e25ee1"
+loci = ["Ps.39.7", "Ps.151.1-7"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "Control de recepción de la Septuaginta Sixtina de 1587 en la edición de Brenton (1844, dominio público). Verificado el 2026-12-25 solo para constatar la pervivencia de Sal 39, 7 y el Salmo 151 supernumerario en la tradición sixtina; sin cita ni traducción del inglés."
+source_fingerprint = "sha256:c6f8cba1109bde36d3e58f91d1b53f37c295fcbe2d31cefeb4501c4b267ea263"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-13.new-york-1912.newadvent-13722a-1a2aa30b-article-text"
+loci = ["Septuagint Version (1912)"]
+role = "context"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+context = "Artículo «Septuagint Version» de Achille Vander Heeren en The Catholic Encyclopedia vol. 13 (1912, dominio público). Verificado el 2026-12-25 como línea base historiográfica católica previa a Qumrán; sin cita literal inglesa."
+source_fingerprint = "sha256:0cc54d65b5067e4ee1ef7e8dbff887b676799e1b1f0d18a8b805c4326ab960e4"
+
+# ==============================================================================
+# 6. Obras y ediciones catalogadas (resumen analítico en prosa, sin fingerprint)
+# ==============================================================================
+
+[[bindings]]
+source_id = "work.aristeas.letter-of-aristeas"
+loci = ["1-322"]
+role = "context"
+states = ["cataloged"]
+context = "Obra catalogada sin bytes locales; resumida en prosa analítica para la traducción colegiada del Pentateuco en Faros."
+
+[[bindings]]
+source_id = "work.philo.de-vita-mosis"
+loci = ["2.25-44"]
+role = "context"
+states = ["cataloged"]
+context = "Obra catalogada sin bytes locales; resumida en prosa para el giro profético en Faros y la celebración alejandrina anual."
+
+[[bindings]]
+source_id = "work.josephus.antiquitates-judaicae"
+loci = ["6.68-71", "12.11-118"]
+role = "context"
+states = ["cataloged"]
+context = "Obra catalogada sin bytes locales; citada analíticamente para la restricción al Pentateuco (confirmada en Jerónimo PL 23) y el episodio de Nahás paralelo a 4QSam^a."
+
+[[bindings]]
+source_id = "work.justin-martyr.first-apology"
+loci = ["31"]
+role = "context"
+states = ["cataloged"]
+context = "Obra catalogada; resumida en prosa sin cita mediada del inglés para la ampliación de la leyenda a los profetas y el anacronismo de Herodes."
+
+[[bindings]]
+source_id = "work.justin-martyr.dialogus-cum-tryphone"
+loci = ["68", "71-73"]
+role = "context"
+states = ["cataloged"]
+context = "Obra catalogada; resumida en prosa sin cita mediada del inglés para la polémica sobre Is 7, 14 (parthenos frente a neanis) y la glosa «desde el madero» en Sal 95 (96)."
+
+[[bindings]]
+source_id = "work.irenaeus.adversus-haereses"
+loci = ["3.21.1-3"]
+role = "context"
+states = ["cataloged"]
+context = "Obra catalogada; resumida en prosa sin cita mediada del inglés para Ptolomeo hijo de Lago, los traductores separados en todos los libros y la defensa cronológica precristiana de Is 7, 14 frente a Aquila y Teodoción."
+
+[[bindings]]
+source_id = "work.eusebius.ecclesiastical-history"
+loci = ["6.16.1", "6.16.2", "6.16.3", "6.16.4", "6.17.1"]
+role = "context"
+states = ["cataloged"]
+context = "Obra catalogada; resumida en prosa para la estructura de las Héxaplas de Orígenes, el hallazgo de la vasija de Jericó y la noticia sobre Símaco."
+
+[[bindings]]
+source_id = "edition.nicene-and-post-nicene-fathers.series-2-volume-4.new-york-1892"
+loci = ["Athanasius, Festal Letter 39.4-7 (A.D. 367)"]
+role = "context"
+states = ["cataloged"]
+context = "Edición catalogada únicamente como referencia del registro para la Carta festal 39 de san Atanasio (367 d. C., §§4-7: 22 libros canónicos y libros asignados a los catecúmenos); resumida exclusivamente en prosa sin citar ni traducir del inglés."
+
+[[bindings]]
+source_id = "work.epiphanius-of-salamis.de-mensuris-et-ponderibus"
+loci = ["3-6"]
+role = "context"
+states = ["cataloged"]
+context = "Obra catalogada; resumida en prosa para las treinta y seis celdas dobles con escribas (392 d. C.) y la noticia sobre Símaco."
+
+[[bindings]]
+source_id = "work.jerome.commentarii-in-isaiam"
+loci = ["Isa 7:14"]
+role = "context"
+states = ["cataloged"]
+context = "Obra catalogada; citada analíticamente por la defensa filológica de san Jerónimo del sentido virginal de almah en Is 7, 14."
+
+[[bindings]]
+source_id = "work.augustine.de-doctrina-christiana"
+loci = ["II.8", "II.11-15"]
+role = "context"
+states = ["cataloged"]
+context = "Obra catalogada; resumida en prosa sin cita inglesa para la lista canónica de 44 libros (subsumiendo Lamentaciones y Baruc en Jeremías) y el cotejo de copias latinas con los Setenta."
+
+[[bindings]]
+source_id = "work.augustine.epistulae"
+loci = ["28", "71", "82"]
+role = "context"
+states = ["cataloged"]
+context = "Obra catalogada; resumida en prosa sin cita inglesa para el intercambio epistolar con san Jerónimo (394-405) sobre la autoridad pastoral y apostólica de los Setenta."
+
+[[bindings]]
+source_id = "work.council-of-florence.cantate-domino"
+loci = ["4 February 1442"]
+role = "official-control"
+states = ["cataloged"]
+context = "Obra catalogada; citada analíticamente por la reafirmación conciliar de 1442 del canon de cuarenta y seis libros del Antiguo Testamento."
+
+[[bindings]]
+source_id = "edition.council-of-trent.canones-et-decreta.latin-tauchnitz-1887"
+loci = ["sessio-4-decretum-1-2"]
+role = "official-control"
+states = ["cataloged"]
+context = "Edición latina catalogada del Concilio de Trento, Sesión IV (8 de abril de 1546: decretos Sacrosancta e Insuper); resumida en prosa para la definición dogmática del canon íntegro (incluido el Salterio davídico de 150 salmos) y la autenticidad pública de la Vulgata."
+
+[[bindings]]
+source_id = "work.papal.pius-xii.hf-p-xii-enc-30091943-divino-afflante-spiritu"
+loci = ["Divino afflante Spiritu (30 September 1943)"]
+role = "official-control"
+states = ["cataloged"]
+context = "Obra catalogada; encíclica papal del siglo XX resumida en prosa sin reproducción literal sobre el fomento de la crítica textual de originales y versiones antiguas."
+
+[[bindings]]
+source_id = "work.second-vatican-council.dei-verbum"
+loci = ["22"]
+role = "official-control"
+states = ["cataloged"]
+context = "Obra catalogada; constitución conciliar resumida en prosa sin reproducción literal sobre la recepción originaria de la Septuaginta por la Iglesia y las traducciones modernas."
+
+[[bindings]]
+source_id = "work.catholic-church.nova-vulgata"
+loci = ["Esther deuterocanonical placement"]
+role = "currentness-control"
+states = ["cataloged"]
+context = "Obra catalogada; citada como referencia católica moderna por la restitución narrativa de las adiciones griegas de Ester y la adopción de la numeración hebrea del Salterio."

@@ -1813,6 +1813,8 @@ $(BUILD_ROOT)/theology/es-us/mariology/ark-of-the-covenant.pdf: \
 $(BUILD_ROOT)/theology/es-us/mariology/immaculate-conception.pdf: \
 	$(wildcard $(SOURCE_ROOT)/theology/mariology/immaculate-conception/artwork/*.png)
 ES_HISTORY := $(SOURCE_ROOT)/history/es-us
+$(filter $(BUILD_ROOT)/history/es-us/biblical-translations/%,$(BUILD_PDFS)): \
+	$(ES_HISTORY)/biblical-translations/account-format.tex
 $(filter $(BUILD_ROOT)/history/es-us/catholic-exorcism/%,$(BUILD_PDFS)): \
 	$(ES_HISTORY)/catholic-exorcism/account-format.tex
 endif
