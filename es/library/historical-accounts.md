@@ -7,7 +7,7 @@
 | Publicación | ChatGPT | Claude | Gemini | Alcance |
 | --- | --- | --- | --- | --- |
 | BT-01 · **La Septuaginta: formación y pervivencia de las Escrituras judías en griego** | [Leer](../../web/gpt/history/es-us/biblical-translations/01-septuagint.html) | Previsto · [en inglés](../../web/claude/history/biblical-translations/01-septuagint.html) | [Leer](../../web/gemini/history/es-us/biblical-translations/01-septuagint.html) | La traducción de la Torá, los libros griegos posteriores, las revisiones judías, los códices cristianos y las ediciones modernas. |
-| BT-02 · **La Vulgata: la obra de Jerónimo y la formación de la Biblia latina** | [Leer](../../web/gpt/history/es-us/biblical-translations/02-vulgate.html) | Previsto · [en inglés](../../web/claude/history/biblical-translations/02-vulgate.html) | Previsto · [en inglés](../../web/gemini/history/biblical-translations/02-vulgate.html) | Los textos de la *Vetus Latina*, los proyectos de Jerónimo, la transmisión medieval, las ediciones romanas, los textos críticos y la *Nova Vulgata*. |
+| BT-02 · **La Vulgata: la obra de Jerónimo y la formación de la Biblia latina** | [Leer](../../web/gpt/history/es-us/biblical-translations/02-vulgate.html) | Previsto · [en inglés](../../web/claude/history/biblical-translations/02-vulgate.html) | [Leer](../../web/gemini/history/es-us/biblical-translations/02-vulgate.html) | Los textos de la *Vetus Latina*, los proyectos de Jerónimo, la transmisión medieval, las ediciones romanas, los textos críticos y la *Nova Vulgata*. |
 
 ## Historias de parroquias católicas {#catholic-parish-histories}
 
