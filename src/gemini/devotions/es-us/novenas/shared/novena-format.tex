@@ -1,0 +1,84 @@
+% Shared monochrome print formatting for Gemini es-US novena guides.
+% Labels mirror scripts/web-shim.tex (SHIM_LANGUAGE_OVERRIDES["es-US"]) so
+% print PDF and web HTML editions remain semantically aligned.
+
+\usepackage{titlesec}
+\titleformat{\section}{\large\bfseries}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.5em}{}
+\titlespacing*{\section}{0pt}{1.15em}{0.45em}
+\titlespacing*{\subsection}{0pt}{0.85em}{0.3em}
+
+\newcommand{\work}[1]{\textit{#1}}
+
+\newcommand{\novenaidentity}[1]{%
+  \begin{studybox}{Cómo rezar la novena}
+  #1
+  \end{studybox}%
+}
+
+\newcommand{\novenaexamination}[1]{%
+  \begin{studybox}{Examen y respuesta}
+  #1
+  \end{studybox}%
+}
+
+\newcommand{\dayaxis}[3]{%
+  \begin{studyframe}
+  \textbf{Centro bíblico:} #1\par
+  \textbf{Gracia pedida:} #2\par
+  \textbf{Acto concreto:} #3
+  \end{studyframe}%
+}
+
+\newtcolorbox{novenasourcecard}[1]{
+  enhanced,
+  breakable,
+  colback=white,
+  colframe=black,
+  colbacktitle=white,
+  coltitle=black,
+  boxrule=0.55pt,
+  sharp corners,
+  left=7pt,
+  right=7pt,
+  top=4pt,
+  bottom=4pt,
+  toptitle=3pt,
+  bottomtitle=3pt,
+  titlerule=0.55pt,
+  before skip=6pt,
+  after skip=6pt,
+  title={#1},
+  fonttitle=\small\bfseries
+}
+
+\newcommand{\bilingualprayer}[4]{%
+  \Needspace{10\baselineskip}%
+  \begin{novenasourcecard}{#1}
+  \begingroup\footnotesize\textbf{Texto y condición:} \textit{#2}\par\endgroup
+  \vspace{0.35em}%
+  \begin{minipage}[t]{0.475\linewidth}
+  \raggedright
+  \textbf{Latín.}\par\vspace{0.15em}%
+  \itshape #3
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.475\linewidth}
+  \raggedright
+  \textbf{Español.}\par\vspace{0.15em}%
+  #4
+  \end{minipage}
+  \end{novenasourcecard}%
+}
+
+\newcommand{\VR}[2]{%
+  \textbf{V.} #1\par
+  \textbf{R.} #2\par
+}
+
+\newcommand{\PrayerRepeat}[1]{%
+  \textit{#1}\par
+}
+
+\newcommand{\prayerinstruction}[1]{%
+  \textbf{Oración:} #1%
+}

@@ -242,7 +242,7 @@ PROVIDER_NONPUBLICATION_OWNERS = (
         "id": ES_NOVENA_OWNER,
         "roots": ["devotions/es-us/novenas/shared"],
         "kind": "shared-prayer-owner",
-        "providers": {"gpt"},
+        "providers": {"gpt", "gemini"},
     },
     {
         "id": ES_MARIAN_OWNER,
