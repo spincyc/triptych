@@ -14,9 +14,11 @@ INSTALL ?= install
 #   make, /bin/sh, /usr/bin/env, find, sort, comm, cmp, id and core utilities
 #   (cat, install, mkdir, mv, realpath, rm and sha256sum):
 #     make bash findutils coreutils diffutils
-#   Python >= 3.11, stdlib (including fcntl/tomllib/zoneinfo), IANA timezone data, and
-#   the public renderer's version-locked third-party module:
-#     python tzdata python-markdown (exact version in requirements-public-alpha.txt)
+#   Python >= 3.11, stdlib (including fcntl/tomllib/zoneinfo) and IANA timezone data:
+#     python tzdata
+#   The public renderer's version-locked module is not a system package: Arch moves
+#   it on, and the renderer refuses any version but the pin. It is installed from
+#   requirements-public-alpha.txt into $(ARCH_VENV).
 #   pdflatex, kpsewhich/kpathsea and every directly loaded class/package/font:
 #     texlive-bin texlive-basic texlive-latex texlive-latexrecommended
 #     texlive-latexextra texlive-pictures texlive-fontsrecommended
@@ -58,7 +60,7 @@ INSTALL ?= install
 # used. Poppler plus ImageMagick 7 remains the smallest purpose-fit PDF review
 # stack; MuPDF or GraphicsMagick would not eliminate an existing dependency.
 ARCH_CORE_PACKAGES := make bash findutils coreutils diffutils
-ARCH_PYTHON_PACKAGES := python tzdata python-markdown python-yaml
+ARCH_PYTHON_PACKAGES := python tzdata python-yaml
 ARCH_TEX_PACKAGES := texlive-bin texlive-basic texlive-latex \
 	texlive-latexrecommended texlive-latexextra texlive-pictures \
 	texlive-fontsrecommended texlive-fontsextra texlive-langeuropean gnu-free-fonts
@@ -98,6 +100,7 @@ ARCH_PACMAN ?= /usr/bin/pacman
 ARCH_SUDO ?= /usr/bin/sudo
 ARCH_ID ?= /usr/bin/id
 ARCH_PYTHON ?= /usr/bin/python3
+ARCH_VENV ?= .scratch/venv
 ARCH_OS_RELEASE ?= /etc/os-release
 
 SOURCE_ROOT := src/$(PROVIDER)
@@ -387,6 +390,7 @@ dependencies-arch-tui:
 # Arch does not support partial upgrades: synchronize and upgrade the system in
 # the same transaction that installs the canonical repository packages. This
 # target never downloads standalone GitHub release binaries or writes ~/.local.
+# The pinned Python packages go in this checkout's own environment, $(ARCH_VENV).
 install-dependencies-arch:
 	@set -eu; \
 	if [ ! -r '$(ARCH_OS_RELEASE)' ]; then \
@@ -419,7 +423,10 @@ install-dependencies-arch:
 		printf '%s\n' 'Missing canonical Python executable after installation: $(ARCH_PYTHON)' >&2; \
 		exit 2; \
 	fi; \
-	'$(ARCH_PYTHON)' -c 'import importlib.metadata as metadata, pathlib; lines = pathlib.Path("requirements-public-alpha.txt").read_text(encoding="utf-8").splitlines(); matches = [line.removeprefix("Markdown==") for line in lines if line.startswith("Markdown==")]; actual = metadata.version("Markdown"); expected = matches[0] if len(matches) == 1 else "invalid lock"; raise SystemExit(0 if actual == expected else f"Installed Markdown {actual} does not match requirements-public-alpha.txt ({expected})")'; \
+	'$(ARCH_PYTHON)' -m venv '$(ARCH_VENV)'; \
+	'$(ARCH_VENV)/bin/python3' -m pip install --disable-pip-version-check \
+		-r requirements-public-alpha.txt -r requirements-tools.txt; \
+	printf '%s\n' 'Pinned Python packages are in $(ARCH_VENV). Use them with: . $(ARCH_VENV)/bin/activate'; \
 	for specification in $(ARCH_CANONICAL_COMMANDS); do \
 		name=$${specification%%:*}; \
 		canonical=$${specification#*:}; \
@@ -804,7 +811,7 @@ help:
 		'make review-altar-server-guides  Build and raster all seven altar-server publications' \
 		'make list     List discovered document IDs' \
 		'make dependencies-arch  List canonical Arch package dependencies' \
-		'make install-dependencies-arch  Run a full Arch upgrade and install canonical packages' \
+		'make install-dependencies-arch  Run a full Arch upgrade; install canonical packages and pinned Python modules' \
 		'make dependencies-arch-browser  List the browser package the harnesses need and this installer omits' \
 		'make dependencies-arch-tui  List the package the terminal reader (tools/lectern) needs and this installer omits' \
 		'make check-pdf-review  Test memory-bounded PDF inspection tooling' \

@@ -77,7 +77,7 @@ from canonical TeX when the site is built and are not tracked
 (`guidance/web-editions.md`). The Markdown pipeline is `render_page`
 (`:2381`): Python-Markdown with six extensions (`tables`, `sane_lists`, `toc`,
 `footnotes`, `attr_list`, `fenced_code`) and no third-party extension. The
-`Markdown==3.10.3` pin is enforced at render time by
+exact `Markdown==` pin is enforced at render time by
 `require_locked_markdown_dependency()` (`:843`), which parses
 `requirements-public-alpha.txt`, insists on exactly one exact pin, and raises if
 the installed version differs. A version bump fails the build, not just the lock
