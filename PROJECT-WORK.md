@@ -5,7 +5,16 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-24.
+Last reconciled: 2026-12-25.
+
+## Where every workspace stopped, 25 December 2026
+
+All local work resumes in the `wt` workspace `triptych/main`; the others are to
+be deleted. The
+[handoff](workflows/handoffs/triptych-workspaces-2026-12-25/README.md) says where
+each stopped and what to do next. Fifteen guides are unfinished: nine by Claude,
+on local branches of that workspace, and six by Codex, as research on `main`.
+Read it before starting any of them.
 
 ## Missal reader: three Missals, one reader, 24 December 2026
 

@@ -1,0 +1,73 @@
+--- a/tools/tests/test_commentary_index.py
++++ b/tools/tests/test_commentary_index.py
+@@ -842,6 +842,11 @@
+     return found[0]
+ 
+ 
++def named(rows: list[dict], *identifiers: str) -> list[dict]:
++    """The rows of these passages. The library may hold others on the same verses."""
++    return [row for row in rows if row["passage_id"] in identifiers]
++
++
+ class HeldFragmentTests(unittest.TestCase):
+     """A held fragment answers at the verse; the harvest stays on the chapter.
+ 
+@@ -858,7 +863,7 @@
+         self.assertEqual(chrysologus["matched"], "chapter")
+         self.assertEqual(chrysologus["matched_loci"], ["Matthew 9"])
+         self.assertEqual(
+-            chrysologus["held_fragments"],
++            named(chrysologus["held_fragments"], SERMO_50_ENGLISH, SERMO_50),
+             [{
+                 "passage_id": SERMO_50_ENGLISH,
+                 "work_id": "work.peter-chrysologus.sermones",
+@@ -897,7 +902,8 @@
+         )
+         chrysologus = lead(document["discoveries"][0], "Peter Chrysologus", "Sermones")
+         self.assertEqual(
+-            [(row["passage_id"], row["extent"], row["matched"]) for row in chrysologus["held_fragments"]],
++            [(row["passage_id"], row["extent"], row["matched"])
++             for row in named(chrysologus["held_fragments"], SERMO_50_ENGLISH, SERMO_50)],
+             [(SERMO_50_ENGLISH, "Matthew 9:1", "verses"), (SERMO_50, "Matthew 9:1-9:7", "verses")],
+         )
+ 
+@@ -911,7 +917,8 @@
+             self.assertEqual(rows[BASIL_1]["extent"], "Genesis 1:1")
+             self.assertEqual(rows[BASIL_1]["passage"], "inside")
+             # Homily II begins at 1:2 and must not ride along on the chapter.
+-            self.assertTrue(all(row["extent"] == "Genesis 1:1" for row in rows.values()))
++            for row in rows.values():
++                self.assertRegex(row["extent"], r"(^|; )Genesis 1:1(?!\d)", row["passage_id"])
+         self.assertIn(
+             f"held fragment overlapping the verses cited: Genesis 1:1, covering all of them; {BASIL_1}",
+             discover("--passage", "Genesis 1:1", "--max-results", "0", "--plain"),
+@@ -928,7 +935,8 @@
+         )
+         # One verse back, the boundary is inside the extent and is claimed.
+         seam = lead(discovered("Matthew 9:7-8"), "Peter Chrysologus", "Sermones")
+-        self.assertEqual([row["passage_id"] for row in seam["held_fragments"]], [SERMO_50])
++        self.assertEqual(
++            [row["passage_id"] for row in named(seam["held_fragments"], SERMO_50_ENGLISH, SERMO_50)], [SERMO_50])
+ 
+     def test_an_extent_across_a_chapter_is_found_from_either_side_and_shown_whole(self) -> None:
+         """Rule 6: De Genesi ad litteram IV runs 1:5-2:3 and is never cut at the seam."""
+@@ -971,7 +979,8 @@
+         ))["discoveries"][0]
+         self.assertNotIn("Peter Chrysologus", [work["author"] for work in entry["works"]])
+         self.assertEqual(
+-            [(row["passage_id"], row["lead"]) for row in entry["fragments_without_lead"]],
++            [(row["passage_id"], row["lead"])
++             for row in named(entry["fragments_without_lead"], SERMO_50_ENGLISH, SERMO_50, CATENA_MATTHEW_9)],
+             [(SERMO_50_ENGLISH, "below-cap"), (SERMO_50, "below-cap"), (CATENA_MATTHEW_9, "below-cap")],
+         )
+ 
+--- a/src/web/browser/catena/catena.css
++++ b/src/web/browser/catena/catena.css
+@@ -386,6 +386,7 @@
+   [data-catena="chapter"] .page-header .reference-line { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+   [data-catena="chapter"] .page-header h1, [data-catena="error"] .page-header h1 { font-size: 1.0625rem; }
+   [data-catena="start"] .page-header { margin-top: 0; }
++  [data-catena="start"] .catena-home { display: inline-flex; align-items: center; min-height: var(--control-min); }
+   /* Only the book and chapter stay; the reference box scrolls away above them. */
+   .catena-page { --bar: 3.5rem; }
+   .workspace-bar { flex-wrap: wrap; gap: 0.4rem 0.6rem; padding: 0.35rem 0; }

@@ -1,0 +1,32 @@
+- 1-2 "secretum divinae gloria praescientiae": likely praesentiae; translated as printed. "inane creatum est et vacuum in terra": read "ut terra" (proved by his argument).  "Ad haec tantum informis est": kept.
+- 1-39 "de velleribus opus suum calefacere": likely "inopes"/"pauperes"; translated as printed.
+- 1-40 "nec a se ipsa nec ab aliquo diripi": Augustine decipi; as printed. "dubitare fas nos est": non est (proved).
+- 1-44 "nunc procul ab Atlante": likely "non procul"; now translated anew ("not far").
+- 1-48 "An non est credibile quod eum ante peccatum damnaverat": sense "is it not incredible".
+- 3-3 "Cethim Cethi a quibus … urbs Cyptotium nominatur": Jerome, whom he copies, has "Citii, a quibus … urbs Cypri Citium"; read so. "Elides … Eolis": Eolides.
+- 3-6 the English calls the Saba written with Sin "Seba" and the one with Samech "Sheba", the other way round from English usage; the Latin has one spelling for both and the letters are named rightly; now translated anew.
+- 3-14 "patres … fratre": read patre (proved by "pater appellatur"); "soli in constructione turris … labio universae terrae": the participle (diviso) is lost, supplied from 3-18; "hujus Seth vitam": the name he took is Heber's, so Heber.
+- 3-29 "per circuitum LXIII": 4 x 16 = 64; read 64 (proved). "capitolium illius orbis": urbis. "transgressores et tyranni": transgressoris (after "profugi").
+- 3-30 the English twice says Noe was "a little more than five hundred" where Bede says "two more"; the number stands later in the same passage; now translated anew.
+- 3-26 last words "who were descending in the angels" for "who was in the angels as they came down"; recoverable from the sentence before; now translated anew.
+- 3-39 "annos CXCII": CCXCII, proved by 1072 - 130 = 942, 942 - 650 = 292 (the differences he gives in 3-32) and by the sum of the generations.
+- 3-46 "vel vivendo vel audiendo": likely videndo (the five senses); now translated anew ("seeing").
+- 3-51 "This was believed" for "it is to be believed"; now translated anew. 3-53 rivers "flowing into it … and flowing out from it": Latin, into Egypt … out of Scythia; now translated anew.
+- 3-57 "in quo praesentes non nisi justitiae famam audire valebant": something is probably lost between (those present saw, those absent heard); translated as printed. The comma after "ab oriente" (not after "Haran") is mine.
+- 3-60 "quia modo per eamdem fidem": likely quomodo; "statum suum sine fine consumet": likely suo fine; as printed.
+- 3-63 "erudiendi": eruendi; the English already has "liberated"; now translated anew.
+- 4-51 "infirma dispersit et abjecta": read despexit (his argument: he saw his own dust and ashes, we do not see our misery).
+- 4-62 "which is the final judgment" for "and the last judgement"; now translated anew.
+- 4-64 "sed nostra ex primae conditionis origine divinitus mihi insertum esse comperio": words are lost (the sentence about Moab, "from the father"); translated by the sense of the parallel sentence on Ammon, with "not". "populus merosus": moerosus, sorrowful, as "salubri moerore" shows; the name Ammon supplied before it.
+- 4-70 "bene patientes": in the Psalm usually "well treated"; he explains it by the evils they suffer, so "patient in suffering". The reference "Psal. XV, 19" is Ps 91:15; kept as printed.
+- 4-75 "the highest teachers of the mind" for "a great festival of the mind for the highest teachers"; now translated anew.
+- Jerome: the editor's variants "[Al. …]" are left out of the new English; the HCF English printed them as "((Al. …))".
+- Jerome 53 "usque ad Garam": Gazam (the Vulgate verse, and Bede 3-13 "usque Gazam"). 67 "condiderunt gigantes": conciderunt, proved by "interfecerunt gigantes" in the next line. 100 "ex divisione praesidum": as printed.
+- Jerome 117: Migne's references "(Gen. XIII, 18)" and "(Ibid. 35)" kept as "(Gen 13:18)" and "(Gen 35)"; the verses are Gen 25:18 and 31:36-37. "Nec enim possumus credere, ut Scriptura commemoret, quod Jacob … habuerit": read as "Scripture does not mention it" (translated so).
+- Jerome 143: Latin "Is quippe dicitur est, יש" given as "IS (יש)".
+- Jerome 166: "BENJAMIM" twice in the print; his argument (it ends in N) proves BENJAMIN; given so.
+- Jerome 167: "Angelorum rex": grex (the angels' "flock" beside "turris gregis"; the Lord himself is the king of angels).
+- Jerome 187: the print has "ACHI (Ἄχα)"; kept.
+- Jerome 193: Migne's "Isa XXXIX, 21" kept (the verse is 39:2). 195 "peronem": rare word, "leather sack" by guess.
+- Jerome 215: "quod Ruben, et dimidiam tribum Manasse, ad filios … revertens": the accusatives hang (a word such as "ante" or "cum" is lost); given "with Ruben and the half-tribe".
+- Jerome 217: the print's comma after "filiae" is wrong: "filiae … incedentes" go together (his comment: the girls of Egypt on the walls). "Sedit in forti arcus ejus": his comment "arcum tuum posuisti in Deo, qui fortis est".

@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-GREGORIO-X-ALCANCE",
+      "note": "Qued\u00f3 documentada la comparaci\u00f3n y se coordin\u00f3 la correcci\u00f3n del \u00fanico pasaje 10.1-7. Mt 2, 1-12 es el texto de la homil\u00eda y Mt 2, 2 el de ambos cantos. El anuncio a los pastores acaba en Lc 2, 11 para esta comparaci\u00f3n, pues Gregorio no comenta el signo del v. 12. La instalaci\u00f3n y comprobaci\u00f3n del registro compartido corresponden a la coordinaci\u00f3n y a la etapa de registro.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 3,
+  "notes": "En .scratch/next/workers/t12es/3723b020a9892ebf/research-0003/ est\u00e1n receipts.json con rutas y sumas, digests.json, fast.log, check.py y las im\u00e1genes de Schuster (PDF 196\u2013197) y del Misal (PDF 124). Las copias externas de esta investigaci\u00f3n siguen en research-0001. Se comprobaron la suma y el tama\u00f1o de 70 archivos. El n.\u00ba 48 sigue como pista sin lectura. Coinciden los nueve pares espa\u00f1oles del EPUB con las l\u00edneas 89\u201397 y las transcripciones admitidas de Gregorio y Jer\u00f3nimo con sus archivos. Pasaron el control local de las versiones y fast.py t12es, con 71 v\u00ednculos. En source-bindings.toml ampli\u00e9 los lugares de la Clementina en 13 y 25 y a\u00f1ad\u00ed 67\u201371. Registro debe actualizar en source-dispositions.toml las dos fichas y a\u00f1adir las cinco como not-commentary. Las admisiones 44 y 64 remiten al mismo pasaje y no llevan intervalos propios. Para ese pasaje comprobar en Matt.yaml la incorporaci\u00f3n de las nueve comparaciones revisadas en .scratch/next/control/gregory22/replacement2. La referencia inicial a Mt 11, 10 procede de Sabbatismus y queda abierta en el lat\u00edn de Jer\u00f3nimo. No modifiqu\u00e9 registros compartidos ni ejecut\u00e9 controles globales.",
+  "stage": "research",
+  "summary": "Cotej\u00e9 la homil\u00eda X de Gregorio en lat\u00edn y espa\u00f1ol, distingu\u00ed sus comparaciones de las citas de apoyo y comuniqu\u00e9 los l\u00edmites a la coordinaci\u00f3n para su registro. En scope.md e interpretations.md precis\u00e9 tambi\u00e9n la referencia de Jer\u00f3nimo al mensajero y distingu\u00ed lo que Schuster dice de la instituci\u00f3n de la ofrenda de la aplicaci\u00f3n de 1 Cr 29, 14."
+}

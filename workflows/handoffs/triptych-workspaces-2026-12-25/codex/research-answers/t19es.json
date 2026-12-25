@@ -1,0 +1,25 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-CYRIL-COMPARISONS",
+      "note": "PG 72, l\u00edneas 100\u2013101 y 103\u2013105. Se conserva Lc 8, 4-15 con la voz del Sal 77 (78), 2 y los tres rendimientos de Mt 13, 8. 23, distintos del ciento por uno de Lucas. En Lc 8, 22-33 se cotejaron la almohada y la orden al mar, el reproche y los montes del Sal 96 (97), 5. Las fichas locales conservan los pasajes griegos. Los l\u00edmites b\u00edblicos constan en la ampliaci\u00f3n com\u00fan de Luke.yaml.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-CHRYSOSTOM-SOLOMON",
+      "note": "PG 61, homil\u00eda XXVI, \u00a72. Se distinguieron las palabras de Salom\u00f3n a Hiram en 3 Reyes 5, 4, su par\u00e1frasis en tercera persona y la aplicaci\u00f3n de adversario a quienes combaten el Evangelio. Se cotejaron las dem\u00e1s comparaciones de la ampliaci\u00f3n com\u00fan de 2Cor.yaml. El argumento del \u00a75 sobre la resurrecci\u00f3n y el comentario paulino conservan un solo pasaje.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-AQUINAS-COMPARISONS",
+      "note": "Dessain II, pp. 129\u2013132. Para tomas-segunda-corintios se prepararon 2Cor 12:7-10, Ecclus 10:15, Rom 8:28, Rom 7:25, John 15:16, John 16:23, Judg 3:1-2, Ps 15:4 y Rom 12:13. Joan. 15 es la \u00fanica remisi\u00f3n expresa de la objeci\u00f3n. El final dabit vobis coincide con Jn 16, 23. El inicio abreviado de Rm 7 no permite decidir entre los vv. 15 y 19. Se distinguieron los apoyos incidentales y se mantuvo la exigencia de transcripci\u00f3n cotejada sin la portada moderna.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 4,
+  "notes": "Se modificaron research/scope.md, research/interpretations.md y research/source-bindings.toml. Para source-registration quedan en .scratch/next/workers/t19es/1f3e839c95af137b/research-0004/ los archivos receipts.json y bytes/ de esta revisi\u00f3n, las im\u00e1genes page-134.png a page-137.png, digests.json, changed-digests.json, proposed-source-dispositions.toml, proposed.diff, fast.log y verify.log. Los recibos de las revisiones anteriores se conservan en research-0000 a research-0003 y source-registration-0002 del mismo expediente. El responsable del registro debe cotejar e incorporar la propuesta de source-dispositions.toml tras la integraci\u00f3n por el coordinador de Luke.yaml y 2Cor.yaml. Cambian los v\u00ednculos 7, 10, 13, 37, 38 (dos fichas), 41 (dos fichas), 42, 63, 64, 68, 69 y 78. Se a\u00f1aden 80\u201387 como not-commentary. Se mantienen las admisiones sin scripture_extents locales y los nueve intervalos de la ficha diferida de Tom\u00e1s. Se verificaron 87 v\u00ednculos sin incidencias, 96 dict\u00e1menes propuestos, 83 archivos y los intervalos del borrador com\u00fan en .scratch/next/control/supp24/verify/ para las tres unidades griegas y sus cuatro fichas de traducci\u00f3n. La validaci\u00f3n com\u00fan y la integraci\u00f3n quedan a cargo del coordinador.",
+  "stage": "research",
+  "summary": "Se cotejaron los dos pasajes griegos de Cirilo y la homil\u00eda XXVI de Cris\u00f3stomo con la Clementina y con la ampliaci\u00f3n de los registros comunes preparada por el coordinador. Se examin\u00f3 la lecci\u00f3n III completa de Tom\u00e1s, se distingui\u00f3 la referencia impresa de la coincidencia verbal y se prepararon para el registro los nueve intervalos de la ficha diferida."
+}

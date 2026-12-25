@@ -1,0 +1,103 @@
+# Stretch B (Numbers 15–24): doubts
+
+- 15-1 “in agno quidem assari unam mensuram”: Josephus' measure *assaron*; rendered “one measure of an assaron”. “ut impleas volum” = votum.
+- 15-6 “ab ea erga subditorum curam … impenditur”: read “ab eo”, by the ruler. “partis him” = hin.
+- 15-22 The print lacks Augustine's “tamquam si peierare nolit et facit” (after “propter quod facit”), so the false oath comes in unprepared; print followed.
+- 15-30 “purgare oportere”, “per sacrificia gerebantur”: Augustine has purgari, gerebatur; rendered so. “(Prov. XVIII)” right. 
+- 15-32 “facile ab infidelibus promittitur”: perhaps permittitur; print followed (misprints, not proved).
+- 16-31 “(I Pet. III)”: the words are 2 Pet 2:4; reference kept.
+- 16-36 “sortem generis”: Augustine “seriem generis”; print followed.
+- 16-38 “ut nullus extrinsecus”: Origen “nullis”; rendered so.
+- 16-46-2 “(I Joan. II)”: the words are nearer Jn 13:34; reference kept. “observantes et custodientes se”: Origen “custodientes in se”; print followed.
+- 16-46-3 “indutum esse pontificali”: Origen “veste pontificali”; rendered so. “crubuisse” = erubuisse.
+- 17-1 “id est, numero”: no good sense; perhaps “in munere”; print followed (misprints, not proved).
+- 17-2 “(I Cor. XI)”: the words are 1 Cor 4:21; reference kept. “omnis credulitatis hos … fructus”: Origen “omnes hos”; print followed.
+- 17-6 “produxit frontes” = frondes.
+- 17-8-3 “donum gratiae Christi Dei sanctificatione”: Origen “donum gratiae Dei ex Spiritus sancti purificatione” (perhaps Spiritus Dei); “ad ultimum quoque praebeat vitam” is Origen's sentence cut short; print followed. “flagrantiam” = fragrantiam.
+- 17-8-4 “veritate doctrinae rigidioris”: Origen “severitate”; print followed.
+- 17-8-5 “vel utique longe ante”: Augustine “quod utique”; rendered so.
+- 18-1 “(Ezech. VIII)”: the words are Ezek 9:6; reference kept.
+- 18-1-3 “assistant altari” = assistunt.
+- 18-5 “(I Cor. V)”: the words are 2 Cor 5:4; reference kept.
+- 18-5-2 “Legem utique naturalem quam Deus humano generi, et … scripsit”: Origen “quam dedit Deus”; rendered so.
+- 18-7 “(II Paral. XVI)”: the story is 2 Par 26; reference kept.
+- 18-8 “necessario puto” = necessarium.
+- 18-8-2 “sed tanquam in Evangeliis observanda”: Origen “sed tamen”; print followed. “(Psal. CXVIII)”: the words are Ps 18, as he himself says; reference kept.
+- 18-8-3 “(Gal. V)” stands after words of Rom 2:28–29; reference kept.
+- 18-11 “tibi dedit et filiis” = dedi (Num 18:11).
+- 18-12-2 “portio pontificis Christi”: Origen “portio pontificis, sed illius veri pontificis Christi”; print followed. “facerat” = fecerat.
+- 18-19-2 “sal apostolica scientia posuerit”: Hesychius “sal pro apostolica sapientia dixit”; rendered “put salt for”. “quia puram …” = pura.
+- 18-20 “ad aeternam respicit naturam”: contradicts his own reckoning of the seven (misprints, not proved). “servivit” = serviunt, “appropinquabit” = appropinquavit.
+- 18-25 “et ab omnibus immolationibus eorum”: obscure in Origen's print too; joined to the sentence before.
+- 19-2-2 “(Isa. XXXV)”: Isa 53:9 / 1 Pet 2:22; reference kept.
+- 19-3 “in judicio populi manibus”: perhaps “in Judaici populi manibus”; print followed.
+- 19-5 “Propter quae omnia detrimentum feci”: Phil 3:8 “propter quem”; rendered “for whom”.
+- 19-9-3 “quid ad justitiam fidei adducti esse gratiae debeamus”: hard; rendered word for word.
+- 19-16 “quae herba” = qua. “observabit et corpus”: Augustine “corpore”; print followed. “(Act. XV)” stands one sentence late.
+- 20-1 “Sin autem interpretatur sancta”: this is the meaning of Cades (the source, Jerome's letter 78, is not held); print followed.
+- 20-14 “de lacu”: Augustine “de lacu tuo”. “in dexteram … in sinistram”: his remark on the plural needs Augustine's “in dextera … in sinistra”.
+- 20-22 “Jesus non plangitur”: Josue is meant as well as Christ; “Jesus” kept, as in 20-1.
+- 21-1 “(Galat. III)”: the words are Gal 1:9; reference kept.
+- 21-8 “[ Al., aeneus]” is Migne's own note of a variant; kept in brackets.
+- 21-12 “nec praejudicare debere … extra ordinariam expositionem”: read as “extraordinariam expositionem”.
+- 21-12-2 a blank in the print after “Iesimon, .”: a word (Hebrew letters?) is lost.
+- 21-14 “Licet enim divinae auctoritati inde voluerit”: Augustine “unde voluerit”; rendered so.
+- 21-16 “tanti ore prophetae praecipitur”: Origen “tantopere prophetae”; print followed.
+- 21-16-2 “habuit autem et Jacob”: Origen “puto autem habuisse et Jacob”; print followed.
+- 21-16-3 “non otio [ Al., otiose]”: Migne's note of a variant; no difference in the English, left out there. “Alius est quidem et testimonium dicit Pater” is Jn 8:18 / 5:32 in Origen's print “Alius est qui et testimonium de me dicit, Pater”.
+- 21-18 “amovere super faciem litterae” = superficiem.
+- 21-18-2 “Gamoth … Phascha” = Bamoth, Phasga. “Et his ergo quae dedit” = Ex his. “(I Cor. III)”: 1 Cor 11:12 or 2 Cor 5:18; reference kept.
+- 21-19 “ita agere debet” (Origen “iter agere”); print followed. “regno coelorum habeatis” = habearis. “(Coloss. II)”: the words are Rom 6:4.
+- 21-21-3 “(Psal. LXXI)”: the words are Jn 12:31; reference kept.
+- 21-21-4 “(I Thess. II)”: 2 Thess 2:4; reference kept.
+- 21-22 “quando vos ista promisimus” = nos. “(Psal. VII)”: Ps 71:2; reference kept. “voluntatibus”: Origen “voluptatibus”; print followed.
+- 21-24-2 “Interpretatur autem meledictiones eorum”: the subject Arnon (so Origen) is supplied. “(Gen. XXIII)”: Gen 32; reference kept.
+- 21-25 “(Matth. V)”: Mt 15:19; reference kept.
+- 21-27 “(Psal. XLVIII)”: Ps 77:2; reference kept.
+- 21-27-2 “quam destruxerant bonas cogitationes”: Origen “quem destruxerint, bonas …”; rendered so. “observantiam statim”: Origen “statuta”; print followed.
+- 21-33 “opus habebat aliquod”: no clear subject; rendered “there was some need of some of them”.
+- 22-4 “coli eos et exhortari vetat”: Origen “exorari”; “qui magorum ministri sunt”: Origen “quia”; both rendered so. “ut et ipse deferat verba contraria”: Origen “verbis verba contraria”; rendered “words against words”.
+- 22-9-2 “invocari daemones faciant”: read “invocati”. The print lacks Origen's “ad perfectionem eorum qui coronandi sunt”; print followed.
+- 22-12 “arbitrii libertate … permittit”: Origen “libertati”; print followed.
+- 22-2 “(Joan. V)”: the words are Jn 7:52; reference kept. 22-21 “(Matth. XXII)”: Mt 21:2; “(Matth. X)”: Mt 11:25; kept.
+- 22-21 “quae in parabolis agebant”: Origen “agebantur”; rendered so.
+- 22-22 the reference “(I Cor. XIII)” stands after “God is charity” (1 Jn 4); kept.
+- 22-23 “nulla ratione retinens” and “gentilem illam plebem mutam duritiae stoliditatis, quem natura solutis Deo linguis locuturam”: corrupt (perhaps “mutata duritia stoliditatis, quam natura habuit”); rendered as near to the print as sense allows. “posterioribus” wants “temporibus”. One of the worst places.
+- 23-3 “(Isa. XIX)”: Isa 14:12; “(Psal. CXXI)” also covers Ps 124:2; kept.
+- 23-7 “sed et in insidiis cum divitibus”: Origen “sed et sedebat in insidiis”. “merces cupiditatis”: Origen “mercedis cupiditas”; print followed.
+- 23-8 “haec non potest ferre vel facere”: Origen “haec non potest scire”; print followed. “(Gen. IX)”: Gen 4:11; kept.
+- 23-9 “ut intuear et intelligam”: Origen “intuebor et intelligam”; rendered so.
+- 23-10 “(Gen. XIII)”: Gen 15:5–6; kept.
+- 23-10-3 “intelligibili Balaam”: rendered “the spiritual Balaam”.
+- 23-18-2 “per eum quod stare”: Origen “per hoc quod”; rendered so.
+- 23-19-2 “In finem loquar” (Jer 18:7, 9): Vulgate “repente”; his Latin followed, “finally”, because he explains it by “ex definito”.
+- 23-21 “(I Cor. XII)”: 2 Cor 11:23–25; kept.
+- 23-22 “sicut gloria unicornis ejus”: in 23-18 the same version has “ei”; rendered as printed, “of his unicorn”. “omne quod est unum, ejus cornu est”: taken as “omne quod est, unum ejus cornu est”. “(Isa. IX)”: the words are Lk 1:33; “(Joan. XVIII)”: Jn 17:21; both kept.
+- 23-23 “datur etiam a Deo et prophetia, hominibus praescientia”: Origen “per prophetas hominibus praescientia”; print followed. “Est ergo tali quaedam in ministerio praescientia operatio daemonum”: read “praescientiae”.
+- 23-23-2 “(Act. X)”: Acts 16:18; kept.
+- 24-1 “Elevabunt enim oculos suos de altiori et spiritali sensu”: Origen “ad altiores et spiritales sensus”; rendered “in a higher and spiritual sense”.
+- 24-2 “(Psal. CXVII)”: Ps 117:6–7 has the thought, the exact words are Ps 29:11; kept. “factus est” kept as “was made”, because the whole unit turns on it.
+- 24-3 “non quod historialiter in somnis …”: perhaps “nisi quod” or “nonne quod”; rendered as a question, “Is it not that …?”. “Cujus omnes, inquit, typum tenent”: whose words “inquit” marks is not said.
+- 24-3-2 “Benedixit, inquit, Balaam”: Origen “Dixit, inquit, Balaam”; print followed. “Quae vera enim vidit hoc est, quae futura erant”: Origen “Vere enim vidit quae futura erant”; print followed. “(II Cor. V)”: 2 Cor 3:18; kept.
+- 24-5-2 “et in immensum ponitur”: Origen “tenditur”; print followed.
+- 24-6 “Rigantur enim ab illis et mundantur”: Origen “inundantur”; print followed, since “His ergo mundata fluminibus” comes after. “similes et cognatos”: read “similes et cognati”.
+- 24-6-3 “commemorationis in deserto fit memoria”: perhaps “commorationis” (the sojourn in the desert); Origen's held text has “commemorationis” too; print followed.
+- 24-7-2 “(Matth. I)”: Mt 10:27; kept.
+- 24-8 “sicut gloria unicornis”: here “Et gloria unicornis ejus”; rendered as printed. “Aliis autem videtur esse prophetia”: Origen “de Osee propheta”; print followed.
+- 24-8-3 “intelligibilis et sanctus et unigenitus” (Wis 7:22): Vulgate and Origen “unicus”; print followed, “only-begotten”.
+- 24-10 “facere illud pusillum et magnum apud semetipsum”: Origen “ullum pusillum aut magnum”; print followed.
+- 24-14 “quid populus tuus faciat huic populo”: the Douay has “what this people shall do to thy people”; his Latin followed.
+- 24-14-2 “(Rom. II)”: Rom 11:34; kept.
+- 24-15 “(Eccles. I)”, “(Eccl. I)”: Sir 1:1, given as “(Sir 1)”.
+- 24-16 “Beseleet filium Huri filii Or” and “Eliab filium Achisamach”: names given as in the Douay, Beseleel the son of Uri the son of Hur, and Ooliab the son of Achisamech. “secundum omnium opera”: Origen “omnia opera”; rendered so.
+- 24-17-2 “evidenter de stella … profitetur”: Origen “prophetetur”; print followed. “stella quae magis in Oriente apparuit”: “magis” taken as “to the magi”.
+- 24-17-4 “(Gen. V)”: Gen 4:25; kept.
+- 24-18 “(Ephes. III)” has slipped here from the end of 24-17-4 (“vinctus Christi Jesu”, Eph 3:1). It is left where the print has it, beside Num 24:18; better moved to 24-17-4, if the site can do so. “(Matth. V)”: Mt 10:28; kept.
+- 24-19 “perdet reliquas civitates”: the Vulgate has “reliquias civitatis”, the Douay “the remains of the city”; his Latin followed, because the comment rests on “the other cities”.
+- 24-19-2 the first words of Origen's reading, “Ille, inquit, qui exsurgit ut stella ex Jacob, perdet liberatum de civitate”, are wanting in the print; the print makes sense and is followed.
+- 24-20 “quinque reges … quatuor reges”: Gen 14 has it the other way about; so Origen too; kept. “Primitiva necessarium mihi videtur requirere”: taken as “primitus”. The names of Gen 36 as in the Douay (Genez = Cenez, Sephu = Sepho, Raguel = Rahuel, Gathan = Gatham).
+- 24-20-2 “omnes qui laborant”, “non timuit Deum”: Origen “laborabant”, “timuisti”; print followed (Vulgate “non timuerit”).
+- 24-21 the reference “(Phil. III)” stands after “in supernis figit consilium”, but belongs to “Nostra conversatio in coelis est”; kept where it stands. “in petra ponit nidum”: Gregory “has his rest in high places”; print followed. “(Eccl. XXIV)” = Sir 24:31.
+- 24-21-2 “sicut Phigelus et Hermogenes” (2 Tim 1:15): 1 Tim 1:20 names Hymeneus and Alexander; so Origen too; kept. “(I Tim. II)”: 1 Tim 1:20; kept.
+- 24-24-2 “Hic ergo erit finis omnium ut et Assur, cui …”: the verb is wanting; “shall perish” supplied from the next clause.
+- 25-1 “quod geris … parit”: Origen “gerit”; print followed.

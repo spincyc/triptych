@@ -1,0 +1,146 @@
+# Doubts, rabanus-maccabees
+
+Form: unit — Latin — what was done. “Stands” = the printed word is translated as it stands though it looks corrupt; the
+probable reading and the English it would give follow. Only what cannot be construed at all was read as the evident word.
+Migne's own variants in square brackets are kept in square brackets in English.
+
+- 1mach-1-1 — “Sethim enim fuit de posteris Noe” — printed Cethim in English, as in the lemma (one letter wrong). “Sitammam [Cithiman]”, “Caraunus” (= Caranus), “Sisinnii Capitonis” stand. “(III Reg. XII) … (II Par. XXVI)” stand, though the king Azarias is in IV Reg. XV.
+- 1mach-1-2 — the peoples “Macidosque, Thraces [Drangas] Evergetes, Parymas, Parxammenos, Hydaspios, Cherasinos et Dracas” are corrupt; they stand.
+- 1mach-1-7 — the list of governors is corrupt in many names (Acropatus, Leonantius, Apiarches, Fibnuti, Stantano, Auriota, Pencestes, Arthous); they stand. “quatuor cornua minora pro eo immota” — “unmoved” stands.
+- 1mach-1-22 — “ipse omnium in quorum caput … venturus est” — not grammatical; read as “omnium iniquorum caput”: “the head of all the wicked”. The references (Matth. XII) and (Joan. II) stand; the words are from Matth. XXIV and I Joan. II.
+- 1mach-1-32 — “artem impietatis erigere” — probably “arcem” (the fortress of verse 35); “craft of impiety” stands.
+- 1mach-1-52 — “cultoribus terrae Dei” — perhaps “legis Dei”; stands.
+- 1mach-1-57 — “In hujus mensis die decima” beside “quinta decima” in the lemma; stands.
+- 2:1 (third unit) — “Joarim Dominus exaltans” beside “Joarib” in the lemma; stands.
+- 2:5 (second unit) — “et ejus vitae legatione functa, legem Dei in mundo praedicent” — syntax unsure, perhaps “hujus vitae”; “discharging the embassy of his life”.
+- 2:14 — “nisi justos quasi peccatores, vel punire tormento” — broken; taken as “to punish the just as if sinners, even with torment”. “(Psal. XXXIV)” stands where Matth. XXV would be expected; “scetus” = scelus; “(Isa. LI)” stands.
+- 2:15 — “adipisci compescunt [contendunt]” — the printed word gives poor sense; both kept.
+- 2:17 and 2:23 — “(Matth. VII)” for the temptation (Matth. IV) and “(Gal. V)” stand. 2:29 “(Rom. XX)” (Rom. X), 2:40 “(Apoc. XII)” (Apoc. XXI) stand.
+- 2:48 — “quin potius orantes praedicatione sua subjiciebant veritati” — probably “errantes” (“brought the erring under the truth”); “praying” stands.
+- 2:69 — “Sanctifica, inquit, nos in veritate” (Vulgate eos) stands.
+- 2:70 — “Supra dictum est quod Mathathias in centesimo et quadragesimo sexto anno … surrexerit”, though he died in the same year after “one year”; stands.
+- 3:5 — “conturbationem modo minimam … ingerebant” — “only the very least disturbance” stands; probably “non minimam” (“no small disturbance”).
+- 3:12 — “hujus gaudii virtus” — probably “gladii” (the sword of the verse); “the power of this joy” stands (“the power of this sword”).
+- 3:39 (second unit) — “quod permisit impleturum” — “what he permitted” stands; surely “promisit” (“what he promised”). “(Matth. VII)” for the seven spirits (Matth. XII) stands.
+- 3:46 — “Testamentum praebet Evangelio Christi” — perhaps “testimonium”; “testament” stands. The comment divides “ante in Israel” as “not in Israel”.
+- 3:56 — “arripere exercitum” — perhaps “exercitium” (practice); “army” stands. “(Cap. X)” of Deuteronomy (XX) stands.
+- 3:57 — “frigore infidelitatis torpore eligunt” — read as “torpere”.
+- 4:1 — “contritae partis … agmina” — “the crushed side” stands; surely “contrariae partis” (“the opposing side”).
+- 4:3 — “contaminantur semper, rectores tenebrarum lucem odiendo” — syntax unsure; perhaps “comitantur semper rectores tenebrarum” (“always accompany the rulers of darkness”).
+- 4:33 — “corpori” = corporis; “obscena carmina adversus mundanos” — “against worldly men” stands; surely “aut versus mundanos” (“or worldly verses”). “(Psal. XXXVI)” (Ps. XXXIII) stands.
+- 4:35 — “unusquisque fidelis montem suum (quam bene … designatam …) … in ea … sanctum instanti visu expurget” — “mountain … gaze” stand; surely “mentem suam … sancto instanti nisu” (“his own mind … with holy and earnest effort”).
+- 4:42 — “lapides contaminationis in locum mundum” — “a clean place” stands; the Vulgate and the argument need “immundum” (“an unclean place”).
+- 4:51 — “(II Cor. III)” for I Cor. III stands.
+- 4:52 — Josephus's dates are corrupt: “quinto enim anno et decimo, et centesimo … octavo et nono ac centesimo anno”, “ante decimo et octavo … anno”, “post octo dies”; all stand.
+- 4:59 (first) — “opus nostium” read as “hostium”. 4:59 (second) — “nunc autem, persecutoribus reddita liberior, tranquillius, instante Domino, servitute famulatur” — broken; translated as it stands.
+- 4:60 — “ut montem pristinum conculcent” (Vulgate “sicut antea fecerunt”) stands.
+- 5:1 — “pro morte peccatorum trucidare” — sense unsure; literal.
+- 5:6 — “Timotheus cum beneficiis interpretatur” — perhaps “beneficus” (“beneficent”); stands.
+- 5:22 — lacuna marked in Migne by five dots after “instituti fuerunt”; the English breaks off there too.
+- 5:25 — “in parasinthumjudicium” read as “in absinthium judicium” (Amos V, 7). “(Ose. IV)”, “(Amos IV)” stand.
+- 5:30 — “duplici dogmate, id est, historico, allegorico atque tropologico” — “twofold” stands; surely “triplici” (“threefold”). “exsultat vocem” read as “exaltat”.
+- 5:37 — “auditores suos admovent” — “move” stands; probably “admonent” (“warn”).
+- 5:49 — “per baptismum mundati onere” stands.
+- 5:63 — “(Psal. CXLV)” for CXLIII stands.
+- 5:65 — “quia mente excitati sunt” — “stirred up in mind” stands; surely “excaecati” (“blinded in mind”). “pro inobedientia justi spretis atque damnatis” — “to the Just One” is a guess; perhaps “juste” (“justly despised”). The bracket opened before “illam videlicet lucem” is never closed in Migne; dashes in English.
+- 6:18 — “ut errores expugnentur et errores … superentur” — the word is doubled in Migne; stands.
+- 6:22 — “vindicas fratres urbis” — “of the city” stands; surely “nostros” (“our brethren”).
+- 6:37 — “Intus erat magister bestiae” (Vulgate “Indus”, an Indian) — he explains “within”; kept. “triginta” men (Vulgate thirty-two) stands. “qui est actus superbiae” — construction unsure.
+- 6:43 — “alia vita superant” read as “vitia”.
+- 6:54 — “coarctabitur” (Vulgate calcabitur) kept. The last sentence is Matth. XXIV under the reference (Luc. XXI).
+- 6:55 — Josephus in a faulty Latin: “nuntiatus est eis commendatum sibi praesumpsisse imperium”, “ut ipse principatum obtineret”, “et non existenti … sed Lysia flexus” — construed as far as they go. The reference “(Lib. XII Antiq. cap. 14)” stands.
+- 6:61 — “quando hostis Antiochus non siluit in mundo” — stands.
+- 7:8 — “per paganos … haereticis fastus sui praebebunt adminiculum” — subject unclear; literal.
+- 7:26 — “superbiae suae functioni incedentes (?)” — Migne's own query kept.
+- 8:17 — “Judas mittit [mittens]” — the variant is needed for the grammar.
+- 9:14 — “usque ad fidem Azoti” — “faith” stands; Vulgate “usque ad montem Azoti” (or “finem”).
+- 9:17 — “telis sauciati decidunt numero: tormentis malorum coacti” — broken; “fall away from the number” is the best guess.
+- 9:19 — “sed minimum laetantur animo de … mercede” — “very little” stands, against the argument; probably “nimium” or “non minimum” (“greatly”).
+- 9:22 — the references do not fit their verses ((Matth. X) for II Tim. II; (Luc. XXI) for III Reg. VIII; (Psal. XV) for Ps. LXXI); all stand.
+- 9:23 — the Olympiads and the years of Jonathas disagree with one another; stand.
+- 9:28 — “admovens praedicatores” — “moving” stands; perhaps “admonens”.
+- 9:36 — “ex nativitate Domini [dicuntur] … concupiscentiam carnalem … sine permutatione visitare” — obscure; literal. 9:37 — the bracket “quibus princeps hujus saeculi … proponit” lacks an object; “these things” is supplied by the grammar only.
+- 9:54 — “violare atque disputare” — “dispute” stands; surely “dissipare” (“to scatter”). 9:55 “sequitur communiter” literal.
+- 9:58 — “Unde [Quod] exoritur successu felici bonorum” — obscure.
+- 9:61 — “principes erant militiae” (Vulgate “malitiae”) — “warfare” stands. “in circumcisione et sermonibus” stands. “clementa” read as “elementa”.
+- 9:62 — “hymnisque Dei consortis ( sic )” — Migne's own “sic” kept. “(Matth. XX)” for X stands.
+- 9:65 — “ejusdem secretum bonis et simplicibus fingunt esse generationibus” — cannot be construed; read as “ejusdem se cum bonis et simplicibus … generationis”.
+- 9:72 — “nuntiabatur” — “announced” stands; perhaps “minuebatur” (“was being lessened”). “in finibus Eliae” = Aelia (Jerusalem). “villae tribuum vel decretum” unsure.
+- 10:2 — Justin's text is shortened and broken at “Itaque adjuvantibus et Ptolemaeo … regnum velut paternum armis repeteret”: the youth put up as pretender has fallen out, so “he” has no owner; stands. “Attalo rege Syriae” (Asiae), “in Mysia cecidit” (acie; caecidit = cut down) stand.
+- 10:87 — “praedicantibus, verbum Dei gentiles felicitates fide credentium conspiciunt” — comma moved after “Dei”.
+- 11:28 — “consessionem” read as “concessionem”.
+- 11:41 — “ab alio divinatur ( sic )” — Migne's own “sic” kept.
+- 11:61 — “fidei erroris pignora, videlicet ad negationem” — stands; perhaps “erroris abnegationem” (“for the renouncing of error”).
+- 11:67 — “contra insidias diaboli vigilantis studiose observare” — “vigilantis” taken with the devil.
+- 11:71 — “latescere in praelio” — “lying hid” stands; perhaps “lassescere” (“growing weary”).
+- 12:1 — “(Matth. IX)” for Marc. IX stands.
+- 12:19 — “Bethsura” as Abraham's wife (Cetura) stands; “Rex Lacedaemoniorum Onias [ sic ] Jonathae” — the names are confused in Migne; stand.
+- 12:24 — “exiit in Hierusalem” (Vulgate “de”) — “into Jerusalem” stands; “from Jerusalem” is needed.
+- 12:36 — “Marche ( sic ) civitatis” stands. “(Matth. IX)” for VII stands. 12:37 — “Mutus” read as “Murus”.
+- 12:44 — “(Matth. II)” for XXVI stands.
+- 13:27 (first) — “a Demetriis [daemoniis]” — both kept.
+- 13:28 — “cum infirmitatem et rectitudinem fidei eorum” — “weakness” stands; surely “firmitatem” (“firmness”).
+- 13:34 — “pacem [Vulg., bahem]” both kept (Douay: palm). “Ita communiter” (also 10:87, 9:55) — meaning unsure, “in common”; perhaps a scribe's mark.
+- 13:44 — “licet evadere Evangelium recte quaesierit” — “rightly” stands, hardly right.
+- 13:45 — “in eorum peccatoribus” — “in their sinners” stands; surely “pectoribus” (“in their hearts”).
+- 13:51 — “qui super animam hominis mundi erant” — “clean” stands; Num. IX needs “immundi” (“unclean”), and “jubebatur” for “videbatur”.
+- 13:54 — the unit ends in the middle of a sentence, as Migne does before the next chapter heading.
+- 14:4 — “struit bona genti suae” (Vulgate “quaesivit”) and “dominationem virtutum” (perhaps “donationem”, “the gift”) stand.
+- 14:5 — “Cum introitum fidei … fundavit Ecclesiam, unde introitum in fidei” — the first “introitum” looks like a scribe's repetition; rendered “as an entrance of faith”.
+- 14:7 — “(Ezech. VI)” for Ephes. IV stands. “Quia mundavi factum per Evangelium domando in proprium redegit Dominum” cannot be construed; read as “mundi fastum … dominium”.
+- 14:12 — “in Machaea” read as Micah; the reference printed is (III Reg. IV). “(I Cor. III)” after the sowing in the spirit is for Gal. VI, which is printed at 14:14; both stand. The sentence “qui tales aedificaverat domos …” hangs loose; stands.
+- 14:14 — “omnes pios in fine mundi mittit” — “all the godly” stands; surely “angelos suos” (Matt. XIII).
+- 14:26 — “tabulis cereis” — “wax” stands; Vulgate “aereis” (“brass”). “octavus” against “in sexto loco” and “Ἀπρίλλος” (Ἀπελλαῖος) stand.
+- 14:47 — “Unde illos proprie manere non dicimus, quia” — “those” (the lost) without a noun; perhaps “qui”. “in sancto tuo” after “in sancto meo”, “(Psal. XXIV)” for LXXXV stand. “de corruptione in corruptionem” — stands; surely “incorruptionem” (“from corruption into incorruption”).
+- 15:1 — “ad insulas maris” (Vulgate “ab”), “in libro XXX” (Justin 36), “annos undecim” for Alexander stand. “in libro tricesimo octavo atque tricesimo anno” — “year” stands; surely “nono” (“and the thirty-ninth”). “Cui ArsacidesHircania non cultum flumen regnum [ … ]” cannot be construed; given from Migne's bracket. “suscepti liberti” — “freedmen” stands; Justin has “liberi” (“children”). “copiarum praelibatione” read as “praebitione”. “cum virtute hostes vincerent” — “although” by sense. “obsidione Parthorum” stands (“captivity” would be expected). “quasi patriarcha [Parthica]” both kept. “eum Tyrum … nam egrediens” read as “cum Tyrum … navi egrediens”.
+- 15:28 — “posteritas tam persuasionis iniquitate” cannot be construed; read as “posteritas Cham pervasionis iniquitate” (so Cassian, whom he copies). “restituta, quae in nobis fuerat, certissima ratione cognoscitur” — stands; Cassian says “which figure is known to hold also in us”. “insolescentibus vitiis … depulsis, cum eis sursum … non tamen … quam” read as “depulsae, cum ei rursum … non tam … quam”.
+- 16:1 — “Diximus superius quod Simon principem sacerdotum” has no verb; rendered “is the chief of the priests”.
+- 16:6 — “illi aegrotorum [Forte, magistrorum] loco” both kept.
+- 16:11 — a gap marked in Migne by dots; the broken clause before it is given word for word. “Ecclesiae capere ( sic ) dolum” stands.
+- 16:23 — “in mortalitate duceret meliorem” — “better in mortality than rule” stands; Josephus has “immortality”. “pravitatis opibus” — “wealth of crookedness” stands.
+- 16:23 (second) — “quibus nihil renitentibus” (remittentibus), “venerunt” (devenerunt) read by sense. “de duobus mulieribus filiis suis” — “two women, his sons” stands; surely “maioribus” (“of his two elder sons”).
+- 16:24 (history beyond the book) — the text is Rufinus and Bede much corrupted. “responsum est: Si moreretur; vix enim” stands. “ultra … sed inter Hircanum” — “inter” dropped as senseless (Bede: “item Hircanum”). “magnas ecclesias” — “churches” stands. “matris typidis” read as a name. “jam … Deside femina” read as leaving her (“desita”). “poenas … sophistarum” — for the teachers he had burned. “Archelaum jussu Caesaris intemperatum ( sic )” — Josephus: Acme put to death; stands. “quem an pater” read “quem si”. “concordiam” — “concord” stands; surely “socordiam” (“sloth”). “(Luc. II)” : printed II, Luke III meant.
+- 16:24 (Daniel's weeks) — “hebdomadas septem et septuaginta duas” — “seventy-two” stands; Dan. IX and the sum just before it need “sexaginta duas” (“sixty-two”).
+- 16:24 (Agrippa) — “sed [soli] orituro conferentes” is broken; stands. “annorum decem, dierum trium” for Tiberius stands. “ut Josephus … in XVIII libro” and “(Lib. XIX …)” both kept.
+- 16:24 (fall of Jerusalem) — “venatum [apud Bebriacum]” both kept. “anni quingenti nonaginta mille ducenti” — printed nonsense, kept beside Migne's correction “eleven hundred and two”.
+
+## 2 Maccabees
+
+- 1:1 — “multa prioris libri contineat testamenta” read as “testimonia”. “digne efficere [effecisse]” — object unclear (“citizens” has probably fallen out; Josephus: “worthy of citizenship”). “in Aegypto constitutus” of Demetrius stands.
+- 1:11 — “spe deceptus”, “Sub priorem itaque curam” — by sense.
+- 3:1 — the priests' names stand as printed; “Post Josedech … Joannes” (Jesus) and “Joannes, filius Sirach” stand; “Pahareton” is for “Panareton”. “Josephus, inter suos nobilis” — rendered Joseph (the son of Tobias).
+- 3:7 — “fidem ac meritum Christi” stands.
+- 4:7 — “fratri Jasonis” read “to the brother, Jason”; Rabanus objects that Onias was still alive.
+- 4:18 — “Ozia et Azaria” is one king; “Iphicus filius Praxonidis sive Aemonis” given as Iphitus.
+- 4:26 — “propter secundos Tharsenses et Mallotas” — “well-disposed” stands; surely “sedandos” (“to quiet the men of Tharsus and Mallos”).
+- 4:43 — “apud praesides” stands (Vulgate “apud Scythas”, “before Scythians”).
+- 13:3 — “in regione Cleopalitana” (Heliopolitana) and “(Psal. VII)” for XXXIII stand.
+- 5:1 — “gladio” of the star read “like a sword” (Josephus). “enixa est aquam” — “water” stands; surely “agnam” (“brought forth a lamb”). “mensis Antiochi” (Xanthici) stands. “occultorum [ Forte oculatorum]” both kept.
+- 5:4 — “voces subditas” — “low” stands; perhaps “subitas” (“sudden”).
+- 5:24 — “significat quod Antiochus hostis” — “Antiochus” stands; perhaps “antiquus hostis” (“the ancient enemy”).
+- 5:27 — “haec historia compulit annos” is obscure; perhaps “computavit”.
+- 6:6 — “a libera mente” (Isidore: “a liberamento”, “from the freeing”), “facto [ Forte capite]”, “graece [parce]” and “in monte Boeticae” (Boeotiae) stand. “Laempdon” read as Laomedon.
+- 7:1 — “nulli [multi] filii desertae” and “hymnum [hinni]” both kept. “patrum per ministros … partum per semetipsum” read as “partim … partim”.
+- 7:3 — “Quae vero ediderunt confessionem praeconia” is broken; rendered by sense. “juncta [invicta]” both kept.
+- 7:7 — “odio scilicet certo” — “sure in its aim”.
+- 8:1 — “militum Christi in fide sinceritatem perfectam designari devotionem” is crossed; rendered by sense. “de primitiva Ecclesia Judaeis” — “to the Jews” stands; perhaps “Judaeorum” or “Judaica”.
+- 8:8 — “quid dicatur Philippus ordinare Ptolemaei transitum” is obscure; “eumdem ac Gorgiam” taken of Nicanor.
+- 8:33 — “laudes condignas cavere” — perhaps “canere” (“to sing worthy praises”).
+- 10:14 — “viginti septem millia” against “five by itself” (25); stands. “septem sensibus corporis” — “seven” stands; perhaps “quinque” (“five”).
+- 10:32 — “illorum machinas destruuntur” read as “destruunt”.
+- 11:6 — “mundissima Dei et hominum incarnatio” stands; perhaps “mediatoris” has fallen out (“of the mediator of God and men”). “lapis … pretiosus [abscissus] sive manibus” — “precious” kept, “sive” read as “sine”.
+- 11:21 — “urbs Collorum ( sic ), quae … fracta” — “broken” stands; surely “urbs Colchorum … facta” (“the city of the Colchians, built by …, Dioscurias”).
+- 11:34 — “Pandici mensis septimo” for Xanthicus stands.
+- 12:3 — “hoc multum fore non sinit” read as “inultum” (“unavenged”).
+- 12:8 — “abscissura est morum vocatum” — “morals” stands; Isidore has “a scissura animorum” (“from the tearing of minds”). “cum dicunt omnes nos sanctificamus immundos” stands.
+- 12:10 — “durescente veritate” — “grows hard” stands; perhaps “lucescente” (“shines out”).
+- 12:13 — “diversae adierunt gentes” stands.
+- 12:23 — “de … unitate … sentientibus” and “qui … haeretici sunt” stand; the council has “se abscindentibus” (“cutting themselves off”) and “irretiti” (“entangled”).
+- 12:26 — “ritum Judaismi … extenuaverunt” — “made thin” stands; perhaps “exercuerunt” (“practised”). “spiritualem scientiam discere volebant” — stands; surely “nolebant” (“would not learn”). “Quinque millia” of Ephron (Vulgate 25,000) and “(I Cor. III)” stand. “Esse communiter communis.(?)” is senseless in Migne and given word for word.
+- 12:32 — “victoria diurna” — “daily” stands; surely “diuturna” (“lasting”).
+- 12:39 — “quod vestra ( sic ) aspectum hominum latuit” — Migne's “sic” kept.
+- 12:42 (Augustine) — “sicut unaquaeque digna est” etc. follow the usual text; “propitiationes” stands.
+- 13:9 — “ne sineret blasphemiis rursus nationibus subdi” — “to blasphemies, to the nations” stands (Vulgate “blasphemis”).
+- 14:3 — “talos [thallos]” both kept. 14:37 — “(Jud. II)” for XI stands. “Haec quidam legentes …” has no main verb; stands.
+- 15:12 — “ad ministerium aliquod” — “ministry” stands; surely “mysterium” (“mystery”).
+- 15:17 — “dies triginta” — stands; Esther has “the thirteenth day”.
