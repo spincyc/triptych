@@ -1282,9 +1282,11 @@ and never published as a file of its own. Each output path has one producer. A
 new output prefix needs an owning family and a delivery mode. Register new
 families in both `scripts/_browser_data.py` and `make/browser-data.mk`.
 
-For a workspace:
+In a workspace, install the locked build dependencies in the active virtual
+environment before generating browser data.
 
 ```sh
+python3 -m pip install -r requirements-public-alpha.txt -r requirements-tools.txt
 export TRIPTYCH_BROWSER_DATA_ROOT=.scratch/browser-data
 make browser-data            # build only missing/stale families via Make
 make browser-data-calendar   # or build a single family
@@ -1484,10 +1486,13 @@ nothing is worse than none at all: it reads as provenance and answers nothing.
 All files tracked in Git remain uncompressed plaintext. Generated browser
 products (`build/browser-data` / `.scratch/browser-data`) and the published
 `build/public-alpha/site/browse/` tree use deterministic `.json.gz` packs
-(`scripts/_gzip_packs.py`: `compresslevel=9`, `mtime=0`, OS byte `255`,
+(`scripts/_gzip_packs.py`, libdeflate level 10, `mtime=0`, OS byte `255`,
 FNV-1a-32 UTF-8 bucket hashing) to keep the GitHub Pages artifact well within
 static-hosting limits:
 
+- The writer for browser data and native TeX source bundles requires the
+  `deflate` package pinned in `requirements-public-alpha.txt` because published
+  hashes cover the compressed bytes. Readers continue to use standard gzip.
 - **Browser baseline:** Clients must support native
   `DecompressionStream('gzip')` (Chrome 80+, Firefox 113+, Safari 16.4+, Node
   18+); no JS gunzip polyfill or uncompressed `native-tex` fallback ships.

@@ -429,6 +429,13 @@ class NativeTeXPublicationTest(unittest.TestCase):
             with self.subTest(route=route), self.assertRaisesRegex(NativeTeXPublicationError, "route"):
                 self.build(runtime_manifest=runtime, runtime_paths={route: self.runtime_file})
 
+    def test_source_bundle_encoder_lock_is_a_required_catalog_input(self):
+        lock = "requirements-public-alpha.txt"
+        self.assertIn(lock, self.build()["source_paths"])
+        (self.root / lock).unlink()
+        with self.assertRaisesRegex(NativeTeXPublicationError, lock):
+            self.build()
+
     def test_canonical_input_inventory_rejects_scratch_and_symlinks(self):
         sources = copy.deepcopy(self.source_catalog)
         for path in (".scratch/engine.wasm", "src/gpt/alias.tex"):

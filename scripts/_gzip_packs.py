@@ -5,11 +5,14 @@ compact JSON so independent cold builds on any host reproduce exact bytes.
 """
 from __future__ import annotations
 
+from collections.abc import Callable
+from functools import cache
 import gzip
 import json
 from pathlib import Path
 
 GZIP_MAGIC = b"\x1f\x8b"
+_PACK_LEVEL = 10
 _FNV1A_OFFSET = 0x811C9DC5
 _FNV1A_PRIME = 0x01000193
 
@@ -18,11 +21,24 @@ def is_gzip(raw: bytes) -> bool:
     return len(raw) >= 2 and raw[:2] == GZIP_MAGIC
 
 
-def gzip_bytes(raw: bytes, *, compresslevel: int = 9) -> bytes:
-    """Compress raw bytes deterministically across platforms."""
-    compressed = bytearray(gzip.compress(raw, compresslevel=compresslevel, mtime=0))
-    compressed[9] = 255  # Portable gzip OS marker, independent of the host.
-    return bytes(compressed)
+@cache
+def _encoder() -> Callable[[bytes, int], bytearray]:
+    """Only producers need libdeflate. A different encoder changes the pack hashes."""
+    lock = Path(__file__).resolve().parents[1] / "requirements-public-alpha.txt"
+    try:
+        import deflate
+    except ImportError as error:
+        raise RuntimeError(f"Generating gzip packs requires deflate. Install the packages in {lock.name}.") from error
+    pins = [line.strip() for line in lock.read_text(encoding="utf-8").splitlines()
+            if line.strip().startswith("deflate==")]
+    if pins != [f"deflate=={deflate.__version__}"]:
+        raise RuntimeError(f"Installed deflate {deflate.__version__} does not match the exact pin in {lock.name}.")
+    return deflate.gzip_compress
+
+
+def gzip_bytes(raw: bytes, *, compresslevel: int = _PACK_LEVEL) -> bytes:
+    """libdeflate writes mtime 0 and OS 255. Freeze its mutable result before sharing."""
+    return bytes(_encoder()(raw, compresslevel))
 
 
 def gunzip_bytes(raw: bytes) -> bytes:
@@ -51,7 +67,7 @@ def read_json_or_gz(path: Path):
     return loads_json_or_gz(path.read_bytes())
 
 
-def write_gzip_json(path: Path, value, *, compresslevel: int = 9) -> bytes:
+def write_gzip_json(path: Path, value, *, compresslevel: int = _PACK_LEVEL) -> bytes:
     payload = gzip_bytes(canonical_json_bytes(value), compresslevel=compresslevel)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes(payload)

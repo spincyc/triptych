@@ -22,6 +22,7 @@ from _gzip_packs import gzip_bytes
 SCHEMA = "triptych-native-tex-publication/v1"
 RUNTIME_ROUTE = "native-tex/runtime.json"
 INPUT_PATHS = (
+    "requirements-public-alpha.txt",
     "scripts/_gzip_packs.py",
     "scripts/_native_tex_publication.py",
     "scripts/_native_print_bundles.py",
