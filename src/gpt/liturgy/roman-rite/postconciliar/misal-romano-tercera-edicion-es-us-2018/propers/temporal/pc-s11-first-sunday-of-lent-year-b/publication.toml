@@ -1,0 +1,55 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'I Domingo de Cuaresma'
+source-line = 'Misal Romano, tercera edición para los Estados Unidos. Leccionario, n.º 23'
+running-head = 'I Domingo de Cuaresma, año B'
+
+[document.main]
+pdftitle = 'I Domingo de Cuaresma, año B. Del agua del bautismo a la prueba del desierto'
+pdfsubject = 'Estudio de la Misa del 14 de febrero de 2027 en las diócesis de los Estados Unidos'
+subtitle = 'Dominica I in Quadragesima'
+occasion-line = '14 de febrero de 2027, año B'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'waters' },
+  { component = 'trial' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = 'I Domingo de Cuaresma, año B. El bautismo y la prueba'
+pdfsubject = 'Síntesis de las interpretaciones de la Misa del 14 de febrero de 2027 en los Estados Unidos'
+occasion-line = 'Síntesis para el 14 de febrero de 2027, año B'
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = 'I Domingo de Cuaresma, año B. Homilía'
+pdfsubject = 'La buena conciencia del bautizado ante una calumnia'
+subtitle = 'Cuando nos toca defendernos'
+occasion-line = 'Homilía para el 14 de febrero de 2027, año B'
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]

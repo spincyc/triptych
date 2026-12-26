@@ -49,12 +49,24 @@ provider = "gpt"
 run_id = "f423630f3cafcf55"
 workflow = "proper-study"
 workflow_version = 26
-stage = "research-review"
-iteration = 0
+stage = "homily-review"
+iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 1
+disposition = "PASS"
+run_id = "f423630f3cafcf55"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
@@ -69,6 +81,30 @@ accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
+[[stages]]
+stage = "study-review"
+iteration = 1
+disposition = "PASS"
+run_id = "f423630f3cafcf55"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 1
+disposition = "PASS"
+run_id = "f423630f3cafcf55"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
 [[advisories]]
 stage = "research-review"
 id = "RES-001"
@@ -76,3 +112,19 @@ severity = "advisory"
 location = "research/interpretations.md:182–186"
 problem = "La frase «al sentir un miedo mayor» puede leerse como parte de la explicación de san Agustín. En el sermón II sobre el Sal 90 (91), § 8, Agustín contrapone el temor y el amor en la vida de Pedro. La comparación entre dos miedos es una inferencia del estudio."
 required_result = "Al redactar, distinguir esa inferencia o pasar directamente al ejemplo de Pedro. Una opción sería «El temor no bastó para que Pedro cumpliera la Ley. Por miedo negó tres veces a Cristo. Después de recibir el Espíritu Santo, confesó por amor al mismo Señor aun bajo los azotes»."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-009"
+severity = "advisory"
+location = "sections/20-treatment.tex:49–56. Véase sections/10-texts.tex:61–63."
+problem = "«Pide también que se nos reconozca por nuestro modo de vivir» introduce la mirada de otros en la segunda petición de la colecta. El inciso «et effectus eius digna conversatione sectemur» del Misal latino pide que procuremos vivir conforme al misterio de Cristo, como ya explica el estudio al presentar la oración."
+required_result = "Mantener el acento en la conducta de quienes rezan y conservar la aplicación al ayuno. Por ejemplo, «El sacerdote pide también que vivamos de acuerdo con el misterio de Cristo. Podemos aprender algo de él mientras procuramos hacer lo que él hace»."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-010"
+severity = "advisory"
+location = "sections/20-treatment.tex:140–148."
+problem = "La referencia a Casiodoro después de «pedir con sinceridad la paz de los demás» puede hacer que el lector le atribuya también esa aplicación del Sal 121 (122). En su exposición del v. 6, Casiodoro interpreta «Rogate» como «interrogate». La petición de paz procede aquí de la versión de Torres Amat, que se acaba de comentar."
+required_result = "Colocar la referencia a Casiodoro tras la explicación de las piedras vivas y la caridad (vv. 3 y 7). Enlazar después la aplicación con la versión citada en el estudio, por ejemplo, «Al pedir la paz de Jerusalén con las palabras de Torres Amat, podemos pensar en los hermanos a quienes nos une esa caridad»."
