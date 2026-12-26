@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.gaspar-sanchez.in-libros-ruth-usque-ad-machabaeos.1627-lyon-cardon-cavellat.1mach-selected-e578042a"
+edition_id = "edition.gaspar-sanchez.in-libros-ruth-usque-ad-machabaeos.1627-lyon-cardon-cavellat"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Latin comments printed at Lyon in 1627. The transcription contains only the historical text."
+source_url = "https://archive.org/download/bub_gb_R1c6hlp9ZFkC/bub_gb_R1c6hlp9ZFkC.pdf"
+provenance = "Read from the Rome copy, PDF pp. 494–498, 512–513, 525–529, 534–535 and 537. Images at PDF pp. 504–508 also show the selected leaves of chapter VII. The scan governs over OCR. Verified the full PDF against the registered SHA-256."
+retrieved = "2026-12-26"
+sha256 = "e578042a4c65e9b347e5657da7dc111c96a6d9f3bdb40d42687969cd16987587"
+byte_size = 29722
+path = "src/sources/works/gaspar-sanchez/in-libros-ruth-usque-ad-machabaeos/editions/1627-lyon-cardon-cavellat/artifacts/1mach-selected-e578042a/comments.txt"
+encoding = "utf-8"
+indexable = true
+derived_from = "artifact.gaspar-sanchez.in-libros-ruth-usque-ad-machabaeos.1627-lyon-cardon-cavellat.rome-pdf-9df7823e"
+transformation = "Transcribe one complete marginally numbered comment per line in chapter order. Omit marginal numbers and notes, running heads and catchwords. Join split words, regularize spacing, render long s as s, expand nasal bars and standard abbreviations, and retain the printed heading and its closing bracket. The verse quotation in VIII §20 runs inline."
+notes = "Selections from I Maccabees VII, VIII, X and XI. Columns a and b identify left and right respectively. The leaf before p. 480 is printed 439 and is repeated in the scan. Faint impressions make some accents and punctuation uncertain."

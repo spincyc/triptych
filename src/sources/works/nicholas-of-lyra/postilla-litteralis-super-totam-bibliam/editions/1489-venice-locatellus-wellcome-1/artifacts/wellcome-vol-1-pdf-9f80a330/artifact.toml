@@ -1,0 +1,18 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam.1489-venice-locatellus-wellcome-1.wellcome-vol-1-pdf-9f80a330"
+edition_id = "edition.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam.1489-venice-locatellus-wellcome-1"
+artifact_type = "scan-pdf"
+media_type = "application/pdf"
+storage = "remote"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "The 1489 printing is in the US public domain by age. Wellcome Collection identifies its facsimile of this volume with Public Domain Mark 1.0. https://iiif.wellcomecollection.org/presentation/b12947052_0001"
+source_url = "https://iiif.wellcomecollection.org/pdf/b12947052_0001"
+retrieved = "2026-12-26"
+sha256 = "9f80a3305be4e96d0103c776135c9eeda58447dec9a1a516ca6bbad2f6cfe7df"
+byte_size = 269300737
+page_count = 613
+indexable = false
+provenance = "The proposed Boston volume I identifier biblialatinacump01jero returned no metadata and its item page returned 404. Web searches for “site:archive.org \"Biblia\" \"Postillis\" Lyra \"volume 1\" genesis” and “\"Biblia Latina\" 1489 ib00616000 digital copy Bonetus Genesis Volume I bsb-muenchen.de” identified the four-volume Wellcome copy. Checked the volume I shelfmark at https://api.wellcomecollection.org/catalogue/v2/works/kyutny8s?include=identifiers,items,images,production and retrieved the complete PDF from the rendering link in its IIIF manifest. Credit: Wellcome Collection."
+notes = "The 269,300,737-byte PDF exceeds the 100 MiB single-file Git hosting limit. Fetch and hash-check it for review. The PDF has a cover page before the 612 IIIF canvases. A PDF page number is one greater than the corresponding image number. The IIIF image service supplies larger copies of the same scans."

@@ -14,28 +14,28 @@ Read the **one work** column to find where a second commentary would help the mo
 
 | Book | Verses | No work | One work | Two works | Three or more |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 1 Maccabees | 929 | 0 | 290 | 577 | 62 |
-| Deuteronomy | 959 | 0 | 232 | 312 | 415 |
-| 2 Maccabees | 558 | 0 | 215 | 267 | 76 |
-| Exodus | 1211 | 0 | 212 | 215 | 784 |
-| 2 Kings | 719 | 0 | 173 | 273 | 273 |
 | 1 Kings | 817 | 0 | 155 | 354 | 308 |
 | Numbers | 1288 | 0 | 154 | 299 | 835 |
 | Nehemiah | 404 | 0 | 145 | 237 | 22 |
 | 1 Chronicles | 940 | 0 | 143 | 384 | 413 |
+| Exodus | 1211 | 0 | 135 | 230 | 846 |
+| 1 Maccabees | 929 | 0 | 124 | 397 | 408 |
 | Judges | 618 | 0 | 119 | 182 | 317 |
 | Joshua | 658 | 0 | 117 | 148 | 393 |
 | Tobit | 298 | 0 | 109 | 136 | 53 |
 | 2 Samuel | 695 | 0 | 106 | 276 | 313 |
 | Esther | 275 | 0 | 105 | 145 | 25 |
+| Deuteronomy | 959 | 0 | 96 | 259 | 604 |
 | Judith | 346 | 0 | 93 | 222 | 31 |
 | Genesis | 1530 | 0 | 80 | 130 | 1320 |
-| 2 Chronicles | 822 | 0 | 72 | 426 | 324 |
+| 2 Chronicles | 822 | 0 | 72 | 424 | 326 |
 | Job | 1070 | 0 | 70 | 642 | 358 |
 | Proverbs | 915 | 0 | 69 | 320 | 526 |
+| 2 Kings | 719 | 0 | 60 | 173 | 486 |
 | Ezra | 280 | 0 | 54 | 150 | 76 |
 | Revelation | 405 | 0 | 11 | 175 | 219 |
 | Sirach | 1592 | 0 | 10 | 1460 | 122 |
+| 2 Maccabees | 558 | 0 | 6 | 109 | 443 |
 | Jeremiah | 1363 | 0 | 5 | 464 | 894 |
 | Baruch | 213 | 0 | 4 | 192 | 17 |
 | 1 Samuel | 811 | 0 | 3 | 165 | 643 |
@@ -87,64 +87,64 @@ Read the **one work** column to find where a second commentary would help the mo
 | 2 Timothy | 83 | 0 | 0 | 0 | 83 |
 | Titus | 46 | 0 | 0 | 0 | 46 |
 | Philemon | 25 | 0 | 0 | 0 | 25 |
-| **All books** | 35809 | 0 | 2750 | 9369 | 23690 |
+| **All books** | 35809 | 0 | 2049 | 8891 | 24869 |
 
 ## Old Testament
 
 | Book | Catalogue search | Queued | Eligible | Pending standing | Excluded | Verified original | Verified English | Fragments |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Genesis (`Gen`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-genesis-catalogues.json) | 169 | 124 | 43 | 2 | 71 | 68 | 12840 |
-| Exodus (`Ex`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-exodus-catalogues.json) | 137 | 108 | 29 | 0 | 52 | 51 | 3930 |
+| Genesis (`Gen`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-genesis-catalogues.json) | 169 | 125 | 42 | 2 | 71 | 68 | 12840 |
+| Exodus (`Ex`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-exodus-catalogues.json) | 139 | 110 | 29 | 0 | 52 | 51 | 4091 |
 | Leviticus (`Lev`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-leviticus-catalogues.json) | 106 | 60 | 46 | 0 | 19 | 20 | 2850 |
 | Numbers (`Num`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-numbers-catalogues.json) | 112 | 73 | 39 | 0 | 29 | 28 | 4344 |
-| Deuteronomy (`Deut`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-deuteronomy-catalogues.json) | 134 | 92 | 41 | 1 | 42 | 42 | 2712 |
+| Deuteronomy (`Deut`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-deuteronomy-catalogues.json) | 136 | 95 | 40 | 1 | 42 | 42 | 3022 |
 | Joshua (`Jos`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-joshua-catalogues.json) | 92 | 63 | 29 | 0 | 22 | 18 | 1474 |
 | Judges (`Judg`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-judges-catalogues.json) | 98 | 58 | 40 | 0 | 17 | 17 | 1358 |
-| Ruth (`Ruth`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-ruth-catalogues.json) | 72 | 29 | 43 | 0 | 5 | 3 | 220 |
-| 1 Samuel (`1Kings`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-1-samuel-catalogues.json) | 109 | 82 | 27 | 0 | 28 | 27 | 3011 |
+| Ruth (`Ruth`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-ruth-catalogues.json) | 72 | 30 | 42 | 0 | 5 | 3 | 220 |
+| 1 Samuel (`1Kings`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-1-samuel-catalogues.json) | 109 | 84 | 25 | 0 | 28 | 27 | 3011 |
 | 2 Samuel (`2Kings`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-2-samuel-catalogues.json) | 104 | 66 | 37 | 1 | 22 | 22 | 1217 |
-| 1 Kings (`3Kings`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-1-kings-catalogues.json) | 95 | 70 | 25 | 0 | 23 | 22 | 1655 |
-| 2 Kings (`4Kings`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-2-kings-catalogues.json) | 101 | 57 | 44 | 0 | 20 | 16 | 1156 |
+| 1 Kings (`3Kings`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-1-kings-catalogues.json) | 96 | 71 | 25 | 0 | 23 | 22 | 1656 |
+| 2 Kings (`4Kings`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-2-kings-catalogues.json) | 111 | 68 | 43 | 0 | 24 | 23 | 1520 |
 | 1 Chronicles (`1Par`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-1-chronicles-catalogues.json) | 81 | 43 | 38 | 0 | 10 | 10 | 1146 |
-| 2 Chronicles (`2Par`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-2-chronicles-catalogues.json) | 89 | 38 | 51 | 0 | 9 | 7 | 906 |
+| 2 Chronicles (`2Par`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-2-chronicles-catalogues.json) | 90 | 40 | 50 | 0 | 9 | 7 | 909 |
 | Ezra (`1Esd`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-ezra-catalogues.json) | 64 | 27 | 37 | 0 | 3 | 2 | 550 |
-| Nehemiah (`2Esd`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-nehemiah-catalogues.json) | 73 | 25 | 48 | 0 | 1 | 3 | 564 |
-| Tobit (`Tob`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-tobit-catalogues.json) | 52 | 29 | 23 | 0 | 3 | 3 | 465 |
-| Judith (`Jdt`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-judith-catalogues.json) | 47 | 26 | 21 | 0 | 3 | 3 | 545 |
-| Esther (`Esth`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-esther-catalogues.json) | 74 | 29 | 45 | 0 | 4 | 4 | 473 |
+| Nehemiah (`2Esd`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-nehemiah-catalogues.json) | 73 | 26 | 47 | 0 | 1 | 3 | 564 |
+| Tobit (`Tob`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-tobit-catalogues.json) | 52 | 30 | 22 | 0 | 3 | 3 | 465 |
+| Judith (`Jdt`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-judith-catalogues.json) | 47 | 27 | 20 | 0 | 3 | 3 | 545 |
+| Esther (`Esth`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-esther-catalogues.json) | 74 | 30 | 44 | 0 | 4 | 4 | 473 |
 | Job (`Job`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-job-catalogues.json) | 94 | 63 | 31 | 0 | 30 | 28 | 1989 |
 | Psalms (`Ps`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-psalms-catalogues.json) | 228 | 180 | 47 | 1 | 84 | 87 | 10018 |
 | Proverbs (`Prov`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-proverbs-catalogues.json) | 127 | 87 | 40 | 0 | 36 | 38 | 3413 |
 | Ecclesiastes (`Eccles`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-ecclesiastes-catalogues.json) | 72 | 51 | 21 | 0 | 25 | 26 | 615 |
 | Song of Songs (`Cant`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-canticles-catalogues.json) | 118 | 72 | 46 | 0 | 23 | 24 | 821 |
 | Wisdom (`Wis`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-wisdom-catalogues.json) | 80 | 51 | 29 | 0 | 20 | 19 | 1254 |
-| Sirach (`Ecclus`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-sirach-catalogues.json) | 89 | 51 | 38 | 0 | 22 | 19 | 4456 |
+| Sirach (`Ecclus`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-sirach-catalogues.json) | 89 | 52 | 37 | 0 | 22 | 19 | 4456 |
 | Isaiah (`Is`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-isaiah-catalogues.json) | 164 | 128 | 35 | 1 | 61 | 61 | 6252 |
-| Jeremiah (`Jer`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-jeremiah-catalogues.json) | 135 | 73 | 62 | 0 | 35 | 36 | 3947 |
+| Jeremiah (`Jer`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-jeremiah-catalogues.json) | 135 | 74 | 61 | 0 | 35 | 36 | 3947 |
 | Lamentations (`Lam`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-lamentations-catalogues.json) | 79 | 39 | 40 | 0 | 5 | 6 | 406 |
-| Baruch (`Bar`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-baruch-catalogues.json) | 83 | 37 | 46 | 0 | 4 | 5 | 430 |
+| Baruch (`Bar`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-baruch-catalogues.json) | 83 | 40 | 43 | 0 | 4 | 5 | 430 |
 | Ezekiel (`Ezech`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-ezekiel-catalogues.json) | 107 | 61 | 46 | 0 | 19 | 20 | 3835 |
-| Daniel (`Dan`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-daniel-catalogues.json) | 114 | 59 | 55 | 0 | 23 | 23 | 1842 |
+| Daniel (`Dan`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-daniel-catalogues.json) | 114 | 60 | 54 | 0 | 23 | 23 | 1842 |
 | Hosea (`Os`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-hosea-catalogues.json) | 109 | 57 | 51 | 1 | 14 | 16 | 1174 |
 | Joel (`Joel`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-joel-catalogues.json) | 117 | 58 | 57 | 2 | 11 | 12 | 325 |
 | Amos (`Amos`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-amos-catalogues.json) | 91 | 42 | 48 | 1 | 13 | 13 | 723 |
 | Obadiah (`Abd`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-obadiah-catalogues.json) | 117 | 43 | 71 | 3 | 6 | 6 | 129 |
 | Jonah (`Jon`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-jonah-catalogues.json) | 102 | 58 | 43 | 1 | 14 | 17 | 342 |
-| Micah (`Mich`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-micah-catalogues.json) | 129 | 69 | 59 | 1 | 16 | 17 | 593 |
+| Micah (`Mich`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-micah-catalogues.json) | 129 | 70 | 58 | 1 | 16 | 17 | 593 |
 | Nahum (`Nah`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-nahum-catalogues.json) | 92 | 48 | 43 | 1 | 6 | 7 | 298 |
 | Habakkuk (`Hab`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-habakkuk-catalogues.json) | 100 | 59 | 40 | 1 | 12 | 11 | 454 |
 | Zephaniah (`Soph`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-zephaniah-catalogues.json) | 74 | 41 | 33 | 0 | 7 | 7 | 299 |
 | Haggai (`Agg`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-haggai-catalogues.json) | 82 | 30 | 50 | 2 | 6 | 6 | 176 |
 | Zechariah (`Zach`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-zechariah-catalogues.json) | 91 | 48 | 42 | 1 | 14 | 17 | 1053 |
 | Malachi (`Mal`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-malachi-catalogues.json) | 98 | 51 | 46 | 1 | 19 | 19 | 396 |
-| 1 Maccabees (`1Mach`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-1-maccabees-catalogues.json) | 57 | 27 | 30 | 0 | 1 | 2 | 1461 |
-| 2 Maccabees (`2Mach`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-2maccabees-catalogues.json) | 87 | 53 | 34 | 0 | 4 | 3 | 798 |
+| 1 Maccabees (`1Mach`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-1-maccabees-catalogues.json) | 58 | 30 | 28 | 0 | 1 | 2 | 2022 |
+| 2 Maccabees (`2Mach`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-2maccabees-catalogues.json) | 88 | 56 | 32 | 0 | 4 | 3 | 1185 |
 
 ## New Testament
 
 | Book | Catalogue search | Queued | Eligible | Pending standing | Excluded | Verified original | Verified English | Fragments |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Matthew (`Matt`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-matthew-catalogues.json) | 213 | 181 | 32 | 0 | 92 | 95 | 5726 |
+| Matthew (`Matt`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-matthew-catalogues.json) | 213 | 182 | 31 | 0 | 92 | 95 | 5726 |
 | Mark (`Mark`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-mark-catalogues.json) | 96 | 60 | 36 | 0 | 28 | 28 | 1181 |
 | Luke (`Luke`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-luke-catalogues.json) | 185 | 151 | 34 | 0 | 69 | 71 | 4191 |
 | John (`John`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-john-catalogues.json) | 172 | 141 | 31 | 0 | 78 | 75 | 4240 |
@@ -165,8 +165,8 @@ Read the **one work** column to find where a second commentary would help the mo
 | Hebrews (`Heb`) | [2026-12-04](../src/sources/commentary/acquisitions/2026-12-04-hebrews-catalogues.json) | 157 | 101 | 56 | 0 | 35 | 35 | 1208 |
 | James (`James`) | [2026-12-04](../src/sources/commentary/acquisitions/2026-12-04-james-catalogues.json) | 95 | 55 | 40 | 0 | 14 | 12 | 456 |
 | 1 Peter (`1Pet`) | [2026-12-04](../src/sources/commentary/acquisitions/2026-12-04-first-peter-catalogues.json) | 107 | 59 | 47 | 1 | 15 | 17 | 426 |
-| 2 Peter (`2Pet`) | [2026-12-04](../src/sources/commentary/acquisitions/2026-12-04-second-peter-catalogues.json) | 73 | 30 | 42 | 1 | 8 | 8 | 336 |
-| 1 John (`1John`) | [2026-12-04](../src/sources/commentary/acquisitions/2026-12-04-first-john-catalogues.json) | 94 | 45 | 47 | 2 | 15 | 17 | 749 |
+| 2 Peter (`2Pet`) | [2026-12-04](../src/sources/commentary/acquisitions/2026-12-04-second-peter-catalogues.json) | 73 | 32 | 40 | 1 | 8 | 8 | 336 |
+| 1 John (`1John`) | [2026-12-04](../src/sources/commentary/acquisitions/2026-12-04-first-john-catalogues.json) | 94 | 46 | 46 | 2 | 15 | 17 | 749 |
 | 2 John (`2John`) | [2026-12-04](../src/sources/commentary/acquisitions/2026-12-04-second-john-catalogues.json) | 67 | 21 | 46 | 0 | 1 | 4 | 74 |
 | 3 John (`3John`) | [2026-12-04](../src/sources/commentary/acquisitions/2026-12-04-third-john-catalogues.json) | 61 | 18 | 43 | 0 | 1 | 4 | 79 |
 | Jude (`Jude`) | [2026-12-04](../src/sources/commentary/acquisitions/2026-12-04-jude-catalogues.json) | 81 | 37 | 43 | 1 | 5 | 7 | 140 |
