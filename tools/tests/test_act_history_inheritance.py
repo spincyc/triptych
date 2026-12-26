@@ -62,9 +62,23 @@ class InheritanceTests(unittest.TestCase):
 
     def test_effect_flag_alone_does_not_remove_a_promulgated_chain(self):
         _, states, _ = self.tool.build(self.data)
-        self.assertEqual(38, len(states["editio-typica-1920"].units))
-        self.assertEqual(20, len(states["reimpressio-emendata-2008"].units))
-        self.assertEqual(31, len(states["rescriptum-traditionis-custodes-2023"].units))
+        self.assertEqual(122, len(states["editio-typica-1920"].units))
+        self.assertEqual(84, len(states["reimpressio-emendata-2008"].units))
+        self.assertEqual(100, len(states["rescriptum-traditionis-custodes-2023"].units))
+
+    def test_the_good_friday_prayer_reaches_every_later_book(self):
+        """The act of 1959 once stood on the line with nothing after it, and the book of 1962 kept the older words."""
+        _, states, _ = self.tool.build(self.data)
+        unit = "parasceve.orationes.pro-iudaeis-invitatorium"
+        texts = {act: states[act].units[unit]["text"] for act in ("maxima-redemptionis-1955", "editio-typica-1962")}
+        self.assertIn("pérfidis", texts["maxima-redemptionis-1955"])
+        self.assertNotIn("pérfidis", texts["editio-typica-1962"])
+        said = {act: states[act].units[unit].get("withheld", "") for act in
+                ("tres-abhinc-annos-1967", "de-editione-typica-altera-1975", "summorum-pontificum-2007", "universae-ecclesiae-2011")}
+        self.assertIn("1965", said["tres-abhinc-annos-1967"])
+        self.assertIn("1970", said["de-editione-typica-altera-1975"])
+        self.assertEqual("", said["summorum-pontificum-2007"])
+        self.assertIn("2008", said["universae-ecclesiae-2011"])
 
     def test_reception_cannot_be_selected_for_text_carry(self):
         act = {"id": "receiving", "parents": ["own", "foreign"], "receptions": [{"from": "foreign"}],

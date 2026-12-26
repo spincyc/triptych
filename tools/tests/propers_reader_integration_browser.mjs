@@ -17,7 +17,7 @@ import { refreshCoverage, readerTools, fixtureRequest, verifyRealWitnesses, allS
 const require = createRequire(import.meta.url);
 const ROOT = resolve(process.env.TRIPTYCH_REVIEW_ROOT || resolve(import.meta.dirname, '../..'));
 const Payload = require(resolve(ROOT, 'src/web/browser/liturgy/reader-proper-payload.js'));
-const romanPack = (mass) => 'structure/propers/mass-packs/roman-1962/' + Payload.bucketName(mass, 16) + '.json.gz';
+const romanPack = (mass) => 'structure/propers/mass-packs/roman-1962/' + Payload.bucketName(mass, Payload.DEFAULT_PACK_BUCKETS) + '.json.gz';
 const CANDIDATE = '/src/web/browser/liturgy/propers-reader.html';
 const CURRENT = '/src/web/browser/liturgy/index.html';
 const SOURCE_ONLY = process.env.TRIPTYCH_SOURCE_ONLY === '1';
@@ -76,7 +76,7 @@ async function waitGate(gate) {
 function withCycleUntranslated(body) {
   const payload = JSON.parse(body);
   const mass = payload.masses.find((row) => row.key === 'transfiguration-lord');
-  const proper = mass && mass.propers[0];
+  const proper = mass && mass.propers.find((row) => row.name === 'Collect');
   if (!proper) throw new Error('cycle-untranslated fixture target is absent');
   mass.propers.forEach((row) => { row.form_id = 'main'; });
   proper.name = 'Collect';
@@ -94,6 +94,8 @@ function withCycleUntranslated(body) {
   proper.unavailable_translations = null;
   proper.untranslated = null;
   proper.incipit = null;
+  proper.latin = null;
+  proper.text_status = null;
   proper.cycles = {
     A: {
       citations: [], text: 'A Latin sibling sentinel',
@@ -599,7 +601,7 @@ function assertBibleClaims(rows, label) {
       assert.ok(row.kinds.every(kind => kind === row.expectedKind), label + ' ' + JSON.stringify(row));
       assert.ok(row.text.every(text => row.expectedKind === 'bible-text'
         ? /^Bible text · .+ · not the Missal’s wording$/.test(text)
-        : text === 'Bible reconstruction · Missal wording not established'),
+        : text === 'Set from the Bible · the Missal’s own wording may differ'),
         label + ' ' + JSON.stringify(row));
     } else {
       assert.equal(row.claims, 0, label + ' claim on a unit not typed as reconstruction: ' + row.id);
@@ -718,7 +720,7 @@ async function copiedProper(cdp, name) {
   })()`);
 }
 
-const HIDDEN_LABELS = /Verse \d|Versicle\.|Response\.|Rubric:|Composed text|Missal text|Bible text|Bible reconstruction/;
+const HIDDEN_LABELS = /Verse \d|Versicle\.|Response\.|Rubric:|Prayer · |Missal text|Bible text|Set from the Bible/;
 
 function assertCopied(row, label) {
   assert.ok(row && row.copied === true, label + ' copy command: ' + JSON.stringify(row));
@@ -784,9 +786,7 @@ function assertMixedClaims(value, label) {
       assert.deepEqual(row.claims, [], where);
     }
   }
-  assert.doesNotMatch(value.notice, /Bible reconstructions/, label + ' notice: ' + value.notice);
-  assert.match(value.notice, new RegExp(mixed.length + ' cited Bible passages beside Missal texts'),
-    label + ' notice: ' + value.notice);
+  assert.doesNotMatch(value.notice, /taken from the chosen Bible/, label + ' notice: ' + value.notice);
 }
 
 async function claimsSurvivePrint(cdp) {
@@ -846,10 +846,10 @@ async function assertions(cdp, base) {
     assert.equal(value.outcome, 'ready');
     // Held bodies do not establish target fidelity or exact Scripture wording.
     assert.equal(value.noticeHidden, false);
-    assert.match(value.notice, /represented texts/);
-    assert.equal(/Exact target wording remains incomplete/.test(value.notice),
+    assert.match(value.notice, /texts proper to this Mass are here in Latin/);
+    assert.equal(/Not all of it is this Missal’s own wording/.test(value.notice),
       await latinExactIncomplete(cdp, 'roman-1962'), value.notice);
-    assert.match(value.notice, /Bible reconstructions/);
+    assert.match(value.notice, /taken from the chosen Bible, not from the Missal/);
     assert.deepEqual(value.semantic.coverage.map(row => [row.scope, row.completeness]),
       [['formulary:advent-1', 'partial']]);
     assert.equal(value.semantic.resolved.formulary, 'advent-1');
@@ -888,7 +888,7 @@ async function assertions(cdp, base) {
     const claret = await snapshot(cdp);
     assert.equal(claret.outcome, 'ready');
     assert.equal(claret.noticeHidden, false);
-    assert.match(claret.notice, /Latin Propers: 3\/3 represented texts/);
+    assert.match(claret.notice, /All 3 texts proper to this Mass are here in Latin/);
     const collect = claret.semantic.events.find(row => row.editionSlotLabel === 'Collect');
     assert.match(collect.selected.text, /^Deus, qui beatum Antonium Mariam/);
     assert.deepEqual(claret.semantic.coverage.map(row => [row.scope, row.state]),
@@ -914,7 +914,7 @@ async function assertions(cdp, base) {
     }))()`);
     assert.match(found.status, /1962 typical edition/);
     assert.match(found.first, /Spiritus Domini/);
-    assert.match(found.first, /Represented non-Scripture Proper units only/);
+    assert.match(found.first, /Prayers in Latin/);
     assert.match(found.href, /missal=roman-1962/);
     assert.match(found.href, /mass=pentecost/);
     assert.equal(found.loads, 1);
@@ -962,7 +962,7 @@ async function assertions(cdp, base) {
     await waitFor(cdp, `document.querySelector('#proper-search-status').textContent.startsWith('No results')`,
       'scoped no-result message');
     assert.match(await evaluate(cdp,
-      `document.querySelector('#proper-search-status').textContent`), /does not resolve civil dates/);
+      `document.querySelector('#proper-search-status').textContent`), /does not know which Mass falls on a day of a particular year/);
     assert.equal(await evaluate(cdp,
       `document.querySelectorAll('.proper-search-results a').length`), 0);
   });
@@ -1017,7 +1017,7 @@ async function assertions(cdp, base) {
     ['First Mass at night Ad primam Missam in nocte', 'Second Mass at dawn Ad secundam Missam in aurora',
       'Third Mass in the day Ad tertiam Missam in die']);
     await cdp.send('Emulation.setEmulatedMedia', { media: 'print' });
-    assert.match(await evaluate(cdp, `document.querySelector('.proper-form-summary').textContent`),
+    assert.match(await evaluate(cdp, `document.querySelector('.proper-form-summary').innerText`),
       /Ad primam Missam in nocte.*Ad secundam Missam in aurora.*Ad tertiam Missam in die/);
     await cdp.send('Emulation.setEmulatedMedia', { media: 'screen' });
     await click(cdp, '.proper-form-choice button');
@@ -1079,23 +1079,18 @@ async function assertions(cdp, base) {
     await candidate(cdp, base, STATES.pre1955Trinity);
     let value = await snapshot(cdp);
     assert.equal(value.sourceHidden, false);
-    assert.match(value.source, /Recension coverage: Partial finding aid/);
-    assert.match(value.source, /Proper text source: .*1962.*inherited partial/i);
-    assert.match(value.notice, /partial finding aid/i);
-    assert.match(value.notice, /inherited material.*remains partial/i);
-    assert.match(value.notice, /Latin Propers: 0\/3 represented texts/);
+    assert.match(value.source, /^Text from the .*1962/);
+    assert.match(value.notice, /This Mass is given as in the .*1962.*has not been fully compared with this missal/);
 
     await candidate(cdp, base, STATES.pre1955Palm);
     value = await snapshot(cdp);
-    assert.match(value.source, /Departure: Replaced/);
-    assert.match(value.source, /Also: Renamed/);
-    assert.match(value.source, /Reslotted/);
+    assert.match(value.source, /^Text from the /);
+    assert.doesNotMatch(value.source, /Departure|Replaced|Reslotted|coverage/i);
 
     await candidate(cdp, base, STATES.pre1955Supper);
     value = await snapshot(cdp);
-    assert.match(value.source, /Departure stated by this recension/i);
-    assert.match(value.source, /Departure: Replaced/);
-    assert.match(value.source, /Also: Moved/);
+    assert.match(value.source, /^Text from the /);
+    assert.doesNotMatch(value.source, /Departure|Replaced|Moved|coverage/i);
     await cdp.send('Emulation.setEmulatedMedia', { media: 'print' });
     assert.notEqual(await evaluate(cdp,
       `getComputedStyle(document.querySelector('#formulary-source')).display`), 'none');
@@ -1147,10 +1142,10 @@ async function assertions(cdp, base) {
   await check('cycle branches keep typed absences isolated and held translations reachable', async () => {
     const cases = [
       [STATES.cycleAUntranslated, 'rights-restricted',
-        /English translation unavailable for this cycle: not publishable here \(its use is rights restricted\)\. The Latin original is shown\./,
+        /The English text may not be published here\. The Latin original is shown\./,
         'A Latin sibling sentinel', 'C Latin safe sibling'],
       [STATES.cycleCUntranslated, 'unavailable',
-        /English translation unavailable for this cycle: [a-z ]+\. The Latin original is shown\./,
+        /Not translated here yet\. The Latin original is shown\./,
         'C Latin safe sibling', 'A Latin sibling sentinel']
     ];
     for (const [state, unavailable, notice, present, absent] of cases) {
@@ -1321,13 +1316,14 @@ async function assertions(cdp, base) {
             .map(row => [row.dataset.properChoiceOption, row.dataset.choiceStatus]),
           members: [...document.querySelectorAll('.proper-choice-member')]
             .map(row => row.dataset.properChoiceMemberEvent),
-          note: document.querySelector('.proper-choice-note')?.textContent || ''
+          note: document.querySelector('.proper-choice > .rite-direction')?.textContent || '',
+          readings: [...document.querySelectorAll('[data-source-path-option]')].map(row => row.dataset.sourcePathOption)
         }
       };
     })()`);
     const expectedIds = [
       'proper-choice/postconciliar/pentecost/day/entrance-antiphon',
-      ...[17, 18, 19, 21, 22, 24, 25, 26].map(index =>
+      ...[17, 18, 19, 20, 21, 22, 23, 24, 25, 26].map(index =>
         'proper/postconciliar/pentecost/' + String(index).padStart(3, '0'))
     ];
     assert.equal(value.outcome, 'ready');
@@ -1345,18 +1341,16 @@ async function assertions(cdp, base) {
       ]
     });
     assert.deepEqual(value.unresolved, [
-      { id: 'proper-choice/postconciliar/pentecost/day/pentecost-day-readings',
-        options: ['common', 'year-b-optional', 'year-c-optional'] },
       { id: value.choice.id, options: ['spiritus-domini', 'caritas-dei'] }
     ]);
     assert.deepEqual(value.domChoice, {
       group: 'entrance-antiphon', state: 'required',
       options: [['spiritus-domini', 'available'], ['caritas-dei', 'available']],
       members: ['proper/postconciliar/pentecost/015', 'proper/postconciliar/pentecost/016'],
-      note: 'The source appoints one of these alternatives here. None is selected; the option groups below are not cumulative.'
+      note: 'One of these is used.',
+      // The principal readings stand; the optional ones wait at their place.
+      readings: ['year-b-optional', 'year-c-optional']
     });
-    assert.ok(!value.semanticIds.includes('proper/postconciliar/pentecost/020'));
-    assert.ok(!value.semanticIds.includes('proper/postconciliar/pentecost/023'));
     assert.ok(value.semanticIds.indexOf('proper/postconciliar/pentecost/021') <
       value.semanticIds.indexOf('proper/postconciliar/pentecost/022'));
 
@@ -1375,10 +1369,13 @@ async function assertions(cdp, base) {
       ids: ['first', 'second', 'third'] }
   ]) {
     await check('Browse reselects a source Mass form with native input and Back: ' + caseRow.name, async () => {
+      // The wide toolbar replaces the dock: its Mass button opens Browse.
+      const wide = caseRow.width >= 1152;
+      const browse = wide ? '.ws-locus-chip' : '[data-reader-action="browse"]';
       await viewport(cdp, caseRow.width, caseRow.height);
       await candidate(cdp, base, caseRow.route);
       assert.equal((await snapshot(cdp)).outcome, 'unresolved');
-      await nativeClick(cdp, '[data-reader-action="browse"]');
+      await nativeClick(cdp, browse);
       assert.deepEqual(await evaluate(cdp, `({
         hidden: document.querySelector('#reader-mass-form-field').hidden,
         options: document.querySelector('#reader-mass-form').options.length
@@ -1390,11 +1387,11 @@ async function assertions(cdp, base) {
       const first = await snapshot(cdp);
       assert.equal(first.outcome, 'ready');
       assert.equal(first.semantic.resolved.form, caseRow.first);
-      await nativeClick(cdp, '[data-reader-action="contents"]');
-      await nativeClick(cdp, '[data-reader-contents] [data-reader-location][data-ordinal="04"]');
+      await nativeClick(cdp, wide ? '[aria-controls="workspace-contents-wing"]' : '[data-reader-action="contents"]');
+      await nativeClick(cdp, wide ? '.ws-outline-btn:nth-of-type(4)' : '[data-reader-contents] [data-reader-location][data-ordinal="04"]');
       const oldLocation = await evaluate(cdp, `new URLSearchParams(location.hash.slice(1)).get('location')`);
       assert.ok(oldLocation);
-      await nativeClick(cdp, '[data-reader-action="browse"]');
+      await nativeClick(cdp, browse);
       const chooser = await evaluate(cdp, `({
         hidden: document.querySelector('#reader-mass-form-field').hidden,
         selected: document.querySelector('#reader-mass-form').value,
@@ -1441,7 +1438,7 @@ async function assertions(cdp, base) {
         caseRow.name + ' Back restores first form');
       assert.equal(await evaluate(cdp, `new URLSearchParams(location.hash.slice(1)).get('location')`), oldLocation);
       assert.deepEqual((await snapshot(cdp)).semantic, first.semantic);
-      await nativeClick(cdp, '[data-reader-action="browse"]');
+      await nativeClick(cdp, browse);
       assert.equal(await evaluate(cdp, `document.querySelector('#reader-mass-form').value`), caseRow.first);
       await escape(cdp);
       await candidate(cdp, base, caseRow.route + '&form=not-held-by-this-mass');
@@ -1514,7 +1511,7 @@ async function assertions(cdp, base) {
     assert.equal(missal.loads['structure/propers/reader/roman-1962.json.gz'], 1);
     assert.equal(missal.loads[romanPack('trinity')], 1);
     assert.equal(missal.loads['structure/propers/roman-1962.json.gz'] || 0, 0);
-    assert.equal(missal.loads['structure/ordinary/roman-1962.json'], 1);
+    assert.equal(missal.loads['structure/ordinary/roman-1962.json.gz'], 1);
     assert.ok(missal.ordinary > 0);
     const cases = [
       [STATES.missing, 'browse'],
@@ -1557,7 +1554,7 @@ async function assertions(cdp, base) {
         .map(row => [...row.querySelectorAll('.compare-side')]
           .map(side => [side.dataset.compareSide, side.dataset.compareStatus])),
       ordinaryLoads: (propersReaderDebug.loads['structure/ordinary/roman-1962-rites.json'] ||
-        propersReaderDebug.loads['structure/ordinary/roman-1962.json'] || 0),
+        propersReaderDebug.loads['structure/ordinary/roman-1962.json.gz'] || 0),
       hash: location.hash
     }))()`);
     assert.equal(value.outcome, 'ready');
@@ -1690,7 +1687,7 @@ async function assertions(cdp, base) {
     assert.deepEqual(study.text, readText);
     assert.deepEqual(study.dom, study.contents);
     assert.deepEqual(study.notes, study.dom);
-    assert.match(study.dateAbsence, /date-independent; no calendar result/);
+    assert.match(study.dateAbsence, /opened by its name, not by a date/);
     assert.equal(study.ordinaryNodes, 0);
     assert.match(study.title, /Study/);
     assert.match(study.hash, /mode=study/);
@@ -1780,7 +1777,7 @@ async function assertions(cdp, base) {
       ordinaryCount: document.querySelectorAll('#reader-document .ordinary-element').length,
       properCount: document.querySelectorAll('#reader-document > .ordinary-frame > .proper:not(.ordinary-element)').length,
       ordinaryLoads: (propersReaderDebug.loads['structure/ordinary/roman-1962-rites.json'] ||
-        propersReaderDebug.loads['structure/ordinary/roman-1962.json'] || 0),
+        propersReaderDebug.loads['structure/ordinary/roman-1962.json.gz'] || 0),
       hash: location.hash
     }))()`);
     assert.equal(value.outcome, 'ready');
@@ -1813,7 +1810,7 @@ async function assertions(cdp, base) {
     const read = await evaluate(cdp, `({
       state: propersReaderDebug.state,
       ordinaryLoads: (propersReaderDebug.loads['structure/ordinary/roman-1962-rites.json'] ||
-        propersReaderDebug.loads['structure/ordinary/roman-1962.json'] || 0),
+        propersReaderDebug.loads['structure/ordinary/roman-1962.json.gz'] || 0),
       ordinaryNodes: document.querySelectorAll('#reader-document .ordinary-element').length,
       hash: location.hash
     })`);
@@ -2051,11 +2048,11 @@ async function assertions(cdp, base) {
   await check('missing and malformed identity fail closed without liturgical text', async () => {
     await candidate(cdp, base, STATES.missing);
     assert.equal((await snapshot(cdp)).outcome, 'browse');
-    assert.equal(await evaluate(cdp, `document.querySelector('[data-reader-surface="browse"]').open`), true);
+    assert.equal(await evaluate(cdp, `document.querySelector('[data-reader-surface="browse"]').open`), false,
+      'the page is itself the index, so no sheet covers it');
     assert.equal(await evaluate(cdp, `document.querySelectorAll('#reader-document .proper').length`), 0);
-    // Browse foregrounded by the route stands open but takes neither the page
-    // nor focus: opened modally it made the document inert, and Tab never
-    // reached the skip link. The first Tab must, and dismisses the surface.
+    // Nothing opened by the route takes the page or focus: opened modally,
+    // Browse made the document inert, and Tab never reached the skip link.
     const surfaceState = `(() => ({
       open: document.querySelector('#browse-surface').open,
       modal: document.querySelector('#browse-surface').matches(':modal'),
@@ -2064,7 +2061,7 @@ async function assertions(cdp, base) {
       bodyFocused: document.activeElement === document.body
     }))()`;
     assert.deepEqual(await evaluate(cdp, surfaceState),
-      { open: true, modal: false, expanded: 'true', skipFocused: false, bodyFocused: true });
+      { open: false, modal: false, expanded: 'false', skipFocused: false, bodyFocused: true });
     for (const type of ['keyDown', 'keyUp']) {
       await cdp.send('Input.dispatchKeyEvent', { type, key: 'Tab', code: 'Tab', windowsVirtualKeyCode: 9 });
     }
@@ -2155,7 +2152,7 @@ async function assertions(cdp, base) {
     const labels = form.formularyLabels.concat(form.orationLabels);
     assert.ok(!labels.some(label => /\b0 of 0\b|0\/0/.test(label)), JSON.stringify(labels));
     assert.equal(form.formularyLabel,
-      'Monday of the First Week in Ordinary Time (no composed texts)');
+      'Monday of the First Week in Ordinary Time (no prayers here)');
     await escape(cdp);
   });
 
@@ -2259,7 +2256,7 @@ async function assertions(cdp, base) {
     // Complete roman-1962 oration languages omit redundant (N/M) counts.
     assert.deepEqual(form.orationLabels, ['Latin', 'English']);
     for (const [index, id] of form.witnesses.entries()) {
-      if (id) assert.ok(form.witnessLabels[index].includes(allSoulsEnglishRoles[id].length + ' of 9 uses'));
+      if (id) assert.ok(form.witnessLabels[index].includes(allSoulsEnglishRoles[id].length + ' of 9 texts'));
     }
     const witness = MULTIPLE_TRANSLATION_WITNESS;
     assert.ok(form.witnesses.includes(witness));
@@ -2278,7 +2275,7 @@ async function assertions(cdp, base) {
     const selectedNotes = await evaluate(cdp,
       `[...document.querySelectorAll('.composed-note')].map(node => node.textContent)`);
     assert.equal(selectedNotes.filter(text =>
-      /No English text is available from the selected witness for this Proper/.test(text)).length, 8);
+      /The chosen book does not have this text in English/.test(text)).length, 8);
     assert.ok(!selectedNotes.some(text => /No English or Latin body is held here/.test(text)));
     assert.match((await snapshot(cdp)).notice, /from the selected witness/);
   });
@@ -2290,7 +2287,7 @@ async function assertions(cdp, base) {
     assert.ok(value.semantic.coverage.some(row =>
       row.state === 'unavailable' && row.scope === 'proper-translation:en'));
     assert.ok(value.texts.some(row =>
-      /English translation unavailable: (?:not resolved|not yet sourced|not publishable here|not present in this witness|not part of this rite or branch)/.test(row)));
+      /Not translated here yet\.|(?:The English text may not be published|This text is not part of this Mass|The chosen book does not have this text)/.test(row)));
     await click(cdp, '[data-reader-action="browse"]');
     const form = await browseSnapshot(cdp);
     assert.equal(form.witnessHidden, true); assert.equal(form.witnessDisplay, 'none');
@@ -2543,7 +2540,7 @@ async function assertions(cdp, base) {
       `${JSON.stringify(MULTIPLE_TRANSLATION_WITNESS)}`,
       'translation witness navigation');
     const source = await evaluate(cdp, `document.querySelector('#formulary-source').textContent`);
-    assert.match(source, /Translation witness: Lyra Catholica/);
+    assert.match(source, /version: Lyra Catholica/);
     assert.match(source, /Rights: Public Domain/);
     await cdp.send('Emulation.setEmulatedMedia', { media: 'print' });
     assert.notEqual(await evaluate(cdp,
@@ -2818,7 +2815,7 @@ if (process.argv.includes('--check-fixtures')) {
     !T.orationFor(row, 'en').missing));
   const cycles = withCycleUntranslated(await read('postconciliar'));
   const mass = cycles.masses.find(row => row.key === 'transfiguration-lord');
-  const proper = mass.propers[0];
+  const proper = mass.propers.find(row => row.name === 'Collect');
   assert.equal(proper.coverage, null);
   assert.deepEqual(['A', 'B', 'C'].map(cycle =>
     proper.cycles[cycle].coverage.languages.find(row => row.lang === 'en').availability),

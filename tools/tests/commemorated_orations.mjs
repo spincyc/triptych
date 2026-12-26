@@ -31,7 +31,7 @@ let checks=0;
 for (const mode of ['read','missal']) for(const language of ['la','en']) {
  const result=adapt('2026-03-17',mode,language);
  assert.equal(prayers(result).length,3);assert.equal(flat(result).length,3);
- for(const event of prayers(result)) {const group=event.orationGroups[0];assert.equal(group.kind,'commemoration');assert.equal(group.conclusion_group,2);assert.equal(group.count,1);assert.equal(group.members[0].of_name,'S. Patricii Episcopi et Confessoris');assert.equal(group.execution.state,event.editionSlotLabel==='Postcommunion'?'unresolved':'source-derived-complete');
+ for(const event of prayers(result)) {const group=event.orationGroups[0];assert.equal(group.kind,'commemoration');assert.equal(group.conclusion_group,2);assert.equal(group.count,1);assert.equal(group.members[0].of_name,'S. Patricii Episcopi et Confessoris');assert.equal(group.execution.state,event.editionSlotLabel==='Postcommunion'?'source-wording':'source-derived-complete');
   if(event.editionSlotLabel!=='Postcommunion') {
    const execution=group.members[0].conclusionExecution.languages[language];
    assert.equal(execution.response.provider_id,group.members[0].id);
@@ -64,8 +64,8 @@ function assertSharedExecution(event,language,complete) {
  assert.equal(executions[0].response,null);
  assert.deepEqual(executions[1].response,{speaker:'response',text:'Amen.',provider_id:members[1].id});
 }
-// The finite successor closes these exact language/slot groups. Source-name
-// holes and English Canute remain unresolved; Latin admission never fills them.
+// The finite successor closes these exact language/slot groups. English Canute
+// remains unresolved; the names of the other saints are marked beside the N.
 const completeSharedSlots={
  '2026-01-19':{la:['Collect','Secret','Postcommunion'],en:[]},
  '2026-03-04':{la:['Secret','Postcommunion'],en:['Secret','Postcommunion']},
@@ -77,7 +77,7 @@ for(const [date,languages]of Object.entries(completeSharedSlots))for(const langu
  for(const event of prayers(result))assertSharedExecution(event,language,complete.includes(event.editionSlotLabel));
  assert.equal(result.explicitAbsences.filter(absence=>absence.reason==='intermediate-conclusion-spans-unbound').length,3-complete.length);
  for(const member of flat(result))if(language==='la')assert.equal(member.selected.text,raw(member).text);
- if(date==='2026-03-04'||date==='2026-10-21')assert.ok(result.explicitAbsences.some(absence=>absence.reason==='source-name-placeholder-unbound'));
+ assert.ok(!result.explicitAbsences.some(absence=>absence.reason==='source-name-placeholder-unbound'));
  checks++;
 }
 // A missing provider descriptor or changed intermediate body refuses the entire
@@ -164,7 +164,9 @@ for(const [key,form,index] of [['lent-1-ember-wednesday','main',4],['lent-1-embe
 const plan=S.orationPlan(rows,context);assert.equal(plan[0].sourceIndex,2);assert.equal(plan[0].groups[0].members[0].proper.text,'FIRST');assert.equal(plan[0].groups[0].placement_locus,'RGMR 442-443');checks++;
 assert.throws(()=>S.orationPlan(rows,{...context,calendar:'roman-pre-1955'}),e=>e.code==='unsupported-oration-context');
 assert.deepEqual(S.orationPlan(rows,{...context,active:false}),[]);checks++;
-assert.ok(adapt('2026-03-17').explicitAbsences.some(a=>a.reason==='source-name-placeholder-unbound'));checks++;
+const nameless=clone(structure);
+for(const mass of nameless.masses)for(const proper of mass.propers)delete proper.said_words;
+assert.ok(adapt('2026-03-04','read','la',nameless).explicitAbsences.some(a=>a.reason==='source-name-placeholder-unbound'));checks++;
 // A modern transfer reference inherited by a pre1955 year is not new authority.
 const legacyYear=load('src/web/data/structure/calendar/roman-pre-1955/2021.json');
 const legacyRubrics=load('src/web/data/structure/rubrics/roman-pre-1955.json');

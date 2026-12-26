@@ -177,8 +177,8 @@ function staticServer() {
       if (relative === 'src/web/data/structure/ordinary/index.json') {
         body = Buffer.from(withMultipleOrdinaryIndexGroups(body.toString('utf8')));
       }
-      if (relative === 'src/web/data/structure/ordinary/roman-1962.json') {
-        body = Buffer.from(withMultipleOrdinaryGroups(body.toString('utf8')));
+      if (relative === 'src/web/data/structure/ordinary/roman-1962.json.gz') {
+        body = gzipSync(Buffer.from(withMultipleOrdinaryGroups(gunzipSync(body).toString('utf8'))));
       }
       response.writeHead(200, {
         'content-type': mime(file), 'cache-control': 'no-store',
@@ -284,7 +284,7 @@ async function snapshot(cdp) {
     resolved: dayReaderDebug.semantic && dayReaderDebug.semantic.resolved,
     error: dayReaderDebug.error,
     choice: document.querySelector('[data-unresolved-choice]')?.dataset.unresolvedChoice || null,
-    options: [...document.querySelectorAll('[data-choice-option]')].map((row) => row.value),
+    options: [...document.querySelectorAll('[data-choice-option]')].map((row) => row.dataset.choiceOption),
     contents: [...document.querySelectorAll('[data-reader-contents] button')]
       .map((row) => row.textContent.trim()),
     fallbackUnits: document.querySelectorAll('.proper, [data-semantic-event-id]').length,
@@ -341,7 +341,7 @@ async function testPrecedingPalmService(cdp, base) {
         .map(node => node.value || node.dataset.dayAppointment)
     }))()`);
     assert.equal(host.links, 1, mode);
-    assert.equal(host.label, 'Open the preceding Blessing and Procession of Palms');
+    assert.equal(host.label, 'Blessing and Procession of Palms');
     assert.ok(!host.candidates.includes(service));
     await click(cdp, control);
     await waitFor(cdp, `window.propersReaderDebug?.ready && propersReaderDebug.outcome === 'ready' &&
@@ -354,8 +354,18 @@ async function testPrecedingPalmService(cdp, base) {
     const fields = new URLSearchParams(url.hash.slice(1));
     assert.equal(url.searchParams.get('data'), DATA);
     assert.deepEqual([fields.get('missal'), fields.get('type'), fields.get('mass'), fields.get('mode')],
-      ['roman-pre-1955', 'seasonal', service, 'read']);
-    assert.deepEqual(destination.readings, ['proper/roman-pre-1955/blessing-of-palms/001', 'proper/roman-pre-1955/blessing-of-palms/002']);
+      ['roman-pre-1955', 'seasonal', service, mode], 'the reader keeps the mode');
+    assert.deepEqual(destination.readings, Array.from({length: 27},
+      (_, index) => 'proper/roman-pre-1955/blessing-of-palms/' + String(index + 1).padStart(3, '0')));
+    // The blessing leads on to its Mass, which stands after the last text.
+    const onward = await evaluate(cdp, `(() => {
+      const link = document.querySelector('a[data-following-mass="palm-sunday"]');
+      const texts = [...document.querySelectorAll('#reader-document [data-semantic-event-id]')];
+      return { hash: Object.fromEntries(new URL(link.href).hash.slice(1).split('&').map(row => row.split('='))),
+        after: texts.every(node => node.compareDocumentPosition(link) & Node.DOCUMENT_POSITION_FOLLOWING) };
+    })()`);
+    assert.deepEqual([onward.hash.missal, onward.hash.mass, onward.hash.mode, onward.after],
+      ['roman-pre-1955', 'palm-sunday', mode, true]);
     await evaluate(cdp, 'history.back(); true');
     await waitFor(cdp, `location.href === ${JSON.stringify(host.href)} && window.dayReaderDebug?.ready &&
       document.querySelectorAll('${control}').length === 1`, 'return to Palm Sunday Mass');
@@ -437,7 +447,7 @@ async function testCalendarChoices(cdp, base) {
     assert.equal(held.eventCount, 0);
     assert.equal(held.choice, 'calendar-formulary');
     assert.deepEqual(held.options, options);
-    assert.deepEqual(held.contents, ['Choose a formulary']);
+    assert.deepEqual(held.contents, ['Masses for this day']);
     assert.equal(held.fallbackUnits, 0);
     assert.equal(held.formularyControlHidden, true);
   }
@@ -447,7 +457,6 @@ async function testCalendarChoices(cdp, base) {
   assert.equal(await evaluate(cdp,
     `document.activeElement.dataset.unresolvedChoice`), 'calendar-formulary');
   await click(cdp, '[data-choice-option="ot-9-saturday"]');
-  await click(cdp, '.candidate-choice-apply');
   await waitFor(cdp,
     `dayReaderReady && dayReaderDebug.outcome === 'ready' && ` +
       `dayReaderDebug.semantic.resolved.formulary === 'ot-9-saturday'`,
@@ -464,49 +473,16 @@ async function testCalendarChoices(cdp, base) {
   assert.equal((await snapshot(cdp)).eventCount, 0);
 
   await navigate(cdp, base, state({ date: '2027-01-03', mass: 'epiphany', form: 'vigil' }));
-  const territorial = await evaluate(cdp, `({
-    sides: dayReaderDebug.semantic.map(row => [row.territory, row.document?.resolved?.formulary,
-      row.document?.resolved?.form || 'main']),
-    failures: document.querySelectorAll('.candidate-failure').length
-  })`);
-  assert.deepEqual(territorial.sides, [
-    ['epiphany-january-6', 'second-sunday-after-nativity', 'main'],
-    ['epiphany-transferred-to-sunday', 'epiphany', 'vigil']
-  ]);
-  assert.equal(territorial.failures, 0);
+  const regional = () => evaluate(cdp, `[dayReaderDebug.semantic.resolved.formulary, dayReaderDebug.semantic.resolved.form || 'main']`);
+  assert.deepEqual(await regional(), ['epiphany', 'vigil']);
+  assert.equal(await evaluate(cdp, "document.querySelectorAll('.candidate-failure').length"), 0);
   assert.equal(await evaluate(cdp, "document.querySelectorAll('#reader-document .day-reading-selector').length"), 0);
-  const branchOption = '[data-territorial-branch="epiphany-transferred-to-sunday"]';
   await click(cdp, '.ws-formulary-chip');
-  assert.match(await evaluate(cdp, `document.querySelector('#workspace-formulary-popover ${branchOption}[data-form="vigil"]').textContent`),
+  assert.match(await evaluate(cdp, `document.querySelector('#workspace-formulary-popover [data-form="vigil"]').textContent`),
     /preceding evening/);
-  await click(cdp, `#workspace-formulary-popover ${branchOption}[data-form="day"]`);
-  await waitFor(cdp, `dayReaderReady && dayReaderDebug.semantic[1].document?.resolved?.form === 'day'`,
-    'regional form switch');
-  assert.equal(await evaluate(cdp, `document.activeElement.closest('[data-territorial-branch]')?.dataset.territorialBranch`),
-    'epiphany-transferred-to-sunday');
-  assert.equal(await evaluate(cdp, 'dayReaderDebug.semantic[0].document.resolved.formulary'),
-    'second-sunday-after-nativity');
-  // The Date dialog has no single-branch Mass fields in this state.
-  await click(cdp, '[data-reader-action="date"]');
-  const beforeApply = await evaluate(cdp, 'dayReaderDebug.renders');
-  await click(cdp, '#date-form .surface-apply');
-  await waitFor(cdp, `dayReaderReady && dayReaderDebug.renders > ${beforeApply}`, 'regional Date Apply');
-  assert.equal(await evaluate(cdp, "new URLSearchParams(location.hash.slice(1)).get('mass')"), 'epiphany');
-  assert.equal(await evaluate(cdp, "new URLSearchParams(location.hash.slice(1)).get('form')"), 'day');
-  await click(cdp, '.ws-formulary-chip');
-  await click(cdp, `#workspace-formulary-popover ${branchOption}[data-mass="most-holy-name-jesus"]`);
-  await waitFor(cdp, `dayReaderReady && dayReaderDebug.semantic[1].document?.resolved?.formulary === 'most-holy-name-jesus'`,
-    'open displaced formulary from its territorial result');
-  await click(cdp, '.ws-formulary-chip');
-  assert.match(await evaluate(cdp, `document.querySelector('#workspace-formulary-popover ${branchOption}[aria-current]').textContent`), /Displaced/);
-  await click(cdp, '.ws-formulary-chip');
-  assert.equal(await evaluate(cdp, "new URLSearchParams(location.hash.slice(1)).has('form')"), false);
-  const displaced = await evaluate(cdp, `[...document.querySelectorAll('.territorial-branch-heading')]
-    .map(node => [node.querySelector('h2').textContent, node.querySelector('.entry-meta')?.textContent])`);
-  assert.deepEqual(displaced, [
-    ['The Most Holy Name of Jesus', 'Displaced'], ['The Most Holy Name of Jesus', 'Displaced']
-  ]);
-
+  await click(cdp, '#workspace-formulary-popover [data-form="day"]');
+  await waitFor(cdp, `dayReaderReady && dayReaderDebug.semantic?.resolved?.form === 'day'`, 'regional form switch');
+  assert.deepEqual(await regional(), ['epiphany', 'day']);
 
   await navigate(cdp, base, state({ date: '2028-04-07', missal: 'roman-1962' }));
   const passionFriday = await snapshot(cdp);
@@ -542,16 +518,15 @@ async function testProperForms(cdp, base) {
   assert.equal(held.options.includes('main'), false);
   assert.equal(held.eventCount, 0);
   assert.equal(held.fallbackUnits, 0);
-  assert.deepEqual(held.contents, ['Choose a Mass form']);
+  assert.deepEqual(held.contents, ['Forms of this Mass']);
 
   const ax = await cdp.send('Accessibility.getFullAXTree');
-  const radioNames = ax.nodes.filter((node) => node.role?.value === 'radio')
-    .map((node) => node.name?.value).filter(Boolean);
-  assert.deepEqual(radioNames, ['At Night', 'During the Day']);
-  assert.equal(await evaluate(cdp, 'document.querySelector(".candidate-choice-apply").disabled'), true);
+  const formNames = ax.nodes.filter((node) => node.role?.value === 'button')
+    .map((node) => node.name?.value).filter((name) => ['At Night', 'During the Day'].includes(name));
+  assert.deepEqual(formNames, ['At Night', 'During the Day']);
+  // Nothing is chosen until the reader presses one, and one press is enough.
+  assert.equal(new URLSearchParams(held.hash.slice(1)).has('form'), false);
   await click(cdp, '[data-choice-option="day"]');
-  assert.equal(await evaluate(cdp, 'document.querySelector(".candidate-choice-apply").disabled'), false);
-  await click(cdp, '.candidate-choice-apply');
   await waitFor(cdp,
     `dayReaderReady && dayReaderDebug.outcome === 'ready' && ` +
       `dayReaderDebug.semantic.resolved.form === 'day'`, 'explicit Proper form');
@@ -592,11 +567,11 @@ async function testRealFormReselection(cdp, base) {
           ['Third Mass in the day', 'Ad tertiam Missam in die']]);
     }
     assert.equal(await evaluate(cdp,
-      `document.querySelectorAll('[data-choice-option]:checked').length`), 0);
+      `document.querySelectorAll('[data-choice-option]:checked, [data-choice-option][aria-pressed="true"]').length`), 0);
+    assert.equal(new URLSearchParams(initial.hash.slice(1)).has('form'), false);
     assert.equal(await evaluate(cdp,
       `document.querySelector('#reader-mass-form-field')?.hidden ?? true`), true);
     await click(cdp, `[data-choice-option="${row.forms[0]}"]`);
-    await click(cdp, '.candidate-choice-apply');
     await waitFor(cdp, `dayReaderReady && dayReaderDebug.outcome === 'ready' &&
       dayReaderDebug.semantic.resolved.form === ${JSON.stringify(row.forms[0])}`,
     row.name + ' first form');
@@ -737,7 +712,7 @@ async function testColdRead(cdp, base) {
   await navigate(cdp, base, state({ date: '2026-08-02', mass: 'ot-18' }));
   const defaults = await snapshot(cdp);
   assert.equal(defaults.outcome, 'unresolved');
-  assert.ok(defaults.contents.includes('Source Proper choice: Communion Antiphon'));
+  assert.ok(defaults.contents.includes('Communion Antiphon'));
   assert.equal(new URLSearchParams(defaults.hash.slice(1)).get('ordinary-lang'), null);
 
   await navigate(cdp, base, state({
@@ -746,8 +721,8 @@ async function testColdRead(cdp, base) {
   }));
   const held = await snapshot(cdp);
   assert.equal(held.outcome, 'unresolved');
-  assert.ok(held.contents.includes('Source Proper choice: Communion Antiphon'));
-  assert.deepEqual(held.ordinaryLoads, ['structure/ordinary/postconciliar.json']);
+  assert.ok(held.contents.includes('Communion Antiphon'));
+  assert.deepEqual(held.ordinaryLoads, ['structure/ordinary/postconciliar.json.gz']);
   assert.equal(held.ordinaryPresentations, 0);
   const params = new URLSearchParams(held.hash.slice(1));
   assert.equal(params.get('mode'), 'read');
@@ -856,7 +831,7 @@ async function testConditionedOrdinaryGroups(cdp, base) {
   ]);
   assert.ok(!held.semanticLocations.some((id) =>
     id.endsWith('ordinary-element/prex-eucharistica/prex-eucharistica-iv')));
-  assert.match(held.metadata, /Eucharistic Prayer: IV \(applicability unresolved\)/);
+  assert.match(held.metadata, /Eucharistic Prayer: IV \(not settled for this day\)/);
 
   await click(cdp, '[data-option-group="eucharistic-prayer"] input[value="ep-ii"]');
   await waitFor(cdp,
@@ -937,7 +912,7 @@ async function testTranslationWitnesses(cdp, base) {
   assert.equal(dolorsOrations.outcome, 'ready', JSON.stringify(dolorsOrations.error));
   assert.deepEqual(dolorsOrations.witnessChoices, []);
   assert.equal(dolorsOrations.englishComposed, 6);
-  assert.match(dolorsOrations.coverageNotice, /6\/11 uses available from the selected witness/);
+  assert.match(dolorsOrations.coverageNotice, /6 of 11 texts proper to this Mass are here in English, in the version you chose/);
   const sequence = await evaluate(cdp,
     `(dayReaderDebug.semantic.events || []).find(row => row.editionSlotLabel === 'Sequence').selected`);
   assert.equal(sequence.reason, 'absent-in-witness');
@@ -948,7 +923,7 @@ async function testTranslationWitnesses(cdp, base) {
   assert.equal(study.outcome, 'ready', JSON.stringify(study.error));
   assert.deepEqual(study.witnessChoices, []);
   assert.equal(study.englishComposed, 1);
-  assert.match(study.coverageNotice, /1\/11 uses available from the selected witness/);
+  assert.match(study.coverageNotice, /1 of 11 texts proper to this Mass is here in English, in the version you chose/);
   const studyBodies = await evaluate(cdp,
     `(dayReaderDebug.semantic.events || []).filter(row => row.selected?.kind === 'composed' && row.selected.language === 'en' && !row.selected.missing).map(row => [row.editionSlotLabel, row.selected.sourceId, row.selected.rights])`);
   assert.deepEqual(studyBodies, ['Alleluia']
@@ -977,8 +952,8 @@ async function testTranslationWitnesses(cdp, base) {
     const el = document.querySelector('.ws-witness-chip');
     return el ? { hidden: el.hidden, unresolved: el.classList.contains('is-unresolved'), text: el.textContent.trim() } : null;
   })()`);
-  assert.ok(chipState && chipState.hidden === false && chipState.unresolved === true && chipState.text.includes('6'),
-    'translation witness config chip should advertise 6 unresolved witnesses: ' + JSON.stringify(chipState));
+  assert.ok(chipState && chipState.hidden === false && chipState.unresolved === false && chipState.text.includes('English'),
+    'the edition button stays calm, whichever books the texts come from: ' + JSON.stringify(chipState));
   await click(cdp, '.ws-witness-chip');
   const popoverIds = await evaluate(cdp, `[...document.querySelectorAll('#workspace-witness-popover [data-translation-witness]')].map(el => el.dataset.translationWitness)`);
   assert.deepEqual([...new Set(popoverIds)].sort(), Object.keys(allSoulsEnglishRoles).sort());
@@ -987,7 +962,7 @@ async function testTranslationWitnesses(cdp, base) {
     .map((node) => node.name?.value).filter(Boolean);
   for (const [name, count] of [['Lyra Catholica', 1], ['Cummiskey', 3],
       ['Lasance & Walsh (1945/55)', 2], ['1946 Benziger', 1], ['Hymns A&M', 1], ['Triptych Study English', 2]]) {
-    assert.ok(witnessButtonNames.some(label => label.includes(name) && label.includes(count + ' of 9 uses')),
+    assert.ok(witnessButtonNames.some(label => label.includes(name) && label.includes(count + ' of 9 texts')),
       'Missing accessible witness and count: ' + name + ' in ' + JSON.stringify(witnessButtonNames));
   }
   await click(cdp, `#workspace-witness-popover [data-translation-witness="${editionWitness}"]`);
@@ -1003,9 +978,9 @@ async function testTranslationWitnesses(cdp, base) {
   const selectedNotes = await evaluate(cdp,
     `[...document.querySelectorAll('.composed-note')].map(node => node.textContent)`);
   assert.equal(selectedNotes.filter(text =>
-    /No English text is available from the selected witness for this Proper/.test(text)).length, 8);
+    /The chosen book does not have this text in English/.test(text)).length, 8);
   assert.ok(!selectedNotes.some(text => /No English or Latin body is held here/.test(text)));
-  assert.match(selected.coverageNotice, /1\/9 uses available from the selected witness/);
+  assert.match(selected.coverageNotice, /1 of 9 texts proper to this Mass is here in English, in the version you chose/);
 
   for (const [witness, roles] of Object.entries(allSoulsEnglishRoles)) {
     if (witness !== editionWitness) await navigate(cdp, base, allSouls + '&translation-witness=' + witness);
@@ -1013,7 +988,7 @@ async function testTranslationWitnesses(cdp, base) {
     assert.equal(choice.outcome, 'ready', JSON.stringify(choice.error));
     assert.equal(choice.englishComposed, roles.length);
     assert.equal(choice.absentInWitness, 9 - roles.length);
-    assert.ok(choice.coverageNotice.includes(roles.length + '/9 uses available from the selected witness'));
+    assert.ok(choice.coverageNotice.includes(roles.length + ' of 9 texts proper to this Mass'));
     const heldRoles = await evaluate(cdp, `dayReaderDebug.semantic.events.filter(row =>
       row.selected?.kind === 'composed' && row.selected.language === 'en' && !row.selected.missing
     ).map(row => row.editionSlotLabel)`);
@@ -1026,7 +1001,7 @@ async function testSemanticLocations(cdp, base) {
   await navigate(cdp, base, baseState);
   const initial = await snapshot(cdp);
   assert.equal(initial.outcome, 'unresolved');
-  assert.ok(initial.contents.includes('Source Proper choice: Communion Antiphon'));
+  assert.ok(initial.contents.includes('Communion Antiphon'));
   assert.ok(initial.semanticLocations.length > 0);
   const location = initial.semanticLocations[0];
 
@@ -1066,7 +1041,7 @@ async function testStudyModeContract(cdp, base) {
   }));
   const studyOrdinary = await snapshot(cdp);
   assert.equal(studyOrdinary.outcome, 'unresolved');
-  assert.ok(studyOrdinary.contents.includes('Source Proper choice: Communion Antiphon'));
+  assert.ok(studyOrdinary.contents.includes('Communion Antiphon'));
   assert.ok(studyOrdinary.semanticLocations.some(id => id.startsWith('ordinary-element/')));
   assert.ok(await evaluate(cdp, `Boolean(document.querySelector('.study-overview') &&
     document.querySelector('[data-study-event-id^="ordinary-element/"]'))`));

@@ -184,7 +184,9 @@ class Mame1922WitnessTests(unittest.TestCase):
         # 2026-10-20..26 missal-reader recoveries (0c66f19e3 through da270a039)
         # added 125, and the All Saints research evidence (9ff79af29) six.
         tracked = sorted(PASSAGES.glob("*.toml"))
-        self.assertEqual(len(tracked), 181)
+        # The Order of Mass registered from this printing on 2026-12-23 adds 83:
+        # one passage for each of its 82 units and one for the page facsimile.
+        self.assertEqual(len(tracked), 264)
         recoveries = {
             "comm-septem-dolorum-beatae-mariae-virginis-orations.toml": "artifact PDF p. 677",
             "s-hilarii-episcopi-confessoris-ecclesiae-doctoris-orations.toml": "artifact PDF p. 904",

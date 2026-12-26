@@ -10,25 +10,50 @@
       "src/web/data/structure/propers/postconciliar.json"
     ]
   },
-  "consumers": ["day", "mass-today-expanded"],
+  "consumers": [
+    "day",
+    "mass-today-expanded"
+  ],
   "requested": {
     "schema": "triptych-liturgy-reader-state/v1",
     "entrance": "day",
     "civilDate": "2026-11-29",
-    "edition": {"id": "postconciliar"},
-    "calendar": {"id": "postconciliar"},
-    "bible": {"id": "douay-rheims", "numbering": "vulgate"},
-    "languages": {"orations": "la", "ordinary": "en"},
-    "selectedReadableFormulary": {"id": "advent-1"},
+    "edition": {
+      "id": "postconciliar"
+    },
+    "calendar": {
+      "id": "postconciliar"
+    },
+    "bible": {
+      "id": "douay-rheims",
+      "numbering": "vulgate"
+    },
+    "languages": {
+      "orations": "la",
+      "ordinary": "en"
+    },
+    "selectedReadableFormulary": {
+      "id": "advent-1"
+    },
     "requestedMode": "read",
-    "options": {"ordinary": false, "legitimate": {}},
-    "apparatus": {"why": false, "rubrics": true},
+    "options": {
+      "ordinary": false,
+      "legitimate": {}
+    },
+    "apparatus": {
+      "why": false,
+      "rubrics": true
+    },
     "coverage": [],
     "unresolvedChoices": [],
     "sourceHooks": []
   },
   "expected": {
-    "resolved": {"edition": "postconciliar", "formulary": "advent-1", "standing": "said"},
+    "resolved": {
+      "edition": "postconciliar",
+      "formulary": "advent-1",
+      "standing": "said"
+    },
     "calendarResult": {
       "calendar": "postconciliar",
       "date": "2026-11-29",
@@ -38,23 +63,333 @@
       "settled": true,
       "season": "advent",
       "week": null,
-      "lectionary": {"sunday": "B", "weekday": "I"}
+      "lectionary": {
+        "sunday": "B",
+        "weekday": "I"
+      }
     },
     "events": [
-      {"id": "proper/postconciliar/advent-1/001", "kind": "proper", "semanticSlot": {"state": "mapped", "identity": {"id": "entrance-antiphon"}}, "editionSlotLabel": "Entrance Antiphon", "selected": {"kind": "scripture", "bible": "douay-rheims", "numbering": "vulgate", "cycle": null, "references": ["Psalm 25:1-3"], "availability": "held", "rights": null}, "sourceHooks": [{"kind": "proper-structure", "id": "postconciliar/advent-1/001"}]},
-      {"id": "proper/postconciliar/advent-1/002", "kind": "proper", "semanticSlot": {"state": "mapped", "identity": {"id": "collect"}}, "editionSlotLabel": "Collect", "selected": {"kind": "composed", "language": "la", "sourceId": null, "rights": null, "missing": true, "text": null, "availability": "unavailable", "held": false, "reason": "latin-withheld", "unavailableState": "unavailable"}, "sourceHooks": [{"kind": "proper-structure", "id": "postconciliar/advent-1/002"}]},
-      {"id": "proper/postconciliar/advent-1/003", "kind": "proper", "semanticSlot": {"state": "mapped", "identity": {"id": "reading-1"}}, "editionSlotLabel": "First Reading", "selected": {"kind": "scripture", "bible": "douay-rheims", "numbering": "vulgate", "cycle": "B", "references": ["Isaiah 63:16b-17, 19b; 64:2b-7"], "availability": "held", "rights": null}, "sourceHooks": [{"kind": "proper-structure", "id": "postconciliar/advent-1/003"}]},
-      {"id": "proper/postconciliar/advent-1/004", "kind": "proper", "semanticSlot": {"state": "mapped", "identity": {"id": "responsorial-psalm"}}, "editionSlotLabel": "Responsorial Psalm", "selected": {"kind": "scripture", "bible": "douay-rheims", "numbering": "vulgate", "cycle": "B", "references": ["Psalm 80:2ac, 3b, 15-16, 18-19"], "availability": "held", "rights": null}, "sourceHooks": [{"kind": "proper-structure", "id": "postconciliar/advent-1/004"}]},
-      {"id": "proper/postconciliar/advent-1/005", "kind": "proper", "semanticSlot": {"state": "mapped", "identity": {"id": "reading-2"}}, "editionSlotLabel": "Second Reading", "selected": {"kind": "scripture", "bible": "douay-rheims", "numbering": "vulgate", "cycle": "B", "references": ["1 Corinthians 1:3-9"], "availability": "held", "rights": null}, "sourceHooks": [{"kind": "proper-structure", "id": "postconciliar/advent-1/005"}]},
-      {"id": "proper/postconciliar/advent-1/006", "kind": "proper", "semanticSlot": {"state": "mapped", "identity": {"id": "gospel-acclamation"}}, "editionSlotLabel": "Gospel Acclamation", "selected": {"kind": "scripture", "bible": "douay-rheims", "numbering": "vulgate", "cycle": null, "references": ["Psalm 85:8"], "availability": "held", "rights": null}, "sourceHooks": [{"kind": "proper-structure", "id": "postconciliar/advent-1/006"}]},
-      {"id": "proper/postconciliar/advent-1/007", "kind": "proper", "semanticSlot": {"state": "mapped", "identity": {"id": "gospel"}}, "editionSlotLabel": "Gospel", "selected": {"kind": "scripture", "bible": "douay-rheims", "numbering": "vulgate", "cycle": "B", "references": ["Mark 13:33-37"], "availability": "held", "rights": null}, "sourceHooks": [{"kind": "proper-structure", "id": "postconciliar/advent-1/007"}]},
-      {"id": "proper/postconciliar/advent-1/008", "kind": "proper", "semanticSlot": {"state": "mapped", "identity": {"id": "prayer-over-offerings"}}, "editionSlotLabel": "Prayer over the Offerings", "selected": {"kind": "composed", "language": "la", "sourceId": null, "rights": null, "missing": true, "text": null, "availability": "unavailable", "held": false, "reason": "latin-withheld", "unavailableState": "unavailable"}, "sourceHooks": [{"kind": "proper-structure", "id": "postconciliar/advent-1/008"}]},
-      {"id": "proper/postconciliar/advent-1/009", "kind": "proper", "semanticSlot": {"state": "mapped", "identity": {"id": "communion-antiphon"}}, "editionSlotLabel": "Communion Antiphon", "selected": {"kind": "scripture", "bible": "douay-rheims", "numbering": "vulgate", "cycle": null, "references": ["Psalm 85:13"], "availability": "held", "rights": null}, "sourceHooks": [{"kind": "proper-structure", "id": "postconciliar/advent-1/009"}]},
-      {"id": "proper/postconciliar/advent-1/010", "kind": "proper", "semanticSlot": {"state": "mapped", "identity": {"id": "prayer-after-communion"}}, "editionSlotLabel": "Prayer after Communion", "selected": {"kind": "composed", "language": "la", "sourceId": null, "rights": null, "missing": true, "text": null, "availability": "unavailable", "held": false, "reason": "latin-withheld", "unavailableState": "unavailable"}, "sourceHooks": [{"kind": "proper-structure", "id": "postconciliar/advent-1/010"}]}
+      {
+        "id": "proper/postconciliar/advent-1/001",
+        "kind": "proper",
+        "semanticSlot": {
+          "state": "mapped",
+          "identity": {
+            "id": "entrance-antiphon"
+          }
+        },
+        "editionSlotLabel": "Entrance Antiphon",
+        "selected": {
+          "kind": "composed",
+          "language": "la",
+          "missing": false,
+          "bible": null,
+          "numbering": null,
+          "cycle": null,
+          "references": [],
+          "availability": "held",
+          "rights": null
+        },
+        "sourceHooks": [
+          {
+            "kind": "proper-structure",
+            "id": "postconciliar/advent-1/001"
+          }
+        ]
+      },
+      {
+        "id": "proper/postconciliar/advent-1/002",
+        "kind": "proper",
+        "semanticSlot": {
+          "state": "mapped",
+          "identity": {
+            "id": "collect"
+          }
+        },
+        "editionSlotLabel": "Collect",
+        "selected": {
+          "kind": "composed",
+          "language": "la",
+          "sourceId": null,
+          "rights": null,
+          "missing": true,
+          "text": null,
+          "availability": "unavailable",
+          "held": false,
+          "reason": "latin-withheld",
+          "unavailableState": "unavailable"
+        },
+        "sourceHooks": [
+          {
+            "kind": "proper-structure",
+            "id": "postconciliar/advent-1/002"
+          }
+        ]
+      },
+      {
+        "id": "proper/postconciliar/advent-1/003",
+        "kind": "proper",
+        "semanticSlot": {
+          "state": "mapped",
+          "identity": {
+            "id": "reading-1"
+          }
+        },
+        "editionSlotLabel": "First Reading",
+        "selected": {
+          "kind": "scripture",
+          "bible": "douay-rheims",
+          "numbering": "vulgate",
+          "cycle": "B",
+          "references": [
+            "Isaiah 63:16b-17, 19b; 64:2b-7"
+          ],
+          "availability": "held",
+          "rights": null
+        },
+        "sourceHooks": [
+          {
+            "kind": "proper-structure",
+            "id": "postconciliar/advent-1/003"
+          }
+        ]
+      },
+      {
+        "id": "proper/postconciliar/advent-1/004",
+        "kind": "proper",
+        "semanticSlot": {
+          "state": "mapped",
+          "identity": {
+            "id": "responsorial-psalm"
+          }
+        },
+        "editionSlotLabel": "Responsorial Psalm",
+        "selected": {
+          "kind": "scripture",
+          "bible": "douay-rheims",
+          "numbering": "vulgate",
+          "cycle": "B",
+          "references": [
+            "Psalm 80:2ac, 3b, 15-16, 18-19"
+          ],
+          "availability": "held",
+          "rights": null
+        },
+        "sourceHooks": [
+          {
+            "kind": "proper-structure",
+            "id": "postconciliar/advent-1/004"
+          }
+        ]
+      },
+      {
+        "id": "proper/postconciliar/advent-1/005",
+        "kind": "proper",
+        "semanticSlot": {
+          "state": "mapped",
+          "identity": {
+            "id": "reading-2"
+          }
+        },
+        "editionSlotLabel": "Second Reading",
+        "selected": {
+          "kind": "scripture",
+          "bible": "douay-rheims",
+          "numbering": "vulgate",
+          "cycle": "B",
+          "references": [
+            "1 Corinthians 1:3-9"
+          ],
+          "availability": "held",
+          "rights": null
+        },
+        "sourceHooks": [
+          {
+            "kind": "proper-structure",
+            "id": "postconciliar/advent-1/005"
+          }
+        ]
+      },
+      {
+        "id": "proper/postconciliar/advent-1/006",
+        "kind": "proper",
+        "semanticSlot": {
+          "state": "mapped",
+          "identity": {
+            "id": "gospel-acclamation"
+          }
+        },
+        "editionSlotLabel": "Gospel Acclamation",
+        "selected": {
+          "kind": "scripture",
+          "bible": "douay-rheims",
+          "numbering": "vulgate",
+          "cycle": null,
+          "references": [
+            "Psalm 85:8"
+          ],
+          "availability": "held",
+          "rights": null
+        },
+        "sourceHooks": [
+          {
+            "kind": "proper-structure",
+            "id": "postconciliar/advent-1/006"
+          }
+        ]
+      },
+      {
+        "id": "proper/postconciliar/advent-1/007",
+        "kind": "proper",
+        "semanticSlot": {
+          "state": "mapped",
+          "identity": {
+            "id": "gospel"
+          }
+        },
+        "editionSlotLabel": "Gospel",
+        "selected": {
+          "kind": "scripture",
+          "bible": "douay-rheims",
+          "numbering": "vulgate",
+          "cycle": "B",
+          "references": [
+            "Mark 13:33-37"
+          ],
+          "availability": "held",
+          "rights": null
+        },
+        "sourceHooks": [
+          {
+            "kind": "proper-structure",
+            "id": "postconciliar/advent-1/007"
+          }
+        ]
+      },
+      {
+        "id": "proper/postconciliar/advent-1/008",
+        "kind": "proper",
+        "semanticSlot": {
+          "state": "mapped",
+          "identity": {
+            "id": "prayer-over-offerings"
+          }
+        },
+        "editionSlotLabel": "Prayer over the Offerings",
+        "selected": {
+          "kind": "composed",
+          "language": "la",
+          "sourceId": null,
+          "rights": null,
+          "missing": true,
+          "text": null,
+          "availability": "unavailable",
+          "held": false,
+          "reason": "latin-withheld",
+          "unavailableState": "unavailable"
+        },
+        "sourceHooks": [
+          {
+            "kind": "proper-structure",
+            "id": "postconciliar/advent-1/008"
+          }
+        ]
+      },
+      {
+        "id": "proper/postconciliar/advent-1/009",
+        "kind": "proper",
+        "semanticSlot": {
+          "state": "mapped",
+          "identity": {
+            "id": "communion-antiphon"
+          }
+        },
+        "editionSlotLabel": "Communion Antiphon",
+        "selected": {
+          "kind": "composed",
+          "language": "la",
+          "missing": false,
+          "bible": null,
+          "numbering": null,
+          "cycle": null,
+          "references": [],
+          "availability": "held",
+          "rights": null
+        },
+        "sourceHooks": [
+          {
+            "kind": "proper-structure",
+            "id": "postconciliar/advent-1/009"
+          }
+        ]
+      },
+      {
+        "id": "proper/postconciliar/advent-1/010",
+        "kind": "proper",
+        "semanticSlot": {
+          "state": "mapped",
+          "identity": {
+            "id": "prayer-after-communion"
+          }
+        },
+        "editionSlotLabel": "Prayer after Communion",
+        "selected": {
+          "kind": "composed",
+          "language": "la",
+          "sourceId": null,
+          "rights": null,
+          "missing": true,
+          "text": null,
+          "availability": "unavailable",
+          "held": false,
+          "reason": "latin-withheld",
+          "unavailableState": "unavailable"
+        },
+        "sourceHooks": [
+          {
+            "kind": "proper-structure",
+            "id": "postconciliar/advent-1/010"
+          }
+        ]
+      }
     ],
     "coverage": [
-      {"state": "supported", "scope": "formulary:advent-1", "reasons": [{"kind": "text-not-held", "count": 3, "repositoryTerm": "proper-body", "claims": [{"proper": "Collect", "cycle": null}, {"proper": "Prayer over the Offerings", "cycle": null}, {"proper": "Prayer after Communion", "cycle": null}]}], "completeness": "partial"},
-      {"state": "unavailable", "scope": "proper-original:la", "reasons": [{"kind": "text-withheld", "count": 3}]}
+      {
+        "state": "supported",
+        "scope": "formulary:advent-1",
+        "reasons": [
+          {
+            "kind": "text-not-held",
+            "count": 3,
+            "repositoryTerm": "proper-body",
+            "claims": [
+              {
+                "proper": "Collect",
+                "cycle": null
+              },
+              {
+                "proper": "Prayer over the Offerings",
+                "cycle": null
+              },
+              {
+                "proper": "Prayer after Communion",
+                "cycle": null
+              }
+            ]
+          }
+        ],
+        "completeness": "partial"
+      },
+      {
+        "state": "unavailable",
+        "scope": "proper-original:la",
+        "reasons": [
+          {
+            "kind": "text-withheld",
+            "count": 3
+          }
+        ]
+      }
     ],
     "explicitAbsences": [],
     "unresolvedChoices": [],

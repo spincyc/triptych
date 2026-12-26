@@ -202,9 +202,9 @@ try {
     assert.deepEqual(value.semantic.sides.map(side => side.id), ['A', 'B']);
     assert.equal(value.semantic.calendarResults, null);
     assert.equal(value.semantic.units.length, 5);
-    assert.match(value.refs[0].text, /Cycle A/);
+    assert.match(value.refs[0].text, /Year A/);
     assert.match(value.refs[0].text, /Matthew 17:1/);
-    assert.match(value.refs[1].text, /Cycle B/);
+    assert.match(value.refs[1].text, /Year B/);
     assert.match(value.refs[1].text, /Mark 9:2/);
     assert.deepEqual(value.contents, value.semantic.units.map(unit => 'compare/proper/' + unit.semanticSlot));
     assert.equal(value.ordinary.length, 0);
@@ -227,7 +227,7 @@ try {
   await select('#reader-compare-cycle', 'A'); await select('#reader-compare-peer-cycle', 'A');
   await click('#compare-setup .surface-apply');
   assert.equal(await evaluate(cdp, 'propersReaderDebug.state.requestedMode'), 'read');
-  assert.match(await evaluate(cdp, 'document.getElementById("compare-setup-note").textContent'), /different held cycles/);
+  assert.match(await evaluate(cdp, 'document.getElementById("compare-setup-note").textContent'), /different years/);
   await select('#reader-compare-peer-cycle', 'C'); await click('#compare-setup .surface-apply');
   await ready();
   assert.equal(await evaluate(cdp, 'propersReaderDebug.state.comparison.sides[1].cycle'), 'C');

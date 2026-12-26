@@ -1,0 +1,841 @@
+diff --git a/docs/catena-collection.md b/docs/catena-collection.md
+index ee817cd56b..350756e112 100644
+--- a/docs/catena-collection.md
++++ b/docs/catena-collection.md
+@@ -10,7 +10,7 @@ Use `tools/tpt commentary-work-index queue --book Gen` with the token shown in t
+ 
+ | Book | Catalogue search | Queued | Eligible | Pending standing | Excluded | Verified original | Verified English | Fragments |
+ | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+-| Genesis (`Gen`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-genesis-catalogues.json) | 168 | 123 | 43 | 2 | 78 | 68 | 12106 |
++| Genesis (`Gen`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-genesis-catalogues.json) | 168 | 123 | 43 | 2 | 78 | 68 | 12107 |
+ | Exodus (`Ex`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-exodus-catalogues.json) | 130 | 101 | 29 | 0 | 58 | 51 | 3903 |
+ | Leviticus (`Lev`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-leviticus-catalogues.json) | 106 | 60 | 46 | 0 | 23 | 20 | 2844 |
+ | Numbers (`Num`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-numbers-catalogues.json) | 108 | 69 | 39 | 0 | 33 | 28 | 3322 |
+@@ -20,7 +20,7 @@ Use `tools/tpt commentary-work-index queue --book Gen` with the token shown in t
+ | Ruth (`Ruth`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-ruth-catalogues.json) | 70 | 25 | 45 | 0 | 5 | 3 | 122 |
+ | 1 Samuel (`1Kings`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-1-samuel-catalogues.json) | 106 | 78 | 28 | 0 | 31 | 27 | 1348 |
+ | 2 Samuel (`2Kings`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-2-samuel-catalogues.json) | 102 | 63 | 38 | 1 | 25 | 22 | 937 |
+-| 1 Kings (`3Kings`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-1-kings-catalogues.json) | 91 | 64 | 27 | 0 | 26 | 22 | 1244 |
++| 1 Kings (`3Kings`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-1-kings-catalogues.json) | 91 | 64 | 27 | 0 | 26 | 22 | 1247 |
+ | 2 Kings (`4Kings`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-2-kings-catalogues.json) | 97 | 50 | 47 | 0 | 19 | 15 | 846 |
+ | 1 Chronicles (`1Par`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-1-chronicles-catalogues.json) | 77 | 38 | 39 | 0 | 10 | 7 | 428 |
+ | 2 Chronicles (`2Par`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-2-chronicles-catalogues.json) | 84 | 32 | 52 | 0 | 8 | 6 | 468 |
+@@ -30,20 +30,20 @@ Use `tools/tpt commentary-work-index queue --book Gen` with the token shown in t
+ | Judith (`Jdt`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-judith-catalogues.json) | 44 | 20 | 24 | 0 | 3 | 3 | 339 |
+ | Esther (`Esth`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-esther-catalogues.json) | 73 | 24 | 49 | 0 | 5 | 3 | 332 |
+ | Job (`Job`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-job-catalogues.json) | 92 | 61 | 31 | 0 | 32 | 28 | 501 |
+-| Psalms (`Ps`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-psalms-catalogues.json) | 220 | 172 | 47 | 1 | 94 | 87 | 6153 |
++| Psalms (`Ps`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-psalms-catalogues.json) | 220 | 172 | 47 | 1 | 94 | 87 | 6157 |
+ | Proverbs (`Prov`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-proverbs-catalogues.json) | 125 | 85 | 40 | 0 | 43 | 38 | 2110 |
+ | Ecclesiastes (`Eccles`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-ecclesiastes-catalogues.json) | 72 | 51 | 21 | 0 | 27 | 26 | 616 |
+-| Song of Songs (`Cant`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-canticles-catalogues.json) | 117 | 71 | 46 | 0 | 27 | 24 | 824 |
++| Song of Songs (`Cant`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-canticles-catalogues.json) | 118 | 72 | 46 | 0 | 27 | 24 | 825 |
+ | Wisdom (`Wis`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-wisdom-catalogues.json) | 79 | 50 | 29 | 0 | 22 | 19 | 842 |
+ | Sirach (`Ecclus`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-sirach-catalogues.json) | 88 | 50 | 38 | 0 | 24 | 19 | 2483 |
+-| Isaiah (`Is`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-isaiah-catalogues.json) | 158 | 121 | 36 | 1 | 65 | 61 | 6242 |
+-| Jeremiah (`Jer`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-jeremiah-catalogues.json) | 135 | 71 | 64 | 0 | 39 | 36 | 3947 |
++| Isaiah (`Is`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-isaiah-catalogues.json) | 158 | 121 | 36 | 1 | 65 | 61 | 6244 |
++| Jeremiah (`Jer`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-jeremiah-catalogues.json) | 135 | 71 | 64 | 0 | 39 | 36 | 3949 |
+ | Lamentations (`Lam`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-lamentations-catalogues.json) | 78 | 37 | 41 | 0 | 6 | 6 | 400 |
+ | Baruch (`Bar`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-baruch-catalogues.json) | 82 | 35 | 47 | 0 | 5 | 5 | 359 |
+ | Ezekiel (`Ezech`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-ezekiel-catalogues.json) | 106 | 59 | 47 | 0 | 21 | 20 | 3908 |
+-| Daniel (`Dan`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-daniel-catalogues.json) | 114 | 58 | 56 | 0 | 24 | 23 | 1841 |
++| Daniel (`Dan`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-daniel-catalogues.json) | 114 | 58 | 56 | 0 | 24 | 23 | 1842 |
+ | Hosea (`Os`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-hosea-catalogues.json) | 109 | 56 | 52 | 1 | 16 | 16 | 1194 |
+-| Joel (`Joel`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-joel-catalogues.json) | 115 | 55 | 58 | 2 | 12 | 12 | 324 |
++| Joel (`Joel`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-joel-catalogues.json) | 116 | 56 | 58 | 2 | 12 | 12 | 325 |
+ | Amos (`Amos`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-amos-catalogues.json) | 91 | 41 | 49 | 1 | 14 | 13 | 725 |
+ | Obadiah (`Abd`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-obadiah-catalogues.json) | 117 | 42 | 72 | 3 | 6 | 6 | 129 |
+ | Jonah (`Jon`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-jonah-catalogues.json) | 102 | 57 | 44 | 1 | 17 | 17 | 345 |
+@@ -53,21 +53,21 @@ Use `tools/tpt commentary-work-index queue --book Gen` with the token shown in t
+ | Zephaniah (`Soph`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-zephaniah-catalogues.json) | 74 | 41 | 33 | 0 | 8 | 7 | 299 |
+ | Haggai (`Agg`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-haggai-catalogues.json) | 82 | 28 | 52 | 2 | 6 | 6 | 176 |
+ | Zechariah (`Zach`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-zechariah-catalogues.json) | 91 | 46 | 44 | 1 | 16 | 17 | 1070 |
+-| Malachi (`Mal`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-malachi-catalogues.json) | 97 | 49 | 47 | 1 | 20 | 19 | 394 |
++| Malachi (`Mal`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-malachi-catalogues.json) | 97 | 49 | 47 | 1 | 20 | 19 | 396 |
+ | 1 Maccabees (`1Mach`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-1-maccabees-catalogues.json) | 54 | 22 | 32 | 0 | 2 | 2 | 887 |
+-| 2 Maccabees (`2Mach`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-2maccabees-catalogues.json) | 84 | 49 | 35 | 0 | 4 | 3 | 625 |
++| 2 Maccabees (`2Mach`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-2maccabees-catalogues.json) | 84 | 49 | 35 | 0 | 4 | 3 | 626 |
+ 
+ ## New Testament
+ 
+ | Book | Catalogue search | Queued | Eligible | Pending standing | Excluded | Verified original | Verified English | Fragments |
+ | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+-| Matthew (`Matt`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-matthew-catalogues.json) | 206 | 174 | 32 | 0 | 102 | 95 | 5706 |
+-| Mark (`Mark`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-mark-catalogues.json) | 96 | 60 | 36 | 0 | 32 | 28 | 1181 |
+-| Luke (`Luke`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-luke-catalogues.json) | 183 | 149 | 34 | 0 | 75 | 71 | 3802 |
++| Matthew (`Matt`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-matthew-catalogues.json) | 206 | 174 | 32 | 0 | 102 | 95 | 5715 |
++| Mark (`Mark`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-mark-catalogues.json) | 96 | 60 | 36 | 0 | 32 | 28 | 1183 |
++| Luke (`Luke`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-luke-catalogues.json) | 183 | 149 | 34 | 0 | 75 | 71 | 3806 |
+ | John (`John`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-john-catalogues.json) | 171 | 140 | 31 | 0 | 85 | 75 | 4046 |
+ | Acts (`Acts`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-acts-catalogues.json) | 123 | 97 | 26 | 0 | 59 | 53 | 2168 |
+ | Romans (`Rom`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-romans-catalogues.json) | 160 | 121 | 39 | 0 | 59 | 54 | 2761 |
+-| 1 Corinthians (`1Cor`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-1corinthians-catalogues.json) | 188 | 141 | 47 | 0 | 67 | 62 | 2604 |
++| 1 Corinthians (`1Cor`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-1corinthians-catalogues.json) | 188 | 141 | 47 | 0 | 67 | 62 | 2610 |
+ | 2 Corinthians (`2Cor`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-2corinthians-catalogues.json) | 141 | 96 | 45 | 0 | 45 | 42 | 1518 |
+ | Galatians (`Gal`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-galatians-catalogues.json) | 131 | 85 | 44 | 2 | 43 | 39 | 1500 |
+ | Ephesians (`Eph`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-ephesians-catalogues.json) | 143 | 96 | 47 | 0 | 39 | 37 | 1551 |
+diff --git a/src/sources/commentary/fragment-loci/2Cor.yaml b/src/sources/commentary/fragment-loci/2Cor.yaml
+index 57dbe1abcc..0d2c363e1f 100644
+--- a/src/sources/commentary/fragment-loci/2Cor.yaml
++++ b/src/sources/commentary/fragment-loci/2Cor.yaml
+@@ -1056,6 +1056,14 @@ fragments:
+   basis: CCEL NPNF I.12, physical source lines 35902–36330, after the Homily 26 heading and before the editorial note rule.
+     The visions, third heaven and paradise lead to the thorn and its interpretation through weakness. The discussion recalls
+     persecution at Damascus; the enemies and tribulations are distinguished from interpretations involving a bodily ailment.
++    When Paul speaks of paradise, Chrysostom explains Christ’s choice of that name in Luke 23:43 by its renown.
++    He reconciles the two admissions of folly at 2 Corinthians 11:1 and 11:17 with Paul’s insistence at 12:6 that
++    he would be telling the truth. A lie would be still more foolish than a boast. He reads 1 Corinthians 5:5 as
++    Paul setting limits on Satan’s power and argues against taking the thorn as an ailment inflicted by the devil.
++    In §2 Chrysostom paraphrases Solomon’s peace in 3 Kings 5:4. He glosses satan as an adversary and applies
++    the word to the opponents of Paul in 2 Corinthians 12:7. As in John 8:44, doing the devil’s deeds explains
++    the name. He connects strength in weakness with the increase of consolation amid sufferings in 2 Corinthians
++    1:5. The narrow and broad ways in Matthew 7:13–14 explain why he counts tribulation in John 16:33 a benefit.
+   composition_date_unestablished: The 1848 Oxford editorial preface weighs competing locations for the series and does not
+     establish a precise date of delivery.
+   additional_extents:
+@@ -1064,6 +1072,46 @@ fragments:
+     first_verse: 32
+     last_chapter: 11
+     last_verse: 33
++  - token: Luke
++    first_chapter: 23
++    first_verse: 43
++    last_chapter: 23
++    last_verse: 43
++  - token: 2Cor
++    first_chapter: 11
++    first_verse: 1
++    last_chapter: 11
++    last_verse: 1
++  - token: 2Cor
++    first_chapter: 11
++    first_verse: 17
++    last_chapter: 11
++    last_verse: 17
++  - token: 1Cor
++    first_chapter: 5
++    first_verse: 5
++    last_chapter: 5
++    last_verse: 5
++  - token: 3Kings
++    first_chapter: 5
++    first_verse: 4
++    last_chapter: 5
++    last_verse: 4
++  - token: John
++    first_chapter: 8
++    first_verse: 44
++    last_chapter: 8
++    last_verse: 44
++  - token: 2Cor
++    first_chapter: 1
++    first_verse: 5
++    last_chapter: 1
++    last_verse: 5
++  - token: Matt
++    first_chapter: 7
++    first_verse: 13
++    last_chapter: 7
++    last_verse: 14
+   - token: John
+     first_chapter: 16
+     first_verse: 33
+@@ -1977,7 +2025,15 @@ fragments:
+     including its disclosed omissions and editorial bracket supplements. The recovered ending about relics, published at the
+     front of 27.1, has been returned here. Quotations in 12:1 and 12:7 and the join with that ending are defective. https://sophiascriptura.com/fathers/chrysostom-hom-2-corinthios/26-1/
+     The succession of Pauline lemmata and the independently present secondary explanations were verified in the translated
+-    text. The complete print and Ashworth have separate checks. '
++    text. The complete print and Ashworth have separate checks.
++    When Paul speaks of paradise, Chrysostom explains Christ’s choice of that name in Luke 23:43 by its renown.
++    He reconciles the two admissions of folly at 2 Corinthians 11:1 and 11:17 with Paul’s insistence at 12:6 that
++    he would be telling the truth. A lie would be still more foolish than a boast. He reads 1 Corinthians 5:5 as
++    Paul setting limits on Satan’s power and argues against taking the thorn as an ailment inflicted by the devil.
++    In §2 Chrysostom paraphrases Solomon’s peace in 3 Kings 5:4. He glosses satan as an adversary and applies
++    the word to the opponents of Paul in 2 Corinthians 12:7. As in John 8:44, doing the devil’s deeds explains
++    the name. He connects strength in weakness with the increase of consolation amid sufferings in 2 Corinthians
++    1:5. The narrow and broad ways in Matthew 7:13–14 explain why he counts tribulation in John 16:33 a benefit.'
+   composition_date_unestablished: The 1848 Oxford editorial preface weighs competing locations for the series and does not
+     establish a precise date of delivery.
+   additional_extents:
+@@ -1986,6 +2042,46 @@ fragments:
+     first_verse: 32
+     last_chapter: 11
+     last_verse: 33
++  - token: Luke
++    first_chapter: 23
++    first_verse: 43
++    last_chapter: 23
++    last_verse: 43
++  - token: 2Cor
++    first_chapter: 11
++    first_verse: 1
++    last_chapter: 11
++    last_verse: 1
++  - token: 2Cor
++    first_chapter: 11
++    first_verse: 17
++    last_chapter: 11
++    last_verse: 17
++  - token: 1Cor
++    first_chapter: 5
++    first_verse: 5
++    last_chapter: 5
++    last_verse: 5
++  - token: 3Kings
++    first_chapter: 5
++    first_verse: 4
++    last_chapter: 5
++    last_verse: 4
++  - token: John
++    first_chapter: 8
++    first_verse: 44
++    last_chapter: 8
++    last_verse: 44
++  - token: 2Cor
++    first_chapter: 1
++    first_verse: 5
++    last_chapter: 1
++    last_verse: 5
++  - token: Matt
++    first_chapter: 7
++    first_verse: 13
++    last_chapter: 7
++    last_verse: 14
+   - token: John
+     first_chapter: 16
+     first_verse: 33
+@@ -3130,6 +3226,14 @@ fragments:
+     the 160-page Aegean witness, then omissions checked against the 1862 page images. The print reading takes precedence.
+     The visions, third heaven and paradise lead to the thorn and its interpretation through weakness. The discussion recalls
+     persecution at Damascus; the enemies and tribulations are distinguished from interpretations involving a bodily ailment.
++    When Paul speaks of paradise, Chrysostom explains Christ’s choice of that name in Luke 23:43 by its renown.
++    He reconciles the two admissions of folly at 2 Corinthians 11:1 and 11:17 with Paul’s insistence at 12:6 that
++    he would be telling the truth. A lie would be still more foolish than a boast. He reads 1 Corinthians 5:5 as
++    Paul setting limits on Satan’s power and argues against taking the thorn as an ailment inflicted by the devil.
++    In §2 Chrysostom paraphrases Solomon’s peace in 3 Kings 5:4. He glosses satan as an adversary and applies
++    the word to the opponents of Paul in 2 Corinthians 12:7. As in John 8:44, doing the devil’s deeds explains
++    the name. He connects strength in weakness with the increase of consolation amid sufferings in 2 Corinthians
++    1:5. The narrow and broad ways in Matthew 7:13–14 explain why he counts tribulation in John 16:33 a benefit.
+   composition_date_unestablished: The 1848 Oxford editorial preface weighs competing locations for the series and does not
+     establish a precise date of delivery.
+   additional_extents:
+@@ -3138,6 +3242,46 @@ fragments:
+     first_verse: 32
+     last_chapter: 11
+     last_verse: 33
++  - token: Luke
++    first_chapter: 23
++    first_verse: 43
++    last_chapter: 23
++    last_verse: 43
++  - token: 2Cor
++    first_chapter: 11
++    first_verse: 1
++    last_chapter: 11
++    last_verse: 1
++  - token: 2Cor
++    first_chapter: 11
++    first_verse: 17
++    last_chapter: 11
++    last_verse: 17
++  - token: 1Cor
++    first_chapter: 5
++    first_verse: 5
++    last_chapter: 5
++    last_verse: 5
++  - token: 3Kings
++    first_chapter: 5
++    first_verse: 4
++    last_chapter: 5
++    last_verse: 4
++  - token: John
++    first_chapter: 8
++    first_verse: 44
++    last_chapter: 8
++    last_verse: 44
++  - token: 2Cor
++    first_chapter: 1
++    first_verse: 5
++    last_chapter: 1
++    last_verse: 5
++  - token: Matt
++    first_chapter: 7
++    first_verse: 13
++    last_chapter: 7
++    last_verse: 14
+   - token: John
+     first_chapter: 16
+     first_verse: 33
+diff --git a/src/sources/commentary/fragment-loci/Luke.yaml b/src/sources/commentary/fragment-loci/Luke.yaml
+index 6f7ffbb157..096b683e9a 100644
+--- a/src/sources/commentary/fragment-loci/Luke.yaml
++++ b/src/sources/commentary/fragment-loci/Luke.yaml
+@@ -50723,6 +50723,42 @@ fragments:
+     first_verse: 4
+     last_chapter: 8
+     last_verse: 15
++  additional_extents:
++  - token: Is
++    first_chapter: 32
++    first_verse: 1
++    last_chapter: 32
++    last_verse: 2
++  - token: Ps
++    first_chapter: 77
++    first_verse: 2
++    last_chapter: 77
++    last_verse: 2
++  - token: Jer
++    first_chapter: 4
++    first_verse: 3
++    last_chapter: 4
++    last_verse: 3
++  - token: Mal
++    first_chapter: 3
++    first_verse: 12
++    last_chapter: 3
++    last_verse: 12
++  - token: Matt
++    first_chapter: 13
++    first_verse: 8
++    last_chapter: 13
++    last_verse: 8
++  - token: Matt
++    first_chapter: 13
++    first_verse: 23
++    last_chapter: 13
++    last_verse: 23
++  - token: 1Cor
++    first_chapter: 7
++    first_verse: 7
++    last_chapter: 7
++    last_verse: 7
+   text_date: 430
+   text_date_basis: Cyril of Alexandria delivered his homiletic Commentary on Luke (CPG 5207) during his Alexandrian episcopate
+     (412–444; Sophia Scriptura dates 'ca. 412–444'), after the outbreak of the Nestorian controversy in 428 as attested internally
+@@ -50730,7 +50766,13 @@ fragments:
+     Christ into two sons (Luke 20.40, PG 72:891), placing composition ca. 430–444. Carried on fragments without altering the
+     pinned work.cyril-of-alexandria.commentary-on-luke record. https://sophiascriptura.com/fathers/cyril-alexandria-commentarius-lucam/
+   basis: 'Expounds Luke 8:4–15: Expounds the prophetic purpose of parables and interprets the Parable of the Sower across
+-    the road, rock, thorns, and fruitful good soil. PG 72 col. 623 (sections 8.4–8.9). https://sophiascriptura.com/fathers/cyril-alexandria-commentarius-lucam/8-4/#p-8-4'
++    the road, rock, thorns, and fruitful good soil. PG 72 col. 623 (sections 8.4–8.9). https://sophiascriptura.com/fathers/cyril-alexandria-commentarius-lucam/8-4/#p-8-4
++    Cyril recognizes Christ in the king and the hidden speech of Isaias 32:1–2. His Greek has a man hiding his
++    words where the Vulgate has a man sheltered from the wind. The speaker of Psalm 77:2 fulfills his promise by
++    teaching in parables. Cyril takes the thorns of Jeremias 4:3 as cares to be removed and the desirable land of
++    Malachias 3:12 as the receptive soul. He explicitly turns from Luke’s hundredfold to Matthew’s three yields
++    (13:8, explained at 13:23). Three kinds of fruit answer three kinds of loss. He reads the diversity of gifts in
++    1 Corinthians 7:7 as a difference of measure among the saints.'
+   english_versions:
+   - passage_id: passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-claude.luke-08-04-15
+     coverage: whole
+@@ -50748,6 +50790,42 @@ fragments:
+     first_verse: 4
+     last_chapter: 8
+     last_verse: 15
++  additional_extents:
++  - token: Is
++    first_chapter: 32
++    first_verse: 1
++    last_chapter: 32
++    last_verse: 2
++  - token: Ps
++    first_chapter: 77
++    first_verse: 2
++    last_chapter: 77
++    last_verse: 2
++  - token: Jer
++    first_chapter: 4
++    first_verse: 3
++    last_chapter: 4
++    last_verse: 3
++  - token: Mal
++    first_chapter: 3
++    first_verse: 12
++    last_chapter: 3
++    last_verse: 12
++  - token: Matt
++    first_chapter: 13
++    first_verse: 8
++    last_chapter: 13
++    last_verse: 8
++  - token: Matt
++    first_chapter: 13
++    first_verse: 23
++    last_chapter: 13
++    last_verse: 23
++  - token: 1Cor
++    first_chapter: 7
++    first_verse: 7
++    last_chapter: 7
++    last_verse: 7
+   text_date: 430
+   text_date_basis: Cyril of Alexandria delivered his homiletic Commentary on Luke (CPG 5207) during his Alexandrian episcopate
+     (412–444; Sophia Scriptura dates 'ca. 412–444'), after the outbreak of the Nestorian controversy in 428 as attested internally
+@@ -50755,7 +50833,13 @@ fragments:
+     Christ into two sons (Luke 20.40, PG 72:891), placing composition ca. 430–444. Carried on fragments without altering the
+     pinned work.cyril-of-alexandria.commentary-on-luke record. https://sophiascriptura.com/fathers/cyril-alexandria-commentarius-lucam/
+   basis: 'Expounds Luke 8:4–15: Expounds the prophetic purpose of parables and interprets the Parable of the Sower across
+-    the road, rock, thorns, and fruitful good soil. PG 72 col. 623 (sections 8.4–8.9). https://sophiascriptura.com/fathers/cyril-alexandria-commentarius-lucam/8-4/#p-8-4'
++    the road, rock, thorns, and fruitful good soil. PG 72 col. 623 (sections 8.4–8.9). https://sophiascriptura.com/fathers/cyril-alexandria-commentarius-lucam/8-4/#p-8-4
++    Cyril recognizes Christ in the king and the hidden speech of Isaias 32:1–2. His Greek has a man hiding his
++    words where the Vulgate has a man sheltered from the wind. The speaker of Psalm 77:2 fulfills his promise by
++    teaching in parables. Cyril takes the thorns of Jeremias 4:3 as cares to be removed and the desirable land of
++    Malachias 3:12 as the receptive soul. He explicitly turns from Luke’s hundredfold to Matthew’s three yields
++    (13:8, explained at 13:23). Three kinds of fruit answer three kinds of loss. He reads the diversity of gifts in
++    1 Corinthians 7:7 as a difference of measure among the saints.'
+ - passage_id: passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-08-19-21
+   work_id: work.cyril-of-alexandria.commentary-on-luke
+   work_alias:
+@@ -50813,6 +50897,37 @@ fragments:
+     first_verse: 22
+     last_chapter: 8
+     last_verse: 33
++  additional_extents:
++  - token: Mark
++    first_chapter: 4
++    first_verse: 38
++    last_chapter: 4
++    last_verse: 39
++  - token: Matt
++    first_chapter: 8
++    first_verse: 25
++    last_chapter: 8
++    last_verse: 26
++  - token: Ps
++    first_chapter: 88
++    first_verse: 10
++    last_chapter: 88
++    last_verse: 10
++  - token: Luke
++    first_chapter: 17
++    first_verse: 5
++    last_chapter: 17
++    last_verse: 5
++  - token: Ps
++    first_chapter: 43
++    first_verse: 23
++    last_chapter: 43
++    last_verse: 23
++  - token: Ps
++    first_chapter: 96
++    first_verse: 5
++    last_chapter: 96
++    last_verse: 5
+   text_date: 430
+   text_date_basis: Cyril of Alexandria delivered his homiletic Commentary on Luke (CPG 5207) during his Alexandrian episcopate
+     (412–444; Sophia Scriptura dates 'ca. 412–444'), after the outbreak of the Nestorian controversy in 428 as attested internally
+@@ -50820,7 +50935,13 @@ fragments:
+     Christ into two sons (Luke 20.40, PG 72:891), placing composition ca. 430–444. Carried on fragments without altering the
+     pinned work.cyril-of-alexandria.commentary-on-luke record. https://sophiascriptura.com/fathers/cyril-alexandria-commentarius-lucam/
+   basis: 'Expounds Luke 8:22–33: Expounds Christ sleeping and calming the stormy sea (figuring the Church''s trials) and the
+-    deliverance of the Gergesene demoniac and herd of swine. PG 72 col. 627 (sections 8.22–8.31). https://sophiascriptura.com/fathers/cyril-alexandria-commentarius-lucam/8-4/#p-8-22'
++    deliverance of the Gergesene demoniac and herd of swine. PG 72 col. 627 (sections 8.22–8.31). https://sophiascriptura.com/fathers/cyril-alexandria-commentarius-lucam/8-4/#p-8-22
++    Cyril explains the cushion in Mark 4:38 and Christ’s command in 4:39. In Matthew 8:25–26 the cry for rescue
++    shows faith and the expectation of death betrays how little they have. He compares the rebuke with Luke’s
++    question about faith and explains why the apostles asked for greater faith in Luke 17:5. The Lord who calms
++    the waves in Psalm 88:10 stills both sea and soul. The Church in danger makes the appeal of Psalm 43:23.
++    In the encounter with the demons Cyril identifies the mountains melting like wax in Psalm 96:5 with the
++    proud powers that give way before Christ.'
+   english_versions:
+   - passage_id: passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-claude.luke-08-22-33
+     coverage: whole
+@@ -50838,6 +50959,37 @@ fragments:
+     first_verse: 22
+     last_chapter: 8
+     last_verse: 33
++  additional_extents:
++  - token: Mark
++    first_chapter: 4
++    first_verse: 38
++    last_chapter: 4
++    last_verse: 39
++  - token: Matt
++    first_chapter: 8
++    first_verse: 25
++    last_chapter: 8
++    last_verse: 26
++  - token: Ps
++    first_chapter: 88
++    first_verse: 10
++    last_chapter: 88
++    last_verse: 10
++  - token: Luke
++    first_chapter: 17
++    first_verse: 5
++    last_chapter: 17
++    last_verse: 5
++  - token: Ps
++    first_chapter: 43
++    first_verse: 23
++    last_chapter: 43
++    last_verse: 23
++  - token: Ps
++    first_chapter: 96
++    first_verse: 5
++    last_chapter: 96
++    last_verse: 5
+   text_date: 430
+   text_date_basis: Cyril of Alexandria delivered his homiletic Commentary on Luke (CPG 5207) during his Alexandrian episcopate
+     (412–444; Sophia Scriptura dates 'ca. 412–444'), after the outbreak of the Nestorian controversy in 428 as attested internally
+@@ -50845,7 +50997,13 @@ fragments:
+     Christ into two sons (Luke 20.40, PG 72:891), placing composition ca. 430–444. Carried on fragments without altering the
+     pinned work.cyril-of-alexandria.commentary-on-luke record. https://sophiascriptura.com/fathers/cyril-alexandria-commentarius-lucam/
+   basis: 'Expounds Luke 8:22–33: Expounds Christ sleeping and calming the stormy sea (figuring the Church''s trials) and the
+-    deliverance of the Gergesene demoniac and herd of swine. PG 72 col. 627 (sections 8.22–8.31). https://sophiascriptura.com/fathers/cyril-alexandria-commentarius-lucam/8-4/#p-8-22'
++    deliverance of the Gergesene demoniac and herd of swine. PG 72 col. 627 (sections 8.22–8.31). https://sophiascriptura.com/fathers/cyril-alexandria-commentarius-lucam/8-4/#p-8-22
++    Cyril explains the cushion in Mark 4:38 and Christ’s command in 4:39. In Matthew 8:25–26 the cry for rescue
++    shows faith and the expectation of death betrays how little they have. He compares the rebuke with Luke’s
++    question about faith and explains why the apostles asked for greater faith in Luke 17:5. The Lord who calms
++    the waves in Psalm 88:10 stills both sea and soul. The Church in danger makes the appeal of Psalm 43:23.
++    In the encounter with the demons Cyril identifies the mountains melting like wax in Psalm 96:5 with the
++    proud powers that give way before Christ.'
+ - passage_id: passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-08-43-56
+   work_id: work.cyril-of-alexandria.commentary-on-luke
+   work_alias:
+diff --git a/src/sources/commentary/fragment-loci/Mal.yaml b/src/sources/commentary/fragment-loci/Mal.yaml
+index 3af9f6f4bb..042c8a326d 100644
+--- a/src/sources/commentary/fragment-loci/Mal.yaml
++++ b/src/sources/commentary/fragment-loci/Mal.yaml
+@@ -1897,6 +1897,11 @@ fragments:
+     first_verse: 23
+     last_chapter: 1
+     last_verse: 23
++  - token: Matt
++    first_chapter: 11
++    first_verse: 10
++    last_chapter: 11
++    last_verse: 10
+   - token: Matt
+     first_chapter: 11
+     first_verse: 14
+@@ -1919,6 +1924,9 @@ fragments:
+     Jerome identifies the words that Mark takes from Malachi and Isaiah to introduce the Baptist. He compares the wording
+     of the command to prepare the way in Mark and Luke with the wording in John. He reads Christ’s identification of the
+     Baptist with Elias alongside Malachi’s final promise, explaining it by the spirit and power of Elias in Luke.
++    Jerome first compares the Lord’s application of the prophecy to John with the Septuagint wording. The address
++    Matthew 11:10 follows the explicit reference in Sabbatismus, Spanish line 83. The Latin at line 16 of the
++    Sophia Scriptura text names no evangelist here and also allows Luke 7:27.
+   english_versions:
+   - passage_id: passage.jerome.commentarii-in-malachiam.2026-sophia-scriptura-claude.3-1
+     coverage: whole
+@@ -1957,6 +1965,11 @@ fragments:
+     first_verse: 23
+     last_chapter: 1
+     last_verse: 23
++  - token: Matt
++    first_chapter: 11
++    first_verse: 10
++    last_chapter: 11
++    last_verse: 10
+   - token: Matt
+     first_chapter: 11
+     first_verse: 14
+@@ -1979,6 +1992,9 @@ fragments:
+     Jerome identifies the words that Mark takes from Malachi and Isaiah to introduce the Baptist. He compares the wording
+     of the command to prepare the way in Mark and Luke with the wording in John. He reads Christ’s identification of the
+     Baptist with Elias alongside Malachi’s final promise, explaining it by the spirit and power of Elias in Luke.
++    Jerome first compares the Lord’s application of the prophecy to John with the Septuagint wording. The address
++    Matthew 11:10 follows the explicit reference in Sabbatismus, Spanish line 83. The Latin at line 16 of the
++    Sophia Scriptura text names no evangelist here and also allows Luke 7:27.
+ - passage_id: passage.jerome.commentarii-in-malachiam.2026-sophia-scriptura-pl25-latin.3-2
+   work_id: work.jerome.commentarii-in-malachiam
+   work_alias:
+@@ -6463,6 +6479,11 @@ fragments:
+     first_verse: 23
+     last_chapter: 1
+     last_verse: 23
++  - token: Matt
++    first_chapter: 11
++    first_verse: 10
++    last_chapter: 11
++    last_verse: 10
+   - token: Matt
+     first_chapter: 11
+     first_verse: 14
+@@ -6487,6 +6508,9 @@ fragments:
+     and Isaiah to introduce the Baptist. He compares the wording of the command to prepare the way in Mark and Luke with
+     the wording in John. He reads Christ’s identification of the Baptist with Elias alongside Malachi’s final promise,
+     explaining it by the spirit and power of Elias in Luke.
++    Jerome first compares the Lord’s application of the prophecy to John with the Septuagint wording. The address
++    Matthew 11:10 follows the explicit reference in Sabbatismus, Spanish line 83. The Latin at line 16 of the
++    Sophia Scriptura text names no evangelist here and also allows Luke 7:27.
+   english_versions:
+   - passage_id: passage.jerome.commentarii-in-malachiam.2026-sophia-scriptura-claude.3-1
+     coverage: whole
+diff --git a/src/sources/commentary/fragment-loci/Matt.yaml b/src/sources/commentary/fragment-loci/Matt.yaml
+index 263d3ed388..e67e3b89a7 100644
+--- a/src/sources/commentary/fragment-loci/Matt.yaml
++++ b/src/sources/commentary/fragment-loci/Matt.yaml
+@@ -86432,9 +86432,65 @@ fragments:
+     first_verse: 1
+     last_chapter: 2
+     last_verse: 12
++  additional_extents:
++  - token: Luke
++    first_chapter: 2
++    first_verse: 8
++    last_chapter: 2
++    last_verse: 11
++  - token: 1Cor
++    first_chapter: 14
++    first_verse: 22
++    last_chapter: 14
++    last_verse: 22
++  - token: Matt
++    first_chapter: 27
++    first_verse: 51
++    last_chapter: 27
++    last_verse: 52
++  - token: Gen
++    first_chapter: 27
++    first_verse: 1
++    last_chapter: 27
++    last_verse: 1
++  - token: Gen
++    first_chapter: 27
++    first_verse: 28
++    last_chapter: 27
++    last_verse: 29
++  - token: Gen
++    first_chapter: 25
++    first_verse: 25
++    last_chapter: 25
++    last_verse: 25
++  - token: Cant
++    first_chapter: 5
++    first_verse: 5
++    last_chapter: 5
++    last_verse: 5
++  - token: Joel
++    first_chapter: 1
++    first_verse: 17
++    last_chapter: 1
++    last_verse: 17
++  - token: Gen
++    first_chapter: 3
++    first_verse: 6
++    last_chapter: 3
++    last_verse: 6
+   basis: Sabbatismus, OEBPS/ch016.xhtml, pairs 3–9. The Epiphany homily at Saint Peter’s explains the star,
+     Herod’s alarm, the witness to Bethlehem, the gifts and the return by another road. The heading names
+-    Matthew 2:1–12 and the exposition follows the reading in pair 2.
++    Matthew 2:1–12 and the exposition follows the reading in pair 2. In §1 Gregory compares the angel’s words
++    to the shepherds with the silent star and applies Paul’s distinction between prophecy and signs to their
++    respective hearers. In §2 the earthquake, splitting rocks and rising dead bear witness to Christ at his
++    death. Gregory contrasts the rocks with hearts that refuse to break in repentance. Isaac’s inability to
++    see the son whose future he foretells in the blessing figures the scholars who can name Bethlehem.
++    In §4 Jacob’s grasp of his brother’s heel shows how nearly simultaneous their births were, against
++    the claim that the stars govern their lives. In §6 Gregory reads the bride’s hands dripping myrrh as
++    the Church’s members laboring to the death and Joel’s decaying animals as the lives of those enslaved
++    to lust. In §7 the return of the Magi by another road reverses the seeing and eating by which our
++    first parents left paradise. The last comparison and the signs at Christ’s death are identified
++    through their details.
+   composition_date_unestablished: The work description places the collection around 590–592. The Latin and Spanish
+     headings give the feast and basilica without an individual year for Homily X.
+ - passage_id: passage.john-chrysostom.homiliae-in-matthaeum.1888-prevost-riddle-npnf1-10-ccel.64.vineyard
+@@ -87736,3 +87792,41 @@ fragments:
+     The sermon brings their wording together and gives no literal transcript of Luke.
+   composition_date_unestablished: The heading of Sermon III in NPNF I.6 and its opening on the commemoration of a holy virgin
+     name no year of preaching.
++- passage_id: passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-41-2-reply-2
++  work_id: work.thomas-aquinas.summa-theologiae
++  no_harvest_alias: No Summa theologiae or Summa theologica appears among the harvest aliases for Thomas Aquinas.
++  numbering: vulgate
++  extent:
++    token: Matt
++    first_chapter: 4
++    first_verse: 1
++    last_chapter: 4
++    last_verse: 1
++  basis: In his second reply Aquinas distinguishes seeking the occasion of sin from undertaking a good work
++    despite the devil’s envy. He reads the Spirit’s leading of Christ into the desert as an example for the
++    children of God. In the commentary he quotes, the devil finds a desert where he finds no injustice. Every
++    good work is a desert to the flesh and the world because it runs counter to their will. The warning to
++    Lot in Genesis 19:17 illustrates the danger one should avoid.
++  composition_date_unestablished: Neither this reply nor the work record gives a year for its composition.
++  english_versions:
++  - passage_id: passage.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.iii-41-2-reply-2
++    coverage: whole
++    basis: The Dominican version gives both occasions of temptation and the final comparison of the Spirit’s
++      help with the devil’s assault. Its editors identify the words attributed to Chrysostom in the Latin
++      as coming from the Opus imperfectum in Matthaeum and note the alternative reading magis.
++- passage_id: passage.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.iii-41-2-reply-2
++  work_id: work.thomas-aquinas.summa-theologiae
++  no_harvest_alias: No Summa theologiae or Summa theologica appears among the harvest aliases for Thomas Aquinas.
++  numbering: vulgate
++  extent:
++    token: Matt
++    first_chapter: 4
++    first_verse: 1
++    last_chapter: 4
++    last_verse: 1
++  basis: In his second reply Aquinas distinguishes seeking the occasion of sin from undertaking a good work
++    despite the devil’s envy. He reads the Spirit’s leading of Christ into the desert as an example for the
++    children of God. In the commentary he quotes, the devil finds a desert where he finds no injustice. Every
++    good work is a desert to the flesh and the world because it runs counter to their will. The warning to
++    Lot in Genesis 19:17 illustrates the danger one should avoid.
++  composition_date_unestablished: Neither this reply nor the work record gives a year for its composition.
+diff --git a/src/sources/commentary/fragment-loci/Ps.yaml b/src/sources/commentary/fragment-loci/Ps.yaml
+index abf668294d..ea95d1ab74 100644
+--- a/src/sources/commentary/fragment-loci/Ps.yaml
++++ b/src/sources/commentary/fragment-loci/Ps.yaml
+@@ -107587,10 +107587,23 @@ fragments:
+     first_verse: 3
+     last_chapter: 1
+     last_verse: 3
++  - token: Dan
++    first_chapter: 3
++    first_verse: 93
++    last_chapter: 3
++    last_verse: 96
++  - token: 2Mach
++    first_chapter: 7
++    first_verse: 1
++    last_chapter: 7
++    last_verse: 41
+   basis: NPNF I.8, Psalm XCI, §§18–20. God answers the Church in trouble. Augustine distinguishes bodily and spiritual
+     rescue and reads length of days as eternal life and salvation as the sight of Christ. Section 18 applies the high
+     refuge and secure dwelling to the Head in heaven. In §19 waking Christ in the boat means rousing faith. In §20 the
+     fragrance after which the singers run comes from heaven and draws them there.
++    In §19 Augustine sets the rescue of the three young men from the furnace beside the deaths of the Machabees.
++    The first deliverance confounds unbelievers who see the men emerge unharmed. The second gives believers an
++    example to follow. The Vulgate ranges end with the king’s decree and the mother’s death respectively.
+   composition_date_unestablished: Coxe’s introduction to the condensed Oxford translation and the heading of Psalm XCI give
+     no year for this exposition.
+ - passage_id: passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.qui-habitat-4-shoulders
+diff --git a/src/sources/inventories/catena-whole-work-reviews-v1.toml b/src/sources/inventories/catena-whole-work-reviews-v1.toml
+index 62725f6f4d..8ceb0194a9 100644
+--- a/src/sources/inventories/catena-whole-work-reviews-v1.toml
++++ b/src/sources/inventories/catena-whole-work-reviews-v1.toml
+@@ -1368,7 +1368,7 @@ basis = "Physically bound the thirty native homilies to the standing CCEL contai
+ unit_basis = "The 30 native numbered homilies. The first homily contains its own introductory discussion."
+ units = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30"]
+ reviewed = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30"]
+-review_sha256 = "8e9645037a537c5f96e9e83cea1f145aa7b4025e2eb137e1965613652100f51a"
++review_sha256 = "31ad7ab330f5ae480f843351c6c00f347b6d1ecde0ec0aeb7d5db8eac109a277"
+ [expressions.bindings]
+ "1" = ["passage.john-chrysostom.homilies-on-second-corinthians.ashworth-chambers-npnf1-12-ccel.homily-01"]
+ "2" = ["passage.john-chrysostom.homilies-on-second-corinthians.ashworth-chambers-npnf1-12-ccel.homily-02"]
+@@ -1412,7 +1412,7 @@ basis = "Extract only the publisher’s English t field, sort numerically by hom
+ unit_basis = "The 30 native numbered homilies. The first homily contains its own introductory discussion."
+ units = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30"]
+ reviewed = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30"]
+-review_sha256 = "1e7c2ec2936464c0f7527a82613f1a9617f5aee1e5c1a91a1c7c8ea055a9daea"
++review_sha256 = "59676872e82e9f2c20015bf79c6824e7b4ec034704b4cc0a36e837e0522440a4"
+ [expressions.bindings]
+ "1" = ["passage.john-chrysostom.homilies-on-second-corinthians.sophia-scriptura-claude-opus-5-5.homily-01"]
+ "2" = ["passage.john-chrysostom.homilies-on-second-corinthians.sophia-scriptura-claude-opus-5-5.homily-02"]
+@@ -1456,7 +1456,7 @@ basis = "Transcribe the historical PG LXI Greek (1862). Order the publicly relea
+ unit_basis = "The 30 native numbered homilies. The first homily contains its own introductory discussion."
+ units = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30"]
+ reviewed = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30"]
+-review_sha256 = "d41f98faa2ba87b9e7cae3bc351989d876f1f7a04a7a5de8e9b053d4787768d7"
++review_sha256 = "b77b4614a59ed72e09cc297cfd2ce8f0cbd27d5563a8a8cebd15e997319b7ea3"
+ [expressions.bindings]
+ "1" = ["passage.john-chrysostom.homilies-on-second-corinthians.migne-pg61-paris-1862.homily-01"]
+ "2" = ["passage.john-chrysostom.homilies-on-second-corinthians.migne-pg61-paris-1862.homily-02"]
+@@ -9193,7 +9193,7 @@ basis = "Complete published Latin expression of Commentariorum in Malachiam prop
+ unit_basis = "25 digital section identifiers in canonical work order (0–4.5) from Sophia Scriptura's edition of Migne PL 25:1617a–1654c. All 25 units were inspected individually in both Latin and English against the canonical Clementine Vulgate / Douay-Rheims verse text."
+ units = ["0", "1.1", "1.2", "1.6", "1.7", "1.8", "1.9", "1.10", "2.1", "2.3", "2.5", "2.8", "2.10", "2.13", "2.17", "3.1", "3.2", "3.6", "3.7", "3.13", "3.16", "3.17", "4.1", "4.4", "4.5"]
+ reviewed = ["0", "1.1", "1.2", "1.6", "1.7", "1.8", "1.9", "1.10", "2.1", "2.3", "2.5", "2.8", "2.10", "2.13", "2.17", "3.1", "3.2", "3.6", "3.7", "3.13", "3.16", "3.17", "4.1", "4.4", "4.5"]
+-review_sha256 = "00f3e5351643e5bae8c953e9cd53ec530a3a3d8fff1430dea7a0f988ca829692"
++review_sha256 = "b1d57858b42b436086cef4c502c65f4e748bc561f5274a0e1d7e487b8ead5b1c"
+ 
+ [[expressions]]
+ work_id = "work.jerome.commentarii-in-malachiam"
+@@ -9206,7 +9206,7 @@ basis = "Complete CC0 1.0 Claude (Anthropic) English translation of Commentarior
+ unit_basis = "25 digital section identifiers in canonical work order (0–4.5) from Sophia Scriptura's edition of Migne PL 25:1617a–1654c. All 25 units were inspected individually in both Latin and English against the canonical Clementine Vulgate / Douay-Rheims verse text."
+ units = ["0", "1.1", "1.2", "1.6", "1.7", "1.8", "1.9", "1.10", "2.1", "2.3", "2.5", "2.8", "2.10", "2.13", "2.17", "3.1", "3.2", "3.6", "3.7", "3.13", "3.16", "3.17", "4.1", "4.4", "4.5"]
+ reviewed = ["0", "1.1", "1.2", "1.6", "1.7", "1.8", "1.9", "1.10", "2.1", "2.3", "2.5", "2.8", "2.10", "2.13", "2.17", "3.1", "3.2", "3.6", "3.7", "3.13", "3.16", "3.17", "4.1", "4.4", "4.5"]
+-review_sha256 = "87119e684b6993859a9b744187a3ae996ccf5c5018a39928728dc5937d80b025"
++review_sha256 = "5cdf16913a259cd4f9b060948d1e05cf22f5ebb671f547fd10a6719adc0ad068"
+ 
+ [[expressions]]
+ work_id = "work.cornelius-a-lapide.commentarius-in-librum-ruth"
+@@ -60128,7 +60128,7 @@ basis = "Complete published Greek expression of Commentarius in Lucam (Greek cat
+ unit_basis = "134 cohesive pericope units partitioning all 301 Sophia Scriptura sections (1.2–24.45, J.-P. Migne, Patrologia Graeca 72 (Paris, 1857–1866)) in exact reading order: 134 exegetical passages mapped onto canonical Clementine Vulgate Luke coordinates."
+ units = ["1.2", "1.37", "1.42-1.53", "1.54", "1.72-1.79.2", "2.1-2.5", "2.7.1-2.7.3", "2.10", "2.28-2.34.2", "2.40.1-2.40.2", "2.48-2.49.2", "3.4-3.6", "3.7-3.9", "3.10", "3.17-3.22", "4.1.1-4.2", "4.3-4.10", "4.14-4.18", "4.19-4.24", "4.28", "4.31-4.35", "4.38", "5.2.1-5.8", "5.12-5.14", "5.17-5.24", "5.27-5.34", "5.36", "6.2-6.3", "6.6-6.11", "6.12", "6.13-6.17", "6.20-6.24", "6.27-6.29", "6.31-6.38", "6.39-6.45", "6.46", "7.9.1-7.9.2", "7.11-7.16", "7.17-7.22", "7.25-7.28", "7.32-7.33", "7.36", "8.4-8.9", "8.21", "8.22-8.31", "8.45-8.55", "9.1-9.4", "9.12", "9.18-9.21", "9.26-9.35", "9.41-9.42", "9.44-9.45", "9.46-9.58", "10.1", "10.17", "10.21-10.22", "10.23", "10.25-10.34", "10.38", "11.1-11.2.2", "11.3-11.4", "11.5-11.11", "11.14-11.20", "11.21-11.24", "11.29-11.33", "11.37-11.43", "11.45-11.51", "12.1.1-12.4", "12.8-12.11", "12.15-12.20", "12.22-12.33", "12.34-12.38", "12.41", "12.49-12.54", "13.1.1-13.7", "13.11-13.17", "13.19-13.21", "13.23-13.25", "13.29", "13.31-13.32", "14.3.1-14.3.2", "14.7-14.15", "14.16-14.23", "14.26-14.28", "15.1.1-15.1.2", "15.8-15.16", "16.1.1-16.10", "16.13.1-16.15", "16.16-16.17", "16.19", "17.1.1-17.4", "17.5-17.7", "17.12-17.13", "17.20-17.24", "17.31-17.34", "18.1-18.8", "18.10-18.15", "18.18-18.20", "18.28-18.29", "18.31-18.34", "18.38", "19.2-19.9", "19.11-19.15", "19.35-19.39", "19.41-19.42", "19.44", "20.2", "20.17-20.19", "20.20-20.21", "20.27-20.37", "20.40-20.46", "21.1-21.5", "21.12", "21.25-21.27", "21.29", "22.1.1-22.8", "22.19-22.21", "22.24-22.32", "22.34-22.38", "22.39-22.40", "22.47-22.51", "22.57-22.63", "22.66", "23.1.1-23.1.2", "23.18", "23.24-23.27", "23.33", "23.35.1-23.35.2", "23.44", "24.4.1-24.4.3", "24.9", "24.13-24.33", "24.36", "24.45"]
+ reviewed = ["1.2", "1.37", "1.42-1.53", "1.54", "1.72-1.79.2", "2.1-2.5", "2.7.1-2.7.3", "2.10", "2.28-2.34.2", "2.40.1-2.40.2", "2.48-2.49.2", "3.4-3.6", "3.7-3.9", "3.10", "3.17-3.22", "4.1.1-4.2", "4.3-4.10", "4.14-4.18", "4.19-4.24", "4.28", "4.31-4.35", "4.38", "5.2.1-5.8", "5.12-5.14", "5.17-5.24", "5.27-5.34", "5.36", "6.2-6.3", "6.6-6.11", "6.12", "6.13-6.17", "6.20-6.24", "6.27-6.29", "6.31-6.38", "6.39-6.45", "6.46", "7.9.1-7.9.2", "7.11-7.16", "7.17-7.22", "7.25-7.28", "7.32-7.33", "7.36", "8.4-8.9", "8.21", "8.22-8.31", "8.45-8.55", "9.1-9.4", "9.12", "9.18-9.21", "9.26-9.35", "9.41-9.42", "9.44-9.45", "9.46-9.58", "10.1", "10.17", "10.21-10.22", "10.23", "10.25-10.34", "10.38", "11.1-11.2.2", "11.3-11.4", "11.5-11.11", "11.14-11.20", "11.21-11.24", "11.29-11.33", "11.37-11.43", "11.45-11.51", "12.1.1-12.4", "12.8-12.11", "12.15-12.20", "12.22-12.33", "12.34-12.38", "12.41", "12.49-12.54", "13.1.1-13.7", "13.11-13.17", "13.19-13.21", "13.23-13.25", "13.29", "13.31-13.32", "14.3.1-14.3.2", "14.7-14.15", "14.16-14.23", "14.26-14.28", "15.1.1-15.1.2", "15.8-15.16", "16.1.1-16.10", "16.13.1-16.15", "16.16-16.17", "16.19", "17.1.1-17.4", "17.5-17.7", "17.12-17.13", "17.20-17.24", "17.31-17.34", "18.1-18.8", "18.10-18.15", "18.18-18.20", "18.28-18.29", "18.31-18.34", "18.38", "19.2-19.9", "19.11-19.15", "19.35-19.39", "19.41-19.42", "19.44", "20.2", "20.17-20.19", "20.20-20.21", "20.27-20.37", "20.40-20.46", "21.1-21.5", "21.12", "21.25-21.27", "21.29", "22.1.1-22.8", "22.19-22.21", "22.24-22.32", "22.34-22.38", "22.39-22.40", "22.47-22.51", "22.57-22.63", "22.66", "23.1.1-23.1.2", "23.18", "23.24-23.27", "23.33", "23.35.1-23.35.2", "23.44", "24.4.1-24.4.3", "24.9", "24.13-24.33", "24.36", "24.45"]
+-review_sha256 = "e939cb149746b03e107b610ee0420e096eb9f1072acb4b0b05512b5ad142077a"
++review_sha256 = "7601cd01ec6165220930229b36508d195b21ad96160ab67f0b060c5756789a40"
+ [expressions.bindings]
+ "1.2" = ["passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-01-02"]
+ "1.37" = ["passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-01-37"]
+@@ -60276,7 +60276,7 @@ basis = "Complete CC0 1.0 English translation by Claude (Anthropic), published b
+ unit_basis = "134 cohesive pericope units partitioning all 301 Sophia Scriptura sections (1.2–24.45, J.-P. Migne, Patrologia Graeca 72 (Paris, 1857–1866)) in exact reading order: 134 exegetical passages mapped onto canonical Clementine Vulgate Luke coordinates."
+ units = ["1.2", "1.37", "1.42-1.53", "1.54", "1.72-1.79.2", "2.1-2.5", "2.7.1-2.7.3", "2.10", "2.28-2.34.2", "2.40.1-2.40.2", "2.48-2.49.2", "3.4-3.6", "3.7-3.9", "3.10", "3.17-3.22", "4.1.1-4.2", "4.3-4.10", "4.14-4.18", "4.19-4.24", "4.28", "4.31-4.35", "4.38", "5.2.1-5.8", "5.12-5.14", "5.17-5.24", "5.27-5.34", "5.36", "6.2-6.3", "6.6-6.11", "6.12", "6.13-6.17", "6.20-6.24", "6.27-6.29", "6.31-6.38", "6.39-6.45", "6.46", "7.9.1-7.9.2", "7.11-7.16", "7.17-7.22", "7.25-7.28", "7.32-7.33", "7.36", "8.4-8.9", "8.21", "8.22-8.31", "8.45-8.55", "9.1-9.4", "9.12", "9.18-9.21", "9.26-9.35", "9.41-9.42", "9.44-9.45", "9.46-9.58", "10.1", "10.17", "10.21-10.22", "10.23", "10.25-10.34", "10.38", "11.1-11.2.2", "11.3-11.4", "11.5-11.11", "11.14-11.20", "11.21-11.24", "11.29-11.33", "11.37-11.43", "11.45-11.51", "12.1.1-12.4", "12.8-12.11", "12.15-12.20", "12.22-12.33", "12.34-12.38", "12.41", "12.49-12.54", "13.1.1-13.7", "13.11-13.17", "13.19-13.21", "13.23-13.25", "13.29", "13.31-13.32", "14.3.1-14.3.2", "14.7-14.15", "14.16-14.23", "14.26-14.28", "15.1.1-15.1.2", "15.8-15.16", "16.1.1-16.10", "16.13.1-16.15", "16.16-16.17", "16.19", "17.1.1-17.4", "17.5-17.7", "17.12-17.13", "17.20-17.24", "17.31-17.34", "18.1-18.8", "18.10-18.15", "18.18-18.20", "18.28-18.29", "18.31-18.34", "18.38", "19.2-19.9", "19.11-19.15", "19.35-19.39", "19.41-19.42", "19.44", "20.2", "20.17-20.19", "20.20-20.21", "20.27-20.37", "20.40-20.46", "21.1-21.5", "21.12", "21.25-21.27", "21.29", "22.1.1-22.8", "22.19-22.21", "22.24-22.32", "22.34-22.38", "22.39-22.40", "22.47-22.51", "22.57-22.63", "22.66", "23.1.1-23.1.2", "23.18", "23.24-23.27", "23.33", "23.35.1-23.35.2", "23.44", "24.4.1-24.4.3", "24.9", "24.13-24.33", "24.36", "24.45"]
+ reviewed = ["1.2", "1.37", "1.42-1.53", "1.54", "1.72-1.79.2", "2.1-2.5", "2.7.1-2.7.3", "2.10", "2.28-2.34.2", "2.40.1-2.40.2", "2.48-2.49.2", "3.4-3.6", "3.7-3.9", "3.10", "3.17-3.22", "4.1.1-4.2", "4.3-4.10", "4.14-4.18", "4.19-4.24", "4.28", "4.31-4.35", "4.38", "5.2.1-5.8", "5.12-5.14", "5.17-5.24", "5.27-5.34", "5.36", "6.2-6.3", "6.6-6.11", "6.12", "6.13-6.17", "6.20-6.24", "6.27-6.29", "6.31-6.38", "6.39-6.45", "6.46", "7.9.1-7.9.2", "7.11-7.16", "7.17-7.22", "7.25-7.28", "7.32-7.33", "7.36", "8.4-8.9", "8.21", "8.22-8.31", "8.45-8.55", "9.1-9.4", "9.12", "9.18-9.21", "9.26-9.35", "9.41-9.42", "9.44-9.45", "9.46-9.58", "10.1", "10.17", "10.21-10.22", "10.23", "10.25-10.34", "10.38", "11.1-11.2.2", "11.3-11.4", "11.5-11.11", "11.14-11.20", "11.21-11.24", "11.29-11.33", "11.37-11.43", "11.45-11.51", "12.1.1-12.4", "12.8-12.11", "12.15-12.20", "12.22-12.33", "12.34-12.38", "12.41", "12.49-12.54", "13.1.1-13.7", "13.11-13.17", "13.19-13.21", "13.23-13.25", "13.29", "13.31-13.32", "14.3.1-14.3.2", "14.7-14.15", "14.16-14.23", "14.26-14.28", "15.1.1-15.1.2", "15.8-15.16", "16.1.1-16.10", "16.13.1-16.15", "16.16-16.17", "16.19", "17.1.1-17.4", "17.5-17.7", "17.12-17.13", "17.20-17.24", "17.31-17.34", "18.1-18.8", "18.10-18.15", "18.18-18.20", "18.28-18.29", "18.31-18.34", "18.38", "19.2-19.9", "19.11-19.15", "19.35-19.39", "19.41-19.42", "19.44", "20.2", "20.17-20.19", "20.20-20.21", "20.27-20.37", "20.40-20.46", "21.1-21.5", "21.12", "21.25-21.27", "21.29", "22.1.1-22.8", "22.19-22.21", "22.24-22.32", "22.34-22.38", "22.39-22.40", "22.47-22.51", "22.57-22.63", "22.66", "23.1.1-23.1.2", "23.18", "23.24-23.27", "23.33", "23.35.1-23.35.2", "23.44", "24.4.1-24.4.3", "24.9", "24.13-24.33", "24.36", "24.45"]
+-review_sha256 = "01c44047b1f3f824ca77cc511829f484a122ea0e33f24ced113913442ab5853f"
++review_sha256 = "3d41a5de83c89a9b14ec96f21976caf0162e54c4c35cb5d2687554f9b072fc46"
+ [expressions.bindings]
+ "1.2" = ["passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-claude.luke-01-02"]
+ "1.37" = ["passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-claude.luke-01-37"]
+diff --git a/src/sources/works/thomas-aquinas/summa-theologiae/editions/2006-english-dominicans-gutenberg-tertia/passages/iii-41-2-reply-2.toml b/src/sources/works/thomas-aquinas/summa-theologiae/editions/2006-english-dominicans-gutenberg-tertia/passages/iii-41-2-reply-2.toml
+new file mode 100644
+index 0000000000..f6974b9258
+--- /dev/null
++++ b/src/sources/works/thomas-aquinas/summa-theologiae/editions/2006-english-dominicans-gutenberg-tertia/passages/iii-41-2-reply-2.toml
+@@ -0,0 +1,40 @@
++schema = 2
++record_type = "passage"
++id = "passage.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.iii-41-2-reply-2"
++edition_id = "edition.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006"
++artifact_id = "artifact.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.pg19950-body-4597132e"
++artifact_sha256 = "4597132e2dfd680253f4a52977af25245b61406d2325480f5a7308bc50265efd"
++locus = "III.41.2.reply-2"
++states = ["cataloged", "acquired", "inspected", "verified"]
++context = "Summa theologiae III.41.2.reply-2. Aquinas distinguishes courting danger from facing temptation in the course of a good work. He applies the Spirit’s leading of Christ into the desert in Matthew 4:1 to the children of God."
++physical_line_ranges = [[20655, 20659], [20661, 20680]]
++verified_on = "2026-12-22"
++text = "Reply Obj. 2: The occasions of temptation are twofold. One is on the part of man--for instance, when a man causes himself to be near to sin by not avoiding the occasion of sinning. And such occasions of temptation should be avoided, as it is written of Lot (Gen. 19:17): \"Neither stay thou in all the country about\" Sodom. Another occasion of temptation is on the part of the devil, who always \"envies those who strive for better things,\" as Ambrose says (In Luc. iv, 1). And such occasions of temptation are not to be avoided. Hence Chrysostom says (Hom. v in Matth. [*From the supposititious Opus Imperfectum]): \"Not only Christ was led into the desert by the Spirit, but all God's children that have the Holy Ghost. For it is not enough for them to sit idle; the Holy Ghost urges them to endeavor to do something great: which is for them to be in the desert from the devil's standpoint, for no unrighteousness, in which the devil delights, is there. Again, every good work, compared to the flesh and the world, is the desert; because it is not according to the will of the flesh and of the world.\" Now, there is no danger in giving the devil such an occasion of temptation; since the help of the Holy Ghost, who is the Author of the perfect deed, is more powerful* than the assault of the envious devil. [*All the codices read 'majus.' One of the earliest printed editions has 'magis,' which has much to commend it, since St. Thomas is commenting the text quoted from St. Chrysostom. The translation would run thus: 'since rather is it (the temptation) a help from the Holy Ghost, who,' etc.]."
++notes = "Complete English Dominican reply including the editorial attribution to the Opus imperfectum in Matthaeum and the note on majus and magis. The witness prints these notes inline. The line between the two paragraphs is blank."
++transcription_segments = [
++  { line = 20655, text = "Reply Obj. 2: The occasions of temptation are twofold. One is on the" },
++  { line = 20656, text = "part of man--for instance, when a man causes himself to be near to" },
++  { line = 20657, text = "sin by not avoiding the occasion of sinning. And such occasions of" },
++  { line = 20658, text = "temptation should be avoided, as it is written of Lot (Gen. 19:17):" },
++  { line = 20659, text = "\"Neither stay thou in all the country about\" Sodom." },
++  { line = 20661, text = "Another occasion of temptation is on the part of the devil, who" },
++  { line = 20662, text = "always \"envies those who strive for better things,\" as Ambrose says" },
++  { line = 20663, text = "(In Luc. iv, 1). And such occasions of temptation are not to be" },
++  { line = 20664, text = "avoided. Hence Chrysostom says (Hom. v in Matth. [*From the" },
++  { line = 20665, text = "supposititious Opus Imperfectum]): \"Not only Christ was led into the" },
++  { line = 20666, text = "desert by the Spirit, but all God's children that have the Holy" },
++  { line = 20667, text = "Ghost. For it is not enough for them to sit idle; the Holy Ghost" },
++  { line = 20668, text = "urges them to endeavor to do something great: which is for them to be" },
++  { line = 20669, text = "in the desert from the devil's standpoint, for no unrighteousness, in" },
++  { line = 20670, text = "which the devil delights, is there. Again, every good work, compared" },
++  { line = 20671, text = "to the flesh and the world, is the desert; because it is not" },
++  { line = 20672, text = "according to the will of the flesh and of the world.\" Now, there is" },
++  { line = 20673, text = "no danger in giving the devil such an occasion of temptation; since" },
++  { line = 20674, text = "the help of the Holy Ghost, who is the Author of the perfect deed, is" },
++  { line = 20675, text = "more powerful* than the assault of the envious devil. [*All the" },
++  { line = 20676, text = "codices read 'majus.' One of the earliest printed editions has" },
++  { line = 20677, text = "'magis,' which has much to commend it, since St. Thomas is commenting" },
++  { line = 20678, text = "the text quoted from St. Chrysostom. The translation would run thus:" },
++  { line = 20679, text = "'since rather is it (the temptation) a help from the Holy Ghost," },
++  { line = 20680, text = "who,' etc.]." },
++]
+diff --git a/src/sources/works/thomas-aquinas/summa-theologiae/editions/2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45/passages/iii-41-2-reply-2.toml b/src/sources/works/thomas-aquinas/summa-theologiae/editions/2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45/passages/iii-41-2-reply-2.toml
+new file mode 100644
+index 0000000000..5c907b3cc1
+--- /dev/null
++++ b/src/sources/works/thomas-aquinas/summa-theologiae/editions/2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45/passages/iii-41-2-reply-2.toml
+@@ -0,0 +1,16 @@
++schema = 2
++record_type = "passage"
++id = "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-41-2-reply-2"
++edition_id = "edition.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45"
++artifact_id = "artifact.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.sth4040-text-22082723"
++artifact_sha256 = "22082723b1cc66d891e9d7004ded5b433080d23a0bb4cd235d433ca80bda13dc"
++locus = "III.41.2.reply-2"
++states = ["cataloged", "acquired", "inspected", "verified"]
++context = "Summa theologiae III.41.2.reply-2. Aquinas distinguishes courting danger from facing temptation in the course of a good work. He applies the Spirit’s leading of Christ into the desert in Matthew 4:1 to the children of God."
++physical_line_ranges = [[49, 49]]
++verified_on = "2026-12-22"
++text = "Ad secundum dicendum quod duplex est tentationis occasio. Una quidem ex parte hominis, puta cum aliquis se peccato propinquum facit, occasiones peccandi non evitans. Et talis occasio tentationis est vitanda, sicut dictum est Lot, Gen. XIX, ne steteris in omni regione circa Sodomam. Alia vero tentationis occasio est ex parte Diaboli, qui semper invidet ad meliora tendentibus, ut Ambrosius dicit. Et talis tentationis occasio non est vitanda. Unde dicit Chrysostomus, super Matth., quod non solum Christus ductus est in desertum a spiritu, sed omnes filii Dei habentes spiritum sanctum. Non enim sunt contenti sedere otiosi, sed spiritus sanctus urget eos aliquod magnum apprehendere opus, quod est esse in deserto quantum ad Diabolum, quia non est ibi iniustitia, in qua Diabolus delectatur. Omne etiam bonum opus est desertum quantum ad carnem et mundum, quia non est secundum voluntatem carnis et mundi. Talem autem occasionem tentationis dare Diabolo non est periculosum, quia maius est auxilium spiritus sancti, qui est perfecti operis auctor, quam impugnatio Diaboli invidentis."
++notes = "Corpus Thomisticum, full Latin reply with the bracketed locator omitted. The text attributes the explanation of the desert to Chrysostom. The Dominican translation identifies its source as the Opus imperfectum in Matthaeum. The Leonine printing was not collated."
++transcription_segments = [
++  { line = 49, text = "Ad secundum dicendum quod duplex est tentationis occasio. Una quidem ex parte hominis, puta cum aliquis se peccato propinquum facit, occasiones peccandi non evitans. Et talis occasio tentationis est vitanda, sicut dictum est Lot, Gen. XIX, ne steteris in omni regione circa Sodomam. Alia vero tentationis occasio est ex parte Diaboli, qui semper invidet ad meliora tendentibus, ut Ambrosius dicit. Et talis tentationis occasio non est vitanda. Unde dicit Chrysostomus, super Matth., quod non solum Christus ductus est in desertum a spiritu, sed omnes filii Dei habentes spiritum sanctum. Non enim sunt contenti sedere otiosi, sed spiritus sanctus urget eos aliquod magnum apprehendere opus, quod est esse in deserto quantum ad Diabolum, quia non est ibi iniustitia, in qua Diabolus delectatur. Omne etiam bonum opus est desertum quantum ad carnem et mundum, quia non est secundum voluntatem carnis et mundi. Talem autem occasionem tentationis dare Diabolo non est periculosum, quia maius est auxilium spiritus sancti, qui est perfecti operis auctor, quam impugnatio Diaboli invidentis." },
++]

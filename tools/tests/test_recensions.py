@@ -28,6 +28,7 @@ from __future__ import annotations
 
 import sys
 import textwrap
+import tomllib
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -694,16 +695,18 @@ class TrackedRecensionTest(unittest.TestCase):
              "commons": "partial", "ordinary": "partial",
              "ceremonies": "structural-only"},
         )
-        self.assertIn("nine Commons", coverage["domains"]["commons"]["basis"])
+        self.assertIn("eight Commons", coverage["domains"]["commons"]["basis"])
         self.assertEqual(coverage["domains"]["precedence"]["state"], "partial")
         self.assertEqual(coverage["inheritance"]["source_calendar"], "roman-1962")
         self.assertEqual(coverage["inheritance"]["status"], "partial")
         advisory = document["advisory"].lower()
-        self.assertIn("exactly fourteen separately attested latin", advisory)
+        self.assertIn("separately attested, text by text", advisory)
+        self.assertIn("listed as unresolved", advisory)
+        self.assertIn("each text says how it was checked", advisory)
         self.assertIn("witness-state-only", advisory)
         self.assertIn("no civil-date authority", advisory)
         self.assertIn("not a complete 1920 corpus", advisory)
-        self.assertIn("six holy week departures", advisory)
+        self.assertIn("the rites of holy week stand as printed before", advisory)
         self.assertIn("st joseph the worker", advisory)
         self.assertIn("queenship of the blessed virgin mary", advisory)
         self.assertIn("1962 typical edition", advisory)
@@ -742,10 +745,28 @@ class TrackedRecensionTest(unittest.TestCase):
                         for proper in ("Secret", "Postcommunion"))
         expected.update(latin.LatinKey(f"advent-{n}", "", proper, "", "", 1)
                         for n in (1, 2, 3) for proper in ("Collect", "Secret", "Postcommunion"))
-        self.assertEqual(admitted, expected)
+        self.assertEqual(len(expected), 14)
+        rows, problems = latin.target_overrides(self.root, "roman-pre-1955")
+        self.assertEqual(problems, [])
+        batches = [row for row in rows if "context" in row]
+        attested = {latin.LatinKey(*(row["provenance"][field] for field in (
+            "mass", "form", "proper", "course", "cycle", "occurrence"))) for row in batches}
+        self.assertEqual(len(attested), len(batches))
+        self.assertFalse(expected & attested)
+        expected |= attested
+        # Texts this calendar states for itself stand in its own ledger.
+        ledger = ROOT / "src/sources/inventories/roman-pre-1955-proper-latin-provenance-v1.toml"
+        own = {latin.LatinKey(*(row[field] for field in ("mass", "form", "proper", "course", "cycle", "occurrence")))
+               for row in tomllib.loads(ledger.read_text(encoding="utf-8"))["entries"]
+               if row["publication_status"] == "permitted"}
+        self.assertFalse(own & expected)
+        self.assertEqual(admitted, expected | own)
         self.assertGreater(len(decisions), len(admitted))
         for key, decision in decisions:
             projected = decision.projection(latin.STRUCTURE_SURFACES)
+            if key in own:
+                self.assertFalse(projected["withheld"])
+                continue
             relation = missal_coverage.latin_evidence(projected, inherited=True)
             self.assertEqual(relation["relationship"], "unresolved")
             if key in expected:
@@ -821,17 +842,23 @@ class TrackedRecensionTest(unittest.TestCase):
         self.assertEqual(seasonal[at:at + 3], ["palm-sunday", "blessing-of-palms", "holy-monday"])
         self.assertEqual(seasonal.count("blessing-of-palms"), 1)
 
-    def test_holy_week_departures_separate_partial_rites_from_the_absent_chrism_mass(self):
+    def test_holy_week_departures_separate_whole_and_partial_rites_from_the_absent_chrism_mass(self):
         """Structural departures never manufacture an appointed Proper slot."""
         document = _calendars.load_document(self.root, "roman-pre-1955", effective=False)
         holy_week = {
             "palm-sunday", "blessing-of-palms", "chrism-mass",
             "mass-of-the-lords-supper", "good-friday", "easter-vigil",
         }
+        whole = {"palm-sunday", "blessing-of-palms", "mass-of-the-lords-supper", "good-friday", "easter-vigil"}
         for _, _, mass in _calendars.departures_of(document):
             if mass.get("key") not in holy_week:
                 continue
             absent = mass["key"] == "chrism-mass"
+            if mass["key"] in whole:
+                self.assertNotIn("text_status", mass)
+                self.assertTrue(all(p["verses"] if p["source"] == "scripture" else p["text"].strip()
+                                    for p in mass["propers"]), mass["key"])
+                continue
             if absent:
                 self.assertNotIn("propers", mass)
             else:
@@ -853,20 +880,138 @@ class TrackedRecensionTest(unittest.TestCase):
         edition = "roman-pre-1955"
         masses = _calendars.mass_index(_calendars.load_document(self.root, edition))
         relations = _calendars.preceding_services(masses, edition)
-        self.assertEqual(set(relations), {"palm-sunday"})
+        self.assertEqual(set(relations), {"palm-sunday", "ash-wednesday", "vigil-of-pentecost",
+                                          "purificatione-beatae-mariae-virginis"})
         relation = relations["palm-sunday"]
         self.assertEqual((relation["mass"], relation["form_id"]), ("blessing-of-palms", "main"))
         self.assertIn("275-282", relation["basis"])
         service = masses[relation["mass"]]
-        self.assertEqual([r["verses"][0]["book"] for r in service["propers"]], ["Exodus", "Matthew"])
+        self.assertEqual([r["verses"][0]["book"] for r in service["propers"] if r["source"] == "scripture"],
+                         ["Exodus", "Matthew"])
+        names = [r["name"] for r in service["propers"]]
+        self.assertEqual((names[0], names[-1]), ("Antiphon", "Responsory at the Entry"))
         self.assertFalse(service.get("date"))
         for change in ({"mass": "palm-sunday"}, {"mass": "holy-monday"}, {"form_id": "day"}):
             bad = dict(masses, **{"palm-sunday": dict(masses["palm-sunday"],
                                   preceding_service=relation | change)})
             with self.subTest(change=change), self.assertRaisesRegex(ValueError, "preceding_service"):
                 _calendars.preceding_services(bad, edition)
-        self.assertEqual(_calendars.preceding_services(
-            _calendars.mass_index(_calendars.load_document(self.root, "roman-1962")), "roman-1962"), {})
+
+    def test_each_book_puts_its_own_blessing_of_candles_before_the_mass(self):
+        """Both books hold the rite, in different words; each names its own page of it."""
+        candlemas, rites = "purificatione-beatae-mariae-virginis", {}
+        for edition, page in (("roman-1962", "PDF p. 547"), ("roman-pre-1955", "Bonn PDF 635–638")):
+            masses = _calendars.mass_index(_calendars.load_document(self.root, edition))
+            relation = _calendars.preceding_services(masses, edition)[candlemas]
+            self.assertEqual((relation["mass"], relation["form_id"]), ("blessing-of-candles", "main"))
+            self.assertIn(page, relation["basis"])
+            rites[edition] = {row["name"]: row["text"] for row in masses["blessing-of-candles"]["propers"]}
+        self.assertEqual(set(rites["roman-pre-1955"]) - set(rites["roman-1962"]), {"Antiphon after the Distribution"})
+        self.assertEqual(list(rites["roman-1962"]),
+                         [name for name in rites["roman-pre-1955"] if name != "Antiphon after the Distribution"])
+        self.assertIn("Flectamus genua", rites["roman-pre-1955"]["Prayer after the Distribution"])
+        self.assertNotIn("Flectamus genua", rites["roman-1962"]["Prayer after the Distribution"])
+
+    def test_the_rites_of_the_older_book_stand_before_their_inherited_masses(self):
+        edition = "roman-pre-1955"
+        masses = _calendars.mass_index(_calendars.load_document(self.root, edition))
+        relations = _calendars.preceding_services(masses, edition)
+        for mass, service in {
+            "ash-wednesday": "blessing-of-ashes",
+            "purificatione-beatae-mariae-virginis": "blessing-of-candles",
+            "vigil-of-pentecost": "vigil-of-pentecost-rites",
+        }.items():
+            with self.subTest(mass=mass):
+                self.assertEqual(relations[mass]["mass"], service)
+                self.assertTrue(all(p.get("text") or p.get("verses") or p.get("takes_from")
+                                    for p in masses[service]["propers"]))
+
+    def test_a_native_service_names_the_inherited_mass_it_precedes(self):
+        """The Mass has no row in this calendar, so the relation stands on the service."""
+        edition = "roman-pre-1955"
+        own = {_calendars.RECENSION: {"calendar": edition, "stated": True}}
+        held = {_calendars.RECENSION: {"calendar": "roman-1962", "stated": False}}
+        row = {"mass": "candlemas", "label": "Blessing of Candles", "basis": "Bonn PDF 635"}
+        service = {**own, "key": "candles", "precedes": row, "ordinary_frame": {"applicability": "none", "basis": "x"}}
+        mass = {**held, "key": "candlemas"}
+        self.assertEqual(
+            _calendars.preceding_services({"candles": service, "candlemas": mass}, edition),
+            {"candlemas": {"mass": "candles", "form_id": "main", "label": "Blessing of Candles", "basis": "Bonn PDF 635"}})
+        for name, first, second in (
+            ("a stated Mass", service, {**mass, **own}),
+            ("an inherited service", {**service, **held}, mass),
+            ("a service with an Ordinary", {k: v for k, v in service.items() if k != "ordinary_frame"}, mass),
+            ("a rite without an Ordinary", service, {**mass, "ordinary_frame": {"applicability": "none", "basis": "x"}}),
+            ("another season", service, {**mass, "season": "lent"}),
+            ("an unknown Mass", {**service, "precedes": {**row, "mass": "nowhere"}}, mass),
+            ("a missing basis", {**service, "precedes": {"mass": "candlemas", "label": "Candles"}}, mass),
+        ):
+            with self.subTest(name), self.assertRaisesRegex(ValueError, "precedes"):
+                _calendars.preceding_services({"candles": first, "candlemas": second}, edition)
+
+    def test_the_older_spelling_of_alleluia_ends_the_pentecost_sequence(self):
+        """The older book's own text of the Sequence ends in «Allelúja»."""
+        document = _calendars.load_document(self.root, "roman-pre-1955")
+        masses = _calendars.mass_index(document)
+        sequence = next(proper for proper in masses["pentecost"]["propers"] if proper["name"] == "Sequence")
+        sequence["text"] = "Da perénne gáudium. Amen. Allelúja."
+        self.assertEqual(
+            _calendars.resolve_propers(document, masses["pentecost-ember-saturday"], masses=masses)[1], [])
+
+    def test_the_parts_of_a_long_rite_have_headings(self):
+        headed = {
+            "roman-pre-1955": {"blessing-of-palms": 2, "mass-of-the-lords-supper": 3, "good-friday": 3, "easter-vigil": 6,
+                               "vigil-of-pentecost-rites": 3, "blessing-of-candles": 2, "blessing-of-ashes": 1},
+            "roman-1962": {"good-friday": 4, "easter-vigil": 8, "blessing-of-candles": 3, "ash-wednesday": 3,
+                           "palm-sunday": 5, "mass-of-the-lords-supper": 3},
+        }
+        for calendar, expected in headed.items():
+            masses = _calendars.mass_index(_calendars.load_document(self.root, calendar))
+            found = {key: _calendars.part_titles(mass) for key, mass in masses.items()}
+            self.assertEqual({key: len(rows) for key, rows in found.items() if rows}, expected)
+        self.assertEqual(found["easter-vigil"]["First Prophecy"], {"la": "De lectionibus", "en": "The Lessons"})
+
+        row = {"before": "B", "la": "x", "en": "x", "from": "heading", "at": "x"}
+        mass = {"propers": [{"name": "A"}, {"name": "B"}, {"name": "C"}, {"name": "C"}]}
+        self.assertEqual(_calendars.part_titles({**mass, "part_titles": [row]}), {"B": {"la": "x", "en": "x"}})
+        for name, rows in (
+            ("no rows", []),
+            ("an unknown Proper", [{**row, "before": "D"}]),
+            ("a name that occurs twice", [{**row, "before": "C"}]),
+            ("another order", [row, {**row, "before": "A"}]),
+            ("no page", [{**row, "at": " "}]),
+            ("an unknown origin", [{**row, "from": "editor"}]),
+        ):
+            with self.subTest(name), self.assertRaisesRegex(ValueError, "part_titles"):
+                _calendars.part_titles({**mass, "part_titles": rows})
+
+    def test_a_rite_takes_its_parts_out_of_the_inherited_mass(self):
+        """The 1962 calendar holds the ashes in the Mass; the older book states them as a rite of their own."""
+        taken = [
+            "Antiphon at the Blessing of Ashes", "First Blessing Prayer", "Second Blessing Prayer",
+            "Third Blessing Prayer", "Fourth Blessing Prayer", "First Antiphon at the Imposition of Ashes",
+            "Second Antiphon at the Imposition of Ashes", "Responsory at the Imposition of Ashes",
+            "Formula at the Imposition of Ashes", "Prayer after the Imposition of Ashes",
+        ]
+        older = _calendars.mass_index(_calendars.load_document(self.root, "roman-pre-1955"))
+        later = _calendars.mass_index(_calendars.load_document(self.root, "roman-1962"))
+
+        def names(masses, key):
+            return [proper["name"] for proper in masses[key]["propers"]]
+
+        self.assertEqual(names(later, "ash-wednesday"), taken + names(older, "ash-wednesday"))
+        self.assertEqual(names(older, "blessing-of-ashes"), taken)
+        self.assertNotIn("part_titles", older["ash-wednesday"])
+
+        service = {"key": "ashes", "propers": [{"name": "A"}, {"name": "B"}],
+                   "precedes": {"mass": "day", "label": "x", "basis": "x", "takes": ["A"]}}
+        self.assertEqual(_calendars._taken_by_services({"ashes": service}), {"day": ("ashes", ["A"])})
+        for names_taken in ([], "A", ["A", "A"], ["C"]):
+            with self.subTest(names_taken), self.assertRaisesRegex(ValueError, "takes"):
+                _calendars._taken_by_services(
+                    {"ashes": {**service, "precedes": {**service["precedes"], "takes": names_taken}}})
+        with self.assertRaisesRegex(ValueError, "takes"):
+            _calendars._without_taken({"key": "day", "propers": [{"name": "B"}]}, "ashes", ["A"])
 
     def test_holy_week_departure_stations_are_exact(self):
         document = _calendars.load_document(self.root, "roman-pre-1955", effective=False)
@@ -876,10 +1021,11 @@ class TrackedRecensionTest(unittest.TestCase):
         self.assertEqual(rows["blessing-of-palms"]["act"], maxima)
         self.assertNotIn("act", rows["chrism-mass"])
         self.assertEqual(rows["mass-of-the-lords-supper"]["act"], maxima)
-        self.assertEqual(rows["good-friday"]["act"], "editio-typica-1962")
+        self.assertEqual(rows["good-friday"]["act"], "pro-iudaeis-1959")
+        self.assertIn(maxima, rows["good-friday"]["basis"])
         self.assertEqual(
             [(row["departure"], row.get("act")) for row in rows["good-friday"]["also"]],
-            [("moved", maxima), ("renamed", maxima), ("unrecorded", "editio-typica-1962")],
+            [("moved", maxima), ("renamed", maxima)],
         )
         self.assertEqual(rows["easter-vigil"]["act"], maxima)
 

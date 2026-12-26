@@ -1,0 +1,8 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/web-edition.toml",
+  "disposition": "PASS",
+  "iteration": 0,
+  "notes": "tools/tpt web-edition check --leaf was run and exited 1 on the missing sibling web-edition.toml, before converting anything. As a diagnostic, the converter's own functions were run on this leaf's three outputs alone, and all three converted with their audits; that is not the gate. Owed, not run: tools/browser-products record and check, source and publication inventories, make check-sources, the site and release builds, deployment gates, and the native print proof of all three outputs.",
+  "stage": "install-publication",
+  "summary": "Installed the reviewed study: recorded the web inspection in web-edition.toml, created three alpha release records under the standing authorization, linked the Claude cell of row 05 with one publication marker, and added the reviews and publication facts to the production audit. The five accepted review seals recompute equal and the canonical page still converts to b5999599c40f121dc3385c3ef0b9a83ef5e0092e4debf6aa2b8eba8dd7ffb2f6. Three of the four terminal gate checks (three-document-publication, document-catalogue, web-editions-current) fail in this checkout because unfinished sibling leaves, first Claude 1962 06, have a main.tex and no web-edition.toml; the fourth, public-alpha, fails because the browser data are not built."
+}

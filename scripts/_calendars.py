@@ -68,6 +68,11 @@ MASS_INDEX = "propers.yaml"
 # here and nowhere else.
 COMPANION_SCHEMAS = {
     "triptych-calendar-rubrics/v1": "calendar-rubrics",
+    "triptych-calendar-titles/v1": "mass-propers",
+    "triptych-everyday-names/v1": "mass-propers",
+    "triptych-kalendarium/v1": "calendar-rubrics",
+    "triptych-reading-hints/v1": "mass-propers",
+    "triptych-saint-names/v1": "mass-propers",
 }
 
 # The identity of the book a calendar's masses are printed in. Since
@@ -96,7 +101,18 @@ INDEX_OWNED = ("edition", "edition_short")
 # pointer ("Missa Statuit, de Communi unius Martyris I loco [4]"), which is the
 # evidence that the reference is the book's and not the reader's.
 TAKES_FROM = "takes_from"
+# Sections a reader chooses from and no day appoints: Masses for the dead, votive
+# Masses and the Orationes diversae. Like a Common their entries have neither a
+# season nor a date; unlike a Common they are complete in themselves.
+CHOSEN_KINDS = ("requiem", "votive", "occasional-prayers")
+# What a reader must know before choosing in such a Mass: when it may be used, or
+# that the book offers more than stands here. Each note is one plain sentence with
+# the place in the book that says so. A section's notes stand on all its Masses.
+READER_NOTES = "reader_notes"
 COMMON_SETS = "common_sets"
+# In a Common set: two of its options are one prayer, printed with and without
+# the words said only in one place. Fields: src/sources/calendars/README.md.
+PLACE_WORDS = "place_words"
 REFERENCE_FIELDS = ("mass", "form", "proper", "citation", "note", "latin_ending", COMMON_SETS, "appointment_overrides")
 # A proper that takes its text from elsewhere holds no text of its own. Naming
 # the slot twice is the restatement this key exists to remove, so the incipit
@@ -708,7 +724,8 @@ RECENSION_EVIDENCE_FIELDS = frozenset(
     {"id", "domains", "grade", "record", "basis", "witnesses"}
 )
 RECENSION_EVIDENCE_GRADES = frozenset(
-    {"located-only", "ocr-structure-read", "source-read", "page-image-collated"}
+    {"located-only", "ocr-structure-read", "text-layer-collated", "source-read",
+     "page-image-collated"}
 )
 RECENSION_BLOCKER_FIELDS = frozenset({"id", "kind", "status", "record", "requirement"})
 RECENSION_BLOCKER_KINDS = frozenset(
@@ -1198,6 +1215,29 @@ def _read(path: Path) -> dict:
     return document
 
 
+DEFAULT_CIVIL_YEARS = (2020, 2120)
+
+
+def civil_years(root: Path, calendar: str) -> tuple[int, int]:
+    """The first and last civil year the reader offers for a calendar.
+
+    The calendar's own rubrics.yaml states them, with the reason. `calendar-days`
+    writes these years and `calendar-rubrics` publishes them, so both read them
+    here. A tree without that file or field keeps the default range.
+    """
+    path = root / calendar / "rubrics.yaml"
+    stated = (_read(path) if path.is_file() else {}).get("civil_years")
+    if stated is None:
+        return DEFAULT_CIVIL_YEARS
+    if not isinstance(stated, dict) or set(stated) != {"first", "last", "why"}:
+        raise ValueError(f"{path}: civil_years must state exactly first, last and why")
+    first, last = stated["first"], stated["last"]
+    if (type(first) is not int or type(last) is not int or not 1583 <= first <= last <= 9998
+            or not isinstance(stated["why"], str) or not stated["why"].strip()):
+        raise ValueError(f"{path}: civil_years is not a range of civil years with its reason")
+    return first, last
+
+
 def base_of(root: Path, calendar: str) -> str | None:
     """The calendar a recension takes its unstated entries from, or None.
 
@@ -1244,10 +1284,13 @@ def load_document(
         raise ValueError(f"calendar recension inheritance cycle: {cycle}")
     document = _with_designation(root, calendar, _read(root / calendar / MASS_INDEX))
     base_name = document.get(RECENSION_BASE)
-    if not effective or not isinstance(base_name, str) or not base_name:
+    if not effective:
         return document
-    base = load_document(root, base_name, effective=True, _chain=(*_chain, calendar))
-    return _withhold_inherited_frames(_apply_departures(document, base, base_name))
+    if isinstance(base_name, str) and base_name:
+        base = load_document(root, base_name, effective=True, _chain=(*_chain, calendar))
+        document = _withhold_inherited_frames(_apply_departures(document, base, base_name))
+    unsaid_alleluia_rules(document)
+    return document
 
 
 def _with_designation(root: Path, calendar: str, document: dict) -> dict:
@@ -1258,29 +1301,222 @@ def _with_designation(root: Path, calendar: str, document: dict) -> dict:
     return {**document, **{field: identity[field] for field in INDEX_OWNED}}
 
 
+# A book may end an antiphon in an Alleluia and direct that it be left unsaid on
+# some days. The antiphon is held as printed; this table holds the direction, and
+# the published text gets the `unsaid` span the Order of Mass uses for its own
+# closing words. A recension states its own table and never inherits its base's.
+UNSAID_ALLELUIAS = "unsaid_closing_alleluias"
+UNSAID_RUBRIC = "unsaid_rubric"
+_CLOSING_ALLELUIA = re.compile(r"(?is)^(?P<words>.*\w)(?P<stop>[,.])(?P<alleluia>\s+all?el[uú][ijy]a\.\s*)$")
+# "(T. P. Alleluia, alleluia.)": what an antiphon adds in Eastertide, as Latin and
+# English books bracket it.
+ALLELUIAS = r"all?el[uú][ijy]a(?:,?\s+all?el[uú][ijy]a)*"
+BRACKETED_ALLELUIA = re.compile(
+    r"(?i)(?P<stop>[^\w\s]?)(?P<gap>\s*)\((?:T\.\s*P\.|P\.\s*T\.|In Paschal time,|Easter Time:)"
+    rf"\s*(?P<words>{ALLELUIAS})\.?\)(?P<after>[.!?]?)")
+
+
+def closing_alleluia_span(text: str) -> dict:
+    """The one Alleluia that closes `text`, and the stop its removal needs, or a refusal."""
+    found = _CLOSING_ALLELUIA.match(text)
+    if not found or re.search(r"(?i)all?el[uú][ijy]a$", found["words"]):
+        raise ValueError(f"the text does not close in one plain Alleluia: …{text[-60:]!r}")
+    if found["stop"] == ".":
+        return {"text": found["alleluia"]}
+    return {"text": found["stop"] + found["alleluia"], "close": "."}
+
+
+def bracketed_alleluia_span(found: re.Match) -> dict:
+    """One bracketed Alleluia: `as` it is sung, and the stop that `close`s the words without it."""
+    stop, words = found["stop"], " ".join(found["words"].split())
+    if stop and stop in ".!?":
+        return {"text": found.group(), "close": stop,
+                "as": stop + (found["gap"] or " ") + words[0].upper() + words[1:] + "."}
+    end = found["after"] or "."
+    keep = "" if stop in ("", ",", ";", ":") else stop
+    return {"text": found.group(), "close": keep + end, "as": f"{keep}, {words[0].lower()}{words[1:]}{end}"}
+
+
+def closing_brackets(text: str) -> re.Match | None:
+    """The bracketed Alleluia that ends a text, if one does."""
+    return next((one for one in BRACKETED_ALLELUIA.finditer(text) if not text[one.end():].strip()), None)
+
+
+def unsaid_alleluia_rules(document: dict) -> dict[tuple[str, str, str, int], dict]:
+    """The book's directions to leave out a closing Alleluia, by the place that prints them."""
+    field = UNSAID_ALLELUIAS
+    if field not in document:
+        return {}
+    table = document[field]
+    if not isinstance(table, dict) or set(table) != {"unsaid", "locus", "directions"}:
+        raise ValueError(f"{field} requires exactly unsaid, locus and directions")
+    days, locus = table["unsaid"], table["locus"]
+    if not isinstance(locus, str) or not locus.strip() or not isinstance(table["directions"], list):
+        raise ValueError(f"{field} requires a locus and a list of directions")
+    for held_days in (days, *(one["said"] for one in table["directions"] if isinstance(one, dict) and "said" in one)):
+        if (not isinstance(held_days, dict) or set(held_days) != {"anchor", "from", "to"}
+                or held_days["anchor"] != "easter" or type(held_days["from"]) is not int
+                or type(held_days["to"]) is not int or held_days["from"] > held_days["to"]):
+            raise ValueError(f"{field}: said and unsaid require days counted from easter")
+    masses, rules = mass_index(document), {}
+    for entry in table["directions"]:
+        if (not isinstance(entry, dict) or set(entry) - {"said"} != {"la", "en", "es", "places"}
+                or any(not isinstance(entry[lang], str) or not entry[lang].strip() for lang in ("la", "en", "es"))
+                or not isinstance(entry["places"], list) or not entry["places"]):
+            raise ValueError(f"{field}: a direction requires la, en, es and places")
+        for place in entry["places"]:
+            fields = {"mass", "form_id", "proper", "occurrence", "page"}
+            if (not isinstance(place, dict) or set(place) - {"printed"} != fields
+                    or type(place["page"]) is not int or place["page"] < 1
+                    or "printed" in place and (not isinstance(place["printed"], str) or not place["printed"].strip())):
+                raise ValueError(f"{field}: a place requires mass, form_id, proper, occurrence and page")
+            coord = validate_appointment_coordinate({name: place[name] for name in fields - {"page"}})
+            token = (coord["mass"], coord["form_id"], coord["proper"], coord["occurrence"])
+            rows = _form_rows(masses.get(coord["mass"], {}), coord["form_id"]) or []
+            index = _row_index(rows, coord["proper"], coord["occurrence"])
+            row, held = rows[index] if index >= 0 else {}, token
+            # A Mass may print its own direction over a text it takes from another.
+            taken = row.get(TAKES_FROM)
+            if taken and coord["occurrence"] == 1 and not taken.get("form"):
+                held = (taken["mass"], "main", taken.get("proper") or coord["proper"], 1)
+                rows = _form_rows(masses.get(taken["mass"], {}), "main") or []
+                index = _row_index(rows, held[2], 1)
+                row = rows[index] if index >= 0 else {}
+            if token in rules or not row or TAKES_FROM in row:
+                raise ValueError(f"{field}: no single held text at {token}")
+            try:
+                # A recension's own Latin comes later, from its book. Its base may
+                # bracket what that book prints plain; `state_unsaid_alleluia` sees both.
+                stamp = masses.get(held[0], {}).get(RECENSION) or {}
+                if not (stamp.get(RECENSION_BASE) and closing_brackets(str(row.get("text") or ""))):
+                    closing_alleluia_span(str(row.get("text") or ""))
+            except ValueError as error:
+                raise ValueError(f"{field}: {token}: {error}") from error
+            # The book may name the days that have the Alleluia, not those without it.
+            when = {"said": dict(entry["said"])} if "said" in entry else {"unsaid": dict(days)}
+            rules[token] = {"held": held, "when": when, "locus": f"{locus}, PDF {place['page']}",
+                            "rubric": {lang: entry[lang] for lang in ("la", "en", "es")}}
+    return rules
+
+
+def state_unsaid_alleluia(
+    proper: dict, rules: dict, mass: dict, form_id: str, owner: tuple[str, str, str, int]
+) -> dict:
+    """Mark the closing Alleluia of a published text, in every language, with its days.
+
+    The Mass that prints the antiphon, this one or the one it is taken from,
+    may direct this over words held in a third; `owner` is where they are held.
+    Another text the Mass has under the same name, as for Eastertide, is left alone.
+    """
+    name = str(proper.get("name") or "")
+    printing, reference = (mass["key"], form_id, name, 1), reference_of(mass)
+    if reference and not any(row.get("name") == name for row in _form_rows(mass, form_id) or []):
+        printing = (reference.get("mass"), reference.get("form") or "main", name, 1)
+    rule = rules.get(printing)
+    if not rule or rule["held"] != tuple(owner):
+        rule = rules.get(tuple(owner))
+    if not rule:
+        return proper
+
+    def marked(side: dict) -> dict:
+        if not side.get("text"):
+            return side
+        if "text_structure" in side:
+            raise ValueError("a text with recorded stanzas or actions cannot lose its closing Alleluia")
+        # A translation may bracket the Alleluia its Latin says all year but these days.
+        found = closing_brackets(side["text"]) if side is not proper else None
+        span = bracketed_alleluia_span(found) if found else closing_alleluia_span(side["text"])
+        spoken = {"as": span["text"]} if "said" in rule["when"] else {}
+        return {**side, "conditional_spans": [{**spoken, **span, **rule["when"], "locus": rule["locus"]}]}
+
+    result = {**marked(proper), UNSAID_RUBRIC: rule["rubric"]}
+    if proper.get("translations"):
+        result["translations"] = [marked(one) for one in proper["translations"]]
+    return result
+
+
+def gregorian_easter(year: int) -> calendar_date:
+    """Easter by the Gregorian computus: the Sunday after the first
+    ecclesiastical full moon falling on or after March 21."""
+    a = year % 19
+    b, c = divmod(year, 100)
+    d, e = divmod(b, 4)
+    f = (b + 8) // 25
+    g = (b - f + 1) // 3
+    h = (19 * a + b - d - g + 15) % 30
+    i, k = divmod(c, 4)
+    lunar = (32 + 2 * e + 2 * i - h - k) % 7
+    m = (a + 11 * h + 22 * lunar) // 451
+    month = (h + lunar - 7 * m + 114) // 31
+    day = ((h + lunar - 7 * m + 114) % 31) + 1
+    return calendar_date(year, month, day)
+
+
+def without_unsaid_words(proper: dict, date: str | None) -> dict:
+    """The proper as said on `date`, or as far as its Mass alone decides where no date is known.
+
+    `scripts/_said_words.py` states what each span means, and
+    `withoutUnsaidWords` in ordinary-seating.js is the twin of this function.
+    """
+    offset = None
+    if date:
+        said_on = calendar_date.fromisoformat(date)
+        offset = (said_on - gregorian_easter(said_on.year)).days
+
+    def said(side: dict) -> dict:
+        text = side.get("text")
+        for span in side.get("conditional_spans") or []:
+            days = span.get("said") or span.get("unsaid")
+            if days and offset is None:
+                continue
+            spoken = not days or (days["from"] <= offset <= days["to"]) == ("said" in span)
+            put = span.get("as", span["text"]) if spoken else span.get("close", "")
+            if put != span["text"]:
+                at = text.rindex(span["text"])
+                text = text[:at] + put + text[at + len(span["text"]):]
+        return side if text == side.get("text") else {**side, "text": text.rstrip()}
+
+    result, sides = said(proper), proper.get("translations") or []
+    told = [said(one) for one in sides]
+    if any(new is not old for new, old in zip(told, sides)):
+        result = {**result, "translations": told}
+    days = (proper.get("heading") or {}).get("said")
+    if days and offset is not None and days["from"] <= offset <= days["to"]:
+        result = {**result, "heading": {"text": proper["heading"]["text"]}}
+    if result.get("text") != proper.get("text") and (proper.get("latin") or {}).get("text_sha256"):
+        latin = proper["latin"]
+        result["latin"] = {**latin, "source_text_sha256": latin["text_sha256"],
+                           "text_sha256": hashlib.sha256(result["text"].encode()).hexdigest()}
+    return result
+
+
 # A recension inherits a formulary's words through `text_from`, not a seat its
-# BASE Ordinary declares for them (2026-11-13). The roman-1962 Ordinary seats the
-# Lenten prayer over the people through its finite `proper_rites` declaration
-# (RGMR 506), so those 1962 formularies no longer withhold their frame. A
-# recension whose own Ordinary leaves such a Proper unplaced names each exact
-# inherited coordinate whose generic frame therefore stays withheld:
+# BASE Ordinary declares for them (2026-11-13). A recension whose own Ordinary
+# leaves such a Proper unplaced names each exact inherited coordinate whose
+# generic frame therefore stays withheld:
 #
 #     withheld_frames:
 #       basis: >- why this recension's Ordinary has no seat for these rows
+#       absent_from_book: true
 #       forms:
-#       - {mass: ash-wednesday, form_id: main, proper: Oratio super populum, occurrence: 1}
+#       - {mass: lent-1-ember-saturday, form_id: shorter, proper: Lesson, occurrence: 1}
 #
 # Only an inherited form that holds the named occurrence and has no frame of its
 # own may be named; a stated departure records its frame on its own row.
+# `absent_from_book` says that this recension's book does not print these forms.
+# A day then opens the remaining form without asking; an explicit form still
+# reaches them.
 WITHHELD_FRAMES = "withheld_frames"
+ABSENT_FROM_BOOK = "absent_from_book"
 
 
 def _withhold_inherited_frames(document: dict) -> dict:
     declared = document.get(WITHHELD_FRAMES)
     if declared is None:
         return document
-    if not isinstance(declared, dict) or set(declared) != {"basis", "forms"}:
-        raise ValueError(f"{WITHHELD_FRAMES} requires exactly basis and forms")
+    if (not isinstance(declared, dict) or set(declared) - {ABSENT_FROM_BOOK} != {"basis", "forms"}
+            or declared.get(ABSENT_FROM_BOOK, True) is not True):
+        raise ValueError(f"{WITHHELD_FRAMES} requires exactly basis and forms, and may say {ABSENT_FROM_BOOK}: true")
     basis = declared["basis"]
     rows = declared["forms"]
     if not isinstance(basis, str) or not basis.strip():
@@ -1323,6 +1559,10 @@ def _withhold_inherited_frames(document: dict) -> dict:
                                      f"{coordinate['proper']!r} occurrence {coordinate['occurrence']}")
                 if "ordinary_frame" in holder or "ordinary_frame" in mass:
                     raise ValueError(f"{WITHHELD_FRAMES}.{target[0]}/{target[1]} already declares a frame")
+                if ABSENT_FROM_BOOK in declared:
+                    if holder is mass:
+                        raise ValueError(f"{WITHHELD_FRAMES}.{target[0]}: only one of several forms may be absent")
+                    holder[ABSENT_FROM_BOOK] = True
                 holder["ordinary_frame"] = dict(frame)
                 seen.add(target)
             masses.append(mass)
@@ -1532,6 +1772,36 @@ def _replace_recension_chant_groups(document: dict, base_name: str) -> None:
         mass[RECENSION] = {**mass[RECENSION], "basis": row["basis"]}
 
 
+def _replace_recension_passions(document: dict, base_name: str) -> None:
+    """Put an earlier book's longer Passion in the place of the later, shorter one."""
+    field = "replaced_passions"
+    if field not in document:
+        return
+    if not isinstance(document[field], list) or not document[field]:
+        raise ValueError(f"{field} must be a nonempty list")
+    masses = mass_index(document)
+    for row in document[field]:
+        if (not isinstance(row, dict) or set(row) != {"mass", "source_proper", "propers", "basis"}
+                or not all(isinstance(row[k], str) and row[k].strip() for k in ("mass", "source_proper", "basis"))):
+            raise ValueError(f"{field} requires mass, source_proper, propers and basis")
+        mass = masses.get(row["mass"], {})
+        rows = mass.get("propers")
+        if ((mass.get(RECENSION) or {}).get("text_from") != base_name or reference_of(mass)
+                or mass.get("forms") or not isinstance(rows, list)):
+            raise ValueError(f"{field}: {row['mass']} must directly inherit its main form")
+        at = [i for i, proper in enumerate(rows) if proper.get("name") == row["source_proper"]]
+        if len(at) != 1 or rows[at[0]].get("source") != "scripture":
+            raise ValueError(f"{field}: {row['mass']} must hold one {row['source_proper']}")
+        readings = row["propers"]
+        if (not isinstance(readings, list) or not readings or not all(
+                isinstance(one, dict) and set(one) == {"name", "source", "verses"} and one["source"] == "scripture"
+                and isinstance(one["name"], str) and one["name"].startswith(row["source_proper"])
+                and isinstance(one["verses"], list) and one["verses"] for one in readings)):
+            raise ValueError(f"{field}: expected the named Scripture readings of the same Passion")
+        mass["propers"] = rows[:at[0]] + [dict(one, notes=row["basis"]) for one in readings] + rows[at[0] + 1:]
+        mass[RECENSION] = {**mass[RECENSION], "basis": row["basis"]}
+
+
 def _attest_recension_conditions(document: dict, base_name: str) -> None:
     """Bind a native rubric to an exact inherited row, without attesting its wording."""
     field = "attested_proper_conditions"
@@ -1580,7 +1850,7 @@ def _attest_recension_conditions(document: dict, base_name: str) -> None:
                               and marker["basis"] == source_rule.get("basis") and source_rule.get("when") == when
                               and all(source_rule.get(k) == rule.get(k) for k in ("kind", "group", "anchor", "option")))
         if "verses" in row:
-            matches_entry = (isinstance(row["verses"], list) and _common_chant_evidence(source, row["verses"])
+            matches_entry = (_common_chant_evidence(source, row["verses"])
                              and _common_chant_evidence(proper, row["verses"]))
         else:
             matches_entry = (isinstance(row["incipit"], str) and row["incipit"]
@@ -1617,6 +1887,24 @@ def preceding_services(masses: dict, calendar: str) -> dict:
                        for member in (mass, target))):
             raise ValueError(f"{key}: preceding_service must name a separate, native non-Mass service")
         relations[key] = dict(row)
+    # An inherited Mass cannot carry the field, so the native service names it.
+    for key, service in masses.items():
+        if "precedes" not in service:
+            continue
+        row = service["precedes"]
+        if (not isinstance(row, dict) or set(row) - {"takes"} != {"mass", "label", "basis"}
+                or not all(isinstance(row[field], str) and row[field].strip() for field in ("mass", "label", "basis"))
+                or row["mass"] == key):
+            raise ValueError(f"{key}: invalid precedes")
+        mass = masses.get(row["mass"], {})
+        native = (service.get(RECENSION) or {}).get("calendar") == calendar
+        inherited = (mass.get(RECENSION) or {}).get("stated") is False
+        if (not mass or not native or not inherited or service.get("forms") or "preceding_service" in service
+                or row["mass"] in relations or mass.get("season") != service.get("season")
+                or (mass.get("ordinary_frame") or {}).get("applicability") == "none"
+                or (service.get("ordinary_frame") or {}).get("applicability") != "none"):
+            raise ValueError(f"{key}: precedes must join a native non-Mass service to an inherited Mass")
+        relations[row["mass"]] = {"mass": key, "form_id": "main", "label": row["label"], "basis": row["basis"]}
     return relations
 
 
@@ -1745,6 +2033,217 @@ def _attest_recension_common_chants(document: dict, base_name: str) -> None:
             mass[TAKES_FROM] = _AttestedCommonChants(reference, appointments)
 
 
+def _form_rows(mass: dict, form_id: str) -> list | None:
+    """The live rows of one form; a Mass without named forms has only `main`."""
+    if mass.get("forms"):
+        return next((form.get("propers") for form in mass["forms"] if form.get("id") == form_id), None)
+    return mass.get("propers") if form_id == "main" else None
+
+
+def _row_index(rows: list, proper: str, occurrence: int) -> int:
+    found = [index for index, row in enumerate(rows) if row.get("name") == proper]
+    return found[occurrence - 1] if 0 < occurrence <= len(found) else -1
+
+
+def compared_rule_sha256(mass: dict, form_id: str, places: list[dict]) -> str:
+    """Identify what one book appoints at these places, and when; never the words."""
+    rows = _form_rows(mass, form_id) or []
+    overrides = (reference_of(mass) or {}).get("appointment_overrides") or []
+    held = []
+    for place in places:
+        coord = {"mass": mass["key"], "form_id": form_id, "proper": place["proper"], "occurrence": place["occurrence"]}
+        index = _row_index(rows, coord["proper"], coord["occurrence"])
+        row = rows[index] if index >= 0 else {}
+        reference = reference_of(row) or {}
+        held.append([coord, row.get(ORDINARY_DISPOSITION), row.get("incipit"),
+                     [verse.get("ref") for verse in row.get("verses") or []],
+                     [reference.get(field) for field in ("mass", "form", "proper")],
+                     [override for override in overrides if coord in override["by"]]])
+    return hashlib.sha256(json.dumps(held, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+
+
+def _state_recension_rules(document: dict, base: dict, base_name: str) -> None:
+    """Give an inherited place the rule its own book states, in place of the base's.
+
+    Each entry covers one form of one Mass. `occurrence` is the inherited count,
+    so a place can be dropped only where no later one of its name would move:
+    text attestations and overrides name a place by that count. A place that no
+    entry names keeps its foreign marker, and its page still stops.
+    """
+    field = "stated_proper_rules"
+    if field not in document:
+        return
+    if not isinstance(document[field], list) or not document[field]:
+        raise ValueError(f"{field} requires a nonempty list")
+    calendar = document["calendar"]
+    masses, originals = mass_index(document), mass_index(base)
+    facts = validate_proper_appointment_facts(document.get(PROPER_APPOINTMENT_FACTS), calendar, masses=masses)
+    settled = set()
+    for entry in document[field]:
+        required = {"mass", "form_id", "compared_with", "basis", "places"}
+        if (not isinstance(entry, dict) or set(entry) - {"fact"} != required
+                or not isinstance(entry["basis"], str) or not entry["basis"].strip()
+                or not isinstance(entry["places"], list) or not entry["places"]):
+            raise ValueError(f"{field} requires a Mass, form_id, compared_with, basis and places")
+        key, form_id, basis = entry["mass"], entry["form_id"], entry["basis"]
+        where = f"{field}: {key}/{form_id}"
+        mass, original = masses.get(key, {}), originals.get(key, {})
+        rows, source_rows = _form_rows(mass, form_id), _form_rows(original, form_id)
+        if rows is None or source_rows is None or (mass.get(RECENSION) or {}).get("text_from") != base_name:
+            raise ValueError(f"{where} is not a form inherited from {base_name}")
+
+        named = {}
+        for place in entry["places"]:
+            modes = set(place) - {"proper", "occurrence"} if isinstance(place, dict) else set()
+            if (len(modes) != 1 or not modes < {"in", "choice", "always", "appointed"}
+                    or ("in" not in modes and place[next(iter(modes))] is not ("appointed" not in modes))):
+                raise ValueError(f"{where}: a place states one of in, choice: true, always: true, appointed: false")
+            coord = validate_appointment_coordinate({"mass": key, "form_id": form_id, **{
+                name: place.get(name) for name in ("proper", "occurrence")}})
+            token = _appointment_token(coord)
+            index = _row_index(rows, coord["proper"], coord["occurrence"])
+            at = _row_index(source_rows, coord["proper"], coord["occurrence"])
+            marker = getattr(rows[index], APPOINTMENT_APPLICABILITY, None) if index >= 0 else None
+            if (token in settled or at < 0 or not marker or marker["source_edition"] != base_name
+                    or getattr(rows[index], SOURCE_PATH_RELATION, None)
+                    or getattr(rows[index], "source_proper", None) != source_rows[at]):
+                raise ValueError(f"{where}: no single unsettled {base_name} rule at {token[2:]}")
+            settled.add(token)
+            named[token] = (coord, index, source_rows[at], next(iter(modes)), place)
+        found = compared_rule_sha256(original, form_id, entry["places"])
+        if entry["compared_with"] != found:
+            raise ValueError(f"{where}: the {base_name} rule compared with this one has changed (now {found}); "
+                             "compare the two books again before restating it")
+
+        groups = {}
+        for token, (_, _, source, mode, place) in named.items():
+            rule = source.get(ORDINARY_DISPOSITION) or {}
+            if mode in {"in", "choice"} and (not rule or (mode == "choice" and rule["kind"] != "alternative")):
+                raise ValueError(f"{where}: {base_name} has no such rule to restate at {token[2:]}")
+            if rule:
+                groups.setdefault(rule["group"], {})[token] = (rule, mode, place)
+        for group, members in groups.items():
+            kept = {token: one for token, one in members.items() if one[1] != "appointed"}
+            if next(iter(members.values()))[0]["kind"] == "conditional":
+                conditions = [one[2]["in"] for one in kept.values() if one[1] == "in"]
+                if any(values != conditions[0] for values in conditions):
+                    raise ValueError(f"{where}: group {group} must keep one condition")
+                continue
+            held = sum((row.get(ORDINARY_DISPOSITION) or {}).get("group") == group for row in source_rows)
+            anchor = next(iter(members.values()))[0].get("anchor")
+            if (len(members) != held or len({one[1] for one in kept.values()}) > 1
+                    or any(one[1] == "always" for one in kept.values())
+                    or kept and (len({one[0]["option"] for one in kept.values()}) < 2
+                                 or anchor and _appointment_token(anchor) not in kept)):
+                raise ValueError(f"{where}: alternative group {group} must be stated whole, by season or by choice, "
+                                 "and keep its anchor and two options")
+
+        for coord, index, source, mode, place in named.values():
+            if mode == "appointed":
+                continue
+            row = {name: value for name, value in rows[index].items() if name != ORDINARY_DISPOSITION}
+            if mode != "always":
+                rule = {**source[ORDINARY_DISPOSITION], "basis": basis}
+                rule.pop("when", None)
+                if mode == "in":
+                    rule["when"] = validate_appointment_when({"fact": entry.get("fact"), "in": place["in"]})
+                    if not set(place["in"]) <= set((facts.get(entry.get("fact")) or {}).get("values") or ()):
+                        raise ValueError(f"{where}: unknown fact or value at {coord['proper']}")
+                row[ORDINARY_DISPOSITION] = validate_ordinary_disposition(rule)
+            rows[index] = _AppointmentProper(row, coord, source)
+        for coord, index, _, mode, _ in sorted(named.values(), key=lambda one: -one[1]):
+            if mode == "appointed":
+                if any(row.get("name") == coord["proper"] for row in rows[index + 1:]):
+                    raise ValueError(f"{where}: dropping {coord['proper']} {coord['occurrence']} would renumber a later one")
+                del rows[index]
+
+        # The base's own readings replace a Common's group by name. The marker
+        # had suspended that replacement, so it returns with this book's basis.
+        restated = []
+        for override in (reference_of(original) or {}).get("appointment_overrides") or []:
+            modes = [named.get(_appointment_token(coord), (None,) * 5)[3] for coord in override["by"]]
+            if any(modes):
+                if None in modes or "appointed" in modes:
+                    raise ValueError(f"{where}: the places replacing {override['group']} must be stated together")
+                restated.append({**override, "basis": basis})
+        if restated:
+            reference = mass[TAKES_FROM]
+            mass[TAKES_FROM] = {**reference, "appointment_overrides": [
+                *reference.get("appointment_overrides", []), *restated]}
+
+
+PART_TITLES = "part_titles"
+PART_TITLE_SOURCES = frozenset({"heading", "running-head", "rubric"})
+
+
+def reader_notes(owner: dict) -> list[dict[str, str]]:
+    """The plain notes a section or a Mass carries, each with its place in the book."""
+    held = owner.get(READER_NOTES, [])
+    if not isinstance(held, list) or (READER_NOTES in owner and not held):
+        raise ValueError(f"{READER_NOTES} must be a nonempty list")
+    for note in held:
+        if (not isinstance(note, dict) or set(note) != {"words", "locus"}
+                or not all(isinstance(value, str) and value.strip() for value in note.values())):
+            raise ValueError(f"{READER_NOTES}: each note has its words and its locus")
+    return [dict(note) for note in held]
+
+
+def part_titles(mass: dict) -> dict[str, dict[str, str]]:
+    """The heading of each part of a long rite, by the Proper it stands before.
+
+    The Mass holds them and not the Proper, so a borrowed text never brings
+    the heading of the rite it was borrowed from.
+    """
+    if PART_TITLES not in mass:
+        return {}
+    rows = mass[PART_TITLES]
+    names = [proper.get("name") for proper in mass.get("propers") or [] if isinstance(proper, dict)]
+    if not isinstance(rows, list) or not rows:
+        raise ValueError(f"{PART_TITLES} must be a nonempty list")
+    found, last = {}, -1
+    for row in rows:
+        if (not isinstance(row, dict) or set(row) != {"before", "la", "en", "from", "at"}
+                or not all(isinstance(value, str) and value.strip() for value in row.values())
+                or row["from"] not in PART_TITLE_SOURCES):
+            raise ValueError(f"{PART_TITLES} rows need before, la, en, at and from ({', '.join(sorted(PART_TITLE_SOURCES))})")
+        if names.count(row["before"]) != 1 or names.index(row["before"]) <= last:
+            raise ValueError(f"{PART_TITLES} must name single Propers of the Mass in their order: {row['before']!r}")
+        last = names.index(row["before"])
+        found[row["before"]] = {"la": row["la"], "en": row["en"]}
+    return found
+
+
+def _taken_by_services(stated: dict[str, dict]) -> dict[str, tuple[dict, list[str]]]:
+    """The parts each rite takes over from the inherited Mass it precedes, by Mass.
+
+    The base may hold a rite's chants inside the Mass; the older book then
+    states them with the rite, and serving both would print them twice.
+    """
+    taken = {}
+    for key, service in stated.items():
+        row = service.get("precedes")
+        if not isinstance(row, dict) or "takes" not in row:
+            continue
+        names = row["takes"]
+        if not isinstance(names, list) or not names or not all(isinstance(name, str) for name in names) \
+                or len(set(names)) != len(names) or row.get("mass") in taken:
+            raise ValueError(f"{key}: precedes.takes must list each part once")
+        held = [proper.get("name") for proper in service.get("propers") or []]
+        if any(held.count(name) != 1 for name in names):
+            raise ValueError(f"{key}: precedes.takes names a part the service does not state once")
+        taken[row.get("mass")] = (key, names)
+    return taken
+
+
+def _without_taken(mass: dict, service: str, names: list[str]) -> dict:
+    held = [proper.get("name") for proper in mass.get("propers") or []]
+    if any(held.count(name) != 1 for name in names):
+        raise ValueError(f"{service}: precedes.takes names a part {mass.get('key')} does not hold once")
+    # The base's headings part the rite from the Mass; the service states its own.
+    return dict({field: value for field, value in mass.items() if field != PART_TITLES},
+                propers=[proper for proper in mass["propers"] if proper.get("name") not in names])
+
+
 def _apply_departures(document: dict, base: dict, base_name: str) -> dict:
     calendar = str(document.get("calendar") or "")
     stated: dict[str, dict] = {}
@@ -1752,6 +2251,11 @@ def _apply_departures(document: dict, base: dict, base_name: str) -> dict:
         key = str(mass.get("key") or "")
         if key:
             stated[key] = mass
+    taken = _taken_by_services(stated)
+    # Masses that a service stated here precedes: the base's own reference to
+    # its form of the service gives way to that statement.
+    preceded = {row.get("mass") for service in stated.values()
+                if isinstance(row := service.get("precedes"), dict)}
 
     merged: dict[str, dict] = {}
     for section, body in sorted((base.get("sections") or {}).items()):
@@ -1763,6 +2267,10 @@ def _apply_departures(document: dict, base: dict, base_name: str) -> dict:
                 continue
             key = str(mass.get("key") or "")
             inherited_mass = _without_inherited_proper_appointments(mass, base_name, calendar)
+            if key in taken:
+                inherited_mass = _without_taken(inherited_mass, *taken[key])
+            if key in preceded:
+                inherited_mass = {field: value for field, value in inherited_mass.items() if field != "preceding_service"}
             departure = stated.pop(key, None)
             if departure is None:
                 # A multi-hop recension must retain the calendar in which the
@@ -1837,7 +2345,8 @@ def _apply_departures(document: dict, base: dict, base_name: str) -> dict:
     # on, so an added mass follows the nearest earlier row's mass that its
     # section serves; only where none is served does it go to the section's
     # end. Appending them all put the pre-1955 Benedictio Palmarum after the
-    # Last Sunday after Pentecost instead of beside Palm Sunday.
+    # Last Sunday after Pentecost instead of beside Palm Sunday. A rite that
+    # names the Mass it precedes stands beside that Mass.
     rows = [(section, str(mass.get("key") or "")) for section, _, mass in departures_of(document)]
     for key, departure in stated.items():
         section = _section_for(document, key) or "seasonal"
@@ -1846,7 +2355,8 @@ def _apply_departures(document: dict, base: dict, base_name: str) -> dict:
         at = len(masses)
         mine = [row for row_section, row in rows if row_section == section]
         served = [str(mass.get("key") or "") for mass in masses]
-        for before in reversed(mine[:mine.index(key)] if key in mine else []):
+        beside = (departure.get("precedes") or {}).get("mass")
+        for before in [beside, *reversed(mine[:mine.index(key)] if key in mine else [])]:
             if before in served:
                 at = served.index(before) + 1
                 break
@@ -1867,8 +2377,10 @@ def _apply_departures(document: dict, base: dict, base_name: str) -> dict:
     out = {k: v for k, v in document.items() if k != "sections"}
     out["sections"] = merged
     _replace_recension_chant_groups(out, base_name)
+    _replace_recension_passions(out, base_name)
     _attest_recension_conditions(out, base_name)
     _attest_recension_common_chants(out, base_name)
+    _state_recension_rules(out, base, base_name)
     return out
 
 
@@ -2858,7 +3370,7 @@ def resolve_propers(
                 if (inner["latin_ending"] != "omit-final-alleluia"
                         or not str(inner.get("citation") or "").strip()
                         or taken.get("name") != "Sequence"
-                        or not str(taken.get("text") or "").rstrip().endswith(" Amen. Alleluia.")):
+                        or not re.search(r" Amen\. Allel[uú][ij]a\.\s*\Z", str(taken.get("text") or ""))):
                     problems.append(f"mass {key}: a Latin Sequence ending requires the cited Amen. Alleluia. source")
                     continue
                 if document.get("calendar") == "roman-1962":
@@ -3210,6 +3722,12 @@ def _common_set_propers(
                     if family in local_override_families and family not in seated:
                         selected_names.add(member)
                         seated.add(family)
+            # Two printings of one prayer, for two places: the fuller one stands,
+            # and its reader is told which words the place decides.
+            shown = (group.get(PLACE_WORDS) or {}).get("shown")
+            if shown in (candidates or []):
+                selected_names.update(
+                    member for member in options.get(shown) or [] if proper_family(member) not in seated)
         else:
             problems.append(f"{group_where}.state must be selected or unresolved")
     extra = sorted(set(selections) - set(definitions), key=str)

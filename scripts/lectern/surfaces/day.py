@@ -101,10 +101,32 @@ def standing_words(standing: str) -> str:
         "option": "Optional celebration",
         "unresolved": "Calendar standing unresolved",
         "additional": "Additional Mass",
-        "displaced": "Displaced celebration",
+        "displaced": "Not said on this day",
         "commemorated": "Commemorated",
     }
     return mapping.get(standing, standing.replace("-", " ").capitalize())
+
+
+def collect_note(row: dict) -> str:
+    """A memorial that may give this day its Collect, and nothing else (GIRM 355 a)."""
+    branch = row.get("branch") or {}
+    orations = (branch.get("orations") or {}).get("all") or [{}]
+    memorials = orations[0].get("alternatives") or []
+    day = next((one for one in branch.get("readable") or [] if one.get("state") == "said"), None)
+    shown = (row.get("resolved") or {}).get("formulary")
+    if not memorials or not day:
+        return ""
+    if any(one["source_key"] == shown for one in memorials):
+        return (f"This Mass is not said today. The Mass is that of the day: {day['label']}. "
+                "Only the Collect of the memorial may be said in it.")
+    if shown != day["key"]:
+        return ""
+    names = "; ".join(one["of_name"] for one in memorials)
+    if len(memorials) > 1:
+        return (f"One of these may be commemorated today: {names}. "
+                "Then the Collect of the memorial may take the place of the day’s.")
+    return (f"{names}{',' if ',' in names else ''} may be commemorated today: "
+            "the Collect of the memorial may take the place of the day’s.")
 
 
 def _trim(text: str, limit: int) -> str:
@@ -145,6 +167,8 @@ class Day(MissalSurface):
         ("p", "open this formulary in the Propers surface"),
         ("f", "show or hide navigation panes; narrow screens start with the reading"),
     )
+    # Reader-state name and attribute of each part that only some Masses have.
+    OCCASIONS = (("sprinkling", "sprinkling"), ("lowMassPrayers", "low_mass_prayers"))
     BINDINGS = [
         Binding("comma", "settings", "settings"),
         Binding("left,h", "step(-1)", "previous day", show=False),
@@ -236,6 +260,8 @@ class Day(MissalSurface):
         self.url_legacy: dict = {}
         self.ordinary = False
         self.rubrics = True
+        self.sprinkling = False
+        self.low_mass_prayers = False
         self.comparing = False
         self.compare_territory = ""
         self.compared: dict | None = None
@@ -311,6 +337,9 @@ class Day(MissalSurface):
             self.text_display = saved["text_display"]
         if "rubrics" not in self._explicit_prefs and isinstance(saved.get("rubrics"), bool):
             self.rubrics = saved["rubrics"]
+        for key, attribute in self.OCCASIONS:
+            if key not in self._explicit_prefs and isinstance(saved.get(attribute), bool):
+                setattr(self, attribute, saved[attribute])
         if "companion" not in self._explicit_prefs and saved.get("companion") in la_bibles:
             self.companion = saved["companion"]
         if self.calendar not in cal_ids:
@@ -339,7 +368,8 @@ class Day(MissalSurface):
             self.pending_mass = mass
         for key, attribute in (("bible", "bible"), ("orations", "orations"), ("ordinary", "ordinary"),
                                ("ordinaryLang", "ordinary_language"), ("textDisplay", "text_display"),
-                               ("companion", "companion"), ("rubrics", "rubrics"), ("comparing", "comparing")):
+                               ("companion", "companion"), ("rubrics", "rubrics"), ("comparing", "comparing"),
+                               *self.OCCASIONS):
             if key in options:
                 setattr(self, attribute, options[key])
                 self._explicit_prefs.add(key)
@@ -478,6 +508,25 @@ class Day(MissalSurface):
         self.rubrics = not self.rubrics
         self.app.remember_pref("rubrics", self.rubrics)
         self.redraw()
+
+    def occasion_settings(self) -> list[tuple[str, str, bool]]:
+        """The parts this missal has for some Masses only, and whether each is asked for."""
+        held = next((one.get("occasions") or [] for one in self.calendars if one["id"] == self.calendar), [])
+        return [row for occasion, row in (
+            ("sunday-sprinkling", ("sprinkling", "Sprinkling with holy water", self.sprinkling)),
+            ("prayers-after-low-mass", ("low_mass_prayers", "Prayers after Low Mass", self.low_mass_prayers)),
+        ) if occasion in held]
+
+    def toggle_occasion(self, attribute: str) -> None:
+        setattr(self, attribute, not getattr(self, attribute))
+        self.app.remember_pref(attribute, getattr(self, attribute))
+        self.load()
+
+    def action_sprinkling(self) -> None:
+        self.toggle_occasion("sprinkling")
+
+    def action_low_mass_prayers(self) -> None:
+        self.toggle_occasion("low_mass_prayers")
 
     def action_orations(self) -> None:
         self.orations = missal.next_language(self.orations)
@@ -745,7 +794,8 @@ class Day(MissalSurface):
                     celebration_items.append(((calendar, row.get("option"), ident, option["id"], row),
                                               f"{prefix}{missal.option_label(choice, option, context)}   ({reason})"))
             resolved = self.resolved_key(row)
-            readable = (row.get("branch") or {}).get("readable") or []
+            readable = [one for one in (row.get("branch") or {}).get("readable") or []
+                        if not one.get("collect_only") or one["key"] == resolved]
             primary = row.get("primaryDayChoice")
             primary_options = {option["id"] for choice in row.get("unresolvedChoices") or []
                                if choice["id"] == primary for option in choice["options"]}
@@ -832,7 +882,8 @@ class Day(MissalSurface):
 
     def action_choose(self) -> None:
         if self.comparing:
-            held = (getattr(self, "compared", None) or {}).get("territories") or []
+            compared = getattr(self, "compared", None) or {}
+            held, places = compared.get("territories") or [], compared.get("places") or {}
             if not held:
                 self.app.notify("No territory is held by both missals on this date.")
                 return
@@ -842,8 +893,8 @@ class Day(MissalSurface):
                     self.compare_territory = "" if value == "universal" else value
                     self.load()
 
-            self.app.push_screen(Pick("Compare Under", [(one, one.replace("-", " ").title()) for one in held],
-                                      "The territorial context both sides are read in."), chosen)
+            self.app.push_screen(Pick("Choose a Place", [(one, places.get(one) or one) for one in held],
+                                      "Both missals are read as the day is kept there."), chosen)
             return
         offers, sections, hint = self.offers(self.calendar)
         if not offers:
@@ -900,7 +951,7 @@ class Day(MissalSurface):
                     self.load()
 
                 self.app.push_screen(Pick("Confirm Celebration Location", [
-                    ("confirmed", "I confirm: " + label), ("unknown", "Location unknown; leave unresolved")],
+                    ("confirmed", "I confirm: " + label), ("unknown", "Location unknown; show the words in brackets")],
                     "Confirm the actual location of this celebration. This applies only to this date, Mass, form and branch; a shared link does not carry the confirmation."), confirmed)
                 return
             elif kind == "proper-choice":
@@ -964,6 +1015,7 @@ class Day(MissalSurface):
         options = {"orations": self.orations, "bible": self.bible, "ordinary": self.ordinary,
                    "ordinaryLang": self.ordinary_language or self.orations, "textDisplay": self.text_display,
                    "companion": self.companion, "rubrics": self.rubrics, "urlLegacy": self.url_legacy}
+        options.update({key: True for key, attribute in self.OCCASIONS if getattr(self, attribute)})
         options.update({key: value for key, value in chosen.items() if value})
         return options
 
@@ -1135,17 +1187,18 @@ class Day(MissalSurface):
         box.retitle(f"{compared.get('title') or 'Compare'} · {edition} & {peer}")
         language = missal.LANGUAGE_NAMES[self.orations]
         territory = self.compare_territory or "universal"
-        box.border_subtitle = f"Compare · {language} orations · {territory} · V another missal · s territory"
+        place = (compared.get("places") or {}).get(territory) or territory
+        box.border_subtitle = f"Compare · {language} orations · {place} · V another missal · s place"
         widgets = []
         if compared.get("refused"):
             # The page fails closed, and says why (day-reader.js renderFailure).
             ink = Ink().line("This comparison cannot be made as asked", "bold $warning")
             ink.line(compared["refused"], "italic $warning").line()
-            ink.line("Compare reads each missal's own result for the date and pairs their Propers; it does not "
-                     "choose for either side. Leave compare (v) to make a choice on the missal that holds one.",
-                     "italic $text-muted")
-            if compared.get("territories"):
-                ink.line(f"Territories both sides hold: {', '.join(compared['territories'])}", "$text-muted")
+            places = compared.get("places") or {}
+            if places and (self.compare_territory or "universal") not in places:
+                ink.line(f"Press s to choose: {'; '.join(places.values())}.", "$text-muted")
+            else:
+                ink.line("Press v to leave Compare and read each missal on its own.", "$text-muted")
             widgets.append(Static(ink.content()))
         else:
             head = Ink().line(compared.get("longDate") or "", "bold $day-color")
@@ -1405,6 +1458,9 @@ class Day(MissalSurface):
             if row.get("failed"):
                 ink.line(row["failed"], "italic $warning")
                 continue
+            note = collect_note(row)
+            if note:
+                ink.line(note, "italic $text-muted")
             resolved = row.get("resolved") or {}
             form_name = missal.selected_form(row)
             if form_name:
@@ -1415,7 +1471,7 @@ class Day(MissalSurface):
                     ink.line(standing_words(resolved["standing"]), "bold $warning")
                 missal.formulary_gap(ink, row)
                 readable = [one for one in (row.get("branch") or {}).get("readable") or []
-                            if one["key"] != self.resolved_key(row)]
+                            if one["key"] != self.resolved_key(row) and not one.get("collect_only")]
                 if readable:
                     ink("Other formularies to read", "bold").line("  [s]", "bold $hotkey")
                     for option in readable:

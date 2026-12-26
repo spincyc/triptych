@@ -1179,25 +1179,8 @@ printed_common = "Martyrum II loco"
 printed_bracket = 17
 common_mass = "commune-martyrum-tempore-paschali-2"
 mass = "comm-ss-tiburtii-valeriani-maximi-martyrum"
-state = "held"
-blocked_by = "the day carries more than one pointer, or one under a seasonal condition"
-note = """
-STILL HELD, AND THE ENTRY IS NEVERTHELESS NO LONGER A PLACEHOLDER. Read on
-2026-08-02 with the March-April run at printed pp. 505-507. The rubric is
-`Tempore paschali, Missa Sancti tui, de Communi Martyrum II loco [17], cum
-Epistola et Evangelio ex Missa Protexisti, de Communi Martyrum I loco [15], et cum
-orationibus ut infra. Extra tempus paschale, Missa Sapientiam, de Communi
-plurimorum Martyrum II loco [11], cum orationibus pariter ut infra.` - three
-pointers, one of them splitting one Common's chants from another's readings, and
-the calendar schema carries one takes_from per mass. So no pointer is landed and
-all three rows stay held on that ground. But the orations are the same under
-either rubric, all three are marked P, and all three are now on
-`comm-ss-tiburtii-valeriani-maximi-martyrum` in propers.yaml with no takes_from
-beside them, in the shape 01-25 and 02-22 already use. This is the first row in
-this file that is held on the pointer while the day is landed on the orations, and
-it is worth saying because the held count is otherwise read as a count of
-placeholder entries.
-"""
+state = "landed"
+recovered_by = "page image, 2026-12-23"
 
 [[pointers]]
 date = "04-14"
@@ -1211,8 +1194,8 @@ printed_common = "Martyrum I loco"
 printed_bracket = 15
 common_mass = "commune-martyrum-tempore-paschali-1"
 mass = "comm-ss-tiburtii-valeriani-maximi-martyrum"
-state = "held"
-blocked_by = "the day carries more than one pointer, or one under a seasonal condition"
+state = "landed"
+recovered_by = "page image, 2026-12-23"
 
 [[pointers]]
 date = "04-14"
@@ -1226,8 +1209,8 @@ printed_common = "plurimorum Martyrum II loco"
 printed_bracket = 11
 common_mass = "commune-plurimorum-martyrum-2"
 mass = "comm-ss-tiburtii-valeriani-maximi-martyrum"
-state = "held"
-blocked_by = "the day carries more than one pointer, or one under a seasonal condition"
+state = "landed"
+recovered_by = "page image, 2026-12-23"
 
 [[pointers]]
 date = "04-17"
@@ -1431,8 +1414,8 @@ printed_common = "Confessoris Pontificis I loco"
 printed_bracket = 19
 common_mass = "commune-confessoris-pontificis-1"
 mass = "s-antonini-episcopi-confessoris"
-state = "held"
-blocked_by = "the day prints orations of its own, which are not transcribed"
+state = "landed"
+recovered_by = "page image, 2026-12-23"
 
 [[pointers]]
 date = "05-14"
@@ -1843,8 +1826,8 @@ printed_common = "plurimorum Martyrum III loco"
 printed_bracket = 12
 common_mass = "commune-plurimorum-martyrum-3"
 mass = "comm-ss-naboris-felicis-martyrum"
-state = "held"
-blocked_by = "the day prints orations of its own, which are not transcribed"
+state = "landed"
+recovered_by = "page image, 2026-12-23"
 
 [[pointers]]
 date = "07-20"
@@ -2043,8 +2026,8 @@ printed_common = "unius Martyris IV loco"
 printed_bracket = 8
 common_mass = "commune-unius-martyris-4"
 mass = "comm-s-agapiti-martyris"
-state = "held"
-blocked_by = "the day prints orations of its own, which are not transcribed"
+state = "landed"
+recovered_by = "page image, 2026-12-23"
 
 [[pointers]]
 date = "08-19"
@@ -2088,8 +2071,8 @@ printed_common = "plurimorum Martyrum III loco"
 printed_bracket = 12
 common_mass = "commune-plurimorum-martyrum-3"
 mass = "comm-ss-timothei-sociorum-martyrum"
-state = "held"
-blocked_by = "the day prints orations of its own, which are not transcribed"
+state = "landed"
+recovered_by = "page image, 2026-12-23"
 
 [[pointers]]
 date = "08-23"
@@ -2323,8 +2306,8 @@ printed_common = "plurimorum Martyrum I loco"
 printed_bracket = 10
 common_mass = "commune-plurimorum-martyrum-1"
 mass = "comm-ss-mauritii-sociorum-martyrum"
-state = "held"
-blocked_by = "the day prints orations of its own, which are not transcribed"
+state = "landed"
+recovered_by = "page image, 2026-12-23"
 
 [[pointers]]
 date = "09-23"

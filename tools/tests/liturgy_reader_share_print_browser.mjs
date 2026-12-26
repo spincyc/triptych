@@ -88,6 +88,7 @@ function assertShortOrdinaryPdf(pages, bbox, owners) {
   const text = compactPages.join('');
   const pageAt = offset => starts.findLastIndex(start => start <= offset);
   const joins = [];
+  let after = 0;
   for (const [index, [key, latinTail, englishTail]] of SHORT_ORDINARY_PRINT.entries()) {
     const id = 'ordinary-element/praeparatio/' + key;
     const owner = owners[index];
@@ -95,16 +96,16 @@ function assertShortOrdinaryPdf(pages, bbox, owners) {
     assert.equal(owner.noteId, id, 'Study note belongs to its own Ordinary event');
     assert.equal(owner.noteLast, true, id);
     assert.deepEqual(owner.sides.map(side => side.lang), ['la','en']);
-    assert.equal(owner.noteLanguage, 'en', 'this fixture selects the English Ordinary');
-    assert.deepEqual({language:owner.noteLanguage,sourceId:owner.noteSourceId,
-      relation:owner.noteRelation,collation:owner.noteCollation}, owner.selected,
-      'own Study facts describe the actual selected source witness');
-    const heading = new RegExp('Study notes for ' + id + '(?=\\s|$)');
-    const matches = normalized.map((page, index) => heading.test(page) ? index : -1)
-      .filter(index => index >= 0);
-    assert.equal(matches.length, 1, 'exactly one own Study heading for ' + id);
-    const page = normalized[matches[0]], at = page.search(heading);
-    const noteAt = starts[matches[0]] + compactPdfText(page.slice(0, at)).length;
+    assert.equal(owner.selected?.language, 'en', 'this fixture selects the English Ordinary');
+    assert.ok(owner.noteHeading.startsWith('Study notes for ') && !owner.noteText.includes(id),
+      id + ' note is in words, not identifiers');
+    // The notes stand in the order of the Mass; each is printed whole on one page.
+    const noteText = compactPdfText(owner.noteText);
+    const noteAt = text.indexOf(noteText, after);
+    assert.ok(noteAt >= 0, 'own Study note is printed for ' + id);
+    after = noteAt + noteText.length;
+    const notePage = pageAt(noteAt);
+    assert.equal(pageAt(after - 1), notePage, id + ' own Study note stays on one page');
     // Bind repeated words to their authored language-label interval. The
     // English Kyrie/Christe body also repeats the Latin spoken words.
     const ranges = [], sideProof = [];
@@ -140,20 +141,14 @@ function assertShortOrdinaryPdf(pages, bbox, owners) {
       assert.equal(pageAt(tailAt + tail.length - 1), tailPage);
       assert.equal(creditPage, tailPage, id + ' source credit stays on its body-tail page');
       assert.equal(pageAt(creditAt + credit.length - 1), tailPage);
-      if (side.lang === owner.noteLanguage) {
-        assert.equal(side.sourceId, owner.noteSourceId);
-        assert.equal(tailPage, matches[0], id + ' selected-language tail and own Study note share a page');
+      if (side.lang === owner.selected.language) {
+        assert.equal(side.sourceId, owner.selected.sourceId);
+        assert.equal(tailPage, notePage, id + ' selected-language tail and own Study note share a page');
       }
       sideProof.push({language:side.lang,labelPage:pageAt(range.labelAt) + 1,
         tailPage:tailPage + 1,creditPage:creditPage + 1});
     }
-    assert.ok(compactPdfText(page.slice(at)).includes(
-      compactPdfText('ordinary-structure: roman-1962/praeparatio/' + key)),
-      id + ' own Study facts remain with their heading');
-    assert.ok(compactPdfText(page.slice(at)).includes(compactPdfText('Language ' + owner.noteLanguage)) &&
-      compactPdfText(page.slice(at)).includes(compactPdfText('Witness ' + owner.noteSourceId)),
-      id + ' printed note identifies its selected language and witness');
-    joins.push({id,page:matches[0] + 1,noteLanguage:owner.noteLanguage,sides:sideProof});
+    joins.push({id,page:notePage + 1,noteLanguage:owner.selected.language,sides:sideProof});
   }
   const interiorWordBottoms = assertNoSparseInteriorPages(pages, bbox, 'Study');
   return {pages:pages.length,joins,interiorWordBottoms};
@@ -398,11 +393,7 @@ try {
     assert.equal(await evaluate(cdp, 'location.href'), before);
     const expectedPrint = await evaluate(cdp, `(() => ({
       mode: document.querySelector('.reader-instrument').dataset.readerMode,
-      studyNotes: document.querySelectorAll('#reader-document .study-event').length,
-      studySources: [...document.querySelectorAll('#reader-document .study-event dt, #reader-document .study-overview dt')]
-        .filter((node) => node.textContent.trim() === 'Source record').length,
-      compareSources: [...document.querySelectorAll('#reader-document .compare-evidence')]
-        .filter((node) => node.textContent.trim().startsWith('Source records:')).length
+      studyNotes: document.querySelectorAll('#reader-document .study-event:not([hidden])').length
     }))()`);
     assert.equal(expectedPrint.mode, state.requestedMode);
     await cdp.send('Emulation.setEmulatedMedia', { media: 'print' });
@@ -454,25 +445,19 @@ try {
     const pages = pdfText.split('\f').filter((page) => page.trim());
     assert.ok(pages.length > 0 && pages.every((page) => page.trim().length > 80),
       'no detached or empty PDF page');
-    if (state.requestedMode === 'compare') {
-      assert.ok(pages.every((page) => !/^\s*Source records:/.test(page)),
-        'a printed source credit cannot begin a page by itself');
-    }
     assert.match(pages[0], new RegExp(entrance.toUpperCase() + ' · ' +
       state.requestedMode.toUpperCase()));
     assert.doesNotMatch(pdfText, /Share link|Print dialog opened/);
     if (entrance === 'day') {
       assert.match(pdfText, /Sunday 22 November 2026/);
       if (state.requestedMode === 'compare') {
-        assert.match(pdfText, /Territorial context: universal/);
-        assert.match(pdfText, /Calendar results on this date/);
-      } else assert.match(pdfText, /Calendar result/);
+        assert.match(pdfText, /calendar kept throughout the\s+Church/);
+        assert.match(pdfText, /Two missals, side by side/);
+      } else assert.match(pdfText, /this calendar appoints/);
     } else if (state.requestedMode === 'compare') {
       assert.match(pdfText, /Trinity Sunday/);
-      assert.match(pdfText, /trinity/);
     } else {
       assert.match(pdfText, /First Sunday of Advent/);
-      assert.match(pdfText, /advent-1/);
     }
     if (state.requestedMode === 'study') {
       assert.ok(pages.every((page) => !/^Study notes for /.test(page.trimStart().split('\n')[0])),
@@ -480,14 +465,11 @@ try {
       assert.ok(expectedPrint.studyNotes > 0);
       assert.equal((pdfText.match(/Study notes for /g) || []).length,
         expectedPrint.studyNotes);
-      assert.equal((pdfText.match(/Source record/g) || []).length,
-        expectedPrint.studySources);
-      assert.match(pdfText, /Coverage/);
+      assert.doesNotMatch(pdfText, /Source record|Record details/);
+      assert.match(pdfText, /What is shown/);
     } else {
-      assert.ok(expectedPrint.compareSources > 0);
-      assert.equal((pdfText.match(/Source records:/g) || []).length,
-        expectedPrint.compareSources);
-      assert.match(pdfText, /Compare corresponding Propers/);
+      assert.doesNotMatch(pdfText, /Source records|Record details/);
+      if (entrance !== 'day') assert.match(pdfText, /The same parts of the Mass, side by side/);
       assert.match(pdfText, /Entrance antiphon/);
       assert.match(pages.at(-1), /Prayer after Communion/);
     }
@@ -588,15 +570,12 @@ try {
             const n=[...d.querySelectorAll('[data-semantic-event-id]')].find(n=>n.dataset.semanticEventId===id);
             const note=n?.querySelector(':scope > .study-event');
             const pair=n?.querySelector(':scope > .text-pair');
-            const fact=label=>[...note?.querySelectorAll('.study-facts > dt')||[]]
-              .find(dt=>dt.textContent===label)?.nextElementSibling?.textContent||null;
             const selected=debug.semantic?.events.find(event=>event.id===id)?.selected;
             return {id,exists:Boolean(n),noteId:note?.dataset.studyEventId||null,
+              noteHeading:note?.querySelector('h3')?.textContent||'',
               noteLast:Boolean(note&&n.lastElementChild===note),
-              noteLanguage:fact('Language'),noteSourceId:fact('Witness'),
-              noteRelation:fact('Witness relation'),noteCollation:fact('Collation'),
-              selected:selected&&{language:selected.language,sourceId:selected.sourceId,
-                relation:selected.relation,collation:selected.collation},
+              noteText:note?.textContent||'',
+              selected:selected&&{language:selected.language,sourceId:selected.sourceId},
               sides:[...pair?.querySelectorAll(':scope > .text-side')||[]].map(side=>{
                 const body=side.querySelector(':scope > .text-side-body');
                 const spoken=[...body?.querySelectorAll('.ordinary-turn-text')||[]].at(-1)||

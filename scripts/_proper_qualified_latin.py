@@ -76,12 +76,22 @@ def _legacy_passage_exact(passage, artifact):
 # token that merely shares such a key (good-friday Improperia) is not theirs;
 # a row that reuses any of their bodies, carriers, sources or markers still is.
 GENERAL_QUALIFIED_BASIS = "qualified-public-domain"
+# Nor is a public-domain body of the older Missal at the same place (Improperia
+# before 1955): it was read on the Bonn witness, which no roman-1962 row cites.
+PRE_1955_WITNESS = ("passage.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-"
+                    "editio-28-iuxta-typicam-1920.")
+
+
+def _stands_alone(row):
+    basis, read_on = row.get("publication_basis"), row.get("verification_source_id")
+    return basis == GENERAL_QUALIFIED_BASIS or (
+        basis == "public-domain" and isinstance(read_on, str) and read_on.startswith(PRE_1955_WITNESS))
 
 
 def _finite_20261029_claims(row):
     if not finite_20261029.claims_row(row):
         return False
-    if not isinstance(row, dict) or row.get("publication_basis") != GENERAL_QUALIFIED_BASIS:
+    if not isinstance(row, dict) or not _stands_alone(row):
         return True
     return finite_20261029.claims_row(
         {field: value for field, value in row.items() if field not in KEY_FIELDS})

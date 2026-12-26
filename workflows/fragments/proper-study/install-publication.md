@@ -35,12 +35,12 @@ canonical publication marker using the primary-provider rule in
 to absent PDFs.
 
 Once all three output declarations and release decisions exist, run
-`tools/tpt web-edition check --leaf {provider}/{proper}`. Then record and check
-the complete browser products with `tools/browser-products record` and
-`tools/browser-products check`, following `guidance/web-data.md`. This is the
-aggregate publication checkpoint, including source, Catena/paragraph and web
-reader families; source registration checked only its strict working projection.
-Do not adopt a partial descriptor or bypass a failed family. Ordinary leaf
+`tools/tpt web-edition check --leaf {provider}/{proper}`. Do not build the
+browser data, the site or a release here. They cover the whole repository, and
+the push that publishes this guide builds them once for every guide it carries:
+`make prepare-browser-data` under `guidance/web-data.md`, `make check-sources`,
+then the deployment gates in `AGENTS.md`. Say in your result that they are
+owed. Ordinary leaf
 publications do not rewrite `release/public-alpha.json` or its rights record.
 Record completed source and web reviews and publication facts in the production
 audit using actual engine results and receipts, never invented acceptance.

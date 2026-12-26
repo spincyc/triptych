@@ -174,7 +174,7 @@ try {
     assert.match(value.notice, /Separate source choices remain open: Presentation Candle Lighting, Presentation Procession Chant/);
     assert.equal(value.semantic.calendarResults, null);
     assert.match(value.cells[0], /Luke 2:22-40/); assert.match(value.cells[1], /Luke 2:22-32/);
-    assert.ok(value.cells.every(text => /Bible reconstruction/.test(text)));
+    assert.ok(value.cells.every(text => /Set from the Bible/.test(text)));
     assert.deepEqual(value.contents, value.semantic.units.map(unit => 'compare/proper/' + unit.semanticSlot));
     projections.push(value.semantic);
   }
@@ -187,7 +187,7 @@ try {
   assert.deepEqual(await evaluate(cdp, `[document.getElementById('reader-compare-alternative').value, document.getElementById('reader-compare-peer-alternative').value]`), ['', '']);
   await choose('#reader-compare-alternative', shorter); await choose('#reader-compare-peer-alternative', shorter); await click('#compare-setup .surface-apply');
   assert.equal(await evaluate(cdp, 'propersReaderDebug.state.requestedMode'), 'read');
-  assert.match(await evaluate(cdp, 'document.getElementById("compare-setup-note").textContent'), /different source reading alternatives/);
+  assert.match(await evaluate(cdp, 'document.getElementById("compare-setup-note").textContent'), /different readings/);
   await choose('#reader-compare-peer-alternative', longer); await click('#compare-setup .surface-apply'); await ready();
   assert.equal(await evaluate(cdp, 'propersReaderDebug.state.comparison.dimension'), 'reading-alternative');
   assert.equal(await evaluate(cdp, 'propersReaderDebug.state.semanticLocation.eventId'), 'compare/proper/gospel');
@@ -205,9 +205,9 @@ try {
   const text = execFileSync('/usr/bin/pdftotext', [pdfPath, '-'], { encoding: 'utf8' });
   assert.match(text, /The Presentation of the Lord/); assert.match(text, /postconciliar/);
   assert.match(text, /Longer reading/); assert.match(text, /Shorter reading/);
-  assert.match(text, /Luke 2:22-40/); assert.match(text, /Luke 2:22-32/); assert.match(text, /Bible reconstruction/);
+  assert.match(text, /Luke 2:22-40/); assert.match(text, /Luke 2:22-32/); assert.match(text, /Set from the Bible/);
   assert.match(text, /proper-choice-option|presentation-lord/);
-  assert.doesNotMatch(text, /Share link|Compare this formulary|Primary reading alternative/);
+  assert.doesNotMatch(text, /Share link|Compare this Mass|Primary reading alternative/);
   await cdp.send('Emulation.setEmulatedMedia', { media: 'screen' });
   assertions.push('print preserves independent source identities and Bible-reconstruction qualifications without interactive controls');
 

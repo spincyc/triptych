@@ -16,7 +16,7 @@ const modulePath = (name) => resolve(CANDIDATE, 'src/web/browser/liturgy', name)
 const State = require(modulePath('reader-state.js'));
 const Adapters = require(modulePath('reader-state-adapters.js'));
 const Compare = require(modulePath('reader-comparison.js'));
-const Actions = require(modulePath('reader-share-print.js'));
+const Preferences = require(modulePath('reader-preferences.js'));
 const read = (name) => readProductJSON(ROOT, name);
 
 class Element {
@@ -128,14 +128,14 @@ test('missing restricted and selected-witness gaps preserve held Latin without b
     const node=render(p,{translationWitness:p.translations.length?'other-witness':null});
     assert.match(sides(node)[0].textContent,/Latin sentinel/);
     assert.doesNotMatch(sides(node)[1].textContent,/English sentinel|Latin sentinel/);
-    assert.match(sides(node)[1].textContent,/unavailable|selected witness/);
+    assert.match(sides(node)[1].textContent,/Not translated here yet|may not be published here|does not have this text/);
   }
 });
 
 test('a missing Latin body never suppresses held English and both missing sides stay explicit', () => {
   const p=owner({text:null,latin:{withheld:true,state:'rights-restricted'}});
   const node=render(p);
-  assert.match(sides(node)[0].textContent,/Latin text unavailable.*not publishable/);
+  assert.match(sides(node)[0].textContent,/The Latin text may not be published here\./);
   assert.match(sides(node)[1].textContent,/English sentinel/);
   assert.equal(classes(node,'composed').length,1);
   const empty=render(owner({text:null,translations:[],latin:{withheld:true,state:'rights-restricted'},untranslated:[{lang:'en',state:'unavailable'}]}));
@@ -160,7 +160,7 @@ test('selected cycles stay isolated, including their language absences', () => {
   const p=owner({text:null,translations:[],cycles:{A:{text:'Cycle A Latin.',translations:[{lang:'en',source_id:'a',rights:'public-domain',text:'Cycle A English.'}]},B:{text:'Cycle B Latin.',translations:[],untranslated:[{lang:'en',state:'unavailable'}]}}});
   const node=render(p,{cycle:'B'});
   assert.match(node.textContent,/Cycle B Latin/); assert.doesNotMatch(node.textContent,/Cycle A/);
-  assert.match(node.textContent,/English translation unavailable for this cycle/);
+  assert.match(node.textContent,/Not translated here yet\./);
 });
 
 test('Ordinary pairs preserve one semantic owner and independent turn/gloss structure', () => {
@@ -184,18 +184,18 @@ test('Ordinary missing languages and coequal witnesses do not borrow or choose b
   const element={kind:'prayer',name:'Synthetic prayer',absent:{latin:'no-latin'},translations:[{lang:'en',source_id:'w1',rights:'public-domain',text:'First English.'},{lang:'en',source_id:'w2',rights:'public-domain',text:'Second English.'}]};
   production.Ordinary.configure({ordinaryLang:'en',textDisplay:'latin-and-selected'});
   const node=production.Ordinary.renderElement(element,file);
-  assert.match(sides(node)[0].textContent,/Latin has not been sourced/);
+  assert.match(sides(node)[0].textContent,/The Latin is not given here yet\./);
   assert.match(sides(node)[1].textContent,/no witness was selected/);
   assert.doesNotMatch(node.textContent,/First English|Second English/);
 });
 
 test('text-free sharing preserves explicit display and semantic location without altering comparison peers', () => {
   const location={href:'https://example.test/liturgy/index.html'+identity+'&mode=compare&compare=oration-language&peer-orations=la'};
-  const url=Actions.textDisplayUrl(location,'latin-and-selected',{kind:'event',id:'compare/proper/collect'});
+  const url=Preferences.addressWith(location,{'text-display':'latin-and-selected'},[],{kind:'event',id:'compare/proper/collect'});
   const params=new URL(url).hash;
   assert.match(params,/text-display=latin-and-selected/); assert.match(params,/peer-orations=la/);
   assert.match(params,/location=compare%2Fproper%2Fcollect/); assert.doesNotMatch(location.href,/text-display/);
-  assert.throws(()=>Actions.textDisplayUrl(location,'bad'),/Invalid/);
+  assert.doesNotMatch(new URL(Preferences.addressWith({href:url},{'text-display':null})).hash,/text-display/);
 });
 
 test('primary semantic identity selection order and coverage stay unchanged by accompaniment', () => {

@@ -1,0 +1,46 @@
+# Auditoría de derivación: La primera novena: de la Ascensión a Pentecostés — Devocionario diario
+
+- **Hoja del devocionario:** `src/gemini/devotions/es-us/novenas/00-ascension-to-pentecost-daily-prayer/`
+- **Guía rectora y única propietaria:** `src/gemini/devotions/es-us/novenas/00-ascension-to-pentecost/`
+- **Clase y tipo de documento:** `novena-companion` / `novena-v1` (`title-page = "companion"`)
+- **Idioma:** `es-US`
+- **Procedencia heredada:** `\AIInheritedGenerationMetadata{devotions/es-us/novenas/00-ascension-to-pentecost}`
+- **Fecha de revisión:** `2026-12-25`
+
+## Prueba de propiedad única y derivación mecánica
+
+Este devocionario diario no posee directorio local `prayers/` ni define ninguna oración alternativa, abreviada o modificada. Cada uno de los trece fragmentos canónicos de oración vocal (oraciones comunes, dos cantos de Pentecostés, tres oraciones históricas del Misal romano y nueve salmos diarios íntegros) se importa literalmente mediante `\input` desde `src/gemini/devotions/es-us/novenas/00-ascension-to-pentecost/prayers/`. Toda la exposición bíblica, patrística, histórica, teológica, de calendario, de indulgencias y bibliográfica permanece exclusivamente en la guía completa; aquí figuran solo la portada de devocionario, las rúbricas mínimas ejecutables, los nueve encabezados diarios con su centro bíblico y un apéndice compacto `Alcance y estado` que remite a la guía rectora.
+
+Véanse en `../00-ascension-to-pentecost/research/` los registros rectores `scope.md`, `prayer-inventory.md`, `source-audit.md` y `renderings.toml`. Las entradas de `research/source-bindings.toml` de este devocionario recogen únicamente el subconjunto verificado de testigos y controles textuales de las oraciones vocales importadas, con huellas `source_fingerprint` idénticas a las de la guía rectora.
+
+## Mapa exacto 1 a 1 de fragmentos canónicos, títulos y rúbricas
+
+| Ubicación en el devocionario | Función y título / rúbrica | Fuente canónica importada o correspondencia exacta en la guía | Identidad textual |
+| --- | --- | --- | --- |
+| Portada (`main.tex`) | Bloque de portada (`\recitationcompaniontitle`) | `src/gemini/devotions/es-us/novenas/shared/recitation-companion-format.tex` + `src/common/document-types/novena-v1/title-page/companion.tex` | Plantilla mecánica compartida |
+| `sections/01-orden-y-oraciones-comunes.tex` | Aviso (`\recitationcompanionnotice`) y orden diario en 6 pasos | Corresponde 1 a 1 a `00-ascension-to-pentecost/sections/01-orden-comun.tex` | Rúbrica ejecutable mínima, sin exposición independiente |
+| `sections/01-orden-y-oraciones-comunes.tex` (`\subsection{Oraciones comunes}`) | Señal de la cruz, Padrenuestro y Gloria al Padre (impresos una sola vez) | `src/gemini/devotions/es-us/novenas/00-ascension-to-pentecost/prayers/oraciones-comunes.tex` | Identidad literal exacta por `\input` |
+| `sections/01-orden-y-oraciones-comunes.tex` (`\subsection{Himno diario: \latin{Veni, Creator Spiritus}}`) | Himno diario *Veni, Creator Spiritus* (impreso una sola vez) | `src/gemini/devotions/es-us/novenas/00-ascension-to-pentecost/prayers/veni-creator.tex` | Identidad literal exacta por `\input` |
+| `sections/02-nueve-dias.tex` (`\recitationday{1}`) | Día 1: Elevar el corazón hacia el Señor resucitado (`Hch 1, 1–11; Lc 24, 49–53; Sal 46 (47)`) | Título y centro bíblico de `days/01-promesa-ascension.tex`; oración `prayers/day-01-salmo-46.tex` | Identidad literal exacta por `\input` |
+| `sections/02-nueve-dias.tex` (`\recitationday{2}`) | Día 2: Unánimes en la oración con María en el Cenáculo (`Hch 1, 12–14; Sal 23 (24)`) | Título y centro bíblico de `days/02-cenaculo-con-maria.tex`; oración `prayers/day-02-salmo-23.tex` | Identidad literal exacta por `\input` |
+| `sections/02-nueve-dias.tex` (`\recitationday{3}`) | Día 3: Fidelidad vigilante y servicio sincero en la espera (`Jn 15, 26–16, 4; 1 Pe 4, 7–11; Sal 66 (67)`) | Título y centro bíblico de `days/03-servicio-sincero.tex`; oración `prayers/day-03-salmo-66.tex` | Identidad literal exacta por `\input` |
+| `sections/02-nueve-dias.tex` (`\recitationday{4}`) | Día 4: Corazón limpio y protección en la prueba (`Hch 1, 15–26; Sal 50 (51), 12–14`) | Título y centro bíblico de `days/04-purificacion-y-proteccion.tex`; oración `prayers/day-04-salmo-50.tex` | Identidad literal exacta por `\input` |
+| `sections/02-nueve-dias.tex` (`\recitationday{5}`) | Día 5: Guiados a la verdad plena por el Espíritu de verdad (`Jn 14, 15–17. 26; 16, 12–15; Sal 142 (143)`) | Título y centro bíblico de `days/05-espiritu-de-verdad.tex`; oración `prayers/day-05-salmo-142.tex` | Identidad literal exacta por `\input` |
+| `sections/02-nueve-dias.tex` (`\recitationday{6}`) | Día 6: Creados por su sabiduría, gobernados por su providencia (`Is 11, 1–3; Sab 1, 7; 1 Cor 2, 10–12; Sal 83 (84)`) | Título y centro bíblico de `days/06-sabiduria-y-providencia.tex`; oración `prayers/day-06-salmo-83.tex` | Identidad literal exacta por `\input` |
+| `sections/02-nueve-dias.tex` (`\recitationday{7}`) | Día 7: El templo vivo y los frutos del Espíritu (`1 Cor 3, 16–17; 6, 19–20; Rom 5, 5; Gál 5, 22–25; Ef 4, 30; Sal 62 (63)`) | Título y centro bíblico de `days/07-templo-vivo-y-frutos.tex`; oración `prayers/day-07-salmo-62.tex` | Identidad literal exacta por `\input` |
+| `sections/02-nueve-dias.tex` (`\recitationday{8}`) | Día 8: Congregados en un solo Cuerpo en la unidad y la paz (`Jn 17, 20–23; Hch 4, 31–33; Ef 4, 1–6; Sal 95 (96)`) | Título y centro bíblico de `days/08-unidad-de-la-iglesia.tex`; oración `prayers/day-08-salmo-95.tex` | Identidad literal exacta por `\input` |
+| `sections/02-nueve-dias.tex` (`\recitationday{9}`) | Día 9: Vigilia de Pentecostés: esplendor de luz y lenguas de fuego (`Hch 2, 1–13; Jl 2, 28–32; Rom 8, 14–17; Sal 28 (29)`) | Título y centro bíblico de `days/09-vigilia-de-pentecostes.tex`; oración `prayers/day-09-salmo-28.tex` | Identidad literal exacta por `\input` |
+| `sections/03-secuencia-y-oraciones-historicas.tex` | Rúbrica del Domingo de Pentecostés y secuencia *Veni, Sancte Spiritus* | Rúbrica de `sections/20-himnos-y-oraciones-recibidas.tex`; oración `prayers/veni-sancte.tex` | Identidad literal exacta por `\input` |
+| `sections/03-secuencia-y-oraciones-historicas.tex` | Tres oraciones históricas del Misal romano (Ascensión, Vigilia de la Ascensión, Poscomunión de Pentecostés) | `src/gemini/devotions/es-us/novenas/00-ascension-to-pentecost/prayers/oraciones-misal-historico.tex` | Identidad literal exacta por `\input` |
+| `appendices/90-alcance-y-estado.tex` | Aviso compacto de relación con la guía, numeración de salmos, falta de aprobación y derechos | Remite a `00-ascension-to-pentecost/appendices/90-alcance-calendario-precisiones.tex` | Sin exposición teológica ni ensayo de calendario independiente |
+
+## Dependencias y verificación
+
+- **Declaración en `publication.toml`:** Declara `source-bindings` (`research/source-bindings.toml`), `daily-prayers` (`src/gemini/devotions/es-us/novenas/00-ascension-to-pentecost/prayers/day-*.tex`) y los cuatro archivos de `common-prayers` (`oraciones-comunes.tex`, `veni-creator.tex`, `veni-sancte.tex`, `oraciones-misal-historico.tex`), cubriendo los 13 fragmentos canónicos exactamente una vez.
+- **Generación de `main.tex`:** Generado mecánicamente con `tools/document-types refresh --leaf gemini/devotions/es-us/novenas/00-ascension-to-pentecost-daily-prayer`.
+- **Validación automática (`2026-12-25`):**
+  - `tools/document-schema check --provider gemini --document devotions/es-us/novenas/00-ascension-to-pentecost-daily-prayer --phase content --run-gates`: `1 documents, 1 outputs: 0 content schema errors.` (comprueba el orden estricto 1–9 de `\recitationday`, la importación única de los 9 salmos diarios canónicos, la ausencia de fragmentos locales en `prayers/` y las declaraciones de `publication.toml`).
+  - `tools/check-generation-metadata --provider gemini --document devotions/es-us/novenas/00-ascension-to-pentecost-daily-prayer`: `Generation metadata valid: 0 canonical record(s), 1 inherited record(s).`
+  - `tools/check-web-edition --provider gemini --document devotions/es-us/novenas/00-ascension-to-pentecost-daily-prayer`: `Web-edition declarations valid: 0 eligible, 1 conditional, 0 ineligible.`
+  - `tools/check-content-preflight --provider gemini --document devotions/es-us/novenas/00-ascension-to-pentecost-daily-prayer`: 0 errores en todas las comprobaciones aplicables (`bindings-valid`: 19 bindings registrados y con huellas verificadas; `citation-format`, `english-leakage`, `house-voice`, `identifiers-resolve`, `quotation-sources`, `restricted-not-reproduced` y `spanish-verb-forms` en verde sobre los 5 archivos `.tex` del devocionario); únicamente `references-used` y `unquoted-not-quoted` informan la ausencia prevista de sección `Referencias` propia de un devocionario diario condensado.
+  - Verificación programática adicional (`2026-12-25`): coincidencia 1 a 1 de los 9 títulos diarios y centros bíblicos con `00-ascension-to-pentecost/days/01-*.tex`–`09-*.tex`, importación literal exacta y única de los 13 archivos canónicos de `00-ascension-to-pentecost/prayers/`, coincidencia exacta de las 19 huellas `source_fingerprint` con la guía rectora, y 0 apariciones de `eBible`, `latVUC`, `\begin{quote}`, sujetos autorreferenciales ni directorio `prayers/` local.

@@ -1,0 +1,429 @@
+# Titles a Bible prints inside its numbered verses.
+#
+# The Vulgate and the Bibles that follow it count a psalm's title as its first
+# verse, or as the opening of it. A citation of Psalm 22:1-6 therefore reaches
+# "A psalm for David", which is a heading and not part of the prayer. This
+# record says which words are heading, so a page can set them apart or leave
+# them out. It removes nothing: the words stay in every Bible file.
+#
+# `whole` lists verses that are nothing but title. `begins` gives, for a verse
+# that opens with one, the first words of the verse proper; everything before
+# them is title. `scripts/_verse_titles.py` checks each against the Bible's own
+# text and gives the browser the position. Bibles that leave titles unnumbered
+# print none inside a verse and are not listed. Every row was read in the
+# edition it names, on 23 December 2026.
+schema = 1
+
+[[editions]]
+id = "clementine-vulgate"
+whole = [
+    "Ps 3:1", "Ps 4:1", "Ps 5:1", "Ps 6:1", "Ps 7:1", "Ps 8:1", "Ps 9:1", "Ps 10:1", "Ps 11:1",
+    "Ps 17:1", "Ps 18:1", "Ps 19:1", "Ps 20:1", "Ps 21:1", "Ps 29:1", "Ps 30:1", "Ps 33:1",
+    "Ps 35:1", "Ps 37:1", "Ps 38:1", "Ps 39:1", "Ps 40:1", "Ps 41:1", "Ps 43:1", "Ps 44:1",
+    "Ps 45:1", "Ps 46:1", "Ps 47:1", "Ps 48:1", "Ps 50:1", "Ps 50:2", "Ps 51:1", "Ps 51:2",
+    "Ps 53:1", "Ps 53:2", "Ps 54:1", "Ps 55:1", "Ps 56:1", "Ps 57:1", "Ps 58:1", "Ps 59:1",
+    "Ps 59:2", "Ps 60:1", "Ps 61:1", "Ps 62:1", "Ps 63:1", "Ps 64:1", "Ps 66:1", "Ps 67:1",
+    "Ps 68:1", "Ps 69:1", "Ps 71:1", "Ps 74:1", "Ps 75:1", "Ps 76:1", "Ps 79:1", "Ps 80:1",
+    "Ps 82:1", "Ps 83:1", "Ps 84:1", "Ps 87:1", "Ps 88:1", "Ps 91:1", "Ps 99:1", "Ps 101:1",
+    "Ps 107:1", "Ps 108:1", "Ps 139:1", "Ps 141:1", "Ps 145:1",
+]
+
+[editions.begins]
+"Ps 12:1" = "Usquequo, Domine, oblivisceris me"
+"Ps 13:1" = "Dixit insipiens in corde"
+"Ps 14:1" = "Domine, quis habitabit in"
+"Ps 15:1" = "Conserva me, Domine, quoniam"
+"Ps 16:1" = "Exaudi, Domine, justitiam meam;"
+"Ps 22:1" = "Dominus regit me, et"
+"Ps 23:1" = "Domini est terra, et"
+"Ps 24:1" = "Ad te, Domine, levavi"
+"Ps 25:1" = "Judica me, Domine, quoniam"
+"Ps 26:1" = "Dominus illuminatio mea et"
+"Ps 27:1" = "Ad te, Domine, clamabo;"
+"Ps 28:1" = "Afferte Domino, filii Dei,"
+"Ps 31:1" = "Beati quorum remissæ sunt"
+"Ps 32:1" = "Exsultate, justi, in Domino;"
+"Ps 34:1" = "Judica, Domine, nocentes me;"
+"Ps 36:1" = "Noli æmulari in malignantibus,"
+"Ps 42:1" = "Judica me, Deus, et"
+"Ps 49:1" = "Deus deorum Dominus locutus"
+"Ps 52:1" = "Dixit insipiens in corde"
+"Ps 65:1" = "Jubilate Deo, omnis terra;"
+"Ps 70:1" = "In te, Domine, speravi;"
+"Ps 72:1" = "Quam bonus Israël Deus,"
+"Ps 73:1" = "Ut quid, Deus, repulisti"
+"Ps 77:1" = "Attendite, popule meus, legem"
+"Ps 78:1" = "Deus, venerunt gentes in"
+"Ps 81:1" = "Deus stetit in synagoga"
+"Ps 85:1" = "Inclina, Domine, aurem tuam"
+"Ps 86:1" = "Fundamenta ejus in montibus"
+"Ps 89:1" = "Domine, refugium factus es"
+"Ps 90:1" = "Qui habitat in adjutorio"
+"Ps 92:1" = "Dominus regnavit, decorem indutus"
+"Ps 93:1" = "Deus ultionum Dominus; Deus"
+"Ps 94:1" = "Venite, exsultemus Domino; jubilemus"
+"Ps 95:1" = "Cantate Domino canticum novum;"
+"Ps 96:1" = "Dominus regnavit: exsultet terra;"
+"Ps 97:1" = "Cantate Domino canticum novum,"
+"Ps 98:1" = "Dominus regnavit: irascantur populi;"
+"Ps 100:1" = "Misericordiam et judicium cantabo"
+"Ps 102:1" = "Benedic, anima mea, Domino,"
+"Ps 103:1" = "Benedic, anima mea, Domino:"
+"Ps 104:1" = "Confitemini Domino, et invocate"
+"Ps 105:1" = "Confitemini Domino, quoniam bonus,"
+"Ps 106:1" = "Confitemini Domino, quoniam bonus,"
+"Ps 109:1" = "Dixit Dominus Domino meo:"
+"Ps 110:1" = "Confitebor tibi, Domine, in"
+"Ps 111:1" = "Beatus vir qui timet"
+"Ps 112:1" = "Laudate, pueri, Dominum; laudate"
+"Ps 113:1" = "In exitu Israël de"
+"Ps 114:1" = "Dilexi, quoniam exaudiet Dominus"
+"Ps 115:1" = "Credidi, propter quod locutus"
+"Ps 116:1" = "Laudate Dominum, omnes gentes;"
+"Ps 117:1" = "Confitemini Domino, quoniam bonus,"
+"Ps 118:1" = "Aleph* Beati immaculati in"
+"Ps 119:1" = "Ad Dominum cum tribularer"
+"Ps 120:1" = "Levavi oculos meos in"
+"Ps 121:1" = "Lætatus sum in his"
+"Ps 122:1" = "Ad te levavi oculos"
+"Ps 123:1" = "Nisi quia Dominus erat"
+"Ps 124:1" = "Qui confidunt in Domino,"
+"Ps 125:1" = "In convertendo Dominus captivitatem"
+"Ps 126:1" = "Nisi Dominus ædificaverit domum,"
+"Ps 127:1" = "Beati omnes qui timent"
+"Ps 128:1" = "Sæpe expugnaverunt me a"
+"Ps 129:1" = "De profundis clamavi ad"
+"Ps 130:1" = "Domine, non est exaltatum"
+"Ps 131:1" = "Memento, Domine, David, et"
+"Ps 132:1" = "Ecce quam bonum et"
+"Ps 133:1" = "Ecce nunc benedicite Dominum,"
+"Ps 134:1" = "Laudate nomen Domini; laudate,"
+"Ps 135:1" = "Confitemini Domino, quoniam bonus,"
+"Ps 136:1" = "Super flumina Babylonis illic"
+"Ps 137:1" = "Confitebor tibi, Domine, in"
+"Ps 138:1" = "Domine, probasti me, et"
+"Ps 140:1" = "Domine, clamavi ad te:"
+"Ps 142:1" = "Domine, exaudi orationem meam;"
+"Ps 143:1" = "Benedictus Dominus Deus meus,"
+"Ps 144:1" = "Exaltabo te, Deus meus"
+"Ps 146:1" = "Laudate Dominum, quoniam bonus"
+"Ps 147:1" = "Lauda, Jerusalem, Dominum; lauda"
+"Ps 148:1" = "Laudate Dominum de cælis;"
+"Ps 149:1" = "Cantate Domino canticum novum;"
+"Ps 150:1" = "Laudate Dominum in sanctis"
+"Ecclus 1:1" = "Omnis sapientia a Domino Deo est"
+"Lam 1:1" = "Aleph* Quomodo sedet sola civitas"
+
+[[editions]]
+id = "catholic-public-domain-version"
+whole = [
+    "Ps 3:1", "Ps 4:1", "Ps 5:1", "Ps 6:1", "Ps 7:1", "Ps 8:1", "Ps 9:1", "Ps 10:1", "Ps 11:1",
+    "Ps 17:1", "Ps 18:1", "Ps 19:1", "Ps 20:1", "Ps 21:1", "Ps 29:1", "Ps 30:1", "Ps 33:1",
+    "Ps 35:1", "Ps 37:1", "Ps 38:1", "Ps 39:1", "Ps 40:1", "Ps 41:1", "Ps 43:1", "Ps 44:1",
+    "Ps 45:1", "Ps 46:1", "Ps 47:1", "Ps 48:1", "Ps 50:1", "Ps 50:2", "Ps 51:1", "Ps 51:2",
+    "Ps 53:1", "Ps 53:2", "Ps 54:1", "Ps 55:1", "Ps 56:1", "Ps 57:1", "Ps 58:1", "Ps 59:1",
+    "Ps 59:2", "Ps 60:1", "Ps 61:1", "Ps 62:1", "Ps 63:1", "Ps 64:1", "Ps 66:1", "Ps 67:1",
+    "Ps 68:1", "Ps 69:1", "Ps 71:1", "Ps 74:1", "Ps 75:1", "Ps 76:1", "Ps 79:1", "Ps 80:1",
+    "Ps 82:1", "Ps 83:1", "Ps 84:1", "Ps 87:1", "Ps 88:1", "Ps 91:1", "Ps 92:1", "Ps 99:1",
+    "Ps 101:1", "Ps 107:1", "Ps 108:1", "Ps 139:1", "Ps 141:1", "Ps 145:1",
+]
+
+[editions.begins]
+"Ps 12:1" = "How long, O Lord?"
+"Ps 13:1" = "The fool has said"
+"Ps 14:1" = "O Lord, who will"
+"Ps 15:1" = "Preserve me, O Lord,"
+"Ps 16:1" = "Lord, listen to my"
+"Ps 22:1" = "The Lord directs me,"
+"Ps 23:1" = "The earth and all"
+"Ps 24:1" = "To you, Lord, I"
+"Ps 25:1" = "Judge me, Lord, for"
+"Ps 26:1" = "The Lord is my"
+"Ps 27:1" = "To you, Lord, I"
+"Ps 28:1" = "Bring to the Lord,"
+"Ps 31:1" = "Blessed are they whose"
+"Ps 32:1" = "Exult in the Lord,"
+"Ps 34:1" = "O Lord, judge those"
+"Ps 36:1" = "Do not choose to"
+"Ps 42:1" = "Judge me, O God,"
+"Ps 49:1" = "The God of gods,"
+"Ps 52:1" = "The fool has said"
+"Ps 65:1" = "Shout joyfully to God,"
+"Ps 70:1" = "In you, O Lord,"
+"Ps 72:1" = "How good is God"
+"Ps 73:1" = "O God, why have"
+"Ps 77:1" = "O my people, attend"
+"Ps 78:1" = "O God, the Gentiles"
+"Ps 81:1" = "God has stood in"
+"Ps 85:1" = "Incline your ear, O"
+"Ps 86:1" = "Its foundations are in"
+"Ps 89:1" = "O Lord, you have"
+"Ps 90:1" = "Whoever dwells with the"
+"Ps 93:1" = "The Lord is the"
+"Ps 94:1" = "Come, let us exult"
+"Ps 95:1" = "Sing to the Lord a"
+"Ps 96:1" = "The Lord has reigned,"
+"Ps 97:1" = "Sing to the Lord"
+"Ps 98:1" = "The Lord has reigned:"
+"Ps 100:1" = "I will sing mercy"
+"Ps 102:1" = "Bless the Lord, O"
+"Ps 103:1" = "Bless the Lord, O"
+"Ps 104:1" = "Confess to the Lord,"
+"Ps 105:1" = "Confess to the Lord,"
+"Ps 106:1" = "Confess to the Lord,"
+"Ps 109:1" = "The Lord said to"
+"Ps 110:1" = "I will confess to"
+"Ps 111:1" = "Blessed is the man"
+"Ps 112:1" = "Praise the Lord, children."
+"Ps 113:1" = "At the departure of"
+"Ps 114:1" = "I have loved: therefore,"
+"Ps 115:1" = "I had confidence, because"
+"Ps 116:1" = "All nations, praise the"
+"Ps 117:1" = "Confess to the Lord,"
+"Ps 118:1" = "ALEPH. Blessed are the"
+"Ps 119:1" = "When troubled, I cried"
+"Ps 120:1" = "I have lifted up"
+"Ps 121:1" = "I rejoiced in the"
+"Ps 122:1" = "I have lifted up"
+"Ps 123:1" = "If the Lord had"
+"Ps 124:1" = "Those who trust in"
+"Ps 125:1" = "When the Lord turned"
+"Ps 126:1" = "Unless the Lord has built"
+"Ps 127:1" = "Blessed are all those"
+"Ps 128:1" = "They have often fought"
+"Ps 129:1" = "From the depths, I"
+"Ps 130:1" = "O Lord, my heart"
+"Ps 131:1" = "O Lord, remember David"
+"Ps 132:1" = "Behold, how good and"
+"Ps 133:1" = "Behold, bless the Lord"
+"Ps 134:1" = "Praise the name of"
+"Ps 135:1" = "Confess to the Lord,"
+"Ps 136:1" = "Above the rivers of"
+"Ps 137:1" = "O Lord, I will"
+"Ps 138:1" = "O Lord, you have"
+"Ps 140:1" = "O Lord, I have"
+"Ps 142:1" = "O Lord, hear my"
+"Ps 143:1" = "Blessed is the Lord,"
+"Ps 144:1" = "I will extol you,"
+"Ps 146:1" = "Praise the Lord, because"
+"Ps 147:1" = "Praise the Lord, O"
+"Ps 148:1" = "Praise the Lord from"
+"Ps 149:1" = "Sing to the Lord"
+"Ps 150:1" = "Praise the Lord in"
+
+[[editions]]
+id = "torres-amat"
+whole = [
+    "Ps 3:1", "Ps 4:1", "Ps 5:1", "Ps 6:1", "Ps 7:1", "Ps 8:1", "Ps 9:1", "Ps 10:1", "Ps 11:1",
+    "Ps 17:1", "Ps 18:1", "Ps 19:1", "Ps 20:1", "Ps 21:1", "Ps 29:1", "Ps 30:1", "Ps 33:1",
+    "Ps 35:1", "Ps 37:1", "Ps 38:1", "Ps 39:1", "Ps 40:1", "Ps 41:1", "Ps 43:1", "Ps 44:1",
+    "Ps 45:1", "Ps 46:1", "Ps 47:1", "Ps 48:1", "Ps 50:1", "Ps 50:2", "Ps 51:1", "Ps 51:2",
+    "Ps 53:1", "Ps 53:2", "Ps 54:1", "Ps 55:1", "Ps 56:1", "Ps 57:1", "Ps 58:1", "Ps 59:1",
+    "Ps 59:2", "Ps 60:1", "Ps 61:1", "Ps 62:1", "Ps 63:1", "Ps 64:1", "Ps 66:1", "Ps 67:1",
+    "Ps 68:1", "Ps 69:1", "Ps 71:1", "Ps 74:1", "Ps 75:1", "Ps 76:1", "Ps 79:1", "Ps 80:1",
+    "Ps 82:1", "Ps 83:1", "Ps 84:1", "Ps 87:1", "Ps 88:1", "Ps 91:1", "Ps 99:1", "Ps 101:1",
+    "Ps 107:1", "Ps 108:1", "Ps 139:1", "Ps 141:1", "Ps 145:1",
+]
+
+[editions.begins]
+"Ps 12:1" = "¿Hasta cuándo, oh Señor,"
+"Ps 13:1" = "Dijo en su corazon"
+"Ps 14:1" = "¡Ah! Señor, ¿quién morará"
+"Ps 15:1" = "Sálvame, oh Señor, pues"
+"Ps 16:1" = "Atiende, oh Señor, á"
+"Ps 22:1" = "El Señor me pastorea,"
+"Ps 23:1" = "Del Señor es la"
+"Ps 24:1" = "Á tí, oh Señor,"
+"Ps 25:1" = "Oh, Señor, seas tú"
+"Ps 26:1" = "El Señor es mi"
+"Ps 27:1" = "Á tí, oh Señor,"
+"Ps 28:1" = "Presentad al Señor, oh"
+"Ps 31:1" = "Felices aquellos á quienes"
+"Ps 32:1" = "Regocijaos, oh justos, en"
+"Ps 34:1" = "Juzga, oh Señor, á"
+"Ps 36:1" = "No envidies la prosperidad"
+"Ps 42:1" = "Júzgame tú, oh Dios,"
+"Ps 49:1" = "El Dios de los"
+"Ps 52:1" = "Dijo el insensato en"
+"Ps 65:1" = "Moradores todos de la"
+"Ps 70:1" = "En tí, oh Señor,"
+"Ps 72:1" = "¡Cuán bondadoso es Dios"
+"Ps 73:1" = "¿Y por qué, oh"
+"Ps 77:1" = "Escucha, pueblo mio, mi"
+"Ps 78:1" = "Oh Dios, los Gentiles"
+"Ps 81:1" = "Presente está Dios en"
+"Ps 85:1" = "Inclina, Señor, tu oido"
+"Ps 86:1" = "Sobre los montes santos"
+"Ps 89:1" = "Señor, en todas épocas"
+"Ps 90:1" = "El que se acoge"
+"Ps 92:1" = "El Señor reinó: revistióse"
+"Ps 93:1" = "El Señor ó Jehovah,"
+"Ps 94:1" = "Venid, regocijémonos en el"
+"Ps 95:1" = "Cantad al Señor un"
+"Ps 96:1" = "El Señor es el"
+"Ps 97:1" = "Cantad al Señor un"
+"Ps 98:1" = "Reina ya el Señor;"
+"Ps 100:1" = "Cantaré, Señor, las alabanzas"
+"Ps 102:1" = "Bendice, oh alma mia,"
+"Ps 103:1" = "Oh alma mia, bendice"
+"Ps 104:1" = "Alabad al Señor, é"
+"Ps 105:1" = "Alabad al Señor porque"
+"Ps 106:1" = "Alabad al Señor, porque"
+"Ps 109:1" = "El Señor dijo á"
+"Ps 110:1" = "Oh Señor, loarte he"
+"Ps 111:1" = "Bienaventurado el hombre que"
+"Ps 112:1" = "Alabad, oh jóvenes, al"
+"Ps 113:1" = "Cuando Israél salió de"
+"Ps 114:1" = "Amé al Señor, seguro"
+"Ps 115:1" = "Creí á Dios; por"
+"Ps 116:1" = "Alabad al Señor, naciones"
+"Ps 117:1" = "Alabad al Señor, porque"
+"Ps 118:1" = "Bienaventurados los que proceden"
+"Ps 119:1" = "Clamé al Señor en"
+"Ps 120:1" = "Alcé mis ojos hácia"
+"Ps 121:1" = "Gran contento tuve cuando"
+"Ps 122:1" = "Á tí, Señor, que"
+"Ps 123:1" = "Á no haber estado"
+"Ps 124:1" = "Los que ponen en"
+"Ps 125:1" = "Cuando el Señor hará"
+"Ps 126:1" = "Si el Señor no es"
+"Ps 127:1" = "Bienaventurados todos aquellos que"
+"Ps 128:1" = "Muchas veces me han"
+"Ps 129:1" = "Desde lo mas profundo"
+"Ps 130:1" = "Oh Señor, no se"
+"Ps 131:1" = "Acuérdate de David, oh"
+"Ps 132:1" = "¡Oh cuán buena y"
+"Ps 133:1" = "Ea pues, bendecid al"
+"Ps 134:1" = "Alabad el Nombre del"
+"Ps 135:1" = "Alabad al Señor, porque"
+"Ps 136:1" = "En las márgenes de"
+"Ps 137:1" = "Te alabaré, Señor, con"
+"Ps 138:1" = "Oh Señor, tú has"
+"Ps 140:1" = "Señor, á tí he"
+"Ps 142:1" = "Oh Señor, escucha benigno"
+"Ps 143:1" = "Bendito sea el Señor"
+"Ps 144:1" = "Ensalzarte he, oh Dios,"
+"Ps 146:1" = "Alabad al Señor; porque"
+"Ps 147:1" = "Alaba al Señor, oh"
+"Ps 148:1" = "Alabad al Señor vosotros"
+"Ps 149:1" = "Cantad al Señor un"
+"Ps 150:1" = "Alabad al Señor que"
+
+[[editions]]
+id = "douay-rheims"
+whole = [
+    "Ps 3:1", "Ps 4:1", "Ps 5:1", "Ps 6:1", "Ps 7:1", "Ps 8:1", "Ps 9:1", "Ps 10:1", "Ps 11:1",
+    "Ps 17:1", "Ps 18:1", "Ps 19:1", "Ps 20:1", "Ps 21:1", "Ps 29:1", "Ps 30:1", "Ps 33:1",
+    "Ps 35:1", "Ps 37:1", "Ps 38:1", "Ps 39:1", "Ps 40:1", "Ps 41:1", "Ps 43:1", "Ps 44:1",
+    "Ps 45:1", "Ps 46:1", "Ps 47:1", "Ps 48:1", "Ps 50:1", "Ps 50:2", "Ps 51:1", "Ps 51:2",
+    "Ps 53:1", "Ps 53:2", "Ps 54:1", "Ps 55:1", "Ps 56:1", "Ps 57:1", "Ps 58:1", "Ps 59:1",
+    "Ps 59:2", "Ps 60:1", "Ps 61:1", "Ps 62:1", "Ps 63:1", "Ps 64:1", "Ps 66:1", "Ps 67:1",
+    "Ps 68:1", "Ps 69:1", "Ps 71:1", "Ps 74:1", "Ps 75:1", "Ps 76:1", "Ps 79:1", "Ps 80:1",
+    "Ps 82:1", "Ps 83:1", "Ps 84:1", "Ps 87:1", "Ps 88:1", "Ps 91:1", "Ps 99:1", "Ps 101:1",
+    "Ps 107:1", "Ps 108:1", "Ps 139:1", "Ps 141:1", "Ps 145:1",
+]
+
+[editions.begins]
+"Ps 12:1" = "How long, O Lord,"
+"Ps 13:1" = "The fool hath said"
+"Ps 14:1" = "Lord, who shall dwell"
+"Ps 15:1" = "Preserve me, O Lord,"
+"Ps 16:1" = "Hear, O Lord, my"
+"Ps 22:1" = "The Lord ruleth me:"
+"Ps 23:1" = "The earth is the"
+"Ps 24:1" = "To thee, O Lord,"
+"Ps 25:1" = "Judge me, O Lord,"
+"Ps 26:1" = "The Lord is my"
+"Ps 27:1" = "Unto thee will I"
+"Ps 28:1" = "Bring to the Lord,"
+"Ps 31:1" = "Blessed are they whose"
+"Ps 32:1" = "Rejoice in the Lord,"
+"Ps 34:1" = "Judge thou, O Lord,"
+"Ps 42:1" = "Judge me, O God,"
+"Ps 49:1" = "The God of gods,"
+"Ps 52:1" = "The fool said in"
+"Ps 65:1" = "Shout with joy to"
+"Ps 70:1" = "In thee, O Lord,"
+"Ps 72:1" = "How good is God"
+"Ps 73:1" = "O God, why hast"
+"Ps 77:1" = "Attend, O my people,"
+"Ps 78:1" = "O God, the heathens"
+"Ps 81:1" = "God hath stood in"
+"Ps 85:1" = "Incline thy ear, O"
+"Ps 86:1" = "The foundations thereof are"
+"Ps 89:1" = "Lord, thou hast been"
+"Ps 90:1" = "He that dwelleth in"
+"Ps 95:1" = "Sing ye to the"
+"Ps 96:1" = "The Lord hath reigned,"
+"Ps 97:1" = "Sing ye to the"
+"Ps 98:1" = "The Lord hath reigned,"
+"Ps 100:1" = "Mercy and judgment I"
+"Ps 102:1" = "Bless the Lord, O"
+"Ps 103:1" = "Bless the Lord, O"
+"Ps 109:1" = "The Lord said to"
+"Ps 134:1" = "Praise ye the name"
+"Ps 135:1" = "Praise the Lord, for"
+"Ps 137:1" = "I will praise thee,"
+"Ps 138:1" = "Lord, thou hast proved"
+"Ps 142:1" = "Hear, O Lord, my"
+"Ps 144:1" = "I will extol thee,"
+"Ps 146:1" = "Praise ye the Lord,"
+"Ps 147:12" = "Praise the Lord, O"
+"Ps 148:1" = "Praise ye the Lord"
+"Ps 149:1" = "Sing ye to the"
+"Ps 150:1" = "Praise ye the Lord"
+
+[[editions]]
+id = "douay-rheims-american-1899"
+whole = [
+    "Ps 3:1", "Ps 4:1", "Ps 5:1", "Ps 6:1", "Ps 7:1", "Ps 8:1", "Ps 9:1", "Ps 10:1", "Ps 11:1",
+    "Ps 17:1", "Ps 18:1", "Ps 19:1", "Ps 20:1", "Ps 21:1", "Ps 29:1", "Ps 30:1", "Ps 33:1",
+    "Ps 35:1", "Ps 37:1", "Ps 38:1", "Ps 39:1", "Ps 40:1", "Ps 41:1", "Ps 43:1", "Ps 44:1",
+    "Ps 45:1", "Ps 46:1", "Ps 47:1", "Ps 48:1", "Ps 50:1", "Ps 50:2", "Ps 51:1", "Ps 51:2",
+    "Ps 53:1", "Ps 53:2", "Ps 54:1", "Ps 55:1", "Ps 56:1", "Ps 57:1", "Ps 58:1", "Ps 59:1",
+    "Ps 59:2", "Ps 60:1", "Ps 61:1", "Ps 62:1", "Ps 63:1", "Ps 64:1", "Ps 66:1", "Ps 67:1",
+    "Ps 68:1", "Ps 69:1", "Ps 71:1", "Ps 74:1", "Ps 75:1", "Ps 76:1", "Ps 79:1", "Ps 80:1",
+    "Ps 82:1", "Ps 83:1", "Ps 84:1", "Ps 87:1", "Ps 88:1", "Ps 91:1", "Ps 99:1", "Ps 101:1",
+    "Ps 107:1", "Ps 108:1", "Ps 139:1", "Ps 141:1", "Ps 145:1",
+]
+
+[editions.begins]
+"Ps 12:1" = "How long, O Lord,"
+"Ps 13:1" = "The fool hath said"
+"Ps 14:1" = "Lord, who shall dwell"
+"Ps 15:1" = "Preserve me, O Lord,"
+"Ps 16:1" = "Hear, O Lord, my"
+"Ps 22:1" = "The Lord ruleth me:"
+"Ps 23:1" = "The earth is the"
+"Ps 24:1" = "To thee, O Lord,"
+"Ps 25:1" = "Judge me, O Lord,"
+"Ps 26:1" = "The Lord is my"
+"Ps 27:1" = "Unto thee will I"
+"Ps 28:1" = "Bring to the Lord,"
+"Ps 31:1" = "Blessed are they whose"
+"Ps 32:1" = "Rejoice in the Lord,"
+"Ps 34:1" = "Judge thou, O Lord,"
+"Ps 36:1" = "Be not emulous of"
+"Ps 42:1" = "Judge me, O God,"
+"Ps 49:1" = "The God of gods,"
+"Ps 52:1" = "The fool said in"
+"Ps 65:1" = "Shout with joy to"
+"Ps 70:1" = "In thee, O Lord,"
+"Ps 72:1" = "How good is God"
+"Ps 73:1" = "O God, why hast"
+"Ps 77:1" = "Attend, O my people,"
+"Ps 78:1" = "O God, the heathens"
+"Ps 81:1" = "God hath stood in"
+"Ps 85:1" = "Incline thy ear, O"
+"Ps 86:1" = "The foundations thereof are"
+"Ps 89:1" = "Lord, thou hast been"
+"Ps 90:1" = "He that dwelleth in"
+"Ps 95:1" = "Sing ye to the"
+"Ps 96:1" = "The Lord hath reigned,"
+"Ps 97:1" = "Sing ye to the"
+"Ps 98:1" = "The Lord hath reigned,"
+"Ps 100:1" = "Mercy and judgment I"
+"Ps 102:1" = "Bless the Lord, O"
+"Ps 103:1" = "Bless the Lord, O"
+"Ps 104:1" = "Give glory to the"
+"Ps 105:1" = "Give glory to the"

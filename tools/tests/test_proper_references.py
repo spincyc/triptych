@@ -442,6 +442,8 @@ class ResolveProper(unittest.TestCase):
                     (proper, provenance)
                     for _, proper, provenance in entries
                     if proper.get("name") == wrapper.get("name")
+                    # A feast that may fall in Eastertide has a second row of the name.
+                    and (provenance or {}).get("mass") == reference["mass"]
                 ]
                 self.assertEqual(len(resolved), 1, edge)
                 proper, provenance = resolved[0]
@@ -480,6 +482,18 @@ class ResolveProper(unittest.TestCase):
                     self.assertEqual(proper["verses"], target["verses"], edge)
                     self.assertNotIn("text", proper, edge)
 
+        expected |= {
+            ("votive-peter-paul", "Introit (Tempore paschali)", "commune-martyrum-tempore-paschali-1", "Introit"),
+            ("votive-peter-paul", "Alleluia (Tempore paschali)", "commune-martyrum-tempore-paschali-1", "Alleluia"),
+            ("votive-peter-paul", "Offertory (Tempore paschali)", "commune-martyrum-tempore-paschali-1", "Offertory"),
+            ("votive-peter-paul", "Communion (Tempore paschali)", "commune-martyrum-tempore-paschali-1", "Communion"),
+            ("votive-apostles", "Introit (Tempore paschali)", "commune-martyrum-tempore-paschali-1", "Introit"),
+            ("votive-cross", "Collect (Tempore paschali)", "holy-wednesday", "Oratio"),
+            ("votive-holy-spirit", "Gradual", "lent-4-wednesday", "Second Gradual"),
+            ("prayers-living", "Collect", "lent-3-saturday", "Oratio super populum"),
+            ("votive-religious-vocations", "Offertory", "sexagesima", "Communion"),
+            ("comm-ss-primi-feliciani-martyrum", "Lesson", "commune-martyrum-tempore-paschali-2", "Epistle"),
+        }
         self.assertEqual(actual, expected)
 
     def test_a_reference_may_name_one_form_of_a_mass_printed_in_forms(self):
@@ -1730,7 +1744,7 @@ class ResolveCommonSets(unittest.TestCase):
                     appointed,
                 )
 
-    def test_real_dedication_choices_fail_closed_and_supreme_refs_are_complete(self):
+    def test_real_dedications_show_the_fuller_secret_and_supreme_refs_are_complete(self):
         calendar = _calendars.load_document(
             ROOT / "src/sources/calendars", "roman-1962"
         )
@@ -1743,12 +1757,12 @@ class ResolveCommonSets(unittest.TestCase):
             self.assertEqual(problems, [], key)
             self.assertEqual(
                 [
-                    _calendars.proper_family(name)
+                    name
                     for name in names(entries)
                     if _calendars.proper_family(name)
                     in {"Collect", "Secret", "Postcommunion"}
                 ],
-                ["Collect", "Postcommunion"],
+                ["Collect", "Secret (In ecclesia ipsa dedicata)", "Postcommunion"],
                 key,
             )
         supreme = [

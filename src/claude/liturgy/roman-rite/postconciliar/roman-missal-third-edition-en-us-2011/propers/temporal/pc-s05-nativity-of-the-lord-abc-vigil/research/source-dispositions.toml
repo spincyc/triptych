@@ -12,20 +12,50 @@
 # Revised again on 2026-12-23 by the source-registration stage (iteration 0) of
 # the same run: rows 75, 83 and 86 became admitted when their passages and edges
 # were made, rows 87, 88 and 113 were restated, and rows 116-126 were added.
+# Revised a third time on 2026-12-23 by the research stage (iteration 0) of
+# proper-study run 73fdef372529b9c5 (v24): the digests of the rows whose bindings
+# changed, the locus of row 13 and the reasons of rows 28 and 70, and rows
+# 127-148.
+# Revised a fourth time on 2026-12-23 by the source-registration stage
+# (iteration 0) of the same v24 run: row 145 became admitted when its passage and
+# edge were made, row 146 was restated, and rows 149-151 were added.
+# Revised a fifth time on 2026-12-23 by the research stage (iteration 1) of the
+# same v24 run, after the first review: the reasons of rows 38, 41, 71, 75, 93,
+# 106, 109 and 113, the digests of the rows whose bindings changed, and rows
+# 152-160.
+# Revised a sixth time on 2026-12-23 by the source-registration stage
+# (iteration 1) of the same v24 run: row 154 became admitted when its two
+# passages and their edges were made, the reasons of rows 156 and 157 were
+# corrected, and row 161 was added.
+# Revised a seventh time on 2026-12-23 by the research stage (iteration 2) of the
+# same v24 run, after the second review: the reasons of rows 43, 58, 63, 73, 90,
+# 104, 107, 108, 115, 130, 138, 142, 145 and 160, the extents of row 115, the
+# digests of the rows whose bindings changed, and rows 162-170.
+# Revised an eighth time on 2026-12-23 by the source-registration stage
+# (iteration 2) of the same v24 run: row 115 became admitted when its passage
+# and edge were made, rows 171 and 172 were added, and row 83 was pinned to the
+# corrected record.
+# Revised a ninth time on 2026-12-24 by the research stage (iteration 3) of the
+# same v24 run: the reason of row 106, the digests of rows 104 and 106, and rows
+# 173-175.
+# Revised a tenth time on 2026-12-24 by the source-registration stage
+# (iteration 3) of the same v24 run: rows 176 and 177 were added.
 #
 # admitted        each passage named is verified and has a canonical Scripture
 #                 edge in src/sources/commentary/fragment-loci/
 # deferred        read here, but not itself admissible to the Catena;
-#                 missing_criteria says what is wanting. Rows 87, 88 and 121
-#                 are page images whose text is admitted through another row
+#                 missing_criteria says what is wanting. Rows 87, 88, 121,
+#                 151 and 172 are page images whose text is admitted through
+#                 another row
 # not-commentary  Bible text, liturgical text or law, calendar, sacramentary,
-#                 or preaching that comments on no verse
+#                 chant index, or preaching that comments on no verse
 #
 # Missing criteria used below:
 #   passage-record            no passage record holds the excerpt
 #   tracked-text-controller   the text read is not kept in the repository, and a
 #                             passage text needs a tracked controller
-#   verified-transcription    read in OCR; no checked transcription exists
+#   verified-transcription    read in OCR, or on a page image with no record; no
+#                             checked transcription exists
 #   scripture-extent          the text read expounds no appointed verse
 #
 # Scripture extents are in canonical Vulgate numbering.
@@ -93,7 +123,7 @@ reason = "The national calendar's entry for the Vigil Mass and its Lectionary nu
 [[sources]]
 id = "girm-us-chapter-ii"
 binding_index = 6
-binding_sha256 = "aa8d76110bbdfb77794f0655478bb8af7c1b83e2bfa383f76235c690c2674381"
+binding_sha256 = "827e6a68742323dbaf5a8c0354810c076f9105996f23078eb7e8c55b0c82d086"
 source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-ii-wayback-2026-10-15-b6bc5b79"
 source_fingerprint = "sha256:eb396fc25dcbf8037b0c03a666f014687759ad37558268f963a4e9b567a50d11"
 locus = "nos. 48, 51, 53, 61-63, 66, 68, 74, 87"
@@ -137,7 +167,7 @@ reason = "Bible text. It fixes wording and verse boundaries and makes no comment
 [[sources]]
 id = "nova-vulgata-psalms"
 binding_index = 10
-binding_sha256 = "a0d8e04fdde72da52de518d9d14d1fa668b6ea94954826e902c0afa8783d3aac"
+binding_sha256 = "9d1147cc07d9d2e97c27e7d12c6f052918968130d9c5859aa54c62345aaa89cd"
 source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.liber-psalmorum-e508ed1c"
 source_fingerprint = "sha256:d7b77bb9bb036a5e365322b04439dbc2bd2d4f737ac7ed0a2e892a0533a3f8e9"
 locus = "Psalm 88 (89):2-5, 16-17, 27-29"
@@ -170,10 +200,10 @@ reason = "Bible text. It fixes wording and verse boundaries and makes no comment
 [[sources]]
 id = "clementine-psalms"
 binding_index = 13
-binding_sha256 = "a5512c05ab4f63924ab4a95800f4ac4b760a515d58b9229f7c0812223b3a6ec4"
+binding_sha256 = "d8b758bcffbba129da2ea1a8534b0bab14b5f9c544cb88c89822a706d0520a5e"
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
 source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
-locus = "Psalm 88:2-5, 16-17, 21, 27-29, 39-52"
+locus = "Psalm 88:2-5, 16-17, 21, 27-29, 39-52; Psalm 97:2-3"
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
@@ -335,13 +365,13 @@ reason = "Bible text. It fixes wording and verse boundaries and makes no comment
 [[sources]]
 id = "hadrianum-wilson-1915"
 binding_index = 28
-binding_sha256 = "0db9996536995aa26cefc45ab1f54b9938cf468eb3cd0071020d0505b29dff4a"
+binding_sha256 = "4933de2859f59158f2a9884be217651fad7bee872d71a3efb86f98efb588fe7d"
 source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.pdf-text-layout-6ca97fd7"
 source_fingerprint = "sha256:0da5f3259e645fa4908aa632beef47483824fccf4e5b83ddc7e60b0f313fe9bb"
 locus = "pp. 8-9, VIIII Kal. Ian., oratio in vigiliis Domini (optical lines 2629-2656)"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Sacramentary: the Collect, Prayer over the Offerings and Prayer after Communion of the Vigil and the chant incipits. Liturgical text, not commentary."
+reason = "Sacramentary: the Collect, Prayer over the Offerings and Prayer after Communion of the Vigil and, in the editor's note, the chant cues of a ninth-century manuscript's margins. Liturgical text, not commentary."
 
 [[sources]]
 id = "gelasianum-vetus-wilson-1894"
@@ -447,13 +477,13 @@ passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-
 [[sources]]
 id = "jerome-in-isaiam-11-40-3-5"
 binding_index = 38
-binding_sha256 = "adf50c4ceb598c201ff28132389b30f9631d496da5b6b59349d610ac748ae678"
+binding_sha256 = "31315198476590cf6b93e0423c7b2968fcf987189e8bc9b3961a8501db75a693"
 source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.11-40-3"
 source_fingerprint = "sha256:c49d46c5d2f6a702edfea55d5d364a8bcf197626bb75b339f05e342b1626c180"
 locus = "In Isaiam XI, on Isaiah 40:3-5 (PL 24), read whole"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "Gives the Septuagint's salutare Dei; glory and salvation seen at the Lord's Baptism and preached in deserto gentilium. Used for the Communion antiphon's source. Its existing Catena edge is Isaiah 40:3-5."
+reason = "Gives the Septuagint's salutare Dei; glory and salvation seen at the Lord's Baptism and preached in deserto gentilium, that hearts be made straight and humble. Used for the Communion antiphon's source and Reading 3's moral sense. Its existing Catena edge is Isaiah 40:3-5."
 passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.11-40-3"]
 
 [[sources]]
@@ -483,13 +513,13 @@ passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-s
 [[sources]]
 id = "cyril-in-isaiam-5-5-13"
 binding_index = 41
-binding_sha256 = "50481e3313831c0c800387eab339bc9ce0c839f46098cd0a40ae6891a3552c0a"
+binding_sha256 = "d7da44acded8d53ec762fb3bc3535874b3a5e2a62650de1c2b73d8b2f740d70a"
 source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-claude.5-5-13"
 source_fingerprint = "sha256:827c13cf41c077a92fb4df7cda2cc515e8d607fb8548beb3b20004a2299c06f7"
 locus = "In Isaiam 5.5.13, on Isaiah 62:5, library English"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "The church formed first from the Jewish ranks; her sons according to the flesh are the divine disciples; the only-begotten Word came down to make the church fruitful. Its existing Catena edge is Isaiah 62:5."
+reason = "The church formed first from the Jewish ranks; her sons according to the flesh are the divine disciples; the only-begotten Word came down to make the church fruitful. Eusebius's text (binding 93) nearly repeats it. Its existing Catena edge is Isaiah 62:5."
 passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-claude.5-5-13"]
 
 [[sources]]
@@ -507,13 +537,13 @@ passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-s
 [[sources]]
 id = "cyril-in-isaiam-5-1-8"
 binding_index = 43
-binding_sha256 = "ffab1055ffafb5fcd1fb8f8b5d4392a95fe0187dddc72fc28c33d153bbf2e721"
+binding_sha256 = "67f8265f9a81f4a4624fe856e7c07227c52a499acdd858f3127d784409548cdb"
 source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-claude.5-1-8"
 source_fingerprint = "sha256:62d6c6c7f7335e5e05bcd2cf6f8de7a89657331d5f3223041f548eaf7cf9ceb9"
 locus = "In Isaiam 5.1.8, on Isaiah 52:9-10, library English"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "The holy arm revealed and the ends of the earth seeing salvation, read of Christ. Used for the Communion antiphon's ending. Its existing Catena edge is Isaiah 52:9-10."
+reason = "The holy arm revealed and the ends of the earth seeing salvation, read of Christ, with Psalms 97:1 and 88:14 for the arm. Used for the Communion antiphon's ending. Its existing Catena edge is Isaiah 52:9-10."
 passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-claude.5-1-8"]
 
 [[sources]]
@@ -531,7 +561,7 @@ passage_ids = ["passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapi
 [[sources]]
 id = "augustine-en-ps-88-s1-2"
 binding_index = 45
-binding_sha256 = "2bd45c5542f34b38570da6f5729993174dfd763130036d9fb83885d9040426af"
+binding_sha256 = "f4e01695d7a0b04e5653335168aac8899f7df6fd68df62638e96adb77a31c3a6"
 source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-i-2"
 source_fingerprint = "sha256:51ce04996fc51e6b588518c486570dd4c4479d4dc8d5495a5360c8c46678775e"
 locus = "Enarrationes in Psalmos 88 s. I.2, on v. 2 (Migne Latin via Wikisource)"
@@ -639,7 +669,7 @@ passage_ids = ["passage.cornelius-a-lapide.commentarius-in-acta-apostolorum.lapi
 [[sources]]
 id = "jerome-in-matthaeum-i-1-1-16"
 binding_index = 54
-binding_sha256 = "90d938f7dc2cc82a2cf4276ff40641777f6f5a6fa9472cb356bdb79ad488020e"
+binding_sha256 = "f13f2de2bf87a3adf793c25602ff02a7d3e4ea94726a6f14ed6852076dcf5ff3"
 source_id = "passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-claude.liber-1-1"
 source_fingerprint = "sha256:289aac98e6aa1b1ed4b76195e6e2cc9b1422766e1022a8571a553cabcfb07742"
 locus = "Commentarii in Matthaeum I, on Matthew 1:1-16, library English"
@@ -687,13 +717,13 @@ passage_ids = ["passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-script
 [[sources]]
 id = "chrysostom-hom-in-matth-3"
 binding_index = 58
-binding_sha256 = "f89f31b13392fb48d48708bdcfaead2b4276a6e5c851954540fc90bd62682961"
+binding_sha256 = "6359ea8d317cd177ad3fe4e9c466ce2ee5628746a387ad211eeb90c19e43ff9a"
 source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-claude.homily-03"
 source_fingerprint = "sha256:0eab80ce062d93ecf6d64ee90826e0e637957a4e3eeeac02535b200e7e4f8bfb"
 locus = "Homiliae in Matthaeum 3, on Matthew 1:1-16, library English"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "The women of the genealogy: he came not to flee our disgraces but to take them away. Its existing Catena edge is Matthew 1:1-16."
+reason = "The women of the genealogy: he came not to flee our disgraces but to take them away; Rahab and Ruth as the nature and the Church that God took as bride; John the friend of the Bridegroom. Its existing Catena edge is Matthew 1:1-16."
 passage_ids = ["passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-claude.homily-03"]
 
 [[sources]]
@@ -747,13 +777,13 @@ passage_ids = ["passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-pari
 [[sources]]
 id = "bernard-missus-est-2-14"
 binding_index = 63
-binding_sha256 = "9a633bfa93e9d9be01ecf8b1e690e152b5f851007a178d987751a8388655abea"
+binding_sha256 = "7e8b6000611db257b34c037e4845602a1847cba0d5486e0bdf56fad1312b45b3"
 source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.2.14"
 source_fingerprint = "sha256:9170ca30b55edd48480d6c8ed9768d07a447d5bf983655d24a37097910bdce86"
 locus = "Homiliae super Missus est 2.14 (PL 183), Latin"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "Non meam, sed Patrum sententiam: Joseph withdrew as Peter said Exi a me and the centurion non sum dignus; secretly, lest he be forced aut mentiri aut diffamare innoxiam. Its existing Catena edge is Matthew 1:19."
+reason = "Non meam, sed Patrum sententiam: Joseph withdrew as Peter said Exi a me and the centurion non sum dignus; secretly, lest he be forced aut mentiri aut diffamare innoxiam. He saw the sign of God's presence and could not penetrate the mystery. Its existing Catena edge is Matthew 1:19."
 passage_ids = ["passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.2.14"]
 
 [[sources]]
@@ -831,25 +861,25 @@ passage_ids = ["passage.cornelius-a-lapide.commentarius-in-exodum.lapide-org-cla
 [[sources]]
 id = "gregory-nyssa-vita-moysis-2-367"
 binding_index = 70
-binding_sha256 = "d36cb7172040e1127d4fcb34137645c4b87121fef7e3b573c827b9349f7c6543"
+binding_sha256 = "03194039cdb0eb14882f1a36bc7eb9de26c925b847c061b672a9647f12a00819"
 source_id = "passage.gregory-of-nyssa.de-vita-moysis.2026-sophia-scriptura-claude.2-367"
 source_fingerprint = "sha256:f530b9320d344f70c45ae5caadd4d19c1bc72ec02da08133f3d7c92101a9ee6a"
 locus = "De vita Moysis 2.367, library English"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "The manna as food from above once Egypt's provisions fail. Read for Exodus 16 and not used; it does not treat vv. 6-7. Its existing Catena edge is Exodus 16:4-18."
+reason = "The manna is the bread from heaven that has a body, given by an earth neither ploughed nor sown: the mystery of the Virgin. He expounds the manna of Exodus 16, not vv. 6-7. Its existing Catena edge is Exodus 16:4-18."
 passage_ids = ["passage.gregory-of-nyssa.de-vita-moysis.2026-sophia-scriptura-claude.2-367"]
 
 [[sources]]
 id = "augustine-in-ep-ioh-tr-1"
 binding_index = 71
-binding_sha256 = "f00a952d56d57e4ca4836b7ba7cee419a606d482152590a0aa74dd477d11e7ca"
+binding_sha256 = "abc71ebeaffe1488d59d980a5ff978fb11dc3db8cfa4f404cdefebc48a64acb3"
 source_id = "passage.augustine.in-epistulam-iohannis-ad-parthos-tractatus-decem.sophia-scriptura-migne-latin.homily-1"
 source_fingerprint = "sha256:4e23382f46ed0d517ca563cf34c00cdc36dd46543eed32d9afd98bf84a180e66"
 locus = "In epistulam Iohannis ad Parthos tractatus 1, Latin"
 relationship = "analogue"
 disposition = "admitted"
-reason = "On Psalm 18:6: illius sponsi thalamus fuit uterus Virginis ... sponsus Verbum et sponsa caro. An analogue for Reading 3; it is not on Isaiah 62. Its existing Catena edge is 1 John 1:1-2:11."
+reason = "On Psalm 18:6: illius sponsi thalamus fuit uterus Virginis ... sponsus Verbum et sponsa caro, with the Church joined to that flesh. An analogue for Reading 3; it is not on Isaiah 62. Its existing Catena edge is 1 John 1:1-2:11."
 passage_ids = ["passage.augustine.in-epistulam-iohannis-ad-parthos-tractatus-decem.sophia-scriptura-migne-latin.homily-1"]
 
 [[sources]]
@@ -867,13 +897,13 @@ passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-cor
 [[sources]]
 id = "bede-homiliae-i-5-vigil"
 binding_index = 73
-binding_sha256 = "01a4d354dd5b3eb4652aa3f73f6e8e99813af9cefd6267e824a0c9dc9d259d88"
+binding_sha256 = "5ca86d9147c8947f84ffaa159c4b4806059c609a8416a3da82e8ebb7b0a1fbc0"
 source_id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-djvu-ocr-518df376"
 source_fingerprint = "sha256:ffd979aaa46dc2d00315daafa817d338b6ffb289d155850171ea00ca10c906d7"
 locus = "Homiliae evangelii I.5, In vigilia Nativitatis Domini, PL 94 (optical lines 1791-2049), read whole"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "On Matthew 1:18-25: Joseph knew she was untouched and had read in Isaiah that a virgin of David's house would conceive; he took her to guard her name; Jesus Salvator; donec and primogenitus against unnamed heretics; firstborn among many brethren. Read in uncorrected OCR; no checked transcription or passage record exists."
+reason = "On Matthew 1:18-25: Joseph knew she was untouched, had read in Isaiah that a virgin of David's house would conceive, and did not disbelieve that it was fulfilled in her; the angel taught him the manner of it; he took her as wife in name, to guard her name; Jesus Salvator; donec and primogenitus against unnamed heretics; firstborn among many brethren. Read in uncorrected OCR; no checked transcription or passage record exists."
 missing_criteria = ["verified-transcription", "passage-record"]
 scripture_extents = [{ token = "Matt", first_chapter = 1, first_verse = 18, last_chapter = 1, last_verse = 25 }]
 
@@ -893,13 +923,13 @@ scripture_extents = [{ token = "Acts", first_chapter = 13, first_verse = 33, las
 [[sources]]
 id = "gregory-hom-in-evangelia-38-3"
 binding_index = 75
-binding_sha256 = "d703f633098dd7c10e0cd5a408550a7958c24d621921445159f2dc6d0051d11d"
+binding_sha256 = "74e1fe830daa9b619ef641d8276cdfbb66bf4d067bd4503b1fbd4d22305faad4"
 source_id = "passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.38.3-matt-22"
 source_fingerprint = "sha256:9dd5531ea16c39eafbae08b4a2609a58daf0df4fff6c70c906f8cfa16d8830ed"
 locus = "Homiliae in Evangelia 38.3 (Wikisource Latin, artifact line 534), on Matthew 22:2-4, read whole"
 relationship = "analogue"
 disposition = "admitted"
-reason = "Deus pater Deo Filio suo nuptias fecit, quando hunc in utero Virginis humanae naturae conjunxit. It expounds the wedding feast of Matthew 22, not Isaiah 62, and is an analogue for Reading 3. Passage and Catena edge (Matthew 22:2-4) made at source registration."
+reason = "Deus pater Deo Filio suo nuptias fecit, quando hunc in utero Virginis humanae naturae conjunxit, corrected at once: not ex duabus personis, but quo ei per incarnationis mysterium sanctam Ecclesiam sociavit. It expounds the wedding feast of Matthew 22, not Isaiah 62, and is an analogue for Reading 3. Passage and Catena edge (Matthew 22:2-4) made at source registration."
 passage_ids = ["passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.38.3-matt-22"]
 
 [[sources]]
@@ -971,7 +1001,7 @@ reason = "The national calendar's entries for 24-25 December 2025 and 2026: the 
 [[sources]]
 id = "clementine-luke"
 binding_index = 82
-binding_sha256 = "3f10f7d4d919c992b3cac3dd2d326f328b5a827f8c4307bdfb0e62de34499b43"
+binding_sha256 = "9853c2f5a7806a8f8e6c3b77ebabb18eb4547cf17837b479a96f6febea676834"
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
 source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
 locus = "Luke 3:4-6"
@@ -982,9 +1012,9 @@ reason = "Bible text. It fixes wording and verse boundaries and makes no comment
 [[sources]]
 id = "rupert-de-divinis-officiis-iii-13-vigil"
 binding_index = 83
-binding_sha256 = "d6ad0f8c1f07c3d62829d4dde96d2e36405f6b5caa0119d1285c523d0a2e346b"
+binding_sha256 = "77cc346eb1fc1bcbd2c4ab15645ae759f06a66efedd712aafb81a2049fc37471"
 source_id = "passage.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.iii.13"
-source_fingerprint = "sha256:c87d2d0db729ab79bb699689eabdecfd943286941afc7728e236ad54f72208db"
+source_fingerprint = "sha256:fb137c3af2c1b1fd38084e44764dbf371f53b3aa6ebf9ffdb74d8bee0cec62a2"
 locus = "De divinis officiis III.13, De officio ejusdem diei, PL 170 cols. 68-71, read whole"
 relationship = "liturgical-commentary"
 disposition = "admitted"
@@ -1007,7 +1037,7 @@ scripture_extents = [{ token = "Ex", first_chapter = 16, first_verse = 4, last_c
 [[sources]]
 id = "gueranger-liturgical-year-christmas-eve-mass"
 binding_index = 85
-binding_sha256 = "4bbd1a833d274366e81080e6ad3c1545e688dc55336d79fee198475d53d4f28c"
+binding_sha256 = "eb8935b816b291b44c04f87483095733f4221ff6a27e0ef8a23bc2b900cc67f0"
 source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-djvu-text-45b59caa"
 source_fingerprint = "sha256:1d8034d8c49335cfa0b95c6473da3bab76378c97bf83cf22648ab1410635864c"
 locus = "The Liturgical Year, Advent (Duffy 1870), Dec. 24, Christmas Eve, Mass, printed pp. 538-542 (text-layer lines 37102-37416)"
@@ -1077,13 +1107,13 @@ reason = "The approved English formulary, its rubrics, the General Instruction, 
 [[sources]]
 id = "aquinas-super-isaiam-62"
 binding_index = 90
-binding_sha256 = "84af84bff7e2fad129d56a516c55bab6ca22222c9db174c4e94293bb6ff07e75"
+binding_sha256 = "78a0d56662f1ddeb98e17a1e5f09e0c1ca99783adca1c6607dc74bbcbce7f82a"
 source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.2026-11-23-corpus-thomisticum.chapters-50-66-5300798b"
 source_fingerprint = "sha256:22ba450dad5ea54b90bfd0503a3ab4661fc400d960caa9a3b87d84eef6935289"
 locus = "Super Isaiam, chapter 62 (Corpus Thomisticum [85022]), read whole"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "Mystice juvenis cum virgine, caste, sicut Maria cum Joseph; sponsus, Christus, sponsam, Ecclesiam (v. 5); Christ as splendor in four ways (v. 1). The artifact is restricted and hash-matched, not kept in the repository; no passage record holds the chapter."
+reason = "Mystice juvenis cum virgine, caste, sicut Maria cum Joseph; sponsus, Christus, sponsam, Ecclesiam (v. 5); Christ as splendor in four ways (v. 1); Psalm 97:3 quoted of the kings who see the just one (v. 2). The artifact is restricted and hash-matched, not kept in the repository; no passage record holds the chapter."
 missing_criteria = ["tracked-text-controller", "passage-record"]
 scripture_extents = [{ token = "Is", first_chapter = 62, first_verse = 1, last_chapter = 62, last_verse = 5 }]
 
@@ -1114,13 +1144,13 @@ passage_ids = ["passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapi
 [[sources]]
 id = "eusebius-in-isaiam-62-1-7"
 binding_index = 93
-binding_sha256 = "c5eb05b1d220067c64a44db513e7108d00ef02d6946829949af64bd08558a6ae"
+binding_sha256 = "ce4989f9758de7942aeae04110e411f51804802a4477cf14dadd197be688ff81"
 source_id = "passage.eusebius-of-caesarea.commentarius-in-isaiam.2026-sophia-scriptura-claude.62-1"
 source_fingerprint = "sha256:81734f26d3373a3ca13fd29abcf1115a8fb24dcaf9d7dc3d817e5099097bf77e"
 locus = "In Isaiam, on 62:1-7, read whole"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "The Church the bride of the bridegroom, the Word; the young man living chastely with a virgin; the sons the disciples."
+reason = "The Church the bride of the bridegroom, the Word; the young man living chastely with a virgin; the sons the disciples. It nearly repeats Cyril 5.5.13 (binding 41) and is not counted as a second witness there."
 passage_ids = ["passage.eusebius-of-caesarea.commentarius-in-isaiam.2026-sophia-scriptura-claude.62-1"]
 
 [[sources]]
@@ -1222,7 +1252,7 @@ passage_ids = ["passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-mo
 [[sources]]
 id = "athanasius-expositio-psalm-88"
 binding_index = 102
-binding_sha256 = "54d9a86c5ea2158ca7a0a53b180b1b676a3f6fe7001adbc63e9ad8ccf936c2b1"
+binding_sha256 = "b978738c42180151802b9d9ee8eb75c5cff841657a95864611fe52b158c5ef35"
 source_id = "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-claude.88"
 source_fingerprint = "sha256:c5bade485a7c107c143cf37a566d14ec36a7a62b3389ef7335c9796240499c41"
 locus = "Expositiones in Psalmos on Psalm 88 (printed under Athanasius's name), read whole"
@@ -1246,13 +1276,13 @@ passage_ids = ["passage.augustine.de-civitate-dei.dods-1871.17.9"]
 [[sources]]
 id = "catena-aurea-matthew-1-19"
 binding_index = 104
-binding_sha256 = "0acfeab04b152d65f51e3152070aa3a06de643f7375964c2eadc0b5c905b6330"
+binding_sha256 = "9dd2b683722e48c8229a1cb7977f895502504615c5886cd6c4839be84e201ee0"
 source_id = "passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.01-19-19"
 source_fingerprint = "sha256:7a4db9c080e7b38a926a88300a8962e52b780b2f855616e2ed7f3d22ca2e4bce"
 locus = "Catena aurea on Matthew 1:19, read whole"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "The views on Joseph's justice side by side. A chain: evidence for Aquinas's selection, and a lead for the works named."
+reason = "The views on Joseph's justice side by side: suspicion, trust, belief in the prophecy, awe. A chain: evidence for Aquinas's selection, and a lead for the works named."
 passage_ids = ["passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.01-19-19"]
 
 [[sources]]
@@ -1270,55 +1300,55 @@ passage_ids = ["passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-ox
 [[sources]]
 id = "ambrose-in-lucam-2-1"
 binding_index = 106
-binding_sha256 = "ee8c0e059240191199fdec5cd1baa06ad4e1ab73989cc6ce22217455fee8ae9d"
+binding_sha256 = "e3602bb206ca20a724aa67a533ed457a3d8de43f23799d0b968dda10c24be043"
 source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-claude.2-1"
 source_fingerprint = "sha256:1d4fb80cc6850ff9b4ccff3dcf13148a10c983f1d688adc0b366a5311b9bbece"
 locus = "Expositio in Lucam 2.1 and following, read whole"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "Joseph the just man and witness; the Lord's preference that his own origin rather than his mother's chastity be doubted. Its Catena edge is Matthew 1:18-25 with Luke."
+reason = "Joseph the just man (2.5), and the husband as witness who could avenge the disgrace if he did not recognize the sacrament (2.2); the Lord's preference that his own origin rather than his mother's chastity be doubted; the betrothed virgin a type of the Church (2.7). Its Catena edge is Matthew 1:18-25 with Luke."
 passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-claude.2-1"]
 
 [[sources]]
 id = "ambrose-in-lucam-3-30"
 binding_index = 107
-binding_sha256 = "eacd7f5fd58834123d4bebcb480ee5f4b6fe00d5620cd04efa59a287149e3010"
+binding_sha256 = "7be04eb4da465d8853469a73cfcd679e0b2301eda8bf595a5a00a962a869b8a0"
 source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-claude.3-30"
 source_fingerprint = "sha256:4f7097d20c3e79e04938d2188d6c860a4b5b9646cd2c8ae2cd0e62cd8f689e1e"
 locus = "Expositio in Lucam 3.30, read whole"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "Ruth in the Lord's line, a figure of the nations."
+reason = "Ruth in the Lord's line, a figure of the nations and of the Church; the shoe that only the true bridegroom does not loose, with John's words."
 passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-claude.3-30"]
 
 [[sources]]
 id = "hilary-in-matthaeum-1"
 binding_index = 108
-binding_sha256 = "1761034f453d5798ee9c414846e9ed7f9da5127d727e1786f694539e812675cb"
+binding_sha256 = "0854ae4cd5ac0d74bb8e7f1d797539a86b40b6ac3a06cf95c026f1509b9c86ab"
 source_id = "passage.hilary-of-poitiers.commentarius-in-matthaeum.2026-sophia-scriptura-claude.1"
 source_fingerprint = "sha256:af898c0b919d5c19999fd1a6a478b9cb7de21908d5aaa369fe7c386b4e9d42ac"
 locus = "In Matthaeum 1, read whole"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "Joseph's descent and Mary's one tribe's; Joseph's justice and witness."
+reason = "Joseph's descent and Mary's one tribe's; Joseph's justice and witness; Mary betrothed, called wife by the angel, in a marriage of virginity."
 passage_ids = ["passage.hilary-of-poitiers.commentarius-in-matthaeum.2026-sophia-scriptura-claude.1"]
 
 [[sources]]
 id = "eusebius-ad-stephanum-1"
 binding_index = 109
-binding_sha256 = "813b3a9b9963da67205676d53705bdd4cff3331187c70b19bdcc53ff5aa897f6"
+binding_sha256 = "6025d8e6dbeaa968d5e4d25fe03de470d592df5664488ea6dd806ed6fd27bb48"
 source_id = "passage.eusebius-of-caesarea.quaestiones-ad-stephanum.2026-sophia-scriptura-claude.1"
 source_fingerprint = "sha256:5c0d54c9ebefaa4cd8d9fec74e24acf8e150e93f83e3a364653cc6822ae40403"
 locus = "Quaestiones ad Stephanum 1, read whole"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "How Christ is David's son; Joseph struck with awe."
+reason = "How Christ is David's son, by the law of the tribe and because husband and wife are one flesh; Joseph, who already knew by the Holy Spirit, struck with awe."
 passage_ids = ["passage.eusebius-of-caesarea.quaestiones-ad-stephanum.2026-sophia-scriptura-claude.1"]
 
 [[sources]]
 id = "chrysostom-in-matthaeum-5"
 binding_index = 110
-binding_sha256 = "b2d2ea5f7c468651392ba79d0a5adbd568c64c3631ead4019e3889c69f3bcb7d"
+binding_sha256 = "af04ff65f71bc4208dded822f52722746d2b8bbac1ca67e5ee911afeda461f13"
 source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-claude.homily-05"
 source_fingerprint = "sha256:c6644819adfeae45be43ff7b6d2ffda519e88e654bdb468048b983f495419d05"
 locus = "Hom. in Matthaeum 5, read whole"
@@ -1330,7 +1360,7 @@ passage_ids = ["passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-script
 [[sources]]
 id = "bernard-missus-est-2-15"
 binding_index = 111
-binding_sha256 = "13dd2efb57a61eeb2fba1a32098f6a580d679c4e69f6e5fc43b020fe5819c671"
+binding_sha256 = "5a01fe36bfedf1fa1d866f86aecf9b7a375ad4fd6f7d4874668dd253d1b889b6"
 source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.2.15"
 source_fingerprint = "sha256:6e8749929c3d78ae9344d0e631847f69e9f2ebe2be0979836a07098f8938dfc2"
 locus = "Super Missus est 2.15, read whole"
@@ -1353,13 +1383,13 @@ reason = "Preaching on the yearly feast; it expounds no verse, so it makes no Sc
 [[sources]]
 id = "bernard-vigil-sermons-3"
 binding_index = 113
-binding_sha256 = "e014b54924d56c2dfc29af5a0da5cc2b75ca87c432aaac75d19b7573344c6ec5"
+binding_sha256 = "d9b17f97799d20198ea8e24ab5c46a6e6768e12d4034d3c6c9fa086b7d743a5b"
 source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-djvu-text-44995734"
 source_fingerprint = "sha256:ba80b44158f6808dfcaec11a477f2f009d5ed4c9442d5e82a226c07ce7e2f33d"
 locus = "In vigilia Nativitatis Domini, PL 183: s. II.6-8; s. III.4-6, the rest of III.7, and III.8-10; ss. IV and V (cols. 93-109)"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "What this leaf read of the Vigil sermons beyond the passages of bindings 116-119. S. III.4-6 continues on the knowledge promised in the antiphon; III.10 names Joseph witness and guardian. Read in the tracked optical text, with only the quoted phrases checked against page images."
+reason = "What this leaf read of the Vigil sermons beyond the passages of bindings 116-119. S. III.4-6 continues on the knowledge promised in the antiphon; III.10 sets Joseph, witness and guardian, with Mary among those who saw that she was mother and virgin. Read in the tracked optical text, with only the quoted phrases checked against page images."
 missing_criteria = ["verified-transcription", "passage-record"]
 scripture_extents = [
   { token = "Ex", first_chapter = 16, first_verse = 6, last_chapter = 16, last_verse = 7 },
@@ -1381,15 +1411,14 @@ scripture_extents = [{ token = "Ex", first_chapter = 16, first_verse = 6, last_c
 [[sources]]
 id = "sicard-mitrale-5-5-vigil"
 binding_index = 115
-binding_sha256 = "75bb1408eefc639a5692a6fc60d041956455fed30718e45d6cdebf2a405cd0b1"
-source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
-source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
-locus = "Mitrale V.5, In vigilia Natalis Domini (PL 213, optical lines 15826-15960)"
+binding_sha256 = "68abcad30e95b71c9d5aa6fe1bde312d78d93640f6efa1714081c024a2241b4d"
+source_id = "passage.sicard-of-cremona.mitrale.latin-migne-pl-213.v.5"
+source_fingerprint = "sha256:cb05cc2426f14060fe876cff79bb467dc0311add265d43e5800e6552a65f3a79"
+locus = "Mitrale V.5, In vigilia Natalis Domini, PL 213 cols. 216-218, read whole"
 relationship = "liturgical-commentary"
-disposition = "deferred"
-reason = "The same words as the Vigil's invitatory: quails and manna, the time of grace, the resurrection. Read in uncorrected OCR; no checked transcription or passage record exists."
-missing_criteria = ["verified-transcription", "passage-record"]
-scripture_extents = [{ token = "Ex", first_chapter = 16, first_verse = 6, last_chapter = 16, last_verse = 7 }]
+disposition = "admitted"
+reason = "The same words as the Vigil's invitatory, in several glosses; then the day's Mass, with the betrothal Gospel, both antiphons and the Alleluia Crastina die, hodie in spe, mane in re. Checked transcription, passage and Catena edge (Exodus 16:4-7, with the other verses he expounds) made at source registration."
+passage_ids = ["passage.sicard-of-cremona.mitrale.latin-migne-pl-213.v.5"]
 
 [[sources]]
 id = "bernard-vigil-3-1-3-latin"
@@ -1481,7 +1510,7 @@ passage_ids = ["passage.jacques-paul-migne.patrologia-latina-volume-183.1854-par
 [[sources]]
 id = "bernard-vigil-leaf-n55"
 binding_index = 123
-binding_sha256 = "7a786f0cd9324c50df485f3a94924a0725898549f7aa60fdba08ec5017b72f32"
+binding_sha256 = "79a2f2bc117a56ba566a11d1f941f2019f5d5b43cba54f6311ac5a56306a2b6e"
 source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-leaf-n55-c6ec927a"
 source_fingerprint = "sha256:a5a926ba523ac6a62ef3143eedec829d9e53f0f2c509dc14556c35dc71142f5a"
 locus = "PL 183, page image of leaf n55, cols. 99-100: s. III.8-10"
@@ -1530,3 +1559,647 @@ locus = "Introduction to the Nativity proclamation, web state of 16 December 201
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "Directions for the use of the proclamation, read by context resolution. Not commentary."
+
+[[sources]]
+id = "pustet-1862-leaf-100"
+binding_index = 127
+binding_sha256 = "cc45f7252dc1ed36e68a9ad0353874e802f10d750c14d71842bfbb50f2f692b0"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-bookreader-leaf-100-bb8919e9"
+source_fingerprint = "sha256:a2db2540a6d07a2ab6c5cb9635b06b8422c54266f7bb739d11abd93913f3ae2e"
+locus = "Missale Romanum 1862, printed p. 15"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Page image of a Missal: the Alleluia verse with its Sunday rubric, and the Communion. Liturgical text, not commentary."
+
+[[sources]]
+id = "ambrose-luke-3-1"
+binding_index = 128
+binding_sha256 = "62a044f27dbf8c30e2d23a1736cd60d449cded2ad87d91fa2d3c77ed6b9b3b7e"
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-claude.3-1"
+source_fingerprint = "sha256:1eb8abbe4b573a054c9934c938f4a0fba2c10556ff3974c080a8dd2605bbe340"
+locus = "Expositio in Lucam 3.1-16, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Joseph's genealogy contains Mary's; the oath sworn to David in Psalms 131 and 88 is the reason for the title son of David."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-claude.3-1"]
+
+[[sources]]
+id = "ambrose-luke-3-17"
+binding_index = 129
+binding_sha256 = "4685e70d85aa6f04b7d97d428cdd800c1383efead6ec9394a5b93eed90a4c7bc"
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-claude.3-17"
+source_fingerprint = "sha256:3ca25d3cfa9e90651a75ebd68ff9f0d843df8468e9bccc3e10bbdd497212b1a3"
+locus = "Expositio in Lucam 3.17-29, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Tamar defended, and Perez and Zerah read as the lives of law and grace. His defence of her differs from Jerome on the same names."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-claude.3-17"]
+
+[[sources]]
+id = "jerome-isaiah-14-52-9"
+binding_index = 130
+binding_sha256 = "60295348400f2bf26918c1087a8eeb6952fa65db7e304396fe2c99a699eb477c"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-claude.14-52-9"
+source_fingerprint = "sha256:8a092ec0fa209a64984a4101a1022349ba6333fb7394eed0d773de9a8f0f6739"
+locus = "In Isaiam XIV on 52:9-15, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The arm of the Lord is the Son, the first of two senses he gives and the one he argues; all the ends of the earth see his salvation through the apostles."
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-claude.14-52-9"]
+
+[[sources]]
+id = "lapide-isaiah-62-2"
+binding_index = 131
+binding_sha256 = "569383a8cbec65dd5f622a363a70affac930b82c07394c9dac22c2104133cf95"
+source_id = "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-claude.chapter-62-verse-2"
+source_fingerprint = "sha256:3451a6f91315deba4cd187364a6d6793bbda8f8a5e59345b764f97d5cc2056e0"
+locus = "In Isaiam 62:2, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The views on the new name, with his own choice from v. 4."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-claude.chapter-62-verse-2"]
+
+[[sources]]
+id = "lapide-isaiah-62-3"
+binding_index = 132
+binding_sha256 = "8d7441da372bdb6188a14c83460a90aff0bf2555022c79fc454e24215ef32e71"
+source_id = "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-claude.chapter-62-verse-3"
+source_fingerprint = "sha256:ca6694ae418088f52c204bbc7c6602c8d30a9cb9bb809187179ded59ef1e79f8"
+locus = "In Isaiam 62:3, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The crown and diadem as the kingdom God makes of the Church."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-claude.chapter-62-verse-3"]
+
+[[sources]]
+id = "catena-aurea-matthew-1-1"
+binding_index = 133
+binding_sha256 = "d962d920b21ef2f07dadee0e5f131a4f680b577219462ab378f4a52edcfea77b"
+source_id = "passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.01-01-01"
+source_fingerprint = "sha256:99aa9908b7cdc41f438aa4650054f34d32fa3388b1bd6defebfb6229c0b9b79d"
+locus = "Catena aurea on Matthew 1:1, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The promise to David and Abraham as the reason for the two titles. A chain, admitted for Aquinas's selection."
+passage_ids = ["passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.01-01-01"]
+
+[[sources]]
+id = "catena-aurea-matthew-1-16"
+binding_index = 134
+binding_sha256 = "ba851bf16270a07fe4c71afcf710d82aa5c4d03c9f6fdb1c01ccf49fde8d9aba"
+source_id = "passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.01-16-16"
+source_fingerprint = "sha256:52dab134e6fba906d961ddbd665c7f2b9f70e3e0c7002d0a5bb8c7ef4c651f75"
+locus = "Catena aurea on Matthew 1:16, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Jerome and Augustine side by side on the word husband. A chain, admitted for Aquinas's selection."
+passage_ids = ["passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.01-16-16"]
+
+[[sources]]
+id = "catena-aurea-matthew-1-20"
+binding_index = 135
+binding_sha256 = "214006a46ba5bd826e71aac4cae4ae45fdc572e6a4aaaab1461a9d968efccd96"
+source_id = "passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.01-20-20"
+source_fingerprint = "sha256:cd5519ca942c4ce9730f4ae5a44e3992e17dc3382e22ca363bf02d0ef40c47b7"
+locus = "Catena aurea on Matthew 1:20, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Joseph's fear and the title son of David. A chain, admitted for Aquinas's selection."
+passage_ids = ["passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.01-20-20"]
+
+[[sources]]
+id = "catena-aurea-matthew-1-21"
+binding_index = 136
+binding_sha256 = "09e4cfbfcfb12fad5179bf3ecad8db6a7a70ca1152d2775601d4726987f5b4dd"
+source_id = "passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.01-21-21"
+source_fingerprint = "sha256:fd7a274c60a226127beed219a25d1188b1576fb97dfd7e63a2831e9daf32e50c"
+locus = "Catena aurea on Matthew 1:21, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Joseph's guardianship and the naming. A chain, admitted for Aquinas's selection."
+passage_ids = ["passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.01-21-21"]
+
+[[sources]]
+id = "catena-aurea-matthew-1-22-23"
+binding_index = 137
+binding_sha256 = "cab3210f66a98c5ae068f2d53d1e7cda66d3b8e357d5a2fde701b0be8df764e7"
+source_id = "passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.01-22-23"
+source_fingerprint = "sha256:3d61f51bc8c0d094db2456b9f1b19d1cce782717d94efa1e3ed7a6df4a3d3b96"
+locus = "Catena aurea on Matthew 1:22-23, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The prophecy and the name Emmanuel. A chain, admitted for Aquinas's selection."
+passage_ids = ["passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.01-22-23"]
+
+[[sources]]
+id = "lapide-matthew-1-16"
+binding_index = 138
+binding_sha256 = "e99f5bb82a5b0a155c8502b25e2a7bb2a12a8978e66cd5d373f110649889cbf0"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-claude.chapter-1-verse-16"
+source_fingerprint = "sha256:df766216b9154f2310dfb63f5d765adc60653c7726eed7e6ce3c7a8c4714a201"
+locus = "In Matthaeum 1:16, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Joseph the true husband and matrimonial father, through whom the right to David's throne came; his office compared with the Baptist's."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-claude.chapter-1-verse-16"]
+
+[[sources]]
+id = "lapide-matthew-1-19"
+binding_index = 139
+binding_sha256 = "371c02d21597354779464b366e5048b3fb89a8a9ba9f9ec3e17d747f4075fbe6"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-claude.chapter-1-verse-19"
+source_fingerprint = "sha256:3801be0096047e1debd41353d5eddb89ec0cf0297503f27d828af0c8f4653be2"
+locus = "In Matthaeum 1:19, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The three views of Joseph's thought, with the authors he assigns to each."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-claude.chapter-1-verse-19"]
+
+[[sources]]
+id = "lapide-matthew-1-20"
+binding_index = 140
+binding_sha256 = "f1256c56ecc79e60dc1ac9e79ded8d5693752d9276e8ba316b52f1b27b04b4f0"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-claude.chapter-1-verse-20"
+source_fingerprint = "sha256:6364e6dc36c7a31e3db26bbdaf70bb9726687ad5e5bef459a428ff3fdf3ec1e7"
+locus = "In Matthaeum 1:20, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The angel's word to Joseph; do not fear to keep her."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-claude.chapter-1-verse-20"]
+
+[[sources]]
+id = "lapide-matthew-1-21"
+binding_index = 141
+binding_sha256 = "ab43e8e477acdc0a1ee1781cf6d66772d8f57475add93dfb945b35fe1cd450e3"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-claude.chapter-1-verse-21"
+source_fingerprint = "sha256:f6cc9450013c6dfe234eb544b02a35d09e179ca6bb4040b0a841f2284e246d82"
+locus = "In Matthaeum 1:21, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The name Jesus."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-claude.chapter-1-verse-21"]
+
+[[sources]]
+id = "lapide-matthew-1-22"
+binding_index = 142
+binding_sha256 = "fb27ba03be86c193a7bdb6bad28d2761a36e74719ae8ede9da6f0bbd33439f76"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-claude.chapter-1-verse-22"
+source_fingerprint = "sha256:e0495caaf5368e756e90b4dbea49627fec679fdd424da04daa09fe606559f383"
+locus = "In Matthaeum 1:22-23, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The prophecy, the promise to David and the name Emmanuel, with the bridegroom and bride among its moral senses."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-claude.chapter-1-verse-22"]
+
+[[sources]]
+id = "lapide-matthew-1-24"
+binding_index = 143
+binding_sha256 = "fa5e58e209b53958407a2d1bae322c09349540c1d2a73e930d86632bfcd21f97"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-claude.chapter-1-verse-24"
+source_fingerprint = "sha256:5a2ec47120902a03eec096c5d42830f7bb966e673111ff8514008d798c1caaf0"
+locus = "In Matthaeum 1:24, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Joseph kept his wife as the angel commanded."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-claude.chapter-1-verse-24"]
+
+[[sources]]
+id = "lapide-matthew-1-25"
+binding_index = 144
+binding_sha256 = "f0b70c26bff7720e541d189099ab80576fbed9c11b454a239583b70a79cdd761"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-claude.chapter-1-verse-25"
+source_fingerprint = "sha256:f15c519548b842e4b6c7cebc28080f353f69e9db243fe9550fe992ccdb1a5a34"
+locus = "In Matthaeum 1:25, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Until and first-born."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-claude.chapter-1-verse-25"]
+
+[[sources]]
+id = "durandus-rationale-vi-12"
+binding_index = 145
+binding_sha256 = "da4a83527cb30669a6ed179ee98bdb63921afaeebeb2d548d61d87d3b0f3d824"
+source_id = "passage.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.12"
+source_fingerprint = "sha256:68a161a3fea3c9af17e61da53dccd85fc932f8db347cbc7e7af8c69a0d25554a"
+locus = "Rationale VI.12, De vigilia nativitatis Domini, Lyon 1612, fol. 272v-273r, read whole"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+reason = "Of the commentators read, the one whose Vigil Mass has Isaiah 62 (Propter Sion) with the Gospel Cum esset desponsata. He draws both antiphons and the Alleluia verse into one line, as Sicard had before him in nearly the same words. Checked transcription, passage and Catena edge (Exodus 16:6-7, with the other verses he expounds) made at source registration."
+passage_ids = ["passage.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.12"]
+
+[[sources]]
+id = "durandus-rationale-vi-12-1568"
+binding_index = 146
+binding_sha256 = "6fd0ef5949175d2fb26c8e86d73add44fdd0c2f1a2ec96fa129dc6bd608c994f"
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1568-durandus-and-beleth-composite.ia-djvu-ocr-2bd5ccb5"
+source_fingerprint = "sha256:0743746c9c3b58e9410502e22024af6353831bc135a69f0530a4c7919a0a3b7e"
+locus = "Rationale VI.12, De vigilia nativitatis Domini (1568 printing)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "A second printing of the chapter admitted at binding 145, used only to check its wording. This printing has been read in optical text alone, and the chapter needs nothing further from it."
+missing_criteria = ["verified-transcription", "passage-record"]
+scripture_extents = [
+  { token = "Ex", first_chapter = 16, first_verse = 6, last_chapter = 16, last_verse = 7 },
+  { token = "Is", first_chapter = 62, first_verse = 1, last_chapter = 62, last_verse = 1 },
+  { token = "Matt", first_chapter = 1, first_verse = 18, last_chapter = 1, last_verse = 18 },
+  { token = "Is", first_chapter = 40, first_verse = 5, last_chapter = 40, last_verse = 5 },
+]
+
+[[sources]]
+id = "beleth-summa-68"
+binding_index = 147
+binding_sha256 = "89bc49c1a285e6b206a7de5972480c411672aeac3ab9c3b381c65b643fbfc043"
+source_id = "artifact.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.ia-djvu-ocr-22b781bf"
+source_fingerprint = "sha256:8364cabda52e3c0490a6ba2aced518d8ebe2c2b59f25ad29727ddb7cd4156904"
+locus = "Summa, cap. 68, De vigilia Natalis Domini"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "It says that the Vigil has its own Mass and Collect and lists psalms. It expounds no text of the Mass and no verse."
+
+[[sources]]
+id = "amalarius-de-ordine-antiphonarii-14"
+binding_index = 148
+binding_sha256 = "b76fb4b49534914799a95084b57264a8fcf1a0419d8e22cbe59ecea891673317"
+source_id = "artifact.amalarius-of-metz.liber-de-ordine-antiphonarii.latin-migne-pl-105.ia-djvu-ocr-f6438466"
+source_fingerprint = "sha256:fee49e6e75127cc9264d6a1d1194669c283f53418d51dcb74c97df395e0e8481"
+locus = "De ordine antiphonarii, cap. XIV, De officio Sanctificamini"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "On a responsory of the Office before the Nativity, from Exodus 19:10-15; it touches no text of this Mass and is not used."
+missing_criteria = ["verified-transcription", "passage-record"]
+scripture_extents = [
+  { token = "Ex", first_chapter = 19, first_verse = 10, last_chapter = 19, last_verse = 15 },
+]
+
+[[sources]]
+id = "durandus-rationale-vi-13"
+binding_index = 149
+binding_sha256 = "fb76f4e032e8227797d3b5c7d00cc7570ff8160e24fadac051e148104e1eaa28"
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-djvu-ocr-b9b266dd"
+source_fingerprint = "sha256:5be12620687e1829e19de144d3c79009d8b9dce221c126174799a60e3facbb4a"
+locus = "Rationale VI.13 nos. 13-14 and 20, on the Office and Masses of the Nativity (Lyon 1612)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "On the genealogy read at the night Office: why David and Abraham are named and why Joseph's line is counted. Read in uncorrected optical text only."
+missing_criteria = ["verified-transcription", "passage-record"]
+scripture_extents = [
+  { token = "Matt", first_chapter = 1, first_verse = 1, last_chapter = 1, last_verse = 16 },
+]
+
+[[sources]]
+id = "durandus-rationale-vi-12-leaf-n49"
+binding_index = 150
+binding_sha256 = "771d0f2881293f4ac3c6cc27e9b7738bec6e85de58083166fe25f557832d709a"
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-leaf-n49-e7733255"
+source_fingerprint = "sha256:a20965f47135726afe90a07d9581641b6e74c437f745e1f631ac50dc8a7e678c"
+locus = "Lyon 1612, page image of leaf n49, fol. 272v: Rationale VI.12, from its heading to subditur versus: Qui"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+reason = "The first of the two page images from which the checked transcription of VI.12 was made (binding 145); the record derives from it. The image is a remote artifact, identified by hash and route and not retained."
+passage_ids = ["passage.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.12"]
+
+[[sources]]
+id = "durandus-rationale-vi-12-leaf-n50"
+binding_index = 151
+binding_sha256 = "d62352017167d76a7bb52fe87023812ea8daf6fa3cd31fc8c91f8de056cb39be"
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-leaf-n50-dd2922ff"
+source_fingerprint = "sha256:17201aea9000e1eece1cd309672ae24298538bb63ba0bc66065a0474a673ece5"
+locus = "Lyon 1612, page image of leaf n50, fol. 273r: the end of Rationale VI.12"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "A page image used to make the transcription of VI.12, which is admitted at binding 145. The image itself is remote and cannot carry a passage; the chapter needs nothing further."
+missing_criteria = ["tracked-text-controller"]
+scripture_extents = [
+  { token = "Ps", first_chapter = 79, first_verse = 2, last_chapter = 79, last_verse = 2 },
+  { token = "Ps", first_chapter = 23, first_verse = 1, last_chapter = 23, last_verse = 1 },
+  { token = "Ps", first_chapter = 23, first_verse = 7, last_chapter = 23, last_verse = 7 },
+  { token = "Ps", first_chapter = 125, first_verse = 1, last_chapter = 125, last_verse = 3 },
+  { token = "Ps", first_chapter = 131, first_verse = 11, last_chapter = 131, last_verse = 11 },
+  { token = "Ps", first_chapter = 143, first_verse = 5, last_chapter = 143, last_verse = 7 },
+]
+
+[[sources]]
+id = "augustine-sermo-51-9-10-latin"
+binding_index = 152
+binding_sha256 = "d4ce264637e4e01eb49fba2970ce0c78f42ecd10e17acba10c4d25716eadfe29"
+source_id = "passage.augustine.sermo-51.1845-migne-pl38.51.9-10"
+source_fingerprint = "sha256:65003bc6b797330af26e2eda33e940a3033b7af48dc3bdd7e986f8e00924281d"
+locus = "Sermo 51.9-10, Latin (PL 38), read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Joseph's justice as mercy, and his doubt settled by divine authority."
+passage_ids = ["passage.augustine.sermo-51.1845-migne-pl38.51.9-10"]
+
+[[sources]]
+id = "augustine-sermo-51-9-10-english"
+binding_index = 153
+binding_sha256 = "1c6c554bfbc1c276223693aac2cbcceae26aa666aba2f026263649edb5ee2dc5"
+source_id = "passage.augustine.sermo-51.ccel-web-2026-09-17.51.9-10"
+source_fingerprint = "sha256:65d64701492f378135ed47490824d88bdb7995dd7fb4e27da1c064d1e93a7920"
+locus = "Sermo 51.9-10, English (MacMullen), read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The English of the passage in the row before."
+passage_ids = ["passage.augustine.sermo-51.ccel-web-2026-09-17.51.9-10"]
+
+[[sources]]
+id = "augustine-sermo-51-whole"
+binding_index = 154
+binding_sha256 = "4e430466855126919b4719dcaeb3936946f63d2e7bd2fd6e6d075e20a0f65563"
+source_id = "segment.augustine.sermo-51.ccel-web-2026-09-17.complete-sermon"
+source_fingerprint = "sha256:a697a65fcf58db67eb7c90df82290d724594d6143aae291239a30e543b791d63"
+locus = "Sermo 51.16-21 and 26-30, English (MacMullen)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Joseph's fatherhood by marriage and by the naming, in two passages made at source registration. Sections 9-10 are admitted through the two rows before."
+passage_ids = ["passage.augustine.sermo-51.ccel-web-2026-09-17.51.16-21", "passage.augustine.sermo-51.ccel-web-2026-09-17.51.26-30"]
+
+[[sources]]
+id = "eusebius-psalm-88-1-6"
+binding_index = 155
+binding_sha256 = "6cdec4ad7126a62ff49a04a3b01c8427a6a423b5edbf50a285e8bd64664019dd"
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-claude.ps-88-a"
+source_fingerprint = "sha256:97ba98c74a90c1bda0477a4b01b91417026b0aad6be5fc818734f2d0a274cb8f"
+locus = "Commentaria in Psalmos on 88:1-6, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The psalm of Christ's birth from David's seed; the oath to David."
+passage_ids = ["passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-claude.ps-88-a"]
+
+[[sources]]
+id = "eusebius-psalm-88-15-26"
+binding_index = 156
+binding_sha256 = "54b58796ce9e65d699f6ec1146a0ce389ab267254337835cd5b1d392b8cab12f"
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-claude.ps-88-c"
+source_fingerprint = "sha256:56ecfe4964ce9eb9698f24e7d20fe9e2d35bf7928b0f201ad789220d3402b9f7"
+locus = "Commentaria in Psalmos on 88:15-26, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The people that knows the shout as the people of Christ; v. 27 shown not to be David's."
+passage_ids = ["passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-claude.ps-88-c"]
+
+[[sources]]
+id = "eusebius-psalm-88-27-40"
+binding_index = 157
+binding_sha256 = "96eb00843d9e35238acf81f688c441f252e90c38be6f4476857f465fdada5525"
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-claude.ps-88-d"
+source_fingerprint = "sha256:958502f455f2c97c5e399f9da4abaebdefe0d14d64592ec2dd9b1cbf5953fcaa"
+locus = "Commentaria in Psalmos on 88:27-40, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "V. 27 of Christ, born of David's seed; v. 29 of Christ, where the exposition under Athanasius's name has the people."
+passage_ids = ["passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-claude.ps-88-d"]
+
+[[sources]]
+id = "apologia-david-altera-27"
+binding_index = 158
+binding_sha256 = "be64890f536a9c229ef0c2798215e9438c2a3aeaca647d75fa4c37df335ed5f7"
+source_id = "passage.ambrose.apologia-david-altera.2026-sophia-scriptura-claude.27"
+source_fingerprint = "sha256:cd95198ea70a478c5841db24d05e2d4ff40a7e60a04a3718ea7e71a07372bc9f"
+locus = "Apologia David altera 27, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Son of David in Matthew 1:1, of the flesh."
+passage_ids = ["passage.ambrose.apologia-david-altera.2026-sophia-scriptura-claude.27"]
+
+[[sources]]
+id = "apologia-david-altera-33"
+binding_index = 159
+binding_sha256 = "617997496dbeb0ec67536db10aaaea6086b9a996e318feadc88c8cd7b579d2e3"
+source_id = "passage.ambrose.apologia-david-altera.2026-sophia-scriptura-claude.33"
+source_fingerprint = "sha256:b347d056da9103d51c8914ae6a005a038cb13012bfb3f8907913ecea0666a419"
+locus = "Apologia David altera 33, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Why sinners stand in the genealogy; it judges Tamar otherwise than In Lucam 3."
+passage_ids = ["passage.ambrose.apologia-david-altera.2026-sophia-scriptura-claude.33"]
+
+[[sources]]
+id = "ambrose-in-lucam-3-36"
+binding_index = 160
+binding_sha256 = "949e7435d1d17137f0faddb274422d621e8475ac94c8b526a35eb98d4e543dba"
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-claude.3-36"
+source_fingerprint = "sha256:b3cd301ffffd6da143099990361359bc023a24e0a838a8b7b5e4265cb3a21370"
+locus = "Expositio in Lucam 3.36-46, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The sinners in the line; the Church married to the true David, of whom v. 21 is said; and the sung v. 27 of Psalm 88 given to Christ alone in the course of the genealogy."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-claude.3-36"]
+
+[[sources]]
+id = "augustine-sermo-51-latin-ocr"
+binding_index = 161
+binding_sha256 = "2e88737dabf58d9254b6e30860bc3be0bc83b43c7ae282c7605406608582b5d4"
+source_id = "artifact.augustine.sermo-185.1845-migne-pl38.ia-djvu-text-de2c5a46"
+source_fingerprint = "sha256:d0a7efbe88650877087935110e9f138f9a9ced13a1d616f30f185e0754174232"
+locus = "Sermo 51.16-21 and 26-30, Latin (PL 38, uncorrected optical text)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The Latin of the two English passages at row 154, read to compare them. It needs a transcription checked on the page images before it can be a passage."
+missing_criteria = ["verified-transcription", "passage-record"]
+scripture_extents = [
+  { token = "Matt", first_chapter = 1, first_verse = 16, last_chapter = 1, last_verse = 16 },
+  { token = "Matt", first_chapter = 1, first_verse = 19, last_chapter = 1, last_verse = 21 },
+  { token = "Matt", first_chapter = 22, first_verse = 42, last_chapter = 22, last_verse = 46 },
+  { token = "Luke", first_chapter = 2, first_verse = 42, last_chapter = 2, last_verse = 51 },
+  { token = "Luke", first_chapter = 3, first_verse = 23, last_chapter = 3, last_verse = 23 },
+  { token = "Rom", first_chapter = 1, first_verse = 3, last_chapter = 1, last_verse = 3 },
+]
+
+[[sources]]
+id = "aquinas-summa-3-37-2-ad-2"
+binding_index = 162
+binding_sha256 = "aae995a1adedf0af42386768642df2d83d5e1934cb88dfdde5e62595a9751bca"
+source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-2-reply-2"
+source_fingerprint = "sha256:4214200975c4786d54702ecba23305b99e7e799d57d1341634834cbf53747ee1"
+locus = "Summa theologiae III q. 37 a. 2 ad 2, Latin, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The new name of Isaiah 62:2 taken as the name Jesus, new because the salvation is spiritual and for all."
+passage_ids = ["passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-2-reply-2"]
+
+[[sources]]
+id = "eusebius-stephanum-5-6"
+binding_index = 163
+binding_sha256 = "3372fcfdab30db1a7fc98224330e8d9910290dea808e68c46ba85b366197f4ef"
+source_id = "passage.eusebius-of-caesarea.quaestiones-ad-stephanum.2026-sophia-scriptura-claude.5"
+source_fingerprint = "sha256:cf078e254b49344b992f591621dabb8b1faa9420da825b9fad5eb1eab2ba0ed5"
+locus = "Quaestiones ad Stephanum 5-6 (one record), read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Son of David explained by the oath of Psalm 88:4-5 and by v. 27, which do not fit Solomon. Its existing Catena edge is Matthew 1:1."
+passage_ids = ["passage.eusebius-of-caesarea.quaestiones-ad-stephanum.2026-sophia-scriptura-claude.5"]
+
+[[sources]]
+id = "eusebius-stephanum-7"
+binding_index = 164
+binding_sha256 = "a77c6a090d5bc43ffc7f77283cd68e787e5b509c546f49562d07f1f6c0734076"
+source_id = "passage.eusebius-of-caesarea.quaestiones-ad-stephanum.2026-sophia-scriptura-claude.7"
+source_fingerprint = "sha256:37964ba5b3f3b188b1c3ec7a5b3e261e7260835fd7a736db5835e026f3a0f57e"
+locus = "Quaestiones ad Stephanum 7, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Why Matthew names Tamar: a chaste purpose, and twins who figure the Gospel's way of life and the law's."
+passage_ids = ["passage.eusebius-of-caesarea.quaestiones-ad-stephanum.2026-sophia-scriptura-claude.7"]
+
+[[sources]]
+id = "eusebius-stephanum-8"
+binding_index = 165
+binding_sha256 = "3cf4380fe45f0f048eb026c4ffca883cf4cc97ccb7519f9c067bd9c1ad602af9"
+source_id = "passage.eusebius-of-caesarea.quaestiones-ad-stephanum.2026-sophia-scriptura-claude.8"
+source_fingerprint = "sha256:07f84f0fbb52492d52a329db7c713c76ad6b8ac6bbac39d1cbdee38267828fdf"
+locus = "Quaestiones ad Stephanum 8, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Why Matthew names Uriah's wife: David's hope of release from his sin, in Christ."
+passage_ids = ["passage.eusebius-of-caesarea.quaestiones-ad-stephanum.2026-sophia-scriptura-claude.8"]
+
+[[sources]]
+id = "eusebius-stephanum-9"
+binding_index = 166
+binding_sha256 = "adb33798fb0397d07221a97fbd4dca6fed0d6169e991b17c9ab74c31c4bcfc7e"
+source_id = "passage.eusebius-of-caesarea.quaestiones-ad-stephanum.2026-sophia-scriptura-claude.9"
+source_fingerprint = "sha256:eb65d562e482992d0c8bc2b281b811504e95d75fd037c8687ec86d86a8c3c6ed"
+locus = "Quaestiones ad Stephanum 9, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Why Matthew names Ruth: the calling of the nations."
+passage_ids = ["passage.eusebius-of-caesarea.quaestiones-ad-stephanum.2026-sophia-scriptura-claude.9"]
+
+[[sources]]
+id = "eusebius-stephanum-10"
+binding_index = 167
+binding_sha256 = "4f5c2a3aa3abb26a94231529f37a7998df8e17ea6385f53e4998dd90bd5e8803"
+source_id = "passage.eusebius-of-caesarea.quaestiones-ad-stephanum.2026-sophia-scriptura-claude.10"
+source_fingerprint = "sha256:f2a456600ecccdb50c110086e2fc82efb0c9c086b25d5cfff5b698d9e43020ae"
+locus = "Quaestiones ad Stephanum 10 (with the question printed under it), read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Why the line runs through sinners and captives: Christ came to take away sin."
+passage_ids = ["passage.eusebius-of-caesarea.quaestiones-ad-stephanum.2026-sophia-scriptura-claude.10"]
+
+[[sources]]
+id = "apologia-david-altera-39"
+binding_index = 168
+binding_sha256 = "d1487cf4f88a8ed7e05080364f9190361840ee4bec9437c292d2388ae3331c93"
+source_id = "passage.ambrose.apologia-david-altera.2026-sophia-scriptura-claude.39"
+source_fingerprint = "sha256:95f8555d5a87cd9c580a6c61899dc198d13fd3c920d7b2aa069fe0a4b19ee71b"
+locus = "Apologia David altera 39, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Christ named David by Psalm 88:21 and 27. Its existing Catena edge carries the psalm as a second reference."
+passage_ids = ["passage.ambrose.apologia-david-altera.2026-sophia-scriptura-claude.39"]
+
+[[sources]]
+id = "irenaeus-adversus-haereses-3-21-4"
+binding_index = 169
+binding_sha256 = "5fde892dd1142f9c8c00ebbca6834214dfd434c37c79b75938c12be9cdd4140d"
+source_id = "passage.irenaeus.adversus-haereses.2026-10-13-anf-ccel.3.21.4"
+source_fingerprint = "sha256:bf6701f0fa73959a7a07d6956c4001145043936ac7d50eac25a07265a29f4690"
+locus = "Adversus haereses 3.21.4, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Emmanuel: one born of the Virgin who is God and man."
+passage_ids = ["passage.irenaeus.adversus-haereses.2026-10-13-anf-ccel.3.21.4"]
+
+[[sources]]
+id = "bernard-missus-est-3-11"
+binding_index = 170
+binding_sha256 = "4bde94468a30011a7fbcd78c615613adc295e25575fe013c2c9bdd90a3eaa65f"
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.3.11"
+source_fingerprint = "sha256:fe3aced25a77e5667546bce9448f502d6f5ecac7cbae4e0e1b60d1de24ce8ef9"
+locus = "Super Missus est 3.11, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The name Jesus in Matthew 1:21, and what it is to belong to the people he saves."
+passage_ids = ["passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.3.11"]
+
+[[sources]]
+id = "sicard-mitrale-5-5-leaf-n113"
+binding_index = 171
+binding_sha256 = "776b7adf00abd1bf5f993f6f0295bf295fef48a54b3f6af2d8534156f646a5e3"
+source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-leaf-n113-d25dc256"
+source_fingerprint = "sha256:9e3e658cbd60ba7f2c878f7baf2925671a3ab17c52d5985c461601e6131cc24a"
+locus = "PL 213, page image of leaf n113, col. 216: Mitrale V.5, from its heading to Judaea et Hierusalem nolite timere"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+reason = "The first of the two page images from which the checked transcription of V.5 was made (binding 115); the record derives from it. The image is a remote artifact, identified by hash and route and not retained."
+passage_ids = ["passage.sicard-of-cremona.mitrale.latin-migne-pl-213.v.5"]
+
+[[sources]]
+id = "sicard-mitrale-5-5-leaf-n114"
+binding_index = 172
+binding_sha256 = "58dd8365ba0468d6f4aade91ceb96b0cfab8e349048b2bf2e7680decef1f4f79"
+source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-leaf-n114-7d365e1e"
+source_fingerprint = "sha256:6e6711c420838a84a958921a47d3538ae0413ed5aa7b0ae9cf101013c09dc7ff"
+locus = "PL 213, page image of leaf n114, cols. 217-218: Mitrale V.5, from cras egrediemini to its end"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "A page image used to make the transcription of V.5, which is admitted at binding 115. The image itself is remote and cannot carry a passage; the chapter needs nothing further."
+missing_criteria = ["tracked-text-controller"]
+scripture_extents = [
+  { token = "2Par", first_chapter = 20, first_verse = 1, last_chapter = 20, last_verse = 17 },
+  { token = "Matt", first_chapter = 1, first_verse = 18, last_chapter = 1, last_verse = 18 },
+  { token = "Is", first_chapter = 40, first_verse = 5, last_chapter = 40, last_verse = 5 },
+  { token = "Ps", first_chapter = 79, first_verse = 2, last_chapter = 79, last_verse = 2 },
+  { token = "Ps", first_chapter = 23, first_verse = 1, last_chapter = 23, last_verse = 1 },
+  { token = "Ps", first_chapter = 125, first_verse = 1, last_chapter = 125, last_verse = 3 },
+  { token = "Ps", first_chapter = 131, first_verse = 11, last_chapter = 131, last_verse = 11 },
+  { token = "Ps", first_chapter = 143, first_verse = 5, last_chapter = 143, last_verse = 7 },
+]
+
+[[sources]]
+id = "ambrose-in-lucam-2-1-latin"
+binding_index = 173
+binding_sha256 = "9dba936b9c1399a4e0cbc49908c6bdc585056b8661df051b58d2c4dd047f5907"
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.2-1"
+source_fingerprint = "sha256:be6510ab6af658d3775f7670a6ee77eaddfd51d8054baaa2538a3847977b2813"
+locus = "Expositio in Lucam 2.1-7 (CSEL 32.4), Latin, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Latin of row 106, read to test the English at 2.2 and 2.5. Its existing Catena edge is Luke 1:26-27 with Matthew 1:18-25."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.2-1"]
+
+[[sources]]
+id = "kjv-2-esdras"
+binding_index = 174
+binding_sha256 = "0e589b3670ad7ae506432e9e87d07ea05564725715b751be12f71990fb6f30ff"
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-41-2-esdras-2a0b513a"
+source_fingerprint = "sha256:ae15c322a9af79b4df82b028535bcb257d6e946004cafd8557c9806acd37617f"
+locus = "2 Esdras 16:52 (4 Esdras 16:53 in the Clementine appendix)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text, from a book outside the Catholic canon. It fixes wording and makes no comment."
+
+[[sources]]
+id = "revised-version-2-esdras"
+binding_index = 175
+binding_sha256 = "59b8c1c79c798295249d5a58f27db1ddea44799740e03dc40c9578e6da42dcf3"
+source_id = "artifact.convocation-of-canterbury.revised-version.ebible-eng-rv.verse-text-41-2-esdras-894dbba0"
+source_fingerprint = "sha256:b9c94274eed88089eda416f6ed3989982f85f2394e8594bee095a0ceee8597db"
+locus = "2 Esdras 16:52 (4 Esdras 16:53 in the Clementine appendix)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text, from a book outside the Catholic canon. It fixes wording and makes no comment."
+
+[[sources]]
+id = "hetzenauer-1914-p1233"
+binding_index = 176
+binding_sha256 = "6a77a4a85d1b70f09e042448e8ffcc377cc7911b04ea3ad233b2c0bc35ba7c6c"
+source_id = "artifact.catholic-church.vulgata-clementina.hetzenauer-1914.sacredbible-scan-1233-6d90f0da"
+source_fingerprint = "sha256:3292f1b6644ab0ffd58ead89479ec8033c6ab144c2924f07a62383d8f531d31e"
+locus = "p. 1233, 4 Esdras 16:53, read with 16:50-54"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text, from a book the volume prints outside the canon. It fixes the Latin wording and makes no comment."
+
+[[sources]]
+id = "gregorian-repertory-1569"
+binding_index = 177
+binding_sha256 = "8fe65a88dc8428e2e2455d707dd32fdcf590f8e322a06e79302cb71e88b07aa7"
+source_id = "artifact.gregorien-info.gregorian-repertory.web-state-2026-12-24.gregorien-info-chant-1569-416bcd86"
+source_fingerprint = "sha256:dce642a7b20e579b61b01279d860976b9509bc6e62303b67e4eb90ee997f16fd"
+locus = "entry 1569, Crastina die delebitur iniquitas terrae"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A modern index of chants. It names 4 Esdras 16:53 as the verse's text and explains nothing."

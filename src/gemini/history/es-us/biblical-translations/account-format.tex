@@ -1,0 +1,92 @@
+% Shared monochrome print formatting for Gemini es-US biblical-translation
+% historical accounts (BT-01 Septuaginta, BT-02 Vulgata).
+% Labels mirror scripts/web-shim.tex (SHIM_LANGUAGE_OVERRIDES["es-US"]) so
+% print PDF and web HTML outputs remain semantically aligned.
+
+\usepackage{xurl}
+
+\setcounter{tocdepth}{1}
+\setlength{\emergencystretch}{2.2em}
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=10000
+
+\newcommand{\work}[1]{\textit{#1}}
+\newcommand{\historythesis}[1]{#1\par}
+
+\newcommand{\witnesslimit}[1]{%
+  \begin{studyframe}
+  \small #1
+  \end{studyframe}%
+}
+
+\newcommand{\witnessrecord}[3]{%
+  \begin{studyframe}
+  \small
+  \textbf{Testimonio.} #1\par
+  \textbf{Qué acredita.} #2\par
+  \textbf{Límite.} #3
+  \end{studyframe}%
+}
+
+\newcommand{\statusframe}[3]{%
+  \begin{studyframe}
+  \small
+  \textbf{Acto o documento.} #1\par
+  \textbf{Resultado histórico.} #2\par
+  \textbf{Límite.} #3
+  \end{studyframe}%
+}
+
+\newcommand{\claimcheck}[2]{%
+  \begin{studybox}{Examen de la afirmación. #1}
+  #2
+  \end{studybox}%
+}
+
+\newenvironment{accounttimeline}{%
+  \begingroup
+  \footnotesize
+  \renewcommand{\arraystretch}{1.12}%
+  \begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.15\linewidth} >{\raggedright\arraybackslash}p{0.35\linewidth} >{\raggedright\arraybackslash}p{0.26\linewidth} >{\raggedright\arraybackslash}p{0.15\linewidth}@{}}
+  \toprule
+  \textbf{Fecha} & \textbf{Acontecimiento o acto} & \textbf{Testimonio o edición} & \textbf{Condición} \\
+  \midrule
+  \endfirsthead
+  \toprule
+  \textbf{Fecha} & \textbf{Acontecimiento o acto} & \textbf{Testimonio o edición} & \textbf{Condición} \\
+  \midrule
+  \endhead
+  \midrule
+  \multicolumn{4}{r}{\textit{Continúa en la página siguiente}} \\
+  \endfoot
+  \bottomrule
+  \endlastfoot
+}{%
+  \end{longtable}
+  \endgroup
+}
+
+\newcommand{\timelineevent}[4]{#1 & #2 & #3 & #4 \\}
+
+\newenvironment{evidencekey}{%
+  \begingroup
+  \small
+  \renewcommand{\arraystretch}{1.12}%
+  \begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.11\linewidth} >{\raggedright\arraybackslash}p{0.82\linewidth}@{}}
+  \toprule
+  \textbf{Clase} & \textbf{Significado} \\
+  \midrule
+  \endfirsthead
+  \toprule
+  \textbf{Clase} & \textbf{Significado} \\
+  \midrule
+  \endhead
+  \bottomrule
+  \endlastfoot
+}{%
+  \end{longtable}
+  \endgroup
+}
+
+\newcommand{\evidenceclass}[2]{\textbf{#1} & #2 \\}

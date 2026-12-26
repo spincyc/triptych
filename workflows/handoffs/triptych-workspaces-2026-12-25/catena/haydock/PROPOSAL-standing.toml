@@ -1,0 +1,62 @@
+# PROPOSAL, NOT INSTALLED: one row for src/sources/inventories/author-standing-v1.toml.
+#
+# WHAT ACCEPTING IT ALLOWS. If you add this row, Catena may show the notes of
+# Haydock's Bible under the name "George Leo Haydock, compiler", as a Catholic
+# writer who is neither a Father nor a saint; until then it shows none of them.
+#
+# ---------------------------------------------------------------------------
+# THE EVIDENCE, IN THE WORDS OF TWO REFERENCE WORKS
+#
+# 1. Catholic Encyclopedia, vol. 7 (1910), "George Leo Haydock", by A. Maas
+#    https://www.newadvent.org/cathen/07160a.htm
+#    "Priest and Biblical scholar; b. 11 April, 1774, at Cottam, near Wood
+#    Plumpton, Lancashire; d. 29 Nov, 1849, at Penrith, Cumberland."
+#    "The notes are partly original, partly selected from other writers, those on
+#    the New Testament not having been compiled by Father Haydock."
+#
+# 2. Dictionary of National Biography, vol. 25 (1891), p. 280, "Haydock, George Leo"
+#    https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Haydock,_George_Leo
+#    "He was ordained priest on 22 Sept. 1798"
+#    "In 1808 he began to write the notes for the new edition of the Douay Bible
+#    and Rheims Testament which was projected by his brother Thomas, and was
+#    completed in 1814."
+#    "Other notes are adapted from Bristow, Calmet, Du Hamel, Estius, Menochius,
+#    Pastorini (i.e. Bishop Charles Walmesley), Tirinus, Worthington, and Witham.
+#    The editor's original observations are marked with the letter H."
+#
+# TWO THINGS TO WEIGH
+#
+# a. He was barred from saying Mass from 1831 to 1839. The Catholic Encyclopedia:
+#    "On 19 August, 1831, he was forbidden to say Mass by Bishop Penswick" and
+#    "after his third appeal in 1838, his faculties were restored on 18 November,
+#    1839". The DNB says the restoration came "without any explanation offered, or
+#    any retractation required". Neither article reports a judgment on his
+#    teaching, so the row has no `censures` entry.
+# b. The New Testament notes are not his compilation. The DNB: "The notes to the
+#    New Testament were compiled by the Rev. Benedict Rayment, Thomas Gregory
+#    Robinson, O.S.B., and some of the monks of Ampleforth". Of the staged books
+#    this touches only the Apocalypse (group B). The existing work record names
+#    Haydock as compiler of the whole.
+#
+# HOW IT WAS SOURCED, AND HOW EARLIER ROWS WERE. The registry's header says that
+# each cited source was fetched whole with curl on a stated day and read locally,
+# none through a model; the rows of 9 and 10 December 2026 cite the Catholic
+# Encyclopedia in this way, with a papal text where there is one. The nearest
+# earlier row is Richard Challoner's: "ecclesiastical-writer", "Catholic", from a
+# homily of John Paul II and the Catholic Encyclopedia. For this row both pages
+# were fetched and read in the same way on 2026-12-23. No papal text on Haydock
+# was searched for.
+#   Catholic Encyclopedia page, sha256 6160f01c30b4c625c7fd95ffe9cd4946f89a35f7ea6f20c7b0248c81f9d77b84
+#   DNB page, sha256 3adfeb47ac792864a1c7c626177261062fb94cb9dbd38cbeeee72ed62ffb6a42
+# ---------------------------------------------------------------------------
+
+[[persons]]
+id = "george-leo-haydock"
+namespaces = ["george-leo-haydock"]
+name = "George Leo Haydock"
+names = ["George Leo Haydock", "George Leo Haydock, compiler", "Father Haydock"]
+died = "29 November 1849"
+standing = "ecclesiastical-writer"
+confession = "Catholic"
+standing_basis = "The Catholic Encyclopedia calls George Leo Haydock priest and Biblical scholar, records his ordination on 22 September 1798 and his missions at Ugthorpe, Whitby and Penrith, and names the annotated Douay Bible as his chief publication. The Dictionary of National Biography gives the same dates and says that he began to write its notes in 1808. Neither reports a cause for canonization."
+basis_sources = ["https://www.newadvent.org/cathen/07160a.htm", "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Haydock,_George_Leo"]

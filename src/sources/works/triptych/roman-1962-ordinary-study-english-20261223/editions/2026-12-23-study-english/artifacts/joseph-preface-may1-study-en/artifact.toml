@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223.joseph-preface-may1-study-en"
+edition_id = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223"
+artifact_type = "project-study-translation"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "project-created"
+rights_basis = "Public-domain historical English of the Lasance/Walsh missal (src/sources/inventories/lasance-new-roman-missal-rights-v1.toml) with one word changed by Triptych, 'solemnity' for 'festivity (veneration)'; the change is Triptych work under CC BY 4.0. The one-word Latin difference it renders, solemnitate, rests on workflows/reviews/missal-english-completion-2026-10-29/ordinary/joseph-may1-rights-adoption-v2.json. No approved or modern English was used."
+rights_jurisdiction = "United States"
+provenance = "Made on 2026-12-23 from the Lasance row praefatio-sancto-ioseph. The 1962 Missal (n. 1084, printed p. 295, PDF p. 376) gives May 1 the same Preface as March 19, with 'solemnity' as the name of the day. Lasance prints 'festivity (veneration)'. Every other word, capital and stop is Lasance's, except the opening small capitals, set in sentence case. No human review is claimed."
+retrieved = "2026-12-23"
+sha256 = "8a9a3e3bc7108e66a4c00d50af36c84213643747f9621f4d882e2a292c48c0c2"
+byte_size = 879
+path = "src/sources/works/triptych/roman-1962-ordinary-study-english-20261223/editions/2026-12-23-study-english/artifacts/joseph-preface-may1-study-en/text.tsv"
+indexable = true
+encoding = "utf-8"
+projected_from = ["artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.english-completion-20261029-ordinary-prefaces-en"]
+transformation = "Replace 'festivity (veneration)' with 'solemnity'. Set the opening 'IT IS' in sentence case. Change nothing else."
+notes = "Only for calendar roman-1962, formulary s-ioseph-opificis-sponsi-beatae-mariae, Preface sancto-ioseph. The study English of 30 October 2026 in modern English stays as a record; it is no longer selected."

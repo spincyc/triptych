@@ -103,7 +103,72 @@ assert.equal(en.textContent.split('Source: Synthetic historical English witness'
 assert.equal(la.textContent.split('Source: Synthetic Latin witness').length - 1, 1);
 assert.equal(en.textContent.includes('Source: Synthetic Latin witness'), false);
 assert.equal(la.textContent.includes(english.reading_note), false);
-assert.ok(en.querySelector('.text-side-label').textContent.includes('historical antecedent'));
+assert.ok(en.querySelector('.text-side-label').textContent.includes('older translation'));
+""")
+
+    def test_a_seated_proper_answers_for_the_element_that_announced_it(self):
+        self.run_case(r"""
+file.absences = [
+  {key: 'elsewhere', kind: 'outside-layer', state: 'unavailable',
+    label: 'The appointed text belongs to the day’s formulary'},
+  {key: 'withheld', kind: 'rights-withheld', state: 'rights-restricted',
+    label: 'Approved English text is not published here'}
+];
+const stub = {key: 'rites/collect', kind: 'prayer', name: 'The Collect', latin_incipit: 'Oremus',
+  translations: [], absent: {english: 'elsewhere', latin: 'elsewhere'}};
+const response = {key: 'word/reading', kind: 'rubric', name: 'The First Reading',
+  translations: [], absent: {english: 'withheld', latin: 'withheld'}};
+renderer.configure({ordinaryLang: 'en', textDisplay: 'selected', why: false});
+function frame(seats) {
+  const events = [stub, response].map(row => ({kind: 'ordinary-element', id: 'ordinary-element/' + row.key, row}))
+    .concat(seats.map(anchor => ({kind: 'proper', id: 'p', seat: {anchor}})));
+  const made = [];
+  renderer.renderSemanticFrame(events, {
+    element: event => { const node = renderer.renderElement(event.row, file); made.push(node); return node; },
+    proper: () => document.createElement('section')
+  });
+  return made;
+}
+const [seated, withheld] = frame(['rites/collect', 'word/reading']);
+assert.equal(seated.hasAttribute('data-seated-proper'), true);
+assert.ok(seated.textContent.includes('This text changes with the day and is not given here yet.'));
+assert.ok(seated.textContent.includes('The Collect'));
+assert.equal(withheld.hasAttribute('data-seated-proper'), false);
+assert.ok(withheld.textContent.includes('The English text may not be published here.'));
+const [alone] = frame([]);
+assert.equal(alone.hasAttribute('data-seated-proper'), false);
+for (const node of [seated, withheld, alone]) {
+  assert.ok(!/outside layer|not applicable|no exemplar|rights withheld/.test(node.textContent));
+}
+""")
+
+    def test_a_january_weekday_prayer_names_the_place_it_fills(self):
+        """Without its seat the empty place would call the prayer beside it missing."""
+        self.run_case(r"""
+const Model = require(path.join(root, 'src/web/browser/liturgy/assembly-model.js'));
+const places = {'Collect': 'ritus-initiales/collecta', 'Prayer over the Offerings': 'praeparatio-donorum/super-oblata',
+  'Prayer after Communion': 'ritus-communionis/post-communionem'};
+const elements = Object.values(places).map(key => ({kind: 'ordinary-element', id: 'ordinary-element/' + key}));
+const events = Model.seatJanuaryPrayers(elements, {weekday: 5, phase: 'after-epiphany',
+  prayers: Object.keys(places).map(role => ({role}))});
+assert.deepEqual(events.map(event => event.kind), Array(3).fill(['ordinary-element', 'january-prayer']).flat());
+events.filter(event => event.kind === 'january-prayer').forEach((event, index) => {
+  assert.equal('ordinary-element/' + event.seat.anchor, elements[index].id);
+  assert.equal(event.seat.placement, 'seated');
+});
+""")
+
+    def test_a_heading_is_latin_only_where_the_record_says_so(self):
+        self.run_case(r"""
+const named = (name, latin_incipit) => render('selected', false,
+  Object.assign({}, element, {name, latin_incipit})).querySelector('.proper-name');
+assert.equal(named('Te igitur', 'Te igitur').lang, 'la');
+assert.equal(named('Verba fontis', null).lang, 'la');
+assert.notEqual(named('The Collect', 'Oremus').lang, 'la');
+const mixed = named('Eucharistic Prayer I — Te igitur', 'Te igitur, clementissime Pater');
+assert.notEqual(mixed.lang, 'la');
+assert.equal(mixed.textContent, 'Eucharistic Prayer I — Te igitur');
+assert.equal(mixed.querySelector('.proper-name-latin').lang, 'la');
 """)
 
     def test_study_retains_the_full_source_and_element_research(self):

@@ -98,7 +98,7 @@ class SupplementalConclusions(unittest.TestCase):
                     self.assertFalse(projected["priest_text"].rstrip().endswith("Amen."))
                     self.assertNotIn("℟.", projected["priest_text"])
                 cases.append({"api": api, "context": context, "expected": result})
-        done = subprocess.run(["node", str(ROOT / "tools/tests/oration_conclusion_supplement.mjs"), str(ROOT)], input=json.dumps({"authority_sha256": endings.AUTHORITY_SHA256, "cases": cases}), text=True, capture_output=True)
+        done = subprocess.run(["node", str(ROOT / "tools/tests/oration_conclusion_supplement.mjs"), str(ROOT)], input=json.dumps({"cases": cases}), text=True, capture_output=True)
         self.assertEqual(done.returncode, 0, done.stderr)
 
     def test_context_target_requires_typed_source_identity(self):
@@ -127,7 +127,7 @@ class SupplementalConclusions(unittest.TestCase):
             member = candidate["member"] if "member" in candidate else candidate["groups"][0]["members"][0]
             member["target"][4] = 1.0
             self.assertEqual(self.execute(api, candidate)["state"], "unresolved")
-        done = subprocess.run(["node", str(ROOT / "tools/tests/oration_conclusion_supplement.mjs"), str(ROOT)], input=json.dumps({"authority_sha256": endings.AUTHORITY_SHA256, "cases": cases}), text=True, capture_output=True)
+        done = subprocess.run(["node", str(ROOT / "tools/tests/oration_conclusion_supplement.mjs"), str(ROOT)], input=json.dumps({"cases": cases}), text=True, capture_output=True)
         self.assertEqual(done.returncode, 0, done.stderr)
 
     def test_changed_source_or_context_never_leaves_partial_execution(self):

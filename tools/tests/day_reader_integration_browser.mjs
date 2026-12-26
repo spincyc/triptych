@@ -117,7 +117,7 @@ function staticServer() {
         claimedGate.claim(relative);
         await claimedGate.releasedSignal;
       }
-      if (relative.endsWith('/structure/calendar/roman-1962/2121.json')) {
+      if (relative.endsWith('/structure/calendar/roman-1962/2121.json.gz')) {
         response.writeHead(200, {
           'content-type': 'application/json', 'cache-control': 'no-store'
         });
@@ -321,7 +321,7 @@ const STATES = Object.freeze({
   ashBeforeFrame: hash({ date: '2026-02-18', missal: 'roman-1962', bible: 'douay-rheims', orations: 'la', mass: 'ash-wednesday', ordinary: '1', 'ordinary-lang': 'en', rubrics: '1' }),
   why: hash({ date: '2026-08-02', missal: 'roman-1962', bible: 'douay-rheims', orations: 'la', mass: 'pentecost-10', ordinary: '1', 'ordinary-lang': 'en', why: '1' }),
   whyTransferred: hash({ date: '2024-03-25', missal: 'roman-1962', bible: 'douay-rheims', orations: 'la', why: '1' }),
-  whyLatin: hash({ date: '2020-01-04', missal: 'roman-1962', bible: 'douay-rheims', orations: 'la', why: '1' }),
+
   whySundayOmission: hash({ date: '2026-01-11', missal: 'roman-1962', bible: 'douay-rheims', orations: 'la', why: '1' }),
   whyCommemoration: hash({ date: '2027-01-11', missal: 'roman-1962', bible: 'douay-rheims', orations: 'la', why: '1' }),
   whyCompleteOrationSlots: hash({ date: '2026-01-15', missal: 'roman-1962', bible: 'douay-rheims', orations: 'la', why: '1' }),
@@ -890,7 +890,7 @@ function assertBibleClaims(rows, label) {
       assert.ok(row.kinds.every(kind => kind === row.expectedKind), label + ' ' + JSON.stringify(row));
       assert.ok(row.text.every(text => row.expectedKind === 'bible-text'
         ? /^Bible text · .+ · not the Missal’s wording$/.test(text)
-        : text === 'Bible reconstruction · Missal wording not established'),
+        : text === 'Set from the Bible · the Missal’s own wording may differ'),
         label + ' ' + JSON.stringify(row));
     } else {
       assert.equal(row.claims, 0, label + ' claim on a unit not typed as reconstruction: ' + row.id);
@@ -1009,7 +1009,7 @@ async function copiedProper(cdp, name) {
   })()`);
 }
 
-const HIDDEN_LABELS = /Verse \d|Versicle\.|Response\.|Rubric:|Composed text|Missal text|Bible text|Bible reconstruction/;
+const HIDDEN_LABELS = /Verse \d|Versicle\.|Response\.|Rubric:|Prayer · |Missal text|Bible text|Set from the Bible/;
 
 function assertCopied(row, label) {
   assert.ok(row && row.copied === true, label + ' copy command: ' + JSON.stringify(row));
@@ -1075,9 +1075,7 @@ function assertMixedClaims(value, label) {
       assert.deepEqual(row.claims, [], where);
     }
   }
-  assert.doesNotMatch(value.notice, /Bible reconstructions/, label + ' notice: ' + value.notice);
-  assert.match(value.notice, new RegExp(mixed.length + ' cited Bible passages beside Missal texts'),
-    label + ' notice: ' + value.notice);
+  assert.doesNotMatch(value.notice, /taken from the chosen Bible/, label + ' notice: ' + value.notice);
 }
 
 async function claimsSurvivePrint(cdp) {
@@ -1142,11 +1140,14 @@ async function unitAbsenceAudit(cdp, calendar) {
 }
 
 const ABSENCE_WORDS = Object.freeze({
-  'inapplicable': 'not part of this rite or branch',
-  'absent-in-witness': 'not present in this witness',
-  'not-sourced': 'not yet sourced',
-  'not-publishable': 'not publishable here',
-  'unresolved': 'not resolved'
+  en: { 'inapplicable': 'This text is not part of this Mass.',
+    'absent-in-witness': 'The chosen book does not have this text in English.',
+    'not-sourced': 'Not translated here yet.', 'unresolved': 'Not translated here yet.',
+    'not-publishable': 'The English text may not be published here.' },
+  la: { 'inapplicable': 'This text is not part of this Mass.',
+    'absent-in-witness': 'The chosen book does not have this text in Latin.',
+    'not-sourced': 'The Latin is not given here yet.', 'unresolved': 'The Latin is not given here yet.',
+    'not-publishable': 'The Latin text may not be published here.' }
 });
 
 async function detailsText(cdp) {
@@ -1545,10 +1546,10 @@ async function runAssertions(cdp, base) {
     // Availability does not establish exact target wording or liturgical
     // Scripture fragments; C1 keeps that qualification visible.
     assert.equal(value.noticeHidden, false);
-    assert.match(value.notice, /represented texts/);
-    assert.equal(/Exact target wording remains incomplete/.test(value.notice),
+    assert.match(value.notice, /texts proper to this Mass are here in Latin/);
+    assert.equal(/Not all of it is this Missal’s own wording/.test(value.notice),
       await latinExactIncomplete(cdp, 'roman-1962'), value.notice);
-    assert.match(value.notice, /Bible reconstructions/);
+    assert.match(value.notice, /taken from the chosen Bible, not from the Missal/);
     assert.equal(value.events.length, 10);
     assert.deepEqual(value.actions.map(row => row.replace(/\s+/g, ' ')),
       ['Date', 'Contents', 'Mode Read', 'Study']);
@@ -1628,11 +1629,10 @@ async function runAssertions(cdp, base) {
     assert.equal(unavailable.collectCount, 1);
     assert.equal(unavailable.composedCount, 0);
     const typed = /^la:([a-z-]+)$/.exec(unavailable.absence);
-    assert.ok(typed && ABSENCE_WORDS[typed[1]], JSON.stringify(unavailable));
-    assert.equal(unavailable.note, 'Latin text unavailable: ' + ABSENCE_WORDS[typed[1]] +
-      (typed[1] === 'not-publishable' ? ' (its use is rights restricted)' : '') + '.');
+    assert.ok(typed && ABSENCE_WORDS.la[typed[1]], JSON.stringify(unavailable));
+    assert.equal(unavailable.note, ABSENCE_WORDS.la[typed[1]]);
     assert.ok(unavailable.sectionText.startsWith('Collect ' + unavailable.note));
-    assert.match(unavailable.sectionText, /Read the Latin formulary/);
+    assert.match(unavailable.sectionText, /Read the Latin Mass texts/);
   });
 
   await test('explicit readable formulary and material coverage remain explicit', async () => {
@@ -1647,13 +1647,13 @@ async function runAssertions(cdp, base) {
       completeness: dayReaderDebug.semantic.coverage.map(row => row.completeness)
     })`);
     assert.equal(value.hidden, false);
-    assert.match(value.notice, /Some appointed text is not held in this repository/i);
+    assert.match(value.notice, /Some texts of this Mass are not here/);
     assert.ok(value.completeness.includes('partial'));
   });
 
   await test('invalid state fails closed while Why preserves the rendered Mass and adds subordinate reasoning', async () => {
     await navigateCandidate(cdp, base, STATES.invalid);
-    assert.match(await evaluate(cdp, 'document.querySelector("#reader-document").innerText'), /did not substitute/);
+    assert.match(await evaluate(cdp, 'document.querySelector("#reader-document").innerText'), /Nothing else was put in its place/);
     assert.equal(await evaluate(cdp, 'dayReaderDebug.semantic'), null);
     await navigateCandidate(cdp, base, STATES.why);
     const value = await evaluate(cdp, `(() => {
@@ -1687,14 +1687,13 @@ async function runAssertions(cdp, base) {
     assert.deepEqual(value.deferred, []);
     assert.ok(value.events > 10, JSON.stringify(value));
     assert.equal(value.title, 'Tenth Sunday after Pentecost');
-    assert.match(value.apparatusText, /in the calendar/);
-    assert.doesNotMatch(value.apparatusText, /Source:\s*index/);
-    assert.match(value.apparatusText, /RG 12; RG 91 row 15/);
-    assert.match(value.apparatusText, /RG 111; RGMR 434 b/);
-    assert.match(value.apparatusText, /RGMR 270/);
-    assert.match(value.apparatusText, /Placement in the Ordinary/);
-    assert.match(value.apparatusText, /Ordinary resolution/);
-    assert.match(value.apparatusText, /Ordinary source notes/);
+    assert.match(value.apparatusText, /Tenth Sunday after Pentecost has this day\. Its rank: second-class Sunday\./);
+    assert.match(value.apparatusText, /General Rubrics 12, 91 \(no\. 15\)/);
+    assert.match(value.apparatusText, /General Rubrics 111; General Rubrics of the Missal 434 b/);
+    assert.match(value.apparatusText, /General Rubrics of the Missal 270/);
+    // Why this Mass, in a few sentences; the project's records are not the reader's.
+    assert.ok(value.apparatusText.length < 1200, value.apparatusText);
+    assert.doesNotMatch(value.apparatusText, /\brows?\b|record|Placement in|Ordinary source|not transcribed|\d{4}-\d\d-\d\d|_/i);
 
     await reloadFreshDocument(cdp, 'Why reload');
     assert.equal(await evaluate(cdp, 'location.hash'), canonicalDayHash(STATES.why));
@@ -1702,55 +1701,25 @@ async function runAssertions(cdp, base) {
       `document.querySelectorAll('details.day-reasoning').length`), 1);
   });
 
-  await test('Why preserves transferred dates, Latin source text, and complete Proper oration apparatus', async () => {
-    await navigateCandidate(cdp, base, STATES.whyTransferred);
-    assert.match(await evaluate(cdp,
-      `document.querySelector('details.day-reasoning').textContent`),
-      /Kept on Monday 8 April 2024\./);
-
-    await navigateCandidate(cdp, base, STATES.whyLatin);
-    const latin = await evaluate(cdp, `[...document.querySelectorAll(
-      'details.day-reasoning .reasoning-latin[lang="la"]')].map(row => row.textContent.trim())`);
-    assert.deepEqual(latin, []);
-
-    await navigateCandidate(cdp, base, STATES.whySundayOmission);
-    const sunday = await evaluate(cdp,
-      `document.querySelector('details.day-reasoning').textContent`);
-    assert.match(sunday, /Hygini.*omitted/i);
-    assert.doesNotMatch(sunday, /Appointed commemorations/);
-
-    await navigateCandidate(cdp, base, STATES.whyCommemoration);
-    const proper = await evaluate(cdp,
-      `document.querySelector('details.day-reasoning').textContent`);
-    assert.match(proper, /Appointed commemorations/);
-    assert.match(proper, /What follows the collect/i);
-    assert.match(proper, /RG|RGMR/);
-
-    await navigateCandidate(cdp, base, STATES.whyCompleteOrationSlots);
-    const completeSlots = await evaluate(cdp,
-      `document.querySelector('details.day-reasoning').textContent`);
-    assert.doesNotMatch(completeSlots, /carries no oration slot/i);
-    assert.match(completeSlots, /What follows the collect/i);
-    assert.match(completeSlots, /What follows the secret/i);
-    assert.match(completeSlots, /What follows the postcommunion/i);
-    const slotLatin = await evaluate(cdp, `[...document.querySelectorAll(
-      'details.day-reasoning .reasoning-latin[lang="la"]')].map(row => row.textContent.trim())`);
-    assert.ok(slotLatin.some(row => /Intercessio nos, quaesumus/.test(row)), JSON.stringify(slotLatin));
-
-    await navigateCandidate(cdp, base, STATES.postWhy);
-    const ordinaryNotes = await evaluate(cdp, `[...document.querySelectorAll(
-      'details.day-reasoning [data-reasoning-ordinary-element]')].map(row => row.dataset.reasoningOrdinaryElement)`);
-    assert.deepEqual(ordinaryNotes.filter(key => /prex-eucharistica\/(?:prex-eucharistica-)?(?:i|ii|iii|iv)$/.test(key)),
-      ['prex-eucharistica/prex-eucharistica-ii']);
+  await test('Why says what became of the other days, and where the rule stands', async () => {
+    const why = async state => {
+      await navigateCandidate(cdp, base, state);
+      return evaluate(cdp, `document.querySelector('details.day-reasoning').textContent`);
+    };
+    assert.match(await why(STATES.whyTransferred), /It is kept on Monday 8 April 2024 instead\./);
+    assert.match(await why(STATES.whySundayOmission), /Left out today: Comm\. S\. Hygini/);
+    assert.match(await why(STATES.whyCommemoration), /Its prayers follow those of the Mass\..*\(General Rubrics/);
+    assert.match(await why(STATES.whyCompleteOrationSlots), /Comm\. S\. Mauri .* is commemorated today\. Its prayers follow/);
+    assert.doesNotMatch(await why(STATES.postWhy), /Eucharistic Prayer|prex-|IGMR/);
   });
 
   await test('fresh and transitioned outcomes commit identical deterministic mode chrome', async () => {
     const cases = [
-      ['invalid Eucharistic Prayer', STATES.invalidPrayer, 'missal', 'invalid', 'invalid', /explicit state rejected/i],
+      ['invalid Eucharistic Prayer', STATES.invalidPrayer, 'missal', 'invalid', 'invalid', /this link cannot be opened/i],
       ['typed before-frame rite', STATES.ashBeforeFrame, 'missal', 'unresolved', 'unresolved', /1962/],
       ['Why apparatus', STATES.why, 'missal', 'ready', 'ready', /1962/],
-      ['territorial branches', STATES.territorialCorpus, 'read', 'unresolved', 'unresolved', /territorial results/i],
-      ['invalid Ordinary value', STATES.invalidOrdinary, null, 'invalid', 'invalid', /Mode unavailable.*explicit state rejected/i],
+      ['one regional branch', STATES.territorialCorpus, 'read', 'unresolved', 'unresolved', /Tenth Sunday in Ordinary Time|Dominica X per annum/],
+      ['invalid Ordinary value', STATES.invalidOrdinary, null, 'invalid', 'invalid', /Mode unavailable.*this link cannot be opened/i],
       ['ready Read', STATES.roman, 'read', 'ready', 'ready', /1962/],
       ['ready Missal', STATES.romanMissal, 'missal', 'ready', 'ready', /1962/]
     ];
@@ -1813,7 +1782,7 @@ async function runAssertions(cdp, base) {
       ]);
       assert.equal(direct.title, 'Selection unavailable');
       assert.equal(direct.date, '');
-      assert.match(direct.metadata, /Mode unavailable.*explicit state rejected/i);
+      assert.match(direct.metadata, /Mode unavailable.*this link cannot be opened/i);
       assert.deepEqual(direct.events, []);
       assert.deepEqual(direct.contents, []);
       assert.equal(direct.state, null);
@@ -2002,8 +1971,8 @@ async function runAssertions(cdp, base) {
             .map(row => [row.dataset.properChoiceOption, row.dataset.choiceStatus]),
           members: [...document.querySelectorAll('.proper-choice-member')]
             .map(row => row.dataset.properChoiceMemberEvent),
-          prompt: document.querySelector('.proper-choice-controls legend')?.textContent || '',
-          selected: document.querySelector('.proper-choice-controls input:checked')?.value || null
+          prompt: document.querySelector('.proper-choice > .rite-direction')?.textContent || '',
+          selected: document.querySelector('.proper-choice')?.dataset.choiceSelection || null
         }
       };
     })()`);
@@ -2052,7 +2021,7 @@ async function runAssertions(cdp, base) {
       group: 'entrance-antiphon', state: 'required',
       options: [['spiritus-domini', 'available'], ['caritas-dei', 'available']],
       members: ['proper/postconciliar/pentecost/015', 'proper/postconciliar/pentecost/016'],
-      prompt: 'Choose a source option', selected: null
+      prompt: 'One of these is used.', selected: null
     });
 
     await navigateCandidate(cdp, base, STATES.romanEmberLongerMissal);
@@ -2135,8 +2104,8 @@ async function runAssertions(cdp, base) {
       if (is1962) {
         assert.equal(day.ids.indexOf('ordinary-element/canon/communicantes-pentecoste') + 1,
           day.ids.indexOf('ordinary-element/canon/communicantes-continuatio'));
-        assert.doesNotMatch(day.text, /The appointed proper Canon form is not held here — not in this source edition/);
-        assert.doesNotMatch(day.text, /Held English lacks the 1962 Saint Joseph clause — not in this source edition/);
+        assert.doesNotMatch(day.text, /The proper form of the Canon for this day is not here/);
+        assert.doesNotMatch(day.text, /The old English does not name Saint Joseph/);
         const continuation = await evaluate(cdp,
           `dayReaderDebug.semantic.events.find(row => row.id === 'ordinary-element/canon/communicantes-continuatio').selected`);
         assert.equal(continuation.availability, 'held');
@@ -2160,7 +2129,7 @@ async function runAssertions(cdp, base) {
         assert.match(preface.note[0], /vigil of Pentecost/);
         assert.ok(preface.opening > 40, JSON.stringify(preface));
       } else {
-        assert.doesNotMatch(day.text, /The appointed proper Canon form is not held here — not in this source edition/);
+        assert.doesNotMatch(day.text, /The proper form of the Canon for this day is not here/);
         const properCanon = await evaluate(cdp,
           `dayReaderDebug.semantic.events.find(row => row.id === 'ordinary-element/canon/communicantes-pentecoste').selected`);
         assert.equal(properCanon.availability, 'held');
@@ -2186,18 +2155,21 @@ async function runAssertions(cdp, base) {
     assert.match(unavailableLatin, /Sacerdos paratus cum ingreditur ad altare/);
     // 2026-10-19 (C2 G6): both not-in-the-1962-ordo orations are excluded,
     // so that reason no longer stands at any emitted element.
-    assert.doesNotMatch(unavailableLatin, /This older oration is outside the 1962 Ordinary — not in this source edition/);
+    assert.doesNotMatch(unavailableLatin, /This older prayer is not in the 1962 Order of Mass/);
     // 2026-10-19 (C2 Preface directions): the Sunday's printed Trinity
     // Preface is appointed, so no typed "appointment not established" stands.
-    assert.doesNotMatch(unavailableLatin, /This day’s Ordinary appointment is not established — appointment not yet modeled/);
+    assert.doesNotMatch(unavailableLatin, /It is not settled whether this part is used on this day/);
     assert.match(unavailableLatin, /Qui cum unigenito Filio tuo/);
-    assert.match(unavailableLatin, /1861 lay missal.s own apparatus/);
+    // What the Missal does not print is said once, in the notes on the book.
+    assert.doesNotMatch(unavailableLatin, /A note of the 1861 hand missal/);
+    assert.equal(await evaluate(cdp,
+      'document.querySelector("#reader-document").textContent.match(/A note of the 1861 hand missal/g).length'), 1);
     assert.equal(await evaluate(cdp, 'document.querySelector("#coverage-notice").hidden'), false);
     await navigateCandidate(cdp, base, STATES.partial);
     assert.equal(await evaluate(cdp, 'dayReaderDebug.outcome'), 'ready');
     assert.match(await evaluate(cdp,
       'document.querySelector("#coverage-notice").textContent'),
-      /Some appointed text is not held in this repository/i);
+      /Some texts of this Mass are not here/);
     await navigateCandidate(cdp, base, STATES.ashBeforeFrame);
     const ash = await evaluate(cdp, `(() => {
       const events = dayReaderDebug.semantic.events;
@@ -2217,18 +2189,18 @@ async function runAssertions(cdp, base) {
       };
     })()`);
     assert.equal(ash.outcome, 'unresolved');
-    assert.deepEqual(ash.ids, Array.from({ length: 5 }, (_row, index) =>
+    assert.deepEqual(ash.ids, Array.from({ length: 10 }, (_row, index) =>
       'proper/roman-1962/ash-wednesday/' + String(index + 1).padStart(3, '0')));
     assert.ok(ash.seats.every(row => row && row.placement === 'unseated' &&
       row.region === 'before-frame' && row.id ===
         'unplaced/roman-1962/ash-wednesday/main/blessing-and-imposition-of-ashes' &&
       row.basis.trim().length > 0));
-    assert.equal(ash.notes.length, 5);
+    assert.equal(ash.notes.length, 10);
     assert.ok(ash.notes.every(row => /before the ordinary Mass frame.*no Ordinary seat is invented/i.test(row)));
     assert.ok(ash.ordinary > 0);
     assert.equal(ash.frame, undefined);
     assert.equal(ash.limitation, '');
-    assert.equal(ash.domIds[5], 'ordinary-section/praeparatio');
+    assert.equal(ash.domIds[10], 'ordinary-section/praeparatio');
     assert.deepEqual(ash.domIds,
       await evaluate(cdp, 'dayReaderDebug.semantic.events.map(row => row.id)'));
   });
@@ -2285,7 +2257,7 @@ async function runAssertions(cdp, base) {
       assert.equal(state.requestedMode, 'read');
       assert.equal(await evaluate(cdp, 'document.querySelector("#coverage-notice").hidden'), false);
       assert.match(await evaluate(cdp,
-        'document.querySelector("#coverage-notice").textContent'), /Latin Propers: 3\/3 represented texts.*Bible reconstructions/i);
+        'document.querySelector("#coverage-notice").textContent'), /All 3 texts proper to this Mass are here in Latin.*taken from the chosen Bible/);
     } finally {
       await cdp.send('Page.removeScriptToEvaluateOnNewDocument', {
         identifier: fixedClock.identifier
@@ -2305,93 +2277,60 @@ async function runAssertions(cdp, base) {
     assert.equal(await evaluate(cdp, `'geolocation' in dayReaderDebug`), false);
   });
 
-  await test('territorial branches preserve resolved documents and branch-local form choices', async () => {
-    const cases = [
-      [STATES.territorialEpiphany, 'unresolved', [
-        ['epiphany-january-6', 'Second Sunday after the Nativity', false],
-        ['epiphany-transferred-to-sunday', 'The Epiphany of the Lord', true]
-      ]],
-      [STATES.territorialAscension, 'unresolved', [
-        ['ascension-thursday', 'Seventh Sunday of Easter', false],
-        ['ascension-transferred-to-sunday', 'The Ascension of the Lord', true]
-      ]],
-      [STATES.territorialCorpus, 'unresolved', [
-        ['corpus-christi-thursday', 'Tenth Sunday in Ordinary Time', false],
-        ['corpus-christi-transferred-to-sunday', 'The Most Holy Body and Blood of Christ', false]
-      ]]
-    ];
-    for (const [state, outcome, expected] of cases) {
+  await test('a regional day opens one Mass, names the other, and follows the setting and old links', async () => {
+    const read = `(() => ({
+      hash: location.hash,
+      outcome: dayReaderDebug.outcome,
+      publicTerritory: new URLSearchParams(location.hash.slice(1)).has('territory'),
+      formulary: dayReaderDebug.semantic.resolved.formulary,
+      form: dayReaderDebug.semantic.resolved.form || null,
+      eventIds: dayReaderDebug.semantic.events.map(event => event.id),
+      domIds: [...document.querySelectorAll('#reader-document [data-semantic-event-id]')].map(row => row.dataset.semanticEventId),
+      locations: [...document.querySelectorAll('[data-semantic-location]')].map(row => row.dataset.semanticLocation),
+      title: document.querySelector('#celebration-title').textContent.trim(),
+      note: document.querySelector('.reader-day-notes')?.textContent || '',
+      other: document.querySelector('.reader-day-notes a')?.getAttribute('href') || '',
+      sections: document.querySelectorAll('section.territorial-branch').length,
+      overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth
+    }))()`;
+    for (const [state, key, own, moved, ownDay, movedDay] of [
+      [STATES.territorialEpiphany, 'epiphany', 'second-sunday-after-nativity', 'epiphany', 'epiphany-january-6', 'epiphany-transferred-to-sunday'],
+      [STATES.territorialAscension, 'ascension', 'easter-7', 'ascension', 'ascension-thursday', 'ascension-transferred-to-sunday'],
+      [STATES.territorialCorpus, 'corpus-christi', 'ot-10', 'corpus-christi', 'corpus-christi-thursday', 'corpus-christi-transferred-to-sunday']
+    ]) {
       await navigateCandidate(cdp, base, state);
-      await click(cdp, '.ws-formulary-chip');
-      const value = await evaluate(cdp, `(() => ({
-        hash: location.hash,
-        outcome: dayReaderDebug.outcome,
-        stateTerritory: dayReaderDebug.state.calendar.territory || null,
-        publicTerritory: new URLSearchParams(location.hash.slice(1)).has('territory'),
-        inlineSelectors: document.querySelectorAll('#reader-document .day-reading-selector').length,
-        semantic: dayReaderDebug.semantic.map(row => ({
-          territory: row.territory,
-          prefix: row.prefix,
-          eventIds: row.document.events.map(event => event.id)
-        })),
-        branches: [...document.querySelectorAll('section.territorial-branch[data-territorial-branch]')]
-          .map(row => ({
-            option: row.dataset.territorialBranch,
-            label: row.querySelector('.territorial-branch-label').textContent.trim(),
-            title: row.querySelector('h2').textContent.trim(),
-            formChoice: Boolean(document.querySelector(
-              '#workspace-formulary-popover [data-territorial-branch="' + row.dataset.territorialBranch + '"][data-form="vigil"]')),
-            formOptions: [...document.querySelectorAll(
-              '#workspace-formulary-popover [data-territorial-branch="' + row.dataset.territorialBranch + '"][data-form]')]
-              .map(option => option.dataset.form),
-            locations: [...row.querySelectorAll('[data-semantic-location]')]
-              .map(event => event.dataset.semanticLocation),
-            eventIds: [...row.querySelectorAll('[data-semantic-event-id]')]
-              .map(event => event.dataset.semanticEventId)
-          })),
-        overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth
-      }))()`);
-      await click(cdp, '.ws-formulary-chip');
-      assert.equal(value.inlineSelectors, 0);
-      assert.equal(value.hash, canonicalDayHash(state));
-      assert.equal(value.outcome, outcome);
-      assert.equal(value.stateTerritory, null);
-      assert.equal(value.publicTerritory, false);
-      assert.equal(value.overflow, 0);
-      assert.deepEqual(value.branches.map(row => [row.option, row.title, row.formChoice]), expected);
-      assert.deepEqual(value.semantic.map(row => row.territory), expected.map(row => row[0]));
-      value.branches.forEach((branch, index) => {
-        const option = expected[index][0];
-        assert.match(branch.label, new RegExp(option.replace(/-/g, ' '), 'i'));
-        assert.ok(branch.locations.length > 0, JSON.stringify(branch));
-        assert.ok(branch.locations.every(location => location.startsWith(`territory/${option}/`)),
-          JSON.stringify(branch));
-        assert.deepEqual(branch.eventIds, value.semantic[index].eventIds);
-        assert.equal(value.semantic[index].prefix, `territory/${option}/`);
-        if (expected[index][2]) assert.deepEqual(branch.formOptions.filter(Boolean), ['vigil', 'day']);
-      });
+      const first = await evaluate(cdp, read);
+      assert.equal(first.hash, canonicalDayHash(state));
+      assert.equal(first.formulary, own);
+      assert.doesNotMatch(first.title, /Regional Observances/);
+      assert.match(first.note, /its day in the general calendar\. Where it is kept on Sunday, this day is /);
+      assert.equal(new URLSearchParams(first.other.split('#')[1]).get(key), 'sunday');
+      await navigateCandidate(cdp, base, updatedHash(state, key, 'sunday'));
+      const second = await evaluate(cdp, read);
+      assert.equal(second.formulary.startsWith(moved), true, second.formulary);
+      assert.match(second.note, /^This page keeps .* on Sunday\./);
+      for (const [value, option] of [[first, ownDay], [second, movedDay]]) {
+        assert.equal(value.publicTerritory, false);
+        assert.equal(value.sections, 0);
+        assert.equal(value.overflow, 0);
+        assert.deepEqual(value.domIds, value.eventIds);
+        assert.ok(value.locations.length > 0);
+        assert.ok(value.locations.every(location => location.startsWith(`territory/${option}/`)), JSON.stringify(value.locations));
+      }
+      // A place named in an old link opens the day it belongs to.
+      await navigateCandidate(cdp, base, updatedHash(state, 'location', second.locations.at(-1)));
+      assert.equal((await evaluate(cdp, read)).formulary, second.formulary);
     }
 
     await navigateCandidate(cdp, base, STATES.territorialEpiphanyWhy);
     const why = await evaluate(cdp, `(() => ({
       hash: location.hash,
-      branches: [...document.querySelectorAll('section.territorial-branch')].map(row => ({
-        option: row.dataset.territorialBranch,
-        apparatus: row.querySelectorAll('details.day-reasoning').length,
-        loci: row.querySelectorAll('.reasoning-locus').length,
-        links: row.querySelectorAll('details.day-reasoning a').length
-      }))
+      apparatus: document.querySelectorAll('details.day-reasoning').length,
+      loci: document.querySelectorAll('.reasoning-locus').length,
+      links: document.querySelectorAll('details.day-reasoning a').length
     }))()`);
     assert.equal(why.hash, canonicalDayHash(STATES.territorialEpiphanyWhy));
-    assert.deepEqual(why.branches.map(row => row.option),
-      ['epiphany-january-6', 'epiphany-transferred-to-sunday']);
-    assert.ok(why.branches.every(row => row.apparatus === 1 && row.loci > 0 && row.links === 0),
-      JSON.stringify(why));
-    await reloadFreshDocument(cdp, 'territorial Why reload');
-    assert.equal(await evaluate(cdp, 'location.hash'),
-      canonicalDayHash(STATES.territorialEpiphanyWhy));
-    assert.equal(await evaluate(cdp,
-      `document.querySelectorAll('section.territorial-branch details.day-reasoning').length`), 2);
+    assert.ok(why.apparatus === 1 && why.loci > 0 && why.links === 0, JSON.stringify(why));
   });
 
   await test('Apply clears outgoing edition variants while same-edition dates and history preserve them', async () => {
@@ -2464,7 +2403,7 @@ async function runAssertions(cdp, base) {
   });
 
   await test('failed transitions cannot expose prior selection state', async () => {
-    const stalePattern = /Tenth Sunday|2026-08-02|Missale Romanum|pentecost-10|Universal|proper-structure|Resolved Day result/i;
+    const stalePattern = /Tenth Sunday|2026-08-02|Missale Romanum|pentecost-10|Universal|proper-structure|The day/i;
     await navigateCandidate(cdp, base, STATES.roman);
     await transitionHash(cdp, STATES.invalid);
     assert.equal(await evaluate(cdp, 'dayReaderDebug.outcome'), 'invalid');
@@ -2473,11 +2412,13 @@ async function runAssertions(cdp, base) {
     const invalidDate = await evaluate(cdp, `({
       text: document.querySelector('#date-surface').innerText,
       values: [...document.querySelectorAll('#date-form input, #date-form select')].map(row => row.value),
-      disabled: [...document.querySelectorAll('#reader-bible, #reader-orations, #reader-formulary, #reader-ordinary-lang, #reader-ordinary-option, #previous-date, #next-date')].every(row => row.disabled),
-      escapable: [...document.querySelectorAll('#reader-date, #reader-missal, #date-form .surface-apply, #today-date')].every(row => !row.disabled)
+      disabled: [...document.querySelectorAll('#reader-bible, #reader-orations, #reader-formulary, #reader-ordinary-lang, #reader-ordinary-option')].every(row => row.disabled),
+      escapable: [...document.querySelectorAll('#reader-date, #reader-missal, #date-form .surface-apply, #today-date, #previous-date, #next-date')].every(row => !row.disabled)
     })`);
     assert.doesNotMatch(invalidDate.text, stalePattern);
-    assert.ok(invalidDate.values.every(value => value === ''), JSON.stringify(invalidDate));
+    // The date is the address's own, so the reader can step on from it; every
+    // other control is empty.
+    assert.deepEqual(invalidDate.values.filter(value => value !== ''), ['2026-08-02'], JSON.stringify(invalidDate));
     assert.equal(invalidDate.disabled, true);
     // ...and the way out of the failure is still live. A cleared control shows
     // no prior selection; a disabled one shows no way back.
@@ -2494,7 +2435,28 @@ async function runAssertions(cdp, base) {
     assert.equal(await evaluate(cdp, `document.querySelector('#celebration-title').textContent`),
       'Tenth Sunday after Pentecost');
 
+    // A Mass being read outlasts a date that cannot be loaded: it stays whole
+    // under its own name, and the notice says which date did not open.
+    const kept = await evaluate(cdp, `document.querySelector('#reader-document').innerText`);
     await transitionHash(cdp, STATES.loadFailure);
+    const failure = await evaluate(cdp, `({
+      reading: document.querySelector('#reader-document').innerText,
+      title: document.querySelector('#celebration-title').textContent,
+      date: document.querySelector('#celebration-date').textContent,
+      shown: dayReaderDebug.state.civilDate, asked: document.querySelector('#reader-date').value,
+      busy: document.querySelector('#reader-document').getAttribute('aria-busy'),
+      notice: document.querySelector('.reader-notice:not([hidden])')?.innerText || ''
+    })`);
+    assert.equal(failure.reading, kept);
+    assert.equal(failure.title, 'Tenth Sunday after Pentecost');
+    assert.match(failure.date, /2 August 2026/);
+    assert.equal(failure.shown, '2026-08-02');
+    assert.equal(failure.asked, '2121-08-02');
+    assert.equal(failure.busy, 'false');
+    assert.match(failure.notice, /2 August 2121 could not be opened/);
+
+    // Opened on its own, the same address has no Mass to keep and shows none.
+    await navigateCandidate(cdp, base, STATES.loadFailure);
     assert.equal(await evaluate(cdp, 'dayReaderDebug.outcome'), 'unrenderable');
     assert.equal(await evaluate(cdp, 'dayReaderDebug.state'), null);
     await openSurface(cdp, 'details');
@@ -2554,12 +2516,12 @@ async function runAssertions(cdp, base) {
       const loading = await evaluate(cdp,
         `document.querySelector('[data-reader-details]').textContent`);
       assert.match(loading, /still loading/);
-      assert.doesNotMatch(loading, /Territorial result\s+Universal/);
+      assert.doesNotMatch(loading, /Region\s+The whole Church/);
       gate.release();
       await gate.served;
       await waitFor(cdp,
-        `window.dayReaderReady === true && dayReaderDebug.outcome === 'unresolved' && ` +
-        `dayReaderDebug.semantic.length === 2`, 'territorial Details commit');
+        `window.dayReaderReady === true && dayReaderDebug.semantic?.resolved?.formulary === 'second-sunday-after-nativity'`,
+        'regional Details commit');
       const committed = await evaluate(cdp, `({
         open: document.querySelector('[data-reader-surface="details"]').open,
         text: document.querySelector('[data-reader-details]').innerText,
@@ -2567,10 +2529,8 @@ async function runAssertions(cdp, base) {
           .map(row => row.textContent.trim())
       })`);
       assert.equal(committed.open, true);
-      assert.match(committed.text, /epiphany-january-6; epiphany-transferred-to-sunday/);
-      assert.match(committed.text, /rendered territorial results alongside a branch-local formulary choice/i);
-      assert.deepEqual(committed.headings,
-        ['Selection', 'Reader outcome', 'Related reader', 'Elsewhere in Triptych']);
+      assert.match(committed.text, /Region\s+.*6 January/);
+      assert.equal(committed.headings[0], 'Selection');
       await escape(cdp);
     } finally {
       gate.release();
@@ -2580,7 +2540,7 @@ async function runAssertions(cdp, base) {
   await test('a superseded slow Missal cannot overwrite a newer Read result', async () => {
     const gate = await beginGatedCandidate(
       cdp, base, STATES.romanMissal,
-      (relative) => relative.endsWith('/structure/ordinary/roman-1962.json'),
+      (relative) => relative.endsWith('/structure/ordinary/roman-1962.json.gz'),
       'slow Roman Ordinary response'
     );
     try {
@@ -2601,7 +2561,7 @@ async function runAssertions(cdp, base) {
   await test('a superseded slow failure cannot replace a newer valid result', async () => {
     const gate = await beginGatedCandidate(
       cdp, base, STATES.loadFailure,
-      (relative) => relative.endsWith('/structure/calendar/roman-1962/2121.json'),
+      (relative) => relative.endsWith('/structure/calendar/roman-1962/2121.json.gz'),
       'slow malformed calendar response'
     );
     try {
@@ -2644,7 +2604,7 @@ async function runAssertions(cdp, base) {
   await test('history navigation owns the final state while an older render is loading', async () => {
     await navigateCandidate(cdp, base, STATES.roman);
     const gate = armResponseGate(
-      (relative) => relative.endsWith('/structure/calendar/roman-1962/2027.json')
+      (relative) => relative.endsWith('/structure/calendar/roman-1962/2027.json.gz')
     );
     try {
       await evaluate(cdp, `location.hash = ${JSON.stringify(STATES.slowYear.replace(/^#/, ''))}`);
@@ -2794,7 +2754,7 @@ async function runAssertions(cdp, base) {
       }
       assert.equal(row.absences.length, 1, JSON.stringify(row));
       assert.ok(row.absences[0].startsWith('en:' + row.requested), JSON.stringify(row));
-      assert.match(row.notes[0], new RegExp('^English translation unavailable: ' + ABSENCE_WORDS[row.requested]));
+      assert.ok(row.notes[0].startsWith(ABSENCE_WORDS.en[row.requested]), JSON.stringify(row));
       if (row.la === 'available') {
         assert.deepEqual(row.composed, [{ lang: 'la', original: 'la' }], JSON.stringify(row));
         assert.match(row.notes[0], /The Latin original is shown\.$/);
@@ -2805,7 +2765,7 @@ async function runAssertions(cdp, base) {
     }
   });
 
-  await test('C2 G11: pre-1955 Day states the inherited, uncollated recension caveat on screen, in Details and in print', async () => {
+  await test('C2 G11: pre-1955 Day states that the texts are the 1962 ones, not compared with this missal, on screen, in Details and in print', async () => {
     await navigateCandidate(cdp, base, STATES.pentecostPre1955);
     const value = await evaluate(cdp, `(async () => {
       const idx = await window.Triptych.loadJSON('structure/propers/index.json');
@@ -2820,11 +2780,7 @@ async function runAssertions(cdp, base) {
     })()`);
     assert.ok(value.coverage && value.coverage.inheritance, 'pre-1955 structure carries recension coverage');
     assert.equal(value.hidden, false);
-    assert.ok(value.notice.startsWith('This edition surface is a ' + value.coverage.status + ' finding aid'),
-      value.notice);
-    assert.match(value.notice, new RegExp('Proper wording coverage is ' + value.coverage.domains.propers.state + '\\.'));
-    assert.match(value.notice, new RegExp('Inherited material from Roman Missal, 1962 typical edition remains ' +
-      value.coverage.inheritance.status + '\\.'));
+    assert.match(value.notice, /^This Mass is given as in the .*1962.*Its wording has not been fully compared with this missal\./);
     assert.ok(value.notes.length > 0);
     assert.ok(value.notes.every(row => row.text !== 'Latin text unavailable'), JSON.stringify(value.notes));
     assert.ok(value.notes.filter(row => /unavailable/.test(row.text)).every(row => row.typed), JSON.stringify(value.notes));
@@ -2838,10 +2794,8 @@ async function runAssertions(cdp, base) {
       await cdp.send('Emulation.setEmulatedMedia', { media: '' });
     }
     const details = await detailsText(cdp);
-    assert.match(details, /RECENSION COVERAGE|Recension coverage/);
-    assert.match(details, /Proper text source[\s\S]*Roman Missal, 1962 typical edition · inherited/i);
-    assert.match(details, /Inheritance basis/i);
-    assert.match(details, /remains uncollated|remains inherited/);
+    assert.match(details, /Texts taken from[\s\S]*Roman Missal, 1962 typical edition/i);
+    assert.doesNotMatch(details, /recension|inheritance|uncollated/i);
   });
 
   await test('C2 G12: every absent Proper body states each typed reason', async () => {
@@ -2851,10 +2805,7 @@ async function runAssertions(cdp, base) {
     assert.ok(empty.length > 0, 'exemplar has a body held in neither language: ' + JSON.stringify(rows));
     for (const row of empty) {
       assert.deepEqual(row.absences, ['en:' + row.requested + ' la:' + row.la], JSON.stringify(row));
-      assert.equal(row.notes[0], 'English translation unavailable: ' + ABSENCE_WORDS[row.requested] +
-        (row.requested === 'not-publishable' ? ' (its use is rights restricted)' : '') +
-        '. Latin text unavailable: ' + ABSENCE_WORDS[row.la] +
-        (row.la === 'not-publishable' ? ' (its use is rights restricted)' : '') + '.');
+      assert.equal(row.notes[0], ABSENCE_WORDS.en[row.requested] + ' ' + ABSENCE_WORDS.la[row.la]);
     }
     assert.doesNotMatch(await evaluate(cdp, `document.querySelector('#reader-document').innerText`),
       /No English or Latin body is held here/);
@@ -2873,9 +2824,9 @@ async function runAssertions(cdp, base) {
     assert.equal(value.outcome, 'unresolved');
     assert.deepEqual(value.choices, ['proper-choice/postconciliar/pentecost/day/entrance-antiphon']);
     const details = await detailsText(cdp);
-    assert.doesNotMatch(details, /no formulary outcome has been selected/i);
-    assert.ok(details.includes('Selected formulary: ' + value.name + '; form: ' + value.form + '.'), details);
-    assert.match(details, /Still to be chosen: Source Proper choice: Entrance Antiphon \(Spiritus Domini or Caritas Dei\)\. No option is selected silently\./);
+    assert.doesNotMatch(details, /No Mass has been chosen yet/i);
+    assert.ok(details.includes('Mass shown: ' + value.name + '; form: ' + value.form + '.'), details);
+    assert.match(details, /Still to be chosen: Entrance Antiphon \(Spiritus Domini or Caritas Dei\)\./);
     assert.match(details, /Pentecost Sunday/);
   });
 
@@ -3013,7 +2964,7 @@ async function runAssertions(cdp, base) {
     const links = await evaluate(cdp, `[...document.querySelectorAll('[data-reader-details] a')]
       .map(row => ({ label: row.textContent.trim(), pathname: new URL(row.href).pathname }))`);
     assert.deepEqual(links.map(row => row.label), [
-      'Open this formulary in Propers', 'Browse the Propers',
+      'Open this Mass in Propers', 'Browse the Propers',
       'The Story of Salvation', 'Catena Commentary', 'How the Missal Changed',
       'The Source Library', 'The Code, Canon by Canon', 'Every Document'
     ]);
@@ -3028,41 +2979,26 @@ async function runAssertions(cdp, base) {
     assert.deepEqual(await evaluate(cdp,
       `[...document.querySelectorAll('[data-reader-details] .details-section > h3')]
         .map(row => row.textContent.trim())`), [
-      'Selection', 'Resolved Day result', 'Related reader', 'Elsewhere in Triptych'
+      'Selection', 'The day', 'Related reader', 'Elsewhere in Triptych'
     ]);
     assert.equal(await evaluate(cdp, `document.querySelectorAll('.reader-actions [data-reader-action]').length`), 4);
     await escape(cdp);
   });
 
-  await test('territorial history selects an Epiphany form without substituting the other branch', async () => {
+  await test('a Mass and form named for the other region open there, and history returns to the first', async () => {
     await viewport(cdp, 393, 852);
     await navigateCandidate(cdp, base, STATES.territorialEpiphany);
-    const semanticLocation = await evaluate(cdp,
-      `document.querySelectorAll('section.territorial-branch')[0]
-        .querySelector('[data-semantic-location]').dataset.semanticLocation`);
-    assert.match(semanticLocation, /^territory\/epiphany-january-6\//);
-    await evaluate(cdp,
-      `document.querySelector('[data-semantic-location="${semanticLocation}"]').scrollIntoView({block:'start'})`);
-    await waitForVisualSettlement(cdp);
-    const before = await evaluate(cdp, 'dayReaderDebug.renders');
-    await click(cdp, '.ws-formulary-chip');
-    await click(cdp, '#workspace-formulary-popover [data-territorial-branch="epiphany-transferred-to-sunday"][data-form="vigil"]');
+    const resolved = () => evaluate(cdp, `[dayReaderDebug.semantic.resolved.formulary, dayReaderDebug.semantic.resolved.form || 'main']`);
+    assert.deepEqual(await resolved(), ['second-sunday-after-nativity', 'main']);
     let selectedHash = updatedHash(STATES.territorialEpiphany, 'mass', 'epiphany');
     selectedHash = updatedHash(selectedHash, 'form', 'vigil');
-    await waitForCommittedRender(cdp, before, selectedHash, 'territorial Epiphany vigil selection');
-    const branches = () => evaluate(cdp, `dayReaderDebug.semantic.map(row =>
-      [row.territory, row.document.resolved.formulary, row.document.resolved.form || 'main'])`);
-    const selections = [
-      ['epiphany-january-6', 'second-sunday-after-nativity', 'main'],
-      ['epiphany-transferred-to-sunday', 'epiphany', 'vigil']
-    ];
-    assert.deepEqual(await branches(), selections);
-    assert.equal(await evaluate(cdp, "document.querySelectorAll('section.territorial-branch .candidate-failure').length"), 0);
+    await transitionHash(cdp, selectedHash);
+    assert.deepEqual(await resolved(), ['epiphany', 'vigil']);
+    assert.equal(await evaluate(cdp, "document.querySelectorAll('.candidate-failure').length"), 0);
     await historyMove(cdp, 'back', STATES.territorialEpiphany);
-    assert.equal(await evaluate(cdp, `document.querySelector('[data-semantic-location="${semanticLocation}"]') !== null`), true);
-    assert.equal((await branches())[1][2], 'day');
+    assert.deepEqual(await resolved(), ['second-sunday-after-nativity', 'main']);
     await historyMove(cdp, 'forward', selectedHash);
-    assert.deepEqual(await branches(), selections);
+    assert.deepEqual(await resolved(), ['epiphany', 'vigil']);
   });
 
   await test('mode switching preserves latent state, calendar derivation, semantic location, and history', async () => {
@@ -3769,7 +3705,7 @@ async function captureCandidate(cdp, base, state, kind) {
   if (kind === 'deep') {
     await evaluate(cdp, 'window.scrollTo(0, document.documentElement.scrollHeight - innerHeight - 8)');
   } else if (kind === 'why') {
-    await click(cdp, 'details.day-reasoning summary');
+    await evaluate(cdp, `document.querySelector('details.day-reasoning').open = true`);
   } else if (['date', 'contents', 'mode', 'details'].includes(kind)) {
     await openSurface(cdp, kind);
   }

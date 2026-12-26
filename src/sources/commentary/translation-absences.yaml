@@ -209,24 +209,6 @@ absences:
     its English translations in the series are of the historical works.
   overturned_by: An English witness to these questions with independently verified public-domain status or an
     explicit licence permitting redistribution of Foley’s translation.
-- work_id: work.rabanus-maurus.expositio-in-librum-esther
-  language: en
-  finding: in-copyright
-  checked_on: '2026-12-01'
-  aliases_searched:
-  - Rabanus Maurus, Commentary on the Book of Esther
-  - Hrabanus Maurus, Expositio in librum Esther
-  - Rabanus on Esther 1, King Ahasuerus
-  reason: Peter Wyetzner translated this paragraph into English. The Herzl Institute reserves
-    all rights to its 2015 draft, and no redistributable English witness for this unit was found.
-  evidence: >-
-    Draft 1.1, title page and chapter I, p. 2, cover the first lemma through the discussion
-    of Darius Nothus (https://www.yoramhazony.org/wp-content/uploads/2015/12/Rabanus-Maurus-Esther-Commentary-English-v.-1.1-Dec-1-2015.pdf).
-    Jacob Cerone’s 2013 selections proceed from the preface to the following Susa lemma
-    (https://jacobcerone.com/2013/09/21/rabanus-maurus-on-esther-11-6/).
-    Columbia’s Epistolae translates the dedicatory letter (https://epistolae.ctl.columbia.edu/letter/988.html).
-  overturned_by: A grant covering the Wyetzner paragraph or a redistributable translation
-    of the same complete commentary unit.
 - work_id: work.theophylact-of-ohrid.enarratio-in-evangelium-ioannis
   language: en
   finding: no-verified-translation
@@ -437,8 +419,50 @@ absences:
     HathiTrust, WorldCat and dissertation catalogues were not searched.
   overturned_by: A published English translation of the work or of book III chapter 13, in the public
     domain or under a licence that allows redistribution.
+- work_id: work.william-durandus.rationale-divinorum-officiorum
+  language: en
+  finding: in-copyright
+  checked_on: '2026-12-23'
+  aliases_searched:
+  - Durand Rationale divinorum officiorum
+  - Durandus Rationale divinorum officiorum English Book Six
+  - Thibodeau Rationale Durand
+  - Janet Gentles Rationale divinorum officiorum
+  reason: The English of Book VI that was found is a modern translation under copyright. The public-domain English
+    of the work reaches Books I and III only, and nothing of it is held here.
+  evidence: >-
+    A bookseller's listing names Janet Gentles's Rationale divinorum officiorum by Guillaume Durandus, volume five,
+    Book Six (Paschal Light, December 2019, ISBN 9781913017057); its contents were not seen. Open Library's search API
+    lists English of Book I by Neale and Webb (1843), of Book III by Passmore (1899), and Timothy Thibodeau's
+    modern volumes, among them the prologue and Book I (2007), Book IV (2013) and Book V (2015). The Internet Archive's
+    forty-four texts under the title and the author's names show no English but that of Books I and III. HathiTrust and WorldCat were
+    not searched.
+  overturned_by: A public-domain or openly licensed English of Book VI, chapter 12, or permission from the
+    rightsholder of a modern one.
+- work_id: work.sicard-of-cremona.mitrale
+  language: en
+  finding: no-verified-translation
+  checked_on: '2026-12-23'
+  aliases_searched:
+  - Sicard of Cremona, Mitrale
+  - Sicardus Cremonensis, Mitralis de officiis
+  - Mitrale seu de officiis ecclesiasticis summa
+  reason: A bounded catalogue search found Latin and German editions and no English translation.
+  evidence: >-
+    Open Library's search API lists five records under Sicard's name: Latin printings of 1966 and 1996, the Latin
+    edition of Gábor Sarbak and Lorenz Weinrich (Corpus Christianorum, Continuatio Mediaevalis 228, 2008), and two records of
+    a German Mitralis of 2011. The Internet Archive's eight items for Sicard are Latin or German, apart from one
+    unrelated English letter. Two free-text web searches named no English translation. HathiTrust, WorldCat and
+    dissertation catalogues were not searched.
+  overturned_by: A published English translation of the work or of book V chapter 5, in the public domain or under
+    a licence that allows redistribution.
 
 also_found:
+- work_id: work.rabanus-maurus.expositio-in-librum-esther
+  language: en
+  finding: separate-published-translation
+  checked_on: "2026-12-01"
+  note: "Triptych’s own translation of the whole commentary is held. These others are not: The Herzl Institute reserves all rights to Peter Wyetzner’s English draft of 2015. Draft 1.1, title page and chapter I, p. 2, cover the first lemma through the discussion of Darius Nothus (https://www.yoramhazony.org/wp-content/uploads/2015/12/Rabanus-Maurus-Esther-Commentary-English-v.-1.1-Dec-1-2015.pdf). Jacob Cerone’s 2013 selections proceed from the preface to the following Susa lemma (https://jacobcerone.com/2013/09/21/rabanus-maurus-on-esther-11-6/). Columbia’s Epistolae translates the dedicatory letter (https://epistolae.ctl.columbia.edu/letter/988.html)."
 - work_id: work.rabanus-maurus.commentaria-in-exodum
   language: en
   finding: separate-published-translation

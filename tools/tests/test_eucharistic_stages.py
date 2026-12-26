@@ -282,6 +282,17 @@ class EucharisticStagesTests(unittest.TestCase):
         self.data["transitions"][0]["changes"][0]["component"] = "anaphoras"
         self.reject("outside declared scope")
 
+    def test_governance_stands_alone(self):
+        self.data["stages"][1]["components"] = ["governance", "rubrics"]
+        self.reject("governance stands alone")
+
+    def test_governance_is_never_a_change_to_the_mass(self):
+        self.data["stages"][1]["components"] = ["governance"]
+        self.data["transitions"][0].update(components=["governance"], changes=[], evidence_level="bibliographic-only", kind="witness-succession")
+        self.assertEqual(["governance"], self.project()["stages"][1]["components"])
+        self.data["transitions"][0]["changes"] = [{**fixture()["transitions"][0]["changes"][0], "component": "governance"}]
+        self.reject("unsupported component .governance.")
+
     def test_documented_change_requires_both_endpoint_component_scopes(self):
         for index, endpoint in ((0, "from_stage"), (1, "to_stage")):
             with self.subTest(endpoint=endpoint):

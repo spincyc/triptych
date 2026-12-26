@@ -128,7 +128,8 @@ class TargetOverrideTests(unittest.TestCase):
         rows, problems = latin.target_overrides(self.calendar_root, target.CALENDAR,
                                                 document=self.document, registered_sources=self.registered)
         self.assertEqual(problems, [])
-        advent = [r for r in rows if r["mass"] == "advent-4"]
+        # Rows of a later attestation batch carry their own context (recensions.md 10.5).
+        advent = [r for r in rows if r["mass"] == "advent-4" and "context" not in r]
         self.assertEqual([r["proper"] for r in advent], ["Secret", "Postcommunion"])
         for row in advent:
             self.assertTrue(row["text"].endswith("Per Dóminum."))
@@ -139,6 +140,8 @@ class TargetOverrideTests(unittest.TestCase):
         rows, problems = latin.target_overrides(self.calendar_root, target.CALENDAR,
                                                 document=self.document, registered_sources=self.registered)
         self.assertEqual(problems, [])
+        # Rows of a later attestation batch carry their own context (recensions.md 10.5).
+        rows = [row for row in rows if "context" not in row]
         self.assertEqual(len(rows), 14)
         for field in ("source_id", "target_passage_id", "evidence_sha256"):
             self.assertEqual(len({row[field] for row in rows}), len(rows))
@@ -432,7 +435,7 @@ class PublicWitnessContextTests(unittest.TestCase):
         result = subprocess.run([node, str(ROOT / "tools/tests/pre1955_public_witness_context.cjs")],
                                 cwd=ROOT, text=True, capture_output=True)
         self.assertEqual(result.returncode, 0, result.stderr)
-        self.assertEqual(json.loads(result.stdout)["pure_ui_controls"], 14)
+        self.assertEqual(json.loads(result.stdout)["pure_ui_controls"], 17)
 
 
 if __name__ == "__main__":

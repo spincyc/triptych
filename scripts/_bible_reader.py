@@ -15,6 +15,7 @@ from _bible_editions import EDITIONS, browser_print_offer
 from _loci import NOT_CARRIED, RESOLVED_IN, Divergences as _SharedDivergences
 from _projection import alias_rows, alias_table, cited_runs, whole_runs
 from _psalms import addressing
+from _verse_titles import titles
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE_ROOT = ROOT / "src" / "sources" / "works"
@@ -257,6 +258,9 @@ def manifest_document(servable) -> dict:
             "psalm_titles": str(edition["psalm_titles"]),
             "loci": addressing(str(edition["numbering"]), str(edition["psalm_titles"])),
             "rights": str(edition["rights"]),
+            # A psalm's title is counted inside its first verse in some Bibles.
+            # Where it stands is said here so that no page has to guess it.
+            **({"verse_titles": found} if (found := titles(name)) else {}),
         }
         for name, edition in sorted(
             EDITIONS.items(), key=lambda row: (row[1].get("rank", 999), row[0])

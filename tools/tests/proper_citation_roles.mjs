@@ -25,14 +25,14 @@ for(const [lang,bibleId,display] of [['en','douay-rheims','selected'],['la','cle
  assert.ok(apparatus.querySelector('summary').textContent.includes('Matthew 21:9'));
  assert.equal(apparatus.getAttribute('data-copy'),'skip');assert.equal(apparatus.getAttribute('data-citation-source'),proper.citations[0].reading_role.source_id);
  assert.ok(ordinaryCitations(node)[0].textContent.includes(lang==='la'?'Lauda':'Praise'));
- assert.ok(node.querySelector('.unit-claim').textContent.includes('target Missal wording not established'));
+ assert.ok(node.querySelector('.unit-claim').textContent.includes('the Missal’s own wording may differ'));
  assert.ok(node.querySelector('.unit-claim').textContent.includes(bible.label || bible.id));
- assert.ok(node.querySelector('.unit-claim').textContent.includes('Doxology and antiphon repetition are not supplied'));
+ assert.ok(node.querySelector('.unit-claim').textContent.includes('The Gloria Patri and the repeated antiphon are not set out here'));
  assert.deepEqual(sourceBodies(node),display==='latin-and-selected'?[proper.text,proper.translations[0].text]:[lang==='la'?proper.text:proper.translations[0].text]);
  const terminal=dom.read(node).flatMap(b=>b.runs).map(r=>r.text).join('');
  const bibleQuote=apparatus.querySelector('.citation').textContent;
  assert.ok(!terminal.includes(bibleQuote));assert.ok(!terminal.includes(lang==='la'?'turbæ autem':'And the multitudes'));
- assert.ok(terminal.includes('Matthew 21:9'));assert.ok(terminal.includes('target Missal wording not established'));
+ assert.ok(terminal.includes('Matthew 21:9'));assert.ok(terminal.includes('the Missal’s own wording may differ'));
  results.push({language:lang,display,visibleCitations:1,embeddedReferenceRetained:true,terminalDuplicateSuppressed:true,exactBodiesUnchanged:true});
  for(const mode of ['missing-body','missing-roles']){
   const changed=structuredClone(proper);

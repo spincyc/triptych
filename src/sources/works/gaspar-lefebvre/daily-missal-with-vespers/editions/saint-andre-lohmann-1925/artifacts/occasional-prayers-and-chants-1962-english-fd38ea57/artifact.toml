@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.occasional-prayers-and-chants-1962-english-fd38ea57"
+edition_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Faithful transcription of English printed in this 1925 book, which is in the public domain in the United States by its publication before 1931. The basis covers these historical words only."
+derived_from = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+transformation = "Join line wraps and line-end hyphens. Set large initials and small capitals as plain letters. Render the versicle sign as V. Close up the space the printer sets before a colon, semicolon or question mark. Leave out citations. Keep the words, capitals and pointing of the page."
+provenance = "43 English texts read in full on the page images: 37 of the occasional prayers, from the section Thirty-six sets of Collects (printed pp. 163-185), and six chants. A second AI agent, which did not see this transcription, transcribed all 43 texts of this batch from the page images, and every word agreed. No human has read either."
+retrieved = "2026-12-24"
+sha256 = "fd38ea57e39b06f53c5ed48361e113e1c92fc65a7e37a66d5f54f9c5e5ed093c"
+byte_size = 12311
+path = "src/sources/works/gaspar-lefebvre/daily-missal-with-vespers/editions/saint-andre-lohmann-1925/artifacts/occasional-prayers-and-chants-1962-english-fd38ea57/text.tsv"
+encoding = "utf-8"
+indexable = true

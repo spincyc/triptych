@@ -1,0 +1,26 @@
+% El tiempo de Navidad (edición de Claude, posconciliar, Estados Unidos, es-US):
+% ajustes tipográficos propios de esta hoja. Solo presentación; cada afirmación
+% vive en las secciones y en los registros de investigación.
+%
+% Restricción de la edición web: no se usa entorno apaisado, ni multicols, ni
+% TikZ, ni maquetación ligada a la página. Las lecturas diarias y el
+% calendario de los días son listas o tablas, de modo que el orden lineal de
+% lectura transmite lo mismo.
+
+\usepackage{xurl}
+
+\setlength{\emergencystretch}{3.0em}
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=10000
+
+% Índice: capítulos y secciones; los días del apéndice A no se numeran.
+\setcounter{tocdepth}{2}
+
+% Bloques latinos (himnos, antífonas y oraciones de testigos de dominio
+% público), con el mismo entorno que usan los estudios de los propios.
+\makeatletter
+\@ifundefined{latinproper}{%
+  \newenvironment{latinproper}{\begin{quote}\itshape}{\end{quote}}%
+}{}
+\makeatother

@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.triptych.pre-1955-own-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.prayers-5f62d4b7"
+edition_id = "edition.triptych.pre-1955-own-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23"
+artifact_type = "editorial-projection"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "project-created"
+rights_basis = "Triptych licenses this editorial transcription and normalization under CC BY 4.0. The words of every text are printed in the public-domain Tours Mame 1922 missal at the place its provenance row names."
+rights_jurisdiction = "United States"
+provenance = "Each text was read in full on the page image of both printings. A second reader, who did not see this transcription, transcribed twelve of the 1962 texts from the page images, and every word agreed. The same reader compared all 66 inherited prayers with both older printings."
+retrieved = "2026-12-23"
+sha256 = "5f62d4b728ffb68e3ab4297f3641312ec2a02508b9ed869cd02eb82c90b1ac41"
+byte_size = 5630
+path = "src/sources/works/triptych/pre-1955-own-masses-for-the-dead-latin-projection/editions/2026-12-23-editorial-projection/artifacts/prayers-5f62d4b7/prayers.txt"
+projected_from = ["artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+transformation = "Join line wraps, remove stress accents, expand ligatures, and correct only the misprints the provenance rows name. Keep Bonn’s pointing, spelling and printed conclusion. No abbreviated conclusion is expanded."
+indexable = true
+encoding = "utf-8"

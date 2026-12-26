@@ -1,6 +1,9 @@
-/* Screen enlargement shares the reader's existing rem-based reflow rules. */
+/* Screen text size shares the reader's existing rem-based reflow rules. */
 @media screen {
-  html[data-reader-text-size] { font-size: var(--reader-text-size, 100%); }
+  html[data-reader-text-size] { font-size: max(100%, var(--reader-text-size, 100%)); }
+  /* Below 100% only the Mass gets smaller. The controls keep their size. */
+  html[data-reader-text-size="90"] .reader-instrument .reader-document > * { zoom: 0.9; }
+  html[data-reader-text-size="85"] .reader-instrument .reader-document > * { zoom: 0.85; }
 }
 
 .reader-instrument [data-reader-surface="mode"] { overflow-y: auto; }
@@ -15,94 +18,56 @@
   overflow: visible;
 }
 
-.reader-instrument .reader-text-size {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(7.5rem, 10rem);
-  align-items: center;
-  gap: 0.15rem 0.75rem;
-  padding-block: 0.75rem;
-  border-top: 1px solid var(--instrument-line);
-}
-.reader-instrument .reader-text-size label {
-  color: var(--instrument-ink);
-  font: 600 0.84rem/1.35 var(--instrument-sans);
-}
-.reader-instrument .reader-text-size select {
-  grid-row: 1 / span 2;
-  grid-column: 2;
-  width: 100%;
-  min-height: 2.25rem;
-  padding: 0.35rem 0.55rem;
-  border: 1px solid var(--instrument-control-line);
-  border-radius: 0.25rem;
-  background: var(--instrument-paper);
-  color: var(--instrument-ink);
-  font: 0.84rem/1.3 var(--instrument-sans);
-}
-.reader-instrument .reader-text-size .surface-note {
-  grid-column: 1;
-  margin: 0;
-  font-size: 0.76rem;
-}
 .reader-instrument .reader-text-size-status {
   grid-column: 1 / -1;
-  margin: 0.25rem 0 0;
+  margin: 0;
   color: var(--instrument-soft);
   font: 0.76rem/1.45 var(--instrument-sans);
 }
 .reader-instrument .reader-text-size-status:empty { display: none; }
 
-@media (pointer: coarse) {
-  .reader-instrument .reader-text-size select { min-height: 44px; }
-}
-@media (max-width: 30rem) {
-  .reader-instrument .reader-text-size { grid-template-columns: minmax(0, 1fr); gap: 0.3rem; }
-  .reader-instrument .reader-text-size select { grid-row: auto; grid-column: auto; min-height: 44px; }
-}
 /* Keep mobile navigation chrome compact and legible when screen text is enlarged to 125–200%. */
 @media screen and (max-width: 71.999rem) {
-  html[data-reader-text-size]:not([data-reader-text-size="100"]) .reader-instrument {
+  html[data-reader-text-size]:not([data-reader-text-size="100"], [data-reader-text-size="90"], [data-reader-text-size="85"]) .reader-instrument {
     --reader-shell-height: 60px;
   }
-  html[data-reader-text-size]:not([data-reader-text-size="100"]) .reader-instrument .reader-masthead {
+  html[data-reader-text-size]:not([data-reader-text-size="100"], [data-reader-text-size="90"], [data-reader-text-size="85"]) .reader-instrument .reader-masthead {
     min-height: 48px;
     padding-block: 6px;
   }
-  html[data-reader-text-size]:not([data-reader-text-size="100"]) .reader-instrument .reader-brand {
+  html[data-reader-text-size]:not([data-reader-text-size="100"], [data-reader-text-size="90"], [data-reader-text-size="85"]) .reader-instrument .reader-brand {
     font-size: 14px;
   }
-  html[data-reader-text-size]:not([data-reader-text-size="100"]) .reader-instrument .reader-place {
+  html[data-reader-text-size]:not([data-reader-text-size="100"], [data-reader-text-size="90"], [data-reader-text-size="85"]) .reader-instrument .reader-place {
     font-size: 12px;
   }
-  html[data-reader-text-size]:not([data-reader-text-size="100"]) .reader-instrument .reader-actions {
+  html[data-reader-text-size]:not([data-reader-text-size="100"], [data-reader-text-size="90"], [data-reader-text-size="85"]) .reader-instrument .reader-actions {
     grid-template-columns: repeat(4, minmax(0, 1fr));
     min-height: 58px;
   }
-  html[data-reader-text-size]:not([data-reader-text-size="100"]) .reader-instrument .reader-actions button {
+  html[data-reader-text-size]:not([data-reader-text-size="100"], [data-reader-text-size="90"], [data-reader-text-size="85"]) .reader-instrument .reader-actions button {
     min-height: 54px;
     padding: 6px 4px;
     gap: 2px;
     font-size: 12px;
     line-height: 1.1;
   }
-  html[data-reader-text-size]:not([data-reader-text-size="100"]) .reader-instrument .reader-actions .action-label {
+  html[data-reader-text-size]:not([data-reader-text-size="100"], [data-reader-text-size="90"], [data-reader-text-size="85"]) .reader-instrument .reader-actions .action-label {
     white-space: nowrap;
     overflow-wrap: normal;
     word-break: normal;
   }
-  html[data-reader-text-size]:not([data-reader-text-size="100"]) .reader-instrument .reader-actions .action-state {
+  html[data-reader-text-size]:not([data-reader-text-size="100"], [data-reader-text-size="90"], [data-reader-text-size="85"]) .reader-instrument .reader-actions .action-state {
     font-size: 10px;
     line-height: 1.1;
   }
-  html[data-reader-text-size]:not([data-reader-text-size="100"]) .reader-instrument .reader-icon {
+  html[data-reader-text-size]:not([data-reader-text-size="100"], [data-reader-text-size="90"], [data-reader-text-size="85"]) .reader-instrument .reader-icon {
     width: 20px;
     height: 20px;
   }
 }
 @media (max-height: 30rem) {
   /* A zoomed short viewport needs its full height for the focused control. */
-  .reader-instrument [data-reader-surface="mode"] > .surface-head { position: static; }
-}
-@media print {
-  .reader-text-size { display: none !important; }
+  .reader-instrument [data-reader-surface="mode"] > .surface-head,
+  .reader-instrument [data-reader-settings] > .surface-head { position: static; }
 }

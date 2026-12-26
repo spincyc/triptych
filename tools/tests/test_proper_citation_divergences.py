@@ -98,10 +98,20 @@ class CalendarCitationDivergenceTests(unittest.TestCase):
         self.assertTrue(all('records no resolution' in reason for reason in citation['refused'].values()))
 
     def test_unruled_numbering_refuses_without_hiding_other_numberings(self):
-        citation = propers.citation_structure(canon.parse_citation('John 6:51'), 'hebrew', self.tokens, self.tables)
+        document = {'citation_divergences': [{
+            'book': 'John', 'chapters': [6], 'divergence': 'test', 'numbering': {'hebrew': 'unrecorded'},
+            'citations': {'John 6:51': 'John 6:51-52'}}]}
+        entry = canon.parse_citation('John 6:51')
+        tables = {target: index.Divergences('test', document, [entry], canon, target)
+                  for target in propers.SYSTEMS}
+        citation = propers.citation_structure(entry, 'hebrew', self.tokens, tables)
         self.assertEqual(citation['loci']['vulgate'], [{'chapter': 6, 'first': 51, 'last': 52}])
         self.assertNotIn('hebrew', citation['loci'])
         self.assertIn('unrecorded', citation['refused']['hebrew'])
+
+    def test_the_bread_of_life_is_shown_in_the_greek_numbered_bibles(self):
+        self.assertEqual(self.by_ref['John 6:51-58'][0]['loci']['hebrew'],
+                         [{'chapter': 6, 'first': 51, 'last': 58}])
 
     def test_three_argument_call_has_no_calendar_to_correct(self):
         citation = propers.citation_structure(canon.parse_citation('Joel 4:12-21'), 'hebrew', self.tokens)

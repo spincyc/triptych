@@ -3256,6 +3256,19 @@ SHIM_LANGUAGE_OVERRIDES: dict[str, tuple[tuple[str, str], ...]] = {
         ("tptwebbiostatus", "Certeza"),
         ("tptwebbiocode", "Clave"),
         ("tptwebbiomeaning", "Significado"),
+        ("tptweblifedate", "Fecha"),
+        ("tptweblifeevent", "Acontecimiento"),
+        ("tptweblifebasis", "Base"),
+        ("tptweblifestatus", "Condición"),
+        ("tptwebworkcol", "Obra"),
+        ("tptwebworkdate", "Fecha"),
+        ("tptwebworkoccasion", "Ocasión"),
+        ("tptwebworkperiod", "Período"),
+        ("tptwebworkcited", "Citada en"),
+        ("tptwebtradition", "Tradición"),
+        ("tptwebtradwitness", "Testimonio más antiguo"),
+        ("tptwebtradlimit", "Límite histórico"),
+        ("tptwebtradtreatment", "Condición histórica"),
         ("tptwebdaylabel", "Día"),
         ("tptweboperativetext", "Texto dispositivo"),
         ("tptwebdefinedtext", "Texto definido"),
@@ -4183,14 +4196,18 @@ def publication_output(recipe: dict) -> dict:
             "kind": kind}
 
 
-def publication_outputs() -> list[dict]:
+def publication_outputs(leaves: set[str] | None = None) -> list[dict]:
     """Every declared publication output with its leaf's web declaration.
+
+    ``leaves`` names `provider/leaf` owners. A leaf outside it is never read,
+    so an unfinished guide in the same checkout cannot fail a scoped check.
 
     A leaf's kind is the one the schema derives from its owning path; the
     manifest states it only where the registry cannot.
     """
     from _print_document import recipes
-    return [publication_output(recipe) for recipe in recipes(ROOT, family="publication")]
+    return [publication_output(recipe) for recipe in recipes(ROOT, family="publication")
+            if leaves is None or f"{recipe['provider']}/{recipe['canonical']}" in leaves]
 
 
 def has_reader(row: dict) -> bool:
@@ -4203,14 +4220,14 @@ def has_reader(row: dict) -> bool:
     return True
 
 
-def reader_outputs() -> list[dict]:
+def reader_outputs(leaves: set[str] | None = None) -> list[dict]:
     """The outputs that have a web reader: every admitted output of a leaf
     whose declaration is eligible or conditional, companions included.
 
     Admission follows the native print universe: a withdrawn leaf or a held
     output has no reader. An ineligible leaf keeps only its print page.
     """
-    rows = [row for row in publication_outputs() if has_reader(row)]
+    rows = [row for row in publication_outputs(leaves) if has_reader(row)]
     rows.sort(key=lambda row: row["id"])
     return rows
 
@@ -4543,10 +4560,9 @@ def check_main(argv: list[str]) -> int:
     parser.add_argument("--jobs", type=int, default=None)
     arguments = parser.parse_args(argv)
     try:
-        rows = reader_outputs()
-        if arguments.leaf:
-            wanted = set(arguments.leaf)
-            rows = [row for row in rows if f"{row['provider']}/{row['canonical']}" in wanted]
+        wanted = set(arguments.leaf)
+        rows = reader_outputs(wanted or None)
+        if wanted:
             missing = wanted - {f"{row['provider']}/{row['canonical']}" for row in rows}
             if missing:
                 raise ConversionError("no web reader for: " + ", ".join(sorted(missing)))

@@ -1,0 +1,3314 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "york-printed-ordo-missae",
+  "title": "York Missal, read in the edition of W. G. Henderson (1874): the Order of Mass with the Canon, with directions of the manuscripts",
+  "scope": "The Order of Mass with the Canon in the Missal of York as W. G. Henderson printed it in 1874 from the manuscripts and the five old printed editions: pp. 165-172 and 182-211 of the edition of 1874, from the prayers before Mass, p. 165 to the notated dismissals, p. 211. It has 135 units, with prayers and directions on separate lines. The Canon is part of this book, between the Preface and the introduction to the Lord’s Prayer. The old books were not seen. The edition is put together from five printed editions and seven manuscripts, and it does not say which printed book gives each word, so no word here is proved for one of them. Directions that the edition takes from a named manuscript are units of their own with the ending -ms, and the extent record says for each unit which layer it is from. Of manuscript D the edition says on p. v that it is in the library of Sidney Sussex College, Cambridge, and in its list on p. vi that it is in York Minster Library. Where a page prints only first words, or cuts an ending short, only those words are given (5 units). Neither the whole Missal nor chant pitches are claimed.",
+  "transcribed_by": "AI source transcriber",
+  "stage_ids": [
+    "latin-uses:york-printed-sequence"
+  ],
+  "catalogue_witness_ids": [
+    "western:york-printing-series"
+  ],
+  "components": [
+    "ordinary",
+    "anaphoras",
+    "rubrics"
+  ],
+  "languages": [
+    "la"
+  ],
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "The prefaces of the feasts after Christmas and the end of the Preface with the Sanctus, pp. 173-181, which were not read",
+    "Leaves of the use of Sarum in manuscript D, p. 211",
+    "A line on p. 186 whose first letters are cut off at the edge of the scan",
+    "The editor’s notes, headings and signs",
+    "All other parts of the Missal",
+    "Page numbers, running heads and chant pitches"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "Printed editions of about 1509 to 1533; read here in the edition of 1874",
+    "start_year": 1509,
+    "end_year": 1533,
+    "evidence": [
+      {
+        "source_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-books-used",
+        "locus": "P. vi: the list of the manuscripts A to G and of the printed editions: one without date (1509?), 1516, 1517, 1530 and 1533."
+      },
+      {
+        "source_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-basis-of-the-edition",
+        "locus": "P. v: the edition \"has been made from a collation of the manuscript Missals known to exist, and from the five printed editions\"; as a rule, mere verbal variations of rubrics are not noted, except in the Canon."
+      }
+    ]
+  },
+  "extent_path": "src/sources/inventories/eucharistic-books/support/york-printed-ordo-missae-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/york-printed-ordo-missae-review.json",
+  "witnesses": [
+    {
+      "id": "york-henderson-1874-pages",
+      "edition_id": "edition.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson",
+      "artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "scope_pages": [
+        [
+          4,
+          41
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile",
+          "locus": "Page file pp. 4-41: every registered unit is read from its first to its last word on these pages"
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "ordo.ante-missam.panis-sancte",
+      "slot": "panis-sancte",
+      "native_path": [
+        "ordo-missae",
+        "ante-missam",
+        "panis-sancte"
+      ],
+      "source_order": 1,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-ante-missam-panis-sancte",
+      "text_sha256": "251e7e412eefb7d42e980293f4cc63c1728209aa3e364a62924d2967472599dd",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.ante-missam.largire-sensibus",
+      "slot": "largire-sensibus",
+      "native_path": [
+        "ordo-missae",
+        "ante-missam",
+        "largire-sensibus"
+      ],
+      "source_order": 2,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-ante-missam-largire-sensibus",
+      "text_sha256": "f68acd1c957c559f87cf5b0a11836b8a558588beb188a6357dfa871177bc9d76",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.praeparatio.antiphona-introibo",
+      "slot": "antiphona-introibo",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "antiphona-introibo"
+      ],
+      "source_order": 3,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-praeparatio-antiphona-introibo",
+      "text_sha256": "c2c7b87892bf6eafbb91c3d8ca7e6ec181f85f2059ec7a60d2a6f5c47ed52b5c",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.praeparatio.psalmus-iudica-me",
+      "slot": "psalmus-iudica-me",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "psalmus-iudica-me"
+      ],
+      "source_order": 4,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-praeparatio-psalmus-iudica-me",
+      "text_sha256": "2955893f7525db379dd55db28dc147ac99099db8c6b359003f4cee1ef8ef95b3",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.praeparatio.kyrie-et-preces",
+      "slot": "kyrie-et-preces",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "kyrie-et-preces"
+      ],
+      "source_order": 5,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-praeparatio-kyrie-et-preces",
+      "text_sha256": "592b8dc757625cdc1158b825a0f75587661ad5e90cdd2c5cfbcecd2d5b68c15f",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.praeparatio.actiones-nostras",
+      "slot": "actiones-nostras",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "actiones-nostras"
+      ],
+      "source_order": 6,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-praeparatio-actiones-nostras",
+      "text_sha256": "56bb0146e7326b652f4c5c4d390d95a08614236c70e0e59f502070bad340136f",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.praeparatio.aures-tuae-pietatis",
+      "slot": "aures-tuae-pietatis",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "aures-tuae-pietatis"
+      ],
+      "source_order": 7,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-praeparatio-aures-tuae-pietatis",
+      "text_sha256": "6b444870ae9bcb9897ffde4ac7b84934efac7b62a4ae12623f79731e1372482e",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.praeparatio.versiculus-confitemini",
+      "slot": "versiculus-confitemini",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "versiculus-confitemini"
+      ],
+      "source_order": 8,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-praeparatio-versiculus-confitemini",
+      "text_sha256": "57c55d7f67b9ce3af1a525191076ae83e67a4d5987af1b5ae8992ba985be8046",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.praeparatio.confiteor",
+      "slot": "confiteor",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "confiteor"
+      ],
+      "source_order": 9,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-praeparatio-confiteor",
+      "text_sha256": "78932b5d7a50d2ddee4dcfb5e74a471dbaee099e197f51fa699f51f3357c9368",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.praeparatio.misereatur-vestri",
+      "slot": "misereatur-vestri",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "misereatur-vestri"
+      ],
+      "source_order": 10,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-praeparatio-misereatur-vestri",
+      "text_sha256": "fa7b75a903808f913eb939b0cb200c11bc5fdd5d6a2db885759848fbdb6350ca",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.praeparatio.indulgentiam",
+      "slot": "indulgentiam",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "indulgentiam"
+      ],
+      "source_order": 11,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-praeparatio-indulgentiam",
+      "text_sha256": "bd78f3342c1670ec784951e689a07fed93cf731e6370ebbe7a244d03c4c35198",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.praeparatio.versiculi-deus-tu-conversus",
+      "slot": "versiculi-deus-tu-conversus",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "versiculi-deus-tu-conversus"
+      ],
+      "source_order": 12,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-praeparatio-versiculi-deus-tu-conversus",
+      "text_sha256": "f766160dcc56d15467cc0b12ab0733fb1469eb2b0cbe4d6c5a2ca37e898161d7",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.praeparatio.aufer-a-nobis",
+      "slot": "oratio-aufer-a-nobis",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "oratio-aufer-a-nobis"
+      ],
+      "source_order": 13,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-praeparatio-oratio-aufer-a-nobis",
+      "text_sha256": "d0ba585fc9223bdbe47f8802295955fcf6e99067073f131d2583ec64ff6c8795",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-introitus",
+      "slot": "rubrica-introitus",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-introitus"
+      ],
+      "source_order": 14,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-praeparatio-rubrica-introitus",
+      "text_sha256": "5fdeeec8afa8748a2f3d4cbc7715a4a680ee97b26c9d9cb80df0e9db90fc8dd4",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.praeparatio.gloria-intonationes",
+      "slot": "gloria-intonationes",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "gloria-intonationes"
+      ],
+      "source_order": 15,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          5,
+          7
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-praeparatio-gloria-intonationes",
+      "text_sha256": "75d58237da790039da70927400a7e4122f7af3d492b61f7cacfc7cc086908b52",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-gloria-dominicis-ms-d",
+      "slot": "rubrica-gloria-dominicis-ms-d",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-gloria-dominicis-ms-d"
+      ],
+      "source_order": 16,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-praeparatio-rubrica-gloria-dominicis-ms-d",
+      "text_sha256": "4ee045c5b50f1ec770dd0a4f66b3075499012ad5425810615a2331773e3446f7",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-gloria-tres-cantus-ms-d",
+      "slot": "rubrica-gloria-tres-cantus-ms-d",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-gloria-tres-cantus-ms-d"
+      ],
+      "source_order": 17,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-praeparatio-rubrica-gloria-tres-cantus-ms-d",
+      "text_sha256": "05d2e6949f115add7e980f5c95b5bf90ca02c49684b18e7d030724131d534726",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.praeparatio.gloria",
+      "slot": "gloria",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "gloria"
+      ],
+      "source_order": 18,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-praeparatio-gloria",
+      "text_sha256": "39ccd272a958bd7c4989012d0c9522f461214ec4f2e2b121cbd095476a4b9bd7",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.praeparatio.dominus-vobiscum-ad-collectam",
+      "slot": "dominus-vobiscum-ad-collectam",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "dominus-vobiscum-ad-collectam"
+      ],
+      "source_order": 19,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-praeparatio-dominus-vobiscum-ad-collectam",
+      "text_sha256": "5d38e8f5ea449173cac144807f1baeef349b4586797ae916524954d1f80a249f",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-numerus-collectarum",
+      "slot": "rubrica-numerus-collectarum",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-numerus-collectarum"
+      ],
+      "source_order": 20,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-praeparatio-rubrica-numerus-collectarum",
+      "text_sha256": "cf1d8e721ea4348f51430318f4186e82a3a44da8346eb6738aeb7473ccfc2a8e",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.praeparatio.titulus-conclusiones-orationum-ms-d",
+      "slot": "titulus-conclusiones-orationum-ms-d",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "titulus-conclusiones-orationum-ms-d"
+      ],
+      "source_order": 21,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-praeparatio-titulus-conclusiones-orationum-ms-d",
+      "text_sha256": "35cd4ba8bca28c6ba5f6d6c5a01fe8e1b20704322a6b623e4d1213fd996cc8d2",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-conclusiones-orationum",
+      "slot": "rubrica-conclusiones-orationum",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-conclusiones-orationum"
+      ],
+      "source_order": 22,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-praeparatio-rubrica-conclusiones-orationum",
+      "text_sha256": "795cbdd9443cfef3f515a275a7b965892836635117246ebba15deebd5aee459f",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-lectiones",
+      "slot": "rubrica-lectiones",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-lectiones"
+      ],
+      "source_order": 23,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-praeparatio-rubrica-lectiones",
+      "text_sha256": "c365bca750890d665afa62c891506a0d1f73195f0d9ca33b53aba6951e80e57e",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.evangelium.dominus-aperiat-tibi-os",
+      "slot": "dominus-aperiat-tibi-os",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "dominus-aperiat-tibi-os"
+      ],
+      "source_order": 24,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-evangelium-dominus-aperiat-tibi-os",
+      "text_sha256": "07b6e8f8f0764b392c8668dfc866b86d2d959cf9e02e556e5720405ed9ce9543",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.evangelium.da-mihi-domine-sermonem",
+      "slot": "da-mihi-domine-sermonem",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "da-mihi-domine-sermonem"
+      ],
+      "source_order": 25,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-evangelium-da-mihi-domine-sermonem",
+      "text_sha256": "de985d0cebf16ffe899c18585babffed9a73581270601d6b6ac229b02cb762c8",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.evangelium.benedictus-qui-venit-post-evangelium",
+      "slot": "benedictus-qui-venit-post-evangelium",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "benedictus-qui-venit-post-evangelium"
+      ],
+      "source_order": 26,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-evangelium-benedictus-qui-venit-post-evangelium",
+      "text_sha256": "bb507b7996118a9bfba576b92e88334aa0a10cc972d1aecfeaece49d00bf139c",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.evangelium.credo",
+      "slot": "credo",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "credo"
+      ],
+      "source_order": 27,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-evangelium-credo",
+      "text_sha256": "f98ed1a4cbb0d6ce462a74ccd1268d1643720500d4936bee8511f62d412b793b",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-credo",
+      "slot": "rubrica-credo",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "rubrica-credo"
+      ],
+      "source_order": 28,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-evangelium-rubrica-credo",
+      "text_sha256": "d72b1c6cc56700be168a7f47dd5697cf3364e0a48d0a99b47f6f8a37f34bf85f",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-offertorium",
+      "slot": "rubrica-offertorium",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "rubrica-offertorium"
+      ],
+      "source_order": 29,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-offertorium-rubrica-offertorium",
+      "text_sha256": "70a47461e7abc4c96275426241f0d3b41880ad4c90291014fdcea5ed9e214b31",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipe-sancta-trinitas",
+      "slot": "oratio-suscipe-sancta-trinitas",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-suscipe-sancta-trinitas"
+      ],
+      "source_order": 30,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-offertorium-oratio-suscipe-sancta-trinitas",
+      "text_sha256": "51e2a2478fb682a20504798db827cefd5cb369dcbef0d4d03d8af5b64f8f4a6b",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.offertorium.acceptum-sit",
+      "slot": "acceptum-sit",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "acceptum-sit"
+      ],
+      "source_order": 31,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-offertorium-acceptum-sit",
+      "text_sha256": "9d47b9eda0abcfc4efa2083e3a2aa4834d28909bceb117c47216baec0c9f3da8",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.offertorium.lavabo",
+      "slot": "psalmus-lavabo",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "psalmus-lavabo"
+      ],
+      "source_order": 32,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-offertorium-psalmus-lavabo",
+      "text_sha256": "cdfc50ccfdccaf91860a2de338ff800bf86937a0e0e418150f7858359f5be890",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-veni-creator",
+      "slot": "rubrica-veni-creator",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "rubrica-veni-creator"
+      ],
+      "source_order": 33,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-offertorium-rubrica-veni-creator",
+      "text_sha256": "05d8e2d7c5f0544610cf43c77b5481542956463a3847ce45cf16a9e1ffbd337b",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.offertorium.in-spiritu-humilitatis",
+      "slot": "oratio-in-spiritu-humilitatis",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-in-spiritu-humilitatis"
+      ],
+      "source_order": 34,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-offertorium-oratio-in-spiritu-humilitatis",
+      "text_sha256": "3d6429e3c819e21345c82d9ad5037cd3343b745c8129e9d2d24863b2828a6368",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.offertorium.sit-signatum",
+      "slot": "sit-signatum",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "sit-signatum"
+      ],
+      "source_order": 35,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-offertorium-sit-signatum",
+      "text_sha256": "fb4c71aac73a897375c8d2b4df592c1de2e5a654d62e071f93295705847dc478",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.offertorium.orate-fratres",
+      "slot": "orate-fratres",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "orate-fratres"
+      ],
+      "source_order": 36,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-offertorium-orate-fratres",
+      "text_sha256": "df65c611cccb9ff49599a9a5522fa5ac5fc518cb67e3e17d7c550ef9c263b9f1",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.offertorium.exaudiat-te-dominus",
+      "slot": "exaudiat-te-dominus",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "exaudiat-te-dominus"
+      ],
+      "source_order": 37,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-offertorium-exaudiat-te-dominus",
+      "text_sha256": "7053311ecc7f3bfd83011a483d27108dbee8371bc7639bbe90e125f39fd4ce4f",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-secretae",
+      "slot": "rubrica-secretae",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "rubrica-secretae"
+      ],
+      "source_order": 38,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-offertorium-rubrica-secretae",
+      "text_sha256": "387a4ff5ae2fd568602e005fc00979e105ff590ba2d03832d80fb9cea5c1bc83",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.praefationes.nativitatis-die",
+      "slot": "nativitatis-die",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "nativitatis-die"
+      ],
+      "source_order": 39,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-praefationes-nativitatis-die",
+      "text_sha256": "0c23c741291b6d10fb4fbd490afa8709e53e2113423e36bc75197f0f3e63c3e3",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.te-igitur",
+      "slot": "te-igitur",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "te-igitur"
+      ],
+      "source_order": 40,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-te-igitur",
+      "text_sha256": "1e31d0a484b917fa0c35b8651f661ad67e083a542249312b2fb10ac5c8149f62",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.rubrica-te-igitur-ms-d",
+      "slot": "rubrica-te-igitur-ms-d",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "rubrica-te-igitur-ms-d"
+      ],
+      "source_order": 41,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-rubrica-te-igitur-ms-d",
+      "text_sha256": "cb98c2d6d066b3f5437f625eacb0a93b5b4692036a26df4b8d4b0880452a23ee",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.memento-vivorum",
+      "slot": "memento-vivorum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "memento-vivorum"
+      ],
+      "source_order": 42,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-memento-vivorum",
+      "text_sha256": "a907a31204fea2a37fc45b2a8cdc2da7953a054d54ec52981835c18c10fb7c91",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.rubrica-memento-vivorum-ms-d",
+      "slot": "rubrica-memento-vivorum-ms-d",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "rubrica-memento-vivorum-ms-d"
+      ],
+      "source_order": 43,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-rubrica-memento-vivorum-ms-d",
+      "text_sha256": "fd812067f7d2242b9f831514abb7d8b2db7c730ea081dee66b6acc0083b60be8",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.communicantes",
+      "slot": "communicantes",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "communicantes"
+      ],
+      "source_order": 44,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-communicantes",
+      "text_sha256": "be943194be9dce2decee6b7e4a765660524d165ddc7affe69e3ec994fce97614",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.rubrica-communicantes-ms-d",
+      "slot": "rubrica-communicantes-ms-d",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "rubrica-communicantes-ms-d"
+      ],
+      "source_order": 45,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-rubrica-communicantes-ms-d",
+      "text_sha256": "009033d4badd053084b4f896e09105bc30317abaf3875cb15cc189e3a852948c",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.rubrica-te-igitur-ms-b",
+      "slot": "rubrica-te-igitur-ms-b",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "rubrica-te-igitur-ms-b"
+      ],
+      "source_order": 46,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-rubrica-te-igitur-ms-b",
+      "text_sha256": "03ae0c9352796cb68788ae92191a896cabeac84b4e927ae7bfa5e9d21c20cfbe",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.rubrica-te-igitur-ms-breviarium",
+      "slot": "rubrica-te-igitur-ms-breviarium",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "rubrica-te-igitur-ms-breviarium"
+      ],
+      "source_order": 47,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-rubrica-te-igitur-ms-breviarium",
+      "text_sha256": "8bd26d57680799a8e394df9ec4abd989b08786bc0ba62b14f8064fb12903a6a9",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.hanc-igitur",
+      "slot": "hanc-igitur",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "hanc-igitur"
+      ],
+      "source_order": 48,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-hanc-igitur",
+      "text_sha256": "5b379af0715a4f10c75c39ac8201f40d5bb7372bd450ef08359b9b468030bc23",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.quam-oblationem",
+      "slot": "quam-oblationem",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "quam-oblationem"
+      ],
+      "source_order": 49,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-quam-oblationem",
+      "text_sha256": "789db2d415a19c78bb1db43620c03c4a1404baee6100459b7939616edcdd5f6f",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.qui-pridie",
+      "slot": "qui-pridie",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "qui-pridie"
+      ],
+      "source_order": 50,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-qui-pridie",
+      "text_sha256": "481a90b981123bf27fffae4b03b4e38d040839f654339b1f369394e41ef48922",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.rubrica-hanc-igitur-ms-d",
+      "slot": "rubrica-hanc-igitur-ms-d",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "rubrica-hanc-igitur-ms-d"
+      ],
+      "source_order": 51,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-rubrica-hanc-igitur-ms-d",
+      "text_sha256": "b5854b1777986aa1facb1c4889ae5199edefa00fcea0257320ec10ee36d3324f",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.rubrica-hanc-igitur-ms-b",
+      "slot": "rubrica-hanc-igitur-ms-b",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "rubrica-hanc-igitur-ms-b"
+      ],
+      "source_order": 52,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-rubrica-hanc-igitur-ms-b",
+      "text_sha256": "7598203011d43e33727f0979d678e796bae03dd9953fe467cf2128580e9c1f4c",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.rubrica-hanc-igitur-ms-breviarium",
+      "slot": "rubrica-hanc-igitur-ms-breviarium",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "rubrica-hanc-igitur-ms-breviarium"
+      ],
+      "source_order": 53,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-rubrica-hanc-igitur-ms-breviarium",
+      "text_sha256": "df9de6e2c0a8c15ea9c7df23442f5e5c25f851d1c40f2b7a9555faa74fcfff34",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.simili-modo",
+      "slot": "simili-modo",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "simili-modo"
+      ],
+      "source_order": 54,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-simili-modo",
+      "text_sha256": "b8ec33d7931f3fa9a8e16e42e671d72435a6f433c607e1520f110939be8d54cd",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.rubrica-simili-modo-ms-d",
+      "slot": "rubrica-simili-modo-ms-d",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "rubrica-simili-modo-ms-d"
+      ],
+      "source_order": 55,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-rubrica-simili-modo-ms-d",
+      "text_sha256": "7f4d22997d1c958690e5bd3116f907655b8d5fb57a03525cd446e6dade4109f7",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.unde-et-memores",
+      "slot": "unde-et-memores",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "unde-et-memores"
+      ],
+      "source_order": 56,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-unde-et-memores",
+      "text_sha256": "359a76e247d71f9c60cd7d710b04d488e515a4e779147b69fd7b91877a69487e",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.rubrica-unde-et-memores-ms-d",
+      "slot": "rubrica-unde-et-memores-ms-d",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "rubrica-unde-et-memores-ms-d"
+      ],
+      "source_order": 57,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-rubrica-unde-et-memores-ms-d",
+      "text_sha256": "03e343c90425c9cad487b6f3c620160a56e3a51282b63e611343e9abaec177af",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.rubrica-simili-modo-ms-breviarium",
+      "slot": "rubrica-simili-modo-ms-breviarium",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "rubrica-simili-modo-ms-breviarium"
+      ],
+      "source_order": 58,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          17,
+          17
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-rubrica-simili-modo-ms-breviarium",
+      "text_sha256": "ba54896ccba4830e793bc66fe48984173b9aee441d1a12c4ea86c78fdb1415e5",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.supra-quae",
+      "slot": "supra-quae",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "supra-quae"
+      ],
+      "source_order": 59,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          18,
+          18
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-supra-quae",
+      "text_sha256": "fb2e36d28ef588d3760ce2fa08ef8af03d2c8a53b0559ed1b3fbb12f94068c73",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.supplices",
+      "slot": "supplices",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "supplices"
+      ],
+      "source_order": 60,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          18,
+          18
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-supplices",
+      "text_sha256": "634e4eca593bfcb8e207c9a5176b4cc43a676bd818444cd60ee5398f797191dd",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.rubrica-supplices-ms-d",
+      "slot": "rubrica-supplices-ms-d",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "rubrica-supplices-ms-d"
+      ],
+      "source_order": 61,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          18,
+          18
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-rubrica-supplices-ms-d",
+      "text_sha256": "dd9c95ef0223b72e3f49f00cdf380d9e4c66177591df1c4b7c1c455790916cdf",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.memento-defunctorum",
+      "slot": "memento-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "memento-defunctorum"
+      ],
+      "source_order": 62,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          18,
+          18
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-memento-defunctorum",
+      "text_sha256": "d150ac433df64ad9a9e869ab4fd1adaf77acdcb634fa6b0963cc12e02e92329f",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.rubrica-supplices-ms-c",
+      "slot": "rubrica-supplices-ms-c",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "rubrica-supplices-ms-c"
+      ],
+      "source_order": 63,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          19,
+          19
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-rubrica-supplices-ms-c",
+      "text_sha256": "8f8cd9dd976b29b891952c94d770d1ab964eb8f76f1848636d1f7ea1ab916791",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.rubrica-supplices-ms-breviarium",
+      "slot": "rubrica-supplices-ms-breviarium",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "rubrica-supplices-ms-breviarium"
+      ],
+      "source_order": 64,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          19,
+          19
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-rubrica-supplices-ms-breviarium",
+      "text_sha256": "f7fd8862fbf4a50f9070af5e4f43b7571eefea455a9a1c006a75823a3500231a",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.nobis-quoque",
+      "slot": "nobis-quoque",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "nobis-quoque"
+      ],
+      "source_order": 65,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          20,
+          20
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-nobis-quoque",
+      "text_sha256": "d24b123cb8bdfa8a66ace5b4ccf0f143f18272be8f1f4b1118a09ec945103065",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.per-quem",
+      "slot": "per-quem",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "per-quem"
+      ],
+      "source_order": 66,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          20,
+          20
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-per-quem",
+      "text_sha256": "da882a3357075d26c4e19f498d88b41b36e8bc4f3a6cf9284cd8cfad2a4d4f37",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.per-ipsum",
+      "slot": "per-ipsum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "per-ipsum"
+      ],
+      "source_order": 67,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          20,
+          20
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-per-ipsum",
+      "text_sha256": "f8ab40edb5d93c2720a953324797c115daaa41ec16dc2feda144b097041fc1e3",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.rubrica-per-quem-ms-d",
+      "slot": "rubrica-per-quem-ms-d",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "rubrica-per-quem-ms-d"
+      ],
+      "source_order": 68,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          20,
+          20
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-rubrica-per-quem-ms-d",
+      "text_sha256": "a2338dbffdbbe8063d739301d1a386f1bbcf5d9cdc20c5c2c849080edc580e28",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.concluding-response",
+      "slot": "concluding-response",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "concluding-response"
+      ],
+      "source_order": 69,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          20,
+          20
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-concluding-response",
+      "text_sha256": "bf1fc38a164a8da43227c9e2a0ff9a6669a55cf81ee79176fe05d1a97f18b127",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.praeceptis-salutaribus",
+      "slot": "praeceptis-salutaribus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "praeceptis-salutaribus"
+      ],
+      "source_order": 70,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          20,
+          20
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-praeceptis-salutaribus",
+      "text_sha256": "f638a84d18dde0de0c851018c4375ff5203bbdb25edcf3b2adc02ace164d60aa",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.pater-noster",
+      "slot": "pater-noster",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pater-noster"
+      ],
+      "source_order": 71,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          20,
+          20
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-pater-noster",
+      "text_sha256": "a3da3eb939c51b392307f9c91cf66bd389deeb5f985a65bc439772ce1b4732a5",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.rubrica-per-quem-ms-c",
+      "slot": "rubrica-per-quem-ms-c",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "rubrica-per-quem-ms-c"
+      ],
+      "source_order": 72,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          21,
+          21
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-rubrica-per-quem-ms-c",
+      "text_sha256": "546268afdae2620bb24aec65c2ba612414d9175c9a8b159d951dea76b861c183",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.canon.rubrica-per-quem-ms-breviarium",
+      "slot": "rubrica-per-quem-ms-breviarium",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "rubrica-per-quem-ms-breviarium"
+      ],
+      "source_order": 73,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          21,
+          21
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-rubrica-per-quem-ms-breviarium",
+      "text_sha256": "e7d8bcc86165a5766dddc53cf343ca8c0a26a7e066c25f5d97c23d5c92998ac8",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-pater-noster-ms-d",
+      "slot": "rubrica-pater-noster-ms-d",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-pater-noster-ms-d"
+      ],
+      "source_order": 74,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          22,
+          22
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-rubrica-pater-noster-ms-d",
+      "text_sha256": "aae208e532fd83ef0059530ee53273e3c8f41312875165fbcac7f8ab2788a8b2",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.libera-nos",
+      "slot": "libera-nos",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "libera-nos"
+      ],
+      "source_order": 75,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          22,
+          22
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-libera-nos",
+      "text_sha256": "44cec0e3bda49c4d9f95781e789f417767eb93fd522832b8f757f28da7c17f8f",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-pater-noster-ms-breviarium",
+      "slot": "rubrica-pater-noster-ms-breviarium",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-pater-noster-ms-breviarium"
+      ],
+      "source_order": 76,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          23,
+          23
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-rubrica-pater-noster-ms-breviarium",
+      "text_sha256": "14e3ad72f93cf94e4e123992ba871c033e484fbfe4e1dec4785ad7b55f7e8535",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-libera-nos-ms-d",
+      "slot": "rubrica-libera-nos-ms-d",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-libera-nos-ms-d"
+      ],
+      "source_order": 77,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          24,
+          24
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-rubrica-libera-nos-ms-d",
+      "text_sha256": "2631b5e0c3437365d179130adc4cfc262681e8574ebb691066a059959861c5f3",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.pax-domini",
+      "slot": "pax-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pax-domini"
+      ],
+      "source_order": 78,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          24,
+          24
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-pax-domini",
+      "text_sha256": "4ef2bca61eaaa9e7611860e670f291ae6653d6023bd98d58933ff0cd6af3de79",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-pax-domini-ms-d",
+      "slot": "rubrica-pax-domini-ms-d",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-pax-domini-ms-d"
+      ],
+      "source_order": 79,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          24,
+          24
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-rubrica-pax-domini-ms-d",
+      "text_sha256": "a444d3f4e64c88c34cb4c453e33098e6ad47c13c185fa75106af6bd274b6f80d",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-libera-nos-ms-b",
+      "slot": "rubrica-libera-nos-ms-b",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-libera-nos-ms-b"
+      ],
+      "source_order": 80,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          25,
+          25
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-rubrica-libera-nos-ms-b",
+      "text_sha256": "00489c956b968bfd2fe7bcf6ba68463886c9ab525de5c89b247458623d492e5e",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-libera-nos-ms-c",
+      "slot": "rubrica-libera-nos-ms-c",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-libera-nos-ms-c"
+      ],
+      "source_order": 81,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          25,
+          25
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-rubrica-libera-nos-ms-c",
+      "text_sha256": "ff39815056219888948c91bf88e12bfb27e93231b9c37076f828d2c15bce7958",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-libera-nos-ms-breviarium",
+      "slot": "rubrica-libera-nos-ms-breviarium",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-libera-nos-ms-breviarium"
+      ],
+      "source_order": 82,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          25,
+          25
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-rubrica-libera-nos-ms-breviarium",
+      "text_sha256": "224e586845da5e949590c517ff2daee01f7e966e17ab4ced04c5fd1e4fb7f1a0",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-agnus-dei-ms-d",
+      "slot": "rubrica-agnus-dei-ms-d",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-agnus-dei-ms-d"
+      ],
+      "source_order": 83,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          26,
+          26
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-rubrica-agnus-dei-ms-d",
+      "text_sha256": "51f1adb7b2cdb81a0aec8a99fe4faaa7e8209d18e9fe3321e2b74a75e1c32a70",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.agnus-dei",
+      "slot": "agnus-dei",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "agnus-dei"
+      ],
+      "source_order": 84,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          26,
+          26
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-agnus-dei",
+      "text_sha256": "74ff79d24a96e0a43f5d9385d3f8f7fa87cfb64a61da05acd827da18da0996b9",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.agnus-dei-defunctorum",
+      "slot": "agnus-dei-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "agnus-dei-defunctorum"
+      ],
+      "source_order": 85,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          26,
+          26
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-agnus-dei-defunctorum",
+      "text_sha256": "cec9fd345047f0a2d8b254fbcf2b1606dfa9a458a31e206ebd1529d9155b7b21",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-haec-commixtio-ms-d",
+      "slot": "rubrica-haec-commixtio-ms-d",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-haec-commixtio-ms-d"
+      ],
+      "source_order": 86,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          26,
+          26
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-rubrica-haec-commixtio-ms-d",
+      "text_sha256": "b58725268732750bf64d2f679a0b9e64f938bd946d8c422788e2f843e65f2452",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.haec-commixtio",
+      "slot": "haec-commixtio",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "haec-commixtio"
+      ],
+      "source_order": 87,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          26,
+          26
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-haec-commixtio",
+      "text_sha256": "38c7a55faaa5a69c9830313aa538c59a23d8be942f9c715658b5c3b48f43b1b0",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-haec-commixtio-ms-b",
+      "slot": "rubrica-haec-commixtio-ms-b",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-haec-commixtio-ms-b"
+      ],
+      "source_order": 88,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          27,
+          27
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-rubrica-haec-commixtio-ms-b",
+      "text_sha256": "c4fe47a8cb8a2457bfa8e21c9351bb1a4d6022df8c85905d90cccda04fea4ff7",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-haec-commixtio-ms-c",
+      "slot": "rubrica-haec-commixtio-ms-c",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-haec-commixtio-ms-c"
+      ],
+      "source_order": 89,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          27,
+          27
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-rubrica-haec-commixtio-ms-c",
+      "text_sha256": "f7cdb51876532061f7a31cd89602323ff22528ba3ed04080b588b0aaeb647a04",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-haec-commixtio-ms-breviarium",
+      "slot": "rubrica-haec-commixtio-ms-breviarium",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-haec-commixtio-ms-breviarium"
+      ],
+      "source_order": 90,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          27,
+          27
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-rubrica-haec-commixtio-ms-breviarium",
+      "text_sha256": "2ca072177c00e5ecb9b0b176c86f2f43112cd0e0c3275291396eddc1b405d073",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.habete-vinculum-pacis",
+      "slot": "habete-vinculum-pacis",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "habete-vinculum-pacis"
+      ],
+      "source_order": 91,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          28,
+          28
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-habete-vinculum-pacis",
+      "text_sha256": "786d6be96153d5c0e093eea33bcf97281c134ac1b49c58c5bba5b64f32dd65ef",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-pax-ms-d",
+      "slot": "rubrica-pax-ms-d",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-pax-ms-d"
+      ],
+      "source_order": 92,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          28,
+          28
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-rubrica-pax-ms-d",
+      "text_sha256": "76c4a8e28713a8f4aa0e862fe67862ad9481ef83952343ef590a8f4f32729553",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.domine-sancte-pater",
+      "slot": "domine-sancte-pater",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "domine-sancte-pater"
+      ],
+      "source_order": 93,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          28,
+          28
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-domine-sancte-pater",
+      "text_sha256": "4fd2b4803e3f36c1a46f18294c881107d00a0e715a1389d6adee99122cb577ce",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-pax-ms-b",
+      "slot": "rubrica-pax-ms-b",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-pax-ms-b"
+      ],
+      "source_order": 94,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          29,
+          29
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-rubrica-pax-ms-b",
+      "text_sha256": "020dc622cf7f87d36566a2949e76672c5ab263c925f1206b0b652a866d77eacb",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.pax-ms-c",
+      "slot": "pax-ms-c",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pax-ms-c"
+      ],
+      "source_order": 95,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          29,
+          29
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-pax-ms-c",
+      "text_sha256": "7e7f16f6904829d88088078a1a881c264cb865bc3d3ff0c56df4e3fe49faf387",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.pax-ms-breviarium",
+      "slot": "pax-ms-breviarium",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pax-ms-breviarium"
+      ],
+      "source_order": 96,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          29,
+          29
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-pax-ms-breviarium",
+      "text_sha256": "1720d37b9d6e89d34a0cdacfdf1022320f737d637fa9518a14c29973077f906a",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.deus-pater-fons-et-origo-ms-breviarium",
+      "slot": "deus-pater-fons-et-origo-ms-breviarium",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "deus-pater-fons-et-origo-ms-breviarium"
+      ],
+      "source_order": 97,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          29,
+          29
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-deus-pater-fons-et-origo-ms-breviarium",
+      "text_sha256": "bf6bafb9394deb4079bfd9ba54d201f2747dac7c14938d28ca993c2122b48528",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.perceptio",
+      "slot": "oratio-perceptio-corporis",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-perceptio-corporis"
+      ],
+      "source_order": 98,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          30,
+          30
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-oratio-perceptio-corporis",
+      "text_sha256": "6c660e886b0059ea708a213431049ba1ecf2a6ba031422f253e72d6a9a061445",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.domine-fili-dei-vivi",
+      "slot": "oratio-domine-fili-dei-vivi",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-domine-fili-dei-vivi"
+      ],
+      "source_order": 99,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          30,
+          30
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-oratio-domine-fili-dei-vivi",
+      "text_sha256": "2ad89eae4954ffb76d726c6a4ea539b22728ffbc04f4d9aef250419b7a637e47",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.corpus-domini",
+      "slot": "corpus-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "corpus-domini"
+      ],
+      "source_order": 100,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          30,
+          30
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-corpus-domini",
+      "text_sha256": "e60fd15954a0f3b37c35533781b68be65547ecec7ec12de254e2a7a6aaed4140",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-corpus-domini-ms-d",
+      "slot": "rubrica-corpus-domini-ms-d",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-corpus-domini-ms-d"
+      ],
+      "source_order": 101,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          30,
+          30
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-rubrica-corpus-domini-ms-d",
+      "text_sha256": "bb71e86cab1b942eab6ae527fb00225a0e045e4f117ed69c2f3e664198cf30f4",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.domine-fili-dei-vivi-adoro-ms-breviarium",
+      "slot": "domine-fili-dei-vivi-adoro-ms-breviarium",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "domine-fili-dei-vivi-adoro-ms-breviarium"
+      ],
+      "source_order": 102,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          31,
+          31
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-domine-fili-dei-vivi-adoro-ms-breviarium",
+      "text_sha256": "f42b2283f3ec72db03403f81ef9966ad500f5616732597c9734c3ce0365ff57a",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-corpus-domini-ms-b",
+      "slot": "rubrica-corpus-domini-ms-b",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-corpus-domini-ms-b"
+      ],
+      "source_order": 103,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          31,
+          31
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-rubrica-corpus-domini-ms-b",
+      "text_sha256": "992b771d250b673e4027ef3cbd84a40d4f0a3a94cf61f646981cc8841c04d77f",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-corpus-domini-ms-c",
+      "slot": "rubrica-corpus-domini-ms-c",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-corpus-domini-ms-c"
+      ],
+      "source_order": 104,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          31,
+          31
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-rubrica-corpus-domini-ms-c",
+      "text_sha256": "a8c7d8e9e20d2f92b33f26c41fa338e61621336ffa1e337e2f2364dcce5d06c2",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.ave-sanctissima-caro-ms-breviarium",
+      "slot": "ave-sanctissima-caro-ms-breviarium",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "ave-sanctissima-caro-ms-breviarium"
+      ],
+      "source_order": 105,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          31,
+          31
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-ave-sanctissima-caro-ms-breviarium",
+      "text_sha256": "fb895730639e0640683ba47e42c8d3dc8915dffd5ee0041a9c3fc30134612fba",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.ave-caelestis-potus-ms-breviarium",
+      "slot": "ave-caelestis-potus-ms-breviarium",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "ave-caelestis-potus-ms-breviarium"
+      ],
+      "source_order": 106,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          31,
+          31
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-ave-caelestis-potus-ms-breviarium",
+      "text_sha256": "c3f3494ca94a4fe70b40d0836be3a1a2a91d126945e980ecb9bd1f552f284bd3",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.sanguis-domini",
+      "slot": "sanguis-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "sanguis-domini"
+      ],
+      "source_order": 107,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          32,
+          32
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-sanguis-domini",
+      "text_sha256": "8ce8553a5eaccdeddcba04515e8be6da87fe8d85c0a7cd6bfe9f9f66f30d6320",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.corpus-et-sanguis",
+      "slot": "corpus-et-sanguis",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "corpus-et-sanguis"
+      ],
+      "source_order": 108,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          32,
+          32
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-corpus-et-sanguis",
+      "text_sha256": "1cf070fc3f97c4ee404b224871590537152d1ad70cc36950e898151c17d5b7e9",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-ablutio-ms-d",
+      "slot": "rubrica-ablutio-ms-d",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-ablutio-ms-d"
+      ],
+      "source_order": 109,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          32,
+          32
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-rubrica-ablutio-ms-d",
+      "text_sha256": "3eca1b0ebaa4af9af881e3ff34c5c7c010da89872b111b5b1a35e5a21f53c04e",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.quod-ore-sumpsimus",
+      "slot": "quod-ore-sumpsimus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "quod-ore-sumpsimus"
+      ],
+      "source_order": 110,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          32,
+          32
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-quod-ore-sumpsimus",
+      "text_sha256": "ef2d33666a317f8f61170d1e3d555ed041dcd861941e2df118d6a5e9627b2627",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.haec-nos-communio",
+      "slot": "haec-nos-communio",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "haec-nos-communio"
+      ],
+      "source_order": 111,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          32,
+          32
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-haec-nos-communio",
+      "text_sha256": "7118601025c2e4a2bdadc9518b5c0039a4245ceca1c2a7a4e4d000ec03ac0a09",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.gratias-tibi-ago-ms-d",
+      "slot": "gratias-tibi-ago-ms-d",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "gratias-tibi-ago-ms-d"
+      ],
+      "source_order": 112,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          32,
+          32
+        ],
+        [
+          34,
+          34
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-gratias-tibi-ago-ms-d",
+      "text_sha256": "64b4ce62af10514e3eba5e2b4664de61f34a75f4fa02ff57e6f956af949d77d9",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-corpus-et-sanguis-ms-b",
+      "slot": "rubrica-corpus-et-sanguis-ms-b",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-corpus-et-sanguis-ms-b"
+      ],
+      "source_order": 113,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          33,
+          33
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-rubrica-corpus-et-sanguis-ms-b",
+      "text_sha256": "5fa387342af164201fe74f960a0c1a42ae7ea89d3a774a2cbdf6aaae0675e75a",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-ablutio-ms-breviarium",
+      "slot": "rubrica-ablutio-ms-breviarium",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-ablutio-ms-breviarium"
+      ],
+      "source_order": 114,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          33,
+          33
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-rubrica-ablutio-ms-breviarium",
+      "text_sha256": "2e24508140178bbe94fdc91a9fc5a53678ac0975322a249a1df717c308a237c1",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.tres-sunt-ms-c",
+      "slot": "tres-sunt-ms-c",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "tres-sunt-ms-c"
+      ],
+      "source_order": 115,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          33,
+          33
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-tres-sunt-ms-c",
+      "text_sha256": "895e49a7201394404713b8eb61c85301ab5cb3814266d467e8d16acb3faea6d2",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-post-communionem-ms-d",
+      "slot": "rubrica-post-communionem-ms-d",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-post-communionem-ms-d"
+      ],
+      "source_order": 116,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          34,
+          34
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-communio-rubrica-post-communionem-ms-d",
+      "text_sha256": "38824b798a9eaf61c9ea2d95e45c237b2a94c90c3ba025d80b2165b1f7beb89e",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.conclusio.placeat-tibi",
+      "slot": "oratio-placeat-tibi",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "oratio-placeat-tibi"
+      ],
+      "source_order": 117,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          34,
+          34
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-conclusio-oratio-placeat-tibi",
+      "text_sha256": "0154e8f70f9447b5b91e215c3516c332c708f30fb8080d3dfb9da7d8ac575c64",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.conclusio.rubrica-in-principio-ms-d",
+      "slot": "rubrica-in-principio-ms-d",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "rubrica-in-principio-ms-d"
+      ],
+      "source_order": 118,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          34,
+          34
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-conclusio-rubrica-in-principio-ms-d",
+      "text_sha256": "4716ef02a6cb29376f376d0a56c92600fa3810940e85413a3f79b8aff0b9b83b",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.conclusio.protector-in-te-sperantium-ms-d",
+      "slot": "protector-in-te-sperantium-ms-d",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "protector-in-te-sperantium-ms-d"
+      ],
+      "source_order": 119,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          34,
+          34
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-conclusio-protector-in-te-sperantium-ms-d",
+      "text_sha256": "4c13a3bdafa02d58d8bc28b8df2b90614678d6ef5f423598ad3759c402dccf74",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.conclusio.rubrica-placeat-ms-c",
+      "slot": "rubrica-placeat-ms-c",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "rubrica-placeat-ms-c"
+      ],
+      "source_order": 120,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          35,
+          35
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-conclusio-rubrica-placeat-ms-c",
+      "text_sha256": "4b9bd9da514f801b842c2c663d49b277f3ef873e3ac6380924e3a98c24f70385",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.conclusio.rubrica-placeat-ms-breviarium",
+      "slot": "rubrica-placeat-ms-breviarium",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "rubrica-placeat-ms-breviarium"
+      ],
+      "source_order": 121,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          35,
+          35
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-conclusio-rubrica-placeat-ms-breviarium",
+      "text_sha256": "7619528b94c3f19cf694c1139d3ffd74889b09651c88cf55ce331bbaa0a80f8c",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.titulus-gratiarum-actio",
+      "slot": "titulus-gratiarum-actio",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "titulus-gratiarum-actio"
+      ],
+      "source_order": 122,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          36,
+          36
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-gratiarum-actio-titulus-gratiarum-actio",
+      "text_sha256": "e5759fee7b0c710ec7e2f2696d833bc8e4bf6a9d6c6fdaf29ef64baf3e3868bc",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.psalmi-et-antiphona",
+      "slot": "psalmi-et-antiphona",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "psalmi-et-antiphona"
+      ],
+      "source_order": 123,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          36,
+          36
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-gratiarum-actio-psalmi-et-antiphona",
+      "text_sha256": "d6ea92449973ccb9d168d2ae3dad75378674d22a724005551b2b97a68a54f9c7",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.preces",
+      "slot": "preces",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "preces"
+      ],
+      "source_order": 124,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          36,
+          36
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-gratiarum-actio-preces",
+      "text_sha256": "1be0d23033b428ebcf2710e08534413a1f7c3a149dc1f41cdc21bc6251b71917",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.deus-qui-tribus-pueris",
+      "slot": "deus-qui-tribus-pueris",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "deus-qui-tribus-pueris"
+      ],
+      "source_order": 125,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          36,
+          36
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-gratiarum-actio-deus-qui-tribus-pueris",
+      "text_sha256": "067a48e6dc0c57cea2478b407de342d6c62c5beca727dc6ee2bf389e2cc338dd",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.deus-venerunt-gentes",
+      "slot": "deus-venerunt-gentes",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "deus-venerunt-gentes"
+      ],
+      "source_order": 126,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          36,
+          37
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-gratiarum-actio-deus-venerunt-gentes",
+      "text_sha256": "a3ae87fcf486ec0be327e7d75a7d18365e5f3ba62f3e80cc690526571bdd1e95",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.rubrica-prostratio-ms-d",
+      "slot": "rubrica-prostratio-ms-d",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "rubrica-prostratio-ms-d"
+      ],
+      "source_order": 127,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          36,
+          36
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-gratiarum-actio-rubrica-prostratio-ms-d",
+      "text_sha256": "94a59e79256adfb0c31e7f9692b083cc4dd52dd23a36d45a5e4bbdec508e66b5",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.ad-dominum-cum-tribularer",
+      "slot": "ad-dominum-cum-tribularer",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "ad-dominum-cum-tribularer"
+      ],
+      "source_order": 128,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          37,
+          37
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-gratiarum-actio-ad-dominum-cum-tribularer",
+      "text_sha256": "9e7b0609a78b362e8337f2c6976f69ea0b2f3ba36950ff4515a7b56a56708ae1",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.rubrica-alia-missa-ferialis-ms-d",
+      "slot": "rubrica-alia-missa-ferialis-ms-d",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "rubrica-alia-missa-ferialis-ms-d"
+      ],
+      "source_order": 129,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          37,
+          37
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-gratiarum-actio-rubrica-alia-missa-ferialis-ms-d",
+      "text_sha256": "490475581c06785a87e81c7d294449b6b0fa1e3c4271e6629721837189f99d1e",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.laetatus-sum",
+      "slot": "laetatus-sum",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "laetatus-sum"
+      ],
+      "source_order": 130,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          37,
+          38
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-gratiarum-actio-laetatus-sum",
+      "text_sha256": "e9d333d36eeedb83e05c694e5af110f9b6d7deb39b371931913d2064bda99ec8",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.gratias-tibi-ago-longior",
+      "slot": "gratias-tibi-ago-longior",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "gratias-tibi-ago-longior"
+      ],
+      "source_order": 131,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          38,
+          38
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-gratiarum-actio-gratias-tibi-ago-longior",
+      "text_sha256": "98fbf59cd468b475f3906ee3285b6842c252883d44af3452cdeca1608ea5d237",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.gratias-ago-dulcissime",
+      "slot": "gratias-ago-dulcissime",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "gratias-ago-dulcissime"
+      ],
+      "source_order": 132,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          38,
+          38
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-gratiarum-actio-gratias-ago-dulcissime",
+      "text_sha256": "7829a47d3e84c8e711a14a3873be55fff08397ad904dcefa35664d0344e9ba75",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.conclusio.dimissio-cum-tropis-mss-c-d",
+      "slot": "dimissio-cum-tropis-mss-c-d",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "dimissio-cum-tropis-mss-c-d"
+      ],
+      "source_order": 133,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          39,
+          39
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-conclusio-dimissio-cum-tropis-mss-c-d",
+      "text_sha256": "6d3b18db8b4ef69ac1c55384704b99d170c6b9279100e4aeb42e3b1f596bfa85",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.conclusio.dimissio-mss-c-d",
+      "slot": "dimissio-mss-c-d",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "dimissio-mss-c-d"
+      ],
+      "source_order": 134,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          40,
+          40
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-conclusio-dimissio-mss-c-d",
+      "text_sha256": "e68b64b790b2c4f90eefaae4054e90d91ebd22bc17b7451358a5ead8774c96fe",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    },
+    {
+      "unit_id": "ordo.conclusio.benedicamus-et-requiescant-mss-c-d",
+      "slot": "benedicamus-et-requiescant-mss-c-d",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "benedicamus-et-requiescant-mss-c-d"
+      ],
+      "source_order": 135,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "york-henderson-1874-pages",
+      "witness_pages": [
+        [
+          41,
+          41
+        ]
+      ],
+      "passage_id": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-conclusio-benedicamus-et-requiescant-mss-c-d",
+      "text_sha256": "65d407d77297f4af98da26ec5238b7c2b2e417d496198170eb425cf30b1837cc",
+      "verified_against_artifact_id": "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de",
+      "verified_against_artifact_sha256": "987434dee3134b96847698f7fec81339551ab23832e084ecaed2561e11a89825"
+    }
+  ]
+}

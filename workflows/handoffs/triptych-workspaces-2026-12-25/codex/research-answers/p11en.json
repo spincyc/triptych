@@ -1,0 +1,35 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "Corrected the Bede II.80 lemma to Gen 9:13\u201316 in scope and binding 32. Registration must refresh its digest.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "Rechecked XLI \u00a75, lines 13678\u201313687. The sinner turns to God for mercy and healing, while the Only-Begotten was scourged without sin. Scope, interpretations and binding 38 now distinguish this from Bellarmine on Ps 40, explanation 4. Registration must use that contrast for augustine-psalm-40.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "note": "Credited 14530a lines 29, 31 and 33 with the estimates for the putative Aramaic original of Matthew, Mark and Luke. Distinguished 09674b, 10057a and the 1912 responses.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-004",
+      "note": "Distinguished Ambrose\u2019s command to the plunderer from Zacchaeus\u2019s pledge of fourfold repayment and half his estate to the poor in De Noe 27.102.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-005",
+      "note": "Checked the registered Aherne extract, I, line 28. Added binding 56 and its receipt. Achaia remains uncertain. Registration must add the matching non-commentary disposition.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Updated research/scope.md, interpretations.md, acquisitions.md, source-bindings.toml and review-dependencies.toml. The targeted binding check passed for 58 records. Reused existing bytes only. See .scratch/next/workers/p11en/c1c4ca8efb29e029/research-0001/checks.tsv for exact witness paths, sizes and hashes, .scratch/next/workers/p11en/c1c4ca8efb29e029/research-0001/binding-digests.json for current digests and .scratch/next/workers/p11en/c1c4ca8efb29e029/research-0000/checks.tsv for earlier receipts. Registration must refresh binding_sha256 for 21, 23, 25, 32, all six rows of 38 and 49. Align loci and reasons for Matthew 8, Luke 1 and 19, Clementine Gen 9:8\u201320 and New Testament lines 29, 31 and 33. In augustine-psalm-40 replace the reason with the contrast and call to penitence in RES-002. For augustine-psalm-90 retain the admitted \u00a7\u00a718\u201320, whose \u00a719 distinguishes bodily rescue to confound unbelievers and spiritual deliverance to give an example to the faithful. The coordinator owns the Daniel and 2 Machabees edge update. Add not-commentary rows for 56 (Aherne I, line 28, traditional geography), 57 (Challoner Dan 3, especially 93\u201396), 58 (Challoner 2 Machabees 7, narrative 1\u201341). The latter two supply biblical comparisons only. No inspection of the August HTML or ancient preface. No shared validation or source-dispositions edits by this stage.",
+  "stage": "research",
+  "summary": "Repaired the five findings in the research evidence, including the Luke extract, and checked both rescues in Augustine on Psalm XCI \u00a719. Source-registration owns the corresponding disposition changes."
+}

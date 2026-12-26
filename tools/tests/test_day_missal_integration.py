@@ -12,7 +12,7 @@ from pathlib import Path
 
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, read_json
 
 ROOT = Path(__file__).resolve().parents[2]
 LITURGY = ROOT / "src/web/browser/liturgy"
@@ -27,17 +27,21 @@ def text(path: Path) -> str:
 
 
 class DayMissalIntegrationTests(unittest.TestCase):
-    def test_public_renderer_keeps_recension_boundaries_and_act_stations_visible(self) -> None:
-        source = text(PUBLIC_RENDERER)
+    def test_day_details_keep_recension_boundaries_and_sources_visible(self) -> None:
+        source = text(JS)
         for token in (
-            "function recensionRows(head, mass, structure)",
-            "structure.stands_before",
-            "row.act",
-            "Historical boundary — stands before:",
-            "Act-history station:",
-            "recensionRows(head, mass, structure)",
+            "return runtime.structure && T.recensionContext(",
+            "return [recension && recension.notice, text]",
+            "['Texts taken from', recension && recension.textSource]",
         ):
             self.assertIn(token, source)
+
+    def test_parts_asked_for_in_settings_stand_open_until_the_reader_closes_them(self) -> None:
+        source = text(JS)
+        self.assertIn("has: function (text) { return !closedFolds.has(text); }", source)
+        self.assertIn("(statements += 1), folds,", source)
+        # The undated Order asks nobody first, so its folds begin closed.
+        self.assertIn("node.open = folds.has(group.text);", text(PUBLIC_RENDERER))
 
     def test_read_default_and_bounded_mode_surface(self) -> None:
         html = text(HTML)
@@ -57,7 +61,7 @@ class DayMissalIntegrationTests(unittest.TestCase):
         public = text(PUBLIC_RENDERER)
         self.assertIn("let OrdinaryRenderer = window.TriptychOrdinaryRenderer", candidate)
         self.assertIn("await window.TriptychReaderOptionalRuntime?.forState(normalized.state)", candidate)
-        self.assertIn("const frameEvents = (result.events || []).map", candidate)
+        self.assertIn("const frameEvents = OrdinaryRenderer.nestGroups((result.events || []).map(", candidate)
         self.assertIn("event.kind === 'proper-choice'", candidate)
         self.assertIn("OrdinaryRenderer.renderSemanticFrame(frameEvents", candidate)
         self.assertIn("OrdinaryRenderer.renderElement(raw, ordinary, undefined,", candidate)
@@ -74,9 +78,8 @@ class DayMissalIntegrationTests(unittest.TestCase):
         for token in (
             "validateExplicitVariants", "invalid-explicit-variant",
             "the explicit option is not applicable", "ordinary-lang",
-            "function reasoningApparatus(branch, rubrics, structure, result, ordinary)",
-            "appendProperReasoning(body, branch, rubrics, structure, result)",
-            "appendOrdinaryReasoning(body, result, ordinary)",
+            "function reasoningApparatus(branch, rubrics)",
+            "reasoningApparatus(row.branch, assembled.rubrics)",
             "Boolean(normalized.state.apparatus && normalized.state.apparatus.why)",
             "apparatus.className = 'day-reasoning'", "renderOrdinaryChoice",
             "window.OrdinarySeating.selectionMap", "group.options || []",
@@ -91,19 +94,23 @@ class DayMissalIntegrationTests(unittest.TestCase):
         self.assertNotIn(".sort()[0]", source)
 
     def test_real_edition_structures_remain_distinct_and_source_default_is_explicit(self) -> None:
-        roman = json.loads((browser_data_root(ROOT) / 'structure/ordinary/roman-1962.json').read_text())
-        post = json.loads((browser_data_root(ROOT) / 'structure/ordinary/postconciliar.json').read_text())
+        roman = read_json('structure/ordinary/roman-1962.json', ROOT)
+        post = read_json('structure/ordinary/postconciliar.json', ROOT)
         roman_elements = sum(len(section["elements"]) for section in roman["sections"])
         post_elements = sum(len(section["elements"]) for section in post["sections"])
         # 2026-10-19 (C3): the Holy Spirit Preface's opening and the
         # Communicantes continuation are two more 1962 elements.
-        self.assertEqual((len(roman["sections"]), roman_elements, len(roman["slots"])), (6, 196, 9))
-        self.assertEqual(len(roman["exclusions"]), 12)  # C2 G6, 2026-10-19
+        # 2026-12-23: seven more rows of the 1861 book are excluded, and four
+        # rubrics that only the Missal prints are shown. The sprinkling and the
+        # prayers after Low Mass are two more sections; with the Communion of
+        # the faithful they add 29 elements.
+        self.assertEqual((len(roman["sections"]), roman_elements, len(roman["slots"])), (8, 232, 13))
+        self.assertEqual(len(roman["exclusions"]), 19)
         self.assertEqual(
             {row["state"] for row in roman["exclusions"]},
             {"not-in-target-recension"},
         )
-        self.assertEqual((len(post["sections"]), post_elements, len(post["slots"])), (7, 61, 12))  # C2 G5/G7, 2026-10-19
+        self.assertEqual((len(post["sections"]), post_elements, len(post["slots"])), (7, 90, 12))
         self.assertEqual(roman.get("variants", []), [])
         groups = {row["group"]: row for row in post["variants"]}
         self.assertEqual(set(groups), {"penitential-act", "creed", "eucharistic-prayer"})
@@ -122,7 +129,6 @@ class DayMissalIntegrationTests(unittest.TestCase):
         for token in (
             "captureModeLocation", "nearestProperLocation", "restorePendingNavigation",
             "modeStartedAt", "derivations", "if (!row || serial !== runtime.serial) return",
-            "if (!rendered.length || serial !== runtime.serial) return",
             "renderContext", "sourceHooks", "data-semantic-location",
             "ordinary-option", "pendingNavigation", "committedRender",
             "(optionGroup || optionTarget).scrollIntoView({ block: 'start', behavior: 'auto' })",
@@ -150,11 +156,10 @@ class DayMissalIntegrationTests(unittest.TestCase):
         self.assertIn("mode ? modeLabel(mode) : 'Unavailable'", source)
         self.assertIn("outcomeClass: 'unrenderable'", source)
         self.assertIn("outcomeClass: hasUnresolved ? 'unresolved' : 'ready'", source)
-        self.assertIn("function commitResultDocuments(rows, assembled, state, showWhy)", source)
-        self.assertIn("function failedBranchDocument(branch, prefix, error)", source)
-        self.assertIn("if (branchFailures === rendered.length)", source)
-        self.assertIn("throw branchErrors[0]", source)
-        self.assertIn("invalid: 'explicit state rejected'", source)
+        # One Mass is on the page at a time; a day of several offers a choice.
+        self.assertIn("function commitResultDocument(row, assembled, state, showWhy)", source)
+        self.assertIn("function commitUnresolvedChoice(result, branch, assembled, state)", source)
+        self.assertIn("invalid: 'this link cannot be opened'", source)
         self.assertNotIn("Read candidate limitation", source)
 
     def test_accessible_continuous_and_print_presentation_is_bounded(self) -> None:

@@ -196,6 +196,12 @@ try {
     throw new Error('Native Tab could not reach ' + selector);
   }
 
+  // Text size is one row of Settings, which opens from Mode on a small screen.
+  async function openSettings() {
+    await evaluate(cdp, `document.querySelector('[data-reader-action="mode"]').click()`);
+    await evaluate(cdp, `document.querySelector('#mode-surface [data-reader-settings-open]').click()`);
+  }
+
   async function openWithKeyboard(name) {
     await tabTo('[data-reader-action=' + JSON.stringify(name) + ']');
     await nativeKey('Enter'); await settled();
@@ -283,9 +289,9 @@ try {
       units[Math.floor(units.length/2)].scrollIntoView({block:'start',behavior:'instant'});
     })()`);
     const before = await evaluate(cdp, currentLocation);
-    await evaluate(cdp, `document.getElementById('mode-surface').addEventListener(
+    await evaluate(cdp, `document.getElementById('settings-surface').addEventListener(
       'beforetoggle', event => event.stopImmediatePropagation(), true)`);
-    await evaluate(cdp, `document.querySelector('[data-reader-action="mode"]').click()`);
+    await openSettings();
     await change(175);
     for (const type of ['keyDown', 'keyUp']) {
       await cdp.send('Input.dispatchKeyEvent', {type, key:'ArrowDown', code:'ArrowDown',
@@ -302,7 +308,7 @@ try {
     const ax = await cdp.send('Accessibility.getFullAXTree');
     assert.ok(ax.nodes.some((node) => node.role?.value === 'combobox' &&
       node.name?.value === 'Text size' && node.value?.value === '200%'));
-    await evaluate(cdp, `document.querySelector('#mode-surface [data-reader-close]').click()`);
+    await evaluate(cdp, `document.querySelector('#settings-surface [data-settings-close]').click()`);
     await settled();
     assert.equal(await evaluate(cdp, currentLocation), before, 'same semantic unit after enlargement and modal close');
     assert.equal(await evaluate(cdp, `document.activeElement.dataset.readerAction`), 'mode');
@@ -311,8 +317,8 @@ try {
       .scrollIntoView({block:'start',behavior:'instant'})`);
     const reopenedPlace = await evaluate(cdp, currentLocation);
     assert.notEqual(reopenedPlace, before, 'the next visit starts from a different unit');
-    await evaluate(cdp, `document.querySelector('[data-reader-action="mode"]').click()`);
-    await evaluate(cdp, `document.querySelector('#mode-surface [data-reader-close]').click()`);
+    await openSettings();
+    await evaluate(cdp, `document.querySelector('#settings-surface [data-settings-close]').click()`);
     await settled();
     assert.equal(await evaluate(cdp, currentLocation), reopenedPlace,
       'reopening without a size change keeps the new place when beforetoggle is unavailable');
@@ -326,11 +332,11 @@ try {
     for (const [width,height,scale] of [[320,852,1], [320,225,4]]) {
       await viewport(width,height,scale);
       assert.equal(await evaluate(cdp, `document.documentElement.scrollWidth <= innerWidth + 1`), true);
-      await evaluate(cdp, `document.querySelector('[data-reader-action="mode"]').click()`);
+      await openSettings();
       await evaluate(cdp, `document.getElementById('reader-text-size').focus()`);
       await settled();
       const overflow = await evaluate(cdp, `(() => {
-        const surface=document.getElementById('mode-surface');
+        const surface=document.getElementById('settings-surface');
         const select=document.getElementById('reader-text-size');
         const box=select.getBoundingClientRect(), panel=surface.getBoundingClientRect();
         const header=surface.querySelector('.surface-head').getBoundingClientRect();
@@ -346,7 +352,7 @@ try {
       assert.deepEqual(overflow, {horizontal:true,control:true,focus:true,height:overflow.height,
         visible:true,unobscured:true}, entrance + ' ' + width + 'x' + height);
       assert.ok(overflow.height >= 44);
-      await evaluate(cdp, `document.querySelector('#mode-surface [data-reader-close]').click()`);
+      await evaluate(cdp, `document.querySelector('#settings-surface [data-settings-close]').click()`);
     }
     await viewport(393,852);
     await navigate(entrance);
@@ -376,8 +382,10 @@ try {
     const before = await evaluate(cdp, currentLocation);
     const url = await evaluate(cdp, 'location.href');
     await openWithKeyboard('mode');
+    await tabTo('#mode-surface [data-reader-settings-open]');
+    await nativeKey('Enter'); await settled();
     await tabTo('#reader-text-size');
-    for (const [key,value] of [['End','200'],['Home','100']]) {
+    for (const [key,value] of [['End','200'],['Home','85']]) {
       await nativeKey(key); await settled();
       const geometry = await evaluate(cdp, controlGeometry);
       const location = await evaluate(cdp, currentLocation);
@@ -398,7 +406,7 @@ try {
     }
     const beforeCloseY = await evaluate(cdp, 'scrollY');
     await nativeKey('Escape'); await settled();
-    assert.equal(await evaluate(cdp, `document.getElementById('mode-surface').open`), false);
+    assert.equal(await evaluate(cdp, `document.getElementById('settings-surface').open`), false);
     assert.equal(await evaluate(cdp, `document.activeElement.dataset.readerAction`), 'mode');
     assert.equal(await evaluate(cdp, currentLocation), before);
     assert.equal(await evaluate(cdp, 'location.href'), url);
@@ -415,7 +423,7 @@ try {
     `Object.defineProperty(window,'localStorage',{get(){throw new Error('storage unavailable')}});`});
   await navigate('propers');
   assert.equal(await evaluate(cdp, `document.getElementById('reader-text-size').value`), '100');
-  await evaluate(cdp, `document.querySelector('[data-reader-action="mode"]').click()`);
+  await openSettings();
   const before = await evaluate(cdp, 'location.href');
   await change(150);
   assert.equal(await evaluate(cdp, `getComputedStyle(document.documentElement).fontSize`), '24px');

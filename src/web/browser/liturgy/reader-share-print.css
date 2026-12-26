@@ -26,10 +26,12 @@
   font: 600 0.82rem/1.2 var(--instrument-sans);
   cursor: pointer;
 }
-.reader-instrument .reader-share-print-controls button:hover {
-  border-color: var(--instrument-accent);
-  background: var(--instrument-accent-soft);
-  color: var(--instrument-accent);
+@media (hover: hover) {
+  .reader-instrument .reader-share-print-controls button:hover {
+    border-color: var(--instrument-accent);
+    background: var(--instrument-accent-soft);
+    color: var(--instrument-accent);
+  }
 }
 @media (pointer: coarse) {
   .reader-instrument .reader-share-print-controls button { min-height: 44px; }
@@ -64,14 +66,6 @@
     margin-bottom: 0.06in;
     font-size: 11pt;
   }
-  .reader-instrument[data-reader-mode="study"] .reader-document .study-facts {
-    row-gap: 0;
-  }
-  .reader-instrument[data-reader-mode="study"] .reader-document .study-facts dt,
-  .reader-instrument[data-reader-mode="study"] .reader-document .study-facts dd {
-    padding-block: 0;
-    line-height: 1.25;
-  }
   .reader-instrument[data-reader-mode="compare"] .reader-document .compare-pair,
   .reader-instrument[data-reader-mode="compare"] .reader-document .compare-calendar-pair {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -104,7 +98,7 @@
   }
   .reader-instrument[data-reader-mode="missal"] .reader-document .ordinary-frame > .ordinary-print-tie > .ordinary-element {
     display: block;
-    max-width: 47.75rem;
+    max-width: none;
     margin: 0 0 1.15rem;
     padding: 0;
     border: 0;
@@ -136,7 +130,7 @@
   gap: 1rem;
 }
 .reader-instrument .text-side { min-width: 0; }
-.reader-instrument .scripture-single { max-width: 39.75rem; }
+.reader-instrument .scripture-single { max-width: var(--instrument-measure); }
 .reader-instrument .text-side-label,
 .reader-instrument .reader-text-display-context {
   margin: 0 0 0.6rem;
@@ -144,31 +138,13 @@
   font: 600 0.82rem/1.45 var(--instrument-sans);
 }
 .reader-instrument .reader-text-display-context {
-  width: min(calc(100% - 2.5rem), 39.75rem);
+  width: min(calc(100% - 2.5rem), var(--instrument-measure));
   margin: 0 auto 0.6rem;
 }
 .reader-instrument .reader-coverage .reader-text-display-context {
   width: auto;
   margin: 0.45rem 0 0;
   font-size: 0.78rem;
-}
-.reader-instrument .reader-text-display-control {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  min-height: 2.25rem;
-  font: 500 0.84rem/1.4 var(--instrument-sans);
-  cursor: pointer;
-}
-.reader-instrument .reader-text-display-control input {
-  flex: none;
-  width: 1rem;
-  height: 1rem;
-  margin: 0;
-  accent-color: var(--instrument-accent);
-}
-@media (pointer: coarse) {
-  .reader-instrument .reader-text-display-control { min-height: 44px; }
 }
 .reader-instrument .text-side-body { margin: 0; padding: 0; border: 0; }
 .reader-instrument .reader-document .text-side .composed:has(> .speaker-tag.is-opening-cue) {
@@ -190,49 +166,44 @@
 .reader-instrument .text-side .unit-claim {
   margin-top: 0.35rem;
 }
-/* Mode Display options section (compact 1-click access inside Mode) */
-.reader-instrument .mode-display-options {
+/* A long reading whose two columns begin lines together (renderScriptureCitation):
+   part 3 of one side stands beside part 3 of the other, or right above it. */
+.reader-instrument[data-reader-mode] .reader-document .text-pair.in-step { row-gap: 0; }
+.reader-instrument .text-pair.in-step { --stacked: 1; }
+.reader-instrument .in-step :is(.text-side, .text-side-body, .citation) { display: contents; }
+.reader-instrument .in-step > .text-side { --second: 0; }
+.reader-instrument .in-step > .text-side + .text-side { --second: 1; }
+.reader-instrument .in-step .text-side-label { --step: 1; }
+.reader-instrument .in-step .scripture-edition { --step: 2; }
+.reader-instrument .in-step :is(.text-side-label, .citation > *) {
+  grid-column: calc(1 + var(--second) * (1 - var(--stacked)));
+  grid-row: calc(var(--step) * (1 + var(--stacked)) + var(--second) * var(--stacked));
+}
+/* One above the other, the two share one chapter number. */
+.reader-instrument .in-step > .text-side + .text-side .chapter-mark {
+  grid-row: calc(var(--step) * (1 + var(--stacked)));
+  opacity: calc(1 - var(--stacked));
+}
+/* A narrow page hangs the cue of a whole prayer where it hangs the cue of a
+   turn, so both languages keep one left edge. */
+@media screen and (max-width: 52rem) {
+  .reader-instrument .reader-document .text-side .composed:has(> .speaker-tag.is-opening-cue) { padding-inline-start: 2.2rem; }
+  .reader-instrument .reader-document .text-side .composed > .speaker-tag.is-opening-cue { position: absolute; width: 1.75rem; margin: 0.3rem 0 0; }
+  .reader-instrument .reader-document .text-side .ordinary-turn { column-gap: 0.45rem; }
+}
+/* One under the other, the two languages part by ink: the source is black. */
+@media screen and (max-width: 47.999rem) {
+  .reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]) .reader-document .text-side + .text-side :is(.composed, .passage) { color: var(--instrument-soft); }
+}
+/* Share and Print inside Mode */
+.reader-instrument .mode-quick-section {
+  padding-block: 0.85rem;
   border-top: 1px solid var(--instrument-line);
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 0.15rem;
-  padding-block: 0.85rem 0.95rem;
-}
-.reader-instrument .mode-display-options h3,
-.reader-instrument .mode-quick-actions,
-.reader-instrument .mode-quick-status {
-  grid-column: 1 / -1;
-}
-.reader-instrument .mode-display-options h3 {
-  margin: 0 0 0.3rem;
-  color: var(--instrument-faint);
-  font: 600 0.7rem/1.3 var(--instrument-sans);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-.reader-instrument .mode-display-toggle {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  min-height: 2.15rem;
-  color: var(--instrument-ink);
-  font: 500 0.84rem/1.35 var(--instrument-sans);
-  cursor: pointer;
-}
-.reader-instrument .mode-display-toggle input {
-  flex: none;
-  width: 1rem;
-  height: 1rem;
-  margin: 0;
-  accent-color: var(--instrument-accent);
 }
 .reader-instrument .mode-quick-actions {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.5rem;
-  margin-top: 0.55rem;
-  padding-top: 0.65rem;
-  border-top: 1px solid color-mix(in srgb, var(--instrument-line) 70%, transparent);
 }
 .reader-instrument .mode-quick-actions button {
   min-height: 2.25rem;
@@ -244,10 +215,12 @@
   font: 600 0.82rem/1.2 var(--instrument-sans);
   cursor: pointer;
 }
-.reader-instrument .mode-quick-actions button:hover {
-  border-color: var(--instrument-accent);
-  background: var(--instrument-accent-soft);
-  color: var(--instrument-accent);
+@media (hover: hover) {
+  .reader-instrument .mode-quick-actions button:hover {
+    border-color: var(--instrument-accent);
+    background: var(--instrument-accent-soft);
+    color: var(--instrument-accent);
+  }
 }
 .reader-instrument .mode-quick-status {
   margin: 0.35rem 0 0;
@@ -255,27 +228,36 @@
   font: 0.76rem/1.4 var(--instrument-sans);
 }
 .reader-instrument .mode-quick-status:empty { display: none; }
-@media (max-width: 30rem) {
-  .reader-instrument .mode-display-options { grid-template-columns: minmax(0, 1fr); }
-}
 @media (pointer: coarse) {
-  .reader-instrument .mode-display-toggle,
   .reader-instrument .mode-quick-actions button { min-height: 44px; }
 }
-@media (min-width: 72rem) {
+@media (min-width: 52.001rem) {
   .reader-instrument:not([data-reader-mode="compare"]):has(.text-pair) .reader-identity,
   .reader-instrument:not([data-reader-mode="compare"]) .reader-document:has(.text-pair) {
     width: min(calc(100% - 2.5rem), 70rem);
     max-width: 70rem;
     margin-inline: auto;
   }
-  .reader-instrument .reader-document:has(.text-pair) .proper:not(:has(.text-pair)),
-  .reader-instrument .reader-document:has(.scripture-pair) .proper:not(:has(.text-pair)),
+}
+/* From a tablet held upright, two columns have room for a line of prayer each. */
+@media (min-width: 48rem) {
+  /* Among facing columns a text in one language stands in the middle of the
+     page, under the same full rule as the rest, and not beside an empty column. */
+  .reader-instrument .reader-document:has(.text-pair) .proper:not(:has(.text-pair)) { max-width: none; margin-left: 0; }
+  .reader-instrument .reader-document:has(.text-pair) .proper:not(:has(.text-pair)) > :not(.proper-name),
+  .reader-instrument .reader-document .proper:has(> .text-pair) > .cited-passages {
+    width: min(100%, var(--instrument-measure));
+    margin-inline: auto;
+  }
+  /* A direction keeps the edge of what it belongs to: the text in the middle,
+     or the columns when it stands for a part that has no text of its own. */
+  .reader-instrument .reader-document:has(.text-pair) .proper:not(:has(.text-pair)) > .rite-direction { max-width: var(--instrument-measure); }
+  .reader-instrument .reader-document:has(.text-pair) .proper.ordinary-element:not(:has(.text-pair)) > .rite-direction { margin-inline: 0; }
   .reader-instrument .reader-document:has(.text-pair) .proper > .composed,
   .reader-instrument .reader-document:has(.scripture-pair) .proper > .composed,
   .reader-instrument .reader-document:has(.text-pair) .proper > .composed-note,
   .reader-instrument .reader-document:has(.scripture-pair) .proper > .composed-note {
-    max-width: 39.75rem;
+    max-width: var(--instrument-measure);
     margin-left: 0;
   }
   .reader-instrument .reader-document:has(.text-pair) .proper:not(:has(.text-pair)) > .proper-name {
@@ -288,21 +270,21 @@
     max-width: none;
     margin-inline: 0;
   }
-  .reader-instrument .reader-document .ordinary-frame > .ordinary-element:has(> .text-pair) {
+  /* A rubric has no speaker for a gutter: it stands on the columns' own edge. */
+  .reader-instrument .reader-document .ordinary-frame > .ordinary-element:has(> .text-pair),
+  .reader-instrument .reader-document:has(.text-pair) .ordinary-frame > .ordinary-element.is-rubric {
     max-width: none;
     grid-template-columns: minmax(0, 1fr);
   }
-  .reader-instrument .reader-document .ordinary-element:has(> .text-pair) > * { grid-column: 1; }
-  .reader-instrument .reader-document .proper:has(> .text-pair) > .citation { max-width: 39.75rem; }
+  .reader-instrument .reader-document .ordinary-element:has(> .text-pair) > *,
+  .reader-instrument .reader-document:has(.text-pair) .ordinary-frame > .ordinary-element.is-rubric > * { grid-column: 1; }
+  .reader-instrument .reader-document .proper:has(> .text-pair) > .citation { max-width: var(--instrument-measure); }
   .reader-instrument .text-pair {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: 2.25rem;
+    column-gap: clamp(1.75rem, 4vw, 3rem);
     align-items: start;
   }
-  .reader-instrument .text-pair > .text-side + .text-side {
-    padding-left: 1.25rem;
-    border-left: 1px solid color-mix(in srgb, var(--instrument-line) 65%, transparent);
-  }
+  .reader-instrument:not([data-reader-mode="compare"]) .text-pair.in-step { --stacked: 0; }
   .reader-instrument[data-reader-mode="compare"] .text-pair { grid-template-columns: minmax(0, 1fr); }
   .reader-instrument[data-reader-mode="compare"] .text-pair > .text-side + .text-side {
     padding-left: 0;
@@ -325,13 +307,23 @@
   .reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]) .text-pair > .text-side + .text-side {
     margin-top: 0;
   }
+  .reader-instrument[data-reader-mode] .reader-document .text-pair.in-step { --stacked: 0; }
+  /* A prayer and a turn hang their cues in one column, on the text's baseline. */
+  .reader-instrument .reader-document .text-side .composed:has(> .speaker-tag.is-opening-cue) { padding-inline-start: 0.36in; }
+  .reader-instrument .reader-document .text-side .composed > .speaker-tag.is-opening-cue {
+    display: inline-block;
+    position: static;
+    width: 0.28in;
+    margin: 0 0.08in 0 -0.36in;
+  }
+  .reader-instrument .reader-document .text-side .ordinary-turn { grid-template-columns: 0.28in minmax(0, 1fr); column-gap: 0.08in; }
   .reader-instrument .text-side { break-inside: auto; }
   .reader-instrument .text-side.print-keep-short-body { break-inside: avoid-page; }
   .reader-instrument .compare-side:has(.text-pair) { break-inside: auto; }
   .reader-instrument .text-side-label { break-after: avoid-page; font-size: 9pt; }
   .reader-instrument .text-side + .text-side { margin-top: 0.12in; }
   .reader-instrument .reader-text-display-context { width: auto; margin: 0 0 0.1in; font-size: 9pt; }
-  .mode-display-options { display: none !important; }
+  .mode-quick-section { display: none !important; }
 }
 
 /* Long paired readings may continue across pages with their source credit
@@ -345,15 +337,6 @@
   }
 }
 
-@media print {
-  .reader-document .execution-source-apparatus { display: block; break-inside: avoid; }
-  .reader-document .execution-source-apparatus details > :not(summary) { display: block; }
-}
-
-@media print {
-  .reader-document .name-execution-apparatus { display: block; break-inside: avoid; }
-}
-
 .reader-instrument .source-local-actor-controls { margin: 0 0 0.75rem; }
 .reader-instrument .source-local-actor-controls button {
   min-height: 2.25rem;
@@ -365,10 +348,12 @@
   font: 500 0.8rem/1.35 var(--instrument-sans);
   cursor: pointer;
 }
-.reader-instrument .source-local-actor-controls button:hover {
-  border-color: var(--instrument-accent);
-  background: var(--instrument-accent-soft);
-  color: var(--instrument-accent);
+@media (hover: hover) {
+  .reader-instrument .source-local-actor-controls button:hover {
+    border-color: var(--instrument-accent);
+    background: var(--instrument-accent-soft);
+    color: var(--instrument-accent);
+  }
 }
 @media (pointer: coarse) {
   .reader-instrument .source-local-actor-controls button { min-height: 44px; }

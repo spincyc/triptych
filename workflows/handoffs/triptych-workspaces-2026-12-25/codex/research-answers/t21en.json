@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-PS90-RESCUES",
+      "note": "Research now identifies Daniel 3:93\u201396 and 2 Machabees 7:1\u201341 from the episodes in NPNF I.8, lines 46104\u201346108. In the Douay\u2013Rheims text, Daniel 3:29\u201330 falls within Azarias\u2019s prayer. The coordinator owns the pending canonical additions to the existing psalm-90.18-20 fragment and the renewed seal.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "Changed research/scope.md, research/interpretations.md and research/source-bindings.toml. Rechecked the two registered texts and their lengths and SHA-256 digests. The receipts and copies are in .scratch/next/workers/t21en/4b9bee7e2da3517f/research-0002/receipts.json and receipts/ alongside it. Earlier evidence remains in .scratch/next/workers/t21en/4b9bee7e2da3517f/research-0001/receipts.json and receipts/. All 32 bindings passed fast.py t21en. Registration must add a not-commentary disposition for binding 32, digest bafcbd508add40e83b3d9cd13772327ec57b7deb84031c396e14bc0cc96a6e8b. Daniel 3:1\u2013100 and 2 Machabees 7:1\u201342 are inspected biblical context only. Retain binding 13 and the single admitted passage. Before resubmission, the coordinator must integrate the additional extents and purposes into src/sources/commentary/fragment-loci/Ps.yaml, preserve previous extents, run shared checks and renew the review seal. The comparison rests on the condensed Oxford translation, without assigning its paragraph numbers to the Latin.",
+  "stage": "research",
+  "summary": "Verified Augustine\u2019s comparison in Psalm XCI \u00a719 against both biblical narratives and distinguished his account of bodily and spiritual deliverance from NPNF notes 4321\u20134322. Added the checked contexts and Vulgate limits to the research and bound the registered Douay\u2013Rheims witness."
+}

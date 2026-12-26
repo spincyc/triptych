@@ -22,11 +22,13 @@ from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _product_data import browser_data_root
+from _gzip_packs import read_json_or_gz
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from _calendars import (  # noqa: E402
+    CHOSEN_KINDS,
     COMPANION_SCHEMAS,
     INDEX_OWNED,
     MASS_INDEX_SCHEMA,
@@ -61,9 +63,11 @@ class DiscoveryTests(unittest.TestCase):
         self.assertTrue(all(path.name == "propers.yaml" for path in indexes))
         self.assertEqual(
             sorted(row["path"].rsplit("/", 2)[-2] for row in companions),
-            ["postconciliar", "roman-1962", "roman-pre-1955"],
+            # Each calendar has its rubrics and its titles, and the pre-1955 one its
+            # Kalendarium record. The names and the hints stand beside all three.
+            ["calendars"] * 3 + ["postconciliar"] * 2 + ["roman-1962"] * 2 + ["roman-pre-1955"] * 3,
         )
-        self.assertTrue(all(row["owner"] == "calendar-rubrics" for row in companions))
+        self.assertEqual({row["owner"] for row in companions}, {"calendar-rubrics", "mass-propers"})
 
     def test_an_unclaimed_schema_is_a_hard_problem(self) -> None:
         import tempfile
@@ -290,7 +294,8 @@ class LayerTests(unittest.TestCase):
         `calendar-rubrics.load_masses`, which is the only other place that
         knows. The postconciliar weekday orations are excluded with them, as
         `load_masses` excludes them: each is the prayer source of a week's
-        weekdays, read by the day that takes it, not a celebration kept.
+        weekdays, read by the day that takes it, not a celebration kept. The
+        Masses a reader chooses (for the dead, votive, occasional) have no day.
         """
         import yaml
 
@@ -299,7 +304,7 @@ class LayerTests(unittest.TestCase):
             keys = {
                 mass["key"]
                 for section, body in (source.get("sections") or {}).items()
-                if str((body or {}).get("kind") or section) not in ("common", "weekday-orations")
+                if str((body or {}).get("kind") or section) not in ("common", "weekday-orations", *CHOSEN_KINDS)
                 for mass in (body or {}).get("masses") or []
                 if isinstance(mass, dict) and mass.get("key")
             }
@@ -403,10 +408,10 @@ class LiturgicalYearUnresolvedScopeTests(unittest.TestCase):
     def setUpClass(cls) -> None:
         if not rubrics.shutil.which("node"):
             raise unittest.SkipTest("node is not installed")
-        year_path = DATA.parent / "calendar" / "postconciliar" / "2026.json"
+        year_path = DATA.parent / "calendar" / "postconciliar" / "2026.json.gz"
         if not year_path.is_file():
             raise unittest.SkipTest(f"no calendar year file at {year_path}")
-        year = json.loads(year_path.read_text(encoding="utf-8"))
+        year = read_json_or_gz(year_path)
         owner = next(
             row
             for row in year["liturgical_years"]
@@ -469,8 +474,8 @@ class LiturgicalYearUnresolvedScopeTests(unittest.TestCase):
 class ActiveCalendarRefusalTests(unittest.TestCase):
     """A live calendar refusal outranks every rubrical occurrence override."""
 
-    # RG 18 now settles the 1962 nominal short year. The separate pre-1955
-    # source hold remains a live control for refusing an invented tie-break.
+    # No calendar now holds a dated refusal, so the fixture states one for a
+    # year of twenty-three Sundays after Pentecost.
     CALENDARS = ("roman-pre-1955",)
     DATE = "2038-11-21"
     EXPECTED = [
@@ -498,14 +503,23 @@ class ActiveCalendarRefusalTests(unittest.TestCase):
                     "why": "this would choose the last Sunday if the refusal did not stop ranking",
                 }
             ]
-            year_path = DATA.parent / "calendar" / calendar / "2038.json"
+            year_path = DATA.parent / "calendar" / calendar / "2038.json.gz"
             if not year_path.is_file():
                 raise unittest.SkipTest(f"no calendar year file at {year_path}")
+            year = read_json_or_gz(year_path)
+            owner, = (row for row in year["liturgical_years"] if row["begins"] <= cls.DATE <= row["ends"])
+            assert owner["unresolved"] == []
+            owner["unresolved"] = [{
+                "what": "the last Sunday after Pentecost", "from": cls.DATE, "to": cls.DATE,
+                "why": "fixture: a year with 23 Sundays after Pentecost",
+            }]
+            row, = (row for row in year["days"][cls.DATE] if row["key"] == "last-sunday-after-pentecost")
+            year["days"][cls.DATE].insert(1, {**row, "key": "pentecost-23"})
             cases.append(
                 {
                     "id": calendar,
                     "date": cls.DATE,
-                    "year": json.loads(year_path.read_text(encoding="utf-8")),
+                    "year": year,
                     "rubrics": built[0],
                 }
             )
@@ -516,7 +530,7 @@ class ActiveCalendarRefusalTests(unittest.TestCase):
                 raise AssertionError(row.get("error"))
             cls.results[row["id"]] = row["result"]
 
-    def test_the_real_p23_refusal_is_scoped_to_its_date(self) -> None:
+    def test_the_refusal_is_scoped_to_its_date(self) -> None:
         for calendar, result in self.results.items():
             with self.subTest(calendar=calendar):
                 refusal, = result["liturgicalYear"]["unresolved"]
@@ -564,7 +578,7 @@ class SourceDrivenFailClosedRegressionTests(unittest.TestCase):
             "litanies-win": "2026-04-25",
         },
         "roman-pre-1955": {
-            "linearization-can-decide": "2021-11-14",
+            "sunday-over-a-double": "2021-11-14",
             "easter-deterministic": "2026-04-05",
         },
     }
@@ -659,7 +673,7 @@ class SourceDrivenFailClosedRegressionTests(unittest.TestCase):
     def test_ordinary_time_oration_gap_does_not_invent_a_collect(self) -> None:
         branch = self.assert_refused("ordinary-time-orations", "oration-owner")
         reason, = branch["unsettled"]
-        self.assertEqual(reason["what"], "the oration owner for an Ordinary Time weekday")
+        self.assertEqual(reason["what"], "The prayers of a weekday in Ordinary Time")
 
     def test_ordinary_time_condition_does_not_fire_when_the_weekday_loses(self) -> None:
         _, branch = self.results["ordinary-time-loses"]
@@ -711,9 +725,15 @@ class SourceDrivenFailClosedRegressionTests(unittest.TestCase):
                 self.assertEqual(branch["orations"][kind][1]["source_key"], "rogation-mass")
                 self.assertEqual(branch["orations"][kind][1]["kind"], "privileged commemoration")
 
-    def test_pre1955_linearization_refuses_only_the_material_range(self) -> None:
-        uncertain = self.assert_refused("linearization-can-decide", "occurrence")
-        self.assertIn("1962 class III", uncertain["unsettled"][0]["what"])
+    def test_pre1955_ordinary_sunday_is_settled_over_a_double(self) -> None:
+        # Divino afflatu, Titulus III.2: only doubles of the first and second
+        # class, feasts of the Lord and their octave days displace the Sunday.
+        _, sunday = self.results["sunday-over-a-double"]
+        self.assertTrue(sunday["settled"])
+        self.assertEqual(sunday["winner"]["id"], "resumed-epiphany-6")
+        self.assertEqual(sunday["unsettled"], [])
+        self.assertEqual({row["id"]: row["disposition"] for row in sunday["losers"]},
+                         {"s-iosaphat-episcopi-martyris": "commemorated"})
         _, deterministic = self.results["easter-deterministic"]
         self.assertTrue(deterministic["settled"])
         self.assertEqual(deterministic["winner"]["id"], "easter-sunday")
@@ -950,10 +970,10 @@ class OptionalDayChoiceTests(unittest.TestCase):
             if identifier == "single":
                 year = fresh_2026
             else:
-                year_path = DATA.parent / "calendar" / "postconciliar" / f"{date[:4]}.json"
+                year_path = DATA.parent / "calendar" / "postconciliar" / f"{date[:4]}.json.gz"
                 if not year_path.is_file():
                     raise unittest.SkipTest(f"no calendar year file at {year_path}")
-                year = json.loads(year_path.read_text(encoding="utf-8"))
+                year = read_json_or_gz(year_path)
             cases.append(
                 {
                     "id": identifier,

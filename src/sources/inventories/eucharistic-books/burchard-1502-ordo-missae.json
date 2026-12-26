@@ -1,0 +1,3237 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "burchard-1502-ordo-missae",
+  "title": "John Burchard’s Order of Mass (Rome 1502), read in the edition of J. Wickham Legg (London 1904): what the priest says and does at Mass",
+  "scope": "The Order of Mass with the Canon in John Burchard’s \"Ordo Missae\" printed at Rome by Johann Besicken, 29 August 1502, as J. Wickham Legg printed it in 1904: pp. 126-174 of the edition of 1904, from the words on what this order is and who keeps it, p. 126 to the Mass said for a sick person, p. 174. It has 132 units, with prayers and directions on separate lines. The Canon is part of this book, between the Preface and the introduction to the Lord’s Prayer. The book of 1502 was not seen. The text is that of Legg’s reprint, where italic type stands for the red letters. The readings of the Venice Missal of 1501, which Legg gives in his notes, are not part of this text. Neither the front matter of the book nor the text of the other printings is claimed.",
+  "transcribed_by": "AI source transcriber",
+  "stage_ids": [
+    "roman-stages-1502"
+  ],
+  "catalogue_witness_ids": [
+    "western:burchard-ordo-1502"
+  ],
+  "components": [
+    "ordinary",
+    "anaphoras",
+    "rubrics"
+  ],
+  "languages": [
+    "la"
+  ],
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "The front matter: title, letters, the pope’s privilege and the table of side headings, pp. 121-125",
+    "The printer’s note, p. 174",
+    "The editor’s notes with the readings of the Venice Missal of 1501",
+    "All other tracts of the volume",
+    "Page numbers, folio numbers and note signs"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "Printed at Rome, 29 August 1502; read here in the edition of 1904",
+    "start_year": 1502,
+    "end_year": 1502,
+    "evidence": [
+      {
+        "source_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-printers-note",
+        "locus": "P. 174, printer’s note: Impressum Rome per Iohannem de Besicken ... M. ccccc. ii. die. xxix. mensis Augusti."
+      },
+      {
+        "source_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-basis-of-the-edition",
+        "locus": "P. xxvi: \"The work now reprinted follows the text of the edition of 1502\", British Museum C. 52. d. 14; the italics of the reprint show the red letters."
+      }
+    ]
+  },
+  "extent_path": "src/sources/inventories/eucharistic-books/support/burchard-1502-ordo-missae-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/burchard-1502-ordo-missae-review.json",
+  "witnesses": [
+    {
+      "id": "burchard-legg-1904-pages",
+      "edition_id": "edition.johannes-burchard.ordo-missae.1904-london-legg",
+      "artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "scope_pages": [
+        [
+          4,
+          52
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile",
+          "locus": "Page file pp. 4-52: every registered unit is read from its first to its last word on these pages"
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "ordo.ante-missam.rubrica-ordo-servandus",
+      "slot": "rubrica-ordo-servandus",
+      "native_path": [
+        "ordo-missae",
+        "ante-missam",
+        "rubrica-ordo-servandus"
+      ],
+      "source_order": 1,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-ante-missam-rubrica-ordo-servandus",
+      "text_sha256": "572b0765f7c1f684731577036281d4f6d69abe1b8d754d50f5857e7991a83d29",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.ante-missam.rubrica-hora-et-locus",
+      "slot": "rubrica-hora-et-locus",
+      "native_path": [
+        "ordo-missae",
+        "ante-missam",
+        "rubrica-hora-et-locus"
+      ],
+      "source_order": 2,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-ante-missam-rubrica-hora-et-locus",
+      "text_sha256": "eb5c1af793960dd7bfb0abe594cb156b0e2e8a4e91f02d05f9ba19a8322ff883",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.ante-missam.rubrica-horae-canonicae",
+      "slot": "rubrica-horae-canonicae",
+      "native_path": [
+        "ordo-missae",
+        "ante-missam",
+        "rubrica-horae-canonicae"
+      ],
+      "source_order": 3,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-ante-missam-rubrica-horae-canonicae",
+      "text_sha256": "2b468c22966e2c37065479767a61328e43cda79ed3acd8f49a8b86a2220d8f75",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.ante-missam.summe-sacerdos",
+      "slot": "summe-sacerdos",
+      "native_path": [
+        "ordo-missae",
+        "ante-missam",
+        "summe-sacerdos"
+      ],
+      "source_order": 4,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          5,
+          7
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-ante-missam-summe-sacerdos",
+      "text_sha256": "913a005f8e3b852757b28d1e1633c8819473ed0faa0506876a69e2a6e9870622",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.ante-missam.rubrica-induitur",
+      "slot": "rubrica-induitur",
+      "native_path": [
+        "ordo-missae",
+        "ante-missam",
+        "rubrica-induitur"
+      ],
+      "source_order": 5,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-ante-missam-rubrica-induitur",
+      "text_sha256": "2d84dd5352fe62c0e5eee8e39adb55e40f4d261623db999a2dea067e2035927e",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.ante-missam.introibo-in-domum-tuam",
+      "slot": "introibo-in-domum-tuam",
+      "native_path": [
+        "ordo-missae",
+        "ante-missam",
+        "introibo-in-domum-tuam"
+      ],
+      "source_order": 6,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-ante-missam-introibo-in-domum-tuam",
+      "text_sha256": "cda219cc815f290f4eec37427d11c64843ad26f7f7df0e4102769e6cc3ba3a1b",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.ante-missam.rubrica-perlegit-missam",
+      "slot": "rubrica-perlegit-missam",
+      "native_path": [
+        "ordo-missae",
+        "ante-missam",
+        "rubrica-perlegit-missam"
+      ],
+      "source_order": 7,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-ante-missam-rubrica-perlegit-missam",
+      "text_sha256": "7e9249f97d19dabf198a0dbf5d2c2948608599c80c09ad33dcb73d623c213197",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.ante-missam.da-domine-virtutem",
+      "slot": "da-domine-virtutem",
+      "native_path": [
+        "ordo-missae",
+        "ante-missam",
+        "da-domine-virtutem"
+      ],
+      "source_order": 8,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-ante-missam-da-domine-virtutem",
+      "text_sha256": "8220f993fcfb5edbc370fd05b6ac7fd8f4b5517490d6ab234c3f139aaed2ee37",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.ante-missam.ad-amictum",
+      "slot": "ad-amictum",
+      "native_path": [
+        "ordo-missae",
+        "ante-missam",
+        "ad-amictum"
+      ],
+      "source_order": 9,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-ante-missam-ad-amictum",
+      "text_sha256": "3f01d08e631d5f046835e01e1f254e21b42aaa2ca4f02c15886f25347505ba3f",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.ante-missam.ad-albam",
+      "slot": "ad-albam",
+      "native_path": [
+        "ordo-missae",
+        "ante-missam",
+        "ad-albam"
+      ],
+      "source_order": 10,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-ante-missam-ad-albam",
+      "text_sha256": "4e18993582b185cb05280da616420cbcc682021858d80dc88e391046e597272c",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.ante-missam.ad-cingulum",
+      "slot": "ad-cingulum",
+      "native_path": [
+        "ordo-missae",
+        "ante-missam",
+        "ad-cingulum"
+      ],
+      "source_order": 11,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-ante-missam-ad-cingulum",
+      "text_sha256": "00e305501fdfd759da48dfc49f3a3ed4c6c5ccef9440342b793de4a4ceeed273",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.ante-missam.ad-manipulum",
+      "slot": "ad-manipulum",
+      "native_path": [
+        "ordo-missae",
+        "ante-missam",
+        "ad-manipulum"
+      ],
+      "source_order": 12,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-ante-missam-ad-manipulum",
+      "text_sha256": "f2df480d06388dae0ad4c43f50816aba0026532be1c618a469f630c30a39556a",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.ante-missam.ad-stolam",
+      "slot": "ad-stolam",
+      "native_path": [
+        "ordo-missae",
+        "ante-missam",
+        "ad-stolam"
+      ],
+      "source_order": 13,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-ante-missam-ad-stolam",
+      "text_sha256": "1492885cfc0ab7199adfc06ce3bcf94f26b107a566ad1748eb218a26e56cf284",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.ante-missam.ad-casulam",
+      "slot": "ad-casulam",
+      "native_path": [
+        "ordo-missae",
+        "ante-missam",
+        "ad-casulam"
+      ],
+      "source_order": 14,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-ante-missam-ad-casulam",
+      "text_sha256": "ebd43acbe97d9a2a37d968b86319bcbd46f432a68157790ecff8354c43536bea",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.ante-missam.rubrica-orationes-ex-devotione",
+      "slot": "rubrica-orationes-ex-devotione",
+      "native_path": [
+        "ordo-missae",
+        "ante-missam",
+        "rubrica-orationes-ex-devotione"
+      ],
+      "source_order": 15,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-ante-missam-rubrica-orationes-ex-devotione",
+      "text_sha256": "ab3510f85278bb4d927afb6a183cd144497bf31e7d19be0b86603558aab4c01c",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.ante-missam.rubrica-praeparatio-calicis",
+      "slot": "rubrica-praeparatio-calicis",
+      "native_path": [
+        "ordo-missae",
+        "ante-missam",
+        "rubrica-praeparatio-calicis"
+      ],
+      "source_order": 16,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-ante-missam-rubrica-praeparatio-calicis",
+      "text_sha256": "8d1e297bb5635b3f49ba1b5f1c6025ea7d1bd572161224ae37d63274e7137a62",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-ingressus",
+      "slot": "rubrica-ingressus",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-ingressus"
+      ],
+      "source_order": 17,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-rubrica-ingressus",
+      "text_sha256": "03741a1ff7022e4f2f21366ed9279405fb12f94cfecc30facb4f2904ae2581a0",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.in-nomine-patris",
+      "slot": "in-nomine-patris",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "in-nomine-patris"
+      ],
+      "source_order": 18,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-in-nomine-patris",
+      "text_sha256": "672b87bbc43aa77567065fc454000e8f4fb6e093ab225440b1774ddb71fae9ff",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.antiphona-introibo",
+      "slot": "antiphona-introibo",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "antiphona-introibo"
+      ],
+      "source_order": 19,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-antiphona-introibo",
+      "text_sha256": "7a8be1a0ca5ed95932ccf96a70dd43f2bf0fde417c3f053f093271a1709459b0",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-interessentes",
+      "slot": "rubrica-interessentes",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-interessentes"
+      ],
+      "source_order": 20,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-rubrica-interessentes",
+      "text_sha256": "6e0d528d8162fa5d5d990af23f7a6dcf52c5242893e3f10ea551d78e1e528d25",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.psalmus-iudica-me",
+      "slot": "psalmus-iudica-me",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "psalmus-iudica-me"
+      ],
+      "source_order": 21,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-psalmus-iudica-me",
+      "text_sha256": "f65767929c6f4a57906764987ee17bf71c4c9a3116b9c244eabd2aaad0e9e9a0",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.antiphona-introibo-repetita",
+      "slot": "antiphona-introibo-repetita",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "antiphona-introibo-repetita"
+      ],
+      "source_order": 22,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-antiphona-introibo-repetita",
+      "text_sha256": "cae6f5ecbbf094488af027029427dedb1e62b1732add38a10d1652f3533a0032",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.adiutorium-nostrum",
+      "slot": "adiutorium-nostrum",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "adiutorium-nostrum"
+      ],
+      "source_order": 23,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-adiutorium-nostrum",
+      "text_sha256": "2fd3080fb141cd0c0a439b267b3b8e009d74b4128dc98fc4d229c757121bec8c",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.confiteor",
+      "slot": "confiteor",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "confiteor"
+      ],
+      "source_order": 24,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          13,
+          14
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-confiteor",
+      "text_sha256": "8f15823c5e2dccbe6a373ea051b41a7c83d0ee329892048c08a5551602a21120",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.confiteor-coram-praelato",
+      "slot": "confiteor-coram-praelato",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "confiteor-coram-praelato"
+      ],
+      "source_order": 25,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-confiteor-coram-praelato",
+      "text_sha256": "4b68a9a64be2a4967aba046997687960ab9d095cbc246a830586eef02e1542ca",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.misereatur-tui",
+      "slot": "misereatur-tui",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "misereatur-tui"
+      ],
+      "source_order": 26,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-misereatur-tui",
+      "text_sha256": "bb8d6d359434f72f8741a491d76ef1e707586faac074a02143b3a4c1ad974467",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.confiteor-ministri",
+      "slot": "confiteor-ministri",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "confiteor-ministri"
+      ],
+      "source_order": 27,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-confiteor-ministri",
+      "text_sha256": "134d5b89b3b9efd900a0e43e475ca1a0015ddde49b0c70c4ececedf2a03237ba",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.misereatur-vestri",
+      "slot": "misereatur-vestri",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "misereatur-vestri"
+      ],
+      "source_order": 28,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-misereatur-vestri",
+      "text_sha256": "938bfc18697f2898c22ebb5bdbac08f8f2c50fd777777266379d03d3141d8104",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.indulgentiam",
+      "slot": "indulgentiam",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "indulgentiam"
+      ],
+      "source_order": 29,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-indulgentiam",
+      "text_sha256": "ec919bcc4d3973abe3f22140ddc3ffc6510a6ddd09ba04281a62a0e43bbc7992",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.versiculi-deus-tu-conversus",
+      "slot": "versiculi-deus-tu-conversus",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "versiculi-deus-tu-conversus"
+      ],
+      "source_order": 30,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-versiculi-deus-tu-conversus",
+      "text_sha256": "90cef7ae3717086876c12fbd64bf93be2f9d56de74074265b9b6cd484fe8d4bb",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.aufer-a-nobis",
+      "slot": "oratio-aufer-a-nobis",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "oratio-aufer-a-nobis"
+      ],
+      "source_order": 31,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-oratio-aufer-a-nobis",
+      "text_sha256": "af84b16c189608b432366f92a5050351d4b7709303e6a703139385547300d4bd",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-intelligibili-voce",
+      "slot": "rubrica-intelligibili-voce",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-intelligibili-voce"
+      ],
+      "source_order": 32,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-rubrica-intelligibili-voce",
+      "text_sha256": "909741545fa091611098b3b343afff407b69fac14044c5f85515672ddaf42be7",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-ascendit-ad-altare",
+      "slot": "rubrica-ascendit-ad-altare",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-ascendit-ad-altare"
+      ],
+      "source_order": 33,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-rubrica-ascendit-ad-altare",
+      "text_sha256": "bde176aa15523dbf49d72b6e7af57a201c3c9c61566ab76481b82c94483f31e6",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.oramus-te",
+      "slot": "oratio-oramus-te",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "oratio-oramus-te"
+      ],
+      "source_order": 34,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-oratio-oramus-te",
+      "text_sha256": "29c0862f08d7b5d19cb3783aaff16fde3756c5f59e59ec4f9c18709cedce6e81",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-osculum-altaris",
+      "slot": "rubrica-osculum-altaris",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-osculum-altaris"
+      ],
+      "source_order": 35,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-rubrica-osculum-altaris",
+      "text_sha256": "4acd7261d06b1cc556be1dc8a099816b333ea8a90f9a334c93f8b5918a2681e1",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-introitus",
+      "slot": "rubrica-introitus",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-introitus"
+      ],
+      "source_order": 36,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-rubrica-introitus",
+      "text_sha256": "f85c9ff49cc06c6f4232ea23837ee021b9f40861a50781e98a4259c5449652b5",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.kyrie",
+      "slot": "kyrie",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "kyrie"
+      ],
+      "source_order": 37,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-kyrie",
+      "text_sha256": "d37824defa90aaf7b242187d8e951abdc38dba372b4c735f75a10e0837aa103a",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-gloria",
+      "slot": "rubrica-gloria",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-gloria"
+      ],
+      "source_order": 38,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          17,
+          17
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-rubrica-gloria",
+      "text_sha256": "27c52f4cf35c92576b290d27fc098786c22eb4cad7f9c5d4eb25067e51d61d30",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.gloria",
+      "slot": "gloria",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "gloria"
+      ],
+      "source_order": 39,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          17,
+          17
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-gloria",
+      "text_sha256": "a6fca70b5d86f43d54bf25b0f44f4ded048fa95837a55837e2315355e1631355",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-gloria-de-beata-virgine",
+      "slot": "rubrica-gloria-de-beata-virgine",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-gloria-de-beata-virgine"
+      ],
+      "source_order": 40,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          17,
+          17
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-rubrica-gloria-de-beata-virgine",
+      "text_sha256": "1558ae5ca45bb94d5c0ca36138b9188e3bd3019da0e8660e631ab4cbff08a752",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-gloria-dicenda",
+      "slot": "rubrica-gloria-dicenda",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-gloria-dicenda"
+      ],
+      "source_order": 41,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          17,
+          17
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-rubrica-gloria-dicenda",
+      "text_sha256": "04c4739cb06445840ddb9eb47138dce2317f8ca7698e3b5e1e6fe393b862b294",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-prophetia",
+      "slot": "rubrica-prophetia",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-prophetia"
+      ],
+      "source_order": 42,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          18,
+          18
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-rubrica-prophetia",
+      "text_sha256": "0f08938ba9440875b4c94b503ff9650bca8980f8675a1245ef76bee0776d0d57",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.dominus-vobiscum-ad-collectam",
+      "slot": "dominus-vobiscum-ad-collectam",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "dominus-vobiscum-ad-collectam"
+      ],
+      "source_order": 43,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          19,
+          19
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-dominus-vobiscum-ad-collectam",
+      "text_sha256": "b839aa915bcede8128e300749c0435a94299778bb9c65b6bef4db21a713dbff3",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-oratio-diei",
+      "slot": "rubrica-oratio-diei",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-oratio-diei"
+      ],
+      "source_order": 44,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          19,
+          19
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-rubrica-oratio-diei",
+      "text_sha256": "99957b59f1caff90ee04192527f0f5a7c820efb5b0f26f3a8df0ed26231bf730",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-altare-versum-ad-populum",
+      "slot": "rubrica-altare-versum-ad-populum",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-altare-versum-ad-populum"
+      ],
+      "source_order": 45,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          20,
+          20
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-rubrica-altare-versum-ad-populum",
+      "text_sha256": "a7beb5abff36d9e4042e77d880f29b4f65a9df1c5dbfb7a620c2b6b7d758be6d",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-numerus-collectarum",
+      "slot": "rubrica-numerus-collectarum",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-numerus-collectarum"
+      ],
+      "source_order": 46,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          20,
+          22
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-rubrica-numerus-collectarum",
+      "text_sha256": "9a377d1bd3eafd054bfe455ef42b3daf445728c076673959fb7e0ed0768c21b5",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-lectiones",
+      "slot": "rubrica-lectiones",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-lectiones"
+      ],
+      "source_order": 47,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          23,
+          23
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praeparatio-rubrica-lectiones",
+      "text_sha256": "904a35ddfa2d3a38d273e8194fd4d9896acf73f1e0f4d28347033fd134a818a3",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-missale-pro-evangelio",
+      "slot": "rubrica-missale-pro-evangelio",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "rubrica-missale-pro-evangelio"
+      ],
+      "source_order": 48,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          24,
+          24
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-evangelium-rubrica-missale-pro-evangelio",
+      "text_sha256": "87345919d46c70ba43a46b838942d921fe71c0c2508ca2f3b4a0626c74064cae",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.evangelium.munda-cor-meum",
+      "slot": "munda-cor-meum",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "munda-cor-meum"
+      ],
+      "source_order": 49,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          24,
+          24
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-evangelium-munda-cor-meum",
+      "text_sha256": "5526a513c8d3b34e2d40951b80e58e32d130b019fc201dbf6da1a1bb5492538d",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.evangelium.iube-domne",
+      "slot": "iube-domne-benedicere",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "iube-domne-benedicere"
+      ],
+      "source_order": 50,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          24,
+          24
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-evangelium-iube-domne-benedicere",
+      "text_sha256": "74e4f276f517ee60724a535cc788fbdf3d7f1530a90c8c8c9d17c1027fc749a1",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-evangelium-sine-ministris",
+      "slot": "rubrica-evangelium-sine-ministris",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "rubrica-evangelium-sine-ministris"
+      ],
+      "source_order": 51,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          24,
+          25
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-evangelium-rubrica-evangelium-sine-ministris",
+      "text_sha256": "95e9df9ae96389a9c68fdafaa1bc8daab1566139a5530d3876912f3b0cba54df",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-osculum-evangelii",
+      "slot": "rubrica-osculum-evangelii",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "rubrica-osculum-evangelii"
+      ],
+      "source_order": 52,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          25,
+          25
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-evangelium-rubrica-osculum-evangelii",
+      "text_sha256": "989209080523d788c2c9018571a703634c7ccfcb05357f13262425455a07c701",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.evangelium.credo",
+      "slot": "credo",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "credo"
+      ],
+      "source_order": 53,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          25,
+          26
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-evangelium-credo",
+      "text_sha256": "f7e46550fd130ca7a2b16eedeccc5682b4ca99d31672a8db0336f4f948c36bb5",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-credo",
+      "slot": "rubrica-credo",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "rubrica-credo"
+      ],
+      "source_order": 54,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          26,
+          26
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-evangelium-rubrica-credo",
+      "text_sha256": "911538999ba0b9bf21fece3e390111501246ca4b4e23eed3a5dd98672553b4cc",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.offertorium.dominus-vobiscum-ad-offertorium",
+      "slot": "dominus-vobiscum-ad-offertorium",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "dominus-vobiscum-ad-offertorium"
+      ],
+      "source_order": 55,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          26,
+          26
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-offertorium-dominus-vobiscum-ad-offertorium",
+      "text_sha256": "3f935be645cc914c6180be339056863bc63a35955415f05e633ae5cb1324cf54",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-offertorium",
+      "slot": "rubrica-offertorium",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "rubrica-offertorium"
+      ],
+      "source_order": 56,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          27,
+          27
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-offertorium-rubrica-offertorium",
+      "text_sha256": "6260c1bc4c80957ec6b69ae9b8c08b6422ea44d17f1c1a5769729b80469e907f",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-oblatio-populi",
+      "slot": "rubrica-oblatio-populi",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "rubrica-oblatio-populi"
+      ],
+      "source_order": 57,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          27,
+          27
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-offertorium-rubrica-oblatio-populi",
+      "text_sha256": "a4652afbef038f450c649b87d5dee3d2205ad3d8063a4e38d25cbc98bb8f63a5",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipe-sancte-pater",
+      "slot": "oratio-suscipe-sancte-pater",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-suscipe-sancte-pater"
+      ],
+      "source_order": 58,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          27,
+          27
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-offertorium-oratio-suscipe-sancte-pater",
+      "text_sha256": "fc45a6219dbb5f36b0013170a9d5f20f56b378be07070243c72227f86b28114f",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.offertorium.deus-qui-humanae-substantiae",
+      "slot": "oratio-deus-qui-humanae-substantiae",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-deus-qui-humanae-substantiae"
+      ],
+      "source_order": 59,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          27,
+          28
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-offertorium-oratio-deus-qui-humanae-substantiae",
+      "text_sha256": "2d443ef0099fe043b695cc863a5c8f29aff56d0b32d4b75efc349f0665946733",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-aqua-defunctorum",
+      "slot": "rubrica-aqua-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "rubrica-aqua-defunctorum"
+      ],
+      "source_order": 60,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          28,
+          28
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-offertorium-rubrica-aqua-defunctorum",
+      "text_sha256": "c95430fb9c3da2b176725c09a6dfbc90cdcc038e734bc537cdd5b8e39ccc8252",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.offertorium.offerimus-tibi-calicem",
+      "slot": "oratio-offerimus-tibi-calicem",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-offerimus-tibi-calicem"
+      ],
+      "source_order": 61,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          28,
+          28
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-offertorium-oratio-offerimus-tibi-calicem",
+      "text_sha256": "43c3cf2dc2be84365f273f1ff7dfdd9bb16cf34379a2707ac0f33abdc4ec088e",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.offertorium.in-spiritu-humilitatis",
+      "slot": "oratio-in-spiritu-humilitatis",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-in-spiritu-humilitatis"
+      ],
+      "source_order": 62,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          28,
+          28
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-offertorium-oratio-in-spiritu-humilitatis",
+      "text_sha256": "4c0d02a67eadc93f8777423fc3c72ef6a884801db958ba75745accbd7d7a0629",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.offertorium.veni-sanctificator",
+      "slot": "oratio-veni-sanctificator",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-veni-sanctificator"
+      ],
+      "source_order": 63,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          29,
+          29
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-offertorium-oratio-veni-sanctificator",
+      "text_sha256": "a4cd3e39dd773b8615eb64ae1809992f3b2b0093b0a7e8ba52da595604ee8712",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.offertorium.lavabo",
+      "slot": "psalmus-lavabo",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "psalmus-lavabo"
+      ],
+      "source_order": 64,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          29,
+          29
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-offertorium-psalmus-lavabo",
+      "text_sha256": "00538513aaab147ec89b3e221c3f0135c45fe67b2bf2df4e58435a09d17bee6a",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipe-sancta-trinitas",
+      "slot": "oratio-suscipe-sancta-trinitas",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-suscipe-sancta-trinitas"
+      ],
+      "source_order": 65,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          29,
+          29
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-offertorium-oratio-suscipe-sancta-trinitas",
+      "text_sha256": "e0cd8cf9f586bcc7e16f032bdf99ca40bf2efa1d59a35135c8ba0e4be8099c8d",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.offertorium.orate-fratres",
+      "slot": "orate-fratres",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "orate-fratres"
+      ],
+      "source_order": 66,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          29,
+          30
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-offertorium-orate-fratres",
+      "text_sha256": "303ba01fe07c0c87bd98c965b4836b58f7a2d32db944a10594eca89860db34f2",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipiat-dominus",
+      "slot": "suscipiat-dominus",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "suscipiat-dominus"
+      ],
+      "source_order": 67,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          30,
+          30
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-offertorium-suscipiat-dominus",
+      "text_sha256": "03e4557da030c36edf17dc0945d3918eb3838f095ec2772bc7ea84fdd1e6435c",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipiat-a-celebrante",
+      "slot": "suscipiat-a-celebrante",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "suscipiat-a-celebrante"
+      ],
+      "source_order": 68,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          30,
+          30
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-offertorium-suscipiat-a-celebrante",
+      "text_sha256": "c27290deca7e9b07bbed2812bfb0cc0f79b0bebb854e23997aee59a079e5c9b3",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-secretae",
+      "slot": "rubrica-secretae",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "rubrica-secretae"
+      ],
+      "source_order": 69,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          30,
+          30
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-offertorium-rubrica-secretae",
+      "text_sha256": "07d0f295199134ac1750041a5f3a435726deee99c7af906608f6f79084e6f9c7",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praefatio.rubrica-praefatio",
+      "slot": "rubrica-praefatio",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "rubrica-praefatio"
+      ],
+      "source_order": 70,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          30,
+          30
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praefatio-rubrica-praefatio",
+      "text_sha256": "9a095ffe12cc713ce80141638218a5017c17a01a6d29b55437794b611fc2cb7f",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praefatio.dialogus",
+      "slot": "dialogus-praefationis",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "dialogus-praefationis"
+      ],
+      "source_order": 71,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          31,
+          31
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praefatio-dialogus-praefationis",
+      "text_sha256": "f7f7fdabb64542da0c5348974cadef7e547daa694b2545e00ffe996cffbfdefe",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praefatio.praefatio-communis",
+      "slot": "praefatio-communis",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "praefatio-communis"
+      ],
+      "source_order": 72,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          31,
+          31
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praefatio-praefatio-communis",
+      "text_sha256": "3e7e4e7b7d12179fc2321f10ee59f960f21d05551684d7b1be51c6d24de4b9ca",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.praefatio.sanctus",
+      "slot": "sanctus",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "sanctus"
+      ],
+      "source_order": 73,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          31,
+          31
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-praefatio-sanctus",
+      "text_sha256": "adb85cc1d82be08ff8eec159dffff0c0688b3851287bf1ee68bd4eff91cf49e9",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.canon.te-igitur",
+      "slot": "te-igitur",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "te-igitur"
+      ],
+      "source_order": 74,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          32,
+          32
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-canon-te-igitur",
+      "text_sha256": "328763edab7c7a7bcca42d626d79a0ed1cd7e29229061d2bca5197ae6ad1de48",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.canon.memento-vivorum",
+      "slot": "memento-vivorum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "memento-vivorum"
+      ],
+      "source_order": 75,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          32,
+          33
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-canon-memento-vivorum",
+      "text_sha256": "5830e5ec3424d6aec862261ddeff6a496070c924c682cebe7706aebf8f9d71c1",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.canon.communicantes",
+      "slot": "communicantes",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "communicantes"
+      ],
+      "source_order": 76,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          33,
+          33
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-canon-communicantes",
+      "text_sha256": "7cf9443f42b99dc6a0b9a198a9a35efb98737213b4c5b3687adc8e2c60808ec3",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.canon.rubrica-intorticium",
+      "slot": "rubrica-intorticium",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "rubrica-intorticium"
+      ],
+      "source_order": 77,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          33,
+          33
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-canon-rubrica-intorticium",
+      "text_sha256": "1722bdce12026c9b88ebe3d47b019c9fa39e9560b61bc7cf7e5c338cf1450b1b",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.canon.hanc-igitur",
+      "slot": "hanc-igitur",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "hanc-igitur"
+      ],
+      "source_order": 78,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          33,
+          33
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-canon-hanc-igitur",
+      "text_sha256": "c6fdc5b22ca78d36489e72975c7d05295c49cbdfabc00800ad12a9d5d414990a",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.canon.quam-oblationem",
+      "slot": "quam-oblationem",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "quam-oblationem"
+      ],
+      "source_order": 79,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          33,
+          33
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-canon-quam-oblationem",
+      "text_sha256": "fd8b5339d87ac0837cefe52765a49caaf93e3c6d3103fe7e36edddb49034d1d5",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.canon.qui-pridie",
+      "slot": "qui-pridie",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "qui-pridie"
+      ],
+      "source_order": 80,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          34,
+          34
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-canon-qui-pridie",
+      "text_sha256": "db491f0b47be7614b7ff27a3e6be91c2f6e687c6f9ac8bf47ebe08af37b25b1a",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.canon.simili-modo",
+      "slot": "simili-modo",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "simili-modo"
+      ],
+      "source_order": 81,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          35,
+          35
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-canon-simili-modo",
+      "text_sha256": "e12664e91a13e22ed325b5169c0bb59082da85a782b8b428e20c7855f822acab",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.canon.unde-et-memores",
+      "slot": "unde-et-memores",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "unde-et-memores"
+      ],
+      "source_order": 82,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          36,
+          36
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-canon-unde-et-memores",
+      "text_sha256": "e2ff2284976b6779f28e21107f5075872f30690d5d559a69fbff111bcd3deb89",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.canon.supra-quae",
+      "slot": "supra-quae",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "supra-quae"
+      ],
+      "source_order": 83,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          36,
+          36
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-canon-supra-quae",
+      "text_sha256": "47b2dc4e2d1cf6b5468ab56ade7134b115bf6cda83123934fc79eb71fb0c5627",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.canon.supplices",
+      "slot": "supplices",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "supplices"
+      ],
+      "source_order": 84,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          36,
+          36
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-canon-supplices",
+      "text_sha256": "5a22f9e187edb478848078ff776f0f3b8cd5068f86cc2073b4b114fa1831f194",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.canon.memento-defunctorum",
+      "slot": "memento-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "memento-defunctorum"
+      ],
+      "source_order": 85,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          36,
+          37
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-canon-memento-defunctorum",
+      "text_sha256": "df310dcb9f5249519eee7e901d69c9d04971212f003128516f7fadc763b9edac",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.canon.nobis-quoque",
+      "slot": "nobis-quoque",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "nobis-quoque"
+      ],
+      "source_order": 86,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          37,
+          37
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-canon-nobis-quoque",
+      "text_sha256": "7e7842af9ce37cc86b0547bc60729c234b3da2f1cc8661741067dd10c0aaedf2",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.canon.per-quem",
+      "slot": "per-quem",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "per-quem"
+      ],
+      "source_order": 87,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          37,
+          37
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-canon-per-quem",
+      "text_sha256": "ffe448af48849f38b81c76b6d64972bbb33f0468cef63abd921b229c23267531",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.canon.per-ipsum",
+      "slot": "per-ipsum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "per-ipsum"
+      ],
+      "source_order": 88,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          37,
+          37
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-canon-per-ipsum",
+      "text_sha256": "d1e7811f2610a3bd4126c4e36332cd42a53a09222a878241db0486dfd5a37453",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.canon.concluding-response",
+      "slot": "concluding-response",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "concluding-response"
+      ],
+      "source_order": 89,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          38,
+          38
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-canon-concluding-response",
+      "text_sha256": "c5aee93b2b333cf098e0ed621c9286a43dc968715488a8f2dd0eb23cb3dcfdf8",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.communio.praeceptis-salutaribus",
+      "slot": "praeceptis-salutaribus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "praeceptis-salutaribus"
+      ],
+      "source_order": 90,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          38,
+          38
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-communio-praeceptis-salutaribus",
+      "text_sha256": "d75fe2384e6aa96205940803aa7966aa624f3787964792a6173d79d810a52f58",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.communio.pater-noster",
+      "slot": "pater-noster",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pater-noster"
+      ],
+      "source_order": 91,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          38,
+          38
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-communio-pater-noster",
+      "text_sha256": "3ede7a515a3c078ae1f9dc28129c5f87c384802397c7579f0c689710a5097544",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.communio.libera-nos",
+      "slot": "libera-nos",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "libera-nos"
+      ],
+      "source_order": 92,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          38,
+          38
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-communio-libera-nos",
+      "text_sha256": "f4a40020ef8105388248b6858b868bf7534e6f7f7fc59e384cc3cd5bdf59d063",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.communio.pax-domini",
+      "slot": "pax-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pax-domini"
+      ],
+      "source_order": 93,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          39,
+          39
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-communio-pax-domini",
+      "text_sha256": "987383c8acd97a013435938956d9edd8028c80ce05e3ba2747932de4f9937403",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.communio.haec-commixtio",
+      "slot": "haec-commixtio",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "haec-commixtio"
+      ],
+      "source_order": 94,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          39,
+          39
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-communio-haec-commixtio",
+      "text_sha256": "8b081a2aaa09fdf30848904954816fe94150d0bc3af1070511c539568fcf7b32",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.communio.agnus-dei",
+      "slot": "agnus-dei",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "agnus-dei"
+      ],
+      "source_order": 95,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          39,
+          39
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-communio-agnus-dei",
+      "text_sha256": "cacd6c716ab9570575d49eb40998785eae13d4ba8da0199993049663dcae0be0",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.communio.domine-qui-dixisti",
+      "slot": "oratio-domine-qui-dixisti",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-domine-qui-dixisti"
+      ],
+      "source_order": 96,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          39,
+          39
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-communio-oratio-domine-qui-dixisti",
+      "text_sha256": "2749eb03c83c9756cf46a924a134fe2556445ac088755eb05f9cab59615aa515",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.communio.pax-tecum",
+      "slot": "pax-tecum",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pax-tecum"
+      ],
+      "source_order": 97,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          40,
+          40
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-communio-pax-tecum",
+      "text_sha256": "e5952fc47c4878b676c59dac8f329ddb32715188f6a67fc84e6b1aa4db4d1504",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-pax-defunctorum",
+      "slot": "rubrica-pax-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-pax-defunctorum"
+      ],
+      "source_order": 98,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          40,
+          40
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-communio-rubrica-pax-defunctorum",
+      "text_sha256": "55b0469e07e479240cbb13a8f495c3713fdb3e7a3bf45ead737c170fa707ef7a",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.communio.agnus-dei-defunctorum",
+      "slot": "agnus-dei-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "agnus-dei-defunctorum"
+      ],
+      "source_order": 99,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          40,
+          40
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-communio-agnus-dei-defunctorum",
+      "text_sha256": "96fd6565f3e703f6b612351be1d72f101c32442c5394454e7438774ff4f907e0",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.communio.domine-fili-dei-vivi",
+      "slot": "oratio-domine-fili-dei-vivi",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-domine-fili-dei-vivi"
+      ],
+      "source_order": 100,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          40,
+          40
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-communio-oratio-domine-fili-dei-vivi",
+      "text_sha256": "9b1d6cc1779532167ac2c0666b3be082d0369f2972b0d86c39cc5c43128e2e2d",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.communio.perceptio",
+      "slot": "oratio-perceptio-corporis",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-perceptio-corporis"
+      ],
+      "source_order": 101,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          41,
+          41
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-communio-oratio-perceptio-corporis",
+      "text_sha256": "ccdf49d3385398c427a56c2c3a05c281bd9bb620654cd3cfa042256f9a257b33",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.communio.panem-caelestem",
+      "slot": "panem-caelestem",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "panem-caelestem"
+      ],
+      "source_order": 102,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          41,
+          41
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-communio-panem-caelestem",
+      "text_sha256": "b4db52144403f4cf24d3977d8f1f782fd39626ab66b6223055df4d12a9462f6b",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.communio.domine-non-sum-dignus",
+      "slot": "domine-non-sum-dignus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "domine-non-sum-dignus"
+      ],
+      "source_order": 103,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          41,
+          41
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-communio-domine-non-sum-dignus",
+      "text_sha256": "37d6f6c5b768f2b7aab313697a4d05bb5b355d453b9618f1762eed32ea7618f4",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.communio.corpus-domini",
+      "slot": "corpus-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "corpus-domini"
+      ],
+      "source_order": 104,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          41,
+          41
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-communio-corpus-domini",
+      "text_sha256": "acd671f1997a6ba46507e4582bef97e7913ac8f5f385767cc7974e2e91f05a0a",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.communio.quid-retribuam",
+      "slot": "quid-retribuam",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "quid-retribuam"
+      ],
+      "source_order": 105,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          41,
+          42
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-communio-quid-retribuam",
+      "text_sha256": "516e0f42e25dc6b7846309c80dba52c279b44f9e9767ed91d6b38411918c2ded",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.communio.sanguis-domini",
+      "slot": "sanguis-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "sanguis-domini"
+      ],
+      "source_order": 106,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          42,
+          42
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-communio-sanguis-domini",
+      "text_sha256": "085e979a509f99eecb80b349b4fd074dc0e8074c8d3bafae6c0541adb03ba8f6",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.communio.quod-ore-sumpsimus",
+      "slot": "quod-ore-sumpsimus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "quod-ore-sumpsimus"
+      ],
+      "source_order": 107,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          42,
+          42
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-communio-quod-ore-sumpsimus",
+      "text_sha256": "49315d75d16bf77baf966bc69c3c89ad366efdab340091b44f8d202fb3f3814a",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-communio-populi",
+      "slot": "rubrica-communio-populi",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-communio-populi"
+      ],
+      "source_order": 108,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          42,
+          42
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-communio-rubrica-communio-populi",
+      "text_sha256": "dd8ea39d9581f61ed12ab0b7924c5707cadd0fe79416dbb4975e84b4ff891a4d",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.communio.corpus-tuum",
+      "slot": "corpus-tuum-domine",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "corpus-tuum-domine"
+      ],
+      "source_order": 109,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          42,
+          42
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-communio-corpus-tuum-domine",
+      "text_sha256": "8f1b4aff59aea4330e470ece660c07307580d8db01dd64424cfeaf2bf3a6517f",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-ablutio-et-communio",
+      "slot": "rubrica-ablutio-et-communio",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-ablutio-et-communio"
+      ],
+      "source_order": 110,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          42,
+          42
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-communio-rubrica-ablutio-et-communio",
+      "text_sha256": "097d919c7b153d1bb1faa413bbdf76f4f469b74eec8bfb2507dce53898ab8b4a",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.communio.dominus-vobiscum-ad-postcommunionem",
+      "slot": "dominus-vobiscum-ad-postcommunionem",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "dominus-vobiscum-ad-postcommunionem"
+      ],
+      "source_order": 111,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          43,
+          43
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-communio-dominus-vobiscum-ad-postcommunionem",
+      "text_sha256": "2f99986f50a32f3993e2667aa6a66d4b56a39cf6c0add9c58bc81c7c2a8a0eed",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-postcommunio",
+      "slot": "rubrica-postcommunio",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-postcommunio"
+      ],
+      "source_order": 112,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          43,
+          43
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-communio-rubrica-postcommunio",
+      "text_sha256": "876d2f992391796e01470223be494e2fd6818ecafd5f9a4710abfc623dda1fad",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.conclusio.dominus-vobiscum-ad-dimissionem",
+      "slot": "dominus-vobiscum-ad-dimissionem",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "dominus-vobiscum-ad-dimissionem"
+      ],
+      "source_order": 113,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          43,
+          43
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-conclusio-dominus-vobiscum-ad-dimissionem",
+      "text_sha256": "ba9d533d7981ac26cafd6561abf9b9a3cf020b72a67534dc6cd706670231cfb7",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.conclusio.dimissio",
+      "slot": "dimissio",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "dimissio"
+      ],
+      "source_order": 114,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          43,
+          43
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-conclusio-dimissio",
+      "text_sha256": "6f4e490bf54440bcbbfa7c43c7dbcd370d32ab2e0f654af1ab7a15e273b8b4ed",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.conclusio.oratio-super-populum",
+      "slot": "oratio-super-populum",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "oratio-super-populum"
+      ],
+      "source_order": 115,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          44,
+          44
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-conclusio-oratio-super-populum",
+      "text_sha256": "bd6aca7f728d4e0223179751a3650794554dcf13c83bcd56df4b08077da527ed",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.conclusio.dimissio-defunctorum",
+      "slot": "dimissio-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "dimissio-defunctorum"
+      ],
+      "source_order": 116,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          44,
+          44
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-conclusio-dimissio-defunctorum",
+      "text_sha256": "6025bb5d74f520c199aa4a1fcbb7671691e43d9c8c704c35e0d4c17de93983a0",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.conclusio.placeat-tibi",
+      "slot": "oratio-placeat-tibi",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "oratio-placeat-tibi"
+      ],
+      "source_order": 117,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          44,
+          44
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-conclusio-oratio-placeat-tibi",
+      "text_sha256": "bfac92ab860887e554bc595a3c56797d88c598e56e7fb3370fdfa89fbe42e2fa",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.conclusio.benedictio",
+      "slot": "benedictio-finalis",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "benedictio-finalis"
+      ],
+      "source_order": 118,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          44,
+          45
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-conclusio-benedictio-finalis",
+      "text_sha256": "5066f1569d6cd0afb6cb463d3f4a9e367b441d02fa17d66bf02fb3198de18b42",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.conclusio.rubrica-benedictio-coram-praelato",
+      "slot": "rubrica-benedictio-coram-praelato",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "rubrica-benedictio-coram-praelato"
+      ],
+      "source_order": 119,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          45,
+          45
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-conclusio-rubrica-benedictio-coram-praelato",
+      "text_sha256": "b5b0046e74126abceb9e7830d44b75d107666c3c9d14d20070f513a31e9debd6",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.conclusio.dominus-vobiscum-ad-ultimum-evangelium",
+      "slot": "dominus-vobiscum-ad-ultimum-evangelium",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "dominus-vobiscum-ad-ultimum-evangelium"
+      ],
+      "source_order": 120,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          46,
+          46
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-conclusio-dominus-vobiscum-ad-ultimum-evangelium",
+      "text_sha256": "ec5e24e8967b6805434dff2aab054510e998ee817594b63351729ccecaae7361",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.conclusio.ultimum-evangelium",
+      "slot": "ultimum-evangelium",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "ultimum-evangelium"
+      ],
+      "source_order": 121,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          46,
+          46
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-conclusio-ultimum-evangelium",
+      "text_sha256": "8f157e18e4fcc3f0ea5d5b783a29dedc34aeb4e6466a2c81f6e07270447093f6",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.conclusio.rubrica-recessus",
+      "slot": "rubrica-recessus",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "rubrica-recessus"
+      ],
+      "source_order": 122,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          47,
+          47
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-conclusio-rubrica-recessus",
+      "text_sha256": "8bfb38be9089bccb76c2f29309b18b2a921bfd8fe83d3f250f7fd1fbd85e09c1",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.psalmi-et-antiphona",
+      "slot": "psalmi-et-antiphona",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "psalmi-et-antiphona"
+      ],
+      "source_order": 123,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          47,
+          48
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-gratiarum-actio-psalmi-et-antiphona",
+      "text_sha256": "1d6eb9abd3037fb12e3e01a9afc8eb6d751d8f69738f5680b71d8323350b04fe",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.preces",
+      "slot": "preces",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "preces"
+      ],
+      "source_order": 124,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          48,
+          48
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-gratiarum-actio-preces",
+      "text_sha256": "d40a859a79ccc3075fb728fc68df3c5f1dbc893f041c45129d5648b1bc8bf929",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.deus-qui-tribus-pueris",
+      "slot": "deus-qui-tribus-pueris",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "deus-qui-tribus-pueris"
+      ],
+      "source_order": 125,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          49,
+          49
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-gratiarum-actio-deus-qui-tribus-pueris",
+      "text_sha256": "d32956f2b9a024f47c577d1ef7286f76899203e6f0e5a346485f736d450a5c6b",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.actiones-nostras",
+      "slot": "actiones-nostras",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "actiones-nostras"
+      ],
+      "source_order": 126,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          49,
+          49
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-gratiarum-actio-actiones-nostras",
+      "text_sha256": "bc58518b235960592feed458e053aed2b65055329af9c5ce4f32ec57d5c2e8ba",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.rubrica-vadit-in-pace",
+      "slot": "rubrica-vadit-in-pace",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "rubrica-vadit-in-pace"
+      ],
+      "source_order": 127,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          49,
+          49
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-gratiarum-actio-rubrica-vadit-in-pace",
+      "text_sha256": "da831cfd32e5d70d398d4b0442bc1e6b95c3fa750ed464ddb969fae7244682f0",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.missae-speciales.de-missa-defunctorum",
+      "slot": "de-missa-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "missae-speciales",
+        "de-missa-defunctorum"
+      ],
+      "source_order": 128,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          50,
+          50
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-missae-speciales-de-missa-defunctorum",
+      "text_sha256": "dcdcb92bc054f5e0859fcd6ddb4b708d0e6089ded7ed96b872dbeb454a304b6f",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.missae-speciales.de-duabus-vel-tribus-missis",
+      "slot": "de-duabus-vel-tribus-missis",
+      "native_path": [
+        "ordo-missae",
+        "missae-speciales",
+        "de-duabus-vel-tribus-missis"
+      ],
+      "source_order": 129,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          50,
+          50
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-missae-speciales-de-duabus-vel-tribus-missis",
+      "text_sha256": "cffa61908b3a819f6752ef6905b01b7021ff097b63c95166bf283990c0546edf",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.missae-speciales.de-missa-sicca",
+      "slot": "de-missa-sicca",
+      "native_path": [
+        "ordo-missae",
+        "missae-speciales",
+        "de-missa-sicca"
+      ],
+      "source_order": 130,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          51,
+          51
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-missae-speciales-de-missa-sicca",
+      "text_sha256": "4201cd7f0e78fe4b6d6098198dd6f4074e2af2cea2c8e630ea9038312f34720c",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.missae-speciales.de-missa-navali",
+      "slot": "de-missa-navali",
+      "native_path": [
+        "ordo-missae",
+        "missae-speciales",
+        "de-missa-navali"
+      ],
+      "source_order": 131,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          51,
+          51
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-missae-speciales-de-missa-navali",
+      "text_sha256": "e4fa6bba251adc4a615ce7954e2801c89b96982f4e25b9311a13ab5a1ab3cc6b",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    },
+    {
+      "unit_id": "ordo.missae-speciales.de-missa-coram-infirmo",
+      "slot": "de-missa-coram-infirmo",
+      "native_path": [
+        "ordo-missae",
+        "missae-speciales",
+        "de-missa-coram-infirmo"
+      ],
+      "source_order": 132,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "burchard-legg-1904-pages",
+      "witness_pages": [
+        [
+          52,
+          52
+        ]
+      ],
+      "passage_id": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-missae-speciales-de-missa-coram-infirmo",
+      "text_sha256": "9e90c1a4b6ed0280d6dc9f325945201ec6e9c68a7d89111553f007946dfe323c",
+      "verified_against_artifact_id": "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa",
+      "verified_against_artifact_sha256": "b7a719aa896246029737d7aa2b4fd41d8ff8a91eec81a9e5b4e4b6cb99f3bbc6"
+    }
+  ]
+}

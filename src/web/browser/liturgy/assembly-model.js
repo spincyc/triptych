@@ -192,7 +192,7 @@
     commemoration: 'none',
     competes: false,
     certain: false,
-    why: 'this key is not in the rubrics file at all, so nothing here classifies it',
+    why: 'the rank of this day is not known here',
     locus: null
   };
 
@@ -415,10 +415,6 @@
     for (const rule of rubrics.implied || []) {
       if (!windowHolds(rule, owner, isoDate, season, weekday)) continue;
 
-      const octave = rule.free_octave_mass;
-      if (octave && (present.length ||
-          !(((rubrics.precedence || {}).uninscribed_octave_weekdays || {}).month_days || []).includes(monthDay(isoDate)))) continue;
-
       let basis = basisOf(rubrics, rule.basis);
       let office = null;
       // RG 78: on a Saturday carrying a fourth-class feria the Office is of Our
@@ -426,7 +422,7 @@
       // every third-class feast, so naming it changes what the day is called
       // without changing what wins.
       const saturday = rubrics.saturday_office;
-      let ownMass = octave || null;
+      let ownMass = null;
       if (
         saturday && !saturday.stated_only && weekday === 'saturday' &&
         basis && saturday.when_implied_basis === basis.id
@@ -922,13 +918,12 @@
       });
       if (!lost) return one;
       const reason = lost.disposition === 'transferred'
-        ? 'transferred'
-        : (lost.disposition === 'commemorated' ? 'reduced to a commemoration' : 'omitted');
+        ? 'moved to another day'
+        : (lost.disposition === 'commemorated' ? 'only commemorated' : 'left out');
       return Object.assign({}, one, {
         suppressedBy: {
           locus: rule.locus || 'RG 33',
-          why: 'omitted because ' + lost.name + ' on ' + nextDate + ' is ' + reason +
-            (rule.gloss ? ' (' + rule.gloss + ')' : '')
+          why: 'a vigil is kept only before a feast that is kept: ' + lost.name + ' is ' + reason + ' this year'
         }
       });
     });
@@ -1151,15 +1146,15 @@
       if (admitted && companion) {
         groups.push({ host: host, companion: companion, locus: pair.locus });
         held.losers.push({candidate: companion, id: companion.id, disposition: 'attached',
-          locus: pair.locus, why: 'inseparably joined to ' + host.name + ' under one conclusion; counted with it as one prayer'});
+          locus: pair.locus, why: 'its prayer is joined to that of ' + host.name + ' under one conclusion, and the two count as one prayer'});
       } else if (admitted || (companion && !host &&
           dispose(rubrics, winner, losers, owner, isoDate, sung, [], option, generalDestinations).commemorations
             .indexOf(companion) >= 0)) {
-        unresolved.push({what: 'the inseparable Peter-Paul prayer group', scope: 'oration-owner',
-          locus: pair.locus, why: 'an admitted inseparable group lacks its source-identified host or companion in this calendar result; no missing member is manufactured'});
+        unresolved.push({what: 'The joined prayers of Saints Peter and Paul', scope: 'oration-owner',
+          locus: pair.locus, why: 'only one of the two is found on this day, so they are not shown as joined'});
       } else if (companion) {
         held.losers.push({candidate: companion, id: companion.id, disposition: 'omitted',
-          locus: pair.locus, why: 'the inseparable host is not admitted; its companion is not independently commemorated'});
+          locus: pair.locus, why: 'its prayer is only said joined to that of the other Apostle, whose day this is not'});
       }
     });
     // RG 110 c is the specific exception to the ordinary RG 113 ordering.
@@ -1248,8 +1243,8 @@
       }
       if (!one.known) {
         unsettled.push({
-          what: one.id,
-          why: 'the rubrics source carries no assignment rule for this mass, so it cannot be ranked'
+          what: one.name || one.id,
+          why: 'the rank of this Mass is not known here, so its place on this day is left open'
         });
         continue;
       }
@@ -1379,12 +1374,8 @@
         // margin. Every other candidate here is named; this was the outlier.
         what: tied.map((one) => one.name || one.id).join(' and '),
         why:
-          'both stand at ' + placeWord(rubrics) + ' ' + best.row +
-          ((rubrics.precedence || {}).unresolved_tie
-            ? '. ' + rubrics.precedence.unresolved_tie
-            : ', and the table orders within a row by a property — movable before fixed, ' +
-          'proper before indulted — that a mass key does not carry. This repository ' +
-          'does not choose between them.'),
+          'both have the same rank. ' + ((rubrics.precedence || {}).unresolved_tie ||
+            'Other rules may settle which is kept; they are not worked out here, so neither is preferred.'),
         seeAlso: stated.map((one) => ({ locus: one.locus, why: one.why }))
       });
       return { winner: null, contest: contest, defeated: defeated, aside: standingAside, tied: tied };
@@ -1392,9 +1383,7 @@
     return { winner: best, contest: contest, defeated: defeated, aside: standingAside };
   }
 
-  function placeWord(rubrics) {
-    return rubrics.calendar === 'roman-1962' ? 'row' : 'place';
-  }
+
 
   /* ------------------------------------------------------------------------
    * Decision three: what becomes of the day that lost
@@ -1409,8 +1398,7 @@
       return {
         disposition: 'transferred',
         locus: seat.locus,
-        why: (seat.anticipated ? 'anticipated' : 'transferred') +
-          ' as to its own proper seat: ' + seat.destination,
+        why: (seat.anticipated ? 'kept earlier, on ' : 'moved to ') + seat.destination,
         destination: matchedSeat.destination,
         latin: seat.latin || null
       };
@@ -1438,7 +1426,7 @@
       disposition: 'transferred',
       locus: (computedDest && transfer.destination && transfer.destination.locus) || transfer.locus,
       why: transfer.destination && transfer.destination.rule
-        ? 'transferred to ' + transfer.destination.rule
+        ? 'moved to ' + transfer.destination.rule
         : 'transferred',
       destination: computedDest,
       destinationNotComputed: computedDest ? null : (transfer.destination ? transfer.destination.why_not || null : null)
@@ -1497,6 +1485,36 @@
     return null;
   }
 
+  /** What the day's Mass leaves out, or keeps for a private Mass alone. */
+  function restricted(rubrics, winner, loser) {
+    const block = (rubrics.commemoration || {}).restricted;
+    const rule = block && winner && block.rules.find((one) =>
+      (one.keys || []).includes(winner.key) || (one.rows || []).includes(winner.row));
+    const kind = !rule ? null
+      : rule.omitted === 'all' || rule.omitted.includes(loser.basis.id) ? 'omitted'
+        : rule.private.includes(loser.basis.id) ? 'private' : null;
+    return kind && {kind, locus: rule.locus || block.locus, why: rule.why};
+  }
+
+  /**
+   * Where a commemoration stands: by the calendar's own list of rows, else by
+   * the table. An entry with no row of its own goes last.
+   */
+  function commemorationPlace(rubrics, eligible) {
+    const LAST = Number.MAX_SAFE_INTEGER;
+    const order = (rubrics.commemoration || {}).order || {};
+    if (!order.rows) return (one) => one.afterRow != null ? one.afterRow + 0.5 : one.row == null ? LAST : one.row;
+    const at = (row) => order.rows.includes(row) ? order.rows.indexOf(row) : LAST;
+    const own = (one) => one.basis.nature === 'sunday' ? -1
+      : one.afterRow != null ? at(one.afterRow) + 0.5 : at(one.row);
+    return (one) => {
+      const pair = ((order.companions || {}).pairs || []).find((row) => row.companion === one.key);
+      if (!pair) return own(one);
+      const host = eligible.find((other) => other.key === pair.host);
+      return host ? own(host) + 0.25 : -2;
+    };
+  }
+
   function nativityVigilCommemoration(rubrics, winner, loser, isoDate) {
     const rule = (rubrics.commemoration || {}).nativity_vigil_on_sunday;
     if (!rule || rubrics.calendar !== 'roman-pre-1955' || !winner || !loser ||
@@ -1504,6 +1522,20 @@
         winner.source !== 'index' || loser.source !== 'index' || loser.basis.nature !== 'sunday' ||
         monthDay(isoDate) !== rule.month_day || weekdayOf(isoDate) !== rule.weekday) return null;
     return rule;
+  }
+
+  /**
+   * The older book commemorates the Litanies in every Mass of their days. Their
+   * own Mass is a further Mass, never a competitor, so it is added here. A day
+   * that has the Mass, or the feria with its prayers, already has them.
+   */
+  function litanyCommemoration(rubrics, winner, candidates) {
+    const rule = (rubrics.commemoration || {}).litanies;
+    if (!rule || !winner || candidateFormularyKey(winner) === rule.mass ||
+        candidates.some((one) => one.impliedBy && one.impliedBy.id === rule.feria)) return [];
+    return candidates.filter((one) => one.key === rule.mass && one.source === 'index').map((one) =>
+      Object.assign({}, one, {properAdmission: true, afterRow: rule.after_row,
+        basis: Object.assign({}, one.basis, {why: rule.what, commemoration_locus: rule.locus})}));
   }
 
   // The older Office table gives these four ferias the whole Office. Its
@@ -1525,28 +1557,36 @@
       if (seat || (native && rule.transfer_rows.includes(loser.row))) {
         const move = transferOf(rubrics, loser, winner, owner, isoDate, option, generalDestinations);
         Object.assign(result, move || {disposition: 'transferred', locus: rule.locus,
-          why: 'The occurring first- or second-class double transfers. Its destination is unverified.'});
+          why: 'A double of the first or second class is moved to another day. Which day is not worked out here.'});
       } else if (native && (rule.commemorate_rows.includes(loser.row) || (simple && !sung))) {
         result.disposition = 'commemorated';
         result.kind = 'ordinary';
         result.why = simple ? 'The simple feast is commemorated at private Mass.' :
           'The Breviary commemorates this feast at the ferial Office. The Missal admits its commemoration at Mass.';
-        admitted.push(Object.assign({}, loser, {basis: Object.assign({}, loser.basis,
+        admitted.push(Object.assign({}, loser, {privateOnly: Boolean(simple), basis: Object.assign({}, loser.basis,
           {commemoration_locus: rule.locus, why: result.why})}));
-        if (simple) remarks.push({what: loser.name + ' is commemorated at private Mass. At solemn Mass this requires a commemoration at first Vespers, which is unverified here.', locus: rule.locus});
+        if (simple) remarks.push({what: loser.name + ' is commemorated at private Mass. At solemn Mass it is commemorated only if first Vespers had it, which is not worked out here.', locus: rule.locus});
       } else {
         result.disposition = 'unresolved';
-        result.why = simple ? 'Commemoration at solemn Mass depends on first Vespers, which is unverified.' :
-          'The earlier feast grade is unverified, so its commemoration or transfer is unresolved.';
+        result.why = simple ? 'At solemn Mass it is commemorated only if first Vespers had it, which is not worked out here.' :
+          'Its rank in this Missal is not known here, so this page does not say whether it is commemorated or moved.';
         if (rule.dependent && loser.key === rule.dependent.companion && losers.some(one => one.key === rule.dependent.host)) {
           result.locus = rule.dependent.locus;
-          result.why = 'The named companion belongs to the Mass of its host. Its independent commemoration at the ferial Mass is unverified.';
+          result.why = 'It belongs to the Mass of the other Apostle. Whether it is commemorated without it is not known here.';
         }
         if (!sung) remarks.push({what: loser.name + ' — ' + result.why, locus: result.locus});
       }
       out.push(result);
     }
-    return {losers: out, commemorations: admitted.sort((a, b) => a.row - b.row), ceiling: null};
+    const place = commemorationPlace(rubrics, admitted);
+    return {losers: out, commemorations: admitted.sort((a, b) => place(a) - place(b)), ceiling: null};
+  }
+
+  /** The rule by which a memorial gives this day its Collect and nothing else, or null. */
+  function collectOnly(rubrics, winner, loser) {
+    const rule = (rubrics.commemoration || {}).surviving_qualification;
+    return rule && winner && (rule.applies_when_winner_basis || []).includes(winner.basis.id) &&
+      (rule.applies_when_loser_basis || []).includes(loser.basis.id) ? rule : null;
   }
 
   function dispose(rubrics, winner, losers, owner, isoDate, sung, remarks, option, generalDestinations) {
@@ -1605,6 +1645,11 @@
         });
         continue;
       }
+      const collect = collectOnly(rubrics, winner, loser);
+      if (collect) {
+        out.push({candidate: loser, id: loser.id, disposition: 'reduced', locus: collect.locus, why: collect.what});
+        continue;
+      }
       remaining.push(loser);
     }
 
@@ -1634,6 +1679,7 @@
     const privateRosary = rosary && winner && winner.source === 'index' &&
       winner.key === rosary.principal && monthDay(isoDate) === rosary.month_day;
     for (const loser of remaining) {
+      if (loser.afterRow != null) { eligible.push(loser); continue; }
       if (privateRosary && loser.source === 'implied' && loser.basis.nature === 'office') {
         out.push({candidate: loser, id: loser.id, disposition: 'omitted', locus: rosary.locus, why: rosary.why});
         continue;
@@ -1642,7 +1688,7 @@
         if (sung) {
           out.push({candidate: loser, id: loser.id, disposition: 'omitted', locus: rosary.locus, why: rosary.why});
         } else {
-          eligible.push(Object.assign({}, loser, {properAdmission: true, properOrder: rosary.ordered.indexOf(loser.key),
+          eligible.push(Object.assign({}, loser, {properAdmission: true, privateOnly: true, properOrder: rosary.ordered.indexOf(loser.key),
             basis: Object.assign({}, loser.basis, {why: rosary.why, commemoration_locus: rosary.locus})}));
         }
         continue;
@@ -1661,7 +1707,7 @@
           id: loser.id,
           disposition: 'omitted',
           locus: loser.basis.commemoration_locus || null,
-          why: 'a day of this kind is never commemorated'
+          why: 'a day of this rank is not commemorated'
         });
         continue;
       }
@@ -1671,7 +1717,7 @@
       const proper = nativityVigilCommemoration(rubrics, winner, loser, isoDate);
       if (proper) {
         eligible.push(Object.assign({}, loser, {basis: Object.assign({}, loser.basis,
-          {why: proper.what, commemoration_locus: proper.locus}), properCommemoration: proper}));
+          {why: proper.what, commemoration_locus: proper.locus}), properCommemoration: proper, properAdmission: true}));
         continue;
       }
       const bar = excluded(rubrics, winner, loser);
@@ -1685,19 +1731,22 @@
         });
         continue;
       }
-      eligible.push(loser);
+      const limit = restricted(rubrics, winner, loser);
+      if (limit && (sung || limit.kind === 'omitted')) {
+        out.push({candidate: loser, id: loser.id, disposition: 'omitted', locus: limit.locus, why: limit.why});
+        continue;
+      }
+      eligible.push(limit ? Object.assign({}, loser, {privateOnly: true}) : loser);
     }
 
-    // RG 113: the season first, then the order of the table. An entry with no
-    // row of its own — a commemoration the calendar inscribes — has no place in
-    // the table and goes last.
-    const LAST = Number.MAX_SAFE_INTEGER;
+    // RG 113: the season first, then the order of the table.
+    const place = commemorationPlace(rubrics, eligible);
     eligible.sort(function (a, b) {
       if (Boolean(a.beforeOthers) !== Boolean(b.beforeOthers)) return a.beforeOthers ? -1 : 1;
       const seasonal = (b.basis.de_tempore ? 1 : 0) - (a.basis.de_tempore ? 1 : 0);
       if (seasonal) return seasonal;
       if (a.properOrder != null && b.properOrder != null) return a.properOrder - b.properOrder;
-      return (a.row == null ? LAST : a.row) - (b.row == null ? LAST : b.row);
+      return place(a) - place(b);
     });
 
     const order = (rubrics.commemoration && rubrics.commemoration.order) || {};
@@ -1710,34 +1759,34 @@
       const privileged = loser.basis.commemoration === 'privileged';
       if (loser.properAdmission) {
         admitted.push(loser);
-        out.push({candidate: loser, id: loser.id, disposition: 'commemorated', kind: 'ordinary',
+        out.push({candidate: loser, id: loser.id, disposition: 'commemorated', kind: privileged ? 'privileged' : 'ordinary',
           locus: loser.basis.commemoration_locus, why: loser.basis.why});
         continue;
       }
       let refusal = null;
 
       if (!ceiling) {
-        refusal = { locus: null, why: 'no ceiling in the rubrics source matches this day' };
+        refusal = { locus: null, why: 'how many commemorations this day allows is not known here' };
       } else if (privilegedDisplacesOrdinary && !privileged) {
         refusal = {
           locus: ceilingLocus + ' ' + (ceiling.clause || ''),
-          why: 'the privileged commemoration required on this Sunday displaces the ordinary commemoration of the second-class feast'
+          why: 'this Sunday has a privileged commemoration, which leaves no room for that of a second-class feast'
         };
       } else if (admitted.length >= (ceiling.max || 0)) {
         refusal = { locus: surplus.locus || ceiling.clause, why: surplus.latin
-          ? 'beyond the number this day admits, and so omitted (' + surplus.latin + ')'
-          : 'beyond the number this day admits, and so omitted' };
+          ? 'this day has as many commemorations as it allows (' + surplus.latin + ')'
+          : 'this day has as many commemorations as it allows' };
       } else if (ceiling.privileged_only && !privileged) {
         refusal = {
           locus: (rubrics.commemoration.ceilings.locus || '') + (ceiling.clause ? ' ' + ceiling.clause : ''),
           why: sung
             ? 'an ordinary commemoration is made only at Lauds, at the conventual Mass and at Low Masses, so a sung Mass that is not conventual drops it'
-            : 'this day admits one privileged commemoration only, and this one is ordinary'
+            : 'this day allows only one privileged commemoration, and this one is ordinary'
         };
       } else if (ceiling.second_class_feasts_only && !(loser.basis.nature === 'feast' && (loser.basis.class || classOfRow(rubrics, loser.row)) === 'II') && !privileged) {
         refusal = {
           locus: (rubrics.commemoration.ceilings.locus || '') + ' ' + (ceiling.clause || ''),
-          why: 'a second-class Sunday admits a commemoration of a second-class feast and of nothing else'
+          why: 'a second-class Sunday allows the commemoration of a second-class feast and no other'
         };
       } else if (loser.basis.de_tempore && seasonalTaken) {
         refusal = { locus: 'exclusion c', why: 'a commemoration de Tempore excludes another de Tempore' };
@@ -1756,9 +1805,10 @@
         disposition: 'commemorated',
         kind: privileged ? 'privileged' : 'ordinary',
         locus: loser.basis.commemoration_locus || (rubrics.commemoration.privileged || {}).locus || null,
-        why: loser.properCommemoration ? loser.properCommemoration.what : privileged
-          ? 'a privileged commemoration, made in every Mass'
-          : 'an ordinary commemoration, made at Lauds, at the conventual Mass and at every Low Mass'
+        why: loser.privateOnly ? restricted(rubrics, winner, loser).why
+          : ((rubrics.commemoration || {}).kinds || {}).admitted_why || (privileged
+            ? 'a privileged commemoration, made in every Mass'
+            : 'an ordinary commemoration, made at Lauds, at the conventual Mass and at every Low Mass')
       });
     }
 
@@ -1775,7 +1825,7 @@
       // The ceiling that applied, whether or not it refused anything: "how many
       // collects, and why" is the question this page exists to answer, and the
       // answer is this rule even on a day where nothing was turned away.
-      ceiling: ceiling && !withVigil && !privateRosary
+      ceiling: ceiling && !withVigil && !privateRosary && !(ceiling.max === 0 && admitted.length)
         ? {
             clause: ceiling.clause || null,
             max: ceiling.max,
@@ -1805,6 +1855,109 @@
 
   const ORDINALS = ['Collect', 'Second collect', 'Third collect', 'Fourth collect'];
 
+  /**
+   * The prayers the older Missal adds on semidouble and simple days: up to two
+   * for the season, fewer by each commemoration, and one for the dead on free
+   * Mondays and the first free feria of a month. The Mass that holds the words
+   * is only named here.
+   */
+  function withSeasonalPrayers(input, owner, branch) {
+    const rubrics = input.rubrics, isoDate = input.date;
+    const rule = (rubrics.orations || {}).seasonal;
+    const placed = (rubrics.orations || {}).placed_commemorations;
+    if (!rule || !placed || !branch.winner || !((branch.orations || {}).low_mass || []).length) return branch;
+    const days = branch.orations.low_mass.map(function (row) {
+      return branch.candidates.find(function (one) { return one.id === row.of; }) || {};
+    });
+    days[0] = branch.winner;
+    if (!rule.rites.includes(branch.winner.basis) ||
+        days.some(function (one) { return one.basis && !rule.rites.includes(one.basis); })) return branch;
+    const among = function (list) {
+      return days.some(function (one) { return list.includes(one.basis); });
+    };
+    const commemorated = days.length - 1;
+    const easter = anchor(owner, 'easter');
+    const period = rule.periods.find(function (one) {
+      return one.dates ? inWindow(monthDay(isoDate), one.dates[0], one.dates[1])
+        : one.easter_days ? Boolean(easter) && isoDate >= shift(easter, one.easter_days[0]) && isoDate <= shift(easter, one.easter_days[1])
+          : one.seasons.includes(branch.season);
+    });
+    const units = [];
+    if (period && !(days.some(function (one) { return one.nature === 'sunday'; }) && among(rule.octaves))) {
+      const special = rule.our_lady_and_all_saints;
+      const single = period.prayers.length === 1;
+      const ours = !single && (among(special.bases) || days.some(function (one) { return special.masses.includes(one.key); }));
+      const own = period.in_octaves_and_vigils && (among(rule.octaves) || among(rule.vigils));
+      const list = ours ? special.prayers : own ? period.in_octaves_and_vigils : period.prayers;
+      const locus = [rule.locus, ours ? special.locus : period.locus].join('; ');
+      list.slice(0, Math.max(0, list.length - commemorated)).forEach(function (id) {
+        units.push(Object.assign({kind: 'seasonal prayer', why: rule.why, locus: locus}, rule.prayers[id]));
+      });
+    }
+    const dead = rule.dead;
+    if (freeForTheDead(input, branch, dead, rule.vigils)) {
+      const last = units.length ? units.length - 1 : 0;
+      units.splice(last, 0, {kind: 'seasonal prayer', why: dead.why, locus: dead.locus, source_key: dead.source_key,
+        prayer: dead.prayer, of_name: dead.of_name, private_only: dead.note});
+    }
+    if (!units.length) return branch;
+    ['low_mass', 'sung_non_conventual'].forEach(function (form) {
+      const series = branch.orations[form];
+      if (!series || !series.length) return;
+      units.forEach(function (unit) {
+        series.push(Object.assign({position: series.length + 1, label: ORDINALS[series.length] || 'Further collect',
+          of: null, conclusion: 'a second conclusion'}, unit));
+      });
+    });
+    if (!branch.oration_execution) branch.oration_execution = {
+      scope: 'dated-mass-of-office', occasion: 'commemorations-of-the-day',
+      principal: branch.orations.low_mass[0].source_key, commemorated: [], slots: placed.slots, locus: placed.locus,
+      lessons: placed.multiple_lessons, ...printedPrayers(placed, branch.orations.low_mass[0].source_key)
+    };
+    return branch;
+  }
+
+  /** The names under which a Mass itself prints the prayers of its commemorations. */
+  function printedPrayers(placed, mass) {
+    const printed = placed.printed && placed.printed.masses[mass];
+    return printed ? {printed: printed} : {};
+  }
+
+  /** Whether the prayer for the dead is added: see `dead` in the rules. */
+  function freeForTheDead(input, branch, dead, vigils) {
+    const bare = {};
+    const branchOn = function (date) {
+      if (date === input.date) return branch;
+      if (!bare[date]) {
+        const derived = deriveWithSelection({date: date, year: input.year, rubrics: input.rubrics}, null, {bare: true});
+        bare[date] = derived.options.find(function (one) { return one.option === branch.option; }) || derived.options[0];
+      }
+      return bare[date];
+    };
+    const feria = function (date) {
+      const one = branchOn(date);
+      return Boolean(one.winner) && dead.offices.includes(one.winner.basis);
+    };
+    // The first feria after an impeded Sunday takes the Sunday's Mass.
+    const free = function (date) {
+      if (!feria(date) || branchOn(date).candidates.some(function (one) { return vigils.includes(one.basis); })) return false;
+      const sunday = shift(date, -WEEKDAYS.indexOf(weekdayOf(date)));
+      if (sunday.slice(0, 4) !== date.slice(0, 4)) return true;
+      const office = branchOn(sunday).winner;
+      if (office && office.nature === 'sunday') return true;
+      for (let day = shift(sunday, 1); day < date; day = shift(day, 1)) if (feria(day)) return true;
+      return false;
+    };
+    const date = input.date;
+    if (!feria(date)) return false;
+    if (weekdayOf(date) === WEEKDAYS[1] && !dead.monday_not_in.includes(branch.season) && free(date)) return true;
+    if (dead.months_without.includes(date.slice(5, 7)) || dead.month_not_in.includes(branch.season) || !free(date)) return false;
+    for (let day = date.slice(0, 8) + '01'; day < date; day = shift(day, 1)) {
+      if (!dead.month_not_in.includes(branchOn(day).season) && free(day)) return false;
+    }
+    return true;
+  }
+
   function orationsFrom(rubrics, winner, commemorations, groups) {
     if (!winner) return [];
     const cap = ((rubrics.orations || {}).absolute_cap || {}).value || null;
@@ -1829,7 +1982,8 @@
         kind: one.basis.commemoration === 'privileged' ? 'privileged commemoration' : 'ordinary commemoration',
         why: one.basis.why,
         locus: one.basis.commemoration_locus || null,
-        conclusion: 'a second conclusion'
+        conclusion: 'a second conclusion',
+        ...(one.privateOnly ? {private_only: ((rubrics.commemoration || {}).restricted || {}).private_note} : {})
       });
     });
     (groups || []).forEach(function (group) {
@@ -1989,7 +2143,7 @@
         add({
           id: one.id, key: one.key, label: one.name, state: 'unresolved',
           locus: candidateLocus(one),
-          why: 'this date is not settled here, so nothing on it is stated to be the Mass'
+          why: 'which Mass is said on this day is left open here'
         });
       }
       return out;
@@ -2002,8 +2156,8 @@
         key: held && held.key ? held.key : winner.key,
         label: held && held.kind === 'borrowed' ? held.name : winner.name,
         state: 'said',
-        locus: (winner.impliedBy && winner.impliedBy.free_octave_mass || {}).locus || candidateLocus(winner),
-        why: (winner.impliedBy && winner.impliedBy.free_octave_mass || {}).why || candidateWhy(winner)
+        locus: candidateLocus(winner),
+        why: candidateWhy(winner)
       });
     } else {
       // A rubrically authorized choice is settled precisely because it is not
@@ -2050,6 +2204,8 @@
         label: candidate.name,
         state: one.disposition === 'unresolved' ? 'unresolved' :
           (one.disposition === 'commemorated' || one.disposition === 'attached' ? 'commemorated' : 'displaced'),
+        // Its Collect may be taken; the rest of its Mass is not said today.
+        ...(one.disposition === 'reduced' ? {collect_only: true} : {}),
         disposition: one.disposition,
         locus: one.locus || null,
         why: one.why
@@ -2306,9 +2462,7 @@
       unsettled.push({
         what: orphanBorrow.name,
         why:
-          'this date borrows a formulary under RGMR 299, and no rule in this source ' +
-          'constitutes the liturgical day it would be the Mass of. A borrowed ' +
-          'formulary is a Mass, never a day, so nothing here names the day.'
+          'this Mass is said on this date, but the day itself is not named here'
       });
     }
     // A date can carry entries and still constitute no day: a commemoration the
@@ -2317,18 +2471,15 @@
     // must be said, not rendered as an empty argument.
     if (!ranked.winner && !ranked.choice && !unsettled.length) {
       unsettled.push({
-        what: isoDate,
+        what: 'This date',
         why: effectiveCandidates.length
-          ? 'nothing on this date competes for the day: what the index carries here ' +
-            'occupies no row of the table, and no rule in this source constitutes a ' +
-            'day for it. The calendar index, not the rubrics, is what is missing.'
-          : 'this calendar index carries no mass for this date, and no rule in this ' +
-            'source constitutes a day for it.'
+          ? 'the calendar gives only commemorations here; the Mass of the day is missing'
+          : 'the calendar gives no Mass for this date'
       });
     }
     let winner = ranked.winner;
     const losers = (ranked.contest || []).filter((one) => one !== winner)
-      .concat(ranked.aside || []);
+      .concat(ranked.aside || [], litanyCommemoration(rubrics, winner, effectiveCandidates));
 
     const pairs = inseparablePairs(rubrics);
     let low = winner ? disposeWithInseparable(rubrics, winner, losers, owner, isoDate, false, remarks, pairs,
@@ -2384,24 +2535,22 @@
     const rosaryRule = (rubrics.commemoration || {}).rosary_private_mass;
     const rosaryOffice = rosaryRule && winner && winner.source === 'index' &&
       winner.key === rosaryRule.principal && monthDay(isoDate) === rosaryRule.month_day;
+    const placed = winner && (rubrics.orations || {}).placed_commemorations;
     const ceilings = commemorates
       ? { low_mass: low.ceiling, sung_non_conventual: sung ? sung.ceiling : null }
       : null;
 
-    // The postconciliar rite adds nothing to its one collect, but a memorial
-    // reduced on a privileged weekday may supply it. That is a substitution and
+    // The postconciliar rite adds nothing to its one collect, but on a
+    // privileged weekday a memorial may supply it. That is a substitution and
     // must never be rendered as a second oration.
-    if (!commemorates && orations.all.length) {
-      const reduced = low.losers.filter((one) => one.disposition === 'reduced');
-      const qualification = (rubrics.commemoration || {}).surviving_qualification || null;
-      if (reduced.length && qualification) {
-        orations.all[0].alternative = {
-          of: reduced[0].id,
-          of_name: reduced[0].candidate.name,
-          locus: qualification.locus,
-          what: qualification.what
-        };
-      }
+    const collects = commemorates || !orations.all.length ? [] :
+      low.losers.filter((one) => one.disposition === 'reduced' && collectOnly(rubrics, winner, one.candidate));
+    if (collects.length) {
+      const rule = rubrics.commemoration.surviving_qualification;
+      orations.all[0].alternatives = collects.map((one) => ({
+        of: one.id, source_key: candidateFormularyKey(one.candidate), of_name: one.candidate.name,
+        locus: rule.locus, what: rule.what
+      }));
     }
 
     const overOfThePeople = (rubrics.orations || {}).prayer_over_the_people || null;
@@ -2504,10 +2653,11 @@
             required: true,
             among: ranked.choice.map((one) => {
               const key = candidateFormularyKey(one);
-              return { id: key, key: key, candidateId: one.id, name: one.name };
+              return { id: key, key: key, candidateId: one.id, name: one.name,
+                ...(one.basis.constitutes_the_day ? {underlying: true} : {}) };
             }),
             locus: choiceLocus(ranked.choice),
-            what: 'one optional memorial may be kept, or all may be omitted in favor of the underlying day'
+            what: 'one of the optional memorials may be kept, or the Mass may be of the weekday'
           }
         : null,
       losers: low.losers.map(function (one) {
@@ -2542,6 +2692,13 @@
       }} : rosaryOffice ? {oration_execution: {
         scope: 'dated-mass-of-office', occasion: 'private-mass-of-the-rosary', principal: rosaryRule.principal,
         commemorated: rosaryRule.ordered, slots: ['Collect', 'Secret', 'Postcommunion'], locus: rosaryRule.locus
+      }} : placed && low.commemorations.length ? {oration_execution: {
+        scope: 'dated-mass-of-office', occasion: 'commemorations-of-the-day', principal: candidateOrationKey(winner),
+        commemorated: low.commemorations.map(candidateOrationKey), slots: placed.slots, locus: placed.locus,
+        lessons: placed.multiple_lessons, ...printedPrayers(placed, candidateOrationKey(winner))
+      }} : collects.length ? {oration_execution: {
+        scope: 'dated-mass-of-office', occasion: 'collect-of-a-memorial', principal: candidateOrationKey(winner),
+        slots: ['Collect'], locus: rubrics.commemoration.surviving_qualification.locus
       }} : {}),
       ceilings: ceilings,
       extras: extras,
@@ -2611,9 +2768,10 @@
         // RGMR 270: the Mass agrees with the Office of the day. A day with a
         // Mass of its own — the Office of Our Lady on Saturday — takes that
         // one; every other implied day keeps its row and borrows a formulary.
-        // The independently reviewed recovery concerns the 1962 ferial
-        // appointment. Other recensions retain their existing source context.
-        const ferial = rubrics.calendar === 'roman-1962'
+        // The 1920 book takes a commemorated feria's prayers from the same Mass
+        // ("similiter sumuntur Orationes de Dominica", Bonn PDF 108).
+        const ferial = rubrics.calendar === 'roman-1962' ||
+          (rubrics.calendar === 'roman-pre-1955' && implied.basis.commemoration !== 'none')
           ? indexedFerialFormularies(year, rubrics, isoDate).filter(keep) : takes;
         if (ferial.length > 1) {
           throw new Error('an implied day has more than one source-appointed ferial formulary');
@@ -2633,7 +2791,10 @@
     // after the Ascension the tag is only ever on the borrowing — so they are
     // read for the branch split even though they are no longer candidates.
     const options = optionsToDerive(year, inscribed.concat(borrowed));
-    const branches = options.length ? options.map(branchOf) : [branchOf(null)];
+    const seasonal = function (branch) {
+      return internalOpts && internalOpts.bare || skipVigil ? branch : withSeasonalPrayers(input, owner, branch);
+    };
+    const branches = (options.length ? options.map(branchOf) : [branchOf(null)]).map(seasonal);
     const epiphanyDates = januaryEpiphanyDates(year, isoDate);
 
     return {
@@ -2720,7 +2881,9 @@
     const additions = selection.prayers.map(function (prayer) {
       const slot = seats[prayer.role].split('/').pop();
       return {id: ['january-prayer', 'postconciliar', selection.weekday, selection.phase, slot].join('/'),
-        kind: 'january-prayer', editionSlotLabel: prayer.role, prayer: prayer, januarySource: source};
+        kind: 'january-prayer', editionSlotLabel: prayer.role, prayer: prayer, januarySource: source,
+        // The frame leaves out the empty place that a seated prayer fills.
+        seat: {id: slot, anchor: seats[prayer.role], where: 'after', placement: 'seated'}};
     });
     if (events.some(event => event.kind === 'ordinary-element')) {
       const anchors = new Map(additions.map(event => ['ordinary-element/' + seats[event.editionSlotLabel], event]));
@@ -2949,10 +3112,16 @@
     const appointed = common.propers.map(function (proper, index) { return {proper: proper, index: index}; })
       .filter(function (row) { return !grouped.has(row.proper.name) || included.has(row.proper.name); });
     const existing = appointed.filter(function (row) { return row.proper.name !== selection.proper; });
-    if (!Array.isArray(rows) || rows.length !== existing.length || rows.length !== mass.propers.length ||
-        rows.some(function (row, index) {
+    // The Mass has the prayer with the words of the place in brackets. The one
+    // for the stated place takes its seat.
+    const place = Object.values(common.common_sets[selection.target.group].options).flat();
+    const held = Array.isArray(rows) ? rows.filter(function (row) { return !place.includes(row.proper.name); }) : [];
+    if (held.length !== existing.length || rows.length !== mass.propers.length ||
+        rows.some(function (row) {
           return !Number.isInteger(row.sourceIndex) || row.sourceIndex < 0 ||
-            !same(row.proper, mass.propers[row.sourceIndex]) || row.proper.name !== existing[index].proper.name ||
+            !same(row.proper, mass.propers[row.sourceIndex]);
+        }) || held.some(function (row, index) {
+          return row.proper.name !== existing[index].proper.name ||
             (row.sourceMass && row.sourceMass !== mass.key) ||
             (row.sourceProperIndex !== undefined && row.sourceProperIndex !== row.sourceIndex);
         })) throw new Error('Dedication projection must preserve the exact source-ordered annual formulary');
@@ -2961,9 +3130,9 @@
       if (row.proper.name === selection.proper) return {
         proper: row.proper, sourceIndex: index, sourceMass: common.key, sourceProperIndex: row.index
       };
-      const held = rows[current++];
-      return {proper: held.proper, sourceIndex: index, sourceMass: held.sourceMass || mass.key,
-        sourceProperIndex: held.sourceProperIndex === undefined ? held.sourceIndex : held.sourceProperIndex};
+      const own = held[current++];
+      return {proper: own.proper, sourceIndex: index, sourceMass: own.sourceMass || mass.key,
+        sourceProperIndex: own.sourceProperIndex === undefined ? own.sourceIndex : own.sourceProperIndex};
     });
     return {mass: Object.assign({}, mass, {takes_from: reference,
       propers: projected.map(function (row) { return row.proper; })}), rows: projected};
@@ -2981,7 +3150,6 @@
     projectDedicationAnniversary: projectDedicationAnniversary,
     // Exposed for the page's own labelling; not part of the derivation.
     weekdayOf: weekdayOf,
-    shift: shift,
-    placeWord: placeWord
+    shift: shift
   };
 }));

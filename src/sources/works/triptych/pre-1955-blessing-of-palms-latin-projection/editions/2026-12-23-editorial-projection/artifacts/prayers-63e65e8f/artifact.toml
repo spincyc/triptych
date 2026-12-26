@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.triptych.pre-1955-blessing-of-palms-latin-projection.editorial-projection-2026-12-23.prayers-63e65e8f"
+edition_id = "edition.triptych.pre-1955-blessing-of-palms-latin-projection.editorial-projection-2026-12-23"
+artifact_type = "editorial-projection"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "project-created"
+rights_jurisdiction = "United States"
+rights_basis = "Triptych licenses this editorial transcription and normalization under CC BY 4.0. The words of every text are printed in the public-domain Tours Mame 1922 missal in the same rite."
+provenance = "One agent read every text in full on the page images of both printings. A second agent, without sight of this transcription, read seven texts of the Latin in both printings on the page images. Every word agreed, apart from Bonn’s misprints «inveniantur» and «damantes». No text was taken from an uncorrected machine reading."
+retrieved = "2026-12-23"
+sha256 = "63e65e8f681d53b2ab575b3627f481453e0915b9a87d67ac05ef8019573e54ce"
+byte_size = 9067
+path = "src/sources/works/triptych/pre-1955-blessing-of-palms-latin-projection/editions/2026-12-23-editorial-projection/artifacts/prayers-63e65e8f/prayers.txt"
+projected_from = ["artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+transformation = "Join line wraps, remove stress accents, expand ligatures and correct the misprints that the provenance ledger names. Keep Bonn’s pointing, spelling and printed conclusion. No abbreviated conclusion is expanded."
+indexable = true
+encoding = "utf-8"

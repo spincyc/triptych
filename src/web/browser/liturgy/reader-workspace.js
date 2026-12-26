@@ -1,9 +1,11 @@
-/* Orthogonal non-blocking reader workbench for Day and Propers entrances.
- * Adds a calm 4-axis bar, persistent active-witness chip/popover, live
- * orthogonal reading layers, independent Left Contents Wing with scroll-spy,
- * Right Inspector Wing (Edition, Sources, Cross-Refs, Share), and canonical
- * Scripture -> Catena & Source Library cross-references without modal blackout,
- * URL hash drift, or altering the four-action shell contract.
+/* The one toolbar of the Day and Propers readers, and its two side panels.
+ *
+ * From 72rem it is a single row that stays in view: the date (or the Mass),
+ * the edition, the four modes, the language, Settings and Contents. Below that
+ * the bottom dock keeps its four actions and this bar holds only the date and
+ * the language; the edition and formulary chips then sit under the title.
+ * Every control forwards to the action that owns it. This module keeps no
+ * liturgical state and writes only its own panel record.
  */
 'use strict';
 
@@ -26,16 +28,6 @@
     { id: 'xrefs', label: 'Cross-Refs' },
     { id: 'share', label: 'Share' }
   ]);
-  const EDITION_SHORT = Object.freeze({
-    'roman-1962': '1962',
-    'postconciliar': 'Postconciliar',
-    'roman-pre-1955': 'Pre-1955'
-  });
-  const EDITION_FULL = Object.freeze({
-    'roman-1962': 'Roman Missal (1962)',
-    'postconciliar': 'Postconciliar Roman Missal',
-    'roman-pre-1955': 'Pre-1955 Roman Missal'
-  });
   const SHORT_DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
   const SHORT_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   const VULGATE_BIBLES = new Set(['douay-rheims', 'douay-rheims-american-1899', 'clementine-vulgate', 'torres-amat']);
@@ -256,8 +248,11 @@
     const entrance = shell.dataset.entrance === 'propers' ? 'propers' : 'day';
     const wideDesktopQuery = typeof win.matchMedia === 'function'
       ? win.matchMedia('(min-width: 86rem)') : { matches: false };
-    const reducedMotionQuery = typeof win.matchMedia === 'function'
-      ? win.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
+
+    const Preferences = win.TriptychReaderPreferences;
+    function settings() {
+      return win.TriptychReaderSettings && win.TriptychReaderSettings.current();
+    }
 
     const saved = readStorage(win);
     const ui = {
@@ -338,6 +333,8 @@
     }
 
     function navigateWithHash(updates, removals) {
+      const snap = currentSnapshot();
+      if (Preferences) Preferences.rememberChange(win, updates, snap && snap.state);
       ui.pendingAnchor = captureReadingAnchor();
       const url = new URL(win.location.href);
       const params = new URLSearchParams(url.hash.replace(/^#/, ''));
@@ -357,25 +354,18 @@
 
     function selectWitness(witnessId, orationLang) {
       closePopover();
-      const lang = orationLang || 'en';
-      if (lang === 'la') {
-        navigateWithHash({ orations: 'la' }, ['translation-witness', '_candidate-translation-witness']);
-        return;
-      }
-      const updates = { orations: lang };
-      const removals = ['_candidate-translation-witness'];
-      if (witnessId) updates['translation-witness'] = witnessId;
-      else removals.push('translation-witness');
-      navigateWithHash(updates, removals);
+      // No witness: each text in the version held for it.
+      navigateWithHash({ orations: orationLang || 'en', 'translation-witness': witnessId || null },
+        ['_candidate-translation-witness']);
     }
 
     /* ------------------------------------------------------------------
-     * Build 4-Axis Workspace Bar DOM
+     * Build the toolbar
      * ------------------------------------------------------------------ */
     const bar = doc.createElement('div');
     bar.className = 'reader-workspace-bar';
     bar.setAttribute('role', 'region');
-    bar.setAttribute('aria-label', 'Reader workbench');
+    bar.setAttribute('aria-label', 'Reader toolbar');
 
     const inner = doc.createElement('div');
     inner.className = 'ws-bar-inner';
@@ -383,7 +373,8 @@
     const leftAxis = doc.createElement('div');
     leftAxis.className = 'ws-axis-left';
 
-    // Axis 1: Compact Locus / Date Cluster
+    // Date and its two steps. Today stands after them, never between: its
+    // appearance must not move Next from under the reader's finger.
     const locusCluster = doc.createElement('div');
     locusCluster.className = 'ws-date-cluster';
     let prevDayBtn = null;
@@ -406,10 +397,10 @@
       locusChip.type = 'button';
       locusChip.className = 'ws-locus-chip';
       locusChip.title = 'Change date, missal, or texts';
+      locusChip.setAttribute('aria-haspopup', 'dialog');
       locusChip.textContent = 'Date';
       locusChip.addEventListener('click', function () {
-        const act = shell.querySelector('[data-reader-action="date"]');
-        if (act) act.click();
+        forward('date', locusChip);
       });
 
       todayBtn = doc.createElement('button');
@@ -433,22 +424,27 @@
         if (btn) btn.click();
       });
 
-      locusCluster.append(prevDayBtn, locusChip, todayBtn, nextDayBtn);
+      locusCluster.append(prevDayBtn, locusChip, nextDayBtn);
     } else {
       locusChip = doc.createElement('button');
       locusChip.type = 'button';
       locusChip.className = 'ws-locus-chip';
-      locusChip.title = 'Browse or search formularies';
-      locusChip.textContent = 'Browse formularies';
+      locusChip.title = 'Choose or search for a Mass';
+      locusChip.setAttribute('aria-haspopup', 'dialog');
+      locusChip.textContent = 'Choose a Mass';
       locusChip.addEventListener('click', function () {
-        const act = shell.querySelector('[data-reader-action="browse"]');
-        if (act) act.click();
+        forward('browse', locusChip);
       });
       locusCluster.appendChild(locusChip);
     }
     leftAxis.appendChild(locusCluster);
+    if (todayBtn) leftAxis.appendChild(todayBtn);
 
-    // Axis 1b: Formularies & Mass Forms Config Chip + Non-Blocking Popover
+    // Edition and formulary chips: in the bar when it is wide, under the
+    // title otherwise. Each popover is anchored to its own chip.
+    const chips = doc.createElement('div');
+    chips.className = 'ws-chips';
+
     const formularyWrap = doc.createElement('div');
     formularyWrap.className = 'ws-formulary-wrap';
 
@@ -464,7 +460,7 @@
     formularyPopover.id = 'workspace-formulary-popover';
     formularyPopover.className = 'workspace-popover';
     formularyPopover.setAttribute('role', 'region');
-    formularyPopover.setAttribute('aria-label', 'Formularies and Mass forms');
+    formularyPopover.setAttribute('aria-label', 'Masses and Mass forms');
     formularyPopover.tabIndex = -1;
     formularyPopover.hidden = true;
 
@@ -476,10 +472,8 @@
       event.stopPropagation();
     });
 
-    formularyWrap.appendChild(formularyChip);
-    leftAxis.appendChild(formularyWrap);
+    formularyWrap.append(formularyChip, formularyPopover);
 
-    // Axis 2: Persistent Active Edition & Witness Chip + Non-Blocking Popover
     const witnessWrap = doc.createElement('div');
     witnessWrap.className = 'ws-witness-wrap';
 
@@ -495,7 +489,7 @@
     popover.id = 'workspace-witness-popover';
     popover.className = 'workspace-popover';
     popover.setAttribute('role', 'region');
-    popover.setAttribute('aria-label', 'Translation witness selector');
+    popover.setAttribute('aria-label', 'Edition and version');
     popover.tabIndex = -1;
     popover.hidden = true;
 
@@ -507,10 +501,9 @@
       event.stopPropagation();
     });
 
-    witnessWrap.appendChild(witnessChip);
-    leftAxis.appendChild(witnessWrap);
+    witnessWrap.append(witnessChip, popover);
+    chips.append(witnessWrap, formularyWrap);
 
-    // Axis 3 & 4: Right side — Mode pills, Orthogonal Layers, Text Size, Wings
     const rightAxis = doc.createElement('div');
     rightAxis.className = 'ws-axis-right';
 
@@ -529,8 +522,7 @@
       btn.textContent = pair[1];
       btn.addEventListener('click', function () {
         if (pair[0] === 'compare') {
-          const modeAction = shell.querySelector('[data-reader-action="mode"]');
-          if (modeAction) modeAction.click();
+          forward('mode', btn);
           const cmpBtn = doc.querySelector('#mode-surface [data-mode="compare"]');
           if (cmpBtn) cmpBtn.click();
           return;
@@ -543,108 +535,36 @@
     });
     rightAxis.appendChild(modeGroup);
 
-    const sepLayers = doc.createElement('span');
-    sepLayers.className = 'ws-sep';
-    sepLayers.setAttribute('aria-hidden', 'true');
-    rightAxis.appendChild(sepLayers);
-
-    // Orthogonal Layer Chips
-    const layersGroup = doc.createElement('div');
-    layersGroup.className = 'ws-axis';
-    layersGroup.setAttribute('role', 'group');
-    layersGroup.setAttribute('aria-label', 'Reading layers');
-
-    function toggleModeCheckbox(id, preserveSync) {
-      const box = doc.getElementById(id);
-      if (!box || box.disabled) return;
-      const anchor = captureReadingAnchor();
-      if (preserveSync) {
-        box.checked = !box.checked;
-        box.dispatchEvent(new Event('change', { bubbles: true }));
-        if (typeof win.requestAnimationFrame === 'function') {
-          win.requestAnimationFrame(function () { restoreReadingAnchor(anchor); syncWorkspace(); });
-        } else {
-          restoreReadingAnchor(anchor);
-          syncWorkspace();
-        }
-      } else {
-        ui.pendingAnchor = anchor;
-        box.checked = !box.checked;
-        box.dispatchEvent(new Event('change', { bubbles: true }));
-      }
-    }
-
-    function makeLayerChip(key, label, title, onToggle) {
+    // One language control. It writes the keys Settings lists separately.
+    const languageGroup = doc.createElement('div');
+    languageGroup.className = 'ws-mode-group ws-language-group';
+    languageGroup.setAttribute('role', 'group');
+    languageGroup.setAttribute('aria-label', 'Language');
+    const languageButtons = new Map();
+    [['translation', 'English'], ['latin', 'Latin'], ['both', 'Both']].forEach(function (pair) {
       const btn = doc.createElement('button');
       btn.type = 'button';
-      btn.className = 'ws-layer-chip';
-      btn.dataset.workspaceLayer = key;
+      btn.className = 'ws-mode-pill';
+      btn.dataset.workspaceLanguage = pair[0];
       btn.setAttribute('aria-pressed', 'false');
-      btn.textContent = label;
-      btn.title = title;
-      btn.hidden = true;
-      btn.addEventListener('click', onToggle);
-      layersGroup.appendChild(btn);
-      return btn;
-    }
-
-    const chipLatin = makeLayerChip('latin', 'Latin', 'Show Latin alongside translated prayers', function () {
-      toggleModeCheckbox('mode-text-display', false);
+      btn.textContent = pair[1];
+      btn.addEventListener('click', function () {
+        if (settings()) settings().chooseLanguage(pair[0]);
+      });
+      languageGroup.appendChild(btn);
+      languageButtons.set(pair[0], btn);
     });
-    const chipVulgate = makeLayerChip('vulgate', 'Vulgate', 'Show Clementine Vulgate alongside Scripture', function () {
-      toggleModeCheckbox('mode-scripture-companion', false);
-    });
-    const chipRubrics = makeLayerChip('rubrics', 'Rubrics', 'Show or hide Ordinary rubrics', function () {
-      toggleModeCheckbox('mode-rubrics', true);
-    });
-    const chipSources = makeLayerChip('sources', 'Sources', 'Show inline source notes beside prayers', function () {
-      toggleModeCheckbox('mode-inline-sources', true);
-    });
-    const chipWhy = entrance === 'day'
-      ? makeLayerChip('why', 'Why this Mass', 'Show calendar precedence and rubric reasoning', function () {
-        toggleModeCheckbox('mode-why', false);
-      }) : null;
-    rightAxis.appendChild(layersGroup);
 
-    // Compact Text Size stepper (A- / A+)
-    const sizeGroup = doc.createElement('div');
-    sizeGroup.className = 'ws-size-group';
-    sizeGroup.setAttribute('role', 'group');
-    sizeGroup.setAttribute('aria-label', 'Text size');
-    const sizeDown = doc.createElement('button');
-    sizeDown.type = 'button';
-    sizeDown.className = 'ws-size-btn';
-    sizeDown.setAttribute('aria-label', 'Decrease text size');
-    sizeDown.title = 'Decrease text size';
-    sizeDown.textContent = 'A−';
-    const sizeUp = doc.createElement('button');
-    sizeUp.type = 'button';
-    sizeUp.className = 'ws-size-btn';
-    sizeUp.setAttribute('aria-label', 'Increase text size');
-    sizeUp.title = 'Increase text size';
-    sizeUp.textContent = 'A+';
-
-    function stepTextSize(delta) {
-      const sel = doc.getElementById('reader-text-size');
-      if (!sel) return;
-      const idx = sel.selectedIndex + delta;
-      if (idx < 0 || idx >= sel.options.length) return;
-      const anchor = captureReadingAnchor();
-      sel.selectedIndex = idx;
-      sel.dispatchEvent(new Event('change', { bubbles: true }));
-      if (typeof win.requestAnimationFrame === 'function') {
-        win.requestAnimationFrame(function () { restoreReadingAnchor(anchor); syncSizeButtons(); });
-      }
-    }
-    sizeDown.addEventListener('click', function () { stepTextSize(-1); });
-    sizeUp.addEventListener('click', function () { stepTextSize(1); });
-    sizeGroup.append(sizeDown, sizeUp);
-    rightAxis.appendChild(sizeGroup);
-
-    const sepWings = doc.createElement('span');
-    sepWings.className = 'ws-sep';
-    sepWings.setAttribute('aria-hidden', 'true');
-    rightAxis.appendChild(sepWings);
+    const settingsBtn = doc.createElement('button');
+    settingsBtn.type = 'button';
+    settingsBtn.className = 'ws-wing-toggle ws-settings-btn';
+    settingsBtn.dataset.readerSettingsOpen = '';
+    settingsBtn.setAttribute('aria-haspopup', 'dialog');
+    settingsBtn.setAttribute('aria-controls', 'settings-surface');
+    settingsBtn.setAttribute('aria-expanded', 'false');
+    settingsBtn.setAttribute('aria-label', 'Settings');
+    settingsBtn.title = 'Settings: languages, text size, notes';
+    settingsBtn.textContent = 'Aa';
 
     // Independent Wing Toggles
     const wingsGroup = doc.createElement('div');
@@ -657,10 +577,11 @@
     contentsWingBtn.className = 'ws-wing-toggle';
     contentsWingBtn.setAttribute('aria-expanded', 'false');
     contentsWingBtn.setAttribute('aria-controls', 'workspace-contents-wing');
-    contentsWingBtn.textContent = 'Outline';
-    contentsWingBtn.title = 'Toggle persistent Contents outline panel';
+    contentsWingBtn.textContent = 'Contents';
+    contentsWingBtn.title = 'Show or hide the parts of this Mass';
     contentsWingBtn.addEventListener('click', function () {
       setContentsWing(!ui.contentsOpen);
+      if (ui.contentsOpen) contentsWing.focus({ preventScroll: true });
     });
 
     const inspectorWingBtn = doc.createElement('button');
@@ -668,18 +589,41 @@
     inspectorWingBtn.className = 'ws-wing-toggle';
     inspectorWingBtn.setAttribute('aria-expanded', 'false');
     inspectorWingBtn.setAttribute('aria-controls', 'workspace-inspector-wing');
-    inspectorWingBtn.textContent = 'Inspector';
-    inspectorWingBtn.title = 'Toggle persistent Edition, Sources, Cross-Refs, and Share panel';
+    inspectorWingBtn.textContent = 'Sources';
+    inspectorWingBtn.title = 'Show or hide the edition, its sources, and links';
     inspectorWingBtn.addEventListener('click', function () {
       setInspectorWing(!ui.inspectorOpen);
+      if (ui.inspectorOpen) inspectorWing.focus({ preventScroll: true });
     });
 
     wingsGroup.append(contentsWingBtn, inspectorWingBtn);
-    rightAxis.appendChild(wingsGroup);
+    rightAxis.append(languageGroup, settingsBtn, wingsGroup);
 
     inner.append(leftAxis, rightAxis);
-    bar.append(inner, formularyPopover, popover);
+    bar.append(inner);
     masthead.after(bar);
+
+    const identity = shell.querySelector('.reader-identity');
+    const oneRowQuery = typeof win.matchMedia === 'function'
+      ? win.matchMedia('(min-width: 72rem)') : { matches: true };
+    function placeChips() {
+      const coverage = identity && identity.querySelector('.reader-first, .reader-by-name, .reader-coverage');
+      if (oneRowQuery.matches || !identity) leftAxis.appendChild(chips);
+      else identity.insertBefore(chips, coverage);
+    }
+    placeChips();
+    if (typeof oneRowQuery.addEventListener === 'function') {
+      oneRowQuery.addEventListener('change', function () {
+        closePopover();
+        closeFormularyPopover();
+        // The panels and their two toggles belong to the wide layout alone.
+        if (!oneRowQuery.matches) {
+          setContentsWing(false, false);
+          setInspectorWing(false, ui.inspectorTab, false);
+        }
+        placeChips();
+      });
+    }
 
     /* ------------------------------------------------------------------
      * Build Left Non-Modal Contents Wing & Right Non-Modal Inspector Wing
@@ -688,6 +632,7 @@
     contentsWing.id = 'workspace-contents-wing';
     contentsWing.dataset.workspacePanel = 'contents';
     contentsWing.setAttribute('aria-label', 'Mass outline');
+    contentsWing.tabIndex = -1;
     contentsWing.hidden = true;
 
     const contentsHead = doc.createElement('header');
@@ -695,7 +640,7 @@
     const contentsTitleWrap = doc.createElement('div');
     const contentsHeading = doc.createElement('h2');
     contentsHeading.className = 'ws-panel-title';
-    contentsHeading.textContent = 'Outline';
+    contentsHeading.textContent = 'Contents';
     const contentsCount = doc.createElement('span');
     contentsCount.className = 'ws-panel-count';
     contentsHeading.appendChild(contentsCount);
@@ -703,7 +648,7 @@
     const contentsClose = doc.createElement('button');
     contentsClose.type = 'button';
     contentsClose.className = 'ws-panel-close';
-    contentsClose.setAttribute('aria-label', 'Close Outline panel');
+    contentsClose.setAttribute('aria-label', 'Close Contents panel');
     contentsClose.textContent = '×';
     contentsClose.addEventListener('click', function () {
       setContentsWing(false);
@@ -719,18 +664,19 @@
     const inspectorWing = doc.createElement('aside');
     inspectorWing.id = 'workspace-inspector-wing';
     inspectorWing.dataset.workspacePanel = 'inspector';
-    inspectorWing.setAttribute('aria-label', 'Reader inspector');
+    inspectorWing.setAttribute('aria-label', 'Sources and links');
+    inspectorWing.tabIndex = -1;
     inspectorWing.hidden = true;
 
     const inspectorHead = doc.createElement('header');
     inspectorHead.className = 'ws-panel-head';
     const inspectorHeading = doc.createElement('h2');
     inspectorHeading.className = 'ws-panel-title';
-    inspectorHeading.textContent = 'Inspector';
+    inspectorHeading.textContent = 'Sources and links';
     const inspectorClose = doc.createElement('button');
     inspectorClose.type = 'button';
     inspectorClose.className = 'ws-panel-close';
-    inspectorClose.setAttribute('aria-label', 'Close Inspector panel');
+    inspectorClose.setAttribute('aria-label', 'Close Sources panel');
     inspectorClose.textContent = '×';
     inspectorClose.addEventListener('click', function () {
       setInspectorWing(false);
@@ -741,7 +687,7 @@
     const tabBar = doc.createElement('div');
     tabBar.className = 'ws-tabs';
     tabBar.setAttribute('role', 'tablist');
-    tabBar.setAttribute('aria-label', 'Inspector sections');
+    tabBar.setAttribute('aria-label', 'Sources sections');
     const tabButtons = new Map();
     TABS.forEach(function (tab, idx) {
       const btn = doc.createElement('button');
@@ -782,7 +728,8 @@
     inspectorBody.setAttribute('aria-labelledby', 'ws-tab-' + ui.inspectorTab);
 
     inspectorWing.append(inspectorHead, tabBar, inspectorBody);
-    shell.append(contentsWing, inspectorWing);
+    // The panels stand over the page's sides, but Tab reaches them from their buttons.
+    bar.after(contentsWing, inspectorWing);
 
     /* ------------------------------------------------------------------
      * Wing & Popover State Controllers
@@ -803,10 +750,7 @@
       contentsWingBtn.setAttribute('aria-expanded', String(ui.contentsOpen));
       shell.dataset.workspaceContents = ui.contentsOpen ? 'open' : 'closed';
       if (persist !== false && isWideDesktop()) persistPrefs();
-      if (ui.contentsOpen) {
-        syncContentsWing();
-        updateScrollSpy();
-      }
+      syncContentsWing();
     }
 
     function setInspectorWing(open, tabId, persist) {
@@ -827,18 +771,18 @@
       if (ui.inspectorOpen) renderInspector();
     }
 
+    /** Below its own chip, inside the window on either side. */
     function positionPopover(popEl, chipEl) {
-      if (typeof win.matchMedia === 'function' && win.matchMedia('(min-width: 56rem)').matches &&
-          typeof chipEl.getBoundingClientRect === 'function' && typeof bar.getBoundingClientRect === 'function') {
-        const chipRect = chipEl.getBoundingClientRect();
-        const barRect = bar.getBoundingClientRect();
-        const popW = popEl.offsetWidth || 360;
-        const rawLeft = chipRect.left - barRect.left;
-        const maxLeft = Math.max(12, barRect.width - popW - 12);
-        popEl.style.left = Math.max(12, Math.min(rawLeft, maxLeft)) + 'px';
-      } else {
-        popEl.style.left = '';
-      }
+      if (typeof chipEl.getBoundingClientRect !== 'function') return;
+      const chip = chipEl.getBoundingClientRect();
+      const wrap = chipEl.parentElement.getBoundingClientRect();
+      const width = popEl.offsetWidth || 360;
+      const edge = 12;
+      const left = Math.max(edge, Math.min(chip.left, doc.documentElement.clientWidth - width - edge));
+      popEl.style.left = (left - wrap.left) + 'px';
+      const dock = shell.querySelector('.reader-actions');
+      const floor = dock && !oneRowQuery.matches ? dock.getBoundingClientRect().top : win.innerHeight;
+      popEl.style.maxHeight = Math.max(160, floor - chip.bottom - 2 * edge) + 'px';
     }
 
     function closePopover() {
@@ -899,6 +843,15 @@
         event.preventDefault();
         closeFormularyPopover();
         formularyChip.focus({ preventScroll: true });
+      } else {
+        // A side panel may stay open while one reads: Escape is for the one in use.
+        [[contentsWing, contentsWingBtn, setContentsWing], [inspectorWing, inspectorWingBtn,
+          function (open) { setInspectorWing(open); }]].forEach(function (panel) {
+          if (panel[0].hidden || !(panel[0].contains(doc.activeElement) || panel[1] === doc.activeElement)) return;
+          event.preventDefault();
+          panel[2](false);
+          panel[1].focus({ preventScroll: true });
+        });
       }
     });
 
@@ -992,13 +945,13 @@
           if (both || readingOptions.multiple) {
             const sub = doc.createElement('p');
             sub.className = 'ws-pop-sublabel';
-            sub.textContent = 'Formularies for this date';
+            sub.textContent = 'Masses for this date';
             group.appendChild(sub);
           }
           const list = doc.createElement('div');
           list.className = 'ws-witness-cards';
           list.setAttribute('role', 'group');
-          list.setAttribute('aria-label', branch.territoryLabel ? branch.territoryLabel + ' · Formularies for this date' : 'Formularies for this date');
+          list.setAttribute('aria-label', branch.territoryLabel ? branch.territoryLabel + ' · Masses for this date' : 'Masses for this date');
           branch.readable.forEach(function (entry) {
             const card = doc.createElement(entry.active ? 'div' : 'button');
             card.className = 'ws-witness-card' + (entry.active ? ' is-current' : '');
@@ -1067,7 +1020,7 @@
       const h = doc.createElement('h3');
       h.className = 'ws-pop-title';
       h.textContent = onlyForms ? 'Forms of this Mass'
-        : (onlyReadable ? 'Formularies for this date' : 'Formularies & Mass forms');
+        : (onlyReadable ? 'Masses for this date' : 'Mass forms');
       const sub = doc.createElement('p');
       sub.className = 'ws-pop-sub';
       sub.textContent = snap.date ? compactDateLabel(snap.date) : (snap.mass && snap.mass.name || '');
@@ -1081,11 +1034,10 @@
       const moreBtn = doc.createElement('button');
       moreBtn.type = 'button';
       moreBtn.className = 'ws-pop-action';
-      moreBtn.textContent = entrance === 'day' ? 'All date & edition settings…' : 'Browse & edition settings…';
+      moreBtn.textContent = entrance === 'day' ? 'Date and Mass…' : 'Browse and search…';
       moreBtn.addEventListener('click', function () {
         closeFormularyPopover();
-        const trigger = shell.querySelector('[data-reader-action="' + (entrance === 'day' ? 'date' : 'browse') + '"]');
-        if (trigger) trigger.click();
+        forward(entrance === 'day' ? 'date' : 'browse', formularyChip);
       });
       actions.appendChild(moreBtn);
       formularyPopover.appendChild(actions);
@@ -1094,16 +1046,22 @@
     /* ------------------------------------------------------------------
      * Render Witness Cards (shared by Popover & Inspector Edition tab)
      * ------------------------------------------------------------------ */
-    function buildWitnessCards(witnessInfo, targetLang) {
+    // `reading` is false while the prayers are in Latin: a version offered then
+    // is a way out of Latin, and none of them is the one on the page.
+    function buildWitnessCards(witnessInfo, targetLang, reading) {
       const list = doc.createElement('div');
       list.className = 'ws-witness-cards';
-      const choices = (witnessInfo && witnessInfo.choices) || [];
+      const held = (witnessInfo && witnessInfo.choices) || [];
+      const choices = reading && held.length > 1
+        ? [{ id: '', shortTitle: 'Whichever has the text', countText: 'Each text from a book that has it',
+          active: witnessInfo.unresolved }].concat(held) : held;
       choices.forEach(function (item) {
+        const active = Boolean(reading && item.active);
         const card = doc.createElement('button');
         card.type = 'button';
         card.className = 'ws-witness-card';
         card.dataset.translationWitness = item.id;
-        card.setAttribute('aria-pressed', String(Boolean(item.active)));
+        card.setAttribute('aria-pressed', String(active));
         card.title = item.title || item.fullLabel || item.id;
 
         const top = doc.createElement('span');
@@ -1112,7 +1070,7 @@
         titleNode.className = 'ws-wc-title';
         titleNode.textContent = item.shortTitle || item.title;
         top.appendChild(titleNode);
-        if (item.active) {
+        if (active) {
           const check = doc.createElement('span');
           check.className = 'ws-wc-check';
           check.setAttribute('aria-hidden', 'true');
@@ -1138,7 +1096,7 @@
         const bits = [];
         if (item.countText) bits.push(item.countText);
         if (item.detail) bits.push(item.detail);
-        else if (item.rights) bits.push(humanRights(item.rights));
+        else if (item.rights) bits.push(win.Triptych.rightsWords(item.rights));
         meta.textContent = bits.join(' · ');
         if (bits.length) card.appendChild(meta);
 
@@ -1152,84 +1110,146 @@
 
     function openCompareWitnesses() {
       closePopover();
-      const modeAction = shell.querySelector('[data-reader-action="mode"]');
-      if (modeAction) modeAction.click();
+      forward('mode', witnessChip);
       const cmpBtn = doc.querySelector('#mode-surface [data-mode="compare"]');
       if (cmpBtn) cmpBtn.click();
-      const dim = doc.getElementById('reader-compare-dimension');
-      if (dim) {
+      const optional = win.TriptychReaderOptionalRuntime;
+      // The form may still be loading; its own opening click comes first.
+      (optional ? optional.compare() : Promise.resolve()).then(function () {
+        const dim = doc.getElementById('reader-compare-dimension');
+        if (!dim) return;
         dim.value = 'translation-witness';
         dim.dispatchEvent(new Event('change', { bubbles: true }));
-      }
+      }, function () { /* The form says that it did not load. */ });
+    }
+
+    function versionName(lang) {
+      return lang === 'en' ? 'English version' : win.Triptych.languageName(lang) + ' version';
+    }
+
+    function editionLabel(snap) {
+      return snap && snap.missal ? win.Triptych.missalLabel(snap.missal) : '';
     }
 
     function renderWitnessPopover() {
       const snap = currentSnapshot();
       popover.replaceChildren();
       if (!snap || !snap.state) return;
-      const editionId = snap.state.edition && snap.state.edition.id;
       const orations = snap.state.languages && snap.state.languages.orations || 'la';
-      const head = doc.createElement('div');
-      head.className = 'ws-pop-head';
-      const h = doc.createElement('h3');
-      h.className = 'ws-pop-title';
-      h.textContent = orations === 'la' ? 'Oration language & witnesses' : 'Translation witness';
-      const sub = doc.createElement('p');
-      sub.className = 'ws-pop-sub';
-      sub.textContent = EDITION_FULL[editionId] || editionId || '';
-      head.append(h, sub);
-      popover.appendChild(head);
+
+      const missals = entrance === 'day' && doc.getElementById('reader-missal');
+      const editionId = snap.state.edition && snap.state.edition.id;
+      const heading = doc.createElement('h3');
+      heading.className = 'ws-pop-title';
+      heading.textContent = 'Missal';
+      popover.appendChild(heading);
+      if (missals && missals.options.length > 1) {
+        const list = doc.createElement('div');
+        list.className = 'ws-witness-cards ws-edition-cards';
+        Array.from(missals.options).forEach(function (option) {
+          const card = doc.createElement('button');
+          card.type = 'button';
+          card.className = 'ws-witness-card';
+          card.dataset.edition = option.value;
+          card.setAttribute('aria-pressed', String(option.value === editionId));
+          const top = doc.createElement('span');
+          top.className = 'ws-wc-top';
+          const name = doc.createElement('span');
+          name.className = 'ws-wc-title';
+          name.textContent = option.textContent;
+          top.appendChild(name);
+          if (option.value === editionId) {
+            const check = doc.createElement('span');
+            check.className = 'ws-wc-check';
+            check.setAttribute('aria-hidden', 'true');
+            check.textContent = '✓';
+            top.appendChild(check);
+          }
+          card.appendChild(top);
+          card.addEventListener('click', function () {
+            closePopover();
+            witnessChip.focus({ preventScroll: true });
+            if (settings()) settings().chooseMissal(option.value);
+          });
+          list.appendChild(card);
+        });
+        popover.appendChild(list);
+      } else {
+        const held = doc.createElement('p');
+        held.className = 'ws-note';
+        held.textContent = editionLabel(snap);
+        popover.appendChild(held);
+      }
 
       const activeList = orations !== 'la' ? snap.witnesses : snap.englishWitnesses;
+      const versions = doc.createElement('h3');
+      versions.className = 'ws-pop-title';
+      versions.textContent = orations === 'la' ? 'Read the prayers in English' : versionName(orations);
+      popover.appendChild(versions);
       if (activeList && activeList.choices && activeList.choices.length) {
-        if (orations === 'la') {
-          const intro = doc.createElement('p');
-          intro.className = 'ws-note';
-          intro.textContent = 'Currently reading original Latin. Switch directly to an English witness:';
-          popover.appendChild(intro);
-        }
-        popover.appendChild(buildWitnessCards(activeList, orations === 'la' ? 'en' : orations));
+        popover.appendChild(buildWitnessCards(activeList, orations === 'la' ? 'en' : orations, orations !== 'la'));
       } else {
         const empty = doc.createElement('p');
         empty.className = 'ws-note';
-        empty.textContent = orations === 'la'
-          ? 'Reading original Latin. No held English prayer witnesses are available for this selection.'
+        empty.textContent = snap.outcome === 'unresolved' ? 'Choose a Mass first. The versions of its prayers will stand here.'
           : orations === 'es' ? 'No se dispone de una traducción al español para esta selección.'
-            : 'No public English translation witness is held for this selection.';
-        if (orations === 'es') empty.lang = 'es';
+          : 'No English version of these prayers is held.';
+        if (orations === 'es' && snap.outcome !== 'unresolved') empty.lang = 'es';
         popover.appendChild(empty);
       }
 
       const actions = doc.createElement('div');
       actions.className = 'ws-pop-actions';
-      if (orations !== 'la') {
-        const latinBtn = doc.createElement('button');
-        latinBtn.type = 'button';
-        latinBtn.className = 'ws-pop-action';
-        latinBtn.textContent = 'Switch to Latin';
-        latinBtn.addEventListener('click', function () { selectWitness(null, 'la'); });
-        actions.appendChild(latinBtn);
-      }
-      if (entrance === 'propers' && activeList && activeList.choices && activeList.choices.length >= 2) {
-        const cmpBtn = doc.createElement('button');
-        cmpBtn.type = 'button';
-        cmpBtn.className = 'ws-pop-action';
-        cmpBtn.textContent = 'Compare witnesses';
-        cmpBtn.addEventListener('click', openCompareWitnesses);
-        actions.appendChild(cmpBtn);
+      if (entrance === 'propers') {
+        const browseBtn = doc.createElement('button');
+        browseBtn.type = 'button';
+        browseBtn.className = 'ws-pop-action';
+        browseBtn.textContent = 'Another missal or Mass…';
+        browseBtn.addEventListener('click', function () {
+          closePopover();
+          forward('browse', witnessChip);
+        });
+        actions.appendChild(browseBtn);
+        if (activeList && activeList.choices && activeList.choices.length >= 2) {
+          const cmpBtn = doc.createElement('button');
+          cmpBtn.type = 'button';
+          cmpBtn.className = 'ws-pop-action';
+          cmpBtn.textContent = 'Compare versions';
+          cmpBtn.addEventListener('click', openCompareWitnesses);
+          actions.appendChild(cmpBtn);
+        }
       }
       const moreBtn = doc.createElement('button');
       moreBtn.type = 'button';
       moreBtn.className = 'ws-pop-action';
-      moreBtn.textContent = 'All edition settings…';
+      moreBtn.textContent = 'Settings…';
       moreBtn.addEventListener('click', function () {
         closePopover();
-        const trigger = shell.querySelector('[data-reader-action="' + (entrance === 'day' ? 'date' : 'browse') + '"]');
-        if (trigger) trigger.click();
+        if (settings()) settings().open(witnessChip);
       });
       actions.appendChild(moreBtn);
       popover.appendChild(actions);
     }
+
+    /** Open an action's own sheet, with focus to come back to this control. */
+    let sheetOpener = null;
+    function forward(name, from) {
+      sheetOpener = from || null;
+      if (from) from.focus({ preventScroll: true });
+      const act = shell.querySelector('[data-reader-action="' + name + '"]');
+      if (act) act.click();
+    }
+
+    // The shell returns focus to the dock, which the wide layout hides. Focus
+    // then comes back to the toolbar: the control used, or the mode in force.
+    shell.querySelectorAll('[data-reader-surface]').forEach(function (surface) {
+      surface.addEventListener('close', function () {
+        if (!oneRowQuery.matches || doc.activeElement !== doc.body || shell.querySelector('dialog[open]')) return;
+        const target = sheetOpener && sheetOpener.isConnected && sheetOpener.getClientRects().length
+          ? sheetOpener : bar.querySelector('[data-workspace-mode][aria-pressed="true"]');
+        if (target) target.focus({ preventScroll: true });
+      });
+    });
 
     /* ------------------------------------------------------------------
      * Left Contents Wing Sync & Scroll-Spy (NEVER uses data-reader-location)
@@ -1237,11 +1257,18 @@
     const outlineButtons = new Map();
     let spyObserver = null;
 
+    // A closed panel is left empty. Building and measuring it cost a whole
+    // page layout on every render, for a list nobody could see.
     function syncContentsWing() {
-      const sourceNav = shell.querySelector('[data-reader-contents]');
       outlineButtons.clear();
+      ui.activeOutlineId = null;
       contentsNav.replaceChildren();
-      if (!sourceNav) return;
+      const sourceNav = ui.contentsOpen && shell.querySelector('[data-reader-contents]');
+      if (!sourceNav) {
+        if (spyObserver) spyObserver.disconnect();
+        spyObserver = null;
+        return;
+      }
       const frag = doc.createDocumentFragment();
       let count = 0;
       Array.from(sourceNav.children).forEach(function (child) {
@@ -1265,15 +1292,10 @@
         const label = doc.createElement('span');
         label.textContent = child.textContent;
         btn.append(num, label);
+        // The Contents sheet's own entry does the jump, so that the address
+        // names the place and the reading takes focus from here too.
         btn.addEventListener('click', function () {
-          const target = Array.from(reading.querySelectorAll('[data-semantic-location]')).find(function (node) {
-            return node.dataset.semanticLocation === locId;
-          });
-          if (!target) return;
-          target.scrollIntoView({
-            block: 'start',
-            behavior: reducedMotionQuery.matches ? 'auto' : 'smooth'
-          });
+          child.click();
           setActiveOutline(locId);
         });
         frag.appendChild(btn);
@@ -1283,7 +1305,7 @@
       if (!count) {
         const empty = doc.createElement('p');
         empty.className = 'ws-note';
-        empty.textContent = 'Sections appear once a formulary is loaded.';
+        empty.textContent = 'The parts are listed when a Mass is open.';
         frag.appendChild(empty);
       }
       contentsNav.appendChild(frag);
@@ -1311,7 +1333,7 @@
     }
 
     function updateScrollSpy() {
-      if (!outlineButtons.size) return;
+      if (!ui.contentsOpen || !outlineButtons.size) return;
       const line = Math.max(96, Math.min(win.innerHeight * 0.34, 260));
       const nodes = Array.from(reading.querySelectorAll('[data-semantic-location]'));
       let winner = null;
@@ -1393,7 +1415,7 @@
       if (!snap || !snap.state) {
         const p = doc.createElement('p');
         p.className = 'ws-note';
-        p.textContent = 'Inspector details appear once a selection finishes loading.';
+        p.textContent = 'These details appear once a Mass is shown.';
         inspectorBody.appendChild(p);
         return;
       }
@@ -1408,12 +1430,11 @@
       const sec1 = makeSection('Active edition');
       const dl = doc.createElement('dl');
       dl.className = 'ws-kv';
-      const edId = state.edition && state.edition.id;
-      addKv(dl, 'Missal', (snap.missal && snap.missal.label) || EDITION_FULL[edId] || edId);
+      addKv(dl, 'Missal', win.Triptych.missalLabel(snap.missal));
       addKv(dl, 'Scripture', (snap.bible && snap.bible.label) || (state.bible && state.bible.id));
       const langCode = state.languages && state.languages.orations || 'la';
-      addKv(dl, 'Orations', langCode === 'la' ? 'Latin (original)' : win.Triptych.languageName(langCode));
-      if (snap.mass && snap.mass.name) addKv(dl, 'Formulary', snap.mass.name);
+      addKv(dl, 'Prayers', langCode === 'la' ? 'Latin (original)' : win.Triptych.languageName(langCode));
+      if (snap.mass && snap.mass.name) addKv(dl, 'Mass', snap.mass.name);
       if (snap.formLabel) addKv(dl, 'Mass form', snap.formLabel);
       sec1.appendChild(dl);
 
@@ -1421,10 +1442,9 @@
       openBtn.type = 'button';
       openBtn.className = 'ws-btn';
       openBtn.style.marginTop = '0.55rem';
-      openBtn.textContent = entrance === 'day' ? 'Change date or edition…' : 'Browse or search formularies…';
+      openBtn.textContent = entrance === 'day' ? 'Change date or edition…' : 'Browse or search Masses…';
       openBtn.addEventListener('click', function () {
-        const trigger = shell.querySelector('[data-reader-action="' + (entrance === 'day' ? 'date' : 'browse') + '"]');
-        if (trigger) trigger.click();
+        forward(entrance === 'day' ? 'date' : 'browse', openBtn);
       });
       sec1.appendChild(openBtn);
       inspectorBody.appendChild(sec1);
@@ -1436,70 +1456,48 @@
         const onlyReadable = !opts.multiple && opts.branches.length === 1 &&
           opts.branches[0].readable.length > 1 && opts.branches[0].forms.length < 2;
         const secForms = makeSection(onlyForms ? 'Mass form'
-          : (onlyReadable ? 'Formularies for this date' : 'Formularies & Mass forms'));
+          : (onlyReadable ? 'Masses for this date' : 'Mass forms'));
         secForms.appendChild(buildFormularyGroups(opts, false));
         inspectorBody.appendChild(secForms);
       }
 
       const witnessSet = langCode !== 'la' ? snap.witnesses : snap.englishWitnesses;
       if (witnessSet && witnessSet.choices && witnessSet.choices.length) {
-        const sec2 = makeSection(langCode === 'la' ? 'Available English witnesses' : 'Translation witness');
-        sec2.appendChild(buildWitnessCards(witnessSet, langCode === 'la' ? 'en' : langCode));
+        const sec2 = makeSection(langCode === 'la' ? 'Read the prayers in English' : versionName(langCode));
+        sec2.appendChild(buildWitnessCards(witnessSet, langCode === 'la' ? 'en' : langCode, langCode !== 'la'));
         inspectorBody.appendChild(sec2);
       }
 
-      const sec3 = makeSection('Reading layers');
-      const layerList = doc.createElement('div');
-      layerList.className = 'ws-layer-list';
-      [
-        { id: 'mode-text-display', label: 'Latin alongside prayers', sync: false },
-        { id: 'mode-scripture-companion', label: 'Latin Vulgate alongside Scripture', sync: false },
-        { id: 'mode-rubrics', label: 'Show Ordinary rubrics', sync: true },
-        { id: 'mode-inline-sources', label: 'Show source notes beside prayers', sync: true },
-        { id: 'mode-why', label: 'Show “Why this Mass”', sync: false }
-      ].forEach(function (spec) {
-        const box = doc.getElementById(spec.id);
-        if (!box) return;
-        const parentLabel = box.closest('label');
-        if (parentLabel && parentLabel.hidden) return;
-        const row = doc.createElement('label');
-        row.className = 'ws-layer-row';
-        const span = doc.createElement('span');
-        span.textContent = spec.label;
-        const input = doc.createElement('input');
-        input.type = 'checkbox';
-        input.checked = box.checked;
-        input.disabled = box.disabled;
-        input.addEventListener('change', function () {
-          toggleModeCheckbox(spec.id, spec.sync);
-        });
-        row.append(span, input);
-        layerList.appendChild(row);
-      });
-      sec3.appendChild(layerList);
-      inspectorBody.appendChild(sec3);
+      const more = doc.createElement('button');
+      more.type = 'button';
+      more.className = 'ws-btn';
+      more.textContent = 'Settings…';
+      more.addEventListener('click', function () { if (settings()) settings().open(more); });
+      inspectorBody.appendChild(more);
     }
 
     function renderInspectorSources(snap) {
       const state = snap.state;
-      const sec1 = makeSection('Missal & translation witness');
+      const sec1 = makeSection('Missal and version');
       const dl = doc.createElement('dl');
       dl.className = 'ws-kv';
-      const edId = state.edition && state.edition.id;
-      addKv(dl, 'Missal', (snap.missal && (snap.missal.edition || snap.missal.label)) || EDITION_FULL[edId] || edId);
-      if (snap.missal && snap.missal.qualification) addKv(dl, 'Qualification', snap.missal.qualification);
+      addKv(dl, 'Missal', win.Triptych.missalLabel(snap.missal));
+      if (snap.missal && snap.missal.qualification) addKv(dl, 'About this missal', snap.missal.qualification);
       const active = snap.witnesses && snap.witnesses.active;
-      if (active) {
-        addKv(dl, 'Translation witness', active.title || active.shortTitle);
-        if (active.countText) addKv(dl, 'Witness coverage', active.countText);
-        if (active.rights) addKv(dl, 'Translation rights', humanRights(active.rights));
-        if (active.caution) addKv(dl, 'Caution', active.caution);
-        if (active.sourceId) {
-          const srcLink = makeSourceAnchor(doc, active.sourceId, 'Inspect witness in Source Library ↗', '');
-          if (srcLink) addKv(dl, 'Source record', srcLink);
-        }
-      } else if (snap.witnesses && snap.witnesses.unresolved) {
-        addKv(dl, 'Translation witness', 'Unresolved (' + snap.witnesses.choices.length + ' witnesses available)');
+      const books = doc.createElement('div');
+      const named = new Set();
+      (active ? [active] : snap.witnesses && snap.witnesses.choices || []).forEach(function (book) {
+        const title = book.title || book.shortTitle;
+        if (named.has(title)) return;
+        named.add(title);
+        const line = doc.createElement('p');
+        line.append(title + (active && book.countText ? ' · ' + book.countText : '') + (book.note ? '. ' + book.note : ''));
+        const srcLink = book.sourceId && makeSourceAnchor(doc, book.sourceId, 'Source Library ↗', '');
+        if (srcLink) line.append(' ', srcLink);
+        books.appendChild(line);
+      });
+      if (named.size) {
+        addKv(dl, versionName(state.languages.orations), books);
       } else if (state.languages && state.languages.orations === 'la') {
         addKv(dl, 'Prayer language', 'Latin (source language)');
       }
@@ -1519,21 +1517,20 @@
         const secWhy = makeSection('Why this Mass');
         const wdl = doc.createElement('dl');
         wdl.className = 'ws-kv';
-        if (snap.winner && snap.winner.name) addKv(wdl, 'Appointed', snap.winner.name);
-        if (snap.winner && (snap.winner.rank || snap.winner.grade || snap.winner.class)) {
-          addKv(wdl, 'Rank', snap.winner.rank || snap.winner.grade || ('Class ' + snap.winner.class));
-        }
-        if (snap.winner && snap.winner.color) addKv(wdl, 'Vestments', humanRights(snap.winner.color));
+        if (snap.winner && snap.winner.name) addKv(wdl, 'Appointed', win.Triptych.titleText(snap.winner));
+        const rank = root.TriptychSourceChoiceControls.dayRank(snap.winner);
+        if (rank) addKv(wdl, 'Rank', rank);
+        if (snap.colour) addKv(wdl, 'Vestments', root.TriptychReaderPlace.colourText(snap.colour));
         if (snap.season) addKv(wdl, 'Season', humanRights(snap.season) + (snap.week ? ' · Week ' + snap.week : ''));
         secWhy.appendChild(wdl);
-        const whyBox = doc.getElementById('mode-why');
-        if (whyBox && !(whyBox.closest('label') && whyBox.closest('label').hidden)) {
+        const shown = Boolean(state.apparatus && state.apparatus.why);
+        if (state.requestedMode !== 'compare') {
           const btn = doc.createElement('button');
           btn.type = 'button';
           btn.className = 'ws-btn';
           btn.style.marginTop = '0.5rem';
-          btn.textContent = whyBox.checked ? 'Hide inline rubric reasoning' : 'Show full rubric reasoning';
-          btn.addEventListener('click', function () { toggleModeCheckbox('mode-why', false); });
+          btn.textContent = shown ? 'Hide the full account' : 'Show the full account in the text';
+          btn.addEventListener('click', function () { navigateWithHash({ why: shown ? '0' : '1' }); });
           secWhy.appendChild(btn);
         }
         inspectorBody.appendChild(secWhy);
@@ -1557,6 +1554,12 @@
         secScans.appendChild(ul);
         inspectorBody.appendChild(secScans);
       }
+    }
+
+    /** Every link to the other entrance carries the reader's whole setup. */
+    function crossing(target, state, identity) {
+      return Preferences.linkTo(target, { state: state, identity: identity,
+        saved: Preferences.read(win), search: win.location.search || '' });
     }
 
     function renderInspectorCrossRefs(snap) {
@@ -1625,7 +1628,7 @@
           li.className = 'ws-link-item';
           const k = doc.createElement('span');
           k.className = 'ws-link-kicker';
-          k.textContent = 'Translation witness';
+          k.textContent = versionName(state.languages.orations);
           li.append(k, a);
           ul.appendChild(li);
         }
@@ -1643,17 +1646,10 @@
         }
       }
       if (entrance === 'day' && snap.mass && snap.mass.key && state.edition && state.edition.id) {
-        const params = new URLSearchParams({
-          missal: state.edition.id,
-          type: snap.mass.kind || 'seasonal',
-          mass: snap.mass.key,
-          bible: (state.bible && state.bible.id) || 'douay-rheims',
-          orations: (state.languages && state.languages.orations) || 'la',
-          mode: 'read'
-        });
-        if (snap.form && snap.form !== 'main') params.set('form', snap.form);
+        const identity = { missal: state.edition.id, type: snap.mass.kind || 'seasonal', mass: snap.mass.key };
+        if (snap.form && snap.form !== 'main') identity.form = snap.form;
         if (state.languages && state.languages.translationWitness) {
-          params.set('translation-witness', state.languages.translationWitness);
+          identity['translation-witness'] = state.languages.translationWitness;
         }
         const li = doc.createElement('li');
         li.className = 'ws-link-item';
@@ -1661,8 +1657,8 @@
         k.className = 'ws-link-kicker';
         k.textContent = 'Counterpart entrance';
         const a = doc.createElement('a');
-        a.href = 'index.html' + (win.location.search || '') + '#' + params.toString();
-        a.textContent = 'Open this formulary in Propers ↗';
+        a.href = crossing('propers', state, identity);
+        a.textContent = 'Open this Mass in Propers ↗';
         li.append(k, a);
         ul.appendChild(li);
       } else if (entrance === 'propers') {
@@ -1672,7 +1668,7 @@
         k.className = 'ws-link-kicker';
         k.textContent = 'Counterpart entrance';
         const a = doc.createElement('a');
-        a.href = 'day.html' + (win.location.search || '');
+        a.href = crossing('day', state);
         a.textContent = 'Open the Day reader ↗';
         li.append(k, a);
         ul.appendChild(li);
@@ -1704,11 +1700,10 @@
       const dl = doc.createElement('dl');
       dl.className = 'ws-kv';
       if (headingNode && headingNode.textContent.trim()) {
-        addKv(dl, entrance === 'day' ? 'Celebration' : 'Formulary', headingNode.textContent.trim());
+        addKv(dl, entrance === 'day' ? 'Celebration' : 'Mass', headingNode.textContent.trim());
       }
       if (snap.date) addKv(dl, 'Civil date', snap.date);
-      const edId = snap.state && snap.state.edition && snap.state.edition.id;
-      addKv(dl, 'Edition', EDITION_FULL[edId] || edId || '');
+      addKv(dl, 'Edition', win.Triptych.missalLabel(snap.missal));
       addKv(dl, 'Mode', humanRights(snap.mode || 'read'));
       sec.appendChild(dl);
 
@@ -1778,25 +1773,20 @@
       return out;
     }
 
-    function enrichScriptureCitations() {
-      // Scripture -> Catena cross-references are surfaced cleanly in the Inspector Cross-Refs
-      // tab (keeping the reading folio tranquil and preserving direct Tab order to .reader-actions).
-    }
-
     function enrichDayDetailsWitness(snap) {
       if (entrance !== 'day' || !snap || !snap.witnesses || !snap.witnesses.active) return;
       const details = shell.querySelector('[data-reader-details]');
       const dl = details && details.querySelector('.details-section .details-list');
       if (!dl) return;
       const dts = Array.from(dl.querySelectorAll('dt'));
-      if (dts.some(function (dt) { return dt.textContent.trim() === 'Translation witness'; })) return;
+      if (dts.some(function (dt) { return dt.textContent.trim() === 'Translation'; })) return;
       const orationsDt = dts.find(function (dt) { return dt.textContent.trim() === 'Orations'; });
       const insertAfter = orationsDt && orationsDt.nextElementSibling;
       const active = snap.witnesses.active;
       const rows = [
-        ['Translation witness', active.title || active.shortTitle],
-        ['Translation rights', active.rights ? humanRights(active.rights) : null],
-        ['Translation caution', active.caution || null]
+        ['Translation', active.title || active.shortTitle],
+        ['Translation rights', win.Triptych.rightsWords(active.rights)],
+        ['About this translation', active.note || null]
       ].filter(function (pair) { return Boolean(pair[1]); });
       let cursor = insertAfter;
       rows.forEach(function (pair) {
@@ -1816,11 +1806,29 @@
     /* ------------------------------------------------------------------
      * Full Workspace Sync
      * ------------------------------------------------------------------ */
-    function syncSizeButtons() {
-      const sel = doc.getElementById('reader-text-size');
-      if (!sel) return;
-      sizeDown.disabled = sel.selectedIndex <= 0;
-      sizeUp.disabled = sel.selectedIndex >= sel.options.length - 1;
+    function syncLanguage(snap, mode) {
+      const state = snap && snap.outcome !== 'loading' ? snap.state : null;
+      const held = settings();
+      const bibles = held ? held.bibles() : [];
+      const usable = Boolean(state && state.languages && bibles.length && mode !== 'compare');
+      const choice = usable ? Preferences.languageChoice(state, bibles) : null;
+      const translation = Preferences.translationLanguage(state, bibles, Preferences.read(win));
+      languageButtons.get('translation').textContent = win.Triptych.languageName(translation);
+      // Neither one language nor a full pairing: mark the two that are present.
+      languageButtons.forEach(function (btn, key) {
+        btn.disabled = !usable;
+        btn.setAttribute('aria-pressed', choice === key ? 'true'
+          : (choice === 'mixed' && key !== 'both' ? 'mixed' : 'false'));
+      });
+      languageGroup.title = mode === 'compare' ? 'Compare sets the language of each side'
+        : (choice === 'mixed' ? 'Prayers, readings and Ordinary are not all in the same language. Settings lists each.' : '');
+    }
+
+    /** The bar's arrows are the Date sheet's own, so they share its state. */
+    function syncSteps() {
+      if (!prevDayBtn || reading.getAttribute('aria-busy') === 'true') return;
+      prevDayBtn.disabled = Boolean((doc.getElementById('previous-date') || {}).disabled);
+      nextDayBtn.disabled = Boolean((doc.getElementById('next-date') || {}).disabled);
     }
 
     function syncWorkspace() {
@@ -1836,21 +1844,25 @@
       // Sync Locus / Date cluster
       if (entrance === 'day') {
         const iso = (snap && snap.date) || (doc.getElementById('reader-date') || {}).value || '';
-        locusChip.textContent = iso ? compactDateLabel(iso) : 'Date';
-        if (todayBtn) todayBtn.hidden = !iso || iso === todayISO();
+        locusChip.replaceChildren();
+        if (iso) {
+          const label = compactDateLabel(iso);
+          const year = doc.createElement('span');
+          year.className = iso.slice(0, 4) === todayISO().slice(0, 4) ? 'ws-year is-current' : 'ws-year';
+          year.textContent = label.slice(-5);
+          locusChip.append(label.slice(0, -5), year);
+        } else locusChip.textContent = 'Date';
+        todayBtn.hidden = !iso || iso === todayISO();
+        syncSteps();
       } else {
         const titleEl = doc.getElementById('formulary-title');
-        const edId = snap && snap.state && snap.state.edition && snap.state.edition.id;
-        const shortEd = EDITION_SHORT[edId] || '';
         const name = (snap && snap.mass && snap.mass.name) ||
-          (titleEl && titleEl.textContent && titleEl.textContent.trim() !== 'Choose a formulary'
+          (titleEl && titleEl.textContent && titleEl.textContent.trim() !== 'Choose a Mass'
             ? titleEl.textContent.trim() : '');
-        locusChip.textContent = name
-          ? (shortEd ? shortEd + ' · ' + name : name)
-          : 'Browse formularies';
+        locusChip.textContent = name || 'Choose a Mass';
       }
 
-      // Sync Formularies & Mass Forms Config Chip
+      // Sync the Mass and Mass-form chip
       const ro = snap && snap.readingOptions;
       if (ro && ro.hasOptions && snap.outcome !== 'loading' && snap.outcome !== 'invalid' && snap.outcome !== 'browse') {
         formularyChip.replaceChildren();
@@ -1858,7 +1870,7 @@
         nameSpan.className = 'ws-formulary-name';
         let countText = '';
         if (ro.multiple) {
-          nameSpan.textContent = 'Formularies & forms';
+          nameSpan.textContent = 'Masses & forms';
           const total = ro.branches.reduce(function (sum, b) {
             return sum + (b.forms.length > 1 ? b.forms.length : 0) + (b.readable.length > 1 ? b.readable.length : 0);
           }, 0);
@@ -1871,7 +1883,7 @@
               ? (only.forms.length + '·' + only.readable.length)
               : String(only.forms.length);
           } else {
-            nameSpan.textContent = 'Formulary';
+            nameSpan.textContent = 'Mass';
             countText = String(only.readable.length);
           }
         }
@@ -1887,7 +1899,7 @@
         caret.setAttribute('aria-hidden', 'true');
         caret.textContent = '▾';
         formularyChip.appendChild(caret);
-        formularyChip.title = 'Choose formulary or Mass form';
+        formularyChip.title = 'Choose the Mass or its form';
         formularyChip.hidden = false;
       } else {
         formularyChip.hidden = true;
@@ -1896,47 +1908,32 @@
 
       // Sync Persistent Active Witness Chip (NEVER disappears after picking a witness!)
       if (snap && snap.state && snap.outcome !== 'loading' && snap.outcome !== 'invalid' && snap.outcome !== 'browse') {
-        const edId = snap.state.edition && snap.state.edition.id;
-        const shortEd = EDITION_SHORT[edId] || edId || '';
+        const shortEd = win.Triptych.missalLabel(snap.missal, true);
         const orations = snap.state.languages && snap.state.languages.orations || 'la';
         const w = snap.witnesses;
         witnessChip.replaceChildren();
-        witnessChip.classList.toggle('is-unresolved', Boolean(w && w.unresolved));
-
-        if (w && w.unresolved) {
-          const dot = doc.createElement('span');
-          dot.className = 'ws-dot-attention';
-          dot.setAttribute('aria-hidden', 'true');
-          witnessChip.appendChild(dot);
-        }
         if (shortEd) {
           const edSpan = doc.createElement('span');
           edSpan.className = 'ws-witness-edition';
           edSpan.textContent = shortEd;
-          witnessChip.append(edSpan, doc.createTextNode('·'));
+          witnessChip.append(edSpan);
+          if (orations !== 'la') witnessChip.append(doc.createTextNode('·'));
         }
         const nameSpan = doc.createElement('span');
         nameSpan.className = 'ws-witness-name';
         if (orations === 'la') {
-          nameSpan.textContent = 'Latin (original)';
+          nameSpan.hidden = true;
         } else if (w && w.active) {
           nameSpan.textContent = w.active.shortTitle;
-        } else if (w && w.unresolved) {
-          nameSpan.textContent = 'Translation';
         } else {
           nameSpan.textContent = win.Triptych.languageName(orations);
         }
         witnessChip.appendChild(nameSpan);
 
-        if (w && w.active && w.active.ratioText) {
+        if (w && w.active && w.active.ratioText && w.active.available < w.active.total) {
           const ratio = doc.createElement('span');
           ratio.className = 'ws-witness-ratio';
           ratio.textContent = w.active.ratioText;
-          witnessChip.appendChild(ratio);
-        } else if (w && w.unresolved) {
-          const ratio = doc.createElement('span');
-          ratio.className = 'ws-witness-ratio';
-          ratio.textContent = String(w.choices.length);
           witnessChip.appendChild(ratio);
         }
         const caret = doc.createElement('span');
@@ -1944,56 +1941,21 @@
         caret.setAttribute('aria-hidden', 'true');
         caret.textContent = '▾';
         witnessChip.appendChild(caret);
+        witnessChip.title = editionLabel(snap);
         witnessChip.hidden = false;
       } else {
         witnessChip.hidden = true;
         closePopover();
       }
 
-      // Sync Orthogonal Layer Chips
-      const orationLang = snap && snap.state && snap.state.languages && snap.state.languages.orations || 'la';
-      const bibleId = snap && snap.state && snap.state.bible && snap.state.bible.id || '';
-      const modePaired = doc.getElementById('mode-text-display');
-      const modeVulgate = doc.getElementById('mode-scripture-companion');
-      const modeRubrics = doc.getElementById('mode-rubrics');
-      const modeSources = doc.getElementById('mode-inline-sources');
-      const modeWhy = doc.getElementById('mode-why');
-
-      chipLatin.hidden = !modePaired || mode === 'compare' || (orationLang === 'la' && !modePaired.checked);
-      if (modePaired) chipLatin.setAttribute('aria-pressed', String(modePaired.checked));
-
-      chipVulgate.hidden = !modeVulgate || mode === 'compare' || (bibleId === 'clementine-vulgate' && !modeVulgate.checked);
-      if (modeVulgate) chipVulgate.setAttribute('aria-pressed', String(modeVulgate.checked));
-
-      chipRubrics.hidden = !modeRubrics || Boolean(modeRubrics.closest('label') && modeRubrics.closest('label').hidden);
-      if (modeRubrics) chipRubrics.setAttribute('aria-pressed', String(modeRubrics.checked));
-
-      chipSources.hidden = !modeSources || Boolean(modeSources.closest('label') && modeSources.closest('label').hidden);
-      if (modeSources) chipSources.setAttribute('aria-pressed', String(modeSources.checked));
-
-      if (chipWhy) {
-        chipWhy.hidden = !modeWhy || Boolean(modeWhy.closest('label') && modeWhy.closest('label').hidden);
-        if (modeWhy) chipWhy.setAttribute('aria-pressed', String(modeWhy.checked));
-      }
-
-      syncSizeButtons();
+      syncLanguage(snap, mode);
 
       if (!busy) {
-        enrichScriptureCitations(snap);
         syncContentsWing();
         if (ui.inspectorOpen) renderInspector();
         if (ui.popoverOpen) renderWitnessPopover();
         if (ui.formularyPopoverOpen) renderFormularyPopover();
-        if (typeof win.requestAnimationFrame === 'function') {
-          win.requestAnimationFrame(function () {
-            if (ui.inspectorOpen) renderInspector();
-            if (ui.pendingAnchor) {
-              const pending = ui.pendingAnchor;
-              ui.pendingAnchor = null;
-              restoreReadingAnchor(pending);
-            }
-          });
-        } else if (ui.pendingAnchor) {
+        if (ui.pendingAnchor) {
           const pending = ui.pendingAnchor;
           ui.pendingAnchor = null;
           restoreReadingAnchor(pending);
@@ -2001,23 +1963,37 @@
       }
     }
 
+    // One render announces itself several times. One frame answers them all.
+    let syncQueued = false;
+    function scheduleSync() {
+      if (syncQueued) return;
+      if (typeof win.requestAnimationFrame !== 'function') { syncWorkspace(); return; }
+      syncQueued = true;
+      win.requestAnimationFrame(function () {
+        syncQueued = false;
+        syncWorkspace();
+      });
+    }
+
     // Reactive lifecycle bindings
-    win.addEventListener('triptych:workspace-sync', syncWorkspace);
+    win.addEventListener('triptych:workspace-sync', scheduleSync);
+    win.addEventListener('triptych:settings-change', scheduleSync);
     win.addEventListener('hashchange', function () {
       closePopover();
       closeFormularyPopover();
-      if (typeof win.requestAnimationFrame === 'function') win.requestAnimationFrame(syncWorkspace);
-      else syncWorkspace();
+      scheduleSync();
     });
 
     if (typeof win.MutationObserver === 'function') {
-      const readObs = new win.MutationObserver(function () {
-        syncWorkspace();
-      });
-      readObs.observe(reading, { attributes: true, attributeFilter: ['aria-busy'] });
-
-      const modeObs = new win.MutationObserver(syncWorkspace);
-      modeObs.observe(shell, { attributes: true, attributeFilter: ['data-reader-mode'] });
+      const observe = function (node, attribute) {
+        if (node) new win.MutationObserver(scheduleSync).observe(node, {
+          attributes: true, attributeFilter: [attribute]
+        });
+      };
+      observe(reading, 'aria-busy');
+      observe(shell, 'data-reader-mode');
+      observe(doc.getElementById('previous-date'), 'disabled');
+      observe(doc.getElementById('next-date'), 'disabled');
 
       const detailsBody = shell.querySelector('[data-reader-details]');
       if (detailsBody) {
@@ -2026,18 +2002,6 @@
         });
         detailsObs.observe(detailsBody, { childList: true });
       }
-    }
-
-    const modeSurface = shell.querySelector('[data-reader-surface="mode"]');
-    if (modeSurface) {
-      modeSurface.addEventListener('change', function () {
-        if (typeof win.requestAnimationFrame === 'function') win.requestAnimationFrame(syncWorkspace);
-        else syncWorkspace();
-      });
-    }
-    const inlineSources = shell.querySelector('.reader-inline-sources input');
-    if (inlineSources) {
-      inlineSources.addEventListener('change', syncWorkspace);
     }
 
     // Restore saved desktop wing openness safely (never auto-open on narrow/mobile viewports)

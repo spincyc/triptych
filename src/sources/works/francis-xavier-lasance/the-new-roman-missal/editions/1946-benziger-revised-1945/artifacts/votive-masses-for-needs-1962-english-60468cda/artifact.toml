@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.votive-masses-for-needs-1962-english-60468cda"
+edition_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Only the English on ordinary numbered pages of the 1946 printing of the Lasance/Walsh 1945 revised edition, outside the inserts 1298a-n and 1302a-d, under the registered United States nonrenewal finding for A 110108 and A 192159 in src/sources/inventories/lasance-new-roman-missal-rights-v1.toml. Faithful transcription adds no authorship."
+derived_from = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ia-google-facsimile-pdf-4573991d"
+transformation = "Join line wraps and line-end hyphens. Set large initials and small capitals as plain letters. Render the versicle and response signs as V. and R. Keep the words, capitals and pointing of the page, except where a ledger row names a corrected misprint."
+provenance = "92 English texts read in full on the page images. A second reader, who did not see this transcription, transcribed 24 of the 115 texts of 1962 that these Masses state themselves from the page images, and every word agreed. The same reader compared the 44 inherited prayers with both older printings."
+retrieved = "2026-12-23"
+sha256 = "60468cdacb3748f14b65ed87ab2876e5a8bb70eee712084a33970a921ddede33"
+byte_size = 24931
+path = "src/sources/works/francis-xavier-lasance/the-new-roman-missal/editions/1946-benziger-revised-1945/artifacts/votive-masses-for-needs-1962-english-60468cda/text.tsv"
+encoding = "utf-8"
+indexable = true

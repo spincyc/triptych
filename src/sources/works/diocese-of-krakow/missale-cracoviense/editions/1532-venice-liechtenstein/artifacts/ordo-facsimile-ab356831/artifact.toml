@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831"
+edition_id = "edition.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein"
+artifact_type = "facsimile-pdf-derivative"
+media_type = "application/pdf"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The Venice 1532 printing is public domain in the United States by expiration of its publication term. The Lower Silesian Digital Library (Dolnośląska Biblioteka Cyfrowa), object 8143, marks its scan of the copy of the Zakład Narodowy im. Ossolińskich, XVI.F.4100, \"Domena publiczna (Public domain)\", open to all without restriction; the Internet Archive item dbc.wroc.pl.pl-wrzno--xvi-4100 repeats that mark. These are plain page images; faithful reading of the historical Latin adds no separately claimed rights. Excluded from Triptych’s CC BY 4.0 license. Users remain responsible for the law outside the United States."
+rights_jurisdiction = "United States"
+source_url = "https://archive.org/details/dbc.wroc.pl.pl-wrzno--xvi-4100"
+provenance = "6 complete page images from the exact retained page-image package. PDF 1 = Internet Archive leaf n396 (f. 164r), sha256 16c2926bbf1f424eb86c0cf6c72cd7e5235e088a87c330ace4fda4fa09eaa620; PDF 2 = Internet Archive leaf n397 (f. 164v), sha256 e9bca7c21394f460caec93a26913f7563cd731f18fea3955a2c38df8ec63f79d; PDF 3 = Internet Archive leaf n398 (f. 165r), sha256 55b3031943da8ef38eb501eeefbcf371859ce2ffa243d970cfd90afad5fe044d; PDF 4 = Internet Archive leaf n399 (f. 165v), sha256 8e4fa22b3a0323725f38b6cd1483201a656f62fc73111ec9268ce24dc8792d1a; PDF 5 = Internet Archive leaf n400 (f. 166r), sha256 de77fdb2dd17048b97c74f7d3319d59d0e2a85219852d3a3b9bbebdf632eb9c4; PDF 6 = Internet Archive leaf n401 (f. 166v), sha256 667adbe931fbf47f2931c22d5ef38a8db4bc2912148d0db0685e5540d7c1f0f3."
+retrieved = "2026-12-23"
+sha256 = "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+byte_size = 3463458
+path = "src/sources/works/diocese-of-krakow/missale-cracoviense/editions/1532-venice-liechtenstein/artifacts/ordo-facsimile-ab356831/ordo-pages.pdf"
+indexable = false
+page_count = 6
+derived_from = "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-pages-61561aea"
+transformation = "ImageMagick decoded each exact package member, reduced it to at most 2000 pixels on the long side where it was larger, stripped metadata and wrote it as a quality-85 JPEG; a deterministic writer put one JPEG on each PDF page in package order. Colour is kept, because red and black ink distinguish directions from spoken words. JPEG is lossy; the provider's page files remain in the parent package. No crop, page omission, OCR or editorial text."

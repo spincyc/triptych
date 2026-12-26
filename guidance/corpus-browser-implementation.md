@@ -77,7 +77,7 @@ from canonical TeX when the site is built and are not tracked
 (`guidance/web-editions.md`). The Markdown pipeline is `render_page`
 (`:2381`): Python-Markdown with six extensions (`tables`, `sane_lists`, `toc`,
 `footnotes`, `attr_list`, `fenced_code`) and no third-party extension. The
-`Markdown==3.10.3` pin is enforced at render time by
+exact `Markdown==` pin is enforced at render time by
 `require_locked_markdown_dependency()` (`:843`), which parses
 `requirements-public-alpha.txt`, insists on exactly one exact pin, and raises if
 the installed version differs. A version bump fails the build, not just the lock
@@ -384,7 +384,10 @@ return;`) so that ~60 KB of legacy page controller stays unreachable while
 `TriptychOrdinaryRenderer` (`:1413`) reaches `day-reader.js:10`. Twenty-four of
 the twenty-seven element ids `day.js` looks up do not exist in `day.html`.
 Adding those ids, or "fixing" the missing ones, un-gates 1,400 lines of page
-logic on a page that does not want it.
+logic on a page that does not want it. **Resolved 2026-12-23:** the three
+orphans and the old `day.js` page controller are gone; `day.js` is only the
+Ordinary presenter. `test_browser_url_contract.py` refuses a liturgy script no
+page or module loads.
 
 **Near-duplicate HTML.** `day.html` and `day-reader.html` share 179 of 181
 lines; `liturgy/index.html` and `propers-reader.html` share 166 of 168. In both
@@ -558,7 +561,8 @@ where the modal stood, takes no focus, and closes when focus moves elsewhere in
 the page or on Escape; the Browse action still opens it modally. The first Tab
 now reaches the skip link, and the twenty-seven failures are gone. The one
 visible difference is the modal backdrop's dimming on that first view, which
-goes with the modality. The stripped-skip-link finding above stands and is a
+goes with the modality. (Later the page itself became the index of Masses, so no
+route opens Browse; the unused non-modal form was removed on 2026-12-23.) The stripped-skip-link finding above stands and is a
 separate, milder matter about which landmark the surviving link targets.
 
 And `history.js:341-348` sets `role="img"` on the

@@ -9,10 +9,10 @@
   const CATALOG_SCHEMA = 'triptych-propers-read-catalog/v1';
   const MASS_SCHEMA = 'triptych-propers-read-mass/v1';
   const MASS_PACKS_SCHEMA = 'triptych-hash-packs/v1';
-  const DEFAULT_PACK_BUCKETS = 16;
+  const DEFAULT_PACK_BUCKETS = 128;
   const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
   const SHA = /^[a-f0-9]{64}$/;
-  const DESCRIPTOR_KEYS = ['key', 'name', 'kind', 'season', 'date', 'listing', 'coverage', 'forms'];
+  const DESCRIPTOR_KEYS = ['key', 'name', 'kind', 'season', 'date', 'listing', 'titles', 'coverage', 'forms'];
   const UTF8_ENCODER = typeof TextEncoder === 'function' ? new TextEncoder() : null;
 
   function fnv1a32(text) {
@@ -72,7 +72,7 @@
     return {
       key: mass.key, name: mass.name, kind: mass.kind,
       season: mass.season ?? null, date: mass.date ?? null,
-      listing: mass.listing ?? null,
+      listing: mass.listing ?? null, titles: mass.titles ?? null,
       coverage: mass.coverage,
       forms: (mass.forms || []).map(function (form) {
         return { id: form.id, name: form.name, ordinal: form.ordinal };
@@ -103,9 +103,22 @@
     return Array.from(found);
   }
 
-  function dayRoots(derived, explicit, orationOwner) {
+  // The Masses whose Gospel ends a Mass shown today, where the Order of Mass
+  // names them in its own table. Commemorated Masses are already loaded.
+  function lastGospelRoots(branch, explicit, ordinary) {
+    const rule = ordinary && ordinary.ordinary_usage && ordinary.ordinary_usage.last_gospel;
+    const shown = (branch.readable || []).map(function (one) { return one.key; }).concat(explicit || []);
+    return (rule && rule.another || []).filter(function (row) { return shown.includes(row.mass); })
+      .flatMap(function (row) {
+        return row.gospel.mass || (branch.candidates || []).filter(function (one) {
+          return one.nature === row.gospel.day;
+        }).map(function (one) { return one.key; });
+      }).map(function (key) { return { key: key }; });
+  }
+
+  function dayRoots(derived, explicit, orationOwner, ordinary) {
     return [explicit, orationOwner, (derived && derived.options || []).map(function (branch) {
-      return { winner: branch.winner, orations: branch.orations,
+      return { last_gospel: lastGospelRoots(branch, explicit, ordinary), winner: branch.winner, orations: branch.orations,
         // Displaced celebrations remain in the index for explanation. Their
         // bodies become necessary only when a request explicitly names them.
         readable: (branch.readable || []).filter(function (one) { return one.state !== 'displaced'; }) };
@@ -304,6 +317,9 @@
     return warm(input.load, row.read_payload.catalog);
   }
 
+  const HINTED_TYPES = ['seasonal', 'christological', 'marian', 'sanctoral',
+    'requiem', 'votive', 'occasional-prayers'];
+
   function warmPropers(load, rawHash) {
     const params = new URLSearchParams(String(rawHash || '').replace(/^#/, ''));
     const keys = Array.from(params.keys());
@@ -312,13 +328,18 @@
       'cycle', 'alternative', 'translation-witness', 'location'
     ]);
     if (params.get('missal') !== 'roman-1962' ||
-        !['seasonal', 'christological', 'marian', 'sanctoral'].includes(params.get('type')) ||
+        !HINTED_TYPES.includes(params.get('type')) ||
         !ID.test(params.get('mass') || '') ||
         (params.has('mode') && params.get('mode') !== 'read') ||
         keys.some(function (key) { return !allowed.has(key); }) ||
         new Set(keys).size !== keys.length) return null;
     return warm(load, 'structure/propers/reader/roman-1962.json.gz');
   }
+
+  const HINTED_MISSALS = ['roman-1962', 'postconciliar', 'roman-pre-1955'];
+  // Keys that change how a selection is shown, never which files it opens first.
+  const PRESENTATION_KEYS = ['why', 'rubrics', 'sprinkling', 'low-mass-prayers', 'text-display', 'scripture-companion',
+    'ordinary-lang', 'bible', 'orations', 'translation-witness', 'location', 'mode', 'ordinary'];
 
   // Hints only warm browser responses. The ordinary loaders remain responsible
   // for parsing, publication admission, selection validation and split fallback.
@@ -328,27 +349,30 @@
         !['day', 'propers'].includes(input.entrance)) return [];
     const params = new URLSearchParams(input.rawHash.replace(/^#/, ''));
     const keys = Array.from(params.keys());
-    const allowed = input.entrance === 'day'
-      ? ['date', 'missal', 'bible', 'orations', 'mode', 'ordinary', 'location', 'translation-witness']
-      : ['missal', 'type', 'mass', 'form', 'bible', 'orations', 'mode', 'cycle', 'alternative', 'translation-witness', 'location'];
+    const missal = params.get('missal');
+    const mode = params.get('mode') || 'read';
+    const allowed = PRESENTATION_KEYS.concat(input.entrance === 'day'
+      ? ['date', 'missal'] : ['missal', 'type', 'mass', 'form', 'cycle', 'alternative']);
     if (keys.some(function (key) { return !allowed.includes(key); }) ||
-        new Set(keys).size !== keys.length || params.get('missal') !== 'roman-1962' ||
-        (params.has('mode') && params.get('mode') !== 'read') ||
-        (params.has('ordinary') && params.get('ordinary') !== '0')) return [];
+        new Set(keys).size !== keys.length || !HINTED_MISSALS.includes(missal) ||
+        !['read', 'missal'].includes(mode)) return [];
     const paths = ['bibles.json', 'structure/propers/index.json', 'structure/ordinary/index.json',
-      'structure/propers/reader/roman-1962.json.gz'];
+      'structure/propers/reader/' + missal + '.json.gz'];
+    if (mode === 'missal' || params.get('ordinary') === '1') {
+      paths.push('structure/ordinary/' + missal + '.json.gz');
+    }
     if (input.entrance === 'day') {
       const date = params.get('date') || '';
       if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return [];
       const stamp = Date.parse(date + 'T00:00:00Z');
       if (Number.isNaN(stamp) || new Date(stamp).toISOString().slice(0, 10) !== date) return [];
-      paths.push('structure/rubrics/index.json', 'structure/rubrics/roman-1962.json',
-        'structure/calendar/roman-1962/' + date.slice(0, 4) + '.json');
+      paths.push('structure/rubrics/index.json', 'structure/rubrics/' + missal + '.json',
+        'structure/calendar/' + missal + '/' + date.slice(0, 4) + '.json.gz');
     } else {
       const mass = params.get('mass') || '';
-      if (!['seasonal', 'christological', 'marian', 'sanctoral'].includes(params.get('type')) ||
+      if (!HINTED_TYPES.includes(params.get('type')) ||
           mass.length > 128 || !ID.test(mass)) return [];
-      paths.push('structure/propers/mass-packs/roman-1962/' + bucketName(mass, DEFAULT_PACK_BUCKETS) + '.json.gz');
+      paths.push('structure/propers/mass-packs/' + missal + '/' + bucketName(mass, DEFAULT_PACK_BUCKETS) + '.json.gz');
     }
     try {
       const urls = paths.map(function (path) { return new URL(input.dataPath(path), input.baseURI); });
@@ -434,6 +458,7 @@
           typeof descriptor.name !== 'string' || !descriptor.name ||
           typeof descriptor.kind !== 'string' || !descriptor.kind ||
           (descriptor.listing !== null && !object(descriptor.listing)) ||
+          (descriptor.titles !== null && !object(descriptor.titles)) ||
           !object(descriptor.coverage) || !Array.isArray(descriptor.forms) ||
           descriptor.forms.some(function (form) {
             return !object(form) || !same(Object.keys(form).sort(), ['id', 'name', 'ordinal']) ||
@@ -463,7 +488,7 @@
     loadIndexed: loadIndexed, indexPath: indexPath, structurePath: structurePath, searchPath: searchPath,
     bucketName: bucketName, dayRoots: dayRoots, references: references,
     warmDay: warmDay, warmPropers: warmPropers,
-    startupHints: startupHints, selfContainedMass: selfContainedMass, framedRequest: framedRequest, framedMass: framedMass,
+    DEFAULT_PACK_BUCKETS: DEFAULT_PACK_BUCKETS, startupHints: startupHints, selfContainedMass: selfContainedMass, framedRequest: framedRequest, framedMass: framedMass,
     CATALOG_SCHEMA: CATALOG_SCHEMA, MASS_SCHEMA: MASS_SCHEMA, MASS_PACKS_SCHEMA: MASS_PACKS_SCHEMA });
 }));
 

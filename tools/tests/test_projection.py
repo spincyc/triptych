@@ -102,8 +102,9 @@ class ProjectionTest(unittest.TestCase):
         `vulgate` and restarts Psalms 115 and 147 at verse 1, so nineteen verses
         answer to different numbers there and `Bible.verse('Ps', 115, 10)`
         returned the last verse of the psalm. The Douay's Psalter agrees with
-        this numbering, while its reviewed Thessalonian joins retain the
-        edition's native verse numbers rather than assuming identity.
+        this numbering, while its reviewed Thessalonian joins and its divided
+        verse in Isaiah 45 retain the edition's native verse numbers rather than
+        assuming identity.
         """
         douay_rows = _projection.project(DOUAY, "vulgate")
         self.assertEqual(
@@ -112,7 +113,9 @@ class ProjectionTest(unittest.TestCase):
             {(f"1Thess.4.{verse}", f"1Thess.4.{verse - 1}")
              for verse in range(13, 19)}
             | {(f"2Thess.2.{verse}", f"2Thess.2.{verse - 1}")
-               for verse in range(12, 18)},
+               for verse in range(12, 18)}
+            # Isaiah 45:23 is two verses here, so the rest of the chapter stands one later.
+            | {("Is.45.24", "Is.45.25"), ("Is.45.25", "Is.45.26")},
         )
         clementine = _projection.divergence(_projection.project(CLEMENTINE, "vulgate"))
         self.assertEqual(clementine["renumber"], 19)

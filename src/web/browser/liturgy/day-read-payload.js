@@ -26,7 +26,7 @@
     // A counted group owns text in more than the selected Mass. The bounded
     // one-Mass envelope cannot provide its companion; use the complete owner.
     if (Object.values(branch.orations || {}).some(function (series) {
-      return (series || []).some(function (oration) { return oration.position > 1 || Boolean(oration.members); });
+      return (series || []).some(function (oration) { return oration.position > 1 || Boolean(oration.members || oration.alternatives); });
     })) return null;
     if (framed && ((branch.readable || []).some(function (one) {
       return one.state !== 'said' && one.state !== 'displaced';
@@ -50,7 +50,7 @@
     if (row && row.reader_index && reader) return reader.loadIndexed({
       load: input.load, calendar: input.missal, indexRow: row,
       roots: reader.dayRoots(input.derived, input.parsed && input.parsed.recognized.mass,
-        input.parsed && input.parsed.recognized['oration-mass'])
+        input.parsed && input.parsed.recognized['oration-mass'], input.ordinary)
     });
     if (!key || !row || !row.read_payload || !reader) return input.load(monolith);
     try {

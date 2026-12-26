@@ -1,0 +1,321 @@
+{
+  "schema": "triptych-latin-admission-receipt/v1",
+  "recorded_on": "2026-12-23",
+  "calendar": "roman-pre-1955",
+  "provenance_ledger": "src/sources/inventories/roman-pre-1955-proper-latin-provenance-v1.toml",
+  "latin_reading": {
+    "collating_agent": "One agent read every text in full on the page images of both printings.",
+    "independent_agent": "A second agent, without sight of this transcription, read three texts of the Latin in both printings on the page images. Every word agreed. A second agent, without sight of this transcription, read a sample of three texts of the English on the page images. Every word agreed."
+  },
+  "suppression_of_1962_english_removed": [
+    [
+      "mass-of-the-lords-supper",
+      "Collect",
+      1
+    ],
+    [
+      "mass-of-the-lords-supper",
+      "Communion",
+      1
+    ],
+    [
+      "mass-of-the-lords-supper",
+      "Gradual",
+      1
+    ],
+    [
+      "mass-of-the-lords-supper",
+      "Introit",
+      1
+    ],
+    [
+      "mass-of-the-lords-supper",
+      "Offertory",
+      1
+    ],
+    [
+      "mass-of-the-lords-supper",
+      "Postcommunion",
+      1
+    ],
+    [
+      "mass-of-the-lords-supper",
+      "Secret",
+      1
+    ]
+  ],
+  "suppression_of_1962_english_added": 0,
+  "texts": [
+    {
+      "mass": "mass-of-the-lords-supper",
+      "proper": "Introit",
+      "bonn": "printed p. 203, PDF p. 307",
+      "tours": "printed p. 201, PDF p. 315",
+      "text_sha256": "70ace42246fb8a9f61b71c522ac4c629c58d8d67e19ea8ee80c3a685ab3f6b7a",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «Cruce», Tours «cruce»",
+        "Bonn «Nos autem.», Tours «Nos.»"
+      ]
+    },
+    {
+      "mass": "mass-of-the-lords-supper",
+      "proper": "Collect",
+      "bonn": "printed p. 203, PDF p. 307",
+      "tours": "printed p. 201, PDF p. 315",
+      "text_sha256": "fa095a484eaf1543135f263ec101188256020d87ac16bc58ebe9e766a14bc4f6",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «Christus,», Tours «Christus»",
+        "Bonn «noster,», Tours «noster»"
+      ]
+    },
+    {
+      "mass": "mass-of-the-lords-supper",
+      "proper": "Gradual",
+      "bonn": "printed p. 204, PDF p. 308",
+      "tours": "printed p. 202, PDF p. 316",
+      "text_sha256": "8a0cd0dbf7bc05635136841442adfed23d0710e32d58b05018e9b2ba50dfbc34",
+      "corrected_misprint": "Bonn leaves out the full stop after «crucis»; Tours has it.",
+      "differences": []
+    },
+    {
+      "mass": "mass-of-the-lords-supper",
+      "proper": "Offertory",
+      "bonn": "printed p. 204, PDF p. 308",
+      "tours": "printed p. 203, PDF p. 317",
+      "text_sha256": "a873d6323d27f5d442dd04be2ac8addff6408e5a1ed95a6b9dae8a48958f697a",
+      "corrected_misprint": null,
+      "differences": []
+    },
+    {
+      "mass": "mass-of-the-lords-supper",
+      "proper": "Secret",
+      "bonn": "printed p. 205, PDF p. 309",
+      "tours": "printed p. 203, PDF p. 317",
+      "text_sha256": "335a4a57c3104de19b90edb9e5dcee77ad4e455794c90d71dae411b23fd99326",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «Christus,», Tours «Christus»",
+        "Bonn «tuus,», Tours «tuus»",
+        "Bonn «tecum vivit et regnat.», Tours «tecum.»"
+      ]
+    },
+    {
+      "mass": "mass-of-the-lords-supper",
+      "proper": "Communicantes",
+      "bonn": "printed p. 205, PDF p. 309",
+      "tours": "printed p. 203, PDF p. 317",
+      "text_sha256": "eb73c80e8ab96cfa3dba47ee2f8fd7c9342b0afd7294a04b57b5403d47d26528",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «Communicantes», Tours «Communicantes,»",
+        "Bonn «Genetricis», Tours «Genitricis»",
+        "Bonn «meritis», Tours «meritis,»",
+        "Bonn «eundem Christum,», Tours «eumdem Christum»"
+      ]
+    },
+    {
+      "mass": "mass-of-the-lords-supper",
+      "proper": "Hanc igitur",
+      "bonn": "printed p. 205, PDF p. 309",
+      "tours": "printed pp. 203-204, PDF pp. 317-318",
+      "text_sha256": "a82b0a3f3d32121d5b9796004101a5a5412c9dc37b376c6ff54c8d1211521760",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «eripi», Tours «eripi,»",
+        "Bonn «eundem Christum,», Tours «eumdem Christum»"
+      ]
+    },
+    {
+      "mass": "mass-of-the-lords-supper",
+      "proper": "Quam oblationem",
+      "bonn": "printed p. 205, PDF p. 309",
+      "tours": "printed p. 204, PDF p. 318",
+      "text_sha256": "1ae5285a7982d9292028b87b06fe3b7224e0215b8b062af90e9e66842d368ae0",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «Oblata,», Tours «oblata,»",
+        "Bonn «rationabilem», Tours «rationabilem,»",
+        "Bonn «tui,», Tours «tui»",
+        "Bonn «manus,», Tours «manus»"
+      ]
+    },
+    {
+      "mass": "mass-of-the-lords-supper",
+      "proper": "Qui pridie",
+      "bonn": "printed pp. 205-206, PDF pp. 309-310",
+      "tours": "printed p. 204, PDF p. 318",
+      "text_sha256": "d8694fea50136df4b5c8ce24acc4d45c4dd0e4031723062d08c01895378ce482",
+      "corrected_misprint": "Tours prints the words to «accepit panem» here and the rest in its Canon, printed p. 342, PDF p. 456, where it has a second cross, within «fregit».",
+      "differences": [
+        "Bonn «est», Tours «est,»",
+        "Bonn «Deum,», Tours «Deum»"
+      ]
+    },
+    {
+      "mass": "mass-of-the-lords-supper",
+      "proper": "Communion",
+      "bonn": "printed p. 206, PDF p. 310",
+      "tours": "printed p. 204, PDF p. 318",
+      "text_sha256": "eeb245cb86b5167f9926d587a413451323faec3a17b328fe10f4ec2211a6ff85",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «Scitis,», Tours «Scitis»",
+        "Bonn «ego,», Tours «ego»"
+      ]
+    },
+    {
+      "mass": "mass-of-the-lords-supper",
+      "proper": "Postcommunion",
+      "bonn": "printed p. 206, PDF p. 310",
+      "tours": "printed p. 204, PDF p. 318",
+      "text_sha256": "4ac59a1dcaf43bff29ebf14bb84e4d1a2a640ebe844dfc8af0c7027c2cd9fc8a",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «Domine,», Tours «Domine»",
+        "Bonn «Dominum nostrum.», Tours «Dominum.»"
+      ]
+    },
+    {
+      "mass": "mass-of-the-lords-supper",
+      "proper": "Hymn at the Procession",
+      "bonn": "printed p. 206, PDF p. 310",
+      "tours": "printed p. 205, PDF p. 319",
+      "text_sha256": "8b57124d4027448d4d17bd7ed7da76602593d966492e42fb06b1a91de49435e0",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «Pange, lingua,», Tours «Pange lingua»"
+      ]
+    },
+    {
+      "mass": "mass-of-the-lords-supper",
+      "proper": "Antiphon at the Stripping of the Altars",
+      "bonn": "printed p. 206, PDF p. 310",
+      "tours": "printed p. 205, PDF p. 319",
+      "text_sha256": "b1eb5f091b88e16eee9677bd07c67192e3cb5e0ac06b2e63c3a44520b6979287",
+      "corrected_misprint": null,
+      "differences": []
+    },
+    {
+      "mass": "mass-of-the-lords-supper",
+      "proper": "Mandatum Antiphon 1",
+      "bonn": "printed p. 207, PDF p. 311",
+      "tours": "printed p. 205, PDF p. 319",
+      "text_sha256": "ffbc5b3db2b3f3a987c2620f27dbef701a56a393819798643538bbe32f1922c6",
+      "corrected_misprint": null,
+      "differences": []
+    },
+    {
+      "mass": "mass-of-the-lords-supper",
+      "proper": "Mandatum Antiphon 2",
+      "bonn": "printed p. 207, PDF p. 311",
+      "tours": "printed p. 206, PDF p. 320",
+      "text_sha256": "02584ef3d0ac401970101ffc1382ed22cf2eb3d69293848095fbf2996b8208f9",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «Postquam surrexit Dominus.», Tours «Postquam.»"
+      ]
+    },
+    {
+      "mass": "mass-of-the-lords-supper",
+      "proper": "Mandatum Antiphon 3",
+      "bonn": "printed p. 207, PDF p. 311",
+      "tours": "printed p. 206, PDF p. 320",
+      "text_sha256": "11ccc5b885c5e0ca11213e009a97f53a19610f256b2c606acfb858398d624190",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «Scitis,», Tours «Scitis»",
+        "Bonn «ego,», Tours «ego»",
+        "Bonn «Dominus Jesus.», Tours «Dominus.»"
+      ]
+    },
+    {
+      "mass": "mass-of-the-lords-supper",
+      "proper": "Mandatum Antiphon 4",
+      "bonn": "printed p. 207, PDF p. 311",
+      "tours": "printed p. 206, PDF p. 320",
+      "text_sha256": "63782879da2194991be50a3fb93898b5056e4567dc4e2148f772a8431c272ca0",
+      "corrected_misprint": "Bonn has a comma before the versicle sign, where Tours has a full stop.",
+      "differences": [
+        "Bonn «Jesus», Tours «Jesus,»",
+        "Bonn «Jesus», Tours «Jesus,»",
+        "Bonn «Jesus», Tours «Jesus,»"
+      ]
+    },
+    {
+      "mass": "mass-of-the-lords-supper",
+      "proper": "Mandatum Antiphon 5",
+      "bonn": "printed p. 208, PDF p. 312",
+      "tours": "printed p. 206, PDF p. 320",
+      "text_sha256": "c9493def05cf4946bc36930ee6a5a5ebe0a9e910da8e6267cee3f305ff0c56d7",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «ego,», Tours «ego»",
+        "Bonn «vester,», Tours «vester»",
+        "Bonn «ego, Dominus.», Tours «ego.»"
+      ]
+    },
+    {
+      "mass": "mass-of-the-lords-supper",
+      "proper": "Mandatum Antiphon 6",
+      "bonn": "printed p. 208, PDF p. 312",
+      "tours": "printed p. 206, PDF p. 320",
+      "text_sha256": "0295562db9d8baf3c2497e00c9d73f8c22edb7080c35f4e3afa744f70895b951",
+      "corrected_misprint": "Bonn has a comma before the versicle sign, where Tours has a full stop.",
+      "differences": [
+        "Bonn «hoc cognoscent.», Tours «hoc.»"
+      ]
+    },
+    {
+      "mass": "mass-of-the-lords-supper",
+      "proper": "Mandatum Antiphon 7",
+      "bonn": "printed p. 208, PDF p. 312",
+      "tours": "printed p. 206, PDF p. 320",
+      "text_sha256": "b6a69a3eb3c78999f97f48a50f74bd1e5ab1d31dc0e674a967d1ab79a5239fb5",
+      "corrected_misprint": "Bonn has a comma before the versicle sign, where Tours has a full stop.",
+      "differences": [
+        "Bonn «Maneant in vobis.», Tours «Maneant.»"
+      ]
+    },
+    {
+      "mass": "mass-of-the-lords-supper",
+      "proper": "Mandatum Antiphon 8",
+      "bonn": "printed p. 208, PDF p. 312",
+      "tours": "printed p. 206, PDF p. 320",
+      "text_sha256": "cecfecaf01fbc84fa571573443d99aab32919e8bb90c5f63af32bea23f1dce05",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «Trinitas», Tours «Trinitas,»",
+        "Bonn «Unitas:», Tours «unitas:»"
+      ]
+    },
+    {
+      "mass": "mass-of-the-lords-supper",
+      "proper": "Mandatum Antiphon 9",
+      "bonn": "printed p. 208, PDF p. 312",
+      "tours": "printed pp. 206-207, PDF pp. 320-321",
+      "text_sha256": "46b022ddd72a86bc5b4ef6453464cae58c4f92b885c4fa9448c205fc88aa69b5",
+      "corrected_misprint": "Bonn has a comma before the versicle sign, where Tours has a full stop.",
+      "differences": [
+        "Bonn «caritas», Tours «caritas,»",
+        "Bonn «Exsultemus», Tours «Exsultemus,»",
+        "Bonn «Timeamus», Tours «Timeamus,»",
+        "Bonn «caritas», Tours «caritas,»",
+        "Bonn «caritas», Tours «caritas,»",
+        "Bonn «Beatis videamus», Tours «beatis videamus,»"
+      ]
+    },
+    {
+      "mass": "mass-of-the-lords-supper",
+      "proper": "Prayer of the Mandatum",
+      "bonn": "printed pp. 208-209, PDF pp. 312-313",
+      "tours": "printed p. 207, PDF p. 321",
+      "text_sha256": "6bc91f329e24647d720f118e947ea422fedc784ce0d8c6ec8e3687fe88ba0416",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «nobis», Tours «nobis,»"
+      ]
+    }
+  ]
+}

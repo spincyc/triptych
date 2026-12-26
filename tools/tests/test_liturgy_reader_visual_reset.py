@@ -9,7 +9,7 @@ import unittest
 
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, read_json
 
 ROOT = Path(__file__).resolve().parents[2]
 LITURGY = ROOT / "src/web/browser/liturgy"
@@ -210,7 +210,10 @@ class LiturgyReaderVisualResetTest(unittest.TestCase):
         self.assertEqual(re.findall(r'\bdata-reader-action="([^"]+)"', modes[0]),
                          ["details"])
         self.assertEqual(re.findall(r'class="action-label">([^<]+)</span>', modes[0]),
-                         ["Details"])
+                         ["Settings", "Details"])
+        # Settings opens its own dialog; it is not a shell action.
+        self.assertEqual(modes[0].count("data-reader-settings-open"), 1)
+        self.assertEqual(len(re.findall(r"<dialog\b[^>]*\bdata-reader-settings\b", source)), 1)
         self.assertEqual(modes[0].count('data-mode="study"'), 1)
         self.assertEqual(re.findall(r'\bdata-reader-action="([^"]+)"', source),
                          [first_action.lower(), "contents", "mode", "study", "details"])
@@ -239,9 +242,7 @@ class LiturgyReaderVisualResetTest(unittest.TestCase):
     def test_instrument_response_safe_areas_and_print_reset_are_exact(self) -> None:
         css = held(INSTRUMENT)
 
-        ordinary = json.loads(held(
-            browser_data_root(ROOT) / 'structure/ordinary/postconciliar.json'
-        ))
+        ordinary = read_json('structure/ordinary/postconciliar.json', ROOT)
         elements = [
             element
             for section in ordinary["sections"]
@@ -379,14 +380,14 @@ class LiturgyReaderVisualResetTest(unittest.TestCase):
             self.assertNotIn("internal candidate", source.lower())
             self._assert_production_action_ownership(source, first_action)
             for copy in (
-                "Continuous reading of the appointed texts.",
-                "Expanded notes and apparatus.",
+                "The prayers and readings of the Mass.",
+                "With notes on where each text comes from.",
             ):
                 self.assertIn(copy, source)
             self.assertIn(
-                "Parallel editions and recensions." if path == PRODUCTION_DAY else
+                "Two missals side by side." if path == PRODUCTION_DAY else
                 # e28407c80 expanded Propers beyond oration-language pairs.
-                "Translation witnesses, Bible editions, languages or readings for one formulary.",
+                "One Mass in two translations, Bibles, languages or readings.",
                 source,
             )
 
@@ -404,10 +405,8 @@ class LiturgyReaderVisualResetTest(unittest.TestCase):
         self.assertIn("const PUBLIC_KEYS = dependencies.publicKeys", proper_events)
         self.assertIn("row[PUBLIC_KEYS.cycle] = alternative.cycle", proper_events)
         self.assertIn("updates[PUBLIC_KEYS.translationWitness]", propers)
-        self.assertIn("function reasoningApparatus(branch, rubrics, structure, result, ordinary)", day)
-        self.assertIn("appendProperReasoning(body, branch, rubrics, structure, result)", day)
-        self.assertIn("appendOrdinaryReasoning(body, result, ordinary)", day)
-        self.assertIn("function commitResultDocuments(rows, assembled, state, showWhy)", day)
+        self.assertIn("function reasoningApparatus(branch, rubrics)", day)
+        self.assertIn("function commitResultDocument(row, assembled, state, showWhy)", day)
         self.assertIn("territorial-branch", day)
         self.assertNotIn("TriptychDayApparatus", day)
 

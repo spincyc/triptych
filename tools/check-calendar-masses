@@ -26,9 +26,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from _calendars import (
     APPOINTED_ACROSS,
+    CHOSEN_KINDS,
     COMMON_SETS,
     DEPARTURE_OVERLAYS,
     OVERLAY_FIELDS,
+    PART_TITLES,
+    PLACE_WORDS,
     RECENSION,
     ORDINARY_DISPOSITION,
     REFERENCE_EXCLUDES,
@@ -45,6 +48,9 @@ from _calendars import (
     load_document,
     mass_index,
     preceding_services,
+    part_titles,
+    READER_NOTES,
+    reader_notes,
     partition,
     proper_family,
     read_yaml,
@@ -63,6 +69,8 @@ from _calendars import (
     validate_proper_source_paths,
 )
 from _recensions import catalog_problems
+import _calendar_titles
+import _said_words
 from _tooling import (
     Example,
     examples_live_on_the_verbs,
@@ -330,10 +338,13 @@ MASS_FIELDS = frozenset(
         "notes",
         "ordinary_frame",
         "ordinary_appointments",
+        PART_TITLES,
+        "precedes",
         "preceding_service",
         "propers",
         PROPER_SOURCE_PATHS,
         "rank",
+        READER_NOTES,
         "registry",
         "season",
         TAKES_FROM,
@@ -420,7 +431,7 @@ COMMON_FROM_OPTION_FIELDS = frozenset({"mass", "selection"})
 # establish.  The current source is the ICEL Antiphonary, whose own scope is
 # Entrance and Communion Antiphons; it is not evidence for any oration.
 COMMON_FROM_SCOPES = frozenset({"missal-antiphons"})
-COMMON_SET_GROUP_FIELDS = frozenset({"families", "options"})
+COMMON_SET_GROUP_FIELDS = frozenset({"families", "options", PLACE_WORDS})
 COMMON_SET_SELECTION_FIELDS = frozenset({"state", "option", "candidates"})
 COMMON_SET_SELECTION_STATES = frozenset({"selected", "unresolved"})
 TEXT_STATUS = "text_status"
@@ -438,6 +449,8 @@ TEXT_STATUS_REASON_KINDS = frozenset(
 )
 ORDINARY_FRAME = "ordinary_frame"
 ORDINARY_FRAME_FIELDS = frozenset({"applicability", "basis"})
+# What the page says of the frame, where its basis speaks of the records.
+ORDINARY_FRAME_NOTE = "public_note"
 # What a formulary prints about the Ordinary variables the day takes: "Praefatio,
 # Communicantes et Hanc igitur propria", "Praefatio: De mysterio Pentecostes".
 # Each row names the variable, the option the formulary appoints and the printed
@@ -576,6 +589,32 @@ def check_common_set_selection(
                 problems.append(f"{group_where} unresolved state must omit option")
 
 
+def check_place_words(
+    where: str, value: object, options: dict, propers: list, problems: list[str]
+) -> None:
+    """Two options that are one prayer, with and without the words said in one place."""
+    if (
+        not isinstance(value, dict)
+        or set(value) != {"shown", "without", "locus", "direction"}
+        or not isinstance(value["direction"], dict)
+        or set(value["direction"]) != {"la", "en", "es"}
+        or any(not isinstance(text, str) or not text.strip()
+               for text in (value["shown"], value["without"], value["locus"], *value["direction"].values()))
+    ):
+        problems.append(f"{where} requires shown, without, locus and a direction in la, en and es")
+        return
+    texts = {str(proper.get("name")): str(proper.get("text") or "") for proper in propers if isinstance(proper, dict)}
+    pairs = [options.get(value[side]) for side in ("shown", "without")]
+    if any(not isinstance(members, list) for members in pairs) or len(pairs[0]) != len(pairs[1]):
+        problems.append(f"{where} must name two options of its group")
+        return
+    for shown, without in zip(*pairs):
+        try:
+            _said_words.words_of_place(texts.get(shown, ""), texts.get(without, ""))
+        except ValueError as error:
+            problems.append(f"{where}: {shown!r} and {without!r}: {error}")
+
+
 def check_common_set_definitions(
     where: str,
     value: object,
@@ -672,6 +711,8 @@ def check_common_set_definitions(
                 + ", ".join(repr(member) for member in overlap)
             )
         all_members.update(group_members)
+        if PLACE_WORDS in group:
+            check_place_words(f"{group_where}.{PLACE_WORDS}", group[PLACE_WORDS], options, propers, problems)
         ungrouped = [
             name
             for name in proper_names
@@ -938,7 +979,7 @@ def check_ordinary_frame(where: str, value: object, problems: list[str]) -> None
     if not isinstance(value, dict):
         problems.append(f"{where}: {ORDINARY_FRAME} must be a mapping")
         return
-    unknown = field_names(set(value) - ORDINARY_FRAME_FIELDS)
+    unknown = field_names(set(value) - ORDINARY_FRAME_FIELDS - {ORDINARY_FRAME_NOTE})
     missing = sorted(ORDINARY_FRAME_FIELDS - set(value))
     if unknown:
         problems.append(
@@ -958,6 +999,11 @@ def check_ordinary_frame(where: str, value: object, problems: list[str]) -> None
     basis = value.get("basis")
     if not isinstance(basis, str) or not basis.strip():
         problems.append(f"{where}: {ORDINARY_FRAME}.basis must be a nonempty string")
+    note = value.get(ORDINARY_FRAME_NOTE, "said")
+    if not isinstance(note, str) or not note.strip():
+        problems.append(
+            f"{where}: {ORDINARY_FRAME}.{ORDINARY_FRAME_NOTE} must be a nonempty string"
+        )
 
 
 def check_cycle_mapping(
@@ -1217,6 +1263,8 @@ def check_proper(
             problems.append(f"{where}: composed proper must not carry verses")
     elif "verses" not in proper or ("text" not in proper and not has_body_status):
         problems.append(f"{where}: mixed proper needs both verses and text")
+    if calendar == WEEKDAY_CYCLES_CALENDAR:
+        check_recorded_opening(where, proper, problems)
     check_verses(where, proper.get("verses"), problems)
     if TEXT_STRUCTURE in proper:
         problems.extend(
@@ -1665,8 +1713,10 @@ def overlay_entry_source_problems(
             printed_locus = (
                 f"printed pp. {printed}" if last else f"printed p. {first}"
             )
+            # "Printed p. 103" may open a field; only its first letter is capital.
             printed_context = " ".join(
-                str(passage.data.get(field) or "") for field in ("context", "notes")
+                re.sub(r"^Printed (?=pp?\. )", "printed ", str(passage.data.get(field) or ""))
+                for field in ("locus", "context", "notes")
             )
             # Recorded citations may omit p./pp.; ranges use either marker.
             # Exact endpoints, suffixes and physical-page binding still control.
@@ -2033,6 +2083,9 @@ def check_name(where: str, name: object, problems: list[str]) -> None:
         return
 
 
+ALTERNATIVE_SUFFIX = " (alternative)"
+
+
 def normalized_proper_body(text: str) -> str:
     """A composed Proper body reduced only by non-reading presentation.
 
@@ -2049,6 +2102,33 @@ def normalized_proper_body(text: str) -> str:
         if not character.isspace()
         and not unicodedata.category(character).startswith("P")
     )
+
+
+def latin_words(text: str) -> list[str]:
+    """The words of a Latin text without accents, pointing and i/j, u/v."""
+    parts = unicodedata.normalize("NFD", text.casefold())
+    plain = "".join(c for c in parts if not unicodedata.combining(c))
+    letters = str.maketrans({"æ": "ae", "œ": "oe", "j": "i", "v": "u"})
+    return re.findall("[a-z]+", plain.translate(letters))
+
+
+def check_recorded_opening(where: str, proper: dict, problems: list[str]) -> None:
+    """A text must hold the opening words recorded for its own place.
+
+    The opening words are read from the Missal's page before a text is found.
+    A text without them belongs to another place. They need not come first:
+    a responsory may begin with its sign, a chant with the number of its choir.
+    """
+    incipit, text = proper.get("incipit"), proper.get("text")
+    if not isinstance(incipit, str) or not isinstance(text, str):
+        return
+    opening = " ".join(latin_words(incipit))
+    if f" {opening} " not in f" {' '.join(latin_words(text))} ":
+        problems.append(
+            f"{where}: the text does not hold the recorded "
+            f"opening words {incipit!r}; it belongs to another place, or the "
+            "opening words are wrong"
+        )
 
 
 def check_duplicate_proper_bodies(
@@ -2081,7 +2161,12 @@ def check_duplicate_proper_bodies(
                     f"rather than a page reading ({'; '.join(damage[:6])}); transcribe "
                     "it from the page image rather than from a text layer"
                 )
-            identity = (name, normalized_proper_body(text))
+            # "Communion Antiphon (alternative)" is a second choice for the role
+            # "Communion Antiphon": were it the same words, it would be no choice.
+            identity = (
+                name.removesuffix(ALTERNATIVE_SUFFIX),
+                normalized_proper_body(text),
+            )
             if not identity[1]:
                 continue
             first = seen.get(identity)
@@ -2089,7 +2174,7 @@ def check_duplicate_proper_bodies(
                 problems.append(
                     f"{where}/{form_id}/{name}: duplicate normalized Proper body "
                     f"at source positions {first + 1} and {index + 1}; one body "
-                    "may occur once within the same mass, form, and exact Proper name"
+                    "may occur once within the same mass, form, and Proper role"
                 )
             else:
                 seen[identity] = index
@@ -2128,6 +2213,11 @@ def check_entry(
     if not isinstance(entry, dict):
         problems.append(f"{where}: entry is not a mapping")
         return None
+    try:
+        part_titles(entry)
+        reader_notes(entry)
+    except ValueError as error:
+        problems.append(f"{where}: {error}")
     unknown = field_names(set(entry) - MASS_FIELDS)
     if unknown:
         problems.append(
@@ -2205,6 +2295,9 @@ def check_entry(
                 prayer_names != ["Collect", "Prayer over the Offerings", "Prayer after Communion"] or
                 (entry.get("ordinary_frame") or {}).get("applicability") != "none"):
             problems.append(f"{where}: weekday prayer formulary must contain only its three ordinary-time orations")
+    elif section_kind in CHOSEN_KINDS:
+        if has_season or has_date:
+            problems.append(f"{where}: no day appoints this Mass, so it carries neither a season nor a date")
     elif section_kind == COMMON_KIND:
         # A Common is a formulary, not a day. It is placed by use.
         if has_season or has_date:
@@ -2272,7 +2365,7 @@ def check_entry(
                 problems.append(
                     f"{where}: partial Common requires separately identified forms"
                 )
-            elif section_kind != COMMON_KIND and has_season == has_date:
+            elif section_kind not in (COMMON_KIND, *CHOSEN_KINDS) and has_season == has_date:
                 problems.append(
                     f"{where}: partial {TEXT_STATUS} requires a dated or seasonal mass"
                 )
@@ -2777,11 +2870,6 @@ def check_file(path: Path, problems: list[str]) -> dict[str, int]:
         )
     if ATTESTED_APPOINTMENTS in document:
         check_attested_appointments(path, document, problems)
-    if PROPER_APPOINTMENT_FACTS in document:
-        try:
-            validate_proper_appointment_facts(document[PROPER_APPOINTMENT_FACTS], str(document.get("calendar") or ""), document=document)
-        except ValueError as error:
-            problems.append(f"{path}: {error}")
     sections = document.get("sections")
     if not isinstance(sections, dict) or not sections:
         problems.append(f"{path}: sections must be a nonempty mapping")
@@ -2793,15 +2881,19 @@ def check_file(path: Path, problems: list[str]) -> dict[str, int]:
         if not isinstance(section, dict):
             problems.append(f"{where} must be a mapping")
             continue
-        unknown = field_names(set(section) - {"kind", "label", "masses"})
+        unknown = field_names(set(section) - {"kind", "label", "masses", READER_NOTES})
         if unknown:
             problems.append(
                 f"{where} carries unknown field(s) {', '.join(unknown)}"
             )
+        try:
+            reader_notes(section)
+        except ValueError as error:
+            problems.append(f"{where}: {error}")
         kind = section.get("kind")
-        if kind not in (*KINDS, COMMON_KIND, WEEKDAY_ORATIONS_KIND):
+        if kind not in (*KINDS, COMMON_KIND, *CHOSEN_KINDS, WEEKDAY_ORATIONS_KIND):
             problems.append(
-                f"{where}.kind must be one of {(*KINDS, COMMON_KIND, WEEKDAY_ORATIONS_KIND)}, got {kind!r}"
+                f"{where}.kind must be one of {(*KINDS, COMMON_KIND, *CHOSEN_KINDS, WEEKDAY_ORATIONS_KIND)}, got {kind!r}"
             )
         elif isinstance(section_name, str) and section_name != kind:
             problems.append(
@@ -2850,7 +2942,16 @@ def check_file(path: Path, problems: list[str]) -> dict[str, int]:
             if isinstance(replacement, dict):
                 check_proper(f"{path}/replaced_chant_groups[{i}]", replacement.get("proper"), problems,
                              calendar=calendar)
+    for i, passion in enumerate(document.get("replaced_passions") or []):
+        for j, reading in enumerate((passion.get("propers") or []) if isinstance(passion, dict) else []):
+            check_proper(f"{path}/replaced_passions[{i}].propers[{j}]", reading, problems, calendar=calendar)
     effective_masses = mass_index(effective)
+    if PROPER_APPOINTMENT_FACTS in document:
+        try:
+            # A fact may name a Mass the calendar inherits.
+            validate_proper_appointment_facts(document[PROPER_APPOINTMENT_FACTS], calendar, masses=effective_masses)
+        except ValueError as error:
+            problems.append(f"{path}: {error}")
     try:
         preceding_services(effective_masses, calendar)
     except ValueError as error:
@@ -3032,6 +3133,13 @@ def _run(root: Path, calendar: str | None) -> dict[str, object]:
     # `edition` was hand-typed in both files of both calendar directories, four
     # copies of two strings, and nothing here compared them.
     problems.extend(restated_identity(root, calendar))
+    for path in paths:
+        name = path.parent.name
+        problems.extend(_calendar_titles.problems(root, name, set(mass_index(load_document(root, name)))))
+        try:
+            _said_words.read_names(root, _calendar_titles.titles_of(root, name))
+        except ValueError as error:
+            problems.append(str(error))
     # Reported here and once: the cache is populated only if some translation
     # actually asked for it, so a calendar with none never raises it at all.
     unreadable = (_SOURCE_RECORDS or (None, None))[1]
@@ -3995,11 +4103,31 @@ def overlay_problems(paths: list[Path]) -> tuple[list[str], list[dict]]:
         except (OSError, yaml.YAMLError) as error:
             problems.append(f"{path}: cannot validate untranslated targets: {error}")
             calendar_document = {}
+        # A recension may hold English for a prayer it inherits, because its own
+        # book prints other words or another ending there. That prayer stands in
+        # the resolved calendar, not in the recension's file.
+        stated = {(mass.get("key"), proper.get("name"))
+                  for _, mass in iter_masses(calendar_document)
+                  for group in (mass, *(mass.get("forms") or []))
+                  if isinstance(group, dict)
+                  for proper in group.get("propers") or []
+                  if isinstance(proper, dict)} if isinstance(calendar_document, dict) else set()
+        named_masses = {entry["mass"] for _, entry in active_entries
+                        if isinstance(entry.get("mass"), str)
+                        and (entry["mass"], entry.get("proper")) not in stated}
+        inherited_masses: list[tuple[str, dict]] = []
+        if named_masses and isinstance(calendar_document, dict) and calendar_document.get("text_from"):
+            try:
+                resolved = study_tool.load_calendar(path.parent.parent, path.parent.name)
+                inherited_masses = [(kind, mass) for kind, mass in iter_masses(resolved)
+                                    if mass.get("key") in named_masses]
+            except (ValueError, KeyError, TypeError, OSError) as error:
+                problems.append(f"{path}: cannot resolve inherited translation targets: {error}")
         exact_targets: dict[tuple[str, str, str, str, int], dict[str, object]] = {}
         target_counts: dict[tuple[str, str, str, str], int] = {}
         legacy_form_ids: dict[tuple[str, str], str] = {}
         if isinstance(calendar_document, dict):
-            for _, mass in iter_masses(calendar_document):
+            for _, mass in [*iter_masses(calendar_document), *inherited_masses]:
                 mass_key = str(mass.get("key") or "")
                 legacy_form_ids[(mass_key, "")] = TRANSLATION_MAIN_FORM_ID
                 groups: list[tuple[str, object]] = [

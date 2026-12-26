@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pre-1955-holy-saturday-prophecies-latin-615560cf"
+edition_id = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Faithful transcriptions of complete Latin prayers and chants printed in this 1922 book, which is in the public domain in the United States by its publication before 1931. The basis covers these historical words only."
+derived_from = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+transformation = "Join line wraps and division hyphens. Remove stress accents and expand ligatures and short forms of Dominum. Keep the spelling, pointing and conclusions of 1922. Leave out headings and rubrics. V. stands for the versicle sign and R. for the response sign. A misprint is kept."
+retrieved = "2026-12-23"
+notes = "One agent read every text in full on the page images of both printings. A second agent read the prayers after the Fifth and Ninth Prophecies and the Tract Vinea facta est on the page images of both printings, without sight of the first reading; the words agree."
+sha256 = "615560cf4b3f09cd91162166c5da14b317b8e5e2ba00c92c97ca1845a8675c7a"
+byte_size = 5250
+path = "src/sources/works/catholic-church/missale-romanum/editions/1922-tours-mame-editio-quarta-iuxta-typicam/artifacts/pre-1955-holy-saturday-prophecies-latin-615560cf/text.tsv"
+encoding = "utf-8"
+indexable = true

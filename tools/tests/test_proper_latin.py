@@ -374,7 +374,7 @@ class ProductionLedgerTests(unittest.TestCase):
         expected = {'Collect': '3dd9b9b0db918ec4f65b9a175e77347c0a54b5875fb874f50ed0bbe636b311f2', 'Secret': '6755a936e24660ef77e7c0ceffba13c28d21a82cc941bf8fb9ba5b57863f31a9', 'Communion': 'e26ba7251680129e9e04187733f30e4601c1479cdc157f20b6d160dbe4007936', 'Postcommunion': 'aa2efdb79676b0a403afaeb0f5bfacd9e9888af5af507f6d0cd09296cf5bf5d0'}
         unchanged = [p for p in mass["propers"] if p["name"] not in expected]
         import hashlib
-        self.assertEqual('649063bf9f7a74b95285676bee8f81cd11da10ec8212dd0ad2bf3257c9fa04d9',
+        self.assertEqual('fc432073027b78c654d680a95a6647cdf16b0e444fbdf77f8edb57ec04fe78cb',
                          hashlib.sha256(json.dumps(unchanged, ensure_ascii=False,
                                                    sort_keys=True, separators=(",", ":")).encode()).hexdigest())
         appointed, problems = _calendars.resolve_propers(document, mass)
@@ -421,7 +421,7 @@ class ProductionLedgerTests(unittest.TestCase):
         unchanged = [row for row in mass["propers"] if row["name"] not in expected]
         import hashlib
         self.assertEqual(
-            '8a3a65633b4ed48cc631001e526a392ea7969fb000071a79fc5bcb23b1345c6e',
+            'ec7612e8e6bf95a2f4497553d0b180c95ab6afae0fc9f8f7ed922e87eb6f236c',
             hashlib.sha256(json.dumps(unchanged, ensure_ascii=False, sort_keys=True,
                                       separators=(",", ":")).encode()).hexdigest(),
         )
@@ -2149,6 +2149,43 @@ surfaces = []
         self.assertEqual("artifact.public-domain.example", decision.source_id)
         self.assertFalse(decision.permits(STRUCTURE_SURFACES))
         self.assertIn("target-recension", decision.note)
+
+
+    def test_a_recension_may_answer_only_for_the_exact_text_it_inherits(self) -> None:
+        body = "Fixture words of the later book."
+        base = {**demo_document({"name": "Collect", "source": "composed", "text": body}),
+                "calendar": "base"}
+        older = {"schema": "triptych-calendar-masses/v1", "calendar": "older",
+                 "edition": "Older Demo", "psalm_numbering": "vulgate",
+                 "text_from": "base", "sections": {}}
+        with tempfile.TemporaryDirectory() as room:
+            sources = Path(room) / "sources"
+            for document in (base, older):
+                folder = sources / "calendars" / document["calendar"]
+                folder.mkdir(parents=True)
+                (folder / "propers.yaml").write_text(
+                    yaml.safe_dump(document, sort_keys=False), encoding="utf-8")
+            inventories = sources / "inventories"
+            inventories.mkdir()
+
+            def problems(proper: str, *fields: str) -> str:
+                (inventories / f"older{SIDECAR_SUFFIX}").write_text(
+                    toml_ledger("\n".join(fields))
+                    .replace('calendar = "demo"', 'calendar = "older"')
+                    .replace('proper = "Collect"', f'proper = "{proper}"'), encoding="utf-8")
+                return "\n".join(sidecar_problems(
+                    [sources / "calendars/older/propers.yaml"],
+                    inventory_root=inventories, required=True))
+
+            exact = f'text_sha256 = "{text_sha256(body)}"'
+            accepted = problems("Collect", exact)
+            self.assertNotIn("orphan entry", accepted)
+            self.assertNotIn("stale text hash", accepted)
+            self.assertIn("stale text hash for inherited", problems(
+                "Collect", f'text_sha256 = "{text_sha256("Other fixture words.")}"'))
+            self.assertIn("stale text hash for inherited", problems(
+                "Collect", exact, 'body_status = "removed"'))
+            self.assertIn("orphan entry", problems("Secret", exact))
 
 
 class ProjectionTests(unittest.TestCase):

@@ -224,7 +224,7 @@ assert.equal(english.length, 2);
 const marchSource = english.find(row => row.source_id ===
   'edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945');
 const maySource = english.find(row => row.source_id ===
-  'edition.triptych.english-completion-20261029-ordinary-joseph-preface-may1.study-english-20261030');
+  'edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223');
 assert.ok(marchSource && maySource);
 assert.equal(marchSource.rights, 'public-domain');
 assert.equal(maySource.rights, 'project-created');

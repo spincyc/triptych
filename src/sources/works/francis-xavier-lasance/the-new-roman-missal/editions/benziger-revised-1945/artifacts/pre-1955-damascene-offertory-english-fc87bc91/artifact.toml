@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.pre-1955-damascene-offertory-english-fc87bc91"
+edition_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
+artifact_type = "image-checked-transcription"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Public domain in the United States by failure to renew, on the registration record established at src/sources/inventories/lasance-new-roman-missal-rights-v1.toml. The prayers stand on ordinary numbered pages, outside the excluded inserts. The basis covers this English only."
+derived_from = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+provenance = "One agent read the chant on the page image and transcribed the English. The same agent compared the facing Latin with the Latin held for the older missal. A second AI agent, who had the transcription before it, compared it with the page image on 2026-12-24 and every word agreed. No person has checked it. Receipt workflows/reviews/pre-1955-older-wordings-english-2026-12-24/translation-review.json."
+transformation = "Join print line wraps and division hyphens, and write drop capitals and small capitals in ordinary case. Close up the spaces printed inside an ellipsis. Write the verse sign as ℣. Keep the wording, the capitals, the pointing, every N., the readings in brackets and the ending as printed. Leave out the headings."
+retrieved = "2026-12-24"
+sha256 = "fc87bc913a6e0da8f62a500e0d9326bfa148981fd68eabfcdd99e853033f4cf4"
+byte_size = 215
+path = "src/sources/works/francis-xavier-lasance/the-new-roman-missal/editions/benziger-revised-1945/artifacts/pre-1955-damascene-offertory-english-fc87bc91/english.tsv"
+encoding = "utf-8"
+indexable = true

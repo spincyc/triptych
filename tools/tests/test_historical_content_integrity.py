@@ -11,10 +11,13 @@ emitted pre-1955 structure retains its recension stamp and aggregate coverage.
 from __future__ import annotations
 
 import copy
+import gzip
 import json
+import re
 import subprocess
 import sys
 import tomllib
+import unicodedata
 import unittest
 from importlib.machinery import SourceFileLoader
 from importlib.util import module_from_spec, spec_from_loader
@@ -32,42 +35,34 @@ HISTORICAL_CALENDARS = ("roman-1962", "roman-pre-1955")
 ORDINARY_FRAME_APPLICABILITY = {"full", "none", "unavailable"}
 PRE_1955_EXCEPTIONAL_ORDINARY_FRAMES = {
     "blessing-of-palms": "none",
+    "blessing-of-ashes": "none",
+    "vigil-of-pentecost-rites": "none",
+    "blessing-of-candles": "none",
     "good-friday": "none",
-    "palm-sunday": "unavailable",
-    "easter-vigil": "unavailable",
 }
-PRE_1955_GENERATED_NONFULL_ORDINARY_FRAMES = {
-    "advent-ember-wednesday": "unavailable",
-    "lent-1-ember-wednesday": "unavailable",
-    "lent-4-wednesday": "unavailable",
-    "holy-wednesday": "unavailable",
-    "mass-of-the-lords-supper": "unavailable",
-    "pentecost-ember-wednesday": "unavailable",
-    "september-ember-wednesday": "unavailable",
-    **PRE_1955_EXCEPTIONAL_ORDINARY_FRAMES,
-}
+# The long form has the whole Order of Mass; the short form is not settled.
 PRE_1955_EMBER_SATURDAYS = (
     "advent-ember-saturday",
     "lent-1-ember-saturday",
     "pentecost-ember-saturday",
     "september-ember-saturday",
 )
+# Holy Week states the order of its own rites and needs no exception.
 POSTCONCILIAR_EXCEPTIONAL_ORDINARY_FRAMES = {
-    "palm-sunday": "unavailable",
-    "mass-of-the-lords-supper": "unavailable",
-    "good-friday": "none",
-    "easter-vigil": "unavailable",
+    "ot-1": "none",
+    "ot-34": "none",
 }
 ROMAN_1962_EXCEPTIONAL_ORDINARY_FRAMES = {
     "mass-of-the-lords-supper": "full",
+    "blessing-of-candles": "none",
     "good-friday": "none",
     "easter-vigil": "full",
 }
 PLACEHOLDER_PROSE_PREFIX = "This entry is a placeholder"
 HOLY_WEEK_READINGS = {
     "blessing-of-palms": ["Lesson", "Gospel"],
-    "palm-sunday": ["Epistle", "Passion according to Matthew"],
-    "mass-of-the-lords-supper": ["Epistle", "Gospel"],
+    "palm-sunday": ["Epistle", "Passion according to Matthew", "Passion according to Matthew (last part)"],
+    "mass-of-the-lords-supper": ["Epistle", "Gospel", "Psalm at the Stripping of the Altars", "Gospel at the Mandatum"],
     "good-friday": ["First Lesson", "Second Lesson", "Passion according to John"],
     "easter-vigil": [
         f"{ordinal} Prophecy" for ordinal in (
@@ -76,6 +71,8 @@ HOLY_WEEK_READINGS = {
         )
     ] + ["Epistle", "Gospel"],
 }
+# These services are stated whole, with their chants and prayers.
+HOLY_WEEK_WHOLE = {"palm-sunday", "blessing-of-palms", "mass-of-the-lords-supper", "good-friday", "easter-vigil"}
 PRE_1955_WITNESS_GAP = (
     "artifact.catholic-church.missale-romanum.vatican-typica-1920."
     "missale-romanum-1920-text-aa646196"
@@ -112,9 +109,11 @@ ST_AUGUSTINE_LATIN_ORATIONS = {
     ),
 }
 ST_AUGUSTINE_ENGLISH_COLLECT = (
-    "Give ear, O Lord, to our prayers, and by the intercession of blessed Augustin, "
-    "thy conf. and bp. favourably bestow the effects of thy accustomed mercy on "
-    "us, to whom thou hast given reason to trust in thy goodness. Thro’."
+    # 2026-12-23: Lasance 1945, printed p. 1177. The 1861 book shortens the titles.
+    "Give ear to our prayers, O almighty God, and, by the intercession of blessed "
+    "Augustine, Thy confessor and bishop, graciously grant the effect of Thine "
+    "accustomed mercy to those in whom Thou dost encourage a strong trust in the "
+    "kindness which is their hope. Through our Lord."
 )
 
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -132,6 +131,11 @@ def load_mass_propers():
     module = module_from_spec(spec)
     loader.exec_module(module)
     return module
+
+
+def plain_words(text: str) -> list[str]:
+    folded = unicodedata.normalize("NFD", text.lower().replace("æ", "ae").replace("œ", "oe").replace("j", "i"))
+    return re.findall(r"[a-z]+", "".join(one for one in folded if not unicodedata.combining(one)))
 
 
 def masses(document: dict):
@@ -219,20 +223,11 @@ class HistoricalProperIntegrityTest(unittest.TestCase):
                             (calendar, name),
                         )
                 else:
-                    for name in ST_AUGUSTINE_LATIN_ORATIONS:
-                        proper = current_by_name[name]
-                        self.assertFalse(
-                            str(proper.get("text") or "").strip(),
-                            (calendar, name),
-                        )
-                        latin = proper.get("latin")
-                        self.assertIsInstance(latin, dict, (calendar, name))
-                        self.assertTrue(latin.get("withheld"), (calendar, name))
-                        self.assertFalse(latin.get("held"), (calendar, name))
-                        self.assertFalse(latin.get("available"), (calendar, name))
-                        self.assertEqual(
-                            latin.get("state"), "unavailable", (calendar, name)
-                        )
+                    # The older book's own spelling and accents, the same words.
+                    for name, expected in ST_AUGUSTINE_LATIN_ORATIONS.items():
+                        held = str(current_by_name[name].get("text") or "")
+                        self.assertNotEqual(held, "", (calendar, name))
+                        self.assertEqual(plain_words(held)[:12], plain_words(expected)[:12], (calendar, name))
                 self.assertEqual(
                     [
                         str(translation["text"]).strip()
@@ -266,24 +261,44 @@ class HistoricalProperIntegrityTest(unittest.TestCase):
         for key, roles in HOLY_WEEK_READINGS.items():
             with self.subTest(mass=key):
                 mass = effective[key]
+                readings = [proper for proper in mass["propers"] if proper["source"] == "scripture"]
+                self.assertEqual([proper["name"] for proper in readings], roles)
+                self.assertTrue(all(proper["verses"] for proper in readings))
+                if key in HOLY_WEEK_WHOLE:
+                    self.assertNotIn("text_status", source[key])
+                    self.assertTrue(all(proper["text"].strip() for proper in mass["propers"]
+                                        if proper not in readings))
+                    continue
                 self.assertEqual(source[key]["text_status"], {
                     "state": "partial", "scope": "missal-formulary",
                     "reasons": [{"kind": "witness-gap", "source_id": PRE_1955_WITNESS_GAP}],
                 })
-                self.assertEqual([proper["name"] for proper in mass["propers"]], roles)
-                self.assertTrue(all(proper["source"] == "scripture" and proper["verses"]
-                                    for proper in mass["propers"]))
+                self.assertEqual(mass["propers"], readings)
                 self.assertIn(mass["ordinary_frame"]["applicability"], {"none", "unavailable"})
-        passion = effective["palm-sunday"]["propers"][-1]["verses"][0]
+        passion = next(proper for proper in effective["palm-sunday"]["propers"]
+                       if proper["name"] == "Passion according to Matthew")["verses"][0]
         self.assertEqual(passion["ranges"], [
             {"begin": {"chapter": 26, "verse": 1, "part": "b"},
-             "end": {"chapter": 27, "verse": 66}}
+             "end": {"chapter": 27, "verse": 61}}
         ])
-        flood = effective["easter-vigil"]["propers"][1]["verses"][0]
+        flood = next(proper for proper in effective["easter-vigil"]["propers"]
+                     if proper["name"] == "Second Prophecy")["verses"][0]
         self.assertEqual(len(flood["ranges"]), 7)
         self.assertEqual(flood["ranges"][-1]["end"], {"chapter": 8, "verse": 21, "part": "a"})
         self.assertEqual(source["chrism-mass"]["departure"], "absent")
         self.assertNotIn("chrism-mass", effective)
+
+    def test_holy_saturday_seats_its_rites_and_vespers_in_the_ordinary(self):
+        """Each part but the four that every Mass has is seated by the day's own frame."""
+        import tomllib
+        source = tomllib.loads((ORDINARY_INVENTORIES / "roman-pre-1955-ordo-missae-v1.toml").read_text(encoding="utf-8"))
+        frame = next(row for row in source["special_mass_frames"] if row["mass"] == "easter-vigil")
+        seated = [name if isinstance(name, str) else name["name"] for seat in frame["seats"] for name in seat["propers"]]
+        mass = _calendars.mass_index(_calendars.load_document(CALENDARS, "roman-pre-1955"))["easter-vigil"]
+        names = [proper["name"] for proper in mass["propers"]]
+        self.assertEqual(seated, [name for name in names if name not in {"Collect", "Epistle", "Gospel", "Secret"}])
+        self.assertEqual(seated[-1], "Easter dismissal")
+        self.assertNotIn("Postcommunion", names)
 
     def test_rogation_has_the_earlier_books_single_chant_between_the_readings(self):
         raw = _calendars.load_document(CALENDARS, "roman-pre-1955", effective=False)
@@ -302,6 +317,48 @@ class HistoricalProperIntegrityTest(unittest.TestCase):
                 changed = copy.deepcopy(raw)
                 changed["replaced_chant_groups"][0][field] = value
                 with self.assertRaisesRegex(ValueError, "complete foreign groups"):
+                    _calendars._apply_departures(changed, base, "roman-1962")
+
+    def test_the_older_book_has_no_shorter_ember_saturday(self):
+        masses = _calendars.mass_index(_calendars.load_document(CALENDARS, "roman-pre-1955"))
+        absent = {(key, form["id"]) for key, mass in masses.items() for form in mass.get("forms") or []
+                  if form.get("absent_from_book")}
+        self.assertEqual(absent, {(f"{season}-ember-saturday", "shorter")
+                                  for season in ("advent", "lent-1", "pentecost", "september")})
+        # No other Mass of the calendar withholds its Order on this ground.
+        withheld = {(key, form.get("id", "main")) for key, mass in masses.items() for form in mass.get("forms") or [mass]
+                    if (form.get("ordinary_frame") or {}).get("applicability") == "unavailable"}
+        self.assertEqual(withheld, absent)
+        later = _calendars.load_document(CALENDARS, "roman-1962")
+        self.assertFalse(any(form.get("absent_from_book") for mass in _calendars.mass_index(later).values()
+                             for form in mass.get("forms") or []))
+        declared = {"basis": "why", "forms": [{"mass": "lent-1-monday", "form_id": "main", "proper": "Collect", "occurrence": 1}]}
+        document = {**_calendars.load_document(CALENDARS, "roman-pre-1955"), "withheld_frames": declared}
+        for change in ({"absent_from_book": True}, {"absent_from_book": False}, {"other": 1}):
+            with self.subTest(change=change), self.assertRaisesRegex(ValueError, "withheld_frames"):
+                _calendars._withhold_inherited_frames({**document, "withheld_frames": declared | change})
+
+    def test_the_older_passions_begin_earlier_and_end_with_a_last_part(self):
+        raw = _calendars.load_document(CALENDARS, "roman-pre-1955", effective=False)
+        base = _calendars.load_document(CALENDARS, "roman-1962")
+        document = _calendars.mass_index(_calendars._apply_departures(raw, base, "roman-1962"))
+        for key, refs in (("palm-sunday", ["Matthew 26:1b-27:61", "Matthew 27:62-66"]),
+                          ("holy-tuesday", ["Mark 14:1-15:41", "Mark 15:42-46"]),
+                          ("holy-wednesday", ["Luke 22:1-23:49", "Luke 23:50-53"])):
+            with self.subTest(mass=key):
+                rows = [row for row in document[key]["propers"] if row["name"].startswith("Passion")]
+                self.assertEqual([row["verses"][0]["ref"] for row in rows], refs)
+                self.assertEqual(rows[1]["name"], rows[0]["name"] + " (last part)")
+                self.assertIn("Bonn", rows[0]["notes"])
+        # The 1962 readings stay as they are.
+        later = _calendars.mass_index(base)["holy-tuesday"]["propers"]
+        self.assertIn("Mark 14:32-72; 15:1-46", [row["verses"][0]["ref"] for row in later if row.get("verses")])
+        for change in ({"source_proper": "Passion according to John"}, {"mass": "palm-sunday"}, {"basis": " "},
+                       {"propers": []}, {"propers": [{"name": "Gospel", "source": "scripture", "verses": [{}]}]}):
+            with self.subTest(change=change):
+                changed = copy.deepcopy(raw)
+                changed["replaced_passions"][0].update(change)
+                with self.assertRaisesRegex(ValueError, "replaced_passions"):
                     _calendars._apply_departures(changed, base, "roman-1962")
 
     def test_january_octaves_and_epiphany_vigil_show_their_own_ordinary(self):
@@ -531,10 +588,10 @@ class Pre1955OrdinaryFrameIntegrityTest(unittest.TestCase):
                 if calendar == "roman-pre-1955":
                     for key in PRE_1955_EMBER_SATURDAYS:
                         self.assertNotIn(key, emitted)
-                        for form_id in ("longer", "shorter"):
-                            frame = emitted_forms[key, form_id]
-                            self.assertEqual(frame["applicability"], "unavailable")
-                            self.assertTrue(frame["basis"].strip())
+                        self.assertNotIn((key, "longer"), emitted_forms)
+                        frame = emitted_forms[key, "shorter"]
+                        self.assertEqual(frame["applicability"], "unavailable")
+                        self.assertTrue(frame["basis"].strip())
                 for key, frame in emitted.items():
                     self.assertIn(frame.get("applicability"), ORDINARY_FRAME_APPLICABILITY, key)
                     self.assertTrue(str(frame.get("basis") or "").strip(), key)
@@ -544,7 +601,7 @@ class Pre1955OrdinaryFrameIntegrityTest(unittest.TestCase):
                 expected_applicability = {
                     "postconciliar": POSTCONCILIAR_EXCEPTIONAL_ORDINARY_FRAMES,
                     "roman-1962": ROMAN_1962_EXCEPTIONAL_ORDINARY_FRAMES,
-                    "roman-pre-1955": PRE_1955_GENERATED_NONFULL_ORDINARY_FRAMES,
+                    "roman-pre-1955": PRE_1955_EXCEPTIONAL_ORDINARY_FRAMES,
                 }[calendar]
                 emitted_applicability = {
                     key: frame["applicability"] for key, frame in emitted.items()
@@ -558,7 +615,11 @@ class Pre1955OrdinaryFrameIntegrityTest(unittest.TestCase):
                     self.assertEqual({key for key, value in emitted_applicability.items() if value == "full"},
                                      {frame["mass"] for frame in held["special_mass_frames"]})
                 else:
-                    self.assertNotIn("full", emitted_applicability.values())
+                    # Palm Sunday, Holy Thursday and the Easter Vigil of 1920
+                    # state the whole order of their Mass.
+                    self.assertEqual({key for key, value in emitted_applicability.items() if value == "full"},
+                                     {"palm-sunday", "mass-of-the-lords-supper", "easter-vigil"}
+                                     if calendar == "roman-pre-1955" else set())
 
 
 class HistoricalOrdinaryIntegrityTest(unittest.TestCase):
@@ -566,7 +627,7 @@ class HistoricalOrdinaryIntegrityTest(unittest.TestCase):
         """No empty translation cell may be mistaken for a liturgical omission."""
         for calendar in HISTORICAL_CALENDARS:
             payload = json.loads(
-                (ORDINARY_STRUCTURES / f"{calendar}.json").read_text(encoding="utf-8")
+                gzip.decompress((ORDINARY_STRUCTURES / f"{calendar}.json.gz").read_bytes())
             )
             source = tomllib.loads(
                 (ORDINARY_INVENTORIES / f"{calendar}-ordo-missae-v1.toml").read_text(
@@ -577,7 +638,7 @@ class HistoricalOrdinaryIntegrityTest(unittest.TestCase):
                 str(row["key"]): row for row in source.get("absences") or []
             }
             absence_rows = {str(row["key"]): row for row in payload["absences"]}
-            language_sides = {"en": "english", "la": "latin"}
+            language_sides = {"en": "english", "la": "latin", "es": "spanish"}
             references = {key: 0 for key in absence_rows}
 
             for section in payload["sections"]:

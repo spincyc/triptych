@@ -1,0 +1,1960 @@
+# Reader titles, one row a Mass. `name` in propers.yaml stays the identity;
+# this table says what a reader sees. scripts/_calendar_titles.py checks it.
+#
+# from: a source below; at: the place in it. A `project` title was written here.
+# Latin follows the page: abbreviated words are written out, accents and
+# ligatures dropped (ae, oe), and capital headings set in the calendar's case.
+# A dash joins the two printed headings of a weekday, in printed order. The
+# 2002 Missal comes first, the 1969 calendar where its heading is cut short.
+# The Missal gives an Ordinary Time weekday no heading. The 1969 calendar prints
+# one, "Feria II Hebdomadae VII per annum" (PDF p. 168), and then only the day;
+# each of these weekdays is written on that pattern with its own day and week.
+schema: triptych-calendar-titles/v1
+calendar: postconciliar
+sources:
+  missal:
+    inventory: postconciliar-missal-witness-links-v1
+    at: page and anchor of the 2002 Missal witness it links
+    withheld: >-
+      Recorded here and not published. One title is a name and a short phrase (37 CFR
+      202.1(a)), but these are most of the headings of a book whose rights are reserved,
+      in one table. liturgical-spanish-us-rights-v1.toml does not project such a list
+      into a table of titles. The owner has not decided this case; delete this field to
+      publish them.
+  calendarium-1969:
+    artifact: artifact.catholic-church.normae-universales-de-anno-liturgico-et-de-calendario.calendarium-romanum-editio-typica-1969.ia-pdf-745b2e78
+    at: PDF page
+  loreto-2019:
+    artifact: artifact.holy-see.inscription-beatae-mariae-virginis-de-loreto-2019.vatican-bulletin-2019-10-31.official-html-c047a47c
+    at: the inscription's day
+  notitiae-2008:
+    artifact: artifact.holy-see.notitiae.volume-44-numbers-503-504-2008.official-pdf-74c8d174
+    at: printed page
+  doctors-2021:
+    artifact: artifact.catholic-church.roman-calendar-three-doctors-additions-2021.2021-official-latin-annex.official-pdf-7b776f5c
+    at: PDF page
+  paul-vi-2019:
+    artifact: artifact.catholic-church.roman-calendar-paul-vi-additions-2019.2019-official-latin-annex.official-pdf-e1996a53
+    at: PDF page
+  martha-2021:
+    artifact: artifact.catholic-church.roman-calendar-martha-mary-lazarus-additions-2021.2021-official-latin-decree-and-annex.official-annex-pdf-f7820b29
+    at: PDF page
+  teresa-2025:
+    artifact: artifact.catholic-church.roman-calendar-teresa-of-calcutta-additions-2025.2025-official-latin-annex.official-html-5a59d9c5
+    at: the inscription's day
+  faustina-2020:
+    artifact: artifact.catholic-church.roman-calendar-faustina-kowalska-additions-2020.2020-official-latin-annex.official-html-99752930
+    at: the inscription's day
+  newman-2025:
+    artifact: artifact.catholic-church.roman-calendar-newman-additions-2025.2025-official-latin-annex.official-html-a07ad864
+    at: the inscription's day
+  john-xxiii-2014:
+    artifact: artifact.catholic-church.roman-calendar-john-xxiii-additions-2014.2014-official-latin-annex.official-html-0f4c38e4
+    at: the inscription's day
+  john-paul-ii-2011:
+    artifact: artifact.catholic-church.roman-calendar-john-paul-ii-additions-2011.2011-official-latin-annex.official-html-55c01b1f
+    at: the inscription's day
+  mother-of-the-church-2018:
+    artifact: artifact.catholic-church.roman-calendar-mother-of-the-church-additions-2018.2018-official-latin-annex.official-pdf-4745be39
+    at: PDF page
+  project:
+    written: the plain English name this repository already used
+titles:
+  most-holy-name-jesus:
+    la: {text: Sanctissimi Nominis Iesu, from: missal, at: glo.htm#nl}
+    en: {text: The Most Holy Name of Jesus, from: project}
+  epiphany-lord:
+    la: {text: In Epiphania Domini, from: calendarium-1969, at: 23}
+    en: {text: The Epiphany of the Lord, from: project}
+  presentation-lord:
+    la: {text: In Praesentatione Domini, from: missal, at: glo.htm#og}
+    en: {text: The Presentation of the Lord, from: project}
+  annunciation-lord:
+    la: {text: In Annuntiatione Domini, from: missal, at: glp.htm#po}
+    en: {text: The Annunciation of the Lord, from: project}
+  transfiguration-lord:
+    la: {text: In Transfiguratione Domini, from: missal, at: glq.htm#t2}
+    en: {text: The Transfiguration of the Lord, from: project}
+  exaltation-holy-cross:
+    la: {text: In Exaltatione Sanctae Crucis, from: missal, at: glr.htm#vs}
+    en: {text: The Exaltation of the Holy Cross, from: project}
+  nativity-lord:
+    la: {text: In Nativitate Domini, from: calendarium-1969, at: 32}
+    en: {text: The Nativity of the Lord, from: project}
+  commune-dedicationis-ecclesiae:
+    la: {text: Commune Dedicationis ecclesiae, from: missal, at: glt.htm#zr}
+    en: {text: Common of the Dedication of a Church, from: project}
+  commune-beatae-mariae-virginis:
+    la: {text: Commune Beatae Mariae Virginis, from: missal, at: glt.htm#zt}
+    en: {text: Common of the Blessed Virgin Mary, from: project}
+  commune-martyrum:
+    la: {text: Commune Martyrum, from: missal, at: glt.htm#zy}
+    en: {text: Common of Martyrs, from: project}
+  commune-pastorum:
+    la: {text: Commune Pastorum, from: missal, at: glu.htm#a0e}
+    en: {text: Common of Pastors, from: project}
+  commune-doctorum-ecclesiae:
+    la: {text: Commune Doctorum Ecclesiae, from: missal, at: glu.htm#a0o}
+    en: {text: Common of Doctors of the Church, from: project}
+  commune-virginum:
+    la: {text: Commune Virginum, from: missal, at: glu.htm#a0p}
+    en: {text: Common of Virgins, from: project}
+  commune-sanctorum:
+    la: {text: Commune Sanctorum et Sanctarum, from: missal, at: glu.htm#a0s}
+    en: {text: Common of Holy Men and Women, from: project}
+  mary-holy-mother-god:
+    la: {text: Sollemnitas Sanctae Dei Genetricis Mariae, from: missal, at: glb.htm#fk}
+    en: {text: "Mary, the Holy Mother of God", from: project}
+  our-lady-lourdes:
+    la: {text: Beatae Mariae Virginis de Lourdes, from: missal, at: glo.htm#os}
+    en: {text: Our Lady of Lourdes, from: project}
+  our-lady-fatima:
+    la: {text: Beatae Mariae Virginis de Fatima, from: missal, at: glp.htm#qv}
+    en: {text: Our Lady of Fatima, from: project}
+  visitation-blessed-virgin-mary:
+    la: {text: In Visitatione Beatae Mariae Virginis, from: missal, at: glp.htm#ri}
+    en: {text: The Visitation of the Blessed Virgin Mary, from: project}
+  our-lady-mount-carmel:
+    la: {text: Beatae Mariae Virginis de Monte Carmelo, from: missal, at: glq.htm#s3}
+    en: {text: Our Lady of Mount Carmel, from: project}
+  assumption-blessed-virgin-mary:
+    la: {text: In Assumptione Beatae Mariae Virginis, from: calendarium-1969, at: 29}
+    en: {text: The Assumption of the Blessed Virgin Mary, from: project}
+  queenship-blessed-virgin-mary:
+    la: {text: Beatae Mariae Virginis Reginae, from: missal, at: glr.htm#uz}
+    en: {text: The Queenship of the Blessed Virgin Mary, from: project}
+  nativity-blessed-virgin-mary:
+    la: {text: In Nativitate Beatae Mariae Virginis, from: missal, at: glr.htm#vk}
+    en: {text: The Nativity of the Blessed Virgin Mary, from: project}
+  our-lady-sorrows:
+    la: {text: Beatae Mariae Virginis Perdolentis, from: missal, at: glr.htm#vu}
+    en: {text: Our Lady of Sorrows, from: project}
+  our-lady-rosary:
+    la: {text: Beatae Mariae Virginis a Rosario, from: missal, at: gls.htm#wu}
+    en: {text: Our Lady of the Rosary, from: project}
+  presentation-blessed-virgin-mary:
+    la: {text: In Praesentatione beatae Mariae Virginis, from: missal, at: gls.htm#yg}
+    en: {text: The Presentation of the Blessed Virgin Mary, from: project}
+  immaculate-conception-blessed-virgin-mary:
+    la: {text: In Conceptione Immaculata Beatae Mariae Virginis, from: calendarium-1969, at: 32}
+    en: {text: The Immaculate Conception of the Blessed Virgin Mary, from: project}
+  our-lady-loreto:
+    la: {text: Beatae Mariae Virginis de Loreto, from: loreto-2019, at: "10 December"}
+    en: {text: Our Lady of Loreto, from: project}
+  our-lady-guadalupe:
+    la: {text: Beatae Mariae Virginis de Guadalupe, from: notitiae-2008, at: 387}
+    en: {text: Our Lady of Guadalupe, from: project}
+  saints-basil-great-gregory-nazianzen-bishops:
+    la: {text: "Ss. Basilii Magni et Gregorii Nazianzeni, episcoporum et Ecclesiae doctorum", from: calendarium-1969, at: 23}
+    en: {text: "Saints Basil the Great and Gregory Nazianzen, Bishops and Doctors of the Church", from: project}
+  saint-raymond-penyafort-priest:
+    la: {text: "S. Raimundi de Penyafort, presbyteri", from: missal, at: glo.htm#nn}
+    en: {text: "Saint Raymond of Penyafort, Priest", from: project}
+  saint-hilary-bishop-doctor-church:
+    la: {text: "S. Hilarii, episcopi et Ecclesiae doctoris", from: missal, at: glo.htm#np}
+    en: {text: "Saint Hilary, Bishop and Doctor of the Church", from: project}
+  saint-anthony-abbot:
+    la: {text: "S. Antonii, abbatis", from: missal, at: glo.htm#nr}
+    en: {text: "Saint Anthony, Abbot", from: project}
+  saint-fabian-pope-martyr:
+    la: {text: "S. Fabiani, papae et martyris", from: missal, at: glo.htm#nt}
+    en: {text: "Saint Fabian, Pope and Martyr", from: project}
+  saint-sebastian-martyr:
+    la: {text: "S. Sebastiani, martyris", from: missal, at: glo.htm#nu}
+    en: {text: "Saint Sebastian, Martyr", from: project}
+  saint-agnes-virgin-martyr:
+    la: {text: "S. Agnetis, virginis et martyris", from: missal, at: glo.htm#nw}
+    en: {text: "Saint Agnes, Virgin and Martyr", from: project}
+  saint-vincent-deacon-martyr:
+    la: {text: "S. Vincentii, diaconi et martyris", from: missal, at: glo.htm#ny}
+    en: {text: "Saint Vincent, Deacon and Martyr", from: project}
+  saint-francis-sales-bishop-doctor-church:
+    la: {text: "S. Francisci de Sales, episcopi et Ecclesiae doctoris", from: calendarium-1969, at: 23}
+    en: {text: "Saint Francis de Sales, Bishop and Doctor of the Church", from: project}
+  conversion-saint-paul-apostle:
+    la: {text: "In Conversione S. Pauli, Apostoli", from: missal, at: glo.htm#n2}
+    en: {text: The Conversion of Saint Paul the Apostle, from: project}
+  saints-timothy-titus-bishops:
+    la: {text: "Ss. Timothei et Titi, episcoporum", from: missal, at: glo.htm#n4}
+    en: {text: "Saints Timothy and Titus, Bishops", from: project}
+  saint-angela-merici-virgin:
+    la: {text: "S. Angelae Merici, virginis", from: missal, at: glo.htm#oa}
+    en: {text: "Saint Angela Merici, Virgin", from: project}
+  saint-thomas-aquinas-priest-doctor-church:
+    la: {text: "S. Thomae de Aquino, presbyteri et Ecclesiae doctoris", from: calendarium-1969, at: 23}
+    en: {text: "Saint Thomas Aquinas, Priest and Doctor of the Church", from: project}
+  saint-john-bosco-priest:
+    la: {text: "S. Ioannis Bosco, presbyteri", from: missal, at: glo.htm#oe}
+    en: {text: "Saint John Bosco, Priest", from: project}
+  saint-blaise-bishop-martyr:
+    la: {text: "S. Blasii, episcopi et martyris", from: missal, at: glo.htm#oi}
+    en: {text: "Saint Blaise, Bishop and Martyr", from: project}
+  saint-ansgar-bishop:
+    la: {text: "S. Ansgarii, episcopi", from: missal, at: glo.htm#oj}
+    en: {text: "Saint Ansgar, Bishop", from: project}
+  saint-agatha-virgin-martyr:
+    la: {text: "S. Agathae, virginis et martyris", from: missal, at: glo.htm#ol}
+    en: {text: "Saint Agatha, Virgin and Martyr", from: project}
+  saints-paul-miki-companions-martyrs:
+    la: {text: "Ss. Pauli Miki et sociorum, martyrum", from: missal, at: glo.htm#on}
+    en: {text: "Saints Paul Miki and Companions, Martyrs", from: project}
+  saint-jerome-emiliani:
+    la: {text: S. Hieronymi Emiliani, from: missal, at: glo.htm#on}
+    en: {text: Saint Jerome Emiliani, from: project}
+  saint-josephine-bakhita-virgin:
+    la: {text: "S. Iosephinae Bakhita, virginis", from: missal, at: glo.htm#oo}
+    en: {text: "Saint Josephine Bakhita, Virgin", from: project}
+  saint-scholastica-virgin:
+    la: {text: "S. Scholasticae, virginis", from: missal, at: glo.htm#oq}
+    en: {text: "Saint Scholastica, Virgin", from: project}
+  saints-cyril-monk-methodius-bishop:
+    la: {text: "Ss. Cyrilli, monachi, et Methodii, episcopi", from: calendarium-1969, at: 24}
+    en: {text: "Saints Cyril, Monk, and Methodius, Bishop", from: project}
+  seven-holy-founders-servite-order:
+    la: {text: Ss. septem Fundatorum Ordinis Servorum Beatae Mariae Virginis, from: calendarium-1969, at: 24}
+    en: {text: The Seven Holy Founders of the Servite Order, from: project}
+  saint-peter-damian-bishop-doctor-church:
+    la: {text: "S. Petri Damiani, episcopi et Ecclesiae doctoris", from: calendarium-1969, at: 24}
+    en: {text: "Saint Peter Damian, Bishop and Doctor of the Church", from: project}
+  chair-saint-peter-apostle:
+    la: {text: "Cathedrae S. Petri, Apostoli", from: missal, at: glp.htm#o0}
+    en: {text: The Chair of Saint Peter the Apostle, from: project}
+  saint-polycarp-bishop-martyr:
+    la: {text: "S. Polycarpi, episcopi et martyris", from: missal, at: glp.htm#o2}
+    en: {text: "Saint Polycarp, Bishop and Martyr", from: project}
+  saint-gregory-narek-abbot-doctor-church:
+    la: {text: "S. Gregorii Narecensis, abbatis et Ecclesiae doctoris", from: doctors-2021, at: 1}
+    en: {text: "Saint Gregory of Narek, Abbot and Doctor of the Church", from: project}
+  saint-casimir:
+    la: {text: S. Casimiri, from: missal, at: glp.htm#o4}
+    en: {text: Saint Casimir, from: project}
+  saints-perpetua-felicity-martyrs:
+    la: {text: "Ss. Perpetuae et Felicitatis, martyrum", from: missal, at: glp.htm#pa}
+    en: {text: "Saints Perpetua and Felicity, Martyrs", from: project}
+  saint-john-god-religious:
+    la: {text: "S. Ioannis a Deo, religiosi", from: missal, at: glp.htm#pc}
+    en: {text: "Saint John of God, Religious", from: project}
+  saint-frances-rome-religious:
+    la: {text: "S. Franciscae Romanae, religiosae", from: missal, at: glp.htm#pe}
+    en: {text: "Saint Frances of Rome, Religious", from: project}
+  saint-patrick-bishop:
+    la: {text: "S. Patricii, episcopi", from: missal, at: glp.htm#pg}
+    en: {text: "Saint Patrick, Bishop", from: project}
+  saint-cyril-jerusalem-bishop-doctor-church:
+    la: {text: "S. Cyrilli Hierosolymitani, episcopi et Ecclesiae doctoris", from: calendarium-1969, at: 25}
+    en: {text: "Saint Cyril of Jerusalem, Bishop and Doctor of the Church", from: project}
+  saint-joseph-spouse-blessed-virgin-mary:
+    la: {text: S. Ioseph Sponsi Beatae Mariae Virginis, from: missal, at: glp.htm#pk}
+    en: {text: "Saint Joseph, Spouse of the Blessed Virgin Mary", from: project}
+  saint-turibius-mogrovejo-bishop:
+    la: {text: "S. Turibii de Mogrovejo, episcopi", from: missal, at: glp.htm#pm}
+    en: {text: "Saint Turibius of Mogrovejo, Bishop", from: project}
+  saint-francis-paola-hermit:
+    la: {text: "S. Francisci de Paula, eremitae", from: calendarium-1969, at: 25}
+    en: {text: "Saint Francis of Paola, Hermit", from: project}
+  saint-isidore-bishop-doctor-church:
+    la: {text: "S. Isidori, episcopi et Ecclesiae doctoris", from: missal, at: glp.htm#ps}
+    en: {text: "Saint Isidore, Bishop and Doctor of the Church", from: project}
+  saint-vincent-ferrer-priest:
+    la: {text: "S. Vincentii Ferrer, presbyteri", from: missal, at: glp.htm#pu}
+    en: {text: "Saint Vincent Ferrer, Priest", from: project}
+  saint-john-baptist-la-salle-priest:
+    la: {text: "S. Ioannis Baptistae de la Salle, presbyteri", from: calendarium-1969, at: 25}
+    en: {text: "Saint John Baptist de la Salle, Priest", from: project}
+  saint-stanislaus-bishop-martyr:
+    la: {text: "S. Stanislai, episcopi et martyris", from: missal, at: glp.htm#py}
+    en: {text: "Saint Stanislaus, Bishop and Martyr", from: project}
+  saint-martin-i-pope-martyr:
+    la: {text: "S. Martini I, papae et martyris", from: missal, at: glp.htm#p0}
+    en: {text: "Saint Martin I, Pope and Martyr", from: project}
+  saint-anselm-bishop-doctor-church:
+    la: {text: "S. Anselmi, episcopi et Ecclesiae doctoris", from: missal, at: glp.htm#p2}
+    en: {text: "Saint Anselm, Bishop and Doctor of the Church", from: project}
+  saint-george-martyr:
+    la: {text: "S. Georgii, martyris", from: missal, at: glp.htm#p4}
+    en: {text: "Saint George, Martyr", from: project}
+  saint-adalbert-bishop-martyr:
+    la: {text: "S. Adalberti, episcopi et martyris", from: missal, at: glp.htm#p5}
+    en: {text: "Saint Adalbert, Bishop and Martyr", from: project}
+  saint-fidelis-sigmaringen-priest-martyr:
+    la: {text: "S. Fidelis de Sigmaringa, presbyteri et martyris", from: calendarium-1969, at: 26}
+    en: {text: "Saint Fidelis of Sigmaringen, Priest and Martyr", from: project}
+  saint-mark-evangelist:
+    la: {text: "S. Marci, Evangelistae", from: missal, at: glp.htm#qd}
+    en: {text: "Saint Mark, Evangelist", from: project}
+  saint-peter-chanel-priest-martyr:
+    la: {text: "S. Petri Chanel, presbyteri et martyris", from: missal, at: glp.htm#qf}
+    en: {text: "Saint Peter Chanel, Priest and Martyr", from: project}
+  saint-louis-grignion-montfort-priest:
+    la: {text: "S. Ludovici Mariae Grignion de Montfort, presbyteri", from: missal, at: glp.htm#qg}
+    en: {text: "Saint Louis Grignion de Montfort, Priest", from: project}
+  saint-catherine-siena-virgin-doctor-church:
+    la: {text: "S. Catharinae Senensis, virginis et Ecclesiae doctoris", from: missal, at: glp.htm#qi}
+    en: {text: "Saint Catherine of Siena, Virgin and Doctor of the Church", from: project}
+  saint-pius-v-pope:
+    la: {text: "S. Pii V, papae", from: missal, at: glp.htm#qk}
+    en: {text: "Saint Pius V, Pope", from: project}
+  saint-joseph-worker:
+    la: {text: S. Ioseph opificis, from: missal, at: glp.htm#qm}
+    en: {text: Saint Joseph the Worker, from: project}
+  saint-athanasius-bishop-doctor-church:
+    la: {text: "S. Athanasii, episcopi et Ecclesiae doctoris", from: calendarium-1969, at: 26}
+    en: {text: "Saint Athanasius, Bishop and Doctor of the Church", from: project}
+  saints-philip-james-apostles:
+    la: {text: "Ss. Philippi et Iacobi, Apostolorum", from: missal, at: glp.htm#qq}
+    en: {text: "Saints Philip and James, Apostles", from: project}
+  saint-john-avila-priest-doctor-church:
+    la: {text: "S. Ioannis de Avila, presbyteri et Ecclesiae doctoris", from: doctors-2021, at: 4}
+    en: {text: "Saint John of Avila, Priest and Doctor of the Church", from: project}
+  saints-nereus-achilleus-martyrs:
+    la: {text: "Ss. Nerei et Achillei, martyrum", from: missal, at: glp.htm#qs}
+    en: {text: "Saints Nereus and Achilleus, Martyrs", from: project}
+  saint-pancras-martyr:
+    la: {text: "S. Pancratii, martyris", from: missal, at: glp.htm#qt}
+    en: {text: "Saint Pancras, Martyr", from: project}
+  saint-matthias-apostle:
+    la: {text: "S. Matthiae, Apostoli", from: missal, at: glp.htm#qx}
+    en: {text: "Saint Matthias, Apostle", from: project}
+  saint-john-i-pope-martyr:
+    la: {text: "S. Ioannis I, papae et martyris", from: missal, at: glp.htm#qz}
+    en: {text: "Saint John I, Pope and Martyr", from: project}
+  saint-bernardine-siena-priest:
+    la: {text: "S. Bernardini Senensis, presbyteri", from: missal, at: glp.htm#q1}
+    en: {text: "Saint Bernardine of Siena, Priest", from: project}
+  saints-christopher-magallanes-priest-companions-martyrs:
+    la: {text: "Ss. Christophori Magallanes, presbyteri, et sociorum, martyrum", from: missal, at: glp.htm#q3}
+    en: {text: "Saints Christopher Magallanes, Priest, and Companions, Martyrs", from: project}
+  saint-rita-cascia-religious:
+    la: {text: "S. Ritae de Cascia, religiosae", from: missal, at: glp.htm#q5}
+    en: {text: "Saint Rita of Cascia, Religious", from: project}
+  saint-bede-venerable-priest-doctor-church:
+    la: {text: "S. Bedae Venerabilis, presbyteri et Ecclesiae doctoris", from: calendarium-1969, at: 26}
+    en: {text: "Saint Bede the Venerable, Priest and Doctor of the Church", from: project}
+  saint-gregory-vii-pope:
+    la: {text: "S. Gregorii VII, papae", from: missal, at: glp.htm#rc}
+    en: {text: "Saint Gregory VII, Pope", from: project}
+  saint-mary-magdalene-pazzi-virgin:
+    la: {text: "S. Mariae Magdalenae de' Pazzi, virginis", from: calendarium-1969, at: 26}
+    en: {text: "Saint Mary Magdalene de' Pazzi, Virgin", from: project}
+  saint-philip-neri-priest:
+    la: {text: "S. Philippi Neri, presbyteri", from: missal, at: glp.htm#re}
+    en: {text: "Saint Philip Neri, Priest", from: project}
+  saint-augustine-canterbury-bishop:
+    la: {text: "S. Augustini Cantuariensis, episcopi", from: missal, at: glp.htm#rg}
+    en: {text: "Saint Augustine of Canterbury, Bishop", from: project}
+  saint-paul-vi-pope:
+    la: {text: "S. Pauli VI, papae", from: paul-vi-2019, at: 1}
+    en: {text: "Saint Paul VI, Pope", from: project}
+  saint-justin-martyr:
+    la: {text: "S. Iustini, martyris", from: missal, at: glp.htm#rm}
+    en: {text: "Saint Justin, Martyr", from: project}
+  saints-marcellinus-peter-martyrs:
+    la: {text: "Ss. Marcellini et Petri, martyrum", from: missal, at: glp.htm#ro}
+    en: {text: "Saints Marcellinus and Peter, Martyrs", from: project}
+  saints-charles-lwanga-companions-martyrs:
+    la: {text: "Ss. Caroli Lwanga et sociorum, martyrum", from: missal, at: glp.htm#rq}
+    en: {text: "Saints Charles Lwanga and Companions, Martyrs", from: project}
+  saint-boniface-bishop-martyr:
+    la: {text: "S. Bonifatii, episcopi et martyris", from: missal, at: glq.htm#rs}
+    en: {text: "Saint Boniface, Bishop and Martyr", from: project}
+  saint-norbert-bishop:
+    la: {text: "S. Norberti, episcopi", from: missal, at: glq.htm#ru}
+    en: {text: "Saint Norbert, Bishop", from: project}
+  saint-ephrem-deacon-doctor-church:
+    la: {text: "S. Ephraem, diaconi et Ecclesiae doctoris", from: missal, at: glq.htm#rw}
+    en: {text: "Saint Ephrem, Deacon and Doctor of the Church", from: project}
+  saint-barnabas-apostle:
+    la: {text: "S. Barnabae, apostoli", from: missal, at: glq.htm#ry}
+    en: {text: "Saint Barnabas, Apostle", from: project}
+  saint-anthony-padua-priest-doctor-church:
+    la: {text: "S. Antonii de Padova, presbyteri et Ecclesiae doctoris", from: missal, at: glq.htm#r0}
+    en: {text: "Saint Anthony of Padua, Priest and Doctor of the Church", from: project}
+  saint-romuald-abbot:
+    la: {text: "S. Romualdi, abbatis", from: missal, at: glq.htm#r2}
+    en: {text: "Saint Romuald, Abbot", from: project}
+  saint-aloysius-gonzaga-religious:
+    la: {text: "S. Aloisii Gonzaga, religiosi", from: missal, at: glq.htm#r4}
+    en: {text: "Saint Aloysius Gonzaga, Religious", from: project}
+  saint-paulinus-nola-bishop:
+    la: {text: "S. Paulini Nolani, episcopi", from: missal, at: glq.htm#sa}
+    en: {text: "Saint Paulinus of Nola, Bishop", from: project}
+  saints-john-fisher-bishop-thomas-more:
+    la: {text: "Ss. Ioannis Fisher, episcopi, et Thomae More, martyrum", from: calendarium-1969, at: 27}
+    en: {text: "Saints John Fisher, Bishop, and Thomas More, Martyrs", from: project}
+  nativity-saint-john-baptist:
+    la: {text: In Nativitate S. Ioannis Baptistae, from: calendarium-1969, at: 27}
+    en: {text: The Nativity of Saint John the Baptist, from: project}
+  saint-cyril-alexandria-bishop-doctor-church:
+    la: {text: "S. Cyrilli Alexandrini, episcopi et Ecclesiae doctoris", from: calendarium-1969, at: 27}
+    en: {text: "Saint Cyril of Alexandria, Bishop and Doctor of the Church", from: project}
+  saint-irenaeus-bishop-martyr-doctor-church:
+    la: {text: "S. Irenaei, episcopi et martyris", from: missal, at: glq.htm#sh}
+    en: {text: "Saint Irenaeus, Bishop, Martyr, and Doctor of the Church", from: project}
+  saints-peter-paul-apostles:
+    la: {text: "Ss. Petri et Pauli, Apostolorum", from: calendarium-1969, at: 27}
+    en: {text: "Saints Peter and Paul, Apostles", from: project}
+  first-martyrs-holy-roman-church:
+    la: {text: Ss. Protomartyrum sanctae Romanae Ecclesiae, from: missal, at: glq.htm#sl}
+    en: {text: The First Martyrs of the Holy Roman Church, from: project}
+  saint-thomas-apostle:
+    la: {text: "S. Thomae, Apostoli", from: missal, at: glq.htm#sn}
+    en: {text: "Saint Thomas, Apostle", from: project}
+  saint-elizabeth-portugal:
+    la: {text: S. Elisabeth Lusitaniae, from: missal, at: glq.htm#sp}
+    en: {text: Saint Elizabeth of Portugal, from: project}
+  saint-anthony-zaccaria-priest:
+    la: {text: "S. Antonii Mariae Zaccaria, presbyteri", from: missal, at: glq.htm#sr}
+    en: {text: "Saint Anthony Zaccaria, Priest", from: project}
+  saint-maria-goretti-virgin-martyr:
+    la: {text: "S. Mariae Goretti, virginis et martyris", from: missal, at: glq.htm#st}
+    en: {text: "Saint Maria Goretti, Virgin and Martyr", from: project}
+  saints-augustine-zhao-rong-priest-companions:
+    la: {text: "Ss. Augustini Zhao Rong, presbyteri, et sociorum, martyrum", from: missal, at: glq.htm#sv}
+    en: {text: "Saints Augustine Zhao Rong, Priest, and Companions, Martyrs", from: project}
+  saint-benedict-abbot:
+    la: {text: "S. Benedicti, abbatis", from: missal, at: glq.htm#sx}
+    en: {text: "Saint Benedict, Abbot", from: project}
+  saint-henry:
+    la: {text: S. Henrici, from: missal, at: glq.htm#sz}
+    en: {text: Saint Henry, from: project}
+  saint-camillus-lellis-priest:
+    la: {text: "S. Camilli de Lellis, presbyteri", from: missal, at: glq.htm#s1}
+    en: {text: "Saint Camillus de Lellis, Priest", from: project}
+  saint-bonaventure-bishop-doctor-church:
+    la: {text: "S. Bonaventurae, episcopi et Ecclesiae doctoris", from: calendarium-1969, at: 28}
+    en: {text: "Saint Bonaventure, Bishop and Doctor of the Church", from: project}
+  saint-apollinaris-bishop-martyr:
+    la: {text: "S. Apollinaris, episcopi et martyris", from: missal, at: glq.htm#s5}
+    en: {text: "Saint Apollinaris, Bishop and Martyr", from: project}
+  saint-lawrence-brindisi-priest-doctor-church:
+    la: {text: "S. Laurentii de Brindisi, presbyteri et Ecclesiae doctoris", from: missal, at: glq.htm#tb}
+    en: {text: "Saint Lawrence of Brindisi, Priest and Doctor of the Church", from: project}
+  saint-mary-magdalene:
+    la: {text: S. Mariae Magdalenae, from: missal, at: glq.htm#td}
+    en: {text: Saint Mary Magdalene, from: project}
+  saint-bridget-religious:
+    la: {text: "S. Birgittae, religiosae", from: missal, at: glq.htm#tf}
+    en: {text: "Saint Bridget, Religious", from: project}
+  saint-sharbel-makhluf-priest:
+    la: {text: "S. Sarbelii Makhlûf, presbyteri", from: missal, at: glq.htm#th}
+    en: {text: "Saint Sharbel Makhluf, Priest", from: project}
+  saint-james-apostle:
+    la: {text: "S. Iacobi, Apostoli", from: missal, at: glq.htm#tj}
+    en: {text: "Saint James, Apostle", from: project}
+  saints-joachim-anne-parents-blessed-virgin:
+    la: {text: "Ss. Ioachim et Annae, parentum Beatae Mariae Virginis", from: calendarium-1969, at: 28}
+    en: {text: "Saints Joachim and Anne, Parents of the Blessed Virgin Mary", from: project}
+  saints-martha-mary-lazarus:
+    la: {text: "Ss. Marthae, Mariae et Lazari", from: martha-2021, at: 1}
+    en: {text: "Saints Martha, Mary, and Lazarus", from: project}
+  saint-peter-chrysologus-bishop-doctor-church:
+    la: {text: "S. Petri Chrysologi, episcopi et Ecclesiae doctoris", from: calendarium-1969, at: 28}
+    en: {text: "Saint Peter Chrysologus, Bishop and Doctor of the Church", from: project}
+  saint-ignatius-loyola-priest:
+    la: {text: "S. Ignatii de Loyola, presbyteri", from: missal, at: glq.htm#tr}
+    en: {text: "Saint Ignatius of Loyola, Priest", from: project}
+  saint-alphonsus-liguori-bishop-doctor-church:
+    la: {text: "S. Alfonsi Mariae de' Liguori, episcopi et Ecclesiae doctoris", from: calendarium-1969, at: 28}
+    en: {text: "Saint Alphonsus Liguori, Bishop and Doctor of the Church", from: project}
+  saint-eusebius-vercelli-bishop:
+    la: {text: "S. Eusebii Vercellensis, episcopi", from: missal, at: glq.htm#tv}
+    en: {text: "Saint Eusebius of Vercelli, Bishop", from: project}
+  saint-peter-julian-eymard-priest:
+    la: {text: "S. Petri Iuliani Eymard, presbyteri", from: missal, at: glq.htm#tw}
+    en: {text: "Saint Peter Julian Eymard, Priest", from: project}
+  saint-john-vianney-priest:
+    la: {text: "S. Ioannis Mariae Vianney, presbyteri", from: missal, at: glq.htm#ty}
+    en: {text: "Saint John Vianney, Priest", from: project}
+  dedication-basilica-saint-mary-major:
+    la: {text: In Dedicatione basilicae S. Mariae, from: missal, at: glq.htm#t0}
+    en: {text: The Dedication of the Basilica of Saint Mary Major, from: project}
+  saints-sixtus-ii-pope-companions-martyrs:
+    la: {text: "Ss. Xysti II, papae, et sociorum, martyrum", from: missal, at: glq.htm#t4}
+    en: {text: "Saints Sixtus II, Pope, and Companions, Martyrs", from: project}
+  saint-cajetan-priest:
+    la: {text: "S. Caietani, presbyteri", from: missal, at: glq.htm#t5}
+    en: {text: "Saint Cajetan, Priest", from: project}
+  saint-dominic-priest:
+    la: {text: "S. Dominici, presbyteri", from: missal, at: glr.htm#ub}
+    en: {text: "Saint Dominic, Priest", from: project}
+  saint-teresa-benedicta-cross-virgin-martyr:
+    la: {text: "S. Teresiae Benedictae a Cruce, virginis et martyris", from: missal, at: glr.htm#ud}
+    en: {text: "Saint Teresa Benedicta of the Cross, Virgin and Martyr", from: project}
+  saint-lawrence-deacon-martyr:
+    la: {text: "S. Laurentii, Diaconi et Martyris", from: missal, at: glr.htm#uf}
+    en: {text: "Saint Lawrence, Deacon and Martyr", from: project}
+  saint-clare-virgin:
+    la: {text: "S. Clarae, virginis", from: missal, at: glr.htm#uh}
+    en: {text: "Saint Clare, Virgin", from: project}
+  saint-jane-frances-chantal-religious:
+    la: {text: "S. Ioannae Franciscae de Chantal, religiosae", from: missal, at: glr.htm#uj}
+    en: {text: "Saint Jane Frances de Chantal, Religious", from: project}
+  saints-pontian-pope-hippolytus-priest-martyrs:
+    la: {text: "Ss. Pontiani, papae, et Hippolyti, presbyteri, martyrum", from: calendarium-1969, at: 29}
+    en: {text: "Saints Pontian, Pope, and Hippolytus, Priest, Martyrs", from: project}
+  saint-maximilian-mary-kolbe-priest-martyr:
+    la: {text: "S. Maximiliani Mariae Kolbe, presbyteri et martyris", from: missal, at: glr.htm#un}
+    en: {text: "Saint Maximilian Mary Kolbe, Priest and Martyr", from: project}
+  saint-stephen-hungary:
+    la: {text: S. Stephani Hungariae, from: missal, at: glr.htm#ur}
+    en: {text: Saint Stephen of Hungary, from: project}
+  saint-john-eudes-priest:
+    la: {text: "S. Ioannis Eudes, presbyteri", from: missal, at: glr.htm#ut}
+    en: {text: "Saint John Eudes, Priest", from: project}
+  saint-bernard-abbot-doctor-church:
+    la: {text: "S. Bernardi, abbatis et Ecclesiae doctoris", from: missal, at: glr.htm#uv}
+    en: {text: "Saint Bernard, Abbot and Doctor of the Church", from: project}
+  saint-pius-x-pope:
+    la: {text: "S. Pii X, papae", from: missal, at: glr.htm#ux}
+    en: {text: "Saint Pius X, Pope", from: project}
+  saint-rose-lima-virgin:
+    la: {text: "S. Rosae de Lima, virginis", from: missal, at: glr.htm#u1}
+    en: {text: "Saint Rose of Lima, Virgin", from: project}
+  saint-bartholomew-apostle:
+    la: {text: "S. Bartholomaei, Apostoli", from: missal, at: glr.htm#u3}
+    en: {text: "Saint Bartholomew, Apostle", from: project}
+  saint-louis:
+    la: {text: S. Ludovici, from: missal, at: glr.htm#u5}
+    en: {text: Saint Louis, from: project}
+  saint-joseph-calasanz-priest:
+    la: {text: "S. Iosephi de Calasanz, presbyteri", from: missal, at: glr.htm#va}
+    en: {text: "Saint Joseph Calasanz, Priest", from: project}
+  saint-monica:
+    la: {text: S. Monicae, from: missal, at: glr.htm#vc}
+    en: {text: Saint Monica, from: project}
+  saint-augustine-bishop-doctor-church:
+    la: {text: "S. Augustini, episcopi et Ecclesiae doctoris", from: calendarium-1969, at: 29}
+    en: {text: "Saint Augustine, Bishop and Doctor of the Church", from: project}
+  passion-saint-john-baptist:
+    la: {text: "In Passione S. Ioannis Baptistae, martyris", from: calendarium-1969, at: 29}
+    en: {text: The Passion of Saint John the Baptist, from: project}
+  saint-gregory-great-pope-doctor-church:
+    la: {text: "S. Gregorii Magni, papae et Ecclesiae doctoris", from: calendarium-1969, at: 29}
+    en: {text: "Saint Gregory the Great, Pope and Doctor of the Church", from: project}
+  saint-teresa-calcutta-virgin:
+    la: {text: "S. Teresiae de Calcutta, virginis", from: teresa-2025, at: "5 September"}
+    en: {text: "Saint Teresa of Calcutta, Virgin", from: project}
+  saint-peter-claver-priest:
+    la: {text: "S. Petri Claver, presbyteri", from: missal, at: glr.htm#vm}
+    en: {text: "Saint Peter Claver, Priest", from: project}
+  most-holy-name-mary:
+    la: {text: Sanctissimi Nominis Mariae, from: missal, at: glr.htm#vo}
+    en: {text: The Most Holy Name of Mary, from: project}
+  saint-john-chrysostom-bishop-doctor-church:
+    la: {text: "S. Ioannis Chrysostomi, episcopi et Ecclesiae doctoris", from: calendarium-1969, at: 29}
+    en: {text: "Saint John Chrysostom, Bishop and Doctor of the Church", from: project}
+  saints-cornelius-pope-cyprian-bishop-martyrs:
+    la: {text: "Ss. Cornelii, papae, et Cypriani, episcopi, martyrum", from: calendarium-1969, at: 29}
+    en: {text: "Saints Cornelius, Pope, and Cyprian, Bishop, Martyrs", from: project}
+  saint-robert-bellarmine-bishop-doctor-church:
+    la: {text: "S. Roberti Bellarmino, episcopi et Ecclesiae doctoris", from: calendarium-1969, at: 30}
+    en: {text: "Saint Robert Bellarmine, Bishop and Doctor of the Church", from: project}
+  saint-hildegard-bingen-virgin-doctor-church:
+    la: {text: "S. Hildegardis Bingensis, virginis et Ecclesiae doctoris", from: doctors-2021, at: 7}
+    en: {text: "Saint Hildegard of Bingen, Virgin and Doctor of the Church", from: project}
+  saint-januarius-bishop-martyr:
+    la: {text: "S. Ianuarii, episcopi et martyris", from: missal, at: glr.htm#v0}
+    en: {text: "Saint Januarius, Bishop and Martyr", from: project}
+  saints-andrew-kim-tae-gon-priest:
+    la: {text: "Ss. Andreae Kim Tae-gon, presbyteri, et Pauli Chong Ha-sang, et sociorum, martyrum", from: missal, at: glr.htm#v2}
+    en: {text: "Saints Andrew Kim Tae-gon, Priest, Paul Chong Ha-sang, and Companions, Martyrs", from: project}
+  saint-matthew-apostle-evangelist:
+    la: {text: "S. Matthaei, Apostoli et Evangelistae", from: missal, at: glr.htm#v5}
+    en: {text: "Saint Matthew, Apostle and Evangelist", from: project}
+  saint-pius-pietrelcina-priest:
+    la: {text: "S. Pii de Pietrelcina, presbyteri", from: notitiae-2008, at: 386}
+    en: {text: "Saint Pius of Pietrelcina, Priest", from: project}
+  saints-cosmas-damian-martyrs:
+    la: {text: "Ss. Cosmae et Damiani, martyrum", from: missal, at: glr.htm#wb}
+    en: {text: "Saints Cosmas and Damian, Martyrs", from: project}
+  saint-vincent-paul-priest:
+    la: {text: "S. Vincentii de Paul, presbyteri", from: missal, at: glr.htm#wd}
+    en: {text: "Saint Vincent de Paul, Priest", from: project}
+  saint-wenceslaus-martyr:
+    la: {text: "S. Venceslai, martyris", from: missal, at: glr.htm#wf}
+    en: {text: "Saint Wenceslaus, Martyr", from: project}
+  saints-lawrence-ruiz-companions-martyrs:
+    la: {text: "Ss. Laurentii Ruiz et sociorum, martyrum", from: missal, at: glr.htm#wg}
+    en: {text: "Saints Lawrence Ruiz and Companions, Martyrs", from: project}
+  saints-michael-gabriel-raphael-archangels:
+    la: {text: "Ss. Michaelis, Gabrielis et Raphaelis, Archangelorum", from: calendarium-1969, at: 30}
+    en: {text: "Saints Michael, Gabriel, and Raphael, Archangels", from: project}
+  saint-jerome-priest-doctor-church:
+    la: {text: "S. Hieronymi, presbyteri et Ecclesiae doctoris", from: calendarium-1969, at: 30}
+    en: {text: "Saint Jerome, Priest and Doctor of the Church", from: project}
+  saint-therese-child-jesus-virgin-doctor:
+    la: {text: "S. Teresiae a Iesu Infante, virginis et Ecclesiae doctoris", from: missal, at: gls.htm#wm}
+    en: {text: "Saint Thérèse of the Child Jesus, Virgin and Doctor of the Church", from: project}
+  holy-guardian-angels:
+    la: {text: Ss. Angelorum Custodum, from: missal, at: gls.htm#wo}
+    en: {text: The Holy Guardian Angels, from: project}
+  saint-francis-assisi:
+    la: {text: S. Francisci Assisiensis, from: missal, at: gls.htm#wq}
+    en: {text: Saint Francis of Assisi, from: project}
+  saint-faustina-kowalska-virgin:
+    la: {text: "S. Faustinae Kowalska, virginis", from: faustina-2020, at: "5 October"}
+    en: {text: "Saint Faustina Kowalska, Virgin", from: project}
+  saint-bruno-priest:
+    la: {text: "S. Brunonis, presbyteri", from: missal, at: gls.htm#ws}
+    en: {text: "Saint Bruno, Priest", from: project}
+  saints-denis-bishop-companions-martyrs:
+    la: {text: "Ss. Dionysii, episcopi, et sociorum, martyrum", from: calendarium-1969, at: 30}
+    en: {text: "Saints Denis, Bishop, and Companions, Martyrs", from: project}
+  saint-john-leonardi-priest:
+    la: {text: "S. Ioannis Leonardi, presbyteri", from: calendarium-1969, at: 30}
+    en: {text: "Saint John Leonardi, Priest", from: project}
+  saint-john-henry-newman-priest-doctor:
+    la: {text: "S. Ioannis Henrici Newman, presbyteri et Ecclesiae doctoris", from: newman-2025, at: "9 October"}
+    en: {text: "Saint John Henry Newman, Priest and Doctor of the Church", from: project}
+  saint-john-xxiii-pope:
+    la: {text: "Sancti Ioannis XXIII, papae", from: john-xxiii-2014, at: "11 October"}
+    en: {text: "Saint John XXIII, Pope", from: project}
+  saint-callistus-i-pope-martyr:
+    la: {text: "S. Callisti I, papae et martyris", from: missal, at: gls.htm#wz}
+    en: {text: "Saint Callistus I, Pope and Martyr", from: project}
+  saint-teresa-jesus-virgin-doctor-church:
+    la: {text: "S. Teresiae a Iesu, virginis et Ecclesiae doctoris", from: missal, at: gls.htm#w1}
+    en: {text: "Saint Teresa of Jesus, Virgin and Doctor of the Church", from: project}
+  saint-hedwig-religious:
+    la: {text: "S. Hedvigis, religiosae", from: missal, at: gls.htm#w3}
+    en: {text: "Saint Hedwig, Religious", from: project}
+  saint-margaret-mary-alacoque-virgin:
+    la: {text: "S. Margaritae Mariae Alacoque, virginis", from: missal, at: gls.htm#w4}
+    en: {text: "Saint Margaret Mary Alacoque, Virgin", from: project}
+  saint-ignatius-antioch-bishop-martyr:
+    la: {text: "S. Ignatii Antiocheni, episcopi et martyris", from: calendarium-1969, at: 30}
+    en: {text: "Saint Ignatius of Antioch, Bishop and Martyr", from: project}
+  saint-luke-evangelist:
+    la: {text: "S. Lucae, Evangelistae", from: missal, at: gls.htm#xc}
+    en: {text: "Saint Luke, Evangelist", from: project}
+  saints-john-brebeuf-isaac-jogues-priests:
+    la: {text: "Ss. Ioannis de Brébeuf et Isaac Jogues, presbyterorum, et sociorum, martyrum", from: missal, at: gls.htm#xe}
+    en: {text: "Saints John de Brébeuf and Isaac Jogues, Priests, and Companions, Martyrs", from: project}
+  saint-paul-cross-priest:
+    la: {text: "S. Pauli a Cruce, presbyteri", from: missal, at: gls.htm#xf}
+    en: {text: "Saint Paul of the Cross, Priest", from: project}
+  saint-john-paul-ii-pope:
+    la: {text: "Sancti Ioannis Pauli II, papae", from: john-paul-ii-2011, at: "22 October"}
+    en: {text: "Saint John Paul II, Pope", from: project}
+  saint-john-capistrano-priest:
+    la: {text: "S. Ioannis de Capestrano, presbyteri", from: missal, at: gls.htm#xh}
+    en: {text: "Saint John of Capistrano, Priest", from: project}
+  saint-anthony-mary-claret-bishop:
+    la: {text: "S. Antonii Mariae Claret, episcopi", from: missal, at: gls.htm#xj}
+    en: {text: "Saint Anthony Mary Claret, Bishop", from: project}
+  saints-simon-jude-apostles:
+    la: {text: "Ss. Simonis et Iudae, Apostolorum", from: missal, at: gls.htm#xl}
+    en: {text: "Saints Simon and Jude, Apostles", from: project}
+  all-saints:
+    la: {text: Omnium Sanctorum, from: missal, at: gls.htm#xn}
+    en: {text: All Saints, from: project}
+  commemoration-all-faithful-departed-all-souls:
+    la: {text: In Commemoratione Omnium Fidelium Defunctorum, from: calendarium-1969, at: 31}
+    en: {text: The Commemoration of All the Faithful Departed (All Souls), from: project}
+  saint-martin-porres-religious:
+    la: {text: "S. Martini de Porres, religiosi", from: missal, at: gls.htm#xr}
+    en: {text: "Saint Martin de Porres, Religious", from: project}
+  saint-charles-borromeo-bishop:
+    la: {text: "S. Caroli Borromeo, episcopi", from: missal, at: gls.htm#xt}
+    en: {text: "Saint Charles Borromeo, Bishop", from: project}
+  dedication-lateran-basilica:
+    la: {text: In Dedicatione Basilicae Lateranensis, from: missal, at: gls.htm#xv}
+    en: {text: The Dedication of the Lateran Basilica, from: project}
+  saint-leo-great-pope-doctor-church:
+    la: {text: "S. Leonis Magni, papae et Ecclesiae doctoris", from: calendarium-1969, at: 31}
+    en: {text: "Saint Leo the Great, Pope and Doctor of the Church", from: project}
+  saint-martin-tours-bishop:
+    la: {text: "S. Martini Turonensis, episcopi", from: missal, at: gls.htm#xz}
+    en: {text: "Saint Martin of Tours, Bishop", from: project}
+  saint-josaphat-bishop-martyr:
+    la: {text: "S. Iosaphat, episcopi et martyris", from: missal, at: gls.htm#x1}
+    en: {text: "Saint Josaphat, Bishop and Martyr", from: project}
+  saint-albert-great-bishop-doctor-church:
+    la: {text: "S. Alberti Magni, episcopi et Ecclesiae doctoris", from: calendarium-1969, at: 31}
+    en: {text: "Saint Albert the Great, Bishop and Doctor of the Church", from: project}
+  saint-margaret-scotland:
+    la: {text: S. Margaritae Scotiae, from: missal, at: gls.htm#x5}
+    en: {text: Saint Margaret of Scotland, from: project}
+  saint-gertrude-virgin:
+    la: {text: "S. Gertrudis, virginis", from: missal, at: gls.htm#ya}
+    en: {text: "Saint Gertrude, Virgin", from: project}
+  saint-elizabeth-hungary-religious:
+    la: {text: S. Elisabeth Hungariae, from: missal, at: gls.htm#yc}
+    en: {text: "Saint Elizabeth of Hungary, Religious", from: project}
+  dedication-basilicas-saints-peter-paul-apostles:
+    la: {text: "In Dedicatione basilicarum Ss. Petri et Pauli, apostolorum", from: calendarium-1969, at: 31}
+    en: {text: "The Dedication of the Basilicas of Saints Peter and Paul, Apostles", from: project}
+  saint-cecilia-virgin-martyr:
+    la: {text: "S. Caeciliae, virginis et martyris", from: missal, at: gls.htm#yi}
+    en: {text: "Saint Cecilia, Virgin and Martyr", from: project}
+  saint-clement-i-pope-martyr:
+    la: {text: "S. Clementis I, papae et martyris", from: missal, at: gls.htm#yk}
+    en: {text: "Saint Clement I, Pope and Martyr", from: project}
+  saint-columban-abbot:
+    la: {text: "S. Columbani, abbatis", from: missal, at: glt.htm#yl}
+    en: {text: "Saint Columban, Abbot", from: project}
+  saints-andrew-dung-lac-priest-companions:
+    la: {text: "Ss. Andreae Dung Lac, presbyteri, et sociorum, martyrum", from: missal, at: glt.htm#yn}
+    en: {text: "Saints Andrew Dung-Lac, Priest, and Companions, Martyrs", from: project}
+  saint-catherine-alexandria-virgin-martyr:
+    la: {text: "S. Catharinae Alexandrinae, virginis et martyris", from: missal, at: glt.htm#yp}
+    en: {text: "Saint Catherine of Alexandria, Virgin and Martyr", from: project}
+  saint-andrew-apostle:
+    la: {text: "S. Andreae, Apostoli", from: missal, at: glt.htm#yr}
+    en: {text: "Saint Andrew, Apostle", from: project}
+  saint-francis-xavier-priest:
+    la: {text: "S. Francisci Xavier, presbyteri", from: missal, at: glt.htm#yt}
+    en: {text: "Saint Francis Xavier, Priest", from: project}
+  saint-john-damascene-priest-doctor-church:
+    la: {text: "S. Ioannis Damasceni, presbyteri et Ecclesiae doctoris", from: calendarium-1969, at: 32}
+    en: {text: "Saint John Damascene, Priest and Doctor of the Church", from: project}
+  saint-nicholas-bishop:
+    la: {text: "S. Nicolai, episcopi", from: missal, at: glt.htm#yx}
+    en: {text: "Saint Nicholas, Bishop", from: project}
+  saint-ambrose-bishop-doctor-church:
+    la: {text: "S. Ambrosii, episcopi et Ecclesiae doctoris", from: calendarium-1969, at: 32}
+    en: {text: "Saint Ambrose, Bishop and Doctor of the Church", from: project}
+  saint-juan-diego-cuauhtlatoatzin:
+    la: {text: S. Ioannis Didaci Cuauhtlatoatzin, from: notitiae-2008, at: 386}
+    en: {text: Saint Juan Diego Cuauhtlatoatzin, from: project}
+  saint-damasus-i-pope:
+    la: {text: "S. Damasi I, papae", from: missal, at: glt.htm#y4}
+    en: {text: "Saint Damasus I, Pope", from: project}
+  saint-lucy-virgin-martyr:
+    la: {text: "S. Luciae, virginis et martyris", from: missal, at: glt.htm#za}
+    en: {text: "Saint Lucy, Virgin and Martyr", from: project}
+  saint-john-cross-priest-doctor-church:
+    la: {text: "S. Ioannis a Cruce, presbyteri et Ecclesiae doctoris", from: calendarium-1969, at: 32}
+    en: {text: "Saint John of the Cross, Priest and Doctor of the Church", from: project}
+  saint-peter-canisius-priest-doctor-church:
+    la: {text: "S. Petri Canisii, presbyteri et Ecclesiae doctoris", from: calendarium-1969, at: 32}
+    en: {text: "Saint Peter Canisius, Priest and Doctor of the Church", from: project}
+  saint-john-kanty-priest:
+    la: {text: "S. Ioannis de Kety, presbyteri", from: missal, at: glt.htm#zg}
+    en: {text: "Saint John of Kanty, Priest", from: project}
+  saint-stephen-first-martyr:
+    la: {text: "S. Stephani, Protomartyris", from: missal, at: glt.htm#zi}
+    en: {text: "Saint Stephen, the First Martyr", from: project}
+  saint-john-apostle-evangelist:
+    la: {text: "S. Ioannis, Apostoli et Evangelistae", from: missal, at: glt.htm#zk}
+    en: {text: "Saint John, Apostle and Evangelist", from: project}
+  holy-innocents-martyrs:
+    la: {text: "Ss. Innocentium, Martyrum", from: missal, at: glt.htm#zm}
+    en: {text: "The Holy Innocents, Martyrs", from: project}
+  saint-thomas-becket-bishop-martyr:
+    la: {text: "S. Thomae Becket, episcopi et martyris", from: missal, at: glt.htm#zo}
+    en: {text: "Saint Thomas Becket, Bishop and Martyr", from: project}
+  saint-sylvester-i-pope:
+    la: {text: "S. Silvestri I, papae", from: missal, at: glt.htm#zq}
+    en: {text: "Saint Sylvester I, Pope", from: project}
+  advent-1:
+    la: {text: Dominica I Adventus, from: missal, at: gk5.htm#ec}
+    en: {text: First Sunday of Advent, from: project}
+  advent-2:
+    la: {text: Dominica II Adventus, from: missal, at: gla.htm#ej}
+    en: {text: Second Sunday of Advent, from: project}
+  advent-3:
+    la: {text: Dominica III Adventus, from: missal, at: gla.htm#eq}
+    en: {text: Third Sunday of Advent, from: project}
+  advent-4:
+    la: {text: Dominica IV Adventus, from: missal, at: gla.htm#ew}
+    en: {text: Fourth Sunday of Advent, from: project}
+  advent-1-monday:
+    la: {text: Dominica I Adventus — Feria secunda, from: missal, at: gk5.htm#ed}
+    en: {text: Monday of the First Week of Advent, from: project}
+  advent-1-tuesday:
+    la: {text: Dominica I Adventus — Feria tertia, from: missal, at: gk5.htm#ee}
+    en: {text: Tuesday of the First Week of Advent, from: project}
+  advent-1-wednesday:
+    la: {text: Dominica I Adventus — Feria quarta, from: missal, at: gk5.htm#ef}
+    en: {text: Wednesday of the First Week of Advent, from: project}
+  advent-1-thursday:
+    la: {text: Dominica I Adventus — Feria quinta, from: missal, at: gk5.htm#eg}
+    en: {text: Thursday of the First Week of Advent, from: project}
+  advent-1-friday:
+    la: {text: Dominica I Adventus — Feria sexta, from: missal, at: gk5.htm#eh}
+    en: {text: Friday of the First Week of Advent, from: project}
+  advent-1-saturday:
+    la: {text: Dominica I Adventus — Sabbato, from: missal, at: gk5.htm#ei}
+    en: {text: Saturday of the First Week of Advent, from: project}
+  advent-2-monday:
+    la: {text: Dominica II Adventus — Feria secunda, from: missal, at: gla.htm#ek}
+    en: {text: Monday of the Second Week of Advent, from: project}
+  advent-2-tuesday:
+    la: {text: Dominica II Adventus — Feria tertia, from: missal, at: gla.htm#el}
+    en: {text: Tuesday of the Second Week of Advent, from: project}
+  advent-2-wednesday:
+    la: {text: Dominica II Adventus — Feria quarta, from: missal, at: gla.htm#em}
+    en: {text: Wednesday of the Second Week of Advent, from: project}
+  advent-2-thursday:
+    la: {text: Dominica II Adventus — Feria quinta, from: missal, at: gla.htm#en}
+    en: {text: Thursday of the Second Week of Advent, from: project}
+  advent-2-friday:
+    la: {text: Dominica II Adventus — Feria sexta, from: missal, at: gla.htm#eo}
+    en: {text: Friday of the Second Week of Advent, from: project}
+  advent-2-saturday:
+    la: {text: Dominica II Adventus — Sabbato, from: missal, at: gla.htm#ep}
+    en: {text: Saturday of the Second Week of Advent, from: project}
+  advent-3-monday:
+    la: {text: Dominica III Adventus — Feria secunda, from: missal, at: gla.htm#er}
+    en: {text: Monday of the Third Week of Advent, from: project}
+  advent-3-tuesday:
+    la: {text: Dominica III Adventus — Feria tertia, from: missal, at: gla.htm#es}
+    en: {text: Tuesday of the Third Week of Advent, from: project}
+  advent-3-wednesday:
+    la: {text: Dominica III Adventus — Feria quarta, from: missal, at: gla.htm#et}
+    en: {text: Wednesday of the Third Week of Advent, from: project}
+  advent-3-thursday:
+    la: {text: Dominica III Adventus — Feria quinta, from: missal, at: gla.htm#eu}
+    en: {text: Thursday of the Third Week of Advent, from: project}
+  advent-3-friday:
+    la: {text: Dominica III Adventus — Feria sexta, from: missal, at: gla.htm#ev}
+    en: {text: Friday of the Third Week of Advent, from: project}
+  advent-december-17:
+    la: {text: Die 17 decembris, from: missal, at: gla.htm#ez}
+    en: {text: "17 December", from: project}
+  advent-december-18:
+    la: {text: Die 18 decembris, from: missal, at: gla.htm#e0}
+    en: {text: "18 December", from: project}
+  advent-december-19:
+    la: {text: Die 19 decembris, from: missal, at: gla.htm#e1}
+    en: {text: "19 December", from: project}
+  advent-december-20:
+    la: {text: Die 20 decembris, from: missal, at: gla.htm#e2}
+    en: {text: "20 December", from: project}
+  advent-december-21:
+    la: {text: Die 21 decembris, from: missal, at: gla.htm#e3}
+    en: {text: "21 December", from: project}
+  advent-december-22:
+    la: {text: Die 22 decembris, from: missal, at: gla.htm#e4}
+    en: {text: "22 December", from: project}
+  advent-december-23:
+    la: {text: Die 23 decembris, from: missal, at: gla.htm#e5}
+    en: {text: "23 December", from: project}
+  advent-december-24:
+    la: {text: Die 24 decembris, from: missal, at: gla.htm#fa}
+    en: {text: "24 December", from: project}
+    note: {en: Morning Mass}
+  nativity:
+    la: {text: In Nativitate Domini, from: calendarium-1969, at: 32}
+    en: {text: The Nativity of the Lord, from: project}
+  holy-family:
+    la: {text: "S. Familiae Iesu, Mariae et Ioseph", from: missal, at: gla.htm#ff}
+    en: {text: "The Holy Family of Jesus, Mary, and Joseph", from: project}
+  mary-mother-of-god:
+    la: {text: Sollemnitas Sanctae Dei Genetricis Mariae, from: missal, at: glb.htm#fk}
+    en: {text: "Solemnity of Mary, the Holy Mother of God", from: project}
+  second-sunday-after-nativity:
+    la: {text: Dominica II post Nativitatem, from: missal, at: glb.htm#fl}
+    en: {text: Second Sunday after the Nativity, from: project}
+  epiphany:
+    la: {text: In Epiphania Domini, from: calendarium-1969, at: 23}
+    en: {text: The Epiphany of the Lord, from: project}
+  baptism-of-the-lord:
+    la: {text: In Baptismate Domini, from: missal, at: glb.htm#fw}
+    en: {text: The Baptism of the Lord, from: project}
+  christmas-january-2:
+    en: {text: "2 January, a Weekday of Christmas Time", from: project}
+  christmas-january-3:
+    en: {text: "3 January, a Weekday of Christmas Time", from: project}
+  christmas-january-4:
+    en: {text: "4 January, a Weekday of Christmas Time", from: project}
+  christmas-january-5:
+    en: {text: "5 January, a Weekday of Christmas Time", from: project}
+  christmas-january-6-transferred-epiphany:
+    en: {text: "6 January, a Weekday of Christmas Time", from: project}
+    note: {en: Where the Epiphany is kept on the Sunday}
+  christmas-january-7:
+    en: {text: "7 January, or the Monday after the Epiphany", from: project}
+  christmas-january-7-transferred-epiphany:
+    en: {text: "7 January, a Weekday of Christmas Time", from: project}
+    note: {en: Where the Epiphany is kept on the Sunday}
+  christmas-january-8:
+    en: {text: "8 January, or the Tuesday after the Epiphany", from: project}
+  christmas-january-9:
+    en: {text: "9 January, or the Wednesday after the Epiphany", from: project}
+  christmas-january-10:
+    en: {text: "10 January, or the Thursday after the Epiphany", from: project}
+  christmas-january-11:
+    en: {text: "11 January, or the Friday after the Epiphany", from: project}
+  christmas-january-12:
+    en: {text: "12 January, or the Saturday after the Epiphany", from: project}
+  christmas-december-29:
+    la: {text: Die 29 decembris, from: missal, at: gla.htm#fg}
+    en: {text: The Fifth Day within the Octave of the Nativity of the Lord, from: project}
+  christmas-december-30:
+    la: {text: Die 30 decembris, from: missal, at: gla.htm#fh}
+    en: {text: The Sixth Day within the Octave of the Nativity of the Lord, from: project}
+  christmas-december-31:
+    la: {text: Die 31 decembris, from: missal, at: gla.htm#fi}
+    en: {text: The Seventh Day within the Octave of the Nativity of the Lord, from: project}
+  lent-1:
+    la: {text: Dominica I in Quadragesima, from: missal, at: glb.htm#f2}
+    en: {text: First Sunday of Lent, from: project}
+  lent-2:
+    la: {text: Dominica II in Quadragesima, from: missal, at: glc.htm#gd}
+    en: {text: Second Sunday of Lent, from: project}
+  lent-3:
+    la: {text: Dominica III in Quadragesima, from: missal, at: glc.htm#gk}
+    en: {text: Third Sunday of Lent, from: project}
+  lent-4:
+    la: {text: Dominica IV in Quadragesima, from: missal, at: glc.htm#gr}
+    en: {text: Fourth Sunday of Lent, from: project}
+  lent-5:
+    la: {text: Dominica V in Quadragesima, from: missal, at: gld.htm#gy}
+    en: {text: Fifth Sunday of Lent, from: project}
+  ash-wednesday:
+    la: {text: Feria quarta Cinerum, from: missal, at: glb.htm#fz}
+    en: {text: Ash Wednesday, from: project}
+  thursday-after-ash-wednesday:
+    la: {text: Feria quinta post Cineres, from: missal, at: glb.htm#f0}
+    en: {text: Thursday after Ash Wednesday, from: project}
+  friday-after-ash-wednesday:
+    la: {text: Feria sexta post Cineres, from: missal, at: glb.htm#f1}
+    en: {text: Friday after Ash Wednesday, from: project}
+  saturday-after-ash-wednesday:
+    la: {text: Sabbato post Cineres, from: missal, at: glb.htm#bst}
+    en: {text: Saturday after Ash Wednesday, from: project}
+  lent-1-monday:
+    la: {text: Dominica I in Quadragesima — Feria secunda, from: missal, at: glb.htm#f3}
+    en: {text: Monday of the First Week of Lent, from: project}
+  lent-1-tuesday:
+    la: {text: Dominica I in Quadragesima — Feria tertia, from: missal, at: glb.htm#f4}
+    en: {text: Tuesday of the First Week of Lent, from: project}
+  lent-1-wednesday:
+    la: {text: Dominica I in Quadragesima — Feria quarta, from: missal, at: glb.htm#f5}
+    en: {text: Wednesday of the First Week of Lent, from: project}
+  lent-1-thursday:
+    la: {text: Dominica I in Quadragesima — Feria quinta, from: missal, at: glc.htm#ga}
+    en: {text: Thursday of the First Week of Lent, from: project}
+  lent-1-friday:
+    la: {text: Dominica I in Quadragesima — Feria sexta, from: missal, at: glc.htm#gb}
+    en: {text: Friday of the First Week of Lent, from: project}
+  lent-1-saturday:
+    la: {text: Dominica I in Quadragesima — Sabbato, from: missal, at: glc.htm#gc}
+    en: {text: Saturday of the First Week of Lent, from: project}
+  lent-2-monday:
+    la: {text: Dominica II in Quadragesima — Feria secunda, from: missal, at: glc.htm#ge}
+    en: {text: Monday of the Second Week of Lent, from: project}
+  lent-2-tuesday:
+    la: {text: Dominica II in Quadragesima — Feria tertia, from: missal, at: glc.htm#gf}
+    en: {text: Tuesday of the Second Week of Lent, from: project}
+  lent-2-wednesday:
+    la: {text: Dominica II in Quadragesima — Feria quarta, from: missal, at: glc.htm#gg}
+    en: {text: Wednesday of the Second Week of Lent, from: project}
+  lent-2-thursday:
+    la: {text: Dominica II in Quadragesima — Feria quinta, from: missal, at: glc.htm#gh}
+    en: {text: Thursday of the Second Week of Lent, from: project}
+  lent-2-friday:
+    la: {text: Dominica II in Quadragesima — Feria sexta, from: missal, at: glc.htm#gi}
+    en: {text: Friday of the Second Week of Lent, from: project}
+  lent-2-saturday:
+    la: {text: Dominica II in Quadragesima — Sabbato, from: missal, at: glc.htm#gj}
+    en: {text: Saturday of the Second Week of Lent, from: project}
+  lent-3-monday:
+    la: {text: Dominica III in Quadragesima — Feria secunda, from: missal, at: glc.htm#gl}
+    en: {text: Monday of the Third Week of Lent, from: project}
+  lent-3-tuesday:
+    la: {text: Dominica III in Quadragesima — Feria tertia, from: missal, at: glc.htm#gm}
+    en: {text: Tuesday of the Third Week of Lent, from: project}
+  lent-3-wednesday:
+    la: {text: Dominica III in Quadragesima — Feria quarta, from: missal, at: glc.htm#gn}
+    en: {text: Wednesday of the Third Week of Lent, from: project}
+  lent-3-thursday:
+    la: {text: Dominica III in Quadragesima — Feria quinta, from: missal, at: glc.htm#go}
+    en: {text: Thursday of the Third Week of Lent, from: project}
+  lent-3-friday:
+    la: {text: Dominica III in Quadragesima — Feria sexta, from: missal, at: glc.htm#gp}
+    en: {text: Friday of the Third Week of Lent, from: project}
+  lent-3-saturday:
+    la: {text: Dominica III in Quadragesima — Sabbato, from: missal, at: glc.htm#gq}
+    en: {text: Saturday of the Third Week of Lent, from: project}
+  lent-4-monday:
+    la: {text: Dominica IV in Quadragesima — Feria secunda, from: missal, at: glc.htm#gs}
+    en: {text: Monday of the Fourth Week of Lent, from: project}
+  lent-4-tuesday:
+    la: {text: Dominica IV in Quadragesima — Feria tertia, from: missal, at: glc.htm#gt}
+    en: {text: Tuesday of the Fourth Week of Lent, from: project}
+  lent-4-wednesday:
+    la: {text: Dominica IV in Quadragesima — Feria quarta, from: missal, at: glc.htm#gu}
+    en: {text: Wednesday of the Fourth Week of Lent, from: project}
+  lent-4-thursday:
+    la: {text: Dominica IV in Quadragesima — Feria quinta, from: missal, at: glc.htm#gv}
+    en: {text: Thursday of the Fourth Week of Lent, from: project}
+  lent-4-friday:
+    la: {text: Dominica IV in Quadragesima — Feria sexta, from: missal, at: glc.htm#gw}
+    en: {text: Friday of the Fourth Week of Lent, from: project}
+  lent-4-saturday:
+    la: {text: Dominica IV in Quadragesima — Sabbato, from: missal, at: glc.htm#gx}
+    en: {text: Saturday of the Fourth Week of Lent, from: project}
+  lent-5-monday:
+    la: {text: Dominica V in Quadragesima — Feria secunda, from: missal, at: gld.htm#gz}
+    en: {text: Monday of the Fifth Week of Lent, from: project}
+  lent-5-tuesday:
+    la: {text: Dominica V in Quadragesima — Feria tertia, from: missal, at: gld.htm#g0}
+    en: {text: Tuesday of the Fifth Week of Lent, from: project}
+  lent-5-wednesday:
+    la: {text: Dominica V in Quadragesima — Feria quarta, from: missal, at: gld.htm#g1}
+    en: {text: Wednesday of the Fifth Week of Lent, from: project}
+  lent-5-thursday:
+    la: {text: Dominica V in Quadragesima — Feria quinta, from: missal, at: gld.htm#g2}
+    en: {text: Thursday of the Fifth Week of Lent, from: project}
+  lent-5-friday:
+    la: {text: Dominica V in Quadragesima — Feria sexta, from: missal, at: gld.htm#g3}
+    en: {text: Friday of the Fifth Week of Lent, from: project}
+  lent-5-saturday:
+    la: {text: Dominica V in Quadragesima — Sabbato, from: missal, at: gld.htm#g4}
+    en: {text: Saturday of the Fifth Week of Lent, from: project}
+  palm-sunday:
+    la: {text: Dominica in palmis de Passione Domini, from: missal, at: gld.htm#hb}
+    en: {text: Palm Sunday of the Passion of the Lord, from: project}
+  chrism-mass:
+    la: {text: "Feria V Hebdomadae Sanctae: Ad Missam chrismatis", from: missal, at: gld.htm#hg}
+    en: {text: Chrism Mass, from: project}
+  holy-monday:
+    la: {text: Feria II Hebdomadae Sanctae, from: missal, at: gld.htm#hd}
+    en: {text: Monday of Holy Week, from: project}
+  holy-tuesday:
+    la: {text: Feria III Hebdomadae Sanctae, from: missal, at: gld.htm#he}
+    en: {text: Tuesday of Holy Week, from: project}
+  holy-wednesday:
+    la: {text: Feria IV Hebdomadae Sanctae, from: missal, at: gld.htm#hf}
+    en: {text: Wednesday of Holy Week, from: project}
+  mass-of-the-lords-supper:
+    la: {text: Feria V in Cena Domini, from: missal, at: gle.htm#hj}
+    en: {text: Evening Mass of the Lord's Supper, from: project}
+  good-friday:
+    la: {text: Feria VI in Passione Domini, from: missal, at: gle.htm#hk}
+    en: {text: Celebration of the Lord's Passion, from: project}
+  easter-vigil:
+    la: {text: Vigilia Paschalis in Nocte Sancta, from: missal, at: glf.htm#hn}
+    en: {text: The Easter Vigil in the Holy Night, from: project}
+  easter-sunday:
+    la: {text: Ad Missam in die, from: missal, at: glg.htm#b0x}
+    en: {text: Easter Sunday of the Resurrection of the Lord, from: project}
+  easter-2:
+    la: {text: Dominica II Paschae, from: missal, at: glg.htm#h0}
+    en: {text: Second Sunday of Easter, from: project}
+    note: {en: Divine Mercy Sunday}
+  easter-3:
+    la: {text: Dominica III Paschae, from: missal, at: glg.htm#ib}
+    en: {text: Third Sunday of Easter, from: project}
+  easter-4:
+    la: {text: Dominica IV Paschae, from: missal, at: glg.htm#ii}
+    en: {text: Fourth Sunday of Easter, from: project}
+  easter-5:
+    la: {text: Dominica V Paschae, from: missal, at: glh.htm#ip}
+    en: {text: Fifth Sunday of Easter, from: project}
+  easter-6:
+    la: {text: Dominica VI Paschae, from: missal, at: glh.htm#iv}
+    en: {text: Sixth Sunday of Easter, from: project}
+  ascension:
+    la: {text: In Ascensione Domini, from: calendarium-1969, at: 167}
+    en: {text: The Ascension of the Lord, from: project}
+  easter-7:
+    la: {text: Dominica VII Paschae, from: missal, at: glh.htm#i3}
+    en: {text: Seventh Sunday of Easter, from: project}
+  pentecost:
+    la: {text: Dominica Pentecostes, from: calendarium-1969, at: 168}
+    en: {text: Pentecost Sunday, from: project}
+  easter-monday:
+    la: {text: Feria II infra Octavam Paschae, from: missal, at: glg.htm#hu}
+    en: {text: Monday within the Octave of Easter, from: project}
+  easter-tuesday:
+    la: {text: Feria III infra Octavam Paschae, from: missal, at: glg.htm#hv}
+    en: {text: Tuesday within the Octave of Easter, from: project}
+  easter-wednesday:
+    la: {text: Feria IV infra Octavam Paschae, from: missal, at: glg.htm#hw}
+    en: {text: Wednesday within the Octave of Easter, from: project}
+  easter-thursday:
+    la: {text: Feria V infra Octavam Paschae, from: missal, at: glg.htm#hx}
+    en: {text: Thursday within the Octave of Easter, from: project}
+  easter-friday:
+    la: {text: Feria VI infra Octavam Paschae, from: missal, at: glg.htm#hy}
+    en: {text: Friday within the Octave of Easter, from: project}
+  easter-saturday:
+    la: {text: Sabbato infra Octavam Paschae, from: missal, at: glg.htm#hz}
+    en: {text: Saturday within the Octave of Easter, from: project}
+  easter-2-monday:
+    la: {text: Dominica II Paschae — Feria secunda, from: missal, at: glg.htm#h1}
+    en: {text: Monday of the Second Week of Easter, from: project}
+  easter-2-tuesday:
+    la: {text: Dominica II Paschae — Feria tertia, from: missal, at: glg.htm#h2}
+    en: {text: Tuesday of the Second Week of Easter, from: project}
+  easter-2-wednesday:
+    la: {text: Dominica II Paschae — Feria quarta, from: missal, at: glg.htm#h3}
+    en: {text: Wednesday of the Second Week of Easter, from: project}
+  easter-2-thursday:
+    la: {text: Dominica II Paschae — Feria quinta, from: missal, at: glg.htm#h4}
+    en: {text: Thursday of the Second Week of Easter, from: project}
+  easter-2-friday:
+    la: {text: Dominica II Paschae — Feria sexta, from: missal, at: glg.htm#h5}
+    en: {text: Friday of the Second Week of Easter, from: project}
+  easter-2-saturday:
+    la: {text: Dominica II Paschae — Sabbato, from: missal, at: glg.htm#ia}
+    en: {text: Saturday of the Second Week of Easter, from: project}
+  easter-3-monday:
+    la: {text: Dominica III Paschae — Feria secunda, from: missal, at: glg.htm#ic}
+    en: {text: Monday of the Third Week of Easter, from: project}
+  easter-3-tuesday:
+    la: {text: Dominica III Paschae — Feria tertia, from: missal, at: glg.htm#id}
+    en: {text: Tuesday of the Third Week of Easter, from: project}
+  easter-3-wednesday:
+    la: {text: Dominica III Paschae — Feria quarta, from: missal, at: glg.htm#ie}
+    en: {text: Wednesday of the Third Week of Easter, from: project}
+  easter-3-thursday:
+    la: {text: Dominica III Paschae — Feria quinta, from: missal, at: glg.htm#if}
+    en: {text: Thursday of the Third Week of Easter, from: project}
+  easter-3-friday:
+    la: {text: Dominica III Paschae — Feria sexta, from: missal, at: glg.htm#ig}
+    en: {text: Friday of the Third Week of Easter, from: project}
+  easter-3-saturday:
+    la: {text: Dominica III Paschae — Sabbato, from: missal, at: glg.htm#ih}
+    en: {text: Saturday of the Third Week of Easter, from: project}
+  easter-4-monday:
+    la: {text: Dominica IV Paschae — Feria secunda, from: missal, at: glg.htm#ij}
+    en: {text: Monday of the Fourth Week of Easter, from: project}
+  easter-4-tuesday:
+    la: {text: Dominica IV Paschae — Feria tertia, from: missal, at: glg.htm#ik}
+    en: {text: Tuesday of the Fourth Week of Easter, from: project}
+  easter-4-wednesday:
+    la: {text: Dominica IV Paschae — Feria quarta, from: missal, at: glg.htm#il}
+    en: {text: Wednesday of the Fourth Week of Easter, from: project}
+  easter-4-thursday:
+    la: {text: Dominica IV Paschae — Feria quinta, from: missal, at: glg.htm#im}
+    en: {text: Thursday of the Fourth Week of Easter, from: project}
+  easter-4-friday:
+    la: {text: Dominica IV Paschae — Feria sexta, from: missal, at: glg.htm#in}
+    en: {text: Friday of the Fourth Week of Easter, from: project}
+  easter-4-saturday:
+    la: {text: Dominica IV Paschae — Sabbato, from: missal, at: glh.htm#io}
+    en: {text: Saturday of the Fourth Week of Easter, from: project}
+  easter-5-monday:
+    la: {text: Dominica V Paschae — Feria secunda, from: missal, at: glh.htm#iq}
+    en: {text: Monday of the Fifth Week of Easter, from: project}
+  easter-5-tuesday:
+    la: {text: Dominica V Paschae — Feria tertia, from: missal, at: glh.htm#ir}
+    en: {text: Tuesday of the Fifth Week of Easter, from: project}
+  easter-5-wednesday:
+    la: {text: Dominica V Paschae — Feria quarta, from: missal, at: glh.htm#is}
+    en: {text: Wednesday of the Fifth Week of Easter, from: project}
+  easter-5-thursday:
+    la: {text: Dominica V Paschae — Feria quinta, from: missal, at: glh.htm#it}
+    en: {text: Thursday of the Fifth Week of Easter, from: project}
+  easter-5-friday:
+    la: {text: Dominica V Paschae — Feria sexta, from: missal, at: glh.htm#iu}
+    en: {text: Friday of the Fifth Week of Easter, from: project}
+  easter-5-saturday:
+    la: {text: Sabbato, from: missal, at: glh.htm#b14}
+    en: {text: Saturday of the Fifth Week of Easter, from: project}
+  easter-6-monday:
+    la: {text: Dominica VI Paschae — Feria secunda, from: missal, at: glh.htm#iw}
+    en: {text: Monday of the Sixth Week of Easter, from: project}
+  easter-6-tuesday:
+    la: {text: Dominica VI Paschae — Feria tertia, from: missal, at: glh.htm#ix}
+    en: {text: Tuesday of the Sixth Week of Easter, from: project}
+  easter-6-wednesday:
+    la: {text: Dominica VI Paschae — Feria quarta, from: missal, at: glh.htm#iy}
+    en: {text: Wednesday of the Sixth Week of Easter, from: project}
+  easter-6-thursday:
+    la: {text: Dominica VI Paschae — Feria quinta, from: missal, at: glh.htm#i0}
+    en: {text: Thursday of the Sixth Week of Easter, from: project}
+  easter-6-friday:
+    la: {text: Dominica VI Paschae — Feria sexta, from: missal, at: glh.htm#i1}
+    en: {text: Friday of the Sixth Week of Easter, from: project}
+  easter-6-saturday:
+    la: {text: Dominica VI Paschae — Sabbato, from: missal, at: glh.htm#i2}
+    en: {text: Saturday of the Sixth Week of Easter, from: project}
+  easter-7-monday:
+    la: {text: Dominica VII Paschae — Feria secunda, from: missal, at: glh.htm#i4}
+    en: {text: Monday of the Seventh Week of Easter, from: project}
+  easter-7-tuesday:
+    la: {text: Dominica VII Paschae — Feria tertia, from: missal, at: glh.htm#i5}
+    en: {text: Tuesday of the Seventh Week of Easter, from: project}
+  easter-7-wednesday:
+    la: {text: Dominica VII Paschae — Feria quarta, from: missal, at: glh.htm#ja}
+    en: {text: Wednesday of the Seventh Week of Easter, from: project}
+  easter-7-thursday:
+    la: {text: Dominica VII Paschae — Feria quinta, from: missal, at: glh.htm#jb}
+    en: {text: Thursday of the Seventh Week of Easter, from: project}
+  easter-7-friday:
+    la: {text: Dominica VII Paschae — Feria sexta, from: missal, at: glh.htm#jc}
+    en: {text: Friday of the Seventh Week of Easter, from: project}
+  easter-7-saturday:
+    la: {text: Dominica VII Paschae — Sabbato, from: missal, at: glh.htm#jd}
+    en: {text: Saturday of the Seventh Week of Easter, from: project}
+  blessed-virgin-mary-mother-church:
+    la: {text: Beatae Mariae Virginis Ecclesiae Matris, from: mother-of-the-church-2018, at: 1}
+    en: {text: "The Blessed Virgin Mary, Mother of the Church", from: project}
+  ot-2:
+    la: {text: Dominica II per annum, from: missal, at: gli.htm#jg}
+    en: {text: Second Sunday in Ordinary Time, from: project}
+  ot-3:
+    la: {text: Dominica III per annum, from: missal, at: gli.htm#jh}
+    en: {text: Third Sunday in Ordinary Time, from: project}
+  ot-4:
+    la: {text: Dominica IV per annum, from: missal, at: gli.htm#ji}
+    en: {text: Fourth Sunday in Ordinary Time, from: project}
+  ot-5:
+    la: {text: Dominica V per annum, from: missal, at: gli.htm#jj}
+    en: {text: Fifth Sunday in Ordinary Time, from: project}
+  ot-6:
+    la: {text: Dominica VI per annum, from: missal, at: gli.htm#jk}
+    en: {text: Sixth Sunday in Ordinary Time, from: project}
+  ot-7:
+    la: {text: Dominica VII per annum, from: missal, at: gli.htm#jl}
+    en: {text: Seventh Sunday in Ordinary Time, from: project}
+  ot-8:
+    la: {text: Dominica VIII per annum, from: missal, at: gli.htm#jm}
+    en: {text: Eighth Sunday in Ordinary Time, from: project}
+  ot-9:
+    la: {text: Dominica IX per annum, from: missal, at: gli.htm#jn}
+    en: {text: Ninth Sunday in Ordinary Time, from: project}
+  ot-10:
+    la: {text: Dominica X per annum, from: missal, at: gli.htm#jo}
+    en: {text: Tenth Sunday in Ordinary Time, from: project}
+  ot-11:
+    la: {text: Dominica XI per annum, from: missal, at: gli.htm#jp}
+    en: {text: Eleventh Sunday in Ordinary Time, from: project}
+  ot-12:
+    la: {text: Dominica XII per annum, from: missal, at: gli.htm#jq}
+    en: {text: Twelfth Sunday in Ordinary Time, from: project}
+  ot-13:
+    la: {text: Dominica XIII per annum, from: missal, at: gli.htm#jr}
+    en: {text: Thirteenth Sunday in Ordinary Time, from: project}
+  ot-14:
+    la: {text: Dominica XIV per annum, from: missal, at: gli.htm#js}
+    en: {text: Fourteenth Sunday in Ordinary Time, from: project}
+  ot-15:
+    la: {text: Dominica XV per annum, from: missal, at: gli.htm#jt}
+    en: {text: Fifteenth Sunday in Ordinary Time, from: project}
+  ot-16:
+    la: {text: Dominica XVI per annum, from: missal, at: gli.htm#ju}
+    en: {text: Sixteenth Sunday in Ordinary Time, from: project}
+  ot-17:
+    la: {text: Dominica XVII per annum, from: missal, at: gli.htm#jv}
+    en: {text: Seventeenth Sunday in Ordinary Time, from: project}
+  ot-18:
+    la: {text: Dominica XVIII per annum, from: missal, at: gli.htm#jw}
+    en: {text: Eighteenth Sunday in Ordinary Time, from: project}
+  ot-19:
+    la: {text: Dominica XIX per annum, from: missal, at: gli.htm#jx}
+    en: {text: Nineteenth Sunday in Ordinary Time, from: project}
+  ot-20:
+    la: {text: Dominica XX per annum, from: missal, at: gli.htm#jy}
+    en: {text: Twentieth Sunday in Ordinary Time, from: project}
+  ot-21:
+    la: {text: Dominica XXI per annum, from: missal, at: gli.htm#jz}
+    en: {text: Twenty-first Sunday in Ordinary Time, from: project}
+  ot-22:
+    la: {text: Dominica XXII per annum, from: missal, at: gli.htm#j0}
+    en: {text: Twenty-second Sunday in Ordinary Time, from: project}
+  ot-23:
+    la: {text: Dominica XXIII per annum, from: missal, at: gli.htm#j1}
+    en: {text: Twenty-third Sunday in Ordinary Time, from: project}
+  ot-24:
+    la: {text: Dominica XXIV per annum, from: missal, at: gli.htm#j2}
+    en: {text: Twenty-fourth Sunday in Ordinary Time, from: project}
+  ot-25:
+    la: {text: Dominica XXV per annum, from: missal, at: gli.htm#j3}
+    en: {text: Twenty-fifth Sunday in Ordinary Time, from: project}
+  ot-26:
+    la: {text: Dominica XXVI per annum, from: missal, at: gli.htm#j4}
+    en: {text: Twenty-sixth Sunday in Ordinary Time, from: project}
+  ot-27:
+    la: {text: Dominica XXVII per annum, from: missal, at: gli.htm#j5}
+    en: {text: Twenty-seventh Sunday in Ordinary Time, from: project}
+  ot-28:
+    la: {text: Dominica XXVIII per annum, from: missal, at: gli.htm#ka}
+    en: {text: Twenty-eighth Sunday in Ordinary Time, from: project}
+  ot-29:
+    la: {text: Dominica XXIX per annum, from: missal, at: gli.htm#kb}
+    en: {text: Twenty-ninth Sunday in Ordinary Time, from: project}
+  ot-30:
+    la: {text: Dominica XXX per annum, from: missal, at: gli.htm#kc}
+    en: {text: Thirtieth Sunday in Ordinary Time, from: project}
+  ot-31:
+    la: {text: Dominica XXXI per annum, from: missal, at: gli.htm#kd}
+    en: {text: Thirty-first Sunday in Ordinary Time, from: project}
+  ot-32:
+    la: {text: Dominica XXXII per annum, from: missal, at: glj.htm#ke}
+    en: {text: Thirty-second Sunday in Ordinary Time, from: project}
+  ot-33:
+    la: {text: Dominica XXXIII per annum, from: missal, at: glj.htm#kf}
+    en: {text: Thirty-third Sunday in Ordinary Time, from: project}
+  most-holy-trinity:
+    la: {text: Sanctissimae Trinitatis, from: missal, at: glj.htm#kk}
+    en: {text: The Most Holy Trinity, from: project}
+  corpus-christi:
+    la: {text: Sanctissimi Corporis et Sanguinis Christi, from: missal, at: glj.htm#km}
+    en: {text: The Most Holy Body and Blood of Christ, from: project}
+  most-sacred-heart-jesus:
+    la: {text: Sacratissimi Cordis Iesu, from: missal, at: glj.htm#kp}
+    en: {text: The Most Sacred Heart of Jesus, from: project}
+  immaculate-heart-blessed-virgin-mary:
+    la: {text: Immaculati Cordis beatae Mariae Virginis, from: missal, at: glp.htm#rk}
+    en: {text: The Immaculate Heart of the Blessed Virgin Mary, from: project}
+  ot-1-monday:
+    la: {text: Feria II Hebdomadae I per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the First Week in Ordinary Time, from: project}
+  ot-1-tuesday:
+    la: {text: Feria III Hebdomadae I per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the First Week in Ordinary Time, from: project}
+  ot-1-wednesday:
+    la: {text: Feria IV Hebdomadae I per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the First Week in Ordinary Time, from: project}
+  ot-1-thursday:
+    la: {text: Feria V Hebdomadae I per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the First Week in Ordinary Time, from: project}
+  ot-1-friday:
+    la: {text: Feria VI Hebdomadae I per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the First Week in Ordinary Time, from: project}
+  ot-1-saturday:
+    la: {text: Sabbato Hebdomadae I per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the First Week in Ordinary Time, from: project}
+  ot-2-monday:
+    la: {text: Feria II Hebdomadae II per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Second Week in Ordinary Time, from: project}
+  ot-2-tuesday:
+    la: {text: Feria III Hebdomadae II per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Second Week in Ordinary Time, from: project}
+  ot-2-wednesday:
+    la: {text: Feria IV Hebdomadae II per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Second Week in Ordinary Time, from: project}
+  ot-2-thursday:
+    la: {text: Feria V Hebdomadae II per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Second Week in Ordinary Time, from: project}
+  ot-2-friday:
+    la: {text: Feria VI Hebdomadae II per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Second Week in Ordinary Time, from: project}
+  ot-2-saturday:
+    la: {text: Sabbato Hebdomadae II per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Second Week in Ordinary Time, from: project}
+  ot-3-monday:
+    la: {text: Feria II Hebdomadae III per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Third Week in Ordinary Time, from: project}
+  ot-3-tuesday:
+    la: {text: Feria III Hebdomadae III per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Third Week in Ordinary Time, from: project}
+  ot-3-wednesday:
+    la: {text: Feria IV Hebdomadae III per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Third Week in Ordinary Time, from: project}
+  ot-3-thursday:
+    la: {text: Feria V Hebdomadae III per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Third Week in Ordinary Time, from: project}
+  ot-3-friday:
+    la: {text: Feria VI Hebdomadae III per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Third Week in Ordinary Time, from: project}
+  ot-3-saturday:
+    la: {text: Sabbato Hebdomadae III per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Third Week in Ordinary Time, from: project}
+  ot-4-monday:
+    la: {text: Feria II Hebdomadae IV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Fourth Week in Ordinary Time, from: project}
+  ot-4-tuesday:
+    la: {text: Feria III Hebdomadae IV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Fourth Week in Ordinary Time, from: project}
+  ot-4-wednesday:
+    la: {text: Feria IV Hebdomadae IV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Fourth Week in Ordinary Time, from: project}
+  ot-4-thursday:
+    la: {text: Feria V Hebdomadae IV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Fourth Week in Ordinary Time, from: project}
+  ot-4-friday:
+    la: {text: Feria VI Hebdomadae IV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Fourth Week in Ordinary Time, from: project}
+  ot-4-saturday:
+    la: {text: Sabbato Hebdomadae IV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Fourth Week in Ordinary Time, from: project}
+  ot-5-monday:
+    la: {text: Feria II Hebdomadae V per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Fifth Week in Ordinary Time, from: project}
+  ot-5-tuesday:
+    la: {text: Feria III Hebdomadae V per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Fifth Week in Ordinary Time, from: project}
+  ot-5-wednesday:
+    la: {text: Feria IV Hebdomadae V per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Fifth Week in Ordinary Time, from: project}
+  ot-5-thursday:
+    la: {text: Feria V Hebdomadae V per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Fifth Week in Ordinary Time, from: project}
+  ot-5-friday:
+    la: {text: Feria VI Hebdomadae V per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Fifth Week in Ordinary Time, from: project}
+  ot-5-saturday:
+    la: {text: Sabbato Hebdomadae V per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Fifth Week in Ordinary Time, from: project}
+  ot-6-monday:
+    la: {text: Feria II Hebdomadae VI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Sixth Week in Ordinary Time, from: project}
+  ot-6-tuesday:
+    la: {text: Feria III Hebdomadae VI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Sixth Week in Ordinary Time, from: project}
+  ot-6-wednesday:
+    la: {text: Feria IV Hebdomadae VI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Sixth Week in Ordinary Time, from: project}
+  ot-6-thursday:
+    la: {text: Feria V Hebdomadae VI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Sixth Week in Ordinary Time, from: project}
+  ot-6-friday:
+    la: {text: Feria VI Hebdomadae VI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Sixth Week in Ordinary Time, from: project}
+  ot-6-saturday:
+    la: {text: Sabbato Hebdomadae VI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Sixth Week in Ordinary Time, from: project}
+  ot-7-monday:
+    la: {text: Feria II Hebdomadae VII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Seventh Week in Ordinary Time, from: project}
+  ot-7-tuesday:
+    la: {text: Feria III Hebdomadae VII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Seventh Week in Ordinary Time, from: project}
+  ot-7-wednesday:
+    la: {text: Feria IV Hebdomadae VII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Seventh Week in Ordinary Time, from: project}
+  ot-7-thursday:
+    la: {text: Feria V Hebdomadae VII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Seventh Week in Ordinary Time, from: project}
+  ot-7-friday:
+    la: {text: Feria VI Hebdomadae VII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Seventh Week in Ordinary Time, from: project}
+  ot-7-saturday:
+    la: {text: Sabbato Hebdomadae VII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Seventh Week in Ordinary Time, from: project}
+  ot-8-monday:
+    la: {text: Feria II Hebdomadae VIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Eighth Week in Ordinary Time, from: project}
+  ot-8-tuesday:
+    la: {text: Feria III Hebdomadae VIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Eighth Week in Ordinary Time, from: project}
+  ot-8-wednesday:
+    la: {text: Feria IV Hebdomadae VIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Eighth Week in Ordinary Time, from: project}
+  ot-8-thursday:
+    la: {text: Feria V Hebdomadae VIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Eighth Week in Ordinary Time, from: project}
+  ot-8-friday:
+    la: {text: Feria VI Hebdomadae VIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Eighth Week in Ordinary Time, from: project}
+  ot-8-saturday:
+    la: {text: Sabbato Hebdomadae VIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Eighth Week in Ordinary Time, from: project}
+  ot-9-monday:
+    la: {text: Feria II Hebdomadae IX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Ninth Week in Ordinary Time, from: project}
+  ot-9-tuesday:
+    la: {text: Feria III Hebdomadae IX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Ninth Week in Ordinary Time, from: project}
+  ot-9-wednesday:
+    la: {text: Feria IV Hebdomadae IX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Ninth Week in Ordinary Time, from: project}
+  ot-9-thursday:
+    la: {text: Feria V Hebdomadae IX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Ninth Week in Ordinary Time, from: project}
+  ot-9-friday:
+    la: {text: Feria VI Hebdomadae IX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Ninth Week in Ordinary Time, from: project}
+  ot-9-saturday:
+    la: {text: Sabbato Hebdomadae IX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Ninth Week in Ordinary Time, from: project}
+  ot-10-monday:
+    la: {text: Feria II Hebdomadae X per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Tenth Week in Ordinary Time, from: project}
+  ot-10-tuesday:
+    la: {text: Feria III Hebdomadae X per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Tenth Week in Ordinary Time, from: project}
+  ot-10-wednesday:
+    la: {text: Feria IV Hebdomadae X per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Tenth Week in Ordinary Time, from: project}
+  ot-10-thursday:
+    la: {text: Feria V Hebdomadae X per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Tenth Week in Ordinary Time, from: project}
+  ot-10-friday:
+    la: {text: Feria VI Hebdomadae X per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Tenth Week in Ordinary Time, from: project}
+  ot-10-saturday:
+    la: {text: Sabbato Hebdomadae X per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Tenth Week in Ordinary Time, from: project}
+  ot-11-monday:
+    la: {text: Feria II Hebdomadae XI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Eleventh Week in Ordinary Time, from: project}
+  ot-11-tuesday:
+    la: {text: Feria III Hebdomadae XI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Eleventh Week in Ordinary Time, from: project}
+  ot-11-wednesday:
+    la: {text: Feria IV Hebdomadae XI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Eleventh Week in Ordinary Time, from: project}
+  ot-11-thursday:
+    la: {text: Feria V Hebdomadae XI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Eleventh Week in Ordinary Time, from: project}
+  ot-11-friday:
+    la: {text: Feria VI Hebdomadae XI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Eleventh Week in Ordinary Time, from: project}
+  ot-11-saturday:
+    la: {text: Sabbato Hebdomadae XI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Eleventh Week in Ordinary Time, from: project}
+  ot-12-monday:
+    la: {text: Feria II Hebdomadae XII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Twelfth Week in Ordinary Time, from: project}
+  ot-12-tuesday:
+    la: {text: Feria III Hebdomadae XII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Twelfth Week in Ordinary Time, from: project}
+  ot-12-wednesday:
+    la: {text: Feria IV Hebdomadae XII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Twelfth Week in Ordinary Time, from: project}
+  ot-12-thursday:
+    la: {text: Feria V Hebdomadae XII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Twelfth Week in Ordinary Time, from: project}
+  ot-12-friday:
+    la: {text: Feria VI Hebdomadae XII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Twelfth Week in Ordinary Time, from: project}
+  ot-12-saturday:
+    la: {text: Sabbato Hebdomadae XII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Twelfth Week in Ordinary Time, from: project}
+  ot-13-monday:
+    la: {text: Feria II Hebdomadae XIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Thirteenth Week in Ordinary Time, from: project}
+  ot-13-tuesday:
+    la: {text: Feria III Hebdomadae XIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Thirteenth Week in Ordinary Time, from: project}
+  ot-13-wednesday:
+    la: {text: Feria IV Hebdomadae XIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Thirteenth Week in Ordinary Time, from: project}
+  ot-13-thursday:
+    la: {text: Feria V Hebdomadae XIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Thirteenth Week in Ordinary Time, from: project}
+  ot-13-friday:
+    la: {text: Feria VI Hebdomadae XIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Thirteenth Week in Ordinary Time, from: project}
+  ot-13-saturday:
+    la: {text: Sabbato Hebdomadae XIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Thirteenth Week in Ordinary Time, from: project}
+  ot-14-monday:
+    la: {text: Feria II Hebdomadae XIV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Fourteenth Week in Ordinary Time, from: project}
+  ot-14-tuesday:
+    la: {text: Feria III Hebdomadae XIV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Fourteenth Week in Ordinary Time, from: project}
+  ot-14-wednesday:
+    la: {text: Feria IV Hebdomadae XIV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Fourteenth Week in Ordinary Time, from: project}
+  ot-14-thursday:
+    la: {text: Feria V Hebdomadae XIV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Fourteenth Week in Ordinary Time, from: project}
+  ot-14-friday:
+    la: {text: Feria VI Hebdomadae XIV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Fourteenth Week in Ordinary Time, from: project}
+  ot-14-saturday:
+    la: {text: Sabbato Hebdomadae XIV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Fourteenth Week in Ordinary Time, from: project}
+  ot-15-monday:
+    la: {text: Feria II Hebdomadae XV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Fifteenth Week in Ordinary Time, from: project}
+  ot-15-tuesday:
+    la: {text: Feria III Hebdomadae XV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Fifteenth Week in Ordinary Time, from: project}
+  ot-15-wednesday:
+    la: {text: Feria IV Hebdomadae XV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Fifteenth Week in Ordinary Time, from: project}
+  ot-15-thursday:
+    la: {text: Feria V Hebdomadae XV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Fifteenth Week in Ordinary Time, from: project}
+  ot-15-friday:
+    la: {text: Feria VI Hebdomadae XV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Fifteenth Week in Ordinary Time, from: project}
+  ot-15-saturday:
+    la: {text: Sabbato Hebdomadae XV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Fifteenth Week in Ordinary Time, from: project}
+  ot-16-monday:
+    la: {text: Feria II Hebdomadae XVI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Sixteenth Week in Ordinary Time, from: project}
+  ot-16-tuesday:
+    la: {text: Feria III Hebdomadae XVI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Sixteenth Week in Ordinary Time, from: project}
+  ot-16-wednesday:
+    la: {text: Feria IV Hebdomadae XVI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Sixteenth Week in Ordinary Time, from: project}
+  ot-16-thursday:
+    la: {text: Feria V Hebdomadae XVI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Sixteenth Week in Ordinary Time, from: project}
+  ot-16-friday:
+    la: {text: Feria VI Hebdomadae XVI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Sixteenth Week in Ordinary Time, from: project}
+  ot-16-saturday:
+    la: {text: Sabbato Hebdomadae XVI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Sixteenth Week in Ordinary Time, from: project}
+  ot-17-monday:
+    la: {text: Feria II Hebdomadae XVII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Seventeenth Week in Ordinary Time, from: project}
+  ot-17-tuesday:
+    la: {text: Feria III Hebdomadae XVII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Seventeenth Week in Ordinary Time, from: project}
+  ot-17-wednesday:
+    la: {text: Feria IV Hebdomadae XVII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Seventeenth Week in Ordinary Time, from: project}
+  ot-17-thursday:
+    la: {text: Feria V Hebdomadae XVII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Seventeenth Week in Ordinary Time, from: project}
+  ot-17-friday:
+    la: {text: Feria VI Hebdomadae XVII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Seventeenth Week in Ordinary Time, from: project}
+  ot-17-saturday:
+    la: {text: Sabbato Hebdomadae XVII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Seventeenth Week in Ordinary Time, from: project}
+  ot-18-monday:
+    la: {text: Feria II Hebdomadae XVIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Eighteenth Week in Ordinary Time, from: project}
+  ot-18-tuesday:
+    la: {text: Feria III Hebdomadae XVIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Eighteenth Week in Ordinary Time, from: project}
+  ot-18-wednesday:
+    la: {text: Feria IV Hebdomadae XVIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Eighteenth Week in Ordinary Time, from: project}
+  ot-18-thursday:
+    la: {text: Feria V Hebdomadae XVIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Eighteenth Week in Ordinary Time, from: project}
+  ot-18-friday:
+    la: {text: Feria VI Hebdomadae XVIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Eighteenth Week in Ordinary Time, from: project}
+  ot-18-saturday:
+    la: {text: Sabbato Hebdomadae XVIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Eighteenth Week in Ordinary Time, from: project}
+  ot-19-monday:
+    la: {text: Feria II Hebdomadae XIX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Nineteenth Week in Ordinary Time, from: project}
+  ot-19-tuesday:
+    la: {text: Feria III Hebdomadae XIX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Nineteenth Week in Ordinary Time, from: project}
+  ot-19-wednesday:
+    la: {text: Feria IV Hebdomadae XIX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Nineteenth Week in Ordinary Time, from: project}
+  ot-19-thursday:
+    la: {text: Feria V Hebdomadae XIX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Nineteenth Week in Ordinary Time, from: project}
+  ot-19-friday:
+    la: {text: Feria VI Hebdomadae XIX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Nineteenth Week in Ordinary Time, from: project}
+  ot-19-saturday:
+    la: {text: Sabbato Hebdomadae XIX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Nineteenth Week in Ordinary Time, from: project}
+  ot-20-monday:
+    la: {text: Feria II Hebdomadae XX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Twentieth Week in Ordinary Time, from: project}
+  ot-20-tuesday:
+    la: {text: Feria III Hebdomadae XX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Twentieth Week in Ordinary Time, from: project}
+  ot-20-wednesday:
+    la: {text: Feria IV Hebdomadae XX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Twentieth Week in Ordinary Time, from: project}
+  ot-20-thursday:
+    la: {text: Feria V Hebdomadae XX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Twentieth Week in Ordinary Time, from: project}
+  ot-20-friday:
+    la: {text: Feria VI Hebdomadae XX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Twentieth Week in Ordinary Time, from: project}
+  ot-20-saturday:
+    la: {text: Sabbato Hebdomadae XX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Twentieth Week in Ordinary Time, from: project}
+  ot-21-monday:
+    la: {text: Feria II Hebdomadae XXI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Twenty-first Week in Ordinary Time, from: project}
+  ot-21-tuesday:
+    la: {text: Feria III Hebdomadae XXI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Twenty-first Week in Ordinary Time, from: project}
+  ot-21-wednesday:
+    la: {text: Feria IV Hebdomadae XXI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Twenty-first Week in Ordinary Time, from: project}
+  ot-21-thursday:
+    la: {text: Feria V Hebdomadae XXI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Twenty-first Week in Ordinary Time, from: project}
+  ot-21-friday:
+    la: {text: Feria VI Hebdomadae XXI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Twenty-first Week in Ordinary Time, from: project}
+  ot-21-saturday:
+    la: {text: Sabbato Hebdomadae XXI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Twenty-first Week in Ordinary Time, from: project}
+  ot-22-monday:
+    la: {text: Feria II Hebdomadae XXII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Twenty-second Week in Ordinary Time, from: project}
+  ot-22-tuesday:
+    la: {text: Feria III Hebdomadae XXII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Twenty-second Week in Ordinary Time, from: project}
+  ot-22-wednesday:
+    la: {text: Feria IV Hebdomadae XXII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Twenty-second Week in Ordinary Time, from: project}
+  ot-22-thursday:
+    la: {text: Feria V Hebdomadae XXII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Twenty-second Week in Ordinary Time, from: project}
+  ot-22-friday:
+    la: {text: Feria VI Hebdomadae XXII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Twenty-second Week in Ordinary Time, from: project}
+  ot-22-saturday:
+    la: {text: Sabbato Hebdomadae XXII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Twenty-second Week in Ordinary Time, from: project}
+  ot-23-monday:
+    la: {text: Feria II Hebdomadae XXIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Twenty-third Week in Ordinary Time, from: project}
+  ot-23-tuesday:
+    la: {text: Feria III Hebdomadae XXIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Twenty-third Week in Ordinary Time, from: project}
+  ot-23-wednesday:
+    la: {text: Feria IV Hebdomadae XXIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Twenty-third Week in Ordinary Time, from: project}
+  ot-23-thursday:
+    la: {text: Feria V Hebdomadae XXIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Twenty-third Week in Ordinary Time, from: project}
+  ot-23-friday:
+    la: {text: Feria VI Hebdomadae XXIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Twenty-third Week in Ordinary Time, from: project}
+  ot-23-saturday:
+    la: {text: Sabbato Hebdomadae XXIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Twenty-third Week in Ordinary Time, from: project}
+  ot-24-monday:
+    la: {text: Feria II Hebdomadae XXIV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Twenty-fourth Week in Ordinary Time, from: project}
+  ot-24-tuesday:
+    la: {text: Feria III Hebdomadae XXIV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Twenty-fourth Week in Ordinary Time, from: project}
+  ot-24-wednesday:
+    la: {text: Feria IV Hebdomadae XXIV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Twenty-fourth Week in Ordinary Time, from: project}
+  ot-24-thursday:
+    la: {text: Feria V Hebdomadae XXIV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Twenty-fourth Week in Ordinary Time, from: project}
+  ot-24-friday:
+    la: {text: Feria VI Hebdomadae XXIV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Twenty-fourth Week in Ordinary Time, from: project}
+  ot-24-saturday:
+    la: {text: Sabbato Hebdomadae XXIV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Twenty-fourth Week in Ordinary Time, from: project}
+  ot-25-monday:
+    la: {text: Feria II Hebdomadae XXV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Twenty-fifth Week in Ordinary Time, from: project}
+  ot-25-tuesday:
+    la: {text: Feria III Hebdomadae XXV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Twenty-fifth Week in Ordinary Time, from: project}
+  ot-25-wednesday:
+    la: {text: Feria IV Hebdomadae XXV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Twenty-fifth Week in Ordinary Time, from: project}
+  ot-25-thursday:
+    la: {text: Feria V Hebdomadae XXV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Twenty-fifth Week in Ordinary Time, from: project}
+  ot-25-friday:
+    la: {text: Feria VI Hebdomadae XXV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Twenty-fifth Week in Ordinary Time, from: project}
+  ot-25-saturday:
+    la: {text: Sabbato Hebdomadae XXV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Twenty-fifth Week in Ordinary Time, from: project}
+  ot-26-monday:
+    la: {text: Feria II Hebdomadae XXVI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Twenty-sixth Week in Ordinary Time, from: project}
+  ot-26-tuesday:
+    la: {text: Feria III Hebdomadae XXVI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Twenty-sixth Week in Ordinary Time, from: project}
+  ot-26-wednesday:
+    la: {text: Feria IV Hebdomadae XXVI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Twenty-sixth Week in Ordinary Time, from: project}
+  ot-26-thursday:
+    la: {text: Feria V Hebdomadae XXVI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Twenty-sixth Week in Ordinary Time, from: project}
+  ot-26-friday:
+    la: {text: Feria VI Hebdomadae XXVI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Twenty-sixth Week in Ordinary Time, from: project}
+  ot-26-saturday:
+    la: {text: Sabbato Hebdomadae XXVI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Twenty-sixth Week in Ordinary Time, from: project}
+  ot-27-monday:
+    la: {text: Feria II Hebdomadae XXVII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Twenty-seventh Week in Ordinary Time, from: project}
+  ot-27-tuesday:
+    la: {text: Feria III Hebdomadae XXVII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Twenty-seventh Week in Ordinary Time, from: project}
+  ot-27-wednesday:
+    la: {text: Feria IV Hebdomadae XXVII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Twenty-seventh Week in Ordinary Time, from: project}
+  ot-27-thursday:
+    la: {text: Feria V Hebdomadae XXVII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Twenty-seventh Week in Ordinary Time, from: project}
+  ot-27-friday:
+    la: {text: Feria VI Hebdomadae XXVII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Twenty-seventh Week in Ordinary Time, from: project}
+  ot-27-saturday:
+    la: {text: Sabbato Hebdomadae XXVII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Twenty-seventh Week in Ordinary Time, from: project}
+  ot-28-monday:
+    la: {text: Feria II Hebdomadae XXVIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Twenty-eighth Week in Ordinary Time, from: project}
+  ot-28-tuesday:
+    la: {text: Feria III Hebdomadae XXVIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Twenty-eighth Week in Ordinary Time, from: project}
+  ot-28-wednesday:
+    la: {text: Feria IV Hebdomadae XXVIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Twenty-eighth Week in Ordinary Time, from: project}
+  ot-28-thursday:
+    la: {text: Feria V Hebdomadae XXVIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Twenty-eighth Week in Ordinary Time, from: project}
+  ot-28-friday:
+    la: {text: Feria VI Hebdomadae XXVIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Twenty-eighth Week in Ordinary Time, from: project}
+  ot-28-saturday:
+    la: {text: Sabbato Hebdomadae XXVIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Twenty-eighth Week in Ordinary Time, from: project}
+  ot-29-monday:
+    la: {text: Feria II Hebdomadae XXIX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Twenty-ninth Week in Ordinary Time, from: project}
+  ot-29-tuesday:
+    la: {text: Feria III Hebdomadae XXIX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Twenty-ninth Week in Ordinary Time, from: project}
+  ot-29-wednesday:
+    la: {text: Feria IV Hebdomadae XXIX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Twenty-ninth Week in Ordinary Time, from: project}
+  ot-29-thursday:
+    la: {text: Feria V Hebdomadae XXIX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Twenty-ninth Week in Ordinary Time, from: project}
+  ot-29-friday:
+    la: {text: Feria VI Hebdomadae XXIX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Twenty-ninth Week in Ordinary Time, from: project}
+  ot-29-saturday:
+    la: {text: Sabbato Hebdomadae XXIX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Twenty-ninth Week in Ordinary Time, from: project}
+  ot-30-monday:
+    la: {text: Feria II Hebdomadae XXX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Thirtieth Week in Ordinary Time, from: project}
+  ot-30-tuesday:
+    la: {text: Feria III Hebdomadae XXX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Thirtieth Week in Ordinary Time, from: project}
+  ot-30-wednesday:
+    la: {text: Feria IV Hebdomadae XXX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Thirtieth Week in Ordinary Time, from: project}
+  ot-30-thursday:
+    la: {text: Feria V Hebdomadae XXX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Thirtieth Week in Ordinary Time, from: project}
+  ot-30-friday:
+    la: {text: Feria VI Hebdomadae XXX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Thirtieth Week in Ordinary Time, from: project}
+  ot-30-saturday:
+    la: {text: Sabbato Hebdomadae XXX per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Thirtieth Week in Ordinary Time, from: project}
+  ot-31-monday:
+    la: {text: Feria II Hebdomadae XXXI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Thirty-first Week in Ordinary Time, from: project}
+  ot-31-tuesday:
+    la: {text: Feria III Hebdomadae XXXI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Thirty-first Week in Ordinary Time, from: project}
+  ot-31-wednesday:
+    la: {text: Feria IV Hebdomadae XXXI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Thirty-first Week in Ordinary Time, from: project}
+  ot-31-thursday:
+    la: {text: Feria V Hebdomadae XXXI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Thirty-first Week in Ordinary Time, from: project}
+  ot-31-friday:
+    la: {text: Feria VI Hebdomadae XXXI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Thirty-first Week in Ordinary Time, from: project}
+  ot-31-saturday:
+    la: {text: Sabbato Hebdomadae XXXI per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Thirty-first Week in Ordinary Time, from: project}
+  ot-32-monday:
+    la: {text: Feria II Hebdomadae XXXII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Thirty-second Week in Ordinary Time, from: project}
+  ot-32-tuesday:
+    la: {text: Feria III Hebdomadae XXXII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Thirty-second Week in Ordinary Time, from: project}
+  ot-32-wednesday:
+    la: {text: Feria IV Hebdomadae XXXII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Thirty-second Week in Ordinary Time, from: project}
+  ot-32-thursday:
+    la: {text: Feria V Hebdomadae XXXII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Thirty-second Week in Ordinary Time, from: project}
+  ot-32-friday:
+    la: {text: Feria VI Hebdomadae XXXII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Thirty-second Week in Ordinary Time, from: project}
+  ot-32-saturday:
+    la: {text: Sabbato Hebdomadae XXXII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Thirty-second Week in Ordinary Time, from: project}
+  ot-33-monday:
+    la: {text: Feria II Hebdomadae XXXIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Thirty-third Week in Ordinary Time, from: project}
+  ot-33-tuesday:
+    la: {text: Feria III Hebdomadae XXXIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Thirty-third Week in Ordinary Time, from: project}
+  ot-33-wednesday:
+    la: {text: Feria IV Hebdomadae XXXIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Thirty-third Week in Ordinary Time, from: project}
+  ot-33-thursday:
+    la: {text: Feria V Hebdomadae XXXIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Thirty-third Week in Ordinary Time, from: project}
+  ot-33-friday:
+    la: {text: Feria VI Hebdomadae XXXIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Thirty-third Week in Ordinary Time, from: project}
+  ot-33-saturday:
+    la: {text: Sabbato Hebdomadae XXXIII per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Thirty-third Week in Ordinary Time, from: project}
+  ot-34-monday:
+    la: {text: Feria II Hebdomadae XXXIV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Monday of the Thirty-fourth Week in Ordinary Time, from: project}
+  ot-34-tuesday:
+    la: {text: Feria III Hebdomadae XXXIV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Tuesday of the Thirty-fourth Week in Ordinary Time, from: project}
+  ot-34-wednesday:
+    la: {text: Feria IV Hebdomadae XXXIV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Wednesday of the Thirty-fourth Week in Ordinary Time, from: project}
+  ot-34-thursday:
+    la: {text: Feria V Hebdomadae XXXIV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Thursday of the Thirty-fourth Week in Ordinary Time, from: project}
+  ot-34-friday:
+    la: {text: Feria VI Hebdomadae XXXIV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Friday of the Thirty-fourth Week in Ordinary Time, from: project}
+  ot-34-saturday:
+    la: {text: Sabbato Hebdomadae XXXIV per annum, from: calendarium-1969, at: 168 (its pattern)}
+    en: {text: Saturday of the Thirty-fourth Week in Ordinary Time, from: project}
+  christ-the-king:
+    la: {text: Domini nostri Iesu Christi universorum Regis, from: missal, at: glj.htm#kr}
+    en: {text: "Our Lord Jesus Christ, King of the Universe", from: project}
+  ot-1:
+    la: {text: Hebdomada I per annum, from: missal, at: gli.htm#jf}
+    en: {text: Week I in Ordinary Time, from: project}
+  ot-34:
+    la: {text: Hebdomada XXXIV per annum, from: missal, at: glj.htm#kg}
+    en: {text: Week XXXIV in Ordinary Time, from: project}
+  votive-most-holy-trinity:
+    la: {text: "De sanctissima Trinitate", from: missal, at: gl1.htm#a3t}
+    en: {text: "Votive Mass of the Most Holy Trinity", from: project}
+  votive-holy-spirit:
+    la: {text: "De Spiritu Sancto", from: missal, at: gl1.htm#a33}
+    en: {text: "Votive Mass of the Holy Spirit", from: project}
+  votive-holy-angels:
+    la: {text: "De sanctis Angelis", from: missal, at: gl1.htm#a35}
+    en: {text: "Votive Mass of the Holy Angels", from: project}
+  votive-saint-joseph:
+    la: {text: "De Sancto Ioseph", from: missal, at: gl1.htm#a4b}
+    en: {text: "Votive Mass of Saint Joseph", from: project}
+  votive-all-apostles:
+    la: {text: "De omnibus sanctis Apostolis", from: missal, at: gl1.htm#a4c}
+    en: {text: "Votive Mass of All the Holy Apostles", from: project}
+  votive-saints-peter-paul:
+    la: {text: "De Sanctis Petro et Paulo, Apostolis", from: missal, at: latin_missal2002.pdf#page=745}
+    en: {text: "Votive Mass of Saints Peter and Paul, Apostles", from: project}
+  votive-saint-peter:
+    la: {text: "De Sancto Petro, Apostolo", from: missal, at: latin_missal2002.pdf#page=746}
+    en: {text: "Votive Mass of Saint Peter the Apostle", from: project}
+  votive-saint-paul:
+    la: {text: "De Sancto Paulo, Apostolo", from: missal, at: latin_missal2002.pdf#page=747}
+    en: {text: "Votive Mass of Saint Paul the Apostle", from: project}
+  votive-all-saints:
+    la: {text: "De omnibus Sanctis", from: missal, at: latin_missal2002.pdf#page=749}
+    en: {text: "Votive Mass of All Saints", from: project}
+gaps:
+  - language: la
+    reason: "the Missal prints one formulary for these days by weekday, not a heading a day"
+    keys:
+      - christmas-january-2
+      - christmas-january-3
+      - christmas-january-4
+      - christmas-january-5
+      - christmas-january-6-transferred-epiphany
+      - christmas-january-7
+      - christmas-january-7-transferred-epiphany
+      - christmas-january-8
+      - christmas-january-9
+      - christmas-january-10
+      - christmas-january-11
+      - christmas-january-12

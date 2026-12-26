@@ -25,14 +25,20 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from _browser_data import ProductError, assert_working_output, committed_data_root, working_data_root  # noqa: E402
 
 import _calendars  # noqa: E402
+import _calendar_titles  # noqa: E402
+import _everyday_names  # noqa: E402
+import _said_words  # noqa: E402
 import _gzip_packs  # noqa: E402
 from _session_derivations import session_derived  # noqa: E402
+import _memorial_readings  # noqa: E402
 import _missal_coverage  # noqa: E402
 import _oration_execution  # noqa: E402
 import _name_execution  # noqa: E402
 import _oration_endings  # noqa: E402
 import _source_local_actor_sequences  # noqa: E402
 import _proper_qualified_latin  # noqa: E402
+import _psalm_responses  # noqa: E402
+import _reading_hints  # noqa: E402
 import _qualified_public_domain  # noqa: E402
 from _psalms import (  # noqa: E402
     PSALMS,
@@ -43,7 +49,7 @@ from _psalms import (  # noqa: E402
     convert_range_whole,
     convert_reference,
 )
-from _loci import Divergences, RESOLVED_IN, edition_departures, range_to_loci  # noqa: E402
+from _loci import Divergences, RESOLVED_IN, edition_departures, edition_readers, range_to_loci  # noqa: E402
 from _lasance_publication import (  # noqa: E402
     LASANCE_1945_RIGHTS_ARTIFACT,
     LASANCE_1945_PAGE_ARTIFACT,
@@ -740,7 +746,7 @@ def rights_safe_copy(value):
     if not isinstance(value, dict):
         return value
     copied = {key: rights_safe_copy(item) for key, item in value.items()
-              if key != "_target_witness_context"}
+              if key not in ("_target_witness_context", "_same_words_as_sha256")}
     if isinstance(value.get("translations"), list):
         copied["translations"] = publishable_translations(value)
         unavailable = unavailable_translation_states(value)
@@ -1035,7 +1041,7 @@ def public_ordinary_frame(value: object) -> dict:
 
     if not isinstance(value, dict):
         raise ValueError("ordinary_frame must be an exact mapping")
-    unknown = sorted(str(key) for key in value if key not in {"applicability", "basis"})
+    unknown = sorted(str(key) for key in value if key not in {"applicability", "basis", "public_note"})
     if unknown:
         raise ValueError(
             "ordinary_frame carries unknown field(s) " + ", ".join(unknown)
@@ -1054,9 +1060,14 @@ def public_ordinary_frame(value: object) -> dict:
         )
     if "basis" in value and (not isinstance(basis, str) or not basis.strip()):
         raise ValueError("ordinary_frame.basis must be a nonempty string")
+    note = value.get("public_note")
+    if "public_note" in value and (not isinstance(note, str) or not note.strip()):
+        raise ValueError("ordinary_frame.public_note must be a nonempty string")
     projected = {"applicability": applicability}
     if "basis" in value:
         projected["basis"] = basis
+    if "public_note" in value:
+        projected["public_note"] = note
     return projected
 
 
@@ -1137,6 +1148,8 @@ def public_common_sets(value: dict) -> dict:
                     for option_id, members in (group.get("options") or {}).items()
                     if isinstance(option_id, str) and isinstance(members, list)
                 },
+                **({_calendars.PLACE_WORDS: {key: group[_calendars.PLACE_WORDS][key] for key in ("shown", "without")}}
+                   if _calendars.PLACE_WORDS in group else {}),
             }
             continue
         projected[group_id] = {
@@ -1219,6 +1232,37 @@ def public_witness_caution(value: object) -> str | None:
     return caution
 
 
+# A chant's entry note is record keeping around at most one remark a reader can
+# use: how the printed English differs from the words shown.
+_CHANT_ENTRY_NOTE = re.compile(
+    r"The facing Latin is the chant of the 1962 Missal; accents, spelling, pointing and "
+    r"printed citations are not counted as differences\."
+    r"(?: One reading serves the \d+ appointments whose 1962 Latin is the same text\.)?"
+    r"(?P<wording>.*?)\s*Retained Latin UTF-8 SHA-256 [0-9a-f]{64}\.?",
+    re.DOTALL,
+)
+
+
+def public_wording_note(value: object) -> str | None:
+    """The remark about the wording in one chant entry's note, or None."""
+
+    note = _CHANT_ENTRY_NOTE.fullmatch(public_witness_caution(value) or "")
+    return note["wording"].strip() or None if note else None
+
+
+def public_source_notes(witness: dict) -> dict:
+    """A source row's short name and note for readers.
+
+    `caution` stays the full record. These two are what a page may print.
+    """
+
+    return {
+        field: text
+        for field in ("public_label", "public_note")
+        if (text := public_witness_caution(witness.get(field)))
+    }
+
+
 def translation_manifest(masses: list[dict], witnesses: dict) -> list[dict]:
     """The witnesses a page may offer for this calendar's orations, in order.
 
@@ -1290,6 +1334,7 @@ def translation_manifest(masses: list[dict], witnesses: dict) -> list[dict]:
                 # pre-1955 hand missal is not an approved liturgical
                 # translation, and the caution travels with the offer.
                 "caution": caution,
+                **public_source_notes(witness),
                 # The notice a rightsholder's grant is conditioned on. It rides
                 # on the witness row, beside the label and the caution, so it
                 # cannot be separated from the words it covers by any renderer
@@ -1673,6 +1718,26 @@ def spans_in(entry: dict, source: str, target: str) -> list[dict]:
     return loci_of(pieces_in(entry, source, target))
 
 
+# The Missal sings from one book the Catholic canon leaves out. The two Protestant
+# Bibles that print the Apocrypha carry it, under the English name and in the same
+# chapters and verses; every other Bible here says why it has nothing to show.
+OUTSIDE_THE_CANON = {
+    "4 Esdras": ("2Esdras", ("king-james-version", "revised-version-1895"),
+                 "This Bible does not contain 4 Esdras. The Missal takes these words from that book, "
+                 "which is not part of the Catholic canon of Scripture."),
+}
+
+
+def outside_the_canon(entry: dict, book: str) -> dict:
+    token, holders, reason = OUTSIDE_THE_CANON[book]
+    loci = loci_of(entry.get("ranges") or [])
+    return {
+        "token": token,
+        "edition_loci": {edition: loci for edition in holders},
+        "refused": {reader.id: reason for reader in edition_readers() if reader.id not in holders},
+    }
+
+
 def citation_structure(
     entry: dict, source: str, tokens: dict[str, str], divergences: dict | None = None,
     owner_source: str | None = None,
@@ -1692,6 +1757,9 @@ def citation_structure(
     carries the reason in `unresolved` and no loci, because a page that renders
     nothing is better than one that renders the wrong psalm.
 
+    `recension` gives, by addressing, the note a reader is owed where a Bible's
+    book renders another ancient text than the one cited (Tobit in the Vulgate).
+
     A psalm citation also carries the `numbering` it is written in -- its
     cycle's, else its proper's, else the calendar's -- because a psalm number
     names nothing until its system is said, and one calendar cites in both.
@@ -1709,6 +1777,8 @@ def citation_structure(
         structure["reading_role"] = role
     if book == PSALMS:
         structure["numbering"] = source
+    if book in OUTSIDE_THE_CANON:
+        return {**structure, **outside_the_canon(entry, book)}
     if structure["token"] is None:
         structure["unresolved"] = f"no book named {book!r} in this library"
         return structure
@@ -1722,14 +1792,19 @@ def citation_structure(
             for group in ("vulgate", "hebrew_unnumbered") for edition in mapped[group]["editions"]}
         return structure
     try:
-        converted = {target: pieces_in(entry, source, target) for target in SYSTEMS}
+        counted = divergences[RESOLVED_IN].counted(entry) if divergences is not None else entry
+        converted = {target: pieces_in(counted, source, target) for target in SYSTEMS}
     except NumberingError as error:
         structure["unresolved"] = str(error)
         return structure
     # The calendar's citation divergences are owned by index-bible. Reuse
     # its decisions before the edition's own departures are applied below.
     problems = {}
+    notes = {}
     if divergences is not None:
+        notes = {key: divergences[target].recensions[book][target]
+                 for key, (target, _) in ADDRESSINGS.items()
+                 if target in divergences[target].recensions.get(book, {})}
         for target, pieces in converted.items():
             converted[target], problem = divergences[target].apply(entry, pieces)
             if problem:
@@ -1745,7 +1820,35 @@ def citation_structure(
         structure["edition_loci"] = departures
     if refused:
         structure["refused"] = refused
+    if notes := {key: note for key, note in notes.items() if key in structure["loci"]}:
+        structure["recension"] = notes
     return structure
+
+
+def response_structure(row: dict, source: str, tokens: dict[str, str], divergences: dict | None) -> dict:
+    """The verse a psalm's response is taken from, resolved like any citation.
+
+    `adapted` says the Lectionary marks its wording as only based on the verse.
+    A row that names its verse for each numbering is read there directly.
+    """
+    entry = row["entry"]
+    if row["targets"]:
+        built = {"ref": entry["ref"], "book": entry["book"], "token": tokens.get(entry["book"]),
+                 "unresolved": None}
+        loci = {key: loci_of(row["targets"][target]["ranges"]) for key, (target, _) in ADDRESSINGS.items()}
+        departures, refused = edition_departures(built["token"], loci, {})
+        built["loci"] = loci
+        built.update({name: value for name, value in (("edition_loci", departures), ("refused", refused)) if value})
+        notes = {key: divergences[target].recensions[entry["book"]][target]
+                 for key, (target, _) in ADDRESSINGS.items()
+                 if divergences and target in divergences[target].recensions.get(entry["book"], {})}
+        if notes:
+            built["recension"] = notes
+    else:
+        counted = {**entry, "ranges": row["counted"]["ranges"]} if row["counted"] else entry
+        built = citation_structure(counted, source, tokens, divergences)
+    built["adapted"] = row["adapted"]
+    return built
 
 
 TRANSLATIONS_DIR = "inventories"
@@ -1913,12 +2016,11 @@ def study_translation_source_context(calendar: str, root: Path, *,
     return document, records, sources
 
 
-def checked_latin_body(entry: dict, document: dict, records: dict, path: Path) -> dict:
-    """Match an exact form, occurrence and cycle against publishable Latin."""
-    expected_sha = entry["source_latin_sha256"]
-    owner_masses = _calendars.mass_index(document)
-    identity = translation_record_identity(entry, document, owner_masses=owner_masses)
-    mass_key, form_id, name, cycle, occurrence = identity
+def latin_owner_at(
+    identity: tuple[str, str, str, str, int], owner_masses: dict, path: Path
+) -> tuple[str, str, dict]:
+    """The Mass, form label and Proper that own the Latin at one exact place."""
+    mass_key, form_id, name, _, occurrence = identity
     mass = owner_masses.get(mass_key)
     if mass is None:
         raise ValueError(f"{path}: study translation names no Latin source mass {mass_key!r}")
@@ -1935,6 +2037,35 @@ def checked_latin_body(entry: dict, document: dict, records: dict, path: Path) -
     if not 1 <= occurrence <= len(owners):
         raise ValueError(f"{path}: study translation has no exact Latin source occurrence {identity!r}")
     proper = owners[occurrence - 1]
+    return mass_key, form, proper
+
+
+def inherited_study_is_for_other_latin(
+    entry: dict, identity: tuple[str, str, str, str, int], document: dict, path: Path
+) -> bool:
+    """Whether an ancestor's bound study English never reached this calendar.
+
+    It is bound to the ancestor's Latin. Where this calendar's own book prints
+    other words or another ending there, `study_translation_matches_body`
+    already withholds it, so an entry of this calendar's own is no duplicate.
+    """
+    if not STUDY_TRANSLATION_SOURCE_FIELDS & set(entry):
+        return False
+    _, _, proper = latin_owner_at(identity, _calendars.mass_index(document), path)
+    cycle = identity[3]
+    bodies = ([proper] if cycle == CYCLE_ALL else
+              [one for _, key, one in cycle_owners(proper) if key == cycle])
+    return (len(bodies) == 1 and isinstance(bodies[0].get("text"), str)
+            and not study_translation_matches_body(entry, bodies[0]))
+
+
+def checked_latin_body(entry: dict, document: dict, records: dict, path: Path) -> dict:
+    """Match an exact form, occurrence and cycle against publishable Latin."""
+    expected_sha = entry["source_latin_sha256"]
+    owner_masses = _calendars.mass_index(document)
+    identity = translation_record_identity(entry, document, owner_masses=owner_masses)
+    mass_key, form, proper = latin_owner_at(identity, owner_masses, path)
+    _, form_id, name, cycle, occurrence = identity
     carried = sanitize_source_proper(
         document, (mass_key, form, name), (*identity[:3], occurrence),
         proper, records, SURFACES, owner_masses=owner_masses,
@@ -2111,6 +2242,9 @@ INHERITED_INAPPLICABLE_REASONS = {
     "recension-absent": "absent",
     "recension-replaced": "replaced",
 }
+# A rite the child prints before the Mass: the service that `precedes` the Mass
+# names the parts it takes out of it.
+INHERITED_TAKEN = "recension-taken-before"
 
 
 def translation_record_identity(
@@ -2707,10 +2841,10 @@ def inherited_inapplicable_identity(
             f"{path}: inherited_inapplicable record must be one of "
             f"{sorted(INHERITED_INAPPLICABLE_RECORDS)!r}"
         )
-    if row.get("reason") not in INHERITED_INAPPLICABLE_REASONS:
+    if row.get("reason") not in {*INHERITED_INAPPLICABLE_REASONS, INHERITED_TAKEN}:
         raise ValueError(
             f"{path}: inherited_inapplicable reason must be one of "
-            f"{sorted(INHERITED_INAPPLICABLE_REASONS)!r}"
+            f"{sorted({*INHERITED_INAPPLICABLE_REASONS, INHERITED_TAKEN})!r}"
         )
     if row.get("basis") != "calendar-departure":
         raise ValueError(
@@ -3132,7 +3266,7 @@ def translation_overlay(
         path = inventory_root(root) / f"{owner}-proper-translations-v1.toml"
         document = _calendars.read_toml(path)
         owner_document = _calendars.load_document(root, owner, effective=False)
-        study_context = None
+        study_context = owner_latin = None
         if owner not in owner_scripture_targets:
             owner_scripture_targets[owner] = calendar_scripture_targets(root, owner)
 
@@ -3198,6 +3332,17 @@ def translation_overlay(
         effective_identities = (
             effective_translation_identities(owner, root) if exclusions else set()
         )
+        # A place the child still appoints may lose the parent's words only to
+        # the child's own answer: its own entry, or its own stated gap.
+        answered: set[tuple[str, str, str, str, int]] = set()
+        if exclusions:
+            for row in ledger_rows(document, "entries", path):
+                if isinstance(row, dict) and (mass_keys is None or row.get("mass") in mass_keys):
+                    answered.add(translation_record_identity(
+                        row, owner_document, owner_masses=raw_owner_mass_index))
+            for row in ledger_rows(document, "untranslated", path):
+                if isinstance(row, dict) and (mass_keys is None or row.get("mass") in mass_keys):
+                    answered.add(untranslated_record_identity(dict(row), path))
         seen_exclusions: set[tuple[str, tuple[str, str, str, str, int]]] = set()
         for row in exclusions:
             record, identity = inherited_inapplicable_identity(row, path)
@@ -3210,8 +3355,18 @@ def translation_overlay(
                 )
             seen_exclusions.add(target)
             departure = raw_owner_mass_index.get(identity[0])
-            expected_departure = INHERITED_INAPPLICABLE_REASONS[str(row["reason"])]
-            if (
+            expected_departure = INHERITED_INAPPLICABLE_REASONS.get(str(row["reason"]))
+            if expected_departure is None:
+                if not any(
+                    relation.get("mass") == identity[0] and identity[2] in (relation.get("takes") or ())
+                    for service in raw_owner_mass_index.values()
+                    for relation in [service.get("precedes") or {}]
+                ):
+                    raise ValueError(
+                        f"{path}: inherited_inapplicable target {identity!r} is not "
+                        "taken by a service that precedes its Mass"
+                    )
+            elif (
                 not isinstance(departure, dict)
                 or departure.get("departure") != expected_departure
             ):
@@ -3220,10 +3375,11 @@ def translation_overlay(
                     f"owned by a calendar departure {expected_departure!r} as "
                     f"required by reason {row['reason']!r}"
                 )
-            if identity in effective_identities:
+            if identity in effective_identities and identity not in answered:
                 raise ValueError(
                     f"{path}: inherited_inapplicable target {identity!r} remains "
-                    "appointed by the effective child calendar"
+                    "appointed by the effective child calendar, which gives no "
+                    "entry or stated gap of its own for it"
                 )
             if record == "entry":
                 inherited = entry_owners.get(identity)
@@ -3275,7 +3431,11 @@ def translation_overlay(
                 if problems:
                     raise ValueError(f"{path}: " + "; ".join(problems))
             if identity in entry_owners:
-                raise ValueError(f"{path}: duplicate translation entry target {identity!r}")
+                if owner_latin is None and entry_owners[identity] != owner:
+                    owner_latin = load_calendar(root, owner)
+                if entry_owners[identity] == owner or not inherited_study_is_for_other_latin(
+                        overlay[identity], identity, owner_latin, path):
+                    raise ValueError(f"{path}: duplicate translation entry target {identity!r}")
             languages = {
                 str(row.get("lang") or "")
                 for row in entry.get("translations") or []
@@ -3457,6 +3617,32 @@ def source_slot_identity(
             f"{owner_name!r}; occurrence must be source-derived"
         )
     return owner_key, form_id, owner_name, occurrence
+
+
+def said_words_stater(root: Path, calendar: str, titles: dict, owner_masses: dict, publish):
+    """Mark, beside each published Proper, what its Mass and its day settle in it.
+
+    `publish(mass, form, proper, taken_from)` gives a source Proper as this surface
+    publishes it, with its translations. `scripts/_said_words.py` has the rules.
+    """
+    names = _said_words.read_names(root, titles)
+
+    def state(mass: dict, rows: list, form: str, taken_from: dict | None, carried: dict) -> dict:
+        name = str(carried.get("name") or "")
+        family = _calendars.proper_family(name)
+        place = _said_words.place_words_of(owner_masses, mass, taken_from)
+        without = None
+        if place:
+            common = owner_masses[taken_from["mass"]]
+            other = next(one for one in common["propers"] if one["name"] == place["other"])
+            without = publish(common, "", other, None)
+        return _said_words.state(
+            carried, calendar=calendar, saint=_said_words.saint_of(names, titles, mass["key"], name),
+            borrowed=bool(taken_from), place=place, without=without,
+            alone=1 == sum(_calendars.proper_family(str(row.get("name") or "")) == family
+                           for one, row, _ in rows if one == form))
+
+    return state
 
 
 def apply_appointed_latin_ending(proper: dict, reference: dict | None) -> dict:
@@ -3678,13 +3864,19 @@ def body_absence_kinds(
 
 
 def study_translation_matches_body(entry: dict, proper: dict) -> bool:
-    """A descendant may not inherit bound English over a different Latin body."""
+    """A descendant may not inherit bound English over a different Latin body.
+
+    A book that prints the same words in its own spelling is not a different
+    body; the loader of its attested texts says so for each one.
+    """
 
     if not STUDY_TRANSLATION_SOURCE_FIELDS & set(entry):
         return True
-    text = proper.get("text")
-    return (isinstance(text, str) and hashlib.sha256(text.encode("utf-8")).hexdigest()
-            == entry.get("source_latin_sha256"))
+    text, expected = proper.get("text"), entry.get("source_latin_sha256")
+    if not isinstance(text, str) or not expected:
+        return False
+    return (hashlib.sha256(text.encode("utf-8")).hexdigest() == expected
+            or proper.get("_same_words_as_sha256") == expected)
 
 
 def translation_answers(entry: dict, proper: dict, language: str) -> bool:
@@ -3838,6 +4030,10 @@ def carry_translations(
                     cautions.append(text)
             if cautions:
                 item["caution"] = "\n\n".join(cautions)
+            item.update(public_source_notes(witness))
+            wording = item.get("lang") != "es" and public_wording_note(recorded.get("witness_note"))
+            if wording:
+                item["wording_note"] = wording
             carried_translations.append(item)
         carried_owner["translations"] = carried_translations
         return carried_owner
@@ -4141,6 +4337,28 @@ def memorial_prayer_sources(root: Path, calendar: str, document: dict) -> dict:
     return result
 
 
+def memorial_readings(root: Path, calendar: str, document: dict) -> dict:
+    """Say which readings each memorial keeps when the weekday's are read."""
+    path = inventory_root(root) / f"{calendar}-memorial-readings-v1.toml"
+    if not path.is_file():
+        return {}
+    records, problems = _source_library_records(root)
+    if problems:
+        raise ValueError("; ".join(problems))
+    return _memorial_readings.load(path, document, records)
+
+
+def psalm_responses(root: Path, calendar: str, document: dict) -> dict:
+    """The verse behind each responsorial psalm's response, by appointment."""
+    path = inventory_root(root) / f"{calendar}-psalm-responses-v1.toml"
+    if not path.is_file():
+        return {}
+    records, problems = _source_library_records(root)
+    if problems:
+        raise ValueError("; ".join(problems))
+    return _psalm_responses.load(path, document, _citations_tool(), records)
+
+
 def january_prayer_sources(root: Path, calendar: str, document: dict) -> dict:
     """Verify the weekday Missal appointments independently of their dated Lectionary carriers."""
     path = inventory_root(root) / f"{calendar}-january-weekday-prayers-v1.toml"
@@ -4292,6 +4510,7 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
     """
     document = load_calendar(root, calendar)
     owner_masses = _calendars.mass_index(document)
+    unsaid_alleluias = _calendars.unsaid_alleluia_rules(document)
     selected = None
     source_keys = None
     if mass_keys is not None:
@@ -4328,6 +4547,14 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
     memorial_sources = session_derived(
         ("memorial-prayer-sources", str(root), calendar),
         lambda: memorial_prayer_sources(root, calendar, document),
+    )
+    memorial_lessons = session_derived(
+        ("memorial-readings", str(root), calendar),
+        lambda: memorial_readings(root, calendar, document),
+    )
+    responses = session_derived(
+        ("psalm-responses", str(root), calendar),
+        lambda: psalm_responses(root, calendar, document),
     )
     january_sources = session_derived(
         ("january-prayer-sources", str(root), calendar),
@@ -4374,6 +4601,21 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
         build_divergences,
     )
     listings = list_presentation(document)
+    titles = _calendar_titles.titles_of(root, calendar)
+
+    def publish(mass: dict, form: str, proper: dict, taken_from: dict | None) -> dict:
+        key = overlay_key(mass, form, proper, taken_from)
+        identity = source_slot_identity(document, mass, form, proper, taken_from, owner_masses=owner_masses)
+        carried = carry_translations(calendar, key, proper, overlay, stale, identity, witnesses)
+        carried = sanitize_source_proper(
+            document, key, identity, carried, latin_records, STRUCTURE_SURFACES, owner_masses=owner_masses)
+        return apply_appointed_latin_ending(carried, taken_from)
+
+    state_said_words = said_words_stater(root, calendar, titles, owner_masses, publish)
+    hints = _reading_hints.read_reading_hints(root)
+    section_notes = {mass["key"]: _calendars.reader_notes(body)
+                     for body in (document.get("sections") or {}).values() if isinstance(body, dict)
+                     for mass in body.get("masses") or [] if isinstance(mass, dict)}
     masses = []
     for kind, mass in (selected if selected is not None else masses_of(document)):
         propers = []
@@ -4388,9 +4630,9 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
             else ""
         )
         latin_inherited = bool(text_from) and text_from != calendar
-        for proper_index, (form, proper, taken_from) in enumerate(
-            appointed_propers(document, mass, owner_masses=owner_masses), 1
-        ):
+        part_titles = _calendars.part_titles(mass)
+        rows = appointed_propers(document, mass, owner_masses=owner_masses)
+        for proper_index, (form, proper, taken_from) in enumerate(rows, 1):
             # A borrowed proper is looked up under the mass that prints it; the
             # rule and its reason live on `overlay_key`. Twelve such rows sat in
             # the 1962 sidecar for the four resumed Sundays after the Epiphany,
@@ -4405,14 +4647,10 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
                 identity[3],
             )
             current_form_id = form_id_for_label(mass, form)
-            carried = carry_translations(
-                calendar, key, proper, overlay, stale, identity, witnesses
-            )
-            carried = sanitize_source_proper(
-                document, key, identity, carried, latin_records,
-                STRUCTURE_SURFACES, owner_masses=owner_masses,
-            )
-            carried = apply_appointed_latin_ending(carried, taken_from)
+            carried = publish(mass, form, proper, taken_from)
+            carried = _calendars.state_unsaid_alleluia(
+                carried, unsaid_alleluias, mass, current_form_id, identity)
+            carried = state_said_words(mass, rows, form, taken_from, carried)
 
             # Each citation is read under its own numbering, by the one rule
             # `numbered_proper_entries` states: a cycle's, else its proper's,
@@ -4421,13 +4659,19 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
             # file to the wrong psalm, or to none, while `show` read it right.
             inherited = carried.get("psalm_numbering") or source
 
-            def cited(owner: dict) -> list[dict]:
+            def cited(owner: dict, cycle: str = "") -> list[dict]:
                 numbering = owner.get("psalm_numbering") or inherited
-                return [
-                    citation_structure(entry, numbering, tokens, divergences, owner.get("source") or carried.get("source"))
-                    for entry in (owner.get("verses") or [])
-                    if isinstance(entry, dict) and entry.get("ref")
-                ]
+                rows = []
+                for entry in owner.get("verses") or []:
+                    if not isinstance(entry, dict) or not entry.get("ref"):
+                        continue
+                    row = citation_structure(
+                        entry, numbering, tokens, divergences, owner.get("source") or carried.get("source"))
+                    # The responses are all written in the calendar's numbering.
+                    if response := responses.get((identity[0], cycle, str(entry["ref"]))):
+                        row["response"] = response_structure(response, source, tokens, divergences)
+                    rows.append(row)
+                return rows
 
             # A cycle-varying proper reads differently in years A, B and C, so
             # each year's citations are kept apart rather than merged into one
@@ -4441,7 +4685,7 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
                 for name, cycle, owner in cycle_owners(carried):
                     if name != wanted:
                         continue
-                    rows = cited(owner)
+                    rows = cited(owner, cycle)
                     cycle_absences = [
                         record
                         for record in absence_records
@@ -4614,12 +4858,22 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
                 )
                 if projected:
                     built_proper[TEXT_STRUCTURE] = projected
+            if not form and proper["name"] in part_titles:
+                built_proper["part_title"] = part_titles[proper["name"]]
             if _calendars.ORDINARY_DISPOSITION in carried:
                 built_proper[_calendars.ORDINARY_DISPOSITION] = (
                     public_ordinary_disposition(
                         carried[_calendars.ORDINARY_DISPOSITION]
                     )
                 )
+            if hint := _reading_hints.hint_for(hints, kind, carried):
+                built_proper["hint"] = hint
+            for field in (_calendars.UNSAID_RUBRIC, _said_words.HEADING, _said_words.DIRECTION):
+                if field in carried:
+                    built_proper[field] = carried[field]
+            for field in (_said_words.SPANS, _said_words.SAID_WORDS):
+                if built_proper.get("text") and field in carried:
+                    built_proper[field] = carried[field]
             if "appointment_identity" in carried:
                 built_proper["appointment_identity"] = _calendars.validate_appointment_coordinate(carried["appointment_identity"])
             if _calendars.SOURCE_PATH_RELATION in carried:
@@ -4720,12 +4974,16 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
             ),
             "propers": propers,
         }
+        if notes := section_notes.get(mass["key"], []) + _calendars.reader_notes(mass):
+            built[_calendars.READER_NOTES] = notes
         if mass["key"] in votive_chants:
             built["off_date_chants"] = votive_chants[mass["key"]]
         if mass["key"] in january_sources:
             built["january_prayer_sources"] = january_sources[mass["key"]]
         if mass["key"] in memorial_sources:
             built["memorial_prayer_sources"] = memorial_sources[mass["key"]]
+        if mass["key"] in memorial_lessons:
+            built["memorial_readings"] = memorial_lessons[mass["key"]]
         if mass.get("key") in joined_orations:
             built["oration_relation"] = joined_orations[mass["key"]]
         if mass["key"] in preceding:
@@ -4772,6 +5030,8 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
                     )
                 if "celebrated" in form:
                     built_form["celebrated"] = public_form_celebrated(form["celebrated"])
+                if form.get("absent_from_book") is True:
+                    built_form["absent_from_book"] = True
                 form_links = [link for link in witness_links.get((mass["key"], form["id"]), [])
                               if link["scope"] == "form"]
                 if form_links:
@@ -4797,6 +5057,8 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
         # plainly; see RESUMED_SUNDAYS.
         if built["key"] in listings:
             built["listing"] = dict(listings[built["key"]])
+        if built["key"] in titles:
+            built["titles"] = titles[built["key"]]
         masses.append(built)
     manifest = (translation_manifest(masses, witnesses) if mass_keys is None
                 else translation_order)
@@ -4903,7 +5165,7 @@ def _serialise_structure(payload: dict) -> str:
 READ_CATALOG_SCHEMA = "triptych-propers-read-catalog/v1"
 READ_MASS_SCHEMA = "triptych-propers-read-mass/v1"
 MASS_PACKS_SCHEMA = "triptych-hash-packs/v1"
-MASS_PACKS_BUCKETS = 16
+MASS_PACKS_BUCKETS = _gzip_packs.MASS_PACKS_BUCKETS
 READ_MASS_KEY = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
 
 
@@ -4993,6 +5255,7 @@ def read_payloads(structure: dict, generation: str) -> tuple[dict, dict[str, dic
             "season": mass.get("season"),
             "date": mass.get("date"),
             "listing": mass.get("listing"),
+            "titles": mass.get("titles"),
             "coverage": mass.get("coverage"),
             "forms": [
                 {"id": form.get("id"), "name": form.get("name"),
@@ -5016,12 +5279,13 @@ def read_payloads(structure: dict, generation: str) -> tuple[dict, dict[str, dic
     return catalog, mass_payloads
 
 
-def search_structure(structure: dict) -> dict:
+def search_structure(structure: dict, names: list[dict] | None = None) -> dict:
     """Project public, form-qualified discovery facts from the served structure.
 
     The index carries no Proper body, rights audit, page locus, or inferred
     civil date.  A cycle citation remains marked as a cycle citation, and a
-    multi-form Mass becomes one row per source-declared form.
+    multi-form Mass becomes one row per source-declared form.  `names` are this
+    missal's everyday words (`_everyday_names`).
     """
     rows = []
     for mass in structure["masses"]:
@@ -5072,6 +5336,7 @@ def search_structure(structure: dict) -> dict:
                 "key": mass["key"], "name": mass["name"],
                 "kind": mass["kind"], "season": mass.get("season"),
                 "fixed_date": mass.get("date"), "listing": mass.get("listing"),
+                "titles": mass.get("titles"),
                 "form_id": form["id"], "form_name": form["name"],
                 "incipits": incipits, "citations": citations,
                 "witnesses": witnesses,
@@ -5092,6 +5357,7 @@ def search_structure(structure: dict) -> dict:
         "calendar": structure["calendar"],
         "edition": structure["edition"],
         "edition_short": structure["edition_short"],
+        "names": names or [],
         "rows": rows,
     }
 
@@ -5205,10 +5471,14 @@ def run_structure(arguments: argparse.Namespace) -> dict:
             written.append(str(catalog_path))
             calendar_packs_dir = mass_packs_dir / name
             refuse_symlink_output(out, calendar_packs_dir)
-            buckets: dict[str, dict[str, dict]] = {}
+            # Every bucket is written, so an unknown Mass is never a missing file.
+            buckets: dict[str, dict[str, dict]] = {
+                _gzip_packs.bucket_name_at(index, MASS_PACKS_BUCKETS): {}
+                for index in range(MASS_PACKS_BUCKETS)
+            }
             for key, payload in mass_payloads.items():
                 bucket = _gzip_packs.bucket_name(key, MASS_PACKS_BUCKETS)
-                buckets.setdefault(bucket, {})[key] = payload
+                buckets[bucket][key] = payload
             for bucket in sorted(buckets):
                 pack_path = calendar_packs_dir / f"{bucket}.json.gz"
                 refuse_symlink_output(out, pack_path)
@@ -5219,7 +5489,8 @@ def run_structure(arguments: argparse.Namespace) -> dict:
             search_path = search_dir / f"{name}.json.gz"
             refuse_symlink_output(out, search_path)
             files[search_path] = _gzip_packs.gzip_bytes(
-                _gzip_packs.canonical_json_bytes(search_structure(built))
+                _gzip_packs.canonical_json_bytes(search_structure(
+                    built, _everyday_names.names_of(root, built, calendars(root))))
             )
             written.append(str(search_path))
             cited = [
@@ -5415,7 +5686,7 @@ SCRIPTURE_BEARING = frozenset({"scripture", "mixed"})
 # Section order in the emitted table. The two files list their sections in
 # different orders, and a table that followed file order would reshuffle when a
 # section moved; this order is the one the prose already reads in.
-KIND_ORDER = ("seasonal", "christological", "marian", "sanctoral")
+KIND_ORDER = ("seasonal", "christological", "marian", "sanctoral", "common", *_calendars.CHOSEN_KINDS)
 # Calendar order, oldest book first, matching how every document introduces
 # them. Anything unlisted follows, sorted, so a third calendar still lands
 # somewhere deterministic.
@@ -6452,26 +6723,29 @@ def run_show_one(arguments: argparse.Namespace) -> dict:
         arguments.calendar, Path(arguments.root)
     )
     latin_records, _ = publication_records(Path(arguments.root), arguments.calendar)
+    unsaid_alleluias = _calendars.unsaid_alleluia_rules(document)
     merged = []
     absences: list[dict[str, str]] = []
+    owner_masses = _calendars.mass_index(document)
+
+    def publish(mass: dict, form: str, proper: dict, taken_from: dict | None) -> dict:
+        key = overlay_key(mass, form, proper, taken_from)
+        identity = source_slot_identity(document, mass, form, proper, taken_from)
+        carried = carry_translations(arguments.calendar, key, proper, overlay, stale, identity, witnesses)
+        carried = sanitize_source_proper(document, key, identity, carried, latin_records, CLI_SURFACES)
+        return apply_appointed_latin_ending(carried, taken_from)
+
+    state_said_words = said_words_stater(
+        Path(arguments.root), arguments.calendar,
+        _calendar_titles.titles_of(Path(arguments.root), arguments.calendar), owner_masses, publish)
     for form, proper, taken_from in arguments.appointed:
-        key = overlay_key(payload["mass"], form, proper, taken_from)
         identity = source_slot_identity(
             document, payload["mass"], form, proper, taken_from
         )
-        carried = carry_translations(
-            arguments.calendar,
-            key,
-            proper,
-            overlay,
-            stale,
-            identity,
-            witnesses,
-        )
-        carried = sanitize_source_proper(
-            document, key, identity, carried, latin_records, CLI_SURFACES,
-        )
-        carried = apply_appointed_latin_ending(carried, taken_from)
+        carried = publish(payload["mass"], form, proper, taken_from)
+        carried = _calendars.state_unsaid_alleluia(
+            carried, unsaid_alleluias, payload["mass"], form_id_for_label(payload["mass"], form), identity)
+        carried = state_said_words(payload["mass"], arguments.appointed, form, taken_from, carried)
         # Distinguishes a proper nobody has looked at from one deliberately
         # left without English, which is the distinction the `untranslated`
         # ledger exists to record; the structure pass writes the same key.
@@ -6721,6 +6995,11 @@ def render_reading(
                   + (f", {taken_from['proper']}" if taken_from.get("proper") else "")
                   + ")")
         texts = select_texts(proper, lang, witness, availability)
+        # This view has no date, so the antiphon stands as printed with the
+        # book's own direction; `mass-today` applies the direction.
+        rubric = proper.get(_calendars.UNSAID_RUBRIC) or {}
+        if rubric.get(lang):
+            print("\n".join(wrap(rubric[lang], "  ")))
         def print_selected_texts():
             for body, attribution, note in texts:
                 if body:
@@ -6849,7 +7128,9 @@ def select_texts(
     context = latin.get("target_context") if isinstance(latin, dict) else None
     if lang == "la" and _missal_coverage.is_witness_state_body(latin):
         return [(str(proper.get("text") or ""), str(context["label"]),
-                 "Checked wording of this witness state; its use on this civil date is unverified.")]
+                 "Checked wording of this witness state"
+                 + (f" ({context['evidence']})" if context.get("evidence") else "")
+                 + "; its use on this civil date is unverified.")]
     available = [
         translation
         for translation in proper.get("translations") or []

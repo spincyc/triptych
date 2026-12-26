@@ -1,0 +1,335 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/interpretations.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-01",
+      "note": "Reading 2's Lux fulgebit row credits Ambrose and Bede with the child born and the son given of Is 9:6 only, and Bernard and Aquinas with the names. The Gospel and antiphon-b rows of scope \u00a73 say the same.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-02",
+      "note": "The two policy sentences are gone. Every passage that was listed as read is bound (116-160), including the four read only at a quotation of Heb 13:8, and also other unbound reading found by the same test: Gregory Or. 38 sections 1, 3, 4, 13, 17, 18, the title-search hits, and the 2026 calendar. Each unused one says so in its binding. The \u00a73 column label, \u00a710 table and binding numbers agree. Disposition rows are owed.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-03",
+      "note": "Athanasius, Letter 59.5, and Chrysostom, Hom. 4 on Matthew, are read, bound (116-118) and used in Reading 1. The statement that no Father cites Heb 13:8 of Mary is corrected in Reading 1's Limits and scope \u00a7\u00a71, 3, 5.8 and 6, with the wider search and its limits. That search also found Theophilus of Alexandria (128, structure only).",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-04",
+      "note": "The Greek of Gal 4:4-7 is read and bound (119). Scope \u00a7\u00a74, 5.1 and 8, Reading 1 and the leaf audit now say that factum renders a Greek participle, and give the variants at vv. 6 and 7. The Greek lead is removed.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": {
+    "accidental_exposure": "none",
+    "advisories": {
+      "RES-05": "Num.yaml not edited. Scope \u00a710 says the extent is a shared record's and its maintainer decides; row 55 is owed in registration.",
+      "RES-06": "context.md: the antiphon entry says that both printed pages were read and are bound (111, 112). The closing section keeps only live research points.",
+      "RES-07": "interpretations.md lists every witness read only in English, with the translation.",
+      "RES-08": "Bernard's question and answer (binding 34 reworded) and Cyril's later paragraphs of Sermon III (binding 120) are used in Readings 2 and 3, scope \u00a73, \u00a75.2 and \u00a75.9.",
+      "RES-09": "(a) row 44 owed; (b) Bernard's use in each reading stated, with the other shared authors; (c) Eusebius on the prophets as speakers added in scope \u00a75.5; (d) the Greek after Lk 2:21 described as a passage and a sentence in scope \u00a74 and binding 76."
+    },
+    "checks": [
+      "packet SHA-256: matches",
+      "source-library validate --bindings: valid, 160 bindings",
+      "_proper_study.py check --phase research --mode source (authority, orientation-v4, date 2027-01-01): exit 0",
+      "_proper_study.py source-dispositions: fails at sources[35] (binding 34), as expected until registration",
+      "proper-chronology record and annotations --check: current",
+      "check-content-preflight: exit 1 only for references-used and unquoted-not-quoted, because no References section is written yet; bindings, chronology and restricted-text checks pass",
+      "git diff --check on the leaf: clean"
+    ],
+    "checks_owed": [
+      "source-dispositions after registration",
+      "document-types: not run; the leaf has no publication.toml"
+    ],
+    "downloads": {
+      "deleted": [
+        "USCCB 2026 calendar (restricted), matched to its registered SHA-256 4bd9add0\u2026 and read for December 2026",
+        "optical text of Aquinas, Dessain III (archive.org divithomaquinat01aquigoog), opened at Heb 13:8 only and not used",
+        "two page images of NPNF II.4 used to find p. 572"
+      ],
+      "kept": [
+        "w/research-1/img/ath-n667.jpg, page image of NPNF II.4 p. 572, SHA-256 f59589e7f1a04ab8869971fcee738b45a57115b866e62790371bec1907b57fdd, with receipt.txt"
+      ]
+    },
+    "limits": [
+      "Athanasius was read in the 1892 English; the wording of section 5 was compared with the page image, the Greek was not read. Chrysostom's homily was read around the citation, not whole.",
+      "Theophilus is optical text of PL 54, col. 1184.",
+      "The Heb 13:8 search covered 3,318 tracked texts and returned 64 places. Seven works are named in scope \u00a76 as seen only in its output and not read (Gregory, Or. 30.21; Cassian V.6; Theodoret, Eranistes II-III and Letter 83; Lapide on Jude, Micah and 1 John).",
+      "Four passages (152-155) were read only at the quotation of Heb 13:8, two title-search hits (158, 159) only at the hit, and Gaudentius only at the citation of Gal 4:4.",
+      "The Hebrew of Numbers 6 is still unread."
+    ],
+    "records_changed": [
+      "research/source-bindings.toml",
+      "research/scope.md",
+      "research/interpretations.md",
+      "research/context.md",
+      "propers/verified.md (Gal 4:4 and 4:6-7 rows)",
+      "research/chronology.toml and research/chronology-annotations.tex (regenerated: hash of verified.md)"
+    ],
+    "refused_fetches": "none",
+    "registration_owes": {
+      "new_rows": [
+        {
+          "binding": 116,
+          "source_id": "artifact.nicene-and-post-nicene-fathers.series-2-volume-4.new-york-1892.ia-djvu-text-ae54c8ba",
+          "suggested": "documented-reception; deferred unless registration makes a work and passage record for Letter 59 with an edge at Lk 2:21 and Heb 13:8 (the library's Athanasius works do not include this letter; section 5 is compared with the page image of p. 572)"
+        },
+        {
+          "binding": 117,
+          "source_id": "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-04",
+          "suggested": "textual-control of 118; passage exists"
+        },
+        {
+          "binding": 118,
+          "source_id": "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-claude.homily-04",
+          "suggested": "documented-reception of Gal 4:4; passage exists; its recorded edge is Lk 1:28-34, so an edge at Gal 4:4 (and Mt 1:18-20) is wanted"
+        },
+        {
+          "binding": 119,
+          "source_id": "artifact.robinson-pierpont.greek-new-testament-byzantine-textform.rp2018-byztxt-unicode-csv.ccat-csv-gal-69a5ca3f",
+          "suggested": "textual-control; not commentary"
+        },
+        {
+          "binding": 120,
+          "source_id": "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-01-sermons-01-11-text-3081e336",
+          "suggested": "direct-exegesis of Lk 2:21; the checked passage of binding 32 stops before it, so a second passage (artifact lines 153-157) with an edge is wanted"
+        },
+        {
+          "binding": 121,
+          "source_id": "passage.theodoret-of-cyrus.interpretatio-epistolae-ad-galatas.2026-sophia-scriptura-pg82-greek.4-1",
+          "suggested": "used as analogue; verified passage with its own edge"
+        },
+        {
+          "binding": 122,
+          "source_id": "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-galatas.lapide-org-latin.chapter-4-verse-4",
+          "suggested": "used as analogue; verified passage with its own edge"
+        },
+        {
+          "binding": 123,
+          "source_id": "passage.marius-victorinus.commentarii-in-epistulam-ad-galatas.2026-sophia-scriptura-pl8-latin.4-4",
+          "suggested": "used as analogue; verified passage with its own edge"
+        },
+        {
+          "binding": 124,
+          "source_id": "passage.jerome.commentariorum-in-epistolam-ad-galatas.2026-sophia-scriptura-pl26-latin.liber-2-4-7",
+          "suggested": "used as direct-witness; verified passage with its own edge"
+        },
+        {
+          "binding": 125,
+          "source_id": "passage.augustine.epistolae-ad-galatas-expositio.2026-09-05-wikisource-migne.32",
+          "suggested": "used as direct-witness; verified passage with its own edge"
+        },
+        {
+          "binding": 126,
+          "source_id": "passage.origen.homiliae-in-leviticum.2026-sophia-scriptura-pg12-latin.8-2",
+          "suggested": "used as analogue; verified passage with its own edge"
+        },
+        {
+          "binding": 127,
+          "source_id": "passage.theodoret-of-cyrus.quaestiones-in-octateuchum.sophia-scriptura-pg80-greek.6-1",
+          "suggested": "read, not used in a reading (analogue); verified passage with its own edge"
+        },
+        {
+          "binding": 128,
+          "source_id": "artifact.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.ia-djvu-text-581056f8",
+          "suggested": "analogue; optical text, no work record or author-standing row for Theophilus: defer"
+        },
+        {
+          "binding": 129,
+          "source_id": "passage.didymus-the-blind.fragmenta-in-psalmos.2026-sophia-scriptura-pg39-greek.psalm-066",
+          "suggested": "read, not used in a reading (analogue); verified passage with its own edge"
+        },
+        {
+          "binding": 130,
+          "source_id": "passage.hesychius-of-jerusalem.fragmenta-in-psalmos.2026-sophia-scriptura-pg93-greek.65",
+          "suggested": "read, not used in a reading (analogue); verified passage with its own edge"
+        },
+        {
+          "binding": 131,
+          "source_id": "passage.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-pg27-greek.21",
+          "suggested": "read, not used in a reading (context); verified passage with its own edge"
+        },
+        {
+          "binding": 132,
+          "source_id": "passage.theodoret-of-cyrus.interpretatio-epistolae-ad-galatas.2026-sophia-scriptura-pg82-greek.4-6",
+          "suggested": "read, not used in a reading (analogue); verified passage with its own edge"
+        },
+        {
+          "binding": 133,
+          "source_id": "passage.theodoret-of-cyrus.interpretatio-epistolae-ad-galatas.2026-sophia-scriptura-pg82-greek.4-7",
+          "suggested": "used as textual-control; verified passage with its own edge"
+        },
+        {
+          "binding": 134,
+          "source_id": "passage.ambrosiaster.commentarius-in-epistolam-ad-galatas.2026-sophia-scriptura-pl17-latin.4-3",
+          "suggested": "read, not used in a reading (analogue); verified passage with its own edge"
+        },
+        {
+          "binding": 135,
+          "source_id": "passage.ambrosiaster.commentarius-in-epistolam-ad-galatas.2026-sophia-scriptura-pl17-latin.4-6",
+          "suggested": "read, not used in a reading (analogue); verified passage with its own edge"
+        },
+        {
+          "binding": 136,
+          "source_id": "passage.ambrosiaster.commentarius-in-epistolam-ad-galatas.2026-sophia-scriptura-pl17-latin.4-7",
+          "suggested": "read, not used in a reading (analogue); verified passage with its own edge"
+        },
+        {
+          "binding": 137,
+          "source_id": "passage.marius-victorinus.commentarii-in-epistulam-ad-galatas.2026-sophia-scriptura-pl8-latin.4-7",
+          "suggested": "read, not used in a reading (analogue); verified passage with its own edge"
+        },
+        {
+          "binding": 138,
+          "source_id": "passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.9",
+          "suggested": "read, not used in a reading (reception); verified passage with its own edge"
+        },
+        {
+          "binding": 139,
+          "source_id": "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-latin-hebrews.chapter-1-verse-1",
+          "suggested": "read, not used in a reading (analogue); verified passage with its own edge"
+        },
+        {
+          "binding": 140,
+          "source_id": "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-latin-hebrews.chapter-1-verse-2",
+          "suggested": "read, not used in a reading (analogue); verified passage with its own edge"
+        },
+        {
+          "binding": 141,
+          "source_id": "passage.theodoret-of-cyrus.interpretatio-epistolae-ad-hebraeos.2026-sophia-scriptura-pg82-greek.hypothesis",
+          "suggested": "read, not used in a reading (analogue); verified passage with its own edge"
+        },
+        {
+          "binding": 142,
+          "source_id": "passage.origen.homiliae-in-lucam.2026-sophia-scriptura-pl26-latin.13",
+          "suggested": "read, not used in a reading (analogue); verified passage with its own edge"
+        },
+        {
+          "binding": 143,
+          "source_id": "passage.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-csel50-latin.q-050",
+          "suggested": "read, not used in a reading (analogue); verified passage with its own edge"
+        },
+        {
+          "binding": 144,
+          "source_id": "passage.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-csel50-latin.q-086",
+          "suggested": "read, not used in a reading (analogue); verified passage with its own edge"
+        },
+        {
+          "binding": 145,
+          "source_id": "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-081-4",
+          "suggested": "read, not used in a reading (analogue); verified passage with its own edge"
+        },
+        {
+          "binding": 146,
+          "source_id": "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-2.18",
+          "suggested": "read, not used in a reading (reception); verified passage with its own edge"
+        },
+        {
+          "binding": 147,
+          "source_id": "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.3-9-1",
+          "suggested": "read, not used in a reading (direct-witness); verified passage with its own edge"
+        },
+        {
+          "binding": 148,
+          "source_id": "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-5-22",
+          "suggested": "read, not used in a reading (direct-witness); verified passage with its own edge"
+        },
+        {
+          "binding": 149,
+          "source_id": "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.3.14",
+          "suggested": "read, not used in a reading (reception); verified passage with its own edge"
+        },
+        {
+          "binding": 150,
+          "source_id": "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.4.1",
+          "suggested": "read, not used in a reading (direct-witness); verified passage with its own edge"
+        },
+        {
+          "binding": 151,
+          "source_id": "passage.eusebius-of-caesarea.quaestiones-ad-stephanum.2026-sophia-scriptura-pg22-greek.15",
+          "suggested": "read, not used in a reading (analogue); verified passage with its own edge"
+        },
+        {
+          "binding": 152,
+          "source_id": "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.7-212",
+          "suggested": "read, not used in a reading (reception); verified passage with its own edge"
+        },
+        {
+          "binding": 153,
+          "source_id": "passage.ambrose.expositio-psalmi-cxviii.2026-sophia-scriptura-csel62-latin.sermon-05-he",
+          "suggested": "read, not used in a reading (reception); verified passage with its own edge"
+        },
+        {
+          "binding": 154,
+          "source_id": "passage.ambrose.enarrationes-in-xii-psalmos-davidicos.2026-sophia-scriptura-csel64-latin.38-5-7",
+          "suggested": "read, not used in a reading (reception); verified passage with its own edge"
+        },
+        {
+          "binding": 155,
+          "source_id": "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-11-john-17-09-11",
+          "suggested": "read, not used in a reading (reception); verified passage with its own edge"
+        },
+        {
+          "binding": 156,
+          "source_id": "segment.gregory-of-nazianzus.oration-38.1894-npnf2-7-ccel.complete-oration",
+          "suggested": "context; segment, not used in a reading"
+        },
+        {
+          "binding": 157,
+          "source_id": "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.4.11",
+          "suggested": "context; title-search hit"
+        },
+        {
+          "binding": 158,
+          "source_id": "passage.severian-of-gabala.in-cosmogoniam-homiliae.pta-grc1-2018.homilia-4",
+          "suggested": "context; title-search hit"
+        },
+        {
+          "binding": 159,
+          "source_id": "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.prooemium-question-2",
+          "suggested": "context; title-search hit"
+        },
+        {
+          "binding": 160,
+          "source_id": "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2026.usccb-pdf-4bd9add0",
+          "suggested": "calendar control; restricted; not commentary"
+        }
+      ],
+      "records_wanted": [
+        "Athanasius, Letter 59, 5: work and passage",
+        "Cyril, Sermon III continuation: passage",
+        "Edge at Gal 4:4 for Chrysostom, Hom. in Matt. 4"
+      ],
+      "renewed_rows": [
+        {
+          "binding": 34,
+          "why": "context reworded (Bernard: why circumcision and naming are united)"
+        },
+        {
+          "binding": 76,
+          "why": "context reworded (several sentences on Lev 12, then the sentence naming the Theotokos)"
+        },
+        {
+          "binding": 44,
+          "why": "binding unchanged; the row gives Homily 1's edge as Heb 1:1-2, and the edge is Heb 1:1-4"
+        },
+        {
+          "binding": 55,
+          "why": "binding unchanged; say that the omission of Num 6:22-27 from the edge is reported and that the maintainer decides"
+        }
+      ]
+    },
+    "tool_or_shared_defects": [
+      "src/sources/commentary/fragment-loci/Num.yaml: the edge of Theodoret, Quaest. in Num. 11 omits Num 6:22-27 (maintainer's decision)",
+      "author-standing-v1.toml has no row for John Cassian, Theophilus of Alexandria, Sedulius or Paul VI",
+      "source-library fingerprint loads the whole library; the scoped validator gives the same values"
+    ]
+  },
+  "stage": "research",
+  "summary": "All four blocking findings are repaired and the five advisories answered in the research records. 45 bindings were added (116-160) and two reworded (34, 76). Reading 1 gains Athanasius and Chrysostom; Readings 2 and 3 gain Cyril on Baptism and adoption and Bernard's reason why circumcision and naming fall together. Bindings validate (160) and the research check passes; the disposition rows are owed by source registration."
+}

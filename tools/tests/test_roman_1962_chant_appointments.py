@@ -165,7 +165,7 @@ def citation_problems(document):
             problems.append((key, name, 'count', len(matches)))
             continue
         form, proper, origin = matches[0]
-        if form or origin is not None or proper.get('source') != 'scripture' or bounds(proper) != expected:
+        if form or origin is not None or proper.get('source') not in ('scripture', 'mixed') or bounds(proper) != expected:
             problems.append((key, name, 'direct ordered citation', bounds(proper)))
     return problems
 

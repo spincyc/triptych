@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.i.5-checked-text-f04deb88"
+edition_id = "edition.bede.homiliae-evangelii.1862-migne-pl-94"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces one homily as Migne's Patrologia Latina 94 prints it at Paris in 1862, before 1931, which is in the public domain in the United States (guidance/missals.md section 5). A faithful transcription adds no original authorship, and nothing of the Internet Archive's delivery is reproduced."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-23 from the page images artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-leaf-n21-f98d0a95 (sha256 f98d0a95b093b796d8f05dfe74974102d3c271187d2675d762a0b3493138845f, cols. 31-32) and artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-leaf-n22-381d4604 (sha256 381d46048ddf2f45c4105aa59fe18d228bbf703ec05d9c9042087842e10a2a57, cols. 33-34), read whole. The retained optical text artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-djvu-ocr-518df376 (lines 1793-2047) was used to find the place and was then compared word by word; where it differs, the page governs."
+retrieved = "2026-12-23"
+sha256 = "f04deb883c96299097a3976483a4d1f53656a64a2df51ccaf42fe8dec021085e"
+byte_size = 11683
+path = "src/sources/works/bede/homiliae-evangelii/editions/1862-migne-pl-94/artifacts/i.5-checked-text-f04deb88/bede-homilia-i-5.txt"
+derived_from = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-leaf-n21-f98d0a95"
+transformation = "Read the named columns on the page images (local crops of the unmodified fetched bytes, enlarged) and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume column or columns; preserve the printing's wording, spelling, ligatures, capitalization and punctuation; join line-end hyphenation; regularize the spacing between words and before punctuation; omit the title, the running heads and the marginal column letters; italics are not marked; small-capital numerals in references are written as capitals. The text runs from the parent leaf to leaf n22."
+indexable = true
+encoding = "utf-8"

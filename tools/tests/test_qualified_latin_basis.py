@@ -140,14 +140,22 @@ class QualifiedIntegrationTests(unittest.TestCase):
         pc, problems=L.publication_records(self.calendar_root,"postconciliar",registered_sources=self.sources)
         self.assertEqual(problems, [])
         self.assertTrue(pc)
-        self.assertEqual(len(child),len(roman))
-        expected_overrides, problems=L.target_overrides(self.calendar_root,"roman-pre-1955",registered_sources=self.sources)
+        overrides, problems=L.target_overrides(self.calendar_root,"roman-pre-1955",registered_sources=self.sources)
         self.assertEqual(problems, [])
-        self.assertEqual(len(expected_overrides),14)
-        bonn={L.LatinKey.from_mapping(row["provenance"]):dict(row["provenance"],_target_context=dict(target.CONTEXT)) for row in expected_overrides}
-        self.assertEqual({k:r for k,r in child.items() if r.get("publication_status")=="permitted"},bonn)
+        # Later batches carry their own context; the first fourteen share one.
+        self.assertEqual(sum("context" not in row for row in overrides),14)
+        bonn={L.LatinKey.from_mapping(row["provenance"]):dict(row["provenance"],_target_context=dict(target.CONTEXT))
+              for row in overrides if "context" not in row}
+        attested={L.LatinKey.from_mapping(row["provenance"]) for row in overrides}
+        ledger=tomllib.loads((ROOT/"src/sources/inventories/roman-pre-1955-proper-latin-provenance-v1.toml").read_text(encoding="utf-8"))
+        own={L.LatinKey.from_mapping(row) for row in ledger["entries"]}
+        permitted={L.LatinKey.from_mapping(row) for row in ledger["entries"] if row["publication_status"]=="permitted"}
+        self.assertEqual({k for k,r in child.items() if r.get("publication_status")=="permitted"},attested|permitted)
+        self.assertEqual({k:child[k] for k in bonn},bonn)
         for key,parent in roman.items():
-            expected=bonn.get(key) or dict(parent,publication_status="unresolved",publication_basis="unresolved",surfaces=[],
+            if key in attested|own:
+                continue
+            expected=dict(parent,publication_status="unresolved",publication_basis="unresolved",surfaces=[],
                 note="Provenance inherited from roman-1962; target-recension attestation for roman-pre-1955 is not established.")
             self.assertEqual(child[key],expected)
         for scope in Q.SCOPES:
@@ -229,8 +237,19 @@ class QualifiedIntegrationTests(unittest.TestCase):
             # permission files. Concurrent work in the checkout is outside this fixture.
             library.source_root = root / "src/sources"
             library.publication_roots = []
+            # These passages and what they rest on. The cache round trip over the
+            # whole library held three corpora at once, more than 6 GB.
+            needed, pending = {}, [scope[field] for scope in Q.SCOPES for field in ("source_id", "artifact_id")]
+            while pending:
+                key = pending.pop()
+                if key in needed:
+                    continue
+                record = needed[key] = self.library.records[key]
+                pending.extend(record.data[field] for field in ("work_id", "edition_id", "artifact_id", "segment_id")
+                               if record.data.get(field))
+                pending.extend(record.data.get("projected_from", ()))
             library.records = {key: dataclasses.replace(record, path=root / record.path.relative_to(ROOT))
-                               for key, record in self.library.records.items()}
+                               for key, record in needed.items()}
             def qualified_readings(corpus):
                 return [passage["reading"] for work in corpus for edition in work["editions"]
                         for passage in edition["passages"] if passage["id"] in {s["source_id"] for s in Q.SCOPES}]
@@ -238,6 +257,7 @@ class QualifiedIntegrationTests(unittest.TestCase):
                  patch.dict(__import__("os").environ,{"TRIPTYCH_CORPUS_CACHE":"1"}), \
                  patch.object(self.reader,"_corpus",wraps=self.reader._corpus) as derive:
                 first=self.reader.corpus(library)
+                self.assertEqual(len(qualified_readings(first)),len({s["source_id"] for s in Q.SCOPES}))
                 self.assertTrue(all(r["readable"] for r in qualified_readings(first)))
                 second=self.reader.corpus(library)
                 self.assertEqual(first,second)

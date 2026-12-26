@@ -63,6 +63,8 @@ class _Structure(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         attributes = dict(attrs)
+        if tag == "br" and self._blocks and self._code_depth == 0:
+            self._blocks[-1]["text"].append(" ")
         if tag in ("code", "pre"):
             if self._blocks and self._code_depth == 0:
                 self._blocks[-1]["text"].append(" ")

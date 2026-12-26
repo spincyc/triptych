@@ -236,13 +236,13 @@ PROVIDER_NONPUBLICATION_OWNERS = (
         "id": ES_BIOGRAPHY_OWNER,
         "roots": ["biographies/es-us/shared"],
         "kind": "shared-render-owner",
-        "providers": {"gpt"},
+        "providers": {"gpt", "gemini"},
     },
     {
         "id": ES_NOVENA_OWNER,
         "roots": ["devotions/es-us/novenas/shared"],
         "kind": "shared-prayer-owner",
-        "providers": {"gpt"},
+        "providers": {"gpt", "gemini"},
     },
     {
         "id": ES_MARIAN_OWNER,

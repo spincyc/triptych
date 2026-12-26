@@ -1,13 +1,14 @@
 # Instance manifest
 
 Authoritative identity and resolution record for this leaf, for the
-`proper-study` v23 production, run `cc0ceefc7f798c67`, at commit
-`69b8cf05cbe054b59ffd48be97312e714e48ba40`, checked at the research stage on
-23 December 2026. It was first written on 16 December 2026 for run
-`0e0ad05fb611bf9b` (v22), which did not reach a study. It restates no Missal evidence: the formulary's witnesses, locators,
-variation check and rights disposition belong to the canonical owner named
-below, and the dated evidence for the occurrence belongs to
-[`research/context.md`](../research/context.md).
+`proper-study` v24 production, run `c3a7f3ae92330242`, at commit
+`3e73679d11e48be8cf0720b93dc8f890823ca5c9`, checked at the research stage on 23
+December 2026. It was first written on 16 December 2026 for run
+`0e0ad05fb611bf9b` (v22) and checked again for run `cc0ceefc7f798c67` (v23).
+Neither reached a study. It restates no Missal evidence: the formulary's
+witnesses, locators, variation check and rights disposition belong to the
+canonical owner named below, and the dated evidence for the occurrence belongs
+to [`research/context.md`](../research/context.md).
 
 ## Identity
 
@@ -24,7 +25,7 @@ below, and the dated evidence for the occurrence belongs to
 | Leaf composition audit | [`propers/verified.md`](../propers/verified.md) |
 | Missal | *Roman Missal, Third Edition*, for use in the dioceses of the United States of America (2011); Latin base *Missale Romanum*, editio typica tertia (2002), *reimpressio emendata* (2008) |
 | Lectionary | *Lectionary for Mass*, United States, second typical edition, *Proper of Seasons*, Christmas Time, no. 18; *Ordo lectionum Missae*, editio typica altera (1981), no. 18 |
-| Language | Approved United States English governs the celebration; none of it is printed. Study texts: Douay–Rheims (Challoner), Latin incipits |
+| Language | Approved United States English governs the celebration; none of it is printed. Study texts: Douay–Rheims (Challoner), Latin incipits, and for the two Entrance antiphons the public-domain English of two older missals (`research/scope.md` §4) |
 | Territory | Dioceses of the United States of America; national calendar only |
 | Calendars | *Calendarium Romanum generale* and *Normae universales* (2002 Missal); USCCB *Liturgical Calendar* 2027 |
 | As-of date | 23 December 2026, for the occurrence of Friday 1 January 2027 |

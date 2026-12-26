@@ -19,7 +19,7 @@ from pathlib import Path
 
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, read_json
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -192,13 +192,9 @@ class OrdinaryAppointments(unittest.TestCase):
     def test_1962_pentecost_seats_one_preface_and_no_common_canon_form(self) -> None:
         for key in ("pentecost1962", "pentecostPre1955"):
             day = self.report[key]
-            # 2026-10-19 (C3): the 1962 Holy Spirit Preface carries the common
-            # Preface's opening as far as the 1861 asterisk; the pre-1955
-            # frame is unchanged.
-            opening = (
-                ["praefatio/praefatio-de-spiritu-sancto-initium"]
-                if key == "pentecost1962" else []
-            )
+            # The Preface of the Holy Spirit carries the common opening as far
+            # as the words that join its own part, in both books.
+            opening = ["praefatio/praefatio-de-spiritu-sancto-initium"]
             self.assertEqual(
                 self.prefaces(key),
                 [
@@ -244,7 +240,8 @@ class OrdinaryAppointments(unittest.TestCase):
                 ordinary = self.report[day]["ordinary"]
                 for item, present in (("praeparatio/gloria-in-excelsis-heading", gloria),
                                       ("praeparatio/gloria-in-excelsis", gloria),
-                                      ("oblatio/credo-heading", creed), ("oblatio/credo-in-unum-deum", creed),
+                                      ("oblatio/credo-heading", creed), ("oblatio/rubrica-credo", creed),
+                                      ("oblatio/credo-in-unum-deum", creed),
                                       ("oblatio/et-in-unum-dominum", creed),
                                       ("oblatio/et-in-spiritum-sanctum", creed)):
                     self.assertEqual(item in ordinary, present, item)
@@ -302,9 +299,7 @@ class OrdinaryAppointments(unittest.TestCase):
 
     def test_proper_canon_forms_hold_their_bodies_across_their_spans(self) -> None:
         """C3, 2026-10-19: the proper bodies, never the common forms."""
-        structure = json.loads(
-            (browser_data_root(ROOT) / 'structure/ordinary/roman-1962.json').read_text(encoding="utf-8")
-        )
+        structure = read_json('structure/ordinary/roman-1962.json', ROOT)
         by_key = {
             element["key"]: element
             for section in structure["sections"] for element in section["elements"]
@@ -358,9 +353,7 @@ class OrdinaryAppointments(unittest.TestCase):
 
     def test_1962_holy_spirit_preface_is_whole_with_its_conditional_words(self) -> None:
         """C3, 2026-10-19: the opening up to the junction, then the clause."""
-        structure = json.loads(
-            (browser_data_root(ROOT) / 'structure/ordinary/roman-1962.json').read_text(encoding="utf-8")
-        )
+        structure = read_json('structure/ordinary/roman-1962.json', ROOT)
         by_key = {
             element["key"]: element
             for section in structure["sections"] for element in section["elements"]
@@ -372,12 +365,17 @@ class OrdinaryAppointments(unittest.TestCase):
         for lang in ("en", "la"):
             cut = next(row for row in opening["translations"] if row["lang"] == lang)
             whole = next(row for row in common["translations"] if row["lang"] == lang)
-            # An exact prefix of the printed row, ending where the asterisk
-            # that joins the proper clause stands next.
-            self.assertTrue(whole["text"].startswith(cut["text"]), lang)
-            self.assertTrue(whole["text"][len(cut["text"]):].lstrip().startswith("*"), lang)
+            # The opening stops where the proper part begins: "through Christ".
+            # The Latin is an exact prefix of the common Preface; the English
+            # keeps the words of the book that gives this Preface.
+            joined = {"la": "per Christum Dominum nostrum", "en": "Through Christ our Lord"}[lang]
+            self.assertNotIn("*", cut["text"], lang)
+            self.assertTrue(cut["text"].endswith({"la": "æterne Deus:", "en": "eternal God:"}[lang]), lang)
+            if lang == "la":
+                self.assertTrue(whole["text"].startswith(cut["text"]), lang)
+                self.assertTrue(whole["text"][len(cut["text"]):].lstrip().startswith(joined), lang)
             held = next(row for row in clause["translations"] if row["lang"] == lang)
-            self.assertTrue(held["text"].startswith("*"), lang)
+            self.assertTrue(held["text"].startswith(joined), lang)
             spans = held["conditional_spans"]
             self.assertEqual(len(spans), 1, lang)
             self.assertEqual(spans[0]["said"], {"anchor": "pentecost", "from": -1, "to": 6})
@@ -443,9 +441,7 @@ class OrdinaryAppointments(unittest.TestCase):
                 self.assertNotIn("ioseph", words(" ".join(texts)), key)
         # In the served frame only the continuation carries them, and only its
         # provenance cites the basis.
-        structure = json.loads(
-            (browser_data_root(ROOT) / 'structure/ordinary/roman-1962.json').read_text(encoding="utf-8")
-        )
+        structure = read_json('structure/ordinary/roman-1962.json', ROOT)
         carriers, citers = set(), set()
         for section in structure["sections"]:
             for element in section["elements"]:
@@ -455,7 +451,8 @@ class OrdinaryAppointments(unittest.TestCase):
                     if "the_joseph_clause" in (row.get("note") or ""):
                         citers.add((element["key"], row["lang"]))
         self.assertEqual(carriers, {(key, lang) for key in
-                         ("canon/communicantes-continuatio", "praefatio/praefatio-sancto-ioseph")
+                         ("canon/communicantes-continuatio", "praefatio/praefatio-sancto-ioseph",
+                          "preces-post-missam/deus-refugium")
                          for lang in ("la", "en")})
         self.assertEqual(citers, {("canon/communicantes-continuatio", "la")})
         # Maundy Thursday prints its own Communicantes. Its ledger and artifact
@@ -493,6 +490,8 @@ class OrdinaryAppointments(unittest.TestCase):
             maundy_inventory,
             "src/sources/works/triptych/english-completion-20261029-ordinary-joseph/editions/"
             "2026-10-29-study-english/artifacts/continuation-study-en-b83d0df3/artifact.toml",
+            "src/sources/works/triptych/postconciliar-canon-proper-forms-20261224/editions/"
+            "2026-12-24-communicantes-la/artifacts/communicantes-la-305c4a52/artifact.toml",
             "src/sources/works/triptych/postconciliar-common-communicantes-study-english-20261030/editions/"
             "2026-10-30-study-english/artifacts/common-full-names-conclusion-omitted-study-en/artifact.toml",
             "src/sources/works/triptych/postconciliar-common-communicantes-study-english-20261030/work.toml",
@@ -530,19 +529,19 @@ class OrdinaryAppointments(unittest.TestCase):
         self.assertEqual(day["propers"][-2:], [
             ["Postcommunion", "postcommunio"], ["Oratio super populum", "oratio-super-populum"]])
         self.assertNotIn("conclusio/oratio-super-populum-cues", self.report["adventFeria1962"]["ordinary"])
-        # The pre-1955 recension inherits the words, not that 1962 seat. Its
-        # own Ordinary leaves the prayer unplaced, so the generic frame cannot
-        # seat it, but the printed Preface direction remains independently
-        # inspectable without inventing that seat.
+        # The pre-1955 Ordinary seats it by its own rubrics since 2026-12-24.
         day = self.report["lentFeriaPre1955"]
         self.assertEqual(day["sourceAppointments"]["preface"]["option"], "quadragesima")
-        self.assertEqual(day["frame"]["applicability"], "unavailable")
-        self.assertEqual(day["ordinary"], [])
-        self.assertIn(["Oratio super populum", None], day["propers"])
-        # A saint's day the Bonn formulary gives no direction for: its general
-        # rubrics turn on commemorations and octaves, which are not modelled,
-        # so the typed stand-in remains, never a de Tempore or common Preface.
-        self.assertEqual(self.prefaces("saintPre1955"), ["praefatio/praefatio-diei"])
+        self.assertIsNone(day["frame"])
+        cue = day["ordinary"].index("conclusio/oratio-super-populum-cues")
+        self.assertEqual(day["ordinary"][cue + 1], "conclusio/dominus-vobiscum-ite-missa-est")
+        self.assertEqual(day["propers"][-1], ["Oratio super populum", "oratio-super-populum"])
+        # A saint's day the Bonn formulary gives no direction for. Its general
+        # rubrics find no Preface in the day it commemorates, in an octave or
+        # in the season, so the common one is said, and no Creed.
+        self.assertEqual(self.prefaces("saintPre1955"), [
+            "praefatio/praefatio-communis-heading", "praefatio/praefatio-communis"])
+        self.assertNotIn("oblatio/credo-in-unum-deum", self.report["saintPre1955"]["ordinary"])
 
     def test_feast_only_canon_forms_do_not_follow_a_borrowed_formulary(self) -> None:
         feast = self.report["epiphany1962"]
@@ -567,9 +566,17 @@ class OrdinaryAppointments(unittest.TestCase):
             self.assertNotIn(key, ordinary)
         self.assertIn(["Postcommunion", "postcommunio"], self.report["pentecost1962"]["propers"])
 
+    def test_pre_1955_masses_are_without_what_the_lay_book_adds(self) -> None:
+        for day in ("pentecostPre1955", "saintPre1955", "holyFamilyPre1955"):
+            ordinary = self.report[day]["ordinary"]
+            self.assertIn("conclusio/dominus-vobiscum-ite-missa-est", ordinary)
+            for key in ("rubrica-oratio-addita", "oratio-et-famulos-heading", "et-famulos"):
+                self.assertNotIn("conclusio/" + key, ordinary, day)
+
     def test_pre_1955_seasonal_orations_are_not_said_on_pentecost(self) -> None:
         ordinary = self.report["pentecostPre1955"]["ordinary"]
         for key in (
+            "oblatio/rubrica-post-collectam",
             "oblatio/a-cunctis", "oblatio/secreta-ii", "conclusio/postcommunio-mundet",
             "oblatio/rubrica-secreta", "conclusio/rubrica-postcommunio-secunda",
             "oblatio/rubrica-collecta-concede", "oblatio/rubrica-secreta-concede",
@@ -649,11 +656,14 @@ class OrdinaryAppointments(unittest.TestCase):
              "roman-pre-1955", "--expanded", "--plain"],
             cwd=ROOT, capture_output=True, text=True, check=False,
         )
-        # Expanding this day includes a commemoration whose inherited Common
-        # carries a 1962-only condition. It may not be executed as pre-1955.
-        self.assertEqual(finished.returncode, 2, finished.stderr[-2000:])
-        self.assertIn("unsupported foreign-source Proper applicability", finished.stderr)
-        self.assertIn("The Preface of the day -- appointment not established", finished.stdout)
+        # The commemorated abbot's Common carries the older book's own seasonal
+        # rule, so the day is read whole. A rule that is only the later book's
+        # still stops: test_proper_appointment_foreign_applicability owns that.
+        self.assertEqual(finished.returncode, 0, finished.stderr[-2000:])
+        self.assertNotIn("unsupported foreign-source Proper applicability", finished.stderr)
+        # After the octave of the Epiphany the common Preface is said.
+        self.assertIn("The PREFACE on Festivals and other Days that have none proper", finished.stdout)
+        self.assertNotIn("appointment not established", finished.stdout)
 
 
 if __name__ == "__main__":

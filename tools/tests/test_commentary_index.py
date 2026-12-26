@@ -545,7 +545,9 @@ class NumberingSurveyTests(unittest.TestCase):
         """
         # The weekday I/II course adds Joel 4:12-21, which the calendar maps
         # to Vulgate Joel 3. It is pending research, not an invented index row.
-        self.assertEqual(sorted(self.survey), ["Esther 4", "Joel 3", "Joel 4"])
+        # `Job 40` joined when `Job 38:1, 12-21; 40:3-5` was resolved to Vulgate
+        # Job 39:33-35, so no citation means Vulgate Job 40.
+        self.assertEqual(sorted(self.survey), ["Esther 4", "Job 40", "Joel 3", "Joel 4"])
         self.assertNotIn("Joel 4", {entry["passage"] for entry in tracked_index()["passages"]})
         for locus in self.survey:
             with self.subTest(locus=locus):
@@ -576,8 +578,17 @@ class NumberingSurveyTests(unittest.TestCase):
         self.assertNotIn("Isaiah 9:1-6", moved)
         self.assertIn("Joel 3:1-5", moved)
 
-    def test_the_roman_missal_declares_no_divergences_and_produces_none(self) -> None:
+    def test_the_roman_missal_moves_no_citation_to_another_chapter(self) -> None:
         self.assertEqual(moved_citations(self.documents["roman-1962"]), {})
+
+    def test_a_target_map_is_read_by_its_vulgate_reference(self) -> None:
+        def moved(target):
+            return moved_citations({"citation_divergences": [{"citations": {"Jonah 2:11": target}}]})
+
+        self.assertEqual(moved({"vulgate": "Jonah 2:11", "hebrew": "Jonah 1:17"}), {})
+        self.assertEqual(
+            moved({"vulgate": "Jonah 3:1", "hebrew": "Jonah 2:11"}), {"Jonah 2:11": "Jonah 3:1"}
+        )
 
 
 class PromotionTests(unittest.TestCase):

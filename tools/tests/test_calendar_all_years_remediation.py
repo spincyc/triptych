@@ -343,7 +343,7 @@ class AllYearsRemediationTests(unittest.TestCase):
             self.assertEqual(len(tr), 1, y)
             self.assertEqual(tr[0]["disposition"], "transferred", y)
             self.assertEqual(tr[0]["destination"], seat, y)
-            self.assertIn("anticipated", tr[0]["why"], y)
+            self.assertIn("kept earlier, on ", tr[0]["why"], y)
             self.assertTrue(db["settled"], y)
             self.assertEqual(db["winner"]["id"], "saint-joseph-spouse-blessed-virgin-mary", y)
             self.assertEqual(db["winner"]["source"], "arrived", y)
@@ -446,7 +446,7 @@ class AllYearsRemediationTests(unittest.TestCase):
         result = self._branch(self.derive_batch([("chair", edition, "2034-02-22")])["chair"])
         paul = "comm-s-pauli-apostoli"
         self.assertEqual(next(r for r in result["readable"] if r["key"] == paul)["state"], "unresolved")
-        self.assertTrue(any("independent commemoration" in r["what"] for r in result["remarks"]))
+        self.assertTrue(any("commemorated without it is not known here" in r["what"] for r in result["remarks"]))
         self.assertNotIn(paul, [r["source_key"] for r in result["orations"]["low_mass"]])
 
     def test_uncertain_feast_grade_limits_the_secondary_disposition_only(self) -> None:
@@ -459,8 +459,10 @@ class AllYearsRemediationTests(unittest.TestCase):
         self.assertTrue(branch["settled"])
         self.assertEqual(branch["winner"]["key"], "ash-wednesday")
         self.assertEqual(next(r for r in branch["readable"] if r["key"] == feast)["state"], "unresolved")
-        self.assertTrue(any("feast grade is unverified" in r["what"] for r in branch["remarks"]))
-        self.assertEqual([r["source_key"] for r in branch["orations"]["low_mass"]], ["ash-wednesday"])
+        self.assertTrue(any("rank in this Missal is not known here" in r["what"] for r in branch["remarks"]))
+        # The second and third prayers are the season's own; the feast is not among them.
+        self.assertEqual([r["source_key"] for r in branch["orations"]["low_mass"]],
+                         ["ash-wednesday", "prayers-saints-intercession-other", "prayers-living-dead"])
 
     def test_palm_sunday_keeps_its_mass_when_the_annunciation_has_a_named_transfer(self) -> None:
         edition = "roman-pre-1955"
@@ -511,7 +513,7 @@ class AllYearsRemediationTests(unittest.TestCase):
                     self.assertEqual(placements[0][1], self.cd.EARLIER_BISSEXTILE_RULE if leap else self.cd.FIXED_DATE_RULE)
         # The printed rule names individual feasts, not every entry in the date range.
         extra = {"key": "another-feast", "date_parts": (2, 26)}
-        index = {**self.indices[edition], "masses": {extra["key"]: extra}}
+        index = {**self.indices[edition], "masses": {extra["key"]: extra}, "kalendarium": None}
         self.assertEqual([day.day for day in self.cd.fixed_dates(index, 2028)], [26])
 
     def test_earlier_matthias_vigil_keeps_its_appointments_and_ash_wednesday_exception(self) -> None:
@@ -588,12 +590,12 @@ class AllYearsRemediationTests(unittest.TestCase):
                         self.assertEqual(winner["key"], praxedes)
                     self.assertIn(praxedes, [row["of"] for row in branch["orations"]["low_mass"]])
 
-    def test_free_octave_weekdays_verify_both_the_feast_window_and_the_calendar(self) -> None:
+    def test_octave_weekdays_win_only_where_no_feast_outranks_the_octave(self) -> None:
         cal = "roman-pre-1955"
-        corpus, heart = "corpus-christi", "sacred-heart"
+        corpus, heart = "within-octave-corpus-christi", "within-octave-sacred-heart"
         appointed = {"2028-06-17": corpus, "2031-06-17": corpus, "2033-06-17": corpus,
                      "2036-06-17": corpus, "2034-06-17": heart}
-        # June 16 is independently blank; June 18 has an occurring saint.
+        # 16 and 17 June carry no universal feast.
         dates = [f"{year}-06-17" for year in range(2027, 2037)] + ["2028-06-16", "2028-06-18"]
         appointed["2028-06-16"] = corpus
         result = self.derive_batch([(d, cal, d) for d in dates])
@@ -602,19 +604,11 @@ class AllYearsRemediationTests(unittest.TestCase):
                 branch = self._branch(result[date])
                 winner = branch["winner"]
                 if date not in appointed:
-                    self.assertNotIn((winner or {}).get("id"),
-                                     ("implied:free-weekday-within-corpus-christi-octave",
-                                      "implied:free-weekday-within-sacred-heart-octave"))
+                    self.assertNotIn((winner or {}).get("id"), (corpus, heart))
                     continue
-                mass = appointed[date]
-                self.assertEqual(winner["nature"], "day-within-an-octave")
-                self.assertEqual(winner["formulary"]["key"], mass)
+                self.assertEqual((winner["key"], winner["nature"]), (appointed[date], "day-within-an-octave"))
                 said = next(one for one in branch["readable"] if one["state"] == "said")
-                self.assertEqual(said["key"], mass)
-                self.assertIn("Bonn PDF", said["locus"])
-                self.assertIn("third", said["why"])
-                if mass == corpus:
-                    self.assertIn("private read Mass", said["why"])
+                self.assertEqual(said["key"], appointed[date])
 
     def test_october_rosary_private_orations_and_birgitta_date(self) -> None:
         cal = "roman-pre-1955"
@@ -643,6 +637,7 @@ class AllYearsRemediationTests(unittest.TestCase):
                              [f"{year}-10-08"])
 
     def test_simple_saints_yield_only_to_an_occurring_saturday_office(self) -> None:
+        # 17 April 2027 and 2032 fall within the octave of the Solemnity of Joseph.
         dates = ("2027-04-17", "2032-04-17", "2032-02-14", "2026-02-14")
         result = self.derive_batch([(d, "roman-pre-1955", d) for d in dates])
         for date in dates:
@@ -652,6 +647,8 @@ class AllYearsRemediationTests(unittest.TestCase):
                 self.assertIn(saint, [p["of"] for p in branch["orations"]["low_mass"]])
                 if date == "2032-02-14":
                     self.assertEqual(branch["winner"]["key"], "saturday-after-ash-wednesday")
+                elif date.endswith("04-17"):
+                    self.assertEqual(branch["winner"]["key"], "within-octave-solemnity-saint-joseph")
                 else:
                     self.assertEqual(branch["winner"]["nature"], "office")
 

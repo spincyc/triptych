@@ -23,7 +23,7 @@ law="$inventories/canon-law-acts-v1.toml"
 help="$(run_tool --help)"
 # The registry's usage line has gone stale on this tool before; the verbs the
 # tool actually accepts are the ones its own help names.
-for verb in check graph structure plate commonality emit catalogue corpus compare; do
+for verb in check graph structure plate commonality emit catalogue corpus compare mass publish-repo; do
 	case "$help" in
 	*"$verb"*) ;;
 	*) echo "--help does not name the $verb verb" >&2; exit 1 ;;
@@ -39,8 +39,8 @@ cd "$sandbox"
 # The default source is the Holy Week tracer.
 out="$(run_tool check)"
 case "$out" in
-*"ok: 12 acts, 2 lines"*) ;;
-*) echo "check on the default source: expected 12 acts on 2 lines, got: $out" >&2; exit 1 ;;
+*"ok: 13 acts, 2 lines"*) ;;
+*) echo "check on the default source: expected 13 acts on 2 lines, got: $out" >&2; exit 1 ;;
 esac
 
 expect_json() {
@@ -53,21 +53,18 @@ expect_json() {
 	esac
 }
 
-# The missal slice is the wide one: seventeen lines, and both station kinds, so
-# the weaker claim stands beside the stronger rather than replacing it.
-expect_json '"acts":59' "$missal"
-expect_json '"lines":17' "$missal"
-expect_json '"station_kinds":{"printed":25,"promulgated":34}' "$missal"
-# Sixteen roots on seventeen lines: the inspected 1622 Carthusian ordinance
-# names no predecessor, so it starts a separate root beside the 1496 printing.
-# A shared use alone must not restore the withdrawn descent between them.
+# The missal slice is the wide one: twenty lines, and both station kinds, so
+# the weaker claim stands beside the stronger rather than replacing it. These
+# are the only fixed counts of that slice here; every drawing and product below
+# is held to what `check` reports.
 run_tool check --source "$missal" --json >missal-check.json
 python3 - <<'PY'
 import json
 
 document = json.load(open("missal-check.json"))
-assert len(document["roots"]) == 16, document["roots"]
-assert {"cartusiense-spirae-1496", "cartusiense-1620"} <= set(document["roots"]), document["roots"]
+counts = {key: document[key] for key in ("acts", "lines", "station_kinds")}
+assert counts == {"acts": 219, "lines": 20, "station_kinds": {"printed": 67, "promulgated": 152}}, counts
+assert len(document["roots"]) == 25, document["roots"]
 PY
 # A use kept in print with no act behind the continuity is still an edge, and it
 # declares what it rests on rather than passing as an act.
@@ -188,10 +185,11 @@ assert [row["id"] for row in document["slices"]] == [
 # code-of-canon-law.
 assert document["default"] == "latin-missal", document
 
+missal = json.load(open("missal-check.json"))
 held = {
-    "latin-missal": ("liturgy", 59, 17),
+    "latin-missal": ("liturgy", missal["acts"], missal["lines"]),
     "code-of-canon-law": ("law", 59, 4),
-    "roman-holy-week": ("liturgy", 12, 2),
+    "roman-holy-week": ("liturgy", 13, 2),
 }
 for row in document["slices"]:
     # The row is the path the page composes, so the file must be at it: a
@@ -244,6 +242,7 @@ for source in "$holy_week" "$missal" "$law"; do
 done
 
 python3 - <<'PY'
+import json
 import re
 
 # A parse of the emitted DOT rather than of the tool's own JSON: the file is
@@ -270,8 +269,9 @@ nodes, edges = read("latin-missal")
 
 # The slice that exercises the whole grammar, and the counts guidance/act-
 # histories.md states for it.
-assert len(nodes) == 59, len(nodes)
-assert len({node["line"] for node in nodes.values()}) == 17
+missal = json.load(open("missal-check.json"))
+assert len(nodes) == missal["acts"], len(nodes)
+assert len({node["line"] for node in nodes.values()}) == missal["lines"]
 
 # A lane is a tradition, and one tradition is one lane. A line drawn on two
 # lanes would be two traditions on the plate whatever the data says.
@@ -280,7 +280,7 @@ for node in nodes.values():
     lanes.setdefault(node["line"], set()).add(node["lane"])
 for line, held in lanes.items():
     assert len(held) == 1, (line, held)
-assert len({next(iter(held)) for held in lanes.values()}) == 17, "two lines share a lane"
+assert len({next(iter(held)) for held in lanes.values()}) == missal["lines"], "two lines share a lane"
 
 # Every node stands where its `pos` says, and the x of that position is monotone
 # in the date: descent is read off the axis, which is why the edges carry no
@@ -298,21 +298,21 @@ for earlier, later in zip(by_date, by_date[1:]):
     else:
         assert placed[earlier] < placed[later], (earlier, later)
 
-# The 1622 Carthusian ordinance names no predecessor; sharing the 1496 witness's
-# use does not make the two a documented sequence.
-assert sum(node["role"] == "root" for node in nodes.values()) == 16
-assert nodes["cartusiense-1620"]["role"] == "root"
+# The 1622 Carthusian ordinance names no predecessor. It follows the Chapter of
+# 1602 in order only, and never the 1496 printing, whose use it merely shares.
+assert sum(node["role"] == "root" for node in nodes.values()) == len(missal["roots"])
 assert nodes["cartusiense-1620"]["date"] == "1622"
-assert not any(child == "cartusiense-1620" for _, child, _ in edges)
+arriving = [(parent, held["descent"]) for parent, child, held in edges if child == "cartusiense-1620"]
+assert arriving == [("cartusiense-capitulum-1602", "line-order")], arriving
 
-# Five lines are ONE station and nothing more -- a use that ended, standing as a
-# terminus. It is the thing the map exists to make visible and the thing a
+# One line is ONE station and nothing more -- the uses exempted in 1570, standing
+# as a terminus. It is the thing the map exists to make visible and the thing a
 # timeline cannot show.
 stations = {}
 for node in nodes.values():
     stations[node["line"]] = stations.get(node["line"], 0) + 1
 alone = sorted(line for line, count in stations.items() if count == 1)
-assert len(alone) == 5, alone
+assert alone == ["exempt-uses"], alone
 for line in alone:
     only = next(name for name, node in nodes.items() if node["line"] == line)
     assert nodes[only].get("terminus") == "true", only
@@ -357,12 +357,12 @@ assert all(nodes[parent]["line"] == nodes[interchanges[0]]["line"] for parent, _
 kinds = {}
 for node in nodes.values():
     kinds[node["station_kind"]] = kinds.get(node["station_kind"], 0) + 1
-assert kinds == {"printed": 25, "promulgated": 34}, kinds
+assert kinds == missal["station_kinds"], kinds
 assert nodes["cartusiense-1620"]["station_kind"] == "promulgated"
 
 # The same shape reads a code, with no lane sharing and no cross-line edge that
 # is not a birth.
-for name, expected in (("code-of-canon-law", 59), ("roman-holy-week", 12)):
+for name, expected in (("code-of-canon-law", 59), ("roman-holy-week", 13)):
     other_nodes, other_edges = read(name)
     assert len(other_nodes) == expected, (name, len(other_nodes))
     for parent, child, attributes in other_edges:
@@ -404,11 +404,18 @@ for line, held in key.items():
 keys = {line: next(iter(held)) for line, held in key.items()}
 lane = {node["line"]: int(node["lane"]) for node in nodes.values()}
 
-# Seventeen lines, and seventeen keys, because six textures times three greys is
+# Twenty lines, and eighteen keys, because six textures times three greys is
 # eighteen. This is the honest claim and the file makes it in as many words: the
-# DASH CHANNEL ALONE separates six, and past eighteen the pairs repeat.
-assert len(keys) == 17, keys
-assert len(set(keys.values())) == 17, "two lines are drawn identically"
+# DASH CHANNEL ALONE separates six, and past eighteen the pairs repeat. Each
+# repeated pair must be named on the sheet.
+assert len(keys) == 20, keys
+assert len(set(keys.values())) == 18, keys
+first = {}
+sheet = open("plates/latin-missal.dot", encoding="utf-8").read()
+for line in sorted(keys, key=lane.get):
+    if keys[line] in first:
+        assert f"{line} = {first[keys[line]]}" in sheet, line
+    first.setdefault(keys[line], line)
 textures = {texture for texture, _ in keys.values()}
 greys = {grey for _, grey in keys.values()}
 assert len(textures) == 6, textures
@@ -438,9 +445,9 @@ for parent, child, attributes in edges:
     assert attributes["strength"] == strength, (child, attributes)
     assert attributes["penwidth"] == width, (child, attributes)
     seen.add(strength)
-# Both tiers this slice has, so the width channel is doing work rather than
-# standing at one value on every edge.
-assert seen == {"stated", "sequence"}, seen
+# All three tiers, so the width channel is doing work rather than standing at
+# one value on every edge.
+assert seen == {"stated", "attributed", "sequence"}, seen
 
 # A solid line carries no dasharray at all: absence is the negative here, as it
 # is everywhere else in the file.
@@ -448,7 +455,7 @@ for _, _, attributes in edges:
     assert ("dasharray" in attributes) == (attributes["texture"] != "solid"), attributes
 PY
 
-# WHAT HAPPENS PAST THE CEILING, which no slice here reaches. Eighteen keys is
+# WHAT HAPPENS PAST THE CEILING. Eighteen keys is
 # the honest ceiling and a nineteenth line has to be drawn like one already on
 # the sheet; the emitter NAMES the pairs rather than claiming a distinction it
 # does not draw. Asserted against the keying itself, since building a
@@ -623,7 +630,7 @@ def readme(path):
     return data, tool.render_readme(data, tool.indexed(data["lines"], "id", "lines")[first["line"]])
 
 
-holy_data, open_slice = readme(holy_week)
+holy_data, holy_readme = readme(holy_week)
 missal_data, withholding_slice = readme(missal)
 law_data, law_readme = readme(law)
 
@@ -631,7 +638,7 @@ law_data, law_readme = readme(law)
 # reader-facing and cannot be fixed from this end -- `emit` sets
 # gc.writeCommitGraph in the repository it writes and local config does not
 # travel with a clone -- and the lt-hist prohibition binds every emitted slice.
-for name, text in (("roman-holy-week", open_slice), ("latin-missal", withholding_slice), ("code-of-canon-law", law_readme)):
+for name, text in (("roman-holy-week", holy_readme), ("latin-missal", withholding_slice), ("code-of-canon-law", law_readme)):
     for phrase in (
         "git config gc.writeCommitGraph false",
         "LOCAL CONFIG DOES NOT",
@@ -668,16 +675,23 @@ for phrase in (
 ):
     assert phrase in withholding_slice, f"latin-missal: the README does not say {phrase!r}"
 
-# AND THE SLICE THAT WITHHOLDS NOTHING SAYS SO, in the other direction. It has
-# no `[withheld]` table at all, so a reader must be told that the silence is a
-# silence and not a withholding -- and must not be handed a rights paragraph
-# about words that are all present.
-assert not any(row.get("withheld") for table in ("units", "departures", "interpretations")
-               for row in holy_data.get(table, []))
+# Holy Week withholds the words of ONE row, the prayer of 1959, and says which.
+held_back = [row["act"] for table in ("units", "departures", "interpretations")
+             for row in holy_data.get(table, []) if row.get("withheld")]
+assert held_back == ["pro-iudaeis-1959"], held_back
+assert f"1 of {len(holy_data['departures'])} departures" in holy_readme, holy_readme
+
+# AND THE SLICE THAT WITHHOLDS NOTHING SAYS SO, in the other direction. Without
+# that row the slice holds back no words, so a reader must be told that the
+# silence is a silence and not a withholding -- and must not be handed a rights
+# paragraph about words that are all present.
+holy_data["departures"] = [row for row in holy_data["departures"] if not row.get("withheld")]
+acts = tool.indexed(holy_data["acts"], "id", "acts")
+open_slice = tool.render_readme(holy_data, tool.indexed(holy_data["lines"], "id", "lines")[acts[tool.topological(acts)[0]]["line"]])
 for phrase in (
     "NOTHING IN THIS SLICE IS WITHHELD",
-    "0 of 38 units",
-    "0 of 42 departures",
+    f"0 of {len(holy_data['units'])} units",
+    f"0 of {len(holy_data['departures'])} departures",
     "the record holds none: nobody has read them",
     "[incipit withheld: <the reason>]",
     "No file in this repository carries that banner",
@@ -698,7 +712,7 @@ PY
 run_tool emit --source "$holy_week" --out emitted >/dev/null
 git --git-dir=emitted show typica:README.md >emitted-readme
 for phrase in 'gc.writeCommitGraph false' 'NOTHING MOVES BETWEEN THIS REPOSITORY' \
-	'NOTHING IN THIS SLICE IS WITHHELD' 'NOT A PUBLICATION CLEARANCE'; do
+	'WORDS ARE MISSING FROM THIS HISTORY ON PURPOSE' 'NOT A PUBLICATION CLEARANCE'; do
 	if ! grep -qF "$phrase" emitted-readme; then
 		echo "the emitted README does not carry: $phrase" >&2
 		exit 1

@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-4.new-york-1892.athanasius-ad-epictetum-5-checked-text-9c18844a"
+edition_id = "edition.nicene-and-post-nicene-fathers.series-2-volume-4.new-york-1892"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces one section of Archibald Robertson's English translation of Athanasius' Letter to Epictetus, published at New York in 1892 in the Nicene and Post-Nicene Fathers, second series, volume IV, which is in the United States public domain by date of publication (the parent facsimile's rights_basis gives the evidence and the reasoning). It is transcribed from page images rendered from the hashed Internet Archive facsimile and contains no Internet Archive markup or text-layer bytes."
+rights_jurisdiction = "United States"
+provenance = "Triptych manual transcription made from the page image of the hashed Internet Archive facsimile ia-facsimile-pdf-d2dde55f, fetched whole and re-hashed on 2026-12-23. The tracked optical text ia-djvu-text-ae54c8ba (lines 86400-86466) was used to find the page and was compared afterwards. Printed page 572, PDF page 668."
+retrieved = "2026-12-23"
+sha256 = "9c18844a2c564beef7634a5647c5a61fcc1c2f3ab95b0687e9c81bb0cdcdf5d5"
+byte_size = 2506
+path = "src/sources/works/nicene-and-post-nicene-fathers/series-2-volume-4/editions/new-york-1892/artifacts/athanasius-ad-epictetum-5-checked-text-9c18844a/athanasius-ad-epictetum-5.txt"
+derived_from = "artifact.nicene-and-post-nicene-fathers.series-2-volume-4.new-york-1892.ia-facsimile-pdf-d2dde55f"
+transformation = "Read the printed page as an image rendered at 300 dots per inch from the hashed facsimile with pdftoppm, cropped to half-columns, and transcribe section 5 with one sentence per LF-terminated UTF-8 line, each prefixed by a braced locator; preserve the printed wording, capitalization, spelling, punctuation, dashes and typographic quotation marks; join line-end hyphenation and close the printer's spaces before punctuation; omit the running head, page number, section number, footnote markers and footnotes."
+indexable = true
+encoding = "utf-8"

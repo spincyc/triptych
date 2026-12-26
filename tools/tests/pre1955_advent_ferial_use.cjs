@@ -50,11 +50,12 @@ function check(key, result, status) {
     status === 'unknown' ? 1 : 0);
 }
 
+// Weekdays that no vigil, feast or octave day takes.
 for (const [key, sunday, feria] of [
-  ['advent-1', '2027-11-28', '2027-11-29'],
-  ['advent-2', '2027-12-05', '2027-12-09'],
-  ['advent-3', '2027-12-12', '2027-12-14'],
-  ['advent-4', '2027-12-19', '2027-12-20']
+  ['advent-1', '2027-11-28', '2027-12-01'],
+  ['advent-2', '2027-12-05', '2033-12-05'],
+  ['advent-3', '2027-12-12', '2030-12-17'],
+  ['advent-4', '2027-12-19', '2027-12-22']
 ]) {
   check(key, day(sunday, key), 'present');
   check(key, day(feria, key), 'omitted');
@@ -137,7 +138,11 @@ for (const unresolved of [undated, wrong]) {
   assert(includesOrdinary(unresolved, 'praefatio/praefatio-diei'));
   assert(!includesOrdinary(unresolved, 'praefatio/praefatio-communis'));
   assert(!includesOrdinary(unresolved, 'praefatio/praefatio-de-ss-trinitate'));
-  for (const element of creedElements) assert(!includesOrdinary(unresolved, 'oblatio/' + element));
+  // Without a date only the heading stands, with the note that the day decides.
+  for (const element of creedElements) {
+    assert.equal(includesOrdinary(unresolved, 'oblatio/' + element),
+      unresolved === undated && element === 'credo-heading', element);
+  }
 }
 
 // The private Mass of the Rosary commemorates Mark and the four martyrs,
@@ -154,7 +159,8 @@ for (let year = 2027; year <= 2036; year++) {
     assert.deepEqual(event.orationGroups.map(group => group.members[0].id.split('/')[2]), expected);
     const appointedMark = event.orationGroups.find(group => group.members[0].id.split('/')[2] === mark).members[0];
     assert.equal(appointedMark.selected.availability, 'held');
-    assert.match(appointedMark.selected.text, /Graciously hear our prayers|May this offering|To thy faithful people/);
+    // The Common of Popes, which the decree of 1942 gave every holy Pope.
+    assert.match(appointedMark.selected.text, /O eternal Shepherd|In Thy loving kindness|Since Thy Church has been nourished/);
   }
 }
 const changedRosary = model.derive({date: '2028-10-07', year, rubrics});

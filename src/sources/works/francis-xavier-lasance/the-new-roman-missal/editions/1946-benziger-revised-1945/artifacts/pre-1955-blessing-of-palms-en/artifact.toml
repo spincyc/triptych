@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.pre-1955-blessing-of-palms-en"
+edition_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Only ordinary integer-numbered pages of the 1946 printing of the Lasance/Walsh 1945 revised edition, without its lettered inserts, under the registered United States nonrenewal finding for A 110108 and A 192159 in src/sources/inventories/lasance-new-roman-missal-rights-v1.toml. Faithful transcription adds no authorship."
+derived_from = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ia-google-facsimile-pdf-4573991d"
+transformation = "Join printed line wraps and line-end hyphenation; set ornamental initials, small capitals and italic words as ordinary letters; write the versicle sign as V. and the response sign as R.; close up spaces before punctuation; omit printed scripture citations and page references. Words, capitals and pointing are as printed. \\n marks the end of a verse line or, doubled, of a paragraph."
+provenance = "1 English texts of the rites before 1955 (the blessing of palms), each read in full on the page images of the identified facsimile by one agent on 2026-12-23. A second agent, without sight of this transcription, read a sample of five texts of the English on the page images. Every word agreed."
+retrieved = "2026-12-23"
+sha256 = "e804db61b6f140e62da360cacc04d99a6fc59c1c3ab799ba1a4eafde2566d2d3"
+byte_size = 401
+path = "src/sources/works/francis-xavier-lasance/the-new-roman-missal/editions/1946-benziger-revised-1945/artifacts/pre-1955-blessing-of-palms-en/text.tsv"
+encoding = "utf-8"
+indexable = true

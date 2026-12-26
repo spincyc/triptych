@@ -366,7 +366,8 @@ def collect(
         for entry, numbering in numbered:
             ref = str(entry["ref"])
             wanted.add(ref)
-            key, ranges, problem = citation(entry, numbering or source, target, tool, titles, edition)
+            key, ranges, problem = citation(
+                divergences.counted(entry), numbering or source, target, tool, titles, edition)
             if not problem:
                 ranges, problem = divergences.apply(entry, ranges)
             if (calendar, ref, key) in seen:

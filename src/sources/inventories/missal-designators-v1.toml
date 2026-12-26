@@ -16,12 +16,96 @@
 # here only under `witnesses`, and receives no designator.
 #
 # `designator` names what the book IS. Limits, cut-off dates, witnesses and
-# inherited material belong in `qualification`. `key` is a stable opaque id
-# (the recension catalog id where one exists); `calendar` is the reader's
+# inherited material belong in `qualification`; `public_note` says for the
+# reader's page what they mean, and is all the page prints. `key` is a stable
+# opaque id (the recension catalog id where one exists); `calendar` is the reader's
 # opaque calendar key, which is not a name and is never displayed as one.
+#
+# What the reader offers of a book is declared, never inferred. Each row holds
+# exactly one of:
+#   capability   "dated"          Masses opened by date or by name (`calendar`)
+#                "formulary"      Masses opened by name only (`calendar`)
+#                "ordinary-only"  its Order of Mass, or a stated part of it,
+#                                 from `<key>-ordo-missae-v1.toml`; no calendar
+#   not_offered  "rights-restricted" | "rights-unresolved" | "no-copy" |
+#                "not-prepared"   why there is nothing to read here
+# `rites` names the rites in the order the "Rites and editions" page prints
+# them; `not_listed` says which books this registry leaves out, and why.
 
 schema = "triptych-missal-designators/v1"
-as_of = "2026-11-14"
+as_of = "2026-12-23"
+
+# --- Rites and uses, in display order ----------------------------------------
+
+[[rites]]
+key = "roman"
+name = "Roman Rite"
+
+[[rites]]
+key = "ambrosian"
+name = "Ambrosian Rite"
+
+[[rites]]
+key = "hispano-mozarabic"
+name = "Hispano-Mozarabic Rite"
+
+[[rites]]
+key = "braga"
+name = "Rite of Braga"
+
+[[rites]]
+key = "dominican"
+name = "Dominican Rite"
+
+[[rites]]
+key = "carmelite"
+name = "Carmelite Rite"
+
+[[rites]]
+key = "carthusian"
+name = "Carthusian Rite"
+
+[[rites]]
+key = "cistercian"
+name = "Cistercian Rite"
+
+[[rites]]
+key = "premonstratensian"
+name = "Premonstratensian Rite"
+
+[[rites]]
+key = "besancon"
+name = "Use of Besançon"
+
+[[rites]]
+key = "bremen"
+name = "Use of Bremen"
+
+[[rites]]
+key = "tarazona"
+name = "Use of Tarazona"
+
+[[rites]]
+key = "paris"
+name = "Use of Paris"
+
+[[rites]]
+key = "toul"
+name = "Use of Toul"
+
+[[rites]]
+key = "beauvais"
+name = "Use of Beauvais"
+
+[[not_listed]]
+subject = "Eastern Catholic and other Eastern books"
+reason = "They are not arranged like a Latin missal. None can be read in this reader."
+source = "guidance/missals.md"
+
+[[not_listed]]
+subject = "Sarum, York and other medieval uses without an official edition"
+reason = "We know of no official edition or act that fixes one book for the use, so it has no entry here."
+source = "guidance/missals.md"
 
 # --- Roman Missal: typical editions and emended reprints --------------------
 
@@ -32,6 +116,7 @@ kind = "typical-edition"
 rite = "roman"
 language = "la"
 year = 1570
+capability = "ordinary-only"
 act = "quo-primum-1570"
 qualification = "Promulgated by Pius V's constitution Quo primum (14 July 1570). A Rome 1570 printing by the Faletti heirs, Variscus and associates and the consortium's Venice 1570 issue are held; whether the Rome copy is the first printing itself is not established."
 sources = [
@@ -50,6 +135,7 @@ kind = "typical-edition"
 rite = "roman"
 language = "la"
 year = 1604
+capability = "ordinary-only"
 act = "cum-sanctissimum-1604"
 qualification = "Clement VIII's emended edition, issued under the constitution Cum sanctissimum (7 July 1604) from the Vatican press."
 sources = [
@@ -65,6 +151,7 @@ kind = "typical-edition"
 rite = "roman"
 language = "la"
 year = 1634
+capability = "ordinary-only"
 act = "si-quid-est-1634"
 qualification = "Urban VIII's emended edition under the brief Si quid est (2 September 1634). No 1634-dated imprint is held; the inspected witness is a Vatican printing of 1635."
 sources = [
@@ -80,6 +167,7 @@ kind = "typical-edition"
 rite = "roman"
 language = "la"
 year = 1900
+not_offered = "no-copy"
 act = "editio-typica-1900"
 qualification = "Known from the 1920 decree, which drew the new edition 'ex altera typica anni 1900'; its own instrument and date are unrecorded and no copy is held."
 sources = [
@@ -94,10 +182,12 @@ kind = "typical-edition"
 rite = "roman"
 language = "la"
 year = 1920
+capability = "dated"
 act = "editio-typica-1920"
 recension = "roman-1920"
 calendar = "roman-pre-1955"
-qualification = "The reader follows the 1920 typical edition in its form before the 1955 reforms. Its principal witness is the Bonn 2004 reprint of a conformed edition printed about 1954. The 1922 Tours printing provides an earlier comparison. Fourteen Latin prayers have been collated to the Bonn witness. Six additional Epiphany Vigil prayers can be read in the wording of Tours. The calendar records witnessed Holy Week readings, dated feasts and chant appointments. Other shared Propers identify the edition that supplies them. The Ordinary draws on an 1861 lay missal, and the calendar uses a simplified precedence table. The corpus has no authenticated Vatican printing of 1920."
+qualification = "The reader follows the 1920 typical edition in its form before the 1955 reforms. Its principal witness is the Bonn 2004 reprint of a conformed edition printed about 1954. Most Latin prayers and chants were compared with it and with an older printing, usually Tours 1922. Texts still open are listed, and shared Propers identify the edition that supplies them. The calendar follows the Kalendarium of the same printing, so feasts entered after 1920 stand in every year. The Popes follow the Common of Supreme Pontiffs of 1942. Holy Week is given as printed before 1956. The Ordinary draws on an 1861 lay missal. The corpus has no authenticated Vatican printing of 1920."
+public_note = "The 1920 typical edition as it stood before the reforms of 1955. The texts follow the Bonn reprint (2004) of a printing of about 1954; most Latin prayers and chants were compared with it and with an older printing, usually Tours 1922, and some are still open. A Proper taken from another edition names it. The calendar is that of the same printing, so feasts entered after 1920 stand in every year. The Popes follow the Common of Supreme Pontiffs of 1942. Holy Week is given as printed before 1956. The Order of Mass draws on a lay missal of 1861. No Vatican printing of 1920 itself was at hand."
 sources = [
   "src/sources/inventories/missal-acquisition-audit-v1.toml#id=missale-romanum-1920-typica",
   "src/sources/calendars/recensions.json#id=roman-1920",
@@ -116,10 +206,12 @@ kind = "typical-edition"
 rite = "roman"
 language = "la"
 year = 1962
+capability = "dated"
 act = "novo-rubricarum-corpore-1962"
 recension = "roman-1962"
 calendar = "roman-1962"
 qualification = "Declared typical on 23 June 1962 (Novo rubricarum corpore). The reader's Canon includes Saint Joseph's name, inserted by the decree of 13 November 1962 (in force 8 December 1962; AAS 54 [1962] 873), a variation within the same edition. Coverage is partial: each body keeps its own witness and rights evidence, and finding-aid, OCR-only and placeholder regions remain."
+public_note = "Declared typical on 23 June 1962 (Novo rubricarum corpore). The Canon has Saint Joseph’s name, added by the decree of 13 November 1962 (in force 8 December 1962; AAS 54 [1962] 873), within the same edition. Not every text is here yet, and some have not been compared with the printed Missal."
 sources = [
   "src/sources/inventories/missal-acquisition-audit-v1.toml#id=missale-romanum-1962-typica",
   "src/sources/calendars/recensions.json#id=roman-1962",
@@ -137,6 +229,7 @@ kind = "typical-edition"
 rite = "roman"
 language = "la"
 year = 1970
+not_offered = "rights-restricted"
 act = "celebrationis-eucharisticae-1970"
 recension = "roman-1970"
 qualification = "Declared typical by the decree Celebrationis eucharisticae (26 March 1970) under Paul VI's constitution Missale Romanum (3 April 1969). A whole copy is registered as a reading witness; its text is not published here."
@@ -153,6 +246,7 @@ kind = "emended-reprint"
 rite = "roman"
 language = "la"
 year = 1971
+not_offered = "rights-restricted"
 act = "reimpressio-emendata-1971"
 recension = "roman-1971-reimpressio-emendata"
 qualification = "Known from the printing history of the 2002 edition; its instrument is unrecorded and no copy is held."
@@ -168,6 +262,7 @@ kind = "typical-edition"
 rite = "roman"
 language = "la"
 year = 1975
+not_offered = "rights-restricted"
 act = "de-editione-typica-altera-1975"
 recension = "roman-1975-editio-typica-altera"
 qualification = "Declared typical by the decree of 27 March 1975 (Prot. 1970/74). Only an Ordo Missae fragment is located; no whole copy is held."
@@ -183,6 +278,7 @@ kind = "typical-edition"
 rite = "roman"
 language = "la"
 year = 2002
+not_offered = "rights-restricted"
 act = "de-editione-typica-tertia-2000"
 recension = "roman-2002-editio-typica-tertia"
 qualification = "Approved on 10 April 2000 and declared typical by the decree of 20 April 2000 (Prot. 143/00/L); published in 2002. A restricted secondary digital reproduction is registered, not an authenticated printed copy."
@@ -199,10 +295,12 @@ kind = "emended-reprint"
 rite = "roman"
 language = "la"
 year = 2008
+capability = "dated"
 act = "reimpressio-emendata-2008"
 recension = "roman-2008-reimpressio-emendata"
 calendar = "postconciliar"
 qualification = "The 2008 corrected reprint of the third typical edition, expressly not a new typical edition (Prot. 652/08/L). The reader's calendar also carries later decreed inscriptions recorded in the source, such as Mary, Mother of the Church (2018). No copy of the 2008 altar book is held: Latin bodies come from identified sources and only some are attested to the target, and English is historical or project-study translation, not the approved 2011 text."
+public_note = "The 2008 corrected reprint of the third typical edition, not a new typical edition (Prot. 652/08/L). The calendar also has later feasts, such as Mary, Mother of the Church (2018). No copy of the 2008 altar book was at hand: the Latin comes from other named sources, and only some of it is confirmed for this book. The English is historical or our own translation for study, not the approved text of 2011."
 sources = [
   "src/sources/inventories/missal-acquisition-audit-v1.toml#id=missale-romanum-2008-reimpressio",
   "src/sources/calendars/recensions.json#id=roman-2008-reimpressio-emendata",
@@ -222,6 +320,7 @@ kind = "approved-translation"
 rite = "roman"
 language = "en-US"
 year = 2011
+not_offered = "rights-restricted"
 recension = "roman-missal-en-us-2011"
 qualification = "English translation according to the third typical edition, approved by the United States bishops and confirmed by the Apostolic See. Only a publisher preview and an unidentified digital printing are registered; its text is not published here. No separate act row is recorded."
 sources = [
@@ -240,6 +339,7 @@ kind = "approved-translation"
 rite = "roman"
 language = "es-US"
 year = 2018
+not_offered = "rights-restricted"
 recension = "roman-missal-es-us-2018"
 qualification = "The Misal Romano, Tercera Edición: the Mexican Spanish translation according to the third typical edition, with the United States adaptations and proper texts, confirmed by the Congregation for Divine Worship on 1 July 2016 (Prot. n. 170/14) and required from 2 December 2018. Two publisher previews are registered. The complete book remains uncollated and its Spanish text is not published here. No separate act row is recorded."
 sources = [
@@ -255,6 +355,7 @@ kind = "approved-translation"
 rite = "roman"
 language = "cu"
 year = 1631
+not_offered = "no-copy"
 qualification = "Levaković's revision, prescribed by Urban VIII's brief Ecclesia catholica (29 April 1631) for the Slavonic books of Dalmatia. Known from a reproduced source; no copy is held. No separate act row is recorded."
 sources = ["src/sources/inventories/western-eucharistic-books-timeline-v1.toml#id=slavonic-roman-1631"]
 
@@ -265,6 +366,7 @@ kind = "approved-translation"
 rite = "roman"
 language = "cu"
 year = 1893
+not_offered = "not-prepared"
 act = "slavonico-1893"
 qualification = "Parčić's edition in Glagolitic type, Rome 1893, approved on 25 January 1893; a celebrant's book in another language, not an independent Latin typical edition. The act history records it only as a printed station."
 sources = [
@@ -280,6 +382,7 @@ kind = "approved-translation"
 rite = "roman"
 language = "pl"
 year = 1986
+not_offered = "no-copy"
 qualification = "First complete Polish edition, with its regional calendar and proper texts; approved in 1983 and confirmed in 1984. Known from a contemporary official account; the book is not held or inspected. No separate act row is recorded."
 sources = ["src/sources/inventories/western-eucharistic-books-timeline-v1.toml#id=polish-diocesan-missal-1986"]
 
@@ -290,6 +393,7 @@ kind = "approved-adaptation"
 rite = "roman"
 language = "fr"
 year = 1988
+not_offered = "no-copy"
 qualification = "Approved by the Congregation for Divine Worship on 30 April 1988 (Prot. 1520/85): the adapted Order of Mass with introduction, calendar and proper Masses. The printed book's identity and later revisions are unestablished; no copy is held. No separate act row is recorded."
 sources = ["src/sources/inventories/western-eucharistic-books-timeline-v1.toml#id=roman-zaire-1988"]
 
@@ -300,6 +404,7 @@ kind = "approved-adaptation"
 rite = "roman"
 language = "en"
 year = 2015
+not_offered = "no-copy"
 qualification = "The Roman Missal adapted for the Personal Ordinariates with Anglican liturgical patrimony, approved on 27 May 2015 and in use from 29 November 2015. Known from official notices; no copy is held. No separate act row is recorded."
 sources = ["src/sources/inventories/western-eucharistic-books-timeline-v1.toml#id=divine-worship-2015"]
 
@@ -312,6 +417,7 @@ kind = "typical-edition"
 rite = "ambrosian"
 language = "la"
 year = 1902
+not_offered = "no-copy"
 qualification = "Milan, Agnelli, 1902, under Cardinal Ferrari; known from later conformed printings (Schuster's 1954 decree reports a censor's certificate of conformity to it) and the 1913 Ratti-Magistretti collation. Its instrument is unrecorded and the book itself is not held. No separate act row is recorded."
 sources = [
   "src/sources/inventories/eucharistic-stages/ambrosian.json#id=ambrosian-1902",
@@ -326,6 +432,7 @@ kind = "use-edition"
 rite = "ambrosian"
 language = "la"
 year = 1976
+not_offered = "no-copy"
 qualification = "First edition reformed after the Second Vatican Council: reformed Latin texts confirmed by the Sacred Congregation for Divine Worship on 30 November 1974 (Prot. 2347/74) and promulgated by Cardinal Colombo on 11 April 1976, obligatory from 14 November 1976; first printed in Italian. Its Latin book of 1981 adds changes promulgated by Cardinal Martini on 8 September 1981; whether that is a distinct state is unestablished. No copy is registered. No separate act row is recorded."
 sources = [
   "src/sources/inventories/eucharistic-stages/ambrosian.json#id=ambrosian-1974-approved",
@@ -341,6 +448,7 @@ kind = "use-edition"
 rite = "ambrosian"
 language = "la"
 year = 2024
+not_offered = "rights-restricted"
 qualification = "Second Latin typical text and its Italian translation, approved together by the Dicastery for Divine Worship on 7 December 2023, promulgated by Archbishop Delpini and in force from 17 November 2024; the Latin book followed in 2026. Only the Italian front matter is registered, and the publisher reserves republication. No separate act row is recorded."
 sources = [
   "src/sources/inventories/eucharistic-stages/ambrosian.json#id=ambrosian-2024-second",
@@ -356,6 +464,7 @@ kind = "use-edition"
 rite = "hispano-mozarabic"
 language = "la"
 year = 1991
+not_offered = "no-copy"
 qualification = "The reformed Missale Hispano-Mozarabicum in two complementary volumes, 1991 and 1994. The Congregation for Divine Worship approved its introduction, Order and Temporal ad interim in 1988; the later confirmation is recorded only in outline. No copy is held. No separate act row is recorded."
 sources = [
   "src/sources/inventories/western-eucharistic-books-timeline-v1.toml#id=hispano-mozarabic-1991-1994",
@@ -369,6 +478,7 @@ kind = "typical-edition"
 rite = "braga"
 language = "la"
 year = 1924
+not_offered = "not-prepared"
 act = "decretum-missalis-bracarensis-1924"
 qualification = "Approved by Pius XI's bull Inter multiplices gravesque curas (8 December 1924) and declared typical by the Sacred Congregation of Rites on 9 December 1924; printed at the Vatican Polyglot Press. The held copy has supplements bound in to 1961."
 sources = [
@@ -384,6 +494,7 @@ kind = "use-edition"
 rite = "dominican"
 language = "la"
 year = 1604
+capability = "ordinary-only"
 act = "praedicatorum-xavierre-1604"
 qualification = "Revised under Master General Jeronimo Xavierre and approved by apostolic authority. A 1603 setting is also held, and the records disagree whether it is a separate stage."
 sources = ["src/sources/inventories/latin-missal-acts-v1.toml#id=praedicatorum-xavierre-1604"]
@@ -399,6 +510,7 @@ kind = "use-edition"
 rite = "carmelite"
 language = "la"
 year = 1621
+not_offered = "not-prepared"
 act = "carmelitarum-capitulum-1621"
 qualification = "Issued by decree of the General Chapter at the order of Prior General Sebastiano Fantoni; printed at Venice by the Giunta."
 sources = ["src/sources/inventories/latin-missal-acts-v1.toml#id=carmelitarum-capitulum-1621"]
@@ -411,6 +523,7 @@ kind = "use-edition"
 rite = "carthusian"
 language = "la"
 year = 1627
+not_offered = "not-prepared"
 act = "cartusiense-1620"
 qualification = "Issued under the ordinance of the General Chapter of 1622 (Bruno d'Haffringues) and printed at Lyon in 1627; the act's identifier keeps the scan's 1620 label."
 sources = ["src/sources/inventories/latin-missal-acts-v1.toml#id=cartusiense-1620"]
@@ -423,6 +536,7 @@ kind = "use-edition"
 rite = "carthusian"
 language = "la"
 year = 1679
+not_offered = "no-copy"
 act = "cartusiense-capitulum-1679"
 qualification = "Issued by ordinance of the General Chapter of 1677 under Innocent Le Masson. The located copy is not registered here."
 sources = [
@@ -447,6 +561,7 @@ kind = "use-edition"
 rite = "dominican"
 language = "la"
 year = 1553
+capability = "ordinary-only"
 qualification = "Venice, Giunta, 1553. Its title page (BSB canvas 5) states that it was reformed according to the decrees of the General Chapter held at Salamanca in 1551 and approved by apostolic authority; the Master General Franciscus Romaeus's letter and a brief of Julius III of 1552 follow the title. No separate act row is recorded."
 sources = [
   "src/sources/works/order-of-preachers/missale/editions/1553-venice-giunta/edition.toml",
@@ -461,6 +576,7 @@ kind = "use-edition"
 rite = "cistercian"
 language = "la"
 year = 1487
+not_offered = "not-prepared"
 qualification = "Strasbourg, Grüninger, 4 September 1487. Its opening mandate of Abbot Johannes of Cîteaux, dated 3 October 1486, orders corrected books under the authority of the General Chapter. No separate act row is recorded."
 sources = [
   "src/sources/works/cistercian-order/missale-cisterciense/editions/1487-strasbourg/edition.toml",
@@ -475,6 +591,7 @@ kind = "use-edition"
 rite = "cistercian"
 language = "la"
 year = 1606
+not_offered = "not-prepared"
 qualification = "Paris, Marnef and Cavellat, 1606. Its title page (BSB canvas 1) states that it follows the decrees of the General Chapter, and its Annotanda (canvases 27-28) cite the chapters of 1601 and 1605. No separate act row is recorded."
 sources = [
   "src/sources/works/cistercian-order/missale-cisterciense/editions/paris-marnef-cavellat-1606/edition.toml",
@@ -489,6 +606,7 @@ kind = "use-edition"
 rite = "cistercian"
 language = "la"
 year = 1657
+not_offered = "not-prepared"
 qualification = "Paris, Cramoisy, 1657. Its title page (file 0005) states issue by authority of the superiors, and Abbot Claude Vaussin's mandate, signed at Paris on 3 July 1655 (files 0007-0008), precedes the text. A second setting of the same year is held and its relation is unresolved. No separate act row is recorded."
 sources = [
   "src/sources/works/cistercian-order/missale-cisterciense/editions/paris-cramoisy-1657/edition.toml",
@@ -506,6 +624,7 @@ kind = "use-edition"
 rite = "premonstratensian"
 language = "la"
 year = 1936
+not_offered = "rights-unresolved"
 qualification = "Mechelen, Dessain, 1936, issued by authority of Abbot General Gummarus Crets and the General Chapter of 1934, as its title page and its preface of 2 September 1936 state. The copy read is recorded by hash in the timeline inventory, not registered in the source library. No separate act row is recorded."
 sources = [
   "src/sources/inventories/western-eucharistic-books-timeline-v1.toml#id=premon-1936",
@@ -519,6 +638,7 @@ kind = "use-edition"
 rite = "ambrosian"
 language = "la"
 year = 1640
+not_offered = "not-prepared"
 act = "ambrosianum-mediolani-1640"
 qualification = "Milan, Sirturus, 1640, issued under Cardinal Cesare Monti, Archbishop of Milan, by his letter to the clergy printed at the head of the book. The act history records it only as a printed station."
 sources = ["src/sources/works/archdiocese-of-milan/missale-ambrosianum/editions/milan-sirturi-1640/edition.toml"]
@@ -531,6 +651,7 @@ kind = "use-edition"
 rite = "ambrosian"
 language = "la"
 year = 1712
+capability = "ordinary-only"
 qualification = "Milan, de Sirturis, 1712. Its title page (leaf n10) states recognition by the authority of Cardinal Giuseppe Archinto, Archbishop of Milan, whose letter follows; the held copy has Masses of 1733 bound in by order of his successor Benedetto Odescalchi. No separate act row is recorded."
 sources = ["src/sources/works/archdiocese-of-milan/missale-ambrosianum/editions/milan-de-sirturis-1712/edition.toml"]
 witnesses = ["edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"]
@@ -542,6 +663,7 @@ kind = "use-edition"
 rite = "besancon"
 language = "la"
 year = 1485
+not_offered = "not-prepared"
 qualification = "Salins, 1485. Its printers' notice (image 267) declares the express mandate of Archbishop Charles de Neufchâtel and conformity to the customary of Besançon; no separately dated instrument is located. No separate act row is recorded."
 sources = [
   "src/sources/works/archdiocese-of-besancon/missale-bisuntinense/editions/1485-salins-des-pres-bigot-bodram/edition.toml",
@@ -556,6 +678,7 @@ kind = "use-edition"
 rite = "bremen"
 language = "la"
 year = 1511
+not_offered = "not-prepared"
 qualification = "Strasbourg, Beck, 12 September 1511. Archbishop Johannes of Bremen's commission of 31 August 1511, printed on the title verso (PDF page 6), wills and assents to the printing. No separate act row is recorded."
 sources = ["src/sources/works/archdiocese-of-bremen/missale-bremense/editions/1511-strasbourg-beck/edition.toml"]
 witnesses = ["edition.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck"]
@@ -567,6 +690,7 @@ kind = "use-edition"
 rite = "tarazona"
 language = "la"
 year = 1500
+not_offered = "not-prepared"
 qualification = "Pamplona, Brocar, 13 February 1500. Its colophon (PDF page 656) attributes the printing to the mandate of Bishop Guillermus Raymundus de Moncada and the cathedral chapter. The held copy lacks some leaves. No separate act row is recorded."
 sources = [
   "src/sources/works/diocese-of-tarazona/missale-tirasonense/editions/1500-pamplona-brocar/edition.toml",
@@ -581,6 +705,7 @@ kind = "use-edition"
 rite = "paris"
 language = "la"
 year = 1738
+not_offered = "not-prepared"
 qualification = "Paris, 1738. Its title page (Google Books page PA3) names Archbishop Charles-Gaspard-Guillaume de Vintimille, under whose authority and with the cathedral chapter's consent it is issued. Only declared page images are held. No separate act row is recorded."
 sources = [
   "src/sources/works/diocese-of-paris/missale-parisiense/editions/1738-paris-bibliopolae/edition.toml",
@@ -595,6 +720,7 @@ kind = "use-edition"
 rite = "toul"
 language = "la"
 year = 1750
+not_offered = "not-prepared"
 qualification = "Toul, 1750. Its title page (view 11) states the cathedral chapter's consent, and Bishop Scipion-Jérôme Bégon's letter, signed at Toul on 17 September 1750 (views 13-17), mandates its use and reports changed collects, prefaces and readings. No separate act row is recorded."
 sources = [
   "src/sources/works/diocese-of-toul/missale-tullense/editions/1750-toul/edition.toml",
@@ -609,6 +735,7 @@ kind = "use-edition"
 rite = "beauvais"
 language = "la"
 year = 1756
+not_offered = "not-prepared"
 qualification = "Paris and Beauvais, Desaint, 1756. Its title page (image 9) states episcopal authority and chapter consent, and Bishop Étienne-René Potier de Gesvres's mandate of 19 April 1756 (images 11-14) directs those bound to the Beauvais Office to use it. No separate act row is recorded."
 sources = ["src/sources/works/diocese-of-beauvais/missale-bellovacense/editions/1756-paris-beauvais-desaint/edition.toml"]
 witnesses = ["edition.diocese-of-beauvais.missale-bellovacense.paris-beauvais-desaint-1756"]

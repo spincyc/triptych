@@ -8,6 +8,15 @@ three declared outputs of one `publication.toml` owner:
 
 Check actual source entrypoints, ordered components, dependencies, chronology,
 metadata, and the upstream research, study, synthesis, and homily review closure.
+The content is accepted, so the first
+whole-library check of the run follows: `artifact-gates` builds the strict source
+projection once. Do not build it here as well, unless the packet carries a
+`source-projection-strict` failure. Then find the cause first. A source file that
+Git ignores and this checkout lacks is restored from the artifact store or its
+recorded address, and checked against its record's SHA-256. A fault in another
+guide or in a record this leaf does not bind is reported to the operator with its
+exact text; do not edit another guide. Build the projection once to confirm.
+
 Do not change accepted prose or evidence here. Report a source, schema, or
 evidence defect to its earliest affected owner for fresh dependent review;
 never refresh a seal to conceal changed inputs. Record concrete validation

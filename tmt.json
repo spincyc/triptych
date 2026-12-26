@@ -12,7 +12,7 @@
         "source-library"
       ],
       "stage": "draft",
-      "usage": "act-history {check,graph,structure,plate,commonality,emit,catalogue,corpus,compare,publish-repo} [--source PATH] [--out PATH] [--comparison ID] [--check] [--preview] [--json]"
+      "usage": "act-history {check,graph,structure,plate,commonality,emit,catalogue,corpus,compare,mass,publish-repo} [--source PATH] [--out PATH] [--comparison ID] [--check] [--preview] [--json]"
     },
     "artifact-store": {
       "idempotent": true,
@@ -782,7 +782,7 @@
         "papal-documents"
       ],
       "stage": "draft",
-      "usage": "source-library {validate,fingerprint,uses,impact,search}"
+      "usage": "source-library {validate,prepare,fingerprint,uses,impact,search}"
     },
     "source-reader": {
       "idempotent": true,

@@ -1,0 +1,30 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/main.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STU-01",
+      "note": "The joining claim stands in the second paragraph of section 40, marked as what Luke and Paul suggest when read together. It returns at the turn to the adoption, in 'Mother of the members' (Augustine, De sancta virginitate 5-6; Lumen gentium 53), at the Spirit's cry, in the ending and in the Moral sense. The 'deciding step' cell answers both halves of its question.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-02",
+      "note": "The claim of independence is gone. Section 40 ties the Alleluia verse and Isaiah's names to Bede's account and says what remains if Lapide is right; the comparison says the same, and the Moral sense names Bede.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-03",
+      "note": "The row now reports what each of three prayers says of Mary; the Communicantes says that her virginity brought forth the Saviour.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-04",
+      "note": "All listed instances are rewritten with the texts or the thought as subject, without a repeated formula, and the two table cells carry no name. A search of the sections finds no other instance outside the translation note and the appendices.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Advisories: STU-05 to STU-10, STU-12 and STU-13 cleared; STU-11 (Council of Ephesus) left, since it needs a source not bound to the leaf. On STU-12: the Migne text of Ambrose II.53 that the study cites reads 'verba prophetarum' where the Vienna text has 'verba pastorum', so the study now reports only what he says of the shepherds themselves and drops the remark about their words. Length: about 10,950 words of exposition by wc on the TeX, against 10,624 before by the same count, so the repairs added about 330 words net after cuts elsewhere; the added words are almost all in the third interpretation, which had to gain an argument. Cut to make room: Augustine and Chrysostom on 'receive' (Gal 4:5), and parts of the passages on Sedulius, Bernard on Christmas Eve, the solemn blessing in the second interpretation, and Augustine on John. Lumen gentium 53 (English and Latin) and Marialis cultus 5 (Latin) were read in fresh copies whose hashes matched, then deleted. References changed: De sancta virginitate 5-6, and the English of Lumen gentium identified. research/production-review.md and generation-metadata.tex updated; no other research, appointed-text, instance or source record was changed. No native print, public site, test suite or browser product was run.",
+  "stage": "author-study",
+  "summary": "The four blocking findings of the study review are repaired in the expansive study: the third interpretation states and develops what joins Mary's pondering to her motherhood of the adopted, the Bede and Lapide disagreement is given its consequence, the Communicantes is reported as it speaks, and every inference is worded without the study as its subject. All advisories except STU-11 are cleared, STU-12 with one difference explained in the notes. Leaf-scoped validators pass and the web probe has all fourteen text anchors."
+}

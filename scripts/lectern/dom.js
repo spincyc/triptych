@@ -17,8 +17,10 @@ class Node {
     this.childNodes = [];
     this.parentNode = null;
   }
+  get parentElement() { return this.parentNode && this.parentNode.nodeType === 1 ? this.parentNode : null; }
   get firstChild() { return this.childNodes[0] || null; }
   get lastChild() { return this.childNodes[this.childNodes.length - 1] || null; }
+  get parentElement() { return this.parentNode && this.parentNode.nodeType === 1 ? this.parentNode : null; }
   get children() { return this.childNodes.filter((one) => one.nodeType === 1); }
   get textContent() { return this.childNodes.map((one) => one.textContent).join(''); }
   set textContent(value) {
@@ -260,7 +262,7 @@ function read(root) {
       if (node.dataset && node.dataset.cycle) inner.classes.push('cycle-' + node.dataset.cycle);
       // The browser closes routine translation research by default. The
       // terminal's Study asks the same owner for an explicitly open disclosure.
-      const apparatus = ['translation-apparatus', 'source-citation-apparatus', 'source-local-actor-quotation']
+      const apparatus = ['source-citation-apparatus', 'source-local-actor-quotation']
         .find((name) => names.includes(name));
       if (node.tagName === 'DETAILS' && apparatus && !node.hasAttribute('open')) {
         inner.classes.push(apparatus + '-closed');

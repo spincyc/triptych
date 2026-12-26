@@ -232,6 +232,39 @@ class TestExpression(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "stale unit review"):
             self.evaluate()
 
+    def test_a_withdrawn_translation_keeps_its_unit_and_changes_the_signature(self):
+        self.sign()
+        self.edge = {}
+        def evaluate():
+            return queue.expression_progress(self.root, self.row, self.library, self.edge, self.non, withdrawn=gone)
+        gone = {}
+        with self.assertRaisesRegex(ValueError, "binds a passage without|lacks inspected text"):
+            evaluate()
+        gone = {self.passage: {"replaced_by": "passage.b.question", "reason": "It reverses the meaning."}}
+        with self.assertRaisesRegex(ValueError, "stale unit review checksum") as stale:
+            evaluate()
+        self.row["review_sha256"] = str(stale.exception)[-64:]
+        result = evaluate()
+        self.assertEqual(result["withdrawn"], {"1": [self.passage]})
+        self.assertEqual((result["admitted"], result["state"]), ({}, "all-units-and-edges-verified"))
+
+    def test_a_chapter_cut_finer_keeps_its_old_passage_and_its_whole_roster(self):
+        self.sign()
+        old = "passage.a.chapter"
+        path = self.root / "passages/chapter.toml"
+        path.write_text(f'id="{old}"\nedition_id="edition.a"\nlocus="1"\nstates=["inspected","verified"]\ntext="Retained words."\n')
+        with self.assertRaisesRegex(ValueError, "omits edition passage"):
+            self.evaluate()
+        review = {"passage_id": old, "passage_sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+                  "disposition": "redundant-container", "basis": "The finer passage carries the words."}
+        self.assertIn(review["disposition"], queue.SETTLED)
+        self.non[old] = review
+        with self.assertRaisesRegex(ValueError, "stale unit review checksum") as stale:
+            self.evaluate()
+        self.row["review_sha256"] = str(stale.exception)[-64:]
+        result = self.evaluate()
+        self.assertEqual((result["admitted"], result["state"]), ({"1": [self.passage]}, "all-units-and-edges-verified"))
+
     def test_native_review_signs_distinct_evidence_and_preserves_canonical_summary(self):
         finding = {"passage_id": self.passage, "passage_sha256": self.sha[self.passage],
                    "work_id": "work.a", "edition_id": "edition.a", "locus": "1",

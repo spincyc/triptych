@@ -179,18 +179,18 @@ try {
     assert.ok(value.collectAbsences.includes('en:absent-in-witness'), JSON.stringify({ absences: value.collectAbsences, collect: value.collect }));
   }
   await visit(); const read = await capture(); partial(read);
-  const allSoulsPack = 'structure/propers/mass-packs/roman-1962/' + Payload.bucketName(key, 16) + '.json.gz';
+  const allSoulsPack = 'structure/propers/mass-packs/roman-1962/' + Payload.bucketName(key, Payload.DEFAULT_PACK_BUCKETS) + '.json.gz';
   assert.equal(read.loads['structure/propers/reader/roman-1962.json.gz'], 1);
   assert.equal(read.loads[allSoulsPack], 1);
   assert.equal(read.loads['structure/propers/roman-1962.json.gz'] || 0, 0);
-  assert.equal(read.loads['structure/ordinary/roman-1962.json'] || 0, 0);
+  assert.equal(read.loads['structure/ordinary/roman-1962.json.gz'] || 0, 0);
   assertions.push('split All Souls first-form Read accepts partial Caswall and preserves the Collect absence');
 
   await click('[data-reader-action="mode"]'); await click('[data-mode="missal"]'); await ready();
   const missal = await capture(); partial(missal);
   assert.equal(missal.state.requestedMode, 'missal'); assert.equal(missal.state.languages.ordinary, 'en');
   assert.equal(missal.loads['structure/propers/roman-1962.json.gz'] || 0, 0);
-  assert.equal(missal.loads['structure/ordinary/roman-1962.json'], 1);
+  assert.equal(missal.loads['structure/ordinary/roman-1962.json.gz'], 1);
   assert.ok(missal.ordinary.some(selected => selected.availability === 'held'));
   assert.ok(missal.ordinary.every(selected => selected.sourceId !== caswall));
   assert.equal(missal.focus, 'mode');

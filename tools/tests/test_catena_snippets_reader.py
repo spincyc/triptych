@@ -110,6 +110,13 @@ Object.isFrozen(source.physical_line_ranges[0])}));''')
         self.assertIsNone(self.probe(expression='process.stdout.write(JSON.stringify(M.sourceRecord(body)));'))
 
 
+def plain_index():
+    """The published index, sending the page to the chapter and text files given here, not to its packs."""
+    from ._product_data import data_file
+    index = json.loads(data_file('structure/catena/index.json').read_text(encoding='utf-8'))
+    return json.dumps({key: value for key, value in index.items() if key not in ('chapter_packs', 'text_parts')})
+
+
 @unittest.skipUnless(NODE and shutil.which('chromium'), 'Chromium and Node are required')
 class SnippetBrowserTest(unittest.TestCase):
     def test_late_body_uses_the_new_focus_without_reusing_old_excerpts(self):
@@ -121,16 +128,17 @@ class SnippetBrowserTest(unittest.TestCase):
         identifier = spine['fragments'][0]['id']
         path = 'src/web/data/structure/catena/text/' + identifier + '.json'
         route = '/src/web/browser/catena/index.html?data=/src/web/data#book=Gen&chapter=1&bible=douay-rheims&verses=3'
-        opened = "document.querySelector('.author-body').open=true;document.querySelector('.fragment-body').open=true"
-        plan = {'responses': {'src/web/data/structure/catena/01-gen/001.json': json.dumps(spine),
+        opened = "document.querySelector('.passage-toggle[aria-expanded=false]')?.click()"
+        plan = {'responses': {'src/web/data/structure/catena/index.json': plain_index(),
+                              'src/web/data/structure/catena/01-gen/001.json': json.dumps(spine),
                               path: json.dumps(PAYLOAD)},
                 'delays': [{'match': path, 'ms': 500}], 'acts': [
             {'do': 'navigate', 'url': route},
-            cdp.wait("document.querySelector('#reading[aria-busy=false] .fragment-body')"),
+            cdp.wait("document.querySelector('#reading[aria-busy=false] .passage-toggle')"),
             cdp.act(opened),
             cdp.wait("document.querySelector('.fragment-text').textContent==='Loading…'"),
-            cdp.act("document.querySelector('#verse-input').value='8';document.querySelector('#passage-focus').requestSubmit()"),
-            cdp.wait("location.hash.includes('verses=8') && document.querySelector('#reading[aria-busy=false] .fragment-body')"),
+            cdp.act("document.querySelector('#reference-input').value='Genesis 1:8';document.querySelector('#reference-form').requestSubmit()"),
+            cdp.wait("location.hash.includes('verses=8') && document.querySelector('#reading[aria-busy=false] .passage-toggle')"),
             cdp.act(opened),
             cdp.wait("document.querySelector('.fragment-text').textContent.includes('Context after.')"),
             cdp.act("({text:document.querySelector('.fragment-text').textContent,excerpts:document.querySelectorAll('.snippet-text').length,context:document.querySelectorAll('.fragment-context').length})", 'fresh')
@@ -142,6 +150,46 @@ class SnippetBrowserTest(unittest.TestCase):
             result = cdp.drive(plan)
         self.assertEqual(result['fresh'], {'text': TEXT, 'excerpts': 0, 'context': 0})
 
+    def linked(self, *acts, wait=0):
+        """Open the address of one Latin passage, longer than the screen, and return what the acts report."""
+        from . import _cdp_drive as cdp
+        from .test_catena_passage_readers import SPINE
+        path = 'src/web/data/structure/catena/text/fixture.touching.json'
+        plan = {'responses': {'src/web/data/structure/catena/index.json': plain_index(),
+                              'src/web/data/structure/catena/01-gen/001.json': json.dumps(SPINE),
+                              path: json.dumps({'text': 'Non sumus nos, sed ejus gratia. ' * 200, 'basis': 'Synthetic.'})},
+                'delays': [{'match': path, 'ms': wait}], 'acts': [
+            {'do': 'navigate', 'url': '/src/web/browser/catena/index.html?data=/src/web/data'
+                                      '#book=Gen&chapter=1&bible=douay-rheims&at=fixture.touching'},
+            cdp.wait("document.querySelector('.fragment-text[lang=la]')?.textContent.includes('sumus')"), *acts]}
+        SCRATCH.mkdir(parents=True, exist_ok=True)
+        harness = cdp.HARNESS.replace("join(tmpdir(), 'triptych-truthfulness-')",
+                                     "join(ROOT, '.scratch/lane-snippet-browser/chrome-')")
+        with patch.object(cdp, 'SCRATCH', SCRATCH), patch.object(cdp, 'HARNESS', harness):
+            return cdp.drive(plan)
+
+    def test_a_linked_passage_gets_its_words_without_moving_the_page(self):
+        from . import _cdp_drive as cdp
+        moved = self.linked(cdp.act("""new Promise((done) => { const seen = [];
+          new PerformanceObserver((all) => { for (const one of all.getEntries())
+            seen.push([one.value, one.sources.map((s) => s.node && s.node.className)]); }).observe({ type: 'layout-shift', buffered: true });
+          setTimeout(() => done(seen), 400); })""", 'moved'), wait=900)['moved']
+        self.assertLess(sum(value for value, _ in moved), 0.02, moved)
+
+    def test_latin_is_printed_in_the_letters_of_the_record(self):
+        from . import _cdp_drive as cdp
+        wide = self.linked(cdp.act("""(async () => {
+          const face = new FontFace('EB Garamond', 'url(/release/public-alpha/assets/fonts/ebgaramond-regular-latin.woff2)');
+          document.fonts.add(await face.load());
+          const wide = (word, lang) => { const one = document.createElement('span');
+            if (lang) one.lang = lang;
+            one.textContent = word; one.style.position = 'absolute'; one.style.fontFamily = 'EB Garamond';
+            document.querySelector('.fragment-text[lang=la]').appendChild(one);
+            return one.getBoundingClientRect().width; };
+          return { latin: wide('sumus'), plain: wide('sumus', 'en'), changed: wide('svmvs', 'en') }; })()""", 'wide'))['wide']
+        self.assertNotEqual(wide['plain'], wide['changed'], 'the face under test did not load')
+        self.assertEqual(wide['latin'], wide['plain'])
+
     def test_excerpts_context_keyboard_history_and_print_use_the_same_exact_text(self):
         from . import _cdp_drive as cdp
         from .test_catena_passage_readers import SPINE
@@ -151,19 +199,20 @@ class SnippetBrowserTest(unittest.TestCase):
         spine['fragments'][0]['acknowledgement'] = PAYLOAD['acknowledgement']
         identifier = spine['fragments'][0]['id']
         responses = {
+            'src/web/data/structure/catena/index.json': plain_index(),
             'src/web/data/structure/catena/01-gen/001.json': json.dumps(spine),
             'src/web/data/structure/catena/text/' + identifier + '.json': json.dumps(PAYLOAD)}
         route = '/src/web/browser/catena/index.html?data=/src/web/data#book=Gen&chapter=1&bible=douay-rheims&verses=3'
-        opened = "document.querySelector('.author-body').open=true;document.querySelector('.fragment-body').open=true"
+        opened = "document.querySelector('.passage-toggle[aria-expanded=false]')?.click()"
         snapshot = """({excerpt:document.querySelector('.snippet-text')?.textContent,
 context:document.querySelector('.fragment-context > .fragment-text')?.textContent,
 contextOpen:document.querySelector('.fragment-context')?.open,
 label:document.querySelector('.fragment-context > summary')?.textContent,
-credit:document.querySelector('.fragment-acknowledgement')?.textContent,
-script:!!document.querySelector('.fragment-body script')})"""
+credit:document.querySelector('.passage-source')?.textContent,
+script:!!document.querySelector('.passage-body script')})"""
         plan = {'responses': responses, 'acts': [
             {'do': 'navigate', 'url': route},
-            cdp.wait("document.querySelector('#reading[aria-busy=false] .fragment-body')"),
+            cdp.wait("document.querySelector('#reading[aria-busy=false] .passage-toggle')"),
             cdp.act("document.querySelectorAll('.fragment-snippets').length", 'lazy'),
             cdp.act(opened), cdp.wait("document.querySelector('.fragment-context')"),
             cdp.act(snapshot, 'excerpt'), cdp.act("document.querySelector('.fragment-context > summary').focus()"),
@@ -172,11 +221,11 @@ script:!!document.querySelector('.fragment-body script')})"""
             {'do': 'media', 'media': 'print'},
             cdp.act("getComputedStyle(document.querySelector('.fragment-snippets')).display", 'printSnippets'),
             {'do': 'media', 'media': ''},
-            cdp.act("document.querySelector('#verse-input').value='8';document.querySelector('#passage-focus').requestSubmit()"),
-            cdp.wait("location.hash.includes('verses=8') && document.querySelector('#reading[aria-busy=false] .fragment-body')"),
+            cdp.act("document.querySelector('#reference-input').value='Genesis 1:8';document.querySelector('#reference-form').requestSubmit()"),
+            cdp.wait("location.hash.includes('verses=8') && document.querySelector('#reading[aria-busy=false] .passage-toggle')"),
             cdp.act(opened), cdp.wait("document.querySelector('.fragment-text').textContent.includes('Context after.')"),
             cdp.act("({text:document.querySelector('.fragment-text').textContent,snippets:document.querySelectorAll('.snippet-text').length})", 'fallback'),
-            cdp.act('history.back()'), cdp.wait("location.hash.includes('verses=3') && document.querySelector('#reading[aria-busy=false] .fragment-body')"),
+            cdp.act('history.back()'), cdp.wait("location.hash.includes('verses=3') && document.querySelector('#reading[aria-busy=false] .passage-toggle')"),
             cdp.act(opened), cdp.wait("document.querySelector('.fragment-context')"), cdp.act(snapshot, 'back')
         ]}
         SCRATCH.mkdir(parents=True, exist_ok=True)
@@ -188,7 +237,7 @@ script:!!document.querySelector('.fragment-body script')})"""
         for key in ('excerpt', 'full', 'back'):
             self.assertEqual(result[key]['excerpt'], EXCERPT)
             self.assertEqual(result[key]['context'], TEXT)
-            self.assertIn('Genesis 1:1-9', result[key]['label'])
+            self.assertIn('1:1–9', result[key]['label'])
             self.assertIn(PAYLOAD['acknowledgement'], result[key]['credit'])
             self.assertFalse(result[key]['script'])
         self.assertFalse(result['excerpt']['contextOpen'])

@@ -1,8 +1,8 @@
 classification_schema = 1
 record_type = "publication-source-classification-review"
-audited_on = "2026-12-14"
-publication_snapshot = "sha256:5cebe02bb4bfbfe8c0068dab0129468b517f1afd886e6ec9db1c5f3dd76bd03e"
-classification_snapshot = "sha256:a2ffece57f3516dc27906493b570e2b4ea6685c5429e0955eaac2878acd88eb7"
+audited_on = "2026-12-16"
+publication_snapshot = "sha256:687657abd28df841047088aeb8e65e028826f8bec8aba105067543b75fb05773"
+classification_snapshot = "sha256:77eda918fbee79758975c41485159c15fe8ff5122a991707e8565d8d3426a465"
 
 [[classifications]]
 document = "articles/canon-law/clerical-celibacy-chastity-and-continence"
@@ -125,6 +125,14 @@ document = "history/traditional-priestly-institutes/02-fssp"
 source_categories = ["canon-law", "dataset-survey", "historical-primary", "institutional-current", "magisterial", "secondary"]
 
 [[classifications]]
+document = "liturgy/roman-rite/1962/es-us/seasons/advent"
+source_categories = ["canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
+document = "liturgy/roman-rite/1962/es-us/seasons/christmas"
+source_categories = ["canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scholastic", "scripture"]
+
+[[classifications]]
 document = "liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass"
 source_categories = ["canon-law", "finding-aid", "historical-primary", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
 
@@ -143,6 +151,10 @@ source_categories = ["finding-aid", "historical-primary", "institutional-current
 [[classifications]]
 document = "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
+document = "liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
 
 [[classifications]]
 document = "liturgy/roman-rite/1962/propers/temporal/48-eighth-after-pentecost"
@@ -253,6 +265,10 @@ document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
 
 [[classifications]]
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas"
+source_categories = ["canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scripture", "secondary"]
+
+[[classifications]]
 document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
 
@@ -270,6 +286,14 @@ source_categories = ["finding-aid", "historical-primary", "institutional-current
 
 [[classifications]]
 document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"
+source_categories = ["canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
 
 [[classifications]]
@@ -307,6 +331,10 @@ source_categories = ["canon-law", "historical-primary", "institutional-current",
 [[classifications]]
 document = "theology/angelology"
 source_categories = ["canon-law", "classical", "finding-aid", "historical-primary", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
+document = "theology/es-us/mariology/guadalupe"
+source_categories = ["canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "prayer-devotional", "scripture", "secondary"]
 
 [[classifications]]
 document = "theology/mariology/ark-of-the-covenant"

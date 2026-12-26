@@ -48,7 +48,10 @@ class Pre1955AdventUse(unittest.TestCase):
         vigil = masses["vigil-nativity-lord"]["propers"][4]
         self.assertEqual(vigil["ordinary_disposition"]["when"], {"fact": vigil_fact, "in": ["chant-present"]})
         self.assertIs(vigil.source_proper, base["vigil-nativity-lord"]["propers"][4])
-        reference = masses["commune-summorum-pontificum"]
+        recension = copy.deepcopy(self.recension)
+        recension.pop("stated_proper_rules")
+        document = C._apply_departures(recension, self.base, "roman-1962")
+        reference = C.mass_index(document)["commune-summorum-pontificum"]
         self.assertTrue(any(getattr(p, "appointment_applicability", None) for p in reference["propers"]))
 
     def test_joseph_binds_the_printed_verses_and_both_alternative_identities(self):

@@ -1,0 +1,32 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "biography-v1"
+
+[document.main]
+pdftitle = "San Juan Damasceno: monje de Palestina, defensor de las imágenes y doctor de la Iglesia"
+pdfsubject = "Biografía histórica de san Juan Damasceno elaborada a partir de las fuentes"
+title = "San Juan Damasceno"
+subtitle = "Monje de Palestina, defensor de las imágenes y doctor de la Iglesia"
+kind-line = "Biografía histórica a partir de las fuentes"
+series-line = "Triptych. Estudios elaborados con IA sobre la fe, el culto y el derecho católicos"
+body = [
+  "sections/00-cuestion",
+  "sections/10-damasco-y-mansur",
+  "sections/20-palestina-y-monacato",
+  "sections/30-crisis-iconoclasta",
+  "sections/40-fuente-del-conocimiento",
+  "sections/50-trinidad-creacion-y-hombre",
+  "sections/60-cristo-maria-y-sacramentos",
+  "sections/70-himnografo-y-predicador",
+  "sections/80-muerte-hiereia-y-nicea",
+  "sections/90-recepcion-escolastica-y-eclesial",
+  "sections/100-auditoria-de-tradiciones",
+  "sections/110-conclusion",
+]
+appendix = [
+  { source = "sections/120-alcance-cronologia-y-evidencia", roles = ["scope-appendix", "chronology-display"] },
+  { source = "sections/130-referencias", roles = ["references"] },
+]

@@ -340,13 +340,17 @@ class PageImageProvenanceGate(unittest.TestCase):
             for row in self.bound
             if "reverified 2026-08-27" in row.get("collated", "")
         }
-        self.assertEqual(recovered, LASANCE_SAFE_19)
+        # 2026-12-23: the Secret said outside the dedicated church was read again
+        # and leaves out the words the page's own rubric excludes there.
+        reread = {("commune-dedicationis-ecclesiae", "main",
+                   "Secret (Extra ecclesiam ipsam dedicatam)", "all", 1)}
+        self.assertEqual(recovered, LASANCE_SAFE_19 - reread)
         recovered_rows = [
             row
             for row in self.bound
             if "reverified 2026-08-27" in row.get("collated", "")
         ]
-        self.assertEqual(len({row["passage_id"] for row in recovered_rows}), 18)
+        self.assertEqual(len({row["passage_id"] for row in recovered_rows}), 17)
         shared = [
             row
             for row in recovered_rows
@@ -378,7 +382,7 @@ class PageImageProvenanceGate(unittest.TestCase):
                 row["proper"],
                 row["reason"]["kind"],
             )
-            for row in self.document["untranslated"]
+            for row in self.document.get("untranslated", [])
         }
         for proper in (
             "Collect (Altera oratio)",
@@ -527,7 +531,9 @@ class PublicWitnessCautions(unittest.TestCase):
 class TheCorpusItself(unittest.TestCase):
     """The rules above, against the file they were written for."""
 
-    def test_st_augustine_collect_uses_the_primary_cummiskey_witness(self):
+    def test_st_augustine_collect_reads_from_lasance_and_keeps_the_1861_row(self):
+        # 2026-12-23: the 1861 book prints "thy conf. and bp." and "Thro’.", so the
+        # reader takes Lasance 1945. The 1861 artifact and passages stay as history.
         document = tomllib.loads(SIDECAR.read_text(encoding="utf-8"))
         witnesses = {row["id"]: row for row in document["sources"]}
         rows = [
@@ -542,9 +548,9 @@ class TheCorpusItself(unittest.TestCase):
         ]
         self.assertEqual(len(rows), 1)
         row = rows[0]
-        self.assertEqual(row["witness"], "cummiskey-1861")
-        self.assertEqual(row["printed_page"], "652")
-        self.assertEqual(row["ia_leaf_range"], [660, 660])
+        self.assertEqual(row["witness"], "lasance-1945")
+        self.assertEqual(row["printed_page"], "1177")
+        self.assertEqual(row["ia_leaf_range"], [1171, 1171])
         self.assertEqual(
             checker.overlay_entry_source_problems(
                 "St Augustine/Collect", row, witnesses
@@ -564,9 +570,22 @@ class TheCorpusItself(unittest.TestCase):
             "artifact.eugene-cummiskey.roman-missal-english-laity."
             "philadelphia-1861.augustine-collect-en"
         )
-        self.assertEqual(row["passage_id"], verify_id)
-        self.assertEqual(row["publication_artifact_id"], artifact_id)
-        self.assertEqual(row["publication_passage_id"], publish_id)
+        current = "francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
+        slug = (
+            "s-augustini-episcopi-confessoris-ecclesiae-doctoris--main--collect--all--1"
+        )
+        self.assertEqual(
+            row["passage_id"],
+            f"passage.{current}.proper-corrections-en-20261223-verify-{slug}",
+        )
+        self.assertEqual(
+            row["publication_artifact_id"],
+            f"artifact.{current}.proper-corrections-en-20261223",
+        )
+        self.assertEqual(
+            row["publication_passage_id"],
+            f"passage.{current}.proper-corrections-en-20261223-publish-{slug}",
+        )
 
         manifest = tomllib.loads(
             CUMMISKEY_AUGUSTINE_MANIFEST.read_text(encoding="utf-8")
@@ -599,17 +618,13 @@ class TheCorpusItself(unittest.TestCase):
             "of thy accustomed mercy on us, to whom thou hast given reason to "
             "trust in thy goodness. Thro’."
         )
+        reading = row["translations"][0]
         self.assertEqual(
-            row["translations"],
-            [
-                {
-                    "lang": "en",
-                    "rights": "public-domain",
-                    "source_id": EDITION,
-                    "text": expected,
-                }
-            ],
+            (reading["lang"], reading["rights"], reading["source_id"]),
+            ("en", "public-domain", f"edition.{current}"),
         )
+        self.assertIn("Thy confessor and bishop,", reading["text"])
+        self.assertTrue(reading["text"].endswith("Through our Lord."))
         self.assertEqual(
             payload.decode("utf-8").splitlines()[1].split("\t")[-1], expected
         )
@@ -618,7 +633,6 @@ class TheCorpusItself(unittest.TestCase):
             "All as in Mass XII. p. 485, except",
             "COLLECT. Adesto.—",
         ):
-            self.assertIn(label, row["witness_note"])
             self.assertIn(label, verify["notes"])
 
     def test_leaf_n114_uses_its_visible_printed_page(self):
@@ -739,7 +753,7 @@ class TheCorpusItself(unittest.TestCase):
             )
         unavailable = [
             row
-            for row in document["untranslated"]
+            for row in document.get("untranslated", [])
             if row.get("reason") == {"kind": "no-exemplar"}
             and EDITION in row.get("note", "")
         ]

@@ -31,10 +31,11 @@ class AfterPentecostSourceAppointmentTests(unittest.TestCase):
 
     def test_tenth_sunday_introit_1532_uses_discrete_printed_verses(self):
         # MR1962 physical470/printed389, rightcolumn:17,18,20,23; Psalmverse2.
+        # The printed words also run into verses 3 and 19 (read 2026-12-23).
         proper = next(p for p in self.resolved('pentecost-10') if p['name'] == 'Introit')
         ranges = [r for citation in proper['verses'] for r in citation['ranges']]
         self.assertEqual([(r['begin']['chapter'], r['begin']['verse'], r['end']['verse']) for r in ranges],
-                         [(54, 17, 18), (54, 20, 20), (54, 23, 23), (54, 2, 2)])
+                         [(54, 17, 18), (54, 20, 20), (54, 23, 23), (54, 2, 2), (54, 3, 3), (54, 19, 19)])
 
     def test_ember_wednesday_1612_includes_the_printed_psalm_verse(self):
         # MR1962 physical481/printed400, leftcolumn:antiphon2–5; Psalmverse6.

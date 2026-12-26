@@ -294,7 +294,7 @@ source_id = "artifact.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxf
 loci = ["Luke 2:15-20", "printed pp. 74-76", "OCR lines 3900-4080"]
 role = "reception"
 states = ["acquired", "inspected"]
-context = "Aquinas, Catena aurea in Lucam on Lk 2:15-20 (1843 Oxford English, printed pp. 74-76), read in the OCR, discovery text: Ambrose and Bede on 2:19; a Greek expositor that Mary compared all she had heard and 'perceived in all one harmony'; Bede that the pastors find in Bethlehem 'the virgin beauty of the Church, that is, Mary' (Reading 3). Lk 2:21 was not read in the Catena."
+context = "Aquinas, Catena aurea in Lucam on Lk 2:15-20 (1843 Oxford English, printed pp. 74-76), read in the OCR, discovery text: Ambrose and Bede on 2:19; a Greek expositor, named Metaphrastes in the margin, that Mary compared all she had heard and 'perceived in all one harmony'; Bede that the pastors find in Bethlehem 'the virgin beauty of the Church, that is, Mary' (Reading 3). Lk 2:21 was not read in the Catena."
 source_fingerprint = "sha256:7dcbae2b900619de9e61e3d836d7b2312ceab9d8753c79904921f8352c94040e"
 
 [[bindings]]
@@ -302,7 +302,7 @@ source_id = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-v
 loci = ["printed pp. 423-434", "OCR lines 17374-17843"]
 role = "direct-witness"
 states = ["acquired", "inspected"]
-context = "Bernard, In Circumcisione Domini sermons 1 and 2 (1921 Mount Melleray English, printed pp. 423-434), read whole in the OCR, discovery text: circumcision proves the true human nature, the name reveals the majesty; 'born of a woman ... without losing the flower of virginity'; in sermon 2 the name Jesus is sought in Isaiah's names (Is 9:6), each needed for him to be Saviour (Reading 2). Quotations beyond the checked transcription are limited and labelled OCR."
+context = "Bernard, In Circumcisione Domini sermons 1 and 2 (1921 Mount Melleray English, printed pp. 423-434), read whole in the OCR, discovery text: in sermon 1 circumcision 'proves the reality of His Human Nature' and the name 'reveals the glory of His Majesty', and 'we also ... must endure to be circumcised, in order to receive the name of salvation' (scope 5.9); asked 'Wherefore are these two things united?', he answers that he is circumcised 'as being a true son of Abraham' and called Jesus 'as being the true Son of God' (Reading 2); 'born of a woman ... without losing the flower of virginity'; in sermon 2 the name Jesus is sought in Isaiah's names (Is 9:6), each needed for him to be Saviour (Reading 2). Quotations beyond the checked transcription are limited and labelled OCR."
 source_fingerprint = "sha256:7d7edebc95dca1e4cf1a7074359b2be96f8752ec435a17537ea6a4d303e02219"
 
 [[bindings]]
@@ -454,9 +454,9 @@ source_fingerprint = "sha256:671943a155f47d7158c3d21329c0f8ad3ef8408b3ceb7e57322
 [[bindings]]
 source_id = "artifact.paul-vi.marialis-cultus.2026-11-30-vatican-english.vatican-html-4946e79b"
 loci = ["5"]
-role = "translation-control"
+role = "context"
 states = ["acquired", "inspected"]
-context = "Marialis cultus 5 in the Holy See's English, read beside the Latin; English used only for orientation."
+context = "Marialis cultus 5 in the Holy See's English, read beside the Latin; English used only for orientation, and none of it quoted."
 source_fingerprint = "sha256:e57ffbc522eaa624ddd837e1ccdbb7b71f98536c85e9446863aa8b0b9c826aaa"
 
 [[bindings]]
@@ -558,7 +558,7 @@ source_fingerprint = "sha256:ac627f0b57aae6de6bffec350edf221df7ee27e325ddce79961
 source_id = "work.cassiodorus.expositio-psalmorum"
 role = "lead"
 states = ["cataloged"]
-context = "Cassiodorus on Ps 66; held, not read."
+context = "Cassiodorus on Ps 66; registered without a kept copy of the text; not read."
 
 [[bindings]]
 source_id = "passage.origen.homiliae-in-lucam.2026-sophia-scriptura-pl26-latin.14"
@@ -616,9 +616,9 @@ source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.epistula
 loci = ["Heb 1:1-4", "Heb 13:7-9"]
 role = "textual-control"
 states = ["acquired", "inspected", "verified"]
-context = "Nova Vulgata Heb 1:1-4 and 13:7-9, read at context resolution and again at source registration on the same bytes: 1:1-2 Multifariam et multis modis ... in novissimis his diebus locutus est nobis in Filio; 13:8 Iesus Christus heri et hodie idem, et in saecula."
-verified_on = "2026-12-16"
-source_fingerprint = "sha256:93baf0261a6e24e0596d42acd2db223ed9ef046f85110aafc4a098263fd42fb8"
+context = "Nova Vulgata Heb 1:1-4 and 13:7-9, read at context resolution, at source registration and again at research on 23 December 2026, each time on the same bytes: 1:1-2 Multifariam et multis modis ... in novissimis his diebus locutus est nobis in Filio; 13:8 Iesus Christus heri et hodie idem, et in saecula."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:058436900e4c92e37cc3fcad68ed5b0eab76f5d2afea3f3c3986d2dd77cebddf"
 
 [[bindings]]
 source_id = "artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-01-03-page-for-2026-01-01.lectionary-18-ca364e5d"
@@ -641,7 +641,7 @@ source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith
 loci = ["Sermon I, on Luke 2:1-7", "printed pp. 7-12", "lines 85-115"]
 role = "context"
 states = ["acquired", "inspected"]
-context = "Cyril of Alexandria, Comm. Luke, Sermon I (Payne Smith's English from the Syriac, MS. 12,154; read whole at research), on the Nativity verses that precede the appointed Gospel. On Lk 2:4-5: 'it is with reference to this notion of a union without confusion that we proclaim the holy Virgin to be the mother of God, because God the Word was made flesh and became man, and by the act of conception united to Himself the temple that He received from her'; on 2:7, 'firstborn' is added 'to shew then that the Virgin did not bring forth a mere man'. Illumination from the adjacent verses, not exegesis of the appointed text; the Greek of the title sentence is the PG 72 passage 2.1-2.5, bound separately (Reading 1)."
+context = "Cyril of Alexandria, Comm. Luke, Sermon I (Payne Smith's English from the Syriac, MS. 12,154; read whole at research), on the Nativity verses that precede the appointed Gospel. On Lk 2:4-5: 'it is with reference to this notion of a union without confusion that we proclaim the holy Virgin to be the mother of God, because God the Word was made flesh and became man, and by the act of conception united to Himself the temple that He received from her'; on 2:7, 'firstborn' is added 'to shew then that the Virgin did not bring forth a mere man', and 'having become our brother, He has also the name of Firstborn; that, being made the first-fruits as it were of the adoption of men, He might make us also the sons of God' (Reading 3); the manger is 'His own table', where we find 'the bread from heaven, which is the body of life'. Illumination from the adjacent verses, not exegesis of the appointed text; the Greek of the title sentence is the PG 72 passage 2.1-2.5, bound separately (Reading 1)."
 source_fingerprint = "sha256:d26d00b8b270644187dee196147a6e5c2091ae67b36ef4f6b32e7fd1364a3ad3"
 
 [[bindings]]
@@ -649,8 +649,8 @@ source_id = "passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptur
 loci = ["2.7.1-2.7.3", "PG 72 col. 485"]
 role = "textual-control"
 states = ["inspected", "verified"]
-context = "Greek of the Sermon II material on the shepherds and the manger, printed in PG 72 under the lemmata Lk 2:7-8 (catena arrangement), read whole at research and matched to the artifact lines: the shepherds as type, ποιμέσι γὰρ τοῖς πνευματικοῖς ἐμφανῆ καθίστησιν ἑαυτὸν ὁ Χριστὸς, ἵν᾿ αὐτὸν τοῖς ἄλλοις εὐαγγελίζωνται; the angels praise him ὡς Θεὸν τὸν κατὰ σάρκα ἐκ γυναικὸς παραδόξως γεγεννημένον; ἐπειδὴ δὲ γυνὴ τέτοκε κατὰ σάρκα τὸν Ἐμμανουὴλ, ὅς ἐστι ζωή; μὴ ὡς βρέφος ἴδῃς ἁπλῶς τὸν ἐν φάτνῃ κείμενον. No Θεοτόκος here. It also carries a sentence the Syriac lacks (Bethlehem, house of bread, as the Church), which Payne Smith's note 15 treats as of uncertain attribution; not used. The text agrees with the readings Payne Smith reports from Mai at his notes 8 and 13."
-verified_on = "2026-12-16"
+context = "Greek of the Sermon II material on the shepherds and the manger, printed in PG 72 under the lemmata Lk 2:7-8 (catena arrangement), read whole at research and matched to the artifact lines: the shepherds as type, ποιμέσι γὰρ τοῖς πνευματικοῖς ἐμφανῆ καθίστησιν ἑαυτὸν ὁ Χριστὸς, ἵν᾿ αὐτὸν τοῖς ἄλλοις εὐαγγελίζωνται; the angels praise him ὡς Θεὸν τὸν κατὰ σάρκα ἐκ γυναικὸς παραδόξως γεγεννημένον; ἐπειδὴ δὲ γυνὴ τέτοκε κατὰ σάρκα τὸν Ἐμμανουὴλ, ὅς ἐστι ζωή; μὴ ὡς βρέφος ἴδῃς ἁπλῶς τὸν ἐν φάτνῃ κείμενον. It also has the Greek of Sermon I on 'Firstborn' (2:7), ἐπειδὴ γέγονεν ἡμῶν ἀδελφὸς ... ἵνα ὡς ἀπαρχὴ τῆς τῶν ἀνθρώπων υἱοθεσίας γεγονὼς, καὶ ἡμᾶς υἱοὺς Θεοῦ γενέσθαι παρασκευάσῃ (Reading 3). No Θεοτόκος here. It also carries a sentence the Syriac lacks (Bethlehem, house of bread, as the Church), which Payne Smith's note 15 treats as of uncertain attribution; not used. The text agrees with the readings Payne Smith reports from Mai at his notes 8 and 13."
+verified_on = "2026-12-23"
 source_fingerprint = "sha256:ef83c18178fa2830c2366ae48caa286a105a5fdb4e37c088fd32b4201f2365a9"
 
 [[bindings]]
@@ -667,7 +667,7 @@ source_id = "passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptur
 loci = ["2.10", "PG 72 col. 495"]
 role = "direct-witness"
 states = ["inspected", "verified"]
-context = "Greek of Cyril on Lk 2:10-14 and 2:21-24 (the Sermon III text with further catena matter), read whole at research and matched to the artifact line. At v. 21 it quotes Gal 4:4 (γενόμενον ἐκ γυναικὸς, γενόμενον ὑπὸ νόμον) for the Lawgiver under his own law, and says the Father willed τὸν ἴδιον Υἱὸν γεννηθέντα κατὰ σάρκα ἐκ γυναικός to be named Jesus, Σωτηρία λαοῦ. After v. 21, the holy Virgin, τὸ θεῖον ἡμῖν ἀποκυήσασα βρέφος, is exempt from the law of Lev 12 (vv. 22-23); and the title occurs once, at v. 22: to refer 'their purification' περὶ τῆς ἁγίας Θεοτόκου, Joseph or the Lord would be impious. No title is used at v. 21. Neither of those two sentences is in Payne Smith's English of Sermon III; they rest on the catena (Reading 1, Reading 2)."
+context = "Greek of Cyril on Lk 2:10-14 and 2:21-24 (the Sermon III text with further catena matter), read whole at research and matched to the artifact line. At v. 21 it quotes Gal 4:4 (γενόμενον ἐκ γυναικὸς, γενόμενον ὑπὸ νόμον) for the Lawgiver under his own law, and says the Father willed τὸν ἴδιον Υἱὸν γεννηθέντα κατὰ σάρκα ἐκ γυναικός to be named Jesus, Σωτηρία λαοῦ. After v. 21 a passage of several sentences says that the holy Virgin, τὸ θεῖον ἡμῖν ἀποκυήσασα βρέφος, is exempt from the law of Lev 12 (vv. 22-23); then the title occurs once, at v. 22: to refer 'their purification' περὶ τῆς ἁγίας Θεοτόκου, Joseph or the Lord would be impious. No title is used at v. 21. Neither that passage nor that sentence is in Payne Smith's English of Sermon III; they rest on the catena (Reading 1, Reading 2)."
 verified_on = "2026-12-16"
 source_fingerprint = "sha256:9246fdaa95e5e775c5de647b4f227a30a070524068edaa0f45164623a49ef6fd"
 
@@ -919,7 +919,7 @@ source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.la
 loci = ["Hebrews 13, Versus 8: Jesus Christus Heri et Hodie, Ipse et in Saecula"]
 role = "analogue"
 states = ["inspected", "verified"]
-context = "Lapide on Heb 13:8: the verse speaks of Christ as man and redeemer, 'hominis enim hujus proprium nomen, illi in circumcisione inditum, est Jesus'. He denies that 'heri' means eternity, as he reports Cyril and Ambrose to say; neither was read here. Structural only (Reading 2; scope 5.8)."
+context = "Lapide on Heb 13:8: the verse speaks of Christ as man and redeemer, 'hominis enim hujus proprium nomen, illi in circumcisione inditum, est Jesus'. He denies that 'heri' means eternity, as he reports Cyril (De fide ad reginas, not held) and Ambrose (De fide V, bound separately) to say. Structural only (Reading 2; scope 5.8)."
 verified_on = "2026-12-23"
 source_fingerprint = "sha256:bab1a44f2b061151958473fd5377e9a2f048b5e29c63c97922dad935baeee0c5"
 
@@ -928,7 +928,7 @@ source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-luca
 loci = ["Luke 2:19"]
 role = "analogue"
 states = ["inspected", "verified"]
-context = "Lapide on Lk 2:19: Mary compared 'non oracula Prophetarum de Christo, ut vult Beda, sed dicta et visa pastorum' with what she had herself known; he claims Ambrose for this. An explicit dissent from Bede; structural only (Reading 3; scope 5.3)."
+context = "Lapide on Lk 2:19: Mary compared 'non oracula Prophetarum de Christo, ut vult Beda, sed dicta et visa pastorum' with what she had herself known; he claims Ambrose for this. An explicit dissent from Bede, though he ends by having her set the swaddling bands beside the Prophet's words, 'Amictus lumine sicut vestimento' (Ps 103:2 Vg); structural only (Reading 3; scope 5.3)."
 verified_on = "2026-12-23"
 source_fingerprint = "sha256:ccf689d2d88c506f3f3c21ba05cc069333ba6dd240fd4492c6c6f66c60624326"
 
@@ -949,3 +949,581 @@ states = ["acquired", "inspected", "verified"]
 context = "A later state of General Instruction (United States) chapter II, read at the same nine loci on 23 December 2026 in an Internet Archive capture that matches the registered hash; it supports what binding 6 is cited for. The two states were not compared word for word."
 verified_on = "2026-12-23"
 source_fingerprint = "sha256:cc029f9f8ace7c68a204712836451b217211aa9093ae803146c556906e56bb6f"
+
+[[bindings]]
+source_id = "passage.gregory-of-nazianzus.oration-38.1894-npnf2-7-ccel.2"
+loci = ["2"]
+role = "reception"
+states = ["inspected", "verified"]
+context = "Gregory of Nazianzus, Oration 38, On the Theophany, or Birthday of Christ, section 2 whole, in Browne and Swallow's English of 1894, compared with printed p. 345. He quotes Is 9:6, 'unto us a Child is born', and glosses the government on the shoulder by the Cross; then he quotes Heb 13:8: 'He Who is not carnal is Incarnate; the Son of God becomes the Son of Man, Jesus Christ the Same yesterday, and to-day, and for ever'. The two verses behind the alternative Entrance antiphon and the Communion antiphon stand together in a sermon for the Nativity (Reading 1; scope 5.8). The Greek was not read."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:310dd2c7b67ba4b00f058392618956505973f1e1c8cbd0e3dfe1c66a537869b5"
+
+[[bindings]]
+source_id = "passage.ambrose.de-fide.1896-npnf2-10-ccel.5.1.23-24"
+loci = ["5.1.23-24"]
+role = "reception"
+states = ["inspected", "verified"]
+context = "Ambrose, De fide V.1.23-24 (NPNF II.10, English), read whole, against Arius: '\"Yesterday\" on account of His eternity; \"to-day\" on account of His taking to Himself a human body'. This is the passage that Lapide reports at Heb 13:8 as 'hodie ad carnalem generationem Christi'. The Latin was not read (Reading 1; scope 5.8)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:647dbe3fdab168f07e9aaf90dc902eeb61d3cf1579909855520b6244f7d4f027"
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-11-john-16-23-28"
+loci = ["11"]
+role = "reception"
+states = ["inspected", "verified"]
+context = "Cyril of Alexandria, In Ioannem XI, on Jn 16:28 (Greek, PG 74 col. 459; section 11.16.28 of the web text): 'I came forth' can mean that he became man; yet the Only-begotten, though he truly became man, did not cease to be God, Ἐχθὲς γὰρ, καὶ σήμερον ὁ αὐτὸς καὶ εἰς τοὺς αἰῶνας. He cites Heb 13:8 for the unchanged Godhead of the one who became man, and does not divide its words (Reading 1; scope 5.8)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:1f3321e0672de780fadeafdbc6162c7d28ef927b1215ec6261ce6d116eab0b15"
+
+[[bindings]]
+source_id = "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.english-completion-20261029-postconciliar-phase1-mary-mother-of-god-main-entrance-antiphon-all-1"
+loci = ["missa-de-s-maria-in-sabbato-3/introit"]
+role = "translation-control"
+states = ["inspected", "verified"]
+context = "Public-domain English of Salve, sancta Parens in the lay missal of Cummiskey, Philadelphia, 1861: 'Hail, Holy Mother, who didst bring forth the King who reigns over heaven and earth forevermore.' Read against the image of printed p. 507 (votive Masses of the Blessed Virgin, Candlemas to Advent), whose Latin is the antiphon's. The English of that book, not the approved text."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:2753e4f072089c5d45ad1df10609e4b74b162e1dd0e4e6c3c6347ec4a72b13e3"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.gap-campaign-20261114-advent-christmas-mary-mother-of-god-main-entrance-antiphon-alternative-publication"
+loci = ["mary-mother-of-god / main / Entrance Antiphon (alternative) / printed p. 140"]
+role = "translation-control"
+states = ["inspected", "verified"]
+context = "Public-domain English of Lux fulgebit in Lasance, The New Roman Missal, 1945 revision printed in 1946: 'A light shall shine upon us this day: for Our Lord is born to us; and He shall be called wonderful, God, the prince of peace, the Father of the world to come; of Whose reign there shall be no end.' Read against the image of printed p. 140 (Introit of the second Mass of Christmas), whose Latin is the antiphon's. The English of that book, not the approved text."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:f73d7e114ee59c6f4d76bc06d32ac4ef7e53c4b5b6ec349f9ea3c7f1c4b88e02"
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-11.ccel-web-2026-11-30.ccel-text-8b1206d4"
+loci = ["De incarnatione VI.19", "lines 51582-51625"]
+role = "analogue"
+states = ["acquired", "inspected"]
+context = "John Cassian, De incarnatione Domini contra Nestorium VI.19 (NPNF II.11, English), on Heb 13:8: 'yesterday' is all time past, in which he was begotten of the Father before the beginning; '\"Today\" covers the time of this world, in which He was again born of the Virgin, suffered, and rose again'. Structural only: Cassian has no row in the author-standing inventory (scope 5.8)."
+source_fingerprint = "sha256:e62e9360a68961c23fa8b4aefb637930818d3ae24d6a65595ef80154932b8e76"
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.sermons-of-st-bernard-on-advent-and-christmas.1909-london-washbourne.bernard-vigil-nativity-6.3"
+loci = ["Bernard of Clairvaux, Sermones in vigilia Nativitatis Domini VI.3", "printed p. 91"]
+role = "reception"
+states = ["inspected", "verified"]
+context = "Bernard, On the Vigil of the Nativity, sermon VI, section 3 (1909 London English, printed p. 91, read on the page image): the Church says to-day 'Christ, the Son of God, is born', when so long before it had been said of him, 'A Child is born to us'; 'So that we may say, \"Jesus Christ yesterday, to-day, and the same for ever\"'. He joins Is 9:6 and Heb 13:8 on the Nativity. The Latin was read (PL 183, col. 110): 'Siquidem Jesus Christus Filius Dei, heri, et hodie, et in æternum'; 'So that we may say' is the translator's (Reading 1; scope 5.8)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:91760af5bc8558ee60d400b8415e654535961452c8cee872908ea3215a64f84f"
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-6.3"
+loci = ["column-110"]
+role = "textual-control"
+states = ["inspected", "verified"]
+context = "Latin of Bernard, In vigilia Nativitatis Domini, sermo VI, section 3 whole (PL 183, col. 110), read on the page image to test the 1909 English of binding 114: 'Quid tamen mirum si usque hodie dicitur in Ecclesia, Christus Filius Dei nascitur, quando tam longe antea dicebatur ... Puer natus est nobis?' and 'Siquidem Jesus Christus Filius Dei, heri, et hodie, et in æternum'. It has nemo sanctorum, without 'of the old law' (Reading 1; scope 5.8)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:f1eaf12b969c6b072ac2c9c648b1df7b8859a20f26b88a3666dd39e6e3a8481e"
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-4.new-york-1892.athanasius-ad-epictetum-5"
+loci = ["Athanasius of Alexandria, Epistula ad Epictetum 5 (Letter 59, to Epictetus)", "printed p. 572"]
+role = "reception"
+states = ["inspected", "verified"]
+context = "Athanasius, Letter 59, to Epictetus, 5 (NPNF II.4, 1892 English), read whole on the image of printed p. 572: 'This is why Mary is truly presupposed, in order that He may take it from her, and offer it for us as His own'; Gabriel said 'not merely \"what is born in thee,\" lest the body should be thought to be extraneously induced upon her, but \"of thee\"'; the swaddling clothes prove a natural birth, and 'This is the meaning of His being circumcised on the eighth day'; not the Essence of the Word was changed and circumcised, for Paul writes, 'Jesus Christ, the same yesterday, and to-day, and for ever'. He joins the body taken from Mary, the circumcision (Lk 2:21) and Heb 13:8 in one argument (Reading 1; scope 5.8). The Greek was not read."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:6c2fcded8b5c33520c94ab69348bb17355ca8919990dae3b8a82be993a5eecac"
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-04"
+loci = ["4"]
+role = "textual-control"
+states = ["inspected", "verified"]
+context = "Chrysostom, Hom. 4 on Matthew, Greek (Field), read around the citation of Gal 4:4, on Mt 1:18-20; the homily was not read whole. Paul's γενόμενος ἐκ γυναικός stops the mouths of those who say that Christ passed through as through a pipe, ὥσπερ διά τινος σωλῆνος; if so, τίς χρεία τῆς μήτρας, and how is Mary his mother, πῶς δὲ μήτηρ Μαριάμ? Controls the English of the next binding (Reading 1)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:9eb03bd9e42ba0dd051c2efe7695a902f905d2d46049bae81aad5d234ed18e80"
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-claude.homily-04"
+loci = ["4"]
+role = "reception"
+states = ["inspected", "verified"]
+context = "English of the same place in Chrysostom, Hom. 4 on Matthew (Sophia Scriptura, translated from Field by a language model; CC0), compared with the Greek there: Paul's 'born of a woman' answers those who say that Christ passed through 'as through a pipe. For if that were so, what need of the womb?'; then he would have nothing in common with us, and Mary would not be his mother (Reading 1). A study should quote the Greek or say whose English this is."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:5e3fd414010bf32555303b77523af59f0f49937d791ecd47c3e6fdf839a7adf7"
+
+[[bindings]]
+source_id = "artifact.robinson-pierpont.greek-new-testament-byzantine-textform.rp2018-byztxt-unicode-csv.ccat-csv-gal-69a5ca3f"
+loci = ["Gal 4:4-7", "lines 79-82"]
+role = "textual-control"
+states = ["acquired", "inspected"]
+context = "Greek of Galatians 4:4-7 (Robinson and Pierpont, Byzantine textform, 2018), with the readings of the Nestle-Aland text where it differs. 4:4 γενόμενον ἐκ γυναικός, γενόμενον ὑπὸ νόμον, the same participle twice; 4:5 ἵνα τὴν υἱοθεσίαν ἀπολάβωμεν; 4:6 καρδίας ὑμῶν, where Nestle-Aland has ἡμῶν; 4:7 κληρονόμος θεοῦ διὰ χριστοῦ, where Nestle-Aland has διὰ θεοῦ (scope 4, 5.1)."
+source_fingerprint = "sha256:ffc631b534871e5687e67389768fe4f331cda205f22a6ea3ea7ee9e9a7bc3344"
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.sermon-3-luke-2-21-circumcision"
+loci = ["Sermon III, on Luke 2:21, the circumcision", "printed pp. 21-22"]
+role = "direct-witness"
+states = ["inspected", "verified"]
+context = "Cyril of Alexandria, Comm. Luke, Sermon III (Payne Smith's English), the three paragraphs on the circumcision that follow the passage of binding 32: he is circumcised 'to prove His descent from their stock'; his death, resurrection and circumcision were 'for our sakes'; circumcision 'prefigured in itself the grace and efficacy of Divine baptism; for as in old time he that was circumcised, was reckoned among the people of God by that seal, so also he that is baptized, having formed in himself Christ the seal, is enrolled into God's adopted family' (Greek in binding 76: εἰς υἱοθεσίαν Θεοῦ ἀναγράφεται). He joins Lk 2:21 to our adoption through Baptism, without citing Gal 4:5 (Readings 2 and 3; scope 5.2). Payne Smith's note 23 says that these paragraphs are not in Aubert's text and that he took them from Mai's manuscript E (scope 4)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:c79d71b1a47c24cc440496305b183f95e33fff0f5d4652421fd9e85e46c3c7be"
+
+[[bindings]]
+source_id = "passage.theodoret-of-cyrus.interpretatio-epistolae-ad-galatas.2026-sophia-scriptura-pg82-greek.4-1"
+loci = ["Galatians 4:1-5"]
+role = "analogue"
+states = ["inspected", "verified"]
+context = "Theodoret on Gal 4:1-5 (Greek). His text and his argument have γεννώμενον ἐκ γυναικός, 'being born of a woman': Paul does not say that God sent him to come to be of a woman, lest the sending be thought of the Godhead; the word belongs to the economy. The digital text has gaps. Structural only (scope 4, 5.1)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:2e8abf42f5c07d2a1e3e50c65380bcf3202d8485d3565349655bb0d322015ab3"
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-galatas.lapide-org-latin.chapter-4-verse-4"
+loci = ["Gal 4:4"]
+role = "analogue"
+states = ["inspected", "verified"]
+context = "Lapide on Gal 4:4. The 'Graeca Regia' have γεννώμενον, but the Vulgate with Theophylact and other Greeks reads γενόμενον twice, 'per o micron, id est factum', which he prefers; mulier names the sex and suits a virgin; Christ took his body from his mother's substance alone, against those who have it pass through the Virgin quasi per canalem; he was factus sub lege by use and not by obligation. Structural only (scope 4, 5.1; Reading 1)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:0bc60d7b24bfd27a259704a5128ead4dac31c9e8f8fb644f1699e3fb2a19fa4e"
+
+[[bindings]]
+source_id = "passage.marius-victorinus.commentarii-in-epistulam-ad-galatas.2026-sophia-scriptura-pl8-latin.4-4"
+loci = ["Galatians 4:4-6"]
+role = "analogue"
+states = ["inspected", "verified"]
+context = "Marius Victorinus on Gal 4:4: editum ex foemina, factum sub lege. From the word 'made', he says, much error arises, as if it denied that Christ is Son by birth; it means only that he was made under the Law. Structural only (scope 5.1)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:d8cb77fb9c6a197544992df184a0b4d5ec8aceb64446ba7d622dc966f198d27b"
+
+[[bindings]]
+source_id = "passage.jerome.commentariorum-in-epistolam-ad-galatas.2026-sophia-scriptura-pl26-latin.liber-2-4-7"
+loci = ["liber-2.4.7"]
+role = "direct-witness"
+states = ["inspected", "verified"]
+context = "Jerome on Gal 4:7. His text has haeres per Christum, where the Clementine has per Deum; Paul turns from many to one because all believers are one in Christ (scope 4; Reading 3)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:81b2c326ea742e14321fa5f4744f56819660a7ebf789150c5d6537a2bb608898"
+
+[[bindings]]
+source_id = "passage.augustine.epistolae-ad-galatas-expositio.2026-09-05-wikisource-migne.32"
+loci = ["32"]
+role = "direct-witness"
+states = ["inspected", "verified"]
+context = "Augustine, Exp. Gal. 32, on 4:7: heir per Deum, that is, by the mercy of God, and not by promises to fathers from whom the Gentile was not born in the flesh (scope 4)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:0163a13e8c1146cac87f9e4335b4bd44a44890532c476d39c1a4b761cafe9535"
+
+[[bindings]]
+source_id = "passage.origen.homiliae-in-leviticum.2026-sophia-scriptura-pg12-latin.8-2"
+loci = ["8.2"]
+role = "analogue"
+states = ["inspected", "verified"]
+context = "Origen, Hom. in Lev. 8.2 (Rufinus's Latin), on Lev 12:2: Gal 4:4 says 'woman' not pro corruptela integritatis but pro sexus indicio, as Rebecca, a virgin, is called woman (Gn 24). Structural only (scope 5.1)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:961132cfd7a5506bcbc7e404758438753aeb96933aa9f52abfd6bfb02330357b"
+
+[[bindings]]
+source_id = "passage.theodoret-of-cyrus.quaestiones-in-octateuchum.sophia-scriptura-pg80-greek.6-1"
+loci = ["6.1"]
+role = "analogue"
+states = ["inspected", "verified"]
+context = "Theodoret, Quaest. in Iosue 1 (Greek), cites Gal 4:4-5, with γεννώμενον, for Christ who became minister of the circumcision. Structural only; not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:522ec2b983b7b912ce78a325a8d34f002b278ef3d0402577a359409523ab39d0"
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.ia-djvu-text-581056f8"
+loci = ["column-1184"]
+role = "analogue"
+states = ["acquired", "inspected"]
+context = "Theophilus of Alexandria, from a paschal letter, among the testimonies appended to Leo's Letter 165 (PL 54), cap. VII, read in the optical text (lines 96085-96116): Christ came forth a man de virginali utero, quem sanctificavit, confirming the name Emmanuel, and did not cease to be what he was, Paulo nobiscum eadem praedicante: Jesus Christus heri et hodie, ipse in aeternum. He joins Heb 13:8 to the birth from the Virgin. Theophilus has no row in the author-standing inventory, so this is structural only (scope 5.8, 6)."
+source_fingerprint = "sha256:22f02093b0e788f8008e57ac5d67d01ae970b188f719b76ee1f7688ff45b50b8"
+
+[[bindings]]
+source_id = "passage.didymus-the-blind.fragmenta-in-psalmos.2026-sophia-scriptura-pg39-greek.psalm-066"
+loci = ["psalm-066"]
+role = "analogue"
+states = ["inspected", "verified"]
+context = "Didymus on Ps 66 (Greek fragments): the face of the Father is the image of his substance, the Son; the peoples are the circumcision and the nations the Gentiles. Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:48e037af79a1a74a6e286ce799c1e0ee0a843d17e6f30fb8d50141192f26ee0c"
+
+[[bindings]]
+source_id = "passage.hesychius-of-jerusalem.fragmenta-in-psalmos.2026-sophia-scriptura-pg93-greek.65"
+loci = ["65"]
+role = "analogue"
+states = ["inspected", "verified"]
+context = "Hesychius on Ps 66:2-3 (Greek fragments; the record numbers the passage 65): a prayer that the Saviour's appearing come soon; the face is the Son, and the way is Christ. Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:91b052ad3eeffe42be229f9f0658cd7e137c962cc3b310b2405c6fbfd2373330"
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-pg27-greek.21"
+loci = ["21"]
+role = "context"
+states = ["inspected", "verified"]
+context = "Athanasius, Ad Marcellinum 21 (Greek): sing the 66th psalm when asking for mercies. It gives the psalm's use and no exegesis. Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:26943953a7bf63c2e567681efbd8752b335d65797ea5de5c136ecdb5f62a1148"
+
+[[bindings]]
+source_id = "passage.theodoret-of-cyrus.interpretatio-epistolae-ad-galatas.2026-sophia-scriptura-pg82-greek.4-6"
+loci = ["Galatians 4:6"]
+role = "analogue"
+states = ["inspected", "verified"]
+context = "Theodoret on Gal 4:6 (Greek): we should not dare to call God Father had we not received adoption. Jerome and Chrysostom say this in Reading 3. Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:c4515f0147d9a7266ed05866a10db71a07d16ff130452be561c0bfc7690ebd6d"
+
+[[bindings]]
+source_id = "passage.theodoret-of-cyrus.interpretatio-epistolae-ad-galatas.2026-sophia-scriptura-pg82-greek.4-7"
+loci = ["Galatians 4:7-15"]
+role = "textual-control"
+states = ["inspected", "verified"]
+context = "Theodoret on Gal 4:7 (Greek): his text has κληρονόμος Θεοῦ διὰ Χριστοῦ, and he explains that we are heirs through Christ and not through the Law (scope 4)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:3fa87fbccbea97f23621fdd4bb459e15365712598fbd6200cf1bad2d93372e6f"
+
+[[bindings]]
+source_id = "passage.ambrosiaster.commentarius-in-epistolam-ad-galatas.2026-sophia-scriptura-pl17-latin.4-3"
+loci = ["4.3"]
+role = "analogue"
+states = ["inspected", "verified"]
+context = "Ambrosiaster on Gal 4:3-5: Christ was circumcised to show that he is the one promised to Abraham, and with him circumcision ends. Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:47a2f095d54f0efe8895f786880c3893a505c3b6d7028bd437e744b414d3f26a"
+
+[[bindings]]
+source_id = "passage.ambrosiaster.commentarius-in-epistolam-ad-galatas.2026-sophia-scriptura-pl17-latin.4-6"
+loci = ["4.6"]
+role = "analogue"
+states = ["inspected", "verified"]
+context = "Ambrosiaster on Gal 4:6: his text has corda nostra; without the Spirit's prompting our weakness would not dare to say Abba. Jerome says this in Reading 3. Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:1c573e47d3ebace8442a3cea758340d5e9a7a6b27c6c501c9e184c42cbfbd745"
+
+[[bindings]]
+source_id = "passage.ambrosiaster.commentarius-in-epistolam-ad-galatas.2026-sophia-scriptura-pl17-latin.4-7"
+loci = ["4.7"]
+role = "analogue"
+states = ["inspected", "verified"]
+context = "Ambrosiaster on Gal 4:7: heirs of one who never dies, for Scripture calls God's gifts an inheritance in our manner of speaking. Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:8a8f980e2f6371c1e797d1ddcf2bf88f035200624d2bfc707782d00616388091"
+
+[[bindings]]
+source_id = "passage.marius-victorinus.commentarii-in-epistulam-ad-galatas.2026-sophia-scriptura-pl8-latin.4-7"
+loci = ["Galatians 4:7"]
+role = "analogue"
+states = ["inspected", "verified"]
+context = "Marius Victorinus on Gal 4:7: heir per Deum, that is, not by works but by God's mercy and grace. Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:9c445f8c4105ff2e2dc22ea6c3b0c167f38f7759662b31bcaceaae83882fc035"
+
+[[bindings]]
+source_id = "passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.9"
+loci = ["9"]
+role = "reception"
+states = ["inspected", "verified"]
+context = "Gaudentius of Brescia, Tract. 9, on Jn 2:4, read where he cites Gal 4:4 (editum de muliere, factum sub Lege): a virgin is called woman veritate sexus, non detrimento integritatis, as Eve is in Genesis. He says of 'woman' what Jerome and Augustine say at the verse itself, so the readings cite them. Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:4b80f0f461a658833bb9fcd48be01d086ae6d066a66814fedf5a40f2f76f7f0c"
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-latin-hebrews.chapter-1-verse-1"
+loci = ["Hebrews 1, Versus 1: Multifariam, Multisque Modis Olim Deus Loquens Patribus in Prophetis"]
+role = "analogue"
+states = ["inspected", "verified"]
+context = "Lapide on Heb 1:1: the prophets set against the Son in three antitheses. Chrysostom and Aquinas carry the verse in the readings. Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:56e7768e9ad4c410225bccbd536723afb5632739464906f183372a118e950d97"
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-latin-hebrews.chapter-1-verse-2"
+loci = ["Hebrews 1, Versus 2: Quem Constituit Haeredem Universorum, per Quem Fecit et Saecula"]
+role = "analogue"
+states = ["inspected", "verified"]
+context = "Lapide on Heb 1:2: the Son is heir as man. Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:ce05d5c50e75200ebe0e022494d38f6f2740c82907bc86458d42256a11f82e49"
+
+[[bindings]]
+source_id = "passage.theodoret-of-cyrus.interpretatio-epistolae-ad-hebraeos.2026-sophia-scriptura-pg82-greek.hypothesis"
+loci = ["Hypothesis & Heb 1:1–3 (sec. 0)"]
+role = "analogue"
+states = ["inspected", "verified"]
+context = "Theodoret's Hypothesis to Hebrews (Greek), which reaches Heb 1:1-3: each prophet was entrusted with some partial economy; only Christ is called Son. Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:3ad47b97e425eac08073122b7673b7b007c4be18f5fbeef30aa6479695e95272"
+
+[[bindings]]
+source_id = "passage.origen.homiliae-in-lucam.2026-sophia-scriptura-pl26-latin.13"
+loci = ["13"]
+role = "analogue"
+states = ["inspected", "verified"]
+context = "Origen, Hom. in Luc. 13 (Jerome's Latin), on Lk 2:13-16: angels as bishops of the churches beside the human bishops; the shepherds hastened; the manger of Is 1:3. Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:b94f0bd5b4c1acac09136a7bd0da7640f54b24b6c2b3e83b35df4052abe97782"
+
+[[bindings]]
+source_id = "passage.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-csel50-latin.q-050"
+loci = ["Question 50"]
+role = "analogue"
+states = ["inspected", "verified"]
+context = "Ambrosiaster, Quaest. 50: Christ was circumcised because circumcision was the sign of the son promised to Abraham. Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:735a597f997bc3ced95b4553198a3a902e1f1c512d9b511d2e4655f81214d36d"
+
+[[bindings]]
+source_id = "passage.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-csel50-latin.q-086"
+loci = ["Question 86"]
+role = "analogue"
+states = ["inspected", "verified"]
+context = "Ambrosiaster, Quaest. 86, on Lk 1:32-33: Mary too is of David's seed. Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:cc4dca1cb12baa3de70365ec54c91a0d082cef3c73d7d82f61ca4768355c1d7d"
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-081-4"
+loci = ["081-4"]
+role = "analogue"
+states = ["inspected", "verified"]
+context = "Codex Zacynthius, scholium 81-4, on Lk 2:21 (Greek): Joshua's knives of stone as a type of the circumcision of the Spirit. Its heading ascribes it to Cyril's third homily on Luke, so it adds no independent witness to binding 32. Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:301f69bf76277ca5e595f862eb52facde8cfcfa60e5ea37172b5fbd29da8a4b2"
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-2.18"
+loci = ["Lc.2.18"]
+role = "reception"
+states = ["inspected", "verified"]
+context = "Bede, In Lucam, on 2:18: the worth of the shepherds' testimony, partly in Ambrose's words (II.53). Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:c461836d9cf65033740da1a0979147a39631f960bf69dff8f8aaeb1349a9c7eb"
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.3-9-1"
+loci = ["3.9.1"]
+role = "direct-witness"
+states = ["inspected", "verified"]
+context = "Jerome on Is 9:1-2: fulfilled when Christ first preached in Galilee (Mt 4). The antiphon uses the verse of the Nativity. Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:3a0180345424a0e901c0469e3ec529f46c2afa52e34735c6a1d006f429aa05bc"
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-5-22"
+loci = ["1.5.22"]
+role = "direct-witness"
+states = ["inspected", "verified"]
+context = "Cyril on Is 9:6-7 (Greek): the angel of great counsel; peace; a rule without end. Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:2f75811152a3f5a37ff7dcaca401113c19c9d68c4b10657f8d91be22d057f390"
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.3.14"
+loci = ["3.14"]
+role = "reception"
+states = ["inspected", "verified"]
+context = "Bernard, Super Missus est III.14: what use to make of the child who is given to us (Is 9:6). Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:9f111f29f1674eb8f6bef7a07ec69023a4bec067b47e31269521c261171b7d5e"
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.4.1"
+loci = ["4.1"]
+role = "direct-witness"
+states = ["inspected", "verified"]
+context = "Bernard, Super Missus est IV.1, on Lk 1:32: the throne of David is not the seat on Sion but one above it. The readings use IV.2, on v. 33. Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:91a5efd83ebf82fb30e8b8288575fdc73671ee7157403e74795dad38d30711fe"
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.quaestiones-ad-stephanum.2026-sophia-scriptura-pg22-greek.15"
+loci = ["15"]
+role = "analogue"
+states = ["inspected", "verified"]
+context = "Eusebius, Ad Stephanum 15 (Greek), on Lk 1:32-33: the promised throne of David is heavenly, and the house of Jacob is those called from all nations. Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:560de4fe62f3abfc4fa7678b47472c264fae8629d5a9a5aefec468fb13fc14cd"
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.7-212"
+loci = ["7.212"]
+role = "reception"
+states = ["inspected", "verified"]
+context = "Ambrose, Exp. Luc. VII.212: the day of the vineyard is all time. Read only at the quotation; it cites Heb 13:8 in passing. Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:eaff163db54e916e6643d9e54a631b3ac6ca6e9a0e844460301230f67548d113"
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-psalmi-cxviii.2026-sophia-scriptura-csel62-latin.sermon-05-he"
+loci = ["sermon-05-he"]
+role = "reception"
+states = ["inspected", "verified"]
+context = "Ambrose, Exp. Ps. 118, sermon 5: he who is lives always. Read only at the quotation; it cites Heb 13:8 in passing. Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:17e593435d3c725695462879c143fb1e61ae4d1f45cb4594c52d44a959b4e9ff"
+
+[[bindings]]
+source_id = "passage.ambrose.enarrationes-in-xii-psalmos-davidicos.2026-sophia-scriptura-csel64-latin.38-5-7"
+loci = ["38.5-7"]
+role = "reception"
+states = ["inspected", "verified"]
+context = "Ambrose, Enarr. in Ps. 38: the day of Christ abides. Read only at the quotation; it cites Heb 13:8 in passing. Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:cfd9a8bc3a64828cbd50f2795b8c1e733a1532a287771824633be27f4025865c"
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-11-john-17-09-11"
+loci = ["11"]
+role = "reception"
+states = ["inspected", "verified"]
+context = "Cyril, In Ioannem XI, on Jn 17:9-11 (Greek): the Lord can save those with him even when he is not seen. Read only at the quotation; it cites Heb 13:8 in passing. Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:6758667f497301f60b662120fd79cdd6232aab7424d9176271e11088c94eb300"
+
+[[bindings]]
+source_id = "segment.gregory-of-nazianzus.oration-38.1894-npnf2-7-ccel.complete-oration"
+loci = ["1", "3", "4", "13", "17", "18"]
+role = "context"
+states = ["inspected", "verified"]
+context = "Gregory of Nazianzus, Oration 38, sections 1, 3, 4, 13, 17 and 18 (English of 1894), read for the setting of section 2: the feast is the Birth of Christ; the Word 'conceived by the Virgin'; 'worship the manger'; 'With Shepherds glorify Him'; 'be circumcised'. The readings cite section 2 alone."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:2a881a16ace587f9bb7a142c286c04c9c1fd5194e799d9a3998c0c4850c3ae19"
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.4.11"
+loci = ["4.11"]
+role = "context"
+states = ["inspected", "verified"]
+context = "Bernard, Super Missus est IV.11, on Lk 1:38: quae Dei mater eligebatur. A hit of the search for the title Mother of God; it does not speak of an appointed verse (scope 6)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:76bd1cf3a94db5af3d58cdc6828bd9cdca2a2bf287b2a8a1771e2121dce0198f"
+
+[[bindings]]
+source_id = "passage.severian-of-gabala.in-cosmogoniam-homiliae.pta-grc1-2018.homilia-4"
+loci = ["4"]
+role = "context"
+states = ["inspected", "verified"]
+context = "Severian of Gabala, In cosmogoniam 4 (Greek), read only at ἡ ἁγία θεοτόκος παρθένος. A hit of the search for the title; it does not speak of an appointed verse (scope 6)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:271e29fbcc4fe6efa431383dab4e69c0739d6027a97ecbfc75fd988bfb2df611"
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.prooemium-question-2"
+loci = ["Isaiah, Prooemium Question II: Kinds of Prophecy"]
+role = "context"
+states = ["inspected", "verified"]
+context = "Lapide, prologue to Isaiah, read only at de conceptu Deiparae. A hit of the search for the title; it does not speak of an appointed verse (scope 6)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:be73d7809bc3de998f32fedd9d011e9da189a6b9410d12135f331cf9cfc265cd"
+
+[[bindings]]
+source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2026.usccb-pdf-4bd9add0"
+loci = ["December 2026"]
+role = "context"
+states = ["acquired", "inspected"]
+context = "The 2026 national calendar, whose days end on 31 December 2026: it has no entry for 1 January 2027. The 2027 calendar controls the date (context.md)."
+source_fingerprint = "sha256:6b03a6d576295053daafb5d76c438d24b48393994e5795a1b2aad2a8dd0340c0"
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-4.new-york-1892.ia-djvu-text-ae54c8ba"
+loci = ["Letter 59, to Epictetus, 7", "printed pp. 572-573", "lines 86510-86559"]
+role = "context"
+states = ["acquired", "inspected"]
+context = "Athanasius, Letter 59, to Epictetus, 7 (NPNF II.4, 1892 English), read in the optical text: the Saviour became man in truth and not putatively, or our salvation would be apparent only; what was born of Mary was 'human by nature', and his body was the same as ours, 'for Mary was our sister inasmuch as we all are from Adam'; he proves it from the risen Lord's words in Lk 24:39. It continues section 5 (binding 116). Not used in a reading."
+source_fingerprint = "sha256:5354531f039ee8d7dbd731740d8cca901f9a882e3c0e0590973d2786d408f7a7"
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-66-explanation-3"
+loci = ["Psalm 66, explanation 3"]
+role = "direct-witness"
+states = ["inspected", "verified"]
+context = "Bellarmine on Ps 66:4, in O'Sullivan's abridged English: the prophet wished Christ to come first for the glory of God and then for the benefit of mankind, and prays here that all peoples praise God for so universal a favour. The verse is not sung, though v. 6 has the same words. Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:234b0e6e59ebf33083d4423ad1e5481ec0460d776beec40f382b0f91ef11ed51"
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-66-explanation-4"
+loci = ["Psalm 66, explanation 4"]
+role = "direct-witness"
+states = ["inspected", "verified"]
+context = "Bellarmine on Ps 66:5, in O'Sullivan's abridged English: the nations are to rejoice, 'for thou, through Christ, judgest the people with justice'; the prince of darkness has lost his power, and God guides the nations by his laws 'to the harbor of life everlasting'. The verse is sung. Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:2a3e69f12322907daaf1e44e61051385142333aad51497359052e95e6a9403cb"
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-66-explanation-5-6"
+loci = ["Psalm 66, explanation 5–6"]
+role = "direct-witness"
+states = ["inspected", "verified"]
+context = "Bellarmine on Ps 66:6-7, in O'Sullivan's abridged English: the peoples are called again to praise, because the earth 'had at length yielded that fruit, to yield which she was created, namely, Christ in the flesh'; he cites Isaiah's bud of the Lord and Ps 84. He says nothing of Mary here. Verse 6 is sung and v. 7 is not (scope 5.6). Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:28aeb71f79b1ed28bef4a906fca91e9ba9fb42476a6b85e8efd7ef9a3c8641ae"
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-1-reply-2"
+loci = ["III.37.1.reply-2"]
+role = "reception"
+states = ["inspected", "verified"]
+context = "Aquinas, ST III.37.1 ad 2, Latin: he cites Origen, that as we died with Christ and rose with him, 'ita circumcisi sumus spirituali circumcisione per Christum', and confirms it from Col 2:11. The place where he takes up the homily of binding 64 (scope 3, Gospel row). Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:f5eb51aaae8765aef3c07a7cf09b1cd1b61c653fbc66456fc5d7f96f1e16587c"
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-03-john-06-05-09"
+loci = ["3"]
+role = "reception"
+states = ["inspected", "verified"]
+context = "Cyril of Alexandria, In Ioannem III, on Jn 6:5-9 (Greek, sections 3.6.5-3.6.7 of the web text): Christ lifts up his eyes on the crowd, showing that those who love him are worthy of God's regard, 'as it was said to Israel by way of blessing', Ἐπάραι Κύριος τὸ πρόσωπον αὐτοῦ ἐπὶ σέ, καὶ δῴη σοι εἰρήνην (Num 6:26). A Father who sets a verse of the priestly blessing beside an act of Christ; he does not speak of Mary or of the Name. Read around the quotation, with the paragraph it stands in (scope 3, 5.4, 6). Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:d4b1c2a8914cebd7e51e79c23092521c74bb0d2afd1db15dc3a4a8aa755788cd"
+
+[[bindings]]
+source_id = "passage.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-csel50-latin.q-011"
+loci = ["Question 11"]
+role = "analogue"
+states = ["inspected", "verified"]
+context = "Ambrosiaster, Quaest. 11, on Isaac's blessing of Jacob (Gn 27), quotes Num 6:27 in the form 'uos autem ponite nomen meum super filios Israhel; ego dominus benedicam eos': the ordained minister blesses, and God gives the blessing its effect. Structural only; he does not speak of Mary or of the Name of Jesus (scope 6). Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:bea5a5caeeae6b01a622c38d5e034f8dd869efd78b99777ef5d3afadafddc613"
+
+[[bindings]]
+source_id = "passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.228"
+loci = ["228"]
+role = "analogue"
+states = ["inspected", "verified"]
+context = "Alcuin, Interrogationes in Genesim 228, on Gn 27:33, repeats Ambrosiaster's answer nearly word for word, with Num 6:27: 'Sacerdotis est benedicere, Dei est effectum tribuere benedictionis'. Structural only (scope 6). Not used in a reading."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:80185109bd98c502753a81f8354c66ee566a1a3bd8f40d681602dca728f15782"
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-01-sermons-01-11-text-3081e336"
+loci = ["Payne Smith's headings to Sermons I-III", "Payne Smith's notes 8, 11, 13, 15, 16, 23 and 25", "lines 87, 119, 141", "lines 311-345"]
+role = "context"
+states = ["acquired", "inspected"]
+context = "Payne Smith's statements about his text, on which scope 4 rests: Sermons I and II are from the Syriac, and Sermon III is 'From Aubert' (headings; note 16); the 'next two or three paragraphs are not found in Aubert, but as they are in Mai's same MS. E', and as Aubert's copyist may have made large omissions, 'I have received them into the text' (note 23); Aubert begins again at note 25; the Syriac translator misread Cyril at note 11; Mai's readings (notes 8 and 13); Mai's extracts absent from the Syriac, one of them probably not Cyril's (note 15). A translator's notes, not Cyril."
+source_fingerprint = "sha256:d26d00b8b270644187dee196147a6e5c2091ae67b36ef4f6b32e7fd1364a3ad3"
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-4.new-york-1892.ia-djvu-text-ae54c8ba"
+loci = ["contents, personal letters 46-64", "printed p. lxiv, item 30", "printed p. 570, note 1", "lines 357-383", "line 5061", "lines 86143-86172"]
+role = "context"
+states = ["acquired", "inspected"]
+context = "Archibald Robertson's statements about Letter 59, read in the optical text: the contents name him as translator of the personal letters; his table of the works places the letter under 369 with a question mark; his note says that it is earlier than the two books against Apollinarianism (about 372) and that its more exact date is 'very doubtful' (scope 10). An editor's notes, not Athanasius."
+source_fingerprint = "sha256:5354531f039ee8d7dbd731740d8cca901f9a882e3c0e0590973d2786d408f7a7"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944"
+loci = ["physical p. 52", "physical p. 105", "physical p. 206", "physical pp. 312-314", "physical pp. 332-333", "physical pp. 349-350", "physical pp. 370-372", "physical p. 547", "physical p. 819"]
+role = "official-control"
+states = ["acquired", "inspected", "verified"]
+context = "Further pages of the 2002 Missal on which context.md rests, read in the text layer of a fresh copy matched to the registered hash: GIRM 346 a, white; the Dawn Mass's Lux fulgebit; Christus heri et hodie at the paschal candle; the rubrics of the Nativity Prefaces, nos. 35-37, which extend them within the octave except to Masses with a proper Preface of the divine mysteries or Persons; Marian Preface I; the Nativity Communicantes; the opening and nos. 2-4 of the solemn blessings; the votive antiphon Genuit puerpera Regem; the index of Prefaces. No text retained."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:1cb25c1744f5977f70958c52c1b0cd3ee4aa100bdf216e36ae0da42b092fbce4"
+
+[[bindings]]
+source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57"
+loci = ["printed pp. 6-7", "printed pp. 12-14"]
+role = "official-control"
+states = ["acquired", "inspected", "verified"]
+context = "Further pages of the 2027 national calendar on which context.md rests, read in a fresh copy matched to the registered hash: note 4, Christmas and the Immaculate Conception as the only holydays in Hawaii; note 6 d, the obligation of All Saints abrogated in 2027 because it falls on a Monday, with nothing said of 1 January; and the entries from 8 December to 6 January, among them the Holy Family on 27 December, the Seventh Day of the Octave (204), Saints Basil and Gregory (205) and the Epiphany (20). No text retained."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:5968dc15a47039738f00ffdf0b412a94d165d0de22650fbe8bbf4327f4490fdc"

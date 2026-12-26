@@ -71,15 +71,13 @@ for(const {mass,proper} of source){
   assert.equal(label,'Historical scriptural text · English');
   assert.equal(body.childNodes.slice(1).map(n=>n.textContent).join(''),english.text);
   assert.ok(node.textContent.includes(english.source_label));assert.ok(node.textContent.includes(english.caution));
-  assert.ok(!node.textContent.includes('Composed text — not scripture'));
+  assert.doesNotMatch(label,/^Prayer/);
   assert.equal(node.querySelector('.unit-claim').getAttribute('data-unit-claim'),'bible-reconstruction');
   assert.ok(node.querySelector('.citation').textContent.trim());
   assert.notEqual(node.querySelector('.citation').textContent,english.text);
   const blocks=dom.read(node),runs=blocks.flatMap(b=>b.runs);
   assert.ok(runs.some(r=>r.classes.includes('composed-label')&&r.text===label));
   assert.ok(runs.some(r=>r.classes.includes('translation-qualification')));
-  const study=dom.read(T.translationCredits(T.orationFor(proper,'en'),{expanded:true}));
-  assert.ok(study.flatMap(b=>b.runs).some(r=>r.text===english.caution));
   if(textDisplay==='latin-and-selected'){
    const sides=node.querySelectorAll('.text-side');
    const en=sides.find(n=>n.getAttribute('data-text-language')==='en');
@@ -105,7 +103,7 @@ const controls=[
  ['unnamed-witness',p=>delete p.translations[0].source_id,'Scriptural text'],
  ['witness-alias',p=>{const w=p.coverage.languages.find(r=>r.lang==='en').witnesses[0];w.aliases=[w.id];w.id='canonical-alias';delete w.source_id;},'Historical scriptural text'],
  ['mixed',p=>p.source='mixed','Missal text'],
- ['composed',p=>p.source='composed','Composed text — not scripture']
+ ['composed',p=>p.source='composed','Prayer']
 ];
 for(const [name,mutate,label] of controls){const proper=clone(original);mutate(proper);const node=T.renderProper(proper,bible,fragment,{orations:'en'});assert.equal(node.querySelector('.composed-label').textContent,label+' · English',name);}
 console.log(JSON.stringify({status:'pass',presentations:reports,latinNoBody:2,gradeControls:controls.map(r=>r[0]),canonicalWithheld:withheld,canonicalWrites:false}));

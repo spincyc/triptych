@@ -8,10 +8,10 @@ import {createRequire} from 'node:module';
 const require = createRequire(import.meta.url);
 const ROOT = process.env.TRIPTYCH_REVIEW_ROOT || path.resolve(import.meta.dirname, '../..');
 const CODE = process.env.TRIPTYCH_ORDINARY_MODULE_ROOT || ROOT;
-const {repositoryPath} = require(path.join(ROOT, 'tools/tests/_product_data.cjs'));
-const dataPath = process.env.TRIPTYCH_ORDINARY_DATA || repositoryPath(ROOT,
-  'src/web/data/structure/ordinary/postconciliar.json');
-const ordinary = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
+const {readProductJSON} = require(path.join(ROOT, 'tools/tests/_product_data.cjs'));
+const ordinary = process.env.TRIPTYCH_ORDINARY_DATA
+  ? JSON.parse(fs.readFileSync(process.env.TRIPTYCH_ORDINARY_DATA, 'utf8'))
+  : readProductJSON(ROOT, 'src/web/data/structure/ordinary/postconciliar.json');
 const elements = ordinary.sections.flatMap(section => section.elements);
 const invitation = elements.find(element => element.key === 'ritus-communionis/ecce-agnus-dei');
 // 2026-11-14: Perceptio now holds study English, so the wholly absent quiet
@@ -42,23 +42,37 @@ for (const lang of ['en', 'la']) for (const display of ['selected', 'latin-and-s
     assert.equal(node.querySelectorAll('.notice').length, 0);
     assert.equal(node.querySelectorAll('.proper-name').length, 1);
     assert.ok(node.textContent.includes(invitation.name));
-    assert.equal(node.querySelector('.proper-incipit').textContent, invitation.latin_incipit);
-    assert.equal(node.querySelector('.proper-incipit').lang, 'la');
+    // Alone, a part without words needs no more than its name.
+    const incipit = node.querySelector('.proper-incipit');
+    if (incipit) assert.deepEqual([incipit.textContent, incipit.lang], [invitation.latin_incipit, 'la']);
     assert.equal(node.querySelectorAll('.text-side').length, 0);
     assert.ok(render(invitation, ordinary, lang, display, true).textContent.includes(invitation.note));
   });
   check('actual unavailable prayer ' + state, () => {
     const node = render(unavailable, ordinary, lang, display);
-    assert.equal(node.querySelectorAll('.notice').length, 2);
-    assert.ok(node.textContent.includes('No exact exemplar of this quiet prayer is held here'));
-    assert.ok(node.textContent.includes('New target wording has no publication basis here'));
+    // One language alone names its own gap; the pair names both.
+    const both = lang === 'en' && display === 'latin-and-selected';
+    assert.equal(node.querySelectorAll('.notice').length, both ? 2 : 1);
+    if (both || lang === 'en') assert.ok(node.textContent.includes('Not translated here yet.'));
+    if (both || lang === 'la') assert.ok(node.textContent.includes('The Latin text may not be published here.'));
+    assert.doesNotMatch(node.textContent, /No printed source of this quiet prayer|New words of this Missal/);
+    const why = render(unavailable, ordinary, lang, display, true).textContent;
+    if (both || lang === 'en') assert.ok(why.includes('We have no printed source of this quiet prayer'));
+    if (both || lang === 'la') assert.ok(why.includes('New words of this Missal, which may not be shown'));
     assert.ok(node.textContent.includes(unavailable.latin_incipit));
   });
+  check('a text of the day is named as missing in Latin too ' + state, () => {
+    const node = render(elements.find(element => element.key === 'prex-eucharistica/praefatio'), ordinary, lang, display);
+    assert.ok(node.textContent.includes('This text changes with the day and is not given here yet.'));
+    const homily = render(elements.find(element => element.key === 'liturgia-verbi/homilia'), ordinary, lang, display);
+    assert.ok(homily.textContent.includes('has no fixed text'));
+  });
   check('actual language-specific rights gap ' + state, () => {
+    // The reader of Latin alone has no English gap to be told of.
     const node = render(reading, ordinary, lang, display);
-    assert.equal(node.querySelectorAll('.notice').length, 1);
-    assert.ok(node.textContent.includes('Approved English text is not published here'));
-    assert.equal(node.textContent.includes('its Latin.'), false);
+    assert.equal(node.querySelectorAll('.notice').length, lang === 'en' ? 1 : 0);
+    assert.equal(node.textContent.includes('The English text may not be published here.'), lang === 'en');
+    assert.doesNotMatch(node.textContent, /The Latin (?:is not given|text may not be published) here/);
   });
 }
 const mutations = [
@@ -85,7 +99,7 @@ for (const [name, mutate] of mutations) for (const display of ['selected', 'lati
     mutate(element, file);
     const node = render(element, file, 'en', display);
     assert.ok(node.querySelectorAll('.notice').length > 0);
-    assert.ok(node.textContent.includes('its English.'));
+    assert.ok(node.querySelectorAll('.notice').every(one => one.textContent.trim().length > 8));
     assert.ok(node.textContent.includes(invitation.name));
   });
 }
@@ -102,7 +116,7 @@ for (const display of ['selected', 'latin-and-selected']) {
     element.coverage.languages.find(a => a.lang === 'en').availability = 'not-publishable';
     const node = render(element, ordinary, 'en', display);
     assert.equal(node.querySelectorAll('.notice').length, 1);
-    assert.ok(node.textContent.includes('Approved English text is not published here'));
+    assert.ok(node.textContent.includes('The English text may not be published here.'));
     assert.equal(node.querySelector('.proper-incipit').textContent, invitation.latin_incipit);
   });
 }

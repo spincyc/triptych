@@ -1,0 +1,177 @@
+schema = 2
+record_type = "bindings"
+document = "devotions/es-us/novenas/00-ascension-to-pentecost-daily-prayer"
+
+# --- Sagrada Escritura: nueve salmos diarios (Vulgata clementina y Félix Torres Amat, 1883-1884) ---
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+loci = ["Ps.23.1-10", "Ps.28.1-11", "Ps.46.1-10", "Ps.50.1-21", "Ps.62.1-12", "Ps.66.1-8", "Ps.83.1-13", "Ps.95.1-13", "Ps.142.1-12"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+context = "Texto latino íntegro de los nueve salmos diarios importados literalmente de 00-ascension-to-pentecost/prayers/day-01 a day-09 (Sal 46, 23, 66, 50, 142, 83, 62, 95 y 28)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+loci = ["Ps.23.1-10", "Ps.28.1-11", "Ps.46.1-10", "Ps.50.1-21", "Ps.62.1-12", "Ps.66.1-8", "Ps.83.1-13", "Ps.95.1-13", "Ps.142.1-12"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+context = "Versión castellana íntegra de los nueve salmos diarios importados literalmente de 00-ascension-to-pentecost/prayers/day-01 a day-09 (transcripción Emendatio, CC0 1.0)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-f5fb50f1"
+loci = ["Ps.79.15", "Is.40.10", "Mark.13.4"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+source_fingerprint = "sha256:a29c52805cfec22d34ca4bba79e6ed492cf2f54b95f930649c92d7c030b9c23b"
+context = "Control del alcance de la colación contra facsímil de Torres Amat para los salmos importados en el devocionario."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-26102476"
+loci = ["Ps.79.15", "Is.40.10", "Mark.13.4"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+source_fingerprint = "sha256:dcae97418be41f8dee31b480b3e5f54e31f7c0aabacbbb8151f2353d46957e08"
+context = "Registro de divergencias conocidas entre la transcripción Emendatio y el impreso de 1883-1884; confirmado que ninguna afecta a los nueve salmos diarios."
+
+# --- Testigos españoles históricos de oraciones vocales ---
+
+[[bindings]]
+source_id = "artifact.sociedad-de-san-juan-evangelista.el-alma-con-dios.1902-tornai-semana-santa.ia-pdf-41b1fda0"
+loci = ["p1", "p5", "p102"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+source_fingerprint = "sha256:5263f5f7ffd38c5fcb63fb2ee4377bb5a724e9d933cdab19ca6ba729009e474e"
+context = "Textos históricos castellanos de la Señal de la cruz (p. [1]), el Padrenuestro (p. 5) y el Gloria al Padre (p. 102) en prayers/oraciones-comunes.tex."
+
+[[bindings]]
+source_id = "artifact.sociedad-de-eclesiasticos.devociones-y-practicas-piadosas.1857-madrid-reneses.pdf-abca40cd"
+loci = ["p35-37"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+source_fingerprint = "sha256:365b495655b834f3c97754499a14c872e446e0d51c081a622f2d7e0854e3741d"
+context = "Versiones históricas castellanas en prosa de Veni, Creator Spiritus (pp. 35-36) y Veni, Sancte Spiritus (pp. 36-37) en prayers/veni-creator.tex y prayers/veni-sancte.tex."
+
+[[bindings]]
+source_id = "artifact.remigio-vilarino.devocionario-completo.1923-bilbao-quinta.sunday-orations-es-1c7ac532"
+loci = ["ascension/collect", "easter-5/collect", "pentecost/postcommunion"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+source_fingerprint = "sha256:117302a9398dd3d1b7458f942b601a8d946ccf957d3a89453a4e2495b90ea7df"
+context = "Tabla verificada de oraciones dominicales y festivas en español de Remigio Vilariño (1923) que respalda las tres oraciones históricas del Misal importadas en prayers/oraciones-misal-historico.tex."
+
+[[bindings]]
+source_id = "passage.remigio-vilarino.devocionario-completo.1923-bilbao-quinta.publish-ascension--main--collect--all--1"
+loci = ["ascension/collect"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+source_fingerprint = "sha256:f250ec853624ac95bb732552b676f2df47dbf59f01b1e961cea9bbeec6eb1924"
+context = "Colecta histórica española de la Ascensión del Señor (Vilariño 1923, p. 229 / PDF p. 231, línea 87 de orations.tsv)."
+
+[[bindings]]
+source_id = "passage.remigio-vilarino.devocionario-completo.1923-bilbao-quinta.publish-easter-5--main--collect--all--1"
+loci = ["easter-5/collect"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+source_fingerprint = "sha256:e5bfc7dea307c3db82453dc60b0645f86e3939d50330c83d90e820c3e725586c"
+context = "Colecta histórica española del V Domingo después de Pascua y Vigilia de la Ascensión (Vilariño 1923, p. 227 / PDF p. 229, línea 84 de orations.tsv)."
+
+[[bindings]]
+source_id = "passage.remigio-vilarino.devocionario-completo.1923-bilbao-quinta.publish-pentecost--main--postcommunion--all--1"
+loci = ["pentecost/postcommunion"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+source_fingerprint = "sha256:693afade3667c308d70ea73831a8f35ad8dc0b3aee88fe2a223b8f2456ae96e2"
+context = "Poscomunión histórica española de Pentecostés (Vilariño 1923, p. 236 / PDF p. 238, línea 94 de orations.tsv)."
+
+# --- Testigos latinos de oraciones vocales y controles litúrgicos ---
+
+[[bindings]]
+source_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+loci = ["p35"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+source_fingerprint = "sha256:8cd0bc719a2140fb1905a72b6aed4dd077d4b8807512340fb8087ab517fb9e4b"
+context = "Testigo latino de la Señal de la cruz (p. 35 de la edición de 1925) en prayers/oraciones-comunes.tex."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+loci = ["Good Friday no. 960, p. 180 / PDF p. 261", "Ordo Missae, p. 216 / PDF p. 297", "pp. 349, 351, 355, 357"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+context = "Textos latinos tradicionales preexistentes del Padrenuestro, el Gloria al Padre, la secuencia Veni, Sancte Spiritus (p. 357, n. 1314) y las tres oraciones del Misal (pp. 349, 351 y 355)."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-conclusions-115-116-20261112"
+loci = ["Rubricae generales XVII, nn. 115-116; printed p. XIX; artifact PDF p. 17"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+source_fingerprint = "sha256:c67b150970eb9ef1e2cdd67751f43f672153369f7cafdbb5bc821b0d02b31656"
+context = "Regla rubrical del Misal romano (Rubricae generales XVII, nn. 115-116, p. XIX) que rige la expansión literal de las conclusiones latinas en prayers/oraciones-misal-historico.tex."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.coldrev-1962-ordinary-exact-latin"
+loci = ["Ordinary of the Mass, p. 278 (gloria-patri)"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+source_fingerprint = "sha256:18e51400c37c2f597b3d98fb07fbe8d3ea39660a8e57710a641c3d716a25be75"
+context = "Corroboración en dominio público (Tours: Mame, 1922, p. 278) del texto latino del Gloria Patri."
+
+[[bindings]]
+source_id = "edition.catholic-church.missale-romanum.pustet-ratisbon-1862"
+role = "bibliographic"
+states = ["cataloged"]
+context = "Corroboración del siglo XIX (Ratisbona: Pustet, 1862, pp. 285, 291, 300 y 537) para los textos latinos preexistentes de las tres oraciones del Misal y de Veni, Sancte Spiritus."
+
+[[bindings]]
+source_id = "artifact.holy-see.raccolta.english-st-john-1910.ia-djvu-text-5d6f8c59"
+loci = ["no. 35, pp. 27-28"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+source_fingerprint = "sha256:60894416661d32c66b83d9f7f21f8ebb762e4c2311a394c785e37912cfbb1194"
+context = "Testigo latino en dominio público del himno Veni, Creator Spiritus con su doxología pascual en prayers/veni-creator.tex (solo se emplea el texto latino; los cómputos de indulgencias de 1910 quedan excluidos)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.compendium-of-the-catechism.2026-12-14-vatican-es.html-2170c61e"
+loci = ["appendix-veni-creator", "appendix-veni-sancte"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+source_fingerprint = "sha256:e40a250d3bc078221a0034e8a10de490d75d2f350f95a1cb0bf9a3d7e398267c"
+context = "Control del texto latino recibido de Veni, Creator Spiritus y Veni, Sancte Spiritus en el apéndice de oraciones comunes (no se reproduce ninguna traducción española moderna)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.historical-book-ocr-e4500b54"
+loci = ["Book I, Ascension and Pentecost formularies"]
+role = "context"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+source_fingerprint = "sha256:2d64972c72d09c7bfef6a319f05023a9752ba6eb5a5da0a57c90829339f3f5b2"
+context = "Testimonio histórico citado en las fichas de prayers/oraciones-misal-historico.tex para la colecta de la Vigilia de la Ascensión y la poscomunión de Pentecostés."
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.pdf-text-layout-6ca97fd7"
+loci = ["Hadrianum proper (Ascension, Pentecost Sunday & Octave); Alcuinian Supplement (Dominica IIII post Octabas Paschae)"]
+role = "context"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-25"
+source_fingerprint = "sha256:0da5f3259e645fa4908aa632beef47483824fccf4e5b83ddc7e60b0f313fe9bb"
+context = "Testimonio histórico citado en las fichas de prayers/oraciones-misal-historico.tex (colecta de la Ascensión, poscomunión de Pentecostés y Suplemento alcuiniano)."

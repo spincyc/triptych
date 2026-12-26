@@ -1,10 +1,14 @@
-/* Orthogonal non-blocking Missal & Propers reader workbench.
- * Composes beside the ivory folio without modal blackout, URL hash drift,
- * or interference with the frozen four-action shell contract.
+/* The one reader toolbar and its two side panels.
+ * --ws-u is the toolbar's own unit. It follows the reader's text size, but only
+ * a little way, so that enlarged text does not push the controls off the row.
  */
+.reader-instrument {
+  --ws-u: min(1rem, 18px);
+  --ws-top: min(3.5rem, 60px);
+}
 
 /* ------------------------------------------------------------------
- * 1. Calm 4-axis workspace strip below the masthead
+ * 1. Toolbar
  * ------------------------------------------------------------------ */
 .reader-instrument .reader-workspace-bar {
   position: relative;
@@ -16,56 +20,37 @@
   font-variant-numeric: tabular-nums;
 }
 
+/* Every date takes the same room, so that Next stays where it is. */
+.reader-instrument[data-entrance="day"] .ws-date-cluster .ws-locus-chip { min-width: calc(var(--ws-u) * 5.2); }
+
+/* Below 72rem: the date and the language. They wrap; nothing scrolls sideways. */
 .reader-instrument .ws-bar-inner {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.35rem 0.5rem;
-  max-width: 88rem;
-  margin-inline: auto;
-  padding: 0.38rem max(1rem, var(--reader-safe-right)) 0.38rem max(1rem, var(--reader-safe-left));
-}
-
-.reader-instrument .ws-axis {
-  display: inline-flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.25rem;
-  min-width: 0;
-}
-
-.reader-instrument .ws-axis-left {
-  display: inline-flex;
-  flex-wrap: wrap;
-  align-items: center;
   gap: 0.35rem 0.4rem;
-  min-width: 0;
+  padding: 0.34rem max(0.65rem, var(--reader-safe-right)) 0.34rem max(0.65rem, var(--reader-safe-left));
 }
-
-.reader-instrument .ws-axis-right {
+.reader-instrument .ws-axis,
+.reader-instrument .ws-axis-left,
+.reader-instrument .ws-axis-right,
+.reader-instrument .ws-chips {
   display: inline-flex;
-  flex-wrap: wrap;
   align-items: center;
-  gap: 0.35rem 0.4rem;
+  gap: calc(var(--ws-u) * 0.4);
   min-width: 0;
 }
-
-.reader-instrument .ws-sep {
-  width: 1px;
-  height: 1.15rem;
-  background: var(--instrument-line);
-  flex: none;
-}
+.reader-instrument .ws-axis-left { flex: 1 1 auto; }
 
 /* Compact locus / date controls */
 .reader-instrument .ws-date-cluster {
   display: inline-flex;
   align-items: center;
-  gap: 0.1rem;
-  padding: 0.1rem;
+  gap: calc(var(--ws-u) * 0.1);
+  padding: calc(var(--ws-u) * 0.1);
   border: 1px solid var(--instrument-line);
-  border-radius: 0.3rem;
+  border-radius: calc(var(--ws-u) * 0.3);
   background: var(--instrument-panel);
 }
 
@@ -75,38 +60,40 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.3rem;
-  min-height: 1.75rem;
-  padding: 0.15rem 0.48rem;
+  gap: calc(var(--ws-u) * 0.3);
+  min-height: calc(var(--ws-u) * 1.75);
+  padding: calc(var(--ws-u) * 0.15) calc(var(--ws-u) * 0.48);
   border: 0;
-  border-radius: 0.2rem;
+  border-radius: calc(var(--ws-u) * 0.2);
   background: transparent;
   color: var(--instrument-soft);
-  font: 500 0.76rem/1.2 var(--instrument-sans);
+  font: 500 calc(var(--ws-u) * 0.76)/1.2 var(--instrument-sans);
   cursor: pointer;
   white-space: nowrap;
   transition: background 120ms ease, color 120ms ease;
 }
 
 .reader-instrument .ws-step-btn {
-  min-width: 1.65rem;
-  padding-inline: 0.3rem;
-  font-size: 0.98rem;
+  min-width: calc(var(--ws-u) * 1.65);
+  padding-inline: calc(var(--ws-u) * 0.3);
+  font-size: calc(var(--ws-u) * 0.98);
   color: var(--instrument-faint);
 }
 
 .reader-instrument .ws-locus-chip {
   color: var(--instrument-ink);
   font-weight: 600;
-  max-width: 18rem;
+  max-width: calc(var(--ws-u) * 18);
   overflow: hidden;
   text-overflow: ellipsis;
 }
+/* A flex box cuts a long title at both ends; a block one ends it with dots. */
+.reader-instrument[data-entrance="propers"] .ws-locus-chip { display: block; }
 
 .reader-instrument .ws-today-btn {
   color: var(--instrument-accent);
   font-weight: 600;
-  padding-inline: 0.45rem;
+  padding-inline: calc(var(--ws-u) * 0.45);
   border-left: 1px solid color-mix(in srgb, var(--instrument-line) 75%, transparent);
   border-radius: 0;
 }
@@ -118,27 +105,41 @@
   color: var(--instrument-accent);
 }
 
-/* Persistent active formulary & witness chips + popover anchors */
+/* A stuck control is always in view. Without this the page's scroll padding
+ * would carry the reader up the Mass at each Tab through the bar. */
+.reader-instrument .reader-workspace-bar button { scroll-margin-block: -5rem; }
+
+.reader-instrument .ws-step-btn:disabled {
+  opacity: 0.38;
+  cursor: default;
+}
+
+/* Edition and formulary chips, each with its own popover */
 .reader-instrument .ws-formulary-wrap,
 .reader-instrument .ws-witness-wrap {
   position: relative;
   display: inline-flex;
   align-items: center;
+  min-width: 0;
+}
+.reader-instrument .reader-identity > .ws-chips {
+  flex-wrap: wrap;
+  margin: calc(var(--ws-u) * 0.6) 0 calc(var(--ws-u) * 0.35);
 }
 
 .reader-instrument .ws-formulary-chip,
 .reader-instrument .ws-witness-chip {
   display: inline-flex;
   align-items: center;
-  gap: 0.38rem;
-  min-height: 1.95rem;
-  max-width: 24rem;
-  padding: 0.2rem 0.62rem;
+  gap: calc(var(--ws-u) * 0.38);
+  min-height: calc(var(--ws-u) * 1.95);
+  max-width: calc(var(--ws-u) * 24);
+  padding: calc(var(--ws-u) * 0.2) calc(var(--ws-u) * 0.62);
   border: 1px solid var(--instrument-line);
-  border-radius: 0.3rem;
+  border-radius: calc(var(--ws-u) * 0.3);
   background: var(--instrument-panel);
   color: var(--instrument-ink);
-  font: 500 0.76rem/1.2 var(--instrument-sans);
+  font: 500 calc(var(--ws-u) * 0.76)/1.2 var(--instrument-sans);
   cursor: pointer;
   white-space: nowrap;
   overflow: hidden;
@@ -147,11 +148,11 @@
 }
 
 .reader-instrument .ws-formulary-chip {
-  max-width: 12rem;
+  max-width: calc(var(--ws-u) * 12);
 }
 
 .reader-instrument .ws-witness-chip {
-  max-width: 17.5rem;
+  max-width: calc(var(--ws-u) * 17.5);
 }
 
 .reader-instrument .ws-formulary-chip:hover,
@@ -163,19 +164,7 @@
   color: var(--instrument-accent);
 }
 
-.reader-instrument .ws-witness-chip.is-unresolved {
-  border-color: color-mix(in srgb, var(--instrument-accent) 60%, var(--instrument-line));
-  background: color-mix(in srgb, var(--instrument-accent-soft) 55%, var(--instrument-panel));
-}
 
-.reader-instrument .ws-dot-attention {
-  display: inline-block;
-  width: 0.45rem;
-  height: 0.45rem;
-  border-radius: 50%;
-  background: var(--instrument-accent);
-  flex: none;
-}
 
 .reader-instrument .ws-witness-edition {
   color: var(--instrument-faint);
@@ -190,22 +179,22 @@
 }
 
 .reader-instrument .ws-witness-ratio {
-  padding: 0.04rem 0.34rem;
-  border-radius: 0.2rem;
+  padding: calc(var(--ws-u) * 0.04) calc(var(--ws-u) * 0.34);
+  border-radius: calc(var(--ws-u) * 0.2);
   background: var(--instrument-band);
   color: var(--instrument-soft);
-  font-size: 0.7rem;
+  font-size: calc(var(--ws-u) * 0.7);
   font-weight: 600;
   flex: none;
 }
 
 .reader-instrument .ws-caret {
-  font-size: 0.68rem;
+  font-size: calc(var(--ws-u) * 0.68);
   color: var(--instrument-faint);
   flex: none;
 }
 
-/* Anchored non-blocking Witness Popover */
+/* Popover below its chip. The script keeps it inside the window. */
 .reader-instrument .workspace-popover {
   position: absolute;
   top: calc(100% + 0.4rem);
@@ -223,6 +212,7 @@
   color: var(--instrument-ink);
   text-align: left;
 }
+.reader-instrument .reader-identity:has(.workspace-popover:not([hidden])) { z-index: 3; }
 
 .reader-instrument .workspace-popover:focus {
   outline: none;
@@ -274,6 +264,8 @@
   border-bottom: 1px solid var(--instrument-line);
 }
 
+.reader-instrument .workspace-popover > .ws-pop-title { margin-bottom: 0.45rem; }
+.reader-instrument .workspace-popover > * + .ws-pop-title { margin-top: 1rem; }
 .reader-instrument .ws-pop-title {
   margin: 0;
   color: var(--instrument-ink);
@@ -389,22 +381,22 @@
 .reader-instrument .ws-mode-group {
   display: inline-flex;
   align-items: center;
-  padding: 0.1rem;
+  padding: calc(var(--ws-u) * 0.1);
   border: 1px solid var(--instrument-line);
-  border-radius: 0.3rem;
+  border-radius: calc(var(--ws-u) * 0.3);
   background: var(--instrument-panel);
 }
 
 .reader-instrument .ws-mode-pill {
   display: inline-flex;
   align-items: center;
-  min-height: 1.72rem;
-  padding: 0.15rem 0.52rem;
+  min-height: calc(var(--ws-u) * 1.72);
+  padding: calc(var(--ws-u) * 0.15) calc(var(--ws-u) * 0.52);
   border: 0;
-  border-radius: 0.22rem;
+  border-radius: calc(var(--ws-u) * 0.22);
   background: transparent;
   color: var(--instrument-soft);
-  font: 500 0.74rem/1.2 var(--instrument-sans);
+  font: 500 calc(var(--ws-u) * 0.74)/1.2 var(--instrument-sans);
   cursor: pointer;
   white-space: nowrap;
   transition: background 120ms ease, color 120ms ease;
@@ -415,37 +407,39 @@
   background: var(--instrument-band);
 }
 
+/* Two languages present, neither alone and not fully paired. */
+.reader-instrument .ws-mode-pill[aria-pressed="mixed"] {
+  color: var(--instrument-ink);
+  box-shadow: inset 0 -2px 0 color-mix(in srgb, var(--instrument-accent) 45%, transparent);
+}
+.reader-instrument .ws-mode-pill:disabled { opacity: 0.5; cursor: default; }
 .reader-instrument .ws-mode-pill[aria-pressed="true"] {
   background: var(--instrument-accent-soft);
   color: var(--instrument-accent);
   font-weight: 600;
 }
 
-/* Orthogonal Reading Layer chips */
-.reader-instrument .ws-layer-chip,
 .reader-instrument .ws-wing-toggle {
   display: inline-flex;
   align-items: center;
-  gap: 0.3rem;
-  min-height: 1.9rem;
-  padding: 0.18rem 0.55rem;
+  gap: calc(var(--ws-u) * 0.3);
+  min-height: calc(var(--ws-u) * 1.9);
+  padding: calc(var(--ws-u) * 0.18) calc(var(--ws-u) * 0.55);
   border: 1px solid var(--instrument-line);
-  border-radius: 0.28rem;
+  border-radius: calc(var(--ws-u) * 0.28);
   background: var(--instrument-panel);
   color: var(--instrument-soft);
-  font: 500 0.74rem/1.2 var(--instrument-sans);
+  font: 500 calc(var(--ws-u) * 0.74)/1.2 var(--instrument-sans);
   cursor: pointer;
   white-space: nowrap;
   transition: border-color 120ms ease, background 120ms ease, color 120ms ease;
 }
 
-.reader-instrument .ws-layer-chip:hover,
 .reader-instrument .ws-wing-toggle:hover {
   border-color: var(--instrument-accent);
   color: var(--instrument-ink);
 }
 
-.reader-instrument .ws-layer-chip[aria-pressed="true"],
 .reader-instrument .ws-wing-toggle[aria-expanded="true"] {
   border-color: color-mix(in srgb, var(--instrument-accent) 55%, var(--instrument-line));
   background: var(--instrument-accent-soft);
@@ -453,41 +447,10 @@
   font-weight: 600;
 }
 
-.reader-instrument .ws-size-group {
-  display: inline-flex;
-  align-items: center;
-  border: 1px solid var(--instrument-line);
-  border-radius: 0.28rem;
-  background: var(--instrument-panel);
-  overflow: hidden;
-}
-
-.reader-instrument .ws-size-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 1.8rem;
-  min-height: 1.8rem;
-  padding: 0 0.35rem;
-  border: 0;
-  background: transparent;
-  color: var(--instrument-soft);
-  font: 600 0.72rem/1 var(--instrument-sans);
-  cursor: pointer;
-}
-
-.reader-instrument .ws-size-btn + .ws-size-btn {
-  border-left: 1px solid var(--instrument-line);
-}
-
-.reader-instrument .ws-size-btn:hover:not(:disabled) {
-  background: var(--instrument-accent-soft);
-  color: var(--instrument-accent);
-}
-
-.reader-instrument .ws-size-btn:disabled {
-  opacity: 0.38;
-  cursor: default;
+.reader-instrument .ws-settings-btn {
+  font-family: var(--instrument-serif);
+  font-size: calc(var(--ws-u) * 1.02);
+  font-weight: 600;
 }
 
 /* ------------------------------------------------------------------
@@ -495,7 +458,7 @@
  * ------------------------------------------------------------------ */
 .reader-instrument [data-workspace-panel] {
   position: fixed;
-  top: 3.5rem;
+  top: var(--ws-top);
   bottom: 0;
   z-index: 65;
   display: flex;
@@ -504,6 +467,10 @@
   color: var(--instrument-ink);
   font-family: var(--instrument-sans);
   box-shadow: 0 0.5rem 2rem rgb(44 40 36 / 10%);
+}
+
+.reader-instrument [data-workspace-panel]:focus {
+  outline: none;
 }
 
 .reader-instrument [data-workspace-panel][hidden] {
@@ -535,6 +502,12 @@
     margin-left: -16.75rem;
   }
   .reader-instrument[data-workspace-inspector="open"] .reader-masthead {
+    margin-right: -20rem;
+  }
+  .reader-instrument[data-workspace-contents="open"] .reader-workspace-bar {
+    margin-left: calc(var(--ws-brand) - 16.75rem);
+  }
+  .reader-instrument[data-workspace-inspector="open"] .reader-workspace-bar {
     margin-right: -20rem;
   }
   .reader-instrument [data-workspace-panel] {
@@ -731,32 +704,6 @@
   font: 0.76rem/1.45 var(--instrument-sans);
 }
 
-.reader-instrument .ws-layer-list {
-  display: grid;
-  gap: 0.35rem;
-}
-
-.reader-instrument .ws-layer-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem;
-  padding: 0.35rem 0.5rem;
-  border: 1px solid var(--instrument-line);
-  border-radius: 0.25rem;
-  background: var(--instrument-band);
-  color: var(--instrument-ink);
-  font: 500 0.78rem/1.3 var(--instrument-sans);
-  cursor: pointer;
-}
-
-.reader-instrument .ws-layer-row input {
-  width: 0.95rem;
-  height: 0.95rem;
-  accent-color: var(--instrument-accent);
-  flex: none;
-}
-
 .reader-instrument .ws-link-list {
   display: grid;
   gap: 0.38rem;
@@ -840,70 +787,97 @@
 }
 
 /* ------------------------------------------------------------------
- * 4. Responsive compaction (< 56rem & 320px/400% zoom safe)
+ * 4. One row from 72rem; date and language below it
  * ------------------------------------------------------------------ */
-@media (max-width: 71.999rem) {
-  .reader-instrument .ws-mode-group,
-  .reader-instrument .ws-size-group {
-    display: none;
-  }
-  .reader-instrument [data-workspace-panel] {
-    top: var(--reader-shell-height, 3.25rem);
-    bottom: calc(var(--reader-shell-height) + var(--reader-safe-bottom));
-    z-index: 84;
-  }
-}
-
-/* Suppress duplicate inner folio date chevrons when workspace bar is active */
+/* The bar carries the date steps. */
 .reader-instrument:has(> .reader-workspace-bar) .day-step-controls {
   display: none;
 }
 
-@media (max-width: 55.999rem) {
-  .reader-instrument .ws-bar-inner {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    scrollbar-width: none;
-    padding-block: 0.34rem;
-    padding-inline: max(0.75rem, var(--reader-safe-left)) max(1.25rem, var(--reader-safe-right));
-    gap: 0.35rem;
-    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 1.25rem), transparent 100%);
-    mask-image: linear-gradient(to right, #000 calc(100% - 1.25rem), transparent 100%);
-  }
-  .reader-instrument .ws-bar-inner::-webkit-scrollbar {
-    display: none;
-  }
-  .reader-instrument .ws-axis-left,
-  .reader-instrument .ws-axis-right,
-  .reader-instrument .ws-axis {
-    flex-wrap: nowrap;
-    flex: none;
-  }
-  .reader-instrument .ws-sep {
-    display: none;
-  }
-  .reader-instrument .ws-formulary-chip,
-  .reader-instrument .ws-witness-chip {
-    max-width: 14rem;
-  }
-  .reader-instrument .workspace-popover {
-    position: fixed;
-    top: 4rem;
-    left: 0.75rem;
-    right: 0.75rem;
-    width: auto;
-    max-width: 24rem;
-    margin-inline: auto;
+@media (max-width: 71.999rem) {
+  /* The bottom dock and its sheets hold the modes, Contents and Settings. */
+  .reader-instrument .ws-axis-right > :not(.ws-language-group),
+  .reader-instrument [data-workspace-panel] {
+    display: none !important;
   }
 }
 
-@media (max-width: 30rem) {
+@media (min-width: 72rem) {
+  .reader-instrument { --ws-brand: 148px; }
+  /* The masthead keeps the name; its row is the toolbar's. */
+  .reader-instrument:has(> .reader-workspace-bar) .reader-masthead {
+    height: var(--ws-top);
+    min-height: 0;
+  }
+  .reader-instrument:has(> .reader-workspace-bar) .reader-masthead { padding-left: max(min(1.5rem, 24px), var(--reader-safe-left)); }
+  .reader-instrument:has(> .reader-workspace-bar) .reader-brand { gap: min(0.55rem, 9px); padding-inline: 3px; font-size: min(1.18rem, 19px); }
+  .reader-instrument:has(> .reader-workspace-bar) .reader-brand-mark {
+    width: min(1.35rem, 22px);
+    height: min(1.25rem, 20px);
+    background-size: min(0.2rem, 3.2px) 74%, min(0.22rem, 3.5px) 100%, min(0.2rem, 3.2px) 74%;
+  }
+  .reader-instrument:has(> .reader-workspace-bar) .reader-place,
+  .reader-instrument:has(> .reader-workspace-bar) .reader-actions {
+    display: none;
+  }
+  .reader-instrument .reader-workspace-bar {
+    position: sticky;
+    top: 2px;
+    z-index: 76;
+    height: calc(var(--ws-top) - 3px);
+    margin-top: calc(3px - var(--ws-top));
+    margin-bottom: 0;
+    margin-left: var(--ws-brand);
+    border: 0;
+    background: transparent;
+  }
   .reader-instrument .ws-bar-inner {
-    padding-inline: max(0.65rem, var(--reader-safe-left)) max(0.65rem, var(--reader-safe-right));
+    flex-wrap: nowrap;
+    gap: calc(var(--ws-u) * 0.6);
+    height: 100%;
+    padding: 0 max(1.25rem, var(--reader-safe-right)) 0 0;
   }
-  .reader-instrument .ws-locus-chip {
-    max-width: 10.5rem;
+  .reader-instrument .ws-axis-right { flex: none; }
+}
+@media (min-width: 86rem) {
+  .reader-instrument[data-entrance="day"] .ws-date-cluster .ws-locus-chip { min-width: calc(var(--ws-u) * 7.6); }
+}
+@media (min-width: 72rem) and (max-width: 85.999rem) {
+  .reader-instrument { --ws-brand: 132px; --ws-u: min(1rem, 16px); }
+  .reader-instrument .reader-workspace-bar .ws-year.is-current { display: none; }
+  .reader-instrument .ws-axis-right { gap: calc(var(--ws-u) * 0.3); }
+  /* The version's name yields first; what it covers is in its popover. */
+  .reader-instrument .ws-chips { flex: 0 1 auto; }
+  .reader-instrument .ws-chips .ws-witness-wrap { flex: 0 1 auto; }
+  .reader-instrument .ws-chips .ws-formulary-wrap { flex: none; }
+  .reader-instrument .ws-witness-chip .ws-witness-ratio { display: none; }
+}
+
+@media (max-width: 30rem) {
+  .reader-instrument .ws-year.is-current { display: none; }
+  .reader-instrument .ws-bar-inner {
+    column-gap: 0.25rem;
+    padding-inline: max(0.5rem, var(--reader-safe-left)) max(0.5rem, var(--reader-safe-right));
   }
+  .reader-instrument .ws-axis-left { gap: 0.15rem; }
+  .reader-instrument .reader-workspace-bar .ws-locus-chip { max-width: 11rem; padding-inline: 0.1rem; }
+  .reader-instrument[data-entrance="day"] .ws-date-cluster .ws-locus-chip { min-width: calc(var(--ws-u) * 3.9); }
+  .reader-instrument .reader-workspace-bar .ws-today-btn { padding-inline: 0.35rem; }
+  .reader-instrument .reader-workspace-bar .ws-language-group .ws-mode-pill { padding-inline: 0.2rem; }
+}
+/* The narrowest bar holds one row. Today is still the Date sheet's own button. */
+@media (max-width: 22.999rem) {
+  .reader-instrument .ws-today-btn { display: none; }
+}
+
+@media (pointer: coarse) {
+  .reader-instrument :is(.ws-step-btn, .ws-locus-chip, .ws-today-btn, .ws-formulary-chip, .ws-witness-chip,
+    .ws-mode-pill, .ws-wing-toggle, .ws-pop-action, .ws-btn, .ws-tab, .ws-outline-btn, .ws-witness-card) {
+    min-height: 44px;
+  }
+  .reader-instrument :is(.ws-step-btn, .ws-mode-pill, .ws-settings-btn, .ws-panel-close) { min-width: 44px; }
+  .reader-instrument .ws-mode-pill { justify-content: center; }
+  .reader-instrument .ws-panel-close { height: 44px; }
 }
 
 @media (forced-colors: active) {
@@ -911,14 +885,12 @@
   .reader-instrument .ws-date-cluster,
   .reader-instrument .ws-formulary-chip,
   .reader-instrument .ws-witness-chip,
-  .reader-instrument .ws-layer-chip,
   .reader-instrument .ws-wing-toggle,
   .reader-instrument .ws-mode-group,
   .reader-instrument .workspace-popover,
   .reader-instrument [data-workspace-panel] {
     border-color: CanvasText;
   }
-  .reader-instrument .ws-layer-chip[aria-pressed="true"],
   .reader-instrument .ws-mode-pill[aria-pressed="true"],
   .reader-instrument .ws-wing-toggle[aria-expanded="true"],
   .reader-instrument .ws-witness-card[aria-pressed="true"],
@@ -930,6 +902,7 @@
 @media print {
   .reader-instrument .reader-workspace-bar,
   .reader-instrument [data-workspace-panel],
+  .reader-instrument .ws-chips,
   .reader-instrument .workspace-popover {
     display: none !important;
   }

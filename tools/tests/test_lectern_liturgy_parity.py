@@ -44,6 +44,40 @@ class LiturgyParityTests(unittest.TestCase):
             self.assertEqual(row["resolved"]["standing"], "displaced")
             self.assertNotEqual(row["title"], row["branch"]["winner"]["name"])
 
+    def test_parts_only_some_masses_have_stand_under_their_statement(self) -> None:
+        from lectern.missal import events
+        from lectern.widgets import Ink
+
+        reading = {"ordinary": True, "orations": "en", "ordinaryLang": "en"}
+        parts = ("aspersio/", "communio/communio-fidelium-", "preces-post-missam/")
+        def drawn(selection: dict) -> tuple[list, list, str]:
+            (row,) = bridge.call("liturgy", "day", "roman-1962", "2027-03-14", selection)["rows"]
+            held = [event for event in row["events"] if (event.get("element") or {}).get("key", "").startswith(parts)]
+            ink = Ink()
+            # The surfaces draw one event at a time on the same page.
+            for event in row["events"]:
+                events(ink, {**row, "state": selection, "events": [event]}, rubrics=False)
+            return held, [event for event in row["events"] if event not in held], ink.content().plain
+        plain, rest, page = drawn(reading)
+        self.assertTrue(plain and all(event["element"]["key"].startswith(parts[1]) for event in plain))
+        self.assertEqual(page.count("Only when some of the faithful receive Communion"), 1)
+        asked = reading | {"sprinkling": True, "lowMassPrayers": True}
+        held, others, page = drawn(asked)
+        self.assertEqual([event["id"] for event in others if event["kind"] != "ordinary-section"],
+                         [event["id"] for event in rest if event["kind"] != "ordinary-section"])
+        self.assertEqual({part: any(event["element"]["key"].startswith(part) for event in held) for part in parts},
+                         dict.fromkeys(parts, True))
+        for statement in ("Only on Sundays", "Only after Low Mass", "Only when some of the faithful"):
+            self.assertEqual(page.count(statement), 1, statement)
+        # Passion Sunday: "In Passiontide Glory be to the Father is not said".
+        asperges = next(event for event in held if event["element"]["key"] == "aspersio/asperges-me")
+        self.assertNotIn("Glory be", words(asperges["blocks"]))
+        route = bridge.call("liturgy", "readerUrl", "day", "roman-1962", "2027-03-14", asked)
+        self.assertIn("sprinkling=1&low-mass-prayers=1", route)
+        intent = bridge.call("liturgy", "openReaderLink", "https://mystago.gy/" + route, "day")["intent"]
+        self.assertEqual((intent["sprinkling"], intent["lowMassPrayers"]), (True, True))
+        self.assertNotIn("sprinkling", bridge.call("liturgy", "readerUrl", "day", "roman-1962", "2027-03-14", reading))
+
     def test_first_and_last_weekday_prayer_owners_keep_their_own_official_sources(self) -> None:
         for owner, fragment in (("ot-1", "#Y01"), ("ot-34", "#Y34")):
             day = bridge.call("liturgy", "day", "postconciliar", "2027-01-12",
@@ -274,6 +308,31 @@ class LiturgyParityTests(unittest.TestCase):
             _, held = reading("2026-12-25", mass="nativitate-domini-octave", form=form)
             self.assertEqual("conclusio/initium-sancti-evangelii" in held, form != "day")
 
+    def test_1962_has_another_last_gospel_on_palm_sunday_only(self) -> None:
+        def last(calendar, day, **choices):
+            row = bridge.call("liturgy", "day", calendar, day, {
+                "ordinary": True, "orations": "en", "bible": "douay-rheims", **choices})["rows"][0]
+            ids = [event["id"] for event in row["events"]]
+            at = [index for index, one in enumerate(ids) if one.startswith("last-gospel/")]
+            if not at:
+                return None
+            self.assertEqual(ids[at[0] - 1], "ordinary-element/conclusio/benedicat-vos-omnipotens-deus")
+            self.assertNotIn("ordinary-element/conclusio/initium-sancti-evangelii", ids)
+            return words(row["events"][at[0]]["blocks"])
+
+        palms = last("roman-1962", "2027-03-21")
+        for part in ("Last Gospel", "Gospel of the Blessing of Palms", "Matthew 21:1-9",
+                     "Masses without the blessing of palms", "Hosanna to the son of David"):
+            self.assertIn(part, palms)
+        # A commemorated feria, the third Mass of Christmas and Trinity Sunday bring none.
+        self.assertIsNone(last("roman-1962", "2027-03-19", mass="s-ioseph-sponsi-beatae-mariae-virginis"))
+        self.assertIsNone(last("roman-1962", "2026-12-25", mass="nativitate-domini-octave", form="day"))
+        self.assertIsNone(last("roman-1962", "2026-05-31"))
+        # The older book reads the Gospel of the Sunday that is commemorated.
+        older = last("roman-pre-1955", "2026-10-18")
+        for part in ("Last Gospel", "Twenty-first Sunday after Pentecost", "Matthew 18:23-35", "an account of his servants"):
+            self.assertIn(part, older)
+
     def test_memorial_prayer_sources_respect_the_dated_season_and_feria(self) -> None:
         for date, mass, group in (("2027-07-16", "our-lady-mount-carmel", "mary-ordinary"),
                                   ("2027-02-11", "our-lady-lourdes", "mary-lent-local")):
@@ -385,7 +444,7 @@ class LiturgyParityTests(unittest.TestCase):
     def test_study_uses_the_production_source_and_seating_apparatus(self) -> None:
         blocks = bridge.call("liturgy", "studyPropers", "roman-1962", "pentecost", {})
         said = words(blocks)
-        for label in ("Study this selection", "Propers is date-independent", "Functional slot", "Source record"):
+        for label in ("Study this selection", "opened by its name, not by a date", "Functional slot", "Source record"):
             self.assertIn(label, said)
         self.assertIn("proper-structure", said)
         branches = bridge.call("liturgy", "studyDay", "roman-1962", "2026-05-24", {})
@@ -859,6 +918,26 @@ class SurfaceParityTests(unittest.IsolatedAsyncioTestCase):
                         await _settle(app, pilot)
                         self.assertIs(app.focused, pane)
 
+    async def test_day_settings_offer_the_parts_only_some_masses_have(self) -> None:
+        from lectern.app import TriptychApp
+        from lectern.snapshot import _settle
+        from lectern.surfaces.day import Day
+
+        for calendar, offered in (("roman-1962", ["sprinkling", "low_mass_prayers"]), ("postconciliar", [])):
+            with self.subTest(calendar=calendar):
+                app = TriptychApp(start="day", intent={"calendar": calendar, "ordinary": True, "date": "2027-01-17"})
+                async with app.run_test(size=(140, 40)) as pilot:
+                    await _settle(app, pilot)
+                    reader = app.query_one(Day)
+                    self.assertEqual([row[0] for row in reader.occasion_settings()], offered)
+                    if not offered:
+                        continue
+                    reader.action_sprinkling()
+                    await _settle(app, pilot)
+                    ids = [event["id"] for event in reader.views[calendar]["rows"][0]["events"]]
+                    self.assertIn("ordinary-element/aspersio/asperges-me", ids)
+                    self.assertNotIn("ordinary-element/preces-post-missam/ave-maria", ids)
+
     def test_declared_versicle_response_and_priest_cues_share_spacing_and_ink(self) -> None:
         from lectern.missal import blocks
         from lectern.widgets import Ink
@@ -866,7 +945,7 @@ class SurfaceParityTests(unittest.IsolatedAsyncioTestCase):
         runs = [("℣.", ["vr-glyph"]), ("℟", ["cue-mark"]), ("P", ["cue-mark"]),
                 ("Priest", ["speaker-tag", "is-priest"])]
         fallback = blocks(Ink(), [{"runs": [
-            {"text": "Composed text — not scripture · Latin", "classes": ["composed-label"]},
+            {"text": "Prayer · Latin", "classes": ["composed-label"]},
             {"text": "Orémus."}]}], missal_mode=True)
         self.assertEqual(fallback.content().plain, "Latin\nOrémus.\n")
         for source, classes in runs:

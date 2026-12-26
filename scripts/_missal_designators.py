@@ -13,8 +13,14 @@ registry's `leads` table, never given a designator, so that they stay visible.
 A designator names what the book IS. Limits, cut-off dates, witnesses and
 inherited material belong in `qualification`, never in the designator, and the
 lexical check below refuses the relative words that once stood in for a name.
-The short form a control may show is derived here, never stored: it is the
-designator's final comma-separated segment.
+The short form a control may show is derived here, never stored. For the Roman
+Missal itself it is the designator's final comma-separated segment; any other
+book keeps its own name in front, because "1604 edition" alone would not say
+whose missal of 1604 is meant. No two rows may share a short form.
+
+Each row also declares what the reader offers of the book (`capability`), or
+why it offers nothing (`not_offered`). An ordinary-only book has an Order of
+Mass, or a stated part of one, and no calendar.
 
 Reader calendars keep their opaque directory keys (`roman-pre-1955` among
 them). A registry row's `calendar` joins the key to the book; every consumer
@@ -42,7 +48,18 @@ KINDS = frozenset(
     }
 )
 REQUIRED = frozenset({"key", "designator", "kind", "rite", "language", "year", "sources"})
-OPTIONAL = frozenset({"act", "recension", "calendar", "qualification", "witnesses"})
+OPTIONAL = frozenset({
+    "act", "recension", "calendar", "qualification", "public_note", "witnesses", "capability", "not_offered",
+})
+# What a reader may do with an offered book. A row declares one of these or,
+# in `not_offered`, why there is nothing to read; never both, never neither.
+CALENDAR_CAPABILITIES = frozenset({"dated", "formulary"})
+ORDINARY_ONLY = "ordinary-only"
+CAPABILITIES = CALENDAR_CAPABILITIES | {ORDINARY_ONLY}
+NOT_OFFERED = frozenset({"rights-restricted", "rights-unresolved", "no-copy", "not-prepared"})
+ORDINARY_SUFFIX = "-ordo-missae-v1.toml"
+RITE_FIELDS = frozenset({"key", "name"})
+NOT_LISTED_FIELDS = frozenset({"subject", "reason", "source"})
 # A book whose authority rests on its own printed statement or on a decree
 # recorded elsewhere, and not on a row of the act histories, says so.
 NO_ACT = "No separate act row is recorded."
@@ -76,9 +93,20 @@ ACT_SOURCES = (
 CATALOG = Path("src/sources/calendars/recensions.json")
 
 
-def short_form(designator: str) -> str:
-    """The name a one-line control shows: the designator's final segment."""
+# The one book whose edition state names it without the book's own title.
+UNQUALIFIED_BOOK = "Roman Missal"
+
+
+def final_segment(designator: str) -> str:
+    """The edition state a designator ends with."""
     return designator.rsplit(", ", 1)[-1]
+
+
+def short_form(designator: str) -> str:
+    """The name a one-line control shows, unambiguous across every rite."""
+    book = designator.split(", ", 1)[0]
+    final = final_segment(designator)
+    return final if final == designator or book == UNQUALIFIED_BOOK else f"{book}, {final}"
 
 
 @lru_cache(maxsize=None)
@@ -108,16 +136,102 @@ def calendar_identity(repository: Path, calendar: str) -> dict | None:
 
     None where the repository holds no registry (a synthetic fixture) or no
     row names this calendar; the calendar check refuses the latter in the
-    production tree.
+    production tree. An ordinary-only book has no calendar: its reader key is
+    the registry key.
     """
     for row in rows(repository):
-        if row.get("calendar") == calendar and isinstance(row.get("designator"), str):
+        if reader_key(row) == calendar and isinstance(row.get("designator"), str):
             return {
                 "edition": row["designator"],
                 "edition_short": short_form(row["designator"]),
-                "edition_qualification": str(row.get("qualification") or ""),
+                # The page prints the plain note; `qualification` stays in the registry.
+                "edition_qualification": str(row.get("public_note") or ""),
+                "rite": str(row.get("rite") or ""),
+                "capability": str(row.get("capability") or ""),
             }
     return None
+
+
+def reader_key(row: dict) -> str | None:
+    """The opaque key a reader opens this book by, or None where it is not offered."""
+    if row.get("capability") == ORDINARY_ONLY:
+        return row.get("key")
+    return row.get("calendar")
+
+
+def _audited_rights(repository: Path) -> dict[str, str]:
+    """The acquisition audit's publication answer for each book row."""
+    try:
+        with (repository / ACT_SOURCES[0]).open("rb") as handle:
+            books = tomllib.load(handle).get("books") or []
+    except (OSError, tomllib.TOMLDecodeError):
+        return {}
+    return {row["id"]: str(row.get("may_publish_text") or "") for row in books
+            if isinstance(row, dict) and isinstance(row.get("id"), str)}
+
+
+def _offer_problems(repository: Path, row: dict, audited: dict[str, str], where: str) -> list[str]:
+    """Each book says what can be read of it, or why nothing can."""
+    capability, reason = row.get("capability"), row.get("not_offered")
+    if (capability is None) == (reason is None):
+        return [f"{where} must declare exactly one of capability or not_offered"]
+    if capability is not None and capability not in CAPABILITIES:
+        return [f"{where}.capability has unknown value {capability!r}"]
+    if reason is not None and reason not in NOT_OFFERED:
+        return [f"{where}.not_offered has unknown value {reason!r}"]
+    out = []
+    if (row.get("calendar") is not None) != (capability in CALENDAR_CAPABILITIES):
+        out.append(f"{where}: a calendar and a dated or formulary capability go together")
+    if capability == ORDINARY_ONLY and not (
+        repository / REGISTRY.parent / f"{row.get('key')}{ORDINARY_SUFFIX}"
+    ).is_file():
+        out.append(f"{where}: an ordinary-only book needs {row.get('key')}{ORDINARY_SUFFIX}")
+    if reason == "no-copy" and row.get("witnesses"):
+        out.append(f"{where}.not_offered is 'no-copy', but witnesses are held")
+    if reason == "not-prepared" and not row.get("witnesses"):
+        out.append(f"{where}.not_offered is 'not-prepared', but no witness is held")
+    prefix = f"{ACT_SOURCES[0].as_posix()}#id="
+    for reference in row.get("sources") or []:
+        if reason is None or not str(reference).startswith(prefix):
+            continue
+        answer = audited.get(str(reference).removeprefix(prefix))
+        if answer == "no" and reason != "rights-restricted":
+            out.append(f"{where}.not_offered is {reason!r}, but the acquisition audit withholds the text")
+        if answer == "yes" and reason in ("rights-restricted", "rights-unresolved"):
+            out.append(f"{where}.not_offered is {reason!r}, but the acquisition audit clears the text")
+    return out
+
+
+def _table_problems(document: dict, repository: Path, path: Path) -> list[str]:
+    """The rite names and the stated omissions beside the missals."""
+    out = []
+    named: dict[str, str] = {}
+    for index, row in enumerate(document.get("rites") or []):
+        where = f"{path}: rites[{index}]"
+        if not isinstance(row, dict) or set(row) != RITE_FIELDS or any(
+            not isinstance(value, str) or not value.strip() for value in row.values()
+        ):
+            out.append(f"{where} must hold exactly a key and a name")
+        elif row["key"] in named or row["name"] in named.values():
+            out.append(f"{where} repeats a rite")
+        else:
+            named[row["key"]] = row["name"]
+    used = {row.get("rite") for row in document.get("missals") or [] if isinstance(row, dict)}
+    for rite in sorted(str(one) for one in used - set(named)):
+        out.append(f"{path}: rite {rite!r} has no name in rites")
+    for rite in sorted(set(named) - used):
+        out.append(f"{path}: rites names {rite!r}, which no missal uses")
+    for index, row in enumerate(document.get("not_listed") or []):
+        where = f"{path}: not_listed[{index}]"
+        if not isinstance(row, dict) or set(row) != NOT_LISTED_FIELDS or any(
+            not isinstance(value, str) or not value.strip() for value in row.values()
+        ):
+            out.append(f"{where} must hold exactly {sorted(NOT_LISTED_FIELDS)}")
+            continue
+        problem = _reference(repository, row["source"], f"{where}.source")
+        if problem:
+            out.append(problem)
+    return out
 
 
 def _act_ids(repository: Path) -> set[str]:
@@ -211,9 +325,11 @@ def problems(repository: Path, *, required: bool = False) -> list[str]:
     if document is None:
         return [f"{path}: the missal designator registry is missing"] if required else []
     out: list[str] = []
-    top_fields = {"schema", "as_of", "missals", "leads"}
-    if not {"schema", "as_of", "missals"} <= set(document) <= top_fields:
-        out.append(f"{path}: top level must hold schema, as_of, missals and optional leads")
+    needed = {"schema", "as_of", "rites", "missals"}
+    if not needed <= set(document) <= needed | {"leads", "not_listed"}:
+        out.append(
+            f"{path}: top level must hold schema, as_of, rites, missals and optional leads and not_listed"
+        )
     if document.get("schema") != SCHEMA:
         out.append(f"{path}: schema must be {SCHEMA!r}, got {document.get('schema')!r}")
     as_of = document.get("as_of")
@@ -227,7 +343,9 @@ def problems(repository: Path, *, required: bool = False) -> list[str]:
     if not isinstance(missals, list) or not missals:
         return out + [f"{path}: missals must be a non-empty list"]
 
+    out.extend(_table_problems(document, repository, path))
     acts = _act_ids(repository)
+    audited = _audited_rights(repository)
     catalog = _catalog_rows(repository)
     keys: set[str] = set()
     names: dict[str, str] = {}
@@ -271,7 +389,7 @@ def problems(repository: Path, *, required: bool = False) -> list[str]:
                     f"{relative.group(0)!r} rather than naming it; put limits in "
                     "qualification"
                 )
-            final = short_form(designator)
+            final = final_segment(designator)
             if isinstance(year, int) and not final.startswith(f"{year} "):
                 out.append(
                     f"{where}.designator must end with the segment for its own "
@@ -280,10 +398,14 @@ def problems(repository: Path, *, required: bool = False) -> list[str]:
             if designator in names:
                 out.append(f"{where}.designator repeats {names[designator]!r}")
             names[designator] = str(key)
+            short = short_form(designator)
+            if short in shorts:
+                out.append(f"{where}: short form {short!r} repeats {shorts[short]!r}")
+            shorts[short] = str(key)
         kind = row.get("kind")
         if kind not in KINDS:
             out.append(f"{where}.kind has unknown value {kind!r}")
-        for field in ("rite", "qualification"):
+        for field in ("rite", "qualification", "public_note"):
             value = row.get(field)
             if field in row and (not isinstance(value, str) or not value.strip()):
                 out.append(f"{where}.{field} must be a non-empty string")
@@ -326,6 +448,7 @@ def problems(repository: Path, *, required: bool = False) -> list[str]:
                         f"{where}.calendar {row.get('calendar')!r} disagrees with catalog "
                         f"row {recension!r} calendar {target.get('calendar')!r}"
                     )
+        out.extend(_offer_problems(repository, row, audited, where))
         calendar = row.get("calendar")
         if calendar is not None:
             if not isinstance(calendar, str) or not KEY.fullmatch(calendar):
@@ -338,11 +461,8 @@ def problems(repository: Path, *, required: bool = False) -> list[str]:
                     out.append(f"{where}.calendar {calendar!r} has no propers.yaml")
             if not isinstance(row.get("qualification"), str):
                 out.append(f"{where}: a reader calendar's designator needs its qualification")
-            if isinstance(designator, str):
-                short = short_form(designator)
-                if short in shorts:
-                    out.append(f"{where}: short form {short!r} repeats {shorts[short]!r}")
-                shorts[short] = str(key)
+            if not isinstance(row.get("public_note"), str):
+                out.append(f"{where}: a reader calendar's designator needs its public_note")
 
     leads = document.get("leads", [])
     if not isinstance(leads, list):

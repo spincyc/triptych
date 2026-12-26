@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-24-1962-blessing-of-candles.latin-97dc02d5"
+edition_id = "edition.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-24-1962-blessing-of-candles"
+artifact_type = "editorial-projection"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "project-created"
+rights_jurisdiction = "United States"
+rights_basis = "The words of every body stand in the public-domain Mame Tours 1922 printing, apart from the conclusions, repeats and directions that its ledger row states; the 1962 edition gains no right in the older words (17 U.S.C. 103(b)). Triptych releases its editorial transcription under CC BY 4.0."
+retrieved = "2026-12-24"
+sha256 = "97dc02d5f805f1b26b43cf2c8dd2605792165b0505236cf91564194356a1299d"
+byte_size = 5185
+path = "src/sources/works/triptych/roman-1962-latin-proper-editorial-projection/editions/2026-12-24-1962-blessing-of-candles/artifacts/latin-97dc02d5/latin.txt"
+encoding = "utf-8"
+indexable = true
+projected_from = ["artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a", "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"]
+provenance = "Each text was read in full by one Claude agent on the page image of the 1962 facsimile, and before that on the page image of the 1922 printing. A second agent, who had not seen this transcription, typed the six prayers and the three processional chants from the same 1962 page images: words, capitals and pointing agree. The antiphon with its canticle and the dismissal had one reader."
+transformation = "join printed line wraps; remove stress accents; expand printed ae/oe ligatures to ae/oe; normalise consonantal i to the calendar's j orthography; apply the target printing's punctuation; omit marginal numbers and printed scripture citations. Bodies are divided by one empty line."

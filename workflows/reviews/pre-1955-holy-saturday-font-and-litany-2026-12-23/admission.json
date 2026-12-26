@@ -1,0 +1,94 @@
+{
+  "schema": "triptych-latin-admission-receipt/v1",
+  "recorded_on": "2026-12-23",
+  "calendar": "roman-pre-1955",
+  "provenance_ledger": "src/sources/inventories/roman-pre-1955-proper-latin-provenance-v1.toml",
+  "latin_reading": {
+    "collating_agent": "One agent read every text in full on the page images of both printings.",
+    "independent_agent": "A second agent read the prayer at the font on the page images of both printings, without sight of the first reading; the words agree. A second agent read the same prayer in English on the page images; the words agree."
+  },
+  "suppression_of_1962_english_removed": [],
+  "suppression_of_1962_english_added": 0,
+  "texts": [
+    {
+      "mass": "easter-vigil",
+      "proper": "Tract at the Procession to the Font",
+      "bonn": "printed p. 255, PDF p. 359",
+      "tours": "printed p. 254, PDF p. 368",
+      "text_sha256": "191ca335e21ea363caccb7751575fd1f8e6b586c0cd82d063a242a0bd8fa5098",
+      "corrected_misprint": "Bonn prints «iia» for «ita».",
+      "differences": []
+    },
+    {
+      "mass": "easter-vigil",
+      "proper": "Prayer at the Font",
+      "bonn": "printed p. 255, PDF p. 359",
+      "tours": "printed p. 254, PDF p. 368",
+      "text_sha256": "8171b1cdfe3ea1384c7339b16f222369e37f7e5d0414a227c393e78f45592aed",
+      "corrected_misprint": null,
+      "differences": []
+    },
+    {
+      "mass": "easter-vigil",
+      "proper": "Blessing of the Baptismal Water",
+      "bonn": "printed pp. 255-262, PDF pp. 359-366",
+      "tours": "printed pp. 254-264, PDF pp. 368-378",
+      "text_sha256": "eb1c5d80eabdf22e9b033d67c1201d5bb8b92f412ad3f02aa0c8d993868eb5de",
+      "corrected_misprint": "Bonn leaves out a line between its printed pp. 255 and 256, from «aequum et salutare» to «aeterne Deus. Qui». The words are taken from Tours, printed p. 255, PDF p. 369. Bonn also prints «linteo extersit»; Tours has «extergit».",
+      "differences": [
+        "Bonn «Christum,», Tours «Christum»",
+        "Bonn «potentia», Tours «potentia,»",
+        "Bonn «preces», Tours «preces,»",
+        "Bonn «aquas», Tours «aquas,»",
+        "Bonn «qui,», Tours «qui»",
+        "Bonn «ut,», Tours «ut»",
+        "Bonn «vitiis», Tours «vitiis,»",
+        "Bonn «ut,», Tours «ut»",
+        "Bonn «aquam,», Tours «aquam»",
+        "Bonn «fecundet: ut,», Tours «foecundet: ut»",
+        "Bonn «corpore», Tours «corpore,»",
+        "Bonn «sancta», Tours «sancta,»",
+        "Bonn «creatura», Tours «creatura,»",
+        "Bonn «principio», Tours «principio,»",
+        "Bonn «dividit», Tours «dividit,»",
+        "Bonn «Christum,», Tours «Christum»",
+        "Bonn «admirabili», Tours «admirabili,»",
+        "Bonn «tu,», Tours «tu»",
+        "Bonn «omnipotens,», Tours «omnipotens»",
+        "Bonn «fontis», Tours «fontis,»",
+        "Bonn «substantiam», Tours «substantiam,»",
+        "Bonn «fecundet», Tours «foecundet»",
+        "Bonn «Christum,», Tours «Christum»",
+        "Bonn «Sacerdos,», Tours «Sacerdos»",
+        "Bonn «intellegibili», Tours «intelligibili»",
+        "Bonn «Sanctificetur», Tours «Sanctificetur,»",
+        "Bonn «fecundetur», Tours «foecundetur»",
+        "Bonn «Aquae», Tours «aquae»"
+      ]
+    },
+    {
+      "mass": "easter-vigil",
+      "proper": "Litany of the Saints",
+      "bonn": "printed pp. 263-265, PDF pp. 367-369",
+      "tours": "printed pp. 264-267, PDF pp. 378-381",
+      "text_sha256": "767aa3878925ec7285cce1919ce851ab55a9f825851496fa10e82d70404763fe",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «caelis,», Tours «caelis»",
+        "Bonn «Fili,», Tours «Fili»",
+        "Bonn «mundi,», Tours «mundi»",
+        "Bonn «Sancte,», Tours «Sancte»",
+        "Bonn «Trinitas,», Tours «Trinitas»",
+        "Bonn «Genetrix,», Tours «Genitrix,»",
+        "Bonn «orate pro nobis.», Tours «orate.»",
+        "Bonn «ora.», Tours «ora pro nobis.»",
+        "Bonn «libera.», Tours «libera nos, Domine.»",
+        "Bonn «libera.», Tours «libera nos, Domine.»",
+        "Bonn «libera.», Tours «libera nos, Domine.»",
+        "Bonn «libera nos, Domine.», Tours «libera.»",
+        "Bonn «apostolicum», Tours «apostolicum,»",
+        "Bonn «rogamus, audi nos.», Tours «rogamus.»"
+      ]
+    }
+  ]
+}

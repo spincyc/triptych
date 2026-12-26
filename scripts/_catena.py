@@ -40,6 +40,9 @@ records the reason in `no_harvest_alias`.
 from __future__ import annotations
 
 import argparse
+import atexit
+from collections import Counter
+from collections.abc import MutableMapping
 from concurrent.futures import ThreadPoolExecutor
 from contextvars import ContextVar
 import bisect
@@ -56,6 +59,7 @@ import subprocess
 import sys
 import tempfile
 import tomllib
+import zlib
 from pathlib import Path
 from types import SimpleNamespace
 from typing import Any, Iterable, NamedTuple
@@ -64,11 +68,16 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from _browser_data import ProductError, assert_working_output, committed_data_root, working_data_root  # noqa: E402
 import _canon  # noqa: E402
+import _catena_alignment  # noqa: E402
+import _catena_notes  # noqa: E402
+import _catena_products  # noqa: E402
 import _catena_scope  # noqa: E402
+import _catena_search  # noqa: E402
 import _catena_snippets  # noqa: E402
 import _gzip_packs  # noqa: E402
 import _loci  # noqa: E402
 import _paragraphs  # noqa: E402
+import _parsed_cache  # noqa: E402
 import _projection  # noqa: E402
 import _psalms  # noqa: E402
 
@@ -358,9 +367,9 @@ def _load_yaml(path: Path) -> Any:
     yaml_mod = _yaml()
     loader = getattr(yaml_mod, "CSafeLoader", yaml_mod.SafeLoader)
     cache = _COMMAND_YAML.get()
-    if cache is None:
-        with path.open(encoding="utf-8") as handle:
-            return yaml_mod.load(handle, Loader=loader)
+    # A large file is kept parsed on disk, under its exact bytes, for every process.
+    if cache is None or path.stat().st_size >= _parsed_cache.SMALLEST:
+        return _parsed_cache.load_yaml(path, ROOT, yaml_mod)
     # Read actual bytes on every access: unchanged mtimes, equal sizes and a
     # reused path are never evidence that a source is unchanged.
     body = path.read_bytes()
@@ -642,24 +651,59 @@ def _date_errors(
     return errors
 
 
-def _date_fields(fragment: dict[str, Any], work: dict[str, Any] | None) -> dict[str, Any]:
-    """Project the declared date class; malformed or missing dates cannot emit."""
+def _date_text(
+    fragment: dict[str, Any], work: dict[str, Any] | None, reviewed: dict[str, Any] | None = None,
+) -> dict[str, str]:
+    """The record's own words for the date, `ca. 366–384`, for a reader to see.
+
+    `date` is only their first number, taken to sort by. A fragment that departs
+    from its work's year states a year and has no other wording. Where the record
+    has no words, those of a `reviewed` date of composition are given.
+    """
+    recorded = str((work or {}).get("composed") or "").strip()
+    if recorded.casefold() == "unknown":
+        recorded = ""
+    if fragment.get("text_date") is not None and (composed_year(work) is not None or not recorded):
+        return {}
+    shown = recorded or str((reviewed or {}).get("display") or "")
+    return {"date_text": shown} if shown else {}
+
+
+def _date_fields(
+    fragment: dict[str, Any], work: dict[str, Any] | None, reviewed: dict[str, Any] | None = None,
+) -> dict[str, Any]:
+    """Project the declared date class; malformed or missing dates cannot emit.
+
+    `reviewed` is the work's row in `catena-work-dates-v1.toml` where that row says
+    when it was written. It answers a fragment whose date is unestablished, and
+    never one whose work record or whose own text is dated.
+    """
     errors = _date_errors(
         str(fragment.get("passage_id") or "fragment"), fragment,
         str(fragment.get("work_id") or "work"), work,
     )
     if errors:
         raise CatenaError("; ".join(errors))
+    if "composition_date_unestablished" in fragment and "sort_year" in (reviewed or {}):
+        grounds = (reviewed["basis"], reviewed.get("source") or "")
+        return {
+            "date": reviewed["sort_year"],
+            **_date_text(fragment, work, reviewed),
+            # A source that is a record of this library is named in the basis.
+            "date_basis": " ".join(one for one in grounds if one and not one.startswith("work.")),
+        }
     if "composition_date_unestablished" in fragment:
         reason = fragment["composition_date_unestablished"].strip()
         return {
             "date": None,
+            **_date_text(fragment, work, reviewed),
             "date_basis": reason,
             "composition_date_status": "unestablished",
             "composition_date_basis": reason,
         }
     return {
         "date": fragment_year(fragment, work),
+        **_date_text(fragment, work),
         "date_basis": str(fragment.get("text_date_basis") or (work or {}).get("composed_basis") or ""),
     }
 
@@ -832,17 +876,21 @@ def _sources_cache(root: Path) -> "Sources":
 _DIRECT_PART_RE = re.compile(r"[a-z0-9][a-z0-9-]*\Z")
 
 
+_RECORDS = _parsed_cache.Records(ROOT)
+atexit.register(_RECORDS.close)
+_WARMER = _parsed_cache.Warmer()
+
+
 def _parse_toml_file(path_str: str) -> dict[str, Any] | None:
-    try:
-        with open(path_str, "rb") as handle:
-            data = tomllib.loads(handle.read().decode("utf-8"))
-        return data if isinstance(data, dict) else None
-    except (OSError, UnicodeDecodeError, tomllib.TOMLDecodeError):
-        return None
+    return _RECORDS.load(path_str)[0]
 
 
 class _LazyCatenaRecords(dict):
-    """On-demand segment/passage mapping: direct lookup first, full walk only on miss."""
+    """On-demand segment/passage mapping: direct lookup first, full walk only on miss.
+
+    The records together are some 600 MB of text, so only the most recent are held
+    (`_parsed_cache.Remembered`). A record must not be changed by its reader.
+    """
 
     def __init__(self, works_root: Path, kind: str, edition_dirs: dict[str, str]):
         super().__init__()
@@ -851,8 +899,9 @@ class _LazyCatenaRecords(dict):
         self._sub_name = kind + "s"
         self._edition_dirs = edition_dirs
         self._complete = False
+        self._held = _parsed_cache.Remembered(_RECORDS)
 
-    def _direct_load(self, key: str) -> dict[str, Any] | None:
+    def _direct_load(self, key: str) -> tuple[dict[str, Any], tuple[str, bytes | None]] | None:
         parts = key.split(".")
         if len(parts) < 5 or parts[0] != self._kind or not all(_DIRECT_PART_RE.fullmatch(p) for p in parts):
             return None
@@ -884,9 +933,10 @@ class _LazyCatenaRecords(dict):
             for fname in file_names:
                 path_str = os.path.join(sub_dir, fname)
                 if os.path.isfile(path_str):
-                    data = _parse_toml_file(path_str)
+                    data, held = _RECORDS.load(path_str)
                     if data is not None and data.get("id") == key:
-                        return data
+                        _WARMER.asked(sub_dir)
+                        return data, (path_str, held)
         return None
 
     def _materialize(self) -> None:
@@ -912,31 +962,26 @@ class _LazyCatenaRecords(dict):
             for path in sorted(self._works_root.glob(f"*/*/editions/*/{sub_name}/*.toml")):
                 paths.append(str(path))
         paths.sort()
-        for path_str in paths:
-            data = _parse_toml_file(path_str)
+        for path_str, body in _parsed_cache.read_ahead(paths):
+            data, held = _RECORDS.load(path_str, body)
             if data is not None:
                 ident = data.get("id")
-                if isinstance(ident, str) and not super().__contains__(ident):
-                    super().__setitem__(ident, data)
+                if isinstance(ident, str) and ident not in self._held:
+                    self._held.put(ident, data, path_str, held)
 
     def _resolve(self, key: str) -> dict[str, Any] | None:
-        if super().__contains__(key):
-            return super().__getitem__(key)
-        if self._complete:
-            return None
-        direct = self._direct_load(key)
-        if direct is not None:
-            super().__setitem__(key, direct)
-            return direct
-        self._materialize()
-        return super().get(key)
+        if key not in self._held and not self._complete:
+            direct = self._direct_load(key)
+            if direct is not None:
+                self._held.put(key, direct[0], *direct[1])
+                return direct[0]
+            self._materialize()
+        return self._held.get(key)
 
     def __contains__(self, key: object) -> bool:
         if not isinstance(key, str):
             return False
-        if super().__contains__(key):
-            return True
-        return self._resolve(key) is not None
+        return key in self._held or self._resolve(key) is not None
 
     def __getitem__(self, key: str) -> dict[str, Any]:
         value = self._resolve(key)
@@ -952,23 +997,23 @@ class _LazyCatenaRecords(dict):
 
     def __len__(self) -> int:
         self._materialize()
-        return super().__len__()
+        return len(self._held)
 
     def __iter__(self):
         self._materialize()
-        return super().__iter__()
+        return iter(self._held)
 
     def keys(self):
         self._materialize()
-        return super().keys()
+        return self._held.keys()
 
     def values(self):
         self._materialize()
-        return super().values()
+        return self._held.values()
 
     def items(self):
         self._materialize()
-        return super().items()
+        return self._held.items()
 
 
 def load_sources(root: Path = ROOT) -> Sources:
@@ -1037,8 +1082,9 @@ def load_sources(root: Path = ROOT) -> Sources:
     discovered.sort(key=lambda item: item[1])
 
     tables = {"w": works, "e": editions, "a": artifacts}
-    for kind, path_str, parent_dir in discovered:
-        data = _parse_toml_file(path_str)
+    bodies = _parsed_cache.read_ahead(path_str for _, path_str, _ in discovered)
+    for (kind, path_str, parent_dir), (_, body) in zip(discovered, bodies):
+        data = _RECORDS.load(path_str, body)[0]
         if data is None:
             continue
         identifier = data.get("id")
@@ -1546,8 +1592,13 @@ def _extent_fields(extents):
             **({"additional_extents": [item._asdict() for item in extra]} if extra else {})}
 
 
-def _english_version_problems(sources, fragments, *, passage_ids=None):
-    """Cross-references identify separately admitted editions of one textual unit."""
+def _english_version_problems(sources, fragments, *, passage_ids=None, is_english=None):
+    """Cross-references identify separately admitted editions of one textual unit.
+
+    `is_english(passage id, expected)` says whether a passage is in English, None
+    where its language is not recorded. It is asked of the passage records unless
+    the caller has a way that does not read them all.
+    """
     by_id = {row["passage_id"]: row for row in fragments
              if isinstance(row, dict) and isinstance(row.get("passage_id"), str)}
 
@@ -1556,6 +1607,11 @@ def _english_version_problems(sources, fragments, *, passage_ids=None):
         edition = sources.editions.get(passage_edition_id(sources, passage)) or {}
         return fold_language(edition.get("language"))
 
+    if is_english is None:
+        def is_english(identifier, _expected):
+            known = language(identifier)
+            return None if known is None else known == "en"
+
     for identifier, row in by_id.items():
         if "english_versions" not in row or (passage_ids is not None and identifier not in passage_ids):
             continue
@@ -1563,7 +1619,7 @@ def _english_version_problems(sources, fragments, *, passage_ids=None):
         if not isinstance(versions, list) or not versions:
             yield identifier, (f"{identifier}: english_versions needs a nonempty list")
             continue
-        if language(identifier) in (None, "en"):
+        if is_english(identifier, False) is not False:
             yield identifier, (f"{identifier}: only a known non-English passage can link an English version")
         extents = fragment_extents(row)
         seen = set()
@@ -1585,7 +1641,7 @@ def _english_version_problems(sources, fragments, *, passage_ids=None):
                 advertised = tuple(extent for extent in extents if extent.token == link["book"])
             target_id = link["passage_id"]
             target = by_id.get(target_id)
-            if target_id in seen or not target or target.get("work_id") != row.get("work_id") or language(target_id) != "en":
+            if target_id in seen or not target or target.get("work_id") != row.get("work_id") or is_english(target_id, True) is not True:
                 yield identifier, (f"{identifier}: {target_id} must be a distinct admitted English version of the same work")
                 continue
             seen.add(target_id)
@@ -1604,12 +1660,13 @@ def _english_version_problems(sources, fragments, *, passage_ids=None):
                 yield identifier, (f"{identifier}: a whole English version must cover the full source locus")
 
 
-def _english_version_errors(sources, fragments, *, passage_ids=None) -> list[str]:
-    return [message for _, message in _english_version_problems(sources, fragments, passage_ids=passage_ids)]
+def _english_version_errors(sources, fragments, *, passage_ids=None, is_english=None) -> list[str]:
+    return [message for _, message in _english_version_problems(
+        sources, fragments, passage_ids=passage_ids, is_english=is_english)]
 
 
-def _publication_link_errors(root, sources, fragments, *, passage_ids=None):
-    errors = _english_version_errors(sources, fragments, passage_ids=passage_ids)
+def _publication_link_errors(root, sources, fragments, *, passage_ids=None, is_english=None):
+    errors = _english_version_errors(sources, fragments, passage_ids=passage_ids, is_english=is_english)
     separated = [row for row in fragments if "additional_extents" in row
                  and (passage_ids is None or row["passage_id"] in passage_ids)]
     if separated:
@@ -1653,6 +1710,7 @@ def validate(root: Path = ROOT, *, passage_ids: Iterable[str] | None = None,
         for group in aliases.get("groups") or []
     }
     ceilings = _chapter_ceiling(root)
+    covers: dict[int, str] = {}  # one answer per alias group, not one per fragment
 
     fragments = data.get("fragments")
     if not isinstance(fragments, list) or not fragments:
@@ -1758,7 +1816,9 @@ def validate(root: Path = ROOT, *, passage_ids: Iterable[str] | None = None,
                         f"{label}: {work_id} is by {author!r} and the alias group is "
                         f"by {key[0]!r}; the two identity spaces disagree"
                     )
-                reason = title_covers_group(group, forms)
+                reason = covers.get(id(group))
+                if reason is None:
+                    reason = covers[id(group)] = title_covers_group(group, forms)
                 if reason:
                     errors.append(
                         f"{label} cannot render: {key[0]} / {key[1]} fails the title "
@@ -1787,6 +1847,11 @@ def validate(root: Path = ROOT, *, passage_ids: Iterable[str] | None = None,
     errors.extend(_parallel_errors(sources, data, where))
     errors.extend(_english_version_errors(sources, fragments))
     errors.extend(_catena_snippets.reviewed(root, sources, data)[1])
+    if not scope.errors:
+        try:
+            reader_notes(root, scope, sources, data)
+        except CatenaError as error:
+            errors.extend(str(error).split("; "))
     errors.extend(_solved_case_errors(data, where, seen))
     errors.extend(
         _absence_errors(
@@ -2164,21 +2229,27 @@ def _passage_errors(
             f"carries no licence (Rule 9)"
         )
         return errors
+    errors.extend(_licence_errors(root, label, artifact, passage))
+    basis = artifact.get("rights_basis")
+    if (artifact.get("rights_status") == "licensed" and not isinstance(basis, str)) or not str(basis or "").strip():
+        errors.append(f"{label}: {artifact_id} records no rights_basis")
+    return errors
+
+
+def _licence_errors(root: Path, label: str, artifact: dict[str, Any], passage: dict[str, Any]) -> list[str]:
+    """Why this text may not be published (Rule 9). The check and the build both ask here."""
+    import _reviewed_permissions
+    errors = list(_reviewed_permissions.problems(root, artifact, passage))
     rights = str(artifact.get("rights_status") or "")
     identifier = str(artifact.get("license") or "")
-    import _reviewed_permissions
-    errors.extend(_reviewed_permissions.problems(root, artifact, passage))
     if rights not in PUBLISHABLE_RIGHTS and not _reviewed_permissions.allowed(root, artifact, passage) and not (
         rights == "licensed" and identifier in REDISTRIBUTABLE_LICENSES
     ):
         errors.append(
-            f"{label}: {artifact_id} is {rights or 'unstated'}"
+            f"{label}: {artifact.get('id') or 'its artifact'} is {rights or 'unstated'}"
             + (f" under {identifier}" if identifier else "")
             + ", which may not be published (Rule 9)"
         )
-    basis = artifact.get("rights_basis")
-    if (rights == "licensed" and not isinstance(basis, str)) or not str(basis or "").strip():
-        errors.append(f"{label}: {artifact_id} records no rights_basis")
     return errors
 
 
@@ -2334,6 +2405,34 @@ _CATENA_AUREA_SPEAKER_RE = re.compile(
     rf"^(?P<label>(?:{'|'.join(re.escape(head) for head in _CATENA_AUREA_SPEAKER_HEADS)})(?![A-Za-z])"
     rf"(?:(?:\s*[,;.]\s*|\s+)(?:[^:\[\n]|(?<=\d):(?=\d)){{1,80}})?\s*,?)"
     rf"(?:(?P<ednote>\s*\[(?:ed\.?\s*note|marg(?:in|\.)?\s*note)[^\]]*\])\s*:|\s*:)(?=\s|\.|$)"
+)
+
+# The 1843-1874 Oxford volumes on Luke and John set one name before each comment,
+# in full or shortened as in this list, and never a colon: "Chrys. For", "Ambrose;
+# He". The names are all those the two volumes print; nearly every one stands at
+# the head of its own printed paragraph. One opens a comment only where a sentence
+# has just ended and another begins, which is what keeps "against the followers of
+# Origen, who say" and "Thomas called Didymus" in their sentences.
+_CATENA_AUREA_OXFORD_EDITIONS = frozenset({
+    "edition.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia",
+    "edition.thomas-aquinas.catena-aurea-in-ioannem.1874-english-oxford-checked-ia",
+})
+_CATENA_AUREA_OXFORD_NAMES = (
+    "Ex Gestis Concilii Ephesini", "Ex Gestis Conc. Eph.",
+    "Titus Bostrensis", "Isidore Peleus", "Dionysius Ar.", "Clem. Alex.", "Dion. Alex.",
+    "Greek Expositor", "Greek Ex.", "Cyril of Jerus.", "Greg. Nyss.", "Greg. Naz.",
+    "Titus Bost.", "Titus Bos.", "Titus Bos", "Tit. Bost.", "Tit. Bos.",
+    "Pseudo-Chrys.", "Pseudo-Aug.", "Pseudo-Basil",
+    "Theophylact", "Theophyl.", "Theophyl", "Chrysostom", "Athanasius", "Augustine", "Damascene",
+    "Eusebius", "Epiphan.", "Athanas.", "Didymus", "Maximus", "Ambrose", "Cyprian", "Isidore",
+    "Dionys.", "Damasc.", "Hilary", "Alcuin", "Jerome", "Origen", "Damas.", "Euseb.", "Epiph.",
+    "Athan.", "Maxim.", "Chrys.", "Cyril", "Haymo", "Titus", "Basil", "Gloss", "Greg.", "Isid.",
+    "Orig.", "Bede", "Aug.", "Max.", "Id.",
+)
+_CATENA_AUREA_OXFORD_SPEAKER_RE = re.compile(
+    r"(?:^|(?<=[.!?:;] )|(?<=[.!?:;][’”)\]] )|(?<=[.!?:;][’”)\]]{2} ))(?<!St\. )"
+    rf"(?P<label>(?:{'|'.join(map(re.escape, _CATENA_AUREA_OXFORD_NAMES))})(?:(?<=\.)|[.;:,]))"
+    r"(?= (?:[A-Z“‘(\[]|i\. e\.|viz\.))"
 )
 
 _CATENA_AUREA_TRANSITION_RE = re.compile(
@@ -2587,6 +2686,16 @@ def text_structure_for_passage(
         )
         raw_spans = [(trimmed[0], trimmed[1], line_num)]
 
+    in_oxford = isinstance(passage, dict) and passage.get("edition_id") in _CATENA_AUREA_OXFORD_EDITIONS
+    if in_oxford:
+        # Ten comments of some 6,400 begin inside the paragraph of the one before.
+        starts = {match.start() for match in _CATENA_AUREA_OXFORD_SPEAKER_RE.finditer(text)}
+        cuts = sorted(starts | {bound for start, end, _ in raw_spans for bound in (start, end)})
+        raw_spans = [
+            (*trimmed, None) for start, end in zip(cuts, cuts[1:])
+            if (trimmed := _trimmed_span(text, start, end)) is not None
+        ]
+
     to_u16, utf16_len = _utf16_converter(text)
     paragraphs: list[dict[str, Any]] = []
     for start, end, line_num in raw_spans:
@@ -2595,8 +2704,13 @@ def text_structure_for_passage(
         speaker: list[int] | None = None
         transition: list[int] | None = None
         if is_catena_aurea:
-            m_sp = _CATENA_AUREA_SPEAKER_RE.match(chunk)
-            if is_ccel and line_num in scripture_lines:
+            m_sp = (_CATENA_AUREA_OXFORD_SPEAKER_RE if in_oxford else _CATENA_AUREA_SPEAKER_RE).match(chunk)
+            if in_oxford:
+                # A section is its verses and then the comments on them.
+                verses = starts and not any("speaker" in one for one in paragraphs)
+                kind = ("commentary" if m_sp else
+                        "lemma" if verses or _CATENA_AUREA_LEMMA_LEADER_RE.match(chunk) else "plain")
+            elif is_ccel and line_num in scripture_lines:
                 if (
                     not m_sp
                     and chunk != "Amen."
@@ -2613,7 +2727,8 @@ def text_structure_for_passage(
                 kind = "commentary" if m_sp else "plain"
             if kind == "commentary":
                 if m_sp:
-                    sp_end = len(m_sp.group("label").rstrip()) if m_sp.group("ednote") else m_sp.end()
+                    ednote = not in_oxford and m_sp.group("ednote")
+                    sp_end = len(m_sp.group("label").rstrip()) if ednote else m_sp.end()
                     speaker = [to_u16(start), to_u16(start + sp_end)]
                     rest_off = m_sp.end()
                     while rest_off < len(chunk) and chunk[rest_off].isspace():
@@ -2663,6 +2778,29 @@ def _english_versions_for_book(fragment: dict, token: str) -> list[dict]:
     ]
 
 
+def _noted(ask, *given):
+    """What `_catena_notes` answers, with its refusal as this module's own."""
+    try:
+        return ask(*given)
+    except _catena_notes.NotesError as error:
+        raise CatenaError(str(error)) from error
+
+
+def reader_notes(
+    root: Path, scope: "_catena_scope.Scope", sources: Sources, edges: dict[str, Any],
+) -> _catena_notes.ReaderNotes:
+    """The three inventories, for a build: a row on nothing held is a typing error, and stops it."""
+    if scope.errors:
+        raise CatenaError("the author-standing registry is invalid: " + "; ".join(scope.errors))
+    notes = _noted(_catena_notes.load, root)
+    published = {str(one.get("passage_id")) for one in edges.get("fragments") or () if isinstance(one, dict)}
+    errors = _catena_notes.problems(
+        notes, persons=scope.registry.by_id, works=sources.works, editions=sources.editions, passages=published)
+    if errors:
+        raise CatenaError("; ".join(errors))
+    return notes.without_pairs(published)
+
+
 def fragments_for_book(
     root: Path,
     token: str,
@@ -2674,6 +2812,7 @@ def fragments_for_book(
     include_text_structure: bool = True,
     snippets=None,
     validated_links: bool = False,
+    notes: _catena_notes.ReaderNotes | None = None,
 ) -> list[dict[str, Any]]:
     """Every held fragment on a book, at its own extent, in chronological order.
 
@@ -2684,11 +2823,17 @@ def fragments_for_book(
     table is written to disk for anything to disagree with.
 
     Rule 7's order is by the date of the text, then by author, work and extent,
-    so that a tie and a missing year both sort the same way on every build.
+    then by locator read as numbers, so that a tie and a missing year both sort
+    the same way on every build.
     """
     data = load_edges(root) if edges is None else edges
     sources = _sources_cache(root) if sources is None else sources
     scope = scope or _catena_scope.Scope(root, works=sources.works)
+    if scope.errors:
+        raise CatenaError("the author-standing registry is invalid: " + "; ".join(scope.errors))
+    if notes is None:
+        notes = _noted(_catena_notes.load, root).without_pairs(
+            {str(one.get("passage_id")) for one in data.get("fragments") or ()})
     if snippets is None:
         snippets, snippet_errors = _catena_snippets.reviewed(
             root, sources, data, passage_ids=passage_ids)
@@ -2711,22 +2856,32 @@ def fragments_for_book(
         versions = _english_versions_for_book(fragment, token)
         passage = sources.passages.get(str(fragment["passage_id"])) or {}
         work_id = str(fragment["work_id"])
-        if not scope.allowed_work(work_id):
-            continue
+        # Every edge is published or the build stops. A row passed over here once
+        # left a page that had lost an author and said nothing about it.
+        decision = scope.work_decision(work_id)
+        if not decision["eligible"]:
+            raise CatenaError(f"{fragment['passage_id']}: {work_id} may not be published here: {decision['reason']}")
         work = sources.works.get(work_id) or {}
         edition_id = passage_edition_id(sources, passage)
         edition = sources.editions.get(edition_id) or {}
         if not passage.get("text") or not edition:
             raise CatenaError(f"{fragment['passage_id']}: commentary requires a held passage text and edition")
-        artifact = controlling_artifact(sources, passage, root=root) or {}
-        import _reviewed_permissions
-        permission_problems = _reviewed_permissions.problems(root, artifact, passage)
-        if permission_problems:
-            raise CatenaError("; ".join(permission_problems))
-        passage_text = str(passage.get("text") or "")
+        artifact = controlling_artifact(sources, passage, root=root)
+        if artifact is None:
+            raise CatenaError(f"{fragment['passage_id']}: reaches no artifact, so it carries no licence (Rule 9)")
+        licence_problems = _licence_errors(root, str(fragment["passage_id"]), artifact, passage)
+        if licence_problems:
+            raise CatenaError("; ".join(licence_problems))
+        voice = voice_of(work, edition)
+        translators = _passage_translators(fragment, edition)
+        kind = _catena_products.translation_kind(edition, translators) if voice == TRANSLATION else None
+        published = _noted(notes.published, str(fragment["passage_id"]), passage)
+        if published is not passage and fragment["passage_id"] in snippets:
+            raise CatenaError(f"{fragment['passage_id']}: its reviewed snippets count from a heading left out here")
+        passage_text = str(published["text"])
         structure_sidecar = (
             text_structure_for_passage(
-                root, passage, passage_text, work_id=work_id, artifact=artifact
+                root, published, passage_text, work_id=work_id, artifact=artifact
             )
             if include_text_structure else None
         )
@@ -2740,17 +2895,25 @@ def fragments_for_book(
                 # read rather than to be keys.
                 "work_id": work_id,
                 # Derived, never stored beside the work reference.
-                "author": str(work.get("responsible") or ""),
+                "author": scope.shown_name(str(work.get("responsible") or "")),
+                "person": str(decision["person_id"] or ""),
                 "work": str(work.get("title") or ""),
-                **_date_fields(fragment, work),
+                **_date_fields(fragment, work, notes.composition(work_id)),
                 "language": str(edition.get("language") or ""),
                 # Whose words, on the axis the reader actually chooses along.
                 # Derived from the work and the edition together, because the
                 # edition alone cannot tell Ambrose's Latin from Eustathius's.
-                "voice": voice_of(work, edition),
+                "voice": voice,
+                # Whether a person or a machine made the version, where the record
+                # says. Absent on a translation, it is not established, and
+                # `check` names the edition.
+                **({"translation_kind": kind} if kind else {}),
                 "edition": str(edition.get("title") or ""),
                 "edition_published": str(edition.get("publication") or ""),
-                "translators": _passage_translators(fragment, edition),
+                # What a reader should know of the author's standing, of the state
+                # of this text and of its first printing, where `_catena_notes` has it.
+                **notes.fields(str(decision["person_id"] or ""), work_id, edition_id, str(fragment["passage_id"])),
+                "translators": translators,
                 "locator": str(passage.get("locus") or ""),
                 **({"english_versions": versions} if versions else {}),
                 "rights": str(artifact.get("rights_status") or ""),
@@ -2779,15 +2942,7 @@ def fragments_for_book(
                 **_extent_fields([local[0], *(e for e in extents if e != local[0])]),
             }
         )
-    rows.sort(key=lambda row: (
-        row["date"] is None,
-        () if row["date"] is None else (row["date"],),
-        row["author"],
-        row["work"],
-        row["extent"]["first_chapter"],
-        row["extent"]["first_verse"],
-        row["id"],
-    ))
+    rows.sort(key=_catena_products.reading_key)
     return rows
 
 
@@ -2841,17 +2996,22 @@ def leads_for_book(root: Path, token: str, name: str, *, scope=None, discovery=N
                 continue
             works.append(
                 {
-                    "author": str(work.get("author") or "Unknown"),
+                    "author": scope.shown_name(str(work.get("author") or "Unknown")),
                     "title": str(work.get("title") or ""),
-                    "date": work.get("date"),
+                    "date": _catena_products.lead_year(work.get("date")),
                 }
             )
         works.sort(key=lambda row: (
-            row["date"] if isinstance(row["date"], int) else 1 << 30,
+            row["date"] is None,
+            row["date"] or 0,
             row["author"],
             row["title"],
         ))
-        leads[rest] = works
+        # A harvest can cite one work twice, under two forms of its author's name.
+        cited: dict[tuple[str, str], dict[str, str]] = {}
+        for row in works:
+            cited.setdefault((row["author"], row["title"]), row)
+        leads[rest] = list(cited.values())
     return leads
 
 
@@ -2922,68 +3082,30 @@ def _scripture_editions(root: Path) -> list[tuple[_loci.EditionReader, Any]]:
     return readers
 
 
-def _native_scripture_loci(
-    reader: _loci.EditionReader, bible: Any, token: str, loci: list[dict],
-) -> tuple[list[dict], str]:
-    """Validate and place every native run, preserving its order and refusals.
-
-    Bible.span owns open bounds and verifies every cited verse before placed
-    follows the same alias table. In particular, a whole chapter may redirect
-    into several books; treating its open ends as identity would bypass those
-    rows and would serve Daniel 13 as a nonexistent native Daniel chapter.
-    """
-    native: list[dict] = []
-    for locus in loci:
-        held, chapter = locus.get("book") or token, locus["chapter"]
-        begin, end = {"chapter": chapter}, {"chapter": chapter}
-        if locus.get("first") is not None:
-            begin["verse"] = locus["first"]
-        if locus.get("last") is not None:
-            end["verse"] = locus["last"]
-        _text, problem, opened, closed = bible.span(held, {"begin": begin, "end": end})
-        if problem:
-            return [], f"{reader.id}: {problem}"
-        if not opened or not closed:
-            return [], f"{reader.id}: {held} {chapter} carries no verses"
-        if held == _psalms.PSALMS_TOKEN and locus.get("first") is None and locus.get("last") is None:
-            # A whole psalm means the edition's whole native psalm, including
-            # splits that intentionally have no point alias. Bible.span's open
-            # upper bound is native, so interpreting it as a cited upper bound
-            # would remap the tail twice (CPDV Psalm 13: canonical 3 is native
-            # 3-6, and canonical 4-7 is native 7-10). Keep the whole extent after
-            # validating the existing refusals above.
-            native.append(dict(locus))
-            continue
-        bounded = {**locus, "first": opened[1], "last": closed[1]}
-        moved, problem = _loci.placed(reader, token, [bounded])
-        if problem:
-            return [], f"{reader.id}: {problem}"
-        # Retain an open psalm endpoint only when it still reaches the native
-        # chapter's bound. The Bible resolver established those bounds above;
-        # no edition numbering or offset is inferred here.
-        for side, offset in (("first", 0), ("last", 1)):
-            if locus.get(side) is None and moved:
-                row = moved[0 if side == "first" else -1]
-                bounds = bible.chapters.get((row.get("book") or token, row["chapter"]))
-                if bounds is not None and row[side] == bounds[offset]:
-                    row[side] = None
-        native.extend(moved)
-    return native, ""
-
-
 def scripture_for_book(
     root: Path, book: dict[str, Any], editions: list[tuple[_loci.EditionReader, Any]] | None = None,
 ) -> dict[str, Any]:
     """Every canonical chapter's citation, independent of commentary coverage.
 
     Only addresses enter this lazy book file. Psalm splitting and title
-    treatment stay with _psalms, edition departures stay with the Bible's own
-    alias parser and _loci, and the browser fetches unaltered native chapters.
+    treatment stay with _psalms; which printed verses make up the chapter in each
+    edition, and which canonical verses each of them carries, is
+    `_catena_alignment`'s answer; and the browser fetches unaltered native chapters.
     """
     editions = _scripture_editions(root) if editions is None else editions
     token, name = str(book["token"]), str(book["name"])
     chapters: dict[str, dict[str, Any]] = {}
+    canonical: dict[int, tuple[int, ...]] = {}
     for chapter in range(1, int(book["last_chapter"]) + 1):
+        path = root / BIBLES_RELATIVE / CANONICAL_BIBLE / "chapters" / token / f"{chapter}.json"
+        verses = json.loads(path.read_text(encoding="utf-8")).get("verses") or {}
+        canonical[chapter] = tuple(sorted(int(key) for key in verses if str(key).isdigit()))
+        if not canonical[chapter]:
+            raise CatenaError(f"{path}: canonical chapter carries no numbered verses")
+    placed = {
+        reader.id: _catena_alignment.book(token, canonical, reader, bible) for reader, bible in editions
+    }
+    for chapter, numbers in canonical.items():
         citation: dict[str, Any] = {
             "ref": f"{'Psalm' if name == _psalms.PSALMS else name} {chapter}",
             "book": name,
@@ -2993,11 +3115,6 @@ def scripture_for_book(
             "unresolved": None,
         }
         begin, end = {"chapter": chapter}, {"chapter": chapter}
-        path = root / BIBLES_RELATIVE / CANONICAL_BIBLE / "chapters" / token / f"{chapter}.json"
-        verses = json.loads(path.read_text(encoding="utf-8")).get("verses") or {}
-        numbers = sorted(int(key) for key in verses if str(key).isdigit())
-        if not numbers:
-            raise CatenaError(f"{path}: canonical chapter carries no numbered verses")
         if token == _psalms.PSALMS_TOKEN:
             # Whole-psalm mappings must retain their open bounds through recasting.
             # The verse picker separately needs the canonical printed endpoints.
@@ -3019,27 +3136,18 @@ def scripture_for_book(
                   for locus in _loci.range_to_loci(piece["begin"], piece.get("end") or piece["begin"])]
             for key, pieces in addressed.items()
         }
-        departures = {}
-        for reader, bible in editions:
-            base = citation["loci"].get(reader.addressing)
-            if base is None:
+        departures, links = {}, {"*": _catena_alignment.IDENTITY}
+        for reader, _ in editions:
+            here = placed[reader.id][chapter]
+            if here.refused:
+                refused[reader.id] = f"{reader.id}: {here.refused}"
                 continue
-            if token != _psalms.PSALMS_TOKEN and (token, chapter) not in reader.chapters:
-                canonical_bounds = (begin["verse"], end["verse"])
-                native_bounds = bible.chapters.get((token, chapter))
-                if native_bounds is not None and native_bounds != canonical_bounds:
-                    refused[reader.id] = (
-                        f"{reader.id}: canonical {token} {chapter} spans "
-                        f"{canonical_bounds[0]}-{canonical_bounds[1]}, but this edition "
-                        f"prints {native_bounds[0]}-{native_bounds[1]}; no chapter "
-                        "correspondence is recorded in its verse aliases"
-                    )
-                    continue
-            native, problem = _native_scripture_loci(reader, bible, token, base)
-            if problem:
-                refused[reader.id] = problem
-            elif native != base:
-                departures[reader.id] = native
+            if list(here.loci) != citation["loci"].get(reader.addressing):
+                departures[reader.id] = list(here.loci)
+            carried = _catena_alignment.links(token, chapter, here, numbers)
+            if carried != links["*"]:
+                links[reader.id] = carried
+        citation["links"] = links
         if departures:
             citation["edition_loci"] = departures
         if refused:
@@ -3058,19 +3166,25 @@ def refusals_for_book(root: Path, token: str, *, offered: list[dict[str, str]] |
     the page reads a list, it does not resolve anything.
 
     Genesis reaches no refusal, and that is not a reason to leave the path
-    untested: the psalter is where they live. Sixteen psalms are recorded
-    `displaced`, their verse numbers corresponding while their bodies divide
-    elsewhere, and the projection deliberately declines to say where the
-    boundary moves because no source this project can reach models it.
+    untested: the psalter is where they live. The concordance records sixteen
+    psalms as `displaced`, meaning that English Bibles divide their bodies
+    differently from the Hebrew numbering. That is a fact about those Bibles and
+    not about the psalm: an edition whose verses `_catena_alignment` places owes
+    no refusal here, whichever numbering it prints.
     """
     refusals: dict[str, list[dict[str, Any]]] = {}
     for edition in (offered_editions(root) if offered is None else offered):
         rows: list[dict[str, Any]] = []
         if token == "Ps":
             for row in _projection.displaced_psalms():
+                # The row names the psalm by the Hebrew numbering's number.
+                psalm = _psalms.convert_point(
+                    int(row.cited_locus.split(".")[1]), None, "hebrew", _projection.CANONICAL)[0]
+                if _catena_alignment.places_psalm(edition["id"], psalm):
+                    continue
                 rows.append(
                     {
-                        "chapter": int(row.cited_locus.split(".")[1]),
+                        "chapter": psalm,
                         "verse": None,
                         "kind": row.kind,
                         "note": row.note,
@@ -3118,7 +3232,7 @@ def blocked_for_book(root: Path, token: str, *, scope=None, edges=None) -> list[
             continue
         rows.append(
             {
-                "author": str(alias.get("author") or ""),
+                "author": scope.shown_name(str(alias.get("author") or "")),
                 "work": str(alias.get("work") or ""),
                 "reason": str(entry.get("reason") or ""),
                 "extent": {
@@ -3134,14 +3248,7 @@ def blocked_for_book(root: Path, token: str, *, scope=None, edges=None) -> list[
 
 
 TEXT_DIRECTORY = "text"
-PACK_SCHEMA = "triptych-hash-packs/v1"
-BOOK_PACKS_SCHEMA = "triptych-catena-book-packs/v1"
-BOOK_PACK_SCHEMA = "triptych-catena-book-pack/v1"
-APPARATUS_PACKS_DIRECTORY = "apparatus-packs"
-APPARATUS_PACK_BUCKETS = 128
-BOOK_PACKS_DIRECTORY = "books"
-SOURCES_TEXT_PACKS_PREFIX = "structure/sources/text-packs/"
-SOURCES_TEXT_PACK_BUCKETS = 512
+WORK_EXTENTS_RELATIVE = Path("src/sources/commentary/work-extents.yaml")
 
 # A fragment's text file is named by its passage id, so the name is checked
 # rather than trusted: these ids reach a URL the browser builds, and a `..` or a
@@ -3168,12 +3275,18 @@ OPTIONAL_CARRIED_WITH_TEXT = ("acknowledgement", "snippets", "source_record", "t
 SHARED_WITH_EDITION = (
     "work_id",
     "author",
+    "person",
+    "standing_note",
     "work",
     "date",
+    "date_text",
+    "first_published",
     "language",
     "voice",
+    "translation_kind",
     "edition",
     "edition_published",
+    "quality_note",
     "translators",
     "container",
     "rights",
@@ -3185,6 +3298,8 @@ SHARED_WITH_EDITION = (
 # their exact prior shape, while the browser's typed shared-field allowlist can
 # still name the complete contract in one tuple above.
 OPTIONAL_DATE_FIELDS = frozenset({"composition_date_status", "composition_date_basis"})
+OPTIONAL_SHARED_FIELDS = OPTIONAL_DATE_FIELDS | {
+    "date_text", "first_published", "quality_note", "standing_note", "translation_kind"}
 
 # The path a book and a chapter take. Derived in `scripts/_canon.py`, which owns
 # the canon and therefore owns everything derived from it; see its header for
@@ -3424,7 +3539,7 @@ def _fold_shared(rows: list[dict[str, Any]]) -> tuple[dict[str, dict[str, Any]],
             groups[signature] = key
             shared[key] = {
                 name: row.get(name) for name in SHARED_WITH_EDITION
-                if name not in OPTIONAL_DATE_FIELDS or name in row
+                if name not in OPTIONAL_SHARED_FIELDS or name in row
             }
         rest = {name: value for name, value in row.items() if name not in SHARED_WITH_EDITION}
         rest["source"] = key
@@ -3432,47 +3547,222 @@ def _fold_shared(rows: list[dict[str, Any]]) -> tuple[dict[str, dict[str, Any]],
     return shared, slim
 
 
+def _home_extent(fragment: dict[str, Any]) -> Extent:
+    """The first recorded extent, whatever book a reader comes from."""
+    extents = fragment_extents(fragment)
+    if not extents:
+        raise CatenaError(f"{fragment.get('passage_id')}: invalid fragment extents")
+    return extents[0]
+
+
+def work_subjects(root: Path, sources: Sources, edges: dict[str, Any]) -> dict[str, frozenset[str]]:
+    """The books each held work is about, once per work (`_catena_products.subject_books`)."""
+    homes: dict[str, Counter] = {}
+    for fragment in edges.get("fragments") or ():
+        homes.setdefault(str(fragment["work_id"]), Counter())[_home_extent(fragment).token] += 1
+    recorded: dict[str, set[str]] = {}
+    path = root / WORK_EXTENTS_RELATIVE
+    for row in (_load_yaml(path).get("extents") or ()) if path.is_file() else ():
+        if row.get("within") == "continuous":
+            recorded.setdefault(str(row.get("work_id")), set()).add(str(row.get("token")))
+    forms = book_forms(root)
+    order = [book["token"] for book in canon(root)]
+    subjects = {}
+    for work_id, counted in homes.items():
+        work = sources.works.get(work_id) or {}
+        titles = [str(one) for one in (work.get("title"), *(work.get("alternate_titles") or ())) if one]
+        subjects[work_id] = _catena_products.subject_books(
+            titles, counted, recorded.get(work_id, ()), order, lambda title: _books_named(title, forms))
+    return subjects
+
+
+class _Finished(MutableMapping):
+    """The files of a build that are done, kept on disk until all of them are.
+
+    They are 180 MB compressed, and nothing is written in its place before the
+    whole build has succeeded.
+    """
+
+    def __init__(self, out: Path) -> None:
+        # Beside the output, not in the default directory, which is often held in
+        # memory itself. The file has no name, so a check still leaves nothing.
+        beside = next(place for place in (out, *out.parents) if place.is_dir())
+        try:
+            self._kept = tempfile.TemporaryFile(dir=beside)
+        except OSError:  # a check of a tree that cannot be written to
+            self._kept = tempfile.TemporaryFile()
+        self._places: dict[Path, tuple[int, int, bool]] = {}
+
+    def __setitem__(self, path: Path, body: str | bytes) -> None:
+        content = _as_bytes(body)
+        self._places[path] = self._kept.seek(0, os.SEEK_END), len(content), isinstance(body, str)
+        self._kept.write(content)
+
+    def __getitem__(self, path: Path) -> str | bytes:
+        start, size, is_text = self._places[path]
+        self._kept.seek(start)
+        content = self._kept.read(size)
+        return content.decode("utf-8") if is_text else content
+
+    def __contains__(self, path: object) -> bool:
+        return path in self._places
+
+    def __delitem__(self, path: Path) -> None:
+        del self._places[path]
+
+    def __iter__(self):
+        return iter(self._places)
+
+    def __len__(self) -> int:
+        return len(self._places)
+
+
+class TextParts:
+    """Which part of which chapter holds each passage's words.
+
+    Asked by this module, which writes the parts, and by `source-reader`, which
+    leaves a stub naming one. Both ask it of the same records, so neither has to
+    read what the other wrote. It can be asked about some chapters at a time, and
+    then reads the passages of those alone.
+    """
+
+    def __init__(self, works: dict[str, dict[str, Any]], passages: dict[str, dict[str, Any]],
+                 edges: dict[str, Any], notes: _catena_notes.ReaderNotes) -> None:
+        self.works, self.passages, self.notes = works, passages, notes
+        self.fragments = {str(one["passage_id"]): one for one in edges.get("fragments") or ()}
+        self.links = {
+            one: [str(link["passage_id"]) for link in fragment.get("english_versions") or ()]
+            for one, fragment in self.fragments.items()
+        }
+        self.order = {one: at for at, one in enumerate(self.fragments)}
+        self.known: dict[str, tuple[str, int]] = {}
+        self.home: dict[str, tuple[str, int]] = {}
+        self.group = _catena_products.components(self.links.items())
+        self.members: dict[str, list[str]] = {}
+        self.groups_at: dict[tuple[str, int], set[str]] = {}
+        for one, fragment in self.fragments.items():
+            extent = _home_extent(fragment)
+            self.home[one] = extent.token, extent.first_chapter
+            self.members.setdefault(self.group[one], []).append(one)
+            self.groups_at.setdefault(self.home[one], set()).add(self.group[one])
+
+    def homes_of(self, identifiers: Iterable[str]) -> set[tuple[str, int]]:
+        """Every chapter that may hold one of these: a group stands where its first member does."""
+        return {self.home[one] for group in {self.group[name] for name in identifiers}
+                for one in self.members[group]}
+
+    def know(self, identifier: str, locus: str, text: str) -> tuple[str, int]:
+        """What the plan needs of one passage, from a caller that has it open already."""
+        return self.known.setdefault(identifier, (locus, _catena_products.part_weight(text)))
+
+    def _known(self, identifier: str) -> tuple[str, int]:
+        if identifier not in self.known:
+            passage = self.passages[identifier]
+            self.know(
+                identifier, str(passage.get("locus") or ""), self.notes.words(identifier, str(passage["text"])))
+        return self.known[identifier]
+
+    def places(self, homes: Iterable[tuple[str, int]] | None = None) -> dict[str, tuple[str, int, int]]:
+        homes = set(self.groups_at if homes is None else homes)
+        groups = set().union(*(self.groups_at.get(home, ()) for home in homes))
+        rows = []
+        for identifier in sorted((one for group in groups for one in self.members[group]), key=self.order.__getitem__):
+            fragment = self.fragments[identifier]
+            work = self.works.get(str(fragment["work_id"])) or {}
+            rows.append({
+                "id": identifier,
+                "home": self.home[identifier],
+                "links": self.links[identifier],
+                "date": _date_fields(
+                    fragment, work, self.notes.composition(str(fragment["work_id"])))["date"],
+                "author": str(work.get("responsible") or ""),
+                "work": str(work.get("title") or ""),
+                "locator": self._known(identifier)[0],
+                "extent": _home_extent(fragment)._asdict(),
+            })
+        rows.sort(key=_catena_products.reading_key)
+        return _catena_products.part_plan(rows, lambda one: self._known(one)[1], homes)
+
+
+def text_part_paths(root: Path, passages: Iterable[tuple[str, str, str]]) -> dict[str, str]:
+    """`{passage id: path of its text part}` for every passage the Catena publishes.
+
+    `passages` gives each one's id, locus and text, from a caller that has
+    decided they may be published. They are taken one at a time and no text is
+    kept: the library is larger than the plan needs to be.
+    """
+    edges, notes = load_edges(root), _noted(_catena_notes.load, root)
+    works: dict[str, dict[str, Any]] = {}
+    parts = TextParts(works, {}, edges, notes)
+    for identifier, locus, text in passages:
+        if identifier in parts.fragments:
+            parts.know(identifier, locus, notes.words(identifier, text))
+    for identifier, fragment in parts.fragments.items():
+        if identifier not in parts.known:
+            raise CatenaError(f"{identifier}: published in the Catena and not readable in the library")
+        work_id = str(fragment["work_id"])
+        if work_id not in works:
+            path = (root / "src/sources/works").joinpath(*work_id.split(".")[1:]) / "work.toml"
+            work = _parse_toml_file(str(path))
+            if work is None or work.get("id") != work_id:
+                # Ids usually match paths, but a path is not a source identity.
+                work = _records(root, "works/*/*/work.toml").get(work_id)
+            if work is None:
+                raise CatenaError(f"{work_id}: no work record")
+            works[work_id] = work
+    folders, width = path_forms(root), _canon.chapter_width(root)
+    return {
+        identifier: _catena_products.part_path(_catena_products.part_name(place, folders, width))
+        for identifier, place in parts.places().items()
+    }
+
+
 @_command_yaml
 def _structure_files(
-    root: Path = ROOT, out: Path | None = None
-) -> tuple[Path, dict[Path, str | bytes], list[Path]]:
-    """Build what the browser fetches: packed book spines and apparatus buckets.
+    root: Path = ROOT, out: Path | None = None, only: set[str] | None = None,
+) -> tuple[Path, MutableMapping[Path, str | bytes], list[Path]]:
+    """Build what the browser fetches: chapter shards, text parts and the author index.
 
-    YOU PAY FOR WHAT YOU READ. Three layers, addressed cleanly:
+    YOU PAY FOR WHAT YOU READ, and a reader reads one chapter and then one
+    passage of it:
 
-      `books/<NN-book>.json.gz`             PER-BOOK SPINE PACK. Maps padded
-                                            chapter keys (`"001"`, ...) to each
-                                            chapter's spine (fragments metadata,
-                                            shared edition sources, leads,
-                                            refusals, blocked holdings). NO PROSE.
-      `apparatus-packs/<000..127>.json.gz`  CATENA-ONLY APPARATUS BUCKETS, keyed
-                                            by passage id (`basis`, `date_basis`,
-                                            optional `acknowledgement`, `snippets`,
-                                            `source_record`, `text_structure`).
-                                            NO PROSE: canonical fragment text is
-                                            fetched from `structure/sources/text-packs/`.
-      `scripture/<NN-book>.json`            PER-BOOK CANONICAL SCRIPTURE CITATIONS.
+      `chapters/<NN-book>/<CCC>.json.gz`   ONE CHAPTER'S SPINE. Fragment metadata
+                                           with each English row's opening words,
+                                           shared edition sources, leads,
+                                           refusals, blocked holdings.
+      `parts/<NN-book>/<CCC>-<n>.json.gz`  THE WORDS AND THEIR APPARATUS, for the
+                                           passages whose first recorded extent
+                                           begins in this chapter, the versions of
+                                           one passage together. A row's `part`
+                                           names its file.
+      `authors.json.gz`                    EVERY AUTHOR, their works, and where in
+                                           Scripture each is held.
+      `scripture/<NN-book>.json`           PER-BOOK CANONICAL SCRIPTURE CITATIONS.
 
-    `index.json` stays plain JSON and declares `apparatus_packs`, `text_packs`,
-    and `book_packs` beside `canon`, `held`, `voices`, `absences`, and
-    `chapter_digits`.
+    `index.json` stays plain JSON and declares `chapter_packs`, `text_parts` and
+    `authors` beside `canon`, `held`, `voices`, `absences`, and `chapter_digits`.
+    How a chapter and a passage are cut up is `_catena_products`' business.
 
-    Every file is built in memory and none is written here, so `--check` can
-    hold the tracked bytes against what the sources produce now without writing
-    anything — and so the write cannot serialise by one rule and the check by
-    another.
+    `only` builds some books for development, into a directory the caller names.
+    Every file it writes for them is complete but the parts, which hold just the
+    passages those books show.
+
+    Nothing is written into `out` here, so `--check` can hold the tracked bytes
+    against what the sources produce now — and so the write cannot serialise by
+    one rule and the check by another. Finished files wait in `_Finished`. The
+    words they are made from are the corpus itself, so they are held for one book
+    at a time.
     """
     out = out or working_data_root(root)
     written: list[Path] = []
-    files: dict[Path, str | bytes] = {}
+    files = _Finished(out)
     directory = out / "structure" / "catena"
-    apparatus_buckets: dict[str, dict[str, Any]] = {}
     books = canon(root)
-    folders = {
-        book["token"]: f"{number:0{_canon.BOOK_NUMBER_WIDTH}d}-{_canon._name_form(book['token'])}"
-        for number, book in enumerate(books, start=1)
-    }
-    width = len(str(max(int(book["last_chapter"]) for book in books)))
+    folders = path_forms(root)
+    width = _canon.chapter_width(root)
+    unknown = sorted((only or set()) - set(folders))
+    if unknown:
+        raise CatenaError(f"no such book: {', '.join(unknown)}")
     index: list[dict[str, Any]] = []
     # The exact voice keys the corpus holds, composed the way the page composes
     # them (`catena-model.js`'s `voiceKey`), so the browser compares a whole key
@@ -3485,24 +3775,85 @@ def _structure_files(
     edges = load_edges(root)
     discovery = _commentary_index(root)
     offered = offered_editions(root)
-    snippets, snippet_errors = _catena_snippets.reviewed(root, sources, edges)
-    link_errors = _publication_link_errors(root, sources, edges.get("fragments") or [])
+    shown = None if only is None else {
+        str(fragment["passage_id"]) for fragment in edges.get("fragments") or ()
+        if any(extent.token in only for extent in fragment_extents(fragment))
+    }
+    snippets, snippet_errors = _catena_snippets.reviewed(root, sources, edges, passage_ids=shown)
+    # Every passage is read once, for its row. Whether the two ends of a link are
+    # in the languages the link needs is therefore noted here and settled below.
+    supposed: list[tuple[str, bool]] = []
+    link_errors = _publication_link_errors(
+        root, sources, edges.get("fragments") or [], passage_ids=shown,
+        is_english=lambda one, expected: supposed.append((one, expected)) or expected)
     if snippet_errors or link_errors:
         raise CatenaError("\n".join(snippet_errors + link_errors))
     scope = _catena_scope.Scope(root, works=sources.works)
     scripture_editions = _scripture_editions(root)
-    active_books: list[tuple[dict[str, Any], str, str, list[int], list[dict[str, Any]], dict[str, Any], list[dict[str, Any]], dict[str, dict[str, Any]]]] = []
+    subjects = work_subjects(root, sources, edges)
+    notes = reader_notes(root, scope, sources, edges)
+    active_books: list[tuple[dict[str, Any], str, str, list[int], bytes, dict[str, Any], list[dict[str, Any]]]] = []
     batch_requests: list[tuple[list[dict[str, Any]], list[int]]] = []
+    planned = TextParts(sources.works, sources.passages, edges, notes)
+    canon_order = {book["token"]: number for number, book in enumerate(books)}
+    # What one opened passage needs and the chapter does not: its words, the
+    # apparatus that explains it, and the ground of each English correspondence.
+    # A passage waits here from its first book until its home chapter is written.
+    waiting: dict[str, dict[str, Any]] = {}
+    part_of: dict[str, str] = {}
+    in_english: dict[str, bool | None] = {}
+
+    def body_of(row: dict[str, Any]) -> dict[str, Any]:
+        body = {
+            "id": row["id"],
+            **{name: row.get(name, "") for name in CARRIED_WITH_TEXT},
+            **{name: row[name] for name in OPTIONAL_CARRIED_WITH_TEXT if name in row},
+        }
+        # A link can be shown under one of the passage's books and not another;
+        # the words are stored once, with the ground of every link shown.
+        fragment = planned.fragments[row["id"]]
+        tokens = sorted({extent.token for extent in fragment_extents(fragment)}, key=canon_order.__getitem__)
+        grounds: list[dict[str, Any]] = []
+        for link in (one for token in tokens for one in _english_versions_for_book(fragment, token)):
+            ground = {"passage_id": link["passage_id"], "basis": link["basis"]}
+            if ground not in grounds:
+                grounds.append(ground)
+        return {**body, **({"english_versions": grounds} if grounds else {})}
+
+    def write_parts(homes: Iterable[tuple[str, int]]) -> None:
+        places = {one: place for one, place in planned.places(homes).items() if shown is None or one in shown}
+        # An English version may stand in no chapter of the book its original
+        # opens in, and its words are still stored beside that original.
+        strays: dict[str, set[str]] = {}
+        for one in set(places) - set(waiting):
+            strays.setdefault(planned.home[one][0], set()).add(one)
+        for token, some in strays.items():
+            for row in fragments_for_book(
+                root, token, scope=scope, sources=sources, edges=edges, passage_ids=some,
+                snippets=snippets, validated_links=True, notes=notes,
+            ):
+                waiting[row["id"]] = body_of(row)
+        parts: dict[str, list[tuple[str, dict[str, Any]]]] = {}
+        for one, place in places.items():
+            part_of[one] = _catena_products.part_name(place, folders, width)
+            parts.setdefault(part_of[one], []).append((one, waiting.pop(one)))
+        for name, entries in parts.items():
+            path = out / _catena_products.part_path(name)
+            files[path] = _catena_products.part_bytes(name, entries)
+            written.append(path)
+
     for book in books:
         token = book["token"]
+        if only is not None and token not in only:
+            continue
         folder = folders[token]
         chapters = list(range(1, int(book["last_chapter"]) + 1))
         scripture_path = directory / "scripture" / f"{folder}.json"
         files[scripture_path] = _serialise(scripture_for_book(root, book, scripture_editions))
         written.append(scripture_path)
         rows = fragments_for_book(
-            root, token, scope=scope, sources=sources, edges=edges,
-            snippets=snippets, validated_links=True,
+            root, token, scope=scope, sources=sources, edges=edges, passage_ids=shown,
+            snippets=snippets, validated_links=True, notes=notes,
         )
         leads = leads_for_book(root, token, book["name"], scope=scope, discovery=discovery)
         held_back = blocked_for_book(root, token, scope=scope, edges=edges)
@@ -3515,54 +3866,81 @@ def _structure_files(
             elif row.get("voice") == TRANSLATION:
                 voices.add(f"{TRANSLATION}:{row.get('language') or ''}")
 
-        # Catena-only apparatus (no duplicate `text` prose), bucketed by passage
-        # id; metadata stays behind in each chapter spine that names it.
         metadata: dict[str, dict[str, Any]] = {}
+        openings: dict[str, str] = {}
         for row in rows:
-            fragment = dict(row)
-            carried = {name: fragment.pop(name, "") for name in CARRIED_WITH_TEXT}
-            carried.update({
-                name: fragment.pop(name) for name in OPTIONAL_CARRIED_WITH_TEXT
-                if name in fragment
-            })
-            identifier = fragment["id"]
+            identifier = row["id"]
             if not SAFE_ID.fullmatch(identifier):
                 raise CatenaError(f"passage id is not safe as a filename: {identifier!r}")
-            bucket = _gzip_packs.bucket_name(identifier, APPARATUS_PACK_BUCKETS)
-            bucket_map = apparatus_buckets.setdefault(bucket, {})
-            if identifier not in bucket_map:
-                bucket_map[identifier] = {
-                    "id": identifier,
-                    **{name: value for name, value in carried.items() if name != "text"},
-                }
+            if identifier not in part_of and identifier not in waiting:
+                waiting[identifier] = body_of(row)
+            planned.know(identifier, row["locator"], row["text"])
+            tongue = fold_language(row["language"] or None)
+            in_english[identifier] = None if tongue is None else tongue == "en"
+            fragment = {
+                name: value for name, value in row.items()
+                if name not in CARRIED_WITH_TEXT and name not in OPTIONAL_CARRIED_WITH_TEXT
+            }
+            if "english_versions" in fragment:
+                fragment["english_versions"] = [
+                    {name: value for name, value in link.items() if name != "basis"}
+                    for link in fragment["english_versions"]
+                ]
             # What the reader is about to fetch, said before they fetch it, and
             # in words rather than bytes: a reader chooses by length of reading.
-            fragment["text_words"] = len(str(carried["text"]).split())
+            fragment["text_words"] = len(row["text"].split())
             metadata[identifier] = fragment
+            if _catena_products.carries_opening(fragment):
+                openings[identifier] = _catena_products.opening_words(row["text"])
 
-        active_books.append((book, token, folder, chapters, rows, leads, held_back, metadata))
         batch_requests.append(([{"id": row["id"], **_extent_fields(fragment_extents(row))} for row in rows], chapters))
         batch_requests.append((
             [{"id": str(number), "extent": entry["extent"]} for number, entry in enumerate(held_back)],
             chapters,
         ))
+        del rows
+        write_parts({(token, chapter) for chapter in chapters})
+        # The rows are needed once more, when every part has its number.
+        active_books.append((
+            book, token, folder, chapters, zlib.compress(pickle.dumps((metadata, openings), 5), 1), leads, held_back))
+        del metadata, openings
 
-    for bucket, mapping in sorted(apparatus_buckets.items()):
-        pack_path = directory / APPARATUS_PACKS_DIRECTORY / f"{bucket}.json.gz"
-        files[pack_path] = _gzip_json(mapping)
-        written.append(pack_path)
+    if waiting and only is not None:
+        write_parts(planned.homes_of(waiting))
+    if any(in_english.get(one, not expected) is not expected for one, expected in supposed):
+        link_errors = _publication_link_errors(root, sources, edges.get("fragments") or [], passage_ids=shown)
+        if link_errors:
+            raise CatenaError("\n".join(link_errors))
+    missing = sorted((set(planned.fragments) if shown is None else shown) - set(part_of))
+    if missing:
+        raise CatenaError(f"{len(missing)} passage(s) held but not published, first {missing[0]}")
 
     batch_answers = _chapters_touched_batch(root, batch_requests)
-    for book_idx, (book, token, folder, chapters, rows, leads, held_back, metadata) in enumerate(active_books):
+    authors = _catena_products.AuthorIndex()
+    for book_idx, (book, token, folder, chapters, kept, leads, held_back) in enumerate(active_books):
+        metadata, openings = pickle.loads(zlib.decompress(kept))
+        rows = list(metadata.values())
         standing = batch_answers[book_idx * 2]
         blocked_standing = batch_answers[book_idx * 2 + 1]
         refusals = refusals_for_book(root, token, offered=offered)
+        last_chapter = int(book["last_chapter"])
+        last_verse = _verse_ceiling(root, token, last_chapter)
+        authors.add(token, rows, {
+            chapter: list(standing.get(chapter, ())) for chapter in chapters if standing.get(chapter)})
 
         present: list[int] = []
         commentary_chapters = []
-        book_chapters: dict[str, dict[str, Any]] = {}
         for chapter in chapters:
-            here = [metadata[one] for one in standing.get(chapter, ())]
+            here = [
+                {
+                    **metadata[one],
+                    "part": part_of[one],
+                    "relation": _catena_products.relation(
+                        [extent._asdict() for extent in fragment_extents(metadata[one])],
+                        token, chapter, subjects[metadata[one]["work_id"]], last_chapter, last_verse),
+                }
+                for one in standing.get(chapter, ())
+            ]
             leads_here = leads.get(str(chapter)) or []
             blocked_here = [held_back[int(one)] for one in blocked_standing.get(chapter, ())]
             refused_here = {
@@ -3573,14 +3951,16 @@ def _structure_files(
             if not (here or leads_here or blocked_here or refused_here):
                 continue
             present.append(chapter)
+            passages = _catena_products.passages_among(here)
             if here:
                 commentary_chapters.append({
-                    "chapter": chapter, "fragments": len(here),
+                    "chapter": chapter, "fragments": len(here), "passages": passages,
                     "english": sum(fold_language(row["language"]) == "en" for row in here),
                 })
             shared, slim = _fold_shared(here)
-            padded = f"{int(chapter):0{width}d}"
-            book_chapters[padded] = {
+            withdrawn = notes.replaced({row["id"] for row in here}) if notes.withdrawn else []
+            shard_path = directory / _catena_products.CHAPTERS_DIRECTORY / folder / f"{chapter:0{width}d}.json.gz"
+            files[shard_path] = _catena_products.chapter_bytes({
                 "token": token,
                 "name": book["name"],
                 "chapter": chapter,
@@ -3589,11 +3969,17 @@ def _structure_files(
                 # Where a fragment's words are logically addressed, kept for
                 # E1 namespace containment and direct-mode parity.
                 "text_prefix": f"structure/catena/{TEXT_DIRECTORY}/",
+                # Rows are versions; a passage in three languages is three of
+                # them. This is how many passages the chapter really has.
+                "passages": passages,
                 "sources": shared,
                 "fragments": slim,
                 "leads": leads_here,
                 "refusals": refused_here,
                 "blocked": blocked_here,
+                # A saved link to a translation that was withdrawn opens the one
+                # in its place. Most chapters have none, and do not say so.
+                **({"withdrawn": withdrawn} if withdrawn else {}),
                 # Which languages this chapter is actually held in. The
                 # selector on the page reads this, and it is counted rather
                 # than assumed so that a chapter held in Latin alone says so
@@ -3601,14 +3987,8 @@ def _structure_files(
                 "languages": sorted(
                     {str(one["language"]) for one in here if one.get("language")}
                 ),
-            }
-
-        if book_chapters:
-            book_pack_path = directory / BOOK_PACKS_DIRECTORY / f"{folder}.json.gz"
-            files[book_pack_path] = _gzip_json(
-                {"schema": BOOK_PACK_SCHEMA, "chapters": book_chapters}
-            )
-            written.append(book_pack_path)
+            }, {one["id"]: openings[one["id"]] for one in here if one["id"] in openings})
+            written.append(shard_path)
 
         index.append(
             {
@@ -3616,6 +3996,7 @@ def _structure_files(
                 "name": book["name"],
                 "chapters": book["last_chapter"],
                 "fragments": len(rows),
+                "passages": _catena_products.passages_among(rows),
                 # The path form is derived once, in `path_forms`, and written
                 # down here so no consumer derives it a second time.
                 "path": f"structure/catena/{folder}/",
@@ -3629,6 +4010,10 @@ def _structure_files(
                 ),
             }
         )
+
+    authors_path = directory / _catena_products.AUTHORS_NAME
+    files[authors_path] = _gzip_json(authors.record(sources.works, scope.registry.for_name))
+    written.append(authors_path)
 
     path = directory / "index.json"
     files[path] = _serialise(
@@ -3648,23 +4033,17 @@ def _structure_files(
             "voices": sorted(voices),
             "texts": f"structure/catena/{TEXT_DIRECTORY}/",
             "scripture": "structure/catena/scripture/",
-            "apparatus_packs": {
-                "schema": PACK_SCHEMA,
-                "buckets": APPARATUS_PACK_BUCKETS,
-                "prefix": f"structure/catena/{APPARATUS_PACKS_DIRECTORY}/",
-                "suffix": ".json.gz",
+            "chapter_packs": {
+                "schema": _catena_products.CHAPTER_PACKS_SCHEMA,
+                "prefix": _catena_products.CHAPTERS_PREFIX,
+                "suffix": _catena_products.SUFFIX,
             },
-            "text_packs": {
-                "schema": PACK_SCHEMA,
-                "buckets": SOURCES_TEXT_PACK_BUCKETS,
-                "prefix": SOURCES_TEXT_PACKS_PREFIX,
-                "suffix": ".json.gz",
+            "text_parts": {
+                "schema": _catena_products.TEXT_PARTS_SCHEMA,
+                "prefix": _catena_products.PARTS_PREFIX,
+                "suffix": _catena_products.SUFFIX,
             },
-            "book_packs": {
-                "schema": BOOK_PACKS_SCHEMA,
-                "prefix": f"structure/catena/{BOOK_PACKS_DIRECTORY}/",
-                "suffix": ".json.gz",
-            },
+            "authors": f"structure/catena/{_catena_products.AUTHORS_NAME}",
             # Which held works do not reach a language, and why. Written ONCE
             # for the whole catena and keyed by the work id every chapter
             # spine's `sources` entry carries, rather than repeated into each
@@ -3686,11 +4065,24 @@ def _structure_files(
     return directory, files, written
 
 
-def structure(root: Path = ROOT, out: Path | None = None) -> list[Path]:
-    """Write what the browser fetches; `_structure_files` says what, and why."""
+def structure(
+    root: Path = ROOT, out: Path | None = None, only: set[str] | None = None, *, search: bool = True
+) -> list[Path]:
+    """Write what the browser fetches; `_structure_files` says what, and why.
+
+    The word index is made last, from the files just written. `_emit` has by then
+    removed the one before it, so a build without `search`, or one that stops,
+    leaves no index and never an old one; the release check asks for it.
+    """
+    if only is not None and out is None:
+        raise CatenaError("a build of some books replaces the whole directory; name one with --out")
     out = assert_working_output(root, out or working_data_root(root))
-    directory, files, written = _structure_files(root, out)
+    directory, files, written = _structure_files(root, out, only)
     _emit(directory, files)
+    if search and only is None:
+        index = _catena_search.build(out)
+        _catena_search.write(out, index)
+        written += [out / name for name in index]
     return written
 
 
@@ -3698,8 +4090,20 @@ def structure_drift(
     root: Path = ROOT, out: Path | None = None
 ) -> tuple[list[Path], list[Path]]:
     """Is the tracked `structure/catena` what these sources produce? Writes nothing."""
-    directory, files, _written = _structure_files(root, out or committed_data_root(root))
-    return _drift(directory, files)
+    out = out or committed_data_root(root)
+    directory, files, _written = _structure_files(root, out)
+    checked, drifted = _drift(directory, files)
+    # The word index is made from the other files here, so it is current only if
+    # they are and it is what they give. It is compared byte for byte: its digest
+    # would not notice that the generator itself had changed.
+    home = out / _catena_search.DIRECTORY
+    held = {path for path in checked if home in path.parents}
+    checked, drifted = ([path for path in paths if path not in held] for paths in (checked, drifted))
+    if drifted:
+        return [*checked, home / "index.json"], [*drifted, home / "index.json"]
+    index = {out / name: body for name, body in _catena_search.build(out).items()}
+    checked_index, drifted_index = _drift(home, index)
+    return [*checked, *checked_index], drifted_index
 
 
 # ---------------------------------------------------------------------------
@@ -3919,9 +4323,32 @@ def _check(root: Path) -> int:
         extent.token for fragment in data.get("fragments") or () for extent in fragment_extents(fragment)
     }
     print(f"catena valid: fragments={held} books={len(books)} canon={len(canon(root))}")
+    unknown = undecided_translations(root)
+    if unknown:
+        # A fact about the records, not a fault in them: the page says the
+        # translator is not recorded. Named so that a record can be improved.
+        print(f"translation kind not established: {sum(unknown.values())} passage(s) "
+              f"in {len(unknown)} edition(s)")
+        for edition_id, count in sorted(unknown.items(), key=lambda pair: (-pair[1], pair[0])):
+            print(f"  {count} {edition_id}")
     if skipped:
         print(skipped)
     return 0
+
+
+def undecided_translations(root: Path = ROOT) -> dict[str, int]:
+    """Editions whose record does not say whether a person or a machine translated them."""
+    sources = _sources_cache(root)
+    found: dict[str, int] = {}
+    for fragment in load_edges(root).get("fragments") or ():
+        passage = sources.passages.get(str(fragment["passage_id"])) or {}
+        edition_id = passage_edition_id(sources, passage)
+        edition = sources.editions.get(edition_id) or {}
+        work = sources.works.get(str(fragment["work_id"])) or {}
+        if voice_of(work, edition) == TRANSLATION and _catena_products.translation_kind(
+                edition, _passage_translators(fragment, edition)) is None:
+            found[edition_id] = found.get(edition_id, 0) + 1
+    return found
 
 
 def _shown(path: Path, root: Path) -> str:
@@ -3966,6 +4393,11 @@ def main(argv: list[str] | None = None) -> int:
                          help="reading-length threshold for the remaining boundary-review worklist")
     emit = verbs.add_parser("structure", help="write what the browser fetches")
     emit.add_argument("--out", type=Path, default=None)
+    emit.add_argument("--book", action="append", metavar="TOKEN",
+                      help="build only this book, without the search index, for development; "
+                           "needs --out, repeatable")
+    emit.add_argument("--no-search", action="store_true",
+                      help="leave out the search index, for development; a release is refused without it")
     # The tracked emit is bound file by file to a SHA-256 in
     # `release/public-alpha.json`, so it has to be possible to ASK whether it is
     # still what the sources produce, rather than only to rewrite it and read a
@@ -4027,11 +4459,14 @@ def main(argv: list[str] | None = None) -> int:
                 print(_shown(path, root))
             return 0
         if args.check:
+            if args.book:
+                raise CatenaError("--check compares the whole directory; leave out --book")
             return _drift_report("structure", root, *structure_drift(root, args.out))
-        for path in structure(root, args.out):
+        only = set(args.book) if args.book else None
+        for path in structure(root, args.out, only, search=not args.no_search):
             print(_shown(path, root))
         return 0
-    except (CatenaError, ProductError) as error:
+    except (CatenaError, ProductError, _catena_products.ProductsError, _catena_search.SearchError) as error:
         print(f"catena: {error}", file=sys.stderr)
         return 2
 

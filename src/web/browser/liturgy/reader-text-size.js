@@ -14,7 +14,7 @@
   // Keep display size separate from the semantic preferences replaced by each
   // controller. It never changes the date, formulary, mode, or shared URL.
   const PREFERENCE_KEY = 'triptych:liturgy:text-size:v1';
-  const SIZES = Object.freeze([100, 125, 150, 175, 200]);
+  const SIZES = Object.freeze([85, 90, 100, 125, 150, 175, 200]);
 
   function validSize(value) {
     if (typeof value !== 'number' && typeof value !== 'string') return null;
@@ -42,6 +42,8 @@
     const candidates = Array.from(reading.querySelectorAll('[data-semantic-location]'));
     let target = candidates[0];
     for (const candidate of candidates) {
+      // Nobody is reading inside a closed fold.
+      if (candidate.closest('.order-fold:not([open])')) continue;
       if (candidate.getBoundingClientRect().top <= line) target = candidate;
       else break;
     }
@@ -72,38 +74,33 @@
     const doc = held.document || root.document;
     const win = held.window || root;
     const shell = doc.querySelector('[data-reader-shell]');
-    const surface = shell && shell.querySelector('[data-reader-surface="mode"]');
+    const surface = shell && shell.querySelector('[data-reader-settings]');
     const reading = doc.getElementById('reader-document');
     if (!surface || !reading || surface.querySelector('[data-reader-text-size]')) return null;
 
     const section = doc.createElement('section');
-    section.className = 'surface-body reader-text-size';
+    section.className = 'settings-row reader-text-size';
     section.dataset.readerTextSize = '';
     const label = doc.createElement('label');
     label.htmlFor = 'reader-text-size';
     label.textContent = 'Text size';
     const select = doc.createElement('select');
     select.id = 'reader-text-size';
-    select.setAttribute('aria-describedby', 'reader-text-size-note');
     SIZES.forEach(function (size) {
       const option = doc.createElement('option');
       option.value = String(size);
       option.textContent = size + '%' + (size === 100 ? ' · Default' : '');
       select.appendChild(option);
     });
-    const note = doc.createElement('p');
-    note.id = 'reader-text-size-note';
-    note.className = 'surface-note';
-    note.textContent = 'Enlarge screen text up to 200%.';
     const status = doc.createElement('p');
     status.className = 'reader-text-size-status';
     status.setAttribute('role', 'status');
     status.setAttribute('aria-live', 'polite');
     status.setAttribute('aria-atomic', 'true');
-    section.append(label, select, note, status);
-    const secondary = surface.querySelector('[data-mode-display-options]') ||
-      surface.querySelector('[data-reader-secondary-actions]');
-    surface.insertBefore(section, secondary);
+    section.append(label, select, status);
+    const slot = surface.querySelector('[data-settings-slot="text-size"]');
+    if (slot) slot.replaceWith(section);
+    else surface.insertBefore(section, null);
 
     let size = readPreference(win);
     let location = null;
@@ -174,5 +171,5 @@
 
   return Object.freeze({ SIZES: SIZES, PREFERENCE_KEY: PREFERENCE_KEY,
     validSize: validSize, readPreference: readPreference, writePreference: writePreference,
-    captureLocation: captureLocation, install: install });
+    captureLocation: captureLocation, restoreLocation: restoreLocation, install: install });
 }));

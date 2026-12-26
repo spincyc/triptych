@@ -1,0 +1,911 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "byzantine-slavonic-1930-chrysostom",
+  "title": "Lviv 1930 (Mikron): the Liturgy of St John Chrysostom, six parts",
+  "scope": "Six parts of the Liturgy of St John Chrysostom in the Малый Служебникъ printed at Lviv in 1930: the announcement of the Gospel, the petitions for the pope and the hierarchs after it, the commemorations at the Great Entrance, the Creed, the whole anaphora, and the rite from “Holy things for the holy” to the communion of the people. 34 units, with rubrics and spoken words on separate lines.",
+  "transcribed_by": "AI source transcriber (ruthenian-texts lane, 2026-12-23)",
+  "stage_ids": [
+    "byzantine-stages:lviv1930"
+  ],
+  "catalogue_witness_ids": [
+    "eastern:byzantine-slavic-lviv1930-mikron"
+  ],
+  "components": [
+    "ordinary"
+  ],
+  "languages": [
+    "cu"
+  ],
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "Everything before the announcement of the Gospel, including the preparation of the gifts",
+    "The parts of the Liturgy between the units of this book: readings, other litanies, Cherubic hymn, kiss of peace, Our Father and thanksgiving",
+    "All other services in the volume, its calendar and its propers"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "1930 (title leaf)",
+    "start_year": 1930,
+    "end_year": 1930,
+    "evidence": [
+      {
+        "source_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-title-leaf",
+        "locus": "Page file p. 1 (image 1): Title page: Мікрон Леітоургікон сирѣчь Малый Служебникъ, во Львовѣ, ҂ацл (1930)"
+      }
+    ]
+  },
+  "extent_path": "src/sources/inventories/eucharistic-books/support/byzantine-slavonic-1930-chrysostom-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/byzantine-slavonic-1930-chrysostom-review.json",
+  "witnesses": [
+    {
+      "id": "lviv-1930-pages",
+      "edition_id": "edition.greek-catholic-church.liturgikon.1930-lviv-mikron",
+      "artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "scope_pages": [
+        [
+          2,
+          23
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile",
+          "locus": "Page file pp. 2-23: every registered unit is read from its first to its last printed word on these leaves"
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "unit.ruthenian.chrysostom.gospel-greeting",
+      "slot": "announcement-of-the-gospel",
+      "native_path": [
+        "chrysostom",
+        "gospel",
+        "announcement-of-the-gospel"
+      ],
+      "source_order": 1,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Announcement of the Gospel and what is said before and after it",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          2,
+          3
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-gospel-announcement-of-the-gospel",
+      "text_sha256": "269460156b1d99c3f9c879ece0f98d2ba0c2644db9178c89391d77678e632411",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.ektene-pope",
+      "slot": "petition-pope",
+      "native_path": [
+        "chrysostom",
+        "ektene",
+        "petition-pope"
+      ],
+      "source_order": 2,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Litany after the Gospel: petition for the pope",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-ektene-petition-pope",
+      "text_sha256": "b6ec2d802d8d640790a049590e3d8e8e81e1b231723ae2c251ec74b0284f3635",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.ektene-hierarch",
+      "slot": "petition-hierarch",
+      "native_path": [
+        "chrysostom",
+        "ektene",
+        "petition-hierarch"
+      ],
+      "source_order": 3,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Litany after the Gospel: petition for the hierarch",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          3,
+          4
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-ektene-petition-hierarch",
+      "text_sha256": "09750c0c1b7920476f2154649d5ea346425a64b26e5a73de24fd80b07b3b99c4",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.great-entrance",
+      "slot": "commemorations",
+      "native_path": [
+        "chrysostom",
+        "great-entrance",
+        "commemorations"
+      ],
+      "source_order": 4,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Commemorations at the Great Entrance",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          5,
+          6
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-great-entrance-commemorations",
+      "text_sha256": "bac097c328b31ca20582a595d2f727c35879a85985788631a636dad1532b1795",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.creed",
+      "slot": "symbol-of-faith",
+      "native_path": [
+        "chrysostom",
+        "creed",
+        "symbol-of-faith"
+      ],
+      "source_order": 5,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Creed with its rubrics",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          7,
+          8
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-creed-symbol-of-faith",
+      "text_sha256": "cd8943d382825833db28b5cd5946d0329a1e90e151ace0c23f51b7153e86f269",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.dialogue",
+      "slot": "dialogue",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "dialogue"
+      ],
+      "source_order": 6,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: opening dialogue, with the lifting of the veil",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          8,
+          9
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-anaphora-dialogue",
+      "text_sha256": "e348e0d9b5ccaf7d4f728d26ef5fbafad16235e070624edfe625e509016097b3",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.preface",
+      "slot": "preface",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "preface"
+      ],
+      "source_order": 7,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: “It is meet and right”",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          9,
+          10
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-anaphora-preface",
+      "text_sha256": "feb5888c3525e5769154859dbf08321d4b28914ac606cf0f5c5f2344b676caf1",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.sanctus",
+      "slot": "sanctus",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "sanctus"
+      ],
+      "source_order": 8,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: Holy, holy, holy",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-anaphora-sanctus",
+      "text_sha256": "f00cf1edaf3565a5bc48dfd4939f8d9fa1308f95c7212ab6460a4ff8644caa33",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.post-sanctus",
+      "slot": "post-sanctus",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "post-sanctus"
+      ],
+      "source_order": 9,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: “With these blessed powers”",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          10,
+          11
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-anaphora-post-sanctus",
+      "text_sha256": "bd7ea67a37a6ead1e93f89c7f00aa04d3cc88a7d7d4d1c90bef9f3efd70db80c",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.institution-bread",
+      "slot": "institution-bread",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "institution-bread"
+      ],
+      "source_order": 10,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: words over the bread",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          11,
+          12
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-anaphora-institution-bread",
+      "text_sha256": "7944b913340d0f1c04dbe9dc620ac802a9d4b6a655e306357334a7751f5e4b94",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.institution-cup",
+      "slot": "institution-cup",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "institution-cup"
+      ],
+      "source_order": 11,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: words over the cup",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-anaphora-institution-cup",
+      "text_sha256": "7024f764a8b32fbac0917f3aea04599b34d0486f4d9ee8f5f5cb6c08a6b89c42",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.anamnesis-oblation",
+      "slot": "anamnesis-oblation",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "anamnesis-oblation"
+      ],
+      "source_order": 12,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: remembrance and offering",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          12,
+          13
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-anaphora-anamnesis-oblation",
+      "text_sha256": "2a29012d8a35fc66aaa88dca1f847f346d580ab6a8ee8ac280b1cd727efb3b25",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.invocation-gifts",
+      "slot": "invocation-gifts",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "invocation-gifts"
+      ],
+      "source_order": 13,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: calling down of the Holy Spirit on the gifts",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          13,
+          14
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-anaphora-invocation-gifts",
+      "text_sha256": "82bb77e63f52e8f465cfc0f49b29f8af4aaeac86829ac7f4942528d87339f5e9",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.communion-fruits",
+      "slot": "communion-fruits",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "communion-fruits"
+      ],
+      "source_order": 14,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: prayer for those who receive",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-anaphora-communion-fruits",
+      "text_sha256": "713526d260f0feb395e17617a60249489256be32d29182a61d668a96fa9a0c7a",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.commemoration-saints",
+      "slot": "commemoration-saints",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "commemoration-saints"
+      ],
+      "source_order": 15,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer",
+      "title": "Anaphora: remembrance of the saints",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-anaphora-commemoration-saints",
+      "text_sha256": "ec4f712eff04b79733eea2a23e7ad5ba8ca48b13ff273f024f1b57d64194c0b5",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.commemoration-theotokos",
+      "slot": "commemoration-theotokos",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "commemoration-theotokos"
+      ],
+      "source_order": 16,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: “Especially for the most holy” and the hymn to the Mother of God",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-anaphora-commemoration-theotokos",
+      "text_sha256": "5d8d32404ec2c2e9be8af8f66eae03dbd5ada14fa2675c540cb0201a4edb14b2",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.diptychs-departed",
+      "slot": "diptychs-departed",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "diptychs-departed"
+      ],
+      "source_order": 17,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: John the Baptist, the saint of the day and the dead",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-anaphora-diptychs-departed",
+      "text_sha256": "8e1014771b3d347ce13d58aad09d0e8aba37a83318e1341576f0b540b7646613",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.intercession-episcopate",
+      "slot": "intercession-episcopate",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "intercession-episcopate"
+      ],
+      "source_order": 18,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer",
+      "title": "Anaphora: prayer for all bishops",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          15,
+          16
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-anaphora-intercession-episcopate",
+      "text_sha256": "ea3a61c55d2c596ef1c0a9f831538926e1f78c88374e2ffa87603ffbaba427d7",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.intercession-world",
+      "slot": "intercession-world",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "intercession-world"
+      ],
+      "source_order": 19,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: prayer for the world, the Church and the rulers",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-anaphora-intercession-world",
+      "text_sha256": "2774adf583766f4eb0c0feaffeb6606316b36e2d9e5058e95a8c941a5541e7a3",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.commemoration-hierarch",
+      "slot": "commemoration-hierarch",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "commemoration-hierarch"
+      ],
+      "source_order": 20,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: “Among the first remember”, the pope and bishops by name",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-anaphora-commemoration-hierarch",
+      "text_sha256": "dd6989fe26a6dd93803d425752ac287954a04036ebeb64ac8ba32cac9969cf93",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.intercession-city",
+      "slot": "intercession-city",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "intercession-city"
+      ],
+      "source_order": 21,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: prayer for this city",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          17,
+          17
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-anaphora-intercession-city",
+      "text_sha256": "5fe48d5734bb19e1ee14d6cb737599d668069d8f559ae13bfc63ae2e1600e606",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.closing-ekphonesis",
+      "slot": "closing-ekphonesis",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "closing-ekphonesis"
+      ],
+      "source_order": 22,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: closing praise",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          17,
+          17
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-anaphora-closing-ekphonesis",
+      "text_sha256": "f0cca34a15b81facaa01079198325f079ccbba4dfeb8d9a32387f6546199a26d",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.pre-communion.elevation",
+      "slot": "holy-things-for-the-holy",
+      "native_path": [
+        "chrysostom",
+        "communion",
+        "holy-things-for-the-holy"
+      ],
+      "source_order": 23,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "“Holy things for the holy”",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          18,
+          19
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-communion-holy-things-for-the-holy",
+      "text_sha256": "93ed09b307d1a06ac6e799bd69e05bdd6295f02c6ad55497f7310ebb670a40db",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.fraction",
+      "slot": "fraction",
+      "native_path": [
+        "chrysostom",
+        "communion",
+        "fraction"
+      ],
+      "source_order": 24,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Breaking of the bread",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          19,
+          19
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-communion-fraction",
+      "text_sha256": "0fe02e6dcf3b2df0b735d65dfdfbe836c2ef05ee18fa9146975a1e47751c1024",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.commixture",
+      "slot": "commixture",
+      "native_path": [
+        "chrysostom",
+        "communion",
+        "commixture"
+      ],
+      "source_order": 25,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Putting the particle into the chalice",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          19,
+          20
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-communion-commixture",
+      "text_sha256": "07734391083e2df33dc19175c51d51aa51b80d403d15b35ada97e8d5b023fe62",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.communion.concelebrants",
+      "slot": "approach-of-the-clergy",
+      "native_path": [
+        "chrysostom",
+        "communion",
+        "approach-of-the-clergy"
+      ],
+      "source_order": 26,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Communion of the clergy: approach",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          20,
+          20
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-communion-approach-of-the-clergy",
+      "text_sha256": "88f3520b567f2d78fd6b6b784b60c6d545fbec965a1857f8388b1682b2397bb0",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.communion.deacon-bread",
+      "slot": "deacon-receives-the-body",
+      "native_path": [
+        "chrysostom",
+        "communion",
+        "deacon-receives-the-body"
+      ],
+      "source_order": 27,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Deacon receives the Body",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          20,
+          20
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-communion-deacon-receives-the-body",
+      "text_sha256": "f906ae583ac02b7d402725035435d7398f797cb373c979add4ef977156c705bc",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.communion.prayers",
+      "slot": "prayers-before-communion",
+      "native_path": [
+        "chrysostom",
+        "communion",
+        "prayers-before-communion"
+      ],
+      "source_order": 28,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Prayers before communion",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          20,
+          21
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-communion-prayers-before-communion",
+      "text_sha256": "73f93302a384dcef209f5c31b31a4bfdd0a64faf6ce7d1b86b5d1e63121b1e30",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.communion.priest-bread",
+      "slot": "priest-receives-the-body",
+      "native_path": [
+        "chrysostom",
+        "communion",
+        "priest-receives-the-body"
+      ],
+      "source_order": 29,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Priest receives the Body",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          21,
+          22
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-communion-priest-receives-the-body",
+      "text_sha256": "53e7f5eb462351cc4b1cdff4148869bd483da1975127ba2668deb72d9e29f137",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.communion.priest-chalice",
+      "slot": "priest-receives-the-blood",
+      "native_path": [
+        "chrysostom",
+        "communion",
+        "priest-receives-the-blood"
+      ],
+      "source_order": 30,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Priest receives the Blood",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          22,
+          22
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-communion-priest-receives-the-blood",
+      "text_sha256": "723f35459eee2d3b8124d67aec12190ae0ae9f4b87f258209f33ed52303e7672",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.communion.deacon-chalice",
+      "slot": "deacon-receives-the-blood",
+      "native_path": [
+        "chrysostom",
+        "communion",
+        "deacon-receives-the-blood"
+      ],
+      "source_order": 31,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Deacon receives the Blood",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          22,
+          22
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-communion-deacon-receives-the-blood",
+      "text_sha256": "39662bbfe977c06001464d42bf92cda0b2f43ae5e9a3a904c5ca094640a62091",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.communion.wiping",
+      "slot": "wiping-of-the-diskos",
+      "native_path": [
+        "chrysostom",
+        "communion",
+        "wiping-of-the-diskos"
+      ],
+      "source_order": 32,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "rubric",
+      "title": "Wiping of the diskos into the chalice",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          22,
+          23
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-communion-wiping-of-the-diskos",
+      "text_sha256": "4efeaf05527c6441b444569977c0bf10d6a11eba6fa25795dc5f0349665a4792",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.communion.invitation",
+      "slot": "invitation-to-the-people",
+      "native_path": [
+        "chrysostom",
+        "communion",
+        "invitation-to-the-people"
+      ],
+      "source_order": 33,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Invitation to the people",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          23,
+          23
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-communion-invitation-to-the-people",
+      "text_sha256": "e2d2317a1e46014c238946bdc6c62b91ffc349f10bbe6d2798dd6daf02ab76f8",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.communion.people",
+      "slot": "communion-of-the-people",
+      "native_path": [
+        "chrysostom",
+        "communion",
+        "communion-of-the-people"
+      ],
+      "source_order": 34,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Communion of the people",
+      "witness_id": "lviv-1930-pages",
+      "witness_pages": [
+        [
+          23,
+          23
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-communion-communion-of-the-people",
+      "text_sha256": "fa4b99b0c5e1c1ece667da4c5ac86050924e919ad758b888b66bec567fbf37c9",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1930-lviv-mikron.chrysostom-facsimile-e510e08c",
+      "verified_against_artifact_sha256": "e510e08c0c21553be02b73a3d745cacc3db0a8d2624f3a3dc4b2f77dbebe616a"
+    }
+  ]
+}

@@ -575,7 +575,21 @@ consecutive `A`/`B`/`C` rows, and published editions inside a provider cell are
 prefixed inline with their Lectionary cycle (`Year A:`, `Year B:`, `Year C:`,
 separated by `<br>` when a provider has multiple cycles for the same Sunday),
 leaving unpublished cells `Planned` (and `Planned with Easter Sunday` for the
-Easter Vigil). A hidden
+Easter Vigil). On 2026-12-25 the maintainer refined both rites' propers tables
+together: cycle-invariant solemnities (`Nativity of the Lord`, `Mary, the Holy
+Mother of God`, `Epiphany of the Lord`) use uniform `Years A, B, and C`
+(`Años A, B y C`) prefixes across all populated providers with concise Mass-form
+labels (`Vigil`, `Night`, `Dawn`, `Day` / `Vigilia`, `Noche`, `Aurora`, `Día`);
+the postconciliar replacement and fixed-solemnity sub-tables drop internal
+`PC-R`/`PC-G` ID columns in favor of fixed civil dates in the celebration name
+(matching 1962 `F01`–`F03`); and `tools/public-alpha` derives per-entry cycle
+metadata from resolved leaf slugs, hoists row-uniform cycle tags once onto the
+celebration title cell, adds build-time season dividers, and progressively
+enhances the postconciliar Sunday table with a four-button segmented cycle bar
+(`All | Year A | Year B | Year C`, defaulting to `All`, synced via `?cycle=`)
+plus collapsible summary bands for streaks of five or more consecutive
+`Planned` rows across both rites (`release/public-alpha/assets/propers-table.js`).
+A hidden
 stable-publication marker retains ownership for held work whose reader cell
 is plain text; it never replaces a released artifact's visible link.
 Title cells remain unlinked bold text.
@@ -599,7 +613,10 @@ catalog link itself carries `?print=1` so a plain primary click triggers
 in-place native PDF generation directly instead of landing on a stub page whose
 only action is **Generate PDF**; modified/new-tab clicks and non-JavaScript
 browsers still fall back to the edition's thin `print/` page. A proper names
-its outputs by declared role (**Full Study Guide**, **Synthesis**, **Homily**);
+its outputs by declared role — **Study**, **Synthesis**, **Homily** (Spanish:
+**Estudio**, **Síntesis**, **Homilía**) inside propers catalogue tables
+(2026-12-25, keeping **Full Study Guide** / **Estudio completo** on the
+publication reader page and noting the shorthand above the table);
 any other output keeps a descriptive label (a title, `Booklet`, `Treatise`,
 `At a Glance`), with PDF-only descriptive links marked `PDF` and bare format
 labels such as `PDF` rendering as **Generate PDF** (or **Read** when a web
@@ -608,7 +625,7 @@ catalog rows to stub `print/` pages. The publisher derives each rendered cell
 from the catalog source (`catalogue_document_link` in `tools/public-alpha`), so
 a legacy `[PDF](../pdf/…)` link and the `[Read](../web/…)` link beside it
 render as one link; new rows may name the reader routes directly, as in
-`[Full Study Guide](../web/…) · [Synthesis](../web/…-synthesis.html)`. Table
+`[Study](../web/…) · [Synthesis](../web/…-synthesis.html)`. Table
 presentation is owned by
 [corpus-browser-vision.md](corpus-browser-vision.md#tables).
 

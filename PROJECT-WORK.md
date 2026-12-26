@@ -5,7 +5,80 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-22.
+Last reconciled: 2026-12-26.
+
+## Local integration on 26 December 2026
+
+The local merge of `origin/main` into `feature/triptych/propers` retains the
+earlier Claude research for 1962 numbers 06, 08 and 11 and the U.S. Holy
+Family, Year B. These four sets remain research only. For subsequent work
+on those guides consult the 25 December handoff below.
+
+## Where every workspace stopped, 25 December 2026
+
+All local work resumes in the `wt` workspace `triptych/main`; the others are to
+be deleted. The
+[handoff](workflows/handoffs/triptych-workspaces-2026-12-25/README.md) says where
+each stopped and what to do next. Fifteen guides are unfinished: nine by Claude,
+on local branches of that workspace, and six by Codex, as research on `main`.
+Read it before starting any of them.
+
+## Missal reader: three Missals, one reader, 24 December 2026
+
+The workspace branch `feature/missal-reader` was reconciled with `main` and
+prepared for publication on the maintainer's direction of 24 December 2026.
+Commit messages carry the detail; this entry records the state and what is open.
+
+**The page.**
+- One toolbar, one Settings panel, a remembered place, and recovery when a
+  file fails to load. A Mass is fetched alone, not in a pack of thirty.
+- Read, Missal, Study and Compare use a reader's words. Sources, rights and
+  collation notes stand once, or in Study.
+- A Mass can be found by its everyday name, opened without a date, and joined
+  by links to the blessing before it. Compare opens on every day.
+- The Order of Mass has its own page for every rite held here.
+- A real choice of the Missal is asked, never made for the reader. A
+  source-defined principal Mass opens by itself.
+- The short ending of a prayer opens the whole one.
+
+**The pre-1955 Missal.** Holy Week from the Bonn printing; candles, ashes and
+palms; the twelve Prophecies; commemorations, second and third prayers and the
+last Gospel; the Creed and Preface by what is commemorated; the Commons, the
+votive Masses, the Masses for the dead and the Nuptial Mass.
+
+**The 1962 Missal.** Its own sung Propers with old English; an English text for
+every text shown; blessing of candles; the occasional prayers; the Good Friday
+Communion rite.
+
+**The present Missal.** Latin from older printings where the words agree; English
+for the prayers that had Latin only; the great days in the order of their rites;
+a memorial in Lent gives only its Collect. The approved English of the Missal
+and of the Lectionary stays out (G21).
+
+**How texts were checked.** Latin was read against page images, and a second AI
+agent read samples or whole batches with planted errors; the records say which.
+Study English was made and reviewed by AI agents only. No human has reviewed it.
+
+**A fault found and repaired on the branch.** Sixteen Communion Antiphons of the
+present Missal had received another antiphon's words. They never reached `main`.
+`tools/check-calendar-masses` now refuses a text that contradicts the recorded
+opening words of its place.
+
+**Open, for the maintainer.**
+- The participation-aid review was due by 29 November 2026 and is not complete.
+  Its evidence was refreshed on 24 December 2026; the fail-closed gate stands.
+- Whether complete lists of the 1981 Lectionary's reading references may be held
+  for weddings, funerals, other special Masses and the remaining Commons.
+- Whether the check `_finite_20261029_claims` may let through the twenty prayers
+  of 1932–1950 whose wording is that of an older text.
+- Near matches between the 2002 Missal and older books, for a decision on words.
+- Whether the Latin day titles read in the 2002 Missal, 350 of them, may be
+  published. Until then the present Missal shows the English title there.
+
+**Open, for later work.** Written-out endings for prayers without a recorded one;
+Spanish for the older Missals' Propers; accents in some 230 older texts; sixteen
+unresolved saints' chants of 1962; texts of a wedding anniversary; an independent
+reading of the 1570 Canon.
 
 ## From the Epiphany Vigil to the First Sunday of Lent in 2027
 
@@ -1512,12 +1585,6 @@ accepted. A usage limit had stopped the first seven English runs in research on
 16 December. Their records were carried onto current `main` on 23 December and
 version 23 runs, which a version 22 run cannot become, verify them afresh.
 
-**Stopped on 23 December at the maintainer's request, for another agent to
-continue.** No guide has a study yet and none is accepted. The
-[handoff](workflows/handoffs/claude-christmas-propers-2026-12-23/README.md)
-records where each run stands, what the merged branch still needs, and the
-shared-record errors that await a decision.
-
 ## Reconciliation of Spanish Waves 6–8 with main, 16 December 2026
 
 <!-- promised-deliverable: gpt-es-studies-6-8-main-2026-12-16 -->
@@ -2204,6 +2271,84 @@ checked each reader body at 390 and 1440 CSS pixels. The PDF raster review
 tool could not establish available memory, so these are print proofs.
 The shared checks are recorded with the other Spanish editions above.
 The integration record above tracks the move to the public branch.
+
+## Claude U.S. Spanish second wave, 14 December 2026
+
+<!-- promised-deliverable: claude-es-second-wave-main-2026-12-23 -->
+<!-- promised-deliverable: claude-es-pc-s04-advent-year-b-2026-12-20 -->
+<!-- promised-deliverable: claude-es-pc-s03-advent-year-b-2026-12-13 -->
+<!-- promised-deliverable: claude-es-pc-christmas-handbook-2026-12-14 -->
+<!-- promised-deliverable: claude-es-1962-advent-handbook-2026-12-14 -->
+<!-- promised-deliverable: claude-es-1962-christmas-handbook-2026-12-14 -->
+<!-- promised-deliverable: claude-es-guadalupe-2026-12-14 -->
+
+**Four of the six works are installed on `feature/triptych/spanish`; the two
+Sunday studies are in production; nothing is pushed.** On 2026-12-14
+the maintainer asked for Claude's next wave of U.S. Spanish editions, chosen
+from the Spanish shelves' Claude cells that are still planned and whose
+English Claude counterpart is accepted:
+- the postconciliar Fourth and Third Sundays of Advent, Year B (`pc-s04` for
+  20 December, then `pc-s03` for 13 December), as `proper-study` v22 runs
+  seeded with the handoffs in `workflows/handoffs/spanish-advent-2026-12-14/`;
+- the postconciliar Christmas handbook;
+- the 1962 Christmas handbook, and the 1962 Advent handbook (added the same
+  day; Claude has no English postconciliar Advent handbook to pair with);
+- the Guadalupe apparition study, the first Spanish Mariology work, for which
+  `guidance/theology/mariology.md` gained its Spanish provision.
+
+The authorization and its terms are in
+`guidance/liturgy/propers-production-plan.md`. Each work is written natively in
+Spanish with its English counterpart's section architecture, reviewed cold by
+fresh readers, and installed with its reader and Claude catalog cell.
+On 23 December the maintainer asked for the wave to be rebased onto current
+`main`, completed and pushed there.
+
+### The four reviewed works
+
+| Work | Cold reviews | Print pages |
+| --- | --- | ---: |
+| 1962 Advent handbook | 3; the third passed | 54 |
+| 1962 Christmas handbook | 3; the third passed | 49 |
+| Postconciliar Christmas handbook | 5; the fifth, a check of the last repair, passed | 44 |
+| Guadalupe study | 6; the sixth, a check of the last repair, passed | 54 |
+
+Each leaf's `research/cold-review.md` records the findings and what was done.
+Two later commits changed reviewed text. `dd6f1a527b` sets one heading's century
+numeral in capitals in the 1962 Christmas handbook and in the Guadalupe study,
+because the print font has no bold small capitals. `bcec332000` fixes the last
+Guadalupe reviewer's two advisory findings in §80 and §90.
+
+On 23 December the branch was rebased from `4780cabf62` onto `fa82dc30d0`. The
+four leaves are byte for byte what they were before it. The review records cite
+the commits their reviewers read, which the rebase rewrote:
+
+| Cited | Now | | Cited | Now |
+| --- | --- | --- | --- | --- |
+| `08e3bc69ff` | `c0ddbc61fb` | | `b3ffb98b9d` | `14db5084bf` |
+| `147576267b` | `f6536b4c61` | | `3e2706d82d` | `25cdb1f93a` |
+| `593c994ff1` | `4b733af6ce` | | `2a904b6bea` | `44776ed3ad` |
+| `fbc7696aa0` | `02c1a1c8f8` | | `92b7c8aff2` | `2746d26a29` |
+| `a4e2f05ff0` | `4174ed3aea` | | `ccc48c2e40` | `425179d219` |
+| `429b0ce8a8` | `4076dd98b3` | | `b176e751d1` | `0dae1d44f9` |
+| `bf7967acd8` | `8a03e94302` | | `9a91feeed7` | `dd6f1a527b` |
+| `17c40782a5` | `0351e89043` | | | |
+
+`22151ae442`, `be7af33936` and `fc3458448d` are first drafts from before an
+earlier rebase. The records name the commit each one became.
+
+The four readers were converted and inspected again on `main`'s current
+converter and stylesheets at 390 and 1,440 pixels. Every fragment link resolved
+and no page overflowed. Three conversions match last week's bytes. Guadalupe's
+differs only because the converter now keeps the `[…]` that opens four of its
+block quotations. All four editions compiled through
+`tools/native-print-compile`. No print-layout review was part of the request.
+
+### The two Sunday studies
+
+Their version-22 runs stopped on 16 December, after two research reviews each
+had asked for changes. The engine is now at version 23 and cannot advance them.
+New version-23 runs start from the recovered research and source records, which
+count as evidence and not as acceptance.
 
 ## Spanish (es-US) reconciliation, Gemini library, and GPT/Claude scholarly upgrade, 14 December 2026
 
@@ -12521,6 +12666,34 @@ and a subway-map visualizer over the same evidence. The workspace target is
 authorized rebasing this work and pushing it to `main`, including the automatic
 Pages deployment attempt that a main push triggers.
 The full project remains **in progress**.
+
+**Cold review, rebuilt page and research, 23 and 24 December 2026: local commits only.**
+The maintainer asked for a rebase on `main`, a cold review of the whole timeline,
+deep research across every rite in communion with Rome, and Git diffs that show how
+the Mass changed; later the same day, for lighter jobs and for no tests, builds or
+site-wide tools while research was under way. The
+[report](workflows/reviews/missal-preeminence-2026-12-23/REPORT.md) holds the
+findings, the checks, the open points and the decisions left to the maintainer.
+
+- **Page.** History opens on one table: each reform across the parts of the Mass,
+  with the words that changed. Three more pages compare two books, find a Church's
+  books and follow one prayer from rite to rite. 2,467 sentences on 66 pages each
+  name their record; 100 stories join them across rites.
+- **Records.** 70 dossiers hold 370 traditions, 1,736 stages (79 provisional), 1,534
+  transitions and 551 declared gaps; 287 typed relationships; 219 Latin and 235
+  Eastern acts; 71 checked texts in the timeline. No Missal is transcribed whole.
+- **Git history.** `ORDO-MISSAE.txt` in the generated repository changes at twelve
+  acts from 1570 to 1970. The build stops when a state and the act graph credit
+  different acts.
+- **Independent checks.** Seven checks by AI models that had not written the
+  sentences, and one comparison of `docs/catholic-rites-history.md` with the
+  records; every finding was corrected or reworded. No person has read them.
+- **Not pushed.** `origin/feature/missal-timeline` holds 36 older commits that this
+  line replaces, so an ordinary push is refused. Five offline evidence packs (0030
+  to 0034) lie only in the workspace and must be uploaded before it is removed.
+
+The full project remains **in progress**: whole-book texts, the declared gaps and the
+withheld words of 1955 to 1969 stay open.
 
 **Cold review, all-six-tradition native constituents, Visual Diff Studio & `main` reconciliation, 25 November 2026.**
 The [cold review report](workflows/reviews/missal-cold-review-2026-11-25/REPORT.md)

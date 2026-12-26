@@ -1,0 +1,46 @@
+[document]
+type = "novena-v1"
+title-page = "companion"
+pdftitle = "La primera novena: de la Ascensión a Pentecostés — Devocionario diario"
+pdfsubject = "Devocionario diario condensado con salmos, himnos y oraciones recibidas en latín y español para la novena de Pentecostés"
+title = "La primera novena: de la Ascensión a Pentecostés"
+subtitle = "Nueve días de salmos, himnos y oraciones recibidas en latín y español"
+guide-title = "La primera novena: de la Ascensión a Pentecostés"
+note = "Devocionario condensado de uso privado con oraciones recibidas de dominio público; no es un libro litúrgico oficial."
+
+[document.main]
+preamble = [
+  '\input{devotions/es-us/novenas/shared/recitation-companion-format}',
+]
+body = [
+  "sections/01-orden-y-oraciones-comunes",
+  "sections/02-nueve-dias",
+  "sections/03-secuencia-y-oraciones-historicas",
+]
+appendices = [
+  "appendices/90-alcance-y-estado",
+]
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "daily-prayers"
+data = "src/gemini/devotions/es-us/novenas/00-ascension-to-pentecost/prayers/day-*.tex"
+
+[[structure]]
+role = "common-prayers"
+data = "src/gemini/devotions/es-us/novenas/00-ascension-to-pentecost/prayers/oraciones-comunes.tex"
+
+[[structure]]
+role = "common-prayers"
+data = "src/gemini/devotions/es-us/novenas/00-ascension-to-pentecost/prayers/veni-creator.tex"
+
+[[structure]]
+role = "common-prayers"
+data = "src/gemini/devotions/es-us/novenas/00-ascension-to-pentecost/prayers/veni-sancte.tex"
+
+[[structure]]
+role = "common-prayers"
+data = "src/gemini/devotions/es-us/novenas/00-ascension-to-pentecost/prayers/oraciones-misal-historico.tex"

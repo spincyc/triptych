@@ -17,6 +17,7 @@ from pathlib import Path, PurePosixPath
 import re
 import sys
 
+import _everyday_names
 from _indexed_source_library import indexed_records
 from _proper_latin import reading_records
 from _calendars import verified_parse_cache
@@ -49,6 +50,15 @@ def _route(relative):
             or any(part in {"", ".", ".."} for part in relative.split("/"))):
         raise ValueError("unsafe reader product path")
     return relative
+
+
+def _logical(value):
+    """The site packs its large files; here each is a plain logical record."""
+    if isinstance(value, dict):
+        return {key: _logical(one) for key, one in value.items()}
+    if isinstance(value, list):
+        return [_logical(one) for one in value]
+    return value.removesuffix(".gz") if isinstance(value, str) and value.startswith("structure/") else value
 
 
 @contextmanager
@@ -116,7 +126,8 @@ def build_reader_indexes(root: Path, index=None) -> dict[str, bytes]:
         for name in names:
             structure = propers.calendar_structure(calendars, name, tokens)
             files[f"src/index/propers/{name}.json"] = _json(_skeleton(structure))
-            files[f"src/index/propers/search/{name}.json"] = _json(propers.search_structure(structure))
+            files[f"src/index/propers/search/{name}.json"] = _json(propers.search_structure(
+                structure, _everyday_names.names_of(calendars, structure, names)))
             if propers.contributed_bodies(structure) <= 0:
                 continue  # placeholder or inherited-only: data, never an offered missal
             offers.append({"id": name, "edition": structure["edition"],
@@ -143,9 +154,10 @@ def build_reader_indexes(root: Path, index=None) -> dict[str, bytes]:
         manifests = {
             "bibles.json": bible.manifest_document(servable),
             "structure/propers/index.json": {"default": propers.LANDING_MISSAL, "missals": offers},
-            "structure/calendar/index.json": days.index_document(indexes, 2020, 2120),
+            "structure/calendar/index.json": _logical(days.index_document(indexes)),
             "structure/rubrics/index.json": rubrics.index_document(built_rubrics),
-            "structure/ordinary/index.json": ordinary.index_file(built_ordinary),
+            "structure/ordinary/index.json": _logical(ordinary.index_file(built_ordinary)),
+            "structure/ordinary/editions.json": _logical(ordinary.editions_file(built_ordinary)),
         }
         for one in built_ordinary:
             rites = ordinary.proper_rites_structure(one)
@@ -174,7 +186,8 @@ def resolve(relative: str, root: Path, index) -> bytes | None:
     relative, root = _route(relative), Path(root)
     if relative == "bibles.json" or relative in {
             "structure/propers/index.json", "structure/calendar/index.json",
-            "structure/rubrics/index.json", "structure/ordinary/index.json"}:
+            "structure/rubrics/index.json", "structure/ordinary/index.json",
+            "structure/ordinary/editions.json"}:
         return _json(json.loads(index.read(MANIFESTS))[relative])
     if re.fullmatch(rf"structure/ordinary/{_SLUG}-rites\.json", relative):
         manifests = json.loads(index.read(MANIFESTS))
@@ -230,12 +243,13 @@ def resolve(relative: str, root: Path, index) -> bytes | None:
                           "generation": header["generation"], "mass": selected["masses"][0]})
         if year:
             owner, civil_year = _tool("calendar-days"), int(year[2])
-            span = json.loads(index.read(MANIFESTS))["structure/calendar/index.json"]["span"]
-            if not span["first"] <= civil_year <= span["last"]:
+            rows = json.loads(index.read(MANIFESTS))["structure/calendar/index.json"]["calendars"]
+            years = {row["calendar"]: row["civil_years"] for row in rows}.get(year[1])
+            if years is None or not years["first"] <= civil_year <= years["last"]:
                 raise ValueError("civil year is outside the indexed calendar span")
             payloads, _ = owner.structure_projection({year[1]: owner.load_calendar(calendars, year[1])},
                                                      civil_year, civil_year)
-            return owner.serialise_year(payloads[Path(year[1]) / f"{civil_year}.json"]).encode()
+            return owner.serialise_year(payloads[Path(year[1]) / owner.year_name(civil_year)]).encode()
         if rubric:
             owner = _tool("calendar-rubrics")
             payloads, problems, _ = owner.build(calendars, rubric[1])

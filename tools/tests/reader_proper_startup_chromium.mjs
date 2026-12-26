@@ -103,7 +103,7 @@ try {
     assert.equal(counts.has('/src/web/data/structure/propers/roman-1962.json.gz') ||
       counts.has('/src/web/data/structure/propers/roman-1962.json'),false,
       'a valid bounded Read link retains its selected-Mass path');
-    assert.equal(counts.has('/src/web/data/structure/ordinary/roman-1962.json'),false,
+    assert.equal(counts.has('/src/web/data/structure/ordinary/roman-1962.json.gz'),false,
       'Read does not warm Ordinary text');
     checks++;
   }

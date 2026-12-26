@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223.occasional-parts-study-en"
+edition_id = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223"
+artifact_type = "project-study-translation"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "project-created"
+rights_jurisdiction = "United States"
+rights_basis = "New Triptych-authored study English under CC BY 4.0, translated from the public-domain Latin of the 1922 Missal. Not an approved liturgical translation."
+provenance = "Translated on 2026-12-23 from the 1922 Mame Latin, printed pp. 150*, 151* and lxxiv. The 1962 Missal has the same Latin for the rubrics rubrica-repetitur-asperges, rubrica-repetitur-vidi-aquam, rubrica-finita-antiphona, rubrica-domine and rubrica-distributio, and shares these rows. The page images of the 1945 Lasance missal (printed p. 753) and of the 1925 Lefebvre missal (printed pp. 28 and 71-72) were read first: both print short directions of their own there and neither translates these rubrics. No other English was used. No human review or liturgical approval is claimed."
+retrieved = "2026-12-23"
+sha256 = "d4b9663842c447d69e1825c1cfef9cfa2d1484e95038a5fc2818470acb8b7735"
+byte_size = 3437
+path = "src/sources/works/triptych/roman-1962-ordinary-study-english-20261223/editions/2026-12-23-study-english/artifacts/occasional-parts-study-en/text.tsv"
+encoding = "utf-8"
+indexable = true
+projected_from = ["artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223"]
+transformation = "Translate each Latin rubric or heading whole for study; add no word, date or discipline that the Latin does not state. The first words by which a rubric names a chant or psalm stay in Latin."
+notes = "One row for each Latin rubric. Readers must label it as project study English and not offer it for recitation."

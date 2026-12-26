@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.occasional-parts-en-20261223"
+edition_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Historical human English of a lay hand missal. 1925 is an edition-identification inference; the 20 January 1927 accession stamp independently bounds publication before 1931, so the printed words are public domain in the United States. The translator is unnamed."
+provenance = "Read on 2026-12-23 on the page images of the registered PDF (sha256 28c9046c5acfa19297ab9aeaa14ac4f8d8fcffab1307b51215b94fa4ca6172a2), artifact PDF pages 39, 62, 105, 106, 111 and 112. A separate agent transcribed the same passages from the page images without seeing this text, and the words agree. Receipt: workflows/reviews/mass-occasional-parts-second-reading-2026-12-23/receipt.json. No person has reviewed the text."
+retrieved = "2026-12-23"
+sha256 = "1df09177815ebcf0152af1f08de4e4e382f16a370a6249fcfa7debb93c408f18"
+byte_size = 4153
+path = "src/sources/works/gaspar-lefebvre/daily-missal-with-vespers/editions/saint-andre-lohmann-1925/artifacts/occasional-parts-en-20261223/text.tsv"
+encoding = "utf-8"
+indexable = true
+derived_from = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+transformation = "Join physical wraps and line-end hyphens. Keep the printed words, capitals and pointing, and the versicle and response signs inside a prayer. Leave out the label 'Ant.', the sign that only opens a prayer, and the cue for repeating the antiphon. Cut rows only at printed divisions."
+notes = "English for the Antiphon Vidi aquam, the Communion of the faithful and the prayers after Low Mass. A hand missal for the laity, not an approved liturgical translation. The scan bytes are not reproduced."

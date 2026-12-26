@@ -163,6 +163,47 @@ class CatenaExcerptReadingTests(unittest.IsolatedAsyncioTestCase):
                     self.assertFalse(shown(reader))
                     self.assertTrue(shown(owner.query_one("#catena-chain-list")))
 
+    def test_what_a_reader_must_know_stands_before_the_words_and_the_date_is_the_recorded_one(self):
+        from types import SimpleNamespace
+        from lectern.surfaces.catena import Catena
+
+        said = {"date_text": "c. 190–215", "standing_note": "Not received as a Father.",
+                "quality_note": "Machine-read and not corrected", "translation_kind": "machine",
+                "credit": "Machine translation by Claude (Anthropic)"}
+        source = {**self.fragment(ident="passage.fixture.source"), "language": "la", "chip": "Latin — the author’s own",
+                  "standing_note": said["standing_note"], "date_text": said["date_text"]}
+        english = {**self.fragment(date=190), **said}
+        source["englishVersions"] = [{"fragment": english, "coverage": "whole", "basis": "Section 3.", "label": ""}]
+        surface = SimpleNamespace(english_offer=Catena.english_offer, version_label=Catena.version_label)
+        body = {"missing": False, "said": "The words.", "blocks": []}
+
+        def shown(fragment, **more):
+            return str(Catena._build_reading_sections(surface, fragment, body, **more)[5].content())
+
+        text = shown(english)
+        self.assertIn("Commentator · c. 190–215 · ", text)
+        for note in (said["standing_note"], said["credit"] + ".", said["quality_note"] + "."):
+            self.assertEqual(text.count(note), 1)
+            self.assertLess(text.index(note), text.index("The words."))
+        self.assertNotIn("Translated by", text, "the credit has already named the translator")
+        pair = shown(source, english_version=source["englishVersions"][0], english_body=body)
+        self.assertEqual(pair.count(said["standing_note"]), 1, "the author is the same for both versions")
+        self.assertLess(pair.index("whole passage · machine translation"), pair.index(said["quality_note"]))
+        self.assertLess(pair.index(said["quality_note"]), pair.rindex("The words."))
+        row = lambda fragment: str(Catena._fragment_row(
+            surface, fragment, listing_width=80, show_author=True).content())
+        self.assertIn("Commentator c. 190–215", row(english))
+        self.assertIn("[en machine]", row(english))
+        self.assertIn("[+en machine]", row(source))
+        source["englishVersions"].append(
+            {"fragment": {**english, "translation_kind": "human"}, "coverage": "whole", "basis": "", "label": ""})
+        self.assertIn("[+en]", row(source), "one of the two is a person's")
+        # Two works of one year, one of them dated only roughly, stand under two dates.
+        self.assertEqual(Catena.groups([english, {**english, "date_text": ""}]), [[0], [1]])
+        undated = {**english, "date": None, "date_text": "", "composition_date_status": "unestablished",
+                   "first_published": "1614"}
+        self.assertIn("undated · first published 1614", shown(undated))
+
     async def test_without_matching_excerpts_full_fragment_remains_available(self):
         from lectern.app import TriptychApp
         from lectern.surfaces.catena import Catena

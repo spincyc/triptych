@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223"
+edition_id = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Only Latin already printed in the 1922 Tours Mame Missale Romanum is transcribed (published before 1931, public domain in the United States). Faithful transcription adds no authorship and is excluded from Triptych CC BY 4.0."
+provenance = "Read on 2026-12-23 on the page images of the registered Mame 1922 PDF (sha256 9873693a2937c6a573ed050351b30c545b7464b87b06390785e504fb0aac7005), artifact PDF pages 84, 1028 and 1029. Compared with the registered Bonn printing (sha256 b676ce5c9598b434ac6b356dd48a49c7e864deb49a45480db1f2a5068738ca1d), PDF pages 73, 1112 and 1113. A separate agent transcribed the same passages from the page images without seeing this text, and the words agree. Receipt: workflows/reviews/mass-occasional-parts-second-reading-2026-12-23/receipt.json. No person has reviewed the text."
+retrieved = "2026-12-23"
+sha256 = "d5c1e933829e6284cab19298164c08fe7a1c52733948a328fd626c278e155198"
+byte_size = 5852
+path = "src/sources/works/catholic-church/missale-romanum/editions/1922-tours-mame-editio-quarta-iuxta-typicam/artifacts/occasional-parts-latin-20261223/text.tsv"
+encoding = "utf-8"
+indexable = true
+derived_from = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+transformation = "Join physical wraps and line-end hyphens, and close the space before colons and semicolons. Set decorative initials and small capitals in normal capitals. Keep the printed words, accents, j spellings, ligatures, pointing, paragraph signs, versicle and response signs and abbreviations. Leave out the label 'Ant.' before a sung antiphon, the asterisk of the intonation, the red title 'Oratio' and the paragraph number 6. Two rows repeat the first versicle and response without the bracketed '(T. P. allelúja)'; their notes say so. Cut rows only at printed divisions."
+notes = "The sprinkling with holy water before Mass on Sundays, and the Communion of the faithful from the Ritus servandus. The Missal prints both apart from the Ordo Missæ. No word is supplied, repaired or expanded."

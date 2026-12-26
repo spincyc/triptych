@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v24
+WORKFLOW_DIGEST: a9ad3266dd87928c1db2cfdb7b4dee20cec7a5c07b8d1e20fe064190ef84d823
+RUN_ID: c3a7f3ae92330242
+COMMIT: 3e73679d11e48be8cf0720b93dc8f890823ca5c9
+STAGE: study-preflight
+ITERATION: 0
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-01","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc","provider":"claude","research_handoff":"workflows/handoffs/claude-christmas-propers-2026-12-23/s07.md"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: []
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

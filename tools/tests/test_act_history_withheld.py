@@ -433,9 +433,11 @@ class EmittedReadmeTests(unittest.TestCase):
     def setUp(self):
         self.tool = load_tool()
 
-    def readme(self, source):
+    def readme(self, source, drop_withheld=False):
         """The README of the slice's first line, as `emit` writes it into a tree."""
         data = self.tool.load(source)
+        if drop_withheld:
+            data = {**data, "departures": [row for row in data["departures"] if not row.get("withheld")]}
         acts = self.tool.indexed(data["acts"], "id", "acts")
         first = acts[self.tool.topological(acts)[0]]
         lines = self.tool.indexed(data["lines"], "id", "lines")
@@ -488,13 +490,14 @@ class EmittedReadmeTests(unittest.TestCase):
     def test_a_slice_that_withholds_nothing_prints_no_withholding_paragraph(self):
         """The other direction, and the one a careless renderer gets wrong.
 
-        roman-holy-week declares no `[withheld]` table at all. Telling its reader
-        that unit words are missing on purpose would assert a position the rows
-        do not hold, so the README must say instead that the silence IS a
-        silence. That is independent of an unresolved physical witness whose
-        words are not carried in the units.
+        The one row of roman-holy-week that withholds its words, the prayer of
+        1959, is taken out first. Telling the reader of what is left that unit
+        words are missing on purpose would assert a position the rows do not
+        hold, so the README must say instead that the silence IS a silence.
+        That is independent of an unresolved physical witness whose words are
+        not carried in the units.
         """
-        data, readme = self.readme(HOLY_WEEK)
+        data, readme = self.readme(HOLY_WEEK, drop_withheld=True)
         self.assertFalse(any(row.get("withheld")
                              for table in ("units", "departures", "interpretations")
                              for row in data.get(table, [])))

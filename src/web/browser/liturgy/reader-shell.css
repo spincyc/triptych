@@ -7,6 +7,9 @@
   --reader-safe-left: env(safe-area-inset-left, 0px);
 }
 
+/* The site's skip link sits under the reader's masthead (75) and dock (80). */
+body .skip-link.skip-link:focus { z-index: 95; }
+
 html {
   scroll-padding-block: 1rem calc(var(--reader-shell-height) + var(--reader-safe-bottom) + 1rem);
 }
@@ -126,6 +129,7 @@ html {
 .date-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.45rem; margin-bottom: 1rem; }
 .date-steps button { white-space: normal; cursor: pointer; }
 .surface-note { margin: 0.85rem 0 0; color: var(--ink-faint); font: 0.8rem/1.5 var(--sans); }
+.reader-ways { margin: 0; color: var(--ink-faint); font: 0.8rem/1.9 var(--sans); }
 
 .semantic-contents { display: grid; gap: 0.1rem; }
 .contents-division { margin: 0 0 0.35rem; color: var(--section-ink); font: 700 0.7rem/1.3 var(--sans); letter-spacing: 0.08em; text-transform: uppercase; }
@@ -146,6 +150,46 @@ html {
 }
 .semantic-contents button::before { content: attr(data-ordinal); color: var(--ink-faint); font: 0.65rem/1.5 var(--sans); }
 .semantic-contents button[aria-current="location"] { border-left-color: var(--section-ink); background: var(--section-row); color: var(--section-ink); }
+
+.semantic-contents button[data-landmark] { padding-left: 1.15rem; font-size: 0.86rem; }
+
+/* The Mass being read stays in place, and dims only if its replacement is slow. */
+[data-reader-held] { opacity: 0.55; transition: opacity 200ms ease 250ms; }
+
+.reader-notice {
+  position: fixed;
+  z-index: 82;
+  right: max(1rem, var(--reader-safe-right));
+  bottom: calc(var(--reader-shell-height) + max(0.65rem, var(--reader-safe-bottom)) + 0.5rem);
+  left: max(1rem, var(--reader-safe-left));
+  width: min(calc(100% - 2rem), 37rem);
+  margin-inline: auto;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid var(--section-line);
+  border-left: 0.2rem solid var(--section-ink);
+  border-radius: 0.35rem;
+  background: var(--panel);
+  color: var(--ink);
+  box-shadow: 0 0.45rem 1.5rem rgb(40 30 20 / 18%);
+  font: 0.95rem/1.45 var(--sans);
+}
+.reader-notice[hidden] { display: none; }
+.reader-notice p { margin: 0; }
+.reader-recovery-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.7rem; }
+.reader-recovery {
+  min-height: 2.75rem;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--section-line);
+  border-radius: 0.25rem;
+  background: transparent;
+  color: var(--section-ink);
+  font: 600 0.92rem/1.25 var(--sans);
+  cursor: pointer;
+}
+.reader-recovery.is-primary { background: var(--section-row); }
+.reader-recovery:focus-visible { outline: 2px solid var(--section-ink); outline-offset: 2px; }
+.reader-refusal-detail { margin-top: 1rem; }
+.reader-refusal-detail summary { min-height: 2.75rem; padding-block: 0.7rem; cursor: pointer; }
 
 .mode-options { display: grid; gap: 0.4rem; }
 .mode-options button {
@@ -215,13 +259,23 @@ html {
   .date-steps button { padding-inline: 0.25rem; font-size: 0.88rem; }
 }
 
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  [data-reader-held] { transition: none; }
+}
 @media (forced-colors: active) {
-  .reader-actions, .reader-surface { border: 1px solid CanvasText; }
+  .reader-actions, .reader-surface, .reader-notice { border: 1px solid CanvasText; }
   .semantic-contents button[aria-current="location"] { border-left-color: Highlight; }
 }
 
 @media print {
   .reader-actions, .reader-surface { display: none !important; }
+  .reader-notice, .reader-status { display: none !important; }
   .reader-shell { min-height: 0; padding-bottom: 0; }
 }
+
+/* Each Mass a day offers opens on one press. */
+button.candidate-choice-option { justify-content: space-between; width: 100%; text-align: start; }
+button.candidate-choice-option::after { content: "›"; flex: none; margin-inline-start: auto; font-size: 1.2em; }
+button.candidate-choice-option small { flex: none; font: 0.76rem/1.3 var(--sans); }
+button.candidate-choice-option:focus-visible { outline: 2px solid var(--section-ink); outline-offset: 2px; }

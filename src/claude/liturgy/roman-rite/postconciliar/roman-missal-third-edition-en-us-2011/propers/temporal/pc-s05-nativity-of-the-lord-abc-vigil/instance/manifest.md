@@ -2,7 +2,7 @@
 
 **Full publication slug:** `pc-s05-nativity-of-the-lord-abc-vigil`
 **Provider:** Anthropic Claude
-**As of:** 2026-12-23 (context resolution of the `proper-study` v23 production, run `b770fda8da586ebf`, which checked this record against its witnesses; the research stage of the same run found nothing in it to change); first written 2026-12-16 by the research stage of the v22 run `e3dd5bd7419f92ff`
+**As of:** 2026-12-23, checked against its witnesses by the context resolution of run `73fdef372529b9c5` (`proper-study` v24), Claude Opus 5.6 (`claude-opus-5-6`), which changed no resolution in it. First written 2026-12-16 in run `e3dd5bd7419f92ff` (v22) and revised in run `b770fda8da586ebf` (v23)
 
 This is the authoritative identity and resolution record of the leaf. The
 witnesses behind each resolution, with their hashes and page locators, are in

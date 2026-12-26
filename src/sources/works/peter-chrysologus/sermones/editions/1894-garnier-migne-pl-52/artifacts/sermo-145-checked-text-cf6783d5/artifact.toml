@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.peter-chrysologus.sermones.1894-garnier-migne-pl-52.sermo-145-checked-text-cf6783d5"
+edition_id = "edition.peter-chrysologus.sermones.1894-garnier-migne-pl-52"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces one sermon as Migne's Patrologia Latina 52 prints it at Paris in 1894, before 1931, which is in the public domain in the United States (guidance/missals.md section 5). A faithful transcription adds no original authorship; none of Migne's editorial notes and nothing of the Internet Archive's delivery is reproduced."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-23 from the page images artifact.peter-chrysologus.sermones.1894-garnier-migne-pl-52.ia-leaf-n295-9f37b3d9 (sha256 9f37b3d9d6522f83c50308f2f6c86dde0e0d7fdbf3aaa1ff08ef1a9fa3dca61c, cols. 587-588), artifact.peter-chrysologus.sermones.1894-garnier-migne-pl-52.ia-leaf-n296-70edec8f (sha256 70edec8f644603d81bd0b8e43f27ec0b9f5a97fe1885c75d62f3bf1a9caa987e, cols. 589-590), artifact.peter-chrysologus.sermones.1894-garnier-migne-pl-52.ia-leaf-n297-173de972 (sha256 173de972618d557b581c219d8cee0433d1584f4e12e5680c69cdbe02d77b983b, cols. 591-592), read for the whole sermon. The retained optical text artifact.peter-chrysologus.sermones.1894-garnier-migne-pl-52.ia-djvu-ocr-098e5136 (lines 45629-45884) was used to find the place and was then compared word by word; where it differs, the page governs."
+retrieved = "2026-12-23"
+sha256 = "cf6783d5f0c4417e7b9dad1ea4dd9a824cd9f8d7861a77d7d1a094dbdb86d629"
+byte_size = 8412
+path = "src/sources/works/peter-chrysologus/sermones/editions/1894-garnier-migne-pl-52/artifacts/sermo-145-checked-text-cf6783d5/chrysologus-sermo-145.txt"
+derived_from = "artifact.peter-chrysologus.sermones.1894-garnier-migne-pl-52.ia-leaf-n295-9f37b3d9"
+transformation = "Read the named columns on the page images (local crops of the unmodified fetched bytes, enlarged) and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume column or columns; preserve the printing's wording, spelling, ligatures, capitalization and punctuation; join line-end hyphenation; regularize the spacing between words and before punctuation; omit the title, the running heads, the marginal column letters, the footnote signs and the notes; italics are not marked; small-capital numerals in references are written as capitals. The text runs from the parent leaf to leaves n296 and n297."
+indexable = true
+encoding = "utf-8"

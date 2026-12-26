@@ -8,6 +8,7 @@ states that relation at the element; a heading whose 1861 English states a
 superseded discipline may take an unpartitioned English replacement.
 """
 import copy
+import csv
 import hashlib
 import importlib.machinery
 import importlib.util
@@ -104,6 +105,44 @@ class RubricCounterpart(unittest.TestCase):
         with self.assertRaisesRegex(self.tool.SourceError, "outside an additional_texts side"):
             self.tool.side_text({"latin": self.entry["latin"]}, "la", self.witnesses, {},
                                 self.library, "section/rubric", "synthetic")
+
+
+    def insert(self, **change):
+        entry = {"key": "missal-rubric", "after": "rubric", "kind": "rubric",
+                 "every_mass_basis": "Synthetic Missal, page 1.", "absent_english": "lay-rubric",
+                 "latin": {k: v for k, v in self.entry["latin"].items() if k != "counterpart"}} | change
+        section = {"key": "section", "inserted": [{k: v for k, v in entry.items() if v is not None}]}
+        _, after = self.tool.artifact_inserted(
+            section, {"rubric"}, {}, self.absences, {}, {"preface": {}}, "synthetic",
+            self.witnesses, {}, self.library)
+        return after["rubric"][0]
+
+    def test_a_missal_rubric_may_stand_in_every_mass_on_a_stated_basis(self):
+        element = self.insert()
+        self.assertEqual((element["kind"], element["name"], element["conditions"]), ("rubric", None, []))
+        self.assertEqual([row["text"] for row in element["translations"]], ["Deinde osculatur altare."])
+        self.assertEqual(element["absent"], {"english": "lay-rubric", "latin": None})
+
+    def test_the_servers_answer_may_stand_in_every_mass_too(self):
+        element = self.insert(kind="dialogue", speaker="server", name="x")
+        self.assertEqual((element["kind"], element["speaker"], element["conditions"]), ("dialogue", "server", []))
+
+    def test_nothing_else_stands_without_an_appointment(self):
+        appointed = [{"kind": "unappointed", "variable": "preface", "basis": "Synthetic."}]
+        for change, words in (
+            ({"every_mass_basis": None}, "carries no appointment condition"),
+            ({"every_mass_basis": " "}, "only a rubric with its own source text"),
+            ({"kind": "prayer"}, "only a rubric with its own source text"),
+            ({"kind": "heading"}, "only a rubric with its own source text"),
+            ({"kind": "dialogue", "speaker": "priest", "name": "x"}, "only a rubric with its own source text"),
+            ({"kind": "prayer", "every_mass_basis": None}, "carries no appointment condition"),
+            ({"latin": None, "absent_latin": "lay-rubric", "name": "x"}, "only a rubric with its own source text"),
+            ({"latin": None, "absent_english": None, "text_of": "rubric", "name": "x"},
+             "only a rubric with its own source text"),
+            ({"conditions": appointed}, "only a rubric with its own source text"),
+        ):
+            with self.subTest(change=change), self.assertRaisesRegex(self.tool.SourceError, words):
+                self.insert(**change)
 
 
 class UnspokenEnglishReplacement(unittest.TestCase):
@@ -224,6 +263,8 @@ class InstalledOrdinary(unittest.TestCase):
             sources, sources / "inventories/roman-1962-ordo-missae-v1.toml", library)
         cls.modern = cls.tool.calendar_structure(
             sources, sources / "inventories/postconciliar-ordo-missae-v1.toml", library)
+        cls.older = cls.tool.calendar_structure(
+            sources, sources / "inventories/roman-pre-1955-ordo-missae-v1.toml", library)
 
     @staticmethod
     def element(structure, key):
@@ -259,12 +300,86 @@ class InstalledOrdinary(unittest.TestCase):
     def test_lay_apparatus_and_requiem_rubric_keep_their_respective_sources(self):
         absences = {row["key"]: row for row in self.roman["absences"]}
         self.assertEqual(absences["lay-apparatus-no-missal-counterpart"]["kind"], "not-applicable")
-        self.assertEqual(absences["lay-apparatus-no-missal-counterpart"]["count"], 13)
+        self.assertEqual(absences["lay-apparatus-no-missal-counterpart"]["count"], 6)
         element = self.element(self.roman, "communio/rubrica-oratio-omittenda")
         self.assertIsNone(element["absent"]["latin"])
         self.assertIn("præcedens Oratio", self.side(element, "la")["text"])
         self.assertIn("following", self.side(element, "en")["text"])
         self.assertIn("preceding prayer", self.side(element, "la")["reading_note"])
+
+    def test_1920_order_takes_its_missing_latin_from_the_1922_missal(self):
+        """Every join is a whole source row, and what the Missal lacks stays typed."""
+        source = ROOT / (
+            "src/sources/works/catholic-church/missale-romanum/editions/"
+            "1922-tours-mame-editio-quarta-iuxta-typicam/artifacts/ordinary-1920-latin-20261223/text.tsv")
+        with source.open(encoding="utf-8", newline="") as stream:
+            rows = list(csv.DictReader(stream, delimiter="\t", quoting=csv.QUOTE_NONE))
+        held = {}
+        for row in rows:
+            held.setdefault(row["element_key"], []).append(row["latin"])
+        self.assertEqual((len(rows), len(held)), (55, 36))
+        ending = held.pop("canon-communicantes-continuatio")
+        for key in ("canon-communicantes-ascensione", "canon-communicantes-pentecoste"):
+            held[key] = held[key] + ending
+        # Rubrics the lay book lacks are parts of their own, with study English.
+        own = {"oblatio-rubrica-" + one for one in (
+            "credo", "oblatio-hostiae", "oblatio-calicis", "praefatio", "orationes-secretae")}
+        self.assertLessEqual(own, set(held))
+        for key, texts in held.items():
+            element = self.element(self.older, key.replace("-", "/", 1))
+            latin = self.side(element, "la")
+            with self.subTest(key=key):
+                self.assertEqual(latin["text"], "\n".join(texts))
+                self.assertEqual("counterpart" in latin, element["kind"] in ("rubric", "heading") and key not in own)
+                if key in own:
+                    self.assertEqual((element["kind"], element["name"], element["conditions"]), ("rubric", None, []))
+                    self.assertEqual(self.side(element, "en")["rights"], "project-created")
+        without = {element["key"]: element["absent"]["latin"]
+                   for section in self.older["sections"] for element in section["elements"]
+                   if (element["absent"] or {}).get("latin")}
+        lay, added = "lay-apparatus-no-missal-counterpart", "et-famulos-not-in-the-missal"
+        day = "appointment-not-established"
+        self.assertEqual(without, {
+            "oblatio/rubrica-cum-sacerdote": lay, "oblatio/credo-heading": lay,
+            "oblatio/oblatio-hostiae-heading": lay, "oblatio/oblatio-calicis-heading": lay,
+            "oblatio/rubrica-secreta-concede": lay, "oblatio/praefatio-heading": lay,
+            "conclusio/rubrica-postcommunio-paschalis": lay,
+            "conclusio/rubrica-oratio-addita": added, "conclusio/oratio-et-famulos-heading": added,
+            "conclusio/et-famulos": added,
+            "praefatio/praefatio-diei": day, "canon/communicantes-diei": day, "canon/hanc-igitur-diei": day})
+
+    def test_the_missals_own_rubrics_stand_beside_the_lay_titles(self):
+        """No long rubric is a title, and the Secret's stands before the Secret on every day."""
+        beside = {"rubrica-credo": "credo-heading", "rubrica-oblatio-hostiae": "oblatio-hostiae-heading",
+                  "rubrica-oblatio-calicis": "oblatio-calicis-heading",
+                  "rubrica-orationes-secretae": "suscipiat-dominus", "rubrica-praefatio": "praefatio-heading"}
+        for structure in (self.older, self.roman):
+            order = [element["key"] for section in structure["sections"] for element in section["elements"]]
+            secret = next(slot for slot in structure["slots"] if slot["key"] == "secreta")
+            before = order.index(secret["anchor"]) - (secret["where"] == "before")
+            self.assertEqual(order[before], "oblatio/rubrica-orationes-secretae")
+            for key, neighbour in beside.items():
+                with self.subTest(calendar=structure["calendar"], key=key):
+                    self.assertEqual(order.index("oblatio/" + key), order.index("oblatio/" + neighbour) + 1)
+                    element = self.element(structure, "oblatio/" + key)
+                    self.assertTrue(self.side(element, "en")["reading_note"].startswith("Triptych study translation"))
+                    latin = self.side(element, "la")
+                    if structure is self.roman and key == "rubrica-oblatio-hostiae":
+                        # The 1962 book words this rubric differently from 1922.
+                        self.assertEqual((latin["relation"], latin["rights"]), ("own", "qualified-public-domain"))
+                        self.assertTrue(latin["text"].startswith("Qua dicta, si est Missa solemnis"))
+                        continue
+                    self.assertEqual(latin.get("target_wording"), "word-exact" if structure is self.roman else None)
+
+    def test_1920_preface_titles_do_not_claim_the_later_bonn_rubrics(self):
+        headings = [element for section in self.older["sections"] if section["key"] == "praefatio"
+                    for element in section["elements"] if element["kind"] == "heading"]
+        self.assertEqual(len(headings), 11)
+        for element in headings:
+            latin = self.side(element, "la")
+            with self.subTest(key=element["key"]):
+                self.assertEqual((latin["collation"], latin["counterpart"]), ("uncollated", "rubric-at-place"))
+                self.assertTrue(latin["text"].split("\n")[1].startswith("Sequens Præfatio dicitur"))
 
     def test_postconciliar_paschal_dismissal_is_carried_without_the_2008_option(self):
         element = self.element(self.modern, "ritus-conclusionis/dimissio-appointed")

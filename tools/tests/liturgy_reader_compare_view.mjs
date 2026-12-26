@@ -26,6 +26,9 @@ const rendered = [];
 globalThis.document = { createDocumentFragment() { return new Node('fragment'); } };
 globalThis.Triptych = {
   el(tag, className, value) { return new Node(tag, className, value); },
+  titleText(row) { return row.name; },
+  rightsWords(value) { return value; },
+  titleNode(tag, row, className) { return new Node(tag, className, row.name); },
   renderProper(proper, _bible, _fragments, options) {
     rendered.push({proper, options});
     return new Node('section', 'proper', proper.text);
@@ -96,11 +99,70 @@ test('Day presents calendar differences before slot pairs and separates absent e
   assert.deepEqual(result.contents.map((one) => one.element.dataset.semanticLocation),
     result.semanticIds);
   assert.equal(result.fragment.children[1].className, 'compare-calendar-results');
-  assert.match(textOf(result.fragment.children[1]), /different results/);
-  assert.match(textOf(result.fragment), /selected text is unavailable/);
-  assert.match(textOf(result.fragment), /No corresponding mapped Proper event/);
+  // One name on both sides says by itself that the celebration is the same.
+  assert.doesNotMatch(textOf(result.fragment.children[1]), /calendars keep/);
+  assert.match(textOf(result.fragment), /The Latin wording of this collect has not been confirmed yet, so none is shown\./);
+  assert.match(textOf(result.fragment), /Nothing from the Postconciliar is set beside this here\./);
   assert.equal(rendered.length, 2, 'only held cells reach the production text renderer');
   assert.ok(rendered.every((one) => one.options.orations === 'la'));
+});
+
+test('an empty side says no more than its record shows', () => {
+  const said = (change) => {
+    const one = input();
+    change(one, one.view.units[1], one.sides[1]);
+    return textOf(View.render(one).fragment.children.filter((node) => node.className === 'compare-unit')[1].children[1].children[1]);
+  };
+  assert.match(said((one, unit) => { unit.sides[1].known = true; }), /The Mass of this day in the Postconciliar has no gradual\./);
+  assert.match(said((one, unit, side) => {
+    Object.assign(unit, {key: 'part', label: 'First Blessing Prayer', semanticSlot: null, relation: 'printed-name-only'});
+    side.before = 'Blessing and Imposition of Ashes';
+  }), /In the Postconciliar a separate service stands before the Mass: Blessing and Imposition of Ashes\./);
+  const weekday = (slot) => said((one, unit, side) => { unit.semanticSlot = slot; side.prayersToChoose = true; });
+  assert.match(weekday('prayer-after-communion'), /prints no prayers for this weekday\. They are taken from another Mass/);
+  assert.match(weekday('offertory-chant'), /Nothing from the Postconciliar is set beside this here\./);
+});
+
+test('a place is named in the words the reader is asked with', () => {
+  const one = input();
+  one.view.anchor.territorialContext = 'epiphany-january-6';
+  one.place = 'Where the Epiphany is kept on 6 January';
+  assert.match(textOf(View.render(one).fragment), /opened at this day, where the Epiphany is kept on 6 January\./);
+});
+
+test('one celebration under two names is said to be one', () => {
+  const named = input();
+  named.sides[1].mass.name = 'Another Mass';
+  assert.doesNotMatch(textOf(View.render(named).fragment.children[1]), /calendars keep/);
+  const [first, second] = named.view.calendarResults;
+  second.calendarResult.winner = first.calendarResult.winner;
+  assert.match(textOf(View.render(named).fragment.children[1]), /Both calendars keep the same celebration/);
+});
+
+test('each book is named once above the columns and no record is shown', () => {
+  const named = input();
+  named.sides[0].label = 'Roman Missal, 1962 typical edition';
+  named.sides[0].shortLabel = '1962 typical edition';
+  const result = View.render(named);
+  const heads = result.fragment.children.filter((one) => one.className === 'compare-heads');
+  assert.equal(heads.length, 1);
+  assert.deepEqual(heads[0].children.map(textOf), ['Roman Missal, 1962 typical edition', 'Postconciliar']);
+  const units = result.fragment.children.filter((one) => one.className === 'compare-unit');
+  for (const unit of units) {
+    assert.doesNotMatch(textOf(unit), /Roman Missal, 1962 typical edition/);
+    assert.doesNotMatch(textOf(unit), /Record details|Edition slot|Source records|latin-withheld|mass\/001|modeled|mapped/);
+  }
+});
+
+test('an unavailable side gives its recorded reason in words', () => {
+  const reasons = {'not-publishable': /protected by its publisher’s rights/, 'not-sourced': /not been found in a source yet/,
+    'absent-in-witness': /missing from the source chosen here/, unresolved: /not been confirmed yet/};
+  for (const [availability, expected] of Object.entries(reasons)) {
+    const one = input();
+    one.sides[1].mass.propers[0].coverage = {languages: [{lang: 'la', availability}]};
+    const cell = View.render(one).fragment.children.find((node) => node.className === 'compare-unit').children[1].children[1];
+    assert.match(textOf(cell), expected);
+  }
 });
 
 test('Propers comparison remains date-independent and its Contents contain only Proper pairs', () => {
@@ -109,7 +171,7 @@ test('Propers comparison remains date-independent and its Contents contain only 
   assert.equal(projection.calendars, null);
   const result = View.render(props);
   assert.deepEqual(result.semanticIds, ['compare/proper/collect', 'compare/proper/gradual']);
-  assert.doesNotMatch(textOf(result.fragment), /Calendar results on this date/);
+  assert.doesNotMatch(textOf(result.fragment), /The day in each calendar/);
 });
 
 test('view refuses mismatched side evidence, duplicate slots, and a held text without a source hook', () => {
@@ -124,4 +186,26 @@ test('view refuses mismatched side evidence, duplicate slots, and a held text wi
   const missingSource = input();
   missingSource.view.units[0].sides[0].event.sourceHooks = [];
   assert.throws(() => View.render(missingSource), /source structure hook/);
+});
+
+test('Day sets out an open choice whole, and says where a part has another place', () => {
+  const open = input();
+  const [collect, gradual] = open.view.units;
+  const held = collect.sides[0].event;
+  open.sides[0].mass.propers.push({name: 'Collect', text: 'other'});
+  const other = Object.assign(structuredClone(held), {id: 'proper/roman-1962/mass/002',
+    sourceHooks: [{kind: 'proper-structure', id: 'roman-1962/mass/002'}]});
+  Object.assign(collect, {key: 'collect', label: 'Collect'});
+  collect.sides[0] = {id: 'roman-1962', status: 'choice-open', event: {id: 'proper-choice/collect',
+    kind: 'proper-choice', options: [{id: 'first', events: [held]}, {id: 'second', events: [other]}]}};
+  Object.assign(gradual, {key: 'proper/roman-1962/mass/001', label: 'Sequence', semanticSlot: null,
+    relation: 'printed-name-only'});
+  gradual.sides[1].elsewhere = true;
+  rendered.length = 0;
+  const result = View.render(open);
+  assert.deepEqual(result.contents.slice(1).map((one) => [one.id, one.label]),
+    [['compare/proper/collect', 'Collect'], ['compare/part/proper/roman-1962/mass/001', 'Sequence']]);
+  assert.match(textOf(result.fragment), /One of these is used\./);
+  assert.deepEqual(rendered.slice(0, 2).map((one) => one.proper.text), ['held', 'other']);
+  assert.match(textOf(result.fragment), /Its Sequence has another place in this Mass\./);
 });

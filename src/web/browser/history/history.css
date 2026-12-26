@@ -83,30 +83,22 @@
 .history-header-links a:hover {
   color: var(--section-accent);
 }
-.history-page .history-epistemic-note {
-  margin: 0.1rem 0 0;
-  font-size: 0.76rem;
-  line-height: 1.32;
-  max-width: none;
-}
 .history-page .tally {
   margin: 0.12rem 0 0;
   font-size: 0.76rem;
   font-variant-numeric: tabular-nums;
 }
-@media (min-width: 960px) {
-  .history-page .page-header {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    column-gap: 1.25rem;
-    row-gap: 0.12rem;
-    align-items: baseline;
-  }
-  .history-page .page-header h1 { grid-column: 1; grid-row: 1; }
-  .history-page .tally { grid-column: 2; grid-row: 1; margin: 0; text-align: right; }
-  .history-page .lede { grid-column: 1; grid-row: 2; }
-  .history-page .history-epistemic-note { grid-column: 2; grid-row: 2; margin: 0; text-align: right; }
+/* Widths in text size, not pixels: with large text the second column drops below the first
+   instead of squeezing the title to one letter a line. */
+.history-page .page-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.12rem 1.25rem;
 }
+.history-page .page-header > :is(h1, .lede) { flex: 1 1 24rem; min-width: min(100%, 18rem); }
+.history-page .page-header > .tally { flex: 0 1 auto; margin: 0; max-width: 100%; }
 
 .map {
   margin: 0 0 0.6rem;
@@ -952,13 +944,13 @@
   color: #ffffff;
 }
 .timeline-rite-pill-count {
-  font-size: 0.68rem;
+  font-size: 0.72rem;
   font-weight: 500;
   font-variant-numeric: tabular-nums;
-  color: var(--muted, var(--ink-faint));
+  color: var(--ink-soft);
 }
 .timeline-rite-pill[aria-pressed="true"] .timeline-rite-pill-count {
-  color: rgba(255, 255, 255, 0.88);
+  color: #ffffff;
 }
 .timeline-filter {
   display: flex;
@@ -1055,7 +1047,7 @@
   max-width: 100%;
 }
 .timeline-more-options > summary::-webkit-details-marker { display: none; }
-.timeline-more-options > summary::after { content: "▾"; font-size: 0.68rem; opacity: 0.75; }
+.timeline-more-options > summary::after { content: "▾"; font-size: 0.7rem; opacity: 0.75; }
 .timeline-more-options[open] > summary::after { content: "▴"; }
 .timeline-more-panel {
   display: flex;
@@ -1151,7 +1143,7 @@
   max-width: 100%;
 }
 .compare-disclosure > summary::-webkit-details-marker { display: none; }
-.compare-disclosure > summary::after { content: "▾"; font-size: 0.66rem; opacity: 0.75; }
+.compare-disclosure > summary::after { content: "▾"; font-size: 0.7rem; opacity: 0.75; }
 .compare-disclosure[open] > summary::after { content: "▴"; }
 .compare-disclosure > summary:hover {
   border-color: var(--section-accent);
@@ -1306,14 +1298,14 @@
   color: #ffffff;
 }
 .timeline-era-btn.is-empty {
-  opacity: 0.45;
+  color: var(--ink-soft);
+  font-weight: 500;
   border-style: dashed;
 }
 .timeline-era-count {
-  font-size: 0.67rem;
+  font-size: 0.7rem;
   font-weight: 500;
   font-variant-numeric: tabular-nums;
-  opacity: 0.85;
 }
 .timeline-tools {
   display: inline-flex;
@@ -1406,7 +1398,7 @@
   justify-content: space-between;
   gap: 0.5rem;
   font-family: var(--sans);
-  font-size: 0.68rem;
+  font-size: 0.7rem;
   font-variant-numeric: tabular-nums;
   color: var(--ink-faint);
 }
@@ -1542,11 +1534,8 @@
   stroke-opacity: 1;
   stroke-width: 2.5;
 }
-.atlas-timeline .atlas-key-link {
-  opacity: 0.34;
-}
-.atlas-timeline .atlas-key-link:is(:hover, :focus, [aria-current="true"], [data-hot="true"]) {
-  opacity: 1;
+.atlas-timeline .atlas-key-link:is(:hover, :focus, [aria-current="true"], [data-hot="true"]) rect {
+  stroke-width: 2;
 }
 
 /* --- Rite x Region Facet Matrix ----------------------------------------- */
@@ -1624,7 +1613,7 @@
 .matrix-axis-total {
   display: block;
   margin-top: 0.15rem;
-  font-size: 0.68rem;
+  font-size: 0.7rem;
   font-weight: 500;
   color: var(--ink-faint);
 }
@@ -1677,20 +1666,21 @@
   line-height: 1.1;
 }
 .matrix-cell-stages {
-  font-size: 0.68rem;
+  font-size: 0.7rem;
   color: var(--ink-soft);
   line-height: 1.15;
 }
 .matrix-cell-text {
-  font-size: 0.66rem;
+  font-size: 0.7rem;
   font-weight: 700;
   color: var(--diff-add-ink);
   line-height: 1.1;
 }
 .matrix-subregions {
-  margin-top: 0.8rem;
-  padding-top: 0.65rem;
-  border-top: 1px solid var(--section-pale);
+  min-height: 4.6rem;
+  margin-bottom: 0.7rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--section-pale);
 }
 .matrix-sub-head {
   margin: 0 0 0.45rem;
@@ -2176,16 +2166,6 @@
   border-color: var(--section-accent);
   color: #ffffff;
 }
-.diff-ortho-note {
-  margin: 0;
-  padding: 0.42rem 0.85rem;
-  background: var(--timeline-surface);
-  border-bottom: 1px solid var(--section-pale);
-  font-family: var(--sans);
-  font-size: 0.75rem;
-  color: var(--ink-soft);
-}
-
 .diff-unit-list {
   display: flex;
   flex-direction: column;
@@ -2313,24 +2293,14 @@
   border-radius: 3px;
 }
 
-/* Display-only Substantive Variants Focus: soften orthographic/punctuation
-   variants visually while keeping exact source spelling intact. */
-.diff-substantive-focus .diff-word-del.diff-word-ortho {
-  background: transparent;
-  color: var(--ink-faint);
-  border-bottom: 1px dotted var(--timeline-border);
-  text-decoration: none;
-  font-size: 0.92em;
-  opacity: 0.62;
-  padding: 0 0.1rem;
-}
-.diff-substantive-focus .diff-word-add.diff-word-ortho {
-  background: color-mix(in srgb, var(--ink) 5%, transparent);
-  color: var(--ink);
-  border-bottom: 1px dotted var(--ink-faint);
-  font-weight: 400;
-  padding: 0 0.12rem;
-}
+/* Spelling and punctuation are not differences of wording. They stay quiet
+   until asked for; the exact printed spelling is always what is shown. */
+.diff-word-ortho { background: none !important; color: var(--ink) !important; font-weight: 400 !important; text-decoration: none !important; border: 0 !important; padding: 0 !important; }
+.diff-studio:not(.diff-show-spelling) .diff-word-del.diff-word-ortho { display: none; }
+.diff-show-spelling .diff-word-ortho { text-decoration: underline dotted 2px #946a00 !important; text-underline-offset: 0.24em; }
+.diff-show-spelling .diff-word-del.diff-word-ortho { color: var(--ink-soft) !important; }
+/* A direction to the priest is not part of the prayer it stands in. */
+.diff-word-direction { color: #a5281e; font-style: italic; font-size: 0.88em; }
 
 .diff-git-bar {
   padding: 0.6rem 0.9rem;
@@ -2653,6 +2623,12 @@
 }
 
 @media print {
+  @page { size: A4 landscape; margin: 12mm; }
+  .history-page svg { max-width: 100%; height: auto; }
+  /* A chart that fits one sheet is printed on it. A taller one would be pushed off page one and
+     cut through its cards, so the page prints the same books as a list instead. */
+  .timeline-chart > svg { width: auto; max-height: 145mm; margin: 0 auto; }
+  .timeline-chart[data-print="list"] { display: none; }
   body > .page-shell.page-browser.history-page,
   html > body.history-page {
     max-width: none;
@@ -2665,6 +2641,7 @@
   .timeline-legend-disclosure,
   .timeline-compare-bar,
   .timeline-nav-strip,
+  .timeline-minimap,
   .dossier-back-btn,
   .dossier-util-bar,
   .dossier-pin-btn,
@@ -2693,3 +2670,7 @@
     break-inside: avoid;
   }
 }
+
+/* A date in a Church's life, not a change to its books: quieter than the rest. */
+.timeline-list-card.is-church-event { border-style: dashed; background: none; box-shadow: none; border-left-width: 1px; }
+.timeline-list-card.is-church-event > p { color: var(--ink-soft); }

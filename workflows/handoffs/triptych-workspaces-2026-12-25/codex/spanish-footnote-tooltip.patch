@@ -1,0 +1,117 @@
+--- a/release/site-languages.toml
++++ b/release/site-languages.toml
+@@ -125,6 +125,7 @@
+ reader_treatments = "Treatments"
+ reader_subsections_of = "Subsections of {label}"
+ reader_document = "Document"
++reader_footnote_backlink = "Jump back to footnote {number} in the text"
+ reader_unavailable = "That document is unavailable. Choose another document."
+ reader_section_link = "Section link"
+ reader_select_and_copy = "Select and copy the section link."
+@@ -224,6 +225,7 @@
+ reader_treatments = "Tratamientos"
+ reader_subsections_of = "Subsecciones de {label}"
+ reader_document = "Documento"
++reader_footnote_backlink = "Volver a la llamada de la nota {number} en el texto"
+ reader_unavailable = "Ese documento no está disponible. Elijan otro documento."
+ reader_section_link = "Enlace de la sección"
+ reader_select_and_copy = "Seleccionen y copien el enlace de la sección."
+--- a/scripts/_site_chrome.py
++++ b/scripts/_site_chrome.py
+@@ -39,6 +39,7 @@
+ # brace in a string is an error.
+ PLACEHOLDERS = {
+     "footer_licensing": ({"license", "third_party"}, {"planned"}),
++    "reader_footnote_backlink": ({"number"}, set()),
+     "reader_subsections_of": ({"label"}, set()),
+ }
+ MISSAL_SHELF_PLACEHOLDERS = (set(), {"designator"})
+--- a/scripts/_markdown_render.py
++++ b/scripts/_markdown_render.py
+@@ -67,7 +67,7 @@
+         )
+ 
+ 
+-def render_markdown(markdown_text: str, root: Path) -> str:
++def render_markdown(markdown_text: str, root: Path, *, footnote_backlink: str | None = None) -> str:
+     """Render article HTML with the site's exact extensions and dependency pin."""
+     try:
+         import markdown
+@@ -76,9 +76,13 @@
+             "Python Markdown is required; install requirements-public-alpha.txt in an isolated environment"
+         ) from exc
+     require_locked_markdown_dependency(root)
++    configs = {"toc": {"toc_depth": "2-2"}}
++    if footnote_backlink is not None:
++        # Python-Markdown supplies the note number as a positional argument.
++        configs["footnotes"] = {"BACKLINK_TITLE": footnote_backlink.format(number="{0}")}
+     return markdown.markdown(
+         markdown_text,
+         extensions=MARKDOWN_EXTENSIONS,
+-        extension_configs={"toc": {"toc_depth": "2-2"}},
++        extension_configs=configs,
+         output_format="html5",
+     )
+--- a/tools/public-alpha
++++ b/tools/public-alpha
+@@ -7123,6 +7123,11 @@
+     return None
+ 
+ 
++def _render_reader_markdown(source: str, markdown_text: str) -> str:
++    tag = page_language(source, source.removesuffix(".md") + ".html")
++    return render_markdown(markdown_text, ROOT, footnote_backlink=site_strings(tag)["reader_footnote_backlink"])
++
++
+ def prefetch_reader_markdown() -> None:
+     """Convert checked reader Markdown while the Pages writer awaits native source."""
+     from _native_print import admitted_documents
+@@ -7145,7 +7150,7 @@
+         try:
+             prepared.rendered[source] = (
+                 hashlib.sha256(rewritten.encode("utf-8")).digest(),
+-                prepared.write(render_markdown(rewritten, ROOT)),
++                prepared.write(_render_reader_markdown(source, rewritten)),
+             )
+         except MarkdownRenderError as exc:
+             raise ReleaseError(str(exc)) from exc
+@@ -7161,6 +7166,7 @@
+         if item is not None and item[0] == hashlib.sha256(markdown_text.encode("utf-8")).digest():
+             require_locked_markdown_dependency()
+             return prepared.read(item[1])
++        return _render_reader_markdown(source_relative, markdown_text)
+     return render_markdown(page_body_markdown(source_relative, markdown_text), ROOT)
+ 
+ 
+--- a/tools/tests/test_site_languages.py
++++ b/tools/tests/test_site_languages.py
+@@ -798,6 +798,29 @@
+         self.assertEqual(self.tool.publication_catalog(("claude", EN_LEAF), {"catalog": "library/novus-ordo-liturgy.md"}),
+                          "library/novus-ordo-liturgy.md")
+ 
++    def test_reader_footnote_backlinks_use_the_publication_language(self):
++        from unittest import mock
++        markdown = "A[^a] B[^b] C[^a]\n\n[^a]: A\n[^b]: B\n"
++        original = self.tool.render_markdown(markdown, ROOT)
++        spanish = original.replace("Jump back to footnote", "Volver a la llamada de la nota").replace(
++            "in the text", "en el texto")
++        self.assertEqual(spanish.count("Volver a la llamada de la nota"), 3)
++        cases = {EN_1962_LEAF: original, ES_1962_LEAF: spanish, ES_LEAF + "-homily": spanish}
++
++        def check():
++            for leaf, expected in cases.items():
++                self.assertEqual(self.tool._page_markdown_html(f"web/gpt/{leaf}.md", markdown), expected)
++
++        check()
++        with (mock.patch.object(self.tool, "browser_products_declared", return_value=False),
++              self.tool.held_repository_inputs(),
++              mock.patch("_native_print.admitted_documents", return_value={"publication:gpt/" + k for k in cases}),
++              mock.patch.object(self.tool, "web_edition_products", return_value={("gpt", k) for k in cases}),
++              mock.patch.object(self.tool, "web_edition_record", return_value={"markdown": markdown})):
++            self.tool.prefetch_reader_markdown()
++            self.assertEqual(len(self.tool._prefetched_readers().rendered), len(cases))
++            check()
++
+     def test_page_language(self):
+         self.assertEqual(self.tool.page_language("", f"web/claude/{ES_LEAF}-homily.html"), "es-US")
+         self.assertEqual(self.tool.page_language("", f"print/claude/{ES_LEAF}.html"), "es-US")

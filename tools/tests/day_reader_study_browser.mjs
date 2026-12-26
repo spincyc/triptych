@@ -199,10 +199,11 @@ try {
     hosts: document.querySelectorAll('#reader-document [data-semantic-event-id]').length,
     duplicate: document.querySelectorAll('.study-event[data-semantic-event-id]').length,
     first: document.querySelector('.study-event')?.textContent })`);
-  assert.match(apparatus.calendar, /2026-11-22/);
+  assert.match(apparatus.calendar, /22 November 2026/);
   assert.ok(apparatus.events > 0 && apparatus.events <= apparatus.hosts);
   assert.equal(apparatus.duplicate, 0);
-  assert.match(apparatus.first, /Event|Witness|Source record/);
+  assert.match(apparatus.first, /^Study notes for /);
+  assert.doesNotMatch(apparatus.first, /Source record|Record details|proper\/|passage\./);
   checks += 1;
 
   const first = source[0][0];
@@ -259,7 +260,7 @@ try {
     ['Ash Wednesday', '#date=2026-02-18&missal=roman-1962&mass=ash-wednesday'],
     ['longer Ember Saturday', '#date=2026-12-19&missal=roman-1962&mass=advent-ember-saturday&form=longer'],
     ['postconciliar Proper alternatives', '#date=2026-05-24&missal=postconciliar&mass=pentecost&form=day'],
-    ['all territorial branches', '#date=2026-01-04&missal=postconciliar&eucharistic-prayer=ep-ii']
+    ['the regional branch shown', '#date=2026-01-04&missal=postconciliar&eucharistic-prayer=ep-ii']
   ];
   for (const [name, identity] of fixtures) {
     const state = identity + '&bible=douay-rheims&orations=la&ordinary-lang=en';
@@ -348,7 +349,7 @@ try {
   assert.ok(await evaluate(cdp, `document.querySelector('[data-study-event-id="ordinary-element/canon/canon-heading"]')`));
   checks += 1;
 
-  blockedPath = 'src/web/data/structure/ordinary/roman-1962.json';
+  blockedPath = 'src/web/data/structure/ordinary/roman-1962.json.gz';
   const unavailable = await visit(cdp, base, DAY, ordinaryState + '&mode=study&ordinary=1');
   blockedPath = null;
   assert.equal(unavailable.outcome, 'unrenderable');

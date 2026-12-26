@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.leo-sermo-26-2-checked-db41c346"
+edition_id = "edition.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Direct transcription of Latin printed in Patrologia Latina 54 (Paris, Garnier, 1881), a work first published abroad before 1931 and so out of United States copyright on the line guidance/missals.md records for calendar year 2026; restoration under 17 U.S.C. 104A ran out in 1976. The text reprints the eighteenth-century Ballerini edition of a fifth-century sermon. The transcription adds no authorship."
+rights_jurisdiction = "United States"
+source_url = "https://archive.org/download/patrologiaecursu0054mign/patrologiaecursu0054mign.pdf"
+provenance = "Prepared on 2026-12-14 for the U.S. Spanish 1962 Christmas handbook from the registered whole PDF artifact.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.ia-pdf-c8a9f9ec, fetched with curl from the source URL and matched with sha256sum (c8a9f9ec0b3f6f834b5aa1f8a26c97e90ed00e43e6b24e2b1bd1bbfd107a2edc) before use. Base text: the registered Internet Archive OCR layer of the same volume (artifact ...ia-djvu-text-581056f8, physical lines 15006-15032), extracted mechanically; each OCR misreading was corrected on the page image and the finished file compared word by word with the OCR extract."
+retrieved = "2026-12-14"
+sha256 = "db41c3465002ed122902e7cd0ae88150105f403826946bc3241651f30cff6603"
+byte_size = 1188
+path = "src/sources/works/jacques-paul-migne/patrologia-latina-volume-54/editions/1881-paris-garnier/artifacts/leo-sermo-26-2-checked-db41c346/latin.txt"
+derived_from = "artifact.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.ia-pdf-c8a9f9ec"
+transformation = "Read on PDF p. 113 (columns 213-214), rendered with pdftoppm at 250 dpi; the left column is col. 213, the column number confirmed by the running head 214 over the right column. Leo, Sermo XXVI (In Nativitate Domini VI), cap. II, from its opening through possimus. One sentence per LF-terminated UTF-8 line, each prefixed by a braced column locator. Joined: line wraps and division hyphens. Expanded: the ligatures (ae). Removed: the footnote letter (b) after ipso and a stray mark over the u of resurrectionis. Kept as printed: spelling (Fillii, Jesu, nec jam), capitalization and pointing."
+indexable = true
+encoding = "utf-8"
+notes = "Leo the Great, Sermo XXVI, cap. II (natalis capitis natalis est corporis), PL 54, col. 213. 4 LF-terminated lines."

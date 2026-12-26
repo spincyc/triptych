@@ -24,6 +24,10 @@ SEATING = Path(os.environ.get("TRIPTYCH_USAGE_SEATING", ROOT / "src/web/browser/
 sys.path.insert(0, str(ROOT / "scripts"))
 sys.path.insert(0, str(CORE / "scripts"))
 import _calendars as C
+try:
+    from ._product_data import read_json
+except ImportError:
+    from _product_data import read_json
 
 
 def load_tool(name, base):
@@ -122,22 +126,10 @@ let raw='';process.stdin.on('data',x=>raw+=x);process.stdin.on('end',()=>
         return TODAY.mass_events(None, [{"proper": row, "sourceIndex": index} for index, row in enumerate(mass["propers"])], None, predicates, context)
 
     def structure(self):
-        all_masses = list(MP.masses_of(self.source))
-        selected = [(kind, mass) for kind, mass in all_masses if mass["key"] in {*CASES, "pentecost-2"}]
-        original_masses_of = MP.masses_of
-        original_translation_overlay = MP.translation_overlay
-
-        def complete_translation_overlay(*args, **kwargs):
-            with patch.object(MP, "masses_of", original_masses_of):
-                return original_translation_overlay(*args, **kwargs)
-
-        # The overlay validates its Scripture targets against the real catalog.
-        # Keep the complete citation catalog, then project only the five Masses.
-        # The finite dated execution sources own none of these Masses. Finite
-        # conclusion sources do own some of their prayers, but they are outside
-        # this appointment-transport projection.
-        with patch.object(MP, "load_calendar", return_value=self.source), patch.object(MP, "translation_overlay", side_effect=complete_translation_overlay), patch.object(MP, "masses_of", side_effect=[all_masses, selected]), patch.object(MP._oration_execution, "load_sources", return_value={}), patch.object(MP._name_execution, "load_name_sources", return_value={}), patch.object(MP._oration_endings, "load_sources", return_value={}):
-            return MP.calendar_structure(ROOT / "src/sources/calendars", "roman-1962", MP.book_tokens())
+        # The producer reads the complete calendar, then builds only these Masses.
+        return MP.calendar_structure(ROOT / "src/sources/calendars", "roman-1962", MP.book_tokens(),
+                                     mass_keys={*CASES, "pentecost-2"},
+                                     translation_order=read_json("structure/propers/roman-1962.json", ROOT)["translations"])
 
     def test_original_branch_and_readable_survive_privately_before_public_projection(self):
         derived = copy.deepcopy(self.derived["2026-12-01"])
@@ -157,7 +149,8 @@ let raw='';process.stdin.on('data',x=>raw+=x);process.stdin.on('end',()=>
 
     def test_existing_producer_transports_actual_usage_map_and_exact_appointments(self):
         structure = self.structure()
-        self.assertEqual(structure[C.PROPER_APPOINTMENT_FACTS], self.source[C.PROPER_APPOINTMENT_FACTS])
+        published = read_json("structure/propers/roman-1962.json", ROOT)
+        self.assertEqual(published[C.PROPER_APPOINTMENT_FACTS], self.source[C.PROPER_APPOINTMENT_FACTS])
         self.assertEqual({mass["key"] for mass in structure["masses"]}, {*CASES, "pentecost-2"})
         for mass in structure["masses"]:
             guarded = [row for row in mass["propers"] if row.get("ordinary_disposition", {}).get("when", {}).get("fact") == "roman-1962-advent-sunday-alleluia-use"]

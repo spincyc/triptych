@@ -146,10 +146,15 @@ with monotonic `+1s` tie-breaking along same-day parent edges, and `atlas` stamp
 ## 5. Ref & Tree Architecture
 
 - **`refs/heads/main`** (`HEAD`): Promulgated Roman Missal act-history DAG (`latin-missal`
-  `typica` — 20 individual promulgated commits from `1562-09-17` Trent Session XXII through
-  `2008`, including the documented 1962 merge; exact alias `acts/latin-missal/typica`).
-  Carries the unified scholar's `README.md`, `LICENSE`, and `THIRD_PARTY.md` byte-identically
-  on every commit so per-act diffs stay purely liturgical.
+  `typica`, from `1562-09-17` Trent Session XXII onward, including the documented 1962 merge;
+  exact alias `acts/latin-missal/typica`). Carries the unified scholar's `README.md`,
+  `LICENSE`, and `THIRD_PARTY.md` byte-identically on every commit so per-act diffs stay
+  purely liturgical. The README opens with the commands that show the Mass changing.
+- **`refs/heads/mass/roman`**: the text of the Roman Mass from 1570. One commit for each act
+  that changed its words, rubrics or order; the diff is that change alone. See "How the Mass
+  changed" below.
+- **`refs/heads/mass/<use>`**, **`refs/heads/mass/<use>-<state>`** and
+  **`refs/tags/mass/<use>/<state>`**: the same for every use with checked states.
 - **`refs/heads/atlas`**: Unified `README.md`, `LICENSE`, `THIRD_PARTY.md`, chronological
   stage atlas (`atlas/manifest.json`, `atlas/taxonomy.json`, `atlas/relationships.json`,
   `atlas/comparisons.json`, `atlas/stages/*.json`), and browseable
@@ -166,6 +171,106 @@ with monotonic `+1s` tie-breaking along same-day parent edges, and `atlas` stamp
   chain (`len >= 2`), enabling single-command `git log --stat -p lineage/<chain-id>`.
 - **`refs/heads/reconstruction/<id>`**: isolated-root branches for every bounded text set
   and native constituent.
+
+### How the Mass changed: `mass/*`
+
+`scripts/_act_history_mass.py` builds these refs from the checked native books and
+`src/sources/inventories/mass-text-evolution-v1.toml`. The inventory names the states, their
+acts and their order. It holds no diff, and no liturgical text except the few words of a
+`published` or `kept` span.
+
+**Where `main` points.** `main` stays on the act DAG because the maintainer put it there on
+2026-12-06 (`PROJECT-WORK.md`). Most commits there record an act and change no liturgical
+word. `mass/roman` has only the commits that change the Mass. To make `main` the text of the Mass, set `PUBLISHED_ACT_BRANCHES["latin-missal"]` in
+`scripts/_eucharistic_history.py` to `"acts/latin-missal/typica"`. The emitter and the website
+both read that constant. `HEAD` stays `refs/heads/main`, and the act DAG loses nothing.
+
+**The same text on the act commits.** With `on_act_commits = true` on the default use, an act
+that has a checked state carries that state's `ORDO-MISSAE.txt` and section folders, byte for
+byte, and each later act keeps them until the next state. Then
+`git log -p main -- ORDO-MISSAE.txt` shows each change under the act that made it. The graph
+gains no commit, no edge and no new order. Every commit that carries a text says so in its
+message: `Mass-text` names the state, `Mass-text-next` says that a book read much later holds
+the changes since, `Mass-text-credit: none` marks a text read in a later printing, and
+`Mass-text-unread` says what the act is known to have changed that is not shown. The last
+comes from the `no_commit` rows of the inventory. The build stops if an act's parents carry
+different texts, or if a state does not follow the text that the graph brings to its act.
+
+**What a tree holds.** `ORDO-MISSAE.txt` is the whole text in the order it is said. One folder
+per section holds the same text, one file for each prayer or rubric. `README.md`,
+`EVOLUTION.md`, `COMPARISON-FORM.md`, `LICENSE` and `THIRD_PARTY.md` enter at the root commit
+and never change after it.
+
+**What the build refuses:**
+
+- a Git parent with no parentage receipt. For an act that amends a text by its own terms, the
+  act graph must show it downstream of the parent's act. States with no receipt stand on
+  their own roots, and the README gives the `git diff` command that compares them;
+- a commit where no word, rubric or place changed. The state's tag then points at the
+  commit before it;
+- a prayer shown as removed because nobody has read that part of the later book. A section
+  is compared only when every state of the use was read there, except for a `bounded` book;
+- a subject line that its own diff does not bear out. `shows` in the inventory lists the
+  words it stands on;
+- words first published after 1930 with no recorded rights basis;
+- a state that gives a change to another act than the act graph does, or a change in the act
+  graph that no state shows. See "One account of each change" below.
+
+**The comparison form.** Capitals, points, letter-forms, abbreviations and listed spellings
+are folded, so two printers' settings of one prayer are the same bytes. A different word, a
+missing word and a different order are never folded. The rules and the full word list are
+printed in each branch's `COMPARISON-FORM.md`. The literal readings stay on `version/*`.
+
+**A later act that keeps the ancient words.** Give the state `spans` in place of `texts`. The
+unchanged words are carried from the public-domain witness. Each span has one `status`:
+
+| Status | What it does | What it needs |
+| --- | --- | --- |
+| `omitted` | takes out the words in `omits`, or the whole unit | a citation |
+| `moved` | puts a unit elsewhere, words unchanged | a citation and `stands_before` or `stands_after` |
+| `kept` | puts words in another place, or brings old words back | words that an earlier state of the line has |
+| `bracketed` | puts brackets round words that may now be left out | a citation and the words |
+| `withheld` | shows a notice where new words stand | a citation and a reason; it may not hold the words |
+| `published` | prints new words | a rights basis that the build checks |
+
+**A book that covers only part of the Mass.** `carries = ["canon"]` keeps a section from the
+state before and says that it was not read again. `printed_under` places a printing below an
+act without crediting that act with the changes. `not_followed` leaves a unit out of every
+state where its move cannot be traced, so that it never looks deleted. `not_drawn` lists what
+an act changed that this form cannot show, such as a prayer now said aloud.
+
+**A book read in some sections only.** `bounded = true` compares it in those sections and nowhere
+else. It takes no section away from its neighbours, and has no parent and no child.
+
+**A book that prints a cue.** Early books print the first words of a prayer and leave the rest to
+memory. A row in `cues` says where the print stops (`after`, `before`), and the rest is written out
+from the nearest state that has it. Otherwise the fuller book would seem to add a prayer. The commit
+and the README name every such place. A prayer that a book orders and does not print has the rubric
+in `directed`.
+
+**One account of each change.** `agrees_with = "latin-missal/ordo-missae"` ties the use to the act
+graph, which already lists what each act changed. The commit prints the act graph's own account. An
+act in that list needs a state or a `no_commit` row, and a row takes its reason from the list.
+`slice_units` names units of the act graph that the books print inside another unit.
+
+**A torn leaf.** `⟨…⟩` in a checked text marks lost words. Where the surviving words fit the
+state before, the lost ones are carried from it and declared. Otherwise the unit is left out
+of every state, with the reason.
+
+**Two lines from one state.** Two states may share a parent. `tip` names the state that
+`mass/<use>` ends at; the other line is `mass/<use>-<last state>`.
+
+**To add a state:** check the book as a native book, add the state with its act, write
+`change` and `shows`, then build these refs alone. Work on a copy of the inventory and pass it
+with `--source`: each edit under `src/sources` makes the next run verify the whole library again.
+
+```bash
+PYTHONDONTWRITEBYTECODE=1 python3 tools/act-history mass --out .scratch/mass.git
+git -C .scratch/mass.git log -p mass/roman -- ORDO-MISSAE.txt
+```
+
+`--ordo-units FILE` joins page-checked Order of Mass units from a JSON file to the states it
+names. Every edition in it must have a copy recorded as public domain.
 
 ---
 
@@ -190,6 +295,7 @@ git -C build/acta-missalis.git symbolic-ref HEAD
 git -C build/acta-missalis.git fsck --strict
 git -C build/acta-missalis.git show main:README.md | head -n 60
 git -C build/acta-missalis.git show main:LICENSE
+git -C build/acta-missalis.git log -p mass/roman -- ORDO-MISSAE.txt
 git -C build/acta-missalis.git for-each-ref --format='%(refname)' | wc -l
 ```
 

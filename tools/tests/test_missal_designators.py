@@ -82,7 +82,9 @@ process.stdout.write(JSON.stringify([name(row), name(row, true),
             identity = _missal_designators.calendar_identity(ROOT, key)
             run = subprocess.run(["node", "-e", code, str(core), json.dumps(dict(identity, id=key))],
                                  capture_output=True, text=True, check=True)
-            self.assertEqual(json.loads(run.stdout), [identity["edition"], identity["edition_short"],
+            # Where room is short, the Roman Missal goes by its year.
+            year = re.findall(r"\b\d{4}\b", identity["edition"])[-1]
+            self.assertEqual(json.loads(run.stdout), [identity["edition"], f"Roman Missal ({year})",
                                                       "Missal edition", "Missal edition"])
 
     def test_no_calendar_index_restates_the_name(self) -> None:
@@ -90,6 +92,47 @@ process.stdout.write(JSON.stringify([name(row), name(row, true),
         for calendar in READER:
             source = (CALENDARS / calendar / "propers.yaml").read_text(encoding="utf-8")
             self.assertNotRegex(source, r"(?m)^edition(_short)?:")
+
+    def test_the_rite_reaches_every_calendar_consumer(self) -> None:
+        held = {row.get("calendar"): row["rite"] for row in _missal_designators.rows(ROOT)}
+        for calendar in READER:
+            with self.subTest(calendar=calendar):
+                identity = _missal_designators.calendar_identity(ROOT, calendar)
+                self.assertEqual(identity["rite"], held[calendar])
+                self.assertTrue(identity["rite"])
+
+    def test_short_forms_name_one_book_across_every_rite(self) -> None:
+        shorts = {}
+        for row in _missal_designators.rows(ROOT):
+            short = _missal_designators.short_form(row["designator"])
+            with self.subTest(key=row["key"]):
+                self.assertNotIn(short, shorts)
+                if row["rite"] != "roman":
+                    self.assertTrue(short.startswith(row["designator"].split(", ")[0]), short)
+            shorts[short] = row["key"]
+        self.assertEqual(_missal_designators.short_form("Dominican Missal, 1604 edition"),
+                         "Dominican Missal, 1604 edition")
+        self.assertEqual(
+            _missal_designators.short_form("Roman Missal in English for the United States, 2011 edition"),
+            "Roman Missal in English for the United States, 2011 edition")
+
+    def test_no_reader_script_holds_a_private_edition_name(self) -> None:
+        """A fourth edition must need no code: names come from the registry only."""
+        browser = ROOT / "src/web/browser"
+        keys = "|".join(re.escape(row["calendar"]) for row in _missal_designators.rows(ROOT)
+                        if row.get("calendar"))
+        # A calendar key used as an object key with a string value is a name table.
+        table = re.compile(r"""(?m)^\s*['"]?(?:%s)['"]?\s*:\s*(['"])(?P<name>[^'"]*)\1""" % keys)
+        relative = re.compile(r"\b(?:Pre-1955|Postconciliar)\b(?: Roman)? Missal|Roman Missal \(1962\)")
+        self.assertTrue(table.search("    'roman-1962': 'Roman Missal (1962)',"))
+        for script in sorted((browser / "liturgy").glob("*.js")) + sorted((browser / "shared").glob("*.js")):
+            source = script.read_text(encoding="utf-8")
+            with self.subTest(script=script.name):
+                # An address on another page ("#tradition=...") names no book.
+                named = [found.group(0).strip() for found in table.finditer(source)
+                         if re.search(r"\d{4}|[A-Z]", found["name"]) and not found["name"].startswith("#")]
+                self.assertEqual(named, [])
+                self.assertIsNone(relative.search(source))
 
     def test_the_short_form_is_the_final_segment(self) -> None:
         self.assertEqual(_missal_designators.short_form("Roman Missal, 1962 typical edition"),
@@ -136,6 +179,22 @@ process.stdout.write(JSON.stringify([name(row), name(row, true),
         self.assertFalse(any("bonn" in key or "benziger" in key or "mame" in key for key in keys))
 
 
+class OfferTests(unittest.TestCase):
+    """What the reader offers of each designated book."""
+
+    def test_the_three_calendars_stay_dated_and_an_ordinary_only_book_has_none(self) -> None:
+        rows = {_missal_designators.reader_key(row): row for row in _missal_designators.rows(ROOT)
+                if _missal_designators.reader_key(row)}
+        dated = {key for key, row in rows.items() if row["capability"] in _missal_designators.CALENDAR_CAPABILITIES}
+        self.assertEqual(dated, set(READER))
+        for key, row in rows.items():
+            with self.subTest(key=key):
+                identity = _missal_designators.calendar_identity(ROOT, key)
+                self.assertEqual((identity["edition"], identity["capability"]),
+                                 (row["designator"], row["capability"]))
+                self.assertEqual("calendar" in row, key in READER)
+
+
 class SyntheticRegistryTests(unittest.TestCase):
     """The checks fire on a registry that fails them."""
 
@@ -150,7 +209,8 @@ class SyntheticRegistryTests(unittest.TestCase):
         inventories.mkdir(parents=True)
         (inventories / "evidence.toml").write_text('[[books]]\nid = "demo-book"\n', encoding="utf-8")
         (inventories / "missal-designators-v1.toml").write_text(
-            'schema = "triptych-missal-designators/v1"\nas_of = "2026-11-14"\n' + rows,
+            'schema = "triptych-missal-designators/v1"\nas_of = "2026-11-14"\n'
+            '[[rites]]\nkey = "roman"\nname = "Roman Rite"\n' + rows,
             encoding="utf-8",
         )
         return held
@@ -164,7 +224,9 @@ rite = "roman"
 language = "la"
 year = 1920
 calendar = "demo"
+capability = "dated"
 qualification = "A stated limit. No separate act row is recorded."
+public_note = "A stated limit."
 sources = ["src/sources/inventories/evidence.toml#id=demo-book"]
 '''
 
@@ -183,6 +245,14 @@ sources = ["src/sources/inventories/evidence.toml#id=demo-book"]
             "source_edition": "Roman Missal, 1920 typical edition", "source_edition_short": "1920 typical edition",
         })
         self.assertNotIn("source_edition", coverage["inheritance"])
+
+    def test_two_books_may_not_share_a_short_form(self) -> None:
+        first = self.ROW.format(designator="Roman Missal, 1920 typical edition")
+        second = first.replace('key = "demo"', 'key = "demo-two"').replace(
+            'calendar = "demo"\ncapability = "dated"', 'not_offered = "no-copy"').replace(
+            "Roman Missal, 1920 typical edition", "Roman Missal, 1914 state, 1920 typical edition")
+        problems = _missal_designators.problems(self.repository(first + second), required=True)
+        self.assertTrue(any("short form '1920 typical edition' repeats 'demo'" in row for row in problems), problems)
 
     def test_a_missal_without_an_act_row_must_say_so(self) -> None:
         held = self.repository(
@@ -230,6 +300,57 @@ sources = ["src/sources/inventories/evidence.toml#id=demo-book"]
         )
         problems = _missal_designators.problems(held, required=True)
         self.assertTrue(any("reader calendar 'demo' has no designator" in row for row in problems), problems)
+
+    def offer(self, *changes: tuple[str, str], tail: str = "", files: tuple[str, ...] = ()) -> list[str]:
+        row = self.ROW.format(designator="Roman Missal, 1920 typical edition")
+        for old, new in changes:
+            self.assertIn(old, row)
+            row = row.replace(old, new)
+        held = self.repository(row + tail)
+        for name in files:
+            (held / "src/sources/inventories" / name).write_text("", encoding="utf-8")
+        return _missal_designators.problems(held, required=True)
+
+    def test_a_book_declares_what_it_offers_or_why_it_offers_nothing(self) -> None:
+        offered = 'capability = "dated"'
+        for change, words in (
+            ("", "exactly one of capability or not_offered"),
+            (offered + '\nnot_offered = "no-copy"', "exactly one of capability or not_offered"),
+            ('capability = "complete"', "capability has unknown value 'complete'"),
+            ('not_offered = "later"', "not_offered has unknown value 'later'"),
+            ('not_offered = "no-copy"', "a calendar and a dated or formulary capability go together"),
+            ('capability = "ordinary-only"', "a calendar and a dated or formulary capability go together"),
+        ):
+            with self.subTest(change=change):
+                problems = self.offer((offered, change))
+                self.assertTrue(any(words in row for row in problems), problems)
+        self.assertEqual(self.offer((offered, 'capability = "formulary"')), [])
+
+    def test_an_ordinary_only_book_needs_its_order_of_mass(self) -> None:
+        change = ('calendar = "demo"\ncapability = "dated"', 'capability = "ordinary-only"')
+        words = "an ordinary-only book needs demo-ordo-missae-v1.toml"
+        self.assertTrue(any(words in row for row in self.offer(change)))
+        self.assertFalse(any(words in row for row in self.offer(change, files=("demo-ordo-missae-v1.toml",))))
+
+    def test_a_reason_must_agree_with_what_is_held(self) -> None:
+        change = ('calendar = "demo"\ncapability = "dated"', 'not_offered = "not-prepared"')
+        self.assertTrue(any("no witness is held" in row for row in self.offer(change)))
+
+    def test_every_rite_in_use_has_one_name_and_no_other_is_listed(self) -> None:
+        self.assertTrue(any("rite 'demo' has no name in rites" in row
+                            for row in self.offer(('rite = "roman"', 'rite = "demo"'))))
+        spare = '\n[[rites]]\nkey = "spare"\nname = "Spare Rite"\n'
+        self.assertTrue(any("rites names 'spare', which no missal uses" in row for row in self.offer(tail=spare)))
+        again = '\n[[rites]]\nkey = "roman"\nname = "Roman Rite again"\n'
+        self.assertTrue(any("repeats a rite" in row for row in self.offer(tail=again)))
+
+    def test_a_stated_omission_needs_a_reason_and_a_resolving_source(self) -> None:
+        row = '\n[[not_listed]]\nsubject = "A family of books"\nreason = "Deferred."\nsource = "{}"\n'
+        good = "src/sources/inventories/evidence.toml#id=demo-book"
+        self.assertEqual(self.offer(tail=row.format(good)), [])
+        self.assertTrue(any("not_listed[0]" in one for one in self.offer(tail=row.format(good + "-absent"))))
+        self.assertTrue(any("not_listed[0] must hold exactly" in one
+                            for one in self.offer(tail=row.format(good).replace('reason = "Deferred."\n', ""))))
 
     def test_a_fixture_without_a_registry_keeps_its_own_header(self) -> None:
         held = Path(self.enterContext(tempfile.TemporaryDirectory()))

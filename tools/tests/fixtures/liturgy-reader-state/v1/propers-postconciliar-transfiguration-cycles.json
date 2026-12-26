@@ -58,13 +58,13 @@
         },
         "editionSlotLabel": "Entrance Antiphon",
         "selected": {
-          "kind": "scripture",
-          "bible": "douay-rheims",
-          "numbering": "vulgate",
+          "kind": "composed",
+          "language": "la",
+          "missing": false,
+          "bible": null,
+          "numbering": null,
           "cycle": null,
-          "references": [
-            "Matthew 17:5"
-          ],
+          "references": [],
           "availability": "held",
           "rights": null
         },
@@ -77,6 +77,36 @@
       },
       {
         "id": "proper/postconciliar/transfiguration-lord/002",
+        "kind": "proper",
+        "semanticSlot": {
+          "state": "mapped",
+          "identity": {
+            "id": "collect"
+          }
+        },
+        "editionSlotLabel": "Collect",
+        "selected": {
+          "kind": "composed",
+          "language": "la",
+          "missing": true,
+          "bible": null,
+          "numbering": null,
+          "cycle": null,
+          "references": [],
+          "availability": "unavailable",
+          "rights": null,
+          "held": false,
+          "reason": "latin-withheld"
+        },
+        "sourceHooks": [
+          {
+            "kind": "proper-structure",
+            "id": "postconciliar/transfiguration-lord/002"
+          }
+        ]
+      },
+      {
+        "id": "proper/postconciliar/transfiguration-lord/003",
         "kind": "proper",
         "semanticSlot": {
           "state": "mapped",
@@ -99,12 +129,12 @@
         "sourceHooks": [
           {
             "kind": "proper-structure",
-            "id": "postconciliar/transfiguration-lord/002"
+            "id": "postconciliar/transfiguration-lord/003"
           }
         ]
       },
       {
-        "id": "proper/postconciliar/transfiguration-lord/003",
+        "id": "proper/postconciliar/transfiguration-lord/004",
         "kind": "proper",
         "semanticSlot": {
           "state": "mapped",
@@ -127,12 +157,12 @@
         "sourceHooks": [
           {
             "kind": "proper-structure",
-            "id": "postconciliar/transfiguration-lord/003"
+            "id": "postconciliar/transfiguration-lord/004"
           }
         ]
       },
       {
-        "id": "proper/postconciliar/transfiguration-lord/004",
+        "id": "proper/postconciliar/transfiguration-lord/005",
         "kind": "proper",
         "semanticSlot": {
           "state": "mapped",
@@ -155,12 +185,12 @@
         "sourceHooks": [
           {
             "kind": "proper-structure",
-            "id": "postconciliar/transfiguration-lord/004"
+            "id": "postconciliar/transfiguration-lord/005"
           }
         ]
       },
       {
-        "id": "proper/postconciliar/transfiguration-lord/005",
+        "id": "proper/postconciliar/transfiguration-lord/006",
         "kind": "proper",
         "semanticSlot": {
           "state": "mapped",
@@ -183,12 +213,12 @@
         "sourceHooks": [
           {
             "kind": "proper-structure",
-            "id": "postconciliar/transfiguration-lord/005"
+            "id": "postconciliar/transfiguration-lord/006"
           }
         ]
       },
       {
-        "id": "proper/postconciliar/transfiguration-lord/006",
+        "id": "proper/postconciliar/transfiguration-lord/007",
         "kind": "proper",
         "semanticSlot": {
           "state": "mapped",
@@ -220,11 +250,11 @@
               "sourceHooks": [
                 {
                   "kind": "proper-structure",
-                  "id": "postconciliar/transfiguration-lord/006"
+                  "id": "postconciliar/transfiguration-lord/007"
                 },
                 {
                   "kind": "proper-cycle",
-                  "id": "postconciliar/transfiguration-lord/006/A"
+                  "id": "postconciliar/transfiguration-lord/007/A"
                 }
               ]
             },
@@ -245,11 +275,11 @@
               "sourceHooks": [
                 {
                   "kind": "proper-structure",
-                  "id": "postconciliar/transfiguration-lord/006"
+                  "id": "postconciliar/transfiguration-lord/007"
                 },
                 {
                   "kind": "proper-cycle",
-                  "id": "postconciliar/transfiguration-lord/006/B"
+                  "id": "postconciliar/transfiguration-lord/007/B"
                 }
               ]
             },
@@ -270,11 +300,11 @@
               "sourceHooks": [
                 {
                   "kind": "proper-structure",
-                  "id": "postconciliar/transfiguration-lord/006"
+                  "id": "postconciliar/transfiguration-lord/007"
                 },
                 {
                   "kind": "proper-cycle",
-                  "id": "postconciliar/transfiguration-lord/006/C"
+                  "id": "postconciliar/transfiguration-lord/007/C"
                 }
               ]
             }
@@ -283,12 +313,42 @@
         "sourceHooks": [
           {
             "kind": "proper-structure",
-            "id": "postconciliar/transfiguration-lord/006"
+            "id": "postconciliar/transfiguration-lord/007"
           }
         ]
       },
       {
-        "id": "proper/postconciliar/transfiguration-lord/007",
+        "id": "proper/postconciliar/transfiguration-lord/008",
+        "kind": "proper",
+        "semanticSlot": {
+          "state": "mapped",
+          "identity": {
+            "id": "prayer-over-offerings"
+          }
+        },
+        "editionSlotLabel": "Prayer over the Offerings",
+        "selected": {
+          "kind": "composed",
+          "language": "la",
+          "missing": true,
+          "bible": null,
+          "numbering": null,
+          "cycle": null,
+          "references": [],
+          "availability": "unavailable",
+          "rights": null,
+          "held": false,
+          "reason": "latin-withheld"
+        },
+        "sourceHooks": [
+          {
+            "kind": "proper-structure",
+            "id": "postconciliar/transfiguration-lord/008"
+          }
+        ]
+      },
+      {
+        "id": "proper/postconciliar/transfiguration-lord/009",
         "kind": "proper",
         "semanticSlot": {
           "state": "mapped",
@@ -311,7 +371,35 @@
         "sourceHooks": [
           {
             "kind": "proper-structure",
-            "id": "postconciliar/transfiguration-lord/007"
+            "id": "postconciliar/transfiguration-lord/009"
+          }
+        ]
+      },
+      {
+        "id": "proper/postconciliar/transfiguration-lord/010",
+        "kind": "proper",
+        "semanticSlot": {
+          "state": "mapped",
+          "identity": {
+            "id": "prayer-after-communion"
+          }
+        },
+        "editionSlotLabel": "Prayer after Communion",
+        "selected": {
+          "kind": "composed",
+          "language": "la",
+          "missing": false,
+          "bible": null,
+          "numbering": null,
+          "cycle": null,
+          "references": [],
+          "availability": "held",
+          "rights": null
+        },
+        "sourceHooks": [
+          {
+            "kind": "proper-structure",
+            "id": "postconciliar/transfiguration-lord/010"
           }
         ]
       }
@@ -320,8 +408,34 @@
       {
         "state": "supported",
         "scope": "formulary:transfiguration-lord",
-        "reasons": [],
-        "completeness": "complete"
+        "reasons": [
+          {
+            "kind": "text-not-held",
+            "count": 2,
+            "repositoryTerm": "proper-body",
+            "claims": [
+              {
+                "proper": "Collect",
+                "cycle": null
+              },
+              {
+                "proper": "Prayer over the Offerings",
+                "cycle": null
+              }
+            ]
+          }
+        ],
+        "completeness": "partial"
+      },
+      {
+        "state": "unavailable",
+        "scope": "proper-original:la",
+        "reasons": [
+          {
+            "kind": "text-withheld",
+            "count": 2
+          }
+        ]
       }
     ],
     "explicitAbsences": [
@@ -334,6 +448,6 @@
     ],
     "unresolvedChoices": [],
     "url": null,
-    "semanticHash": "b23925371f56901a4800f08a099023d3a9ac554943b592d5547382eee416503f"
+    "semanticHash": "d9cd20f0f7e24be050624ebd1156ca2e582e0cc6a825ec80d70ca71c16033141"
   }
 }

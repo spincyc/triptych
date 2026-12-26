@@ -1,0 +1,416 @@
+schema = 2
+record_type = "bindings"
+document = "theology/es-us/mariology/guadalupe"
+
+# U.S. Spanish edition, Claude. Written on 2026-12-14 and completed on
+# 2026-12-16 by the author.
+#
+# States say what the author did. Every source bound here was fetched whole
+# with curl (or, for the tracked texts, read in the repository), hashed with
+# sha256sum and matched to the SHA-256 its artifact record carries before any
+# page was read; hence `acquired`. `inspected` means the author read the
+# stated loci: on page images for the facsimiles (1648, 1649, 1785, 1896,
+# 1897, 1899, 1900, 1915, Notitiae 35), in text extracted from the saved bytes for the web pages, the
+# AAS PDFs and O'Gorman, and in the tracked text for ASS 25, AAS 2 and Torres
+# Amat. Nothing here is `verified`. Each source_fingerprint was computed with
+# the source library's own fingerprint function on 2026-12-16. Loci, digests
+# and limits are in research/source-audit.md.
+
+# ---- Acts and documents of the Church
+
+[[bindings]]
+source_id = "artifact.anonymous.coleccion-de-obras-y-opusculos-guadalupe-1785.madrid-lorenzo-de-san-martin-1785.ia-pdf-9ac0e221"
+loci = ["pp. 3-4", "p. 12", "pp. 25-26", "pp. 41-42", "p. 60", "p. 496", "pp. 537-538", "pp. 550-554", "pp. 561-562", "pp. 668-670"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5a38dd2448d66a090df7a0fd2fd65b8541822f0e11e15a42e825837d537dc2a1"
+context = "Benedict XIV's brief Non est equidem of 25 May 1754 as printed in 1785, read on the page images: the petition's statement that its account rests on constant tradition and authors (p. 4), its admission that no authentic eyewitness documents could be found (p. 12), the Congregation of Rites decree of 24 April 1754 and the dispositive clause (pp. 41-42), the dating clause (p. 60). The sixth lesson of the Office approved in 1754 (pp. 25-26: apparuisse fertur ... dicitur). Also Becerra Tanco's Felicidad de México: the Advertencia on its editions (p. 496: first printed in Mexico by the author; second, posthumous and enlarged, 1675); his Nahuatl conjectures on the name Guadalupe (pp. 537-538); the map, the Nahuatl notebook and the songs heard 'antes de la inundación' (pp. 550-554); the tradition heard by Gaspar de Prabez from Don Juan Valeriano (pp. 561-562). And Cabrera's Maravilla americana (pp. 668-670). All original Spanish or Latin, checked on the page images."
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.ass.025.historical-text-0cd99634"
+loci = ["pp. 116-117"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:914925f9361bc3d8f4944d3876ff5a0a65c4ddbf95fc3127564def79ae0ffceb"
+context = "Congregation of Rites, Mexicana. Dubium quoad collocationem statuarum in Ecclesia, 15 July 1892: the statues of Zumárraga and of Juan Diego, cui Deipara Virgo fertur apparuisse, may be placed in the church but not over the altar. Read in the tracked historical text; own rendering from the Latin."
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.aas.002.historical-text-270bc227"
+loci = ["pp. 98-99", "pp. 569-570", "p. 651"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0c83bf2dc8d0e1a4dd27ff1664d27018a5a2bf3992db1f21428e6ae4919a8978"
+context = "Pius X's letter to the Mexican bishops of 23 February 1910 (devotion in the Guadalupe shrine; Nutrix atque educatrix), his brief of 16 June 1910 recalling the 1737 patronage and Benedict XIV's 1754 confirmation, and the agenda item of the Congregation of Rites of 16 August 1910 on the patronage of Latin America. Read in the tracked historical text; own rendering of the brief from the Latin."
+
+[[bindings]]
+source_id = "artifact.holy-see.acta-apostolicae-sedis.volume-68-1976.vatican-ocr-pdf-b0101e98"
+loci = ["p. 278", "pp. 550-551", "p. 598", "pp. 602-604", "pp. 653-655"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:38eaf135966c711f86f55d2cf840f64e9e27527dd0fb20caf0c54d07b90e7680"
+context = "Paul VI's acts of 1976: provision of the new diocese of Orange in California (p. 278); brief of 19 July 1976 confirming Our Lady of Guadalupe as principal patroness of that diocese (pp. 550-551); Sacra illa transferring the minor-basilica title (p. 598); letter to Cardinal Miranda y Gómez (pp. 602-604); Spanish message for the dedication of 12 October 1976 (pp. 653-655). Read in the OCR text extracted from the AAS PDF; own renderings from the Latin."
+
+[[bindings]]
+source_id = "artifact.holy-see.acta-apostolicae-sedis.volume-82-1990.vatican-ocr-pdf-629766ef"
+loci = ["pp. 853-855", "pp. 1403-1405"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e45776ca340891686ef08b5dea7ed1d59015cfe87aa6cdeeb40864eb7615ab78"
+context = "John Paul II's apostolic letter granting liturgical cult to Blessed Juan Diego, 6 May 1990 (uti scripta ferunt; the hedged biography; the stages of the cause; the memorial on 9 December), and the Spanish beatification homily of the same day. Read in the OCR text extracted from the AAS PDF; own renderings from the Latin."
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.aas.094.vatican-pdf-2605b08b"
+loci = ["pp. 313-314", "pp. 488-489", "pp. 743-745"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3f3b8f0d7e6cd3421a3544e5efc745131a8b4536de63d4233837d6bba5f24fd5"
+context = "The consistory of 26 March 2002 (Juan Diego assigned to 30 July), the decree on the miracle of 20 December 2001 (preamble stating the 1531 apparition; the cure of Juan José Barragán Silva; constare de miraculo), and the Spanish canonization homily, footnoted Die 31 Iulii 2002. Read in the text extracted from the AAS PDF; own rendering of the preamble from the Latin."
+
+[[bindings]]
+source_id = "artifact.holy-see.notitiae.volume-35-numbers-394-395-1999.official-pdf-62901f00"
+loci = ["pp. 272-274"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:790f6eb556b138b38252e137bccac1ae28ae64b20d3dd6af10e768deeb7e5d14"
+context = "Decree Prot. 803/99/L of 25 March 1999 making Our Lady of Guadalupe a feast on 12 December throughout America. Read on the rendered page images; own rendering of the exposition from the Latin."
+
+[[bindings]]
+source_id = "artifact.holy-see.notitiae.volume-44-numbers-503-504-2008.official-pdf-74c8d174"
+loci = ["p. 369"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7aef8dc5b395801039529b65229dbc9b4cbe2dbf48ebf23452814b18af135031"
+context = "Variations of the General Roman Calendar: Saint Juan Diego Cuauhtlatoatzin added on 9 December and Our Lady of Guadalupe on 12 December, no rank stated on the page. The author's fetch matched the registered digest."
+
+[[bindings]]
+source_id = "artifact.pius-xii.radiomessage-guadalupe-1945.spanish-vatican-web-2026-12-14.official-spanish-3a8c0e8c"
+loci = ["paragraph beginning Y así sucedió"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:83467a7b282816b8dca840873ed80953cd0723494913f8d0f8ef15c706e4bf9e"
+context = "Pius XII's Spanish radio message of 12 October 1945 for the fiftieth anniversary of the coronation: the tilma painted by brushes not of this world, as tradition relates; Emperatriz de América; Noble indita; the cry of the persecution."
+
+[[bindings]]
+source_id = "artifact.john-paul-ii.homily-1979-01-27-guadalupe.spanish-vatican-web-2026-12-14.official-spanish-1ba53b46"
+loci = ["n. 2a"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b4fe4c7e4804628c77435043504bd5ad995bd77b1906c1fa221d7f81cff1da38"
+context = "John Paul II's Spanish homily in the Basilica of Guadalupe, 27 January 1979; short inline quotation of n. 2a."
+
+[[bindings]]
+source_id = "artifact.john-paul-ii.ecclesia-in-america.spanish-vatican-web-2026-12-14.official-spanish-5bd6765d"
+loci = ["11"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1035e4beba436ea17612c2524e321091dbf7aa60337e60eda573cfea5d4a8d8e"
+context = "Ecclesia in America n. 11 in the Holy See's Spanish: the 1531 apparition and evangelization; the mestizo face; venerated also in the North as Queen of all America; the feast of 12 December for the whole continent."
+
+[[bindings]]
+source_id = "artifact.benedict-xvi.homily-2011-12-12.spanish-vatican-web-2026-12-14.official-spanish-75fd3340"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:451d071c36b582916f4564a3af35bc82464dfe2244956353cd8b5379b9ac36dc"
+context = "Benedict XVI's Spanish homily of 12 December 2011: the image impressed on the tilma, the title Madre del verdadero Dios por quien se vive, the link with Ap 12, the bicentenary of independence."
+
+[[bindings]]
+source_id = "artifact.francis.homily-2016-02-13.spanish-vatican-web-2026-12-14.official-spanish-16fbfda2"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d03a1766af93ac104ff33425eac597fd9bb82c43382a7653dd65a513e568cbbd"
+context = "Francis's Spanish homily in the Basilica of Guadalupe, 13 February 2016: the Virgin who walked to Tepeyac with the people's clothes and language; Nican mopohua 55, 107, 118 and 119 in Spanish."
+
+[[bindings]]
+source_id = "artifact.leo-xiv.homily-2025-12-12.spanish-vatican-web-2026-12-14.official-spanish-d2d7acb3"
+role = "currentness-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a686d0803a46373df3dfa6b44853042ed572867e816f4671ffc0117b721c5938"
+context = "Leo XIV's Spanish homily of 12 December 2025 in Saint Peter's: the apparitions of 1531, Nican mopohua 26-27 and 119, the promise of divine fidelity."
+
+[[bindings]]
+source_id = "artifact.leo-xiv.homily-2026-12-12.spanish-vatican-web-2026-12-14.official-spanish-a8e4ed74"
+role = "currentness-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:56a2ad08773cec228b3000e3753f6bddbd76425ed19f1c5d9e47994df3d715f9"
+context = "Leo XIV's Spanish homily of 12 December 2026 in the parish of Nuestra Señora de Guadalupe y San Felipe, Rome: almost 500 years; the Nican mopohua as the account that has come down to us; Nican mopohua 29-30, 58-59 and 119. Refetched on 2026-12-16: different page markup, identical extracted text."
+
+[[bindings]]
+source_id = "artifact.leo-xiv.message-congress-guadalupe-2026.spanish-vatican-web-2026-12-14.official-spanish-1ac34d2a"
+role = "currentness-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c259c122b185dc61bea76a6dc13248c95623b7c77d7729279e6ab5dfdd5f5af0"
+context = "Leo XIV's Spanish message of 5 February 2026 to the theological-pastoral congress: Guadalupe as a lesson in the divine pedagogy of inculturation; no culture canonized; towards the five hundred years."
+
+[[bindings]]
+source_id = "artifact.holy-see.norms-supernatural-phenomena-2024.2026-12-14-vatican-es.html-c38e40f5"
+loci = ["presentation", "n. 12", "n. 13", "art. 22", "art. 27"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c9a409e08a8f505ce80970c074f553d507a3d09b378f26820f692bde94028d92"
+context = "Current procedural law in the Holy See's Spanish: the presentation on shrines never declared supernatural, with its note 24 quoting Verbum Domini 14; n. 12, no assent of faith after a Nihil obstat; n. 13, a canonization does not declare extraordinary phenomena authentic (Gemma Galgani); art. 22 § 2; art. 27 (note 16 read for the 1932 Galgani decree)."
+
+[[bindings]]
+source_id = "artifact.holy-see.mater-populi-fidelis.2026-12-14-vatican-es.html-80099130"
+loci = ["21-22", "43-44"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c90481d8c193b96dc5ca4f3db605b6a12272bab9637009575160bbf9e986bae2"
+context = "Mater Populi fidelis (4 November 2025) in the Holy See's Spanish: the title Co-redemptrix always inopportune (n. 22); the Tepeyac dialogue as an example of Mary's real maternity, quoting Guerrero Rosado's translation (n. 43 and its note 94); pastors to avoid any political instrumentalization (n. 44 and its note 96)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.2026-12-16-spanish-vatican-web.p1s1c2a1-sp-html-42948f1d"
+loci = ["67"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d90ff1f69c4e6c3d96d1987c88fa04970ab365ca92bf2965521772a9795555b4"
+context = "Catecismo n. 67 on private revelations, in the Holy See's Spanish."
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.2026-12-16-spanish-vatican-web.p3s2c1a1-sp-html-9b343ced"
+loci = ["2111", "2131-2132"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4e96cb7254d3f5dced9eefc8a539f73aa2698a8ac209dbd44f352cb87cbfa039"
+context = "Catecismo n. 2111 on superstition and nn. 2131-2132 on the veneration of images, in the Holy See's Spanish."
+
+[[bindings]]
+source_id = "artifact.second-vatican-council.lumen-gentium.2026-12-14-vatican-es.html-4a5d235a"
+loci = ["60", "62", "66-67"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2aa1e81afe7208014b87967ba9a41cec5d5f9ee1d2ff2803131bcd3965e6ee2d"
+context = "Lumen gentium nn. 60, 62 and 66-67 in the Holy See's Spanish: the one Mediator and Mary's subordinate maternal role; the cult of the Virgin; the warning against false exaggeration and excessive narrowness."
+
+# ---- Scripture
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-73-apocalipsis-8f520747"
+loci = ["Apoc.12.1"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:85778944240f5b3648306de48c97773e58f060d0f8357cd5e1edf274fb048ec4"
+context = "Ap 12, 1, read in the tracked verse text; public-domain study text, not the proclaimed Spanish."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-61-1-timoteo-89760517"
+loci = ["1Tim.2.5"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c7580df7da20eead9e66cd7650ee23f15716b9373c0838cf1df16d14b74f36bf"
+context = "1 Tim 2, 5, read in the tracked verse text; public-domain study text, not the proclaimed Spanish."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-50-juan-0467ac80"
+loci = ["John.2.5"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ae8e2976b313a7f51a6539dd64fb94e1065a02e955c5cd0b5d2b0e0547bd9e3b"
+context = "Jn 2, 5, read in the tracked verse text; public-domain study text, not the proclaimed Spanish."
+
+# ---- Historical sources
+
+[[bindings]]
+source_id = "artifact.miguel-sanchez.imagen-de-la-virgen-maria-1648.mexico-bernardo-calderon-1648.ia-pdf-e15bb6a1"
+loci = ["Fundamento de la historia"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a446ecec23f331952c7568a47329265711dcd2025019229eee4cc5411918e5ed"
+context = "The first printed narrative, 1648: the typological reading against Ap 12 and the statement that no papers were found in the archives and that the author relied on tradition. Read on the page images (PDF pp. 30-32)."
+
+[[bindings]]
+source_id = "artifact.luis-laso-de-la-vega.huei-tlamahuicoltica.mexico-juan-ruiz-1649.ia-pdf-1f5580f7"
+loci = ["fol. 1r", "fol. 5r"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d927854352bc50aad6f650374de73a29cadc646d78e3ad96b6b35805ebbd103b"
+context = "The 1649 Nahuatl print of the Nican mopohua, read on the page images: the heading and first sentences (fol. 1r, PDF p. 13) and the Lady's words to Juan Diego with the vocatives (fol. 5r, PDF p. 21). Own glosses recorded in research/renderings-nahuatl.toml."
+
+[[bindings]]
+source_id = "artifact.joaquin-garcia-icazbalceta.carta-origen-imagen-guadalupe.mexico-1896.ia-pdf-4c6be84f"
+loci = ["§ 17-20", "§ 28", "§ 30-31", "§ 54-59", "§ 68"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:25a299c0474afe70098babb386b4f34ecad4b9c95d16762992972b4503c8d918"
+context = "García Icazbalceta's letter of 1883, printed 1896: the editors' Advertencia on its origin (front matter); Sahagún's text on Tonantzin; Enríquez's letter (dated 25 September 1575); the argument from silence; the 1556 sermon and inquiry; the 1666 inquiries known only in Florencia's extracts and their loss in Rome (§ 54, § 57); the painters and physicians of 1666 and the 1795 canons (§ 56); Cabrera and the examinations of Bartolache, 1787 (§ 58); the hypothesis of a Nahuatl dramatic piece by Valeriano or another. Read in the Internet Archive OCR and checked on the page images for every passage quoted (pp. 31-32 rendered for § 56-58)."
+
+# ---- Studies
+
+[[bindings]]
+source_id = "artifact.edmundo-ogorman.destierro-de-sombras.unam-iih-digital-2019.parte-primera-capitulo-primero-e4100462"
+loci = ["parte I, cap. 1, pp. 7-14"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9caf3b159499bfb77ee06fb0a18585e4ddcc1b847656105d93972cabc3fdfd3e"
+context = "Part one, chapter one: the hermitage's advocation and feast, Montúfar's sermon of 6 September 1556, the Enríquez letter dated 23 September 1575, and the conclusion, with note 5, that Bustamante's account of the image's origin and date is to be held certain. Brief quotation under the UNAM non-profit reproduction notice."
+
+[[bindings]]
+source_id = "artifact.edmundo-ogorman.destierro-de-sombras.unam-iih-digital-2019.parte-primera-capitulo-tercero-477e8e90"
+loci = ["parte I, cap. 3, pp. 44-47"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:806d38b13128b8ff9b27185e8fb2393039a81a53fe9acbe5f46683f9ef5d0c85"
+context = "Part one, chapter three: the attribution of the Nican mopohua to Antonio Valeriano, resting chiefly on Sigüenza y Góngora; Valeriano's birth about 1524-1526; the readings of yancuican (Molina, Velázquez, Carochi and Siméon), notes 1 and 4."
+
+[[bindings]]
+source_id = "artifact.edmundo-ogorman.destierro-de-sombras.unam-iih-digital-2019.epilogo-2c883b42"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c19bd416961c8cce8d46f15cecd8165f545f4e8f094cfde957c85338537cda95"
+context = "The epilogue, pp. 145-146: the facts O'Gorman holds established about the image, his declared conjecture about Montúfar, and note 1 allowing a believer's supernatural explanation."
+
+[[bindings]]
+source_id = "artifact.edmundo-ogorman.destierro-de-sombras.unam-iih-digital-2019.apendice-quinto-d21046bc"
+loci = ["apéndice V"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5c907dda379f9bd7d5c8ae4358436941d7f3741e4d017563c7731ed0fc1430e9"
+context = "Appendix five, p. 246: the depositions of the 1556 inquiry ordered by theme, with Alonso Sánchez de Cisneros and Juan de Masseguer on the painting by the Indian Marcos, citing Chauvet's paleographic edition."
+
+[[bindings]]
+source_id = "artifact.edmundo-ogorman.destierro-de-sombras.unam-iih-digital-2019.bibliografia-5d6af2a4"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f290091c552e4f0068d23f72fa9011f07164b02c206b0cbefdd65771d82334ac"
+context = "The bibliography, pp. 296-297, entry Nican mopohua: the attribution to Valeriano held well founded and Burrus's dating of the oldest New York Public Library manuscript."
+
+# ---- Added 2026-12-16 after the first cold review
+
+[[bindings]]
+source_id = "artifact.francisco-de-florencia.estrella-del-norte-de-mexico-1688.mexico-1688-jcb-ia.ia-ocr-58e57d2b"
+loci = ["cap. 24, nn. 270-272"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6431eae602ebe8bb9a6fa3045221d876a363c82676bbc9be85b5aca58efbdcd5"
+context = "Florencia's own view of the reverse of the image ('por ser tan rala la manta', 'unos manchones de colores'), his conclusion that it was neither painted, printed nor stamped (n. 271), his report that the painters of 1666 declared they saw the whole figure painted on the reverse, and his proposed reconciliation of the two accounts (n. 272, printed '171' in the OCR), fols. 139v-141r. Read in Internet Archive's OCR only, not on the page images."
+
+[[bindings]]
+source_id = "artifact.jaime-cuadriello.cifra-signo-y-artilugio-2017.anales-iie-39-110-2017.scielo-pdf-7450af96"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a9c9d8521ba4ed10a22d8b697ddde41c07a3a2e4a24bc3bdfbfe91b358f6d631"
+context = "Cuadriello's history of the inspections of the image: the painters of 1666 (note 15, after Chávez Sánchez 2002), Cabrera and six colleagues on 30 April 1751, Bartolache's inspections and the notarial act of 1 March 1787 (note 18), the conservation intervention of 27 September 1982 by José Sol Rosales (note 38), Abbot Schulenburg's request that photographs of the reverse not be released (note 13), and the erasure of the crown (note 47). Used as the report for Bartolache and 1982."
+
+[[bindings]]
+source_id = "artifact.rodrigo-martinez-baracs.notas-elaboracion-nican-mopohua.unam-iih-homenaje-von-wobeser-2016.chapter-pdf-b9d25b22"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:da6370dd5907a645b29560ddc731717c72191ce637b7060f7026612ab2a9f9f3"
+context = "The state of the question on the date of the Nican mopohua (p. 317, with notes 2-9 naming Chauvet, Burrus, O'Gorman, León-Portilla, von Wobeser, Sousa-Poole-Lockhart 1998, Poole 1995 and Brading 2001), and the 1555-1556 hypothesis with the Anales de Juan Bautista, Chimalpahin and the Códice de Tlatelolco (pp. 324-331)."
+
+[[bindings]]
+source_id = "artifact.rodrigo-martinez-baracs.resena-von-wobeser-origenes-2024.historia-mexicana-73-4-2024.redalyc-pdf-558b7b1e"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2bdbc82f8f78831e2a6f9fc41eedaaeb6280bef09d18c890b167567bf3bac124"
+context = "Review of von Wobeser (2020): her conclusions on the image and on the slow forming of the apparition tradition, the dating of Becerra Tanco to 1666, the positions on Valeriano's authorship (before 1548, about 1555, late sixteenth century, or seventeenth century), and the reviewer's judgment that Valeriano's authorship is not proved."
+
+[[bindings]]
+source_id = "artifact.andrew-laird.nahua-humanism-valeriano-2016.ecn-52-2016.ecn-pdf-3c0d2087"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:90ab7b4d0d671825d542b9d177ce822d7c2c494746a28ec284bce6957553d709"
+context = "Laird's argument that Valeriano did not write the Nican mopohua (abstract; pp. 55-59), with the history of the attribution from Becerra Tanco and Sigüenza to Eguiara y Eguren."
+
+[[bindings]]
+source_id = "artifact.miguel-leon-portilla.conceptos-prehispanicos-nican-mopohua.unam-iih-homenaje-muriel-2000.chapter-pdf-48b19c34"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7c39fa22ab9f99bdc515c3b59aeffdba8df45c0e66fd78fd2d53adb18c2aa6a3"
+context = "León-Portilla on the Nahua concepts and diction of the Nican mopohua and on Valeriano's authorship about 1556 (pp. 111-117). His Nahuatl transcriptions and Spanish glosses are quoted briefly and attributed."
+
+[[bindings]]
+source_id = "artifact.marta-eugenia-garcia-ugarte.fe-tradicion-y-memoria-2025.unam-iis-2025.repository-pdf-6b8ae88a"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a6bf81f4575c1f06e4edb3c2496c0d773b5128b74eb0c8b0c50020b5aaa541d9"
+context = "The report used for the acts of 1887 (petition of 24 September 1886, approval by cable of 25 January 1887, brief of 8 February 1887 with its dispositive in Spanish), 1894 (decree of the Congregation of Rites of 6 March 1894 on the new Office, in the Spanish of Alarcón's pastoral; the Spanish of Leo XIII's letter of 2 August 1894 after Zubiría 1894, in cap. I; and, in cap. III, words about that letter which are the 1897 Historia's commentary, not the letter's), 1895 (coronation of 12 October) and 1896 (the Fifth Mexican Provincial Council's declaration, quoted after Testimonios históricos guadalupanos, p. 1279), 1908 and 1910 (minor basilica of 23 June 1908 and the patronage of Latin America dated 24 August 1910, after Pompa y Pompa 1938, p. 159), and Boturini's coronation attempt of 1740. The acts themselves were not read; ASS 19, 20, 26 and 27 were searched for the 1887 brief and the 1894 decree without result. Also cap. II, pp. 138-141: Bishop Sánchez Camacho of Tamaulipas's opposition to the coronation in 1887, the bishops' signed profession proposed by the bishop of Querétaro, the Holy See's note of 9 July 1888 signed by Cardinal Monaco reproving his manner of acting and speaking against the apparitions (after Poole 2006, p. 65), its publication in La Verdad on 17 August 1888 and his retraction; and introducción, p. 37, n. 9: the provincial councils of Antequera (1892-1893), Mexico (1896), Durango (1896-1897), Guadalajara (1896) and Michoacán (1897)."
+
+[[bindings]]
+source_id = "artifact.mario-salvador-arroyo-martinez-fabre.polemica-guadalupana-2024.mercurio-peruano-537-2024.journal-pdf-48bdeb5b"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:50ede8f7ffc0f5e4f2d56b41040431c7c0c3f54eb861bc40042571ed01d7ccc8"
+context = "An apparitionist statement of the case: the Schulenburg interview in Ixtus (1995) quoted at length; the defenders' explanations of the silence and the 1666 Informaciones; the eye studies; and Callahan and Smith's infrared study reported through their Spanish edition of 1981 (pp. 75, 84, 88, 92-95)."
+
+[[bindings]]
+source_id = "artifact.basilica-de-guadalupe.documentos-historicos.web-2026-12-16.web-html-d92348a4"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:76f762bfbf2a24945261594a8d41509f00e59f6c4332035f305f367b86dbe631"
+context = "The shrine's own synthesis of the documents it holds to confirm historicity: the Nican mopohua dated about 1556; the Anales de Juan Bautista (1555 entry); the Anales de Puebla y Tlaxcala (1531 and 1548 entries); the Nican motecpana; the Códice 1548 or Escalada with the claims of Dibble, the Banco de México and the UNAM Institute of Physics; the will of Juan García Martín's daughter (1559); the will of Bartolomé López (1537)."
+
+[[bindings]]
+source_id = "artifact.fidel-gonzalez-fernandez.comision-historica-juan-diego-zenit-1999.catholic-net-web-2026-12-16.web-html-fa650240"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:500009ee33cae924a3b6b118c48739c2ecfc329548158e6fcea23688a89d76f5"
+context = "The 1998 historical commission and its president's own article: appointment in early 1998, about thirty researchers, results presented on 28 October 1998; the silence of the first two decades 'no afirma ni niega nada. La cuestión está abierta'; the 1666 Informaciones among the surest documents; the Códice Escalada as a direct witness."
+
+[[bindings]]
+source_id = "artifact.holy-see.juan-diego-cuauhtlatoatzin-biografia-2002.2026-12-16-vatican-es.html-c7ad72b5"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f70dfac358b97b6e450e0b7caf4cba2ee71e62a9ce74b0b794aa2755506d7f0f"
+context = "The biography published by the Holy See for the canonization, addressed to the Pope: life dated 1474-1548 'según una tradición bien documentada', apparitions narrated without qualification."
+
+[[bindings]]
+source_id = "artifact.leticia-gamboa-ojeda.resena-brading-virgen-de-guadalupe-2002.historia-mexicana-52-2-2002.redalyc-pdf-a6759239"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3431a35e7d5952c6c6c5a646bb810b66b6f1ecfe9f29f9f82ec5d8f2c8866d08"
+context = "The report used for the conclusion of Sousa, Poole and Lockhart (1998): one pattern in all the Nahuatl sections of the 1649 volume, written or rewritten by one author on the basis of Sánchez (pp. 549-550); for Brading's dating of the indigenist tradition to the 1660s-1680s (p. 548); and for León-Portilla's reply."
+
+[[bindings]]
+source_id = "artifact.miguel-leon-portilla.antonio-valeriano-de-azcapotzalco.obras-tomo-iv-unam-iih-2009.chapter-pdf-dbfb063c"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:965eef8cb9daf724551d8cc68ee3c9e3b3539f380ee3c5c51b284dcf6d687608"
+context = "Valeriano's dates (c. 1522-1605) and offices: governor of Azcapotzalco in 1565 and judge-governor of Tenochtitlan from 1570, after Alvarado Tezozómoc (pp. 165-169)."
+
+[[bindings]]
+source_id = "artifact.leo-xiii.perlibenti-quidem.2026-12-16-vatican-it.html-d60167df"
+loci = ["paragraph beginning «Abbiamo ritenuto giusto»"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0643ba7f6d5e6bea6ef2a5ad5dcc9dc84ab753fb800de11a60c883684be6ebde"
+context = "Leo XIII's letter of 2 August 1894 to the Mexican episcopate, read in the Holy See's Italian text: the image commended from its origin 'come i vostri annali riferiscono'; no statement of a supernatural origin."
+
+[[bindings]]
+source_id = "artifact.anonymous.historia-de-la-aparicion-guadalupe-1897.mexico-la-europa-1897-ia.ia-pdf-c17a5bb6"
+loci = ["vol. II, pp. 309-311", "vol. II, pp. 365-367", "vol. II, p. 404", "vol. II, pp. 405-406, note", "vol. II, pp. 406-407"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:34fc3203cf77f16df2d88445ab8ac8941bbf3b8738736d1b232390c1e1beee4b"
+context = "Read on the page images of vol. II, pp. 404-407: the Latin of Perlibenti quidem ('ut annales referunt vestri') and the author's commentary on it ('del origen sobrenatural de su Santa Imagen'), which García Ugarte quotes in her cap. III; the Latin of the second-nocturn lessons of the 1894 Office in the note (pp. 405-406), with the clause 'uti antiqua et constanti traditione mandatur', and the author's Spanish translation of the lessons in the body (pp. 406-407), quoted in §70, with the clause 'según que por una antigua y constante tradición viene trasmitiéndose'; and the author's report that the Promoter of the Faith composed them. Also, on the page images of pp. 309-311 (book II, chapter 16), the circular of the bishop of Tamaulipas, Ciudad Victoria, 10 August 1888, published in La Verdad, no. 108, 17 August 1888, which gives the Latin of the Holy Office's note of 9 July 1888 signed by Cardinal Monaco ('summopere reprehenderunt tuum agendi loquendique modum contra miraculum seu apparitiones B. Mariae V. de Guadalupe'), the bishop's Spanish of it ('han reprendido gravísimamente tu modo de obrar y de hablar contra el milagro ó apariciones'), and his retraction; and, on pp. 365-366 (chapter 18), the author's summary of the chapter on the cult of Our Lady of Guadalupe in the acts of the first provincial council of Antequera (Oaxaca, 1893), which he says the Congregation of the Council approved in 1894 and which were printed at the Vatican press that year (pp. 458-461 of those acts), with its prohibition quoted in Spanish and his remark that it refers to the 1888 decree; and, on pp. 366-367, the first diocesan synod of Chilapa (April 1893) under Bishop Ramón Ibarra y González, the clergy's request for a 'protesta de Fe', and the bishop's decree, quoted with an omission, 'aprobamos y sancionamos la siguiente profesión de Fe en la Maravillosa Aparición de la Santísima Virgen de Guadalupe', requiring it 'en lo sucesivo' of children at First Communion, boarding seminarians on entry, ordinands before any order and parish priests on taking possession, and calling it 'esa creencia bendita, perfectamente comprobada' (the author cites Primer Sínodo Diocesano de Chilapa, pp. 7 and 23; the text of the profession is not given); and the second synod of May 1895 (the Virgin proclaimed sovereign of the diocese, an altar in every parish). The Antequera and Chilapa acts themselves were not read. The circular of 1888 (p. 310) gives the Holy Office note with an omission marked by dots ('Inquisitores Generales . . . . . . summopere'), which the leaf prints as such."
+
+[[bindings]]
+source_id = "artifact.fifth-mexican-provincial-council.acta-et-decreta-1896.mexico-el-catecismo-1900-ia.ia-pdf-fa1155d2"
+loci = ["pp. V-VII (review letter, 19 August 1898)", "pp. VIII-IX (promulgation, 12 October 1898)", "pp. XI-XIII (edict of 19 January 1899)", "nn. 434-440, pp. 123-126"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:be2895fae41cf2b8ace709adf3c716b41c8c507f868cef966678d6789f195611"
+context = "Read on the page images: the Sacred Congregation of the Council's letter of 19 August 1898 returning the council's acts and decrees with corrections, and saying that the council of 1771 lacked the force of law for want of the review prescribed by Sixtus V's Immensa; Alarcón's promulgation of 12 October 1898 of the decrees 'formulados por los Padres del V Concilio Provincial Mexicano y revisados por la Sede Apostólica'; his edict of 19 January 1899 making the council binding from 19 March 1899 in the dioceses of the province (Mexico, Puebla, Veracruz, Chilapa, Tulancingo, Cuernavaca); and decrees nn. 434-440 on the apparition, in the Spanish column, which is the province's translation of the promulgated Latin (n. 437: 'siguiendo las huellas del Concilio Antequerense'; n. 438: 'debe sin embargo, admitirse y respetarse', for the Latin 'esse recipiendam ac venerandam'; n. 440: 'prohibimos completamente que ninguno se atreva á hablar, escribir ó enseñar alguna cosa en contrario', without the Latin's 'in hac provincia'). The promulgation decree's footnote and the edict, read in the OCR text, say that the obligation first fixed for 12 December 1898 was deferred because the Roman copies were late; the edict calls the decrees 'legítimamente confirmados por la Suprema Autoridad de la Iglesia'."
+
+[[bindings]]
+source_id = "artifact.fifth-mexican-provincial-council.acta-et-decreta-1896.mexico-herrero-1899-ia.ia-pdf-d3d6a57d"
+loci = ["pp. 11-13 (Litterae recognitionis, 19 August 1898)", "pp. 15-16 (promulgation, 12 October 1898)", "nn. 434-440, pp. 134-136"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4b61386a6f3b81c98c7f612c12abd95423067c6f19e7e3a7af15bb1a811120e1"
+context = "The Latin of the council's decrees in the Mexican second edition of 1899, read on the page images: the Litterae recognitionis of the Sacred Congregation of the Council; the promulgation decree, by which the archbishop promulgates the decrees 'a Patribus Concilii Provincialis Mexicani Quinti lata et ab Apostolica Sede recognita, prout in exemplari Romae typis vaticanis edito continentur', after the cardinals 'emendationibus ac modificationibus adiectis, supremam perfecerunt illius recognitionem'; n. 434 ('miraculosam ... apparitionem'); n. 437 ('vestigia Concilii Antequerensis prementes'); n. 438 ('quamvis mysterium vel fidei dogma non sit ... esse recipiendam ac venerandam. Adeoque patere huius facti veritatem historicam'); n. 440 ('Ne quis unquam in hac provincia ... ab Apostolica Sede redarguatur, vel summopere reprehendatur eius agendi loquendique modus contra miraculum seu apparitiones ... omnino prohibemus'). Own Spanish renderings, given inline. The Roman edition of 1898 was not seen."
+
+[[bindings]]
+source_id = "artifact.franz-xaver-wernz.ius-decretalium.prati-giachetti-1915-tomus-ii-pars-2-ia.ia-pdf-da7eb67e"
+loci = ["n. 855, V, pp. 745-746"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ac26f929f3bc647e6e2baa6f774ca6ea2a809e1233343eac5abaa9e7b8a0f1a2"
+context = "The canonical witness on the nature of the recognitio of provincial councils under the law before 1917, read on the page images: papal confirmation not required by law and not ordinarily given in specific form; the recognitio by the Sacred Congregation of the Council required before promulgation; 'Quae recognitio est correctio atque censura'; it 'sane non efficit, ut decreta Concilii transformentur in decreta pontificia et ad universalem Ecclesiam extendantur', nor that everything in them be approved with supreme authority; yet it is 'testimonium authenticum Superioris competentis' that the council was duly held and that, once corrected, nothing in the decrees deserves censure, so that the decrees 'etsi maneant decreta Concilii' are more easily executed and more immune from challenge. Paraphrased in Spanish in §70 and §80 with the Latin phrase 'etsi maneant decreta Concilii'."
+
+[[bindings]]
+source_id = "artifact.edmundo-ogorman.destierro-de-sombras.unam-iih-digital-2019.parte-segunda-capitulo-cuarto-3758ea00"
+loci = ["parte II, cap. 4"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:af20cd1e34b92dcad702eb3176c0c3408d70089df303f481c9fa02c22771e91d"
+context = "The auto cabeza of the 1556 Información, quoted in §20: the inquiry was 'para saber y averiguar la verdad' whether the provincial 'había dicho alguna cosa de que debiese ser reprendido' (p. 102)."

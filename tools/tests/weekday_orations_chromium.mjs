@@ -228,7 +228,7 @@ try {
   const latinBoundary = (await properEvents()).filter(event => event.id.includes('/ot-34/'));
   assert.equal(latinBoundary.filter(event => event.selected.text).length, 1);
   assert.equal(latinBoundary.filter(event => event.selected.missing).length, 2);
-  assert.ok(await evaluate(cdp, 'document.querySelector("#reader-document").textContent.includes("unavailable")'));
+  assert.ok(await evaluate(cdp, 'document.querySelector("#reader-document").textContent.includes("The Latin is not given here yet.")'));
   for (const width of [393,320]) {
     await cdp.send('Emulation.setDeviceMetricsOverride', {width,height:844,deviceScaleFactor:1,mobile:false});
     assert.ok(await evaluate(cdp, 'document.documentElement.scrollWidth <= innerWidth'), 'no narrow viewport overflow');
@@ -271,7 +271,7 @@ try {
     row.text.includes('target wording remains uncollated') && row.text.includes('1879')));
   checks++;
 
-  row = await visit(cdp, base, DAY, route({date:'2026-06-04'}));
+  row = await visit(cdp, base, DAY, route({date:'2026-06-04','corpus-christi':'sunday'}));
   await evaluate(cdp, `(() => {const select=document.querySelector('[name=oration-mass]');
     select.value='ot-2';select.dispatchEvent(new Event('change',{bubbles:true}));select.form.requestSubmit();})()`);
   await waitFor(cdp, 'dayReaderDebug.ready && dayReaderDebug.state?.orationMass === "ot-2"', 'territorial prayers');
@@ -305,49 +305,17 @@ try {
   row = await visit(cdp, base, DAY, dedicationRoute);
   assert.ok(row.semantic, JSON.stringify({outcome:row.outcome,error:row.error}));
   const dedicationOriginal = await properEvents();
-  assert.equal(await evaluate(cdp, 'document.querySelector("[name=dedication-location]").value'), '');
-  await evaluate(cdp, `(() => {const select=document.querySelector('[name=dedication-location]');
-    select.value='in-dedicated-church';select.dispatchEvent(new Event('change',{bubbles:true}));select.form.requestSubmit();})()`);
-  assert.deepEqual(await properEvents(), dedicationOriginal, 'a location option alone is no attestation');
-  await evaluate(cdp, `(() => {const checkbox=document.querySelector('[name=confirm-dedication-location]');
-    checkbox.click();checkbox.form.requestSubmit();})()`);
-  await waitFor(cdp, 'dayReaderDebug.ready && dayReaderDebug.semantic?.events.some(row=>row.id.includes("/commune-dedicationis-ecclesiae/"))', 'confirmed inside location');
-  const inside = await properEvents();
-  const insideSecret = inside.filter(event=>event.id.includes('/commune-dedicationis-ecclesiae/'));
-  assert.equal(insideSecret.length, 1);
-  assert.ok(insideSecret[0].editionSlotLabel.includes('In ecclesia ipsa dedicata'));
-  assert.deepEqual(inside.filter(event=>!event.id.includes('/commune-dedicationis-ecclesiae/')), dedicationOriginal);
+  const secretText = () => evaluate(cdp, `(() => {const head=[...document.querySelectorAll('.proper-name')]
+    .find(node=>node.textContent.trim()==='Secret');return head?.closest('.proper').innerText || '';})()`);
+  assert.equal(await evaluate(cdp, 'document.querySelector("[name=dedication-location]")'), null, 'nothing is asked before reading');
+  assert.match(await secretText(), /\(ut, quicumque intra templi[^()]+placeamus;\) ut, dum/);
   await writeFile(resolve(SCRATCH, 'dedication-320.png'), Buffer.from((await cdp.send('Page.captureScreenshot')).data, 'base64'));
-  assert.equal(await evaluate(cdp, 'Array.from(new URLSearchParams(location.hash.slice(1)).keys()).some(key=>key.startsWith("dedication"))'), false);
   checks++;
-
-  for (const language of ['en','la']) {
-    await evaluate(cdp, `document.querySelector('#reader-orations').value=${JSON.stringify(language)};
-      document.querySelector('#date-form').requestSubmit()`);
-    await waitFor(cdp, `dayReaderDebug.ready && dayReaderDebug.state?.languages.orations === ${JSON.stringify(language)}`, 'dedication language change');
-    assert.equal(await evaluate(cdp, 'document.querySelector("[name=dedication-location]").value'), 'in-dedicated-church');
-    assert.equal((await properEvents()).filter(event=>event.id.includes('/commune-dedicationis-ecclesiae/')).length, 1);
-  }
-  checks++;
-
-  await evaluate(cdp, `(() => {const select=document.querySelector('[name=dedication-location]');
-    document.querySelector('.dedication-location-choice summary').click();
-    select.value='outside-dedicated-church';select.dispatchEvent(new Event('change',{bubbles:true}));
-    document.querySelector('[name=confirm-dedication-location]').click();select.form.requestSubmit();})()`);
-  await waitFor(cdp, 'dayReaderDebug.ready && document.querySelector(".dedication-location-choice .candidate-choice-locus")?.textContent.startsWith("Outside")', 'confirmed outside location');
-  const outside = await properEvents();
-  const outsideSecret = outside.filter(event=>event.id.includes('/commune-dedicationis-ecclesiae/'));
-  assert.equal(outsideSecret.length, 1);
-  assert.notEqual(outsideSecret[0].id, insideSecret[0].id);
-  assert.deepEqual(outside.filter(event=>!event.id.includes('/commune-dedicationis-ecclesiae/')), dedicationOriginal);
-  checks++;
-
-  await cdp.send('Page.reload');
-  await waitFor(cdp, 'window.dayReaderReady && document.querySelector("[name=dedication-location]")?.value === ""', 'location reconfirmation after reload');
-  assert.deepEqual(await properEvents(), dedicationOriginal);
+  await visit(cdp, base, DAY, dedicationRoute.replace('orations=la', 'orations=en'));
+  assert.match(await secretText(), /only in the church whose dedication is kept/);
+  assert.match(await secretText(), /\(that all of us[^()]+body and soul\) that/);
   await visit(cdp, base, DAY, dedicationRoute + '&dedication-location=outside-dedicated-church');
-  assert.equal(await evaluate(cdp, 'document.querySelector("[name=dedication-location]").value'), '');
-  assert.deepEqual(await properEvents(), dedicationOriginal, 'a URL does not attest the actual venue');
+  assert.deepEqual(await properEvents(), dedicationOriginal, 'a link that names a place opens the same page');
   checks++;
 
   const structure = readProductJSON(ROOT, 'src/web/data/structure/propers/postconciliar.json');

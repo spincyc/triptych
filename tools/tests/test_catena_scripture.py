@@ -179,12 +179,17 @@ class PublishedCatenaScriptureTests(unittest.TestCase):
         self.assertEqual([s["label"] for s in scripture["sections"]], ["Sus 1:1-64", "Bel 1:1"])
         self.assertEqual(scripture["verseCount"], 65)
 
-    def test_unmapped_or_absent_text_is_a_refusal(self) -> None:
-        for token, chapter, reason in (("Dan", 14, "no counterpart"), ("Ecclus", 3, "not mapped")):
-            with self.subTest(token=token):
-                scripture = self.view(token, chapter)["scripture"]
-                self.assertFalse(scripture["ok"])
-                self.assertIn(reason, scripture["problem"])
+    def test_unmapped_verses_are_shown_and_not_linked(self) -> None:
+        scripture = self.view("Ecclus", 3)["scripture"]
+        self.assertTrue(scripture["ok"], scripture)
+        self.assertFalse(scripture["canonicalAligned"])
+        self.assertIn("not linked to the commentary", scripture["note"])
+        self.assertTrue(self.view("Dan", 14)["scripture"]["ok"])
+
+    def test_an_unestablished_chapter_is_a_refusal(self) -> None:
+        view = bridge.call("catena", "view", "Esth", 1, "catholic-public-domain-version", "")
+        self.assertFalse(view["scripture"]["ok"])
+        self.assertIn("is not established", view["scripture"]["problem"])
 
 
 if __name__ == "__main__":

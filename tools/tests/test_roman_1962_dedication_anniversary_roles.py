@@ -1,4 +1,4 @@
-"""Four existing anniversary appointments; context-dependent Secrets stay unknown."""
+"""The anniversary prayers of a Dedication, and its Secret printed for two places."""
 from pathlib import Path
 import copy
 import hashlib
@@ -15,9 +15,9 @@ digest = lambda s: hashlib.sha256(s.encode()).hexdigest()
 canonical = lambda v: json.dumps(v,sort_keys=True,ensure_ascii=False,separators=(",",":"))
 DEFINITIONS = {'occasion-orations': {'families': ['Collect', 'Postcommunion'], 'options': {'anniversary': ['Collect', 'Postcommunion'], 'dedication-day': ['Collect (In ipso die Dedicationis)', 'Postcommunion (In ipso die Dedicationis)']}}, 'contextual-secret': {'families': ['Secret'], 'options': {'anniversary-in-church': ['Secret (In ecclesia ipsa dedicata)'], 'anniversary-outside-church': ['Secret (Extra ecclesiam ipsam dedicatam)'], 'dedication-day': ['Secret (In ipso die Dedicationis)']}}}
 DISPOSITIONS = {'occasion-orations': {'state': 'selected', 'option': 'anniversary'}, 'contextual-secret': {'state': 'unresolved', 'candidates': ['anniversary-in-church', 'anniversary-outside-church']}}
-COMMON_PROPERS_HASH = '4d7103cd7ced80936a4aab2610fb6a88c00f348232ca0affce308c9e3ea79cf0'
+COMMON_PROPERS_HASH = 'a1091e25757458f090fb1a46ccd9de171d56bfe2e7835db65cb8d8b6e32eb9da'
 PERMISSIONS = {'Collect': 'db0081ffeb2c7c4b5d33c7263cbb5e1c95388cf9cc188c353724494e36ec9edd', 'Postcommunion': '1e1b68fc5e38031b05f00941ca103af2b647d82e7d660e744e462ee882a89dd6'}
-COMMON_LEDGER_HASH = '607d872751cdbd01664709fd522b5120fae2697c94ea313a39c1d0a6c30c560d'
+COMMON_LEDGER_HASH = '4ff37b2be709140e5b1e1403c9cfe1a7abea588a7b45a3bbf35ac740461c8df4'
 ORIGINAL_REFERRALS = {'dedicatione-archibasilicae-mi-salvatoris': {'mass': 'commune-dedicationis-ecclesiae', 'citation': 'Missa Terribilis, de Communi Dedicationis ecclesiae [39]'}, 'dedicatione-basilicarum-ss-petri-pauli-apostolorum': {'mass': 'commune-dedicationis-ecclesiae', 'citation': 'Missa Terribilis, de Communi Dedicationis ecclesiae [39]'}}
 
 def orations(entries):
@@ -33,7 +33,11 @@ class DedicationAnniversaryRolesTests(unittest.TestCase):
             raise AssertionError(errors)
 
     def test_two_axes_and_exact_anniversary_dispositions_have_no_invented_context(self):
-        self.assertEqual(DEFINITIONS,self.index[COMMON]["common_sets"])
+        groups = copy.deepcopy(self.index[COMMON]["common_sets"])
+        place = groups["contextual-secret"].pop("place_words")
+        self.assertEqual(DEFINITIONS,groups)
+        self.assertEqual(("anniversary-in-church","anniversary-outside-church"),(place["shown"],place["without"]))
+        self.assertEqual({"la","en","es"},set(place["direction"]))
         for mass in FEASTS:
             ref = self.index[mass]["takes_from"]
             self.assertEqual(DISPOSITIONS,ref["common_sets"])
@@ -44,15 +48,18 @@ class DedicationAnniversaryRolesTests(unittest.TestCase):
             self.assertEqual({"anniversary-in-church","anniversary-outside-church"},
                              set(ref["common_sets"]["contextual-secret"]["candidates"]))
 
-    def test_four_existing_common_appointments_and_two_secrets_fail_closed(self):
+    def test_the_common_prayers_and_the_fuller_secret_are_appointed(self):
         count = 0
         for mass in FEASTS:
             entries,errors = C.resolve_propers(self.document,self.index[mass])
             self.assertEqual([],errors)
             prayers = orations(entries)
-            self.assertEqual(["Collect","Postcommunion"],[family for family,_,_ in prayers])
+            self.assertEqual(["Collect","Secret","Postcommunion"],[family for family,_,_ in prayers])
+            self.assertEqual("Secret (In ecclesia ipsa dedicata)",prayers[1][1]["name"])
             for family,p,origin in prayers:
                 self.assertEqual(COMMON,origin["mass"])
+                if family=="Secret":
+                    continue
                 self.assertEqual(family,p["name"])
                 self.assertEqual(PERMISSIONS[family],digest(p["text"]))
                 key = LatinKey(COMMON,"",family,"","",1)
@@ -75,7 +82,7 @@ class DedicationAnniversaryRolesTests(unittest.TestCase):
                 "state":"unresolved","candidates":["anniversary","dedication-day"]}
             entries,errors = C.resolve_propers(doc,m)
             self.assertEqual([],errors)
-            self.assertEqual([],orations(entries))
+            self.assertEqual(["Secret"],[f for f,_,_ in orations(entries)])
 
     def test_missing_secret_disposition_fails_closed_without_losing_known_roles(self):
         doc = copy.deepcopy(self.document)

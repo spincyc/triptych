@@ -1,5 +1,7 @@
 # Pre-1955 precedence: a proposal, and an argument that most of it is unnecessary
 
+**Later state, 23 December 2026.** The calendar now has a `rubrics.yaml` with numbered rows, and the Kalendarium that §8 item 2 asks for is recorded in `src/sources/calendars/roman-pre-1955/kalendarium.yaml`. See [`../recensions.md`](../recensions.md) §10.2. The text below is the argument as it was first written.
+
 **Status: proposal. Nothing here has been accepted, and nothing here has been built.** No code, schema or data file was changed in writing it. [`../recensions.md`](../recensions.md) §9.7 says the change it sketches "should be argued before it is written"; this file is that argument, and it reaches a different conclusion from the sketch. The decision belongs to a human reader, and the sections are ordered so that a reader who disagrees with the reasoning can find the disagreement rather than the conclusion.
 
 It concerns one question only: **what would have to change in this repository before `src/sources/calendars/roman-pre-1955/` could carry a `rubrics.yaml` and be offered in the missal selector.** It does not propose a pre-1955 `rubrics.yaml`, it does not decide any day, and it is not an authority for what was celebrated anywhere. [`calendar-computation.md`](calendar-computation.md) owns the arithmetic, [`../web-data.md`](../web-data.md) owns the emitted layer, and [`../recensions.md`](../recensions.md) owns Rules 1–8. Where this file disagrees with §9.7 of that document it says so in terms, and it does not edit it.

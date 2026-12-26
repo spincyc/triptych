@@ -298,14 +298,20 @@ class CalendarComputationGuidanceTest(unittest.TestCase):
     self.assertNotIn('<a id="sanctuary-pictorial-dictionaries"></a>', landing)
     self.assertIn("| Publication | ChatGPT | Claude | Gemini | Focus |", landing)
     self.assertIn("| **The Order of Mass** |", landing)
-    # Advent handbook reference cue sits directly above the Sunday Propers Calendar table.
+    # Advent and Christmas Time handbook reference cues sit directly above the Sunday Propers Calendar table.
     calendar = landing.split("## Sunday Propers Calendar", 1)[1].split("### Sunday replacements", 1)[0]
     before_table, _ = calendar.split("\n| Sunday | ChatGPT |", 1)
     cue = before_table.rstrip("\n").rsplit("\n", 1)[-1]
     self.assertTrue(cue.startswith("*Advent handbook*"))
+    self.assertIn("*Christmas Time handbook*", cue)
     for provider, label, prefix in (("gpt", "ChatGPT", ""), ("gemini", "Gemini", "gemini:")):
       self.assertIn(f"[{label}](../web/{provider}/{leaf}.html)", cue)
       marker = f"<!-- triptych-publication-reference: {prefix}{leaf} -->"
+      self.assertIn(marker, cue)
+      self.assertEqual(landing.count(marker), 1)
+    for provider, label, prefix in (("gpt", "ChatGPT", ""), ("claude", "Claude", "claude:"), ("gemini", "Gemini", "gemini:")):
+      self.assertIn(f"[{label}](../web/{provider}/{christmas_leaf}.html)", cue)
+      marker = f"<!-- triptych-publication-reference: {prefix}{christmas_leaf} -->"
       self.assertIn(marker, cue)
       self.assertEqual(landing.count(marker), 1)
     from importlib.machinery import SourceFileLoader
@@ -395,12 +401,12 @@ class CalendarComputationGuidanceTest(unittest.TestCase):
     self.assertLess(supper, passion)
     self.assertLess(passion, vigil)
     self.assertLess(vigil, easter)
-    self.assertNotRegex(calendar, r"\bPC-[A-Z0-9-]+\b")
+    self.assertNotRegex(landing.split("## Sunday Propers Calendar", 1)[1], r"\bPC-[A-Z0-9-]+\b")
     # The production plan no longer restates the registry's counts, so there
     # is no totals table to assert on; the registry above is the one source.
     self.assertNotRegex(landing, r"\b\d+ planned\b")
     self.assertIn(
-      "| PC-R08 | **Commemoration of All the Faithful Departed** | "
+      "| **Commemoration of All the Faithful Departed (November 2)** | "
       "Unresolved | Unresolved | Unresolved |",
       landing,
     )
@@ -409,6 +415,7 @@ class CalendarComputationGuidanceTest(unittest.TestCase):
     self.check_mass_catalogs(
       "pc-s05-nativity-of-the-lord-abc", "Nativity of the Lord", "La Natividad del Señor",
       ("vigil", "night", "dawn", "day"),
+      claude_masses=("vigil",),
     )
 
   def test_epiphany_catalogs_link_each_mass_and_its_companions(self):
@@ -417,27 +424,40 @@ class CalendarComputationGuidanceTest(unittest.TestCase):
       ("vigil", "day"),
     )
 
-  def check_mass_catalogs(self, slug, english, spanish, mass_names):
-    for root, prefix, missal, name, cycle, planned in (
+  def check_mass_catalogs(self, slug, english, spanish, mass_names, *, claude_masses=()):
+    for root, prefix, missal, name, cycle, planned, is_es in (
         (ROOT, "../", "roman-missal-third-edition-en-us-2011",
-         english, "Years A, B, and C", "Planned"),
+         english, "Years A, B, and C", "Planned", False),
         (ROOT / "es", "../../", "misal-romano-tercera-edicion-es-us-2018",
-         spanish, "Años A, B y C", "Previsto"),
+         spanish, "Años A, B y C", "Previsto", True),
     ):
       catalog = (root / "library/novus-ordo-liturgy.md").read_text()
       rows = [line.split(" | ") for line in catalog.splitlines()
               if line.startswith(f"| **{name}** | ")]
       self.assertEqual(len(rows), 1, name)
       _, gpt, claude, gemini = rows[0]
-      self.assertEqual(claude, planned)
-      label, *forms = gpt.split("<br>")
-      self.assertEqual(label, cycle)
-      for provider, entries in (("gpt", forms), ("gemini", gemini.split("<br>"))):
+      if not claude_masses:
+        self.assertEqual(claude, planned)
+      else:
+        c_label, *c_forms = claude.split("<br>")
+        self.assertEqual(c_label, cycle)
+        self.assertEqual(len(c_forms), len(claude_masses))
+        if not is_es:
+          c_base = (f"{prefix}web/claude/liturgy/roman-rite/postconciliar/{missal}/"
+                    f"propers/temporal/{slug}-")
+          self.assertEqual(
+            [re.findall(r"\]\(([^)]+)\)", entry) for entry in c_forms],
+            [[f"{c_base}{form}{suffix}.html" for suffix in ("", "-synthesis", "-homily")]
+             for form in claude_masses],
+          )
+      for provider, cell in (("gpt", gpt), ("gemini", gemini)):
         with self.subTest(missal=missal, provider=provider):
+          label, *forms = cell.split("<br>")
+          self.assertEqual(label, cycle)
           base = (f"{prefix}web/{provider}/liturgy/roman-rite/postconciliar/{missal}/"
                   f"propers/temporal/{slug}-")
           self.assertEqual(
-            [re.findall(r"\]\(([^)]+)\)", entry) for entry in entries],
+            [re.findall(r"\]\(([^)]+)\)", entry) for entry in forms],
             [[f"{base}{form}{suffix}.html" for suffix in ("", "-synthesis", "-homily")]
              for form in mass_names],
           )
@@ -605,10 +625,13 @@ class CalendarComputationGuidanceTest(unittest.TestCase):
 
   def test_approved_alpha_propers_do_not_regress_to_planned(self):
     def assert_guide(cell, provider, leaf):
-      # The publisher maps legacy PDF links to the same edition as direct readers.
+      # The publisher maps legacy PDF links to the same edition as direct readers;
+      # propers tables use concise Study links for each Full Study Guide.
       path = f"{provider}/liturgy/roman-rite/{leaf}"
       self.assertTrue(
-        f"[Full Study Guide](../pdf/{path}.pdf)" in cell
+        f"[Study](../pdf/{path}.pdf)" in cell
+        or f"[Study](../web/{path}.html)" in cell
+        or f"[Full Study Guide](../pdf/{path}.pdf)" in cell
         or f"[Full Study Guide](../web/{path}.html)" in cell,
         f"Missing full guide for {path} in {cell}",
       )

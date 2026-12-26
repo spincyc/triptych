@@ -67,12 +67,12 @@ class MissalPresentationUnitTests(unittest.TestCase):
         from lectern.widgets import Ink
 
         sample = [{"tag": "p", "classes": ["composed-label"], "runs": [
-            {"text": "Composed text — not scripture", "classes": ["composed-label"]},
+            {"text": "Prayer", "classes": ["composed-label"]},
         ]}]
         for mode in (False, True):
             with self.subTest(missal_mode=mode):
                 out = blocks(Ink(), sample, missal_mode=mode).content().plain
-                self.assertNotIn("Composed text — not scripture", out)
+                self.assertNotIn("Prayer", out)
 
     def test_complete_ratios_omitted_and_partial_ratios_retained(self) -> None:
         from lectern.missal import format_coverage_notice, is_complete_notice
@@ -84,7 +84,7 @@ class MissalPresentationUnitTests(unittest.TestCase):
         self.assertIn("all represented texts available", formatted)
         self.assertTrue(is_complete_notice(complete))
 
-        partial = "English Propers: 1/4 represented texts, 1/4 uses available. Exact target wording remains incomplete."
+        partial = "English Propers: 1/4 represented texts, 1/4 uses available. Not all of it is this Missal’s own wording."
         self.assertIn("1/4", format_coverage_notice(partial))
         self.assertFalse(is_complete_notice(partial))
 
@@ -189,18 +189,18 @@ class ColdReviewIntegrationTests(unittest.IsolatedAsyncioTestCase):
             self.assertIn("Choose a Mass form  [s]", _text(app, styles=False))
             await pilot.press("s")
             self.assertEqual([label for _, label in app.screen.options],
-                             ["First formulary", "Second formulary", "Third formulary"])
+                             ["First Mass", "Second Mass", "Third Mass"])
             self.assertIsNone(app.screen.query_one(OptionList).highlighted)
             await pilot.press("home", "down", "enter")
             await self.settle(app, pilot)
-            self.assertIn("Second formulary  [s] change form", _text(app, styles=False))
+            self.assertIn("Second Mass  [s] change form", _text(app, styles=False))
             await pilot.press("s")
             self.assertEqual([label for _, label in app.screen.options],
-                             ["First formulary", "Second formulary (selected)", "Third formulary"])
+                             ["First Mass", "Second Mass (selected)", "Third Mass"])
             await pilot.press("escape", "f")
             await self.settle(app, pilot)
             listing = app.query_one("#propers-list", OptionList)
-            self.assertIn("Second formulary", str(listing.highlighted_option.prompt))
+            self.assertIn("Second Mass", str(listing.highlighted_option.prompt))
 
     async def test_christmas_form_change_discards_only_the_previous_forms_proper_choice(self) -> None:
         from textual.widgets import OptionList
@@ -386,7 +386,7 @@ class ColdReviewIntegrationTests(unittest.IsolatedAsyncioTestCase):
                       if value and value[2:4] == ("ordinary-variant", ("eucharistic-prayer", "ep-iv"))]
             self.assertEqual([(territory, label) for _, territory, label in offers], [
                 ("corpus-christi-thursday", "IV"),
-                ("corpus-christi-transferred-to-sunday", "IV — applicability unresolved"),
+                ("corpus-christi-transferred-to-sunday", "IV — not settled for this day"),
             ])
             listing = app.screen.query_one(OptionList)
             listing.highlighted = listing.get_option_index(str(offers[0][0]))

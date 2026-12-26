@@ -1,0 +1,56 @@
+{
+ "schema": "triptych-second-reading-receipt/v1",
+ "recorded_on": "2026-12-23",
+ "artifact": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223",
+ "artifact_text_sha256": "a8324c81887576224aed04e6cae0afc0d8e4819d347a991e30e69fc886e4c87a",
+ "source": {
+  "artifact": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a",
+  "sha256": "9873693a2937c6a573ed050351b30c545b7464b87b06390785e504fb0aac7005"
+ },
+ "first_reading": "One agent transcribed the 55 rows from the page images, reading each twice.",
+ "second_reading": {
+  "reader": "A separate AI agent, not a person.",
+  "method": "Transcribed all 55 rows from the page images and saved them before opening the first text.",
+  "limit": "It had been given the first three and last two words of each row as a guide to the place. Those words were not read blind.",
+  "reading_tsv_sha256": "1156fac20460765b67fe4dc0b3a4f1a5c4493db25f5dd2594540d9f64f21bb05",
+  "comparison_md_sha256": "2e04aee3baf358829a0c5acd22624d9646847d53c1e4d031b5e49c7027574c8a",
+  "kept": "The two files and the enlargements are local working files and are not tracked."
+ },
+ "result": {
+  "rows": 55,
+  "agree_character_for_character": 54,
+  "differences": [
+   {
+    "seq": 55,
+    "printed_page": 355,
+    "artifact_page": 469,
+    "kind": "punctuation",
+    "first": "vel Benedicámus Dómino. Sacerdos inclinat",
+    "second": "vel Benedicámus Dómino, Sacerdos inclinat",
+    "disposition": "The full stop is kept. After enlarging the page the second reader supports it. It may be a comma that lost its tail, and the scan cannot settle that."
+   }
+  ]
+ },
+ "doubts_not_in_the_row_notes": [
+  {
+   "seq": 36,
+   "printed_page": 332,
+   "reading": "in hac potíssimum die",
+   "page": "The accent is worn to a small upright mark."
+  },
+  {
+   "seq": 38,
+   "printed_page": 333,
+   "reading": "prius habita, aliam",
+   "page": "A speck above the comma makes it look like a semicolon."
+  },
+  {
+   "seq": 48,
+   "printed_page": 333,
+   "reading": "Per eúmdem Christum",
+   "page": "The dot of the i runs into the stem and looks a little like an accent."
+  }
+ ],
+ "why_here": "A change to the notes column would change the artifact's recorded hash, so these three doubts are recorded here only.",
+ "not_covered": "Only the transcription was read again. The choice of rows, their places in the Ordinary, and the comparison with the Bonn printing and the 1962 edition were not reviewed. No person has reviewed the text."
+}

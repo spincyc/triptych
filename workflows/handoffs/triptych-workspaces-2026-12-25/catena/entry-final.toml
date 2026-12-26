@@ -1,0 +1,48 @@
+
+[[deliverables]]
+id = "catena-reader-and-data-2026-12-23"
+owner = "guidance/catena.md"
+promise = "Review the whole of Catena Omnia afresh and make it the best resource for studying commentary on every book of the Bible: a clear and complete reading page, fast delivery, accurate attributions, more whole-book commentaries in English, and builds and checks that need less memory and processor time."
+state = "candidate"
+
+  [[deliverables.requirements]]
+  id = "reading-page"
+  criterion = "The page opens at any book, chapter or verse, lists every comment by verse, author or date, shows each text beside its Scripture with author, work, translator and date, and works by keyboard, on a phone and in print. The Catena's own browser gate passes, and the gate over the whole site reports nothing that belongs to this page."
+  status = "pass"
+  evidence = ["src/web/browser/catena/catena.js", "tools/tests/catena_recovery_focus_gate.mjs", "tools/tests/corpus_browser_gate.mjs"]
+
+  [[deliverables.requirements]]
+  id = "delivery"
+  criterion = "One chapter's list, its texts, the authors and the search index are separate hash-bound files. Every passage published before is still published with the same words, except those withdrawn by a recorded decision."
+  status = "pass"
+  evidence = ["scripts/_catena_products.py", "scripts/_catena_search.py", "tools/tests/test_catena_products.py", "tools/tests/test_catena_search.py"]
+
+  [[deliverables.requirements]]
+  id = "new-commentaries"
+  criterion = "Gregory's Moralia on Job, Bellarmine and Augustine on the Psalms, and the Catena Aurea on Luke and John are published in English from held editions, each passage linked to its Vulgate verses. Source validation, the collection check and the held-corpus audit pass."
+  status = "pass"
+  evidence = ["src/sources/commentary/fragment-loci/Job.yaml", "src/sources/commentary/fragment-loci/Ps.yaml", "src/sources/commentary/fragment-loci/Luke.yaml", "src/sources/commentary/fragment-loci/John.yaml"]
+
+  [[deliverables.requirements]]
+  id = "second-voice"
+  criterion = "Bede and Rabanus Maurus stand in Latin and English on the books that had one commentator, 6,800 comments in nineteen commentaries, each tied to its verses. A second reader has compared every new English text with the Latin. The page labels it as machine translation."
+  status = "pass"
+  evidence = ["src/sources/commentary/fragment-loci/Ecclus.yaml", "src/sources/commentary/fragment-loci/Num.yaml", "src/sources/commentary/fragment-loci/1Kings.yaml", "src/sources/inventories/catena-text-marks-v1.toml", "THIRD_PARTY.md"]
+
+  [[deliverables.requirements]]
+  id = "machine-english-corrected"
+  criterion = "The publisher's machine English of Ambrose, Jerome and Bede is compared with the Latin. Each passage that says what the author does not say is withdrawn with its reason, replaced, and still reached by its old link."
+  status = "pass"
+  evidence = ["src/sources/inventories/catena-text-marks-v1.toml", "scripts/_catena_notes.py", "tools/tests/test_catena_products.py"]
+
+  [[deliverables.requirements]]
+  id = "accuracy"
+  criterion = "Latin that the printed Lapide does not support is withdrawn with a recorded reason, ancient translations are named as such, and the study bindings affected are read and renewed."
+  status = "pass"
+  evidence = ["src/sources/commentary/held-passage-review.yaml", "src/sources/inventories/catena-whole-work-reviews-v1.toml"]
+
+  [[deliverables.requirements]]
+  id = "cost"
+  criterion = "Memory and processor time of the source validator, collection check, audit and browser-data build are measured before and after, and the results are shown to be the same."
+  status = "pass"
+  evidence = ["scripts/_parsed_cache.py", "tools/tests/test_parsed_cache.py", "tools/source-library"]

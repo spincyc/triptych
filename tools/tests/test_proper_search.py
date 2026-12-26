@@ -18,9 +18,11 @@ from _product_data import browser_data_root, read_json
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
+import _everyday_names  # noqa: E402
 import _gzip_packs  # noqa: E402
 
 DATA = browser_data_root(ROOT) / 'structure/propers'
+CALENDARS = ROOT / "src/sources/calendars"
 
 
 def load_tool(path: Path, name: str):
@@ -40,8 +42,10 @@ class ProperSearchTests(unittest.TestCase):
             calendar: read_json(f"structure/propers/{calendar}.json", ROOT)
             for calendar in ("roman-1962", "postconciliar", "roman-pre-1955")
         }
+        known = list(cls.structures)
         cls.search = {
-            calendar: cls.generator.search_structure(structure)
+            calendar: cls.generator.search_structure(
+                structure, _everyday_names.names_of(CALENDARS, structure, known))
             for calendar, structure in cls.structures.items()
         }
 
@@ -50,7 +54,7 @@ class ProperSearchTests(unittest.TestCase):
                 "commemoratione-omnium-fidelium-defunctorum"]
         self.assertEqual([row["form_id"] for row in rows], ["first", "second", "third"])
         self.assertEqual([row["coverage"]["languages"][1]["occurrences"] for row in rows],
-                         [6, 6, 6])
+                         [9, 9, 9])
         self.assertTrue(all(row["fixed_date"] == "11-02" for row in rows))
         self.assertTrue(all(row["form_name"] for row in rows))
         self.assertEqual(len({(row["key"], row["form_id"]) for row in
@@ -86,8 +90,51 @@ class ProperSearchTests(unittest.TestCase):
                     self.assertLessEqual(len(incipit["text"]), 160)
             walk({**index, "rows": [{**row, "incipits": []} for row in index["rows"]]})
 
+    def test_everyday_words_lead_to_masses_each_missal_has(self) -> None:
+        # Building the names already stops at a Mass that is not there.
+        said = {calendar: {word: name for name in index["names"] for word in name["words"]}
+                for calendar, index in self.search.items()}
+        for calendar in ("roman-1962", "roman-pre-1955"):
+            for word, key in {"wedding": "votive-spouses", "marriage": "votive-spouses", "nuptial": "votive-spouses",
+                              "funeral": "requiem-burial", "burial": "requiem-burial",
+                              "ordination": "prayers-ordination"}.items():
+                self.assertEqual(said[calendar][word]["masses"][0], key, (calendar, word))
+                self.assertIsNone(said[calendar][word]["not_here"])
+        for word in ("wedding", "funeral"):
+            name = said["postconciliar"][word]
+            self.assertEqual((name["masses"], name["not_here"]),
+                             ([], "The present Missal’s wedding and funeral Masses are not here yet."))
+
+    def test_a_mass_that_is_not_here_is_not_called_missing_once_it_is(self) -> None:
+        # When these Masses come into the present missal, the table must follow.
+        for calendar, structure in self.structures.items():
+            absent = {name["words"][0] for name in self.search[calendar]["names"] if name["not_here"]}
+            keys = " ".join(mass["key"] for mass in structure["masses"])
+            kinds = {mass["kind"] for mass in structure["masses"]}
+            here = {"wedding": "spouses" in keys or "marriage" in keys, "funeral": "requiem" in kinds,
+                    "Holy Spirit": "votive-holy-spirit" in keys}
+            for word, held in here.items():
+                with self.subTest(calendar=calendar, word=word):
+                    self.assertEqual(word in absent, not held)
+
+    def test_the_table_of_names_refuses_a_mass_or_missal_it_does_not_know(self) -> None:
+        table = _everyday_names.read_everyday_names(CALENDARS)
+        structure, known = self.structures["roman-1962"], list(self.structures)
+        for name, change in (
+            ("absent Mass", {"roman-1962": ["votive-wedding"]}),
+            ("absent kind", {"roman-1962": [{"kind": "weddings"}]}),
+            ("unknown missal", {"roman-1570": ["votive-spouses"]}),
+            ("unknown sentence", {"not_here": {"roman-1962": "weddings"}}),
+            ("word twice", {"words": ["Funeral"]}),
+        ):
+            changed = copy.deepcopy(table)
+            changed["names"][0].update(change)
+            with self.subTest(name=name), self.assertRaises(ValueError):
+                _everyday_names.rows_of(changed, structure, known)
+
     def test_public_gate_rejects_body_and_private_metadata(self) -> None:
         valid = copy.deepcopy(self.search["roman-1962"])
+        valid["names"] = [{"words": ["Whitsun"], "masses": ["pentecost"], "not_here": None}]
         valid["rows"] = [next(row for row in valid["rows"] if row["key"] == key)
                          for key in ("pentecost", "resumed-epiphany-3")]
         self.assertIsNone(valid["rows"][0]["listing"])
@@ -104,6 +151,12 @@ class ProperSearchTests(unittest.TestCase):
                 registry="64")),
             ("listing unsafe season", lambda doc: doc["rows"][1]["listing"].update(
                 season="Epiphany Time")),
+            ("titles extra field", lambda doc: doc["rows"][0]["titles"].update(
+                es="Pentecostés")),
+            ("titles missing", lambda doc: doc["rows"][0].pop("titles")),
+            ("names missing", lambda doc: doc.pop("names")),
+            ("name for no Mass", lambda doc: doc["names"][0].update(masses=["wedding"])),
+            ("name extra field", lambda doc: doc["names"][0].update(locus="p. 1")),
         )
         for name, mutate in mutations:
             changed = copy.deepcopy(valid)

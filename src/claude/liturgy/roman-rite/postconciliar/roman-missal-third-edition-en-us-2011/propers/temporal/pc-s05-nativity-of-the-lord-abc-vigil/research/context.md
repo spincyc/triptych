@@ -1,13 +1,10 @@
 # Celebration context and complete appointed inventory
 
-Resolved for the `proper-study` v23 production of this Claude postconciliar
-leaf, run `b770fda8da586ebf`, seeded at commit
-`e09a18c2fdbad01c7851e70ea80328dc88ea514c`, on 23 December 2026 by
-`claude-opus-5-6` in a fresh Claude Code harness subagent, with no research
-handoff. The record was first written on 16 December 2026 by
-`claude-opus-5-5` for this leaf's unfinished v22 run `e3dd5bd7419f92ff`. It was
-carried forward, and this stage checked it against its witnesses instead of
-relying on that run's result.
+Resolved for this Claude postconciliar leaf on 23 December 2026 by Claude Opus
+5.6 (`claude-opus-5-6`), in run `73fdef372529b9c5` of `proper-study` v24. The
+record was first written on 16 December 2026 in run `e3dd5bd7419f92ff` (v22) and
+revised earlier on 23 December in run `b770fda8da586ebf` (v23). Neither run was
+finished. This stage read the witnesses again and relies on neither run's result.
 
 Every authority was read for this Mass. No other provider's leaf, shared owner,
 production record or release record was opened, no other Claude Christmas leaf
@@ -15,32 +12,31 @@ was sought, and nothing here comes from the 1962 calendar, Missal or propers.
 This record settles what is studied. Research collates the sources and may
 correct it from evidence.
 
-**What the 23 December check covered.** Fresh copies of both national calendars,
-the 2002 Missal, the 1981 *Ordo*, the *Notitiae* issue, the ICEL excerpt, canons
-1244–1253, the five *Nova Vulgata* books and General Instruction chapters VII
-and VIII matched their registered hashes. The controlling pages of each were
-read again. The USCCB readings page was read again in its present state. The
-tracked Clementine, Douay–Rheims and King James verses were read again. For the
-first time a copy of the United States altar book was read, in the registered
-third-party file named below.
+**What this check covered.** Fresh copies of both national calendars, the 2002
+Missal, the 1981 *Ordo*, the *Notitiae* issue, the ICEL excerpt, the United
+States altar book, canons 1244–1253, the five *Nova Vulgata* books, General
+Instruction chapters II, VII and VIII and the 2019 capture of the bishops'
+proclamation page all matched their registered hashes. The controlling pages of
+each were read again. The USCCB readings page was read again in its present
+state. The tracked Clementine, Douay–Rheims and King James verses were read
+again.
 
-**What changed on 23 December.**
+**What this check changed.**
 
-- The approved English of every Missal text of this Mass has now been read.
-  Several descriptions in the owner stood too close to it and were rewritten
-  from the Latin. The altar book also names Prefaces I, II and III for this
-  Mass, prints the blessing's *night (day)* with no rubric choosing between
-  them, and places the Nativity proclamation outside the Mass.
-- Inventory row 3 and the boundary checks now state how the United States text
-  reads Isaiah 62:1–5. In v. 5 its first subject is the city's Builder, not her
-  sons.
-- Inventory row 5 no longer lists the bracketed introduction as a difference
-  between the *Ordo* and the United States text. Both have one.
-- The build edge, the registrations and the list of remaining work are brought
-  up to date.
+- The 2019 capture of the proclamation page is registered and bound. This record
+  used to say that it was not.
+- Chapter II of the General Instruction matches its registered capture again.
+- The publication mode states the maintainer's decision of 23 December 2026,
+  which extends the authorization to publication.
+- The two *tituli* that call Christ son of David are quoted each in its own case,
+  *Filio David* and *Filii David*.
+- The owner's findings on the early chant cues, the Alleluia verse's old rubric,
+  the early Prayer after Communion and Preface III are corrected or completed
+  (owner, findings 4–8).
+- The list of remaining work is brought up to date.
 
-Two corrections made by the v22 run's research on 16 December stand after this
-check: the Gospel's two forms are keyed separately as `gospel-long` and
+The celebration, date, cycle, inventory, boundaries and branches stand as they
+were. The Gospel's two forms are keyed separately as `gospel-long` and
 `gospel-short`, and the whole of Acts 13:22 is heard in the United States text.
 
 ## Identity, governing books and territory
@@ -57,8 +53,8 @@ check: the Gospel's two forms are keyed separately as `gospel-long` and
 | Lectionary | *Lectionary for Mass for Use in the Dioceses of the United States of America*, second typical edition, Volume I, no. 13; based on the *Ordo lectionum Missae*, editio typica altera (1981), as emended (2027 calendar, printed p. 5) |
 | Other controlling books | *General Instruction of the Roman Missal*, United States English edition, in the states listed below and in the altar book, and its Latin in the 2002 Missal; *Normae universales* and *Calendarium Romanum generale* in the Latin printed in the 2002 Missal and the English printed in the altar book; the USCCB *Liturgical Calendar for the Dioceses of the United States of America* for 2026 and for 2027; the *Code of Canon Law*, cann. 1246 and 1248, for the obligation only |
 | Territory | Dioceses of the United States of America, national calendar only. No diocesan, religious, parish, titular, dedication or patronal calendar was supplied, and none is applied. The 2027 calendar's note 4 (printed p. 6) records that Christmas remains a holyday of obligation in the State of Hawaii as well |
-| Language | The approved United States English governs the celebration. This production is not to print it or paraphrase it closely: Scripture appears in the public-domain Douay–Rheims (Challoner) as a study translation; orations, Prefaces, *Communicantes* and blessing by Latin incipit and description. The approved English was read on 23 December 2026 for comparison only and is not retained |
-| Publication mode | Full three-document study under the postconciliar rights position, authorized for provider `claude` on 16 December 2026 by `guidance/liturgy/propers-production-plan.md` (the Christmas authorization, which covers preparation on the feature branch and not publication to main). The plan's reference-only scope authorizes no target, so this leaf is not reference-only |
+| Language | The approved United States English governs the celebration. This production is not to print it or paraphrase it closely: Scripture appears in the public-domain Douay–Rheims (Challoner) as a study translation; orations, Prefaces, *Communicantes* and blessing by Latin incipit and description. The approved English was read for comparison only and is not retained |
+| Publication mode | Full three-document study under the postconciliar rights position, authorized for provider `claude` on 16 December 2026 by `guidance/liturgy/propers-production-plan.md` (the Christmas authorization). On 23 December 2026 the maintainer extended it from preparation to publication, once a set is accepted, its record archived and the deployment checks pass. The plan's reference-only scope authorizes no target, so this leaf is not reference-only |
 | Requested study cycle | `ABC`, stated by the identity: one target covers Years A, B and C |
 | Cycle appointed on the date | Year B. 24 December 2026 falls in the liturgical year that began on 29 November 2026 and ends in 2027; `2027 mod 3 = 2`; the 2027 calendar's table (printed p. 5) gives Year B from 29 November 2026 to 21 November 2027. No. 13 is the same in every year, so the requested coverage and the appointed cycle do not conflict: the manifest records `ABC` coverage and the actual cycle B |
 | Homily audience | Adult parish assembly |
@@ -259,7 +255,8 @@ readings are therefore `seasonal or ritual`. The psalm is `responsorial` and
 the verse `acclamatory` (GIRM 61–62). No. 123 (artifact p. 49, page image)
 says a titulus indicates the reading's chief theme and, where necessary, the
 link between the readings of one Mass. These are `textual observation`s: the
-second reading's titulus and the longer Gospel's both end *Filii David*; the
+second reading's titulus and the longer Gospel's both end by calling Christ
+son of David (*Filio David*, *Filii David*); the
 psalm's covenant with David and his seed (vv. 4–5), Paul's "from his offspring"
 (Acts 13:23) and the Gospel's genealogy and "Joseph, son of David" (Matthew
 1:16, 20) all concern David's line; the Gospel's naming of the child (Matthew
@@ -330,15 +327,15 @@ The loci were read in the registered Internet Archive captures, fetched on
 
 | Chapter | Registered capture read | Loci |
 | --- | --- | --- |
-| II | `artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-ii-wayback-2026-10-15-b6bc5b79`, 108,769 bytes | 48, 51, 53, 61, 62, 63, 66, 68, 74, 87 |
+| II | `artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-ii-wayback-2026-10-15-b6bc5b79`, 108,769 bytes | 48, 51, 53, 61, 62, 63, 66, 68, 69, 74, 87 |
 | VII | `…usccb-chapter-vii-wayback-2026-06-13-e973bb8f`, 58,095 bytes | 365 a–d |
 | VIII | `…usccb-chapter-viii-wayback-2026-06-18-dbdf98d9`, 53,258 bytes | 372, 374 |
 
-On 23 December 2026 the captures of chapters VII and VIII were fetched again and
-matched. The replay address of chapter II then returned 110,622 decoded bytes,
-SHA-256 `5636017bac910b65d2b29ab530626d81135ccccb5a21488440a44d48be1614d8`,
-which is not the registered state; nos. 48, 51, 53, 61, 62, 66, 68, 74 and 87
-read there support every use made of them here.
+On 23 December 2026 all three captures were fetched again and matched, and every
+locus was read again, with no. 69 in chapter II. An earlier request that day for
+chapter II had returned another state (110,622 decoded bytes, SHA-256
+`5636017bac910b65d2b29ab530626d81135ccccb5a21488440a44d48be1614d8`), which read
+the same at the loci used here; nothing rests on it.
 
 Nos. 137, 204 c and 346 a were read in the Latin of the 2002 Missal (pp. 30, 37
 and 52) and in the English of the altar book (printed pp. 47, 56 and 75).
@@ -379,7 +376,7 @@ and 52) and in the English of the altar book (printed pp. 47, 56 and 75).
   with it. The owner's descriptions of both antiphons, the Collect, the three
   Prefaces, the Prayer after Communion and the blessing were rewritten because
   they coincided with it or ran too near it. The same comparison falls to every
-  later description, and to the phrases named under *What remains*. The
+  later description. The
   controlling rights records are named by the owner.
 
 ## Sources read for this resolution
@@ -423,47 +420,48 @@ official witnesses*:
 | Source | What was read |
 | --- | --- |
 | The United States altar book, `artifact.catholic-church.missale-romanum.2011-english-us-unidentified-digital-printing.third-party-pdf-1cf11339`; fresh copy, 56,408,992 bytes, SHA-256 `1cf11339cb0c3a25d78dd8d1fd94c88a50e7175d7122cd562cfb02863df9cb7b`, matched before reading | Text layer: title and approval pages; General Instruction nos. 137, 204 and 346 (printed pp. 47, 56, 75); Universal Norms nos. 3, 11, 33–34 and 59 (pp. 110, 111, 113, 119); the calendar for December (p. 132); the Vigil Mass (p. 171, also in the page image); Prefaces I–III of the Nativity and their rubrics (pp. 538, 540, 542); the proper *Communicantes* (p. 637); the solemn blessings (pp. 674–675); Appendix I, the Nativity proclamation's directions (p. 1450). In this file the printed page is the physical page plus two at these places. Restricted; not retained. The registered record calls the transmission unauthenticated, so it is a witness to the approved English and its rubrics, not an authoritative exemplar |
-| USCCB page of the same proclamation, Internet Archive capture of 16 December 2019, `https://web.archive.org/web/20191216025118id_/https://www.usccb.org/prayer-and-worship/liturgical-year/christmas/christmas-proclamation.cfm`; 47,766 bytes, SHA-256 `0b92d99231c52634d8144344987ef7e60b94c1f8f22d9f75250aa44a2d457328` | The introduction's directions, which are the altar book's. The library registers a later state of the USCCB page (`artifact.united-states-conference-of-catholic-bishops.christmas-proclamation.2026-12-16-web.usccb-html-2adbc8b3`); direct requests for the page were refused (HTTP 403) on 23 December 2026, so that state was not read here |
+| USCCB page of the same proclamation, Internet Archive capture of 16 December 2019, `artifact.united-states-conference-of-catholic-bishops.christmas-proclamation.2019-12-16-web.wayback-html-0b92d992`; fresh copy, 47,766 bytes, SHA-256 `0b92d99231c52634d8144344987ef7e60b94c1f8f22d9f75250aa44a2d457328`, matched before reading | The introduction's directions, which are the altar book's. The capture is registered and bound to this leaf. The library also registers a later state of the page (`…2026-12-16-web.usccb-html-2adbc8b3`); direct requests for it were refused (HTTP 403) on 23 December 2026, so that state was not read here and nothing rests on it |
+| The 1862 Pustet Missal, printed p. 15, page image `artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-bookreader-leaf-100-bb8919e9`; fresh copy, SHA-256 `bb8919e937afcaa6c388712e62a40dc29c57a5e6348bdf3ab52347c42a8cc17a`, matched before reading | The Vigil's Alleluia verse with its rubric, the Communion with its locator, and the Postcommunion. Read only for the history of these texts, in the owner's findings 5, 7 and 8. It decides nothing about this Mass |
 
 Nothing fetched is retained in the repository.
 
 ## Research handoff
 
-None was supplied (`research_handoff = none`).
+The run was given a set of preliminary working notes. They were read as leads
+only. Every statement here rests on the witnesses named in it, and none on those
+notes.
 
 ## What remains for research
 
 The leaf already holds `propers/verified.md`, `research/scope.md`,
 `research/interpretations.md`, `research/review-dependencies.toml`, the binding
-and disposition records and a chronology record from the v22 run. That run's
-repairs after its research review were never reviewed again. This stage did not
-rework those records; research verifies them, and takes these points up first:
+and disposition records and a chronology record. None has passed review. This
+stage did not rework them. The points an earlier form of this record listed are
+done: the chronology no longer uses the event the corpus dropped, the phrases
+close to the approved English are gone, the bridal reading is tested against the
+United States text's Builder, and the altar book and the 2019 capture are bound.
+This stage left research four points to take up first. Research settled all four
+later on 23 December (`scope.md`, section 15); they are kept here as they were
+handed over:
 
-- **Chronology.** The recovered chronology rests on an event
-  (`life-of-christ.angel-appears-to-joseph`) that the shared corpus no longer
-  has. The corpus now leaves Matthew 1:18–24 undated and binds only Matthew 1:25
-  to the Nativity. Rebuild the record with `--presentation orientation-v4` and
-  correct `scope.md` where it reports the old binding.
-- **Descriptions near the approved English.** `interpretations.md` gives in
-  English, without a source, phrases that are the approved texts' own: the
-  Entrance antiphon ("Today you will know … in the morning you will see"), the
-  Communion antiphon ("The glory of the Lord will be revealed") and the
-  Alleluia verse ("The Saviour of the world will reign over us"). Quote the
-  Latin or describe. `chronology-inputs.toml` glosses the Alleluia verse and the
-  Collect as this record formerly did; use the wording of rows 2 and 6 above.
-- **Isaiah 62:5 as proclaimed.** Test every argument from the bridegroom and the
-  bride against the United States text's Builder (*Boundary checks*).
-- **Stale statements.** `propers/verified.md` still says that the *Nova Vulgata*
-  states of Exodus, Acts and Matthew await registration and that no altar-book
-  printing was read. The first is done; the second is answered above, within the
-  limits stated there.
-- **Bindings.** The altar-book file and the 2019 capture of the proclamation
-  page are read here and not yet bound; the capture is not registered. The
-  present state of the readings page and the second state of General Instruction
-  chapter II are rechecks of bound sources.
+- **Chronology.** The record and its annotations no longer match what the tool
+  now answers. Before this stage only the recorded hashes of the two edition
+  registry files had moved; this stage's edits to the manifest and the owner
+  move theirs. Render both again. No date or passage has changed.
+- **The *tituli*.** `propers/verified.md` says that the *tituli* for Acts 13 and
+  Matthew 1 both end *Filii David*. The first ends *Filio David*.
+- **The Hadrianum's chants.** The chant cues at the Vigil are a ninth-century
+  scribe's, in the margins of one manuscript, and not part of the sacramentary's
+  own text (owner, finding 6). `propers/verified.md` and `scope.md` should say
+  so wherever they use them.
+- **The Alleluia verse's old rubric.** It has now been read on the 1862 page
+  (owner, finding 8). `propers/verified.md`, `scope.md` and the notes in
+  `review-dependencies.toml` still rest it on a finding aid's report. The page
+  image, `artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-bookreader-leaf-100-bb8919e9`,
+  is registered and needs a binding here.
 
-The questions set for research at the first resolution, which the recovered
-records answer in part:
+The questions set for research at the first resolution follow. `scope.md`
+answers most of them, and its section 10 lists those still open:
 
 - **Missal texts.** The early sources of the Collect, the Prayer over the
   Offerings, the Prayer after Communion, the three Prefaces and the blessing;

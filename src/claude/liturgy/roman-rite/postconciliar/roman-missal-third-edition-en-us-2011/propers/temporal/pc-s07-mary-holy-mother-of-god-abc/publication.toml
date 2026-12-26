@@ -1,0 +1,73 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+
+[document.main]
+pdftitle = 'Mary, the Holy Mother of God: A Study of the Proper'
+pdfsubject = 'The Mass of 1 January in the Roman Missal, Third Edition, for the United States, studied in three interpretations'
+title = 'Mary, the Holy Mother of God'
+subtitle = 'Sollemnitas sanctae Dei Genetricis Mariae'
+source-line = 'Roman Missal, Third Edition \quad\textperiodcentered\quad Lectionary for Mass, no.~18'
+occasion-line = '''The Octave Day of the Nativity, 1~January 2027:\\
+a study of the proper in three interpretations'''
+body = [
+  { component = "opening" },
+  { component = "appointed-texts" },
+  { component = "each-element" },
+  '\clearpage',
+  { component = "made-of-a-woman" },
+  '\Needspace{12\baselineskip}',
+  { component = "his-name-was-called-jesus" },
+  '\Needspace{12\baselineskip}',
+  { component = "mary-kept-all-these-words" },
+  '\Needspace{12\baselineskip}',
+  { component = "comparison" },
+]
+apparatus = [
+  { component = "liturgical-resolution" },
+  { component = "study-apparatus" },
+]
+
+[document.synthesis]
+pdftitle = 'Mary, the Holy Mother of God: A Concise Study of the Proper in the Roman Missal, Third Edition'
+pdfsubject = 'Concise study of the proper of the Solemnity of Mary, the Holy Mother of God, 1 January, in the Roman Missal, Third Edition, for the dioceses of the United States of America, with Lectionary no. 18: the appointed texts and four overview senses, the scriptural date and location of each passage, the themes of the Mass in its order, and a commentary comparing three interpretations of the whole Mass'
+title = 'Mary, the Holy Mother of God'
+subtitle = 'Sollemnitas sanctae Dei Genetricis Mariae'
+source-line = 'Roman Missal, Third Edition \quad\textperiodcentered\quad Lectionary for Mass, no.~18 \quad\textperiodcentered\quad 1 January 2027'
+occasion-line = 'The Octave Day of the Nativity: three interpretations compared'
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  '\clearpage',
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "Mary, the Holy Mother of God: The Blessing of God's Children"
+pdfsubject = 'A homily for an adult parish assembly on the proper of the Solemnity of Mary, the Holy Mother of God, 1 January 2027, in the Roman Missal, Third Edition, for the dioceses of the United States of America, with Lectionary no. 18: the blessing given to the children of Israel, the Son of God born of a woman and born under the law, the name Jesus and the first shedding of his blood, and the adoption by which the baptized call God their Father'
+title = 'Mary, the Holy Mother of God'
+subtitle = "The Blessing of God's Children"
+source-line = 'Roman Missal, Third Edition \quad\textperiodcentered\quad Lectionary for Mass, no.~18 \quad\textperiodcentered\quad 1 January 2027'
+occasion-line = 'A homily'
+closing = 'body-colophon'
+homily = [
+  { component = "homily-body" },
+]
+apparatus = [
+  { component = "homily-note" },
+]

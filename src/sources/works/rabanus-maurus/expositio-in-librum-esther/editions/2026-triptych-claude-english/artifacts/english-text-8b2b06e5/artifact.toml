@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.english-text-8b2b06e5"
+edition_id = "edition.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+license = "CC-BY-4.0"
+rights_jurisdiction = "International"
+rights_basis = "Translated for Triptych by Claude (Anthropic AI model, claude-opus-5-6) from the public-domain Latin of Migne, PL 109. Triptych contributors offer it under CC BY 4.0. https://creativecommons.org/licenses/by/4.0/"
+provenance = "Written by the model while reading each Latin passage. A script then compared passage ids, length and bracketed references with the Latin."
+retrieved = "2026-12-23"
+sha256 = "8b2b06e55e5d592e4fa2f4babfe1bf910c0e4067cfc638443b4fd2db134f9236"
+byte_size = 113333
+path = "src/sources/works/rabanus-maurus/expositio-in-librum-esther/editions/2026-triptych-claude-english/artifacts/english-text-8b2b06e5/source.txt"
+indexable = true
+projected_from = ["artifact.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.esther-text-6ee8f395"]
+transformation = "Translate each Latin passage in full, in order, into modern English. The passages follow the order of the Latin, with a blank line between them."
+encoding = "utf-8"

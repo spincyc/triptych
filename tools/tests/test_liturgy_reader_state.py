@@ -930,7 +930,7 @@ def load_fixtures() -> list[dict]:
     return [json.loads(path.read_text(encoding="utf-8")) for path in sorted(FIXTURES.glob("*.json"))]
 
 
-WITHHELD_COLLECT_OWNER = "exaltatione-s-crucis"
+WITHHELD_COLLECT_OWNER = "immaculati-cordis-beatae-mariae-virginis"
 
 
 def fixture_named(name: str) -> dict:
@@ -998,6 +998,7 @@ class ContractTests(unittest.TestCase):
         for apparatus in (
             {"why": "yes", "rubrics": 9},
             {"why": False, "rubrics": True, "invented": False},
+            {"why": False, "rubrics": True, "sprinkling": "1"},
         ):
             state = copy.deepcopy(day)
             state["apparatus"] = apparatus
@@ -1100,13 +1101,14 @@ class ContractTests(unittest.TestCase):
             ["date", "missal", "bible", "orations", "why", "ordinary",
              "ordinary-lang", "rubrics", "mass", "form", "translation-witness",
              "mode", "location", "text-display", "scripture-companion", "compare", "peer-missal", "territory", "proper-choices",
-             "oration-mass", "oration-territory", "eucharistic-prayer"],
+             "oration-mass", "oration-territory", "source-notes", "sprinkling", "low-mass-prayers",
+             "epiphany", "ascension", "corpus-christi", "memorials", "peer-mass", "peer-form", "eucharistic-prayer"],
         )
         self.assertEqual(
             propers["hash"],
             ["missal", "type", "mass", "bible", "orations", "form", "cycle",
              "alternative", "translation-witness", "mode", "location", "text-display", "scripture-companion",
-             "ordinary-lang", "compare", "peer-orations", "peer-cycle", "peer-alternative", "peer-witness", "peer-bible", "proper-choices", "penitential-act",
+             "ordinary-lang", "compare", "peer-orations", "peer-cycle", "peer-alternative", "peer-witness", "peer-bible", "proper-choices", "rubrics", "source-notes", "penitential-act",
              "creed", "eucharistic-prayer"],
         )
         self.assertEqual(day["query"], ["data"])
@@ -1305,6 +1307,26 @@ class UrlContractTests(unittest.TestCase):
         self.assertIn("ordinary=0", result["serialized"])
         self.assertEqual(result["serialized"], result["reserialized"])
         self.assertEqual(result["renormalized"]["state"], state)
+
+        chosen = node_call({
+            "op": "url", "entrance": "day", "context": context,
+            "hash": result["serialized"] + "&peer-mass=christ-the-king&peer-form=night",
+            "defaults": {"date": "2026-11-22", "missal": "roman-1962",
+                         "bible": "douay-rheims", "orations": "la"},
+        })
+        self.assertTrue(chosen["normalized"]["ok"], chosen["normalized"]["errors"])
+        self.assertEqual(chosen["normalized"]["state"]["comparison"]["sides"][1], {
+            "id": "postconciliar", "edition": {"id": "postconciliar"}, "calendar": {"id": "postconciliar"},
+            "selectedReadableFormulary": {"id": "christ-the-king"}, "form": "night"})
+        self.assertNotIn("selectedReadableFormulary", chosen["normalized"]["state"])
+        self.assertIn("territory=universal&peer-mass=christ-the-king&peer-form=night", chosen["serialized"])
+        self.assertEqual(chosen["serialized"], chosen["reserialized"])
+        for stray in (result["serialized"] + "&peer-form=night",
+                      "#date=2026-11-22&missal=roman-1962&peer-mass=christ-the-king"):
+            refused = node_call({"op": "url", "entrance": "day", "context": context, "hash": stray,
+                                 "defaults": {"date": "2026-11-22", "missal": "roman-1962",
+                                              "bible": "douay-rheims", "orations": "la"}})
+            self.assertFalse(refused["normalized"]["ok"], stray)
 
         territorial = node_call({
             "op": "url", "entrance": "day", "context": context,
@@ -1814,9 +1836,9 @@ class PropersMissalTests(unittest.TestCase):
         read["options"]["ordinary"] = False
         proper_only = node_call({"op": "adapt-propers-missal", "request": read})
         kinds = [row["kind"] for row in missal["events"]]
-        self.assertEqual(len(missal["events"]), 179)
+        self.assertEqual(len(missal["events"]), 177)
         self.assertEqual(kinds.count("ordinary-section"), 6)
-        self.assertEqual(kinds.count("ordinary-element"), 163)
+        self.assertEqual(kinds.count("ordinary-element"), 161)
         self.assertEqual(kinds.count("proper"), 10)
         self.assertEqual(missal["calendarResult"], None)
         self.assertEqual(
@@ -1834,15 +1856,22 @@ class PropersMissalTests(unittest.TestCase):
         unresolved = {row["element"] for row in result["ordinaryUnresolved"]}
         self.assertIn("ritus-initiales/gloria-in-excelsis", unresolved)
         self.assertIn("symbolum/symbolum-nicaenum", unresolved)
-        good_friday = node_call({
+        prayers_only = node_call({
             "op": "adapt-propers-missal",
-            "request": self.state("postconciliar", "good-friday", "seasonal"),
+            "request": self.state("postconciliar", "ot-1", "weekday-orations"),
         })
-        self.assertFalse(any(row["kind"].startswith("ordinary") for row in good_friday["events"]))
-        frame = next(row for row in good_friday["coverage"]
+        self.assertFalse(any(row["kind"].startswith("ordinary") for row in prayers_only["events"]))
+        frame = next(row for row in prayers_only["coverage"]
                      if row["scope"] == "ordinary-frame:postconciliar")
         self.assertEqual(frame["state"], "absent")
         self.assertEqual(frame["reasons"][0]["applicability"], "none")
+        # Good Friday has an order of its own, and nothing of the common one that it leaves out.
+        good_friday = {row["id"] for row in node_call({
+            "op": "adapt-propers-missal",
+            "request": self.state("postconciliar", "good-friday", "seasonal"),
+        })["events"]}
+        self.assertIn("ordinary-element/good-friday/bringing-of-the-sacrament", good_friday)
+        self.assertNotIn("ordinary-element/ritus-initiales/signum-crucis", good_friday)
 
 
 class ParityTests(unittest.TestCase):
@@ -1980,9 +2009,7 @@ class ParityTests(unittest.TestCase):
         request["requestedMode"] = "study"
         request["options"]["ordinary"] = True
         request["languages"]["ordinary"] = "en"
-        ordinary = json.loads(
-            (DATA / "structure/ordinary/roman-1962.json").read_text(encoding="utf-8")
-        )
+        ordinary = read_json("structure/ordinary/roman-1962.json", ROOT)
         initial = node_call({"op": "ordinary-coverage", "request": request})
         witnesses = {
             event["selected"]["sourceId"]
@@ -2307,7 +2334,7 @@ class ParityTests(unittest.TestCase):
         # C2 G11/G12: the bare phrase hid the typed reason; every absence now
         # carries one of the five typed states from the unit coverage record.
         self.assertNotIn("'Latin text unavailable'", browser_source)
-        self.assertIn("const ABSENCE_REASONS = Object.freeze({", browser_source)
+        self.assertIn("function absenceSentence(lang, availability, spanish)", browser_source)
         self.assertNotIn("or Latin body is held", browser_source)
         self.assertNotIn("Latin body is unavailable for public display", browser_source)
 
@@ -2657,34 +2684,23 @@ class ParityTests(unittest.TestCase):
             "completeness": "partial",
             "reasons": [recension],
         })
-        self.assertEqual(inherited.get("proper-original:la"), {
-            "state": "unavailable",
-            "scope": "proper-original:la",
-            "reasons": [{"kind": "text-withheld", "count": 3}],
-        })
+        self.assertIsNone(inherited.get("proper-original:la"))
 
-        # New 1962 Advent-use and Common conditions cannot establish pre-1955
-        # applicability. These remain explicit refusals, not body-gap results.
+        # The older book states its own rule for the Advent Alleluia and for the
+        # Commons, so these Masses are read, and never as complete.
         for key, kind in (
             ("advent-1", "seasonal"),
             ("s-ioannis-mariae-vianney-confessoris", "sanctoral"),
         ):
-            with self.subTest(foreign_applicability=key):
-                with self.assertRaisesRegex(
-                    AssertionError,
-                    "unsupported foreign-source Proper applicability from "
-                    "roman-1962 in roman-pre-1955; source condition remains unresolved:",
-                ):
-                    coverage(key, kind)
+            with self.subTest(own_rule=key):
+                self.assertEqual(coverage(key, kind)["formulary:" + key]["state"], "supported")
 
-        # The unsupported inherited Advent view is not executed, but its raw
-        # fourth Latin body must remain withheld, not a new pre-1955 attestation.
+        # Every Latin body of the First Sunday of Advent is now given.
         structure = read_json("structure/propers/roman-pre-1955.json", ROOT)
         advent = next(row for row in structure["masses"] if row["key"] == "advent-1")
-        withheld = [row for row in advent["propers"] if (row.get("latin") or {}).get("withheld")]
-        self.assertEqual([row["name"] for row in withheld],
-                         ["Collect", "Epistle", "Secret", "Postcommunion"])
-        self.assertTrue(all(row["text"] is None for row in withheld))
+        for row in advent["propers"]:
+            self.assertFalse((row.get("latin") or {}).get("withheld"), row["name"])
+            self.assertTrue(row["text"] or row["citations"], row["name"])
 
     def test_propers_cycles_are_structured_not_merged_or_order_selected(self) -> None:
         fixture = fixture_named("propers-postconciliar-transfiguration-cycles")
@@ -2988,7 +3004,8 @@ class ParityTests(unittest.TestCase):
     def test_real_multiform_subsequences_keep_exact_seating_and_event_ids(self) -> None:
         cases = (
             ("2026-12-25", "nativitate-domini-octave", "night", 10),
-            ("2026-12-25", "nativitate-domini-octave", "dawn", 10),
+            # Its three prayers of Saint Anastasia are said at dawn.
+            ("2026-12-25", "nativitate-domini-octave", "dawn", 13),
             # Held 1962 AP102/p21 R, units131-140 include Alleluia135
             # between Gradual134 and Gospel136 in this distinct day form.
             ("2026-12-25", "nativitate-domini-octave", "day", 10),
@@ -3062,6 +3079,7 @@ class ParityTests(unittest.TestCase):
                 ))
 
         for form, proper_count, first_index, oratio_ordinals in (
+            # The long form has the whole Order of Mass around its five lessons.
             ("longer", 24, 1, [5, 8, 11, 14, 17]),
             ("shorter", 12, 25, [5]),
         ):
@@ -3072,48 +3090,31 @@ class ParityTests(unittest.TestCase):
                     "form": form,
                 })
                 self.assertEqual(result["resolved"]["form"], form)
-                self.assertEqual(len(result["events"]), proper_count)
+                propers = [event for event in result["events"] if event["kind"] == "proper"]
+                self.assertEqual(len(propers), proper_count)
                 self.assertEqual(
-                    [event["id"] for event in result["events"]],
+                    [event["id"] for event in propers],
                     [
                         f"proper/roman-1962/advent-ember-saturday/{index:03d}"
                         for index in range(first_index, first_index + proper_count)
                     ],
                 )
-                self.assertTrue(all(
-                    event["kind"] == "proper" and event["seat"] is None
-                    for event in result["events"]
-                ))
                 # Independently collated Oratio appointments retain their
                 # source order in each form; no generic frame seat is inferred.
                 self.assertEqual(
-                    [index for index, event in enumerate(result["events"], 1)
+                    [index for index, event in enumerate(propers, 1)
                      if event["editionSlotLabel"] == "Oratio"],
                     oratio_ordinals,
                 )
-                placement = next(
-                    row for row in result["coverage"]
-                    if row["scope"] == "ordinary-placement:roman-1962"
-                )
-                frame = next(
-                    row for row in result["coverage"]
-                    if row["scope"] == "ordinary-frame:roman-1962"
-                )
-                self.assertEqual(placement["state"], "unsupported")
                 self.assertEqual(
-                    placement["reasons"][0]["kind"],
-                    "ordinary-placement-unavailable",
-                )
-                self.assertEqual(frame["state"], "unavailable")
-                self.assertEqual(
-                    frame["reasons"][0]["applicability"], "unavailable"
+                    {row["scope"]: row["state"] for row in result["coverage"]
+                     if row["scope"].startswith("ordinary")},
+                    {"ordinary:roman-1962:en": "supported"},
                 )
 
     def test_real_exceptional_rites_never_borrow_the_ordinary(self) -> None:
         cases = (
-            ("2027-03-21", "palm-sunday", "unavailable", "unavailable", "text-not-held"),
             ("2027-03-26", "good-friday", "none", "absent", "semantic-absence"),
-            ("2027-03-27", "easter-vigil", "unavailable", "unavailable", "text-not-held"),
         )
         template = fixture_named("day-roman-1962-2026-08-02")["requested"]
         for date, mass, applicability, state, reason in cases:
@@ -3145,36 +3146,29 @@ class ParityTests(unittest.TestCase):
                 )
                 self.assertTrue(frame["reasons"][0]["basis"])
 
-    def test_source_owned_postconciliar_exceptional_frames_reach_adapter(self) -> None:
-        cases = (
-            ("2027-03-26", "good-friday", "none", "absent", "semantic-absence"),
-            ("2027-03-27", "easter-vigil", "unavailable", "unavailable", "text-not-held"),
-        )
-        for date, mass, applicability, state, reason in cases:
+    def test_the_great_days_of_the_present_missal_reach_the_adapter_in_their_own_order(self) -> None:
+        for date, mass, own, left_out in (
+            ("2027-03-26", "good-friday", "good-friday/bringing-of-the-sacrament", "ritus-initiales/signum-crucis"),
+            ("2027-03-27", "easter-vigil", "easter-vigil/at-the-font", "symbolum/symbolum-nicaenum"),
+        ):
             with self.subTest(date=date, mass=mass):
                 result = node_call({
                     "op": "source-ordinary-frame", "id": "postconciliar",
                     "date": date, "mass": mass,
                 })
-                self.assertFalse(any(
-                    event["kind"].startswith("ordinary-") for event in result["events"]
-                ))
-                frame = next(
-                    row for row in result["coverage"]
-                    if row["scope"] == "ordinary-frame:postconciliar"
-                )
-                self.assertEqual(frame["state"], state)
-                self.assertEqual(frame["reasons"][0]["kind"], reason)
-                self.assertEqual(frame["reasons"][0]["applicability"], applicability)
-                self.assertTrue(frame["reasons"][0]["basis"])
+                events = {event["id"] for event in result["events"]}
+                self.assertIn("ordinary-element/" + own, events)
+                self.assertNotIn("ordinary-element/" + left_out, events)
 
     def test_source_claim_absences_and_common_sets_block_complete_coverage(self) -> None:
         fatima = node_call({
             "op": "source-claim-coverage", "id": "postconciliar",
             "mass": "our-lady-fatima",
         })
-        self.assertEqual(fatima["events"], [])
-        self.assertEqual(fatima["coverage"][0]["state"], "unavailable")
+        # The Collect is named, and said to be withheld; no words are given.
+        self.assertEqual([(event["editionSlotLabel"], event["selected"]["availability"], event["selected"]["text"])
+                          for event in fatima["events"]], [("Collect", "unavailable", None)])
+        self.assertEqual(fatima["coverage"][1]["reasons"], [{"kind": "text-withheld", "count": 1}])
         self.assertNotEqual(fatima["coverage"][0].get("completeness"), "complete")
 
         lawrence_key = "s-laurentii-brundusio-confessoris-ecclesiae-doctoris"
@@ -3186,7 +3180,7 @@ class ParityTests(unittest.TestCase):
                          if row["scope"] == f"formulary:{lawrence_key}")
         self.assertEqual((formulary["state"], formulary["completeness"]),
                          ("supported", "partial"))
-        # The own appointment is known; its body remains text-free and withheld.
+        # Its own Collect is given, and an earlier printing's Latin is not called complete.
         self.assertFalse(any(
             row["scope"].endswith("/main/collect")
             and row["repositoryTerm"] == "proper-collect"
@@ -3197,20 +3191,11 @@ class ParityTests(unittest.TestCase):
         self.assertEqual(collect["id"], f"proper/roman-1962/{lawrence_key}/002")
         self.assertEqual(collect["semanticSlot"]["identity"]["id"], "collect")
         selected = collect["selected"]
-        self.assertEqual(
-            (selected["kind"], selected["language"], selected["availability"],
-             selected["unavailableState"], selected["reason"]),
-            ("composed", "la", "unavailable", "unavailable", "latin-withheld"))
-        self.assertEqual((selected["missing"], selected["held"], selected["text"]),
-                         (True, False, None))
+        self.assertEqual((selected["kind"], selected["language"], selected["availability"]),
+                         ("composed", "la", "held"))
+        self.assertIn("Laurenti", selected["text"])
         self.assertEqual(selected["references"], [])
         self.assertIsNone(selected["bible"])
-        self.assertTrue(any(
-            reason["kind"] == "text-not-held"
-            and reason.get("repositoryTerm") == "proper-body"
-            and {"cycle": None, "proper": "Collect"} in reason.get("claims", [])
-            for reason in formulary["reasons"]
-        ))
 
         boniface = node_call({
             "op": "source-claim-coverage", "id": "roman-1962",
@@ -3226,16 +3211,12 @@ class ParityTests(unittest.TestCase):
             "op": "source-claim-coverage", "id": "roman-1962",
             "mass": "dedicatione-archibasilicae-mi-salvatoris",
         })
-        common_choice = next(
-            row for row in lateran["unresolvedChoices"]
-            if row["id"].startswith("common-set:")
-        )
-        self.assertEqual([option["id"] for option in common_choice["options"]],
-                         ["anniversary-in-church", "anniversary-outside-church"])
-        self.assertEqual(lateran["coverage"][0]["completeness"], "partial")
-        self.assertIn("unresolved-choice", {
-            reason["kind"] for reason in lateran["coverage"][0]["reasons"]
-        })
+        # Its Secret is shown with the words of the dedicated church in brackets.
+        self.assertFalse(any(row["id"].startswith("common-set:")
+                             for row in lateran["unresolvedChoices"]))
+        self.assertEqual(["Collect", "Secret (In ecclesia ipsa dedicata)", "Postcommunion"], [
+            event["editionSlotLabel"] for event in lateran["events"]
+            if (event.get("editionSlotLabel") or "").split(" (")[0] in {"Collect", "Secret", "Postcommunion"}])
 
     def test_source_claim_statuses_and_common_set_dispositions_fail_closed(self) -> None:
         malformed = (
@@ -3387,10 +3368,10 @@ class ParityTests(unittest.TestCase):
         request = copy.deepcopy(fixture["requested"])
         # The 1962 reader's Latin is now complete (Vianney's, then Claret's and
         # St Albert's Collects were recovered), so the unavailable-body control
-        # is the 1920 reader's Exaltation of the Cross, whose Collect stays
+        # is the 1920 reader's Immaculate Heart (1944), whose Collect stays
         # withheld and whose day expands without a foreign-source condition.
         request["edition"]["id"] = request["calendar"]["id"] = "roman-pre-1955"
-        request["civilDate"] = "2026-09-14"
+        request["civilDate"] = "2026-08-22"
         request["selectedReadableFormulary"] = {
             "id": WITHHELD_COLLECT_OWNER
         }

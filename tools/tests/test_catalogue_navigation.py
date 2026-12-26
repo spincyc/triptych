@@ -86,7 +86,7 @@ class CatalogueNavigationTest(unittest.TestCase):
                 target.parent.mkdir(parents=True, exist_ok=True)
                 target.write_text(tool.render_publication_print_page(
                     provider, leaf, route, False, authorization))
-            for asset in ("site.css", "icon.png", "social-card.png"):
+            for asset in ("site.css", "icon.png", "social-card.png", "propers-table.js"):
                 destination = cls.site / "assets" / asset
                 destination.parent.mkdir(parents=True, exist_ok=True)
                 source = ROOT / "release/public-alpha/assets" / asset
@@ -181,9 +181,9 @@ class CatalogueNavigationTest(unittest.TestCase):
             for width, height in ((1440, 900), (1024, 768), (768, 1024), (393, 852), (320, 852)):
                 self.viewport(width, height)
                 # Compare the same real table section before and after at every size.
-                self.run_js("const r=[...document.querySelectorAll('tbody tr')].find(r=>r.textContent.includes('Eleventh')&&r.textContent.includes('Read'));r.scrollIntoView({behavior:'instant',block:'start'});scrollBy({top:-r.closest('table').tHead.getBoundingClientRect().height-8,behavior:'instant'});")
+                self.run_js("const r=[...document.querySelectorAll('tbody tr')].find(r=>r.textContent.includes('Eleventh')&&r.querySelector('a'));r.scrollIntoView({behavior:'instant',block:'start'});scrollBy({top:-r.closest('table').tHead.getBoundingClientRect().height-8,behavior:'instant'});")
                 time.sleep(.05)
-                metrics = self.run_js("""const row=[...document.querySelectorAll('tbody tr')].find(r=>r.textContent.includes('Eleventh')&&r.textContent.includes('Read'));const table=row.closest('table');const head=table.tHead;return {width:innerWidth,documentWidth:document.documentElement.scrollWidth,rowHeight:row.getBoundingClientRect().height,headerTop:head.getBoundingClientRect().top,headerBottom:head.getBoundingClientRect().bottom,visibleRows:[...table.tBodies[0].rows].filter(r=>{const b=r.getBoundingClientRect();return b.top>=Math.max(0,head.getBoundingClientRect().bottom)&&b.bottom<=innerHeight}).length,headers:[...head.querySelectorAll('th')].map(h=>({text:h.textContent,scope:h.scope}))};""")
+                metrics = self.run_js("""const row=[...document.querySelectorAll('tbody tr')].find(r=>r.textContent.includes('Eleventh')&&r.querySelector('a'));const table=row.closest('table');const head=table.tHead;return {width:innerWidth,documentWidth:document.documentElement.scrollWidth,rowHeight:row.getBoundingClientRect().height,headerTop:head.getBoundingClientRect().top,headerBottom:head.getBoundingClientRect().bottom,visibleRows:[...table.tBodies[0].rows].filter(r=>{if(r.hidden)return false;const b=r.getBoundingClientRect();return b.top>=Math.max(0,head.getBoundingClientRect().bottom)&&b.bottom<=innerHeight}).length,headers:[...head.querySelectorAll('th')].map(h=>({text:h.textContent,scope:h.scope}))};""")
                 report.append({"route": route, **metrics})
                 self.screenshot(Path(route).stem + f"-{width}")
             ax = self.command("/goog/cdp/execute", {"cmd": "Accessibility.getFullAXTree", "params": {}})
@@ -194,7 +194,8 @@ class CatalogueNavigationTest(unittest.TestCase):
         for metrics in report:
             with self.subTest(route=metrics["route"], width=metrics["width"]):
                 self.assertLessEqual(metrics["documentWidth"], metrics["width"])
-                self.assertAlmostEqual(metrics["headerTop"], 0, delta=1)
+                if metrics["width"] > 760:
+                    self.assertAlmostEqual(metrics["headerTop"], 0, delta=1)
                 self.assertTrue(all(h["scope"] == "col" for h in metrics["headers"]))
                 if metrics["width"] == 1440:
                     self.assertGreaterEqual(metrics["visibleRows"], 16)

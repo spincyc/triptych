@@ -24,6 +24,7 @@ from collections import Counter
 from copy import deepcopy
 
 import csv
+import gzip
 import hashlib
 import importlib.machinery
 import importlib.util
@@ -52,24 +53,16 @@ def read_proper_structure(calendar: str) -> dict:
 
 
 def read_proper_mass(calendar: str, key: str) -> dict:
-    packed = PROPERS / "mass-packs" / calendar / f"{_gzip_packs.bucket_name(key, 16)}.json.gz"
+    packed = PROPERS / "mass-packs" / calendar / f"{_gzip_packs.bucket_name(key, _gzip_packs.MASS_PACKS_BUCKETS)}.json.gz"
     if packed.is_file():
         return _gzip_packs.read_json_or_gz(packed)[key]["mass"]
     return json.loads((PROPERS / "mass" / calendar / f"{key}.json").read_text(encoding="utf-8"))["mass"]
 DAY_JS = ROOT / "src" / "web" / "browser" / "liturgy" / "day.js"
 DAY_HTML = ROOT / "src" / "web" / "browser" / "liturgy" / "day.html"
-FORMULARY_JS = ROOT / "src" / "web" / "browser" / "liturgy" / "liturgy.js"
 FORMULARY_HTML = ROOT / "src" / "web" / "browser" / "liturgy" / "index.html"
 FORMULARY_READER_JS = (
     ROOT / "src" / "web" / "browser" / "liturgy" / "propers-reader.js"
 )
-READING_CONTENTS_JS = (
-    ROOT / "src" / "web" / "browser" / "liturgy" / "reading-contents.js"
-)
-PLACEMENT_NOTES_JS = (
-    ROOT / "src" / "web" / "browser" / "liturgy" / "proper-placement-notes.js"
-)
-DAY_MISSAL_CSS = ROOT / "src" / "web" / "browser" / "liturgy" / "day-missal.css"
 TOOL = ROOT / "tools" / "mass-ordinary"
 POST_INVENTORY = (
     ROOT / "src" / "sources" / "inventories" / "postconciliar-ordo-missae-v1.toml"
@@ -103,13 +96,33 @@ PUBLISHABLE = {"public-domain", "project-created", "qualified-public-domain"}
 
 
 def load(name: str) -> dict:
-    return json.loads((DATA / (name + ".json")).read_text(encoding="utf-8"))
+    return read_json(f"structure/ordinary/{name}.json", ROOT)
+
+
+_PLAIN = tempfile.TemporaryDirectory(prefix="ordinary-plain-")
+
+
+def plain_book(name: str) -> str:
+    """The book's file unpacked, for a script that opens it itself."""
+    path = Path(_PLAIN.name) / (name + ".json")
+    if not path.is_file():
+        path.write_bytes(gzip.decompress((DATA / (name + ".json.gz")).read_bytes()))
+    return str(path)
 
 
 def elements(file: dict):
     for section in file["sections"]:
         for element in section["elements"]:
             yield element
+
+
+def lasance_1946_prefaces() -> dict[str, str]:
+    """The Prefaces read again on the 1946 printing on 2026-12-23."""
+    source = ROOT / ("src/sources/works/francis-xavier-lasance/the-new-roman-missal/editions/"
+                     "1946-benziger-revised-1945/artifacts/ordinary-corrections-en-20261223/text.tsv")
+    with source.open(newline="") as stream:
+        return {row["element_key"]: row["english"] for row in csv.DictReader(stream, delimiter="\t")
+                if row["element_key"].startswith("praefatio-")}
 
 
 class OrdinaryStructure(unittest.TestCase):
@@ -209,6 +222,10 @@ class OrdinaryStructure(unittest.TestCase):
             ("edition.triptych.postconciliar-coldrev-2026-11-25-prefaces.2026-11-25-four-mame-prefaces-la", "la"): 4,
             ("edition.triptych.postconciliar-coldrev-2026-11-25-prefaces.2026-11-25-joseph-prefaces-study-en", "en"): 2,
             ("edition.triptych.postconciliar-common-communicantes-study-english-20261030.study-english-20261030", "en"): 1,
+            # 2026-12-24: the forms of the great feasts beside the common ones.
+            ("edition.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-communicantes-la", "la"): 6,
+            ("edition.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-hanc-igitur-la", "la"): 1,
+            ("edition.triptych.postconciliar-canon-proper-forms-study-english-20261224.study-english-20261224", "en"): 7,
             ("edition.triptych.postconciliar-ordinary-domine-qui-dixisti-study-english-20261030.study-english-20261030", "en"): 1,
             ("edition.triptych.postconciliar-ordinary-peace-invitation-study-english-20261030.study-english-20261030", "en"): 1,
             ("edition.triptych.postconciliar-ordinary-supplices-study-english-20261030.study-english-20261030", "en"): 1,
@@ -247,7 +264,7 @@ class OrdinaryStructure(unittest.TestCase):
             # languages; its old quiet-prayer and divergence reasons move to
             # the unavailable second alternative, so those counts hold.
             "not-a-text": (28, "unavailable", "not-applicable"),
-            "spanish-misal-restricted": (21, "rights-restricted", "rights-withheld"),
+            "spanish-misal-restricted": (28, "rights-restricted", "rights-withheld"),
             "spanish-outside-ordinary": (7, "unavailable", "outside-layer"),
             "official-exemplar-not-carried": (5, "unavailable", "witness-gap"),
             # 2026-11-14: Lava me and the two Fraction/Perceptio prayers hold
@@ -296,15 +313,16 @@ class OrdinaryStructure(unittest.TestCase):
         # dismissal and Lava me gain both languages, Fraction and Perceptio
         # English. 2026-11-25: 8 historical Prefaces (LA+EN) and QPD Latin
         # communicantes (n. 86) bring totals to 48/80 EN and 45/80 LA.
+        # 2026-12-24: seven forms of the great feasts, held in both languages.
         self.assertEqual((languages["en"]["held"], languages["en"]["elements"]),
-                         (50, 83))
+                         (57, 90))
         self.assertEqual((languages["la"]["held"], languages["la"]["elements"]),
-                         (47, 83))
+                         (54, 90))
         self.assertEqual(languages["en"]["elements"] - languages["en"]["held"], 33)
         self.assertEqual(languages["la"]["elements"] - languages["la"]["held"], 36)
         held_elements = [one for one in elements(file) if one["translations"]]
         wholly_absent = [one for one in elements(file) if not one["translations"]]
-        self.assertEqual((len(held_elements), len(wholly_absent)), (50, 33))
+        self.assertEqual((len(held_elements), len(wholly_absent)), (57, 33))
 
         self.assertEqual({row["lang"] for row in source["witnesses"]}, {"la", "en", "es"})
         self.assertEqual(len({(row["id"], row["lang"]) for row in source["witnesses"]}),
@@ -372,7 +390,7 @@ class OrdinaryStructure(unittest.TestCase):
         greek = sides["la"]
         self.assertEqual(greek["target_wording"], "word-exact")
         self.assertIn("glj.htm#b41", greek["collation_finding"])
-        self.assertIn("Greek in Latin characters", greek["reading_note"])
+        self.assertIn("Greek in Latin letters", greek["reading_note"])
         self.assertEqual(greek["text"].splitlines(), ["Kyrie eleison."] * 2
                          + ["Christe eleison."] * 2 + ["Kyrie eleison."] * 2)
         for side in (greek, sides["en"], sides["es"]):
@@ -444,8 +462,9 @@ class OrdinaryStructure(unittest.TestCase):
         self.assertIn("P. Amen.", pater["text"])
         self.assertIn("additional priest P. Amen.", pater["note"])
         self.assertIn("source-only", pater["note"])
-        self.assertIn("SOURCE-ONLY DIVISION AND ENDING", pater["reading_note"])
-        self.assertIn("additional priest Amen", pater["reading_note"])
+        self.assertIn("The older book divides the prayer between priest and server and ends it with an Amen.",
+                      pater["reading_note"])
+        self.assertIn("follows without that Amen", pater["reading_note"])
         self.assertNotIn("turns", pater)
         agnus_element = next(row for row in elements(self.files["postconciliar"])
                              if row["key"] == "ritus-communionis/agnus-dei")
@@ -458,7 +477,7 @@ class OrdinaryStructure(unittest.TestCase):
         self.assertEqual(len(agnus["turns"]), 3)
         self.assertTrue(all(row["speaker"] is None and row["dialogue_role"] is None
                             for row in agnus["turns"]))
-        self.assertIn("not approved Missal English", agnus["reading_note"])
+        self.assertIn("not the approved 2011 translation", agnus["reading_note"])
         # Full English never rewrites the literal abbreviated Latin witness.
         old_latin = next(row for row in agnus_element["translations"] if row["lang"] == "la")
         self.assertEqual(old_latin["text"].count("*"), 3)
@@ -610,25 +629,41 @@ class OrdinaryStructure(unittest.TestCase):
         headings = [(section, row) for section, row in replacements
                     if section == "praefatio" and row["element"].endswith("-heading")]
         self.assertEqual(len(headings), 11)
-        replacements = [one for one in replacements if one not in headings]
-        self.assertEqual(len(replacements), 118)
+        # 2026-12-23: three rubrics likewise take a study English of the
+        # Missal's own rubric. They are read, not spoken.
+        rubrics = [(section, row) for section, row in replacements if row["element"] in (
+            "rubrica-benedictio-incensi-et-introitus", "rubrica-epistola",
+            "rubrica-agnus-dei-in-missis-defunctorum",
+            # 2026-12-24: the first ablution in the 1945 hand missal's words.
+            "rubrica-ablutio-prima")]
+        self.assertEqual(len(rubrics), 4)
+        replacements = [one for one in replacements if one not in headings and one not in rubrics]
+        self.assertEqual(len(replacements), 119)
         replacement_keys = {("roman-1962", section + "/" + row["element"], "en")
                             for section, row in replacements}
         expected |= replacement_keys
         # 2026-11-12 ordinary-eight + 2026-11-25 exact-target Latin upgrades:
-        # 21 existing 1962 Latin bodies are replaced by Mame 1922 source rows
-        # with their own reviewed turns. The original 8 remain bound to the
+        # 40 existing 1962 Latin bodies are replaced by Mame 1922 source rows
+        # with their own reviewed turns (19 of them on 2026-12-23). The original 8 remain bound to the
         # parser review's exact new_source_turns.
         latin_replacements = [
             (section["key"], row)
             for section in inventory["sections"]
             for row in section.get("latin_replacements", [])
         ]
-        self.assertEqual(len(latin_replacements), 21)
+        self.assertEqual(len(latin_replacements), 40)
         latin_replacement_keys = {("roman-1962", section + "/" + row["element"], "la")
                                   for section, row in latin_replacements}
         expected |= latin_replacement_keys
         replacement_keys = replacement_keys | latin_replacement_keys
+        # 2026-12-23: the pre-1955 frame takes the same kinds of row.
+        pre_inventory = tomllib.loads((ROMAN_1962_INVENTORY.parent / "roman-pre-1955-ordo-missae-v1.toml").read_text())
+        pre_keys = {("roman-pre-1955", section["key"] + "/" + row["element"], lang)
+                    for section in pre_inventory["sections"]
+                    for lang, field in (("en", "english"), ("la", "latin"))
+                    for row in section.get(field + "_replacements", []) if field + "_turns" in row}
+        expected |= pre_keys
+        replacement_keys |= pre_keys
         review = json.loads((ROOT / (
             "workflows/reviews/missal-reader-resume-2026-11-12/ordinary-eight/"
             "parser-review.json")).read_text(encoding="utf-8"))
@@ -654,6 +689,12 @@ class OrdinaryStructure(unittest.TestCase):
                         "praefatio-sancto-ioseph", "praefatio-defunctis")
         } | {("roman-1962", "conclusio/benedicat-vos-omnipotens-deus", "la")} | {
             ("roman-1962", "conclusio/oratio-super-populum-cues", lang) for lang in ("en", "la")
+        } | {
+            # 2026-12-24: the older book's own cues, and the answer after the Epistle.
+            (calendar, key, lang) for lang in ("en", "la", "es")
+            for calendar, key in (("roman-pre-1955", "conclusio/oratio-super-populum-cues"),
+                                  ("roman-pre-1955", "oblatio/deo-gratias-post-epistolam"),
+                                  ("roman-1962", "oblatio/deo-gratias-post-epistolam"))
         }
         # Independently image-reviewed complete historical Prefaces also have
         # their own single source-body turn in the pre-1955 frame.  Bind the
@@ -681,6 +722,7 @@ class OrdinaryStructure(unittest.TestCase):
                 source_rows = {row["element_key"]: row["english"]
                                for row in csv.DictReader(stream, delimiter="\t")}
             self.assertEqual(set(source_rows), set(keys))
+            source_rows.update({key: row for key, row in lasance_1946_prefaces().items() if key in keys})
             for key in keys:
                 reach = ("roman-pre-1955", "praefatio/" + key, "en")
                 expected.add(reach)
@@ -693,14 +735,27 @@ class OrdinaryStructure(unittest.TestCase):
                                     turn["action"] is None for turn in turns))
         # The source-specific Agnus Dei of a Requiem has its three petitions
         # and its own ending in both of the admitted language witnesses.
-        expected.update(("roman-1962", "communio/agnus-dei-defunctorum", lang) for lang in ("en", "la"))
+        expected.update((calendar, "communio/agnus-dei-defunctorum", lang)
+                        for calendar in ("roman-1962", "roman-pre-1955") for lang in ("en", "la"))
         # The Spanish study partitions each selected source with turns.
         # Vilariño’s four Prefaces are whole paragraphs from a separate book.
         spanish = {(calendar, key, "es") for calendar, key, lang in expected
-                   if lang == "la" and not (calendar == "roman-1962" and key in {
+                   if lang == "la" and not (calendar.startswith("roman-") and key in {
                        "praefatio/praefatio-de-nativitate", "praefatio/praefatio-de-sancta-cruce",
                        "praefatio/praefatio-de-quadragesima", "praefatio/praefatio-defunctis"})}
-        self.assertEqual(reached, expected | spanish)
+        # Latin of the pre-1955 frame from the 1922 Missal, and of the two later
+        # Prefaces from Schott 1929; it has no Spanish.
+        mame_1922 = {("roman-pre-1955", key, "la") for key in (
+            "oblatio/a-cunctis", "oblatio/accendat-in-nobis", "oblatio/secreta-ii",
+            "praefatio/praefatio-sacro-corde", "praefatio/praefatio-christo-rege",
+            "canon/communicantes-nativitate", "canon/communicantes-epiphania",
+            "canon/communicantes-pascha", "canon/communicantes-ascensione",
+            "canon/communicantes-pentecoste", "canon/hanc-igitur-pascha-pentecoste",
+            "conclusio/postcommunio-mundet",
+            "oblatio/munda-cor-meum", "oblatio/dominus-sit-in-corde-meo",
+            "oblatio/per-evangelica-dicta", "praefatio/praefatio-sancto-ioseph",
+            "praefatio/praefatio-defunctis", "conclusio/benedicat-vos-omnipotens-deus")}
+        self.assertEqual(reached, expected | spanish | mame_1922)
         # Postconciliar: speakers priest/all; roles only where the 2002
         # Praefationes print versicle and response marks, none for the Pax.
         by_reach = {(calendar, key, lang): turns for calendar, key, lang, turns in found}
@@ -749,7 +804,14 @@ class OrdinaryStructure(unittest.TestCase):
 
         for calendar, key, lang, turns in found:
             if lang == "es":
-                self.assertEqual(voices(turns), voices(by_reach[calendar, key, "la"]))
+                latin = by_reach[calendar, key, "la"]
+                if key in ("praeparatio/confiteor-ministrorum", "oblatio/dominus-vobiscum-ante-evangelium",
+                           "oblatio/per-omnia-saecula", "communio/pax-domini"):
+                    # The study keeps the P. and R. letters of the 1861 Latin
+                    # it was made from; the 1922 Latin beside it prints fewer.
+                    self.assertEqual([one[1:4] for one in voices(turns)], [one[1:4] for one in voices(latin)])
+                else:
+                    self.assertEqual(voices(turns), voices(latin))
                 continue
             if key.startswith("canon/") and any(turn["action"] is True for turn in turns):
                 self.assertEqual(
@@ -789,7 +851,7 @@ class OrdinaryStructure(unittest.TestCase):
         self.assertEqual((apostles["relation"], apostles["collation"]),
                          ("antecedent", "uncollated"))
         self.assertNotIn("turns", apostles)
-        self.assertIn("not approved", apostles["reading_note"])
+        self.assertIn("not the approved 2011 translation", apostles["reading_note"])
         for calendar in ("roman-pre-1955",):
             opaque = next(
                 element for element in elements(self.files[calendar])
@@ -837,8 +899,12 @@ class OrdinaryStructure(unittest.TestCase):
                 # qualified basis, give Latin to the 1861 rubric rows and the
                 # three remaining no-facing-Latin rows; the lay missal's own
                 # apparatus has no Missal counterpart and is classified so.
-                "lay-apparatus-no-missal-counterpart": 13,
-                "spanish-study-unavailable": 29,
+                # 2026-12-23: seven rows that only point to pages of the 1861
+                # book are excluded; six rows of its apparatus remain.
+                "lay-apparatus-no-missal-counterpart": 6,
+                # 2026-12-23: the Missal's own rubric for the Host is a part too,
+                # and so are the 29 parts that belong only to some Masses.
+                "spanish-study-unavailable": 56,
                 "no-facing-latin": 0,
                 "not-in-the-1962-ordo": 0,
                 "preface-not-in-witness": 0,
@@ -847,7 +913,7 @@ class OrdinaryStructure(unittest.TestCase):
                 "witness-own-english": 0,
             },
         )
-        self.assertEqual(sum(row["count"] for row in roman["absences"]), 51)
+        self.assertEqual(sum(row["count"] for row in roman["absences"]), 71)
         by_key = {element["key"]: element for element in elements(roman)}
         self.assertEqual(
             by_key["oblatio/accendat-in-nobis"]["absent"]["latin"],
@@ -857,10 +923,7 @@ class OrdinaryStructure(unittest.TestCase):
         # so the class now accounts only for source rows, not emitted elements.
         self.assertNotIn("conclusio/postcommunio-mundet", by_key)
         self.assertNotIn("conclusio/et-famulos", by_key)
-        self.assertEqual(
-            by_key["praefatio/rubrica-nota-asterisci"]["absent"]["latin"],
-            "lay-apparatus-no-missal-counterpart",
-        )
+        self.assertNotIn("praefatio/rubrica-nota-asterisci", by_key)
 
         pre = self.files["roman-pre-1955"]
         self.assertEqual(
@@ -868,10 +931,14 @@ class OrdinaryStructure(unittest.TestCase):
             # 2026-10-19 (C2 G5): the recension's own appointment stand-ins.
             {
                 "appointment-not-established": 9,
-                "no-facing-latin": 83,
-                "spanish-study-unavailable": 93,
-                "preface-not-in-witness": 4,
-                "proper-canon-form-not-held": 6,
+                # 2026-12-23: the 1922 Missal and Schott 1929 supply the Latin
+                # of 68 parts. The rest have none in the Missal.
+                "no-facing-latin": 0,
+                "spanish-study-unavailable": 118,
+                "preface-not-in-witness": 0,
+                "proper-canon-form-not-held": 0,
+                "lay-apparatus-no-missal-counterpart": 7,
+                "et-famulos-not-in-the-missal": 3,
             },
         )
 
@@ -891,7 +958,11 @@ class OrdinaryStructure(unittest.TestCase):
             self.assertNotIn("target_wording", row)
             self.assertNotIn("Joseph", row["text"])
             self.assertTrue(row["text"].endswith("Through the same Christ our Lord. Amen."))
-            self.assertEqual(pre["canon/" + key]["absent"]["latin"], "proper-canon-form-not-held")
+            latin = next(one for one in pre["canon/" + key]["translations"] if one["lang"] == "la")
+            self.assertIn(".1922-tours-mame-", latin["source_id"])
+            self.assertTrue(latin["text"].endswith("Per eúmdem Christum Dóminum nostrum. Amen."), key)
+            self.assertNotIn("Joseph", latin["text"])
+            self.assertNotIn("applicability", latin)
         easter = next(one for one in pre["canon/communicantes-pascha"]["translations"] if one["lang"] == "en")
         self.assertEqual(easter["applicability"]["calendar"], "roman-pre-1955")
         self.assertNotIn("holy-saturday", easter["applicability"]["formularies"])
@@ -922,10 +993,13 @@ class OrdinaryStructure(unittest.TestCase):
             "english-completion-20261029-ordinary-prefaces-en/text.tsv")
         with artifact.open(newline="") as stream:
             expected = {row["element_key"]: row["english"] for row in csv.DictReader(stream, delimiter="\t")}
+        # 2026-12-23: the Preface of Christ the King is read again on the 1946 printing.
+        expected.update({key: row for key, row in lasance_1946_prefaces().items() if key in expected})
         # 2026-11-12 Roman Ordinary Latin admission (workflows/reviews/
         # missal-reader-resume-2026-11-12/ordinary-latin/admission.json):
-        # the 1962 frame alone joins each complete historical Latin body; the
-        # pre-1955 frame keeps its typed Latin gap.
+        # the 1962 frame joins each complete historical Latin body. The pre-1955
+        # frame joins the two that its 1922 control prints and, for the two
+        # Prefaces introduced later, the same Schott 1929 bodies.
         mame = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
         herder = "edition.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929"
         latin_1962 = {"praefatio-sacro-corde": herder, "praefatio-christo-rege": herder,
@@ -946,8 +1020,10 @@ class OrdinaryStructure(unittest.TestCase):
                     self.assertEqual((latin[0]["rights"], latin[0]["relation"]),
                                      ("public-domain", "antecedent"), key)
                 else:
-                    self.assertEqual(latin, [], key)
-                    self.assertEqual(by_key["praefatio/" + key]["absent"]["latin"], "preface-not-in-witness")
+                    self.assertIsNone(by_key["praefatio/" + key]["absent"]["latin"], key)
+                    self.assertEqual([(one["source_id"], one["rights"], one["relation"], one["collation"])
+                                      for one in latin],
+                                     [(latin_1962[key], "public-domain", "antecedent", "collated")], key)
             joseph = next(one for one in by_key["praefatio/praefatio-sancto-ioseph"]["translations"] if one["lang"] == "en")
             self.assertEqual(joseph["applicability"]["calendar"], calendar)
             self.assertEqual(joseph["applicability"]["formularies"], ["s-ioseph-sponsi-beatae-mariae-virginis"])
@@ -1041,6 +1117,17 @@ class OrdinaryStructure(unittest.TestCase):
             if {"group": "eucharistic-prayer", "option": "ep-i"}
             in one["alternatives"]
         ]
+        # The forms of the great feasts stand beside the common ones; none is 1861.
+        proper = [one for one in found if one["key"].startswith((
+            "prex-eucharistica/communicantes-", "prex-eucharistica/hanc-igitur-"))]
+        self.assertEqual(len(proper), 7)
+        for prayer in proper:
+            sides = {row["lang"]: row for row in prayer["translations"]}
+            self.assertEqual(set(sides), {"la", "en"}, prayer["key"])
+            self.assertEqual(sides["la"]["collation"], "collated")
+            self.assertEqual((sides["en"]["relation"], sides["en"]["rights"]), ("own", "project-created"))
+            self.assertIn("Not approved", sides["en"]["reading_note"])
+        found = [one for one in found if one not in proper]
         self.assertEqual(len(found), 12)
         for prayer in found:
             english = next((row for row in prayer["translations"] or []
@@ -1055,8 +1142,8 @@ class OrdinaryStructure(unittest.TestCase):
                 self.assertIsNone(prayer["absent"]["english"])
                 self.assertNotIn("target_wording", english)
                 if prayer["key"].endswith("communicantes"):
-                    self.assertIn("common form only", english["reading_note"])
-                    self.assertIn("Seasonal proper forms remain unfilled", english["reading_note"])
+                    self.assertIn("of the common form", english["reading_note"])
+                    self.assertIn("The great feasts have forms of their own", english["reading_note"])
             else:
                 self.assertEqual((english["relation"], english["collation"]),
                                  ("antecedent", "uncollated"))
@@ -1092,7 +1179,7 @@ class OrdinaryStructure(unittest.TestCase):
         self.assertIn("perferri", supplices["text"])
         self.assertNotIn("praeferri", supplices["text"])
         self.assertNotIn("Per eumdem", supplices["text"])
-        self.assertIn("conclusion is omitted", supplices["reading_note"])
+        self.assertIn("without its conclusion", supplices["reading_note"])
 
     def test_every_language_names_the_side_that_records_its_absence(self) -> None:
         """A language on offer must be able to say why it is empty.
@@ -1156,7 +1243,10 @@ class OrdinaryStructure(unittest.TestCase):
                     self.assertEqual(offer["relationship"], "historical-antecedent")
                     self.assertIn("remigio-vilarino.", study["source_id"])
                     quoted.add(study["text"])
-            self.assertEqual(quoted, set() if name == "roman-pre-1955" else historical)
+            # 2026-12-23: the older frame now holds the whole Latin of three of
+            # the four, so it offers the same historical Spanish beside it.
+            self.assertEqual(quoted, {text for text in historical if "esperanza de resurrección" not in text}
+                             if name == "roman-pre-1955" else historical)
 
     def test_the_index_names_every_calendar(self) -> None:
         listed = {row["calendar"] for row in load("index")["calendars"]}
@@ -1298,13 +1388,39 @@ class OrdinaryTool(unittest.TestCase):
             assemble(selection=None)
 
     def test_special_mass_chants_and_optional_prayers_use_their_appointed_seats(self):
-        ordinary = json.loads((DATA / "postconciliar.json").read_text())
+        ordinary = json.loads(gzip.decompress((DATA / "postconciliar.json.gz").read_bytes()))
         for key in ("presentation-lord", "ash-wednesday", "lent-1-saturday"):
             with self.subTest(mass=key):
                 propers = read_proper_mass("postconciliar", key)["propers"]
                 self.tool_module.check_form_seating(
                     ordinary, propers, key, mass=key, full=True,
                 )
+
+    def test_the_pre_1955_missal_may_declare_a_special_mass_frame(self):
+        """Holy Thursday and Holy Saturday before 1955 have exceptional Masses too."""
+        tool = self.tool_module
+        sections = [{"key": "canon", "elements": [{"key": "canon/te-igitur"}, {"key": "canon/amen"}]}]
+        frame = {"mass": "supper", "form_id": "main", "locus": "Bonn PDF 309", "exclude": ["canon/amen"],
+                 "seats": [{"id": "supper-canon", "anchor": "canon/te-igitur", "where": "after",
+                            "propers": ["Communicantes"]}]}
+        with tempfile.TemporaryDirectory() as temporary:
+            sources = Path(temporary)
+            for calendar in ("roman-pre-1955", "roman-1604"):
+                (sources / "calendars" / calendar).mkdir(parents=True)
+                (sources / "calendars" / calendar / "propers.yaml").write_text(
+                    f"schema: triptych-calendar-masses/v1\ncalendar: {calendar}\nsections:\n  seasonal:\n"
+                    "    kind: seasonal\n    masses:\n    - key: supper\n      name: Supper\n      propers:\n"
+                    "      - {name: Communicantes, source: composed, text: Communicantes.}\n", encoding="utf-8")
+            def table(calendar, row=frame):
+                return tool.special_mass_frame_table(
+                    {"calendar": calendar, "special_mass_frames": [row]}, sources, sections, "fixture")
+            self.assertEqual(table("roman-pre-1955")[0]["seats"][0]["propers"],
+                             [{"name": "Communicantes", "occurrence": 1}])
+            with self.assertRaisesRegex(tool.SourceError, "calendar-specific"):
+                table("roman-1604")
+            url = "https://media.churchmusicassociation.org/pdf/other.pdf#page=1"
+            with self.assertRaisesRegex(tool.SourceError, "invalid special Mass frame seat"):
+                table("roman-pre-1955", {**frame, "seats": [{**frame["seats"][0], "source_url": url}]})
 
     def test_nativity_vigil_ordinary_requires_native_office_and_known_prefaces(self):
         tool = self.tool_module
@@ -1335,6 +1451,7 @@ class OrdinaryTool(unittest.TestCase):
             "s-annae-matris-beatae-mariae-virginis": ("office", True, False),
             "vigil-of-pentecost": ("ritual", True, False),
             "rogation-mass": ("votive", False, False),
+            "votive-spouses": ("votive", True, False),
             "commemoratione-omnium-fidelium-defunctorum": ("requiem", False, False),
             "missa-de-s-maria-in-sabbato-3": ("office", True, False),
             "mass-of-the-first-sunday-after-epiphany": ("feria", None, None),
@@ -1345,6 +1462,20 @@ class OrdinaryTool(unittest.TestCase):
         self.assertIn({"from": "12-25", "to": "01-13"}, rules["ferial_gloria_spans"])
         self.assertIn({"anchor": "pentecost", "from": 0, "to": 6}, rules["creed_octave_spans"])
         self.assertEqual(tool.hymn_rule_table({"calendar": "roman-pre-1955"}, sources, "fixture"), {})
+
+    def test_the_1962_table_names_one_other_last_gospel(self):
+        tool = self.tool_module
+        sources = ROOT / "src/sources"
+        source = tomllib.loads((sources / "inventories/roman-1962-ordo-missae-v1.toml").read_text())
+        row, = source["ordinary_usage"]["last_gospel"]["another"]
+        self.assertEqual((row["mass"], row["gospel"]["proper"], row["conditional"]),
+                         ("palm-sunday", "Gospel of the Blessing of Palms", True))
+        for last in ({"another": [row], "commemorated": ["sunday"]}, {"another": [row | {"mass": "trinity"}]},
+                     {"another": [row | {"locus": " "}]}, {"another": [row | {"note": ""}]},
+                     {"another": [row | {"gospel": {"mass": "palm-sunday", "proper": "Gospel"}}]}):
+            with self.subTest(last=last), self.assertRaisesRegex(tool.SourceError, "last Gospel"):
+                tool.hymn_rule_table(source | {"ordinary_usage": source["ordinary_usage"] | {"last_gospel": last}},
+                                     sources, "fixture")
 
     def test_preliminary_lessons_bind_the_entire_form_in_order(self):
         tool = self.tool_module
@@ -1374,8 +1505,9 @@ class OrdinaryTool(unittest.TestCase):
                 self.assertEqual(row["preparation"], "oremus" if row["gloria"] else "kneel-rise")
                 mass = inherited[row["mass"]]
                 form = next((f for f in mass.get("forms", []) if f["id"] == row["form_id"]), None)
+                # The older book has its own rows since 2026-12-24, and no shorter form.
                 self.assertEqual(tool.effective_ordinary_frame(mass, form, row["mass"])["applicability"],
-                                 "unavailable")
+                                 "unavailable" if row["form_id"] == "shorter" else "full")
         first = frames[0]
         with self.assertRaisesRegex(tool.SourceError, "complete Proper order"):
             tool.lesson_frame_table({**inventory, "lesson_frames": [
@@ -1391,7 +1523,7 @@ const P = require('./src/web/browser/liturgy/reader-proper-payload.js');
 const S = require('./src/web/browser/liturgy/ordinary-seating.js');
 const [ordinaryPath, propersDir, calendar, key] = process.argv.slice(1);
 const ordinary = JSON.parse(fs.readFileSync(ordinaryPath));
-const packed = path.join(propersDir, 'mass-packs', calendar, P.bucketName(key, 16) + '.json.gz');
+const packed = path.join(propersDir, 'mass-packs', calendar, P.bucketName(key, P.DEFAULT_PACK_BUCKETS) + '.json.gz');
 const mass = fs.existsSync(packed)
   ? JSON.parse(zlib.gunzipSync(fs.readFileSync(packed)).toString('utf8'))[key].mass
   : JSON.parse(fs.readFileSync(path.join(propersDir, 'mass', calendar, key + '.json'))).mass;
@@ -1426,18 +1558,19 @@ const sequence = [
 assert.deepEqual(order.filter(label => sequence.includes(label)), sequence);
 const ordinaryKeys = shown.map(row => row.element.key);
 for (const key of ['rubrica-munda-cor-meum', 'dominus-vobiscum-ante-evangelium',
-                   'rubrica-evangelium-proprium', 'rubrica-post-evangelium', 'laus-tibi-christe',
+                   'rubrica-post-evangelium', 'laus-tibi-christe',
                    'rubrica-cum-sacerdote', 'per-evangelica-dicta']) {
   assert(!ordinaryKeys.includes('oblatio/' + key), key);
 }
 const request = shown.find(row => row.element.key === 'oblatio/iube-domine-benedicere').element;
 assert.equal(request.speaker, 'priest');
 assert.deepEqual(Object.fromEntries(request.translations.map(row => [row.lang, row.text])),
-  {la: 'Jube Dómine benedícere.', en: 'Vouchsafe, O Lord, to bless me.'});
+  {la: 'Jube Dómine benedícere.', en: 'Vouchsafe, O Lord, to bless me.',
+   es: 'Dígnate, Señor, darme tu bendición.'});
 assert(!S.shownElements(ordinary).some(row => row.element.key === request.key));
 """
         completed = subprocess.run(
-            ["node", "-e", script, str(DATA / "roman-1962.json"),
+            ["node", "-e", script, plain_book("roman-1962"),
              str(PROPERS), "roman-1962", "holy-wednesday"],
             cwd=ROOT, capture_output=True, text=True)
         self.assertEqual(completed.returncode, 0, completed.stdout + completed.stderr)
@@ -1453,7 +1586,7 @@ const S = require('./src/web/browser/liturgy/ordinary-seating.js');
 const [ordinaryPath, propersDir] = process.argv.slice(1);
 const ordinary = JSON.parse(fs.readFileSync(ordinaryPath));
 function assemble(key, choices) {
-  const packed = path.join(propersDir, 'mass-packs', 'postconciliar', P.bucketName(key, 16) + '.json.gz');
+  const packed = path.join(propersDir, 'mass-packs', 'postconciliar', P.bucketName(key, P.DEFAULT_PACK_BUCKETS) + '.json.gz');
   const mass = fs.existsSync(packed)
     ? JSON.parse(zlib.gunzipSync(fs.readFileSync(packed)).toString('utf8'))[key].mass
     : JSON.parse(fs.readFileSync(path.join(propersDir, 'mass', 'postconciliar', key + '.json'))).mass;
@@ -1471,7 +1604,8 @@ const distributions = ashes.filter(x => x.group?.startsWith('distribution-'));
 assert.equal(distributions.length, 4);
 assert.deepEqual(distributions.map(x => x.selection.state), Array(4).fill('required'));
 assert(distributions.every(x => x.seat.key === 'chants-at-imposition'));
-assert.match(distributions[0].seat.frameNote.text, /after the homily/i);
+assert.match(distributions[0].seat.frameNote.text, /while the ashes are given/i);
+assert(ashes.some(x => x.element?.key === 'ash-wednesday/giving-of-ashes'));
 const labels = ashes.map(x => x.element?.key || x.group);
 assert(labels.indexOf('liturgia-verbi/homilia') < labels.indexOf(distributions[0].group));
 assert(labels.indexOf(distributions[3].group) < labels.indexOf('symbolum/oratio-universalis'));
@@ -1496,7 +1630,7 @@ for (const lighting of ['printed-antiphon', 'other-suitable-chant']) {
 }
 """
         result = subprocess.run(
-            ["node", "-e", script, str(DATA / "postconciliar.json"),
+            ["node", "-e", script, plain_book("postconciliar"),
              str(PROPERS)],
             cwd=ROOT, capture_output=True, text=True)
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
@@ -1511,7 +1645,7 @@ const P = require('./src/web/browser/liturgy/reader-proper-payload.js');
 const S = require('./src/web/browser/liturgy/ordinary-seating.js');
 const [ordinaryPath, propersDir, calendar, key] = process.argv.slice(1);
 const ordinary = JSON.parse(fs.readFileSync(ordinaryPath));
-const packed = path.join(propersDir, 'mass-packs', calendar, P.bucketName(key, 16) + '.json.gz');
+const packed = path.join(propersDir, 'mass-packs', calendar, P.bucketName(key, P.DEFAULT_PACK_BUCKETS) + '.json.gz');
 const mass = fs.existsSync(packed)
   ? JSON.parse(zlib.gunzipSync(fs.readFileSync(packed)).toString('utf8'))[key].mass
   : JSON.parse(fs.readFileSync(path.join(propersDir, 'mass', calendar, key + '.json'))).mass;
@@ -1557,7 +1691,7 @@ for (const choice of [null, 'solemn', 'authorized-low-mass']) {
 }
 """
         completed = subprocess.run(
-            ["node", "-e", script, str(DATA / "roman-1962.json"),
+            ["node", "-e", script, plain_book("roman-1962"),
              str(PROPERS), "roman-1962", "mass-of-the-lords-supper"],
             cwd=ROOT, capture_output=True, text=True)
         self.assertEqual(completed.returncode, 0, completed.stdout + completed.stderr)
@@ -1712,10 +1846,8 @@ for (const choice of [null, 'solemn', 'authorized-low-mass']) {
                                if (one.get("ordinary_disposition") or {}).get("group") == group
                                and one["ordinary_disposition"]["option"] == "paschal")
                     row["name"] = ("Communion" if role == "mixed-seat"
-                                   else role + " (Tempore paschali)")
-                    message = ("anchored Proper group must share one established semantic seat"
-                               if role == "mixed-seat" else
-                               "alternative Proper group must share one usable semantic Ordinary seat")
+                                   else role + " Tempore paschali")
+                    message = "anchored Proper group must share one established semantic seat"
                     with self.assertRaisesRegex(tool.SourceError, message):
                         tool.check_appointment_seating(ordinary, [bad], facts)
 
@@ -1731,7 +1863,8 @@ for (const choice of [null, 'solemn', 'authorized-low-mass']) {
                 "full": True, "propers": mass["propers"]}
         slot = next(row for row in ordinary["slots"] if row["key"] == "offertorium")
         self.assertEqual(slot["propers"], ["Offertory"])
-        self.assertFalse(slot["qualified"], "the native seat must not admit arbitrary qualifiers")
+        # A votive Mass's form for Eastertide is said at this place too.
+        self.assertTrue(slot["qualified"])
         summary = {"mass": mass["key"], "form_id": "main", "candidates": 12,
                    "conditional_rows": 1, "choice_groups": 2, "diagnostics": []}
         self.assertEqual(tool.check_appointment_seating(
@@ -1769,6 +1902,13 @@ for (const choice of [null, 'solemn', 'authorized-low-mass']) {
         form = {"mass": mass["key"], "form_id": "main",
                 "where": "roman-pre-1955/" + mass["key"] + "/main",
                 "full": True, "propers": mass["propers"]}
+        # The older book states this rule itself now; the fixture carries it
+        # over from the other book again.
+        for row in mass["propers"][7:9]:
+            row["appointment_applicability"] = {
+                "state": "unresolved", "reason": "foreign-source-applicability",
+                "source_edition": "roman-1962", "target_edition": "roman-pre-1955",
+                "basis": "Fixture: a rule of the other book."}
         before = deepcopy(mass)
         summary = tool.check_appointment_seating(
             ordinary, [form], payload.get("proper_appointment_facts", {}))[0]
@@ -1874,7 +2014,7 @@ process.stdin.on('end', () => {
             self.assertEqual(tool.check_appointment_seating(
                 ordinary, [form], facts)[0]["candidates"], len(form["propers"]))
             for name, message in [
-                ("Offertory (Tempore paschali)", "share one usable semantic Ordinary seat"),
+                ("Offertory Tempore paschali", "share one established semantic seat"),
                 ("Communion", "share one established semantic seat"),
             ]:
                 with self.subTest(applicability=state, corruption=name):
@@ -1972,6 +2112,8 @@ process.stdin.on('end', () => {
         library = tool.artifact_records(ROOT / "src" / "sources")
         counts = Counter()
         for section in source["sections"]:
+            if "artifact" not in section:
+                continue  # a rite the 1861 lay book does not print
             english = {
                 row["element_key"] for row in tool.payload_rows(library[section["artifact"]])
             }
@@ -2096,7 +2238,12 @@ process.stdin.on('end', () => {
             # 2026-11-14: the 1962 Missal's own rubrics and Preface headings
             # (qualified basis) give 52 more elements Latin; 13 of the 16 left
             # are the lay missal's apparatus, which no Missal prints.
-            [("en", 201, 3), ("la", 188, 16), ("es", 172, 32)],
+            # 2026-12-23: seven page-reference rows of the 1861 book are excluded,
+            # and five rubrics of the Missal enter with study English. Then the
+            # sprinkling, the Communion of the faithful and the prayers after Low
+            # Mass add 29 elements, all without Spanish.
+            # 2026-12-24: the answer after the Epistle, in all three languages.
+            [("en", 229, 3), ("la", 223, 9), ("es", 173, 59)],
         )
         self.assertEqual(
             [one["key"] for one in roman["exclusions"]],
@@ -2106,15 +2253,22 @@ process.stdin.on('end', () => {
                 "conclusio/et-famulos",
                 "conclusio/oratio-et-famulos-heading",
                 "conclusio/postcommunio-mundet",
+                "conclusio/rubrica-communio",
                 "conclusio/rubrica-oratio-addita",
                 "conclusio/rubrica-postcommunio-paschalis",
                 "conclusio/rubrica-postcommunio-secunda",
                 "oblatio/a-cunctis",
                 "oblatio/nota-incarnationis",
                 "oblatio/rubrica-collecta-concede",
+                "oblatio/rubrica-evangelium-proprium",
+                "oblatio/rubrica-offertorium",
+                "oblatio/rubrica-post-collectam",
                 "oblatio/rubrica-secreta",
                 "oblatio/rubrica-secreta-concede",
                 "oblatio/secreta-ii",
+                "praefatio/rubrica-nota-asterisci",
+                "praefatio/rubrica-nota-nominis",
+                "praefatio/rubrica-nota-obeli",
             ],
         )
         for exclusion in roman["exclusions"]:
@@ -3128,7 +3282,7 @@ class OrdinaryPage(unittest.TestCase):
         )
         loader = (DAY_HTML.parent / "reader-optional-runtime.js").read_text(encoding="utf-8")
         self.assertIn("new URL('day.js', doc.currentScript.src)", loader)
-        self.assertIn("return state.options.ordinary ? loadOrdinary() : Promise.resolve(null);", loader)
+        self.assertIn("const ordinary = state.options.ordinary ? loadOrdinary() : Promise.resolve(null);", loader)
         self.assertIn("if (root.TriptychOrdinaryRenderer) resolve(root.TriptychOrdinaryRenderer);", loader)
         self.assertLess(loader.index("script.onload = function ()"),
                         loader.index("doc.head.appendChild(script)"))
@@ -3289,10 +3443,22 @@ process.stdout.write(JSON.stringify({
         # Compared with upstream on 2026-11-24. This Sunday gains the priest’s
         # Gospel blessing request (Ordo Missae 1028). The two Requiem Agnus
         # directions and its two dismissal rows do not apply on Pentecost X.
-        self.assertEqual(len(sequence), 175)
+        # Re-pinned 2026-12-23: the Collect is seated after the greeting that
+        # introduces it (Ritus servandus V, 1), so the heading of the lessons
+        # follows it. Nothing else moves.
+        # Re-pinned 2026-12-23, diffed against that sequence: five directions of
+        # the 1861 book that only point elsewhere left with their exclusions
+        # (oblatio/rubrica-post-collectam, -evangelium-proprium, -offertorium,
+        # praefatio/rubrica-nota-asterisci, conclusio/rubrica-communio), and the
+        # Missal's rubrics for the Creed, the Host, the Chalice, the Secret and
+        # the Preface entered. Every other event keeps its order.
+        # Re-pinned 2026-12-24, diffed against main 83628fcc2: the direction for
+        # the Collect now stands before it, the Collect before the heading of
+        # the lessons, and the Deo gratias follows the Epistle.
+        self.assertEqual(len(sequence), 176)
         self.assertEqual(
             digest,
-            "42b54b709d3a02c6084a5fe7060d0218b752836ba517367dba3e7251c08f48fe",
+            "ee4ab91073e052242bdbc6e3a2aaf4de04032e6aee31efbe0c8b2fbd14f3f694",
         )
 
         sequence = report["ot_18_sequence"]
@@ -3329,14 +3495,23 @@ process.stdout.write(JSON.stringify({
         self.assertEqual(hashlib.sha256(json.dumps(
             retained, ensure_ascii=False, separators=(",", ":")
         ).encode("utf-8")).hexdigest(),
-            "ea501e6d426d345d30e217f61395d54801d69f339f2fa1c24927cf6ef1325abd")
+            "4f42c01cea0d7a8b0d5eca7d7b56a08ab2fa61dadd9649c9468e1438ae7b6b49")
         self.assertEqual(len(sequence), 74)
+        # Re-pinned 2026-12-23, diffed against the de5c44135 engine: exactly
+        # three section headings now follow the prayer that closes the section
+        # before them (Collect, Prayer over the Offerings, Prayer after
+        # Communion). Every other event is unchanged and in the same order.
+        for prayer, heading in (("Collect", "liturgia-verbi"),
+                                ("Prayer over the Offerings", "prex-eucharistica"),
+                                ("Prayer after Communion", "ritus-conclusionis")):
+            self.assertEqual(sequence[sequence.index("proper:seated:" + prayer) + 1],
+                             "begin_section:" + heading)
         self.assertEqual(
             digest,
-            "d8206ba29e7879a9069c5fc514e0102afd3253df11ea2384f7f7db218ec3c5c3",
+            "579cf4d0bced21a791a9d69fb9eb7cbadb2b3460d7610e7580df59a1e2f5cafb",
         )
         self.assertNotIn("ordinary_element:ritus-initiales/greeting-bishop", sequence)
-        pc = json.loads((DATA / "postconciliar.json").read_text())
+        pc = json.loads(gzip.decompress((DATA / "postconciliar.json.gz").read_bytes()))
         new_children = {event.removeprefix("ordinary_element:") for event in inserted} | {
             "ritus-initiales/greeting-grace-peace",
             "ritus-initiales/greeting-lord",
@@ -3353,9 +3528,14 @@ process.stdout.write(JSON.stringify({
         })
         new_children.update({"ritus-conclusionis/dimissio-" + form
                              for form in ("evangelium", "glorificando", "in-pace")})
+        # The forms of Eucharistic Prayer I for the great feasts.
+        new_children.update({"prex-eucharistica/" + form for form in (
+            "communicantes-nativitate-nocte", "communicantes-nativitate", "communicantes-epiphania",
+            "communicantes-pascha", "communicantes-ascensione", "communicantes-pentecoste",
+            "hanc-igitur-pascha")})
         all_keys = {element["key"] for section in pc["sections"]
                     for element in section["elements"]}
-        self.assertEqual(len(all_keys), 83)
+        self.assertEqual(len(all_keys), 90)
         self.assertEqual(all_keys & new_children, new_children)
         original_keys = sorted(all_keys - new_children)
         self.assertEqual(len(original_keys), 61)
@@ -3456,8 +3636,8 @@ process.stdout.write(JSON.stringify({
             # incense rubric's Requiem qualification and English attribution.
             # The current witnesses changed only the Sanctus, Communicantes and final dismissal rows.
             "pentecost_10_text": (
-                175,
-                "1111b5fc68efb9c88c61a17aefbad949b1f6dbed580b751009784fd9f074aecc",
+                176,
+                "e38cef0cfced7515ece9ce0155536c4062e5fa55451f50f44cb51f19e33677b0",
             ),
             # Re-pinned 2026-10-19 (C4 step 2), diffed against HEAD 1107fdc1a:
             # the sequence is unchanged and only the Preface dialogue and the
@@ -3489,9 +3669,12 @@ process.stdout.write(JSON.stringify({
             # only addition to the upstream DOM text at these 74 positions.
             # At row 72 the first ordinary dismissal now carries its historical
             # wording and a link to the published English. Its position holds.
+            # Re-pinned 2026-12-23 with the sequence above: the same 74 rows,
+            # byte for byte, with three section headings after the prayer that
+            # closes the section before them.
             "ot_18_text": (
                 74,
-                "77e96b8a40cdd50378e9a063c96bf7b58232cb0039bb136da1cd1d2024dd8b55",
+                "b43ef3620aab13d85516b5c0efb3b9503ff666431a00f24922f1d8a498a3f5e3",
             ),
         }
         for key, (count, wanted_digest) in expected.items():
@@ -3523,11 +3706,11 @@ process.stdout.write(JSON.stringify({
     def test_the_page_states_what_it_withholds(self) -> None:
         report = self.run_harness()
         self.assertNotIn("Lord, have mercy.", report["kyrie"])
-        self.assertIn("Sixfold Triptych study arrangement", report["kyrie"])
-        self.assertIn("not a verbatim 1861 Mass body or approved Missal English", report["kyrie"])
+        self.assertIn("The English of the 1861 book, put in the six turns of the present Mass", report["kyrie"])
+        self.assertIn("Not approved for liturgical use.", report["kyrie"])
         self.assertEqual(report["kyrie"].count("Lord, have mercy upon us."), 4)
         self.assertEqual(report["kyrie"].count("Christ, have mercy upon us."), 2)
-        self.assertNotIn("Not shown: its English.", report["kyrie"])
+        self.assertNotIn("The English text may not be published here.", report["kyrie"])
         turns = report["kyrie_greek"]["rendered_turns"]
         self.assertEqual([row["dialogue_role"] for row in turns], ["versicle", "response"] * 3)
         self.assertEqual([[cue["mark"] for cue in row["cues"]] for row in turns],
@@ -3535,8 +3718,7 @@ process.stdout.write(JSON.stringify({
         self.assertTrue(all(row["speaker"] is None for row in turns))
         # Newly held study material does not clear the still-withheld memorial
         # acclamation or disclose restricted attribution through the renderer.
-        self.assertIn("Not shown: its English.", report["withheld_memorial"])
-        self.assertIn("Approved English text is not published here", report["withheld_memorial"])
+        self.assertIn("The English text may not be published here.", report["withheld_memorial"])
         self.assertNotIn(ICEL_SOURCE_ID, report["withheld_memorial"])
         self.assertNotIn(ICEL_ACKNOWLEDGEMENT, report["withheld_memorial"])
         self.assertNotIn(ICEL_SOURCE_ID, report["kyrie"])
@@ -3617,7 +3799,7 @@ process.stdout.write(JSON.stringify({
     def test_partial_language_coverage_keeps_source_qualification_and_gaps(self) -> None:
         """Partial language coverage stays visible and never becomes fallback.
 
-        The 83-element Ordinary holds 50 English and 47 Latin-side readings.
+        The 90-element Ordinary holds 57 English and 54 Latin-side readings.
         The remaining sides keep their typed source limits. Its older Our Father preserves its
         source-only extent. Neither frame silently falls back to another side.
         """
@@ -3629,7 +3811,7 @@ process.stdout.write(JSON.stringify({
         # historical Latin and English (one more held side in each language).
         # 2026-11-14: the paschal dismissal, Lava me, Fraction and Perceptio.
         self.assertEqual(
-            [one["held"] for one in report["languages"]["postconciliar"]], [50, 47, 46])
+            [one["held"] for one in report["languages"]["postconciliar"]], [57, 54, 46])
         # 2026-11-12 Roman Ordinary admissions: the source-appointed prayer
         # over the people adds one cue element held in both languages, and
         # four complete historical Prefaces plus the final blessing gain
@@ -3637,13 +3819,13 @@ process.stdout.write(JSON.stringify({
         # 2026-11-14: the 1962 Missal's own rubrics and Preface headings
         # (qualified basis) give 52 more elements Latin.
         self.assertEqual(
-            [one["held"] for one in report["languages"]["roman-1962"]], [201, 188, 172])
+            [one["held"] for one in report["languages"]["roman-1962"]], [229, 223, 173])
         self.assertEqual([one["elements"] for one in
-                          report["languages"]["postconciliar"]], [83, 83, 83])
+                          report["languages"]["postconciliar"]], [90, 90, 90])
         # Chrism supplies one newly held side in each language. The two scoped
         # Joseph English offers occupy one counted element, not two elements.
         elements = report["languages"]["roman-1962"][1]["elements"]
-        self.assertEqual(elements - 188, 16)
+        self.assertEqual(elements, 232)
 
         pater = report["kyrie_in_each"]
         self.assertIn("Padre nuestro, que estás en los cielos", pater["es"])
@@ -3651,12 +3833,10 @@ process.stdout.write(JSON.stringify({
         self.assertNotIn("Our Father, who art in heaven", pater["es"])
         self.assertIn("Our Father, who art in heaven", pater["en"])
         self.assertIn("Historical English (Cummiskey, 1861)", pater["en"])
-        self.assertIn("SOURCE-ONLY DIVISION AND ENDING", pater["en"])
-        self.assertIn("additional priest Amen", pater["en"])
-        self.assertNotIn("Not shown: its English.", pater["en"])
-        self.assertNotIn("Approved English text is not published here", pater["en"])
+        self.assertIn("The older book divides the prayer between priest and server and ends it with an Amen.", pater["en"])
+        self.assertNotIn("The English text may not be published here.", pater["en"])
         self.assertIn("Pater noster, qui es in cœlis", pater["la"])
-        self.assertNotIn("Not shown: its Latin.", pater["la"])
+        self.assertNotIn("The Latin is not given here yet.", pater["la"])
 
         greeting = report["greeting_in_each"]
         self.assertNotIn("The grace of our Lord Jesus Christ", greeting["en"])
@@ -3666,7 +3846,7 @@ process.stdout.write(JSON.stringify({
         # keep real and malformed gaps visible).
         for lang in ("en", "la"):
             self.assertTrue(greeting[lang].startswith("The Greeting"), lang)
-            self.assertNotIn("Not shown:", greeting[lang])
+            self.assertNotRegex(greeting[lang], "not given here yet|may not be published")
             self.assertNotIn("The grace of our Lord Jesus Christ", greeting[lang])
         # Words now belong to independently sourced greeting/response children;
         # the preserved parent cannot copy a child or fall back across languages.
@@ -3680,18 +3860,18 @@ process.stdout.write(JSON.stringify({
         canon = report["te_igitur_in_each"]
         self.assertIn("Wherefore, we humbly pray and beseech Thee", canon["en"])
         self.assertNotIn("Wherefore, we humbly pray and beseech Thee", canon["la"])
-        self.assertIn("TE igitur, clementissime Pater", canon["la"])
-        self.assertNotIn("Not shown: its Latin.", canon["la"])
-        self.assertNotIn("The 1861 witness prints this block only in English", canon["la"])
+        self.assertIn("Te igitur, clementissime Pater", canon["la"])
+        self.assertNotIn("The Latin is not given here yet.", canon["la"])
+        self.assertNotIn("The book of 1861 has this only in English", canon["la"])
 
         # Accendat's independently checked Mame Latin is now held. This does
         # not turn the old Cummiskey column into a witness for those words.
         accendat = report["accendat_in_each"]
         self.assertIn("May the Lord enkindle", accendat["en"])
         self.assertNotIn("May the Lord enkindle", accendat["la"])
-        self.assertNotIn("Not shown: its Latin.", accendat["la"])
+        self.assertNotIn("The Latin is not given here yet.", accendat["la"])
         self.assertIn("Accéndat in nobis", accendat["la"])
-        self.assertNotIn("The 1861 witness prints this block only in English", accendat["la"])
+        self.assertNotIn("The book of 1861 has this only in English", accendat["la"])
         self.assertNotIn("editio-typica", accendat["la"])
 
     def test_the_reason_is_stated_once_and_referred_to_after_that(self) -> None:
@@ -3707,26 +3887,24 @@ process.stdout.write(JSON.stringify({
         source-appointed prayer-over-the-people cue, held in both languages.
         Since 2026-11-14 the 1962 Missal's own rubrics and Preface headings
         (qualified basis) give Latin to the three English-only blocks and all
-        but one own-English row; thirteen rows are the lay missal's apparatus.
+        but one own-English row. Since 2026-12-23 the seven rows that only point
+        to pages of the 1861 book are excluded and six rows of its apparatus
+        remain; five rubrics that only the Missal prints make 202 elements, and the
+        parts that belong only to some Masses, and the Deo gratias after the Epistle,
+        make 232.
         """
         report = self.run_harness()
         preamble = report["preamble_1962"]
-        self.assertIn("The 1861 witness prints this block only in English — 0 of 204 elements", preamble)
-        self.assertIn("This older oration is outside the 1962 Ordinary — 0 of 204 elements", preamble)
-        self.assertIn("The 1861 lay witness supplies its own English heading or rubric — 0 of 204 elements",
-                      preamble)
-        self.assertIn("The 1861 lay missal's own apparatus; the Missal prints no Latin here — "
-                      "13 of 204 elements", preamble)
-        self.assertIn("This day’s Ordinary appointment is not established — 6 of 204 elements", preamble)
-        self.assertIn("The appointed proper Canon form is not held here — 0 of 204 elements", preamble)
-        self.assertIn("Held English differs from this proper Communicantes — 0 of 204 elements", preamble)
-        self.assertIn(
-            "The historical English lacks the 1962 Saint Joseph clause — 0 of 204 elements", preamble)
-        self.assertIn("An exact source for this Preface is not joined in this language — 0 of 204 elements", preamble)
-        self.assertNotIn("of 200 elements", preamble)
+        self.assertIn("A note of the 1861 hand missal; the Missal prints no Latin here — "
+                      "in 6 of its 232 parts.", preamble)
+        self.assertRegex(
+            preamble, "It is not settled whether this part is used on this day — in [1-9][0-9]* of its 232 parts")
+        # A reason that covers nothing in this Ordinary is not told to a reader.
+        self.assertNotIn("in 0 of its", preamble)
+        self.assertNotIn("The book of 1861 has this only in English", preamble)
         self.assertNotIn("undefined", preamble)
-        self.assertNotIn("The 1861 witness prints this block only in English", report["accendat_in_each"]["la"])
-        self.assertNotIn("The 1861 witness prints this block only in English", report["te_igitur_in_each"]["la"])
+        self.assertNotIn("The book of 1861 has this only in English", report["accendat_in_each"]["la"])
+        self.assertNotIn("The book of 1861 has this only in English", report["te_igitur_in_each"]["la"])
 
     def test_the_speaker_is_named_and_a_name_is_not_a_mark(self) -> None:
         """Who is speaking, in words, and never a ℣ standing over a response.
@@ -4020,6 +4198,17 @@ process.stdout.write(JSON.stringify({
             rows = [row for row in dialogue["rendered_turns"] if row.get("gloss") != "true"]
             spoken_source = [turn for turn in dialogue["source_turns"] if turn.get("gloss") is not True]
             wanted = expected_cues[key]
+            if calendar == "roman-1962" and lang == "la":
+                # 2026-12-23: the 1922 Latin of these four prints no P. or R. there.
+                wanted = {
+                    "praeparatio/confiteor-ministrorum": [("S", "Server", None)],
+                    "oblatio/dominus-vobiscum-ante-evangelium": [
+                        ("℣", "Versicle — Priest", None), ("℟", "Response — Server", "R."),
+                        ("P", "Priest", None), ("S", "Server", None)],
+                    "oblatio/per-omnia-saecula": [
+                        ("℣", "Versicle — Priest", None), ("℟", "Response — Server", "R.")],
+                    "communio/pax-domini": [("P", "Priest", None), ("℟", "Response — Server", "R.")],
+                }.get(key, wanted)
             if calendar == "roman-1962" and lang == "en":
                 # The new witness supplies its own actors and roles. An
                 # unassigned printed R. keeps its sign without inheriting
@@ -4225,9 +4414,8 @@ class FormularyPage(unittest.TestCase):
         ]
         positions = [page.index(script) for script in scripts]
         self.assertEqual(positions, sorted(positions))
-        self.assertNotIn('<script src="liturgy.js"></script>', page)
 
-    def test_renderer_keeps_each_missals_propers_in_source_order(self) -> None:
+    def test_each_missals_propers_stay_in_source_order(self) -> None:
         expected = {
             "roman-1962": (
                 "advent-1",
@@ -4249,12 +4437,6 @@ class FormularyPage(unittest.TestCase):
             ).hexdigest()
             self.assertEqual(len(names), count, missal)
             self.assertEqual(digest, wanted_digest, missal)
-
-        source = FORMULARY_JS.read_text(encoding="utf-8")
-        traversal = source.index("for (const proper of propers)")
-        self.assertLess(source.index("formularyTitle.textContent"), traversal)
-        self.assertLess(source.index("formularyMeta.textContent"), traversal)
-        self.assertIn("reading.appendChild(T.renderProper(proper", source[traversal:])
 
     def test_text_bearing_proper_structures_remain_fixed(self) -> None:
         """Full Proper records retain their qualified English and provenance."""
@@ -4361,7 +4543,7 @@ class ReadingContentsPage(unittest.TestCase):
             (
                 FORMULARY_HTML,
                 '<script src="propers-reader.js"></script>',
-                "Formulary contents",
+                "Contents of this Mass",
             ),
         )
         for path, page_script, accessible_name in cases:
@@ -4397,92 +4579,24 @@ class ReadingContentsPage(unittest.TestCase):
             self.assertIn("data-reader-contents", nav_opening, path.name)
             self.assertIn(f'aria-label="{accessible_name}"', nav_opening, path.name)
             self.assertEqual(page[nav_open_end + 1:nav_close].strip(), "", path.name)
-            self.assertNotIn(
-                '<script src="reading-contents.js"></script>', page, path.name
-            )
-
-    def test_each_page_supplies_only_its_rendered_semantic_landmarks(self) -> None:
-        day = DAY_JS.read_text(encoding="utf-8")
-        self.assertIn("ReadingContents.rebuild({", day)
-        self.assertIn(".ordinary-division", day)
-        call = self._contents_call(day)
-        self.assertIn(
-            ".ordinary-frame > .annotated > .annotated-text > .proper > .proper-name",
-            call,
-        )
-        self.assertNotIn(".ordinary-head", call)
-
-        formulary = FORMULARY_JS.read_text(encoding="utf-8")
-        call = self._contents_call(formulary)
-        self.assertIn(".proper > .proper-name", call)
-        self.assertNotIn(".ordinary-division", call)
-        rendered = formulary.index("renderMass(mass, bible")
-        self.assertLess(rendered, formulary.index("rebuildContents();", rendered))
-
-    def test_rebuild_follows_dom_order_and_is_idempotent_without_hash_links(self) -> None:
-        run = subprocess.run(
-            ["node", "-e", CONTENTS_HARNESS],
-            capture_output=True,
-            text=True,
-            cwd=ROOT,
-            check=False,
-        )
-        self.assertEqual(run.returncode, 0, run.stdout + run.stderr)
-        report = json.loads(run.stdout)
-        self.assertEqual(report["first_labels"], ["Beginning", "The Canon", "Gospel"])
-        self.assertEqual(
-            report["first_ids"],
-            ["celebration-title", "reading-destination-02", "reading-destination-03"],
-        )
-        self.assertEqual(report["first_tabindexes"], ["-1", "-1", "-1"])
-        self.assertEqual(report["hash_before"], report["hash_after"])
-        self.assertTrue(report["scrolled"])
-        self.assertTrue(report["focused"])
-
-        self.assertEqual(report["second_labels"], ["Beginning", "Collect"])
-        self.assertEqual(report["second_count"], 2)
-        self.assertEqual(report["second_ids"], ["celebration-title", "reading-destination-02"])
-        self.assertEqual(report["obsolete_id"], "")
-        self.assertIsNone(report["obsolete_tabindex"])
-        self.assertFalse(report["hidden_after_rebuild"])
-        self.assertTrue(report["hidden_after_clear"])
-        self.assertEqual(report["count_after_clear"], 0)
-
-        source = READING_CONTENTS_JS.read_text(encoding="utf-8")
-        self.assertNotIn("location.hash", source)
-        self.assertNotIn("href", source)
-
-    @staticmethod
-    def _contents_call(source: str) -> str:
-        start = source.index("ReadingContents.rebuild({")
-        return source[start:source.index("});", start) + 3]
 
 
-class ProperPlacementNotesPage(unittest.TestCase):
-    """Placement notes report only facts carried by seated Proper events."""
+class ReaderPageScripts(unittest.TestCase):
+    """Each entrance loads its own controller after the modules it needs."""
 
-    def setUp(self) -> None:
-        if shutil.which("node") is None:
-            self.skipTest("node is not installed")
-
-    def test_day_alone_loads_placement_notes_before_its_renderer(self) -> None:
+    def test_each_entrance_loads_its_controller_after_its_modules(self) -> None:
         day = DAY_HTML.read_text(encoding="utf-8")
-        self.assertNotIn('proper-placement-notes.js', day)
         self.assertNotIn('<script src="day.js"></script>', day)
         self.assertLess(
             day.index('<script src="reader-optional-runtime.js"></script>'),
             day.index('<script src="day-reader.js"></script>'),
         )
-        # Placement reasoning remains owned by the Day controller and comes
-        # only from actual seated Proper events and their source loci.
+        # Where the records seat a text stays in the data; "Why this Mass" does
+        # not recite it (2026-12-24).
         day_controller = (DAY_HTML.parent / "day-reader.js").read_text(encoding="utf-8")
-        start = day_controller.index("function appendOrdinaryReasoning(")
-        reasoning = day_controller[start:day_controller.index("\n  function ", start + 1)]
-        self.assertIn("event.kind === 'proper' && event.seat && event.seat.locus", reasoning)
-        self.assertIn("'Seated here by ' + event.seat.locus", reasoning)
+        self.assertNotIn("seat.locus", day_controller)
 
         formulary = FORMULARY_HTML.read_text(encoding="utf-8")
-        self.assertNotIn("proper-placement-notes", formulary)
         scripts = [
             '<script src="../shared/browser-core.js"></script>',
             '<script src="ordinary-seating.js"></script>',
@@ -4495,7 +4609,6 @@ class ProperPlacementNotesPage(unittest.TestCase):
         self.assertEqual(positions, sorted(positions))
         for script in scripts:
             self.assertEqual(formulary.count(script), 1, script)
-        self.assertNotIn('<script src="liturgy.js"></script>', formulary)
 
         # Bind the page to the controller it actually loads. This guards the
         # dependency contract and load order without pinning unrelated bytes in
@@ -4509,77 +4622,6 @@ class ProperPlacementNotesPage(unittest.TestCase):
         ]
         binding_positions = [controller.index(binding) for binding in bindings]
         self.assertEqual(binding_positions, sorted(binding_positions))
-
-    def test_real_seats_supply_exact_factual_notes_and_no_placeholder(self) -> None:
-        run = subprocess.run(
-            ["node", "-e", PLACEMENT_NOTES_HARNESS],
-            capture_output=True,
-            text=True,
-            cwd=ROOT,
-            check=False,
-        )
-        self.assertEqual(run.returncode, 0, run.stdout + run.stderr)
-        report = json.loads(run.stdout)
-
-        self.assertEqual(
-            report["roman_note"],
-            "Within the Ordinary, this Proper is seated after its declared anchor. "
-            "Seat citation: Ritus servandus IV, 2.",
-        )
-        self.assertEqual(
-            report["postconciliar_note"],
-            "Within the Ordinary, this Proper is seated after its declared anchor. "
-            "Seat citation: Ordo Missae nn. 14-16.",
-        )
-        self.assertIsNone(report["unseated"])
-        self.assertIsNone(report["missing_locus"])
-        self.assertTrue(report["events_unchanged"])
-        self.assertNotIn("Annotation placeholder.", report["all_text"])
-
-    def test_controls_are_idempotent_independent_and_keyboard_accessible(self) -> None:
-        run = subprocess.run(
-            ["node", "-e", PLACEMENT_NOTES_DOM_HARNESS],
-            capture_output=True,
-            text=True,
-            cwd=ROOT,
-            check=False,
-        )
-        self.assertEqual(run.returncode, 0, run.stdout + run.stderr)
-        report = json.loads(run.stdout)
-
-        self.assertEqual(report["control_count"], 2)
-        self.assertEqual(report["note_ids"], [
-            "proper-placement-note-01", "proper-placement-note-02"
-        ])
-        self.assertEqual(report["controls"], report["note_ids"])
-        self.assertTrue(report["both_open"])
-        self.assertFalse(report["first_open_after_escape"])
-        self.assertTrue(report["second_still_open"])
-        self.assertTrue(report["focus_restored"])
-        self.assertEqual(report["hash_before"], report["hash_after"])
-        self.assertEqual(report["heading_text"], "Introit")
-        self.assertTrue(report["notes_are_siblings"])
-        self.assertEqual(report["first_role"], "note")
-        self.assertEqual(report["first_label"], "Show placement note for Introit")
-
-    def test_notes_are_url_free_and_hidden_in_print(self) -> None:
-        source = PLACEMENT_NOTES_JS.read_text(encoding="utf-8")
-        self.assertNotIn("location", source)
-        self.assertNotIn("history", source)
-        self.assertNotIn("Annotation placeholder.", source)
-
-        css = DAY_MISSAL_CSS.read_text(encoding="utf-8")
-        self.assertIn('content: "Why here?"', css)
-        print_at = css.index("@media print")
-        print_css = css[print_at:]
-        self.assertIn(".proper-placement-toggle", print_css)
-        self.assertIn(".proper-placement-note", print_css)
-        self.assertIn("display: none !important", print_css)
-
-        self.assertEqual(
-            hashlib.sha256(READING_CONTENTS_JS.read_bytes()).hexdigest(),
-            "01067b1208dc6468aecd278328043acc83d3c2de31bd149b66f1ac0383340f3d",
-        )
 
 
 # A DOM small enough to write here and faithful enough to prove the join.
@@ -4615,7 +4657,9 @@ function node(tag) {
       : this.parentElement && this.parentElement.closest(selectors); },
     setAttribute(k, v) { this.attrs[k] = v; },
     hasAttribute(k) { return Object.hasOwn(this.attrs, k); },
-    querySelectorAll() { return []; }, addEventListener() {},
+    querySelector() { return null; }, querySelectorAll() { return []; }, addEventListener() {},
+    append(...rows) { rows.forEach(row => this.appendChild(typeof row === 'string' ? document.createTextNode(row) : row)); },
+    prepend(...rows) { rows.forEach(row => { row.parentElement = this; }); this.children.unshift(...rows); },
     text() { let o = this.textContent || '';
       for (const c of this.children) o += (c.text ? c.text() : String(c.data || '')); return o; },
     receivedText() {
@@ -4652,9 +4696,9 @@ global.window.Triptych = Object.assign({}, global.window.Triptych, {
   setInlineNotice() {}, fail() {}, statusLine() {} });
 
 let src = fs.readFileSync('src/web/browser/liturgy/day.js', 'utf8');
-src = src.replace('  start();',
-  '  global.__probe = { renderElement, elementShows, state, ordinaryPreamble, ' +
-  'seats, seatPropers, shownElements, massEvents };');
+src = src.replace('  window.TriptychOrdinaryRenderer =',
+  '  global.__probe = { renderElement, state, ordinaryPreamble, ' +
+  'seats, seatPropers, shownElements, massEvents };\n  window.TriptychOrdinaryRenderer =');
 eval(src);
 const P = global.__probe;
 const read = (p) => readProductJSON(p);
@@ -5124,327 +5168,6 @@ process.stdout.write(JSON.stringify({
     rendered_turns: dialogueReport(orateRendered),
     dialogue_count: descendants(orateRendered, 'ordinary-dialogue').length
   }
-}));
-"""
-
-
-CONTENTS_HARNESS = r"""
-const fs = require('fs');
-
-class Element {
-  constructor(tag, text) {
-    this.tagName = tag;
-    this._text = text || '';
-    this.children = [];
-    this.attrs = {};
-    this.listeners = {};
-    this.hidden = false;
-    this.ownerDocument = null;
-    this.parent = null;
-    this.removed = false;
-    this.candidates = [];
-  }
-  get id() { return this.attrs.id || ''; }
-  set id(value) { if (value) this.attrs.id = value; else delete this.attrs.id; }
-  get textContent() {
-    return this._text + this.children.filter((one) => !one.removed)
-      .map((one) => one.textContent).join('');
-  }
-  set textContent(value) { this._text = value; this.children = []; }
-  appendChild(child) {
-    child.parent = this;
-    child.ownerDocument = this.ownerDocument;
-    this.children.push(child);
-    return child;
-  }
-  replaceChildren(...children) {
-    this.children = [];
-    for (const child of children) this.appendChild(child);
-  }
-  setAttribute(name, value) { this.attrs[name] = String(value); }
-  getAttribute(name) { return Object.hasOwn(this.attrs, name) ? this.attrs[name] : null; }
-  hasAttribute(name) { return Object.hasOwn(this.attrs, name); }
-  removeAttribute(name) { delete this.attrs[name]; }
-  addEventListener(kind, listener) { this.listeners[kind] = listener; }
-  click() { this.listeners.click(); }
-  scrollIntoView() { this.scrolled = true; }
-  focus() { this.focused = true; }
-  remove() { this.removed = true; }
-  querySelectorAll(selector) {
-    if (selector === '.proper-ref') {
-      return this.children.filter((one) => one.attrs.class === 'proper-ref' && !one.removed);
-    }
-    return this.candidates;
-  }
-  cloneNode(deep) {
-    const copy = new Element(this.tagName, this._text);
-    copy.attrs = Object.assign({}, this.attrs);
-    if (deep) for (const child of this.children) copy.appendChild(child.cloneNode(true));
-    return copy;
-  }
-}
-
-const all = [];
-const doc = {
-  createElement(tag) { return register(new Element(tag)); },
-  querySelectorAll(selector) {
-    if (selector === '[id]') return all.filter((one) => one.id);
-    const match = selector.match(/^\[([^\]]+)\]$/);
-    return match ? all.filter((one) => one.hasAttribute(match[1])) : [];
-  }
-};
-function register(node) { node.ownerDocument = doc; all.push(node); return node; }
-function heading(label, reference) {
-  const node = register(new Element('h2', label));
-  if (reference) {
-    const ref = register(new Element('span', reference));
-    ref.setAttribute('class', 'proper-ref');
-    node.appendChild(ref);
-  }
-  return node;
-}
-
-global.document = doc;
-global.window = { location: { hash: '#date=2026-08-02&missal=roman-1962' } };
-eval(fs.readFileSync('src/web/browser/liturgy/reading-contents.js', 'utf8'));
-
-const beginning = heading('Tenth Sunday after Pentecost');
-beginning.id = 'celebration-title';
-const division = heading('The Canon');
-const gospel = heading('Gospel', 'Matthew 1:1');
-const collect = heading('Collect');
-const reading = register(new Element('main'));
-reading.candidates = [division, gospel];
-const disclosure = register(new Element('details'));
-disclosure.hidden = true;
-const nav = register(new Element('nav'));
-const options = { beginning, reading, disclosure, nav, selector: '.semantic-landmark' };
-
-const first = window.ReadingContents.rebuild(options);
-const hashBefore = window.location.hash;
-nav.children[2].click();
-const hashAfter = window.location.hash;
-const report = {
-  first_labels: nav.children.map((one) => one.textContent),
-  first_ids: first.map((one) => one.id),
-  first_tabindexes: first.map((one) => one.getAttribute('tabindex')),
-  hash_before: hashBefore,
-  hash_after: hashAfter,
-  scrolled: gospel.scrolled === true,
-  focused: gospel.focused === true
-};
-
-reading.candidates = [collect];
-const second = window.ReadingContents.rebuild(options);
-Object.assign(report, {
-  second_labels: nav.children.map((one) => one.textContent),
-  second_count: nav.children.length,
-  second_ids: second.map((one) => one.id),
-  obsolete_id: gospel.id,
-  obsolete_tabindex: gospel.getAttribute('tabindex'),
-  hidden_after_rebuild: disclosure.hidden
-});
-window.ReadingContents.clear(options);
-report.hidden_after_clear = disclosure.hidden;
-report.count_after_clear = nav.children.length;
-process.stdout.write(JSON.stringify(report));
-"""
-
-
-PLACEMENT_NOTES_HARNESS = r"""
-const readProductJSON = file => require(require('path').join(process.cwd(), 'tools/tests/_product_data.cjs')).readProductJSON(process.cwd(), file);
-
-const fs = require('fs');
-const Seating = require('./src/web/browser/liturgy/ordinary-seating.js');
-global.window = {};
-eval(fs.readFileSync(
-  'src/web/browser/liturgy/proper-placement-notes.js', 'utf8'));
-
-function events(calendar, massKey) {
-  const ordinary = readProductJSON(
-    'src/web/data/structure/ordinary/' + calendar + '.json');
-  const structure = readProductJSON(
-    'src/web/data/structure/propers/' + calendar + '.json');
-  const mass = structure.masses.find((one) => one.key === massKey);
-  const shown = Seating.shownElements(ordinary);
-  const placed = Seating.seatPropers(mass.propers, Seating.seats(ordinary, shown));
-  return Seating.massEvents(shown, placed);
-}
-
-const roman = events('roman-1962', 'pentecost-10');
-const postconciliar = events('postconciliar', 'ot-18');
-const romanIntroit = roman.find(
-  (event) => event.kind === 'proper' && event.proper.name === 'Introit');
-const postconciliarGospel = postconciliar.find(
-  (event) => event.kind === 'proper' && event.proper.name === 'Gospel');
-const before = JSON.stringify({romanIntroit, postconciliarGospel});
-
-const romanFacts = window.ProperPlacementNotes.facts(romanIntroit);
-const postconciliarFacts = window.ProperPlacementNotes.facts(postconciliarGospel);
-const unseated = window.ProperPlacementNotes.facts({
-  kind: 'proper', proper: {name: 'Unseated'}, placement: 'before', seat: null
-});
-const missingLocus = window.ProperPlacementNotes.facts({
-  kind: 'proper', proper: {name: 'Uncited'}, placement: 'seated',
-  seat: {where: 'after', locus: ''}
-});
-
-process.stdout.write(JSON.stringify({
-  roman_note: romanFacts && romanFacts.text,
-  postconciliar_note: postconciliarFacts && postconciliarFacts.text,
-  unseated,
-  missing_locus: missingLocus,
-  events_unchanged: before === JSON.stringify({romanIntroit, postconciliarGospel}),
-  all_text: [romanFacts && romanFacts.text, postconciliarFacts && postconciliarFacts.text]
-    .filter(Boolean).join('\n')
-}));
-"""
-
-
-PLACEMENT_NOTES_DOM_HARNESS = r"""
-const fs = require('fs');
-
-class Element {
-  constructor(tag, text) {
-    this.tagName = tag.toUpperCase();
-    this._text = text || '';
-    this.children = [];
-    this.attrs = {};
-    this.listeners = {};
-    this.className = '';
-    this.hidden = false;
-    this.ownerDocument = null;
-    this.parentElement = null;
-  }
-  get textContent() {
-    return this._text + this.children.map((child) => child.textContent || '').join('');
-  }
-  set textContent(value) { this._text = String(value); this.children = []; }
-  get id() { return this.getAttribute('id') || ''; }
-  set id(value) { this.setAttribute('id', value); }
-  get nextSibling() {
-    if (!this.parentElement) return null;
-    const at = this.parentElement.children.indexOf(this);
-    return this.parentElement.children[at + 1] || null;
-  }
-  appendChild(child) {
-    child.parentElement = this;
-    child.ownerDocument = this.ownerDocument;
-    this.children.push(child);
-    return child;
-  }
-  insertBefore(child, before) {
-    child.parentElement = this;
-    child.ownerDocument = this.ownerDocument;
-    const at = before ? this.children.indexOf(before) : -1;
-    if (at < 0) this.children.push(child); else this.children.splice(at, 0, child);
-    return child;
-  }
-  setAttribute(name, value) { this.attrs[name] = String(value); }
-  getAttribute(name) {
-    return Object.hasOwn(this.attrs, name) ? this.attrs[name] : null;
-  }
-  hasAttribute(name) { return Object.hasOwn(this.attrs, name); }
-  addEventListener(kind, listener) { this.listeners[kind] = listener; }
-  click() { this.listeners.click({currentTarget: this}); }
-  keydown(key) {
-    let prevented = false;
-    this.listeners.keydown({
-      key,
-      currentTarget: this,
-      preventDefault() { prevented = true; }
-    });
-    return prevented;
-  }
-  focus() { this.focused = true; this.ownerDocument.activeElement = this; }
-  matches(selector) {
-    const classMatch = selector.match(/^\.([a-z0-9-]+)$/);
-    return Boolean(classMatch && this.className.split(/\s+/).includes(classMatch[1]));
-  }
-  querySelector(selector) { return this.querySelectorAll(selector)[0] || null; }
-  querySelectorAll(selector) {
-    const selectors = selector.split(',').map((one) => one.trim());
-    const found = [];
-    function visit(node) {
-      for (const child of node.children) {
-        if (selectors.some((one) => child.matches && child.matches(one))) found.push(child);
-        visit(child);
-      }
-    }
-    visit(this);
-    return found;
-  }
-}
-
-const all = [];
-const document = {
-  activeElement: null,
-  createElement(tag) {
-    const node = new Element(tag);
-    node.ownerDocument = document;
-    all.push(node);
-    return node;
-  }
-};
-global.document = document;
-global.window = {location: {hash: '#date=2026-08-02&missal=roman-1962'}};
-eval(fs.readFileSync(
-  'src/web/browser/liturgy/proper-placement-notes.js', 'utf8'));
-
-function proper(name) {
-  const body = document.createElement('section');
-  body.className = 'proper';
-  const heading = document.createElement('h5');
-  heading.className = 'proper-name';
-  heading.textContent = name;
-  body.appendChild(heading);
-  return {body, heading};
-}
-
-const introit = proper('Introit');
-const gospel = proper('Gospel');
-const introitEvent = {
-  kind: 'proper', proper: {name: 'Introit'}, placement: 'seated',
-  seat: {where: 'after', locus: 'Ritus servandus IV, 2'}
-};
-const gospelEvent = {
-  kind: 'proper', proper: {name: 'Gospel'}, placement: 'seated',
-  seat: {where: 'after', locus: 'Ritus servandus VI, 2'}
-};
-
-window.ProperPlacementNotes.add({
-  body: introit.body, event: introitEvent, noteId: 'proper-placement-note-01'
-});
-window.ProperPlacementNotes.add({
-  body: introit.body, event: introitEvent, noteId: 'proper-placement-note-01'
-});
-window.ProperPlacementNotes.add({
-  body: gospel.body, event: gospelEvent, noteId: 'proper-placement-note-02'
-});
-
-const controls = all.filter((node) => node.className === 'proper-placement-toggle');
-const notes = all.filter((node) => node.className === 'proper-placement-note');
-const hashBefore = window.location.hash;
-controls[0].click();
-controls[1].click();
-const bothOpen = controls.every((one) => one.getAttribute('aria-expanded') === 'true');
-controls[0].keydown('Escape');
-
-process.stdout.write(JSON.stringify({
-  control_count: controls.length,
-  note_ids: notes.map((one) => one.id),
-  controls: controls.map((one) => one.getAttribute('aria-controls')),
-  both_open: bothOpen,
-  first_open_after_escape: controls[0].getAttribute('aria-expanded') === 'true',
-  second_still_open: controls[1].getAttribute('aria-expanded') === 'true',
-  focus_restored: controls[0].focused === true && document.activeElement === controls[0],
-  hash_before: hashBefore,
-  hash_after: window.location.hash,
-  heading_text: introit.heading.textContent,
-  notes_are_siblings: notes[0].parentElement === introit.body &&
-    notes[1].parentElement === gospel.body,
-  first_role: notes[0].getAttribute('role'),
-  first_label: controls[0].getAttribute('aria-label')
 }));
 """
 

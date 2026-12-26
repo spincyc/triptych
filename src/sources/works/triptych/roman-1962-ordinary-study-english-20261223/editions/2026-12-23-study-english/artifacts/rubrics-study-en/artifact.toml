@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223.rubrics-study-en"
+edition_id = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223"
+artifact_type = "project-study-translation"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "project-created"
+rights_basis = "New Triptych-authored study English under CC BY 4.0, translated from the public-domain Latin of the 1922 Missal, which has the words of the 1962 Missal at both places. Not an approved liturgical translation."
+rights_jurisdiction = "United States"
+provenance = "Translated on 2026-12-23 from the Latin shown beside each row: row 2 from 1922 Mame, printed p. 274, artifact PDF p. 388; row 3 from 1922 Mame, printed p. 350, artifact PDF p. 464. No other English was used. No human review or liturgical approval is claimed."
+retrieved = "2026-12-23"
+sha256 = "b64ce41066cfb54c6f23ee0bc25f86f32b785fe3b8c55d00706376e61e4f912b"
+byte_size = 460
+path = "src/sources/works/triptych/roman-1962-ordinary-study-english-20261223/editions/2026-12-23-study-english/artifacts/rubrics-study-en/text.tsv"
+indexable = true
+encoding = "utf-8"
+projected_from = ["artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"]
+transformation = "Translate each Latin rubric whole for study; add no word, date or discipline that the Latin does not state; give the words the Latin quotes from the Mass in English."
+notes = "One row for each Latin rubric. Readers must label it as project study English and not offer it for recitation."

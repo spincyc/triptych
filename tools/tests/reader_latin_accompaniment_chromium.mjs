@@ -168,9 +168,9 @@ try {
     const collect=await evaluate(cdp,`(()=>{const n=[...document.querySelectorAll('#reader-document .proper')].find(n=>n.querySelector(':scope > .proper-name')?.textContent.startsWith('Collect'));return {languages:[...n.querySelectorAll('.text-side')].map(s=>s.dataset.textLanguage),widths:[...n.querySelectorAll('.text-side')].map(s=>s.getBoundingClientRect().width),sources:[...n.querySelectorAll('.text-side')].map(s=>s.dataset.textSourceId),relationship:[...n.querySelectorAll('.text-side')].map(s=>s.dataset.textRelationship),sideways:[...n.querySelectorAll('.text-side')].map(s=>s.getBoundingClientRect().left)}})()`);
     assert.deepEqual(collect.languages,['la','en']);assert.ok(collect.widths.every(n=>n>450),JSON.stringify(collect));assert.ok(collect.sideways[1]>collect.sideways[0]);assert.ok(collect.sources.every(Boolean));assert.deepEqual(collect.relationship,['exact-target','historical-antecedent']);
     const lesson=await evaluate(cdp,`(()=>{const n=[...document.querySelectorAll('#reader-document .proper')].find(n=>n.querySelector(':scope > .proper-name')?.textContent.startsWith('Lesson'));return [...n.querySelectorAll('.text-side')].map(s=>({text:s.textContent,bodies:s.querySelectorAll('.composed').length}))})()`);
-    assert.equal(lesson[0].bodies,1);assert.equal(lesson[1].bodies,0);assert.match(lesson[1].text,/English translation unavailable/);
+    assert.equal(lesson[0].bodies,1);assert.equal(lesson[1].bodies,0);assert.match(lesson[1].text,/Not translated here yet|English text may not be published here/);
     assert.equal(await evaluate(cdp,`document.documentElement.scrollWidth>document.documentElement.clientWidth+1`),false);
-    assert.equal(await evaluate(cdp,`document.querySelector('.reader-actions').getBoundingClientRect().right < document.getElementById('reader-document').getBoundingClientRect().left`),true);
+    assert.deepEqual(await evaluate(cdp,`[getComputedStyle(document.querySelector('.reader-actions')).display,getComputedStyle(document.querySelector('.reader-workspace-bar')).position]`),['none','sticky'],'one toolbar at 72rem and above');
   }
   assertions.push('both Read entrances retain event and Contents order while showing wide held pairs and precise English gaps');
 
@@ -184,20 +184,21 @@ try {
   await visit(proper+'&mode=read'+paired);
   await evaluate(cdp,`(()=>{const node=document.querySelector('[data-semantic-event-id="proper/roman-1962/pentecost/005"]');node.scrollIntoView();})()`);
   await evaluate(cdp,`new Promise(resolve=>setTimeout(resolve,500))`);
-  await click('[data-reader-action="mode"]'); await click('[data-reader-action="details"]');
+  await click('[data-reader-action="mode"]');await click('#mode-surface [data-reader-settings-open]');
   await waitFor(cdp,`document.querySelector('[data-reader-text-display]')&&!document.querySelector('[data-reader-text-display]').disabled`,'presentation control');
   assert.equal(await evaluate(cdp,`document.querySelector('[data-reader-text-display]').checked`),true);
   const locationBefore = await evaluate(cdp,`TriptychReaderTextSize.captureLocation(window,document.getElementById('reader-document')).id`);
   assert.ok(locationBefore);
+  await evaluate(cdp,`document.querySelector('.settings-customize').open=true;document.querySelector('[data-reader-text-display]').focus()`);
   await click('[data-reader-text-display]');
   await waitFor(cdp,`window.propersReaderDebug?.ready&&propersReaderDebug.state?.textDisplay==='selected'`,'presentation switch');await settled();
   assert.equal(await evaluate(cdp,`document.querySelectorAll('#reader-document .text-pair').length`),0);
-  assert.equal(await evaluate(cdp,`document.activeElement.dataset.readerAction`),'mode');
+  assert.deepEqual(await evaluate(cdp,`[document.querySelector('[data-reader-settings]').open,document.activeElement.hasAttribute('data-reader-text-display')]`),[true,true],'the sheet stays open on the control used');
   assert.equal(await evaluate(cdp,`new URLSearchParams(location.hash.slice(1)).get('location')`),locationBefore);
-  await click('[data-reader-action="mode"]'); await click('[data-reader-action="details"]');
+  await click('[data-reader-action="mode"]');await click('#mode-surface [data-reader-settings-open]');
   await click('[data-reader-text-display]');await waitFor(cdp,`propersReaderDebug.ready&&propersReaderDebug.state?.textDisplay==='latin-and-selected'`,'paired again');await settled();
   await key(cdp,'Escape');
-  assertions.push('shared guarded control changes canonical display state while preserving focus and semantic place without storage');
+  assertions.push('the Settings control changes canonical display state while keeping the sheet, focus and semantic place without storage');
 
   for(const [path,identity]of[[DAY,day],[PROPERS,proper]]){
     await visit(identity+'&mode=missal&ordinary-lang=en',path);const prior=await inventory();
@@ -213,14 +214,14 @@ try {
 
   await visit(day+'&mode=study&ordinary=1&ordinary-lang=en'+paired,DAY);
   assert.ok(await evaluate(cdp,`document.querySelectorAll('.study-event .text-pair,.text-pair').length>0`));
-  assert.ok(await evaluate(cdp,`document.querySelectorAll('.study-facts').length>0`));
-  assertions.push('Study with Ordinary retains both held language bodies and source apparatus');
+  assert.ok(await evaluate(cdp,`document.querySelectorAll('.study-event .study-sentence').length>0`));
+  assertions.push('Study with Ordinary retains both held language bodies and the notes on their sources');
 
   const compare='#missal=roman-1962&type=seasonal&mass=advent-1&bible=douay-rheims&orations=en&mode=compare&compare=oration-language&peer-orations=la';
   await visit(compare+paired);
   const comparison=await evaluate(cdp,`({state:propersReaderDebug.state, sides:[...document.querySelectorAll('[data-semantic-event-id="compare/proper/collect"] > .compare-pair > .compare-side')].map(n=>({status:n.dataset.compareStatus,pairs:n.querySelectorAll('.text-pair').length,latin:n.querySelectorAll('[data-text-language="la"] .composed').length,missing:n.querySelector('.unit-absence')?.textContent}))})`);
   assert.equal(comparison.state.comparison.dimension,'oration-language');assert.deepEqual(comparison.state.comparison.sides.map(s=>s.languages.orations),['en','la']);
-  assert.equal(comparison.sides[0].status,'text-unavailable');assert.equal(comparison.sides[0].pairs,1);assert.equal(comparison.sides[0].latin,1);assert.match(comparison.sides[0].missing,/English translation unavailable/);assert.equal(comparison.sides[1].pairs,0);
+  assert.equal(comparison.sides[0].status,'text-unavailable');assert.equal(comparison.sides[0].pairs,1);assert.equal(comparison.sides[0].latin,1);assert.match(comparison.sides[0].missing,/Not translated here yet|English text may not be published here/);assert.equal(comparison.sides[1].pairs,0);
   assertions.push('Compare retains its selected language axis and unavailable primary status while held Latin remains visible; selected Latin is not duplicated');
 
   await cdp.send('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
@@ -231,7 +232,7 @@ try {
   await cdp.send('Emulation.setEmulatedMedia',{media:'print'});
   const pdf=await cdp.send('Page.printToPDF',{printBackground:true,preferCSSPageSize:true});const pdfPath=resolve(SCRATCH,'pentecost-latin-accompaniment.pdf');await writeFile(pdfPath,Buffer.from(pdf.data,'base64'));
   const text=execFileSync('/usr/bin/pdftotext',[pdfPath,'-'],{encoding:'utf8'});await writeFile(resolve(SCRATCH,'pentecost-latin-accompaniment.txt'),text);
-  assert.match(text,/Pentecost/);assert.match(text,/Latin alongside translated prayers/);assert.match(text,/English translation unavailable/);assert.match(text,/historical antecedent/);assert.match(text,/Latin source/);assert.match(text,/Cummiskey/);assert.doesNotMatch(text,/Show Latin alongside|Share link/);
+  assert.match(text,/Pentecost/);assert.match(text,/Latin alongside translated prayers/);assert.match(text,/Not translated here yet|English text may not be published here/);assert.match(text,/historical antecedent/);assert.match(text,/Latin source/);assert.match(text,/Cummiskey/);assert.doesNotMatch(text,/Show Latin alongside|Share link/);
   await cdp.send('Emulation.setEmulatedMedia',{media:'screen'});
   const screenshot=await cdp.send('Page.captureScreenshot',{format:'png',captureBeyondViewport:false});await writeFile(resolve(SCRATCH,'paired-read-1440.png'),Buffer.from(screenshot.data,'base64'));
   assertions.push('print preserves both language bodies independent source qualifications and gaps while hiding the presentation control');

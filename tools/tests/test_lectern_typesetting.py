@@ -81,8 +81,7 @@ process.stdout.write(JSON.stringify({
  pater:dom.read(T.ordinaryText(pater,latin)),passage,
  locus:dom.read(T.ordinaryText({kind:'heading'},{lang:'en',text:'THE ORDINARY.'},'xv')),
  compactCredits:dom.read(T.translationCredits(translation)),
- expandedCredits:dom.read(T.translationCredits(translation,{expanded:true})),
- fullCaution:translation.caution,fullLabel:translation.sourceLabel,
+ fullCaution:translation.caution,publicNote:translation.publicNote,publicLabel:translation.publicLabel,
  unknownCredits:dom.read(T.translationCredits({source:'unclassified',caution:'A material qualification.'})),
  fragment:{contains:fragment.contains(body),rows:fragment.querySelectorAll('.ordinary-turn').length},
  reflection:{id:body.getAttribute('data-semantic-event-id'),language:body.dataset.textLanguage,
@@ -131,19 +130,17 @@ process.stdout.write(JSON.stringify({
         self.assertEqual(self.result["reflection"], {"id": "ordinary-element/example", "language": "en",
                                                     "hosts": 1, "hidden": []})
 
-    def test_reading_closes_research_and_study_preserves_every_source_word(self) -> None:
+    def test_a_credit_names_the_book_plainly_and_keeps_a_required_notice(self) -> None:
         compact = plain(self.result["compactCredits"])
-        expanded = plain(self.result["expandedCredits"])
-        self.assertIn("Historical lay translation; not approved for liturgical use.", compact)
+        self.assertIn("Translation: " + self.result["publicLabel"], compact)
+        self.assertIn(self.result["publicNote"], compact)
         self.assertNotIn(self.result["fullCaution"], compact)
-        self.assertIn(self.result["fullCaution"], expanded)
-        self.assertIn(self.result["fullLabel"], expanded)
         self.assertIn("Required acknowledgement, retained verbatim.", compact)
         self.assertIn("A material qualification.", plain(self.result["unknownCredits"]))
 
-    def test_terminal_study_expands_the_selected_propers_exact_source_notes(self) -> None:
+    def test_terminal_study_shows_the_selected_propers_source_notes(self) -> None:
         notes = bridge.call("liturgy", "studyPropers", "roman-1962", "pentecost", {"orations": "en"})
-        self.assertIn(self.result["fullCaution"], plain(notes))
+        self.assertIn(self.result["publicNote"], plain(notes))
 
     def test_real_ordinary_returns_the_browser_presenters_blocks(self) -> None:
         view = bridge.call("liturgy", "day", "roman-1962", "2026-10-22",
@@ -171,7 +168,7 @@ process.stdout.write(JSON.stringify({
         self.assertEqual(said, "¹\u00a0First verse. ²\u00a0Second verse. \n")
         ink = blocks(Ink(), self.result["compactCredits"])
         said = "".join(part[0] if isinstance(part, tuple) else part for part in ink.parts)
-        self.assertIn("Translation source, differences and qualifications  (d Study)", said)
+        self.assertIn("Translation: " + self.result["publicLabel"], said)
         with self.assertRaisesRegex(ValueError, "shared browser renderer"):
             ordinary_element(Ink(), {"element": {"kind": "dialogue"},
                                       "text": {"text": "Opaque text without browser blocks."}}, None)

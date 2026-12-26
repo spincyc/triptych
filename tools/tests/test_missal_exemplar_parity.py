@@ -30,6 +30,7 @@ APPOINTMENTS = {
     "communicantes": "pentecoste",
     "hanc_igitur": "pascha-pentecoste",
 }
+PEOPLES_COMMUNION = "ordinary-element/communio/communio-fidelium-"
 LANDMARKS = (
     ("Introit", "proper/roman-1962/pentecost/001"),
     ("Collect", "proper/roman-1962/pentecost/002"),
@@ -131,6 +132,13 @@ class MissalExemplarParityTests(unittest.TestCase):
             "date": cls.cli_json["date"], "anchors": cls.day["anchors"],
             "appointments": {key: value["option"] for key, value
                              in cls.mass["ordinary_appointments"].items()},
+            # The day's Office, as the Day page passes it: it decides the Gloria and Creed.
+            "office": {
+                "settled": branch["settled"], "winner": branch["winner"],
+                "formulary": "pentecost", "standing": "said", "weekday": cls.day["weekday"],
+                "commemorated": [],
+            },
+            "occasions": {},  # none asked for; the people's Communion still stands
         }
         cls.structural = structure_events(cls.ordinary, cls.mass, context)
 
@@ -139,8 +147,10 @@ class MissalExemplarParityTests(unittest.TestCase):
         day = payload["days"][0]
         return next(row for row in day["masses"] if row["key"] == "pentecost")
 
-    def assert_full_event_parity(self, cli_mass: dict, browser_name: str) -> list[str]:
-        cli_events = cli_mass["expanded_events"]
+    def assert_full_event_parity(self, cli_mass: dict, browser_name: str, *, undated: bool = False) -> list[str]:
+        # A page without a date leaves out the people's Communion.
+        cli_events = [event for event in cli_mass["expanded_events"]
+                      if not (undated and event["id"].startswith(PEOPLES_COMMUNION))]
         browser = self.browser[browser_name]
         ids = [event["id"] for event in cli_events]
         self.assertEqual(len(ids), len(set(ids)))
@@ -191,9 +201,12 @@ class MissalExemplarParityTests(unittest.TestCase):
         browser = self.browser["dayMissal"]
         self.assertEqual(self.structural["unresolved"], [])
         self.assertEqual(self.structural["appointments"], APPOINTMENTS)
-        self.assertEqual(len(expected), 179)
+        # Five lines of an 1861 lay book left the Order; the Missal's own rubrics
+        # and the seven parts of the people's Communion came in.
+        self.assertEqual(len(expected), 184)
         self.assertEqual(self.assert_full_event_parity(self.cli_mass, "dayMissal"), expected)
-        self.assertEqual(self.assert_full_event_parity(self.cli_mass, "propersMissal"), expected)
+        self.assertEqual(self.assert_full_event_parity(self.cli_mass, "propersMissal", undated=True),
+                         [one for one in expected if not one.startswith(PEOPLES_COMMUNION)])
         self.assertEqual(
             [event["name"] for event in self.structural["events"] if "name" in event],
             list(PROPER_NAMES),
@@ -214,9 +227,9 @@ class MissalExemplarParityTests(unittest.TestCase):
         ):
             self.assertNotIn(forbidden, expected)
         shown = {row["id"]: row["text"] for row in browser["variableNodes"]}
-        self.assertIn("VERE dignum et justum est", shown[
+        self.assertIn("Vere dignum et justum est", shown[
             "ordinary-element/praefatio/praefatio-de-spiritu-sancto-initium"])
-        self.assertIn("promissum Spiritum sanctum", shown[
+        self.assertIn("promissum Spiritum Sanctum", shown[
             "ordinary-element/praefatio/praefatio-de-spiritu-sancto"])
         self.assertIn("diem sacratissimum Pentecostes", shown[
             "ordinary-element/canon/communicantes-pentecoste"])
@@ -232,7 +245,7 @@ class MissalExemplarParityTests(unittest.TestCase):
         self.assertIn("ordinary-element/ritus-communionis/domine-fili-dei-vivi", post_ids)
         self.assertEqual(post["selected_form"], "day")
         self.assertEqual(post["ordinary_appointments"], {
-            "dismissal": "paschal-double-alleluia", "preface": "pentecost",
+            "communicantes": "pentecoste", "dismissal": "paschal-double-alleluia", "preface": "pentecost",
         })
         choices = [event for event in post["expanded_events"]
                    if event["kind"] == "proper-choice"]
@@ -255,21 +268,15 @@ class MissalExemplarParityTests(unittest.TestCase):
         )
         # Propers has no civil date.  Its two date-conditioned Ordinary rows
         # therefore remain unresolved instead of inheriting Day's predicate.
-        # Its undated OLM n. 63 reading-set choice (pentecost-day-readings,
-        # c726f83a1) also withholds the Second Reading (020) and Gospel (023),
-        # so the second-reading-appointed Ordinary row stays unresolved too.
+        # The Second Reading and Gospel stand there under their years.
         post_propers = self.browser["postPropersMissal"]
         self.assertEqual(post_propers["calendarResult"], None)
         self.assertEqual(
             {row["element"] for row in post_propers["ordinaryUnresolved"]},
-            {"ritus-initiales/gloria-in-excelsis", "liturgia-verbi/lectio-secunda",
-             "symbolum/symbolum-nicaenum"},
+            {"ritus-initiales/gloria-in-excelsis", "symbolum/symbolum-nicaenum"},
         )
         withheld = {
             "ordinary-element/ritus-initiales/gloria-in-excelsis",
-            "ordinary-element/liturgia-verbi/lectio-secunda",
-            "proper/postconciliar/pentecost/020",
-            "proper/postconciliar/pentecost/023",
             "ordinary-element/symbolum/symbolum-nicaenum",
         }
         self.assertEqual(
@@ -285,14 +292,16 @@ class MissalExemplarParityTests(unittest.TestCase):
 
         pre = self.expanded_mass(self.pre_cli_json)
         pre_ids = self.assert_full_event_parity(pre, "preDayMissal")
-        self.assertEqual(len(pre_ids), 181)
-        self.assertEqual(self.assert_full_event_parity(pre, "prePropersMissal"), pre_ids)
+        self.assertEqual(len(pre_ids), 188)
+        self.assertEqual(self.assert_full_event_parity(pre, "prePropersMissal", undated=True),
+                         [one for one in pre_ids if not one.startswith(PEOPLES_COMMUNION)])
         self.assertEqual(pre["ordinary_appointments"], APPOINTMENTS)
         # The accepted Bonn Pentecost three-prayer attestation (8d7e3b301;
         # missal-reader-completion-2026-10-26/reader-integration-review.json)
         # moves the recension from structural-only to partial.
         self.assertEqual(pre["recension_coverage"]["status"], "partial")
-        self.assertIn("inherited", self.browser["preDayMissal"]["coverageNotice"].lower())
+        self.assertIn("this mass is given as in the roman missal, 1962",
+                      self.browser["preDayMissal"]["coverageNotice"].lower())
 
     def test_cli_printed_landmarks_follow_browser_event_order(self) -> None:
         browser_ids = [event["id"] for event in self.browser["dayMissal"]["events"]]
@@ -333,8 +342,12 @@ class MissalExemplarParityTests(unittest.TestCase):
         self.assertNotIn("The Latin original is shown", rendered)
         self.assertNotIn("Lectio Actuum Apostolorum", rendered)
         self.assertIn("Lesson from the Acts of the Apostles.", rendered)
-        self.assertIn("Translation: Lasance and Walsh, The New Roman Missal (1945 revision)", rendered)
-        self.assertIn("not the Missal’s wording", rendered)
+        # The page names its books once, at the head, not under every text.
+        self.assertNotIn("Translation: ", rendered)
+        self.assertIn("The New Roman Missal (Lasance and Walsh, 1945)",
+                      self.browser["dayEnglish"]["books"])
+        # The Missal's own lesson stands alone; the cited passage is not repeated.
+        self.assertNotIn("not the Missal’s wording", rendered)
 
 
 if __name__ == "__main__":

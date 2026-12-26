@@ -1,8 +1,8 @@
 # Celebration context and complete appointed inventory
 
-Resolved 23 December 2026 for the `proper-study` v23 production of the Claude
-1962 leaf, run `4467138fb64e25c0`, seeded at commit
-`edbcb17b07c97f38db2e0bad2e06943d8c65ea20`, by Claude (model
+Confirmed 23 December 2026 for the `proper-study` v24 production of the Claude
+1962 leaf, run `0c8ae33eb6a1e55c`, seeded at commit
+`3e73679d11e48be8cf0720b93dc8f890823ca5c9`, by Claude (model
 `claude-opus-5-6`, a Claude Code harness subagent). The production-plan entry
 of 2026-12-16 in `guidance/liturgy/propers-production-plan.md` (the prose
 paragraph opening Claude's Christmas proper studies and the line "Authorized
@@ -10,19 +10,28 @@ paragraph opening Claude's Christmas proper studies and the line "Authorized
 `liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity`") opens
 this identity for this provider, for Thursday 24 December 2026, under the
 current three-document contract, as an independent Claude production.
-`ARGS.research_handoff` is `none`. `ARGS.date` is 2026-12-24 and
-`ARGS.audience` is "adult parish assembly".
+`ARGS.date` is 2026-12-24 and `ARGS.audience` is "adult parish assembly".
+`ARGS.research_handoff` is
+`workflows/handoffs/claude-christmas-propers-2026-12-23/t05.md`, the stage
+notes of the previous run; they were read as leads.
 
 The leaf has no study yet: `main.tex` is the reserved source owner. It holds
-the context, research and source-registration records of Claude's own
-unfinished `proper-study` v22 run of this identity (run `e37e95465b120408`,
-16 December 2026, model `claude-opus-5-5`), carried onto the present main line
-before this run was seeded. This record is that run's context record, checked
-again in this stage against the witnesses named below and corrected. Where it
-states a reading, the reading was made again on 23 December 2026 unless the
-earlier date is given. The other records of the leaf are this run's research
-stages' to verify; *Remaining verification* says where they are already known
-to be out of date.
+the context, research and source-registration records of Claude's own two
+earlier unfinished runs of this identity: `e37e95465b120408` (v22, 16 December
+2026, model `claude-opus-5-5`) and `4467138fb64e25c0` (v23, 23 December 2026,
+model `claude-opus-5-6`). This record was written in the first and corrected in
+the second, whose readings are the ones reported below unless another date is
+given.
+
+The present run read again, on page images, the whole formulary in the 1962
+facsimile (PDF 96-97) and in the 1862 Pustet (printed pp. 14-15), the
+*Calendarium* for December (PDF 55), RG 91 (PDF 15), and RGMR 396-459
+(PDF 27-30). It checked the other rubrics cited here on the
+facsimile's text layer, ran the calendar tools again and read both live Ordos
+again. It added the exclusion of Masses for the dead, corrected the
+references for the front-matter page numbers, RGMR 424 and RGMR 434 a, and
+revised the Ordo and 1862 image notes and the account of what remains; it found no
+error in the inventory. It did not open the 1922 Mame or Lasance 1945 again.
 
 No other provider's leaf of this identity, no Spanish edition of it, and no
 production or review record of it was opened, and no other Claude Christmas
@@ -52,7 +61,7 @@ that no reference-only target is currently authorized, and no line of the form
 therefore **not** reference-only: the ordinary schema-2 appointed-text mode
 applies, with `propers/retrieved.txt` and `propers/verified.md` as a focused
 pull and a facsimile-collated transcription under the 1962 profile. No
-`- Withdrawn` line names this target. Every element was read in this stage in
+`- Withdrawn` line names this target. Every element was read on 23 December 2026 in
 a public-domain Latin antecedent and in a historical English witness, so the
 routes below support `appointed_text_completeness = "complete"`; research
 confirms that before the manifest declares it.
@@ -89,11 +98,13 @@ confirms that before the manifest declares it.
   column at 260 dpi (the formulary) and PDF 98 (the page after it); PDF 55 (the
   *Calendarium*, 13-31 December); PDF 11, 13, 15 and 18 (*Rubricae generales*:
   ferias and vigils, the seasons, the table of liturgical days, colours);
-  PDF 22-24 and 29-33 (*Rubricae generales Missalis romani*: votive Masses,
-  orations, lessons, Creed, Preface, conclusion); PDF 361-362 and 378 (the
+  PDF 22-24 and 27-33 (*Rubricae generales Missalis romani*: votive Masses,
+  Masses for the dead, orations, lessons, Creed, Preface, conclusion); PDF 361-362 and 378 (the
   Common Preface). In the Proper of Time and the *Praefationes* the PDF page
-  runs 81 ahead of the printed page (PDF 96 is printed p. 15); printed front matter runs two ahead (PDF 11
-  is printed p. XIII).
+  runs 81 ahead of the printed page (PDF 96 is printed p. 15). In the
+  *Rubricae generales* the printed number runs two ahead of the PDF page (PDF 11
+  is printed p. XIII); in the *Calendarium* it runs two behind (PDF 55 is
+  printed p. LIII).
 - Printed heading and rank: *Die 24 decembris* / *In vigilia Nativitatis
   Domini* / *I classis* / *Statio ad S. Mariam maiorem*, centred on printed
   p. 15 (PDF 96) below the Fourth Sunday's rubric. The running head of both
@@ -220,11 +231,15 @@ displaces the Vigil: those of the I class are excluded on the days of rows 1-8
 of RG 91 (RGMR 328, printed p. XXIV, PDF 22, read), those of the II class on
 every I-class day (RGMR 341, printed p. XXV, PDF 23, read), and the
 consecration of a church, with its Mass, is forbidden on this vigil by name
-(RGMR 331, PDF 22, read).
+(RGMR 331, PDF 22, read). No Mass for the dead displaces it either: the funeral
+Mass is forbidden on the days of rows 1-6 of RG 91 (RGMR 406 a) and those of
+the II class on every I-class day (RGMR 411 b, both printed p. XXIX, PDF 27,
+read); those of the III and IV classes are likewise excluded (RGMR 416 and 423,
+printed p. XXX, PDF 28, read). The ICRSP Ordo says the same of the day.
 
-One kind of addition remains possible, and the version 22 record missed it.
-RGMR 434 a admits on a I-class day one oration said *sub unica conclusione*
-with the Collect, and RGMR 444-445 (PDF 30, read) list the cases: a ritual
+One kind of addition remains possible. RGMR 434 a (printed p. XXXI, PDF 29,
+read) admits on a I-class day one oration said *sub unica conclusione* with the
+Collect, and RGMR 444-445 (PDF 30, read) list the cases: a ritual
 oration, as at an ordination (447); the oration of an impeded votive Mass of
 the I or II class (318, 330 c, 343 c); and those granted by name, among them
 the oration for the diocesan bishop on the anniversary he has chosen (449) and
@@ -242,14 +257,14 @@ the organ in Advent until None of this Vigil) are not part of the inventory.
 
 **Dated official witnesses.** Two institutes that celebrate with the 1962 books
 publish dated Ordos. The library registers a state of each, dated 16 December
-2026, with a passage for 24 December, and both live pages were read again on
-2026-12-23. The live responses are not registered; they are held only in this
-run's scratch area and serve to show that neither entry had changed.
+2026, with a passage for 24 December. Both live pages were read again on
+2026-12-23, in the previous run and in this one, and neither entry had changed.
+The live responses are not registered. Their bytes differ from one retrieval to
+the next, so no checksum is recorded for them.
 
 - FSSP France, *Ordo du mois*, <https://www.fssp.fr/ordo-du-mois/>. Registered:
   `passage.fssp-france.ordo-du-mois.2026-12-16-web.2026-12-24` (artifact
-  `…html-a0ddc545`, restricted, inspected). Live on 2026-12-23 (188,019 bytes,
-  SHA-256 `60a1c3f9811fcc8e7ebb63aac71921d5ee585e9fb08739a20b5f083bf3ca4f7b`),
+  `…html-a0ddc545`, restricted, inspected). Live on 2026-12-23,
   under December 2026: *Jeudi 24 décembre* — *Vigile de la Nativité (1ère
   classe, Violet)*, between *Mercredi 23 décembre, Férie Majeure de l'Avent
   (2ème classe, Violet)* and *Vendredi 25 décembre, Nativité de Notre-Seigneur
@@ -257,17 +272,13 @@ run's scratch area and serve to show that neither entry had changed.
   commemoration; its silence proves nothing either way.
 - ICRSP France, *Ordo*, <https://icrspfrance.fr/ordo.php?d=2026-12-24>.
   Registered: `passage.icrsp-france.ordo.2026-12-16-web.2026-12-24` (artifact
-  `…html-25b25349`, restricted, inspected). Live on 2026-12-23 (119,786 bytes,
-  SHA-256 `fa5c9270626ac85cc85a1a855dc282b221bc26dabb555dcd968c91ebfa96a337`),
+  `…html-25b25349`, restricted, inspected). Live on 2026-12-23,
   under *jeudi 24 décembre 2026*: *Vigile de Noël*, *Ire classe*, *Temps de
   l'Avent*, *ornements violet*; Gloria, Credo and *Or. pro Papa* each marked
   as not said; *Préface : commune*; Mass *Messe propre (Hodie scietis). Préf.
-  commune.* Its Office notes give the Matins Invitatory *Hodie scietis* and
+  commune.*, with the note *Messes des Défunts & Funérailles interdites*. Its
+  Office notes give the Matins Invitatory *Hodie scietis* and
   First Vespers of the Nativity. No saint is named for the day.
-
-The version 22 record cited two unregistered responses of 16 December by their
-own checksums. Those are withdrawn: this record rests on the two registered
-passages and on the live reading above.
 
 Computation, the printed rubrics and calendar, and both witnesses agree on the
 formulary, its class and its colour; the ICRSP entry also agrees on the omitted
@@ -388,7 +399,7 @@ here; research confirms the *Ordo Missae* passages before relying on them.
 
 | Place | Text and appointment | Status and source |
 |---|---|---|
-| Foot of the altar | Ps 42 *Iudica me* through *Oramus te* | Said: RGMR 425 omits it only from Passion Sunday to Maundy Thursday and in Requiem Masses. |
+| Foot of the altar | Ps 42 *Iudica me* through *Oramus te* | Said: none of the exceptions of RGMR 424-425 (PDF 28-29) applies. |
 | Introit doxology; Kyrie | *Gloria Patri*; ninefold Kyrie | RGMR 427-428, 430; cued at no. 98. |
 | After the Kyrie | *Gloria in excelsis* | **Not said.** RGMR 432 b: omitted in every Mass in violet. The 1862 Pustet prints *Non dicitur Gloria in excelsis* at this place; the 1962 page prints no Gloria rubric. |
 | After the Gradual | Alleluia no. 102 | **Not said** on a weekday (printed rubric, above). |
@@ -427,10 +438,11 @@ here; research confirms the *Ordo Missae* passages before relying on them.
   is part of the inventory either way.
 - **Latin, the Introit, Epistle, Gradual, Gospel, Offertory and Communion.**
   The ledger carries no row for these six. Public-domain antecedents:
-  - The 1862 Pustet, on the registered and tracked page images
+  - The 1862 Pustet, on the registered page images
     `…pustet-ratisbon-1862.ia-bookreader-leaf-99-fd116c21` (printed p. 14) and
-    `…ia-bookreader-leaf-100-bb8919e9` (printed p. 15), whose files matched
-    their registered SHA-256 values and were read whole here. Page 14: heading
+    `…ia-bookreader-leaf-100-bb8919e9` (printed p. 15), read whole here. The
+    repository does not carry the image bytes (Git ignores them); copies fetched
+    from the recorded URLs on 2026-12-23 matched the registered SHA-256 values. Page 14: heading
     *In Vigilia Nativitatis Domini*, station, Introit (*Exod. 16.*, *Ps. 23.*),
     Collect and Epistle (*c. 1.*). Page 15: Gradual, Alleluia, Gospel,
     Offertory, Secret, Communion and Postcommunion. All ten elements agree in
@@ -504,9 +516,10 @@ here; research confirms the *Ordo Missae* passages before relying on them.
   study quotes or only cites it is for research.
 
 No source was registered or retained in this stage. The existing library was
-read first; what was fetched were three registered remote scans (1962, 1922,
-Lasance), each matched against its registered hash, and the two live Ordo
-responses, all held only in this run's scratch area. No liturgical owner is
+read first; what was fetched, in the previous run and this one, were registered
+remote scans (1962, 1922, Lasance, and the two 1862 leaves), each matched
+against its registered hash, and the live Ordo responses, all held only in
+scratch areas. No liturgical owner is
 imported: the formulary is printed whole in this leaf's own edition and family,
 so there is no shared-formulary Makefile dependency to declare.
 
@@ -560,28 +573,22 @@ Observations about shared records and tools, reported rather than repaired:
 
 The leaf already holds `propers/retrieved.txt`, `propers/verified.md`, the
 chronology record, `research/scope.md`, `research/interpretations.md` and the
-binding and disposition records of the version 22 run. That run's research
-review returned two blocking findings, and their repairs were never reviewed.
-Research verifies these records against their witnesses, keeps what stands and
-corrects what does not. Known on this checkout to be out of date:
+binding and disposition records. The tasks listed below were set for the
+research stage of this run; `research/scope.md` records what was read and what
+is left open.
 
-- **Chronology.** `proper-chronology record --check` refuses the stored
-  `research/chronology.toml`: the corpus has moved. Regenerate it with its
-  annotations and table. `research/scope.md` section 9 and its item 11.6
-  describe a superseded corpus: there is no longer an episode of the angel's
-  appearance to Joseph bound to Mt 1:18-24 (see the observation above), and the
-  shared description of Ps 79:3 now says in terms that this Vigil's Gradual
-  ends with the names of the three tribes. The attribution of Psalm 23 to
-  David, from its title, does stand in the shared corpus.
-- **Bindings.** `source-library validate` refuses the fingerprints of bindings
-  73 and 74, the two Ordo passages, because the shared library's version of
-  each now holds. `research/scope.md` section 13, item 5, gives checksums and a
-  comparison with this record that no longer apply.
+Three defects this record once listed are closed, as checked in this stage:
+
+- **Chronology.** `proper-chronology record --check` reports the stored
+  `research/chronology.toml` current with the corpus, and `research/scope.md`
+  section 9 describes the regenerated record.
+- **Bindings.** `source-library validate --bindings` accepts all 172 bindings,
+  the two Ordo passages (73 and 74) among them.
 - **Orations beside the Collect.** `propers/verified.md` and
-  `research/scope.md` section 1 say "one Collect; no commemoration". That is
-  right for the Mass of the day; *Local additions* above states its limit.
+  `research/scope.md` section 1 now state the limit given under *Local
+  additions*.
 
-Still to be done or confirmed:
+The tasks, for that verification:
 
 - Confirm the transcription in `propers/verified.md` against PDF 96-97 at
   collation resolution. This stage's reading of the ten elements, with their
@@ -602,11 +609,11 @@ Still to be done or confirmed:
   - Isa 40:1-11 for the Communion, with Lk 3:4-6 (which quotes it) and Isa
     52:10;
   - the Alleluia's resemblances (Jn 4:42; Zech 3:9; and 4 Esdras 16, whose
-    Latin has still to be read) as echoes only, if the study treats a verse not
-    said on this date.
+    Latin the previous run sought and did not find) as echoes only, if the
+    study treats a verse not said on this date.
 - Verify and complete the passage-by-passage reception sweep recorded in
   `research/scope.md` section 4. The library's own index
-  (`src/sources/commentary/fragment-loci/`), queried in this stage at the
+  (`src/sources/commentary/fragment-loci/`), queried in the previous run at the
   appointed verses, keys the following; rows support no claim until read. A
   dagger marks a work the version 22 context record did not list for that
   passage.
@@ -621,7 +628,7 @@ Still to be done or confirmed:
     Heptateuchum* II.82; Gregory of Nyssa, *De vita Moysis*; Hilary, *Tractatus
     mysteriorum* I.38-39; †Rabanus Maurus, *Commentaria in Exodum*; Cornelius
     a Lapide.
-  - Ps 23:1 and 23:7: †Augustine's *Enarratio* (vv. 1-2 and 7-8, now keyed);
+  - Ps 23:1 and 23:7: †Augustine's *Enarratio* (vv. 1-2 and 7-9, now keyed);
     Ambrose, *De mysteriis* 36; Athanasius, *Epistula ad Marcellinum*, and †the
     *Expositiones in Psalmos* under his name; †Robert Bellarmine;
     †Ambrosiaster, *Quaestiones*; †Didymus; Eusebius; †Origen, *Selecta*;

@@ -1,0 +1,83 @@
+% Colección de biografías de Gemini (es-US): primitivas tipográficas compartidas.
+% Solo presentación; los juicios históricos y probatorios residen en cada hoja.
+% Las etiquetas reflejan scripts/web-shim.tex (SHIM_LANGUAGE_OVERRIDES["es-US"])
+% para mantener alineados el PDF impreso y la edición web.
+
+\usepackage{xurl}
+
+\setcounter{tocdepth}{1}
+\setlength{\emergencystretch}{2.2em}
+
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=10000
+
+% Formato semántico para obras antiguas, patrísticas e históricas.
+\newcommand{\work}[1]{\textit{#1}}
+
+% Tabla cronológica para el aparato final: fecha, acontecimiento, base y condición.
+\newenvironment{lifetimeline}
+{\footnotesize
+ \begin{longtable}{>{\bfseries\raggedright\arraybackslash}p{0.14\linewidth}
+                   >{\raggedright\arraybackslash}p{0.36\linewidth}
+                   >{\raggedright\arraybackslash}p{0.26\linewidth}
+                   >{\raggedright\arraybackslash}p{0.16\linewidth}}
+\toprule
+\textbf{Fecha} & \textbf{Acontecimiento} & \textbf{Base} & \textbf{Condición}\\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot}
+{\end{longtable}}
+\newcommand{\lifeevent}[4]{#1 & #2 & #3 & #4\\}
+
+% Clave de clases de evidencia para el aparato final.
+\newenvironment{evidencekey}
+{\small
+ \begin{longtable}{>{\bfseries\raggedright\arraybackslash}p{0.08\linewidth}
+                   >{\raggedright\arraybackslash}p{0.85\linewidth}}
+\toprule
+\textbf{Clase} & \textbf{Significado}\\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot}
+{\end{longtable}}
+\newcommand{\evidenceclass}[2]{#1 & #2\\}
+
+% Macro de cautela probatoria conservada por compatibilidad con el shim web.
+\newcommand{\witnesslimit}[1]{%
+  \begin{studyframe}\small #1\end{studyframe}}
+
+% Inventario de obras: obra, fecha, ocasión, período y lugar de cita.
+\newenvironment{worksinventory}
+{\footnotesize
+ \begin{longtable}{>{\raggedright\arraybackslash}p{0.21\linewidth}
+                   >{\raggedright\arraybackslash}p{0.11\linewidth}
+                   >{\raggedright\arraybackslash}p{0.30\linewidth}
+                   >{\raggedright\arraybackslash}p{0.12\linewidth}
+                   >{\raggedright\arraybackslash}p{0.13\linewidth}}
+\toprule
+\textbf{Obra} & \textbf{Fecha} & \textbf{Ocasión} & \textbf{Período} & \textbf{Citada en}\\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot}
+{\end{longtable}}
+\newcommand{\workentry}[5]{#1 & #2 & #3 & #4 & #5\\}
+
+% Tabla de auditoría de tradiciones recibidas.
+\newenvironment{traditionaudit}
+{\footnotesize
+ \begin{longtable}{>{\raggedright\arraybackslash}p{0.22\linewidth}
+                   >{\raggedright\arraybackslash}p{0.22\linewidth}
+                   >{\raggedright\arraybackslash}p{0.24\linewidth}
+                   >{\raggedright\arraybackslash}p{0.20\linewidth}}
+\toprule
+\textbf{Tradición} & \textbf{Testimonio más antiguo} & \textbf{Límite histórico} & \textbf{Condición histórica}\\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot}
+{\end{longtable}}
+\newcommand{\traditionrow}[4]{#1 & #2 & #3 & #4\\}

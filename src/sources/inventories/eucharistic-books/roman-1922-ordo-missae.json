@@ -1,0 +1,2032 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "roman-1922-ordo-missae",
+  "title": "Tours 1922 (after the Vatican edition of 1920): the Order of Mass outside the Canon",
+  "scope": "The Order of Mass outside the strict Canon in the Missal printed at Tours, Alfred Mame, 1922, fourth edition after the Vatican typical edition: printed pp. 271-280, 339 and 345-356, from the title Ordo Missae at the head of p. 271 to the closing rubric on the thanksgiving, p. 356 col. 2. It has 82 units, with prayers and red rubrics on separate lines. The strict Canon of this printing (pp. 340-345) stands between unit ordo.praefatio.sanctus and unit ordo.communio.praeceptis-salutaribus. It is not registered as a checked book. This is a licensed printing made at Tours, not the Vatican typical edition of 1920 and not a copy of it that was seen. The book says that it agrees with the Vatican edition. Neither the whole Missal nor chant pitches are claimed.",
+  "transcribed_by": "AI source transcriber (roman-ordo-texts lane, 2026-12-23): two separate readings of the page images",
+  "stage_ids": [
+    "roman-stages-1922-tours-mame"
+  ],
+  "catalogue_witness_ids": [
+    "western:roman-1922-tours-mame-editio-quarta"
+  ],
+  "components": [
+    "ordinary",
+    "rubrics"
+  ],
+  "languages": [
+    "la"
+  ],
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "The strict Canon, from Te igitur to Per omnia saecula saeculorum, Amen, with its title and rubrics (pp. 340-345, not registered as a checked book)",
+    "The prefaces themselves, the rubrics that assign them, and the repetitions of the preface dialogue; the dialogue is read once, under the solemn tone of the Christmas preface",
+    "The second printing of Per omnia saecula, Oremus and Pater noster under the simple tone; its opening rubric is kept as a unit",
+    "All propers, calendar, lectionary, general rubrics, Ritus servandus, preparation and thanksgiving prayers printed outside these pages",
+    "Running heads, page numbers, signatures, catchwords, ornaments, plates and chant pitches"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "1922 Tours imprint (MCMXXII); approved by the Archbishop of Tours, 17 May 1922",
+    "start_year": 1922,
+    "end_year": 1922,
+    "evidence": [
+      {
+        "source_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.title-imprint-and-conformity",
+        "locus": "Whole scan PDF p. 13 (title, Editio quarta juxta typicam Vaticanam, Turonibus, MCMXXII) and p. 15 (Licentia Ordinarii, 17 May 1922)"
+      }
+    ]
+  },
+  "extent_path": "src/sources/inventories/eucharistic-books/support/roman-1922-ordo-missae-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/roman-1922-ordo-missae-review.json",
+  "witnesses": [
+    {
+      "id": "tours-1922-ordo-pages",
+      "edition_id": "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam",
+      "artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "scope_pages": [
+        [
+          1,
+          23
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-facsimile",
+          "locus": "Page file pp. 1-23 = printed pp. 271-280, 339 and 345-356; from the title Ordo Missae at the head of p. 271 to the closing rubric on the thanksgiving, p. 356 col. 2"
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "ordo.titulus",
+      "slot": "titulus-ordo-missae",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "titulus-ordo-missae"
+      ],
+      "source_order": 1,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "heading",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-praeparatio-titulus-ordo-missae",
+      "text_sha256": "401c70784ea42e04f094d8ad506436f5609709d59a13ec065921cc4ae72f8e99",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-ingressus",
+      "slot": "rubrica-ingressus",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-ingressus"
+      ],
+      "source_order": 2,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-praeparatio-rubrica-ingressus",
+      "text_sha256": "676372b70ba7c992968cf7b404add8f1e0d156e4d544ebcf43fd80f025d9fc28",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.praeparatio.in-nomine-patris",
+      "slot": "in-nomine-patris",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "in-nomine-patris"
+      ],
+      "source_order": 3,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-praeparatio-in-nomine-patris",
+      "text_sha256": "4f207947566024438b5ee554117a1abfb75c9190f253e79ab391b96b1814109e",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.praeparatio.antiphona-introibo",
+      "slot": "antiphona-introibo",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "antiphona-introibo"
+      ],
+      "source_order": 4,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-praeparatio-antiphona-introibo",
+      "text_sha256": "89f2d0b2ecdb467cfe9d2389c5aed239081460d482f48107e447f4d6e34b6fe6",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.praeparatio.psalmus-iudica-me",
+      "slot": "psalmus-iudica-me",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "psalmus-iudica-me"
+      ],
+      "source_order": 5,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-praeparatio-psalmus-iudica-me",
+      "text_sha256": "b09c7e342fa53dcc1f27b75a0b502accfcf976a1985d5bc8261a7ec3905354db",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.praeparatio.antiphona-introibo-repetita",
+      "slot": "antiphona-introibo-repetita",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "antiphona-introibo-repetita"
+      ],
+      "source_order": 6,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-praeparatio-antiphona-introibo-repetita",
+      "text_sha256": "77a9d569a30e9a8d455a399fa784a63ae89c0a81319f6fac2099b7271a629bf2",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.praeparatio.adiutorium-nostrum",
+      "slot": "adiutorium-nostrum",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "adiutorium-nostrum"
+      ],
+      "source_order": 7,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-praeparatio-adiutorium-nostrum",
+      "text_sha256": "2e64ebbcb56c0ba2a9f997df0f99260e8ed59175b07736165f38d9d5bbd26285",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-psalmus-omittitur",
+      "slot": "rubrica-psalmus-iudica-me-omittitur",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-psalmus-iudica-me-omittitur"
+      ],
+      "source_order": 8,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-praeparatio-rubrica-psalmus-iudica-me-omittitur",
+      "text_sha256": "55f54422b6ce9da6e8052266cf51467a5dd544898790ce1facc479627edb221f",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.praeparatio.confiteor",
+      "slot": "confiteor",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "confiteor"
+      ],
+      "source_order": 9,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-praeparatio-confiteor",
+      "text_sha256": "4a28144b508feba1a421a553a125ab49f9881f60518dc6d449e280e67d199089",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.praeparatio.misereatur-tui",
+      "slot": "misereatur-tui",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "misereatur-tui"
+      ],
+      "source_order": 10,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-praeparatio-misereatur-tui",
+      "text_sha256": "3aeae9e536896c27390be357d0abc8d724074e5b2a7a822cec8af6b150400dfb",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-confiteor-ministrorum",
+      "slot": "rubrica-confiteor-ministrorum",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-confiteor-ministrorum"
+      ],
+      "source_order": 11,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-praeparatio-rubrica-confiteor-ministrorum",
+      "text_sha256": "06788262daf1e3f7549f694de5b0882d9f5ebdf489516b2446522c1f993c0f6f",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.praeparatio.misereatur-vestri",
+      "slot": "misereatur-vestri",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "misereatur-vestri"
+      ],
+      "source_order": 12,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-praeparatio-misereatur-vestri",
+      "text_sha256": "e8c43d9478acba3631ee192ec35d808705366d91dde11985bef5cd35e4d0fd49",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.praeparatio.indulgentiam",
+      "slot": "indulgentiam",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "indulgentiam"
+      ],
+      "source_order": 13,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-praeparatio-indulgentiam",
+      "text_sha256": "3e2f54f72c99a987b5665f42c7606e06ce90950c867a5ee6558201cc3b16cb05",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.praeparatio.versiculi-deus-tu-conversus",
+      "slot": "versiculi-deus-tu-conversus",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "versiculi-deus-tu-conversus"
+      ],
+      "source_order": 14,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-praeparatio-versiculi-deus-tu-conversus",
+      "text_sha256": "bea94bb0dabf219cc930df1475309758976d9f864f47a21d7cdac4d256ce006a",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.praeparatio.aufer-a-nobis",
+      "slot": "oratio-aufer-a-nobis",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "oratio-aufer-a-nobis"
+      ],
+      "source_order": 15,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          2,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-praeparatio-oratio-aufer-a-nobis",
+      "text_sha256": "376c695577aefaaf3c219c232da250c0d933b2a674795aa02245e08c2d44dd9d",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.praeparatio.oramus-te",
+      "slot": "oratio-oramus-te",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "oratio-oramus-te"
+      ],
+      "source_order": 16,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-praeparatio-oratio-oramus-te",
+      "text_sha256": "84d638eb20482e1879de1d2405745848ac79045896f7a24577c51e29be5b01c2",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.praeparatio.incensum-ab-illo-benedicaris",
+      "slot": "oratio-ab-illo-benedicaris",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "oratio-ab-illo-benedicaris"
+      ],
+      "source_order": 17,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-praeparatio-oratio-ab-illo-benedicaris",
+      "text_sha256": "3c5640f26fcb1c79ee4a145453f5d023bd8afea45b560f5cb17571ba6c1d2386",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.praeparatio.incensatio-dirigatur",
+      "slot": "incensatio-ad-introitum",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "incensatio-ad-introitum"
+      ],
+      "source_order": 18,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-praeparatio-incensatio-ad-introitum",
+      "text_sha256": "5248b7bcd1396e00e3b1869544d74b6db836feb834ce6335fa545ad09a168c88",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-introitus",
+      "slot": "rubrica-introitus",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-introitus"
+      ],
+      "source_order": 19,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-praeparatio-rubrica-introitus",
+      "text_sha256": "1a40e3c28223d520bd95a3f6fab08f136b765a9738e4d40bbc051e33bf95acc9",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.praeparatio.kyrie",
+      "slot": "kyrie",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "kyrie"
+      ],
+      "source_order": 20,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-praeparatio-kyrie",
+      "text_sha256": "6678d5b93c6f5f41dae2ba5992e95dddbb3a5b4104976d5e1fed164c95840107",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-gloria",
+      "slot": "rubrica-gloria",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-gloria"
+      ],
+      "source_order": 21,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-praeparatio-rubrica-gloria",
+      "text_sha256": "8fa205b53c64a756d1a1ac0a204f56bce6dac9d5dc5ea04396ef70980169eaca",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.praeparatio.gloria-intonationes",
+      "slot": "gloria-intonationes",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "gloria-intonationes"
+      ],
+      "source_order": 22,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          3,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-praeparatio-gloria-intonationes",
+      "text_sha256": "0c9676acfc18704c7179d10dbcd5472d265a13ab68802c12ba9a16887f483703",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.praeparatio.gloria",
+      "slot": "gloria",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "gloria"
+      ],
+      "source_order": 23,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-praeparatio-gloria",
+      "text_sha256": "c04afdbf537ae3650cee63058725129452f02fa3627675610bf6e4f059bb1450",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.praeparatio.dominus-vobiscum-ad-collectam",
+      "slot": "dominus-vobiscum-ad-collectam",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "dominus-vobiscum-ad-collectam"
+      ],
+      "source_order": 24,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-praeparatio-dominus-vobiscum-ad-collectam",
+      "text_sha256": "9c75cbb16c2ee4596e8e5d36b3c7568063ef8f1fd4858f58d4c9eca9f90b13bb",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-lectiones",
+      "slot": "rubrica-lectiones",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-lectiones"
+      ],
+      "source_order": 25,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-praeparatio-rubrica-lectiones",
+      "text_sha256": "e490445a1e90c121fe44e0f01ec74ccaa8fa767103679440b04ff0fc4d430b6c",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.evangelium.munda-cor-meum",
+      "slot": "munda-cor-meum",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "munda-cor-meum"
+      ],
+      "source_order": 26,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-evangelium-munda-cor-meum",
+      "text_sha256": "b812ce98940a2576fead61ccea46f7dd9f3c917258624e62a60d04ee34fe8199",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.evangelium.iube-domne",
+      "slot": "iube-domne-benedicere",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "iube-domne-benedicere"
+      ],
+      "source_order": 27,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          4,
+          5
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-evangelium-iube-domne-benedicere",
+      "text_sha256": "da17649b507eae172327a46839b6fee77504dbe89688854e505f659a80fdd4eb",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-evangelium-sollemne",
+      "slot": "rubrica-evangelium-sollemne",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "rubrica-evangelium-sollemne"
+      ],
+      "source_order": 28,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-evangelium-rubrica-evangelium-sollemne",
+      "text_sha256": "dc1aeb9abb67710e06231b35ca94da00c3d24b096f68454ccd0edb05a2e4d3bc",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.evangelium.per-evangelica-dicta",
+      "slot": "per-evangelica-dicta",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "per-evangelica-dicta"
+      ],
+      "source_order": 29,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-evangelium-per-evangelica-dicta",
+      "text_sha256": "0709708fbdf36a47898aef1556b6e33515559f172e721392bfeffcb46f0e43cf",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-evangelium-sine-ministris",
+      "slot": "rubrica-evangelium-sine-ministris",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "rubrica-evangelium-sine-ministris"
+      ],
+      "source_order": 30,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-evangelium-rubrica-evangelium-sine-ministris",
+      "text_sha256": "8b0c13007c32b6eff89eacb7949ed4c3ccaee382b3690bb9966c682a1d5a5bab",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-evangelium-defunctorum",
+      "slot": "rubrica-evangelium-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "rubrica-evangelium-defunctorum"
+      ],
+      "source_order": 31,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-evangelium-rubrica-evangelium-defunctorum",
+      "text_sha256": "53b6bfe461da531d99974d28ca05ac74301dbb0386f354c6700330a7a4453114",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-credo",
+      "slot": "rubrica-credo",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "rubrica-credo"
+      ],
+      "source_order": 32,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-evangelium-rubrica-credo",
+      "text_sha256": "6fce8a5c30c7bf4e515ffac2697caddc86cafd30e6e09e9d5e990c293539bbbd",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.evangelium.credo",
+      "slot": "credo",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "credo"
+      ],
+      "source_order": 33,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          5,
+          6
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-evangelium-credo",
+      "text_sha256": "9a6acc7c5d81ca1a99c413f8db364a38d1756e8df67b9b549102f344c0283fc9",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.offertorium.dominus-vobiscum-ad-offertorium",
+      "slot": "dominus-vobiscum-ad-offertorium",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "dominus-vobiscum-ad-offertorium"
+      ],
+      "source_order": 34,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-offertorium-dominus-vobiscum-ad-offertorium",
+      "text_sha256": "8f7379cd278b2221bb1fe81caeba4c6ccb4d1ea615a4d89a4045b7e5b3211745",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipe-sancte-pater",
+      "slot": "oratio-suscipe-sancte-pater",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-suscipe-sancte-pater"
+      ],
+      "source_order": 35,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-offertorium-oratio-suscipe-sancte-pater",
+      "text_sha256": "63277203ae658377e08689b788f0d6b0eb9720919151c0d362f1e9877467de2d",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.offertorium.deus-qui-humanae-substantiae",
+      "slot": "oratio-deus-qui-humanae-substantiae",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-deus-qui-humanae-substantiae"
+      ],
+      "source_order": 36,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-offertorium-oratio-deus-qui-humanae-substantiae",
+      "text_sha256": "986465f0ed3762a8bc775194230304acb11b97a5d75567bd6b9d3bf1606bc2f2",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-aqua-defunctorum",
+      "slot": "rubrica-aqua-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "rubrica-aqua-defunctorum"
+      ],
+      "source_order": 37,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-offertorium-rubrica-aqua-defunctorum",
+      "text_sha256": "8cc00b0acbf0a577aa856e1f3e2769947c0b6ad31edb57cd3bf2fed79fa77790",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.offertorium.offerimus-tibi-calicem",
+      "slot": "oratio-offerimus-tibi-calicem",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-offerimus-tibi-calicem"
+      ],
+      "source_order": 38,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-offertorium-oratio-offerimus-tibi-calicem",
+      "text_sha256": "71119580a42a7be1709953c5edcc0cdc63e401498a09821902869e8e7df5aed2",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.offertorium.in-spiritu-humilitatis",
+      "slot": "oratio-in-spiritu-humilitatis",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-in-spiritu-humilitatis"
+      ],
+      "source_order": 39,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-offertorium-oratio-in-spiritu-humilitatis",
+      "text_sha256": "a3e1b29ce29c51635445a54e52866f3f019113aed8daac693ae3bf25255487ce",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.offertorium.veni-sanctificator",
+      "slot": "oratio-veni-sanctificator",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-veni-sanctificator"
+      ],
+      "source_order": 40,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-offertorium-oratio-veni-sanctificator",
+      "text_sha256": "ab796edccc99a7cf899d2cbb12693eaed3e1f1ef93a077df9153083372f9cf3b",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.offertorium.per-intercessionem",
+      "slot": "oratio-per-intercessionem",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-per-intercessionem"
+      ],
+      "source_order": 41,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-offertorium-oratio-per-intercessionem",
+      "text_sha256": "0468e553b369d2d7a6e02c67445e8de8ff319a4ce65534bbdff15d3bd18ad47d",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.offertorium.incensum-istud",
+      "slot": "oratio-incensum-istud",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-incensum-istud"
+      ],
+      "source_order": 42,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-offertorium-oratio-incensum-istud",
+      "text_sha256": "d19a80c482930cf23aaf8bcbb3ec7f76f0bda39b6f87afac2aca6d533b10c1e2",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.offertorium.dirigatur-domine",
+      "slot": "psalmus-dirigatur",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "psalmus-dirigatur"
+      ],
+      "source_order": 43,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-offertorium-psalmus-dirigatur",
+      "text_sha256": "13d8b291fef3a53b2b4ada5397f8e223832552a578d2972a28dabc0d1e3fb6b8",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.offertorium.accendat-in-nobis",
+      "slot": "oratio-accendat-in-nobis",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-accendat-in-nobis"
+      ],
+      "source_order": 44,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-offertorium-oratio-accendat-in-nobis",
+      "text_sha256": "2a9cc490a8859bea861f2fa655309b47e5246f0bef990fa9e5eaf81005ad4cdc",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.offertorium.lavabo",
+      "slot": "psalmus-lavabo",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "psalmus-lavabo"
+      ],
+      "source_order": 45,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          7,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-offertorium-psalmus-lavabo",
+      "text_sha256": "800cdbe98c6afde187784aa3b115551ccc227bc1e96ce3189672f869b43983c4",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-lavabo-gloria-omittitur",
+      "slot": "rubrica-lavabo-gloria-omittitur",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "rubrica-lavabo-gloria-omittitur"
+      ],
+      "source_order": 46,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-offertorium-rubrica-lavabo-gloria-omittitur",
+      "text_sha256": "58d049bd3a32c7d78201e8aa83b1a5d2290be23d0069ad705338410ecf9153b0",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipe-sancta-trinitas",
+      "slot": "oratio-suscipe-sancta-trinitas",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-suscipe-sancta-trinitas"
+      ],
+      "source_order": 47,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-offertorium-oratio-suscipe-sancta-trinitas",
+      "text_sha256": "f140e2915e90a5eabf1cf9273b93bd617f21ec6b3e83e1c3791d161d154c5752",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.offertorium.orate-fratres",
+      "slot": "orate-fratres",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "orate-fratres"
+      ],
+      "source_order": 48,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-offertorium-orate-fratres",
+      "text_sha256": "45d8b44ecb816d998a9622efbd13b3deec82291acd59cb1051cbe86e1f16068d",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipiat-dominus",
+      "slot": "suscipiat-dominus",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "suscipiat-dominus"
+      ],
+      "source_order": 49,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-offertorium-suscipiat-dominus",
+      "text_sha256": "d8cdf03bb70bcf72cd865c5ecc8cdbcffe08428efb520cfe05f1ffdbf0babc7c",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-secretae",
+      "slot": "rubrica-secretae",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "rubrica-secretae"
+      ],
+      "source_order": 50,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-offertorium-rubrica-secretae",
+      "text_sha256": "a7e7eb804f117b33f669edf68cb51244cf83737576a58e2502b2cbf585d5ad05",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.praefatio.rubrica-praefatio",
+      "slot": "rubrica-praefatio",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "rubrica-praefatio"
+      ],
+      "source_order": 51,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-praefatio-rubrica-praefatio",
+      "text_sha256": "1142705e3e4b731af11d2d223a05b615a68d1ce487ade4484498e2f24a8197f6",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.praefatio.dialogus",
+      "slot": "dialogus-praefationis",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "dialogus-praefationis"
+      ],
+      "source_order": 52,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          9,
+          10
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-praefatio-dialogus-praefationis",
+      "text_sha256": "4dccf3cc5eda55abe9972599ea4c176c2435cc2329ce7377a040c0885fc205df",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.praefatio.sanctus",
+      "slot": "sanctus",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "sanctus"
+      ],
+      "source_order": 53,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-praefatio-sanctus",
+      "text_sha256": "c69128dea3073a4f89b1ccc79f4998230df960f2a35d1e1b2ab4515bf3bb5823",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.communio.praeceptis-salutaribus",
+      "slot": "praeceptis-salutaribus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "praeceptis-salutaribus"
+      ],
+      "source_order": 54,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-communio-praeceptis-salutaribus",
+      "text_sha256": "d9b057574430297a5091333fbc4996634975560623f0741eb756476b40d7d958",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.communio.pater-noster",
+      "slot": "pater-noster",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pater-noster"
+      ],
+      "source_order": 55,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-communio-pater-noster",
+      "text_sha256": "5437b04a88ebb602f87ad2ce579df279c3a5378c53b298e824d7beb53ba18d61",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-cantus-ferialis",
+      "slot": "rubrica-cantus-ferialis-pater-noster",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-cantus-ferialis-pater-noster"
+      ],
+      "source_order": 56,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-communio-rubrica-cantus-ferialis-pater-noster",
+      "text_sha256": "ac09904d53c0b90ca7c8b251274887ed9838eb2b6d73489d0b3c8a5f05fbea7d",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.communio.libera-nos",
+      "slot": "libera-nos",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "libera-nos"
+      ],
+      "source_order": 57,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          15,
+          16
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-communio-libera-nos",
+      "text_sha256": "470aee29c266ed36123feb988c789415ed47a4b251a9ce0655bc2ec15efa481d",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.communio.pax-domini",
+      "slot": "pax-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pax-domini"
+      ],
+      "source_order": 58,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-communio-pax-domini",
+      "text_sha256": "bf011bda5f3944b2bf60d3462a288567cc1ffd7d89bfa6c641bec6628bd801b5",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.communio.haec-commixtio",
+      "slot": "haec-commixtio",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "haec-commixtio"
+      ],
+      "source_order": 59,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-communio-haec-commixtio",
+      "text_sha256": "750df957d9c9a6e0beb99304fa6634b25486cb371d01b91e6fec5cc765e22a89",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.communio.agnus-dei",
+      "slot": "agnus-dei",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "agnus-dei"
+      ],
+      "source_order": 60,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          16,
+          17
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-communio-agnus-dei",
+      "text_sha256": "dbb9968572026c9cfffcff20cfbd52a54b6fb05aa877615704e1e8d6a65f277c",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-agnus-defunctorum",
+      "slot": "rubrica-agnus-dei-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-agnus-dei-defunctorum"
+      ],
+      "source_order": 61,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          17,
+          17
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-communio-rubrica-agnus-dei-defunctorum",
+      "text_sha256": "e7b827851057191edfa45d9a2df97db57d990c648130618cfff30a380c740e07",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.communio.domine-qui-dixisti",
+      "slot": "oratio-domine-qui-dixisti",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-domine-qui-dixisti"
+      ],
+      "source_order": 62,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          17,
+          17
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-communio-oratio-domine-qui-dixisti",
+      "text_sha256": "1ff3ef25779a8809dfd9216810fcde1f034887a524092f4ff451e48621de34e4",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.communio.pax-tecum",
+      "slot": "pax-tecum",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pax-tecum"
+      ],
+      "source_order": 63,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          17,
+          17
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-communio-pax-tecum",
+      "text_sha256": "ed7beeef2c33aac8e23b07c569b3a32a84a5c363915c1a7433c963a08928b8f1",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-pax-defunctorum",
+      "slot": "rubrica-pax-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-pax-defunctorum"
+      ],
+      "source_order": 64,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          17,
+          17
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-communio-rubrica-pax-defunctorum",
+      "text_sha256": "5b4e77326e73d463b1c6517d13400d73d94f876522efb133451b154e45e8173a",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.communio.domine-fili-dei-vivi",
+      "slot": "oratio-domine-fili-dei-vivi",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-domine-fili-dei-vivi"
+      ],
+      "source_order": 65,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          17,
+          17
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-communio-oratio-domine-fili-dei-vivi",
+      "text_sha256": "63a1fd93c9739d61a4046fd33e4bb254f1bb5887f877d5ee03481581aae9e143",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.communio.perceptio",
+      "slot": "oratio-perceptio-corporis",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-perceptio-corporis"
+      ],
+      "source_order": 66,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          17,
+          18
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-communio-oratio-perceptio-corporis",
+      "text_sha256": "bd9266105b3f95eec4e9eace983344ab738e97446dd03dbecba7df16e7d93bcc",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.communio.panem-caelestem",
+      "slot": "panem-caelestem",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "panem-caelestem"
+      ],
+      "source_order": 67,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          18,
+          18
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-communio-panem-caelestem",
+      "text_sha256": "697747595e51f3e2227230bd75502484254b0a243e8a12cb5a03f9edf6f9bf5a",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.communio.domine-non-sum-dignus",
+      "slot": "domine-non-sum-dignus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "domine-non-sum-dignus"
+      ],
+      "source_order": 68,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          18,
+          18
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-communio-domine-non-sum-dignus",
+      "text_sha256": "c316dbad1e02349b6d71c57e626b1ca96ebff95b6033aea5758d43dfca01f7fb",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.communio.corpus-domini",
+      "slot": "corpus-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "corpus-domini"
+      ],
+      "source_order": 69,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          18,
+          18
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-communio-corpus-domini",
+      "text_sha256": "93cca8fb450b29ecbcd86f7bd15da3fb0655c094e6f2399079327723f75f86a6",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.communio.quid-retribuam",
+      "slot": "quid-retribuam",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "quid-retribuam"
+      ],
+      "source_order": 70,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          18,
+          18
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-communio-quid-retribuam",
+      "text_sha256": "05c32115397efae0e33b55886842da78b5bb0ba36d840274e3409c41e303cde5",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.communio.sanguis-domini",
+      "slot": "sanguis-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "sanguis-domini"
+      ],
+      "source_order": 71,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          18,
+          18
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-communio-sanguis-domini",
+      "text_sha256": "a66244d762f5af34610587c7819b80bd7dd95e5c3424820a4fbccfe6e54d37f5",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-communio-populi",
+      "slot": "rubrica-communio-populi",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-communio-populi"
+      ],
+      "source_order": 72,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          18,
+          18
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-communio-rubrica-communio-populi",
+      "text_sha256": "799279d12c15a1479761ff29cf8330d1f1efa62de3734e71b0cef5aab9dbaa32",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.communio.quod-ore-sumpsimus",
+      "slot": "quod-ore-sumpsimus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "quod-ore-sumpsimus"
+      ],
+      "source_order": 73,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          18,
+          19
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-communio-quod-ore-sumpsimus",
+      "text_sha256": "def821a3dc7a3a25bab37c798d5bb5f5dc6d15f0135beb2ccb3f6c3d6d278aba",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.communio.corpus-tuum",
+      "slot": "corpus-tuum-domine",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "corpus-tuum-domine"
+      ],
+      "source_order": 74,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          19,
+          19
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-communio-corpus-tuum-domine",
+      "text_sha256": "e48d828fd3948f78e7d15ab167ba1bc6d3506fcfbaeb1d03da659e3e4ca4b583",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.conclusio.dimissio",
+      "slot": "dimissio",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "dimissio"
+      ],
+      "source_order": 75,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          19,
+          19
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-conclusio-dimissio",
+      "text_sha256": "2374564309d1c34af0220c00532aabf768d549fda067825098864c6eb080e13a",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.conclusio.ite-missa-est-cantus",
+      "slot": "dimissio-cantus",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "dimissio-cantus"
+      ],
+      "source_order": 76,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          19,
+          22
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-conclusio-dimissio-cantus",
+      "text_sha256": "99d3f8e583aec4f831116116dea84fef120aaafc44216457b843d2671f3d5c87",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.conclusio.placeat-tibi",
+      "slot": "oratio-placeat-tibi",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "oratio-placeat-tibi"
+      ],
+      "source_order": 77,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          22,
+          22
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-conclusio-oratio-placeat-tibi",
+      "text_sha256": "d3b291292636fd91efae844729a9b904724fbacf1840a91204892cd7fd04da23",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.conclusio.benedictio",
+      "slot": "benedictio-finalis",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "benedictio-finalis"
+      ],
+      "source_order": 78,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          22,
+          22
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-conclusio-benedictio-finalis",
+      "text_sha256": "2a1ce750482c29e8b1a05d812c8c8769affda6ccb741f78b86cde54e2e8ca9fe",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.conclusio.rubrica-benedictio-pontificalis",
+      "slot": "rubrica-benedictio-pontificalis",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "rubrica-benedictio-pontificalis"
+      ],
+      "source_order": 79,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          22,
+          22
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-conclusio-rubrica-benedictio-pontificalis",
+      "text_sha256": "efe0253525fe47d8057f699952759ac30fb2f8db59039f5683cb7b8d616623f8",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.conclusio.ultimum-evangelium",
+      "slot": "ultimum-evangelium",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "ultimum-evangelium"
+      ],
+      "source_order": 80,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          22,
+          23
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-conclusio-ultimum-evangelium",
+      "text_sha256": "f7abbdb0c581d64f1d2e90f73c5310b8fda7a79565c8ff57735cc490b5568d2e",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.conclusio.rubrica-conclusio-defunctorum",
+      "slot": "rubrica-conclusio-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "rubrica-conclusio-defunctorum"
+      ],
+      "source_order": 81,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          23,
+          23
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-conclusio-rubrica-conclusio-defunctorum",
+      "text_sha256": "787262f21750182a0e345bb9d12e41f5e3c6dd526da6d533d91a46cc3fe2ca04",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    },
+    {
+      "unit_id": "ordo.conclusio.rubrica-gratiarum-actio",
+      "slot": "rubrica-gratiarum-actio",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "rubrica-gratiarum-actio"
+      ],
+      "source_order": 82,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "tours-1922-ordo-pages",
+      "witness_pages": [
+        [
+          23,
+          23
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-conclusio-rubrica-gratiarum-actio",
+      "text_sha256": "f381c15e8d8fe7b65b4312d2ddd4c38d0dfac40f56795a19d511e5c1bf86ed54",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e",
+      "verified_against_artifact_sha256": "8a990e2e0687e7c1da168714465a7b1e9b99dd6d27ad0182dbaf18e98296bdd1"
+    }
+  ]
+}

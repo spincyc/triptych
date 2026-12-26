@@ -1,0 +1,1125 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "dominican-1484-ordo-missae",
+  "title": "Dominican Missal, Venice 1484: the Order of Mass with the Canon",
+  "scope": "The Order of Mass with the Canon in the Missal printed at Venice, Nicolaus de Frankfordia, 1484: ff. 106r-107v, 113r-114r and 115r-118r, from the versicle before the confession, f. 106r col. 2 to the prayer \"Placeat tibi\", f. 118r col. 1; the dismissals are printed before the Canon, on f. 114r. It has 44 units, with prayers and directions on separate lines. The Canon is part of this book, between the Sanctus and the introduction to the Lord’s Prayer. One copy. Folio numbers are those written in the copy. Words added by hand are left out: the Sanctus after its first word, the headings of the six dismissals, \"eundem\" at the end of the Libera, and a prayer in the lower margin of f. 117v. Where the book prints only first words, or cuts a conclusion short, only the printed words are given (5 units). Neither the whole Missal nor chant pitches are claimed.",
+  "transcribed_by": "AI source transcriber (western-texts lane, 2026-12-23): two separate readings of the page images",
+  "stage_ids": [
+    "western-uses-orders-2026-11:dominican-1484-venice"
+  ],
+  "catalogue_witness_ids": [
+    "latin-missal:praedicatorum-venetiis-1484"
+  ],
+  "components": [
+    "ordinary",
+    "anaphoras",
+    "rubrics"
+  ],
+  "languages": [
+    "la"
+  ],
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "The prefaces themselves, with the seasonal forms of Communicantes and Hanc igitur, and the repetitions of the preface dialogue; the dialogue is read once, before the common preface",
+    "The second printing of Per omnia secula, Oremus and Pater noster under \"Cantus ferialis\"; its heading is kept as a unit",
+    "The woodcut of the Crucifixion",
+    "All propers, calendar, lectionary and other matter outside these pages",
+    "Handwriting, folio numbers, signatures and chant pitches"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "1484 Venice publication",
+    "start_year": 1484,
+    "end_year": 1484,
+    "evidence": [
+      {
+        "source_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-colophon",
+        "locus": "Colophon: Impressum venetijs arte et impensis Nicholai de Franckfordia Anno domini M.cccc.lxxxiiij."
+      },
+      {
+        "source_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-title-page",
+        "locus": "F. 1r: Incipit missale secundum ordinem fratrum predicatorum."
+      }
+    ]
+  },
+  "extent_path": "src/sources/inventories/eucharistic-books/support/dominican-1484-ordo-missae-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/dominican-1484-ordo-missae-review.json",
+  "witnesses": [
+    {
+      "id": "venice-1484-ordo-pages",
+      "edition_id": "edition.order-of-preachers.missale.1484-venice-frankfordia",
+      "artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "scope_pages": [
+        [
+          2,
+          15
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile",
+          "locus": "Page file pp. 2-15: every registered unit bound to this copy is read from its first to its last printed word on these pages"
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "ordo.praeparatio.versiculus-confitemini",
+      "slot": "versiculus-confitemini",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "versiculus-confitemini"
+      ],
+      "source_order": 1,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-praeparatio-versiculus-confitemini",
+      "text_sha256": "e06ec4d7398bdd1130ce63b017c697e83bc52b6e7181bfb3d564d1ba01879ba9",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.praeparatio.confiteor",
+      "slot": "confiteor",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "confiteor"
+      ],
+      "source_order": 2,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-praeparatio-confiteor",
+      "text_sha256": "79266a819212c57bd9b1d48b59d2b2b0a02cdcb96418855cddef804ffa983d68",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.praeparatio.misereatur-vestri",
+      "slot": "misereatur-vestri",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "misereatur-vestri"
+      ],
+      "source_order": 3,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          2,
+          3
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-praeparatio-misereatur-vestri",
+      "text_sha256": "6066b953c5671066acc4367710ea5b5e6f1d67475f8a5bbac0672c3c0ec352c1",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.praeparatio.indulgentiam",
+      "slot": "indulgentiam",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "indulgentiam"
+      ],
+      "source_order": 4,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-praeparatio-indulgentiam",
+      "text_sha256": "758b6b4aeb9535e73ce8118bb5de34729431b1aa10ee88507db7e28b9cf46b1c",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.praeparatio.adiutorium-nostrum",
+      "slot": "adiutorium-nostrum",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "adiutorium-nostrum"
+      ],
+      "source_order": 5,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-praeparatio-adiutorium-nostrum",
+      "text_sha256": "f7dab2729f876140f7d9f55aebb752d48bdd43ed422a5123a7e331f9ae597d73",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.praeparatio.aufer-a-nobis",
+      "slot": "oratio-aufer-a-nobis",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "oratio-aufer-a-nobis"
+      ],
+      "source_order": 6,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-praeparatio-oratio-aufer-a-nobis",
+      "text_sha256": "ca1c9b0565655b3dfdcec492ecd3aa75945d75f7063b3b75b9c63e47ac787dc5",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-introitus",
+      "slot": "rubrica-introitus",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-introitus"
+      ],
+      "source_order": 7,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-praeparatio-rubrica-introitus",
+      "text_sha256": "f7ac8ab22a247cdefa55bdeb8f18f5b26e751cc9dbcbff7ab309d751a3321550",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.praeparatio.gloria-intonationes",
+      "slot": "gloria-intonationes",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "gloria-intonationes"
+      ],
+      "source_order": 8,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-praeparatio-gloria-intonationes",
+      "text_sha256": "41f99b7e97d83cfbf2be5696e556ad332981611b70470fca3129c472b59605f6",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.praeparatio.gloria",
+      "slot": "gloria",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "gloria"
+      ],
+      "source_order": 9,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          3,
+          4
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-praeparatio-gloria",
+      "text_sha256": "52ad09a22ecc5ba99612f43c07b49705259f9eb166249696da8ecf839506eb14",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.evangelium.credo",
+      "slot": "credo",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "credo"
+      ],
+      "source_order": 10,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-evangelium-credo",
+      "text_sha256": "7816b65f2676b1072bafd0bfee8b78e8f1b3ffa068d07e1e0b6439f3cf89f19e",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.offertorium.calicem-salutaris",
+      "slot": "calicem-salutaris",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "calicem-salutaris"
+      ],
+      "source_order": 11,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-offertorium-calicem-salutaris",
+      "text_sha256": "c05c3b70532c824d8783c5e9f7135c0b47ac6fe39404460a2ba16b03e3878630",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipe-sancta-trinitas",
+      "slot": "oratio-suscipe-sancta-trinitas",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-suscipe-sancta-trinitas"
+      ],
+      "source_order": 12,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          4,
+          5
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-offertorium-oratio-suscipe-sancta-trinitas",
+      "text_sha256": "8b2ab1b7da634494e6902728a8e2ccfb2ac5cd97b911e61981a8d546ca876a39",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.offertorium.in-spiritu-humilitatis",
+      "slot": "oratio-in-spiritu-humilitatis",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-in-spiritu-humilitatis"
+      ],
+      "source_order": 13,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-offertorium-oratio-in-spiritu-humilitatis",
+      "text_sha256": "cb68ed26fc57c7bd8ecf64ef69b11813d36e799b1f6b3415027ac34d81fe58bd",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.offertorium.orate-fratres",
+      "slot": "orate-fratres",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "orate-fratres"
+      ],
+      "source_order": 14,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-offertorium-orate-fratres",
+      "text_sha256": "5c960e7c377ac76cea5d57cd2917c2b1f0dd57aa20ed228d290ec0e26119cb3a",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.praefatio.dialogus",
+      "slot": "dialogus-praefationis",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "dialogus-praefationis"
+      ],
+      "source_order": 15,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          6,
+          7
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-praefatio-dialogus-praefationis",
+      "text_sha256": "6a9bd584b91bb9b509833a4131c8ec95287e54163012140dfd41264969db1251",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.praefatio.sanctus",
+      "slot": "sanctus",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "sanctus"
+      ],
+      "source_order": 16,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-praefatio-sanctus",
+      "text_sha256": "83703d09f17a0b8b75d78cb506fde1d8e93ad2335de9d9806d7a897ac5aec61a",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.canon.te-igitur",
+      "slot": "te-igitur",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "te-igitur"
+      ],
+      "source_order": 17,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-canon-te-igitur",
+      "text_sha256": "60e961c84f554f5886732fac9ab277b52e3fa847c0745c4e33049c479cf7e2b2",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.canon.memento-vivorum",
+      "slot": "memento-vivorum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "memento-vivorum"
+      ],
+      "source_order": 18,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-canon-memento-vivorum",
+      "text_sha256": "b6ba0369a4c638784ffcff0616da95ba873d9209e32bc64c6fd0ebe1a3ed353b",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.canon.communicantes",
+      "slot": "communicantes",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "communicantes"
+      ],
+      "source_order": 19,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-canon-communicantes",
+      "text_sha256": "863d76a6906f160a8667aee15f6e3735e9bee679f0978190810db0c0b8059179",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.canon.hanc-igitur",
+      "slot": "hanc-igitur",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "hanc-igitur"
+      ],
+      "source_order": 20,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          9,
+          10
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-canon-hanc-igitur",
+      "text_sha256": "ccbc6c0dc63c9b9d2343b094da16baccd1833962ae933d98fc8b33ee6d91e719",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.canon.quam-oblationem",
+      "slot": "quam-oblationem",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "quam-oblationem"
+      ],
+      "source_order": 21,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-canon-quam-oblationem",
+      "text_sha256": "996983a62913b2926dacee6e5e6ec96db21140b17e38b83af20b54d403e593f8",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.canon.qui-pridie",
+      "slot": "qui-pridie",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "qui-pridie"
+      ],
+      "source_order": 22,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-canon-qui-pridie",
+      "text_sha256": "e21b37b70c8ac8ee962f88ced67252e123d6c726678ad94ca6b7180a3cb7cbe3",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.canon.simili-modo",
+      "slot": "simili-modo",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "simili-modo"
+      ],
+      "source_order": 23,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-canon-simili-modo",
+      "text_sha256": "7a6963c3d7a661d1527bcda1ff090b870a75195490abf3972e2c7e762dfeb00b",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.canon.unde-et-memores",
+      "slot": "unde-et-memores",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "unde-et-memores"
+      ],
+      "source_order": 24,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-canon-unde-et-memores",
+      "text_sha256": "a39cf01a6014dda1cebbec5fed7168b1795e8920257f105155e70ab82ee755ff",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.canon.supra-quae",
+      "slot": "supra-quae",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "supra-quae"
+      ],
+      "source_order": 25,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          10,
+          11
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-canon-supra-quae",
+      "text_sha256": "615618cc1b6d39a7225b8a41f7d5aedd7e97d3643a6457750b991c6f269484fe",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.canon.supplices",
+      "slot": "supplices",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "supplices"
+      ],
+      "source_order": 26,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-canon-supplices",
+      "text_sha256": "6cc27336fa71aa5ff32591d731681722ca1b821c2e0d13aa7fa5e39bf3bbe1a1",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.canon.memento-defunctorum",
+      "slot": "memento-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "memento-defunctorum"
+      ],
+      "source_order": 27,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-canon-memento-defunctorum",
+      "text_sha256": "22b8489856cc6e69126898d80e4eef45f0dcd54a9b0cfea67bea55b6b744408d",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.canon.nobis-quoque",
+      "slot": "nobis-quoque",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "nobis-quoque"
+      ],
+      "source_order": 28,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-canon-nobis-quoque",
+      "text_sha256": "ff351b41bf678fc8f3e3c0727196456ae22eb21ebe7eb3a8647ddedf73b54b65",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.canon.per-quem",
+      "slot": "per-quem",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "per-quem"
+      ],
+      "source_order": 29,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-canon-per-quem",
+      "text_sha256": "5a64ddf0ff1323aad1b25f87a1fe29d40286c353c5d18159fc89ee16363b19ca",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.canon.per-ipsum",
+      "slot": "per-ipsum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "per-ipsum"
+      ],
+      "source_order": 30,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-canon-per-ipsum",
+      "text_sha256": "334a8a2706c57488b08df4222982f46c8f9f9b5ac888e7122512a1051b6e00ab",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-cantus-sollemnis",
+      "slot": "rubrica-cantus-sollemnis",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-cantus-sollemnis"
+      ],
+      "source_order": 31,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-communio-rubrica-cantus-sollemnis",
+      "text_sha256": "bcf3dcce60bf63f0d844e2a0422d4630581b5a835d1e5b34c23ed4cc23889f66",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.communio.per-omnia",
+      "slot": "per-omnia",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "per-omnia"
+      ],
+      "source_order": 32,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-communio-per-omnia",
+      "text_sha256": "87f5c096a9eee737830e89c16c65a2233b79f2c3aa28655b1896e626dbd71dfb",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.communio.praeceptis-salutaribus",
+      "slot": "praeceptis-salutaribus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "praeceptis-salutaribus"
+      ],
+      "source_order": 33,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-communio-praeceptis-salutaribus",
+      "text_sha256": "36458e589345ec97b47a54e9d64f48fbe585f5ae482432754428292d550d2c74",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.communio.pater-noster",
+      "slot": "pater-noster",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pater-noster"
+      ],
+      "source_order": 34,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          12,
+          13
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-communio-pater-noster",
+      "text_sha256": "ddcf1ba5f5cd50accb64d18499ee7b335a5a05856ea664b3528335f3fa6858b9",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-cantus-ferialis",
+      "slot": "rubrica-cantus-ferialis-pater-noster",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-cantus-ferialis-pater-noster"
+      ],
+      "source_order": 35,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-communio-rubrica-cantus-ferialis-pater-noster",
+      "text_sha256": "b820cb84926b12c77636af1b5ab3803849cf591a4f7405ebda57a0945f37f518",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.communio.libera-nos",
+      "slot": "libera-nos",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "libera-nos"
+      ],
+      "source_order": 36,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-communio-libera-nos",
+      "text_sha256": "d92f369e439e835d695b60497c1b61a4d04bc08f7db09dac73736a7dc479c362",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.communio.pax-domini",
+      "slot": "pax-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pax-domini"
+      ],
+      "source_order": 37,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-communio-pax-domini",
+      "text_sha256": "bbd1604f19f355a84e78aeb3669fb5cf129d4efc52a4391b94262bd9df75f88b",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.communio.agnus-dei",
+      "slot": "agnus-dei",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "agnus-dei"
+      ],
+      "source_order": 38,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-communio-agnus-dei",
+      "text_sha256": "c15ceada08ab09572cc3d455a2bef15eb9eb47078c1088b67f3737e91e140e0d",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.communio.haec-commixtio",
+      "slot": "haec-commixtio",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "haec-commixtio"
+      ],
+      "source_order": 39,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-communio-haec-commixtio",
+      "text_sha256": "a1c96518548c0506dfb74d9078e17b720008766a6107a92f2620de9bb48f7f7d",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.communio.domine-fili-dei-vivi",
+      "slot": "oratio-domine-fili-dei-vivi",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-domine-fili-dei-vivi"
+      ],
+      "source_order": 40,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          14,
+          15
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-communio-oratio-domine-fili-dei-vivi",
+      "text_sha256": "9aa9029771e25258a91cf0149d0be8701e4bd3900a5f404b27b4d4356d57ecf3",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.communio.corpus-et-sanguis",
+      "slot": "corpus-et-sanguis",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "corpus-et-sanguis"
+      ],
+      "source_order": 41,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-communio-corpus-et-sanguis",
+      "text_sha256": "02c632b759995e2adc6642b1299b5c6fdbf1b157d27c35ad55321f86b4921674",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.communio.quod-ore-sumpsimus",
+      "slot": "quod-ore-sumpsimus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "quod-ore-sumpsimus"
+      ],
+      "source_order": 42,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-communio-quod-ore-sumpsimus",
+      "text_sha256": "122597969dd36a8eea0fbfc46c44e32435827e2be9c9424b441163ccb849339d",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.conclusio.placeat-tibi",
+      "slot": "oratio-placeat-tibi",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "oratio-placeat-tibi"
+      ],
+      "source_order": 43,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-conclusio-oratio-placeat-tibi",
+      "text_sha256": "cc552b0f13cd227399fd19fd6362c939d11873869aea2e2cb47eb4f0f85016b9",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    },
+    {
+      "unit_id": "ordo.conclusio.ite-missa-est-cantus",
+      "slot": "dimissio-cantus",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "dimissio-cantus"
+      ],
+      "source_order": 44,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "venice-1484-ordo-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-conclusio-dimissio-cantus",
+      "text_sha256": "848bc147918f2d0110f1a5c567a69d6129259add5d508965277bd10fa04d482a",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile-ae03c803",
+      "verified_against_artifact_sha256": "ae03c8038ce059c1c7e43d308f2e65f5e0773ba6f1b6be768c8268d4dc2a408e"
+    }
+  ]
+}

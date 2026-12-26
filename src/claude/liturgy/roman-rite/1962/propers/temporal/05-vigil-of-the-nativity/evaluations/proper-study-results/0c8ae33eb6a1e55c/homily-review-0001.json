@@ -1,0 +1,279 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily/10-homily.tex lines 49-54 (paragraph beginning 'He has already called Joseph')",
+      "problem": "The paragraph raises a question that it does not settle. It quotes St Paul that God's Son was made 'of the seed of David, according to the flesh', brings David's line down to Joseph, and says that the line breaks there because Joseph did not beget the child. The only thing then offered is that Joseph, David's son, gives the name. A careful listener is left asking how the child is of David's seed according to the flesh, or may suppose that the naming supplies it. Nothing said is false, and the naming does give Joseph a father's place, but the words 'according to the flesh' point to Mary. The accepted study says that she was of David's stock as Joseph was (sections/40-son-of-david-king-of-glory.tex line 193, from Jerome on Matt 1:20), and Bernard says it two sections after the passage the homily follows: 'Ambo igitur erant de domo David; sed in altera completa est veritas, quam juravit Dominus David' (Super Missus est 2.16, PL 183:70).",
+      "required_result": "The listener can tell in one hearing how the child is David's son, by his flesh from Mary, who was of David's house, and by Joseph's place as father in the royal line; or the paragraph no longer sets 'according to the flesh' beside the broken list. If Mary's descent is mentioned, the note gives its locus.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-002",
+      "location": "sections/homily/10-homily.tex lines 18-21 and 49",
+      "problem": "In two places a listener without the page can attach 'he' to the wrong man. At lines 18-21 the subject passes from Joseph ('He meant to leave her because of what he thought of himself') to Bernard ('he had this from the Fathers. He thinks of St Peter ... He thinks of the centurion') and back to Joseph with no name at the change into 'He thinks', so that Joseph may be heard thinking of St Peter. At line 49 'He has already called Joseph' means the angel, but the last person introduced by name is St John Chrysostom, and the sentences between are the angel's speech in the first person.",
+      "required_result": "Each change of subject in these two places is audible: Bernard is named where he begins to think of Peter and the centurion, and the angel is named where line 49 returns to his greeting.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "observations": [
+    {
+      "location": "src/sources/works/bernard-of-clairvaux/homiliae-super-missus-est/editions/1854-paris-migne-pl183/passages/2.14.toml, text and transcription_segments",
+      "note": "Shared record: the transcription reads 'hujus tanti: novitatem; mysterii profunditatem', but the page image of PL 183, col. 68, has 'hujus tanti miraculi novitatem, mysterii profunditatem'; the word 'miraculi' has dropped out. Nothing in the homily or the studies depends on it."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-homily.tex",
+          "references": [
+            "propers/verified.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-note.tex",
+          "references": [
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Bernard of Clairvaux",
+            "Jerome",
+            "Cyril of Alexandria",
+            "Augustine of Hippo",
+            "Gregory of Nyssa",
+            "John Chrysostom",
+            "Rupert of Deutz",
+            "Sicard of Cremona",
+            "Honorius Augustodunensis"
+          ],
+          "carrying_authors": [
+            "Bernard of Clairvaux",
+            "Jerome",
+            "Cyril of Alexandria"
+          ],
+          "component_keys": [
+            "today-and-morning"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "today-and-morning",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Jerome",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Peter Chrysologus",
+            "Ambrose of Milan",
+            "Sicard of Cremona",
+            "Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Jerome",
+            "Bede",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "just-man-and-the-name"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "just-man-and-the-name",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory of Nyssa",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Bernard of Clairvaux",
+            "Irenaeus of Lyons",
+            "Jerome",
+            "Thomas Aquinas",
+            "Ambrose of Milan",
+            "Athanasius of Alexandria",
+            "Robert Bellarmine",
+            "Cyril of Alexandria",
+            "Rupert of Deutz",
+            "Honorius Augustodunensis"
+          ],
+          "carrying_authors": [
+            "Gregory of Nyssa",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "son-of-david-king-of-glory"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "son-of-david-king-of-glory",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity",
+    "files": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/homily.tex": "e56876bea1443022440bcabdbd6cf79a28cf31c659399ca2ba467a1d26179254",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/propers/verified.md": "0d1b5d7f50c39360ac767175063de0525d18ca3c4d8a9656c9795f6e5769bba6",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/interpretations.md": "2060cfaaa4c12261be7bbad6f5c3e102ceaadccc55a0474f5be94be85c43cede",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/scope.md": "7c7d1aad2850407c8e14993d640dd558eee3cde0b8391551764b5369b78fba04",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/homily/10-homily.tex": "4d2d3a40db5170d40c453d36bac98d01afc4fa852a13b8237446564486d5946a",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/homily/90-note.tex": "fd66003f965dd52cd12e0432587a94690b557067b6d99b0542bc31c5a0fec3e1",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "24",
+            "a9ad3266dd87928c1db2cfdb7b4dee20cec7a5c07b8d1e20fe064190ef84d823",
+            "0c8ae33eb6a1e55c",
+            "3e73679d11e48be8cf0720b93dc8f890823ca5c9",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Reviewed the homily for the 1962 Vigil of the Nativity, 24 December 2026 (sections/homily/10-homily.tex and 90-note.tex), first as one hearing of the spoken body and then against its note, the two accepted studies, propers/verified.md and the bound witnesses. The speech has one claim that depends on this Gospel: the angel's 'for' in Matt 1:20 makes the child, over whom Joseph meant to leave, the reason for his staying, and the second 'for' (1:21) makes a sinner's unworthiness a reason to come to the Saviour. With other readings the argument falls. The three accounts of Joseph are kept apart, and the preference for Bernard is owned as the homily's. The call to confession follows from the argument, distinguishes grave sin from Joseph's humility, and does not repeat the closing invitation of any of the four Advent homilies. Every quotation and every statement about Augustine, Sermon 51.9-10, Jerome on Matt 1:19, Chrysostom, Homily 4.12-13 and Bernard's Third Sermon for Christmas Eve 4-5 agrees with the registered text; Bernard, Super Missus est 2.13-2.15, agrees too, and the end of 2.13, all of 2.14 and most of 2.15 were read on the page images of PL 183, cols. 68-69. The note's loci and its account of what is the homily's own are accurate. Counted: 1,476 spoken words, about 11 to 12.5 minutes at 120 to 130 words a minute, an estimate and not a timed delivery. Limits: the Missal and Lasance were checked through propers/verified.md and not on their pages; no PDF or web page was viewed. No blocking defect; two advisories."
+}

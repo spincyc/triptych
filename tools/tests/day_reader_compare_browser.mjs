@@ -170,7 +170,8 @@ try {
     const order = await evaluate(cdp, `Array.from(document.querySelector('#reader-document').children)
       .map((node) => node.className)`);
     assert.equal(order[1], 'compare-calendar-results');
-    assert.equal(order[2], 'compare-unit');
+    assert.equal(order[2], 'compare-heads');
+    assert.equal(order[3], 'compare-unit');
     checks += 1;
   }
 
@@ -182,18 +183,18 @@ try {
   })`);
   assert.deepEqual([statuses.gradual, statuses.psalm, statuses.collect],
     ['no-event-in-selected-formulary', 'no-event-in-selected-formulary', 'text-unavailable']);
-  assert.match(statuses.text, /text is unavailable/i);
+  assert.match(statuses.text, /protected by its publisher’s rights|has not been (?:confirmed|found)/);
   checks += 1;
 
   const source = await evaluate(cdp, `({
     hash: location.hash, loads: dayReaderDebug.loads,
     comparison: dayReaderDebug.state.comparison,
-    ordinary: Object.keys(dayReaderDebug.loads).filter((key) => key.startsWith('structure/ordinary/') && !key.endsWith('/index.json'))
+    ordinary: Object.keys(dayReaderDebug.loads).filter((key) => key.startsWith('structure/ordinary/') && !key.endsWith('/index.json') && !key.endsWith('-rites.json'))
   })`);
   assert.match(source.hash, /compare=recension&peer-missal=postconciliar&territory=universal/);
   assert.equal(source.comparison.anchor.territorialContext, 'universal');
-  assert.ok(source.loads['structure/calendar/roman-1962/2026.json']);
-  assert.ok(source.loads['structure/calendar/postconciliar/2026.json']);
+  assert.ok(source.loads['structure/calendar/roman-1962/2026.json.gz']);
+  assert.ok(source.loads['structure/calendar/postconciliar/2026.json.gz']);
   assert.deepEqual(source.ordinary, []);
   checks += 1;
 
@@ -235,11 +236,10 @@ try {
     'territory choices');
   setup = await evaluate(cdp, `({ peer: document.querySelector('#reader-compare-peer').value,
     territory: document.querySelector('#reader-compare-territory').value })`);
-  assert.deepEqual(setup, { peer: 'postconciliar', territory: '' });
-  await evaluate(cdp, `(() => {
-    document.querySelector('#reader-compare-territory').value = 'universal';
-    document.querySelector('#compare-setup').requestSubmit();
-  })()`);
+  // Both calendars keep this day alike everywhere, so there is no place to ask about.
+  assert.deepEqual(setup, { peer: 'postconciliar', territory: 'universal' });
+  assert.equal(await evaluate(cdp, `document.querySelector('#reader-compare-territory').getClientRects().length`), 0);
+  await evaluate(cdp, `document.querySelector('#compare-setup').requestSubmit()`);
   await waitFor(cdp, `dayReaderDebug.ready && dayReaderDebug.mode === 'compare'`,
     'explicit Compare setup');
   assert.match(await evaluate(cdp, 'location.hash'), /peer-missal=postconciliar&territory=universal/);

@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-es-1962-pustet-matins-close-lauds-checked-fd947350"
+edition_id = "edition.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Public domain in the United States by publication date: the title page of this copy (PDF p. 11 of the registered facsimile) dates it Ratisbon, New York and Cincinnati, Pustet, 1888; a work published before 1931 is out of United States copyright on the line guidance/missals.md records for calendar year 2026, and restoration under 17 U.S.C. 104A ended with 1983. This focused transcription reproduces only Latin liturgical text and rubrics printed in that book and adds no authorship."
+rights_jurisdiction = "United States"
+source_url = "https://archive.org/download/p1breviariumroma00cathuoft/p1breviariumroma00cathuoft.pdf"
+provenance = "Prepared on 2026-12-14 for the U.S. Spanish 1962 Christmas handbook by reading the page image of printed p. 188 (PDF p. 242), rendered with pdftoppm at 110 dpi from the registered whole PDF artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.english-completion-20261029-postconciliar-latin1888-pdf, matched with sha256sum (a8a789d4c48003cbfaeb440cc22a6970b96d18d9cb19ea60b2a02c83a53582f0) before use. The registered OCR layer (artifact ...ia-djvu-text-3a2a496d, lines 34256-34290) was used to find the page and was compared word by word with the result."
+retrieved = "2026-12-14"
+sha256 = "fd94735056859354152896430bd8f45f5dc69d55649e5011674a9e3550c11f11"
+byte_size = 1315
+path = "src/sources/works/catholic-church/breviarium-romanum/editions/1888-pustet-ratisbon-pars-hiemalis/artifacts/christmas-es-1962-pustet-matins-close-lauds-checked-fd947350/latin.txt"
+derived_from = "artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.english-completion-20261029-postconciliar-latin1888-pdf"
+transformation = "One responsory, rubric, heading or antiphon per LF-terminated UTF-8 line, prefixed by the printed page, in the order printed (left column foot, then right column). Joined: physical line wraps and division hyphens. Removed: the acute stress accents. Expanded: the ligatures ae and oe. Kept as printed: the asterisks, the versicle and response signs, abbreviations and page cross-references (14, 189), spelling (ejus, alleluja, coelestis), capitalization and pointing. Rubrics printed in red are transcribed as plain text."
+indexable = true
+encoding = "utf-8"
+notes = "Printed p. 188, running head In Nativitate Domini: the eighth responsory of Christmas Matins, the closing rubrics of Matins placing the first Mass after midnight between Matins and Lauds, and the five antiphons of Lauds. Pre-1911 Breviary; not a 1962 witness. 10 LF-terminated lines."

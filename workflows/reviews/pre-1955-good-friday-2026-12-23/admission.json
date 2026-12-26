@@ -1,0 +1,372 @@
+{
+  "schema": "triptych-latin-admission-receipt/v1",
+  "recorded_on": "2026-12-23",
+  "calendar": "roman-pre-1955",
+  "provenance_ledger": "src/sources/inventories/roman-pre-1955-proper-latin-provenance-v1.toml",
+  "latin_reading": {
+    "collating_agent": "One agent read every text in full on the page images of both printings.",
+    "independent_agent": "A second agent, without sight of this transcription, read eight passages of the Latin in both printings on the page images. Every word agreed, apart from Bonn’s misprint «laDor» and its fuller conclusions. A second agent, without sight of this transcription, read a sample of six passages of the English on the page images. Every word agreed."
+  },
+  "suppression_of_1962_english_removed": [
+    [
+      "good-friday",
+      "Collect",
+      1
+    ],
+    [
+      "good-friday",
+      "Showing of the Cross",
+      1
+    ],
+    [
+      "good-friday",
+      "Tract",
+      1
+    ]
+  ],
+  "suppression_of_1962_english_added": 0,
+  "texts": [
+    {
+      "mass": "good-friday",
+      "proper": "Tract",
+      "bonn": "printed p. 211, PDF p. 315",
+      "tours": "printed pp. 208-209, PDF pp. 322-323",
+      "text_sha256": "0620ec012811682ce205061bbe2f63d34f7a44865d2e9399d8ded1de6eb914a9",
+      "corrected_misprint": null,
+      "differences": []
+    },
+    {
+      "mass": "good-friday",
+      "proper": "Collect",
+      "bonn": "printed p. 211, PDF p. 315",
+      "tours": "printed p. 209, PDF p. 323",
+      "text_sha256": "fa095a484eaf1543135f263ec101188256020d87ac16bc58ebe9e766a14bc4f6",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «Christus,», Tours «Christus»",
+        "Bonn «noster,», Tours «noster»",
+        "Bonn «tecum.», Tours «tecum vivit.»"
+      ]
+    },
+    {
+      "mass": "good-friday",
+      "proper": "Tract",
+      "bonn": "printed p. 212, PDF p. 316",
+      "tours": "printed p. 210, PDF p. 324",
+      "text_sha256": "f02a21b16cf59b273fff9036b8e100a8db2e9d514b510222837de341e04adaad",
+      "corrected_misprint": "Bonn prints «laDor labiorum» for «labor labiorum», which Tours has.",
+      "differences": [
+        "Bonn «proelia.», Tours «praelia.»",
+        "Bonn «Domine,», Tours «Domine»"
+      ]
+    },
+    {
+      "mass": "good-friday",
+      "proper": "Solemn Prayer for the Church",
+      "bonn": "printed pp. 216-217, PDF pp. 320-321",
+      "tours": "printed pp. 214-215, PDF pp. 328-329",
+      "text_sha256": "d55a2354efe20ee0450a28931b0b7bbe4e3c7552a1d7d19e849d6fe2ff5da150",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «nobis», Tours «nobis,»",
+        "Bonn «Deum,», Tours «Deum»",
+        "Bonn «tua,», Tours «tua»",
+        "Bonn «eundem Dominum nostrum.», Tours «eumdem Dominum.»"
+      ]
+    },
+    {
+      "mass": "good-friday",
+      "proper": "Solemn Prayer for the Pope",
+      "bonn": "printed pp. 217-218, PDF pp. 321-322",
+      "tours": "printed pp. 215-216, PDF pp. 329-330",
+      "text_sha256": "482c7d380f129ef73a74e8775d57364ca3351966cc53ae2f4e462652dd349066",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «Dominum nostrum.», Tours «Dominum.»"
+      ]
+    },
+    {
+      "mass": "good-friday",
+      "proper": "Solemn Prayer for the Clergy and People",
+      "bonn": "printed p. 218, PDF p. 322",
+      "tours": "printed p. 216, PDF p. 330",
+      "text_sha256": "9ae3267f50ddd91a604e85b193d5279e3ecbc871b68cc4107ad6b104bce7ffda",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «Spiritu», Tours «spiritu»",
+        "Bonn «ut,», Tours «ut»",
+        "Bonn «Dominum . . . in unitate ejusdem.», Tours «Dominum.»"
+      ]
+    },
+    {
+      "mass": "good-friday",
+      "proper": "Solemn Prayer for the Emperor",
+      "bonn": "printed pp. 218-219, PDF pp. 322-323",
+      "tours": "printed p. 216, PDF p. 330",
+      "text_sha256": "ea45b2da224ec18bd26466964a8c0575649e8b56d6c6773f17ba4f89f319f1e4",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «Dominum nostrum.», Tours «Dominum.»"
+      ]
+    },
+    {
+      "mass": "good-friday",
+      "proper": "Solemn Prayer for the Catechumens",
+      "bonn": "printed pp. 219-220, PDF pp. 323-324",
+      "tours": "printed p. 216, PDF p. 330",
+      "text_sha256": "2f4ea54395acb0499430f99bc560d9980e241cca442fbfe0e8c63f1f290409fc",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «ipsorum», Tours «ipsorum,»",
+        "Bonn «ut,», Tours «ut»",
+        "Bonn «Jesu,», Tours «Jesu»",
+        "Bonn «fecundas:», Tours «foecundas:»",
+        "Bonn «ut,», Tours «ut»",
+        "Bonn «baptismatis,», Tours «baptismati,»"
+      ]
+    },
+    {
+      "mass": "good-friday",
+      "proper": "Solemn Prayer for All in Need",
+      "bonn": "printed p. 220, PDF p. 324",
+      "tours": "printed p. 217, PDF p. 331",
+      "text_sha256": "a2a67cc890d6759a72a4173c1f2966d6b8c0c6f8477374e5f517448bbfc5fdaf",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «omnipotentem,», Tours «omnipotentem»",
+        "Bonn «Dominum nostrum.», Tours «Dominum.»"
+      ]
+    },
+    {
+      "mass": "good-friday",
+      "proper": "Solemn Prayer for Heretics and Schismatics",
+      "bonn": "printed pp. 220-221, PDF pp. 324-325",
+      "tours": "printed p. 217, PDF p. 331",
+      "text_sha256": "e101580c6f46fe458a05c03c4ad0eacaa624f91531ddd76f9cf68ae5265641df",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «haereticis», Tours «haereticis,»",
+        "Bonn «universis;», Tours «universis:»",
+        "Bonn «Catholicam», Tours «Catholicam,»",
+        "Bonn «ut,», Tours «ut»",
+        "Bonn «Dominum nostrum.», Tours «Dominum.»"
+      ]
+    },
+    {
+      "mass": "good-friday",
+      "proper": "Solemn Prayer for the Jews",
+      "bonn": "printed pp. 221-222, PDF pp. 325-326",
+      "tours": "printed p. 217, PDF p. 331",
+      "text_sha256": "92d27d178383398680ba14e02a1148128c719025a28e406cd8be353a44d820fc",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «Christum,», Tours «Christum»",
+        "Bonn «eundem», Tours «eumdem»"
+      ]
+    },
+    {
+      "mass": "good-friday",
+      "proper": "Solemn Prayer for the Pagans",
+      "bonn": "printed p. 222, PDF p. 326",
+      "tours": "printed pp. 217-218, PDF pp. 331-332",
+      "text_sha256": "7e1400ffef9b21836121869eb5cc73e60e26f9783762f53fcc647a3727bc803d",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «ut,», Tours «ut»",
+        "Bonn «Christum,», Tours «Christum»"
+      ]
+    },
+    {
+      "mass": "good-friday",
+      "proper": "Showing of the Cross",
+      "bonn": "printed p. 223, PDF p. 327",
+      "tours": "printed p. 218, PDF p. 332",
+      "text_sha256": "94a25068896cc52f169a8a8870126a452ffd7f978391e6ba94d18b5a852e9118",
+      "corrected_misprint": null,
+      "differences": []
+    },
+    {
+      "mass": "good-friday",
+      "proper": "Improperia",
+      "bonn": "printed pp. 223-224, PDF pp. 327-328",
+      "tours": "printed pp. 219-220, PDF pp. 333-334",
+      "text_sha256": "05f5060ad18edca30bd82ceb7f3874e27244b8ecff6e20881ddec438bd163d22",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «percussisti», Tours «pecussisti»",
+        "Bonn «regale:», Tours «regale,»"
+      ]
+    },
+    {
+      "mass": "good-friday",
+      "proper": "Antiphon of the Cross",
+      "bonn": "printed p. 224, PDF p. 328",
+      "tours": "printed p. 220, PDF p. 334",
+      "text_sha256": "195a9aea8e128a33fb3111e332f5d6f2aede47c106221adf8e795287643a320a",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «laudamus», Tours «laudamus,»",
+        "Bonn «enim,», Tours «enim»",
+        "Bonn «nostri», Tours «nostri,»",
+        "Bonn «nobis:», Tours «nobis.»",
+        "Bonn «nos», Tours «nos,»",
+        "Bonn «laudamus», Tours «laudamus,»",
+        "Bonn «enim,», Tours «enim»"
+      ]
+    },
+    {
+      "mass": "good-friday",
+      "proper": "Hymn of the Cross",
+      "bonn": "printed pp. 225-226, PDF pp. 329-330",
+      "tours": "printed pp. 220-222, PDF pp. 334-336",
+      "text_sha256": "8e77917334d55f8ebd3a28532324ae89b089582422dd9f1e301be22e0a041c3c",
+      "corrected_misprint": "After Lustra sex, Bonn prints «dulces claves» for «dulces clavos», which Tours has.",
+      "differences": [
+        "Bonn «nobilis: nulla», Tours «nobilis : Nulla»",
+        "Bonn «profert», Tours «profert,»",
+        "Bonn «germine. *», Tours «germine.»",
+        "Bonn «lignum», Tours «lignum,»",
+        "Bonn «et», Tours «Et»",
+        "Bonn «qualiter», Tours «Qualiter»",
+        "Bonn «nobilis: nulla», Tours «nobilis : Nulla»",
+        "Bonn «profert», Tours «profert,»",
+        "Bonn «quando», Tours «Quando»",
+        "Bonn «ipse», Tours «Ipse»",
+        "Bonn «lignum», Tours «lignum,»",
+        "Bonn «multiformis», Tours «Multiformis»",
+        "Bonn «et», Tours «Et»",
+        "Bonn «nobilis: nulla», Tours «nobilis : Nulla»",
+        "Bonn «profert», Tours «profert,»",
+        "Bonn «missus», Tours «Missus»",
+        "Bonn «atque», Tours «Atque»",
+        "Bonn «lignum», Tours «lignum,»",
+        "Bonn «Infans», Tours «infans»",
+        "Bonn «membra», Tours «Membra»",
+        "Bonn «et», Tours «Et»",
+        "Bonn «nobilis: nulla», Tours «nobilis : Nulla»",
+        "Bonn «profert», Tours «profert,»",
+        "Bonn «sponte», Tours «Sponte»",
+        "Bonn «lignum», Tours «lignum,»",
+        "Bonn «mite», Tours «Mite»",
+        "Bonn «manat», Tours «manat,»",
+        "Bonn «terra,», Tours «Terra,»",
+        "Bonn «nobilis: nulla», Tours «nobilis : Nulla»",
+        "Bonn «profert», Tours «profert,»",
+        "Bonn «ramos,», Tours «ramos»",
+        "Bonn «et», Tours «Et»",
+        "Bonn «et», Tours «Et»",
+        "Bonn «lignum», Tours «lignum,»",
+        "Bonn «atque», Tours «Atque»",
+        "Bonn «quam», Tours «Quam»",
+        "Bonn «nobilis: nulla», Tours «nobilis : Nulla»",
+        "Bonn «profert», Tours «profert,»",
+        "Bonn «aequa Patri», Tours «Aequa Patri,»",
+        "Bonn «Unius», Tours «Unius,»",
+        "Bonn «lignum», Tours «lignum,»"
+      ]
+    },
+    {
+      "mass": "good-friday",
+      "proper": "Incensing of the Offerings",
+      "bonn": "printed p. 226, PDF p. 330",
+      "tours": "printed p. 223, PDF p. 337",
+      "text_sha256": "0164bba2fb61809a9ea3e41061146348871ab2c572b2412b8741254f7bf4766b",
+      "corrected_misprint": "Bonn prints a cross within «benedictum». Tours has none, and the rubric says that this incense is not blessed.",
+      "differences": [
+        "Bonn «istud,», Tours «istud»"
+      ]
+    },
+    {
+      "mass": "good-friday",
+      "proper": "Incensing of the Altar",
+      "bonn": "printed p. 226, PDF p. 330",
+      "tours": "printed p. 223, PDF p. 337",
+      "text_sha256": "8f42da331c9993a0cbaafda7a2f30c623d1424a3c91c334900249b1253cfad46",
+      "corrected_misprint": null,
+      "differences": []
+    },
+    {
+      "mass": "good-friday",
+      "proper": "Prayer as the Thurible Is Returned",
+      "bonn": "printed p. 226, PDF p. 330",
+      "tours": "printed p. 223, PDF p. 337",
+      "text_sha256": "27e867588181f68930a5671e357009dd9fe26bb6fa37bc46da7a39c41caa129d",
+      "corrected_misprint": "Bonn prints «cantatis» for «caritatis», which Tours has.",
+      "differences": []
+    },
+    {
+      "mass": "good-friday",
+      "proper": "Prayer Bowed at the Altar",
+      "bonn": "printed p. 227, PDF p. 331",
+      "tours": "printed p. 223, PDF p. 337",
+      "text_sha256": "d340c0fbf093f43410e20a39b9d73349588995f030ba9cf8e22c86786fae1a78",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «humilitatis», Tours «humilitatis,»"
+      ]
+    },
+    {
+      "mass": "good-friday",
+      "proper": "Orate Fratres",
+      "bonn": "printed p. 227, PDF p. 331",
+      "tours": "printed p. 223, PDF p. 337",
+      "text_sha256": "822cd209ba2f1f6fbf9908aa9e458c0826e310cabbc3f2089ee1a7de45eb7e27",
+      "corrected_misprint": null,
+      "differences": []
+    },
+    {
+      "mass": "good-friday",
+      "proper": "Lord's Prayer",
+      "bonn": "printed p. 227, PDF p. 331",
+      "tours": "printed pp. 223-224, PDF pp. 337-338",
+      "text_sha256": "1273f6f56aaf659707bec11872080390014497f99fdb7f0c536212b9ef54df0b",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «cotidianum», Tours «quotidianum»"
+      ]
+    },
+    {
+      "mass": "good-friday",
+      "proper": "Libera Nos",
+      "bonn": "printed p. 228, PDF p. 332",
+      "tours": "printed p. 224, PDF p. 338",
+      "text_sha256": "1e0c57f11a102bd9f74ff06b2403201f293972d8ed46bd22a3c59a035a1a8ff5",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «et», Tours «et,»",
+        "Bonn «Genetrice», Tours «Genitrice»",
+        "Bonn «Andrea,», Tours «Andrea»",
+        "Bonn «liberi», Tours «liberi,»",
+        "Bonn «eundem», Tours «eumdem»",
+        "Bonn «Christum,», Tours «Christum»"
+      ]
+    },
+    {
+      "mass": "good-friday",
+      "proper": "Prayer before Communion",
+      "bonn": "printed p. 228, PDF p. 332",
+      "tours": "printed p. 225, PDF p. 339",
+      "text_sha256": "982b24569e490b94a987aa71628d366fc34d8e226b2eeb6cff6b025c1ae5d8c6",
+      "corrected_misprint": null,
+      "differences": []
+    },
+    {
+      "mass": "good-friday",
+      "proper": "Communion of the Priest",
+      "bonn": "printed p. 228, PDF p. 332",
+      "tours": "printed p. 225, PDF p. 339",
+      "text_sha256": "3a5464aa784a23b0ace39c43fc24d874598585e354650934edc4c8c2d0981388",
+      "corrected_misprint": null,
+      "differences": []
+    },
+    {
+      "mass": "good-friday",
+      "proper": "Prayer after Communion",
+      "bonn": "printed p. 228, PDF p. 332",
+      "tours": "printed p. 225, PDF p. 339",
+      "text_sha256": "f62e3d46e80279d0ce32d1e96e55e4b00f3101180bd103df12e593ab4ebaba8b",
+      "corrected_misprint": null,
+      "differences": []
+    }
+  ]
+}

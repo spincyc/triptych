@@ -14,9 +14,11 @@ INSTALL ?= install
 #   make, /bin/sh, /usr/bin/env, find, sort, comm, cmp, id and core utilities
 #   (cat, install, mkdir, mv, realpath, rm and sha256sum):
 #     make bash findutils coreutils diffutils
-#   Python >= 3.11, stdlib (including fcntl/tomllib/zoneinfo), IANA timezone data, and
-#   the public renderer's version-locked third-party module:
-#     python tzdata python-markdown (exact version in requirements-public-alpha.txt)
+#   Python >= 3.11, stdlib (including fcntl/tomllib/zoneinfo) and IANA timezone data:
+#     python tzdata
+#   The public renderer's version-locked module is not a system package: Arch moves
+#   it on, and the renderer refuses any version but the pin. It is installed from
+#   requirements-public-alpha.txt into $(ARCH_VENV).
 #   pdflatex, kpsewhich/kpathsea and every directly loaded class/package/font:
 #     texlive-bin texlive-basic texlive-latex texlive-latexrecommended
 #     texlive-latexextra texlive-pictures texlive-fontsrecommended
@@ -58,7 +60,7 @@ INSTALL ?= install
 # used. Poppler plus ImageMagick 7 remains the smallest purpose-fit PDF review
 # stack; MuPDF or GraphicsMagick would not eliminate an existing dependency.
 ARCH_CORE_PACKAGES := make bash findutils coreutils diffutils
-ARCH_PYTHON_PACKAGES := python tzdata python-markdown python-yaml
+ARCH_PYTHON_PACKAGES := python tzdata python-yaml
 ARCH_TEX_PACKAGES := texlive-bin texlive-basic texlive-latex \
 	texlive-latexrecommended texlive-latexextra texlive-pictures \
 	texlive-fontsrecommended texlive-fontsextra texlive-langeuropean gnu-free-fonts
@@ -98,6 +100,7 @@ ARCH_PACMAN ?= /usr/bin/pacman
 ARCH_SUDO ?= /usr/bin/sudo
 ARCH_ID ?= /usr/bin/id
 ARCH_PYTHON ?= /usr/bin/python3
+ARCH_VENV ?= .scratch/venv
 ARCH_OS_RELEASE ?= /etc/os-release
 
 SOURCE_ROOT := src/$(PROVIDER)
@@ -387,6 +390,7 @@ dependencies-arch-tui:
 # Arch does not support partial upgrades: synchronize and upgrade the system in
 # the same transaction that installs the canonical repository packages. This
 # target never downloads standalone GitHub release binaries or writes ~/.local.
+# The pinned Python packages go in this checkout's own environment, $(ARCH_VENV).
 install-dependencies-arch:
 	@set -eu; \
 	if [ ! -r '$(ARCH_OS_RELEASE)' ]; then \
@@ -419,7 +423,10 @@ install-dependencies-arch:
 		printf '%s\n' 'Missing canonical Python executable after installation: $(ARCH_PYTHON)' >&2; \
 		exit 2; \
 	fi; \
-	'$(ARCH_PYTHON)' -c 'import importlib.metadata as metadata, pathlib; lines = pathlib.Path("requirements-public-alpha.txt").read_text(encoding="utf-8").splitlines(); matches = [line.removeprefix("Markdown==") for line in lines if line.startswith("Markdown==")]; actual = metadata.version("Markdown"); expected = matches[0] if len(matches) == 1 else "invalid lock"; raise SystemExit(0 if actual == expected else f"Installed Markdown {actual} does not match requirements-public-alpha.txt ({expected})")'; \
+	'$(ARCH_PYTHON)' -m venv '$(ARCH_VENV)'; \
+	'$(ARCH_VENV)/bin/python3' -m pip install --disable-pip-version-check \
+		-r requirements-public-alpha.txt -r requirements-tools.txt; \
+	printf '%s\n' 'Pinned Python packages are in $(ARCH_VENV). Use them with: . $(ARCH_VENV)/bin/activate'; \
 	for specification in $(ARCH_CANONICAL_COMMANDS); do \
 		name=$${specification%%:*}; \
 		canonical=$${specification#*:}; \
@@ -527,7 +534,7 @@ check-publication-inventories: check-source-graph
 DEPLOYMENT_SOURCE_MEMBERS := check-document-catalogue check-curriculum-source-rights \
 	check-proper-chronology-current check-source-graph check-document-schemas \
 	deployment-calendar-masses check-generated-documents-current \
-	check-artifact-delivery check-snapshot-delivery check-papal-inputs \
+	check-artifact-delivery check-snapshot-delivery check-papal-inputs check-catena \
 	deployment-calendar-days deployment-propers deployment-calendar-rubrics deployment-calendar-ics deployment-reading-plan-ics check-mass-ordinary \
 	check-site-languages
 
@@ -804,7 +811,7 @@ help:
 		'make review-altar-server-guides  Build and raster all seven altar-server publications' \
 		'make list     List discovered document IDs' \
 		'make dependencies-arch  List canonical Arch package dependencies' \
-		'make install-dependencies-arch  Run a full Arch upgrade and install canonical packages' \
+		'make install-dependencies-arch  Run a full Arch upgrade; install canonical packages and pinned Python modules' \
 		'make dependencies-arch-browser  List the browser package the harnesses need and this installer omits' \
 		'make dependencies-arch-tui  List the package the terminal reader (tools/lectern) needs and this installer omits' \
 		'make check-pdf-review  Test memory-bounded PDF inspection tooling' \
@@ -819,6 +826,7 @@ help:
 		'make check-artifact-delivery  Validate external evidence delivery metadata without hydration' \
 		'make check-snapshot-delivery  Validate exact historical-input delivery metadata without archives or network' \
 		'make check-papal-inputs  Validate mechanically extracted release records against current canonical selections' \
+		'make source-library  Build the shared source-library cache once for the checks that read it' \
 		'make check-source-library  Test reusable source-library tooling' \
 		'make check-source-inventory  Replay the exhaustive legacy-source inventory' \
 		'make check-source-inventory-tool  Test legacy-source inventory tooling' \
@@ -1249,20 +1257,16 @@ check-catena:
 	else echo "PyYAML missing; skipping catena check"; fi
 
 # `check-catena` proves the scripture edge; these two prove that what the
-# browser is served over it is what the generator produces NOW. `structure`
-# and `paragraphs` write 12,049 hash-bound files under
-# src/web/data/structure/, and nothing gated them: a change to the derivation
-# moved every one of them silently. That is the same defect
-# `check-propers-structure` was added for on 2026-09-03, at four orders of
-# magnitude more files. Both verbs write nothing under `--check`;
+# browser is served over it is what the generator produces NOW. Without them a
+# change to the derivation moves every file it writes and nothing says so, the
+# defect `check-propers-structure` was added for on 2026-09-03. Both verbs
+# write nothing under `--check`;
 # `scripts/_catena.py structure` and `... paragraphs` are what fix a failure.
 #
-# Both read and compare tracked files under `src/` and neither wants a build,
-# so neither belongs in `check-typeset`. They part company on cost, which is
-# measured rather than assumed: `paragraphs --check` compares 5,548 files in
-# 0.8s and is a `check` member; `structure --check` takes 348s over 1,914,
-# because it regenerates the catena to compare and spawns node once per book,
-# so it is in $(EXPENSIVE_SOURCE_CHECKS) and `make check` names it as not run.
+# Neither wants a typeset build, so neither belongs in `check-typeset`. They
+# part company on cost: `paragraphs --check` is quick and is a `check` member;
+# `structure --check` regenerates the whole Catena to compare, so it is in
+# $(EXPENSIVE_SOURCE_CHECKS) and `make check` names it as not run.
 # Guarded on PyYAML for the reason `check-catena` above them is --- the script
 # reads the calendars through it --- and the skip says so rather than
 # reporting a check that did not run.
@@ -1794,6 +1798,9 @@ ifeq ($(PROVIDER),gemini)
 ES_FOUR_LAST_THINGS := $(filter articles/es-us/faith/four-last-things-%,$(CANONICAL_DOCUMENTS))
 $(addprefix $(BUILD_ROOT)/,$(addsuffix .pdf,$(ES_FOUR_LAST_THINGS))): \
 	$(SOURCE_ROOT)/articles/es-us/faith/four-last-things-shared/format.tex
+ES_NOVENA_ROOT := $(SOURCE_ROOT)/devotions/es-us/novenas
+ES_NOVENA_PDFS := $(filter $(BUILD_ROOT)/devotions/es-us/novenas/%,$(BUILD_PDFS))
+$(ES_NOVENA_PDFS): $(wildcard $(ES_NOVENA_ROOT)/shared/*.tex)
 # Spanish illustrated studies reuse Gemini's own English graphite plates.
 $(BUILD_ROOT)/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs.pdf: \
 	$(wildcard $(SOURCE_ROOT)/articles/scripture/cleopas-emmaus-and-the-two-josephs/artwork/*.png)
@@ -1806,6 +1813,8 @@ $(BUILD_ROOT)/theology/es-us/mariology/ark-of-the-covenant.pdf: \
 $(BUILD_ROOT)/theology/es-us/mariology/immaculate-conception.pdf: \
 	$(wildcard $(SOURCE_ROOT)/theology/mariology/immaculate-conception/artwork/*.png)
 ES_HISTORY := $(SOURCE_ROOT)/history/es-us
+$(filter $(BUILD_ROOT)/history/es-us/biblical-translations/%,$(BUILD_PDFS)): \
+	$(ES_HISTORY)/biblical-translations/account-format.tex
 $(filter $(BUILD_ROOT)/history/es-us/catholic-exorcism/%,$(BUILD_PDFS)): \
 	$(ES_HISTORY)/catholic-exorcism/account-format.tex
 endif

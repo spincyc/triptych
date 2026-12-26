@@ -299,7 +299,7 @@ class ExactPrimaryBodiesTests(unittest.TestCase):
             broken = copy.deepcopy(self.english_ledger)
             broken[group].remove(entry)
             if group == "entries":
-                broken["untranslated"].append(self.historical_absence(row))
+                broken.setdefault("untranslated", []).append(self.historical_absence(row))
             else:
                 changed = copy.deepcopy(entry)
                 changed["reason"] = {"kind": "witness-gap"}

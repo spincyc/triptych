@@ -72,7 +72,9 @@ function offeredEditions() {
 function onDisk(relative) {
   if (relative === 'bibles.json' || relative.startsWith('structure/')) {
     const file = path.resolve(DATA, relative);
-    return inside(DATA, file) ? file : null;
+    if (!inside(DATA, file)) return null;
+    // A logical `.json` name also finds the packed file the site serves.
+    return !fs.existsSync(file) && fs.existsSync(file + '.gz') ? file + '.gz' : file;
   }
   const match = /^([a-z0-9][a-z0-9-]*)\/chapters\/(.+)$/.exec(relative);
   if (match && offeredEditions().has(match[1])) {

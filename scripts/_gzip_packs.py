@@ -67,6 +67,10 @@ def fnv1a32(text: str) -> int:
     return h
 
 
+# One Mass is about 9 KB; a pack is what a reader downloads to open it.
+MASS_PACKS_BUCKETS = 128
+
+
 def bucket_width(buckets: int) -> int:
     if buckets < 1:
         raise ValueError(f"bucket count must be positive: {buckets}")
@@ -74,5 +78,8 @@ def bucket_width(buckets: int) -> int:
 
 
 def bucket_name(key: str, buckets: int) -> str:
-    idx = fnv1a32(key) % buckets
-    return f"{idx:0{bucket_width(buckets)}d}"
+    return bucket_name_at(fnv1a32(key) % buckets, buckets)
+
+
+def bucket_name_at(index: int, buckets: int) -> str:
+    return f"{index:0{bucket_width(buckets)}d}"

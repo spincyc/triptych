@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-reading-87fb7acd"
+edition_id = "edition.catholic-church.missale-romanum.rome-faletti-varisco-1570"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The Rome 1570 printing is public domain in the United States by publication date. The Dominican Digital Library labels its mechanical images public domain; mechanical extraction and faithful bounded reading transcription add no separately claimed expressive rights. Excluded from Triptych CC BY 4.0 grant."
+rights_jurisdiction = "United States"
+source_url = "https://bc.dominikanie.pl/Content/176/download/"
+provenance = "Bounded 81-unit reading of the Order of Mass outside the Canon, read twice from the page images by an AI transcriber on 2026-12-23 and then read a third time, page by page, by a different AI reader who wrote that reading down before opening this text. The two were compared word by word (review receipt src/sources/inventories/eucharistic-books/support/roman-1570-ordo-missae-review.json). No human reader has checked it."
+retrieved = "2026-12-23"
+sha256 = "87fb7acde802b8e23678ef664ec4453e06f113066218702ee3965b4efb7c36ef"
+byte_size = 21286
+path = "src/sources/works/catholic-church/missale-romanum/editions/rome-faletti-varisco-1570/artifacts/ordo-reading-87fb7acd/ordo-reading.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-djvu-nine-c0830540"
+transformation = "Render the 81-unit reading into 281 sequential UTF-8 LF lines. One LF line for each printed segment: a prayer or spoken text, a red rubric, or a display title. Letter forms follow the Rome 1604 Canon reading so that the states can be compared word for word: long s becomes s; ae and oe ligatures and the tailed e become ae and oe, plain e is kept (celestem, secula); u and v are regularized by sound and j becomes i (final ij as ii); the ampersand and the Tironian sign become et; nasal bars and contractions are expanded, but words cut short with a stop are kept (Psal., evang. S. Io.); accents are omitted; display initials are merged; line-end divisions are joined. Spelling, capitals and punctuation are otherwise as printed. Printed crosses are U+2720 at their place; V. and R. stand for the versicle and response signs. Running heads, page numbers, signatures, catchwords, plates and chant pitches are excluded. A normalized reading, not a glyph-diplomatic edition. The native extent record classifies every physical line as heading, red-rubric or reading."

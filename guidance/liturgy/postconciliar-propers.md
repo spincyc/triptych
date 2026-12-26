@@ -301,7 +301,7 @@ across web-primary and print releases alike. A native Spanish-speaking priest
 reads the published pages; his reading is not a gate of any kind, and what he
 finds enters a later revision run. The family catalog of a Spanish leaf is
 `es/library/novus-ordo-liturgy.md`, whose cycle cell reads
-`Año B: [Estudio completo](…) · [Síntesis](…) · [Homilía](…)`.
+`Año B: [Estudio](…) · [Síntesis](…) · [Homilía](…)`.
 
 **Print.** The document type derives the publication language from the
 identity. For es-US it inputs `common/propers-language-es-us` after the shared

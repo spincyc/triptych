@@ -1,0 +1,49 @@
+[document]
+type = "novena-v1"
+title-page = "guide"
+pdftitle = "La primera novena: de la Ascensión a Pentecostés"
+pdfsubject = "Guía devocional católica y preparación de nueve días para Pentecostés con salmos, himnos y oraciones recibidas en latín y español"
+title = "La primera novena: de la Ascensión a Pentecostés"
+subtitle = "Nueve días de oración, Escritura y meditación patrística en el Cenáculo"
+description = "Salmos, himnos y oraciones históricas de dominio público en latín y español, con exposición bíblica, histórica y teológica"
+note = "Guía devocional y de estudio independiente con oraciones recibidas de dominio público; no es un libro litúrgico oficial."
+
+[document.main]
+body = [
+  "sections/01-orden-comun",
+  "days/01-promesa-ascension",
+  "days/02-cenaculo-con-maria",
+  "days/03-servicio-sincero",
+  "days/04-purificacion-y-proteccion",
+  "days/05-espiritu-de-verdad",
+  "days/06-sabiduria-y-providencia",
+  "days/07-templo-vivo-y-frutos",
+  "days/08-unidad-de-la-iglesia",
+  "days/09-vigilia-de-pentecostes",
+  "sections/20-himnos-y-oraciones-recibidas",
+  "sections/30-exposicion-biblica-historica-teologica",
+]
+appendices = [
+  "appendices/90-alcance-calendario-precisiones",
+  "appendices/95-referencias",
+]
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "common-prayers"
+source = "prayers/oraciones-comunes.tex"
+
+[[structure]]
+role = "common-prayers"
+source = "prayers/veni-creator.tex"
+
+[[structure]]
+role = "common-prayers"
+source = "prayers/veni-sancte.tex"
+
+[[structure]]
+role = "common-prayers"
+source = "prayers/oraciones-misal-historico.tex"

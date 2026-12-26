@@ -49,13 +49,13 @@ freshness="$sandbox/freshness"
 run_tool structure --out "$freshness" --first 2026 --last 2027 >/dev/null
 run_tool check --out "$freshness" --first 2026 --last 2027 >/dev/null
 python3 - "$freshness/structure/calendar" <<'PY'
-import pathlib, sys
+import gzip, pathlib, sys
 
 root = pathlib.Path(sys.argv[1])
-(root / "roman-1962/2026.json").unlink()
-stale = root / "postconciliar/2026.json"
+(root / "roman-1962/2026.json.gz").unlink()
+stale = root / "postconciliar/2026.json.gz"
 # Semantically identical JSON is still not what the deterministic writer emits.
-stale.write_text(stale.read_text(encoding="utf-8") + "\n", encoding="utf-8")
+stale.write_bytes(gzip.compress(gzip.decompress(stale.read_bytes()) + b"\n"))
 (root / "postconciliar/2028.json").write_text("{}\n", encoding="utf-8")
 PY
 cp -R "$freshness/structure/calendar" "$sandbox/freshness-before-check"
@@ -72,8 +72,8 @@ import json, sys
 payload = json.load(open(sys.argv[1], encoding="utf-8"))
 assert payload["status"] == "stale", payload
 assert payload["freshness"] == {
-    "missing": ["structure/calendar/roman-1962/2026.json"],
-    "stale": ["structure/calendar/postconciliar/2026.json"],
+    "missing": ["structure/calendar/roman-1962/2026.json.gz"],
+    "stale": ["structure/calendar/postconciliar/2026.json.gz"],
     "extra": ["structure/calendar/postconciliar/2028.json"],
 }, payload["freshness"]
 PY
@@ -99,7 +99,7 @@ if ! diff -r "$sandbox/freshness-before-check" \
 fi
 
 # Complete structure repairs the projection and prunes only immediate numeric
-# JSON year leaves. It may remove an orphan calendar's year file, but it must
+# JSON year leaves, packed or plain. It may remove an orphan calendar's year file, but it must
 # not delete that directory, a non-year JSON file, or a nested tree it does not
 # own. The following check proves the retained paths are outside freshness too.
 mkdir -p "$freshness/structure/calendar/postconciliar/nested" \
@@ -170,7 +170,7 @@ python3 - "$scoped/structure/calendar" <<'PY'
 import json, pathlib, sys
 
 root = pathlib.Path(sys.argv[1])
-year = root / "postconciliar/2026.json"
+year = root / "postconciliar/2026.json.gz"
 year.write_text("{}\n", encoding="utf-8")
 index = root / "index.json"
 payload = json.loads(index.read_text(encoding="utf-8"))
@@ -242,11 +242,11 @@ payload = json.load(open(sys.argv[1], encoding="utf-8"))
 assert [row["calendar"] for row in payload["calendars"]] == ["roman-1962"], payload
 assert payload["calendars"][0]["edition"] == "Fixture Missal", payload
 PY
-python3 - "$custom_out/structure/calendar/roman-1962/2026.json" <<'PY'
-import pathlib, sys
+python3 - "$custom_out/structure/calendar/roman-1962/2026.json.gz" <<'PY'
+import gzip, pathlib, sys
 
 path = pathlib.Path(sys.argv[1])
-path.write_text(path.read_text(encoding="utf-8") + "\n", encoding="utf-8")
+path.write_bytes(gzip.compress(gzip.decompress(path.read_bytes()) + b"\n"))
 PY
 custom_code=0
 run_tool check --root "$sandbox/custom-root" --out "$custom_out" \
@@ -262,7 +262,7 @@ import json, sys
 payload = json.load(open(sys.argv[1], encoding="utf-8"))
 assert payload["freshness"] == {
     "missing": [],
-    "stale": ["structure/calendar/roman-1962/2026.json"],
+    "stale": ["structure/calendar/roman-1962/2026.json.gz"],
     "extra": [],
 }, payload["freshness"]
 PY
@@ -290,11 +290,11 @@ run_tool structure --root "$sandbox/fixed-root" --out "$fixed_out" \
 run_tool check --root "$sandbox/fixed-root" --out "$fixed_out" \
 	--calendar roman-1962 --first 2023 --last 2024 >/dev/null
 python3 - "$fixed_out/structure/calendar/roman-1962" <<'PY'
-import json, pathlib, sys
+import gzip, json, pathlib, sys
 
 root = pathlib.Path(sys.argv[1])
-common = json.loads((root / "2023.json").read_text(encoding="utf-8"))
-leap = json.loads((root / "2024.json").read_text(encoding="utf-8"))
+common = json.loads(gzip.decompress((root / "2023.json.gz").read_bytes()))
+leap = json.loads(gzip.decompress((root / "2024.json.gz").read_bytes()))
 key = "comm-s-telesphori-papae-martyris"
 assert "2023-02-29" not in common["days"], common["days"].get("2023-02-29")
 assert key in [row["key"] for row in leap["days"]["2024-02-29"]], leap["days"]["2024-02-29"]
@@ -396,7 +396,7 @@ assert row["rules_suppressed_by_recension"] == [], row
 PY
 
 python3 - "$repo" "$root" <<'PY'
-import json, pathlib, sys
+import gzip, json, pathlib, sys
 
 repo, root = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
 years = list(range(2024, 2029))
@@ -410,7 +410,7 @@ for word in ("finding aid", "Ordo"):
     assert word in index["advisory"], index["advisory"]
 
 # File counts stay additive: one file per year per calendar, plus one index.
-written = sorted(p for p in root.rglob("*.json"))
+written = sorted(p for p in root.rglob("*.json*"))
 assert len(written) == len(years) * len(names) + 1, [p.name for p in written]
 
 sys.path.insert(0, str(repo / "scripts"))
@@ -436,7 +436,7 @@ for entry in index["calendars"]:
     assert "{civil_year}" in entry["path"], entry["path"]
 
     for civil_year in years:
-        document = json.loads((root / name / f"{civil_year}.json").read_text(encoding="utf-8"))
+        document = json.loads(gzip.decompress((root / name / f"{civil_year}.json.gz").read_bytes()))
         assert document["civil_year"] == civil_year
         # A computed table never ranks what the guidance does not rank.
         assert document["precedence"]["stated"] is False
@@ -476,7 +476,7 @@ for entry in index["calendars"]:
 
 # The cycle turns at the First Sunday of Advent, not at 1 January, and the
 # weekday numeral is resolved independently of the letter.
-document = json.loads((root / "postconciliar" / "2026.json").read_text(encoding="utf-8"))
+document = json.loads(gzip.decompress((root / "postconciliar" / "2026.json.gz").read_bytes()))
 cycles = {year["year"]: year["lectionary"] for year in document["liturgical_years"]}
 assert cycles[2026]["sunday"] == "A" and cycles[2026]["weekday"] == "II", cycles
 assert cycles[2027]["sunday"] == "B" and cycles[2027]["weekday"] == "I", cycles
@@ -515,7 +515,7 @@ assert sunday == {
 }, sunday
 
 # The 1962 file must carry no postconciliar vocabulary at all.
-older = json.loads((root / "roman-1962" / "2026.json").read_text(encoding="utf-8"))
+older = json.loads(gzip.decompress((root / "roman-1962" / "2026.json.gz").read_bytes()))
 assert "ordinary" not in json.dumps(older["days"]).lower()
 for year in older["liturgical_years"]:
     assert year["ordinary_time_weeks"] == []
@@ -564,10 +564,10 @@ PY
 # is a Sunday. The 1962 and structural pre-1955 calendars do not inherit it.
 run_tool structure --out "$sandbox/gap" --first 2022 --last 2022 >/dev/null
 python3 - "$sandbox/gap/structure/calendar" <<'PY'
-import json, pathlib, sys
+import gzip, json, pathlib, sys
 
 root = pathlib.Path(sys.argv[1])
-document = json.loads((root / "postconciliar" / "2022.json").read_text(encoding="utf-8"))
+document = json.loads(gzip.decompress((root / "postconciliar" / "2022.json.gz").read_bytes()))
 year = [y for y in document["liturgical_years"] if y["year"] == 2023][0]
 refused = {row["what"]: row for row in year["unresolved"]}
 assert "holy-family" not in refused, year["unresolved"]
@@ -576,7 +576,7 @@ assert [row["key"] for row in document["days"]["2022-12-30"]] == ["holy-family"]
 assert "2022-12-25" in document["days"]
 assert all("holy-family" not in c["key"] for c in document["days"]["2022-12-25"])
 for calendar in ("roman-1962", "roman-pre-1955"):
-    older = json.loads((root / calendar / "2022.json").read_text(encoding="utf-8"))
+    older = json.loads(gzip.decompress((root / calendar / "2022.json.gz").read_bytes()))
     assert all(row["key"] != "holy-family" for row in older["days"]["2022-12-30"]), calendar
 PY
 
@@ -864,20 +864,18 @@ assert older["2027-03-28"]["unresolved"] == [], older["2027-03-28"]
 coverage_1962 = json.loads((root / "roman-1962-coverage.json").read_text(encoding="utf-8"))["coverage"][0]
 coverage_older = json.loads((root / "roman-pre-1955-coverage.json").read_text(encoding="utf-8"))["coverage"][0]
 # With the earlier Missal's January, May and Rogation Masses restored, every
-# 1962 date reaches a Mass, and one pre-1955 date after Pentecost still reaches
-# none.
+# date of both books reaches a Mass.
 assert coverage_1962["dates_reaching_no_mass_at_all"] == 0, coverage_1962
-assert coverage_older["dates_reaching_no_mass_at_all"] == 1, coverage_older
-assert coverage_older["dates_unresolved_by_season"] == {"after-pentecost": 1}, coverage_older
+assert coverage_older["dates_reaching_no_mass_at_all"] == 0, coverage_older
+assert coverage_older["dates_unresolved_by_season"] == {}, coverage_older
 PY
 
 # The twenty-three-Sunday shortfall belongs only to the Sunday where the
 # numbered and final formularies collide. The 1962 computation follows the
 # guidance's reading of general rubric 18: the last slot takes the
 # twenty-fourth-and-last formulary, the twenty-third has no Sunday, and nothing
-# is refused. The pre-1955 projection has no ruling of its own, so it keeps all
-# real candidates on that date and appoints none. In both, the preceding day
-# remains an ordinary resolved date rather than inheriting a year-wide refusal.
+# is refused. The pre-1955 book gives the last Sunday the same formulary and
+# keeps the twenty-third on the Saturday before it.
 for calendar in roman-1962 roman-pre-1955; do
 	for stamp in 2038-11-20 2038-11-21; do
 		run_tool day --date "$stamp" --calendar "$calendar" --format json \
@@ -895,7 +893,6 @@ expected = {
     ],
     "roman-pre-1955": [
         "last-sunday-after-pentecost",
-        "pentecost-23",
         "praesentatione-beatae-mariae-virginis",
     ],
 }
@@ -907,13 +904,15 @@ for calendar in ("roman-1962", "roman-pre-1955"):
         (root / f"{calendar}-2038-11-21.json").read_text(encoding="utf-8")
     )["days"][0]
     assert before["unresolved"] == [], before
-    assert before["appointed"] == "s-felicis-valois-confessoris", before
     if calendar == "roman-1962":
-        assert collision["unresolved"] == [], collision
+        assert before["appointed"] == "s-felicis-valois-confessoris", before
     else:
-        refusal, = collision["unresolved"]
-        assert refusal["what"] == "the last Sunday after Pentecost", refusal
-        assert refusal["from"] == refusal["to"] == "2038-11-21", refusal
+        # With only twenty-three Sundays the older book reads the twenty-third
+        # on the Saturday before; the rubrics layer ranks it with the feast.
+        assert before["appointed"] is None, before
+        assert [entry["key"] for entry in before["candidates"]] == [
+            "pentecost-23", "s-felicis-valois-confessoris"], before
+    assert collision["unresolved"] == [], collision
     assert collision["appointed"] is None, collision
     assert [entry["key"] for entry in collision["candidates"]] == expected[calendar], collision
 PY
@@ -1061,10 +1060,10 @@ echo ok
 # there the feria borrows it.
 run_tool structure --out "$sandbox/rogation-feria" --first 2022 --last 2022 >/dev/null
 python3 - "$sandbox/rogation-feria/structure/calendar" <<'PY'
-import json, pathlib, sys
+import gzip, json, pathlib, sys
 root = pathlib.Path(sys.argv[1])
-roman = json.loads((root / "roman-1962/2022.json").read_text())
-older = json.loads((root / "roman-pre-1955/2022.json").read_text())
+roman = json.loads(gzip.decompress((root / "roman-1962/2022.json.gz").read_bytes()))
+older = json.loads(gzip.decompress((root / "roman-pre-1955/2022.json.gz").read_bytes()))
 for stamp in ("2022-05-23", "2022-05-24"):
     assert "rogation-mass" in {row["key"] for row in roman["days"][stamp]}, stamp
     assert [row["key"] for row in roman["ferial_formulary"][stamp]] == ["easter-5"], stamp

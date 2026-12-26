@@ -1,0 +1,77 @@
+{
+ "schema": "triptych-second-reading-receipt/v1",
+ "recorded_on": "2026-12-23",
+ "artifacts": [
+  {
+   "artifact": "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223",
+   "text_sha256": "d5c1e933829e6284cab19298164c08fe7a1c52733948a328fd626c278e155198",
+   "rows": 33
+  },
+  {
+   "artifact": "artifact.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14.occasional-parts-rubrics-latin-20261223",
+   "text_sha256": "c3ac1a32959f7beec330e0318c2ff6bba3071a55914d1a6fff13862e49dc9aa8",
+   "rows": 9
+  },
+  {
+   "artifact": "artifact.catholic-church.rituale-romanum.latin-ratisbon-1872.communion-absolution-latin-20261223",
+   "text_sha256": "f04967fcc671d0ec6243ac4009177a311733545bc89526004a979b57ef6517d7",
+   "rows": 4
+  },
+  {
+   "artifact": "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.occasional-parts-en-20261223",
+   "text_sha256": "1df09177815ebcf0152af1f08de4e4e382f16a370a6249fcfa7debb93c408f18",
+   "rows": 27
+  },
+  {
+   "artifact": "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.prayers-after-low-mass-la-20261223",
+   "text_sha256": "532edbd8aa6cccbf4fb04b5818c6e29123aeb9e3b6b355f64497772cdc303f66",
+   "rows": 16
+  },
+  {
+   "artifact": "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.sprinkling-en-20261223",
+   "text_sha256": "040e32ad70928e497d9cbfefe4f857cf6b1a79b09fc1850157b288eaedffa63f",
+   "rows": 20
+  }
+ ],
+ "first_reading": "One agent transcribed the rows from the page images, reading each twice.",
+ "second_reading": {
+  "reader": "A separate AI agent, not a person.",
+  "method": "Transcribed the passages from the page images and saved them without seeing the first text. It then read them again on enlarged images.",
+  "limit": "It had been given the page and the first and last words of each passage as a guide to the place. Those words were not read blind.",
+  "reading_tsv_sha256": "c20381cf04d63ece9f1ebedbfddc91024838736a6cbb276545cd0e2c428b0a3a",
+  "kept": "The file and the enlargements are local working files and are not tracked."
+ },
+ "result": {
+  "rows": 109,
+  "same_words": 109,
+  "compared": "By machine, row by row, allowing for the editorial choices each artifact states: labels and titles left out, small capitals, the asterisk of an intonation, the shape of the cross, and spaces before stops.",
+  "differences": [
+   {
+    "element": "communio-fidelium-domine-non-sum-dignus",
+    "printed_page": "lxxiv",
+    "artifact_page": 84,
+    "kind": "punctuation",
+    "first": "sed tantum dic verbo, et sanábitur",
+    "second": "sed tantum dic verbo et sanábitur, with the stop marked as doubtful",
+    "disposition": "The comma is kept. Only a speck of its tail is left at the end of the line in the 1922 Tours printing. The Bonn printing has it (printed p. 73*, PDF p. 73)."
+   }
+  ]
+ },
+ "doubts_not_in_the_row_notes": [
+  {
+   "artifact": "prayers-after-low-mass-la-20261223",
+   "printed_page": "77",
+   "reading": "éxules fílii Evae",
+   "page": "The first i of fílii is squeezed against the l. Its top slopes like an accent, but a plain i cannot be ruled out."
+  },
+  {
+   "artifact": "prayers-after-low-mass-la-20261223",
+   "printed_page": "77",
+   "reading": "spes nostra, salve!",
+   "page": "The exclamation mark has lost its dot."
+  }
+ ],
+ "also_read_but_not_used": "The Lasance 1946 text of Vidi aquam and of the prayers after Low Mass, the Lefebvre English of Asperges me with its versicles and prayer, and two short directions.",
+ "not_found": "The second reader did not find Ecce Agnus Dei and the form of giving Communion on the Lasance pages it was given. Those page references were wrong. No text here depends on them: that English is from Lefebvre 1925.",
+ "not_covered": "Only the transcription was read again. The study English, the choice of rows, their places in the Order of Mass, the statements of when they are said, and the comparison with the Bonn printing were not reviewed. No person has reviewed the text."
+}

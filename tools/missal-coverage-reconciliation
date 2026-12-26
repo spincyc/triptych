@@ -5,6 +5,11 @@ Exit 0: references and snapshots agree, even when research is incomplete.
 Exit 1: invalid references, stale snapshots, or owning-validator findings.
 Exit 70: unexpected failure. No files, caches or research statuses are written.
 Agreement does not establish historical completeness or publication permission.
+
+--refresh is the one writing mode. It rewrites only the coverage audit's derived
+fields (fingerprints, counts, snapshots, witness date bounds and the stages that
+a row's own declared candidates and traditions already select), lists each
+change, and touches no authored finding, status or membership decision.
 """
 from __future__ import annotations
 
@@ -396,6 +401,107 @@ class Audit:
                 self.equal(row.get("id"), family + ":" + row.get("inventory_id", ""), location + ".id")
 
 
+def refresh(root=ROOT, checked_on=None):
+    """Recompute the coverage audit's derived fields from their owning records.
+
+    What a person decided stays as written: row membership, declared candidate
+    and tradition ids, statuses, findings, gaps and prose. Reconciliation still
+    has to pass afterwards; this only removes the transcription step.
+    """
+    root = Path(root).resolve()
+    path = root / COVERAGE
+    data = json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=stages_owner._object,
+                      parse_constant=stages_owner._constant)
+    before = json.loads(json.dumps(data))
+    routing = history.read_toml(root, root / history.DEFAULT_SOURCE, {})
+    documents = {key: history.read_toml(root, root / spec[0], {}) for key, spec in INVENTORIES.items()}
+    dossiers = [(source.relative_to(root).as_posix(), json.loads(source.read_text(encoding="utf-8")))
+                for source in sorted((root / stages_owner.DIRECTORY).glob("*.json"))]
+
+    recorded = {row["path"]: row for row in data["inputs"]}
+    owned = {relative for relative, _ in dossiers}
+    named = {relative: "dossier:" + dossier["dossier_id"] for relative, dossier in dossiers}
+    named.update({row["path"]: row["id"] for row in routing.get("act_slices", [])})
+    kept = [row["path"] for row in data["inputs"]
+            if row["path"] in owned or not row["path"].startswith(stages_owner.DIRECTORY + "/")]
+    data["inputs"] = []
+    for relative in dict.fromkeys([*kept, *(row["path"] for row in routing.get("act_slices", [])), *sorted(owned)]):
+        stamp = history.fingerprint(root, root / relative)
+        data["inputs"].append({**recorded.get(relative, {"id": named.get(relative, relative), "path": relative}),
+                               "sha256": stamp["sha256"], "byte_size": stamp["byte_size"]})
+
+    stages, owners, traditions = {}, {}, {}
+    snapshots = {row["dossier_id"]: row for row in data["dossier_snapshot"]}
+    data["dossier_snapshot"] = []
+    for _, dossier in dossiers:
+        identifier, rows = dossier["dossier_id"], dossier.get("stages", [])
+        data["dossier_snapshot"].append({
+            **snapshots.get(identifier, {"dossier_id": identifier}),
+            "title": dossier["title"],
+            **{status + "_stage_count": sum(r["status"] == status for r in rows) for status in ("documented", "provisional")},
+            "text_coverage_counts": dict(sorted(Counter(r["text_coverage"] for r in rows).items())),
+            "traditions": [{"id": r["id"], "label": r["label"]} for r in dossier.get("traditions", [])]})
+        for row in rows:
+            stages[row["id"]], owners[row["id"]] = row, identifier
+        for row in dossier.get("traditions", []):
+            traditions[row["id"]] = {"id": row["id"], "label": row["label"], "dossier_id": identifier}
+    data["canonical_traditions"] = [traditions[key] for key in sorted(traditions)]
+
+    counts, statuses = data["count_semantics"], Counter()
+    counts["presentation_groups"] = len(routing.get("presentation_groups", []))
+    for family, (_, candidate_table, coverage_table, table) in INVENTORIES.items():
+        candidates = {row["id"]: row for row in documents[family][candidate_table]}
+        inventory = {row["id"]: row for row in documents[family][coverage_table]}
+        empty = sorted(key for key, row in inventory.items() if not row.get("candidate_ids"))
+        counts[family + "_candidates"] = len(candidates)
+        counts["eastern_census_slots" if family == "eastern" else "western_coverage_trajectories"] = len(inventory)
+        counts[family + "_empty_candidate_slots_at_input"] = empty if family == "eastern" else len(empty)
+        for row in data[table]:
+            for witness in row.get("witnesses", []):
+                if witness.get("candidate_id") in candidates:
+                    bounds = history.chronology(candidates[witness["candidate_id"]])
+                    witness["start_year"], witness["end_year"] = (bounds["start"], bounds["end"]) if bounds else (None, None)
+            detail = row.get("dossier_coverage")
+            if not detail:
+                statuses["unspecified"] += 1
+                continue
+            statuses[detail.get("status", "unspecified")] += 1
+            declared = {family + ":" + key for key in row.get("candidate_ids", [])}
+            chosen = [key for key in detail.get("stage_ids", []) + detail.get("provisional_stage_ids", []) if key in stages]
+            chosen += [key for key, stage in stages.items() if stage["tradition_id"] in row.get("canonical_tradition_ids", [])
+                       or declared.intersection(stage.get("witness_ids", []))]
+            chosen = list(dict.fromkeys(chosen))
+            for field, status in (("stage_ids", "documented"), ("provisional_stage_ids", "provisional")):
+                if field in detail or any(stages[key]["status"] == status for key in chosen):
+                    detail[field] = [key for key in chosen if stages[key]["status"] == status]
+            known = {snapshot["dossier_id"] for snapshot in data["dossier_snapshot"]}
+            detail["dossier_ids"] = sorted({key for key in detail.get("dossier_ids", []) if key in known} | {owners[key] for key in chosen})
+            detail["text_coverage_counts"] = dict(sorted(Counter(stages[key]["text_coverage"] for key in chosen).items()))
+    data["validation"]["coverage_status_counts"] = dict(sorted(statuses.items()))
+
+    changes = list(differences(before, data))
+    if changes:
+        if checked_on:
+            data["checked_on"] = checked_on
+        path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    return changes
+
+
+def differences(before, after, location=""):
+    """Name each changed field; an identified row is addressed by its identity."""
+    if isinstance(before, dict) and isinstance(after, dict):
+        for key in dict.fromkeys([*before, *after]):
+            yield from differences(before.get(key), after.get(key), f"{location}.{key}".lstrip("."))
+    elif isinstance(before, list) and isinstance(after, list) and any(isinstance(row, dict) for row in before + after):
+        def identity(row):
+            return next((row[key] for key in ("id", "path", "dossier_id", "candidate_id") if row.get(key)), None)
+        left, right = ({identity(row): row for row in rows} for rows in (before, after))
+        for key in dict.fromkeys([*left, *right]):
+            yield from differences(left.get(key), right.get(key), f"{location}[{key}]")
+    elif before != after:
+        yield location
+
+
 def run(root=ROOT):
     return Audit(root).run()
 
@@ -404,8 +510,23 @@ def main(argv=None):
     parser = with_examples(argparse.ArgumentParser(description=__doc__), EXAMPLES[""])
     parser.add_argument("--root", type=Path, default=ROOT, help="repository root (default: tool's repository)")
     parser.add_argument("--json", action="store_true", help="one deterministic compact JSON object")
+    parser.add_argument("--refresh", action="store_true",
+                        help="rewrite only the coverage audit's derived fields, list the changes, and stop; run again without it to audit")
+    parser.add_argument("--checked-on", metavar="DATE", help="with --refresh, the ISO date to record as checked_on when anything changed")
     args = parser.parse_args(argv)
+    if args.checked_on and not args.refresh:
+        parser.error("--checked-on requires --refresh")
     try:
+        if args.refresh:
+            changes = refresh(args.root, args.checked_on)
+            if args.json:
+                print(json.dumps({"v": 1, "status": "refreshed" if changes else "current", "changes": changes},
+                                 ensure_ascii=False, sort_keys=True, separators=(",", ":")))
+            else:
+                print(f"{COVERAGE}: " + (f"{len(changes)} derived field(s) refreshed" if changes else "already current"))
+                for change in changes:
+                    print("  " + change)
+            return 0
         payload = run(args.root)
     except Exception as error:
         message = str(error).replace(str(args.root.resolve()) + "/", "") or type(error).__name__

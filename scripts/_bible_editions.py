@@ -35,6 +35,7 @@ EDITIONS: dict[str, dict[str, object]] = {
         "psalm_titles": "numbered",
         "artifacts": "english-college-of-douay/douay-rheims-bible/editions"
         "/challoner-gutenberg-1581/artifacts",
+        "verse_aliases_artifact_id": "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-aliases-b7bc6a5c",
     },
     # The other electronic Douay-Rheims. It is registered as a textual control
     # on the Challoner e-text, not as a second reading text, and it is offered
@@ -54,7 +55,7 @@ EDITIONS: dict[str, dict[str, object]] = {
         "psalm_titles": "numbered",
         "artifacts": "english-college-of-douay/douay-rheims-bible/editions"
         "/american-1899-ebible/artifacts",
-        "verse_aliases_artifact_id": "artifact.english-college-of-douay.douay-rheims-bible.american-1899-ebible.verse-aliases-6aa4a25e",
+        "verse_aliases_artifact_id": "artifact.english-college-of-douay.douay-rheims-bible.american-1899-ebible.verse-aliases-47dfc49e",
     },
     "clementine-vulgate": {
         "rank": 20,
@@ -85,7 +86,7 @@ EDITIONS: dict[str, dict[str, object]] = {
         "psalter": "gallican",
         "psalm_titles": "numbered",
         "artifacts": "felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts",
-        "verse_aliases_artifact_id": "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-aliases-d8a95b4d",
+        "verse_aliases_artifact_id": "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-aliases-9faa4ed4",
         "book_index_artifact_id": "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.book-index-c15f4757",
     },
     "king-james-version": {
@@ -154,7 +155,7 @@ EDITIONS: dict[str, dict[str, object]] = {
         "psalm_titles": "numbered",
         "artifacts": "ronald-conte/catholic-public-domain-version/editions"
         "/sacredbible-original-web-2026-07-31/artifacts",
-        "verse_aliases_artifact_id": "artifact.ronald-conte.catholic-public-domain-version.sacredbible-original-web-2026-07-31.verse-aliases-31d31383",
+        "verse_aliases_artifact_id": "artifact.ronald-conte.catholic-public-domain-version.sacredbible-original-web-2026-07-31.verse-aliases-b44cdf95",
     },
     "revised-version-1895": {
         "rank": 50,

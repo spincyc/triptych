@@ -3,7 +3,8 @@
 Normalized YAML indexes of Roman-rite mass formularies and their ordered
 propers, one directory per calendar and one `propers.yaml` in each. That file's
 `sections` map is the single canonical mass list, labeled by kind
-(`christological`, `marian`, `sanctoral`, `seasonal`). There is no other copy: a
+(`christological`, `marian`, `sanctoral`, `seasonal`, `common`), with `requiem`,
+`votive` and `occasional-prayers` for the Masses that no day appoints. There is no other copy: a
 top-level `masses` key duplicates the list and `check-calendar-masses` rejects
 it.
 `guidance/sources.md` owns the contract; this file records what is here and how
@@ -16,7 +17,30 @@ src/sources/calendars/
     propers.yaml        # every mass of the calendar: seasonal, marian,
   postconciliar/        # christological and sanctoral alike
     propers.yaml
+  roman-pre-1955/
+    propers.yaml        # departures from roman-1962
+    kalendarium.yaml    # the printed Kalendarium, day by day, with grades
 ```
+
+Beside each index stands `titles.yaml`: the Latin and English title of every
+Mass, each with its source and place, and the titles that could not be
+established. Change a displayed title there, not in `name`, which other files
+use as an identity. `check-calendar-masses` checks the table.
+
+Each directory also has a `rubrics.yaml`: the precedence rows, the bases and the
+rules of transfer and commemoration. Two of its blocks apply to every calendar.
+
+- `civil_years: {first, last, why}` states the years the reader offers.
+- `colours` gives each celebration its liturgical colour. `rules` is an ordered
+  list; the first rule that matches wins, and a celebration with no rule is an
+  error. A rule selects by `keys`, `key_matches`, `name_matches`, `kind` or `basis`,
+  states the colours in `uses`, and cites the book in `rule`. A use may carry
+  `part`, `optional` and `when`. `days` gives the colour of the days that have no Mass of
+  their own.
+
+`kalendarium.yaml` is one record per date: feast, grade and rank of person,
+octave, vigil and commemorations, with the pages read. `calendar-rubrics` takes
+the grade of each feast from it and refuses a dated Mass that it omits.
 
 ## Recension capability catalog
 
@@ -244,6 +268,35 @@ publishes only offsets, as `guidance/web-data.md` describes; the witness, its
 lines, the page record and `opens` stay on the source side. The 1962 Pentecost
 Sequence and Alleluia, their Lasance and Caswall English, are the first users.
 
+## A long rite may name its parts
+
+A Mass or service of many Propers may carry `part_titles`, one row for each
+part, in the order of its Propers:
+
+```yaml
+part_titles:
+- {before: First Prophecy, la: 'De lectionibus', en: 'The Lessons', from: heading, at: '1962 typical edition, printed p. 194, PDF 275'}
+```
+
+- `before` is the first Proper of the part. Its name must occur once in the Mass.
+- `la` is what the page calls the part and `en` a plain English form of it.
+- `from` says where the page has the words: `heading`, `running-head` or
+  `rubric`. Words from a rubric may stand in another case here, because the
+  rubric uses them inside a sentence. `at` is the page.
+
+The rows belong to the Mass and not to the Proper, so a text borrowed through
+`takes_from` does not bring the heading of its own rite with it. Only `la` and
+`en` are published, as `part_title` on the Proper.
+
+A rite that comes before a Mass is an entry of its own, with `ordinary_frame`
+`none`. Where one calendar states both, the Mass names the rite in
+`preceding_service`. A recension that inherits the Mass names it on the rite
+instead, in `precedes`; the base's `preceding_service` then gives way.
+
+A service that names the inherited Mass it `precedes` may also carry
+`precedes.takes`, a list of Propers which the base calendar holds inside that
+Mass and this book prints in the service. They then stand only in the service.
+
 ## Latin provenance and publication
 
 The Latin `text` in this index is a transcription lead. Its presence does not
@@ -372,7 +425,7 @@ stands_before:
   basis: The source record establishes this difference at that station.
   also:
   - departure: unrecorded
-    act: editio-typica-1962
+    act: a-later-act
     basis: The later station inventories the difference but no causal act was found.
 ```
 
@@ -830,10 +883,12 @@ ordinary_frame:
   basis: The source identifies this service as a liturgical action, not a Mass.
 ```
 
-`applicability: none` means there is no Mass frame to borrow, as on Good
-Friday. `applicability: unavailable` means the rite includes a Mass but the
-repository has not modeled a frame that can seat it honestly, as when a Vigil,
-its specialized Mass boundary, and a following Hour remain one bundled entry.
+`applicability: none` means there is no Mass frame to borrow, as for the
+Absolution or a set of prayers said in another Mass. `applicability:
+unavailable` means the rite includes a Mass but the repository has not modeled
+a frame that can seat it honestly, as when a Vigil, its specialized Mass
+boundary, and a following Hour remain one bundled entry. A rite whose order is
+known takes neither: declare it in the Ordinary inventory as described below.
 Both explicit states require a nonempty source-grounded `basis`; consumers fail
 closed and suppress the generic Ordinary. Do not mark a Mass `none` merely
 because blessings, processions, extra lessons, or another exceptional Proper
@@ -844,8 +899,9 @@ Wednesdays, both forms of each Ember Saturday, and Wednesday of the fourth
 week of Lent. Each `[[lesson_frames]]` entry identifies a Mass and form,
 the consecutive Proper occurrences following the Kyrie, the prayer following
 the greeting, and the final reading and chants. The printed locus establishes
-the posture cues and whether the Gloria intervenes. The calendar of the 1920 typical edition
-has its own `withheld_frames` entries at these coordinates.
+the posture cues and whether the Gloria intervenes. The Ordinary of the 1920 typical edition
+declares its own rows, without the shorter forms, which its book does not print. Its
+calendar names those under `withheld_frames` with `absent_from_book: true`.
 
 A fully seated special 1962 Mass can declare `full` with its source basis.
 The corresponding `special_mass_frames` entry in the Ordinary inventory
@@ -854,6 +910,28 @@ individual Mass and form. A seat selects each Proper by name and, for a
 repeated name, its one-based occurrence. An opening group may precede
 the first Ordinary section heading. The producer validates the groups
 against the authored formulary and the available Ordinary elements.
+
+The postconciliar Missal's Palm Sunday, Chrism Mass, Evening Mass of the Lord's
+Supper, Celebration of the Passion, Easter Vigil, extended Vigil of Pentecost,
+Ash Wednesday and 2 February are declared the same way. A frame may also carry:
+
+- `[[special_mass_frames.parts]]`: a part of the rite that the common Order
+  does not have, with `key`, `name`, exactly one of `before` and `after` (an
+  element of the common Order, said that day or not), and optionally
+  `direction`, `latin_incipit`, `missal_number`, `speaker`, `kind` and
+  `alternatives`. Its address is `<mass>/<key>`, and a seat may use it as
+  `anchor`. A part whose text is not carried states all three of
+  `absent_latin`, `absent_english` and `absent_spanish` with the inventory's own
+  reasons; a part that is an action states none.
+- `[[special_mass_frames.sections]]`: the rite's own divisions, each with `key`,
+  `name`, `first` and `last`, where the common headings do not fit it.
+- `[special_mass_frames.directions]`: one plain sentence for an element, shown
+  under its heading on that day.
+
+Where the book makes a part depend on the place (baptisms or none, the washing
+of feet or none, three ways to enter on Palm Sunday), every branch stands with
+its condition in the `direction`; none is dropped silently. Directions are this
+project's own short statements of what the rubrics order, not their words.
 
 ## A formulary may appoint the Ordinary's variables
 
@@ -886,7 +964,141 @@ them from every inherited mass and applies only the recension's top-level
 `attested_appointments`: a mass key mapped to variables, or `forms` mapped to a
 form id and its variables. Each entry cites the recension's own witness.
 
+A recension does not inherit its base's seasonal, optional or replacing rules
+for a proper either. Such a place is marked and its page stops, until the
+recension's `stated_proper_rules` states what its own book appoints:
+
+```yaml
+stated_proper_rules:
+- mass: commune-virginum-1
+  form_id: main
+  compared_with: <sha256>   # the base's rules at exactly these places
+  fact: roman-pre-1955-common-chant-regime
+  basis: "what the recension's own book prescribes, with its pages"
+  places:
+  - {proper: Gradual, occurrence: 1, in: [advent, regular, tract]}
+```
+
+Each place states one of four things. `in` lists the values of the entry's
+`fact` at which it is said, and a season is that of the day of celebration.
+`choice: true` keeps it in a group of alternatives with no season. `always:
+true` appoints it at every season. `appointed: false` drops it. `occurrence`
+counts the base's places of that name, so only the last place of a name can be
+dropped. A group of alternatives is stated whole, in one entry, by season or by
+choice. A place whose words differ is a native entry, never `appointed: false`.
+If the base's rule changes, `compared_with` no longer matches and loading stops.
+Compare the two books again, then take the new value from the message.
+
 A dated span in the Ordinary inventory may name a `weekday`.
+
+## A closing Alleluia may be left unsaid after Septuagesima
+
+Some antiphons end in an Alleluia which the book itself directs to be left out
+after Septuagesima. The antiphon is held as printed. A calendar's
+`unsaid_closing_alleluias` holds the direction:
+
+```yaml
+unsaid_closing_alleluias:
+  unsaid: {anchor: easter, from: -63, to: -1}
+  locus: "the book"
+  directions:
+  - la: "the direction in the book's words"
+    en: "..."
+    es: "..."
+    places:
+    - {mass: commune-unius-martyris-4, form_id: main, proper: Offertory, occurrence: 1, page: 817}
+```
+
+Each place is where the book prints the direction, and `page` is the PDF page.
+A direction may have `said`, the days that have the Alleluia, where a Mass
+prints the borrowed antiphon with "(T. P. Alleluia.)".
+`printed` keeps a misprint of the book that `la` corrects. A Mass that takes the
+antiphon from a listed place follows it. The English and Spanish directions are
+the project's. A recension states its own table and does not inherit its base's.
+
+The structure marks the closing words of the Latin and of each translation with
+the `unsaid` span of the Order of Mass inventories. A dated Mass leaves them out
+on those days. A view with no date shows the antiphon as printed, under the
+direction. Loading stops if the antiphon does not close in one plain Alleluia,
+so one printed `(T. P. Alleluia.)` cannot be listed. The words a recension takes
+from its base may have the brackets; building the structure stops if its own
+Latin has them. A translation may have them, or a plain Alleluia, but not none.
+
+## A printed alternative the day settles
+
+A Missal leaves small choices to the priest's eye. A calendar keeps them as
+printed. `scripts/_said_words.py` marks them beside the words, by rule, when the
+structure is built, and a reader says what the day or the Mass settles:
+
+- `(T. P. Alleluia.)` and its English forms: said from the Mass of the Easter
+  Vigil to the end of Eastertide, with no label and no brackets. On other days
+  it is not there.
+- "Ps. 64, 2-3." inside a chant: a printed label, never part of the words.
+- "V. Glory." or "℣. Gloria Patri." at the end of an Introit: the whole Gloria
+  Patri. An Introit without it, as in Passiontide, gets none.
+- `N.` in a prayer: the saint of the Mass, in the case the sentence asks for.
+- `(Martyrem tuum atque)` and "bishop (or confessor)": settled by the Latin
+  title of the Mass.
+- `solemnitatem (commemorationem)`: the first word when the Mass is said, the
+  second when it is commemorated.
+- "Secret (Pro Martyre tantum)": headed "Secret" in a Mass that takes this one
+  from a Common.
+
+`saint-names.yaml` holds the names. A Mass has its English name, and each Latin
+form that its prayers need with the page that prints it. Loading stops if a name
+is not in the title of its Mass. Add a form only from a printed page. Where the
+form is not held, or the name is open, as for the Pope or in a Common, `N.`
+stays and the page says what it stands for.
+
+Two options of a Common set may be one prayer, with and without the words said
+only in one place. The group then has `place_words`:
+
+```yaml
+place_words:
+  shown: anniversary-in-church
+  without: anniversary-outside-church
+  locus: "the book that prints the direction"
+  direction: {la: "in the book's words", en: "...", es: "..."}
+```
+
+A Mass that leaves the group `unresolved` shows the prayer of `shown`, with the
+words that `without` lacks in brackets, under the direction.
+`check-calendar-masses` stops if the two differ in more than one group of words.
+
+## What people call a Mass
+
+A reader looks for "wedding", and the Missal prints "Missa votiva pro sponsis".
+`everyday-names.yaml` gives the everyday words and, for each missal, the Masses
+they mean: Mass keys, or `kind` for every Mass of one kind, the most likely
+first. `scripts/_everyday_names.py` reads it for the search of the Missals and
+stops at a Mass, a missal or a sentence that does not exist. The words help to
+find a Mass; they never rename it or give it to a day.
+
+`not_here` is for a Mass that the missal has and this library does not hold yet,
+such as the wedding Mass of the present Missal. The search and the list of
+Masses then show that sentence and offer the older missals' Masses under their
+own names. When the Mass comes, give its key and take the sentence away.
+
+## Helping a reader to choose
+
+The Commons, and the Masses that no day appoints, are put together by the reader:
+the Missal offers several readings for one place. `reading-hints.yaml` says in a
+few plain words what each of them is about, keyed by the reference as the
+calendar writes it. The words are this project's own and not the headings of the
+Lectionary. When a reading joins such a choice, add its hint; a place where one
+reading has none sets out every text instead of a list.
+`scripts/_reading_hints.py` reads the file.
+
+```yaml
+reader_notes:
+- words: These are some of the readings of this Common. The Lectionary has more, and any of them may be chosen.
+  locus: Ordo Lectionum Missae (1981), 71 and 83
+```
+
+`reader_notes`, on a section or on a Mass, are the plain sentences a reader needs
+before choosing: when such a Mass may be said, or that the book offers more than
+stands here. `locus` is the place in the book that says so. The notes of a section
+stand on all its Masses, before a Mass's own.
 
 ## A form may be celebrated on the evening before
 
@@ -1037,8 +1249,57 @@ no correspondence recorded is refused: left out of every index and reported
 unresolved. That is deliberate. A missing passage is a question; a plausible
 wrong one is an answer, and this defect is what answering wrongly looks like.
 
+Where a book's Vulgate renders another ancient text, no verse can be named that
+carries the cited words, and a row above would only force one. The calendar says
+so instead, once per book, in a top-level list:
+
+```yaml
+citation_recensions:
+- book: Tobit
+  numbering: vulgate           # the Bibles this is true of
+  note: This Bible's Tobit was translated from another ancient text...
+```
+
+The passage is still served as cited, and every citation of the book carries
+the note under `recension`, by addressing, for the reader to print beside it. A
+book nothing cites is an error.
+
+Psalms go through the concordance alone. Where the Lectionary counts a psalm's
+verses otherwise than the concordance does, the calendar names the same words in
+the concordance's count, and every Bible is then reached as usual:
+
+```yaml
+psalm_verse_counts:
+  reason: The Lectionary counts these psalms as the Nova Vulgata does...
+  citations:
+    Psalm 11:4, 5, 7: Psalm 11:5, 6, 8   # as printed: as the concordance counts
+```
+
+Both sides must be the same psalm, and a citation nothing makes is an error.
+
+Two inventories stand behind these lists. `scripts/_citation_numbering.py`
+compares, for every citation of the three calendars, the words the offered
+Bibles actually print, and `citation-numbering-review-v1.toml` answers each
+place where they part. A new finding with no row fails the tests.
+
 These entries resolve text. They do not settle the collation question of which
 numbering the file should print, which stays an `open_collation_items` entry.
+
+## Facts a Mass's readings carry from an inventory
+
+Two facts about the postconciliar readings are kept beside the calendar, in
+`src/sources/inventories/`, because each was read through one book in one pass.
+`mass-propers` refuses either file when it falls out of step with the calendar.
+
+- `postconciliar-memorial-readings-v1.toml` says which readings a memorial must
+  have. The rest are suggestions, and the weekday's are read by default. Every
+  memorial needs a ruling. The structure carries it on the Mass as
+  `memorial_readings`.
+- `postconciliar-psalm-responses-v1.toml` gives the verse each responsorial
+  psalm's response is taken from, as a citation and never as wording. Every
+  appointed psalm needs a row or a reason. A row read outside the 1981 book
+  names its `source`, listed at the end of the file. The structure carries it on
+  the psalm's citation as `response`.
 
 ## Validating
 
@@ -1061,39 +1322,47 @@ owns the canon. Both run inside `make check` and need PyYAML
 
 | Calendar | Section | Masses | Propers | Masses holding only placeholders |
 | --- | --- | ---: | ---: | ---: |
-| Roman Missal, 1920 typical edition | seasonal | 10 | 69 | 0 |
-| Roman Missal, 1920 typical edition | marian | 1 | 0 | 0 |
-| Roman Missal, 1920 typical edition | sanctoral | 18 | 39 | 0 |
-| Roman Missal, 1962 typical edition | seasonal | 128 | 1440 | 0 |
+| Roman Missal, 1920 typical edition | seasonal | 21 | 221 | 0 |
+| Roman Missal, 1920 typical edition | marian | 6 | 21 | 0 |
+| Roman Missal, 1920 typical edition | sanctoral | 87 | 143 | 0 |
+| Roman Missal, 1920 typical edition | requiem | 10 | 36 | 0 |
+| Roman Missal, 1920 typical edition | votive | 20 | 0 | 0 |
+| Roman Missal, 1920 typical edition | occasional-prayers | 26 | 6 | 0 |
+| Roman Missal, 1962 typical edition | seasonal | 128 | 1451 | 0 |
 | Roman Missal, 1962 typical edition | christological | 8 | 103 | 0 |
-| Roman Missal, 1962 typical edition | marian | 18 | 169 | 0 |
-| Roman Missal, 1962 typical edition | sanctoral | 307 | 1721 | 0 |
+| Roman Missal, 1962 typical edition | marian | 19 | 180 | 0 |
+| Roman Missal, 1962 typical edition | sanctoral | 307 | 1751 | 0 |
 | Roman Missal, 1962 typical edition | common | 30 | 382 | 0 |
-| Roman Missal, 2002 third typical edition, 2008 emended reprint | seasonal | 390 | 2860 | 0 |
-| Roman Missal, 2002 third typical edition, 2008 emended reprint | christological | 7 | 96 | 0 |
-| Roman Missal, 2002 third typical edition, 2008 emended reprint | marian | 14 | 99 | 0 |
-| Roman Missal, 2002 third typical edition, 2008 emended reprint | sanctoral | 201 | 1229 | 0 |
-| Roman Missal, 2002 third typical edition, 2008 emended reprint | common | 7 | 390 | 0 |
+| Roman Missal, 1962 typical edition | requiem | 29 | 120 | 0 |
+| Roman Missal, 1962 typical edition | votive | 36 | 400 | 0 |
+| Roman Missal, 1962 typical edition | occasional-prayers | 49 | 148 | 0 |
+| Roman Missal, 2002 third typical edition, 2008 emended reprint | seasonal | 390 | 2883 | 0 |
+| Roman Missal, 2002 third typical edition, 2008 emended reprint | christological | 7 | 104 | 0 |
+| Roman Missal, 2002 third typical edition, 2008 emended reprint | marian | 14 | 109 | 0 |
+| Roman Missal, 2002 third typical edition, 2008 emended reprint | sanctoral | 201 | 1235 | 0 |
+| Roman Missal, 2002 third typical edition, 2008 emended reprint | common | 7 | 1008 | 0 |
+| Roman Missal, 2002 third typical edition, 2008 emended reprint | votive | 9 | 129 | 0 |
 | Roman Missal, 2002 third typical edition, 2008 emended reprint | weekday-orations | 2 | 6 | 0 |
 
 | Calendar | Rank | Entries | Celebrations |
 | --- | --- | ---: | ---: |
-| Roman Missal, 1920 typical edition | (no rank) | 7 | 7 |
-| Roman Missal, 1920 typical edition | Comm. | 4 | 4 |
-| Roman Missal, 1920 typical edition | Duplex | 3 | 3 |
-| Roman Missal, 1920 typical edition | Duplex II classis | 2 | 2 |
-| Roman Missal, 1920 typical edition | Duplex majus | 1 | 1 |
+| Roman Missal, 1920 typical edition | (no rank) | 68 | 68 |
+| Roman Missal, 1920 typical edition | Comm. | 3 | 3 |
+| Roman Missal, 1920 typical edition | Duplex | 8 | 8 |
+| Roman Missal, 1920 typical edition | Duplex I classis | 1 | 1 |
+| Roman Missal, 1920 typical edition | Duplex II classis | 8 | 8 |
+| Roman Missal, 1920 typical edition | Duplex majus | 16 | 16 |
 | Roman Missal, 1920 typical edition | I | 1 | 1 |
 | Roman Missal, 1920 typical edition | II | 1 | 1 |
-| Roman Missal, 1920 typical edition | III | 3 | 3 |
-| Roman Missal, 1920 typical edition | Semiduplex | 2 | 2 |
-| Roman Missal, 1920 typical edition | Simplex | 5 | 5 |
-| Roman Missal, 1962 typical edition | (no rank) | 93 | 93 |
+| Roman Missal, 1920 typical edition | III | 4 | 4 |
+| Roman Missal, 1920 typical edition | Semiduplex | 19 | 19 |
+| Roman Missal, 1920 typical edition | Simplex | 41 | 41 |
+| Roman Missal, 1962 typical edition | (no rank) | 207 | 207 |
 | Roman Missal, 1962 typical edition | Comm. | 104 | 104 |
 | Roman Missal, 1962 typical edition | I | 37 | 37 |
-| Roman Missal, 1962 typical edition | II | 46 | 47 |
+| Roman Missal, 1962 typical edition | II | 47 | 48 |
 | Roman Missal, 1962 typical edition | III | 211 | 211 |
-| Roman Missal, 2002 third typical edition, 2008 emended reprint | (no rank) | 396 | 394 |
+| Roman Missal, 2002 third typical edition, 2008 emended reprint | (no rank) | 405 | 403 |
 | Roman Missal, 2002 third typical edition, 2008 emended reprint | All Souls commemoration | 1 | 1 |
 | Roman Missal, 2002 third typical edition, 2008 emended reprint | Feast | 24 | 24 |
 | Roman Missal, 2002 third typical edition, 2008 emended reprint | Memorial | 69 | 69 |
@@ -1102,20 +1371,20 @@ owns the canon. Both run inside `make check` and need PyYAML
 
 | Measure | Roman Missal, 1920 typical edition | Roman Missal, 1962 typical edition | Roman Missal, 2002 third typical edition, 2008 emended reprint |
 | --- | ---: | ---: | ---: |
-| Masses | 29 | 491 | 621 |
-| Propers | 108 | 3815 | 4680 |
+| Masses | 170 | 606 | 630 |
+| Propers | 427 | 4535 | 5474 |
 | — named `Placeholder` | 0 | 0 | 0 |
-| — inside a `forms` block | 0 | 214 | 639 |
+| — inside a `forms` block | 0 | 214 | 1329 |
 | — carrying a `cycles` mapping | 0 | 0 | 306 |
 | — carrying a `weekday_cycles` mapping | 0 | 0 | 410 |
 | Masses holding only placeholders | 0 | 0 | 0 |
-| Masses taking a formulary from another entry | 3 | 166 | 0 |
-| Propers taking their text from another entry | 37 | 109 | 51 |
-| Propers that are not placeholders | 108 | 3815 | 4680 |
-| — of those, scripture-bearing | 46 | 2296 | 3061 |
-| Encoded passages | 55 | 2787 | 4040 |
-| Distinct books cited | 20 | 58 | 73 |
-| Distinct slot names | 33 | 143 | 117 |
+| Masses taking a formulary from another entry | 30 | 202 | 0 |
+| Propers taking their text from another entry | 65 | 289 | 754 |
+| Propers that are not placeholders | 427 | 4535 | 5474 |
+| — of those, scripture-bearing | 174 | 2482 | 3083 |
+| Encoded passages | 218 | 3064 | 4065 |
+| Distinct books cited | 29 | 59 | 73 |
+| Distinct slot names | 153 | 189 | 117 |
 
 Counted from `src/sources/calendars/*/propers.yaml` and written here by
 `tools/mass-propers census --write`, which is the only thing that writes the

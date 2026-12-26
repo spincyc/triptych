@@ -106,7 +106,7 @@ class PentecostSeptemberEmberTests(unittest.TestCase):
             if group == "entries":
                 mass, form, proper, occurrence = key
                 old_key = source_batch.canonical((mass, form, proper, "all", occurrence))
-                broken["untranslated"].append(self.historical_english["rows"][old_key])
+                broken.setdefault("untranslated", []).append(self.historical_english["rows"][old_key])
             else:
                 changed = copy.deepcopy(entry)
                 changed["reason"] = {"kind": "witness-gap"}

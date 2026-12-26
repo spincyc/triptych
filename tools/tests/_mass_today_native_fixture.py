@@ -18,6 +18,7 @@ from unittest.mock import patch
 ROOT = Path(os.environ.get("TRIPTYCH_REVIEW_ROOT", Path(__file__).resolve().parents[2]))
 sys.path.insert(0, str(ROOT / "tools/tests"))
 from _product_data import browser_data_root
+from _gzip_packs import read_json_or_gz
 
 
 def load_today():
@@ -46,7 +47,7 @@ class NativeTodayFixture:
 
     def derive(self, date):
         if date not in self.derived:
-            year = json.loads((self.data / f"structure/calendar/roman-1962/{date[:4]}.json").read_text())
+            year = read_json_or_gz(self.data / f"structure/calendar/roman-1962/{date[:4]}.json.gz")
             harness = "const fs=require('fs'),m=require(process.argv[1]);process.stdout.write(JSON.stringify(m.derive(JSON.parse(fs.readFileSync(0,'utf8')))));"
             done = subprocess.run(["node", "-e", harness, self.model], cwd=ROOT,
                 input=json.dumps({"date": date, "year": year, "rubrics": self.rubrics}), capture_output=True, text=True, check=True)

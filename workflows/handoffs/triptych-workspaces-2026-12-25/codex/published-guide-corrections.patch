@@ -1,0 +1,782 @@
+--- a/src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/research/source-dispositions.toml
++++ b/src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/research/source-dispositions.toml
+@@ -320,7 +320,7 @@
+ [[sources]]
+ id = "chrysostom-first-corinthians-9"
+ binding_index = 28
+-binding_sha256 = "0d046c65d5d6b22622fca40a381b06a26b0736aa0e1af087b745563693f82f99"
++binding_sha256 = "d4f980251632f92f5712498f6072139b544d1928a8351c9a90b79021a93bb826"
+ source_id = "segment.john-chrysostom.homilies-on-first-corinthians.ccel-web-2026-09-28.complete-first-corinthians"
+ source_fingerprint = "sha256:4b7c994acd79c1d7ba0a93aed86c70b377d4ce6d05ad8cdbf20d7dd465b792ed"
+ locus = "Homily XXII §§3–5."
+--- a/src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/90-apparatus.tex
++++ b/src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/90-apparatus.tex
+@@ -25,8 +25,8 @@
+ The historical texts retain their own rights. The study has no
+ ecclesiastical approval.
+ 
+-Gregory preached on this Gospel for Septuagesima at the basilica
+-of St.\ Lawrence. His homily identifies the occasion and Gospel.
++This Gospel opens Gregory's homily for Septuagesima Sunday
++at the basilica of St.\ Lawrence.
+ The comparisons across the Mass are the author's. The other
+ commentators cited here explain individual passages or draw on
+ them in treating another question. The survey of Latin and Greek
+@@ -77,7 +77,7 @@
+ and \url{https://ccel.org/ccel/schaff/npnf112.html}.
+ \item \textbf{St.\ Gregory the Great.} \work{Homiliae in Evangelia}
+ (Homilies on the Gospels), XIX, heading and sections 1--6.
+-Latin transcription credited to Gregorius Magnus and Mizardellorsa,
++Latin text by Gregorius Magnus, with contributions to the digital edition by Mizardellorsa,
+ \href{https://la.wikisource.org/wiki/Homiliarum_in_Evangelia}{Wikisource},
+ \href{https://creativecommons.org/licenses/by-sa/3.0/}{CC BY-SA 3.0}.
+ \item \textbf{St.\ Thomas Aquinas.} \work{Commentary on Matthew},
+--- a/src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/40-perseverance.tex
++++ b/src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/40-perseverance.tex
+@@ -131,7 +131,7 @@
+ God's commandments. Gregory, who understands the vineyard as
+ the Church, asks who is actually doing any work in it. To
+ judge by how many people have come to church on Septuagesima,
+-the vineyard seems full of workers. They fill the church. Gregory can hear their voices confess Christ.
++the vineyard seems full of workers. They fill the church. All their voices confess Christ, Gregory says.
+ He asks how many lives would tell him the same thing. Someone
+ who spends his whole life pursuing his own interests can be
+ standing idle all day. Among the signs of a worker Gregory
+@@ -209,8 +209,8 @@
+ Bellarmine says a man who does not know his illness will
+ never seek a remedy. A man who knows only his illness will
+ despair of a cure. In the Tract the servant can wait for
+-God because he knows his mercy. Augustine calls the law for
+-which he waits a law of love. It forgives the past and warns
++God because he knows his mercy. For Augustine the law that gives him
++reason to wait for God is the law of love. It forgives the past and warns
+ us about the future. God's word can seem like the adversary
+ with whom Jesus tells us to make peace on the road. When we
+ begin to take delight in doing what God commands, we can walk
+--- a/src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/sections/90-apparatus.tex
++++ b/src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/sections/90-apparatus.tex
+@@ -6,7 +6,7 @@
+ 
+ The Latin follows the Vatican typical edition of 1962, \emph{Dominica in Sexagesima}, compared with the Ratisbon Missal of 1862. Ligatures are expanded and stress accents omitted. The historical English is for study. The Epistle in Lasance and Walsh continues through the escape from Damascus despite a misprint in the heading on p. 207. The earlier Latin, the biblical texts and the cited ordinary pages of Lasance and Walsh are in the public domain in the United States. They remain outside the license for the study.
+ 
+-The two interpretations of the Mass draw on the commentators cited below. Gregory preached on the Gospel at St Paul's. Anthony explicitly related the Introit and the beginning of the Epistle to the sower. The explanations of the prayers rest on the Missal itself. For the comparison of texts see \texttt{propers/verified.md}. The wider survey of commentaries and its limits are in \texttt{research/scope.md}. This companion to the hand missal has no ecclesiastical approval.
++The two interpretations of the Mass draw on the commentators cited below. Gregory's homily for Sexagesima at St Paul's takes up this Gospel. Anthony explicitly related the Introit and the beginning of the Epistle to the sower. The explanations of the prayers rest on the Missal itself. For the comparison of texts see \texttt{propers/verified.md}. The wider survey of commentaries and its limits are in \texttt{research/scope.md}. This companion to the hand missal has no ecclesiastical approval.
+ 
+ \section{References}
+ 
+@@ -19,7 +19,7 @@
+ \item \textbf{John Chrysostom.} \work{Homilies on Second Corinthians}, XXIV, §2, XXV, §2, and XXVI, §§1--5. Translation by Ashworth, revised by Chambers, \work{Nicene and Post-Nicene Fathers}, first series, vol. XII. \url{https://ccel.org/ccel/s/schaff/npnf112/cache/npnf112.txt}.
+ \item \textbf{Thomas Aquinas.} \work{In omnes Pauli epistolas commentaria}, Dessain, 1857, vol. II, on Second Corinthians, p. 113 and chapter 12, lecture 3, pp. 129--132. \url{https://archive.org/details/divithomaquinat02aquigoog}.
+ \item \textbf{Robert Bellarmine.} \work{A Commentary on the Book of Psalms}, translated and abridged by John O'Sullivan, 1866. The numbers of the explanations in this edition sometimes differ from the verse numbers in the Missal. Psalm 16, explanations 5--7, Psalm 42, explanation 4, Psalm 43, explanations 1 and 20--24, Psalm 59, explanations 2--4, and Psalm 82, explanations 13 and 16--18. \url{https://www.ecatholic2000.com/bellarmine/commentary-on-psalms.shtml}.
+-\item \textbf{Gregory the Great.} \work{Homilies on the Gospels}, XV, §§1--5, on Sexagesima. Latin edition at Wikisource, Gregorius Magnus and Mizardellorsa, \href{https://creativecommons.org/licenses/by-sa/3.0/}{CC BY-SA 3.0}. \url{https://la.wikisource.org/wiki/Homiliarum_in_Evangelia}.
++\item \textbf{Gregory the Great.} \work{Homilies on the Gospels}, XV, §§1--5, on Sexagesima. Latin text by Gregorius Magnus, with contributions to the Wikisource edition by Mizardellorsa, \href{https://creativecommons.org/licenses/by-sa/3.0/}{CC BY-SA 3.0}. \url{https://la.wikisource.org/wiki/Homiliarum_in_Evangelia}.
+ \item \textbf{Cyril of Alexandria.} \work{Commentary on Luke}, Sermon XLI on the sower, pp. 162--166. R. Payne Smith's English translation from the Syriac, 1859, in Roger Pearse's edition. \url{https://www.tertullian.org/fathers/cyril_on_luke_04_sermons_39_46.htm}.
+ \item \textbf{Anthony of Padua.} \work{Sermons for Sundays and Festivals}, Sexagesima, §§1--3 and 6--12. English translation by S. R. P. Spilsbury. \url{https://mothersforpriests.org/wp-content/uploads/2024/10/st.-anthony-of-padua-the-sermons-of-download-pdf.pdf}.
+ \end{itemize}
+--- a/src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/research/interpretations.md
++++ b/src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/research/interpretations.md
+@@ -1,6 +1,6 @@
+ # Two readings of Sexagesima
+ 
+-The [source audit](scope.md) identifies the editions, native numbering, and evidence for each author. Both whole-Mass arguments below are editorial. Only Anthony explicitly aligns this Introit, Paul’s opening and the sower. Gregory supplies direct preaching at the station. Their interpretations are evidence for what they expounded. Neither speaks for all eleven appointments of 1962.
++The [source audit](scope.md) identifies the editions, native numbering, and evidence for each author. Both whole-Mass arguments below are editorial. Only Anthony explicitly aligns this Introit, Paul’s opening and the sower. Gregory supplies a homily for this station. Their interpretations are evidence for what they expounded. Neither speaks for all eleven appointments of 1962.
+ 
+ ## I. What does Paul’s protection secure when his own prayer fails to remove the sting?
+ 
+--- a/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/sections/30-equal-wage.tex
++++ b/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/sections/30-equal-wage.tex
+@@ -70,8 +70,8 @@
+ A juicio del Crisóstomo, eso basta para explicar por qué Jesús puso la
+ queja en su boca (\emph{Sobre Mateo}, LXIV, 3–4).
+ 
+-San Gregorio Magno predicó sobre esta parábola en la basílica de san
+-Lorenzo un domingo de Septuagésima. A él también lo detiene la
++San Gregorio Magno comenta esta parábola en su homilía para el domingo de
++Septuagésima en la basílica de san Lorenzo. A él también lo detiene la
+ murmuración.
+ 
+ \begin{spanishwitness}{San Gregorio Magno, Homilías sobre los Evangelios, XIX, 4. Versión de Sabbatismus}{gregorio-4}
+--- a/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/sections/concise/10-commentary.tex
++++ b/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/sections/concise/10-commentary.tex
+@@ -103,8 +103,8 @@
+ \subsection{Quién llegó a tiempo a la viña}
+ 
+ Los obreros de la última hora dicen que nadie los ha contratado (Mt 20,
+-7). San Gregorio Magno predicó sobre este Evangelio un domingo de
+-Septuagésima en la basílica de san Lorenzo. Para él la viña es la Iglesia
++7). San Gregorio Magno explica este Evangelio en su homilía para el domingo
++de Septuagésima en la basílica de san Lorenzo. Para él la viña es la Iglesia
+ universal desde el justo Abel. Las salidas del dueño en busca de obreros
+ corresponden a las distintas edades en que Dios envió predicadores a su
+ pueblo. Gregorio reconoce en la respuesta de los últimos la situación de
+--- a/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/research/scope.md
++++ b/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/research/scope.md
+@@ -142,7 +142,7 @@
+ autor se presenta como comentarista de estas cuatro piezas.
+ 
+ El segundo recorrido se hizo por obra y unidad completa, incluido el
+-encabezamiento de san Gregorio. Dice que predicó al pueblo en la basílica
++encabezamiento de san Gregorio. El título sitúa la homilía en la basílica
+ del mártir Lorenzo el domingo de Septuagésima. La lectura que encabeza
+ la homilía coincide en Mt 20, 1-16, incluido *pauci vero electi*. Ni la
+ estación coincidente ni el comentario certifican las restantes diez piezas
+--- a/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/source-bindings.toml
++++ b/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/source-bindings.toml
+@@ -308,7 +308,7 @@
+ 
+ [[bindings]]
+ source_id = "artifact.thomas-aquinas.super-matthaeum-reportatio-petri-de-andria.1951-turin-corpusthomisticum-web-2026-10-26.cma01-2e3882cd"
+-loci = ["Super Matthaeum*, cap. 2, lect. 1–3 [87330–87332], en particular la tercera"]
++loci = ["Super Matthaeum, cap. 2, lect. 1–3 [87330–87332], en particular la tercera"]
+ role = "reception"
+ states = ["cataloged", "acquired", "inspected"]
+ context = "La estrella y la Ley, la alegría recobrada y los tres actos de reverencia."
+--- a/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/source-dispositions.toml
++++ b/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/source-dispositions.toml
+@@ -474,10 +474,10 @@
+ [[sources]]
+ id = "tomas-mateo-2"
+ binding_index = 39
+-binding_sha256 = "cfbe3b3be38f5736adc08d1eae6b8f25628f937fdbb108bee2e7a10d3b550bca"
++binding_sha256 = "70931610c6f0f4a4226a75b3d4b86f252a00e9b2dfa78afb85529003df5ed912"
+ source_id = "artifact.thomas-aquinas.super-matthaeum-reportatio-petri-de-andria.1951-turin-corpusthomisticum-web-2026-10-26.cma01-2e3882cd"
+ source_fingerprint = "sha256:bc74353aec70b0d3b95e29150361ad9e35e555910f37759fcfeb8237f054169a"
+-locus = "Super Matthaeum*, cap. 2, lect. 1–3 [87330–87332], en particular la tercera"
++locus = "Super Matthaeum, cap. 2, lect. 1–3 [87330–87332], en particular la tercera"
+ relationship = "direct-exegesis"
+ disposition = "deferred"
+ reason = "Las tres lecciones siguen a los Magos desde su pregunta hasta el regreso. El archivo latino de la reportación de Pedro de Andria tiene uso restringido."
+--- a/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/research/scope.md
++++ b/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/research/scope.md
+@@ -34,9 +34,11 @@
+ de derechos del facsímil y, para las oraciones, las tres entradas
+ `quinquagesima` de procedencia del latín. Quedan fuera las imágenes de T y P,
+ el diseño, el texto nuevo de las rúbricas y toda versión española protegida de
+-un misal. No se redactan oraciones en español. Las indicaciones del Credo y
+-el Canon se limitan a su lugar en la celebración. No se ha añadido una
+-oración del Ordinario como propio del domingo.
++un misal. No se redactan oraciones en español. La indicación del Canon se
++limita a su lugar en la celebración. Para el comentario del Credo se
++cotejó además el Ordinario de la Misa el 22 de diciembre de 2026
++(T, p. 220, n.º 1029, PDF 301). No se ha añadido una oración del
++Ordinario como propio del domingo.
+ 
+ ### Cotejo bíblico
+ 
+--- a/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/research/source-bindings.toml
++++ b/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/research/source-bindings.toml
+@@ -4,10 +4,10 @@
+ 
+ [[bindings]]
+ source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+-loci = ["PDF 10, 14–18, 29–33, 46–48, 82–83, 131, 134–136, 374", "pp. 53–55, nn. 366–375", "p. 293, n. 1082"]
++loci = ["PDF 10, 14–18, 29–33, 46–48, 82–83, 131, 134–136, 301, 374", "pp. 53–55, nn. 366–375", "Ordinario de la Misa, p. 220, n.º 1029", "p. 293, n. 1082"]
+ role = "official-control"
+ states = ["cataloged", "acquired", "inspected", "verified"]
+-context = "Calendario y rúbricas de context.md, lecturas, cantos, oraciones y Prefacio en verified.md."
++context = "Calendario y rúbricas de context.md, lecturas, cantos, oraciones y Prefacio en verified.md. El 22 de diciembre de 2026 se cotejó además el Credo del Ordinario."
+ verified_on = "2026-12-21"
+ source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+ 
+--- a/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/research/source-dispositions.toml
++++ b/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/research/source-dispositions.toml
+@@ -6,10 +6,10 @@
+ [[sources]]
+ id = "misal-tipica-1962"
+ binding_index = 1
+-binding_sha256 = "56b89f940c2ff2611f85bb269ff43bd975dc9796ee89ef4111416b717352d18c"
++binding_sha256 = "a7ce2866749a293bc3fdcc45984c3bc605ceb55198bdfcba5d145445a0187b74"
+ source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+ source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+-locus = "PDF 10, 14–18, 29–33, 46–48, 82–83, 131, 134–136, 374 · pp. 53–55, nn. 366–375 · p. 293, n. 1082"
++locus = "PDF 10, 14–18, 29–33, 46–48, 82–83, 131, 134–136, 301, 374 · pp. 53–55, nn. 366–375 · Ordinario de la Misa, p. 220, n.º 1029 · p. 293, n. 1082"
+ relationship = "not-commentary"
+ disposition = "not-commentary"
+ reason = "El Misal fija los textos y las rúbricas de la Misa."
+--- a/src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/evidence.md
++++ b/src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/evidence.md
+@@ -123,7 +123,7 @@
+ 
+ [Source](https://www.gutenberg.org/ebooks/1581.txt.utf-8) · 2026-07-25 · 132769 bytes · public-domain · SHA-256 `dd0ba183f5fd1e020e733233abfb8f3f97a8c0aded6c518266f8eeed44b6c327`
+ 
+-- Mt 2:2, 28 and full chapter. Challoner study Scripture and context, TSV lines including header.
++- Mt 2:2 (line 28) and full chapter. The homily cites Mt 3:13–17 (lines 62–66) and 28:19 (line 1070), checked again on December 22, 2026. It quotes 3:14. Challoner TSV lines include the header.
+ 
+ ### artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d
+ 
+--- a/src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/scope.md
++++ b/src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/scope.md
+@@ -4,7 +4,7 @@
+ 
+ ## Occurrence, authority and extent
+ 
+-I checked the Vatican typical edition (T) and the General Calendar calculation in context.md. January 13 is a white II-class feast of the Lord within Epiphany time. The day wins over the IV-class feria (RG 91, table entries 14 and 28). The conditional omission in favor of the Holy Family applies only if the 13th is itself the first Sunday after January 6. It is the 10th this year. The opening title *Commemoratio* names the celebration. No other commemoration is appointed for this date in the General Calendar. The ordinary permission under RGMR 434b cannot supply a particular extra intention by itself.
++I checked the Vatican typical edition (T) and the General Calendar calculation in context.md. January 13 is a white II-class feast of the Lord within Epiphany time. The day wins over the IV-class feria (RG 91, table entries 14 and 28). The conditional omission in favor of the Holy Family applies only if the 13th is itself the first Sunday after January 6. It is the 10th this year. The opening title *Commemoratio* names the celebration. No other commemoration is appointed for this date in the General Calendar. RGMR 434c allows at most one additional prayer on this weekday, subject to 434a (p. XXXI, PDF 29). The limit itself prescribes no particular prayer.
+ 
+ The dated provincial ICRSP France Ordo (January HTML, 779–811) corroborates Wednesday, season, color, rank, *Ecce advenit*, Gloria, Credo and Epiphany Preface. A generic feria note in the very same entry denies the Te Deum and Gloria and calls for a common Preface. That conflicts with its own Mass line and the primary rubrics. Its *Or. pro Papa* has no corresponding prescription in this General Calendar entry. Do not reproduce that local direction or the feria note. T and RGBR 237c govern. No independent U.S. particular ordo is asserted.
+ 
+--- a/src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/source-bindings.toml
++++ b/src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/source-bindings.toml
+@@ -182,9 +182,9 @@
+ source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-47-matthew-dd0ba183"
+ role = "translation-control"
+ states = ["cataloged", "acquired", "inspected"]
+-context = "Mt 2:2, 28 and full chapter. Challoner study Scripture and context, TSV lines including header."
++context = "Mt 2:2 (line 28) and full chapter. The homily also draws on Mt 3:13–17 (lines 62–66) and 28:19 (line 1070) and quotes 3:14. Challoner TSV lines include the header."
+ source_fingerprint = "sha256:ed47ecb092ecb6256fb84450e8ad39d0debf2efe6c65442199a76a7fb1a8b98b"
+-loci = ["Matt.2.2"]
++loci = ["Matt.2.2", "Matt.3.13-17", "Matt.28.19"]
+ 
+ [[bindings]]
+ source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+--- a/src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/source-dispositions.toml
++++ b/src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/source-dispositions.toml
+@@ -248,10 +248,10 @@
+ [[sources]]
+ id = "challoner-matthew"
+ binding_index = 23
+-binding_sha256 = "83beecf8d6e0e6426cf9b0a7a5099ac28754f8fff11378a8d4ccb1a3c08f2025"
++binding_sha256 = "28ce86ccfc5030f3f15d904b116198ee940a2a087659d45371d1fe06fbeba93e"
+ source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-47-matthew-dd0ba183"
+ source_fingerprint = "sha256:ed47ecb092ecb6256fb84450e8ad39d0debf2efe6c65442199a76a7fb1a8b98b"
+-locus = "Matthew 2:2 and chapter context"
++locus = "Matthew 2:2 and chapter context, 3:13–17 and 28:19"
+ relationship = "not-commentary"
+ disposition = "not-commentary"
+ reason = "The Challoner verse text supplies English Scripture and the surrounding chapter."
+--- a/src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/research/scope.md
++++ b/src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/research/scope.md
+@@ -12,7 +12,7 @@
+ prefacios dominicales. Las dos [interpretaciones](interpretations.md)
+ muestran cómo participa cada opción sin acumular cantos o prefacios.
+ 
+-Se consultaron en el calendario estadounidense las pp. 5, 15–16 y 54,
++Se consultaron en el calendario estadounidense las pp. 5, 15–16 y 54–55,
+ incluido el pasaje registrado de *Títulos litúrgicos*. Domingo verde en la
+ tercera semana después del Bautismo del Señor. La memoria del 24 no
+ desplaza el domingo. Se comprobó en [*Aperuit illis*, 3](https://www.vatican.va/content/francesco/es/motu_proprio/documents/papa-francesco-motu-proprio-20190930_aperuit-illis.html)
+@@ -118,7 +118,7 @@
+ | Sal 18 (19), 2 | 14 | El salmo pasa de los cielos a la ley y las faltas ocultas. Agustín I, 1-4, lee en los cielos la predicación de los evangelistas. |
+ | Sal 24 (25), 4-9 | 25 | De la confianza inicial a la liberación de Israel. Agustín, 1 y 4-10, oye la voz de Cristo en nombre de la Iglesia. Belarmino I, p. 140, pide la gracia que mueve la voluntad a obedecer. Su 8 comienza en la segunda parte del 7 de Torres Amat y su 9 corresponde a 8. |
+ | Sal 33 (34), 6 | 14 | El pobre invita a compartir el bien que ha probado. Agustín II, 10-12, contempla el acercamiento eucarístico en 6, antes de comentar el gusto en 9. Belarmino I, p. 204, continuación de su 5, entiende por acercamiento la mirada de fe. Al explicar el gusto, su 8 dice *insipientibus* y *proficientibus*. El 9 enlaza expresamente el comienzo, el progreso y la perfección con el acercamiento, el gusto y el temor filial. |
+-| Sal 95 (96), 1. 6 | 12 | La tierra canta y espera al juez. Agustín 2 y 7 lee en el canto la edificación de la casa y en la confesión el comienzo de la hermosura. «Confesión» pertenece al texto que comenta, distinto del de Torres Amat en 6. |
++| Sal 95 (96), 1. 6 | 12 | La tierra canta y espera al juez. Agustín (1–2 y 7) imagina que sus oyentes esperaban oír hablar de piedras y cimientos. Lee en el canto la edificación de la casa y en la confesión el comienzo de la hermosura. «Confesión» pertenece al texto que comenta, distinto del de Torres Amat en 6. |
+ | Sal 96 (97), 1. 4-10. 12 | 13 | El reinado del Señor, la caída de los ídolos, los ángeles y Sion, el odio al mal y el gozo final. Agustín 2-4, 8, 10-15 y 19. Entre las lecturas de la tierra devuelta figura la carne resucitada. En 13 propone a Cornelio para explicar el júbilo por la entrada de las naciones. |
+ | Sal 101 (102), 16-17 | 16 | La plegaria que comienza con los días que se desvanecen termina en la permanencia de Dios. Agustín I, 16-18 distingue la edificación presente y la manifestación gloriosa. El comienzo de II recapitula la voz del pobre en Cristo y sus miembros. |
+ | Sal 117 (118), 16-17 | 15 | Del cerco y el peligro de muerte a la entrada por las puertas de justicia. Agustín 11-12 aplica el levantamiento a los humildes y la supervivencia a la Iglesia perseguida. |
+--- a/src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/research/source-bindings.toml
++++ b/src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/research/source-bindings.toml
+@@ -4,7 +4,7 @@
+ 
+ [[bindings]]
+ source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57"
+-loci = ["Calendario, pp. 5, 15–16, 54"]
++loci = ["Calendario, pp. 5, 15–16, 54–55"]
+ role = "official-control"
+ states = ["cataloged", "acquired", "inspected"]
+ context = "Ciclos, precedencia, domingo del 24 de enero y título."
+@@ -444,7 +444,7 @@
+ 
+ [[bindings]]
+ source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-16-spanish-bac-augustinus-it.esposizione-salmo-116-testo-e6087029"
+-loci = ["95.2", "95.7"]
++loci = ["95.1", "95.2", "95.7"]
+ role = "reception"
+ states = ["cataloged", "acquired", "inspected"]
+ context = "Agustín, exposición del salmo. Canto que edifica y confesión que precede a la belleza."
+--- a/src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/research/source-dispositions.toml
++++ b/src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/research/source-dispositions.toml
+@@ -6,10 +6,10 @@
+ [[sources]]
+ id = "calendario-2027-enero"
+ binding_index = 1
+-binding_sha256 = "c9c1ea48109be4535929dd2a7cf737ef7e9cbc5d1796751826339912834720eb"
++binding_sha256 = "53256c92f9eea409fd1b59d40357d24087603b4ce90469bcc4602d4237e15726"
+ source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57"
+ source_fingerprint = "sha256:5968dc15a47039738f00ffdf0b412a94d165d0de22650fbe8bbf4327f4490fdc"
+-locus = "Calendario, pp. 5, 15–16, 54"
++locus = "Calendario, pp. 5, 15–16, 54–55"
+ relationship = "not-commentary"
+ disposition = "not-commentary"
+ reason = "Calendario anual de los Estados Unidos. Fija el ciclo y la precedencia del domingo."
+@@ -706,10 +706,10 @@
+ [[sources]]
+ id = "agustin-bac-sal-95"
+ binding_index = 56
+-binding_sha256 = "ecf72e72cd5dc94ab6a30ab9dea10598ece68e512e6a3ec5c29096964b3f2c00"
++binding_sha256 = "31eb26c1366a359fa6b6f7239872c33980ace1f552b4537c601d81f6a11807ed"
+ source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-16-spanish-bac-augustinus-it.esposizione-salmo-116-testo-e6087029"
+ source_fingerprint = "sha256:1cf3a87d5cf10cdfdc2ddf4ea5e02b28e9efefcb7c6559a2465f307bab382cc6"
+-locus = "Enarraciones, Sal 95, 2 y 7"
++locus = "Enarraciones, Sal 95, 1–2 y 7"
+ relationship = "direct-exegesis"
+ disposition = "rejected"
+ reason = "La traducción española de la BAC en Augustinus.it se reserva al uso personal. El comentario se consultó sin reproducirlo."
+--- a/src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/research/witnesses.md
++++ b/src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/research/witnesses.md
+@@ -4,7 +4,7 @@
+ 
+ | Testigo y edición | Lugar consultado | Adquisición | Bytes | SHA-256 | Derechos |
+ | --- | --- | --- | --- | --- | --- |
+-| `artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57` | Calendario, pp. 5, 15–16, 54 | [2026-07-25](https://www.usccb.org/resources/2027cal.pdf) | 662348 | `d7997b57de96fdbf6433af917a65597b108c720c930f3c39356bf0f5058074ce` | restricted |
++| `artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57` | Calendario, pp. 5, 15–16, 54–55 | [2026-07-25](https://www.usccb.org/resources/2027cal.pdf) | 662348 | `d7997b57de96fdbf6433af917a65597b108c720c930f3c39356bf0f5058074ce` | restricted |
+ | `passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.titulos-liturgicos-domingos-de-cuaresma-y-del-tiempo-ordinario` | titulos-liturgicos-domingos-de-cuaresma-y-del-tiempo-ordinario | [2026-07-25](https://www.usccb.org/resources/2027cal.pdf) | 662348 | `d7997b57de96fdbf6433af917a65597b108c720c930f3c39356bf0f5058074ce` | restricted |
+ | `artifact.united-states-conference-of-catholic-bishops.lecturas-del-dia.2027-01-24.lectionary-68-web-text-719a4187` | 24 de enero de 2027, n.º 68, líneas 13–75 | [2026-12-21](https://bible.usccb.org/es/bible/lecturas/012427.cfm) | 4706 | `719a41871ce6ef22fc806c8ab3cc5a9b6eb6e0dd73e0c12e6e25ef9e323cebf1` | restricted |
+ | `artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e` | Praenotanda 103–107, 68, 163, 173–174 y 509 | [2026-07-25](https://archive.org/download/OLM1981/Ordo%20lectionum%20Missae%20%28editio%20typica%20altera%2C%201981%29.pdf) | 21487058 | `ed4bc14e6c5f885be9cb220f4edbdd23c1db749b53c1489058d6e54cfaf7fd0d` | restricted |
+@@ -59,7 +59,7 @@
+ | `artifact.augustine.enarrationes-in-psalmos.2026-12-12-spanish-bac-augustinus-it.esposizione-salmo-026-82576268` | 24.1, 24.4-10 | [2026-12-12](https://www.augustinus.it/spagnolo/esposizioni_salmi/esposizione_salmo_026_testo.htm) | 10812 | `82576268fc5e6b34ee1f30e1db8d715741cda5eff728d9bb9de939c40be90425` | restricted |
+ | `artifact.augustine.enarrationes-in-psalmos.2026-12-16-spanish-bac-augustinus-it.esposizione-salmo-018-testo-9d885645` | 18.1-4 | [2026-12-16](https://www.augustinus.it/spagnolo/esposizioni_salmi/esposizione_salmo_018_testo.htm) | 10957 | `9d885645ba4311e9bf826fc71f93aa5790b933f65aaf59aabc1542c87c173fc9` | restricted |
+ | `artifact.augustine.enarrationes-in-psalmos.2026-12-16-spanish-bac-augustinus-it.esposizione-salmo-045-testo-52fa0a41` | 33.10-12 | [2026-12-16](https://www.augustinus.it/spagnolo/esposizioni_salmi/esposizione_salmo_045_testo.htm) | 56629 | `52fa0a41a9d46d606612964d53d52405d4be420a870cc19a414216ea5a82e933` | restricted |
+-| `artifact.augustine.enarrationes-in-psalmos.2026-12-16-spanish-bac-augustinus-it.esposizione-salmo-116-testo-e6087029` | 95.2, 95.7 | [2026-12-16](https://www.augustinus.it/spagnolo/esposizioni_salmi/esposizione_salmo_116_testo.htm) | 37291 | `e6087029000359bd90a0b56d0b0c290523112117eb8f4b8c7c7f4b961e585ac6` | restricted |
++| `artifact.augustine.enarrationes-in-psalmos.2026-12-16-spanish-bac-augustinus-it.esposizione-salmo-116-testo-e6087029` | 95.1 (revisión de la síntesis), 95.2, 95.7 | [2026-12-16](https://www.augustinus.it/spagnolo/esposizioni_salmi/esposizione_salmo_116_testo.htm) | 37291 | `e6087029000359bd90a0b56d0b0c290523112117eb8f4b8c7c7f4b961e585ac6` | restricted |
+ | `artifact.augustine.enarrationes-in-psalmos.2026-12-16-spanish-bac-augustinus-it.esposizione-salmo-117-testo-e42be417` | 96.2-4, 96.8, 96.10-15, 96.19 | [2026-12-16](https://www.augustinus.it/spagnolo/esposizioni_salmi/esposizione_salmo_117_testo.htm) | 59429 | `e42be417e0e16a23c1cb91a31a24dcf73cf719d05d0e08a8a93285fb2b04aaf9` | restricted |
+ | `artifact.augustine.enarrationes-in-psalmos.2026-12-16-spanish-bac-augustinus-it.esposizione-salmo-122-testo-236f3cc8` | 101.16-18 | [2026-12-16](https://www.augustinus.it/spagnolo/esposizioni_salmi/esposizione_salmo_122_testo.htm) | 48221 | `236f3cc83aa2a163edfbf0ae20cb414bb38ae53a1866500b1419b146d2aae4f0` | restricted |
+ | `artifact.augustine.enarrationes-in-psalmos.2026-12-16-spanish-bac-augustinus-it.esposizione-salmo-143-testo-d006302b` | 117.11-12 | [2026-12-16](https://www.augustinus.it/spagnolo/esposizioni_salmi/esposizione_salmo_143_testo.htm) | 23006 | `d006302b0039e993246207591c677c60648472cba023dc109105a85708bea239` | restricted |
+--- a/src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/sections/20-commentary.tex
++++ b/src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/sections/20-commentary.tex
+@@ -68,7 +68,7 @@
+ 
+ \subsection{Preface. The light of his immortality}
+ 
+-The priest says the final words of the Secret aloud and waits for the Amen. He bids them lift up their hearts. We are about to thank God together. The Preface of the Epiphany states a particular reason why it is right to give thanks to the Father everywhere and always.\footnote{Roman Missal, p. 38 after no. 258, p. 285, no. 1074, and General Rubrics of the Roman Missal, nos. 480--481 and 485a.}
++The priest says the final words of the Secret aloud and waits for the Amen. He bids us lift up our hearts. We are about to thank God together. The Preface of the Epiphany states a particular reason why it is right to give thanks to the Father everywhere and always.\footnote{Roman Missal, p. 38 after no. 258, p. 285, no. 1074, and General Rubrics of the Roman Missal, nos. 480--481 and 485a.}
+ 
+ In the Collect the priest spoke of the substance of our flesh. Here he speaks of the substance of our mortality. We know what sort of life the Son took when he became man. It is a life that can end in death. What comes to us from him is the new light of his own immortality. In the English of Lasance and Walsh, the Son has appeared in our mortal nature and “restored it.” The Latin has \emph{nos}, us. We ourselves are the ones he restored. The people who have good reason to thank the Father can now sing with angels and archangels. The priest goes on to name thrones and dominations and the whole heavenly host. Their unending praise is the company we enter as we begin the Sanctus, the hymn of the holiness of God.\footnote{Roman Missal, nos. 287 and 1074. Lasance and Walsh, pp. 800--801.}
+ 
+@@ -80,6 +80,6 @@
+ 
+ \subsection{Postcommunion. Always and everywhere}
+ 
+-The priest uses the same two words he used at the beginning of the Preface, \emph{semper et ubique}, always and everywhere. At the Preface we acknowledged how constantly we owe the Father thanks. At the Postcommunion we ask him to go before us just as constantly with his light. The verb \emph{praeveni} means to go ahead of someone. What help could still come first when we have already received the sacrament?\footnote{Roman Missal, nos. 1074 and 295.}
++The priest repeats the phrase he used at the beginning of the Preface, \emph{semper et ubique}, always and everywhere. At the Preface we acknowledged how constantly we owe the Father thanks. At the Postcommunion we ask him to go before us just as constantly with his light. The verb \emph{praeveni} means to go ahead of someone. What help could still come first when we have already received the sacrament?\footnote{Roman Missal, nos. 1074 and 295.}
+ 
+ Guéranger thinks of thanksgiving after Communion. There is time now for the mind to dwell on the purity of the Lamb and for the heart to love him as he deserves. Both acts need God's help. The priest asks for a clear gaze with which to discern the mystery and a worthy affection with which to receive it. In the quiet after Communion a distracted worshipper has good reason to make this prayer his own. The Lord has given him time to give thanks. He can ask the Lord to help him give his attention as well.\footnote{Guéranger, \work{The Liturgical Year}, Christmas II, p. 245.}
+--- a/src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/concise/90-apparatus.tex
++++ b/src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/concise/90-apparatus.tex
+@@ -4,7 +4,7 @@
+ 
+ The expansive study gives the texts compared with the Vatican Missal. The psalm numbers follow the Missal, with the Hebrew numbers in parentheses where different. The English quotations from Challoner and from Lasance and Walsh are historical study texts in the public domain in the United States. The study has no ecclesiastical approval.
+ 
+-Gregory preached on this Gospel for Septuagesima. The interpretations of the whole Mass are the author's and draw on selected commentaries, some in abridgment. The textual comparisons and the extent of the survey are given in \texttt{propers/verified.md} and \texttt{research/scope.md}.
++Gregory wrote a homily on this Gospel for Septuagesima. The interpretations of the whole Mass are the author's and draw on selected commentaries, some in abridgment. The textual comparisons and the extent of the survey are given in \texttt{propers/verified.md} and \texttt{research/scope.md}.
+ 
+ \section{References}
+ 
+@@ -14,7 +14,7 @@
+ \item Francis Xavier Lasance and Francis Augustine Walsh, \work{The New Roman Missal}, Benziger, 1945 revision, later printing, Septuagesima Sunday, pp. 204 and 206.
+ \item Augustine of Hippo, Sermon 87, §§4--8, translated by R.\ G.\ MacMullen, \work{Nicene and Post-Nicene Fathers}, first series, VI, Sermon XXXVII. \work{Expositions on the Psalms}, Oxford translation abridged by A.\ Cleveland Coxe, same series, VIII. Roman numerals in the notes follow the psalm headings of this edition.
+ \item John Chrysostom, \work{Homilies on Matthew}, LXIV, §§2--4, translated by George Prevost, revised by M.\ B.\ Riddle, \work{Nicene and Post-Nicene Fathers}, first series, X. \work{Homilies on First Corinthians}, XXIII, §§1--4, translated by Hubert Kestell Cornish and John Medley, revised by Talbot W.\ Chambers, same series, XII.
+-\item Gregory the Great, \work{Homilies on the Gospels}, XIX, heading and §§1--6. Latin transcription credited to Gregorius Magnus and Mizardellorsa, \href{https://la.wikisource.org/wiki/Homiliarum_in_Evangelia}{Wikisource}, \href{https://creativecommons.org/licenses/by-sa/3.0/}{CC BY-SA 3.0}.
++\item Gregory the Great, \work{Homilies on the Gospels}, XIX, heading and §§1--6. Latin text by Gregorius Magnus, with contributions to the digital edition by Mizardellorsa, \href{https://la.wikisource.org/wiki/Homiliarum_in_Evangelia}{Wikisource}, \href{https://creativecommons.org/licenses/by-sa/3.0/}{CC BY-SA 3.0}.
+ \item Thomas Aquinas, \work{Commentary on Matthew}, chapter 20, lecture 1, \work{Opera}, III, Venice, Bettinelli, 1745, pp. 262--263. \work{Summa Theologiae}, III, q. 39, a. 6, reply to objection 2, and q. 41, a. 3, reply to objection 1, English Dominican translation revised by David McClamrock, Project Gutenberg 19950. Augustine, \work{On the Trinity}, II, cited through Thomas.
+ \item Robert Bellarmine, \work{A Commentary on the Book of Psalms}, translated and abridged by John O'Sullivan, 1866. The notes follow the numbering of the explanations.
+ \end{itemize}
+--- a/src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/30-equal-wage.tex
++++ b/src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/30-equal-wage.tex
+@@ -27,8 +27,7 @@
+ leave as a sentence of damnation. On that account what the
+ worker has coming to him would be punishment for his murmuring.
+ Thomas looks back to the moment of payment. Matthew says
+-explicitly that these men too each received a denarius. And
+-they received it before they murmured. What belongs to the man
++explicitly that these men too each received a denarius. They complain with their wages in hand. What belongs to the man
+ by the master's own promise is the very coin we have seen him
+ receive. Thomas can therefore take the order to go as a dismissal
+ into glory.\footnote{Thomas Aquinas, \work{Commentary on Matthew},
+--- a/src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/concise/10-commentary.tex
++++ b/src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/concise/10-commentary.tex
+@@ -21,7 +21,7 @@
+ 
+ Chrysostom compares two surprises. A man who had borne the heat of the day could scarcely imagine that someone who worked just one hour would earn as much. What Jesus foretells about his hearers is even more surprising. A man who began brilliantly can grow careless. Another who has lived in vice can give it up and surpass him in virtue. In his lecture on Matthew, Thomas gives both explanations of the saying under Chrysostom's name. In Chrysostom's own homily the equal pay belongs to the story and the reversal to what Jesus foretells.\footnote{Chrysostom, \work{Matthew}, LXIV, 3--4. Thomas, \work{Commentary on Matthew}, chapter 20, lecture 1, pp. 262--263.}
+ 
+-To show what believers have to fear, Chrysostom quotes the passage about Israel in today's Epistle. He goes a few words beyond the place where the Epistle ends. Paul goes on to say that the people who had all eaten and drunk “were overthrown in the desert.” For Chrysostom a Christian can be entirely right about what he believes and still come to judgment for leaving a hungry man unfed. Thomas too asks whether all those who came first will be saved. Many come to faith. When he speaks of the elect he looks for those who do good works.\footnote{1 Corinthians 10:3--5. Chrysostom, \work{Matthew}, LXIV, 4. Thomas, \work{Commentary on Matthew}, p. 263, opening lines.}
++To show what believers have to fear, Chrysostom quotes the passage about Israel in today's Epistle. He goes a few words beyond the place where the Epistle ends. Paul goes on to say that the people who had all eaten and drunk “were overthrown in the desert.” For Chrysostom a Christian can be entirely right about what he believes and still come to judgment for leaving a hungry man unfed. Thomas too asks whether all those who came first will be saved. Many come to faith. When he speaks of the elect he looks for those who do good works.\footnote{1 Corinthians 10:3--5. Chrysostom, \work{Matthew}, LXIV, 4. Thomas, \work{Commentary on Matthew}, pp. 262--263, across the page break.}
+ 
+ What then of the one runner who wins the prize? In preaching on the race Chrysostom pays close attention to the command Paul gives immediately afterwards. He tells them all, “So run that you may obtain.” Any one of them knows how hard a man will train for a perishable crown even when his neighbor's victory will cost him his own. Here his neighbor can win too. And the crown will last forever. Both are reasons for running all the harder.\footnote{1 Corinthians 9:24--25. Chrysostom, \work{First Corinthians}, XXIII, 1.}
+ 
+--- a/src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/sections/30-defense-in-weakness.tex
++++ b/src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/sections/30-defense-in-weakness.tex
+@@ -22,7 +22,7 @@
+ 
+ Paul describes a sting in his flesh and calls it an angel of Satan sent to buffet him. He also says it was given to him to keep him from being puffed up. Suppose the Apostle's enemies had set out to hinder his preaching. No one would suppose they had his humility at heart. How could the very thing they did to injure him be given for his good?\footnote{2 Corinthians 12:7--9.}
+ 
+-Chrysostom has heard the suggestion that the devil afflicted Paul with a severe headache. He cannot square that account with the authority Paul exercised over evil spirits. How could the devil have Paul's body at his disposal when he had to obey Paul? Chrysostom understands Satan here in the sense of an adversary. He thinks of the people who resisted the word, beat the preacher and put him in prison. God let them attack him. Just beyond the end of the lesson Paul himself speaks of reproaches, necessities and persecutions among the weaknesses in which he takes pleasure for Christ's sake.\footnote{Chrysostom, \work{Homilies on Second Corinthians}, XXVI, §§2--3. Compare 2 Corinthians 12:10.}
++Chrysostom has heard the suggestion that the devil afflicted Paul with a headache. He cannot square that account with the authority Paul exercised over evil spirits. How could the devil have Paul's body at his disposal when he had to obey Paul? Chrysostom understands Satan here in the sense of an adversary. He thinks of the people who resisted the word, beat the preacher and put him in prison. God let them attack him. Just beyond the end of the lesson Paul himself speaks of reproaches, necessities and persecutions among the weaknesses in which he takes pleasure for Christ's sake.\footnote{Chrysostom, \work{Homilies on Second Corinthians}, XXVI, §§2--3. Compare 2 Corinthians 12:10.}
+ 
+ On this understanding, Paul has often begged to be spared such opposition. Chrysostom takes the three petitions to indicate repeated prayer. He then draws attention to a difference between the reason Paul gives for his affliction and the reason the Lord gives for leaving him to face it. Paul knows how quickly a man fresh from such revelations could become proud. The Lord tells him something about power. What could become visible in a prison that a release might keep us from seeing?
+ 
+@@ -48,13 +48,13 @@
+ 
+ Bellarmine points out that the man can appeal to God's justice because he is innocent of the charge against him. He may have plenty of other sins for which to beg mercy. Even his success in keeping to the narrow path of justice so far is due to grace. He needs the same help if he is to take another step along it. A man might be delivered from every one of his accusers and still lose his way.\footnote{Bellarmine, Psalm 16, explanations 5--7.}
+ 
+-St Augustine follows the arrow in the Tract. An archer who is about to shoot draws the string back. For a moment it looks as though he were moving away from the mark. The more he draws back, the more forcefully the arrow will fly. Augustine sees a terrible risk in thinking the last judgment less certain because it is delayed. In the next verse of the psalm the singer asks God to save him with his right hand. Augustine wants to be among the sheep at the Lord's right when he comes to judge. He would entrust the question of his safety here and now to a Lord who can see farther than he can.\footnote{Psalm 59 (60):6--7. Augustine, \work{Expositions}, LX, §§6--7. Compare Bellarmine, Psalm 59, explanation 4.}
++The Tract asks that the elect escape the bow. St Augustine pictures the arrow ready to fly. An archer who is about to shoot draws the string back. For a moment it looks as though he were moving away from the mark. The more he draws back, the more forcefully the arrow will fly. Augustine sees a terrible risk in thinking the last judgment less certain because it is delayed. In the next verse of the psalm the singer asks God to save him with his right hand. Augustine wants to be among the sheep at the Lord's right when he comes to judge. He would entrust the question of his safety here and now to a Lord who can see farther than he can.\footnote{Psalm 59 (60):6--7. Augustine, \work{Expositions}, LX, §§6--7. Compare Bellarmine, Psalm 59, explanation 4.}
+ 
+ \subsection{The alms of Servulus}
+ 
+ In the Gospel the trouble that exposes the lack of root comes to a man who once received the word with joy. He believed for a time. There is nothing in the promise of a hundredfold harvest to suggest that the good ground will be spared a similar trial. Jesus says how the good hearers bring forth fruit, “in patience.”\footnote{Luke 8:13--15.}
+ 
+-St Gregory the Great preached on this parable on Sexagesima at the basilica of St Paul. He asks his hearers to consider how often people who have given up the pursuit of earthly pleasures seem to have more to endure than ever. Even our best work brings us into contact with neighbors whose faults can try us severely. Gregory doubts the goodness of what we do if we cannot bear the injuries they do us. He compares the grapes under the feet of the treaders, the olives in the press and the grain on the threshing floor. The grain arrives at the storehouse clean of chaff.\footnote{Gregory the Great, \work{Homilies on the Gospels}, XV, heading and §4.}
++St Gregory the Great wrote a homily on this parable for Sexagesima at the basilica of St Paul. He asks his hearers to consider how often people who have given up the pursuit of earthly pleasures seem to have more to endure than ever. Even our best work brings us into contact with neighbors whose faults can try us severely. Gregory says that our good works count for nothing if we cannot bear our neighbors' faults patiently. He compares the grapes under the feet of the treaders, the olives in the press and the grain on the threshing floor. The grain arrives at the storehouse clean of chaff.\footnote{Gregory the Great, \work{Homilies on the Gospels}, XV, heading and §4.}
+ 
+ He reminds the congregation of a man whom many of them had known. Servulus lay in a portico on the way to the church of St Clement. He could never raise himself even to sit up. He could not turn over or bring his hand to his mouth. His mother and brother waited on him. When people gave him alms, he used those same hands, his mother's and his brother's, to distribute alms to the poor.
+ 
+--- a/src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/sections/40-hearing-with-fruit.tex
++++ b/src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/sections/40-hearing-with-fruit.tex
+@@ -68,7 +68,7 @@
+ 
+ When we give thanks to the Father in the Preface, we tell him that we believe what he has revealed to us about his glory. Like the disciples asking about the parable, we depend on what God makes known to us. We can now say whom we mean when we sing that God alone is Most High. With the angels we adore the one God in three persons, Father, Son and Holy Spirit.
+ 
+-Bellarmine pictures the man going in to the altar in the Communion chant as one who has at last come home to God's house. What does he do there? He offers God the sacrifice of praise along with everyone else who lives there. Bellarmine thinks of him admitted to the intimate presence of God with his youth restored.\footnote{Bellarmine, Psalm 42, explanation 4.} Here is a happiness far beyond that of a defeated man who has to admit the strength of his conqueror. We can begin to share in it when we ask after Communion to spend our lives doing what pleases God.
++Bellarmine pictures the man going in to the altar in the Communion chant as one who has at last come home to God's house. There he offers God the sacrifice of praise along with everyone else who lives there. Bellarmine thinks of him admitted to the intimate presence of God with his youth restored.\footnote{Bellarmine, Psalm 42, explanation 4.} Here is a happiness far beyond that of a defeated man who has to admit the strength of his conqueror. We can begin to share in it when we ask after Communion to spend our lives doing what pleases God.
+ 
+ \begin{fourSenses}
+ \item[Literal.] Israel has heard the story of God's deeds and asks that its enemies know his name. The Corinthians give a ready hearing to men who abuse them. Jesus distinguishes those who hear the word by what becomes of it afterward.
+--- a/src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/sections/concise/10-commentary.tex
++++ b/src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/sections/concise/10-commentary.tex
+@@ -55,11 +55,11 @@
+ 
+ Paul can count his shipwrecks. He has had three. When he comes to his care for the churches he tells us how often it presses on him. It comes every day. “Who is weak, and I am not weak?” Chrysostom hears Paul suffer with each member as though he were the whole Church. Even now, sorely tried as he is, he has taken the trouble to write to a church in danger of giving away its freedom.\footnote{2 Corinthians 11:25, 28--29. Chrysostom, \work{Homilies on Second Corinthians}, XXV, §2.}
+ 
+-The Latin word for this daily care occurs again in the plural in the Gospel. There the cares of life choke the seed. St Gregory the Great, preaching on Sexagesima at St Paul's, wonders who would have believed him if he had said on his own authority that thorns meant riches. A thorn hurts. Wealth gives pleasure. Jesus speaks of cares, riches and pleasures together. Gregory explains how the same wealth can bring a man both anxiety and pleasure. At one moment he worries about keeping his property safe. At another he indulges himself in everything his money can buy. Either way he hardly has room in his thoughts for a good desire.\footnote{Roman Missal, nos. 358 and 361. Luke 8:7, 14. Gregory the Great, \work{Homilies on the Gospels}, XV, heading and §§1, 3.}
++The Latin word for this daily care occurs again in the plural in the Gospel. There the cares of life choke the seed. In his homily for Sexagesima at St Paul's, St Gregory the Great wonders who would have believed him if he had said on his own authority that thorns meant riches. A thorn hurts. Wealth gives pleasure. Jesus speaks of cares, riches and pleasures together. Gregory explains how the same wealth can bring a man both anxiety and pleasure. At one moment he worries about keeping his property safe. At another he indulges himself in everything his money can buy. Either way he hardly has room in his thoughts for a good desire.\footnote{Roman Missal, nos. 358 and 361. Luke 8:7, 14. Gregory the Great, \work{Homilies on the Gospels}, XV, heading and §§1, 3.}
+ 
+ Paul wants to be rid of his sting. The man among thorns may want above all else to keep what is choking him. In the verses just before the Gospel at Mass, Luke tells us how Jesus went from town to town with the Twelve. Mary Magdalen, Joanna, Susanna and many other women used their possessions to support Jesus. In their hands the very goods that could have filled their thoughts were at the service of the word.\footnote{Luke 8:1--4, 14.}
+ 
+-Cyril can see the man on rocky ground walking out of church. He has enjoyed the company and praised the preacher. Outside he promptly forgets what he has heard. Gregory compares the memory to a sick man's stomach. A man can take food readily enough and still die if he cannot keep it down. He can be sorry for his greed all through a sermon. The sight of something he would like to own can make him forget his sorrow.\footnote{Cyril, Sermon XLI, pp. 165--166. Gregory, \work{Homilies on the Gospels}, XV, §2.}
++Cyril can see the man on rocky ground walking out of church. He has enjoyed the company and praised the preacher. Outside he promptly forgets what he has heard. Gregory compares the memory to a sick man's stomach. A man can take food readily enough and still die if he cannot keep it down. During a sermon against greed he can praise the freedom of a man who cares nothing for possessions. At the sight of something he wants, he forgets what he has just praised.\footnote{Cyril, Sermon XLI, pp. 165--166. Gregory, \work{Homilies on the Gospels}, XV, §2.}
+ 
+ St Anthony of Padua follows the thorns into the homes of widows and orphans. A lender has taken the very goods they needed to live on. People may see him giving alms. They may have little idea whose money he is giving away. Anthony calls on him to restore his unjust gains and do penance. The preachers of the Church go out to give him that chance.\footnote{Anthony of Padua, \work{Sermons for Sundays and Festivals}, Sexagesima, §§8--9.}
+ 
+--- a/src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/sections/20-treatment.tex
++++ b/src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/sections/20-treatment.tex
+@@ -98,7 +98,7 @@
+ 
+ \subsection{La vergüenza del siervo y la herencia de los mansos}
+ 
+-Detrás de la primera antífona de la Comunión hay un hombre de quien huyen hasta sus conocidos. Lo han olvidado como a un muerto, como a un objeto que ya no sirve (Sal 30 (31), 12-13). Se comprende su temor a quedar en vergüenza después de haber invocado públicamente a Dios. Agustín explica la luz que el siervo desea ver en el rostro del Señor. Pide que, a la vista de los que dudan de él, quede claro a quién pertenece. Belarmino atiende a lo que ese rostro propicio significa para el mismo siervo, seguro de encontrar misericordia en el Dios con quien se ha reconciliado.\footnote{San Agustín, \emph{Comentarios a los salmos}, Sal 30 (31), primera exposición, 15-18. San Roberto Belarmino, \emph{Explicación de los salmos}, I, p. 179, explicación 20.}
++Detrás de la primera antífona de la Comunión hay un hombre de quien huyen hasta sus conocidos. Lo han olvidado como a un muerto, como a un objeto que ya no sirve (Sal 30 (31), 12-13). Se comprende su temor a quedar en vergüenza después de haber invocado públicamente a Dios. Agustín explica la luz que el siervo desea ver en el rostro del Señor. Pide que, a la vista de los que dudan de él, quede claro a quién pertenece. Belarmino distingue dos peticiones del siervo. Si Dios está enojado con él, primero pide reconciliarse con Dios. Luego le pide que lo salve por su misericordia.\footnote{San Agustín, \emph{Comentarios a los salmos}, Sal 30 (31), primera exposición, 15-18. San Roberto Belarmino, \emph{Explicación de los salmos}, I, p. 179, explicación 20.}
+ 
+ Si se emplea el Gradual romano pueden oírse también el apremio de los primeros versos, el escondite seguro que le hace falta al perseguido y la trampa oculta a sus pies. En el v. 6, anterior a la antífona del Misal, Agustín distingue dos voces dentro de un mismo versículo. Oye a Cristo confiar su espíritu al Padre, sabiendo que lo recobrará. La acción de gracias por el rescate puede cantarla el pueblo redimido por la Pasión de su Señor. Más adelante, en el v. 16, pone en las mismas manos su suerte.\footnote{San Agustín, \emph{Comentarios a los salmos}, Sal 30 (31), primera exposición, 1-8 y 15-16.}
+ 
+--- a/src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/sections/30-prophet.tex
++++ b/src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/sections/30-prophet.tex
+@@ -66,7 +66,7 @@
+ 
+ Al acercarnos al altar confiamos en ese mismo poder del Señor. De los dones que presentamos solo él puede hacer el sacramento de nuestra redención. Al dar gracias con el prefacio IV seguimos hasta la Ascensión al mismo que enseñaba en Cafarnaúm. Y en el VI la promesa del cielo de que hablaba Beda se hace creíble para nosotros por un don que ya hemos recibido, las primicias del Espíritu.
+ 
+-En la entrada del Misal pedíamos poder confesar el nombre santo de Dios. En la del Gradual romano se nos animaba a dar a conocer sus obras a las naciones. Para esa proclamación, el pueblo de que habla el prefacio I tiene algo que contar de su propia vida. Cristo lo libró del pecado y de la muerte. Si damos gracias con el VIII, reconocemos cómo puede la Iglesia hablar a una sola voz. El Padre congregó a los dispersos por la sangre de su Hijo y la fuerza del Espíritu.
++En la entrada del Misal pedíamos poder confesar el nombre santo de Dios. En la del Gradual romano se nos animaba a dar a conocer sus obras a las naciones. Para esa proclamación, el pueblo de que habla el prefacio I tiene algo que contar de su propia vida. Cristo lo libró del pecado y de la muerte. Si damos gracias con el VIII, reconocemos cómo puede la Iglesia hablar a una sola voz. Por la sangre de su Hijo y la fuerza del Espíritu, el Padre congregó a los dispersos.
+ 
+ \subsection{Qué podemos exigir al que nos oye}
+ 
+--- a/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/sections/90-apparatus.tex
++++ b/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/sections/90-apparatus.tex
+@@ -22,8 +22,8 @@
+ 23 filas los datos relativos a los 41 versículos de los que se toman
+ las lecturas y los cantos. De varios de esos versículos se canta o se
+ proclama solo una parte. Los comentarios citados se refieren a los
+-pasajes que explica cada autor. San Gregorio predicó sobre este Evangelio
+-en la misma estación romana. Las dos interpretaciones del conjunto de
++pasajes que explica cada autor. La homilía de san Gregorio sobre este Evangelio
++corresponde a la misma estación romana. Las dos interpretaciones del conjunto de
+ la Misa se proponen aquí para la meditación. La selección de comentarios se limita a
+ las obras citadas. Estas explicaciones carecen de carácter oficial.
+ 
+--- a/src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/sections/homily/10-body.tex
++++ b/src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/sections/homily/10-body.tex
+@@ -36,8 +36,8 @@
+ begun to believe. The cares and riches and pleasures of this life can so
+ occupy us that nothing ever comes of the word we heard.
+ 
+-Saint Gregory the Great preached on this Gospel one Sexagesima Sunday in
+-the basilica of Saint Paul. He wondered who would ever have believed him
++In his homily for Sexagesima Sunday at the basilica of Saint Paul,
++Saint Gregory the Great wondered who would ever have believed him
+ if he'd said that the thorns stood for riches. A thorn draws blood. Most
+ people would be very happy to have more money.
+ 
+@@ -91,7 +91,7 @@
+ from the letter we've heard today what Christ did for the Corinthians. He
+ gave a suffering man the strength to attend to their troubles.
+ 
+-When Saint Gregory preached about the good ground, he reminded his
++When Saint Gregory came to the good ground, he reminded his
+ congregation of someone many of them had known. His name was Servulus. He
+ lay paralyzed in a portico on the way to the church of Saint Clement. He
+ couldn't turn over in bed or raise a hand to his mouth. His mother and his
+--- a/src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/sections/90-apparatus.tex
++++ b/src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/sections/90-apparatus.tex
+@@ -35,8 +35,8 @@
+ were not renewed. The study has no official liturgical standing.
+ 
+ The commentaries cited below concern the passages indicated in
+-the notes. Gregory preached on this Gospel at St.\ Peter's on
+-Quinquagesima. Schuster comments on the Mass, including the
++the notes. Gregory wrote a homily on this Gospel for Quinquagesima
++at St.\ Peter's. Schuster comments on the Mass, including the
+ three prayers. The two interpretations of the Mass draw on
+ these authors and the selected biblical commentaries. Some of
+ the older English versions are abridged. For biblical dates and
+--- a/src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/sections/concise/10-commentary.tex
++++ b/src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/sections/concise/10-commentary.tex
+@@ -3,8 +3,8 @@
+ 
+ \subsection{Why a cure just after the promise to rise?}
+ 
+-St.\ Gregory the Great preached on this Gospel at St.\ Peter's on
+-Quinquagesima. He asks us to imagine the disciples watching their
++In his homily for Quinquagesima at St.\ Peter's,
++St.\ Gregory the Great asks us to imagine the disciples watching their
+ Master die. The very sight that would shake their faith could give
+ them a reason to expect his resurrection. He had told them of
+ his death and his rising together. If they saw the first happen
+--- a/src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/sections/homily/10-body.tex
++++ b/src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/sections/homily/10-body.tex
+@@ -36,8 +36,8 @@
+ Gentiles. They would mock him and spit on him. They would scourge
+ him and kill him. On the third day he would rise again.
+ 
+-Saint Gregory the Great preached on this Gospel on Quinquagesima
+-Sunday at Saint Peter's in Rome. He thought of the terrible shock it
++In his homily for Quinquagesima Sunday at Saint Peter's in Rome,
++Saint Gregory the Great thought of the terrible shock it
+ would be for the disciples to see our Lord die. Jesus had told them
+ about his death and his resurrection together. When they saw him die
+ just as he had said, they would have a reason to believe him about
+--- a/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/sections/30-sight-and-passion.tex
++++ b/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/sections/30-sight-and-passion.tex
+@@ -10,8 +10,8 @@
+ lleva al encuentro de un desconocido, a la orilla de un camino. ¿Qué
+ puede aprender del milagro quien no ha entendido el anuncio de la Pasión?
+ 
+-San Gregorio Magno predicó sobre este Evangelio el domingo de Quincuagésima
+-en la basílica de San Pedro. Empieza por considerar qué pasará el día
++En su homilía para el domingo de Quincuagésima en la basílica de San Pedro,
++san Gregorio Magno empieza por considerar qué pasará el día
+ en que los discípulos vean morir a Jesús. El dolor los turbará. Cuando
+ recuerden que él mismo les había anunciado su muerte, podrán recordar
+ también la otra parte de lo que les dijo. Si ha sucedido lo primero, hay
+--- a/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/sections/90-apparatus.tex
++++ b/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/sections/90-apparatus.tex
+@@ -17,8 +17,8 @@
+ sin carácter de versión litúrgica proclamada. Sus aclaraciones figuran
+ en cursiva y se conserva la ortografía de la edición de Barcelona.
+ 
+-San Gregorio predicó sobre este Evangelio el mismo domingo y en la misma
+-estación. Su homilía permite conocer cómo explicó el pasaje. Las dos
++La homilía de san Gregorio sobre este Evangelio corresponde al mismo
++domingo y a la misma estación. Las dos
+ interpretaciones de la Misa en su conjunto se proponen aquí a partir de
+ la predicación y los comentarios sobre cada pasaje. De san Cirilo se
+ conservan para estos versículos fragmentos transmitidos en recopilaciones
+--- a/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/sections/concise/10-commentary.tex
++++ b/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/sections/concise/10-commentary.tex
+@@ -19,8 +19,8 @@
+ \emph{In Lucae evangelium expositio}, V, cap. XVIII, sobre Lc 18, 34,
+ cols. 557C--558A.}
+ 
+-San Gregorio Magno, al predicar este Evangelio en San Pedro el Domingo
+-de Quincuagésima, piensa en el momento en que ya no les cabrá duda acerca
++En su homilía para el Domingo de Quincuagésima en San Pedro,
++san Gregorio Magno piensa en el momento en que ya no les cabrá duda acerca
+ de su muerte. Lo verán morir. Entonces les servirá de consuelo habérselo
+ oído anunciar. Se habrá cumplido la parte más dolorosa de lo que
+ les dijo y podrán esperar que se cumpla también la promesa de que
+--- a/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/sections/concise/90-apparatus.tex
++++ b/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/sections/concise/90-apparatus.tex
+@@ -8,8 +8,8 @@
+ particulares.
+ 
+ Las dos interpretaciones de la Misa se proponen a partir de los comentarios
+-sobre cada pasaje. San Gregorio predicó sobre este Evangelio en la misma
+-estación y el mismo domingo. De san Cirilo contamos aquí con fragmentos.
++sobre cada pasaje. La homilía de san Gregorio sobre este Evangelio
++corresponde a la misma estación y al mismo domingo. De san Cirilo contamos aquí con fragmentos.
+ La Biblia de Félix Torres Amat es un texto de estudio de dominio público,
+ sin carácter de versión litúrgica proclamada. Los salmos se citan según
+ la Vulgata, con el número hebreo entre paréntesis. Los textos de terceros
+--- a/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/30-sight.tex
++++ b/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/30-sight.tex
+@@ -22,7 +22,7 @@
+ 
+ Hay en la homilía una comparación que se puede probar a la vista del cielo. Dos personas muy distantes entre sí pueden ver la luna y cada una tener la impresión de que está cerca de su propia casa. A esa altura, ¿cómo señalar con precisión una casa entre las demás? San Juan piensa que la estrella tuvo que bajar. Al ver además que se acomoda al paso de los viajeros, llega a pensar en un espíritu invisible que se les muestra bajo la figura de una estrella. Recuerda la nube que en el desierto indicaba al pueblo cuándo ponerse en camino y cuándo acampar.
+ 
+-Al predicar en San Pedro el día de la Epifanía, san Gregorio Magno observa hacia dónde se dirige la estrella. Es ella la que acude al lugar en que está el Niño. Allí se detiene. Contra quienes pretendían explicar por los astros el destino de Jesús, Gregorio muestra en el relato a una criatura al servicio de su Creador. Le agrada además la conveniencia de este modo de predicar. Cuando Cristo ya habla, tendrá apóstoles que anuncien su palabra a las naciones. Mientras es un niño que aún no habla, una criatura muda lo anuncia a los Magos.\footnote{San Gregorio Magno, \emph{Homilías sobre los Evangelios}, X, 1 y 4-5, sobre Mt 2, 1-12.}
++En su homilía para la Epifanía en San Pedro, san Gregorio Magno observa hacia dónde se dirige la estrella. Es ella la que acude al lugar en que está el Niño. Allí se detiene. Contra quienes pretendían explicar por los astros el destino de Jesús, Gregorio muestra en el relato a una criatura al servicio de su Creador. Le agrada además la conveniencia de este modo de predicar. Cuando Cristo ya habla, tendrá apóstoles que anuncien su palabra a las naciones. Mientras es un niño que aún no habla, una criatura muda lo anuncia a los Magos.\footnote{San Gregorio Magno, \emph{Homilías sobre los Evangelios}, X, 1 y 4-5, sobre Mt 2, 1-12.}
+ 
+ \subsection{El acuerdo entre la señal y la profecía}
+ 
+--- a/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/90-apparatus.tex
++++ b/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/90-apparatus.tex
+@@ -6,7 +6,7 @@
+ 
+ Los pasajes bíblicos de Félix Torres Amat se ofrecen como texto de estudio de dominio público. Conservan la ortografía de la edición de Barcelona y las cursivas de las aclaraciones del traductor. El español que acompaña a las oraciones explica su contenido. Esta obra para los fieles de habla hispana en los Estados Unidos carece de carácter litúrgico oficial.
+ 
+-Los comentarios se refieren a los pasajes indicados. San Gregorio predicó en San Pedro sobre el mismo Evangelio de la Epifanía. Las dos interpretaciones de la Misa en su conjunto son propuestas de este estudio. La investigación, cerrada el 21 de diciembre de 2026, se limita a las ediciones y pasajes examinados. Para las palabras de 1 Cr 29, 12 que adapta el Introito no se halló una explicación patrística directa.
++Los comentarios se refieren a los pasajes indicados. La homilía de san Gregorio para la Epifanía en San Pedro trata del mismo Evangelio. Las dos interpretaciones de la Misa en su conjunto son propuestas de este estudio. La investigación, cerrada el 21 de diciembre de 2026, se limita a las ediciones y pasajes examinados. Para las palabras de 1 Cr 29, 12 que adapta el Introito no se halló una explicación patrística directa.
+ 
+ \section*{Referencias}
+ 
+--- a/src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/sections/90-apparatus.tex
++++ b/src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/sections/90-apparatus.tex
+@@ -83,7 +83,7 @@
+ \href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0 1.0}.
+ Las citas llevan sus referencias.
+ \item Conferencia de Obispos Católicos de los Estados Unidos, calendario
+-litúrgico de 2027, pp. 5, 15-16 y 54, y
++litúrgico de 2027, pp. 5, 15-16 y 54-55, y
+ \href{https://bible.usccb.org/es/bible/lecturas/012427.cfm}{lecturas de
+ la Misa en español del 24 de enero}, n.º 68. Francisco,
+ \href{https://www.vatican.va/content/francesco/es/motu_proprio/documents/papa-francesco-motu-proprio-20190930_aperuit-illis.html}{\emph{Aperuit illis}}, 3.
+--- a/src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/sections/homily-90-notes.tex
++++ b/src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/sections/homily-90-notes.tex
+@@ -1,7 +1,7 @@
+ \runninghead{Fuentes de la homilía}
+ \section*{Nota sobre la homilía}
+ 
+-Homilía para una asamblea parroquial hispana de adultos en los Estados Unidos. El texto hablado tiene 1.408 palabras. A un ritmo de 130 a 140 palabras por minuto se estiman entre diez y once minutos de predicación.
++Homilía para una asamblea parroquial hispana de adultos en los Estados Unidos. El texto hablado tiene 1408 palabras. A un ritmo de 130 a 140 palabras por minuto se estiman entre diez y once minutos de predicación.
+ 
+ La homilía sigue la interpretación «Dejar las redes y volver a pescar». De «La ciudad a la que Dios perdonó» toma la atención al vecino que ha sufrido una injusticia. San Gregorio Magno explica la renuncia de los pescadores y la razón por la que Zaqueo guardó la mitad de sus bienes. La comparación con las oraciones de la Misa y el ejemplo de la venta de comida son de la homilía.
+ 
+--- a/src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/homily-90-notes.tex
++++ b/src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/homily-90-notes.tex
+@@ -10,9 +10,9 @@
+ \section*{Referencias}
+ \begin{itemize}
+ \item Conferencia de Obispos Católicos de los Estados Unidos, \href{https://bible.usccb.org/es/bible/lecturas/010327.cfm}{Epifanía del Señor, 3 de enero de 2027}, n.º 20. Is 60, 1-6, Ef 3, 2-3a. 5-6 y Mt 2, 1-12. \textit{Leccionarios} I-III, Comisión Episcopal de Pastoral Litúrgica de la Conferencia Episcopal Mexicana, © 1987, quinta edición, 2004. Se sigue la página en español, sin cotejo del impreso.
+-\item Félix Torres Amat, \textit{La Sagrada Biblia}, Barcelona, Montaner y Simón, 1883-1884. Is 60, 1-6, Mt 2, 1-12 y 8, 11, Jn 10, 16, Ef 2, 11-19 y 3, 2-6. Transcripción de Emendatio, CC0.
++\item Félix Torres Amat, \textit{La Sagrada Biblia}, Barcelona, Montaner y Simón, 1883-1884. Is 60, 1-6, Mt 2, 1-12, Ef 2, 11-19 y 3, 2-6. Transcripción de Emendatio, CC0.
+ \item \textit{Misal Romano}, tercera edición estadounidense, 2018. Catholic Book Publishing, \href{https://b2c-cbp-assets.s3.amazonaws.com/pdfs/9781947070202.pdf}{índice}, p. 5* (Epifanía, p. 49). Traducción © 2014 de las conferencias episcopales estadounidense y mexicana. Propios y adaptaciones © 2017 de la estadounidense. Derechos reservados del Misal y del Leccionario.
+ \item Las descripciones de las oraciones proceden del \href{https://media.musicasacra.com/books/latin_missal2002.pdf}{\textit{Missale Romanum}}, tercera edición típica, 2002. Vigilia, pp. 112-113 del archivo digital, colecta \textit{Corda nostra} y oración sobre las ofrendas \textit{Suscipe, quaesumus, Domine}. Prefacio de la Epifanía, n.º 38, \textit{Quia ipsum in Christo}, pp. 315-316. Enmiendas de Navidad en \href{https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/2000/notitiae-44-\%282008\%29/Notitiae-503-504-2008.pdf}{\textit{Notitiae} 44}, 2008, p. 370. Sin cotejo íntegro de la reimpresión enmendada ni del libro de altar en español.
+-\item Santo Tomás de Aquino, \href{https://www.corpusthomisticum.org/cep.html}{\textit{Comentario a la carta a los Efesios}}, cap. 3, lección 1, sobre Ef 3, 2. 5-6. \href{https://www.corpusthomisticum.org/sth4027.html}{\textit{Suma de teología}}, III, cuestión 36, artículo 8, respuesta principal y respuesta a la tercera objeción. Texto latino de Corpus Thomisticum.
++\item Santo Tomás de Aquino, \href{https://www.corpusthomisticum.org/cep.html}{\textit{Comentario a la carta a los Efesios}}, cap. 3, lección 1, sobre Ef 3, 2. 5-6. Al explicar Ef 3, 6, santo Tomás cita Mt 8, 11 y Jn 10, 16. \href{https://www.corpusthomisticum.org/sth4027.html}{\textit{Suma de teología}}, III, cuestión 36, artículo 8, respuesta principal y respuesta a la tercera objeción. Texto latino de Corpus Thomisticum.
+ \item Congregación para el Culto Divino y la Disciplina de los Sacramentos, \href{https://www.iglesia.cl/documentos_sac/25022015_1008am_54edc956b71ff.pdf}{\textit{Directorio homilético}}, Ciudad del Vaticano, 2014, nn. 126-128 y 130. Texto español difundido por la Conferencia Episcopal de Chile.
+ \end{itemize}
+--- a/src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/10-texts.tex
++++ b/src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/10-texts.tex
+@@ -250,4 +250,3 @@
+ \subsection{Bendición solemne de la Epifanía}
+ \label{proper-epiphany-blessing}
+ \textit{Deus, qui vos de tenebris}, serie I, n.º 4. Si se elige esta bendición, el sacerdote pide para nosotros firmeza en la fe, la esperanza y la caridad. Pide también que iluminemos a nuestros hermanos y lleguemos al término de nuestro viaje con el gozo de los magos.
+-
+--- a/src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/sections/homily-10-spoken.tex
++++ b/src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/sections/homily-10-spoken.tex
+@@ -10,13 +10,13 @@
+ 
+ I wonder how ready we are to accept anything from a friend who's been sick in bed for months.
+ 
+-Job has been counting just how many months he's spent in misery. He knows how a laborer feels toward the end of the day when there's still work to do and he's waiting to get paid. At least the laborer can look forward to nightfall. Job lies down and begins to wish it were morning.
++Job's misery has lasted for months. He knows how a laborer feels toward the end of the day when there's still work to do and he's waiting to get paid. At least the laborer can look forward to nightfall. Job lies down and begins to wish it were morning.
+ 
+ And yet he feels his life going by so fast he can hardly follow it. He thinks of the shuttle that a weaver sends flying across the loom. A man can spend a whole night wishing it away and be frightened in the morning at how little time he has left.
+ 
+ Job's children have died. He's lost his health. By the end of the reading he can see no prospect of ever being happy again. Even as he says so, he asks God to remember him.
+ 
+-Three friends have come to comfort Job. They were so grieved at the sight of him that they sat down on the ground beside him. Seven days and seven nights went by without a word. Once they began to speak, Job had to tell them how badly they'd let him down. He compares them to a stream that dries up in the heat just when the travelers who were counting on it arrive.
++Three friends have come to comfort Job. They were so grieved at the sight of him that they sat down on the ground beside him. Seven days and seven nights went by without a word. Once they began to speak, Job had to tell them how badly they'd let him down. He compares them to a stream that dries up in the heat. Imagine the travelers who counted on it reaching the bank and finding it dry.
+ 
+ Near the end of the book, Job himself admits to God that he's spoken about things beyond his understanding. God has a rebuke for the three friends. They've spoken wrongly about him. He sends them back to Job with offerings so that Job can pray for them.
+ 
+--- a/src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/sections/homily/90-apparatus.tex
++++ b/src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/sections/homily/90-apparatus.tex
+@@ -1,7 +1,7 @@
+ \section{Note on Sources and Delivery}
+ 
+ For an adult parish assembly on Sexagesima Sunday, 31 January 2027.
+-The 1,443 spoken words would take about eleven and a half minutes at
++The 1,441 spoken words would take about eleven and a half minutes at
+ 125 words a minute. This is an estimate.
+ 
+ The first interpretation in the full study considers how Christ
+--- a/src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/sections/homily/90-apparatus.tex
++++ b/src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/sections/homily/90-apparatus.tex
+@@ -1,8 +1,8 @@
+ \section{Note on Sources and Delivery}
+ 
+ For an adult parish assembly on Quinquagesima Sunday, February 7,
+-2027. At 125 words a minute the 1,360 spoken words would take about
+-10 minutes 53 seconds. This is an estimate.
++2027. At 125 words a minute the 1,358 spoken words would take about
++10 minutes 52 seconds. This is an estimate.
+ 
+ The study's first interpretation asks how the cure could strengthen
+ the faith of the Twelve. The second asks what a giver can lack even
+--- a/src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/sections/homily-90-notes.tex
++++ b/src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/sections/homily-90-notes.tex
+@@ -1,6 +1,6 @@
+ \section{Note on sources and delivery}
+ 
+-For an adult parish assembly in the United States on 7 February 2027. The 1,357 spoken words take an estimated 10 minutes 51 seconds at 125 words per minute.
++For an adult parish assembly in the United States on 7 February 2027. The 1,355 spoken words take an estimated 10 minutes 50 seconds at 125 words per minute.
+ 
+ The homily follows \emph{How the wounded can serve} from the woman's recovery to the prayer of the risen Christ in his people. From \emph{What Paul can give freely} it takes Paul's decision to forgo support from Corinth and his hope of sharing his hearers' reward. The visit to a sick friend and the application of the prayers of the Mass are the homily's own.
+ 
+--- a/src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/sections/homily-90-notes.tex
++++ b/src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/sections/homily-90-notes.tex
+@@ -1,7 +1,7 @@
+ \runninghead{Fuentes de la homilía}
+ \section*{Nota sobre la homilía}
+ 
+-Para una asamblea parroquial hispana de adultos en los Estados Unidos. El texto hablado tiene 1.410 palabras. A un ritmo de 130 a 140 palabras por minuto, se estima una duración de diez a once minutos.
++Para una asamblea parroquial hispana de adultos en los Estados Unidos. El texto hablado tiene 1410 palabras. A un ritmo de 130 a 140 palabras por minuto, se estima una duración de diez a once minutos.
+ 
+ La homilía sigue la interpretación «La mano que Jesús sanó vuelve a servir». San Beda explica el vigor de la mujer y la oración de Cristo en los fieles. En 1 Cor 8, 13, Pablo se declara dispuesto a privarse de la carne por amor a un hermano. La segunda interpretación, «Lo que Pablo puede dar por voluntad propia», muestra esa misma solicitud en el consejo que da el apóstol a un invitado. Si le advierten que la carne se ofreció a un ídolo, ha de abstenerse por consideración a quien le dio el aviso (1 Cor 10, 25-29). La homilía retoma del estudio el ejemplo de la visita al enfermo y lo relaciona con las oraciones de la Misa.
+ 
+--- a/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/20-commentary.tex
++++ b/src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/20-commentary.tex
+@@ -2,7 +2,7 @@
+ 
+ \subsection{El Señor que buscaban}
+ 
+-La gente que preguntaba dónde estaba el Dios de la justicia tenía una queja contra él. A los que obraban mal parecía irles bien. ¿Acaso los miraba el Señor con agrado? En el libro de Malaquías, inmediatamente después de esa pregunta, Dios anuncia el envío de un mensajero que le preparará el camino. Y el Señor a quien buscaban vendrá a su templo. Los mismos que pedían que se hiciera justicia tendrán que comparecer ante él (Mal 2, 17 y 3, 1-5).
++La gente que preguntaba dónde estaba el Dios de la justicia tenía una queja contra él. A los que obraban mal parecía irles bien. ¿Acaso los miraba el Señor con agrado? En el libro de Malaquías, inmediatamente después de esa pregunta, Dios anuncia el envío de un mensajero que le preparará el camino. Y el Señor a quien buscaban vendrá a su templo. Los mismos que pedían que se hiciera justicia tendrán que comparecer ante él (Mal 2, 17 y 3, 1-5. 15).
+ 
+ El profeta describe lo que les espera a los hijos de Leví. Para que presenten una ofrenda justa, el Señor los purificará como se purifica la plata en el fuego. También comparecerá como testigo contra quienes defraudan en el jornal al trabajador, oprimen a la viuda y al huérfano o hacen injusticia al extranjero. La pregunta por la justicia de Dios llega hasta el momento en que se paga un salario.
+ 
+--- a/src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/research/source-bindings.toml
++++ b/src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/research/source-bindings.toml
+@@ -220,7 +220,7 @@
+ 
+ [[bindings]]
+ source_id = "segment.john-chrysostom.homilies-on-first-corinthians.ccel-web-2026-09-28.complete-first-corinthians"
+-loci = ["Homily XXII.3–5, lines 11254–11422"]
++loci = ["Homily XXII.3–5, lines 11247–11423"]
+ role = "reception"
+ states = ["cataloged", "acquired", "inspected"]
+ context = "Paul on obligation, freedom and saving some."
+--- a/src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/research/acquisitions.md
++++ b/src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/research/acquisitions.md
+@@ -33,7 +33,7 @@
+ | [ambrose, expositio-evangelii-secundum-lucam, 2026-sophia-scriptura-csel32-latin, complete-normalized-de3e03d6](<https://sophiascriptura.com/fathers/ambrose-expositio-lucam/read/>) | 2026-12-09 | 5.46, 5.47 | licensed | 734,445 | `de3e03d6ea323de87478352a8fe68dfdfa2dd128f494b92ee03fe7c6b3c10811` |
+ | [ambrose, expositio-evangelii-secundum-lucam, 2026-sophia-scriptura-csel32-latin, complete-latin-json-690bb131](<https://sophiascriptura.com/data/idx/text/ambrose-expositio-lucam.json>) | 2026-12-09 | 5.46 | licensed | 943,958 | `690bb1319de9f11b690d37cfced15c3d7db80dabce95f8720b8c2833a69755ec` |
+ | [nicene-and-post-nicene-fathers, series-1-volume-10, ccel-web-2026-09-17, ccel-text-adb8f1c9](<https://ccel.org/ccel/s/schaff/npnf110/cache/npnf110.txt>) | 2026-09-17 | Homily XV.4,6, lines 8894–8947 and 8997–9025, Homily XXVII.1–2, lines 17402–17506 | public-domain | 3,345,978 | `adb8f1c9a988c5050a20fb9fdbf75143dcb227e95e3dad2f560a63b757923648` |
+-| [john-chrysostom, homilies-on-first-corinthians, ccel-web-2026-09-28, complete-first-corinthians](<https://ccel.org/ccel/s/schaff/npnf112/cache/npnf112.txt>) | 2026-09-28 | Homily XXII.3–5, lines 11254–11422 | public-domain | 2,897,359 | `10a3454d6c08d52088837132f06ca07c5a1ec9d7264d909fa92c48aa3b2ddddc` |
++| [john-chrysostom, homilies-on-first-corinthians, ccel-web-2026-09-28, complete-first-corinthians](<https://ccel.org/ccel/s/schaff/npnf112/cache/npnf112.txt>) | 2026-09-28 | Homily XXII.3–5, lines 11247–11423 | public-domain | 2,897,359 | `10a3454d6c08d52088837132f06ca07c5a1ec9d7264d909fa92c48aa3b2ddddc` |
+ | [augustine, enarrationes-in-psalmos, english-npnf8-ccel-web-2026-09-05, ccel-npnf108-text-d6841950](<https://ccel.org/ccel/s/schaff/npnf108/cache/npnf108.txt>) | 2026-09-05 | 16.5-8, 28.9, 33.21-23, 42.5, 94.2,8-9, 95.9-10, 106.4, 116.1, 146.1-10 | public-domain | 5,029,159 | `d6841950333024906294e6e829f7512d08b3adf62ae6cee3615d18a7ad0020e9` |
+ | [robert-bellarmine, commentary-on-the-book-of-psalms, 2026-09-05-osullivan-ecatholic2000, historical-text-357551e1](<https://www.ecatholic2000.com/bellarmine/commentary-on-psalms.shtml>) | 2026-09-05 | Psalm 16, explanations 5–7, Psalm 28, explanation 9, Psalm 33, explanations 1, 5, 15, 17–20, 22, Psalm 42, explanations 3–6, Psalm 76, explanation 2, citing Job 7:1, Psalm 94, explanations 1, 6–7, Psalm 95, explanations 8–9, Psalm 106, explanations 4–9, Psalm 116, explanations 1–2, Psalm 146, explanations 1–6 | public-domain | 2,161,772 | `357551e186b7c400fcd4f442ef2a70f6e51b7148ae69ab467b93b4a64ae51bc2` |
+ | [thomas-aquinas, summa-theologiae, 2006-english-dominicans-gutenberg-secunda-secundae, pg18755-body-13b14d17](<https://www.gutenberg.org/ebooks/18755.txt.utf-8>) | 2026-10-13 | II-II.28.1.objection-2, II-II.28.1.reply-2, II-II.58.7.sed-contra, II-II.58.7.corpus, II-II.118.3.objection-1, II-II.118.3.corpus, II-II.118.3.reply-1, II-II.58.3.reply-2, II-II.81.6.objection-3, II-II.81.6.reply-3 | public-domain | 4,115,445 | `13b14d17088d5c73e9832c94de400d93a906d436fafcf8c42f08f4a235785376` |
+--- a/src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/sections/40-free-preaching.tex
++++ b/src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/sections/40-free-preaching.tex
+@@ -16,7 +16,7 @@
+ 
+ Paul uses the example of a steward. A man placed in charge of a household can hardly take credit for deciding that the household ought to be fed. It was entrusted to him for that purpose. If Paul were to leave the Gospel unpreached, he would fail the one who sent him. Yet he says he can count on a reward if he preaches willingly. In the next breath he speaks of preaching without charge. The danger is that we might conclude that the harder part of his work, preaching Christ, is worth less than a decision about money.\footnote{1 Corinthians 9:16--18. Chrysostom, \emph{Homilies on First Corinthians}, XXII.3.}
+ 
+-Chrysostom draws out that difficulty. In the work of proclaiming God's message a man can rival the angels. In what respect could giving up an income be greater than that? Chrysostom turns to the words about Paul's will in verse 17. Where Challoner has “against my will,” the English translation of the homily has “not of mine own will.” For Chrysostom the question is who took the initiative. Christ gave Paul the commission to preach, and Paul could embrace it with his whole heart. Christ left him free to accept support. By preaching at his own expense Paul freely gave more than Christ had required of him.\footnote{1 Corinthians 9:16--18, Challoner. Chrysostom, \emph{Homilies on First Corinthians}, XXII.3, translated by Hubert Kestell Cornish and John Medley, revised by T.~W.~Chambers.}
++Chrysostom draws out that difficulty. In the work of proclaiming God's message a man can rival the angels. In what respect could giving up an income be greater than that? Chrysostom turns to the words about Paul's will in verse 17. Where Challoner has “against my will,” the English translation of the homily has “not of mine own will.” For Chrysostom the question is who took the initiative. Christ gave Paul the commission to preach, and Paul could embrace it with his whole heart. Christ left him free to accept support. By preaching without charge to the Corinthians, Paul freely gave more than Christ had required of him.\footnote{1 Corinthians 9:16--18, Challoner. Chrysostom, \emph{Homilies on First Corinthians}, XXII.3, translated by Hubert Kestell Cornish and John Medley, revised by T.~W.~Chambers.}
+ 
+ Chrysostom puts a name to the objection. “What then, tell me, hath Peter no reward?” Peter and the other apostles would have every reason to hope for a reward for doing what Christ commanded. What Paul says of the man who received a charge is that he has a stewardship. He never says the man will go unrewarded. By the time Paul speaks of his additional generosity we can see why he keeps referring to support as a right. The teacher who receives it has done nothing blameworthy.\footnote{Chrysostom, \emph{Homilies on First Corinthians}, XXII.3.}
+ 
+@@ -42,9 +42,9 @@
+ 
+ The acclamation from Matthew concerns a much greater cost of coming among us. Christ bears our infirmities. In Preface III we thank God for saving us through the very human nature in which we die. The apostle who sets aside his privileges for the weak has first received the mercy of the Son who took mortal flesh for him. What Paul has to preach is the life of that Son, from his birth through his Passion to his Resurrection, the events for which we thank God in Preface II.\footnote{Matthew 8:17. Thomas Aquinas, \emph{Summa theologiae}, III, question 14, article 1. \emph{Roman Missal}, Order of Mass, nos.~53--54.}
+ 
+-There is a limit to what a preacher can accept from others. In the synagogue a spirit has already identified Jesus as the Holy One of God. Why silence the demons at the door when they know him? Bede fears for the person who starts to follow a teacher because of one true thing he has heard him say. The devil can use that truth to give a lie a hearing. Thomas asks just how much the demons knew. The miracles gave them reason to suspect that Jesus was the Son of God. They failed to foresee what his death would do to their power. Nor should a corrupt speaker take up the work entrusted to the apostles.\footnote{Mark 1:23--26, 34. Bede, \emph{Commentary on Mark}, I, on 1:34. Thomas Aquinas, \emph{Summa theologiae}, III, question 44, article 1, replies 2--3.}
++There is a limit to what a preacher can accept from others. In the synagogue a spirit has already identified Jesus as the Holy One of God. Why silence the demons at the door when they know him? Bede fears for the person who starts to follow a teacher because of one true thing he has heard him say. The devil can use that truth to give a lie a hearing. Thomas asks just how much the demons knew. The miracles gave them reason to suspect that Jesus was the Son of God. They failed to foresee what his death would do to their power. Thomas gives a further reason for the command to be silent. The demons had no right to take the apostles' place in proclaiming Christ.\footnote{Mark 1:23--26, 34. Bede, \emph{Commentary on Mark}, I, on 1:34. Thomas Aquinas, \emph{Summa theologiae}, III, question 44, article 1, replies 2--3.}
+ 
+-Simon's report that everyone is looking for Jesus leaves out the people of the next town. Jesus proposes going elsewhere. He has been praying alone before the day's work begins. Thomas describes a life in which a man can give others in teaching the fruit of his contemplation. There is good reason for a preacher to withdraw sometimes. Thomas points to occasions when the Lord sought rest, prayed or taught his followers to avoid doing things for show. Mark tells us what Jesus did that morning. He prayed.\footnote{Mark 1:35--39. Thomas Aquinas, \emph{Summa theologiae}, III, question 40, article 1, replies 2--3.}
++Simon's report that everyone is looking for Jesus leaves out the people of the next town. Jesus proposes going elsewhere. Thomas describes a life in which a man can give others in teaching the fruit of his contemplation. There is good reason for a preacher to withdraw sometimes. Thomas points to occasions when the Lord sought rest, prayed or taught his followers to avoid doing things for show. That morning, Mark tells us, Jesus went out before dawn to pray alone.\footnote{Mark 1:35--39. Thomas Aquinas, \emph{Summa theologiae}, III, question 40, article 1, replies 2--3.}
+ 
+ Thomas quotes the decision to preach in the neighboring towns when he explains the poverty of Jesus. To give himself wholly to preaching, a man needs freedom from the cares wealth would bring him. Paul is concerned about the effect of accepting help on the people of Corinth. Thomas considers the effect of possessions on the preacher himself. In one case a hearer could be put off by the cost. In the other the preacher could have too little time to spare for a new hearer. When we give thanks for the Ascension in Preface IV, we can see a further reason why no town could keep Jesus for itself. He goes to the Father to open heaven to us.\footnote{Thomas Aquinas, \emph{Summa theologiae}, III, question 40, article 3, citing Mark 1:38. 1 Corinthians 9:12. \emph{Roman Missal}, Order of Mass, no.~55.}
+ 

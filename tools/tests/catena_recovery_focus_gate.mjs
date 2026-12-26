@@ -43,11 +43,11 @@ const CHROME_CANDIDATES = [
 ];
 const EXIT_NO_BROWSER = 3;
 
-/* The route with the eight recorded translation absences, and a route whose
+/* A route on which a translation is recorded as absent, and a route whose
  * book is not a book — the reviewed invalid address that offers recovery. */
 const ABSENCE_ROUTE = '/catena/index.html#book=Gen&chapter=1&bible=douay-rheims&voice=translation:en';
 const INVALID_ROUTE = '/catena/index.html#book=Zzz&chapter=1&bible=douay-rheims';
-const RECOVERY_LABEL = 'Open the nearest valid page';
+const RECOVERY_LABEL = 'Open Genesis 1 instead';
 
 const jsonAt = process.argv.indexOf('--json-out');
 const jsonOut = jsonAt >= 0 ? resolve(process.argv[jsonAt + 1]) : null;
@@ -439,7 +439,7 @@ async function mousePath(cdp, base) {
   await cdp.send('Page.navigate', { url: 'about:blank' });
   await pause(150);
   await cdp.send('Page.navigate', { url: base + ABSENCE_ROUTE });
-  await waitFor(cdp, `document.querySelector('.absence-list .absence')`, 'the absence rows');
+  await waitFor(cdp, `document.querySelector('#reading[aria-busy="false"] .passage-toggle')`, 'the commentary');
   await pause(200);
 
   await test('a-mouse-press-on-the-region-draws-no-ring', async () => {
@@ -508,7 +508,7 @@ async function failurePath(cdp, base) {
     const real = window.fetch;
     window.__refused = [];
     window.fetch = (url, init) => {
-      if (/structure\\/catena\\/(?:books\\/)?[0-9]/.test(String(url))) {
+      if (/structure\\/catena\\/(?:chapters\\/)?[0-9]/.test(String(url))) {
         window.__refused.push(String(url));
         return Promise.reject(new TypeError('failed to fetch'));
       }
@@ -534,12 +534,11 @@ async function failurePath(cdp, base) {
   await test('the-recovery-really-failed', async () => {
     const state = await evaluate(cdp, `(() => ({
       refused: (window.__refused || []).length,
-      classes: [...document.getElementById('reading').children].map((one) => one.className),
-      said: (document.getElementById('reading').textContent || '').slice(0, 160)
+      failed: [...document.querySelectorAll('#reading .failed')].map((one) => one.textContent)
     }))()`);
     if (!state.refused) throw new Error('no chapter request was refused at all');
-    if (!state.classes.some((one) => String(one).includes('error'))) {
-      throw new Error('the page did not fail: ' + JSON.stringify(state.classes));
+    if (!state.failed.some((one) => /commentary .* did not load/.test(one))) {
+      throw new Error('the page did not fail: ' + JSON.stringify(state));
     }
     return state;
   });
@@ -570,33 +569,44 @@ async function absenceRows(cdp, base) {
    * build step that stripped text nodes could not pass one and fail the
    * other. */
   await cdp.send('Page.navigate', { url: base + ABSENCE_ROUTE });
-  await waitFor(cdp, `document.querySelector('.absence-list .absence')`, 'the absence rows');
-  await pause(200);
+  await waitFor(cdp, `document.querySelector('#reading[aria-busy="false"] .tier-absence .tier-toggle')`,
+    'the works with no translation');
+  await evaluate(cdp, `document.querySelector('.tier-absence .tier-toggle').click()`);
 
   await test('absence-rows-read-apart-when-flattened', async () => {
-    const rows = await evaluate(cdp, `(() => [...document.querySelectorAll('.absence-list .absence')]
+    const rows = await evaluate(cdp, `(() => [...document.querySelectorAll('.tier-absence li')]
       .map((row) => ({
-        author: (row.querySelector('.absence-author') || {}).textContent || '',
-        work: (row.querySelector('.absence-work') || {}).textContent || '',
+        author: (row.querySelector('.work-author') || {}).textContent || '',
+        work: (row.querySelector('.work-title') || {}).textContent || '',
         flattened: row.textContent,
         rendered: row.innerText
       })))()`);
     if (!rows.length) throw new Error('no absence row rendered at all');
     for (const row of rows) {
-      if (row.flattened.includes(row.author + row.work)) {
-        throw new Error('flattened together: ' + row.flattened.slice(0, 80));
-      }
-      if (!row.flattened.startsWith(row.author + ' — ' + row.work)) {
-        throw new Error('no delimiter: ' + row.flattened.slice(0, 80));
-      }
-      if (!row.rendered.includes('—')) {
-        throw new Error('the rendered text carries no delimiter: '
-          + row.rendered.slice(0, 80));
+      for (const said of [row.flattened, row.rendered]) {
+        if (!said.startsWith(row.author + ', ' + row.work)) {
+          throw new Error('the author and the work run together: ' + said.slice(0, 80));
+        }
       }
     }
     return { rows: rows.length, first: rows[0].flattened.slice(0, 80) };
   });
 }
+
+const PRESS = (label) => `[...document.querySelectorAll('button')].find((one) => one.textContent === '${label}'
+  && one.checkVisibility()).click()`;
+
+const IN_VIEW = `(() => {
+  const box = document.activeElement.getBoundingClientRect();
+  return box.height && box.top >= 0 && box.bottom <= innerHeight;
+})()`;
+
+/* The line at the top of the screen, under the bar, and where it begins. */
+const AT_TOP = `(() => {
+  const edge = document.getElementById('workspace-bar').offsetHeight + 1;
+  const row = [...document.querySelectorAll('.passage-row')].find((one) => one.getBoundingClientRect().bottom > edge);
+  return row ? { said: row.textContent.slice(0, 80), top: row.getBoundingClientRect().top } : null;
+})()`;
 
 async function verseNavigation(cdp, base, width) {
   await cdp.send('Page.navigate', { url: 'about:blank' });
@@ -609,66 +619,87 @@ async function verseNavigation(cdp, base, width) {
   await cdp.send('Page.navigate', {
     url: base + '/catena/index.html#book=Mark&chapter=1&bible=douay-rheims'
   });
-  await waitFor(cdp, `document.querySelector('[data-verse="42"] .verse-trigger')`,
+  await waitFor(cdp, `document.querySelector('#reading[aria-busy="false"] [data-verse="42"] .verse-trigger')`,
     'the commentary on Mark 1:42');
 
   await test('verse-to-commentary-and-back-' + width, async () => {
     const address = await evaluate(cdp, `(() => {
-      const link = document.querySelector('[data-verse="42"] a');
+      const link = document.querySelector('[data-verse="42"] .verse-trigger');
+      const said = link.href; // once chosen, the number leads back to the whole chapter
+      link.focus();
       link.click();
-      return link.href;
+      return said;
     })()`);
     if (!address.endsWith('#book=Mark&chapter=1&bible=douay-rheims&verses=42')) {
       throw new Error('unexpected verse citation: ' + address);
     }
-    await waitFor(cdp, "location.hash.includes('verses=42') && document.activeElement.matches('.chain-column')",
-      'the selected commentary to take focus');
-    const verse = await evaluate(cdp, `(() => {
-      const fragment = document.querySelector('.fragment-body');
-      fragment.closest('.author-body').open = true;
-      fragment.open = true;
-      document.querySelector('.chapter-body').open = false;
-      const jump = fragment.querySelector('.fragment-jump');
-      jump.focus();
-      jump.click();
-      return document.activeElement.closest('[data-verse]')?.dataset.verse;
-    })()`);
-    if (!verse) throw new Error('the Scripture jump did not focus its verse');
-    await waitFor(cdp, `(() => {
-      const rect = document.activeElement.getBoundingClientRect();
-      return document.querySelector('.chapter-body').open && rect.height && rect.top >= 0 && rect.bottom <= innerHeight;
-    })()`, 'the focused Scripture number to be in the viewport');
-    await evaluate(cdp, `document.querySelector('.focus-clear').click()`);
-    await waitFor(cdp, "!location.hash.includes('verses=') && document.activeElement.matches('.chain-column')",
-      'clearing the range to return to the whole chain');
+    // Below the text the commentary is a page away, so the reader is taken to
+    // it; beside the text they stay at the verse.
+    await waitFor(cdp, `location.hash.includes('verses=42') && document.querySelector('.commentary-title').textContent === 'Verse 42'
+      && document.activeElement.matches('${width < 960 ? '.commentary-title' : '[data-verse="42"] .verse-trigger'}')`,
+      'the commentary on the verse, and the reader where they can go on');
+    await evaluate(cdp, `document.querySelector('.passage-toggle').click()`);
+    await waitFor(cdp, `document.querySelector('.is-open .passage-actions')`, 'an open passage');
+    await evaluate(cdp, PRESS('See the verses'));
+    await waitFor(cdp, `document.activeElement.matches('.verse-trigger') && ${IN_VIEW}`,
+      'the focused Scripture number to be in the viewport');
+    const verse = await evaluate(cdp, `document.activeElement.textContent`);
+    await evaluate(cdp, PRESS('Whole chapter'));
+    await waitFor(cdp, `!location.hash.includes('verses=') && document.activeElement.matches('.verse-trigger, .commentary-title')
+      && ${IN_VIEW}`, 'the whole chapter, with the reader at the verse they came from');
     return { verse };
   });
   await test('bulk-expansion-reflects-manual-disclosures-' + width, async () => {
     await cdp.send('Page.navigate', {
-      url: base + '/catena/index.html#book=Mark&chapter=2&bible=douay-rheims'
+      url: base + '/catena/index.html#book=3John&chapter=1&bible=douay-rheims'
     });
-    await waitFor(cdp, `document.getElementById('reference').textContent === 'Mark 2'
-      && document.querySelector('#reading[aria-busy="false"] .author-body')`, 'Mark 2 commentary');
-    await evaluate(cdp, `document.querySelector('.author-body').open = false;
-      document.querySelector('.chain-expand').click()`);
-    await waitFor(cdp, `document.querySelector('.author-body').open
-      && [...document.querySelectorAll('.fragment-body')].every(d => d.open)
-      && document.querySelector('.chain-expand').textContent === 'Collapse all'`, 'expanded fragments');
-    await evaluate(cdp, `document.querySelector('.fragment-body > summary').click()`);
-    await waitFor(cdp, `document.querySelector('.chain-expand').textContent === 'Expand all'`,
+    await waitFor(cdp, `document.getElementById('reference').textContent === '3 John 1'
+      && document.querySelector('#reading[aria-busy="false"] .passage-toggle')`, 'the commentary on 3 John');
+    await evaluate(cdp, `document.getElementById('view-button').click(); document.getElementById('open-all').click()`);
+    await waitFor(cdp, `document.getElementById('open-all').textContent === 'Every passage is open'
+      && document.querySelector('.passage-row') && [...document.querySelectorAll('.passage-row')].every((one) => one.matches('.is-open'))`,
+      'every passage to open');
+    await evaluate(cdp, `document.querySelector('.passage-toggle').click()`);
+    await waitFor(cdp, `document.getElementById('open-all').textContent.startsWith('Open all ')`,
       'the bulk action to follow the manual closure');
+  });
+  await test('back-returns-to-the-passage-at-the-top-' + width, async () => {
+    await cdp.send('Page.navigate', { url: base + '/catena/index.html#book=Mark&chapter=1&bible=douay-rheims' });
+    await waitFor(cdp, `document.getElementById('reference').textContent === 'Mark 1'
+      && document.querySelector('#reading[aria-busy="false"] .passage-toggle')`, 'the commentary on Mark 1');
+    await evaluate(cdp, `(() => {
+      const rows = document.querySelectorAll('.passage-row');
+      rows[Math.floor(rows.length / 2)].scrollIntoView({ block: 'start', behavior: 'instant' });
+      scrollBy({ top: 20, behavior: 'instant' });
+    })()`);
+    await pause(150);
+    const left = await evaluate(cdp, AT_TOP);
+    await evaluate(cdp, `location.hash = '#book=Mark&chapter=2&bible=douay-rheims'`);
+    await waitFor(cdp, `document.getElementById('reference').textContent === 'Mark 2'
+      && document.querySelector('#reading[aria-busy="false"] .passage-toggle')`, 'the commentary on Mark 2');
+    await evaluate(cdp, 'history.back()');
+    await waitFor(cdp, `document.getElementById('reference').textContent === 'Mark 1'
+      && document.querySelector('#reading[aria-busy="false"] .passage-toggle')
+      && ((now) => now && now.said === ${JSON.stringify(left.said)} && Math.abs(now.top - ${left.top}) <= 2)(${AT_TOP})`,
+      'the same passage at the same height');
+    return left;
   });
   if (width === 393) {
     await cdp.send('Emulation.setDeviceMetricsOverride', {
       width: 320, height: 852, deviceScaleFactor: 1, mobile: false
     });
-    await test('chapter-finder-and-step-controls-reflow-at-double-text', async () => {
+    await test('every-control-fits-a-narrow-page-at-double-text', async () => {
       await evaluate(cdp, "document.documentElement.style.fontSize = '200%'");
-      for (const id of ['commentary-finder', 'controls-filter']) {
-        await evaluate(cdp, `document.getElementById('${id}').open = true`);
-        await waitFor(cdp, `document.getElementById('${id}').open
-          && document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1`,
-          id + ' to fit at 320px with enlarged text');
+      for (const [what, act] of [
+        ['the chapter', 'true'],
+        ['the View menu', `document.getElementById('view-button').click()`],
+        ['the reference box', `(() => { const box = document.getElementById('reference-input'); box.focus();
+          box.value = 'Ps 22'; box.dispatchEvent(new Event('input', { bubbles: true })); })()`]
+      ]) {
+        await evaluate(cdp, act);
+        await pause(150);
+        await waitFor(cdp, `document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1`,
+          what + ' to fit at 320px with enlarged text');
       }
     });
   }

@@ -8,6 +8,26 @@
 # On 2026-12-23 the source-registration stage (iteration 0) of run 4467138fb64e25c0, a Claude Code
 # harness subagent (model claude-opus-5-6), revised rows 28, 29, 42 and 67-74 and added rows for
 # bindings 75 onward (research/scope.md 13).
+# On 2026-12-23 the source-registration stage (iteration 0) of run 0c8ae33eb6a1e55c, a Claude Code
+# harness subagent (model claude-opus-5-6), revised rows 28, 35, 36, 45, 46, 52 and 55 and added rows
+# for bindings 129-131 (research/scope.md 13).
+# On 2026-12-23 the research stage (iteration 1) of the same run (the same harness and model) changed
+# bindings 16-27, 36, 50, 54 and 55, brought their digests and loci here into line, corrected the
+# reasons of rows 35, 36, 50 and 54, and added row 132 for source registration to confirm
+# (research/scope.md 15).
+# On 2026-12-23 the source-registration stage (iteration 1) of the same run (the same harness and model)
+# confirmed those rows at their witnesses, revised row 54 and added rows for bindings 133-136
+# (research/scope.md 13).
+# On 2026-12-23 the research stage (iteration 2) of the same run (the same harness and model) corrected the reasons
+# of rows 35 and 52, brought the digest of row 54 into line and added rows 137-165 for source registration to
+# confirm (research/scope.md 16).
+# On 2026-12-23 the source-registration stage (iteration 2) of the same run (the same harness and model) compared
+# rows 54 and 137-165 with their records and edges, revised rows 139, 140, 141 and 163, renewed row 129 and added
+# rows for bindings 166-170 (research/scope.md 13).
+# On 2026-12-24 the research stage (iteration 3) of the same run renewed the digests of rows 59, 133, 148, 150, 166, 167 and 168
+# and brought the reasons of rows 40, 42, 59 and 148 into line, for source registration to confirm.
+# On 2026-12-24 the source-registration stage (iteration 3) of the same run confirmed those rows at their witnesses, corrected
+# the reason of 59 and the locus of 148, admitted 42 and added the rows for bindings 171-172 (research/scope.md 13).
 schema = 1
 contract = "proper-study-source-dispositions-v1"
 document = "liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"
@@ -181,10 +201,10 @@ reason = "Library passage for Lasance's Postcommunion; a translation of liturgic
 [[sources]]
 id = "clementine-exodus"
 binding_index = 16
-binding_sha256 = "ba752112c3adbdc0ef20b61c0d5be4aefe0f0e5985ea6c51ceb68fdf4bd09428"
+binding_sha256 = "717a58f299bd87288597656bb44d251b90aaa57744d93b0630a425e162506224"
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-02-exodus-489219e2"
 source_fingerprint = "sha256:f66a5f177501b3101db81fae4b4549108e0ddb13478544d42bd760398f415a02"
-locus = "Ex.16.4-15"
+locus = "Ex.16.1-36"
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "Clementine Vulgate verse text; Scripture itself, textual control."
@@ -192,10 +212,10 @@ reason = "Clementine Vulgate verse text; Scripture itself, textual control."
 [[sources]]
 id = "clementine-psalms"
 binding_index = 17
-binding_sha256 = "3e670c832a2dfc06303d138427fb8b6be91b47b21e651876bf4abe69a3053e49"
+binding_sha256 = "b20f51b081eb120770860163a7469ed4779963ac621d2be4eea6df0847adf100"
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
 source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
-locus = "Ps.23.1; Ps.23.7-10; Ps.79.1-3; Ps.97.3"
+locus = "Ps.23.1-10, Ps.79.1-20, Ps.97.3"
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "Clementine Vulgate verse text; Scripture itself, textual control."
@@ -203,10 +223,10 @@ reason = "Clementine Vulgate verse text; Scripture itself, textual control."
 [[sources]]
 id = "clementine-isaias"
 binding_index = 18
-binding_sha256 = "2e39a1ec46ef34d13823f09321e1af9d8fea4537d3e7024380ca11d51f73bc32"
+binding_sha256 = "279834ef9d11f46f732a3d44954195a6af48efd81d59df43ebbc5faa2db9c35d"
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
 source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
-locus = "Isa.35.4; Isa.40.3-5; Isa.40.9-10; Isa.52.10"
+locus = "Isa.33.22, Isa.35.1-4, Isa.40.1-11, Isa.52.7-10"
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "Clementine Vulgate verse text; Scripture itself, textual control."
@@ -214,10 +234,10 @@ reason = "Clementine Vulgate verse text; Scripture itself, textual control."
 [[sources]]
 id = "clementine-matthew"
 binding_index = 19
-binding_sha256 = "dd9f597dc2a5ccfaead9d1746f4af9af65618a243173c987dbb0619b132eab59"
+binding_sha256 = "cf4816db33a4aed46e640073859026cd567193c8f3d654f23a68d2690ca90daa"
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
 source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
-locus = "Matt.1.18-21"
+locus = "Matt.1.1-25"
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "Clementine Vulgate verse text; Scripture itself, textual control."
@@ -225,10 +245,10 @@ reason = "Clementine Vulgate verse text; Scripture itself, textual control."
 [[sources]]
 id = "clementine-luke"
 binding_index = 20
-binding_sha256 = "2fd49e4cebc6f3af251ec72fc272ea6596bbb92552c3047d5aea36503b0caefd"
+binding_sha256 = "0719a56ecd803abcf0d3fca10865dc98a930181194ea011899617341d73444e3"
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
 source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
-locus = "Luke.3.4-6"
+locus = "Luke.1.24-38, Luke.3.3-6"
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "Clementine Vulgate verse text; Scripture itself, textual control."
@@ -236,10 +256,10 @@ reason = "Clementine Vulgate verse text; Scripture itself, textual control."
 [[sources]]
 id = "clementine-romans"
 binding_index = 21
-binding_sha256 = "964deaf57509f242d94d2d427716b66e325f7a082ad5af81dfca9560d6ca368c"
+binding_sha256 = "9e71ca938fe7c5dccdafa703e06b58e76f6adb028db82609cc7e46de33cc98bb"
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-52-romans-b5092f0e"
 source_fingerprint = "sha256:ea1ee4fa64e6aba7f80af9f1c6ef053bdfaaed70f99b318dbe7d10ed2db4b697"
-locus = "Rom.1.1-6"
+locus = "Rom.1.1-18"
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "Clementine Vulgate verse text; Scripture itself, textual control."
@@ -247,10 +267,10 @@ reason = "Clementine Vulgate verse text; Scripture itself, textual control."
 [[sources]]
 id = "douay-exodus"
 binding_index = 22
-binding_sha256 = "765fed0419c81b5eb462bf91f0db32712c72e56d18c1507e35f3decb69a132b8"
+binding_sha256 = "685e5c29afb1ae434baae0407bf0ac57b47993b86a40830d59fd3a8ad8bf6a59"
 source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-02-exodus-56072879"
 source_fingerprint = "sha256:2cf6c449848a14ea55e8a13f58e765a62bd457d60ed057db356b06fbf9d35227"
-locus = "Ex.16.4-15"
+locus = "Ex.16.1-36"
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "Douay-Rheims (Challoner) verse text; Scripture itself, translation control."
@@ -258,10 +278,10 @@ reason = "Douay-Rheims (Challoner) verse text; Scripture itself, translation con
 [[sources]]
 id = "douay-psalms"
 binding_index = 23
-binding_sha256 = "345cb3be1442122181c6474889c3d95e9cc69a2f14f894955d18efe88eeb04d3"
+binding_sha256 = "62f86399010992fab4cbab94bfa1458b9befb6d39e468dcfe6dcf00950c5545e"
 source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
 source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
-locus = "Ps.23.1; Ps.23.7-10; Ps.79.1-3; Ps.97.3"
+locus = "Ps.23.1-10, Ps.79.1-20, Ps.97.3"
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "Douay-Rheims (Challoner) verse text; Scripture itself, translation control."
@@ -269,10 +289,10 @@ reason = "Douay-Rheims (Challoner) verse text; Scripture itself, translation con
 [[sources]]
 id = "douay-isaias"
 binding_index = 24
-binding_sha256 = "9420dfd3127047fc2f58d71faa523e77c7d9a2b7a7b5edd5cc067613438bdf37"
+binding_sha256 = "07d79a8ddc026394be539cea58492cad52f5dd47e18b2b6ff34d9d569f9e4077"
 source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
 source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
-locus = "Isa.35.4; Isa.40.3-5; Isa.52.10"
+locus = "Isa.33.22, Isa.35.1-4, Isa.40.1-11, Isa.52.10"
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "Douay-Rheims (Challoner) verse text; Scripture itself, translation control."
@@ -280,10 +300,10 @@ reason = "Douay-Rheims (Challoner) verse text; Scripture itself, translation con
 [[sources]]
 id = "douay-matthew"
 binding_index = 25
-binding_sha256 = "f0e7c613c50c39ab87c35d4787af018a3b489a21790b76ff491aed2f580898cf"
+binding_sha256 = "bfc79e3f4f2892e7d07691eec3d5771b9494bfe2673b6051d9513fc473ef4634"
 source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-47-matthew-dd0ba183"
 source_fingerprint = "sha256:ed47ecb092ecb6256fb84450e8ad39d0debf2efe6c65442199a76a7fb1a8b98b"
-locus = "Matt.1.18-21"
+locus = "Matt.1.1-25"
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "Douay-Rheims (Challoner) verse text; Scripture itself, translation control."
@@ -291,10 +311,10 @@ reason = "Douay-Rheims (Challoner) verse text; Scripture itself, translation con
 [[sources]]
 id = "douay-luke"
 binding_index = 26
-binding_sha256 = "372d6a4ece308f4c91c7018d0d06844df4f9105fd162b339ffe2587d72e48d6d"
+binding_sha256 = "801a09dbbb736cd23a6335f33d05d9a13ae6da5c610e4882755fa87b4516680b"
 source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
 source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
-locus = "Luke.3.4-6"
+locus = "Luke.1.24-38, Luke.3.4-6"
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "Douay-Rheims (Challoner) verse text; Scripture itself, translation control."
@@ -302,10 +322,10 @@ reason = "Douay-Rheims (Challoner) verse text; Scripture itself, translation con
 [[sources]]
 id = "douay-romans"
 binding_index = 27
-binding_sha256 = "c5589740a78bd2dbe302087d09cd1a58f044e4c2f8cffd64ddcc15d0b76aa067"
+binding_sha256 = "eb0957dab6d971fe81504ba38ddf14a784ad9cbcd77360b3c3d9be329bfb9e55"
 source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-52-romans-4d45c497"
 source_fingerprint = "sha256:1b6036a02c7bcc743d143f4f4e17bb6927cb1f4d8dfff9115aeb3250cf287c64"
-locus = "Rom.1.1-6"
+locus = "Rom.1.1-18"
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "Douay-Rheims (Challoner) verse text; Scripture itself, translation control."
@@ -321,7 +341,7 @@ relationship = "liturgical-commentary"
 disposition = "deferred"
 scripture_extents = [{ token = "Ex", first_chapter = 16, first_verse = 6, last_chapter = 16, last_verse = 7 }]
 missing_criteria = ["passage-record", "natural-excerpt-boundary"]
-reason = "The sermons were read on 300-dpi page images of the hashed scan. Admitted from these pages as passages: Sermo III.1 (binding 65), and II.8, III.2-7 and III.10 (bindings 113-120). Sections 8 and 9 of Sermo III, on the first two unions, and the rest of Sermo II have no passage record, so nothing more is admitted from this volume."
+reason = "The sermons were read on 300-dpi page images of the hashed scan. Admitted from these pages as passages: Sermo III.1 (binding 65), and II.8, III.2-7 and III.10 (bindings 113-120). Sections 8 and 9 of Sermo III (cols. 98-99), on the three unions, are used by reading 3, which quotes section 8; those words were read again on the page image in this run. They and the rest of Sermo II have no passage record, so nothing more is admitted from this volume."
 
 [[sources]]
 id = "bernard-vigil-sermons-pl183-ocr"
@@ -407,19 +427,19 @@ locus = "Commentarii in Matthaeum I, on 1:18-25"
 relationship = "direct-exegesis"
 disposition = "admitted"
 passage_ids = ["passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.liber-1-2"]
-reason = "Already admitted with its edge (Matt 1:17-25); verified passage, read by research."
+reason = "Already admitted with its edge (Matt 1:17-25); verified passage, read by research. Jerome makes Joseph's silence, in one who knew Mary's chastity, a testimony to her; Bede and Peter Chrysologus also hold that he knew it (research/scope.md 8.2)."
 
 [[sources]]
 id = "jerome-in-is-40-3-5"
 binding_index = 36
-binding_sha256 = "f9aeb47cea0c3dd1c655eef988f035ad013265338d1682d79ff5bd1129303f72"
+binding_sha256 = "5cfb0c3904444a4023caa48d376b523e24f277bc07a70e6a1e73d912f2d7a075"
 source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.11-40-3"
 source_fingerprint = "sha256:c49d46c5d2f6a702edfea55d5d364a8bcf197626bb75b339f05e342b1626c180"
 locus = "Commentarii in Isaiam XI, on 40:3-5"
 relationship = "direct-exegesis"
 disposition = "admitted"
 passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.11-40-3"]
-reason = "Already admitted with its edge (Isa 40:3-5); quoted only for the two forms of 40:5."
+reason = "Already admitted with its edge (Isa 40:3-5). Quoted for the two forms of 40:5, his paraphrase and the teachers' call to make straight the ways in the heart and so to deserve to see the salutare Dei; compared for these verses with the page image of the 1845 printing (binding 131)."
 
 [[sources]]
 id = "cyril-in-is-3-4-19"
@@ -467,7 +487,7 @@ locus = "Enarrationes in Psalmos 79.2"
 relationship = "direct-exegesis"
 disposition = "admitted"
 passage_ids = ["passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.2"]
-reason = "Already admitted with its edge (Ps 79:2); his text reads appare."
+reason = "Already admitted with its edge (Ps 79:2); his text reads appare as the chant does, but Qui pascis and velut oves where the chant has Qui regis and velut ovem."
 
 [[sources]]
 id = "augustine-en-ps-79-3"
@@ -489,10 +509,9 @@ source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-12-latin-migne-w
 source_fingerprint = "sha256:690aa5f2b309598647869eff1044ca2d85995501166c2b51227915f134a1db44"
 locus = "Enarrationes in Psalmos 23.1-2, 23.7-9 (Wikisource part 3, raw)"
 relationship = "direct-exegesis"
-disposition = "deferred"
-scripture_extents = [{ token = "Ps", first_chapter = 23, first_verse = 9, last_chapter = 23, last_verse = 9 }]
-missing_criteria = ["passage-record", "page-image-collation"]
-reason = "Sections 1-2 and 7-8 of this enarratio now have verified passage records with edges and are admitted through bindings 75 and 76. Section 9, on the second Tollite portas, has no passage record. The Wikisource Latin of Migne has not been collated with a page image."
+disposition = "admitted"
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.2026-12-12-latin-migne-wikisource.23.1-2", "passage.augustine.enarrationes-in-psalmos.2026-12-12-latin-migne-wikisource.23.7-8", "passage.augustine.enarrationes-in-psalmos.2026-12-12-latin-migne-wikisource.23.9"]
+reason = "Admitted through the passages of sections 1-2, 7-8 and 9 (bindings 75, 76 and 171), each with its edge. Section 9, on the second Tollite portas, has the King go up to the Father's right hand, the gates being still in human souls. The words of all five sections were compared with the page image of PL 36:183-184, without a difference."
 
 [[sources]]
 id = "chrysostom-hom-matt-4"
@@ -528,7 +547,7 @@ locus = "Expositio evangelii secundum Lucam II.1-7"
 relationship = "direct-exegesis"
 disposition = "admitted"
 passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.2-1"]
-reason = "Already admitted with its edge (Luke 1:26-27, Matt 1:18-25)."
+reason = "Already admitted with its edge (Luke 1:26-27, Matt 1:18-25). The sentence on the temple of the Spirit is said on Matt 1:25 and is no answer to 1:19 (research/scope.md 8.2)."
 
 [[sources]]
 id = "hilary-in-matt-1"
@@ -540,7 +559,7 @@ locus = "Commentarius in Matthaeum 1"
 relationship = "direct-exegesis"
 disposition = "admitted"
 passage_ids = ["passage.hilary-of-poitiers.commentarius-in-matthaeum.2026-sophia-scriptura-pl9-latin.1"]
-reason = "Already admitted with its edge (Matt 1:1-2:18)."
+reason = "Already admitted with its edge (Matt 1:1-2:18). Hilary makes Joseph the witness of the conception and does not say what he believed; he belongs to none of the three positions on Matt 1:19 (research/scope.md 8.2)."
 
 [[sources]]
 id = "theodoret-in-rom-1-3"
@@ -581,14 +600,14 @@ reason = "Already admitted with its edge (Isa 40:5)."
 [[sources]]
 id = "catena-aurea-matt-1-19"
 binding_index = 50
-binding_sha256 = "aabc8d6b0212a3b68e7717ae424a0981c60463feb88c74b30de6af177fb763e2"
+binding_sha256 = "7d2912bfb3aa07717e691a77b44cc57eae8c4255dafddce5d57d64359df68b8e"
 source_id = "passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.01-19-19"
 source_fingerprint = "sha256:7a4db9c080e7b38a926a88300a8962e52b780b2f855616e2ed7f3d22ca2e4bce"
 locus = "Catena aurea in Matthaeum 1:19 (Oxford 1842)"
 relationship = "direct-exegesis"
 disposition = "admitted"
 passage_ids = ["passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.01-19-19"]
-reason = "Already admitted with its edge (Matt 1:19); used as a map only, nothing attributed on its word alone."
+reason = "Already admitted with its edge (Matt 1:19); used as a map only. Rabanus's view is given as the Catena reports it."
 
 [[sources]]
 id = "catena-aurea-matt-1-21"
@@ -611,9 +630,9 @@ source_fingerprint = "sha256:7ec56124e31762f147f8aed197516894e92dc2d5ec7de99bcc9
 locus = "De divinis officiis III.12-13 (PL 170 OCR)"
 relationship = "liturgical-commentary"
 disposition = "deferred"
-scripture_extents = [{ token = "Ex", first_chapter = 16, first_verse = 6, last_chapter = 16, last_verse = 7 }]
-missing_criteria = ["natural-excerpt-boundary", "page-image-collation", "passage-record", "harvest-alias-group"]
-reason = "A commentator on this Mass, read in uncorrected OCR; the chapter was spot-checked here at the lines named (III.12 at line 4580 and III.13 at 4618, the Introit Hoc de Exodo parva [mutatione]). It treats the Introit's words (Exod 16:6-7 as adapted) and, in part, the other elements (research/scope.md 6); the reach of each comment beyond the Introit is not bounded, nothing was collated with page images, and no passage record exists."
+scripture_extents = [{ token = "Ex", first_chapter = 16, first_verse = 6, last_chapter = 16, last_verse = 7 }, { token = "2Par", first_chapter = 20, first_verse = 17, last_chapter = 20, last_verse = 17 }]
+missing_criteria = ["page-image-collation", "passage-record"]
+reason = "The optical text of the volume. Chapter III.13, on this Mass, is admitted through its verified passage (binding 129), which controls. Chapter III.12, on the Office chants Hodie scietis and Judæa et Hierusalem, nolite timere, and on 2 Par 20, was read in OCR only; research/scope.md 4 and 8.4 cite it in support, and it has no passage record."
 
 [[sources]]
 id = "honorius-gemma-3-103"
@@ -631,28 +650,28 @@ reason = "A commentator on this Mass, read in uncorrected OCR; the chapter was s
 [[sources]]
 id = "sicard-mitrale-5-5"
 binding_index = 54
-binding_sha256 = "09ed9f28a92845cca4403d17a4258a4ee647d6a981979b903c116169d8c33146"
+binding_sha256 = "f14956c0bb884a5d6dd8324d8986366f2060dbc49df6bb2a1c0684992f9d40ca"
 source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
 source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
 locus = "Mitrale V.5 (PL 213 OCR)"
 relationship = "liturgical-commentary"
-disposition = "deferred"
+disposition = "rejected"
 scripture_extents = [{ token = "Ex", first_chapter = 16, first_verse = 6, last_chapter = 16, last_verse = 7 }]
-missing_criteria = ["natural-excerpt-boundary", "page-image-collation", "passage-record", "harvest-alias-group"]
-reason = "A commentator on this Mass, read in uncorrected OCR; the chapter was spot-checked here at the lines named (de Exodo parva mutatione at line 15846; hodie in spe ... mane in re at 15972-15973). It treats the Introit's words (Exod 16:6-7 as adapted) and, in part, the other elements (research/scope.md 6); the reach of each comment beyond the Introit is not bounded, nothing was collated with page images, and no passage record exists."
+missing_criteria = ["dependent-copy", "page-image-collation"]
+reason = "The optical text of the volume, used to find the chapter. Its comments on the Invitatory and on the Mass are admitted through the passages transcribed from page images (bindings 133 and 134), which control. The rest of V.5, on the origin of vigils, the antiphon at Lauds, the night Office and the psalms of Vespers, is not on this Mass, is not used and has no passage record."
 
 [[sources]]
 id = "durandus-rationale-6-12"
 binding_index = 55
-binding_sha256 = "a2b473b09d75e08aec0981cac0f8435e17c34630f0c01eebbb31976f51d09d4d"
+binding_sha256 = "5ae6ebb58f536a25c683fd2a1acd548a0fe9de48c8645319e0d3b9de14044047"
 source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-djvu-ocr-b9b266dd"
 source_fingerprint = "sha256:5be12620687e1829e19de144d3c79009d8b9dce221c126174799a60e3facbb4a"
 locus = "Rationale VI.12 (Lyon 1612 OCR)"
 relationship = "liturgical-commentary"
-disposition = "deferred"
+disposition = "rejected"
 scripture_extents = [{ token = "Ex", first_chapter = 16, first_verse = 6, last_chapter = 16, last_verse = 7 }]
-missing_criteria = ["natural-excerpt-boundary", "page-image-collation", "passage-record", "harvest-alias-group"]
-reason = "A commentator on this Mass, read in uncorrected OCR; the chapter was spot-checked here at the lines named (the chapter head and transumptum de Exod. at lines 2264-2266). It treats the Introit's words (Exod 16:6-7 as adapted) and, in part, the other elements (research/scope.md 6); the reach of each comment beyond the Introit is not bounded, nothing was collated with page images, and no passage record exists."
+missing_criteria = ["dependent-copy", "page-image-collation"]
+reason = "The optical text of the volume, used to find the chapter. Articles 1-3, on the night Office and the Mass, are admitted through the passage transcribed from page images (binding 130), which controls. Article 4, on the psalms of Vespers, is not on this Mass, is not used and has no passage record."
 
 [[sources]]
 id = "schuster-sacramentary-1"
@@ -695,14 +714,14 @@ reason = "Read by research and quoted in research/scope.md 4 without a binding; 
 [[sources]]
 id = "gregory-nyssa-vita-moysis-2-367"
 binding_index = 59
-binding_sha256 = "54d7d6265836a0e57c5660c90cc65e01e1f25a253bdaa18ea00f84a97c674366"
+binding_sha256 = "7c7302ec4d129e465bee40b8ac9b4bc0440657a6d1bc3886e12fed4538c8eb75"
 source_id = "passage.gregory-of-nyssa.de-vita-moysis.2026-sophia-scriptura-pg44-greek.2-367"
 source_fingerprint = "sha256:4b11f8325b2aaaa6d7dc289d60c374e59b8749f22b9f2f7c1259201627998f2b"
 locus = "De vita Moysis II.367 (PG 44, Greek)"
 relationship = "direct-exegesis"
 disposition = "admitted"
 passage_ids = ["passage.gregory-of-nyssa.de-vita-moysis.2026-sophia-scriptura-pg44-greek.2-367"]
-reason = "Read by research and quoted without a binding; bound here. Already a verified passage with its edge (Exod 16:4-18, 17:6): the manna as the mystery of the Virgin."
+reason = "Read by research and quoted without a binding; bound here. Already a verified passage with its edge (Exod 16:4-18, 17:6): the manna teaches beforehand the mystery of the Virgin. The transcription omits two lines of PG 44:368, among them that verb and the sentence that this bread is also the Word; they were read on the page image bound as 172, and the shared record is reported (research/scope.md 11)."
 
 [[sources]]
 id = "rabanus-in-ex-2-6"
@@ -1524,3 +1543,543 @@ relationship = "liturgical-commentary"
 disposition = "admitted"
 passage_ids = ["passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-3.10"]
 reason = "Registered by this stage from the page images and linked to its Latin, which controls."
+
+
+[[sources]]
+id = "rupert-de-div-off-3-13"
+binding_index = 129
+binding_sha256 = "26fbe9019220ff271de94d9a6bb85777b7eb7b8942495cf513906bb1fbe44219"
+source_id = "passage.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.iii.13"
+source_fingerprint = "sha256:fb137c3af2c1b1fd38084e44764dbf371f53b3aa6ebf9ffdb74d8bee0cec62a2"
+locus = "De divinis officiis III.13 (PL 170:68-71)"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+passage_ids = ["passage.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.iii.13"]
+reason = "Already admitted with its edge (Exod 16:4-7, Ps 23, Ps 79:2, Isa 40:5, Matt 1:20-21 and others); a verified passage of the whole chapter, on this Mass. Support, never a carrier."
+
+
+[[sources]]
+id = "durandus-rationale-6-12-1-3"
+binding_index = 130
+binding_sha256 = "8066a917440f468d33a95015e0d0a55d746d8ea7b0efec78b3499b6891321324"
+source_id = "passage.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.12-1-3"
+source_fingerprint = "sha256:df3d72122997b4322539d87c0cf09b9d8bcb9d896e7873d8aedbb03efe87573c"
+locus = "Rationale VI.12.1-3 (Lyon 1612, foll. 272v-273r)"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+passage_ids = ["passage.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.12-1-3"]
+reason = "Registered by this stage from the page images, with its edge (Exod 16:6-7, Ps 23:1 and 7, Ps 79:2, Isa 40:5, Matt 1:18). Support, never a carrier."
+
+
+[[sources]]
+id = "jerome-in-is-40-pl24-1845-image"
+binding_index = 131
+binding_sha256 = "08241b31f0dd31449062cc9a79575fce9faaa50f8d5378bf24a3e800f4110af2"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-24.paris-1845.ia-leaf-n202-cc14867e"
+source_fingerprint = "sha256:1245bc155676470c96cbc353ddb48c75a4db23e36e6372087bd5e87a2e0de4c7"
+locus = "PL 24 (Paris 1845) cols. 401-402"
+relationship = "direct-exegesis"
+disposition = "rejected"
+scripture_extents = [{ token = "Is", first_chapter = 40, first_verse = 3, last_chapter = 40, last_verse = 5 }]
+missing_criteria = ["duplicate-of-admitted-passage"]
+reason = "The page image against which Jerome's words on Isa 40:3-5 were compared. The passage (binding 36) already admits this text, and a second printing of it is not a second candidate."
+
+
+[[sources]]
+id = "chrysostom-in-matt-5"
+binding_index = 132
+binding_sha256 = "b6728789691d80b525ea92673afdb82104b1a86ed888f8e4fa00e522b2974014"
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-05"
+source_fingerprint = "sha256:48f34f3dcfb8c0c9a3a3adbf7381f6a9582861f820f48be2477b19a636b80863"
+locus = "Homiliae in Matthaeum 5, on 1:22-25"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-05"]
+reason = "Already admitted with its edge (Matt 1:22-25). Read by research for the verses after the lesson: Joseph's obedience at v. 24."
+
+[[sources]]
+id = "sicard-mitrale-5-5-invitatory"
+binding_index = 133
+binding_sha256 = "1faee0632b772ce7ecb536d6c21f501a00d28cb2e005f397ebe707133c1a3d0d"
+source_id = "passage.sicard-of-cremona.mitrale.latin-migne-pl-213.v.5-invitatory"
+source_fingerprint = "sha256:1b801663d36ba175c1ee2541f34bdf636cb12cd55d1676219fa5662c377bedb1"
+locus = "Mitrale V.5, on the Invitatory (PL 213:216)"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+passage_ids = ["passage.sicard-of-cremona.mitrale.latin-migne-pl-213.v.5-invitatory"]
+reason = "Registered by this stage from the page image, with its edge (Exod 16:4, 16:6-7 and 16:13). Support, never a carrier."
+
+[[sources]]
+id = "sicard-mitrale-5-5-mass"
+binding_index = 134
+binding_sha256 = "d9e1a2d1d3504a3f9ecae18a837485cae5ad75fbcd983303d72e060e5d58771e"
+source_id = "passage.sicard-of-cremona.mitrale.latin-migne-pl-213.v.5-mass"
+source_fingerprint = "sha256:9a2e84ac80254f131fa04c9fab7b7f647ddfd002e7574429fa74942defdecda8"
+locus = "Mitrale V.5, on the Mass (PL 213:217-218)"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+passage_ids = ["passage.sicard-of-cremona.mitrale.latin-migne-pl-213.v.5-mass"]
+reason = "Registered by this stage from the page image, with its edge (Matt 1:18, Rom 1:3, Ps 79:2, Ps 23:1 and 7, Isa 40:5). Support, never a carrier."
+
+[[sources]]
+id = "didymus-fragment-ps-23"
+binding_index = 135
+binding_sha256 = "6ea1a3ff47c620f3bca500e8d7402d71b7b7b2b1ead632ea90176e4f11eae9b6"
+source_id = "passage.didymus-the-blind.fragmenta-in-psalmos.2026-sophia-scriptura-claude.psalm-023"
+source_fingerprint = "sha256:d15851857e862ceaf55485c49e89d3140095445140fbde817b509ed719576339"
+locus = "Fragmenta in Psalmos, on Ps 23 (English)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.didymus-the-blind.fragmenta-in-psalmos.2026-sophia-scriptura-claude.psalm-023"]
+reason = "Already admitted with its edge (Ps 23:1-10). A censured writer; read, and used for nothing (research/scope.md 5)."
+
+[[sources]]
+id = "breviary-1888-vigil-matins"
+binding_index = 136
+binding_sha256 = "4596f4152fe8e715834ae42f8a2ebb33c918606d8d87309ef9b8088b92ddaa26"
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261118-vigil-nativity-matins"
+source_fingerprint = "sha256:b668c98a517276e4e8e4ad05c96004c3e30b4bfee6da4b5b1450df36b2c61d68"
+locus = "Pars hiemalis, Matins of the Vigil, pp. 174-175"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Office's own text: the Invitatory and the heads of three lessons from Jerome on this Gospel. Jerome's commentary itself is admitted through binding 35."
+
+[[sources]]
+id = "eusebius-qas-1-greek"
+binding_index = 137
+binding_sha256 = "3954381a11b0b8b663094ecd6e8a530620bd0b17a5735ab0319ced95ce3050fc"
+source_id = "passage.eusebius-of-caesarea.quaestiones-ad-stephanum.2026-sophia-scriptura-pg22-greek.1"
+source_fingerprint = "sha256:516d9dea78563faf5f8e0ceaddb370fe31d336c3d7c2af398a6878727a7dbe09"
+locus = "Quaestiones ad Stephanum 1 (PG 22, Greek)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.eusebius-of-caesarea.quaestiones-ad-stephanum.2026-sophia-scriptura-pg22-greek.1"]
+reason = "Read by research; already a verified passage with its edge (Matt 1:1-20). Support, never a carrier."
+
+[[sources]]
+id = "eusebius-qas-1-english"
+binding_index = 138
+binding_sha256 = "c492287efeb9cd94522bd59201fcbc43bab412404c222a1e66205e0057416995"
+source_id = "passage.eusebius-of-caesarea.quaestiones-ad-stephanum.2026-sophia-scriptura-claude.1"
+source_fingerprint = "sha256:5c0d54c9ebefaa4cd8d9fec74e24acf8e150e93f83e3a364653cc6822ae40403"
+locus = "Quaestiones ad Stephanum 1 (English)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.eusebius-of-caesarea.quaestiones-ad-stephanum.2026-sophia-scriptura-claude.1"]
+reason = "Read by research beside the Greek; already a verified passage with its edge (Matt 1:1-20)."
+
+[[sources]]
+id = "bede-hom-1-5-pl94-ocr"
+binding_index = 139
+binding_sha256 = "9c2b92bd07c26310e6b47df09f045654017ba29032325908e6fceca8d43cb501"
+source_id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-djvu-ocr-518df376"
+source_fingerprint = "sha256:ffd979aaa46dc2d00315daafa817d338b6ffb289d155850171ea00ca10c906d7"
+locus = "Homiliae I.5 (PL 94:31-34, OCR)"
+relationship = "direct-exegesis"
+disposition = "rejected"
+scripture_extents = [{ token = "Matt", first_chapter = 1, first_verse = 18, last_chapter = 1, last_verse = 25 }]
+missing_criteria = ["dependent-copy", "page-image-collation"]
+reason = "The optical text of the volume, used to find the homily. The whole homily is transcribed from the page images in the passage bound as 166, which controls."
+
+[[sources]]
+id = "chrysologus-sermo-145-pl52-ocr"
+binding_index = 140
+binding_sha256 = "947f3552c6ef744ae42cdf2699e5dae4cb8b12efbd4cb53ad00b98a5a28618e5"
+source_id = "artifact.peter-chrysologus.sermones.1894-garnier-migne-pl-52.ia-djvu-ocr-098e5136"
+source_fingerprint = "sha256:cf3fe93db1088721e4a0f1b975f3eb4e23db8d5a474062927077878c1fdab2f3"
+locus = "Sermones 145-146 (PL 52:588-594, OCR)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Matt", first_chapter = 1, first_verse = 18, last_chapter = 1, last_verse = 21 }]
+missing_criteria = ["passage-record", "page-image-collation"]
+reason = "Sermo 145 is admitted through the passage transcribed from the page images (binding 167), which controls. Sermo 146, on the same verses and on the two Josephs, was read by research in OCR only and has no passage record; one is wanted before a study quotes it."
+
+[[sources]]
+id = "justin-dialogue-78-anf"
+binding_index = 141
+binding_sha256 = "061c1dda6722de82d6470352229bd8600c8ff7ce32caad70be2e13225a7fd6b7"
+source_id = "artifact.ante-nicene-fathers.volume-1.ccel-web-2026-10-13.ccel-text-ee9c7f0a"
+source_fingerprint = "sha256:55185d261b4711561d2908f7ad9d4398cd02feb77eac70722120ef8090518990"
+locus = "Dialogue with Trypho 78 (ANF I, English)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.justin-martyr.dialogus-cum-tryphone.ccel-web-2026-10-13.78-joseph"]
+reason = "Admitted for the sentences on Joseph only, through the passage registered by this stage (binding 169), with its edge (Matt 1:19-20 and 1:24)."
+
+[[sources]]
+id = "cyril-in-hab-3-2-greek"
+binding_index = 142
+binding_sha256 = "d405abddcb47861fb9239954608454f3ee83b1cbcdb0b7459d6ad8addfa0652d"
+source_id = "passage.cyril-of-alexandria.commentarius-in-xii-prophetas-minores.2026-sophia-scriptura-pg71-72-greek.8-3-2"
+source_fingerprint = "sha256:8a031b1a61b5942b1c5e5776c155bcc4783a4648fa57594903875702f2bee8a5"
+locus = "Commentarius in XII prophetas, on Hab 3:2 (Greek)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.cyril-of-alexandria.commentarius-in-xii-prophetas-minores.2026-sophia-scriptura-pg71-72-greek.8-3-2"]
+reason = "Read by research for one sentence on Joseph; already a verified passage with its edge (Hab 3:2), which is not on this Gospel."
+
+[[sources]]
+id = "cyril-in-hab-3-2-english"
+binding_index = 143
+binding_sha256 = "19047fb741224d1bf31ced4f1c19f44780938cd28578122e55e21da23732ddc1"
+source_id = "passage.cyril-of-alexandria.commentarius-in-xii-prophetas-minores.2026-sophia-scriptura-claude.8-3-2"
+source_fingerprint = "sha256:dee4d801bfb74b67b592053f6a7136b4d81bcaf8fbe26b4112bf9a3117b646bb"
+locus = "Commentarius in XII prophetas, on Hab 3:2 (English)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.cyril-of-alexandria.commentarius-in-xii-prophetas-minores.2026-sophia-scriptura-claude.8-3-2"]
+reason = "Read by research beside the Greek; already a verified passage with its edge (Hab 3:2)."
+
+[[sources]]
+id = "cyril-in-john-8-39-greek"
+binding_index = 144
+binding_sha256 = "3b218c6a0b21fabe26233b8d1153a1dd28dc9398170de889844977971e2a27c2"
+source_id = "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-05-john-08-39-41"
+source_fingerprint = "sha256:b2908db2df06dae6379a85c70464bdddd582ea58c1daafc4033eea29dbda068a"
+locus = "Commentarius in Joannem V, on 8:39-41 (Greek)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-05-john-08-39-41"]
+reason = "Read by research for one sentence on Joseph; already a verified passage with its edge (John 8:39-41), which is not on this Gospel."
+
+[[sources]]
+id = "cyril-in-john-8-39-english"
+binding_index = 145
+binding_sha256 = "43cbb1c9c24e1dfb09613866ff16abb05d594b09949dc2178f99850c67f69644"
+source_id = "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-claude.book-05-john-08-39-41"
+source_fingerprint = "sha256:29b0920ff0b31f6fb099927868274d59e35e7f059e5060f5ca54842f72bbfd44"
+locus = "Commentarius in Joannem V, on 8:39-41 (English)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-claude.book-05-john-08-39-41"]
+reason = "Read by research beside the Greek; already a verified passage with its edge (John 8:39-41)."
+
+[[sources]]
+id = "augustine-sermo-82-pl38-ocr"
+binding_index = 146
+binding_sha256 = "5a8ba3c9748f4f95bbbb6ff26c51277d8585a06610772b10c319261d288a722f"
+source_id = "artifact.augustine.sermo-185.1845-migne-pl38.ia-djvu-text-de2c5a46"
+source_fingerprint = "sha256:d0a7efbe88650877087935110e9f138f9a9ced13a1d616f30f185e0754174232"
+locus = "Sermo 82 (PL 38:510-511, OCR)"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+scripture_extents = [{ token = "Matt", first_chapter = 1, first_verse = 19, last_chapter = 1, last_verse = 20 }]
+missing_criteria = ["passage-record", "page-image-collation"]
+reason = "Read by research in OCR only, for its use of Joseph as the pattern of private correction. It repeats Sermo 51, which is admitted (binding 111)."
+
+[[sources]]
+id = "augustine-de-consensu-2-14-17"
+binding_index = 147
+binding_sha256 = "0f22328dee2c61dbaf0dba25fa857ecb529f1cdda85965704f1c641fa1e04a96"
+source_id = "passage.augustine.de-consensu-evangelistarum.2026-sophia-scriptura-csel43-latin.2-14-17"
+source_fingerprint = "sha256:e7862a86b9bc497574a8b863b0b0def75790bff884932a52d23d7785fd13d2d1"
+locus = "De consensu evangelistarum II.14-17 (CSEL 43)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.augustine.de-consensu-evangelistarum.2026-sophia-scriptura-csel43-latin.2-14-17"]
+reason = "Read by research; already a verified passage with its edge (Matt 1:18-2:23). Context only."
+
+[[sources]]
+id = "aquinas-super-matt-1-4"
+binding_index = 148
+binding_sha256 = "0cd4a9ee05a32f9787742ce47df0d2bc959be12ea6289ce50e3d5202b96e9c49"
+source_id = "artifact.thomas-aquinas.super-matthaeum-reportatio-petri-de-andria.1951-turin-corpusthomisticum-web-2026-10-26.cma01-2e3882cd"
+source_fingerprint = "sha256:bc74353aec70b0d3b95e29150361ad9e35e555910f37759fcfeb8237f054169a"
+locus = "Super Matthaeum 1, lectiones 4 and 5 (web text)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Matt", first_chapter = 1, first_verse = 18, last_chapter = 1, last_verse = 21 }]
+missing_criteria = ["passage-record"]
+reason = "Read by research as a report of the opinions, which it does not settle. The text is restricted and has no passage record."
+
+[[sources]]
+id = "aquinas-super-rom-1-3"
+binding_index = 149
+binding_sha256 = "068a6977d271ab43fd146b53b8618da1f47f69cd849756226eaca3eda793ad07"
+source_id = "artifact.thomas-aquinas.super-romanos.2026-12-16-corpus-thomisticum.chapter-1-lectures-1-4-578bbdb5"
+source_fingerprint = "sha256:0e03e738b022a02e8ab85dd687981a88900b28a65480ad437d29d53ecf15d977"
+locus = "Super Romanos 1, lectio 3 (web text)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Rom", first_chapter = 1, first_verse = 1, last_chapter = 1, last_verse = 6 }]
+missing_criteria = ["passage-record"]
+reason = "Read by research; it agrees with ST III.24.1, which is admitted. The text is restricted and has no passage record."
+
+[[sources]]
+id = "aquinas-super-ps-23"
+binding_index = 150
+binding_sha256 = "f00203a3c62175792cfe4b67e19cc1ec1fa108eba06aec537b9924f718f505ab"
+source_id = "artifact.thomas-aquinas.super-psalmos.latin-corpusthomisticum-web-2026-07-28.cps21-html-5e8fdbbe"
+source_fingerprint = "sha256:d7e2f9d87d27ac76392972b00af3983181d6071724944573eae45a7c370b68dd"
+locus = "Super Psalmos 23 (web text)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Ps", first_chapter = 23, first_verse = 1, last_chapter = 23, last_verse = 10 }]
+missing_criteria = ["passage-record"]
+reason = "Read by research. The text is restricted and has no passage record."
+
+[[sources]]
+id = "aquinas-super-is-40"
+binding_index = 151
+binding_sha256 = "bd4d02dddfdcf9cd4e678868239da1e77dddded6548a283e365014d08fe663dc"
+source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.latin-corpusthomisticum-chapters-40-49-2026-10-13.aquinas-isaiah40-e257c197"
+source_fingerprint = "sha256:746ec252978527e01935f06eed43d4a3a388489c9be1f5251ebd44baa1f58866"
+locus = "Super Isaiam 40 (web text)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Is", first_chapter = 40, first_verse = 3, last_chapter = 40, last_verse = 9 }]
+missing_criteria = ["passage-record"]
+reason = "Read by research. The text is restricted and has no passage record."
+
+[[sources]]
+id = "cornelius-in-matt-1-18"
+binding_index = 152
+binding_sha256 = "f23e9f9514a6fbd06e219c71b483afd5585374a56d4c9a100a4fe979eabe267b"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-latin.chapter-1-verse-18"
+source_fingerprint = "sha256:d01859a4b370029539cfe278f3fe2c3869a94ed83a9d0f540f0251000183e0cb"
+locus = "Commentarius in Matthaeum 1:18 (Latin)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-latin.chapter-1-verse-18"]
+reason = "Read by research; already a verified passage with its edge (Matt 1:18). Context only."
+
+[[sources]]
+id = "cornelius-in-matt-1-19"
+binding_index = 153
+binding_sha256 = "12b8f8c1a4efb6e87a517ddbeda5ec9f8fc704676fbc4da48a26d9279d7bbb91"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-latin.chapter-1-verse-19"
+source_fingerprint = "sha256:096e38d6064187475d2acf5641c9b7416333eac27034eed17bb64b5cb0e4ec6a"
+locus = "Commentarius in Matthaeum 1:19 (Latin)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-latin.chapter-1-verse-19"]
+reason = "Read by research; already a verified passage with its edge (Matt 1:19). Context only."
+
+[[sources]]
+id = "cornelius-in-matt-1-20"
+binding_index = 154
+binding_sha256 = "4839417b4c519c0bce759d4576e97eaf809d5db7cf0a5187841ffbd57b3b4693"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-latin.chapter-1-verse-20"
+source_fingerprint = "sha256:d564c35e90f8f8f7388d65a657e8914ff4037f11eaa752db623b50a89a4ff1ce"
+locus = "Commentarius in Matthaeum 1:20 (Latin)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-latin.chapter-1-verse-20"]
+reason = "Read by research; already a verified passage with its edge (Matt 1:20). Context only."
+
+[[sources]]
+id = "cornelius-in-matt-1-21"
+binding_index = 155
+binding_sha256 = "f2fee4982a6da6f4bafb04452bee20d434dcb9f3af83a91f4f6cd4245bddbdce"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-latin.chapter-1-verse-21"
+source_fingerprint = "sha256:550652c2885baa48608566d88cb0ae8c846784482ff181b2d2efb2b6db74c219"
+locus = "Commentarius in Matthaeum 1:21 (Latin)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-latin.chapter-1-verse-21"]
+reason = "Read by research; already a verified passage with its edge (Matt 1:21). Context only."
+
+[[sources]]
+id = "eusebius-in-ps-23-a"
+binding_index = 156
+binding_sha256 = "852b9276c5a19709b154f0be786a0cebe45487fcb7607d2846fa943cf974adb0"
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-claude.ps-23-a"
+source_fingerprint = "sha256:9b44aeb4b407905742af7fbba951f043c9c6bd1be29b6168d629fbd1c7e8ce6d"
+locus = "Commentaria in Psalmos 23:1-4 (English)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-claude.ps-23-a"]
+reason = "Read by research; already a verified passage with its edge (Ps 23:1-4). Context only."
+
+[[sources]]
+id = "eusebius-in-ps-23-bridge"
+binding_index = 157
+binding_sha256 = "5b2bc28f798c8ed57a483760ecf140205784f947b6cfabb95d0f70a89342b197"
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-claude.ps-23-24-bridge"
+source_fingerprint = "sha256:44d0feb2af36b251c7f81b43f8ac6635846d736808fa3294ee298fd67d873080"
+locus = "Commentaria in Psalmos 23:5-24:2 (English)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-claude.ps-23-24-bridge"]
+reason = "Read by research; already a verified passage with its edge (Ps 23:5-24:2). Context only."
+
+[[sources]]
+id = "hesychius-in-ps-79"
+binding_index = 158
+binding_sha256 = "3a0fc00cdaa95a3016c86ed18f738c7f4d5e33cc69bc7e1d32376ef09a746cc7"
+source_id = "passage.hesychius-of-jerusalem.fragmenta-in-psalmos.2026-sophia-scriptura-claude.76"
+source_fingerprint = "sha256:e811dbd59161088c4714cefde5711a3add940f2473cced7de5f9925007cc6061"
+locus = "Fragmenta in Psalmos, on Ps 79 (English)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.hesychius-of-jerusalem.fragmenta-in-psalmos.2026-sophia-scriptura-claude.76"]
+reason = "Read by research; already a verified passage with its edge (Ps 79:2-19 among others). Context only."
+
+[[sources]]
+id = "theodoret-in-ps-79"
+binding_index = 159
+binding_sha256 = "e07d051a3dcf09f8f8171ac7fedf610da3bf92e95f493bcebe845c5abfda6286"
+source_id = "passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.psalm-79"
+source_fingerprint = "sha256:c1e3635767814a31d7a658f32bca88c3d3d3e0ca1eafaf2aa177b51767c8de83"
+locus = "Interpretatio in Psalmos 79 (PG 80, Greek)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.psalm-79"]
+reason = "Read by research; already a verified passage with its edge (Ps 79:1-20). A censured writer, used for nothing (research/scope.md 10)."
+
+[[sources]]
+id = "eusebius-eclogae-4-17"
+binding_index = 160
+binding_sha256 = "0da89f4a9559933df8b30d8e42b6ef722c9c9a9dbdcc0346b597c4aa2d3aeeec"
+source_id = "passage.eusebius-of-caesarea.eclogae-propheticae.2026-sophia-scriptura-claude.4-17"
+source_fingerprint = "sha256:1f52f0e8c80c06753a030b8a4e96d8299504de9a2b75c3c18db05c66fbb25b43"
+locus = "Eclogae propheticae IV.17 (English)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.eusebius-of-caesarea.eclogae-propheticae.2026-sophia-scriptura-claude.4-17"]
+reason = "Read by research; already a verified passage with its edge (Isa 40:3-5). Context only."
+
+[[sources]]
+id = "beleth-summa-68"
+binding_index = 161
+binding_sha256 = "3fb0fca188598fb8a504ffb521c8fbe51437002f97baa3ce8ba28f505957e1b1"
+source_id = "artifact.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.ia-djvu-ocr-22b781bf"
+source_fingerprint = "sha256:8364cabda52e3c0490a6ba2aced518d8ebe2c2b59f25ad29727ddb7cd4156904"
+locus = "Summa de ecclesiasticis officiis 68 (PL 202 OCR)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Read by research. It names no appointed text of this Mass and is used for nothing."
+
+[[sources]]
+id = "origen-selecta-ps-23"
+binding_index = 162
+binding_sha256 = "d33fcafce1e54fae6c0f872b7c51c50e45e3d41f78175f00dc0a463a2f01ded8"
+source_id = "passage.origen.selecta-in-psalmos.2026-sophia-scriptura-claude.1265"
+source_fingerprint = "sha256:fc21aff045d5e5bba8ca511f3ca9a75e4a346e532c91c95bfbc7be796005afdd"
+locus = "Selecta in Psalmos, on Ps 23 (English)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.origen.selecta-in-psalmos.2026-sophia-scriptura-claude.1265"]
+reason = "Read by research; already a verified passage with its edge (Ps 23:1-4). A censured writer, used for nothing (research/scope.md 5)."
+
+[[sources]]
+id = "origen-selecta-ps-79-title"
+binding_index = 163
+binding_sha256 = "ac9f5b4d69398896408167b21542c348bf0a951411ad61a4ff1562b3ae2be3db"
+source_id = "passage.origen.selecta-in-psalmos.2026-sophia-scriptura-claude.1063"
+source_fingerprint = "sha256:e7f07ea27de8e991f66f7904ff117bafbc5ec18ed873d513d81e89a842d2100f"
+locus = "Selecta in Psalmos, on psalm titles (English)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.origen.selecta-in-psalmos.2026-sophia-scriptura-claude.1063"]
+reason = "Read by research; already a verified passage with its edge (Ps 79:1-9 among the psalms whose titles it explains). A censured writer, used for nothing."
+
+[[sources]]
+id = "origen-frag-matt-1-18"
+binding_index = 164
+binding_sha256 = "00a983969e4847de74fd1f5055a3c1f94babbdb53152e9bb06d0d05bea9d26bc"
+source_id = "passage.origen.fragmenta-in-evangelium-matthaei.2026-sophia-scriptura-claude.1-18"
+source_fingerprint = "sha256:aadab1d90a8c5741bd7420b151a997357ccf8ffe3760e04a99492e4bb624e817"
+locus = "Fragmenta in Matthaeum, on 1:18 (English)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.origen.fragmenta-in-evangelium-matthaei.2026-sophia-scriptura-claude.1-18"]
+reason = "Read by research; already a verified passage with its edge (Matt 1:18). A censured writer, used for nothing."
+
+[[sources]]
+id = "origen-in-rom-1-5"
+binding_index = 165
+binding_sha256 = "3e73ee249adf31de4267e26e3b3c5e497861d720958d0fa284c4c9e962954504"
+source_id = "passage.origen.commentarius-in-epistolam-ad-romanos.2026-sophia-scriptura-pg14-latin.1-5"
+source_fingerprint = "sha256:f81c8f5b1454bcc17d7e3482f70b185d0942ad629c51c3ccedc35048431ef30c"
+locus = "Commentarius in Romanos I.5 (Latin)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.origen.commentarius-in-epistolam-ad-romanos.2026-sophia-scriptura-pg14-latin.1-5"]
+reason = "Read by research; already a verified passage with its edge (Rom 1:3-4). A censured writer, used for nothing."
+
+[[sources]]
+id = "bede-hom-1-5"
+binding_index = 166
+binding_sha256 = "af30997e0105021f338214753fda16b0514253c75ba4c2fbd55611f71f5dc27f"
+source_id = "passage.bede.homiliae-evangelii.1862-migne-pl-94.i.5"
+source_fingerprint = "sha256:7b8173c79f478931971a281a29b9e2db27f3976892f33a02e1707640adb5b453"
+locus = "Homiliae I.5 (PL 94:31-34)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Matt", first_chapter = 1, first_verse = 18, last_chapter = 1, last_verse = 25 }]
+missing_criteria = ["harvest-alias-group", "canonical-scripture-edge"]
+reason = "A verified passage of the whole homily, registered by this stage from the page images, and fit to be quoted. It has no canonical edge yet for one reason, which is not about the text: the shared table of commentary titles groups these homilies under Bede, the work record names Bede the Venerable, and the table does not say that the two are one author, so the edge does not validate (research/scope.md 11)."
+
+[[sources]]
+id = "chrysologus-sermo-145"
+binding_index = 167
+binding_sha256 = "96fc6227dc4343cb312812cf78879644cc63cd6436351055c6e81699af8ce3a4"
+source_id = "passage.peter-chrysologus.sermones.1894-garnier-migne-pl-52.sermo-145"
+source_fingerprint = "sha256:489bd88e6f038d539a801c371f8be702db4c2b54c5c4b4d71b8fd31aea8e34c7"
+locus = "Sermo 145 (PL 52:588-591)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.peter-chrysologus.sermones.1894-garnier-migne-pl-52.sermo-145"]
+reason = "Registered by this stage from the page images, with its edge (Matt 1:18-21 and 1:23, Ps 131:11, John 1:14). A Father; support in reading 2."
+
+[[sources]]
+id = "in-sanctam-christi-generationem-4"
+binding_index = 168
+binding_sha256 = "02c51bf2e0605d58e9b732e1e4274eab1e2b2b77e10de1e20a40585f4f8fd45b"
+source_id = "passage.basil-of-caesarea.in-sanctam-christi-generationem.1857-migne-pg31.4"
+source_fingerprint = "sha256:ba567dba203e22f94cd5681fab2fd74308e02ea620aa9c8b417f4fb911568b40"
+locus = "In sanctam Christi generationem 4 (PG 31:1464-1465), under the name of Basil"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Matt", first_chapter = 1, first_verse = 18, last_chapter = 1, last_verse = 21 }]
+missing_criteria = ["author-standing", "canonical-scripture-edge"]
+reason = "A verified passage, registered by this stage from the page images. Its authorship is disputed: the printing places it among works its editor held falsely ascribed to Basil, and a recent translator takes it as his. The author register has no entry for a homily under Basil's name, so it has no canonical edge. Support only, never as Basil's own (research/scope.md 5)."
+
+[[sources]]
+id = "justin-dialogue-78-joseph"
+binding_index = 169
+binding_sha256 = "c5f5aa1884b85da2153491a65bd37971e8df16937560707220a34d61941cad12"
+source_id = "passage.justin-martyr.dialogus-cum-tryphone.ccel-web-2026-10-13.78-joseph"
+source_fingerprint = "sha256:e066a90fe23fdad2b5dfbd74eeb8219496c3c3d576496cb563cc2ee240266b25"
+locus = "Dialogue with Trypho 78, the sentences on Joseph (ANF I, English)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.justin-martyr.dialogus-cum-tryphone.ccel-web-2026-10-13.78-joseph"]
+reason = "Registered by this stage from the held English text, with its edge (Matt 1:19-20 and 1:24). An excerpt; a remark in passing."
+
+[[sources]]
+id = "pg31-appendix-title"
+binding_index = 170
+binding_sha256 = "1db9c8a424b4bcba14a11ace02676d1786e1146026f67c66d9cca83e63aabee5"
+source_id = "artifact.basil-of-caesarea.in-sanctam-christi-generationem.1857-migne-pg31.ia-leaf-n728-6a081ac0"
+source_fingerprint = "sha256:b4f035e2d3ef57f1ffcffb4cf43cee44f77c924413fcf4fe3990663590031a66"
+locus = "PG 31, col. 1429, title of the appendix"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The heading of an appendix: evidence of how the printing regards the sermon in binding 168, not commentary."
+
+[[sources]]
+id = "augustine-en-ps-23-9"
+binding_index = 171
+binding_sha256 = "807162a8da49fda25d4803d25e9fabdcac17bcd2037e99e38399c132441c6e8a"
+source_id = "passage.augustine.enarrationes-in-psalmos.2026-12-12-latin-migne-wikisource.23.9"
+source_fingerprint = "sha256:bfa16f0a3d3a65d33096b380b20da9411361a5ba8f0c1aea46163f37cb4ee615"
+locus = "Enarrationes in Psalmos 23.9"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.2026-12-12-latin-migne-wikisource.23.9"]
+reason = "Made by this stage from the registered transcription, compared with the page image of PL 36:184, with its edge (Ps 23:9). A Father; reading 3."
+
+[[sources]]
+id = "gregory-nyssa-vita-moysis-2-367-pg44-page"
+binding_index = 172
+binding_sha256 = "18532d7a4973e8b8deef42b610a64b1a970d0023eaa8ebb2e79206b07b0f5e7b"
+source_id = "artifact.jacques-paul-migne.patrologia-graeca-volume-44.1858-paris.mrr-page-0190-f598d2a2"
+source_fingerprint = "sha256:02afe4aff4820296e64c416624b06a6f25f222e2124a4396004d8d7ae5259596"
+locus = "De vita Moysis II.367 (PG 44, Paris 1858, col. 368, page image)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Ex", first_chapter = 16, first_verse = 4, last_chapter = 16, last_verse = 18 }]
+missing_criteria = ["passage-record", "page-image-collation"]
+reason = "The page that supplies the two lines missing from the admitted transcription (binding 59). Only those lines and the words beside them were compared; the section as a whole has no passage made from the page, which the repair of the shared record would need (research/scope.md 11)."

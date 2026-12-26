@@ -22,10 +22,10 @@ attaches to, the propers it receives and the rubric that puts it there, and
 `src/web/browser/liturgy/ordinary-seating.js` reads those declarations for both
 this tool and the browser. Its one seating rule includes the clause that matters
 most: a proper that would send the reading backwards ends the interleaving, so a
-day carrying four formularies (Christmas), a second formulary (the Ember
-Saturdays), or a rite that departs from the frame (Good Friday, the paschal
-Vigil) breaks out of it and says so instead of being poured into a Mass that was
-never said.
+day carrying four formularies (Christmas) or a second formulary (the Ember
+Saturdays) breaks out of it and says so instead of being poured into a Mass that
+was never said. A rite that departs from the frame, such as the paschal Vigil,
+follows the order of its own where the inventory declares one.
 
 Two refusals are load-bearing, and both are inherited rather than invented.
 
@@ -58,6 +58,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import _calendars  # noqa: E402
+import _said_words  # noqa: E402
 from _browser_data import ProductError, verified_products  # noqa: E402
 from _ordinary_text import element_lines, witness_notices, wrap as wrap_lines  # noqa: E402
 from _tooling import (  # noqa: E402
@@ -566,7 +567,7 @@ def validated_ordinary_frame(value: object = _ABSENT_ORDINARY_FRAME) -> dict:
         return {"applicability": "full"}
     if not isinstance(value, dict):
         raise Refused("mass-propers returned non-mapping ordinary_frame")
-    unknown = sorted(str(key) for key in value if key not in {"applicability", "basis"})
+    unknown = sorted(str(key) for key in value if key not in {"applicability", "basis", "public_note"})
     if unknown:
         raise Refused(
             "mass-propers returned ordinary_frame with unknown field(s) "
@@ -587,9 +588,14 @@ def validated_ordinary_frame(value: object = _ABSENT_ORDINARY_FRAME) -> dict:
         )
     if "basis" in value and (not isinstance(basis, str) or not basis.strip()):
         raise Refused("mass-propers returned ordinary_frame with an invalid basis")
+    note = value.get("public_note")
+    if "public_note" in value and (not isinstance(note, str) or not note.strip()):
+        raise Refused("mass-propers returned ordinary_frame with an invalid public note")
     frame = {"applicability": applicability}
     if "basis" in value:
         frame["basis"] = basis
+    if "public_note" in value:
+        frame["public_note"] = note
     return frame
 
 
@@ -900,6 +906,7 @@ def propers_of(
     lectionary: dict | None = None,
     *,
     payload: dict | None = None,
+    date: str | None = None,
 ) -> dict:
     """One Mass's propers as APPOINTED, with placeholders separated out.
 
@@ -975,7 +982,7 @@ def propers_of(
             ),
             **{
                 field: source_form[field]
-                for field in ("ordinary_appointments", "celebrated")
+                for field in ("ordinary_appointments", "celebrated", "absent_from_book")
                 if field in source_form
             },
         })
@@ -988,6 +995,8 @@ def propers_of(
         if not isinstance(row, dict) or not isinstance(row.get("proper"), dict):
             continue
         proper = copy.deepcopy(row["proper"]) if mass.get("proper_source_paths") else dict(row["proper"])
+        if date:
+            proper = _calendars.without_unsaid_words(proper, date)
         ordinary_source_rows[source_index] = copy.deepcopy(row["proper"])
         selected_cycle = None
         if _calendars.SOURCE_PATH_RELATION not in proper:
@@ -1053,10 +1062,11 @@ def propers_of(
     elif forms and len(forms) > 1 and requested_form is None:
         # The same rule as `dayOfferedForms` in reader-state-adapters.js: a
         # vigil Mass its book appoints for the evening BEFORE is not a coequal
-        # choice on the solemnity's own date (Normae universales n. 11).
+        # choice on the solemnity's own date (Normae universales n. 11), and a
+        # form that this edition's book does not print is not a choice at all.
         own = [
             one for one in forms
-            if (one.get("celebrated") or {}).get("when") != "evening-before"
+            if (one.get("celebrated") or {}).get("when") != "evening-before" and not one.get("absent_from_book")
         ]
         if len(own) == 1:
             selected_form = own[0]["id"]
@@ -1582,6 +1592,7 @@ def run_show(arguments: argparse.Namespace) -> dict:
                     arguments,
                     day.get("lectionary"),
                     payload=proper_payloads.get(key),
+                    date=when,
                 )
             )
             entry._oration_source_rows = entry.pop("_oration_source_rows", [])
@@ -1739,7 +1750,6 @@ def run_show(arguments: argparse.Namespace) -> dict:
                     "orations": source_branch.get("orations") or {},
                     **({"orationSelection": source_branch["orationSelection"]} if source_branch.get("orationSelection") else {}),
                     **({"dedicationSelection": source_branch["dedicationSelection"]} if source_branch.get("dedicationSelection") else {}),
-                    **({"unresolvedDedicationContext": source_branch["unresolvedDedicationContext"]} if source_branch.get("unresolvedDedicationContext") else {}),
                     **({"oration_execution": source_branch["oration_execution"]} if "oration_execution" in source_branch else {}),
                     "masses": masses,
                 })
@@ -2101,18 +2111,33 @@ def wrap(text: str, indent: str) -> list[str]:
     return [indent + line if line else "" for line in (out[:-1] or out)]
 
 
+def own_order_of(day: dict, date: str) -> tuple[dict | None, dict | None]:
+    """The facts of the day and its Mass, where the Missal gives that Mass an order of its own."""
+    key = day.get("selected_mass")
+    mass = next((one for one in day.get("masses") or [] if one.get("key") == key), {})
+    form = mass.get("selected_form") or "main"
+    if not any((frame["mass"], frame["form_id"]) == (key, form)
+               for frame in (day.get("ordinary") or {}).get("special_mass_frames") or []):
+        return None, None
+    return (ordinary_predicate_context_for(day, mass, date),
+            {"calendar": str(day["calendar"]), "mass": key, "formId": form})
+
+
 def render_ordinary(
     one: dict,
     lang: str,
     style: Style,
     show_rubrics: bool,
     wanted: list[str] | str | None = None,
+    own_order: tuple[dict | None, dict | None] = (None, None),
 ) -> None:
     """The frame printed after the propers, which is what `--ordinary` means.
 
     It is deliberately NOT what `--expanded` does. This appends the Ordinary
     below the day's propers; expanded sets the propers into it at the places
     the missal appoints. Both are useful and they are different questions.
+    A Mass with an order of its own, such as the Easter Vigil, comes as
+    `own_order`: the common Order would be the wrong frame under its propers.
     """
     if "refused" in one:
         print(f"  ordinary unavailable: {one['refused']}")
@@ -2120,7 +2145,7 @@ def render_ordinary(
     print("")
     for line in style.heading(one.get("title") or "The Ordinary"):
         print(f"  {line}")
-    resolved = mass_events(one, [], wanted)
+    resolved = mass_events(one, [], wanted, *own_order)
     for event in resolved["events"]:
         if event.get("kind") == "begin_section":
             print("")
@@ -2195,7 +2220,7 @@ def appointed_oration_source_keys(branch: dict) -> list[str]:
     series = (branch.get("orations") or {}).get("all") or (branch.get("orations") or {}).get("low_mass") or []
     keys = []
     for unit in series:
-        for member in unit.get("members") or [unit]:
+        for member in [*(unit.get("members") or [unit]), *([unit["or"]] if unit.get("or") else [])]:
             key = member.get("source_key")
             if isinstance(key, str) and key and key not in keys:
                 keys.append(key)
@@ -2235,13 +2260,15 @@ def private_oration_owners(
 def oration_context_for(day: dict, mass: dict, date: str | None = None) -> dict:
     branch = getattr(mass, "_source_branch", {})
     readable = getattr(mass, "_source_readable", {})
+    commemorated = (branch.get("oration_execution") or {}).get("commemorated")
+    # A commemorated feria or vigil whose Mass the priest takes keeps the day's prayers.
+    taken = readable.get("state") == "option" and isinstance(commemorated, list) and mass.get("key") in commemorated
     return {
-        "active": bool(day.get("selected_mass") == mass.get("key") and branch.get("settled") and readable.get("state") == "said"),
+        "active": bool(day.get("selected_mass") == mass.get("key") and branch.get("settled")
+                       and (readable.get("state") == "said" or taken)),
         "calendar": day.get("calendar"), "mainKey": mass.get("key"),
         "date": date, "season": day.get("season"), "facts": mass.get("proper_appointment_facts") or {},
         "execution": branch.get("oration_execution"),
-        "principalCommonReference": mass.get("takes_from"),
-        "unresolvedDedicationContext": branch.get("unresolvedDedicationContext") if not branch.get("dedicationSelection") else None,
         "series": (branch.get("orations") or {}).get("all") or (branch.get("orations") or {}).get("low_mass") or [],
         "owners": [{"key": owner.get("key"), "sourcePaths": owner.get("proper_source_paths") or [], "rows": getattr(owner, "_oration_source_rows", [])} for owner in day.get("masses") or []]
             + getattr(mass, "_oration_source_owners", []),
@@ -2307,8 +2334,9 @@ def mass_events(
         "    }\n"
         "  }\n"
         "  events.forEach(attach);\n"
+        "  const moved = new Set(plan.flatMap(one => one.moved || []));\n"
         "  process.stdout.write(JSON.stringify({\n"
-        "    events: events, unresolved: resolved.unresolved,\n"
+        "    events: events.filter(event => event.kind !== 'proper' || !moved.has(event.sourceIndex)), unresolved: resolved.unresolved,\n"
         "    selected: resolved.selected,\n"
         "    proper_appointment_selections: appointments.selections,\n"
         "    proper_appointment_unresolved: appointments.unresolved,\n"
@@ -2446,6 +2474,22 @@ def proper_appointment_context_for(calendar: str, mass: dict, predicate_context:
     return context
 
 
+def commemorated_days(branch: dict) -> list[dict]:
+    """The days commemorated, in the order of their prayers, with the Mass each prays from."""
+    orations = branch.get("orations") or {}
+    prayers = [row for unit in orations.get("all") or orations.get("low_mass") or []
+               for row in unit.get("members") or [unit] if row.get("of")]
+    source = {row["of"]: row.get("source_key") for row in prayers}
+    place = {row["of"]: index for index, row in enumerate(prayers)}
+    lost = {one.get("id") for one in branch.get("losers") or [] if one.get("disposition") == "commemorated"}
+    days = [one for one in branch.get("candidates") or [] if one.get("id") in lost]
+    return [
+        {"key": one.get("key") or source.get(one["id"]), "basis": one.get("basis"),
+         # An Advent feria has its Sunday's prayers and no Mass of its own.
+         "nature": "advent-feria" if one.get("basis") == "advent-feria" else one.get("nature")}
+        for one in sorted(days, key=lambda one: place.get(one["id"], len(place)))]
+
+
 def ordinary_predicate_context_for(day: dict, mass: dict, date: str) -> dict:
     """The same date and appointment facts for text and machine readings."""
     branch = next(
@@ -2459,7 +2503,8 @@ def ordinary_predicate_context_for(day: dict, mass: dict, date: str) -> dict:
     if isinstance(branch, dict) and isinstance(readable, dict):
         office = {"settled": branch.get("settled"), "winner": winner,
                   "formulary": readable.get("key"), "standing": readable.get("state"),
-                  "weekday": day.get("weekday")}
+                  "weekday": day.get("weekday"),
+                  "commemorated": commemorated_days(branch)}
     return {
         "office": office,
         "settled": branch.get("settled") if isinstance(branch, dict) else False,
@@ -2467,6 +2512,8 @@ def ordinary_predicate_context_for(day: dict, mass: dict, date: str) -> dict:
         "season": day.get("season"),
         "nature": winner.get("nature") if isinstance(winner, dict) else None,
         "date": date,
+        # Asks for no optional part; the people's Communion stands on every dated Mass.
+        "occasions": {},
         "anchors": day.get("anchors"),
         "calendarCycles": getattr(mass, "_calendar_cycles", mass.get("_calendar_cycles") or {}),
         "properRows": getattr(mass, "_ordinary_source_rows", None),
@@ -2578,7 +2625,8 @@ def expanded_event_projection(
 
 def proper_head(proper: dict) -> str:
     """A proper's name, its form where it has one, and its scripture references."""
-    head = str(proper.get("name") or "proper")
+    heading = proper.get("heading") or {}
+    head = str((None if "said" in heading else heading.get("text")) or proper.get("name") or "proper")
     if proper.get("form"):
         head += f" [{proper['form']}]"
     refs = [
@@ -2602,8 +2650,12 @@ def proper_lines(
     why: bool,
     conclusion: dict | None = None,
     source_local: dict | None = None,
+    commemorated: bool | None = None,
 ) -> list[str]:
-    """One proper of the day, expanded: its words, and where they came from."""
+    """One proper of the day, expanded: its words, and where they came from.
+
+    `commemorated` says whether its Mass is said or only commemorated.
+    """
     body = indent + "  "
     lines = [""]
     lines.extend(indent + one for one in style.heading(proper_head(proper)))
@@ -2618,6 +2670,9 @@ def proper_lines(
         ))
     if why and seat:
         lines.append(body + style.note(f"seated here by {seat.get('locus')}"))
+    if proper.get("direction"):
+        direction = proper["direction"]
+        lines.append(body + style.note(direction.get(lang) or direction["en"]))
 
     # A verified language-only whole-body absence does not turn the cited
     # Bible excerpt into that missing antiphon. The producer already validated
@@ -2726,7 +2781,9 @@ def proper_lines(
                      "Source-derived execution for this selected proper rite" if conclusion.get("scope") == "proper-rite"
                      else "Source-derived execution for this dated Mass")
             lines.append(body + style.note(label))
-            lines.extend(wrap_lines(member["display_text"] if corrected else member["priest_text"], body, WIDTH))
+            spoken = member["display_text"] if corrected else _said_words.said_text(
+                proper, member["source_text"], commemorated, spoken=member["priest_text"])
+            lines.extend(wrap_lines(spoken, body, WIDTH))
             if conclusion.get("response"):
                 lines.append(body + "R. " + conclusion["response"]["text"])
             if correction:
@@ -2742,7 +2799,8 @@ def proper_lines(
                 lines.append("")
                 if attribution:
                     lines.append(body + style.note(f"[{attribution}]"))
-                lines.extend(wrap_lines(text, body, WIDTH))
+                lines.extend(wrap_lines(
+                    text if conclusion else _said_words.said_text(proper, text, commemorated), body, WIDTH))
             if note:
                 lines.extend(note_lines(note, body, style.note))
     roles = [_calendars.citation_reading_role(verse, proper.get("source"))
@@ -2798,8 +2856,9 @@ def render_unresolved_formulary(mass: dict, indent: str, style: Style) -> None:
     if frame.get("applicability") != "full":
         applicability = str(frame.get("applicability") or "unavailable").replace("-", " ")
         print(indent + style.note(f"Ordinary frame {applicability} for this rite."))
-        if frame.get("basis"):
-            for line in wrap_lines(str(frame["basis"]), indent + "  ", WIDTH):
+        said = frame.get("public_note") or frame.get("basis")
+        if said:
+            for line in wrap_lines(str(said), indent + "  ", WIDTH):
                 print(style.note(line))
     if mass.get("form_choice_required"):
         print(indent + style.note("form choice required; select one with --form:"))
@@ -2926,12 +2985,13 @@ def render_expanded_mass(
         origins = mass.get("proper_origins") or []
         origin = origins[event["sourceIndex"]] if origins else {"mass": mass["key"], "source_index": event["sourceIndex"]}
         return event_id(origin["mass"], origin["source_index"])
-    def pour(held: list, conclusion=None, historical=None) -> None:
+    def pour(held: list, conclusion=None, historical=None, commemorated=False) -> None:
         for proper, seat in held:
             for line in proper_lines(
                 proper, style, indent,
                 lang=requested_language(arguments), witness=arguments.witness,
                 seat=seat, why=arguments.why, conclusion=conclusion, source_local=historical,
+                commemorated=commemorated,
             ):
                 print(line)
 
@@ -2950,11 +3010,27 @@ def render_expanded_mass(
                 aside("Oration execution unresolved: printed ending cues are retained; exact intermediate conclusion spans are not established.")
             if 'source-name-placeholder-unbound' in group['execution'].get('unresolved', []):
                 aside("Oration execution unresolved: the source name placeholder is retained; occurrence-specific wording is not established.")
+            if group.get("absent") == "free":
+                aside(f"{group['slot']} — {group['of_name']}.")
+            elif group.get("absent"):
+                aside(f"{group['slot']} — {group['of_name']}: " + (
+                    "this prayer was already said in this Mass; the Missal has another taken."
+                    if group["absent"] == "said-already" else "this edition does not hold this prayer yet."))
             for member in group["members"]:
                 if member["key"] == mass.get("key") and member["sourceIndex"] == event["sourceIndex"]:
                     continue
-                aside(str(member.get("of_name") or member["key"]) + "; conclusion group " + str(group["conclusion_group"]))
-                pour([(member["proper"], seat)], executed.get(event_id(member["key"], member["sourceIndex"])))
+                aside(("Or: " if group.get("alternative") else "") + str(member.get("of_name") or member["key"])
+                      + ("; conclusion group " + str(group["conclusion_group"]) if group.get("conclusion_group") else ""))
+                pour([(member["proper"], seat)], executed.get(event_id(member["key"], member["sourceIndex"])),
+                     commemorated=group["kind"] == "commemoration")
+            if group.get("name_note") and "N." in json.dumps([member["proper"] for member in group["members"]]):
+                aside(group["name_note"])
+            if group.get("private_only"):
+                aside(group["private_only"])
+            if group.get("ending") and not group.get("absent") and not group.get("alternative") and group["position"] == 2 and group["slot"] != "Secret":
+                aside("Before it “Let us pray” is said again.")
+            if group.get("ending") == "not-said" and not group.get("absent") and not group.get("alternative"):
+                aside("Its ending is not said: the next prayer follows at once.")
 
     def pour_choice(event):
         selection = event.get("selection") or {"state": "required", "option": None}
@@ -3153,6 +3229,8 @@ def render(payload: object, arguments: argparse.Namespace) -> int:
                 word = (
                     "an authorized option; select explicitly with --mass"
                     if day.get("choice_required") and mass["standing"] == "option"
+                    else "NOT said today; only its Collect may be taken into the Mass above"
+                    if getattr(mass, "_source_readable", {}).get("collect_only")
                     else STANDING_WORDS.get(mass["standing"], mass["standing"])
                 )
                 mark = f"  — {word}" if word else ""
@@ -3295,6 +3373,7 @@ def render(payload: object, arguments: argparse.Namespace) -> int:
             render_ordinary(
                 day["ordinary"], requested_language(arguments), style,
                 arguments.rubrics, arguments.ordinary_variant,
+                own_order_of(day, str(payload.get("date"))),
             )
     problems = payload.get("problems") or []
     if problems:

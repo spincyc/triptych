@@ -421,17 +421,37 @@ def bound_evidence(root: Path, bindings: Path, *, metadata_only: bool = False) -
     return source_evidence(root, ids, metadata_only=metadata_only)
 
 
+_SOURCE_LIBRARY_TOOL = None
+_HELD_LIBRARY: dict[Path, object] = {}
+
+
 def _source_library(root: Path, *, metadata_only: bool = False):
-    loader = importlib.machinery.SourceFileLoader("proper_study_sources", str(ROOT / "tools/source-library"))
-    spec = importlib.util.spec_from_loader(loader.name, loader)
-    library_tool = importlib.util.module_from_spec(spec)
-    sys.modules[spec.name] = library_tool
-    spec.loader.exec_module(library_tool)
+    """The owner and its library, held while the exact same tree is asked for.
+
+    One print seal asks several times. The entry name is the tree's identity,
+    so a source edited between two questions is loaded again.
+    """
+    global _SOURCE_LIBRARY_TOOL
+    if _SOURCE_LIBRARY_TOOL is None:
+        loader = importlib.machinery.SourceFileLoader("proper_study_sources", str(ROOT / "tools/source-library"))
+        spec = importlib.util.spec_from_loader(loader.name, loader)
+        library_tool = importlib.util.module_from_spec(spec)
+        sys.modules[spec.name] = library_tool
+        spec.loader.exec_module(library_tool)
+        _SOURCE_LIBRARY_TOOL = library_tool
+    library_tool = _SOURCE_LIBRARY_TOOL
+    root = root.resolve()
     if metadata_only:
         # Records are read as the caller names them, not all 170,000 up front.
-        library = library_tool.named_library(root)
-    else:
-        library = library_tool.load_library(root, check_binding_fingerprints=False)
+        return library_tool, library_tool.named_library(root)
+    entry = library_tool._library_cache_entry(root, False)
+    if entry is not None and entry in _HELD_LIBRARY:
+        return library_tool, _HELD_LIBRARY[entry]
+    _HELD_LIBRARY.clear()
+    library = library_tool.load_library(
+        root, check_binding_fingerprints=False, _cache_entry=entry)
+    if entry is not None:
+        _HELD_LIBRARY[entry] = library
     return library_tool, library
 
 

@@ -67,7 +67,8 @@ class DedicationContextCliTests(unittest.TestCase):
                     with patch.object(today, "verified_products", products):
                         today.join_dedication_context(mass, owner, selection, derived)
                     self.assertEqual([proper for proper, origin in zip(mass["propers"], mass["proper_origins"])
-                                      if origin["mass"] == mass["key"]], before)
+                                      if origin["mass"] == mass["key"]],
+                                     [proper for proper in before if not proper["name"].startswith("Secret")])
                     added = [(proper, origin) for proper, origin in zip(mass["propers"], mass["proper_origins"])
                              if origin["mass"] == common["key"]]
                     self.assertEqual(len(added), 1)
@@ -86,14 +87,13 @@ class DedicationContextCliTests(unittest.TestCase):
         results = rubrics.run_model({"cases": cases})["results"]
         self.assertTrue(all(not row["ok"] for row in results))
 
-    def test_unstated_location_keeps_other_oration_groups_and_exact_missing_context(self):
+    def test_unstated_location_keeps_every_oration_group(self):
         result = rubrics.run_model({"cases": [{"id": "default", "date": "2026-11-09",
             "year": self.year, "rubrics": self.rubrics, "structure": self.structure}]})["results"][0]
         self.assertTrue(result["ok"], result.get("error"))
         branch = result["result"]["options"][0]
         self.assertNotIn("dedicationSelection", branch)
-        descriptor = branch["unresolvedDedicationContext"]
-        self.assertEqual(descriptor["civilDate"], "2026-11-09")
+        principal = "dedicatione-archibasilicae-mi-salvatoris"
         held = {mass["key"]: mass for mass in self.structure["masses"]}
         masses = []
         for readable in branch["readable"]:
@@ -104,18 +104,17 @@ class DedicationContextCliTests(unittest.TestCase):
             mass._oration_source_rows = [{"proper": proper, "sourceIndex": index}
                                         for index, proper in enumerate(mass["propers"])]
             masses.append(mass)
-        day = {"calendar": "roman-1962", "selected_mass": descriptor["mass"],
+        day = {"calendar": "roman-1962", "selected_mass": principal,
                "season": result["result"]["season"], "masses": masses}
-        main = next(mass for mass in masses if mass["key"] == descriptor["mass"])
+        main = next(mass for mass in masses if mass["key"] == principal)
         context = today.oration_context_for(day, main, "2026-11-09")
-        self.assertEqual(context["unresolvedDedicationContext"], descriptor)
         resolution = today.mass_events(None, main._oration_source_rows, None,
                                        proper_appointment_context={"calendar": "roman-1962",
                                            "mass": main["key"], "entrance": "day", "date": "2026-11-09",
                                            "season": day["season"], "facts": main["proper_appointment_facts"]},
                                        oration_context=context)
         grouped = [event["proper"]["name"] for event in resolution["events"] if event.get("orationGroups")]
-        self.assertEqual(grouped, ["Collect", "Postcommunion"])
+        self.assertEqual(grouped, ["Collect", "Secret (In ecclesia ipsa dedicata)", "Postcommunion"])
 
     @unittest.skipUnless(os.environ.get("TRIPTYCH_DEDICATION_CLI") == "1",
                          "set TRIPTYCH_DEDICATION_CLI=1 for live contextual CLI/browser parity")

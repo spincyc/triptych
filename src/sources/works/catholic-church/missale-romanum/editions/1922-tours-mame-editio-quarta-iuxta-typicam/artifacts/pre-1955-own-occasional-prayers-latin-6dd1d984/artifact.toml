@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pre-1955-own-occasional-prayers-latin-6dd1d984"
+edition_id = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Faithful transcriptions of complete Latin texts printed in this 1922 book, which is in the public domain in the United States by its publication before 1931. The basis covers these historical words only."
+derived_from = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+transformation = "Join line wraps and division hyphens. Remove stress accents and expand ligatures and the short form Dñum. Keep the spelling, pointing and conclusions of 1922. Leave out headings and rubrics."
+retrieved = "2026-12-23"
+notes = "Each text was read in full on the page image. A second reader, who did not see this transcription, transcribed 34 of the 133 texts of 1962 that these sets state themselves from the page images, and every word agreed. The same reader compared the 104 inherited prayers, and the six that only the older books print, with both older printings."
+sha256 = "6dd1d984512ce421421b5dbe2586a324503d80f8b60351bfe3f2521cb6ce69cf"
+byte_size = 1550
+path = "src/sources/works/catholic-church/missale-romanum/editions/1922-tours-mame-editio-quarta-iuxta-typicam/artifacts/pre-1955-own-occasional-prayers-latin-6dd1d984/text.tsv"
+encoding = "utf-8"
+indexable = true

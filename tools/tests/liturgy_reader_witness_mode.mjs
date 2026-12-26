@@ -42,7 +42,7 @@ function request(mode = 'read', witness = caswall) {
 }
 
 test('All Souls selected Mass and source witness metadata agree between split and monolith', () => {
-  const packPath = 'src/web/data/structure/propers/mass-packs/roman-1962/' + Payload.bucketName(key, 16) + '.json.gz';
+  const packPath = 'src/web/data/structure/propers/mass-packs/roman-1962/' + Payload.bucketName(key, Payload.DEFAULT_PACK_BUCKETS) + '.json.gz';
   let envelope;
   try { envelope = json(packPath)[key]; }
   catch (_error) { envelope = json('src/web/data/structure/propers/mass/roman-1962/' + key + '.json'); }
@@ -173,5 +173,9 @@ test('pending options do not admit unknown witnesses empty bodies foreign applic
   assert.throws(() => Adapters.adaptPropers({ request: foreignChoice, structure }), /another edition, formulary or form/);
   const inherited = json('src/web/data/structure/propers/roman-pre-1955.json');
   const foreign = pendingWitnessRequest('roman-pre-1955', 'commune-virginum-2', cummiskey);
+  assert.doesNotThrow(() => Adapters.adaptPropers({ request: foreign, structure: inherited }));
+  inherited.masses.find(one => one.key === 'commune-virginum-2').propers.find(one => one.name === 'Tract')
+    .appointment_applicability = { state: 'unresolved', reason: 'foreign-source-applicability',
+      source_edition: 'roman-1962', target_edition: 'roman-pre-1955', basis: 'Fixture: a rule of the other book.' };
   assert.throws(() => Adapters.adaptPropers({ request: foreign, structure: inherited }), /foreign-source Proper applicability/);
 });

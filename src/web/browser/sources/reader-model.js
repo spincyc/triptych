@@ -49,6 +49,8 @@
   const TEXT_DIRECT_PREFIX = 'structure/sources/text/';
   const PACK_SUFFIX = '.json.gz';
   const SAFE_PASSAGE_ID = /^[a-z0-9][a-z0-9._-]*$/;
+  const TEXT_PART =
+    /^structure\/catena\/parts\/[0-9]{2}-[a-z0-9]+(?:[.-][a-z0-9]+)*\/[0-9]+-[1-9][0-9]*\.json\.gz$/;
   const ARTIFACT_SHARED_FIELDS = [
     'artifact_type', 'media_type', 'rights', 'rights_jurisdiction', 'storage', 'source_url'
   ];
@@ -144,6 +146,23 @@
       path: spec.prefix + bucketName(passageId, spec.buckets) + spec.suffix,
       key: passageId
     };
+  }
+
+  /** Where a passage's words are when its bucket holds only a pointer: the path
+   *  of a Catena text part, keyed by the same passage id. '' for a passage whose
+   *  own text is here, and null for a pointer that is not one of those paths. */
+  function textPartPath(entry) {
+    if (!entry || typeof entry !== 'object' ||
+        !Object.prototype.hasOwnProperty.call(entry, 'part')) return '';
+    return typeof entry.part === 'string' && TEXT_PART.test(entry.part) ? entry.part : null;
+  }
+
+  /** The edition a loaded text belongs to. A Catena part names it in the record
+   *  of its source, and an edition id is enough to find the work. */
+  function passageEdition(entry) {
+    const said = entry && typeof entry === 'object'
+      ? entry.edition_id || (entry.source_record && entry.source_record.edition_id) : '';
+    return typeof said === 'string' ? said : '';
   }
 
   /** Restore artifact-folded passage fields and derivable text_path without mutating input. */
@@ -564,6 +583,8 @@
     validPackSpec: validPackSpec,
     editionPackTarget: editionPackTarget,
     textPackTarget: textPackTarget,
+    textPartPath: textPartPath,
+    passageEdition: passageEdition,
     hydrateEdition: hydrateEdition,
     openingEdition: openingEdition,
     passageVersions: passageVersions,

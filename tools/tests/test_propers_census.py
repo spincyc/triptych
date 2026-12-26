@@ -134,6 +134,10 @@ class CountingKeyTests(unittest.TestCase):
                 "marian": section("marian", []),
                 "seasonal": section("seasonal", []),
                 "christological": section("christological", []),
+                "occasional-prayers": section("occasional-prayers", []),
+                "votive": section("votive", []),
+                "requiem": section("requiem", []),
+                "common": section("common", []),
             }
         }
         self.assertEqual(
@@ -185,19 +189,22 @@ class CountingKeyTests(unittest.TestCase):
                 for row in counted["sections"]
             },
             {
-                "seasonal": (128, 1440),
+                "seasonal": (128, 1451),
                 "christological": (8, 103),
-                "marian": (18, 169),
-                "sanctoral": (307, 1721),
+                "marian": (19, 180),
+                "sanctoral": (307, 1751),
                 "common": (30, 382),
+                "requiem": (29, 120),
+                "votive": (36, 400),
+                "occasional-prayers": (49, 148),
             },
         )
-        self.assertEqual(counted["masses"], 491)
-        self.assertEqual(counted["propers"], 3815)
-        self.assertEqual(counted["substantive_propers"], 3815)
+        self.assertEqual(counted["masses"], 606)
+        self.assertEqual(counted["propers"], 4535)
+        self.assertEqual(counted["substantive_propers"], 4535)
         self.assertEqual(counted["propers_in_forms"], 214)
-        self.assertEqual(counted["scripture_bearing_propers"], 2296)
-        self.assertEqual(counted["slot_names"], 143)
+        self.assertEqual(counted["scripture_bearing_propers"], 2482)
+        self.assertEqual(counted["slot_names"], 189)
 
 
 class RankCensusTests(unittest.TestCase):
@@ -768,6 +775,44 @@ class EnglishCoverageTests(unittest.TestCase):
             ):
                 propers.translation_overlay("child", calendars)
 
+    def test_a_child_replaces_the_parents_english_only_with_its_own_answer(self) -> None:
+        target = 'mass = "replaced"\nform_id = "main"\nproper = "Collect"\ncycle = "all"\noccurrence = 1\n'
+        suppressed = ('calendar = "child"\n[[inherited_inapplicable]]\nrecord = "entry"\n' + target
+                      + 'reason = "recension-replaced"\nbasis = "calendar-departure"\n')
+        own = ('[[entries]]\n' + target
+               + '[[entries.translations]]\nlang = "en"\nrights = "project-created"\ntext = "New"\n')
+        gap = ('[[untranslated]]\n' + target + 'extent = "body"\nlang = "en"\navailability = "unavailable"\n'
+               'note = "No exemplar"\nreason = {kind = "no-exemplar"}\n')
+        with TemporaryDirectory() as temporary:
+            sources = Path(temporary) / "src/sources"
+            calendars, inventories = sources / "calendars", sources / "inventories"
+            inventories.mkdir(parents=True)
+            for name, extra, text in (("base", "", "Old Latin."), ("child", "text_from: base\n", "New Latin.")):
+                (calendars / name).mkdir(parents=True)
+                departure = "      departure: replaced\n      basis: exact source collation\n" if extra else ""
+                (calendars / name / "propers.yaml").write_text(
+                    f"schema: triptych-calendar-masses/v1\ncalendar: {name}\n{extra}"
+                    "sections:\n  seasonal:\n    kind: seasonal\n    masses:\n"
+                    f"    - key: replaced\n      name: Replaced\n      season: test\n{departure}"
+                    f"      propers:\n      - {{name: Collect, source: composed, text: {text}}}\n", encoding="utf-8")
+            (inventories / "base-proper-translations-v1.toml").write_text(
+                'calendar = "base"\n' + own.replace("New", "Old"), encoding="utf-8")
+            child = inventories / "child-proper-translations-v1.toml"
+            identity = ("replaced", "main", "Collect", "all", 1)
+
+            child.write_text(suppressed + own, encoding="utf-8")
+            overlay, unavailable, _, _ = propers.translation_overlay("child", calendars)
+            self.assertEqual(overlay[identity]["translations"][0]["text"], "New")
+            self.assertEqual(unavailable, {})
+
+            child.write_text(suppressed + gap, encoding="utf-8")
+            overlay, unavailable, _, _ = propers.translation_overlay("child", calendars)
+            self.assertEqual((overlay, set(unavailable)), ({}, {identity[:3]}))
+
+            child.write_text(suppressed, encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "remains appointed.*no entry or stated gap"):
+                propers.translation_overlay("child", calendars)
+
     def test_every_tracked_multiform_translation_authors_its_stable_identity(self) -> None:
         inventories = ROOT / "src" / "sources" / "inventories"
         for path in sorted(inventories.glob("*-proper-translations-v1.toml")):
@@ -805,15 +850,15 @@ class EnglishCoverageTests(unittest.TestCase):
                     if "native-january-and-may-sixteen-" in row.get("publication_artifact_id", "")}
         vigil = "vigil-epiphany"
         expected = {
-            vigil: {role + " (" + saint + ")" for role in ("Collect", "Secret", "Postcommunion")
-                    for saint in ("S. Telesphori", "De S. Maria")},
+            # S. Telesphori reads the English of the Common those prayers come from.
+            vigil: {role + " (De S. Maria)" for role in ("Collect", "Secret", "Postcommunion")},
             "octave-saint-stephen": {"Collect"},
             "invention-holy-cross": {"Collect", "Alleluia", "Secret", "Communion", "Postcommunion"},
             "apparition-saint-michael": {"Collect", "Alleluia", "Secret", "Postcommunion"},
         }
         self.assertEqual(set(bounded), {(key, role) for key, roles in expected.items() for role in roles})
-        self.assertEqual(len({row["publication_passage_id"] for row in bounded.values()}), 16)
-        self.assertEqual(len({row["passage_id"] for row in bounded.values()}), 16)
+        self.assertEqual(len({row["publication_passage_id"] for row in bounded.values()}), 13)
+        self.assertEqual(len({row["passage_id"] for row in bounded.values()}), 13)
         document = propers.load_calendar(root, calendar)
         sources = propers.missal_witness_links(root, calendar, document)
         for (key, role), row in bounded.items():
@@ -825,13 +870,12 @@ class EnglishCoverageTests(unittest.TestCase):
             self.assertEqual(link["edition_label"], "Lefebvre, Daily Missal with Vespers (1925)")
         def body(key, role):
             return bounded[key, role]["translations"][0]["text"]
-        self.assertTrue(all("blessed N." in body(vigil, role) for role in expected[vigil] if "Telesphori" in role))
         self.assertTrue(body(vigil, "Collect (De S. Maria)").endswith("Christ Thy Son."))
         self.assertIn("thereon. to bear up", body("invention-holy-cross", "Alleluia"))
         self.assertIn("for its sake may be spared", body("invention-holy-cross", "Secret"))
         self.assertIn("The sea was shaken", body("apparition-saint-michael", "Alleluia"))
-        altered = copy.deepcopy(bounded[vigil, "Collect (S. Telesphori)"])
-        altered["translations"][0]["text"] = altered["translations"][0]["text"].replace("N.", "Telesphorus")
+        altered = copy.deepcopy(bounded[vigil, "Collect (De S. Maria)"])
+        altered["translations"][0]["text"] = altered["translations"][0]["text"].replace("Christ", "Jesus Christ")
         with self.assertRaisesRegex(ValueError, "body differs"):
             propers.validate_translation_publication_binding(altered, root, inventory)
 
@@ -1112,34 +1156,19 @@ class EnglishCoverageTests(unittest.TestCase):
             with (ROOT / record["path"]).open(encoding="utf-8") as stream:
                 attested = [(row["mass"], row["form_id"], row["proper"], row.get("cycle", "all"),
                              int(row.get("occurrence", 1))) for row in csv.DictReader(stream, delimiter="\t")]
+            if folder.name == "sanctoral-feast-chants-5a7d805f":
+                # A later carrier corrects this row's misprint "gorified".
+                attested.remove(("conversione-s-pauli-apostoli", "main", "Tract", "all", 1))
             bound = [r for r in document["entries"] if r.get("publication_artifact_id") == record["id"]]
             self.assertCountEqual([(r["mass"], r["form_id"], r["proper"], r["cycle"], r["occurrence"])
                                    for r in bound], attested, record["id"])
             expected += bound
-        self.assertEqual(
-            {
-                (
-                    row["mass"],
-                    row["form_id"],
-                    row["proper"],
-                    row["cycle"],
-                    row["occurrence"],
-                )
-                for row in rows
-            },
-            {
-                (
-                    row["mass"],
-                    row["form_id"],
-                    row["proper"],
-                    row["cycle"],
-                    row["occurrence"],
-                )
-                for row in expected
-            },
+        # Later carriers bind many more; the loader checks each of those itself.
+        identity = propers.translation_record_identity
+        self.assertLessEqual({identity(row) for row in expected}, {identity(row) for row in rows},
             "every Cummiskey positive, checked Lasance Advent body and selected Phase3/Phase4/Phase5 owner must have a publication binding",
         )
-        for row in rows:
+        for row in expected:
             with self.subTest(
                 mass=row.get("mass"),
                 form_id=row.get("form_id"),
@@ -1505,21 +1534,60 @@ class FindingAidCoverageTests(unittest.TestCase):
             "octave-saint-stephen", "octave-saint-john", "octave-holy-innocents",
             "vigil-epiphany", "invention-holy-cross", "apparition-saint-michael",
             "vigil-saint-matthias", "blessing-of-palms",
+            "blessing-of-ashes",
+            "vigil-of-pentecost-rites",
+            # Rites and prayers that only the older book prints.
+            "absolution-over-the-bier", "prayers-emperor", "prayers-public-penitents",
+            "requiem-cardinal-deacon", "requiem-cardinal-priest",
+            # The octaves, vigils and feasts of the Bonn Kalendarium and Proprium.
+            "cathedrae-s-petri-apostoli-romae", "comm-s-pauli-apostoli-ad-vincula",
+            "comm-s-pauli-apostoli-romae", "comm-s-vitalis-martyris",
+            "friday-after-octave-ascension", "inventio-s-stephani-protomartyris",
+            "octave-day-all-saints", "octave-day-ascension", "octave-day-corpus-christi",
+            "octave-day-immaculate-conception", "octave-day-sacred-heart",
+            "octave-day-saint-john-baptist", "octave-day-saint-lawrence",
+            "octave-day-saints-peter-paul", "octave-day-solemnity-saint-joseph",
+            "s-anacleti-papae-martyris", "s-ioannis-apostoli-ante-portam-latinam",
+            "s-leonis-ii-papae-confessoris", "s-petri-apostoli-ad-vincula",
+            "solemnity-saint-joseph", "vigil-all-saints", "vigil-immaculate-conception",
+            "vigil-saint-andrew", "vigil-saint-bartholomew", "vigil-saint-james",
+            "vigil-saint-matthew", "vigil-saint-thomas", "vigil-saints-simon-jude",
+            "within-octave-all-saints", "within-octave-ascension", "within-octave-assumption",
+            "within-octave-corpus-christi", "within-octave-epiphany",
+            "within-octave-immaculate-conception", "within-octave-nativity",
+            "within-octave-sacred-heart", "within-octave-saint-john-baptist",
+            "within-octave-saints-peter-paul", "within-octave-solemnity-saint-joseph",
         }
         absent = {
             "chrism-mass", "s-ioseph-opificis-sponsi-beatae-mariae", "beatae-mariae-virginis-reginae",
             "s-gregorii-barbadici-episcopi-confessoris", "s-laurentii-brundusio-confessoris-ecclesiae-doctoris",
-            "s-antonii-mariae-claret-episcopi-confessoris",
+            "s-antonii-mariae-claret-episcopi-confessoris", "s-pii-x-papae-confessoris",
+            # Masses and sets of prayers that only the 1962 book prints so.
+            "absolution-body-absent", "absolution-body-present", "prayers-abbess-blessing",
+            "prayers-abbot-blessing", "prayers-bishop",
+            "prayers-bishop-consecration-easter-pentecost",
+            "prayers-bishop-consecration-easter-pentecost-several",
+            "prayers-bishop-consecration-several", "prayers-captives",
+            "prayers-cemetery-blessing", "prayers-reconciliation", "prayers-rulers",
+            "prayers-virgin-blessing", "prayers-virgins-blessing",
+            "requiem-anniversary-several", "requiem-bishops-priests",
+            "votive-ecclesiastical-perseverance", "votive-ecclesiastical-vocations",
+            "votive-religious-profession-men", "votive-religious-profession-women",
+            "votive-religious-vocations", "votive-sacred-heart", "votive-sick-dying-several",
         }
         raw = propers.load_calendar(calendars, "roman-pre-1955", effective=False)
         departures = {mass["key"]: mass["departure"] for _, mass in propers.masses_of(raw)}
         self.assertEqual({key for key, kind in departures.items() if kind == "added"}, restored)
         self.assertEqual({key for key, kind in departures.items() if kind == "absent"}, absent)
         self.assertEqual(departures["ss-philippi-iacobi-apostolorum"], "replaced")
+        self.assertEqual(departures["blessing-of-candles"], "replaced")
+        # The 1962 entry for 25 April joins the Greater Litanies to Mark. The earlier
+        # entry names Mark alone; the Litanies are the separate Rogation Mass.
+        self.assertEqual(departures["litania-maior"], "renamed")
         self.assertEqual(recension["effective_celebrations"],
-                         rows["roman-1962"]["effective_celebrations"] + len(restored) - len(absent))
-        self.assertEqual(rows["roman-1962"]["effective_celebrations"], 492)
-        self.assertEqual(rows["postconciliar"]["effective_celebrations"], 619)
+                         rows["roman-1962"]["effective_celebrations"] + len(restored) - len(absent) - 1)
+        self.assertEqual(rows["roman-1962"]["effective_celebrations"], 607)
+        self.assertEqual(rows["postconciliar"]["effective_celebrations"], 628)
         self.assertLess(
             recension["represented_proper_records"],
             recension["resolved_proper_occurrences"],

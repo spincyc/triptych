@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.bede.expositio-in-canticum-habacuc.2026-triptych-claude-english.english-text-e55f0e80"
+edition_id = "edition.bede.expositio-in-canticum-habacuc.2026-triptych-claude-english"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+license = "CC-BY-4.0"
+rights_jurisdiction = "International"
+rights_basis = "Translated for Triptych by Claude (Anthropic AI model, claude-opus-5-6) from the public-domain Latin of Migne, PL 91. Triptych contributors offer it under CC BY 4.0. https://creativecommons.org/licenses/by/4.0/"
+provenance = "Written by the model while reading each Latin passage. A script then compared passage ids, length and bracketed references with the Latin."
+retrieved = "2026-12-23"
+sha256 = "e55f0e801605e47b9d7bc130f96c78f361d98d65baf05480df16dc595c1969e0"
+byte_size = 42164
+path = "src/sources/works/bede/expositio-in-canticum-habacuc/editions/2026-triptych-claude-english/artifacts/english-text-e55f0e80/source.txt"
+indexable = true
+projected_from = ["artifact.bede.expositio-in-canticum-habacuc.2026-12-23-migne-pl91-wikisource.latin-text-d962c981"]
+transformation = "Translate each Latin passage in full, in order, into modern English. The passages follow the order of the Latin, with a blank line between them."
+encoding = "utf-8"

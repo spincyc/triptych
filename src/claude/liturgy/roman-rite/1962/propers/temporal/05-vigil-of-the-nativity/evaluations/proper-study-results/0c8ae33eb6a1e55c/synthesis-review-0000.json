@@ -1,0 +1,365 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "SYN-001",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/concise/10-commentary.tex:239-240 (Which morning?)",
+      "problem": "'Bernard divides all time into two days. The first began when Adam fell' says more than the sermon. In the Third Sermon for Christmas Eve, 2, Bernard finds two days signified in the Introit's words; the first runs from the first man's fall to the end of the world, and before it he puts the 'lucidissima dies' in which Adam was made and from which he was cast out. So the two days are not a division of all time, and the next sentence of the guide already implies something before the fall.",
+      "required_result": "The sentence says only that Bernard finds two days in the Introit's words, the first beginning with Adam's fall, and does not present them as a division of all time.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-002",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/concise/10-commentary.tex:86-90 (How can the Son of God be predestinated?)",
+      "problem": "'None of the three makes him God's Son by his resurrection' has no clear reference: the sentence before names two authors, and the section has discussed four (Irenaeus, Chrysostom, Augustine, Aquinas). 'That is why the Collect can call him the Only-begotten' then makes the prayer's wording depend on these commentators. The study says less: 'On none of these explanations did he become God's Son by rising. So the Collect can say ...' (sections/40-son-of-david-king-of-glory.tex:49).",
+      "required_result": "The reader can tell which authors or explanations are meant, and the Collect and Secret are shown to agree with these explanations without being said to rest on them.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-inventory"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "epistle",
+            "gradual",
+            "gospel",
+            "offertory",
+            "communion"
+          ],
+          "key": "concise-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-overview"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-themes"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": [
+            "propers/verified.md",
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Bernard of Clairvaux",
+            "Jerome",
+            "Cyril of Alexandria",
+            "Augustine of Hippo",
+            "Gregory of Nyssa",
+            "John Chrysostom",
+            "Rupert of Deutz",
+            "Sicard of Cremona",
+            "Honorius Augustodunensis"
+          ],
+          "carrying_authors": [
+            "Bernard of Clairvaux",
+            "Jerome",
+            "Cyril of Alexandria"
+          ],
+          "component_keys": [
+            "today-and-morning"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "today-and-morning",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Jerome",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Peter Chrysologus",
+            "Ambrose of Milan",
+            "Sicard of Cremona",
+            "Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Jerome",
+            "Bede",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "just-man-and-the-name"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "just-man-and-the-name",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory of Nyssa",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Bernard of Clairvaux",
+            "Irenaeus of Lyons",
+            "Jerome",
+            "Thomas Aquinas",
+            "Ambrose of Milan",
+            "Athanasius of Alexandria",
+            "Robert Bellarmine",
+            "Cyril of Alexandria",
+            "Rupert of Deutz",
+            "Honorius Augustodunensis"
+          ],
+          "carrying_authors": [
+            "Gregory of Nyssa",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "son-of-david-king-of-glory"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "son-of-david-king-of-glory",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity",
+    "files": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/generated/scriptural-date-location-page.tex": "9ab44f77d295816044a753899ac58c40ecb6be6292ffd9e5652f17622a17d12b",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/propers/verified.md": "0d1b5d7f50c39360ac767175063de0525d18ca3c4d8a9656c9795f6e5769bba6",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/chronology-annotations.tex": "be68a641ba487bb6c6ffea148b190146014a8a6fe2f7df74b54f8ca1c0ef1ba6",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/chronology-table.tex": "92546a96aa4a98290b4a64ae216fde3861919e39535ede8ff914f450a4096182",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/chronology.toml": "a712f06ad7982e269521ec45d246a05c65162e3694ce448d3e669cbd92130f9d",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/interpretations.md": "2060cfaaa4c12261be7bbad6f5c3e102ceaadccc55a0474f5be94be85c43cede",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/scope.md": "7c7d1aad2850407c8e14993d640dd558eee3cde0b8391551764b5369b78fba04",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/concise/01-inventory.tex": "1a3723011b7c0eb56171ab5a67b124bac12bda15a68a79d70a03fe5340e3bf48",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/concise/02-overview.tex": "afe44f781af8e3d2eefe5783be862a5efc8add7d8b9e38bb223051aa605367e5",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/concise/04-themes.tex": "f70e390dbfd5e4a1031a49f734d7c094b61bd68174fa87b4d75a62c194c4a5b8",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/concise/10-commentary.tex": "1cfc48fda3c05b593080687ddce79fe93c0f7a8b4482476ac61bd5c1f297798e",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/concise/90-apparatus.tex": "8ec4f40b8774871e82e6af24e351dffa160bedd6962eff3ea38d51e86bfe7bed",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/synthesis.tex": "bafc095fbf519fe8bf8c6bac4dce9346a2b68f7544458f6b9ef35a15f715cfea",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "24",
+            "a9ad3266dd87928c1db2cfdb7b4dee20cec7a5c07b8d1e20fe064190ef84d823",
+            "0c8ae33eb6a1e55c",
+            "3e73679d11e48be8cf0720b93dc8f890823ca5c9",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "PASS. Reviewed: the concise study (synthesis.tex and sections/concise/) of the 1962 Vigil of the Nativity, Claude, en-US, against the packet, the accepted expansive study, research/interpretations.md, propers/verified.md and the bound sources. Read first and alone, the concise gives each interpretation's answer. From the Introit: knowing in earnest that the Lord will come brings sorrow, amendment and watchfulness, and full sight belongs to the day of glory, of which Christmas is the first light. From the Gospel: Joseph's justice is mercy (Augustine, Chrysostom), silence (Jerome, Bede, Chrysologus) or awe (Bernard), and God makes the man who would withdraw the guardian of the Saviour. From the psalm: the Lord of the world enters it as man, by unearned grace, to fight for those he will bring in. These agree with the study's comparison, and the disagreements at Matt 1:19, Rom 1:4, Ps 23:7, the Introit's morning and the Communion are kept. Structure: the map has all ten elements with the Alleluia marked as not sung in 2026; there are exactly four sense rows; themes and commentary follow in order. The commentary is organised by seven questions and a closing comparison, compares authors inside each question, and goes beyond the themes. Sources: the patristic, medieval and later claims and quotations of the themes and commentary were compared with their bound witnesses, in Latin or Greek where the text is rendered from them, and hold; so do the Douay and Lasance quotations and Schuster's phrase at vol. I p. 360. No source-dependent claim goes beyond the loci the study cites, and applications made here are marked as such. Date table lookup, done in the generated rows as an ordinary reader would: Gospel, Matt 1:18-21, gives the event (an angel tells Joseph in a dream to take Mary as his wife), the place (Matthew names none), the event date (unresolved) and the composition (proposals span c. A.D. 40-68); Introit and Gradual, Exod 16:6-7, give the coming into the desert of Sin and the manna, on the fifteenth day of the second month after leaving Egypt, with A.M. 2513 as the alternative. Both answers were found from the citation alone, and the 17 rows called by the table all have entries. Checks run: content preflight on the synthesis edition and on the leaf, both exit 0; bindings valid (172); source dispositions pass; the synthesis source-mode check passes; the whole-leaf content check stops only because homily.tex does not exist yet. Limits: no PDF was made or seen. By my count the themes and commentary run to about 4,900 words without notes, a little above the rough range, and I estimate 11 to 12 pages; page 1 on one page, themes on pages 3-4, commentary from page 5 and the 10-12 page total still need the print proof. Exposure: late in the review, after the source checks and the candidate findings had been recorded, a command of mine printed evaluations/blocking-findings-v1.toml, which was closed to me. It showed three research and three study advisories. None was used, and both findings below were on my list before it was opened."
+}

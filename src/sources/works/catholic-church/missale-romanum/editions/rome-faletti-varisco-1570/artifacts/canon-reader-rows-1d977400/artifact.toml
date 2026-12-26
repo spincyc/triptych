@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-reader-rows-1d977400"
+edition_id = "edition.catholic-church.missale-romanum.rome-faletti-varisco-1570"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Faithful bounded reading transcription of original-language liturgical text from Rome 1570: complete strict Canon Missae constituent, whose United States copyright term has expired by publication date (1570 Rome publication). Derived directly from tracked public-domain facsimile artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-facsimile-8755a363 without modern translation or editorial reconstruction. Third-party historical text is excluded from Triptych's CC BY 4.0 license."
+rights_jurisdiction = "United States"
+source_url = "https://bc.dominikanie.pl/Content/176/download/"
+provenance = "Mechanical row division of the tracked Canon reading, made so that the reader can set each prayer separately. No word, letter, cross or stop is added, removed or changed. The transcription and its independent collation of 2026-12-03 belong to the parent artifact. On 2026-12-23 an AI reader read the 76 parent lines once more against the provider's DjVu openings 169-172 (printed pp. 281-286), and found no difference beyond the parent's declared letter-form rules. That reading was not blind, because the reader had already seen the parent text. This division has had no independent review."
+retrieved = "2026-12-23"
+sha256 = "1d977400809e15e5edd85be801b2f67c33f55c66c2043057d77bd6cfabb1090f"
+byte_size = 10123
+path = "src/sources/works/catholic-church/missale-romanum/editions/rome-faletti-varisco-1570/artifacts/canon-reader-rows-1d977400/canon-reader-rows.tsv"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-missae-checked-latin-67cc0088"
+transformation = "One row per physical line of the parent, in order, with `line` giving its number and `seq` ten times that number. Line 75 alone is divided, before the printed response sign, into seq 751 and 752; joining the two with one space restores it. `element_key` groups the lines by the 16 units of the parent's passages. The red headings stand as elements of their own. `ink` is taken from the counts of the parent's record (three red headings, 34 red rubric lines) and the page images. `printed_page` and `source_image` name the page each line begins on. The letter forms are the parent's normalization, not the printed glyphs."

@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.old-antiphons-20261224-bible-latin"
+edition_id = "edition.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Faithful transcription of single historical Latin antiphons from a book first published before 1931 (1888), public domain in the United States by date of publication. The transcription adds no authorship. The basis covers these historical words only, not a scan, its wrapper or a modern edition."
+derived_from = "artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.english-completion-20261029-postconciliar-latin1888-pdf"
+transformation = "Read on the page image. Printed line wraps and division hyphens are joined, stress accents removed and ae and oe ligatures opened. Words, order, spelling and pointing are kept as printed, with the asterisk and the versicle signs. Headings, notation and references are left out."
+retrieved = "2026-12-24"
+notes = "One row for each piece, with as much of it as the use needs. Each row has its own passage record."
+sha256 = "9a1c9cb0ee436e67e2d74cba982b32bf4239cf280e9d93730ee79bcf2e2d4a60"
+byte_size = 1921
+path = "src/sources/works/catholic-church/breviarium-romanum/editions/1888-pustet-ratisbon-pars-hiemalis/artifacts/old-antiphons-20261224-bible-latin/text.tsv"
+encoding = "utf-8"
+indexable = true

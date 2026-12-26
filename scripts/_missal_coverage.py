@@ -71,8 +71,9 @@ def is_witness_state_body(latin: object) -> bool:
     context = latin.get("target_context") or {}
     provenance = latin.get("provenance") or {}
     publication = latin.get("publication") or {}
-    from _proper_target_overrides import is_public_context
-    return (is_public_context(context)
+    import _proper_target_attestations as attested
+    import _proper_target_overrides as target
+    return ((target.is_public_context(context) or attested.is_public_context(context))
             and latin.get("withheld") is False
             and publication.get("status") == "permitted"
             and publication.get("basis") in {"public-domain", "project-created", "permission", "licensed",

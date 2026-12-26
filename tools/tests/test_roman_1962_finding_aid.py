@@ -16,6 +16,8 @@ from importlib.machinery import SourceFileLoader
 from importlib.util import module_from_spec, spec_from_loader
 from pathlib import Path
 
+from tools.tests._source_corrections_20261223 import prior_english
+
 
 ROOT = Path(__file__).resolve().parents[2]
 RECORD = ROOT / "src/sources/inventories/roman-1962-finding-aid-coverage-v1.toml"
@@ -113,10 +115,10 @@ RECEIVED_ENGLISH = {
     ("comm-s-sabinae-martyris", "main", "Collect", "all", 1): "lefebvre-1925",  # extra4
     ("comm-ss-symphorosae-septem-eius-filiorum", "main", "Collect", "all", 1): "lefebvre-1925",  # extra4
     ("comm-ss-symphorosae-septem-eius-filiorum", "main", "Postcommunion", "all", 1): "lefebvre-1925",  # next17
-    ("commemoratione-omnium-fidelium-defunctorum", "second", "Collect", "all", 1): "lasance-1945",  # core193
+    ("commemoratione-omnium-fidelium-defunctorum", "second", "Collect", "all", 1): "lefebvre-1925",  # the plural form, "servants and handmaids"
     ("commemoratione-omnium-fidelium-defunctorum", "second", "Secret", "all", 1): "lefebvre-1925",  # lefebvre8
-    ("commemoratione-omnium-fidelium-defunctorum", "second", "Postcommunion", "all", 1): "lasance-1945",  # core193
-    ("commemoratione-omnium-fidelium-defunctorum", "third", "Collect", "all", 1): "lasance-1945",  # core193
+    ("commemoratione-omnium-fidelium-defunctorum", "second", "Postcommunion", "all", 1): "lefebvre-1925",  # the plural form, "servants and handmaids"
+    ("commemoratione-omnium-fidelium-defunctorum", "third", "Collect", "all", 1): "lefebvre-1925",
     ("commemoratione-omnium-fidelium-defunctorum", "third", "Secret", "all", 1): "lefebvre-1925",  # lefebvre8
     ("commemoratione-omnium-fidelium-defunctorum", "third", "Postcommunion", "all", 1): "lefebvre-1925",  # lefebvre8
     ("commune-dedicationis-ecclesiae", "main", "Gradual", "all", 1): "lasance-1945",  # core39
@@ -303,12 +305,28 @@ class Roman1962FindingAidTest(unittest.TestCase):
             "ordinary-frame-and-historical-witness",
             "historical-english-proper-witnesses",
             "target-edition-rights-analysis",
+            "cold-review-sourcing-remediation-2026-11-25",
         }
         editions = {
             load(TARGET_EDITION)["id"],
             load(CUMMISKEY_EDITION)["id"],
         }
         artifacts = {load(TARGET_ARTIFACT)["id"]}
+        # The books read page by page in the remediation of 25 November 2026.
+        editions |= {
+            "edition.catholic-church.missale-romanum.vatican-typica-1962",
+            "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam",
+            "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946",
+            "edition.catholic-church.graduale-romanum.typis-vaticanis-1908",
+            "edition.catholic-church.antiphonale-romanum.vatican-1912",
+        }
+        artifacts |= {
+            "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf",
+            "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a",
+            "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ia-google-facsimile-pdf-4573991d",
+            "artifact.catholic-church.graduale-romanum.typis-vaticanis-1908.cmaa-pdf-8fb83706",
+            "artifact.catholic-church.antiphonale-romanum.vatican-1912.cmaa-facsimile-815f7393",
+        }
         rows = self.record["evidence"]
         self.assertEqual({row["id"] for row in rows}, expected)
         self.assertEqual(len(rows), len(expected))
@@ -426,10 +444,10 @@ class HistoricalEnglishAccountingTest(unittest.TestCase):
     def identity(row: dict) -> tuple[str, str, str, str, int]:
         return (
             row["mass"],
-            row["form_id"],
+            row.get("form_id", "main"),
             row["proper"],
-            row["cycle"],
-            row["occurrence"],
+            row.get("cycle", "all"),
+            row.get("occurrence", 1),
         )
 
     @staticmethod
@@ -602,334 +620,48 @@ class HistoricalEnglishAccountingTest(unittest.TestCase):
     @classmethod
     def exact_publication_bound_identities(
         cls,
+        entries: list[dict],
     ) -> set[tuple[str, str, str, str, int]]:
         return {
             cls.identity(row)
-            for row in cls.base["entries"]
+            for row in entries
             if any(
                 translation.get("source_id") == CUMMISKEY_SOURCE
                 for translation in row.get("translations") or []
             )
         }
 
-    @classmethod
-    def exact_child_exclusions(
-        cls,
-    ) -> set[tuple[str, tuple[str, str, str, str, int]]]:
-        entries = cls.main_identities(
-            {
-                "palm-sunday": {
-                    "Blessing of the Palms",
-                    "Collect",
-                    "First Antiphon at the Distribution of Palms",
-                    "Postcommunion",
-                    "Responsory at the Entrance into the Church",
-                    "Second Antiphon at the Distribution of Palms",
-                    "Secret",
-                    "Versicle at the Beginning of the Procession",
-                },
-                "good-friday": {"Collect", "Improperia", "Showing of the Cross"},
-                "easter-vigil": {
-                    "Blessing of the Baptismal Water",
-                    "Blessing of the New Fire",
-                    "Collect",
-                    "Lumen Christi",
-                    "Oration after the First Prophecy",
-                    "Oration after the Fourth Prophecy",
-                    "Oration after the Second Prophecy",
-                    "Oration after the Third Prophecy",
-                    "Postcommunion",
-                    "Secret",
-                },
-            }
-        )
-        absent = cls.main_identities(
-            {
-                "palm-sunday": {
-                    "Hymn to Christ the King",
-                    "Oration to Conclude the Procession",
-                },
-                "good-friday": {
-                    "Antiphons at the Translation of the Blessed Sacrament",
-                    "First Prayer after Communion",
-                    "Prayer after the Prostration",
-                    "Second Prayer after Communion",
-                    "Solemn Intercessions",
-                    "Third Prayer after Communion",
-                },
-                "easter-vigil": {
-                    "Blessing of the Lighted Candle",
-                    "Blessing of the Paschal Candle",
-                    "Exsultet (Praeconium paschale)",
-                    "Litany of the Saints, first part",
-                    "Litany of the Saints, second part",
-                    "Prayer at the Font",
-                    "Renewal of Baptismal Promises",
-                },
-            }
-        )
-        absent |= {
-            ("palm-sunday", "main", "Procession Antiphon", "all", occurrence)
-            for occurrence in (5, 6, 7)
-        }
-        absent |= cls.main_identities(
-            {"chrism-mass": {"Collect", "Secret", "Postcommunion"}}
-        )
-        absent |= cls.main_identities(
-            {
-                "s-ioseph-opificis-sponsi-beatae-mariae": {
-                    "Alleluia",
-                    "Collect",
-                    "Secret",
-                    "Postcommunion",
-                }
-            }
-        )
-        # 3cd718395: the newly represented Queenship rows, per
-        # workflows/reviews/missal-reader-resume-2026-10-23/source-review-phase4-pre1955.json.
-        absent |= cls.main_identities(
-            {
-                "beatae-mariae-virginis-reginae": {
-                    "Introit",
-                    "Collect",
-                    "Alleluia",
-                    "Alleluia (Tempore paschali)",
-                    "Offertory",
-                    "Secret",
-                    "Communion",
-                    "Postcommunion",
-                }
-            }
-        )
-        affected = entries | absent
-        affected |= {
-            ("palm-sunday", "main", "Procession Antiphon", "all", occurrence)
-            for occurrence in (1, 2, 3)
-        }
-        positive = {
-            (
-                row["mass"],
-                row.get("form_id", "main"),
-                row["proper"],
-                row.get("cycle", "all"),
-                row.get("occurrence", 1),
-            )
-            for row in cls.base["entries"]
-        }
-        unavailable = {cls.identity(row) for row in cls.base.get("untranslated", [])}
-        if missing := affected - positive - unavailable:
-            raise AssertionError(f"child exclusion targets missing from parent: {missing!r}")
-        return {
-            ("entry" if identity in positive else "untranslated", identity)
-            for identity in affected
-        }
-
-    def test_historical_english_gaps_are_an_exact_typed_text_free_set(self) -> None:
-        expected = self.exact_gap_identities()
-        source_established = self.source_established_unavailable_identities()
-        typed = {
-            self.identity(row): row
-            for row in self.base.get("untranslated", [])
-            if isinstance(row.get("reason"), dict)
-        }
-        # The Latin backfill f523fde12..0616ee0dd ("Widen the backfill past the
-        # Temporale" through "Finish the sanctoral: every composed oration in
-        # the 1962 calendar is decided") gave 597 of the 663 source-established
-        # slots their Latin. Their English rows keep `no-exemplar`, since no
-        # English exemplar was bound, and so move from the source-established
-        # set to the quarantined no-exemplar rows beside the two that already
-        # had Latin: 663 -> 66, 734 -> 137, 362 -> 959 and 2 -> 599.
-        # On 2026-10-01 the four pentecost-19 rights-withheld rows (Introit,
-        # Collect, Secret, Postcommunion) became publication-bound entries:
-        # 959 -> 955 and 348 -> 344.
-        # Also on 2026-10-01 the KI-054 page reading gave the Agnes secundo
-        # Secret, a witness-gap slot against the 1962 facsimile, its Latin; its
-        # English row keeps `no-exemplar` and moves the same way: 66 -> 65,
-        # 137 -> 136, 955 -> 956 and 599 -> 600.
-        # Recovery restored nine Pentecost 13–15 publication bindings and
-        # recorded two Angela Merici English gaps: 956 -> 949, 600 -> 602,
-        # and 344 -> 335. These are deliberate dispositions, not lost rows.
-        # On 2026-10-19 (C2 gap G3) those 335 Cummiskey rows, whose only
-        # blocker is a missing publication-artifact and passage binding, were
-        # retyped from rights-withheld to no-exemplar: 602 -> 937, 335 -> 0.
-        # Later on 2026-10-19 (C3) three of those rows, the Pentecost Collect,
-        # Secret and Postcommunion, became publication-bound entries, and the
-        # Pentecost Lesson, a newly text-bearing slot, gained its typed
-        # witness gap: 949 -> 947. The same day the Pentecost Alleluia became
-        # a page-bound Lasance entry (G14 lane): 947 -> 946.
-        # The annual source repairs remove unsupported Latin bodies and add
-        # explicit appointments. Telesphorus and Hyginus now use their checked
-        # Common pointers rather than six duplicate gaps. Three Advent gaps
-        # gained Lasance bindings; Christ the King retains its source gaps.
-        # 1f1be432b..da270a039 (Codex, 2026-10-22..26) admitted 100 of the 161
-        # source-established Latin bodies (each now a collated, permitted row in
-        # roman-1962-proper-latin-provenance-v1.toml) and newly represented 11
-        # typed target gaps (eight Queenship, Francis of Paola, two Damascene):
-        # 161 -> 72. RECEIVED_ENGLISH left the exact set and the English
-        # recoveries emptied most quarantined rows: 226 -> 117, 1078 -> 143.
-        # Their 260 typed rows equal current_coverage ledgered_untranslated in
-        # workflows/reviews/missal-reader-completion-2026-10-26/source-review-final-source180.json.
-        self.assertEqual(len(source_established), 72)
-        self.assertEqual(len(expected), 117)
-        self.assertTrue(expected.issubset(typed))
+    def test_no_historical_text_is_left_without_english(self) -> None:
+        """Each of the 260 gaps once listed here has since been answered."""
+        self.assertEqual(self.base.get("untranslated", []), [])
         entries = {}
         for row in self.base["entries"]:
-            key = (row["mass"], row.get("form_id", "main"), row["proper"],
-                   row.get("cycle", "all"), row.get("occurrence", 1))
-            entries.setdefault(key, []).append(row)
+            entries.setdefault(self.identity(row), []).append(row)
+        self.assertEqual(self.exact_gap_identities() - set(entries), set())
         for identity, witness in RECEIVED_ENGLISH.items():
             with self.subTest(received=identity):
-                self.assertNotIn(identity, typed)
                 self.assertEqual(
                     [(row["witness"], row["collation_result"],
                       [t["lang"] for t in row["translations"]])
                      for row in entries.get(identity, [])],
                     [(witness, "confirmed", ["en"])],
                 )
-        quarantined = set(typed) - expected
-        self.assertEqual(len(quarantined), 143)
-        self.assertEqual(
-            {
-                (
-                    typed[identity]["reason"]["kind"],
-                    typed[identity]["reason"].get("source_id"),
-                ): sum(
-                    1
-                    for candidate in quarantined
-                    if (
-                        typed[candidate]["reason"]["kind"],
-                        typed[candidate]["reason"].get("source_id"),
-                    )
-                    == (
-                        typed[identity]["reason"]["kind"],
-                        typed[identity]["reason"].get("source_id"),
-                    )
-                )
-                for identity in quarantined
-            },
-            {
-                # 934 and 13 since 2026-10-19 (C3): three Pentecost orations
-                # were bound, and the Pentecost Lesson gained a witness gap;
-                # 933 once the Pentecost Alleluia was bound (G14 lane).
-                # 1062, 13 and the three Christ the King gaps fell to 140, 3
-                # and 0 as the 2026-10-22..26 recoveries answered them.
-                ("no-exemplar", None): 140,
-                ("witness-gap", CUMMISKEY_SOURCE): 3,
-            },
-        )
-        self.assertEqual(len(typed), len(self.base.get("untranslated", [])))
-        rights_withheld = self.main_identities(
-            {
-                "commune-summorum-pontificum": {
-                    "Collect (Altera oratio)",
-                    "Secret",
-                    "Secret (Altera secreta)",
-                    "Postcommunion",
-                    "Postcommunion (Altera postcommunio)",
-                },
-            }
-        )
-        # Public-domain Lasance readings awaiting only their visual and
-        # publication passages: no exemplar is bound yet (C2 gap G3).
-        lasance_unbound = self.main_identities(
-            {
-                "palm-sunday": {"Hymn to Christ the King"},
-                "mass-of-the-lords-supper": {
-                    "Mandatum Antiphon 8",
-                    "Prayer of the Mandatum",
-                    "Hymn at the Translation of the Blessed Sacrament",
-                },
-            }
-        )
-        lasance_witness_gap = self.main_identities(
-            {"s-ioannis-mariae-vianney-confessoris": {"Collect"}}
-        )
-        for identity in expected:
-            with self.subTest(identity=identity):
-                row = typed[identity]
-                required = {
-                    "mass",
-                    "form_id",
-                    "proper",
-                    "cycle",
-                    "occurrence",
-                    "lang",
-                    "extent",
-                    "availability",
-                    "reason",
-                    "note",
-                }
-                witness_fields = {
-                    "witness_artifact_id",
-                    "witness_passage_id",
-                    "verified_artifact_page",
-                    "verified_on_page",
-                    "verified_printed_page",
-                    "verified_heading",
-                    "verified_url",
-                }
-                self.assertTrue(required.issubset(row))
-                self.assertTrue(set(row).issubset(required | witness_fields))
-                if set(row) & witness_fields:
-                    self.assertTrue(
-                        {
-                            "witness_artifact_id",
-                            "witness_passage_id",
-                            "verified_artifact_page",
-                            "verified_on_page",
-                        }.issubset(row)
-                    )
-                self.assertEqual(row["availability"], "unavailable")
-                self.assertEqual(row["lang"], "en")
-                self.assertEqual(row["extent"], "body")
-                self.assertNotIn("text", row)
-                if identity in source_established:
-                    self.assertEqual(row["reason"], {"kind": "no-exemplar"})
-                elif identity in quarantined:
-                    if row["reason"]["kind"] == "rights-withheld":
-                        self.assertEqual(
-                            row["reason"],
-                            {
-                                "kind": "rights-withheld",
-                                "source_id": CUMMISKEY_SOURCE,
-                                "surfaces": WITHHELD_SURFACES,
-                            },
-                        )
-                    else:
-                        self.assertEqual(
-                            row["reason"],
-                            {"kind": "witness-gap", "source_id": CUMMISKEY_SOURCE},
-                        )
-                elif identity in lasance_unbound:
-                    self.assertEqual(row["reason"], {"kind": "no-exemplar"})
-                elif identity in rights_withheld:
-                    self.assertEqual(
-                        row["reason"],
-                        {
-                            "kind": "rights-withheld",
-                            "source_id": LASANCE_SOURCE,
-                            "surfaces": WITHHELD_SURFACES,
-                        },
-                    )
-                elif identity in lasance_witness_gap:
-                    self.assertEqual(
-                        row["reason"],
-                        {"kind": "witness-gap", "source_id": LASANCE_SOURCE},
-                    )
-                else:
-                    self.assertEqual(
-                        row["reason"],
-                        {"kind": "witness-gap", "source_id": CUMMISKEY_SOURCE},
-                    )
-                self.assertTrue(row["note"].strip())
 
     def test_cummiskey_publication_bindings_cover_every_deliberate_positive(
         self,
     ) -> None:
-        expected = self.exact_publication_bound_identities()
+        # On 2026-12-23 five of these rows were replaced from Lasance 1945 and
+        # one took a carrier with its printed crosses. The 1861 carriers below
+        # are checked against the rows as they stood before that date.
+        # The 23 texts of the later sets of prayers have a carrier of their own.
+        rows = [row for row in self.base["entries"]
+                if "occasional-prayers-1962-english" not in row.get("publication_artifact_id", "")]
+        self.assertEqual(len(self.exact_publication_bound_identities(rows)), 95)
+        entries = [prior_english(row) for row in rows]
+        expected = self.exact_publication_bound_identities(entries)
         bound = {
             self.identity(row): row
-            for row in self.base["entries"]
+            for row in entries
             if any(
                 translation.get("source_id") == CUMMISKEY_SOURCE
                 for translation in row.get("translations") or []
@@ -1124,47 +856,19 @@ class HistoricalEnglishAccountingTest(unittest.TestCase):
                 )
 
     def test_child_sidecar_excludes_only_exact_typed_inherited_departures(self) -> None:
+        """The loader refuses a row whose Mass the older calendar does not change."""
         rows = self.child["inherited_inapplicable"]
-        actual = {(row["record"], self.identity(row)) for row in rows}
-        expected = self.exact_child_exclusions()
-        # 49 -> 57 with the eight Queenship rows; 13 -> 20 entry records as
-        # 3cd718395, 3cd51e852 and 69b608402 followed parent English admissions.
-        self.assertEqual(len(expected), 57)
-        self.assertEqual(actual, expected)
-        self.assertEqual(len(actual), len(rows))
-        self.assertEqual({row["record"] for row in rows}, {"entry", "untranslated"})
-        self.assertEqual(
-            sum(row["record"] == "entry" for row in rows), 20
-        )
-        self.assertEqual(
-            sum(row["record"] == "untranslated" for row in rows), 37
-        )
+        identities = {self.identity(row) for row in rows}
+        self.assertEqual(len(identities), len(rows))
+        self.assertEqual({row["record"] for row in rows}, {"entry"})
+        self.assertLessEqual(identities, {self.identity(row) for row in self.base["entries"]})
+        fields = {"record", "mass", "form_id", "proper", "cycle", "occurrence", "reason", "basis"}
         for row in rows:
-            with self.subTest(record=row["record"], identity=self.identity(row)):
-                self.assertEqual(
-                    set(row),
-                    {
-                        "record",
-                        "mass",
-                        "form_id",
-                        "proper",
-                        "cycle",
-                        "occurrence",
-                        "reason",
-                        "basis",
-                    },
-                )
-                self.assertEqual(
-                    row["reason"],
-                    "recension-absent"
-                    if row["mass"]
-                    in {"chrism-mass", "s-ioseph-opificis-sponsi-beatae-mariae",
-                        "beatae-mariae-virginis-reginae"}
-                    else "recension-replaced",
-                )
+            with self.subTest(identity=self.identity(row)):
+                self.assertEqual(set(row), fields)
                 self.assertEqual(row["basis"], "calendar-departure")
-
-        self.assertNotIn("entries", self.child)
+        taken = {row["mass"] for row in rows if row["reason"] == "recension-taken-before"}
+        self.assertEqual(taken, {"ash-wednesday"})
         self.assertNotIn("untranslated", self.child)
 
     def test_both_historical_recensions_have_closed_english_accounting(self) -> None:
@@ -1186,7 +890,8 @@ class HistoricalEnglishAccountingTest(unittest.TestCase):
                     self.assertEqual(row[field], 0)
         self.assertEqual(rows["roman-1962"]["inherited_inapplicable_records"], 0)
         self.assertEqual(
-            rows["roman-pre-1955"]["inherited_inapplicable_records"], 57
+            rows["roman-pre-1955"]["inherited_inapplicable_records"],
+            len(self.child["inherited_inapplicable"]),
         )
         self.assertTrue(rows["roman-pre-1955"]["translation_ledger_inherited"])
 

@@ -1,5 +1,18 @@
 # Source Schema Changelog
 
+## Loci admitted beside the work record — added 2026-12-23
+
+`src/sources/inventories/source-locus-patterns-v1.toml`, schema
+`triptych-source-locus-patterns/v1`, may admit loci that a work's own
+`locus_pattern` does not. Each row has exactly `work_id`, `pattern` and
+`basis`, and names a work that has a `locus_pattern`. A row only adds loci; it
+never narrows the record's pattern. The first rows cover Augustine's
+*Enarrationes in Psalmos* and Gregory's *Moralia in Iob*.
+
+No record field, accepted record, fingerprint or evidence state changes. The
+library-cache namespace advances from `8` to `9` so that a refusal cached
+before this file was read cannot survive.
+
 ## Complete chronology relation display — corrected 2026-11-16
 
 The compact proper-chronology projection retains distinct occasion, narrated

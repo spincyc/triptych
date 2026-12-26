@@ -1,16 +1,19 @@
 from __future__ import annotations
 
+import contextlib
 import hashlib
 import importlib.machinery
 import importlib.util
 import io
 import json
 import os
+import pickle
 import shutil
 import subprocess
 import sys
 import tempfile
 import textwrap
+import time
 import unittest
 from pathlib import Path
 from unittest.mock import patch
@@ -183,69 +186,6 @@ class SourceLibraryTests(unittest.TestCase):
             for source_id, path in kept.items():
                 with self.subTest(source_id):
                     self.assertEqual(index[source_id], self.root / path)
-
-    def test_remembered_parses_answer_as_a_fresh_parse_does(self) -> None:
-        """A whole load may skip parsing what it has parsed; it may not answer differently."""
-        import pickle
-        from unittest.mock import patch
-
-        works = self.root / "src/sources/works"
-        for number in range(520):
-            self.write(f"src/sources/works/author-{number % 4}/work-{number}/work.toml", f"""
-                schema = 1
-                record_type = "work"
-                id = "work.author-{number % 4}.work-{number}"
-                title = "Work {number}"
-                responsible = "Author {number % 4}"
-                work_type = "patristic-treatise"
-                languages = ["la"]
-                """)
-        (works / "author-1/work-1/work.toml").write_text("not = = toml", encoding="utf-8")
-        (works / "author-2/work-2/work.toml").write_bytes(b"\xff")
-        store = self.root / "parsed"
-
-        def answer(**environment):
-            with patch.dict(os.environ, {"TRIPTYCH_LIBRARY_PARSED_DIR": str(store), **environment}):
-                library = SOURCE_LIBRARY.load_library(self.root)
-            return {key: one.data for key, one in library.records.items()}, library.errors
-
-        def fresh():
-            return answer(TRIPTYCH_LIBRARY_CACHE="0")
-
-        expected = fresh()
-        self.assertFalse(store.exists(), "the cache switch turns this off too")
-        self.assertEqual(len(expected[0]), 518)
-        self.assertEqual(sum("cannot parse TOML" in one for one in expected[1]), 2)
-        self.assertEqual(answer(), expected)
-        self.assertEqual(len(list(store.glob("*.pickle"))), 4)
-
-        with patch.object(SOURCE_LIBRARY, "_parse_manifest", side_effect=AssertionError("parsed again")):
-            self.assertEqual(answer(), expected, "a file just written is read again, not parsed again")
-        with patch.object(SOURCE_LIBRARY._ParsedRecords, "SETTLED_SECONDS", 0.0):
-            self.assertEqual(answer(), expected)
-        with patch.object(SOURCE_LIBRARY, "_read_manifest", side_effect=AssertionError("read again")):
-            self.assertEqual(answer(), expected, "nothing moved, so nothing is read")
-
-        edited = works / "author-3/work-3/work.toml"
-        stamp = edited.stat()
-        edited.write_text(edited.read_text(encoding="utf-8").replace("Work 3", "Opus 3"), encoding="utf-8")
-        os.utime(edited, ns=(stamp.st_atime_ns, stamp.st_mtime_ns))
-        with patch.object(SOURCE_LIBRARY, "_parse_manifest", wraps=SOURCE_LIBRARY._parse_manifest) as parse:
-            after = answer()
-        self.assertEqual(after[0]["work.author-3.work-3"]["title"], "Opus 3")
-        self.assertEqual(parse.call_count, 130, "one author's records, not the library's")
-        self.assertEqual(after, fresh())
-
-        class Hostile:
-            def __reduce__(self):
-                return os.mkdir, (str(self_root / "ran"),)
-
-        self_root = self.root
-        for damage in (b"", b"\x80\x05garbage", pickle.dumps([1]), pickle.dumps([Hostile()] * 130)):
-            for one in store.glob("*.pickle"):
-                one.write_bytes(damage)
-            self.assertEqual(answer(), after)
-        self.assertFalse((self.root / "ran").exists())
 
     def add_valid_vertical_fixture(self, passage_text: str = "The City offers Sacrifice.") -> bytes:
         artifact_bytes = (
@@ -579,6 +519,39 @@ class SourceLibraryTests(unittest.TestCase):
             "passage_fingerprint": passage_fingerprint,
         }
 
+    def test_the_record_cache_gives_what_parsing_gives(self) -> None:
+        paths = [
+            self.write(f"src/sources/{n}.toml", f'id = "work.{n}"\nstates = ["held"]\nwhen = 2026-12-23\n[notes]\nn = {n}\n')
+            for n in range(40)
+        ]
+        paths.append(self.write("src/sources/unclosed.toml", 'id = "unclosed\n'))
+        paths.append(self.write("src/sources/not-text.toml", b'id = "\xff"\n'))
+        paths.append(self.root / "src/sources/missing.toml")
+        library = SOURCE_LIBRARY.Library(self.root, self.root / "src/sources", [])
+        with patch.dict(os.environ, {"TRIPTYCH_PARSED_CACHE": "", "TRIPTYCH_YAML_CACHE": ""}):
+            self.assertIsNone(SOURCE_LIBRARY._parse_toml_from_cache(library, paths), "an empty cache is no help")
+            import _parsed_cache
+
+            kept = _parsed_cache.Records(self.root)
+            for path in paths[:36]:
+                kept.load(str(path))
+            kept.close()
+            paths[0].write_text('id = "work.changed"\n')
+            cached = list(SOURCE_LIBRARY._parse_toml_from_cache(library, paths))
+            forked = SOURCE_LIBRARY._parse_toml_batch_forked(paths, 2)  # None beside another test's threads
+
+        def parsed(path: Path) -> tuple[dict | None, str | None]:
+            try:
+                return SOURCE_LIBRARY.tomllib.loads(path.read_text(encoding="utf-8")), None
+            except (OSError, ValueError) as error:
+                return None, f"cannot parse TOML: {error}"
+
+        self.assertEqual(cached, [parsed(path) for path in paths])
+        if forked is not None:
+            self.assertEqual(cached, list(forked))
+        self.assertEqual(cached[0], ({"id": "work.changed"}, None))
+        self.assertEqual([error is None for _, error in cached], [True] * 40 + [False] * 3)
+
     def test_cache_directory_override_round_trips_and_serves_identical_library(self) -> None:
         self.add_valid_vertical_fixture()
         directory = self.root / ".scratch/custom-source-cache"
@@ -635,14 +608,52 @@ class SourceLibraryTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 SOURCE_LIBRARY._library_from_json(held)
 
+    def test_a_library_that_leaves_its_text_in_the_record_cache_is_the_same_library(self) -> None:
+        text = "The City offers Sacrifice. " * 4 + "ὁ λόγος"
+        self.add_valid_vertical_fixture(text)
+        whole = SOURCE_LIBRARY.load_library(self.root)
+        self.assertEqual([], whole.errors)
+        print_of = lambda library: SOURCE_LIBRARY.source_fingerprint(library, PASSAGE_ID)
+        Lean = SOURCE_LIBRARY._parsed_cache.Lean
+        self.assertNotIsInstance(whole.records[PASSAGE_ID].data, Lean)
+        kept = SOURCE_LIBRARY._parsed_cache.Records(self.root)
+        for record in whole.records.values():
+            kept.load(str(record.path))
+        kept.close()
+        with patch.dict(os.environ, {"TRIPTYCH_LIBRARY_CACHE": "1", "TRIPTYCH_LIBRARY_CACHE_DIR": ".scratch/lean"}), patch.multiple(
+            SOURCE_LIBRARY, LIBRARY_CACHE_FLOOR=0, PARSED_TOGETHER_FROM=0
+        ), patch.object(os, "process_cpu_count", lambda: 1, create=True):  # as the release gates run it
+            cold = SOURCE_LIBRARY.load_library(self.root)
+            entry = SOURCE_LIBRARY._library_cache_entry(self.root, True)
+            stored = entry.read_text(encoding="utf-8")
+            with patch.object(SOURCE_LIBRARY, "_load_source_records", side_effect=AssertionError("cache miss")):
+                warm = SOURCE_LIBRARY.load_library(self.root)
+            for library in (cold, warm, SOURCE_LIBRARY._library_from_json(json.loads(stored))):
+                self.assertIsInstance(library.records[PASSAGE_ID].data, Lean)
+                self.assertEqual(list(library.records), list(whole.records))
+                self.assertEqual(library, whole)
+                self.assertEqual(library.records[PASSAGE_ID].data["text"], text)
+                self.assertEqual(print_of(library), print_of(whole))
+            self.assertNotIn("offers Sacrifice", stored)
+            # A pointer to another record's text is refused, and the source is read.
+            other = next(record for record in whole.records.values() if record.record_id == WORK_ID)
+            held = json.loads(stored)
+            held["records"][PASSAGE_ID]["text_in_record_cache"] = kept.key(other.path.read_bytes()).hex()
+            with self.assertRaisesRegex(RuntimeError, "changed while its library was in use"):
+                SOURCE_LIBRARY._library_from_json(held).records[PASSAGE_ID].data["text"]
+            held["records"][PASSAGE_ID]["text_in_record_cache"] = "no digest"
+            with self.assertRaises(ValueError):
+                SOURCE_LIBRARY._library_from_json(held)
+
     def test_cache_stream_refuses_missing_duplicate_and_truncated_records(self) -> None:
         self.add_valid_vertical_fixture()
         library = SOURCE_LIBRARY.load_library(self.root)
         stream = io.StringIO()
         SOURCE_LIBRARY._write_library_cache(stream, library)
         lines = stream.getvalue().encode().splitlines(keepends=True)
-        self.assertEqual(len(library.records) + 3, len(lines))
-        self.assertEqual(library, SOURCE_LIBRARY._read_library_cache(io.BytesIO(b"".join(lines))))
+        # Header, end of records, four tables, and the line that locates them.
+        self.assertEqual(len(library.records) + 7, len(lines))
+        self.assertEqual(library, SOURCE_LIBRARY._read_library_cache(io.BytesIO(b"".join(lines)), self.root))
         for damage, damaged in {
             "missing": lines[:2] + lines[3:],
             "duplicate": lines[:3] + lines[2:],
@@ -650,7 +661,98 @@ class SourceLibraryTests(unittest.TestCase):
             "missing comma": lines[:2] + [lines[2][1:]] + lines[3:],
         }.items():
             with self.subTest(damage=damage), self.assertRaises(ValueError):
-                SOURCE_LIBRARY._read_library_cache(io.BytesIO(b"".join(damaged)))
+                SOURCE_LIBRARY._read_library_cache(io.BytesIO(b"".join(damaged)), self.root)
+
+    def cached(self):
+        """A private cache, kept for this small fixture as for the real library."""
+        directory = self.root / ".scratch/source-cache"
+        for patcher in (
+            patch.dict(os.environ, {"TRIPTYCH_LIBRARY_CACHE": "1", "TRIPTYCH_LIBRARY_CACHE_DIR": str(directory)}),
+            patch.object(SOURCE_LIBRARY, "LIBRARY_CACHE_FLOOR", 0),
+        ):
+            patcher.start()
+            self.addCleanup(patcher.stop)
+        return directory
+
+    def test_cached_record_is_read_only_when_it_is_used(self) -> None:
+        self.add_valid_vertical_fixture()
+        self.cached()
+        cold = SOURCE_LIBRARY.load_library(self.root)
+        read = []
+        body = SOURCE_LIBRARY._CachedBodies.body
+
+        def count(store, index, record_type, record_id):
+            read.append(record_id)
+            return body(store, index, record_type, record_id)
+
+        with patch.object(SOURCE_LIBRARY._CachedBodies, "body", count):
+            warm = SOURCE_LIBRARY.load_library(self.root)
+            self.assertEqual({"work"}, {row.record_type for row in warm.records.values() if row.record_id == WORK_ID})
+            self.assertEqual([], read)
+            data = warm.records[WORK_ID].data
+            self.assertIs(data, warm.records[WORK_ID].data)
+            self.assertTrue(warm.records[WORK_ID].path.is_file())
+            self.assertEqual([WORK_ID], read)
+        self.assertEqual(cold, warm)
+        self.assertEqual(warm.records, pickle.loads(pickle.dumps(cold.records)))
+        with self.assertRaises(AttributeError):
+            warm.records[WORK_ID].absent
+        with self.assertRaises(AttributeError):
+            warm.absent
+
+    def test_cached_record_survives_pruning_and_refuses_changed_bytes(self) -> None:
+        self.add_valid_vertical_fixture()
+        self.cached()
+        SOURCE_LIBRARY.load_library(self.root)
+        entry = SOURCE_LIBRARY._library_cache_entry(self.root, True)
+        first, second = SOURCE_LIBRARY.load_library(self.root), SOURCE_LIBRARY.load_library(self.root)
+        body = entry.read_bytes()
+        changed = body.replace(b"De civitate Dei", b"De civitate dei")
+        self.assertEqual(len(body), len(changed))
+        with entry.open("r+b") as handle:
+            handle.write(changed)
+        with self.assertRaisesRegex(ValueError, "library cache is damaged"):
+            first.records[WORK_ID].data
+        entry.write_bytes(body)
+        entry.unlink()
+        self.assertEqual("De civitate Dei", second.records[WORK_ID].data["title"])
+
+    def test_rebuild_after_an_edit_gives_what_a_full_load_gives(self) -> None:
+        self.add_valid_vertical_fixture()
+        self.cached()
+        before = SOURCE_LIBRARY.load_library(self.root)
+        work, passage = before.records[WORK_ID].path, before.records[PASSAGE_ID].path
+        work.write_text(work.read_text().replace("De civitate Dei", "A changed title"))
+        after = SOURCE_LIBRARY.load_library(self.root)
+        self.assertEqual("A changed title", after.records[WORK_ID].data["title"])
+        with patch.dict(os.environ, {"TRIPTYCH_LIBRARY_CACHE": "0"}):
+            self.assertEqual(SOURCE_LIBRARY.load_library(self.root), after)
+        # An unchanged record is still judged against the record that changed.
+        work.write_text(work.read_text().replace(WORK_ID, WORK_ID + "-renamed"))
+        joined = "\n".join(SOURCE_LIBRARY.load_library(self.root).errors)
+        with patch.dict(os.environ, {"TRIPTYCH_LIBRARY_CACHE": "0"}):
+            self.assertEqual(joined, "\n".join(SOURCE_LIBRARY.load_library(self.root).errors))
+        self.assertIn(WORK_ID, joined)
+        passage.unlink()
+        self.assertNotIn(PASSAGE_ID, SOURCE_LIBRARY.load_library(self.root).records)
+
+    def test_forked_parse_keeps_order_and_errors_and_leaves_no_files(self) -> None:
+        paths = []
+        for number in range(7):
+            path = self.root / f"{number}.toml"
+            path.write_text("broken = [" if number == 4 else f'id = "record-{number}"\n')
+            paths.append(path)
+        scratch = self.root / "scratch"
+        scratch.mkdir()
+        stream = SOURCE_LIBRARY._parse_toml_batch_forked(paths, 3, scratch)
+        if stream is None:
+            self.skipTest("this platform cannot fork here")
+        rows = list(stream)
+        self.assertEqual(
+            [f"record-{number}" for number in range(7) if number != 4], [data["id"] for data, _ in rows if data])
+        self.assertIsNone(rows[4][0])
+        self.assertIn("cannot parse TOML", rows[4][1])
+        self.assertEqual([], list(scratch.iterdir()))
 
     def test_only_exact_long_joins_are_compacted(self) -> None:
         parts = ["Æternum " * 10, "λόγος" * 8]
@@ -663,7 +765,8 @@ class SourceLibraryTests(unittest.TestCase):
                 record = SOURCE_LIBRARY.Record(self.root, "passage", PASSAGE_ID, data)
                 row = SOURCE_LIBRARY._cache_record(record)
                 self.assertEqual(separator == " ", "joined_text_sha256" in row)
-                self.assertEqual(data, SOURCE_LIBRARY._cache_record_data(row))
+                self.assertEqual(data, SOURCE_LIBRARY._cache_record_data(
+                    row, SOURCE_LIBRARY._parsed_cache.Records(self.root)))
                 self.assertEqual(text, data["text"])
         for text, segments in (("short", [{"text": "short"}]), ("x" * 100, []),
                                ("x" * 100, [None]), ("x" * 100, [{"text": 3}])):
@@ -684,6 +787,36 @@ class SourceLibraryTests(unittest.TestCase):
             r" (locus_pattern 'book-[0-9]+\.chapter-[0-9]+')",
             joined,
         )
+
+    def test_a_locus_beside_the_work_record_is_admitted_and_moves_no_fingerprint(self) -> None:
+        self.add_valid_vertical_fixture()
+        before = SOURCE_LIBRARY.source_fingerprint(SOURCE_LIBRARY.load_library(self.root), WORK_ID)
+        passage = self.root / "src/sources/works/augustine/de-civitate-dei/editions/npnf-dods/passages/10-6.toml"
+        passage.write_text(
+            passage.read_text(encoding="utf-8").replace(f'locus = "{LOCUS}"', 'locus = "preface"'), encoding="utf-8")
+
+        def complaints(*rows: str, schema: str = SOURCE_LIBRARY.LOCUS_PATTERNS_SCHEMA) -> str:
+            self.write(str(SOURCE_LIBRARY.LOCUS_PATTERNS_RELATIVE), f'schema = "{schema}"\n' + "".join(
+                f"[[patterns]]\n{row}\n" for row in rows))
+            library = SOURCE_LIBRARY.load_library(self.root)
+            self.assertEqual(SOURCE_LIBRARY.source_fingerprint(library, WORK_ID), before)
+            return "\n".join(library.errors)
+
+        good = f'work_id = "{WORK_ID}"\npattern = "preface"\nbasis = "It stands before Book 1."'
+        self.assertNotIn("locus does not match", complaints(good))
+        bindings = next((self.root / "src").glob("*/**/research/source-bindings.toml"))
+        self.assertNotIn("locus does not match", "\n".join(
+            SOURCE_LIBRARY.load_bound_library(self.root, bindings).errors))
+        self.assertIn("locus does not match", complaints(good.replace('"preface"', '"prefaces"')))
+        for wrong, said in (
+            ((good.replace(WORK_ID, "work.nobody.nothing"),), "is not a work with a locus_pattern"),
+            ((good, good), "repeats"),
+            ((good.replace('"preface"', '"(preface"'),), "has an invalid pattern"),
+            ((good.replace("basis", "reason"),), "needs exactly work_id, pattern and basis"),
+        ):
+            with self.subTest(said):
+                self.assertIn(said, complaints(*wrong))
+        self.assertIn("needs schema", complaints(good, schema="other/v1"))
 
     def test_cache_namespace_change_does_not_replay_prior_validator_errors(self) -> None:
         self.add_valid_vertical_fixture()
@@ -783,7 +916,8 @@ class SourceLibraryTests(unittest.TestCase):
         ):
             library = SOURCE_LIBRARY.load_library(self.root)
             self.assertEqual("2026-10-20", library.records[WORK_ID].data["description"].isoformat())
-            self.assertFalse(directory.exists())
+            # The lock that lets one process load at a time may remain; no entry does.
+            self.assertEqual([], [path.name for path in directory.glob("*") if path.name != "load.lock"])
 
     def test_valid_vertical_fixture_and_validate_cli_summary(self) -> None:
         self.add_valid_vertical_fixture()
@@ -2090,6 +2224,9 @@ class SourceLibraryTests(unittest.TestCase):
                  "title": "Constructed coverage audit", "inputs": [], "sources": []}
         self.write("src/sources/inventories/eucharistic-stages/fixture.json", json.dumps(dossier))
         self.write("src/sources/inventories/eucharistic-stage-coverage-v1.json", json.dumps(audit))
+        connections = {"schema_version": 1, "record_type": "eucharistic-connections", "id": "fixture",
+                       "title": "Constructed links between rites", "chains": [], "parallels": []}
+        self.write("src/sources/inventories/eucharistic-connections-v1.json", json.dumps(connections))
         after = SOURCE_LIBRARY.load_library(self.root)
         self.assertEqual([], after.errors)
         self.assertEqual(set(before.records), set(after.records))
@@ -2174,9 +2311,11 @@ class SourceLibraryTests(unittest.TestCase):
         self.write("src/sources/inventories/eucharistic-stages/malformed.json", "not JSON")
         self.write("src/sources/inventories/eucharistic-stages/duplicate.json", '{"schema_version":1,"schema_version":1}')
         self.write("src/sources/inventories/eucharistic-stage-coverage-v1.json", json.dumps({"schema_version": 1, "record_type": "eucharistic-book-stages"}))
+        self.write("src/sources/inventories/eucharistic-connections-v1.json", json.dumps({"schema_version": 1, "record_type": "eucharistic-connections", "id": "fixture", "title": "No parallels", "chains": []}))
         joined = "\n".join(SOURCE_LIBRARY.load_library(self.root).errors)
         for name in cases:
             self.assertIn(f"eucharistic-stages/{name}.json: expected schema_version=1 eucharistic-book-stages ownership envelope", joined)
+        self.assertIn("eucharistic-connections-v1.json: expected schema_version=1 eucharistic-connections ownership envelope", joined)
         self.assertIn("malformed.json: owned history inventory must be valid JSON", joined)
         self.assertIn("duplicate.json: owned history inventory must be valid JSON", joined)
         self.assertIn("eucharistic-stage-coverage-v1.json: expected schema_version=1 eucharistic-book-stage-coverage-audit ownership envelope", joined)
@@ -3591,6 +3730,106 @@ class SourceLibraryTests(unittest.TestCase):
         self.assertIn(f"{paths[3]}: text: set", result.stdout)
         self.assertIn(f"{paths[3]}: eol: lf", result.stdout)
         self.assertIn(f"{paths[3]}: whitespace: unspecified", result.stdout)
+
+    def uncached(self, **options):
+        with patch.dict(os.environ, {"TRIPTYCH_LIBRARY_CACHE": "0"}):
+            return SOURCE_LIBRARY.load_library(self.root, **options)
+
+    def test_one_error_free_entry_serves_both_validation_modes(self) -> None:
+        self.add_valid_vertical_fixture()
+        for first, second in ((True, False), (False, True)):
+            with self.subTest(built_with_fingerprints=first):
+                directory = self.cached()
+                shutil.rmtree(directory, ignore_errors=True)
+                built = SOURCE_LIBRARY.load_library(self.root, check_binding_fingerprints=first)
+                with patch.object(SOURCE_LIBRARY, "_load_from_manifests", side_effect=AssertionError("second build")):
+                    other = SOURCE_LIBRARY.load_library(self.root, check_binding_fingerprints=second)
+                self.assertEqual(built, other)
+                self.assertTrue(os.path.samefile(
+                    SOURCE_LIBRARY._library_cache_entry(self.root, True),
+                    SOURCE_LIBRARY._library_cache_entry(self.root, False)))
+
+    def test_an_unchecked_entry_never_hides_a_stale_binding_fingerprint(self) -> None:
+        self.add_valid_vertical_fixture()
+        self.cached()
+        work = self.root / "src/sources/works/augustine/de-civitate-dei/work.toml"
+        work.write_text(work.read_text().replace("De civitate Dei", "Changed title!!"))
+        self.assertEqual([], SOURCE_LIBRARY.load_library(self.root, check_binding_fingerprints=False).errors)
+        for _ in range(2):  # built from the unchecked entry's tables, then read back
+            checked = SOURCE_LIBRARY.load_library(self.root)
+            self.assertIn("source_fingerprint must be", "\n".join(checked.errors))
+            self.assertEqual(self.uncached(), checked)
+        self.assertEqual([], SOURCE_LIBRARY.load_library(self.root, check_binding_fingerprints=False).errors)
+        # Nor does the checked entry lend its refusal to an unchecked load.
+        SOURCE_LIBRARY._library_cache_entry(self.root, False).unlink()
+        self.assertEqual([], SOURCE_LIBRARY.load_library(self.root, check_binding_fingerprints=False).errors)
+
+    def test_simultaneous_loads_after_an_edit_build_one_entry(self) -> None:
+        import threading
+
+        self.add_valid_vertical_fixture()
+        self.cached()
+        original, builds, inside = SOURCE_LIBRARY._load_from_manifests, [], threading.Event()
+
+        def slow(*args, **options):
+            builds.append(threading.current_thread().name)
+            inside.set()
+            time.sleep(0.3)
+            return original(*args, **options)
+
+        results: list[object] = []
+        with patch.object(SOURCE_LIBRARY, "_load_from_manifests", side_effect=slow):
+            threads = [threading.Thread(target=lambda: results.append(SOURCE_LIBRARY.load_library(self.root)))
+                       for _ in range(3)]
+            threads[0].start()
+            self.assertTrue(inside.wait(30))
+            for thread in threads[1:]:
+                thread.start()
+            for thread in threads:
+                thread.join(60)
+        self.assertEqual(1, len(builds))
+        self.assertEqual([self.uncached()] * 3, results)
+
+    def test_a_builder_clears_what_an_interrupted_builder_left(self) -> None:
+        self.add_valid_vertical_fixture()
+        directory = self.cached()
+        directory.mkdir(parents=True)
+        aside = directory / f"{SOURCE_LIBRARY.LIBRARY_CACHE_VERSION}-killed-fp.1.tmp"
+        aside.write_text("partial")
+        kept = directory / "notes.txt"
+        kept.write_text("not a builder's file")
+        SOURCE_LIBRARY.load_library(self.root)
+        self.assertFalse(aside.exists())
+        self.assertTrue(kept.exists())
+
+    def test_validate_and_prepare_report_the_same_from_a_build_and_an_entry(self) -> None:
+        self.add_valid_vertical_fixture()
+        self.cached()
+
+        def run(*arguments):
+            output, trouble = io.StringIO(), io.StringIO()
+            with contextlib.redirect_stdout(output), contextlib.redirect_stderr(trouble):
+                code = SOURCE_LIBRARY.main(["--root", str(self.root), *arguments])
+            return code, output.getvalue(), trouble.getvalue()
+
+        built = run("validate")
+        self.assertEqual(0, built[0])
+        self.assertIn("bindings=2", built[1])
+        with patch.object(SOURCE_LIBRARY, "_load_from_manifests", side_effect=AssertionError("second build")):
+            self.assertEqual(built, run("validate"))
+            self.assertEqual((0, "source-library cache: current\n", ""), run("prepare"))
+        work = self.root / "src/sources/works/augustine/de-civitate-dei/work.toml"
+        work.write_text(work.read_text().replace("De civitate Dei", "Changed title!!"))
+        # Preparation leaves the refusal to the checks that own it.
+        code, output, trouble = run("prepare")
+        self.assertEqual((0, ""), (code, trouble))
+        self.assertIn("built; ", output)
+        refused = run("validate")
+        self.assertEqual(1, refused[0])
+        self.assertIn("source_fingerprint must be", refused[2])
+        with patch.dict(os.environ, {"TRIPTYCH_LIBRARY_CACHE": "0"}):
+            self.assertEqual(refused, run("validate"))
+            self.assertIn("not kept", run("prepare")[1])
 
 
 if __name__ == "__main__":

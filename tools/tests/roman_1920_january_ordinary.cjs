@@ -47,12 +47,12 @@ for (let yearNumber = 2027; yearNumber <= 2036; yearNumber++) {
     }
     if (key === 'octave-holy-innocents') assert(includes('conclusio/dominus-vobiscum-ite-missa-est'), date);
     if (key === 'vigil-epiphany') {
-      const properRoles = result.events.filter(e => e.kind === 'proper').map(e => e.editionSlotLabel);
+      // Its own prayers of Telesphorus and of Our Lady follow the first, each once.
       for (const role of ['Collect', 'Secret', 'Postcommunion']) {
-        const start = properRoles.indexOf(role);
-        assert(start >= 0, date + ' ' + role);
-        assert.deepEqual(properRoles.slice(start, start + 3),
-          [role, role + ' (S. Telesphori)', role + ' (De S. Maria)'], date + ' ' + role);
+        const own = result.events.filter(e => e.kind === 'proper' && e.editionSlotLabel.startsWith(role));
+        assert.deepEqual(own.map(e => e.editionSlotLabel), [role], date);
+        assert.deepEqual(own[0].orationGroups.map(group => group.members[0].editionSlotLabel),
+          [role + ' (S. Telesphori)', role + ' (De S. Maria)'], date + ' ' + role);
       }
     }
     seen.add(key);
@@ -84,9 +84,9 @@ for (const [mass, preface] of [
   if (mass === 'rogation-mass') assert(!ids.has('praeparatio/gloria-in-excelsis'));
 }
 for (const [mass, expected] of [
-  ['octave-holy-innocents', ['Go, you are dismissed.', 'Ite missa est.']],
-  ['vigil-epiphany', ['Go, you are dismissed.', 'Ite missa est.']],
-  ['rogation-mass', ['Let us bless the Lord.', 'Benedicamus Domino.']]
+  ['octave-holy-innocents', ['Go, you are dismissed.', 'Ite missa est.', 'Vayan, ha concluido la Misa.']],
+  ['vigil-epiphany', ['Go, you are dismissed.', 'Ite missa est.', 'Vayan, ha concluido la Misa.']],
+  ['rogation-mass', ['Let us bless the Lord.', 'Benedicamus Domino.', 'Bendigamos al Señor.']]
 ]) {
   const sides = ordinaryOf(mass).find(element => element.key === dismissalKey).translations;
   assert.deepEqual(sides.map(side => side.turns.find(turn => turn.key === 'priest-2').text), expected);
@@ -95,5 +95,9 @@ for (const [mass, expected] of [
     assert(side.source_id);
   }
 }
-const original = ordinaryOf('advent-1').find(element => element.key === dismissalKey);
-assert(original.translations.find(side => side.lang === 'la').text.includes('(vel)'));
+// The book prints both dismissals; a Sunday of Advent has the second.
+const latinOf = element => element.translations.find(side => side.lang === 'la').text;
+assert(latinOf(ordinary.sections.flatMap(section => section.elements)
+  .find(element => element.key === dismissalKey)).includes('(vel)'));
+const advent = latinOf(ordinaryOf('advent-1').find(element => element.key === dismissalKey));
+assert(advent.includes('Benedicamus Domino.') && !advent.includes('Ite missa est'));

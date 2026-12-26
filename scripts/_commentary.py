@@ -281,6 +281,10 @@ def moved_citations(document: dict) -> dict[str, str]:
         if not isinstance(entry, dict):
             continue
         for cited, resolved in (entry.get("citations") or {}).items():
+            # A map gives each numbering its own reference; the index is keyed
+            # on the Vulgate's.
+            if isinstance(resolved, dict):
+                resolved = resolved.get("vulgate")
             cited, resolved = str(cited), str(resolved)
             if set(chapter_loci(cited)) != set(chapter_loci(resolved)):
                 moved[cited] = resolved

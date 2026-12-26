@@ -1,0 +1,16 @@
+WORKFLOW: proper-study v24
+WORKFLOW_DIGEST: a9ad3266dd87928c1db2cfdb7b4dee20cec7a5c07b8d1e20fe064190ef84d823
+RUN_ID: 0c8ae33eb6a1e55c
+COMMIT: 3e73679d11e48be8cf0720b93dc8f890823ca5c9
+STAGE: publication-gates
+ITERATION: 0
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-24","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity","provider":"claude","research_handoff":"workflows/handoffs/claude-christmas-propers-2026-12-23/t05.md"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity
+REPAIR_TARGETS: ["research","study","synthesis","homily","artifacts","publication"]
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: []
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

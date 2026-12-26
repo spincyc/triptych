@@ -217,7 +217,8 @@ try {
   assert.equal(row.state.civilDate, '2026-08-08');
   assert.deepEqual([row.state.edition.id, row.state.bible.id, row.state.languages.orations,
     row.state.requestedMode], ['roman-1962', 'douay-rheims', 'la', 'read']);
-  assert.equal(await evaluate(cdp, 'Object.keys(dayReaderDebug.loads).some(k => k.startsWith("structure/ordinary/") && !k.endsWith("/index.json"))'), false);
+  // Read asks for no Order of Mass, only for the small file of the proper rites.
+  assert.equal(await evaluate(cdp, 'Object.keys(dayReaderDebug.loads).some(k => /^structure\\/ordinary\\//.test(k) && !/(?:\\/index|-rites)\\.json$/.test(k))'), false);
   checks += 1;
 
   await evaluate(cdp, `localStorage.setItem(${JSON.stringify(PREFERENCES_KEY)}, JSON.stringify({
@@ -225,12 +226,13 @@ try {
     date:'2026-11-29', locality:'invented', form:'day', mode:'missal'
   }))`);
   row = await visit(cdp, base, DAY);
-  assert.equal(row.outcome, 'ready');
+  assert.equal(row.outcome, 'unresolved', 'this Missal leaves its own options open');
   assert.deepEqual([row.state.civilDate, row.state.edition.id, row.state.bible.id,
     row.state.languages.orations, row.state.requestedMode],
-  ['2026-08-08', 'postconciliar', 'clementine-vulgate', 'en', 'read']);
+  // The saved mode returns; the date, locality and form in the record never do.
+  ['2026-08-08', 'postconciliar', 'clementine-vulgate', 'en', 'missal']);
   assert.equal(row.state.calendar.id, 'postconciliar');
-  assert.equal(await evaluate(cdp, 'Object.keys(dayReaderDebug.loads).some(k => k.startsWith("structure/ordinary/") && !k.endsWith("/index.json"))'), false);
+  assert.equal(await evaluate(cdp, 'location.hash.includes("form=")'), false);
   checks += 1;
 
   row = await visit(cdp, base, PROPERS);
@@ -242,9 +244,9 @@ try {
   row = await visit(cdp, base, DAY, explicitDay);
   assert.deepEqual([row.state.edition.id, row.state.bible.id, row.state.languages.orations],
     ['roman-1962', 'douay-rheims', 'la']);
-  row = await visit(cdp, base, PROPERS, explicitPropers);
-  assert.deepEqual([row.state.edition.id, row.state.bible.id, row.state.languages.orations],
-    ['roman-1962', 'douay-rheims', 'la']);
+  row = await visit(cdp, base, PROPERS, explicitPropers + '&mode=read');
+  assert.deepEqual([row.state.edition.id, row.state.bible.id, row.state.languages.orations, row.state.requestedMode],
+    ['roman-1962', 'douay-rheims', 'la', 'read']);
   assert.equal(JSON.parse(await evaluate(cdp,
     `localStorage.getItem(${JSON.stringify(PREFERENCES_KEY)})`)).missal, 'postconciliar');
   checks += 1;
@@ -314,6 +316,25 @@ try {
   row = await visit(cdp, base, DAY);
   assert.deepEqual([row.state.edition.id, row.state.bible.id, row.state.languages.orations],
     ['roman-1962', 'douay-rheims', 'la']);
+  checks += 1;
+
+  // A saved observance leaves another's address alone, and changes on any day.
+  const observed = (date, extra) => hash({ date, missal: 'postconciliar', bible: 'douay-rheims', orations: 'en', ...extra });
+  await evaluate(cdp, `localStorage.setItem(${JSON.stringify(PREFERENCES_KEY)}, '{"epiphany":"sunday"}')`);
+  row = await visit(cdp, base, DAY, observed('2026-01-06'));
+  assert.equal(row.state.observance.epiphany, 'sunday');
+  row = await visit(cdp, base, DAY, observed('2026-01-06', { epiphany: 'january-6' }));
+  assert.equal(row.state.observance.epiphany, 'january-6');
+  await evaluate(cdp, `document.querySelector('[data-reader-settings-open]').click()`);
+  const observance = () => evaluate(cdp, `[document.querySelector('input[name=settings-epiphany]:checked').value,
+    document.querySelector('#settings-epiphany-here').textContent]`);
+  assert.deepEqual(await observance(), ['sunday', 'On this page: 6 January, because its address says so.']);
+  row = await visit(cdp, base, DAY, observed('2026-01-16', { epiphany: 'sunday' }));
+  assert.equal(await evaluate(cdp, 'location.hash.includes("epiphany=")'), false);
+  await evaluate(cdp, `document.querySelector('[data-reader-settings-open]').click();
+    document.querySelector('#settings-epiphany-january-6').click()`);
+  assert.deepEqual(await observance(), ['january-6', '']);
+  await evaluate(cdp, 'localStorage.clear()');
   checks += 1;
 
   const denied = await cdp.send('Page.addScriptToEvaluateOnNewDocument', { source: `

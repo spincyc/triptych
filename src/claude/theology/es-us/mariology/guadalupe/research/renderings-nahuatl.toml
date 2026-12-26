@@ -1,0 +1,66 @@
+schema = 1
+record_type = "leaf-nahuatl-glosses"
+document = "theology/es-us/mariology/guadalupe"
+language = "es-US"
+
+# The author's own Spanish glosses of Nahuatl words and phrases printed in
+# §60 (sections/60-el-texto-nahuatl.tex), with the Nahuatl original and its
+# place. Kept apart from research/renderings.toml because the es-US contract
+# admits own renderings only from la, grc, hbo, arc and syc, and Nahuatl is
+# none of them; the leaf therefore prints the Nahuatl in its own textonahuatl
+# block or inline in \nah{...}, and its glosses inline in the prose, each
+# labelled «traducción propia del náhuatl». No Nahuatl passage is translated
+# whole, and no text for vocal prayer is translated.
+#
+# Original: Luis Laso de la Vega, Huei tlamahuiçoltica, México, Juan Ruiz,
+# 1649, John Carter Brown Library copy on the Internet Archive,
+# artifact.luis-laso-de-la-vega.huei-tlamahuicoltica.mexico-juan-ruiz-1649.ia-pdf-1f5580f7.
+# Transcribed from the page images (fol. 1r = PDF p. 13; fol. 5r = PDF p. 21)
+# with the print's spelling; the capitals of the fol. 1r heading are set in
+# lower case with u for V.
+#
+# Method and limits: the glosses were made by the author from the print and
+# compared with the Holy See's published Spanish versions (Leo XIV 2025 and
+# 2026, Francis 2016, Mater Populi fidelis n. 43, Benedict XVI 2011) and with
+# the readings of yancuican reported by O'Gorman (Molina, Velázquez, Carochi,
+# Siméon). They were not checked against a Nahuatl dictionary or grammar and
+# are approximations; the leaf says so.
+
+[[glosses]]
+key = "nm-encabezado"
+original_locus = "fol. 1r, heading"
+nahuatl = "Nican mopohua, motecpana in quenin yancuican hueitlamahuiçoltica monexiti in çenquizca ichpochtli Sancta Maria Dios ynantzin toçihuapillatocatzin, in oncan Tepeyacac motenehua Guadalupe."
+spanish = "Aquí se cuenta, se pone en orden, cómo yancuican, por un gran milagro, se manifestó la perfecta doncella Santa María, madre de Dios, nuestra noble reina, allá en el Tepeyac, que se llama Guadalupe."
+notes = "yancuican is left untranslated on purpose (nuevamente, Molina; poco ha, Velázquez; la primera vez, O'Gorman after Carochi and Siméon)."
+
+[[glosses]]
+key = "nm-encabezado-resumen"
+original_locus = "fol. 1r, sub-heading"
+nahuatl = "çe maçehualtzintli; initlaçò Ixiptlatzin"
+spanish = "un humilde hombre del pueblo; su preciosa imagen"
+
+[[glosses]]
+key = "nm-comienzo"
+original_locus = "fol. 1r, first sentence"
+nahuatl = "Ye iuh màtlac xihuitl in opehualoc in atl in tepetl Mèxico, ynyeomoman in mitl, in chimalli, in ye nohuian ontlamatcamani in ahuàcan, intepehuàcan; in macaçan yeopeuh, yexotla, ye cueponi intlaneltoquiliztli, inixmachocatzin inipalnemohuani nelli Teotl DIOS."
+spanish = "Diez años después de que fue conquistada el agua, el cerro, México, cuando ya estaban depuestos la flecha, el escudo, cuando ya por todas partes había sosiego en las aguas, en los cerros, así como ya brotaba, ya verdeaba, ya abría su corola la fe, el conocimiento de Aquel por quien se vive, el verdadero Dios."
+notes = "Labelled approximate in the leaf. in atl in tepetl, the city; in mitl in chimalli, war; ipalnemohuani, Aquel por quien se vive."
+
+[[glosses]]
+key = "nm-fecha"
+original_locus = "fol. 1r, second sentence"
+nahuatl = "In huel iquac inipan Xihuitl mill y quinientos, y treinta y vno, quiniuh iquezquilhuioc in metztli Diziembre"
+spanish = "precisamente entonces, en el año mil quinientos treinta y uno, a pocos días del mes de diciembre"
+
+[[glosses]]
+key = "nm-119-palabras"
+original_locus = "fol. 5r, the Lady's questions (Nican mopohua 119 in modern numbering)"
+nahuatl = "nimoNantzin; noçehuallotitlan, nècauhyotitlan; nocuixanco, nomamalhuazco"
+spanish = "yo, tu madre (con el reverencial -tzin); bajo mi sombra, bajo mi resguardo; en mi regazo, en el cruce de mis brazos (o: en el hueco de mi manto, en el cruce de mis brazos)"
+notes = "The passage itself is not translated; the leaf quotes inline the published Spanish of Leo XIV (2026) and of Mater Populi fidelis n. 43 and glosses only these words."
+
+[[glosses]]
+key = "nm-vocativos"
+original_locus = "fol. 5r, vocatives"
+nahuatl = "noxocoyouh (the Lady to Juan Diego); nochpochtzinè, noxocoyohuè, nopiltzintzinè, çihuapillè (Juan Diego to the Lady)"
+spanish = "mi hijo el más pequeño; hija mía, mi más pequeña, mi niña, noble señora"

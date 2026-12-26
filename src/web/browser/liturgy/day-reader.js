@@ -8,12 +8,25 @@
   const Adapters = window.LiturgyReaderStateAdapters;
   const Shell = window.TriptychReaderShell;
   let OrdinaryRenderer = window.TriptychOrdinaryRenderer;
-  const DayCompare = window.TriptychDayCompare;
+  // Arrives with its first use; see reader-optional-runtime.js.
+  let DayCompare = window.TriptychDayCompare;
   const DayStudy = window.TriptychDayStudy;
   let DayReadPayload = window.TriptychDayReadPayload;
 
-  if (!T || !Model || !Contract || !Adapters || !Shell) {
-    throw new Error('Day reader requires production browser, assembly, state, adapter, and shell modules');
+  // A Mass assembled without one of these would silently lose words.
+  const missingModules = ['Triptych', 'MassAssembly', 'LiturgyReaderState', 'LiturgyReaderStateAdapters',
+    'TriptychReaderShell', 'TriptychSourceChoiceControls', 'TriptychDayStudy', 'OrdinarySeating',
+    'TriptychOrationConclusions', 'TriptychSourceLocalActorSequences'].filter(name => !window[name]);
+  if (missingModules.length) {
+    moduleFailure();
+    throw new Error('Day reader requires production browser, assembly, state, adapter, and shell modules: ' +
+      missingModules.join(', '));
+  }
+
+  function moduleFailure() {
+    document.getElementById('reader-document').textContent =
+      'Part of this reader did not load. Check the connection, then reload the page.';
+    import('./reader-place.js').then(() => window.TriptychReaderPlace.moduleFailure());
   }
 
   const PATHS = Object.freeze({
@@ -60,6 +73,7 @@
   const documentToken = typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function'
     ? crypto.randomUUID() : String(performance.timeOrigin) + '-' + Math.random().toString(36).slice(2);
 
+  let place = null;
   const cache = new Map();
   const derivations = new Map();
   const runtime = {
@@ -83,43 +97,18 @@
     pendingModeFocus: false,
     pendingFocus: null,
     modeStartedAt: null,
-    pendingPreferences: false,
-    compareView: null,
-    dedicationAttestation: null
+    compareView: null
   };
 
-  const PREFERENCES_KEY = 'triptych:liturgy:preferences:v1';
-  const LEGACY_PROPERS_PREFERENCES_KEY = 'triptych:liturgy:propers';
+  // Absent on the retained prototype pages alone.
+  const Preferences = window.TriptychReaderPreferences || null;
 
-  function rememberedPreferences() {
-    try {
-      const storage = window.localStorage;
-      const raw = storage.getItem(PREFERENCES_KEY) ||
-        storage.getItem(LEGACY_PROPERS_PREFERENCES_KEY);
-      if (!raw) return {};
-      const value = JSON.parse(raw);
-      if (!value || typeof value !== 'object' || Array.isArray(value)) return {};
-      const remembered = {};
-      ['missal', 'bible', 'orations'].forEach(function (key) {
-        if (typeof value[key] === 'string' && value[key]) remembered[key] = value[key];
-      });
-      return remembered;
-    } catch (_error) {
-      // Storage is optional, including when merely accessing it is denied.
-      return {};
-    }
-  }
+  function rememberedPreferences() { return Preferences ? Preferences.selection(window) : {}; }
 
-  function savePreferences(state) {
-    try {
-      window.localStorage.setItem(PREFERENCES_KEY, JSON.stringify({
-        missal: state.edition.id,
-        bible: state.bible.id,
-        orations: state.languages.orations
-      }));
-    } catch (_error) {
-      // The canonical URL contains the complete selection without storage.
-    }
+  /** The address, with this browser's saved setup where it says nothing. */
+  function parseAddress(keys) {
+    const parsed = Contract.parseLegacy('day', window.location.hash, { variantKeys: keys });
+    return Preferences ? Contract.withRemembered(parsed, Preferences.read(window)) : parsed;
   }
 
   window.dayReaderDebug = {
@@ -141,6 +130,7 @@
     modeSwitches: 0,
     lastModeSwitchMs: null,
     ordinaryPresentations: 0,
+    occasions: [],
     pendingNavigation: null,
     documentToken: documentToken,
     committedRender: null
@@ -206,54 +196,9 @@
   }
 
   function semanticProjection(result) {
-    if (!result) return null;
-    return {
-      resolved: result.resolved,
-      calendarResult: result.calendarResult,
-      formularyGap: result.formularyGap || null,
-      ...(result.partialReading ? {partialReading: result.partialReading} : {}),
-      ...(result.precedingService ? {precedingService: result.precedingService} : {}),
-      events: (result.events || []).map(function (event) {
-        const projected = {
-          id: event.id,
-          kind: event.kind,
-          semanticSlot: event.semanticSlot || null,
-          editionSlotLabel: event.editionSlotLabel || null,
-          selected: event.selected || null,
-          seat: event.seat || null,
-          speaker: event.speaker || null,
-          action: event.action === true,
-          locus: event.locus || null,
-          sourceHooks: event.sourceHooks || []
-        };
-        if (event.kind === 'proper-choice') {
-          projected.group = event.group;
-          projected.selection = event.selection;
-          projected.choiceBasis = event.choiceBasis;
-          projected.options = (event.options || []).map(function (option) {
-            return {
-              id: option.id,
-              events: (option.events || []).map(function (member) {
-                return {
-                  id: member.id,
-                  kind: member.kind,
-                  semanticSlot: member.semanticSlot || null,
-                  editionSlotLabel: member.editionSlotLabel || null,
-                  selected: member.selected || null,
-                  seat: member.seat || null,
-                  sourceHooks: member.sourceHooks || []
-                };
-              })
-            };
-          });
-        }
-        return projected;
-      }),
-      coverage: result.coverage || [],
-      explicitAbsences: result.explicitAbsences || [],
-      unresolvedChoices: result.unresolvedChoices || [],
-      ordinaryUnresolved: result.ordinaryUnresolved || []
-    };
+    return result && Object.assign(window.TriptychSourceChoiceControls.projectSemanticResult(result), {
+      formularyGap: result.formularyGap || null
+    }, result.precedingService ? { precedingService: result.precedingService } : null);
   }
 
   function replaceReading(node) {
@@ -262,17 +207,11 @@
     readerShell.setContents([]);
   }
 
-  function limitation(titleText, message) {
-    const section = T.el('section', 'candidate-limitation');
-    section.appendChild(T.el('h2', null, titleText));
-    section.appendChild(T.el('p', null, message));
-    return section;
-  }
-
   function clearSelectionState(outcome) {
     runtime.normalized = null;
     runtime.result = null;
     runtime.derived = null;
+    runtime.colour = null;
     runtime.structure = null;
     runtime.ordinary = null;
     runtime.compareView = null;
@@ -313,22 +252,12 @@
     if (held.preserveSelection && runtime.normalized) populateDateSurface();
     else resetDateSurface();
     detailsBody.replaceChildren(T.el('p', 'surface-note', 'Details load when this surface is opened.'));
-    const section = T.el('section', 'candidate-failure');
-    section.appendChild(T.el('h2', null, held.heading || 'This explicit selection is invalid'));
-    section.appendChild(T.el('p', null,
-      held.explanation ||
-      'The reader rejected the explicit state and did not substitute another edition, date, Bible, language, locality, or formulary.'));
-    const list = T.el('ul');
-    (errors || []).forEach(function (error) {
-      const label = error.path ? error.path + ': ' : '';
-      list.appendChild(T.el('li', null, label + (error.message || String(error))));
-    });
-    section.appendChild(list);
-    replaceReading(section);
-    title.textContent = 'Selection unavailable';
+    replaceReading(place.refusal({ errors: errors, load: held.load, heading: held.heading,
+      explanation: held.explanation || 'Some part of it is not known here. Nothing else was put in its place.' }));
+    T.showTitle(title, 'Selection unavailable');
     document.title = 'Selection unavailable — Day — Triptych';
     dateLine.textContent = '';
-    dayIdentity.update({ canStep: false });
+    dayIdentity.update({ canStep: Boolean(place.requestedDate()) });
     coverageNotice.hidden = true;
     window.dayReaderDebug.error = (errors || []).map(function (one) {
       return { code: one.code || null, path: one.path || '', message: one.message || String(one) };
@@ -378,11 +307,11 @@
 
   function outcomeMetadata(mode, outcomeClass) {
     const labels = {
-      loading: 'selection loading',
-      invalid: 'explicit state rejected',
-      deferred: 'valid state deferred',
-      unresolved: 'valid state unresolved',
-      unrenderable: 'valid selection unrenderable'
+      loading: 'loading',
+      invalid: 'this link cannot be opened',
+      deferred: 'not ready yet',
+      unresolved: 'not settled',
+      unrenderable: 'cannot be shown'
     };
     return ['Day', modeLabel(mode), labels[outcomeClass] || outcomeClass]
       .filter(Boolean).join(' · ');
@@ -430,7 +359,7 @@
     const calendar = ((manifests.ordinaryIndex && manifests.ordinaryIndex.calendars) || [])
       .find(function (row) { return row.calendar === selectedMissal; });
     const structures = calendar
-      ? [await load('structure/ordinary/' + selectedMissal + '.json')]
+      ? [await load('structure/ordinary/' + selectedMissal + '.json.gz')]
       : [];
     const allowed = {};
     structures.forEach(function (structure) {
@@ -492,6 +421,14 @@
     return { ok: errors.length === 0, missal: wantedMissal, date: wantedDate, errors: errors };
   }
 
+  function structurePath(id, forLanguages) {
+    const row = (runtime.manifests.propersIndex.missals || []).find(function (one) { return one.id === id; });
+    const reader = window.LiturgyReaderProperPayload;
+    if (forLanguages && row && row.reader_index && reader) return reader.indexPath(id, row);
+    if (reader && typeof reader.structurePath === 'function') return reader.structurePath(id, row);
+    return (row && row.structure_file) || ('structure/propers/' + id + '.json');
+  }
+
   async function assemble(parsed, manifests, preliminary) {
     const missal = preliminary.missal;
     // Retained shells predate the payload includes. They use the same loader
@@ -514,11 +451,11 @@
     const loadsOrdinary = needsOrdinary || missal === 'roman-1962';
     const ordRow = loadsOrdinary && !needsOrdinary &&
       (manifests.ordinaryIndex.calendars || []).find(r => r.calendar === missal);
-    const paths = ['structure/rubrics/' + missal + '.json', 'structure/calendar/' + missal + '/' + year + '.json'];
-    if (loadsOrdinary) paths.push(ordRow?.proper_rites_file || 'structure/ordinary/' + missal + '.json');
+    const paths = ['structure/rubrics/' + missal + '.json', 'structure/calendar/' + missal + '/' + year + '.json.gz'];
+    if (loadsOrdinary) paths.push(ordRow?.proper_rites_file || 'structure/ordinary/' + missal + '.json.gz');
     const peer = requestedMode === 'compare' ? parsed.recognized['peer-missal'] : null;
     if (peer) paths.push('structure/rubrics/' + peer + '.json',
-      'structure/calendar/' + peer + '/' + year + '.json');
+      'structure/calendar/' + peer + '/' + year + '.json.gz');
     window.LiturgyReaderProperPayload?.warmDay({
       load, index: manifests.propersIndex, missal, parsed,
       mode: requestedMode, needsOrdinary
@@ -531,42 +468,28 @@
       derivations.set(derivationKey, derived);
       window.dayReaderDebug.derivations += 1;
     }
-    const structurePathOf = function (id) {
-      const row = ((manifests.propersIndex && manifests.propersIndex.missals) || []).find(function (one) {
-        return one.id === id;
-      });
-      const reader = window.LiturgyReaderProperPayload;
-      if (reader && typeof reader.structurePath === 'function') return reader.structurePath(id, row);
-      return (row && row.structure_file) || ('structure/propers/' + id + '.json');
-    };
     const primaryStructure = DayReadPayload ? DayReadPayload.loadStructure({
       load: load, index: manifests.propersIndex, missal: missal,
-      parsed: parsed, derived: derived, mode: requestedMode, needsOrdinary: needsOrdinary
-    }) : load(structurePathOf(missal));
+      parsed: parsed, derived: derived, mode: requestedMode, needsOrdinary: needsOrdinary,
+      ordinary: loadsOrdinary ? rows[2] : null
+    }) : load(structurePath(missal));
     let peerStructure = null;
     let peerDerived = null;
     if (peer) {
       const offset = loadsOrdinary ? 3 : 2;
       peerDerived = Model.derive({ date: preliminary.date,
         rubrics: rows[offset], year: rows[offset + 1] });
+      // The second book opens its own Mass, never the one named for the first.
+      const peerParsed = Object.assign({}, parsed, { recognized: Object.assign({}, parsed.recognized,
+        { mass: parsed.recognized['peer-mass'], 'oration-mass': undefined }) });
       peerStructure = DayReadPayload ? DayReadPayload.loadStructure({
         load: load, index: manifests.propersIndex, missal: peer,
-        parsed: parsed, derived: peerDerived, mode: requestedMode, needsOrdinary: false
-      }) : load(structurePathOf(peer));
+        parsed: peerParsed, derived: peerDerived, mode: requestedMode, needsOrdinary: false
+      }) : load(structurePath(peer));
     }
     const selectedStructures = await Promise.all([primaryStructure, peerStructure]);
     let structure = selectedStructures[0];
-    if (runtime.dedicationAttestation && requestedMode !== 'compare') {
-      const attestation = runtime.dedicationAttestation;
-      if (attestation.calendar !== missal || attestation.civilDate !== preliminary.date ||
-          parsed.recognized.mass && parsed.recognized.mass !== attestation.mass ||
-          (parsed.recognized.form || 'main') !== attestation.formId) {
-        runtime.dedicationAttestation = null;
-      }
-    }
     const orationOwner = parsed.present.indexOf('oration-mass') >= 0;
-    const dedication = requestedMode !== 'compare' ? runtime.dedicationAttestation : null;
-    if (dedication) structure = await load(structurePathOf(missal));
     if (orationOwner) {
       derived = Model.selectWeekdayOrations({
         derived: derived, rubrics: rows[0], year: rows[1], structure: structure,
@@ -574,16 +497,19 @@
         mass: parsed.recognized.mass || null, owner: parsed.recognized['oration-mass']
       }).derived;
     }
-    if (dedication) {
-      derived = Model.selectDedicationAnniversary({
-        derived: derived, rubrics: rows[0], structure: structure,
-        mass: parsed.recognized.mass || null, formId: parsed.recognized.form || 'main',
-        territory: dedication.territory, attestation: dedication
-      }).derived;
-    }
+    // A memorial takes the weekday's readings unless it has proper ones.
+    const memorials = window.LiturgyMemorialReadings;
+    const withWeekday = function (held, day) {
+      return memorials ? memorials.prepare({
+        structure: held, derived: day, load: load,
+        hydrate: window.LiturgyReaderProperPayload && window.LiturgyReaderProperPayload.hydrate,
+        choice: runtime.memorialReadings && runtime.memorialReadings[preliminary.date]
+      }) : held;
+    };
+    structure = await withWeekday(structure, derived);
     const structures = {};
     structures[missal] = structure;
-    if (peer) structures[peer] = selectedStructures[1];
+    if (peer) structures[peer] = await withWeekday(selectedStructures[1], peerDerived);
     const ordinaries = {};
     if (loadsOrdinary && rows[2]) ordinaries[missal] = rows[2];
     const context = Adapters.validationContext({
@@ -600,32 +526,68 @@
       derived: derived,
       peerDerived: peerDerived,
       rubrics: rows[0],
+      year: rows[1],
       structure: structure,
       structures: structures,
       ordinary: loadsOrdinary ? rows[2] : null,
+      ordinaries: ordinaries,
       context: context
     };
   }
 
+  /** The Vigil Masses the book has for the evening of this day (`celebrated.when`). */
+  function eveningMass(assembled, state) {
+    const date = Model.shift(assembled.derived.date, 1);
+    const early = function (form) { return form.celebrated && form.celebrated.when === 'evening-before'; };
+    if (date.slice(0, 4) !== assembled.derived.date.slice(0, 4) ||
+        !(assembled.structure.masses || []).some(function (mass) { return (mass.forms || []).some(early); })) return null;
+    const next = Model.derive({ date: date, rubrics: assembled.rubrics, year: assembled.year });
+    // Tomorrow is kept as this page's address says, else as the reader has set it.
+    const branch = Adapters.regionalBranch({ observance: Object.assign({},
+      Preferences ? Preferences.read(window) : {}, state.observance) }, next.options);
+    const mass = branch && branch.winner && assembled.structure.masses.find(function (one) { return one.key === branch.winner.key; });
+    const forms = (mass && mass.forms || []).filter(early);
+    return forms.length ? { date: date, mass: mass, forms: forms } : null;
+  }
+
   const dateControls = window.TriptychSourceChoiceControls.createDayDateControls({
     T: T, runtime: runtime, resultMass: resultMass, Adapters: Adapters,
-    resolvableWitnessState: resolvableTranslationWitnessState,
+    resolvableWitnessState: resolvableTranslationWitnessState, primaryDayChoice: primaryDayChoice,
     ordinaryVariantGroups: ordinaryVariantGroups, ordinarySelectionMap: ordinarySelectionMap,
-    selectReading: readDaySelection
+    selectReading: readDaySelection, load: load,
+    structurePath: function (id) { return structurePath(id, true); }
   });
+  // Steps count from the date asked for, so quick presses each move one day
+  // and a day that failed to open does not hold the reader there.
   function stepDate(delta) {
-    if (!runtime.normalized) return;
+    const from = place && place.requestedDate() ||
+      runtime.normalized && runtime.normalized.state.civilDate;
+    if (!from) return;
     readerShell.close({ restoreFocus: false });
-    navigate({ date: Model.shift(runtime.normalized.state.civilDate, delta), mass: null,
-      form: null, 'translation-witness': null, location: null },
-      ['mass', 'form', 'translation-witness', 'location']);
+    const date = Model.shift(from, delta);
+    const held = runtime.mode !== 'compare' && chosenMasses.get(chosenKey(runtime.normalized && runtime.normalized.state, date));
+    navigate({ date: date, mass: held ? held.mass : null,
+      form: held ? held.form : null, 'translation-witness': null, location: null },
+      ['translation-witness', 'location'].concat(held ? [] : ['mass'], held && held.form ? [] : ['form']));
+  }
+  // The Mass last read on each day of this visit. A step back to the day opens
+  // it again, by name in the address; no other day and no later visit has it.
+  const chosenMasses = new Map();
+  function chosenKey(state, date) {
+    return state ? [date, state.edition.id, state.calendar.territory && state.calendar.territory.id || ''].join('|') : '';
+  }
+  function keepChosenMass(state) {
+    const mass = state.selectedReadableFormulary && state.selectedReadableFormulary.id;
+    if (mass) chosenMasses.set(chosenKey(state, state.civilDate), { mass: mass, form: state.form || null });
+    else chosenMasses.delete(chosenKey(state, state.civilDate));
   }
   const dayIdentity = window.TriptychSourceChoiceControls.createDayIdentityBar({
     T: T, onStep: stepDate
   });
   if (typeof T.onArrowStep === 'function') {
     T.onArrowStep(function (delta) {
-      if (!runtime.normalized || readerShell.openSurface() || document.querySelector('dialog[open]')) return;
+      // Part-way down a Mass an arrow key is a slip, not a wish for another day.
+      if (!place || !place.atTop() || readerShell.openSurface() || document.querySelector('dialog[open]')) return;
       stepDate(delta);
     });
   }
@@ -635,35 +597,7 @@
   function populateDateSurface() { dateControls.populate(); }
 
   function definitionList(rows) {
-    const list = T.el('dl', 'details-list');
-    rows.forEach(function (row) {
-      if (row[1] === null || row[1] === undefined || row[1] === '') return;
-      const value = String(row[1]);
-      const dt = T.el('dt', null, row[0]);
-      const dd = T.el('dd', row[2] || null, value);
-      if (value.length > 72) {
-        dt.classList.add('is-wide');
-        dd.classList.add('is-wide');
-      }
-      list.appendChild(dt);
-      list.appendChild(dd);
-    });
-    return list;
-  }
-
-  function detailsLinkSection(heading, links) {
-    const section = T.el('section', 'details-section');
-    section.appendChild(T.el('h3', null, heading));
-    const list = T.el('ul');
-    links.forEach(function (link) {
-      const item = T.el('li');
-      const anchor = T.el('a', null, link.label);
-      anchor.href = link.href;
-      item.appendChild(anchor);
-      list.appendChild(item);
-    });
-    section.appendChild(list);
-    return section;
+    return window.TriptychSourceChoiceControls.definitionList(T, rows);
   }
 
   function populateDetails() {
@@ -671,19 +605,20 @@
     detailsBody.replaceChildren();
     if (runtime.outcome === 'loading') {
       detailsBody.appendChild(T.el('p', 'surface-note',
-        'The current selection is still loading. Details will follow the committed result.'));
+        'The page is still loading.'));
       return;
     }
     const state = runtime.normalized && runtime.normalized.state;
     if (runtime.compareView) {
-      DayCompare.populateDetails({ body: detailsBody, view: runtime.compareView, T: T });
+      DayCompare.populateDetails({ body: detailsBody, view: runtime.compareView, T: T,
+        longDate: function (iso) { return longDate(iso, Model.weekdayOf(iso)); } });
       runtime.detailsLoaded = true;
       window.dayReaderDebug.detailsBuilds += 1;
       return;
     }
     if (!state) {
       detailsBody.appendChild(T.el('p', 'surface-note',
-        'No validated selection is available for the current ' + runtime.outcome + ' outcome.'));
+        'No Mass is open.'));
       if (window.dayReaderDebug.error && window.dayReaderDebug.error.length) {
         const errors = T.el('ul');
         window.dayReaderDebug.error.forEach(function (error) {
@@ -701,36 +636,30 @@
       return row.result;
     }).find(Boolean) || null;
     const recension = recensionFor(firstResult);
+    const mass = resultMass(runtime.result);
+    const forms = mass && mass.forms || [];
+    const form = forms.length > 1 && forms.find(function (row) {
+      return row.id === (state.form || runtime.result.resolved.form);
+    });
     const selection = T.el('section', 'details-section');
-    selection.appendChild(T.el('h3', null, 'Selection'));
+    selection.appendChild(T.el('h3', null, 'On this page'));
     selection.appendChild(definitionList([
-      ['Date', state.civilDate],
+      ['Date', longDate(state.civilDate, Model.weekdayOf(state.civilDate))],
       ['Missal', T.missalLabel(missal)],
-      ['Missal qualification', missal && missal.qualification],
-      ['Territorial result', runtime.branches.length > 1
-        ? runtime.branches.map(function (row) { return row.branch.option; }).join('; ')
-        : (runtime.branch && runtime.branch.option || 'Universal')],
-      ['Bible', bible && bible.label || state.bible.id],
-      ['Orations', humanLanguage(state.languages.orations)],
+      ['About this missal', missal && missal.qualification],
+      ['Region', window.TriptychSourceChoiceControls.regionWords(T, runtime.branch && runtime.branch.option)],
+      ['Scripture', bible && bible.label || state.bible.id],
+      ['Prayers', humanLanguage(state.languages.orations)],
       ['Mode', modeLabel(runtime.mode)],
-      ['Ordinary language', state.options.ordinary
+      ['Order of Mass', state.options.ordinary
         ? humanLanguage(state.languages.ordinary || 'en') : null],
-      ['Ordinary option', state.options.ordinary
+      ['Chosen in the Order of Mass', state.options.ordinary
         ? selectedOrdinaryOptionLabel(state, runtime.ordinary,
           runtime.branches.map(function (row) { return row.result; })) : null],
-      ['Formulary', runtime.branches.length > 1
-        ? runtime.branches.map(function (row) {
-          return row.result && row.result.resolved && row.result.resolved.formulary;
-        }).filter(Boolean).join('; ')
-        : (runtime.result && runtime.result.resolved && runtime.result.resolved.formulary)],
-      ['Mass form', state.form ||
-        (runtime.result && runtime.result.resolved && runtime.result.resolved.form)],
-      ['Historical boundary — stands before', recension && recension.boundaryLabel],
-      ['Recension coverage', recension && recension.coverage],
-      ['Proper recension basis', recension && recension.coverageBasis],
-      ['Proper text source', recension && recension.textSource],
-      ['Inheritance basis', recension && recension.inheritanceBasis],
-      ['Text coverage', withRecensionNotice(firstResult, runtime.branches.map(function (row) {
+      ['Mass', mass && T.titleText(mass)],
+      ['Form', form && window.TriptychSourceChoiceControls.dayFormLabel(form)],
+      ['Texts taken from', recension && recension.textSource],
+      ['Texts', withRecensionNotice(firstResult, runtime.branches.map(function (row) {
         return row.result && coverageMessage(row.result, true);
       }).filter(Boolean).join(' '))]
     ]));
@@ -739,40 +668,37 @@
     if (runtime.result && runtime.result.resolved && (runtime.outcome === 'ready' ||
         (runtime.outcome === 'unresolved' && runtime.result.resolved.formulary))) {
       const calendar = T.el('section', 'details-section');
-      calendar.appendChild(T.el('h3', null, 'Resolved Day result'));
+      calendar.appendChild(T.el('h3', null, 'The day'));
       const winner = runtime.branch && runtime.branch.winner;
       calendar.appendChild(definitionList([
-        ['Celebration', winner && winner.name],
+        ['Celebration', winner && window.TriptychReaderPlace.displayName(winner.name)],
         ['Rank', winner && (winner.rank || winner.grade || winner.class)],
-        ['Color', winner && winner.color],
+        ['Vestments', runtime.colour && window.TriptychReaderPlace.colourText(runtime.colour)],
+        ['Rule for the vestments', runtime.colour && T.rulePlace(runtime.colour.rule)],
         ['Season', (function (season) { return season && T.titleCase(season); })(
           runtime.branch && runtime.branch.season !== undefined
             ? runtime.branch.season : runtime.derived && runtime.derived.season)],
-        ['Standing', runtime.result.resolved && runtime.result.resolved.standing]
+        ['This Mass', window.TriptychSourceChoiceControls.standingLabel(runtime.result.resolved.standing)]
       ]));
       detailsBody.appendChild(calendar);
     }
     if (runtime.outcome !== 'ready') {
       const outcome = T.el('section', 'details-section');
-      outcome.appendChild(T.el('h3', null, 'Reader outcome'));
+      outcome.appendChild(T.el('h3', null, 'What is still open'));
       const ordinaryUnresolved = runtime.branches.some(function (row) {
         return row.result && (row.result.ordinaryUnresolved || []).length;
       });
       const selected = selectedOutcomeMessage(runtime.result);
       const open = ordinaryUnresolved
-        ? 'Some Ordinary elements have unresolved applicability, so their text is not shown.'
-        : runtime.branches.length > 1 && runtime.branches.some(function (row) {
-          return row.result && row.result.resolved && !(row.result.unresolvedChoices || []).length;
-        })
-        ? 'The current request has rendered territorial results alongside a branch-local formulary choice that remains unresolved.'
+        ? 'Some texts of the Order of Mass are not shown, because it is not settled whether they are said on this day.'
         : selected ? null
-        : 'The current request is validated, but no formulary outcome has been selected.';
+        : 'No Mass has been chosen yet.';
       const messages = {
-        deferred: 'An active request is valid and preserved, but is not yet rendered.',
+        deferred: 'This selection is kept, but not shown yet.',
         unresolved: [selected, open].filter(Boolean).join(' '),
-        unrenderable: 'The current request is valid, but its semantic document cannot be rendered from the available production resources.'
+        unrenderable: 'This page cannot be shown.'
       };
-      outcome.appendChild(T.el('p', 'surface-note', messages[runtime.outcome] || 'This selection is not resolved.'));
+      outcome.appendChild(T.el('p', 'surface-note', messages[runtime.outcome] || 'This selection is not settled.'));
       detailsBody.appendChild(outcome);
     }
     const resolvedMass = resultMass(runtime.result);
@@ -780,23 +706,17 @@
     if (resolvedMass && resolvedMass.kind && state.edition && state.edition.id) {
       const pParams = new URLSearchParams({
         missal: state.edition.id, type: resolvedMass.kind, mass: resolvedMass.key,
-        bible: state.bible.id, orations: state.languages.orations, mode: 'read'
+        bible: state.bible.id, orations: state.languages.orations
       });
       if (runtime.result.resolved && runtime.result.resolved.form && runtime.result.resolved.form !== 'main') {
         pParams.set('form', runtime.result.resolved.form);
       }
-      propersLinks.push({ label: 'Open this formulary in Propers', href: 'index.html#' + pParams.toString() });
+      propersLinks.push({ label: 'Open this Mass in Propers', href: 'index.html#' + pParams.toString() });
     }
     propersLinks.push({ label: 'Browse the Propers', href: 'index.html' });
-    detailsBody.appendChild(detailsLinkSection('Related reader', propersLinks));
-    detailsBody.appendChild(detailsLinkSection('Elsewhere in Triptych', [
-      { label: 'The Story of Salvation', href: '../scripture/' },
-      { label: 'Catena Commentary', href: '../catena/' },
-      { label: 'How the Missal Changed', href: '../history/' },
-      { label: 'The Source Library', href: '../sources/' },
-      { label: 'The Code, Canon by Canon', href: '../law/' },
-      { label: 'Every Document', href: '../texts/' }
-    ]));
+    const related = window.TriptychSourceChoiceControls.detailsLinkSection(T, 'Related reader', propersLinks);
+    detailsBody.appendChild(Preferences ? Preferences.carrySetup(related, window, state) : related);
+    detailsBody.appendChild(window.TriptychSourceChoiceControls.detailsElsewhere(T, state.edition.id));
     runtime.detailsLoaded = true;
     window.dayReaderDebug.detailsBuilds += 1;
   }
@@ -816,45 +736,28 @@
     });
     const selected = result.request && result.request.selectedReadableFormulary;
     return (resolved.standing === 'unresolved' && !selected
-      ? 'Readable formulary: ' : 'Selected formulary: ') + (mass.name || mass.key) +
+      ? 'Mass that can be read: ' : 'Mass shown: ') + T.titleText(mass) +
       (resolved.form ? '; form: ' + (form ? form.name : resolved.form) : '') + '.' +
-      (open.length ? ' Still to be chosen: ' + open.join('; ') + '. No option is selected silently.' : '');
-  }
-
-  function updateWitnessLinks() {
-    const links = [];
-    for (const row of runtime.branches) {
-      const result = row.result;
-      if (!result || !result.resolved) continue;
-      links.push(...T.missalWitnessLinks(resultMass(result), result.resolved.form));
-      links.push(...T.ordinaryWitnessLinks(runtime.ordinary, result.events));
-      for (const event of result.events || []) {
-        for (const group of event.orationGroups || []) {
-          for (const member of group.members) {
-            const proper = sourceProper(member, runtime.structure);
-            if (proper?.witness_readings) links.push(...proper.witness_readings);
-          }
-        }
-      }
-      if (result.januaryPrayers) {
-        const source = result.januaryPrayers;
-        links.push({language: 'la', edition_label: 'Missale Romanum (2002)', url: source.latin_url, locus: source.label},
-          {language: 'en', edition_label: 'ICEL English Antiphonary (2010)', url: source.english_url, locus: source.english_locus});
-      }
-      if (result.orationSelection) {
-        const owner = (runtime.structure.masses || []).find(mass => mass.key === result.orationSelection.owner);
-        links.push(...T.missalWitnessLinks(owner, 'main'));
-      }
-    }
-    T.displayMissalWitnessLinks(shellRoot, links);
+      (open.length ? ' Still to be chosen: ' + open.join('; ') + '.' : '');
   }
 
   function refreshDetailsAfterOutcome() {
-    updateWitnessLinks();
+    T.displayMissalWitnessLinks(shellRoot,
+      window.TriptychSourceChoiceControls.dayWitnessLinks(T, runtime, sourceProper, resultMass));
+    // The list of Masses opens in the missal and languages of this page.
+    if (Preferences && runtime.normalized) shellRoot.querySelectorAll('.reader-by-name, .reader-ways').forEach(function (node) {
+      const links = node.matches('a') ? [node] : Array.from(node.querySelectorAll('a[href^="index.html"]'));
+      links.forEach(function (link) {
+        link.href = 'index.html';
+        Preferences.carrySetup(link.parentElement, window, runtime.normalized.state);
+      });
+    });
     runtime.detailsLoaded = false;
-    detailsBody.replaceChildren(T.el('p', 'surface-note',
-      'Details load when this surface is opened.'));
-    if (readerShell.openSurface() === 'details') populateDetails();
+    place.refill(detailsBody, function () {
+      detailsBody.replaceChildren(T.el('p', 'surface-note',
+        'Details load when this surface is opened.'));
+      if (readerShell.openSurface() === 'details') populateDetails();
+    });
   }
 
   const readerShell = Shell.create({
@@ -864,7 +767,16 @@
       if (name === 'details') populateDetails();
       if (name === 'date') populateDateSurface();
     },
-    onContentsJump: writeContentsLocation
+    onContentsJump: writeContentsLocation,
+    isHidden: function (node) { return Boolean(node.closest('.order-fold:not([open])')); }
+  });
+  // Only parts the reader asked for in Settings fold here, so they stand open.
+  // One that the reader closes stays closed for as long as the page stays.
+  const closedFolds = new Set();
+  const folds = Object.freeze({
+    has: function (text) { return !closedFolds.has(text); },
+    add: function (text) { closedFolds.delete(text); },
+    delete: function (text) { closedFolds.add(text); }
   });
 
   function ordinaryVariantGroups(ordinary, results) {
@@ -908,7 +820,7 @@
         });
       });
       const status = shown ? '' : unresolved
-        ? ' (applicability unresolved)' : ' (not appointed)';
+        ? ' (not settled for this day)' : ' (not appointed)';
       return group.name + ': ' + chosen.name + status;
     }).join('; ');
   }
@@ -922,9 +834,8 @@
     window.dayReaderDebug.outcome = runtime.outcome;
     window.dayReaderDebug.outcomeClass = held.outcomeClass || runtime.outcome;
     const coverageDetails = coverageNotice.closest('.reader-coverage');
-    if (coverageDetails && (coverageDetails.dataset.coverageMode !== mode ||
-        held.outcome === 'invalid' || held.outcome === 'unrenderable')) {
-      coverageDetails.open = held.outcome === 'invalid' || held.outcome === 'unrenderable';
+    if (coverageDetails && coverageDetails.dataset.coverageMode !== (mode || '')) {
+      coverageDetails.open = false;
       coverageDetails.dataset.coverageMode = mode || '';
     }
     shellRoot.dataset.readerMode = mode || 'read';
@@ -951,18 +862,19 @@
       return row.state === 'supported' && row.completeness === 'complete';
     }) && !(result.unresolvedChoices || []).length) return null;
     if ((result.unresolvedChoices || []).length) {
-      return 'This Day result contains an unresolved choice. The reader has not selected one silently.';
+      return result.resolved && result.resolved.formulary
+        ? 'This Mass offers a choice. Every text to choose from is shown.' : 'Choose a Mass first.';
     }
     if (rows.some(function (row) { return row.state === 'unavailable'; })) {
-      return 'Some appointed text is unavailable in the selected edition or language; each held portion remains identified.';
+      return 'Some texts of this Mass are not here in this missal or language.';
     }
     if (rows.some(function (row) { return row.state === 'unsupported'; })) {
-      return 'Part of this selection is outside the supported ' + modeLabel(runtime.mode) + ' boundary.';
+      return 'Part of this Mass cannot be shown here yet.';
     }
     if (rows.some(function (row) { return row.completeness === 'partial'; })) {
-      return 'Some appointed text is not held in this repository; the available portions are shown.';
+      return 'Some texts of this Mass are not here yet.';
     }
-    return 'This selection has a material coverage limitation.';
+    return 'Some texts of this Mass may be missing.';
   }
 
   function coverageMessage(result, detail) {
@@ -977,312 +889,157 @@
       .filter(Boolean).join(' ');
   }
 
-  function reasoningParagraph(text, locus) {
-    const paragraph = T.el('p', 'reasoning-note', text || '');
-    if (locus) {
+  function reasoningParagraph(lead, text, locus) {
+    const paragraph = T.el('p', 'reasoning-note');
+    if (lead) paragraph.appendChild(T.titleNode('strong', lead.charAt(0).toUpperCase() + lead.slice(1)));
+    paragraph.appendChild(document.createTextNode(text));
+    const place = T.rulePlace(locus);
+    if (place) {
       paragraph.appendChild(document.createTextNode(' '));
-      paragraph.appendChild(T.el('cite', 'reasoning-locus', locus));
+      paragraph.appendChild(T.el('cite', 'reasoning-locus', '(' + place + ')'));
     }
     return paragraph;
   }
 
-  function reasoningLatin(text) {
-    const paragraph = T.el('p', 'reasoning-latin', text);
-    paragraph.lang = 'la';
-    return paragraph;
+  function reasoningSentence(text) {
+    const said = String(text || '').trim();
+    return said ? ' ' + said.charAt(0).toUpperCase() + said.slice(1) + (/[.!?”)]$/.test(said) ? '' : '.') : '';
   }
 
-  const REASONING_SOURCE_WORDS = Object.freeze({
-    index: 'in the calendar',
-    implied: 'constituted from the season',
-    arrived: 'transferred here'
-  });
-
-  const REASONING_ORDINALS = Object.freeze({ 2: 'Second', 3: 'Third' });
-
-  function reasoningOrdinal(position) {
-    return REASONING_ORDINALS[position] || 'Oration ' + position;
+  function reasoningRank(day) {
+    const label = String(day.basisLabel || '');
+    if (/^Ash Wednesday, /.test(label)) return 'day that ranks above every feast';
+    // A table that names several kinds of day at once does not say which this is.
+    const said = day.grade || / or /.test(label) && window.TriptychSourceChoiceControls.dayRank(day);
+    return said ? said.charAt(0).toLowerCase() + said.slice(1) : label.replace(/^(?:an?|the) /, '');
   }
 
-  function appendOrationRuleReasoning(item, oration, branch) {
-    if (oration.members) {
-      item.appendChild(reasoningParagraph(oration.members.map(function (member) {
-        return member.of_name;
-      }).join(' and ') + ': two inseparable prayers count as one.', oration.group_locus));
+  /** The day's own rank, and the Mass it takes where it has none. */
+  function reasoningWinner(winner, rubrics) {
+    const rank = reasoningRank(winner);
+    // The Office of Our Lady on Saturday is its own rank.
+    const kind = rank && !String(winner.name).toLowerCase().endsWith(rank.toLowerCase()) ? ' Its rank: ' + rank + '.' : '';
+    const rows = [reasoningParagraph(winner.name, ' has this day.' + kind +
+      (winner.arrivedFrom ? ' It was moved here from ' +
+        longDate(winner.arrivedFrom, Model.weekdayOf(winner.arrivedFrom)) + '.' : '') +
+      (winner.optional ? ' It is optional: the day below it may be kept instead.' : ''), winner.locus)];
+    if (winner.territorial) rows.push(reasoningParagraph(null,
+      window.TriptychSourceChoiceControls.regionWords(T, winner.territorial) + '.'));
+    const taken = winner.formulary;
+    if (taken && taken.kind === 'borrowed') {
+      const rule = taken.rule || {};
+      // The 1960 rubric (RGMR) governs the 1962 Missal only; the earlier book has its own.
+      const said = String(rule.rule || '');
+      const page = /provided otherwise.*?printed (p\. \d+)/.exec(said);
+      const locus = rubrics.calendar !== 'roman-1962'
+        ? (/^the rubric at the end of [^:]+/.exec(said) || [''])[0].replace(/^t/, 'T')
+        : page ? 'RGMR 299; Roman Missal 1962, ' + page[1] : (/^RGMR \d+/.exec(said) || [''])[0];
+      rows.push(reasoningParagraph(null, 'This weekday has no Mass of its own and takes another: ' +
+        T.titleText(taken.name) + '.', locus));
+    } else if (taken && taken.kind === 'own' && taken.printed) {
+      rows.push(reasoningParagraph(null, 'The Missal has several Masses of Our Lady for Saturdays. ' +
+        'This is the one headed “' + taken.printed + '”.', taken.locus));
     }
-    if (oration.why) item.appendChild(reasoningParagraph(oration.why, oration.locus));
-    if (oration.conclusion) {
-      item.appendChild(reasoningParagraph('Said under ' + oration.conclusion + '.'));
+    return rows;
+  }
+
+  /** Another day on the same date, and what became of it. */
+  function reasoningOther(candidate, lost, branch) {
+    const winner = branch.winner;
+    const name = T.titleOf(candidate.name).text;
+    const entry = /^comm/i.test(name) || /commemoration/.test(candidate.basisLabel || '');
+    const rank = reasoningRank(candidate);
+    const lower = winner && Number.isInteger(candidate.row) && Number.isInteger(winner.row) && candidate.row > winner.row;
+    const falls = (entry || !rank ? '' : ' (' + rank + ')') + ' falls on the same day' + (lower ? ', but ranks lower' : '');
+    if (!lost || !lost.disposition) {
+      return reasoningParagraph(candidate.name, ' is on the same date' +
+        (candidate.basisLabel ? ': ' + candidate.basisLabel : '') + '.', candidate.locus);
     }
-    if (oration.alternative) {
-      item.appendChild(reasoningParagraph(
-        'The collect of ' + oration.alternative.of_name +
-        ' may be said in its place: ' + oration.alternative.what,
-        oration.alternative.locus));
-    }
+    const oration = (branch.orations && (branch.orations.all || branch.orations.low_mass) || []).find(function (one) {
+      return one.of === candidate.id || one.of === candidate.key && Boolean(candidate.key);
+    });
     const sung = branch.orations && branch.orations.sung_non_conventual;
-    if (branch.sungDiffers && sung && !sung.some(function (one) { return one.of === oration.of; })) {
-      item.appendChild(reasoningParagraph(
-        'Not said at a sung Mass that is not the conventual Mass.'));
-    }
+    const texts = {
+      commemorated: (entry ? ' is commemorated today' : falls + (lower ? ', and' : ' and') + ' is commemorated') +
+        '. Its prayers follow those of the Mass.' +
+        (oration && oration.private_only ? reasoningSentence(oration.private_only)
+          : oration && branch.sungDiffers && sung && !sung.some(function (one) { return one.of === oration.of; })
+            ? ' At a sung Mass that is not the conventual Mass they are left out.' : ''),
+      attached: falls + '. Its prayer is joined to that of the feast, and the two count as one.',
+
+      transferred: falls + '. ' + (lost.destination
+        ? 'It is kept on ' + longDate(lost.destination, Model.weekdayOf(lost.destination)) + ' instead.'
+        : 'It is moved to another day, which this page does not work out.')
+    };
+    return reasoningParagraph(candidate.name, texts[lost.disposition] ||
+      falls + '.' + reasoningSentence(lost.why), lost.locus || candidate.locus);
   }
 
-  function appendProperReasoning(body, branch, rubrics, structure, result) {
-    const series = branch.orations && (branch.orations.all || branch.orations.low_mass) || [];
-    const subordinate = series.filter(function (row) { return row.position > 1 || row.members; });
-    if (!subordinate.length) return;
-    const slots = [];
-    if (series[0] && series[0].label) {
-      slots.push({ slot: series[0].label, what: null, locus: null });
-    }
-    ((rubrics.orations || {}).tracked_by || []).forEach(function (row) {
-      if (row && row.slot) slots.push(row);
-    });
-    if (!slots.length) return;
-    const mass = (structure.masses || []).find(function (row) {
-      return result && result.resolved && row.key === result.resolved.formulary;
-    });
-    const heldNames = new Set(mass && !T.massIsUncompiled(mass)
-      ? (mass.propers || []).filter(function (row) { return !T.isPlaceholder(row); })
-        .map(function (row) { return row.name; }) : []);
-    let applicableSlots = slots.filter(function (slot) { return heldNames.has(slot.slot); });
-    const withoutHeldSlot = applicableSlots.length === 0;
-    body.appendChild(T.el('h3', null, 'Appointed commemorations'));
-    if (withoutHeldSlot) {
-      body.appendChild(reasoningParagraph(
-        'This corpus carries no oration slot for the day’s own Mass, so the reader ' +
-        'cannot say which Proper each follows. They are appointed, not absent.'));
-      const list = T.el('ul', 'reasoning-list');
-      subordinate.forEach(function (oration) {
-        const item = T.el('li');
-        item.appendChild(T.el('strong', null,
-          reasoningOrdinal(oration.position) + ' oration of ' + oration.of_name));
-        if (oration.kind) item.appendChild(document.createTextNode(' — ' + oration.kind + '.'));
-        const orationMass = (structure.masses || []).find(function (row) {
-          return row.key === oration.of;
-        });
-        const namedSlot = String(oration.label || '').replace(
-          /^(?:second|third|oration \d+)\s+/i, '');
-        const sourceSlot = namedSlot || series[0] && series[0].label || 'Collect';
-        const matching = orationMass && (orationMass.propers || []).find(function (row) {
-          return String(row.name).toLowerCase() === String(sourceSlot).toLowerCase() ||
-            String(row.name).toLowerCase() === 'collect';
-        });
-        if (matching && matching.incipit) item.appendChild(reasoningLatin(matching.incipit));
-        appendOrationRuleReasoning(item, oration, branch);
-        list.appendChild(item);
-      });
-      body.appendChild(list);
-      return;
-    }
-    applicableSlots.forEach(function (slot) {
-      body.appendChild(T.el('h4', null, 'What follows the ' + String(slot.slot).toLowerCase()));
-      if (slot.what) body.appendChild(reasoningParagraph(slot.what, slot.locus));
-      const list = T.el('ul', 'reasoning-list');
-      subordinate.forEach(function (oration) {
-        const item = T.el('li');
-        item.appendChild(T.el('strong', null,
-          reasoningOrdinal(oration.position) + ' ' + String(slot.slot).toLowerCase() +
-          ' of ' + oration.of_name));
-        if (oration.kind) item.appendChild(document.createTextNode(' — ' + oration.kind + '.'));
-        const orationMass = (structure.masses || []).find(function (row) {
-          return row.key === oration.of;
-        });
-        const matching = orationMass && (orationMass.propers || []).find(function (row) {
-          return row.name === slot.slot;
-        });
-        if (matching && matching.incipit) {
-          item.appendChild(reasoningLatin(matching.incipit));
-        } else if (orationMass && !T.massIsUncompiled(orationMass)) {
-          item.appendChild(reasoningParagraph(
-            'Its ' + String(slot.slot).toLowerCase() + ' is appointed and is not transcribed here.'));
-        }
-        appendOrationRuleReasoning(item, oration, branch);
-        list.appendChild(item);
-      });
-      body.appendChild(list);
-    });
+  /** The days left out for one and the same reason, in one sentence. */
+  function reasoningOmitted(days) {
+    const paragraph = reasoningParagraph(null, 'Left out today: ' + days.map(function (day) {
+      const name = T.titleText(day.candidate.name);
+      const rank = /^comm/i.test(name) || /commemoration/.test(day.candidate.basisLabel || '') ? '' : reasoningRank(day.candidate);
+      return name + (rank ? ' (' + rank + ')' : '');
+    }).join('; ') + '.' + reasoningSentence(days[0].lost.why), days[0].lost.locus);
+    return paragraph;
   }
 
-  function appendOrdinaryReasoning(body, result, ordinary) {
-    if (!ordinary || !result) return;
-    const placements = (result.events || []).filter(function (event) {
-      return event.kind === 'proper' && event.seat && event.seat.locus;
-    });
-    if (placements.length) {
-      body.appendChild(T.el('h3', null, 'Placement in the Ordinary'));
-      const list = T.el('ul', 'reasoning-list');
-      placements.forEach(function (event) {
-        const item = T.el('li');
-        item.appendChild(T.el('strong', null, event.editionSlotLabel || event.id));
-        item.appendChild(reasoningParagraph('Seated here by ' + event.seat.locus + '.'));
-        list.appendChild(item);
-      });
-      body.appendChild(list);
-    }
-    if (ordinary.derived_from || ordinary.slots_derived_from) {
-      const notes = T.el('details', 'edition-transcription-notes');
-      notes.appendChild(T.el('summary', null, 'Ordinary resolution — edition & transcription notes'));
-      if (ordinary.derived_from) notes.appendChild(reasoningParagraph(ordinary.derived_from));
-      if (ordinary.slots_derived_from) {
-        notes.appendChild(reasoningParagraph(ordinary.slots_derived_from));
-      }
-      body.appendChild(notes);
-    }
-    const shownElements = new Set((result.events || []).filter(function (event) {
-      return event.kind === 'ordinary-element' || event.kind === 'ordinary_element';
-    }).map(function (event) {
-      return event.id.replace(/^ordinary-element\//, '');
-    }));
-    const notes = [];
-    (ordinary.sections || []).forEach(function (section) {
-      (section.elements || []).forEach(function (element) {
-        if (element.note && shownElements.has(element.key)) notes.push(element);
-      });
-    });
-    if (notes.length) {
-      body.appendChild(T.el('h3', null, 'Ordinary source notes'));
-      const list = T.el('ul', 'reasoning-list');
-      notes.forEach(function (element) {
-        const item = T.el('li');
-        item.dataset.reasoningOrdinaryElement = element.key;
-        item.appendChild(T.el('strong', null, element.name || element.key));
-        item.appendChild(reasoningParagraph(element.note));
-        list.appendChild(item);
-      });
-      body.appendChild(list);
-    }
-  }
-
-  function reasoningApparatus(branch, rubrics, structure, result, ordinary) {
+  /** Why this Mass and not another, what is commemorated, and where the rule stands. */
+  function reasoningApparatus(branch, rubrics) {
     const apparatus = document.createElement('details');
     apparatus.className = 'day-reasoning';
     apparatus.dataset.reasoningBranch = branch.option || 'universal';
     apparatus.appendChild(T.el('summary', null, 'Why this Mass'));
     const body = T.el('div', 'day-reasoning-body');
-    const winner = branch.winner;
+    const candidates = branch.candidates || [];
+    const open = (branch.unsettled || [])[0];
+    const winner = branch.winner ||
+      open && open.scope === 'oration-owner' && candidates.length === 1 && candidates[0] || null;
     if (winner) {
-      const lead = T.el('p', 'reasoning-lead');
-      lead.appendChild(T.el('strong', null, winner.name));
-      lead.appendChild(document.createTextNode(winner.row !== null && winner.row !== undefined
-        ? (winner.optional ? ' stands highest at ' : ' takes the day at ') +
-          Model.placeWord(rubrics) + ' ' + winner.row +
-          (winner.class && !winner.grade ? ', class ' + winner.class : '') + '.'
-        : ' takes the day.'));
-      body.appendChild(lead);
-      if (winner.rowLabel) body.appendChild(reasoningParagraph(winner.rowLabel, winner.locus));
-      if (winner.why && winner.why !== winner.rowLabel) {
-        body.appendChild(reasoningParagraph(winner.why, winner.locus));
-      }
-      if (winner.source) {
-        body.appendChild(reasoningParagraph(
-          REASONING_SOURCE_WORDS[winner.source] || winner.source));
-      }
-      if (winner.optional) {
-        body.appendChild(reasoningParagraph(
-          'It is optional; the day below it may be kept instead.', winner.locus));
-      }
-      if (winner.territorial) {
-        body.appendChild(reasoningParagraph(
-          'This result holds only under the source-defined territorial branch “' +
-          winner.territorial + '”.'));
-      }
-      if (winner.formulary && winner.formulary.kind === 'own') {
-        if (winner.formulary.why) {
-          body.appendChild(reasoningParagraph(winner.formulary.why, winner.formulary.locus));
-        }
-        if (winner.formulary.latin) body.appendChild(reasoningLatin(winner.formulary.latin));
-        if (winner.formulary.printed) {
-          body.appendChild(reasoningParagraph(
-            'The Missal prints it under the heading “' + winner.formulary.printed + '”.'));
-        }
-        if (winner.formulary.note) body.appendChild(reasoningParagraph(winner.formulary.note));
-      } else if (winner.formulary && winner.formulary.kind === 'borrowed') {
-        body.appendChild(reasoningParagraph(
-          'This day takes ' + winner.formulary.name + '.',
-          winner.formulary.rule && winner.formulary.rule.locus));
-        if (winner.formulary.rule && winner.formulary.rule.rule) {
-          body.appendChild(reasoningParagraph(winner.formulary.rule.rule));
-        }
-      }
+      const placed = candidates.find(function (one) { return one.id === winner.id; });
+      reasoningWinner(Object.assign({}, winner, placed && placed.arrivedFrom ? {arrivedFrom: placed.arrivedFrom} : null), rubrics)
+        .forEach(function (row) { body.appendChild(row); });
+      if (!branch.winner) body.appendChild(reasoningParagraph(null, reasoningSentence(open.why).trim(), open.locus));
     } else if (branch.choice) {
-      body.appendChild(reasoningParagraph(
-        branch.choice.what + ': ' + (branch.choice.among || []).map(function (row) {
-          return row.name;
-        }).join('; '), branch.choice.locus));
+      body.appendChild(reasoningParagraph(null, reasoningSentence(branch.choice.what).trim() + ' Here: ' +
+        (branch.choice.among || []).map(function (row) { return T.titleText(row.name); }).join('; ') + '.',
+      branch.choice.locus));
     }
-
-    const others = (branch.candidates || []).filter(function (candidate) {
-      return !winner || candidate.id !== winner.id;
+    // An ordinary weekday under a feast is not a second celebration.
+    const losers = branch.losers || [];
+    const omitted = new Map();
+    candidates.forEach(function (candidate) {
+      if (winner && candidate.id === winner.id ||
+          branch.choice && (branch.choice.among || []).some(function (row) { return row.key && row.key === candidate.key; })) return;
+      const lost = losers.find(function (row) { return row.id === candidate.id; });
+      const gone = lost && lost.disposition === 'omitted';
+      if (candidate.source === 'implied' && (!lost || gone) || gone && /weekday/.test(candidate.nature)) return;
+      if (!gone) { body.appendChild(reasoningOther(candidate, lost, branch)); return; }
+      const reason = lost.why + '\n' + (lost.locus || '');
+      omitted.set(reason, (omitted.get(reason) || []).concat({candidate: candidate, lost: lost}));
     });
-    if (others.length) {
-      body.appendChild(T.el('h3', null, 'Also on this date'));
-      const list = T.el('ul', 'reasoning-list');
-      others.forEach(function (candidate) {
-        const loser = (branch.losers || []).find(function (row) {
-          return row.id === candidate.id;
-        });
-        const item = T.el('li');
-        item.appendChild(T.el('strong', null, candidate.name));
-        if (loser && loser.disposition) {
-          item.appendChild(document.createTextNode(' — ' + loser.disposition + '.'));
-        }
-        item.appendChild(reasoningParagraph(
-          loser && loser.why || candidate.why,
-          loser && loser.locus || candidate.locus
-        ));
-        if (loser && loser.destination) {
-          item.appendChild(reasoningParagraph(
-            'Kept on ' + longDate(loser.destination, Model.weekdayOf(loser.destination)) + '.'));
-        }
-        if (loser && loser.destinationNotComputed) {
-          item.appendChild(reasoningParagraph(
-            'This reader does not compute where it goes. ' + loser.destinationNotComputed));
-        }
-        list.appendChild(item);
-      });
-      body.appendChild(list);
-    }
-    const ceiling = branch.ceilings && branch.ceilings.low_mass;
-    if (ceiling) {
-      body.appendChild(reasoningParagraph(ceiling.what ||
-        ('This day admits ' + ceiling.max + ' commemoration' +
-          (ceiling.max === 1 ? '' : 's') + '.'), ceiling.locus));
-    }
-    const category = rubrics.mass_category || {};
-    if (category.assumed) {
-      body.appendChild(reasoningParagraph(
-        'This result assumes ' + category.assumed +
-        '; it does not test whether a votive, ritual, requiem or festive Mass is admitted.',
-        category.locus));
+    omitted.forEach(function (days) { body.appendChild(reasoningOmitted(days)); });
+    const seasonal = (branch.orations && branch.orations.low_mass || []).filter(function (one) {
+      return one.kind === 'seasonal prayer';
+    });
+    if (seasonal.length) {
+      body.appendChild(reasoningParagraph(null, 'The Missal adds the prayers of the season to a day of this rank: ' +
+        seasonal.map(function (one) {
+          return T.titleOf(one.of_name).text + (one.private_only ? ' (' + one.private_only.replace(/\.$/, '') + ')' : '');
+        }).join('; ') + '.', seasonal[0].locus));
     }
     (branch.extras || []).forEach(function (extra) {
-      body.appendChild(reasoningParagraph(extra.slot + ': ' + extra.what, extra.locus));
-    });
-    (branch.remarks || []).forEach(function (remark) {
-      body.appendChild(reasoningParagraph(remark.what, remark.locus));
+      body.appendChild(reasoningParagraph(null, extra.slot + '.' + reasoningSentence(extra.what), extra.locus));
     });
     (branch.massChoices || []).forEach(function (choice) {
-      body.appendChild(T.el('h3', null, choice.label || 'Source-defined Mass choice'));
-      body.appendChild(reasoningParagraph(choice.why || choice.what, choice.locus));
-      if (choice.latin) body.appendChild(reasoningLatin(choice.latin));
-      if (choice.openBecause) body.appendChild(reasoningParagraph(choice.openBecause));
-      if ((choice.among || []).length) {
-        const options = T.el('ul', 'reasoning-list');
-        choice.among.forEach(function (option) {
-          const item = T.el('li');
-          item.appendChild(T.el('strong', null, option.label || option.name || option.id));
-          if (choice.preferred === option.id) {
-            item.appendChild(document.createTextNode(' — ordinarily said.'));
-          }
-          item.appendChild(reasoningParagraph(option.why, option.locus));
-          options.appendChild(item);
-        });
-        body.appendChild(options);
-      }
+      body.appendChild(reasoningParagraph(null, reasoningSentence(choice.label || choice.what).trim() +
+        reasoningSentence(choice.openBecause), choice.locus));
     });
-    appendProperReasoning(body, branch, rubrics, structure, result);
-    appendOrdinaryReasoning(body, result, ordinary);
+    if ((rubrics.mass_category || {}).assumed) {
+      body.appendChild(reasoningParagraph(null, 'Whether another Mass, such as a votive Mass or a Mass for the dead, ' +
+        'may be said today is not worked out here.', rubrics.mass_category.locus));
+    }
     apparatus.appendChild(body);
     return apparatus;
   }
@@ -1291,30 +1048,11 @@
     return multiple ? 'territory/' + branch.option + '/' : '';
   }
 
-  function failedBranchDocument(branch, prefix, error) {
-    const fragment = document.createDocumentFragment();
-    const section = T.el('section', 'candidate-failure');
-    section.appendChild(T.el('h3', null, 'This territorial result cannot be rendered'));
-    section.appendChild(T.el('p', null,
-      String(error && error.message || error) +
-      ' No locality, formulary, or liturgical text was substituted.'));
-    fragment.appendChild(section);
-    return {
-      branch: branch,
-      result: null,
-      fragment: fragment,
-      contents: [],
-      bible: bibleRow(runtime.normalized.state.bible.id),
-      uncompiled: null,
-      notice: 'One held territorial result cannot be rendered from the available production resources.',
-      prefix: prefix,
-      error: String(error && error.message || error)
-    };
-  }
+
 
   function primaryDayChoice(result, branch) {
     const selected = result.request && result.request.selectedReadableFormulary;
-    return (result.unresolvedChoices || []).find(function (one) {
+    const open = (result.unresolvedChoices || []).filter(function (one) {
       if (one.id === 'calendar-formulary' || one.id === 'calendar-reading' || /^proper-form:/.test(one.id)) return true;
       const choice = sourceDayChoice(branch, one.id);
       if (!choice) return false;
@@ -1322,7 +1060,15 @@
       // formulary is being read (St Isidore on Passion Friday, for example).
       return !(selected && result.resolved && result.resolved.formulary === selected.id) ||
         choice.among.some(function (option) { return (option.key || option.id) === selected.id; });
-    }) || null;
+    });
+    // Two rules may meet on one day; the one that allows all their Masses is asked.
+    return open.find(function (one) {
+      return open.every(function (other) {
+        return (other.options || []).every(function (row) {
+          return (one.options || []).some(function (own) { return own.id === row.id; });
+        });
+      });
+    }) || open[0] || null;
   }
 
   function sourceDayChoice(branch, id) {
@@ -1350,60 +1096,44 @@
   function validateExplicitTranslationWitness(state, derived, structure, rubrics) {
     const wanted = state.languages && state.languages.translationWitness || null;
     if (!wanted) return [];
-    const errors = [];
-    (derived.options || []).forEach(function (branch) {
-      const branchState = Adapters.dayBranchRequest(state, branch, derived.options);
-      if (!branchState.languages.translationWitness) return;
-      const languages = Object.assign({}, branchState.languages);
-      delete languages.translationWitness;
-      const witnessless = Object.assign({}, branchState, { languages: languages });
-      const probe = Adapters.adaptDayReading({
-        request: witnessless,
-        derived: derived,
-        rubrics: rubrics || runtime.rubrics,
-        structure: structure,
-        ordinary: null
-      });
-      const witnessState = translationWitnessState(
-        probe, structure, branchState.languages.orations
-      );
-      if (primaryDayChoice(probe, branch) || witnessState.held.indexOf(wanted) < 0) {
-        errors.push({
-          code: 'invalid-explicit-value', path: 'translation-witness',
-          message: 'the explicit translation witness cannot faithfully supply this resolved Day formulary and language'
-        });
-      }
+    const branch = Adapters.regionalBranch(state, derived.options);
+    const branchState = Adapters.dayPageRequest(state, branch, derived.options);
+    if (!branchState.languages.translationWitness) return [];
+    const languages = Object.assign({}, branchState.languages);
+    delete languages.translationWitness;
+    const probe = Adapters.adaptDayPage({
+      request: Object.assign({}, branchState, { languages: languages }),
+      derived: derived,
+      rubrics: rubrics || runtime.rubrics,
+      structure: structure,
+      ordinary: null
     });
-    return errors.slice(0, 1);
+    const witnessState = translationWitnessState(probe, structure, branchState.languages.orations);
+    return primaryDayChoice(probe, branch) || witnessState.held.indexOf(wanted) < 0 ? [{
+      code: 'invalid-explicit-value', path: 'translation-witness',
+      message: 'the explicit translation witness cannot faithfully supply this resolved Day formulary and language'
+    }] : [];
   }
 
   function validateExplicitSemanticLocation(state, derived, structure, ordinary, rubrics) {
     const wanted = state.semanticLocation && state.semanticLocation.eventId || null;
     if (!wanted) return [];
-    const multiple = (derived.options || []).length > 1;
-    const held = new Set();
-    let adapted = false;
-    (derived.options || []).forEach(function (branch) {
-      try {
-        const branchState = Adapters.dayBranchRequest(state, branch, derived.options);
-        const result = Adapters.adaptDayReading({
-          rubrics: rubrics || runtime.rubrics,
-          request: branchState,
-          derived: derived,
-          structure: structure,
-          ordinary: state.options.ordinary ? ordinary : null
-        });
-        adapted = true;
-        if (!result.resolved || primaryDayChoice(result, branch)) return;
-        const prefix = locationPrefix(branch, multiple);
-        (result.events || []).forEach(function (event) {
-          if (!state.options.ordinary &&
-              ['proper', 'proper-choice'].indexOf(event.kind) < 0) return;
-          held.add(prefix + event.id);
-        });
-      } catch (_error) { /* Rendering owns wholly unadaptable state. */ }
-    });
-    if (held.has(wanted) || !adapted) return [];
+    const branch = Adapters.regionalBranch(state, derived.options);
+    const prefix = locationPrefix(branch, derived.options.length > 1);
+    let result;
+    try {
+      result = Adapters.adaptDayPage({
+        rubrics: rubrics || runtime.rubrics,
+        request: Adapters.dayPageRequest(state, branch, derived.options),
+        derived: derived,
+        structure: structure,
+        ordinary: state.options.ordinary ? ordinary : null
+      });
+    } catch (_error) { return []; /* Rendering owns wholly unadaptable state. */ }
+    if (result.resolved && !primaryDayChoice(result, branch) && (result.events || []).some(function (event) {
+      return prefix + event.id === wanted &&
+        (state.options.ordinary || ['proper', 'proper-choice'].indexOf(event.kind) >= 0);
+    })) return [];
     return [{
       code: 'invalid-semantic-location', path: 'location',
       message: 'the explicit location is absent from the rendered semantic events'
@@ -1435,8 +1165,8 @@
   }
 
   /** A valid Day whose source authorizes several identities and no default. */
-  function unresolvedChoiceDocument(result, branch, structure, prefix) {
-    const choice = primaryDayChoice(result, branch);
+  function unresolvedChoiceDocument(result, branch, structure, prefix, pick) {
+    let choice = primaryDayChoice(result, branch);
     if (!choice || !choice.options || choice.options.length < 2) {
       throw new Error('an unresolved Day needs its complete authorized formulary choice');
     }
@@ -1448,7 +1178,18 @@
       throw new Error('a Proper-form choice has no resolved source Mass');
     }
     const sourceChoice = !properForm && sourceDayChoice(branch, choice.id);
-    const offered = properForm ? (mass.forms || []) : sourceChoice
+    // A Vigil Mass is said on the evening before; this date does not ask about it.
+    const before = properForm ? mass.forms.filter(function (form) {
+      return form.celebrated && form.celebrated.when === 'evening-before' && !form.absent_from_book;
+    }) : [];
+    if (properForm) choice = Object.assign({}, choice, { options: choice.options.filter(function (option) {
+      return !mass.forms.some(function (form) {
+        return form.id === option.id && (form.absent_from_book || before.indexOf(form) >= 0);
+      });
+    }) });
+    const offered = properForm ? mass.forms.filter(function (form) {
+      return !form.absent_from_book && before.indexOf(form) < 0;
+    }) : sourceChoice
       ? (sourceChoice.among || []).map(function (option) {
         const id = option.key || option.id;
         const readable = (branch.readable || []).find(function (row) {
@@ -1457,7 +1198,9 @@
         if (!readable || readable.state === 'commemorated') {
           throw new Error('a source choice option has no readable Mass identity');
         }
-        return Object.assign({}, readable, { id: id, label: option.label || readable.label });
+        const own = (structure.masses || []).find(function (row) { return row.key === id; });
+        return Object.assign({}, readable, { id: id, label: option.label || readable.label, name: own && own.name,
+          why: option.why || null, locus: option.locus || null });
       }) : (branch.readable || []);
     const readable = new Map(offered.map(function (row) {
       return [properForm ? row.id : row.key || row.id, row];
@@ -1471,80 +1214,17 @@
       throw new Error('source choice options do not match the readable identities');
     }
 
-    const readingChoice = choice.kind === 'unresolved-reading-choice';
-    const titleText = readingChoice ? 'Choose a formulary to read' :
-      properForm ? 'Choose a Mass form' : 'Choose a formulary';
-    const section = T.el('section', 'candidate-choice ' +
-      (properForm ? 'proper-form-choice' : 'calendar-formulary-choice'));
-    section.dataset.unresolvedChoice = choice.id;
-    section.tabIndex = -1;
-    const heading = T.el('h2', null, titleText);
-    const baseId = properForm ? 'proper-form-choice' : 'calendar-formulary-choice';
-    heading.id = prefix
-      ? baseId + '-' + String(branch.option || 'universal').replace(/[^a-z0-9]+/gi, '-')
-      : baseId;
-    section.appendChild(heading);
-    if (!properForm) section.appendChild(T.el('p', 'candidate-choice-reason', choice.reason));
-    const locus = (choice.sourceHooks || []).find(function (one) {
-      return one.kind === 'locus';
+    const open = pick ? pick.read : function (key, form) { readDaySelection(branch, key, form); };
+    return window.TriptychSourceChoiceControls.dayChoiceSection(T, {
+      choice: choice, offered: offered, readable: readable, properForm: properForm, before: before,
+      suffix: pick ? pick.suffix : prefix ? '-' + String(branch.option || 'universal').replace(/[^a-z0-9]+/gi, '-') : '',
+      others: !properForm && !sourceChoice ? [] : (branch.readable || []).filter(function (row) {
+        return properForm ? row.key !== mass.key : !readable.has(row.key);
+      }),
+      language: runtime.normalized.state.languages.orations,
+      read: function (id) { open(properForm ? mass.key : id, properForm ? id : null); },
+      readOther: function (id) { open(id, null); }
     });
-    if (locus) section.appendChild(T.el('p', 'candidate-choice-locus', locus.id));
-
-    const form = T.el('form', 'candidate-choice-form');
-    form.dataset.choice = choice.id;
-    const fieldset = T.el('fieldset');
-    fieldset.appendChild(T.el('legend', properForm ? 'visually-hidden' : null,
-      readingChoice ? 'Readable formularies while calendar precedence is unsettled' :
-        properForm ? 'Mass forms' : 'Authorized formularies for this date'));
-    const options = T.el('div', 'candidate-choice-options');
-    choice.options.forEach(function (option) {
-      const row = readable.get(option.id);
-      const label = T.el('label', 'candidate-choice-option');
-      const input = document.createElement('input');
-      input.type = 'radio';
-      input.name = 'day-authorized-choice';
-      input.value = option.id;
-      input.dataset.choiceOption = option.id;
-      label.appendChild(input);
-      label.appendChild(properForm ? window.TriptychSourceChoiceControls.dayFormTitle(T, row)
-        : document.createTextNode(row.label || row.name || option.id));
-      options.appendChild(label);
-    });
-    fieldset.appendChild(options);
-    const submit = T.el('button', 'candidate-choice-apply',
-      properForm ? 'Read selected Mass form' : 'Read selected formulary');
-    submit.type = 'submit';
-    submit.disabled = true;
-    fieldset.appendChild(submit);
-    form.appendChild(fieldset);
-    form.addEventListener('change', function () {
-      submit.disabled = !form.querySelector('input[name="day-authorized-choice"]:checked');
-    });
-    form.addEventListener('submit', function (event) {
-      event.preventDefault();
-      const selected = form.querySelector('input[name="day-authorized-choice"]:checked');
-      if (!selected) return;
-      readDaySelection(branch, properForm ? result.resolved.formulary : selected.value,
-        properForm ? selected.value : null);
-    });
-    section.appendChild(form);
-    const otherReadings = (properForm || sourceChoice) && (branch.readable || []).filter(function (row) {
-      return properForm ? row.key !== mass.key : !readable.has(row.key);
-    });
-    if (otherReadings && otherReadings.length) {
-      const additional = T.el('details', 'candidate-other-readings');
-      additional.appendChild(T.el('summary', null, 'Other formularies to read'));
-      otherReadings.forEach(function (row) {
-        const button = T.el('button', 'candidate-choice-apply', window.TriptychSourceChoiceControls.readableLabel(row));
-        button.type = 'button';
-        button.addEventListener('click', function () {
-          readDaySelection(branch, row.key, null);
-        });
-        additional.appendChild(button);
-      });
-      section.appendChild(additional);
-    }
-    return { node: section, choice: choice, title: titleText, id: heading.id };
   }
 
   function unresolvedBranchDocument(result, branch, structure, prefix) {
@@ -1569,6 +1249,21 @@
     };
   }
 
+  /** Before a Mass is chosen: the colour they share, or each Mass's own. */
+  function offeredColour(keys, winner, assembled) {
+    const offered = keys.map(function (key) {
+      return window.TriptychReaderPlace.coloursOf(assembled.rubrics, winner, key, assembled.derived.date);
+    });
+    return window.TriptychReaderPlace.eitherColour(offered);
+  }
+
+  /** The vestments of the Mass on the page: the day's, unless another was chosen. */
+  function dayColour(row, selected, assembled) {
+    const winner = row.branch.winner;
+    const key = selected && selected.standing !== 'said' ? selected.formulary : winner && winner.key;
+    return window.TriptychReaderPlace.coloursOf(assembled.rubrics, winner, key, assembled.derived.date);
+  }
+
   function commitUnresolvedChoice(result, branch, assembled, state) {
     const documentChoice = unresolvedChoiceDocument(
       result, branch, assembled.structure
@@ -1587,10 +1282,18 @@
       result.resolved && (assembled.structure.masses || []).find(function (row) {
         return row.key === result.resolved.formulary;
       });
-    title.textContent = resolvedMass && resolvedMass.name
-      ? resolvedMass.name : documentChoice.title;
+    // The page is still the day's, whichever of its Masses is opened.
+    const winner = branch.winner ||
+      (branch.choice && branch.choice.among || []).find(function (one) { return one.underlying; });
+    const kept = winner && (winner.key && (assembled.structure.masses || []).find(function (row) {
+      return row.key === winner.key;
+    }) || winner.name);
+    const named = T.showTitle(title, resolvedMass || kept || documentChoice.title);
     dateLine.textContent = longDate(assembled.derived.date, assembled.derived.weekday);
-    dayIdentity.update({ canStep: true, derived: assembled.derived, branch: branch, result: result, multiple: false });
+    runtime.colour = offeredColour(resolvedMass ? [resolvedMass.key]
+      : documentChoice.choice.options.map(function (one) { return one.id; }), branch.winner, assembled);
+    dayIdentity.update({ canStep: true, derived: assembled.derived, colour: runtime.colour, branch: branch, result: result,
+      structure: assembled.structure, state: state, evening: eveningMass(assembled, state) });
     commitOutcomePresentation({
       mode: runtime.mode,
       outcome: 'unresolved',
@@ -1598,13 +1301,13 @@
       metadata: [
         missal && (missal.edition || missal.label),
         documentChoice.choice.options.length + (documentChoice.choice.kind === 'unresolved-reading-choice'
-          ? ' readable formularies' : ' authorized options'),
+          ? ' Masses' : ' choices'),
         'No default selected'
       ].filter(Boolean).join(' · ')
     });
     coverageNotice.textContent = withRecensionNotice(result, coverageMessage(result));
     coverageNotice.hidden = false;
-    document.title = title.textContent + ' — Day — Triptych';
+    document.title = named + ' — Day — Triptych';
     refreshDetailsAfterOutcome();
   }
 
@@ -1612,13 +1315,6 @@
     return window.TriptychSourceChoiceControls.weekdayOrationControl({
       T: T, Model: Model, runtime: runtime, result: result,
       structure: structure, state: state, prefix: prefix, navigate: navigate
-    });
-  }
-
-  function dedicationLocationControl(result, structure, state, prefix) {
-    return window.TriptychSourceChoiceControls.dedicationLocationControl({
-      T: T, Model: Model, runtime: runtime, result: result,
-      structure: structure, state: state, prefix: prefix, renderCandidate: renderCandidate
     });
   }
 
@@ -1631,16 +1327,16 @@
     });
     if (!mass) throw new Error('the validated resolved formulary is absent from production Proper data');
     const bible = bibleRow(state.bible.id);
-    const fragments = await T.fetchFragments(bible, T.citationsOf(mass), state, runtime.bibles);
+    const lastGospel = (result.events || []).filter(function (event) { return /^last-gospel\//.test(event.id); })
+      .map(function (event) { return sourceProper(event, structure); });
+    const fragments = await T.fetchFragments(bible,
+      T.citationsOf({ propers: (mass.propers || []).concat(lastGospel) }), state, runtime.bibles);
     if (!isCurrent()) return false;
     const documentFragment = document.createDocumentFragment();
-    const dedicationControl = dedicationLocationControl(result, structure, state, prefix);
-    if (dedicationControl) documentFragment.appendChild(dedicationControl);
     const orationChoice = weekdayOrationControl(result, structure, state, prefix);
     if (orationChoice) documentFragment.appendChild(orationChoice);
     const contents = [];
-    const branchLocus = prefix && branch && branch.option
-      ? T.titleCase(String(branch.option).replace(/-/g, ' ')) : null;
+
 
     const uncompiled = T.massIsUncompiled(mass) ? T.uncompiledNote(mass) : null;
     if (state.options.ordinary && !result.partialReading) {
@@ -1650,18 +1346,18 @@
       if (hasOrdinaryFrame) {
         renderMissalDocument(
           documentFragment, contents, result, mass, structure, bible,
-          fragments, state, ordinary, prefix, branchLocus
+          fragments, state, ordinary, prefix
         );
       } else {
         renderUnframedMissalDocument(
           documentFragment, contents, result, mass, structure, bible,
-          fragments, state, prefix, branchLocus
+          fragments, state, prefix
         );
       }
     } else {
       (result.events || []).forEach(function (event, eventOrdinal) {
         if (event.kind === 'january-prayer') {
-          documentFragment.appendChild(januaryPrayerNode(event, state, eventOrdinal, prefix, contents, branchLocus, 'h2'));
+          documentFragment.appendChild(januaryPrayerNode(event, state, eventOrdinal, prefix, contents, null, 'h2'));
           return;
         }
 
@@ -1671,14 +1367,14 @@
             'h2', 'h4', prefix, result, eventOrdinal, false
           );
           exposeReaderLocus(choice,
-            branchLocus ? branchLocus + ' · Source alternatives' : 'Source alternatives',
+            'Propers',
             T.properChoiceLabel(event));
           documentFragment.appendChild(choice);
           contents.push({
             id: prefix + event.id,
             label: T.properChoiceLabel(event),
             element: choice,
-            group: 'Proper choices'
+            group: 'Proper of the Mass'
           });
           return;
         }
@@ -1689,43 +1385,39 @@
           fragments, state, 'h2', prefix, result);
         const unplaced = T.typedUnplacedSeat(event);
         const region = unplaced && event.seat.region === 'before-frame'
-          ? 'Before Ordinary frame' : (unplaced ? 'After Ordinary frame' : 'Propers');
-        const label = T.massPartName(event.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
-        exposeReaderLocus(section, branchLocus ? branchLocus + ' · ' + region : region, label);
+          ? 'Before Mass' : (unplaced ? 'After Mass' : 'Propers');
+        const label = T.massPartName(event.heading || event.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
+        exposeReaderLocus(section, region, label);
         documentFragment.appendChild(section);
         contents.push({
           id: prefix + event.id,
           label: label,
           element: section,
-          group: unplaced ? 'Exceptional source-order propers' : 'Proper of the Mass'
+          group: unplaced ? 'Outside the Order of Mass' : 'Proper of the Mass'
         });
       });
     }
 
+    if (window.LiturgyMemorialReadings) window.LiturgyMemorialReadings.attach({ T: T, root: documentFragment,
+      mass: mass, onChoose: function (choice) {
+        runtime.memorialReadings = { [state.civilDate]: choice };
+        renderCandidate();
+      } });
     window.TriptychSourceChoiceControls.attachMemorialPrayers({T: T, root: documentFragment,
       mass: mass, structure: structure, state: state, branch: branch, rubrics: runtime.rubrics, derived: runtime.derived, season: branch.season,
       bible: bible, fragments: fragments, load: load, bibles: runtime.bibles});
-    Shell.attachSourcePathChoices({ T: T, root: documentFragment, result: result,
-      state: state, prefix: prefix, navigate: navigate,
-      adapt: function (request) {
-        return Adapters.adaptDayReading({ request: request, derived: runtime.derived,
-          rubrics: runtime.rubrics,
-          structure: structure, ordinary: ordinary });
+    Shell.attachOtherReadings({ T: T, root: documentFragment, result: result, state: state, prefix: prefix, navigate: navigate,
+      focus: function (id) { return { kind: 'proper-choice-result', event: id }; },
+      properOf: function (event) { return sourceProper(event, structure); },
+      renderMember: function (event, heading) {
+        return renderProperMaterial(event, sourceProper(event, structure), structure, bible, fragments, state,
+          heading, prefix, result, event);
       }
     });
 
     window.TriptychSourceChoiceControls.attachPartialReading(T, documentFragment, contents, result, mass,
       id => T.missalLabel(missalRow(id)), prefix);
-    if (result.precedingService) {
-      const service = result.precedingService;
-      const link = T.el('a', null, 'Open the preceding ' + service.label);
-      link.dataset.precedingService = service.mass;
-      link.href = 'index.html' + window.location.search + '#' +
-        window.TriptychSourceChoiceControls.precedingServiceHash(service, state);
-      const line = T.el('p', 'missal-rite-source');
-      line.appendChild(link);
-      documentFragment.prepend(line);
-    }
+    window.TriptychSourceChoiceControls.attachServiceLinks(T, documentFragment, mass, structure, state, result.precedingService);
 
     const notice = result.partialReading ? null : coverageMessage(result);
     return {
@@ -1739,16 +1431,7 @@
     };
   }
 
-  function branchHeading(branch, ordinal) {
-    const heading = T.el('header', 'territorial-branch-heading');
-    const identity = T.titleCase(String(branch.option || 'universal').replace(/-/g, ' '));
-    heading.appendChild(T.el('p', 'territorial-branch-label', 'Territorial branch · ' + identity));
-    const resultTitle = T.el('h2', null,
-      branch.winner && branch.winner.name || 'Branch result unavailable');
-    resultTitle.id = 'territorial-branch-' + String(ordinal + 1).padStart(2, '0');
-    heading.appendChild(resultTitle);
-    return { node: heading, titleId: resultTitle.id, identity: identity };
-  }
+
 
   function resultHeading(row, structure) {
     const branch = row && row.branch || {};
@@ -1763,99 +1446,63 @@
         readable.length === 1 && readable[0].key === resolved.formulary &&
         readable[0].state === 'unresolved' && unsettled.length === 1 &&
         unsettled[0].scope === 'oration-owner' && course && course.name) {
-      return 'Readings for ' + course.name;
+      return { before: 'Readings for ', name: course.name, titles: course.titles };
     }
     const selected = row && row.result && row.result.request && row.result.request.selectedReadableFormulary;
     if (selected && resolved && selected.id === resolved.formulary &&
         resolved.standing !== 'said' && course && course.name &&
         readable.some(one => one.key === selected.id && one.state === resolved.standing)) {
-      return course.name;
+      return course;
     }
-    if (branch.winner && branch.winner.name) return branch.winner.name;
+    if (branch.winner && branch.winner.name) return branch.winner;
     return 'No day is settled here';
   }
 
-  function commitResultDocuments(rows, assembled, state, showWhy) {
-    const multiple = rows.length > 1;
-    const hasUnresolved = rows.some(function (row) {
-      return row.unresolved || Boolean(row.result && row.result.formularyGap) || Boolean(
-        row.result && ((row.result.unresolvedChoices || []).length ||
-          (row.result.ordinaryUnresolved || []).length ||
-          row.result.resolved && row.result.resolved.standing === 'unresolved')
-      );
-    });
+  function commitResultDocument(row, assembled, state, showWhy) {
+    const result = row.result;
+    const hasUnresolved = Boolean(row.unresolved || result && (result.formularyGap ||
+      (result.unresolvedChoices || []).length || (result.ordinaryUnresolved || []).length ||
+      result.resolved && result.resolved.standing === 'unresolved'));
     const documentFragment = document.createDocumentFragment();
-    const contents = [];
-    rows.forEach(function (row, ordinal) {
-      if (multiple) {
-        const branch = document.createElement('section');
-        branch.className = 'territorial-branch';
-        branch.dataset.territorialBranch = row.branch.option;
-        const heading = branchHeading(row.branch, ordinal);
-        if (row.result && row.result.resolved) {
-          heading.node.querySelector('h2').textContent = resultHeading(row, assembled.structure);
-          const resolved = row.result.resolved;
-          const bMass = resultMass(row.result);
-          const bForm = bMass && (bMass.forms || []).length > 1 &&
-            bMass.forms.find(function (one) { return one.id === resolved.form; });
-          if (bForm) {
-            const formMeta = T.el('p', 'entry-meta reader-form-subtitle');
-            formMeta.appendChild(window.TriptychSourceChoiceControls.dayFormTitle(T, bForm));
-            heading.node.appendChild(formMeta);
-          }
-          if (row.result.request.selectedReadableFormulary && resolved.standing && resolved.standing !== 'said') {
-            heading.node.appendChild(T.el('p', 'entry-meta', T.titleCase(resolved.standing)));
-          }
-        }
-        branch.setAttribute('aria-labelledby', heading.titleId);
-        branch.appendChild(heading.node);
-        branch.appendChild(row.fragment);
-        if (showWhy) branch.appendChild(reasoningApparatus(
-          row.branch, assembled.rubrics, assembled.structure, row.result, runtime.ordinary));
-        documentFragment.appendChild(branch);
-        row.contents.forEach(function (entry) {
-          contents.push(Object.assign({}, entry, { group: heading.identity + ' · ' + entry.group }));
-        });
-      } else {
-        documentFragment.appendChild(row.fragment);
-        if (showWhy) documentFragment.appendChild(reasoningApparatus(
-          row.branch, assembled.rubrics, assembled.structure, row.result, runtime.ordinary));
-        row.contents.forEach(function (entry) { contents.push(entry); });
-      }
-    });
+    const contents = row.contents;
+    documentFragment.appendChild(row.fragment);
+    if (showWhy) {
+      // Asked for, the explanation stands open above the Mass; Study keeps it below.
+      const why = reasoningApparatus(row.branch, assembled.rubrics);
+      why.open = runtime.mode !== 'study';
+      if (why.open) documentFragment.prepend(why);
+      else documentFragment.appendChild(why);
+    }
     window.TriptychSourceChoiceControls.replaceReading(reading, documentFragment, runtime);
     reading.setAttribute('aria-busy', 'false');
-    readerShell.setContents(contents);
+    readerShell.setContents(state.options.ordinary ? window.TriptychReaderPlace.withLandmarks(
+      contents, reading, state.edition.id, state.languages.ordinary) : contents);
 
     const missal = missalRow(state.edition.id);
-    const bible = rows[0] && rows[0].bible;
-    const formattedDate = longDate(assembled.derived.date, assembled.derived.weekday);
-    title.textContent = multiple
-      ? formattedDate + ' — Regional Observances'
-      : resultHeading(rows[0], assembled.structure);
-    dateLine.textContent = formattedDate;
-    const selected = !multiple && state.selectedReadableFormulary && rows[0].result && rows[0].result.resolved;
-    if (selected && selected.standing && selected.standing !== 'said') {
-      dateLine.textContent += ' · ' + T.titleCase(selected.standing);
+    const bible = row.bible;
+    const heading = resultHeading(row, assembled.structure);
+    const kept = window.TriptychSourceChoiceControls.nameKept(heading.name, row.branch.option);
+    const named = T.showTitle(title, kept === heading.name ? heading : { name: kept, titles: { en: kept } });
+    dateLine.textContent = longDate(assembled.derived.date, assembled.derived.weekday);
+    const selected = result && result.request.selectedReadableFormulary && result.resolved;
+    if (selected && selected.standing && ['said', 'option'].indexOf(selected.standing) < 0) {
+      dateLine.textContent += ' · ' + window.TriptychSourceChoiceControls.standingLabel(selected.standing);
     }
+    const colour = dayColour(row, selected, assembled);
+    runtime.colour = colour || null;
     dayIdentity.update({
-      canStep: true, derived: assembled.derived,
-      branch: multiple ? null : rows[0].branch,
-      result: multiple ? null : rows[0].result,
-      multiple: multiple, branchCount: rows.length,
-      structure: assembled.structure, state: state
+      canStep: true, derived: assembled.derived, colour: colour, branch: row.branch, result: result,
+      structure: assembled.structure, state: state, evening: eveningMass(assembled, state)
     });
     const metadata = [
       missal && (missal.edition || missal.label),
-      multiple ? rows.length + ' source-defined territorial results' : (rows[0].branch.option || 'Universal'),
+      window.TriptychSourceChoiceControls.regionWords(T, row.branch.option),
       bible && bible.label,
       humanLanguage(state.languages.orations) + ' orations'
     ];
     if (state.options.ordinary) {
       metadata.push(humanLanguage(state.languages.ordinary || 'en') + ' Ordinary');
-      metadata.push(selectedOrdinaryOptionLabel(
-        state, runtime.ordinary, rows.map(function (row) { return row.result; })
-      ));
+      metadata.push(selectedOrdinaryOptionLabel(state, runtime.ordinary, [result]));
     }
     commitOutcomePresentation({
       mode: runtime.mode,
@@ -1863,30 +1510,15 @@
       outcomeClass: hasUnresolved ? 'unresolved' : 'ready',
       metadata: metadata.filter(Boolean).join(' · ')
     });
-    document.title = multiple
-      ? 'Territorial results — Day — Triptych'
-      : title.textContent + ' — Day — Triptych';
+    document.title = named + ' — Day — Triptych';
     refreshDetailsAfterOutcome();
 
-    const notices = rows.flatMap(function (row) {
-      const unsettled = row.result && row.result.resolved &&
-        row.result.resolved.standing === 'unresolved' ? (row.branch.unsettled || []) : [];
-      return [row.notice].concat(unsettled.map(function (one) { return [one.what, one.why].filter(Boolean).join(': '); }));
-    }).filter(Boolean);
-    const uncompiled = rows.map(function (row) { return row.uncompiled; }).filter(Boolean);
-    // Said once for the structure every branch reads, and printed with the notices.
-    const firstResult = rows.map(function (row) { return row.result; }).find(Boolean) || null;
-    if (uncompiled.length) {
-      coverageNotice.textContent = withRecensionNotice(firstResult, multiple
-        ? 'One or more held territorial results are not fully compiled; each available portion remains identified.'
-        : uncompiled[0].textContent);
-      coverageNotice.hidden = false;
-    } else {
-      const branchNotices = Array.from(new Set(notices)).join(' ');
-      const notice = firstResult?.partialReading ? branchNotices : withRecensionNotice(firstResult, branchNotices);
-      coverageNotice.textContent = notice;
-      coverageNotice.hidden = !notice;
-    }
+    const unsettled = result && result.resolved && result.resolved.standing === 'unresolved' ? row.branch.unsettled || [] : [];
+    const said = row.uncompiled ? row.uncompiled.textContent : Array.from(new Set([row.notice].concat(
+      unsettled.map(function (one) { return [one.what, one.why].filter(Boolean).join(': '); })))).filter(Boolean).join(' ');
+    const notice = result?.partialReading && !row.uncompiled ? said : withRecensionNotice(result, said);
+    coverageNotice.textContent = notice;
+    coverageNotice.hidden = !notice;
   }
 
   function semanticNode(node, event, ordinal, prefix) {
@@ -1966,9 +1598,11 @@
       textDisplay: state.textDisplay,
       translationWitness: state.languages.translationWitness || null,
       heading: heading,
-      cycle: event.selected && event.selected.cycle || null,
+      cycle: event.selected && event.selected.cycle || null, dated: true,
       frameNote: event.seat && event.seat.frameNote,
+      partName: event.of_name ? event.editionSlotLabel : event.heading || null, partOf: event.of_name || null,
       lessonPreparation: event.seat && event.seat.lessonPreparation,
+      unsaid: event.unsaid || null,
       orationGroups: event.orationGroups || null, executionSource: event.executionSource || null, nameExecution: event.nameExecution || null,
       conclusionExecution: event.conclusionExecution || null, sourceLocalActorOffer: event.sourceLocalActorOffer || null, orationContext: event.orationContext || null, eventId: event.id, structure: structure
     });
@@ -2054,13 +1688,14 @@
           rubrics: runtime.rubrics,
           structure: structure, ordinary: runtime.ordinary });
       },
-      renderMember: function (member) {
+      properOf: function (member) { return sourceProper(member, structure); },
+      renderMember: function (member, own) {
         const proper = sourceProper(member, structure);
         if (!proper || T.isPlaceholder(proper)) {
           throw new Error('Proper choice member has no production Proper at ' + member.id);
         }
         return renderProperMaterial(member, proper, structure, bible, fragments, state,
-          memberHeading, prefix, result, event);
+          own || memberHeading, prefix, result, event);
       }
     });
   }
@@ -2084,7 +1719,7 @@
   }
 
   function renderUnframedMissalDocument(fragment, contents, result, mass, structure,
-      bible, fragments, state, prefix, branchLocus) {
+      bible, fragments, state, prefix) {
     const coverage = nonFullOrdinaryFrameCoverage(result, state);
     if ((result.events || []).some(function (event) {
       return ['proper', 'proper-choice'].indexOf(event.kind) < 0;
@@ -2101,14 +1736,14 @@
           'h2', 'h4', prefix, result, eventOrdinal, false
         );
         exposeReaderLocus(choice,
-          branchLocus ? branchLocus + ' · Unframed source rite' : 'Unframed source rite',
+          'Propers',
           T.properChoiceLabel(event));
         fragment.appendChild(choice);
         contents.push({
           id: prefix + event.id,
           label: T.properChoiceLabel(event),
           element: choice,
-          group: 'Proper choices'
+          group: 'Proper of the Mass'
         });
         (event.options || []).forEach(function (option) {
           (option.events || []).forEach(function (member) { properIds.push(member.id); });
@@ -2122,13 +1757,13 @@
       if (event.seat && event.seat.placement === 'unseated' && !T.typedUnplacedSeat(event)) {
         throw new Error('a source Proper has an invalid unseated disposition: ' + event.id);
       }
-      const label = T.massPartName(event.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
+      const label = T.massPartName(event.heading || event.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
       const node = exposeReaderLocus(
         renderProperEvent(
           event, proper, eventOrdinal, structure, bible, fragments,
           state, 'h2', prefix, result
         ),
-        branchLocus ? branchLocus + ' · Unframed source rite' : 'Unframed source rite',
+        'Propers',
         label
       );
       fragment.appendChild(node);
@@ -2137,7 +1772,7 @@
         label: label,
         element: node,
         group: T.typedUnplacedSeat(event)
-          ? 'Exceptional source-order propers' : 'Appointed propers'
+          ? 'Outside the Order of Mass' : 'Appointed propers'
       });
       properIds.push(event.id);
     });
@@ -2184,7 +1819,7 @@
     });
   }
 
-  function renderMissalDocument(fragment, contents, result, mass, structure, bible, fragments, state, ordinary, prefix, branchLocus) {
+  function renderMissalDocument(fragment, contents, result, mass, structure, bible, fragments, state, ordinary, prefix) {
     if (!ordinary) throw new Error('the selected edition has no production Ordinary to render');
     assertMissalProperPlacements(result.events || []);
     const opening = T.riteOpeningLink(mass, result.resolved.form);
@@ -2194,15 +1829,19 @@
     OrdinaryRenderer.configure({
       ordinaryLang: state.languages.ordinary || null, textDisplay: state.textDisplay || 'selected',
       variants: state.options && state.options.legitimate || {},
-      why: false
+      why: false, dated: true
     });
 
     const groups = ordinaryVariantGroups(ordinary, [result]);
-    const sections = new Map();
+    const sections = T.ordinarySectionIndex(ordinary);
     const elements = T.ordinaryElementIndex(ordinary);
+    const rite = {
+      calendar: state.edition.id, mass: result.resolved.formulary,
+      formId: result.resolved.form || (mass && !mass.forms?.length ? 'main' : null)
+    };
+    const ownDivisions = (window.OrdinarySeating.specialMassFrame(ordinary, rite) || {}).sections;
     const groupSections = new Map();
     (ordinary.sections || []).forEach(function (section) {
-      sections.set(section.key, section);
       (section.elements || []).forEach(function (element) {
         groups.forEach(function (group) {
           const owns = (element.alternatives || []).some(function (alternative) {
@@ -2232,24 +1871,27 @@
     const ordinals = new Map((result.events || []).map(function (event, ordinal) {
       return [event.id, ordinal];
     }));
+    // This Mass may have another name for a section than the Order of Mass.
+    const sectionName = function (section) {
+      const event = (result.events || []).find(function (one) { return one.id === 'ordinary-section/' + section.key; });
+      return event && event.name || section.name;
+    };
     let currentDivision = null;
-    function namedDivision(name) {
-      return branchLocus ? branchLocus + ' · ' + name : name;
-    }
-    const frameEvents = (result.events || []).map(function (event) {
+    const frameEvents = OrdinaryRenderer.nestGroups((result.events || []).map(function (event) {
       if (event.kind === 'january-prayer') return Object.assign({}, event, {kind: 'proper', januaryEvent: event});
       return event.kind === 'proper-choice'
         ? Object.assign({}, event, { kind: 'proper', properChoiceEvent: event }) : event;
-    });
-    const frame = OrdinaryRenderer.renderSemanticFrame(frameEvents, {
+    }), window.OrdinarySeating.occasionGroups(ordinary));
+    let statements = 0;
+    const presenters = {
       section: function (event) {
         const ordinal = ordinals.get(event.id);
         const raw = sections.get(event.id.replace(/^ordinary-section\//, ''));
         if (!raw) throw new Error('production Ordinary section is missing for ' + event.id);
-        currentDivision = T.massPartName(raw.name, state.languages.ordinary);
+        currentDivision = T.massPartName(sectionName(raw), state.languages.ordinary);
         const node = exposeReaderLocus(
           semanticNode(T.el('h2', 'mass-subheading ordinary-division', currentDivision), event, ordinal, prefix),
-          namedDivision(currentDivision), null
+          currentDivision, null
         );
         sectionNodes.set(raw.key, node);
         contents.push({ id: prefix + event.id, label: currentDivision, element: node, group: currentDivision });
@@ -2259,10 +1901,10 @@
         const ordinal = ordinals.get(event.id);
         const raw = elements.get(event.id.replace(/^ordinary-element\//, ''));
         if (!raw) throw new Error('production Ordinary element is missing for ' + event.id);
-        const element = window.OrdinarySeating.appointedFormularyElement(raw, ordinary, {
-          calendar: state.edition.id, mass: result.resolved.formulary,
-          formId: result.resolved.form || (mass && !mass.forms?.length ? 'main' : null)
-        });
+        const element = window.OrdinarySeating.appointedFormularyElement(raw, ordinary, rite, {
+          date: runtime.derived.date,
+          anchors: runtime.derived.liturgicalYear && runtime.derived.liturgicalYear.anchors || null
+        }, event.said || null);
         const node = exposeReaderLocus(
           semanticNode(
             composeInstrumentAbsences(OrdinaryRenderer.renderElement(element, ordinary, undefined,
@@ -2271,7 +1913,7 @@
             ordinal,
             prefix
           ),
-          namedDivision(currentDivision || ordinary.title || 'Order of Mass'),
+          currentDivision || ordinary.title || 'Order of Mass',
           T.massPartName(raw.name || null, state.languages.ordinary)
         );
         const localGroups = groups.filter(function (group) {
@@ -2306,9 +1948,15 @@
         return node;
       },
       proper: function (event) {
+        if (event.items) {
+          return OrdinaryRenderer.renderStatement(event.group,
+            OrdinaryRenderer.renderSemanticFrame(event.items, presenters),
+            (prefix || '').replace(/\W+/g, '-') + 'order-when-' + (statements += 1), folds,
+            function () { readerShell.refreshLocation(); });
+        }
         const ordinal = ordinals.get(event.id);
         if (event.januaryEvent) return januaryPrayerNode(event.januaryEvent, state, ordinal, prefix, contents,
-          namedDivision(currentDivision || 'Proper of the Mass'), 'h3');
+          currentDivision || 'Proper of the Mass', 'h3');
         if (event.properChoiceEvent) {
           const choiceEvent = event.properChoiceEvent;
           const node = exposeReaderLocus(
@@ -2316,14 +1964,14 @@
               choiceEvent, mass, structure, bible, fragments, state,
               'h3', 'h5', prefix, result, ordinal, true
             ),
-            namedDivision(currentDivision || ordinary.title || 'Order of Mass'),
+            currentDivision || ordinary.title || 'Order of Mass',
             T.properChoiceLabel(choiceEvent)
           );
           contents.push({
             id: prefix + choiceEvent.id,
             label: T.properChoiceLabel(choiceEvent),
             element: node,
-            group: currentDivision || 'Proper choices'
+            group: currentDivision || 'Proper of the Mass'
           });
           return node;
         }
@@ -2332,26 +1980,30 @@
           throw new Error('semantic Proper event has no production Proper at ' + event.id);
         }
         const anchor = event.seat && event.seat.anchor || '';
-        const seatedSection = sections.get(anchor.split('/')[0]);
+        const seatedSection = !ownDivisions && (ordinary.sections || []).find(function (section) {
+          return (section.elements || []).some(function (element) { return element.key === anchor; });
+        });
         const unplaced = T.typedUnplacedSeat(event);
-        const unplacedDivision = unplaced && event.seat.region === 'before-frame'
-          ? 'Before the Ordinary frame' : (unplaced ? 'After the Ordinary frame' : null);
-        const label = T.massPartName(event.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
+        // The rites of a Vigil stand before the first heading of the Mass, though they are seated in it.
+        const unplacedDivision = unplaced && event.seat.region === 'before-frame' || currentDivision === null
+          ? 'Before Mass' : (unplaced ? 'After Mass' : null);
+        const label = T.massPartName(event.heading || event.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
         const node = exposeReaderLocus(
           renderProperEvent(event, proper, ordinal, structure, bible, fragments, state, 'h3', prefix, result),
-          namedDivision(unplacedDivision || seatedSection && T.massPartName(seatedSection.name, state.languages.ordinary) ||
-            currentDivision || 'Appointed propers'),
+          unplacedDivision || seatedSection && T.massPartName(sectionName(seatedSection), state.languages.ordinary) ||
+            currentDivision || 'Appointed propers',
           label
         );
         contents.push({
           id: prefix + event.id,
           label: label,
           element: node,
-          group: unplaced ? 'Exceptional source-order propers' : (currentDivision || 'Appointed propers')
+          group: unplaced ? 'Outside the Order of Mass' : (currentDivision || 'Appointed propers')
         });
         return node;
       }
-    });
+    };
+    const frame = OrdinaryRenderer.renderSemanticFrame(frameEvents, presenters);
 
     const tails = new Map();
     groups.filter(function (group) {
@@ -2379,7 +2031,7 @@
       throw new Error('the production semantic stream duplicated an appointed Proper');
     }
     fragment.appendChild(frame);
-    fragment.appendChild(OrdinaryRenderer.ordinaryPreamble(ordinary));
+    fragment.appendChild(OrdinaryRenderer.ordinaryPreamble(ordinary, result.events));
   }
 
   function renderOrdinaryChoice(group, selected, prefix, ordinary, state, structure, sectionKey) {
@@ -2452,7 +2104,7 @@
       });
       label.appendChild(input);
       label.appendChild(document.createTextNode(option.name + (
-        applicability === 'unresolved' ? ' — applicability unresolved' :
+        applicability === 'unresolved' ? ' — not settled for this day' :
           applicability === 'inapplicable' ? ' — not appointed here' : ''
       )));
       options.appendChild(label);
@@ -2460,7 +2112,7 @@
     fieldset.appendChild(options);
     if (selectedApplicability === 'unresolved') {
       const notice = T.el('p', 'ordinary-choice-note',
-        'This selected option has unresolved applicability here, so its text is not shown.');
+        'It is not settled whether this is said on this day, so its text is not shown.');
       notice.dataset.ordinaryApplicability = 'unresolved';
       fieldset.appendChild(notice);
     }
@@ -2471,8 +2123,10 @@
     const pending = {
       location: runtime.pendingLocation,
       modeFocus: runtime.pendingModeFocus,
-      focus: runtime.pendingFocus
+      focus: runtime.pendingFocus,
+      recalled: runtime.pendingRecalled === true
     };
+    runtime.pendingRecalled = false;
     runtime.pendingLocation = null;
     runtime.pendingModeFocus = false;
     runtime.pendingFocus = null;
@@ -2483,44 +2137,52 @@
   async function renderCandidate() {
     const serial = ++runtime.serial;
     const pendingNavigation = takePendingNavigation();
-    const pendingPreferences = runtime.pendingPreferences;
-    runtime.pendingPreferences = false;
     const modeStartedAt = runtime.modeStartedAt;
     runtime.modeStartedAt = null;
-    const initialParsed = Contract.parseLegacy('day', window.location.hash, { variantKeys: [] });
+    const initialParsed = parseAddress([]);
     const requestedMode = requestedModeOf(initialParsed);
-    if (readerShell.openSurface()) readerShell.close({ restoreFocus: false });
-    clearSelectionState('loading');
     window.dayReaderReady = false;
     window.dayReaderDebug.ready = false;
     window.dayReaderDebug.error = null;
+    window.dayReaderDebug.committedRender = null;
+    // The Mass on screen stays there until its replacement is ready.
+    if (place.begin()) populateDateSurface();
+    else {
+      if (readerShell.openSurface()) readerShell.close({ restoreFocus: false });
+      clearSelectionState('loading');
+      reading.setAttribute('aria-busy', 'true');
+      reading.replaceChildren(T.el('p', 'placeholder', 'Loading the Mass…'));
+      readerShell.setContents([]);
+      T.showTitle(title, 'Loading the Mass…');
+      document.title = 'Day — Triptych';
+      dateLine.textContent = '';
+      commitOutcomePresentation({
+        mode: requestedMode,
+        outcome: 'loading',
+        outcomeClass: 'loading',
+        metadata: outcomeMetadata(requestedMode, 'loading')
+      });
+      coverageNotice.textContent = '';
+      coverageNotice.hidden = true;
+      resetDateSurface();
+      detailsBody.replaceChildren(T.el('p', 'surface-note', 'Details load when this surface is opened.'));
+    }
     window.dayReaderDebug.state = null;
     window.dayReaderDebug.semantic = null;
     window.dayReaderDebug.deferred = [];
-    window.dayReaderDebug.committedRender = null;
-    reading.setAttribute('aria-busy', 'true');
-    reading.replaceChildren(T.el('p', 'placeholder', 'Loading Day selection…'));
-    readerShell.setContents([]);
-    title.textContent = 'Loading Day selection';
-    document.title = 'Day — Triptych';
-    dateLine.textContent = '';
-    commitOutcomePresentation({
-      mode: requestedMode,
-      outcome: 'loading',
-      outcomeClass: 'loading',
-      metadata: outcomeMetadata(requestedMode, 'loading')
-    });
-    coverageNotice.textContent = '';
-    coverageNotice.hidden = true;
-    resetDateSurface();
-    detailsBody.replaceChildren(T.el('p', 'surface-note', 'Details load when this surface is opened.'));
+    window.dayReaderDebug.outcome = 'loading';
 
     try {
       const manifests = await loadManifests();
       if (serial !== runtime.serial) return;
       const keys = variantKeys(manifests.ordinaryIndex);
-      const parsed = Contract.parseLegacy('day', window.location.hash, { variantKeys: keys });
+      const parsed = place.withoutFragments(parseAddress(keys));
       const remembered = rememberedPreferences();
+      if (requestedMode === 'compare') {
+        await window.TriptychReaderOptionalRuntime?.compare();
+        if (serial !== runtime.serial) return;
+        DayCompare = window.TriptychDayCompare;
+      }
       const preliminary = preflightSelection(parsed, manifests, remembered);
       if (!preliminary.ok) {
         renderFailure(preliminary.errors, { mode: requestedMode });
@@ -2536,8 +2198,18 @@
       }
       const assembled = await assemble(parsed, manifests, preliminary);
       if (serial !== runtime.serial) return;
+      window.dayReaderDebug.observances = { offered: Adapters.observances(assembled.derived),
+        today: Adapters.observances(assembled.derived, true) };
 
-      const normalized = Contract.normalizeLegacy(parsed, {
+      const settle = function (address) {
+        return Contract.withObservances(address,
+          Preferences ? Preferences.read(window) : {}, Adapters.observances(assembled.derived, true),
+          assembled.derived.options);
+      };
+      const normalized = Contract.normalizeLegacy(requestedMode === 'compare' && assembled.peerDerived
+        ? DayCompare.settlePlace(parsed, { derived: assembled.derived, peerDerived: assembled.peerDerived,
+          Adapters: Adapters, settle: settle })
+        : settle(parsed), {
         context: assembled.context,
         remembered: remembered,
         defaults: Object.assign({
@@ -2576,20 +2248,27 @@
       await window.TriptychReaderOptionalRuntime?.forState(normalized.state);
       if (serial !== runtime.serial) return;
       OrdinaryRenderer = window.TriptychOrdinaryRenderer;
+      window.dayReaderDebug.occasions = (manifests.ordinaryIndex.calendars || [])
+        .filter(function (row) { return row.calendar === normalized.state.edition.id; })
+        .flatMap(function (row) { return row.occasions || []; });
+      runtime.result = null;
+      runtime.compareView = null;
       runtime.normalized = normalized;
       runtime.derived = assembled.derived;
+      runtime.colour = null;
       runtime.rubrics = assembled.rubrics;
       runtime.structure = assembled.structure;
+      T.useTitles(assembled.structure, normalized.state);
       runtime.mode = normalized.state.requestedMode;
       runtime.ordinary = assembled.ordinary;
-      runtime.branch = assembled.derived.options.length === 1 ? assembled.derived.options[0] : null;
+      runtime.branch = Adapters.regionalBranch(normalized.state, assembled.derived.options);
       runtime.branches = [];
       runtime.deferred = [];
       window.dayReaderDebug.state = normalized.state;
       window.dayReaderDebug.deferred = runtime.deferred.slice();
       window.dayReaderDebug.legacy = normalized.legacy;
       if (!pendingNavigation.location && normalized.state.semanticLocation) {
-        pendingNavigation.location = {
+        pendingNavigation.linked = {
           kind: 'event', id: normalized.state.semanticLocation.eventId
         };
       }
@@ -2601,12 +2280,15 @@
       }
 
       if (runtime.mode === 'compare') {
+        pendingNavigation.location = pendingNavigation.location || pendingNavigation.linked;
+        place.beforeSwap();
         await DayCompare.present({ state: normalized.state, assembled: assembled,
           runtime: runtime, load: load, readerShell: readerShell,
           isCurrent: function () { return serial === runtime.serial; },
-          pendingNavigation: pendingNavigation, pendingPreferences: pendingPreferences,
+          pendingNavigation: pendingNavigation, navigate: navigate,
+          choiceDocument: unresolvedChoiceDocument,
           modeStartedAt: modeStartedAt, longDate: longDate,
-          renderFailure: renderFailure, savePreferences: savePreferences,
+          renderFailure: renderFailure,
           populateDateSurface: populateDateSurface,
           restorePendingNavigation: restorePendingNavigation,
           commitOutcomePresentation: commitOutcomePresentation,
@@ -2614,121 +2296,52 @@
         return;
       }
 
-      const multiple = assembled.derived.options.length > 1;
-      const rendered = [];
-      let branchFailures = 0;
-      const branchErrors = [];
-      try {
-        const tasks = [];
-        const { rubrics, derived, structure } = assembled;
-        for (let branchIndex = 0; branchIndex < assembled.derived.options.length; branchIndex += 1) {
-          const branch = derived.options[branchIndex];
-          tasks.push((async () => {
-            const branchState = Adapters.dayBranchRequest(normalized.state, branch, assembled.derived.options);
-            const prefix = locationPrefix(branch, multiple);
-            try {
-              const result = Adapters.adaptDayReading({ rubrics, request: branchState, derived, structure, ordinary: runtime.ordinary });
-              if (result.formularyGap) return { ok: true, row: window.TriptychSourceChoiceControls.formularyGapDocument(
-                T, result, branch, prefix, bibleRow(branchState.bible.id), resultMass(result), readDaySelection) };
-              if (primaryDayChoice(result, branch)) return { ok: true, row: { branch, result, prefix, state: branchState, unresolved: true } };
-              if (!result.resolved) throw new Error('the production result leaves its formulary unresolved');
-              const row = await buildResultDocument(result, structure, branch,
-                { state: branchState, mode: runtime.mode, ordinary: runtime.ordinary, locationPrefix: prefix },
-                () => serial === runtime.serial);
-              if (!row || serial !== runtime.serial) return { superseded: true };
-              row.prefix = prefix; row.state = branchState;
-              return { ok: true, row };
-            } catch (error) {
-              return { ok: false, error, row: failedBranchDocument(branch, prefix, error) };
-            }
-          })());
-        }
-        const rows = await Promise.all(tasks);
-        if (serial !== runtime.serial || rows.some(e => e.superseded)) return;
-        for (const entry of rows) {
-          if (!entry.ok) { branchFailures += 1; branchErrors.push(entry.error); }
-          rendered.push(entry.row);
-        }
-      } catch (error) {
-        if (serial !== runtime.serial) return;
-        renderFailure([{ code: 'candidate-unrenderable', path: '', message: String(error.message || error) }], {
-          mode: runtime.mode,
-          outcome: 'unrenderable',
-          outcomeClass: 'unrenderable',
-          preserveSelection: true,
-          heading: 'This valid Day selection cannot be rendered',
-          explanation: 'The reader stopped rather than inventing a missing resource, semantic seat, option, or liturgical text.'
-        });
-        return;
+      // One place keeps one day: the others stay a link away in its heading.
+      const { rubrics, derived, structure } = assembled;
+      const branch = runtime.branch;
+      const branchState = Adapters.dayPageRequest(normalized.state, branch, derived.options);
+      const prefix = locationPrefix(branch, derived.options.length > 1);
+      const result = Adapters.adaptDayPage({ rubrics, request: branchState, derived, structure, ordinary: runtime.ordinary });
+      let row;
+      if (result.formularyGap) row = window.TriptychSourceChoiceControls.formularyGapDocument(
+        T, result, branch, prefix, bibleRow(branchState.bible.id), resultMass(result), readDaySelection);
+      else if (primaryDayChoice(result, branch)) row = { branch, result, unresolved: true };
+      else if (!result.resolved) throw new Error('the production result leaves its formulary unresolved');
+      else row = await buildResultDocument(result, structure, branch,
+        { state: branchState, mode: runtime.mode, ordinary: runtime.ordinary, locationPrefix: prefix },
+        () => serial === runtime.serial);
+      if (!row || serial !== runtime.serial) return;
+      row.prefix = prefix;
+      row.state = branchState;
+      place.beforeSwap();
+      runtime.branches = [{ branch: branch, result: result, prefix: prefix }];
+      runtime.result = result;
+      if (row.unresolved && runtime.mode !== 'study') {
+        commitUnresolvedChoice(result, branch, assembled, normalized.state);
+      } else {
+        keepChosenMass(normalized.state);
+        if (row.unresolved) Object.assign(row, unresolvedBranchDocument(result, branch, structure, prefix));
+        if (runtime.mode === 'study' && row.fragment) DayStudy.attach(row);
+        commitResultDocument(row, assembled, normalized.state,
+          Boolean(normalized.state.apparatus && normalized.state.apparatus.why) || runtime.mode === 'study');
       }
-      if (!rendered.length || serial !== runtime.serial) return;
-      if (branchFailures === rendered.length) {
-        throw branchErrors[0];
-      }
-      const unresolved = rendered.filter(function (row) { return row.unresolved; });
-      if (unresolved.length) {
-        if (rendered.length === 1 && !branchFailures && runtime.mode !== 'study') {
-          runtime.branches = [{
-            branch: unresolved[0].branch,
-            result: unresolved[0].result,
-            prefix: unresolved[0].prefix
-          }];
-          runtime.branch = unresolved[0].branch;
-          runtime.result = unresolved[0].result;
-          commitUnresolvedChoice(
-            unresolved[0].result, unresolved[0].branch, assembled, normalized.state
-          );
-          populateDateSurface();
-          window.dayReaderDebug.semantic = semanticProjection(unresolved[0].result);
-          restorePendingNavigation(pendingNavigation);
-          if (pendingPreferences) savePreferences(normalized.state);
-          if (modeStartedAt !== null) {
-            window.dayReaderDebug.lastModeSwitchMs = performance.now() - modeStartedAt;
-          }
-          return;
-        }
-        unresolved.forEach(function (row) {
-          Object.assign(row, unresolvedBranchDocument(
-            row.result, row.branch, assembled.structure, row.prefix
-          ));
-        });
-      }
-      if (runtime.mode === 'study') rendered.forEach(function (row) {
-        if (row.result && row.fragment) DayStudy.attach(row);
-      });
-      runtime.branches = rendered.map(function (row) {
-        return { branch: row.branch, result: row.result, prefix: row.prefix };
-      });
-      runtime.branch = multiple ? null : rendered[0].branch;
-      runtime.result = multiple ? null : rendered[0].result;
-      commitResultDocuments(
-        rendered, assembled, normalized.state,
-        Boolean(normalized.state.apparatus && normalized.state.apparatus.why) || runtime.mode === 'study'
-      );
       populateDateSurface();
-      window.dayReaderDebug.semantic = multiple
-        ? rendered.map(function (row) {
-          return {
-            territory: row.branch.option,
-            prefix: row.prefix,
-            document: semanticProjection(row.result)
-          };
-        })
-        : semanticProjection(rendered[0].result);
+      window.dayReaderDebug.semantic = semanticProjection(result);
       restorePendingNavigation(pendingNavigation);
-      if (pendingPreferences) savePreferences(normalized.state);
       if (modeStartedAt !== null) {
         window.dayReaderDebug.lastModeSwitchMs = performance.now() - modeStartedAt;
       }
     } catch (error) {
       if (serial !== runtime.serial) return;
+      if (error.refusal) { renderFailure(error.refusal, { mode: requestedMode }); return; }
+      if (place.keepAfterFailure(error)) return;
       renderFailure([{ code: 'candidate-load', path: '', message: String(error.message || error) }], {
         mode: requestedMode,
         outcome: 'unrenderable',
         outcomeClass: 'unrenderable',
         preserveSelection: Boolean(runtime.normalized),
-        heading: 'The Day reader could not load this selection',
-        explanation: 'The requested mode is valid, but the reader could not obtain a required production resource and did not substitute another one.'
+        load: error,
+        explanation: 'Part of this page could not be loaded. Nothing else was put in its place.'
       });
     } finally {
       if (serial === runtime.serial) {
@@ -2777,13 +2390,19 @@
       if (key === 'form' && !scope.form && next === 'main') return false;
       return next !== scope[key];
     });
-    if (scopeChanged) runtime.dedicationAttestation = null;
     if (!Object.prototype.hasOwnProperty.call(updates, 'oration-mass') &&
         scopeChanged) removals = (removals || []).concat(['oration-mass', 'oration-territory']);
+    // The Mass chosen in the second missal belongs to that missal, day and place.
+    const asked = new URLSearchParams(window.location.hash.slice(1));
+    if (updates.mode && updates.mode !== 'compare' || ['date', 'missal', 'peer-missal', 'territory'].some(function (key) {
+      return Object.prototype.hasOwnProperty.call(updates, key) && (updates[key] || '') !== (asked.get(key) || '');
+    })) removals = (removals || []).concat(['peer-mass', 'peer-form']);
     const navigation = arguments.length > 2 && arguments[2] || {};
-    runtime.pendingPreferences = navigation.rememberPreferences === true;
+    if (Preferences) Preferences.rememberChange(window, updates, state);
     const currentLocation = readerShell.captureSemanticLocation();
-    history.replaceState(
+    // An address whose Mass never appeared is not a place to come back to.
+    const unseen = place.unseen() === true;
+    if (!unseen) history.replaceState(
       Object.assign({}, history.state || {}, { dayReaderLocation: currentLocation }),
       '', window.location.href
     );
@@ -2802,7 +2421,7 @@
     const hash = hashWith(updates, (removals || []).concat(
       (updates.mode || runtime.mode) === 'study' ? [] : ['ordinary']));
     const route = Contract.canonicalRoute('day', window.location.pathname);
-    history.pushState(Object.assign({}, history.state || {}, {
+    history[unseen ? 'replaceState' : 'pushState'](Object.assign({}, history.state || {}, {
       dayReaderLocation: runtime.pendingLocation
     }), '',
       route + window.location.search + hash);
@@ -2828,7 +2447,7 @@
     if (at < 0) return { kind: 'top', id: null };
     let best = null;
     rows.forEach(function (event, index) {
-      if (event.kind !== 'proper') return;
+      if (event.kind !== 'proper' || /^last-gospel\//.test(event.id)) return;
       const distance = Math.abs(index - at);
       if (!best || distance < best.distance || (distance === best.distance && index < best.index)) {
         best = { id: event.id, distance: distance, index: index };
@@ -2873,7 +2492,14 @@
           input.value === held.focus.option && input.checked;
       }) || null;
     }
-    if (held.location) {
+    // A part asked for inside a closed fold opens it.
+    const asked = (held.location || held.linked || {}).id;
+    const folded = asked && Array.from(reading.querySelectorAll('.order-fold [data-semantic-location]'))
+      .find(function (node) { return node.dataset.semanticLocation === asked; });
+    if (folded) folded.closest('.order-fold').open = true;
+    const settled = place.settle({ asked: held.location, back: held.recalled, linked: held.linked });
+    if (!held.location) held.location = held.linked;
+    if (!settled && held.location) {
       const restored = readerShell.restoreSemanticLocation(held.location);
       if (!restored && optionTarget) {
         const fieldset = optionTarget.closest('[data-option-group]');
@@ -2905,10 +2531,24 @@
     } else if (held.modeFocus) {
       modeAction.focus({ preventScroll: true });
     }
+    openExplanation();
+  }
+
+  /** “Why this Mass” was just asked for: show it, and take the reader to it. */
+  let explained = false;
+  function openExplanation() {
+    const wanted = Boolean(runtime.normalized && runtime.normalized.state.apparatus.why);
+    const details = wanted && !explained && runtime.mode !== 'study' && place.shown() && window.dayReaderDebug.renders > 0 &&
+      reading.querySelector('.day-reasoning');
+    explained = wanted;
+    if (!details) return;
+    if (readerShell.openSurface()) readerShell.close({ restoreFocus: false, restoreScroll: false });
+    place.goTo(details, details.querySelector('summary'));
   }
 
   dateForm.addEventListener('submit', function (event) {
     event.preventDefault();
+    if (!dateControls.whole()) return;
     const previous = runtime.normalized && runtime.normalized.state;
     const hasFormControl = massFormField && !massFormField.hidden;
     const resolved = runtime.result && runtime.result.resolved;
@@ -2954,9 +2594,9 @@
     if (changedEdition) removals.push.apply(removals,
       variantKeys(runtime.manifests && runtime.manifests.ordinaryIndex));
     readerShell.close({ restoreFocus: false });
-    navigate(updates, removals, Object.assign({ rememberPreferences: true }, changedForm ? {
+    navigate(updates, removals, changedForm ? {
       location: { kind: 'top', id: null }, focus: { kind: 'day-choice-result' }
-    } : {}));
+    } : {});
   });
 
   document.getElementById('previous-date').addEventListener('click', function () { stepDate(-1); });
@@ -2972,7 +2612,7 @@
       window.dayReaderDebug.modeSwitches += 1;
       runtime.modeStartedAt = performance.now();
     } });
-  if (DayCompare) DayCompare.bindControls({
+  window.TriptychReaderOptionalRuntime?.bindCompare({
     runtime: runtime, T: T, Model: Model, load: load,
     readerShell: readerShell, navigate: navigate, variantKeys: variantKeys,
     onModeSwitch: function () {
@@ -2983,12 +2623,12 @@
   /* Contents writes the semantic location without a rerender. */
   function writeContentsLocation(id) {
     const normalized = runtime.normalized;
-    if (!normalized || ['ready', 'unresolved'].indexOf(runtime.outcome) < 0) return;
+    if (!normalized || place.isBusy() || ['ready', 'unresolved'].indexOf(runtime.outcome) < 0) return;
     const node = Array.from(reading.querySelectorAll('[data-semantic-event-id]')).find(function (row) {
       return row.dataset.semanticLocation === id;
     });
     const event = node && node.dataset.semanticEventId;
-    if (runtime.mode === 'compare' && /^compare\/proper\//.test(id) ||
+    if (runtime.mode === 'compare' && /^compare\/(?:proper|part)\//.test(id) ||
         event && (normalized.state.options.ordinary || /^proper(?:-choice)?\//.test(event))) {
       normalized.state.semanticLocation = { eventId: id };
     } else delete normalized.state.semanticLocation;
@@ -3007,10 +2647,12 @@
     }, 0);
   }
   window.addEventListener('popstate', function (event) {
+    if (!place || place.ignoresAddress()) return;
     const hasLocation = event.state &&
       Object.prototype.hasOwnProperty.call(event.state, 'dayReaderLocation');
     runtime.pendingLocation = hasLocation
       ? event.state.dayReaderLocation : null;
+    runtime.pendingRecalled = Boolean(event.state);
     runtime.pendingModeFocus = false;
     runtime.pendingFocus = null;
     window.dayReaderDebug.pendingNavigation = {
@@ -3021,12 +2663,33 @@
     scheduleHistoryRender();
   });
   window.addEventListener('hashchange', function () {
-    if (!window.dayReaderDebug.ready) return;
+    if (!place || !window.dayReaderDebug.ready || place.ignoresAddress()) return;
     scheduleHistoryRender();
   });
 
   T.setInlineNotice(
     'No data root could be reached at "' + T.dataRoot + '", so the Day reader has nothing to derive from.'
   );
-  renderCandidate();
+  function start() {
+    if (!window.TriptychReaderPlace) { moduleFailure(); return; }
+    place = window.TriptychReaderPlace.create({
+      T: T, Contract: Contract, entrance: 'day', shell: readerShell, shellRoot: shellRoot,
+      reading: reading, runtime: runtime, debug: window.dayReaderDebug, render: renderCandidate,
+      homeLabel: 'Open today with my settings',
+      variantKeys: function () { return variantKeys(runtime.manifests && runtime.manifests.ordinaryIndex); },
+      title: function () { return title.textContent; },
+      announcement: function () {
+        return [dateLine.textContent, title.textContent, modeLabel(runtime.mode)].filter(Boolean).join('. ') + '.';
+      },
+      describe: function (hash) {
+        const date = new URLSearchParams(hash.replace(/^#/, '')).get('date');
+        return Contract.strictDate(date) ? longDate(date, Model.weekdayOf(date)) : '';
+      },
+      sync: populateDateSurface
+    });
+    renderCandidate();
+  }
+  // Retained pages predate this module's script line.
+  if (window.TriptychReaderPlace) start();
+  else import('./reader-place.js').then(start, start);
 }());

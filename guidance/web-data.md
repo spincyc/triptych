@@ -290,38 +290,121 @@ at once, so it belongs in one coherent change rather than in pieces.
 inside it, never at the shape of one view of it, and everything is collapsed by
 default so the payload is usually never fetched at all.
 
-The catena is the worked example and the measurement is the argument. Its book
-file was 605,923 bytes — 459,992 of prose from thirteen fragments that all sit
-on Genesis 1, and 138,665 of leads about the other forty-nine chapters — and the
-browser fetched the whole of it to render any chapter. A reader on Genesis 40
-downloaded 606 KB to be told nothing is held there. It is now two layers:
+The catena is the worked example and the measurement is the argument. A reader
+wants one chapter, and then a few passages of it, so those are the two cuts:
 
-| Layer | Addressed by | Holds |
+| File under `structure/catena/` | Addressed by | Holds |
 | --- | --- | --- |
-| `<NN-book>/<chapter>.json` | the chapter | who comments here, and what is led to, refused or blocked. **No prose.** |
-| `text/<passage_id>.json` | the fragment | one fragment's words, and the apparatus explaining them |
+| `chapters/<NN-book>/<CCC>.json.gz` | the chapter | who comments here, each English version's opening words, and what is led to, refused or blocked |
+| `parts/<NN-book>/<CCC>-<n>.json.gz` | the passage's home chapter | the words of some passages, and the apparatus explaining them |
 
-Measured on Genesis after the split: the median chapter spine is 2,887 bytes and
-the worst is 15,107; Genesis 40 is 2,745 bytes against 605,923, which is 0.45%
-of what it was. Opening one fragment costs a median 26,925 bytes and at worst
-203,349 — paid only by the reader who opens it.
+`_catena_products.py` makes both cuts and states every limit: a chapter is at
+most 240 KB on the wire and a part at most 256 KB, and the build stops at a file
+over its limit. One file per book was tried first and cost a reader of Psalm 1
+the whole Psalter. Splitting the words from their apparatus was tried too; each
+opened passage then cost two requests into two hashed buckets, most of whose
+contents belonged to other books.
 
-The two addressings are the point, not an inconsistency. A fragment may span
-chapters. Addressed **by** chapter it is *named* under both, which is what the
-page promises; if its text were also *stored* by chapter it would be written
-into both — the multiplication `browser-core.js` forbids, and which
-`guidance/catena.md` Rule 6 forbids a second time, because a fragment cut at a
-boundary attributes to one chapter words written about another. A chapter with
-nothing at all gets no file, and `index.json` lists which chapters have one, so
-the empty commentary case costs no spine request.
+**A passage's words are stored once, in its home chapter:** the first chapter of
+its first recorded extent. A fragment that spans chapters is *named* under every
+one of them, and each row's `part` says where the words are. Writing the text
+into each chapter would be the multiplication `browser-core.js` forbids, and
+cutting it at the boundary would break Rule 6 of `guidance/catena.md`, because a
+fragment cut there attributes to one chapter words written about another.
+Passages stand in a part in reading order and the versions of one passage are
+never divided between two parts, so changing language costs no request.
+`_catena.TextParts` is the only place the part is chosen. The Source
+Library asks it too, and keeps `{"part": <path>}` where it would have kept a
+second copy of the words.
+
+A chapter with nothing at all gets no file, and `index.json` lists which chapters
+have one, so the empty commentary case costs no spine request.
+
+A chapter row carries what a reader needs before opening anything:
+
+- `opening`: the first words of an English version, or of any version that has no
+  English one, at most 180 characters, cut at a word. A number, label or heading
+  printed ahead of the words is passed over; nothing is added. Where a chapter
+  would exceed its limit every opening in it is cut to the same shorter length;
+  only Genesis 1 comes near it.
+- `relation`: `direct`, `passing` or `bookwide`. `bookwide` is an extent over the
+  whole book or more than three chapters. Otherwise the work's own subject
+  decides, once per work: `passing` when this book is not what the work is about.
+- `part`: the text part, without prefix or suffix.
+- `english_versions`: the English passages that render this one, and whether each
+  renders the whole. The evidence for a pairing is apparatus, so it stands with
+  the words, in the part entry's own `english_versions`.
+- on its source, `person`, the author-standing registry's id, and
+  `translation_kind`: `human`, `machine` or `machine-assisted`. An original has
+  none. **A translation without one is a translation whose record does not say
+  who or what made it.** `check-catena` lists those editions, and a page says the
+  same instead of assuming a person.
+- on its source, `date_text`, where there is one: the date of composition in the
+  recorded words (`ca. 366–384`), which is what a page prints. `date` is the first
+  year of it, taken only to sort by.
+- on its source, `first_published`: the year a work was first printed, given only
+  where that is known and may be all that is known. A page prints it as "First
+  published 1614". It is never `date`, and a work with nothing else stands among
+  the undated.
+- on its source, `standing_note` and `quality_note`: a sentence on the author's
+  standing or on the state of this text.
+
+What the source records do not say comes from three files in
+`src/sources/inventories/`, read by `scripts/_catena_notes.py` and nowhere else. A
+row on anything not held stops the build.
+
+| File | Holds | Becomes |
+| --- | --- | --- |
+| `catena-reader-notes-v1.toml` | `[[authors]]` with `person_id`, `works`, `note`; `[[editions]]` with `edition_id`, `note` | `standing_note`, `quality_note` |
+| `catena-work-dates-v1.toml` | `[[works]]` with `work_id`, `kind`, `display`, `sort_year`, `basis`, `source` | `composition`: `date` and `date_text`, where neither the work nor the text is dated. `first-publication`: `first_published` |
+| `catena-text-marks-v1.toml` | `[unpaired]`, translations whose original was withdrawn; `[headings]`, a publisher's heading set over an author's words | `quality_note`, while that original is not published; the heading is left out of the published words |
+| the same file | `[[misprints]]` with `passage_id`, `note`, `basis`: a misprint of the original that would mislead a reader, on the translation | `quality_note` |
+| the same file | `[[withdrawn]]` with `passage_id`, `replaced_by`, `reason`: a wrong translation and the one shown instead | `withdrawn` in the file of each chapter where the second stands: a saved link to the first opens the second and gives the reason. The first has no row in `fragment-loci`, the second has one, and the build stops if it is otherwise |
+
+One person has one name on the page, the registry's `name`, whichever form a work
+record or a harvest cites. Names are joined only where the registry lists both forms
+for one person; a caution that a record sets beside a name ("under whose name the
+fragments are printed") is said in `catena-reader-notes-v1.toml` instead.
+
+Leaving out a heading is the one way in which published words differ from the
+source record. The record keeps the heading, each one is listed in full, and the
+build stops if a passage does not begin with the heading listed for it. The Source
+Library's projection leaves out the same headings, so both show one text.
+
+The chapter's `passages` counts its passages with the versions of one counted
+once; `fragments` holds a row for each version. Only a `whole` link joins rows into
+one passage. A version tied by `excerpt` is shown under every original it serves,
+never joins them, and is not counted as a passage of its own when at least one of
+its originals is in the chapter. `passages_of` in `scripts/_catena_products.py`
+holds this rule for the chapters, the index and `authors.json.gz`, and
+`catena-passages.js` for the page; a test compares them on the built files.
+
+`authors.json.gz` lists every author held, by registry id, with each work's date
+or none, its kind, the books and chapters where it is held, and how many of its
+passages have a human or a machine English version. Counts there are of passages,
+not of versions.
 
 Scripture has a separate, complete addressing layer:
 `structure/catena/scripture/<canon.path>.json`, discovered through the Catena
 index's `scripture` prefix. `python3 scripts/_catena.py structure` writes one
 file per canonical book with schema `triptych-catena-scripture/v1`, its `token`,
 and every chapter under `chapters`. Each chapter is an ordinary Vulgate-numbered citation with
-precomputed addressing loci, edition departures, and refusals. It carries no
-verse text and exists even where the commentary spine holds nothing.
+precomputed addressing loci, edition departures, verse links, and refusals. It
+carries no verse text and exists even where the commentary spine holds nothing.
+
+`links` says which canonical verses each printed verse carries. Its key is an
+edition ID, and `*` answers for every edition without an entry of its own. The
+value is `"identity"`, where the printed and canonical numbers are the same, or a
+list of runs. A run gives the printed `chapter`, `first` and `last`, `book` when
+it is another book, and `canonical: [first, last]`. Where the two lengths are
+equal the run is in step; where they differ, each printed verse in it carries
+every canonical verse named. King James Psalm 3:7, for one, carries canonical
+7 and 8. **A printed verse in no run has no established correspondence**, and is
+shown without a link. An edition listed in `refused` has no `links` entry and must
+not take the one under `*`. Every highlight, count and address on the page is
+keyed by the canonical verse, and the page prints the edition's own number.
+`scripts/_catena_alignment.py` makes the table; the rule is in
+[Catena](catena.md#2-the-anchor-is-canonical-the-display-is-projected).
 
 The browser and terminal reader fetch this book file lazily and read the
 edition's native ranges in their recorded order, including splits across
@@ -334,15 +417,43 @@ only select the loci already computed for that edition.
 
 The trade is real and is stated on the page rather than hidden: text that has
 not been fetched is not in the document, so the browser's own find-in-page
-cannot reach it. That is why each fragment's length is printed beside its name —
-a reader chooses what to open knowing how long it is.
+cannot reach it. That is why the page prints the opening words of every passage it
+lists, and why the commentary has a search of its own.
 
 Each Catena book entry in `held` includes `commentary_chapters` in canonical
 order. Only chapters with admitted excerpts appear. Each row gives the chapter
-number, its fragment count and the count in English. A cross-chapter passage
-counts once in each chapter where it can be read. The separate `present` list
-continues to address every chapter spine, including those with research only.
-Both readers can locate a readable chapter without fetching its text.
+number, its count of versions (`fragments`) and of passages (`passages`), and
+the count of versions in English. A cross-chapter passage counts once in each
+chapter where it can be read. The separate `present` list continues to address
+every chapter spine, including those with research only. The terminal reader lists
+the readable chapters from it without fetching their text.
+
+**Commentary search is one more product of the same build.**
+`scripts/_catena_search.py` reads the chapters and text parts just written, and
+nothing else, and writes `structure/catena/search/`:
+
+- `index.json`: the first word of each word file, and how many documents there are;
+- `documents.json.gz`: what ranking and filtering need, for every document;
+- `documents/<nn>.json.gz`: passage ids, text parts and verses, in runs;
+- `words/<nnn>.json.gz`: the words in alphabetical runs, with every place each stands.
+
+A passage the rights gate kept back is in no part, so it cannot be found here. An
+English version is searched as its own document; a passage with no English is
+searched in the language it has. One result is one passage, shown in its best
+version; an excerpt that serves several originals is a result of its own.
+
+`index.json` carries a digest of the exact chapters and parts it was made from.
+`structure` therefore makes the index last, and removes the old one before it
+starts. `--no-search` and `--book` leave it out for development and leave no old
+one behind. `tools/public-alpha` refuses an artifact whose index is missing or was
+made from other files, and `structure --check` rebuilds it and compares bytes. The
+index may take 290 files and 28 MB. A word file is about 90 KB, so that a search for
+two words costs a reader about 270 KB with the tables. The forms of one word are never
+divided, because a search for it needs them all: "God" alone takes 230 KB. A larger
+corpus makes heavier word files, never more of them, and both limits are met at about
+the same size. The build stops there:
+raising it is a decision about the [site's budget](#packed-jsongz-transport-data-origin-seam-and-artifact-budgets),
+not a repair.
 
 A Catena text payload may additionally carry `snippets`, reviewed internal
 Scripture links governed by [Catena](catena.md#verse-specific-excerpts-within-a-held-passage--2026-11-08).
@@ -563,6 +674,19 @@ then the implicit full frame. The cross-layer Ordinary checker rejects orphan
 choice groups, mixed seats, unknown or backwards full-frame rows, middle-frame
 unplaced claims, and an unplaced claim made stale by a newly declared slot.
 
+An Ordinary's `special_mass_frames` rows may carry `parts` (`{anchor, where,
+element}`), `sections` (`{key, name, first, last}`) and `directions` (element
+key to sentence) for a rite with an order of its own. Consumers take the parts
+into the reading order through `OrdinarySeating.resolveElements`, look them up
+through `Triptych.ordinaryElementIndex` and `ordinarySectionIndex`, and never
+count them in the common Order's coverage.
+
+In the postconciliar rubrics, `commemoration.surviving_qualification` names the
+classes of day and of memorial for which only the Collect of the memorial may be
+said. The model then puts `alternatives` on the day's one oration and
+`collect_only: true` on the memorial's `readable` row. Such a row stays readable
+by its address and is never offered as a Mass of that day.
+
 A recension projection retains its aggregate historical boundary as the
 top-level `stands_before` list. Each generated `mass.recension` stamp retains
 the optional `act` on its primary claim and on every row under `also`. These ids
@@ -593,6 +717,35 @@ sets each stanza as its own paragraph inside one `.composed` group and each
 `rubric` as a rubric span, never as principal text; it applies a structure
 whole or not at all.
 
+Four more fields say how a Proper is read on its day. None changes a text.
+`scripts/_said_words.py` writes them and states their meaning:
+
+```json
+"conditional_spans": [{"text": ". (T. P. Alleluia.)", "as": ". Alleluia.", "close": ".",
+                       "said": {"anchor": "easter", "from": -1, "to": 55}}],
+"said_words": [{"start": 25, "end": 27, "said": "Blasii"}],
+"heading": {"text": "Secret"},
+"direction": {"la": "…", "en": "…", "es": "…", "locus": "…"}
+```
+
+`conditional_spans` stands on a chant and `said_words` on a prayer, in the Latin
+and in each translation. A span without days holds on every page. One with `cue`
+is the close of an Introit, where the book prints only the first words of the
+Gloria Patri: `as` has all of it, and the notes quote the print. `said_words`
+counts UTF-16 code units; a row with `commemorated` is read only where the page
+knows whether the Mass is said or commemorated. A `heading` with `said` holds on
+those days. A `direction` is shown above the prayer.
+
+The first Proper of a part of a long rite may carry
+`"part_title": {"la": "…", "en": "…"}`. The reader sets it as a heading above
+that Proper. `src/sources/calendars/README.md` owns the source rows.
+
+In a Common, and in a Mass that no day appoints, a reading offered beside others
+carries `"hint"`: a few plain words of this project on what the reading is about.
+`reading-choices.js` lists the readings of a place where each has its hint; where
+one has none, the page sets out every text. Such a Mass may carry
+`"reader_notes": [{"words": "…", "locus": "…"}]`, which stand above its first text.
+
 A source-side translation-absence audit is richer than its public projection.
 Generated Proper absence rows expose exactly `{target, lang, state}`. `target`
 contains only `{mass, form_id, proper, cycle, occurrence, extent}`; `state` is
@@ -601,6 +754,25 @@ artifact IDs, locators, hashes, rights evidence, and permission internals never
 cross this boundary. Cycle-specific rows live inside that cycle's owner.
 Neither public state implies that a wording body is held: its language
 capability is `held: false, available: false`.
+
+A citation can carry three more keys, each only where it applies:
+
+- `recension`, by addressing: a note owed to the reader because that Bible's book
+  was translated from another ancient text (Tobit in the Vulgate). Print it
+  beside the passage.
+- `response`, on a responsorial psalm: the verse its response is taken from. It
+  has a citation's own shape, plus `adapted`, true where the Lectionary marks the
+  wording as only based on the verse. Render it from the chosen Bible and label it
+  as that Bible's words, because the approved response is not published here.
+- For 4 Esdras, `token` is `2Esdras` and `edition_loci` names the two Bibles that
+  print it. Every other Bible has its reason under `refused`.
+
+A postconciliar memorial also carries `memorial_readings` on the Mass:
+`{"proper": [...], "keep": [...], "locus": "...", "url": "..."}`. `proper` lists
+the slots the Lectionary marks proper. `keep` adds the psalm or acclamation that
+goes with them. Every reading outside `keep` is a suggestion, so the page reads
+the weekday's there and offers the memorial's as the alternative
+(`src/web/browser/liturgy/memorial-readings.js`).
 
 ### 4. Manifest — what may be offered
 
@@ -611,6 +783,13 @@ cannot offer what the project has no right to serve even if its fragments were
 somehow present beside it. Each entry names the structure `loci` key the
 edition reads (`_psalms.addressing` of its `numbering` and `psalm_titles`), so
 the page takes the key rather than deriving it.
+
+An entry also carries `verse_titles` where the Bible counts a title among its
+verses: `{book: {chapter: {verse: true | n}}}`. `true` means the whole verse is a
+title, as in "Unto the end, a psalm for David". A number means the title is the
+verse's first `n` UTF-16 code units and the prayer follows. The page sets the
+title apart, or leaves it out of a sung text; the Bible's own words are unchanged.
+The data is `src/sources/inventories/verse-titles-v1.toml`.
 
 The orations have the same manifest and it works the same way, but it is a key
 inside each propers structure file rather than a file of its own:
@@ -759,6 +938,21 @@ presentation, never a calendar fact: the Mass keeps its own `season`.
 [Reader list presentation](liturgy/roman-1962-propers.md#reader-list-presentation)
 owns the rule, and `proper-search.js` reads it for the web and terminal lists.
 
+`name` identifies a Mass; `titles` is what a reader sees. It holds `la` and
+`en`, at least one of them, with any `note` ("With octave", "First Mass") or
+`incipit` kept apart, and comes from the calendar's `titles.yaml`, which says
+where each title was read. Descriptors and search rows carry it. Pages ask
+`browser-core.js` (`titleOf`, `titleText`, `showTitle`) and never print `name`:
+English readers see `en`, Latin readers `la`, Spanish readers `en` over `la`,
+and Latin beside a translation sets `la` first, as the page does. A missing
+title falls back to the other language. Search matches both titles and `name`.
+
+`names` holds the everyday words of the edition: each row has `words`, the Mass
+keys they mean in the order to show them, and `not_here`, a sentence for a Mass
+the edition has and the library does not. They come from
+[`everyday-names.yaml`](../src/sources/calendars/README.md#what-people-call-a-mass)
+and only widen what is found.
+
 The index carries no Proper body, source-side absence note, rights record,
 page locus, or citation conversion. It supplies only search and result-preview
 facts already admitted in the served structure. `public-alpha` enforces its
@@ -799,7 +993,7 @@ Mass, language, witness and reader mode.
 
 ## The calendar layer
 
-`structure/calendar/<calendar>/<civil-year>.json`, written by `calendar-days
+`structure/calendar/<calendar>/<civil-year>.json.gz`, written by `calendar-days
 structure`, answers the one question the four layers above cannot: which mass
 does a given date point at. It sits beside the structure files rather than
 above them, because it is derived from the calendar's mass index and the
@@ -809,7 +1003,8 @@ verse text.
 One file per civil year per calendar is additive in both directions: a year
 adds one file per calendar and a calendar adds one file per year. A file per
 date would be neither, and it is the trap the propers browser already avoids.
-`structure/calendar/index.json` names the calendars, the span, and the path
+`structure/calendar/index.json` names the calendars, the `civil_years` of each,
+the `span` that all of them have, and the path
 template, so a page discovers the set with one fetch and then fetches the year
 it wants.
 
@@ -851,6 +1046,14 @@ separate kind of claim. A day file says *this date carries these masses*, which
 is arithmetic. A rubrics file says *this one takes the day, under this numbered
 rubric*, which is a reading of a code — and a reading has to be citable,
 arguable, and correctable in one place.
+
+`keys[<Mass key>].colour` gives the liturgical colour of a celebration, and
+`colours.days[<implied day>]` that of a day with no Mass of its own. Each is
+`{uses: [{colour, part?, optional?, when?}], rule}`. Two entries in `uses` mean a
+day of two colours, or a permitted alternative where `optional` is true. A
+`before` block applies to dates earlier than its month and day. `civil_years`
+states the first and last year offered, here and on the calendar's row in
+`structure/rubrics/index.json`.
 
 The layer is **one file per calendar and none per year**. That is the whole of
 its storage design and it is not an optimisation: an assembly precomputed per
@@ -897,7 +1100,7 @@ asserts are listed on every run.
 
 ## The Ordinary layer
 
-`structure/ordinary/<calendar>.json`, written by `mass-ordinary structure`, is
+`structure/ordinary/<calendar>.json.gz`, written by `mass-ordinary structure`, is
 the unvarying frame the propers are set into. It is a layer of its own and not a
 mass, because a mass index entry needs a `registry` and either `propers` or
 `forms`, `calendar-spine` would read it as a celebration with no date, and
@@ -987,6 +1190,40 @@ The source's full text remains recoverable. Do not zip two languages by turn
 index: the 1861 English Kyrie has three acclamations and a gloss, while its
 Latin derivative carries only the three acclamations. `mass-ordinary` enforces
 this additive contract; no source-library record schema changes.
+
+**An edition can be read without a calendar.** Each book in the designator
+registry declares what the reader offers of it (`capability`) or why it offers
+nothing (`not_offered`), never both. `dated` and `formulary` need a `calendar`;
+`ordinary-only` has none, and the book's registry `key` names its inventory and
+its file. An ordinary-only inventory must state its `extent` and what is
+`not_included`, with at least one `changes-by-day` row, and may not seat a
+Proper. The builder refuses the reverse too: an edition with a calendar cannot
+carry those fields. `structure/ordinary/index.json` keeps listing only editions
+with a calendar, since the Day and Propers entrances open everything it names.
+`structure/ordinary/editions.json` lists every registry book by rite with its
+capability or its reason; `liturgy/order-of-mass.html` reads every row that
+names a `file` and `liturgy/editions.html` shows the whole list. Reasons travel
+as codes, and `editions.js` holds their plain words. To add such an edition, add
+its artifact, its inventory and the one registry line; no script changes.
+
+**An edition with a calendar can also be read without a date.** Its inventory
+then carries an `[undated]` table, and only then does its row name a `file`.
+With no date nothing may be decided, so the page shows every part a date would
+choose or drop under a plain statement of when it stands. `rules` and `choices`
+write those statements from the recorded `basis` of each condition; a rule over
+a part with no recorded condition brings its own `basis`. `places` labels the
+seat of each text of the day. `mass-ordinary` refuses a conditional part, an
+option or a seat left unsaid. A stand-in for a day whose appointment is unknown
+is not shown, because no day is asked about. The Day reader ignores the table.
+A Mass opened by its name has no date either. Where its day would decide the
+Preface, the Communicantes or the Hanc igitur, `mass_by_name` of that choice
+says so in words, and `stand_ins` lists the parts to offer there.
+`hymns_by_name` lists the Masses that decide their own Gloria or Creed, by the
+same rules as a date. In any other Mass the day decides it, and the words of
+`[undated.hymns]` stand at its place with the text folded; a hymn is never left
+out in silence.
+A page seats the places first and leaves parts out afterwards: a seat is found
+from the part beside it.
 
 **Languages are declared, and one of them holds nothing.** Each file carries a
 `languages` block naming every language the layer speaks of, the side of
@@ -1232,6 +1469,12 @@ created orations are labelled as the project's, cautioned as unreviewed and
 non-liturgical; derive their current count from the inventory rather than this
 guidance page.
 
+A `sources` row also carries `public_label` and `public_note`: the book's short
+name with its year, and one or two plain sentences for a reader. Pages print
+these. `caution` stays the full record and is never set in the reading; a row
+without a `public_note` still shows its `caution`. A chant entry's
+`witness_note` publishes only its remark about the wording, as `wording_note`.
+
 `check-calendar-masses` refuses a `source_id` that resolves to no record in the
 source library, in the propers and in the sidecar alike. An id that names
 nothing is worse than none at all: it reads as provenance and answers nothing.
@@ -1251,35 +1494,74 @@ static-hosting limits:
 - **Pack layout:** Top-level manifests (`bibles.json`,
   `structure/<family>/index.json`, `structure/act-history/<slice>.json`) remain
   plain `.json` and declare their pack transport metadata (`text_packs`,
-  `edition_packs`, `apparatus_packs`, `book_packs`, `unit_packs`, `mass_packs`,
+  `edition_packs`, `chapter_packs`, `text_parts`, `unit_packs`, `mass_packs`,
   `pack_mode`, `chapter_pack_mode`). Indexed Lectern and `?data=fixture` omit
   pack descriptors so browser models fall back transparently to single logical
   `.json` paths.
   - `paragraphs`: per-edition `structure/paragraphs/<edition>.json.gz` (7 packs).
-  - `sources`: 512 hash buckets `structure/sources/text-packs/<000..511>.json.gz`,
+  - `sources`: 256 hash buckets `structure/sources/text-packs/<000..255>.json.gz`,
     256 hash buckets `structure/sources/edition-packs/<000..255>.json.gz` (with
     repeated artifact metadata folded onto `artifacts[]`), and gzipped
-    `catalogue/*.json.gz` shards. Within each text bucket, the writer orders
-    entries by language and then passage ID so gzip can reuse nearby phrases.
-    Readers still look up each passage by its ID.
-  - `catena`: per-book `structure/catena/books/<NN-book>.json.gz` and 128
-    textless apparatus buckets `structure/catena/apparatus-packs/<000..127>.json.gz`;
-    canonical passage `text` is read from `sources`'s shared `text-packs` and
-    cross-family referential integrity is verified by `tools/public-alpha verify`.
+    `catalogue/*.json.gz` shards. A passage the Catena shows is held in its bucket
+    as `{"part": "structure/catena/parts/…"}`, and the reader follows that path
+    with the same passage ID. Within each text bucket, the writer orders entries
+    by language and then passage ID, pointers last, so gzip can reuse nearby
+    phrases. Readers still look up each passage by its ID.
+  - `catena`: chapter shards `structure/catena/chapters/<NN-book>/<CCC>.json.gz`,
+    text parts `structure/catena/parts/<NN-book>/<CCC>-<n>.json.gz`, and
+    `structure/catena/authors.json.gz`, as set out under
+    [Fragmentation](#fragmentation-chapter-addressed-spine-content-addressed-payload).
+    `tools/public-alpha verify` proves that every row reaches its words and that
+    every pointer in `sources` names the part that holds them.
   - `act-history`: 64-bucket `code-of-canon-law/unit-packs/<00..63>.json.gz`
     (1-bucket packs for smaller slices) plus gzipped `catalogue.json.gz`,
     `stage-history.json.gz`, `units.json.gz`, `state/*.json.gz`,
     `station/*.json.gz`, `comparisons/*.json.gz`, `search/*.json.gz`, and
     `native-texts/*.json.gz`. `edition-cross-references.json` remains plain `.json`.
-  - `propers`: 16-bucket `structure/propers/mass-packs/<cal>/<00..15>.json.gz`
+    The source files behind the comparisons stand once, in
+    `comparison-inputs.json.gz`: `files` has one row for each file, and `sets`
+    gives the rows of a comparison as `[first, end)` runs. A comparison names its
+    set in `input_set`; `tools/act-history compare` still prints the whole list.
+    The pages about the parts of the Mass read `mass-parts.json.gz` with
+    `mass-parts/*.json.gz` (one per use), `mass-churches.json.gz`,
+    `mass-texts.json.gz` with `mass-texts/*.json.gz` (one per shelf of books), and
+    `mass-links.json.gz`. `scripts/_mass_parts.py` joins them, last, from the
+    records above and `mass-parts-v1.toml`, which only classifies those records;
+    `index.json` names each as `mass_*_path`. `groups` orders the list of pages;
+    within a group they stand by title. `churches` names the Churches in communion
+    with Rome and the event that shows which Mass each has today. A story (`[[stories]]`) is a list of
+    rows and is told in their own sentences, so a claim is written once. A theme
+    (`[[themes]]`, one file each in `mass-themes/*.json.gz`) gathers one part of
+    the Mass from every use by year, also in the sentences of the rows; every part
+    belongs to one theme, and `also` adds single rows from other parts. A
+    family (`families` in `eucharistic-connections-v1.json`) says for each book and
+    each place whether it has the wording of the base, another one, or cannot be
+    read. The kind `first` marks the oldest record of a practice, `added` a
+    change that a source or two compared books show. In the compared books a
+    line that directs the priest is named in `[[directions]]` and never counted as a
+    word of the prayer; a shelf whose books do not set directions apart says so
+    (`directions_run_on`). A section that a state carries from the book before it was
+    not read in that book, and nothing is said of it. Words supplied where a book
+    prints a cue or a leaf is torn are listed in `supplied` and named on the page.
+  - `documents`: the credits of the editions stand in `contributions.json.gz`,
+    which the catalogue names in `contributions_path`; `corpus.json` stays plain.
+  - `ordinary`: one packed file per book; its index, `editions.json` and the
+    `<calendar>-rites.json` files stay plain.
+  - `propers`: 128-bucket `structure/propers/mass-packs/<cal>/<000..127>.json.gz`
     plus gzipped `<cal>.json.gz`, `reader/<cal>.json.gz`, `catalog/<cal>.json.gz`,
     and `search/<cal>.json.gz`.
   - **Bible chapters:** Canonical chapters remain untouched under
     `src/sources/bibles/<edition>/chapters/` in Git; `tools/public-alpha` packs
-    offered editions per book into `browse/<edition>/books/<Book>.json.gz` and
-    advertises `"chapter_pack_mode": "book-gzip"` in the served `browse/bibles.json`.
+    offered editions by ten chapters into
+    `browse/<edition>/books/<Book>/<first chapter>.json.gz` and advertises
+    `"chapter_pack_mode": "chapter-group-gzip"` and `"chapter_pack_size": 10` in the
+    served `browse/bibles.json`. A Mass reads a few verses from three or four books, so
+    whole-book packs (`"book-gzip"`, which the browser still reads) cost it several
+    times the bytes. Ten chapters a pack adds about a hundred files an edition.
 - **Data-origin seam:** `browser-core.js` resolves `window.TRIPTYCH_DATA_BASE_URL`
-  or `<meta name="triptych-data-base">` (overridden by `?data=`) and sets
+  or `<meta name="triptych-data-base">` (overridden by `?data=`, which accepts
+  only a root on the page's own origin: a link must not print another site's
+  corpus under this one's name) and sets
   `credentials: 'omit'` on cross-origin fetches; `native-tex.js` resolves
   `window.TRIPTYCH_DATA_ORIGIN` or `<meta name="triptych-data-origin">` so bulk
   read-only data can move to external object storage (e.g., Cloudflare R2) by
@@ -1295,5 +1577,24 @@ static-hosting limits:
     400 MB / fail >= 600 MB; file count warn >= 12,000 / fail >= 20,000; single
     file warn >= 10 MB / fail >= 20 MB; `PUBLICATION-MANIFEST.json` and
     `SHA256SUMS` < 5 MB each.
+  - Commentary search (`scripts/_catena_search.py`, asserted by the build and by
+    `tools/public-alpha`): 290 files and 28 MB.
+
+    Measured on 2026-12-23 over the whole published site, with the checker's own
+    functions (MB = 1,000,000 bytes):
+
+    | | Files | Uncompressed | `tar.gz` |
+    | --- | ---: | ---: | ---: |
+    | Commentary as book packs, no search | 8,989 | 801.8 MB | 520.2 MB |
+    | Commentary as chapters and text parts, no search | 11,433 | 795.9 MB | 515.3 MB |
+    | The same with search | 11,592 | 818.2 MB | 537.6 MB |
+    | With the texts added since, on 2026-12-24 | 11,746 | 838.6 MB | about 557 MB |
+
+    The last row is the first with the commentary and Source Library data of that
+    day in place of the old. It leaves 11 MB under the uncompressed limit, which is
+    the site limit nearest to being met.
+
+    Search is 24.9 MB of it, for 62,227 documents, about 0.4 KB each. Its own limit
+    of 28 MB leaves room for about 7,500 more.
   - All privacy, quarantine, and liturgical rights scanners decompress
     `.json.gz` payloads and `native-tex/source-packs/*.bin` before inspection.

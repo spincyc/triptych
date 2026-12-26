@@ -125,6 +125,7 @@ async function key(cdp, name, shift = false) {
 
 function snapshot() {
   return `(() => ({ focus: document.activeElement.hasAttribute('data-reader-close') ? 'close' :
+      document.activeElement.hasAttribute('data-reader-settings-open') ? 'settings' :
       document.activeElement.dataset.mode || document.activeElement.dataset.readerAction ||
       document.activeElement.id || null,
     checked: [...document.querySelectorAll('[role="radiogroup"] [role="radio"]')]
@@ -169,27 +170,18 @@ try {
     await key(cdp, 'Tab'); // The checked radio is the only Tab stop in the group.
     assert.equal((await evaluate(cdp, snapshot())).focus, 'read');
     await key(cdp, 'Tab');
-    assert.equal((await evaluate(cdp, snapshot())).focus, 'reader-text-size');
-    // Display options sit between text size and Details; Tab traverses them in order.
-    let displayStops = 0;
-    for (let tabs = 0; tabs < 10; tabs += 1) {
+    // Share, Print and Settings sit between the modes and Details, in order.
+    const stops = [(await evaluate(cdp, snapshot())).focus];
+    while (stops.at(-1) !== 'details' && stops.length < 8) {
       await key(cdp, 'Tab');
-      const focus = (await evaluate(cdp, snapshot())).focus;
-      if (focus === 'details') break;
-      assert.match(String(focus), /^mode-/, page.path + ' display option stop: ' + focus);
-      displayStops += 1;
+      stops.push((await evaluate(cdp, snapshot())).focus);
     }
-    assert.ok(displayStops >= 4, page.path + ' has display option Tab stops');
-    assert.equal((await evaluate(cdp, snapshot())).focus, 'details');
+    assert.deepEqual(stops, ['mode-share', 'mode-print', 'settings', 'details'], page.path);
     await key(cdp, 'Tab');
     assert.equal((await evaluate(cdp, snapshot())).focus, 'close');
     await key(cdp, 'Tab', true);
     assert.equal((await evaluate(cdp, snapshot())).focus, 'details');
-    for (let tabs = 0; tabs < displayStops + 1; tabs += 1) {
-      await key(cdp, 'Tab', true);
-    }
-    assert.equal((await evaluate(cdp, snapshot())).focus, 'reader-text-size');
-    await key(cdp, 'Tab', true);
+    for (let tabs = 0; tabs < 4; tabs += 1) await key(cdp, 'Tab', true);
     assert.equal((await evaluate(cdp, snapshot())).focus, 'read');
     checks += 1;
 
@@ -217,12 +209,12 @@ try {
     assert.match(compare.focus, /^reader-compare-/);
     assert.equal(await evaluate(cdp, page.mode), 'study');
     // Compare adds its own form fields between the roving group and the
-    // preferences. Tab still reaches the shared secondary controls in order.
+    // shared actions. Tab still reaches the shared secondary controls in order.
     for (let tabs = 0; tabs < 8; tabs += 1) {
-      if ((await evaluate(cdp, snapshot())).focus === 'reader-text-size') break;
+      if ((await evaluate(cdp, snapshot())).focus === 'mode-share') break;
       await key(cdp, 'Tab');
     }
-    assert.equal((await evaluate(cdp, snapshot())).focus, 'reader-text-size');
+    assert.equal((await evaluate(cdp, snapshot())).focus, 'mode-share');
     for (let tabs = 0; tabs < 10; tabs += 1) {
       await key(cdp, 'Tab');
       if ((await evaluate(cdp, snapshot())).focus === 'details') break;

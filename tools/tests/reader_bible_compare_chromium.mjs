@@ -172,7 +172,7 @@ try {
     assert.equal(value.semantic.units.length, 10); assert.equal(value.semantic.calendarResults, null);
     assert.ok(value.semantic.units.every(unit => unit.relation === 'same-source-event'));
     assert.deepEqual(value.cells.map(cell => cell.bible), ['douay-rheims', 'king-james-version']);
-    assert.ok(value.cells.every(cell => /Bible reconstruction/.test(cell.text) && cell.citations === 'resolved'));
+    assert.ok(value.cells.every(cell => /Set from the Bible/.test(cell.text) && cell.citations === 'resolved'));
     assert.match(value.text, /Vulgate numbering/); assert.match(value.text, /hebrew numbering/i);
     assert.match(value.text, /exact Missal or Lectionary wording is not established/);
     assert.deepEqual(value.contents, value.semantic.units.map(unit => 'compare/source/' + unit.sourceCoordinate.eventId));
@@ -231,9 +231,9 @@ try {
   await writeFile(resolve(SCRATCH, 'epiphany-bible-comparison.txt'), text);
   assert.match(text, /In Epiphania Domini/); assert.match(text, /roman-1962/); assert.match(text, /epiphania-domini/);
   assert.match(text, /douay-rheims/); assert.match(text, /king-james-version/); assert.match(text, /Vulgate numbering/); assert.match(text, /hebrew numbering/i);
-  assert.match(text, /Bible reconstruction/); assert.match(text, /public-domain/); assert.match(text, /English Bibles divide Psalm 72/);
+  assert.match(text, /Set from the Bible/); assert.match(text, /public-domain/); assert.match(text, /English Bibles divide Psalm 72/);
   assert.match(text, /exact Missal or Lectionary wording is not established/); assert.match(text, /roman-1962\/epiphania-domini\/007/);
-  assert.doesNotMatch(text, /Share link|Compare this formulary|Choose another Bible edition/);
+  assert.doesNotMatch(text, /Share link|Compare this Mass|Choose another Bible edition/);
   await cdp.send('Emulation.setEmulatedMedia', { media: 'screen' });
   assertions.push('print retains both Bible identities numbering rights source coordinates qualifications and precise refusal');
 

@@ -64,6 +64,7 @@ class Node {
   }
   appendChild(child) { this.children.push(child); return child; }
   addEventListener(name, callback) { this.listeners[name] = callback; }
+  setAttribute() {}
   querySelector(selector) {
     const held = all(this).filter((node) => node.tagName === 'INPUT');
     if (selector.includes(':checked')) return held.find((node) => node.checked) || null;
@@ -81,11 +82,15 @@ const document = {
   createElement(tag) { return new Node(tag); },
   createTextNode(value) { return new Node('#text', '', String(value)); }
 };
-const T = { el(tag, className, value) { return new Node(tag, className, value); } };
+const T = { el(tag, className, value) { return new Node(tag, className, value); },
+  titleText(row) { return row.name || row; }, rulePlace(value) { return String(value || ""); }, plainNote(value) { return String(value || ""); },
+  nameNode(name) { return new Node('#text', '', name); },
+  titleNode(tag, row, className) { return new Node(tag, className, T.titleText(row)); } };
 const window = {TriptychSourceChoiceControls: require('./src/web/browser/liturgy/source-choice-controls.js')};
 const navigations = [];
 const readerShell = { close(value) { this.closed = value; } };
 function navigate(updates, removals, state) { navigations.push({updates, removals, state}); }
+const runtime = {normalized: {state: {languages: {orations: 'en'}}}};
 eval(source.slice(start, end));
 
 function properResult(ids) {
@@ -102,14 +107,12 @@ const structure = {masses: [{key: 'authored-mass', forms: [
 ]}]};
 const proper = unresolvedChoiceDocument(properResult(['night', 'day']), {}, structure);
 const properNodes = all(proper.node);
-const radios = properNodes.filter((node) => node.tagName === 'INPUT');
-const submit = properNodes.find((node) => node.tagName === 'BUTTON');
-const form = properNodes.find((node) => node.tagName === 'FORM');
-const initiallyDisabled = submit.disabled;
-radios[1].checked = true;
-form.listeners.change();
-const enabledAfterChoice = !submit.disabled;
-form.listeners.submit({preventDefault() {}});
+const choicesIn = (nodes) => nodes.filter((node) => node.tagName === 'BUTTON' && node.dataset.choiceOption);
+const buttons = choicesIn(properNodes);
+const navigatedBeforeChoice = navigations.length;
+const preselected = properNodes.filter((node) => node.checked || node.tagName === 'INPUT').length;
+buttons[1].listeners.click();
+const navigatedByOnePress = navigations.length - navigatedBeforeChoice;
 
 const calendar = unresolvedChoiceDocument({
   resolved: null,
@@ -120,11 +123,8 @@ const calendar = unresolvedChoiceDocument({
   {key: 'saint', label: 'Saint'}, {key: 'feria', label: 'Weekday'}
 ]}, {masses: []});
 const calendarNodes = all(calendar.node);
-const calendarRadios = calendarNodes.filter((node) => node.tagName === 'INPUT');
-const calendarForm = calendarNodes.find((node) => node.tagName === 'FORM');
-calendarRadios[0].checked = true;
-calendarForm.listeners.change();
-calendarForm.listeners.submit({preventDefault() {}});
+const calendarButtons = choicesIn(calendarNodes);
+calendarButtons[0].listeners.click();
 
 function rejection(ids, forms) {
   try {
@@ -138,13 +138,14 @@ process.stdout.write(JSON.stringify({
   proper: {
     className: proper.node.className, tabIndex: proper.node.tabIndex,
     headingId: proper.id, text: proper.node.textContent,
-    radioIds: radios.map((node) => node.value),
-    initiallyDisabled, enabledAfterChoice,
+    optionIds: buttons.map((node) => node.dataset.choiceOption),
+    types: buttons.map((node) => node.type),
+    navigatedBeforeChoice, preselected, navigatedByOnePress,
     navigation: navigations[0]
   },
   calendar: {
     headingId: calendar.id,
-    radioIds: calendarRadios.map((node) => node.value),
+    optionIds: calendarButtons.map((node) => node.dataset.choiceOption),
     navigation: navigations[1]
   },
   mainError: rejection(['main', 'day'], [
@@ -254,10 +255,10 @@ class DayReaderIntegrationTests(unittest.TestCase):
         self.assertIn('data-mode="missal"', source)
         self.assertIn('data-mode="study"', source)
         self.assertEqual(source.count('aria-disabled="true" disabled'), 0)
-        self.assertIn("Continuous reading of the appointed texts.", source)
-        self.assertIn("Continuous Ordinary with appointed propers in place.", source)
-        self.assertIn("<strong>Study</strong><span>Expanded notes and apparatus.</span>", source)
-        self.assertIn("<strong>Compare</strong><span>Parallel editions and recensions.</span>", source)
+        self.assertIn("The prayers and readings of the Mass.", source)
+        self.assertIn("The whole Mass, with the day’s texts in their places.", source)
+        self.assertIn("<strong>Study</strong><span>With notes on where each text comes from.</span>", source)
+        self.assertIn("<strong>Compare</strong><span>Two missals side by side.</span>", source)
         self.assertIn('data-mode="compare"', source)
         self.assertIn('id="compare-setup"', source)
 
@@ -274,43 +275,34 @@ class DayReaderIntegrationTests(unittest.TestCase):
         self.assertIn("async function validateExplicitVariants", source)
         self.assertIn("structure.variants", source)
         for token in (
-            "function reasoningApparatus(branch, rubrics, structure, result, ordinary)",
-            "Model.placeWord(rubrics)",
-            "REASONING_SOURCE_WORDS[winner.source]",
-            "longDate(loser.destination, Model.weekdayOf(loser.destination))",
-            "if (winner.formulary.latin)",
-            "if (choice.latin)",
-            "function appendProperReasoning(body, branch, rubrics, structure, result)",
-            "function appendOrdinaryReasoning(body, result, ordinary)",
-            "ordinary.slots_derived_from",
-            "event.seat.locus",
-            "if (winner.rowLabel)",
-            "winner.why && winner.why !== winner.rowLabel",
+            "function reasoningApparatus(branch, rubrics)",
+            "longDate(lost.destination, Model.weekdayOf(lost.destination))",
+            "T.rulePlace(locus)",
             "winner.locus",
-            "(branch.candidates || [])",
-            "branch.ceilings && branch.ceilings.low_mass",
+            "branch.candidates || []",
             "rubrics.mass_category",
             "Boolean(normalized.state.apparatus && normalized.state.apparatus.why)",
         ):
             self.assertIn(token, source)
+        # The records of the project stay in the data, not in the explanation.
+        for technical in ("slots_derived_from", "event.seat.locus", "ordinary.derived_from", "rowLabel"):
+            self.assertNotIn(technical, source)
         self.assertNotIn("day.html", source)
         self.assertNotIn("Open this selection in the current Day reader", source)
         self.assertIn("window.dayReaderDebug.legacy = normalized.legacy", source)
 
-    def test_read_shows_held_branches_and_compare_requires_explicit_territory(self) -> None:
+    def test_read_shows_one_branch_and_compare_requires_explicit_territory(self) -> None:
         source = text(DAY_JS)
         for token in (
-            "Adapters.dayBranchRequest(normalized.state, branch, assembled.derived.options)",
-            "for (let branchIndex = 0; branchIndex < assembled.derived.options.length; branchIndex += 1)",
-            "branch.dataset.territorialBranch = row.branch.option",
-            "runtime.branches = rendered.map(function (row)",
-            "runtime.branch = multiple ? null : rendered[0].branch",
-            "title.textContent = multiple\n      ? formattedDate + ' — Regional Observances'",
-            "territory: row.branch.option",
+            "runtime.branch = Adapters.regionalBranch(normalized.state, assembled.derived.options)",
+            "Adapters.dayPageRequest(normalized.state, branch, derived.options)",
+            "runtime.branches = [{ branch: branch, result: result, prefix: prefix }]",
+            "const heading = resultHeading(row, assembled.structure)",
         ):
             self.assertIn(token, source)
+        self.assertNotIn("Regional Observances", source)
         self.assertNotIn("territorial-choice", source)
-        self.assertIn("All held territorial branches are shown; no locality is inferred.", text(HTML))
+        self.assertIn("the place is never guessed.", text(HTML))
 
         day_keys = text(STATE_JS).split("const DAY_KEYS", 1)[1].split("]);", 1)[0]
         self.assertIn("'territory'", day_keys)
@@ -376,25 +368,25 @@ class DayReaderIntegrationTests(unittest.TestCase):
         source = text(DAY_JS)
         for token in (
             "one.id === 'calendar-formulary' || one.id === 'calendar-reading' || /^proper-form:/.test(one.id)",
-            "section.dataset.unresolvedChoice = choice.id",
-            "section.tabIndex = -1",
-            "const fieldset = T.el('fieldset')",
-            "input.type = 'radio'",
-            "input.dataset.choiceOption = option.id",
-            "submit.disabled = true",
+            "window.TriptychSourceChoiceControls.dayChoiceSection(T,",
             "optionIds.indexOf('main') >= 0",
             "source choice options do not match the readable identities",
-            "readDaySelection(branch, properForm ? result.resolved.formulary : selected.value",
+            "open(properForm ? mass.key : id, properForm ? id : null)",
             "readerShell.setContents([",
             "focus: { kind: 'day-choice-result' }",
             "(branch || reading).querySelector('[data-unresolved-choice], [data-semantic-event-id]')",
-            "['Mass form', state.form ||",
+            "['Form', form && window.TriptychSourceChoiceControls.dayFormLabel(form)]",
         ):
             self.assertIn(token, source)
         self.assertIn(
             "if (readable.length > 1 && runtime.result && runtime.result.resolved &&",
             text(DATE_CONTROLS_JS),
         )
+        for token in ("section.dataset.unresolvedChoice = choice.id", "section.tabIndex = -1",
+                      "const fieldset = T.el('fieldset')", "fieldset.appendChild(dayChoiceOptions(T,",
+                      "button.type = 'button'", "button.dataset.choiceOption = one.id",
+                      "button.addEventListener('click', function () { choose(one.id); });"):
+            self.assertIn(token, text(DATE_CONTROLS_JS))
         self.assertIn("'No default selected'", source)
         choice_gate = source.index("if (primaryDayChoice(result, branch))")
         render_gate = source.index("if (!result.resolved)", choice_gate)
@@ -410,17 +402,19 @@ class DayReaderIntegrationTests(unittest.TestCase):
         self.assertIn("proper-form-choice", value["proper"]["className"])
         self.assertEqual(value["proper"]["tabIndex"], -1)
         self.assertEqual(value["proper"]["headingId"], "proper-form-choice")
-        self.assertEqual(value["proper"]["radioIds"], ["night", "day"])
+        self.assertEqual(value["proper"]["optionIds"], ["night", "day"])
+        self.assertEqual(value["proper"]["types"], ["button", "button"])
         self.assertIn("At Night", value["proper"]["text"])
         self.assertIn("During the Day", value["proper"]["text"])
-        self.assertTrue(value["proper"]["initiallyDisabled"])
-        self.assertTrue(value["proper"]["enabledAfterChoice"])
+        self.assertEqual(value["proper"]["navigatedBeforeChoice"], 0)
+        self.assertEqual(value["proper"]["preselected"], 0)
+        self.assertEqual(value["proper"]["navigatedByOnePress"], 1)
         self.assertEqual(value["proper"]["navigation"]["updates"], {
             "mass": "authored-mass", "form": "day", "location": None,
         })
         self.assertCountEqual(value["proper"]["navigation"]["removals"], ["translation-witness", "location"])
         self.assertEqual(value["calendar"]["headingId"], "calendar-formulary-choice")
-        self.assertEqual(value["calendar"]["radioIds"], ["saint", "feria"])
+        self.assertEqual(value["calendar"]["optionIds"], ["saint", "feria"])
         self.assertEqual(value["calendar"]["navigation"]["updates"], {
             "mass": "saint", "form": None, "location": None,
         })
@@ -462,12 +456,12 @@ class DayReaderIntegrationTests(unittest.TestCase):
         self.assertNotIn("Available source identities", source)
         self.assertNotIn("hook.kind + ': '", source)
         self.assertNotIn("source-identifier', hook", source)
-        self.assertIn("function detailsLinkSection(heading, links)", source)
-        self.assertIn("detailsLinkSection('Related reader'", source)
         self.assertIn("{ label: 'Browse the Propers', href: 'index.html' }", source)
-        self.assertIn("detailsLinkSection('Elsewhere in Triptych'", source)
-        self.assertIn("{ label: 'The Code, Canon by Canon', href: '../law/' }", source)
-        self.assertIn("{ label: 'Every Document', href: '../texts/' }", source)
+        self.assertIn("detailsElsewhere(T,", source)
+        shared = text(DATE_CONTROLS_JS)
+        self.assertIn("detailsLinkSection(T, 'Elsewhere in Triptych'", shared)
+        self.assertIn("{ label: 'The Code, Canon by Canon', href: '../law/' }", shared)
+        self.assertIn("{ label: 'Every Document', href: '../texts/' }", shared)
 
     def test_held_weekday_readings_have_a_scoped_heading_without_settling_orations(self) -> None:
         script = r"""
@@ -475,7 +469,7 @@ const readProduct = file => require(require('path').join(root, 'tools/tests/_pro
 
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const root=process.argv[1],source=fs.readFileSync(process.argv[2],'utf8');
-const begin=source.indexOf('  function resultHeading('),end=source.indexOf('  function commitResultDocuments(',begin);
+const begin=source.indexOf('  function resultHeading('),end=source.indexOf('  function commitResultDocument(',begin);
 assert(begin>=0&&end>begin,'readable-course heading owner is present');
 const heading=eval('('+source.slice(begin,end).trim()+')');
 const read=relative=>readProduct(relative);
@@ -501,7 +495,7 @@ for(const [date,key,name]of [
  assert.equal(result.resolved.formulary,key);assert.equal(result.resolved.standing,'unresolved');
  assert.equal(result.events.length,4);assert(result.events.every(event=>event.selected.kind==='scripture'));
  const row={result,branch},before=JSON.stringify({row,structure});
- assert.equal(heading(row,structure),'Readings for '+name);
+ const shown=heading(row,structure);assert.equal(shown.before+shown.name,'Readings for '+name);
  assert.equal(JSON.stringify({row,structure}),before,'heading cannot alter source/assembly/standing');cases++;
  for(const mutate of [
   r=>{r.result.resolved.formulary='not-held';},
@@ -519,7 +513,7 @@ for(const [date,key,name]of [
   r=>{r.branch.massChoices=[{id:'other'}];}
  ]){const candidate=structuredClone(row);mutate(candidate);assert.equal(heading(candidate,structure),'No day is settled here');negatives++;}
  const winner=structuredClone(row);winner.branch.winner={name:'Settled source celebration'};
- assert.equal(heading(winner,structure),'Settled source celebration');settled++;
+ assert.equal(heading(winner,structure).name,'Settled source celebration');settled++;
 }
 console.log(JSON.stringify({cases,negatives,settled}));
 """
@@ -676,8 +670,8 @@ console.log(JSON.stringify({cases,negatives,settled}));
         # proper-rite Ordinary loading, cross-owner Proper lookup, rubrics and
         # sourced-conclusion pass-through (~0.9 KB). Reconciled with main's
         # indexed Day loading the controller is 135,611 B. Keep a concrete
-        # 136 KiB ceiling; moving the two choice-form builders beside
-        # source-choice-controls.js is the next trim if this tightens again.
+        # 136 KiB ceiling. The page that offers several Masses is drawn beside
+        # the other choices in source-choice-controls.js.
         self.assertLess(DAY_JS.stat().st_size, 136 * 1024)
 
     def test_chromium_evidence_distinguishes_commit_from_visual_settlement(self) -> None:

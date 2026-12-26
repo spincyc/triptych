@@ -1,0 +1,205 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/interpretations.md",
+  "disposition": "PASS",
+  "iteration": 0,
+  "notes": {
+    "checks": [
+      "source-library validate --bindings: valid, 114 bindings",
+      "_proper_study.py check --phase research --mode source (with authority, orientation-v4, date 2027-01-01): passed",
+      "proper-chronology record and annotations --check: current; only the two dependency hashes changed",
+      "check-content-preflight: bindings-valid, chronology-record-current, chronology-annotations-current, restricted-not-reproduced pass",
+      "_proper_study.py source-dispositions: fails at sources[34], as expected until registration",
+      "git diff --check: clean"
+    ],
+    "download_directories": [
+      "<worker-scratch>/w/research-0/dl",
+      "<worker-scratch>/w/research-0/img"
+    ],
+    "downloads_kept_in_scratch": [
+      {
+        "bytes": "344767",
+        "file": "cgl.html",
+        "http": "200",
+        "match_or_kind": "MATCH",
+        "retrieved": "2026-12-23T22:34:46Z",
+        "sha256": "bbaaf5bdf2341d3e157b39223e3440ad6ef81a872990ac33da702a8f17c06c0f",
+        "url": "https://www.corpusthomisticum.org/cgl.html"
+      },
+      {
+        "bytes": "315495",
+        "file": "che01.html",
+        "http": "200",
+        "match_or_kind": "MATCH",
+        "retrieved": "2026-12-23T22:34:47Z",
+        "sha256": "fe64bbf3270ac90daef91e9306b3e2afef8900b1199af19bb8b55b5eb5b66807",
+        "url": "https://www.corpusthomisticum.org/che01.html"
+      },
+      {
+        "bytes": "205071",
+        "file": "che11.html",
+        "http": "200",
+        "match_or_kind": "MATCH",
+        "retrieved": "2026-12-23T22:34:48Z",
+        "sha256": "66e8bbc40821cc53fd10f9f0b76ef762a6853038982ff5ad47c58b872e5302f8",
+        "url": "https://www.corpusthomisticum.org/che11.html"
+      },
+      {
+        "bytes": "151008",
+        "file": "mc-la.html",
+        "http": "200",
+        "match_or_kind": "MATCH",
+        "retrieved": "2026-12-23T22:34:49Z",
+        "sha256": "facb90a6e1b3bd5331dc263eeee344e8aabf549dca7b48c87eba19f5682854a4",
+        "url": "https://www.vatican.va/content/paul-vi/la/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html"
+      },
+      {
+        "bytes": "204167",
+        "file": "lg-en.html",
+        "http": "200",
+        "match_or_kind": "MATCH",
+        "retrieved": "2026-12-23T22:34:50Z",
+        "sha256": "7e0dccd5d56d433a3530defc93eb765ddea634e75269d7619467f32fec5ce1b0",
+        "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html"
+      },
+      {
+        "bytes": "192411",
+        "file": "lg-la.html",
+        "http": "200",
+        "match_or_kind": "MATCH",
+        "retrieved": "2026-12-23T22:34:50Z",
+        "sha256": "0a828abb4be1de13b600bbc9bbae32832ed5ce4dad940629f57aae54c679fe23",
+        "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_lt.html"
+      },
+      {
+        "bytes": "25735",
+        "file": "sedulius2.html",
+        "http": "200",
+        "match_or_kind": "MATCH",
+        "retrieved": "2026-12-23T22:34:51Z",
+        "sha256": "b637bce46c81b90d12ce371ec41d5d127fb489796579a0ea5b73912bdc8a91ef",
+        "url": "https://www.thelatinlibrary.com/sedulius2.html"
+      },
+      {
+        "bytes": "42204",
+        "file": "nv-hebr.html",
+        "http": "200",
+        "match_or_kind": "MATCH",
+        "retrieved": "2026-12-23T22:34:51Z",
+        "sha256": "35c3de463524bb90d16c7d6df1ec0fea49199cea6e83cf247ced20edfb5201d9",
+        "url": "https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_nt_epist-hebraeos_lt.html"
+      },
+      {
+        "bytes": "158866",
+        "file": "nv-num.html",
+        "http": "200",
+        "match_or_kind": "MATCH",
+        "retrieved": "2026-12-23T22:34:51Z",
+        "sha256": "5b4b519f908262f4cda0ff8d682b612768b0d9e476028b04c12307aa1cc819eb",
+        "url": "https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_vt_numeri_lt.html"
+      },
+      {
+        "bytes": "985515",
+        "file": "huemer.txt",
+        "http": "200",
+        "match_or_kind": "MATCH",
+        "retrieved": "2026-12-23T22:34:58Z",
+        "sha256": "9b78ca345b38d41e837a636102072746c008737667a9009664f72cd264a61a0d",
+        "url": "https://archive.org/download/sedvliioperaomn01remigoog/sedvliioperaomn01remigoog_djvu.txt"
+      },
+      {
+        "bytes": "307447",
+        "file": "cummiskey-n515.jpg",
+        "http": "200",
+        "match_or_kind": "PAGE-IMAGE",
+        "retrieved": "2026-12-23T22:38:53Z",
+        "sha256": "f1d7f1ce9c87789213fcc6d0fe2d066cb470be932588ea54098a46f0966122fb",
+        "url": "https://archive.org/download/romanmissaltran00churgoog/page/n515_w900.jpg"
+      },
+      {
+        "bytes": "396129",
+        "file": "lasance-n149.jpg",
+        "http": "200",
+        "match_or_kind": "PAGE-IMAGE",
+        "retrieved": "2026-12-23T22:38:56Z",
+        "sha256": "27ff7c59537de9108d114adb14d562edd1dbd96d2a38e1c564badc5c4924dcf9",
+        "url": "https://archive.org/download/the-new-roman-missal/page/n149_w900.jpg"
+      }
+    ],
+    "not_run": [
+      "document-types refresh --check: the leaf has no publication.toml yet",
+      "provenance-matches-run: no generation-metadata.tex yet",
+      "unscoped source-library validate and every check reserved to later stages"
+    ],
+    "records_changed": [
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/interpretations.md",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/scope.md",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/source-bindings.toml",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/review-dependencies.toml",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/instance/manifest.md",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology.toml",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology-annotations.tex"
+    ],
+    "registration_owes": {
+      "new_rows_for_bindings": {
+        "108": "Gregory of Nazianzus, Or. 38.2 (artifact; no passage record)",
+        "109": "Ambrose, De fide V.1.23-24 (artifact; no passage record)",
+        "110": "Cyril, In Ioannem XI, Jn 16:28, Greek passage",
+        "111": "Cummiskey 1861, Salve sancta Parens",
+        "112": "Lasance 1945/46, Lux fulgebit",
+        "113": "John Cassian, De incarnatione VI.19 (artifact; no passage record)",
+        "114": "Bernard, Vigil of the Nativity, 1909 English OCR p. 91 (artifact; no passage record)"
+      },
+      "renewed_rows": [
+        {
+          "binding": 33,
+          "row": 34
+        },
+        {
+          "binding": 34,
+          "row": 35
+        },
+        {
+          "binding": 52,
+          "row": 53
+        },
+        {
+          "binding": 63,
+          "row": 64
+        },
+        {
+          "binding": 70,
+          "row": 71
+        },
+        {
+          "binding": 73,
+          "row": 74
+        },
+        {
+          "binding": 74,
+          "row": 75
+        },
+        {
+          "binding": 104,
+          "row": 105
+        },
+        {
+          "binding": 105,
+          "row": 106
+        }
+      ]
+    },
+    "still_open": [
+      "Gregory's Greek and Ambrose's Latin were not read; both are quoted from nineteenth-century English.",
+      "Bernard's Vigil sermon and Circumcision sermon 1 are quoted from optical text.",
+      "Cassiodorus on Ps 66 was not read.",
+      "Cyril, De fide ad reginas, is not held."
+    ],
+    "tool_or_shared_defects": [
+      "tools/source-library fingerprint artifact.gregory-of-nazianzus.oration-38.1894-browne-swallow-english-web-2026-09-29.complete-oration-text-635aae9d (it loads the whole library) fails: src/sources/works/gregory-of-nyssa/in-ascensionem-christi/editions/mccambley-lectio-divina/artifacts/complete-delivery-98660576/artifact.toml: tracked artifact file does not exist: .../on-the-ascension.pdf. git ls-files lists only artifact.toml there. An unscoped validation in this checkout will probably fail the same way. Fingerprints were taken from the scoped validator instead.",
+      "src/sources/inventories/author-standing-v1.toml has no row for John Cassian; he is used as structure only."
+    ]
+  },
+  "stage": "research",
+  "summary": "Read the existing research records against the passages they cite and corrected them. Main changes: Heb 13:8 is now joined to the Nativity by Gregory of Nazianzus, Ambrose, Cyril and Bernard, where the record said no one read did so; Cyril and Bernard on the circumcision are no longer run together; the three controlling claims now say who states which part and what the editor joins; and the public-domain English of both Entrance antiphons was read on the page images and bound. The bindings validate (114). Source registration owes nine renewed and seven new disposition rows."
+}

@@ -35,34 +35,26 @@ if (check === 'read') {
   const node = T.renderProper(owner, {}, null, {orations: 'en', translationWitness: witness});
   const text = flat(node);
   assert.ok(text.includes(selected.text), 'the literal prayer remains readable');
-  assert.ok(text.includes('early version dated to 1925 by its catalogue'));
-  assert.ok(text.includes('Its translator is unnamed, and its wording follows that printing.'));
+  assert.ok(text.includes(selected.publicNote), 'the plain note of the book stands with the prayer');
   assert.equal(text.includes('whole OCR'), false);
   assert.equal(text.includes('whole-OCR'), false);
   assert.equal(text.includes('"method_path"'), false, 'routine research stays closed in Read');
-  const disclosure = node.querySelector('.translation-apparatus');
-  assert.ok(disclosure && !disclosure.hasAttribute('open'));
-  assert.ok(disclosure.querySelectorAll('p').some(p => p.textContent === selected.caution),
-    'the complete caution is retained byte for byte in the disclosure');
 }
 
 if (check === 'study') {
   for (const [key, role] of [['easter-sunday', 'Collect'],
     ['comm-s-sabinae-martyris', 'Collect'], ['comm-s-sabinae-martyris', 'Secret']]) {
     const selected = T.orationFor(proper(key, role), 'en', witness);
-    assert.ok(selected.text && selected.caution);
-    const node = T.translationCredits(selected, {expanded: true});
-    const disclosure = node.querySelector('.translation-apparatus');
-    assert.ok(disclosure && disclosure.hasAttribute('open'));
-    assert.ok(disclosure.querySelectorAll('p').some(p => p.textContent === selected.caution),
-      key + ' ' + role + ' retains its complete entry-specific caution');
-    assert.ok(flat(node).includes(selected.caution));
+    assert.ok(selected.text && selected.caution, key + ' ' + role + ' keeps its full caution in the data');
+    const node = T.translationCredits(selected);
+    assert.equal(node.querySelector('.translation-credit').textContent, 'Translation: ' + selected.publicLabel);
+    assert.equal(node.querySelector('.translation-qualification').textContent, selected.publicNote);
   }
 }
 
 if (check === 'source_link') {
-  const key = 'comm-s-marci-papae-confessoris';
-  const packRel = 'src/web/data/structure/propers/mass-packs/roman-pre-1955/' + Payload.bucketName(key, 16) + '.json.gz';
+  const key = 'invention-holy-cross';
+  const packRel = 'src/web/data/structure/propers/mass-packs/roman-pre-1955/' + Payload.bucketName(key, Payload.DEFAULT_PACK_BUCKETS) + '.json.gz';
   let earlier;
   try { earlier = readProductJSON(root, packRel)[key]; }
   catch (_error) {
@@ -70,7 +62,7 @@ if (check === 'source_link') {
   }
   const owner = earlier.mass.propers.find(row => row.name === 'Collect');
   const published = owner.published_english_source;
-  assert.match(published.url, /#page=1729$/);
+  assert.match(published.url, /#page=1399$/);
   for (const [orations, textDisplay] of [['en', 'selected'], ['en', 'latin-and-selected'], ['la', 'selected']]) {
     const node = T.renderProper(owner,
       {}, null, {orations, textDisplay, translationWitness: witness});
@@ -104,13 +96,6 @@ if (check === 'boundaries') {
   const unclassified = T.translationCredits(unknown);
   assert.equal(unclassified.querySelector('details'), null);
   assert.ok(flat(unclassified).includes(unknown.caution), 'generic fallback is unchanged');
-  for (const source of [
-    'edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945',
-    'edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861']) {
-    const previous = T.translationCredits({source, caution: 'Existing witness control'});
-    assert.ok(previous.querySelector('.translation-apparatus'));
-    assert.ok(flat(previous).includes('Historical lay translation; not approved for liturgical use.'));
-  }
 }
 """
 

@@ -4,6 +4,7 @@ from importlib.machinery import SourceFileLoader
 from importlib.util import spec_from_loader,module_from_spec
 import copy,csv,hashlib,io,json,re,sys,tomllib,unicodedata,unittest
 from tools.tests import _source_batch_guards as source_batch
+from tools.tests._source_corrections_20261223 import prior_english
 ROOT=Path(__file__).resolve().parents[2]
 CAL=ROOT/"src/sources/calendars"
 LEDGER=ROOT/"src/sources/inventories/roman-1962-proper-translations-v1.toml"
@@ -1008,16 +1009,18 @@ def accepted_albert_relabel():
 
 def prior_english_row(entries,key):
  """A frozen prior row, with each accepted metadata successor replaced by its exact predecessor."""
+ # The rows corrected on 2026-12-23 are read as they stood before that date.
+ row=prior_english(entries[key])
  for target,accepted in ((HOLY_NAME,accepted_holy_name_locator),(BAPTISMAL_WATER,accepted_baptismal_water_note)):
   if key==target:
    before,after=accepted()
-   if entries[key]!=after:raise AssertionError("accepted successor is not installed exactly: "+repr(key))
+   if row!=after:raise AssertionError("accepted successor is not installed exactly: "+repr(key))
    return before
  if key[0]=="s-alberti-magni-episcopi-confessoris-ecclesiae":
   before,after=accepted_albert_relabel()[key]
-  if entries[key]!=after:raise AssertionError("accepted successor is not installed exactly: "+repr(key))
+  if row!=after:raise AssertionError("accepted successor is not installed exactly: "+repr(key))
   return before
- return entries[key]
+ return row
 
 COVERAGE = {'roman-1962': (1427, 219, 1208), 'roman-pre-1955': (1378, 206, 1172)}
 
@@ -1158,7 +1161,7 @@ class English31SourceTests(unittest.TestCase):
   self.assertEqual(len(old),173)
   self.assertIn(HOLY_NAME,OLD_KEYS)
   before,after=accepted_holy_name_locator()
-  self.assertEqual(self.entries[HOLY_NAME],after)
+  self.assertEqual(prior_english(self.entries[HOLY_NAME]),after)
   self.assertIn(BAPTISMAL_WATER,OLD_KEYS)
   prior_rows=[prior_english_row(self.entries,k) for k in OLD_KEYS]
   self.assertEqual(sha(json.dumps(prior_rows,sort_keys=True,ensure_ascii=False)),OLD_ENTRY_SHA)

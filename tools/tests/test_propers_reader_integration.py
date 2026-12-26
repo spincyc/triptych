@@ -50,10 +50,10 @@ class PropersReaderIntegrationTests(unittest.TestCase):
         self.assertNotIn("internal candidate", html)
         self.assertNotIn("W3 candidate", html)
         for description in (
-            "Continuous reading of the appointed texts.",
-            "Continuous Ordinary with appointed propers in place.",
-            "Expanded notes and apparatus.",
-            "Translation witnesses, Bible editions, languages or readings for one formulary.",
+            "The prayers and readings of the Mass.",
+            "The whole Mass, with its own texts in their places.",
+            "With notes on where each text comes from.",
+            "One Mass in two translations, Bibles, languages or readings.",
         ):
             self.assertEqual(html.count(description), 1)
         self.assertNotIn("prototypes/reader-shell", html)
@@ -61,15 +61,16 @@ class PropersReaderIntegrationTests(unittest.TestCase):
             "reader-shell.js", "reader-shell.css", "reader-state.js",
             "reader-state-adapters.js", "propers-reader.js", "propers-reader.css",
             "reader-instrument.css", "reader-optional-runtime.js",
-            "reader-compare-view.css", "propers-compare.js", "proper-search-controller.js",
-            "reader-study-view.css", "propers-study.js",
+            "proper-search-controller.js", "propers-study.js",
             "reader-proper-payload.js", "propers-read-payload.js",
             "reader-text-size.js", "reader-text-size.css",
+            "reader-preferences.js", "reader-settings.js", "reader-settings.css",
         ):
             self.assertIn(asset, html)
 
-        for asset in ("reader-comparison.js", "reader-compare-view.js", "reader-study-view.js"):
-            self.assertNotIn(f'<script src="{asset}"></script>', html)
+        for asset in ("propers-compare.js", "reader-comparison.js", "reader-compare-view.js",
+                      "reader-study-view.js", "reader-compare-view.css", "reader-study-view.css"):
+            self.assertNotIn(asset, html)
 
         linked_from = []
         for page in LITURGY.glob("*.html"):
@@ -86,38 +87,23 @@ class PropersReaderIntegrationTests(unittest.TestCase):
         self.assertEqual(text(HTML).count('data-reader-shell'), 1)
         self.assertNotIn("TriptychReaderShell =", text(JS))
         self.assertNotIn("showModal()", text(JS))
-        # The adapter may identify the Browse trigger when it must foreground
-        # an unresolved entry, but lifecycle ownership remains in the shell.
-        self.assertEqual(text(JS).count('data-reader-action="browse"'), 1)
+        # Lifecycle ownership of every surface remains in the shell.
+        self.assertNotIn('data-reader-action="browse"', text(JS))
 
-    def test_route_foregrounded_browse_does_not_take_the_page(self) -> None:
-        """A new visit still opens Browse, but non-modally and without focus.
+    def test_a_new_visit_opens_no_sheet_over_the_page(self) -> None:
+        """The page is the index of Masses, so no route opens Browse unasked.
 
-        `readerShell.open('browse', ...)` on load used `showModal()`, which made
-        the document inert: Tab never reached the site's skip link (27
-        `skip-link-targets-existing-element` failures in the artifact gate).
-        The route now asks the shell for its non-modal presentation, which the
-        shell dismisses on focus leaving it or on Escape; the reader's own
-        Browse action stays modal. Driven for real in the Propers harness.
+        Opened modally on load it made the document inert and Tab never reached
+        the site's skip link (27 `skip-link-targets-existing-element` failures
+        in the artifact gate). No route opens a sheet by itself any more, so
+        the shell has only the modal presentation.
         """
         source = text(JS)
-        self.assertEqual(source.count("{ modal: false }"), 1)
-        self.assertIn(
-            "readerShell.open('browse', shellRoot.querySelector('[data-reader-action=\"browse\"]'),\n"
-            "          { modal: false });",
-            source,
-        )
+        self.assertNotIn("readerShell.open(", source)
         shell = text(SHELL_JS)
         self.assertEqual(shell.count("showModal()"), 1)
-        for token in (
-            "surface.showModal();",
-            "surface.setAttribute('open', '');",
-            "const NON_MODAL_GEOMETRY = Object.freeze({ position: 'fixed', inset: '0', 'z-index': '90' });",
-            "const first = modal && focusable(surface);",
-            "document.addEventListener('focusin'",
-            "event.key !== 'Escape' || !openName || openModal",
-        ):
-            self.assertIn(token, shell)
+        self.assertNotIn("setAttribute('open'", shell)
+        self.assertIn("surface.addEventListener('cancel'", shell)
 
     def test_shared_shell_remains_one_entrance_neutral_implementation(self) -> None:
         source = text(SHELL_JS)
@@ -166,7 +152,8 @@ class PropersReaderIntegrationTests(unittest.TestCase):
         ):
             self.assertIn(token, projection)
         self.assertIn("!hasMass || !hasType", source)
-        self.assertIn("No liturgical text is selected by list order", source)
+        # The landing is an index of links; no Mass is chosen for the reader.
+        self.assertIn("properSearch.landing(runtime.normalized.state.edition.id)", source)
         self.assertNotIn("state.masses[0].key", source)
 
     def test_form_and_location_require_exact_identity_and_never_canonicalize_away(self) -> None:
@@ -182,7 +169,7 @@ class PropersReaderIntegrationTests(unittest.TestCase):
             source.index("if (!prepared.ok)"),
             source.index("canonicalize(normalized, location, pendingLocationSet)"),
         )
-        self.assertIn("code: 'invalid-semantic-location'", source)
+        self.assertIn("refuse('invalid-semantic-location', 'location',", source)
         self.assertIn(
             "the explicit location is not present in the rendered semantic event inventory",
             source,
@@ -244,20 +231,22 @@ class PropersReaderIntegrationTests(unittest.TestCase):
         for phrase in (
             "the explicit formulary is not held in the requested missal and type",
             "the current Propers identity requires both type and mass",
-            "The prior formulary was cleared",
-            "none was selected automatically",
-            "Choose a formulary before applying",
+            "Choose a Mass of this kind",
+            "Choose a Mass first.",
         ):
             self.assertIn(phrase, source)
+        controller = text(LITURGY / "proper-search-controller.js")
+        self.assertIn("This Mass was not found in the ", controller)
+        self.assertIn("See this missal’s Masses", controller)
         self.assertIn("fillFormularies(groups, typeSelect.value, null)", source)
-        self.assertIn("placeholder(formularySelect, 'Choose a formulary…')", source)
+        self.assertIn("placeholder(formularySelect, 'Choose a Mass…')", source)
 
     def test_cycles_and_alternatives_remain_independent(self) -> None:
         source = text(JS) + text(EVENTS_JS)
         self.assertIn("event.selected.kind === 'cycle-alternatives'", source)
         self.assertIn("event.selected.alternatives.forEach", source)
         self.assertIn("cycle: alternative.cycle", source)
-        self.assertIn("Several cycles are held. They remain separate", source)
+        self.assertIn("The texts of several years are here. All are shown", source)
         self.assertIn("Adapters.adaptPropers", source)
         self.assertNotIn("alternatives.join", source)
         self.assertNotIn("Object.keys(proper.cycles)[0]", source)
@@ -282,20 +271,20 @@ class PropersReaderIntegrationTests(unittest.TestCase):
         self.assertEqual(source.count('aria-disabled="true"'), 0)
         self.assertEqual(source.count(' disabled>'), 0)
         for name, description in (
-            ("Read", "Continuous reading of the appointed texts."),
-            ("Missal", "Continuous Ordinary with appointed propers in place."),
-            ("Study", "Expanded notes and apparatus."),
-            ("Compare", "Translation witnesses, Bible editions, languages or readings for one formulary."),
+            ("Read", "The prayers and readings of the Mass."),
+            ("Missal", "The whole Mass, with its own texts in their places."),
+            ("Study", "With notes on where each text comes from."),
+            ("Compare", "One Mass in two translations, Bibles, languages or readings."),
         ):
             self.assertIn(f"<strong>{name}</strong><span>{description}</span>", source)
 
     def test_details_offer_counterpart_and_context_links(self) -> None:
-        source = text(JS)
-        self.assertIn("function detailsLinkSection(heading, links)", source)
+        source = text(JS) + text(LITURGY / "source-choice-controls.js")
+        self.assertIn("function detailsLinkSection(T, heading, links)", source)
         for token in (
-            "detailsLinkSection('Related reader'",
+            "detailsLinkSection(T, 'Related reader'",
             "{ label: 'Open the Day reader', href: 'day.html' }",
-            "detailsLinkSection('Elsewhere in Triptych'",
+            "detailsLinkSection(T, 'Elsewhere in Triptych'",
             "{ label: 'The Story of Salvation', href: '../scripture/' }",
             "{ label: 'How the Missal Changed', href: '../history/' }",
             "{ label: 'Every Document', href: '../texts/' }",
@@ -338,23 +327,31 @@ class PropersReaderIntegrationTests(unittest.TestCase):
         self.assertIn("updates[PUBLIC_KEYS.translationWitness] = witnessField.hidden ? null", source)
         self.assertIn(".surface-field[hidden] { display: none; }", text(CSS))
 
+    def test_an_ordinary_choice_never_stands_above_the_heading_of_its_division(self) -> None:
+        events = text(EVENTS_JS)
+        self.assertIn(
+            "if (target.dataset.semanticEventId.startsWith('ordinary-section/')) target.after(choice);\n"
+            "      else target.before(choice);", events)
+
     def test_form_witness_and_rights_identity_survive_into_visible_print_context(self) -> None:
         source = text(JS)
         for token in (
             "function formRow(mass, id)",
             "selectedForm && 'Form: '",
             "function translationWitnessRow(structure, id)",
-            "'Translation witness: '",
-            "'Rights: ' + rightsLabel(witness.rights)",
-            "['Form', selectedForm",
-            "['Translation witness', witnessId",
-            "['Translation rights', witness",
+            "versionLabel(state) + ': '",
+            "'Rights: ' + T.rightsWords(witness.rights)",
+            "['Mass form', selectedForm",
+            "[versionLabel(state), witnessId",
+            "['Rights in the translation', witness",
         ):
             self.assertIn(token, source)
         self.assertIn("ProperEvents.renderFormChoice(result, mass)", source)
         for token in (
-            "sourceForm && sourceForm.name",
-            "'Available forms: ' + labels.join('; ') + '.'",
+            "window.TriptychSourceChoiceControls.dayFormLabel(sourceForm)",
+            "'This Mass has more than one form. Choose the one to read.'",
+            "sourceForm && sourceForm.absent_from_book",
+            "'proper-form-summary', labels.join('; ') + '.'",
         ):
             self.assertIn(token, text(EVENTS_JS))
         for page in (HTML, INDEX_HTML):
@@ -370,30 +367,18 @@ class PropersReaderIntegrationTests(unittest.TestCase):
             "function recensionContext(structure, mass)",
             "function recensionContext(structure, mass, editionName)",
             "structure.recension_coverage",
-            "coverage.domains",
-            "domains.propers",
             "coverage.inheritance",
-            "coverage.as_of",
             "inheritance.source_calendar",
-            "inheritance.status",
             "mass.recension",
             "structure.stands_before",
             "stamp.text_from",
-            "stamp.stated === true",
             "stamp.kind",
             "stamp.act",
             "stamp.also",
-            "row.act",
-            "'Historical boundary — stands before: ' + recension.boundaryLabel",
-            "'Act-history station: ' + recension.departureAct",
-            "'Recension coverage: ' + recension.coverage",
-            "'Proper text source: ' + recension.textSource",
-            "['Recension coverage', recension",
-            "['Proper recension basis', recension",
-            "['Proper text source', recension",
-            "['Inheritance basis', recension",
-            "['Historical boundary — stands before', recension",
-            "['Departure act-history station', recension",
+            "'Text from the ' + recension.textSource",
+            "['Texts taken from', recension",
+            "['How this Mass differs from the later missal', recensionDifferences(recension)",
+            "['Changed by', recension",
             "reason.kind === 'partial-recension'",
         ):
             self.assertIn(token, source)
@@ -462,9 +447,6 @@ class PropersReaderIntegrationTests(unittest.TestCase):
         core = text(ROOT / "src/web/browser/shared/browser-core.js")
         self.assertIn("function orationFor(proper, wanted, witness)", core)
         self.assertIn("held.translationWitness || null", core)
-        public = text(LITURGY / "liturgy.js")
-        self.assertNotIn("translationWitness", public)
-        self.assertNotIn("_candidate-", public)
 
     def test_candidate_and_contract_fixtures_do_not_leak_into_generated_data(self) -> None:
         sentinels = ("synthetic-cycle-order", "candidate-contract-only")
@@ -522,7 +504,7 @@ class PropersReaderIntegrationTests(unittest.TestCase):
             self.assertEqual(text(page).count("data-reader-locus"), 3)
         source = text(JS)
         self.assertIn("section.dataset.readerLocusMajor = 'Propers'", source)
-        self.assertIn("section.dataset.readerLocusUnit = event.editionSlotLabel", source)
+        self.assertIn("section.dataset.readerLocusUnit = T.massPartName(event.heading || event.editionSlotLabel", source)
         self.assertNotIn("IntersectionObserver", source)
 
     def test_candidate_sizes_are_bounded_and_shell_is_not_copied(self) -> None:

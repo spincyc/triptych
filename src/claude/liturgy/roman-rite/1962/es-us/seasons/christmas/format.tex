@@ -1,0 +1,27 @@
+% Navidad (edición de Claude, 1962, es-US): ajustes tipográficos de la hoja.
+% Solo presentación. Toda afirmación vive en las secciones y en los registros
+% de investigación.
+%
+% Edición web: la hoja se declara apta para la web, de modo que no usa
+% landscape, multicols, TikZ ni maquetación ligada a la página. Las lecturas
+% diarias y el calendario de los días son tablas o listas ordenadas.
+
+\usepackage{xurl}
+
+% Índice: capítulos y sus secciones, para que cada día con fecha aparezca en él;
+% las fechas del apéndice A no van numeradas y quedan fuera.
+\setcounter{tocdepth}{2}
+
+% Texto latino de una oración, un himno o una antífona: el testigo latino
+% impreso tal como lo da su fuente. Se define con las órdenes internas de
+% quote para que la hoja no use un entorno de cita sin testigo.
+\makeatletter
+\@ifundefined{latinproper}{%
+  \newenvironment{latinproper}{\quote\itshape}{\endquote}%
+}{}
+\makeatother
+
+\setlength{\emergencystretch}{3.0em}
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=10000

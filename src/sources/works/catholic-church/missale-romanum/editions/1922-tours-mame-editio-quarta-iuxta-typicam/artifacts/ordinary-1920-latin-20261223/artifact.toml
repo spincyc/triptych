@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+edition_id = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Only Latin already printed in the 1922 Tours Mame Missale Romanum is transcribed (published before 1931, public domain in the United States). Faithful transcription adds no authorship and is excluded from Triptych CC BY 4.0."
+provenance = "Read on the page images of the registered Mame 1922 PDF (sha256 9873693a2937c6a573ed050351b30c545b7464b87b06390785e504fb0aac7005), artifact PDF pages 170, 185, 385, 387-392, 442-452, 469, 487, 530-531, 988, on 2026-12-23: once on whole pages, then again on enlarged crops. Compared with the registered Bonn printing (sha256 b676ce5c9598b434ac6b356dd48a49c7e864deb49a45480db1f2a5068738ca1d) at the pages each passage names. One agent did both readings. A separate agent then transcribed all 55 rows from the page images without seeing this text: 54 agree in every character, and one differs in a stop. Receipt: workflows/reviews/ordinary-1920-latin-second-reading-2026-12-23/receipt.json. No person has reviewed the text."
+retrieved = "2026-12-23"
+sha256 = "a8324c81887576224aed04e6cae0afc0d8e4819d347a991e30e69fc886e4c87a"
+byte_size = 20649
+path = "src/sources/works/catholic-church/missale-romanum/editions/1922-tours-mame-editio-quarta-iuxta-typicam/artifacts/ordinary-1920-latin-20261223/text.tsv"
+encoding = "utf-8"
+indexable = true
+derived_from = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+transformation = "Join physical wraps and line-end hyphens, and close the space before colons and semicolons. Set decorative initials and small capitals in normal capitals. Keep the printed words, accents, j spellings, ligatures, capitals, pointing, paragraph signs, crosses and abbreviations. Leave out the red 'Jungit manus.' inside the prayers whose rows say so. Cut rows only at printed divisions."
+notes = "Prayers, headings and rubrics of the Ordinary, and the season's second prayers, for places where the 1861 Cummiskey book prints only English or nothing. No word is supplied, repaired or expanded. Four rows (rubrica-credo, rubrica-oblatio-hostiae, rubrica-oblatio-calicis, rubrica-praefatio) stand where the lay book prints a title of its own and the Missal prints none. A fifth, rubrica-orationes-secretae, is the Missal's rubric for the Secrets at every Mass; the lay book has a direction only for the second Secret."

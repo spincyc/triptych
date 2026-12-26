@@ -14,6 +14,13 @@ lie. (Sibling tool ids are deliberately not written out here: tmt reads a bare
 one as an undeclared dependency, and this tool invokes none of them.) The Ordinary is not a formulary. It is the frame the formularies are poured
 into, and it gets its own source and its own file.
 
+An edition with no calendar here
+--------------------------------
+The designator registry may offer a book as `ordinary-only`. Its inventory is
+named by its registry key, seats no Proper, and must state its `extent` and
+what is `not_included`. It is written beside the others and listed in
+`editions.json`, never in `index.json`, which the dated entrances open.
+
 Two objects, and only one of them holds words
 ---------------------------------------------
 The book's own words live in an artifact under the edition that prints them ---
@@ -199,11 +206,18 @@ And the slots must run forward through the elements in the order they are
 declared, which makes the file's own order readable as the order of the rite
 and catches a slot moved without its neighbours.
 
+A Mass with several lessons, such as an Ember Saturday, repeats those names. Its
+`lesson_frames` row states the whole order from the Kyrie to the Gospel, and each
+edition states its own.
+
+A rite that departs from the common Order, such as Good Friday or the Easter
+Vigil, declares in `special_mass_frames` what it leaves out, what it adds and
+where its propers stand.
+
 What is NOT declared is as deliberate as what is. A proper the missal does not
-place --- an Ember Saturday's later chants, the whole of Good Friday --- gets no
-slot, and a page must show it in the missal's own order rather than seat it
-somewhere plausible. That is the refusal this layer owes: a seat invented for a
-proper resolves cleanly, reads correctly, and is wrong.
+place gets no slot, and a page must show it in the missal's own order rather
+than seat it somewhere plausible. That is the refusal this layer owes: a seat
+invented for a proper resolves cleanly, reads correctly, and is wrong.
 """
 from __future__ import annotations
 
@@ -217,6 +231,9 @@ import subprocess
 import sys
 import textwrap
 import tomllib
+from datetime import date, timedelta
+from importlib.machinery import SourceFileLoader
+from importlib.util import module_from_spec, spec_from_loader
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -226,6 +243,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from _browser_data import ProductError, assert_working_output, committed_data_root, working_data_root  # noqa: E402
 
 import _calendars  # noqa: E402
+import _missal_designators  # noqa: E402
 import _gzip_packs  # noqa: E402
 import _missal_coverage  # noqa: E402
 import _qualified_public_domain  # noqa: E402
@@ -394,6 +412,7 @@ DEFAULT_DATA = working_data_root(ROOT)
 CALENDARS = ROOT / "src" / "sources" / "calendars"
 SCHEMA = "triptych-ordo-missae/v1"
 OUT_SCHEMA = "triptych-ordinary-structure/v1"
+EDITIONS_SCHEMA = "triptych-missal-editions/v1"
 PROPERS_OUT_SCHEMA = "triptych-propers-structure/v1"
 INVENTORY_SUFFIX = "-ordo-missae-v1.toml"
 
@@ -430,8 +449,20 @@ RESTRICTED_WITNESS_FIELDS = {
     "id", "lang", "state", "label", "acknowledgement", "caution", "artifacts"
 }
 
+# What the reader's page says of a witness, in place of the record's own terms.
+PUBLIC_WORDS = ("public_label", "public_note")
+
 REQUIRED_TOP = ("schema", "calendar", "title", "advisory", "derived_from", "sections")
 ELEMENT_KINDS = ("heading", "rubric", "prayer", "form", "dialogue")
+# An ordinary-only edition (`capability` in the designator registry) has no
+# calendar and no Propers, so it seats and appoints nothing, and it must say
+# what a reader will not find in it.
+ORDINARY_ONLY_REQUIRED = ("extent", "not_included")
+CALENDAR_ONLY_FIELDS = (
+    "slots", "slots_derived_from", "appointments", "dismissal", "proper_rites", "lesson_frames",
+    "lesson_frame_cues", "reading_notes", "passion_readings", "special_mass_frames", "undated",
+)
+NOT_INCLUDED_KINDS = ("changes-by-day", "not-prepared")
 SLOT_SIDES = ("before", "after")
 
 # The languages an Ordinary is held in, and for each the side of `absent` that
@@ -503,7 +534,7 @@ INCIPIT_MARKER_FIELDS = {"element", "printed_marker"}
 # complete context vocabulary this layer currently knows how to publish; a new
 # liturgical rule therefore needs a reviewed schema addition, not a prose
 # string a browser would have to interpret.
-VARIANT_FIELDS = {"group", "name", "what", "options"}
+VARIANT_FIELDS = {"group", "name", "what", "public_note", "options"}
 VARIANT_OPTION_FIELDS = {"id", "name", "default"}
 ALTERNATIVE_FIELDS = {"group", "option"}
 CONDITION_FIELDS = {
@@ -521,12 +552,29 @@ CONDITION_FIELDS = {
     # a declared default, resolved once in `ordinary-seating.js`.
     "appointed": {"kind", "variable", "options", "basis"},
     "unappointed": {"kind", "variable", "basis"},
+    # A part that belongs to an occasion at some Masses and is no part of the
+    # rest. No date establishes the occasion: a Sunday does not say which Mass
+    # is the principal one, or whether anybody comes to Communion. Both pages
+    # therefore state when each is used. The day page shows the people's
+    # Communion under its statement, and the others when the reader asks.
+    "occasional": {"kind", "occasion", "basis"},
 }
+CONDITION_OCCASIONS = (
+    "sunday-sprinkling",
+    "sunday-sprinkling-in-paschal-time",
+    "communion-of-the-faithful",
+    "prayers-after-low-mass",
+)
 # `or_unappointed = true` also shows an `appointed` element when nothing
 # appoints the variable: the Sanctus printed after the common Preface stands on
 # a day whose Preface is not established, because whatever Preface is said the
 # Sanctus follows it.
-CONDITION_OPTIONAL_FIELDS = {"appointed": {"or_unappointed"}}
+CONDITION_OPTIONAL_FIELDS = {
+    "appointed": {"or_unappointed"},
+    # What a date does settle of an occasion's part: the only days it is used,
+    # the days it is not, and the Masses that never have it.
+    "occasional": {"days", "except_days", "except_masses"},
+}
 CONDITION_PREDICATES = (
     "sunday-outside-advent-and-lent",
     "solemnity-or-feast",
@@ -542,6 +590,15 @@ CONDITION_PREDICATES = (
     "1962-prayers-at-foot",
     "1962-lavabo-doxology",
     "1962-last-gospel-of-john",
+    # The older book's own rules (`pre_1955_usage_table`), not the 1962 lists.
+    "pre-1955-requiem",
+    "pre-1955-outside-requiem",
+    "pre-1955-psalm-42",
+    "pre-1955-lavabo-doxology",
+    "pre-1955-agnus-dei",
+    "pre-1955-last-gospel-of-john",
+    # What the lay book of 1861 adds of its own: false in every Mass.
+    "pre-1955-lay-book-addition",
     "second-reading-appointed",
     # Exact Gospel headings are selected only from the appointed reading's
     # resolved canonical book; unknown or conflicting citations stay unknown.
@@ -584,6 +641,9 @@ INSERTED_FIELDS = {
     # publishable witness, exactly as an inline element does (`side_text`):
     # the 1962 Canon's proper forms are printed by no row of the 1861 book.
     "english", "latin", "english_turns", "latin_turns", "english_alternatives",
+    # Why a rubric with its own text needs no appointment: the Missal prints it
+    # at this place in every Mass.
+    "every_mass_basis",
 }
 
 # A printed junction: where a target edition continues a witness's row with
@@ -653,7 +713,10 @@ LATIN_REPLACES_FIELDS = {"witness", "artifact", "text_sha256"}
 # through the following Saturday.  The span is declared, never inferred, with
 # a structured window (counted from a movable anchor, as appointment spans are)
 # and a project-written rubric sentence; the words themselves stay in the row.
+# Words left out on some days are declared with `unsaid` instead. They close the
+# row, and the day page drops them there; the book's own rubric says so beside them.
 CONDITIONAL_SPAN_FIELDS = {"element", "lang", "text", "said", "rubric", "locus"}
+UNSAID_SPAN_FIELDS = {"element", "lang", "text", "unsaid", "locus"}
 CONDITIONAL_SAID_FIELDS = {"anchor", "from", "to"}
 
 # A collated text whose finding establishes that its WORDS are the controlling
@@ -1335,6 +1398,17 @@ def appointment_coverage(appointments: dict, sections: list[dict], name: str) ->
             )
 
 
+def anchored_days(value: object) -> bool:
+    """A run of days counted from a movable feast: {anchor, from, to}."""
+    return (
+        isinstance(value, dict)
+        and set(value) == CONDITIONAL_SAID_FIELDS
+        and value["anchor"] in APPOINTMENT_ANCHORS
+        and all(type(value[one]) is int for one in ("from", "to"))
+        and value["from"] <= value["to"]
+    )
+
+
 def element_conditions(entry: dict, options: dict[str, str], key: str,
                        name: str, appointments: dict | None = None) -> list[dict]:
     """Closed positive/context conditions; never executable inventory prose."""
@@ -1394,6 +1468,21 @@ def element_conditions(entry: dict, options: dict[str, str], key: str,
                         f"{name}: element {key} appointed options must be a nonempty "
                         f"duplicate-free subset of {variable}'s declared options"
                     )
+        elif kind == "occasional":
+            if condition["occasion"] not in CONDITION_OCCASIONS:
+                raise SourceError(
+                    f"{name}: element {key} names occasion {condition['occasion']!r}; "
+                    f"one of {', '.join(CONDITION_OCCASIONS)} is required"
+                )
+            for field in ("days", "except_days"):
+                runs = condition.get(field)
+                if runs is not None and (
+                    not isinstance(runs, list) or not runs or not all(map(anchored_days, runs))
+                ):
+                    raise SourceError(
+                        f"{name}: element {key} {field} must list runs of "
+                        "{anchor, from, to} with a declared anchor and from <= to"
+                    )
         elif kind == "include-when-proper-rite":
             rite = condition["rite"]
             if not isinstance(rite, str) or not APPOINTMENT_OPTION_RE.fullmatch(rite):
@@ -1431,6 +1520,34 @@ def element_conditions(entry: dict, options: dict[str, str], key: str,
     return held
 
 
+def occasions_of(sections: list[dict]) -> dict[str, list[dict]]:
+    """The conditions of the parts that only some Masses have, by occasion."""
+    held: dict[str, list[dict]] = {}
+    for section in sections:
+        for element in section["elements"]:
+            for row in element["conditions"] or []:
+                if row["kind"] == "occasional":
+                    held.setdefault(row["occasion"], []).append(row)
+    return held
+
+
+def occasion_masses(source: dict, sections: list[dict], sources: Path, name: str) -> None:
+    """A Mass that never has an occasion's part is one of the calendar's own."""
+    named = [row["except_masses"] for rows in occasions_of(sections).values()
+             for row in rows if "except_masses" in row]
+    if not named:
+        return
+    masses = _calendars.mass_index(
+        _calendars.load_document(sources / "calendars", source["calendar"], effective=True))
+    for keys in named:
+        if not isinstance(keys, list) or not keys or len(set(keys)) != len(keys) or not set(keys) <= masses.keys():
+            raise SourceError(f"{name}: except_masses names an unknown or repeated Mass")
+
+
+# The editions whose weekday Masses have a prayer over the people and preliminary
+# lessons. The older one inherits most of these Masses, so its rows are read from
+# the merged calendar.
+FERIAL_FRAME_CALENDARS = ("roman-1962", "roman-pre-1955")
 PROPER_RITE_FIELDS = {"id", "edition", "semantic_role", "own_conclusion", "locus", "appointments"}
 PROPER_RITE_APPOINTMENT_FIELDS = {"mass", "form_id", "proper", "occurrence", "locus"}
 
@@ -1442,7 +1559,32 @@ def formulary_ordinary(source: dict, appointments: dict, name: str) -> dict:
     rows = source["formulary_ordinary"]
     keys = {"octave-saint-stephen", "octave-saint-john", "octave-holy-innocents", "vigil-epiphany",
             "rogation-mass", "ss-philippi-iacobi-apostolorum", "invention-holy-cross", "apparition-saint-michael",
-            "vigil-saint-matthias"}
+            "vigil-saint-matthias",
+            # The Missal's own rubrics omit the Gloria from Septuagesima to
+            # Wednesday of Holy Week, in Advent, on the September Ember days
+            # and on these Vigils.
+            "advent-1", "advent-2", "advent-3", "advent-4", "advent-ember-wednesday",
+            "advent-ember-friday", "advent-ember-saturday", "septuagesima", "sexagesima",
+            "quinquagesima", "ash-wednesday", "thursday-after-ash-wednesday",
+            "friday-after-ash-wednesday", "saturday-after-ash-wednesday",
+            "lent-1", "lent-1-monday", "lent-1-tuesday", "lent-1-ember-wednesday",
+            "lent-1-thursday", "lent-1-ember-friday", "lent-1-ember-saturday",
+            *(f"lent-{week}{day}" for week in (2, 3, 4) for day in (
+                "", "-monday", "-tuesday", "-wednesday", "-thursday", "-friday", "-saturday")),
+            *(f"passion-{day}" for day in (
+                "sunday", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday")),
+            "palm-sunday", "holy-monday", "holy-tuesday", "holy-wednesday",
+            "september-ember-wednesday", "september-ember-friday", "september-ember-saturday",
+            # In the week of Pentecost they have the Gloria and the Creed.
+            "pentecost-ember-wednesday", "pentecost-ember-friday", "pentecost-ember-saturday",
+            "vigil-nativity-saint-john-baptist", "vigil-saints-peter-paul",
+            "vigil-saint-lawrence", "vigil-assumption",
+            # The Vigils of Eastertide have the Gloria, and no Creed.
+            "vigil-of-the-ascension", "vigil-of-pentecost",
+            # Holy Thursday has the Gloria, the Creed and the Preface of the Cross.
+            "mass-of-the-lords-supper",
+            # Holy Saturday has the Gloria and the Easter Preface, and no Creed.
+            "easter-vigil"}
     if source["calendar"] != "roman-pre-1955" or not isinstance(rows, dict) or set(rows) != keys:
         raise SourceError(f"{name}: malformed formulary Ordinary appointments")
     prefaces = {option["id"] for option in appointments.get("preface", {}).get("options", [])}
@@ -1459,13 +1601,13 @@ def formulary_ordinary(source: dict, appointments: dict, name: str) -> dict:
 
 
 def nativity_vigil_ordinary(source: dict, appointments: dict, name: str) -> dict:
-    """Bind the two printed Vigil uses to a Creed decision and an available Preface."""
+    """Bind the two printed Vigil uses, both without Gloria, to a Creed decision and an available Preface."""
     if "nativity_vigil_ordinary" not in source:
         return {}
     rule = source["nativity_vigil_ordinary"]
     uses = {"sunday-nativity-vigil", "weekday-nativity-vigil"}
     if (source["calendar"] != "roman-pre-1955" or not isinstance(rule, dict) or
-            set(rule) != {"mass", "form_id", "locus"} | uses or
+            set(rule) != {"mass", "form_id", "locus", "gloria"} | uses or rule["gloria"] is not False or
             (rule["mass"], rule["form_id"]) != ("vigil-nativity-lord", "main") or
             not isinstance(rule["locus"], str) or not rule["locus"].strip()):
         raise SourceError(f"{name}: malformed Nativity Vigil Ordinary declaration")
@@ -1492,6 +1634,7 @@ def hymn_rule_table(source: dict, sources: Path, name: str) -> dict:
         "ferial_only": ("feria", None, None),
         "ritual_gloria_only": ("ritual", True, False),
         "rogation_votive": ("votive", False, False),
+        "votive_gloria": ("votive", True, False),
         "requiem": ("requiem", False, False),
         "no_mass": ("undetermined", None, None),
     }
@@ -1537,7 +1680,7 @@ def hymn_rule_table(source: dict, sources: Path, name: str) -> dict:
                            "primary": primary}}
     usage = source.get("ordinary_usage")
     if usage is not None:
-        fields = {"locus", "passion_temporal", "conditional_preparation", "omitted_preparation", "threefold_miserere_nobis", "last_gospel_omitted"}
+        fields = {"locus", "passion_temporal", "conditional_preparation", "omitted_preparation", "threefold_miserere_nobis", "last_gospel_omitted", "last_gospel"}
         if not isinstance(usage, dict) or set(usage) != fields or not usage["locus"]:
             raise SourceError(f"{name}: invalid 1962 Ordinary usage declaration")
         for group in ("passion_temporal", "conditional_preparation", "omitted_preparation", "threefold_miserere_nobis"):
@@ -1550,8 +1693,215 @@ def hymn_rule_table(source: dict, sources: Path, name: str) -> dict:
             forms = {form["id"] for form in masses[pair["mass"]].get("forms", [])} or {"main"}
             if pair["form"] not in forms:
                 raise SourceError(f"{name}: invalid last Gospel form {pair}")
+        last = usage["last_gospel"]
+        if not isinstance(last, dict) or set(last) != {"another"} or not isinstance(last["another"], list):
+            raise SourceError(f"{name}: last Gospel declaration names only the Masses with another Gospel")
+        for row in last["another"]:
+            # St John is already left out of a Mass that may have another Gospel.
+            if (not isinstance(row, dict) or set(row) - {"conditional"} != {"mass", "form", "gospel", "note", "locus"}
+                    or row.get("conditional", True) is not True or not str(row["locus"]).strip()
+                    or {"mass": row["mass"], "form": row["form"]} not in usage["last_gospel_omitted"]):
+                raise SourceError(f"{name}: invalid last Gospel declaration {row}")
+            check_last_gospel(row, masses, name)
         result["ordinary_usage"] = usage
     return result
+
+
+def check_last_gospel(row: dict, masses: dict, name: str) -> None:
+    """The Gospel a book names for the end of a Mass is one held Scripture row."""
+    gospel = row["gospel"]
+    if (not isinstance(row["note"], str) or not row["note"].strip() or not isinstance(gospel, dict)
+            or set(gospel) not in ({"mass", "proper"}, {"day", "proper"}) or gospel.get("day", "sunday") != "sunday"):
+        raise SourceError(f"{name}: last Gospel of {row['mass']} needs its source and its note")
+    held = [proper for proper in masses.get(gospel.get("mass"), {}).get("propers", [])
+            if proper.get("name") == gospel["proper"] and proper.get("source") == "scripture"]
+    if "mass" in gospel and len(held) != 1:
+        raise SourceError(f"{name}: last Gospel of {row['mass']} is not one held Gospel: {gospel}")
+
+
+def requiem_masses(document: dict) -> set[str]:
+    """The Masses of the Dead of a calendar, by their kind or by the section they stand in."""
+    return {mass["key"] for section, held in document["sections"].items() for mass in held["masses"]
+            if "requiem" in (section, mass.get("kind"))}
+
+
+def pre_1955_usage_table(source: dict, sources: Path, name: str) -> dict:
+    """What the older book leaves out, and in which Masses, each rule with its place."""
+    usage = source.get("ordinary_usage")
+    if usage is None or source["calendar"] != "roman-pre-1955":
+        return {}
+    groups = ("requiem", "passiontide", "no_agnus_dei")
+
+    def placed(row: object, fields: set[str], what: str) -> dict:
+        if (not isinstance(row, dict) or set(row) != fields | {"locus"}
+                or not isinstance(row["locus"], str) or not row["locus"].strip()):
+            raise SourceError(f"{name}: ordinary_usage {what} needs its fields and its place in the book")
+        return row
+
+    if not isinstance(usage, dict) or set(usage) != {*groups, "last_gospel"}:
+        raise SourceError(f"{name}: ordinary_usage lacks one of the older book's rules")
+    document = _calendars.load_document(sources / "calendars", source["calendar"], effective=True)
+    masses = _calendars.mass_index(document)
+    result = {}
+    for group in groups:
+        keys = placed(usage[group], {"masses"}, group)["masses"]
+        if not isinstance(keys, list) or not keys or len(set(keys)) != len(keys) or not set(keys) <= masses.keys():
+            raise SourceError(f"{name}: unknown or repeated Mass in ordinary_usage {group}")
+        result[group] = {"locus": usage[group]["locus"], "masses": list(keys)}
+    # A Mass the calendar files as a Requiem needs no second listing. One taken from
+    # the 1962 calendar has no kind of its own: the section it stands in says it.
+    requiem = result["requiem"]["masses"]
+    requiem.extend(sorted(requiem_masses(document) - set(requiem)))
+    last = placed(usage["last_gospel"], {"another", "saint_john", "commemorated", "note", "open_sundays"}, "last_gospel")
+    named = set()
+    for pair in [*last["another"], *last["saint_john"]]:
+        fields = {"mass", "form"}
+        if pair in last["another"]:
+            fields |= {"gospel", "note"} | ({"conditional"} if pair.get("conditional") is True else set())
+        placed(pair, fields, "last_gospel Mass")
+        if "gospel" in pair:
+            check_last_gospel(pair, masses, name)
+        if pair["mass"] not in masses or (pair["mass"], pair["form"]) in named:
+            raise SourceError(f"{name}: unknown or repeated Mass in ordinary_usage last_gospel")
+        named.add((pair["mass"], pair["form"]))
+        if pair["form"] not in ({form["id"] for form in masses[pair["mass"]].get("forms", [])} or {"main"}):
+            raise SourceError(f"{name}: invalid last Gospel form {pair}")
+    if (not isinstance(last["commemorated"], list) or not last["commemorated"]
+            or not set(last["commemorated"]) <= {"sunday", "feria", "vigil"}
+            or not isinstance(last["note"], str) or not last["note"].strip()
+            or not isinstance(last["open_sundays"], list)
+            or not all(isinstance(day, str) and re.fullmatch(r"\d{2}-\d{2}", day) for day in last["open_sundays"])):
+        raise SourceError(f"{name}: ordinary_usage last_gospel names an unknown kind of day or date, or lacks its note")
+    result["last_gospel"] = last
+    return {"ordinary_usage": result}
+
+
+def day_ordinary_table(source: dict, appointments: dict, sources: Path, name: str) -> dict:
+    """The older book's Gloria, Creed and Preface by the day's rite and its commemorations."""
+    rule = source.get("day_ordinary")
+    if rule is None:
+        return {}
+    fields = {
+        "gloria": {"locus", "eastertide", "eastertide_only", "sundays_only"},
+        "creed": {"locus", "simple", "masses"},
+        "preface": {"locus", "default", "octaves", "by_octave", "common", "sunday", "of_the_lord", "feasts_of_the_lord", "nativity", "not_in_advent", "running"},
+    }
+    if (source["calendar"] != "roman-pre-1955" or not isinstance(rule, dict) or set(rule) != set(fields)
+            or any(not isinstance(rule[part], dict) or set(rule[part]) != named or not str(rule[part]["locus"]).strip()
+                   for part, named in fields.items())):
+        raise SourceError(f"{name}: day_ordinary needs the Gloria, the Creed and the Preface, each with its place in the book")
+    gloria, creed, preface = rule["gloria"], rule["creed"], rule["preface"]
+    calendar = sources / "calendars" / source["calendar"]
+    bases = {row["id"] for row in _calendars.read_yaml(calendar / "rubrics.yaml")["bases"]}
+    document = _calendars.load_document(sources / "calendars", source["calendar"], effective=True)
+    masses, requiem = _calendars.mass_index(document), requiem_masses(document)
+    options = {option["id"] for option in appointments.get("preface", {}).get("options", [])}
+    nativity, spans = preface["nativity"], preface["running"]
+    for what, named, known in (
+            ("kind of day", [*creed["simple"], *gloria["eastertide_only"], *preface["feasts_of_the_lord"]], bases),
+            ("Mass", creed["masses"], masses), ("Mass", gloria["sundays_only"], masses), ("Mass", [preface["common"], *preface["by_octave"]], masses),
+            ("Mass", [*preface["octaves"], *nativity["days"]], masses),
+            ("Preface", [preface["default"], preface["sunday"], preface["not_in_advent"], nativity["option"], *preface["of_the_lord"],
+                         *preface["octaves"].values(), *(span["option"] for span in spans)], options)):
+        if set(named) - set(known):
+            raise SourceError(f"{name}: day_ordinary names an unknown {what} {sorted(set(named) - set(known))}")
+    if len(set(creed["masses"])) != len(creed["masses"]):
+        raise SourceError(f"{name}: day_ordinary repeats a Mass with the Creed")
+    season = gloria["eastertide"]
+    if (not isinstance(season, dict) or set(season) != {"anchor", "from", "to"} or season["anchor"] != "easter"
+            or not type(season["from"]) is type(season["to"]) is int):
+        raise SourceError(f"{name}: day_ordinary needs Eastertide counted from Easter")
+    for span in [nativity, *spans]:
+        dated = all(re.fullmatch(r"\d{2}-\d{2}", str(span.get(end))) for end in ("from", "to"))
+        anchored = span.get("anchor") in {"easter", "ascension_thursday_form"} and type(span.get("from")) is type(span.get("to")) is int
+        if set(span) - {"anchor", "days"} != {"from", "to", "option"} or not (dated and "anchor" not in span or anchored):
+            raise SourceError(f"{name}: day_ordinary has an invalid span {span}")
+    # An inherited Mass has only the directions this book's own witness gives.
+    attested = _calendars.read_yaml(calendar / "propers.yaml").get("attested_appointments") or {}
+
+    def directions(key: str) -> set[str]:
+        mass = masses[key]
+        if (mass.get("recension") or {}).get("stated"):
+            rows = [mass.get("ordinary_appointments"), *(form.get("ordinary_appointments") for form in mass.get("forms") or [])]
+        else:
+            rows = [attested.get(key), *((attested.get(key) or {}).get("forms") or {}).values()]
+        return {row["preface"]["option"] for row in rows if row and "preface" in row}
+
+    # A commemorated day lends its own printed Preface, never that of an octave.
+    lent, popes = {}, {}
+    for key, mass in sorted(masses.items()):
+        prefaces = directions(key)
+        origin = mass.get("takes_from")
+        if (origin.get("mass") if isinstance(origin, dict) else origin) == preface["common"]:
+            popes[key] = next(iter(directions(preface["common"])))
+        elif len(prefaces) == 1 and key not in preface["by_octave"] and key not in requiem:
+            lent[key] = prefaces.pop()
+    return {"day_ordinary": {"gloria": gloria, "creed": creed, "preface": {**preface, "masses": lent, "popes": popes}}}
+
+
+def kinds_of_day(sources: Path, calendar: str, name: str) -> tuple[dict[str, dict], list[dict]]:
+    """The kind of day that `calendar-rubrics` gives each Mass, and all the kinds."""
+    loader = SourceFileLoader("_ordinary_calendar_rubrics", str(ROOT / "tools" / "calendar-rubrics"))
+    owner = module_from_spec(spec_from_loader(loader.name, loader))
+    loader.exec_module(owner)
+    root = sources / "calendars"
+    document, masses = owner.load_source(root, calendar), owner.load_masses(root, calendar)
+    native, problems = owner.kalendarium_rules(root, calendar, document, masses, name)
+    assigned, found = owner.assign(document | {"assignment": [*native, *document["assignment"]]}, masses, name)
+    if problems or found:
+        raise SourceError("; ".join([*problems, *found]))
+    bases = {row["id"]: row for row in document["bases"]}
+    return {key: bases[row["basis"]] for key, row in assigned.items()}, document["bases"]
+
+
+def hymns_by_name_table(source: dict, tables: dict, sources: Path, name: str) -> dict:
+    """Whether a Mass itself decides its Gloria and its Creed, when no date is given.
+
+    These are the rules of the day, as far as they need no date. A Mass that a list
+    does not name leaves that hymn to its day: the page says so and offers the words.
+    """
+    rules, days = tables.get("hymn_rules"), tables.get("day_ordinary")
+    if not rules and not days:
+        return {}
+    kinds, bases = kinds_of_day(sources, source["calendar"], name)
+    masses = _calendars.mass_index(_calendars.load_document(sources / "calendars", source["calendar"], effective=True))
+    states: dict[str, dict[str, bool | None]] = {"gloria": {}, "creed": {}}
+    if rules:
+        # A Mass below the Sundays of the second class is never the Mass of a Sunday.
+        sunday = max(row["row"] for row in bases if row["nature"] == "sunday" and row["row"])
+        octaves = [span for span in rules["creed_octave_spans"] if "anchor" not in span]
+        for key, row in rules["primary"].items():
+            if row["use"] != "office":
+                continue
+            day, kind = str(masses[key].get("date") or ""), kinds.get(key) or {}
+            within = day and any(span["from"] <= day or day <= span["to"] for span in octaves)
+            weekday = kind.get("nature") == "feria" or (kind.get("row") or 0) > sunday
+            states["gloria"][key] = row["gloria"]
+            states["creed"][key] = True if row["creed"] or within else False if weekday else None
+    else:
+        gloria, creed = days["gloria"], days["creed"]
+        # Easter falls from 22 March to 25 April.
+        season = [(date(2001, 3, 22) + timedelta(gloria["eastertide"]["from"])).strftime("%m-%d"),
+                  (date(2001, 4, 25) + timedelta(gloria["eastertide"]["to"])).strftime("%m-%d")]
+        for key, kind in kinds.items():
+            day = str(masses[key].get("date") or "")
+            if kind["id"] == "displaced-sunday" or key in gloria["sundays_only"]:
+                pass
+            elif kind["id"] in gloria["eastertide_only"]:
+                states["gloria"][key] = False if day and not season[0] <= day <= season[1] else None
+            elif kind["nature"] in ("sunday", "feast", "day-within-an-octave", "office"):
+                states["gloria"][key] = True
+            if kind["id"] in creed["simple"]:
+                states["creed"][key] = False
+            elif key in creed["masses"] or kind["nature"] == "sunday" and kind["id"] != "displaced-sunday":
+                states["creed"][key] = True
+        # What the Missal prints in a Mass itself holds for every form of it.
+        for key, row in source.get("formulary_ordinary", {}).items():
+            for hymn in states.keys() & row.keys():
+                states[hymn][key] = row[hymn]
+    return {"hymns_by_name": {hymn: {word: sorted(key for key, state in held.items() if state is said)
+                                     for word, said in (("said", True), ("left_out", False))}
+                              for hymn, held in states.items()}}
 
 
 def lesson_cues(source: dict, library: dict, name: str) -> dict:
@@ -1560,7 +1910,7 @@ def lesson_cues(source: dict, library: dict, name: str) -> dict:
         return {}
     control = source.get("lesson_frame_cues")
     fields = {"artifact_id", "locus", "editorial_note_la", "editorial_note_en"}
-    if (not source.get("lesson_frames") or not isinstance(control, dict) or set(control) != fields
+    if (not source.get("lesson_frames") or not isinstance(control, dict) or set(control) - {"solemn_note"} != fields
             or not all(isinstance(value, str) and value.strip() for value in control.values())):
         raise SourceError(f"{name}: lesson frames require a sourced bilingual cue table")
     record = library.get(control["artifact_id"], {})
@@ -1575,7 +1925,71 @@ def lesson_cues(source: dict, library: dict, name: str) -> dict:
                               for row in rows},
         "lesson_frame_note": {"la": control["editorial_note_la"], "en": control["editorial_note_en"]},
         "lesson_frame_cue_locus": control["locus"],
+        **({"lesson_frame_solemn_note": control["solemn_note"]} if "solemn_note" in control else {}),
     }
+
+
+def reading_note_table(source: dict, sources: Path, name: str) -> dict:
+    """Join the book's directions inside a reading or chant to their exact Proper rows."""
+    if "reading_notes" not in source:
+        return {}
+    notes = source["reading_notes"]
+    if source.get("calendar") != "roman-pre-1955" or not isinstance(notes, list) or not notes:
+        raise SourceError(f"{name}: reading_notes belongs to the older Missal")
+    masses = _calendars.mass_index(_calendars.load_document(sources / "calendars", source["calendar"]))
+    seen = set()
+    for row in notes:
+        if not isinstance(row, dict) or set(row) != {"mass", "form_id", "proper", "occurrence", "note", "locus"}:
+            raise SourceError(f"{name}: a reading note requires its exact source fields")
+        try:
+            _calendars.validate_appointment_coordinate(
+                {field: row[field] for field in ("mass", "form_id", "proper", "occurrence")})
+        except ValueError as error:
+            raise SourceError(f"{name}: reading note: {error}") from error
+        address = row["mass"], row["form_id"], row["proper"], row["occurrence"]
+        if not all(isinstance(row[field], str) and row[field].strip() for field in ("note", "locus")):
+            raise SourceError(f"{name}: reading note {address} lacks its words or its place in the book")
+        names = proper_names(masses.get(row["mass"], {}), row["form_id"])
+        if address in seen or names.count(row["proper"]) < row["occurrence"]:
+            raise SourceError(f"{name}: reading note {address} names a repeated or unheld Proper")
+        seen.add(address)
+    return {"reading_notes": notes}
+
+
+def passion_reading_table(source: dict, sources: Path, sections: list[dict], name: str) -> dict:
+    """The older book's Passion: it begins at once, and its last part is read as the Gospel."""
+    table = source.get("passion_readings")
+    if table is None:
+        return {}
+    if (source.get("calendar") != "roman-pre-1955" or not isinstance(table, dict)
+            or set(table) != {"locus", "reading_after", "omit", "masses"}
+            or not isinstance(table["locus"], str) or not table["locus"].strip()):
+        raise SourceError(f"{name}: passion_readings requires the older book's exact source fields")
+    held = {element["key"] for section in sections for element in section["elements"]}
+    if table["reading_after"] not in held or not table["omit"] or not set(table["omit"]) <= held:
+        raise SourceError(f"{name}: passion_readings names a part the Order does not hold")
+    masses = _calendars.mass_index(_calendars.load_document(sources / "calendars", source["calendar"]))
+    seen = set()
+    for row in table["masses"]:
+        if (not isinstance(row, dict) or set(row) != {"mass", "form_id", "first", "last", "locus"}
+                or not all(isinstance(value, str) and value.strip() for value in row.values())):
+            raise SourceError(f"{name}: a Passion requires its Mass, its two parts and its place in the book")
+        names = proper_names(masses.get(row["mass"], {}), row["form_id"])
+        pair = [one for one in names if one in (row["first"], row["last"])]
+        if row["mass"] in seen or pair != [row["first"], row["last"]] or \
+                names.index(row["last"]) != names.index(row["first"]) + 1:
+            raise SourceError(f"{name}: the Passion of {row['mass']} is repeated or not held in its two parts")
+        seen.add(row["mass"])
+    if not seen:
+        raise SourceError(f"{name}: passion_readings names no Mass")
+    return {"passion_readings": table}
+
+
+def proper_names(mass: dict, form_id: str) -> list[str]:
+    """The names of one form's Propers, in the order the book prints them."""
+    holder = mass if form_id == "main" and not mass.get("forms") else next(
+        (form for form in mass.get("forms", []) if form["id"] == form_id), {})
+    return [proper["name"] for proper in holder.get("propers", [])]
 
 
 def lesson_frame_table(source: dict, sources: Path, name: str) -> list[dict]:
@@ -1583,15 +1997,17 @@ def lesson_frame_table(source: dict, sources: Path, name: str) -> list[dict]:
     if "lesson_frames" not in source:
         return []
     frames = source["lesson_frames"]
-    if source["calendar"] != "roman-1962" or not isinstance(frames, list) or not frames:
-        raise SourceError(f"{name}: lesson_frames requires 1962 source declarations")
-    document = _calendars.load_document(sources / "calendars", "roman-1962", effective=False)
+    calendar = source["calendar"]
+    if calendar not in FERIAL_FRAME_CALENDARS or not isinstance(frames, list) or not frames:
+        raise SourceError(f"{name}: lesson_frames requires the declarations of an edition that has them")
+    later = calendar == "roman-1962"
+    document = _calendars.load_document(sources / "calendars", calendar)
     masses = _calendars.mass_index(document)
     fields = {"mass", "form_id", "locus", "preliminary", "collect", "reading", "chants",
               "gloria", "preparation"}
     seen = set()
     for frame in frames:
-        if not isinstance(frame, dict) or set(frame) not in (fields, fields | {"passion"}):
+        if not isinstance(frame, dict) or set(frame) not in ((fields, fields | {"passion"}) if later else (fields,)):
             raise SourceError(f"{name}: lesson frame requires its exact source fields")
         if not all(isinstance(frame[k], str) and frame[k].strip()
                    for k in ("mass", "form_id", "locus", "collect", "reading")):
@@ -1611,7 +2027,7 @@ def lesson_frame_table(source: dict, sources: Path, name: str) -> list[dict]:
             (form for form in mass.get("forms", []) if form["id"] == address[1]), {})
         names = [proper["name"] for proper in holder.get("propers", [])]
         passion = frame.get("passion")
-        if "passion" in frame or address == ("holy-wednesday", "main"):
+        if later and ("passion" in frame or address == ("holy-wednesday", "main")):
             if (address != ("holy-wednesday", "main") or not isinstance(passion, dict)
                     or set(passion) != {"proper", "locus", "chant_before", "reading_after", "omit", "appointments"}
                     or passion["proper"] != "Passion according to Luke" or not passion["locus"]
@@ -1619,8 +2035,8 @@ def lesson_frame_table(source: dict, sources: Path, name: str) -> list[dict]:
                     or passion["reading_after"] != "oblatio/dominus-sit-in-corde-meo"
                     or passion["omit"] != ["oblatio/" + key for key in (
                         "rubrica-munda-cor-meum", "dominus-vobiscum-ante-evangelium",
-                        "rubrica-evangelium-proprium", "rubrica-post-evangelium",
-                        "laus-tibi-christe", "rubrica-cum-sacerdote", "per-evangelica-dicta")]):
+                        "rubrica-post-evangelium", "laus-tibi-christe", "rubrica-cum-sacerdote",
+                        "per-evangelica-dicta")]):
                 raise SourceError(f"{name}: invalid Passion reading or ceremonies for {address}")
             appointments = passion["appointments"]
             if (not isinstance(appointments, list) or len(appointments) != 2
@@ -1644,8 +2060,10 @@ def lesson_frame_table(source: dict, sources: Path, name: str) -> list[dict]:
                     if (row["group"] != "palm-mass-gospel" or choices != [
                             (proper, row["passion_option"]), (row["gospel_proper"], row["gospel_option"])]):
                         raise SourceError(f"{name}: Palm Passion and substitute Gospel disagree with the Proper")
-        expected = ["Introit", *frame["preliminary"], frame["collect"], frame["reading"],
-                    *frame["chants"], passion["proper"] if passion else "Gospel"]
+        divided = next((row for row in (source.get("passion_readings") or {}).get("masses", [])
+                        if (row["mass"], row["form_id"]) == address), None)
+        expected = ["Introit", *frame["preliminary"], frame["collect"], frame["reading"], *frame["chants"],
+                    passion["proper"] if passion else divided["first"] if divided else "Gospel"]
         if (frame["preliminary"][0] != "Collect" or frame["collect"] != "Oratio"
                 or names[:len(expected)] != expected
                 or effective_ordinary_frame(mass, holder, str(address))["applicability"] != "full"):
@@ -1653,12 +2071,89 @@ def lesson_frame_table(source: dict, sources: Path, name: str) -> list[dict]:
     return frames
 
 
-def special_mass_frame_table(source: dict, sources: Path, sections: list[dict], name: str) -> list[dict]:
+PART_PLACES = ("before", "after")
+PART_FIELDS = {
+    "key", "name", "kind", "speaker", "latin_incipit", "missal_number", "direction",
+    "alternatives", "absent_latin", "absent_english", "absent_spanish", *PART_PLACES,
+    *(SIDE_BLOCKS[language["lang"]] for language in FRAME_LANGUAGES),
+}
+
+
+def special_frame_parts(row: dict, keys: list[str], build, absences: dict, where: str) -> list[dict]:
+    """The parts that one exceptional Mass has and the common Order has not.
+
+    A part is an element like any other, built and checked by the same code. It
+    stands before or after one element of the common Order, whether or not that
+    element is said at this Mass. A part that names no absence has no words of
+    its own; one whose words the book prints has, for each language, the text
+    that this project holds or the reason why it holds none.
+    """
+    declared = row.get("parts", [])
+    if not isinstance(declared, list):
+        raise SourceError(f"{where}: malformed special Mass frame parts")
+    sides = [language["absent"] for language in LANGUAGES]
+    texts = {language["absent"]: SIDE_BLOCKS[language["lang"]] for language in FRAME_LANGUAGES}
+    parts = []
+    for entry in declared:
+        place = [side for side in PART_PLACES if isinstance(entry, dict) and side in entry]
+        printed = [side for side in sides if isinstance(entry, dict)
+                   and ("absent_" + side in entry or texts.get(side) in entry)]
+        if (len(place) != 1 or set(entry) - PART_FIELDS or entry[place[0]] not in keys
+                or printed and printed != sides
+                or any("absent_" + side in entry and texts.get(side) in entry for side in sides)
+                or any(not isinstance(entry.get(field), str) or not entry[field].strip()
+                       for field in {"key", "name"} | (entry.keys() & {"direction", "missal_number"}))):
+            raise SourceError(f"{where}: invalid special Mass frame part {entry!r}")
+        if entry.get("absent_spanish", "not-a-text") not in absences:
+            raise SourceError(f"{where}: unknown absence at special Mass frame part {entry['key']}")
+        element = build({"key": row["mass"], "elements": [
+            {"kind": "prayer" if printed else "rubric",
+             **{"absent_" + side: "not-a-text" for side in sides if not printed}}
+            | {key: value for key, value in entry.items() if key not in ("direction", *PART_PLACES)}
+        ]})[0]
+        element["absent"]["spanish"] = entry.get("absent_spanish", "not-a-text")
+        if "direction" in entry:
+            element["direction"] = entry["direction"]
+        parts.append({"anchor": entry[place[0]], "where": place[0], "element": element})
+    return parts
+
+
+def special_frame_order(keys: list[str], parts: list[dict]) -> list[str]:
+    """Every address of one Mass in reading order, said or not."""
+    order = []
+    for key in keys:
+        for where in PART_PLACES:
+            order.extend(part["element"]["key"] for part in parts if (part["anchor"], part["where"]) == (key, where))
+            if where == "before":
+                order.append(key)
+    return order
+
+
+def special_frame_sections(row: dict, order: list[str], excluded: list[str], taken: set[str], where: str) -> list[dict]:
+    """The Mass's own divisions, each from one part to another in reading order."""
+    declared = row.get("sections", [])
+    if not isinstance(declared, list):
+        raise SourceError(f"{where}: malformed special Mass frame sections")
+    reached = -1
+    for entry in declared:
+        if (not isinstance(entry, dict) or set(entry) != {"key", "name", "first", "last"}
+                or any(not isinstance(value, str) or not value.strip() for value in entry.values())
+                or entry["key"] in taken or entry["first"] in excluded
+                or entry["first"] not in order or entry["last"] not in order
+                or not reached < order.index(entry["first"]) <= order.index(entry["last"])):
+            raise SourceError(f"{where}: invalid special Mass frame section {entry!r}")
+        taken.add(entry["key"])
+        reached = order.index(entry["last"])
+    return [dict(entry) for entry in declared]
+
+
+def special_mass_frame_table(source: dict, sources: Path, sections: list[dict], name: str,
+                             build=None, absences: dict | None = None) -> list[dict]:
     """Verify each exceptional Ordinary against its actual formulary and source elements."""
     if "special_mass_frames" not in source:
         return []
     declarations = source["special_mass_frames"]
-    if source["calendar"] not in {"roman-1962", "postconciliar"} or not isinstance(declarations, list) or not declarations:
+    if source["calendar"] not in {"roman-1962", "roman-pre-1955", "postconciliar"} or not isinstance(declarations, list) or not declarations:
         raise SourceError(f"{name}: special_mass_frames requires calendar-specific source declarations")
     masses = _calendars.mass_index(_calendars.load_document(sources / "calendars", source["calendar"], effective=False))
     keys = [e["key"] for section in sections for e in section["elements"]]
@@ -1666,7 +2161,8 @@ def special_mass_frame_table(source: dict, sources: Path, sections: list[dict], 
     seen = set()
     for row in declarations:
         required = {"mass", "form_id", "locus", "exclude", "seats"}
-        if not isinstance(row, dict) or not required <= row.keys() <= required | {"include", "exclude_ranges"}:
+        if not isinstance(row, dict) or not required <= row.keys() <= required | {
+                "include", "exclude_ranges", "parts", "sections", "directions"}:
             raise SourceError(f"{name}: malformed special Mass frame")
         address = row["mass"], row["form_id"]
         mass = masses.get(address[0], {})
@@ -1686,6 +2182,16 @@ def special_mass_frame_table(source: dict, sources: Path, sections: list[dict], 
         if (len(set(excluded)) != len(excluded) or len(set(included)) != len(included)
                 or not set(excluded + included) <= set(keys) or set(excluded) & set(included)):
             raise SourceError(f"{name}: invalid special Mass frame elements at {address}")
+        where = f"{name}: {address[0]}/{address[1]}"
+        parts = special_frame_parts(row, keys, build, absences or {}, where)
+        order = special_frame_order(keys, parts)
+        if len(set(order)) != len(order):
+            raise SourceError(f"{where}: repeated special Mass frame part")
+        divisions = special_frame_sections(row, order, excluded, {s["key"] for s in sections}, where)
+        directions = row.get("directions", {})
+        if (not isinstance(directions, dict) or not set(directions) <= set(keys) - set(excluded)
+                or any(not isinstance(text, str) or not text.strip() for text in directions.values())):
+            raise SourceError(f"{where}: a direction needs a part of the common Order that is said at this Mass")
         names = [proper["name"] for proper in holder.get("propers", [])]
         seats = []
         seated = set()
@@ -1697,7 +2203,7 @@ def special_mass_frame_table(source: dict, sources: Path, sections: list[dict], 
                     ("source_url" in seat and not re.fullmatch(r"https://media\.churchmusicassociation\.org/pdf/missale62\.pdf#page=[1-9]\d*", seat["source_url"])) or
                     not seat["id"] or
                     seat["id"] in {s["id"] for s in seats} or seat["where"] not in ("before", "after") or
-                    seat["anchor"] not in keys or seat["anchor"] in excluded or not seat["propers"]):
+                    seat["anchor"] not in order or seat["anchor"] in excluded or not seat["propers"]):
                 raise SourceError(f"{name}: invalid special Mass frame seat at {address}")
             targets = []
             for entry in seat["propers"]:
@@ -1713,25 +2219,28 @@ def special_mass_frame_table(source: dict, sources: Path, sections: list[dict], 
                 targets.append(target)
             seats.append({**seat, "propers": targets})
         frames.append({"mass": address[0], "form_id": address[1], "locus": row["locus"],
-                       "exclude": excluded, "include": included, "seats": seats})
+                       "exclude": excluded, "include": included, "seats": seats,
+                       **({"parts": parts} if parts else {}),
+                       **({"sections": divisions} if divisions else {}),
+                       **({"directions": directions} if directions else {})})
     return frames
 
 
 def proper_rite_table(source: dict, sources: Path, name: str) -> list[dict]:
     """Join finite source-declared rites to exact authored prayer appointments.
 
-    A displayed name or seasonal date is not a rite. This first closed role is
-    the 1962 ferial prayer over the people; a new role or recension requires an
-    explicit schema extension, rather than borrowing this source's rules.
+    A displayed name or seasonal date is not a rite. The one role is the prayer
+    over the people on the weekdays of Lent. Each edition declares its own Masses
+    and its own rubric; a new role or edition requires an explicit extension.
     """
     if "proper_rites" not in source:
         return []
     declared = source["proper_rites"]
     calendar = source.get("calendar")
-    if calendar != "roman-1962" or not isinstance(declared, list) or not declared:
-        raise SourceError(f"{name}: proper_rites requires a nonempty Roman 1962 source declaration")
+    if calendar not in FERIAL_FRAME_CALENDARS or not isinstance(declared, list) or not declared:
+        raise SourceError(f"{name}: proper_rites requires a nonempty source declaration of an edition that has them")
     try:
-        document = _calendars.load_document(sources / "calendars", calendar, effective=False)
+        document = _calendars.load_document(sources / "calendars", calendar)
     except (OSError, ValueError) as error:
         raise SourceError(f"{name}: proper rites cannot read their calendar source: {error}") from error
     if document.get("calendar") != calendar:
@@ -1831,6 +2340,65 @@ def proper_rite_coverage(rites: list[dict], slots: list[dict], sections: list[di
         slot, cue = claimed[0], cues[key][0]
         if slot["where"] != "before" or order[cue["key"]] + 1 != order[slot["anchor"]]:
             raise SourceError(f"{name}: proper rite {key} cue must immediately precede its before-anchor")
+
+
+def section_name_without(section: dict, elements: list[dict], name: str) -> dict:
+    """The heading of a section in the Masses without the part its name comes from."""
+    rule = section.get("name_without")
+    if rule is None:
+        return {}
+    if (not isinstance(rule, dict) or set(rule) != {"element", "name"}
+            or not isinstance(rule["name"], str) or not rule["name"].strip()):
+        raise SourceError(f"{name}: section {section['key']} name_without needs an element and a name")
+    key = f"{section['key']}/{rule['element']}"
+    if key not in {element["key"] for element in elements}:
+        raise SourceError(f"{name}: section {section['key']} name_without names no element of the section")
+    return {"name_without": {"element": key, "name": rule["name"]}}
+
+
+def move_elements(source: dict, sections: list[dict], name: str) -> None:
+    """Stand an element where the Missal's own order has it.
+
+    A witness may divide the Order of Mass by headings of its own and so print a
+    rubric under the heading after the one it belongs to. The element keeps its
+    key, and with it its address.
+    """
+    moved = source.get("moved", [])
+    if not isinstance(moved, list):
+        raise SourceError(f"{name}: moved must be a list of tables")
+    for row in moved:
+        if not isinstance(row, dict) or set(row) != {"element", "after", "basis"} or not all(
+                isinstance(value, str) and value.strip() for value in row.values()):
+            raise SourceError(f"{name}: moved needs an element, the element it stands after, and a basis")
+        places = {element["key"]: (section, element) for section in sections for element in section["elements"]}
+        if row["element"] == row["after"] or not {row["element"], row["after"]} <= set(places):
+            raise SourceError(f"{name}: moved names no two elements of this file: {row['element']}, {row['after']}")
+        section, element = places[row["element"]]
+        section["elements"].remove(element)
+        target, after = places[row["after"]]
+        target["elements"].insert(target["elements"].index(after) + 1, element)
+
+
+def dismissal_table(source: dict, sources: Path, sections: list[dict], name: str) -> dict:
+    """Which of the two printed dismissals a Mass has, where its rite decides it."""
+    if "dismissal" not in source:
+        return {}
+    rule = source["dismissal"]
+    if (not isinstance(rule, dict) or set(rule) != {"element", "rule", "open", "alleluia", "locus"}
+            or rule["rule"] not in ("ite", "gloria") or not isinstance(rule["locus"], str) or not rule["locus"].strip()):
+        raise SourceError(f"{name}: dismissal needs its element, rule, open Masses, Masses with Alleluia and locus")
+    element = next((one for section in sections for one in section["elements"] if one["key"] == rule["element"]), None)
+    if element is None:
+        raise SourceError(f"{name}: dismissal names no element of this file")
+    for side in element["translations"] or []:
+        if {"priest-2", "server-2"} - {turn["key"] for turn in side.get("turns") or []}:
+            raise SourceError(f"{name}: dismissal needs the priest's words and the answer apart in {side['lang']}")
+    masses = _calendars.mass_index(_calendars.load_document(sources / "calendars", source["calendar"], effective=True))
+    for field in ("open", "alleluia"):
+        keys = rule[field]
+        if not isinstance(keys, list) or len(set(keys)) != len(keys) or set(keys) - set(masses):
+            raise SourceError(f"{name}: dismissal {field} must list Masses of this calendar, each once")
+    return {"dismissal": rule}
 
 
 def slot_table(source: dict, sections: list[dict], name: str,
@@ -2474,7 +3042,7 @@ def artifact_element_provenance(section: dict, keys: set[str], name: str) -> dic
     return held
 
 
-def artifact_conditional_spans(section: dict, keys: set[str], name: str) -> dict:
+def conditional_words(section: dict, keys: set[str], name: str) -> dict:
     """Declared conditional words by (element, lang)."""
     declared = section.get("conditional_spans")
     if declared is None:
@@ -2485,10 +3053,11 @@ def artifact_conditional_spans(section: dict, keys: set[str], name: str) -> dict
         )
     held: dict[tuple[str, str], list[dict]] = {}
     for entry in declared:
-        if not isinstance(entry, dict) or set(entry) != CONDITIONAL_SPAN_FIELDS:
+        if not isinstance(entry, dict) or set(entry) not in (CONDITIONAL_SPAN_FIELDS, UNSAID_SPAN_FIELDS):
             raise SourceError(
                 f"{name}: section {section['key']} conditional_spans rows carry exactly "
-                f"{', '.join(sorted(CONDITIONAL_SPAN_FIELDS))}"
+                f"{', '.join(sorted(CONDITIONAL_SPAN_FIELDS))}, or unsaid in place of "
+                "said and rubric"
             )
         element, lang = entry["element"], entry["lang"]
         language_row(lang)
@@ -2497,30 +3066,45 @@ def artifact_conditional_spans(section: dict, keys: set[str], name: str) -> dict
                 f"{name}: section {section['key']} conditions words of {element!r}, "
                 "which it does not emit"
             )
-        said = entry["said"]
-        if (
-            not isinstance(said, dict)
-            or set(said) != CONDITIONAL_SAID_FIELDS
-            or said["anchor"] not in APPOINTMENT_ANCHORS
-            or any(not isinstance(said[one], int) or isinstance(said[one], bool)
-                   for one in ("from", "to"))
-            or said["from"] > said["to"]
-        ):
+        window = "said" if "said" in entry else "unsaid"
+        if not anchored_days(entry[window]):
             raise SourceError(
                 f"{name}: section {section['key']} conditional span on {element} needs "
-                "said = {anchor, from, to} with a declared anchor and from <= to"
+                f"{window} = {{anchor, from, to}} with a declared anchor and from <= to"
             )
-        for field in ("text", "rubric", "locus"):
+        words = [one for one in ("text", "rubric", "locus") if one in entry]
+        for field in words:
             if not isinstance(entry[field], str) or not entry[field].strip():
                 raise SourceError(
                     f"{name}: section {section['key']} conditional span on {element} "
                     f"has no {field}"
                 )
         held.setdefault((element, lang), []).append(
-            {"text": entry["text"], "said": dict(said), "rubric": entry["rubric"],
-             "locus": entry["locus"]}
+            {window: dict(entry[window])} | {one: entry[one] for one in words}
         )
     return held
+
+
+def apply_conditional_spans(translations: list[dict] | None, held: dict, element: str, where: str) -> None:
+    """Move one element's declared words from `held` onto the texts that print them."""
+    for lang in ("en", "la"):
+        spans = held.pop((element, lang), None)
+        if spans is None:
+            continue
+        rows = [row for row in translations or [] if row["lang"] == lang]
+        if len(rows) != 1:
+            raise SourceError(f"{where} conditions {lang} words but holds no {lang} text")
+        text = rows[0]["text"]
+        for span in spans:
+            if text.count(span["text"]) != 1:
+                raise SourceError(
+                    f"{where} conditional words for {lang} must occur exactly once in its text"
+                )
+            if "unsaid" in span and (rows[0].get("turns") or not text.endswith("\n" + span["text"])):
+                raise SourceError(
+                    f"{where} words left out for {lang} must be the last lines of a text without turns"
+                )
+        rows[0]["conditional_spans"] = spans
 
 
 def artifact_inserted(
@@ -2536,7 +3120,10 @@ def artifact_inserted(
     text is appointed (the Preface), the frame still owes the reader the
     appointed text or a typed statement IN THE APPOINTED PLACE.  Each must be
     conditioned on an appointment, so it can never stand on a day it does not
-    describe.  It is one of three things: a text-free stand-in naming both
+    describe.  One case needs none: a rubric, or an answer of the server, with
+    its own text from a source row, whose `every_mass_basis` says where the
+    Missal prints or orders it for every Mass.  A part with its own text and an `occasional` condition states its
+    occasion instead.  An inserted element is one of three things: a text-free stand-in naming both
     absences; a second occurrence of a row (`text_of`, optionally cut
     `through` a printed junction); or a text from another declared witness
     (`latin`/`english` blocks, resolved by `side_text` under that witness's
@@ -2590,15 +3177,28 @@ def artifact_inserted(
         own_text = [lang for lang, side in SIDE_BLOCKS.items() if entry.get(side)]
         appointed = any(one["kind"] in ("appointed", "unappointed") for one in conditions)
         proper_rite_cue = any(one["kind"] == "include-when-proper-rite" for one in conditions)
-        requiem = any(one["kind"] == "include-when-any" and one["predicates"] == ["1962-requiem"]
-                      for one in conditions)
-        outside_requiem = any(one["kind"] == "include-when-any" and
-                              one["predicates"] == ["1962-ordinary-outside-requiem"] for one in conditions)
-        if not (appointed or (proper_rite_cue or outside_requiem) and own_text or requiem and (own_text or text_of)):
+        requiem = any(one["kind"] == "include-when-any" and
+                      one["predicates"] in (["1962-requiem"], ["pre-1955-requiem"]) for one in conditions)
+        outside_requiem = any(one["kind"] == "include-when-any" and one["predicates"] in (
+            ["1962-ordinary-outside-requiem"], ["pre-1955-outside-requiem"]) for one in conditions)
+        occasional = any(one["kind"] == "occasional" for one in conditions)
+        every_mass = entry.get("every_mass_basis")
+        answer = kind == "dialogue" and entry.get("speaker") == "server"
+        if "every_mass_basis" in entry and (
+                not (kind == "rubric" or answer) or not own_text or conditions
+                or not isinstance(every_mass, str) or not every_mass.strip()):
+            raise SourceError(
+                f"{name}: inserted {key} declares every_mass_basis; only a rubric with "
+                "its own source text, or an answer with one, no condition and a stated "
+                "basis stands in every Mass"
+            )
+        if not (every_mass or appointed
+                or (proper_rite_cue or outside_requiem or occasional) and own_text
+                or requiem and (own_text or text_of)):
             raise SourceError(
                 f"{name}: inserted {key} carries no appointment condition; a text-free "
                 "stand-in must be tied to an appointment, and a proper-rite cue "
-                "must carry its own source text"
+                "or an occasional part must carry its own source text"
             )
         if "english_alternatives" in entry and not own_text:
             scoped_english_blocks(entry, section["key"] + "/" + key, name)
@@ -3017,7 +3617,7 @@ def from_artifact(
     emitted_keys = (set(source_groups) - set(excluded)) | inserted_keys
     junctions = artifact_junction_table(section, set(source_groups), excluded, name)
     element_provenance = artifact_element_provenance(section, emitted_keys, name)
-    conditional_spans = artifact_conditional_spans(section, emitted_keys, name)
+    conditional_spans = conditional_words(section, emitted_keys, name)
 
     elements = []
     exclusions = []
@@ -3225,22 +3825,7 @@ def from_artifact(
                           "target_wording", "coverage_relationship"):
                 row.pop(field, None)
             row.update(relation_of(block, element["key"], lang, name))
-        for lang in ("en", "la"):
-            spans = conditional_spans.pop((local, lang), None)
-            if spans is None:
-                continue
-            rows = [row for row in element["translations"] or [] if row["lang"] == lang]
-            if len(rows) != 1:
-                raise SourceError(
-                    f"{name}: {where} conditions {lang} words but holds no {lang} text"
-                )
-            for span in spans:
-                if rows[0]["text"].count(span["text"]) != 1:
-                    raise SourceError(
-                        f"{name}: {where} conditional words for {lang} must occur "
-                        "exactly once in its text"
-                    )
-            rows[0]["conditional_spans"] = spans
+        apply_conditional_spans(element["translations"], conditional_spans, local, f"{name}: {where}")
     if replacements:
         raise SourceError(f"{name}: section {section['key']} leaves English replacements unapplied")
     if latin_replacements:
@@ -3776,6 +4361,8 @@ def from_inventory(
     a named reason for the absence.
     """
     elements = []
+    conditional_spans = conditional_words(
+        section, {entry.get("key") for entry in section.get("elements") or []}, name)
     for entry in section.get("elements") or []:
         key = entry.get("key")
         if not isinstance(key, str) or not key:
@@ -3801,6 +4388,7 @@ def from_inventory(
 
         held = element_texts(entry, witnesses, restricted, library, key, name)
         translations = held or None
+        apply_conditional_spans(translations, conditional_spans, key, f"{name}: element {key}")
 
         absent = absent_pair(entry, section, absences, key, name)
         # Per language, not per element. The refusal below used to be checked
@@ -3986,6 +4574,207 @@ def attach_spanish_study(source: dict, sections: list[dict], witnesses: dict,
         raise SourceError(f"{name}: no Spanish text or absence for {next(iter(pending))}")
 
 
+def is_ordinary_only(calendar: str) -> bool:
+    """Whether the designator registry offers this book without a calendar."""
+    identity = _calendars.designated_identity(CALENDARS, calendar) or {}
+    return identity.get("capability") == _missal_designators.ORDINARY_ONLY
+
+
+def ordinary_only_table(source: dict, name: str) -> dict:
+    """What an ordinary-only edition states about its own limits.
+
+    Empty for an edition with a calendar, whose inventory may not carry these
+    fields: there the day's Propers fill the frame and the reader says so.
+    """
+    if not is_ordinary_only(source["calendar"]):
+        for field in ORDINARY_ONLY_REQUIRED:
+            if field in source:
+                raise SourceError(f"{name}: {field} belongs only to an ordinary-only edition")
+        return {}
+    for field in CALENDAR_ONLY_FIELDS:
+        if field in source:
+            raise SourceError(f"{name}: an ordinary-only edition has no Propers to seat; remove {field}")
+    extent = source.get("extent")
+    if not isinstance(extent, str) or not extent.strip() or len(extent) > 60:
+        raise SourceError(f"{name}: an ordinary-only edition needs a short extent label")
+    rows = source.get("not_included")
+    if not isinstance(rows, list) or not rows:
+        raise SourceError(f"{name}: an ordinary-only edition must state what is not_included")
+    for row in rows:
+        if (not isinstance(row, dict) or set(row) != {"kind", "label"}
+                or row["kind"] not in NOT_INCLUDED_KINDS
+                or not isinstance(row["label"], str) or not row["label"].strip()):
+            raise SourceError(
+                f"{name}: each not_included row needs a label and one kind of "
+                f"{', '.join(NOT_INCLUDED_KINDS)}"
+            )
+    if not any(row["kind"] == "changes-by-day" for row in rows):
+        raise SourceError(f"{name}: not_included must say which parts change by day")
+    return {
+        "capability": _missal_designators.ORDINARY_ONLY,
+        "rite": _calendars.designated_identity(CALENDARS, source["calendar"])["rite"],
+        "extent": extent,
+        "not_included": [dict(row) for row in rows],
+    }
+
+
+def undated_table(source: dict, sections: list[dict], slots: list[dict],
+                  appointments: dict, name: str) -> dict:
+    """What a page with no date says at each part and place that a date decides.
+
+    The inventory's `[undated]` table puts each recorded condition into words.
+    Nothing conditional may be left unsaid: a part with no statement, a seat
+    with no label, and a statement for a part whose use nothing records are
+    all refused. An occasion's rule may give a short `folded` label: its parts
+    then stand closed under that label. An inventory without the table is not
+    offered undated.
+    """
+    table = source.get("undated")
+    if table is None:
+        return {}
+    where = f"{name}: undated"
+
+    def words(value: object, what: str) -> str:
+        if not isinstance(value, str) or not value.strip():
+            raise SourceError(f"{where} {what} needs its words")
+        return value
+
+    if not isinstance(table, dict) or not {"extent", "places"} <= set(table) <= {
+            "extent", "limits", "rules", "choices", "places", "hymns"}:
+        raise SourceError(f"{where} has missing or unknown fields")
+    elements = [element for section in sections for element in section["elements"]]
+    conditions = {element["key"]: element["conditions"] or [] for element in elements}
+    order = {key: at for at, key in enumerate(conditions)}
+    # A stand-in marks a day whose appointment is unknown. Here no day is.
+    not_shown = [key for key, rows in conditions.items()
+                 if any(row["kind"] == "unappointed" for row in rows)]
+    groups: list[dict] = []
+    stand_ins: list[dict] = []
+    unfolded: set[str] = set()
+
+    def group(text: str, keys: list[str], **more: object) -> None:
+        keys = sorted(set(keys), key=order.__getitem__)
+        if not keys:
+            raise SourceError(f"{where} says {text!r} of no part")
+        groups.append({"text": text, "elements": keys, **more})
+
+    listed = [key for rule in table.get("rules") or [] for key in rule.get("elements") or []]
+    named = set(listed)
+    if len(named) != len(listed) or named - set(conditions):
+        raise SourceError(f"{where} rules name an unknown or repeated element")
+    for rule in table.get("rules") or []:
+        selector = {"predicate", "rite", "occasion", "elements"} & set(rule)
+        if len(selector) != 1 or set(rule) - selector - {"text", "encloses", "basis", "unfolded", "folded"}:
+            raise SourceError(f"{where} rule must name one predicate, rite, occasion or list of elements")
+        if "folded" in rule and "occasion" not in rule:
+            raise SourceError(f"{where} rule may fold only an occasion")
+        text = words(rule.get("text"), "rule")
+        if "elements" in rule:
+            keys = rule["elements"]
+            recorded = [key for key in keys if conditions[key]]
+            if ("basis" in rule) == (len(recorded) == len(keys)):
+                raise SourceError(f"{where} rule for {keys[0]} needs a basis exactly when no condition records one")
+            if "basis" in rule:
+                words(rule["basis"], f"basis for {keys[0]}")
+            if rule.get("unfolded"):
+                unfolded.update(keys)
+            group(text, keys)
+            continue
+        wanted = {rule.get("predicate"), rule.get("rite"), rule.get("occasion"), rule.get("encloses")} - {None}
+        keys = [key for key, rows in conditions.items() if key not in named and any(
+            wanted & {row.get("rite"), row.get("occasion"), *(row.get("predicates") or [])} for row in rows)]
+        group(text, keys)
+        if "folded" in rule:
+            group(words(rule["folded"], "folded label"), keys, folded=True)
+
+    chosen = table.get("choices") or {}
+    if set(chosen) != set(appointments):
+        raise SourceError(f"{where} choices must put every appointment variable into words")
+    for variable, choice in chosen.items():
+        options = [one["id"] for one in appointments[variable]["options"]]
+        if set(choice) - {"open", "folded", "when", "mass_by_name"} or choice.get("open") not in options or \
+                sorted(choice.get("when") or {}) != sorted(options):
+            raise SourceError(f"{where} choice {variable} must say when each option stands")
+        owner: dict[str, str] = {}
+        several = []
+        for key, rows in conditions.items():
+            for row in rows:
+                if row["kind"] != "appointed" or row["variable"] != variable or key in named:
+                    continue
+                if len(row["options"]) == 1 and not row.get("or_unappointed"):
+                    owner[key] = row["options"][0]
+                elif not row.get("or_unappointed") and set(row["options"]) != set(options):
+                    several.append(key)
+        keys = list(order)
+        for key in several:
+            around = {owner.get(keys[order[key] + step]) for step in (-1, 1)}
+            if len(around) != 1 or None in around:
+                raise SourceError(f"{where} leaves {key} without a statement")
+            owner[key] = around.pop()
+        for option, text in choice["when"].items():
+            group(words(text, f"option {option}"), [key for key, held in owner.items() if held == option])
+        if "folded" in choice:
+            group(words(choice["folded"], variable), [
+                key for key, rows in conditions.items() if key not in unfolded and any(
+                    row["kind"] == "appointed" and row["variable"] == variable
+                    and choice["open"] not in row["options"] for row in rows)], folded=True)
+
+        # A Mass opened by its name has no day either. In the stand-in's place it
+        # says which texts may come, with the one that serves all other days.
+        places_held = [key for key, rows in conditions.items() if any(
+            row["kind"] == "unappointed" and row["variable"] == variable for row in rows)]
+        by_name = choice.get("mass_by_name") or {}
+        if len(places_held) > 1 or bool(places_held) != bool(by_name) or \
+                by_name and set(by_name) - {"common"} != {"text", "others"}:
+            raise SourceError(f"{where} choice {variable} must say what stands in a Mass opened by its name")
+        if by_name:
+            stand_ins.append({
+                "element": places_held[0],
+                **{field: words(text, f"{variable} {field}") for field, text in by_name.items()},
+                "common_elements": [key for key in order if owner.get(key) == choice["open"]],
+                "other_elements": [key for key in order if owner.get(key, choice["open"]) != choice["open"]]})
+
+    # Said by a statement, or standing whichever option the day appoints.
+    said = {key for one in groups for key in one["elements"]} | set(not_shown)
+    for key, rows in conditions.items():
+        always = all(row["kind"] == "appointed" and (row.get("or_unappointed") or set(row["options"]) == {
+            one["id"] for one in appointments[row["variable"]]["options"]}) for row in rows)
+        if key not in said and not always:
+            raise SourceError(f"{where} leaves {key} without a statement")
+    groups.sort(key=lambda one: (-len(one["elements"]), not one.get("folded")))
+    for at, outer in enumerate(groups):
+        for inner in groups[at + 1:]:
+            shared = set(outer["elements"]) & set(inner["elements"])
+            if shared and shared != set(inner["elements"]):
+                raise SourceError(f"{where} statements overlap at {sorted(shared)[0]}")
+
+    places = []
+    for row in table["places"]:
+        fields = set(row) - {"note"}
+        if fields == {"slot", "said_at"} and row["said_at"] in said:
+            continue
+        if fields != {"slot", "label"}:
+            raise SourceError(f"{where} place needs a slot with a label, or the part whose statement covers it")
+        places.append({"slot": row["slot"], "label": words(row["label"], "place"),
+                       **({"note": words(row["note"], "place note")} if "note" in row else {})})
+    if [row["slot"] for row in table["places"]] != [slot["key"] for slot in slots]:
+        raise SourceError(f"{where} places must name every slot once, in the book's order")
+    # A Mass opened by its name may leave the Gloria or the Creed to its day.
+    hymns = []
+    for hymn, row in (table.get("hymns") or {}).items():
+        if (hymn not in ("gloria", "creed") or not isinstance(row, dict)
+                or set(row) != {"heading", "elements", "text", "words"} or not row["elements"]
+                or not {row["heading"], *row["elements"]} <= set(order)):
+            raise SourceError(f"{where} hymn {hymn} needs its heading, its parts and its words")
+        hymns.append({"hymn": hymn, "element": row["heading"], "text": words(row["text"], hymn),
+                      "common": words(row["words"], hymn), "common_elements": row["elements"]})
+    extent = words(table["extent"], "extent")
+    limits = [words(one, "limit") for one in table.get("limits") or []]
+    return {"undated": {"extent": extent, "limits": limits, "groups": groups,
+                        "places": places, "not_shown": not_shown, "stand_ins": stand_ins,
+                        **({"hymns": hymns} if hymns else {})}}
+
+
 def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> dict:
     name = path.name
     source = read_toml(path)
@@ -4007,6 +4796,7 @@ def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> d
                 f"{name}: {field} belongs to the calendar's mass index and must not be restated here"
             )
 
+    ordinary_only = ordinary_only_table(source, name)
     restricted = restricted_witness_table(source, library, name)
     witnesses = witness_table(source, library, name)
     overlap = set(restricted) & set(witnesses)
@@ -4040,7 +4830,7 @@ def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> d
             for field in (
                 "exclusions", "turn_partitions", "absent_latin_by_element",
                 "element_conditions", "inserted", "junctions", "incipit_markers",
-                "element_provenance", "conditional_spans", "additional_texts", "english_replacements",
+                "element_provenance", "additional_texts", "english_replacements",
                 "latin_replacements",
             ):
                 if field in section:
@@ -4065,14 +4855,21 @@ def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> d
                 )
             seen_exclusions.add(exclusion["key"])
             exclusions.append(exclusion)
-        sections.append({"key": key, "name": section.get("name") or key, "elements": elements})
+        sections.append({"key": key, "name": section.get("name") or key,
+                         **section_name_without(section, elements, name), "elements": elements})
 
     attach_spanish_study(source, sections, witnesses, restricted, absences, library, name)
     attach_ordinary_witness_links(source, sections, library, name)
-    special_frames = special_mass_frame_table(source, sources, sections, name)
+    move_elements(source, sections, name)
+    special_frames = special_mass_frame_table(
+        source, sources, sections, name,
+        lambda own: from_inventory(own, witnesses, restricted, absences, options, library, name, appointments),
+        absences,
+    )
     slots = slot_table(source, sections, name, proper_rites)
     proper_rite_coverage(proper_rites, slots, sections, name)
     appointment_coverage(appointments, sections, name)
+    occasion_masses(source, sections, sources, name)
 
     offered = {
         (entry["group"], option["id"])
@@ -4134,6 +4931,8 @@ def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> d
                 "lang": entry["lang"],
                 "source_id": identifier,
                 "label": entry.get("label") or identifier,
+                # The page prints these; the label and the caution are the record's.
+                **{field: entry[field] for field in PUBLIC_WORDS if entry.get(field)},
                 "rights": entry["rights"],
                 "acknowledgement": entry.get("acknowledgement") or None,
                 "caution": entry.get("caution") or None,
@@ -4216,8 +5015,11 @@ def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> d
         "not-applicable": "inapplicable",
     }
     coverage_witnesses = {(row["lang"], row["source_id"]): row for row in manifest}
-    for section in sections:
-        for element in section["elements"]:
+    # A part of one Mass alone carries its own coverage and stays out of the
+    # totals, which count the common Order.
+    own_parts = [part["element"] for frame in special_frames for part in frame.get("parts", [])]
+    for elements, counted in [(section["elements"], True) for section in sections] + [(own_parts, False)]:
+        for element in elements:
             disposition = {}
             for language in LANGUAGES:
                 reason = element["absent"][language["absent"]]
@@ -4238,14 +5040,18 @@ def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> d
                 component="ordinary-body", witnesses=coverage_witnesses,
                 ordinary_absences=disposition,
             )
-            coverage_units.append(element["coverage"])
+            if counted:
+                coverage_units.append(element["coverage"])
+    hymns = {**hymn_rule_table(source, sources, name), **day_ordinary_table(source, appointments, sources, name)}
     return {
         "schema": OUT_SCHEMA,
         "calendar": calendar,
         "edition": _calendars.index_header(CALENDARS, calendar, "edition"),
         "edition_short": _calendars.index_header(CALENDARS, calendar, "edition_short"),
+        **ordinary_only,
         "title": source["title"],
         "advisory": source["advisory"],
+        **({"public_note": source["public_note"]} if source.get("public_note") else {}),
         "derived_from": source["derived_from"],
         "slots_derived_from": source.get("slots_derived_from") or None,
         "absences": absence_rows,
@@ -4274,9 +5080,15 @@ def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> d
         **({"special_mass_frames": special_frames} if special_frames else {}),
         **({"lesson_frames": lesson_frames} if lesson_frames else {}),
         **lesson_cues(source, library, name),
-        **hymn_rule_table(source, sources, name),
+        **reading_note_table(source, sources, name),
+        **passion_reading_table(source, sources, sections, name),
+        **hymns,
+        **hymns_by_name_table(source, hymns, sources, name),
+        **pre_1955_usage_table(source, sources, name),
         **nativity_vigil_ordinary(source, appointments, name),
         **formulary_ordinary(source, appointments, name),
+        **dismissal_table(source, sources, sections, name),
+        **undated_table(source, sections, slots, appointments, name),
         "translations": manifest,
         "sections": sections,
         "coverage": _missal_coverage.summarize(coverage_units, "ordinary"),
@@ -4321,9 +5133,11 @@ def proper_rites_structure(one: dict) -> dict | None:
 
 
 def index_file(built: list[dict]) -> dict:
+    """The editions a date or a Mass can open; ordinary-only ones are in `editions_file`."""
+    built = [one for one in built if one.get("capability") != _missal_designators.ORDINARY_ONLY]
     return {
         "schema": OUT_SCHEMA,
-        "path": "structure/ordinary/{calendar}.json",
+        "path": "structure/ordinary/{calendar}.json.gz",
         "calendars": [
             {
                 "calendar": one["calendar"],
@@ -4333,6 +5147,8 @@ def index_file(built: list[dict]) -> dict:
                 "elements": sum(len(section["elements"]) for section in one["sections"]),
                 "variants": [entry["group"] for entry in one["variants"]],
                 "slots": len(one["slots"]),
+                # The parts of some Masses only, which the reader may ask for.
+                **({"occasions": occasions} if (occasions := sorted(occasions_of(one["sections"]))) else {}),
                 **(
                     {"proper_rites_file": f"structure/ordinary/{one['calendar']}-rites.json"}
                     if one.get("proper_rites")
@@ -4344,21 +5160,86 @@ def index_file(built: list[dict]) -> dict:
     }
 
 
+def editions_file(built: list[dict]) -> dict:
+    """Every book the registry names, by rite: what can be read, or why nothing can.
+
+    Reasons are codes, which the page puts into words; the registry owns the facts.
+    """
+    document = _missal_designators.load(ROOT) or {}
+    ordinaries = {one["calendar"]: one for one in built}
+
+    def edition(row: dict) -> dict:
+        key = _missal_designators.reader_key(row)
+        out = {
+            "id": key or row["key"],
+            "edition": row["designator"],
+            "edition_short": _missal_designators.short_form(row["designator"]),
+            "rite": row["rite"],
+            "year": row["year"],
+            "language": row["language"],
+            "held": bool(row.get("witnesses")),
+        }
+        if key is None:
+            return out | {"not_offered": row["not_offered"]}
+        out["capability"] = row["capability"]
+        ordinary = ordinaries.get(key)
+        if ordinary is not None:
+            out["languages"] = [one["lang"] for one in ordinary["languages"] if one["held"]]
+            if "extent" in ordinary:
+                out["extent"] = ordinary["extent"]
+            # Only a book that can be read without a date names its file here.
+            if "extent" in ordinary or "undated" in ordinary:
+                out |= {"title": ordinary["title"], "file": book_path(key)}
+        return out
+
+    rows = [edition(row) for row in document.get("missals") or []]
+    return {
+        "schema": EDITIONS_SCHEMA,
+        "rites": [
+            {
+                "key": rite["key"],
+                "name": rite["name"],
+                "editions": sorted(
+                    (row for row in rows if row["rite"] == rite["key"]),
+                    key=lambda row: (row["year"], row["id"]),
+                ),
+            }
+            for rite in document.get("rites") or []
+        ],
+        "leads": [
+            {field: row[field] for field in ("key", "subject", "status")}
+            for row in document.get("leads") or []
+        ],
+        "not_listed": [
+            {field: row[field] for field in ("subject", "reason")}
+            for row in document.get("not_listed") or []
+        ],
+    }
+
+
 def relative_paths(built: list[dict], whole: bool) -> dict[str, dict]:
     """The files a build would write.
 
-    The index names every calendar, so it is written only when every calendar
-    was built. A `--calendar` run that rewrote it would silently drop the
+    The index and the editions list name every book, so they are written only
+    when every inventory was built. A `--calendar` run that rewrote it would silently drop the
     calendars it did not look at, and a page discovering the set from one fetch
     would then be told they do not exist.
     """
-    files = {"structure/ordinary/index.json": index_file(built)} if whole else {}
+    files = {
+        "structure/ordinary/index.json": index_file(built),
+        "structure/ordinary/editions.json": editions_file(built),
+    } if whole else {}
     for one in built:
-        files["structure/ordinary/" + one["calendar"] + ".json"] = one
+        files[book_path(one["calendar"])] = one
         rites = proper_rites_structure(one)
         if rites is not None:
             files["structure/ordinary/" + one["calendar"] + "-rites.json"] = rites
     return files
+
+
+def book_path(calendar: str) -> str:
+    """One book's whole Order of Mass. The three large ones took 3.4 MB unpacked."""
+    return f"structure/ordinary/{calendar}.json.gz"
 
 
 def refuse_symlink_output(root: Path, target: Path) -> None:
@@ -4381,7 +5262,7 @@ def owned_orphans(out: Path, expected: set[str]) -> list[str]:
         return []
     found = []
     for path in directory.iterdir():
-        if path.suffix != ".json" or not (path.is_file() or path.is_symlink()):
+        if not path.name.endswith((".json", ".json.gz")) or not (path.is_file() or path.is_symlink()):
             continue
         relative = "structure/ordinary/" + path.name
         if relative not in expected:
@@ -4391,6 +5272,11 @@ def owned_orphans(out: Path, expected: set[str]) -> list[str]:
 
 def serialise(payload: dict) -> str:
     return json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n"
+
+
+def file_bytes(relative: str, payload: dict) -> bytes:
+    raw = serialise(payload).encode("utf-8")
+    return _gzip_packs.gzip_bytes(raw) if relative.endswith(".gz") else raw
 
 
 def build(arguments: argparse.Namespace) -> list[dict]:
@@ -4456,7 +5342,7 @@ def effective_ordinary_frame(mass: dict, form: dict | None, where: str) -> dict:
     )
     if not isinstance(value, dict):
         raise SourceError(f"{where}: ordinary_frame is not a mapping")
-    unknown = sorted(set(value) - {"applicability", "basis"})
+    unknown = sorted(set(value) - {"applicability", "basis", "public_note"})
     if unknown:
         raise SourceError(
             f"{where}: ordinary_frame carries unknown fields {', '.join(unknown)}"
@@ -4846,18 +5732,19 @@ def run_check(arguments: argparse.Namespace) -> dict:
     for relative, payload in files.items():
         target = out / relative
         refuse_symlink_output(out, target)
-        current = target.read_text(encoding="utf-8") if target.is_file() else None
-        if current != serialise(payload):
+        current = target.read_bytes() if target.is_file() else None
+        if current != file_bytes(relative, payload):
             stale.append(relative)
     if arguments.calendar is None:
         stale.extend(owned_orphans(out, set(files)))
     seating = [
         check_calendar_seating(one, read_propers_structure(out, one["calendar"]))
         for one in built
+        if one.get("capability") != _missal_designators.ORDINARY_ONLY
     ]
     return {
         "calendars": [
-            summarise(one, "structure/ordinary/" + one["calendar"] + ".json" in stale)
+            summarise(one, book_path(one["calendar"]) in stale)
             for one in built
         ],
         "stale": sorted(stale),
@@ -4880,7 +5767,7 @@ def run_structure(arguments: argparse.Namespace) -> dict:
         target = out / relative
         refuse_symlink_output(out, target)
         target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_text(serialise(payload), encoding="utf-8")
+        target.write_bytes(file_bytes(relative, payload))
         written.append(str(target))
     removed = []
     if arguments.calendar is None:
@@ -5012,7 +5899,7 @@ def render_ordinary(
             for section in one["sections"]
             for element in section["elements"]
             for condition in element.get("conditions") or []
-            if condition.get("kind") == "unappointed"
+            if condition.get("kind") == "unappointed" or condition.get("or_unappointed") is True
         }
         notices = witness_notices(one)
         absence_labels = {row["key"]: row["label"] for row in one.get("absences", [])}

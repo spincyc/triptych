@@ -22,7 +22,7 @@ const ordinary = read(structureDir, 'ordinary/roman-1962.json');
 const rubrics = read(calendarDir, 'rubrics/roman-1962.json');
 const palmGroup = 'proper-choice/roman-1962/palm-sunday/main/palm-mass-gospel';
 const substitute = 'second-or-third-low-mass-gospel';
-const gospelCues = ['dominus-vobiscum-ante-evangelium', 'rubrica-evangelium-proprium',
+const gospelCues = ['dominus-vobiscum-ante-evangelium',
   'rubrica-post-evangelium', 'laus-tibi-christe', 'rubrica-cum-sacerdote', 'per-evangelica-dicta'];
 
 const palms = ['2027-03-21', '2028-04-09', '2029-03-25', '2030-04-14', '2031-04-06',

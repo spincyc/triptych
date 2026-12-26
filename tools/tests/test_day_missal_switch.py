@@ -26,7 +26,7 @@ from pathlib import Path
 
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, read_json
 
 ROOT = Path(__file__).resolve().parents[2]
 READER = ROOT / "src/web/browser/liturgy/day-reader.js"
@@ -140,6 +140,7 @@ function selectStub() {
       if (options.indexOf(held) < 0) held = '';
     },
     replaceChildren() { options = []; held = ''; },
+    addEventListener() {},
     get options() { return options.slice(); },
     get value() { return held; },
     set value(next) { held = options.indexOf(next) >= 0 ? next : ''; }
@@ -159,6 +160,7 @@ function replayApply(scenario) {
     manifests: {ordinaryIndex: read(base + 'ordinary/index.json')}
   };
   const dateInput = {value: scenario.date};
+  const dateControls = {whole: () => true};
   const missalSelect = {value: scenario.missal};
   const bibleSelect = {value: scenario.bible};
   const orationsSelect = {value: scenario.orations};
@@ -192,9 +194,10 @@ function replayReset(scenario) {
   const window = {location: {hash: scenario.hash}};
   const runtime = {missals: missalRows(scenario.missals)};
   const T = {
-    fillSelect(select, rows) { select.setOptions(rows.map((row) => row.value)); }
+    fillSelect(select, rows) { select.setOptions(rows.map((row) => row.value)); },
+    missalLabel(row) { return row.id; }
   };
-  const dateInput = {value: 'stale'};
+  const dateInput = {value: 'stale', addEventListener() {}};
   const missalSelect = selectStub();
   const bibleSelect = selectStub();
   const orationsSelect = selectStub();
@@ -218,7 +221,8 @@ function replayReset(scenario) {
     'reader-formulary-field': formularyField, 'reader-formulary': formularySelect,
     'reader-mass-form-field': massFormField, 'reader-mass-form': massFormSelect,
     'reader-ordinary-lang-field': ordinaryLangField, 'reader-ordinary-lang': ordinaryLangSelect,
-    'reader-ordinary-option-field': ordinaryOptionField, 'reader-ordinary-option': ordinaryOptionSelect};
+    'reader-ordinary-option-field': ordinaryOptionField, 'reader-ordinary-option': ordinaryOptionSelect,
+    'reader-witness-field': {hidden: false}, 'reader-witness': selectStub()};
   globalThis.document = {getElementById(id) {
     if (!Object.hasOwn(nodes, id)) throw new Error('missing Date fixture node: ' + id);
     return nodes[id];
@@ -468,8 +472,7 @@ class DayMissalSwitchTests(unittest.TestCase):
         self.assertEqual(resolved["resolved"], EASTER_4)
 
     def test_edition_changes_clear_all_ordinary_variants_but_date_changes_keep_them(self) -> None:
-        ordinary = json.loads((browser_data_root(ROOT) / 'structure/ordinary/postconciliar.json')
-                              .read_text(encoding="utf-8"))
+        ordinary = read_json('structure/ordinary/postconciliar.json', ROOT)
         variants = {
             group["group"]: group["options"][-1]["id"]
             for group in ordinary["variants"]
@@ -537,9 +540,10 @@ class DayMissalSwitchTests(unittest.TestCase):
         self.assertEqual(rows[1]["missal"], "roman-1962")
         for row in rows:
             self.assertEqual(row["missalOptions"], ["roman-1962", "postconciliar"])
-            # The rest of the surface is still emptied: only the missal in
-            # effect survives a failure, and no prior day does.
-            self.assertEqual(row["date"], "")
+            # The rest of the surface is still emptied: only the missal and
+            # the date the address asks for survive a failure, so a reader can
+            # step on or try again, and no prior day does.
+            self.assertEqual(row["date"], REPORTED_DATE)
             self.assertFalse(row["enabled"])
 
     def test_a_missal_no_manifest_offers_is_not_invented_into_the_select(self) -> None:

@@ -17,7 +17,7 @@ const Adapters = require(modulePath('reader-state-adapters.js'));
 const Comparison = require(modulePath('reader-comparison.js'));
 const PropersCompare = require(modulePath('propers-compare.js'));
 const View = require(modulePath('reader-compare-view.js'));
-const Actions = require(modulePath('reader-share-print.js'));
+const Preferences = require(modulePath('reader-preferences.js'));
 const read = path => readProductJSON(ROOT, path);
 const bibles = read('src/web/data/bibles.json').bibles;
 const structure = read('src/web/data/structure/propers/roman-1962.json');
@@ -246,6 +246,25 @@ test('whole psalms cross-chapter and segmented citations preserve independent lo
   }
 });
 
+test('a long reading begins lines at the same verses in both columns and keeps every verse in its own order',async()=>{
+  const span=[{chapter:18,first:1,last:null},{chapter:19,first:null,last:42}];
+  const passion={ref:'John 18:1-19:42',book:'John',token:'John',loci:{vulgate:span,'hebrew-unnumbered-titles':span}};
+  const {node,loaded,T}=await renderedCitation(passion);
+  const verses=side=>classes(side,'verse-num').map(one=>one.textContent);
+  const lines=side=>classes(side,'passage').map(one=>verses(one));
+  const [original,selected]=classes(node,'scripture-side');
+  assert.equal(classes(node,'in-step').length,1);
+  assert.ok(lines(original).length>10); assert.deepEqual(lines(original),lines(selected));
+  assert.deepEqual(verses(original),verses(T.renderCitation(passion,latin,loaded.companion.fragments,'vulgate',{showRef:false})));
+  assert.equal(classes((await renderedCitation(simple)).node,'in-step').length,0);
+  // One verse short on one side, and nothing is said to correspond.
+  const short=new Map(loaded.fragments); const held=short.get('John|19');
+  const rest={...held.verses}; delete rest[42]; short.set('John|19',{...held,verses:rest});
+  const apart=T.renderProper(citationProper(passion),english,{...loaded,fragments:short},{numbering:'vulgate'});
+  assert.equal(classes(apart,'in-step').length,0);
+  assert.equal(classes(classes(apart,'scripture-side')[0],'passage').length,2);
+});
+
 test('mixed composed/Scripture and cycle owners keep one heading primary event source hooks and coverage',async()=>{
   const request={...descriptor.state,textDisplay:'latin-and-selected'};
   const before=Adapters.adaptPropers({request:plain.state,structure});
@@ -312,13 +331,12 @@ test('translation witness Compare retains its explicit source peers while the co
 
 test('shared URL helper preserves prayer/Compare peers and semantic place while adding or removing only companion',()=>{
   const location={href:'https://example.test/liturgy/index.html'+hash+'&text-display=latin-and-selected'};
-  const paired=Actions.scriptureCompanionUrl(location,latin.id,{kind:'event',id:'compare/proper/gospel'});
+  const paired=Preferences.addressWith(location,{'scripture-companion':latin.id},[],{kind:'event',id:'compare/proper/gospel'});
   const params=new URLSearchParams(new URL(paired).hash.slice(1));
   assert.equal(params.get('scripture-companion'),latin.id); assert.equal(params.get('peer-bible'),'king-james-version');
   assert.equal(params.get('text-display'),'latin-and-selected'); assert.equal(params.get('location'),'compare/proper/gospel');
   assert.doesNotMatch(location.href,/scripture-companion/);
-  assert.equal(new URLSearchParams(new URL(Actions.scriptureCompanionUrl({href:paired},null)).hash.slice(1)).has('scripture-companion'),false);
-  assert.throws(()=>Actions.scriptureCompanionUrl(location,'douay-rheims'),/Invalid/);
+  assert.equal(new URLSearchParams(new URL(Preferences.addressWith({href:paired},{'scripture-companion':null})).hash.slice(1)).has('scripture-companion'),false);
 });
 
 test('default shared loader and prior editions stay byte-identical, with Spanish verse labels for Torres Amat',{skip:!process.env.TRIPTYCH_SCRIPTURE_BASELINE_ROOT},async()=>{

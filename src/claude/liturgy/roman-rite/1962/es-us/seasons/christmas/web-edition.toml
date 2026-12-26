@@ -1,0 +1,11 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/es-us/seasons/christmas"
+
+eligibility = "eligible"
+contents = true
+blocking_constructs = []
+reviewed = "2026-12-16"
+inspected = "2026-12-23"
+inspected_by = "Anthropic Claude Opus 5.6, U.S. Spanish integration review"
+inspection = "Automated headless Chromium inspection, by DevTools device emulation, of the body tools/public-alpha renders from the tools/web-edition conversion, inside the reader page shell and site stylesheets, at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 146 heading elements, 2 tables, 98 blockquotes and 8 section-contents links; all 111 fragment links resolved, no duplicate IDs, page width equal to the viewport and no page overflow; the rights notice and revision label are present. Conversion SHA-256 55e9c6f1e09bccb2f9eea366c5ded76df7e887a72fa9abe85fe03e97ece5e08f."

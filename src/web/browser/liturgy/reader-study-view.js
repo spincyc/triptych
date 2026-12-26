@@ -1,6 +1,12 @@
 /* Contextual Study apparatus over one already resolved reader result.
  * It reports selected facts and source identities. It does not resolve a
  * calendar, choose text, quote a held body, or infer a historical change.
+ *
+ * Each note speaks in sentences: what is cited and in which numbering,
+ * whose words are shown, the printed page, and what is qualified and why. The
+ * identifiers and raw states behind those sentences stay in the projection.
+ * The sentences need the loaded edition, structure, Bible and Ordinary; a
+ * caller without them still receives the plainer sentences.
  */
 'use strict';
 
@@ -33,7 +39,7 @@
   function seatFacts(seat) {
     if (!seat || typeof seat !== 'object' || Array.isArray(seat)) return null;
     const facts = {};
-    ['id', 'placement', 'anchor', 'where', 'region', 'basis'].forEach(function (key) {
+    ['id', 'placement', 'anchor', 'where', 'region', 'basis', 'locus'].forEach(function (key) {
       if (nonempty(seat[key])) facts[key] = seat[key];
     });
     return facts;
@@ -56,6 +62,7 @@
         completeness: nonempty(row.completeness) ? row.completeness : null,
         reasons: (row.reasons || []).map(function (reason) {
           return {
+            count: reason && Number.isInteger(reason.count) ? reason.count : null,
             kind: reason && nonempty(reason.kind) ? reason.kind : 'unclassified',
             basis: reason && nonempty(reason.basis) ? reason.basis : null,
             applicability: reason && nonempty(reason.applicability)
@@ -152,6 +159,12 @@
         label: event.editionSlotLabel || event.name || event.id,
         semanticSlot: event.semanticSlot && event.semanticSlot.state === 'mapped'
           ? event.semanticSlot.identity.id : null,
+        ...(event.kind === 'proper-choice' ? {choice: {
+          count: (event.options || []).length,
+          state: event.selection && event.selection.state || null,
+          option: event.selection && event.selection.option || null,
+          basis: nonempty(event.choiceBasis) ? event.choiceBasis : null
+        }} : {}),
         seat: seatFacts(event.seat), selected: selectedFacts(event.selected),
         sourceHooks: sourceFacts(event.sourceHooks),
         ...(event.nameExecution ? {nameExecutionFacts: nameExecutionFacts(event.nameExecution)} : {}),
@@ -160,14 +173,15 @@
         ...(event.orationGroups ? {orationGroups: event.orationGroups.map(function (group) {
           if (group.count !== 1 || !Array.isArray(group.members) ||
               (group.kind === 'inseparable' ? group.members.length !== 2 :
-                group.kind === 'commemoration' ? group.members.length !== 1 : true)) {
+                ['commemoration', 'seasonal'].includes(group.kind) ? group.members.length !== (group.absent ? 0 : 1) : true)) {
             fail('a counted oration needs its exact source owners');
           }
           return {kind: group.kind, count: group.count, conclusion: group.conclusion, locus: group.locus,
             conclusion_group: group.conclusion_group || null,
             execution: group.execution || null,
+            ...(group.absent ? {absent: group.absent, label: root.Triptych?.titleOf ? root.Triptych.titleOf(group.of_name).text : group.of_name} : {}),
             members: group.members.map(function (member) {
-              return {id: member.id, label: member.of_name, selected: selectedFacts(member.selected),
+              return {id: member.id, label: member.of_name && root.Triptych?.titleOf ? root.Triptych.titleOf(member.of_name).text : member.of_name, selected: selectedFacts(member.selected),
                 sourceHooks: sourceFacts(member.sourceHooks),
                 ...(member.nameExecution ? {nameExecutionFacts: nameExecutionFacts(member.nameExecution)} : {}),
                 ...(member.executionSource ? {executionFacts: executionFacts(member.executionSource)} : {})};
@@ -208,6 +222,357 @@
       }),
       events: events
     };
+  }
+
+  function clean(value) { return typeof value === 'string' ? value.trim() : ''; }
+  function sentence(text) { return /[.!?]["”’)]*$/.test(text) ? text : text + '.'; }
+  function spoken(value) {
+    const text = String(value || '').replace(/[-_]+/g, ' ').trim();
+    return text.charAt(0).toUpperCase() + text.slice(1);
+  }
+  function joined(values) {
+    return values.length < 2 ? values.join('') :
+      values.slice(0, -1).join(', ') + ' and ' + values[values.length - 1];
+  }
+  // The record's note, without what it says of its own files.
+  function pageNote(T, value) { return T.plainNote ? T.plainNote(value) : clean(value); }
+  // A bibliographic label carries delivery notes after its first bracket or dot.
+  function bookName(label) { return clean(label).split(/\s*[(·]/)[0].replace(/[,;:]\s*$/, ''); }
+
+  /** How the spelling here differs from the printed page, and each word put right. */
+  function latinChanges(provenance) {
+    const held = provenance && provenance.transformations;
+    const steps = Array.isArray(held) ? held : held ? [held] : [];
+    const said = function (pattern) { return steps.some(function (one) { return pattern.test(one); }); };
+    const changes = [
+      said(/\bremove (?:stress )?accents|\bnormalize accents|\bno accents/i) && 'accents are left out',
+      said(/\bexpand[^;.]*ligatures|\bligatures and spacing/i) && 'æ and œ are written ae and oe',
+      said(/consonantal i to .*\bj\b|consonantal[ -]j\b/i) && 'j is written for the consonant i',
+      said(/\bnormali[sz]e j to i|\bi for j\b|\bcalendar's i orthography/i) && 'i is written for j'
+    ].filter(Boolean);
+    const lines = changes.length ? ['In the Latin here ' + joined(changes) + '.'] : [];
+    steps.forEach(function (one) {
+      const word = /^correct (.+) to (.+) \([a-z-]+\)$/.exec(one);
+      if (word) lines.push('The printed “' + word[1] + '” is corrected to “' + word[2] + '”.');
+    });
+    return lines;
+  }
+
+  // Why a part of the Order of Mass is said on some days only, by the rule the record names.
+  const REQUIEM = 'Said only in Masses for the dead.';
+  const NOT_REQUIEM = 'Not said in Masses for the dead.';
+  const CONDITIONS = {
+    '1962-prayers-at-foot': 'Left out when a blessing or procession that the Missal names comes just before the Mass.',
+    '1962-psalm-42': 'Left out in Masses for the dead, in the Masses of the season from Passion Sunday to Holy Thursday, ' +
+      'and when the prayers at the foot of the altar are left out.',
+    '1962-ordinary-outside-requiem': NOT_REQUIEM, 'pre-1955-ordinary-outside-requiem': NOT_REQUIEM,
+    '1962-lavabo-doxology': 'Left out in Masses for the dead and in the Masses of the season in Passiontide.',
+    'pre-1955-lavabo-doxology': 'Left out in Masses for the dead and in the Masses of the season in Passiontide.',
+    '1962-usual-agnus-and-peace-prayer': 'Said otherwise in Masses for the dead, at the Chrism Mass and at the evening Mass of Holy Thursday.',
+    '1962-requiem': REQUIEM, 'pre-1955-requiem': REQUIEM,
+    '1962-final-blessing': 'Left out in Masses for the dead and at the solemn evening Mass of Holy Thursday.',
+    '1962-last-gospel-of-john': 'Not said at the Chrism Mass, at the third Mass of Christmas or on Palm Sunday. ' +
+      'In a Mass for the dead it is left out when the absolution follows.',
+    'pre-1955-psalm-42': 'Left out in Masses for the dead and in the Masses of the season from Passion Sunday up to, but not on, Holy Saturday.',
+    'pre-1955-agnus-dei': 'Said otherwise in Masses for the dead, and left out on Holy Saturday.',
+    'pre-1955-last-gospel-of-john': 'On some days another Gospel is read here instead.',
+    'a-cunctis-season': 'Said from Candlemas to Passion Sunday and from the third Sunday after Pentecost to Advent.',
+    'concede-season': 'Not said from Passion Sunday to Low Saturday, nor at Pentecost and in its octave.',
+    'sunday-sprinkling': 'Done on Sundays, before the High Mass.',
+    'sunday-sprinkling-in-paschal-time': 'Sung on Sundays from Easter to Pentecost, before the High Mass.',
+    'communion-of-the-faithful': 'Done only when others receive Communion.',
+    'prayers-after-low-mass': 'Said after a Mass without chant, by a decree of 1884. They are not in the Missal.'
+  };
+
+  /** What a page has loaded for its current selection, read when a note is
+   * written so that a later selection is never described by an earlier one. */
+  function sourcesOf(runtime) {
+    const state = runtime && runtime.normalized && runtime.normalized.state;
+    if (!state) return {};
+    const named = function (rows, chosen) {
+      return (rows || []).find(function (one) { return chosen && one.id === chosen.id; }) || null;
+    };
+    return { missal: named(runtime.missals, state.edition), bible: named(runtime.bibles, state.bible),
+      structure: runtime.structure || null, ordinary: runtime.ordinary || null };
+  }
+
+  /** An event's own label, or plain words where the book gives the part no name
+   * and the label is only its identifier, which stays in the record. */
+  function spokenLabel(event, element) {
+    if (event.label && !String(event.label).includes('/')) return event.label;
+    const kind = element && element.kind;
+    return kind === 'heading' ? 'this heading' : kind === 'rubric' ? 'this rubric' : 'this part of the Mass';
+  }
+
+  function longDate(value) {
+    const date = new Date(value + 'T00:00:00Z');
+    return Number.isNaN(date.getTime()) ? value : date.toLocaleDateString('en-GB', {
+      weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  }
+
+  /** The mass, Proper and cycle text that one projected event was read from. */
+  function sourceOf(event, context) {
+    const structure = context.structure;
+    const hook = event.sourceHooks.find(function (one) { return one.kind === 'proper-structure'; });
+    const match = structure && hook && /^([^/]+)\/([^/]+)\/(\d{3})$/.exec(hook.id);
+    const mass = match && match[1] === structure.calendar &&
+      (structure.masses || []).find(function (one) { return one.key === match[2]; });
+    const proper = mass && (mass.propers || [])[Number(match[3]) - 1];
+    if (!proper || proper.name !== event.label) return null;
+    const cycle = event.selected && event.selected.cycle;
+    const owner = cycle && ((proper.cycles || {})[cycle] || (proper.weekday_cycles || {})[cycle]) || proper;
+    return { mass: mass, proper: proper, owner: owner, numbering: structure.numbering };
+  }
+
+  function passage(book, loci) {
+    const named = book === 'Psalms' ? 'Psalm' : book;
+    return named + ' ' + (loci || []).map(function (one) {
+      if (one.first === null || one.first === undefined) return String(one.chapter);
+      return one.chapter + ':' + one.first + (one.last === one.first ? '' : '-' + (one.last === null ? 'end' : one.last));
+    }).join('; ');
+  }
+
+  function citationSentence(event, source) {
+    const held = (source && source.owner.citations && source.owner.citations.length
+      ? source.owner.citations : source && source.proper.citations || []).filter(function (one) { return clean(one.ref); });
+    if (!held.length) {
+      const references = event.selected && event.selected.references || [];
+      return references.length ? 'Taken from ' + joined(references) + '.' : null;
+    }
+    const numbered = held.find(function (one) { return one.numbering === 'vulgate' || one.numbering === 'hebrew'; });
+    // A citation that names no numbering is in its Missal's own.
+    const own = source && source.numbering;
+    const numbering = numbered ? numbered.numbering : own;
+    const renumbered = held.filter(function (one) {
+      const loci = one.loci || {};
+      return !one.unresolved && (one.numbering || own) === numbering && loci.vulgate && loci.hebrew &&
+        JSON.stringify(loci.vulgate) !== JSON.stringify(loci.hebrew);
+    });
+    let text = 'Taken from ' + joined(held.map(function (one) { return one.ref; }));
+    if (renumbered.length) {
+      const other = numbering === 'vulgate' ? 'hebrew' : 'vulgate';
+      const names = { vulgate: 'Vulgate', hebrew: 'Hebrew' };
+      text += ', in the ' + names[numbering] + ' numbering. In the ' + names[other] + ' numbering this is ' +
+        joined(renumbered.map(function (one) { return passage(one.book, one.loci[other]); }));
+    }
+    return text + '.';
+  }
+
+  const ABSENCE = {
+    'not-publishable': function (what) {
+      return what + ' is protected by its publisher’s rights, so it cannot be printed here.';
+    },
+    'not-sourced': function (what) { return 'No source for ' + lower(what) + ' has been found yet.'; },
+    'absent-in-witness': function (what) { return 'The chosen source does not contain ' + lower(what) + '.'; },
+    'inapplicable': function () { return 'This rite does not use a text here.'; },
+    'unresolved': function (what) {
+      return what + ' has not yet been confirmed from a source that may be printed here, so none is shown.';
+    }
+  };
+  function lower(text) { return text.charAt(0).toLowerCase() + text.slice(1); }
+
+  function absenceSentence(T, event, source, edition) {
+    const selected = event.selected;
+    if (selected.reason === 'cycle-not-applicable') {
+      return 'This text belongs to another year of the reading cycle.';
+    }
+    if (selected.reason === 'conflicting-witness') {
+      return 'The sources disagree about this text, so none is shown.';
+    }
+    if (selected.reason === 'applicability-unresolved' || selected.reason === 'applicability-inapplicable') {
+      return selected.reason === 'applicability-inapplicable'
+        ? 'The translation we have belongs to other Masses, so it is not shown for this one.'
+        : 'Whether the translation we have belongs to this Mass is not settled, so it is not shown.';
+    }
+    const code = selected.language || 'la';
+    const name = T.languageName ? T.languageName(code) : code;
+    const what = code === 'la' ? 'The Latin wording in ' + edition : 'The ' + name + ' wording';
+    const unit = source && (source.owner.coverage || source.proper.coverage);
+    const row = unit && (unit.languages || []).find(function (one) { return one.lang === code; });
+    const recorded = row && row.availability;
+    const known = Object.prototype.hasOwnProperty.call(ABSENCE, recorded) ? recorded :
+      [selected.reason, selected.rights].indexOf('rights-restricted') >= 0 ? 'not-publishable' :
+        ['translation-missing', 'ledgered-untranslated'].indexOf(selected.reason) >= 0 ? 'not-sourced' : 'unresolved';
+    return ABSENCE[known](what);
+  }
+
+  function wordingSentences(T, event, source, context) {
+    const selected = event.selected;
+    if (!selected) return [];
+    const edition = context.edition ? 'the ' + context.edition : 'this Missal';
+    const out = [];
+    if (selected.kind === 'cycle-alternatives') {
+      return ['The Missal gives a different text for each year of the reading cycle. All are shown; choose a year to see one.'];
+    }
+    if (selected.kind === 'scripture') {
+      if (selected.availability === 'held') {
+        const bible = context.bible && context.bible.id === selected.bible && context.bible.label ||
+          spoken(selected.bible);
+        out.push('The words shown are those of the ' + bible + (selected.kind === 'scripture' &&
+          !(source && source.owner.text) ? '. The Missal’s own wording has not been compared with them and may differ.' : '.'));
+      } else out.push('The passage could not be shown from the chosen Bible.');
+      return out;
+    }
+    if (selected.availability !== 'held') {
+      if (selected.availability === 'choice-required') {
+        return ['This text is here in several translations. One is shown, and the others are folded below it.'];
+      }
+      return [absenceSentence(T, event, source, edition)];
+    }
+    const owner = source && source.owner;
+    const unit = owner && owner.coverage;
+    const row = unit && (unit.languages || []).find(function (one) { return one.lang === selected.language; });
+    const relation = row && row.relationship || selected.relation;
+    const collated = (row && row.collation || selected.collation) === 'collated';
+    if (selected.language === 'la') {
+      const provenance = owner && owner.latin && owner.latin.provenance;
+      const page = pageNote(T, provenance && provenance.verification_locator);
+      out.push((relation === 'exact-target' ? 'The Latin is the text of ' + edition :
+        'The Latin comes from an earlier or related printing; its agreement with ' + edition + ' has not been settled') +
+        (collated ? ', compared with the printed page' + (page ? ' (' + page + ')' : '') : '') + '.');
+      return out.concat(latinChanges(provenance));
+    }
+    const translation = owner && (owner.translations || []).find(function (one) {
+      return one.source_id === selected.sourceId || one.source === selected.sourceId;
+    });
+    const language = T.languageName ? T.languageName(selected.language) : selected.language;
+    if (selected.sourceId === 'project-created' || selected.rights === 'project-created' ||
+        translation && translation.rights === 'project-created') {
+      out.push('The ' + language + ' is our own translation for study. It is not approved for Mass.');
+      return out;
+    }
+    const witness = (context.ordinary && context.ordinary.translations || []).find(function (one) {
+      return one.source_id === selected.sourceId;
+    });
+    const book = translation && translation.public_label ||
+      bookName(translation && translation.source_label || witness && witness.label);
+    if (!book && !relation) return out;
+    out.push('The ' + language + ' is taken from ' + (book || 'a published book') +
+      (relation === 'exact-target' ? ', and translates this edition’s text.' :
+        relation === 'historical-antecedent' || relation === 'historical-same-prayer'
+          ? '. It is a historical translation, not the approved ' + language +
+            ' of this Missal, and may differ from the Latin of this edition.'
+          : '. How closely it follows this edition has not been settled.'));
+    return out;
+  }
+
+  /** The best printed page: this text's own, in its own language where held. */
+  function pageLink(T, event, source, context) {
+    if (!source || typeof T.missalWitnessLinks !== 'function') return null;
+    const language = event.selected && event.selected.language || 'la';
+    const name = event.label;
+    const antiphon = /antiphon|introit|communion$/i.test(name);
+    const scored = T.missalWitnessLinks(source.mass, source.proper.form_id || context.form).filter(function (one) {
+      return one && /^https?:\/\//.test(one.url || '');
+    }).map(function (one, index) {
+      const locus = clean(one.locus);
+      const own = (one.prayer_roles || []).indexOf(name) >= 0 || locus.indexOf(name) === 0 ||
+        antiphon && /antiphon/i.test(locus);
+      return { one: one, own: own, score: (own ? 4 : 0) + (one.language === language ? 2 : 0) +
+        (one.language === 'la' ? 1 : 0) - index / 100 };
+    }).sort(function (left, right) { return right.score - left.score; });
+    if (!scored.length) return null;
+    const best = scored[0];
+    return {
+      lead: best.own ? 'See it on the printed page: ' : 'See this Mass on the printed page: ',
+      label: [T.bookLabel(best.one.edition_label), pageNote(T, best.one.locus).replace(/\.$/, '')].filter(Boolean).join(', '),
+      href: best.one.url
+    };
+  }
+
+  /** The book's own page in the Source Library, for the words on this page. */
+  function libraryLink(event, source) {
+    const provenance = source && source.owner.latin && source.owner.latin.provenance;
+    const id = String(event.selected && event.selected.language === 'la'
+      ? provenance && provenance.source_id : event.selected && event.selected.sourceId || '');
+    const kind = /^(passage|edition)\.[a-z0-9_.-]+$/i.exec(id);
+    return kind ? { lead: 'More about the source: ', label: 'its entry in the Source Library',
+      href: '../sources/#' + kind[1].toLowerCase() + '=' + encodeURIComponent(id) } : null;
+  }
+
+  function ordinarySentences(event, context) {
+    const element = context.elements.get(event.id.replace(/^ordinary-element\//, ''));
+    const named = (element && element.conditions || []).reduce(function (held, one) {
+      return held.concat(one.predicates || [], one.occasion || []);
+    }, []);
+    return Array.from(new Set(named.map(function (one) { return CONDITIONS[one]; }).filter(Boolean)));
+  }
+
+  /** Every unit's note in words, most useful first. Nothing here is inferred. */
+  function explain(T, event, context) {
+    const source = sourceOf(event, context);
+    const lines = [];
+    const add = function (text) { if (text) lines.push({ text: text }); };
+    if (event.choice) {
+      add('The Missal offers ' + (event.choice.count > 1 ? event.choice.count + ' texts' : 'a choice') +
+        ' here' + (event.choice.state === 'selected' ? '; one is shown.' : ', and one is used.'));
+    }
+    if (event.kind === 'ordinary-element') {
+      ordinarySentences(event, context).forEach(add);
+      wordingSentences(T, event, null, context).forEach(add);
+    } else if (event.kind !== 'ordinary-section') {
+      add(citationSentence(event, source));
+      wordingSentences(T, event, source, context).forEach(add);
+      const taken = source && source.proper.taken_from;
+      if (taken && taken.mass !== source.mass.key) {
+        const lender = (context.structure.masses || []).find(function (one) { return one.key === taken.mass; });
+        add('This Mass shares the text with ' + (lender && lender.name ? T.titleText(lender) : spoken(taken.mass)) + '.');
+      }
+    }
+    if (event.orationContext) add(T.orationContextText(event.orationContext));
+    (event.orationGroups || []).forEach(function (group) {
+      const names = group.members.concat(group.absent ? [group] : []).map(function (one) { return one.label; }).filter(Boolean);
+      add(group.kind === 'inseparable'
+        ? 'Two prayers are said together here and count as one' + (names.length ? ': ' + joined(names) : '') + '.'
+        : 'A commemoration is added' + (names.length ? ': ' + joined(names) : '') + '.');
+    });
+    [event].concat((event.orationGroups || []).flatMap(function (group) { return group.members; })).forEach(function (one) {
+      const lead = one === event || !one.label ? '' : one.label + ': ';
+      if (one.nameExecutionFacts) {
+        add(lead + (one.nameExecutionFacts.state === 'name-bound'
+          ? 'The printed English leaves the saint’s name open; we have filled it in from the Missal’s own Latin.'
+          : 'The printed English leaves the saint’s name open, and it has not been possible to fill it in with certainty.'));
+      }
+      if (one.executionFacts) add(lead + 'Only the petition of the printed English prayer is used here, without its ending.');
+    });
+    if (event.seat && event.seat.placement === 'unseated') {
+      add('The Missal does not say exactly where in the Mass this belongs, so it is shown apart from the Order of Mass.');
+    } else if (event.seat && nonempty(event.seat.locus)) {
+      const place = T.rulePlace ? T.rulePlace(event.seat.locus) || pageNote(T, event.seat.locus) : '';
+      if (place) add('The book that fixes its place in the Mass: ' + sentence(place));
+    }
+    const page = event.kind.indexOf('ordinary-') === 0 ? null : pageLink(T, event, source, context);
+    if (page) lines.push(page);
+    const entry = event.selected && event.selected.kind === 'composed' && libraryLink(event, source);
+    if (entry) lines.push(entry);
+    return lines;
+  }
+
+  const COVERAGE_SENTENCES = {
+    'text-withheld': ['cannot be printed here', 'because the wording is protected'],
+    'translation-missing': ['cannot be shown', 'because no translation has been found yet'],
+    'text-not-held': ['cannot be shown', 'because the wording has not been confirmed'],
+    'unresolved-citation': ['cannot be shown', 'because the Scripture reference could not be matched exactly']
+  };
+
+  function coverageSentence(T, rows) {
+    if (rows.every(function (row) { return row.state === 'supported' && row.completeness !== 'partial'; })) {
+      return 'Every text of this Mass is shown in the language you chose.';
+    }
+    const said = [];
+    rows.forEach(function (row) {
+      const scope = /^proper-(?:(?:original|translation):([a-z]+)|scripture-text)$/.exec(row.scope);
+      if (!scope) return;
+      row.reasons.forEach(function (reason) {
+        const words = COVERAGE_SENTENCES[reason.kind];
+        if (!words) return;
+        const language = scope[1] && (T.languageName ? T.languageName(scope[1]) : scope[1]);
+        said.push((reason.count === 1 ? '1 text ' : reason.count ? reason.count + ' texts ' : 'Some texts ') +
+          words[0] + (language ? ' in ' + language : '') + ' ' + words[1] + '.');
+      });
+    });
+    return said.length ? said.join(' ')
+      : 'Part of this Mass is not shown.';
   }
 
   // Attach to the same source-rendered fragment used by Read or Missal. Study may
@@ -259,11 +624,17 @@
       }
     });
 
-    const EDITION_LABELS = Object.freeze({
-      'roman-1962': 'Roman Missal (1962)',
-      'postconciliar': 'Postconciliar Roman Missal',
-      'roman-pre-1955': 'Pre-1955 Roman Missal'
-    });
+    const structure = input.structure && typeof input.structure === 'object' ? input.structure : null;
+    const context = {
+      structure: structure, bible: input.bible || null, ordinary: input.ordinary || null,
+      form: study.resolved && study.resolved.form || null,
+      edition: input.missal ? T.missalLabel(input.missal) : structure && nonempty(structure.edition)
+        ? structure.edition : null,
+      elements: input.ordinary && T.ordinaryElementIndex ? T.ordinaryElementIndex(input.ordinary) : new Map()
+    };
+    const resolvedMass = structure && study.resolved && (structure.masses || []).find(function (one) {
+      return one.key === study.resolved.formulary;
+    }) || null;
 
     function humanSlug(value) {
       if (!value) return '';
@@ -274,10 +645,6 @@
         : cleaned.charAt(0).toUpperCase() + cleaned.slice(1);
     }
 
-    function humanEdition(id) {
-      return EDITION_LABELS[id] || humanSlug(id);
-    }
-
     function section(parent, title, className) {
       const node = T.el('section', className);
       node.appendChild(T.el('h2', null, title));
@@ -285,166 +652,69 @@
       return node;
     }
 
-    function sourceHref(value) {
-      const text = String(value || '');
-      if (/^passage\.[a-z0-9_.-]+$/i.test(text)) {
-        return '../sources/#passage=' + encodeURIComponent(text);
-      }
-      if (/^edition\.[a-z0-9_.-]+$/i.test(text)) {
-        return '../sources/#edition=' + encodeURIComponent(text);
-      }
-      return null;
-    }
-
-    function fact(list, label, value) {
-      if (value === null || value === undefined || value === '') return;
-      const text = T.formatLocator ? T.formatLocator(String(value)) : String(value);
-      list.appendChild(T.el('dt', null, label));
-      const dd = T.el('dd');
-      const href = sourceHref(text);
-      if (href) {
-        const anchor = T.el('a', 'study-source-link', text);
-        anchor.href = href;
-        dd.appendChild(anchor);
-      } else {
-        dd.textContent = text;
-      }
-      list.appendChild(dd);
+    function sentences(parent, lines) {
+      lines.forEach(function (line) {
+        const row = T.el('p', 'study-sentence', line.href ? null : line.text);
+        if (line.href) {
+          row.appendChild(T.el('span', null, line.lead));
+          const anchor = T.el('a', 'study-page-link', line.label);
+          anchor.href = line.href;
+          row.appendChild(anchor);
+        }
+        parent.appendChild(row);
+      });
     }
 
     const overview = T.el('div', 'study-overview');
     const overviewDetails = T.el('details', 'study-overview-disclosure');
     const summaryText = [
       'Study overview',
-      humanEdition(study.edition),
-      study.resolved && study.resolved.formulary ? humanSlug(study.resolved.formulary) : ''
+      context.edition,
+      resolvedMass && resolvedMass.name && T.titleText(resolvedMass) ||
+        (study.resolved && study.resolved.formulary ? humanSlug(study.resolved.formulary) : '')
     ].filter(Boolean).join(' · ');
     overviewDetails.appendChild(T.el('summary', null, summaryText));
     const intro = section(overviewDetails, 'Study this selection', 'study-intro');
     intro.appendChild(T.el('p', null,
-      'The reading below retains its source text. This apparatus reports selected calendar, coverage, placement, and source identities.'));
-    const identity = T.el('dl', 'study-facts');
-    fact(identity, 'Edition', study.edition);
-    fact(identity, 'Formulary', study.resolved && study.resolved.formulary);
-    fact(identity, 'Form', study.resolved && study.resolved.form);
-    fact(identity, 'Standing', study.resolved && study.resolved.standing);
-    intro.appendChild(identity);
+      'The text of the Mass below is unchanged. The note under each part says where its words come from, ' +
+      'where to see them printed, and what is still uncertain.'));
+    if (resolvedMass && typeof T.missalWitnessLinks === 'function') {
+      sentences(intro, T.missalWitnessLinks(resolvedMass, context.form).filter(function (one) {
+        return one && /^https?:\/\//.test(one.url || '');
+      }).map(function (one) {
+        return { lead: 'Printed source: ', href: one.url,
+          label: [T.bookLabel(one.edition_label), pageNote(T, one.locus).replace(/\.$/, '')].filter(Boolean).join(', ') };
+      }));
+    }
     if (study.calendar) {
-      const node = section(overviewDetails, 'Calendar result', 'study-calendar');
-      const facts = T.el('dl', 'study-facts');
-      fact(facts, 'Civil date', study.calendar.date);
-      fact(facts, 'Calendar', study.calendar.calendar);
-      fact(facts, 'Territorial branch', study.calendar.territory);
-      fact(facts, 'Winner', study.calendar.winner);
-      fact(facts, 'Selected branch', study.calendar.selectedBranch);
-      fact(facts, 'Settled', study.calendar.settled === true ? 'Yes' :
-        (study.calendar.settled === false ? 'No' : null));
-      fact(facts, 'Season', study.calendar.season);
-      fact(facts, 'Week', study.calendar.week);
-      if (study.calendar.lectionary) {
-        fact(facts, 'Sunday cycle', study.calendar.lectionary.sunday);
-        fact(facts, 'Weekday cycle', study.calendar.lectionary.weekday);
-      }
-      node.appendChild(facts);
+      const node = section(overviewDetails, 'The day', 'study-calendar');
+      const winner = input.result.calendarResult.winner;
+      const named = resolvedMass && resolvedMass.name && T.titleText(resolvedMass);
+      const territory = study.calendar.territory;
+      const words = territory && territory !== 'universal' && root.TriptychSourceChoiceControls &&
+        root.TriptychSourceChoiceControls.regionWords(T, territory);
+      const other = ['displaced', 'commemorated', 'additional'].indexOf(study.resolved && study.resolved.standing) >= 0;
+      sentences(node, [{ text: (other
+        ? (named || 'This Mass') + ' is not the Mass of the day on ' + longDate(study.calendar.date) + ' in this calendar.'
+        : 'On ' + longDate(study.calendar.date) + ' this calendar appoints ' +
+          (named || humanSlug(typeof winner === 'string' ? winner : study.calendar.winner)) +
+          (words ? ', ' + (/^Where /.test(words) ? 'w' + words.slice(1) : 'as kept in ' + words) : '') + '.') +
+        (study.calendar.settled === false ? ' The calendar leaves a choice open on this day.' : '') }]);
     } else {
       intro.appendChild(T.el('p', 'study-date-absence',
-        'Propers is date-independent; no calendar result is assigned here.'));
+        'This Mass was opened by its name, not by a date, so no day of the calendar is assigned to it here.'));
     }
 
     if (study.coverage.length) {
-      const node = section(overviewDetails, 'Coverage', 'study-coverage');
-      study.coverage.forEach(function (row) {
-        const item = T.el('div', 'study-coverage-row');
-        const facts = T.el('dl', 'study-facts');
-        fact(facts, 'Scope', row.scope);
-        fact(facts, 'State', row.state);
-        fact(facts, 'Completeness', row.completeness);
-        const deduped = new Map();
-        row.reasons.forEach(function (reason) {
-          const key = [reason.kind || '', reason.basis || '', reason.applicability || ''].join('|');
-          const held = deduped.get(key);
-          if (held) held.count += 1;
-          else deduped.set(key, { reason: reason, count: 1 });
-        });
-        deduped.forEach(function (entry) {
-          const reason = entry.reason;
-          fact(facts, 'Reason', reason.kind + (entry.count > 1 ? ' (×' + entry.count + ')' : ''));
-          fact(facts, 'Source basis', reason.basis);
-          fact(facts, 'Applicability', reason.applicability);
-        });
-        item.appendChild(facts);
-        node.appendChild(item);
-      });
-    }
-
-    if (study.executionCoverage) {
-      const node = section(overviewDetails, 'Execution-scoped historical petitions', 'study-execution-coverage');
-      const facts = T.el('dl', 'study-facts');
-      fact(facts, 'Source petitions', study.executionCoverage.petitions);
-      fact(facts, 'Unresolved executions', study.executionCoverage.unresolved);
-      fact(facts, 'Whole-prayer translations added', 0);
-      fact(facts, 'Complete English execution claimed', 'No');
-      node.appendChild(facts);
+      const node = section(overviewDetails, 'What is shown', 'study-coverage');
+      sentences(node, [{ text: coverageSentence(T, study.coverage) }]);
     }
 
     if (study.unresolvedChoices.length) {
-      const node = section(overviewDetails, 'Unresolved choices', 'study-choices');
-      study.unresolvedChoices.forEach(function (choice) {
-        const item = T.el('div', 'study-choice');
-        const facts = T.el('dl', 'study-facts');
-        fact(facts, 'Choice', choice.id);
-        fact(facts, 'Reason', choice.reason);
-        fact(facts, 'Source options', choice.options.join('; '));
-        choice.sourceHooks.forEach(function (hook) {
-          fact(facts, 'Source record', hook.kind + ': ' + hook.id);
-        });
-        item.appendChild(facts);
-        node.appendChild(item);
-      });
+      const node = section(overviewDetails, 'Choices left open', 'study-choices');
+      sentences(node, [{ text: 'The Missal or its calendar leaves something open here. None of the choices has been made for you.' }]);
     }
 
-    function executionLabels(facts, execution) {
-      if (!execution) return;
-      fact(facts, 'Execution source disposition', execution.disposition);
-      fact(facts, 'Execution source state', execution.state);
-      fact(facts, 'Selected execution witness', execution.selectedWitness);
-      fact(facts, 'Historical source', execution.historicalLabel);
-      fact(facts, 'Execution method', execution.method);
-      fact(facts, 'Full historical English hash', execution.fullHistoricalEnglishSha256);
-      fact(facts, 'Petition publication passage', execution.publicationPassage);
-      fact(facts, 'Companion publication passage', execution.companionPublicationPassage);
-      fact(facts, 'Companion execution witness', execution.companionWitness);
-      fact(facts, 'Companion English cue', execution.companionCueState);
-      fact(facts, 'Execution remains unresolved', execution.unresolved.join('; '));
-    }
-
-    function nameLabels(facts, value) {
-      if (!value) return;
-      fact(facts, 'Name execution disposition', value.disposition);
-      fact(facts, 'Name execution state', value.state);
-      fact(facts, 'Name inference method', value.method);
-      fact(facts, 'Root adoption hash', value.rootAdoptionHash);
-      fact(facts, 'Independent source review hash', value.sourceReviewHash);
-      fact(facts, 'Whole historical template hash', value.templateHash);
-      fact(facts, 'Whole name controller hash', value.nameControllerHash);
-      fact(facts, 'Source-qualified use', value.use);
-      fact(facts, 'Whole historical template publication', value.templatePublication);
-      fact(facts, 'Literal name controller publication', value.namePublication);
-      fact(facts, 'Canonical Latin proof owner', value.canonicalProofOwner);
-      fact(facts, 'Canonical Latin hash', value.canonicalLatinHash);
-      fact(facts, 'Distinct named normative Latin hash', value.namedNormativeLatinHash);
-      fact(facts, 'Independent conclusion control', value.separateConclusion);
-      fact(facts, 'Name execution hold', value.unresolved.join('; '));
-    }
-
-    if (study.nameExecutionCoverage) {
-      const node = section(overviewDetails, 'Finite name execution coverage', 'study-name-execution');
-      const facts = T.el('dl', 'study-facts');
-      fact(facts, 'Bound occurrences', study.nameExecutionCoverage.bound);
-      fact(facts, 'Unresolved occurrences', study.nameExecutionCoverage.unresolved);
-      fact(facts, 'Recovered historical named English', 0);
-      node.appendChild(facts);
-    }
     overview.appendChild(overviewDetails);
 
     const ordinaryDisclosures = [];
@@ -454,67 +724,24 @@
       const isOrdinary = event.kind === 'ordinary-element' || event.kind === 'ordinary-section';
       const node = T.el('aside', isOrdinary ? 'study-event is-ordinary-study' : 'study-event');
       node.dataset.studyEventId = event.id;
-      const heading = T.el('h3', null, 'Study notes for ' + event.label);
-      const facts = T.el('dl', 'study-facts');
-      fact(facts, 'Event', event.id);
-      fact(facts, 'Kind', event.kind);
-      fact(facts, 'Functional slot', event.semanticSlot);
-      if (event.seat) {
-        fact(facts, 'Seat', event.seat.id);
-        fact(facts, 'Placement', event.seat.placement);
-        fact(facts, 'Seat region', event.seat.region);
-        fact(facts, 'Seat basis', event.seat.basis);
-      }
-      if (event.selected) {
-        fact(facts, 'Selected material', event.selected.kind);
-        fact(facts, 'Availability', event.selected.availability);
-        fact(facts, 'Language', event.selected.language);
-        fact(facts, 'Witness', event.selected.sourceId);
-        fact(facts, 'Rights', event.selected.rights);
-        fact(facts, 'Availability reason', event.selected.reason);
-        fact(facts, 'Unavailable state', event.selected.unavailableState);
-        fact(facts, 'Bible', event.selected.bible);
-        fact(facts, 'Numbering', event.selected.numbering);
-        fact(facts, 'Cycle', event.selected.cycle);
-        fact(facts, 'Citations', event.selected.references &&
-          event.selected.references.join('; '));
-        fact(facts, 'Witness relation', event.selected.relation);
-        fact(facts, 'Collation', event.selected.collation);
-      }
-      nameLabels(facts, event.nameExecutionFacts);
-      executionLabels(facts, event.executionFacts);
-      event.sourceHooks.forEach(function (hook) {
-        fact(facts, 'Source record', hook.kind + ': ' + hook.id);
-      });
-      if (event.orationContext) {
-        fact(facts, 'Unresolved prayer assembly', T.orationContextText(event.orationContext));
-        fact(facts, 'Group source', event.orationContext.relation.locus);
-      }
-      (event.orationGroups || []).forEach(function (group) {
-        fact(facts, 'Oration group', group.kind === 'inseparable' ? 'two inseparable prayers count as one' : 'one commemorated prayer');
-        fact(facts, 'Conclusion', group.conclusion);
-        fact(facts, 'Conclusion group', group.conclusion_group);
-        fact(facts, 'Execution text', group.execution && group.execution.state);
-        fact(facts, 'Group basis', group.locus);
-        group.members.forEach(function (member) {
-          fact(facts, 'Prayer owner', member.label);
-          fact(facts, 'Prayer availability', member.selected && member.selected.availability);
-          fact(facts, 'Prayer witness', member.selected && member.selected.sourceId);
-          nameLabels(facts, member.nameExecutionFacts);
-          executionLabels(facts, member.executionFacts);
-        });
-      });
-      if (isOrdinary) {
+      const element = event.kind === 'ordinary-element' &&
+        context.elements.get(event.id.replace(/^ordinary-element\//, ''));
+      const heading = T.el('h3', null, 'Study notes for ' +
+        (element && (element.name || element.latin_incipit) || spokenLabel(event, element)));
+      const lines = explain(T, event, context);
+      // A part with nothing to say keeps its place for the page's own tools, unseen.
+      if (!lines.length) node.hidden = true;
+      else if (isOrdinary) {
         const disclosure = T.el('details', 'study-event-disclosure');
         const summary = T.el('summary', 'study-event-summary');
         summary.appendChild(heading);
         disclosure.appendChild(summary);
-        disclosure.appendChild(facts);
+        sentences(disclosure, lines);
         node.appendChild(disclosure);
         ordinaryDisclosures.push(disclosure);
       } else {
         node.appendChild(heading);
-        node.appendChild(facts);
+        sentences(node, lines);
       }
       // Ordinary divisions are heading events. Keep their apparatus adjacent
       // so a heading never contains an aside or another heading.
@@ -544,6 +771,6 @@
   }
 
   return Object.freeze({
-    SCHEMA: SCHEMA, project: project, attach: attach
+    SCHEMA: SCHEMA, project: project, attach: attach, sourcesOf: sourcesOf
   });
 }));

@@ -129,9 +129,19 @@ const input = JSON.parse(fs.readFileSync(0, 'utf8'));
 function node(tag) {
   return {
     tagName: tag, className: '', children: [], attributes: {}, _text: '', lang: '',
-    appendChild(child) { this.children.push(child); return child; },
+    appendChild(child) { this.children.push(child); child.parentNode = this; return child; },
     setAttribute(name, value) { this.attributes[name] = String(value); },
     removeChild() {},
+    querySelectorAll(selector) {
+      const [, name, not] = /^\.([\w-]+)(?::not\(\.([\w-]+)\))?$/.exec(selector);
+      const found = [];
+      (function walk(one) { (one.children || []).forEach((child) => {
+        const names = (child.className || '').split(' ');
+        if (names.includes(name) && !names.includes(not)) found.push(child);
+        walk(child);
+      }); })(this);
+      return found;
+    },
     get firstChild() { return this.children[0] || null; },
     set textContent(value) { this._text = String(value); this.children = []; },
     get textContent() { return this._text + this.children.map((c) => c.textContent).join(''); }
@@ -193,8 +203,8 @@ class ReaderCoverageTests(unittest.TestCase):
         self.assertEqual(node(op="summary", units=units), coverage.summarize(units, "selection"))
         data = structure(rows)
         labels = node(op="labels", structure=data)
-        self.assertIn("0 of 3 represented texts available", labels["languages"][0])
-        self.assertIn("2 of 3 represented texts available", labels["languages"][1])
+        self.assertIn("0 of 3 texts", labels["languages"][0])
+        self.assertIn("2 of 3 texts", labels["languages"][1])
         self.assertEqual({row["id"] for row in labels["witnesses"]}, {"edition.a", "project-created"})
         self.assertNotIn("as printed", json.dumps(labels))
 
@@ -205,10 +215,10 @@ class ReaderCoverageTests(unittest.TestCase):
             {"lang": "en", "targets": 3, "available_targets": 0},
             {"lang": "en"}])
         self.assertEqual(labels, [
-            "Latin — no composed texts represented",
+            "Latin — no texts",
             "Latin",
-            "English — 0 of 3 represented texts available",
-            "English — coverage not assessed"])
+            "English — 0 of 3 texts",
+            "English — texts not counted"])
 
     def test_partial_explicit_witness_keeps_other_units_absent(self):
         data = structure([proper("one", "one", [translation()]),
@@ -321,7 +331,9 @@ class ReaderCoverageTests(unittest.TestCase):
             self.assertTrue(any("gk5.htm#ec" in url for url in actual["proper"]))
         friday = node(op="ordinary-links", structure=structure, ordinary=ordinary,
                       key="good-friday", option="ep-ii")
-        self.assertEqual(friday["ordinary"], [])
+        # Good Friday has an order of its own, and no Eucharistic Prayer in it.
+        self.assertTrue(friday["ordinary"])
+        self.assertFalse([url for url in friday["ordinary"] if "/EP" in url])
         self.assertTrue(any("gle.htm#hk" in url for url in friday["proper"]))
 
     def test_both_entrances_offer_union_of_disjoint_partial_witnesses(self):
@@ -331,7 +343,7 @@ class ReaderCoverageTests(unittest.TestCase):
         for entrance in ("day", "propers"):
             self.assertEqual({row["id"] for row in result[entrance]["choices"]},
                              {"edition.a", "project-created"})
-            self.assertTrue(all("1 of 2 uses" in row["label"] for row in result[entrance]["choices"]))
+            self.assertTrue(all("1 of 2 texts" in row["label"] for row in result[entrance]["choices"]))
 
     def test_mixed_scripture_and_available_exact_witness_do_not_inflate_counts(self):
         first = translation()
@@ -389,7 +401,11 @@ class ReaderCoverageTests(unittest.TestCase):
         selected = result["result"]["events"][0]["selected"]
         self.assertEqual(selected["kind"], "composed")
         self.assertEqual(selected["availability"], "held")
-        self.assertEqual(selected["text"], node(op="oration", proper=mixed, witness=witness)["text"])
+        printed = node(op="oration", proper=mixed, witness=witness)["text"]
+        # The reader writes out what the book shortens: its "Ps." and "Glory".
+        opening, psalm = printed.split(" Ps. ")
+        self.assertTrue(selected["text"].startswith(opening), selected["text"])
+        self.assertIn(psalm.split(" V. ")[0].rsplit(". ", 1)[0], selected["text"])
         self.assertEqual(selected["scriptureComponents"]["references"],
                          [row["ref"] for row in mixed["citations"]])
         self.assertEqual(result["report"]["languages"][1]["available"], 1)
@@ -397,9 +413,9 @@ class ReaderCoverageTests(unittest.TestCase):
 
     def test_missing_report_and_zero_units_make_no_completion_claim(self):
         labels = node(op="labels", structure={"translations": [{"lang": "en"}]})
-        self.assertTrue(all("coverage not assessed" in row for row in labels["languages"]))
+        self.assertTrue(all("texts not counted" in row for row in labels["languages"]))
         empty = {"coverage": coverage.summarize([], "calendar")}
-        self.assertIn("not been assessed", node(op="labels", structure=empty)["notice"])
+        self.assertEqual(node(op="labels", structure=empty)["notice"], "")
 
 
     # C2 claim-local truth (G9, G10, G12): each rendered unit says what it is.
@@ -413,7 +429,7 @@ class ReaderCoverageTests(unittest.TestCase):
         claims = self.by_class(render(scripture, "la"), "unit-claim")
         self.assertEqual(len(claims), 1)
         self.assertEqual(claims[0]["attrs"]["data-unit-claim"], "bible-reconstruction")
-        self.assertIn("Missal wording not established", claims[0]["text"])
+        self.assertIn("the Missal’s own wording may differ", claims[0]["text"])
         mixed = {"name": "Alleluia", "source": "mixed", "text": "Fixture Latin body",
                  "latin": {"withheld": False}, "citations": [CITATION],
                  "coverage": unit_record(scripture_component={
@@ -441,9 +457,7 @@ class ReaderCoverageTests(unittest.TestCase):
         self.assertIn("Fixture Latin body", composed[0]["text"])
         note = self.by_class(rows, "unit-absence")[0]
         self.assertEqual(note["attrs"]["data-unit-absence"], "en:not-publishable")
-        self.assertIn("English translation unavailable: not publishable here", note["text"])
-        self.assertIn("rights restricted", note["text"])
-        self.assertIn("The Latin original is shown.", note["text"])
+        self.assertEqual(note["text"], "The English text may not be published here. The Latin original is shown.")
         witness = dict(restricted, unavailable_translations=[],
                        translations=[translation("edition.b", "Other witness words")],
                        coverage=unit_record(en=("available", "historical-antecedent")))
@@ -469,7 +483,7 @@ class ReaderCoverageTests(unittest.TestCase):
                 claim = self.by_class(rows, "unit-claim")
                 self.assertEqual(len(claim), 1)
                 self.assertEqual(claim[0]["attrs"]["data-unit-claim"], "bible-reconstruction")
-                self.assertIn("Missal wording not established", claim[0]["text"])
+                self.assertIn("the Missal’s own wording may differ", claim[0]["text"])
 
     def test_spanish_mixed_unit_keeps_latin_gap_and_citation_separate(self):
         mixed = {"name": "Alleluia", "source": "mixed", "text": "Fixture Latin body",
@@ -515,9 +529,9 @@ class ReaderCoverageTests(unittest.TestCase):
                 for language in ("en", "la"):
                     note = self.by_class(render(body, language), "unit-absence")[0]
                     self.assertNotIn("No English or Latin body is held here", note["text"])
-                    self.assertIn("Latin text unavailable: " +
-                                  {"unresolved": "not resolved", "not-sourced": "not yet sourced",
-                                   "not-publishable": "not publishable here"}[la], note["text"])
+                    self.assertIn({"unresolved": "The Latin is not given here yet.",
+                                   "not-sourced": "The Latin is not given here yet.",
+                                   "not-publishable": "The Latin text may not be published here."}[la], note["text"])
                     if language == "en":
                         self.assertEqual(note["attrs"]["data-unit-absence"], f"en:{en} la:{la}")
                     else:

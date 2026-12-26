@@ -4,6 +4,7 @@ import importlib.machinery
 import importlib.util
 import json
 from pathlib import Path
+import re
 import sys
 import subprocess
 import unittest
@@ -11,6 +12,7 @@ from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
+import _oration_display_readings as display
 import _oration_endings as endings
 
 
@@ -132,18 +134,55 @@ class OrationConclusions(unittest.TestCase):
                     self.assertEqual(result["state"], "unresolved")
                     self.assertEqual(result["members"], [])
 
-    def test_browser_projector_matches_python_and_generated_pins(self):
+    def principal(self, key, language):
+        # Good Friday's prayers belong to their own liturgy, never to a day's Mass.
+        category = self.sources[key]["context"]["mass_category"]
+        return {"calendar": "roman-1962", "massCategory": category, "rule": endings.GROUP_RULE, "groups": [
+            {"kind": "principal", "position": 1, "conclusion_group": 1, "conclusion_final": True, "slot": key[2], "members": [self.member(key, language)]}]}
+
+    def test_browser_projects_every_approved_record_as_the_hash_checked_owner_does(self):
         cases = [self.context(language, grouped) for language in ("en", "la") for grouped in (False, True)]
+        controls = len(cases)
+        cases += [self.principal(key, language) for key in self.sources for language in ("en", "la")]
         expected = [endings.execute_group(context, repository=ROOT, authority_rows=self.expected) for context in cases]
-        pins = {endings.canonical(row["target"]): row["public_sha256"] for row in self.declaration["records"]}
-        pins.update({endings.canonical([row["calendar"], *row["target"]]): row["public_sha256"] for row in self.declaration.get("supplemental_records", [])})
-        payload = {"authority_sha256": endings.AUTHORITY_SHA256, "pins": pins, "cases": cases, "expected": expected}
+        self.assertTrue(all(row["state"] == "source-derived-complete" for row in expected))
+        _, records = display.authority(ROOT)
+        shown = []
+        for key, record in records.items():
+            readings = display.readings(record, self.sources[key], self.text(key, "en"))
+            shown.append({"context": self.principal(key, "en"), "readings": readings})
+            shown.append({"context": {**self.principal(key, "en"), "groups": [
+                {"kind": "commemoration", "position": position, "conclusion_group": 2, "conclusion_final": position == 3, "slot": key[2],
+                 "members": [{**self.member(key, "en"), "id": str(position)}]} for position in (2, 3)]}, "readings": readings})
+        payload = {"cases": cases, "expected": expected, "controls": controls, "displays": shown}
         done = subprocess.run(["node", str(ROOT / "tools/tests/oration_conclusions.mjs"), str(ROOT)], input=json.dumps(payload), text=True, capture_output=True)
         self.assertEqual(done.returncode, 0, done.stderr)
-        self.assertGreaterEqual(json.loads(done.stdout)["refusals"], 20)
-        browser = (ROOT / "src/web/browser/liturgy/oration-conclusions.js").read_text()
-        section = endings.browser_pin_section(self.declaration, endings.AUTHORITY_SHA256)
-        self.assertIn(section, browser)
+        self.assertEqual(json.loads(done.stdout), {"cases": controls + 2 * len(self.sources), "displays": 6, "refusals": 32})
+
+    def test_readers_download_no_hash_ledger(self):
+        display.check_browser(ROOT)
+        for name in ("oration-conclusions.js", "reader-state-adapters.js", "source-local-actor-sequences.js"):
+            source = (ROOT / "src/web/browser/liturgy" / name).read_text(encoding="utf-8")
+            self.assertLess(len(source), 230 * 1024)
+            self.assertNotRegex(source, r"PUBLIC_PINS|0x428a2f98|Math\.cbrt")
+            # Identities of the two display authorities; no per-prayer checksum.
+            self.assertLessEqual(len(re.findall(r"\b[0-9a-f]{64}\b", source)), 2, name)
+
+    def test_display_readings_refuse_any_drift(self):
+        _, records = display.authority(ROOT)
+        for key, record in records.items():
+            source, body = self.sources[key], self.text(key, "en")
+            display.check_public(ROOT, source, body)
+            with self.assertRaises(ValueError):
+                display.check_public(ROOT, source, body + " ")
+            for path, value in ((("operation", "new"), "besought"), (("operation", "start"), 0),
+                                (("cue_start",), 1), (("source_body_sha256",), "0" * 64), (("public_descriptor_sha256",), "0" * 64)):
+                bad = copy.deepcopy(record)
+                owner = bad
+                for step in path[:-1]: owner = owner[step]
+                owner[path[-1]] = value
+                with self.subTest(target=key, path=path), self.assertRaises(ValueError):
+                    display.readings(bad, source, body)
 
     def test_public_gate_checks_owner_and_witness_but_allows_borrowed_repeats(self):
         import _missal_coverage

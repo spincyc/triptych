@@ -58,22 +58,26 @@ NODE = shutil.which("node")
 # Every key each instrument reads out of the hash.
 HISTORY_VIEW_HASH_KEYS = {
   "map": ["station", "unit"],
-  "catalogue": ["family", "q", "record"],
+  # The first three choose a record; the rest name an open comparison and what is shown of it.
+  "catalogue": ["family", "q", "record", "group", "find", "compare", "show", "spell", "changed"],
   "timeline": [
     "tradition", "start", "end", "stage", "transition", "leads", "presentation",
-    "rite", "region", "subregion", "q", "text", "pin", "lens",
+    "rite", "region", "subregion", "q", "text", "pin", "lens", "by", "open", "events",
   ],
 }
 
 RECOGNISED_HASH_KEYS = {
-  "catena/catena.js": ["bible", "book", "chapter", "verses", "voice"],
+  # `ref` is a reference as a person writes it, turned into the others on
+  # arrival; `find` opens the search, whose own keys catena-search.js reads.
+  "catena/catena.js": ["at", "bible", "book", "chapter", "find", "layout", "only", "order",
+                       "ref", "verses", "voice"],
   "history/history.js": sorted({key for keys in HISTORY_VIEW_HASH_KEYS.values() for key in keys}),
-  "law/law.js": ["act", "canon", "lang", "line", "par", "q", "station", "unit"],
-  "liturgy/day.js": [
-    "bible", "date", "form", "mass", "missal", "orations", "ordinary", "ordinary-lang",
-    "rubrics", "why",
+  # The four pages of the Mass share this file; `MassPagesAddressTest` says which page owns which key.
+  "history/mass.js": [
+    "at", "books", "chain", "events", "family", "from", "part", "prayer", "q", "rite", "rubrics", "spell", "step", "story", "text", "theme", "to", "use",
   ],
-  "liturgy/liturgy.js": ["bible", "mass", "missal", "orations", "type"],
+  "law/law.js": ["act", "canon", "lang", "line", "par", "q", "station", "unit"],
+  "liturgy/order-of-mass.js": ["lang", "location", "missal", "rubrics", "source-notes"],
   "scripture/plan.js": ["period", "reading", "tier"],
   "scripture/track.js": ["bible", "period", "reading", "tier"],
   "sources/sources.js": [
@@ -87,31 +91,35 @@ RECOGNISED_HASH_KEYS = {
 # emitted. A file whose call is built from a variable instead of a literal is
 # listed in COMPUTED_HASH_WRITERS and pinned by replaying the function.
 WRITTEN_HASH_KEYS = {
-  "catena/catena.js": [["book", "chapter", "bible", "voice", "verses"]],
   "history/history.js": [["station", "unit"], ["station", "unit"],
                          ["family", "q", "record"], ["family", "q"]],
+  "history/mass.js": [],
   "law/law.js": [],
-  "liturgy/liturgy.js": [["missal", "type", "mass", "bible", "orations"]],
   "sources/sources.js": [
     ["edition", "passage", "native"],
     ["author", "category", "language", "period", "rights", "readable", "find", "sort"],
   ],
   "texts/texts.js": [],
-  "liturgy/day.js": [],
   "scripture/track.js": [],
 }
 
 COMPUTED_HASH_WRITERS = {
   "history/history.js": ["timelinePairs(current)", "timelinePairs(state)"],
+  "history/mass.js": ["pairsOf(page, state)"],
   "law/law.js": ["pairs"],
-  "liturgy/day.js": ["pairs"],
   "scripture/track.js": ["hashPairs()"],
+  # catena.js numbers its history entries, so that Back can return a reader to
+  # the place they left, and writes them itself: CATENA_KEYS and `catenaAddress`.
   # texts.js moved its literal into `const pairs` when the mainline
   # fragment-hygiene fix made the write conditional (an unnarrowed corpus
   # clears the fragment instead of writing nothing); the keys are pinned
   # by test_the_texts_page_preserves_its_filter_keys.
   "texts/texts.js": ["pairs"],
 }
+
+# The order of the Catena's keys in an address. A plain chapter carries the first
+# three; `order` and `layout` appear only when they differ from the usual.
+CATENA_KEYS = ["book", "chapter", "bible", "voice", "verses", "at", "only", "order", "layout"]
 
 # Read as input, never written back out. This is the repository's rule about
 # legacy spellings, and the half that matters is the "never written" half.
@@ -146,13 +154,22 @@ FROZEN_PROPERS_KEYS = [
   "translation-witness", "mode", "location",
 ]
 # The reader-state module extends the retained page hashes with explicit
-# comparison state; these keys are not read by the old day.js/liturgy.js pages.
+# comparison state.
 READER_DAY_ADDITIONS = ["text-display", "scripture-companion", "compare", "peer-missal", "territory", "proper-choices"]
 # 2026-11-13: the missal-reader branch (2927f34b6e) adds the explicit weekday
 # prayer-source choice on the Day entrance only; `reader-state.js` validates
 # them and the guide's Day row must name them.
 READER_DAY_ORATION_KEYS = ["oration-mass", "oration-territory"]
 READER_PROPERS_ADDITIONS = ["text-display", "scripture-companion", "ordinary-lang", "compare", "peer-orations", "peer-cycle", "peer-alternative", "peer-witness", "peer-bible", "proper-choices"]
+# 2026-12-23: the one Settings sheet makes rubrics and source notes work and
+# travel on both entrances. The two parts that only some Masses have are the day's.
+# 2026-12-24: what the calendar leaves to the place or the celebrant is the day's too.
+READER_DAY_DISCLOSURE_KEYS = ["source-notes", "sprinkling", "low-mass-prayers",
+                              "epiphany", "ascension", "corpus-christi", "memorials"]
+# 2026-12-24: Compare names the Mass it reads in the second missal, where that
+# missal has several on the day.
+READER_DAY_PEER_KEYS = ["peer-mass", "peer-form"]
+READER_PROPERS_DISCLOSURE_KEYS = ["rubrics", "source-notes"]
 READER_PROPERS_VARIANT_KEYS = ["penitential-act", "creed", "eucharistic-prayer"]
 
 
@@ -411,6 +428,16 @@ const PROBES = {
     return { literal, computed };
   },
 
+  /** The address the Catena page writes for a state, made by its own code. */
+  catenaAddress(request) {
+    const text = source('catena/catena.js');
+    const page = {};
+    new Function('page', 'state', 'const PLAIN = ' + assignedExpression(text, 'const PLAIN =') +
+      ';\nconst KEYS = ' + assignedExpression(text, 'const KEYS =') + ';\n' + extractFunction(text, 'pairs') +
+      '\npage.keys = KEYS;\npage.address = ' + assignedExpression(text, 'page.address =') + ';')(page, request.state);
+    return { keys: page.keys, address: page.address(request.change || {}) };
+  },
+
   /** Replay a literal writer with real values through the owning shared router. */
   replayWrite(request) {
     const core = loadCore(request);
@@ -581,8 +608,10 @@ def hash_keys_read_by(relative: str) -> list[str]:
   # older map aliases them to `state`. Do not treat every instrument's generic
   # `params` as a hash receiver: some use that name for query parameters.
   catalogue_reads = re.findall(r"\bparams\.get\('([^']+)'\)", text) if relative == "history/history.js" else []
+  # The Catena takes each key through one function that leaves out a refused value.
+  taken = re.findall(r"\b(?:take|hash\.has)\('([^']+)'\)", text) if relative == "catena/catena.js" else []
   return sorted(set(
-    HASH_READ.findall(text) + HASH_VALIDATED_FACET_READ.findall(text) + catalogue_reads
+    HASH_READ.findall(text) + HASH_VALIDATED_FACET_READ.findall(text) + catalogue_reads + taken
   ))
 
 
@@ -659,16 +688,51 @@ class RecognisedHashKeysTest(unittest.TestCase):
   def test_catena_does_not_honour_the_language_key_it_replaced(self):
     """`voice` replaced `language`, and the old key is deliberately not read.
 
-    An old `language=en` link opens on everything held rather than on a guess,
-    which is a decision recorded in the file. Accepting `language` again would
-    be a silent reinterpretation of links already in the wild.
+    An old `language=en` link is told that the key is not used here. Accepting
+    `language` again would be a silent reinterpretation of links already in the
+    wild, and dropping it silently would open more than the link asked for.
     """
     self.assertNotIn("language", hash_keys_read_by("catena/catena.js"))
 
-  def test_the_day_page_also_reads_the_variant_group_keys_its_manifest_declares(self):
-    # WEAK: the key is the group's own id, so there is no literal to pin. What
-    # is pinned is that the lookup is still driven by the manifest.
-    self.assertIn("const wanted = hash.get(group);", text_of("liturgy/day.js"))
+
+@needs_node
+class MassPagesAddressTest(unittest.TestCase):
+  """Which addresses open the pages of the Mass, executed from `history/mass.js`.
+
+  They are the front of a reader that already had four views and years of links
+  into them. The rule: a bare address, or one with a key only these pages use,
+  is theirs. Every address that named a view, a stage or a station is not.
+  """
+
+  def ask(self, expression: str):
+    script = ("const window = globalThis; window.Triptych = {}; window.location = {pathname: '/history/', search: '?data=fixture&view=map&slice=x'};"
+              + text_of("history/mass.js") + f"\nprocess.stdout.write(JSON.stringify({expression}));")
+    run = subprocess.run([NODE, "-e", script], capture_output=True, text=True, timeout=60)
+    self.assertEqual(run.returncode, 0, run.stderr)
+    return json.loads(run.stdout)
+
+  def test_only_new_addresses_open_the_new_pages(self):
+    cases = {
+      ("", ""): "time", ("", "use=maronite"): "time", ("", "at=1955.holyweek"): "time", ("", "part=canon&from=1900"): "time",
+      ("books", ""): "books", ("churches", "q=sarum"): "churches", ("connections", "chain=x"): "connections",
+      # every address of the older views stays with them
+      ("timeline", ""): None, ("map", ""): None, ("overview", ""): None, ("catalogue", "q=paris"): None,
+      ("", "stage=roman-stages-1604"): None, ("", "transition=t"): None, ("", "tradition=maronite"): None,
+      ("", "station=praedicatorum-venetiis-1484"): None, ("", "family=roman"): None, ("", "record=r"): None,
+      ("", "lens=atlas&start=1500"): None,
+      # Church events are a switch of both: alone or beside the year line's keys it opens nothing new.
+      ("", "use=ruthenian&events=0"): "time", ("", "part=creed&events=1"): "time", ("", "events=0"): "time",
+      ("", "tradition=byzantine-ruthenian&events=0"): None, ("timeline", "events=0"): None,
+    }
+    rows = [[view, held] for view, held in cases]
+    got = self.ask(f"{json.dumps(rows)}.map(([view, held]) => window.MassPages.wanted(view, new URLSearchParams(held)))")
+    self.assertEqual(dict(zip(cases, got)), cases)
+
+  def test_an_address_keeps_the_data_root_and_leaves_out_what_was_not_chosen(self):
+    got = self.ask("[window.MassPages.address('time', {}), window.MassPages.address('time', {use: 'maronite', part: ''}),"
+                   " window.MassPages.address('books', {books: 'roman/1570,roman/1604', prayer: 'canon/te-igitur'})]")
+    self.assertEqual(got, ["?data=fixture", "?data=fixture#use=maronite",
+                           "?data=fixture&view=books#books=roman%2F1570%2Croman%2F1604&prayer=canon%2Fte-igitur"])
 
 
 @needs_node
@@ -712,9 +776,19 @@ class CanonicalHashFormTest(unittest.TestCase):
   of the address bar.
   """
 
-  def test_catena_writes_book_chapter_bible_voice_and_verses_in_that_order(self):
-    answer = probe(probe="writtenKeys", file="catena/catena.js")
-    self.assertEqual(answer["literal"][0], ["book", "chapter", "bible", "voice", "verses"])
+  def test_catena_writes_its_keys_in_one_order_and_leaves_out_the_usual(self):
+    state = {"book": "Gen", "chapter": 1, "bible": "douay-rheims", "voice": "", "verses": "", "at": "",
+             "only": "", "order": "work", "layout": "split"}
+    plain = probe(probe="catenaAddress", state=state)
+    self.assertEqual(plain["keys"], CATENA_KEYS)
+    self.assertEqual(plain["address"], "#book=Gen&chapter=1&bible=douay-rheims")
+    full = probe(probe="catenaAddress", state=state, change={
+      "voice": "translation:en", "verses": "1-3", "at": "passage.a", "only": "basil-of-caesarea",
+      "order": "verse", "layout": "commentary"})["address"]
+    self.assertEqual(full, "#book=Gen&chapter=1&bible=douay-rheims&voice=translation:en&verses=1-3"
+                           "&at=passage.a&only=basil-of-caesarea&order=verse&layout=commentary")
+    # The shared router, which every link into the page goes through, reads it back.
+    self.assertEqual(list(probe(probe="core", hash=full)["read"]), CATENA_KEYS)
 
   def test_the_track_writes_a_reading_or_a_period_but_never_both(self):
     state = {
@@ -802,51 +876,6 @@ class CanonicalHashFormTest(unittest.TestCase):
       "canon": "", "unit": "",
     })
 
-  def test_the_propers_page_drops_the_orations_key_at_its_default(self):
-    base = {
-      "missalId": "roman-1962", "kind": "seasonal", "massKey": "adv-1", "bibleId": "dr",
-    }
-    default = probe(
-      probe="replay", file="liturgy/liturgy.js", extract=["writeHash"], call="writeHash",
-      bindings={"state": dict(base, orations="la")},
-    )
-    self.assertEqual(default["hash"], "#missal=roman-1962&type=seasonal&mass=adv-1&bible=dr")
-    chosen = probe(
-      probe="replay", file="liturgy/liturgy.js", extract=["writeHash"], call="writeHash",
-      bindings={"state": dict(base, orations="en")},
-    )
-    self.assertEqual(
-      chosen["hash"],
-      "#missal=roman-1962&type=seasonal&mass=adv-1&bible=dr&orations=en",
-    )
-
-  def test_the_day_page_writes_its_ten_keys_then_its_variants_in_key_order(self):
-    answer = probe(
-      probe="replay", file="liturgy/day.js", extract=["writeHash"], call="writeHash",
-      bindings={"state": {
-        "date": "2026-08-08", "missalId": "roman-1962", "bibleId": "dr", "orations": "en",
-        "why": True, "ordinary": True, "ordinaryLang": "la", "showRubrics": False,
-        "shownMass": "vigil", "shownForm": "longer",
-        "variants": {"eucharistic-prayer": "ep2", "a-group": "x"},
-      }},
-    )
-    self.assertEqual(answer["hash"], (
-      "#date=2026-08-08&missal=roman-1962&bible=dr&orations=en&why=1&ordinary=1"
-      "&ordinary-lang=la&rubrics=0&mass=vigil&form=longer"
-      "&a-group=x&eucharistic-prayer=ep2"
-    ))
-
-  def test_the_day_page_omits_every_departure_it_has_not_taken(self):
-    answer = probe(
-      probe="replay", file="liturgy/day.js", extract=["writeHash"], call="writeHash",
-      bindings={"state": {
-        "date": "2026-08-08", "missalId": "roman-1962", "bibleId": "dr", "orations": "la",
-        "why": False, "ordinary": False, "ordinaryLang": None, "showRubrics": True,
-        "shownMass": None, "shownForm": None, "variants": {},
-      }},
-    )
-    self.assertEqual(answer["hash"], "#date=2026-08-08&missal=roman-1962&bible=dr")
-
 
 @needs_node
 class HistoryViewURLTest(unittest.TestCase):
@@ -884,19 +913,27 @@ class HistoryViewURLTest(unittest.TestCase):
     state=dict(tradition="Roman / recension",start=1450,end=2050,leads=True,stage="roman:1962",transition=None)
     answer=probe(probe="replay",file="history/history.js",extract=["timelinePairs"],call="timelinePairs",args=[state])
     self.assertEqual([p[0] for p in answer["returned"]],
-                     ["tradition","start","end","leads","stage","transition","presentation",
-                      "rite","region","subregion","q","text","pin","lens"])
+                     ["tradition","start","end","leads","events","stage","transition","presentation",
+                      "rite","region","subregion","q","text","pin","lens","by","open"])
     routed=probe(probe="core",hash="#station=old&unit=old",search="?view=timeline&data=fixture",writes=[answer["returned"]])
     self.assertEqual(routed["read"],dict(tradition="Roman / recension",start="1450",end="2050",leads="1",stage="roman:1962"))
     self.assertEqual(routed["search"],"?view=timeline&data=fixture")
     discovery=dict(tradition="all",start=None,end=None,leads=False,stage=None,transition=None,
                    rite="byzantine",region="rome-italy",subregion="Calabria & Sicily",q="greek",text=True,
-                   pin=["roman-stages-pian","ambrosian-milan"],lens="atlas")
+                   pin=["roman-stages-pian","ambrosian-milan"],lens="atlas",by="region",open=["rome-italy","gaul"])
     disc_pairs=probe(probe="replay",file="history/history.js",extract=["timelinePairs"],call="timelinePairs",args=[discovery])
     disc_routed=probe(probe="core",search="?view=timeline",writes=[disc_pairs["returned"]])
     self.assertEqual(disc_routed["read"],dict(tradition="all",rite="byzantine",region="rome-italy",
                                               subregion="Calabria & Sicily",q="greek",text="1",
-                                              pin="roman-stages-pian,ambrosian-milan",lens="atlas"))
+                                              pin="roman-stages-pian,ambrosian-milan",lens="atlas",
+                                              by="region",open="rome-italy,gaul"))
+    # Church events are shown unless the link says otherwise.
+    quiet=probe(probe="replay",file="history/history.js",extract=["timelinePairs"],call="timelinePairs",args=[dict(discovery,events="0")])
+    self.assertEqual(dict(p for p in quiet["returned"] if p[1])["events"],"0")
+    self.assertNotIn("events",dict(p for p in disc_pairs["returned"] if p[1]))
+    # Under a filter every group is open by default, so "all closed" has to be said.
+    closed=probe(probe="replay",file="history/history.js",extract=["timelinePairs"],call="timelinePairs",args=[dict(discovery,open=[])])
+    self.assertEqual(dict(p for p in closed["returned"] if p[1])["open"],"none")
 
   def test_timeline_controller_restores_decoded_window_and_ignores_old_map_keys(self):
     from tools.tests.test_history_catalogue import TimelineControllerTests
@@ -922,7 +959,7 @@ class HistoryViewURLTest(unittest.TestCase):
                      "#family=Roman+%2F+local&q=M%C3%A9mento+%26+prayer&record=western%3Aexample")
     read = probe(probe="core", hash=answer["returned"])["read"]
     self.assertEqual(read, {"family": "Roman / local", "q": "Mémento & prayer", "record": "western:example"})
-    self.assertEqual(list(read), HISTORY_VIEW_HASH_KEYS["catalogue"])
+    self.assertEqual(list(read), HISTORY_VIEW_HASH_KEYS["catalogue"][:3])
 
   def test_catalogue_selection_and_filter_writers_use_real_router_and_clear_old_state(self):
     query = "?view=catalogue&slice=latin-missal&data=fixture"
@@ -1133,8 +1170,8 @@ class CrossInstrumentLinkTest(unittest.TestCase):
   def test_catena_links_a_fragment_to_the_passage_the_source_library_opens(self):
     fragment = "basil/hexaemeron/hom 1 §2&3"
     written = probe(
-      probe="assigned", file="catena/catena.js", anchor="whole.href =",
-      bindings={"fragment": {"id": fragment}},
+      probe="assigned", file="catena/catena-passage.js", anchor="whole.href =",
+      bindings={"row": {"id": fragment}},
     )
     url = written["value"]
     self.assertTrue(url.startswith("../sources/#"), url)
@@ -1208,7 +1245,6 @@ class CrossInstrumentLinkTest(unittest.TestCase):
 
   def test_liturgy_readers_link_act_stations_to_the_history_map(self):
     for relative, bindings in (
-      ("liturgy/day.js", {"row": {"act": "maxima-redemptionis-1955"}}),
       ("liturgy/propers-reader.js", {"actId": "editio-typica-1962"}),
     ):
       with self.subTest(instrument=relative):
@@ -1244,7 +1280,7 @@ class CrossInstrumentLinkTest(unittest.TestCase):
     self.assertEqual(arriving_cat, {"record": "western:roman-1570"})
     self.assertLessEqual(set(arriving_cat), set(HISTORY_VIEW_HASH_KEYS["catalogue"]))
 
-  def test_liturgy_study_and_compare_link_typed_source_records_to_the_source_library(self):
+  def test_liturgy_study_links_typed_source_records_to_the_source_library(self):
     sources_read = set(hash_keys_read_by("sources/sources.js"))
     sources_written = set(probe(probe="writtenKeys", file="sources/sources.js")["literal"][0])
     for record_id, expected_key in (
@@ -1253,21 +1289,9 @@ class CrossInstrumentLinkTest(unittest.TestCase):
     ):
       with self.subTest(study_record=record_id):
         url = probe(
-          probe="replay", file="liturgy/reader-study-view.js",
-          extract=["sourceHref"], call="sourceHref", args=[record_id],
-        )["returned"]
-        self.assertEqual(url, f"../sources/#{expected_key}={record_id}")
-        arriving = probe(probe="core", hash=url[len("../sources/"):])["read"]
-        self.assertEqual(arriving, {expected_key: record_id})
-        self.assertLessEqual(set(arriving), sources_read)
-        self.assertLessEqual(set(arriving), sources_written)
-      with self.subTest(compare_record=record_id):
-        written = probe(
-          probe="assigned", file="liturgy/reader-compare-view.js",
-          anchor="link.href =",
-          bindings={"sourceKey": expected_key + "=", "witnessMatch": ["", "", record_id]},
-        )
-        url = written["value"]
+          probe="replay", file="liturgy/reader-study-view.js", extract=["libraryLink"],
+          call="libraryLink", args=[{"selected": {"language": "en", "sourceId": record_id}}],
+        )["returned"]["href"]
         self.assertEqual(url, f"../sources/#{expected_key}={record_id}")
         arriving = probe(probe="core", hash=url[len("../sources/"):])["read"]
         self.assertEqual(arriving, {expected_key: record_id})
@@ -1276,14 +1300,14 @@ class CrossInstrumentLinkTest(unittest.TestCase):
     # Artifacts are not Source Library hash targets; Study declines to emit a broken link.
     self.assertIsNone(
       probe(
-        probe="replay", file="liturgy/reader-study-view.js",
-        extract=["sourceHref"], call="sourceHref", args=["artifact.example.scan"],
+        probe="replay", file="liturgy/reader-study-view.js", extract=["libraryLink"],
+        call="libraryLink", args=[{"selected": {"language": "en", "sourceId": "artifact.example.scan"}}],
       )["returned"]
     )
 
   def test_liturgy_workspace_links_scripture_to_catena_and_sources_to_the_source_library(self):
     catena_read = set(hash_keys_read_by("catena/catena.js"))
-    catena_written = set(probe(probe="writtenKeys", file="catena/catena.js")["literal"][0])
+    catena_written = set(CATENA_KEYS)
     catena_link = probe(
       probe="workspaceLink", kind="catena",
       ref={"book": "John", "chapter": 14, "verses": "23-31", "bibleId": "douay-rheims"},
@@ -1356,6 +1380,14 @@ class CrossInstrumentLinkTest(unittest.TestCase):
         self.assertLessEqual(set(arriving), sources_read)
         self.assertEqual(sources_written, {*arriving, "native"})
 
+  def test_the_note_on_a_translation_opens_its_edition_in_the_source_library(self):
+    line = "link.href = '../sources/#edition=' + encodeURIComponent(source);"
+    self.assertIn(line, text_of("shared/browser-core.js"))
+    edition = "edition.new-roman-missal.lasance-walsh.1945"
+    arriving = probe(probe="core", hash="#edition=" + edition)["read"]
+    self.assertEqual(arriving, {"edition": edition})
+    self.assertLessEqual(set(arriving), set(hash_keys_read_by("sources/sources.js")))
+
   def test_every_cross_entrance_deep_link_has_its_two_sided_contract_above(self):
     """Another link needs its own two-sided test; this catches its arrival.
 
@@ -1370,14 +1402,14 @@ class CrossInstrumentLinkTest(unittest.TestCase):
         if re.search(r"""\.href\s*=\s*['"]\.\./""", line):
           found.append((script.relative_to(BROWSER).as_posix(), line.strip()))
     expected_files = [
+      "catena/catena-passage.js",
       "catena/catena.js",
       "history/history.js",
-      "liturgy/day.js",
       "liturgy/propers-reader.js",
-      "liturgy/reader-compare-view.js",
       "liturgy/reader-workspace.js",
       "liturgy/reader-workspace.js",
       "liturgy/source-choice-controls.js",
+      "shared/browser-core.js",
       "shared/browser-core.js",
       "sources/sources.js",
       "sources/sources.js",
@@ -1410,10 +1442,8 @@ class QueryParameterTest(unittest.TestCase):
         self.assertIn("new URLSearchParams(window.location.search).get('slice')",
                       text_of(relative))
 
-  def test_the_missals_parameter_is_read_by_both_propers_instruments(self):
-    for relative in ("liturgy/liturgy.js", "liturgy/propers-reader.js"):
-      with self.subTest(instrument=relative):
-        self.assertIn("T.params.get('missals')", text_of(relative))
+  def test_the_missals_parameter_is_read_by_the_propers_reader(self):
+    self.assertIn("T.params.get('missals')", text_of("liturgy/propers-reader.js"))
 
   def test_the_query_survives_the_crossing_from_the_plan_to_a_track(self):
     answer = probe(
@@ -1475,10 +1505,12 @@ class FrozenInventoryTest(unittest.TestCase):
     rows = self.rows()
     self.assertEqual(sorted(rows), ["Day", "Propers"])
     self.assertEqual(rows["Day"][0],
-                     FROZEN_DAY_KEYS + READER_DAY_ADDITIONS + READER_DAY_ORATION_KEYS)
+                     FROZEN_DAY_KEYS + READER_DAY_ADDITIONS + READER_DAY_ORATION_KEYS +
+                     READER_DAY_DISCLOSURE_KEYS + READER_DAY_PEER_KEYS)
     self.assertIn("manifest-declared Ordinary variant keys", self.guidance)
     self.assertEqual(rows["Day"][1], ["data"])
-    self.assertEqual(rows["Propers"][0], FROZEN_PROPERS_KEYS + READER_PROPERS_ADDITIONS)
+    self.assertEqual(rows["Propers"][0], FROZEN_PROPERS_KEYS + READER_PROPERS_ADDITIONS +
+                     READER_PROPERS_DISCLOSURE_KEYS)
     self.assertEqual(rows["Propers"][1], ["data", "missals"])
 
   @needs_node
@@ -1486,21 +1518,22 @@ class FrozenInventoryTest(unittest.TestCase):
     inventory = probe(probe="urlInventory")
     self.assertEqual(inventory["day"]["hash"],
                      FROZEN_DAY_KEYS + READER_DAY_ADDITIONS + READER_DAY_ORATION_KEYS +
-                     FROZEN_DAY_VARIANT_KEYS)
+                     READER_DAY_DISCLOSURE_KEYS + READER_DAY_PEER_KEYS + FROZEN_DAY_VARIANT_KEYS)
     self.assertEqual(inventory["day"]["query"], ["data"])
     self.assertEqual(inventory["propers"]["hash"],
                      FROZEN_PROPERS_KEYS + READER_PROPERS_ADDITIONS +
-                     READER_PROPERS_VARIANT_KEYS)
+                     READER_PROPERS_DISCLOSURE_KEYS + READER_PROPERS_VARIANT_KEYS)
     self.assertEqual(inventory["propers"]["query"], ["data", "missals"])
 
-  def test_the_deployed_day_page_reads_the_frozen_day_keys(self):
-    # `day.js` owns the retained Day vocabulary. Mode, semantic location, and
-    # the formulary-scoped witness are owned by the reader-state controller.
-    controller_keys = {"mode", "location", "translation-witness"}
-    self.assertEqual(
-      hash_keys_read_by("liturgy/day.js"),
-      sorted(set(FROZEN_DAY_KEYS) - controller_keys),
-    )
+  def test_every_published_liturgy_script_is_loaded_by_a_page_or_a_module(self):
+    # Every .js beside the pages is published, so an unused one is dead weight.
+    scripts = sorted((BROWSER / "liturgy").glob("*.js"))
+    sources = {path: path.read_text(encoding="utf-8") for path in
+               scripts + sorted((BROWSER / "liturgy").glob("*.html"))}
+    for script in scripts:
+      with self.subTest(script=script.name):
+        loads = re.compile(r"""['"](?:\./)?%s['"]""" % re.escape(script.name))
+        self.assertTrue(any(loads.search(source) for path, source in sources.items() if path != script))
 
   def test_both_canonical_pages_load_the_contract_and_their_reader_controller(self):
     for page, controller in (("day.html", "day-reader.js"), ("index.html", "propers-reader.js")):
@@ -1586,20 +1619,6 @@ class KnownDefectsTest(unittest.TestCase):
       },
     )
     self.assertEqual(filtered["hash"], "#author=augustinus")
-
-  def test_day_history_navigation_still_does_not_restore_the_why_apparatus(self):
-    """CONFIRMED, and already recorded in `guidance/liturgy-reader-state.md`.
-
-    `liturgy/day.js` reads `why` at start-up and writes it, but its `hashchange`
-    handler does not read it back, so a Back that returns to a hash carrying
-    `why=1` leaves the apparatus as it was.
-
-    WEAK: the handler is top-level wiring. The assertion is that `why` is read
-    exactly once in the file, which is the start-up read.
-    """
-    source = text_of("liturgy/day.js")
-    self.assertEqual(source.count("hash.get('why')"), 1)
-    self.assertEqual(source.count("['why', state.why ? '1' : null]"), 1)
 
 
 if __name__ == "__main__":

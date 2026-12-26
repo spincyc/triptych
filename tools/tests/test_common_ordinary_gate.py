@@ -15,7 +15,7 @@ import unittest
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, read_json
 
 ROOT = Path(os.environ.get('TRIPTYCH_REVIEW_ROOT', Path(__file__).resolve().parents[2]))
 CODE = Path(os.environ.get('TRIPTYCH_ORDINARY_GATE_ROOT', ROOT))
@@ -94,7 +94,7 @@ def conditioned(name='Gradual'):
 class CommonOrdinaryGate(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.ordinary = json.loads((browser_data_root(ROOT) / 'structure/ordinary/roman-1962.json').read_text())
+        cls.ordinary = read_json('structure/ordinary/roman-1962.json', ROOT)
         inventory = tomllib.loads((ORDINARY_SOURCE / 'src/sources/inventories/roman-1962-ordo-missae-v1.toml').read_text())
         # The 1962 inventory now declares one rite-held slot
         # (oratio-super-populum); slot_table validates it against the
@@ -105,6 +105,7 @@ class CommonOrdinaryGate(unittest.TestCase):
         # A bounded in-memory projection of the actual Common source, using
         # the canonical producer and all its referenced terminal owners.
         cls.source.pop('citation_divergences', None)
+        cls.source.pop('citation_recensions', None)
         # The finite dated execution sources validate non-Common hosts outside
         # this projection; their own tests own them. The source-controlled
         # oration-conclusion supplement likewise resolves its ferial hosts
@@ -114,7 +115,9 @@ class CommonOrdinaryGate(unittest.TestCase):
             MP, 'masses_of', return_value=[('common', mass) for mass in cls.source['sections']['common']['masses']]
         ), patch.object(MP._oration_execution, 'load_sources', return_value={}), patch.object(
             MP._name_execution, 'load_name_sources', return_value={}
-        ), patch.object(MP._oration_endings, 'load_sources', return_value={}):
+        ), patch.object(MP._oration_endings, 'load_sources', return_value={}), patch.object(
+            # The registered page links name Masses outside this projection.
+            MP, 'missal_witness_links', return_value={}):
             cls.structure = MP.calendar_structure(ROOT / 'src/sources/calendars', 'roman-1962', MP.book_tokens())
 
     def check(self, rows, *, full=True, facts=None, ordinary=None):
@@ -201,13 +204,22 @@ class CommonOrdinaryGate(unittest.TestCase):
 
     def test_foreign_rows_keep_typed_diagnostics_and_execution_still_refuses(self):
         source = copy.deepcopy(self.source)
+        # The older book names its own candle blessing, dropped with the sections.
+        C.mass_index(source)['purificatione-beatae-mariae-virginis'].pop('preceding_service')
         target = C.read_yaml(ROOT / 'src/sources/calendars/roman-pre-1955/propers.yaml')
         target['sections'] = {}
         target.pop('citation_divergences', None)
+        target.pop('citation_recensions', None)
+        target.pop('attested_common_chants', None)  # names dated Masses dropped with the sections
+        target.pop('stated_proper_rules', None)  # as before the older book's own rules were stated
         base = C._apply_departures(target, source, 'roman-1962')
         with patch.object(MP, 'load_calendar', return_value=base), patch.object(
             MP, 'masses_of', return_value=[('common', mass) for mass in base['sections']['common']['masses']]
-        ):
+        ), patch.object(MP, 'missal_witness_links', return_value={}), patch.object(
+            # These also cover Masses outside this projection.
+            MP, 'spanish_orations', return_value=[]), patch.object(
+            MP, 'mame_comparison_targets', return_value={}), patch.object(
+            MP, 'translation_ledger_calendars', return_value=('roman-1962',)):
             structure = MP.calendar_structure(ROOT / 'src/sources/calendars', 'roman-pre-1955', MP.book_tokens())
         ordinary = without_proper_rites(self.ordinary, 'roman-pre-1955')
         result = O.check_calendar_seating(ordinary, structure)

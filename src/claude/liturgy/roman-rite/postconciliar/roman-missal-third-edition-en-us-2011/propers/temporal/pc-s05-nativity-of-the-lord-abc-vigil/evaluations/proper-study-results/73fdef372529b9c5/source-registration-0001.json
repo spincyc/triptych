@@ -1,0 +1,51 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/source-dispositions.toml",
+  "disposition": "PASS",
+  "iteration": 1,
+  "notes": {
+    "bindings_changed": {
+      "154": "admitted; context restated",
+      "156 and 157": "contexts and reasons corrected: Eusebius argues that Psalm 88:27 cannot be David's in the passage bound at 156, not 157",
+      "161": "added: the Latin of the two sections in the uncorrected optical text of PL 38, artifact.augustine.sermo-185.1845-migne-pl38.ia-djvu-text-de2c5a46"
+    },
+    "checks": [
+      "source-library validate --bindings: exit 0, 161 bindings",
+      "source-dispositions --mode source: exit 0",
+      "check --phase research --require-source-dispositions --mode source --date 2026-12-24: exit 0",
+      "proper-chronology record --check and annotations --presentation orientation-v4 --check: exit 0",
+      "source-library validate, unscoped, once after the last record edit: exit 1 on the same ten errors as registration 0, none in records this stage wrote"
+    ],
+    "confirmed": "Bindings 152-160 were each compared with their passages. The eleven contexts research corrected were compared at the words they cite, those of Bernard III.10 (113, 123) in the optical text. No other change was needed.",
+    "deferred": {
+      "augustine-sermo-51-latin-ocr (161)": [
+        "verified-transcription",
+        "passage-record"
+      ],
+      "older deferrals": "bindings 73, 74, 84, 85, 87, 88, 90, 113-115, 121, 123-125, 146, 148, 149 and 151, unchanged; criteria in their rows"
+    },
+    "edges": {
+      "51.16-21": "Matthew 1:20-21, with Matthew 22:42-46, Luke 2:42-51 and Romans 1:3",
+      "51.26-30": "Matthew 1:16, with Matthew 1:19-21 and Luke 3:23"
+    },
+    "files_changed": [
+      "src/sources/works/augustine/sermo-51/editions/2026-09-17-ccel-web/passages/51.16-21.toml",
+      "src/sources/works/augustine/sermo-51/editions/2026-09-17-ccel-web/passages/51.26-30.toml",
+      "src/sources/commentary/fragment-loci/Matt.yaml",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/source-bindings.toml",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/source-dispositions.toml",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/scope.md"
+    ],
+    "for_research_and_authors": "In section 30 MacMullen's 'is the authority of both parents established' stands for ubi parentum declaratur auctoritas, nearer to 'is shown'. Reading 1 quotes the English; scope.md section 10 records the difference.",
+    "ignored_binaries": [],
+    "newly_admitted_passages": [
+      "passage.augustine.sermo-51.ccel-web-2026-09-17.51.16-21",
+      "passage.augustine.sermo-51.ccel-web-2026-09-17.51.26-30"
+    ],
+    "owed": [
+      "source inventory refresh for the two new passages, with the four records of registration 0",
+      "make check-sources with the whole Catena and containment checks"
+    ]
+  },
+  "stage": "source-registration",
+  "summary": "Augustine's Sermo 51.16-21 and 51.26-30 are now two verified passages in MacMullen's English with Scripture edges, and binding 154 is admitted. The guide's 161 bindings stand at 95 admitted, 47 not commentary and 19 deferred, and scope.md agrees with them."
+}

@@ -1,0 +1,814 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "byzantine-slavonic-1617-chrysostom",
+  "title": "Vilnius 1617: the Liturgy of St John Chrysostom, five parts",
+  "scope": "Five parts of the Liturgy of St John Chrysostom in the Служебникъ printed by Leon Mamonych at Vilnius in 1617: the petitions for ruler and hierarch after the Gospel, the commemorations at the Great Entrance, the Creed, the whole anaphora, and the rite from “Holy things for the holy” to the wiping of the diskos. The announcement of the Gospel and the placing of the particle in the chalice are not included, because words are lost on their leaves. The invitation to the people and their communion are not included, because pp. 118-119 are not in the scan. 30 units, with rubrics and spoken words on separate lines.",
+  "transcribed_by": "AI source transcriber (ruthenian-texts lane, 2026-12-23)",
+  "stage_ids": [
+    "eastern-expansion-2026-11:belarusian-vilnius-1617"
+  ],
+  "catalogue_witness_ids": [
+    "eastern:byzantine-slavic-vilnius1617-mamonych"
+  ],
+  "components": [
+    "ordinary"
+  ],
+  "languages": [
+    "cu"
+  ],
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "Everything before the announcement of the Gospel, including the preparation of the gifts",
+    "The parts of the Liturgy between the units of this book: readings, other litanies, Cherubic hymn, kiss of peace, Our Father and thanksgiving",
+    "All other services in the volume, its calendar and its propers",
+    "Not registered: Announcement of the Gospel and what is said before and after it, p. 29 (image 140); p. 30 (image 141); p. 31 (image 142): words lost on the leaf at 2 place(s)",
+    "Not registered: Putting the particle into the chalice, p. 108 (image 219); p. 109 (image 220): words lost on the leaf at 1 place(s)",
+    "Not registered: Invitation to the people and their communion, pp. 118-119: the two pages are not in the scan"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "1617 (title leaf)",
+    "start_year": 1617,
+    "end_year": 1617,
+    "evidence": [
+      {
+        "source_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-title-leaf",
+        "locus": "Page file p. 1 (image 1): Title page: Книга Служебникъ, press of Leon Mamonych, року ҂ахзі (1617)"
+      }
+    ]
+  },
+  "extent_path": "src/sources/inventories/eucharistic-books/support/byzantine-slavonic-1617-chrysostom-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/byzantine-slavonic-1617-chrysostom-review.json",
+  "witnesses": [
+    {
+      "id": "vilnius-1617-pages",
+      "edition_id": "edition.greek-catholic-church.liturgikon.1617-vilnius-mamonych",
+      "artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "scope_pages": [
+        [
+          2,
+          47
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile",
+          "locus": "Page file pp. 2-47: every registered unit is read from its first to its last printed word on these leaves"
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "unit.ruthenian.chrysostom.ektene-rulers",
+      "slot": "petition-rulers",
+      "native_path": [
+        "chrysostom",
+        "ektene",
+        "petition-rulers"
+      ],
+      "source_order": 1,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer",
+      "title": "Litany after the Gospel: petition for the ruler",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          2,
+          3
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-ektene-petition-rulers",
+      "text_sha256": "6c7997077d5ae6ff1440cfaf475ceafbabf8a5b28c0e6e4ba1b8f7b11b816e44",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.ektene-hierarch",
+      "slot": "petition-hierarch",
+      "native_path": [
+        "chrysostom",
+        "ektene",
+        "petition-hierarch"
+      ],
+      "source_order": 2,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Litany after the Gospel: petition for the hierarch",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-ektene-petition-hierarch",
+      "text_sha256": "f4edcfc8146084bb49e3344c31f3aa5d49b5424de35644ce57b914f111d5c1ad",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.great-entrance",
+      "slot": "commemorations",
+      "native_path": [
+        "chrysostom",
+        "great-entrance",
+        "commemorations"
+      ],
+      "source_order": 3,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Commemorations at the Great Entrance",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          5,
+          7
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-great-entrance-commemorations",
+      "text_sha256": "7ada7f98e1179a4ac9f1704b49edccf81cf115daa5e33de57b0ecf9fd22ab926",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.creed",
+      "slot": "symbol-of-faith",
+      "native_path": [
+        "chrysostom",
+        "creed",
+        "symbol-of-faith"
+      ],
+      "source_order": 4,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Creed with its rubrics",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          8,
+          11
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-creed-symbol-of-faith",
+      "text_sha256": "ba5d3c08f401eb2c11fec47c5e2ddae0b72bd296de4a73de9acbfe26e344e535",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.dialogue",
+      "slot": "dialogue",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "dialogue"
+      ],
+      "source_order": 5,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: opening dialogue, with the lifting of the veil",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          11,
+          13
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-anaphora-dialogue",
+      "text_sha256": "bb1aa383314b09c905899f7386f43ce3d442129fb0d0d5be3c7231f19233fe2b",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.preface",
+      "slot": "preface",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "preface"
+      ],
+      "source_order": 6,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: “It is meet and right”",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          13,
+          16
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-anaphora-preface",
+      "text_sha256": "74b2fe164b51c405b994d4ef22436988565e07a968019210c891afba043b4430",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.sanctus",
+      "slot": "sanctus",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "sanctus"
+      ],
+      "source_order": 7,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: Holy, holy, holy",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          16,
+          17
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-anaphora-sanctus",
+      "text_sha256": "3188048c20616da1d8addfb44cdbc1f48a935e84c635241a44cf6c30ce41a820",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.post-sanctus",
+      "slot": "post-sanctus",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "post-sanctus"
+      ],
+      "source_order": 8,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: “With these blessed powers”",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          17,
+          19
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-anaphora-post-sanctus",
+      "text_sha256": "00c68b8ee996b1887d81861194e1956b59247179a3ee7ad32878e7edfa3647d8",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.institution-bread",
+      "slot": "institution-bread",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "institution-bread"
+      ],
+      "source_order": 9,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: words over the bread",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          19,
+          20
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-anaphora-institution-bread",
+      "text_sha256": "498ec59e3e73de9b7339b1eabfc46cf457002b2079b3f9031f71f11ffe08a217",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.institution-cup",
+      "slot": "institution-cup",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "institution-cup"
+      ],
+      "source_order": 10,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: words over the cup",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          20,
+          21
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-anaphora-institution-cup",
+      "text_sha256": "af30d9e31549743a35ec11eccd58ebbc81e171102d362f8b10cd33cabff81f89",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.anamnesis-oblation",
+      "slot": "anamnesis-oblation",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "anamnesis-oblation"
+      ],
+      "source_order": 11,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: remembrance and offering",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          21,
+          22
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-anaphora-anamnesis-oblation",
+      "text_sha256": "894f1ea7f55c6bd118903c095c3ab0dc71ec816c5128740a92c6552b7c281b2f",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.invocation-gifts",
+      "slot": "invocation-gifts",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "invocation-gifts"
+      ],
+      "source_order": 12,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: calling down of the Holy Spirit on the gifts",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          22,
+          27
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-anaphora-invocation-gifts",
+      "text_sha256": "8949c395472c0cd2a2fbf1d57718bf4eeeed22e00c3b174e2202fabd317aec67",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.communion-fruits",
+      "slot": "communion-fruits",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "communion-fruits"
+      ],
+      "source_order": 13,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: prayer for those who receive",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          27,
+          28
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-anaphora-communion-fruits",
+      "text_sha256": "ede2e6938d2f46823a398a63a8140261cc8477de7656c31d3069ac58720fd4f9",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.commemoration-saints",
+      "slot": "commemoration-saints",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "commemoration-saints"
+      ],
+      "source_order": 14,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer",
+      "title": "Anaphora: remembrance of the saints",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          28,
+          28
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-anaphora-commemoration-saints",
+      "text_sha256": "117f360968f6f5e08cdc37a95eccbe8960dd0e8710beeccdc7d7bffeaf28635d",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.commemoration-theotokos",
+      "slot": "commemoration-theotokos",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "commemoration-theotokos"
+      ],
+      "source_order": 15,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: “Especially for the most holy” and the hymn to the Mother of God",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          29,
+          30
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-anaphora-commemoration-theotokos",
+      "text_sha256": "092357e1dccb508b4226e3008d89c370a9c68390de62c9ec0e9d66d764ebf9d2",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.diptychs-departed",
+      "slot": "diptychs-departed",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "diptychs-departed"
+      ],
+      "source_order": 16,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: John the Baptist, the saint of the day and the dead",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          30,
+          31
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-anaphora-diptychs-departed",
+      "text_sha256": "c901e7169042074175c14603bd0748e75dadc29a488e6ddd372aa70b16b8e505",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.intercession-episcopate",
+      "slot": "intercession-episcopate",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "intercession-episcopate"
+      ],
+      "source_order": 17,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer",
+      "title": "Anaphora: prayer for all bishops",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          31,
+          32
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-anaphora-intercession-episcopate",
+      "text_sha256": "4cce224c04ab4f51834e5f1b5cf5ea04fac44a92f7d062dfa9f9b3deb8a49627",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.intercession-world",
+      "slot": "intercession-world",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "intercession-world"
+      ],
+      "source_order": 18,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: prayer for the world, the Church and the rulers",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          32,
+          33
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-anaphora-intercession-world",
+      "text_sha256": "5d021ebcb739c1723ff816f5737f6f662e602c1735a60b438d698ab97f7afa85",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.commemoration-hierarch",
+      "slot": "commemoration-hierarch",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "commemoration-hierarch"
+      ],
+      "source_order": 19,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: “Among the first remember”, the pope and bishops by name",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          33,
+          33
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-anaphora-commemoration-hierarch",
+      "text_sha256": "92761d3109425a26a79a67dda23c7d80f55fc936b03c3d7fd632ab4a719c5cec",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.intercession-city",
+      "slot": "intercession-city",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "intercession-city"
+      ],
+      "source_order": 20,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: prayer for this city",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          33,
+          34
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-anaphora-intercession-city",
+      "text_sha256": "9a36e0043657b12790b7ed824acff87b5072988b561ccb74a2b697b05a25c29f",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.closing-ekphonesis",
+      "slot": "closing-ekphonesis",
+      "native_path": [
+        "chrysostom",
+        "anaphora",
+        "closing-ekphonesis"
+      ],
+      "source_order": 21,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Anaphora: closing praise",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          34,
+          35
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-anaphora-closing-ekphonesis",
+      "text_sha256": "15fa52f7d8c863d8025a76f2e4915e9c5cc233e4b0e47c1aae44ef0934f927db",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.pre-communion.elevation",
+      "slot": "holy-things-for-the-holy",
+      "native_path": [
+        "chrysostom",
+        "communion",
+        "holy-things-for-the-holy"
+      ],
+      "source_order": 22,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "“Holy things for the holy”",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          36,
+          38
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-communion-holy-things-for-the-holy",
+      "text_sha256": "db198d6fb3008e56379162595106905d2bf29c5426d1281f896088b5a912c296",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.fraction",
+      "slot": "fraction",
+      "native_path": [
+        "chrysostom",
+        "communion",
+        "fraction"
+      ],
+      "source_order": 23,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Breaking of the bread",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          38,
+          39
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-communion-fraction",
+      "text_sha256": "ec537c368748656c7a783d690c2cbf76de4679c67f6b8c7fd060d2b3bb627f45",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.hot-water",
+      "slot": "hot-water",
+      "native_path": [
+        "chrysostom",
+        "communion",
+        "hot-water"
+      ],
+      "source_order": 24,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Hot water poured into the chalice",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          40,
+          40
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-communion-hot-water",
+      "text_sha256": "b260f8ba4a472da47306815d996136b939de90546238930f957a931c706fed12",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.communion.deacon-bread",
+      "slot": "deacon-receives-the-body",
+      "native_path": [
+        "chrysostom",
+        "communion",
+        "deacon-receives-the-body"
+      ],
+      "source_order": 25,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Deacon receives the Body",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          41,
+          42
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-communion-deacon-receives-the-body",
+      "text_sha256": "85a711c03caf4ca414fb1c14e38f3fb8c7cb0d20e9626d0e1874575d73ae4025",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.communion.priest-bread",
+      "slot": "priest-receives-the-body",
+      "native_path": [
+        "chrysostom",
+        "communion",
+        "priest-receives-the-body"
+      ],
+      "source_order": 26,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Priest receives the Body",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          42,
+          45
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-communion-priest-receives-the-body",
+      "text_sha256": "7bc3ffcde047e04c57b79db1c2b26a788867cf9ff483a6605032b5754e6b8e0c",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.communion.prayers",
+      "slot": "prayers-before-communion",
+      "native_path": [
+        "chrysostom",
+        "communion",
+        "prayers-before-communion"
+      ],
+      "source_order": 27,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Prayers before communion",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          43,
+          44
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-communion-prayers-before-communion",
+      "text_sha256": "5b95eb2fd20d634ace5405c35337dedee63dd8fb6230b7596e357aeeb2f058d1",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.communion.priest-chalice",
+      "slot": "priest-receives-the-blood",
+      "native_path": [
+        "chrysostom",
+        "communion",
+        "priest-receives-the-blood"
+      ],
+      "source_order": 28,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "rubric",
+      "title": "Priest receives the Blood",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          45,
+          45
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-communion-priest-receives-the-blood",
+      "text_sha256": "98dad94f9c64b79f9ff0da2fc513c1ffafa7ca6d9592cf536ed10e6e1a9899a3",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.communion.deacon-chalice",
+      "slot": "deacon-receives-the-blood",
+      "native_path": [
+        "chrysostom",
+        "communion",
+        "deacon-receives-the-blood"
+      ],
+      "source_order": 29,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "title": "Deacon receives the Blood",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          45,
+          46
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-communion-deacon-receives-the-blood",
+      "text_sha256": "251426ccc4c9eafc8726247b2d708cb93591250e8c6acef3180eee8cbc514ad7",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.communion.wiping",
+      "slot": "wiping-of-the-diskos",
+      "native_path": [
+        "chrysostom",
+        "communion",
+        "wiping-of-the-diskos"
+      ],
+      "source_order": 30,
+      "language": "cu",
+      "component": "ordinary",
+      "kind": "rubric",
+      "title": "Wiping of the diskos into the chalice",
+      "witness_id": "vilnius-1617-pages",
+      "witness_pages": [
+        [
+          46,
+          47
+        ]
+      ],
+      "passage_id": "passage.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-communion-wiping-of-the-diskos",
+      "text_sha256": "04bad6bbeb2e85430e88262b927f991d4c1a0a93f3b90c489144de090c0d7ce9",
+      "verified_against_artifact_id": "artifact.greek-catholic-church.liturgikon.1617-vilnius-mamonych.chrysostom-facsimile-7989bd55",
+      "verified_against_artifact_sha256": "7989bd557dbbb050e20a6e32091364f8cb09a2be3872c57311b75541a5a4b6df"
+    }
+  ]
+}

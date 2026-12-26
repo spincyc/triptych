@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.bernard-of-clairvaux.sermons-of-st-bernard-on-advent-and-christmas.1909-london-washbourne.bernard-vigil-nativity-6.3-checked-text-e427e658"
+edition_id = "edition.bernard-of-clairvaux.sermons-of-st-bernard-on-advent-and-christmas.1909-london-washbourne"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces one page's sentences of an English translation of Bernard of Clairvaux, with Bishop J. C. Hedley's introduction, published at London in 1909, which is in the United States public domain by date of publication (the parent facsimile's rights_basis gives the evidence and the reasoning). It is transcribed from page images rendered from the hashed Internet Archive facsimile and contains no Internet Archive markup or text-layer bytes."
+rights_jurisdiction = "United States"
+provenance = "Triptych manual transcription made from the page image of the hashed Internet Archive facsimile ia-pdf-c50d779c, fetched whole and re-hashed on 2026-12-23. The tracked optical text ia-djvu-text-15cf4394 (lines 3603-3638) was used to find the page and was compared word by word afterwards. Printed page 91, PDF page 103."
+retrieved = "2026-12-23"
+sha256 = "e427e65880ddd8548b65ffb9429e3830b7971a8e8ac085d92b5487eca0c78d62"
+byte_size = 1325
+path = "src/sources/works/bernard-of-clairvaux/sermons-of-st-bernard-on-advent-and-christmas/editions/1909-london-washbourne/artifacts/bernard-vigil-nativity-6.3-checked-text-e427e658/bernard-vigil-nativity-6.3.txt"
+derived_from = "artifact.bernard-of-clairvaux.sermons-of-st-bernard-on-advent-and-christmas.1909-london-washbourne.ia-pdf-c50d779c"
+transformation = "Read the printed page as an image rendered from the hashed facsimile with pdftoppm and transcribe the two paragraphs with one sentence per LF-terminated UTF-8 line, each prefixed by a braced locator. The printed wording, capitals, spelling, punctuation and typographic quotation marks are kept, line-end hyphens are joined and the printer's spaces before punctuation are closed. The running head, page number and italics are omitted. The English carries no section numbers: the section in the locator was assigned by comparison with the Latin of Patrologia Latina 183, column 110."
+indexable = true
+encoding = "utf-8"

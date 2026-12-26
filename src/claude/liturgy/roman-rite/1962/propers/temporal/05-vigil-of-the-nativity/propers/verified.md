@@ -11,7 +11,10 @@ Read and recorded on 16 December 2026 in the research stage (iteration 0) of
 proper-study run `e37e95465b120408`; on 23 December 2026 the research stage of
 run `4467138fb64e25c0` collated all ten elements, their citations and their
 rubrics again, word by word, with PDF pp. 96-97 (260 dpi, from a copy whose
-SHA-256 matches the registered artifact) and found no difference. The study is
+SHA-256 matches the registered artifact) and found no difference. The research
+stage of run `0c8ae33eb6a1e55c` (23 December 2026, Claude Opus 5.6) let that
+collation stand without opening the pages again; it rewrote *Recommended
+display* and corrected the notes on the Communion. The study is
 in the ordinary appointed-text mode, not reference-only.
 
 ## Provenance
@@ -222,12 +225,11 @@ Compared with the tracked Clementine verse texts
   gloriam Domini*. The chant changes *Vespere* to *Hodie*, replaces the
   deliverance from Egypt with *quia veniet Dominus, et salvabit nos*, and ends
   *gloriam eius*. Only *scietis … et mane videbitis gloriam* is common to both.
-  The commentators name the change and disagree about its extent: Rupert and
-  Sicard say the antiphon is taken from Exodus *parva mutatione*; Durandus
-  says the last part is taken from Exodus but *prima non est sumpta de aliquo
-  libro*; Bernard says that when the Church *in Scripturis divinis verba vel
+  Rupert and Sicard say that it is taken from there *parva mutatione*; Durandus, that it *est transumptum de Exod.
+  16*. (His *prima non est sumpta de aliquo libro* is said of the Office responsory *Sanctificamini*, not of
+  this text.) Bernard says that when the Church *in Scripturis divinis verba vel
   alterat vel alternat*, the arrangement is stronger than the first placing
-  of the words (research/scope.md 4 and 6). The words *veniet … et salvabit*
+  of the words (research/scope.md 4 and 8.1). The words *veniet … et salvabit*
   resemble Isa 35:4 (*Deus ipse veniet, et salvabit vos*), but no witness read
   here derives the chant from that verse, and the printed citation names
   Exodus alone; the resemblance is recorded and not made a locus.
@@ -238,10 +240,10 @@ Compared with the tracked Clementine verse texts
   *vocati Iesu Christi Domini nostri* where the Clementine v. 6 ends *vocati
   Jesu Christi*; the 1862 Pustet carries the same addition. No *Fratres* is
   prefixed.
-- **Gradual verse (Ps 79:2-3).** Word for word through *coram Ephraim,
-  Benjamin, et Manasse*, except *appare* for the Clementine *manifestare*; it
-  stops before v. 3b (*Excita potentiam tuam, et veni, ut salvos facias nos*).
-  Augustine's psalm text, read for this verse, has *appare* (research/scope.md 4).
+- **Gradual verse (Ps 79:2-3).** Word for word through *coram Ephraim, Benjamin, et Manasse*, except *appare*
+  for the Clementine *manifestare*; it stops before v. 3b (*Excita potentiam tuam, et veni, ut salvos facias
+  nos*). Augustine's psalm text, read for this verse, has *appare*, but *Qui pascis* and *velut oves* where the
+  chant has *Qui regis* and *velut ovem* (research/scope.md 4 and 7).
 - **Gospel (Mt 1:18-21).** The Missal omits the opening clause *Christi autem
   generatio sic erat* and reads *mater Iesu Maria* for *mater ejus Maria*; the
   rest is word for word.
@@ -254,8 +256,8 @@ Compared with the tracked Clementine verse texts
   (τὸ σωτήριον τοῦ θεοῦ), which Luke 3:6 quotes (*et videbit omnis caro salutare
   Dei*) and which Jerome sets beside the Hebrew in his commentary on this verse.
   *Nostri* stands in neither Isa 40:5 nor Luke 3:6; the phrase *salutare Dei
-  nostri* is that of Isa 52:10 and Ps 97:3. Research/scope.md 4 and 11 record
-  how this is handled.
+  nostri* is that of Isa 52:10 and Ps 97:3, and also of Jerome's own paraphrase
+  of Isa 40:3-5. Research/scope.md 8.3 records how this is handled.
 
 ## English
 
@@ -328,12 +330,38 @@ that the mouth of the Lord hath spoken").
 
 ### Recommended display
 
-Lasance for every element where the Missal's wording departs from the
-Clementine (Introit antiphon, Gradual, Gospel opening, Communion, the three
-prayers and, as the Sunday branch only, the Alleluia); the Douay may stand for
-Ps 23:1, Ps 23:7 and the Epistle, provided the Epistle's last words are
-either shown in Lasance's form or the difference from the Latin *Domini nostri*
-is said. English is never composed to fill a difference.
+Following `guidance/liturgy/roman-1962-propers.md`, *English*: scriptural
+elements from the Douay-Rheims (Challoner); orations from Lasance, cited by
+formulary (*Christmas Eve*). Nothing is composed. (Until 23 December 2026 this
+section preferred Lasance for the scriptural elements too.)
+
+- **Introit antiphon and Gradual respond.** Lasance, attributed. The chant is
+  the Church's adaptation of Exodus, and no Douay verse carries it. The Douay
+  of Exod 16:6-7 may stand beside it, named as the source verses and not as a
+  translation of the chant.
+- **Introit verse (Ps 23:1).** The Douay from "The earth is the Lord's". The
+  psalm's title, which the Douay prints first, is not sung and is left out.
+- **Epistle (Rom 1:1-6).** The Douay. Say that the Missal's last words add
+  *Domini nostri*, "our Lord", which the Vulgate and the Douay do not have;
+  Lasance's English omits them too.
+- **Gradual verse (Ps 79:2-3a).** The Douay, "Give ear, O thou that rulest
+  Israel … shine forth before Ephraim, Benjamin, and Manasses", stopping before
+  "Stir up thy might". Say that the chant has *appare*, "appear" (Lasance's
+  word), where the Vulgate has *manifestare*.
+- **Alleluia** (Sunday branch only, not said in 2026). Lasance, attributed.
+- **Gospel (Mt 1:18-21).** The Douay from "When as his mother Mary was espoused
+  to Joseph". The Missal leaves out the verse's first clause ("Now the
+  generation of Christ was in this wise") and reads *mater Iesu*, "the mother of
+  Jesus" (Lasance), for "his mother": say so, and do not blend the two.
+- **Offertory (Ps 23:7).** The Douay. *Tollite* for *Attollite* makes no
+  difference in English.
+- **Communion.** Lasance, attributed, the only English read that carries *Dei
+  nostri*. The first clause is the Douay's Isa 40:5 but for its opening "And";
+  the second is not in the Douay Isaiah, which follows the Hebrew ("and all
+  flesh together shall see, that the mouth of the Lord hath spoken"). The Douay
+  of Lk 3:6, "And all flesh shall see the salvation of God", shows the
+  Septuagint form of the verse and may stand beside it.
+- **Collect, Secret and Postcommunion.** Lasance, as above.
 
 ## Unresolved discrepancies
 
@@ -345,4 +373,5 @@ is said. English is never composed to fill a difference.
    names only the Secret and Postcommunion in its locus, though the ledger's
    Collect row cites it; the Collect (no. 99, p. 15, left column) was read on
    the page image here.
-3. The Communion's *salutare Dei nostri* (research/scope.md 11).
+3. The Communion's *salutare Dei nostri* (research/scope.md 8.3): the phrase is
+   explained, but no witness says where the chant took *nostri* from.

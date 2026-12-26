@@ -22,15 +22,15 @@
     });
     if (!choice) return null;
     const section = T.el('section', 'candidate-entry proper-form-choice');
-    section.appendChild(T.el('h2', null, mass.name || mass.key));
-    section.appendChild(T.el('p', 'cycle-choice-note', choice.reason ||
-      'Several source-appointed forms are held. Choose one explicitly.'));
+    section.appendChild(T.titleNode('h2', mass));
+    section.appendChild(T.el('p', 'cycle-choice-note', 'This Mass has more than one form. Choose the one to read.'));
     const controls = T.el('div', 'cycle-choice-controls');
     controls.setAttribute('role', 'group');
-    controls.setAttribute('aria-label', 'Choose a source-appointed form');
+    controls.setAttribute('aria-label', 'Forms of this Mass');
     const labels = [];
     (choice.options || []).forEach(function (option) {
       const sourceForm = (mass.forms || []).find(function (row) { return row.id === option.id; });
+      if (sourceForm && sourceForm.absent_from_book) return;
       const label = sourceForm ? window.TriptychSourceChoiceControls.dayFormLabel(sourceForm) : T.titleCase(option.id);
       labels.push(label);
       const button = T.el('button');
@@ -42,8 +42,8 @@
       });
       controls.appendChild(button);
     });
-    section.appendChild(T.el('p', 'proper-form-summary', 'Available forms: ' + labels.join('; ') + '.'));
-    section.appendChild(controls);
+    // Paper has no buttons, and names the forms in a line.
+    section.append(controls, T.el('p', 'proper-form-summary', labels.join('; ') + '.'));
     return section;
   }
 
@@ -69,9 +69,9 @@
     const wrapper = T.el('section', 'cycle-choice');
     wrapper.tabIndex = -1;
     wrapper.appendChild(T.el(held.heading || 'h2', null,
-      T.massPartName(event.editionSlotLabel || proper.name || 'Proper', state.languages.orations)));
+      T.massPartName(event.heading || event.editionSlotLabel || proper.name || 'Proper', state.languages.orations)));
     wrapper.appendChild(T.el('p', 'cycle-choice-note',
-      'Several cycles are held. They remain separate below until one is chosen.'));
+      'The texts of several years are here. All are shown below until you choose one.'));
     const controls = T.el('div', 'cycle-choice-controls');
     controls.setAttribute('role', 'group');
     controls.setAttribute('aria-label', 'Choose a cycle for ' + (event.editionSlotLabel || proper.name || 'this Proper'));
@@ -105,17 +105,7 @@
     return wrapper;
   }
 
-  function eventHasTranslationChoice(event) {
-    if (!event || !event.selected) return false;
-    if (event.selected.kind !== 'cycle-alternatives') {
-      return event.selected.availability === 'choice-required' &&
-        (event.selected.unresolvedWitnesses || []).length > 1;
-    }
-    return event.selected.alternatives.some(function (row) {
-      return row.material.availability === 'choice-required' &&
-        (row.material.unresolvedWitnesses || []).length > 1;
-    });
-  }
+
 
   function renderProperMaterial(event, proper, bible, fragments, state, heading, locationEvent) {
     if (event.selected && event.selected.kind === 'cycle-alternatives') {
@@ -124,24 +114,18 @@
       });
     }
     const selectedCycle = event.selected && event.selected.cycle || null;
-    const translationChoice = eventHasTranslationChoice(event);
-    const section = T.renderProper(proper, bible, fragments, {
+    return T.renderProper(proper, bible, fragments, {
       numbering: runtime.structure.numbering || null,
-      orations: translationChoice && state.textDisplay !== 'latin-and-selected'
-        ? T.SOURCE_LANGUAGE : state.languages.orations,
+      orations: state.languages.orations,
       textDisplay: state.textDisplay,
       translationWitness: state.languages.translationWitness || null,
       heading: heading || 'h2', cycle: selectedCycle,
       conclusionExecution: event.conclusionExecution || null, sourceLocalActorOffer: event.sourceLocalActorOffer || null,
-      frameNote: event.seat && event.seat.frameNote,
+      frameNote: event.seat && event.seat.frameNote, partName: event.heading || null,
       lessonPreparation: event.seat && event.seat.lessonPreparation,
+      unsaid: event.unsaid || null,
       orationGroups: event.orationGroups || null, orationContext: event.orationContext || null, eventId: event.id, structure: runtime.structure
     });
-    if (translationChoice) {
-      section.appendChild(T.el('p', 'composed-note',
-        'More than one translation witness is held. Choose a witness in Browse & edition; missing portions will remain explicit.'));
-    }
-    return section;
   }
 
   function renderEvent(event, proper, bible, fragments, state) {
@@ -197,6 +181,10 @@
 
   function renderProperChoiceEvent(event, mass, bible, fragments, state) {
     const selected = validateProperChoiceEvent(event);
+    const properOf = function (member) {
+      const index = sourceIndex(member);
+      return index === null ? null : (mass.propers || [])[index];
+    };
     const wrapper = T.el('section', 'proper-choice');
     wrapper.dataset.semanticLocation = event.id;
     wrapper.dataset.semanticEventId = event.id;
@@ -211,13 +199,13 @@
         return window.LiturgyReaderStateAdapters.adaptPropersReading({ request: request,
           structure: runtime.structure, ordinary: runtime.ordinary });
       },
-      renderMember: function (member) {
-        const index = sourceIndex(member);
-        const proper = index === null ? null : (mass.propers || [])[index];
+      properOf: properOf,
+      renderMember: function (member, heading) {
+        const proper = properOf(member);
         if (!proper || T.isPlaceholder(proper)) {
           throw new Error('Proper choice member has no production Proper at ' + member.id);
         }
-        return renderProperMaterial(member, proper, bible, fragments, state, 'h4', event);
+        return renderProperMaterial(member, proper, bible, fragments, state, heading || 'h4', event);
       }
     });
   }
@@ -267,11 +255,8 @@
       ordinaryLang: state.languages.ordinary, textDisplay: state.textDisplay || 'selected',
       variants: state.options.legitimate || {}, why: false
     });
-    const sections = new Map();
+    const sections = T.ordinarySectionIndex(ordinary);
     const elements = T.ordinaryElementIndex(ordinary);
-    (ordinary.sections || []).forEach(function (section) {
-      sections.set(section.key, section);
-    });
     const ordinals = new Map((result.events || []).map(function (event, index) {
       return [event.id, index];
     }));
@@ -284,7 +269,7 @@
       section: function (event) {
         const raw = sections.get(event.id.replace(/^ordinary-section\//, ''));
         if (!raw) throw new Error('production Ordinary section is missing for ' + event.id);
-        division = T.massPartName(raw.name, state.languages.ordinary);
+        division = T.massPartName(event.name || raw.name, state.languages.ordinary);
         const node = semanticNode(T.el('h2', 'mass-subheading ordinary-division', division),
           event, ordinals.get(event.id));
         node.dataset.readerLocusMajor = division;
@@ -297,7 +282,7 @@
         const element = window.OrdinarySeating.appointedFormularyElement(raw, ordinary, {
           calendar: state.edition.id, mass: result.resolved.formulary,
           formId: result.resolved.form || (mass && !mass.forms?.length ? 'main' : null)
-        });
+        }, null, event.said || null);
         const node = semanticNode(OrdinaryRenderer.renderElement(element, ordinary, undefined,
               { calendar: state.edition.id, formulary: mass && mass.key }),
           event, ordinals.get(event.id));
@@ -319,7 +304,7 @@
           choice.dataset.readerLocusMajor = division;
           choice.dataset.readerLocusUnit = T.properChoiceLabel(source);
           contents.push({ id: source.id, label: T.properChoiceLabel(source),
-            element: choice, group: 'Proper choices' });
+            element: choice, group: division });
           return choice;
         }
         const index = sourceIndex(source);
@@ -335,10 +320,10 @@
           source, ordinals.get(source.id));
         const unplaced = T.typedUnplacedSeat(source);
         node.dataset.readerLocusMajor = unplaced
-          ? 'Exceptional source-order propers' : division;
-        node.dataset.readerLocusUnit = T.massPartName(source.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
+          ? 'Outside the Order of Mass' : division;
+        node.dataset.readerLocusUnit = T.massPartName(source.heading || source.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
         contents.push({ id: source.id, label: node.dataset.readerLocusUnit,
-          element: node, group: unplaced ? 'Exceptional source-order propers' : 'Appointed propers' });
+          element: node, group: unplaced ? 'Outside the Order of Mass' : 'Appointed propers' });
         return node;
       }
     });
@@ -365,10 +350,13 @@
       if (!target) {
         throw new Error('the production Ordinary has no semantic seat for option ' + group.group);
       }
-      target.before(ordinaryChoice(group, selection[group.group]));
+      const choice = ordinaryChoice(group, selection[group.group]);
+      // Before the text it governs; under the heading where none is printed.
+      if (target.dataset.semanticEventId.startsWith('ordinary-section/')) target.after(choice);
+      else target.before(choice);
     });
     fragment.appendChild(frame);
-    fragment.appendChild(OrdinaryRenderer.ordinaryPreamble(ordinary));
+    fragment.appendChild(OrdinaryRenderer.ordinaryPreamble(ordinary, result.events));
   }
 
     function renderMissal(input) {
@@ -378,6 +366,7 @@
     return Object.freeze({
       renderFormChoice: renderFormChoice,
       renderEvent: renderEvent,
+      renderProperMaterial: renderProperMaterial,
       renderProperChoiceEvent: renderProperChoiceEvent,
       typedUnplacedSeat: T.typedUnplacedSeat,
       properChoiceLabel: T.properChoiceLabel,

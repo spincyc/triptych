@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.missale-romanum.vatican-typica-1604.canon-reader-rows-e2d76ea0"
+edition_id = "edition.catholic-church.missale-romanum.vatican-typica-1604"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The Rome 1604 Typographia Vaticana printing is public domain in the United States by publication date (first published abroad before the pre-1931 line derived for 2026). The Google digitization of the National Central Library of Rome copy, served by Internet Archive as item bub_gb_aaPpAuHRY9IC, is a faithful mechanical reproduction that adds no original authorship (Bridgeman Art Library v. Corel Corp., 36 F. Supp. 2d 191 (S.D.N.Y. 1999)); the item carries the Public Domain Mark, recorded as a fact and not relied on. The 'Digitized by Google' page-foot stamp carries no notice or reservation. Mechanical extraction, resampling and a faithful bounded reading transcription add no separately claimed rights. Excluded from the Triptych CC BY 4.0 grant."
+rights_jurisdiction = "United States"
+source_url = "https://archive.org/details/bub_gb_aaPpAuHRY9IC"
+provenance = "Mechanical row division of the tracked Canon reading, made so that the reader can set each prayer and its red rubrics separately. No word, letter, cross or stop is added, removed or changed. On 2026-12-23 the 83 parent lines were read again against archive leaves 0348-0351 (printed pp. 251-254), served by the provider's page viewer, and a second reading in the printed letter forms was typed from the same images and compared by script: no difference beyond the parent's declared letter-form rules, and 25 crosses in both. The second reading was not blind, because the reader had already seen the parent text, and the viewer's re-encoded images are not byte-identical with the retained page package. The independent collation of 2026-10-22 belongs to the parent artifact. This division has had no independent review."
+retrieved = "2026-12-23"
+sha256 = "e2d76ea023dfe44c5c1373c0c27b38a65aa9f54a02dac204c13d654d12507c8f"
+byte_size = 10067
+path = "src/sources/works/catholic-church/missale-romanum/editions/vatican-typica-1604/artifacts/canon-reader-rows-e2d76ea0/canon-reader-rows.tsv"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.catholic-church.missale-romanum.vatican-typica-1604.canon-reading-38b1f81b"
+transformation = "One row per physical line of the parent, in order, with `line` giving its number and `seq` ten times that number. Line 82 alone is divided, before the printed response sign, into seq 821 and 822; joining the two with one space restores it. `element_key` groups the lines by the 17 units of the parent's passages; the three red headings and the display title stand as elements of their own. `ink` repeats the parent's extent record: heading, red-heading, red-rubric or reading. `printed_page` and `ia_leaf` name the page each line begins on. The letter forms are the parent's normalization, not the printed glyphs."

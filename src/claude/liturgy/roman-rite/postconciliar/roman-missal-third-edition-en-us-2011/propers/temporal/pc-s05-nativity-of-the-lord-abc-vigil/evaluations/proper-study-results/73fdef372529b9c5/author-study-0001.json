@@ -1,0 +1,39 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/main.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STU-001",
+      "note": "Psalm 88:16, the light of God's face, now stands in the third interpretation after Cyril on the light and the bridegroom, with the exposition printed under Athanasius's name on the people the verse calls blessed. He is credited only with that, and no author is credited with a link to Isaiah.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-002",
+      "note": "The opening note says that the authors are quoted partly in the study's own renderings from the Latin and partly from published translations, and points to the scope appendix.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-003",
+      "note": "The scope appendix names translator, publisher, date and CC0 status for every version by Claude, the second Apology for David included; the References name the translator of each quoted English version. The mention of a library is gone.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-004",
+      "note": "Hilary is given in his own words and order, checked in the passage. The sentence on Bede's concession is left out, after checking it in the Migne text (an uncorrected machine transcription), where it belongs to 1:24.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-005",
+      "note": "The literal and allegorical senses now gather what the section argues: Chrysostom's sun before its rising with Joseph living above the law, and the comment under Remigius's name on Joseph and Adam. The type of the Church stays in the third interpretation only.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-006",
+      "note": "Every instance listed is rewritten or removed. Bernard's placing of Joseph among those who saw, Gregory's caution, and the statement that neither Gregory nor Augustine is explaining Isaiah 62 are kept. The sentence at 20:97 is deleted, because the study never calls Joseph father in its own voice.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "stage": "author-study",
+  "summary": "Repaired the six blocking findings and cleared the four advisories that lie in the study (STU-007, 008, 009, 011). The source, component, content-phase, preflight, provenance and binding checks and the trial web conversion pass; the exposition is about 10,450 words (about 50 more than before). For the reviewer and the companions, the reviewed research was not edited, and the study follows the sources instead where the records are loose: (1) STU-010 stands: interpretations.md 830-832 on Hilary ('not yet ... later'), and interpretations.md 370 and scope.md 208 on Bede's 'another explanation', which he allows only on 1:24, about the taking of Mary with a celebrated marriage; (2) scope.md section 9 calls the English of Chrysostom, Cyril, Ambrose and others 'the library's own', but the edition records name Claude (Anthropic) as translator, with Sophia Scriptura (Lapide.org for Lapide) as publisher, under CC0 1.0; City of God XVII was translated by George Wilson in Dods's edition; (3) Ambrose's 'richer witness ... recognize the sacrament' is In Lucam II.2, not II.1, and the points the records group as 3.36-46 and 3.30 stand at III.36, 38, 39, 42-44 and 34; (4) Lapide's sentence is conditional and reads 'worthy of God or an Angel', which both records shorten; (5) the number 2.367 for Gregory of Nyssa is a Migne column (PG 44, cols. 367-368), as the work record says; (6) the literal and allegorical senses of Reading 2 in interpretations.md still end on the birth hidden from the devil and on Ambrose's type of the Church, while the study now draws them from its own argument (Chrysostom's sun before its rising, and the Catena's Remigius on Joseph and Adam). The companions should follow the study on these points."
+}

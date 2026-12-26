@@ -174,7 +174,7 @@ try {
     assert.ok(sides.every(s=>s.width>450&&s.numbering==='vulgate'&&s.witness),JSON.stringify(sides));assert.ok(sides[1].left>sides[0].left);
     assert.equal(await evaluate(cdp,`[...document.querySelectorAll('#reader-document .proper > .composed')].every(n=>n.getBoundingClientRect().width<=636.5)`),true,'unpaired bodies retain the reading measure');
     assert.equal(await evaluate(cdp,`document.documentElement.scrollWidth>document.documentElement.clientWidth+1`),false);
-    assert.equal(await evaluate(cdp,`document.querySelector('.reader-actions').getBoundingClientRect().right < document.getElementById('reader-document').getBoundingClientRect().left`),true);
+    assert.deepEqual(await evaluate(cdp,`[getComputedStyle(document.querySelector('.reader-actions')).display,getComputedStyle(document.querySelector('.reader-workspace-bar')).position]`),['none','sticky'],'one toolbar at 72rem and above');
   }
   assertions.push('both Read entrances preserve selected Bible words event/Contents order and named wide citation pairs');
 
@@ -218,20 +218,20 @@ try {
   await visit(proper+'&mode=read&text-display=latin-and-selected'+paired);
   await evaluate(cdp,`document.querySelectorAll('#reader-document [data-semantic-event-id]')[3].scrollIntoView()`);
   await evaluate(cdp,`new Promise(resolve=>setTimeout(resolve,500))`);
-  await click('[data-reader-action="mode"]');await click('[data-reader-action="details"]');
+  await click('[data-reader-action="mode"]');await click('#mode-surface [data-reader-settings-open]');
   await waitFor(cdp,`document.querySelector('[data-reader-scripture-companion]')&&!document.querySelector('[data-reader-scripture-companion]').disabled`,'Scripture control');
   const place=await evaluate(cdp,`TriptychReaderTextSize.captureLocation(window,document.getElementById('reader-document')).id`);
   assert.ok(place,'a source event remains the captured reading position');
-  await click('[data-reader-scripture-companion]');await waitFor(cdp,`propersReaderDebug.ready&&!propersReaderDebug.state?.scriptureCompanion`,'companion off');await settled();
+  await evaluate(cdp,`document.querySelector('.settings-customize').open=true;document.querySelector('[data-reader-scripture-companion]').focus()`);await click('[data-reader-scripture-companion]');await waitFor(cdp,`propersReaderDebug.ready&&!propersReaderDebug.state?.scriptureCompanion`,'companion off');await settled();
   assert.equal(await evaluate(cdp,`propersReaderDebug.state.scriptureCompanion===undefined`),true);
   assert.equal(await evaluate(cdp,`propersReaderDebug.state.textDisplay`),'latin-and-selected');
   assert.equal(await evaluate(cdp,`new URLSearchParams(location.hash.slice(1)).get('location')`),place);
-  assert.equal(await evaluate(cdp,`document.activeElement?.dataset.readerAction`),'mode');
-  await click('[data-reader-action="mode"]');await click('[data-reader-action="details"]');
+  assert.deepEqual(await evaluate(cdp,`[document.querySelector('[data-reader-settings]').open,document.activeElement.hasAttribute('data-reader-scripture-companion')]`),[true,true],'the sheet stays open on the control used');
+  await click('[data-reader-action="mode"]');await click('#mode-surface [data-reader-settings-open]');
   await waitFor(cdp,`document.querySelector('[data-reader-scripture-companion]')&&!document.querySelector('[data-reader-scripture-companion]').disabled`,'Scripture control on');
   await click('[data-reader-scripture-companion]');await waitFor(cdp,`propersReaderDebug.ready&&propersReaderDebug.state?.scriptureCompanion?.id==='clementine-vulgate'`,'companion on');await settled();
   assert.equal(await evaluate(cdp,`propersReaderDebug.state.scriptureCompanion.id`),'clementine-vulgate');
-  assertions.push('Details control toggles only the explicit companion while preserving prayer choice semantic place and focus without storage');
+  assertions.push('the Settings control toggles only the explicit companion while preserving prayer choice semantic place and focus without storage');
 
   await visit(proper+'&mode=read'+paired);
   await evaluate(cdp,`window.scrollTo({top:0,behavior:'instant'});new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))`);

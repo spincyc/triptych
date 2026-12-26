@@ -53,7 +53,8 @@ class Element {
   appendChild(child) { child.parent = this; this.children.push(child); return child; }
   setAttribute(k, v) { this.attrs[k] = String(v); }
   removeAttribute(k) { delete this.attrs[k]; }
-  addEventListener(k, fn) { this.events[k] = fn; }
+  // As in the DOM, a second listener joins the first; it does not replace it.
+  addEventListener(k, fn) { const first = this.events[k]; this.events[k] = first ? event => { first(event); return fn(event); } : fn; }
   remove() { this.parent.children = this.parent.children.filter(n => n !== this); nodes.delete(this.id); }
   focus() { document.activeElement = this; }
   scrollIntoView() {}
@@ -96,6 +97,7 @@ const Triptych = {
   setInlineNotice() {}, doneBootstrapping() {},
   readHash: () => new URLSearchParams(location.hash.replace(/^#/, '')),
   writeHash(pairs) { location.hash = '#' + new URLSearchParams(pairs.filter(p => p[1])).toString(); },
+  replaceHash(pairs) { const kept = new URLSearchParams(pairs.filter(p => p[1])).toString(); location.hash = kept ? '#' + kept : ''; },
   onHashChange(fn) { hashHandler = fn; }
 };
 vm.runInNewContext(fs.readFileSync(input.script, 'utf8'), {
@@ -368,7 +370,11 @@ def comparison_fixture():
                "basis": "Explicitly aligned source members.", "apparatus_caveat": declared["apparatus_caveat"],
                "historical_ancestry_claimed": False, "historical_act_claimed": False, "introduction_date_inferred": False,
                "sources": [], "limitations": ["Constructed comparison, not history."],
-               "unified_diff": "--- left\n+++ right\n-First wording.\n+Second wording.\n"}
+               "unified_diff": "--- left\n+++ right\n-First wording.\n+Second wording.\n",
+               # The build pairs the members and finds the differing words; the page only draws them.
+               "words": {"form": "mass-comparison-form/v1", "title": "left witness and right witness",
+                         "units": [{"left": [0], "right": [0, 1], "words": 1, "rules": 0,
+                                    "runs": [["w", "First", "Second"], ["=", "wording.", "wording."]]}]}}
     for name, text in (("left", "First wording."), ("right", "Second wording.")):
         payload[name] = {"text_set": name, "title": name + " witness", "target_date": "1915" if name == "left" else "1861",
                          "witness_date": "ninth century" if name == "left" else "1861",
@@ -583,7 +589,7 @@ class TimelineControllerTests(unittest.TestCase):
                 self.assertEqual([row["attrs"] for row in shown["nativeTexts"]],
                                  [{"data-unit-id":unit["unit_id"],"lang":"ar","dir":"rtl"} for unit in payload["units"]])
                 self.assertNotIn("img",shown["tags"])
-                for value in ("Complete declared constituent", "Whole-book text coverage: partial", "The rest of the constructed book",
+                for value in ("Given here in full, in ", "This is only part of the book.", "The rest of the constructed book",
                               "Constructed edition", "Constructed page 1", "Public domain · United States", "Synthetic test rights statement"):
                     self.assertIn(value,shown["text"])
                 self.assertTrue(any(e["attrs"].get("role")=="status" and e["text"]=="Source text loaded." for e in shown["elements"]))
@@ -621,6 +627,9 @@ class TimelineControllerTests(unittest.TestCase):
                         tp = sources_index["text_packs"]
                         pack_path = data_root / f"{tp['prefix']}{bucket_name(unit['source_id'], tp['buckets'])}{tp['suffix']}"
                         source = read_json_or_gz(pack_path)[unit["source_id"]]
+                        # A passage the Catena also shows is held once, beside its other versions.
+                        if "part" in source:
+                            source = read_json_or_gz(data_root / source["part"])[unit["source_id"]]["source_record"]
                     self.assertEqual(unit["text_edition_id"], source["edition_id"])
                     self.assertEqual(unit["source_artifact_id"], source["artifact_id"])
 
@@ -692,7 +701,7 @@ class TimelineControllerTests(unittest.TestCase):
                 self.assertEqual(bindings, [e["attrs"]["data-text-binding"] for e in closed["timeline-detail"]["elements"]
                                             if "data-text-binding" in e["attrs"]])
                 for payload in payloads:
-                    self.assertIn("Read available source text: " + payload["title"], closed["timeline-detail"]["text"])
+                    self.assertIn("Read the text: " + payload["title"], closed["timeline-detail"]["text"])
                 only_second = self.drive(history, mobile=mobile, fragments=fragments, hash="#stage=second",
                                          actions=[dict(do="native-text", binding=bindings[1])])
                 self.assertEqual(["structure/act-history/index.json", "structure/act-history/stage-history.json", list(fragments)[1]], only_second["calls"])
@@ -702,8 +711,8 @@ class TimelineControllerTests(unittest.TestCase):
                                   actions=[dict(do="native-text", index=1), dict(do="native-text", index=0)])
                 self.assertEqual([u["text"] for p in payloads for u in p["units"]],
                                  [u["text"] for u in both["timeline-detail"]["nativeTexts"]])
-                self.assertEqual(2, both["timeline-detail"]["text"].count("Whole-book text coverage: partial."))
-                self.assertIn("Text coverage: partial.", both["timeline-detail"]["text"])
+                self.assertEqual(2, both["timeline-detail"]["text"].count("This is only part of the book."))
+                self.assertIn("Part of the text read here.", both["timeline-detail"]["text"])
                 self.assertNotIn("img", both["timeline-detail"]["tags"])
 
     def test_multiple_native_routing_refuses_ambiguous_duplicate_or_missing_descriptors(self):
@@ -735,8 +744,8 @@ class TimelineControllerTests(unittest.TestCase):
                                    actions=[dict(do="native-text", index=0), dict(do="native-text", index=1)])
                 self.assertEqual([u["text"] for payload in (first, second) for u in payload["units"]],
                                  [u["text"] for u in shown["timeline-detail"]["nativeTexts"]])
-                self.assertEqual(2, shown["timeline-detail"]["text"].count("Whole-book text coverage: partial."))
-                self.assertIn("Text coverage: partial.", shown["timeline-detail"]["text"])
+                self.assertEqual(2, shown["timeline-detail"]["text"].count("This is only part of the book."))
+                self.assertIn("Part of the text read here.", shown["timeline-detail"]["text"])
 
     def test_every_native_constituent_checks_hash_membership_extent_and_rights_before_literal_display(self):
         history, fragments = multiple_native_reading_fixture()
@@ -837,7 +846,7 @@ class TimelineControllerTests(unittest.TestCase):
         got=self.drive(actions=[dict(do="stage",id="second")])
         detail=got["timeline-detail"]["text"]
         for text in ["Before: Stand during the prayer.","After: Kneel during the prayer.","first p. 2","second p. 3",
-                     "primary description","parentage: attributed","Text coverage: partial","Ordinary rubrics only","pp. 2–3"]:
+                     "described in a source of the time","said by scholars to come from the earlier book","Part of the text read here","Ordinary rubrics only","pp. 2–3"]:
             self.assertIn(text,detail)
         self.assertEqual(got["focus"],"timeline-detail")
         self.assertIn("stage=second",got["hash"])
@@ -847,12 +856,18 @@ class TimelineControllerTests(unittest.TestCase):
         got=self.drive(hash="#presentation=list")
         self.assertTrue(got["timeline-chart"]["hidden"])
         self.assertFalse(got["timeline-list"]["hidden"])
+        # A link made on a wide screen must not force the wide chart on a phone.
         got=self.drive(mobile=True,hash="#presentation=chart")
+        self.assertTrue(got["timeline-chart"]["hidden"])
+        self.assertFalse(got["timeline-list"]["hidden"])
+        # The reader's own choice on this device still counts, and stays out of the link.
+        got=self.drive(mobile=True,actions=[dict(do="timeline-control",id="timeline-presentation",event="change",value="chart")])
         self.assertFalse(got["timeline-chart"]["hidden"])
+        self.assertNotIn("presentation",got["hash"])
         got=self.drive(actions=[dict(do="timeline-control",id="timeline-presentation",event="change",value="list")])
         self.assertIn("presentation=list",got["hash"])
         got=self.drive(mobile=True,actions=[dict(do="hash",value="#presentation=chart")])
-        self.assertFalse(got["timeline-chart"]["hidden"])
+        self.assertTrue(got["timeline-chart"]["hidden"])
 
     def test_legacy_hash_restores_responsive_presentation_and_invalid_selection_name(self):
         got=self.drive(actions=[dict(do="timeline-control",id="timeline-presentation",event="change",value="list"),dict(do="hash",value="")])
@@ -860,13 +875,41 @@ class TimelineControllerTests(unittest.TestCase):
         got=self.drive(hash="#stage=second",actions=[dict(do="hash",value="#stage=missing")])
         self.assertEqual(got["timeline-detail"]["attrs"]["aria-label"],"Selected state or transition evidence")
 
-    def test_invalid_year_hash_clears_previous_selection_before_focus_restore(self):
-        got=self.drive(hash="#stage=second",actions=[dict(do="hash",value="#stage=missing&start=2000&end=1900")])
-        self.assertTrue(got["timeline-detail"]["hidden"])
-        self.assertEqual(got["timeline-detail"]["text"],"")
+    def test_unknown_selection_in_a_new_hash_clears_the_previous_one(self):
+        got=self.drive(hash="#stage=second",actions=[dict(do="hash",value="#stage=missing&start=1900&end=2000")])
+        self.assertNotIn("Book state second",got["timeline-detail"]["text"])
+        self.assertIn("missing",got["timeline-detail"]["text"])
         self.assertEqual(got["timeline-detail"]["attrs"]["aria-label"],"Selected state or transition evidence")
-        self.assertEqual(got["focus"],"timeline-status")
-        self.assertIn("Choose an ending year",got["timeline-status"]["text"])
+        self.assertEqual(got["focus"],"timeline-detail")
+
+    def test_a_new_hash_without_a_selection_closes_the_panel_before_focus_is_restored(self):
+        # Reversed years once closed the panel with a complaint; now they are read, and the panel closes the same way.
+        for years in ("#start=2000&end=1900","#start=1900&end=2000"):
+            with self.subTest(years=years):
+                got=self.drive(hash="#stage=second",actions=[dict(do="hash",value=years)])
+                self.assertTrue(got["timeline-detail"]["hidden"])
+                self.assertEqual(got["timeline-detail"]["text"],"")
+                self.assertEqual(got["timeline-detail"]["attrs"]["aria-label"],"Selected state or transition evidence")
+                self.assertEqual(got["focus"],"timeline-status")
+                self.assertIn("Showing 1900–2000",got["timeline-status"]["text"])
+
+    def test_years_are_read_generously(self):
+        # Reversed years are the same window; one year alone is a whole request.
+        for written,start,end in (("start=2000&end=1900","1900","2000"),("start=1230&end=1230","1225","1235")):
+            with self.subTest(written=written):
+                got=self.drive(hash="#tradition=fixture-line&"+written)
+                self.assertEqual((got["timelineSelection"]["start"],got["timelineSelection"]["end"]),(start,end))
+                self.assertNotIn("Choose an ending year",got["timeline-status"]["text"])
+        alone=self.drive(hash="#tradition=fixture-line&start=1230")
+        self.assertEqual(alone["timelineSelection"]["start"],"1230")
+        self.assertTrue(alone["timelineSelection"]["end"])
+        self.assertNotIn("Choose",alone["timeline-status"]["text"])
+
+    def test_years_the_page_chose_itself_stay_out_of_the_link(self):
+        got=self.drive(actions=[dict(do="timeline-control",id="timeline-local-years")])
+        self.assertNotIn("start=",got["hash"])
+        asked=self.drive(actions=[dict(do="years",start="1230",end="1260")])
+        self.assertIn("start=1230&end=1260",asked["hash"])
 
     def test_supplementary_stage_controls_have_unique_ids_and_return_targets(self):
         got=self.drive(hash="#leads=1")
@@ -895,12 +938,12 @@ class TimelineControllerTests(unittest.TestCase):
     def test_window_controls_keep_explicit_boundary_connection_and_shareable_state(self):
         got=self.drive(actions=[dict(do="years",start="1230",end="1260")])
         self.assertIn("start=1230&end=1260",got["hash"])
-        self.assertIn("1 dated states outside",got["timeline-status"]["text"])
+        self.assertIn("1 more outside these years",got["timeline-status"]["text"])
         model=stage_geometry(stage_fixture(),tradition="fixture-line",start=1230,end=1260)
         edge=next(e for e in model["edges"] if e["id"]=="change")
         self.assertTrue(edge["fromOutside"])
         self.assertEqual(edge["fromStage"]["date_label"],"1200–1220")
-        self.assertIn("Bounds continue beyond this window",got["timeline-chart"]["text"])
+        self.assertIn("Its dates run past the years shown",got["timeline-chart"]["text"])
         self.assertTrue(any("start" in e["attrs"].get("data-date-clipped","") for e in got["timeline-chart"]["elements"]))
         self.assertIn("From S001 · 1200–1220 · outside this view",got["timeline-chart"]["text"])
         self.assertTrue(any(e["attrs"].get("data-continuation")=="first" for e in got["timeline-chart"]["elements"]))
@@ -913,28 +956,50 @@ class TimelineControllerTests(unittest.TestCase):
         self.assertTrue(got["timeline-chart"]["hidden"])
         self.assertFalse(got["timeline-list"]["hidden"])
         self.assertIn("Book state lead",got["timeline-list"]["text"])
-        self.assertIn("provisional",got["timeline-list"]["text"])
+        self.assertIn("not yet confirmed",got["timeline-list"]["text"])
         self.assertIn("standing rubric is replaced",got["timeline-list"]["text"])
         self.assertIn("Earlier rubric evidence missing",got["timeline-gaps"]["text"])
         self.assertIn("leads=1",got["hash"])
 
+    def test_church_events_are_quiet_named_and_can_be_put_away(self):
+        """An act of Church government is a date in a Church's life, not a change to its Mass."""
+        history=stage_fixture()
+        next(row for row in history["stages"] if row["id"]=="second")["components"]=["governance"]
+        with_them=stage_geometry(history,start=1200,end=1300)
+        without=stage_geometry(history,start=1200,end=1300,hideChurchEvents=True)
+        keys=lambda model:{node["id"]:node["key"] for lane in model["lanes"] for node in lane["nodes"]}
+        self.assertIn("second",keys(with_them))
+        self.assertEqual(keys(without),{name:key for name,key in keys(with_them).items() if name!="second"})
+        # Nothing joins the books on either side of the hidden act: that parent was never recorded.
+        self.assertEqual({edge["id"] for edge in with_them["edges"]},{"change","succession"})
+        self.assertEqual(without["edges"],[])
+        shown=self.drive(history,hash="#presentation=list&stage=second")
+        for place in ("timeline-list","timeline-detail"):
+            self.assertIn("Church government: no change to the Mass recorded",shown[place]["text"])
+            self.assertNotIn("governance",shown[place]["text"])
+        away=self.drive(history,hash="#presentation=list",
+                        actions=[dict(do="timeline-control",id="timeline-events",event="change",checked=False)])
+        self.assertNotIn("Book state second",away["timeline-list"]["text"])
+        self.assertIn("Book state companion",away["timeline-list"]["text"])
+        self.assertIn("events=0",away["hash"])
+
     def test_transition_selection_distinguishes_bibliographic_succession(self):
         got=self.drive(actions=[dict(do="transition",id="succession")])
         detail=got["timeline-detail"]["text"]
-        self.assertIn("bibliographic only",detail)
-        self.assertIn("parentage: unestablished",detail)
-        self.assertIn("No component-level before/after collation",detail)
+        self.assertIn("known from book lists only",detail)
+        self.assertIn("not known to come from the earlier book",detail)
+        self.assertIn("We have not recorded what changed",detail)
         self.assertIn("transition=succession",got["hash"])
 
     def test_undated_only_history_does_not_invent_axis_and_unknown_selection_does_not_broaden(self):
         history=stage_fixture(); history["stages"]=[history["stages"][4]]; history["transitions"]=[]
         got=self.drive(history)
-        self.assertIn("No dated states",got["timeline-status"]["text"])
+        self.assertIn("Nothing here has a year",got["timeline-status"]["text"])
         self.assertIn("Book state undated",got["timeline-unpositioned-list"]["text"])
         self.assertEqual(stage_geometry(history)["axis"]["ticks"],[])
         got=self.drive(hash="#tradition=unknown&stage=missing")
-        self.assertIn("not in the current stage record",got["timeline-status"]["text"])
-        self.assertIn("not in the current record",got["timeline-detail"]["text"])
+        self.assertIn("no tradition with this address",got["timeline-status"]["text"])
+        self.assertIn("no book with this address",got["timeline-detail"]["text"])
 
     def test_outgoing_cross_recension_navigation_moves_lane_and_window(self):
         history=stage_fixture()
@@ -947,7 +1012,7 @@ class TimelineControllerTests(unittest.TestCase):
         self.assertIn("Book state parallel",got["timeline-chart"]["text"])
         self.assertIn("Before: Stand",got["timeline-detail"]["text"])
         first=self.drive(history,hash="#stage=companion")
-        self.assertIn("What follows from this state",first["timeline-detail"]["text"])
+        self.assertIn("What came after it",first["timeline-detail"]["text"])
         self.assertIn("1500 · Book state parallel",first["timeline-detail"]["text"])
 
     def test_roman_1962_to_1970_source_transition_is_followable_across_named_recensions(self):
@@ -955,6 +1020,9 @@ class TimelineControllerTests(unittest.TestCase):
         # Retain source-owned rows; these two projection-only safety flags add
         # no historical claim. Backend tests validate the actual projection.
         history={key:dossier[key] for key in ("traditions","sources","stages","transitions","gaps")}
+        # A dossier may cite a source that another dossier owns; the projection carries them all.
+        history["sources"]=[source for path in sorted((ROOT / "src/sources/inventories/eucharistic-stages").glob("*.json"))
+                            for source in json.loads(path.read_text())["sources"]]
         history.update(schema="triptych-eucharistic-stages/v1",default_tradition_id="roman-stages-pian")
         history["transitions"]=[dict(t,git_ancestry=False,text_inheritance=False) for t in history["transitions"]]
         start="#tradition=roman-stages-pian&stage=roman-stages-1962-june"
@@ -1259,7 +1327,7 @@ class CatalogueControllerTests(unittest.TestCase):
         self.assertFalse(got["history-overview"]["hidden"])
         text = got["overview-connections"]["text"]
         for term in ["Borrowing", "sourced", "Only the named prayer", "donor edition is not established",
-                     "Book I, chapter 2", "Source inspection: inspected", "no dated witness plotted",
+                     "Book I, chapter 2", "Source inspection: inspected", "No dated book shown",
                      "does not create a historical station", "linked text comparison"]:
             self.assertIn(term, text)
         links = got["overview-connections"]["links"]
@@ -1374,6 +1442,7 @@ class CatalogueControllerTests(unittest.TestCase):
         self.assertIn("does not date its introduction", unopened["catalogue-comparison-list"]["text"])
         got = self.drive(data, fragments=fragments, actions=[{"do": "comparison"}, {"do": "comparison"}])
         self.assertEqual(got["calls"], ["structure/act-history/index.json", "structure/act-history/catalogue.json", *fragments])
+        self.assertIn("compare=constructed-witness-pair", got["hash"])
         self.assertEqual(got["catalogue-comparison-list"]["texts"], ["First wording.", "Second wording."])
         for term in ["--- left\n+++ right", "ninth century", "1915", "1861", "source.left-1", "source.right-2",
                      "2 source units", "Publication basis", "does not date its introduction",

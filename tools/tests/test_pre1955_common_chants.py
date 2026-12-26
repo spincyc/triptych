@@ -30,7 +30,6 @@ class DatedCommonChants(unittest.TestCase):
     source = ROOT / "src" / "sources" / "calendars"
     edition = "roman-pre-1955"
     native = "roman-pre-1955-common-chant-regime"
-    january = "roman-pre-1955-january-martyr-chant-regime"
 
     @classmethod
     def setUpClass(cls):
@@ -40,16 +39,23 @@ class DatedCommonChants(unittest.TestCase):
         cls.masses = calendars.mass_index(cls.document)
         cls.days = load_tool("calendar-days")
 
-    def entries(self, key):
-        entries, errors = calendars.resolve_propers(self.document, self.masses[key], masses=self.masses)
+        # The dated referrals alone, before the older book's own rules for the Commons.
+        referrals = copy.deepcopy(cls.raw)
+        referrals.pop("stated_proper_rules")
+        cls.referrals = calendars._apply_departures(referrals, cls.base, "roman-1962")
+        cls.referral_masses = calendars.mass_index(cls.referrals)
+
+    def entries(self, key, referrals_only=False):
+        document, masses = ((self.referrals, self.referral_masses) if referrals_only
+                            else (self.document, self.masses))
+        entries, errors = calendars.resolve_propers(document, masses[key], masses=masses)
         self.assertEqual(errors, [])
         return {proper["name"]: (proper, donor) for _, proper, donor in entries}
 
     def test_verified_referrals_bind_the_native_appointments_to_the_actual_donor(self):
         commons = self.raw["attested_common_chants"]["commons"]
         self.assertEqual({key: len(group["referrals"]) for key, group in commons.items()}, {
-            "commune-unius-martyris-1": 1, "commune-unius-martyris-2": 1,
-            "commune-summorum-pontificum": 22, "commune-confessoris-pontificis-1": 7,
+            "commune-summorum-pontificum": 22, "commune-confessoris-pontificis-1": 8,
             "commune-confessoris-non-pontificis-1": 14, "commune-confessoris-non-pontificis-2": 5,
             "commune-abbatum": 9, "commune-virginum-3": 10, "commune-doctorum-pontificis": 7,
             "commune-doctorum-non-pontificis": 6,
@@ -76,8 +82,6 @@ class DatedCommonChants(unittest.TestCase):
                         self.assertTrue(calendars._common_chant_evidence(proper.source_proper, evidence))
                         self.assertEqual(proper.get("text"), proper.source_proper.get("text"))
                         self.assertEqual(proper.get("verses"), proper.source_proper.get("verses"))
-                    if group.get("fact") == self.january:
-                        self.assertTrue(entries["Epistle"][0].appointment_applicability)
 
     def test_nonbishop_doctors_require_the_specific_terminal_paschaltide_referral(self):
         family = "commune-doctorum-non-pontificis"
@@ -92,26 +96,25 @@ class DatedCommonChants(unittest.TestCase):
         self.assertTrue(any("Os justi" in row["locus"] for row in links[anthony, "main"]
                             if row["url"].endswith("#page=744")))
 
-    def test_direct_common_and_pope_with_own_mass_do_not_gain_the_seasonal_rule(self):
+    def test_dated_referrals_alone_do_not_give_another_mass_the_seasonal_rule(self):
         for key in ["commune-summorum-pontificum", "s-damasi-i-papae-confessoris"]:
             with self.subTest(mass=key):
-                proper, _ = self.entries(key)["Alleluia"]
+                proper, _ = self.entries(key, True)["Alleluia"]
                 self.assertTrue(proper.appointment_applicability)
                 self.assertNotIn("when", proper.get("ordinary_disposition", {}))
         facts = self.document["proper_appointment_facts"]
         self.assertIsNone(facts[self.native]["season_values"]["triduum"])
-        self.assertIsNone(facts[self.january]["season_values"]["paschaltide"])
 
     def test_changed_referral_condition_range_or_composed_words_cannot_gain_authority(self):
-        family = "commune-unius-martyris-2"
-        receiver = "comm-s-telesphori-papae-martyris"
+        family = "commune-confessoris-pontificis-1"
+        receiver = "s-antonini-episcopi-confessoris"
         for change in ["date", "source condition", "verse", "composed words"]:
             with self.subTest(change=change):
                 raw = copy.deepcopy(self.raw)
                 base = self.base
                 common = raw["attested_common_chants"]["commons"][family]
                 if change == "date":
-                    common["referrals"][receiver]["date"] = "01-06"
+                    common["referrals"][receiver]["date"] = "05-11"
                 elif change == "source condition":
                     raw["attested_common_chants"]["roles"]["Alleluia"] = ["tract"]
                 else:

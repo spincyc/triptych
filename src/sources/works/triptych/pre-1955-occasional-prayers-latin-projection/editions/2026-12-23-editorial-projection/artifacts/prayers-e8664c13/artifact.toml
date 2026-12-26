@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.triptych.pre-1955-occasional-prayers-latin-projection.editorial-projection-2026-12-23.prayers-e8664c13"
+edition_id = "edition.triptych.pre-1955-occasional-prayers-latin-projection.editorial-projection-2026-12-23"
+artifact_type = "editorial-projection"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "project-created"
+rights_basis = "Triptych licenses this editorial transcription and normalization under CC BY 4.0. The words of every prayer occur in the public-domain Tours Mame 1922 printing at the place its attestation row names."
+rights_jurisdiction = "United States"
+provenance = "Compared with both printings on their page images. A second reader, who did not see this transcription, transcribed 34 of the 133 texts of 1962 that these sets state themselves from the page images, and every word agreed. The same reader compared the 104 inherited prayers, and the six that only the older books print, with both older printings."
+retrieved = "2026-12-23"
+sha256 = "e8664c130c9f171121da767135bfdf0f459f0aa5ec7ba6195be9a8863f1175b5"
+byte_size = 23614
+path = "src/sources/works/triptych/pre-1955-occasional-prayers-latin-projection/editions/2026-12-23-editorial-projection/artifacts/prayers-e8664c13/prayers.txt"
+projected_from = ["artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+transformation = "Join line wraps, regularize initials, and correct only the misprints each attestation row lists. Retain Bonn accents, pointing, orthography and the conclusion actually printed. No abbreviated conclusion is expanded."
+indexable = true
+encoding = "utf-8"

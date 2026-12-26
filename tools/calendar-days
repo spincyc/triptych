@@ -58,6 +58,8 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from _browser_data import ProductError, assert_working_output, committed_data_root, working_data_root  # noqa: E402
 
 import _calendars  # noqa: E402
+import _gzip_packs  # noqa: E402
+from _calendars import gregorian_easter  # noqa: E402
 from _tooling import (  # noqa: E402
     Example,
     examples_live_on_the_verbs,
@@ -101,7 +103,7 @@ EXAMPLES = {
             (
                 "Roman Missal, 2002 third typical edition, 2008 emended reprint: 754 placements",
                 "Roman Missal, 1962 typical edition: 248 placements",
-                "Roman Missal, 1920 typical edition: 246 placements",
+                "Roman Missal, 1920 typical edition: 309 placements",
                 "checked against the worked tables in guidance/liturgy/calendar-computation.md",
             ),
         ),
@@ -138,7 +140,7 @@ EXAMPLES = {
             (
                 "Roman Missal, 2002 third typical edition, 2008 emended reprint: 754 placements",
                 "Roman Missal, 1962 typical edition: 248 placements",
-                "Roman Missal, 1920 typical edition: 246 placements",
+                "Roman Missal, 1920 typical edition: 309 placements",
                 "checked against the worked tables in guidance/liturgy/calendar-computation.md",
             ),
             "read-only first: `check` verifies the same computation `structure` writes out",
@@ -155,8 +157,15 @@ EXAMPLES = {
 }
 
 DEFAULT_ROOT = ROOT / "src" / "sources" / "calendars"
+KALENDARIUM = "kalendarium.yaml"
+KALENDARIUM_SCHEMA = "triptych-kalendarium/v1"
+KALENDARIUM_RULE = (
+    "the calendar's own Kalendarium record gives this date to the octave of an earlier feast"
+)
 SCHEMA = "triptych-calendar-days/v1"
 GUIDANCE = "guidance/liturgy/calendar-computation.md"
+# The guidance computes its Ember, Litany and Sacred Heart windows over these
+# years. The years written are each calendar's own; see `span_of`.
 FIRST_YEAR = 2020
 LAST_YEAR = 2120
 # The guidance states its own field of validity for the Advent boundary and for
@@ -261,6 +270,25 @@ UNPLACEABLE: dict[tuple[str, str], str] = {
         "date and not the hour, so the day is placed by `palm-sunday` and "
         "nothing places this separately"
     ),
+    ("roman-pre-1955", "blessing-of-candles"): (
+        "the blessing of candles and its procession come before the Mass of 2"
+        " February and are not a Mass with a day of their own; "
+        "`purificatione-beatae-mariae-virginis` places the day"
+    ),
+    ("roman-1962", "blessing-of-candles"): (
+        "the blessing of candles and its procession come before the Mass of 2"
+        " February and are not a Mass with a day of their own; "
+        "`purificatione-beatae-mariae-virginis` places the day"
+    ),
+    ("roman-pre-1955", "vigil-of-pentecost-rites"): (
+        "the Prophecies, the blessing of the font and the litany come before "
+        "the Mass of the Vigil of Pentecost and are not a Mass with a day of "
+        "their own; `vigil-of-pentecost` places the day"
+    ),
+    ("roman-pre-1955", "blessing-of-ashes"): (
+        "the blessing of ashes comes before the Mass of Ash Wednesday and is "
+        "not a Mass with a day of its own; `ash-wednesday` places the day"
+    ),
 }
 
 # The Ember weeks, from the one sentence in the guidance's Ember table: the
@@ -301,12 +329,9 @@ FIXED_TERRITORIAL = {
 # from 6 January, which is the feast itself; the Missal's rubric at printed
 # p. 39 begins the ferias at 7 January.
 #
-# The structural pre-1955 projection is handed this tuple too, as it is handed
-# the other two narrowings. RG 30 is no authority for that calendar and is not
-# cited for it: there the Advent narrowing only withdraws a borrowing, never
-# adds one, and leaves the projection agreeing with its own rubric registry,
-# which ranks the vigil at row 2 and constitutes the Advent ferias only to 23
-# December on DA, Titulus II (roman-pre-1955/rubrics.yaml, `advent-feria-late`).
+# The pre-1955 calendar uses this tuple too, as it uses the other two
+# narrowings. RG 30 is no authority for that calendar and is not cited for it.
+# Its own rubrics rank the vigil at row 2 and end the Advent ferias on 23 December.
 FERIAL_SEASONS_1962 = (
     ("advent", None, (12, 23)),
     ("christmastide", (1, 2), (1, 5)),
@@ -317,6 +342,14 @@ FERIAL_SEASONS_1962 = (
 )
 
 FERIAL_RULE = "RGMR 299: the Mass of the preceding Sunday, "
+
+# The earlier Missal has the same rule in its own words, among the rubrics that
+# end the First Sunday of Advent: "Per totum annum, si dicenda sit infra
+# hebdomadam Missa de Feria, resumitur Missa Dominicæ præcedentis, nisi propria
+# Missa assignetur" (Bonn reprint, printed p. 4, PDF 108; the Tours printing of
+# 1922 begins "Infra hebdomadam, si dicenda sit").
+EARLIER_FERIAL_LOCUS = "the rubric at the end of the First Sunday of Advent"
+EARLIER_FERIAL_RULE = EARLIER_FERIAL_LOCUS + ": the Mass of the preceding Sunday, "
 
 CHRISTMASTIDE_FERIAL_RULE = (
     "RGMR 299 provided otherwise: the 1962 Missal's rubric at printed p. 34 "
@@ -356,6 +389,15 @@ FERIAL_NOTE_1962 = FERIAL_NOTE.replace(
     "that explicitly provides otherwise may name a different formulary than "
     "the preceding Sunday's.",
 )
+
+FERIAL_NOTE_EARLIER = FERIAL_NOTE.replace(
+    "RGMR 299 gives a proper Mass to the ferias of Lent and Passiontide and to the "
+    "six Ember Days of Advent and September, and appoints the Mass of the "
+    "preceding Sunday on every other feria unless the rubrics provide "
+    "otherwise.",
+    EARLIER_FERIAL_LOCUS + " appoints the Mass of the preceding Sunday, unless a "
+    "proper Mass is assigned.",
+).replace("because RGMR 299 gives", "because that rubric gives")
 
 # ---------------------------------------------------------------------------
 # SCOPED BORROWING: decided 2026-08-01, built by nobody yet
@@ -457,23 +499,6 @@ ADVENT_THIRD_WEEK_WEEKDAYS = 5
 # ---------------------------------------------------------------- computus
 
 
-def gregorian_easter(year: int) -> date:
-    """Easter by the Gregorian computus: the Sunday after the first
-    ecclesiastical full moon falling on or after March 21."""
-    a = year % 19
-    b, c = divmod(year, 100)
-    d, e = divmod(b, 4)
-    f = (b + 8) // 25
-    g = (b - f + 1) // 3
-    h = (19 * a + b - d - g + 15) % 30
-    i, k = divmod(c, 4)
-    lunar = (32 + 2 * e + 2 * i - h - k) % 7
-    m = (a + 11 * h + 22 * lunar) // 451
-    month = (h + lunar - 7 * m + 114) // 31
-    day = ((h + lunar - 7 * m + 114) % 31) + 1
-    return date(year, month, day)
-
-
 def sunday_on_or_before(when: date) -> date:
     return when - timedelta(days=(when.weekday() + 1) % 7)
 
@@ -524,7 +549,7 @@ def weekday_cycle(ending: int) -> str:
 class Anchors:
     """Every movable anchor of the liturgical year ending in `ending`."""
 
-    def __init__(self, ending: int) -> None:
+    def __init__(self, ending: int, earlier: bool = False) -> None:
         self.ending = ending
         self.easter = gregorian_easter(ending)
         self.septuagesima = self.easter - timedelta(days=63)
@@ -544,9 +569,10 @@ class Anchors:
         self.christmas = date(ending - 1, 12, 25)
         # RG 80 fixes both the Greater Litanies' ordinary date and its sole
         # universal transfer. Keep one computed date for placement and for the
-        # distinct privileged commemoration in the Mass (RG 81; 109 f).
+        # distinct privileged commemoration in the Mass (RG 81; 109 f). The
+        # earlier book moves them from Easter Sunday alone (Bonn PDF 477 and 692).
         self.greater_litanies = date(ending, 4, 25)
-        if self.greater_litanies in (self.easter, self.easter + timedelta(days=1)):
+        if self.greater_litanies in (self.easter, *(() if earlier else (self.easter + timedelta(days=1),))):
             self.greater_litanies = self.easter + timedelta(days=2)
 
     def as_json(self) -> dict:
@@ -583,7 +609,7 @@ class Year:
         self.calendar = calendar
         self.ending = ending
         self.known = known
-        self.anchors = Anchors(ending)
+        self.anchors = Anchors(ending, calendar == "roman-pre-1955")
         self.placements: dict[date, list[dict]] = {}
         self.seasons: list[tuple[date, date, str]] = []
         self.weeks: dict[date, int] = {}
@@ -627,10 +653,8 @@ class Year:
         """Record the Mass that the ferias following `sunday` take.
 
         A second governor for the same Sunday is refused rather than resolved.
-        The pre-1955 projection retains an unresolved twenty-three-Sunday
-        case pending its own source ruling. Borrowing from a Sunday whose
-        Mass is undecided would decide it by the back door. The independently
-        checked 1962 RG 18 mapping appoints only XXIV in that final slot.
+        Borrowing from a Sunday whose Mass is undecided would decide it by the
+        back door.
         """
         if key not in self.known:
             return
@@ -762,17 +786,57 @@ class Year:
         return held
 
 
+def place_earlier_octaves(year: Year, closed: frozenset[tuple[int, int]]) -> None:
+    """The movable octaves of the pre-1955 calendar.
+
+    Orders and days: Desclée, Breviarium Romanum, Pars Verna (approved 1942),
+    PDF 9-12; Mass directions in the Bonn Missal at each feast. The octaves of
+    fixed feasts come from the Kalendarium record, date by date.
+    """
+    easter = year.anchors.easter
+    joseph = 17
+    year.put(easter + timedelta(days=joseph), "solemnity-saint-joseph",
+             "Easter +17, the Wednesday of the second week after the octave of Easter")
+    for first, last, key, what in (
+        (joseph + 1, joseph + 6, "within-octave-solemnity-saint-joseph", "the Solemnity of Joseph"),
+        (joseph + 7, joseph + 7, "octave-day-solemnity-saint-joseph", "the Solemnity of Joseph"),
+        (40, 45, "within-octave-ascension", "the Ascension"),
+        (46, 46, "octave-day-ascension", "the Ascension"),
+        (47, 47, "friday-after-octave-ascension", "the Ascension"),
+        (61, 66, "within-octave-corpus-christi", "Corpus Christi"),
+        (67, 67, "octave-day-corpus-christi", "Corpus Christi"),
+        (69, 74, "within-octave-sacred-heart", "the Sacred Heart"),
+        (75, 75, "octave-day-sacred-heart", "the Sacred Heart"),
+    ):
+        for offset in range(first, last + 1):
+            when = easter + timedelta(days=offset)
+            if key == "within-octave-solemnity-saint-joseph" and (when.month, when.day) in closed:
+                continue
+            year.put(when, key, f"Easter +{offset}, in the octave of {what}"
+                     if key != "friday-after-octave-ascension" else
+                     "Easter +47, the Friday between the octave of the Ascension and the Vigil of Pentecost")
+
+
 def build_1962(
     ending: int,
     known: set[str],
     target_calendar: str = "roman-1962",
+    closed: frozenset[tuple[int, int]] = frozenset(),
 ) -> Year:
+    """The Roman temporal cycle of 1962, and of the earlier calendar.
+
+    `closed` holds the month-days on which the earlier Kalendarium inscribes a
+    double of the first or second class. Nothing is done of a common octave
+    there, so its day is not placed.
+    """
     year = Year(target_calendar, ending, known)
+    earlier = target_calendar == "roman-pre-1955"
+    ferial_rule = EARLIER_FERIAL_RULE if earlier else FERIAL_RULE
     a = year.anchors
     easter = a.easter
 
     year.put(a.begins, "advent-1", "the fourth Sunday before 25 December")
-    year.governs(a.begins, "advent-1", FERIAL_RULE + "the First Sunday of Advent")
+    year.governs(a.begins, "advent-1", ferial_rule + "the First Sunday of Advent")
     for n in (2, 3, 4):
         year.put(
             a.begins + timedelta(days=7 * (n - 1)),
@@ -782,7 +846,7 @@ def build_1962(
         year.governs(
             a.begins + timedelta(days=7 * (n - 1)),
             f"advent-{n}",
-            FERIAL_RULE + f"Sunday {n} of Advent",
+            ferial_rule + f"Sunday {n} of Advent",
         )
 
     # The Ember Days of Advent follow the Third Sunday of Advent, which hangs
@@ -799,12 +863,28 @@ def build_1962(
     # The Sunday within the octave of the Nativity. When 25 December is itself a
     # Sunday there is none, and the guidance states no fallback.
     within = sunday_after(a.christmas)
-    if within <= date(ending - 1, 12, 31):
+    if earlier:
+        # Divino afflatu III.2 (AAS 3, 1911, p. 643) keeps the Sunday when it
+        # falls on 29, 30 or 31 December. On the four feasts of 25-28 December
+        # the Sunday is not kept that day; its Office and Mass are on the 30th.
+        # Catholic Directory for Scotland 1952 has the case at 28 December.
+        kept = within if within >= date(ending - 1, 12, 29) and a.christmas.weekday() != 6 else None
+        year.put(
+            kept or date(ending - 1, 12, 30),
+            "sunday-within-octave-of-nativity",
+            "the Sunday falling 29-31 December"
+            if kept else
+            "a Sunday falls 25-28 December, so the Sunday within the octave keeps 30 December",
+        )
+        if kept:
+            year.governs(kept, "sunday-within-octave-of-nativity",
+                         ferial_rule + "the Sunday within the octave of the Nativity")
+    elif within <= date(ending - 1, 12, 31):
         year.put(within, "sunday-within-octave-of-nativity", "the Sunday falling 26-31 December")
         year.governs(
             within,
             "sunday-within-octave-of-nativity",
-            FERIAL_RULE + "the Sunday within the octave of the Nativity",
+            ferial_rule + "the Sunday within the octave of the Nativity",
         )
     else:
         year.refuse(
@@ -819,9 +899,21 @@ def build_1962(
     epiphany = date(ending, 1, 6)
     first_after = sunday_after(epiphany)
     count = (a.septuagesima - first_after).days // 7
-    year.put(first_after, "holy-family", "the first Sunday after 6 January")
+    # The earlier book keeps the Holy Family on the Sunday within the octave,
+    # 7-12 January. The octave day is not within it: when 13 January is the
+    # Sunday the feast is kept on the Saturday, with the Sunday commemorated.
+    # Catholic Directory for Scotland 1946 and 1952, 12 and 13 January.
+    holy_family = (
+        date(ending, 1, 12) if earlier and first_after == date(ending, 1, 13) else first_after
+    )
     year.put(
-        first_after,
+        holy_family,
+        "holy-family",
+        "the first Sunday after 6 January" if holy_family == first_after else
+        "13 January is a Sunday and the octave day of the Epiphany, so the Holy Family keeps 12 January",
+    )
+    year.put(
+        holy_family,
         "mass-of-the-first-sunday-after-epiphany",
         "the first Sunday after 6 January; the Missal's own formulary for that "
         "Sunday, whose slot the Holy Family occupies, printed for the ferias "
@@ -834,7 +926,7 @@ def build_1962(
     # vero Missa de ea." The formulary printed for those later ferias is the
     # one the Holy Family displaced, at printed p. 40.
     when = date(ending, 1, 7)
-    while when < first_after:
+    while when < first_after and not earlier:
         year.borrows(
             when,
             "epiphania-domini",
@@ -846,10 +938,10 @@ def build_1962(
     year.governs(
         first_after,
         "mass-of-the-first-sunday-after-epiphany",
-        FERIAL_RULE
+        ferial_rule
         + "the first Sunday after 6 January, whose own formulary the Missal "
-        "prints at printed p. 40 for the ferias of the week that follows it, "
-        "the Holy Family having taken the Sunday",
+        + ("prints for the ferias " if earlier else "prints at printed p. 40 for the ferias ")
+        + "of the week that follows it, the Holy Family having taken the Sunday",
     )
     for n in range(2, count + 1):
         year.put(
@@ -860,7 +952,7 @@ def build_1962(
         year.governs(
             first_after + timedelta(days=7 * (n - 1)),
             f"epiphany-{n}",
-            FERIAL_RULE + f"Sunday {n} after 6 January",
+            ferial_rule + f"Sunday {n} after 6 January",
         )
 
     # Septuagesima is stated as Easter -63 and Ash Wednesday as Easter -46, so
@@ -873,7 +965,7 @@ def build_1962(
         (a.sexagesima, "sexagesima"),
         (a.quinquagesima, "quinquagesima"),
     ):
-        year.governs(sunday, key, FERIAL_RULE + f"{key.capitalize()} Sunday")
+        year.governs(sunday, key, ferial_rule + f"{key.capitalize()} Sunday")
 
     year.put(a.ash_wednesday, "ash-wednesday", "Easter -46")
     for offset, name in ((1, "thursday"), (2, "friday"), (3, "saturday")):
@@ -908,6 +1000,8 @@ def build_1962(
     year.put(
         passion + timedelta(days=5),
         "comm-septem-dolorum-beatae-mariae-virginis",
+        "Passion Sunday +5: the Seven Sorrows of the Blessed Virgin Mary"
+        if earlier else
         "Passion Sunday +5: the Commemoration of the Seven Sorrows of the Blessed "
         "Virgin Mary, printed pp. 499-501",
     )
@@ -926,7 +1020,7 @@ def build_1962(
     for step, name in enumerate(WEEKDAYS, start=1):
         year.put(easter + timedelta(days=step), f"easter-{name}", f"Easter +{step}")
     year.put(easter + timedelta(days=7), "low-sunday", "Easter +7")
-    year.governs(easter + timedelta(days=7), "low-sunday", FERIAL_RULE + "Low Sunday")
+    year.governs(easter + timedelta(days=7), "low-sunday", ferial_rule + "Low Sunday")
     for n in (2, 3, 4, 5):
         year.put(
             easter + timedelta(days=7 + 7 * (n - 1)),
@@ -936,7 +1030,7 @@ def build_1962(
         year.governs(
             easter + timedelta(days=7 + 7 * (n - 1)),
             f"easter-{n}",
-            FERIAL_RULE + f"Sunday {n} after Easter",
+            ferial_rule + f"Sunday {n} after Easter",
         )
 
     # The two Litanies share one formulary, `in Litaniis maioribus et minoribus`,
@@ -950,6 +1044,9 @@ def build_1962(
         year.put(
             litania_maior,
             "rogation-mass",
+            "the greater Litanies: 25 April falls on Easter Sunday, so they keep the following "
+            "Tuesday, which is Easter +2"
+            if earlier else
             "the greater Litanies: 25 April falls on Easter Sunday or Easter "
             "Monday, so they keep the following Tuesday, which is Easter +2",
         )
@@ -962,18 +1059,16 @@ def build_1962(
             f"the lesser Litanies: {name} before the Ascension, Easter +{offset}; "
             "a transfer by the local Ordinary is not computed",
         )
-    # These dates have no competing Office in the earlier general calendar.
-    # On Monday the Office and feria are thus the same for the private choice.
-    if target_calendar == "roman-pre-1955":
+    # Rogation Monday is a greater feria and Rogation Tuesday a simple one; the
+    # rubrics file ranks both as implied days. With no feast each takes the
+    # Rogation Mass; a feast keeps its own Mass and the borrowing is not reached.
+    if earlier:
         for offset in (36, 37):
-            when = easter + timedelta(days=offset)
-            if when.month != 5 or when.day not in (22, 23, 24):
-                continue
-            year.borrows(when, "rogation-mass",
-                         "Bonn PDF 30, 37 (Rubricae generales III.1), 477–478; Tours 1922 PDF 494–495. "
-                         "The Office on this uninscribed date is the feria. The ferial Office and the "
-                         "Rogation therefore appoint the same Mass, Exaudivit. The book distinguishes "
-                         "the commemorations for private, conventual and processional Masses.")
+            year.borrows(easter + timedelta(days=offset), "rogation-mass",
+                         "Bonn PDF 37 (Rubricae generales III.1), 477–478; Tours 1922 PDF 494–495. "
+                         "The Office is of the feria and the Mass is that of the Rogations, Exaudivit. "
+                         "The book distinguishes the commemorations for private, conventual and "
+                         "processional Masses.")
 
     # Universal Norms 7 belongs to the postconciliar calendar. It supplies
     # no territorial transfer for either older Roman calendar. The accepted
@@ -990,28 +1085,15 @@ def build_1962(
     # Pentecostes inclusive, dicitur Missa de festo Ascensionis." The rubric is
     # applied to the universal Thursday assignment in the 1962 projection.
     # No alternative 1962 borrowing is inferred for an unproved local transfer.
-    # The older witness keeps the Ascension octave but changes the Friday
-    # after its octave to the preceding Sunday's Mass (Bonn artifact pp.
-    # 484-486 / printed pp. 380-382). The 1962 borrowing runs one day longer.
-    last_ascension_offset = 46 if target_calendar == "roman-pre-1955" else 47
-    for offset in range(40, last_ascension_offset + 1):
+    # The earlier book keeps these days as an octave, placed further down.
+    for offset in range(40, 48) if not earlier else ():
         when = easter + timedelta(days=offset)
         year.borrows(
             when,
             "ascension",
             "RGMR 299 provided otherwise: the Missal's rubric at printed p. 352 "
             "gives the Mass of the Ascension to the days from the Friday after "
-            "it to the Friday before the vigil of Pentecost inclusive"
-            if target_calendar != "roman-pre-1955" else
-            "Bonn conformed pre-1955 witness, artifact pp. 484-486: "
-            "the Mass of Ascension within its octave and on the octave day",
-        )
-    if target_calendar == "roman-pre-1955":
-        year.borrows(
-            easter + timedelta(days=47),
-            "sunday-after-ascension",
-            "Bonn conformed pre-1955 witness, artifact p. 486 / printed p. 382: "
-            "the Friday after the Ascension octave takes the preceding Sunday's Mass",
+            "it to the Friday before the vigil of Pentecost inclusive",
         )
 
     year.put(easter + timedelta(days=48), "vigil-of-pentecost", "Easter +48")
@@ -1039,7 +1121,7 @@ def build_1962(
     year.governs(
         a.trinity,
         "mass-of-the-first-sunday-after-pentecost",
-        FERIAL_RULE
+        ferial_rule
         + "the first Sunday after Pentecost, whose own formulary the Missal "
         "prints for the ferias of the week that follows it, Trinity Sunday "
         "having taken the Sunday",
@@ -1059,6 +1141,7 @@ def build_1962(
     year.put(
         last_sunday_of_month(ending, 10),
         "christ-the-king",
+        "the last Sunday of October" if earlier else
         "general rubric 17 d: the last Sunday of October",
     )
     holy_name = next(
@@ -1068,17 +1151,17 @@ def build_1962(
     year.put(
         holy_name,
         "most-holy-name-of-jesus",
-        "general rubric 17 a: the Sunday falling 2-5 January, else 2 January"
-        if holy_name.weekday() == 6
-        else "general rubric 17 a: no Sunday falls 2-5 January this year, so 2 January",
+        ("" if earlier else "general rubric 17 a: ")
+        + ("the Sunday falling 2-5 January, else 2 January"
+           if holy_name.weekday() == 6
+           else "no Sunday falls 2-5 January this year, so 2 January"),
     )
     # The Missal provides otherwise for every feria from 2 to 5 January. Its
     # date-keyed rubric at printed p. 34 appoints the Mass of 1 January, so the
     # result does not depend on which of those dates the Holy Name occupies or
     # on whether a Sunday fell within the Christmas octave. This source is the
-    # 1962 typical edition alone: the structural pre-1955 projection inherits
-    # this builder for otherwise-unmodelled arithmetic, but it may not inherit
-    # an edition-specific borrowing its own target witness has not established.
+    # 1962 typical edition alone. The pre-1955 calendar has octave days on 2, 3
+    # and 4 January and a vigil on the 5th, so none of these is a feria.
     if target_calendar == "roman-1962":
         for day_of_month in range(2, 6):
             when = date(ending, 1, day_of_month)
@@ -1090,9 +1173,7 @@ def build_1962(
                 )
     elif (not {"octave-saint-stephen", "octave-saint-john", "octave-holy-innocents", "vigil-epiphany"}
           <= known and holy_name.weekday() == 6 and holy_name < date(ending, 1, 5)):
-        # Preserve the projection's existing fail-closed result. The pre-1955
-        # target calendar remains uncollated here, and the 1962 page reading
-        # above is not evidence for it.
+        # A calendar that lacks those octave days states no Mass for the ferias.
         refusal_from = holy_name + timedelta(days=1)
         refusal_to = date(ending, 1, 5)
         year.refuse(
@@ -1101,7 +1182,7 @@ def build_1962(
             + " to "
             + refusal_to.isoformat(),
             "the Most Holy Name of Jesus occupies the Sunday those ferias "
-            "follow, and RGMR 299 gives them the Mass of the preceding "
+            "follow, and the Missal gives them the Mass of the preceding "
             "Sunday, which this calendar index does not carry; borrowing the "
             "feast's own Mass instead would decide by preference what no "
             "rubric read here decides",
@@ -1112,19 +1193,26 @@ def build_1962(
     # The Ember Days of September follow the third Sunday of September, reckoned
     # by general rubric 19. This is a Sunday of the civil month, not an offset
     # from Easter, so it is computed on its own anchor.
+    # The earlier rule hangs them from the Exaltation of the Cross instead: the
+    # Wednesday, Friday and Saturday after 14 September.
     september_3 = nth_sunday_of_month(ending, 9, 3)
+    if earlier:
+        exaltation = date(ending, 9, 14)
+        ember_wednesday = exaltation + timedelta(days=(2 - exaltation.weekday()) % 7 or 7)
+        september_3 = ember_wednesday - timedelta(days=3)
     for offset, name in EMBER_DAYS:
         year.put(
             september_3 + timedelta(days=offset),
             f"september-ember-{name}",
-            f"third Sunday of September +{offset}",
+            f"the Wednesday after 14 September +{offset - 3}"
+            if earlier else f"third Sunday of September +{offset}",
         )
 
     resumed = max(after - 24, 0)
     for slot in range(2, min(23, after - 1) + 1):
         when = a.pentecost + timedelta(days=7 * slot)
         year.put(when, f"pentecost-{slot}", f"slot {slot} of {after} Sundays after Pentecost")
-        year.governs(when, f"pentecost-{slot}", FERIAL_RULE + f"Sunday {slot} after Pentecost")
+        year.governs(when, f"pentecost-{slot}", ferial_rule + f"Sunday {slot} after Pentecost")
     for index, ordinal in enumerate(range(7 - resumed, 7)):
         slot = 24 + index
         year.put(
@@ -1135,7 +1223,7 @@ def build_1962(
         year.governs(
             a.pentecost + timedelta(days=7 * slot),
             f"resumed-epiphany-{ordinal}",
-            FERIAL_RULE
+            ferial_rule
             + f"slot {slot} after Pentecost, which resumes Sunday {ordinal} "
             "after the Epiphany",
         )
@@ -1148,26 +1236,39 @@ def build_1962(
     year.governs(
         a.sunday_before_advent,
         "last-sunday-after-pentecost",
-        FERIAL_RULE + "the last Sunday after Pentecost",
+        ferial_rule + "the last Sunday after Pentecost",
     )
-    if after == 23 and year.calendar != "roman-1962":
-        year.put(a.sunday_before_advent, "pentecost-23", "slot 23 of 23 Sundays after Pentecost")
-        year.governs(
-            a.sunday_before_advent,
+    # A Sunday with no place left is kept on the Saturday before the Sunday that
+    # took its place, with every privilege of an occurring Sunday: the Bonn
+    # Missal at the Second Sunday after the Epiphany (PDF 165) and at the
+    # Twenty-third after Pentecost. The 1952 Directory has the first case on
+    # 9 February, the 1943 Directory the second on 20 November.
+    if earlier and after == 23:
+        year.put(
+            a.sunday_before_advent - timedelta(days=1),
             "pentecost-23",
-            FERIAL_RULE + "Sunday 23 after Pentecost",
+            "23 Sundays after Pentecost: the last takes the twenty-fourth formulary, "
+            "and the twenty-third is anticipated on the Saturday before it",
         )
-        year.refuse(
-            "the last Sunday after Pentecost",
-            "23 Sundays after Pentecost. "
-            + GUIDANCE
-            + " now resolves this case for the 1962 edition only; the pre-1955 "
-            "projection has no independent ruling for the shortfall, so both "
-            "the twenty-third and the twenty-fourth-and-last formulary are "
-            "listed and neither is chosen",
-            from_date=a.sunday_before_advent,
-            to_date=a.sunday_before_advent,
+    if earlier and (6 - count) - resumed == 1:
+        year.put(
+            a.septuagesima - timedelta(days=1),
+            f"epiphany-{count + 1}",
+            f"Sunday {count + 1} after 6 January has no place this year, so it is "
+            "anticipated on the Saturday before Septuagesima",
         )
+    if earlier:
+        # Bonn PDF 161 resumes the Sunday Mass that the Holy Family displaced on
+        # the next feria of the octave, or on 19 January when that Sunday is the
+        # 13th. Catholic Directory for Scotland 1951 (8 January), 1952 (19 January).
+        if first_after.day != 12:
+            year.put(
+                date(ending, 1, 19) if first_after.day == 13 else first_after + timedelta(days=1),
+                "mass-of-the-first-sunday-after-epiphany",
+                "the Mass of the First Sunday after the Epiphany, displaced by the Holy "
+                "Family, is resumed on this day",
+            )
+        place_earlier_octaves(year, closed)
 
     year.facts = {
         "resumption_slots": resumed,
@@ -1687,19 +1788,12 @@ def fixed_date_parts(calendar: str, key: str, stamp: object) -> tuple[int, int]:
 def temporal_base(root: Path, name: str) -> str:
     """The calendar whose temporal cycle computes this one's placements.
 
-    guidance/recensions.md section 6 item 3 asks for `calendar-days` to compute
-    placements per recension, or to say plainly that it cannot and that the
-    placements are the base's. This is the second answer, made explicit: a
-    recension has no year builder of its own and inherits the one belonging to
-    the calendar it takes its text from.
-
-    That is right for most of the year and WRONG for the days this recension
-    exists to record. The pre-1955 Easter Vigil is a Saturday MORNING service and
-    the base places it at night; `calendar-days` computes the date, not the hour,
-    so the date it returns is correct and the hour is not its business — but a
-    recension whose departures ever move a liturgy to another DATE would be
-    placed wrongly here, silently. No such departure exists today, and the
-    departure check is where one would have to be caught.
+    A recension has no year builder of its own. It takes the builder of the
+    calendar it takes its text from (guidance/recensions.md section 6 item 3).
+    Where it keeps a day on another date, that builder must say so: `build_1962`
+    has an `earlier` branch for the pre-1955 calendar, and the departures are
+    listed in guidance/liturgy/calendar-computation.md. The hour of a service,
+    such as the pre-1955 Easter Vigil on Saturday morning, is not computed.
     """
     seen = [name]
     while name not in BUILDERS:
@@ -1717,8 +1811,8 @@ def load_calendar(root: Path, name: str) -> dict:
     path = root / name / "propers.yaml"
     masses: dict[str, dict] = {}
     for section, body in sorted((document.get("sections") or {}).items()):
-        # These formularies supply elected orations and have no calendar dates.
-        if section == "weekday-orations":
+        # These formularies are chosen, never appointed, and have no calendar dates.
+        if section == "weekday-orations" or section in _calendars.CHOSEN_KINDS:
             continue
         for mass in (body or {}).get("masses") or []:
             if not isinstance(mass, dict) or not mass.get("key"):
@@ -1763,6 +1857,8 @@ def load_calendar(root: Path, name: str) -> dict:
     return {
         "calendar": document.get("calendar") or name,
         "directory": name,
+        "root": root,
+        "kalendarium": load_kalendarium(root, name, masses),
         # The calendar whose year builder places these masses. It differs from
         # `directory` only for a recension, and it is recorded rather than
         # recomputed so that a caller can say whose arithmetic it is looking at.
@@ -1787,6 +1883,39 @@ def load_calendar(root: Path, name: str) -> dict:
     }
 
 
+def load_kalendarium(root: Path, name: str, masses: dict[str, dict]) -> dict | None:
+    """The day-by-day record of a printed Kalendarium, where a calendar keeps one."""
+    path = root / name / KALENDARIUM
+    if not path.is_file():
+        return None
+    record = _calendars.read_yaml(path)
+    if record.get("schema") != KALENDARIUM_SCHEMA or record.get("calendar") != name:
+        raise ValueError(f"{path}: not the Kalendarium record of {name}")
+    within: dict[tuple[int, int], str] = {}
+    closed: set[tuple[int, int]] = set()
+    for row in record["days"]:
+        when = fixed_date_parts(name, KALENDARIUM, row.get("date"))
+        key = row.get("within_octave")
+        # An octave day of the Nativity that has its own dated Mass is already
+        # placed by that date.
+        if key and not (masses.get(key) or {}).get("date"):
+            if key not in masses:
+                raise ValueError(f"{path}: {row['date']} names absent octave {key!r}")
+            within[when] = key
+        if (row.get("feast") or {}).get("grade") in ("duplex-i-classis", "duplex-ii-classis"):
+            closed.add(when)
+    vigils = record["anticipated_vigils"]
+    absent = sorted(set(vigils["keys"]) - set(masses))
+    if absent:
+        raise ValueError(f"{path}: anticipates absent vigils {absent}")
+    return {
+        "within": within,
+        "closed": frozenset(closed),
+        "anticipated": frozenset(vigils["keys"]),
+        "anticipation_rule": " ".join(vigils["rule"].split()),
+    }
+
+
 def calendars(root: Path, only: str | None) -> list[str]:
     if not root.is_dir():
         raise ValueError(f"no calendar directory at {root}")
@@ -1805,9 +1934,11 @@ def fixed_dates(index: dict, civil_year: int) -> dict[date, list[dict]]:
     out: dict[date, list[dict]] = {}
     leap_year = calendar.isleap(civil_year)
     anticipation = index.get("sunday_vigil_anticipation") or {}
+    kalendarium = index.get("kalendarium") or {}
     for mass in index["masses"].values():
         parts = mass.get("date_parts")
-        if not parts:
+        # A rite before a Mass has that Mass's date, but the Mass places the day.
+        if not parts or (index["directory"], mass["key"]) in UNPLACEABLE:
             continue
         month, day = parts
         rule = FIXED_DATE_RULE
@@ -1836,11 +1967,18 @@ def fixed_dates(index: dict, civil_year: int) -> dict[date, list[dict]]:
             elif mass["key"] == anticipation.get("mass"):
                 when -= timedelta(days=1)
                 rule = anticipation["basis"]
+            elif mass["key"] in kalendarium.get("anticipated", ()):
+                when -= timedelta(days=1)
+                rule = kalendarium["anticipation_rule"]
         entry = {"key": mass["key"], "origin": "fixed-date", "rule": rule}
         option = FIXED_TERRITORIAL.get((index["builder"], mass["key"]))
         if option:
             entry["territorial"] = option
         out.setdefault(when, []).append(entry)
+    for (month, day), key in kalendarium.get("within", {}).items():
+        out.setdefault(date(civil_year, month, day), []).append(
+            {"key": key, "origin": "fixed-date", "rule": KALENDARIUM_RULE}
+        )
     return out
 
 
@@ -1851,7 +1989,12 @@ def build_years(index: dict, endings: list[int]) -> dict[int, Year]:
     builder = BUILDERS[index["builder"]]
     if builder is build_1962:
         return {
-            ending: builder(ending, index["keys"], index["directory"])
+            ending: builder(
+                ending,
+                index["keys"],
+                index["directory"],
+                (index.get("kalendarium") or {}).get("closed", frozenset()),
+            )
             for ending in endings
         }
     return {ending: builder(ending, index["keys"]) for ending in endings}
@@ -1974,7 +2117,8 @@ def year_document(index: dict, civil_year: int, built: dict[int, Year]) -> dict:
     if ferial:
         document["ferial_formulary"] = ferial
         document["ferial_formulary_note"] = (
-            FERIAL_NOTE_1962 if name == "roman-1962" else FERIAL_NOTE
+            FERIAL_NOTE_1962 if name == "roman-1962"
+            else FERIAL_NOTE_EARLIER if name == "roman-pre-1955" else FERIAL_NOTE
         )
     return document
 
@@ -2408,7 +2552,7 @@ def check_1962(known: set[str]) -> list[str]:
             problems.append(
                 f"2008: the guidance's nominal slot map puts {key} on {stamp}, computed {held}"
             )
-    # The Ember, Litany and Sacred Heart windows, over the span this tool emits.
+    # The Ember, Litany and Sacred Heart windows, over the span the guidance states.
     seen: dict[str, list[date]] = {}
     litanies: dict[int, list[date]] = {}
     for ending in range(FIRST_YEAR, LAST_YEAR + 1):
@@ -2465,7 +2609,7 @@ FERIAL_EXCLUDED_SEASONS = ("lent", "passiontide", "triduum")
 def check_ferial(known: set[str]) -> list[str]:
     """The ferial-formulary rule against what RGMR 299 says it may reach.
 
-    Five claims, over every year the tool emits. A rule this quiet -- it puts
+    Five claims, over the span of the guidance windows. A rule this quiet -- it puts
     no mass on a date, it points a date at a mass -- would otherwise drift
     without moving a single number anyone reads.
     """
@@ -2548,8 +2692,27 @@ def check_guidance(indexes: dict[str, dict]) -> list[str]:
     )
 
 
+def span_of(index: dict, first: int | None, last: int | None) -> tuple[int, int]:
+    """The years to write for one calendar: its own, unless the caller names some."""
+    if first is None or last is None:
+        own = _calendars.civil_years(index["root"], index["directory"])
+        first = own[0] if first is None else first
+        last = own[1] if last is None else last
+    if last < first:
+        raise ValueError(f"--last {last} precedes --first {first}")
+    return first, last
+
+
+def shared_span(rows: list[dict]) -> dict:
+    """The years that every listed calendar has."""
+    return {
+        "first": max(row["civil_years"]["first"] for row in rows),
+        "last": min(row["civil_years"]["last"] for row in rows),
+    }
+
+
 def structure_projection(
-    indexes: dict[str, dict], first: int, last: int
+    indexes: dict[str, dict], first: int | None = None, last: int | None = None
 ) -> tuple[dict[Path, dict], dict]:
     """Return exactly what ``structure`` writes, without touching ``--out``.
 
@@ -2560,14 +2723,13 @@ def structure_projection(
     Paths are relative to ``structure/calendar`` so a custom ``--out`` changes
     only where the projection is read or written, never what it contains.
     """
-    if last < first:
-        raise ValueError(f"--last {last} precedes --first {first}")
     documents: dict[Path, dict] = {}
     for name, index in indexes.items():
-        built = build_years(index, list(range(first, last + 2)))
-        with_fixed(index, list(range(first, last + 1)))
-        for civil_year in range(first, last + 1):
-            documents[Path(name) / f"{civil_year}.json"] = year_document(
+        own_first, own_last = span_of(index, first, last)
+        built = build_years(index, list(range(own_first, own_last + 2)))
+        with_fixed(index, list(range(own_first, own_last + 1)))
+        for civil_year in range(own_first, own_last + 1):
+            documents[Path(name) / year_name(civil_year)] = year_document(
                 index,
                 civil_year,
                 {civil_year: built[civil_year], civil_year + 1: built[civil_year + 1]},
@@ -2575,16 +2737,20 @@ def structure_projection(
     return documents, index_document(indexes, first, last)
 
 
-def index_document(indexes: dict[str, dict], first: int, last: int) -> dict:
+def index_document(
+    indexes: dict[str, dict], first: int | None = None, last: int | None = None
+) -> dict:
     """Discover calendars without computing every year in the offered span."""
     manifest: list[dict] = []
     for name, index in indexes.items():
+        own_first, own_last = span_of(index, first, last)
         manifest.append(
             {
                 "calendar": index["calendar"],
+                "civil_years": {"first": own_first, "last": own_last},
                 "edition": index["edition"],
                 "lectionary_cycles": CYCLED[index["builder"]],
-                "path": f"structure/calendar/{name}/{{civil_year}}.json",
+                "path": f"structure/calendar/{name}/{{civil_year}}.json.gz",
                 "territorial": territorial_block(index["builder"], index["directory"]),
             }
         )
@@ -2594,7 +2760,8 @@ def index_document(indexes: dict[str, dict], first: int, last: int) -> dict:
         "guidance": GUIDANCE,
         "precedence": {"note": PRECEDENCE_NOTE, "stated": False},
         "schema": SCHEMA,
-        "span": {"first": first, "last": last},
+        # The years every calendar here has. Each row states its own.
+        "span": shared_span(manifest),
     }
 
 
@@ -2604,6 +2771,15 @@ def serialise_year(document: dict) -> str:
     ) + "\n"
 
 
+def year_name(civil_year: int) -> str:
+    """The file of one year. Three hundred plain ones took 31 MB of the site."""
+    return f"{civil_year}.json.gz"
+
+
+def pack_year(document: dict) -> bytes:
+    return _gzip_packs.gzip_bytes(serialise_year(document).encode("utf-8"))
+
+
 def serialise_index(document: dict) -> str:
     return json.dumps(
         document, ensure_ascii=False, sort_keys=True, indent=1
@@ -2611,7 +2787,8 @@ def serialise_index(document: dict) -> str:
 
 
 def is_year_json(path: Path) -> bool:
-    return path.suffix == ".json" and path.stem.isdecimal()
+    """A year file, or a plain one from before they were packed."""
+    return path.name.removesuffix(".gz").removesuffix(".json").isdecimal()
 
 
 def owned_year_paths(base: Path, only_names: set[str] | None) -> set[Path]:
@@ -2631,7 +2808,7 @@ def owned_year_paths(base: Path, only_names: set[str] | None) -> set[Path]:
         path.relative_to(base)
         for directory in directories
         if directory.is_dir() and not directory.is_symlink()
-        for path in directory.glob("*.json")
+        for path in directory.glob("*.json*")
         if (path.is_file() or path.is_symlink()) and is_year_json(path)
     }
 
@@ -2669,7 +2846,7 @@ def freshness_of(
         except OSError:
             stale.append(str(display / relative))
             continue
-        if current != serialise_year(documents[relative]).encode("utf-8"):
+        if current != pack_year(documents[relative]):
             stale.append(str(display / relative))
 
     index_path = base / "index.json"
@@ -2693,6 +2870,7 @@ def freshness_of(
                             for row in rows
                             if isinstance(row, dict) and row.get("path") in selected_paths
                         ],
+                        "span": expected_index["span"],
                     }
                 matches = current_index == expected_index
             else:
@@ -2709,16 +2887,14 @@ def freshness_of(
 def run_check(arguments: argparse.Namespace) -> dict:
     root = Path(arguments.root)
     first, last = arguments.first, arguments.last
-    if last < first:
-        raise ValueError(f"--last {last} precedes --first {first}")
     indexes = {name: load_calendar(root, name) for name in calendars(root, arguments.calendar)}
     problems = check_guidance(indexes)
     seen: dict[str, dict] = {}
     for name, index in indexes.items():
         placements = 0
         missing: list[dict] = []
-        for ending in range(first, last + 2):
-            year = BUILDERS[index["builder"]](ending, index["keys"])
+        own_first, own_last = span_of(index, first, last)
+        for year in build_years(index, list(range(own_first, own_last + 2))).values():
             placements += sum(len(v) for v in year.placements.values())
             missing.extend(year.missing)
         missing_keys = {str(row["key"]) for row in missing}
@@ -2763,8 +2939,17 @@ def run_check(arguments: argparse.Namespace) -> dict:
             "worked_ordinary_time_rows": len(WORKED_ORDINARY),
         },
         "freshness": freshness,
-        "span": {"first": first, "last": last},
+        "span": outer_span(expected_index),
         "status": "stale" if stale else "ok",
+    }
+
+
+def outer_span(index: dict) -> dict:
+    """The first and last year any listed calendar has."""
+    years = [row["civil_years"] for row in index["calendars"]]
+    return {
+        "first": min(row["first"] for row in years),
+        "last": max(row["last"] for row in years),
     }
 
 
@@ -2797,10 +2982,10 @@ def merge_scoped_index(index_path: Path, expected: dict) -> dict:
         if isinstance(row, dict)
         and str(row.get("calendar") or "") not in selected_calendars
     ]
-    if retained and current.get("span") != expected.get("span"):
+    if any(not isinstance(row.get("civil_years"), dict) for row in retained):
         raise ValueError(
-            "a scoped calendar structure write must use the shared index span; "
-            "rerun without --calendar or with the existing --first/--last"
+            f"the shared calendar index {index_path} states no years for a calendar it lists; "
+            "rerun without --calendar"
         )
     merged: list[dict] = []
     seen: set[str] = set()
@@ -2820,7 +3005,7 @@ def merge_scoped_index(index_path: Path, expected: dict) -> dict:
             continue
         merged.append(row)
     merged.extend(expected_rows.values())
-    return {**expected, "calendars": merged}
+    return {**expected, "calendars": merged, "span": shared_span(merged)}
 
 
 def refuse_symlink_output(root: Path, target: Path) -> None:
@@ -2845,7 +3030,9 @@ def run_structure(arguments: argparse.Namespace) -> dict:
         )
     out = assert_working_output(ROOT, working_data_root(ROOT) if arguments.out is None else Path(arguments.out))
     written: list[str] = []
-    documents, index_document = structure_projection(indexes, first, last)
+    documents, index_payload = structure_projection(indexes, first, last)
+    # The span reported is the span written, not that of the calendars retained.
+    written_span = outer_span(index_payload)
     base = out / "structure" / "calendar"
     index_path = base / "index.json"
     refuse_symlink_output(out, base)
@@ -2855,21 +3042,21 @@ def run_structure(arguments: argparse.Namespace) -> dict:
     if arguments.calendar:
         # Reconcile the shared manifest before writing any selected year.  A
         # rejected scoped update must not leave a half-written projection.
-        index_document = merge_scoped_index(index_path, index_document)
+        index_payload = merge_scoped_index(index_path, index_payload)
     for relative, document in documents.items():
         path = base / relative
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(serialise_year(document), encoding="utf-8")
+        path.write_bytes(pack_year(document))
         written.append(str(path))
     only_names = set(indexes) if arguments.calendar else None
     for relative in sorted(owned_year_paths(base, only_names) - set(documents)):
         (base / relative).unlink()
     index_path.parent.mkdir(parents=True, exist_ok=True)
-    index_path.write_text(serialise_index(index_document), encoding="utf-8")
+    index_path.write_text(serialise_index(index_payload), encoding="utf-8")
     written.append(str(index_path))
     return {
         "files": len(written),
-        "span": {"first": first, "last": last},
+        "span": written_span,
         "status": "ok",
         "written": written if arguments.verbose else written[-1:],
     }
@@ -2877,12 +3064,9 @@ def run_structure(arguments: argparse.Namespace) -> dict:
 
 def run_coverage(arguments: argparse.Namespace) -> dict:
     root = Path(arguments.root)
-    first, last = arguments.first, arguments.last
-    if last < first:
-        raise ValueError(f"--last {last} precedes --first {first}")
+    loaded = [load_calendar(root, name) for name in calendars(root, arguments.calendar)]
     report = [
-        coverage_of(load_calendar(root, name), first, last)
-        for name in calendars(root, arguments.calendar)
+        coverage_of(index, *span_of(index, arguments.first, arguments.last)) for index in loaded
     ]
     return {"coverage": report, "status": "ok"}
 
@@ -2893,7 +3077,7 @@ def run_day(arguments: argparse.Namespace) -> dict:
     It took 2.1 seconds, and all but a tenth of that was `yaml.safe_load`
     scanning a megabyte of `propers.yaml` character by character in pure
     Python. The obvious fix — answer from the emitted
-    `structure/calendar/<cal>/<year>.json`, as the rubrics day resolver does —
+    `structure/calendar/<cal>/<year>.json.gz`, as the rubrics day resolver does —
     was examined and NOT taken, because that file deliberately carries a
     candidate's key and nothing else about it: its own note says the title
     lives in the propers structure, and a candidate here carries its name, its
@@ -3072,13 +3256,13 @@ def main(argv: list[str] | None = None) -> int:
         shared.add_argument("--calendar", default=missing, help="limit to one calendar")
         shared.add_argument(
             "--first", type=int,
-            default=argparse.SUPPRESS if verb else FIRST_YEAR,
-            help="first civil year"
+            default=missing,
+            help="first civil year; by default the calendar's own"
         )
         shared.add_argument(
             "--last", type=int,
-            default=argparse.SUPPRESS if verb else LAST_YEAR,
-            help="last civil year"
+            default=missing,
+            help="last civil year; by default the calendar's own"
         )
         shared.add_argument("--date", default=missing, help="the date `day` resolves")
         shared.add_argument(

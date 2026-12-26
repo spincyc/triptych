@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.diocese-of-paris.missale-parisiense.1738-paris-bibliopolae.old-prayers-20261224-pxi-latin"
+edition_id = "edition.diocese-of-paris.missale-parisiense.1738-paris-bibliopolae"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Faithful transcription of single historical Latin prayers from a book first published before 1931 (1738), public domain in the United States by date of publication. The transcription adds no authorship. The basis covers these historical words only, not a scan, its wrapper or a modern edition."
+derived_from = "artifact.diocese-of-paris.missale-parisiense.1738-paris-bibliopolae.google-page-xi-764bb5f8"
+transformation = "Read on the page image. Printed line wraps and division hyphens are joined, stress accents removed, ae and oe ligatures opened and abbreviations printed by the editor expanded in square brackets or as the row states. Spelling, words, order and pointing are kept as printed. Headings, margin sigla, line numbers, note figures and notes are left out."
+retrieved = "2026-12-24"
+notes = "One row for each complete prayer, with the ending as the book prints it. Each row has its own passage record."
+sha256 = "40601255846a18efca1cc5ce5211189380c2d92bf467abbe0a017ce99105ee98"
+byte_size = 294
+path = "src/sources/works/diocese-of-paris/missale-parisiense/editions/1738-paris-bibliopolae/artifacts/old-prayers-20261224-pxi-latin/text.tsv"
+encoding = "utf-8"
+indexable = true

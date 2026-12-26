@@ -40,6 +40,13 @@ class SiteChrome:
 PLACEHOLDERS = {
     "footer_licensing": ({"license", "third_party"}, {"planned"}),
     "reader_subsections_of": ({"label"}, set()),
+    "propers_cycle_status_all": ({"published", "total"}, set()),
+    "propers_cycle_status_one": ({"cycle", "published", "total"}, set()),
+    "propers_cycle_invalid": ({"value"}, set()),
+    "propers_cycle_other_available": ({"cycles"}, set()),
+    "propers_gap_label": ({"count"}, set()),
+    "propers_gap_show": ({"count"}, set()),
+    "propers_season_count": ({"published", "total"}, set()),
 }
 MISSAL_SHELF_PLACEHOLDERS = (set(), {"designator"})
 _PLACEHOLDER_RE = re.compile(r"\{([a-z_]*)\}")

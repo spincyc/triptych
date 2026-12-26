@@ -205,6 +205,17 @@ label = "The Syro-Malabar Catholic Qurbana"
 family = "East Syriac / Syro-Malabar"
 note = "Runs from the 1599 Synod of Diamper (preceded by pre-Diamper Vat. sir. 66) through Rome Propaganda 1774-1775, 1845 exemplar, Mannanam 1898 / Puttenpalli 1906, Alwaye 1946, Pius XII's 26 June 1957 approval, Congregation Instruction Prot. 947/48 of 20 January 1962, the 1968 experimental Malayalam text, Decree Prot. N. 955/65 of 19 December 1985 (Raza inaugurated 8 Feb 1986), 3 April 1989 Taksa approval, the 2018 definitive restorations of Nestorius and Theodore, and Decree Prot. No. 0775/2021 of 8 September 2021 (uniform mode effective 28 November 2021)."
 
+[[lines]]
+id = "eastern-common-holy-see"
+label = "Holy See acts for all the Eastern Catholic Churches"
+family = "Byzantine"
+note = "Acts that bind every Eastern Catholic Church and belong to no single line. Opened for the 1996 Instruction; the coordinator should decide whether it is better hosted outside the Byzantine family, since these acts also bind the Alexandrian, Armenian and Syriac Churches."
+
+[[lines]]
+id = "byzantine-czech"
+label = "Czech-language Byzantine Catholics"
+family = "Byzantine"
+note = "One approval is recorded; the book itself has not been seen."
 
 # --- Witnesses (printed altar books and manuscript witnesses) ----------------
 
@@ -1030,6 +1041,70 @@ rights_basis = "Published 1946 outside US; rights status unresolved, no text car
 digitisation = "https://pvpkottayam.in/wp-content/uploads/2024/03/Eastern-Legal-Thought-2023-October.pdf"
 catalogue_id = "eastern:malabar-1946"
 
+[[witnesses]]
+id = "1778-pochaiv-liturgikon"
+label = "Леитургіконъ или Служебникъ (Pochaiv, 1778)"
+language = "Church Slavonic (cu)"
+printed = "1778"
+attests = "ruthenian-pochaiv-1778"
+attests_basis = "Scanned copy read as page images for the title, Great Entrance, Creed and anaphora."
+read_from = "page-image"
+rights = "public-domain"
+rights_basis = "Published 1778; pre-1931 United States public domain."
+digitisation = "https://archive.org/details/sluzebnik_1778"
+external_catalogue_ref = "Internet Archive sluzebnik_1778; PETR 1023 in the list of Huculak 1990"
+
+[[witnesses]]
+id = "1692-vilnius-liturgikon"
+label = "Литургиконъ или Служебникъ (Vilnius, 1692)"
+language = "Church Slavonic (cu)"
+printed = "1692"
+attests = "ruthenian-vilnius-1692"
+attests_basis = "Scanned copy read as page images for the Creed, Great Entrance, anaphora and communion."
+read_from = "page-image"
+rights = "public-domain"
+rights_basis = "Published 1692; pre-1931 United States public domain."
+digitisation = "https://archive.org/details/1692_20250315"
+external_catalogue_ref = "Internet Archive 1692_20250315"
+
+[[witnesses]]
+id = "1929-lviv-liturgikon"
+label = "Lviv Liturgikon of Metropolitan Sheptytsky (1929)"
+language = "Church Slavonic (cu)"
+printed = "1929"
+attests = "ruthenian-lviv-1929"
+attests_basis = "Selected leaves of the scanned book read as page images; described by Raes, OCP 8 (1942), pp. 115–117."
+read_from = "page-image"
+rights = "public-domain"
+rights_basis = "Published 1929 outside the United States; pre-1931 publication under the project's rule."
+digitisation = "https://archive.org/details/sluzebnik-1929"
+external_catalogue_ref = "Internet Archive sluzebnik-1929"
+
+[[witnesses]]
+id = "1986-slovak-liturgikon"
+label = "Gréckokatolícky liturgikon (Trnava: Spolok sv. Vojtecha, 1986)"
+language = "Slovak (sk)"
+printed = "1986"
+attests = "slovak-liturgikon-1986"
+attests_basis = "Described and quoted by Boháč, Theologos 2014/2, pp. 118–124."
+read_from = "not-read"
+rights = "restricted"
+rights_basis = "Published 1986; copyright retained. No text carried."
+digitisation = "https://www.unipo.sk/public/files/GTF/2014/Theologos/Theologos2014_2.pdf"
+external_catalogue_ref = "Boháč, Theologos 2014/2, p. 118"
+
+[[witnesses]]
+id = "1988-ukrainian-synodal-english"
+label = "The Sacred and Divine Liturgy of our Holy Father John Chrysostom (Basilian Press, 1988)"
+language = "English and Ukrainian (en, uk)"
+printed = "1988"
+attests = "ukrainian-synodal-english-1988"
+attests_basis = "Catalogue record naming the synod of the hierarchy as author."
+read_from = "not-read"
+rights = "restricted"
+rights_basis = "Published 1988; copyright retained. No text carried."
+digitisation = "https://openlibrary.org/books/OL2411128M"
+external_catalogue_ref = "Open Library OL2411128M"
 
 # --- Acts and Printed Stations (181 audited Eastern stations) ----------------
 
@@ -1107,7 +1182,7 @@ citation = "Εὐχολόγιον (Rome: Propaganda Fide, 1754), eastern:byz-gre
 read_from = "page-image"
 effect = "Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice."
 effect_established = false
-source_url = "https://www.vatican.va/content/benedictus-xiv/es/documents/enciclica--i-ex-quo-primum--i---1-marzo-1756--il-pontefice-invit.html"
+source_url = "https://books.google.com/books?id=B9BRAAAAcAAJ"
 
 [[acts]]
 id = "greek-ex-quo-primum-1756"
@@ -1173,17 +1248,17 @@ station_kind = "promulgated"
 kind = "papal-reorganization"
 date = "1932-06-11"
 authority = "Pope Pius XI"
-instrument = "Division into the Apostolic Exarchates of Greece (Athens) and Istanbul"
-title = "Pius XI creates the Apostolic Exarchate of Greece centered in Athens under Bishop George Calavassy"
+instrument = "Decree of the Sacred Congregation for the Eastern Church, 11 June 1932"
+title = "A separate Ordinary for Byzantine-rite Catholics in European Turkey"
 parents = ["greek-constantinople-1911"]
 parent_kind = "line-order"
 parent_basis = "Divides the 1911 Constantinople jurisdiction into Athens (Greece) and Istanbul (Turkey) following the 1922–1923 population exchange."
 act_citation = "cited-externally"
-citation = "11 June 1932 division establishing Exarchatus Apostolicus Graeciae (Athens) and Istanbul (AAS 24 [1932])."
-read_from = "not-read"
+citation = "AAS 24 (1932), p. 270."
+read_from = "ocr-only"
 effect = "Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition)."
 effect_established = false
-source_url = "https://www.vatican.va/archive/aas/index_en.htm"
+source_url = "https://www.vatican.va/archive/aas/documents/AAS-24-1932-ocr.pdf"
 
 [[acts]]
 id = "greek-rome-1950-1952-hieratikon"
@@ -1268,10 +1343,9 @@ kind = "printing"
 date = "1695"
 printing = "1695-vilnius-suprasl"
 title = "Vilnius–Supraśl Sluzhebnik (1692 title; 1695 Supraśl colophon) before read-Liturgy appendix"
-parents = ["ruthenian-vilnius-1617"]
-parent_kind = "use-continuity"
-parent_basis = "Continues the Kyivan Uniate Church Slavonic Sluzhebnik printing tradition under Metropolitan Kyprian Zochowski."
-use_declared = "Kyivan Uniate Byzantine-Slavonic Sluzhebnik"
+parents = ["ruthenian-vilnius-1692"]
+parent_kind = "attributed"
+parent_basis = "Title of Vilnius 1692 with a terminal Suprasl colophon of 1695 in the same volume."
 act_citation = "none-claimed"
 distinct_edition_basis = "NBUV Кир. 5232 (660 pp., title Vilnius 1692, colophon Supraśl 1695): distinct Zochowski-era edition."
 citation = "Служебник (Vilnius 1692 – Supraśl 1695), eastern:byz-vilnius-suprasl1692-95."
@@ -1364,9 +1438,9 @@ kind = "printing"
 date = "1905"
 printing = "1905-lviv-sluzhebnik"
 title = "Lviv 1905 Sluzhebnik codifies eight provisions for private celebration"
-parents = ["ruthenian-univ-1740-pontifical"]
+parents = ["ruthenian-lviv-synod-1891"]
 parent_kind = "attributed"
-parent_basis = "Galician Ruthenian Sluzhebnik codifying post-1891 Lviv Synod provisions later directly revised by the 1940–1942 Roman reform."
+parent_basis = "Raes says the book applied the decrees of the Lviv synod of 1891 (OCP 8, 1942, pp. 110-115 and 134)."
 act_citation = "none-claimed"
 distinct_edition_basis = "Lviv 1905 Sluzhebnik (eastern:byz-lviv-1905; Canadian reprint p. 320 inspected): distinct Lviv Synod-era standard."
 citation = "Služebnik (Lviv, 1905), eastern:byz-lviv-1905."
@@ -1384,9 +1458,9 @@ date = "1929-10"
 authority = "Eleven Ruthenian-tradition bishops assembled in Rome (including Metropolitan Andrey Sheptytsky)"
 instrument = "Rome October 1929 Ruthenian Bishops' Conference liturgical settlement (cited in 1930 Lviv Mikron Leitourgikon)"
 title = "Rome 1929 Ruthenian Bishops' Conference settles the order and rules of the Divine Liturgy"
-parents = ["ruthenian-lviv-1905"]
-parent_kind = "line-order"
-parent_basis = "Directly precedes the 1930 Lviv Mikron Leitourgikon and the 1940–1942 Roman Recensio Ruthena."
+parents = ["ruthenian-lviv-1929"]
+parent_kind = "attributed"
+parent_basis = "Raes says the bishops agreed on another text after the Lviv book of 1929 had met with objections."
 act_citation = "cited-externally"
 citation = "Prefatory blessing of eleven bishops in Lviv 1930 Mikron Leitourgikon (eastern:byzantine-slavic-rome1929-bishops-conference)."
 read_from = "not-read"
@@ -1403,12 +1477,12 @@ date = "1941-09-10"
 authority = "Sacred Congregation for the Eastern Church"
 instrument = "Two Circulars, Prot. N. 1219/28 (10 September 1941)"
 title = "Holy See promulgates Recensio Ruthena revision principles and de-Latinized rubrical rules"
-parents = ["ruthenian-rome-conference-1929"]
+parents = ["ruthenian-principles-1938"]
 parent_kind = "act-states-it"
-parent_basis = "Revises the 1905 Lviv private-celebration provisions and establishes the de-Latinized Roman Ruthenian recension."
+parent_basis = "The circular says the books were revised and printed in execution of the plenary of 10 January 1938."
 act_citation = "cited-externally"
 citation = "S. Congregatio pro Ecclesia Orientali, Prot. N. 1219/28, 10 Sept 1941, printed in Orientalia Christiana Periodica 8 (1942) pp. 136–143."
-read_from = "not-read"
+read_from = "ocr-only"
 effect = "Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice."
 effect_established = false
 source_url = "https://archive.org/details/orientalia-christiana-periodica_1942_8"
@@ -1459,7 +1533,7 @@ kind = "synodal-decree"
 date = "2006-09-22"
 authority = "Synod of Bishops of the Ukrainian Greek Catholic Church"
 instrument = "Synod Decree 4 (22 September 2006; effective 14 October 2006)"
-title = "UGCC Synod affirms the Rome 1953 reprint of the 1944 Ordo celebrationis as obligatory"
+title = "UGCC synod declares the Rome 1953 Ordo, the Council's liturgy constitution and the 1996 Instruction binding"
 parents = ["ruthenian-1944-ordo"]
 parent_kind = "act-states-it"
 parent_basis = "Decree 4 expressly affirms the binding obligation of the Rome 1953 Ordo throughout the UGCC."
@@ -1506,7 +1580,7 @@ citation = "S. Congr. pro Ecclesia Orientali, Prot. N. 380/62, 10 December 1964;
 read_from = "not-read"
 effect = "Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice."
 effect_established = false
-source_url = "https://mci.archpitt.org/liturgy/Liturgikon.html"
+source_url = "https://www.byzcath.org/etc/Keleher-Studies-Byz-Liturgy-1.pdf"
 
 [[acts]]
 id = "pittsburgh-levkulic-1978"
@@ -1525,7 +1599,7 @@ citation = "Msgr. William Levkulic, The Divine Liturgy: A Book of Prayer (Pittsb
 read_from = "not-read"
 effect = "Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice."
 effect_established = false
-source_url = "https://mci.archpitt.org/liturgy/Liturgikon.html"
+source_url = "https://mci.archpitt.org/NewServiceBooks2.html"
 
 [[acts]]
 id = "pittsburgh-revised-2007"
@@ -1536,7 +1610,7 @@ date = "2007-01-06"
 authority = "Metropolitan Basil M. Schott and the Council of Hierarchs of the Byzantine Catholic Metropolitan Church of Pittsburgh"
 instrument = "Signed Promulgation Foreword (6 January 2007; mandatory use 29 June 2007)"
 title = "Council of Hierarchs promulgates the Revised English Divine Liturgies (2006 imprint; mandatory 29 June 2007)"
-parents = ["pittsburgh-levkulic-1978"]
+parents = ["pittsburgh-english-1964"]
 parent_kind = "act-states-it"
 parent_basis = "Replaces the legacy 1964–1965 and 1978 English books with a freshly translated text from Greek compared with Slavonic across all four Metropolia eparchies."
 act_citation = "cited-externally"
@@ -1600,7 +1674,7 @@ citation = "Pope Benedict XIV, Allatae sunt, 26 July 1755 (papalencyclicals.net/
 read_from = "not-read"
 effect = "Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice."
 effect_established = false
-source_url = "https://www.papalencyclicals.net/ben14/allatae.htm"
+source_url = "https://www.papalencyclicals.net/ben14/b14allat.htm"
 
 [[acts]]
 id = "melkite-rome-1839"
@@ -1720,21 +1794,21 @@ source_url = "https://melkitepat.org/eng/gregorios/view/Letter-on-the-Liturgy"
 [[acts]]
 id = "melkite-liturgy-book-2006"
 line = "byzantine-melkite"
-station_kind = "promulgated"
-kind = "patriarchal-promulgation"
+station_kind = "printed"
+kind = "printing"
 date = "2006"
-authority = "Patriarch Gregorios III and the Melkite Holy Synod"
-instrument = "Synodal approval (2001) and Patriarchal mandate for the two-part Book of the Divine Liturgy (2006–2007)"
-title = "Official two-part Melkite Book of the Divine Liturgy published (2006 Chrysostom; 2007 Basil/Presanctified)"
-parents = ["melkite-office-decree-1996"]
-parent_kind = "act-states-it"
-parent_basis = "Patriarch Gregorios III's Letter on the Liturgy (7 March 2011) explicitly orders exclusive use of the approved 2006–2007 Book of the Divine Liturgy."
-act_citation = "cited-externally"
+title = "Melkite Book of the Divine Liturgies published at Jounieh"
+parents = ["melkite-definitive-approval-2001"]
+parent_kind = "book-states-it"
+parent_basis = "The patriarch's Letter says the synod approved the text in 2001 and that it then appeared in 2006."
+act_citation = "none-claimed"
 citation = "Patriarch Gregorios III, Letter on the Liturgy; DLI record 47966 (Jounieh: Paulist Press, 2006–2007)."
 read_from = "not-read"
 effect = "Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice."
 effect_established = false
 source_url = "https://melkitepat.org/eng/gregorios/view/Letter-on-the-Liturgy"
+printing = "2006-jounieh-melkite"
+distinct_edition_basis = "First printing of the text approved by the synod in 2001; distinct from the trial text of 1992."
 
 [[acts]]
 id = "romanian-alba-iulia-1700"
@@ -1923,7 +1997,7 @@ citation = "Pope Benedict XVI, Ad totius Dominici gregis, 14 December 2005, AAS 
 read_from = "not-read"
 effect = "Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition)."
 effect_established = false
-source_url = "https://www.vatican.va/content/benedict-xvi/la/apost_constitutions/documents/hf_ben-xvi_apc_20051214_fagarasiensis-et-albae-iuliensis-romenorum.html"
+source_url = "https://www.vatican.va/content/benedict-xvi/la/apost_constitutions/documents/hf_ben-xvi_apc_20051214_fagarasiensis.html"
 
 [[acts]]
 id = "romanian-synod-2015"
@@ -1977,9 +2051,9 @@ parent_basis = "Erects the first Hungarian Greek Catholic eparchy while restrict
 act_citation = "cited-externally"
 citation = "Pope Pius X, Christifideles Graeci, 8 June 1912, AAS 4 (1912), pp. 429–435."
 read_from = "not-read"
-effect = "Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice."
+effect = "Names ancient Greek as the liturgical language of the new eparchy, allows the vernacular only outside the liturgy, gives each parish three years with its former language and forbids Hungarian in the liturgy altogether."
 effect_established = false
-source_url = "https://www.vatican.va/archive/aas/index_en.htm"
+source_url = "https://www.vatican.va/archive/aas/documents/AAS-04-1912-ocr.pdf"
 
 [[acts]]
 id = "hungarian-calendar-1916"
@@ -1999,6 +2073,7 @@ read_from = "not-read"
 effect = "Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice."
 effect_established = false
 source_url = "https://epa.oszk.hu/05200/05207/00026/pdf/EPA05207_athanasiana_2007_26.pdf"
+effective_date = "1916-06-24"
 
 [[acts]]
 id = "hungarian-post-habsburg-1918"
@@ -2093,7 +2168,7 @@ citation = "Pope Francis, In hac suprema, 19 March 2015, AAS 107 (2015), p. 505 
 read_from = "not-read"
 effect = "Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition)."
 effect_established = false
-source_url = "https://www.vatican.va/content/francesco/la/apost_constitutions/documents/papa-francesco_costituzione-apostolica_20150319_ungariae.html"
+source_url = "https://www.vatican.va/content/francesco/la/apost_constitutions/documents/papa-francesco_costituzione-ap_20150319_hungariae-prochristifidelibus-byzantiniritus.html"
 
 [[acts]]
 id = "italo-grottaferrata-1601"
@@ -2141,16 +2216,16 @@ kind = "apostolic-constitution"
 date = "1742-05-26"
 authority = "Pope Benedict XIV"
 instrument = "Apostolic Constitution Etsi pastoralis"
-title = "Benedict XIV legislates Italo-Greek liturgy, communion under both species, and chrismation rules"
-parents = ["italo-grottaferrata-1683"]
+title = "Benedict XIV sets the rules for the Greek rite in Italy: Creed, chalice, infant communion, hot water, calendar"
+parents = ["italo-gregory-xi-1371"]
 parent_kind = "line-order"
-parent_basis = "Establishes papal canonical governance over all Italo-Greek and Italo-Albanian Byzantine communities in Italy and Sicily."
+parent_basis = "Next located act on the text of the liturgy for this line; no text link is claimed."
 act_citation = "cited-externally"
-citation = "Pope Benedict XIV, Etsi pastoralis, 26 May 1742 (vatican.va)."
-read_from = "not-read"
-effect = "Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice."
+citation = "Benedict XIV, Etsi pastoralis, 26 May 1742, in Benedicti XIV Bullarium I (Rome 1754), const. LVII."
+read_from = "ocr-only"
+effect = "Filioque: to be believed, not required to be said. Infant communion: forbidden. Chalice for the laity: only where the custom survives. Hot water: allowed. Commemoration: pope, then local bishop, not the Eastern patriarchs."
 effect_established = false
-source_url = "https://www.vatican.va/content/benedictus-xiv/it.html"
+source_url = "https://archive.org/details/bub_gb_tcu6AnCfsqsC"
 
 [[acts]]
 id = "italo-grottaferrata-restoration-1881"
@@ -2188,7 +2263,7 @@ citation = "Pope Benedict XV, Catholici fideles, 13 February 1919, AAS 11 (1919)
 read_from = "not-read"
 effect = "Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition)."
 effect_established = false
-source_url = "https://www.vatican.va/archive/aas/index_en.htm"
+source_url = "https://www.vatican.va/archive/aas/documents/AAS-11-1919-ocr.pdf"
 
 [[acts]]
 id = "italo-grottaferrata-1937"
@@ -2207,7 +2282,7 @@ citation = "Pope Pius XI, Pervetustum Cryptaeferratae Coenobium, 26 September 19
 read_from = "not-read"
 effect = "Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition)."
 effect_established = false
-source_url = "https://www.vatican.va/archive/aas/index_en.htm"
+source_url = "https://www.vatican.va/archive/aas/documents/AAS-30-1938-ocr.pdf"
 
 [[acts]]
 id = "italo-piana-1937"
@@ -2226,7 +2301,7 @@ citation = "Pope Pius XI, Apostolica Sedes, 26 October 1937, AAS 30 (1938), pp. 
 read_from = "not-read"
 effect = "Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition)."
 effect_established = false
-source_url = "https://www.vatican.va/archive/aas/index_en.htm"
+source_url = "https://www.vatican.va/archive/aas/documents/AAS-30-1938-ocr.pdf"
 
 [[acts]]
 id = "italo-synod-1940"
@@ -2362,7 +2437,7 @@ citation = "Holy See Press Office Bollettino B0239, 30 March 2023 (00529)."
 read_from = "not-read"
 effect = "Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition)."
 effect_established = false
-source_url = "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2023/03/30/0239/00529.html"
+source_url = "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2023/03/30/0239/00516.html"
 
 [[acts]]
 id = "krizevci-marca-1611"
@@ -2476,7 +2551,7 @@ citation = "Holy See Press Office Bollettino 0906/01976, 6 December 2018."
 read_from = "not-read"
 effect = "Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition)."
 effect_established = false
-source_url = "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2018/12/06/0906/01976.html"
+source_url = "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2018/12/06/0906/01976.html"
 
 [[acts]]
 id = "krizevci-slovenian-2022"
@@ -2487,9 +2562,9 @@ date = "2022-11-30"
 authority = "Dicastery for the Eastern Churches & Eparchy of Križevci"
 instrument = "Dicastery Approval Prot. 152/2022 (30 November 2022) and Eparchial Approval No. 14/2023"
 title = "Official Slovenian Služebnik (Chrysostom and Basil) approved for the Eparchy of Križevci"
-parents = ["serbia-ruski-krstur-2018"]
-parent_kind = "line-order"
-parent_basis = "Translated from the 1942 Rome Ruthenian Liturgikon, restoring antiphons abridged in 1965 (presented 25 May 2023)."
+parents = ["krizevci-slovenian-1965"]
+parent_kind = "attributed"
+parent_basis = "Bogataj treats the Slovenian texts of 1933 and 1965 as its forerunners; the approved text rests on the Ruthenian book of 1942."
 act_citation = "cited-externally"
 citation = "Dicastery Prot. 152/2022 (30 Nov 2022); Eparchial No. 14/2023; eastern:byzantine-regional-slovenian2022."
 read_from = "not-read"
@@ -2562,15 +2637,16 @@ date = "1997-09-14"
 authority = "Congregation for the Eastern Churches"
 instrument = "Approval Prot. N. 45/78 (14 September 1997)"
 title = "Holy See approves Slovak translation of the Divine Liturgy of St. John Chrysostom"
-parents = ["slovak-liturgikon-1976"]
-parent_kind = "line-order"
-parent_basis = "First post-1989 Roman approval of the Slovak Byzantine Eucharistic liturgy."
+parents = ["slovak-liturgikon-1986"]
+parent_kind = "attributed"
+parent_basis = "Boháč (p. 128) says the decree of 1997 set aside all other translations; the book then in use was that of 1986."
 act_citation = "cited-externally"
 citation = "SICO Anno 1997 (LII), p. 195, Prot. N. 45/78 (14 Sept 1997); eastern:slovak-translation-1997-09-14."
 read_from = "not-read"
 effect = "Source-reported liturgical milestone or printed altar book; no encoded unit departures in this slice."
 effect_established = false
 source_url = "https://www.vatican.va/roman_curia/congregations/orientchurch/sico/SICO_PDF/SICO-1997.pdf"
+effective_date = "1998-02-22"
 
 [[acts]]
 id = "slovak-basil-presanctified-2004"
@@ -2633,19 +2709,19 @@ id = "bulgarian-sofia-exarchate-1926"
 line = "byzantine-bulgarian"
 station_kind = "promulgated"
 kind = "papal-reorganization"
-date = "1926-07"
+date = "1926-07-31"
 authority = "Pope Pius XI"
-instrument = "Erection of the Apostolic Exarchate of Sofia (appointment of Bishop Kiril Kurtev, July 1926)"
-title = "Pius XI reorganizes Bulgarian Byzantine Catholics into the Apostolic Exarchate of Sofia"
+instrument = "Provision of the Sacred Congregation for the Eastern Church, 31 July 1926"
+title = "Stephen Kurteff named Apostolic Administrator for Bulgarians of Byzantine rite"
 parents = ["bulgarian-sokolski-1861"]
 parent_kind = "line-order"
 parent_basis = "Consolidates surviving post-Balkan-War Bulgarian Catholic vicariates into Sofia."
 act_citation = "cited-externally"
-citation = "July 1926 Apostolic Exarchate of Sofia erection (Bishop Kiril Kurtev; AAS 18 [1926])."
-read_from = "not-read"
+citation = "AAS 18 (1926), p. 392."
+read_from = "ocr-only"
 effect = "Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition)."
 effect_established = false
-source_url = "https://www.vatican.va/archive/aas/index_en.htm"
+source_url = "https://www.vatican.va/archive/aas/documents/AAS-18-1926-ocr.pdf"
 
 [[acts]]
 id = "bulgarian-eldarov-1985"
@@ -2683,7 +2759,7 @@ citation = "Holy See Press Office Bollettino, 11 October 2019 (191011c)."
 read_from = "not-read"
 effect = "Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition)."
 effect_established = false
-source_url = "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2019/10/11/191011c.html"
+source_url = "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2019/10/11/0790/01620.html"
 
 [[acts]]
 id = "macedonian-macedoniae-2001"
@@ -2694,15 +2770,14 @@ date = "2001-01-11"
 authority = "Pope John Paul II"
 instrument = "Apostolic Constitution Macedoniae"
 title = "John Paul II erects the Apostolic Exarchate of Macedonia separated from Križevci"
-parents = ["krizevci-charitas-illa-1777"]
-parent_kind = "attributed"
-parent_basis = "Macedoniae explicitly separates Macedonian Byzantine-rite faithful from the Eparchy of Križevci."
+parents = []
 act_citation = "cited-externally"
 citation = "Pope John Paul II, Macedoniae, 11 January 2001, AAS 93 (2001), p. 339."
 read_from = "not-read"
 effect = "Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition)."
 effect_established = false
-source_url = "https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_20010111_macedoniae.html"
+source_url = "https://www.vatican.va/archive/aas/documents/AAS-93-2001-ocr.pdf"
+root_basis = "Earliest located act of the present Macedonian Byzantine Catholic jurisdiction; its earlier history is not recorded here."
 
 [[acts]]
 id = "macedonian-recognitio-2009"
@@ -2740,7 +2815,7 @@ citation = "Holy See Press Office Bollettino B0399, 31 May 2018 (00873)."
 read_from = "not-read"
 effect = "Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition)."
 effect_established = false
-source_url = "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2018/05/31/0399/00873.html"
+source_url = "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2018/05/31/0399/00874.html"
 
 [[acts]]
 id = "russian-petrograd-1917"
@@ -2777,7 +2852,7 @@ citation = "Pontifical Commission for Russia, Fidelium Russorum, 20 May 1928, AA
 read_from = "not-read"
 effect = "Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition)."
 effect_established = false
-source_url = "https://www.vatican.va/archive/aas/index_en.htm"
+source_url = "https://www.vatican.va/archive/aas/documents/AAS-20-1928-ocr.pdf"
 
 [[acts]]
 id = "russian-vulgata-1940"
@@ -2904,7 +2979,7 @@ parents = ["coptic-quemadmodum-ingenti-1741"]
 parent_kind = "line-order"
 parent_basis = "Chronological and historical succession within line `alexandrian-coptic` following `coptic-quemadmodum-ingenti-1741` (line-order; see citation and corresponding Alexandrian/Armenian stage dossier)."
 act_citation = "cited-externally"
-citation = "https://www.vatican.va/content/leo-xiii/la/apost_letters/documents/hf_lxiii_apl_18951126_christi-domini.html; ASS 28 (1895–1896), pp. 256–260."
+citation = "https://www.vatican.va/content/leo-xiii/la/apost_letters/documents/hf_l-xiii_apl_18951126_christi-domini.html; ASS 28 (1895–1896), pp. 256–260."
 read_from = "not-read"
 effect = "Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition)."
 effect_established = false
@@ -3077,16 +3152,16 @@ effect_established = false
 id = "geez-eritrea-ordinariate-1930"
 line = "alexandrian-ethiopian-eritrean"
 station_kind = "promulgated"
-kind = "papal-act"
+kind = "congregation-appointment"
 date = "1930-07-04"
-authority = "Pope Pius XI"
-instrument = "Erection of the Ordinariate of Eritrea for the Ethiopic Rite (4 July 1930)"
-title = "Pius XI erects the Ethiopic-rite Ordinariate of Eritrea"
+authority = "Pope Pius XI, by decree of the Congregation for the Eastern Church"
+instrument = "Appointment of Kidanè-Maryam Cassà, titular bishop of Thibaris, as Ordinary for Catholics of the Ethiopic rite in Eritrea (4 July 1930)"
+title = "First Ordinary of the Ethiopic rite appointed for Eritrea"
 parents = ["geez-asmara-approbation-1913"]
 parent_kind = "line-order"
 parent_basis = "Chronological and historical succession within line `alexandrian-ethiopian-eritrean` following `geez-asmara-approbation-1913` (line-order; see citation and corresponding Alexandrian/Armenian stage dossier)."
 act_citation = "cited-externally"
-citation = "4 July 1930 erection of Ordinariatus Erythraeae under Ordinary Kidanè-Maryam Cassà (AAS 1930 lead; exact AAS page not yet raster-checked)."
+citation = "AAS 22 (1930), p. 355: \"Sanctissimus Dominus Noster Pius ... decretis Sacrae Congregationis pro Ecclesia Orientali\". The entry appoints an Ordinary; no separate act of erection was found."
 read_from = "not-read"
 effect = "Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition)."
 effect_established = false
@@ -3118,13 +3193,13 @@ kind = "apostolic-constitution"
 date = "1951-10-31"
 authority = "Pope Pius XII"
 instrument = "Apostolic Constitution Paterna semper benevolentia (AAS 44 [1952], pp. 253–255)"
-title = "Pius XII establishes the Ethiopic-rite Apostolic Exarchates of Addis Ababa and Asmara"
+title = "Pius XII establishes the Ethiopic-rite Apostolic Exarchate of Addis Ababa"
 parents = ["geez-eritrea-ordinariate-1930"]
 parent_kind = "line-order"
 parent_basis = "Chronological and historical succession within line `alexandrian-ethiopian-eritrean` following `geez-eritrea-ordinariate-1930` (line-order; see citation and corresponding Alexandrian/Armenian stage dossier)."
 act_citation = "cited-externally"
-citation = "AAS 44 (1952), pp. 253–255 (indexed at https://www.vatican.va/archive/aas/index.htm)."
-read_from = "not-read"
+citation = "AAS 44 (1952), pp. 253–255 (https://www.vatican.va/archive/aas/documents/AAS-44-1952-ocr.pdf). A separate constitution of the same day erects the Exarchate of Asmara: AAS 44 (1952), pp. 206–208."
+read_from = "ocr-only"
 effect = "Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition)."
 effect_established = false
 
@@ -3135,14 +3210,14 @@ station_kind = "promulgated"
 kind = "apostolic-constitution"
 date = "1961-02-20"
 authority = "Pope John XXIII"
-instrument = "Apostolic Constitution Quod venerabiles (AAS 53 [1961], pp. 648–650)"
+instrument = "Apostolic Constitution Quod venerabiles (AAS 53 [1961], pp. 648–649)"
 title = "John XXIII erects the Ethiopian Catholic Metropolitan See of Addis Ababa"
 parents = ["geez-paterna-semper-benevolentia-1951"]
 parent_kind = "line-order"
 parent_basis = "Chronological and historical succession within line `alexandrian-ethiopian-eritrean` following `geez-paterna-semper-benevolentia-1951` (line-order; see citation and corresponding Alexandrian/Armenian stage dossier)."
 act_citation = "cited-externally"
-citation = "AAS 53 (1961), pp. 648–650 (indexed at https://www.vatican.va/archive/aas/index.htm)."
-read_from = "not-read"
+citation = "AAS 53 (1961), pp. 648–649 (https://www.vatican.va/archive/aas/documents/AAS-53-1961-ocr.pdf)."
+read_from = "ocr-only"
 effect = "Canonical governance / hierarchical erection or union act only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition)."
 effect_established = false
 
@@ -3375,7 +3450,7 @@ parents = ["armenian-vienna-1904-permission"]
 parent_kind = "line-order"
 parent_basis = "Chronological and historical succession within line `armenian-catholic` following `armenian-vienna-1904-permission` (line-order; see citation and corresponding Alexandrian/Armenian stage dossier)."
 act_citation = "cited-externally"
-citation = "AAS 3 (1911), pp. 645–648; quoted verbatim in John Paul II, Sacri Canones (18 October 1990), https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jpii_apc_19901018_sacri-canones.html; Holy See confirmation 14 February 1913."
+citation = "AAS 3 (1911), pp. 645–648 (https://www.vatican.va/archive/aas/documents/AAS-03-1911-ocr.pdf); quoted in John Paul II, Sacri Canones (18 October 1990), https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_sacri-canones.html; Holy See confirmation 14 February 1913."
 read_from = "not-read"
 effect = "Source-reported liturgical act or printed book milestone; no encoded unit departures in this slice."
 effect_established = false
@@ -3493,8 +3568,8 @@ id = "maronite-synod-qannubin-1596"
 line = "west-syriac-maronite"
 station_kind = "promulgated"
 kind = "patriarchal-synod"
-date = "1596-09"
-date_note = "Month-only date (September 1596; follow-up sessions November 1596); exact session days not verified in primary acts."
+date = "1596-09-20"
+date_note = "Last day of the first synod, 18-20 September 1596 old style. A second synod met in November 1596."
 authority = "Patriarch Sarkis (Sergius) al-Rizzi and Papal Legate Jerome Dandini SJ"
 instrument = "Synod of Qannubin liturgical reception decree (September 1596)"
 title = "Synod of Qannubin receives and enjoins the 1592-1594 Medici Missal"
@@ -3502,7 +3577,7 @@ parents = ["maronite-medici-missale-1594"]
 parent_kind = "attributed"
 parent_basis = "Scholarly and official retrospective accounts agree the September 1596 Synod of Qannubin acted directly on the newly arrived 1592-1594 Medici Missal."
 act_citation = "cited-externally"
-citation = "Reported in Beggiani (1998, pp. 18-21) and Gemayel's official 1992 Introduction (stmaron.org/qurbono); verbatim 1596 acts not directly read."
+citation = "P. Dib, DTC 10.1 cols. 62-63 and 129 (canon 8 of the first synod; 200 copies brought by Dandini); Beggiani (1998), pp. 18-21; 1992 Introduction (stmaron.org/qurbono)."
 read_from = "not-read"
 effect = "Overcomes Patriarch Sarkis al-Rizzi's initial prohibition and formally prescribes use of the 1592-1594 Medici printed missal across the Maronite Church."
 effect_established = false
@@ -3540,9 +3615,9 @@ parents = ["maronite-propaganda-1716"]
 parent_kind = "line-order"
 parent_basis = "Consecutive Maronite authority act following the 1716 printing on the same liturgical line."
 act_citation = "cited-externally"
-citation = "Collectio Lacensis, Tomus II (Freiburg, 1876), Synodus provincialis anno 1736 in Monte Libano celebrata (archive.org bub_gb_xilqS9mJXmMC)."
+citation = "P. Dib, DTC 10.1 cols. 80-83, citing the Rome printing of the synod. The Latin acts were not opened; Collectio Lacensis volume II is the place to look."
 read_from = "not-read"
-effect = "Codifies Part II Eucharistic discipline (deferring regular infant communion to age of reason) and mandates a commission to regularize liturgical books."
+effect = "Gives the Maronite Church its particular law. Its Eucharistic canons, and any order to revise the Mass book, were not read in any source opened."
 effect_established = false
 
 [[acts]]
@@ -3558,7 +3633,7 @@ parents = ["maronite-synod-mount-lebanon-1736"]
 parent_kind = "act-states-it"
 parent_basis = "Singularis Romanorum expressly confirms and promulgates the acts of the 1736 Synod of Mount Lebanon."
 act_citation = "cited-externally"
-citation = "Benedict XIV, Singularis Romanorum, 1 September 1741, in Collectio Lacensis Tomus II (archive.org bub_gb_xilqS9mJXmMC)."
+citation = "Benedict XIV, Singularis Romanorum, 1 September 1741, as reported by P. Dib, DTC 10.1 cols. 83-84. The constitution was not opened."
 read_from = "not-read"
 effect = "Grants definitive papal approval in forma specifica to the 1736 Synod's Latin text, giving its canonical and liturgical statutes direct pontifical force."
 effect_established = false
@@ -3626,8 +3701,8 @@ id = "maronite-decree-43-1973"
 line = "west-syriac-maronite"
 station_kind = "promulgated"
 kind = "patriarchal-decree"
-date = "1973"
-date_note = "Year-only date (1973); exact day of Decree 43/1973 not stated in the inspected 2005 citation."
+date = "1973-04-13"
+date_note = "13 April 1973, for one year, as stated in the 2005 patriarchal introduction (Arabic, p. 8). The decree itself was not opened."
 authority = "Maronite Patriarchate (Bkerke)"
 instrument = "Patriarchal Decree 43/1973 (cited in the 2005 Patriarchal Introduction)"
 title = "Postconciliar experimental simplified Maronite Qurbono approved"
@@ -3637,7 +3712,7 @@ parent_basis = "First official postconciliar patriarchal liturgical decree on th
 act_citation = "cited-externally"
 citation = "Cited as Decree 43/1973 in the 2005 Patriarchal Introduction printed in the 2012 approved English Qurbono PDF p. 6; official 1992 Introduction (stmaron.org/qurbono)."
 read_from = "not-read"
-effect = "Approves the simplified postconciliar Arabic/Syriac Qurbono experiment replacing informal 1959 practical editions."
+effect = "Puts an abbreviated Mass rite into effect for one year as an experiment."
 effect_established = false
 
 [[acts]]
@@ -3645,17 +3720,17 @@ id = "maronite-bkerke-1992"
 line = "west-syriac-maronite"
 station_kind = "promulgated"
 kind = "patriarchal-promulgation"
-date = "1992-07-31"
+date = "1992"
 authority = "Maronite Patriarchal Liturgical Commission (Bkerke, under Patriarch Nasrallah Peter Sfeir)"
 instrument = "Reformed Maronite Qurbono (General Introduction signed Bkerke, 31 July 1992)"
-title = "Bkerke 1992 reform restores Antiochene structure and six anaphoras including Sharar"
+title = "Bkerke 1992 reform restores Antiochene structure and issues six anaphoras"
 parents = ["maronite-decree-43-1973"]
 parent_kind = "attributed"
 parent_basis = "Official 1992 General Introduction traces the comprehensive reform directly out of the 1973 experimental stage."
 act_citation = "cited-externally"
 citation = "Boutros Gemayel, Qurbono: General Introduction and Explanation, Bkerke, 31 July 1992 (stmaron.org/qurbono)."
 read_from = "not-read"
-effect = "Restores Antiochene liturgical structure, removes major Latinizations, and issues six reformed anaphoras (Twelve Apostles, Peter/Sharar, James, John, Mark, Sixtus)."
+effect = "Restores the Antiochene structure, removes major Latinizations and issues six anaphoras: Twelve Apostles, Peter ('O God of Peace'), James, John, Mark, Sixtus. Sharar is not among them; the introduction defers its restoration."
 effect_established = false
 
 [[acts]]
@@ -3673,7 +3748,7 @@ parent_basis = "Decree 1512/2005 and the 2005 introduction expressly revise and 
 act_citation = "cited-externally"
 citation = "Patriarchal Decree Prot. 1512/2005 (Bkerke, 29 June 2005), viewed on PDF p. 4 of the 2012 approved English edition; confirmed by 2003-2006 Patriarchal Synod Text 12."
 read_from = "not-read"
-effect = "Adds John Chrysostom and John Maron to the six 1992 anaphoras (including Sharar/Peter), orders use from First Sunday of November 2005, and forbids all other Mass books from 25 December 2005."
+effect = "Adds John Chrysostom and John Maron to the six 1992 anaphoras (Sharar is not among the eight), orders use from the first Sunday of November 2005, and forbids all other Mass books from 25 December 2005."
 effect_established = false
 
 [[acts]]
@@ -3706,11 +3781,13 @@ title = "Permanent unbroken Syriac Catholic patriarchal line confirmed by Pius V
 parents = ["syriac-catholic-akhijian-1662"]
 parent_kind = "line-order"
 parent_basis = "Restores the Syriac Catholic patriarchal line initiated under Akhijian in 1662 after an interregnum."
-act_citation = "cited-externally"
-citation = "e-GEDSH 'Syriac Catholic Church' and 'Sharfeh'; Ignace Ziade DTC 14.2: profession 1782, Dayr al-Zafaran enthronement 22 January 1783, Pius VI confirmation 14 September 1783, pallium 15 December 1783."
+act_citation = "not-found"
+citation = "e-GEDSH 'Syriac Catholic Church' (profession 1782) and 'Sharfeh' (purchase 1786). No source opened gives the 1783 dates."
 read_from = "not-read"
 effect = "Restores the permanent Syriac Catholic patriarchate after an 18th-century vacancy, leading directly to the 1786 foundation of Sharfeh. Canonical union / patriarchal erection milestone only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition)."
 effect_established = false
+act_citation_note = "The day dates 22 January, 14 September and 15 December 1783 are in neither cited source. They match the Wikipedia article on this patriarch and need a primary citation."
+act_citation_scope = "e-GEDSH entries on the Syriac Catholic Church and Sharfeh; DTC 14.2, article on the Syrian Church, searched for Jarweh, 1782 and 1783."
 
 [[acts]]
 id = "syriac-catholic-rome-missale-1843"
@@ -3774,17 +3851,17 @@ id = "syriac-catholic-leo13-sharfeh-1889"
 line = "west-syriac-catholic"
 station_kind = "promulgated"
 kind = "papal-confirmation"
-date = "1889-09-10"
+date = "1896-03-28"
 authority = "Pope Leo XIII"
-instrument = "Papal confirmation of the 1888 Synod of Sharfeh (10 September 1889; published Rome 1896)"
+instrument = "Decree Quo majus Ecclesiae syriacae (28 March 1896), approval in forma communi"
 title = "Pope Leo XIII confirms the acts and decrees of the Synod of Sharfeh"
 parents = ["syriac-catholic-synod-sharfeh-1888"]
 parent_kind = "act-states-it"
 parent_basis = "Directly confirms the 1888 Synod of Sharfeh acts submitted to Rome in October-November 1888."
 act_citation = "cited-externally"
-citation = "Confirmation of 10 September 1889 cited in editions of Synodus Sciarfensis Syrorum (Rome: Propaganda Fide, 1896)."
+citation = "I. Ziadé, DTC 14.2 col. 3024. The decree was not opened."
 read_from = "not-read"
-effect = "Gives papal confirmation to the 1888 Synod of Sharfeh's canonical, disciplinary, and Eucharistic legislation prior to its 1896 Roman printing."
+effect = "Gives general approval to the 1888 synod's legislation, in the year of its Roman printing."
 effect_established = false
 
 [[acts]]
@@ -3872,7 +3949,7 @@ parent_kind = "attributed"
 parent_basis = "First local Catholic printing of the Syro-Malankara West Syriac Qurbana after the 1930 reunion."
 act_citation = "none-claimed"
 distinct_edition_basis = "1934 two-anaphora Catholic Syriac printing at Pampakuda, distinct from the non-Catholic 1886/1931 Pampakuda editions."
-citation = "Attested in Eugene Tisserant DTC 14.2 col. 3158 and Lugmayr (2013) / contemporary page image (eastern:malankara-pampakuda-1934)."
+citation = "Attested in DTC 14.2 col. 3160, which says the 1934 missal has two anaphoras, Xystus and the short James; Lugmayr (2013); page image eastern:malankara-pampakuda-1934."
 attested_in = ["1934-malankara-pampakuda-takso"]
 read_from = "not-read"
 effect = "Provides an early Catholic two-anaphora Syriac Qurbana printing in Kerala following the 1930 reunion."
@@ -4000,9 +4077,9 @@ authority = "Pope Julius III"
 instrument = "Papal bulls Divina disponente clementia and Cum nos nuper (spring 1553; consistory/pallium 28 April 1553)"
 title = "Julius III confirms Yohannan Sulaqa as first Chaldean Catholic Patriarch"
 parents = []
-root_basis = "Founding canonical act of the Chaldean Catholic Church; patristic Addai & Mari, Isho'yahb III (649-659), and medieval East Syriac Hudra manuscripts precede it as shared ancestral tradition."
+root_basis = "First union under a patriarch, and the beginning of the continuous Chaldean Catholic line. The union of the Chaldeans of Cyprus in 1445 precedes it without a proved connection; Addai and Mari and the East Syriac manuscripts are shared ancestral tradition."
 act_citation = "cited-externally"
-citation = "Samuel Giamil, Genuinae relationes (Rome, 1902), pp. 19-23; e-GEDSH 'Chaldean Catholic Church' (profession 20 Feb, consecration 9 Apr, pallium/confirmation 28 Apr 1553)."
+citation = "S. Giamil, Genuinae relationes (Rome, 1902), pp. 19-23, not opened; e-GEDSH 'Chaldean Catholic Church' gives the year 1553 only."
 read_from = "not-read"
 effect = "Establishes the Chaldean Catholic patriarchal communion retaining the East Syriac liturgy in manuscript form. Canonical union / patriarchal erection milestone only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition)."
 effect_established = false
@@ -4186,13 +4263,13 @@ date = "1599-06-26"
 date_note = "Concluding date of the 20-26 June 1599 assembly."
 authority = "Archbishop Aleixo de Menezes of Goa (canonical validity disputed by Thaliath 1958 / Nedungatt 2001)"
 instrument = "Synod of Diamper, Session V decrees on the Mass/Qurbana (20-26 June 1599; printed by Gouveia 1606)"
-title = "Synod of Diamper orders suppression of Theodore/Nestorius and Latinization of Qurbana"
+title = "Synod of Diamper orders the Masses of Nestorius, Theodore and Diodore burned and corrects the Qurbana"
 parents = []
 root_basis = "Earliest major Catholic legislative act reshaping the Malabar Qurbana; pre-Diamper East Syriac manuscript Vat. sir. 66 (1529/added leaves) stands prior to Diamper."
 act_citation = "cited-externally"
 citation = "Michael Geddes, History of the Church of Malabar... Synod of Diamper (1694; archive.org historyofchurcho00gedd), Session V; critically qualified by Roz (1603), Thaliath (1958), and Nedungatt (2001)."
 read_from = "not-read"
-effect = "Suppresses the Anaphoras of Theodore and Nestorius, imposes Western Institution wording and doctrinal corrections on Addai and Mari, and aligns rubrics to Tridentine norms (noting Menezes's post-synodal interpolations attested by Roz)."
+effect = "Decree I corrects about thirty-five readings, puts the words of consecration in the Roman form, replaces the patriarch of Babylon with the pope and removes the call on the Spirit from the hymn after the elevation. Decree II orders the Masses of Nestorius, Theodore and Diodore cut out and burned. Decree III forbids opening the host with the thumbnail. Decree IV has the Roman Mass put into Syriac for daily use, the solemn Mass staying Syriac. Text as printed in 1606, which Roz said was interpolated."
 effect_established = false
 
 [[acts]]
@@ -4388,17 +4465,17 @@ line = "east-syriac-malabar"
 station_kind = "promulgated"
 kind = "major-archiepiscopal-decree"
 date = "2018-12-15"
-date_note = "15 December 2018 (Prot. No. 2108/2018 for Theodore, completing the pair after Nestorius decree of 4 August 2018; joint recognitio 19 June 2018)."
+date_note = "15 December 2018, effective 6 January 2019; recognitio 19 June 2018. First promulgated for trial on 24 July 2013."
 authority = "Major Archbishop of the Syro-Malabar Church (with Congregation recognitio 19 June 2018)"
-instrument = "Decree 4 August 2018 (Nestorius) and Decree Prot. No. 2108/2018 of 15 December 2018 (Theodore)"
-title = "Definitive restoration of the Second Anaphora (Mar Theodore) and ad experimentum restoration of the Third Anaphora (Mar Nestorius)"
-parents = ["malabar-taksa-approval-1989"]
-parent_kind = "attributed"
-parent_basis = "Complements the 1989 restored Qurbana Taksa (Addai and Mari) with the definitive restored Second and Third Anaphoras."
+instrument = "Decree Prot. No. 2108/2018 of 15 December 2018 (Theodore, definitive text)"
+title = "Definitive text of the Anaphora of Theodore promulgated"
+parents = ["malabar-nestorius-trial-2018"]
+parent_kind = "line-order"
+parent_basis = "Next anaphora act on this line; the text it replaces is malabar-theodore-trial-2013."
 act_citation = "cited-externally"
 citation = "Official Malayalam Taksas of Mar Nestorius (4 Aug 2018, effective 8 Sept 2018) and Mar Theodore (Prot. No. 2108/2018 of 15 Dec 2018, effective 6 Jan 2019; following 2013 experimental print)."
 read_from = "not-read"
-effect = "Definitive restoration of the Second Anaphora (Mar Theodore, Prot. No. 2108/2018, 15 December 2018) and restored experimental (ad experimentum) promulgation of the Third Anaphora (Mar Nestorius, 4 August 2018; joint Congregation for the Oriental Churches recognitio 19 June 2018). No encoded unit departures in this slice."
+effect = "Replaces the 2013 trial text of the second anaphora with a definitive text."
 effect_established = false
 
 [[acts]]
@@ -4417,5 +4494,1038 @@ parent_basis = "Decree Prot. No. 0775/2021 and recognitio Prot. N. 248/2004 expr
 act_citation = "cited-externally"
 citation = "Official 544-page 2021 Malayalam Raza Qurbana Taksa PDF pp. 3-8 (authority acts malabar-recognitio-248-2004 & malabar-decree-0775-2021) and Vatican.va Pope Francis letter of 3 July 2021."
 read_from = "not-read"
-effect = "Promulgates the revised Malayalam editio typica (modifying 1989 including the third g'hanta of Addai and Mari), abrogates other Malayalam texts, and mandates uniform celebration mode (versus populum for Word, ad orientem during Anaphora) effective 28 November 2021."
+effect = "Promulgates the revised Malayalam text. The third g'hanta of Addai and Mari is recast and loses the historical introduction to the Institution Narrative that had been taken from Nestorius into the 1986 and 1989 texts; parts of the fourth g'hanta become optional. Other Malayalam texts are abrogated, and one mode of celebration (facing the people for the Word, facing east for the anaphora) applies from 28 November 2021."
 effect_established = false
+
+[[acts]]
+id = "armenian-sis-council-1307"
+line = "armenian-catholic"
+station_kind = "promulgated"
+kind = "synodal-union"
+date = "1307-03-19"
+authority = "Council of Sis under King Leo, executing the programme of the catholicos Gregory"
+instrument = "Constitution of the Council of Sis (19 March 1307)"
+title = "Council of Sis orders water in the chalice and a Trisagion addressed to Christ"
+parents = []
+root_basis = "Earliest conciliar act of union found here that prescribes Eucharistic practice for the Armenian Church; older papal letters are cited in the stage dossier."
+act_citation = "cited-externally"
+citation = "A. Balgy, Historia doctrinae catholicae (Vienna, 1878), pp. 70-71 and appendix VIII pp. 301-312; Petit, DTC 1.2, djvu p. 218."
+read_from = "not-read"
+effect = "Orders a little water in the chalice, 'Christe, qui crucifixus es pro nobis' in the Trisagion, and the Roman dates of the Annunciation, Christmas and the Purification. Applied only in the city of Sis according to Petit. Names no book."
+effect_established = false
+source_url = "https://archive.org/details/HistoriaDoctrinaeCatholicaeInterArme"
+
+[[acts]]
+id = "armenian-adana-council-1316"
+line = "armenian-catholic"
+station_kind = "promulgated"
+kind = "synodal-union"
+date = "1316"
+date_note = "Balgy gives 1316 at p. 73 and 1319 at p. 24."
+authority = "Council of Adana under Constantine and King Oshin"
+instrument = "Constitution of the Council of Adana"
+title = "Council of Adana confirms Sis"
+parents = ["armenian-sis-council-1307"]
+parent_kind = "act-states-it"
+parent_basis = "The Adana constitution re-examines and confirms the decrees of Sis (Balgy pp. 73-74)."
+act_citation = "cited-externally"
+citation = "Balgy pp. 73-74 and appendix IX pp. 313-336; Petit, DTC 1.2, djvu p. 218."
+read_from = "not-read"
+effect = "Confirms the Eucharistic decrees of Sis. Names no book."
+effect_established = false
+source_url = "https://archive.org/details/HistoriaDoctrinaeCatholicaeInterArme"
+
+[[acts]]
+id = "armenian-council-reply-1342"
+line = "armenian-catholic"
+station_kind = "promulgated"
+kind = "synodal-decree"
+date = "1342"
+date_note = "Balgy p. 78 dates a council at Sis that reaffirmed Sis and Adana to 1343; whether it is the same council was not settled."
+authority = "Armenian council replying to Benedict XII"
+instrument = "Reply to the 117 articles"
+title = "Armenian council denies that the epiclesis alone consecrates and admits the Filioque"
+parents = ["armenian-adana-council-1316"]
+parent_kind = "line-order"
+parent_basis = "Next conciliar act on the Eucharist found on this line."
+act_citation = "cited-externally"
+citation = "DTC 2, cols. 696-703 (arts. 32, 66-67, 71, 73); Petit, DTC 1.2, djvu p. 227."
+read_from = "not-read"
+effect = "Answers charges on consecration, the epiclesis in the 'missal of St Athanasius' and water in the chalice. Orders no change of book."
+effect_established = false
+source_url = "https://fr.wikisource.org/wiki/Page:Alfred_Vacant_-_Dictionnaire_de_th%C3%A9ologie_catholique,_1908,_Tome_2.djvu/353"
+
+[[acts]]
+id = "armenian-florence-union-1439"
+line = "armenian-catholic"
+station_kind = "promulgated"
+kind = "papal-bull"
+date = "1439-11-22"
+authority = "Pope Eugene IV with the Council of Florence"
+instrument = "Bull of union with the Armenians (session 8)"
+title = "Florence requires the Creed with the Filioque in Mass and water in the chalice"
+parents = ["armenian-council-reply-1342"]
+parent_kind = "line-order"
+parent_basis = "Next act of union with Rome on this line."
+act_citation = "cited-externally"
+citation = "Council of Florence, session 8, 22 November 1439. Read in English translation; the decree is an act of union, not of a book."
+read_from = "not-read"
+effect = "Creed with 'and the Son' within Mass at least on Sundays and greater feasts; a little water in the chalice; bread leavened or unleavened by each church's custom; fixed dates for six feasts. Names no book."
+effect_established = false
+source_url = "https://www.papalencyclicals.net/councils/ecum17.htm"
+
+[[acts]]
+id = "armenian-lviv-synod-1689"
+line = "armenian-lviv"
+station_kind = "promulgated"
+kind = "synodal-decree"
+date = "1689-10"
+date_note = "Between 10 and 20 October; the day is disputed (p. 23)."
+authority = "Synod of the Armenian Catholic clergy under Archbishop Vartan Hunanian"
+instrument = "Decrees of the Synod of Lviv"
+title = "Synod of Lviv adopts the Theatine changes and orders revised books"
+parents = ["armenian-lviv-theatine-college-1664"]
+parent_kind = "attributed"
+parent_basis = "The synod approved the changes the Theatines had made (Król-Mazur p. 22)."
+act_citation = "cited-externally"
+citation = "R. Król-Mazur, KPK 8 (2016), pp. 22-24 with nn. 39-46."
+read_from = "not-read"
+effect = "Approves the shortened Mass, corrected hymns, aligned Creed and water at the offertory. Rome declined to approve the synod because of its liturgical innovations."
+effect_established = false
+source_url = "https://journals.akademicka.pl/kpk/article/download/107/80/5643"
+
+[[acts]]
+id = "armenian-lviv-propaganda-1712"
+line = "armenian-lviv"
+station_kind = "promulgated"
+kind = "congregation-decree"
+date = "1712"
+authority = "S.C. de Propaganda Fide"
+instrument = "Decision on ritual changes by the archbishop"
+title = "Propaganda forbids further changes without its consent"
+parents = ["armenian-lviv-synod-1689"]
+parent_kind = "attributed"
+parent_basis = "Reaction to the archbishop's continuing changes (Król-Mazur p. 22)."
+act_citation = "cited-externally"
+citation = "Król-Mazur (2016), p. 22."
+read_from = "not-read"
+effect = "Stops the archbishop from altering ritual and ceremonial on his own authority. Changes no text."
+effect_established = false
+source_url = "https://journals.akademicka.pl/kpk/article/download/107/80/5643"
+
+[[acts]]
+id = "armenian-lviv-hosius-1723"
+line = "armenian-lviv"
+station_kind = "promulgated"
+kind = "episcopal-approval"
+date = "1723"
+authority = "Bishop Stanisław Hosius of Kamieniec, visitor for Nuncio Santini"
+instrument = "Visitation of the Armenian metropolis of Lviv"
+title = "Visitor approves all the Lviv liturgical innovations"
+parents = ["armenian-lviv-propaganda-1712"]
+parent_kind = "line-order"
+parent_basis = "Next approval on this line."
+act_citation = "cited-externally"
+citation = "Król-Mazur (2016), p. 25 with nn. 55-56."
+read_from = "not-read"
+effect = "Approves the innovations as a whole. Formal Roman approval was not given; the reforms were tolerated into the twentieth century (pp. 24-25)."
+effect_established = false
+source_url = "https://journals.akademicka.pl/kpk/article/download/107/80/5643"
+
+[[acts]]
+id = "coptic-florence-union-1442"
+line = "alexandrian-coptic"
+station_kind = "promulgated"
+kind = "papal-bull"
+date = "1442-02-04"
+authority = "Pope Eugene IV with the Council of Florence"
+instrument = "Bull of union with the Copts (session 11)"
+title = "Union decree states the Roman form of consecration for the Copts"
+parents = []
+root_basis = "First union of the Copts with Rome in the record; no act connects it with the 1736 printing."
+act_citation = "cited-externally"
+citation = "Council of Florence, session 11, 4 February 1442. Read in English translation; the decree is an act of union, not of a book."
+read_from = "not-read"
+effect = "States the Roman words of consecration, with 'the mystery of faith' and 'for you and for many'. Canonical union / patriarchal erection milestone only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition)."
+effect_established = false
+source_url = "https://www.papalencyclicals.net/councils/ecum17.htm"
+
+[[acts]]
+id = "syriac-catholic-florence-1444"
+line = "west-syriac-catholic"
+station_kind = "promulgated"
+kind = "papal-bull"
+date = "1444-11-30"
+authority = "Pope Eugene IV with the Council of Florence"
+instrument = "Bull of union with the Syrians (session 13)"
+title = "Archbishop Abdala accepts the union for Patriarch Ignatius"
+parents = []
+root_basis = "First union of the West Syrians with Rome in the record; no act connects it with Akhijian in 1662."
+act_citation = "cited-externally"
+citation = "Council of Florence, session 13, 30 November 1444. Read in English translation; the decree is an act of union, not of a book."
+read_from = "not-read"
+effect = "Accepts the decrees already given to Greeks, Armenians and Jacobites. Canonical union / patriarchal erection milestone only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition)."
+effect_established = false
+source_url = "https://www.papalencyclicals.net/councils/ecum17.htm"
+
+[[acts]]
+id = "chaldean-florence-cyprus-1445"
+line = "east-syriac-chaldean"
+station_kind = "promulgated"
+kind = "papal-bull"
+date = "1445-08-07"
+authority = "Pope Eugene IV with the Council of Florence"
+instrument = "Bull of union with the Chaldeans and Maronites of Cyprus (session 14)"
+title = "Chaldeans of Cyprus renounce oil in the Eucharist"
+parents = []
+root_basis = "First union of East Syrians with Rome in the record, 108 years before Sulaqa; no act connects the two."
+act_citation = "cited-externally"
+citation = "Council of Florence, session 14, 7 August 1445. Read in English translation; the decree is an act of union, not of a book."
+read_from = "not-read"
+effect = "Metropolitan Timothy promises never to add oil in the Eucharist; mutual celebration is allowed. Names no book."
+effect_established = false
+source_url = "https://www.papalencyclicals.net/councils/ecum17.htm"
+
+[[acts]]
+id = "maronite-innocent-iii-1215"
+line = "west-syriac-maronite"
+station_kind = "promulgated"
+kind = "papal-bull"
+date = "1215"
+authority = "Pope Innocent III"
+instrument = "Quia divinae sapientiae"
+title = "Innocent III orders Latin vestments for Maronite bishops"
+parents = []
+root_basis = "Earliest papal act found that prescribes Maronite liturgical practice."
+act_citation = "cited-externally"
+citation = "P. Dib, DTC 10.1 col. 38, quoting the bull and its reissue by Alexander IV (1256) and in 1280."
+read_from = "not-read"
+effect = "Orders Latin vesture and insignia and closer conformity to Roman custom. Names no prayer and no book."
+effect_established = false
+source_url = "https://fr.wikisource.org/wiki/Page:Alfred_Vacant_-_Dictionnaire_de_th%C3%A9ologie_catholique,_1908,_Tome_10.1.djvu/26"
+
+[[acts]]
+id = "maronite-florence-cyprus-1445"
+line = "west-syriac-maronite"
+station_kind = "promulgated"
+kind = "papal-bull"
+date = "1445-08-07"
+authority = "Pope Eugene IV with the Council of Florence"
+instrument = "Bull of union with the Chaldeans and Maronites of Cyprus (session 14)"
+title = "Maronites of Cyprus included in the union"
+parents = ["maronite-innocent-iii-1215"]
+parent_kind = "line-order"
+parent_basis = "Next papal act on this line."
+act_citation = "cited-externally"
+citation = "Council of Florence, session 14, 7 August 1445. Read in English translation; the decree is an act of union, not of a book."
+read_from = "not-read"
+effect = "Isaac professes for Bishop Elias of the Maronites; mutual celebration is allowed. Canonical union / patriarchal erection milestone only; establishes no new liturgical book version or altar-book prayer revision (per eastern-eucharistic-books-timeline-v1.toml coverage_definition)."
+effect_established = false
+source_url = "https://www.papalencyclicals.net/councils/ecum17.htm"
+
+[[acts]]
+id = "maronite-qannubin-1580"
+line = "west-syriac-maronite"
+station_kind = "promulgated"
+kind = "patriarchal-synod"
+date = "1580"
+authority = "Maronite synod with the papal envoy Giambattista Eliano SJ"
+instrument = "Synod of Qannubin (1580)"
+title = "First Qannubin synod under a papal envoy"
+parents = ["maronite-florence-cyprus-1445"]
+parent_kind = "line-order"
+parent_basis = "Next act on this line."
+act_citation = "cited-externally"
+citation = "Dib, DTC 10.1 cols. 61-62."
+read_from = "not-read"
+effect = "Follows a papal request for conformity, above all on the Trisagion. The Eucharistic canons were not read."
+effect_established = false
+source_url = "https://fr.wikisource.org/wiki/Page:Alfred_Vacant_-_Dictionnaire_de_th%C3%A9ologie_catholique,_1908,_Tome_10.1.djvu/38"
+
+[[acts]]
+id = "maronite-qannubin-november-1596"
+line = "west-syriac-maronite"
+station_kind = "promulgated"
+kind = "patriarchal-synod"
+date = "1596-11"
+date_note = "3 or 13 November 1596 according to the calendar used."
+authority = "Maronite synod with Girolamo Dandini SJ"
+instrument = "Second Synod of Qannubin (November 1596)"
+title = "Second 1596 synod regulates vestments at the offering"
+parents = ["maronite-synod-qannubin-1596"]
+parent_kind = "attributed"
+parent_basis = "Same legate, same year, second session of synods (Dib cols. 62-63)."
+act_citation = "cited-externally"
+citation = "Dib, DTC 10.1 cols. 62-63; G. Dandini, Missione apostolica (1656), canon I of November 1596."
+read_from = "not-read"
+effect = "Canon I concerns the vestments put on before the offering. Adopts no further book."
+effect_established = false
+source_url = "https://archive.org/details/bub_gb_T5TPhzEBjA4C"
+
+[[acts]]
+id = "maronite-orientation-1992"
+line = "west-syriac-maronite"
+station_kind = "promulgated"
+kind = "synodal-decree"
+date = "1992-06-06"
+authority = "Maronite Patriarchal Synod"
+instrument = "Decision on the direction of celebration (6 June 1992)"
+title = "Synod allows either direction of celebration"
+parents = ["maronite-decree-43-1973"]
+parent_kind = "line-order"
+parent_basis = "Next act on this line; precedes the introduction of 31 July 1992."
+act_citation = "cited-externally"
+citation = "1992 General Introduction, https://www.stmaron.org/qurbono."
+read_from = "not-read"
+effect = "Allows celebration facing east or facing the people, as the local hierarch decides. Changes no text."
+effect_established = false
+source_url = "https://www.stmaron.org/qurbono"
+
+[[acts]]
+id = "maronite-decree-108-2012"
+line = "west-syriac-maronite"
+station_kind = "promulgated"
+kind = "patriarchal-decree"
+date = "2012-08-30"
+effective_date = "2012-11-04"
+authority = "Patriarch Bechara Boutros Rai"
+instrument = "Patriarchal Decree 108/2012"
+title = "English translation of the 2005 book approved"
+parents = ["maronite-decree-1512-2005"]
+parent_kind = "act-states-it"
+parent_basis = "The decree approves a translation of the 2005 edition."
+act_citation = "cited-externally"
+citation = "Decree printed in the front matter of the English Book of Offering (2012)."
+read_from = "not-read"
+effect = "Approves the English translation from 4 November 2012. A translation, not a recension."
+effect_established = false
+source_url = "https://storage.googleapis.com/msgsndr/4i0JNb0UR6ufHm8Td6cd/media/659cd443def5729e659b3923.pdf"
+
+[[acts]]
+id = "malabar-pius-xi-1934"
+line = "east-syriac-malabar"
+station_kind = "promulgated"
+kind = "papal-act"
+date = "1934-12-01"
+authority = "Pope Pius XI"
+instrument = "Decision to restore the East Syriac Pontifical"
+title = "Pius XI refuses a Syriac Roman Pontifical and restores the East Syriac one"
+parents = ["malabar-puttenpalli-1906"]
+parent_kind = "line-order"
+parent_basis = "Next act on this line."
+act_citation = "cited-externally"
+citation = "P. Pallath, Eastern Legal Thought (2023), pp. 13-14."
+read_from = "not-read"
+effect = "Opens the restoration. It concerns the Pontifical, not the Mass book."
+effect_established = false
+source_url = "https://pvpkottayam.in/wp-content/uploads/2024/03/Eastern-Legal-Thought-2023-October.pdf"
+
+[[acts]]
+id = "malabar-pontifical-1939"
+line = "east-syriac-malabar"
+station_kind = "promulgated"
+kind = "papal-approval"
+date = "1939-07-09"
+authority = "Pope Pius XII"
+instrument = "Approval of the East Syriac Pontifical"
+title = "Pius XII approves the restored Pontifical"
+parents = ["malabar-pius-xi-1934"]
+parent_kind = "attributed"
+parent_basis = "Carries out the decision of 1934 (Pallath pp. 13-15)."
+act_citation = "cited-externally"
+citation = "Pallath (2023), pp. 14-15: plenary 3 July 1939, papal approval 9 July 1939, published 1957."
+read_from = "not-read"
+effect = "Approves the Pontifical, printed eighteen years later. Not a Mass book."
+effect_established = false
+source_url = "https://pvpkottayam.in/wp-content/uploads/2024/03/Eastern-Legal-Thought-2023-October.pdf"
+
+[[acts]]
+id = "malabar-directives-1988"
+line = "east-syriac-malabar"
+station_kind = "promulgated"
+kind = "congregation-instruction"
+date = "1988-05-05"
+authority = "Congregation for the Eastern Churches"
+instrument = "Directives on the order of the Syro-Malabar Qurbana"
+title = "Directives between the 1985 Raza and the 1989 text"
+parents = ["malabar-raza-decree-1985"]
+parent_kind = "attributed"
+parent_basis = "Follows the 1985 approval in the same reform (Pallath pp. 28-30)."
+act_citation = "cited-externally"
+citation = "Pallath (2023), pp. 28-30."
+read_from = "not-read"
+effect = "Regulates celebration ahead of the 1989 text."
+effect_established = false
+source_url = "https://pvpkottayam.in/wp-content/uploads/2024/03/Eastern-Legal-Thought-2023-October.pdf"
+
+[[acts]]
+id = "malabar-reservation-lifted-1998"
+line = "east-syriac-malabar"
+station_kind = "promulgated"
+kind = "papal-act"
+date = "1998-01-09"
+authority = "Pope John Paul II"
+instrument = "Revocation of the reservation on the liturgical order"
+title = "Liturgical authority returned to the Syro-Malabar synod"
+parents = ["malabar-taksa-approval-1989"]
+parent_kind = "line-order"
+parent_basis = "Next act on this line."
+act_citation = "cited-externally"
+citation = "Eastern Legal Thought (October 2023), p. 233."
+read_from = "not-read"
+effect = "Ends the reservation of 16 December 1992 on liturgical matters. Changes no text; explains why later books are promulgated by synodal and major archiepiscopal decree."
+effect_established = false
+source_url = "https://pvpkottayam.in/wp-content/uploads/2024/03/Eastern-Legal-Thought-2023-October.pdf"
+
+[[acts]]
+id = "malabar-propria-2005-act"
+line = "east-syriac-malabar"
+station_kind = "promulgated"
+kind = "major-archiepiscopal-decree"
+date = "2005-11-01"
+effective_date = "2005-11-27"
+authority = "Major Archbishop, with recognitio of 10 July 2005"
+instrument = "Decree promulgating the variable prayers"
+title = "Variable prayers of the Qurbana promulgated for trial"
+parents = ["malabar-taksa-approval-1989"]
+parent_kind = "attributed"
+parent_basis = "Completes the 1989 Taksa (Pallath p. 32)."
+act_citation = "cited-externally"
+citation = "Pallath (2023), p. 32."
+read_from = "not-read"
+effect = "Introduces proper prayers through the year."
+effect_established = false
+source_url = "https://pvpkottayam.in/wp-content/uploads/2024/03/Eastern-Legal-Thought-2023-October.pdf"
+
+[[acts]]
+id = "malabar-feast-texts-2009-act"
+line = "east-syriac-malabar"
+station_kind = "promulgated"
+kind = "major-archiepiscopal-decree"
+date = "2009-08-06"
+effective_date = "2009-09-14"
+authority = "Major Archbishop, with recognitio of 2 April 2009"
+instrument = "Decree Prot. No. 622/2009"
+title = "Christmas and Great Week texts promulgated"
+parents = ["malabar-propria-2005-act"]
+parent_kind = "line-order"
+parent_basis = "Next act on this line."
+act_citation = "cited-externally"
+citation = "Recited in decree Prot. No. 0224/2025, front matter of the 2025 Great Week book; Pallath (2023), p. 32."
+read_from = "not-read"
+effect = "Introduces proper rites and abrogates other texts."
+effect_established = false
+source_url = "https://www.syromalabarliturgy.org/assets/uploads/pdfs/af41c-2-great-week-holy-week-2025-edition-book-without-yamaprarthanakal.pdf"
+
+[[acts]]
+id = "malabar-theodore-trial-2013"
+line = "east-syriac-malabar"
+station_kind = "promulgated"
+kind = "major-archiepiscopal-decree"
+date = "2013-07-24"
+effective_date = "2013-08-15"
+authority = "Major Archbishop, with recognitio of 15 December 2012"
+instrument = "Decree Prot. No. 1430/2013"
+title = "Anaphora of Theodore restored for trial"
+parents = ["malabar-taksa-approval-1989"]
+parent_kind = "attributed"
+parent_basis = "Adds a second anaphora to the 1989 Taksa."
+act_citation = "cited-externally"
+citation = "Pallath (2023), p. 33; retrospect in the 2018 Theodore Taksa."
+read_from = "not-read"
+effect = "Returns the second anaphora to official use."
+effect_established = false
+source_url = "https://pvpkottayam.in/wp-content/uploads/2024/03/Eastern-Legal-Thought-2023-October.pdf"
+
+[[acts]]
+id = "malabar-lectionary-2013-act"
+line = "east-syriac-malabar"
+station_kind = "promulgated"
+kind = "major-archiepiscopal-decree"
+date = "2013-10-10"
+effective_date = "2013-12-01"
+authority = "Major Archbishop"
+instrument = "Decree promulgating the lectionary"
+title = "Lectionary in three volumes promulgated"
+parents = ["malabar-taksa-approval-1989"]
+parent_kind = "line-order"
+parent_basis = "Next lectionary act on this line."
+act_citation = "cited-externally"
+citation = "Pallath (2023), pp. 33-34."
+read_from = "not-read"
+effect = "Establishes the reading cycle."
+effect_established = false
+source_url = "https://pvpkottayam.in/wp-content/uploads/2024/03/Eastern-Legal-Thought-2023-October.pdf"
+
+[[acts]]
+id = "malabar-nestorius-trial-2018"
+line = "east-syriac-malabar"
+station_kind = "promulgated"
+kind = "major-archiepiscopal-decree"
+date = "2018-08-04"
+effective_date = "2018-09-08"
+authority = "Major Archbishop, with recognitio of 19 June 2018"
+instrument = "Decree promulgating the Anaphora of Nestorius"
+title = "Anaphora of Nestorius restored for trial"
+parents = ["malabar-theodore-trial-2013"]
+parent_kind = "line-order"
+parent_basis = "Next anaphora act on this line."
+act_citation = "cited-externally"
+citation = "Pallath (2023), p. 34; Nestorius Taksa (2018), front matter."
+read_from = "not-read"
+effect = "Returns the third anaphora to official use. Split from malabar-anaphoras-2018, which merges two decrees."
+effect_established = false
+source_url = "https://pvpkottayam.in/wp-content/uploads/2024/03/Eastern-Legal-Thought-2023-October.pdf"
+
+[[acts]]
+id = "malabar-notice-2024"
+line = "east-syriac-malabar"
+station_kind = "promulgated"
+kind = "synodal-circular"
+date = "2024-06-21"
+effective_date = "2024-07-03"
+authority = "Major Archbishop Raphael Thattil and Apostolic Administrator Bosco Puthur"
+instrument = "Notice Ref. 5/2024"
+title = "Uniform mode insisted on, penalties withheld on a condition"
+parents = ["malabar-uniform-decree-2021"]
+parent_kind = "act-states-it"
+parent_basis = "The notice applies the 2021 uniform-mode decision."
+act_citation = "cited-externally"
+citation = "Ernakulam Missam, July 2024, pp. 11-13 (page images)."
+read_from = "page-image"
+effect = "Sets the 2021 mode as the only mode from 3 July 2024 in Ernakulam-Angamaly, without penalty where one uniform Qurbana is celebrated on Sundays and days of obligation. Changes no text."
+effect_established = false
+source_url = "https://ernakulamarchdiocese.org/assets/uploads/documents/MGh3YXdMLzBGNTlpaGVMN1NnQi9FK1h0cUVDcTV6R0NmZXdUTVlseW1yZz0.pdf"
+
+[[acts]]
+id = "malabar-great-week-2025"
+line = "east-syriac-malabar"
+station_kind = "promulgated"
+kind = "major-archiepiscopal-decree"
+date = "2025-03-25"
+effective_date = "2025-04-13"
+authority = "Major Archbishop Raphael Thattil"
+instrument = "Decree Prot. No. 0224/2025"
+title = "Great Week texts revised"
+parents = ["malabar-feast-texts-2009-act"]
+parent_kind = "act-states-it"
+parent_basis = "The decree recites and revises Prot. No. 622/2009."
+act_citation = "cited-externally"
+citation = "2025 Great Week book, front matter."
+read_from = "not-read"
+effect = "Conforms the 2009 texts to the 2021 Taksa and the 2023 Hours."
+effect_established = false
+source_url = "https://www.syromalabarliturgy.org/assets/uploads/pdfs/af41c-2-great-week-holy-week-2025-edition-book-without-yamaprarthanakal.pdf"
+
+[[acts]]
+id = "malabar-circular-3-2025"
+line = "east-syriac-malabar"
+station_kind = "promulgated"
+kind = "synodal-circular"
+date = "2025-06-26"
+effective_date = "2025-07-03"
+authority = "Major Archbishop Raphael Thattil and Vicar Joseph Pamplany"
+instrument = "Circular 3/2025"
+title = "Settlement in Ernakulam-Angamaly"
+parents = ["malabar-notice-2024"]
+parent_kind = "act-states-it"
+parent_basis = "The circular cites Ref. 5/2024 and continues it."
+act_citation = "cited-externally"
+citation = "Ernakulam Missam, July 2025, pp. 11-14 (page images)."
+read_from = "page-image"
+effect = "Requires one uniform Qurbana on Sundays and days of obligation in each parish; the existing order otherwise continues and satisfies the obligation until the Synod decides. Changes no text."
+effect_established = false
+source_url = "https://ernakulamarchdiocese.org/assets/uploads/documents/19b04ace0c5ca26f5356077545dd0d08.pdf"
+
+[[acts]]
+id = "malabar-synod-2026"
+line = "east-syriac-malabar"
+station_kind = "promulgated"
+kind = "synodal-decree"
+date = "2026-08-28"
+authority = "Synod of Bishops of the Syro-Malabar Church"
+instrument = "Synodal minute of 28 August 2026, transmitted by letter Prot. No. 0639/2026 of 10 September 2026"
+title = "Synod keeps the Ernakulam-Angamaly provision until a date it will set"
+parents = ["malabar-circular-3-2025"]
+parent_kind = "act-states-it"
+parent_basis = "The letter reaffirms the special provision of 2025."
+act_citation = "cited-externally"
+citation = "Ernakulam Missam, November 2026, p. 9 (page image)."
+read_from = "page-image"
+effect = "Continues the 2025 provision for this archeparchy alone. Changes no text."
+effect_established = false
+source_url = "https://ernakulamarchdiocese.org/assets/uploads/documents/e3794d0ab85e0affe8dd8c6874f2aa9e.pdf"
+
+[[acts]]
+id = "malankara-english-2023"
+line = "west-syriac-malankara"
+station_kind = "promulgated"
+kind = "episcopal-approval"
+date = "2023-08-15"
+date_note = "Date of publication; the approval itself is undated."
+authority = "Bishop Philipos Mar Stephanos"
+instrument = "Approval printed in The Order of the Holy Qurbono (2023)"
+title = "English Qurbono approved for private use in the eparchy of the USA and Canada"
+parents = ["malankara-synod-taksa-2006-2007"]
+parent_kind = "book-states-it"
+parent_basis = "The introduction names the 2007 Malayalam Takso as the book of nine anaphoras from which six are given."
+act_citation = "cited-externally"
+citation = "Imprint page and introduction p. ii of the 2023 book."
+read_from = "not-read"
+effect = "English text of six of the nine anaphoras of 2007."
+effect_established = false
+source_url = "https://archive.malankaralibrary.com/ImageUpload/258457d35ed706e153ca5ee7ab629a09.pdf"
+
+[[acts]]
+id = "greek-florence-laetentur-caeli-1439"
+line = "byzantine-roman-greek"
+station_kind = "promulgated"
+kind = "conciliar-decree"
+date = "1439-07-06"
+authority = "Pope Eugene IV and the Council of Florence"
+instrument = "Decree Laetentur caeli"
+title = "Council of Florence: the Filioque is lawful and each Church keeps its own bread"
+parents = []
+root_basis = "The earliest act on this line. It is not joined to the printing of 1526 because no book was found that carries it out."
+act_citation = "cited-externally"
+citation = "Council of Florence, session 6, Laetentur caeli, 6 July 1439."
+read_from = "not-read"
+effect = "Declares that the words “and from the Son” were lawfully and reasonably added to the Creed, and that leavened and unleavened bread are both valid, each priest following his own Church. Orders no change to any book."
+effect_established = false
+source_url = "https://www.papalencyclicals.net/councils/ecum17.htm"
+
+[[acts]]
+id = "italo-melfi-1284"
+line = "byzantine-italo-albanian"
+station_kind = "promulgated"
+kind = "synodal-decree"
+date = "1284-03-28"
+authority = "Cardinal Gerard of Sabina, legate, and the Synod of Melfi"
+instrument = "Constitutions of the Synod of Melfi"
+title = "Synod of Melfi makes the Filioque obligatory for Italo-Greeks"
+parents = []
+root_basis = "Earliest located act on the Creed for the Greek rite in Italy."
+act_citation = "cited-externally"
+citation = "Synod of Melfi, 28 March 1284; P. Herde, Rivista di Storia della Chiesa in Italia 21 (1967), pp. 46–47, cited by Parenti, n. 38."
+read_from = "not-read"
+effect = "The Creed: the Filioque must be said by the Italo-Byzantine churches."
+effect_established = false
+source_url = "https://www.orientecristiano.it/risorse/lo-spazio-della-liturgia/2642-ancora-una-liturgia-dimenticata-il-rito-italo-bizantino.html"
+
+[[acts]]
+id = "italo-urban-v-1370"
+line = "byzantine-italo-albanian"
+station_kind = "promulgated"
+kind = "papal-letter"
+date = "1370-06-03"
+authority = "Pope Urban V"
+instrument = "Letters to Giacomo d'Itri, 3 June and 11 August 1370"
+title = "Urban V orders the Greek liturgical books of southern Italy corrected"
+parents = ["italo-melfi-1284"]
+parent_kind = "line-order"
+parent_basis = "Second located act on this line; no text link between the two is claimed."
+act_citation = "cited-externally"
+citation = "Letters of 3 June and 11 August 1370, ed. Tăutu, pp. 331 and 350, cited by Parenti, n. 39."
+read_from = "not-read"
+effect = "The Eucharistic prayer above all is to be corrected. Parenti identifies the passage as the epiclesis after the words of institution."
+effect_established = false
+source_url = "https://www.orientecristiano.it/risorse/lo-spazio-della-liturgia/2642-ancora-una-liturgia-dimenticata-il-rito-italo-bizantino.html"
+date_note = "Two letters; the first is used as the date."
+
+[[acts]]
+id = "italo-gregory-xi-1371"
+line = "byzantine-italo-albanian"
+station_kind = "promulgated"
+kind = "papal-letter"
+date = "1371-04-21"
+authority = "Pope Gregory XI"
+instrument = "Letter of 21 April 1371"
+title = "Gregory XI confirms the correction and orders words struck from the Canon"
+parents = ["italo-urban-v-1370"]
+parent_kind = "act-states-it"
+parent_basis = "Confirms the measures of his predecessor, as reported by Parenti."
+act_citation = "cited-externally"
+citation = "Letter of 21 April 1371, cited by Parenti, n. 40."
+read_from = "not-read"
+effect = "Words added to the Canon of the Greek liturgy are to be struck out at once."
+effect_established = false
+source_url = "https://www.orientecristiano.it/risorse/lo-spazio-della-liturgia/2642-ancora-una-liturgia-dimenticata-il-rito-italo-bizantino.html"
+
+[[acts]]
+id = "ruthenian-chapter-1661"
+line = "byzantine-ruthenian-ukrainian"
+station_kind = "promulgated"
+kind = "chapter-decree"
+date = "1661"
+authority = "14th general chapter of the Basilians, Zhyrovychi"
+instrument = "Acts of the 14th general chapter"
+title = "Basilian chapter orders the pope named aloud at the Great Entrance"
+parents = ["ruthenian-synod-of-brest-1596"]
+parent_kind = "line-order"
+parent_basis = "Next located act on the text after the union; Raes does not derive it from Brest."
+act_citation = "cited-externally"
+citation = "Capitulorum volumen, cited by Raes, OCP 8 (1942), p. 99."
+read_from = "not-read"
+effect = "The pope is commemorated aloud at the Great Entrance and in the other offices."
+effect_established = false
+source_url = "https://archive.org/details/orientalia-christiana-periodica_1942_8"
+
+[[acts]]
+id = "ruthenian-chapter-1667"
+line = "byzantine-ruthenian-ukrainian"
+station_kind = "promulgated"
+kind = "chapter-decree"
+date = "1667"
+authority = "17th general chapter of the Basilians, Vilnius, at the order of Metropolitan Havryil Kolenda"
+instrument = "Acts of the 17th general chapter"
+title = "Basilian chapter makes the Filioque a rule in the Creed"
+parents = ["ruthenian-chapter-1661"]
+parent_kind = "line-order"
+parent_basis = "Later chapter of the same order; the two decisions concern different texts."
+act_citation = "cited-externally"
+citation = "Raes, OCP 8 (1942), p. 99; Huculak 1990, p. 296, nn. 45–46."
+read_from = "not-read"
+effect = "The Filioque is to be added to the Creed; Kolenda's horologion of 1670 prints it."
+effect_established = false
+source_url = "https://osbm.info/wp-content/uploads/2022/11/47.-Huculak-D.-L.-The-Divine-Liturgy-of-St.-John-Chrysostom-in-the-Kievan-Metr.-Province-1596-1839-cjm.pdf"
+
+[[acts]]
+id = "ruthenian-pochaiv-1778"
+line = "byzantine-ruthenian-ukrainian"
+station_kind = "printed"
+kind = "printing"
+date = "1778"
+printing = "1778-pochaiv-liturgikon"
+title = "Pochaiv Liturgikon with a reworded anaphora and rubrics closer to the Greek"
+parents = ["ruthenian-vilnius-1692"]
+parent_kind = "attributed"
+parent_basis = "Raes says the Liturgikon was reprinted many times after 1692 and Zamość, the same in substance, until the turn of 1778."
+act_citation = "none-claimed"
+distinct_edition_basis = "New rubrics after Benedict XIV's Euchologion, a second text of the Cherubic hymn, and new wording at the memorial and the epiclesis; distinct from Pochaiv 1734."
+citation = "Леитургіконъ или Служебникъ (Pochaiv, 1778), title and ff. 159r, 160v–165r; Raes, OCP 8 (1942), pp. 105–106."
+read_from = "page-image"
+effect = "Against 1734: the memorial and the epiclesis are reworded and the choir's answer before the anaphora is the long one. The title names the blessing of Bishops Rudnicki and Stecki."
+effect_established = false
+source_url = "https://archive.org/details/sluzebnik_1778"
+
+[[acts]]
+id = "ruthenian-vilnius-1692"
+line = "byzantine-ruthenian-ukrainian"
+station_kind = "printed"
+kind = "printing"
+date = "1692"
+printing = "1692-vilnius-liturgikon"
+title = "Vilnius Liturgikon of Metropolitan Cyprian Zhokhovsky"
+parents = ["ruthenian-chapter-1667"]
+parent_kind = "attributed"
+parent_basis = "Prints what the chapters of 1661 and 1667 ordered (Huculak 1990, p. 296, n. 46)."
+act_citation = "none-claimed"
+distinct_edition_basis = "A full missal with proper texts, new rubrics and a changed Creed and Great Entrance; distinct from the Mamonych book of 1617."
+citation = "Литургиконъ или Служебникъ (Vilnius, 1692), ff. 90r, 91v, 92r–94r, 96r–97r; Raes, OCP 8 (1942), pp. 100–102."
+read_from = "page-image"
+effect = "Against 1617: the Filioque and the pope's name are in; the hot water is out; the words of institution stand in large type; the hands are washed before the fraction."
+effect_established = false
+source_url = "https://archive.org/details/1692_20250315"
+date_note = "The part issued at Suprasl with a colophon of 1695 is recorded separately as ruthenian-vilnius-suprasl-1695."
+
+[[acts]]
+id = "melkite-clement-xi-zeon-1716"
+line = "byzantine-melkite"
+station_kind = "promulgated"
+kind = "papal-reply"
+date = "1716"
+authority = "Pope Clement XI"
+instrument = "Reply to Euthymius, Archbishop of Tyre and Sidon"
+title = "Clement XI: the hot water is not to be forbidden to the Melkites"
+parents = []
+root_basis = "Earliest located papal act on the text or order of the Melkite liturgy."
+act_citation = "cited-externally"
+citation = "Reported by Benedict XIV, Allatae sunt § 26."
+read_from = "not-read"
+effect = "The Melkites of Syria and Palestine keep the rite of pouring warm water into the chalice after the consecration."
+effect_established = false
+source_url = "https://www.papalencyclicals.net/ben14/b14allat.htm"
+
+[[acts]]
+id = "melkite-benedict-xiii-zeon-1729"
+line = "byzantine-melkite"
+station_kind = "promulgated"
+kind = "papal-reply"
+date = "1729-03-31"
+authority = "Pope Benedict XIII"
+instrument = "Reply to Cyril, Greek Patriarch of Antioch, 31 March 1729"
+title = "Benedict XIII gives the same answer on the hot water to Patriarch Cyril"
+parents = ["melkite-clement-xi-zeon-1716"]
+parent_kind = "attributed"
+parent_basis = "Benedict XIV says the answer was similar to that of 1716."
+act_citation = "cited-externally"
+citation = "Reported by Benedict XIV, Allatae sunt § 26."
+read_from = "not-read"
+effect = "The hot water is kept. Nine years earlier the synod of Zamość had abolished it for the Ruthenians."
+effect_established = false
+source_url = "https://www.papalencyclicals.net/ben14/b14allat.htm"
+
+[[acts]]
+id = "ruthenian-lviv-synod-1891"
+line = "byzantine-ruthenian-ukrainian"
+station_kind = "promulgated"
+kind = "synodal-decree"
+date = "1891"
+authority = "Provincial Synod of Lviv"
+instrument = "Title V of the synod of Lviv"
+title = "Provincial synod of Lviv orders changes to the Liturgikon"
+parents = ["ruthenian-synod-of-zamosc-1720"]
+parent_kind = "line-order"
+parent_basis = "Next provincial synod in this line that legislated on the liturgy."
+act_citation = "cited-externally"
+citation = "Raes, OCP 8 (1942), pp. 110–115, quoting the Latin acts; not read in the acts themselves."
+read_from = "not-read"
+effect = "Drops the remembrance of the angels and the formula of the particle for the living, keeps only the older Cherubic hymn, orders bells at the Sanctus and the consecrations, and has the priest say the litanies silently."
+effect_established = false
+source_url = "https://archive.org/details/orientalia-christiana-periodica_1942_8"
+
+[[acts]]
+id = "ruthenian-lviv-1929"
+line = "byzantine-ruthenian-ukrainian"
+station_kind = "printed"
+kind = "printing"
+date = "1929"
+printing = "1929-lviv-liturgikon"
+title = "Lviv Liturgikon issued by Metropolitan Sheptytsky"
+parents = ["ruthenian-lviv-1905"]
+parent_kind = "attributed"
+parent_basis = "Raes describes it as the answer of those who were not content with the book of 1905."
+act_citation = "none-claimed"
+distinct_edition_basis = "Folio book with a new order and spelling; Raes treats it apart from the editions of 1905 and 1930."
+citation = "Литургикон (Lviv, 1929); Raes, OCP 8 (1942), pp. 115–117."
+read_from = "page-image"
+effect = "Against 1905: greeting before the Gospel, no emperor, communion of the deacon, two phrases of the anaphora reworded, washing before the fraction in parentheses."
+effect_established = false
+source_url = "https://archive.org/details/sluzebnik-1929"
+
+[[acts]]
+id = "ruthenian-principles-1938"
+line = "byzantine-ruthenian-ukrainian"
+station_kind = "promulgated"
+kind = "dicastery-plenary"
+date = "1938-01-10"
+authority = "Sacred Congregation for the Eastern Church; approved by Pope Pius XI"
+instrument = "Plenary meeting of 10 January 1938, approved in audience on 15 January 1938"
+title = "Cardinals set general principles for the Ruthenian books"
+parents = ["ruthenian-rome-conference-1929"]
+parent_kind = "act-states-it"
+parent_basis = "The circular says the bishops' conferences of 1927, 1929 and 1932 put the question to the Holy See."
+act_citation = "cited-externally"
+citation = "Circular of 10 September 1941, Prot. N. 1219/28, in OCP 8 (1942), pp. 136–137."
+read_from = "ocr-only"
+effect = "Sets general principles without ruling on the disputed points, hands the work to a commission, allows existing texts for the time being and forbids new editions without leave."
+effect_established = false
+source_url = "https://archive.org/details/orientalia-christiana-periodica_1942_8"
+
+[[acts]]
+id = "pittsburgh-parma-1970"
+line = "byzantine-ruthenian-pittsburgh"
+station_kind = "promulgated"
+kind = "eparchial-letter"
+date = "1970-04-08"
+authority = "Bishop Emil Mihalik of Parma"
+instrument = "Letter of 8 April 1970"
+title = "Bishop of Parma promulgates the Ordo celebrationis for his eparchy"
+parents = ["pittsburgh-english-1964"]
+parent_kind = "attributed"
+parent_basis = "Keleher says the letter mandates the translation approved in 1964."
+act_citation = "cited-externally"
+citation = "Keleher, Studies on the Byzantine Liturgy 1, p. 37; Metropolitan Cantor Institute, The New Service Books."
+read_from = "not-read"
+effect = "Mandates the Ordo celebrationis and the English text. Keleher says the text is that of 1965; the Cantor Institute counts a Parma text of 1970."
+effect_established = false
+source_url = "https://www.byzcath.org/etc/Keleher-Studies-Byz-Liturgy-1.pdf"
+
+[[acts]]
+id = "pittsburgh-passaic-1996"
+line = "byzantine-ruthenian-pittsburgh"
+station_kind = "promulgated"
+kind = "eparchial-promulgation"
+date = "1996"
+authority = "Bishop of Passaic"
+instrument = "Promulgation of 1996 (instrument not located)"
+title = "Eparchy of Passaic promulgates its own text of the Divine Liturgy"
+parents = ["pittsburgh-english-1964"]
+parent_kind = "attributed"
+parent_basis = "The Cantor Institute says all the earlier texts were based on the translation of 1964."
+act_citation = "not-found"
+citation = "Metropolitan Cantor Institute, The New Service Books."
+read_from = "not-read"
+effect = "A separate text in use in Passaic until 2007; its wording is not known here."
+effect_established = false
+source_url = "https://mci.archpitt.org/NewServiceBooks.html"
+act_citation_note = "The Cantor Institute states that a text was promulgated in Passaic in 1996 but names no decree, number or day."
+act_citation_scope = "Searched: the two Metropolitan Cantor Institute pages on the new service books, Keleher 2006, and web searches on 23 December 2026."
+
+[[acts]]
+id = "melkite-prayers-aloud-1970"
+line = "byzantine-melkite"
+station_kind = "promulgated"
+kind = "synodal-decree"
+date = "1970"
+authority = "Holy Synod of the Melkite Greek Catholic Church"
+instrument = "Synodal decree of 1970"
+title = "Melkite synod lists the prayers to be said aloud"
+parents = ["melkite-synodal-reforms-1969"]
+parent_kind = "line-order"
+parent_basis = "Next synodal decree on the same subject, quoted together with that of 1969."
+act_citation = "cited-externally"
+citation = "Patriarch Gregorios III, Letter on the Liturgy, practical rules."
+read_from = "not-read"
+effect = "The prayer of the antiphon, that before the Gospel, both opening parts of the anaphora and the prayers before and after communion are said aloud; a deep prostration follows the epiclesis."
+effect_established = false
+source_url = "https://melkitepat.org/eng/gregorios/view/Letter-on-the-Liturgy"
+
+[[acts]]
+id = "melkite-experimental-decree-1991"
+line = "byzantine-melkite"
+station_kind = "promulgated"
+kind = "patriarchal-decree"
+date = "1991"
+authority = "Patriarch Maximos V"
+instrument = "Patriarchal decree of 1991"
+title = "Patriarch Maximos V orders the use of the trial book"
+parents = ["melkite-prayers-aloud-1970"]
+parent_kind = "line-order"
+parent_basis = "Next located act on the text."
+act_citation = "cited-externally"
+citation = "Patriarch Gregorios III, Letter on the Liturgy, Preface § 3."
+read_from = "not-read"
+effect = "Orders bishops, clergy and people to use the new book. The Letter dates the trial text itself to 1992."
+effect_established = false
+source_url = "https://melkitepat.org/eng/gregorios/view/Letter-on-the-Liturgy"
+
+[[acts]]
+id = "melkite-definitive-approval-2001"
+line = "byzantine-melkite"
+station_kind = "promulgated"
+kind = "synodal-approval"
+date = "2001"
+authority = "Holy Synod of the Melkite Greek Catholic Church"
+instrument = "Synodal approval of 2001"
+title = "Melkite synod definitively approves the Divine Liturgy book"
+parents = ["melkite-experimental-decree-1991"]
+parent_kind = "attributed"
+parent_basis = "The Letter says the synod agreed definitively to the text tried since 1992."
+act_citation = "cited-externally"
+citation = "Patriarch Gregorios III, Letter on the Liturgy, Preface § 2 and practical rules."
+read_from = "not-read"
+effect = "Approves the trial text definitively and lays down that the prayers, above all the anaphora, are generally said aloud."
+effect_established = false
+source_url = "https://melkitepat.org/eng/gregorios/view/Letter-on-the-Liturgy"
+
+[[acts]]
+id = "slovak-approval-1985"
+line = "byzantine-slovak"
+station_kind = "promulgated"
+kind = "episcopal-approval"
+date = "1985-08-27"
+authority = "Ján Hirka, Apostolic Administrator of Prešov"
+instrument = "Approval no. 800/85 of 27 August 1985"
+title = "Slovak Liturgikon approved as the only binding text"
+parents = ["slovak-liturgikon-1976"]
+parent_kind = "attributed"
+parent_basis = "Boháč says the approved text is a revised and restyled form of the previous Slovak Liturgikon."
+act_citation = "cited-externally"
+citation = "Boháč, Theologos 2014/2, p. 118."
+read_from = "not-read"
+effect = "Makes the Slovak book printed in 1986 binding for all."
+effect_established = false
+source_url = "https://www.unipo.sk/public/files/GTF/2014/Theologos/Theologos2014_2.pdf"
+
+[[acts]]
+id = "slovak-liturgikon-1986"
+line = "byzantine-slovak"
+station_kind = "printed"
+kind = "printing"
+date = "1986"
+printing = "1986-slovak-liturgikon"
+title = "Slovak Liturgikon with the three liturgies"
+parents = ["slovak-approval-1985"]
+parent_kind = "book-states-it"
+parent_basis = "The book carries approval no. 800/85, as reported by Boháč."
+act_citation = "none-claimed"
+distinct_edition_basis = "First Slovak book with all three liturgies; new wording in the anaphora; distinct from the 80-page book of 1976."
+citation = "Gréckokatolícky liturgikon (Trnava, 1986), pp. 7–49 and 36, quoted by Boháč, Theologos 2014/2, pp. 118–124."
+read_from = "not-read"
+effect = "Institution: “sa obetuje za vás” and “za všetkých”. Epiclesis in the past tense. The Creed is said only on Sundays and feasts. Later forbidden by the Holy See."
+effect_established = false
+source_url = "https://www.unipo.sk/public/files/GTF/2014/Theologos/Theologos2014_2.pdf"
+
+[[acts]]
+id = "ukrainian-synodal-english-1988"
+line = "byzantine-ruthenian-ukrainian"
+station_kind = "printed"
+kind = "printing"
+date = "1988"
+printing = "1988-ukrainian-synodal-english"
+title = "Bilingual Divine Liturgy of the synod of the Ukrainian Catholic hierarchy"
+parents = []
+root_basis = "Neither the book from which it was translated nor its decree was located."
+act_citation = "none-claimed"
+distinct_edition_basis = "Catalogued as a separate Ukrainian and English edition of 291 pages."
+citation = "Open Library OL2411128M (also OL21959667M and OL44649981M)."
+read_from = "not-read"
+effect = "Known only from catalogue records; its text and official standing are not established here."
+effect_established = false
+source_url = "https://openlibrary.org/books/OL2411128M"
+
+[[acts]]
+id = "eastern-instruction-1996"
+line = "eastern-common-holy-see"
+station_kind = "promulgated"
+kind = "dicastery-instruction"
+date = "1996-01-06"
+authority = "Congregation for the Eastern Churches"
+instrument = "Instruction for Applying the Liturgical Prescriptions of the Code of Canons of the Eastern Churches"
+title = "Instruction on applying the liturgical rules of the Eastern Code"
+parents = []
+root_basis = "First act on this line; it applies the Eastern Code of 1990, which is not recorded in this slice."
+act_citation = "cited-externally"
+citation = "Instruction of 6 January 1996, nn. 24, 54, 59 and 67."
+read_from = "not-read"
+effect = "Calls for a return to ancestral traditions; asks for study of saying the anaphora aloud (n. 54); requires communion in both kinds (n. 59); says the hot water, dropped in some Greek Catholic Churches, should be restored (n. 67)."
+effect_established = false
+source_url = "https://www.vatican.va/roman_curia/congregations/orientchurch/Istruzione/pdf/istruzione_inglese.pdf"
+
+[[acts]]
+id = "russian-modern-2013"
+line = "byzantine-russian"
+station_kind = "promulgated"
+kind = "dicastery-approval"
+date = "2013-10-02"
+authority = "Congregation for the Eastern Churches"
+instrument = "Approval ad experimentum of 2 October 2013"
+title = "Modern Russian text of two liturgies approved for five years"
+parents = ["russian-harbin-1928"]
+parent_kind = "line-order"
+parent_basis = "Next located Holy See act for Russian Catholics on this line."
+act_citation = "cited-externally"
+citation = "Holy See register of approved Eastern liturgical texts, entry of 2 October 2013."
+read_from = "not-read"
+effect = "Allows the modern Russian version of the liturgies of Chrysostom and Basil for five years. No later act was found."
+effect_established = false
+source_url = "https://press.vatican.va/roman_curia/congregations/orientchurch/documents/rc_con_corient_doc_20070601_liturgical-texts_it.html"
+
+[[acts]]
+id = "czech-chrysostom-2006"
+line = "byzantine-czech"
+station_kind = "promulgated"
+kind = "dicastery-approval"
+date = "2006-07-15"
+authority = "Congregation for the Eastern Churches"
+instrument = "Approval of 15 July 2006"
+title = "Updated Czech text of the Chrysostom liturgy approved"
+parents = []
+root_basis = "Only located act for the Czech text."
+act_citation = "cited-externally"
+citation = "Holy See register of approved Eastern liturgical texts, entry of 15 July 2006."
+read_from = "not-read"
+effect = "Approves an updated Czech translation; the earlier one was not identified."
+effect_established = false
+source_url = "https://press.vatican.va/roman_curia/congregations/orientchurch/documents/rc_con_corient_doc_20070601_liturgical-texts_it.html"

@@ -14,21 +14,25 @@ const ctx = {calendar: ordinary.calendar, mass: mass.key, form_id: 'main', full:
 const copy = (one) => JSON.parse(JSON.stringify(one));
 const checks = [];
 function test(name, run) { run(); checks.push(name); }
-const unknown = mass.propers[11];
-assert.equal(unknown.name, 'Gospel (alterum in Communi plurimorum Martyrum)');
-const marker = unknown.appointment_applicability;
+// No held Common still stops, so a technical row stands for an unread rule.
+const marker = {state: 'unresolved', reason: 'foreign-source-applicability', source_edition: 'roman-1962',
+  target_edition: ordinary.calendar, basis: 'Technical unread source condition.'};
+const unknown = {name: 'Gospel (technical undeclared reading)', form_id: 'main',
+  text: 'Technical held body.', appointment_applicability: copy(marker)};
+const marked = {...mass, propers: [...mass.propers, unknown]};
 const shown = ordinary.sections.flatMap((section) => section.elements.map((element) => ({section, element})));
 const seating = S.seats(ordinary, shown);
-test('actual marked standalone retains raw words and an unknown target seat without an alias', () => {
-  const before = JSON.stringify(mass);
-  const result = S.validateProperSeating(ordinary, mass.propers, ctx);
-  assert.equal(result.candidates, mass.propers.length);
-  const notice = result.diagnostics.find((one) => one.sourceIndex === 11);
+test('a marked row beside an actual Common retains raw words and an unknown target seat without an alias', () => {
+  const before = JSON.stringify(marked);
+  const result = S.validateProperSeating(ordinary, marked.propers, ctx);
+  assert.equal(result.candidates, marked.propers.length);
+  assert.equal(result.diagnostics.length, 1);
+  const notice = result.diagnostics.find((one) => one.sourceIndex === mass.propers.length);
   assert.deepEqual(notice.target_seat, {state: 'unknown', reason: 'not-declared-in-target-ordinary'});
   assert.equal(notice.source_edition, marker.source_edition);
   assert.equal(notice.target_edition, ordinary.calendar);
   assert.equal(S.usableSlotOf(seating, unknown.name), -1);
-  assert.equal(JSON.stringify(mass), before);
+  assert.equal(JSON.stringify(marked), before);
 });
 test('missing, inherited, malformed or wrong-edition markers cannot authorize an unclaimed target row', () => {
   const variants = [

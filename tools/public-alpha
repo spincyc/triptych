@@ -194,6 +194,7 @@ READING_PLAN_ICS_PAGES = {
 }
 READING_PLAN_BROWSER_PAGES = ("scripture/index.html", "scripture/track.html")
 CALENDAR_ICS_SCRIPT_ASSET = "assets/calendar-ics.js"
+PROPERS_TABLE_SCRIPT_ASSET = "assets/propers-table.js"
 
 # The browser resolves bibles.json, structure/<kind>/<id>.json and
 # <edition>/chapters/<BookToken>/<n>.json against one configurable root, so the
@@ -414,6 +415,10 @@ SITE_FONT_ASSETS = {
 BIBLE_FRAGMENT_DIRECTORY = "chapters"
 BIBLE_BOOK_PACK_DIRECTORY = "books"
 BIBLE_BOOK_PACK_SCHEMA = "triptych-bible-book-pack/v1"
+# A Mass reads a few verses from three or four books; a whole Psalter for one
+# Introit is eight times the bytes. Ten chapters a pack keeps the file count low.
+BIBLE_PACK_MODE = "chapter-group-gzip"
+BIBLE_PACK_CHAPTERS = 10
 BIBLE_ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 BOOK_TOKEN_RE = re.compile(r"^[0-9A-Za-z]+$")
 
@@ -621,12 +626,22 @@ def planned_tag(tag: str) -> str:
 
 
 def mark_planned_tags(content: str, tag: str) -> str:
-    """Render each planned token in a chrome page's text as the planned tag."""
+    """Render each planned token in a chrome page's text as the planned tag.
+
+    Empty `<td class="catalogue-absent">` cells carry an absent-edition status
+    for a work that has no edition in any language and stay muted italic text
+    rather than cross-language planned pills.
+    """
     token = site_strings(tag)["planned"]
     pattern = re.compile(r"(?<![\w-])" + re.escape(token) + r"(?![\w-])")
     replacement = planned_tag(tag)
-    # Text between tags only: never an attribute, a code span or a block.
-    parts = re.split(r"(<pre\b.*?</pre>|<code\b.*?</code>|<[^>]+>)", content, flags=re.DOTALL)
+    # Text between tags only: never an attribute, a code span, a block, or an
+    # absent catalogue cell.
+    parts = re.split(
+        r'(<pre\b.*?</pre>|<code\b.*?</code>|<td\b[^>]*\bclass="[^"]*\bcatalogue-absent\b[^"]*"[^>]*>.*?</td>|<[^>]+>)',
+        content,
+        flags=re.DOTALL,
+    )
     return "".join(part if index % 2 else pattern.sub(replacement, part)
                    for index, part in enumerate(parts))
 
@@ -2614,14 +2629,15 @@ def projected_encyclicals_catalogue(
 
 
 def projected_bible_manifest(relative: str, source: Path) -> str | None:
-    """Advertise packed per-book Bible transport in the served bibles.json."""
+    """Advertise packed Bible transport in the served bibles.json."""
     if relative != (SITE_DATA_ROOT / "bibles.json").as_posix():
         return None
     manifest = load_json_file(source, relative)
     if not isinstance(manifest, dict) or not isinstance(manifest.get("bibles"), list):
         raise ReleaseError(f"{relative} must hold a 'bibles' list")
     projected = dict(manifest)
-    projected["chapter_pack_mode"] = "book-gzip"
+    projected["chapter_pack_mode"] = BIBLE_PACK_MODE
+    projected["chapter_pack_size"] = BIBLE_PACK_CHAPTERS
     return json.dumps(projected, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n"
 
 
@@ -3068,7 +3084,10 @@ class _MissalBibliography:
         if not isinstance(payload, dict) or not isinstance(payload.get("calendar"), str):
             return public
         calendar = payload["calendar"]
-        ordinary = parts == ("structure", "ordinary", calendar + ".json")
+        ordinary = parts in {
+            ("structure", "ordinary", calendar + ".json"),
+            ("structure", "ordinary", calendar + ".json.gz"),
+        }
         monolith = parts in {
             ("structure", "propers", calendar + ".json"),
             ("structure", "propers", calendar + ".json.gz"),
@@ -3174,9 +3193,14 @@ class _MissalBibliography:
                                           any(target["role"] in roles and target["occurrence"] == occurrences[place]
                                               for target in link["proper_targets"])]
                             if field == "source_consultation":
+                                # A borrowed part carries the note of the Mass it is taken from.
+                                owners = [(key, proper.get("name"))]
+                                if donor and donor.get("mass") in source_masses:
+                                    owners.append((donor["mass"], donor.get("proper")))
                                 appointments = [(p["notes"], f"#page={p['consultation_page']}")
-                                                for p in source_masses[key].get("propers", [])
-                                                if p.get("name") == proper.get("name") and "consultation_page" in p]
+                                                for owner_key, name in owners
+                                                for p in source_masses[owner_key].get("propers", [])
+                                                if p.get("name") == name and "consultation_page" in p]
                                 if not any(proper[field].get("note") == note and proper[field]["url"].endswith(page)
                                            for note, page in appointments):
                                     raise ValueError("unregistered Proper consultation note")
@@ -3455,6 +3479,7 @@ def _validate_liturgical_public_data(
                 if key == "conclusion_execution":
                     try:
                         import _oration_endings
+                        import _oration_display_readings
                         import _missal_coverage
                         if not isinstance(item, list) or len(item) != 1:
                             raise ValueError("one finite conclusion descriptor required")
@@ -3510,6 +3535,7 @@ def _validate_liturgical_public_data(
                             english = [row for row in value.get("translations") or [] if row.get("lang") == "en" and row.get("source_id") == source["source_id"]]
                             if len(english) != 1 or _oration_endings.sha(english[0].get("text") or "") != source["source_text_sha256"]:
                                 raise ValueError("conclusion current English witness differs")
+                            _oration_display_readings.check_public(ROOT, source, english[0]["text"])
                     except (ValueError, KeyError, TypeError, OSError) as error:
                         raise ReleaseError(f"{label} {_address(trail)}: {error}") from error
                 if key == "name_execution_source_coverage":
@@ -3869,6 +3895,27 @@ def valid_proper_listing(value: object) -> bool:
         and not RESTRICTED_AUTHORITY_REFERENCE_RE.search(note))
 
 
+def valid_titles(value: object) -> bool:
+    """A celebration's reader titles; `scripts/_calendar_titles.py` owns the values."""
+    def line(text: object) -> bool:
+        return isinstance(text, str) and " ".join(text.split()) == text and 0 < len(text) <= 200
+
+    if not isinstance(value, dict) or not {"la", "en"} & set(value) or set(value) - {"la", "en", "note", "incipit"}:
+        return False
+    note = value.get("note", {"en": "-"})
+    return (all(line(text) for field, text in value.items() if field != "note")
+            and isinstance(note, dict) and bool(note) and set(note) <= {"la", "en"}
+            and all(line(text) for text in note.values()))
+
+
+def valid_reader_notes(value: object) -> bool:
+    """Plain sentences about a Mass, each with its place in a book; `_calendars.reader_notes` owns them."""
+    return (isinstance(value, list) and bool(value)
+            and all(isinstance(note, dict) and set(note) == {"words", "locus"}
+                    and all(isinstance(text, str) and " ".join(text.split()) == text and 0 < len(text) <= 600
+                            for text in note.values()) for note in value))
+
+
 def validate_proper_search_payload(payload: object, label: str, calendar: str) -> None:
     """Admit only a text-free, edition-qualified Proper discovery projection."""
     def fail(location: str, reason: str) -> None:
@@ -3895,7 +3942,7 @@ def validate_proper_search_payload(payload: object, label: str, calendar: str) -
         if not isinstance(value, int) or isinstance(value, bool) or value < 0:
             fail(location, "requires a nonnegative count")
 
-    root = fields(payload, {"schema", "calendar", "edition", "edition_short", "rows"}, "$")
+    root = fields(payload, {"schema", "calendar", "edition", "edition_short", "names", "rows"}, "$")
     if root["schema"] != "triptych-propers-search/v1" or root["calendar"] != calendar:
         fail("$", "schema or calendar does not match its path")
     key(root["calendar"], "$.calendar")
@@ -3911,11 +3958,13 @@ def validate_proper_search_payload(payload: object, label: str, calendar: str) -
     for ordinal, candidate in enumerate(root["rows"]):
         where = f"$.rows[{ordinal}]"
         row = fields(candidate, {
-            "key", "name", "kind", "season", "fixed_date", "listing", "form_id",
+            "key", "name", "kind", "season", "fixed_date", "listing", "titles", "form_id",
             "form_name", "incipits", "citations", "witnesses", "coverage",
         }, where)
         if row["listing"] is not None and not valid_proper_listing(row["listing"]):
             fail(f"{where}.listing", "must state only a list season and a public note")
+        if row["titles"] is not None and not valid_titles(row["titles"]):
+            fail(f"{where}.titles", "must state only la, en, note and incipit lines")
         for field in ("key", "kind", "form_id"):
             key(row[field], f"{where}.{field}")
         identity = (row["key"], row["form_id"])
@@ -3980,6 +4029,21 @@ def validate_proper_search_payload(payload: object, label: str, calendar: str) -
                     or entry["available"] != partition["available"]
                     or entry["exact_target"] > entry["available"]):
                 fail(here, "coverage counts do not reconcile")
+    masses = {key for key, _ in identities}
+    if not isinstance(root["names"], list) or len(root["names"]) > 500:
+        fail("$.names", "requires a bounded list of everyday names")
+    for ordinal, candidate in enumerate(root["names"]):
+        where = f"$.names[{ordinal}]"
+        name = fields(candidate, {"words", "masses", "not_here"}, where)
+        if not isinstance(name["words"], list) or not name["words"] or len(name["words"]) > 50:
+            fail(f"{where}.words", "requires a bounded word list")
+        for word in name["words"]:
+            prose(word, f"{where}.words", 60)
+        if not isinstance(name["masses"], list) or not all(
+                isinstance(one, str) and one in masses for one in name["masses"]):
+            fail(f"{where}.masses", "must name Masses of this index")
+        if name["not_here"] is not None:
+            prose(name["not_here"], f"{where}.not_here", 200)
 
 
 def validate_propers_read_payload_sources(
@@ -4101,9 +4165,11 @@ def _validate_proper_read_calendar(
         "catalog": f"structure/propers/catalog/{calendar}.json",
         "mass_prefix": mass_prefix,
     }
+    from _gzip_packs import MASS_PACKS_BUCKETS
+
     packed_mass_descriptor = {
         "schema": "triptych-hash-packs/v1",
-        "buckets": 16,
+        "buckets": MASS_PACKS_BUCKETS,
         "prefix": f"structure/propers/mass-packs/{calendar}/",
         "suffix": ".json.gz",
     }
@@ -4192,13 +4258,14 @@ def _validate_proper_read_calendar(
     expected_preceding = {}
     reader_mass_keys = {mass.get("key") for mass in masses
                         if isinstance(mass, dict) and isinstance(mass.get("key"), str)}
-    if calendar == "roman-pre-1955":
+    if calendar in {"roman-1962", "roman-pre-1955"}:
         import _calendars
         sources = ROOT / "src/sources/calendars"
         if (sources / calendar / "propers.yaml").is_file():
             try:
-                native = _calendars.load_document(sources, calendar, effective=False)
-                expected_preceding = _calendars.preceding_services(_calendars.mass_index(native), calendar)
+                # A service may precede an inherited Mass, which only the effective book holds.
+                effective = _calendars.load_document(sources, calendar)
+                expected_preceding = _calendars.preceding_services(_calendars.mass_index(effective), calendar)
             except ValueError as error:
                 fail(f"invalid preceding-service source: {error}")
     # The conditional relation is source-owned metadata, never an open-ended
@@ -4262,6 +4329,16 @@ def _validate_proper_read_calendar(
     # Group references to the monolith by bucket. The duplicate Mass bodies
     # in a pack live only until its final envelope has been checked.
     pack_members = defaultdict(dict)
+    if packed_mode:
+        # Every bucket is a file, so an unknown Mass is never a missing one;
+        # a bucket without a Mass must be empty.
+        from _gzip_packs import bucket_name_at
+        for index in range(packed_mass_descriptor["buckets"]):
+            pack_relative = (f"{packed_mass_descriptor['prefix']}"
+                             f"{bucket_name_at(index, packed_mass_descriptor['buckets'])}"
+                             f"{packed_mass_descriptor['suffix']}")
+            expected_paths.add(pack_relative)
+            pack_members[pack_relative] = {}
     seen_keys = set()
     for ordinal, (mass, descriptor) in enumerate(zip(masses, descriptors)):
         common_mass_fields = {
@@ -4269,13 +4346,14 @@ def _validate_proper_read_calendar(
             "name", "propers", "registry", "season", "takes_from", "text_status",
         }
         optional_mass_fields = {"forms", "ordinary_appointments", "ordinary_frame", "oration_relation",
-                                "listing"}
+                                "listing", "titles"}
         if calendar == "postconciliar":
-            optional_mass_fields.update({"proper_source_paths", "memorial_prayer_sources", "january_prayer_sources"})
+            optional_mass_fields.update({"proper_source_paths", "memorial_prayer_sources", "memorial_readings",
+                                         "january_prayer_sources", "reader_notes"})
         if calendar in {"postconciliar", "roman-1962", "roman-pre-1955"}:
             optional_mass_fields.add("missal_witness_links")
         if calendar == "roman-1962":
-            optional_mass_fields.add("off_date_chants")
+            optional_mass_fields.update({"off_date_chants", "preceding_service"})
         if calendar == "roman-pre-1955":
             optional_mass_fields.update({"recension", "preceding_service"})
         if (not isinstance(mass, dict)
@@ -4284,6 +4362,10 @@ def _validate_proper_read_calendar(
             fail(f"source Mass {ordinal} has unbound fields")
         if "listing" in mass and not valid_proper_listing(mass["listing"]):
             fail(f"source Mass {ordinal} has an invalid formulary-list presentation")
+        if "titles" in mass and not valid_titles(mass["titles"]):
+            fail(f"source Mass {ordinal} has invalid titles")
+        if "reader_notes" in mass and not valid_reader_notes(mass["reader_notes"]):
+            fail(f"source Mass {ordinal} has invalid reader notes")
         key = mass.get("key")
         if (not isinstance(key, str)
                 or re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", key) is None
@@ -4310,6 +4392,7 @@ def _validate_proper_read_calendar(
             "season": mass.get("season"),
             "date": mass.get("date"),
             "listing": mass.get("listing"),
+            "titles": mass.get("titles"),
             "coverage": mass.get("coverage"),
             "forms": [{"id": form.get("id"), "name": form.get("name"),
                        "ordinal": form.get("ordinal")} for form in forms],
@@ -4319,7 +4402,6 @@ def _validate_proper_read_calendar(
         if packed_mode:
             bucket = bucket_name(key, packed_mass_descriptor["buckets"])
             pack_relative = f"{packed_mass_descriptor['prefix']}{bucket}{packed_mass_descriptor['suffix']}"
-            expected_paths.add(pack_relative)
             pack_members[pack_relative][key] = mass
         else:
             relative = f"{mass_prefix}{key}.json"
@@ -4670,8 +4752,16 @@ def _scan_web_data_files() -> dict[str, Path]:
     return files
 
 
+def bible_pack_path(bible_id: str, book_token: str, chapter: int) -> str:
+    """The pack that carries one chapter, named for the first chapter it may hold."""
+    first = (chapter - 1) // BIBLE_PACK_CHAPTERS * BIBLE_PACK_CHAPTERS + 1
+    return (
+        SITE_DATA_ROOT / bible_id / BIBLE_BOOK_PACK_DIRECTORY / book_token / f"{first}.json.gz"
+    ).as_posix()
+
+
 def bible_book_pack_sources() -> dict[str, tuple[tuple[str, Path], ...]]:
-    """Group each offered Bible edition's chapter JSONs by book for gzipped packs."""
+    """Group each offered Bible edition's chapter JSONs by book and chapter group."""
     if not web_data_manifest_path().is_file():
         return {}
     packs: dict[str, tuple[tuple[str, Path], ...]] = {}
@@ -4682,7 +4772,7 @@ def bible_book_pack_sources() -> dict[str, tuple[tuple[str, Path], ...]]:
                 f"offered edition {bible_id} has no fragments at "
                 f"{(BIBLE_SOURCE_ROOT_RELATIVE / bible_id / BIBLE_FRAGMENT_DIRECTORY).as_posix()}"
             )
-        by_book: dict[str, list[tuple[str, Path]]] = {}
+        grouped: dict[str, list[tuple[str, Path]]] = {}
         for path in sorted(chapters_root.rglob("*.json")):
             if path.is_symlink() or not path.is_file():
                 continue
@@ -4694,18 +4784,17 @@ def bible_book_pack_sources() -> dict[str, tuple[tuple[str, Path], ...]]:
             book_token = rel.parts[0]
             if not BOOK_TOKEN_RE.fullmatch(book_token):
                 raise ReleaseError(f"unsafe Bible book token under {bible_id}: {book_token!r}")
-            by_book.setdefault(book_token, []).append((path.stem, path))
-        for book_token, entries in sorted(by_book.items()):
-            entries.sort(key=lambda item: (int(item[0]) if item[0].isdigit() else 10**9, item[0]))
-            destination = (
-                SITE_DATA_ROOT / bible_id / BIBLE_BOOK_PACK_DIRECTORY / f"{book_token}.json.gz"
-            ).as_posix()
-            packs[destination] = tuple(entries)
+            if not re.fullmatch(r"[1-9][0-9]*", path.stem):
+                raise ReleaseError(f"unsafe Bible chapter name under {bible_id}: {rel.as_posix()}")
+            destination = bible_pack_path(bible_id, book_token, int(path.stem))
+            grouped.setdefault(destination, []).append((path.stem, path))
+        for destination, entries in sorted(grouped.items()):
+            packs[destination] = tuple(sorted(entries, key=lambda item: int(item[0])))
     return packs
 
 
 def _bible_book_pack_payload(chapter_sources: tuple[tuple[str, Path], ...]) -> tuple[bytes, bytes]:
-    """Serialize one offered Bible book's chapters into (plain_json_bytes, gzipped_bytes)."""
+    """Serialize one group of a Bible book's chapters into (plain_json_bytes, gzipped_bytes)."""
     from _gzip_packs import canonical_json_bytes, gzip_bytes
     chapters = {}
     for stem, path in chapter_sources:
@@ -4715,7 +4804,7 @@ def _bible_book_pack_payload(chapter_sources: tuple[tuple[str, Path], ...]) -> t
 
 
 def bible_book_pack_bytes(chapter_sources: tuple[tuple[str, Path], ...]) -> bytes:
-    """Serialize one offered Bible book's chapters into a deterministic .json.gz pack."""
+    """Serialize one group of a Bible book's chapters into a deterministic .json.gz pack."""
     return _bible_book_pack_payload(chapter_sources)[1]
 
 
@@ -4845,6 +4934,7 @@ def site_source_paths(manifest: dict | None = None) -> set[str]:
         | postconciliar_pictorial_gallery_source_paths()
         | calendar_ics_source_paths()
         | calendar_ics_script_source_paths()
+        | propers_table_script_source_paths()
         | browser
         | publication_inputs
         | source_inputs
@@ -5959,6 +6049,8 @@ def expected_artifact_files(
         expected.update(_reading_plan_ics.site_reading_plan_calendar_routes())
     if calendar_ics_declared() or reading_plan_ics_declared():
         expected.add(CALENDAR_ICS_SCRIPT_ASSET)
+    if propers_table_script_declared():
+        expected.add(PROPERS_TABLE_SCRIPT_ASSET)
     expected.update(included_document_pages(set(included)).values())
     expected.update(web_figure_route(figure) for figure in included_web_figures(set(included)))
     expected.update(source_print_pages())
@@ -6369,8 +6461,11 @@ def catalogue_document_link(label: str, target: str, rewritten: str, tag: str | 
         declaration = (publication_source_records().get(edition.groups()[:2])
                        if edition and "/propers/" in target else None)
         if declaration and declaration[0]["kind"].startswith("proper-"):
-            from _publication_reader import treatment_label
-            label = treatment_label(declaration[1]["role"], declaration[0]["kind"], strings)
+            if declaration[1]["role"] == "canonical":
+                label = strings["catalogue_full_study_guide"]
+            else:
+                from _publication_reader import treatment_label
+                label = treatment_label(declaration[1]["role"], declaration[0]["kind"], strings)
         elif label.strip() in CATALOGUE_FORMAT_LABELS:
             label = ((strings["format_generate_pdf"] if direct_pdf else strings["format_print_edition"])
                      if print_only else strings["format_read"])
@@ -6982,7 +7077,349 @@ def add_table_header_scopes(rendered_html: str) -> str:
     )
 
 
-def mark_catalogue_tables(rendered_html: str, tag: str | None = None) -> str:
+POSTCONCILIAR_SUNDAY_SEASONS = (
+    (0, 4, "pc_advent"),
+    (4, 10, "pc_christmas"),
+    (10, 16, "pc_lent"),
+    (16, 19, "pc_triduum"),
+    (19, 28, "pc_easter"),
+    (28, 63, "pc_ordinary"),
+)
+ROMAN_1962_SUNDAY_SEASONS = (
+    (0, 4, "tlm_advent"),
+    (4, 12, "tlm_christmas"),
+    (12, 17, "tlm_after_epiphany"),
+    (17, 20, "tlm_septuagesima"),
+    (20, 24, "tlm_lent"),
+    (24, 29, "tlm_passiontide"),
+    (29, 38, "tlm_easter"),
+    (38, 64, "tlm_after_pentecost"),
+)
+PROPER_CYCLE_ORDER = ("A", "B", "C", "abc")
+PROPER_ALL_CYCLES_PREFIX_RE = re.compile(
+    r"^(?:Years\s+A,\s*B,\s*and\s+C|Años\s+A,\s*B\s+y\s+C)(?::\s*(.*))?$"
+)
+PROPER_SINGLE_CYCLE_PREFIX_RE = re.compile(r"^(?:Year|Año)\s+([ABC]):\s*(.*)$")
+PROPER_HREF_CYCLE_RE = re.compile(
+    r"/propers/[^\"']*(?:-year-([abc])|-(abc))(?:-|\.html|\.pdf)"
+)
+PROPER_MASS_LINE_RE = re.compile(
+    r"^(Vigil|Night|Dawn|Day|Vigilia|Noche|Aurora|Día)\s*·\s*(.+)$", re.DOTALL
+)
+TD_CELL_RE = re.compile(r"<td([^>]*)>(.*?)</td>", re.DOTALL)
+TR_ROW_RE = re.compile(r"<tr([^>]*)>(.*?)</tr>", re.DOTALL)
+
+
+def _format_propers_links(fragment: str, planned_token: str) -> str:
+    fragment = re.sub(
+        r"</a>\s*·\s*<a\b",
+        '</a><span class="catalogue-sep"> · </span><a',
+        fragment,
+    )
+    fragment = re.sub(
+        r"(?<![\w-])(" + re.escape(planned_token) + r")\s*·\s*<a\b",
+        r'\1<span class="catalogue-sep"> · </span><a',
+        fragment,
+    )
+    return fragment
+
+
+def _propers_cycle_badge(cycle: str, strings: dict) -> str:
+    if cycle == "abc":
+        return strings["cycle_all_label"]
+    return f'{strings["cycle_label"]} {cycle}'
+
+
+def _parse_propers_provider_cell(inner: str, strings: dict) -> tuple[str, set[str]]:
+    """Structure cycle entries and multi-Mass lines inside one propers provider cell."""
+    planned_token = strings["planned"]
+    raw_lines = [part.strip() for part in re.split(r"<br\s*/?>", inner.strip()) if part.strip()]
+    blocks: list[tuple[str | None, list[str]]] = []
+    for line in raw_lines:
+        all_match = PROPER_ALL_CYCLES_PREFIX_RE.match(line)
+        if all_match:
+            tail = (all_match.group(1) or "").strip()
+            blocks.append(("abc", [tail] if tail else []))
+            continue
+        single_match = PROPER_SINGLE_CYCLE_PREFIX_RE.match(line)
+        if single_match:
+            cycle = single_match.group(1)
+            tail = single_match.group(2).strip()
+            blocks.append((cycle, [tail] if tail else []))
+            continue
+        if blocks and blocks[-1][0] is not None:
+            blocks[-1][1].append(line)
+            continue
+        inferred: str | None = None
+        href_match = PROPER_HREF_CYCLE_RE.search(line)
+        if href_match:
+            inferred = href_match.group(1).upper() if href_match.group(1) else "abc"
+        blocks.append((inferred, [line]))
+
+    cycles: set[str] = set()
+    rendered_blocks: list[str] = []
+    for cycle, lines in blocks:
+        if cycle is not None:
+            cycles.add(cycle)
+        rendered_lines: list[str] = []
+        for line in lines:
+            mass_match = PROPER_MASS_LINE_RE.match(line)
+            if mass_match:
+                label = html.escape(mass_match.group(1))
+                links = _format_propers_links(mass_match.group(2).strip(), planned_token)
+                rendered_lines.append(
+                    '<span class="catalogue-mass-line">'
+                    f'<span class="catalogue-mass-label">{label}</span>'
+                    f'<span class="catalogue-mass-links">{links}</span>'
+                    "</span>"
+                )
+            else:
+                rendered_lines.append(_format_propers_links(line, planned_token))
+        if len(rendered_lines) > 1 and all(
+            item.startswith('<span class="catalogue-mass-line">') for item in rendered_lines
+        ):
+            body_html = "".join(rendered_lines)
+        elif len(rendered_lines) == 1 and rendered_lines[0].startswith('<span class="catalogue-mass-line">'):
+            body_html = rendered_lines[0]
+        else:
+            body_html = "<br>".join(rendered_lines)
+        if cycle is not None:
+            badge = html.escape(_propers_cycle_badge(cycle, strings))
+            rendered_blocks.append(
+                f'<div class="catalogue-cycle-entry" data-cycle="{cycle}">'
+                f'<span class="catalogue-cycle">{badge}</span>'
+                f'<div class="catalogue-cycle-links">{body_html}</div>'
+                "</div>"
+            )
+        else:
+            rendered_blocks.append(f'<div class="catalogue-provider-links">{body_html}</div>')
+    return "".join(rendered_blocks), cycles
+
+
+def _render_propers_cycle_bar(counts: dict[str, int], total: int, strings: dict) -> str:
+    """Progressive Lectionary cycle filter bar; stays hidden when JavaScript is off."""
+    esc = lambda value: html.escape(str(value), quote=True)
+    buttons = [
+        '<button type="button" class="propers-cycle-btn is-active" '
+        'data-cycle-choice="all" aria-pressed="true">'
+        f'{html.escape(strings["propers_cycle_all"])} '
+        f'<span class="propers-cycle-count" data-cycle-count="all">{counts["all"]}</span>'
+        "</button>"
+    ]
+    for cycle in ("A", "B", "C"):
+        label = html.escape(f'{strings["cycle_label"]} {cycle}')
+        buttons.append(
+            f'<button type="button" class="propers-cycle-btn" '
+            f'data-cycle-choice="{cycle}" aria-pressed="false">'
+            f'{label} <span class="propers-cycle-count" data-cycle-count="{cycle}">{counts[cycle]}</span>'
+            "</button>"
+        )
+    return (
+        '<div class="propers-cycle-bar" data-propers-cycle-bar hidden'
+        f' data-total-rows="{total}"'
+        f' data-cycle-all="{esc(strings["propers_cycle_all"])}"'
+        f' data-cycle-label="{esc(strings["cycle_label"])}"'
+        f' data-cycle-all-label="{esc(strings["cycle_all_label"])}"'
+        f' data-status-all="{esc(strings["propers_cycle_status_all"])}"'
+        f' data-status-one="{esc(strings["propers_cycle_status_one"])}"'
+        f' data-invalid="{esc(strings["propers_cycle_invalid"])}"'
+        f' data-other-available="{esc(strings["propers_cycle_other_available"])}"'
+        f' data-planned="{esc(strings["planned"])}">'
+        '<span class="propers-cycle-bar__label" id="propers-cycle-heading">'
+        f'{html.escape(strings["propers_cycle_bar_label"])}</span>'
+        '<div class="propers-cycle-bar__group" role="group" aria-labelledby="propers-cycle-heading">'
+        + "".join(buttons)
+        + "</div>"
+        '<p class="propers-cycle-notice" data-propers-cycle-notice role="alert" hidden></p>'
+        '<span class="visually-hidden" role="status" aria-live="polite" data-propers-cycle-status></span>'
+        "</div>\n"
+    )
+
+
+def _enhance_propers_table(
+    classes: list[str],
+    thead_html: str,
+    body_html: str,
+    headers: list[str],
+    has_id: bool,
+    provider_count: int,
+    tag: str | None,
+    source_relative: str,
+) -> str:
+    """Enhance a propers calendar table with entry-level cycle metadata, uniform
+    row-level cycle hoisting, provider labels, season dividers, and progressive
+    control hooks."""
+    strings = site_strings(tag)
+    vocabulary = strings["catalog_headers"]
+    absent_re, _ = (
+        (CATALOGUE_ABSENT_CELL_RE, CATALOGUE_CYCLE_LABEL_RE)
+        if (tag or default_language_tag()) == default_language_tag()
+        else catalogue_cell_patterns(tag)
+    )
+    tbody_match = re.search(r"(<tbody\b[^>]*>)(.*?)(</tbody>)", body_html, flags=re.DOTALL)
+    if tbody_match is None:
+        return '<table class="' + " ".join(classes) + '">' + thead_html + label_catalogue_cells(body_html, tag)
+
+    provider_labels = headers[-provider_count:]
+    title_index = 1 if has_id else 0
+    provider_start = len(headers) - provider_count
+
+    parsed_rows: list[dict] = []
+    for row_match in TR_ROW_RE.finditer(tbody_match.group(2)):
+        row_attrs = row_match.group(1)
+        cells = list(TD_CELL_RE.finditer(row_match.group(2)))
+        if len(cells) != len(headers):
+            parsed_rows.append({"raw": row_match.group(0), "absent": False, "cycles": set()})
+            continue
+        row_cycles: set[str] = set()
+        all_providers_absent = True
+        new_cells: list[tuple[str, str]] = []
+        for idx, cell in enumerate(cells):
+            c_attrs, c_inner = cell.group(1), cell.group(2)
+            if idx >= provider_start:
+                label = html.escape(provider_labels[idx - provider_start], quote=True)
+                if "data-label=" not in c_attrs:
+                    c_attrs += f' data-label="{label}"'
+                absent_check = absent_re.fullmatch(f"<td{cell.group(1)}>{c_inner}</td>")
+                if absent_check:
+                    if "class=" not in c_attrs:
+                        c_attrs += ' class="catalogue-absent"'
+                    new_cells.append((c_attrs, absent_check.group(2)))
+                else:
+                    all_providers_absent = False
+                    structured, cell_cycles = _parse_propers_provider_cell(c_inner, strings)
+                    row_cycles.update(cell_cycles)
+                    new_cells.append((c_attrs, structured))
+            else:
+                new_cells.append((c_attrs, c_inner))
+
+        ordered_cycles = [c for c in PROPER_CYCLE_ORDER if c in row_cycles]
+        uniform_cycle = ordered_cycles[0] if len(ordered_cycles) == 1 else None
+        if uniform_cycle is not None:
+            badge = html.escape(_propers_cycle_badge(uniform_cycle, strings))
+            t_attrs, t_inner = new_cells[title_index]
+            new_cells[title_index] = (
+                t_attrs,
+                f'{t_inner} <span class="catalogue-row-cycle">{badge}</span>',
+            )
+        row_classes: list[str] = []
+        if all_providers_absent:
+            row_classes.append("catalogue-row-absent")
+        if uniform_cycle is not None:
+            row_classes.append("catalogue-row-uniform-cycle")
+        parsed_rows.append({
+            "attrs": row_attrs,
+            "classes": row_classes,
+            "cells": new_cells,
+            "absent": all_providers_absent,
+            "cycles": row_cycles,
+            "ordered_cycles": ordered_cycles,
+            "uniform_cycle": uniform_cycle,
+        })
+
+    canonical = english_source(source_relative) if source_relative else ""
+    seasons: tuple[tuple[int, int, str], ...] = ()
+    if canonical == "library/novus-ordo-liturgy.md" and not has_id and len(parsed_rows) == 63:
+        seasons = POSTCONCILIAR_SUNDAY_SEASONS
+    elif canonical == "library/traditional-latin-mass.md" and has_id and len(parsed_rows) == 64:
+        seasons = ROMAN_1962_SUNDAY_SEASONS
+
+    season_start_map: dict[int, tuple[int, int, str]] = {
+        start: (start, end, key) for start, end, key in seasons
+    }
+    row_season_key: dict[int, str] = {}
+    for start, end, key in seasons:
+        for idx in range(start, end):
+            row_season_key[idx] = key
+
+    season_names = strings["propers_seasons"]
+    season_count_tpl = strings["propers_season_count"]
+    colspan = len(headers)
+
+    rendered_rows: list[str] = []
+    for idx, item in enumerate(parsed_rows):
+        if idx in season_start_map:
+            start, end, s_key = season_start_map[idx]
+            s_total = end - start
+            s_pub = sum(1 for row in parsed_rows[start:end] if not row["absent"])
+            s_name = html.escape(season_names[s_key])
+            s_count = html.escape(season_count_tpl.format(published=s_pub, total=s_total))
+            rendered_rows.append(
+                f'<tr class="catalogue-season" data-season="{s_key}" data-season-total="{s_total}">'
+                f'<th colspan="{colspan}" scope="colgroup">'
+                f'<span class="catalogue-season-name">{s_name}</span>'
+                f'<span class="catalogue-season-count">{s_count}</span>'
+                "</th></tr>"
+            )
+        if "raw" in item:
+            rendered_rows.append(item["raw"])
+            continue
+        tr_attrs = item["attrs"]
+        if item["classes"]:
+            if 'class="' in tr_attrs:
+                tr_attrs = re.sub(
+                    r'class="([^"]*)"',
+                    lambda m: f'class="{m.group(1)} ' + " ".join(item["classes"]) + '"',
+                    tr_attrs,
+                    count=1,
+                )
+            else:
+                tr_attrs += ' class="' + " ".join(item["classes"]) + '"'
+        if item["absent"]:
+            tr_attrs += ' data-propers-absent="true"'
+        if item["ordered_cycles"]:
+            tr_attrs += ' data-cycles="' + " ".join(item["ordered_cycles"]) + '"'
+        if item["uniform_cycle"] is not None:
+            tr_attrs += f' data-row-cycle="{item["uniform_cycle"]}"'
+        if idx in row_season_key:
+            tr_attrs += f' data-season="{row_season_key[idx]}"'
+        cells_html = "".join(f"<td{attrs}>{inner}</td>" for attrs, inner in item["cells"])
+        rendered_rows.append(f"<tr{tr_attrs}>{cells_html}</tr>")
+
+    has_cycle_filter = (
+        not has_id
+        and headers[:1] == [vocabulary["sunday"]]
+        and any(item["cycles"] for item in parsed_rows)
+    )
+    esc = lambda value: html.escape(str(value), quote=True)
+    table_attrs = [f'class="{" ".join(classes)}"']
+    if has_cycle_filter or len(parsed_rows) >= 5:
+        table_kind = "postconciliar" if has_cycle_filter else "propers"
+        table_attrs.extend([
+            f'data-propers-table="{table_kind}"',
+            f'data-gap-label="{esc(strings["propers_gap_label"])}"',
+            f'data-gap-show="{esc(strings["propers_gap_show"])}"',
+            f'data-gap-hide="{esc(strings["propers_gap_hide"])}"',
+            f'data-season-count="{esc(strings["propers_season_count"])}"',
+        ])
+    if has_cycle_filter:
+        table_attrs.append('data-active-cycle="all"')
+
+    new_body = (
+        body_html[: tbody_match.start()]
+        + tbody_match.group(1)
+        + "\n"
+        + "\n".join(rendered_rows)
+        + "\n"
+        + tbody_match.group(3)
+        + body_html[tbody_match.end() :]
+    )
+    table_html = "<table " + " ".join(table_attrs) + ">" + thead_html + new_body
+
+    if not has_cycle_filter:
+        return table_html
+    counts = {
+        "all": sum(1 for item in parsed_rows if not item["absent"]),
+        "A": sum(1 for item in parsed_rows if "A" in item["cycles"] or "abc" in item["cycles"]),
+        "B": sum(1 for item in parsed_rows if "B" in item["cycles"] or "abc" in item["cycles"]),
+        "C": sum(1 for item in parsed_rows if "C" in item["cycles"] or "abc" in item["cycles"]),
+    }
+    return _render_propers_cycle_bar(counts, len(parsed_rows), strings) + table_html
+
+
+def mark_catalogue_tables(
+    rendered_html: str, tag: str | None = None, source_relative: str = ""
+) -> str:
     """Opt static landing tables into the shared component; retain every cell.
 
     Columns are recognized by meaning, in the page's language
@@ -7026,6 +7463,17 @@ def mark_catalogue_tables(rendered_html: str, tag: str | None = None) -> str:
             ]
             if any(len(cell) > 3 for cell in first_cells):
                 classes.append("catalogue-propers-id-wide")
+        if proper:
+            return _enhance_propers_table(
+                classes,
+                match.group(2),
+                match.group(3),
+                headers,
+                has_id,
+                3 if proper_three else 2,
+                tag,
+                source_relative,
+            )
         body = label_catalogue_cells(match.group(3), tag)
         if is_handbooks:
             body = label_handbook_provider_cells(body, headers)
@@ -7238,7 +7686,7 @@ def render_page(
     catalogue = is_catalogue_source(source_relative)
     tag = page_language(source_relative, output_relative)
     if catalogue:
-        content = mark_catalogue_tables(content, tag)
+        content = mark_catalogue_tables(content, tag, source_relative)
     reject_unrendered_code_fences(source_relative, content)
     if tag != default_language_tag():
         if english_source(source_relative) != source_relative:
@@ -7278,6 +7726,11 @@ def render_page(
         body_extra=(
             '<script src="' + relative_link(output_relative, "shared/catalogue-navigation.js")
             + '" defer></script>' if catalogue else ""
+        ) + (
+            '<script src="' + relative_link(output_relative, PROPERS_TABLE_SCRIPT_ASSET)
+            + '" defer></script>'
+            if catalogue and propers_table_script_declared() and "data-propers-table=" in content
+            else ""
         ) + reader_body + body_extra,
         declared_description=(site_strings(tag)["site_description"]
                               if english_source(source_relative) == "README.md" else ""),
@@ -7521,8 +7974,10 @@ BROWSER_PAGE_PRELOADS: dict[str, tuple[str, ...]] = {
     ),
     "history/index.html": (
         "browse/structure/act-history/index.json",
-        "browse/structure/act-history/stage-history.json.gz",
-        "browse/structure/act-history/stage-history.json",
+        "browse/structure/act-history/mass-parts.json.gz",
+        "browse/structure/act-history/mass-parts.json",
+        "browse/structure/act-history/mass-parts/roman.json.gz",
+        "browse/structure/act-history/mass-parts/roman.json",
     ),
     "texts/index.html": (
         "browse/structure/documents/corpus.json",
@@ -8300,6 +8755,16 @@ def calendar_ics_script_source_paths() -> set[str]:
     if not (calendar_ics_declared() or reading_plan_ics_declared()):
         return set()
     return {"release/public-alpha/" + CALENDAR_ICS_SCRIPT_ASSET}
+
+
+def propers_table_script_declared() -> bool:
+    return (TEMPLATE_ROOT / PROPERS_TABLE_SCRIPT_ASSET).is_file()
+
+
+def propers_table_script_source_paths() -> set[str]:
+    if not propers_table_script_declared():
+        return set()
+    return {"release/public-alpha/" + PROPERS_TABLE_SCRIPT_ASSET}
 
 
 def _render_ics_year_toolbar(first_y: int, last_y: int, *, spanish: bool = False) -> list[str]:
@@ -9579,7 +10044,7 @@ def verify_web_data(
         plain_bytes, packed_bytes = _bible_book_pack_payload(chapters)
         expected_hash = hashlib.sha256(packed_bytes).hexdigest()
         if sha256(artifact) != expected_hash:
-            return relative, f"{relative}: packed Bible book does not match its canonical chapter sources", None
+            return relative, f"{relative}: packed Bible chapters do not match their canonical sources", None
         return relative, None, plain_bytes.decode("utf-8") if inspect_bible_pack is not None else None
 
     pack_workers = _parallel_workers(len(pack_items), minimum=8)
@@ -9602,7 +10067,9 @@ def verify_web_data(
         offered = parse_bible_manifest(output / manifest_relative, manifest_relative)
     except ReleaseError as exc:
         return errors + [str(exc)]
-    book_pack_mode = isinstance(manifest_payload, dict) and manifest_payload.get("chapter_pack_mode") == "book-gzip"
+    packed_mode = isinstance(manifest_payload, dict) and manifest_payload.get("chapter_pack_mode") == BIBLE_PACK_MODE
+    if packed_mode and manifest_payload.get("chapter_pack_size") != BIBLE_PACK_CHAPTERS:
+        errors.append("served bibles.json names another chapter pack size than its packs hold")
 
     # Read back from the artifact rather than from the repository: what the
     # site serves is the only thing a reader can reach, and an edition that is
@@ -9636,7 +10103,8 @@ def verify_web_data(
             errors.append(str(exc))
         return data
 
-    errors.extend(_verify_catena_source_text_packs(data_root, read_structure))
+    errors.extend(_verify_catena_text_parts(data_root, read_structure))
+    errors.extend(_verify_catena_search(data_root))
     for path in sorted(
         p for p in (data_root / "structure").rglob("*")
         if p not in visited and p.is_file() and _is_json_data_path(p.name)
@@ -9645,7 +10113,7 @@ def verify_web_data(
             read_structure(path, path.relative_to(output).as_posix())
         except ReleaseError as exc:
             errors.append(str(exc))
-    pack_chapters_cache: dict[tuple[str, str], set[str]] = {}
+    pack_chapters_cache: dict[str, set[str]] = {}
     for bible_id in sorted(offered):
         # An edition may legitimately not hold a book at all: the King James
         # and the World English print the Greek additions to Esther and Daniel
@@ -9659,11 +10127,10 @@ def verify_web_data(
         for token, chapter in sorted(loci.get(bible_id, set())):
             if not (source_chapters / token / f"{chapter}.json").is_file():
                 continue
-            if book_pack_mode:
-                cache_key = (bible_id, token)
-                present = pack_chapters_cache.get(cache_key)
+            if packed_mode:
+                pack_rel = bible_pack_path(bible_id, token, chapter)
+                present = pack_chapters_cache.get(pack_rel)
                 if present is None:
-                    pack_rel = (SITE_DATA_ROOT / bible_id / BIBLE_BOOK_PACK_DIRECTORY / f"{token}.json.gz").as_posix()
                     pack_path = output / pack_rel
                     if not pack_path.is_file():
                         present = set()
@@ -9675,7 +10142,7 @@ def verify_web_data(
                         except ReleaseError as exc:
                             errors.append(str(exc))
                             present = set()
-                    pack_chapters_cache[cache_key] = present
+                    pack_chapters_cache[pack_rel] = present
                 if str(chapter) not in present:
                     missing.append(f"{token} {chapter}")
             else:
@@ -9691,104 +10158,126 @@ def verify_web_data(
     return errors
 
 
-def _verify_catena_source_text_packs(data_root: Path, read_structure=load_json_file) -> list[str]:
-    """Prove every packed Catena passage ID resolves in Sources' shared text packs."""
-    catena_index_path = data_root / "structure/catena/index.json"
-    if not catena_index_path.is_file():
+def _verify_catena_search(data_root: Path) -> list[str]:
+    """Prove that the word index was made from the very passages this artifact shows."""
+    import _catena_search
+    # Commentary without a word index is refused, and so is a word index without commentary.
+    if not any((data_root / part).exists() for part in (
+            f"{_catena_search.CATENA}/index.json", f"{_catena_search.CATENA}/chapters", _catena_search.DIRECTORY)):
         return []
     try:
-        catena_index = read_structure(catena_index_path, "structure/catena/index.json")
-    except ReleaseError as exc:
+        return _catena_search.verify(data_root)
+    except _catena_search.SearchError as exc:
         return [str(exc)]
-    if not isinstance(catena_index, dict) or "apparatus_packs" not in catena_index:
+
+
+def _verify_catena_text_parts(data_root: Path, read_structure=load_json_file) -> list[str]:
+    """Prove that every passage the Catena shows has its words, once, where both pages look.
+
+    A chapter row names a text part, and the Source Library's bucket for the same
+    passage holds only a pointer to that part. Either can be wrong while every
+    file is well formed, and then a reader opens a passage and gets nothing.
+    """
+    from _catena_products import CHAPTER_PACKS_SCHEMA, CHAPTERS_PREFIX, PARTS_PREFIX, SUFFIX, TEXT_PARTS_SCHEMA
+    from _gzip_packs import bucket_name
+    label = "structure/catena/index.json"
+    if not (data_root / label).is_file():
         return []
     errors: list[str] = []
-    apparatus = catena_index.get("apparatus_packs")
-    text_packs = catena_index.get("text_packs")
-    if (
-        not isinstance(apparatus, dict)
-        or apparatus.get("prefix") != "structure/catena/apparatus-packs/"
-        or apparatus.get("suffix") != ".json.gz"
-        or not isinstance(apparatus.get("buckets"), int)
-        or apparatus["buckets"] < 1
-    ):
-        return ["structure/catena/index.json: invalid apparatus_packs descriptor"]
-    if (
-        not isinstance(text_packs, dict)
-        or text_packs.get("prefix") != "structure/sources/text-packs/"
-        or text_packs.get("suffix") != ".json.gz"
-        or not isinstance(text_packs.get("buckets"), int)
-        or text_packs["buckets"] < 1
-    ):
-        return ["structure/catena/index.json: invalid text_packs descriptor"]
-    sources_index_path = data_root / "structure/sources/index.json"
-    if sources_index_path.is_file():
+
+    def read(relative: str) -> object:
         try:
-            sources_index = read_structure(sources_index_path, "structure/sources/index.json")
+            return read_structure(data_root / relative, relative)
         except ReleaseError as exc:
             errors.append(str(exc))
-        else:
-            if not isinstance(sources_index, dict) or sources_index.get("text_packs") != text_packs:
-                errors.append(
-                    "structure/catena/index.json: text_packs descriptor disagrees with structure/sources/index.json"
-                )
-    if (data_root / "structure/catena/text").exists():
-        errors.append("structure/catena/text/ must not coexist with apparatus_packs")
-    from _gzip_packs import bucket_name
-    apparatus_dir = data_root / apparatus["prefix"]
-    if not apparatus_dir.is_dir():
-        return errors + ["structure/catena: missing apparatus-packs directory"]
-    source_cache: dict[str, set[str]] = {}
-    missing_passages: list[str] = []
-    duplicated_text_passages: list[str] = []
-    text_buckets = text_packs["buckets"]
-    text_prefix = text_packs["prefix"]
-    text_suffix = text_packs["suffix"]
-    for pack_path in sorted(apparatus_dir.glob("*.json.gz")):
-        rel = pack_path.relative_to(data_root).as_posix()
-        try:
-            entries = read_structure(pack_path, rel)
-        except ReleaseError as exc:
-            errors.append(str(exc))
-            continue
-        if not isinstance(entries, dict):
-            errors.append(f"{rel}: apparatus pack must be a JSON object")
-            continue
-        for passage_id in sorted(entries):
-            entry = entries[passage_id]
-            if isinstance(entry, dict) and "text" in entry:
-                duplicated_text_passages.append(passage_id)
-            bucket = bucket_name(passage_id, text_buckets)
-            target_rel = f"{text_prefix}{bucket}{text_suffix}"
-            present = source_cache.get(target_rel)
-            if present is None:
-                target_path = data_root / target_rel
-                if not target_path.is_file():
-                    present = set()
-                else:
-                    try:
-                        loaded = read_structure(target_path, target_rel)
-                        present = {
-                            k for k, v in loaded.items()
-                            if isinstance(v, dict) and isinstance(v.get("text"), str) and v["text"]
-                        } if isinstance(loaded, dict) else set()
-                        del loaded
-                    except ReleaseError as exc:
-                        errors.append(str(exc))
-                        present = set()
-                source_cache[target_rel] = present
-            if passage_id not in present:
-                missing_passages.append(passage_id)
-    if duplicated_text_passages:
-        errors.append(
-            "catena apparatus packs must not duplicate canonical passage text: "
-            f"{duplicated_text_passages[:10]!r} ({len(duplicated_text_passages)} in all)"
-        )
-    if missing_passages:
-        errors.append(
-            "catena apparatus references passages absent from sources text packs: "
-            f"{missing_passages[:10]!r} ({len(missing_passages)} in all)"
-        )
+            return None
+
+    def several(problem: str, found: Iterable[str]) -> None:
+        found = sorted(found)
+        if found:
+            errors.append(f"{problem}: {found[:10]!r} ({len(found)} in all)")
+
+    index = read(label)
+    if errors:
+        return errors
+    if not isinstance(index, dict):
+        return [f"{label}: not an object"]
+    for name, schema, prefix in (
+        ("chapter_packs", CHAPTER_PACKS_SCHEMA, CHAPTERS_PREFIX),
+        ("text_parts", TEXT_PARTS_SCHEMA, PARTS_PREFIX),
+    ):
+        if index.get(name) != {"schema": schema, "prefix": prefix, "suffix": SUFFIX}:
+            return errors + [f"{label}: {'invalid' if name in index else 'missing'} {name} descriptor"]
+    for retired in ("text", "books", "apparatus-packs"):
+        if (data_root / "structure/catena" / retired).exists():
+            errors.append(f"structure/catena/{retired}/ must not coexist with chapter shards and text parts")
+
+    def under(prefix: str) -> list[str]:
+        return sorted(path.relative_to(data_root).as_posix() for path in (data_root / prefix).rglob("*.json.gz"))
+
+    part_of: dict[str, str] = {}
+    wordless, repeated = [], []
+    for relative in under(PARTS_PREFIX):
+        entries = read(relative)
+        for passage_id, entry in entries.items() if isinstance(entries, dict) else ():
+            if not isinstance(entry, dict) or not isinstance(entry.get("text"), str) or not entry["text"].strip():
+                wordless.append(passage_id)
+            if part_of.setdefault(passage_id, relative) != relative:
+                repeated.append(passage_id)
+    several("catena text parts hold passages without words", wordless)
+    several("catena text parts repeat passages", repeated)
+
+    shards = {
+        f"{CHAPTERS_PREFIX}{str(book['path']).removeprefix('structure/catena/')}"
+        f"{int(chapter):0{int(index['chapter_digits'])}d}{SUFFIX}"
+        for book in index.get("held") or () for chapter in book["present"]
+    }
+    found = set(under(CHAPTERS_PREFIX))
+    several("catena chapter shards missing", shards - found)
+    several("catena chapter shards the index does not record", found - shards)
+    shown, astray = set(), set()
+    for relative in sorted(shards & found):
+        chapter = read(relative)
+        for row in chapter.get("fragments") or () if isinstance(chapter, dict) else ():
+            shown.add(row["id"])
+            if part_of.get(row["id"]) != f"{PARTS_PREFIX}{row.get('part')}{SUFFIX}":
+                astray.add(row["id"])
+    several("catena rows name a text part that does not hold them", astray)
+    several("catena text parts hold passages no chapter shows", set(part_of) - shown)
+
+    sources = "structure/sources/index.json"
+    if not (data_root / sources).is_file():
+        return errors
+    library = read(sources)
+    if library is None and errors:
+        return errors
+    packs = library.get("text_packs") if isinstance(library, dict) else None
+    if packs is None:
+        return errors + [f"{sources}: missing text_packs descriptor"]
+    if (
+        not isinstance(packs, dict)
+        or packs.get("prefix") != "structure/sources/text-packs/"
+        or packs.get("suffix") != SUFFIX
+        or not isinstance(packs.get("buckets"), int)
+        or packs["buckets"] < 1
+    ):
+        return errors + [f"{sources}: invalid text_packs descriptor"]
+    pointed: set[str] = set()
+    misdirected, empty = [], []
+    for relative in under(packs["prefix"]):
+        entries = read(relative)
+        for passage_id, entry in entries.items() if isinstance(entries, dict) else ():
+            home = f"{packs['prefix']}{bucket_name(passage_id, packs['buckets'])}{packs['suffix']}"
+            if isinstance(entry, dict) and "part" in entry:
+                if home == relative:
+                    pointed.add(passage_id)
+                if set(entry) != {"part"} or part_of.get(passage_id) != entry["part"]:
+                    misdirected.append(passage_id)
+            elif not isinstance(entry, dict) or not isinstance(entry.get("text"), str) or not entry["text"]:
+                empty.append(passage_id)
+    several("sources text packs point to a part that does not hold the passage", misdirected)
+    several("sources text packs hold neither words nor a pointer", empty)
+    several("catena passages the sources text packs do not point to", set(part_of) - pointed)
     return errors
 
 
@@ -10358,6 +10847,8 @@ def _verify_snapshot_contents(
         static_sources.append((TEMPLATE_ROOT / PICTORIAL_SCRIPT_ASSET, output / PICTORIAL_SCRIPT_ASSET))
     if calendar_ics_declared() or reading_plan_ics_declared():
         static_sources.append((TEMPLATE_ROOT / CALENDAR_ICS_SCRIPT_ASSET, output / CALENDAR_ICS_SCRIPT_ASSET))
+    if propers_table_script_declared():
+        static_sources.append((TEMPLATE_ROOT / PROPERS_TABLE_SCRIPT_ASSET, output / PROPERS_TABLE_SCRIPT_ASSET))
     for source_path, artifact_path in static_sources:
         if artifact_path.is_file() and sha256(artifact_path) != sha256(source_path):
             errors.append(
@@ -11013,6 +11504,8 @@ def _build_site_contents(
         writer.copy(TEMPLATE_ROOT / PICTORIAL_SCRIPT_ASSET, PICTORIAL_SCRIPT_ASSET)
     if calendar_ics_declared() or reading_plan_ics_declared():
         writer.copy(TEMPLATE_ROOT / CALENDAR_ICS_SCRIPT_ASSET, CALENDAR_ICS_SCRIPT_ASSET)
+    if propers_table_script_declared():
+        writer.copy(TEMPLATE_ROOT / PROPERS_TABLE_SCRIPT_ASSET, PROPERS_TABLE_SCRIPT_ASSET)
     native_assets = native_tex_catalog()["assets"]
     if has_1962_pictorial:
         for card in pictorial_gallery_data(native_assets=native_assets):

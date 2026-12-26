@@ -1007,7 +1007,7 @@ class EnglishRecoveryNextStrictTableTests(unittest.TestCase):
   audit=tomllib.loads((ROOT/'src/sources/inventories/roman-1962-english-recovery-2026-10-23.toml').read_text());later={tuple(r['target'])for r in audit['accepted']if r.get('batch')not in ['phase1', 'phase2', 'phase3', 'core193', None]}
   previous=[r for r in ledger['entries']if self.p.translation_record_identity(r,self.doc)not in ORACLES and self.p.translation_record_identity(r,self.doc)not in later]
   self.assertEqual(len(previous),548);self.assertEqual(sha(q(sorted(previous,key=q))),PREVIOUS_ENTRIES_SHA)
-  missing={self.p.translation_record_identity(r,self.doc)for r in ledger['untranslated']};self.assertFalse(missing&set(ORACLES))
+  missing={self.p.translation_record_identity(r,self.doc)for r in ledger.get('untranslated',[])};self.assertFalse(missing&set(ORACLES))
   for k,r in self.entries.items():self.assertEqual(sha(self.slots[k]['text']),ORACLES[k][0]);self.assertEqual(sha(r['translations'][0]['text']),ORACLES[k][1])
  def test_every_complete_petition_and_actual_conclusion_person(self):
   for k,entry in self.entries.items():

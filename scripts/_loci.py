@@ -37,6 +37,15 @@ NOT_CARRIED = "has no exact selection recorded for this edition"
 
 DIVERGENCES = "citation_divergences"
 
+# A book whose Vulgate renders another ancient text than the one the calendar
+# cites. A verse table maps numbers, and here the numbers are not the trouble.
+RECENSIONS = "citation_recensions"
+
+# Psalm verses the calendar counts otherwise than the concordance. The psalter is
+# converted by the concordance alone, so a row says what the concordance calls the
+# cited verses and every Bible is then reached through it as usual.
+PSALM_COUNTS = "psalm_verse_counts"
+
 # The numbering every recorded resolution is written in. Each one was derived by
 # reading the cited words out of a Vulgate-numbered edition, so it says where a
 # Vulgate-numbered edition carries them and nothing more.
@@ -129,6 +138,31 @@ class Divergences:
                 self.cited[ref] = (str(entry.get("book") or ""), chapters_touched(entry))
         for locus in declared:
             self._declare(locus)
+        self.recensions = recensions(calendar, document)
+        if stale := set(self.recensions) - {book for book, _ in self.cited.values()}:
+            raise ValueError(f"{calendar}: {RECENSIONS} names {sorted(stale)}, which nothing cites")
+        self.counts = self._counts(document)
+
+    def _counts(self, document: dict) -> dict[str, list]:
+        where = f"{self.calendar}: {PSALM_COUNTS}"
+        declared = document.get(PSALM_COUNTS)
+        if declared is None:
+            return {}
+        if not isinstance(declared, dict) or set(declared) != {"reason", "citations"} or not declared["reason"]:
+            raise ValueError(f"{where} needs exactly a reason and its citations")
+        out: dict[str, list] = {}
+        for ref, target in declared["citations"].items():
+            entry = self.canon.parse_citation(str(target))
+            book, chapters = self.cited.get(str(ref), ("", set()))
+            if book != PSALMS or entry["book"] != PSALMS or chapters_touched(entry) != chapters:
+                raise ValueError(f"{where}: {ref!r} must be a psalm this calendar cites, read in the same psalm")
+            out[str(ref)] = entry["ranges"]
+        return out
+
+    def counted(self, entry: dict) -> dict:
+        """The citation with its psalm verses as the concordance counts them."""
+        ranges = self.counts.get(str(entry.get("ref")))
+        return entry if ranges is None else {**entry, "ranges": ranges}
 
     def _declare(self, locus: object) -> None:
         where = f"{self.calendar}: {DIVERGENCES}"
@@ -320,6 +354,37 @@ class Divergences:
                 )
 
 
+
+
+def recensions(calendar: str, document: dict) -> dict[str, dict[str, str]]:
+    """Book to the note each numbering's Bibles owe a reader, validated.
+
+    The passage is still served, chapter and verse as cited, because no better
+    correspondence exists. The note says why its words can tell another moment.
+    """
+    declared = document.get(RECENSIONS)
+    declared = [] if declared is None else declared
+    where = f"{calendar}: {RECENSIONS}"
+    if not isinstance(declared, list):
+        raise ValueError(f"{where} must be a list")
+    known = {RESOLVED_IN, *_bible_numberings()}
+    out: dict[str, dict[str, str]] = {}
+    for row in declared:
+        if not isinstance(row, dict) or set(row) != {"book", "numbering", "note"}:
+            raise ValueError(f"{where}: a row needs exactly book, numbering and note: {row!r}")
+        book, note = str(row["book"] or "").strip(), str(row["note"] or "").strip()
+        if not book or not note:
+            raise ValueError(f"{where}: a row leaves its book or note empty")
+        if row["numbering"] not in known:
+            raise ValueError(f"{where}: {book}: numbering must be one of {sorted(known)}")
+        if row["numbering"] in out.setdefault(book, {}):
+            raise ValueError(f"{where}: {book} is ruled twice for {row['numbering']}")
+        out[book][row["numbering"]] = note
+    return out
+
+
+def _bible_numberings() -> set[str]:
+    return {str(edition["numbering"]) for edition in _bible_register().EDITIONS.values()}
 
 
 def range_to_loci(begin: dict, end: dict) -> list[dict]:

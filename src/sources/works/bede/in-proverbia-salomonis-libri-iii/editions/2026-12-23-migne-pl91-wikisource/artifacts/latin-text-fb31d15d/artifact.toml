@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.bede.in-proverbia-salomonis-libri-iii.2026-12-23-migne-pl91-wikisource.latin-text-fb31d15d"
+edition_id = "edition.bede.in-proverbia-salomonis-libri-iii.2026-12-23-migne-pl91-wikisource"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Bede’s eighth-century Latin and Migne’s nineteenth-century printing are in the public domain in the United States. This text keeps the printed Latin only. No right in the modern wiki markup is claimed."
+rights_jurisdiction = "United States"
+provenance = "Made by script from revision 230930 of the Latin Wikisource page. No word was corrected."
+retrieved = "2026-12-23"
+sha256 = "fb31d15dadf18b6afd38b8f4c4d1cfe9b49ac40332324c842272eec763bcd3af"
+byte_size = 307637
+path = "src/sources/works/bede/in-proverbia-salomonis-libri-iii/editions/2026-12-23-migne-pl91-wikisource/artifacts/latin-text-fb31d15d/source.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.bede.in-proverbia-salomonis-libri-iii.2026-12-23-migne-pl91-wikisource.wikitext-delivery-9e42c17e"
+transformation = "Remove wiki templates, links, headings’ marks, categories, tags and the volume line. Take out Migne’s column marks, which the passage records give. Normalize whitespace and put each paragraph on one line, with a blank line between paragraphs."

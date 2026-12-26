@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-sung-propers.weekdays-b56c58e5"
+edition_id = "edition.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-sung-propers"
+artifact_type = "editorial-projection"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "project-created"
+rights_basis = "Every body stands word for word in at least one registered public-domain printing named in projected_from; the 1962 edition adds no word (17 U.S.C. 103(b)). Triptych releases its editorial transcription under CC BY 4.0."
+rights_jurisdiction = "United States"
+retrieved = "2026-12-23"
+sha256 = "b56c58e54af9e9225302b6ea9d99f072495e37c6f120a9cd0d822ae3b9f7a8b4"
+byte_size = 32753
+path = "src/sources/works/triptych/roman-1962-latin-proper-editorial-projection/editions/2026-12-23-sung-propers/artifacts/weekdays-b56c58e5/latin.txt"
+encoding = "utf-8"
+indexable = true
+projected_from = ["artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a", "artifact.catholic-church.missale-romanum.1889-tournai-desclee-leo-xiii-recognitum.ia-djvu-ocr-715f57fd", "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.new-roman-missal-text-80b34759", "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"]
+provenance = "217 chant bodies read on the page images of the 1962 facsimile and collated by script with the text layers of the public-domain printings. The Latin provenance ledger names the page and the witnesses of each."
+transformation = "join printed line wraps; remove stress accents; expand printed ae/oe ligatures to ae/oe; normalise consonantal i to the calendar's j orthography; apply the target printing's punctuation; omit marginal numbers and printed scripture citations. Bodies are divided by one empty line."

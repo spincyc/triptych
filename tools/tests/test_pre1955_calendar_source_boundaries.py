@@ -55,10 +55,14 @@ class Pre1955CalendarSourceBoundaries(unittest.TestCase):
 
     def test_friday_after_older_ascension_octave_uses_its_sunday(self):
         # Bonn486/382 and 1962's checked352 deliberately appoint different Masses.
-        self.assertEqual([r["key"] for r in self.older["ferial_formulary"]["2026-05-22"]], ["sunday-after-ascension"])
-        self.assertEqual([r["key"] for r in self.roman["ferial_formulary"]["2026-05-22"]], ["ascension"])
-        for calendar in (self.older, self.roman):
-            self.assertEqual([r["key"] for r in calendar["ferial_formulary"]["2026-05-21"]], ["ascension"])
+        self.assertIn("friday-after-octave-ascension", [r["key"] for r in self.older["days"]["2026-05-22"]])
+        self.assertIn("octave-day-ascension", [r["key"] for r in self.older["days"]["2026-05-21"]])
+        for date in ("2026-05-21", "2026-05-22"):
+            self.assertEqual([r["key"] for r in self.roman["ferial_formulary"][date]], ["ascension"])
+        document = days._calendars.load_document(CALENDARS, "roman-pre-1955")
+        friday = next(m for body in document["sections"].values() for m in body.get("masses") or []
+                      if m["key"] == "friday-after-octave-ascension")
+        self.assertEqual(friday["takes_from"]["mass"], "sunday-after-ascension")
 
     def test_older_model_has_one_branch_without_new_territorial_law(self):
         built, problems, _ = rubrics.build(CALENDARS, "roman-pre-1955")
@@ -84,7 +88,7 @@ class Pre1955AdmittedPrayerConservation(unittest.TestCase):
         source = copy.deepcopy(built[0])
         indices = {r["id"]: i for i, r in enumerate(source["bases"])}
         source["keys"] = {
-            "fixture-office": {"basis": indices["row-24-simplex-feria"], "name": "Source-fixture Office", "forms": []},
+            "fixture-office": {"basis": indices["simplex"], "name": "Source-fixture Office", "forms": []},
             **{"fixture-commemoration-" + str(i): {
                 "basis": indices["calendar-commemoration"], "name": "Admitted Lauds commemoration " + str(i), "forms": []}
                 for i in range(1, 5)},

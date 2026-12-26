@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.order-of-preachers.missale.1553-venice-giunta.canon-reader-rows-c7766aa0"
+edition_id = "edition.order-of-preachers.missale.1553-venice-giunta"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Faithful bounded reading transcription of original Latin from the identified 1553 printing, whose United States publication term has expired. No modern translation, critical reconstruction or wording from another edition is imported. The historical wording is separate from the provider’s image-specific No Copyright - Non-Commercial Use Only 1.0 condition and attribution to München, Bayerische Staatsbibliothek, Res/2 Liturg. 232, bsb10869682. Third-party historical text is excluded from Triptych’s CC BY 4.0 license. Scholarly availability does not authorize contemporary liturgical use."
+rights_jurisdiction = "United States"
+source_url = "https://www.digitale-sammlungen.de/en/view/bsb10869682"
+provenance = "Mechanical row division of the tracked Canon reading, made so that the reader can set each prayer separately. No word, letter, cross or stop is added, removed or changed. The transcription and its independent collation of 2026-10-22 belong to the parent artifact. On 2026-12-23 an AI reader read the 17 parent lines once more against the provider's images of canvases 219-221 (fols. 89r-90r), and found no difference beyond the parent's declared letter-form rules. That reading was not blind, because the reader had already seen the parent text. This division has had no independent review."
+retrieved = "2026-12-23"
+sha256 = "c7766aa0f6d567decc03616fadf58284322d93d4057ab35145da89118c826add"
+byte_size = 5403
+path = "src/sources/works/order-of-preachers/missale/editions/1553-venice-giunta/artifacts/canon-reader-rows-c7766aa0/canon-reader-rows.tsv"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.order-of-preachers.missale.1553-venice-giunta.canon-reading-4ce34b72"
+transformation = "One row per physical line of the parent, in order, with `line` giving its number and `seq` ten times that number. `element_key` groups the lines by the 14 units of the parent's passages. `ink` is taken from the parent's extent record, which counts the consecration words, printed in red, as reading. `printed_page` and `source_image` name the page each line begins on. The letter forms are the parent's normalization, not the printed glyphs."

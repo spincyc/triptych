@@ -36,7 +36,7 @@ _SOURCE_ID_RE = re.compile(r"\b(?:edition|artifact|passage)\.[a-z0-9_.-]+\b", re
 _COMPLETE_COVERAGE_RE = re.compile(
     r"(\d+)/(\d+)\s+represented texts,\s*(\d+)/(\d+)\s+uses available"
 )
-_COMPLETE_OF_RE = re.compile(r"(\d+)\s+of\s+(\d+)\s+(represented texts|uses)\b")
+_COMPLETE_OF_RE = re.compile(r"(\d+)\s+of\s+(\d+)\s+(represented texts|uses|texts)\b")
 _INCOMPLETE_MARKERS = (
     "unavailable",
     "incomplete",
@@ -52,6 +52,13 @@ _INCOMPLETE_MARKERS = (
     "does not hold",
     "partial",
     "restricted",
+    "none of",
+    "not every",
+    "not all",
+    "not been",
+    "not here",
+    "cannot be shown",
+    "choose a mass",
 )
 _RAW_AUDIT_JSON_RE = re.compile(r"\[\s*\{\s*\"source_word_1_based\".*?\}\s*\]", re.DOTALL)
 _RAW_AUDIT_SENTENCE_RE = re.compile(
@@ -76,7 +83,7 @@ _NON_RUBRIC_CLASSES = frozenset({
     "unit-absence",
     "translation-credit",
     "translation-qualification",
-    "translation-apparatus",
+    "translation-wording",
     "published-prayer-link",
 })
 
@@ -302,7 +309,7 @@ def _render_block_runs(ink: Ink, block: dict, *, accent: str, missal_mode: bool,
                 ink(" — ")
         if "composed-label" in names:
             label, separator, language = text.partition(" · ")
-            if label == "Composed text — not scripture":
+            if label == "Prayer":
                 if separator and language.strip():
                     ink.line(language, _run_style(names, run.get("tags", []), ordinary_element=is_ordinary_el))
                 previous = names
@@ -400,14 +407,12 @@ def blocks(ink: Ink, items: list[dict], *, accent: str = "$primary", missal_mode
         idx += 1
         names = block.get("classes", [])
         name_set = set(names)
-        if missal_mode and "translation-apparatus-closed" in name_set:
-            # The disclosure itself is opened by Study. Adjacent credits, rights
-            # qualifications and warnings still accompany their text.
-            continue
+
         # Deduplicate repeated identical base Ordinary witness credits/notes in
         # Missal mode while preserving the first occurrence, every distinct
         # witness, and every statutory priority-6/grant notice verbatim.
-        if missal_mode and seen_notes is not None and (name_set & {"ordinary-reading-source", "ordinary-reading-note"}):
+        if missal_mode and seen_notes is not None and (name_set & {
+                "ordinary-reading-source", "ordinary-reading-note", "translation-credit", "translation-qualification"}):
             note_key = _block_plain(block)
             if note_key in seen_notes:
                 continue
@@ -431,7 +436,7 @@ def blocks(ink: Ink, items: list[dict], *, accent: str = "$primary", missal_mode
                            ordinary_element=ordinary_element)
         if action or gloss or rubric:
             ink(" ]", "italic $text-muted" if gloss else "italic $rubric")
-        if {"translation-apparatus-closed", "source-local-actor-quotation-closed"} & name_set:
+        if "source-local-actor-quotation-closed" in name_set:
             ink("  (d Study)", "$text-muted")
         ink.line()
         previous_block = names
@@ -460,7 +465,7 @@ def ordinary_element(ink: Ink, event: dict, ordinary: dict | None, *, rubrics: b
     filtered = []
     for block in event["blocks"]:
         bclasses = block.get("classes", [])
-        if not rubrics and ("is-action" in bclasses or "ordinary-head-rubric" in bclasses):
+        if not rubrics and {"is-action", "ordinary-head-rubric", "rite-direction"} & set(bclasses):
             continue
         if (outer_loci and block.get("pair") is not None and block.get("tag", "").startswith("h")
                 and _block_plain(block) in outer_loci):
@@ -474,9 +479,8 @@ def seat_note(event: dict) -> str | None:
     seat = event.get("seat") or {}
     if seat.get("placement") == "unseated" and seat.get("region") in ("before-frame", "after-frame"):
         position = "before" if seat["region"] == "before-frame" else "after"
-        # propers-events.js:118 / day-reader.js:1866
-        return ("Exceptional source placement: the source assigns this Proper " + position +
-                " the ordinary Mass frame. It remains here in source order; no Ordinary seat is invented.")
+        # browser-core.js decorateUnplacedProper
+        return "The Missal places this " + position + " the Order of Mass."
     return None
 
 
@@ -488,6 +492,7 @@ def events(ink: Ink, view: dict, *, rubrics: bool = True, accent: str = "$primar
     seen_notes = getattr(ink, "_seen_notes", None)
     leading_blank = getattr(ink, "_leading_blank", True)
     rule_width = min(pair_width or 72, getattr(ink, "_rule_width", 72) or 72)
+    over = getattr(ink, "_statements", ())
     for index, event in enumerate(view.get("events") or []):
         kind = event.get("kind")
         if kind == "ordinary-section":
@@ -502,6 +507,13 @@ def events(ink: Ink, view: dict, *, rubrics: bool = True, accent: str = "$primar
                 continue
             if leading_blank or index > 0:
                 ink.line()
+            # A part that not every Mass has stands under the statement of when it is said.
+            statements = tuple(event.get("statements") or ())
+            for statement in statements:
+                if statement not in over:
+                    ink.line(statement, "italic $text-muted").line()
+            over = statements
+            setattr(ink, "_statements", over)
             ordinary_element(ink, event, ordinary, rubrics=rubrics, accent=accent,
                              pair_width=pair_width, seen_notes=seen_notes)
             continue
@@ -526,7 +538,7 @@ def events(ink: Ink, view: dict, *, rubrics: bool = True, accent: str = "$primar
                 ink.line(note, "italic $warning")
         elif kind == "proper-choice":
             # A Missal follows the elected option. Read keeps the alternative texts for comparison.
-            ink.line(event.get("title") or "Source Proper choice", f"bold {accent}")
+            ink.line(event.get("title") or "Choice", f"bold {accent}")
             if event.get("note") and not missal_mode:
                 ink.line(event["note"], "italic $warning")
             if event.get("basis") and not missal_mode:
@@ -590,7 +602,7 @@ def ordinary_variant_groups(ordinary: dict):
             applicability = option.get("applicability")
             label = option["name"]
             if applicability == "unresolved":
-                label += " — applicability unresolved"
+                label += " — not settled for this day"
             elif applicability == "inapplicable":
                 label += " — not appointed here"
             if option["id"] == selected:
@@ -625,7 +637,7 @@ def choice_label(event: dict, option: dict) -> str:
     """A source proper choice's option, by the page's name for it."""
     opt_id = option.get("id") or ""
     opt_name = "Pray (optional)" if opt_id == "pray" else ("Omit" if opt_id == "omit" else (option.get("label") or opt_id))
-    return f"{event.get('title') or 'Source Proper choice'}  →  {opt_name}"
+    return f"{event.get('title') or 'Choice'}  →  {opt_name}"
 
 
 def clean_choice_reason(choice: dict, view: dict) -> str:
@@ -717,7 +729,7 @@ def memorial_sources(view: dict) -> dict:
 def withheld_positions(ink: Ink, view: dict, before: str | None) -> None:
     for group in (view.get("partialReading") or {}).get("positions", []):
         if group["beforeEventId"] == before:
-            ink.line().line(group["label"], "bold").line("Use in this edition is unverified.", "italic $text-muted")
+            ink.line().line(group["label"], "bold").line("It is not certain that this missal uses this text here.", "italic $text-muted")
             for related in group.get("relatedReadings", []):
                 ink.line(related["label"] + "  [,] Reading settings", "$text-muted")
 
@@ -743,9 +755,9 @@ def formulary_gap(ink: Ink, view: dict) -> None:
 def source_witness(ink: Ink, view: dict, *, detail: bool = False) -> None:
     links = list(witness_readings(view))
     if view.get("partialReading") and not detail:
-        title = "Scripture from this rite" if view["partialReading"]["kind"] == "rite-scripture" else "Partial formulary"
+        title = "Scripture from this rite" if view["partialReading"]["kind"] == "rite-scripture" else "Part of this Mass"
         ink.line(title, "bold").line(view["partialReading"]["description"])
-        ink.line("Appointment sources  [d] Study" + ("  ·  [,] Source texts" if links else ""), "$text-muted")
+        ink.line("Why this is uncertain  [d] Study" + ("  ·  [,] Source texts" if links else ""), "$text-muted")
     opening = next((link for _, link in links if link.get("rite_opening")), None)
     if opening and not detail:
         ink.line("Complete rite in facsimile", "bold")

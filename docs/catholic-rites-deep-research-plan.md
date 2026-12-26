@@ -108,6 +108,26 @@ After every research or extraction wave, all new and modified records must pass 
 
 All numbers below were computed programmatically on `2026-12-03` across the live canonical tree (incorporating Batch 5, the `2026-11-25` multi-rite expansion, and the `2026-12-03` Wave-2 native-text/parentage additions).
 
+### 2.0 State on 2026-12-24
+
+The tables from 2.1 on are the audit of 2026-12-03 and are kept as it was taken. These are the counts after the research of December 2026
+([report](../workflows/reviews/missal-preeminence-2026-12-23/REPORT.md)):
+
+| What is counted | 2026-12-03 | 2026-12-24 |
+| --- | ---: | ---: |
+| Stage dossiers | 42 | 70 |
+| Traditions in the taxonomy | 278 | 370 |
+| Book stages | 569 | 1,736 (79 provisional) |
+| Transitions | 175 | 1,534 (562 revisions, 594 later witnesses, 346 receptions, 32 branches) |
+| Transitions with texts compared | 38 | 68 |
+| Declared gaps | 318 | 551 |
+| Relationships between rites | 92 | 287 |
+| Latin acts | 59 | 219 |
+| Eastern acts | not counted | 235 |
+| Checked texts in the timeline | 47 | 71 |
+| Sentences that say what changed | 0 | 2,467 on 66 pages |
+| Stories across rites | 0 | 100 |
+
 ### 2.1 Corpus Baseline Totals
 
 | Corpus Dimension | Exact Live Count | Breakdown / Audit Notes |

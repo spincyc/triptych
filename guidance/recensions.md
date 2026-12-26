@@ -305,8 +305,9 @@ What can be measured about the distance itself is narrower and comes from
 | `reslotted` | 8 |
 | `renamed` | 3 |
 | `moved` | 3 |
-| `replaced` | 2 |
-| Departures recorded at the 1962 edition against that state | 4 (1 `added`, 3 `unrecorded`) |
+| `replaced` | 3 |
+| `added` | 1 |
+| Departures recorded at the act of 1959 against that state | 2 `replaced` |
 
 **Twenty of thirty-eight modelled units — 53 % — do not survive the reform.**
 
@@ -343,6 +344,11 @@ A recension now inherits its base's year builder through `temporal_base`, which
 is item 3's second option — placements are the base's — made explicit rather
 than assumed. This is correct for the date and says nothing about the hour, and
 the pre-1955 Easter Vigil is a difference of hour.
+
+Since 23 December 2026 the pre-1955 calendar also departs in dates. The shared
+builder takes an `earlier` branch for it, and `kalendarium.yaml` beside its
+`propers.yaml` supplies the fixed octaves, vigils and grades.
+`guidance/liturgy/calendar-computation.md` lists each departure.
 
 **One departure kind per row was not enough.** The Triduum is where one liturgy
 departs several ways at once: the pre-1955 Holy Saturday service is `moved` to
@@ -407,9 +413,9 @@ exists to prevent. The mechanical ambiguity is closed: `stands_before` is a
 nonempty unique list of act ids, and the primary departure and every `also` row
 may carry an optional `act`, each resolved against the same act inventory. That
 row field names the act-history station or attribution record for the claim. It
-does not turn an `unrecorded` difference into a proved causal instrument:
-`editio-typica-1962` may be the station at which a difference is inventoried
-while the basis still says that no promulgating act was found. An unset `act`
+does not turn an `unrecorded` difference into a proved causal instrument: a later
+book may be the station at which a difference is inventoried while the basis still
+says that no promulgating act was found. An unset `act`
 is the honest representation when no station has been established.
 
 There are also at least two states here worth carrying and not one. The state
@@ -511,8 +517,7 @@ whose row count and whose output count moved together would not be a projection.
 
 The six rows carry six further kinds under `also`, so **twelve departure claims
 in six rows** — three `moved`, one `renamed`, one `added` and one `absent` as
-primaries, and two `reslotted`, two `renamed`, one `replaced` and one
-`unrecorded` beneath them.
+primaries, and two `reslotted`, two `renamed` and two `replaced` beneath them.
 
 ### 9.4 The direction, verified rather than assumed
 
@@ -695,6 +700,7 @@ library's evidence vocabulary:
 | --- | --- |
 | `located-only` | an identified lead, not read |
 | `ocr-structure-read` | enough to establish large-scale structure, never wording |
+| `text-layer-collated` | two printings' text was compared by machine and the unsettled words were read on the page image |
 | `source-read` | the cited source was read at the basis the evidence row states |
 | `page-image-collated` | the stated witness text was checked against its page image |
 
@@ -747,6 +753,14 @@ purpose still controls: this surface may identify itself only as an approximate
 finding aid and may not represent a resolved day as the unqualified pre-1955
 answer.
 
+Since 23 December 2026 the rows follow *Divino afflatu* (AAS 3, 1911, pp.
+641-648) and its implementing decree (AAS 5, 1913, pp. 457-464) on the native
+grades recorded in `kalendarium.yaml`. An ordinary Sunday yields only to doubles
+of the first or second class, feasts of the Lord and their octave days. The
+1922 Tours printing is the control: where its Kalendarium differs from the
+accepted witness, the record says how. Solved cases drawn from the Catholic
+Directory for Scotland of 1943 to 1952 check the result.
+
 ### 10.3 What the 1920 typical edition coverage record establishes
 
 The calendar states its departures from the 1962 edition. They include the
@@ -767,9 +781,9 @@ Nine Common families have dated referrals with independently confirmed chant
 appointments. Attestation attaches to the named feast, donor, role and seasonal
 rubric. The calendar records separately whether the words of that role have
 been established. Other inherited words can be consulted with their edition
-of residence shown. Fourteen Latin prayer bodies have independent review
-against the Bonn witness and the 1922 Tours printing. The Ordinary draws in
-part on an 1861 lay witness. The coverage header reports what each domain
+of residence shown. Most Latin Collects, Secrets, Postcommunions and chants are
+attested against the Bonn witness and the 1922 Tours printing, each with the way
+it was checked (section 10.5). The Ordinary draws in part on an 1861 lay witness. The coverage header reports what each domain
 supplies. [Calendar record](../src/sources/calendars/roman-pre-1955/propers.yaml)
 
 The maintainer's 2026-10-19 decision accepts the Bonn 2004 reimpressio of the
@@ -837,8 +851,76 @@ Latin bodies remain governed by the existing withholding rule.
 This small inventory is not a change to frozen source-library schema v1. Its
 custom source/publication validator is `_proper_target_overrides.py`, called
 by `_proper_latin.py` and `mass-propers`; the owning calendar check validates
-it too. Its exact three-owner boundary requires an explicit successor schema
-and source-reviewed cohort before expansion.
+it too. Its exact three-owner boundary stays closed. Later prayers use the
+successor schema in section 10.5.
+
+### 10.5 Attestation batches: any number of bodies, each saying how it was checked
+
+`_proper_target_attestations.py` owns
+`roman-pre-1955-proper-target-attestations-<batch>-v1.toml`
+(`triptych-proper-target-attestations/v1`). The three frozen inventories keep
+their own validator and take precedence at their coordinates.
+
+A batch names whole Masses and accounts for every direct Latin body in them:
+attested, or `unresolved` with a reason. A prayer that only the collator has
+read stays `awaiting-independent-reading`. Each attested row binds the owner, the
+hash of the inherited body, the hash and line of the attested body in a tracked
+text artifact, the printed page, image number and column in Bonn and in the
+1922 Tours missal, the conclusion Bonn prints, and one evidence class:
+
+| Class | What was done |
+| --- | --- |
+| `page-images-read` | the whole prayer was read on both page images |
+| `typeset-and-scan-text-spots-read` | Bonn's typeset text and two machine readings of the 1922 scan were compared; each word they did not settle was read on the 1922 page image and is listed |
+| `typeset-and-scan-text` | the same comparison, with every word settled |
+| `page-images-read-schott-1929` | the 1922 missal lacks the text; it was read whole on the page images of Bonn and of the 1929 Schott missal |
+| `page-images-read-three-printings` | the 1922 missal and Bonn differ; the text was read whole on the page images of both and of the 1929 Schott missal |
+
+The class is a claim about method. A machine class may cite only passages
+recorded as `acquired`, and a page class only passages recorded as `verified`,
+so neither can stand in for the other. The reader shows the class in plain
+words beside the prayer.
+
+The validator recomputes agreement on each load. Words must agree with the
+inherited body after the closed spelling table; conclusions are compared by
+kind, never by length. A different word needs `page-images-read` and a stated
+variant. Each corrected Bonn misprint is listed with its basis. A stale body,
+an unknown, repeated or missing owner, a changed source graph, or a review that
+does not cover the rows refuses the whole batch.
+
+The last two classes need a second control: a batch's `second_control` table names
+a tracked Latin extract of a later public-domain printing, never its scan. The
+rights finding for that book must list every text taken from it, and nothing but
+its Latin is tracked. Such a row states its place in the later book apart from any
+1922 place. A row on three printings records all three readings; the text follows
+the two that agree, and the reader sees each reading.
+
+Five rules came from errors the page readings caught:
+
+- **Search the scan's text only inside the place named.** One page prints the
+  Secret for a Doctor who was a bishop above the Secret for one who was not.
+  Text taken from the whole page confirmed a word from the wrong prayer.
+- **Agreement of two printings settles nothing where they differ.** When Bonn
+  and the 1922 missal disagree and neither word is an evident misprint, the
+  prayer stays unresolved, even
+  when one of them has the 1962 word. Only a third printing can settle it.
+- **One scanned letter cannot vouch for two words.** «supérbi sǽculi» passed as
+  «supérbis sǽculi». If a neighbour sharing the boundary letter is
+  damaged, read both.
+- **A name may hide a difference.** The Common's «beátus N. Abbas» passed as
+  «beátus Sabbas», and one Bonn prayer has no `N.` where the text has two
+  names. Read the name and the words beside it in both printings.
+- **Look at the day's own Mass.** Words found elsewhere in the 1922 missal do
+  not show that it agrees here. On 15 September it has the 1962 Collect, and
+  Bonn does not.
+
+If an inherited body is corrected, its row goes stale and the batch refuses.
+Collate that prayer again; do not re-pin the hash alone.
+
+A prayer that `roman-pre-1955` states itself, because no inherited body answers
+its place, is not an override. Its text stands in `propers.yaml`, and its row in
+`roman-pre-1955-proper-latin-provenance-v1.toml` names the Bonn page and a
+tracked transcription of the 1922 page. It is read in full on both page images.
 
 ## 11. The book a recension names, and the key it keeps
 

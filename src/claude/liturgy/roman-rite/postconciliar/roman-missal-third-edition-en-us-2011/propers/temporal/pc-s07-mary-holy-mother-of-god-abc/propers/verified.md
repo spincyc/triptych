@@ -78,10 +78,11 @@ proclaimed in the United States at these places (`research/context.md`,
 | Verse | Douay–Rheims (Clementine) | The proclaimed sense | Latin |
 | --- | --- | --- | --- |
 | Nm 6:25 | the Lord "shew his face" | the face made to shine | *Nova Vulgata* *Illuminet* |
+| Nm 6:26 | "The Lord turn his countenance to thee" | the Lord looks kindly; no countenance is named | both Latin texts *Convertat Dominus vultum suum ad te* |
 | Ps 67 (66):2 | adds "and may he have mercy on us" | no such clause | absent from the *Nova Vulgata* |
 | Ps 67 (66):3 | "That we may know thy way" | the way made known | *Nova Vulgata* *ut cognoscatur* |
-| Gal 4:4 | "made of a woman, made under the law" | "born" in both places | both Latin texts have *factum*; the Latin Fathers and Aquinas argue from it |
-| Gal 4:6-7 | "your hearts"; "he is not a servant" | "our hearts"; "you are not" | *Nova Vulgata* *corda nostra*, *non es* |
+| Gal 4:4 | "made of a woman, made under the law" | "born" in both places | both Latin texts have *factum* in both places, for the Greek γενόμενον, which stands twice; the Latin Fathers and Aquinas argue from it (`research/scope.md` §4) |
+| Gal 4:6-7 | "your hearts"; "he is not a servant" | "our hearts"; "you are not" | *Nova Vulgata* *corda nostra*, *non es*. Greek copies differ between "your" and "our hearts" (`research/scope.md` §4) |
 | Lk 2:17 | "they understood" | "they made known" | *Nova Vulgata* *notum fecerunt* |
 
 Two lesser differences touch no quotation of weight. In Heb 1:1-2 the
@@ -108,4 +109,11 @@ absent from the *Nova Vulgata*.
 Scripture appears in the public-domain Douay–Rheims (Challoner) and Clementine
 Vulgate. Approved United States English is not reproduced. Missal texts are
 cited by Latin incipit and description; the owner names the controlling rights
-records. The Sedulius verses are a fifth-century public-domain poem.
+records. The Sedulius verses are a fifth-century public-domain poem. Each
+Entrance antiphon has a public-domain English made from the same Latin: *Salve,
+sancta Parens* in Cummiskey's missal (Philadelphia, 1861, printed p. 507), and
+*Lux fulgebit* in Lasance's *New Roman Missal* (1945 revision printed in 1946,
+printed p. 140; public domain in the United States by nonrenewal,
+`lasance-new-roman-missal-rights-v1.toml`). Both are bound
+(`research/source-bindings.toml` 111 and 112). A study that quotes one names
+the book and says that it is not the approved text.

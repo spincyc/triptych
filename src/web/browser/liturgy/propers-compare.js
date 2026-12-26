@@ -156,8 +156,10 @@
         label: comparison.dimension === 'bible-edition' ? sideBibles[index].label : comparison.dimension === 'translation-witness' ? chosen[index].label : comparison.dimension === 'reading-alternative'
           ? input.T.missalLabel(input.structure) + ' · ' + input.T.titleCase(side.id) + ' reading'
           : comparison.dimension === 'lectionary-cycle'
-          ? input.T.missalLabel(input.structure) + ' · Cycle ' + side.id
-          : input.T.languageName(side.id) + ' orations',
+          ? input.T.missalLabel(input.structure) + ' · ' + input.T.cycleLabel(side.id)
+          : input.T.languageName(side.id) + ' prayers',
+        shortLabel: comparison.dimension === 'reading-alternative' ? input.T.titleCase(side.id) + ' reading'
+          : comparison.dimension === 'lectionary-cycle' ? input.T.cycleLabel(side.id) : null,
         structure: input.structure, mass: mass, bible: sideBibles[index],
         fragments: loaded[index].fragments, companion: loaded[index].companion
       };
@@ -205,24 +207,24 @@
     root.TriptychSourceChoiceControls.replaceReading(input.reading, built.rendered.fragment, input.runtime);
     input.reading.setAttribute('aria-busy', 'false');
     input.readerShell.setContents(built.rendered.contents);
-    input.title.textContent = built.mass.name || built.mass.key;
+    const named = root.Triptych.showTitle(input.title, built.mass);
     const bibles = built.view.dimension === 'bible-edition';
     const witnesses = built.view.dimension === 'translation-witness';
     const cycles = built.view.dimension === 'lectionary-cycle';
     const alternatives = built.view.dimension === 'reading-alternative';
-    input.typeLine.textContent = bibles ? 'Date-independent Bible renderings' : witnesses ? 'Date-independent translation witnesses' : alternatives ? 'Date-independent reading alternatives' :
-      cycles ? 'Date-independent lectionary cycles' : 'Date-independent oration languages';
+    input.typeLine.textContent = bibles ? 'Two Bibles compared' : witnesses ? 'Two translations compared' : alternatives ? 'Two readings compared' :
+      cycles ? 'Two years of readings compared' : 'Two languages compared';
     input.metaLine.textContent = root.Triptych.missalLabel(input.structure) + ' · ' +
       built.view.sides.map(function (side) {
         return bibles || witnesses ? side.id : alternatives ? root.Triptych.titleCase(side.id) + ' reading' :
-          cycles ? 'Cycle ' + side.id : root.Triptych.languageName(side.id);
+          cycles ? root.Triptych.cycleLabel(side.id) : root.Triptych.languageName(side.id);
       }).join(' / ') + (bibles || witnesses || cycles || alternatives ? ' · Compare' : ' orations · Compare');
     const incomplete = built.view.units.some(function (unit) {
       return unit.sides.some(function (cell) { return cell.status !== 'text-held' ||
         (cell.bibleCitations || []).some(function (citation) { return citation.state === 'refused'; }); });
     });
     const notices = [];
-    if (incomplete) notices.push('Some compared slots have unavailable text or are absent; each side is identified below.');
+    if (incomplete) notices.push('Some parts of the Mass have no text on one side; each says why below.');
     if (alternatives) {
       const pending = built.view.sides[0].result.unresolvedChoices.map(function (choice) {
         const event = built.view.sides[0].result.events.find(function (one) { return one.id === choice.id; });
@@ -232,8 +234,25 @@
     }
     input.coverageNotice.textContent = notices.join(' ');
     input.coverageNotice.hidden = !notices.length;
-    root.document.title = (built.mass.name || built.mass.key) + ' — Compare — Triptych';
+    root.document.title = named + ' — Compare — Triptych';
     return { view: built.view, semantic: summary(built.view), semanticIds: built.rendered.semanticIds };
+  }
+
+  /** A comparison that needs a choice first sends the reader back to make it. */
+  function offerResolution(input) {
+    const box = input.reading.querySelector('.candidate-failure');
+    if (!box) return;
+    const heading = box.querySelector('h2');
+    if (heading) heading.textContent = 'Choose first, then compare';
+    const T = root.Triptych;
+    const actions = T.el('div', 'compare-recovery-actions');
+    const back = T.el('button', 'candidate-choice-apply', 'Choose in Read');
+    back.type = 'button';
+    back.addEventListener('click', function () {
+      input.navigate({ mode: 'read' }, URL_KEYS, { location: { kind: 'top', id: null }, focus: 'title' });
+    });
+    actions.appendChild(back);
+    box.appendChild(actions);
   }
 
   function populateDetails(input) {
@@ -243,14 +262,14 @@
     section.appendChild(T.el('h3', null, 'Compare selection'));
     section.appendChild(T.el('p', null,
       input.view.dimension === 'bible-edition'
-        ? 'One date-independent formulary and its other selections are held fixed. Each side renders its citations in the selected Bible edition, with that edition’s numbering and availability. These Bible renderings do not establish the Missal or Lectionary’s appointed wording.'
-        : 'One date-independent formulary and Bible are held fixed. Each side resolves its explicit language, cycle or source reading alternative. Shared functional slots do not assert identical wording or a historical change.'));
+        ? 'The same Mass, read with two Bibles. Each keeps its own verse numbering. Neither is claimed as the wording printed in the Missal or Lectionary.'
+        : 'The same Mass from one book, opened by its name and not by a date. Only the choice named below differs between the two sides.'));
     section.appendChild(T.el('p', null,
-      'Formulary: ' + input.view.anchor.correspondingFormulary +
-      (input.view.dimension === 'bible-edition' ? ' · Bible editions: ' :
-        input.view.dimension === 'translation-witness' ? ' · Translation witnesses: ' :
-        input.view.dimension === 'reading-alternative' ? ' · Reading alternatives: ' :
-        input.view.dimension === 'lectionary-cycle' ? ' · Cycles: ' : ' · Orations: ') +
+      'Mass: ' + input.view.anchor.correspondingFormulary +
+      (input.view.dimension === 'bible-edition' ? ' · Bibles: ' :
+        input.view.dimension === 'translation-witness' ? ' · Translations: ' :
+        input.view.dimension === 'reading-alternative' ? ' · Readings: ' :
+        input.view.dimension === 'lectionary-cycle' ? ' · Cycles: ' : ' · Prayers: ') +
       input.view.sides.map(function (side) { return side.id; }).join(' / ')));
     input.body.appendChild(section);
   }
@@ -323,22 +342,22 @@
         control.required = cycles;
       });
       note.textContent = bibles
-        ? 'Choose another Bible edition. The formulary, prayer language and other selections stay fixed; Bible citations retain their own numbering and availability.'
+        ? 'Choose another Bible. The Mass and its prayers stay the same; each Bible keeps its own verse numbering.'
         : witnesses
-        ? 'Choose two translation witnesses. Each keeps its own partial coverage and source qualifications.'
+        ? 'Choose two translations. Neither need translate every prayer; a missing one is marked.'
         : alternatives
-        ? 'Choose both source reading alternatives explicitly. This comparison appoints neither for a date.'
+        ? 'Choose the two readings to set side by side. Neither is recommended for a date.'
         : cycles
-        ? 'Choose both held cycles explicitly. Bible passages keep their edition and coverage qualifications.'
-        : 'The selected formulary will be resolved independently in each language.';
+        ? 'Choose the two years of readings to set side by side.'
+        : 'The same Mass, with its prayers in two languages.';
     }
     dimension.addEventListener('change', fields);
     button.addEventListener('click', function () {
       setup.hidden = false;
       const state = input.runtime.normalized && input.runtime.normalized.state;
-      select.replaceChildren(new Option('Choose another oration language', ''));
+      select.replaceChildren(new Option('Choose another language', ''));
       if (!state || !state.formulary) {
-        note.textContent = 'Choose an exact formulary before comparing.';
+        note.textContent = 'Choose a Mass before comparing.';
         return;
       }
       const languages = ['la'].concat((input.runtime.structure.coverage &&
@@ -352,8 +371,8 @@
       const cycleOption = dimension.querySelector('[value="lectionary-cycle"]');
       cycleOption.disabled = cycles.length < 2;
       [primary, peer].forEach(function (control) {
-        control.replaceChildren(new Option('Choose a held cycle', ''));
-        cycles.forEach(function (cycle) { control.appendChild(new Option('Cycle ' + cycle, cycle)); });
+        control.replaceChildren(new Option('Choose a year', ''));
+        cycles.forEach(function (cycle) { control.appendChild(new Option(input.T.cycleLabel(cycle), cycle)); });
       });
       const alternatives = heldAlternatives(input.runtime.result);
       dimension.querySelector('[value="reading-alternative"]').disabled = alternatives.length < 2;
@@ -374,7 +393,7 @@
       dimension.querySelector('[value="translation-witness"]').disabled = witnesses.length < 2;
       const compactWitness = root.TriptychSourceChoiceControls && root.TriptychSourceChoiceControls.compactWitnessOptionLabel;
       [witness, peerWitness].forEach(function (control) {
-        control.replaceChildren(new Option('Choose a translation witness', ''));
+        control.replaceChildren(new Option('Choose a translation', ''));
         witnesses.forEach(function (row) {
           const text = compactWitness ? compactWitness(row.label, row.id) : row.label;
           const opt = new Option(text, row.id);
@@ -407,14 +426,14 @@
         note.textContent = 'Choose a different published Bible edition.'; return;
       }
       if (witnesses && (!witness.value || !peerWitness.value || witness.value === peerWitness.value)) {
-        note.textContent = 'Choose two different translation witnesses.'; return;
+        note.textContent = 'Choose two different translations.'; return;
       }
       if (alternatives && (!alternative.value || !peerAlternative.value || alternative.value === peerAlternative.value)) {
-        note.textContent = 'Choose two different source reading alternatives.';
+        note.textContent = 'Choose two different readings.';
         return;
       }
       if (!alternatives && !witnesses && !bibles && (cycles ? !primary.value || !peer.value || primary.value === peer.value : !select.value)) {
-        note.textContent = cycles ? 'Choose two different held cycles.' : 'Choose another oration language.';
+        note.textContent = cycles ? 'Choose two different years.' : 'Choose another language for the prayers.';
         return;
       }
       const captured = input.readerShell.captureSemanticLocation();
@@ -439,7 +458,7 @@
   return Object.freeze({
     URL_KEYS: URL_KEYS, sideRequest: sideRequest, preflight: preflight, build: build, heldCycles: heldCycles, heldAlternatives: heldAlternatives, heldWitnesses: heldWitnesses,
     compareLocation: compareLocation, fromCompareLocation: fromCompareLocation,
-    summary: summary, present: present, populateDetails: populateDetails,
+    summary: summary, present: present, offerResolution: offerResolution, populateDetails: populateDetails,
     bindControls: bindControls
   });
 }));

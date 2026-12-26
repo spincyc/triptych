@@ -21,6 +21,8 @@ PREF_KEYS = (
     "ordinary_language",
     "text_display",
     "rubrics",
+    "sprinkling",
+    "low_mass_prayers",
     "companion",
 )
 

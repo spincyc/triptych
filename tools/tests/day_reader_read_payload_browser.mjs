@@ -15,9 +15,9 @@ const require = createRequire(import.meta.url);
 const ROOT = resolve(import.meta.dirname, '../..');
 const Payload = require(resolve(ROOT, 'src/web/browser/liturgy/reader-proper-payload.js'));
 const lastSundayPack = 'structure/propers/mass-packs/roman-1962/' +
-  Payload.bucketName('last-sunday-after-pentecost', 16) + '.json.gz';
+  Payload.bucketName('last-sunday-after-pentecost', Payload.DEFAULT_PACK_BUCKETS) + '.json.gz';
 const pentecost10Pack = 'structure/propers/mass-packs/roman-1962/' +
-  Payload.bucketName('pentecost-10', 16) + '.json.gz';
+  Payload.bucketName('pentecost-10', Payload.DEFAULT_PACK_BUCKETS) + '.json.gz';
 const CHROME = process.env.TRIPTYCH_CHROME || '/usr/bin/chromium';
 const SCRATCH = resolve(process.env.TRIPTYCH_BROWSER_SCRATCH ||
   resolve(ROOT, '.scratch/day-read-payload-browser'));
@@ -249,7 +249,7 @@ try {
   assert.equal(missal.loads['structure/propers/catalog/roman-1962.json.gz'], 1);
   assert.equal(missal.loads[lastSundayPack], 1);
   assert.equal(missal.loads['structure/propers/roman-1962.json.gz'], undefined);
-  assert.equal(missal.loads['structure/ordinary/roman-1962.json'], 1);
+  assert.equal(missal.loads['structure/ordinary/roman-1962.json.gz'], 1);
   assert.ok(await evaluate(cdp, `document.querySelectorAll('#reader-document .ordinary-element').length > 0`));
 
   // The Visitation has commemorated Propers and keeps the full source structure.

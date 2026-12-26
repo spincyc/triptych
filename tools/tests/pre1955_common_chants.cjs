@@ -53,12 +53,19 @@ check(leo, '2027-04-11', 'paschal', false);
 check(leo, '2031-04-11', null, false);
 check(leo, '2036-04-11', null, false);
 check(leo, null, null, false);
+// A saint's own rule follows the season of the actual day, not the usual one.
+check('s-bonifatii-episcopi-martyris', '2026-06-05', 'outside-paschal', true);
+check('s-bonifatii-episcopi-martyris', '2030-06-05', 'paschal', false);
+check('s-polycarpi-episcopi-martyris', '2026-01-26', 'regular', true);
+check('s-polycarpi-episcopi-martyris', '2035-01-26', 'tract', true);
 
 // The preceding rite is reachable from that Sunday's Mass, without a second Mass candidate.
 const palm = structure.masses.find(mass => mass.key === 'palm-sunday');
 const blessing = structure.masses.find(mass => mass.key === palm.preceding_service.mass);
 assert.equal(blessing.ordinary_frame.applicability, 'none');
-assert.deepEqual(blessing.propers.map(row => row.name), ['Lesson', 'Gospel']);
+assert.deepEqual(blessing.propers.filter(row => row.source === 'scripture').map(row => row.name), ['Lesson', 'Gospel']);
+assert.equal(blessing.propers[0].name, 'Antiphon');
+assert.equal(blessing.propers.at(-1).name, 'Responsory at the Entry');
 for (let year = 2027; year <= 2036; year += 1) {
   const days = Object.values(data('calendar/' + calendar + '/' + year + '.json').days);
   assert.equal(days.filter(rows => rows.some(row => row.key === palm.key)).length, 1);

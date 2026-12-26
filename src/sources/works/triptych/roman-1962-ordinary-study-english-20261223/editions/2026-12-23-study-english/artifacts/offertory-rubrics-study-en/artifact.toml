@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223.offertory-rubrics-study-en"
+edition_id = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223"
+artifact_type = "project-study-translation"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "project-created"
+rights_basis = "New Triptych-authored study English under CC BY 4.0, translated from the public-domain Latin of the 1922 Missal. Not an approved liturgical translation."
+rights_jurisdiction = "United States"
+provenance = "Translated on 2026-12-23 from the 1922 Mame Latin: row 1 from printed p. 275, artifact PDF p. 389; row 2 from p. 276, PDF p. 390; row 3 from p. 277, PDF p. 391; rows 4-6 from p. 278, PDF p. 392. The 1962 Missal has the same Latin for every row but row 2, which it words differently. The page images of the 1945 Lasance missal (printed pp. 765-768 and 772) and of the 1925 Lefebvre missal (printed pp. 43-45 and 49-51) were read first: both print short directions of their own there and neither translates these rubrics. No other English was used. No human review or liturgical approval is claimed."
+retrieved = "2026-12-23"
+sha256 = "2dadbbb5e2fa08f078acdd910d074e14c55b2299f971ee8fe31a79aaecf317d2"
+byte_size = 1660
+path = "src/sources/works/triptych/roman-1962-ordinary-study-english-20261223/editions/2026-12-23-study-english/artifacts/offertory-rubrics-study-en/text.tsv"
+indexable = true
+encoding = "utf-8"
+projected_from = ["artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"]
+transformation = "Translate each Latin rubric whole for study; add no word, date or discipline that the Latin does not state; give the words the Latin quotes from the Mass in English."
+notes = "One row for each printed paragraph of a Latin rubric. Readers must label it as project study English and not offer it for recitation."

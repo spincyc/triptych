@@ -9,11 +9,11 @@
 <link rel="stylesheet" href="liturgy.css">
 <link rel="stylesheet" href="reader-shell.css">
 <link rel="stylesheet" href="propers-reader.css">
+<link rel="stylesheet" href="proper-landing.css">
 <link rel="stylesheet" href="reader-instrument.css">
-<link rel="stylesheet" href="reader-compare-view.css">
-<link rel="stylesheet" href="reader-study-view.css">
 <link rel="stylesheet" href="reader-share-print.css">
 <link rel="stylesheet" href="reader-text-size.css">
+<link rel="stylesheet" href="reader-settings.css">
 <link rel="stylesheet" href="reader-workspace.css">
 </head>
 <body class="propers-reader-candidate">
@@ -35,7 +35,7 @@
   </div>
   <header class="reader-identity" aria-labelledby="formulary-title">
     <p class="reader-context">Propers · Read</p>
-    <h1 id="formulary-title" class="celebration-title" tabindex="-1">Choose a formulary</h1>
+    <h1 id="formulary-title" class="celebration-title" tabindex="-1">Choose a Mass</h1>
     <p id="formulary-type" class="entry-title"></p>
     <details class="reader-coverage">
       <summary>Edition, texts and sources</summary>
@@ -85,10 +85,10 @@
     </header>
     <div class="surface-body">
       <form id="proper-search-form" class="proper-search-form surface-field" role="search">
-        <label for="proper-search-input">Find a formulary in this missal</label>
+        <label for="proper-search-input">Find a Mass in this missal</label>
         <div class="proper-search-controls">
           <input id="proper-search-input" type="search" autocomplete="off"
-                 placeholder="Title, incipit, citation, fixed MM-DD, witness…">
+                 placeholder="Requiem, Corpus Christi, Romans 13">
           <button class="surface-apply" type="submit">Search</button>
         </div>
       </form>
@@ -100,12 +100,13 @@
           <label for="reader-missal">Missal</label>
           <select id="reader-missal" name="missal"></select>
         </div>
+        <p class="reader-ways is-wide"><a href="editions.html">Rites and editions</a> · <a href="order-of-mass.html">Order of Mass without a date</a></p>
         <div class="surface-field">
-          <label for="reader-type">Formulary type</label>
+          <label for="reader-type">Kind of Mass</label>
           <select id="reader-type" name="type"></select>
         </div>
         <div class="surface-field is-wide">
-          <label for="reader-formulary">Formulary</label>
+          <label for="reader-formulary">Mass</label>
           <select id="reader-formulary" name="mass"></select>
           <details class="formulary-notes-disclosure" hidden>
             <summary>About movable &amp; resumed Sundays</summary>
@@ -122,11 +123,11 @@
           <select id="reader-bible" name="bible"></select>
         </div>
         <div class="surface-field">
-          <label for="reader-orations">Orations</label>
+          <label for="reader-orations">Prayers</label>
           <select id="reader-orations" name="orations"></select>
         </div>
         <div class="surface-field is-wide" id="reader-witness-field" hidden>
-          <label for="reader-witness">Translation witness</label>
+          <label for="reader-witness">English version</label>
           <select id="reader-witness" name="translation-witness"></select>
         </div>
         <div class="surface-field" id="reader-ordinary-lang-field" hidden>
@@ -137,9 +138,9 @@
           <label for="reader-ordinary-option">Ordinary option</label>
           <select id="reader-ordinary-option" name="ordinary-option"></select>
         </div>
-        <button class="surface-apply" type="submit">Read this formulary</button>
+        <button class="surface-apply" type="submit">Read this Mass</button>
       </form>
-      <p id="browse-status" class="surface-note" role="status" aria-live="polite" aria-atomic="true">Choose a formulary to read; none is selected automatically.</p>
+      <p id="browse-status" class="surface-note" role="status" aria-live="polite" aria-atomic="true">Choose a Mass to read.</p>
     </div>
   </dialog>
 
@@ -147,12 +148,12 @@
           data-reader-surface="contents" aria-labelledby="contents-surface-title">
     <header class="surface-head">
       <div>
-        <p class="surface-kicker">Current formulary</p>
+        <p class="surface-kicker">Current Mass</p>
         <h2 id="contents-surface-title">Contents</h2>
       </div>
       <button type="button" class="surface-close" data-reader-close aria-label="Close Contents">×</button>
     </header>
-    <nav class="surface-body semantic-contents" data-reader-contents aria-label="Formulary contents"></nav>
+    <nav class="surface-body semantic-contents" data-reader-contents aria-label="Contents of this Mass"></nav>
   </dialog>
 
   <dialog id="mode-surface" class="reader-surface" data-reader-surface="mode"
@@ -166,17 +167,17 @@
     </header>
     <div class="surface-body mode-options" role="radiogroup" aria-label="Reader mode">
       <button type="button" role="radio" aria-checked="true" data-mode="read">
-        <strong>Read</strong><span>Continuous reading of the appointed texts.</span>
+        <strong>Read</strong><span>The prayers and readings of the Mass.</span>
       </button>
       <button type="button" role="radio" aria-checked="false" data-mode="missal">
-        <strong>Missal</strong><span>Continuous Ordinary with appointed propers in place.</span>
+        <strong>Missal</strong><span>The whole Mass, with its own texts in their places.</span>
       </button>
       <button type="button" role="radio" aria-checked="false" data-mode="study">
-        <strong>Study</strong><span>Expanded notes and apparatus.</span>
+        <strong>Study</strong><span>With notes on where each text comes from.</span>
       </button>
       <button type="button" role="radio" aria-checked="false" data-mode="compare"
               aria-controls="compare-setup">
-        <strong>Compare</strong><span>Translation witnesses, Bible editions, languages or readings for one formulary.</span>
+        <strong>Compare</strong><span>One Mass in two translations, Bibles, languages or readings.</span>
       </button>
     </div>
     <form id="compare-setup" class="surface-body surface-fields" hidden>
@@ -186,17 +187,17 @@
           <option value="oration-language">Oration language</option>
           <option value="lectionary-cycle">Lectionary cycle</option>
           <option value="reading-alternative">Reading alternative</option>
-          <option value="translation-witness">Translation witness</option>
+          <option value="translation-witness">Translation</option>
           <option value="bible-edition">Bible edition</option>
         </select>
       </div>
       <div class="surface-field" hidden>
         <label for="reader-compare-cycle">Primary cycle</label>
-        <select id="reader-compare-cycle"><option value="">Choose a held cycle</option></select>
+        <select id="reader-compare-cycle"><option value="">Choose a year</option></select>
       </div>
       <div class="surface-field" hidden>
         <label for="reader-compare-peer-cycle">Other cycle</label>
-        <select id="reader-compare-peer-cycle"><option value="">Choose a held cycle</option></select>
+        <select id="reader-compare-peer-cycle"><option value="">Choose a year</option></select>
       </div>
       <div class="surface-field">
         <label for="reader-compare-orations">Other oration language</label>
@@ -213,26 +214,42 @@
         <select id="reader-compare-peer-alternative"><option value="">Choose a source reading alternative</option></select>
       </div>
       <div class="surface-field" hidden>
-        <label for="reader-compare-witness">Primary translation witness</label>
-        <select id="reader-compare-witness"><option value="">Choose a translation witness</option></select>
+        <label for="reader-compare-witness">First translation</label>
+        <select id="reader-compare-witness"><option value="">Choose a translation</option></select>
       </div>
       <div class="surface-field" hidden>
-        <label for="reader-compare-peer-witness">Other translation witness</label>
-        <select id="reader-compare-peer-witness"><option value="">Choose a translation witness</option></select>
+        <label for="reader-compare-peer-witness">Other translation</label>
+        <select id="reader-compare-peer-witness"><option value="">Choose a translation</option></select>
       </div>
       <div class="surface-field" hidden>
         <label for="reader-compare-peer-bible">Other Bible edition</label>
         <select id="reader-compare-peer-bible"><option value="">Choose another Bible edition</option></select>
       </div>
       <p id="compare-setup-note" class="surface-note" role="status"></p>
-      <button class="surface-apply" type="submit">Compare this formulary</button>
+      <button class="surface-apply" type="submit">Compare this Mass</button>
     </form>
     <div class="surface-body surface-secondary-actions" data-reader-secondary-actions>
+      <button type="button" data-reader-settings-open aria-haspopup="dialog" aria-controls="settings-surface"
+              aria-expanded="false">
+        <span class="action-label">Settings</span><span>Languages, page, notes and this device.</span>
+      </button>
       <button type="button" data-reader-action="details" aria-controls="details-surface"
               aria-expanded="false">
         <span class="action-label">Details</span><span>Sources, selection, share and print.</span>
       </button>
     </div>
+  </dialog>
+
+  <dialog id="settings-surface" class="reader-surface settings-surface" data-reader-settings
+          aria-labelledby="settings-surface-title">
+    <header class="surface-head">
+      <div>
+        <p class="surface-kicker">Your reader</p>
+        <h2 id="settings-surface-title">Settings</h2>
+      </div>
+      <button type="button" class="surface-close" data-settings-close aria-label="Close Settings">×</button>
+    </header>
+    <div class="surface-body settings-body" data-settings-body></div>
   </dialog>
 
   <dialog id="details-surface" class="reader-surface details-surface"
@@ -256,20 +273,23 @@
 <script src="ordinary-seating.js"></script>
 <script src="reader-optional-runtime.js"></script>
 <script src="reader-state.js"></script>
+<script src="reader-preferences.js"></script>
 <script src="oration-conclusions.js"></script>
 <script src="source-local-actor-sequences.js"></script>
 <script src="reader-state-adapters.js"></script>
+<script src="reading-choices.js"></script>
 <script src="source-choice-controls.js"></script>
 <script src="reader-shell.js"></script>
 <script src="reader-mode-keyboard.js"></script>
 <script src="propers-events.js"></script>
 <script src="proper-search.js"></script>
 <script src="proper-search-controller.js"></script>
-<script src="propers-compare.js"></script>
 <script src="propers-study.js"></script>
 <script src="propers-read-payload.js"></script>
+<script src="reader-place.js"></script>
 <script src="propers-reader.js"></script>
 <script src="reader-share-print.js"></script>
+<script src="reader-settings.js"></script>
 <script src="reader-text-size.js"></script>
 <script src="reader-workspace.js" defer></script>
 </body>

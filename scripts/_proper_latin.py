@@ -31,6 +31,7 @@ import tempfile
 import tomllib
 
 import _calendars
+import _parsed_cache
 import _qualified_public_domain
 from _session_derivations import session_derived
 from _tooling import code_fingerprint, prune_cache, tree_fingerprint
@@ -249,8 +250,10 @@ class LatinDecision:
         publication.update(self.first_publication)
         projected_context = None
         if permitted and self.target_context:
-            from _proper_target_overrides import public_context
-            projected_context = public_context(self.target_context)
+            import _proper_target_attestations as attested
+            import _proper_target_overrides as target
+            projected_context = (target.public_context(self.target_context)
+                                 or attested.public_context(self.target_context))
         return {
             "text_sha256": self.text_sha256,
             "provenance": provenance,
@@ -819,13 +822,19 @@ def _source_library_cache_entry(root: Path) -> Path | None:
     fingerprint, counted = tree_fingerprint([r for r in roots if r.is_dir()])
     if counted < SOURCE_LIBRARY_CACHE_FLOOR:
         return None
-    code = code_fingerprint(__file__, TRUSTED_REPOSITORY / "tools/source-library")
-    return SOURCE_LIBRARY_CACHE_DIR / f"{fingerprint}-{code}.jsonl"
+    code = code_fingerprint(
+        __file__, TRUSTED_REPOSITORY / "tools/source-library", TRUSTED_REPOSITORY / "scripts/_parsed_cache.py")
+    # An entry points into the record cache, whose keys are made afresh for each Python.
+    python = ".".join(map(str, sys.version_info[:3]))
+    return SOURCE_LIBRARY_CACHE_DIR / f"{fingerprint}-{code}-{python}.jsonl"
 
 
-def _read_source_library_cache(entry: Path) -> tuple[dict, tuple[str, ...]]:
+def _read_source_library_cache(
+    entry: Path, root: Path = TRUSTED_REPOSITORY
+) -> tuple[dict, tuple[str, ...]]:
     """Decode one record at a time. Only admit a complete, matching stream."""
     records = {}
+    texts = _parsed_cache.Records(root)
     with entry.open("rb") as stream:
         header = stream.readline()
         metadata = json.loads(header)
@@ -837,10 +846,10 @@ def _read_source_library_cache(entry: Path) -> tuple[dict, tuple[str, ...]]:
         for _ in range(metadata["count"]):
             line = stream.readline()
             digest.update(line)
-            key, record = json.loads(line)
+            key, record, *text = json.loads(line)
             if not isinstance(key, str) or key in records or not isinstance(record, dict):
                 raise ValueError("invalid source projection row")
-            records[key] = record
+            records[key] = _parsed_cache.Lean.restored(record, texts, *text) if text else record
         if stream.readline() != json.dumps(digest.hexdigest()).encode() + b"\n" or stream.read(1):
             raise ValueError("incomplete or corrupt source projection")
     return records, tuple(metadata["problems"])
@@ -864,7 +873,9 @@ def _write_source_library_cache(entry: Path, records: dict, problems: tuple[str,
 
             write({"count": len(records), "problems": list(problems)})
             for key, record in records.items():
-                write([key, record])
+                # A passage whose text is in the record cache is written with a pointer to it.
+                stored = record.stored() if isinstance(record, _parsed_cache.Lean) else None
+                write([key, record] if stored is None else [key, *stored])
             aside.write(json.dumps(digest.hexdigest()).encode() + b"\n")
         os.replace(aside.name, entry)
     finally:
@@ -900,7 +911,7 @@ def _source_library_records(
     entry = _source_library_cache_entry(root)
     if entry is not None:
         try:
-            records, problems = _read_source_library_cache(entry)
+            records, problems = _read_source_library_cache(entry, root)
             _SOURCE_LIBRARY_CACHE[root] = (records, problems)
             return records, list(problems)
         except (OSError, ValueError, KeyError, TypeError, RecursionError):
@@ -933,8 +944,8 @@ def _source_library_records(
             for problem in library.errors
         )
         records = {
-            record_id: {
-                **dict(record.data),
+            record_id: record.data if type(record.data) is not dict else {
+                **record.data,
                 "record_type": record.record_type,
                 "id": record.record_id,
             }
@@ -1045,10 +1056,12 @@ def _source_record_problems(
 
 def target_overrides(calendar_root: Path, calendar: str, *, document: dict | None = None,
                      registered_sources: Mapping | None = None) -> tuple[list[dict], list[str]]:
-    """The bounded, independently reviewed target-witness body overlay."""
+    """The independently reviewed target-witness bodies: frozen cohorts, then attestation batches."""
+    import _proper_target_attestations as attested
     import _proper_target_overrides as target
     inventory_root = calendar_root.parent / "inventories"
-    if not any((inventory_root / (calendar + suffix)).is_file() for suffix, *_ in target.COHORTS):
+    if (not any((inventory_root / (calendar + suffix)).is_file() for suffix, *_ in target.COHORTS)
+            and not attested.batch_paths(calendar_root, calendar)):
         return [], []
     if document is None:
         document = _calendars.load_document(calendar_root, calendar)
@@ -1056,18 +1069,26 @@ def target_overrides(calendar_root: Path, calendar: str, *, document: dict | Non
         registered_sources, trouble = _source_library_records(calendar_root)
         if trouble:
             return [], list(trouble)
-    return target.load(calendar_root.resolve().parents[2], calendar_root, calendar,
-                       document, registered_sources,
-                       row_problems=_row_problems, source_problems=_source_record_problems)
+    rows, problems = [], []
+    for owner in (target, attested):
+        found, trouble = owner.load(calendar_root.resolve().parents[2], calendar_root, calendar,
+                                    document, registered_sources,
+                                    row_problems=_row_problems, source_problems=_source_record_problems)
+        rows += found
+        problems += trouble
+    return ([], problems) if problems else (rows, [])
 
 
 def target_document(calendar_root: Path, calendar: str, document: dict) -> dict:
     """Replace only target-owned bodies after validation; pending review is inert."""
+    import _proper_target_attestations as attested
     import _proper_target_overrides as target
     overrides, problems = target_overrides(calendar_root, calendar, document=document)
     if problems:
         raise ValueError("; ".join(problems))
-    return target.apply(document, overrides)
+    result = target.apply(document, [row for row in overrides if "context" not in row])
+    return attested.apply(result, [row for row in overrides if "context" in row],
+                          copied=result is not document)
 
 
 def publication_records(
@@ -1139,7 +1160,8 @@ def publication_records(
         if not trouble:
             import _proper_target_overrides as target
             for override in overrides:
-                row = dict(override["provenance"], _target_context=dict(target.CONTEXT))
+                row = dict(override["provenance"],
+                           _target_context=dict(override.get("context") or target.CONTEXT))
                 records[LatinKey.from_mapping(row)] = row
     if not problems:
         for key, row in records.items():
@@ -1207,8 +1229,25 @@ def sidecar_problems(
                 )
             elif isinstance(text, str) and row.get("text_sha256") != text_sha256(text):
                 problems.append(f"{path}: stale text hash for {key.label()}")
-        for key in sorted(set(records) - set(expected)):
-            problems.append(f"{path}: orphan entry for {key.label()}")
+        extra = sorted(set(records) - set(expected))
+        inherited: dict[LatinKey, str] = {}
+        if extra and document.get(_calendars.RECENSION_BASE):
+            # A recension may answer for a body it inherits. The row must name
+            # the exact bytes it inherits; anything else is still an orphan.
+            try:
+                resolved = _calendars.load_document(
+                    calendar_path.parent.parent, calendar)
+            except Exception as error:
+                problems.append(f"{calendar_path}: cannot resolve inherited Latin: {error}")
+            else:
+                inherited = {key: text_sha256(text)
+                             for key, text, _ in body_owners(resolved) if isinstance(text, str)}
+        for key in extra:
+            if key not in inherited:
+                problems.append(f"{path}: orphan entry for {key.label()}")
+            elif (records[key].get("text_sha256") != inherited[key]
+                    or records[key].get("body_status") == REMOVED_BODY_STATUS):
+                problems.append(f"{path}: stale text hash for inherited {key.label()}")
         _, trouble = target_overrides(calendar_path.parent.parent, calendar)
         problems.extend(trouble)
     return problems

@@ -7,6 +7,7 @@ import json
 import os
 from pathlib import Path
 import subprocess
+import tempfile
 import unittest
 
 import yaml
@@ -15,7 +16,7 @@ from test_rg110_diagnostic import ROOT, SOURCE, run_model, tool
 
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, read_json
 
 CODE = Path(os.environ.get("TRIPTYCH_RG110_TEST_CODE", ROOT))
 
@@ -40,7 +41,7 @@ class Rg110Assembly(unittest.TestCase):
 
     @classmethod
     def case(cls, date, identifier=None):
-        year = json.loads((browser_data_root(ROOT) / f"structure/calendar/roman-1962/{date[:4]}.json").read_text())
+        year = read_json(f"structure/calendar/roman-1962/{date[:4]}.json", ROOT)
         return {"id": identifier or date, "date": date, "year": year, "rubrics": copy.deepcopy(cls.rubrics)}
 
     def branch(self, date):
@@ -199,7 +200,7 @@ process.stdout.write(JSON.stringify(results));
             with self.subTest(key=report['key'], mode=report['mode']):
                 self.assertEqual(report['prayers'], 3)
                 self.assertTrue(report['unchanged'] and report['noAttachment'] and report['hold'] and report['unsupported'])
-                self.assertTrue(all(r['holds'] == 1 and r['groups'] == 0 and 'does not establish Office or votive use' in r['text'] for r in report['rendered']))
+                self.assertTrue(all(r['holds'] == 1 and r['groups'] == 0 and 'This page has no date and does not settle which Mass is said' in r['text'] for r in report['rendered']))
 
     def test_read_and_missal_keep_every_member_exact_and_do_not_fill_english_or_latin_holds(self):
         harness = r"""
@@ -272,7 +273,7 @@ let raw = ''; process.stdin.on('data', s => raw += s); process.stdin.on('end', (
         # with proposed code and source, while retaining canonical filenames.
         preload = r"""
 const fs = require('fs'), zlib = require('zlib'), path = require('path'), Module = require('module');
-const root = process.argv[1], code = process.argv[2], rubrics = JSON.parse(process.argv[3]), relations = JSON.parse(process.argv[4]);
+const root = process.argv[1], code = process.argv[2], {rubrics, relations} = JSON.parse(fs.readFileSync(process.argv[3], 'utf8'));
 const products = require(root + '/tools/tests/_product_data.cjs');
 const dataRoot = products.browserDataRoot(root);
 const rubricsPath = path.join(dataRoot, 'structure/rubrics/roman-1962.json');
@@ -344,9 +345,12 @@ require(root + '/scripts/lectern/bridge.js');
             {"id": "propers", "adapter": "liturgy", "fn": "propers", "args": ["roman-1962", "cathedrae-s-petri-apostoli", {"orations": "la", "ordinary": True, "ordinaryLang": "la"}]},
             {"id": "propers-study", "adapter": "liturgy", "fn": "studyPropers", "args": ["roman-1962", "cathedrae-s-petri-apostoli", {"orations": "la"}]},
         ]
-        done = subprocess.run(["node", "-e", preload, str(ROOT.resolve()), str(CODE.resolve()), json.dumps(self.rubrics), json.dumps(self.relations)],
-                              input="\n".join(json.dumps(command) for command in commands) + "\n",
-                              capture_output=True, text=True)
+        with tempfile.NamedTemporaryFile("w", suffix=".json", encoding="utf-8") as proposed:
+            json.dump({"rubrics": self.rubrics, "relations": self.relations}, proposed)
+            proposed.flush()
+            done = subprocess.run(["node", "-e", preload, str(ROOT.resolve()), str(CODE.resolve()), proposed.name],
+                                  input="\n".join(json.dumps(command) for command in commands) + "\n",
+                                  capture_output=True, text=True)
         self.assertEqual(done.returncode, 0, done.stderr)
         replies = {row["id"]: row for row in map(json.loads, done.stdout.splitlines())}
         for identifier, reply in replies.items():
@@ -359,17 +363,17 @@ require(root + '/scripts/lectern/bridge.js');
             self.assertEqual(len(prayers), 3)
             for prayer in prayers:
                 text = words(prayer["blocks"])
-                self.assertEqual(text.count("These two prayers count as one"), 1)
+                self.assertEqual(text.count("These two prayers are said under one ending"), 1)
                 if identifier != "english": self.assertIn("Pauli", text)
             self.assertTrue(row["branch"]["settled"])
         study = words(replies["study"]["value"][0]["blocks"])
-        self.assertIn("two inseparable prayers count as one", study)
+        self.assertIn("Two prayers are said together here and count as one", study)
         direct = replies['propers']['value']
         self.assertTrue(any(a['scope'] == 'inseparable-oration-assembly' for a in direct['explicitAbsences']))
         for prayer in [e for e in direct['events'] if e.get('slot') in {'Collect', 'Secret', 'Postcommunion'}]:
-            self.assertIn('does not establish Office or votive use', words(prayer['blocks']))
-            self.assertNotIn('These two prayers count as one', words(prayer['blocks']))
-        self.assertIn('Unresolved prayer assembly', words(replies['propers-study']['value']))
+            self.assertIn('This page has no date and does not settle which Mass is said', words(prayer['blocks']))
+            self.assertNotIn('These two prayers are said under one ending', words(prayer['blocks']))
+        self.assertIn('so it shows the prayer alone', words(replies['propers-study']['value']))
 
 
 if __name__ == "__main__":

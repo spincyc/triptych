@@ -1,0 +1,33 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "historical-account-v1"
+
+[document.main]
+pdftitle = "La Vulgata: de la pluralidad de la Vetus Latina y el taller de Jerónimo a la Nova Vulgata"
+pdfsubject = "Historia textual y eclesial de la Biblia latina"
+family-format = "history/es-us/biblical-translations/account-format"
+title = "La Vulgata"
+subtitle = "De la pluralidad de la Vetus Latina y el taller de Jerónimo a la Nova Vulgata"
+description = "Historia textual y eclesial de la Biblia latina"
+series-label = "Relatos históricos"
+series = "Historias de las traducciones bíblicas (BT-02)"
+body = [
+  "sections/00-cuestion",
+  "sections/10-vetus-latina",
+  "sections/20-damaso-evangelios-nt",
+  "sections/30-tres-salterios-latinos",
+  "sections/40-belen-hebraica-agustin",
+  "sections/50-deuterocanon-compuesto",
+  "sections/60-transmision-medieval",
+  "sections/70-imprenta-trento-clementina",
+  "sections/80-estudios-textuales",
+  "sections/90-ediciones-criticas-neovulgata",
+]
+appendices = [
+  { source = "sections/100-alcance-y-metodo", roles = ["scope-appendix"] },
+  { source = "sections/110-cronologia", roles = ["timeline"] },
+  { source = "sections/120-referencias", roles = ["references"] },
+]

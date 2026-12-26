@@ -1,0 +1,83 @@
+schema = 1
+record_type = "proper-study-renderings"
+document = "history/es-us/biblical-translations/01-septuagint"
+language = "es-US"
+
+# --- Sagrada Escritura: Vulgata Clementina (traducción propia) y Torres Amat (1883-1884) ---
+
+[[renderings]]
+key = "prologo-siracida-vulgata"
+voice = "own-rendering"
+language = "es"
+locus = "Eclesiástico (Sirácida), Prólogo del traductor (Vulgata Clementina, Eclo 1, 1)"
+original_language = "la"
+original_source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-26-ecclesiasticus-47e0c32c"
+original_locus = "Ecclus 1:1 (Prologus: Multorum nobis et magnorum...)"
+notes = "Traducción propia directa del texto latino en dominio público de la Vulgata Clementina (cotejada con el texto griego de Swete, First1KGreek tlg034 renglón 3, CC BY-SA 4.0) porque la transcripción de Torres Amat (1883-1884) omite el Prólogo de Sirácida; emplea el trato de ustedes."
+
+[[renderings]]
+key = "ester-11-1-torres-amat"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-19-ester-b6cc28fa"
+locus = "Est 11, 1"
+notes = "Texto bíblico de estudio en dominio público (Félix Torres Amat, Barcelona: Montaner y Simón, 1883-1884; transcripción Emendatio CC0 1.0); no es texto litúrgico; conserva la ortografía histórica de 1884; versículo no incluido en scan-collation-f5fb50f1 (estado inspected)."
+
+[[renderings]]
+key = "isaias-7-14-torres-amat"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
+locus = "Is 7, 14"
+notes = "Texto bíblico de estudio en dominio público (Félix Torres Amat, Barcelona: Montaner y Simón, 1883-1884; transcripción Emendatio CC0 1.0); no es texto litúrgico; conserva la ortografía histórica de 1884 y el trato de vosotros propio del traductor; versículo no incluido en scan-collation-f5fb50f1 (estado inspected)."
+
+# --- Testigos patrísticos y magisteriales: originales griego/latino y español histórico ---
+
+[[renderings]]
+key = "jeronimo-daniel-prefacio"
+voice = "own-rendering"
+language = "es"
+locus = "San Jerónimo, Comentario a Daniel, Prefacio (PL 25)"
+original_language = "la"
+original_source_id = "artifact.jerome.commentaria-in-danielem.migne-pl-25-wikisource-1845.latin-text-3fe4ba4f"
+original_locus = "Commentaria in Danielem, Praefatio (Migne PL 25, cols. 617-622 en la transcripción de Wikisource)"
+notes = "Traducción propia directa del texto latino en dominio público de Migne PL 25 (transcripción web de Wikisource en estado inspected) sobre la lectura eclesial de Daniel según Teodoción y los asteriscos y óbelos de Orígenes; emplea el trato de ustedes."
+
+[[renderings]]
+key = "jeronimo-cuestiones-genesis"
+voice = "own-rendering"
+language = "es"
+locus = "San Jerónimo, Cuestiones hebraicas sobre el Génesis, Prefacio (PL 23)"
+original_language = "la"
+original_source_id = "artifact.jerome.quaestiones-hebraicae-in-genesim.latin-vallarsi-migne-pl-23.quaestiones-latin-text-9924ed7b"
+original_locus = "Quaestiones Hebraicae in Genesim, Praefatio (Migne PL 23, línea 1)"
+notes = "Traducción propia directa del texto latino en dominio público de Migne PL 23 (texto tecleado de Corpus Corporum / Wikisource en estado inspected) sobre el testimonio de Josefo que limita la traducción de los Setenta a los cinco libros de Moisés; emplea el trato de ustedes."
+
+[[renderings]]
+key = "agustin-ciudad-de-dios-18-43"
+voice = "published-translation"
+language = "es"
+translator = "José Cayetano Díaz de Beyral"
+source_id = "artifact.augustine.de-civitate-dei.2026-12-15-diaz-de-beyral-spanish-wikisource.book-18-text-d805dad0"
+locus = "San Agustín de Hipona, La ciudad de Dios XVIII, 43"
+notes = "Traducción española en dominio público de José Cayetano Díaz de Beyral (publicada para 1893; transcripción normalizada de Wikisource en español, estado inspected por falta de colación impresa), controlada frente al latín de CSEL 40/2."
+
+[[renderings]]
+key = "origenes-mateo-15-14"
+voice = "own-rendering"
+language = "es"
+locus = "Orígenes de Alejandría, Comentario al Evangelio de Mateo XV, 14 (PG 13, cols. 1293-1296)"
+original_language = "grc"
+original_source_id = "artifact.origen.commentarium-in-matthaeum.2026-sophia-scriptura-pg13-greek.complete-normalized-a38bd2f0"
+original_locus = "Commentarium in evangelium Matthaei XV, 14 (PG 13, cols. 1289c-1296a; source.txt línea 156)"
+notes = "Traducción propia directa del original griego de Migne PG 13 (transcripción OCR de Sophia Scriptura dedicada bajo CC0 1.0; estado inspected) sobre las causas de divergencia entre copias y el empleo de óbelos y asteriscos; emplea el trato de ustedes."
+
+[[renderings]]
+key = "leon-xiii-providentissimus-lxx"
+voice = "own-rendering"
+language = "es"
+locus = "Papa León XIII, encíclica Providentissimus Deus (18 de noviembre de 1893)"
+original_language = "la"
+original_source_id = "artifact.papal.leo-xiii.hf-l-xiii-enc-18111893-providentissimus-deus.2026-10-26-vatican-la.latin-text-e09062bc4caf"
+original_locus = "Providentissimus Deus (1893, texto latino en transcripción web vaticana de ASS 26, línea 15: sobre la Vulgata, la estima de las versiones antiguas y los códices primigenios, con cita de Trento Ses. IV y san Agustín De doct. chr. III, 4)"
+notes = "Traducción propia directa de tres oraciones contiguas del texto latino en dominio público de Providentissimus Deus (1893, línea 15); las ediciones sixtino-clementinas (línea 11) se sintetizan en prosa inmediatamente antes del bloque. Emplea el trato de ustedes."

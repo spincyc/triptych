@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-reading-c6003bb6"
+edition_id = "edition.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "W. G. Henderson’s edition of 1874, with the older text that it prints, is public domain in the United States by expiration of its publication term. The Internet Archive item missaleadusumin00churgoog (University of Michigan, digitized by Google) is marked NOT_IN_COPYRIGHT. These are plain page images; faithful reading of the historical Latin adds no separately claimed rights. Excluded from Triptych’s CC BY 4.0 license. Users remain responsible for the law outside the United States."
+rights_jurisdiction = "United States"
+source_url = "https://archive.org/details/missaleadusumin00churgoog"
+provenance = "Bounded 135-unit reading of the Order of Mass with the Canon in the Missal of York as W. G. Henderson printed it in 1874 from the manuscripts and the five old printed editions. Two AI readers read the page images, each without sight of the other’s reading; the two readings were compared word by word and every place where they differed was looked at again on the enlarged image. The review receipt is src/sources/inventories/eucharistic-books/support/york-printed-ordo-missae-review.json. No human reader has checked it."
+retrieved = "2026-12-23"
+sha256 = "c6003bb6dadf2745fa637c15d6f6472ba9cc5196b8037393d383c65beb18b670"
+byte_size = 46673
+path = "src/sources/works/diocese-of-york/missale-ad-usum-eboracensis/editions/1874-henderson/artifacts/ordo-reading-c6003bb6/ordo-reading.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-pages-4644fb06"
+transformation = "Render the 135-unit reading into 409 sequential UTF-8 LF lines. One LF line for each printed segment: a prayer or spoken text, or a direction. Letter forms follow the registered Roman readings of 1570 to 1635 so that the books can be compared word for word: long s becomes s; ae and oe ligatures and the tailed e become ae and oe, plain e is kept (celestem, secula); u and v are regularized by sound and j becomes i (final ij as ii); the ampersand and the Tironian sign become et; nasal bars and contractions are expanded, but words cut short with a stop are kept; accents are omitted; display initials are merged; line-end divisions are joined. Spelling, capitals and punctuation are otherwise as printed; a misprint is kept and noted. Printed crosses are U+2720 at their place; V. and R. stand for the versicle and response signs. Where the book prints only the first words of a text, only those words are given. Running heads, page numbers, signatures, catchwords, plates, handwriting and chant pitches are excluded. Spelling, capitals and stops are those of the edition of 1874; words that the editor supplies in brackets are left out. A normalized reading, not a glyph-diplomatic edition. The native extent record classifies every physical line as reading, direction or heading."

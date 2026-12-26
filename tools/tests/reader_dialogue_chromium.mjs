@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { repositoryPath } from './_product_data.cjs';
+import { readProductJSON, repositoryPath } from './_product_data.cjs';
 
 /* Source-served native clipboard and accessibility checks for divided Ordinary rows. */
 import assert from 'node:assert/strict';
@@ -181,7 +181,7 @@ async function visit(cdp, base, entrance, lang, options={}) {
   return evaluate(cdp, `({outcome:${entrance}ReaderDebug.outcome,error:${entrance}ReaderDebug.error,
     events:${entrance}ReaderDebug.semantic?.events?.map(row=>row.id) || null,hash:location.hash})`);
 }
-const data = JSON.parse(await source('src/web/data/structure/ordinary/roman-1962.json'));
+const data = readProductJSON(ROOT, 'src/web/data/structure/ordinary/roman-1962.json');
 const elements = new Map(data.sections.flatMap(section=>section.elements.map(element=>[element.key,element])));
 const turns = (key,lang) => {
   if (key===GLOSS_KEY) {assert.equal(lang,'en');return GLOSS_TURNS;}
@@ -270,10 +270,11 @@ async function verifyRows(cdp,entrance,lang) {
   const sourceGlosses=KEYS.reduce((count,key)=>count+turns(key,lang).filter(turn=>turn.gloss).length,0);
   assert.equal(semantic.sourceGlosses,sourceGlosses,'selected source retains its own exact gloss extent');
   assert.equal(semantic.fixtureGlosses,lang==='en'?3:0,'separate non-liturgical fixture retains three notes');
-  assert.ok(clean(semantic.qualification).includes(clean(data.advisory)),'exact source/target advisory remains visible');
+  assert.ok(clean(semantic.qualification).includes(clean(data.public_note)),'the note on this Order of Mass remains visible');
   for (const witness of data.translations) {
-    assert.ok(clean(semantic.qualification).includes(clean(witness.label)),'source witness label remains visible');
-    if (witness.caution) assert.ok(clean(semantic.qualification).includes(clean(witness.caution)),'exact witness qualification remains visible');
+    assert.ok(clean(semantic.qualification).includes(clean(witness.public_label||witness.label)),'the name of the book remains visible');
+    const caution=witness.public_note||witness.caution;
+    if (caution) assert.ok(clean(semantic.qualification).includes(clean(caution)),'the caution on the book remains visible');
   }
   for (const key of KYRIE) assert.ok(turns(key,lang).every(turn=>!turn.dialogue_role),'Kyrie gains no target role');
   const pater=turns('communio/pater-noster',lang);

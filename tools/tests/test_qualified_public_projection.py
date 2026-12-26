@@ -1,4 +1,5 @@
 """Qualified Proper publication exposes the carrier, never comparison proofs."""
+from collections import Counter
 import copy
 from functools import partial
 from hashlib import sha256
@@ -133,7 +134,9 @@ class QualifiedPublicProjectionTests(unittest.TestCase):
 
     def test_actual_Bonn_and_other_calendar_public_states_are_unchanged(self):
         expected = []
-        for path in sorted((ROOT / "src/sources/inventories").glob("roman-pre-1955*-proper-target-overrides-v1.toml")):
+        inventories = ROOT / "src/sources/inventories"
+        for path in sorted([*inventories.glob("roman-pre-1955*-proper-target-overrides-v1.toml"),
+                            *inventories.glob("roman-pre-1955-proper-target-attestations-*-v1.toml")]):
             with path.open("rb") as source:
                 expected.extend(row["text_sha256"] for row in tomllib.load(source)["entries"])
         self.assertTrue(expected)
@@ -157,7 +160,11 @@ class QualifiedPublicProjectionTests(unittest.TestCase):
                         visit(item)
             visit(payload)
             del payload
-        self.assertCountEqual(bonn, expected)
+        # A Mass can repeat a body from its form or its Common, so a hash may be
+        # shown more often than it is owned, but never one that no row attests.
+        self.assertEqual(set(bonn), set(expected))
+        shown, owned = Counter(bonn), Counter(expected)
+        self.assertEqual([one for one in owned if shown[one] < owned[one]], [])
 
 
 if __name__ == "__main__":

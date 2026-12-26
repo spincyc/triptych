@@ -7,7 +7,7 @@ import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, read_json
 
 ROOT = Path(os.environ.get('TRIPTYCH_REVIEW_ROOT', Path(__file__).resolve().parents[2]))
 CODE = Path(os.environ.get('TRIPTYCH_ORDINARY_MODULE_ROOT', ROOT))
@@ -20,8 +20,9 @@ spec.loader.exec_module(text)
 class OrdinaryTranslationApplicability(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        data = Path(os.environ['TRIPTYCH_ORDINARY_DATA']) if os.environ.get('TRIPTYCH_ORDINARY_DATA') else browser_data_root(ROOT) / 'structure/ordinary/roman-1962.json'
-        ordinary = json.loads(data.read_text())
+        ordinary = (json.loads(Path(os.environ['TRIPTYCH_ORDINARY_DATA']).read_text())
+                    if os.environ.get('TRIPTYCH_ORDINARY_DATA')
+                    else read_json('structure/ordinary/roman-1962.json', ROOT))
         cls.head = next(e for s in ordinary['sections'] for e in s['elements']
                         if e['key'] == 'canon/communicantes-pascha')
         cls.words = next(t['text'] for t in cls.head['translations'] if t['lang'] == 'en')

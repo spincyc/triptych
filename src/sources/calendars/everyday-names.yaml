@@ -1,0 +1,229 @@
+# What people call a Mass, where its title in the Missal has other words.
+#
+# A reader looks for "wedding"; the Missal of 1962 prints "Missa votiva pro
+# sponsis". Each entry gives everyday words and, for each missal, the Masses
+# they mean: a Mass key, or `kind` for every Mass of that kind, in the order a
+# reader should see them. The first Mass of a missal answers to the first of
+# another. The words help to find a Mass. They never rename it,
+# and never say which Mass belongs to a day. A word that already stands in the
+# titles needs an entry only to put the right Mass first.
+#
+# Write the words as people write them. Search takes no notice of capitals,
+# accents, plurals, "St" for "Saint", or small words such as "the", "of", "day"
+# and "Mass".
+#
+# `not_here` names a sentence for words whose Masses that missal has, but this
+# library does not hold yet. When the Masses come, give their keys and take the
+# sentence away. `README.md` has the rules; `scripts/_everyday_names.py` reads
+# the file and stops at a Mass that is not in its missal.
+schema: triptych-everyday-names/v1
+
+not_here:
+  weddings-and-funerals: The present Missal’s wedding and funeral Masses are not here yet.
+  confirmation-and-ordination: The present Missal’s Masses for Confirmation and for ordinations are not here yet.
+  votive: The present Missal’s wedding and funeral Masses, some of its votive Masses, and its Masses for the sick, for peace and for other needs are not here yet.
+  no-confirmation: There is no Mass for Confirmation here.
+
+names:
+  # Families
+  - words: [wedding, marriage, matrimony, nuptial, nuptials, bride, groom, bridegroom, bride and groom, spouses, sponsis, pro sponsis]
+    roman-1962: [votive-spouses]
+    roman-pre-1955: [votive-spouses]
+    not_here: {postconciliar: weddings-and-funerals}
+  - words: [funeral, burial, death, exequies, exsequiae, in exsequiis, in die obitus]
+    roman-1962: [requiem-burial, absolution-body-present]
+    roman-pre-1955: [requiem-burial]
+    not_here: {postconciliar: weddings-and-funerals}
+  - words: [All Souls, Faithful Departed]
+    roman-1962: [commemoratione-omnium-fidelium-defunctorum]
+    roman-pre-1955: [commemoratione-omnium-fidelium-defunctorum]
+    postconciliar: [commemoration-all-faithful-departed-all-souls]
+  - words: [requiem, dead, deceased, departed, defunctorum, pro defunctis]
+    roman-1962: [requiem-burial, requiem-daily, commemoratione-omnium-fidelium-defunctorum, requiem-anniversary]
+    roman-pre-1955: [requiem-burial, requiem-daily, commemoratione-omnium-fidelium-defunctorum, requiem-anniversary]
+    postconciliar: [commemoration-all-faithful-departed-all-souls]
+    not_here: {postconciliar: weddings-and-funerals}
+  - words: [death anniversary, anniversary of death, anniversary of a death, year's mind]
+    roman-1962: [requiem-anniversary, requiem-anniversary-several]
+    roman-pre-1955: [requiem-anniversary]
+    not_here: {postconciliar: weddings-and-funerals}
+  - words: [month's mind, thirtieth day]
+    roman-1962: [requiem-third-seventh-thirtieth]
+    roman-pre-1955: [requiem-third-seventh-thirtieth]
+    not_here: {postconciliar: weddings-and-funerals}
+  - words: [ordination, holy orders, priesthood ordination, diaconate]
+    roman-1962: [prayers-ordination]
+    roman-pre-1955: [prayers-ordination]
+    not_here: {postconciliar: confirmation-and-ordination}
+  - words: [confirmation]
+    not_here: {roman-1962: no-confirmation, roman-pre-1955: no-confirmation, postconciliar: confirmation-and-ordination}
+  - words: [sick, sickness, illness, healing, health]
+    roman-1962: [votive-sick, votive-sick-one]
+    roman-pre-1955: [votive-sick, votive-sick-one]
+    not_here: {postconciliar: votive}
+  - words: [dying, good death, happy death]
+    roman-1962: [votive-sick-dying, votive-good-death]
+    roman-pre-1955: [votive-sick-dying, votive-good-death]
+    not_here: {postconciliar: votive}
+  - words: [travel, travellers, travelers, journey, pilgrims, pilgrimage]
+    roman-1962: [votive-travellers]
+    roman-pre-1955: [votive-travellers]
+    not_here: {postconciliar: votive}
+  - words: [peace]
+    roman-1962: [votive-peace]
+    roman-pre-1955: [votive-peace]
+    not_here: {postconciliar: votive}
+  - words: [thanksgiving]
+    roman-1962: [prayers-thanksgiving]
+    roman-pre-1955: [prayers-thanksgiving]
+    not_here: {postconciliar: votive}
+  - words: [vocations]
+    roman-1962: [votive-ecclesiastical-vocations, votive-ecclesiastical-perseverance, votive-religious-vocations]
+    not_here: {postconciliar: votive}
+  - words: [votive, votive Mass]
+    roman-1962: [{kind: votive}]
+    roman-pre-1955: [{kind: votive}]
+    postconciliar: [{kind: votive}]
+    not_here: {postconciliar: votive}
+  - words: [Holy Spirit, Holy Ghost, Spiritu Sancto]
+    roman-1962: [votive-holy-spirit, votive-holy-spirit-grace, pentecost]
+    roman-pre-1955: [votive-holy-spirit, votive-holy-spirit-grace, pentecost]
+    postconciliar: [votive-holy-spirit, pentecost]
+
+  # Our Lord and the year
+  - words: [Rorate, Rorate caeli]
+    roman-1962: [advent-4, missa-de-s-maria-in-sabbato-1]
+    roman-pre-1955: [advent-4, missa-de-s-maria-in-sabbato-1]
+    postconciliar: [advent-4]
+  - words: [Gaudete, Gaudete Sunday]
+    roman-1962: [advent-3]
+    roman-pre-1955: [advent-3]
+    postconciliar: [advent-3]
+  - words: [Christmas, Christmas Day, Midnight Mass, Nativity, Nativity of the Lord]
+    roman-1962: [nativitate-domini-octave, vigil-nativity-lord]
+    roman-pre-1955: [nativitate-domini-octave, vigil-nativity-lord]
+    postconciliar: [nativity]
+  - words: [New Year, New Year's Day, Circumcision]
+    roman-1962: [octava-nativitatis-domini]
+    roman-pre-1955: [octava-nativitatis-domini]
+    postconciliar: [mary-holy-mother-god]
+  - words: [Epiphany, Three Kings, Wise Men, Magi]
+    roman-1962: [epiphania-domini]
+    roman-pre-1955: [epiphania-domini, vigil-epiphany]
+    postconciliar: [epiphany]
+  - words: [Candlemas]
+    roman-1962: [purificatione-beatae-mariae-virginis, blessing-of-candles]
+    roman-pre-1955: [purificatione-beatae-mariae-virginis, blessing-of-candles]
+    postconciliar: [presentation-lord]
+  - words: [Laetare, Laetare Sunday, Mothering Sunday]
+    roman-1962: [lent-4]
+    roman-pre-1955: [lent-4]
+    postconciliar: [lent-4]
+  - words: [Lady Day, Annunciation]
+    roman-1962: [annuntiatio-beatae-mariae-virginis]
+    roman-pre-1955: [annuntiatio-beatae-mariae-virginis]
+    postconciliar: [annunciation-lord]
+  - words: [Holy Week]
+    roman-1962: [palm-sunday, holy-monday, holy-tuesday, holy-wednesday, chrism-mass, mass-of-the-lords-supper, good-friday, easter-vigil]
+    roman-pre-1955: [blessing-of-palms, palm-sunday, holy-monday, holy-tuesday, holy-wednesday, mass-of-the-lords-supper, good-friday, easter-vigil]
+    postconciliar: [palm-sunday, holy-monday, holy-tuesday, holy-wednesday, chrism-mass, mass-of-the-lords-supper, good-friday, easter-vigil]
+  - words: [Holy Thursday, Maundy Thursday, Last Supper, Lord's Supper, Cena Domini]
+    roman-1962: [mass-of-the-lords-supper, chrism-mass]
+    roman-pre-1955: [mass-of-the-lords-supper]
+    postconciliar: [mass-of-the-lords-supper, chrism-mass]
+  - words: [Good Friday, Parasceve]
+    roman-1962: [good-friday]
+    roman-pre-1955: [good-friday]
+    postconciliar: [good-friday]
+  - words: [Holy Saturday, Easter Vigil, Sabbato Sancto]
+    roman-1962: [easter-vigil]
+    roman-pre-1955: [easter-vigil]
+    postconciliar: [easter-vigil]
+  - words: [Easter, Easter Sunday]
+    roman-1962: [easter-sunday, easter-vigil]
+    roman-pre-1955: [easter-sunday, easter-vigil]
+    postconciliar: [easter-sunday, easter-vigil]
+  - words: [Low Sunday, Quasimodo, Quasimodo Sunday, Divine Mercy, Divine Mercy Sunday]
+    roman-1962: [low-sunday]
+    roman-pre-1955: [low-sunday]
+    postconciliar: [easter-2]
+  - words: [Whitsun, Whit Sunday, Whitsunday]
+    roman-1962: [pentecost]
+    roman-pre-1955: [pentecost]
+    postconciliar: [pentecost]
+  - words: [Trinity, Trinity Sunday]
+    roman-1962: [trinity, votive-trinity]
+    roman-pre-1955: [trinity, votive-trinity]
+    postconciliar: [most-holy-trinity, votive-most-holy-trinity]
+  - words: [Corpus Christi, Blessed Sacrament]
+    roman-1962: [corpus-christi, votive-eucharist]
+    roman-pre-1955: [corpus-christi, votive-eucharist]
+    postconciliar: [corpus-christi]
+  - words: [Sacred Heart, Cordis Iesu]
+    roman-1962: [sacred-heart, votive-sacred-heart]
+    roman-pre-1955: [sacred-heart]
+    postconciliar: [most-sacred-heart-jesus]
+  - words: [Christ the King]
+    roman-1962: [christ-the-king]
+    roman-pre-1955: [christ-the-king]
+    postconciliar: [christ-the-king]
+
+  # Our Lady
+  - words: [Our Lady, Blessed Virgin, Blessed Virgin Mary, Virgin Mary, Blessed Mother, Beatae Mariae Virginis]
+    roman-1962: [commune-festorum-bmv, missa-de-s-maria-in-sabbato-1, missa-de-s-maria-in-sabbato-2, missa-de-s-maria-in-sabbato-3, missa-de-s-maria-in-sabbato-4, missa-de-s-maria-in-sabbato-5, {kind: marian}]
+    roman-pre-1955: [commune-festorum-bmv, missa-de-s-maria-in-sabbato-1, missa-de-s-maria-in-sabbato-2, missa-de-s-maria-in-sabbato-3, missa-de-s-maria-in-sabbato-4, missa-de-s-maria-in-sabbato-5, {kind: marian}]
+    postconciliar: [commune-beatae-mariae-virginis, {kind: marian}]
+  - words: [Assumption]
+    roman-1962: [assumptione-beatae-mariae-virginis, vigil-assumption]
+    roman-pre-1955: [assumptione-beatae-mariae-virginis, vigil-assumption]
+    postconciliar: [assumption-blessed-virgin-mary]
+  - words: [Immaculate Conception]
+    roman-1962: [conceptione-immaculata-beatae-mariae-virginis]
+    roman-pre-1955: [conceptione-immaculata-beatae-mariae-virginis, vigil-immaculate-conception]
+    postconciliar: [immaculate-conception-blessed-virgin-mary]
+  - words: [Queenship of Mary, Mary Queen]
+    roman-1962: [beatae-mariae-virginis-reginae]
+    postconciliar: [queenship-blessed-virgin-mary]
+  - words: [Our Lady of Sorrows, Seven Sorrows]
+    roman-1962: [septem-dolorum-beatae-mariae-virginis, comm-septem-dolorum-beatae-mariae-virginis]
+    roman-pre-1955: [septem-dolorum-beatae-mariae-virginis, comm-septem-dolorum-beatae-mariae-virginis]
+    postconciliar: [our-lady-sorrows]
+
+  # The saints
+  - words: [All Saints, All Hallows]
+    roman-1962: [omnium-sanctorum]
+    roman-pre-1955: [omnium-sanctorum, vigil-all-saints]
+    postconciliar: [all-saints, votive-all-saints]
+  - words: [Michaelmas, Archangels]
+    roman-1962: [dedicatione-s-michaelis-archangeli, s-gabrielis-archangeli, s-raphaelis-archangeli]
+    roman-pre-1955: [dedicatione-s-michaelis-archangeli, s-gabrielis-archangeli, s-raphaelis-archangeli]
+    postconciliar: [saints-michael-gabriel-raphael-archangels, votive-holy-angels]
+  - words: [Joseph, St Joseph]
+    roman-1962: [s-ioseph-sponsi-beatae-mariae-virginis, s-ioseph-opificis-sponsi-beatae-mariae, votive-joseph]
+    roman-pre-1955: [s-ioseph-sponsi-beatae-mariae-virginis, solemnity-saint-joseph, votive-joseph]
+    postconciliar: [saint-joseph-spouse-blessed-virgin-mary, saint-joseph-worker, votive-saint-joseph]
+  - words: [St Joseph the Worker]
+    roman-1962: [s-ioseph-opificis-sponsi-beatae-mariae]
+    postconciliar: [saint-joseph-worker]
+  - words: [St Francis, Francis of Assisi, St Francis of Assisi]
+    roman-1962: [s-francisci-confessoris]
+    roman-pre-1955: [s-francisci-confessoris]
+    postconciliar: [saint-francis-assisi]
+  - words: [Therese, St Therese, Little Flower, Therese of Lisieux, St Therese of Lisieux, Therese of the Child Jesus]
+    roman-1962: [s-teresiae-a-iesu-infante-virginis]
+    roman-pre-1955: [s-teresiae-a-iesu-infante-virginis]
+    postconciliar: [saint-therese-child-jesus-virgin-doctor]
+  - words: [Teresa of Avila, St Teresa of Avila]
+    roman-1962: [s-teresiae-virginis]
+    roman-pre-1955: [s-teresiae-virginis]
+    postconciliar: [saint-teresa-jesus-virgin-doctor-church]
+  - words: [Mother Teresa]
+    postconciliar: [saint-teresa-calcutta-virgin]
+  - words: [Padre Pio, St Pio]
+    postconciliar: [saint-pius-pietrelcina-priest]
+  - words: [Edith Stein]
+    postconciliar: [saint-teresa-benedicta-cross-virgin-martyr]
+  - words: [Curé of Ars, Curé d'Ars]
+    roman-1962: [s-ioannis-mariae-vianney-confessoris]
+    roman-pre-1955: [s-ioannis-mariae-vianney-confessoris]
+    postconciliar: [saint-john-vianney-priest]

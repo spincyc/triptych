@@ -11,6 +11,15 @@ citation_forms:
     before the General Roman Calendar
   IGMR: Institutio generalis Missalis Romani, the General Instruction of the Roman
     Missal
+# The civil years that the reader offers for this calendar. `calendar-days`
+# writes one file for each, and `calendar-rubrics` publishes the two limits.
+civil_years:
+  first: 2002
+  last: 2120
+  why: >-
+    The calendar follows the third typical edition, published in 2002, in its
+    2008 reprint. Celebrations entered after 2002 stand in every year offered,
+    the years before their entry included.
 advisory: >-
   This file states which norm governs a decision. It does not state what was
   celebrated anywhere. The universal calendar is the floor and not the answer: a
@@ -72,8 +81,8 @@ precedence:
   stated: true
   locus: NUALC 59
   unresolved_tie: >-
-    No applicable same-place occurrence disposition is established here for this
-    tie. This repository does not choose between them.
+    The table does not order them, and no rule that does is known here, so
+    neither is preferred.
   gloss: >-
     Unice - solely. There is no residual customary precedence, no appeal to the
     dignity of a titular, and no general principle that a solemnity always wins.
@@ -352,6 +361,13 @@ assignment:
 - {basis: place-3-solemnity, dated: true, rank: Solemnity}
 - {basis: place-3-solemnity, dated: true, rank: All Souls commemoration}
 - {basis: place-5-feast-of-the-lord, dated: true, rank: Feast, kind: christological}
+- {basis: place-5-feast-of-the-lord, keys: [dedication-lateran-basilica], note: 'The
+    Dedication of the Lateran Basilica is a feast of the Lord at place 5, not a feast
+    of a saint at place 7, so it is kept when 9 November is a Sunday of Ordinary Time.
+    The mass index files it with the dated sanctoral entries, which is where the Missal
+    prints it, so its place is stated here by name. The other General Calendar feasts
+    of the Lord at this place carry that kind in the index: the Presentation, the
+    Transfiguration and the Exaltation of the Holy Cross.'}
 - {basis: place-7-feast, dated: true, rank: Feast}
 - {basis: place-10-obligatory-memorial, dated: true, rank: Memorial}
 - {basis: place-12-optional-memorial, dated: true, rank: Optional memorial}
@@ -408,8 +424,15 @@ assignment:
   key_matches: ^christmas-january-([2-9]|1[0-2])(-transferred-epiphany)?$
   basis: place-13-weekday
 - id: lent-weekday-carried
-  key_matches: ^(ash-wednesday|(monday|tuesday|wednesday|thursday|friday|saturday)-after-ash-wednesday|lent-[1-5]-(monday|tuesday|wednesday|thursday|friday|saturday))$
+  key_matches: ^((monday|tuesday|wednesday|thursday|friday|saturday)-after-ash-wednesday|lent-[1-5]-(monday|tuesday|wednesday|thursday|friday|saturday))$
   basis: place-9-privileged-weekday
+# NUALC 59 names Ash Wednesday at place 2, beside the weekdays of Holy Week and
+# above every solemnity and feast. It is not one of the weekdays of Lent at
+# place 9, so the Chair of Saint Peter (22 February, place 7) yields to it.
+- id: ash-wednesday-carried
+  keys: [ash-wednesday]
+  basis: place-2-privileged-weekday
+  note: NUALC 59, place 2.
 - id: holy-week-weekday-carried
   key_matches: ^holy-(monday|tuesday|wednesday|thursday|friday|saturday)$
   basis: place-2-privileged-weekday
@@ -784,17 +807,14 @@ impediment:
   omission:
     locus: NUALC 60
     gloss: >-
-      Everything else that lost is omitted for that year. Not anticipated, not
-      deferred, not commemorated - omitted. Transfer does not reach downwards:
-      nothing below a solemnity is ever moved by the general law.
+      Such a day is neither moved nor commemorated. Only a solemnity is moved.
   reduction:
     locus: NUALC 14; NUALC 59 table 12
     applies_when_loser_basis: [place-10-obligatory-memorial]
     applies_when_winner_basis: [place-9-privileged-weekday]
     only_in_season: [lent]
-    what: An obligatory memorial that falls on a weekday of Lent is not omitted outright
-      but kept as an optional memorial, and in practice survives as the collect IGMR
-      355 a permits.
+    what: An obligatory memorial that falls on a weekday of Lent may be kept as an optional
+      memorial. Its Collect may then take the place of the Collect of the weekday.
 
 # ---------------------------------------------------------------------------
 # The contrast that is the whole point of putting the two missals side by side.
@@ -809,14 +829,51 @@ commemoration:
     year, and no oration of it is added to the Mass that displaced it.
   surviving_qualification:
     locus: NUALC 59 table 12; IGMR 355 a
+    applies_when_winner_basis: [place-9-privileged-weekday]
+    applies_when_loser_basis: [place-10-obligatory-memorial, place-12-optional-memorial]
+    # What the older system called a commemoration has shrunk to this. It puts
+    # one Collect in the place of another; it never adds a second.
     what: >-
-      On the weekdays of Advent from 17 December, on the days within the Octave
-      of the Nativity, and on the weekdays of Lent, the Mass is of the occurring
-      liturgical day, but the Collect may be taken from a memorial inscribed that
-      day in the General Roman Calendar - Ash Wednesday and the weekdays of Holy
-      Week excepted. This is the postconciliar residue of what the older system
-      called a commemoration. It substitutes one collect; it never adds a second.
+      On the weekdays from 17 December, on the days within the Octave of the
+      Nativity and on the weekdays of Lent the Mass is of the day, but its Collect
+      may be that of a memorial inscribed on that day in the General Roman
+      Calendar. Ash Wednesday and the weekdays of Holy Week are excepted.
     is_a_second_collect: false
+
+# ---------------------------------------------------------------------------
+# Liturgical colours. Ordered; the first rule that matches a celebration wins.
+# `tools/calendar-rubrics` refuses a celebration that no rule reaches, and puts
+# the result on each celebration as `colour`. `part` names the part of the rite
+# a colour serves, `optional: true` a colour the book allows beside the ordinary
+# one, and `when` its condition. `days` covers days with no Mass key.
+# Martyrs are read from the title the book itself prints.
+# ---------------------------------------------------------------------------
+colours:
+  locus: General Instruction of the Roman Missal (2002) nn. 346-347
+  rules:
+  - {keys: [palm-sunday, good-friday, pentecost, exaltation-holy-cross, passion-saint-john-baptist], uses: [{colour: red}], rule: 'GIRM 346 b'}
+  - {keys: [commemoration-all-faithful-departed-all-souls], uses: [{colour: violet}, {colour: black, optional: true, when: 'Where it is the practice'}, {colour: white, optional: true, when: 'In the dioceses of the United States'}], rule: 'GIRM 346 d-e; the adaptation for the United States at 346 e'}
+  - {keys: [advent-3, lent-4], uses: [{colour: violet}, {colour: rose, optional: true, when: 'Where it is the practice'}], rule: 'GIRM 346 d and f'}
+  - {keys: [chrism-mass, mass-of-the-lords-supper, easter-vigil], uses: [{colour: white}], rule: 'GIRM 346 a', note: 'The Missal prescribes white at each of these Masses.'}
+  - {key_matches: '^(advent-|ash-wednesday$|(thursday|friday|saturday)-after-ash-wednesday$|lent-|holy-(monday|tuesday|wednesday)$)', uses: [{colour: violet}], rule: 'GIRM 346 d'}
+  - {key_matches: '^ot-\d+', uses: [{colour: green}], rule: 'GIRM 346 c'}
+  - {keys: [saint-john-apostle-evangelist, chair-saint-peter-apostle, conversion-saint-paul-apostle, nativity-saint-john-baptist, dedication-basilicas-saints-peter-paul-apostles], uses: [{colour: white}], rule: 'GIRM 346 a'}
+  - {name_matches: '(Apostles?|Evangelist)\b', uses: [{colour: red}], rule: 'GIRM 346 b'}
+  - {name_matches: '([Mm]artyrs?|Innocents)\b', uses: [{colour: red}], rule: 'GIRM 346 b'}
+  - {key_matches: '.', uses: [{colour: white}], rule: 'GIRM 346 a', note: 'Christmas Time and Easter Time, and celebrations of the Lord, of Our Lady, of Angels, and of saints who are not martyrs.'}
+  days:
+    ash-wednesday: {uses: [{colour: violet}], rule: 'GIRM 346 d'}
+    lent-weekday: {uses: [{colour: violet}], rule: 'GIRM 346 d'}
+    holy-week-weekday: {uses: [{colour: violet}], rule: 'GIRM 346 d'}
+    holy-thursday: {uses: [{colour: violet}], rule: 'GIRM 346 d'}
+    easter-octave-weekday: {uses: [{colour: white}], rule: 'GIRM 346 a'}
+    easter-weekday: {uses: [{colour: white}], rule: 'GIRM 346 a'}
+    advent-weekday-late: {uses: [{colour: violet}], rule: 'GIRM 346 d'}
+    advent-weekday-early: {uses: [{colour: violet}], rule: 'GIRM 346 d'}
+    christmas-octave-weekday: {uses: [{colour: white}], rule: 'GIRM 346 a'}
+    christmas-weekday: {uses: [{colour: white}], rule: 'GIRM 346 a'}
+    ordinary-time-weekday: {uses: [{colour: green}], rule: 'GIRM 346 c'}
+    saturday_office: {uses: [{colour: white}], rule: 'GIRM 346 a'}
 
 orations:
   count: 1
@@ -931,17 +988,18 @@ not_decided_here:
 # below, which now asserts the Mass is offered and never ranked.
 
 unsettled:
-- what: 'the oration owner for an Ordinary Time weekday'
+- what: 'The prayers of a weekday in Ordinary Time'
   when:
     candidate_key_matches: '^ot-\d+-(monday|tuesday|wednesday|thursday|friday|saturday)$'
     candidate_wins: true
   scope: 'oration-owner'
+  # The weekday key carries the ferial Lectionary readings and no orations.
+  # IGMR 363 permits several sources and selects none; a collect owned by the
+  # weekday would assert a choice the source does not make.
   why: >-
-    The explicit weekday key carries the ferial Lectionary readings but no
-    oration owner. IGMR 363 permits the orations of the preceding Sunday, of
-    another Sunday in Ordinary Time, or prayers for various needs; it does not
-    select one of those sources for this date. A synthetic collect owned by the
-    weekday would assert a choice the source does not make.
+    The Missal prints no prayers for this weekday. Those of the Sunday before,
+    of another Sunday in Ordinary Time, or of a Mass for various needs may be
+    said; the rubrics choose none of them.
 - what: two candidates that land on the same place
   why: 'the table orders within several places - and at place 12 it does not order at
     all, because NUALC 14 leaves the choice to the celebrant. Where two candidates tie
@@ -1078,6 +1136,38 @@ worked_cases:
     reduced: [saint-polycarp-bishop-martyr]
     orations: 1
     settled: true
+- id: an-optional-memorial-on-a-weekday-of-lent
+  source: NUALC 59 table 12; IGMR 355 a
+  date: '2026-03-17'
+  why: >-
+    Place 12 against place 9. The weekday wins, and the Collect of the memorial
+    may be taken in its Mass; no other part of the memorial's Mass is said.
+  expect:
+    winner: lent-4-tuesday
+    winner_row: 9
+    reduced: [saint-patrick-bishop]
+    orations: 1
+    settled: true
+- id: an-optional-memorial-after-17-december
+  source: NUALC 59 table 12; IGMR 355 a
+  date: '2026-12-21'
+  why: The weekdays from 17 December have the same place as those of Lent.
+  expect:
+    winner: advent-december-21
+    winner_row: 9
+    reduced: [saint-peter-canisius-priest-doctor-church]
+    orations: 1
+    settled: true
+- id: no-commemoration-on-ash-wednesday
+  source: IGMR 355 a
+  date: '2026-02-18'
+  why: IGMR 355 a excepts Ash Wednesday and the weekdays of Holy Week.
+  expect:
+    winner: ash-wednesday
+    winner_row: 2
+    reduced: []
+    orations: 1
+    settled: true
 
 # --- The Triduum of 2026, end to end -------------------------------------
 # The same five consecutive days the 1962 source carries, asserted the same way
@@ -1148,6 +1238,29 @@ worked_cases:
     readable:
       said: [easter-vigil]
       displaced: [saint-isidore-bishop-doctor-church]
+- id: ash-wednesday-over-the-chair-of-peter-2034
+  source: NUALC 59, places 2 and 7; NUALC 60
+  date: '2034-02-22'
+  why: >-
+    Ash Wednesday falls on 22 February. It stands at place 2 and the Chair of
+    Saint Peter, a feast, at place 7. The feast is omitted that year, because
+    only a solemnity is transferred.
+  expect:
+    winner: ash-wednesday
+    winner_row: 2
+    settled: true
+    omitted: [chair-saint-peter-apostle]
+- id: lateran-dedication-on-a-sunday-2025
+  source: NUALC 59, places 5 and 6; NUALC 5
+  date: '2025-11-09'
+  why: >-
+    9 November is a Sunday of Ordinary Time. The Dedication of the Lateran
+    Basilica is a feast of the Lord at place 5 and takes the Sunday at place 6.
+  expect:
+    winner: dedication-lateran-basilica
+    winner_row: 5
+    settled: true
+    omitted: [ot-32]
 - id: triduum-2026-easter-sunday
   source: NUALC 19, 21; the table of liturgical days
   date: '2026-04-05'

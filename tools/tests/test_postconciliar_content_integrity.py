@@ -189,12 +189,12 @@ class PostconciliarContentIntegrityTest(unittest.TestCase):
             )
         )
         carried_rules = {
-            row["id"]: re.compile(row["key_matches"])
+            row["id"]: re.compile(row.get("key_matches") or "|".join(map(re.escape, row["keys"])))
             for row in rubrics["assignment"]
-            if "weekday" in str(row.get("id") or "")
+            if ("weekday" in str(row.get("id") or "") or row.get("id") == "ash-wednesday-carried")
             and str(row.get("id") or "").endswith("-carried")
         }
-        self.assertEqual(len(carried_rules), 9)
+        self.assertEqual(len(carried_rules), 10)
         weekday_keys = {
             mass["key"]
             for _, _, mass in self.rows
@@ -224,10 +224,13 @@ class PostconciliarContentIntegrityTest(unittest.TestCase):
             observed[key] = len(mass["forms"])
             for form in mass["forms"]:
                 self.assertIn("2002", form["name"])
-                alternatives = Counter(proper["name"] for proper in form["propers"])
+                # The Missal's own five slots; the readings are borrowed and
+                # have their own test below.
+                missal = [proper for proper in form["propers"] if "takes_from" not in proper]
+                alternatives = Counter(proper["name"] for proper in missal)
                 self.assertEqual(len(alternatives), 5, (key, form["id"]))
                 counts.update(alternatives)
-                for proper in form["propers"]:
+                for proper in missal:
                     if alternatives[proper["name"]] > 1:
                         self.assertEqual(proper["ordinary_disposition"]["kind"], "alternative")
                     if not proper.get("text"):
@@ -237,6 +240,70 @@ class PostconciliarContentIntegrityTest(unittest.TestCase):
             "Entrance Antiphon": 94, "Collect": 78, "Prayer over the Offerings": 63,
             "Communion Antiphon": 93, "Prayer after Communion": 62,
         })
+
+    def test_every_common_form_offers_readings_its_common_lists(self):
+        """Each form borrows readings the Ordo refers to that very Common.
+
+        The citation gives the celebration's entry and the Common's, so a row
+        borrowed from the wrong Common, or into the wrong slot, fails here.
+        """
+        first_entry = {
+            "commune-dedicationis-ecclesiae": 701,
+            "commune-beatae-mariae-virginis": 707,
+            "commune-martyrum": 713,
+            "commune-pastorum": 719,
+            "commune-doctorum-ecclesiae": 725,
+            "commune-virginum": 731,
+            "commune-sanctorum": 737,
+        }
+        # Every Common prints its six entries in one order.
+        entries = {
+            "First Reading": (0, 1, 3),
+            "Responsorial Psalm": (2,),
+            "Second Reading": (3,),
+            "Gospel Acclamation": (4,),
+            "Gospel": (5,),
+        }
+        required = ["First Reading", "Responsorial Psalm", "Gospel Acclamation", "Gospel"]
+        citation = re.compile(r"OLM 1981 n\. (\d{3}): n\. (\d{3}), (\d{1,2})")
+        by_key = {mass["key"]: mass for _, _, mass in self.rows}
+        for section, _, mass in self.rows:
+            if section != "common":
+                continue
+            for form in mass["forms"]:
+                where = (mass["key"], form["id"])
+                rows = [proper for proper in form["propers"] if "takes_from" in proper]
+                slots = Counter(proper["name"] for proper in rows)
+                self.assertEqual([name for name in required if not slots[name]], [], where)
+                names = [proper["name"] for proper in form["propers"]]
+                last_collect = max(i for i, name in enumerate(names) if name == "Collect")
+                offerings = names.index("Prayer over the Offerings")
+                self.assertEqual(offerings - last_collect - 1, len(rows), where)
+                chosen = {}
+                for proper in rows:
+                    name, taken = proper["name"], proper["takes_from"]
+                    self.assertEqual(taken["proper"], name, where)
+                    found = citation.fullmatch(taken["citation"])
+                    self.assertIsNotNone(found, (where, taken["citation"]))
+                    entry, common_entry, number = found.groups()
+                    self.assertIn(
+                        int(common_entry) - first_entry[mass["key"]], entries[name],
+                        (where, taken["citation"]),
+                    )
+                    source = by_key[taken["mass"]]
+                    self.assertIn(f"n. {entry}", source["notes"], (where, taken["mass"]))
+                    held = [row for _, row in direct_propers(source) if row["name"] == name]
+                    self.assertEqual(len(held), 1, (where, taken["mass"], name))
+                    self.assertTrue(held[0]["verses"], (where, taken["mass"], name))
+                    chosen.setdefault(name, []).append((common_entry, number))
+                    # One reading needs no choice; several are one choice.
+                    self.assertEqual(
+                        "ordinary_disposition" in proper, slots[name] > 1, (where, name)
+                    )
+                for name, options in chosen.items():
+                    self.assertEqual(len(set(options)), len(options), (where, name))
+            _, problems = _calendars.resolve_propers(self.document, mass, appointments=True)
+            self.assertEqual(problems, [], mass["key"])
 
     def test_every_common_heading_points_to_a_typed_common(self):
         """A Missal heading is a source-backed choice, not a dangling string."""
@@ -591,19 +658,25 @@ process.stdout.write(JSON.stringify(results));
                 })
 
     def test_exceptional_rites_state_and_project_nonfull_ordinary_frames(self):
-        """Non-Mass and branch-sensitive rites never inherit a full Mass frame."""
+        """A formulary that is no Mass of a day never inherits a full Mass frame.
+
+        Palm Sunday, Holy Thursday evening, Good Friday, the Easter Vigil and the
+        long Vigil of Pentecost have an order of their own in the inventory.
+        """
         expected = {
-            "palm-sunday": "unavailable",
-            "mass-of-the-lords-supper": "unavailable",
-            "good-friday": "none",
-            "easter-vigil": "unavailable",
             "ot-1": "none",
             "ot-34": "none",
         }
         # 2026-10-19 (C2 G7): IGMR 64 seats the Sequence before the Alleluia,
         # so the Easter, Pentecost Day and Corpus Christi forms take the full
         # frame and no longer withhold it.
-        expected_forms = {("pentecost", "extended-vigil"): "unavailable"}
+        own_order = {(frame["mass"], frame["form_id"]) for frame in tomllib.loads(
+            (ROOT / "src/sources/inventories/postconciliar-ordo-missae-v1.toml").read_text(encoding="utf-8")
+        )["special_mass_frames"]}
+        self.assertLessEqual({
+            ("palm-sunday", "main"), ("mass-of-the-lords-supper", "main"), ("good-friday", "main"),
+            ("easter-vigil", "main"), ("pentecost", "extended-vigil"),
+        }, own_order)
         source = {str(mass.get("key") or ""): mass for _, _, mass in self.rows}
         generated = propers_tool.calendar_structure(
             CALENDARS, "postconciliar", propers_tool.book_tokens()
@@ -633,18 +706,7 @@ process.stdout.write(JSON.stringify(results));
                     observed_forms[(key, str(form.get("id") or ""))] = form[
                         "ordinary_frame"
                     ]["applicability"]
-        self.assertEqual(observed_forms, expected_forms)
-        for (key, form_id), applicability in expected_forms.items():
-            source_form = next(
-                form for form in source[key]["forms"] if form.get("id") == form_id
-            )
-            emitted_form = next(
-                form for form in emitted[key]["forms"] if form.get("id") == form_id
-            )
-            frame = source_form["ordinary_frame"]
-            self.assertEqual(frame.get("applicability"), applicability)
-            self.assertTrue(str(frame.get("basis") or "").strip())
-            self.assertEqual(emitted_form.get("ordinary_frame"), frame)
+        self.assertEqual(observed_forms, {})
 
         for key in ("chrism-mass", "easter-sunday", "corpus-christi"):
             self.assertNotIn("ordinary_frame", source[key], key)
@@ -1127,10 +1189,17 @@ process.stdout.write(JSON.stringify(results));
         for section in self.ordinary.get("sections") or []:
             holders = [section, *(section.get("elements") or [])]
             for holder in holders:
-                for side in ("english", "latin"):
+                for side in ("english", "latin", "spanish"):
                     reason = holder.get(f"absent_{side}")
                     if reason:
                         referenced.add(str(reason))
+
+        for frame in self.ordinary.get("special_mass_frames") or []:
+            for part in frame.get("parts") or []:
+                referenced |= {str(part[key]) for key in part if key.startswith("absent_")}
+        # The generator itself says of a part of the day that Spanish is found outside.
+        served = read_json("structure/ordinary/postconciliar.json", ROOT)["absences"]
+        referenced |= {row["key"] for row in served if row["count"] and row["kind"] == "outside-layer"}
 
         self.assertEqual(referenced, set(declared))
 

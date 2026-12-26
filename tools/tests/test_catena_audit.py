@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import _catena
 import _catena_audit as audit
+import _catena_notes
 from _commentary import chapter_loci, key_extents, overlapping_keys
 
 
@@ -27,6 +28,22 @@ class ReferenceExtentTests(unittest.TestCase):
     def test_reversed_range_does_not_fabricate_a_first_verse(self):
         self.assertEqual(key_extents("John 3:16-2"), [])
         self.assertEqual(overlapping_keys(["John 3:16-2", "John 3:16"]), [])
+
+
+class ReportFileTests(unittest.TestCase):
+    def test_the_report_written_in_pieces_is_the_whole_report(self):
+        payload = {"status": "ok", "passages": [
+            {"text": f"Λόγος — “{n}”\n\r", "gates": [], "none": None, "n": n} for n in range(9000)]}
+        whole = (json.dumps(payload, ensure_ascii=False, sort_keys=True, indent=2) + "\n").encode()
+        with tempfile.TemporaryDirectory() as held:
+            path = Path(held) / "new/report.json"
+            self.assertFalse(audit.is_current(payload, path))
+            audit.write(payload, path)
+            self.assertEqual(path.read_bytes(), whole)
+            self.assertTrue(audit.is_current(payload, path))
+            for other in (whole + b"\n", whole[:-1], whole.replace(b'"n": 8999', b'"n": 8998'), b""):
+                path.write_bytes(other)
+                self.assertFalse(audit.is_current(payload, path))
 
 
 class HeldCorpusAuditTests(unittest.TestCase):
@@ -52,7 +69,8 @@ class HeldCorpusAuditTests(unittest.TestCase):
         directory.mkdir(parents=True)
         (directory / "artifact.toml").write_text('id = "a"\nrecord_type = "artifact"\n')
         (directory / "concordance.toml").write_text('[[correspondences]]\nlatin_chapter = "1"\n')
-        rows, records, errors = audit.inventory(self.root)
+        rows, kinds, errors = audit.inventory(self.root)
+        records = {name: one for kind in kinds.values() for name, one in kind.items()}
         self.assertEqual(errors, [])
         self.assertEqual(list(records), ["a"])
         self.assertEqual(len(rows), 1)
@@ -63,7 +81,8 @@ class HeldCorpusAuditTests(unittest.TestCase):
         duplicate.write_text('id = "w"\nrecord_type = "work"\n')
         broken = self.manifest("broken", "passage")
         broken.write_text('id = "unfinished')
-        rows, records, errors = audit.inventory(self.root)
+        rows, kinds, errors = audit.inventory(self.root)
+        records = {name: one for kind in kinds.values() for name, one in kind.items()}
         self.assertEqual(len(rows), 3)
         self.assertEqual(len(records), 1)
         self.assertEqual(len(errors), 2)
@@ -125,6 +144,17 @@ class HeldCorpusAuditTests(unittest.TestCase):
                 lost = audit.report(self.root)
                 self.assertTrue(any("reviewed direct commentary has no canonical fragment edge" in error for error in lost["errors"]))
                 self.assertFalse(any(error.startswith("parallel:") for error in lost["errors"]))
+            marks = self.root / _catena_notes.MARKS_RELATIVE
+            marks.parent.mkdir(parents=True)
+            marks.write_text(f'schema = "{_catena_notes.MARKS_SCHEMA}"\n' + "".join(
+                f'[[withdrawn]]\npassage_id = "{one}"\nreplaced_by = "mapped"\nreason = "It reverses the meaning."\n'
+                for one in ("unmapped", "nowhere")))
+            replaced = audit.report(self.root)
+            self.assertEqual(replaced["errors"], [f"{_catena_notes.MARKS_RELATIVE}: no passage nowhere"])
+            gone = next(row for row in replaced["passages"] if row["passage_id"] == "unmapped")
+            self.assertEqual((gone["index_state"], gone["scripture_applicability"], gone["replaced_by"]),
+                             ("unindexed", "withdrawn-translation", "mapped"))
+            marks.unlink()
             import hashlib
             source = self.root / "src/sources/works/test/work/unmapped.toml"
             self.native_reviews.return_value = {"unmapped": {

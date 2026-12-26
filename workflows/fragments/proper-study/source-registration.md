@@ -100,27 +100,28 @@ Run the handoff check after writing the records:
 python3 scripts/_proper_study.py source-dispositions --mode source --provider {provider} --document {proper}
 ```
 
-After source-registration changes, run `tools/source-library validate`, then
-generate and check the strict working source projection under
-`guidance/web-data.md`:
+While registering, check this leaf's own bindings as often as you like; the
+command reads only the records they reach:
 
 ```sh
-tools/tpt source-reader structure --strict
-tools/tpt source-reader structure --strict --check
-make check-sources
+tools/source-library validate --bindings src/{provider}/{proper}/research/source-bindings.toml
 ```
 
-Generated JSON stays outside Git in the ordinary working destination
-(`.scratch/browser-data-work` in a workspace). It is not a sealed product or
-publication approval. The following preflight checks this working projection
-against the registered sources. Preserve honest inventory classifications and
-pending review states when refreshing source inventories.
+After the last record edit, and not after each one, validate the whole library
+once:
 
-The complete browser-product descriptor is recorded and checked by
-`install-publication`, after authoring and review have supplied the publication
-declarations and release records. Its web-editions family cannot be generated
-from this unfinished research scaffold. Do not create publication placeholders,
-publish a partial descriptor or treat the working projection as a sealed cache.
+```sh
+tools/source-library validate
+```
+
+Nothing here is written yet, so run nothing else that covers the repository. Do
+not run `make check-sources`, the source projection, a browser-data or site
+build, a test suite or a release check in this stage. `artifact-gates` builds
+the strict projection once, after the homily is accepted, and whoever publishes
+the accepted guides runs the rest once for all of them. If your records leave a
+source inventory out of date, name it in your result; do not refresh it. Do not
+create publication placeholders. Preserve honest pending review states.
+
 Return the actual registered source and admitted passage IDs,
 the retained deferred or rejected keys and missing criteria, and the checks
 performed. Missing research evidence goes back to research; do not invent it.

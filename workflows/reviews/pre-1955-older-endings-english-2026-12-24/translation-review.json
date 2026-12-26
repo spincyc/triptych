@@ -1,0 +1,1128 @@
+{
+ "schema": "triptych-original-study-translations/v1",
+ "recorded_on": "2026-12-24",
+ "calendar": "roman-pre-1955",
+ "route": "Four study translations, taken from the 1962 ledger, and 78 prayers transcribed from printed books.",
+ "who_made_and_read": {
+  "study_translations": "The petitions were translated for the 1962 Missal and reviewed there; see workflows/reviews/missal-english-completion-2026-10-29/roman-1962/translation-review.json. One agent shortened or changed the endings to match the older missal and read each result against the older Latin.",
+  "printed_translations": "The same agent transcribed the English from the page images and compared the facing Latin with the older Latin. A script compared the words of the first 72 Lefebvre prayers with the text layer of the scan.",
+  "independent_review": "On 2026-12-24 a second agent read the first 73 printed prayers blind on the page images. The list it was given had eleven altered words as a control, in these prayers and in 31 Latin texts; it found all eleven, and no other difference in the English. It also read the nine study translations of that time against the Latin and found nothing mistranslated. After that reading five study translations gave way to printed English, Saint Antony's two prayers were taken from Lasance in place of Lefebvre, and two endings became «Through our Lord.». A second AI agent then read these seven printed prayers on the page images, and two of the four study translations against their Latin, in a list of 164 texts with 14 altered words; it found all 14, and no other difference in these texts. No person has checked any entry."
+ },
+ "endings": {
+  "Per Dóminum.": "Through our Lord.",
+  "Per Dóminum nostrum.": "Through our Lord."
+ },
+ "counts": {
+  "study": 4,
+  "lefebvre": 71,
+  "lasance": 7
+ },
+ "rows": [
+  {
+   "target": [
+    "comm-s-sabbae-abbatis",
+    "main",
+    "Secret",
+    "all",
+    1
+   ],
+   "source_latin_sha256": "cfa2a496624772eaa7cde9f51c8a774c2e9195548a50a9014a5c2c794b7cc48b",
+   "source_latin_passage_id": "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers",
+   "source_latin_publication_source_ids": [
+    "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-ff1324b4",
+    "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-sanctoral-page-images",
+    "passage.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.pre-1955-latin-20261223-sanctoral"
+   ],
+   "english_sha256": "78b414bd0413a1f33ee3a2a82dd11ed5ec26528afb1142b489ce799980e18273",
+   "taken_from_1962": {
+    "source_latin_sha256": "148a642ee692c936b0b4c839149f324bb749a27d790646ed791cc3f31fd8a5da",
+    "english_sha256": "3f233f9f48bdcf938fe7851cdbba47384668dbe1b5cebe9dd0ea59befe5b980e"
+   },
+   "change": "The ending only.",
+   "why_not_a_printed_english": "Lefebvre sends the reader to a Common that calls the saint an abbot. The missal leaves out that word in this prayer."
+  },
+  {
+   "target": [
+    "comm-s-sabbae-abbatis",
+    "main",
+    "Postcommunion",
+    "all",
+    1
+   ],
+   "source_latin_sha256": "e38a3b3a622347d4f402c40736f420010acbae40f519257a9b54015092057f93",
+   "source_latin_passage_id": "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers",
+   "source_latin_publication_source_ids": [
+    "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-ff1324b4",
+    "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-sanctoral-page-images",
+    "passage.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.pre-1955-latin-20261223-sanctoral"
+   ],
+   "english_sha256": "97a02823039c2cc2cf2cc119a63e98555f4b27edd59dfdd5951c902748c70652",
+   "taken_from_1962": {
+    "source_latin_sha256": "aa4f312160889b7632924f4cb6b1060a87cd9462dd158898f7ecbc6d829e56ca",
+    "english_sha256": "8b559ab4b9f1de261080b582ba7889572898cefc6f4481276600000068fa26d6"
+   },
+   "change": "The ending only.",
+   "why_not_a_printed_english": "Lefebvre sends the reader to a Common that calls the saint an abbot. The missal leaves out that word in this prayer."
+  },
+  {
+   "target": [
+    "s-francisci-borgiae-confessoris",
+    "main",
+    "Secret",
+    "all",
+    1
+   ],
+   "source_latin_sha256": "c3a8b8e376bfa8f7d54dcdf86a46392f83bfc02b4d10b66ebd06e737b8d8744e",
+   "source_latin_passage_id": "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers",
+   "source_latin_publication_source_ids": [
+    "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-ff1324b4",
+    "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-sanctoral-text-layers"
+   ],
+   "english_sha256": "278046502cde4c231c02f0f58d082876c1a6575dde903fd5a24b4cb75517ff77",
+   "taken_from_1962": {
+    "source_latin_sha256": "f64aafc8a077836085f6dd5c33464883b5d17116d39ca3242f920eda4017b71b",
+    "english_sha256": "ebb29f6c79c42f2cb668eb523a967ab3eda896630b9120f76a093d27ec8a178c"
+   },
+   "change": "The ending only.",
+   "why_not_a_printed_english": "Lefebvre sends the reader to a Common that calls the saint an abbot. The missal leaves out that word in this prayer."
+  },
+  {
+   "target": [
+    "s-francisci-borgiae-confessoris",
+    "main",
+    "Postcommunion",
+    "all",
+    1
+   ],
+   "source_latin_sha256": "ad3ac23dbeb98e69cbbf411db99ba11e88109feeea28d68c80211d9c0e4a7f16",
+   "source_latin_passage_id": "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers",
+   "source_latin_publication_source_ids": [
+    "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-ff1324b4",
+    "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-sanctoral-text-layers"
+   ],
+   "english_sha256": "938f501f4a8ed0bbbb849cdda9efd2cddfcb29561634153db79695c3f86ff6a8",
+   "taken_from_1962": {
+    "source_latin_sha256": "a38026d2ecc085e3af8696e19a7979d14ca4ac63525c9c3f552df7b004a953df",
+    "english_sha256": "e58e7bac84385ace47da7605650b682606bf540e9043d5d654c36d8b929c24eb"
+   },
+   "change": "The ending only.",
+   "why_not_a_printed_english": "Lefebvre sends the reader to a Common that calls the saint an abbot. The missal leaves out that word in this prayer."
+  }
+ ],
+ "printed": [
+  {
+   "target": [
+    "comm-s-theclae-virginis-martyris",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1662",
+   "pdf_page": "1698",
+   "english_sha256": "c122586670a6b5916fc978999c47478d2fc853b1044dd3e2e3b4c0a4fd8a395a"
+  },
+  {
+   "target": [
+    "cathedrae-s-petri-apostoli",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1218",
+   "pdf_page": "1254",
+   "english_sha256": "f1b6875014512dc93718bd5c4b488bb0ba9527a3e743389dcfe5f4ec442541f8"
+  },
+  {
+   "target": [
+    "cathedrae-s-petri-apostoli",
+    "main",
+    "Secret",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1221",
+   "pdf_page": "1257",
+   "english_sha256": "03a3b186c23093253a2d872498b879abeffd09e4d1a37040e66e2bba1e7bfc88"
+  },
+  {
+   "target": [
+    "cathedrae-s-petri-apostoli",
+    "main",
+    "Postcommunion",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1221",
+   "pdf_page": "1257",
+   "english_sha256": "9ae4bd86c46bdd66059adb7b4135ae322c89eedae3190d4459992667620d394c"
+  },
+  {
+   "target": [
+    "s-catharinae-virginis-martyris",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1770-1771",
+   "pdf_page": "1810-1811",
+   "english_sha256": "a991e058a0025d885db0bd694f19bb220cfbd984895244a718c0611e87e28e60"
+  },
+  {
+   "target": [
+    "comm-ss-placidi-sociorum-martyrum",
+    "main",
+    "Postcommunion",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "238",
+   "pdf_page": "272",
+   "english_sha256": "a689cd16a9b85030804f08ac9dd6ddd5765e1784b71650ebde15892e676c0249"
+  },
+  {
+   "target": [
+    "praesentatione-beatae-mariae-virginis",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1762",
+   "pdf_page": "1802",
+   "english_sha256": "f27d5457611103b17b1ac42cf99c82cd885349ff7d4abba76ae71961f07ede83"
+  },
+  {
+   "target": [
+    "comm-ss-gervasii-protasii-martyrum",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "238",
+   "pdf_page": "272",
+   "english_sha256": "e5bc223d709d719db76b5906658f1d016ad6765ed18fe61ecad5c571e435709e"
+  },
+  {
+   "target": [
+    "comm-ss-gervasii-protasii-martyrum",
+    "main",
+    "Postcommunion",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "241",
+   "pdf_page": "275",
+   "english_sha256": "46f2aa1c0a5113d0303be73f35ad7bb1e5ff25b018984862f81113e9ae5e51fb"
+  },
+  {
+   "target": [
+    "s-bibianae-virginis-martyris",
+    "main",
+    "Secret",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "289",
+   "pdf_page": "323",
+   "english_sha256": "d73c4f357ee9d859f1d397c8c6cdc8b913e633a1a42d0508682648f0bf120e09"
+  },
+  {
+   "target": [
+    "september-ember-wednesday",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1122",
+   "pdf_page": "1156",
+   "english_sha256": "f45cedd1eb3c82164d698608694c46f112400acdffadf4fd7a61db70ffbe6b50"
+  },
+  {
+   "target": [
+    "nativitate-domini-octave",
+    "dawn",
+    "Secret",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "392",
+   "pdf_page": "426",
+   "english_sha256": "bf3438134536f5508603e0b608e02dcdec823dc4000965ecea986fe9c75fa302"
+  },
+  {
+   "target": [
+    "comm-s-praxedis-virginis",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1514",
+   "pdf_page": "1550",
+   "english_sha256": "c54b9adc5f5b55125ee39b1e807a7d5470e79f4950a52796ad3d6783508708bc"
+  },
+  {
+   "target": [
+    "pentecost-ember-friday",
+    "main",
+    "Secret",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "989",
+   "pdf_page": "1023",
+   "english_sha256": "9a42ecf646057621b24b88efe5a3a4716b42ea5cc952cfa0670d6c950eeef3e8"
+  },
+  {
+   "target": [
+    "s-camilli-lellis-confessoris",
+    "main",
+    "Secret",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1504-1505",
+   "pdf_page": "1540-1541",
+   "english_sha256": "e41b69432ca23c82075ec874afc6ca63a8ac123ddefd0ac14d719169e5b05a13"
+  },
+  {
+   "target": [
+    "pentecost-monday",
+    "main",
+    "Secret",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "975",
+   "pdf_page": "1009",
+   "english_sha256": "1e2634d5aba8986452ce8a0800b26f98c4bb92ffd7a6978a9e11d6fb174eda5c"
+  },
+  {
+   "target": [
+    "s-augustini-episcopi-confessoris-ecclesiae-doctoris",
+    "main",
+    "Secret",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "266",
+   "pdf_page": "300",
+   "english_sha256": "3aafc7f96fe0df5fb51d18cbae7f552346c21b11a48fd59fd46fd2e66c7478b1"
+  },
+  {
+   "target": [
+    "s-augustini-episcopi-confessoris-ecclesiae-doctoris",
+    "main",
+    "Postcommunion",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "266-267",
+   "pdf_page": "300-301",
+   "english_sha256": "3514f61b79286200bd75507d35a95b481223b88638d33c42dcc45b058bda7208"
+  },
+  {
+   "target": [
+    "pentecost-2",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1046",
+   "pdf_page": "1080",
+   "english_sha256": "e1d277f5dcec03b9235865289243a55debe3b6c2e3ce7bdb16cb64953b9e3ff1"
+  },
+  {
+   "target": [
+    "comm-s-sabbae-abbatis",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "276",
+   "pdf_page": "310",
+   "english_sha256": "e9807cff39975a37807dd4f15a175def74c35059a7f3dc0cc18c19812e20bc8c"
+  },
+  {
+   "target": [
+    "beatae-mariae-virginis-a-rosario",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1689",
+   "pdf_page": "1725",
+   "english_sha256": "5ac86ce9b09571694b5d378d2bb3fdc32ecbdbfa27f8b9c9cfce56ae68d159a0"
+  },
+  {
+   "target": [
+    "s-ioannis-gualberti-abbatis",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "276",
+   "pdf_page": "310",
+   "english_sha256": "e9807cff39975a37807dd4f15a175def74c35059a7f3dc0cc18c19812e20bc8c"
+  },
+  {
+   "target": [
+    "comm-s-mennae-martyris",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "222",
+   "pdf_page": "256",
+   "english_sha256": "09da35ac591a82142919e5d8e3893af750282df3b48953d3ae362ee303d4e4f0"
+  },
+  {
+   "target": [
+    "comm-ss-chrysanthi-dariae-martyrum",
+    "main",
+    "Secret",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1713",
+   "pdf_page": "1752",
+   "english_sha256": "220f9dce638c8202be8599cd53ea6247dbd7cc97db993723649d79f1378b9f4b"
+  },
+  {
+   "target": [
+    "s-petri-alcantara-confessoris",
+    "main",
+    "Postcommunion",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "276",
+   "pdf_page": "310",
+   "english_sha256": "a50788bb86f3be6bd0551621a4976f815d4d096a4cc9f1816e34c174633b30f3"
+  },
+  {
+   "target": [
+    "s-birgittae-viduae",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1695",
+   "pdf_page": "1731",
+   "english_sha256": "646192dcf79f973eb34389215d351de86efde602effcbc16f2472f9c02f91212"
+  },
+  {
+   "target": [
+    "commemoratione-s-pauli-apostoli",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1463",
+   "pdf_page": "1499",
+   "english_sha256": "81e5623a2515b075c225c4a12f6b04fba2b32ccd5498580da9bc55cfb685a9bb"
+  },
+  {
+   "target": [
+    "commemoratione-s-pauli-apostoli",
+    "main",
+    "Secret",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1464",
+   "pdf_page": "1500",
+   "english_sha256": "4fc8a56c42474b85d48233bd5498691ce3414dd8f00fa4507bea5c1d8d0dae60"
+  },
+  {
+   "target": [
+    "commemoratione-s-pauli-apostoli",
+    "main",
+    "Postcommunion",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1465",
+   "pdf_page": "1501",
+   "english_sha256": "07861468076d15cfb8d811a264fb0cfa34293a94a5ea73a9e73407079fe13ad8"
+  },
+  {
+   "target": [
+    "s-petri-chrysologi-episcopi-confessoris-ecclesiae",
+    "main",
+    "Secret",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "266",
+   "pdf_page": "300",
+   "english_sha256": "3aafc7f96fe0df5fb51d18cbae7f552346c21b11a48fd59fd46fd2e66c7478b1"
+  },
+  {
+   "target": [
+    "s-iustini-martyris",
+    "main",
+    "Secret",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1335",
+   "pdf_page": "1371",
+   "english_sha256": "9f74b5d5817cd3c2602cd2134a2a63c0966ff4a64c0be4431118d0fa32100298"
+  },
+  {
+   "target": [
+    "comm-ss-ursulae-ac-sociarum-virginum",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "290",
+   "pdf_page": "324",
+   "english_sha256": "eb441f16551e1be669a8e57b66cbee05095155db30464f27aa2f07b2000004c3"
+  },
+  {
+   "target": [
+    "comm-ss-ursulae-ac-sociarum-virginum",
+    "main",
+    "Postcommunion",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "291",
+   "pdf_page": "325",
+   "english_sha256": "b4e6068738811b9755fe9f05ec3532e1c6a8e22900a76eb2b7c5b6c1ab15e870"
+  },
+  {
+   "target": [
+    "s-ioannis-chrysostomi-episcopi-confessoris-ecclesiae",
+    "main",
+    "Secret",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "266",
+   "pdf_page": "300",
+   "english_sha256": "3aafc7f96fe0df5fb51d18cbae7f552346c21b11a48fd59fd46fd2e66c7478b1"
+  },
+  {
+   "target": [
+    "s-polycarpi-episcopi-martyris",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "219",
+   "pdf_page": "253",
+   "english_sha256": "b1a5ad92d63dfcbe0050191c5897de748cb0968b3f3d3559faf9ea50a8abf892"
+  },
+  {
+   "target": [
+    "s-polycarpi-episcopi-martyris",
+    "main",
+    "Secret",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "221",
+   "pdf_page": "255",
+   "english_sha256": "3b53551935dd58b462c4e41e6d61fb14a51d9405c7bdfd4c140a357d3db6df47"
+  },
+  {
+   "target": [
+    "s-margaritae-mariae-alacoque-virginis",
+    "main",
+    "Secret",
+    "all",
+    1
+   ],
+   "book": "Lasance (1945)",
+   "printed_page": "1241",
+   "pdf_page": "1242",
+   "english_sha256": "23f68c732a64d388d81218bfdf5ed8cedd8129db57a878941c85ef0831f0539a"
+  },
+  {
+   "target": [
+    "conversione-s-pauli-apostoli",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1234",
+   "pdf_page": "1270",
+   "english_sha256": "ecb48c3f317f8e86a3c00fc94d5cd1e851f02327b678e2d6a27ce138832287ef"
+  },
+  {
+   "target": [
+    "conversione-s-pauli-apostoli",
+    "main",
+    "Secret",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1221",
+   "pdf_page": "1257",
+   "english_sha256": "25a5cf51bec2ec87113c54cbee6ff9ad879a9ff83c521e77c9e62dc91bd63ae8"
+  },
+  {
+   "target": [
+    "conversione-s-pauli-apostoli",
+    "main",
+    "Postcommunion",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1221",
+   "pdf_page": "1257",
+   "english_sha256": "cd6986036bc4ad162f2dcac12186ee75d4aa7fba906654f7f719d65d16854858"
+  },
+  {
+   "target": [
+    "s-bernardi-abbatis-ecclesiae-doctoris",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "263-264",
+   "pdf_page": "297-298",
+   "english_sha256": "b2eea32d269f9eaf6f9d6a5938d7b209072e6006df05143846fbd8b94b3f79a4"
+  },
+  {
+   "target": [
+    "s-bernardi-abbatis-ecclesiae-doctoris",
+    "main",
+    "Secret",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "266",
+   "pdf_page": "300",
+   "english_sha256": "3aafc7f96fe0df5fb51d18cbae7f552346c21b11a48fd59fd46fd2e66c7478b1"
+  },
+  {
+   "target": [
+    "s-bernardi-abbatis-ecclesiae-doctoris",
+    "main",
+    "Postcommunion",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "266-267",
+   "pdf_page": "300-301",
+   "english_sha256": "3514f61b79286200bd75507d35a95b481223b88638d33c42dcc45b058bda7208"
+  },
+  {
+   "target": [
+    "nativitate-beatae-mariae-virginis",
+    "main",
+    "Secret",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1630-1631",
+   "pdf_page": "1666-1667",
+   "english_sha256": "3373a4c738aa492e8e10dfc81024e1dbe351098b403a9bfd10385a10dbd6a8e0"
+  },
+  {
+   "target": [
+    "s-brunonis-confessoris",
+    "main",
+    "Postcommunion",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1685",
+   "pdf_page": "1721",
+   "english_sha256": "9412ce2cc87716c5073eb3ec23af3d1e05d65e607f9495682cfcf6a82ad80313"
+  },
+  {
+   "target": [
+    "s-alfonsi-mariae-ligorio-episcopi-confessoris",
+    "main",
+    "Secret",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1550",
+   "pdf_page": "1586",
+   "english_sha256": "833f2aad0d3ebd8bbb111630d12ba28b077de957e6059760da3195ed9bee665d"
+  },
+  {
+   "target": [
+    "pentecost-9",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1086",
+   "pdf_page": "1120",
+   "english_sha256": "eeefa8eea844c0f5182f80781504a8eb21f575d1333a6111e7cd08c549652425"
+  },
+  {
+   "target": [
+    "comm-ss-mauritii-sociorum-martyrum",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1660",
+   "pdf_page": "1696",
+   "english_sha256": "523f4608de94abaa4ef618b20905fe8391a2e83c4d091e2f09c50d1414f84d69"
+  },
+  {
+   "target": [
+    "s-thomae-aquino-confessoris-ecclesiae-doctoris",
+    "main",
+    "Postcommunion",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "266-267",
+   "pdf_page": "300-301",
+   "english_sha256": "3514f61b79286200bd75507d35a95b481223b88638d33c42dcc45b058bda7208"
+  },
+  {
+   "target": [
+    "s-timothei-episcopi-martyris",
+    "main",
+    "Secret",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "218",
+   "pdf_page": "252",
+   "english_sha256": "2d6dda6d93745025859edb93189a434aae1de87a384b7667f4ecba911ed68b64"
+  },
+  {
+   "target": [
+    "s-timothei-episcopi-martyris",
+    "main",
+    "Postcommunion",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "218-219",
+   "pdf_page": "252-253",
+   "english_sha256": "3817356ffbe51c4ebbc1a532ccaa16e5d5308fe7eb0e1c44d826a26c0c8e29fe"
+  },
+  {
+   "target": [
+    "commune-doctorum-non-pontificis",
+    "main",
+    "Postcommunion",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "266-267",
+   "pdf_page": "300-301",
+   "english_sha256": "3514f61b79286200bd75507d35a95b481223b88638d33c42dcc45b058bda7208"
+  },
+  {
+   "target": [
+    "easter-sunday",
+    "main",
+    "Postcommunion",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "880",
+   "pdf_page": "914",
+   "english_sha256": "8e76512275b66376d5eb569bb78c37754c28e1bb7897d6055d396a9c7bb30b4e"
+  },
+  {
+   "target": [
+    "s-hilarii-episcopi-confessoris-ecclesiae-doctoris",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "263-264",
+   "pdf_page": "297-298",
+   "english_sha256": "b2eea32d269f9eaf6f9d6a5938d7b209072e6006df05143846fbd8b94b3f79a4"
+  },
+  {
+   "target": [
+    "s-hilarii-episcopi-confessoris-ecclesiae-doctoris",
+    "main",
+    "Secret",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "266",
+   "pdf_page": "300",
+   "english_sha256": "3aafc7f96fe0df5fb51d18cbae7f552346c21b11a48fd59fd46fd2e66c7478b1"
+  },
+  {
+   "target": [
+    "passion-thursday",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "696",
+   "pdf_page": "730",
+   "english_sha256": "4b03fe5dae5e2ad07ec1c6a94546d12d6944c3b60cb919ece0b28ebeec5cf5d8"
+  },
+  {
+   "target": [
+    "comm-s-alexii-confessoris",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "270",
+   "pdf_page": "304",
+   "english_sha256": "d85fe236ed5b24c3cd542667adea7537e0ad7de57ef7ad132840adbe9221a3b2"
+  },
+  {
+   "target": [
+    "friday-after-ash-wednesday",
+    "main",
+    "Postcommunion",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "529",
+   "pdf_page": "563",
+   "english_sha256": "d86ff4dc405f517447e3ce6bcb4564e68828f51ff54ed1419e6b9c5741ca5de9"
+  },
+  {
+   "target": [
+    "s-teresiae-virginis",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1703",
+   "pdf_page": "1739",
+   "english_sha256": "fafb8ec5a07d3459e0ac7fad510628d98a2fdd8024bb517e9109d0d37227140c"
+  },
+  {
+   "target": [
+    "s-antonii-abbatis",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "276",
+   "pdf_page": "310",
+   "english_sha256": "e9807cff39975a37807dd4f15a175def74c35059a7f3dc0cc18c19812e20bc8c"
+  },
+  {
+   "target": [
+    "s-antonii-abbatis",
+    "main",
+    "Secret",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "278",
+   "pdf_page": "312",
+   "english_sha256": "0fe96a63932638858f203e9b3dbf4fae2f1d4f9eb59505ed93b42a82282c3753"
+  },
+  {
+   "target": [
+    "s-antonii-abbatis",
+    "main",
+    "Postcommunion",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "279",
+   "pdf_page": "313",
+   "english_sha256": "be8c427eb6e76473fbbf829da7af70ba4bd004b293aaa1fc6e15b49eab35bf42"
+  },
+  {
+   "target": [
+    "s-iosephi-calasanctii-confessoris",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1611",
+   "pdf_page": "1647",
+   "english_sha256": "f038756ffafbaca9d9932cedac3a6a9bf4549c1ad1a876ecfb6e91b7f549ecc8"
+  },
+  {
+   "target": [
+    "s-gregorii-nazianzeni-episcopi-confessoris-ecclesiae",
+    "main",
+    "Postcommunion",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "266-267",
+   "pdf_page": "300-301",
+   "english_sha256": "3514f61b79286200bd75507d35a95b481223b88638d33c42dcc45b058bda7208"
+  },
+  {
+   "target": [
+    "s-gregorii-thaumaturgi-episcopi-confessoris",
+    "main",
+    "Postcommunion",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "258",
+   "pdf_page": "292",
+   "english_sha256": "695eb3f30f64432e93a369ed74c500b79e71c617ed607ccf216ca1b21daf9261"
+  },
+  {
+   "target": [
+    "s-ignatii-episcopi-martyris",
+    "main",
+    "Postcommunion",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1246",
+   "pdf_page": "1282",
+   "english_sha256": "68ade6d5dfb8cb8e74bc8527e26affe202a2fe05b4ddf1ab2206e7f7fa4536e5"
+  },
+  {
+   "target": [
+    "s-gabrielis-archangeli",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1304",
+   "pdf_page": "1340",
+   "english_sha256": "1db792e2a7c165f6d49c1b63fe08d4e8f4cc804883956beb260c68b3810409dc"
+  },
+  {
+   "target": [
+    "s-iacobi-apostoli",
+    "main",
+    "Postcommunion",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1526",
+   "pdf_page": "1562",
+   "english_sha256": "d9c992ca8e4812dd466329c9a076922ec66b875287f4d32f9b676ae0ffc51ed9"
+  },
+  {
+   "target": [
+    "s-ioachim-patris-beatae-mariae-virginis",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1593",
+   "pdf_page": "1629",
+   "english_sha256": "d4e35b17b677bcc9f94a1f147c197e87d4299d67ca0a490f55cd4ef2fa6e65d1"
+  },
+  {
+   "target": [
+    "s-bartholomaei-apostoli",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1605",
+   "pdf_page": "1641",
+   "english_sha256": "20fc0852413fd70f7360c78fb0c61e2663cd86d2d70768219efc4c6cad3360f9"
+  },
+  {
+   "target": [
+    "s-bartholomaei-apostoli",
+    "main",
+    "Secret",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "1607",
+   "pdf_page": "1643",
+   "english_sha256": "51096508b550f56fd36cca093a897e21c69b893bc19a4ff614f99cfd96325b0b"
+  },
+  {
+   "target": [
+    "s-teresiae-a-iesu-infante-virginis",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lasance (1945)",
+   "printed_page": "1220-1221",
+   "pdf_page": "1215-1216",
+   "english_sha256": "db9cae4228d53992d82105877d709fc2fca7fc40b481a5aeaa7a14773909505d"
+  },
+  {
+   "target": [
+    "s-teresiae-a-iesu-infante-virginis",
+    "main",
+    "Secret",
+    "all",
+    1
+   ],
+   "book": "Lasance (1945)",
+   "printed_page": "1223",
+   "pdf_page": "1218",
+   "english_sha256": "f989ac5f876cb4df8d8989f64eeca29e0099c88da8f49196b3f08649cc945b53"
+  },
+  {
+   "target": [
+    "s-teresiae-a-iesu-infante-virginis",
+    "main",
+    "Postcommunion",
+    "all",
+    1
+   ],
+   "book": "Lasance (1945)",
+   "printed_page": "1223",
+   "pdf_page": "1218",
+   "english_sha256": "7eca4951df15ea269c2117f565b0bc92bea12c358e4736b42c8a3e7c7b701c72"
+  },
+  {
+   "target": [
+    "s-margaritae-mariae-alacoque-virginis",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lasance (1945)",
+   "printed_page": "1239",
+   "pdf_page": "1240",
+   "english_sha256": "7cdfb585712edc3706950bd4682b01e7b5b00f74c992e6b5811c0b7d3baf8509"
+  },
+  {
+   "target": [
+    "s-antonii-padua-confessoris-ecclesiae-doctoris",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lasance (1945)",
+   "printed_page": "1046",
+   "pdf_page": "1039",
+   "english_sha256": "5f172995dedbbc62ddb9c1a3a608317bd7947e89d13ece47377087064b3c196d"
+  },
+  {
+   "target": [
+    "s-antonii-padua-confessoris-ecclesiae-doctoris",
+    "main",
+    "Postcommunion",
+    "all",
+    1
+   ],
+   "book": "Lasance (1945)",
+   "printed_page": "1047",
+   "pdf_page": "1040",
+   "english_sha256": "20a54a766389ac940cf8f88ced50a919f1d12f8a063f8b949906e752a0bb54a4"
+  },
+  {
+   "target": [
+    "comm-ss-gervasii-protasii-martyrum",
+    "main",
+    "Secret",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "241",
+   "pdf_page": "275",
+   "english_sha256": "09fcc5db62bd465c938aa0648e519a40c98552b56525a2a07437ba5c74814741"
+  }
+ ]
+}

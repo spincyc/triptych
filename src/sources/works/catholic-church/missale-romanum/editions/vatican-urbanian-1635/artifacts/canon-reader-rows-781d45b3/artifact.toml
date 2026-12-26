@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-reader-rows-781d45b3"
+edition_id = "edition.catholic-church.missale-romanum.vatican-urbanian-1635"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The Rome 1635 Typographia Vaticana printing is public domain in the United States by publication date (first published abroad before the pre-1931 line derived for 2026). The page images are Google's public full-view digitization of an original copy (Google Books XNC4a07qPqQC), faithful mechanical reproductions that add no original authorship (Bridgeman Art Library v. Corel Corp., 36 F. Supp. 2d 191 (S.D.N.Y. 1999)); no Google front-matter text is included in the retained bytes. Mechanical extraction, resampling and a faithful bounded reading transcription add no separately claimed rights. Excluded from the Triptych CC BY 4.0 grant."
+rights_jurisdiction = "United States"
+source_url = "https://books.google.com/books?id=XNC4a07qPqQC"
+provenance = "Mechanical row division of the tracked Canon reading, made so that the reader can set each prayer separately. No word, letter, cross or stop is added, removed or changed. The transcription and its independent collation of 2026-10-22 belong to the parent artifact. On 2026-12-23 an AI reader read the 83 parent lines once more against the provider's page images PA245-PA249, served again by its page viewer (printed pp. 245-249), and found no difference beyond the parent's declared letter-form rules. That reading was not blind, because the reader had already seen the parent text. On the same day a separate AI reader transcribed printed pp. 245-249 from the page images without seeing this text or its parent. Its words, crosses and stops agree with these rows throughout, as does its division into headings, rubrics and spoken words; it marked four stops, one contraction and the catchword after the Canon as uncertain. No person has checked the text."
+retrieved = "2026-12-23"
+sha256 = "781d45b38f3ac3f2bbed2be8c701122594355ac6f053321defdcf5658b576854"
+byte_size = 10260
+path = "src/sources/works/catholic-church/missale-romanum/editions/vatican-urbanian-1635/artifacts/canon-reader-rows-781d45b3/canon-reader-rows.tsv"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-reading-4c671eae"
+transformation = "One row per physical line of the parent, in order, with `line` giving its number and `seq` ten times that number. Line 82 alone is divided, before the printed response sign, into seq 821 and 822; joining the two with one space restores it. `element_key` groups the lines by the 17 units of the parent's passages. The red headings stand as elements of their own. `ink` is taken from the parent's extent record. `printed_page` and `source_image` name the page each line begins on. The letter forms are the parent's normalization, not the printed glyphs."

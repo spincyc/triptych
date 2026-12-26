@@ -49,6 +49,24 @@ function loadCore({ resources = {}, metaDataBase = '', search = '', noDecompress
   return { T: context.window.Triptych, fetches };
 }
 
+test('an address held in data is a link only when it is https or within the site', () => {
+  const { T } = loadCore();
+  for (const url of ['https://example.org/a', 'HTTPS://example.org/', '../sources/#work=x', 'index.html#a:b', '?q=1', '#top', '/texts/']) {
+    assert.equal(T.safeHref(url), url);
+    assert.equal(T.pointTo({}, url).href, url);
+  }
+  for (const url of ['javascript:alert(1)', ' JavaScript:alert(1)', 'java\nscript:alert(1)', 'data:text/html,x', 'http://example.org/',
+    'blob:https://example.org/1', '//example.org/', '/\\example.org', '\\\\example.org', 'https://', 'https:example', '', null, undefined]) {
+    assert.equal(T.safeHref(url), null, String(url));
+    assert.deepEqual(Object.keys(T.pointTo({}, url)), []);
+  }
+});
+
+test('a reading cycle is named as people say it', () => {
+  const { T } = loadCore();
+  assert.deepEqual(['A', 'B', 'C', 'I', 'II'].map((key) => T.cycleLabel(key)), ['Year A', 'Year B', 'Year C', 'Year I', 'Year II']);
+});
+
 test('loadJSON decompresses .json.gz via DecompressionStream and handles plain UTF-8 fallback', async () => {
   const payload = { ok: true, greek: 'Καθολικὴ Ἐκκλησία' };
   const gz = gzipSync(Buffer.from(JSON.stringify(payload), 'utf8'));
@@ -177,6 +195,36 @@ test('loadChapter reads gzipped book packs when bibles.json declares book-gzip m
   assert.deepEqual(fetches.map((item) => item.url), [
     '../browse/bibles.json',
     '../browse/douay-rheims/books/Gen.json.gz',
+  ]);
+});
+
+test('loadChapter reads only the group of chapters a passage needs', async () => {
+  const pack = (chapters) => gzipSync(Buffer.from(JSON.stringify({
+    schema: 'triptych-bible-book-pack/v1',
+    chapters: Object.fromEntries(chapters.map((n) => [n, { verses: { '1': 'Psalm ' + n } }])),
+  }), 'utf8'));
+  const { T, fetches } = loadCore({
+    resources: {
+      '../browse/bibles.json': JSON.stringify({
+        chapter_pack_mode: 'chapter-group-gzip', chapter_pack_size: 10,
+        bibles: [{ id: 'douay-rheims', numbering: 'vulgate' }],
+      }),
+      '../browse/douay-rheims/books/Ps/1.json.gz': pack([1, 10]),
+      '../browse/douay-rheims/books/Ps/11.json.gz': pack([11, 20]),
+    },
+  });
+  for (const chapter of [1, 10, 11, 20]) {
+    assert.deepEqual(structuredClone(await T.loadChapter('douay-rheims', 'Ps', chapter)),
+      { ok: true, verses: { '1': 'Psalm ' + chapter } });
+  }
+  const absent = await T.loadChapter('douay-rheims', 'Ps', 21);
+  assert.equal(absent.ok, false);
+  assert.match(absent.problem, /Ps 21 \(douay-rheims\/books\/Ps\/21\.json\.gz\)/);
+  assert.deepEqual(fetches.map((item) => item.url), [
+    '../browse/bibles.json',
+    '../browse/douay-rheims/books/Ps/1.json.gz',
+    '../browse/douay-rheims/books/Ps/11.json.gz',
+    '../browse/douay-rheims/books/Ps/21.json.gz',
   ]);
 });
 

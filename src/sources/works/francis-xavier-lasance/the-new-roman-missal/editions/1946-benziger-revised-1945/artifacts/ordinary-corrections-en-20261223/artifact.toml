@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ordinary-corrections-en-20261223"
+edition_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Only historical English of the Ordinary of the Mass from the 1946 printing of the Lasance/Walsh 1945 revision (printed pp. 84, 95, 769, 778, 813-814 and 816-817, all outside the excluded lettered inserts 1298a-n and 1302a-d), under the United States nonrenewal finding for A 110108 and A 192159 in src/sources/inventories/lasance-new-roman-missal-rights-v1.toml. Faithful transcription adds no authorship."
+provenance = "Read on the page images of the registered 1946 printing (PDF sha256 4573991d962eb6a6391bc2555b8445bdfebd84de1ccffd7828f84e74d308ca77) at artifact pages 94, 105, 779, 788, 823-824 and 826-827 on 2026-12-23."
+retrieved = "2026-12-23"
+sha256 = "d8fac015789e7abbc455327fe47af878d8636607bb4a812f1270fe507f051f8c"
+byte_size = 2674
+path = "src/sources/works/francis-xavier-lasance/the-new-roman-missal/editions/1946-benziger-revised-1945/artifacts/ordinary-corrections-en-20261223/text.tsv"
+encoding = "utf-8"
+indexable = true
+derived_from = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ia-google-facsimile-pdf-4573991d"
+transformation = "Join physical wraps and line-end hyphenation; set ornamental initials and opening small capitals in sentence case; render the barred versicle and response signs as P. and R.; keep crosses, wording and pointing as printed."
+notes = "Rows for places where the English shown before was shortened or was printed with a wrong stop in the other printing: the Gloria Patri after the Lavabo (Cummiskey 1861: 'Glory be to the Father &c.'), Pax Domini ('And with Thy spirit'), Dirigatur ('my heart, may not'), the common Communicantes (Cummiskey 1861: 'Thro' the same Christ'), and the Prefaces of Christ the King ('for us; at all times') and of the Apostles ('under Thee, And therefore'). The other transcriptions stay as they are, as records of their own printings."

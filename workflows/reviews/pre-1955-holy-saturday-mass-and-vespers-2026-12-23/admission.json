@@ -1,0 +1,119 @@
+{
+  "schema": "triptych-latin-admission-receipt/v1",
+  "recorded_on": "2026-12-23",
+  "calendar": "roman-pre-1955",
+  "provenance_ledger": "src/sources/inventories/roman-pre-1955-proper-latin-provenance-v1.toml",
+  "latin_reading": {
+    "collating_agent": "One agent read every text in full on the page images of both printings.",
+    "independent_agent": "A second agent read the Collect, the Secret and the prayer at Vespers on the page images of both printings, without sight of the first reading; the words agree apart from the misprint of Bonn that the ledger names. A second agent read the same three prayers in Lefebvre’s English on the page images; the words agree."
+  },
+  "suppression_of_1962_english_removed": [],
+  "suppression_of_1962_english_added": 0,
+  "texts": [
+    {
+      "mass": "easter-vigil",
+      "proper": "Collect",
+      "bonn": "printed p. 266, PDF p. 370",
+      "tours": "printed p. 268, PDF p. 382",
+      "text_sha256": "262ad18fe3fb81d8fc805b89ca293c6b01c8b37bd09eba6b68c05716e75c6d31",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «ut,», Tours «ut»",
+        "Bonn «eundem», Tours «eumdem»"
+      ]
+    },
+    {
+      "mass": "easter-vigil",
+      "proper": "Alleluia",
+      "bonn": "printed p. 266, PDF p. 370",
+      "tours": "printed p. 268, PDF p. 382",
+      "text_sha256": "9e311585f9696849d431dea5377dbcc4b901429fc6d8ef8670e525abf7e53357",
+      "corrected_misprint": null,
+      "differences": []
+    },
+    {
+      "mass": "easter-vigil",
+      "proper": "Tract",
+      "bonn": "printed p. 266, PDF p. 370",
+      "tours": "printed p. 268, PDF p. 382",
+      "text_sha256": "82061f3704df8720646b111e6bd243242d3e8d543a1ed9c01caffd9dfd7ad907",
+      "corrected_misprint": "Bonn prints a comma before the versicle sign, after «populi»; Tours has a full stop.",
+      "differences": []
+    },
+    {
+      "mass": "easter-vigil",
+      "proper": "Secret",
+      "bonn": "printed p. 267, PDF p. 371",
+      "tours": "printed p. 269, PDF p. 383",
+      "text_sha256": "bcf2bc3fe9a114395f4a2dc5ef87ea7d5251fe58a1000931b644eaefbb382ba9",
+      "corrected_misprint": "Bonn prints «initia tam ysteriis»; Tours has «initiata mysteriis».",
+      "differences": []
+    },
+    {
+      "mass": "easter-vigil",
+      "proper": "Communicantes",
+      "bonn": "printed p. 267, PDF p. 371",
+      "tours": "printed p. 269, PDF p. 383",
+      "text_sha256": "4073a07b4cc46c422ece36b43f9d2f7199629e3a7e5a504ba9a4d71d3378895c",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «Jesu», Tours «Jesus»",
+        "Bonn «Genetricis», Tours «Genitricis»",
+        "Bonn «meritis», Tours «meritis,»",
+        "Bonn «eundem Christum,», Tours «eumdem Christum»"
+      ]
+    },
+    {
+      "mass": "easter-vigil",
+      "proper": "Hanc igitur",
+      "bonn": "printed p. 267, PDF p. 371",
+      "tours": "printed p. 269, PDF p. 383",
+      "text_sha256": "90770cd82857480f9bd126ce87eb5bfc69dd573922991fc149261c82991142e1",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «es», Tours «es,»",
+        "Bonn «Christum,», Tours «Christum»"
+      ]
+    },
+    {
+      "mass": "easter-vigil",
+      "proper": "Antiphon and Psalm at Vespers",
+      "bonn": "printed pp. 267-268, PDF pp. 371-372",
+      "tours": "printed p. 270, PDF p. 384",
+      "text_sha256": "b9ed188cd2d2c1329f5c5b8a205acc215853e0dda59d3233034b46d2d78574a5",
+      "corrected_misprint": null,
+      "differences": []
+    },
+    {
+      "mass": "easter-vigil",
+      "proper": "Antiphon at the Magnificat",
+      "bonn": "printed p. 268, PDF p. 372",
+      "tours": "printed p. 270, PDF p. 384",
+      "text_sha256": "9a020ad042e2c624df7e221eb733a5726b988c6ec9b9f8c0e307544982432a09",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «sabbati,», Tours «sabbati:»"
+      ]
+    },
+    {
+      "mass": "easter-vigil",
+      "proper": "Prayer at Vespers",
+      "bonn": "printed p. 269, PDF p. 373",
+      "tours": "printed p. 270, PDF p. 384",
+      "text_sha256": "85ae6891907da54c582c9de0b6d6b1a07bfb025b80e9a1a9ac4bf732c6c84c3e",
+      "corrected_misprint": null,
+      "differences": []
+    },
+    {
+      "mass": "easter-vigil",
+      "proper": "Easter dismissal",
+      "bonn": "printed p. 269, PDF p. 373",
+      "tours": "printed p. 270, PDF p. 384",
+      "text_sha256": "b03d423c92f26c36240b13306659229aebd662a253770a7c38aaa2986d0733b5",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «Missa», Tours «missa»"
+      ]
+    }
+  ]
+}
