@@ -163,3 +163,7 @@ Una nueva conversión del estudio coincidió byte por byte con `build/web/gpt/li
 Se validaron la declaración web y las tres entradas. Los tres registros en `release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/` para `10-epiphany-of-the-lord` y sus variantes `-synthesis` y `-homily` declaran `alpha` con la autorización `perpetual-public-repository-2026`. El marcador único y los tres enlaces propuestos para la columna GPT de la fila 10 de `es/library/traditional-latin-mass.md` coincidieron con ambas vistas previas.
 
 Al concluir esta comprobación local quedaban a cargo de la coordinación la integración y revisión del catálogo, los inventarios, la comprobación conjunta de los datos de revisión, el descubrimiento de los lectores y la prueba `web-edition check --leaf`, las trece familias de datos del navegador, la actualización acotada de los registros comunes de publicación y las comprobaciones finales. Esta instalación local no desplegó el sitio.
+
+## Revisión de diciembre, 2026-12-26
+
+El dictamen de esta revisión se conserva en `workflows/reviews/gpt-winter-handbooks-2026-12-26/guides/t10es.md`.
