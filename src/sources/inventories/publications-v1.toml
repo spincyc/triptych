@@ -3,9 +3,9 @@ record_type = "publication-source-inventory"
 provider = "gpt"
 audited_on = "2026-12-26"
 discovery_rule = "src/gpt/**/main.tex"
-publication_count = 313
-source_surface_file_count = 11355
-snapshot = "sha256:38a5eb8de6cd5601fcea90d80b46304179e23c54f0c774de640d8e362597f55c"
+publication_count = 325
+source_surface_file_count = 11678
+snapshot = "sha256:6edc5a36d224140bd4b15442d2f1097f5b0aa60386dab96a37291a8d26ae2411"
 
 [[owners]]
 id = "owner.articles.es-us.faith.four-last-things"
@@ -2073,6 +2073,50 @@ id = "liturgy/roman-rite/1962/es-us/seasons/christmas"
 relationship = "local"
 
 [[documents]]
+id = "liturgy/roman-rite/1962/es-us/seasons/epiphany"
+main = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/epiphany/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/es-us/seasons/epiphany"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/es-us/seasons/lent"
+main = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/lent/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/es-us/seasons/lent"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/es-us/seasons/septuagesima"
+main = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/septuagesima/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scripture"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/es-us/seasons/septuagesima"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"
+main = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"
+relationship = "local"
+
+[[documents]]
 id = "liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass"
 main = "src/gpt/liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass/main.tex"
 publication_kind = "canonical"
@@ -2786,6 +2830,50 @@ id = "liturgy/roman-rite/1962/seasons/christmas"
 relationship = "local"
 
 [[documents]]
+id = "liturgy/roman-rite/1962/seasons/epiphany"
+main = "src/gpt/liturgy/roman-rite/1962/seasons/epiphany/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/seasons/epiphany"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/seasons/lent"
+main = "src/gpt/liturgy/roman-rite/1962/seasons/lent/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/seasons/lent"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/seasons/septuagesima"
+main = "src/gpt/liturgy/roman-rite/1962/seasons/septuagesima/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/seasons/septuagesima"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/seasons/time-after-epiphany"
+main = "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/seasons/time-after-epiphany"
+relationship = "local"
+
+[[documents]]
 id = "liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"
 main = "src/gpt/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/main.tex"
 publication_kind = "canonical"
@@ -3112,6 +3200,28 @@ inventory_state = "sources-categorized"
 source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scripture"]
 [[documents.record_owners]]
 id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent"
+main = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"
+main = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scripture"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"
 relationship = "local"
 
 [[documents]]
@@ -3649,6 +3759,28 @@ inventory_state = "sources-categorized"
 source_categories = ["canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scripture"]
 [[documents.record_owners]]
 id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent"
+main = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"
+main = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scripture"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"
 relationship = "local"
 
 [[documents]]
@@ -22229,7 +22361,7 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lor
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/generated/scriptural-date-location.tex"
-sha256 = "a53163e1696aa52e850ec04445c21dcab50ca59d0851383cf895b5d84cc0d4c7"
+sha256 = "ef2f7587e5223a1d8a9855406ce9ba377e89d155f3174d6f548be9bdf59dcbdf"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
 
@@ -22271,7 +22403,7 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lor
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/chronology-annotations.tex"
-sha256 = "4b957653ef8f4172e990d3a6a4f5e7de8dc8710510f091ff48eaa043e214f5ee"
+sha256 = "2740808d6a44ef78ce345999ed844dc003f7360df215b15d16025d3886ae90ac"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
 
@@ -22283,13 +22415,13 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lor
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/chronology-table.tex"
-sha256 = "10bf190c1f421ecb9eb8f6fc7dd03c65284e5b8f7192a2fc50e1c9c10a60db75"
+sha256 = "cc7e8bb78463f2929baba841bfd76c251ec75ac535c6219f3d2487d64623b4b8"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/chronology.toml"
-sha256 = "4ebb34a9c9ebeb4d7357e5e015571f7bea81c4307c9869263adbddba64c789f8"
+sha256 = "a3debfec9074fb22e06f9cd32f828664601cf7791db9d0c771301ab101ce09e4"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
 
@@ -22307,7 +22439,7 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lor
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/production-review.md"
-sha256 = "4052f5604cd9a5b11be5710f26a8befa9fb41f42e5daca49c226ac83f3801d4a"
+sha256 = "2bd502e10a3928fdc2d4e2728fe52ab6692d2e7ed400b7dbf9674bf5d0cff156"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
 
@@ -22331,13 +22463,13 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lor
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/source-bindings.toml"
-sha256 = "009b9c2d6304ed0997650de683a6c6e1f34a02cec85d0e278e8c0330842fdeb2"
+sha256 = "f454521b6b1fb772230c05c96206a30f747a966b1ecac4d5abdff7160fab3032"
 kind = "source-binding"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/source-dispositions.toml"
-sha256 = "d07bb6d1fb785896fda12b65522999851b2da180a2acc26bf5336458f643627d"
+sha256 = "30c0fad180a987f7dc5004774b54abbce076ca6575d7443dd6a2741d481ccafd"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
 
@@ -22355,13 +22487,13 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lor
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/20-commentary.tex"
-sha256 = "adb79be8299bea8fec9232a5cb93de0c9c556ea5f72ce8501dc10dcbd8319e42"
+sha256 = "aa4c622bbb149a52a9b6e40c204c527f4b2194dea74aa60369c1cae0b3061f2a"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/30-sight.tex"
-sha256 = "b245373fd17ff31aa2213ec428e35a51742391fe407e7ea482c957a83c05ea76"
+sha256 = "697f1d7c4c99faf3489ebd3f1842fbd62e461be4acd9853fdf4d660ab121db5f"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
 
@@ -22379,7 +22511,7 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lor
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/90-apparatus.tex"
-sha256 = "458dd87dfd5990f3d9bc35328e29ba17b6217cc7d667e9793687f0a5acffd634"
+sha256 = "33402fc7a8ac122b8cdfdeacb5a05a57c7210547e00f6ec320e3f477eebc9f74"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
 
@@ -22433,7 +22565,7 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lor
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/web-edition.toml"
-sha256 = "6938cd69a0e118875c01e94c02f9bef6c1accbf23f88f7b0f40ce997cf014e3a"
+sha256 = "0222867474e468064f448aec6142fa5af4668798af965b79ebaee0a7f3dee7ed"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
 
@@ -24053,13 +24185,13 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/research/interpretations.md"
-sha256 = "a29f37fb84ba067b679a259c3e7da7ba78966bac429bf728f542e359ce2d0c2b"
+sha256 = "b040a00e0385a211317c71e9688a86402c28794e5d3fa33307fd3ab124bc8f9d"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/research/production-review.md"
-sha256 = "f72324ca60124326e4fb5a7ec4a0978eec7293d054b3c9c61418fe6029dd1c13"
+sha256 = "c2844b3b84dbf4bd0571b7f4d43879b3884e4737ef1182de8157527e1c08e1ec"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima"]
 
@@ -24077,7 +24209,7 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/research/scope.md"
-sha256 = "b0d8f5a66c3b0ddb2869a4b6923c0e769d75c7589a0235d4e70bbf746a55f91f"
+sha256 = "e7904a549b7f08463f81c8b15dfffcfa7d263736fb7b272cc615088ae172985d"
 kind = "research-scope"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima"]
 
@@ -24113,13 +24245,13 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/sections/30-equal-wage.tex"
-sha256 = "9e86b56e98aec298fcfd68b48389d1089f319e272bb176b81afe2f1b1bb7548b"
+sha256 = "fd4d3c97187e645d62d440a151ec9570f988fd42ae466408d6a7b1c44e683ba7"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/sections/40-perseverance.tex"
-sha256 = "62c42a61e9a2bdff45bc6b6a4555e6285ba9ebce8bf4e8910163d724e17355f6"
+sha256 = "389df475008883faa15fdef440bb0f7c1c8ebfe8c00a78a323797f21d067ddab"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima"]
 
@@ -24131,7 +24263,7 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/sections/90-apparatus.tex"
-sha256 = "61f936694c3bbd70680946deebd23a2bd26960bc09eccee5e3f9020507cb79ee"
+sha256 = "92d98f1bab1e4d93d4fd134f98f80711cc1d78b9866a574adebbac0687db8d10"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima"]
 
@@ -24155,7 +24287,7 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/sections/concise/10-commentary.tex"
-sha256 = "67b34d33f04a7d4a72e7b61fd4bd29847bce744cbec7d8b3cd3c1f103059a834"
+sha256 = "a6c76a0fd4c7a1aec24c8be83a6b37933acc26898bbfab70f71669fd3e31f1a7"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima"]
 
@@ -24185,7 +24317,7 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/web-edition.toml"
-sha256 = "49a28918d3582ba0b99d683d5f0b127dc57a09f8b1749ea89a6193e6f8ab7aaf"
+sha256 = "5c55367afc9a80bb1af3250d552187b6242c7b2ba3abd67c1a082a4c9bae21ec"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima"]
 
@@ -24449,13 +24581,13 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/interpretations.md"
-sha256 = "763abcdcaa787f7053d8d364232757d87690ca45caab62eef641a05fc25db6db"
+sha256 = "ca682c90b11e6fe3866a6fb0324570dbfbe9ebd008f5252705a91932f0a818a8"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/production-review.md"
-sha256 = "55bff93805f56ccd61301efb657223b10fd7a83820e4fe10f6627444bf597a0a"
+sha256 = "19274325881941e4f12b17a294e1d6004d8c8d6c8c90e42f89c43476b170cfdd"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
 
@@ -24491,7 +24623,7 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/00-opening.tex"
-sha256 = "545659f77d5907e0ff4018df3365de18bc83af8f283e6912aa70f60052e575f3"
+sha256 = "97c8d41df775dafa9a7e28793c3945bb0581a2f5667e64fcccee89c39c19631f"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
 
@@ -24509,7 +24641,7 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/30-defense-in-weakness.tex"
-sha256 = "afb6947052b0e2b7b5fc0a6a964b6f4e8cae2b4aadbb864fb898d52aeb7128a7"
+sha256 = "42ab81a8885c003bdde77d958320addbc2ae4bb56eb453df817bae4775b9c668"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
 
@@ -24551,7 +24683,7 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/concise/10-commentary.tex"
-sha256 = "345e571d0333979027cc247a702f6b89bf140071074603e2b4863bfbfc22f454"
+sha256 = "69a3d1bb323b5f6be172c6f4612519d450cd3a61a097806f6ff92444a02b0b6a"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
 
@@ -24563,13 +24695,13 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/homily/10-body.tex"
-sha256 = "d8390652072942be1ea70858c1c4ed439174b24cc46acb873d9965ff0486aa3c"
+sha256 = "0da5e80939494595135cf2d716b7619b1e385b8254d9117e9e9abd5589babe63"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/homily/90-apparatus.tex"
-sha256 = "b63a225f037a421747f27e3e8f12e73a69e4826337727ae1ce1cc819c8f8b9c3"
+sha256 = "0e474c53ab5725bad4debdc6f263ae89b0e53ca6745a4ca03496673431992abb"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
 
@@ -24581,7 +24713,7 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/web-edition.toml"
-sha256 = "39ba52514a18e3dd3b41f84283b10fba35c3fa74815a15db32578d33f24f9c6d"
+sha256 = "d763d898f07d9e23d52b06d740291d744f9cac9d66c074951c1b3e65a21f95cb"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
 
@@ -24845,7 +24977,7 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/research/production-review.md"
-sha256 = "d154ce98444de3e62ef9239dfc0aa1d091a28e4e890abac7327472b9497d2938"
+sha256 = "617f06fd8586fee680bc1b9dc51f2944d2eb97c45d70d3594be00a376fe9a5a8"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima"]
 
@@ -24863,19 +24995,19 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/research/scope.md"
-sha256 = "5fffca1b1049b65cac19637ab74e00a4ec65ded7685a0b5cd203998d4e77bb36"
+sha256 = "162f09303427091149bf59483d7f071321fecca10a4943c7d7996f8d8d105492"
 kind = "research-scope"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/research/source-bindings.toml"
-sha256 = "23b02161d5510685a9b9e51e2183f972f5d061516251489e74f2bd224544e7e8"
+sha256 = "493807ab2d1e316eb3d170cebcfad6a1cbf7ec5d6de341ee45f91dfe7a91ef10"
 kind = "source-binding"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/research/source-dispositions.toml"
-sha256 = "a2ccbad80943f113d2fc9f0b918208cfca05cb88ce4ae56e22436b3f4d20c920"
+sha256 = "856caaf0f517f482f483625c255586a2ac834f0c9a68c1e56c1f7636f9643432"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima"]
 
@@ -24899,7 +25031,7 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/sections/30-sight-and-passion.tex"
-sha256 = "352ac4f577e0e02a68861e00458b3be7d5edb3e950c0b1b789b1782a3d31c2c5"
+sha256 = "493b5c9b85d5b8b00305f4553adf8685aae9302956c3fea12421059ac652c660"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima"]
 
@@ -24917,7 +25049,7 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/sections/90-apparatus.tex"
-sha256 = "6cf1365d10f108afdfef960a15378ff7f6160cb3acc810fe4c619c22708dcd00"
+sha256 = "0400e86b1e77436432e3990d1d081b29ffb779c1da4b07a8dccce623982e4fbc"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima"]
 
@@ -24941,13 +25073,13 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/sections/concise/10-commentary.tex"
-sha256 = "1f2a6c9a7aa11c773a3d56f43cef567ce5d9f5bdf87e7b1fefe25107c6e1477b"
+sha256 = "f0ac99b4810eb8245f80bfa9ec1a66a0ee224e765e7e5c57e0bf4c7c3acd6751"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/sections/concise/90-apparatus.tex"
-sha256 = "6bae3d25ab96e8c876d659c3834f216530b254e19fd749acaf77c0b192f7a193"
+sha256 = "ba356bd0ad11742c8e567d04fae121ad1b9577fff74408adffad9df9276f08de"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima"]
 
@@ -24971,7 +25103,7 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/web-edition.toml"
-sha256 = "47811404c601ad9b7f779b378310b9b264dbc2187650192115590983c2331f34"
+sha256 = "229d32fde4e52bf20e3fe6ce1af15e563fb2e7a78047b2f43bcf060cbc95b0fb"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima"]
 
@@ -25928,6 +26060,558 @@ path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/christmas/web-edition.toml
 sha256 = "d400e8415a7ec4a039e3f1fb9fbb2a1c84e1c3efc7abbf37c3817f467814c916"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/es-us/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/epiphany/format.tex"
+sha256 = "91059670c59de64dc8de355fb25893188a145f074588d41d084f914c5df1d586"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/epiphany/main.tex"
+sha256 = "4c046c74caa456c16fb4812dab7803df7758ed30059d04da0daace99bf71d8b2"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/epiphany/publication.toml"
+sha256 = "78a4f0a3c9bccf39bf0cfa237bb8ba82bf6aa58133b05bfaeb6d5729319291bd"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/epiphany/research/cold-review.md"
+sha256 = "20c85773234452a6c54f7469c7005828fa0384fc68a98fef9300822ade84e592"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/epiphany/research/renderings.toml"
+sha256 = "ecb1b3af918b410755c8954c2c0c07bf794dcdc517d260a27ab9933ef0aecc8d"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/epiphany/research/scope.md"
+sha256 = "937c630a06cb8e5250fbc70385b5570a87f3c248b1f4628a13fe9ea16bec2ea7"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/epiphany/research/source-audit.md"
+sha256 = "581ff051189139dd6b3559d99e8ca75ee4ab8d5783ff9ea1a48752623d0afaca"
+kind = "legacy-source-audit"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/epiphany/research/source-bindings.toml"
+sha256 = "2b96046a0fab9bfabd2ecb3cdbc230044fab7e6fe1af79ffc46b92205eee0f92"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/epiphany/sections/05-to-the-reader.tex"
+sha256 = "cb4c1b520855ccea87205a685582ee1a7f46b02e1c2a48d1fd346c6d1f780101"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/epiphany/sections/10-the-wedding-guests.tex"
+sha256 = "0b593f23a625d8a7c00b72c662374b431599079191d8a94ba0028d3448b7b75d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/epiphany/sections/15-keeping-january-sixth.tex"
+sha256 = "5aa88961d7fa66710bf03998af5954143957ae66a27bf5a77cf4da30d410e098"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/epiphany/sections/20-a-place-for-prayer.tex"
+sha256 = "e979bccb337084837d82e65e4c21d6b68e5699694e39f835275c80cefd28bbbc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/epiphany/sections/25-first-vespers.tex"
+sha256 = "9f82e97dbc00720a17c170734adfa0a86c799e9c4d0d97aea2d8fb735bd46e5b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/epiphany/sections/30-the-mass-at-saint-peters.tex"
+sha256 = "c88b0c1997e4b1250a82d239e0499a659fa95b267e516c0765be35d0c4a3e434"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/epiphany/sections/35-the-weekdays.tex"
+sha256 = "cc6247e7d1325c5d5d2ed0a9c7c4f38c4c3fcfca94703a9d31ad4a0c90d689e5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/epiphany/sections/40-the-holy-family.tex"
+sha256 = "4a15705bbeefa4befcf804f7bd47194be4bf30abb56adef4976a8f04d615921e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/epiphany/sections/45-after-sunday.tex"
+sha256 = "98b4685c5fc3dfc0677b7f9f75842bc381061b46cfe6adf74b5599fb59f9fc14"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/epiphany/sections/50-at-the-jordan.tex"
+sha256 = "00a5b1611202c3372d56ccb53ad16ac22327d4a2aabc93de1ed1f11264e90f40"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/epiphany/sections/90-the-daily-course.tex"
+sha256 = "94b122e5bd8680f5f96fe7597ee7b833f8f3e96eb1ef2d9b3c8046469a6df39c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/epiphany/sections/92-prayers.tex"
+sha256 = "59568ff6ce3af87a4a4f6f4205c7352c06972407738081fbb892794d95474a8f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/epiphany/sections/95-about.tex"
+sha256 = "9e659edb9620d50e602097abecdbb9188de19109a7e374821cbcd88e1835508c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/epiphany/sections/99-references.tex"
+sha256 = "8aeff34438ee4e5bdf3193f4afbfe0a98bb87e3e61a05e411b537c91e5906026"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/epiphany/web-edition.toml"
+sha256 = "2a12d086b1f10944ed547f1fd94cc1f91f11f66baad4daed38d8148fe96c57ea"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/lent/format.tex"
+sha256 = "91059670c59de64dc8de355fb25893188a145f074588d41d084f914c5df1d586"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/lent/main.tex"
+sha256 = "284b850201015b42bf45e5def54bbf1320e371aae94eb05323bb57116efd5993"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/lent/publication.toml"
+sha256 = "5e14f0960fc0fe0412482a9fa1d2e34ad0d3a05a014ddbff608eb0312514e561"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/lent/research/cold-review.md"
+sha256 = "2685a52c925230d20fb0dc40def27c78ff290f351803b9d7ee052f37f79f306f"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/lent/research/renderings.toml"
+sha256 = "dea607646150aeb3a2f9a5ab008f2b8384c15fcad1d1ff51b0bc360819830222"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/lent/research/scope.md"
+sha256 = "1d49d2f809b75d8f62bdc5b68e9575b2de0690ac7255105cc97efcd3c6bf5bb7"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/lent/research/source-audit.md"
+sha256 = "0b3d6a09ec0e073e80dbf47c87ad57bf996284debb329f960eaf9f6639dd616b"
+kind = "legacy-source-audit"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/lent/research/source-bindings.toml"
+sha256 = "e1c5fdc5ddcaa990b5c6d91a6156886a3d432a7d5f54258f0378527d1eed6cbd"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/lent/sections/05-to-the-reader.tex"
+sha256 = "be23c6944ec989ad51478f437f607b8d62107a5fab4e201e7b3a23f65ae80b00"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/lent/sections/10-return-to-me.tex"
+sha256 = "0e7f6f6447e5635b293434042aa33510ead4e62b9badd64d40f8e941edd40e77"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/lent/sections/15-how-rome-kept-the-fast.tex"
+sha256 = "7a37ea9819e7c8652832f33f046c5b8e988541c010f1b64e5d44ea1f63f81067"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/lent/sections/20-in-church-and-at-home.tex"
+sha256 = "12a87bce249b51ce9b49dc26411d572e6a3d4061eff87a253a9cac25cb22702c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/lent/sections/30-four-days-of-ashes.tex"
+sha256 = "3cb27ac39f2a3393f368452739c83724ec429e4bcfbcdfe9846bd740bf2e03b9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/lent/sections/35-the-bread-of-the-desert.tex"
+sha256 = "9d12801efeecbea468b6e479fdf19a74aa95198f07a971bc66688069385823f8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/lent/sections/40-hear-him.tex"
+sha256 = "41269ea1e8e3d35df3192ae47b4b92d6492d063e99c62e337a8a7d6e4565e89e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/lent/sections/45-a-well-at-noon.tex"
+sha256 = "79209a4e08d64e66dd0d22a4fe045add82eda0ef3e5e95828da5b8c7ab215cce"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/lent/sections/50-bread-for-the-multitude.tex"
+sha256 = "307f61c33dcc48683e347c4190d87122d8fd392bbb430e016fcd0982728cd1da"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/lent/sections/90-the-daily-course.tex"
+sha256 = "d524b91ff669c79f828bcf66ffedb6d8a089e607173f8b47bed63a46e48f6a01"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/lent/sections/92-prayers.tex"
+sha256 = "eca9336f7e9a49a00d7aa61949c0d67adba7c6f3b7a8be612e09bd0159dfb91e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/lent/sections/95-about.tex"
+sha256 = "0c718ddfe1ae4005ae4203520233b905e937b5af8378f1918f7bb3394c582568"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/lent/sections/99-references.tex"
+sha256 = "c251ec0bb1a625268a26347dbdafb9d9081fba1fe629fefd50cc107f84b89065"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/lent/web-edition.toml"
+sha256 = "86882b8ce67be2194dd6bb7a74c6c634f21da4068b7f455756cbbaa1310b8ceb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/septuagesima/format.tex"
+sha256 = "91059670c59de64dc8de355fb25893188a145f074588d41d084f914c5df1d586"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/septuagesima/main.tex"
+sha256 = "97340a6286ef274ee54fd46d6085f673bc2bc6e37260b1dde3d6fb8e06a34c31"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/septuagesima/publication.toml"
+sha256 = "b977ddbc80ebe39ce42597363aacf88eca4e55da05183c986ea682442f702df7"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/septuagesima/research/cold-review.md"
+sha256 = "62623427a8ef7292d3e52c6efbbefd0d83eb2adb0923aa11cb423a002fec8d67"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/septuagesima/research/renderings.toml"
+sha256 = "e72af3140976a079ec152d68b029a7448ba3acbbfc6356454438dc84b8a3a03b"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/septuagesima/research/scope.md"
+sha256 = "6ce301dba9616de06b5341d947458fbfbcfe14e6bce27ee816c8454ea22c309d"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/septuagesima/research/source-audit.md"
+sha256 = "235dcb60faa122f8af55d278c7539f94ebb90e75109a044c6c84a41a972e4a7b"
+kind = "legacy-source-audit"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/septuagesima/research/source-bindings.toml"
+sha256 = "84015b64b6e2fa88ebfc85674ca3ffb22d5480eb8507f0ab449b01d3fb2a7639"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/septuagesima/sections/05-to-the-reader.tex"
+sha256 = "f1ded72f883d257c1aedce23aae71feac385706627c1a63e3b1038b621fc5046"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/septuagesima/sections/10-the-last-hour.tex"
+sha256 = "645f7d40dc4dd664207ad83cd4346fe40a5fd524835a99062a87640b2bce0b0b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/septuagesima/sections/15-three-sundays-at-rome.tex"
+sha256 = "be77afa7c54d8530842987411421a607bc227a244c30028eabaf9c9a6751597d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/septuagesima/sections/20-at-home.tex"
+sha256 = "109b00a00e491275bd580521daa3243acfa35ce954999a7bc39715cb1d89e711"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/septuagesima/sections/25-first-vespers.tex"
+sha256 = "c414fa046af865d5789fa1542bec2f8d239f6fcfc5aaf4e02ee22aac700e6b57"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/septuagesima/sections/30-septuagesima.tex"
+sha256 = "de948f71c92a5008316403dcdcf02a0a3aaede286c894711a98a556111425793"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/septuagesima/sections/40-sexagesima.tex"
+sha256 = "d246c9dc823b84a17fa7d7ea298df47c5efbe0dbb02c37a9fa30ef004ea3b36d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/septuagesima/sections/50-quinquagesima.tex"
+sha256 = "91d031f5a23217aa5426ae6620c7171339a1fd19a16fe65dca41422b1d1016fb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/septuagesima/sections/60-before-the-ashes.tex"
+sha256 = "c0fdef379b3a0e4e76f74905093da421c17f32dde2074987b8d899b4b268a4d3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/septuagesima/sections/90-daily-course.tex"
+sha256 = "d7019e4511f100de22a6af945decb4eabfb9a274e41c8a330ff10870128b93a9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/septuagesima/sections/92-prayers.tex"
+sha256 = "81f94dbadeaad08aa751ba603a3e1524984fbf3e83665c725d3a27c72f3f42ad"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/septuagesima/sections/95-books-and-calendar.tex"
+sha256 = "72eb6197f860212ad39349e18fd192f52ec00c53773f05793c79ff25ca5d896c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/septuagesima/sections/99-references.tex"
+sha256 = "5026c9aca56e4e465d2c3780a45a97163067fdc5c68e3d26b4674f8504582e98"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/septuagesima/web-edition.toml"
+sha256 = "3839c4f35f53ca4e72d3f76e20583ca5a5047b8fa233a2d07ed5afe59c998ef7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/format.tex"
+sha256 = "91059670c59de64dc8de355fb25893188a145f074588d41d084f914c5df1d586"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/main.tex"
+sha256 = "8297da14b65add13eb2e5c1e65352596f50f7ab2008bb5874c4b4cfa2cdc5ba4"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/publication.toml"
+sha256 = "86c69655b001450bfc73a1b626899cdf8fac2a5892fd2e472c81cca98fc9209a"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/research/cold-review.md"
+sha256 = "6d7c1a94ef140be4b9106bd87be252a50a1a27c446510df3ad3c535f34919ed4"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/research/renderings.toml"
+sha256 = "ef42a282ed253f6c569c96e5fcae1b2aa461e6f80bd5552dcfca7eaf9dab3788"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/research/scope.md"
+sha256 = "ab6c4c118d59c0080ffadb8e9ca378618a9c61c0719a43931bae1e7c412bd14f"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/research/source-audit.md"
+sha256 = "6fd64dad227e6e51a69c9e435048af16afcac2bc274a927ad334ad3ae7254891"
+kind = "legacy-source-audit"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/research/source-bindings.toml"
+sha256 = "32ee00baaa21051e5cebad98f5f98fb742e0bc4fcca09b370c6dfb42e73d4212"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/sections/05-to-the-reader.tex"
+sha256 = "b2b71702dab9e8ab3bdd3ffb1f28327e765a969873de3f904bf4fd130a69c0cb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/sections/10-the-servants-knew.tex"
+sha256 = "d8aeb4c28a48d1a9d066ceda20f98cccd0e1daaa00cf7563ff36c37303acd51c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/sections/15-six-sundays.tex"
+sha256 = "e9678b9722b9cc8210b5fa0420b4f633c1ea0637ee2e9ff98bfd45af30de485c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/sections/20-prayer-at-home.tex"
+sha256 = "7f19f10e40204d0164bb0a26ab26f10874b38a25f5bf9e576799c51744d95469"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/sections/25-before-the-second-sunday.tex"
+sha256 = "a080ea897118f17f913c9da9f0d9dffc906638b0919fff6a8321fec68ada6d30"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/sections/30-at-the-wedding.tex"
+sha256 = "3811585bc26926702ffab9af6448ad5dd65bafb8135cfc4f7afcdcd3608d850f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/sections/35-only-say-the-word.tex"
+sha256 = "c480aa0f4781575387130e1bae2c53302b03e719417383b909823f951d5f7f3f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/sections/40-the-sleep-of-christ.tex"
+sha256 = "3f17e886b3912788a6a6b6cc00ecb1ffa5c3d56c0c86bbc4cecab2d6b2432074"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/sections/45-the-light-in-the-temple.tex"
+sha256 = "451f0469590d29faf793566340e0c71120e6a9d01f8ebab30005052b020e2be7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/sections/50-the-field.tex"
+sha256 = "db4afeb0596ac0653f1f6ed4c350ad5461480c669e6d7406f80c8a215d756351"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/sections/55-the-meal.tex"
+sha256 = "cd9bf0beb6d432a35f654817b4bef9e35f277b302852581542b343fe4e201569"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/sections/60-the-last-saturday.tex"
+sha256 = "fbd9580720c3f2d6c94b7d6ecd83b9882936ce21a94f0f8cf980a2cabb3e592a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/sections/90-the-daily-course.tex"
+sha256 = "fc5b5117151ed4e63672409192904e9528bd11ec30ae994d92335ac6700c0f09"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/sections/92-prayers.tex"
+sha256 = "d70d53c24c89e6c93e34afec0a524d18053762cfa95d1939d356ed70e348f238"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/sections/95-about.tex"
+sha256 = "574ee51b0beaa84f5f692496257267cb5c8d922288a83950122e80aad6781a2b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/sections/99-references.tex"
+sha256 = "d0a0780ceb5e4fe78145797910dd5f762f7dced06932e5ebf0e9770876620d2b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/web-edition.toml"
+sha256 = "1a8c480d4d316b4018f26254825d04c608d62ba94e73172a5139f6102755e036"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass/format.tex"
@@ -31313,7 +31997,7 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/generated/scriptural-date-location.tex"
-sha256 = "4afbc13aa5cd5339ab653f1b31a74ae9d2a046b7000fb8abe4b7d3943a56d325"
+sha256 = "83d1d1101d3107787614a1cb6a8a3d3d2da5f9ff35d26db910a5691e1744527b"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
 
@@ -31355,7 +32039,7 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/research/chronology-annotations.tex"
-sha256 = "10690d687905f62a2654dc94289ce76628115a9fbe9b459a6ae1014483f1f1f8"
+sha256 = "7e4a73b0937a8eab10940f044f1862823b55d261d17f45871046254dc1810c03"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
 
@@ -31367,13 +32051,13 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/research/chronology-table.tex"
-sha256 = "10bf190c1f421ecb9eb8f6fc7dd03c65284e5b8f7192a2fc50e1c9c10a60db75"
+sha256 = "cc7e8bb78463f2929baba841bfd76c251ec75ac535c6219f3d2487d64623b4b8"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/research/chronology.toml"
-sha256 = "3cff8f632fcd6710e5bd865539dcb40c62d8fb19c30cabab9106b3390a636eca"
+sha256 = "939104804719d96e47e110593a68e1e8d21703a76b5786653f8054e836cbade9"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
 
@@ -31511,7 +32195,7 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/web-edition.toml"
-sha256 = "77fd93523152862af3d0cbce0d620cf1567be18542acad0f1b2f0f9219a705dd"
+sha256 = "f9f8c84c935346e69509210b6d184970be71f616f1f530c34910655e7855d96b"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
 
@@ -32147,7 +32831,7 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/generated/scriptural-date-location.tex"
-sha256 = "0d73b0c959bed0efc1a4925d9df6da00de5727b1e63308193e93b1eae0902ffe"
+sha256 = "f03c97a6e63827f9338be838224033bb9777ee248813b94763a229787ddc6ec9"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
 
@@ -32189,19 +32873,19 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/chronology-annotations.tex"
-sha256 = "8efac5d88dd640b409175b7a1e7ec8899e8e425cceebd61b7b728bbf192a7774"
+sha256 = "d1de4dda2b2de53f1aa2c144ec582c3ffd782ce31a18f46405f1c647a3251b2d"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/chronology-table.tex"
-sha256 = "f84de5fd78b5f87716293583bb573d0b9ce7e6a3e3bb4ecdfc7cb99fb7dcf068"
+sha256 = "8aff57ae7ead3c4e3603ebcf1290c049ef47732d404a1bbfb7c8900deb571c23"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/chronology.toml"
-sha256 = "80565e5d9e12965cfa6f27d9c2362b771a72af27afd6e3a04f8d370f9e80c113"
+sha256 = "945741dc0d4711feef6c7a45bb035b122eb536618f2d6cfb72e3388dc3e790ac"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
 
@@ -32213,7 +32897,7 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/evidence.md"
-sha256 = "380e19111419e5d98199101feaba0777477fda881db222a6644c17473980c8da"
+sha256 = "25d94ec8faf42011016285c862d6f8ffcdd61f2c2740ceabed4d2ad63362c529"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
 
@@ -32225,7 +32909,7 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/production-review.md"
-sha256 = "07bbd6b60b7c794f44fc0bcf14e8a0f04f6643458eb716599b8c69f948ad2f78"
+sha256 = "7fd55a60a68963e99eab1c6e62809fef9ad4dd79a79a1f4c14e18dd247e23f29"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
 
@@ -32237,19 +32921,19 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/scope.md"
-sha256 = "c6ef1209789acb50e9700d2ba90557f20cc43637f724f55e11daf56874a28b5d"
+sha256 = "f218d705174e466d78509e0e2d918ffa0abbe47147091e105e256e40da8c9093"
 kind = "research-scope"
 owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/source-bindings.toml"
-sha256 = "70e3dec014a6a7403b5e4f077ffb2ad02c649769598aede9688dd2dc1d85114e"
+sha256 = "c6cef2c1347b65e95caf87396225059986ec3d38b4ff7bed1462f6d224992644"
 kind = "source-binding"
 owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/source-dispositions.toml"
-sha256 = "50b7610b6c80419c27aa69a2c54870f57429bc8b9e6f1b7c0ceb7df742d8226e"
+sha256 = "789b14d1994326ca8dc0f33c408d2ed1296211fee59f965bd427ba2da954f087"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
 
@@ -32267,7 +32951,7 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/sections/20-commentary.tex"
-sha256 = "7e8463232c5783960cc31a9f7feaa65298bade717e7187c3ac61bbe979d0677b"
+sha256 = "1cc5c5ce3a172115687c4175d1f8d7a57e2fd7b0b3e93c6c39e414fd799b39d1"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
 
@@ -32345,7 +33029,7 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/web-edition.toml"
-sha256 = "54d430245cac328bada56deb023b4e916a46c8a22227d1215fb578d54d40b47d"
+sha256 = "187d5259ae008d98aaca611c065a846df810fd91f4becb0a6213525488d68c1a"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
 
@@ -33041,7 +33725,7 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/18-septuagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/research/production-review.md"
-sha256 = "3d3cb33ff5c707729102dc0de47dbf48432617e37644c952dbe6d153aaf0bf12"
+sha256 = "f08c1dc2de771f5e588da8b1ddbd290d457a9bf794f5cd9e373bfca7d676c851"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/propers/temporal/18-septuagesima"]
 
@@ -33089,13 +33773,13 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/18-septuagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/30-equal-wage.tex"
-sha256 = "eb06605b6f3f9ac222cde54540109a6949613a5d4dd9cec8d0437ac63a20fdad"
+sha256 = "5fd7f39afbaa5066b7ad3dc62098b22b830302c86d9f4a9b875ede9bde462629"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/18-septuagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/40-perseverance.tex"
-sha256 = "58b549859b0def0219cf194e8978348e27a66c48afc3a54e9348cb95188b4c82"
+sha256 = "f2a5dce104c94971bc437c3ef0e6df3d85c8c4107ba6eeeb69278dac8bd1cebc"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/18-septuagesima"]
 
@@ -33107,7 +33791,7 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/18-septuagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/90-apparatus.tex"
-sha256 = "55298205879a89bf9e853d4df994d5b6d274ffa3c0f781bbedbaadaab6cf7b4d"
+sha256 = "31be01651a739d83add1a578b7ca177b24f9d1899cf8341c542e8f94d3340d08"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/18-septuagesima"]
 
@@ -33131,13 +33815,13 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/18-septuagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/concise/10-commentary.tex"
-sha256 = "00790a47061d2344371bdff9e193e09f878b1b3ab5c903093a6eda0d57e0897a"
+sha256 = "500b055a5336476963a11e0b913b763832caada5f9e17d104401e821dcf9cab7"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/18-septuagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/concise/90-apparatus.tex"
-sha256 = "c80d878bb1bae98e3ef099855e3aa7fea1bc49d3482828893f6e8f8c3ed10e1d"
+sha256 = "b274627de5a91eaaedc9dcfeba08d14ab5a3be6736e92484998fa448dd551f0f"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/18-septuagesima"]
 
@@ -33161,7 +33845,7 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/18-septuagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/web-edition.toml"
-sha256 = "494c3025faf4dd4965fe7b9aa1bacad67832a98ac7d81048c19b01eadc4e14a2"
+sha256 = "a71f03860c99a9a12cf6d49e484cfdf3195c61c4f207fcc8258671da3c1cab15"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/18-septuagesima"]
 
@@ -33461,13 +34145,13 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/research/interpretations.md"
-sha256 = "e5116512b1b4eca4e2774c3f8b58a9bf5ccba5805ba5577e556a4759da43f7ed"
+sha256 = "43e2e9f7bffbc5ff0461097916fdeb861c8fb7920eb3174b2e04f49f6396df22"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/research/production-review.md"
-sha256 = "2e0771d3b1eeed52dccf3295f21150e247bda1ac973ed21bc0cd2d081901bdf1"
+sha256 = "47b0676b5a10a15a43761b9c669d75fd1e669e6e549e5a45962b6d29d29a604c"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/propers/temporal/19-sexagesima"]
 
@@ -33515,13 +34199,13 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/sections/30-defense-in-weakness.tex"
-sha256 = "c4fe8e66d1ba1d797c36e8f37a9ee0846b13965b125a0baac5a85ff8c9304cf8"
+sha256 = "454a33b36af3bfe84115b8c9e2a28a6c0e916101a8fc07bf489a51cd2dc08aaa"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/sections/40-hearing-with-fruit.tex"
-sha256 = "97fa07c67abc3ea97008792ba6c07f9b44a8941dc55b9be950595dbbfb6d7f5a"
+sha256 = "e9014ef863af994e06eea3db202f56f8bb3e179b3e6a26fc30a29beb867dd91c"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/19-sexagesima"]
 
@@ -33533,7 +34217,7 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/sections/90-apparatus.tex"
-sha256 = "95995606b8307853a0f05cab56212d2af975cbe28ce8fcaee0724a144e2a348a"
+sha256 = "f981b163ff93a5599b9c851f9875b0f4cf0fa8bcbda6e8fa60863d2b173475be"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/19-sexagesima"]
 
@@ -33557,7 +34241,7 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/sections/concise/10-commentary.tex"
-sha256 = "ba3b26740119716ffef47f3519fdc589c73e20c9c432123293d7d0298d465b29"
+sha256 = "4dc4c9b434c0268c4db02e6ac49a02d7dfa84e8cc1cda1c73555fa56587fe63b"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/19-sexagesima"]
 
@@ -33569,13 +34253,13 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/sections/homily/10-body.tex"
-sha256 = "3776d0919e4c688d69fbb67ab6e772a37e53dd536edd4e1149db27f94f003d2c"
+sha256 = "bd26b5054a6ba68f44b1829acb4cae553f01ac6acbc70e78fd32e74cf79546cb"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/sections/homily/90-apparatus.tex"
-sha256 = "f44bae9cbe7507162125ff276a8dbba57d6d68e498aebfec4204375a3626ef48"
+sha256 = "1b19b4f17a443acd29e34a06eed05481c1c1e8fd8e3d6bc9ad853fb6f0f3fa85"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/19-sexagesima"]
 
@@ -33587,7 +34271,7 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/web-edition.toml"
-sha256 = "47caf5f8e69d0ae6d1ce15a918c4edc2d28e1a31685b4843b060714d8348eaa6"
+sha256 = "3b674d18c389927bce6a38e7bb00a6e0689a3363b39c0ec0cd1343bb81d9e6e8"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/19-sexagesima"]
 
@@ -33851,7 +34535,7 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/20-quinquagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/propers/verified.md"
-sha256 = "b04f39c70da867f7f1f8a349963ab7c859c76a05bce8f28ef4d49a6f05c251c1"
+sha256 = "a2c44fa74d812ac6970d7a41d124d4b7f3590e401527f81563d6deb8ea9ccfea"
 kind = "proper-verification"
 owners = ["liturgy/roman-rite/1962/propers/temporal/20-quinquagesima"]
 
@@ -33893,7 +34577,7 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/20-quinquagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/research/production-review.md"
-sha256 = "d75b45ea1cb08bf650692df5053bd07ba02e1d5b1eaf51b09970665c008b2dc8"
+sha256 = "0ae00bfe8bf1461388d406634747a5f80ab8e7dab1a7359a5bff0fd7d033df29"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/propers/temporal/20-quinquagesima"]
 
@@ -33929,7 +34613,7 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/20-quinquagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/sections/10-appointed-text.tex"
-sha256 = "7678a5df72357b5021ba91edea1aefa807abfbe9dbc10ba02e7f569fb6c302d6"
+sha256 = "d946f4416b31e37ad4ad6cfeb4a95f92a69916c6fbf424564aaebc859e4ef691"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/20-quinquagesima"]
 
@@ -33959,7 +34643,7 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/20-quinquagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/sections/90-apparatus.tex"
-sha256 = "66f68b0470e48b65b79adc669f4131f7246c3e7a0a949d5c254b26b9fba2942d"
+sha256 = "b7f48f64d6c890a7f57a3ca5914898a3f630a71f04a4ea3f6ef0330f5124e8ff"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/20-quinquagesima"]
 
@@ -33983,25 +34667,25 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/20-quinquagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/sections/concise/10-commentary.tex"
-sha256 = "d06727ff97e43f49f602309409276e34739dee3021168445e593e4dc47925a21"
+sha256 = "7fb3d90659f368b794bfe2ff94295c8effb87cae152c99b5366fb0ef2da822d0"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/20-quinquagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/sections/concise/90-apparatus.tex"
-sha256 = "f3badb08c20deca3abd65732eeba2b1277cfd11da5f67c993ae23e9df962497c"
+sha256 = "433c323b8d699ed9cf2733325f8fe22412cfe1ef64e998d70323f299cf0b48d0"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/20-quinquagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/sections/homily/10-body.tex"
-sha256 = "3475d114cb959deab4a467edefe148cfc77262308a141079b57948e543a0d7e7"
+sha256 = "1e0b36622ff8d4b926cb9db9fd0cf4394521dc619afadb71648ae37a6e5e08ce"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/20-quinquagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/sections/homily/90-apparatus.tex"
-sha256 = "397709d0bc91ae48b7c902dcda640be591de7fee97624867553b0c4d27ded450"
+sha256 = "6a3b0dbc3e64dc31442228eb1b91a231c802928f7f2360c6785e621e054a9ba1"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/20-quinquagesima"]
 
@@ -34013,7 +34697,7 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/20-quinquagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/web-edition.toml"
-sha256 = "a667f2067d68ac8463d5e95f617eb73aae95f38ceff54a722a56a9bf8aba3a01"
+sha256 = "4855187682d3d73d902e000a4fd0fd2987395c828922f45e961c615e04480b5b"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/20-quinquagesima"]
 
@@ -43924,6 +44608,534 @@ kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/seasons/christmas"]
 
 [[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/epiphany/format.tex"
+sha256 = "6f8c4849385338635efaece0dd9ffb7113a8576faba5fb8b84157b1c539ecad7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/epiphany/main.tex"
+sha256 = "d7ea684d07bd25c9b2aade59de2101906afc4bfd14f41b8affb7142a54077c28"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/epiphany/publication.toml"
+sha256 = "7ae7cf069278384be871cd2100510aeced043f0c65d06c74d6ad31f836de688d"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/epiphany/research/cold-review.md"
+sha256 = "f912456a714d05cef201a78f99dea3002ba9eb64cb72d3e044c3af6e290ef40e"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/epiphany/research/scope.md"
+sha256 = "653a3676900413d4666694a23302e6fd7a9524df1ec6dd3b911d1794aaf3d469"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/epiphany/research/source-audit.md"
+sha256 = "500e63af9101815940da917c8d6b36b7d07fb15257c38f43dbf00c79c90a504e"
+kind = "legacy-source-audit"
+owners = ["liturgy/roman-rite/1962/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/epiphany/research/source-bindings.toml"
+sha256 = "c327a1b674493b81775b022808f5ef582fbbc962eaf9699d74a65493bce5d509"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/epiphany/sections/05-to-the-reader.tex"
+sha256 = "fe780938135dcf18d7517a91072cc34ab3b82c4ce33f8e9250c282feb8b8104b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/epiphany/sections/10-the-wedding-guests.tex"
+sha256 = "591d7625704203e53542ee7054ef0e2964395df89a2b9a3223718e05f8bffe12"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/epiphany/sections/15-keeping-january-sixth.tex"
+sha256 = "0de0f07c9ae6448c89ec91e8a47f79b197fe78ac8cd82a8e3b490630b00b8e26"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/epiphany/sections/20-a-place-for-prayer.tex"
+sha256 = "e0859c24317cd1856d89df3e6f4e191b757938dc3241bfae4704bc64f330a39a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/epiphany/sections/25-first-vespers.tex"
+sha256 = "416f65afa4fe1732d9fe16b6a0f504ef1152c99c8066757031eaaa677cba9503"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/epiphany/sections/30-the-mass-at-saint-peters.tex"
+sha256 = "fc5263526fe9780c119044e96af370e4658441c6b6fdc6c362129ab70c03fac8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/epiphany/sections/35-the-weekdays.tex"
+sha256 = "1db9d396178c0c27b3c5cd04f8d9bb8b78b9073996f4f77f1481cdf91b56b166"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/epiphany/sections/40-the-holy-family.tex"
+sha256 = "a34459733f4d1933df3ff02f83fd22b048f6c05e28a324f01f6249d0f4b7dfd5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/epiphany/sections/45-after-sunday.tex"
+sha256 = "d7e12a444851bdb4156dcf19ce50197e9f7c0b256a45e438636c67ffc84e6cbc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/epiphany/sections/50-at-the-jordan.tex"
+sha256 = "547cb32e9552510aa80698c3c0117284aa3d06d7b8ece6041ea1016e6fa0e548"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/epiphany/sections/90-the-daily-course.tex"
+sha256 = "5192a49bd8f87a11ffd7cf9987b87b6f6e3fb8d3163704453e62fa76fc6b05cf"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/epiphany/sections/92-prayers.tex"
+sha256 = "1174fa5e67ab28bad8574ec93f3feb21e204ed825006bf4a0aa80f4c16d52b6d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/epiphany/sections/95-about.tex"
+sha256 = "c3d18295e04921ace2aa67cb4db514be9837927b106642343fcacd86b80a21a4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/epiphany/sections/99-references.tex"
+sha256 = "604d9e2dadf017388676a0f94d24af2f4de001f70b23f2021126b72e8b6858c4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/epiphany/web-edition.toml"
+sha256 = "95c2f52c4bb2b21b9e74fcc63e2b516b852273eacddec0bf401a4347efee4e1e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/lent/format.tex"
+sha256 = "6f8c4849385338635efaece0dd9ffb7113a8576faba5fb8b84157b1c539ecad7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/lent/main.tex"
+sha256 = "f35ca3c8e2c455f6cf25674c843269a295bb9b9f010d27c8b7a73b70f9af890b"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/lent/publication.toml"
+sha256 = "726782dd7eda6b623f0ef55846e60d6a4f841c58db370a84d7bb937d32de4cbc"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/lent/research/cold-review.md"
+sha256 = "890ce1181b8ccd13746e2b6e8d22731711569a126a86771c78f67de2977ccd99"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/lent/research/scope.md"
+sha256 = "189e855ed9baf8ffea351d656d1f0df57599f22903020e6739def8b7c4ce4186"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/lent/research/source-audit.md"
+sha256 = "d015e28555bc908a2a2bc832824fe3a77bb67e1237084e4c92aa3cfeedae9d7f"
+kind = "legacy-source-audit"
+owners = ["liturgy/roman-rite/1962/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/lent/research/source-bindings.toml"
+sha256 = "fc5255f5f269cf05fa2efc1d992b5f200f7a74070a6060144897097dcee85675"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/lent/sections/05-to-the-reader.tex"
+sha256 = "8c4cce7f8acec5f19bd25d8fa47a5f7c37b5df3ff90e61314977cf2e7c5245e1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/lent/sections/10-return-to-me.tex"
+sha256 = "177d127ca4377f4ac4d39fcf19279dc2ab5db63e0f17bb8c0eaf878b7a06bcb2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/lent/sections/15-how-rome-kept-the-fast.tex"
+sha256 = "0de71b8c39c8680b642c283217a6e416e05b2d3c099f9053d541359a9940d634"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/lent/sections/20-in-church-and-at-home.tex"
+sha256 = "544ff586616c6f64dd179cbcefdba8d98b421987124c361d3ebcca69ed1f7fbe"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/lent/sections/30-four-days-of-ashes.tex"
+sha256 = "f1d5bae429c74ae32f97ce3812ee8aa83bfb418d1fe73c522d97f622a920efed"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/lent/sections/35-the-bread-of-the-desert.tex"
+sha256 = "87e21ce8acad08e3ec8a44d24f498e2bd2384a1572e5dae4e816ba33c9a4f79f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/lent/sections/40-hear-him.tex"
+sha256 = "b5b895463e62267f4bd119f05f8f58c67510334245f8bbe419e3d93cfda52584"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/lent/sections/45-a-well-at-noon.tex"
+sha256 = "c9ed5d21204bfae7512855a0266bf34eee81e0b2ebf2465f44cb580c4364db9a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/lent/sections/50-bread-for-the-multitude.tex"
+sha256 = "6dcde74185ae27273e69eb07e3d0c534b8ca626c481389e6739dd06bd2e569f2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/lent/sections/90-the-daily-course.tex"
+sha256 = "1dd9e95448ab9f37c944ac14cd9f57eb5f13cd1718664cdfd4f629a6df1d5de1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/lent/sections/92-prayers.tex"
+sha256 = "e0447c0616e3beb92e8db213cf4c9380962cbc5e506061146f95799287f98b6d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/lent/sections/95-about.tex"
+sha256 = "8ac08ad450bc1c5bff708f15eef612813f03e510e3cf06124c7b0fa770ff7a66"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/lent/sections/99-references.tex"
+sha256 = "0637bda083264f823e6b4fa77d0d8348fb596c09e88a1de47fb49bdd9495b217"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/lent/web-edition.toml"
+sha256 = "ebd51c985703dd55ef226fecd16d02994c62ddcae5ec59d7658513904a76021e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/septuagesima/format.tex"
+sha256 = "6f8c4849385338635efaece0dd9ffb7113a8576faba5fb8b84157b1c539ecad7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/septuagesima/main.tex"
+sha256 = "c2ca4ba646ffd16c7bcb3fdb8281fa04014b57e08990c2abe36a560634e0107f"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/septuagesima/publication.toml"
+sha256 = "b15e2d62b4f46b544b541b7fbfaaad3e681105be2c4f91188b3c66119cc0b008"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/septuagesima/research/cold-review.md"
+sha256 = "5035862858a9b3356fd68e5b52dcadaea3cf81ade1d95b704f50dfcbfe11b956"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/septuagesima/research/scope.md"
+sha256 = "4f1225aa52150290a34aafe1b7ab50e1512b230583fe909effe7f6ad4b2e2ee5"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/septuagesima/research/source-audit.md"
+sha256 = "d601f4ab34339269bb825532024df5ecd3b736dcf243097931165ac5617c2242"
+kind = "legacy-source-audit"
+owners = ["liturgy/roman-rite/1962/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/septuagesima/research/source-bindings.toml"
+sha256 = "52dafa7e82f01c7e28a88eb21784de95c291f6114d5ef89fcce0ce38f99d6559"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/septuagesima/sections/05-to-the-reader.tex"
+sha256 = "82211014772767ab0138aa0afa5aa2a03ca855b66fe694d6a0691df6921bc8ac"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/septuagesima/sections/10-the-last-hour.tex"
+sha256 = "1b4249d4a862d930720df60c453bd6804692c22388f7a78dbcf7011f7ce9b4fc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/septuagesima/sections/15-three-sundays-at-rome.tex"
+sha256 = "45c4c719dfcfb4fa6314523dafb19fd2ceda3bf08d6fc17d1aec0a1aa08a8ce7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/septuagesima/sections/20-at-home.tex"
+sha256 = "8da1e26cb6d17b89c1ca9a96366be6a9d4215bc672699fcb6050bb30cb7ebb69"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/septuagesima/sections/25-first-vespers.tex"
+sha256 = "f3e6706b8d9cb6376116f590f078b75e994fa2c0462418d75cf0f4883d5a0bcd"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/septuagesima/sections/30-septuagesima.tex"
+sha256 = "01eb32661a3a2ba973af609eaecb32d9627a16578fb73090ab13381a5dc9f2c0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/septuagesima/sections/40-sexagesima.tex"
+sha256 = "a00d738b1f0767fb0fb232dcd8e910b482e37981fd5d07c33a02fbef7a43e73c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/septuagesima/sections/50-quinquagesima.tex"
+sha256 = "97ec45d471a6300731454ca33e9576f3b0e350e5cbae6bfda475ffb85bc09d1b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/septuagesima/sections/60-before-the-ashes.tex"
+sha256 = "c47a49b1f467c3a6c627c963af2177a5250946d47c7b8b03195746416dcb692a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/septuagesima/sections/90-daily-course.tex"
+sha256 = "7caee7fb82ed123ad8bf1e8051e188bc8f822b62c0f27d4d43d3db0286e01558"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/septuagesima/sections/92-prayers.tex"
+sha256 = "2e486c306a8171cfeaf9c2e0ab83692f5e64df38ea8dedae4aea4a6f90e98f24"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/septuagesima/sections/95-books-and-calendar.tex"
+sha256 = "e49d0f7eb8ef1ca41bade8ba3d9a23bdca9fe85a35388ed9b71c68055e1be10c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/septuagesima/sections/99-references.tex"
+sha256 = "ba4db32eb0a90643121caf30c2f6f637faa60696abc49c895aba8ad0313c03d8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/septuagesima/web-edition.toml"
+sha256 = "06a783f5a83145bd5dcd9ed651afbf5a8e0f29f05b19529752364535209127cf"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/septuagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/format.tex"
+sha256 = "6f8c4849385338635efaece0dd9ffb7113a8576faba5fb8b84157b1c539ecad7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/main.tex"
+sha256 = "6db8e100191105401b81fdeeb3ca6d8eae3cfccd4a9785c82d07338407ca4fb8"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/publication.toml"
+sha256 = "1fe997ff6f764daab4aaf47fc886e68f38b8f9e5da33c92ec14a66c36a033147"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/research/cold-review.md"
+sha256 = "b25502e2f99dcf04e1a2e4c2e1561d3dd6bf93944710923d1e41326a9b1e17fd"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/research/scope.md"
+sha256 = "bfced5e12ea319325e2f939f8622f5017ad4f553519afdb80d8c5ffab09cf85b"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/research/source-audit.md"
+sha256 = "53fe5014e260c20d7055d4b0c583bdf7f9c4230fc1e246a486ecfd5936663db5"
+kind = "legacy-source-audit"
+owners = ["liturgy/roman-rite/1962/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/research/source-bindings.toml"
+sha256 = "738701106e1cf14e5c61fb844f73502aba24b408a79becf26122e24772d0ec20"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/sections/05-to-the-reader.tex"
+sha256 = "72b46e49fe11f2ead47618ab710081355fde9f7b1989dfa6680c3cea0feaa150"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/sections/10-the-servants-knew.tex"
+sha256 = "531a179fea4011b3601cf00cd91c14dccd639fba9209bf09c487d820903be53f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/sections/15-six-sundays.tex"
+sha256 = "075c550d8848f03b1ee7927dbd0fb87057e8873c626b5014f4b491ca211faaad"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/sections/20-prayer-at-home.tex"
+sha256 = "a1ec1b8f0895a6c4dc80b5e53d9cca33062f46f6fe12e63b025ee2028306e31e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/sections/25-before-the-second-sunday.tex"
+sha256 = "c92cd8d533007cdcdb14b851d38914cd03b0eeb8f1897a7fa49761d9e63255cf"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/sections/30-at-the-wedding.tex"
+sha256 = "165d784e4784ed29e88ca56da173d88e33135897a758085fd74e5e6e9df68f1b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/sections/35-only-say-the-word.tex"
+sha256 = "2d2048c873a57d74c90ca268424c0ccfa5dae08e10d05d80b5e5904d27acb58b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/sections/40-the-sleep-of-christ.tex"
+sha256 = "4a280b46ee0bbb375fadbce932f8bf5783116a5feb916e231f646b0956049ad1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/sections/45-the-light-in-the-temple.tex"
+sha256 = "e484f97d4d55252e4610aa5bd1afeb7b5c4422ab1a6102e1b957dc3c8f56f283"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/sections/50-the-field.tex"
+sha256 = "d324bdcf182123cf233890924f167cb13a04f3e924a54f3b1a68aabb6bcdec3b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/sections/55-the-meal.tex"
+sha256 = "bb14a547d752240ae462d1057f0c1f7f23846996c45deb8cbccc9e1fcae3843c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/sections/60-the-last-saturday.tex"
+sha256 = "a92b7fb5bd7380a50968ffbd2080710780349e231203d51681773992991423de"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/sections/90-the-daily-course.tex"
+sha256 = "ffceadc50dac39a4f58cf10d614158dcc43476e73aa136eac5efd4eac00f9794"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/sections/92-prayers.tex"
+sha256 = "97e0fdbe9483096ab048b182df50671ff668210206a792102f6cb626c155cfcd"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/sections/95-about.tex"
+sha256 = "897c8f7fcb14862857f64d6945fee96ee55384c85315bc71f2a5b32a27732207"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/sections/99-references.tex"
+sha256 = "4f1194f1530fdad772377fb43379105d87831aa08d302bba2532a9d47d16baf3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/time-after-epiphany"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/web-edition.toml"
+sha256 = "781fa83481a784b0a8ce04fb0970d1afc9db0eb550bba420e2afff7340a557f2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/time-after-epiphany"]
+
+[[files]]
 path = "src/gpt/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/main.tex"
 sha256 = "cb728e5b984abddcc2b29e55f4114334de7af0f9cb435841f8df45e93dc6eab0"
 kind = "publication-main"
@@ -49445,7 +50657,7 @@ owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/production-review.md"
-sha256 = "bc8d33fa33de82c4c4419b7d537b28eb4646c06eb6d62df6e0d1c55774550c87"
+sha256 = "242e86bc4c0f3df81b3dcb18adae2978edfa0b4b6451b3f659e776187920908c"
 kind = "research-record"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
 
@@ -49493,13 +50705,13 @@ owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/10-texts.tex"
-sha256 = "05e910dc85238aeaf2388be31ec8a3083fb8b6f0072f014e22242e14b499f9f3"
+sha256 = "2aa37ac68386e7c540636c35885d4ab8a827a2571ccf68edb75cac4c795b191e"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/20-treatment.tex"
-sha256 = "55faa2e0f3808737aa652ca34268968a5a865331847d6ecbea1a2dd756b82e87"
+sha256 = "64527f0fd8527dbde43a047a15c0d05f719b1b7e85a75f996bfc3b1b7f86c124"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
 
@@ -49535,7 +50747,7 @@ owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/homily-90-notes.tex"
-sha256 = "09d15a0d576315a7b64b75e6152f88174fb99f3dad48b1e4e9675a6fe6ae606f"
+sha256 = "b01f020affcec825471c60152a66ab4c06fbbc55e91f8731b79f735af8fb5ed9"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
 
@@ -49577,7 +50789,7 @@ owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/web-edition.toml"
-sha256 = "dd1a67392e0ac34f325a41feb723c17faa5b5c711c7b5113a90bf265403e5ae2"
+sha256 = "e59e524b306964f32e2e6ba28eaf764fbdd95fc44919dd1d484b0ef156442cec"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
 
@@ -51311,13 +52523,13 @@ owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/research/interpretations.md"
-sha256 = "86db5f12cbfbe3d4a38eff6243caa736cc5ac91318188da263bb3d469a64d19a"
+sha256 = "24b3edec82559d4e078400da296f71bc7b5315e9bafbd79cd6c7ecbc739dcbe6"
 kind = "research-record"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/research/production-review.md"
-sha256 = "5da2c7a4c885db13f165ccdec5a4954bf5567539bebb8f95798176181d90f5ff"
+sha256 = "bcd62c1895b0b28f0d3e75192a5a912eb3afe93c32bff0d4c96cb4238c5b294a"
 kind = "research-record"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b"]
 
@@ -51335,25 +52547,25 @@ owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/research/scope.md"
-sha256 = "58a1f72cc005c74ee65c4960521652855509501e51eee171d45651f16f992abc"
+sha256 = "a8fd64985c278df1775759510822b44a7a189d8c159eb1c1142c2da95404c66d"
 kind = "research-scope"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/research/source-bindings.toml"
-sha256 = "225e13756b990bd9e60708b6602b5a8b4183d3a4b7790e3ebb9d12fea93afffd"
+sha256 = "6f1a879c80002a0bc9ecffa2aa8d452b28bf908030f333a8b6b8610518555370"
 kind = "source-binding"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/research/source-dispositions.toml"
-sha256 = "80dba8c100842daf09316124aab4324b10982288bf90116126e3d8776d389fa1"
+sha256 = "afe4d2be28d3004e5841b970460487d66f477e400754927e0e1a63ef41d3e303"
 kind = "research-record"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/research/witnesses.md"
-sha256 = "ee316d1ee777392a0941d49bc196cfbca37d2c2712861c01c788c2884132bfb7"
+sha256 = "94780ff049b149e429804eb244be200ec8333703b419ec25e3857a896116aa23"
 kind = "research-record"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b"]
 
@@ -51389,7 +52601,7 @@ owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/sections/40-freedom.tex"
-sha256 = "552c2ac3d8712ff230c656b27cafb0e36ea03e4da867ab89781903dc9e80f441"
+sha256 = "6317281162586da51cdd735cee77c26c675b3858f97ad14cdd1c7542b6e97a6a"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b"]
 
@@ -51401,19 +52613,19 @@ owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/sections/90-apparatus.tex"
-sha256 = "6a92add5e86eee032337ac5c12ff4123c374c3c4c8ae8e9f394a3199cadd1d8f"
+sha256 = "a6c7140ae125b7c83aa5911ca7ba96886dec72e222026286698f129770555e67"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/sections/homily-10-spoken.tex"
-sha256 = "4486226c899c154e1177d1a6e12721d647472a96d25abad5be2dd05d3bd3ec38"
+sha256 = "6adb1046cf62e73061d500235ec56ae14b90986b5d50d91ee44516e5ac8e22e9"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/sections/homily-90-notes.tex"
-sha256 = "d75949fa02082eeb184c3a9a517d52614f30ffb2d1d184a428c92f7035c93164"
+sha256 = "aa4e4a4263ef2f332cd28b7d2be9f81ad358421c597661f5a9c222da44fab455"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b"]
 
@@ -51437,7 +52649,7 @@ owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/sections/synthesis-05-commentary.tex"
-sha256 = "9907573847b6391dd03c3f6766f46f78b220b341e90bcc4a01a098b3606e54bc"
+sha256 = "78502e02b8dfffa2b59441f1e05c6143e1bfb05d213bec79f5b3599d4f68a097"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b"]
 
@@ -51455,7 +52667,7 @@ owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/web-edition.toml"
-sha256 = "0efcda13d0385c32961a76d9db65beab575118d92639aac1f468026c8309e5a0"
+sha256 = "4e44d3896694b17032edb6bcb4049a2e7a9c49ca80f4c2b94f775dcc5b7ebfb2"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b"]
 
@@ -51785,7 +52997,7 @@ owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/research/production-review.md"
-sha256 = "8213f5c57e57f0a6658c6058cee9b15252263a4c28f403cff76e00eebfaebcd5"
+sha256 = "1204aec6a1dd7583e5bb6e52f00aa7b29c2d3b921c9bf4acbbf7313d180daca8"
 kind = "research-record"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b"]
 
@@ -51839,13 +53051,13 @@ owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/sections/20-treatment.tex"
-sha256 = "cc68030de3f15d9d90cee8c4e59fcf280f484c2c326b66ea71e20b3d0c6c82e0"
+sha256 = "34fa72db771b44ce6d21b73f758e74224cc3897b0a6a209e45a196988e038fc9"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/sections/30-prophet.tex"
-sha256 = "23f609a9de51b2da2e4464e756934ef0305bb1f90302e3b0258f075c962327b3"
+sha256 = "57b560b821bd6764e371641af1ed6a2b097dc88a55092dc036d33bcf0b0ad419"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b"]
 
@@ -51917,7 +53129,7 @@ owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/web-edition.toml"
-sha256 = "b187a17a173a13067d4e8d7a183296e56fe1154c4646bf7cef209eb29525d7f0"
+sha256 = "e5ad481db3e52a2b2782414bf761f6a7d866067d719aa65fcb5d5a262497e179"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b"]
 
@@ -52271,7 +53483,7 @@ owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/research/production-review.md"
-sha256 = "3d64e1b9c1ec062438ff2f435de4d838beb8b74cf8549f23a74ac7c17a91b2e6"
+sha256 = "82573da1b53d83811ec1ecbc2474042b760983ab0e5d2126d19a5be0b0128357"
 kind = "research-record"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b"]
 
@@ -52325,7 +53537,7 @@ owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/sections/20-treatment.tex"
-sha256 = "4f64926d390b99b42087711d68474f3e4be905258798f4eed90e4a8686457566"
+sha256 = "95c96d8f05b9a820f0c70d6223c95e7ba6395cd458a25ce5104c1127e3a87fb7"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b"]
 
@@ -52349,7 +53561,7 @@ owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/sections/90-apparatus.tex"
-sha256 = "bb0f1d3f556449d0147e3b7e7fe1c208befbef695d652d30a4a0de231b6409c0"
+sha256 = "d5a8d92c6f0341c20db8d61122e6947310000c0ca51aff88984428272bae28f2"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b"]
 
@@ -52361,7 +53573,7 @@ owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/sections/homily-90-notes.tex"
-sha256 = "150188771916f6473ff40e8efe20880d476fde64176e49cb91620aed4fc5d560"
+sha256 = "632fec7daeab25e1eda257a17860fb69bdb0ff8e70aebb692f7f410fb8c6d920"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b"]
 
@@ -52403,7 +53615,7 @@ owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/web-edition.toml"
-sha256 = "1e290537a184eb1cee147450a97ba1208c0a51288172a92327aa85d2f9bff306"
+sha256 = "b77fed2c35a0759f05d8ca7c5a3325446327944869171d51e3a5cce17d45648c"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b"]
 
@@ -52850,6 +54062,444 @@ path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es
 sha256 = "582c32fbaf7848eba5d286ebe8dc50f43a08f4aec83c2e14182ae6ca50b922c2"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/format.tex"
+sha256 = "a50dae6d9d00b3755f26444c436885bbc03dd35c6ffac1dcfe3bb0b435f10eda"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/main.tex"
+sha256 = "2d213f283ba71d1e95cd1f1ec815e3017425909e43dd7b33ddff97d567cba5c6"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/publication.toml"
+sha256 = "12f12a0fc1f753bcd97773271573daae269997c2521df161d82461d0184122d0"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/research/cold-review.md"
+sha256 = "4ee9484a3fb6c3e50b9ff8cecedbcbc9d0bcdb025fa6506fef9a9e12b43a264f"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/research/renderings.toml"
+sha256 = "25bb8438c96e91fb7147321fd5b7b91c77460fc6b7812fb606acef90e5cc060d"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/research/scope.md"
+sha256 = "6b5096f4b4a47363fa86188f76e68b1c8cb0668b286693cdc875ae1fa8e00ed1"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/research/source-audit.md"
+sha256 = "22770478a212ecb5ecc43b620c0863ac33c7f4c84130799844b7b012d31cc803"
+kind = "legacy-source-audit"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/research/source-bindings.toml"
+sha256 = "600e0d75e1945711336d3c7299be365f426ac9cc0c0bf241e4878469c28e51ec"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/sections/05-hoy.tex"
+sha256 = "c35e4deb1f4c3f3252f5ce14d44ef8292d2558f2dad987aecc621b83b29f3b4e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/sections/10-historia.tex"
+sha256 = "ad733938f88466788130cf681de1cf04ec23e7d36c710b03f0fb18d91c619000"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/sections/20-oracion.tex"
+sha256 = "87399e0377b2cb88bc3808f039e4de488014106b628ba496f6ed76bff0052ad4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/sections/30-ceniza.tex"
+sha256 = "d170f055d1c51b695179ccc2ec06507a776073fdf55ec6f1c05aa10fa19356cc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/sections/40-desierto.tex"
+sha256 = "d60e54564a54e0e19502447ddc2bfbfb49e057d85efb3cb802b2fd2d96c39cb9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/sections/45-monte.tex"
+sha256 = "b3502df79416d84aecefdef4808dc2b31c140e630b56ee600047e40b12de41cc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/sections/50-pozo.tex"
+sha256 = "f8f0b4739ad3b8dc46fdf3d05f82fcb71d53dc9453dece20e142b64457cdd9da"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/sections/55-luz.tex"
+sha256 = "1e0b408905496d52158ee231d3940c018d414779e3c34332e9730d1f489b91d4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/sections/60-betania.tex"
+sha256 = "9f536a8cec7aa2abda7af5adff754623e737d365189f57a4c9dc10b8fba0721d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/sections/70-semana-santa.tex"
+sha256 = "851519ed98502f4003b47f97fe7295871cca1570725ea23cd25974ddc560f1a4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/sections/90-libros.tex"
+sha256 = "fd99db4506f734232fea5d4467f0e8c8ebb379fdbf2e0316ba020b3c1dc8e8dd"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/sections/92-oraciones.tex"
+sha256 = "0fade2fee6c776ecc4583fb19c9d6266ada06a868ada25084686f91ec2788621"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/sections/99-referencias.tex"
+sha256 = "cbca73588f62a9b6e45f0edcbd3508b20fa54b5e041c5c8db569ac791e8345f4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/web-edition.toml"
+sha256 = "74dc993063dd1fea045f664b76b9a85e9245fa7bda4d2398c7141de1e701936a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/format.tex"
+sha256 = "a50dae6d9d00b3755f26444c436885bbc03dd35c6ffac1dcfe3bb0b435f10eda"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/main.tex"
+sha256 = "3b2f4ff1013f5bf25eb5989082ec60e3c7aefe075bfe2cb9e3b84cb3f08765b7"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/publication.toml"
+sha256 = "5a168c4d5eec62ccf29c0792db37fcae0229121710b1c4a7d84133441b382a43"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/research/cold-review.md"
+sha256 = "a007b553ea9e0a36f7df2ac8d4d18bc26aafa6c14fd3a63617747e1ac0336ea9"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/research/renderings.toml"
+sha256 = "8931678e62910c9b8a14c598b5926ed263d5e2d1df4064c0956e6164cc6a63e4"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/research/scope.md"
+sha256 = "3efc35839d42dbfcc6cd9c1eaf4a37a50d7269cf4ecbdbc2ff7101a2c5926ef9"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/research/source-audit.md"
+sha256 = "13c0d1dd0fd4e45220e2896ec6382f4c75063d7b97f26a5e96d927c9a3330668"
+kind = "legacy-source-audit"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/research/source-bindings.toml"
+sha256 = "4f6c1cc32622aeeb5343bc41192b1ee63b118913ce0d05bb0223425d47411ed7"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/05-hoy.tex"
+sha256 = "a1bfe2518cf1d8b67d9bb4ce699d280dee688da80e65539ffdec47e15e15c629"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/10-domingo.tex"
+sha256 = "5d760bdf6f55997e0df08885971ca2bd08fbed9934ee02f5884b270a3e15b545"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/20-misa-horas.tex"
+sha256 = "6c57b85201e41119a17945d62c6bfecc580e13fadb123e5282cd79489e7f218a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/30-fiestas.tex"
+sha256 = "6768413149af19d2eb551b484d24c01d30108458a2b3d87fe56bdee76b580a50"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/40-casa.tex"
+sha256 = "6c252716658a96c234766b0f3c0719369abaa55fe855e5b538f2cc84a59dce82"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/45-oraciones.tex"
+sha256 = "e8a3655ad13ff41031fd280e71e779ffe2e91e0695333a817d4b750b7410e4f5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/90-libros.tex"
+sha256 = "6396054326e2e94713f0f89b65f89e0ac1e7511b8e6caaebd0439e935de403ff"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/99-referencias.tex"
+sha256 = "0d5e74e7b6a7a3d77648d8af32d8948abde2302ec08b3db5a475163d1840e97f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-01.tex"
+sha256 = "637ad7d51b0217e48e6b6fbe9c7bfc8b07ec0a7ac10d487b5c986cd4330925df"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-02.tex"
+sha256 = "9431248fd9a5c466ab7fff8472b38de16416004cc5734e5803642e2c216315fa"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-03.tex"
+sha256 = "a546e1be672f0a8a03e48f508947ef4955d1ddd7185248a5bac294d5751dbbb1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-04.tex"
+sha256 = "74491c78d289f005fe59d79fc3da326793530d85b029d12df849d4847d928686"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-05.tex"
+sha256 = "5700cea311e05fa10b48cea70f62a55dfdc61ae8b98881c34a442bc4bfc26b24"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-06.tex"
+sha256 = "b790752e5c322adf0d5e18b548230fce55dd77dc5fb12e1533b3527f1f11c4a3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-07.tex"
+sha256 = "b6e4bb139e227be5c848fb0faac7742dad7604fe8f9bda2ab5c50c7ac587ecd2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-08.tex"
+sha256 = "0f5b021abd81fd0b10fd417944587b225689a0e9c8cb35e1d0d975a83e802109"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-09.tex"
+sha256 = "aed6f4557a2d06c7e4f9c8f6845a7f89d5adcd70c7700313ddb1a423cb056c91"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-10.tex"
+sha256 = "71aea1145a6223080e117d7dacae17def1bbaea4f32b0cffb7ef648ca2691635"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-11.tex"
+sha256 = "a6b5dfec655a09f91482aa31d3f1d779a75339d85d6be54f5a1f077befe1f7b3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-12.tex"
+sha256 = "ae14f710c097e110908f1b347c9451ca7feb4cf1bc18e555953753d2c2bf06fb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-13.tex"
+sha256 = "9b8fd6aed230a7b2cad1f38a65fbf279897d18b1415834838c2db97f3cd0d2fa"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-14.tex"
+sha256 = "877dcdd22deb3b6a83e4e490a8b3e1aa82da2ece6f1b19e919130b9a96a38977"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-15.tex"
+sha256 = "629b4314476bcb8a900cfc79a8a67f66bc8837b769364aa68925f3048324c656"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-16.tex"
+sha256 = "883907bec034d1389fa02c7642f13da279c87265d363e63e351caf66ff5248f0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-17.tex"
+sha256 = "11a7b9856aa06a399b641b43cf5213c001c896bccd93b262511c8ae3aa0974ad"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-18.tex"
+sha256 = "1bf231e767ed92f49a1388fa9d360c40949435770e481221780d75d65669e6c8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-19.tex"
+sha256 = "965e1fe8e28066071598ca9f9d23d5a656a6c6f135da84a63612384e57bef43c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-20.tex"
+sha256 = "f351ed82812a6bc96f109f8406de64f93e12dc88c723f21df0b0b0a9584cc403"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-21.tex"
+sha256 = "775a42e5b9317c46f1027e67739aa76099c3fede5e6a440c6cc6c71ee57c44e8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-22.tex"
+sha256 = "bd3f3d4511b22bfe15b36c821c3a59fd7796f8c6016b0eda3045c9547d3a0fb5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-23.tex"
+sha256 = "b19d1edc20f52bf8fbefe7cc0416a27cb4591b923d1fe7e31393c7e176d9e7b0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-24.tex"
+sha256 = "8893f50fc985c7c66ea52c21bac63e11c2f93e8e44598fe173d6bcae7807534c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-25.tex"
+sha256 = "96514dbcbb2eb934ee63ece92eefb0cad3f50c2f70aad82a9f15fde78ab5d7da"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-26.tex"
+sha256 = "719834b4f2ba6f391ab235e8c18a239f761becea56ebe1d17a9934c05032e944"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-27.tex"
+sha256 = "7beab44e107f3c2bfae1453f42af88453be3bf6fc64825a7c7f87e521df4a088"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-28.tex"
+sha256 = "fe7310ddb3f248c85fc740872dee7cad49b31758dbfa238f11a6bc76b633dc56"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-29.tex"
+sha256 = "0e103c69e85de229230c77c3b8d38f9148ddd6c0e0c9b62367ffe16888760a01"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-30.tex"
+sha256 = "c1454a6b8494d3b4e03cc124e03451e78121e36d239517e975ed3c764b35f4d5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-31.tex"
+sha256 = "cb491335d5d9e1b3659cd8a42189c0e8f4a7c51a46db58e36fd85f34d1b30111"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-32.tex"
+sha256 = "8b4760b7522a6d5a66ff01ca9bf08c9bea32ee75660e0ad764a61cb96df187ca"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-33.tex"
+sha256 = "e6dafcce8c602705095ab2c4519b2af26bce56a6be5bade504e5a49ae55d7fd7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/sections/semana-34.tex"
+sha256 = "19cd310fc0191cf10fd87fc59b1ef94ef83d29e234a5b937ba72f18be1f5cb7c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/web-edition.toml"
+sha256 = "b2eef53a20f614e169c2d3accd277296422ab9408a78fea6daaf3ef5cfb3239f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-r07-all-saints-abc/evaluations/blocking-findings-v1.toml"
@@ -60455,7 +62105,7 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/chronology-annotations.tex"
-sha256 = "56ce57f60a69902c70e1f5008a3339659ecddff3ddcdfa92e081eb82d1eb5093"
+sha256 = "8ac4f05d2c3cbf2207af1d997b7fdd112b4c85e0ace2590966c4347749065ea2"
 kind = "research-record"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
 
@@ -60473,7 +62123,7 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/chronology.toml"
-sha256 = "cb1fef6f4ccaf316af6a299d96b322a03674f78f18daf286f84becc518e5fcec"
+sha256 = "76d7318dc14e53491815d72a6fee95a016e53a7c1dd52dfc78ca0384b17ff536"
 kind = "research-record"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
 
@@ -60617,7 +62267,7 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/web-edition.toml"
-sha256 = "72e0554230811d7942764de8738c108c6442be90e7eb60ab9af9e4f6a028ad23"
+sha256 = "395ea79c59022793c6c3070de2ef34227ac6ae47a61d6b67129b5f5a4b82b0f5"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
 
@@ -62471,7 +64121,7 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/research/production-review.md"
-sha256 = "6ba16bc7d0f7b4fdb34999b00c68cce73eb39742e42a15d5a35d13fe2fb02f58"
+sha256 = "20534cc593bfdf0754b8ee890ec0c4030c94e06fe009de6e829e0f9805348fa4"
 kind = "research-record"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b"]
 
@@ -62483,7 +64133,7 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/research/scope.md"
-sha256 = "b1ec4b6b078ab0b74e7ba19149bfe95ad91aca50532968bf27086885588e4d65"
+sha256 = "a63c587458bdc0bce8aa96f2aa692b51343c9016c298120c79d776c653e70ed9"
 kind = "research-scope"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b"]
 
@@ -62531,7 +64181,7 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/sections/40-freedom.tex"
-sha256 = "8f403f04ddff1dfbf2f5a58b87da4a53d401a9aa113a2d81ff59838e5e871048"
+sha256 = "3b775591a64af718c599a06f39f2850685c3649d562849e38653000e1550cea4"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b"]
 
@@ -62549,13 +64199,13 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/sections/homily-10-spoken.tex"
-sha256 = "3d941adfeeba957eaa316c79006fea3f378c1bce056700ae05fc6bdfd01ae2f2"
+sha256 = "c183181a83c36111969c11e55c535821841b6634a0dafb79c25157b0557637c7"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/sections/homily-90-notes.tex"
-sha256 = "d12e99dfde5748bf3f9c4556560548605314a9b047b34a9969b066cdca66c080"
+sha256 = "c98b0bfddc0429933b0a5181775ca5c5865774134f3b5c57eacd8416152b6d07"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b"]
 
@@ -62579,7 +64229,7 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/sections/synthesis-05-commentary.tex"
-sha256 = "a04c3bfea10ed7586c29672920003f81aa3ede8a08bd1c530d699ffd42296acf"
+sha256 = "b16ec876546520f81b5e0e2feddcc5e186ef94c797a3f09da3d4394a9b485866"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b"]
 
@@ -62597,7 +64247,7 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/web-edition.toml"
-sha256 = "c20224f5cfda8b3be41792002906f12c3cb1fc0a14e68857a66238e4ea789ed2"
+sha256 = "03001862987cca142cf80ac1a049fd3028294f3c541aff60be9a5820322a7495"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b"]
 
@@ -63053,7 +64703,7 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/web-edition.toml"
-sha256 = "1bce47c3983b04e1282268822e2cc798c6b924d734429af74cb6ea0f936c8ad8"
+sha256 = "a6cdac1a75907277df09aeb5ccab4f26100393460f891af5b6cc0ac5deb75b19"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b"]
 
@@ -63329,7 +64979,7 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/research/acquisitions.md"
-sha256 = "1463b8802d23e17ab0bfff3c17bbee9041d466e5201520987f3ba02c48966572"
+sha256 = "96cbf3c349645311877b47f68cea38f9d3735313b287e7a4bce2d991aea7723d"
 kind = "research-record"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b"]
 
@@ -63371,7 +65021,7 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/research/production-review.md"
-sha256 = "b22218c7040a9d6a4478375e784a711adb6883bfa29b9b8d018a2a627520d9c8"
+sha256 = "9cfda8570a5e7995d9ea20bb7f03735a58aebb2879ba44977b1a17d547c1e13a"
 kind = "research-record"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b"]
 
@@ -63389,13 +65039,13 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/research/source-bindings.toml"
-sha256 = "29574a212f8ef36725a9a870fc8c62bfd1f81ef6ff76373adf87ba2d634c83e7"
+sha256 = "1651606a330a24da02b5558c02db3bcada3f86c13b5a3e58c31ca62a0b8fa58f"
 kind = "source-binding"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/research/source-dispositions.toml"
-sha256 = "827ed686c9a0b33ab4052fb3bd47190f2fc5d3aaba7b36761bfd0476a63cd85c"
+sha256 = "ded8728ffe1f5cd18eefd4b2d4d46678f0d493446e3fbdc6ca6c6f2c3d250d86"
 kind = "research-record"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b"]
 
@@ -63419,7 +65069,7 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/sections/20-treatment.tex"
-sha256 = "de8582582a48046e41cd25924246c754ec56980ef3f79a3933d26d4493261657"
+sha256 = "6a741e9fb93550cfef2d405fe52596e3376b50b02ec68494bf844e27a66cb560"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b"]
 
@@ -63431,7 +65081,7 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/sections/40-free-preaching.tex"
-sha256 = "abeaf78c6011edb595844db00c8d067d56e4530e55675eddcdd3e26615922c61"
+sha256 = "b573993eac6ad70d2e932fb48007d30eb7a6b4e3e55eb18d5f2e9b8553a408c5"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b"]
 
@@ -63449,13 +65099,13 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/sections/homily-10-spoken.tex"
-sha256 = "0514ef19b77dc16c94e8acf0205f001aa2543ac45a257c362f4e48e1bdbd7ed4"
+sha256 = "12dfb6f6ffd26c4a87ee8b70578d43c33158f1d5d7cf3a5c02874fe15240141c"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/sections/homily-90-notes.tex"
-sha256 = "35f51470dfd105fe6100e0d8b285aed0824b4f7ffa1357eec63b92e79a0f8f9d"
+sha256 = "8a2c088fa9ac6cd4c431a0f06df6b5acd57cc4e4ac5dd2f5f3594c2b3c8f6cab"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b"]
 
@@ -63497,7 +65147,7 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/web-edition.toml"
-sha256 = "479f36caf68ee5af5f8825fae4dde6f648409409b30fea4ea2dedb83e597819b"
+sha256 = "cccfb53bb59f803927becaeaf6e2a3e0ebb39e721c38b169bcd593994337ddcc"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b"]
 
@@ -66998,6 +68648,426 @@ path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-u
 sha256 = "b3723d3468b779e2a4193ee4488ecae377ec4311010b8c11961db8f408ef37f6"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent/format.tex"
+sha256 = "6f8c4849385338635efaece0dd9ffb7113a8576faba5fb8b84157b1c539ecad7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent/main.tex"
+sha256 = "06fdf78cc5f13902d6903db2cc66f38e77639dddc7ad47b77c92705704f0b0c5"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent/publication.toml"
+sha256 = "7cd0a1350972d66bc6b5ff98297db147c226ae0c9d05f526d44d8af2d7d55fad"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent/research/cold-review.md"
+sha256 = "61cf6aaa53cb37cbea1c364bdd591ddcbc5689c3900c68ba8338cfeecddb3228"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent/research/scope.md"
+sha256 = "6dd0dd86704b172fcb35e14d01f8ea4529338b630d7503d3e88663c4acfdc43e"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent/research/source-audit.md"
+sha256 = "87523fab763614ffda7623cd5ce19b3d3217d22888564158b08bb6114b1c7ae3"
+kind = "legacy-source-audit"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent/research/source-bindings.toml"
+sha256 = "b2322e215f40e86f56ebc356d79a4c5d719f2ce221924d6f9c8e009db7f26c29"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent/sections/05-finding-today.tex"
+sha256 = "37986f604ff91443d40495bde6f99a0eca5c565885cf215530513b77e46ffbca"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent/sections/10-forty-days.tex"
+sha256 = "04c57fbdb57795fb8b31a6c8b25eb8e6cb496f143a41f4914273a900ba564878"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent/sections/20-praying-lent.tex"
+sha256 = "f9dd9408b7f82bba03af25e97c7a1ac4fbceaca50aa2f36965dd0c6f12c17f40"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent/sections/30-ashes.tex"
+sha256 = "5e6fb4dc1ce897b52ab75f6e75c94beb5917fd1abae99423f81ba8d550bed653"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent/sections/40-first.tex"
+sha256 = "65ee9bfb2e7826d84db739be718cb9b0707c9132468ec71ce1dcdc4e51c5a747"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent/sections/45-second.tex"
+sha256 = "2c76bed9f488ea7e15c86a3b813ce06c34c4d4d900b3b10a474e48adde946cfb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent/sections/50-third.tex"
+sha256 = "d540df91d5ad3243f15d71b5b9c089734cc0c73e80b416046db438d537f01a07"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent/sections/55-fourth.tex"
+sha256 = "a29b386cab5b248504c6af3a8ba58362a4c59c708a1ab7962526fb6083f0bf71"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent/sections/60-fifth.tex"
+sha256 = "9bbdfb542c91bd262ff9cb27dc339cd8eb5f3e526ef703dd1c4bdeb0a1b34bb8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent/sections/70-holy-week.tex"
+sha256 = "5c3695e7c021f43e6255d844a401d53089f65bfaaa26742620b5d858ac5f6de2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent/sections/90-edition.tex"
+sha256 = "13b7df68537a78b210ba086a1763eab71d2d94500655769c33f1c78c26bc4109"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent/sections/99-references.tex"
+sha256 = "835c10cab322ee19759d626d6c14fad419cbda6edbe7d5c0936f892978027c40"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent/web-edition.toml"
+sha256 = "03d3feda61f44698649860368d4afaffd5dc4be5805902cf38d44c01ed68f7dc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/format.tex"
+sha256 = "15f07f61bf4e557ea6da8b4b7f5aeb0713037c14c00dd355549c057fab6f339e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/main.tex"
+sha256 = "de87f9044d70148a1d5fc9ad5b0ba6d903c541902347c2fd874251896e86298c"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/publication.toml"
+sha256 = "5dd3176d54f0d7e751d5fa759c66e83377b4fd5898d2d0f661875f7ee88bcc86"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/research/cold-review.md"
+sha256 = "8e5dcd90f52d9ef9af79dd2c204ae463806baac2ec7dfcc2341125931b2e9952"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/research/scope.md"
+sha256 = "a5561c13fda3bbc8bdf06b63c306ef2a3691148e28e3abdc928598ae8bad7adc"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/research/source-audit.md"
+sha256 = "9cef60ed52ab5b1bae96fed92b4ef932175e4545f0e8ea8dcad1605630499b69"
+kind = "legacy-source-audit"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/research/source-bindings.toml"
+sha256 = "554dd423fef5bd009fd200b2d636901cdf17879d927230e2b33e2c927a9ee844"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/05-beginning.tex"
+sha256 = "daadf24f96f4764ff0efdfc15a47b3a1c1545b46cb6c09f6b459e8f810d1f6b1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/10-sunday.tex"
+sha256 = "70e6699725e87880a0355e414289d6d1c2656ccb78267e27a3182b7c46b1bf7f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/15-mass-and-hours.tex"
+sha256 = "678d97ee0736c3c3600417b92682ef8be0a8db5a5a16118c3389b90fc2442bd7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/20-calendar.tex"
+sha256 = "f60775dbaf3caea308671c65466f4717f2317521490e465e4c1c1738b5caffee"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/23-feasts.tex"
+sha256 = "d35eaccee37334af995fb98c38cad9ce93f362e5b35321bf2cee9b1b2f39ec14"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/25-at-home.tex"
+sha256 = "991f4a12554d0f2392aa43d19a9d90d0974819ff974e5e0fddfdbe00a16c62f6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/31-week-01.tex"
+sha256 = "87de2f386cf781e2b783e28ba8fb3cb876862aed84d91f03851cb969f20c89b2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/32-week-02.tex"
+sha256 = "ddf42e427c348970e9e14fd5f9f4e483a481249086c9c1cded82b5737ce444bb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/33-week-03.tex"
+sha256 = "a50bc77d2b0efe3de3f2e84eb45407530d954d99e51d73eff490c5f50eea6ca9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/34-week-04.tex"
+sha256 = "1b7199bfb0e6675d101c64530ecd52904c4bfe2925b37817d4b7a7d45cad6ed6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/35-week-05.tex"
+sha256 = "b84f53ff980bfc64cd939760ea38689e8875bb5ee97abdab1995d2488aebc9a4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/36-week-06.tex"
+sha256 = "990445e667b4e5e10972b43899f702ca91a63769a5d1ce390d7ef85534c5be9b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/37-week-07.tex"
+sha256 = "d820f90e688fa336afd9d977d5537516a90361dd87e28580fa26989cfe6985ad"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/38-week-08.tex"
+sha256 = "a083a6a2268fae68ef90e7914ee6978a3d3a519d1fe36daabf28829c581298ba"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/39-week-09.tex"
+sha256 = "0224474e5554129f13a0adbc61eb367df7be36c5c5b2d5a1ebe7871cc2d465ea"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/40-week-10.tex"
+sha256 = "c8e60213dbf79ab8d19a3abdef951fbf9b8f5495d99901ba5eb5f77e419a513a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/41-week-11.tex"
+sha256 = "f8aef572aa3d7a44347a387a528993d91ef45ebf61f7d3afe967e2ebaf2d8847"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/42-week-12.tex"
+sha256 = "746e32d8fbe52f87da86372135c0ba4686149e44e15fdcab870dcf8823e342a5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/43-week-13.tex"
+sha256 = "c23a9a22e293fb6f17af52453f40f4f5a8528f30755180c96f621e50c47c0e54"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/44-week-14.tex"
+sha256 = "ff61d45cde8f0156ac9cafa8a6121378b5607e66590bfe29bbc7ec96ec701277"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/45-week-15.tex"
+sha256 = "d8ec3aeb8528ec90a72b25f203d3f086df389812e70361b00e3291fa2bacf77a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/46-week-16.tex"
+sha256 = "f2b749668a6efb12682bda685e2f1146e9f8ba165ed344718ca5b69781bccb50"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/47-week-17.tex"
+sha256 = "c2b5337a4d6e5b86e68a22d1060ade872c1c70055e56dfd28bec85889f9bdb91"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/48-week-18.tex"
+sha256 = "08cfc3d25806bc6c83821a84632a86eb27aaf83009b0879174fe17569bc80378"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/49-week-19.tex"
+sha256 = "09f835aa455173345aff4e11376ed21955eae076ae94c6df2c9341ca600d998d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/50-week-20.tex"
+sha256 = "501f7c5f0d05453891c6be60cbd8889c4dfc275ac025f3bc6e02f868b5e58ff9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/51-week-21.tex"
+sha256 = "0dcc9333957b414fbaf1a9fddc67aa80fcd00cf6a4d5ec5d4fecfec74452e8b1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/52-week-22.tex"
+sha256 = "0b4cc0f48ddd9be8f07a7efbb9aefb2c36aa2a7e44bed2a3da30e0c054cbc675"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/53-week-23.tex"
+sha256 = "342eeadae6c0a953496d4782791554668d70662da871470c8f7dd190cb0015b3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/54-week-24.tex"
+sha256 = "a040020a14c4ee01a14c5ca8db282f0232c37b73740a385b4d36b870d21ae9b0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/55-week-25.tex"
+sha256 = "27abcb56c965f81edcf40035e5042f5a77908c73573805f673cd01893210e2e4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/56-week-26.tex"
+sha256 = "dc2709769599f2e1dfca0ca8402014f353682b367d1e0098041db6e19d166344"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/57-week-27.tex"
+sha256 = "97d0171e10403a87e63881961f238239d20314f6d01894d27e702392b88c0327"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/58-week-28.tex"
+sha256 = "3f19ca50edbd046caf34f6399348d3c49f0b7b6e0708f8ec331478343389f789"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/59-week-29.tex"
+sha256 = "93c8d7b0813ded7faa408b4a26ecbc510ca10bb9eac81f80152308d4aac26c89"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/60-week-30.tex"
+sha256 = "f990ca7afa9ffb5ed444cfedfe3673433a0a7281742a0995c23e5b0a4eabf392"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/61-week-31.tex"
+sha256 = "8db172385a151b6d48ea69a5175c676c60e72986deff77109f540a9a63c9f00d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/62-week-32.tex"
+sha256 = "fdd6cc07763dc3cc3ae8f161bcdf4376263ee08535040aadef455329743f1780"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/63-week-33.tex"
+sha256 = "c98ea0cafe24dcb84c99d51d66967a98e2fed2679ab60dbd0fd42f62e580833f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/64-week-34.tex"
+sha256 = "d3f73727ea38404307bdc08404364c10fe1812288d4153652e8f4860f26009ae"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/90-edition.tex"
+sha256 = "ca4ebbc2f72f03bfbba66f13c7e5553c4eb8a8f5c001c65830afc108ff67df52"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/sections/99-references.tex"
+sha256 = "ce245fdb0796ea79c20e9fc456fba39bc806ffab20ec26bbc52b800fda5a69e0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/web-edition.toml"
+sha256 = "c6b466bc418cd33ecaf854e52570c5e917821d76fa48fdfafa16bf5557c257bb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"]
 
 [[files]]
 path = "src/gpt/theology/angelology/appendices/01-orders.tex"

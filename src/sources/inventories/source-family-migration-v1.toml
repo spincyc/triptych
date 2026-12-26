@@ -2,13 +2,13 @@ migration_ledger_schema = 1
 record_type = "reviewed-source-family-migration-ledger"
 audited_on = "2026-12-26"
 inventory_path = "src/sources/inventories/publications-v1.toml"
-inventory_snapshot = "sha256:38a5eb8de6cd5601fcea90d80b46304179e23c54f0c774de640d8e362597f55c"
+inventory_snapshot = "sha256:6edc5a36d224140bd4b15442d2f1097f5b0aa60386dab96a37291a8d26ae2411"
 classification_review_path = "src/sources/inventories/classification-review-v1.toml"
-classification_snapshot = "sha256:1b08e0f39c4afb578e5507d85752ee91c0bed318b5b951c2f6d6d4bfdf6b48e2"
-canonical_catalog_snapshot = "sha256:937a4a848c0a6e053ff2a79517d90a5179adc554ab58f598321cb1bd3e61d863"
+classification_snapshot = "sha256:e98c926f7aa71b9d97d0b0cb8e9473e1dd89db14cebe141498572709f479def4"
+canonical_catalog_snapshot = "sha256:854244f52a9451d2c2d4f1f6b63c1ad4cdd49db6128b7b054b5f503f4f22eb3a"
 coverage_granularity = "owner-record-family"
 atomic_citation_coverage = false
-snapshot = "sha256:430f63435a889ba799cfc0e6ef0d44013686a0107af0a41ca8b689b197308374"
+snapshot = "sha256:a19f4ecfee4ef136a474710166733a83da2fae5f344de676455bfb9061a60926"
 families = []
 
 [[review_units]]
@@ -713,7 +713,7 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"
-surface_snapshot = "sha256:5d8a7990e9472b8d79ff692218261f02f3c01fee6bf13770950cd9f7a54b46cf"
+surface_snapshot = "sha256:fa2468e121b65efeffb78fc7a0ee15649f03eb928e6f4fb77d3dd989e3198060"
 review_state = "pending"
 
 [[review_units]]
@@ -733,17 +733,17 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima"
-surface_snapshot = "sha256:4c4beba6250c74d95dff0cf1cad25d31841e20da3ca41f2c611532da1f5b2ef6"
+surface_snapshot = "sha256:0d8d7906051eab0589da83492e1e53c2275c7d4d28930b66e9c696a67858b7c0"
 review_state = "pending"
 
 [[review_units]]
 owner_id = "liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"
-surface_snapshot = "sha256:83f0b60ebd9db073dd54ccc3a13b3787d0df9080166c143b8e31afe41be5c689"
+surface_snapshot = "sha256:ea8982c2cfc42e3467dc09c4b377948645d2816590911f05c8a5e056e180d2b9"
 review_state = "pending"
 
 [[review_units]]
 owner_id = "liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima"
-surface_snapshot = "sha256:c3fa6f8db929ebecf0c2584fcd6eb42de5869f57e553d5d7e6e2373a43932dc5"
+surface_snapshot = "sha256:899d3d5222122ca3490a3e47ce3687932e1a9ebbf2c8a30d2e012a95bc278e7d"
 review_state = "pending"
 
 [[review_units]]
@@ -769,6 +769,26 @@ review_state = "pending"
 [[review_units]]
 owner_id = "liturgy/roman-rite/1962/es-us/seasons/christmas"
 surface_snapshot = "sha256:9537b317ab6019cd2d2f5b93ffe877efe19a83ab0d87b3e743b1f6868109397e"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/1962/es-us/seasons/epiphany"
+surface_snapshot = "sha256:7939240830a52e9097ac146fa36ade08736b9140d4c8a371bf4b7f4cdd85add2"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/1962/es-us/seasons/lent"
+surface_snapshot = "sha256:a6f620e22cccb1574e5b63fc027858b69802ae6c1c6d0257aaadbf77f402b08f"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/1962/es-us/seasons/septuagesima"
+surface_snapshot = "sha256:9e61beff127b581cd04c72fe9159ed1252c2174ed2dc217a50cadb0a9cb78c10"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"
+surface_snapshot = "sha256:94c8eae3bd21dfb112256176fa3857e5073b54b710d6d5cfe4597d373c3fe290"
 review_state = "pending"
 
 [[review_units]]
@@ -828,7 +848,7 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"
-surface_snapshot = "sha256:eb37187f4494f9d9d1f5285ffab7783bc923868c24d6a16eb9fbaedf517942c7"
+surface_snapshot = "sha256:bfbc97ccf50c4bfca39e20e242d31c79aa871f0317f9438dad0bf711be5ca2b1"
 review_state = "pending"
 
 [[review_units]]
@@ -838,7 +858,7 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"
-surface_snapshot = "sha256:51f0125cd48e931588d260f634559443308cd96d3997f39283f12660dba45ba7"
+surface_snapshot = "sha256:dccbbc58db3f47f5e77c9743c7287384e0b98c9c0e31bb11ed294c8c9e15224d"
 review_state = "pending"
 
 [[review_units]]
@@ -848,17 +868,17 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "liturgy/roman-rite/1962/propers/temporal/18-septuagesima"
-surface_snapshot = "sha256:495fdc02ff4f21adfe3d706ad3a7f0d0b4a13280eb2ec62cf5b5e72b059e6aef"
+surface_snapshot = "sha256:b8ba504daf95889eab9694fdcb3978cbfd6be81068d5007bbce8469a3865229e"
 review_state = "pending"
 
 [[review_units]]
 owner_id = "liturgy/roman-rite/1962/propers/temporal/19-sexagesima"
-surface_snapshot = "sha256:4487e0729cb942db65d9432501d51d5d47e68616d6c7d74d01428c5c1d9b1dfb"
+surface_snapshot = "sha256:61aff35fe1723e6632239512b9bcefae7701e6c14542743cfb37285835a5d09a"
 review_state = "pending"
 
 [[review_units]]
 owner_id = "liturgy/roman-rite/1962/propers/temporal/20-quinquagesima"
-surface_snapshot = "sha256:10c7e46a252df2a3a2b0ea08e0178627f2cf2c37da9b6ce367f4023c6bfcad9e"
+surface_snapshot = "sha256:44a849e946380c36fccd4783490250208faa19f41a6999272fb770af400c7981"
 review_state = "pending"
 
 [[review_units]]
@@ -1077,6 +1097,26 @@ surface_snapshot = "sha256:db432ea63a554d032fbb0dfc72b23f33aef58946471db1cc20987
 review_state = "pending"
 
 [[review_units]]
+owner_id = "liturgy/roman-rite/1962/seasons/epiphany"
+surface_snapshot = "sha256:f0dff34dbabfa299cfe73b9823c5d5d6a99cc347719beb371c533373234fcb26"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/1962/seasons/lent"
+surface_snapshot = "sha256:2f1d3a1749cfb49d723bce5d83f837247f208200621e4b9bdcc076da7e1c10a7"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/1962/seasons/septuagesima"
+surface_snapshot = "sha256:a2a780678c325475f0a8a56e2c77fc2fca4ca45ab8fcb2235eb483776cac588d"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/1962/seasons/time-after-epiphany"
+surface_snapshot = "sha256:8f86b7549e20edd4076f6c2eb712c8678c4c8962e0f6e9e6b6b4805cad31910b"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"
 surface_snapshot = "sha256:c7f758748156feee0d277312240528b1addc94b7614803450042db488d0df3e6"
 review_state = "pending"
@@ -1153,7 +1193,7 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"
-surface_snapshot = "sha256:1d9189f868f1d4bf2df9c011e40f0a2ede073fa7f52fdc94cde1a3943e2b76ff"
+surface_snapshot = "sha256:cd88d5e0e59861f4c6a899fabb76c5cdfee9f33c41073af23e470decd3fd7538"
 review_state = "pending"
 
 [[review_units]]
@@ -1173,17 +1213,17 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b"
-surface_snapshot = "sha256:65ef63200ffddd1e8870ee343e096ec6c28068a90f8e12b5b61f17b1c8c2dde1"
+surface_snapshot = "sha256:8bc46e7be84d22a72fbb39b34e0c7152f62eb69a57ce5641d36aeec259157c2e"
 review_state = "pending"
 
 [[review_units]]
 owner_id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b"
-surface_snapshot = "sha256:361e4cf045ad5041f447b60c0bbb661392fb0255df930b1e96bf609a6a230e8a"
+surface_snapshot = "sha256:f991f335f3238554f35b696a9ca50ea7486bc23ac50f62815d8621a490e5c13a"
 review_state = "pending"
 
 [[review_units]]
 owner_id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b"
-surface_snapshot = "sha256:86e9c69716d552689c9019c028589e24e0be836972589c37f98dc4a8198322d8"
+surface_snapshot = "sha256:6f0d19aaadfb8c1c764c435187bbb66c8544861b5da7bd3de654409f59d40b95"
 review_state = "pending"
 
 [[review_units]]
@@ -1199,6 +1239,16 @@ review_state = "pending"
 [[review_units]]
 owner_id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas"
 surface_snapshot = "sha256:95619451c9c2dcb698f8fa26791c5a837faf4e1ae800cff09b5100e5425d61f3"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent"
+surface_snapshot = "sha256:45735da10856f07172240a232383efb5e8dd424ebd1360cda06f3f209bd0a999"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"
+surface_snapshot = "sha256:da5c0ee9aa9fddefbafbe436760a502daffd0561c266b6e81e95848743988d2f"
 review_state = "pending"
 
 [[review_units]]
@@ -1263,7 +1313,7 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"
-surface_snapshot = "sha256:2af43bfccb6ab057cf3f2bb50b4dad1ef31a84f2e04fd2f321e6a1b7fa7751e8"
+surface_snapshot = "sha256:2df5004da8c7c511f25bcd68f2cef315e29cccb7125334f0512e1f9408841b8d"
 review_state = "pending"
 
 [[review_units]]
@@ -1293,17 +1343,17 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b"
-surface_snapshot = "sha256:73b78ff0c086df0eca5dfb8a16f83dba641af536f2cc8578adfb5368d6c5dc0d"
+surface_snapshot = "sha256:ae095f921f579bbed36fe5956f861e8e2eca0ad0d23f5f72cbbf6c92af5210b5"
 review_state = "pending"
 
 [[review_units]]
 owner_id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b"
-surface_snapshot = "sha256:11983bf52468d1832dc110630971b60ade49b6dc1667d1a4208bc707adc42396"
+surface_snapshot = "sha256:6b4fabc63c10045b07ff206e66a9cafa216b49530fdf9c928b5f28f40abca188"
 review_state = "pending"
 
 [[review_units]]
 owner_id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b"
-surface_snapshot = "sha256:3990e7c82d1eb5735a42fd3a96fe018db11b3af6615ab9fc6210e46d8500e940"
+surface_snapshot = "sha256:d52a37501e14f0d99f1e611038ab2112594c4af0c1f4db3ca59d34d785c2848e"
 review_state = "pending"
 
 [[review_units]]
@@ -1394,6 +1444,16 @@ review_state = "pending"
 [[review_units]]
 owner_id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"
 surface_snapshot = "sha256:f09593c9d27e378bec24a5c5929b8910496c9f6e59960fc4ecd0589d76e06b7b"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent"
+surface_snapshot = "sha256:da0ed34d33e45dc9a4393494edf2d15926fc5b14503af16d238804413b3637ce"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time"
+surface_snapshot = "sha256:ccf3a67c540fce31d26e272a357374b83a66bf50d945d6ea5702d8c092304f69"
 review_state = "pending"
 
 [[review_units]]
