@@ -41,9 +41,13 @@ validated and the publication inventory now covers 325 GPT titles.
 
 The [maintenance record](workflows/reviews/gpt-winter-handbooks-2026-12-26/maintenance.md)
 covers the Gallican source record, Mass commentary worklist, Gemini
-inventory, Lectern comparison, table names and compression. The remaining
-checks concern the final index, the assembled site, the source and
-deployment checks, and the measured site budget.
+inventory, Lectern comparison, table names and compression.
+All nineteen requirements passed.
+The site built locally at `8346b4ae31` passed the source, index and
+Pages checks. All 63 reviewed conversions matched. The site measured
+840,950,015 bytes on disk and 570,328,053 bytes compressed. The advisory
+warnings for both sizes, file count and largest file remain. No new push
+or deployment was made.
 
 ## Local integration on 26 December 2026
 
@@ -147,7 +151,8 @@ at `8b877f5662`. The containment inventory lacks the Gallican collection
 of Neale and Forbes. The commentary worklist still lists 1,097 Masses
 where the generator now finds 1,239. The Gemini inventory omits six
 publications. The GPT review records retain their original evidence.
-These findings remain open for the shared collections.
+The [winter maintenance work](workflows/reviews/gpt-winter-handbooks-2026-12-26/maintenance.md)
+resolved these three findings and verified the source checks.
 
 On 26 December the six remaining editions passed independent reviews
 of the research, full study, concise comparison and homily. The Spanish

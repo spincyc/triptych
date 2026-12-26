@@ -71,3 +71,46 @@ totals. The second row sums separate tar archives compressed at level 6.
 The whole-site Pages check measures a different archive, including the
 new publications and all other files. Its limits remain 900 MB on disk
 and 600 MB compressed.
+
+## Final verification
+
+The local site manifest identifies
+`8346b4ae3159dbc7bd4c20e34c537ce699348afc`. The documentation of these
+checks follows that build. The earlier [production check](deployment.md)
+concerns the December push at `4c427b8ee1` only.
+
+The release bindings were current. The source and deployment checks
+passed, including the Mass commentary corpus, source containment and
+the publication inventories. The library validated 28,516 bindings.
+The inventory counts were 325 GPT, 164 Gemini and 94 Claude publications.
+The schema checks found no errors across 583 documents, 957 outputs and
+13 source families. The source family planning ledger still has 346
+pending units and no screened families. Inventory coverage does not
+establish a complete count of individual citations.
+
+Refresh and independent replay of the reader indexes agreed on 252,311
+files and 201,382 records. The 29 focused Lectern tests passed against
+the refreshed indexes, including both entrances to Compare and the
+dated memorial. The Make and browser data suites passed 45 tests.
+A clean workspace had revealed that the Ordinary check could run before
+the Propers files it needs to place the readings. It now waits for both
+products. The regression test starts with neither product present.
+The isolated research check also includes its Catena command.
+
+After correcting the client identification in the contribution records,
+the metadata validator accepted 316 canonical and nine inherited GPT
+records. The site writer, GitHub Pages verifier and artifact budget
+succeeded. All 13,715 entries in the site's checksum file matched.
+The [reader checks](readers.md) cover the new and revised publications.
+
+| Measurement | Earlier local site | Verified site | Hard limit |
+| --- | ---: | ---: | ---: |
+| Uncompressed bytes | 852,277,975 | 840,950,015 | 900,000,000 |
+| Compressed tar archive | 583.50 MB | 570.33 MB | 600 MB |
+| Files | — | 13,716 | 20,000 |
+| Largest file | — | 11,344,835 bytes | 20,000,000 bytes |
+
+The archive measured 570,328,053 bytes, leaving 29,671,947 bytes below
+the limit. The four measurements remain above their advisory thresholds.
+The largest file is a native TeX transport. No limit changed during this
+work.

@@ -64,3 +64,24 @@ unresolved internal links or duplicate anchors. Tables stayed inside their
 scrolling areas. The new inspections in each publication's
 `web-edition.toml` identify the Markdown by SHA-256. These checks cover
 on-screen editions. Print layout requires separate inspection.
+
+## Finished pages
+
+The local site at `8346b4ae31` passed GitHub Pages verification. Each of
+the 63 Markdown products matched the preview and the SHA-256 in its
+inspection record. The four rendered catalogs linked all 29 study and
+handbook entries in this inspection to their respective main readers.
+The 34 companions were checked on their own routes.
+
+Chromium opened the 63 finished pages at all three widths. All 189 views
+passed the checks above. The site headers added an internal link per page,
+bringing the total to 6,812. There were 1,417 note returns, 94 tables and
+36 successful keyboard trials. No internal target was missing and no page
+overflowed horizontally.
+
+The individual reviews record the limits of the witnesses. For example,
+the U.S. Spanish guides identify where print editions still need direct
+collation. In the [Spanish Vigil review](guides/p09es.md) the reader
+suggests a fuller explanation of Durand's qualification about the date of
+Revelation. The shared chronology retains the traditional profile. Its
+source record and the Vigil's research notes preserve the qualification.

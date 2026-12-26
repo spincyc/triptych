@@ -4,7 +4,7 @@ schema_version = 1
 id = "gpt-winter-handbooks-and-maintenance-2026-12-26"
 owner = "PROJECT-WORK.md"
 promise = "Produce the twelve bilingual winter handbook editions, review and correct the earlier guides, and verify the deployment, sources, site size, terminal reader and earlier web editions."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "epen"
@@ -185,20 +185,37 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "sources"
   criterion = "Reconcile containment, Mass commentary corpus and Gemini publication inventories and check the sources."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "workflows/reviews/gpt-winter-handbooks-2026-12-26/maintenance.md",
+    "src/sources/inventories/publications-v1.toml",
+    "src/sources/inventories/gemini-publications-v1.toml",
+    "src/sources/inventories/source-family-migration-v1.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "size"
   criterion = "Reduce the size of the delivered site, measuring total and compressed bytes under the unchanged Pages limits."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "workflows/reviews/gpt-winter-handbooks-2026-12-26/maintenance.md",
+    "scripts/_gzip_packs.py",
+    "tools/tests/test_gzip_packs.py",
+  ]
 
   [[deliverables.requirements]]
   id = "lectern"
   criterion = "Resolve and regression-test the three terminal liturgy adapter failures."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "workflows/reviews/gpt-winter-handbooks-2026-12-26/maintenance.md",
+    "scripts/lectern/adapters/liturgy.js",
+    "tools/tests/test_lectern.py",
+    "tools/tests/test_lectern_indexed.py",
+  ]
 
   [[deliverables.requirements]]
   id = "reinspection"
@@ -213,8 +230,16 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "readers"
   criterion = "Validate the bilingual catalogs, release records, indexes, assembled readers and deployment gates after editorial work."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "workflows/reviews/gpt-winter-handbooks-2026-12-26/readers.md",
+    "workflows/reviews/gpt-winter-handbooks-2026-12-26/maintenance.md",
+    "library/traditional-latin-mass.md",
+    "es/library/traditional-latin-mass.md",
+    "library/novus-ordo-liturgy.md",
+    "es/library/novus-ordo-liturgy.md",
+  ]
 
 [[deliverables]]
 id = "gpt-epiphany-to-lent-2027"
