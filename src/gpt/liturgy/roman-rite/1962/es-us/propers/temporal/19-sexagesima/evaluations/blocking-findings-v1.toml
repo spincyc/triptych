@@ -46,52 +46,25 @@ standing_findings_schema = 4
 record_type = "standing-blocking-findings"
 document = "liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"
 provider = "gpt"
-run_id = "1f3e839c95af137b"
+run_id = "5f3a0c882608d657"
 workflow = "proper-study"
-workflow_version = 22
+workflow_version = 26
 stage = "research-review"
-iteration = 3
-disposition = "CHANGES_REQUIRED"
-standing = 3
+iteration = 0
+disposition = "PASS"
+standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 3
-disposition = "CHANGES_REQUIRED"
-run_id = "1f3e839c95af137b"
+iteration = 0
+disposition = "PASS"
+run_id = "5f3a0c882608d657"
 workflow = "proper-study"
-workflow_version = 22
-standing = 3
+workflow_version = 26
+standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
-
-[[findings]]
-stage = "research-review"
-id = "RES-CYRIL-COMPARISONS"
-severity = "blocking"
-location = "research/source-dispositions.toml:465–474, 489–498 (cirilo-sembrador, cirilo-tempestad)"
-problem = "Both admissions rely on Luke-only records in fragment-loci/Luke.yaml at 50714 and 50804. Cyril’s Greek text in lines 100–101 identifies the speaker and fulfillment of Psalm 77:2 and explicitly explains Matthew’s hundred, sixty and thirty as three successes corresponding to three losses (Matthew 13:8, compare 13:23). In line 103 he explains Mark’s pillow and the command to the sea (Mark 4:38–39), comparing the rebuke in Matthew 8:26. In line 104 he interprets the melting mountains of Psalm 96:5 as proud evil powers. These comparisons are absent from both canonical records."
-required_result = "Reconcile the two Greek passages under Catena rules 5–6. Keep their Luke ranges and verify the separate Vulgate addresses and their basis in the canonical records, including the distinction between Matthew’s yields and Luke’s single yield. Coordinate corresponding translation records as needed. Keep admitted rows tied to the verified passages, with Scripture coordinates owned by the shared records."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-CHRYSOSTOM-SOLOMON"
-severity = "blocking"
-location = "research/source-dispositions.toml:525–546 (crisostomo-homilia-26, crisostomo-intercesion)"
-problem = "The shared Homily XXVI record in fragment-loci/2Cor.yaml at 3117 omits the comparison on which Chrysostom’s explanation of the thorn depends. In §2 he names Third Kings, quotes the absence of a satan in Solomon’s days, glosses it as an opponent who makes war or troubles him and uses that meaning for 2 Corinthians 12:7. The Vulgate parallel is 3 Kings 5:4, ‘non est satan’. The record’s only secondary addresses are 2 Corinthians 11:32–33 and John 16:33."
-required_result = "Verify and account for 3 Kings 5:4 in the canonical natural extent and basis of the Greek homily under Catena rules 5–6. Preserve the distinction between the paraphrase of Solomon and the application to Paul. Keep both local uses tied to that one verified passage."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-AQUINAS-COMPARISONS"
-severity = "blocking"
-location = "research/source-dispositions.toml:549–559 (tomas-segunda-corintios)"
-problem = "The deferred candidate covers all of lectio III but records only the printed lemma, 2 Corinthians 12:7–10. In Dessain II p. 129 Thomas explains why pride is the beginning of all sin (Ecclesiasticus 10:15). On pp. 129–130 he qualifies Romans 8:28 by distinguishing the sin itself from God’s ordering of it. On p. 131 he expressly tests the promise of answered prayer cited as John 15 against Paul’s apparently unanswered request. That comparison is central to the first interpretation."
-required_result = "Record the directly interpreted comparisons in the deferred candidate’s Vulgate scripture_extents and explain their bounds in the research. Check the promise against John 15:16 and the wording of John 16:23 before assigning its scope. Preserve the printed chapter attribution and distinguish incidental supporting quotations. Reconcile any newly inspected witnesses in the bindings and dispositions and retain the transcription and rights limits."
-repair_target = "research"

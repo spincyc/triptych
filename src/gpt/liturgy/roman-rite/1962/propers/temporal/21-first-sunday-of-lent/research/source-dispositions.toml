@@ -278,6 +278,12 @@ relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "These qualifications discuss right reason and the purpose of fasting without expounding a biblical passage."
 
+# Both 1925 editions credit Arthur Levelis-Marke. The London title page
+# (PDF 9) identifies his English as a translation from Italian. The work
+# record lists English among the original languages. Resolve that conflict
+# before admitting either edition. The printing year alone cannot date the
+# commentary. Each passage needs a composition date or a documented reason
+# for leaving it undated.
 [[sources]]
 id = "schuster-lent-chants"
 binding_index = 19
@@ -288,7 +294,7 @@ locus = "The Sacramentary II, The First Sunday in Lent, lines 4790–4808, 4869�
 relationship = "liturgical-commentary"
 disposition = "deferred"
 reason = "The split words obscure the account of how the psalm recurs in answer to Satan’s quotation of it. Discovery only. The London pages cannot certify the Benziger transcription."
-missing_criteria = ["printed-page-collation", "verified-transcription"]
+missing_criteria = ["printed-page-collation", "verified-transcription", "translation-voice", "composition-date-basis"]
 scripture_extents = [{ token = "Ps", first_chapter = 90, first_verse = 1, last_chapter = 90, last_verse = 7 }, { token = "Ps", first_chapter = 90, first_verse = 11, last_chapter = 90, last_verse = 16 }, { token = "Matt", first_chapter = 4, first_verse = 6, last_chapter = 4, last_verse = 6 }]
 
 [[sources]]
@@ -301,7 +307,7 @@ locus = "The Sacramentary II, The First Sunday in Lent, lines 4813–4829 and 50
 relationship = "liturgical-commentary"
 disposition = "deferred"
 reason = "The text links Paul’s example to Christ entering the desert. The lesson on reform and service contains broken words. Discovery only. The London pages cannot certify the Benziger transcription."
-missing_criteria = ["printed-page-collation", "verified-transcription"]
+missing_criteria = ["printed-page-collation", "verified-transcription", "translation-voice", "composition-date-basis"]
 scripture_extents = [{ token = "2Cor", first_chapter = 6, first_verse = 1, last_chapter = 6, last_verse = 10 }, { token = "Matt", first_chapter = 4, first_verse = 1, last_chapter = 4, last_verse = 1 }]
 
 [[sources]]
@@ -314,7 +320,7 @@ locus = "The Sacramentary II, The First Sunday in Lent, lines 4830–4868"
 relationship = "liturgical-commentary"
 disposition = "deferred"
 reason = "The text connects the angel verses with the temptation in the Gospel. The account of angelic service crosses a damaged running header. Discovery only. The London pages cannot certify the Benziger transcription."
-missing_criteria = ["printed-page-collation", "verified-transcription"]
+missing_criteria = ["printed-page-collation", "verified-transcription", "translation-voice", "composition-date-basis"]
 scripture_extents = [{ token = "Ps", first_chapter = 90, first_verse = 11, last_chapter = 90, last_verse = 12 }, { token = "Matt", first_chapter = 4, first_verse = 6, last_chapter = 4, last_verse = 6 }]
 
 [[sources]]
@@ -327,7 +333,7 @@ locus = "The Sacramentary II, The First Sunday in Lent, lines 4897–4937"
 relationship = "liturgical-commentary"
 disposition = "deferred"
 reason = "The Matthew reference is garbled. Discovery only. The London pages cannot certify the Benziger transcription."
-missing_criteria = ["printed-page-collation", "verified-transcription"]
+missing_criteria = ["printed-page-collation", "verified-transcription", "translation-voice", "composition-date-basis"]
 scripture_extents = [{ token = "Matt", first_chapter = 4, first_verse = 1, last_chapter = 4, last_verse = 11 }]
 
 [[sources]]
@@ -355,13 +361,13 @@ reason = "The last indexed Mass is the Sixth Sunday after Epiphany. No correspon
 [[sources]]
 id = "aherne-corinthians"
 binding_index = 21
-binding_sha256 = "99239b413fdb49ee306bf2afa46bf55daf08ff9521eb28497d7e57f530b74cc6"
+binding_sha256 = "0d2ef190d7ffdbe6debaef0cf7e82ff01a3138fbdee8234d7c92f4e501d73519"
 source_id = "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04364a-2b6b401d-article-text"
 source_fingerprint = "sha256:2c5a67a9de90b5b450ea940a7cb51ea9be20294327949032898093fe32b1f20c"
-locus = "Epistles to the Corinthians, line 111"
+locus = "Epistles to the Corinthians, lines 23 and 111"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Relative dating of the letter and proposed place of composition."
+reason = "Aherne dates the sending of the First Epistle to about Easter AD 57. He places the Second a few months later in Macedonia without giving it a separate year."
 
 [[sources]]
 id = "jacquier-matthew"
@@ -440,7 +446,7 @@ locus = "The Sacramentary II, lines 4940–4944, damaged note at 4949"
 relationship = "liturgical-commentary"
 disposition = "deferred"
 reason = "Discovery of a citation on the one offering. The form of the note requires a Benziger page check."
-missing_criteria = ["printed-page-collation", "verified-transcription"]
+missing_criteria = ["printed-page-collation", "verified-transcription", "translation-voice", "composition-date-basis"]
 scripture_extents = [{ token = "Heb", first_chapter = 10, first_verse = 14, last_chapter = 10, last_verse = 14 }]
 
 [[sources]]
@@ -453,7 +459,7 @@ locus = "The Sacramentary II, The First Sunday in Lent, pp. 53–54, 55–57, op
 relationship = "liturgical-commentary"
 disposition = "deferred"
 reason = "Schuster hears the returning penitent in the psalm and suggests that its repetition makes reparation for Satan’s misuse of it in the Gospel. His list omits the Tract, printed separately on p. 55. The London images support this reading. The excerpt still needs delimiting and transcription checked against the print."
-missing_criteria = ["verified-transcription", "passage-boundaries"]
+missing_criteria = ["verified-transcription", "passage-boundaries", "translation-voice", "composition-date-basis"]
 scripture_extents = [{ token = "Ps", first_chapter = 90, first_verse = 1, last_chapter = 90, last_verse = 7 }, { token = "Ps", first_chapter = 90, first_verse = 11, last_chapter = 90, last_verse = 16 }, { token = "Matt", first_chapter = 4, first_verse = 6, last_chapter = 4, last_verse = 6 }]
 
 [[sources]]
@@ -466,7 +472,7 @@ locus = "The Sacramentary II, The First Sunday in Lent, pp. 54 and 58, lesson an
 relationship = "liturgical-commentary"
 disposition = "deferred"
 reason = "He applies Paul to the amendment of life. On p. 58 Christ leads his people into the desert and Paul follows, showing how the gifts of the Spirit outweigh his sufferings. The London images support this reading. The excerpt still needs delimiting and transcription checked against the print."
-missing_criteria = ["verified-transcription", "passage-boundaries"]
+missing_criteria = ["verified-transcription", "passage-boundaries", "translation-voice", "composition-date-basis"]
 scripture_extents = [{ token = "2Cor", first_chapter = 6, first_verse = 1, last_chapter = 6, last_verse = 10 }, { token = "Matt", first_chapter = 4, first_verse = 1, last_chapter = 4, last_verse = 1 }]
 
 [[sources]]
@@ -479,7 +485,7 @@ locus = "The Sacramentary II, The First Sunday in Lent, pp. 54–55, the Gradual
 relationship = "liturgical-commentary"
 disposition = "deferred"
 reason = "Schuster identifies the Gradual as the promise Satan will invoke in the Gospel. He distinguishes the angels’ adoration of Christ from the assistance his members need. The London images support this reading. The excerpt still needs delimiting and transcription checked against the print."
-missing_criteria = ["verified-transcription", "passage-boundaries"]
+missing_criteria = ["verified-transcription", "passage-boundaries", "translation-voice", "composition-date-basis"]
 scripture_extents = [{ token = "Ps", first_chapter = 90, first_verse = 11, last_chapter = 90, last_verse = 12 }, { token = "Matt", first_chapter = 4, first_verse = 6, last_chapter = 4, last_verse = 6 }]
 
 [[sources]]
@@ -492,7 +498,7 @@ locus = "The Sacramentary II, The First Sunday in Lent, pp. 55–56, the Gospel 
 relationship = "liturgical-commentary"
 disposition = "deferred"
 reason = "He distinguishes the demand for bread from the presumption of the leap and explains Christ’s victory in our nature. The London images support this reading. The excerpt still needs delimiting and transcription checked against the print."
-missing_criteria = ["verified-transcription", "passage-boundaries"]
+missing_criteria = ["verified-transcription", "passage-boundaries", "translation-voice", "composition-date-basis"]
 scripture_extents = [{ token = "Matt", first_chapter = 4, first_verse = 1, last_chapter = 4, last_verse = 11 }]
 
 [[sources]]
@@ -505,7 +511,7 @@ locus = "The Sacramentary II, The First Sunday in Lent, p. 56, paragraph between
 relationship = "liturgical-commentary"
 disposition = "deferred"
 reason = "He invokes Hebrews 10:14 in explaining the perfect sacrifice that sanctifies worship. The London images support this reading. The excerpt still needs delimiting and transcription checked against the print."
-missing_criteria = ["verified-transcription", "passage-boundaries"]
+missing_criteria = ["verified-transcription", "passage-boundaries", "translation-voice", "composition-date-basis"]
 scripture_extents = [{ token = "Heb", first_chapter = 10, first_verse = 14, last_chapter = 10, last_verse = 14 }]
 
 [[sources]]
@@ -551,3 +557,25 @@ locus = "Dan.3.1-100, 2Mach.7.1-42"
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "These chapters identify the two episodes Augustine compares in Psalm XCI §19. The three men emerge unharmed from the furnace. The seven brothers and their mother remain faithful through martyrdom. Neither passage is appointed for this Sunday."
+
+[[sources]]
+id = "icrsp-february-2026-12-26"
+binding_index = 33
+binding_sha256 = "3314b9a5e1fae6774f2c77dbc1a5a71edae9cfff541369bf1b5c4bf38b20fef8"
+source_id = "artifact.icrsp-france.ordo.2026-12-26-web.html-752b212a"
+source_fingerprint = "sha256:b3a2b3bed3bbf08ef7b7975bd8a742f842ae605eeb26f2fcd464602704c4921c"
+locus = "February Ordo, j2027-02-10 (lines 662–700), j2027-02-14 (807–841) and local observances (1331–1333)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The provincial calendar confirms Ash Wednesday on 10 February and the First Sunday of Lent on 14 February 2027. Its directions for the papal prayer and ashes apply within the institute."
+
+[[sources]]
+id = "usccb-psalms-2026-12-26"
+binding_index = 34
+binding_sha256 = "7e3bb9a5e7590fd20fda4f6265cb83586bea9e9661e8ab0151a9ce2bbc0418b0"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-26-usccb-web.psalms-introduction-0940c05d"
+source_fingerprint = "sha256:ee0711679d41516ab4a66bf24ddba50fb3cf65dd7a519b0ee48363efc33ffb7e"
+locus = "The Book of Psalms, heading and opening two paragraphs, HTML lines 914–916"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The introduction explains the difference between Hebrew and Septuagint numbering and gives an approximate limit for the collection. It leaves the date of Psalm 90 unresolved."

@@ -84,6 +84,22 @@ reading of the 1570 Canon.
 
 <!-- promised-deliverable: gpt-epiphany-to-lent-2027 -->
 
+On 26 December the maintainer resumed the six remaining editions. These
+are the Spanish 1962 Baptism and Sexagesima guides and the English and
+Spanish First Sunday of Lent guides in both Missals. Each needs an
+independent review of its research, study, concise comparison and homily.
+Complete the editorial work on all six before building and checking the
+site as one batch. The work is local to the assigned branch.
+
+The source records at `4a16a707a3` identify 29 Torres Amat scans, four
+responses from the French Ordo, four USCCB texts and two editions of
+commentary, one by Bede and one by Gregory. Each of the 39 files matched
+its recorded size and digest. A new request for the same scanned page
+can produce different JPEG bytes. The records distinguish the printed
+leaf from a particular delivery. The archive also supplied a new OCR
+file for the Benziger Missal. The Sexagesima research records its digest
+and line numbers separately from those of the July download.
+
 The [production plan](guidance/liturgy/propers-production-plan.md) opens
 eleven formularies in English and U.S. Spanish for GPT. Each language
 has its own study, concise comparison and homily, for 66 documents in all.
@@ -132,8 +148,14 @@ research at `1a7a3a9f87` traces Gregory’s comparisons in the Epiphany
 homily. It also distinguishes the reference to Matthew 11:10 in the
 Spanish edition of Jerome from his Latin, which leaves open the parallel
 in Luke 7:27. The additional Scripture addresses in Cyril on Luke 8,
-Chrysostom on 2 Corinthians 12 and the other commentary changes still
-need integration. The English Quinquagesima research at `cc9cb30081`
+Chrysostom on 2 Corinthians 12, Jerome on Malachi, Gregory on the
+Epiphany and Augustine on Psalm 90 are integrated at `b9d3430b1b`.
+That commit also registers the Latin and English text of Aquinas,
+*Summa theologiae* III, question 41, article 2, reply 2. The review
+checked fourteen passages against the texts and confirmed the assignments
+of 408 units across seven whole-work reviews.
+
+The English Quinquagesima research at `cc9cb30081`
 distinguishes the Turin printing from the Leonine text supplied in
 1969 for Reginald of Piperno’s report.
 
@@ -225,9 +247,10 @@ unauthored). Commit `ff1ccb7129` binds all 907 scoped site inputs in
 replay-verified run records under `evaluations/proper-study-results/` and
 links them from the [review history](workflows/reviews/gpt-epiphany-to-lent-2027/CYCLES.md).
 
-The remaining six unauthored families — U.S. Spanish 1962 Baptism of the
-Lord and Sexagesima, and all four First Sunday of Lent guides — remain
-committed as research-only records without landing-page links. Commit
+At the 22 December checkpoint, the six remaining families had research
+records without landing-page links. These were the Spanish 1962 Baptism
+of the Lord and Sexagesima guides and the four First Sunday of Lent guides.
+Commit
 `60a629a870` originally parked their bindings and dispositions under
 `research/pending-registration/`; the subsequent `research-only` leaf-status
 contract (`research/status.toml`, `stage = "research-only"`) restores all six

@@ -43,19 +43,29 @@ person to jump. The order to jump comes from the tempter. The answer,
   spoken of the Lord. The devil has brought the wrong testimony and
   asked for an act the verse never counsels. God raises those who
   have fallen. The fitting manifestation of power would be to save
-  others. This reading loses Augustine's direct reference to Christ
-  in the promise but preserves the full force of Jesus' example as
-  one who answers in the place of a man. Do not make their agreement
-  on presumption an agreement on the psalm's addressee.
+  others. In XIII.5 he explains why the angels come only after
+  the victory. Their appearance during the contest would have
+  frightened the adversary away. Jesus lets him approach so that
+  those who have been baptized can learn to meet him. Thus Chrysostom
+  can affirm the angels' service in Matthew 4:11 while denying that
+  Psalm 90:11 was spoken of Christ. He and Augustine agree about
+  presumption and differ over the person addressed in the psalm.
 - Bernard, *Qui habitat* IV, pp. 155–156, makes the shelter concrete.
   God gives the means for the journey and the good to which it leads.
   An angel brings sustenance to Elijah. Angels minister to Jesus after
   he has declined the tempter's way of procuring bread. The sequence
   gives a positive answer to a possible misunderstanding of Christ's
-  refusal. He can receive care. XI, p. 231, and XII, p. 247, keep
-  watchfulness and the character of one's ways in view. Read the
+  refusal. He can receive care. Bernard tells his hearers to ask
+  humbly for the angels' service (p. 156). In XI, p. 231, God watches
+  over people who hardly give his care a thought. In XII, p. 247,
+  Bernard counts presumption among the ways of the demons. Read the
   proposed leap alongside presumption, without treating that link as
-  an explanation by Bernard of Matthew's shorter quotation.
+  an explanation by Bernard of Matthew's shorter quotation. In his
+  preface (p. 135) Bernard gives his own reason for choosing this
+  psalm. He wants the words which the tempter misused to defeat
+  him. Anyone who twists Scripture to his own ruin imitates the
+  tempter. This is Bernard's account of his preaching. Schuster's
+  explanation of the chants below concerns a different question.
 - Schuster, “The First Sunday in Lent,” pp. 53–55, suggests that
   repeating the psalm in the Introit, Gradual, Offertory and Communion
   makes reparation for Satan's misuse of it. He also hears the trust
@@ -71,7 +81,11 @@ promise to answer. Augustine, Psalm XCI §19, asks whether the God who
 rescued the three young men from the furnace deserted the Maccabees.
 He answers that God delivered both. The three walked out unharmed
 before the king and his officials (Daniel 3:93–96). Augustine says
-their bodily rescue confounded unbelievers. The seven brothers and
+their bodily rescue confounded unbelievers. Consider also their
+answer before they entered the furnace (3:17–18). God can rescue
+them. Even if he chooses otherwise, they will refuse to worship
+the statue. In that refusal they already share the resolve of
+the martyrs with whom Augustine compares them. The seven brothers and
 their mother died (2 Machabees 7:1–41). Their spiritual deliverance
 gave believers an example to follow. What could they imitate? The
 fifth brother, already under torture, denies that God has forsaken
@@ -172,18 +186,31 @@ by itself do what the Collect asks?
   pleasure in the suggestion to him. III.41.4 body and replies 1–3, 5–6 move from lawful
   need through display to the desire to rule that consents to bow
   down. Matthew's order serves this account of persuasion. Thomas
-  leaves the exact historical order open.
+  leaves the exact historical order open. In reply 2, even a show
+  of humility can win applause. The temptation is to go down bodily
+  in order to rise in others' estimation. Reply 5 explains why
+  reversing the last two trials would still teach something true.
+  Vanity can lead to covetousness, and covetousness can lead to vanity.
 - Chrysostom, Matthew XIII.1–5, starts from baptism and the Spirit's
   leading. A teacher of wrestling shows pupils how to fight. The Son
   answers as man, refusing to take orders even when the suggestion
-  sounds useful. He brings forbearance to the insult and dismisses
-  the claimant to the Father's worship. Thus even success at the fast
-  could still feed the second temptation. Second Corinthians XII.3–5
-  shows why honor as well as disgrace calls for endurance. His open
-  houses at v. 10 give poverty's power to enrich a material as well
-  as a spiritual dimension. He then asks the one who fasts to
-  rejoice and the one who gives to the poor to count himself a
-  receiver. The connection between fasting and generosity belongs
+  sounds useful. Why does Jesus wait until the third challenge to
+  dismiss Satan? Chrysostom sees an affront to the Father in Satan's
+  claim to dispose of the kingdoms. Even here he hears a command
+  given without vehemence (XIII.5). Thomas stresses Christ's
+  indignation (*exasperatus est*, III.41.4 reply 6). One describes
+  the manner of speaking, the other the difference between bearing a
+  personal insult and tolerating a claim on the worship due to God.
+  Both locate the change at the demand for adoration.
+- Chrysostom, Second Corinthians XII.3–5, shows why honor as well
+  as disgrace calls for endurance. A teacher's good name can win
+  hearers for the Gospel. Yet desire for public esteem has overcome
+  people who withstood dangers. We can ask whether even success at
+  fasting might feed the second temptation. At v. 10 Chrysostom points to the houses that
+  others opened to the apostles. Their possession of all things
+  includes material help as well as spiritual riches. He then asks
+  the one who fasts to rejoice and the one who gives to the poor
+  to count himself a receiver. The connection between fasting and generosity belongs
   to his own exhortation in §5.
 - Schuster closes his account of this Sunday on p. 58 by bringing the
   Gospel and Epistle together. Christ goes before us into the desert.

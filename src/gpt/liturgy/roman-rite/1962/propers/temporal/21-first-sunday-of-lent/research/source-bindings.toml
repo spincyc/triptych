@@ -162,7 +162,7 @@ source_fingerprint = "sha256:7ec88380b55f078fc05b829e6496fa96fca91024bef74fc19b4
 source_id = "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04364a-2b6b401d-article-text"
 role = "context"
 states = ["cataloged", "acquired", "inspected"]
-context = "Catholic Encyclopedia 4, Epistles to the Corinthians, line 111. Macedonia and relative date."
+context = "Catholic Encyclopedia 4, Epistles to the Corinthians, lines 23 and 111. Dating of the First Epistle, Macedonia and the relative date of the Second."
 source_fingerprint = "sha256:2c5a67a9de90b5b450ea940a7cb51ea9be20294327949032898093fe32b1f20c"
 
 [[bindings]]
@@ -247,3 +247,19 @@ states = ["cataloged", "acquired", "inspected"]
 context = "Douay–Rheims, Challoner, Gutenberg 1581. Read Daniel 3 and 2 Machabees 7 to identify the episodes Augustine compares in Psalm XCI §19. Daniel 3:93–96 and 2 Machabees 7:1–41 concern deliverance in the furnace and fidelity through martyrdom. Both are outside the appointment."
 source_fingerprint = "sha256:192362da4273317daa469770d5b137a16215f015fc72fae410c0ece2bf70e03f"
 loci = ["Dan.3.1-100", "2Mach.7.1-42"]
+
+[[bindings]]
+source_id = "artifact.icrsp-france.ordo.2026-12-26-web.html-752b212a"
+role = "currentness-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Institut du Christ Roi Souverain Prêtre, Province de France, February 2027. The entries for Ash Wednesday and the First Sunday of Lent corroborate the dates and Sunday formulary. The institute’s own prayer and ashes directions do not govern the general calendar."
+source_fingerprint = "sha256:b3a2b3bed3bbf08ef7b7975bd8a742f842ae605eeb26f2fcd464602704c4921c"
+loci = ["j2027-02-10, lines 662–700", "j2027-02-14, lines 807–841", "Institute and local scope, lines 1331–1333"]
+
+[[bindings]]
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-26-usccb-web.psalms-introduction-0940c05d"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "USCCB, NABRE, The Book of Psalms, opening paragraphs on numbering and superscriptions. Confirms the approximate latest limit of composition and the lack of secure dates for individual psalms."
+source_fingerprint = "sha256:ee0711679d41516ab4a66bf24ddba50fb3cf65dd7a519b0ee48363efc33ffb7e"
+loci = ["The Book of Psalms, HTML lines 914–916"]

@@ -20,14 +20,20 @@ boundaries, the Preface direction, conclusions, doxology, titles,
 response signs, Creed and repetition. The English dialogue in L agrees
 on pp. 772 and 802, including “them lifted up” and “thanks to the Lord”.
 Only p. 772 supplies the transition “World without end” and its Amen.
-The full checksums below concern retained registered artifacts,
-including the copies of M and the Ordo available locally. Attempts to
-open those two sources on the web did not yield fresh controls.
+On 26 December 2026 the copies of M, P, L, Bernard, Schuster
+(London) and the Corbett volume matched the lengths and hashes below. The new
+Ordo response agrees on both dates with the 21 December inspection
+record. The institute identifies its calendar and the possibility of
+further local observances at lines 1331–1333. Neither the earlier
+response nor the book scans are reproduced here.
 
 The repository's 1962 facsimile inventory separates the inherited Latin
 under its 17 USC 103(b) analysis from later editorial and scan matter.
 The comparison with P reaches the words of each proper, the seasonal
-Preface and its ordinary frame. M supplies the selection and spellings.
+Preface and its ordinary frame. P directs the reader to additional prayers
+on pp. 61–62. Its direction for the Preface of Lent appears with the
+Preface on p. 247, with the text on p. 248. In M the explicit direction
+on p. 65 follows the Secret. M supplies the selection and spellings.
 Use the older wording with the documented orthographic normalization.
 The manuscript of this study has no claim on the printed layout, OCR
 corpus, facsimile, later editorial matter or images. For L the Lasance
@@ -127,7 +133,11 @@ liturgical use of a verse.
   the claim. Its opening dating discussion also denies certainty for
   individual psalms. Inspected the registered July passage record used
   by the chronology and compared the December reader text, second
-  paragraph. The July response itself was not reacquired.
+  paragraph. The July response itself was not reacquired. The current
+  USCCB page also confirms both limits (26 December, HTML line 916).
+  Its observation about the number of Davidic psalms cannot establish
+  who wrote this one. The specific evidence for the attribution is
+  the title in C and D.
   The chronology binds its exact source as
   `passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction`,
   [28 July 2026](https://bible.usccb.org/bible/psalms/0), restricted,
@@ -136,26 +146,40 @@ liturgical use of a verse.
 - The Gospel caption follows Matthew 4:1, 5 and 8 from the desert
   to the Temple and then the mountain. No calendar date for the trials.
   The traditional alternatives concern a proposed earlier Semitic Matthew, associated
-  with Palestine in the tradition reported by Jacquier. His discussion
+  with Palestine in the tradition reported by Jacquier. On line 197 he
+  reports the traditional Jewish audience and the narrower identification
+  of Jewish believers. He also records Zahn's proposal that Matthew wrote
+  chiefly for Jews who had yet to believe. These reports rest on
+  Jacquier alone here. His discussion on line 201
   of testimony and departure gives c. AD 40–42 or 60–68 on different
   assumptions, and 64–67 as an inference from Irenaeus. These numbers
   are modern reconstructions of testimony. Durand proposes c. 50 for
   an Aramaic text and leaves the Greek question open. The displayed
   span is an envelope of disputed proposals, neither a date for
-  Jesus' fast nor a settled date for extant Greek Matthew.
+  Jesus' fast nor a settled date for extant Greek Matthew. Jacquier
+  also reports estimates of eight or fifteen years after the Ascension
+  (c. AD 38–45). He does not establish the linguistic form intended
+  by each writer. The composition record preserves this testimony
+  separately and excludes it from the range for a Semitic text.
 - The Epistle caption combines Paul's appeal about grace in 6:1–2
   with his trials in vv. 4–10. Second Corinthians is dated as a letter.
   Prat places it in AD 56.
-  Aherne gives Macedonia and a few months after the first letter.
-  Keep the relative answer alongside the numerical proposal in the
-  full research. The concise display's numerical date retains disputed
-  standing. The appeal in chapter 6 supplies no separate dated event.
+  Aherne puts the sending of the first letter about Easter AD 57
+  (line 23) and the second a few months later from Macedonia (line
+  111). These reckonings disagree. Aherne gives no absolute year for
+  the second letter. Preserve his interval alongside Prat's disputed
+  numerical proposal. The appeal in chapter 6 supplies no separate
+  dated event.
 
 ## Bounded search and choice of witnesses
 
 Ran commentary-work-index discover with Vulgate numbering and no result
 cap for Psalm 90:1, 15–16, 11–12, 1–7, 11–16 and 4–5, 2 Corinthians
 6:1–10 and Matthew 4:1–11. Repetitions use the same result set.
+The 26 December searches yielded 13 work entries for each psalm
+range, 11 for Paul and 16 for Matthew. The results also brought up
+passages outside these lists, including Bernard's sermons. The
+counts concern entries in the chapter index alone.
 The formulary query for roman-1962 lent-1 compared 40 loci and listed
 zero matches, including zero structural matches. Its ten numbered
 elements omit the separately directed Preface, checked independently.
@@ -221,7 +245,11 @@ page was collated and no equivalence of the editions is assumed.
     furnace, the officials inspect their unharmed bodies and the king
     blesses their God. His decree acknowledges that no other god can
     save this way. In v. 15 the king himself had asked what god could
-    save them from him. Their promotion in v. 97 follows his admission.
+    save them from him. In vv. 17–18 the men affirm God's power to
+    rescue them and refuse the statue even if he chooses otherwise.
+    That answer before the ordeal helps explain the link with the
+    martyrs. Augustine himself compares the outcomes in §19.
+    Their promotion in v. 97 follows the king's admission.
     Note 4321 uses shorter numbering. In D, Azarias confesses sin in
     3:29–30 (97275–97280). The Vulgate limits follow the account of
     the rescue itself.
@@ -240,13 +268,19 @@ page was collated and no equivalence of the editions is assumed.
   for it, explains why the Son answers as man, and rejects both the
   tempter's application of the angel verse to Christ and the inference
   that one should jump. His last movement links coveting more with
-  wrongful worship. The ministry follows the refusal.
+  wrongful worship. In XIII.5 (lines 8001–8007) he distinguishes the
+  command to depart from a vehement rebuke. The angels appear after
+  the victory (8040–8049). His objection in XIII.4 (7970–7979)
+  concerns the application of the psalm to the Lord, even though he
+  readily affirms their service to Jesus in Matthew 4:11.
 - **Chrysostom**, Second Corinthians XII §§1–4 and opening of §5,
   NPNF I.12, lines 30301–30652. The present gift precedes judgment.
   The apostles' endurance removes a cause of blame and positively
   commends ministry. He separates blows received from vigils and
   fasts undertaken, gives several senses of purity and distinguishes
-  spiritual gift from right use. Praise can be dangerous too. His
+  spiritual gift from right use. In §3 (30510–30525) honor can make a
+  teacher fall, yet the esteem in which people hold him can encourage
+  them to take his teaching to heart. His
   account of possession includes open houses as well as spiritual
   riches. He applies this joy to the faster and almsgiver in §5.
   See the competing inferences in the interpretation record.
@@ -256,8 +290,9 @@ page was collated and no equivalence of the editions is assumed.
   two shoulders as divine provision now and in the life to come,
   including the means of reaching it. Elijah fed by an angel and
   Christ served after refusing the stones enter his argument. XI
-  (p. 231) presses vigilance and XII (p. 247) distinguishes perverse
-  ways of presumption and obstinacy. XVII (pp. 297–299) joins the
+  (p. 231) contrasts God's unceasing watch over us with our scant
+  attention to his care. XII (p. 247) identifies presumption and
+  obstinacy as the ways of the demons. XVII (pp. 297–299) joins the
   glorification of members to their risen Head and reads v. 16 as
   determining the nature of the glory promised in v. 15. Checked
   these pages, without claiming the entire series.
@@ -273,6 +308,9 @@ page was collated and no equivalence of the editions is assumed.
   distinction between hunger and delight in the suggestion in
   Matthew 4:2–3. In a. 4 the order explains how suggestions advance, without
   settling the historical sequence from differing Gospel orders.
+  Reply 6 (Latin line 73, English 20939–20946) distinguishes the
+  insult Jesus bears at the Temple from the usurpation of divine
+  honor he repels on the mountain. Compare Chrysostom XIII.5 above.
   II-II q. 147 a. 1, especially the contrary authority, body and
   replies 1–3, cites 2 Cor 6:5–6, rearranging the list. It gives
   doctrinal illumination for the prayers. No claim that Thomas
@@ -375,6 +413,14 @@ ICRSP France, February 2027. Entries j2027-02-10 and j2027-02-14, dated cross-ch
 `artifact.icrsp-france.ordo.2026-12-21-web.html-6857b86e`
 [2026-12-21](<https://icrspfrance.fr/ordo.php?d=2027-02-07>) · unresolved · 112908 bytes
 `6857b86e5faa0e2e2423f1e1c4e726c5a1fc92ff2fc59d307f25f98aa0bd6c1c`
+
+ICRSP France, second response. Ash Wednesday (lines 662–700),
+First Sunday of Lent (807–841) and institute and local scope
+(1331–1333). Restricted to factual calendar confirmation.
+
+`artifact.icrsp-france.ordo.2026-12-26-web.html-752b212a`
+[2026-12-26](<https://icrspfrance.fr/ordo.php?d=2027-02-07>) · unresolved · 113138 bytes
+`752b212a4f2ad31c5f24a4aab9227aafdf751482b51763b0dc001f55f14dde82`
 
 ### D · Ps
 
@@ -575,7 +621,7 @@ p. 642, opening paragraph across both columns and start of the next
 
 ### Aherne
 
-Catholic Encyclopedia 4, Epistles to the Corinthians, line 111. Macedonia and relative date.
+Catholic Encyclopedia 4, Epistles to the Corinthians, lines 23 and 111. First letter, Macedonia and relative date of the second letter.
 
 `artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04364a-2b6b401d-article-text`
 [2026-08-26](<https://www.newadvent.org/cathen/04364a.htm>) · public-domain · 49011 bytes
@@ -613,10 +659,18 @@ NABRE Psalms introduction, opening discussion of dating, second paragraph. Decem
 [2026-12-11](<https://bible.usccb.org/bible/psalms/0>) · restricted · 5495 bytes
 `fb2773a26fe4670f8c80fdf80f3d87a67cf20c69078a0aca0ed1f8de73daeec6`
 
+NABRE Psalms introduction, complete HTML, lines 914–916. The second
+paragraph confirms the dating limitation. Only the finding is used.
+
+`artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-26-usccb-web.psalms-introduction-0940c05d`
+[2026-12-26](<https://bible.usccb.org/bible/psalms/0>) · restricted · 74502 bytes
+`0940c05d3ebc21777c8287c6681cb72d5e581314c5cebd995628c2a7f29799bd`
+
 ## Registration and parallel texts
 
-On 22 December 2026 the 29 artifacts above and the two Dominican texts
-below matched their registered lengths and SHA-256 digests.
+The 22 December 2026 audit records length and SHA-256 agreement for
+the original 29 artifacts and the two Dominican texts below. The new
+26 December responses have separate receipts.
 The July Psalms passage is separately bound
 for its recorded identity and scope. The December reader supplies the
 wording check. The historical New Advent pages in the chronology are

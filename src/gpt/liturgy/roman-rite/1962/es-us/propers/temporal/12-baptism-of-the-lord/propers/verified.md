@@ -104,7 +104,7 @@ misericors et susceptor, Iesus Christus Dominus noster: Qui tecum vivit et
 regnat in unitate Spiritus Sancti, Deus:
 
 Al ofrecer el sacrificio por la manifestación del Hijo, la Iglesia pide que
-Cristo, de quien proceden los dones, los reciba con misericordia.
+Cristo, que instituyó esta ofrenda, la reciba con misericordia.
 
 ## Prefacio de la Epifanía · 1074
 

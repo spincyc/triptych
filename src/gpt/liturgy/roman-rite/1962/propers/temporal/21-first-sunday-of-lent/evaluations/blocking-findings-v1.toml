@@ -46,34 +46,25 @@ standing_findings_schema = 4
 record_type = "standing-blocking-findings"
 document = "liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"
 provider = "gpt"
-run_id = "4b9bee7e2da3517f"
+run_id = "15d2b32e43e9c14b"
 workflow = "proper-study"
-workflow_version = 22
+workflow_version = 26
 stage = "research-review"
-iteration = 1
-disposition = "CHANGES_REQUIRED"
-standing = 1
+iteration = 0
+disposition = "PASS"
+standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 1
-disposition = "CHANGES_REQUIRED"
-run_id = "4b9bee7e2da3517f"
+iteration = 0
+disposition = "PASS"
+run_id = "15d2b32e43e9c14b"
 workflow = "proper-study"
-workflow_version = 22
-standing = 1
+workflow_version = 26
+standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
-
-[[findings]]
-stage = "research-review"
-id = "RES-PS90-RESCUES"
-severity = "blocking"
-location = "research/source-dispositions.toml:148"
-problem = "The admitted psalm-90.18-20 passage lacks both halves of the comparison used in research/interpretations.md:68–77. In NPNF I.8, Psalm XCI §19, lines 46104–46108, Augustine asks whether the God who delivered the three children deserted the Machabees. He explains each outcome and its purpose, bodily deliverance to confound unbelievers and spiritual deliverance to give believers an example. This direct comparison falls under guidance/catena.md:250–257. The canonical record in src/sources/commentary/fragment-loci/Ps.yaml:107562 includes the boat and the ointments but omits these two narratives."
-required_result = "Retain the single fragment and its existing references. Record the contrasted episodes in additional_extents and explain both in basis. Douay–Rheims, Gutenberg 1581, lines 97480–97501 and 108843–109006 support Dan 3:93–96 (exit, bodies intact, king’s acknowledgment) and 2Mach 7:1–41 (martyrdom of the seven and their mother, especially vv. 9, 16, 20, 23, 36, 40–41). Distinguish NPNF notes 4321–4322 from the author’s actual comparison. The note’s Daniel 3:29–30 uses shorter numbering and must not be copied directly as Vulgate. Keep the canonical record authoritative and renew the affected research seal."
-repair_target = "research"

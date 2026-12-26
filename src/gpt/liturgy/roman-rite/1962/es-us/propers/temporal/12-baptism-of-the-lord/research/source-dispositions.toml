@@ -6,13 +6,13 @@ numbering = "vulgate"
 [[sources]]
 id = "misal-1962-bautismo"
 binding_index = 1
-binding_sha256 = "5eec30d2b31dba3d9d3506accc5a1d0e266b7e4271464164cb04389807a50cb8"
+binding_sha256 = "164bcca0a497cf44047035a1c3bf87c1fe98aab41d065f313aaaebc49e0386f7"
 source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
 source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
-locus = "PDF 2, 13, 15, 17, 29–33, 41, 47, 82–83, 119, 123–124, 366 · Proprium de tempore, pp. 42–43, nn. 286–295 · Praefatio de Epiphania, p. 285, n. 1074"
+locus = "PDF 2, 11, 13, 15, 17, 29–33, 41, 47, 82–83, 119, 123–124, 366 · Rubricae generales, p. XIII, nn. 21–26 · Proprium de tempore, pp. 42–43, nn. 286–295 · Praefatio de Epiphania, p. 285, n. 1074"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "La edición típica establece los textos, el rango, la fecha, las rúbricas y el Prefacio."
+reason = "La edición típica establece los textos, el rango, la fecha, las rúbricas y el Prefacio. El n. 26 excluye la conmemoración de la feria de cuarta clase."
 
 [[sources]]
 id = "pustet-octava-epifania"
@@ -809,3 +809,148 @@ locus = "Joel.1.16-18"
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "Gregorio comenta la primera frase del v. 17, sobre las bestias que se pudren, al explicar el sentido de la mirra y la continencia."
+
+[[sources]]
+id = "ordo-francia-enero-13-2f6975ca"
+binding_index = 72
+binding_sha256 = "ac43a66a8f211437fd987db21cdb553a83f2f4b96b2dde704c0fd5466205c9fd"
+source_id = "artifact.icrsp-france.ordo.2026-12-26-web.html-2f6975ca"
+source_fingerprint = "sha256:85696e4746490fa853d2189cf8dd1210c4352f2e9358a9e17d279ebe9c0b91e3"
+locus = "13 de enero de 2027, ll. 779–813, 1442–1444"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "El calendario del Instituto en Francia confirma el día y la clase. En la misma entrada la nota ferial contradice las indicaciones de la Misa propia sobre el Gloria y el Prefacio."
+
+[[sources]]
+id = "gregorio-epub-x-63ae4aa9"
+binding_index = 73
+binding_sha256 = "d0d2014cf5c06516821c44250b25c35d8e61c71de8c7659aec1384388017559b"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.2026-12-26-sabbatismus-spanish.bilingual-epub-63ae4aa9"
+source_fingerprint = "sha256:4b5e484c7376c7f6429755885b4865a2c0135bcd3a7ffb00d3707172a7622804"
+locus = "Homilía X, §§ 1–7, OEBPS/ch011.xhtml, pares 4–16, tras el encabezamiento y la lectura de los pares 1–3"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "La revisión del 23 de diciembre de 2026 conserva la exposición de Mt 2, 1-12, pero cambia el texto español y la división de los párrafos. La cita de los dones procede de la versión anterior, n.º 44, línea 96. El pasaje admitido de aquella versión no acredita el texto de esta."
+missing_criteria = ["Fijar en un testigo de texto propio la transcripción española de los pares 4–16 de la revisión y cotejarla íntegramente con el latín de esos mismos pares antes de admitirla por separado."]
+scripture_extents = [
+  { token = "Matt", first_chapter = 2, first_verse = 1, last_chapter = 2, last_verse = 12 },
+  { token = "Luke", first_chapter = 2, first_verse = 8, last_chapter = 2, last_verse = 11 },
+  { token = "1Cor", first_chapter = 14, first_verse = 22, last_chapter = 14, last_verse = 22 },
+  { token = "Matt", first_chapter = 27, first_verse = 51, last_chapter = 27, last_verse = 52 },
+  { token = "Gen", first_chapter = 27, first_verse = 1, last_chapter = 27, last_verse = 1 },
+  { token = "Gen", first_chapter = 27, first_verse = 28, last_chapter = 27, last_verse = 29 },
+  { token = "Gen", first_chapter = 25, first_verse = 25, last_chapter = 25, last_verse = 25 },
+  { token = "Cant", first_chapter = 5, first_verse = 5, last_chapter = 5, last_verse = 5 },
+  { token = "Joel", first_chapter = 1, first_verse = 17, last_chapter = 1, last_verse = 17 },
+  { token = "Gen", first_chapter = 3, first_verse = 6, last_chapter = 3, last_verse = 6 },
+]
+
+[[sources]]
+id = "usccb-mateo-extracto-bb1b315c"
+binding_index = 74
+binding_sha256 = "fce4a7c1741b242c8263875653040ba0bd1064b5785a5d9af72d6297a665ebbd"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-26-usccb-web.matthew-introduction-numbered-bb1b315c"
+source_fingerprint = "sha256:e395ed3776691fcf8609449b465cfb7684d76079d9c0b8b9141b876449d98f46"
+locus = "The Gospel According to Matthew, L124–126"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Se consultó el extracto numerado para fechar la redacción griega y distinguir la hipótesis de Antioquía de una localización segura. No se dispuso del HTML para cotejarlo."
+
+[[sources]]
+id = "usccb-salterio-extracto-8e3fcf45"
+binding_index = 75
+binding_sha256 = "9daf467975f9edf943579762f6e5026b602d648922b34f9df000a798d8ad210f"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-26-usccb-web.psalms-introduction-numbered-8e3fcf45"
+source_fingerprint = "sha256:4b8515d230e50825d04cb983ef916abc1f88025025cfc775c98380d5d729dadf"
+locus = "The Book of Psalms, L308–311"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "El extracto explica cómo se cuentan los títulos y qué límites tiene la datación de los salmos. Se comprobó también la introducción en el ejemplar HTML del n.º 82."
+
+[[sources]]
+id = "barcelona-mal-3-04f305bc"
+binding_index = 76
+binding_sha256 = "2c09bc01319297c8f3ebb2be9b61ea6ea7aa7bda4abc4cab0d72d78bfa0bab36"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0391-04f305bc"
+source_fingerprint = "sha256:3b13c8d653a8bac3e08315661158b01c1f0a21d348d723e2e63d098a9d2ce958"
+locus = "ia-ai158-leaf-0391-04f305bc · Mal 2, 17 y 3, 1, col. 640"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "El impreso conserva la pregunta de Mal 2, 17 y distingue «tan» en cursiva en Mal 3, 1."
+
+[[sources]]
+id = "barcelona-1-cr-29-e4fcf0ac"
+binding_index = 77
+binding_sha256 = "527e07310da707935ba958f26ab63e854a4cac83d5d8a5c2aa4141f2326b76f6"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai157-leaf-0165-e4fcf0ac"
+source_fingerprint = "sha256:228616a519d4cce3873ca4279ba673ac097f99e26773c6d56cac8778a10ad868"
+locus = "ia-ai157-leaf-0165-e4fcf0ac · 1 Cr 29, 12. 14, col. 208"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La imagen permite comprobar las palabras de la oración de David y la ausencia de cursivas en los vv. 12 y 14."
+
+[[sources]]
+id = "barcelona-sal-71-ccceecc3"
+binding_index = 78
+binding_sha256 = "47e4fe01f6ea71e2aeed8f2aadbd8c9628ce167647ef74d8d5bcfc5cdbbcc568"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0042-ccceecc3"
+source_fingerprint = "sha256:36651437dd924bd723f8aba8fb1a6a0802c907a2034797b5babc1c4e98036b8c"
+locus = "ia-ai158-leaf-0042-ccceecc3 · Sal 71 (72), 1-2a. 10-11, col. 50 y nota 4"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "El título figura como v. 1 y la petición cantada comienza en el v. 2. La nota 4 identifica al rey y al hijo del rey. Se cotejaron también las dos cursivas del v. 10."
+
+[[sources]]
+id = "barcelona-is-60-e7d86158"
+binding_index = 79
+binding_sha256 = "819951df6cb29deeb3a8c1b5df14ebe26a0f6075fa6b931f1bb7d9f89e241a47"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0213-e7d86158"
+source_fingerprint = "sha256:113863d3011b20780011770c5d0acc1743eff9016c246eed3c4984979a0cb7b6"
+locus = "ia-ai158-leaf-0213-e7d86158 · Is 60, 1-6, col. 339"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Se comprobaron los seis versículos y la cursiva de «de naciones» en el v. 5."
+
+[[sources]]
+id = "barcelona-mt-2-948fbd3f"
+binding_index = 80
+binding_sha256 = "0ccbb428bf9d29056dbff3dd0aed4f790c8ec553a9f8487d3535d360fd2e9b15"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0015-948fbd3f"
+source_fingerprint = "sha256:4ff1c782cc2571ee229744c5ad53085c32d49bf0367136f2dcb505d6d522eb2c"
+locus = "ia-ai159-leaf-0015-948fbd3f · Mt 2, 2. 11, col. 3"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Se cotejaron la pregunta de los magos y la entrega de los dones. Los dos versículos carecen de cursivas."
+
+[[sources]]
+id = "barcelona-jn-1-cf002e51"
+binding_index = 81
+binding_sha256 = "5904ba23e4f68bf0fc4466b316f0fc6fc068a7753f5fe9d6b044507e226ae62b"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0111-cf002e51"
+source_fingerprint = "sha256:2c31f86d27706be898a82190b7a7bcc50abbab7a4a018fcf6fb4552b0a6927e2"
+locus = "ia-ai159-leaf-0111-cf002e51 · Jn 1, 29-34, col. 131"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Se comprobaron el plural «los pecados» y las cursivas de los vv. 30-33, entre ellas «personalmente» en el v. 31."
+
+[[sources]]
+id = "usccb-salterio-html-0940c05d"
+binding_index = 82
+binding_sha256 = "adde7166e7166772f2d7ef2526510d3e032ebc64d26b519a25fc623bdbae245c"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-26-usccb-web.psalms-introduction-0940c05d"
+source_fingerprint = "sha256:ee0711679d41516ab4a66bf24ddba50fb3cf65dd7a519b0ee48363efc33ffb7e"
+locus = "The Book of Psalms, HTML, líneas 915–916 y 920"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La introducción explica la numeración, los títulos y los límites generales de la datación. Incluye el Sal 72 hebreo entre los salmos reales."
+
+[[sources]]
+id = "usccb-isaias-html-551fd04f"
+binding_index = 83
+binding_sha256 = "bc5e9a48d24ee207e137906c16718b8974866d900a38cd4baa4abc3d323ba93b"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-26-usccb-web.isaiah-introduction-551fd04f"
+source_fingerprint = "sha256:0063c2832b9bd383df1d5d8cfb90ce8e554bfd4fad4859b4840ba3ab2608044a"
+locus = "The Book of Isaiah, HTML, líneas 747, 749 y 753–754"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La introducción distingue la vocación de Isaías de la duración incierta de su ministerio y de la composición posterior al destierro de los capítulos 56–66."

@@ -1,7 +1,7 @@
 # Alcance del estudio del Bautismo del Señor
 
-Se examinó el 21 de diciembre de 2026 la Misa del miércoles 13 de enero de
-2027 según el calendario general romano de 1962. Edición completa en español
+Se examinó los días 21 y 26 de diciembre de 2026 la Misa del miércoles
+13 de enero de 2027 según el calendario general romano de 1962. Edición completa en español
 de Estados Unidos. [Día, precedencia y orden](context.md) y
 [transcripción cotejada](../propers/verified.md) delimitan once elementos.
 El título latino *In Commemoratione* designa toda la Misa. El texto del
@@ -56,6 +56,37 @@ explicaciones antiguas. El latín repite *ego nesciebam eum* sin esa
 precisión. El verbo *mansit* habla de permanencia y vuelve como *manentem*.
 Ni el agua de Juan ni la visión de la paloma hacen al Hijo quien es.
 
+## Comprobación del 26 de diciembre de 2026
+
+Se comprobó la clasificación de las ferias en las rúbricas del Misal
+(1, p. XIII, nn. 21–26, PDF 11). El n. 26 excluye la conmemoración de
+la feria de cuarta clase. Se cotejaron de nuevo los once elementos, incluida la
+indicación del Prefacio en la p. 38 y el texto de la p. 285. La octava
+de Pustet (2, pp. 36–37) remite a la Epifanía para los cantos y la
+Epístola. Se mantuvieron las diferencias señaladas en el [texto
+verificado](../propers/verified.md). La respuesta del *Ordo* (72)
+conserva la discrepancia descrita en [context.md](context.md). La URL de
+Benziger (3) devolvió 3 104 114 bytes, SHA-256
+`7ae97416318a88ec2e6d98b58882046d871a83e2f03622510ef283cb8d432899`.
+Se descartó esa descarga por no corresponder al archivo registrado.
+Se conservaron los dos recortes históricos solo como ayuda de búsqueda.
+
+Las seis imágenes de Internet Archive (76–81) tienen sumas distintas de
+las de las imágenes 8, 12, 16, 20, 24 y 28, respectivamente. Se leyeron
+las mismas columnas de Barcelona. Cada suma identifica una respuesta
+de la misma dirección de Internet Archive. La comprobación del dominio
+público de estos impresos se refiere a Estados Unidos. Se confirman las cursivas indicadas
+arriba, en particular «personalmente» en Jn 1, 31. Las tablas de cotejo
+y correcciones (30–33) se conservan con las sumas de las imágenes que se
+usaron entonces. Los capítulos completos, la Clementina y el impreso
+permiten separar los límites del canto de los del versículo.
+
+La búsqueda sin límite repitió los recuentos de obras de la tabla. Para
+Mal 3, 1, 1 Cr 29, 12, Sal 71, 1-2, Is 60, 1-6, Is 60, 6, Is 60, 1,
+Mt 2, 2, Jn 1, 29-34 y Sal 71, 10-11 se obtuvieron además, por ese
+orden, 15, 0, 56, 6, 2, 4, 10, 38 y 65 fragmentos sin referencia a
+una obra en los resultados. No se sumaron al número de obras.
+
 ## Búsqueda y recepción
 
 Se consultó *commentary-work-index discover* en numeración de la Vulgata,
@@ -77,16 +108,20 @@ remiten a los testigos de la tabla final.
 | Versículo del Introito, Sal 71 (72), 1-2, 12 obras | En la súplica del v. 1 del Misal (2a en Torres Amat), el rey y el hijo del rey son una misma persona (col. 50, nota 4). Agustín (45), *Enarratio* LXXI, §§ 1–2, reconoce en los dos títulos a Cristo, a quien el Padre confió el juicio. Belarmino (46), Brescia, 1611, p. 423, explica que David pide para Salomón la gracia de juzgar con justicia y ve en Salomón una figura de Cristo. |
 | Colecta | Schuster (34), *Liber Sacramentorum*, Marietti, 1933, II, pp. 201–202, texto íntegro de *Ottava dell’Epifania*, PDF 196–197. Reconocimiento en la carne y transformación interior. Es testigo de la antigua octava. |
 | Epístola y Gradual, Is 60, 1-6, 6 y 1, 11 obras en cada búsqueda | Jerónimo (42), *In Is.* XVII, ll. 506–508, sobre 60, 1. 4. 6, y Tomás (41), *Super Is.* 60 [85020], vv. 1–7. Vuelven los hijos antes de llegar las riquezas. Luego aparecen las ofrendas en el altar, la paz y la luz perdurable (7. 17-22). Tomás conserva el consuelo de la ciudad y la reunión de los dispersos, y relaciona la lectura eclesial con Mt 2 y Sal 71. Jerónimo incorpora a los apóstoles de Israel y a las naciones a la lectura eclesial. La expresión de salvación comentada por él difiere de la alabanza del v. 6 del Misal. El OCR latino dificulta la cita literal. Ninguno glosa la inversión del canto. |
-| Aleluya y Comunión, Mt 2, 2, 16 obras | Gregorio (44), homilía X, Epifanía en San Pedro, sobre 2, 1-12, §§ 1–7. Estrella muda, libertad frente al fatalismo, dones y cambio de camino. Tomás (39), *Suma*, III, q. 36, aa. 5, 7 y 8, especialmente 8 ad 3–4. Distingue el testimonio de la estrella y el de la profecía. Prefiere entender la estrella como creada para esta ocasión. No se identifica con la paloma. Los comentarios explican el relato, sin asignar un sentido a las dos posiciones del canto. |
+| Aleluya y Comunión, Mt 2, 2, 16 obras | Gregorio (44), homilía X, Epifanía en San Pedro, sobre 2, 1-12, §§ 1–7. Estrella muda, libertad frente al fatalismo, dones y cambio de camino. Tomás (39), *Suma*, III, q. 36, aa. 5, 7 y 8, especialmente 8 ad 3–4. Distingue el testimonio de la estrella y el de la profecía. En el a. 7 considera la opinión de que el Espíritu se mostró bajo figura de estrella a los magos como bajo figura de paloma en el bautismo. Juzga más probable que la estrella fuera creada para esta ocasión. Los comentarios explican el relato, sin asignar un sentido a las dos posiciones del canto. |
 | Evangelio, Jn 1, 29-34, 17 obras | Se leyeron completos Crisóstomo, XVII (XVI), en la versión de Rafael Ramírez Torres (36), y Agustín, tratado V, 1–20, en la de Miguel Fuertes Lanero y José Anoz Gutiérrez (35). Se cotejaron los tres bloques digitales de Sophia Scriptura (57) con el griego de la homilía XVII (38). Hacia el final de 17.1 (línea 44), tras la marca β΄, Crisóstomo recuerda que Juan vivía en el desierto, lejos de la casa paterna. En 17.3 (línea 45), el Padre le revela quién es Jesús al acercarse el bautismo. Allí mismo figura el ejemplo de los artesanos. En 17.4 (línea 46) prosigue la exhortación a corregir la conducta. El latín de Agustín (37), V, líneas 73–92, distingue la potestad del ministerio (§§ 6–8). Tomás (40), *Super Io.* I, lección 14 [87432], recuerda el desierto en el v. 31. En el v. 33 atribuye a Crisóstomo una familiaridad por visitas frecuentes que la homilía no aduce. Refiere otra solución de Jerónimo, conocida aquí solo por Tomás, y prefiere la de Agustín. El patrón numérico del catálogo admite lecciones de un dígito. Se mantiene la referencia completa en el campo de contexto. El testimonio de 1, 6-8 anticipa la escena. Tras las preguntas de 19–28, Juan señala al Cordero. En 35–37 dos discípulos lo siguen y en 49 se unen los títulos de Hijo y Rey. El pasaje asignado termina en 34. |
 | Ofertorio, Sal 71, 10-11, 12 obras | Agustín (45), §§ 13–15, y Belarmino (46), pp. 427–428. El verbo *adducent* sugiere a Agustín personas que caminan. Los reyes mismos necesitan gracia. Los vv. 12–13 explican el homenaje por el rescate del pobre. Son contexto, quedan fuera del canto. Belarmino distingue el homenaje presente y el juicio. |
 | Secreta | Según Schuster (34, p. 201, PDF 196), la Iglesia pide que el mismo Cristo que instituyó esta ofrenda la reciba con misericordia. El estudio relaciona esta petición con las palabras de David sobre el origen de los dones (1 Cr 29, 14) y con la potestad de Cristo de bautizar. |
 | Prefacio | La remisión global de Schuster a la Epifanía y la diferencia entre el Hijo y nuestra adopción iluminan la fórmula. No se obtuvo glosa independiente de la cláusula de 1074. Su lectura se funda en el cotejo de pp. 38 y 285 y Pustet, p. 247. |
 | Poscomunión | Schuster (34) relaciona la iluminación pedida y la verdad en la conducta. La petición de luz después de participar en el misterio se verifica en la oración misma. |
 
-Para la comparación se comprobó la referencia de Schuster al mismo Evangelio
-y a las tres oraciones, sin extender la identidad a su calendario ni a
-cada canto por separado. Se descartaron dos resultados por el encabezado.
+Schuster identifica la perícopa de Juan y da en italiano la Colecta,
+la Secreta y la Poscomunión. Para el resto remite a la Epifanía. No
+transcribe ahí el Introito, la Epístola, el Gradual, el Aleluya, el
+Ofertorio, el Prefacio ni la Comunión. La remisión concuerda con la de
+Pustet. Su título de octava y las hipótesis sobre el origen de las
+oraciones y del Evangelio no se trasladan al calendario de 1962.
+Se descartaron dos resultados por el encabezado.
 El archivo español de Agustín con el número 071 trata el Sal 55 (62).
 La homilía XVIII (XVII) de Crisóstomo comienza en Jn 1, 35-37 (63).
 Las decisiones sobre cada testigo constan en [el registro de admisión](source-dispositions.toml).
@@ -189,6 +224,24 @@ Comunión adaptan solo Mt 2, 2 (Misal, p. 43, nn. 290 y 294). La
 relación de esos dos cantos con el testimonio del Bautista y con la
 ofrenda de la Iglesia pertenece al estudio.
 
+### Las dos versiones de Sabbatismus
+
+El 26 de diciembre se volvió a leer el testigo 44 y se cotejó con el
+latín y el español del nuevo EPUB (73), revisado el 23 de diciembre.
+En *OEBPS/ch011.xhtml* la cabecera y el evangelio ocupan los pares 1–3.
+Los §§ 1–7 corresponden respectivamente a los pares 4, 5–6, 7, 8, 9–10,
+11–13 y 14–16. La división del testigo 64 corresponde a la consulta
+anterior. La nueva versión comienza el § 6 con «Y los magos traen oro,
+incienso y mirra». Para *gregorio-dones* se conserva la redacción del
+testigo 44, línea 96. Ambas versiones atribuyen la traducción a
+Inversiones San Juan Diego y permiten su uso según CC BY-SA 4.0.
+
+El final del § 7 (44, línea 97 y 73, par 16) aplica el regreso por
+otro camino de Mt 2, 12 al bautizado que ha vuelto a pecar. Gregorio
+contrapone las lágrimas de la penitencia a la imposibilidad de recibir
+de nuevo el bautismo. Su homilía trata de la Epifanía. La comparación
+con el problema de la indignidad del ministro en Agustín es del estudio.
+
 ## Cronología y geografía
 
 Se revisaron el registro generado, las anotaciones y la tabla completa de
@@ -200,7 +253,12 @@ griego. Las fechas pertenecen a los sujetos consignados en cada fila.
   Su posición respecto de Nehemías queda discutida.
 - Crónicas. La ofrenda de David y la sucesión no datan la compilación,
   situada por la fuente hacia fines del siglo V o comienzos del IV a. C.
-- Salmo. El título de Salomón, el cierre de las oraciones de David en 20 y
+- Salmo. La cita del Misal, Sal 71 (72), 1, corresponde en la tabla de
+  cronología a Sal 71 (72), 2. La Clementina (17, líneas 1114–1115)
+  y Torres Amat (14–16 y 78) cuentan el título como v. 1. Del v. 2 el
+  Introito canta solo la petición de juicio y justicia, hasta *Filio
+  Regis*. En el Ofertorio coinciden las divisiones de los vv. 10-11.
+  El título de Salomón, el cierre de las oraciones de David en 20 y
   la lectura de Belarmino en el contexto de la sucesión no aseguran la
   ocasión concreta. El reinado de David, 1055–1015 a. C. en la cronología
   habitual de Corbett, admite desplazamientos de tres a cinco décadas.
@@ -247,6 +305,24 @@ En la de Mateo (60, HTML, líneas 713–721), la datación de la redacción grie
 presupone la difusión de Marcos. La afinidad entre los problemas de la
 comunidad y los de Antioquía apoya la hipótesis sobre el lugar.
 
+El 26 de diciembre se regeneraron el registro, las anotaciones y la
+tabla. Cambió la referencia del versículo del Introito, como se indica
+arriba. No cambiaron las fechas. Se cotejaron los extractos de Juan y
+Malaquías (55 y 58) por sus sumas y se leyeron los de Mateo (74,
+L124–126) y Salmos (75, L308–311). No se dispuso de las páginas HTML de
+Juan, Malaquías y Mateo en esta comprobación.
+
+Se consultaron también las páginas completas de la USCCB para Salmos e
+Isaías, en ejemplares distintos de los históricos. En Salmos (82,
+líneas 915–916) se confirmó la diferencia de numeración y el límite
+general de composición que recoge el extracto 75. El salmo 72 hebreo
+figura entre los salmos reales (línea 920). Su relación con un rey en
+ejercicio deja abierta la fecha de la súplica. En Isaías (83, líneas
+747 y 749) la vocación se sitúa en 742 a. C. y queda abierta la duración
+del ministerio después del sitio de Jerusalén de 701. Los oráculos de
+Is 56–66 se atribuyen a otros escritores después del destierro (líneas
+753–754), como indica la ficha del 21 de septiembre.
+
 ## Ediciones y condiciones de uso
 
 [El inventario de citas](renderings.toml) distingue las palabras de Torres
@@ -275,13 +351,18 @@ y se excluye la reproducción de Ramírez Torres. La versión de Agustín
 descartada por el encabezamiento (62) indica como traductores a Miguel
 Fuertes Lanero y Enrique Aguiarte Bendímez.
 
-Se comprobó en el volumen bilingüe de Sabbatismus (64) que las líneas 89–90
+En el cotejo del 22 de diciembre con el volumen bilingüe de Sabbatismus
+(64) se comprobó que las líneas 89–90
 del testigo 44 corresponden al encabezamiento y la lectura, y las 91–97 a
 los siete apartados de Gregorio. El apartado 7 conserva en español el
 latinismo «rursus». En las versiones de Jerónimo de la misma editorial y
 licencia (65–66) se leyeron la distinción entre el mensajero y el Señor
 en Mal 3, 1, y la reunión de los hijos y los dones de Sabá en Is 60, 4-7.
-La versión del v. 6 dice «alabanza» en el lema y «salvación» en la
+En Is 60, 4 la versión de Jerónimo (66, línea 1412) trae la lectura
+de las hijas que maman y la variante de las que surgen al costado de
+la ciudad. En los Setenta van en hombros. El Misal y la Clementina
+dicen *de latere surgent*. La imagen de la lactancia no se puede
+atribuir a la Epístola. La versión del v. 6 dice «alabanza» en el lema y «salvación» en la
 explicación. Los dos textos sirven de comparación con 42 y 43.
 
 El 21 de diciembre de 2026 se buscaron versiones españolas por obra en el
@@ -374,3 +455,15 @@ numeración original de los apartados del n.º 38.
 | 69 | [verse-text-01-genesis-aef47948](<https://eBible.org/Scriptures/latVUC_usfm.zip>) | 2026-07-30 | 180990 | aef479485257a5bcf5b2731ae40c2b8b31bf876955eae6b3a9c7101e54f50506 | public-domain |
 | 70 | [verse-text-24-canticle-of-canticles-cbb93891](<https://eBible.org/Scriptures/latVUC_usfm.zip>) | 2026-07-30 | 13530 | cbb938913b192a280a4fdea61fedb999fe20766df706e902dd3ebefc5152f153 | public-domain |
 | 71 | [verse-text-34-joel-0f92ea56](<https://eBible.org/Scriptures/latVUC_usfm.zip>) | 2026-07-30 | 9777 | 0f92ea566df038c559c75eaaaffe83caf3a16a7b5d23f5af80295e2e10de0c89 | public-domain |
+| 72 | [html-2f6975ca](<https://icrspfrance.fr/ordo.php?d=2027-01-01>) | 2026-12-26 | 125323 | 2f6975cad24a533f58c2094442589d5705ebe0e873d3e62c7051d0c02dd7fc95 | unresolved |
+| 73 | [bilingual-epub-63ae4aa9](<https://www.sabbatismus.com/content/books/homiliae-in-evangelia-gregorio-magno/homiliae-in-evangelia-gregorio-magno-bi-es.epub>) | 2026-12-26 | 548308 | 63ae4aa933eef18216c83a62c3ecf0c4312be026617d91717c57345d8beccd40 | licensed |
+| 74 | [matthew-introduction-numbered-bb1b315c](<https://bible.usccb.org/bible/matthew/0>) | 2026-12-26 | 24980 | bb1b315cd31c4ba4e3f476268c11731ca788ce59e0e8ce0cd7cdb2c1b3702c38 | restricted |
+| 75 | [psalms-introduction-numbered-8e3fcf45](<https://bible.usccb.org/bible/psalms/0>) | 2026-12-26 | 10739 | 8e3fcf4514dea03ea9b720726d96df378b60d12b36fcd4ff521de53a1a8afc67 | restricted |
+| 76 | [ia-ai158-leaf-0391-04f305bc](<https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0391.jp2/full/max/0/default.jpg>) | 2026-12-26 | 3161917 | 04f305bc5da791ecc70e63f73bb9fad1ffde85a8dac58d6fa3b08b0be384e321 | public-domain |
+| 77 | [ia-ai157-leaf-0165-e4fcf0ac](<https://iiif.archive.org/image/iiif/3/AI157%2fAI157_jp2.zip%2fAI157_jp2%2fAI157_0165.jp2/full/max/0/default.jpg>) | 2026-12-26 | 3966974 | e4fcf0ac566befec4a1ce9db5f38302075ac480eebfa5e8e8430c20cec74fb1c | public-domain |
+| 78 | [ia-ai158-leaf-0042-ccceecc3](<https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0042.jp2/full/max/0/default.jpg>) | 2026-12-26 | 3421675 | ccceecc35153998675c1eb8f489bca2d6059b1efcd4f3621f4fcf2636c2b7ccd | public-domain |
+| 79 | [ia-ai158-leaf-0213-e7d86158](<https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0213.jp2/full/max/0/default.jpg>) | 2026-12-26 | 3743023 | e7d86158c460ac05d73c27a587db2e851f01aa59e10a953f1e1681ea71bd1e2b | public-domain |
+| 80 | [ia-ai159-leaf-0015-948fbd3f](<https://iiif.archive.org/image/iiif/3/AI159%2fAI159_jp2.zip%2fAI159_jp2%2fAI159_0015.jp2/full/max/0/default.jpg>) | 2026-12-26 | 3820722 | 948fbd3f51824a2fd6434d428425c84021d50e9f110bf6cc87b065d3a5696a10 | public-domain |
+| 81 | [ia-ai159-leaf-0111-cf002e51](<https://iiif.archive.org/image/iiif/3/AI159%2fAI159_jp2.zip%2fAI159_jp2%2fAI159_0111.jp2/full/max/0/default.jpg>) | 2026-12-26 | 3510535 | cf002e51b99183981f981f21c52c3d73d1c68aa66a1a405541fb570f7257ea7b | public-domain |
+| 82 | [psalms-introduction-0940c05d](<https://bible.usccb.org/bible/psalms/0>) | 2026-12-26 | 74502 | 0940c05d3ebc21777c8287c6681cb72d5e581314c5cebd995628c2a7f29799bd | restricted |
+| 83 | [isaiah-introduction-551fd04f](<https://bible.usccb.org/bible/isaiah/0>) | 2026-12-26 | 64551 | 551fd04fd9d461f2b48c11405c635f54ca0d4c78a967ed0bce5d9bde31cfc315 | restricted |

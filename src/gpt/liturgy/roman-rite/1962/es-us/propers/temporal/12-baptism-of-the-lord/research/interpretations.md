@@ -27,6 +27,15 @@ implica que todos vieran o creyeran. En Jn 1 se oye al testigo que recuerda
 las instrucciones recibidas. El relato de la voz del cielo pertenece a la
 comparación que hace el predicador.
 
+Crisóstomo distingue también el fin de los dos bautismos. ¿Para qué
+servía el agua si Juan podía predicar sin bautizar? Los que se acercaban
+para confesar sus pecados se reunían así donde podían escuchar a Juan.
+Además, al comparar lo que recibían de sus manos con lo que el Cordero
+podía darles, entendían por qué Cristo era superior a Juan. El v. 31 dice para
+qué vino Juan y el v. 33 precisa lo que hace Jesús. De ahí la importancia
+de distinguir la acción de dar a conocer al Hijo de la acción de dar el
+Espíritu (36 y 38, XVII, línea 44 del griego).
+
 **Agustín** (35 y 37, V, §§ 1–11) distingue lo que Juan sabía y lo que
 ignoraba. Que el Señor necesitara purificación chocaría con la protesta de
 Juan. El Señor acepta por humildad el bautismo de su siervo. Queda aún
@@ -88,8 +97,17 @@ profecía el testimonio de Belén. Quienes enseñan el camino pueden
 quedarse inmóviles. Quienes preguntan se ponen en marcha. La advertencia
 alcanza también al cristiano que explica la Escritura. Evitar una acusación
 colectiva contra Israel, precisamente de quien los viajeros reciben la
-palabra. En ad 4 la adoración manifiesta que reconocen a Dios en un
-hombre sin señales exteriores de poder real.
+palabra.
+
+En ad 4 parece bastar el solo testimonio de la estrella. ¿Para qué
+sirvió entonces la profecía? Una dificultad era dónde buscar al Niño.
+Otra, una vez en la casa, era reconocer al Rey en un niño sin señales
+de poder real. La profecía indicó el pueblo. Al ver al Niño, los magos
+no exigen que el aspecto de la casa confirme el anuncio del astro.
+Lo adoran. Al comparar la estrella y la paloma conviene conservar la
+reserva de Tomás. En el a. 7 recoge la opinión de que el Espíritu se
+manifestó bajo ambas figuras, pero considera más probable que Dios
+creara la estrella para guiar a los magos.
 
 | Parte | Cómo progresa esta interpretación |
 | --- | --- |
@@ -104,6 +122,16 @@ hombre sin señales exteriores de poder real.
 | Prefacio | La mortalidad que reconocemos en él es el lugar donde nos alcanzó la luz de su inmortalidad. La gratitud se une al canto de los ángeles. |
 | Comunión | Se repite *Vidimus* sin los aleluyas. Ahora las palabras de los viajeros acompañan a quienes se acercan a recibir al Señor que confesaron al escuchar el Evangelio. |
 | Poscomunión | La petición *puro cernamus intuitu* después de haber participado muestra que el conocimiento recibido aún ha de purificarse. La luz tiene que precedernos siempre. |
+
+El «todos» del Ofertorio plantea una dificultad. Belarmino (46,
+p. 428, v. 11) compara la turbación de toda Jerusalén al oír a los
+magos con la alegría de Simeón y Ana. Una afirmación sobre toda la ciudad
+admite excepciones. Así entiende también que muchos reyes y pueblos se
+hayan convertido. Distingue de esa adhesión libre el reconocimiento
+universal en el juicio, incluso por quienes se resisten. Y si se trata
+de la potestad de Cristo, ya ahora alcanza a todos, lo sepan o no.
+La distinción impide confundir el señorío del Hijo con la disposición
+de cada uno a adorarlo.
 
 **Los cuatro sentidos.** En la letra, el testigo explica por qué bautizaba
 y qué vio sobre Jesús. Los magos y Juan pertenecen a episodios distintos.
@@ -131,14 +159,31 @@ la pregunta desde el altar.
 
 Agustín (37, V, §§ 6–11) lleva hasta el final la hipótesis contraria.
 Si Pedro o Pablo recibieran la potestad como propia, se hablaría de un
-bautismo de Pedro o de Pablo. Y si el valor dependiera de la virtud del
-ministro, la conciencia de un hombre dependería de lo oculto en la de
-otro. En § 15 un canal de piedra no da fruto y, sin embargo, el agua
+bautismo de Pedro o de Pablo. En el § 9 Agustín observa que un apóstol
+puede hablar de su Evangelio, pero ninguno habla de su bautismo
+como si tuviera esa potestad. En el § 15 un
+canal de piedra no da fruto y, sin embargo, el agua
 que pasa por él fecunda los huertos. Esta imagen permite consolar al que
-recibió el bautismo y exigir la conversión del ministro. En §§ 16–20 la
+recibió el bautismo y exigir la conversión del ministro. Agustín añade
+en ese mismo párrafo que la luz atraviesa lugares impuros sin mancharse.
+La imagen ayuda a distinguir dos preguntas que suscita esta Misa.
+En la primera interpretación hace falta que se purifique nuestra mirada.
+En la segunda se pregunta si el pecado del ministro habrá contaminado
+lo que pasó por sus manos. La luz que recibe el bautizado sigue pura.
+Relacionar esta imagen con la petición de la Poscomunión es una propuesta
+del estudio. En §§ 16–20 la
 polémica contra la repetición del bautismo exige distinguir el bautismo
 de Juan y el de Cristo administrado por un pecador. La diferencia entre
 aquellos bautismos no autoriza a repetir este último.
+
+¿Y si quien peca es el bautizado? Gregorio (44, X, § 7 y 73, par 16)
+lee el otro camino de los magos como el regreso al paraíso. Hacia el
+final de la homilía se incluye entre quienes, después de recibir el
+perdón en el bautismo, han vuelto a pecar. El agua del bautismo se
+recibió una vez. Ahora hacen falta las lágrimas de la penitencia.
+Agustín defiende al que teme haber recibido un bautismo inválido por
+culpa del ministro. Gregorio pide al bautizado que reconozca su propia
+culpa y cambie de camino.
 
 La dificultad del salmo es ahora decisiva. ¿Por qué *adducent*, verbo
 que sirve para conducir a quienes pueden andar? Agustín (45, §§ 13–15)
@@ -201,6 +246,6 @@ Respetar [las condiciones de atribución](scope.md) y las claves de
 de trabajo y el texto publicado de Gregorio.
 
 - *crisostomo-tiempo*. XVII, 3, línea 45. *Οὐκ ἥδειν αὐτὸν, τὸν ἔμπροσθεν λέγεις χρόνον, οὐ τὸν ἐγγὺς τοῦ βαπτίσματος.* Traducción propia del griego. «“Yo no lo conocía”. Te refieres al tiempo anterior, no al momento cercano al bautismo».
-- *tomas-magos*. III, q. 36, a. 8, ad 4, línea 462. *Vident enim hominem, et agnoscunt Deum.* Traducción propia del latín. «Ven, en efecto, a un hombre y reconocen a Dios». Tomás atribuye la expresión a Crisóstomo en su comentario a Mateo. Se cita a través de Tomás sin afirmar la autoría del comentario.
+- *tomas-magos*. III, q. 36, a. 8, ad 4, línea 462. *vident enim hominem, et agnoscunt Deum.* Traducción propia del latín. «Ven, en efecto, a un hombre y reconocen a Dios». Tomás atribuye la expresión a Crisóstomo en su comentario a Mateo. Se cita a través de Tomás sin afirmar la autoría del comentario.
 - *agustin-ministerio*. V, 6, línea 78. *Aliud est enim baptizare per ministerium, aliud baptizare per potestatem.* Traducción propia del latín. «Una cosa es bautizar en virtud del ministerio y otra bautizar en virtud de la potestad».
 - *gregorio-dones*. Homilía X, 6, línea 96, versión de Sabbatismus (Inversiones San Juan Diego). «Los magos, por su parte, presentan oro, incienso y mirra».

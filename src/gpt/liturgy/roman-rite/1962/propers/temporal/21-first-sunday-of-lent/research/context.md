@@ -14,17 +14,24 @@ supplement is specified. The Sunday has its own annual pair of lessons.
 The 2027 row of `guidance/liturgy/calendar-computation.md` gives Easter on
 28 March and Ash Wednesday on 10 February. The following Sunday, six weeks
 before Easter, is 14 February. The Missal's own *Tabella temporaria* (PDF
-44) ends in 2011. For the dated check I inspected the Institut du Christ
-Roi Souverain Prêtre, Province de France, [February 2027 Ordo](https://icrspfrance.fr/ordo.php?d=2027-02-07#j2027-02-14)
-on 21 December 2026, in the registered monthly response
-`artifact.icrsp-france.ordo.2026-12-21-web.html-6857b86e`. Entry
-`j2027-02-10` confirms Ash Wednesday. Entry `j2027-02-14` confirms the
+44) ends in 2011. The dated check uses the Institut du Christ Roi
+Souverain Prêtre, Province de France, [February 2027 Ordo](https://icrspfrance.fr/ordo.php?d=2027-02-07#j2027-02-14).
+The full monthly response inspected on 26 December 2026 matches
+`artifact.icrsp-france.ordo.2026-12-26-web.html-752b212a` (113,138 bytes,
+SHA-256 `752b212a4f2ad31c5f24a4aab9227aafdf751482b51763b0dc001f55f14dde82`).
+The Institute identifies this calendar as its own at lines 1331–1333.
+Entry `j2027-02-10` (lines 662–700) confirms Ash Wednesday.
+Entry `j2027-02-14` (lines 807–841) confirms the
 First Sunday of Lent, first class, violet, *Invocabit me*, no Gloria,
 Creed and Preface of Lent. The same entry specifies a prayer for the Pope
 and permits the imposition of ashes after Mass. Those provincial directions
 supply no additional text for this general-calendar Sunday. The Missal
-specifies particular occasions for an added papal prayer (RGMR 444–446,
-449–450). No such occasion is established here. No local overlay is resolved.
+specifies particular occasions for an added papal or episcopal prayer
+(RGMR 444–446, 449–450). No such occasion is established here. The same applies to the
+celebrant's optional prayer on his ordination anniversary and a locally
+designated mission Sunday (RGMR 451–453, PDF 30). The first-class rank
+excludes an ordinary imposed prayer and a votive prayer at the celebrant's
+discretion (RGMR 457d, 461, PDF 30–31).
 
 In the [1962 Missal](https://media.churchmusicassociation.org/pdf/missale62.pdf#page=144)
 (M below), *Rubricae generales* (RG) 11b, 15, 74a, 91 table place 6 and
@@ -34,8 +41,10 @@ St. Valentine, priest and martyr, as a commemoration. It falls outside
 the privileged list. A first-class day admits only one privileged
 commemoration. Thus the Sunday stands, Valentine is omitted even at Low
 Mass and is not transferred, and no saint is commemorated (RG 94,
-106–109, 111a, 114, PDF 15–17). The result of `calendar-rubrics day`
-for `roman-1962` on 2027-02-14 agrees. The *Rubricae generales Missalis
+106–109, 111a, 114, PDF 15–17). An independent check with
+`calendar-rubrics day` for `roman-1962` on 10 and 14 February and
+28 March 2027 confirmed all three dates and Valentine's displacement.
+The *Rubricae generales Missalis
 romani* (RGMR) 434a–435, 480 and 505 give one Collect, one Secret and
 one Postcommunion in this case (PDF 29, 32–33).
 
@@ -45,8 +54,8 @@ M, *Proprium de tempore*, **Dominica I in Quadragesima**, *I classis*,
 *Statio ad S. Ioannem in Laterano*, begins below Saturday's no. 427
 on printed p. 63 and ends above Monday's no. 438 on p. 65. The ten
 numbered texts and the expressly appointed Preface below are all required.
-There is no optional reading, extra prayer, alternative chant text or
-choice of Preface in this Mass of the day. PDF pages count from one.
+The Sunday itself specifies no optional reading, extra prayer, alternative
+chant text or choice of Preface. PDF pages count from one.
 Psalm 90 throughout is Vulgate 90 (Hebrew 91). The table gives M's
 printed page and PDF page, then the historical witnesses' printed pages
 as leads for collation.
@@ -88,11 +97,16 @@ Gospel apply in the absence of a special rite (RGMR 507–510).
 
 ## Source plan at context resolution
 
-On 21 December 2026 I matched the three facsimiles, the Ordo and the six
-Bible files below to their registered SHA-256 values. I inspected the page
-images for appointment, boundaries and historical parallels and compared
-the cited verses. For the completed collation see [verified text](../propers/verified.md).
-The [research audit](scope.md) records the results of the source plan below.
+On 26 December 2026 the complete copies of M, P and L matched the SHA-256
+values in the [research audit](scope.md). Inspection of the pages listed
+above confirmed the calendar, rubrics, boundaries and all eleven appointments
+in M and located their counterparts in P and L. The `lent-1` entry in
+`src/sources/calendars/roman-1962/propers.yaml` lists the same ten propers
+and records the Preface separately. Use M for the words and the rubrics.
+The [bindings](source-bindings.toml) distinguish the two dated inspections
+of the Ordo. Only the metadata and findings may be retained here.
+Research must recheck the [collation](../propers/verified.md) word by word
+against the images and the cited Bible files before publication.
 
 - M is `artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf`.
   It controls Latin readings, selections and rubrics. Use a focused,

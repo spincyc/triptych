@@ -46,50 +46,25 @@ standing_findings_schema = 4
 record_type = "standing-blocking-findings"
 document = "liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"
 provider = "gpt"
-run_id = "3723b020a9892ebf"
+run_id = "0c4006a93836e40b"
 workflow = "proper-study"
-workflow_version = 22
+workflow_version = 26
 stage = "research-review"
-iteration = 2
-disposition = "CHANGES_REQUIRED"
-standing = 1
+iteration = 0
+disposition = "PASS"
+standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 2
-disposition = "CHANGES_REQUIRED"
-run_id = "3723b020a9892ebf"
+iteration = 0
+disposition = "PASS"
+run_id = "0c4006a93836e40b"
 workflow = "proper-study"
-workflow_version = 22
-standing = 1
+workflow_version = 26
+standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 0
 observation_count = 0
-
-[[findings]]
-stage = "research-review"
-id = "RES-GREGORIO-X-ALCANCE"
-severity = "blocking"
-location = "research/scope.md:80,101–127 y research/source-dispositions.toml:494–504,722–732 (44 y 64)"
-problem = "Las dos admisiones remiten a la homilía X completa, pero su registro en src/sources/commentary/fragment-loci/Matt.yaml:86423 solo abarca Mt 2, 1-12. En Sabbatismus, línea 91 y ch016.xhtml, par 3, Gregorio pregunta por qué los pastores reciben el anuncio de un ángel y los magos siguen una estrella. Explica ambos signos, de modo que queda fuera de la consulta por Lc 2, 8-12 una comparación directa. En el § 6 (línea 96, par 8) también interpreta expresamente Jl 1, 17 al explicar la mirra. Se omiten así pasajes que el autor comenta según la regla 6 de Catena."
-required_result = "Conservar Mt 2, 1-12 como alcance principal. Documentar las comparaciones directas en el estudio y coordinar la corrección del único registro canónico de la homilía con additional_extents y basis para el anuncio a los pastores y la explicación de Jl 1, 17. Delimitar también lo que Gregorio interpreta de la ceguera y bendición de Isaac (§ 2, Gn 27, 1. 28-29) y del nacimiento de los gemelos (§ 4, Gn 25, 25). Excluir las meras citas de apoyo, sin duplicar los intervalos en las admisiones ni ampliar el Mt 2, 2 de la Misa."
-repair_target = "research"
-
-[[advisories]]
-stage = "research-review"
-id = "RES-SCHUSTER-OFRENDA"
-severity = "advisory"
-location = "research/scope.md:83 y research/interpretations.md:166"
-problem = "En la p. 201 de la edición italiana (PDF 196), Schuster llama a Cristo «l’istitutore di quest’oblazione». La frase «de quien proceden los dones» funde la institución de la ofrenda con la aplicación de 1 Cr 29, 14 que propone el estudio."
-required_result = "Precisar el testimonio con «Schuster señala que Cristo, que instituyó esta ofrenda, la recibe con misericordia». Presentar por separado la inferencia del estudio, por ejemplo «Las palabras de David nos ayudan a entender que aun lo que ofrecemos lo recibimos de Dios»."
-
-[[advisories]]
-stage = "research-review"
-id = "RES-JERONIMO-MENSAJERO"
-severity = "advisory"
-location = "research/scope.md:122–127 y research/source-dispositions.toml:482–492,734–744 (43 y 65)"
-problem = "La comparación verbal que abre el comentario de Jerónimo sobre Mal 3, 1 queda implícita. La línea 16 latina contrasta las palabras del Señor sobre el mensajero con las de los Setenta. La línea 83 de Sabbatismus señala Mt 11, 10, mientras que el latín solo dice «in Evangelio» y Lc 7, 27 ofrece un paralelo próximo. Mt 11, 14, ya registrado, corresponde a la argumentación posterior sobre Elías."
-required_result = "Hacer explícita la comparación inicial y atribuir la localización en Mt 11, 10 a la edición española. Al cotejar el alcance de ambas versiones, indicar la razón para adscribir el dicho a ese pasaje y conservar la reserva sobre la identificación exacta en el latín."
