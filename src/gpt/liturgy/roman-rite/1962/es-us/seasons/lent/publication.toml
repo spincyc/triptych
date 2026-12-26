@@ -1,0 +1,33 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Cuaresma. El pan que compartimos"
+pdfsubject = "La Cuaresma en el rito romano de 1962, desde Maitines del Miércoles de Ceniza hasta Nona del sábado anterior al primer domingo de Pasión. Lecturas y oraciones para cada día."
+pdfkeywords = "Cuaresma, Miércoles de Ceniza, Témporas, domingo Laetare, estaciones romanas, Misal romano, Oficio divino, bautismo"
+title-style = "series-detail"
+series-line = "Manual de los tiempos litúrgicos de Triptych"
+title = "Cuaresma"
+subtitle = "El pan que compartimos"
+title-detail = "Rito romano de 1962"
+body = [
+  "sections/05-to-the-reader",
+  "sections/10-return-to-me",
+  "sections/15-how-rome-kept-the-fast",
+  "sections/20-in-church-and-at-home",
+  "sections/30-four-days-of-ashes",
+  "sections/35-the-bread-of-the-desert",
+  "sections/40-hear-him",
+  "sections/45-a-well-at-noon",
+  "sections/50-bread-for-the-multitude",
+]
+apparatus = [
+  "sections/90-the-daily-course",
+  "sections/92-prayers",
+  { source = "sections/95-about", roles = ["scope-appendix"] },
+  { source = "sections/99-references", roles = ["references"] },
+]
