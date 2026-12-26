@@ -1,0 +1,13 @@
+# Sexagésima de 1962 en español · t19es
+
+**Dictamen general favorable.** Apruebo la investigación y los tres textos. Sin correcciones ni recomendaciones pendientes. Leí cada texto por separado antes de contrastarlos con la documentación y revisar el conjunto de cambios. Los 33 archivos concuerdan con el manifiesto final de SHA-256 `1bc0a238cce3992e719ac631edbfc7de50a6d42526a0d7504a8a61d7c499bf2e`.
+
+**Investigación aprobada.** El domingo 31 de enero de 2027, de segunda clase y morado, prevalece sobre san Juan Bosco, sin conmemoración ni traslado (rúbricas generales 73, 91, 95, 109 y 111 b). Cotejé los once elementos con el Misal de 1962, pp. 51–53 y 293, y Pustet de 1862, pp. 47–49 y 251–252. En research/interpretations.md, línea 48, la Clementina distingue la petición «imple» del futuro «quaerent» (Sal 82 [83], 17). El Gradual canta los vv. 19 y 14. La guía no depende de la colección de Neale ni de la lista de misas modificada.
+
+**Estudio aprobado.** Cotejé los 49 versículos y comprobé en Torres Amat la raya del Sal 43, 2 y las cursivas de Lc 8, 10 y 2 Co 12, 9. Se entiende por qué Crisóstomo ve adversarios en el aguijón (homilía XXVI, 2) y cómo Tomás explica el ejercicio de la virtud (II Cor XII, lección III). Las explicaciones de los cuatro sentidos parten del texto. Los créditos de la traducción de Gregorio identifican la edición y la licencia CC BY-SA 4.0.
+
+**Síntesis aprobada.** Se sigue la relación entre la debilidad de Pablo y la paciencia de la buena tierra aun sin los títulos. La ironía de 2 Co 11, 19–20 se distingue de la aplicación de san Antonio a los casados (Sexagésima, § 12). El ciento por uno de Lucas se distingue de la serie de Mc 4, 8.
+
+**Homilía aprobada.** El trato de ustedes, las preguntas y las frases breves favorecen la escucha. El encargo de llevar la limosna de un enfermo aclara la diferencia entre el desvelo de Pablo y las espinas. La voz católica enlaza la gracia y la Comunión sin tecnicismos ni reservas apologéticas. Conté 1448 palabras, como indica la nota. Los 10 min 44 s a 135 palabras por minuto son una estimación.
+
+**Correcciones verificadas.** El prólogo de Gregorio a Secundino, línea 25, precisa que dictó las primeras veinte homilías para que un notario las leyera. La redacción sobre la XV ya respeta ese dato en sections/30-defense-in-weakness.tex, líneas 55 y 59, sections/concise/10-commentary.tex, líneas 66 y 88, y sections/homily/10-body.tex, líneas 27 y 33. Respecto del manifiesto t19es-v2 solo cambió este último archivo. En la línea 7 «fue pisoteada» expresa lo sucedido en Lc 8, 5, conforme a «conculcatum est» (Misal, n.º 361) y Torres Amat IV, col. 94.

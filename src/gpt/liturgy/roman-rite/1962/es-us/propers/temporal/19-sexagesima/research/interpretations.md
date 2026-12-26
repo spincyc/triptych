@@ -45,7 +45,7 @@ La Iglesia pide que las gentes reconozcan al único Altísimo. El Evangelio obli
 
 ### A quién se refiere el Gradual
 
-El orden importa. Sal 82 (83) pide dispersar como paja a quienes quieren borrar el nombre de Israel. Luego pide que busquen el nombre del Señor, habla de su ruina y acaba pidiendo que lo conozcan. El Gradual nombra primero a las gentes y a Dios, *Sciant gentes, quoniam nomen tibi Deus*. Después pide que sean como rueda y paja, *pone illos ut rotam*. Al omitir los pasos intermedios deja abierta la cuestión del conocimiento al que llegarán.
+El orden importa. Sal 82 (83) pide dispersar como paja a quienes quieren borrar el nombre de Israel. Luego pide que sus rostros se cubran de vergüenza y anuncia que buscarán el nombre del Señor (v. 17). Pide que perezcan y termina pidiendo que conozcan al Altísimo (vv. 18-19). El Gradual nombra primero a las gentes y a Dios, *Sciant gentes, quoniam nomen tibi Deus*. Después pide que sean como rueda y paja, *pone illos ut rotam*. Al omitir los pasos intermedios deja abierta la cuestión del conocimiento al que llegarán.
 
 San Agustín, Sal 82, 9 y 11–14, lee la imprecación como profecía. La rueda no se sostiene y el viento arrastra los corazones ligeros. En §13 distingue dentro del mismo grupo a quienes perseveran en la malicia y a quienes la vergüenza hace buscar a Dios. En §14 vuelve a estos últimos al explicar *Et cognoscant*. Perece en ellos lo malo y permanecen ellos, ya buenos. En Sal 43, 22 y 26 explica de modo afín el aparente sueño de Cristo. Los mártires creen en el Resucitado y piden que se levante también para quienes aún lo tienen por muerto. Cuando estos creen, cesa la persecución y pueden volver hasta los que cedieron bajo amenaza.
 

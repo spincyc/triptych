@@ -61,3 +61,7 @@ En la ejecución `5f3a0c882608d657` de `proper-study` v26 se cotejaron de nuevo 
 Pasaron `artifact-gates-0000` y la comprobación del manifiesto de los tres textos. Las sumas SHA-256 de la revisión web corresponden al contenido `1b901d9db523d56ffd3349858be94d3c178e883ea3bbc5878e9ed95958c0b886` y a los datos de las fuentes `b34365feabaa8ee3aacc870b250737ff902d595e826d17f8517c4eb57c6431a0`.
 
 Se registraron las tres ediciones como `alpha` en `release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/`. La fila 19 de `es/library/traditional-latin-mass.md` enlaza el estudio, la síntesis y la homilía. Pasó la comprobación de conversión de los tres textos. Las ediciones web de la síntesis y la homilía solo recibieron la comprobación automática. No se exportó ningún PDF ni se examinó la paginación. Quedan pendientes los controles generales de publicación y despliegue.
+
+## Revisión de diciembre, 2026-12-26
+
+El dictamen de esta revisión se conserva en `workflows/reviews/gpt-winter-handbooks-2026-12-26/guides/t19es.md`.
