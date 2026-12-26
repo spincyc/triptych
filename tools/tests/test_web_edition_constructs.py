@@ -51,6 +51,13 @@ class ConstructTests(unittest.TestCase):
         spanish = table.replace(head, '<thead><tr><th>Salmo &amp; «día»</th><th>"Luz"</th></tr></thead>')
         self.assertIn('aria-label="Salmo &amp; «día», &quot;Luz&quot;"', markup.expand(spanish, route))
 
+    def test_reader_uses_headings_after_pandoc_column_widths(self):
+        page = ('<table>\n<colgroup>\n<col style="width: 40%" />\n'
+                '<col style="width: 60%" />\n</colgroup>\n'
+                '<thead><tr><th>Day</th><th>Gospel</th></tr></thead></table>')
+        self.assertEqual(markup.expand(page, "web/gpt/x.html"),
+                         page.replace('<table>', '<table aria-label="Day, Gospel">'))
+
     def test_reader_names_only_tables_without_an_existing_name(self):
         route = "web/gpt/x.html"
         section = '<h2 id="calendar">Calendar</h2>'

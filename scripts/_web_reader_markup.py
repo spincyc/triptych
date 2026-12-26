@@ -117,7 +117,9 @@ def _name_tables(page: str) -> str:
 
     return re.sub(
         r'<h[1-6]\b[^>]*\sid="(?P<heading>[^"]+)"[^>]*>|'
-        r'(?P<table><table\b[^>]*>)(?:(?P<caption>\s*<caption\b)|(?P<head>\s*<thead>.*?</thead>))?',
+        r'(?P<table><table\b[^>]*>)(?:(?P<caption>\s*<caption\b)|'
+        r'(?:\s*<colgroup\b[^>]*>(?:\s*<col\b[^>]*>)*\s*</colgroup>)*'
+        r'(?P<head>\s*<thead\b[^>]*>.*?</thead>))?',
         name, page, flags=re.DOTALL,
     )
 
