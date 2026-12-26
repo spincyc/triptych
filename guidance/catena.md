@@ -898,14 +898,13 @@ here with a standard one, which would be a better outcome than keeping ours.
 Everything above governs a fragment that exists. Nothing above governs the
 fragment that does not, and that is where the apparatus had a hole.
 
-The hole was found by eye rather than by a check. Augustine reaches Genesis 3
-and stops, which a reader noticed on the page and no gate had anything to say
-about. `catena check` reported 1,351 fragments and reported nothing whatever
-about where they are not: the harvest names works, acquisition lands what is
-reachable, and the two were never subtracted. *De Genesi ad litteram* holding
-12 fragments over Genesis 1–3 is that work being finished. *De civitate Dei*
-holding 3 over Genesis 1–2 is acquisition stopping, and the two were
-indistinguishable from anything the repository recorded.
+A reader noticed that the excerpts from Augustine stopped at Genesis 3.
+At that point `catena check` reported 1,351 fragments without indicating
+where commentary was missing. In *De Genesi ad litteram* the continuous
+exposition ends with Genesis 3, though Augustine also interprets later
+verses, including Genesis 42:38 in XII.33. In *De civitate Dei* the three
+excerpts then held over Genesis 1–2 reflected the limits of acquisition.
+The original count could not distinguish these cases.
 
 They are indistinguishable *in principle*, not for want of effort. The index
 and the fragments together cannot say how far a work goes; only the work can.
