@@ -73,6 +73,9 @@ class MakefileBuildGraphTests(unittest.TestCase):
             encoding="utf-8",
         )
         (scripts / "check_tracked_file_sizes.py").write_text("pass\n")
+        (scripts / "_catena.py").write_text(
+            "import sys\nassert sys.argv[1:] == ['check']\n", encoding="utf-8"
+        )
         library = self.root / "tools"
         library.mkdir(parents=True)
         (self.root / "tools" / "tests").mkdir()
