@@ -1,0 +1,298 @@
+schema = 2
+record_type = "bindings"
+document = "biographies/es-us/saint-gregory-the-great"
+
+# --- I. Testigos latinos directos y de recepción en dominio público (25 registros) ---
+
+[[bindings]]
+source_id = "artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.ia-djvu-text-3a2a496d"
+loci = [
+  "Die 30 Januarii (S. Felicis IV Papae et Conf.): Regula Pastoralis II, 1, Lectio VI (p. 19*, LF 112821-112846; citado LF 112827-112846)",
+  "Die 10 Februarii (S. Scholasticae): Dialogi II, 33-34, Lectiones IV-VI (pp. 486-487, LF 67668-67786; citado en bloque Lectiones IV-V, LF 67687-67711 y 67734-67753)",
+  "Die 25 Februarii (S. Felicis III): Homiliae in Evangelia 38, 15, Lectio VI (p. 29*, LF 113944-114001; texto continuo citado LF 113950-113972 y 113978-114001)",
+  "Die 12 Martii (S. Gregorii Papae, Conf. et Doct.): Oratio y Maitines II Nocturno, Lectiones IV-VI (pp. 506-507, LF 69865-70016)",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9a7f0f1c2f8fce50f4bdf1111e28f9e91d2bea0cb5581004cc2591a2e36fc5eb"
+context = "Texto latino en dominio público del Breviarium Romanum, Pars Hiemalis (Ratisbona: Friedrich Pustet, 1888), inspeccionado directamente en separación LF pura el 2026-12-26. Base latina directa de las traducciones propias gregorio-regula-pastoralis-ii-1 (30 ene., S. Félix IV papa y confesor, p. 19*, Lectio VI, LF 112821-112846; citado LF 112827-112846), gregorio-dialogos-ii-33-escolastica (10 feb., pp. 486-487, Lectiones IV-V, LF 67687-67711 y 67734-67753; Lectio VI en LF 67765-67786 resumida en prosa) y gregorio-homilia-38-15-familia (25 feb., p. 29*, Lectio VI, texto continuo LF 113950-113972 y 113978-114001), además del oficio completo del 12 de marzo (Oratio y Lectiones IV-VI, pp. 506-507, LF 69865-70016)."
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.ia-djvu-text-13c0bbad"
+loci = ["1.1", "1.5", "8.1", "20", "37.7-9", "38.15-16", "40.7", "40.11-12"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d6e97546a3f4c28ab085c1a9ee0b1610fa5f9ad5380e1139335c24538542c9c2"
+context = "Texto latino en dominio público de Migne Patrologia Latina vol. 76 (París: Garnier, 1878; portada LF 54-58 e índice LF 69-89), inspeccionado directamente en separación LF pura el 2026-12-26. Además de las Homiliae in Evangelia listadas en loci conforme al patrón numérico del registro padre (Praefatio a Secundino cols. 1077-1078 LF 85263-85322; Hom. 37, 7-9 cols. 1279-1281 LF 101645-101757; Hom. 38, 15-16 cols. 1291-1292 LF 102497-102638 como control del sermón completo junto al Breviario 1888; Hom. 40, 7 col. 1308 LF 104039-104045; Hom. 40, 11-12 LF 104259-104345), este tomo contiene las Homiliae in Hiezechihelem (cols. 781-1072): Praef. I (col. 785, LF 61424-61444), I, 7, 8 (cols. 843-844, LF 66079-66086), II, 2, 8 (col. 953, LF 75223-75264), II, 6, 1 (cols. 997-998, LF 78963-78980), II, 6, 22 (cols. 1010-1011, LF 80011-80071), II, 7, 7-9 (cols. 1016-1018, LF 80521-80662) y II, 10, 24 (col. 1072, bloque citado LF 84957-84967 y 84999-85009; completo LF 84956-85015), así como la Oratio ad plebem de mortalitate de 590 (cols. 1311-1314, LF 104420-104542; bloque citado LF 104425-104453 y 104506-104518; nota 6 con lista divergente de iglesias en LF 104518-104526). Base latina directa de las traducciones propias gregorio-oratio-mortalitate-590, gregorio-ezequiel-ii-10-24 y gregorio-homilia-40-7-trajano."
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.1.1-opening-checked-text-d5bae2e1"
+loci = ["1.1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2200a8f7f375e979e9b078dac0dd0acd0daf9c1174dabe21bfce8a46b745f8dc"
+context = "Extracto latino cotejado en dominio público de Migne PL 76 (Garnier, 1878) para el inicio de la Homilía 1, 1 sobre el mundo que envejece (senescentem mundum, LF 1-2), inspeccionado directamente el 2026-12-26."
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.1.5-world-grown-old-checked-text-7989f99e"
+loci = ["1.5"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:bdb1e8a0ce204232e802af75c91acaaf14f6a0b39d9d677cc101ab635ef8ba0c"
+context = "Extracto latino cotejado en dominio público de Migne PL 76 (Garnier, 1878, col. 1080, LF 1-6) para la Homilía 1, 5 sobre la vejez del mundo (mundus senescens), inspeccionado directamente el 2026-12-26. Base latina directa de la traducción propia gregorio-homilia-1-5-mundo."
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.8.1-bethlehem-checked-text-3f9b22a4"
+loci = ["8.1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7c1df577bd538c2962971ce23d75526a9512ca0be7ba9f65fff054f14f643aff"
+context = "Extracto latino cotejado en dominio público de Migne PL 76 (Garnier, 1878, col. 1104, LF 1-8) para la Homilía 8, 1 sobre Belén como «casa del pan» (domus panis), inspeccionado directamente el 2026-12-26. Base latina directa de la traducción propia gregorio-homilia-8-1-belen."
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.8.1-manger-checked-text-2849e39d"
+loci = ["8.1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6373d8d7811f5d202ef21727c7ff98c160bb076f026f4a24e9420943237d2bee"
+context = "Extracto latino cotejado en dominio público de Migne PL 76 (Garnier, 1878, LF 1-2) para la Homilía 8, 1 sobre Cristo en el pesebre (fenum nostrum vertit in frumentum), inspeccionado directamente el 2026-12-26."
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.8.1-masses-and-census-checked-text-8312ebef"
+loci = ["8.1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f9a342f6f6d5fd8a3b75cde9dcebdc20cf8bee0b6cc1b7eb1674f3f55c52ed2c"
+context = "Extracto latino cotejado en dominio público de Migne PL 76 (Garnier, 1878, LF 1-3) para la Homilía 8, 1 sobre las tres Misas de Navidad en Roma (missarum solemnia ter hodie celebraturi sumus) y el censo de Lc 2, inspeccionado directamente el 2026-12-26."
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.20-heading-checked-text-93a35bf5"
+loci = ["20"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d124cf6a00d10e46c683a22bc4e0889579b4a83259b9ca821b9d1c89dd2a44fc"
+context = "Extracto latino cotejado en dominio público de Migne PL 76 (Garnier, 1878, LF 1-5) para la rúbrica estacional de la Homilía 20 en la basílica de San Juan Bautista / Lateranense, inspeccionado directamente el 2026-12-26."
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.canon-hanc-igitur-checked-latin-b46e0e89"
+loci = ["Canon Missae: Hanc igitur (p. 2, LF 1)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d5b86f98f1a32ab576dac5de73b0e932e7a6b5be1d6c3c0aaa486f9933032636"
+context = "Texto latino cotejado en dominio público de la cláusula gregoriana del Hanc igitur en el Canon romano (diesque nostros in tua pace disponas...) según H. A. Wilson (1915, p. 2, LF 1), inspeccionado directamente el 2026-12-26. Base latina directa de la traducción propia hadrianum-hanc-igitur."
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.pdf-text-layout-6ca97fd7"
+loci = [
+  "Introducción de H. A. Wilson (pp. xv-xxxii, LF 642-1529)",
+  "Natale Sancti Gregorii Papae, 12 de marzo (p. 24, LF 3376-3407 y nota de virgulae en códice O en LF 3425)",
+  "Prólogo Hucusque (pp. 145-146, LF 9245-9316)",
+]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0da5f3259e645fa4908aa632beef47483824fccf4e5b83ddc7e60b0f313fe9bb"
+context = "Edición en dominio público de H. A. Wilson del Sacramentarium Gregorianum Hadrianum (Henry Bradshaw Society 49, Londres, 1915), inspeccionada directamente el 2026-12-26: confirma en p. 24 (LF 3376-3407 y nota LF 3425, antes de p. 25 en LF 3429) la Misa propia de la fiesta de san Gregorio señalada con virgulae en el códice O, y en pp. 145-146 (LF 9245-9316) el prólogo carolingio Hucusque que separa el núcleo gregoriano de las adiciones posteriores."
+
+[[bindings]]
+source_id = "artifact.papal.pius-xi.hf-p-xi-apc-19281220-divini-cultus-sanctitatem.2026-10-26-vatican-la.latin-text-fa41170a8efd"
+loci = ["Constitutio Apostolica Divini cultus sanctitatem (20 dic. 1928; AAS 21 [1929], p. 36, LF 17; data LF 45)"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:01d45010da92f28d64d97ea7c0f00fdfe725298a76125c6c467f224404ef69e2"
+context = "Texto latino oficial vaticano en dominio público de la constitución apostólica Divini cultus sanctitatem de Pío XI (20 de diciembre de 1928; AAS 21 [1929], p. 36), inspeccionado directamente en LF 17 y LF 45 el 2026-12-26. Base latina directa de la traducción propia pio-xi-divini-cultus-gregorio."
+
+[[bindings]]
+source_id = "artifact.papal.pius-x.hf-p-x-enc-12031904-iucunda-sane.2026-10-26-vatican-la.latin-text-ccfec5275c88"
+loci = ["Litterae Encyclicae Iucunda sane (12 mar. 1904; ASS 36 [1903-1904], pp. 513-529, bloque citado LF 9, epitafio LF 9 y 13, ocho citas duales MGH/maurinas LF 13, 15, 21, 27, 29 y 57, y data LF 87)"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:314c2b7a7d8d7841bb1880bd1c09e5f4394d63e0f5cab1f617201110dde00954"
+context = "Texto latino oficial vaticano en dominio público de la encíclica Iucunda sane de san Pío X en el XIII centenario de san Gregorio Magno (12 de marzo de 1904; ASS 36, pp. 513-529), inspeccionado directamente el 2026-12-26: transmite en latín el epitafio Consul Dei (LF 9 y 13), el título Servus servorum Dei (LF 15) y las ocho citas duales MGH/maurinas verificadas del Registrum (LF 13, 15, 21, 27, 29 y 57). Base latina directa de la traducción propia pio-x-iucunda-sane-1904 (LF 9)."
+
+[[bindings]]
+source_id = "artifact.papal.pius-x.hf-p-x-motu-proprio-19031122-sollecitudini.2026-10-26-vatican-la.latin-text-30037388e112"
+loci = ["Motu proprio Tra le sollecitudini (22 nov. 1903), II, § 3 sobre el canto gregoriano (LF 33-37 y data LF 115)"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b5ee29f25d83e7953dfb2f777b440fe465287dd377a41a07ccbdbc33ac73c354"
+context = "Texto latino oficial vaticano en dominio público del motu proprio Tra le sollecitudini de san Pío X (22 de noviembre de 1903), inspeccionado directamente el 2026-12-26 en II, § 3 (LF 33-37) y data (LF 115) como testigo de la recepción pontificia moderna del canto gregoriano."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+loci = ["Die XII Martii: S. Gregorii Papae, Confessoris et Ecclesiae Doctoris (p. 414, LF 59231-59315; Collecta LF 59248-59256)"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+context = "Texto latino en dominio público del Missale Romanum de Ratisbona (Friedrich Pustet, 1862), inspeccionado directamente el 2026-12-26 en p. 414 (LF 59231-59315: Introito Sacerdotes Dei, Collecta Deus, qui animae famuli tui Gregorii en LF 59248-59256, Secreta y Poscomunión). Base latina directa en dominio público de la traducción propia misal-romano-colecta-12mar."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.1889-tournai-desclee-leo-xiii-recognitum.ia-djvu-ocr-715f57fd"
+loci = ["Die XII Martii: S. Gregorii Papae, Confessoris et Ecclesiae Doctoris, Introito y Collecta (LF 56082-56110)"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1e2fa64e68288f89f1e52927076ec6f28c9bbf68e9feabcb6ed4ba4235d194ce"
+context = "Texto latino en dominio público del Missale Romanum de Tournai (Desclée, Lefebvre & Soc., 1889), inspeccionado directamente el 2026-12-26 en LF 56082-56110 para corroborar la estabilidad textual del formulario del 12 de marzo frente al Hadrianum (p. 24), Ratisbona (1862) y el Breviario (1888)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.martyrologium-romanum.rome-propaganda-fide-1902.ia-djvu-text-a536fca7"
+loci = [
+  "12 de marzo, elogio de san Gregorio Papa y Doctor (p. 36, LF 9299-9301; cabecera 36 MARTIUS en LF 9241)",
+  "3 de septiembre, ordinatio in Summum Pontificem (p. 132, LF 16842-16844; cabecera 132 SEPTEMBER en LF 16833)",
+]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:41317544b690f2a7b48fc64cf64639ae32df4b5976e5cc8461c3c65bb8f1e9e0"
+context = "Texto latino en dominio público del Martyrologium Romanum leonino (Roma: Propaganda Fide, 1902), inspeccionado directamente en separación LF pura el 2026-12-26 en el 12 de marzo (p. 36, LF 9299-9301; advirtiéndose en source-audit.md que la cabecera de la página siguiente en LF 9327 presenta la errata OCR 'MARTIUS 97' por 'MARTIUS 37') y el 3 de septiembre (p. 132, LF 16842-16844)."
+
+[[bindings]]
+source_id = "artifact.gregory-of-tours.historia-francorum.1884-mgh-ss-rer-merov-1-arndt.ia-djvu-text-c3507e0b"
+loci = ["Libro X, cap. 1 (pp. 406-409, LF 31886-32116)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:db2008993ed2e00710fdc4b1c4b3e3e256f7796cfc275965dc6dc4969041e1ea"
+context = "Edición crítica latina en dominio público de W. Arndt (MGH SS rer. Merov. I, Hannover, 1884) de Gregorio de Tours, Historia Francorum X, 1, inspeccionada directamente el 2026-12-26 en pp. 406-409 (LF 31886-32116): testimonio ocular del diácono de Tours en Roma (inundación de 589, peste lues inguinaria, muerte de Pelagio II, 6+1 monasterios, vestidura senatorial, carta interceptada por Germano, Oratio, litania septiformis hacia Santa María la Mayor sin mención de san Miguel, fuga y consagración)."
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-78.latin-migne-pl-78.ia-djvu-ocr-301707e7"
+loci = [
+  "Praefatio in Librum Sacramentorum y carta de Adriano I a Carlomagno (cols. 17-26, LF 967-1020)",
+  "Ad Antiphonarium Praefatio, verso Gregorius praesul y Juan el Diácono Vita II, 6-9 (cols. 649-652, LF 56362-56455)",
+]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6a3bb5db35fdc14ee466c319914ba22c6f18ac2eefe4d3e314365d9748b90237"
+context = "Texto latino en dominio público de Migne Patrologia Latina vol. 78 (edición maurina de los libros litúrgicos gregorianos), inspeccionado directamente el 2026-12-26 en cols. 17-26 (carta de Adriano I a Carlomagno, LF 967-1020) y cols. 649-652 (verso Gregorius praesul en LF 56434-56436 y citas de Juan el Diácono Vita II, 6-9 sobre el Antiphonarium centonem y la schola cantorum en LF 56362-56455)."
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.ass.006.historical-text-6f710d76"
+loci = ["ASS 6 (1870-1871), p. 297, S. C. de Ritos (causa de san Alfonso María de Ligorio, 1871), Benedicto XIV y decreto de Bonifacio VIII de 1298 sobre los cuatro doctores latinos (LF 11774-11794)"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9ec2fbd1ed503f75139727bb23009ba9f0555a4b77549722e9d2611f64163430"
+context = "Texto histórico latino en dominio público de Acta Sanctae Sedis vol. 6 (1870-1871), inspeccionado directamente en separación LF pura el 2026-12-26 en p. 297 (LF 11774-11794): testimonio oficial de la Sagrada Congregación de Ritos sobre la reunión de san Gregorio Magno con Ambrosio, Agustín y Jerónimo en el decreto de Bonifacio VIII de 1298."
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.ass.010.historical-text-8a558d38"
+loci = [
+  "ASS 10 (reed. 1908), p. 343, S. C. de Ritos (causa de san Francisco de Sales, 1877), Bonifacio VIII sobre los cuatro doctores antiguos Gregorio, Agustín, Ambrosio y Jerónimo (LF 12843-12846)",
+  "ASS 10 (reed. 1908), p. 349, Bonifacio VIII Cap. Gloriosus sobre los doctores que disipan las tinieblas del error (LF 13077-13084)",
+  "ASS 10 (reed. 1908), p. 354, Clemente XII Verbo Dei nombrando a Gregorio, Ambrosio, Agustín y Jerónimo (LF 13297-13305)",
+]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:baf90fed23ca65608b28bf702d87586ee7e45f156d8d609e4e60c9c5111d8990"
+context = "Texto histórico latino en dominio público de Acta Sanctae Sedis vol. 10 (1877; reed. 1908), inspeccionado directamente en separación LF pura el 2026-12-26 en p. 343 (LF 12843-12846), p. 349 (LF 13077-13084) y p. 354 (LF 13297-13305) como testigo curial del decreto Gloriosus de Bonifacio VIII (1298) y de la mención oficial de los cuatro doctores antiguos Gregorio, Ambrosio, Agustín y Jerónimo."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.1889-latin-corpus-thomisticum-2026-09-29.sth1050-historical-latin-3e44340c"
+loci = ["I.63.7.sed-contra", "I.63.7.corpus"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5324e89a60d12638ad35a93bfd7e82f871be1a6150ae162c7078b1c00e7e8260"
+context = "Texto latino en dominio público de la Suma de Teología I, q. 63, a. 7, sed contra y corpus (Corpus Thomisticum sobre la edición leonina, LF 1093 y 1095), inspeccionado directamente el 2026-12-26: santo Tomás adopta como más probable la sentencia de san Gregorio (Homilía 34 sobre las cien ovejas) respecto del rango supremo del primer ángel caído."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3001-text-6b983435"
+loci = ["II-II.2.10.objection-1", "II-II.2.10.reply-1"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9a9a90783e88266399f227f4add10bb45a9cf122f0919d11c984d597362fe562"
+context = "Texto latino en dominio público de la Suma de Teología II-II, q. 2, a. 10, obj. 1 y ad 1 (Corpus Thomisticum sobre la edición leonina, LF 177 y 182), inspeccionado directamente el 2026-12-26: santo Tomás discute y precisa la célebre sentencia gregoriana de la Homilía 26 (fides non habet meritum cui humana ratio praebet experimentum)."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.sth4027-text-9c530903"
+loci = ["III.35.7.corpus", "III.35.7.reply-2"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5bd81eb3f07dc6e0607ea429850dfabfd163a1a53af028b7c1e7743218c6e491"
+context = "Texto latino en dominio público de la Suma de Teología III, q. 35, a. 7, corpus y ad 2 (Corpus Thomisticum sobre la edición leonina, LF 378 y 380), inspeccionado directamente el 2026-12-26: santo Tomás cita literalmente la Homilía 8, 1 de san Gregorio sobre Belén como domus panis y el nacimiento de Cristo quasi in alieno."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.de-veritate.1972-latin-corpus-thomisticum-2026-09-29.qdv08-historical-latin-9a86b5fb"
+loci = ["q. 8, a. 4, obj. 8-9, corpus y ad 8-9 (LF 245, 247, 285, 301 y 303: examen y precisión de Dialogi IV y Dialogi II)"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:705c84dc603f1554542b314a45ba58473350abc94dc319d9e90a5c40e59b85a4"
+context = "Texto latino en dominio público de las Quaestiones disputatae de veritate de santo Tomás de Aquino (Corpus Thomisticum), inspeccionado directamente el 2026-12-26 en q. 8, a. 4, obj. 8-9 (LF 245 y 247), corpus (LF 285) y ad 8-9 (LF 301 y 303): santo Tomás examina y precisa las dos sentencias contemplativas de san Gregorio en Diálogos IV (quid est quod non videant ubi videntem omnia vident?) y Diálogos II (animae videnti creatorem angusta est omnis creatura) aducidas en las objeciones 8 y 9, rechazando la conclusión absoluta de que el ángel que contempla a Dios conozca todas las cosas y acotando el sentido de ambas autoridades gregorianas."
+
+[[bindings]]
+source_id = "artifact.benedict-of-nursia.regula-benedicti.latin-wikisource-web-2026-09-05.regula-latin-text"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7437374ba0f7d381913f9581217e7f4d5d89a11a6b9475f572c4f23d2949cc27"
+context = "Texto latino normalizado en dominio público de la Regla de san Benito (sin marcas ni plantillas wiki), consultado directamente el 2026-12-26 como marco contextual del cenobitismo italiano del siglo VI junto a Diálogos II; enlazado bajo role = 'context' sin afirmar que el monasterio de San Andrés en el monte Celio siguiera formalmente la Regla benedictina."
+
+# --- II. Controles históricos y teológicos en inglés SIN citas textuales en español (3 registros) ---
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-12.ccel-web-2026-09-28.ccel-text-7bb1db6e"
+loci = [
+  "Prolegomena de J. Barmby (LF 20973-22764, incl. LF 21034-21035 sobre 27 años lombardos, LF 21587-21615 sobre anglos y Benedicto I/Pelagio II, LF 22421-22517 sobre Focas y 604)",
+  "Regula Pastoralis I.1-5 (LF 22815-23100); II.1, 4-6 (LF 23472-23492, 23658-24099); III Prol., 1 (LF 24699-24834, con panorama de las 36 exhortaciones por pares); IV (LF 28681-28786)",
+  "Selected Epistles I.5 (LF 28964-29070), I.10 (LF 29248-29283, a Bacauda y Agnelo), I.16 (LF 29333-29370), I.25 (LF 29550-29709), I.35 (LF 30060-30085, a Pedro de Terracina), I.36 (LF 30086-30172), I.43-44 (LF 30260-30810), I.47 (LF 30838-30875), I.74 (LF 31351-31418)",
+  "Selected Epistles II.32 (LF 32369-32622), II.46 (LF 32886-33023), II.54 (LF 33509-33665); III.65 (LF 35550-35651); IV.26 (LF 36674-36811), IV.30 (LF 36916-37025)",
+  "Selected Epistles V.8 (LF 37765-37826), V.18-21 (LF 37979-38600, incl. Is 14, 13 en V.18 LF 38047-38068), V.40-43 (LF 38878-39321), V.49 (LF 39375-39398)",
+  "Selected Epistles VI.5 (LF 40105-40191), VI.7 (LF 40243-40275), VI.14-17 (LF 40416-40629), VI.51-59 (LF 41445-41798); VII.33-34 (LF 43529-43728), VII.38 (LF 43756-43783), VII.40 (LF 43821-43908); VIII.5 (LF 44191-44229), VIII.30 (LF 44858-44959)",
+]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f46e21f750c46c8eabc5db09be985f0f6bbee42101c20dcdea2fc47b044e24bd"
+context = "Control histórico, pastoral y epistolar no citado textualmente en español (NPNF II.12, trad. J. Barmby, 1895, dominio público): Regula Pastoralis (I, 1-5; II, 1 y 4-6; III pról. y 1 con sus 36 exhortaciones por pares; IV), Epistulae libros I-VIII en numeración maurina (distinguiéndose I, 10 a Bacauda y Agnelo sobre la sinagoga de Terracina y la prohibición de esclavos cristianos frente a I, 35 a Pedro de Terracina sobre la doble expulsión y la mansedumbre; V, 18 con Is 14, 13 sobre la jactancia de Lucifer frente a VII, 33 sobre el precursor del Anticristo; y la errata 'seven years' en V, 21 LF 38537 frente al cómputo corregido de 27 años de LF 21034) y Prolegomena como portador controlado para textos no archivados localmente. Ninguna cita textual en bloque ni en línea en español procede de esta traducción inglesa."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-13.ccel-web-2026-11-25.ccel-text-02dd51a2"
+loci = [
+  "Nota bibliográfica sobre Ewald-Hartmann MGH (LF 469-509)",
+  "Selected Epistles IX.12 (LF 1278-1398), IX.42-43 (LF 1733-1792), IX.65 (LF 2175-2243), IX.105 (LF 2748-2785)",
+  "Selected Epistles X.35 (LF 4788-4866), X.37 (LF 4937-5005), X.39 (LF 5006-5168)",
+  "Selected Epistles XI.13 (LF 5475-5601), XI.28-29 (LF 5658-5859), XI.54 (LF 6963-7008), XI.61 (LF 7287-7335), XI.64-66 (LF 7427-8183), XI.76 (LF 8380-8440)",
+  "Selected Epistles XII.24 (LF 8628-8741); XIII.31 (LF 9655-9704), XIII.38-39 (LF 9772-9867); XIV.12 (LF 10322-10408)",
+]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:433322775153c5d222ad80af22a06edfafdf8594ac6b3a0c7e90809c1535a021"
+context = "Control epistolar e histórico no citado textualmente en español (NPNF II.13, trad. J. Barmby, 1898, dominio público): Epistulae libros IX-XIV en numeración maurina (liturgia romana en IX, 12; treguas lombardas con Agilulfo y Teodolinda en IX, 42-43, X, 37 y XIV, 12; paganismo rural en IX, 65; cartas sobre imágenes a Sereno en IX, 105 y XI, 13; testimonios patrísticos con Eulogio en X, 35 y 39; Desiderio de Vienne en XI, 54; Clotario II en XI, 61; misión inglesa de 601 con Agustín, Berta, Etelberto y Melito en XI, 28-29, 64-66 y 76; traducción griega de la Regula Pastoralis por Anastasio de Antioquía en XII, 24; cartas a Focas y Leoncia en XIII, 31 y 38-39). Ninguna cita textual en bloque ni en línea en español procede de esta traducción inglesa."
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.moralia-in-iob.2026-10-12-library-of-fathers-lectionarycentral.complete-text-d9f9ed86"
+loci = [
+  "Epistle.1",
+  "Epistle.2",
+  "Epistle.3",
+  "Epistle.4",
+  "Epistle.5",
+  "Preface.2",
+  "14.56.72",
+  "14.56.74",
+  "14.56.77",
+  "30.12",
+  "30.13",
+  "31.45",
+]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b42fc825264b60a3c02967dbd2591ba13a39b3b206e178c6413996da51f596d0"
+context = "Control autobiográfico, exegético y moral no citado textualmente en español (Oxford Library of the Fathers, 1844-1850, dominio público), inspeccionado directamente el 2026-12-26 en la Epístola dedicatoria a san Leandro (Epistle.1-5, LF 506-728), el Prefacio (Preface.2, LF 1-90), los libros I-XVI (en especial el debate sobre la resurrección palpable con Eutiquio en 14.56.72, 74 y 77, LF 23215-23317), el parto doliente del predicador (XXX, 12-13, LF 47564-47615) y la soberbia y los siete vicios capitales (XXXI, 45, LF 50296-50350). Ninguna cita textual en bloque ni en línea en español procede de esta traducción inglesa."
+
+# --- III. Obras registradas únicamente en estado cataloged (3 registros, sin fingerprint) ---
+
+[[bindings]]
+source_id = "work.gregory-the-great.dialogi"
+loci = ["Libro II (salvo II, 33-34 verificado en latín en Breviario 1888), Libro III, 33 y Libro IV, 55/57 sobre el monje Justo"]
+role = "context"
+states = ["cataloged"]
+context = "Identidad catalogada sin edición completa local de los Diálogos de san Gregorio Magno (593-594). Mientras II, 33-34 (san Benito y santa Escolástica) se verifica en latín directo en el Breviario Romano de 1888 y dos máximas de II y IV en santo Tomás (De veritate q. 8, a. 4), el resto —incluido IV, 55 (IV, 57) sobre el monje Justo— se cita estrictamente en su techo de referencia mediante NPNF II.12 y referencias cruzadas de PL 76."
+
+[[bindings]]
+source_id = "work.bede.historia-ecclesiastica-gentis-anglorum"
+loci = ["I, 23-32 (misión inglesa) y II, 1 (semblanza de Gregorio, Non Angli, epitafio y discrepancia DCV/605 frente a 604)"]
+role = "reception"
+states = ["cataloged"]
+context = "Identidad catalogada sin edición local de la Historia Ecclesiastica Gentis Anglorum de san Beda el Venerable (731). Citada estrictamente en su techo de referencia mediante los Prolegomena y notas de J. Barmby (NPNF II.12-13) y el eco litúrgico en el Breviario Romano de 1888 (Lectio V, LF 69958-69960)."
+
+[[bindings]]
+source_id = "work.catholic-church.calendarium-romanum-generale"
+loci = ["3 de septiembre (memoria obligatoria de san Gregorio Magno, papa y doctor de la Iglesia, reforma de 1969 / edición típica de 2002)"]
+role = "reception"
+states = ["cataloged"]
+context = "Identidad catalogada del Calendario Romano General posconciliar (reforma de 1969; editio typica tertia, 2002), corroborada en el índice de postconciliar/propers.yaml (pc-09-03) para el traslado de la memoria obligatoria del 12 de marzo al 3 de septiembre. No se reproducen oraciones propias restringidas."

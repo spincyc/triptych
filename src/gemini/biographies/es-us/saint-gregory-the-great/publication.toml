@@ -1,0 +1,32 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "biography-v1"
+
+[document.main]
+pdftitle = "San Gregorio Magno, papa: monje, pastor y cónsul de Dios"
+pdfsubject = "Biografía histórica del papa san Gregorio Magno elaborada a partir de las fuentes"
+title = "San Gregorio Magno, papa"
+subtitle = "Monje, pastor y cónsul de Dios"
+kind-line = "Biografía histórica a partir de las fuentes"
+series-line = "Triptych. Estudios elaborados con IA sobre la fe, el culto y el derecho católicos"
+body = [
+  "sections/00-cuestion",
+  "sections/10-roma-y-familia",
+  "sections/20-conversion-y-constantinopla",
+  "sections/30-inundacion-peste-y-eleccion",
+  "sections/40-regula-pastoralis",
+  "sections/50-pastor-y-estadista",
+  "sections/60-mision-a-los-anglos",
+  "sections/70-exegeta-predicador-y-hagiografo",
+  "sections/80-liturgia-y-canto",
+  "sections/90-muerte-y-recepcion",
+  "sections/100-auditoria-de-tradiciones",
+  "sections/110-conclusion",
+]
+appendix = [
+  { source = "sections/120-alcance-cronologia-y-evidencia", roles = ["scope-appendix", "chronology-display"] },
+  { source = "sections/130-referencias", roles = ["references"] },
+]
