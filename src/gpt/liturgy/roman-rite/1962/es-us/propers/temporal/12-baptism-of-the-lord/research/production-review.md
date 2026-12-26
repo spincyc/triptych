@@ -214,3 +214,101 @@ a 11 min 12 s, sin cronometraje humano. Se releyó en silencio el paso
 del testimonio de Juan sobre quién bautiza a la invitación a escuchar
 al agraviado. Pasaron las comprobaciones de componentes, generación,
 procedencia, lengua, estilo, citas y restricciones de reproducción.
+
+## Revisión del estudio extenso · author-study-0002
+
+26 de diciembre de 2026. **Extensión.** 6705 palabras de exposición
+con el mismo criterio de recuento. Introducción 304, comentario 2350,
+reconocimiento 1934, dones 1921, comparación 196.
+
+**Cotejo y relectura.** Se conservaron los dos cambios que requieren
+una nueva revisión independiente (STALE-STUDY-REVIEW). En Mt 2, 12,
+tanto en Torres Amat como en la Clementina (fuentes 22 y 25),
+el aviso en sueños prohíbe volver a Herodes. Los Magos regresan
+a su tierra por otro camino. Se releyó la homilía X de san Gregorio
+(fuente 44). En el apartado 3 recuerda el aviso y en el 7 se fija
+en el regreso para explicar cómo volver al paraíso por la obediencia.
+
+En la versión española del tratado V de san Agustín (fuente 35)
+se comprobaron los nombres de los dos traductores. Conforme a las
+condiciones de enlace de www.augustinus.it, las referencias remiten
+a la página de inicio e indican el tratado. La cita del apartado 6
+sigue siendo traducción propia del latín. Se mantienen los límites
+de la investigación.
+
+**Comprobaciones.** La entrada y la cronología estaban al día.
+Pasaron el esquema de contenido de las tres ediciones, los componentes
+del estudio en modo `research`, la declaración web y los datos de
+generación, incluida su correspondencia con la ejecución. Pasaron
+`spanish-verb-forms`, `english-leakage`, `citation-format`,
+`quotation-sources`, `references-used` y `section-references`.
+
+La conversión aislada de `author-study-0002/web-probe` con Pandoc
+3.11 y Python Markdown 3.11.4 conservó los dos cambios y las once
+anclas de los propios. SHA-256 del archivo Markdown
+`7b38e9c5c584d50e5f361c8397f6aabb07c5fe82faaa71234cf2946ca88e11ad`.
+No se hizo prueba impresa. Queda pendiente la revisión independiente.
+
+## Revisión de la síntesis · derive-synthesis-0002
+
+26 de diciembre de 2026. **Extensión.** Se contaron de nuevo 3329
+palabras de exposición con el mismo criterio, 715 en los temas y
+2614 en el comentario. Se conserva íntegra la síntesis.
+
+**Cotejo y relectura.** En Mt 2, 12 (fuentes 22 y 25) el aviso se
+refiere a Herodes. San Gregorio recuerda ese aviso en la homilía X, 3
+(fuente 44). La síntesis sigue el apartado 7, donde explica el regreso
+por otro camino y la vuelta al paraíso. En el tratado V de san Agustín
+se cotejó el pasaje sobre el ministerio y la potestad con el latín
+(fuente 37, apartado 6). La síntesis remite a esa edición. El enlace
+a la versión española solo aparece en el estudio extenso.
+
+En Jn 1, 31. 33, aun sin los títulos, se distingue cuándo reconoció
+Juan a Jesús, según Crisóstomo, de lo que supo por la señal, según
+Agustín. Para quien duda a causa del pecado del ministro importa saber
+que Cristo conserva la potestad de bautizar. Se cotejaron también las
+citas de Crisóstomo, Tomás y Gregorio (fuentes 38, 39 y 44).
+
+**Comprobaciones.** La entrada y la página de cronología estaban al
+día. Pasaron el esquema de contenido de las tres ediciones, los
+componentes de la síntesis y los datos de generación, incluida su
+correspondencia con la ejecución. Pasaron las ocho pruebas de texto
+de la primera versión, con cuatro citas en bloque y diez entradas de
+referencias. No se produjo prueba impresa. Queda pendiente la revisión
+independiente.
+
+## Homilía · derive-homily-0002
+
+26 de diciembre de 2026. Para una asamblea parroquial hispana de adultos
+en los Estados Unidos. Se conservan el texto y la nota. El nuevo recuento
+da 1457 palabras de predicación. A 130–140 palabras por minuto se estiman
+de 10 min 24 s a 11 min 12 s, sin cronometraje humano.
+
+**Cotejo.** Se releyeron el estudio y la síntesis en español. La
+homilía se detiene en la adoración y la entrega de los
+dones (Mt 2, 2. 11), antes del aviso sobre Herodes (v. 12). La nota
+remite al texto latino
+de san Agustín en Sophia Scriptura (fuente 37). El cambio de enlace
+a la versión española afecta solo al estudio extenso. Se releyó el
+tratado V, en particular los apartados 2-3, 6-11, 13 y 15-18. En el
+15, el agua pasa por el canal de piedra y fecunda el huerto. En el
+18, Agustín explica por qué Jn 4, 1-2 atribuye el bautismo a Jesús
+y a sus discípulos.
+
+**Relectura en silencio.** En la segunda interpretación, Jn 1, 33
+permite responder a la pregunta del ahijado. Al describir la señal,
+Dios le dice a Juan quién bautiza en el Espíritu Santo. La confianza
+en el bautismo recibido de Cristo permite escuchar a quien sufrió
+daño sin interrumpirlo para defender al ministro. Se cotejaron
+Is 60, 4-6. 19-20 y las oraciones de la Misa (nn. 287, 293 y 295).
+La petición de renovación interior adquiere aquí un sentido concreto
+al recordar que Jerusalén ve acercarse a sus hijos antes de que le
+hablen del oro. Se comparó la invitación con las de las homilías
+españolas 09, 10, 11 y 13.
+
+**Comprobaciones.** La entrada generada estaba al día. Pasaron el
+esquema de contenido de las tres ediciones, los componentes de la
+homilía, los datos de generación y su correspondencia con la ejecución.
+Se comprobaron la lengua, el estilo, las citas y las restricciones de
+reproducción. Las tres referencias tienen uso en el texto. No se hizo
+prueba impresa. Queda pendiente la revisión independiente.
