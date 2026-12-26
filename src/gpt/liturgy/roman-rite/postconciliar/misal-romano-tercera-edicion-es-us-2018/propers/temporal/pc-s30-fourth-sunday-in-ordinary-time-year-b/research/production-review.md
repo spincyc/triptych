@@ -115,3 +115,7 @@ dependencias, el catálogo definitivo y los inventarios, la conversión de
 las tres salidas con `web-edition check --leaf`, las trece familias de datos
 del sitio y la actualización y comprobación de las autorizaciones. Esta
 actuación local no acredita el despliegue del sitio.
+
+## Revisión de diciembre, 2026-12-26
+
+El dictamen de esta revisión se conserva en `workflows/reviews/gpt-winter-handbooks-2026-12-26/guides/p30es.md`.
