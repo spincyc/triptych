@@ -1,0 +1,473 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "prayers-mexico-1561-1585-2026-12-26",
+  "title": "The Missal of Mexico City in 1561 and the provincial council of 1585",
+  "lane": "mexico-1561-1585",
+  "side": "western",
+  "checked_on": "2026-12-26",
+  "reviewed_on": "2026-12-26",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/global-mission-regional-2026-11.json",
+  "coverage_rows": [
+    "roman-curial"
+  ],
+  "uses": [
+    {
+      "use": "Roman books in New Spain",
+      "disposition": "Compare selected prayers and directions with Milan 1474, then separate the local printing from the provincial norm of 1585."
+    }
+  ],
+  "searches": [
+    "Missale Romanum Ordinarium, Mexico 1561, Antonio de Espinosa, Huntington 32667, JCB, printed copies and English translation",
+    "Lippe Missale Romanum Mediolani 1474 volumes I and II, key 61, ordinary comparisons and Masses for the dead",
+    "Concilium Mexicanum Provinciale III, book III title XV in the 1770 printing. OCR as finding aid, images checked for cited provisions."
+  ],
+  "versions": [
+    {
+      "id": "global-mission-regional-2026-11:mexico-espinosa-1561",
+      "label": "1561 Mexico City Missale Romanum Ordinarium (Espinosa)",
+      "date_label": "September 1561 printing",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Antonio de Espinosa, Mexico City, September 1561, John Carter Brown Library copy (missaleromanumor00cath)",
+      "witness_ids": [
+        "western:mexico-espinosa-1561"
+      ]
+    },
+    {
+      "id": "global-mission-regional-2026-11:mexico-council-1585",
+      "label": "1585 Third Provincial Council of Mexico on the Tridentine books",
+      "date_label": "Council in 1585, Roman confirmation on 27 October 1589, printed in 1622 and 1770",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Concilium Mexicanum Provinciale III (1585), Lib. III, Tit. XV, § I (printed Mexico 1622; Lorenzana edition Mexico 1770, IA bub_gb_TBMUtNauo8MC)",
+      "witness_ids": []
+    },
+    {
+      "id": "roman-stages-1474",
+      "label": "Printed Roman-curial missal",
+      "date_label": "1474",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Milan 1474, Ambrosiana S.Q.N.III.14 as described in Lippe 1899",
+      "witness_ids": [
+        "western:roman-1474"
+      ],
+      "text_binding": "native-book:roman-1474-ordo-missae"
+    },
+    {
+      "id": "roman-stages-1570",
+      "label": "Roman Missal revised under Pius V",
+      "date_label": "1570",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Rome 1570, heirs of Bartolomeo Faletti, Joannes Variscus and associates; original Dominican Digital Library copy, read",
+      "witness_ids": [
+        "western:roman-1570-rome-faletti-varisco"
+      ]
+    }
+  ],
+  "review_files": {
+    "packet_sha256": "f6e6e75ac268b4408fadc51606eb5e3418d173308cc6bb97d9af7998ea59ad8b",
+    "cold_review_sha256": "cc918b6b3daffe5f78b0bb9363db2150aacc435d00f2419860a1530520d12d5a"
+  },
+  "independent_review": "Independent inspection of the reported loci distinguished the copy at the John Carter Brown Library from the Huntington copy used for the colophon report. The heading on f. 128v names feasts and octave of Francis. The stigmata occur in the prayer. Preserved the printed misnumbering 319 for 309 and corrected the council reference to the 1770 edition pp. 232–234. The 56 contrasts do not identify the model used by Espinosa.",
+  "placements": [
+    {
+      "transition": "global-mission-regional-2026-11:curial1474-to-mexico1561",
+      "evidence_level": "text-collated",
+      "change_count": 56,
+      "parts": {
+        "foot": 2,
+        "gloria": 3,
+        "gospel": 1,
+        "creed": 2,
+        "offertory": 5,
+        "canon": 10,
+        "preface": 7,
+        "music": 2,
+        "sanctus": 1,
+        "pater": 2,
+        "fraction": 3,
+        "agnus": 1,
+        "peace": 1,
+        "communion": 5,
+        "end": 5,
+        "feasts": 4,
+        "dead": 2
+      }
+    },
+    {
+      "transition": "global-mission-regional-2026-11:roman1570-to-mexico1585",
+      "evidence_level": "primary-description",
+      "change_count": 0,
+      "parts": {}
+    },
+    {
+      "transition": "global-mission-regional-2026-11:mexico1561-to-mexico1585",
+      "evidence_level": "primary-description",
+      "change_count": 1,
+      "parts": {
+        "book": 1
+      }
+    }
+  ],
+  "remaining_gaps": [
+    {
+      "id": "global-mission-regional-2026-11:gap-new-spain-missals",
+      "missing": "The exemplar used in 1561, differences between surviving copies, the rest of the proper cycle, calendar and melodies, evidence of local use before and after the 1585 council and the colonial collections of proper Masses."
+    }
+  ],
+  "unexamined": [
+    "The remaining missal, full preliminaries, damaged or absent leaves, provenance of manuscript additions, full calendar, other propers, melodies, full English translation. No matching period English issue identified in targeted search.",
+    "Physical copies and printed donors, including complete Seville or Venetian Missals and the NYPL copy. The Huntington catalogue was consulted, no interior page collation.",
+    "Original commission instrument, complete census of imprints, local observance, council 1585 manuscripts or 1622 printing."
+  ],
+  "storage": "Retain bibliographic metadata, image or page locators, findings and checksums here. New research copies and review packets are temporary. Previously registered sources and transcriptions retain their own storage and rights records. No new right to distribute images or texts is inferred.",
+  "acquisitions": [
+    {
+      "id": "global-mission-regional-2026-11:mexico1561-jcb",
+      "title": "Missale Romanum Ordinarium (Mexico City, Antonio de Espinosa, September 1561), John Carter Brown Library copy",
+      "url": "https://archive.org/details/missaleromanumor00cath",
+      "inspection": "Read the catalogue record and page images of the close of Holy Saturday, general rules, Ordinary, prefaces, Canon, Easter and Masses for the dead (ff. 120v–142v and 307r–309r, images n219–263 and n592–596). Checked the damaged final leaf (n638–639). The image numbers below follow the scan from n0.",
+      "status": "inspected",
+      "limitations": "The copy lacks its original title, preliminaries, several early leaves and the lower half of f. 330. The catalogue transcribes the colophon. The date is lost on the scanned leaf. The catalogue reports a pasted correction on f. 131v. The scan shows two successive leaves numbered 136 and a leaf numbered 137 after 138. Citations retain the printed numbers and identify the images.",
+      "inspected_url": "https://archive.org/download/missaleromanumor00cath/missaleromanumor00cath.pdf",
+      "sha256": "aaa4055976c2a5e265a3acebc9413e37cd8447427494dac5fe2ebe771a298068",
+      "extent": "PDF pp. 220–264, 593–597 and 639–640 (n219–263, n592–596, n638–639). Inspected on rendered pages and direct IA JPEGs. F. 136r at n250 and n252, 138r at n254, 137r at n256, 140r at n258, 141r at n260.",
+      "disposition": "Evidence in stage dossier, no scan or transcript copied into the repo"
+    },
+    {
+      "id": "global-mission-regional-2026-11:mexico1561-huntington",
+      "title": "The Huntington, Missale Romanum Ordinarium, copy 32667",
+      "url": "https://www.huntington.org/collections/lib-32667",
+      "inspection": "Read the catalogue entry, including its transcription of the colophon in the notes, for the place, printer, date and use.",
+      "status": "inspected",
+      "limitations": "The Huntington copy itself remains to be compared with the John Carter Brown copy.",
+      "inspected_url": "https://www.huntington.org/collections/lib-32667",
+      "extent": "Catalogue Notes and imprint, web.run page text lines 28–40. Curl returned 429, no complete bytes for hash.",
+      "disposition": "Evidence in stage dossier, no scan or transcript copied into the repo"
+    },
+    {
+      "id": "global-mission-regional-2026-11:mexico1561-wright",
+      "title": "John Wright, Early Prayer Books of America (1896)",
+      "url": "https://archive.org/details/earlyprayerbooks00wrigiala",
+      "inspection": "Read the frontispiece with its reproduction of the 1561 title and the facing title page (PDF pp. 6–7).",
+      "status": "inspected",
+      "limitations": "The caption is an early bibliographical claim to priority. This comparison does not independently survey all earlier American imprints.",
+      "inspected_url": "https://archive.org/download/earlyprayerbooks00wrigiala/earlyprayerbooks00wrigiala.pdf",
+      "sha256": "2b61ee015e7bf584f91c96c45b0aa144bfe605c986525177b25b69f0bb65783d",
+      "extent": "PDF pp. 6–7.",
+      "disposition": "Evidence in stage dossier, no scan or transcript copied into the repo"
+    },
+    {
+      "id": "global-mission-regional-2026-11:mexico1561-perez-ruiz",
+      "title": "Bárbara Pérez Ruiz, Impresos litúrgico-musicales mexicanos del siglo XVI, Resonancias 23, no. 45 (2019), pp. 13–60",
+      "url": "https://resonancias.uc.cl/index.php/resonancias/article/download/109911/78258/364849",
+      "inspection": "Read p. 19, item 3, illustration 3 and notes 11–13 for the commission, colophon and known copies.",
+      "status": "inspected",
+      "limitations": "The attribution of the commission rests here on Pérez Ruiz. The cited archival record and the account by Carreño have not been checked independently. The list of copies is dated to this study.",
+      "inspected_url": "https://resonancias.uc.cl/index.php/resonancias/article/download/109911/78258/364849",
+      "sha256": "1c330a9f0d3d44eb72578002dadd8f6d8447385144cc91add24bd10bb535771d",
+      "extent": "Printed p. 19 (PDF p. 7), item 3, illustration 3 and notes 11–13.",
+      "disposition": "Evidence in stage dossier, no scan or transcript copied into the repo"
+    },
+    {
+      "id": "global-mission-regional-2026-11:mexico1561-lippe-i",
+      "title": "Robert Lippe, ed., Missale Romanum Mediolani, 1474, vol. I (London, 1899)",
+      "url": "https://archive.org/details/missaleromanumme01cath",
+      "inspection": "Read the preface, introduction pp. vii–ix, pp. 1, 193–214, 483–486 and 502, and plate I in the scanned edition. Compared Milan's Holy Saturday, Ordinary, Canon, Easter and Masses for the dead with the Mexico City print.",
+      "status": "inspected",
+      "limitations": "Lippe presents Milan 1474 through an edition. His introduction distinguishes supplied signs from manuscript additions. Gaps in the setting of chant and short cues in the text cannot establish what the celebrant sang or said.",
+      "inspected_url": "https://archive.org/download/missaleromanumme01cath/missaleromanumme01cath.pdf",
+      "sha256": "c6e1420df4a5345c25cc4371ddc7c09f3dc3117a6d6b27ab2d77e9e1113cc5b2",
+      "extent": "PDF pp. 11, 13–15, 35, 227–248, 517–520, 536, 538–539. Text pages numbered 1–502 map to PDF p. +34.",
+      "disposition": "Evidence in stage dossier, no scan or transcript copied into the repo"
+    },
+    {
+      "id": "global-mission-regional-2026-11:mexico1561-lippe-ii",
+      "title": "Robert Lippe, ed., Missale Romanum Mediolani, 1474, vol. II (London, 1907)",
+      "url": "https://archive.org/details/missaleromanumme02cath",
+      "inspection": "Read the key on p. v, the apparatus on pp. 98–117 and the variants on p. 293 in the scan. Checked which European printings Lippe associates with parallels to the Mexican readings.",
+      "status": "inspected",
+      "limitations": "Siglum 61 is the Venice 1561 printing by Io. Variscus. Lippe supplies no collation of Mexico City 1561. His notes on pp. 98 and 117 limit the comparison with the Antwerp 1574 Missal across the Ordinary and Canon.",
+      "inspected_url": "https://archive.org/download/missaleromanumme02cath/missaleromanumme02cath.pdf",
+      "sha256": "ec4c43869c93debe59acc7a0feed165fa35a652a706978f6d061c9a06b1aa35a",
+      "extent": "PDF pp. 7, 9, 110–129, 305. Printed p. v and pp. 98–117, 293. The Ordo apparatus excludes P74. Venice 1561 is 61.",
+      "disposition": "Evidence in stage dossier, no scan or transcript copied into the repo"
+    },
+    {
+      "id": "global-mission-regional-2026-11:mexico-council-1585-lorenzana1770",
+      "title": "Concilium Mexicanum Provinciale III celebratum Mexici anno 1585 ... confirmatum Romae die 27 Octobris anno 1589 ... editum Mexici anno 1622 (ed. F. A. de Lorenzana, Mexico: Hogal, 1770)",
+      "url": "https://archive.org/details/bub_gb_TBMUtNauo8MC",
+      "inspection": "Read the title page and book III, title XV, §§ I–III on pp. 232–234 of the 1770 edition as page images (PDF pp. 5 and 246–248).",
+      "status": "inspected",
+      "limitations": "The text is that of the 1770 printing. The 1585 acts and 1622 printing have not been collated with it.",
+      "inspected_url": "https://archive.org/download/bub_gb_TBMUtNauo8MC/bub_gb_TBMUtNauo8MC.pdf",
+      "sha256": "47f97f56709d57df8c91b894c9a0788a007209d718025a3ecf4a061156727ea3",
+      "extent": "PDF p. 5 and pp. 246–248 (printed pp. 232–234). Reject old printed pp. 292–293 as a wrong locus.",
+      "disposition": "Evidence in stage dossier, no scan or transcript copied into the repo"
+    },
+    {
+      "inspected_url": "https://archive.org/metadata/missaleromanumor00cath",
+      "sha256": "05980491de8d282290f7bb92f1ceeb4f960c1434e250d948ad73966f9b2b0dea",
+      "extent": "metadata.description",
+      "disposition": "Catalogue evidence for loss of lower half of final leaf and other copy conditions."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumor00cath/page/n221_w700.jpg",
+      "sha256": "9540f234003cbb8899a5b97fce00d1f1986ab93fc84698e91591516f02f27f24",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumor00cath/page/n222_w700.jpg",
+      "sha256": "df4fea3d2f69509f22dd902ea5ef5138178cf55870ac5bf374ec5c972dd47820",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumor00cath/page/n223_w700.jpg",
+      "sha256": "c2004d56786ad9f564c94111ccd1f6be7636424201efa427d9b937ab9e0c3fe3",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumor00cath/page/n224_w700.jpg",
+      "sha256": "e01788ec49e54cf404db060dbf3e385bac55fa47110e27d1aee9e5809ab217e7",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumor00cath/page/n225_w700.jpg",
+      "sha256": "211faf8eb5bdd1fc997eb7b2c937581387f8d199ed871230d69d70729b600aef",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumor00cath/page/n226_w700.jpg",
+      "sha256": "6cd47951a2cec5f267e369583986458b02026b1a364616358c689159b6c96058",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumor00cath/page/n227_w700.jpg",
+      "sha256": "43fc9cf5c1bf6deb8019faffb4c5ca94b6e07e45a468ad1d9571bd20e98bf5de",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumor00cath/page/n246_w700.jpg",
+      "sha256": "b89c25440a70c6f6516f7366b8c952b491ffa97eaa1c02db8ec5c30dc46bce40",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumor00cath/page/n247_w700.jpg",
+      "sha256": "ef88592bdf9c999503ee50f15537d8083a7a8ac9e348aa95573f210fa1767c19",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumor00cath/page/n248_w700.jpg",
+      "sha256": "85ad1f0a479132ee39d2285210efee75acf0c2ef8431f14a06b3ebb59c06015e",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumor00cath/page/n249_w700.jpg",
+      "sha256": "44a7155b4b67b126428849cb006c96f028839b52f0c65cb5a33212ab833908a4",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumor00cath/page/n250_w700.jpg",
+      "sha256": "789b79b1ddc0b560f58d848cc1d472f1484cbf1dfb0472a84a8c9e749d7fde67",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumor00cath/page/n251_w700.jpg",
+      "sha256": "85e60fa4240f4e0ab14b7beffe3b6e266a4de427f36f1a651064f84235815898",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumor00cath/page/n252_w700.jpg",
+      "sha256": "ed723893295b67cd356dc837e4b6e7aaf6f3a6824a595154379a37e567fd9923",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumor00cath/page/n253_w700.jpg",
+      "sha256": "c2f76e011a3b72f6be10f8141209812c0cdc749f7a2750778ca84001332679a1",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumor00cath/page/n254_w700.jpg",
+      "sha256": "9c5838e99d8adfd5e08641da8bcb67a0faf78252d3cd4dde4671d5ceab5a4e11",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumor00cath/page/n255_w700.jpg",
+      "sha256": "c434a880bbae865d13e7bfc643f971f76754ace4a4de02b10cccd4b1feac5d46",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumor00cath/page/n256_w700.jpg",
+      "sha256": "a348345b8f196fbc9a39a5d775b6ab6d3d6453b7b9a8c46751bc935740ef1088",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumor00cath/page/n257_w700.jpg",
+      "sha256": "3c1223cbbecf1850bc334505f5ebd58954ae7d5315bd718f37b9aba4a5982e87",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumor00cath/page/n258_w700.jpg",
+      "sha256": "e1eeb601d7fd708781c63965970c9ef945fff5b2a644d3efcf762df6c2992fc1",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumor00cath/page/n259_w700.jpg",
+      "sha256": "4c926001dd06bac0c8ada35b19f52f1df9e96bf7ecfee87309fd0ec0911c88db",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumor00cath/page/n260_w700.jpg",
+      "sha256": "ae8d9ae6fe0840f3f9abf4c4c8e9898cfd9d1f19f6c26fec52c502a49ce7cb26",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme02cath/page/n109_w650.jpg",
+      "sha256": "c0c91a8549e9ecfeda8dc3fa3b9e261e0c4617bcd7d50b9fdb135947c7be51ca",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme02cath/page/n110_w650.jpg",
+      "sha256": "bbaab72707ae6ea99e684581da1bdb55add362a36e6b94c177faa4b9870dba3a",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme02cath/page/n111_w650.jpg",
+      "sha256": "b1e7c35617a27bc948b5cc7c34c012b33f59ad09399253c457945f123c228ef3",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme02cath/page/n112_w650.jpg",
+      "sha256": "ad8a48916481e2b4af6404de265ac028ab6c3a8df5c9ead2236b3a2c63b9e3a8",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme02cath/page/n113_w650.jpg",
+      "sha256": "5ef744448422ff93ab4e7f919100fb497574ce181856db9f6f7705c35bf3d9d5",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme02cath/page/n114_w650.jpg",
+      "sha256": "f40aa9c182ea0670dd5b02d24cdf3e7670b8afb67f6c866beb87629f38190329",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme02cath/page/n115_w650.jpg",
+      "sha256": "d0fa5075ed0544ede1f4fb6460de408d50bb6639548734e8f86465fbdd560602",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme02cath/page/n116_w650.jpg",
+      "sha256": "874aac0c01c6c9bed0a3d42a67eb956056f302a87413299e74a524cc8d8f3817",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme02cath/page/n117_w650.jpg",
+      "sha256": "3bdbbf69b47b4b8d96b46fbd1a713fd872f60ba64043f85a17d566d880f7a51f",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme02cath/page/n118_w650.jpg",
+      "sha256": "e1b0d5540f15f1aebdfa979b0aca7387ebfb2b22bee5373389996418208da4ea",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme02cath/page/n8_w650.jpg",
+      "sha256": "0076136a594b2ed5250de968cf4beb64e584c8dde4db357b2179fe206f5d3e5d",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme01cath/page/n228_w650.jpg",
+      "sha256": "44972ebcbf097c28b27325cca4d5d4af158645f8b787c025b3d6767d77f666a9",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme01cath/page/n229_w650.jpg",
+      "sha256": "2f3c6d64e5ec641fe6512d4fcea5cbc1114f61cf14d15779147291ff8ad54ad9",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme01cath/page/n230_w650.jpg",
+      "sha256": "7082c0906b8d509ab75c0b83812ce35a30c85b447ce50cd95617a74822ffae19",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme01cath/page/n231_w650.jpg",
+      "sha256": "2c3dd067bd9107cdae3885611fec30aa8ff8928b2dde774b3070e5efe7908c27",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme01cath/page/n232_w650.jpg",
+      "sha256": "59cd9d4e66f51b28930c553f40d5cf173b45f7fa3b9978854794e4d4cadf110f",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme01cath/page/n233_w650.jpg",
+      "sha256": "c1fafd26ab17b76a52eab816e199a545fe15ecc506f85dc5343d4f0745442ab5",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme01cath/page/n234_w650.jpg",
+      "sha256": "51a90987c2dde323924d87c9f504c5d4bd2fc94b731d2fc30d1ec4d88702c92c",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme01cath/page/n235_w650.jpg",
+      "sha256": "0f72d8a2b820cb1a5a36b02083a6c5562f999092ef35acda7a66b74a52589768",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme01cath/page/n236_w650.jpg",
+      "sha256": "6ae81ef5a847573fd77ebf18b61868cb8bb573ac0f1655414f8b1dfebd527a31",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme01cath/page/n237_w650.jpg",
+      "sha256": "c44f37f6897828adf717ca3dc56691fbd360b3c2593b3950f65b37fb1378b0df",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme01cath/page/n238_w650.jpg",
+      "sha256": "99ed31b339192594e898b306fea8f101e5edd14b7e5e930c3036d81145c0c44b",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme01cath/page/n239_w650.jpg",
+      "sha256": "18a16a4ce02d53ae324f634e55e30a7beb448ed0f80d276eeccd499cc98c1cca",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme01cath/page/n240_w650.jpg",
+      "sha256": "ad70d00e4c7f11e0fc8ebd8e6f0c451b08dbc02a1a157aed4787baa80bb3f063",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme01cath/page/n241_w650.jpg",
+      "sha256": "4617b6c020f9d914228d58a7c3507a4765e2990aab59ae734db9fb32a035dea8",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme01cath/page/n242_w650.jpg",
+      "sha256": "f45823f42f36cb7713521bfaacc3e74c1ad8be50b966cd8303f09c19a1a167a5",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme01cath/page/n243_w650.jpg",
+      "sha256": "afb6269762e50beb1565f558e61d156e59ab37b959e78684702d464878c0624d",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme01cath/page/n244_w650.jpg",
+      "sha256": "965b71aae5076fd49de02118732f588855e06de3737bf1ac00bacf44ad4d72e8",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme01cath/page/n8_w650.jpg",
+      "sha256": "8ebc35cda889830a4e6ad3ecf5afd0798efbd1a5c25a90be427363a7fd6e0658",
+      "status": "direct JPEG retrieval, derivative of scanned item. Reviewed extents given at book level, no separate witness."
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "prayers-roman-1962-1970-2026-12-26",
+  "title": "Changes to the Roman Order and Communion, 1962–1970",
+  "lane": "roman-1962-1970",
+  "side": "western",
+  "checked_on": "2026-12-26",
+  "reviewed_on": "2026-12-26",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/roman.json",
+  "coverage_rows": [
+    "roman-modern"
+  ],
+  "uses": [
+    {
+      "use": "Roman Order of Mass",
+      "disposition": "Separate publication, approval, effective dates and permissions in the successive decrees, booklets and accounts of the Order."
+    }
+  ],
+  "searches": [
+    "Searched web for 1969 Order, Latin booklet, 1969 and 1970 IGMR and private preparation, official Vatican issues, bibliographic records and contemporary index. No justification to claim an exhaustive search of holdings. No reproduction, access circumvention, physical requests, translated prayer texts or new ancestral links to text bindings."
+  ],
+  "versions": [
+    {
+      "id": "roman-stages-1962-june",
+      "label": "Typical missal with new rubrical code",
+      "date_label": "23 June 1962 typical declaration",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "The typical book of June 1962, known from its decree; its text is kept in the available Vatican facsimile, which includes a later change",
+      "witness_ids": []
+    },
+    {
+      "id": "roman-stages-1965-ordo",
+      "label": "Revised Order and rubrical corpus",
+      "date_label": "27 January 1965 approval",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Vatican 1965 Ordo Missae, Ritus servandus and De defectibus",
+      "witness_ids": [
+        "western:roman-ordo-1965"
+      ]
+    },
+    {
+      "id": "roman-stages-1967-variationes",
+      "label": "Further changes to the Order of Mass",
+      "date_label": "29 June 1967 effective; decree 18 May",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Vatican 1967 Variationes and official Notitiae synopsis",
+      "witness_ids": [
+        "western:roman-variationes-1967"
+      ]
+    },
+    {
+      "id": "roman-stages-1968-preces",
+      "label": "Three additional Eucharistic Prayers and prefaces",
+      "date_label": "Permitted from 15 August 1968 by decree of 23 May",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Preces eucharisticae et praefationes, evidenced by Notitiae 40",
+      "witness_ids": [
+        "western:roman-preces-1968"
+      ]
+    },
+    {
+      "id": "roman-stages-1969-1970",
+      "label": "Reformed Order and first complete typical missal",
+      "date_label": "1970 complete typical missal; 1969 Order and reform separately dated",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Ordo Missae 1969 and Missale Romanum editio typica 1970; complementary publications in one reform state",
+      "witness_ids": []
+    },
+    {
+      "id": "roman-stages-1964-communion",
+      "label": "New formula for distributing Communion",
+      "date_label": "Decree of 25 April 1964, obligatory from Pentecost Sunday 1964",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Sacred Congregation of Rites, decree III, AAS 56 (1964), pp. 337–338",
+      "witness_ids": []
+    },
+    {
+      "id": "roman-stages-1964-inter-oecumenici",
+      "label": "First Instruction implementing Sacrosanctum Concilium (Inter Oecumenici)",
+      "date_label": "26 September 1964 instruction; effective 7 March 1965",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "SRC & Consilium, Instruction Inter Oecumenici (26 September 1964), AAS 56 (1964), pp. 877-900",
+      "witness_ids": [
+        "western:roman-modern-028"
+      ]
+    },
+    {
+      "id": "roman-stages-1969-ordo",
+      "label": "The Order of Mass and its first General Instruction",
+      "date_label": "Constitution of 3 April and decree of 6 April 1969, in force from 30 November",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Paul VI, Missale Romanum (3 April 1969); SCR Decree promulgating Ordo Missae editio typica (6 April 1969, Notitiae 5:147)",
+      "witness_ids": [
+        "western:roman-modern-035"
+      ]
+    }
+  ],
+  "review_files": {
+    "packet_sha256": "169fd3e8b4fad3cea61417482fc5c456f8e29d2501920c85ef2855105d91572a",
+    "cold_review_sha256": "0391bbeecf45e501b10aad7aa4a9af3cd79958269fdc4eb34e60708ce506618e"
+  },
+  "independent_review": "The independent check matched the seventeen acquisitions and examined ten transitions, including the time between publication and effect. The 1964 exchange and the later implementation dates remain distinct. Repeated reports of the same change are placed once. The references to two private prayers in the 1969 account do not establish both wording and choice. The corresponding entry for the Latin Order now records that limit.",
+  "placements": [
+    {
+      "transition": "roman-stages-revise-1965-order",
+      "evidence_level": "text-collated",
+      "change_count": 16,
+      "parts": {
+        "offertory": 3,
+        "canon": 6,
+        "communion": 3,
+        "post": 1,
+        "collect": 1,
+        "secret": 1,
+        "dismissal": 1
+      },
+      "set_aside": [
+        {
+          "change": 11,
+          "why": "The invitation and the response said together before Communion are both given under Tres abhinc annos."
+        }
+      ]
+    },
+    {
+      "transition": "roman-stages-add-three-eucharistic-prayers",
+      "evidence_level": "primary-description",
+      "change_count": 2,
+      "parts": {
+        "canon": 1
+      },
+      "set_aside": [
+        {
+          "change": 0,
+          "why": "The same change is given from the act’s own list of differences."
+        }
+      ]
+    },
+    {
+      "transition": "roman-stages-1962-to-1964-communion",
+      "evidence_level": "primary-description",
+      "change_count": 1,
+      "parts": {},
+      "set_aside": [
+        {
+          "change": 0,
+          "why": "The exchange with the communicant is shown under the decree of 25 April 1964."
+        }
+      ]
+    },
+    {
+      "transition": "roman-stages-1964-communion-to-inter-oecumenici",
+      "evidence_level": "primary-description",
+      "change_count": 0,
+      "parts": {}
+    },
+    {
+      "transition": "roman-stages-1962-to-1964-inter-oecumenici",
+      "evidence_level": "primary-description",
+      "change_count": 6,
+      "parts": {
+        "pater": 1,
+        "communion": 1,
+        "readings": 1
+      },
+      "set_aside": [
+        {
+          "change": 2,
+          "why": "The instruction already supplies the change to the prayer over the offerings."
+        },
+        {
+          "change": 3,
+          "why": "The instruction already supplies the closing doxology of the Canon."
+        },
+        {
+          "change": 0,
+          "why": "The same change is given from the act’s own list of differences."
+        }
+      ]
+    },
+    {
+      "transition": "roman-stages-1964-to-1965-ordo",
+      "evidence_level": "primary-description",
+      "change_count": 0,
+      "parts": {}
+    },
+    {
+      "transition": "roman-stages-1967-to-1969-ordinary",
+      "evidence_level": "primary-description",
+      "change_count": 4,
+      "parts": {
+        "communion": 1
+      },
+      "set_aside": [
+        {
+          "change": 0,
+          "why": "The new blessings over the bread and wine are given under the decree of 6 April."
+        },
+        {
+          "change": 1,
+          "why": "The shortened embolism and the people’s acclamation are both given under the decree of 6 April."
+        },
+        {
+          "change": 2,
+          "why": "The prayer for peace before the greeting is given under the decree of 6 April."
+        }
+      ]
+    },
+    {
+      "transition": "roman-stages-1968-to-1969-ordo",
+      "evidence_level": "primary-description",
+      "change_count": 4,
+      "parts": {
+        "canon": 2,
+        "rubrics": 1
+      },
+      "set_aside": [
+        {
+          "change": 3,
+          "why": "The change to the words over the bread in the Roman Canon and the new place of Mysterium fidei are given under the constitution of 3 April."
+        }
+      ]
+    },
+    {
+      "transition": "roman-stages-1967-to-1969-communion",
+      "evidence_level": "scholarly-description",
+      "change_count": 1,
+      "parts": {
+        "communion": 1
+      }
+    },
+    {
+      "transition": "roman-stages-1969-ordo-to-1970",
+      "evidence_level": "primary-description",
+      "change_count": 4,
+      "parts": {
+        "readings": 1,
+        "canon": 1,
+        "communion": 1
+      },
+      "set_aside": [
+        {
+          "change": 3,
+          "why": "The prayer at purification is given under the decree on the Missal of 1970."
+        }
+      ]
+    }
+  ],
+  "remaining_gaps": [
+    {
+      "id": "roman-stages-1969-private-communion",
+      "missing": "The priest’s two private prayers before Communion in the 1969 Order and their precise relation to the 1970 printing. Fontaine assigns both to § 114 at Mass with the people. For Mass without the people he gives § 227 for the first but § 196 for the second, although p. 309 associates § 196 with concelebration."
+    },
+    {
+      "id": "roman-stages-transitional-books",
+      "missing": "The complete 1965 booklet on concelebration, the separate 1968 Preces with music and a full check of the changes to the Order in 1965 and 1967."
+    }
+  ],
+  "unexamined": [
+    "P. Marini pp. 160–161 § 6, https://repositorio.sandamaso.es/bitstream/123456789/699/1/07b%20MARINI.pdf on the peace prayer and references to Barba. Web lead excluded from dossier proof.",
+    "Check the 1969 typical edition directly against the first 1970 printing. Barba can help check instruction references but cannot substitute for a comparison of both Orders.",
+    "The full 1965 concelebration rite, individual 1968 supplement, complete 1965/67 Order comparison, national acts and actual reception remain outside this pass."
+  ],
+  "storage": "Retain bibliographic metadata, image or page locators, findings and checksums here. New research copies and review packets are temporary. Previously registered sources and transcriptions retain their own storage and rights records. No new right to distribute images or texts is inferred.",
+  "acquisitions": [
+    {
+      "url": "https://media.churchmusicassociation.org/pdf/missale62.pdf",
+      "sha256": "648fdb8fe830ed65a08aa4a95de6f94424c533ddf2398c8fc26b18735fd3518a",
+      "bytes": 82815941,
+      "disposition": "direct comparison, selected images",
+      "inspection": "PDF 32, 57, 59, 61, 63–65, 400, 403. Rubricae 480–81, Ritus III.6, VI.1–2, VII.7–8, IX.3, X.1–7 and Order 1123–24, 1130–31. Same caveat as dossier about later amendment of the Canon. Other pages located by OCR are outside this inspection."
+    },
+    {
+      "url": "https://www.vatican.va/archive/aas/documents/AAS-56-1964-ocr.pdf",
+      "sha256": "e1f8b49df099a6c9ecabca7f0b9cfb75b7cfec825acbbe6c22ecfdbae2338094",
+      "bytes": 5106458,
+      "disposition": "Vatican reset OCR",
+      "inspection": "337–338 decree III, including footnote with a first line mixed with signature. 888 ff § 48 a–j, 49–53, 56–57. 899–900. No restored words from unread OCR."
+    },
+    {
+      "url": "https://www.vatican.va/archive/aas/documents/AAS-57-1965-ocr.pdf",
+      "sha256": "bd6d813da15fd67d4e227de8e9a12660359192c65d580cd785c8dcbddd8cd94f",
+      "bytes": 4983675,
+      "disposition": "Vatican reset OCR",
+      "inspection": "408–409 decree III on the typical book of parts."
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1960/notitiae-01-%281965%29/Notitiae-001-004-1965.pdf",
+      "sha256": "019692a341e648282c62fd0f9276a3611454b28767f7083eb87926458a013d92",
+      "bytes": 5195157,
+      "disposition": "searched only",
+      "inspection": "Searched OCR for 1965 Order. No use for a comparison."
+    },
+    {
+      "url": "https://gofile.me/3HKfk/aTpRapnPq",
+      "sha256": "af680d028999e46faf8199ed7f41ae5504c38016ae9202f4c9527cf530a25bc4",
+      "bytes": 82086,
+      "disposition": "unavailable",
+      "inspection": "Only Synology HTML returned via link on https://portal.christ-net.sk/node/3410 . Did not reacquire PDF of 1965. Existing dossier observation at pp. 5 and 7 left as is."
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1960/notitiae-03-%281967%29/Notitiae-030-1967.pdf",
+      "sha256": "520a704efb4fbd7e3bf80e25918f59cc413cf195541bba1b41ce796ac1e1e6cd",
+      "bytes": 5580436,
+      "disposition": "image comparison",
+      "inspection": "Printed p. 173 (PDF 11), pp. 194–211 (PDF 32–49) all page images, especially facing older even and newer odd pp. 196–211. Checked opening date lines, published old and revised extracts, not a complete collation of both books."
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1960/notitiae-04-%281968%29/Notitiae-040-1968.pdf",
+      "sha256": "d479fe79149607367e07650bb7a731bd1fde4c399bccaeeee4cc31474f8897a4",
+      "bytes": 8098330,
+      "disposition": "image comparison",
+      "inspection": "Printed 156–157, 168–170, 172–173, 177–178 (PDF 26–27, 38–40, 42–43, 47–48). Prayer I norm II. Compare both invitations in each Prayer with Latin constitution p. 144. No separate Vatican booklet."
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1960/notitiae-05-%281969%29/Notitiae-046-1969.pdf",
+      "sha256": "ef1823a45972db34e77941ef0f2c27b7710a54351b7ea54b32db8001ccbf3588",
+      "bytes": 12577083,
+      "disposition": "primary act and official journal report, images",
+      "inspection": "Printed 144 (PDF 30), 147–150 (PDF 33–36), advertisement PDF 108. Compare decree and summary as distinct genres. No proof of private prayer endings from p. 149."
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1960/notitiae-05-%281969%29/Notitiae-047-1969.pdf",
+      "sha256": "1a9dcd05bf253851159749a93ed9edced50485f9365bda3be15ec11c78b3798d",
+      "bytes": 9674692,
+      "disposition": "secondary contemporary index, images",
+      "inspection": "Printed 304, 309–310, 314, 317–318, 320 (PDF 90, 95–96, 100, 103–104, 106). On p. 309, the page has § 114 despite OCR 774. P. 317 another entry § 114, conflicting § 196 for Mass without people. P. 309 once at § 115, pp. 309/320 reception § 116, § 117 distribution. P. 317 also Patena § 120. No inference that one or both required."
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1960/notitiae-05-%281969%29/Notitiae-049-1969.pdf",
+      "sha256": "bf221346683670fea76b892968136b781693c27f368c3ad78ff48349474ae1ba",
+      "bytes": 6311165,
+      "disposition": "primary instruction",
+      "inspection": "Printed 419–421, 423 §§ 1–3, 7, 9–13, 19–20, approval/issuance dates by images PDF 17–19, 21. Page 422 checked via text layer only. No claim that new Order obligatory everywhere on 30 Nov 1969."
+    },
+    {
+      "url": "https://www.vatican.va/content/paul-vi/en/apost_constitutions/documents/hf_p-vi_apc_19690403_missale-romanum.html",
+      "sha256": "515c528efb81f9991d48322e24bf78f542d90a8044746b28e694b334a76e376f",
+      "bytes": 45128,
+      "disposition": "official English translation, cross-check",
+      "inspection": "Eucharistic Prayer and Order paragraphs, Latin institution formula. The new evidence cites Latin p. 144."
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-06-%281970%29/Notitiae-054-1970.pdf",
+      "sha256": "cbe8c78d4b044b23222092f5ab6be35dcde7175713e8b1f216971c42f0e4cce2",
+      "bytes": 14892106,
+      "disposition": "primary decree and official change list, images",
+      "inspection": "Printed pp. 162, 169, 184, 192–193 (PDF 20, 27, 40, 48–49). P. 162 expressly calls the purification prayer an insertion, p. 193 lists no. 138 (109). Separate from IGMR no. 109 bells, no. 120 purification p. 184. No inference from omissions in lists."
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1980/notitiae-21-%281985%29/Notitiae-228-229-1985.pdf",
+      "sha256": "b75e7a9f7cd616bd85d1c763b934131a09fe97981bd064e742c0c6715525f937",
+      "bytes": 9486446,
+      "disposition": "bibliography, images",
+      "inspection": "Printed 397–398 (PDF 45–46), I.1.1.3, I.1.1.4, I.1.2 and notes. Confirms 54 pages for Preces, 174 for 1969 volume in this account. Later reprint date retained."
+    },
+    {
+      "url": "https://dli.institute/dlibib/dlibibkatwp.php?Bestand=c&NurSchweiz=0&ausgabe=1&layout=dbk&nummer=2627",
+      "sha256": "9ff96928266e14f041e5b903d52b202757630b2871db8f06bde56d337271526a",
+      "bytes": 6520,
+      "disposition": "public library locator",
+      "inspection": "Trier, Deutsches Liturgisches Institut, record 2627, 171 pages, reading room EDB 103, accession 1969/484. No digital copy offered."
+    },
+    {
+      "url": "https://www.alcuinus.org/?action=show_item&display=lit_books&id=81427",
+      "sha256": "e8f51fb0ec08bf816cf3ff34c4172ab78fcffb7fa07d8a7811daaaa60ce1a332",
+      "bytes": 19205,
+      "disposition": "catalogue lead only",
+      "inspection": "173 pages according to Alcuinus. Collate actual copy before identifying printings by extent."
+    },
+    {
+      "url": "https://www.alcuinus.org/index.php?action=show_item&display=tools&id=66690",
+      "sha256": "0c4ef14933cc36e52019893408e0e7c3afcc6b1169663ed5ad2126641e139b98",
+      "bytes": 19798,
+      "disposition": "bibliography only",
+      "inspection": "Barba ISBN 88-209-7842-3. Contents identify IGMR synoptic treatment. No pages of the book read."
+    },
+    {
+      "url": "https://openlibrary.org/show-records/marc_loc_2016/BooksAll.2016.part13.utf8:29288586:1429",
+      "sha256": "aa8f172549d02170d26c543aa3e4bffe4c370da678088cd57cf253689b2b6527",
+      "bytes": 47623,
+      "disposition": "lead only, web.run record, downloaded interstitial unusable",
+      "inspection": "MARC locator LCCN 80470857 BX2015.55 .A2 1969 visible via web.run. curl returned a human verification page. The hash here only establishes the unsuccessful response."
+    }
+  ]
+}

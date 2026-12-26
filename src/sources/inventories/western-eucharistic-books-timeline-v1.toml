@@ -606,6 +606,13 @@ inspection = "Opened current CTS study edition page: photoreduction, ISBN9781784
 inspected_on = "2026-10-16"
 
 [[sources]]
+id = "besicken-munich-1502"
+url = "https://www.digitale-sammlungen.de/en/view/bsb10164323"
+type = "digitized-original"
+inspection = "Bayerische Staatsbibliothek, München, 4 Liturg. 490 (bsb10164323). Read the title, dedication, printing privilege, heading, passages from the entrance through Placeat, special directions for the dead and colophon in the digitized copy. Image numbers count from the first IIIF canvas. Folios follow the printed figures, which can differ from manuscript numbering."
+inspected_on = "2026-12-26"
+
+[[sources]]
 id = "legg-tracts-1904"
 url = "https://archive.org/stream/tractsonmass00leggrich/tractsonmass00leggrich_djvu.txt"
 type = "primary-critical-edition-host-ocr"
@@ -3944,19 +3951,19 @@ title = "Burchard, Ordo Missae: Rome1502 Johann Besicken"
 date = "1502"
 kind = "revised-partial-mass-ordo"
 status = "checked-critical-edition-or-original-research"
-sources = ["legg-tracts-1904", "burchard-badw-repertory"]
-source_locus = "pp.xxvi–xxvii,121–174; BL/BM C.52.d.14"
-qualification = "Expanded ceremonial compared with1501 V. Papal preliminary letter concerns a printing privilege; no universal mandatory-use act inferred. Later work: the text (pp. 126-174 of the edition of 1904) is a bounded constituent of 132 units, read by two readers on 2026-12-23. The printer’s note gives the day, 29 August 1502."
+sources = ["legg-tracts-1904", "burchard-badw-repertory", "besicken-munich-1502"]
+source_locus = "Legg pp. xxvi–xxvii, 121–174 (BM C.52.d.14). BSB 4 Liturg. 490, images 5, 7–9, 12, selections from 25–77, 83 and colophon 88."
+qualification = "Expanded ceremonial compared with the 1501 text in Legg. A three-year printing privilege of 10 April 1502 precedes the colophon of 29 August. No universal mandatory-use act inferred. The 132 registered units follow Legg pp. 126–174. The Munich copy was read separately at the loci of the comparison with Milan."
 scope_disposition = "in-scope-original-book-or-historical-witness"
 version_status = "substantive-revision-established-for-ceremonial-component"
 date_role = "publication-witness-date"
 chronology_start = 1502
 chronology_end = 1502
 chronology_kind = "publication-witness-date"
-chronology_certainty = "reported-by-inspected-critical-edition"
-acquisition_status = "edition-of-1904-acquired; original-not-seen"
+chronology_certainty = "imprint-and-day-read-in-original-colophon"
+acquisition_status = "edition-of-1904-acquired-and-original-munich-copy-inspected"
 transcription_status = "order-of-mass-pp126-174-of-the-edition-of-1904; front-matter-not-registered"
-collation_status = "compared-by-program-with-the-order-of-mass-of-1570"
+collation_status = "edition-compared-with-1570-and-1474-selected-passages-checked-in-munich-copy"
 source_library_edition_id = "edition.johannes-burchard.ordo-missae.1904-london-legg"
 source_library_artifact_ids = ["artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa", "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-reading-18e04db8"]
 
@@ -44329,11 +44336,28 @@ path = "src/sources/works/bayerische-staatsbibliothek/liege-missal-digital-servi
 # Added 2026-11-25 (global-mission-regional-2026-11 + western-uses-orders-2026-11)
 
 [[sources]]
+id = "global-geo-src-mexico1561-huntington"
+title = "The Huntington, Rare Books 32667, Missale romanum ordinarium"
+url = "https://www.huntington.org/collections/lib-32667"
+type = "holding-library-catalogue"
+checked_on = "2026-12-26"
+inspection = "The publication date and the colophon transcription in Notes identify the Roman curial rite, Antonio de Espinosa, Mexico City and September 1561. The catalogue gives no image of this copy."
+
+[[sources]]
+id = "global-geo-src-mexico1561-perez"
+title = "Bárbara Pérez Ruiz, Resonancias 23, no. 45 (2019), p. 19, item 3, illustration 3 and notes 11–13"
+url = "https://resonancias.uc.cl/index.php/resonancias/article/download/109911/78258/364849"
+type = "scholarly-study"
+checked_on = "2026-12-26"
+inspection = "The discussion identifies the commissioning convents, lists the copies known to the author and distinguishes the damaged Brown colophon from the Huntington catalogue evidence."
+
+[[sources]]
 id = "global-geo-src-mexico1561-jcb"
 title = "Missale Romanum Ordinarium (Mexico City: Antonio de Espinosa, September 1561), John Carter Brown Library digitized copy"
 url = "https://archive.org/details/missaleromanumor00cath"
-type = "digitized-original-missal-catalogue"
-inspection = "Verified Internet Archive item record (missaleromanumor00cath) for the John Carter Brown Library copy of Espinosa's September 1561 Mexico City folio missal; colophon leaf 330v transcription ('Missale secundum romane curie ritum... Antonij de Espinosa... Mexicana impressum... 1561 Mense Septembri') and comparative census of three surviving copies (JCB imperfect, Huntington RB 32667, NYPL) checked via web search on 2026-11-25. Full body text and chant leaves not independently collated."
+type = "digitized-original-missal"
+inspection = "John Carter Brown copy, Internet Archive missaleromanumor00cath. PDF 639–640, f. 330r–v, has lost the lower part of the leaf. Only fragments of the colophon remain. The Order is compared at selected loci in the mission dossier, ff. 121v–142v. The month and year come from Huntington 32667."
+checked_on = "2026-12-26"
 
 [[sources]]
 id = "global-geo-src-mexico-councils1769"
@@ -44493,17 +44517,17 @@ family = "roman-curial"
 title = "Missale Romanum Ordinarium (Mexico City: Antonio de Espinosa, September 1561)"
 date = "September 1561"
 kind = "printed-witness"
-status = "checked-catalogue-and-colophon"
-qualification = "First Missal printed in the Americas; pre-Tridentine Roman-curial witness commissioned for Franciscan and Augustinian use in New Spain, nine years before Pius V's 1570 Missale Romanum. Survives in three known institutional copies (Huntington RB 32667, John Carter Brown Library / Archive.org, NYPL). Body text and chant notation await direct collation against pre-1570 European curial printings."
+status = "checked-pages-and-catalogue-colophon"
+qualification = "Pérez Ruiz reports a commission by the convents of San Francisco and San Agustín and lists copies at the John Carter Brown Library, Huntington and NYPL. The curial Order in the Brown copy has been compared at selected prayers with Lippe’s edition of Milan 1474. The complete formularies, chant and use of individual copies remain open."
 date_role = "colophon publication month and year (September 1561)"
 version_status = "source-witness-or-component; substantive whole-book revision unestablished"
 scope_disposition = "in-scope-original-book-or-historical-witness"
-sources = ["global-geo-src-mexico1561-jcb"]
-source_locus = "global-geo-src-mexico1561-jcb: JCB copy colophon leaf 330v ('Missale secundum romane curie ritum... Antonij de Espinosa in praeclara ciuitate Mexicana impressum anno... 1561 Mense Septembri')."
+sources = ["global-geo-src-mexico1561-jcb", "global-geo-src-mexico1561-huntington", "global-geo-src-mexico1561-perez"]
+source_locus = "Huntington 32667, Notes, colophon transcription and publication date. Brown copy, ff. 121v–142v and damaged f. 330v (PDF 640). Pérez Ruiz, p. 19, item 3 and nn. 11–13."
 chronology_start = 1561
 chronology_end = 1561
 chronology_kind = "publication"
-chronology_certainty = "colophon-dated September 1561"
+chronology_certainty = "September 1561 in the colophon as transcribed by the Huntington"
 source_language = "Latin"
 
 [[candidates]]

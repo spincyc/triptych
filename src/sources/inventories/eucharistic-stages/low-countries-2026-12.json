@@ -23,7 +23,7 @@
       "label": "Missals of Chur",
       "family": "latin",
       "scope": "The Mass of the diocese of Chur.",
-      "coverage_note": "From the Missal of 1497 to the book of local feasts of 1879."
+      "coverage_note": "From the printed Missal of 1497 to the adoption of the Roman books, with evidence for local feasts down to 1879."
     },
     {
       "id": "low-countries-2026-12:lausanne",
@@ -236,20 +236,20 @@
       "title": "Missale Curiense (Augsburg: E. Ratdolt, 11 August 1497), Munich, BSB, bsb00043555",
       "url": "https://www.digitale-sammlungen.de/en/view/bsb00043555",
       "kind": "primary-book",
-      "inspection": "The Order of Mass was read on page images: canvases 299–302 and 335–337.",
-      "checked_on": "2026-12-23",
+      "inspection": "Munich, Bayerische Staatsbibliothek, 2 Inc.c.a. 3508 m. Read the library record and page images of the bishop’s letter (5–6), preparation (26–28), Ordinary (299–302), Canon and Communion (327–338), and the closing leaves (587–589). Numbers refer to the library’s canvases.",
+      "checked_on": "2026-12-26",
       "status": "inspected",
-      "limitations": "One copy. The Masses of the year were not read."
+      "limitations": "One copy. The Masses of the year and intervening leaves remain outside this comparison."
     },
     {
       "id": "low-countries-2026-12:mayer-chur",
       "title": "J. G. Mayer, Geschichte des Bistums Chur, 2 vols.",
       "url": "https://www.eliechtensteinensia.li/viewer/api/v1/records/000472611/tei/de/",
       "kind": "scholarship",
-      "inspection": "Read: vol. 1, pp. 521–523; vol. 2, pp. 186, 338–339 and 376–379, and p. 675 on the book of 1879. Read in the scan’s text layer, which has reading errors.",
-      "checked_on": "2026-12-23",
+      "inspection": "Checked the text layer against page images for the relevant passages in vol. 1, pp. 36–37, and vol. 2, pp. 185, 339, 373 and 376–381, 676. The images give the printed page numbers.",
+      "checked_on": "2026-12-26",
       "status": "inspected",
-      "limitations": "A history. It credits Bishop Johann VI with the Roman Missal, but also prints the order of Johann V of 1605."
+      "limitations": "Mayer summarizes the decrees and visits. His German account does not give the text of the original decrees or date the withdrawal of the Chur Missal."
     },
     {
       "id": "low-countries-2026-12:durst-2002",
@@ -257,9 +257,29 @@
       "url": "https://www.kath.ch/skz/skz-2002/schweiz/sc39.htm",
       "kind": "scholarship",
       "inspection": "The article was read.",
-      "checked_on": "2026-12-23",
+      "checked_on": "2026-12-26",
       "status": "inspected",
-      "limitations": "A review of the study by A. Fischer. That study was not opened."
+      "limitations": "Durst reviews Albert Fischer’s research. The review and Fischer’s essay draw on the same research."
+    },
+    {
+      "id": "low-countries-2026-12:chur-fischer",
+      "title": "A. Fischer, “Die Priesterausbildung als zentrales Anliegen im Kontext der Katholischen Reform im Bistum Chur (1580–1680)”, in M. Durst (ed.), Studien zur Geschichte des Bistums Chur (2002)",
+      "url": "https://publikationen.uni-tuebingen.de/xmlui/bitstream/handle/10900/103403/STHC%201%20Durst%20Studien%20zur%20Geschichte%20des%20Bistums%20Chur.pdf?isAllowed=y&sequence=1#page=139",
+      "kind": "scholarship",
+      "inspection": "Read the discussion of the 1605 decrees on p. 129 and of pastoral practice in §4, pp. 138–140, including the notes, in the searchable digitization.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "Fischer gives a diocesan assessment. The individual parish records and his longer study remain to be checked."
+    },
+    {
+      "id": "low-countries-2026-12:chur-archive",
+      "title": "Bischöfliches Archiv Chur, Aktenplan 1, Akten bis 1816/19",
+      "url": "https://www.archiv-bistum-chur.ch/index_htm_files/Aktenplan%201%20bis%201819.pdf",
+      "kind": "institutional-catalogue",
+      "inspection": "Checked the archive’s inventory of liturgical books on pp. 18–19, the 1605 decrees on p. 66 and visitation series on pp. 77–78.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The inventory establishes the archive references. An entry marked as scanned does not show the book’s contents or where it was used."
     },
     {
       "id": "low-countries-2026-12:schmitt-1859",
@@ -1235,56 +1255,92 @@
       "scope": "The Order of Mass of the diocese of Chur.",
       "components": [
         "ordinary",
+        "anaphoras",
         "rubrics"
       ],
       "witness_ids": [],
-      "witness_label": "Munich, Bayerische Staatsbibliothek, read on page images",
-      "summary": "The Missal of Chur has prayers of its own at the offering, at Communion and after it. Both prayers of the offering stand already in the Roman Missal of 1474.",
+      "witness_label": "Munich, Bayerische Staatsbibliothek, 2 Inc.c.a. 3508 m",
+      "summary": "Bishop Heinrich asked three priests to correct the diocesan Missal. In the printed book the confession names Florin, Lucius and Emerita, and the Canon leaves room to name the king.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "low-countries-2026-12:chur-1497-book",
-          "locus": "canvas 300",
-          "claim": "Prints the second Gloria."
+          "locus": "canvases 5–6, letter to the clergy, dated 7 April 1497",
+          "claim": "Heinrich reports differences in the celebration of Mass. With the chapter’s assent he chose three priests familiar with Chur practice. Where custom was uncertain they consulted neighbouring dioceses’ missals."
         },
         {
           "source_id": "low-countries-2026-12:chur-1497-book",
-          "locus": "canvas 300",
-          "claim": "Prints the direction and the words."
+          "locus": "canvas 6, appeal to the clergy and closing date",
+          "claim": "Heinrich urges clergy in the city and diocese to lay aside the old books. He grants forty days of remission of imposed penance to those helping with the work, priests celebrating from the new books and those hearing Mass from them."
         },
         {
           "source_id": "low-countries-2026-12:chur-1497-book",
-          "locus": "canvases 300–301",
-          "claim": "Prints both prayers."
-        },
-        {
-          "source_id": "roman-stages-source-1570-rome",
-          "locus": "Order of Mass, pp. 233–239",
-          "claim": "Has both prayers, in the reading of the text kept on this site."
+          "locus": "BSB catalogue, imprint and date, and canvas 589, printer’s device",
+          "claim": "The library dates Erhard Ratdolt’s Augsburg edition to 11 August 1497. The device bears his name."
         },
         {
           "source_id": "low-countries-2026-12:chur-1497-book",
-          "locus": "canvas 335",
-          "claim": "Prints the words."
+          "locus": "canvases 26–27, preparation and vesting",
+          "claim": "The book gives separate prayers for washing and drying the hands, then prayers for each vestment from amice to chasuble."
         },
         {
           "source_id": "low-countries-2026-12:chur-1497-book",
-          "locus": "canvas 336",
-          "claim": "Prints the words."
+          "locus": "canvases 27, cols. 1–2, Confiteor",
+          "claim": "The printed confession asks for the prayers of Florin, Lucius and Emerita among the saints."
         },
         {
           "source_id": "low-countries-2026-12:chur-1497-book",
-          "locus": "canvas 337",
-          "claim": "Prints the words."
+          "locus": "canvases 327–331, Te igitur to Per ipsum",
+          "claim": "The Canon provides a place for the king’s name alongside the pope’s and bishop’s. The words over bread and cup appear in red."
         },
         {
           "source_id": "low-countries-2026-12:chur-1497-book",
-          "locus": "canvas 337",
-          "claim": "Prints the blessing."
+          "locus": "canvas 300, f. 134v, col. 1, De beata virgine",
+          "claim": "A second Gloria interweaves references to Mary, including Christ crowning her."
+        },
+        {
+          "source_id": "low-countries-2026-12:chur-1497-book",
+          "locus": "canvas 300, f. 134v, col. 2, after the Creed",
+          "claim": "The priest raises his arms and prays that the sacrifice may be acceptable."
+        },
+        {
+          "source_id": "low-countries-2026-12:chur-1497-book",
+          "locus": "canvases 300–301, ff. 134v–135r, Suscipe sancte pater and Offerimus tibi",
+          "claim": "Separate prayers for the host and chalice precede In spiritu humilitatis."
+        },
+        {
+          "source_id": "roman-stages-source-lippe",
+          "locus": "Lippe, p. 200, lines 1–10 and 19–24, reading lines 52–53 and 56–57",
+          "claim": "The Roman Missal printed at Milan in 1474 gives both Suscipe sancte pater and Offerimus tibi."
+        },
+        {
+          "source_id": "low-countries-2026-12:chur-1497-book",
+          "locus": "canvas 335, after Domine Iesu Christe qui dixisti",
+          "claim": "The greeting includes the Church of God and is followed by an appeal to keep the bond of peace and charity."
+        },
+        {
+          "source_id": "low-countries-2026-12:chur-1497-book",
+          "locus": "canvas 336, after Domine non sum dignus",
+          "claim": "The priest asks mercy for himself and prays that Christ’s Body may benefit him and all those standing around."
+        },
+        {
+          "source_id": "low-countries-2026-12:chur-1497-book",
+          "locus": "canvas 337, between Corpus tuum and the blessing",
+          "claim": "A greeting to the blessed daughter is followed by the healing of the blind man and a cue for Nunc dimittis."
+        },
+        {
+          "source_id": "low-countries-2026-12:chur-1497-book",
+          "locus": "canvas 337, last lines",
+          "claim": "After two versicles the priest blesses the people in the name of the Trinity."
+        },
+        {
+          "source_id": "low-countries-2026-12:chur-1497-book",
+          "locus": "canvas 588, last paragraph on defects in the Mass, and canvas 338, Placeat",
+          "claim": "The directions on correcting mistakes distinguish the time before the priest’s blessing from the time after it. The Ordinary gives the priest a prayer after that blessing."
         }
       ],
-      "limitations": "The guide used for comparison is about four hundred years older. When each prayer came to Chur is not known.",
-      "reception": "Reprinted in 1589 with light changes; in 1598 the bishop ordered that only the books of Chur be used."
+      "limitations": "The episcopal letter records the preparation of this edition. It leaves open which passages came from other dioceses and how widely the book was used.",
+      "reception": "The letter of 7 April asks clergy to set older copies aside. Ratdolt’s edition followed in August."
     },
     {
       "id": "low-countries-2026-12:lausanne-1522",
@@ -1432,9 +1488,9 @@
       "id": "low-countries-2026-12:chur-1589",
       "tradition_id": "low-countries-2026-12:chur",
       "label": "The reprint of the Missal of Chur",
-      "date_label": "1589, with the bishop’s order of 1598",
+      "date_label": "1589",
       "start_year": 1589,
-      "end_year": 1598,
+      "end_year": 1589,
       "date_kind": "publication",
       "status": "documented",
       "scope": "The Mass books of the diocese of Chur.",
@@ -1442,23 +1498,70 @@
         "rubrics"
       ],
       "witness_ids": [],
-      "witness_label": "Known from two histories; no copy was seen",
-      "summary": "Bishop Peter Rascher has the Missal of Chur reprinted with light changes and later orders that only the books of Chur be used.",
+      "witness_label": "Bischöfliches Archiv Chur, BAC 281.02, identified in the inventory",
+      "summary": "Bishop Peter Raschèr has the diocesan Missal reprinted. Durst describes the changes as slight.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "low-countries-2026-12:chur-archive",
+          "locus": "p. 18, BAC 281.01–02",
+          "claim": "The archive lists the Chur Missals of 1497 and 1589 and marks both as scanned."
+        },
+        {
+          "source_id": "low-countries-2026-12:mayer-chur",
+          "locus": "vol. 2, p. 185, after the account of the Agenda",
+          "claim": "Mayer distinguishes the new editions of the Missal in 1589 and the Breviary in 1595."
+        },
+        {
+          "source_id": "low-countries-2026-12:durst-2002",
+          "locus": "Bishop Peter Raschèr, paragraph on reprinting the diocesan books",
+          "claim": "Durst describes the reprints as lightly modified versions of the pre-Tridentine Chur books."
+        },
+        {
+          "source_id": "low-countries-2026-12:chur-archive",
+          "locus": "pp. 18–19, BAC 281.02, 286.02 and 283.03",
+          "claim": "The inventory dates the Missal to 1589, the Ritual to 1590 and the Breviary to 1595."
+        },
+        {
+          "source_id": "low-countries-2026-12:durst-2002",
+          "locus": "Bishop Peter Raschèr, paragraph on the three reprints and the order of 1598",
+          "claim": "Durst dates the order to use only these diocesan books to 1598 and says the reprints later slowed the introduction of the Roman books."
+        }
+      ],
+      "limitations": "The archive lists a scan. The readings of this copy still need comparison with the edition of 1497.",
+      "reception": "Raschèr subsequently had the Ritual and Breviary reprinted and in 1598 required exclusive use of the local books."
+    },
+    {
+      "id": "low-countries-2026-12:chur-1598",
+      "tradition_id": "low-countries-2026-12:chur",
+      "label": "The order to use the books of Chur",
+      "date_label": "1598",
+      "start_year": 1598,
+      "end_year": 1598,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The choice of liturgical books in the diocese of Chur.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "An order reported by Michael Durst",
+      "summary": "Bishop Peter Raschèr requires exclusive use of the diocesan Missal, Ritual and Breviary.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "low-countries-2026-12:durst-2002",
-          "locus": "the part on Bishop Rascher",
-          "claim": "Gives the four years and calls the books lightly changed reprints."
+          "locus": "Bishop Peter Raschèr, paragraph on the three reprints and the order of 1598",
+          "claim": "Durst dates the order to use only these diocesan books to 1598 and says the reprints later slowed the introduction of the Roman books."
         },
         {
-          "source_id": "low-countries-2026-12:mayer-chur",
-          "locus": "vol. 2, p. 186",
-          "claim": "Names the Missal of 1589 and the Breviary of 1595."
+          "source_id": "low-countries-2026-12:chur-archive",
+          "locus": "pp. 18–19, BAC 281.02, 286.02 and 283.03",
+          "claim": "The inventory dates the Missal to 1589, the Ritual to 1590 and the Breviary to 1595."
         }
       ],
-      "limitations": "The reprint was not found on the web. What was changed is not told.",
-      "reception": "The reprints slowed the coming of the Roman books, says the review of 2002."
+      "limitations": "The original order remains to be inspected. The year records the instruction. Parish compliance is unknown.",
+      "reception": "Durst says the reprints later slowed the spread of the Roman books."
     },
     {
       "id": "low-countries-2026-12:geneva-1603",
@@ -1499,67 +1602,178 @@
       "date_label": "7 June 1605",
       "start_year": 1605,
       "end_year": 1605,
-      "date_kind": "effective",
+      "date_kind": "attestation",
       "status": "documented",
       "scope": "How priests of the diocese of Chur say Mass.",
       "components": [
         "rubrics"
       ],
       "witness_ids": [],
-      "witness_label": "Summed up in a history of the diocese",
-      "summary": "After the reprints of his predecessor, the bishop orders the Roman Breviary and the exact rules of the Roman Missal.",
+      "witness_label": "Mayer’s summary of the printed decrees, BAC 722.02.01",
+      "summary": "Johann V instructs priests to observe the directions of the Roman Missal exactly. He also requires the Roman Breviary for the daily hours.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "low-countries-2026-12:mayer-chur",
-          "locus": "vol. 2, pp. 376–377, the summary of the decrees of 7 June 1605",
-          "claim": "Sums up the order."
+          "locus": "vol. 2, p. 377, last two paragraphs",
+          "claim": "Johann V issued the decrees on 7 June 1605. Nikolaus Kalt printed them at Konstanz."
+        },
+        {
+          "source_id": "low-countries-2026-12:mayer-chur",
+          "locus": "vol. 2, p. 378, first paragraph",
+          "claim": "The decrees require use of the Roman Breviary for the daily hours and exact observance of the Roman Missal’s directions at Mass."
+        },
+        {
+          "source_id": "low-countries-2026-12:chur-archive",
+          "locus": "p. 66, BAC 722.02.01",
+          "claim": "The archive records the 1605 Decreta et Constitutiones of Johann V Flugi as scanned."
+        },
+        {
+          "source_id": "low-countries-2026-12:chur-fischer",
+          "locus": "§4, pp. 138–139, paragraph spanning the page turn",
+          "claim": "Fischer places acceptance of the reform across the diocese between 1633 and 1643. He specifies the Roman Breviary of 1568, Missal of 1570 and Ritual of 1614."
+        }
+      ],
+      "limitations": "The date is that of issue according to Mayer. His summary leaves open when each parish changed books. The original statute still needs checking.",
+      "reception": "Fischer dates acceptance across the diocese to 1633–1643."
+    },
+    {
+      "id": "low-countries-2026-12:chur-1633-1643",
+      "tradition_id": "low-countries-2026-12:chur",
+      "label": "The Roman books in the diocese of Chur",
+      "date_label": "1633–1643",
+      "start_year": 1633,
+      "end_year": 1643,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The spread of the Roman liturgical books across the diocese.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Fischer’s assessment of the diocese and Durst’s review",
+      "summary": "Fischer places diocesan acceptance of the Roman reform between 1633 and 1643. He names the Breviary, Missal and Ritual separately.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "low-countries-2026-12:chur-fischer",
+          "locus": "§4, pp. 138–139, paragraph spanning the page turn",
+          "claim": "Fischer places acceptance of the reform across the diocese between 1633 and 1643. He specifies the Roman Breviary of 1568, Missal of 1570 and Ritual of 1614."
         },
         {
           "source_id": "low-countries-2026-12:durst-2002",
-          "locus": "the part on Bishop Rascher",
-          "claim": "Says that the Roman books came in under Bishop Johann V."
+          "locus": "The reform bishops, passage on parish visitation records for 1633–1643",
+          "claim": "Durst attributes the assessment of reception across the diocese to the visitation records."
         }
       ],
-      "limitations": "Read as summed up by the historian, not in the printed decrees. The same historian credits a later bishop, Johann VI, with the Roman Missal for the whole diocese.",
-      "reception": "Visits to the parishes show it accepted in the diocese between 1633 and 1643, says a review of 2002."
+      "limitations": "The interval is Fischer’s estimate. Durst draws on the same research. The last recorded celebration with the Chur Missal remains unknown.",
+      "reception": "The studies describe acceptance across the diocese without giving the date of the change in any one parish."
+    },
+    {
+      "id": "low-countries-2026-12:chur-johann-vi",
+      "tradition_id": "low-countries-2026-12:chur",
+      "label": "The penalty for using other books",
+      "date_label": "During the episcopate of Johann VI, 1636–1661",
+      "start_year": 1636,
+      "end_year": 1661,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The choice of books in Johann VI’s visitation decrees.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Mayer’s summary of visitation decrees",
+      "summary": "According to Mayer, priests faced a fine of ten florins for using books other than the Roman Missal, Breviary and Ritual.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "low-countries-2026-12:mayer-chur",
+          "locus": "vol. 2, p. 339, paragraph following the letter of 1 August 1645",
+          "claim": "Mayer credits Johann VI with withdrawing the diocesan Missal and Breviary in favour of the Roman books. He gives no date for this measure."
+        },
+        {
+          "source_id": "low-countries-2026-12:mayer-chur",
+          "locus": "vol. 2, pp. 380–381, additional visitation decrees of Johann VI",
+          "claim": "Johann VI requires priests to use only Roman Missals, Breviaries and Rituals under penalty of ten florins."
+        },
+        {
+          "source_id": "low-countries-2026-12:durst-2002",
+          "locus": "The reform bishops, list of the three episcopates",
+          "claim": "Durst dates Johann VI’s episcopate to 1636–1661."
+        }
+      ],
+      "limitations": "These bounds give Johann VI’s episcopate. The decree could fall within the years Fischer gives for reception. Mayer supplies no precise date for it.",
+      "reception": "The rule and the penalty are known. No instance of a priest paying this fine has been established here."
     },
     {
       "id": "low-countries-2026-12:chur-1646",
       "tradition_id": "low-countries-2026-12:chur",
-      "label": "The book of the own feasts of Chur",
+      "label": "Offices for the saints of Chur",
       "date_label": "1646",
       "start_year": 1646,
       "end_year": 1646,
       "date_kind": "publication",
       "status": "documented",
-      "scope": "The feasts of the diocese of Chur beside the Roman books.",
+      "scope": "The diocesan Office and calendar.",
       "components": [
         "rubrics"
       ],
       "witness_ids": [],
-      "witness_label": "Known from a history of the diocese; no copy was seen",
-      "summary": "Bishop Johann VI brings in the Roman books for the whole diocese and writes a separate book for the saints of the diocese.",
+      "witness_label": "Bischöfliches Archiv Chur, BAC 287.01, identified in the inventory",
+      "summary": "A separate book of Offices for local saints appears in 1646. The clergy in each region choose which patron’s feast to keep as a day of rest.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
-          "source_id": "low-countries-2026-12:mayer-chur",
-          "locus": "vol. 2, pp. 339 and 379",
-          "claim": "Names the book, its year and the added saints."
+          "source_id": "low-countries-2026-12:chur-archive",
+          "locus": "p. 19, BAC 287.01, Officia propria",
+          "claim": "The archive lists the 1646 edition among the Offices for the saints of Chur."
         },
         {
           "source_id": "low-countries-2026-12:mayer-chur",
-          "locus": "vol. 2, p. 339",
-          "claim": "Tells of the choice."
+          "locus": "vol. 2, p. 339, paragraph on the Proprium Curiense",
+          "claim": "Mayer dates the printing to 1646 and describes how each region chose one of the two patrons’ feasts as a day of rest."
         },
         {
           "source_id": "low-countries-2026-12:mayer-chur",
-          "locus": "vol. 2, p. 339",
-          "claim": "Says that Bishop Johann VI brought in the Roman Breviary and Missal for the whole diocese and put the books of Chur out of use."
+          "locus": "vol. 2, p. 373, account of the Offices of diocesan saints",
+          "claim": "Mayer lists six saints missing from the old Breviary who appear in the Proper. He reports that the Congregation of Rites raised no objection after the nuncio sent a copy to Rome."
         }
       ],
-      "limitations": "The book was not seen. The parts read speak mostly of the daily services, not of the Masses. The history gives no year for the end of the Missal of Chur, only the bishop (1636–1661); another historian puts the Roman books under Johann V, who gave the order of 1605.",
-      "reception": "The pope’s envoy complained in Rome, which raised no objection."
+      "limitations": "The year dates the printing of Offices for local saints. It cannot date the withdrawal of the Chur Missal. The copy itself remains to be examined.",
+      "reception": "Mayer says the nuncio sent a copy to Rome and the Congregation of Rites raised no objection."
+    },
+    {
+      "id": "low-countries-2026-12:chur-1709",
+      "tradition_id": "low-countries-2026-12:chur",
+      "label": "Masses for the saints of Chur",
+      "date_label": "1709, as catalogued",
+      "start_year": 1709,
+      "end_year": 1709,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Mass propers for saints of the diocese of Chur.",
+      "components": [
+        "propers"
+      ],
+      "witness_ids": [],
+      "witness_label": "Bischöfliches Archiv Chur, BAC 281.03, catalogue entry",
+      "summary": "The archive lists a collection of Masses for Chur saints in 1709. It has a separate entry for the Offices of the same year.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "low-countries-2026-12:chur-archive",
+          "locus": "p. 18, BAC 281.03, Missae propriae sanctorum ecclesiae et dioecesis Curiensis",
+          "claim": "The inventory lists Masses for the saints of the church and diocese of Chur under the year 1709."
+        },
+        {
+          "source_id": "low-countries-2026-12:chur-archive",
+          "locus": "p. 19, BAC 287.05, Officia propria",
+          "claim": "The archive separately lists a 1709 edition of Offices for the saints of Chur."
+        }
+      ],
+      "limitations": "Only the catalogue entry was inspected. The relationship to the Offices of 1646 or 1709 and the dates of individual Masses are open.",
+      "reception": "The entry locates a collection of Mass propers. It cannot show when any parish used them."
     },
     {
       "id": "low-countries-2026-12:lausanne-1854",
@@ -1596,29 +1810,34 @@
     {
       "id": "low-countries-2026-12:chur-1879",
       "tradition_id": "low-countries-2026-12:chur",
-      "label": "The new Proper of Chur",
+      "label": "The revised Proper of Chur",
       "date_label": "approved 30 January 1879, published 19 February",
       "start_year": 1879,
       "end_year": 1879,
       "date_kind": "approval",
       "status": "documented",
-      "scope": "The feasts of the diocese of Chur beside the Roman books.",
+      "scope": "The readings for the daily Office of the saints of Chur.",
       "components": [
         "rubrics"
       ],
       "witness_ids": [],
       "witness_label": "Known from a history of the diocese; no copy was seen",
-      "summary": "The bishop has the book of 1646 checked and improved. Rome approves it.",
+      "summary": "Bishop Kaspar has the diocesan Proper revised. The old readings for Gaudentius return.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "low-countries-2026-12:mayer-chur",
-          "locus": "vol. 1, the part on Saint Gaudentius; vol. 2, p. 675",
-          "claim": "Gives the day of the approval and the change."
+          "locus": "vol. 2, p. 676, final paragraph",
+          "claim": "The Congregation of Rites approved the revised Proper on 30 January 1879. The bishop published it on 19 February."
+        },
+        {
+          "source_id": "low-countries-2026-12:mayer-chur",
+          "locus": "vol. 1, pp. 36–37, account of Gaudentius",
+          "claim": "Mayer contrasts the story of the bishop of Novara in the 1646 Proper with the return to the earlier readings and the title of martyr in 1879."
         }
       ],
-      "limitations": "The book was not seen. The example given comes from the daily readings, not from a Mass.",
-      "reception": "Published by the bishop on 19 February 1879."
+      "limitations": "Mayer describes a change to Office readings. Neither an edition of this Proper nor any corresponding Mass text was inspected.",
+      "reception": "The bishop published the approved Proper on 19 February 1879."
     }
   ],
   "transitions": [
@@ -3876,12 +4095,12 @@
           "before": "The Roman guide names no added words in the Gloria.",
           "after": "A second Gloria headed “De beata virgine”.",
           "locus_before": "chapter 23, cols. 992–994",
-          "locus_after": "canvas 300",
+          "locus_after": "canvas 300, f. 134v, col. 1, De beata virgine",
           "evidence": [
             {
               "source_id": "low-countries-2026-12:chur-1497-book",
-              "locus": "canvas 300",
-              "claim": "Prints the second Gloria."
+              "locus": "canvas 300, f. 134v, col. 1, De beata virgine",
+              "claim": "A second Gloria interweaves references to Mary, including Christ crowning her."
             }
           ]
         },
@@ -3890,12 +4109,12 @@
           "before": "In the Roman guide the priest says a like sentence as he takes the bread.",
           "after": "“Patena et hostia supposita erigat brachia: Acceptabile fiat sacrificium istud omnipotenti deo.”",
           "locus_before": "chapter 23, cols. 992–994",
-          "locus_after": "canvas 300",
+          "locus_after": "canvas 300, f. 134v, col. 2, after the Creed",
           "evidence": [
             {
               "source_id": "low-countries-2026-12:chur-1497-book",
-              "locus": "canvas 300",
-              "claim": "Prints the direction and the words."
+              "locus": "canvas 300, f. 134v, col. 2, after the Creed",
+              "claim": "The priest raises his arms and prays that the sacrifice may be acceptable."
             }
           ]
         },
@@ -3904,17 +4123,17 @@
           "before": "The Roman guide has a short prayer each for bread and cup, and a third, to the Trinity, said bowing.",
           "after": "“Suscipe sancte pater … hanc immaculatam hostiam”; “Offerimus tibi domine calicem”.",
           "locus_before": "chapter 23, cols. 992–994",
-          "locus_after": "canvases 300–301",
+          "locus_after": "canvases 300–301, ff. 134v–135r, Suscipe sancte pater and Offerimus tibi",
           "evidence": [
             {
               "source_id": "low-countries-2026-12:chur-1497-book",
-              "locus": "canvases 300–301",
-              "claim": "Prints both prayers."
+              "locus": "canvases 300–301, ff. 134v–135r, Suscipe sancte pater and Offerimus tibi",
+              "claim": "Separate prayers for the host and chalice precede In spiritu humilitatis."
             },
             {
-              "source_id": "roman-stages-source-1570-rome",
-              "locus": "Order of Mass, pp. 233–239",
-              "claim": "Has both prayers, in the reading of the text kept on this site."
+              "source_id": "roman-stages-source-lippe",
+              "locus": "Lippe, p. 200, lines 1–10 and 19–24, reading lines 52–53 and 56–57",
+              "claim": "The Roman Missal printed at Milan in 1474 gives both Suscipe sancte pater and Offerimus tibi."
             }
           ]
         },
@@ -3923,12 +4142,12 @@
           "before": "The Roman guide has “Peace be with you”.",
           "after": "“Pax tibi et ecclesie dei”; “Habete vinculum pacis”.",
           "locus_before": "chapter 18",
-          "locus_after": "canvas 335",
+          "locus_after": "canvas 335, after Domine Iesu Christe qui dixisti",
           "evidence": [
             {
               "source_id": "low-countries-2026-12:chur-1497-book",
-              "locus": "canvas 335",
-              "claim": "Prints the words."
+              "locus": "canvas 335, after Domine Iesu Christe qui dixisti",
+              "claim": "The greeting includes the Church of God and is followed by an appeal to keep the bond of peace and charity."
             }
           ]
         },
@@ -3937,26 +4156,26 @@
           "before": "The Roman guide has other prayers here.",
           "after": "“Domine propicius esto mihi miserrimo peccatori”; “Corpus … proficiat mihi et omnibus circumstantibus”.",
           "locus_before": "chapter 23, cols. 992–994",
-          "locus_after": "canvas 336",
+          "locus_after": "canvas 336, after Domine non sum dignus",
           "evidence": [
             {
               "source_id": "low-countries-2026-12:chur-1497-book",
-              "locus": "canvas 336",
-              "claim": "Prints the words."
+              "locus": "canvas 336, after Domine non sum dignus",
+              "claim": "The priest asks mercy for himself and prays that Christ’s Body may benefit him and all those standing around."
             }
           ]
         },
         {
           "component": "ordinary",
           "before": "The Roman guide has another prayer after Communion.",
-          "after": "“Benedicta filia tu a domino. Quia per te fructum vite communicavimus”; “Nunc dimittis”.",
+          "after": "The priest greets the blessed daughter, recalls Christ healing the blind man and begins Nunc dimittis.",
           "locus_before": "chapter 23, cols. 992–994",
-          "locus_after": "canvas 337",
+          "locus_after": "canvas 337, between Corpus tuum and the blessing",
           "evidence": [
             {
               "source_id": "low-countries-2026-12:chur-1497-book",
-              "locus": "canvas 337",
-              "claim": "Prints the words."
+              "locus": "canvas 337, between Corpus tuum and the blessing",
+              "claim": "A greeting to the blessed daughter is followed by the healing of the blind man and a cue for Nunc dimittis."
             }
           ]
         },
@@ -3965,12 +4184,12 @@
           "before": "The priest blesses the people after Mass; the Roman guide gives no words.",
           "after": "“Benedicat et custodiat vos divina maiestas una deitas pater et filius et spiritussanctus.”",
           "locus_before": "chapter 21",
-          "locus_after": "canvas 337",
+          "locus_after": "canvas 337, last lines",
           "evidence": [
             {
               "source_id": "low-countries-2026-12:chur-1497-book",
-              "locus": "canvas 337",
-              "claim": "Prints the blessing."
+              "locus": "canvas 337, last lines",
+              "claim": "After two versicles the priest blesses the people in the name of the Trinity."
             }
           ]
         }
@@ -3978,46 +4197,498 @@
       "evidence": [
         {
           "source_id": "low-countries-2026-12:chur-1497-book",
-          "locus": "canvas 300",
-          "claim": "Prints the second Gloria."
+          "locus": "canvas 300, f. 134v, col. 1, De beata virgine",
+          "claim": "A second Gloria interweaves references to Mary, including Christ crowning her."
         },
         {
           "source_id": "low-countries-2026-12:chur-1497-book",
-          "locus": "canvas 300",
-          "claim": "Prints the direction and the words."
+          "locus": "canvas 300, f. 134v, col. 2, after the Creed",
+          "claim": "The priest raises his arms and prays that the sacrifice may be acceptable."
         },
         {
           "source_id": "low-countries-2026-12:chur-1497-book",
-          "locus": "canvases 300–301",
-          "claim": "Prints both prayers."
+          "locus": "canvases 300–301, ff. 134v–135r, Suscipe sancte pater and Offerimus tibi",
+          "claim": "Separate prayers for the host and chalice precede In spiritu humilitatis."
         },
         {
-          "source_id": "roman-stages-source-1570-rome",
-          "locus": "Order of Mass, pp. 233–239",
-          "claim": "Has both prayers, in the reading of the text kept on this site."
-        },
-        {
-          "source_id": "low-countries-2026-12:chur-1497-book",
-          "locus": "canvas 335",
-          "claim": "Prints the words."
+          "source_id": "roman-stages-source-lippe",
+          "locus": "Lippe, p. 200, lines 1–10 and 19–24, reading lines 52–53 and 56–57",
+          "claim": "The Roman Missal printed at Milan in 1474 gives both Suscipe sancte pater and Offerimus tibi."
         },
         {
           "source_id": "low-countries-2026-12:chur-1497-book",
-          "locus": "canvas 336",
-          "claim": "Prints the words."
+          "locus": "canvas 335, after Domine Iesu Christe qui dixisti",
+          "claim": "The greeting includes the Church of God and is followed by an appeal to keep the bond of peace and charity."
         },
         {
           "source_id": "low-countries-2026-12:chur-1497-book",
-          "locus": "canvas 337",
-          "claim": "Prints the words."
+          "locus": "canvas 336, after Domine non sum dignus",
+          "claim": "The priest asks mercy for himself and prays that Christ’s Body may benefit him and all those standing around."
         },
         {
           "source_id": "low-countries-2026-12:chur-1497-book",
-          "locus": "canvas 337",
-          "claim": "Prints the blessing."
+          "locus": "canvas 337, between Corpus tuum and the blessing",
+          "claim": "A greeting to the blessed daughter is followed by the healing of the blind man and a cue for Nunc dimittis."
+        },
+        {
+          "source_id": "low-countries-2026-12:chur-1497-book",
+          "locus": "canvas 337, last lines",
+          "claim": "After two versicles the priest blesses the people in the name of the Trinity."
         }
       ],
       "limitations": "The guide used for comparison is about four hundred years older. When each prayer came to Chur is not known.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "low-countries-2026-12:roman-1474-to-chur-1497",
+      "from_stage": "roman-stages-1474",
+      "to_stage": "low-countries-2026-12:chur-1497",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The Roman Missal of 1474 and the Chur Missal of 1497 share an order of prayer with differences in the approach to the altar, the offerings, the Canon and Communion.",
+      "components": [
+        "ordinary",
+        "rubrics",
+        "anaphoras"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The priest begins with Introibo, says the psalm Iudica me, repeats Introibo and then says Adiutorium.",
+          "after": "After vesting he says Iudica me before going to the altar. Adiutorium precedes Introibo.",
+          "locus_before": "Lippe, p. 198, lines 2–9, Iudica me and Introibo",
+          "locus_after": "canvas 27, col. 1, Iudica me and Introibo",
+          "evidence": [
+            {
+              "source_id": "roman-stages-source-lippe",
+              "locus": "Lippe, p. 198, lines 2–9, Iudica me and Introibo",
+              "claim": "The priest begins with Introibo, says the psalm Iudica me, repeats Introibo and then says Adiutorium."
+            },
+            {
+              "source_id": "low-countries-2026-12:chur-1497-book",
+              "locus": "canvas 27, col. 1, Iudica me and Introibo",
+              "claim": "After vesting he says Iudica me before going to the altar. Adiutorium precedes Introibo."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "A direction calls for confession and absolution without giving the names to invoke.",
+          "after": "The printed confession asks for the prayers of Florin, Lucius and Emerita among the saints.",
+          "locus_before": "Lippe, p. 198, lines 10–11, Confiteor",
+          "locus_after": "canvases 27, cols. 1–2, Confiteor",
+          "evidence": [
+            {
+              "source_id": "roman-stages-source-lippe",
+              "locus": "Lippe, p. 198, lines 10–11, Confiteor",
+              "claim": "A direction calls for confession and absolution without giving the names to invoke."
+            },
+            {
+              "source_id": "low-countries-2026-12:chur-1497-book",
+              "locus": "canvases 27, cols. 1–2, Confiteor",
+              "claim": "The printed confession asks for the prayers of Florin, Lucius and Emerita among the saints."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The priest says Aufer a nobis and, bowing, Oramus te before he goes up and kisses the altar.",
+          "after": "He goes up saying Aufer a nobis. Isti sancti accompanies the sign of the cross in the middle of the altar. He kisses the book and altar.",
+          "locus_before": "Lippe, p. 198, lines 21–32, Aufer a nobis and the approach to the altar",
+          "locus_after": "canvases 27–28, last lines of col. 2 and top of next page, Aufer a nobis and the approach to the altar",
+          "evidence": [
+            {
+              "source_id": "roman-stages-source-lippe",
+              "locus": "Lippe, p. 198, lines 21–32, Aufer a nobis and the approach to the altar",
+              "claim": "The priest says Aufer a nobis and, bowing, Oramus te before he goes up and kisses the altar."
+            },
+            {
+              "source_id": "low-countries-2026-12:chur-1497-book",
+              "locus": "canvases 27–28, last lines of col. 2 and top of next page, Aufer a nobis and the approach to the altar",
+              "claim": "He goes up saying Aufer a nobis. Isti sancti accompanies the sign of the cross in the middle of the altar. He kisses the book and altar."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The priest prays for forgiveness through the merits of the saints before going up. The directions take him from the kiss of the altar to the incense and Introit.",
+          "after": "After kissing the altar the priest pronounces general absolution from minor excommunication. Separate opening cues follow for Masses for the living and for the dead.",
+          "locus_before": "Lippe, p. 198, lines 24–32, prayers before the Introit",
+          "locus_after": "canvas 28, first column, prayers before the Introit",
+          "evidence": [
+            {
+              "source_id": "roman-stages-source-lippe",
+              "locus": "Lippe, p. 198, lines 24–32, prayers before the Introit",
+              "claim": "The priest prays for forgiveness through the merits of the saints before going up. The directions take him from the kiss of the altar to the incense and Introit."
+            },
+            {
+              "source_id": "low-countries-2026-12:chur-1497-book",
+              "locus": "canvas 28, first column, prayers before the Introit",
+              "claim": "After kissing the altar the priest pronounces general absolution from minor excommunication. Separate opening cues follow for Masses for the living and for the dead."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The servant offers the host to his living and true God.",
+          "after": "The servant says that he presumes to offer the host. Both forms remember the living and the dead.",
+          "locus_before": "Lippe, p. 200, lines 1–10, Suscipe sancte pater",
+          "locus_after": "canvases 300–301, f. 134v, col. 2 to f. 135r, col. 1, Suscipe sancte pater",
+          "evidence": [
+            {
+              "source_id": "roman-stages-source-lippe",
+              "locus": "Lippe, p. 200, lines 1–10, Suscipe sancte pater",
+              "claim": "The servant offers the host to his living and true God."
+            },
+            {
+              "source_id": "low-countries-2026-12:chur-1497-book",
+              "locus": "canvases 300–301, f. 134v, col. 2 to f. 135r, col. 1, Suscipe sancte pater",
+              "claim": "The servant says that he presumes to offer the host. Both forms remember the living and the dead."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The chalice is to rise before God with a sweet fragrance.",
+          "after": "The request for the chalice to rise before God ends with an appeal through Christ, without the words about fragrance.",
+          "locus_before": "Lippe, p. 200, lines 19–24, Offerimus tibi",
+          "locus_after": "canvas 301, f. 135r, col. 1, Offerimus tibi",
+          "evidence": [
+            {
+              "source_id": "roman-stages-source-lippe",
+              "locus": "Lippe, p. 200, lines 19–24, Offerimus tibi",
+              "claim": "The chalice is to rise before God with a sweet fragrance."
+            },
+            {
+              "source_id": "low-countries-2026-12:chur-1497-book",
+              "locus": "canvas 301, f. 135r, col. 1, Offerimus tibi",
+              "claim": "The request for the chalice to rise before God ends with an appeal through Christ, without the words about fragrance."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The priest invokes the almighty eternal God as sanctifier and asks a blessing on the sacrifice.",
+          "after": "The priest calls the sanctifier invisible and says his own unworthy hands have prepared the sacrifice.",
+          "locus_before": "Lippe, p. 200, lines 30–33, Veni sanctificator",
+          "locus_after": "canvases 301, f. 135r, cols. 1–2, Veni sanctificator",
+          "evidence": [
+            {
+              "source_id": "roman-stages-source-lippe",
+              "locus": "Lippe, p. 200, lines 30–33, Veni sanctificator",
+              "claim": "The priest invokes the almighty eternal God as sanctifier and asks a blessing on the sacrifice."
+            },
+            {
+              "source_id": "low-countries-2026-12:chur-1497-book",
+              "locus": "canvases 301, f. 135r, cols. 1–2, Veni sanctificator",
+              "claim": "The priest calls the sanctifier invisible and says his own unworthy hands have prepared the sacrifice."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The prayer to the Trinity follows the incense prayers and washing of hands. It recalls the Passion, Resurrection and Ascension.",
+          "after": "The prayer precedes the incense prayers and recalls the Incarnation and Nativity as well. The priest asks the saints to pray for all the faithful departed as well as for us.",
+          "locus_before": "Lippe, pp. 200–201, from p. 200, line 34 to p. 201, line 28, Suscipe sancta Trinitas",
+          "locus_after": "canvases 301–302, ff. 135r–v, Suscipe sancta Trinitas",
+          "evidence": [
+            {
+              "source_id": "roman-stages-source-lippe",
+              "locus": "Lippe, pp. 200–201, from p. 200, line 34 to p. 201, line 28, Suscipe sancta Trinitas",
+              "claim": "The prayer to the Trinity follows the incense prayers and washing of hands. It recalls the Passion, Resurrection and Ascension."
+            },
+            {
+              "source_id": "low-countries-2026-12:chur-1497-book",
+              "locus": "canvases 301–302, ff. 135r–v, Suscipe sancta Trinitas",
+              "claim": "The prayer precedes the incense prayers and recalls the Incarnation and Nativity as well. The priest asks the saints to pray for all the faithful departed as well as for us."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The priest asks the brothers to pray for him. The book gives the response Suscipiat.",
+          "after": "The priest addresses brothers and sisters. The directions that follow turn to receiving the offerings and facing the book.",
+          "locus_before": "Lippe, p. 201, lines 29–37, Orate pro me",
+          "locus_after": "canvas 302, f. 135v, col. 2, Orate pro me",
+          "evidence": [
+            {
+              "source_id": "roman-stages-source-lippe",
+              "locus": "Lippe, p. 201, lines 29–37, Orate pro me",
+              "claim": "The priest asks the brothers to pray for him. The book gives the response Suscipiat."
+            },
+            {
+              "source_id": "low-countries-2026-12:chur-1497-book",
+              "locus": "canvas 302, f. 135v, col. 2, Orate pro me",
+              "claim": "The priest addresses brothers and sisters. The directions that follow turn to receiving the offerings and facing the book."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The pope and bishop are named before the prayer widens to all who hold the faith.",
+          "after": "A place for the king’s name stands between the bishop and all who hold the faith.",
+          "locus_before": "Lippe, p. 206, lines 17–24, Te igitur",
+          "locus_after": "canvas 327, sig. t ii recto, Te igitur",
+          "evidence": [
+            {
+              "source_id": "roman-stages-source-lippe",
+              "locus": "Lippe, p. 206, lines 17–24, Te igitur",
+              "claim": "The pope and bishop are named before the prayer widens to all who hold the faith."
+            },
+            {
+              "source_id": "low-countries-2026-12:chur-1497-book",
+              "locus": "canvas 327, sig. t ii recto, Te igitur",
+              "claim": "A place for the king’s name stands between the bishop and all who hold the faith."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The two clauses distinguish those for whom we offer to God and those who offer the sacrifice of praise.",
+          "after": "The second clause repeats the word tibi, addressing God again when it mentions those who offer.",
+          "locus_before": "Lippe, p. 206, lines 25–31, Memento of the living",
+          "locus_after": "canvas 327, sig. t ii recto, Memento of the living",
+          "evidence": [
+            {
+              "source_id": "roman-stages-source-lippe",
+              "locus": "Lippe, p. 206, lines 25–31, Memento of the living",
+              "claim": "The two clauses distinguish those for whom we offer to God and those who offer the sacrifice of praise."
+            },
+            {
+              "source_id": "low-countries-2026-12:chur-1497-book",
+              "locus": "canvas 327, sig. t ii recto, Memento of the living",
+              "claim": "The second clause repeats the word tibi, addressing God again when it mentions those who offer."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "Between the words over bread and cup a direction tells the priest to put down the host and raise the chalice.",
+          "after": "Simili modo follows the words over the bread on the same line. The cup formula includes mysterium fidei, as in the Roman book.",
+          "locus_before": "Lippe, p. 207, lines 16–33, Qui pridie and Simili modo",
+          "locus_after": "canvas 329, sig. t iii recto, Qui pridie and Simili modo",
+          "evidence": [
+            {
+              "source_id": "roman-stages-source-lippe",
+              "locus": "Lippe, p. 207, lines 16–33, Qui pridie and Simili modo",
+              "claim": "Between the words over bread and cup a direction tells the priest to put down the host and raise the chalice."
+            },
+            {
+              "source_id": "low-countries-2026-12:chur-1497-book",
+              "locus": "canvas 329, sig. t iii recto, Qui pridie and Simili modo",
+              "claim": "Simili modo follows the words over the bread on the same line. The cup formula includes mysterium fidei, as in the Roman book."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The prayer remembers the Passion of Christ, God’s Son and our Lord.",
+          "after": "The same passage calls Christ our Lord and God.",
+          "locus_before": "Lippe, p. 207, line 34 to p. 208, line 5, Unde et memores",
+          "locus_after": "canvases 329–330, sig. t iii recto and verso, Unde et memores",
+          "evidence": [
+            {
+              "source_id": "roman-stages-source-lippe",
+              "locus": "Lippe, p. 207, line 34 to p. 208, line 5, Unde et memores",
+              "claim": "The prayer remembers the Passion of Christ, God’s Son and our Lord."
+            },
+            {
+              "source_id": "low-countries-2026-12:chur-1497-book",
+              "locus": "canvases 329–330, sig. t iii recto and verso, Unde et memores",
+              "claim": "The same passage calls Christ our Lord and God."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The printer marks a place for names with N. before the clause about those who have gone before us.",
+          "after": "The clause follows immediately, without the printed N. Both books ask for refreshment, light and peace.",
+          "locus_before": "Lippe, p. 208, lines 20–25, Memento of the dead",
+          "locus_after": "canvases 330–331, sig. t iii verso to t iiii recto, Memento of the dead",
+          "evidence": [
+            {
+              "source_id": "roman-stages-source-lippe",
+              "locus": "Lippe, p. 208, lines 20–25, Memento of the dead",
+              "claim": "The printer marks a place for names with N. before the clause about those who have gone before us."
+            },
+            {
+              "source_id": "low-countries-2026-12:chur-1497-book",
+              "locus": "canvases 330–331, sig. t iii verso to t iiii recto, Memento of the dead",
+              "claim": "The clause follows immediately, without the printed N. Both books ask for refreshment, light and peace."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The prayer speaks of the mingling and consecration of Christ’s Body and Blood.",
+          "after": "The prayer speaks of the mingling of the Body and Blood and asks for eternal life for those who receive.",
+          "locus_before": "Lippe, p. 210, lines 6–10, Fiat commixtio",
+          "locus_after": "canvas 334, between Pax Domini and Agnus Dei, Fiat commixtio",
+          "evidence": [
+            {
+              "source_id": "roman-stages-source-lippe",
+              "locus": "Lippe, p. 210, lines 6–10, Fiat commixtio",
+              "claim": "The prayer speaks of the mingling and consecration of Christ’s Body and Blood."
+            },
+            {
+              "source_id": "low-countries-2026-12:chur-1497-book",
+              "locus": "canvas 334, between Pax Domini and Agnus Dei, Fiat commixtio",
+              "claim": "The prayer speaks of the mingling of the Body and Blood and asks for eternal life for those who receive."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The priest asks Christ to give his Church peace and unity.",
+          "after": "Between those two requests the priest asks Christ to protect the Church.",
+          "locus_before": "Lippe, p. 210, lines 15–21, Domine Iesu Christe qui dixisti",
+          "locus_after": "canvas 335, opening prayer, Domine Iesu Christe qui dixisti",
+          "evidence": [
+            {
+              "source_id": "roman-stages-source-lippe",
+              "locus": "Lippe, p. 210, lines 15–21, Domine Iesu Christe qui dixisti",
+              "claim": "The priest asks Christ to give his Church peace and unity."
+            },
+            {
+              "source_id": "low-countries-2026-12:chur-1497-book",
+              "locus": "canvas 335, opening prayer, Domine Iesu Christe qui dixisti",
+              "claim": "Between those two requests the priest asks Christ to protect the Church."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The opening speaks of receiving Christ’s Body.",
+          "after": "The opening names both the Body and Blood of Christ.",
+          "locus_before": "Lippe, p. 210, lines 32–38, Perceptio corporis",
+          "locus_after": "canvases 335–336, across the page turn, Perceptio corporis",
+          "evidence": [
+            {
+              "source_id": "roman-stages-source-lippe",
+              "locus": "Lippe, p. 210, lines 32–38, Perceptio corporis",
+              "claim": "The opening speaks of receiving Christ’s Body."
+            },
+            {
+              "source_id": "low-countries-2026-12:chur-1497-book",
+              "locus": "canvases 335–336, across the page turn, Perceptio corporis",
+              "claim": "The opening names both the Body and Blood of Christ."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "Quid retribuam and Laudans invocabo surround the verse for the chalice. The verse for the bread stands alone.",
+          "after": "The same two verses frame the verse for the bread and recur around the verse for the chalice.",
+          "locus_before": "Lippe, p. 211, lines 1–16, Panem caelestem and Calicem salutaris",
+          "locus_after": "canvas 336, before and after Domine non sum dignus, Panem caelestem and Calicem salutaris",
+          "evidence": [
+            {
+              "source_id": "roman-stages-source-lippe",
+              "locus": "Lippe, p. 211, lines 1–16, Panem caelestem and Calicem salutaris",
+              "claim": "Quid retribuam and Laudans invocabo surround the verse for the chalice. The verse for the bread stands alone."
+            },
+            {
+              "source_id": "low-countries-2026-12:chur-1497-book",
+              "locus": "canvas 336, before and after Domine non sum dignus, Panem caelestem and Calicem salutaris",
+              "claim": "The same two verses frame the verse for the bread and recur around the verse for the chalice."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The priest asks that Christ’s Blood guard his soul for eternal life.",
+          "after": "The prayer asks that Christ’s Blood benefit us for eternal life.",
+          "locus_before": "Lippe, p. 211, lines 17–20, Sanguis Domini",
+          "locus_after": "canvas 336, before Quod ore, Sanguis Domini",
+          "evidence": [
+            {
+              "source_id": "roman-stages-source-lippe",
+              "locus": "Lippe, p. 211, lines 17–20, Sanguis Domini",
+              "claim": "The priest asks that Christ’s Blood guard his soul for eternal life."
+            },
+            {
+              "source_id": "low-countries-2026-12:chur-1497-book",
+              "locus": "canvas 336, before Quod ore, Sanguis Domini",
+              "claim": "The prayer asks that Christ’s Blood benefit us for eternal life."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The prayer after receiving the Blood leads straight to the prayer for purification.",
+          "after": "Between the two prayers comes the verse on the Word becoming flesh from John 1:14.",
+          "locus_before": "Lippe, p. 211, lines 21–31, Quod ore and Corpus tuum",
+          "locus_after": "canvases 336–337, across the page turn, Quod ore and Corpus tuum",
+          "evidence": [
+            {
+              "source_id": "roman-stages-source-lippe",
+              "locus": "Lippe, p. 211, lines 21–31, Quod ore and Corpus tuum",
+              "claim": "The prayer after receiving the Blood leads straight to the prayer for purification."
+            },
+            {
+              "source_id": "low-countries-2026-12:chur-1497-book",
+              "locus": "canvases 336–337, across the page turn, Quod ore and Corpus tuum",
+              "claim": "Between the two prayers comes the verse on the Word becoming flesh from John 1:14."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "After the blessing the priest bows before the middle of the altar. The prayer ends through Christ our Lord.",
+          "after": "The priest also bows at the middle of the altar after the blessing. The prayer closes with a reference to eternal life.",
+          "locus_before": "Lippe, p. 211, lines 32–39, Placeat tibi",
+          "locus_after": "canvas 338, prayer after the blessing, Placeat tibi",
+          "evidence": [
+            {
+              "source_id": "roman-stages-source-lippe",
+              "locus": "Lippe, p. 211, lines 32–39, Placeat tibi",
+              "claim": "After the blessing the priest bows before the middle of the altar. The prayer ends through Christ our Lord."
+            },
+            {
+              "source_id": "low-countries-2026-12:chur-1497-book",
+              "locus": "canvas 338, prayer after the blessing, Placeat tibi",
+              "claim": "The priest also bows at the middle of the altar after the blessing. The prayer closes with a reference to eternal life."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "roman-stages-source-lippe",
+          "locus": "Lippe, pp. 198, 200–201 and 206–211, Order of Mass",
+          "claim": "The Milan print supplies the Roman readings compared here, as edited by Lippe."
+        },
+        {
+          "source_id": "low-countries-2026-12:chur-1497-book",
+          "locus": "canvases 26–27, preparation and vesting",
+          "claim": "The book gives separate prayers for washing and drying the hands, then prayers for each vestment from amice to chasuble."
+        },
+        {
+          "source_id": "low-countries-2026-12:chur-1497-book",
+          "locus": "canvases 300–301, ff. 134v–135r, Suscipe sancte pater and Offerimus tibi",
+          "claim": "Separate prayers for the host and chalice precede In spiritu humilitatis."
+        },
+        {
+          "source_id": "low-countries-2026-12:chur-1497-book",
+          "locus": "canvases 327–331, Te igitur to Per ipsum",
+          "claim": "The Canon provides a place for the king’s name alongside the pope’s and bishop’s. The words over bread and cup appear in red."
+        },
+        {
+          "source_id": "low-countries-2026-12:chur-1497-book",
+          "locus": "canvas 336, after Domine non sum dignus",
+          "claim": "The priest asks mercy for himself and prays that Christ’s Body may benefit him and all those standing around."
+        },
+        {
+          "source_id": "low-countries-2026-12:chur-1497-book",
+          "locus": "canvas 588, last paragraph on defects in the Mass, and canvas 338, Placeat",
+          "claim": "The directions on correcting mistakes distinguish the time before the priest’s blessing from the time after it. The Ordinary gives the priest a prayer after that blessing."
+        }
+      ],
+      "limitations": "Lippe’s edition of the Milan print and one Munich copy of the Chur book show two forms of the Mass. The dates establish neither borrowing nor the first appearance of any prayer. Silence in a printed direction leaves practice open.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,
@@ -4393,30 +5064,100 @@
       "id": "low-countries-2026-12:chur-1497-to-chur-1589",
       "from_stage": "low-countries-2026-12:chur-1497",
       "to_stage": "low-countries-2026-12:chur-1589",
-      "kind": "revision",
+      "kind": "witness-succession",
       "status": "documented",
       "evidence_level": "scholarly-description",
-      "summary": "Bishop Peter Rascher has the Missal of Chur reprinted with light changes and later orders that only the books of Chur be used.",
+      "summary": "Bishop Peter Raschèr has the diocesan Missal reprinted. Durst describes the changes as slight.",
       "components": [
         "rubrics"
       ],
       "changes": [
         {
           "component": "rubrics",
-          "before": "The Missal of Chur had been printed in 1497.",
-          "after": "Missal 1589, Ritual 1590, Breviary 1595; “deren ausschliessliche Benutzung er 1598 vorschrieb”.",
-          "locus_before": "the whole book",
-          "locus_after": "the part on Bishop Rascher",
+          "before": "Ratdolt printed a Missal for Chur in 1497.",
+          "after": "Raschèr had the diocesan Missal printed again in 1589. Durst describes light changes.",
+          "locus_before": "BSB catalogue, imprint and date, and canvas 589, printer’s device",
+          "locus_after": "p. 18, BAC 281.01–02",
           "evidence": [
             {
-              "source_id": "low-countries-2026-12:durst-2002",
-              "locus": "the part on Bishop Rascher",
-              "claim": "Gives the four years and calls the books lightly changed reprints."
+              "source_id": "low-countries-2026-12:chur-1497-book",
+              "locus": "BSB catalogue, imprint and date, and canvas 589, printer’s device",
+              "claim": "The library dates Erhard Ratdolt’s Augsburg edition to 11 August 1497. The device bears his name."
+            },
+            {
+              "source_id": "low-countries-2026-12:chur-archive",
+              "locus": "p. 18, BAC 281.01–02",
+              "claim": "The archive lists the Chur Missals of 1497 and 1589 and marks both as scanned."
             },
             {
               "source_id": "low-countries-2026-12:mayer-chur",
-              "locus": "vol. 2, p. 186",
-              "claim": "Names the Missal of 1589 and the Breviary of 1595."
+              "locus": "vol. 2, p. 185, after the account of the Agenda",
+              "claim": "Mayer distinguishes the new editions of the Missal in 1589 and the Breviary in 1595."
+            },
+            {
+              "source_id": "low-countries-2026-12:durst-2002",
+              "locus": "Bishop Peter Raschèr, paragraph on reprinting the diocesan books",
+              "claim": "Durst describes the reprints as lightly modified versions of the pre-Tridentine Chur books."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "low-countries-2026-12:chur-1497-book",
+          "locus": "BSB catalogue, imprint and date, and canvas 589, printer’s device",
+          "claim": "The library dates Erhard Ratdolt’s Augsburg edition to 11 August 1497. The device bears his name."
+        },
+        {
+          "source_id": "low-countries-2026-12:chur-archive",
+          "locus": "p. 18, BAC 281.01–02",
+          "claim": "The archive lists the Chur Missals of 1497 and 1589 and marks both as scanned."
+        },
+        {
+          "source_id": "low-countries-2026-12:mayer-chur",
+          "locus": "vol. 2, p. 185, after the account of the Agenda",
+          "claim": "Mayer distinguishes the new editions of the Missal in 1589 and the Breviary in 1595."
+        },
+        {
+          "source_id": "low-countries-2026-12:durst-2002",
+          "locus": "Bishop Peter Raschèr, paragraph on reprinting the diocesan books",
+          "claim": "Durst describes the reprints as lightly modified versions of the pre-Tridentine Chur books."
+        }
+      ],
+      "limitations": "The two editions are identified. No particular change to the text or rubrics has yet been verified.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "low-countries-2026-12:chur-1589-to-chur-1598",
+      "from_stage": "low-countries-2026-12:chur-1589",
+      "to_stage": "low-countries-2026-12:chur-1598",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Bishop Peter Raschèr requires exclusive use of the diocesan Missal, Ritual and Breviary.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The diocesan Missal appeared in 1589, the Ritual in 1590 and the Breviary in 1595.",
+          "after": "In 1598 the bishop orders the exclusive use of these three diocesan books.",
+          "locus_before": "pp. 18–19, BAC 281.02, 286.02 and 283.03",
+          "locus_after": "Bishop Peter Raschèr, paragraph on the three reprints and the order of 1598",
+          "evidence": [
+            {
+              "source_id": "low-countries-2026-12:chur-archive",
+              "locus": "pp. 18–19, BAC 281.02, 286.02 and 283.03",
+              "claim": "The inventory dates the Missal to 1589, the Ritual to 1590 and the Breviary to 1595."
+            },
+            {
+              "source_id": "low-countries-2026-12:durst-2002",
+              "locus": "Bishop Peter Raschèr, paragraph on the three reprints and the order of 1598",
+              "claim": "Durst dates the order to use only these diocesan books to 1598 and says the reprints later slowed the introduction of the Roman books."
             }
           ]
         }
@@ -4424,18 +5165,18 @@
       "evidence": [
         {
           "source_id": "low-countries-2026-12:durst-2002",
-          "locus": "the part on Bishop Rascher",
-          "claim": "Gives the four years and calls the books lightly changed reprints."
+          "locus": "Bishop Peter Raschèr, paragraph on the three reprints and the order of 1598",
+          "claim": "Durst dates the order to use only these diocesan books to 1598 and says the reprints later slowed the introduction of the Roman books."
         },
         {
-          "source_id": "low-countries-2026-12:mayer-chur",
-          "locus": "vol. 2, p. 186",
-          "claim": "Names the Missal of 1589 and the Breviary of 1595."
+          "source_id": "low-countries-2026-12:chur-archive",
+          "locus": "pp. 18–19, BAC 281.02, 286.02 and 283.03",
+          "claim": "The inventory dates the Missal to 1589, the Ritual to 1590 and the Breviary to 1595."
         }
       ],
-      "limitations": "The reprint was not found on the web. What was changed is not told.",
+      "limitations": "The original order remains to be inspected. The year records the instruction. Parish compliance is unknown.",
       "comparison_ids": [],
-      "historical_parentage": "attributed",
+      "historical_parentage": "unestablished",
       "git_ancestry": false,
       "text_inheritance": false
     },
@@ -4499,33 +5240,108 @@
       "text_inheritance": false
     },
     {
-      "id": "low-countries-2026-12:chur-1589-to-chur-1605",
-      "from_stage": "low-countries-2026-12:chur-1589",
+      "id": "low-countries-2026-12:chur-1598-to-chur-1605",
+      "from_stage": "low-countries-2026-12:chur-1598",
       "to_stage": "low-countries-2026-12:chur-1605",
-      "kind": "revision",
+      "kind": "reception",
       "status": "documented",
       "evidence_level": "scholarly-description",
-      "summary": "After the reprints of his predecessor, the bishop orders the Roman Breviary and the exact rules of the Roman Missal.",
+      "summary": "Johann V instructs priests to observe the directions of the Roman Missal exactly. He also requires the Roman Breviary for the daily hours.",
       "components": [
         "rubrics"
       ],
       "changes": [
         {
           "component": "rubrics",
-          "before": "Only the books of Chur are to be used, by the order of 1598.",
-          "after": "“Bei der heiligen Messe haben die Priester die Vorschriften des römischen Missale genau zu beobachten.”",
-          "locus_before": "the part on Bishop Rascher",
-          "locus_after": "vol. 2, pp. 376–377",
+          "before": "Raschèr’s order of 1598 calls for exclusive use of the books of Chur.",
+          "after": "Johann V instructs priests to observe the directions of the Roman Missal exactly. He also requires the Roman Breviary for the daily hours.",
+          "locus_before": "Bishop Peter Raschèr, paragraph on the three reprints and the order of 1598",
+          "locus_after": "vol. 2, pp. 377–378",
+          "evidence": [
+            {
+              "source_id": "low-countries-2026-12:durst-2002",
+              "locus": "Bishop Peter Raschèr, paragraph on the three reprints and the order of 1598",
+              "claim": "Durst dates the order to use only these diocesan books to 1598 and says the reprints later slowed the introduction of the Roman books."
+            },
+            {
+              "source_id": "low-countries-2026-12:mayer-chur",
+              "locus": "vol. 2, p. 377, last two paragraphs",
+              "claim": "Johann V issued the decrees on 7 June 1605. Nikolaus Kalt printed them at Konstanz."
+            },
+            {
+              "source_id": "low-countries-2026-12:mayer-chur",
+              "locus": "vol. 2, p. 378, first paragraph",
+              "claim": "The decrees require use of the Roman Breviary for the daily hours and exact observance of the Roman Missal’s directions at Mass."
+            },
+            {
+              "source_id": "low-countries-2026-12:chur-archive",
+              "locus": "p. 66, BAC 722.02.01",
+              "claim": "The archive records the 1605 Decreta et Constitutiones of Johann V Flugi as scanned."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "low-countries-2026-12:durst-2002",
+          "locus": "Bishop Peter Raschèr, paragraph on the three reprints and the order of 1598",
+          "claim": "Durst dates the order to use only these diocesan books to 1598 and says the reprints later slowed the introduction of the Roman books."
+        },
+        {
+          "source_id": "low-countries-2026-12:mayer-chur",
+          "locus": "vol. 2, p. 377, last two paragraphs",
+          "claim": "Johann V issued the decrees on 7 June 1605. Nikolaus Kalt printed them at Konstanz."
+        },
+        {
+          "source_id": "low-countries-2026-12:mayer-chur",
+          "locus": "vol. 2, p. 378, first paragraph",
+          "claim": "The decrees require use of the Roman Breviary for the daily hours and exact observance of the Roman Missal’s directions at Mass."
+        },
+        {
+          "source_id": "low-countries-2026-12:chur-archive",
+          "locus": "p. 66, BAC 722.02.01",
+          "claim": "The archive records the 1605 Decreta et Constitutiones of Johann V Flugi as scanned."
+        }
+      ],
+      "limitations": "The date is that of issue according to Mayer. His summary leaves open when each parish changed books. The original statute still needs checking.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "low-countries-2026-12:chur-1605-to-chur-1633-1643",
+      "from_stage": "low-countries-2026-12:chur-1605",
+      "to_stage": "low-countries-2026-12:chur-1633-1643",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Fischer places diocesan acceptance of the Roman reform between 1633 and 1643. He names the Breviary, Missal and Ritual separately.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The decrees require use of the Roman Breviary for the daily hours and exact observance of the Roman Missal’s directions at Mass.",
+          "after": "Fischer places acceptance of the reform across the diocese between 1633 and 1643. He specifies the Roman Breviary of 1568, Missal of 1570 and Ritual of 1614.",
+          "locus_before": "vol. 2, p. 378, first paragraph",
+          "locus_after": "§4, pp. 138–139, paragraph spanning the page turn",
           "evidence": [
             {
               "source_id": "low-countries-2026-12:mayer-chur",
-              "locus": "vol. 2, pp. 376–377, the summary of the decrees of 7 June 1605",
-              "claim": "Sums up the order."
+              "locus": "vol. 2, p. 378, first paragraph",
+              "claim": "The decrees require use of the Roman Breviary for the daily hours and exact observance of the Roman Missal’s directions at Mass."
+            },
+            {
+              "source_id": "low-countries-2026-12:chur-fischer",
+              "locus": "§4, pp. 138–139, paragraph spanning the page turn",
+              "claim": "Fischer places acceptance of the reform across the diocese between 1633 and 1643. He specifies the Roman Breviary of 1568, Missal of 1570 and Ritual of 1614."
             },
             {
               "source_id": "low-countries-2026-12:durst-2002",
-              "locus": "the part on Bishop Rascher",
-              "claim": "Says that the Roman books came in under Bishop Johann V."
+              "locus": "The reform bishops, passage on parish visitation records for 1633–1643",
+              "claim": "Durst attributes the assessment of reception across the diocese to the visitation records."
             }
           ]
         }
@@ -4533,18 +5349,78 @@
       "evidence": [
         {
           "source_id": "low-countries-2026-12:mayer-chur",
-          "locus": "vol. 2, pp. 376–377, the summary of the decrees of 7 June 1605",
-          "claim": "Sums up the order."
+          "locus": "vol. 2, p. 378, first paragraph",
+          "claim": "The decrees require use of the Roman Breviary for the daily hours and exact observance of the Roman Missal’s directions at Mass."
+        },
+        {
+          "source_id": "low-countries-2026-12:chur-fischer",
+          "locus": "§4, pp. 138–139, paragraph spanning the page turn",
+          "claim": "Fischer places acceptance of the reform across the diocese between 1633 and 1643. He specifies the Roman Breviary of 1568, Missal of 1570 and Ritual of 1614."
         },
         {
           "source_id": "low-countries-2026-12:durst-2002",
-          "locus": "the part on Bishop Rascher",
-          "claim": "Says that the Roman books came in under Bishop Johann V."
+          "locus": "The reform bishops, passage on parish visitation records for 1633–1643",
+          "claim": "Durst attributes the assessment of reception across the diocese to the visitation records."
         }
       ],
-      "limitations": "Read as summed up by the historian, not in the printed decrees. The same historian credits a later bishop, Johann VI, with the Roman Missal for the whole diocese.",
+      "limitations": "The interval is Fischer’s estimate. Durst draws on the same research. The last recorded celebration with the Chur Missal remains unknown.",
       "comparison_ids": [],
-      "historical_parentage": "attributed",
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "low-countries-2026-12:chur-1605-to-chur-johann-vi",
+      "from_stage": "low-countries-2026-12:chur-1605",
+      "to_stage": "low-countries-2026-12:chur-johann-vi",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "According to Mayer, priests faced a fine of ten florins for using books other than the Roman Missal, Breviary and Ritual.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The decrees require use of the Roman Breviary for the daily hours and exact observance of the Roman Missal’s directions at Mass.",
+          "after": "Johann VI requires priests to use only Roman Missals, Breviaries and Rituals under penalty of ten florins.",
+          "locus_before": "vol. 2, p. 378, first paragraph",
+          "locus_after": "vol. 2, pp. 380–381, additional visitation decrees of Johann VI",
+          "evidence": [
+            {
+              "source_id": "low-countries-2026-12:mayer-chur",
+              "locus": "vol. 2, p. 378, first paragraph",
+              "claim": "The decrees require use of the Roman Breviary for the daily hours and exact observance of the Roman Missal’s directions at Mass."
+            },
+            {
+              "source_id": "low-countries-2026-12:mayer-chur",
+              "locus": "vol. 2, pp. 380–381, additional visitation decrees of Johann VI",
+              "claim": "Johann VI requires priests to use only Roman Missals, Breviaries and Rituals under penalty of ten florins."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "low-countries-2026-12:mayer-chur",
+          "locus": "vol. 2, p. 378, first paragraph",
+          "claim": "The decrees require use of the Roman Breviary for the daily hours and exact observance of the Roman Missal’s directions at Mass."
+        },
+        {
+          "source_id": "low-countries-2026-12:mayer-chur",
+          "locus": "vol. 2, pp. 380–381, additional visitation decrees of Johann VI",
+          "claim": "Johann VI requires priests to use only Roman Missals, Breviaries and Rituals under penalty of ten florins."
+        },
+        {
+          "source_id": "low-countries-2026-12:mayer-chur",
+          "locus": "vol. 2, p. 339, paragraph following the letter of 1 August 1645",
+          "claim": "Mayer credits Johann VI with withdrawing the diocesan Missal and Breviary in favour of the Roman books. He gives no date for this measure."
+        }
+      ],
+      "limitations": "These bounds give Johann VI’s episcopate. The decree could fall within the years Fischer gives for reception. Mayer supplies no precise date for it.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
       "git_ancestry": false,
       "text_inheritance": false
     },
@@ -4552,53 +5428,54 @@
       "id": "low-countries-2026-12:chur-1605-to-chur-1646",
       "from_stage": "low-countries-2026-12:chur-1605",
       "to_stage": "low-countries-2026-12:chur-1646",
-      "kind": "revision",
+      "kind": "witness-succession",
       "status": "documented",
       "evidence_level": "scholarly-description",
-      "summary": "Bishop Johann VI brings in the Roman books for the whole diocese and writes a separate book for the saints of the diocese.",
+      "summary": "A separate book of Offices for local saints appears in 1646. The clergy in each region choose which patron’s feast to keep as a day of rest.",
       "components": [
         "rubrics"
       ],
       "changes": [
         {
           "component": "rubrics",
-          "before": "The rules of 1605 speak of the Roman books only.",
-          "after": "The “Proprium Curiense” of 1646 adds Asimo, Valentinian, Ursicin, Adalgott, Victor and Eusebius.",
-          "locus_before": "vol. 2, pp. 376–377",
-          "locus_after": "vol. 2, pp. 339 and 379",
+          "before": "The 1605 decrees direct priests to recite the daily hours from the Roman Breviary.",
+          "after": "The 1646 Proper supplies Offices for local saints. Asimo, Valentinian, Ursicin, Adalgott, Victor and Eusebius had been missing from the old diocesan Breviary.",
+          "locus_before": "vol. 2, p. 378, first paragraph",
+          "locus_after": "vol. 2, pp. 339 and 373",
           "evidence": [
             {
               "source_id": "low-countries-2026-12:mayer-chur",
-              "locus": "vol. 2, pp. 339 and 379",
-              "claim": "Names the book, its year and the added saints."
+              "locus": "vol. 2, p. 378, first paragraph",
+              "claim": "The decrees require use of the Roman Breviary for the daily hours and exact observance of the Roman Missal’s directions at Mass."
+            },
+            {
+              "source_id": "low-countries-2026-12:chur-archive",
+              "locus": "p. 19, BAC 287.01, Officia propria",
+              "claim": "The archive lists the 1646 edition among the Offices for the saints of Chur."
+            },
+            {
+              "source_id": "low-countries-2026-12:mayer-chur",
+              "locus": "vol. 2, p. 339, paragraph on the Proprium Curiense",
+              "claim": "Mayer dates the printing to 1646 and describes how each region chose one of the two patrons’ feasts as a day of rest."
+            },
+            {
+              "source_id": "low-countries-2026-12:mayer-chur",
+              "locus": "vol. 2, p. 373, account of the Offices of diocesan saints",
+              "claim": "Mayer lists six saints missing from the old Breviary who appear in the Proper. He reports that the Congregation of Rites raised no objection after the nuncio sent a copy to Rome."
             }
           ]
         },
         {
           "component": "rubrics",
-          "before": "Both days were kept in the whole diocese, the history says.",
-          "after": "“Graubünden und Untervinschgau wählten den hl. Luzius, Obervinschgau den hl. Florin.”",
-          "locus_before": "vol. 2, p. 339",
-          "locus_after": "vol. 2, p. 339",
+          "before": "The feasts of Lucius and Florin had both been days of rest throughout the diocese.",
+          "after": "At the introduction of the Proper, Graubünden and the lower Vinschgau chose Lucius. The upper Vinschgau chose Florin.",
+          "locus_before": "vol. 2, p. 339, paragraph on the Proprium Curiense",
+          "locus_after": "vol. 2, p. 339, paragraph on the Proprium Curiense",
           "evidence": [
             {
               "source_id": "low-countries-2026-12:mayer-chur",
-              "locus": "vol. 2, p. 339",
-              "claim": "Tells of the choice."
-            }
-          ]
-        },
-        {
-          "component": "rubrics",
-          "before": "The order of 1605 asks priests to keep the rules of the Roman Missal exactly; the books of Chur had been printed again in 1589 and 1595.",
-          "after": "“Bischof Johann führte für die ganze Diözese das römische Brevier und Missale ein. Das bisherige Breviarium Curiense und Missale Curiense setzte er außer Gebrauch.”",
-          "locus_before": "vol. 2, pp. 376–377",
-          "locus_after": "vol. 2, p. 339",
-          "evidence": [
-            {
-              "source_id": "low-countries-2026-12:mayer-chur",
-              "locus": "vol. 2, p. 339",
-              "claim": "Says that Bishop Johann VI brought in the Roman Breviary and Missal for the whole diocese and put the books of Chur out of use."
+              "locus": "vol. 2, p. 339, paragraph on the Proprium Curiense",
+              "claim": "Mayer dates the printing to 1646 and describes how each region chose one of the two patrons’ feasts as a day of rest."
             }
           ]
         }
@@ -4606,23 +5483,28 @@
       "evidence": [
         {
           "source_id": "low-countries-2026-12:mayer-chur",
-          "locus": "vol. 2, pp. 339 and 379",
-          "claim": "Names the book, its year and the added saints."
+          "locus": "vol. 2, p. 378, first paragraph",
+          "claim": "The decrees require use of the Roman Breviary for the daily hours and exact observance of the Roman Missal’s directions at Mass."
+        },
+        {
+          "source_id": "low-countries-2026-12:chur-archive",
+          "locus": "p. 19, BAC 287.01, Officia propria",
+          "claim": "The archive lists the 1646 edition among the Offices for the saints of Chur."
         },
         {
           "source_id": "low-countries-2026-12:mayer-chur",
-          "locus": "vol. 2, p. 339",
-          "claim": "Tells of the choice."
+          "locus": "vol. 2, p. 339, paragraph on the Proprium Curiense",
+          "claim": "Mayer dates the printing to 1646 and describes how each region chose one of the two patrons’ feasts as a day of rest."
         },
         {
           "source_id": "low-countries-2026-12:mayer-chur",
-          "locus": "vol. 2, p. 339",
-          "claim": "Says that Bishop Johann VI brought in the Roman Breviary and Missal for the whole diocese and put the books of Chur out of use."
+          "locus": "vol. 2, p. 373, account of the Offices of diocesan saints",
+          "claim": "Mayer lists six saints missing from the old Breviary who appear in the Proper. He reports that the Congregation of Rites raised no objection after the nuncio sent a copy to Rome."
         }
       ],
-      "limitations": "The book was not seen. The parts read speak mostly of the daily services, not of the Masses. The history gives no year for the end of the Missal of Chur, only the bishop (1636–1661); another historian puts the Roman books under Johann V, who gave the order of 1605.",
+      "limitations": "The year dates the printing of Offices for local saints. It cannot date the withdrawal of the Chur Missal. The copy itself remains to be examined.",
       "comparison_ids": [],
-      "historical_parentage": "attributed",
+      "historical_parentage": "unestablished",
       "git_ancestry": false,
       "text_inheritance": false
     },
@@ -4692,22 +5574,27 @@
       "kind": "revision",
       "status": "documented",
       "evidence_level": "scholarly-description",
-      "summary": "The bishop has the book of 1646 checked and improved. Rome approves it.",
+      "summary": "Bishop Kaspar has the diocesan Proper revised. The old readings for Gaudentius return.",
       "components": [
         "rubrics"
       ],
       "changes": [
         {
           "component": "rubrics",
-          "before": "The old breviary of Chur had already taken over the story of a bishop of Novara. The book of 1646 goes further and makes Gaudentius bishop of Novara.",
-          "after": "The new book has the readings of the old breviary again.",
-          "locus_before": "vol. 1, the part on Saint Gaudentius",
-          "locus_after": "vol. 2, p. 675",
+          "before": "The Proper of 1646 identifies Gaudentius as bishop of Novara.",
+          "after": "The Proper of 1879 restores the old Breviary readings and calls Gaudentius a martyr.",
+          "locus_before": "vol. 1, pp. 36–37, account of Gaudentius",
+          "locus_after": "vol. 1, pp. 36–37 and vol. 2, p. 676",
           "evidence": [
             {
               "source_id": "low-countries-2026-12:mayer-chur",
-              "locus": "vol. 1, the part on Saint Gaudentius; vol. 2, p. 675",
-              "claim": "Gives the day of the approval and the change."
+              "locus": "vol. 1, pp. 36–37, account of Gaudentius",
+              "claim": "Mayer contrasts the story of the bishop of Novara in the 1646 Proper with the return to the earlier readings and the title of martyr in 1879."
+            },
+            {
+              "source_id": "low-countries-2026-12:mayer-chur",
+              "locus": "vol. 2, p. 676, final paragraph",
+              "claim": "The Congregation of Rites approved the revised Proper on 30 January 1879. The bishop published it on 19 February."
             }
           ]
         }
@@ -4715,11 +5602,16 @@
       "evidence": [
         {
           "source_id": "low-countries-2026-12:mayer-chur",
-          "locus": "vol. 1, the part on Saint Gaudentius; vol. 2, p. 675",
-          "claim": "Gives the day of the approval and the change."
+          "locus": "vol. 2, p. 676, final paragraph",
+          "claim": "The Congregation of Rites approved the revised Proper on 30 January 1879. The bishop published it on 19 February."
+        },
+        {
+          "source_id": "low-countries-2026-12:mayer-chur",
+          "locus": "vol. 1, pp. 36–37, account of Gaudentius",
+          "claim": "Mayer contrasts the story of the bishop of Novara in the 1646 Proper with the return to the earlier readings and the title of martyr in 1879."
         }
       ],
-      "limitations": "The book was not seen. The example given comes from the daily readings, not from a Mass.",
+      "limitations": "Mayer describes a change to Office readings. Neither an edition of this Proper nor any corresponding Mass text was inspected.",
       "comparison_ids": [],
       "historical_parentage": "established",
       "git_ancestry": false,
@@ -4754,10 +5646,18 @@
     {
       "id": "low-countries-2026-12:gap-chur-1589",
       "tradition_id": "low-countries-2026-12:chur",
-      "period": "1589–1605",
-      "missing": "The Missal of Chur of 1589, and what was changed in it.",
-      "next_source": "A copy in Chur or Zürich; no copy was found on the web.",
-      "consequence": "Two histories call it a reprint; the page cannot show the changes."
+      "period": "1497–1598",
+      "missing": "The exact changes in the 1589 reprint and the text of the 1598 order.",
+      "next_source": "Compare BAC 281.02 with BAC 281.01, beginning with the bishop’s letter, preparation, Canon and Communion. Seek Raschèr’s order separately.",
+      "consequence": "The dates of the edition and of the order are known. The prayers retained or changed in 1589 remain to be established."
+    },
+    {
+      "id": "low-countries-2026-12:gap-chur-reception",
+      "tradition_id": "low-countries-2026-12:chur",
+      "period": "1605–1661",
+      "missing": "The Latin statute of 1605, the dated visitation order imposing the fine and the last parish evidence for Mass from a Chur Missal.",
+      "next_source": "Read BAC 722.02.01 alongside the seventeenth-century visitation records for Unter der Landquart (BAC 786.02) and Walgau (BAC 787.02). Check dated instructions, parish inventories and reports of use separately.",
+      "consequence": "The instruction of 1605 and Fischer’s estimate of reception in 1633–1643 cannot supply a final parish date. The 1646 printing concerns the Office."
     },
     {
       "id": "low-countries-2026-12:gap-lausanne-geneva-books",

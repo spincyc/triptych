@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "prayers-coptic-basil-1288-1736-2026-12-26",
+  "title": "The Coptic anaphora of Basil in Vat.copt.17 and Tuki’s Roman edition",
+  "lane": "coptic-basil-1288-1736",
+  "side": "eastern",
+  "checked_on": "2026-12-26",
+  "reviewed_on": "2026-12-26",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/alexandrian.json",
+  "coverage_rows": [
+    "coptic"
+  ],
+  "uses": [
+    {
+      "use": "Coptic Catholic",
+      "disposition": "Advance documented state of 1736 in comparison with the manuscript. No new full text, rite-wide origin claim, parish date, or assertion of an immediate exemplar. Existing separately reviewed Arabic Creed and Bohairic Basil bindings retained."
+    },
+    {
+      "use": "Bohairic manuscript tradition",
+      "disposition": "Medieval comparison, creed cue and prayers checked. Nicolotti’s 2023 attribution concerns the book, no inference about the copying of any specific prayer."
+    },
+    {
+      "use": "Coptic Orthodox",
+      "disposition": "Orthodox edition 1902 as control only. Keep outside Catholic succession. Reported 1997 commission direction is a separate historical fact from local use."
+    },
+    {
+      "use": "Ge’ez and other rites",
+      "disposition": "Outside this focused comparison. No changed claims or coverage."
+    }
+  ],
+  "searches": [
+    "site:digital.ulb.uni-bonn.de 253288 Tuki Missale Coptice missale 1736",
+    "Tuki 1736 missale coptice liturgiarum 1736 Basilii Coptic ULB Bonn",
+    "1898 Catholic Coptic euchologion Mass Liturgy Coptic pdf 1898 catholic Tuki",
+    "Vat.copt.17 liturgia Vatican Coptic Basil 1288 Bohairic manuscript anaphora",
+    "site:digitale-sammlungen.ulb.uni-bonn.de 1703331 'Abd al-Masih 1902 Euchologion",
+    "English translation 'Tuki' 1736 'Missale' 1902 'Basil' coptic liturgies edition English",
+    "site:digi.vatlib.it terms download manuscript IIIF no bulk private study Biblioteca Apostolica Vaticana access images terms"
+  ],
+  "versions": [
+    {
+      "id": "alexandrian-stages-coptic1288",
+      "label": "Medieval manuscript with three anaphoras",
+      "date_label": "1288 (manuscript)",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Biblioteca Apostolica Vaticana, Vat.copt.17",
+      "witness_ids": [
+        "eastern:alex-coptic-vat17"
+      ]
+    },
+    {
+      "id": "alexandrian-stages-coptic1736",
+      "label": "Tuki’s Catholic printed book",
+      "date_label": "1736: publication",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Raphael Tuki, Missale copto arabicum, [Rome] 1736",
+      "witness_ids": [
+        "eastern:alex-coptic-1736"
+      ]
+    },
+    {
+      "id": "alexandrian-stages-coptic1898",
+      "label": "Catholic edition with intercession moved forward",
+      "date_label": "1898: publication",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Hūlāǧī’l-kanīsat al-iskandariyya / Euchologion of the Alexandrian Church, Cairo 1898",
+      "witness_ids": [
+        "eastern:alex-coptic-1898"
+      ]
+    },
+    {
+      "id": "alexandrian-stages-coptic1902-orthodox-control",
+      "label": "Cairo 1902 Coptic Orthodox Euchologion control (ʿAbd al-Masīḥ Ṣalīb / Claudius Labib)",
+      "date_label": "1902 (1618 of the Martyrs): publication",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Pi-ǧōm nte pieukhologion ethouab / Kitāb al-Khūlājī al-muqaddas (Cairo: ʿAyn Shams press, 1618 AM / 1902 AD); ULB Bonn 1703331",
+      "witness_ids": [
+        "eastern:alex-coptic1902-comparison"
+      ]
+    }
+  ],
+  "review_files": {
+    "packet_sha256": "3bc624320e92e2fb2c782e5ec87d7176b9c289953de5435ee2efdf38ebbd25de",
+    "cold_review_sha256": "936742cc995a40e4beb95d63d27a799998d46666dfd9d109aeb34d642f5c0753",
+    "image_roster_sha256": "238faae2c3a20fd13f8e64c0efeaaaa047a31472810addfabb889380b6d1b01d"
+  },
+  "independent_review": "The second reading matched the thirteen positions against both witnesses. It distinguishes the Creed cue from full text, the procession clause on Tuki II.86 from its continuation on II.87, and the opening verb repeated three times from a threefold repetition of the whole invitation. A book-level attribution cannot establish the exemplar of an individual prayer.",
+  "placements": [
+    {
+      "transition": "alexandrian-stages-coptic1288-1736-basil",
+      "evidence_level": "text-collated",
+      "change_count": 13,
+      "parts": {
+        "creed": 1,
+        "peace": 1,
+        "anaphora": 8,
+        "intercession": 3
+      }
+    }
+  ],
+  "remaining_gaps": [
+    {
+      "id": "alexandrian-stages-gap-coptic-exemplar",
+      "missing": "How the editors used Vat.copt.17, whether they consulted other copies, and where they found the full Creed. The manuscript gives only a cue here. The remaining rubrics, commemorations, Gregory and Cyril still need comparison."
+    }
+  ],
+  "unexamined": [
+    "Complete manuscript and printed-book comparison, alternative prayers, other representative manuscripts, origin of interpolated responses and editorial papers.",
+    "Cairo 1898 episcopal authority and printed text, disputed year 1897, Rome 1971, later Catholic printings and local dates.",
+    "Original commission record of 1997, Orthodox practices and witness-specific translation or verification for texts beyond the two already bound."
+  ],
+  "storage": "Retain bibliographic metadata, image or page locators, findings and checksums here. New research copies and review packets are temporary. Previously registered sources and transcriptions retain their own storage and rights records. No new right to distribute images or texts is inferred.",
+  "acquisitions": [
+    {
+      "id": "alexandrian-stages-vat17-facsimile",
+      "primary": "1288 Coptic manuscript with Arabic translation",
+      "items": [
+        {
+          "url": "https://digi.vatlib.it/view/MSS_Vat.copt.17",
+          "bytes": 18164,
+          "sha256": "cd5c2c14efc213f77c58b70ede42396a5411247f343368d597fe88813ad9b698"
+        },
+        {
+          "url": "https://digi.vatlib.it/iiif/MSS_Vat.copt.17/manifest.json",
+          "bytes": 161861,
+          "sha256": "26dafc5d631eb1ab1bdc5cbb130ede69ff43dc328ae545c54d2f72cd3fbbfbe2"
+        }
+      ],
+      "images": 133,
+      "inspected": "Openings 0029–0048 including the full span cited and a sample at 0053. Numbers are image numbers, not folios. Cite only 0030–0047 for readings.",
+      "unexamined": "Remainder of book including Gregory and Cyril, separate hands and marginalia, full diplomatic transcription, colophon dating, other manuscript exemplars and records of the editors.",
+      "storage": "Vatican Library images for private study in disposable scratch. Retain source links and descriptive readings, no reproduction or new binding."
+    },
+    {
+      "id": "alexandrian-stages-tuki1736",
+      "primary": "Rome 1736 Coptic Catholic, ULB Bonn 253288",
+      "items": [
+        {
+          "url": "https://digitale-sammlungen.ulb.uni-bonn.de/content/titleinfo/253288",
+          "bytes": 19420,
+          "sha256": "76ab6513c778b1ae1e15fb4b12e9956716bb97d124aed12f9dd148851972ba7e"
+        },
+        {
+          "url": "https://digitale-sammlungen.ulb.uni-bonn.de/i3f/v20/253288/manifest",
+          "bytes": 596854,
+          "sha256": "623d6ea2987cd4c108751340336f66a4c062f90448588b307bb5ea7869c692dc"
+        }
+      ],
+      "images": 676,
+      "inspected": "Rechecked images 378–420 (Part II pp. 85–127) and errata 667–671. Comparison limited to Creed, reconciliation, Basil at named loci. Coptic main text and both Creed columns. Blue reader additions excluded.",
+      "unexamined": "Other material outside these pages was not collated for this pass. Prior inventory retains its own documented scope. No continuity of individual images inferred from the old and new manifest hashes.",
+      "storage": "Existing Bonn derivative and native-book bindings retained without change. Fresh IIIF downloads in disposable scratch only. No new text payloads or derivative PDF."
+    },
+    {
+      "id": "alexandrian-stages-coptic1902-bonn",
+      "primary": "Cairo 1902 Coptic Orthodox edition, ULB Bonn 1703331",
+      "items": [
+        {
+          "url": "https://digitale-sammlungen.ulb.uni-bonn.de/content/titleinfo/1703331",
+          "bytes": 23081,
+          "sha256": "a4199ef8b8b6ef545802f4318f410f1ccbc5f2ab19e7ee0803c740bf05ab919b"
+        },
+        {
+          "url": "https://digitale-sammlungen.ulb.uni-bonn.de/i3f/v20/1703331/manifest",
+          "bytes": 645188,
+          "sha256": "10b5afca50c5caafc854baf03d839e9dbb0520772b59a3952d141d9d1da17964"
+        },
+        {
+          "url": "https://digitale-sammlungen.ulb.uni-bonn.de/download/pdf/1703331",
+          "bytes": 125137934,
+          "sha256": "4f7e97cd090512510e748ca29ee010242593fe6cca957f141af640399526be30"
+        }
+      ],
+      "inspected": "PDF 8 title, 10 errata, 301–306 Creed, 323–324 opening of Basil, 345–346 cup, 350–355 invocation and petitions, 365–366 saints and councils. Printed page = PDF number minus 11 at the compared passages. Verified Coptic, also Arabic procession and invocation.",
+      "unexamined": "Remaining prayers and rubric comparisons, marginal readings, wider editions and manuscript affiliations.",
+      "storage": "Existing source and remote links, no public copies of fresh research downloads."
+    },
+    {
+      "id": "alexandrian-stages-nicolotti2023",
+      "scholarship": "Andrea Nicolotti, Studi sull’Oriente Cristiano 27/2 (2023) pp. 199–207, University of Turin copy",
+      "items": [
+        {
+          "url": "https://iris.unito.it/retrieve/e8cd34d8-0f83-482c-b55d-e64b175cfc33/Nicolotti%2C%20Una%20nuova%20edizione%20dell%E2%80%99eucologio%20copto%20ortodosso.pdf",
+          "bytes": 160073,
+          "sha256": "655099ec4d45e92bef3061152e8c09148f72208c47b50801acf6c594964b4592"
+        }
+      ],
+      "inspected": "Printed 199–202, image checks at 201–202 (PDF pp. 4–5). P. 201 second paragraph names Vat.copt.17 and attributes 1736 to it without hesitation at book level. Next paragraph and n. 6 identify editor/edition. P. 202 first and second paragraphs plus n. 8 give dates, editorial method, and reported 1997 Orthodox decision.",
+      "unexamined": "Later article detail 203–207, underlying production papers, 1997 decision itself and degree of local use.",
+      "storage": "Copyrighted modern article, private study and bibliographic citation only."
+    }
+  ],
+  "other_versions": [
+    "Bohairic fragment ca. 1235–1250 mentioned in Nicolotti p. 201 n. 4, text unexamined. Vat.copt.28 of 1306, Vat.copt.38 of the 1370s and Vat.copt.27 of the fifteenth century are diaconal comparanda on p. 201, unexamined.",
+    "1288 Vatican Vat.copt.17, directly compared for the cited places. The Creed is only cued, so no attribution of the earlier procession wording at that locus.",
+    "1736 Rome, Tuki. Directly compared. Attribution from Nicolotti p. 201, historical parentage attributed at book level. Separate earlier article on the tasting has p. 11 where the scanned Basil text is II.110.",
+    "1887 Coptic Orthodox edition mentioned by Nicolotti p. 202, unexamined. No new stage.",
+    "1897 Catholic edition date in Nicolotti p. 202. No copy checked and no way here to distinguish a date error from another edition. Retain as unresolved lead beside the other evidence for 1898.",
+    "1898 Cairo Catholic still unseen. Google and Oxford copy formerly catalogued 1898 is the 1902 Orthodox edition per earlier inventory. No evidence of 1898 text taken from that control. No substitute from 1898 synod.",
+    "1902 Cairo Ṣalīb/Labib Coptic Orthodox, direct comparison at selected places only. Its 1936 and 1959 re-editions are reported by Nicolotti, p. 202, unexamined and no separate changes inferred.",
+    "1971 Catholic Euchologion, secondary mention in Nicolotti p. 202. Its text was not accessed. Later Catholic printings not examined in this comparison.",
+    "1997 Orthodox liturgical commission direction reported on p. 202, no direct evidence of local use. Nicolotti reports a modern republication of Ṣalīb at p. 202, unexamined, not a dated revision here.",
+    "No edition-matched English translation established in this search. Other manuscripts or modern translations cannot supply the missing Catholic text."
+  ]
+}
