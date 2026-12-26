@@ -25,7 +25,7 @@ Previsto · [Encíclicas papales](../../encyclicals/) incluye resúmenes generad
 
 | Publicación | ChatGPT | Claude | Gemini | Enfoque |
 | --- | --- | --- | --- | --- |
-| **Leer metafísica** | [Leer](../../web/gpt/articles/es-us/faith/reading-metaphysics.html) | — | Previsto · [en inglés](../../web/gemini/articles/faith/reading-metaphysics.html) | Nueve lecciones y seis preguntas para leer textos de san Agustín, santo Tomás de Aquino y el Concilio Vaticano I. |
+| **Leer metafísica** | [Leer](../../web/gpt/articles/es-us/faith/reading-metaphysics.html) | — | [Leer](../../web/gemini/articles/es-us/faith/reading-metaphysics.html) | Nueve lecciones y seis preguntas para leer textos de san Agustín, santo Tomás de Aquino y el Concilio Vaticano I. |
 
 ## Los novísimos {#the-four-last-things}
 

@@ -1,0 +1,39 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "article-v1"
+pdftitle = "Leer metafísica: cómo seguir un argumento en Aristóteles y santo Tomás de Aquino"
+pdfsubject = "Guía práctica para seguir argumentos clásicos de metafísica en Aristóteles y santo Tomás de Aquino"
+title-page = "stacked"
+title = "Leer metafísica"
+subtitle = "Cómo seguir un argumento en Aristóteles y santo Tomás de Aquino"
+description = "Guía práctica de lectura filosófica clásica"
+note = "Guía de estudio de Triptych sobre lectura filosófica. El alcance, las fuentes y las precisiones metodológicas figuran en el apéndice correspondiente."
+tocdepth = "1"
+notes = "none"
+notes-title = "Notas"
+
+[document.main]
+body = [
+  "sections/00-apertura",
+  "sections/01-leccion-0",
+  "sections/02-leccion-1",
+  "sections/03-leccion-2",
+  "sections/04-leccion-3",
+  "sections/05-leccion-4",
+  "sections/06-leccion-5",
+  "sections/07-leccion-6",
+  "sections/08-leccion-7",
+  "sections/09-leccion-8",
+  '\clearpage',
+]
+appendices = [
+  "sections/80-apendice-fuentes-historicas",
+  '\clearpage',
+  "sections/85-apendice-hoja-de-lectura",
+  '\clearpage',
+  { source = "sections/90-alcance-metodo-y-precisiones", roles = ["scope-appendix"] },
+  { source = "sections/99-referencias", roles = ["references"] },
+]
