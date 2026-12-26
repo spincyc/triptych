@@ -49,12 +49,24 @@ provider = "gpt"
 run_id = "0c4006a93836e40b"
 workflow = "proper-study"
 workflow_version = 26
-stage = "research-review"
+stage = "homily-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "0c4006a93836e40b"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -68,3 +80,35 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 1
+disposition = "PASS"
+run_id = "0c4006a93836e40b"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 1
+disposition = "PASS"
+run_id = "0c4006a93836e40b"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily/90-apparatus.tex:26–30, research/production-review.md:168–170, research/source-bindings.toml:181–187,215–220 y research/source-dispositions.toml:243,287"
+problem = "La nota y la reseña de producción identifican las consultas de Mt 3, 5-6. 13-17 y Jn 4, 1-2 en Torres Amat. Comprobé los pasajes en los dos archivos registrados, que respaldan lo predicado. Los registros de los lugares consultados en esas mismas fuentes (22 y 26) solo enumeran Mt 2 y Jn 1, de modo que quien siga esos registros por sí solos perderá las dos consultas adicionales."
+required_result = "Cuando se actualicen los registros de investigación, añadir a la fuente 22 «Mt 3, 5-6. 13-17, la protesta de Juan y el descenso del Espíritu» y a la 26 «Jn 4, 1-2, Jesús bautiza por medio de los discípulos», con los lugares y las huellas correspondientes en ambos registros. La predicación y sus referencias pueden conservarse."

@@ -1,0 +1,42 @@
+[document]
+type = "proper-study-v1"
+title = "Bautismo del Señor"
+running-head = "Bautismo del Señor"
+
+[document.main]
+pdftitle = "Bautismo del Señor en el Misal Romano de 1962"
+pdfsubject = "El testimonio del Bautista y las ofrendas de los Magos en la Misa del 13 de enero de 2027"
+subtitle = "In Commemoratione Baptismatis D. N. I. C."
+source-line = "Missale Romanum (1962) · Fiesta de segunda clase · Blanco"
+occasion-line = "Miércoles 13 de enero de 2027"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "commentary" },
+  { component = "recognition" },
+  { component = "gifts" },
+  { component = "comparison" },
+]
+apparatus = [{ component = "study-apparatus" }]
+
+[document.synthesis]
+pdftitle = "Bautismo del Señor. Síntesis de los propios del Misal Romano de 1962"
+pdfsubject = "Qué aprendió Juan al ver descender al Espíritu y qué ofrecemos a Cristo cuando venimos a adorarlo"
+subtitle = "El Cordero de Dios y los dones de los Magos"
+source-line = "Misal Romano de 1962 · Síntesis · Fiesta de segunda clase · Blanco"
+occasion-line = "Miércoles 13 de enero de 2027"
+opening = [{ component = "concise-inventory" }, { component = "concise-overview" }]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "Bautismo del Señor. Homilía para el 13 de enero de 2027"
+pdfsubject = "El testimonio de Juan sobre el que bautiza en el Espíritu Santo"
+subtitle = "¿Quién nos bautizó?"
+source-line = "Misal Romano de 1962 · Homilía · Fiesta de segunda clase"
+occasion-line = "Miércoles 13 de enero de 2027"
+homily = [{ component = "homily-body" }]
+apparatus = [{ component = "homily-apparatus" }]
