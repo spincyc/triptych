@@ -1,8 +1,8 @@
 classification_schema = 1
 record_type = "publication-source-classification-review"
-audited_on = "2026-12-21"
-publication_snapshot = "sha256:fbea6f541134f00c19eb911f0050e70469ff82d6836a090a52ee5e99b6ef70d2"
-classification_snapshot = "sha256:6a7cf903edbf76d5dc1bf7f3eac51b41547883df5876d650d191814d7f46974b"
+audited_on = "2026-12-26"
+publication_snapshot = "sha256:c0a50fbb2b84ab31622bc3ab69c046e7b0e9e6bf4fe06505665d2be0deb1f250"
+classification_snapshot = "sha256:7faad24f14cd7ccef77c924aed060bc60200795a6a6bcf236d2cc3fd290f606c"
 
 [[classifications]]
 document = "articles/canon-law/natural-positive-divine-human-law"
@@ -133,6 +133,14 @@ document = "articles/scripture/the-linen-cloths-at-the-empty-tomb"
 source_categories = ["classical", "historical-primary", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
 
 [[classifications]]
+document = "biographies/es-us/saint-john-chrysostom"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "secondary"]
+
+[[classifications]]
+document = "biographies/es-us/saint-john-of-damascus"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
 document = "biographies/saint-ambrose-of-milan"
 source_categories = ["historical-primary", "liturgical", "patristic"]
 
@@ -147,6 +155,14 @@ source_categories = ["historical-primary", "liturgical", "magisterial", "patrist
 [[classifications]]
 document = "biographies/saint-john-of-damascus"
 source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
+document = "devotions/es-us/novenas/00-ascension-to-pentecost"
+source_categories = ["historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture"]
+
+[[classifications]]
+document = "devotions/es-us/novenas/00-ascension-to-pentecost-daily-prayer"
+source_categories = ["historical-primary", "liturgical", "magisterial", "prayer-devotional", "scripture"]
 
 [[classifications]]
 document = "devotions/novenas/00-ascension-to-pentecost"
@@ -167,6 +183,14 @@ source_categories = ["historical-primary", "liturgical", "magisterial", "patrist
 [[classifications]]
 document = "history/catholic-exorcism/01-history-and-current-practice"
 source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
+document = "history/es-us/biblical-translations/01-septuagint"
+source_categories = ["classical", "historical-primary", "magisterial", "patristic", "scripture", "secondary"]
+
+[[classifications]]
+document = "history/es-us/biblical-translations/02-vulgate"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scripture", "secondary"]
 
 [[classifications]]
 document = "history/es-us/catholic-exorcism/01-history-and-current-practice"
