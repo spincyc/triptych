@@ -1,0 +1,45 @@
+[document]
+type = "proper-study-v1"
+title = "Primer Domingo de Cuaresma"
+running-head = "Primer Domingo de Cuaresma"
+
+[document.main]
+pdftitle = "Primer Domingo de Cuaresma — El amparo de Dios y el ayuno de Cristo"
+pdfsubject = "La Misa del Primer Domingo de Cuaresma según el Misal Romano de 1962, el 14 de febrero de 2027"
+subtitle = "Dominica I in Quadragesima · El amparo de Dios y el ayuno de Cristo"
+source-line = "Missale Romanum (1962) · Estudio extenso"
+occasion-line = "14 de febrero de 2027 · Domingo de primera clase · Estación en San Juan de Letrán"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "commentary" },
+  { component = "refuge" },
+  { component = "fast" },
+  { component = "comparison" },
+]
+apparatus = [{ component = "study-apparatus" }]
+
+[document.synthesis]
+pdftitle = "Primer Domingo de Cuaresma — Síntesis de los propios de la Misa"
+pdfsubject = "La promesa del salmo y el ayuno del Hijo en la Misa del 14 de febrero de 2027 según el Misal Romano de 1962"
+subtitle = "El hambre de Jesús y la promesa de los ángeles"
+source-line = "Misal Romano de 1962 · Síntesis"
+occasion-line = "14 de febrero de 2027 · Domingo de primera clase · Estación en San Juan de Letrán"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "Primer Domingo de Cuaresma — Homilía"
+pdfsubject = "El amparo de Dios en la tribulación. Misa del 14 de febrero de 2027 según el Misal Romano de 1962"
+subtitle = "Cómo guardó Dios a los apóstoles cuando los azotaron"
+source-line = "Misal Romano de 1962 · Homilía"
+occasion-line = "14 de febrero de 2027 · Domingo de primera clase · Estación en San Juan de Letrán"
+homily = [{ component = "homily-body" }]
+apparatus = [{ component = "homily-apparatus" }]
