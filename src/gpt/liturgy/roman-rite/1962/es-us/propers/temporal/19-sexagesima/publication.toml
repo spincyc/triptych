@@ -1,0 +1,45 @@
+[document]
+type = "proper-study-v1"
+title = "Domingo de Sexagésima"
+running-head = "Domingo de Sexagésima"
+
+[document.main]
+pdftitle = "Domingo de Sexagésima en el Misal Romano de 1962"
+pdfsubject = "La intercesión de san Pablo y la paciencia de quienes escuchan la palabra de Dios"
+subtitle = "Dominica in Sexagesima · El aguijón de Pablo y las espinas del sembrado"
+source-line = "Missale Romanum (1962) · Estación en San Pablo"
+occasion-line = "31 de enero de 2027 · Domingo de segunda clase"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "commentary" },
+  { component = "defense-in-weakness" },
+  { component = "hearing-with-fruit" },
+  { component = "comparison" },
+]
+apparatus = [{ component = "study-apparatus" }]
+
+[document.synthesis]
+pdftitle = "Domingo de Sexagésima · Síntesis de la Misa del Misal Romano de 1962"
+pdfsubject = "El amparo de san Pablo y la conversión de quienes persiguen al Apóstol"
+subtitle = "El prisionero y los que lo escuchan"
+source-line = "Síntesis · Misal Romano de 1962 · Estación en San Pablo"
+occasion-line = "31 de enero de 2027 · Domingo de segunda clase"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "Domingo de Sexagésima · Homilía para la Misa del Misal Romano de 1962"
+pdfsubject = "Los desvelos de san Pablo y la paciencia de quienes escuchan la palabra de Dios"
+subtitle = "El desvelo por un enfermo"
+source-line = "Homilía · Misal Romano de 1962"
+occasion-line = "31 de enero de 2027 · Domingo de segunda clase"
+homily = [{ component = "homily-body" }]
+apparatus = [{ component = "homily-apparatus" }]
