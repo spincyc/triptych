@@ -49,12 +49,24 @@ provider = "gpt"
 run_id = "15d2b32e43e9c14b"
 workflow = "proper-study"
 workflow_version = 26
-stage = "research-review"
+stage = "homily-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "15d2b32e43e9c14b"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -68,3 +80,35 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 1
+disposition = "PASS"
+run_id = "15d2b32e43e9c14b"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 1
+disposition = "PASS"
+run_id = "15d2b32e43e9c14b"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily/10-body.tex:156–158, compared with 19-sexagesima/sections/homily/10-body.tex:138–139 and 20-quinquagesima/sections/homily/10-body.tex:139–141"
+problem = "Three Sundays in succession end with ‘you can hope’ followed by what the hearer will do in heaven with another person. The invitation to write is particular to this Sunday and the Tract fully warrants the hope of seeing Christ, but the familiar last sentence makes that hope sound rehearsed across the series."
+required_result = "Vary the last sentence while keeping the hope of seeing Christ together and the distinction between a hope and a guarantee. For instance, ‘When you ask God for one more day together, you have reason to hope that one day you will both see Christ as the angels see him now.’ Or, ‘Even as we ask for another day together, we look forward to seeing our risen Lord together in his glory.’"
