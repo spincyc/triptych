@@ -84599,9 +84599,66 @@ fragments:
     first_verse: 1
     last_chapter: 2
     last_verse: 12
-  basis: Sabbatismus, OEBPS/ch016.xhtml, pairs 3–9. The Epiphany homily at Saint Peter’s explains the star,
-    Herod’s alarm, the witness to Bethlehem, the gifts and the return by another road. The heading names
-    Matthew 2:1–12 and the exposition follows the reading in pair 2.
+  additional_extents:
+  - token: Luke
+    first_chapter: 2
+    first_verse: 8
+    last_chapter: 2
+    last_verse: 11
+  - token: 1Cor
+    first_chapter: 14
+    first_verse: 22
+    last_chapter: 14
+    last_verse: 22
+  - token: Matt
+    first_chapter: 27
+    first_verse: 51
+    last_chapter: 27
+    last_verse: 52
+  - token: Gen
+    first_chapter: 27
+    first_verse: 1
+    last_chapter: 27
+    last_verse: 1
+  - token: Gen
+    first_chapter: 27
+    first_verse: 28
+    last_chapter: 27
+    last_verse: 29
+  - token: Gen
+    first_chapter: 25
+    first_verse: 25
+    last_chapter: 25
+    last_verse: 25
+  - token: Cant
+    first_chapter: 5
+    first_verse: 5
+    last_chapter: 5
+    last_verse: 5
+  - token: Joel
+    first_chapter: 1
+    first_verse: 17
+    last_chapter: 1
+    last_verse: 17
+  - token: Gen
+    first_chapter: 3
+    first_verse: 6
+    last_chapter: 3
+    last_verse: 6
+  basis: Sabbatismus, EPUB retrieved on 16 December 2026, OEBPS/ch016.xhtml, pairs 3–9 (Spanish text, lines 91–97).
+    The Epiphany homily at Saint Peter’s follows the reading of Matthew 2:1–12 in pair 2. Gregory explains
+    Herod’s alarm, the star, the gifts and the return by another road. In §1 he contrasts the angel’s announcement
+    to the shepherds (Luke 2:8–11) with the silent star that led the Magi. He extends Paul’s distinction between
+    prophecy for believers and tongues as a sign for unbelievers (1 Corinthians 14:22) to the two audiences.
+    In §2 the earthquake, the splitting of the rocks and the rising of the dead (Matthew 27:51–52) show
+    creation acknowledging its Lord. Gregory compares those who knew the prophecy about Bethlehem yet failed
+    to recognize Christ with Isaac. Blind to the son before him (Genesis 27:1), Isaac foresaw Jacob’s future
+    in his blessing (27:28–29). In §4 Jacob’s grasp of Esau’s
+    foot (Genesis 25:25) shows that their births overlapped, yet the twins’ lives differed despite the same stars.
+    In §6 the hands dripping myrrh (Canticle of Canticles 5:5) are the Church’s workers who fight for God to the
+    death. The beasts rotting in their dung (opening clause of Joel 1:17) signify those who die enslaved to lust.
+    In §7 the Magi’s return by another road reverses the pursuit of what pleased the eye and the tasting of the
+    forbidden fruit (Genesis 3:6).
   composition_date_unestablished: The work description places the collection around 590–592. The Latin and Spanish
     headings give the feast and basilica without an individual year for Homily X.
 - passage_id: passage.john-chrysostom.homiliae-in-matthaeum.1888-prevost-riddle-npnf1-10-ccel.64.vineyard
@@ -87949,3 +88006,39 @@ fragments:
     last_chapter: 25
     last_verse: 40
   basis: "Triptych’s English of the Latin passage that it is linked with, on the same verses. It stands in place of Historical Christian Faith’s machine translation by ChatGPT, which was withdrawn because it reverses the sense: grace gives a man debtors, and does not make him one."
+- passage_id: passage.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.iii-41-2-reply-2
+  work_id: work.thomas-aquinas.summa-theologiae
+  no_harvest_alias: The aliases for Thomas Aquinas list neither Summa theologiae nor Summa theologica.
+  numbering: vulgate
+  extent:
+    token: Matt
+    first_chapter: 4
+    first_verse: 1
+    last_chapter: 4
+    last_verse: 1
+  basis: Summa theologiae III, q. 41, a. 2, reply 2, English Dominican version, lines 20655–20680. Aquinas explains
+    how the Holy Ghost leads Christ into the desert and moves the faithful to undertake a good work even when
+    the devil opposes it. The warning to Lot illustrates an occasion of sin to avoid.
+  composition_date_unestablished: Neither the work record nor this article in the Latin and English editions establishes a
+    year of composition.
+- passage_id: passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-41-2-reply-2
+  work_id: work.thomas-aquinas.summa-theologiae
+  no_harvest_alias: The aliases for Thomas Aquinas list neither Summa theologiae nor Summa theologica.
+  numbering: vulgate
+  extent:
+    token: Matt
+    first_chapter: 4
+    first_verse: 1
+    last_chapter: 4
+    last_verse: 1
+  basis: Summa theologiae III, q. 41, a. 2, reply 2, Corpus Thomisticum, line 49. Aquinas explains what it means
+    for the Spirit to lead Christ into the desert. He distinguishes courting sin from undertaking a good work
+    that provokes the devil’s envy. The warning to Lot illustrates the first case.
+  composition_date_unestablished: Neither the work record nor this article in the Latin and English editions establishes a
+    year of composition.
+  english_versions:
+  - passage_id: passage.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.iii-41-2-reply-2
+    coverage: whole
+    basis: Both replies distinguish the two occasions of temptation and end with the greater strength of the
+      Spirit’s help (maius). The English notes identify the passage attributed to Chrysostom as coming from the
+      Opus Imperfectum and give an alternative translation for the variant magis.
