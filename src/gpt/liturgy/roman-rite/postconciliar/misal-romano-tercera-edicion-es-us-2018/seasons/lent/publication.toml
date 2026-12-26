@@ -1,0 +1,33 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Cuaresma. Junto al pozo y ante el sepulcro"
+pdfsubject = "Desde el Miércoles de Ceniza hasta la tarde del Jueves Santo. La Misa, la Liturgia de las Horas y la oración en casa en las diócesis de Estados Unidos."
+pdfkeywords = "Cuaresma, Semana Santa, iniciación cristiana, escrutinios, penitencia, Misal Romano, Liturgia de las Horas"
+title-style = "series-detail"
+series-line = "Manual de los tiempos litúrgicos de Triptych"
+title = "Cuaresma"
+subtitle = "Junto al pozo y ante el sepulcro"
+title-detail = "Misal Romano, tercera edición (2018) y Leccionario en español para las diócesis de Estados Unidos"
+body = [
+  "sections/05-hoy",
+  "sections/10-historia",
+  "sections/20-oracion",
+  "sections/30-ceniza",
+  "sections/40-desierto",
+  "sections/45-monte",
+  "sections/50-pozo",
+  "sections/55-luz",
+  "sections/60-betania",
+  "sections/70-semana-santa",
+]
+apparatus = [
+  { source = "sections/90-libros", roles = ["scope-appendix"] },
+  "sections/92-oraciones",
+  { source = "sections/99-referencias", roles = ["references"] },
+]
