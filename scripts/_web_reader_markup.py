@@ -16,6 +16,8 @@ turns each into its reader markup and refuses anything unbalanced:
   (a landscape page) gains ``class="web-wide-table"`` and scrolls sideways at a
   readable width instead of squeezing its columns.
 - a figure's ``src="web-figures/<id>.svg"`` is made relative to the page.
+- tables that scroll in the reader take their accessible name from the
+  source column headings or the section containing the table.
 
 The markup carries no text of its own beyond an answer key's summary, which the
 converter took from the key's own heading.
@@ -88,10 +90,42 @@ def _wide(page: str) -> str:
     return "".join(pieces)
 
 
+def _name_tables(page: str) -> str:
+    """Name native scrollable tables without changing their role or cells."""
+    if "<table" not in page:
+        return page
+    section = ""
+
+    def name(match: re.Match[str]) -> str:
+        nonlocal section
+        if match["heading"] is not None:
+            section = match["heading"]
+            return match[0]
+        tag = match["table"]
+        if re.search(r'\s(?:aria-label(?:ledby)?|title)\s*=', tag) or match["caption"]:
+            return match[0]
+        cells = re.findall(r"<th\b[^>]*>(.*?)</th>", match["head"] or "", re.DOTALL)
+        headings = [" ".join(html.unescape(re.sub(r"<[^>]*>", "", cell)).split()) for cell in cells]
+        label = ", ".join(filter(None, headings))
+        if label and len(label) <= 120:
+            attribute = ' aria-label="' + html.escape(label) + '"'
+        elif section:
+            attribute = ' aria-labelledby="' + section + '"'
+        else:
+            return match[0]
+        return tag[:-1] + attribute + ">" + match[0][len(tag):]
+
+    return re.sub(
+        r'<h[1-6]\b[^>]*\sid="(?P<heading>[^"]+)"[^>]*>|'
+        r'(?P<table><table\b[^>]*>)(?:(?P<caption>\s*<caption\b)|(?P<head>\s*<thead>.*?</thead>))?',
+        name, page, flags=re.DOTALL,
+    )
+
+
 def expand(page: str, route: str) -> str:
     """Return ``page`` (rendered reader HTML at ``route``) with its marks expanded."""
     if "triptych:" not in page and f'src="{FIGURE_ROUTE}/' not in page:
-        return page
+        return _name_tables(page)
     _balanced(page, ANSWER_KEY_RE, ANSWER_KEY_END, "answer-key")
     _balanced(page, COLUMN_START, COLUMN_END, "column")
     _balanced(page, WIDE_START, WIDE_END, "wide")
@@ -102,7 +136,7 @@ def expand(page: str, route: str) -> str:
     if leftover is not None:
         raise ReaderMarkupError(f"unknown reader mark: {leftover.group(0)}")
     prefix = posixpath.relpath(FIGURE_ROUTE, posixpath.dirname(route) or ".")
-    return FIGURE_SRC_RE.sub(lambda match: match.group(1) + prefix + "/" + match.group(2), page)
+    return FIGURE_SRC_RE.sub(lambda match: match.group(1) + prefix + "/" + match.group(2), _name_tables(page))
 
 
 def figure_ids(markdown: str) -> list[str]:

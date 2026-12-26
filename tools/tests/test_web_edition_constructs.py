@@ -39,6 +39,29 @@ def site_renderer_available() -> bool:
 
 
 class ConstructTests(unittest.TestCase):
+    def test_reader_table_scroll_area_keeps_the_names_of_its_columns(self):
+        route = "web/gpt/sexagesima.html"
+        head = ('<thead>\n<tr><th scope="col"><strong>Element</strong></th>'
+                '<th>Text and reference</th><th>What it says</th></tr>\n</thead>')
+        table = '<table>' + head + '<tbody><tr><td>Introit</td></tr></tbody></table>'
+        named = markup.expand(table, route)
+        self.assertEqual(named, table.replace(
+            '<table>', '<table aria-label="Element, Text and reference, What it says">'))
+        self.assertEqual(markup.expand(named, route), named)
+        spanish = table.replace(head, '<thead><tr><th>Salmo &amp; «día»</th><th>"Luz"</th></tr></thead>')
+        self.assertIn('aria-label="Salmo &amp; «día», &quot;Luz&quot;"', markup.expand(spanish, route))
+
+    def test_reader_names_only_tables_without_an_existing_name(self):
+        route = "web/gpt/x.html"
+        section = '<h2 id="calendar">Calendar</h2>'
+        for opening in ('<table aria-label="Seasons">', '<table aria-labelledby="seasons">',
+                        '<table title="Seasons">', '<table>\n<caption>Seasons</caption>'):
+            page = section + opening + '<tbody></tbody></table>'
+            self.assertEqual(markup.expand(page, route), page)
+        plain = '<table><tbody><tr><td>Advent</td></tr></tbody></table>'
+        page = section + markup.WIDE_START + plain + markup.WIDE_END
+        self.assertIn('<table class="web-wide-table" aria-labelledby="calendar">', markup.expand(page, route))
+
     def test_landscape_and_minipage_divs_become_reader_marks_as_blocks(self):
         markdown = ("::: landscape\n# Wide\n:::\n\n> ::: minipage\n> **Latin**\n> :::\n>\n"
                     "> ::: minipage\n> English.\n> :::\n")
