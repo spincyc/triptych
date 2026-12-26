@@ -142,7 +142,7 @@ Se interpreta la sintaxis de las oraciones y del Prefacio en T. Ningún
 autor se presenta como comentarista de estas cuatro piezas.
 
 El segundo recorrido se hizo por obra y unidad completa, incluido el
-encabezamiento de san Gregorio. Dice que predicó al pueblo en la basílica
+encabezamiento de san Gregorio. El título sitúa la homilía en la basílica
 del mártir Lorenzo el domingo de Septuagésima. La lectura que encabeza
 la homilía coincide en Mt 20, 1-16, incluido *pauci vero electi*. Ni la
 estación coincidente ni el comentario certifican las restantes diez piezas
@@ -323,7 +323,7 @@ en español y se imprime el texto latino heredado.
 
 ## Cronología y geografía
 
-Se generaron `chronology.toml`, `chronology-annotations.tex` y las 31 filas
+Se generaron `chronology.toml`, `chronology-annotations.tex` y las 23 filas de datos
 de `chronology-table.tex` con el adaptador de 1962 y la presentación
 `orientation-v4`. Se contrastaron los sujetos, alcances y alternativas con
 los registros de `src/sources/chronology/` y los testimonios señalados en

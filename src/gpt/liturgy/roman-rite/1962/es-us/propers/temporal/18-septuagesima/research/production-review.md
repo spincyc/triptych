@@ -297,3 +297,7 @@ conjunta las dependencias externas de la investigación, las identidades
 de las fuentes, la nueva conversión de las tres ediciones, el catálogo
 definitivo, los inventarios, los datos del navegador y las autorizaciones
 de distribución. No se generó ni se revisó una edición impresa.
+
+## Revisión de diciembre, 2026-12-26
+
+El dictamen de esta revisión se conserva en `workflows/reviews/gpt-winter-handbooks-2026-12-26/guides/t18es.md`.

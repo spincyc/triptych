@@ -131,7 +131,9 @@ atribuye a los mismos dones recibidos la fuerza para seguir buscándolos.
 
 ### De dónde se sigue
 
-El cambio de persona en *ipse reprobus efficiar* impide leer la advertencia
+Desde *Ego igitur sic curro* (v. 26), Pablo habla en primera persona del
+singular. Al decir *ipse reprobus efficiar* (v. 27), subraya que él mismo
+corre ese riesgo. Por eso no cabe leer la advertencia
 como una condena pronunciada desde fuera contra los demás. El Crisóstomo
 (*Sobre 1 Corintios* XXIII, 1–2, PG 61, 189–191) observa que entrar en el
 estadio y ungirse para el combate no corona al atleta. Pablo se ejercita
