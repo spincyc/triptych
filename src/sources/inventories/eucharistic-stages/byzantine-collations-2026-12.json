@@ -6,10 +6,10 @@
   "traditions": [
     {
       "id": "byzantine-collations-2026-12:italo-greek-historic",
-      "label": "Italo-Greek churches and monasteries of southern Italy and Sicily, 13th–16th century",
+      "label": "Italo-Greek churches and monasteries of southern Italy and Sicily, 12th–16th century",
       "family": "Byzantine",
       "scope": "Greek-rite sees, parishes and monasteries of southern Italy and Sicily under Roman jurisdiction after the Norman settlement, before the Albanian eparchies of Lungro (1919) and Piana (1937).",
-      "coverage_note": "Only laws and reported changes to the Divine Liturgy. The books of Grottaferrata, and those of Lungro and Piana, are shown separately. Nothing here is a printed book, and it is not said that a later Italo-Albanian book comes from these acts."
+      "coverage_note": "The Greek euchologion of Otranto preserves prayers of Basil and Chrysostom. Later evidence includes orders for the region and changes reported at Rossano. The books of Grottaferrata, Lungro and Piana have separate histories."
     },
     {
       "id": "byzantine-collations-2026-12:slavonic-printed-ancestry",
@@ -263,6 +263,66 @@
       "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "The decree appoints translators. It does not publish a new English Liturgy or revoke an earlier translation."
+    },
+    {
+      "id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+      "title": "Biblioteca Apostolica Vaticana, Ott.gr.344, Greek euchologion of Otranto",
+      "url": "https://digi.vatlib.it/view/MSS_Ott.gr.344",
+      "kind": "primary-book",
+      "inspection": "Read the opening dialogue of Basil and the institution and invocation on ff. 3r and 6r–7v. Checked selected prayers of Chrysostom from preparation to Communion on ff. 139r–145r, 149r, 150v–152r and 154r–162r.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The gatherings are out of order. References follow the Vatican foliation, with the first numbered text leaf at image 0009. No conclusion about the original arrangement of the entire book or intervening leaves follows."
+    },
+    {
+      "id": "byzantine-collations-2026-12:otranto-allographica",
+      "title": "Marco Maggiore, Allographica, Città del Vaticano, Biblioteca Apostolica Vaticana, Ottoboni gr. 344",
+      "url": "https://allographica.eu/corpus/manoscritto/view?id=3",
+      "kind": "scholarship",
+      "inspection": "Read the description and contents, the attribution to Galactione and the note on the state of the gatherings.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The attribution to the cathedral, the date and the distinction between the scribe and later contributors apply to the codex. They do not date each annotation."
+    },
+    {
+      "id": "byzantine-collations-2026-12:otranto-pinakes",
+      "title": "IRHT, Pinakes, Diktyon 65587, Ott. gr. 344",
+      "url": "https://pinakes.irht.cnrs.fr/notices/cote/65587/",
+      "kind": "institutional-catalogue",
+      "inspection": "Read the copyist field and contents unit 0, especially the first witness on ff. 1–232v.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The catalogue dates the euchologion by subscription. It does not identify the order of the two anaphoras."
+    },
+    {
+      "id": "byzantine-collations-2026-12:afentoulidou-italo-greek",
+      "title": "Eirini Afentoulidou, Rite, Language, and Identity in the Margins, Salt 1 (2022)",
+      "url": "https://saltalas.com/wp-content/uploads/2024/12/salt1_13.pdf",
+      "kind": "scholarship",
+      "inspection": "Read pp. 231–237, especially the identifications of the Calabrian books in section 2.1 and the treatment of the Creed in section 3.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The dating concerns the books. The study identifies the addition to the Creed as a later hand and supplies no year for that intervention."
+    },
+    {
+      "id": "byzantine-collations-2026-12:calabria-vat-gr-1875",
+      "title": "Biblioteca Apostolica Vaticana, Vat.gr.1875, Calabrian euchologion",
+      "url": "https://digi.vatlib.it/view/MSS_Vat.gr.1875",
+      "kind": "primary-book",
+      "inspection": "Checked the institution and the offering and invocation in Basil on ff. 19r and 20r–21r.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The parchment has extensive staining. No reconstruction of obscured lines or identification of the speaker of each Amen is attempted."
+    },
+    {
+      "id": "byzantine-collations-2026-12:calabria-barb-gr-428",
+      "title": "Biblioteca Apostolica Vaticana, Barb.gr.428, Greek euchologion from Calabria",
+      "url": "https://digi.vatlib.it/view/MSS_Barb.gr.428",
+      "kind": "primary-book",
+      "inspection": "Read the direction for the Creed and the written profession on images 0034–0036, then Chrysostom’s institution, invocation and commemorations on images 0038–0042. Checked the dated note on image 0006.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "These are monochrome images of openings. The date in a note at the front of the volume cannot date either the writing of the Creed or its correction."
     }
   ],
   "stages": [
@@ -930,6 +990,125 @@
       ],
       "limitations": "The date is the date of the letter. It establishes neither a new altar edition nor the practice of every parish.",
       "reception": "The bishops address their clergy, religious, monastics and faithful in Canada."
+    },
+    {
+      "id": "byzantine-collations-2026-12:otranto-basil-1177",
+      "tradition_id": "byzantine-collations-2026-12:italo-greek-historic",
+      "label": "The anaphora of Basil in the cathedral book of Otranto",
+      "date_label": "1177",
+      "start_year": 1177,
+      "end_year": 1177,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Otranto, Greek prayers and responses from the dialogue through the invocation of the Spirit.",
+      "components": [
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Vatican, Ott.gr.344, ff. 3r, 6r–7v",
+      "summary": "The people answer Amen after the words over the bread and the cup. At the invocation the priest signs the gifts three times. The people answer after the bread, after the cup and after the words about the life of the world.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "byzantine-collations-2026-12:otranto-allographica",
+          "locus": "Descrizione e contenuto, first paragraph",
+          "claim": "The priest Galactione copied the Otranto cathedral book by 29 January 1177. The gatherings have become disordered."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:otranto-pinakes",
+          "locus": "Copiste and Contenu, unit 0, ff. 1–232v",
+          "claim": "The catalogue gives Galaktion as scribe and 1177 from the subscription, distinguishing the later material on ff. 233–234v."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+          "locus": "F. 3r (image 0015) and ff. 6r–v (0021–0022)",
+          "claim": "After the dialogue Basil’s prayer addresses the almighty and adorable Father. The two institution sayings have separate replies. The prayer continues with the command of remembrance."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+          "locus": "Ff. 7r–v (0023–0024), from the offering to the prayer for those who partake",
+          "claim": "The invocation leads to a direction to rise and sign the gifts three times. The three responses follow the identification of the Body, the Blood and the clause about its outpouring for the life of the world."
+        }
+      ],
+      "limitations": "This is the extended prayer of Basil. Chrysostom has a different sequence of responses in this same book on ff. 156v–157r.",
+      "reception": "The attribution to Otranto localizes the book. It gives no evidence of a uniform southern Italian order."
+    },
+    {
+      "id": "byzantine-collations-2026-12:calabria-basil-late-twelfth",
+      "tradition_id": "byzantine-collations-2026-12:italo-greek-historic",
+      "label": "The anaphora of Basil in a Calabrian euchologion",
+      "date_label": "late 12th century",
+      "start_year": 1176,
+      "end_year": 1200,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Calabria, a second witness to the sequence of the prayers over the gifts.",
+      "components": [
+        "anaphoras"
+      ],
+      "witness_ids": [],
+      "witness_label": "Vatican, Vat.gr.1875, ff. 19r–21r",
+      "summary": "The remembrance of the Cross and three days in the tomb leads to the offering. The responses at the invocation follow the words about the Body, the Blood and its outpouring for the life of the world.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "byzantine-collations-2026-12:afentoulidou-italo-greek",
+          "locus": "P. 232, section 2.1",
+          "claim": "Afentoulidou places this euchologion in late twelfth-century Calabria."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:calabria-vat-gr-1875",
+          "locus": "Ff. 19r, 20r–v, 21r",
+          "claim": "The institution, the remembrance and the offering identify the prayer. The top of f. 21r gives three Amens, the last immediately before the petition for unity in sharing one bread and cup."
+        }
+      ],
+      "limitations": "The date range expresses an approximate period. It does not decide which was copied first, this book or the Otranto euchologion.",
+      "reception": "These leaves show a second southern Italian witness to the three replies in Basil. They give no direction for the whole region."
+    },
+    {
+      "id": "byzantine-collations-2026-12:calabria-chrysostom-sixteenth",
+      "tradition_id": "byzantine-collations-2026-12:italo-greek-historic",
+      "label": "A corrected Creed and a surviving epiclesis in Calabria",
+      "date_label": "16th-century book, later addition undated",
+      "start_year": 1501,
+      "end_year": 1600,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Chrysostom, from the Creed to the commemoration of the living. The date applies to the book.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Vatican, Barb.gr.428, images 0034–0042",
+      "summary": "The Greek Creed in the Eucharistic order originally named the Father alone as the source of the Spirit. A later hand added “and the Son” across a line break. The prayer invoking the Spirit on the worshippers and gifts remains legible, including the words asking for their change.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "byzantine-collations-2026-12:afentoulidou-italo-greek",
+          "locus": "P. 233, section 2.1, and pp. 236–237, section 3",
+          "claim": "Afentoulidou identifies the sixteenth-century Calabrian book, distinguishes the later addition to the Creed and reads the two added Greek words without an article."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:calabria-barb-gr-428",
+          "locus": "Images 0034–0036, especially f. 29v, lines 1–3 on the left of 0036",
+          "claim": "The call at the doors and the dialogue before the anaphora locate the profession in the Eucharistic rite. One added word follows Father at the right and the other precedes the verb of procession at the left."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:calabria-barb-gr-428",
+          "locus": "Ff. 31v–33r, images 0038–0039",
+          "claim": "After the words of institution and the offering, the priest calls for the descent of the Spirit. The petitions for the bread and cup and the phrase about change by the Spirit remain in the text."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:calabria-barb-gr-428",
+          "locus": "Image 0006, right, and ff. 33v–35r, images 0040–0041",
+          "claim": "A note at the front bears the year 1575. In the anaphora a greeting to Mary follows her commemoration and the priest has a form for remembering a departed servant by name."
+        }
+      ],
+      "limitations": "The book postdates Melfi and the fourteenth-century orders about the Canon. The date of the addition to the Creed relative to 1595 is unknown. The prayer at the epiclesis shows no cancellation on the image.",
+      "reception": "The two passages document different treatments within this copy. No act can be identified as the cause of either reading."
     }
   ],
   "transitions": [
@@ -2384,6 +2563,98 @@
       "limitations": "The comparison is between a printed Slavonic text and a Canadian pastoral direction. The letter does not identify the 1942 book as its source.",
       "comparison_ids": [],
       "historical_parentage": "unestablished"
+    },
+    {
+      "id": "byzantine-collations-2026-12:otranto-to-calabria-chrysostom",
+      "from_stage": "byzantine-stages:otranto-chrysostom-1177",
+      "to_stage": "byzantine-collations-2026-12:calabria-chrysostom-sixteenth",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "In the Calabrian book the full Creed stands near the cue for its recitation. The anaphora records different responses and prayers for the dead.",
+      "components": [
+        "ordinary",
+        "anaphoras"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The scribe gives the beginning of the Creed and passes to the dialogue. The procession clause cannot be read here.",
+          "after": "The full profession is written out. Its original procession clause names the Father. Another hand adds “and the Son”.",
+          "locus_before": "Ott.gr.344, f. 154r",
+          "locus_after": "Barb.gr.428, images 0034–0036, especially f. 29v",
+          "evidence": [
+            {
+              "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+              "locus": "f. 154r",
+              "claim": "The opening of the Creed follows the call at the doors."
+            },
+            {
+              "source_id": "byzantine-collations-2026-12:calabria-barb-gr-428",
+              "locus": "images 0034–0036, especially f. 29v",
+              "claim": "The added words occupy the end of line 2 and the margin beside line 3 of f. 29v."
+            },
+            {
+              "source_id": "byzantine-collations-2026-12:afentoulidou-italo-greek",
+              "locus": "Pp. 236–237, section 3",
+              "claim": "The scholar distinguishes the two hands and identifies the addition as the Filioque."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The petitions over the bread and the cup each have an Amen. The deacon answers Amen again after the words about change by the Spirit.",
+          "after": "The prayer remains. Crosses mark the three clauses. The writing proceeds from bread to cup, then to the change by the Spirit and the fruits of Communion without recording the three Amens.",
+          "locus_before": "Ott.gr.344, ff. 156v–157r",
+          "locus_after": "Barb.gr.428, ff. 32v–33r, image 0039",
+          "evidence": [
+            {
+              "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+              "locus": "ff. 156v–157r",
+              "claim": "The third reply is at the head of f. 157r."
+            },
+            {
+              "source_id": "byzantine-collations-2026-12:calabria-barb-gr-428",
+              "locus": "ff. 32v–33r, image 0039",
+              "claim": "Three crosses stand in the outer margins alongside the words over the gifts."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "After naming Mary the priest continues with John the Forerunner. The prayer for all who have fallen asleep leads to a cue for the diptychs.",
+          "after": "The commemoration of Mary includes a greeting to her. After the general prayer for the departed the text supplies a petition for a particular servant of God, with a place for the name.",
+          "locus_before": "Ott.gr.344, ff. 157r–v",
+          "locus_after": "Barb.gr.428, ff. 33v–35r, images 0040–0041",
+          "evidence": [
+            {
+              "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+              "locus": "ff. 157r–v",
+              "claim": "The commemoration of John crosses the turn of the leaf. The diptych cue precedes the prayer for bishops."
+            },
+            {
+              "source_id": "byzantine-collations-2026-12:calabria-barb-gr-428",
+              "locus": "ff. 33v–35r, images 0040–0041",
+              "claim": "The greeting begins on f. 33v. The named petition precedes the episcopal commemoration."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+          "locus": "Ff. 154r, 156r–157v",
+          "claim": "The cue for the Creed, the responses and the order of the commemorations are legible."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:calabria-barb-gr-428",
+          "locus": "Images 0034–0041",
+          "claim": "The profession, invocation, greeting to Mary and petition for an individual among the departed appear before the general prayer for bishops."
+        }
+      ],
+      "limitations": "The two books come from different regions. The extra words of the Creed are later than its original copying. Neither the date nor the cause of this intervention can be inferred from the comparison.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished"
     }
   ],
   "gaps": [
@@ -2439,17 +2710,9 @@
       "id": "byzantine-collations-2026-12:italo-greek-1371-1595",
       "tradition_id": "byzantine-collations-2026-12:italo-greek-historic",
       "period": "1371–1595",
-      "missing": "Dated Italo-Greek Eucharistic manuscripts showing whether the epiclesis was struck and the Filioque added after 1284 and 1371.",
-      "next_source": "Parenti's and Jacob's manuscript studies; Tăutu and Herde for the texts of the orders.",
-      "consequence": "Orders are recorded; their effect on books is not."
-    },
-    {
-      "id": "byzantine-collations-2026-12:italo-greek-1054-1266",
-      "tradition_id": "byzantine-collations-2026-12:italo-greek-historic",
-      "period": "1054–1266",
-      "missing": "Eucharistic books that follow the southern Italian euchologia of the tenth and eleventh centuries into the Norman period.",
-      "next_source": "Entries for the typika of Rossano, Messina and Casole and for the Italo-Greek euchologia.",
-      "consequence": "Manuscripts are listed in catalogues; none has yet been put in order here."
+      "missing": "The date of the addition to the Creed in Barb.gr.428 and evidence from copies securely dated before 1595 for the treatment of the epiclesis.",
+      "next_source": "Compare the hands in Barb.gr.428, especially the dated note on image 0006 and the Creed on 0036. Seek other dated euchologia from the dioceses addressed by the orders.",
+      "consequence": "One Calabrian copy preserves the invocation and an amended Creed. Its readings alone cannot establish whether the orders caused those choices or when other churches adopted them."
     },
     {
       "id": "byzantine-collations-2026-12:mukachevo-books",

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "record_type": "eucharistic-book-stages",
   "dossier_id": "missions-2026-12",
-  "title": "The Latin Mass in Asia, Africa and the Americas",
+  "title": "The Latin Mass in Asia, Africa, the Americas and Oceania",
   "traditions": [
     {
       "id": "missions-2026-12:united-states",
@@ -29,8 +29,8 @@
       "id": "missions-2026-12:africa",
       "label": "The Latin Mass in African missions",
       "family": "latin",
-      "scope": "Witnesses and rulings from Soyo in Kongo, Ethiopia, Madagascar and Katanga.",
-      "coverage_note": "Four separate places, not one use. The first Mass in Kongo in 1491 is not covered."
+      "scope": "Kongo, including Soyo and the capital, Ethiopia, Madagascar and Katanga.",
+      "coverage_note": "The 1591 account distinguishes the baptism in Soyo from that of the king. Later accounts of Soyo come from a period when its rulers asserted their independence."
     },
     {
       "id": "missions-2026-12:asia",
@@ -48,10 +48,10 @@
     },
     {
       "id": "missions-2026-12:latin-america",
-      "label": "Papal leaves for Latin America",
+      "label": "Mass rules and permissions for Latin America",
       "family": "latin",
-      "scope": "Leaves that the pope gave to all Latin America for a set time.",
-      "coverage_note": "The lists of 1897 and 1910."
+      "scope": "The general permissions and the decrees of the first plenary council.",
+      "coverage_note": "The council met in 1899. Its decrees were promulgated on 1 January 1900. The permissions of 1897 and 1910 have their own terms."
     },
     {
       "id": "missions-2026-12:nine-masses",
@@ -59,6 +59,13 @@
       "family": "latin",
       "scope": "Two answers of Rome on Masses before daybreak in the days before Christmas.",
       "coverage_note": "How old the custom is was not studied."
+    },
+    {
+      "id": "missions-2026-12:oceania",
+      "label": "The Latin Mass in the missions of Oceania",
+      "family": "latin",
+      "scope": "Māori congregations in the Bay of Islands, the Marists in Samoa and the missions of Papua.",
+      "coverage_note": "Witnesses from three separate missions. The accounts distinguish what people did at Mass from prayers, talks and processions around it."
     }
   ],
   "sources": [
@@ -167,8 +174,8 @@
       "title": "Girolamo Merolla, A Voyage to Congo, in Churchill’s Collection of Voyages, vol. I",
       "url": "https://archive.org/details/voyagetocongosev00mero",
       "kind": "primary-book",
-      "inspection": "Pp. 623 and 632 were read in the machine text of the scan.",
-      "checked_on": "2026-12-23",
+      "inspection": "Checked the page images of pp. 623 and 632, right columns, PDF 37 and 46, after the earlier reading of the machine text.",
+      "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "An old English translation. The author was a Capuchin missionary; the people of Soyo are heard only through him."
     },
@@ -257,8 +264,8 @@
       "title": "Secretariat of State, documents for Latin America and the Philippines, 1 March 1910",
       "url": "https://www.vatican.va/roman_curia/secretariat_state/archivio/documents/rc_seg-st_19100301_doc-america-lat-insulas-philippinas_lt.html",
       "kind": "primary-act",
-      "inspection": "The list of leaves of 1 January 1910 was read in Latin.",
-      "checked_on": "2026-12-23",
+      "inspection": "The list of leaves of 1 January 1910 was read in Latin. Rechecked section III, introduction and faculty III, against the council’s rule on incense.",
+      "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "None for these points."
     },
@@ -311,6 +318,106 @@
       "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "The prologue identifies the 1641 printing for the first council, two copies for the other councils and the Coimbra edition of 1606 for Diamper. The latter was read here through Rivara’s reprint."
+    },
+    {
+      "id": "missions-2026-12:garin-1841",
+      "title": "Antoine Garin to the pupils of Meximieux, 12 June–17 July 1841, Marist letter 99, APM Z 208",
+      "url": "https://mariststudies.org/docs/Girard0099",
+      "kind": "critical-edition",
+      "inspection": "Read the source heading and §§23 and 111–116 in Mary Williamson’s translation.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "Garin distinguishes what he saw from an incident the bishop related. The weekday and date given in §111 are uncertain."
+    },
+    {
+      "id": "missions-2026-12:roudaire-1847",
+      "title": "Gilbert Roudaire to F. de Meydat, Apia, January 1847, Marist letter 586, APM ON 208",
+      "url": "https://mariststudies.org/docs/Girard0586",
+      "kind": "critical-edition",
+      "inspection": "Read the source heading, account of leaving Wallis in August 1845 and §§56–58, 133–135 and 165 in Peter McConnell’s translation.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The account is retrospective. The claim about the first Mass in the archipelago is Roudaire’s."
+    },
+    {
+      "id": "missions-2026-12:yule-1935",
+      "title": "Sacred Heart Mission Celebrates, Pacific Islands Monthly V.12, 23 July 1935",
+      "url": "https://pacificislandsmonthly.com/articles/1935-07-23-nla.obj-311640764/106-sacred-heart-mission-celebrates.html",
+      "kind": "primary-book",
+      "inspection": "Checked the page image, printed p. 57, first column, Port Moresby dispatch of 7 July. The viewer numbers the image 59.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "Contemporary report for 1935. It recalls the date of an earlier Mass fifty years later."
+    },
+    {
+      "id": "missions-2026-12:mennis-papua",
+      "title": "Mary Mennis, Lotu Katolik, vol. II (Brisbane and Goroka, 2024)",
+      "url": "https://lci-goroka.com/wp-content/uploads/2024/08/lotu-katolik_volume-2.pdf",
+      "kind": "scholarship",
+      "inspection": "Title and imprint, PDF 1 and 3, history of Port Moresby, PDF 43, and the Southern Highlands account, p. 507, PDF 205.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "A compilation of mission histories. The Mendi account cites Only the Beginnings, p. 30. It does not identify the missal used."
+    },
+    {
+      "id": "missions-2026-12:plenary-translation",
+      "title": "Concilio Plenario de la América Latina, Spanish version, preliminary papal letters and title IV, chapter I",
+      "url": "https://es.scribd.com/document/391553903/Concilio-Plenario-de-La-America-Latina",
+      "kind": "primary-act",
+      "inspection": "Read the public transcription of the letters of 27 March 1906 and 1 January 1900 and compared the Mass chapter, §§338–361, with the Fundación transcription.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The letter of Pius X authenticates the historical translation. This online transcription has spacing and spelling errors. It is not an authenticated facsimile."
+    },
+    {
+      "id": "missions-2026-12:plenary-mass",
+      "title": "Concilio Latinoamericano, title IV, chapter I, reproduced by Fundación San Vicente Ferrer, 9 July 2012",
+      "url": "https://fundacionsanvicenteferrer.blogspot.com/2012/07/los-decretos-del-concilio.html?m=0",
+      "kind": "primary-act",
+      "inspection": "Read the Spanish text from §338 to §361 with inline references. Checked readings against the longer transcription containing the papal letters.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The two copies may derive from one translation. The printed Latin volume has not been checked."
+    },
+    {
+      "id": "missions-2026-12:villarroel-1999",
+      "title": "Fidel Villarroel, The Aguinaldo Masses, Philippiniana Sacra 34 (1999), no. 102",
+      "url": "https://philsacra.ust.edu.ph/admin/downloadarticle?id=FCD95527799C11F56913946F2E548266",
+      "kind": "scholarship",
+      "inspection": "Read pp. 504–507, PDF 18–21, including the translated decree of 1680, council §356 and notes 34, 37–43.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The decrees are given in translation. The first authorization after 1689 and a renewal of the 1961 concession are not identified."
+    },
+    {
+      "id": "missions-2026-12:manila-99",
+      "title": "José F. Cardinal Advincula, Archdiocese of Manila, circular 2025–99, Misa de Aguinaldo/Simbang Gabi Masses",
+      "url": "https://rcam.org.ph/misa-de-aguinaldo-simbang-gabi-masses/",
+      "kind": "primary-act",
+      "inspection": "Read the heading, date, signature and five numbered directions on the archdiocesan site.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "An archdiocesan instruction. Its scope cannot be extended to the entire Philippines."
+    },
+    {
+      "id": "missions-2026-12:pigafetta-1591",
+      "title": "Filippo Pigafetta and Duarte Lopes, Le Royaume de Congo et les contrées environnantes (1591), translated and annotated by Willy Bal, Chandeigne and UNESCO",
+      "url": "https://www.clist.eu/Textes/royaume-kongo/Pigafetta%20%26%20Lopes%201591%20-%20ed.%20Bal%202002%20%28Le%20Royaume%20de%20Congo%29.pdf",
+      "kind": "critical-edition",
+      "inspection": "Read pp. 133, 142–143 and 160, with the notes on the baptisms at pp. 306–307, PDF 69, 74, 83 and 156.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The early reigns are retrospective accounts. The 1591 work does not date each practice it describes."
+    },
+    {
+      "id": "missions-2026-12:pietek-soyo",
+      "title": "Robert Piętek, Christianity and the formation of the ideology of power in Soyo in the 17th century, Studies in African Languages and Cultures 53 (2019)",
+      "url": "https://wuw.pl/data/include/cms/Studies_in_African_2019_53.pdf",
+      "kind": "scholarship",
+      "inspection": "Read pp. 117–122, PDF 118–123, especially the incident in 1649 and the separate account of court ceremonial.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "A reconstruction from missionary sources. The description of court honours draws on other evidence and cannot be assigned to the events of 1649."
     }
   ],
   "stages": [
@@ -484,28 +591,40 @@
       "id": "missions-2026-12:manila-1680",
       "tradition_id": "global-mission-philippines-adaptations",
       "label": "The dawn Masses in the archdiocese of Manila",
-      "date_label": "1680",
+      "date_label": "12 October 1680",
       "start_year": 1680,
       "end_year": 1680,
       "date_kind": "attestation",
       "status": "documented",
       "scope": "The dawn Masses in the archdiocese of Manila",
       "components": [
-        "propers"
+        "propers",
+        "rubrics",
+        "chant"
       ],
       "witness_ids": [],
-      "witness_label": "Vicente de Salazar, in Blair and Robertson, vol. 39",
-      "summary": "Archbishop Pardo of Manila forbids the Masses before Christmas in his archdiocese. After his death they come back.",
+      "witness_label": "Pardo’s decree in Villarroel and the account of Vicente de Salazar",
+      "summary": "Felipe Pardo, archbishop-elect of Manila, forbids sung and said Aguinaldo Masses in his archdiocese. Salazar reports their return after Pardo’s death.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "missions-2026-12:salazar-book",
           "locus": "pp. 246–247",
           "claim": "Tells of the ruling, the ban and the return."
+        },
+        {
+          "source_id": "missions-2026-12:villarroel-1999",
+          "locus": "pp. 504–505, translated decree and note 34",
+          "claim": "On 12 October 1680 Pardo forbids both sung and said Aguinaldo Masses in his archdiocese, including the accompanying music, instruments and festive songs."
+        },
+        {
+          "source_id": "missions-2026-12:villarroel-1999",
+          "locus": "pp. 505–506, notes 37–40",
+          "claim": "Salazar puts the return after Pardo’s death. Corominas attests celebration in 1873 and Tamayo mentions celebrations in some Manila churches in 1906."
         }
       ],
-      "limitations": "The archbishop’s order was not seen. The date of the return is not given.",
-      "reception": "The Masses are kept in the Philippines today. How they were allowed again was not traced."
+      "limitations": "The decree was read in translation. The authority for the initial resumption is unknown.",
+      "reception": "Salazar reports a return after Pardo’s death in 1689. Later evidence includes celebrations in 1873 and in some churches of Manila in 1906."
     },
     {
       "id": "missions-2026-12:sick-1666",
@@ -657,7 +776,8 @@
       "status": "documented",
       "scope": "Mass in Soyo, in Kongo",
       "components": [
-        "rubrics"
+        "rubrics",
+        "chant"
       ],
       "witness_ids": [],
       "witness_label": "Girolamo Merolla, A Voyage to Congo",
@@ -668,6 +788,16 @@
           "source_id": "missions-2026-12:merolla-book",
           "locus": "pp. 623 and 632",
           "claim": "Describes the honours for the count, the sung Mass and the services without a priest."
+        },
+        {
+          "source_id": "missions-2026-12:merolla-book",
+          "locus": "p. 632, right column, paragraph on the most solemn feasts",
+          "claim": "Missionaries and interpreters sing Mass. A volley from the count’s guards follows, with drums and other music."
+        },
+        {
+          "source_id": "missions-2026-12:pietek-soyo",
+          "locus": "p. 122",
+          "claim": "Piętek compares the candle at the Gospel, the kiss of the missal and the blessing after Mass with honours at the Kongo royal court."
         }
       ],
       "limitations": "A missionary’s book in an old English translation. Nothing shows how old these customs were.",
@@ -1324,6 +1454,11 @@
           "source_id": "missions-2026-12:america-1910",
           "locus": "list of leaves, introduction and no. III",
           "claim": "The leave on incense and its limit of time."
+        },
+        {
+          "source_id": "missions-2026-12:america-1910",
+          "locus": "Section III, introduction and faculty III, 1 January 1910",
+          "claim": "Pius X renews the permissions of 1900 and extends them to the Philippines. At sung Masses for the living incense may be used without the sacred ministers on first- and second-class doubles, Sundays, other solemn days and during public exposition."
         }
       ],
       "limitations": "Only the point on Mass is told here.",
@@ -1665,6 +1800,415 @@
       ],
       "limitations": "The Canon is one of the models the council cites. This does not show that the viceroy was named in the Canon.",
       "reception": "The council recommends masters of ceremonies at the cathedrals."
+    },
+    {
+      "id": "missions-2026-12:garin-1841-stage",
+      "tradition_id": "missions-2026-12:oceania",
+      "label": "Māori participation at Mass in the Bay of Islands",
+      "date_label": "1841",
+      "start_year": 1841,
+      "end_year": 1841,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Thanksgiving Mass, pontifical Mass and the gestures of the congregation.",
+      "components": [
+        "rubrics",
+        "chant"
+      ],
+      "witness_ids": [],
+      "witness_label": "Garin, letter of June and July 1841",
+      "summary": "Garin describes an address in Māori before Mass and singing after it. At a patronal Mass he reports organ and singing during the service.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "missions-2026-12:garin-1841",
+          "locus": "§23",
+          "claim": "After addressing the missionaries and the Irish and English Catholics, the bishop spoke in Māori. A thanksgiving Mass followed. The Te Deum and Magnificat came afterwards, then the local congregation prayed."
+        },
+        {
+          "source_id": "missions-2026-12:garin-1841",
+          "locus": "§§111–113",
+          "claim": "At the feast of Peter and Paul, Garin reports pontifical High Mass, an ordination to the diaconate, organ and singing. He describes members of the local community leaving Mass."
+        },
+        {
+          "source_id": "missions-2026-12:garin-1841",
+          "locus": "§116",
+          "claim": "Garin repeats the bishop’s account of worshippers copying his outstretched hands at the greeting, raising them at prayer and blessing him in return."
+        }
+      ],
+      "limitations": "The report does not identify a Māori translation of the Ordinary or prescribe these gestures. The date is that of the letter.",
+      "reception": "Garin describes particular gatherings. The episode about the blessing has no separate date."
+    },
+    {
+      "id": "missions-2026-12:roudaire-1845",
+      "tradition_id": "missions-2026-12:oceania",
+      "label": "A household altar and Sunday Mass in Samoa",
+      "date_label": "1845 to January 1847",
+      "start_year": 1845,
+      "end_year": 1847,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The September 1845 gathering and the development of Sunday services and church dedications.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Gilbert Roudaire, Apia, January 1847",
+      "summary": "Roudaire describes a village decision to receive the missionaries, Mass in a house, a chapel and later public services.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "missions-2026-12:roudaire-1847",
+          "locus": "Departure on 12 August 1845 and §§56–58",
+          "claim": "After Tuala’s family decided to declare their adherence publicly, the missionaries prepared an altar in the main house. Roudaire reports celebrating on 15 September when Tuala, relatives and friends arrived in the afternoon."
+        },
+        {
+          "source_id": "missions-2026-12:roudaire-1847",
+          "locus": "§§133–135",
+          "claim": "A hut was divided between a chapel and living space. Sunday Mass and instruction were distinct from evening devotions. At Alatele a procession and the blessing of the church preceded Sunday Mass."
+        },
+        {
+          "source_id": "missions-2026-12:roudaire-1847",
+          "locus": "§165",
+          "claim": "At Vaïlele, Vachon celebrated for a small new community. Roudaire reports speaking about the Church and the mustard seed."
+        }
+      ],
+      "limitations": "January 1847 dates the report. The listed hymns taught to novices do not by themselves document singing during Mass.",
+      "reception": "Roudaire names households and records opposition as well as participation."
+    },
+    {
+      "id": "missions-2026-12:papua-yule",
+      "tradition_id": "missions-2026-12:oceania",
+      "label": "The jubilee Mass on Yule Island",
+      "date_label": "1935",
+      "start_year": 1935,
+      "end_year": 1935,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The place of the jubilee Mass and the earlier celebration it commemorated.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Pacific Islands Monthly, 23 July 1935",
+      "summary": "Bishop de Boismenu celebrated at the site associated with Henri Verjus’s Mass of 4 July 1885.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "missions-2026-12:yule-1935",
+          "locus": "Printed p. 57, first column, paragraphs 1–3",
+          "claim": "The correspondent places priests, sisters and mission members at a jubilee Mass on the site of the 1885 celebration. The ceremonies extended into 5 July 1935."
+        },
+        {
+          "source_id": "missions-2026-12:mennis-papua",
+          "locus": "Port Moresby history, PDF 43",
+          "claim": "The history dates Verjus’s Mass on Yule Island to 4 July 1885."
+        }
+      ],
+      "limitations": "These accounts locate the celebrations. They do not give the prayers of the anniversary Mass.",
+      "reception": "The report records attendance at the jubilee."
+    },
+    {
+      "id": "missions-2026-12:papua-mendi",
+      "tradition_id": "missions-2026-12:oceania",
+      "label": "The Gospel heard at Mendi",
+      "date_label": "1954",
+      "start_year": 1954,
+      "end_year": 1954,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Mass in the Southern Highlands on the feast of Nicholas of Tolentino.",
+      "components": [
+        "lectionary",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Mary Mennis, Lotu Katolik II",
+      "summary": "A missionary account recalls the Gospel about the little flock at a Mass with one attendant.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "missions-2026-12:mennis-papua",
+          "locus": "p. 507, PDF 205, paragraph ending at note 20",
+          "claim": "On 10 September 1954 Michellod celebrated in a patrol officer’s house with Brother Delabarre alone. He recalled the opening about the little flock, Luke 12:32, on the feast of Nicholas of Tolentino."
+        }
+      ],
+      "limitations": "The account gives a Gospel incipit in translation. The extent of the reading cannot be recovered from it.",
+      "reception": "A report of one celebration during the missionaries’ visit."
+    },
+    {
+      "id": "missions-2026-12:plenary-1899",
+      "tradition_id": "missions-2026-12:latin-america",
+      "label": "Mass at the first Latin American Plenary Council",
+      "date_label": "1899 council, promulgated 1 January 1900",
+      "start_year": 1899,
+      "end_year": 1900,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Preparation, timing, place, Roman Missal, altar, matter, servers, incense and intentions.",
+      "components": [
+        "rubrics",
+        "calendar"
+      ],
+      "witness_ids": [],
+      "witness_label": "Plenary council of 1899, Spanish translation of the decrees",
+      "summary": "The council requires the Roman Missal at both sung and said Masses. It sets out who may serve, when a priest may celebrate more than once, and when a sung Mass requires a separate permission for incense.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "missions-2026-12:plenary-translation",
+          "locus": "Preliminaries, letters of Leo XIII and Pius X",
+          "claim": "Leo XIII promulgated the reviewed decrees for Latin America and each diocese on 1 January 1900. Pius X declared the Spanish translation authentic on 27 March 1906."
+        },
+        {
+          "source_id": "missions-2026-12:plenary-mass",
+          "locus": "Title IV, chapter I, §§338–342",
+          "claim": "The priest prepares by examining his conscience. He is to pronounce the prescribed texts clearly and without haste. Mass should take at least twenty minutes and generally no more than thirty before the people. A kneeler, image and prayers are to be available for preparation and thanksgiving."
+        },
+        {
+          "source_id": "missions-2026-12:plenary-mass",
+          "locus": "Title IV, chapter I, §§343–344",
+          "claim": "Priests must follow the Roman Missal for sung and said Mass. Ordinaries must prevent additions of unapproved prayers or ceremonies. Private oratories require an apostolic indult. Crowds can justify Mass at the church door with episcopal permission, presumed in urgent need, if reverence is secure."
+        },
+        {
+          "source_id": "missions-2026-12:plenary-mass",
+          "locus": "Title IV, chapter I, §§345–347",
+          "claim": "The altar requires relics, three blessed linen cloths, one corporal and a visible crucifix above the candlesticks. Cloth of gold can replace white, red or green. Hosts must be no more than twenty days old. The wine must be sound fermented grape wine."
+        },
+        {
+          "source_id": "missions-2026-12:plenary-mass",
+          "locus": "Title IV, chapter I, §§348–351",
+          "claim": "The normal limit is one Mass. Three are allowed on Christmas and All Souls. Two require necessity, as for remote parishes or restricted space. The prospect of a second stipend does not qualify. The chapter refers to special instructions for purifying the chalice after the first Mass."
+        },
+        {
+          "source_id": "missions-2026-12:plenary-mass",
+          "locus": "Title IV, chapter I, §§352–353",
+          "claim": "The rule for starting at dawn takes local working hours into account where dawn is indistinct. Strictly private Mass has one server and two candles. In necessity a woman may make the responses from outside the sanctuary, without going to the altar."
+        },
+        {
+          "source_id": "missions-2026-12:plenary-mass",
+          "locus": "Title IV, chapter I, §354",
+          "claim": "Without a special apostolic indult, sung Mass without deacon and subdeacon has no incensations. If the Blessed Sacrament is exposed, it receives incense only at exposition and reposition."
+        },
+        {
+          "source_id": "missions-2026-12:plenary-mass",
+          "locus": "Title IV, chapter I, §§355–358",
+          "claim": "Pastors must apply Mass for their people on Sundays and the specified feast days. Provision is made for several parishes, absence and impediment. Bishops and abbots with equivalent jurisdiction have a corresponding duty."
+        },
+        {
+          "source_id": "missions-2026-12:plenary-mass",
+          "locus": "Title IV, chapter I, §§359–361",
+          "claim": "Preachers should explain the sacrifice. Visiting priests must present credentials. The thirty Gregorian Masses are approved for the dead and excluded for the living."
+        },
+        {
+          "source_id": "missions-2026-12:plenary-translation",
+          "locus": "Title IV, chapter I, §§343, 348, 353–354 and 361",
+          "claim": "The longer text likewise specifies the Roman Missal, the three Masses, restrictions on serving and incense, and the intention of the Gregorian series."
+        }
+      ],
+      "limitations": "The two transcriptions give the Mass chapter in Spanish. The dates distinguish the council from promulgation and the later authentication of the translation.",
+      "reception": "The letter directs every diocese in Latin America to observe the decrees. No parish implementation date is inferred."
+    },
+    {
+      "id": "missions-2026-12:aguinaldo-1953",
+      "tradition_id": "global-mission-philippines-adaptations",
+      "label": "The Philippine plenary council on Aguinaldo Masses",
+      "date_label": "1953",
+      "start_year": 1953,
+      "end_year": 1953,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The nine days before Christmas and their votive Mass.",
+      "components": [
+        "propers",
+        "rubrics",
+        "chant",
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "First Plenary Council of the Philippines, decree 356, via Villarroel",
+      "summary": "The council recognizes the traditional singing of Rorate caeli, with the Gloria, the commemoration of the Advent day and a Marian Preface.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "missions-2026-12:villarroel-1999",
+          "locus": "pp. 506–507, decree 356, note 41",
+          "claim": "The council recognizes a legitimate tradition of singing one solemn votive Rorate Mass per day in the churches for nine days before Christmas."
+        },
+        {
+          "source_id": "missions-2026-12:villarroel-1999",
+          "locus": "p. 507, opening paragraph",
+          "claim": "The account names the Gloria, proper prayer, commemoration of the Advent feria, Preface of the Blessed Virgin and the concluding Gospel of John. It notes exceptions for Sundays and first-class feasts."
+        }
+      ],
+      "limitations": "The translated passage ends with an exception. Its wording alone does not specify the scope of each substitution.",
+      "reception": "The council recognizes an existing custom. Its act does not date the first resumption in Manila."
+    },
+    {
+      "id": "missions-2026-12:aguinaldo-1961",
+      "tradition_id": "global-mission-philippines-adaptations",
+      "label": "A five-year permission for Aguinaldo Masses",
+      "date_label": "24 March 1961",
+      "start_year": 1961,
+      "end_year": 1961,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "The nine sung Masses after the change of rubrics.",
+      "components": [
+        "rubrics",
+        "chant",
+        "propers"
+      ],
+      "witness_ids": [],
+      "witness_label": "Villarroel on the petition of Archbishop Julio Rosales",
+      "summary": "The bishops sought permission to continue singing the nine Masses. Villarroel dates the five-year grant to 24 March 1961.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "missions-2026-12:villarroel-1999",
+          "locus": "p. 507, paragraphs following decree 356 and notes 42–43",
+          "claim": "Following doubts about the effect of the new rubrics, Rosales petitioned for continued celebration for the preservation of faith. The reported grant was for five years."
+        }
+      ],
+      "limitations": "The original rescript was not inspected. Later renewal is unresolved.",
+      "reception": "The petition addresses an existing practice."
+    },
+    {
+      "id": "missions-2026-12:manila-2025",
+      "tradition_id": "global-mission-philippines-adaptations",
+      "label": "Simbang Gabi in the Archdiocese of Manila",
+      "date_label": "18 November 2025",
+      "start_year": 2025,
+      "end_year": 2025,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Time, readings and prayers, vestments, Gloria and Creed.",
+      "components": [
+        "ordinary",
+        "rubrics",
+        "propers",
+        "lectionary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Manila circular 2025–99",
+      "summary": "Manila permits evening anticipation with a Sunday exception. Sunday prayers and readings are retained, with white vestments, Gloria and Creed.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "missions-2026-12:manila-99",
+          "locus": "Circular 2025–99, §§1–2",
+          "claim": "Evening celebrations can begin at 6 p.m. The last dawn Mass may begin at 5:30 a.m. The following day’s readings and prayers may be anticipated except on Sunday evening, when the Sunday texts remain."
+        },
+        {
+          "source_id": "missions-2026-12:manila-99",
+          "locus": "Circular 2025–99, §§3–4",
+          "claim": "White vestments and Gloria apply throughout. The Creed is confined to Sundays. Sunday Simbang Gabi uses the Sunday prayers and readings, while other Sunday Masses use violet without Gloria."
+        },
+        {
+          "source_id": "missions-2026-12:manila-99",
+          "locus": "Circular 2025–99, §5",
+          "claim": "Celebration beyond parish churches, shrines or chaplaincies requires the archbishop’s explicit permission."
+        }
+      ],
+      "limitations": "These are the local directions of 2025. The circular does not trace earlier renewals.",
+      "reception": "The archbishop addresses his own communities after consultation."
+    },
+    {
+      "id": "missions-2026-12:soyo-1491",
+      "tradition_id": "missions-2026-12:africa",
+      "label": "A sung Mass after the baptism of the ruler of Soyo",
+      "date_label": "Easter 1491, reported in 1591",
+      "start_year": 1491,
+      "end_year": 1491,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The temporary church and preaching at Soyo.",
+      "components": [
+        "rubrics",
+        "chant"
+      ],
+      "witness_ids": [],
+      "witness_label": "Pigafetta and Lopes, 1591, with Bal’s notes",
+      "summary": "The ruler prepared a church of trunks and branches with three altars in honour of the Trinity. His baptism and that of his son preceded a sung Mass.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "missions-2026-12:pigafetta-1591",
+          "locus": "pp. 142–143",
+          "claim": "After the baptisms came sung Mass, a short sermon in Portuguese and further instruction by a priest who knew the local language. The ruler repeated the sermon outside for those who could not enter."
+        },
+        {
+          "source_id": "missions-2026-12:pigafetta-1591",
+          "locus": "pp. 306–307, notes to the account of the baptisms",
+          "claim": "The notes place the baptism at Soyo on Easter, 3 April 1491, before that of King João on 3 May."
+        }
+      ],
+      "limitations": "This was a Mass at Soyo before the baptism of the king. The report does not identify the sung texts.",
+      "reception": "The account attributes a teaching role to the local ruler."
+    },
+    {
+      "id": "missions-2026-12:kongo-1591",
+      "tradition_id": "missions-2026-12:africa",
+      "label": "Mass at the capital of Kongo",
+      "date_label": "1591 account of the sixteenth century",
+      "start_year": 1591,
+      "end_year": 1591,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The royal church under Afonso and the bread used for Mass.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Pigafetta and Lopes, account published in 1591",
+      "summary": "The account recalls solemn Masses in the church ordered by Afonso. Its description of the capital distinguishes the bread used for Mass from the local staple.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "missions-2026-12:pigafetta-1591",
+          "locus": "p. 160",
+          "claim": "After his accession Dom Afonso had the main church of the Holy Cross built. The account describes solemn Masses and offices there."
+        },
+        {
+          "source_id": "missions-2026-12:pigafetta-1591",
+          "locus": "p. 133",
+          "claim": "The authors praise the local bread of luco and distinguish it from the wheat bread used to celebrate Mass."
+        }
+      ],
+      "limitations": "1591 dates the witness. The passage about bread does not identify the celebrant or assign a date to its use.",
+      "reception": "The account describes the royal capital. It cannot establish a common practice in every province."
+    },
+    {
+      "id": "missions-2026-12:soyo-1649",
+      "tradition_id": "missions-2026-12:africa",
+      "label": "The ruler of Soyo loses his place at Mass",
+      "date_label": "1649",
+      "start_year": 1649,
+      "end_year": 1649,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Participation in the Mass during the conflict over the removal of remains from a church.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Piętek on Bonaventura da Corella and Dom Daniel de Silva",
+      "summary": "The Capuchin twice addressed the offence after Mass. The second time he excluded the ruler and others from the Church. Mass continued without the ruler.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "missions-2026-12:pietek-soyo",
+          "locus": "pp. 118 and 120",
+          "claim": "In 1649 Bonaventura admonished the men and their master after Mass. After Mass the following day, before many people, he excommunicated Dom Daniel and those responsible for the removal of the remains."
+        },
+        {
+          "source_id": "missions-2026-12:pietek-soyo",
+          "locus": "pp. 121–122",
+          "claim": "The missionaries continued celebrating Mass despite the withdrawal of support. The ruler was barred from attendance until reconciled."
+        }
+      ],
+      "limitations": "These were actions after Mass. No change to the formulary is reported.",
+      "reception": "The account distinguishes the ruler’s temporary exclusion from the public celebration."
     }
   ],
   "transitions": [
@@ -2361,7 +2905,7 @@
       "changes": [
         {
           "component": "rubrics",
-          "before": "No earlier witness for this place is used here.",
+          "before": "The 1634 Roman book is a reference for the order of Mass. This comparison does not establish earlier local practice.",
           "after": "At the Gospel the count of Soyo receives a burning torch and then kisses the Mass book.",
           "locus_before": "not compared",
           "locus_after": "p. 632",
@@ -2375,7 +2919,7 @@
         },
         {
           "component": "rubrics",
-          "before": "No earlier witness for this place is used here.",
+          "before": "The 1634 Roman book is a reference for the order of Mass. This comparison does not establish earlier local practice.",
           "after": "At the end of Mass the count kneels at the altar and the priest blesses him with his hands on his head.",
           "locus_before": "not compared",
           "locus_after": "p. 632",
@@ -2389,7 +2933,7 @@
         },
         {
           "component": "rubrics",
-          "before": "No earlier witness for this place is used here.",
+          "before": "The 1634 Roman book is a reference for the order of Mass. This comparison does not establish earlier local practice.",
           "after": "In churches without a priest a trained layman leads the people on holidays: a litany is sung and the faith is explained.",
           "locus_before": "not compared",
           "locus_after": "p. 623",
@@ -4461,17 +5005,309 @@
       "historical_parentage": "unestablished",
       "git_ancestry": false,
       "text_inheritance": false
+    },
+    {
+      "id": "missions-2026-12:plenary-incense",
+      "from_stage": "missions-2026-12:plenary-1899",
+      "to_stage": "missions-2026-12:america-1910-stage",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "When incense is permitted at sung Mass without deacon and subdeacon.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The council requires a special apostolic indult for incense at sung Mass without deacon and subdeacon.",
+          "after": "The renewed ten-year permission allows incense without those ministers at sung Mass for the living on the listed days and during public exposition.",
+          "locus_before": "Title IV, chapter I, §354",
+          "locus_after": "Section III, introduction and faculty III, 1 January 1910",
+          "evidence": [
+            {
+              "source_id": "missions-2026-12:plenary-mass",
+              "locus": "Title IV, chapter I, §354",
+              "claim": "Without a special apostolic indult, sung Mass without deacon and subdeacon has no incensations. If the Blessed Sacrament is exposed, it receives incense only at exposition and reposition."
+            },
+            {
+              "source_id": "missions-2026-12:america-1910",
+              "locus": "Section III, introduction and faculty III, 1 January 1910",
+              "claim": "Pius X renews the permissions of 1900 and extends them to the Philippines. At sung Masses for the living incense may be used without the sacred ministers on first- and second-class doubles, Sundays, other solemn days and during public exposition."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "missions-2026-12:plenary-mass",
+          "locus": "Title IV, chapter I, §354",
+          "claim": "Without a special apostolic indult, sung Mass without deacon and subdeacon has no incensations. If the Blessed Sacrament is exposed, it receives incense only at exposition and reposition."
+        },
+        {
+          "source_id": "missions-2026-12:america-1910",
+          "locus": "Section III, introduction and faculty III, 1 January 1910",
+          "claim": "Pius X renews the permissions of 1900 and extends them to the Philippines. At sung Masses for the living incense may be used without the sacred ministers on first- and second-class doubles, Sundays, other solemn days and during public exposition."
+        }
+      ],
+      "limitations": "The 1910 list renews an earlier privilege. The council already allowed for exceptions by indult.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "missions-2026-12:manila-to-plenary",
+      "from_stage": "missions-2026-12:manila-1680",
+      "to_stage": "missions-2026-12:aguinaldo-1953",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "The prohibition in Manila and the later recognition of a sung votive Mass.",
+      "components": [
+        "propers",
+        "chant"
+      ],
+      "changes": [
+        {
+          "component": "propers",
+          "before": "Pardo forbids both sung and said Aguinaldo Masses in Manila.",
+          "after": "The Philippine council recognizes a daily solemn votive Rorate Mass over the nine days before Christmas.",
+          "locus_before": "pp. 504–505, translated decree and note 34",
+          "locus_after": "pp. 506–507, decree 356, note 41",
+          "evidence": [
+            {
+              "source_id": "missions-2026-12:villarroel-1999",
+              "locus": "pp. 504–505, translated decree and note 34",
+              "claim": "On 12 October 1680 Pardo forbids both sung and said Aguinaldo Masses in his archdiocese, including the accompanying music, instruments and festive songs."
+            },
+            {
+              "source_id": "missions-2026-12:villarroel-1999",
+              "locus": "pp. 506–507, decree 356, note 41",
+              "claim": "The council recognizes a legitimate tradition of singing one solemn votive Rorate Mass per day in the churches for nine days before Christmas."
+            }
+          ]
+        },
+        {
+          "component": "chant",
+          "before": "Pardo forbids singing the Masses and their accompanying festive music.",
+          "after": "The council describes a sung votive Mass with Gloria.",
+          "locus_before": "pp. 504–505, translated decree and note 34",
+          "locus_after": "p. 507, opening paragraph",
+          "evidence": [
+            {
+              "source_id": "missions-2026-12:villarroel-1999",
+              "locus": "pp. 504–505, translated decree and note 34",
+              "claim": "On 12 October 1680 Pardo forbids both sung and said Aguinaldo Masses in his archdiocese, including the accompanying music, instruments and festive songs."
+            },
+            {
+              "source_id": "missions-2026-12:villarroel-1999",
+              "locus": "p. 507, opening paragraph",
+              "claim": "The account names the Gloria, proper prayer, commemoration of the Advent feria, Preface of the Blessed Virgin and the concluding Gospel of John. It notes exceptions for Sundays and first-class feasts."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "missions-2026-12:villarroel-1999",
+          "locus": "pp. 504–505, translated decree and note 34",
+          "claim": "On 12 October 1680 Pardo forbids both sung and said Aguinaldo Masses in his archdiocese, including the accompanying music, instruments and festive songs."
+        },
+        {
+          "source_id": "missions-2026-12:villarroel-1999",
+          "locus": "pp. 506–507, decree 356, note 41",
+          "claim": "The council recognizes a legitimate tradition of singing one solemn votive Rorate Mass per day in the churches for nine days before Christmas."
+        },
+        {
+          "source_id": "missions-2026-12:villarroel-1999",
+          "locus": "p. 507, opening paragraph",
+          "claim": "The account names the Gloria, proper prayer, commemoration of the Advent feria, Preface of the Blessed Virgin and the concluding Gospel of John. It notes exceptions for Sundays and first-class feasts."
+        }
+      ],
+      "limitations": "The two acts have different jurisdictions. The intervening return of the custom is attested separately.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "missions-2026-12:aguinaldo-permission",
+      "from_stage": "missions-2026-12:aguinaldo-1953",
+      "to_stage": "missions-2026-12:aguinaldo-1961",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "From a recognized custom to a time-limited permission.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The plenary council recognizes an existing tradition of nine sung votive Masses.",
+          "after": "The bishops seek reassurance after the new rubrics and obtain a five-year permission for the sung Masses.",
+          "locus_before": "pp. 506–507, decree 356, note 41",
+          "locus_after": "p. 507, paragraphs following decree 356 and notes 42–43",
+          "evidence": [
+            {
+              "source_id": "missions-2026-12:villarroel-1999",
+              "locus": "pp. 506–507, decree 356, note 41",
+              "claim": "The council recognizes a legitimate tradition of singing one solemn votive Rorate Mass per day in the churches for nine days before Christmas."
+            },
+            {
+              "source_id": "missions-2026-12:villarroel-1999",
+              "locus": "p. 507, paragraphs following decree 356 and notes 42–43",
+              "claim": "Following doubts about the effect of the new rubrics, Rosales petitioned for continued celebration for the preservation of faith. The reported grant was for five years."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "missions-2026-12:villarroel-1999",
+          "locus": "pp. 506–507, decree 356, note 41",
+          "claim": "The council recognizes a legitimate tradition of singing one solemn votive Rorate Mass per day in the churches for nine days before Christmas."
+        },
+        {
+          "source_id": "missions-2026-12:villarroel-1999",
+          "locus": "p. 507, paragraphs following decree 356 and notes 42–43",
+          "claim": "Following doubts about the effect of the new rubrics, Rosales petitioned for continued celebration for the preservation of faith. The reported grant was for five years."
+        }
+      ],
+      "limitations": "The reported term does not establish when celebrations stopped or whether the grant had to be renewed.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "missions-2026-12:aguinaldo-sunday",
+      "from_stage": "missions-2026-12:aguinaldo-1953",
+      "to_stage": "missions-2026-12:manila-2025",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "How to celebrate on an Advent Sunday.",
+      "components": [
+        "propers",
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "propers",
+          "before": "The council describes the Marian votive formulary with an exception for Sundays and first-class feasts.",
+          "after": "Manila prescribes the Sunday prayers and readings even for Sunday evening. Monday cannot be anticipated.",
+          "locus_before": "p. 507, opening paragraph",
+          "locus_after": "Circular 2025–99, §§1–2",
+          "evidence": [
+            {
+              "source_id": "missions-2026-12:villarroel-1999",
+              "locus": "p. 507, opening paragraph",
+              "claim": "The account names the Gloria, proper prayer, commemoration of the Advent feria, Preface of the Blessed Virgin and the concluding Gospel of John. It notes exceptions for Sundays and first-class feasts."
+            },
+            {
+              "source_id": "missions-2026-12:manila-99",
+              "locus": "Circular 2025–99, §§1–2",
+              "claim": "Evening celebrations can begin at 6 p.m. The last dawn Mass may begin at 5:30 a.m. The following day’s readings and prayers may be anticipated except on Sunday evening, when the Sunday texts remain."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The council lists Gloria in the votive order with a concluding qualification concerning Sundays and first-class feasts.",
+          "after": "Manila explicitly includes Gloria on Sundays at Simbang Gabi and omits it at the other Sunday Masses.",
+          "locus_before": "p. 507, opening paragraph",
+          "locus_after": "Circular 2025–99, §§3–4",
+          "evidence": [
+            {
+              "source_id": "missions-2026-12:villarroel-1999",
+              "locus": "p. 507, opening paragraph",
+              "claim": "The account names the Gloria, proper prayer, commemoration of the Advent feria, Preface of the Blessed Virgin and the concluding Gospel of John. It notes exceptions for Sundays and first-class feasts."
+            },
+            {
+              "source_id": "missions-2026-12:manila-99",
+              "locus": "Circular 2025–99, §§3–4",
+              "claim": "White vestments and Gloria apply throughout. The Creed is confined to Sundays. Sunday Simbang Gabi uses the Sunday prayers and readings, while other Sunday Masses use violet without Gloria."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "missions-2026-12:villarroel-1999",
+          "locus": "p. 507, opening paragraph",
+          "claim": "The account names the Gloria, proper prayer, commemoration of the Advent feria, Preface of the Blessed Virgin and the concluding Gospel of John. It notes exceptions for Sundays and first-class feasts."
+        },
+        {
+          "source_id": "missions-2026-12:manila-99",
+          "locus": "Circular 2025–99, §§1–2",
+          "claim": "Evening celebrations can begin at 6 p.m. The last dawn Mass may begin at 5:30 a.m. The following day’s readings and prayers may be anticipated except on Sunday evening, when the Sunday texts remain."
+        },
+        {
+          "source_id": "missions-2026-12:manila-99",
+          "locus": "Circular 2025–99, §§3–4",
+          "claim": "White vestments and Gloria apply throughout. The Creed is confined to Sundays. Sunday Simbang Gabi uses the Sunday prayers and readings, while other Sunday Masses use violet without Gloria."
+        }
+      ],
+      "limitations": "The Philippine council and the Manila circular are compared at two dates. No uniform national change in 2025 is inferred.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "missions-2026-12:soyo-singing",
+      "from_stage": "missions-2026-12:soyo-1491",
+      "to_stage": "missions-2026-12:soyo-1682",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "What followed sung Mass at Soyo in two accounts.",
+      "components": [
+        "chant"
+      ],
+      "changes": [
+        {
+          "component": "chant",
+          "before": "After sung Mass the priests and the ruler explained the faith to those inside and outside the church.",
+          "after": "Missionaries and interpreters sing Mass on the greatest feasts. The count’s guards then fire a salute accompanied by drums and other music.",
+          "locus_before": "pp. 142–143",
+          "locus_after": "p. 632, right column, paragraph on the most solemn feasts",
+          "evidence": [
+            {
+              "source_id": "missions-2026-12:pigafetta-1591",
+              "locus": "pp. 142–143",
+              "claim": "After the baptisms came sung Mass, a short sermon in Portuguese and further instruction by a priest who knew the local language. The ruler repeated the sermon outside for those who could not enter."
+            },
+            {
+              "source_id": "missions-2026-12:merolla-book",
+              "locus": "p. 632, right column, paragraph on the most solemn feasts",
+              "claim": "Missionaries and interpreters sing Mass. A volley from the count’s guards follows, with drums and other music."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "missions-2026-12:pigafetta-1591",
+          "locus": "pp. 142–143",
+          "claim": "After the baptisms came sung Mass, a short sermon in Portuguese and further instruction by a priest who knew the local language. The ruler repeated the sermon outside for those who could not enter."
+        },
+        {
+          "source_id": "missions-2026-12:merolla-book",
+          "locus": "p. 632, right column, paragraph on the most solemn feasts",
+          "claim": "Missionaries and interpreters sing Mass. A volley from the count’s guards follows, with drums and other music."
+        }
+      ],
+      "limitations": "One account concerns a baptism and the other describes the greatest feasts. The reports do not show that the military salute replaced preaching.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
     }
   ],
   "gaps": [
-    {
-      "id": "missions-2026-12:gap-kongo-1491",
-      "tradition_id": "missions-2026-12:africa",
-      "period": "1491–1680",
-      "missing": "How the Latin Mass was said in Kongo after the baptism of its king in 1491.",
-      "next_source": "The letters of King Afonso I; the reports of the Jesuits and Capuchins in A. Brásio, Monumenta missionaria africana.",
-      "consequence": "The page on Kongo begins only about 1682."
-    },
     {
       "id": "missions-2026-12:gap-hat-end",
       "tradition_id": "global-mission-china-roman",
@@ -4500,25 +5336,9 @@
       "id": "missions-2026-12:gap-aguinaldo-return",
       "tradition_id": "global-mission-philippines-adaptations",
       "period": "1689–1953",
-      "missing": "How the dawn Masses before Christmas were allowed again in the Philippines.",
-      "next_source": "The provincial councils of Manila (1771 and 1907) and the plenary council of 1953.",
-      "consequence": "The story of these Masses stops in 1771."
-    },
-    {
-      "id": "missions-2026-12:gap-america-1899",
-      "tradition_id": "missions-2026-12:latin-america",
-      "period": "1899",
-      "missing": "The rules on Mass of the plenary council of Latin America.",
-      "next_source": "Acta et decreta concilii plenarii Americae Latinae (Rome, 1900). A scan with this title on the Internet Archive holds an Irish council instead.",
-      "consequence": "The council is not told."
-    },
-    {
-      "id": "missions-2026-12:gap-oceania",
-      "tradition_id": "missions-2026-12:mission-rules",
-      "period": "1840–1960",
-      "missing": "Mass in the missions of Oceania, among the Māori, in Samoa and in Papua.",
-      "next_source": "Marist archives; early Māori prayer books of the National Library of New Zealand.",
-      "consequence": "Oceania is missing from the page before 1974."
+      "missing": "The first date and authority for resuming Aguinaldo Masses after Pardo’s death.",
+      "next_source": "Check the Manila chapter and archdiocesan acts after 31 December 1689 against Salazar, Historia, p. 494. Villarroel, pp. 505–506, distinguishes the resumption from its unknown authority.",
+      "consequence": "The prohibition, later celebration, council recognition and temporary permission are documented. The first restoration cannot yet be assigned to an act."
     },
     {
       "id": "missions-2026-12:gap-ndzon-melen",

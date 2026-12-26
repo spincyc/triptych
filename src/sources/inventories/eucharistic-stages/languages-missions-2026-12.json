@@ -552,10 +552,10 @@
       "title": "Gjon Buzuku, Missale, TITUS digital edition, part 125",
       "url": "https://titus.uni-frankfurt.de/texte/etcs/alban/buzuku/buzuk125.htm",
       "kind": "critical-edition",
-      "inspection": "Read the electronic text for Apollinaris, lines 74–90 and p. 328, lines 1–27, through the start of James at line 28.",
+      "inspection": "Read the electronic text for Apollinaris, lines 74–90 and p. 328, lines 1–27, through the start of James at line 28. Extended the comparison to James, lines 28–48.",
       "checked_on": "2026-12-26",
       "status": "inspected",
-      "limitations": "This is a transcription. The leaf references follow the edition. The Vatican original was not inspected for these prayers."
+      "limitations": "The transcription has been checked against the Shkodër images at the Apollinaris proper. The Vatican volume itself has not been inspected."
     },
     {
       "id": "languages-missions:buzuku-bksh",
@@ -576,6 +576,26 @@
       "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "A working document. The file path gives no date of approval."
+    },
+    {
+      "id": "languages-missions:buzuku-shkoder",
+      "title": "Arkivat Shkodër, Meshari i Gjon Buzukut, item 513, photographic copies",
+      "url": "https://adsh.unishk.edu.al/items/show/513",
+      "kind": "primary-book",
+      "inspection": "Inspected the linked viewer, images 195 and 196 of 244, manifest names output-194 and output-195. Read the lower right column on the first and the upper left on the second against TITUS part 125.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "Photographic copies in an archival collection. There are ink obstructions. Neither the authority of the copies nor the identity of each damaged letter has been established."
+    },
+    {
+      "id": "languages-missions:buzuku-lippe",
+      "title": "Robert Lippe, Missale Romanum Mediolani 1474, vol. I, 1899",
+      "url": "https://archive.org/details/missaleromanumme01cath",
+      "kind": "critical-edition",
+      "inspection": "Read pp. 355–356 (PDF 389–390), the propers of Apollinaris and James.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The edition of the Roman missal printed at Milan is an earlier comparison. No direct dependency is established."
     }
   ],
   "stages": [
@@ -1929,9 +1949,34 @@
           "source_id": "languages-missions:buzuku-titus",
           "locus": "Part 125, lines 74–90, then p. 328, A 88r / B 98r, lines 1–28",
           "claim": "For Apollinaris the Latin prayer heading introduces Albanian. A reference to the common for one martyr precedes the Gospel from Luke 22. A Latin acclamation and heading separate the Gospel from the Albanian prayer after Communion."
+        },
+        {
+          "source_id": "languages-missions:buzuku-shkoder",
+          "locus": "Viewer 195, output-194, right column near foot",
+          "claim": "The heading for Apollinaris introduces an Albanian collect, a direction to the common for the Epistle and the beginning of Luke 22."
+        },
+        {
+          "source_id": "languages-missions:buzuku-shkoder",
+          "locus": "Viewer 196, output-195, left column",
+          "claim": "The Gospel continues to the twelve tribes. The Latin acclamation is immediately followed by the heading of the postcommunion, the Albanian petition naming Apollinaris and the next heading for James."
+        },
+        {
+          "source_id": "languages-missions:buzuku-lippe",
+          "locus": "Apollinaris, p. 355 lines 15–39 and p. 356 lines 1–12",
+          "claim": "The Roman collect also asks pardon through the martyr’s prayers and the Gospel is Luke 22:24–30. The Roman book has an offertory, Secret and Communion chant between Gospel and postcommunion. Both postcommunions ask for continued help through Apollinaris."
+        },
+        {
+          "source_id": "languages-missions:buzuku-titus",
+          "locus": "Part 125 p. 328, lines 19–48",
+          "claim": "The postcommunion follows the acclamation without the three intervening texts. The next entry, James, starts with a reference for the Epistle. Its Gospel is Matthew 20:20–23."
+        },
+        {
+          "source_id": "languages-missions:buzuku-lippe",
+          "locus": "James, p. 356, lines 13–40",
+          "claim": "A collect precedes the reference for the Epistle. The Gospel also runs from the request of the mother of the sons of Zebedee to the seats prepared by the Father."
         }
       ],
-      "limitations": "This selection gives no authority to infer the language of the Canon or the use of the book at the altar. The original imprint is missing.",
+      "limitations": "The photographs allow a check of selected prayers and their order. The imprint is lost. These pages cannot identify the exact Latin model or the language of the Canon.",
       "reception": "The text shows what a reader could find in Albanian. It does not establish permission or a parish practice."
     },
     {
@@ -4997,9 +5042,9 @@
       "id": "languages-missions:gap-geez-albanian",
       "tradition_id": "languages-missions:language",
       "period": "16th century",
-      "missing": "The evidence for a Roman Mass in Ge’ez, and comparison of Buzuku’s Albanian propers with the surviving copy.",
-      "next_source": "Compare Vatican R.G. Liturgia III, 194 with TITUS part 125. For Ge’ez distinguish the Ethiopian rites in alexandrian-stages-geez1548 from Modus baptizandi (Rome, 1549). Its title in https://books.google.com/books?id=AjT7zwEACAAJ describes a translation from Ethiopic into Latin. Seek evidence for the opposite direction in mission records.",
-      "consequence": "The Apollinaris prayers and Gospel establish selected Albanian texts. They do not settle the language of the Canon. Neither the Ethiopian book nor its translation into Latin identifies a Roman Mass translated into Ge’ez."
+      "missing": "Evidence for a Roman Mass translated into Ge’ez, further Albanian propers and the precise relation of the photographed pages to the Vatican volume.",
+      "next_source": "Compare Vatican R.G. Liturgia III, 194 with Shkodër item 513, images 195–196, and TITUS part 125. For Ge’ez distinguish the Ethiopian rites in alexandrian-stages-geez1548 from Modus baptizandi (Rome, 1549). Its title in https://books.google.com/books?id=AjT7zwEACAAJ describes a translation from Ethiopic into Latin. Seek evidence for the opposite direction in mission records.",
+      "consequence": "The Apollinaris proper is verified against images. Its Latin exemplar and the language of the Canon remain open. The Ethiopian books do not settle the direction of translation."
     },
     {
       "id": "languages-missions:gap-refusals",

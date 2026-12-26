@@ -4398,6 +4398,108 @@ pin = "36f6932f61d9"
 transition = "western-collations-2026-12:teresa-2024-change"
 change = 1
 
+[[events]]
+use = "roman"
+id = "251"
+title = "Cornelius on the answer at Communion"
+stages = ["roman-origins:cornelius-251"]
+
+[[events]]
+use = "roman"
+id = "1492"
+title = "A Roman Missal with additions to the Gloria"
+stages = ["western-collations-2026-12:roman-1492"]
+
+[[changes]]
+use = "roman"
+part = "communion"
+state = "first"
+says = "Cornelius of Rome expects each person to say Amen on taking the bread. He accuses Novatian of asking for a pledge of loyalty instead."
+pin = "87d146602a27"
+transition = "roman-origins:justin-to-cornelius"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "collect"
+state = "reworded"
+says = "The Trinity collect now opens with the Father sending the Word of truth and the Spirit of sanctification. The confession of the Trinity and adoration of the Unity come at the end."
+pin = "4437c5e5204d"
+transition = "sources-of-1970:where-the-prayers-of-1970-come-from"
+change = 12
+
+[[changes]]
+use = "roman"
+part = "collect"
+state = "added"
+says = "For the Sacred Heart a new collect asks for abundant grace. The older prayer of reparation remains as an alternative."
+pin = "b221923ab2d8"
+transition = "sources-of-1970:where-the-prayers-of-1970-come-from"
+change = 13
+
+[[changes]]
+use = "roman"
+part = "post"
+state = "replaced"
+says = "After Communion on the Sacred Heart the new prayer asks to recognize Christ in others. The older one asked to turn from earthly things and love heavenly ones."
+pin = "e169b6e523a9"
+transition = "sources-of-1970:where-the-prayers-of-1970-come-from"
+change = 14
+
+[[changes]]
+use = "roman"
+part = "collect"
+state = "reworded"
+says = "The collect for Christ the King keeps its opening about restoring all things in Christ. The petition for the nations to submit to his rule gives way to a prayer for service and unending praise."
+pin = "4ee6b1c334fc"
+transition = "sources-of-1970:where-the-prayers-of-1970-come-from"
+change = 15
+
+[[changes]]
+use = "roman"
+part = "post"
+state = "reworded"
+says = "After Communion on Christ the King the older prayer asks to reign with Christ. The new ending asks to live for ever with him in the heavenly kingdom."
+pin = "e83335045f71"
+transition = "sources-of-1970:where-the-prayers-of-1970-come-from"
+change = 16
+
+[[changes]]
+use = "roman"
+part = "gloria"
+state = "added"
+says = "The 1492 book prints additions to the Gloria in red. Three of them say that Christ sanctifies, governs and crowns Mary."
+pin = "af54077a3768"
+transition = "western-collations-2026-12:roman-1474-to-1492"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "offertory"
+state = "reworded"
+says = "In the invitation before the secret, Orate pro me fratres becomes Orate fratres. Those present still answer Suscipiat."
+pin = "fbe30851de7c"
+transition = "western-collations-2026-12:roman-1474-to-1492"
+change = 1
+
+[[changes]]
+use = "roman"
+part = "communion"
+state = "reworded"
+says = "The prayer for peace now says “my peace” twice, both when Christ gives peace and when he leaves it to the apostles."
+pin = "fa8bdab70dce"
+transition = "western-collations-2026-12:roman-1474-to-1492"
+change = 2
+
+[[changes]]
+use = "roman"
+part = "communion"
+state = "reworded"
+says = "In the priest’s prayer for deliverance before Communion the 1492 book reads sanctum before corpus where Lippe’s edition of 1474 prints sacrificium."
+pin = "bb1545b88468"
+transition = "western-collations-2026-12:roman-1474-to-1492"
+change = 3
+
 # ============================================================================
 # Ruthenian and Ukrainian
 # ============================================================================
@@ -6348,6 +6450,129 @@ says = "The Catholics of the Byzantine rite in Greece and Turkey follow the cust
 pin = "20514714bce3"
 transition = "byzantine-small-2026-12:greek-1873-to-use-1947"
 change = 0
+
+[[changes]]
+use = "greek"
+part = "preparation"
+state = "replaced"
+says = "The preparation at Otranto asks God who sent the heavenly bread to bless the offering and remember its donors."
+pin = "7c0a07b7f3c6"
+transition = "byzantine-stages:barberini-to-otranto-1177"
+change = 0
+
+[[changes]]
+use = "greek"
+part = "opening"
+state = "added"
+says = "The order at Otranto gives the opening blessing, petitions and three antiphons between the preparation and the entrance."
+pin = "e1c9cf312844"
+transition = "byzantine-stages:barberini-to-otranto-1177"
+change = 1
+
+[[changes]]
+use = "greek"
+part = "entrances"
+state = "replaced"
+says = "The entrance prayer asks the holy angels to enter and serve with the people."
+pin = "adb112c18a1a"
+transition = "byzantine-stages:barberini-to-otranto-1177"
+change = 2
+
+[[changes]]
+use = "greek"
+part = "entrances"
+state = "added"
+says = "A prayer for the priest during the Cherubic Hymn precedes the setting down of the gifts."
+pin = "cafeb1a6db0d"
+transition = "byzantine-stages:barberini-to-otranto-1177"
+change = 3
+
+[[changes]]
+use = "greek"
+part = "dialogue"
+state = "reworded"
+says = "The call to stand mentions offering in peace. The greeting ends with all of us."
+pin = "9c3a2b6add98"
+transition = "byzantine-stages:barberini-to-otranto-1177"
+change = 4
+
+[[changes]]
+use = "greek"
+part = "sanctus"
+state = "added"
+says = "The scribe gives four verbs introducing the hymn of victory and writes out the opening of the Sanctus."
+pin = "a6fabeb2bd1b"
+transition = "byzantine-stages:barberini-to-otranto-1177"
+change = 5
+
+[[changes]]
+use = "greek"
+part = "institution"
+state = "reworded"
+says = "The narrative explains how Christ gave himself for the life of the world and names the sanctifying of the bread."
+pin = "3f86b10ede03"
+transition = "byzantine-stages:barberini-to-otranto-1177"
+change = 6
+
+[[changes]]
+use = "greek"
+part = "institution"
+state = "added"
+says = "At Otranto the words over the bread continue through the forgiveness of sins and have their own Amen."
+pin = "e47405d1fa8f"
+transition = "byzantine-stages:barberini-to-otranto-1177"
+change = 7
+
+[[changes]]
+use = "greek"
+part = "epiclesis"
+state = "reworded"
+says = "The priest asks for the change by the Spirit once after both petitions. The deacon answers Amen."
+pin = "560fe7269292"
+transition = "byzantine-stages:barberini-to-otranto-1177"
+change = 8
+
+[[changes]]
+use = "greek"
+part = "living"
+state = "reworded"
+says = "The Otranto prayer proceeds directly from those living in chastity to the king, queen, court and army."
+pin = "0a69877d3831"
+transition = "byzantine-stages:barberini-to-otranto-1177"
+change = 9
+
+[[changes]]
+use = "greek"
+part = "living"
+state = "moved"
+says = "At Otranto the archbishop and the episcopate are remembered before the city."
+pin = "62f9a76f8da5"
+transition = "byzantine-stages:barberini-to-otranto-1177"
+change = 10
+
+[[changes]]
+use = "greek"
+part = "doxology"
+state = "added"
+says = "The closing blessing ends with all of us, followed by the people’s reply."
+pin = "d34c29e68fd2"
+transition = "byzantine-stages:barberini-to-otranto-1177"
+change = 11
+
+[[changes]]
+use = "greek"
+part = "communion"
+state = "reworded"
+says = "The prayer before the elevation names the Body and Blood to be given to the ministers and through them to the people."
+pin = "93fa034292e2"
+transition = "byzantine-stages:barberini-to-otranto-1177"
+change = 12
+
+[[events]]
+use = "greek"
+id = "otranto-chrysostom-1177"
+title = "The Chrysostom liturgy at Otranto"
+stages = ["byzantine-stages:otranto-chrysostom-1177"]
 
 # ============================================================================
 # Melkite
@@ -9025,6 +9250,51 @@ pin = "d0974f71edb3"
 transition = "eastern-councils-2026-12:ital-1881-to-1940"
 change = 3
 
+[[events]]
+use = "italo-albanian"
+id = "otranto-basil-1177"
+title = "The three Amens at the invocation in Basil at Otranto"
+stages = ["byzantine-collations-2026-12:otranto-basil-1177"]
+
+[[events]]
+use = "italo-albanian"
+id = "calabria-basil-twelfth"
+title = "The responses over the gifts in Basil in Calabria"
+stages = ["byzantine-collations-2026-12:calabria-basil-late-twelfth"]
+
+[[changes]]
+use = "italo-albanian"
+part = "creed"
+state = "added"
+says = "The Calabrian book gives the whole Creed. A later hand adds “and the Son”. The correction is undated."
+pin = "aa480a851bad"
+transition = "byzantine-collations-2026-12:otranto-to-calabria-chrysostom"
+change = 0
+
+[[changes]]
+use = "italo-albanian"
+part = "anaphora"
+state = "rubric"
+says = "The Calabrian copy retains the invocation of the Spirit and marks three clauses with crosses. It gives no Amens between them."
+pin = "4eb2859f6a37"
+transition = "byzantine-collations-2026-12:otranto-to-calabria-chrysostom"
+change = 1
+
+[[changes]]
+use = "italo-albanian"
+part = "names"
+state = "added"
+says = "The Calabrian book gives a greeting to Mary and a separate petition for a departed person by name."
+pin = "e6e0dd445871"
+transition = "byzantine-collations-2026-12:otranto-to-calabria-chrysostom"
+change = 2
+
+[[events]]
+use = "italo-albanian"
+id = "calabria-chrysostom-sixteenth"
+title = "A Calabrian copy of the Chrysostom liturgy"
+stages = ["byzantine-collations-2026-12:calabria-chrysostom-sixteenth"]
+
 # ============================================================================
 # Russian
 # ============================================================================
@@ -10388,36 +10658,28 @@ stages = ["oriental-depth-2026-12:chaldean-1952"]
 [[changes]]
 use = "chaldean"
 part = "dismissals"
-state = "removed"
-says = "Learners are no longer sent out before the great prayer. The deacons still call the old words, “Whoever has not received baptism, go out”, and the explanation gives them a new meaning for the baptised."
-pin = "5c1d1fd9c2a1"
+state = "rubric"
 transition = "oriental-depth-2026-12:gabriel-qatar-to-arbel"
 change = 0
 
 [[changes]]
 use = "chaldean"
 part = "readings"
-state = "first"
-says = "The first part of the Mass is held on a high platform in the middle of the nave. It has a kind of altar of its own."
-pin = "089395a6fafb"
+state = "rubric"
 transition = "oriental-depth-2026-12:gabriel-qatar-to-arbel"
 change = 1
 
 [[changes]]
 use = "chaldean"
 part = "offering"
-state = "first"
-says = "The people sing a chant, the anthem of the mysteries, and the deacons repeat it. The bishop and the priests sit on the floor of the platform meanwhile. Then all go in procession to the sanctuary."
-pin = "40da61ee82a6"
+state = "rubric"
 transition = "oriental-depth-2026-12:gabriel-qatar-to-arbel"
 change = 2
 
 [[changes]]
 use = "chaldean"
 part = "communion"
-state = "first"
-says = "On feasts the hymn “Terrible art Thou” is sung before Communion. On ordinary Sundays it is not sung."
-pin = "f8ee6bbcd7a3"
+state = "rubric"
 transition = "oriental-depth-2026-12:gabriel-qatar-to-arbel"
 change = 3
 
@@ -10425,8 +10687,6 @@ change = 3
 use = "chaldean"
 part = "communion"
 state = "replaced"
-says = "In the Church of the East the priest puts the bread into people’s mouths. It used to be laid in their hands, as a hymn sung by the deacons still says."
-pin = "de8751772d3f"
 transition = "oriental-depth-2026-12:arbel-to-east-1850"
 change = 0
 
@@ -10434,8 +10694,6 @@ change = 0
 use = "chaldean"
 part = "rules"
 state = "replaced"
-says = "The Church of the East now has Mass only on Sundays and great feasts, and some churches have none for weeks. The old books ask for many more days, among them every Friday."
-pin = "34f744318832"
 transition = "oriental-depth-2026-12:arbel-to-east-1850"
 change = 1
 
@@ -10443,8 +10701,6 @@ change = 1
 use = "chaldean"
 part = "rules"
 state = "first"
-says = "When no full Mass is held, the priest usually reads the service without the prayer of consecration. The Church of the East calls this the “simple” service."
-pin = "658ac4a35074"
 transition = "oriental-depth-2026-12:arbel-to-east-1850"
 change = 2
 
@@ -10506,8 +10762,6 @@ change = 0
 use = "chaldean"
 part = "language"
 state = "first"
-says = "The Epistles and Gospels are printed in Syriac and in Arabic. The Arabic is written with Syriac letters. The great prayer is in Syriac."
-pin = "8d1a10f8ed30"
 transition = "oriental-depth-2026-12:arbel-to-1767-language"
 change = 0
 
@@ -10537,6 +10791,61 @@ says = "By the custom of the rite, people receive a piece of the bread first and
 pin = "4a1649031053"
 transition = "oriental-depth-2026-12:chaldeans-1850-to-1952"
 change = 1
+
+[[changes]]
+use = "chaldean"
+part = "creed"
+state = "rubric"
+transition = "oriental-depth-2026-12:gabriel-qatar-to-arbel"
+change = 4
+
+[[changes]]
+use = "chaldean"
+part = "fraction"
+state = "rubric"
+transition = "oriental-depth-2026-12:gabriel-qatar-to-arbel"
+change = 5
+
+[[changes]]
+use = "chaldean"
+part = "communion"
+state = "rubric"
+transition = "oriental-depth-2026-12:gabriel-qatar-to-arbel"
+change = 6
+
+[[changes]]
+use = "chaldean"
+part = "dismissal"
+state = "added"
+transition = "oriental-depth-2026-12:gabriel-qatar-to-arbel"
+change = 7
+
+[[events]]
+use = "chaldean"
+id = "1603"
+title = "The Liturgy of the Apostles in a book from Gazarta"
+stages = ["chaldean-east-syriac:gazarta-vat42"]
+
+[[events]]
+use = "chaldean"
+id = "1691"
+title = "Joseph copies the words over bread and cup at Amida"
+stages = ["chaldean-east-syriac:amida1691-joseph"]
+
+[[events]]
+use = "chaldean"
+id = "1701"
+title = "Joseph’s Roman copy adds the opening of John at the end of Mass"
+stages = ["chaldean-east-syriac:rome1701-joseph"]
+
+[[changes]]
+use = "chaldean"
+part = "institution"
+state = "added"
+says = "The Gazarta manuscript has no recital of Christ’s words. At Amida Joseph gives separate formulas for the bread and the cup."
+pin = "78fd8ece42eb"
+transition = "chaldean-east-syriac:gazarta-amida-institution"
+change = 0
 
 # ============================================================================
 # Syro-Malabar
@@ -11024,6 +11333,12 @@ says = "At the bread and at the cup the 2021 Malayalam Raza prints one cross whe
 pin = "dc67ba5e264f"
 transition = "stages-malabar-raza-third-ghanta"
 change = 1
+
+[[events]]
+use = "malabar"
+id = "1301"
+title = "Zakarya copies Paul’s readings at Cranganore"
+stages = ["stages-malabar-vatsir22-1301"]
 
 # ============================================================================
 # Maronite
@@ -12628,6 +12943,12 @@ pin = "c56b76aa46c5"
 transition = "oriental-depth-2026-12:short-james-to-1843-anaphoras"
 change = 0
 
+[[events]]
+use = "syriac"
+id = "1555"
+title = "Moses of Mardin explains the Syriac anaphora of Basil"
+stages = ["west-syriac-stages-moses-mardin1555"]
+
 # ============================================================================
 # Syro-Malankara
 # ============================================================================
@@ -13693,6 +14014,48 @@ use = "armenian"
 id = "transylvania-1689"
 title = "The Transylvanian profession leaves the Creed unsettled"
 stages = ["armenian-eucharistic-stages:transylvania-1689"]
+
+[[events]]
+use = "armenian"
+id = "1751"
+title = "Rome corrects the practice of the Armenian monks in Venice"
+stages = ["armenian-eucharistic-stages:venice-1751-decree"]
+
+[[changes]]
+use = "armenian"
+part = "directions"
+state = "moved"
+says = "At private Mass the Armenian monks in Venice must offer the bread and wine before the introit. Rome had heard that they offered them after the Creed."
+pin = "2577f27bfd8b"
+transition = "armenian-eucharistic-stages:venice-1751-correction"
+change = 0
+
+[[changes]]
+use = "armenian"
+part = "creed"
+state = "rubric"
+says = "Rome orders the monks to say the Creed at every private Mass. They had followed Latin practice in saying it only at some Masses."
+pin = "609fc1c918a1"
+transition = "armenian-eucharistic-stages:venice-1751-correction"
+change = 1
+
+[[changes]]
+use = "armenian"
+part = "directions"
+state = "rubric"
+says = "The monks must give up the elevation immediately after consecration and again turn with the Sacrament to bless the people."
+pin = "8c4c32305d11"
+transition = "armenian-eucharistic-stages:venice-1751-correction"
+change = 2
+
+[[changes]]
+use = "armenian"
+part = "calendar"
+state = "rubric"
+says = "The monks must keep their own calendar. In Venice they may also celebrate the Office and Mass in their own rite for feasts of the Lord and saints on which the Latin Church requires abstention from servile work, and for St Benedict the Abbot and St Thomas Aquinas."
+pin = "2203835f35f7"
+transition = "armenian-eucharistic-stages:venice-1751-correction"
+change = 3
 
 # ============================================================================
 # Coptic Catholic
@@ -19936,6 +20299,24 @@ transition = "bursfelde:1498-1518-succession"
 change = 4
 why = "The source comparison records continuity at this point. In both books the blessing comes before Placeat tibi, which calls the offering a sacrifice of praise and precedes the opening of John’s Gospel."
 
+[[changes]]
+use = "benedictine"
+part = "masses"
+state = "rubric"
+says = "The Rule places the priest who joins the monastery under the abbot’s direction. At Pesaro Gregory asks the bishop to provide a priest for Mass if the community wants one."
+pin = "f40ccb7a4f99"
+transition = "orders-two-2026-12:rule-to-gregory"
+change = 0
+
+[[changes]]
+use = "benedictine"
+part = "dead"
+state = "rubric"
+says = "Gregory describes thirty daily offerings for Justus. In 816–817 two monks report a house with a public Mass for the dead every morning."
+pin = "74e7255e831a"
+transition = "orders-two-2026-12:gregory-to-reichenau"
+change = 0
+
 # ============================================================================
 # Gilbertine
 # ============================================================================
@@ -20671,6 +21052,60 @@ says = "The Minims have a booklet of their own Masses with music. Their founder,
 pin = "5f61e4f2e1de"
 transition = "orders-two-2026-12:1634-to-minims"
 change = 0
+
+[[changes]]
+use = "friars"
+part = "chant"
+state = "rubric"
+says = "In 1646 a song and litany lead up to midnight, then the Te Deum and Mass. In 1648 Lalemant records the first Matins before midnight Mass at Quebec."
+pin = "fc6403b05292"
+transition = "orders-two-2026-12:quebec-1646-to-1648"
+change = 0
+
+[[changes]]
+use = "friars"
+part = "raising"
+state = "rubric"
+says = "At Christmas in Quebec the Jesuit journal records five cannon shots at the elevation in 1646 and music with viols in 1648. It leaves open whether the firing continued."
+pin = "3c006076e89e"
+transition = "orders-two-2026-12:quebec-1646-to-1648"
+change = 1
+
+[[changes]]
+use = "friars"
+part = "gloria"
+state = "rubric"
+says = "The early Servite constitutions call for Gloria and Creed on Saturday at Mary’s Mass. The 1668 grant specifies them for the Sunday feast of the Seven Sorrows."
+pin = "749cc77bf877"
+transition = "orders-two-2026-12:servite-constitutions-to-sorrows"
+change = 0
+
+[[changes]]
+use = "friars"
+part = "feasts"
+state = "rubric"
+says = "The Servites’ Sunday feast of the Seven Sorrows changes from violet to white in 1673. The decree specifies the Gloria, a commemoration of Sunday and its Gospel at the end of Mass."
+pin = "e44d36ee7d53"
+transition = "orders-two-2026-12:servite-sorrows-1668-to-1673"
+change = 0
+
+[[changes]]
+use = "friars"
+part = "chant"
+state = "rubric"
+says = "An early Minim draft provides for singing Mass. The rule approved in 1506 directs the friars to read Mass without chant, with one to three ministers."
+pin = "6026a4593006"
+transition = "orders-two-2026-12:minim-draft-to-1506"
+change = 0
+
+[[changes]]
+use = "friars"
+part = "receiving"
+state = "rubric"
+says = "The draft calls for monthly Communion for the friars. In 1506 the rule names seven occasions for non-priests to receive after reconciliation in chapter, without setting a maximum."
+pin = "2a4f4d96645c"
+transition = "orders-two-2026-12:minim-draft-to-1506"
+change = 1
 
 # ============================================================================
 # Canons and knights
@@ -27935,7 +28370,7 @@ stages = ["england-north:aquileia-processional"]
 use = "aquileia"
 id = "1494"
 title = "The Missal of Aquileia is printed"
-stages = ["england-north:aquileia-order-1494"]
+stages = ["england-north:aquileia-order-1494", "italian-local-round2:italian-aquileia-1494"]
 
 # ---- Aquileia, Venice and Benevento, 1456
 
@@ -28111,6 +28546,45 @@ state = "replaced"
 says = "Saint Mark’s becomes the cathedral of Venice on 19 October, and its own rite ends."
 pin = "59f8f8fc3390"
 transition = "england-north:st-mark-ends"
+change = 0
+
+[[events]]
+use = "aquileia"
+id = "1517"
+title = "The Pentius Missal of Aquileia"
+stages = ["italian-local-round2:italian-aquileia-1517"]
+
+[[events]]
+use = "aquileia"
+id = "1519"
+title = "The Venetian Missal of Aquileia"
+stages = ["italian-local-round2:italian-aquileia-1519"]
+
+[[changes]]
+use = "aquileia"
+part = "communion"
+state = "reworded"
+says = "In the prayer at the mixing of the gifts, the earlier book asks that the mixture be eternal life for those who receive. The later text says “unto eternal life”."
+pin = "948f8cd7c3fa"
+transition = "italian-local-round2:aquileia-1494-to-1519-communion"
+change = 0
+
+[[changes]]
+use = "aquileia"
+part = "communion"
+state = "reworded"
+says = "The priest’s prayer before Communion adds an explicit verb asking Christ never to let him be separated from him."
+pin = "67fca08f085f"
+transition = "italian-local-round2:aquileia-1494-to-1519-communion"
+change = 1
+
+[[changes]]
+use = "aquileia"
+part = "book"
+state = "rubric"
+says = "The 1519 missal sends the reader to leaf 47 for the Gospel of the rich man and Lazarus. The earlier book gives the day in Lent and an apparent mismatch in the leaf number."
+pin = "52e4aca8b7ed"
+transition = "italian-local-round2:aquileia-1517-to-1519"
 change = 0
 
 # ============================================================================
@@ -30392,7 +30866,7 @@ id = "poland"
 title = "Poland"
 called = "the Mass in Poland"
 group = "Dioceses and countries"
-about = "The Latin Mass in Poland, with Wrocław and Warmia, from a letter to a king about 1027 to the Polish Missal of today; one step tells of Lithuania."
+about = "The Latin Mass in Poland, Wrocław and Warmia, from a letter to a king around 1027 to the Polish Missal of today, with local evidence from Lithuania."
 open = "1532.goodfriday"
 traditions = ["central-europe-2026-12:poland", "polish-historic-uses:krakow", "polish-historic-uses:gniezno", "polish-historic-uses:wroclaw", "polish-historic-uses:poznan", "polish-historic-uses:plock", "polish-historic-uses:warmia", "polish-diocesan-roman", "central-europe-2026-12:lithuania"]
 
@@ -31166,8 +31640,8 @@ change = 0
 use = "poland"
 part = "rorate"
 state = "rubric"
-says = "Rome lets Poland sing the Mass “Rorate” of Mary every day in Advent, except on great feasts. The Gloria may be sung only on Saturdays and in the days after a feast of Mary, and the Creed not at all."
-pin = "0da105ae44bb"
+says = "Rome allows Kraków the Advent Rorate except on the more solemn feasts. The Creed is omitted. The Gloria is sung only on Saturdays and within the octave of the Marian feast."
+pin = "7c8443ec188c"
 transition = "central-europe-2026-12:to-rorate-1744"
 change = 0
 
@@ -31175,8 +31649,8 @@ change = 0
 use = "poland"
 part = "rorate"
 state = "rubric"
-says = "Rome says that the Mass “Rorate” has no higher rank, though crowds come and it is sung with great solemnity. It is to be held only as a devotion of the people."
-pin = "30c69d2f5230"
+says = "Rome classifies the Advent Rorate as a devotion of the people even when it is sung solemnly before a crowd."
+pin = "1e7cf108ea28"
 transition = "central-europe-2026-12:to-rorate-1752"
 change = 0
 
@@ -31339,6 +31813,39 @@ state = "rubric"
 says = "The Soviet state allows books in Lithuanian for the reformed Mass to be printed. It expects little from the reform, because many of the clergy have doubts about it."
 pin = "276eafc870b3"
 transition = "north-danube-2026-12:to-lithuania-books"
+change = 0
+
+[[events]]
+use = "poland"
+id = "lutsk-1589"
+title = "The diocese of Lutsk allows local chant at Mass"
+stages = ["central-europe-2026-12:lutsk-1589"]
+
+[[changes]]
+use = "poland"
+part = "preface"
+state = "rubric"
+says = "The Lutsk synod prefers the Roman chant for the Preface and Our Father but still allows the provincial melody."
+pin = "5cf0049f564f"
+transition = "central-europe-2026-12:to-lutsk-1589"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "rorate"
+state = "rubric"
+says = "At Rorate the Lutsk synod allows the provincial sequence Mittit ad Virginem with its original subjunctives."
+pin = "af8521d8c3ab"
+transition = "central-europe-2026-12:to-lutsk-1589"
+change = 1
+
+[[changes]]
+use = "poland"
+part = "gloria"
+state = "rubric"
+says = "Lutsk prescribed the Gloria at a Marian Mass even in Advent. The answer to Kraków permits it at the Advent Rorate only on Saturdays and within the octave of the Marian feast."
+pin = "73b95a30e28c"
+transition = "central-europe-2026-12:lutsk-1589-krakow-1744"
 change = 0
 
 # ============================================================================
@@ -31990,8 +32497,8 @@ change = 0
 use = "bohemia"
 part = "canon"
 state = "rubric"
-says = "A handwritten altar book of the Utraquists, who give the people the cup, shortens the Canon. The pope is no longer named, and the prayers for the dead and with the names of saints are missing. A short Czech Mass has no Canon at all."
-pin = "e5a22e276f6c"
+says = "Two orders shorten the Canon and omit the pope, bishop and king. The short Czech order omits the Roman Canon and places the consecration between the Epistle and Gospel."
+pin = "566b35d7a3b9"
 transition = "central-europe-2026-12:to-utraquist-1588"
 change = 0
 
@@ -31999,17 +32506,17 @@ change = 0
 use = "bohemia"
 part = "rules"
 state = "rubric"
-says = "The synod forbids the “dry Mass”, a service that looks like a Mass but has no Canon and no consecration. A priest may say only one Mass a day."
-pin = "d1645d5f5bc8"
+says = "The short Czech Mass included consecration before the Gospel. The Prague synod forbids a dry Mass without consecration and Communion."
+pin = "e0b9b09f5634"
 transition = "central-europe-2026-12:to-synod-1605"
 change = 0
 
 [[changes]]
 use = "bohemia"
-part = "marian"
+part = "canon"
 state = "rubric"
-says = "The synod praises an old custom: all through Advent a Mass of Mary, called “Rorate”, is sung very early in the morning. The custom may be kept for ever."
-pin = "55bb3ca03c23"
+says = "The Utraquist orders omit the Memento of the dead. The synod requires remembrance of donors at the second Memento even when the number of Masses owed has been reduced."
+pin = "0d7c50f484c3"
 transition = "central-europe-2026-12:to-synod-1605"
 change = 1
 
@@ -32102,6 +32609,24 @@ says = "In Slovakia the Latin Church uses a Slovak Missal printed at Bratislava.
 pin = "0381d67688e8"
 transition = "central-europe-2026-12:to-slovakia-2021"
 change = 0
+
+[[changes]]
+use = "bohemia"
+part = "marian"
+state = "rubric"
+says = "Churches in Prague and its archdiocese may continue to sing the Marian Rorate early each morning in Advent."
+pin = "5771cffca582"
+transition = "central-europe-2026-12:prague-1343-synod-1605"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "canon"
+state = "rubric"
+says = "The Utraquist altar book omits the pope, bishop and king from Te igitur. The Catholic synod requires prayers at Mass for all three and for the queen."
+pin = "a5a65b1390f3"
+transition = "central-europe-2026-12:to-synod-1605"
+change = 2
 
 # ============================================================================
 # Italy from Aosta to Sicily
@@ -35623,7 +36148,7 @@ group = "Eucharistic Prayer"
 
 [[uses.parts]]
 id = "communion"
-name = "Peace and Communion"
+name = "Peace, Communion and concluding prayers"
 group = "Communion"
 
 [[uses.parts]]
@@ -36931,6 +37456,126 @@ says = "In Barcelona the communicant may receive on the palm and bring the Host 
 pin = "f765d847703c"
 transition = "spain-portugal-2026-12:spain-hand-reception"
 change = 0
+
+[[events]]
+use = "iberia"
+id = "1498"
+title = "A surviving Barcelona Canon"
+stages = ["residual-western-round3:barcelona1498"]
+
+[[events]]
+use = "iberia"
+id = "seville-1507"
+title = "Six sequences in the Seville Missal"
+stages = ["residual-western-round3:seville1507"]
+
+[[changes]]
+use = "iberia"
+part = "canon"
+state = "added"
+says = "The Lyon book prints Amen after the commemoration of the saints."
+pin = "04182c6b34e4"
+transition = "residual-western-round3:barcelona-1498-to-1521"
+change = 0
+
+[[changes]]
+use = "iberia"
+part = "canon"
+state = "added"
+says = "The Lyon book also prints Amen at the close of Hanc igitur."
+pin = "b5f769bbf817"
+transition = "residual-western-round3:barcelona-1498-to-1521"
+change = 1
+
+[[changes]]
+use = "iberia"
+part = "communion"
+state = "rubric"
+says = "A response sign now marks the last petition of the Lord’s Prayer."
+pin = "41cf0e509c28"
+transition = "residual-western-round3:barcelona-1498-to-1521"
+change = 2
+
+[[changes]]
+use = "iberia"
+part = "canon"
+state = "removed"
+says = "The Lyon book omits the printed Amen after the prayer for the ministers themselves."
+pin = "31a4260a8eb0"
+transition = "residual-western-round3:barcelona-1498-to-1521"
+change = 3
+
+[[changes]]
+use = "iberia"
+part = "communion"
+state = "added"
+says = "The later printing gives more of the conclusion of Placeat, the priest’s prayer that the offering be accepted."
+pin = "12eaf74a26a3"
+transition = "residual-western-round3:barcelona-1498-to-1521"
+change = 4
+
+[[changes]]
+use = "iberia"
+part = "rules"
+state = "moved"
+says = "In a Mass for the dead Salamanca puts the wish for rest after Placeat. Toledo puts it before Placeat. Both omit the blessing."
+pin = "43b2d2e946a8"
+transition = "residual-western-round3:salamanca-toledo-requiem"
+change = 0
+
+[[changes]]
+use = "iberia"
+part = "feasts"
+state = "reworded"
+says = "Seville keeps the Assumption sequence throughout the octave. Its printed text stops two half-stanzas earlier than the 1507 version."
+pin = "ba24da8fd380"
+transition = "residual-western-round3:seville-1507-to-1565"
+change = 0
+
+[[changes]]
+use = "iberia"
+part = "feasts"
+state = "removed"
+says = "For Peter and Paul the 1507 book has a sequence. The 1565 rule excludes it and the Alleluia leads straight to Matthew 16."
+pin = "cea51d28ffe5"
+transition = "residual-western-round3:seville-1507-to-1565"
+change = 1
+
+[[changes]]
+use = "iberia"
+part = "feasts"
+state = "removed"
+says = "For Commemoration of Paul the 1507 book has a sequence. The 1565 rule excludes it and the Alleluia leads straight to a reference to the Gospel of the vigil."
+pin = "b22c405dc5f9"
+transition = "residual-western-round3:seville-1507-to-1565"
+change = 2
+
+[[changes]]
+use = "iberia"
+part = "feasts"
+state = "removed"
+says = "For Mary Magdalene the 1507 book has a sequence. The 1565 rule excludes it and the Alleluia leads straight to Luke 7."
+pin = "db84277e8570"
+transition = "residual-western-round3:seville-1507-to-1565"
+change = 3
+
+[[changes]]
+use = "iberia"
+part = "feasts"
+state = "removed"
+says = "For Transfiguration the 1507 book has a sequence. The 1565 rule excludes it and the Alleluia leads straight to Matthew 17."
+pin = "6e7ca7d72119"
+transition = "residual-western-round3:seville-1507-to-1565"
+change = 4
+
+[[changes]]
+use = "iberia"
+part = "feasts"
+state = "removed"
+says = "For Lawrence the 1507 book has a sequence. The 1565 rule excludes it and the Alleluia leads straight to the Gospel of the grain of wheat."
+pin = "bc7206d28c38"
+transition = "residual-western-round3:seville-1507-to-1565"
+change = 5
 
 # ============================================================================
 # Congo (Zaire)
@@ -38360,17 +39005,17 @@ transition = "missions-2026-12:to-inculturation-1994"
 change = 0
 
 # ============================================================================
-# Asia, Africa and the Americas
+# Asia, Africa, Oceania and the Americas
 # ============================================================================
 
 [[uses]]
 id = "missions"
-title = "Asia, Africa and the Americas"
-called = "the Mass in Asia, Africa and the Americas"
+title = "Asia, Africa, Oceania and the Americas"
+called = "the Mass in Asia, Africa, Oceania and the Americas"
 group = "By language and place"
-about = "The Latin Mass outside Europe and the changes prescribed for the East Syriac Mass at Diamper. The records show what missionaries and their people did, and what bishops and Rome allowed, refused or took back. Later local forms and the Mass of Congo have pages of their own, and the page on language tells more of Mass in Chinese."
+about = "The Latin Mass outside Europe and the changes prescribed for the East Syriac Mass at Diamper. The records show what missionaries and their people did in Asia, Africa, Oceania and the Americas, and what bishops and Rome allowed, refused or took back. Later local forms and the Mass of Congo have pages of their own, and the page on language tells more of Mass in Chinese."
 open = "1615.head"
-traditions = ["global-mission-new-spain-roman", "global-mission-peru-lima-roman", "global-mission-japan-nagasaki-control", "global-mission-china-roman", "missions-2026-12:nine-masses", "missions-2026-12:mission-rules", "missions-2026-12:first-nations", "global-mission-philippines-adaptations", "missions-2026-12:africa", "global-mission-quebec-roman", "missions-2026-12:guarani", "missions-2026-12:united-states", "missions-2026-12:asia", "missions-2026-12:latin-america", "global-mission-goa-diamper"]
+traditions = ["global-mission-new-spain-roman", "global-mission-peru-lima-roman", "global-mission-japan-nagasaki-control", "global-mission-china-roman", "missions-2026-12:nine-masses", "missions-2026-12:mission-rules", "missions-2026-12:first-nations", "global-mission-philippines-adaptations", "missions-2026-12:africa", "global-mission-quebec-roman", "missions-2026-12:guarani", "missions-2026-12:united-states", "missions-2026-12:asia", "missions-2026-12:latin-america", "global-mission-goa-diamper", "missions-2026-12:oceania"]
 
 [[uses.parts]]
 id = "malabar-start"
@@ -38522,7 +39167,7 @@ id = "feasts"
 name = "Feasts and days"
 group = "The whole book"
 
-# ---- Asia, Africa and the Americas, 1536
+# ---- Asia, Africa, Oceania and the Americas, 1536
 
 [[events]]
 use = "missions"
@@ -38530,7 +39175,7 @@ id = "1536"
 title = "The friars in New Spain"
 stages = ["missions-2026-12:new-spain-1541"]
 
-# ---- Asia, Africa and the Americas, 1546
+# ---- Asia, Africa, Oceania and the Americas, 1546
 
 [[events]]
 use = "missions"
@@ -38538,7 +39183,7 @@ id = "1546"
 title = "Who may receive Communion"
 stages = ["missions-2026-12:mexico-1546"]
 
-# ---- Asia, Africa and the Americas, 1605
+# ---- Asia, Africa, Oceania and the Americas, 1605
 
 [[events]]
 use = "missions"
@@ -39056,7 +39701,7 @@ id = "1605"
 title = "A handbook printed at Nagasaki"
 stages = ["global-mission-regional-2026-11:japan-manuale-1605"]
 
-# ---- Asia, Africa and the Americas, 1615
+# ---- Asia, Africa, Oceania and the Americas, 1615
 
 [[events]]
 use = "missions"
@@ -39064,7 +39709,7 @@ id = "1615"
 title = "A hat for Mass in China"
 stages = ["global-mission-regional-2026-11:china-faculty-1615"]
 
-# ---- Asia, Africa and the Americas, 1629
+# ---- Asia, Africa, Oceania and the Americas, 1629
 
 [[events]]
 use = "missions"
@@ -39072,7 +39717,7 @@ id = "1629"
 title = "What the hat looked like"
 stages = ["missions-2026-12:aleni-1629"]
 
-# ---- Asia, Africa and the Americas, 1658
+# ---- Asia, Africa, Oceania and the Americas, 1658
 
 [[events]]
 use = "missions"
@@ -39080,7 +39725,7 @@ id = "1658"
 title = "Nine Masses of Mary in the Azores"
 stages = ["missions-2026-12:azores-1658"]
 
-# ---- Asia, Africa and the Americas, 1666
+# ---- Asia, Africa, Oceania and the Americas, 1666
 
 [[events]]
 use = "missions"
@@ -39088,7 +39733,7 @@ id = "1666"
 title = "Mass in the houses of the sick"
 stages = ["missions-2026-12:sick-1666"]
 
-# ---- Asia, Africa and the Americas, 1669
+# ---- Asia, Africa, Oceania and the Americas, 1669
 
 [[events]]
 use = "missions"
@@ -39096,7 +39741,7 @@ id = "1669"
 title = "An altar for the road"
 stages = ["missions-2026-12:altar-1669"]
 
-# ---- Asia, Africa and the Americas, 1673
+# ---- Asia, Africa, Oceania and the Americas, 1673
 
 [[events]]
 use = "missions"
@@ -39104,7 +39749,7 @@ id = "1673"
 title = "Rome answers China again"
 stages = ["missions-2026-12:china-1673"]
 
-# ---- Asia, Africa and the Americas, 1676
+# ---- Asia, Africa, Oceania and the Americas, 1676
 
 [[events]]
 use = "missions"
@@ -39112,7 +39757,7 @@ id = "1676"
 title = "Choirs at Lorette"
 stages = ["missions-2026-12:lorette-1676"]
 
-# ---- Asia, Africa and the Americas, 1677-seville
+# ---- Asia, Africa, Oceania and the Americas, 1677-seville
 
 [[events]]
 use = "missions"
@@ -39120,7 +39765,7 @@ id = "1677-seville"
 title = "An answer to Seville"
 stages = ["missions-2026-12:seville-1677"]
 
-# ---- Asia, Africa and the Americas, 1677
+# ---- Asia, Africa, Oceania and the Americas, 1677
 
 [[events]]
 use = "missions"
@@ -39128,7 +39773,7 @@ id = "1677"
 title = "Sunday Mass by the St Lawrence"
 stages = ["missions-2026-12:sault-1677"]
 
-# ---- Asia, Africa and the Americas, 1680
+# ---- Asia, Africa, Oceania and the Americas, 1680
 
 [[events]]
 use = "missions"
@@ -39136,7 +39781,7 @@ id = "1680"
 title = "The dawn Masses stop at Manila"
 stages = ["missions-2026-12:manila-1680"]
 
-# ---- Asia, Africa and the Americas, 1682
+# ---- Asia, Africa, Oceania and the Americas, 1682
 
 [[events]]
 use = "missions"
@@ -39144,7 +39789,7 @@ id = "1682"
 title = "Mass before the count of Soyo"
 stages = ["missions-2026-12:soyo-1682"]
 
-# ---- Asia, Africa and the Americas, 1703
+# ---- Asia, Africa, Oceania and the Americas, 1703
 
 [[events]]
 use = "missions"
@@ -39152,7 +39797,7 @@ id = "1703"
 title = "Sunday Mass in New France"
 stages = ["global-mission-regional-2026-11:quebec-rituel-1703"]
 
-# ---- Asia, Africa and the Americas, 1706
+# ---- Asia, Africa, Oceania and the Americas, 1706
 
 [[events]]
 use = "missions"
@@ -39160,7 +39805,7 @@ id = "1706"
 title = "Wine from raisins"
 stages = ["missions-2026-12:ethiopia-1706"]
 
-# ---- Asia, Africa and the Americas, 1722
+# ---- Asia, Africa, Oceania and the Americas, 1722
 
 [[events]]
 use = "missions"
@@ -39168,7 +39813,7 @@ id = "1722"
 title = "Abenaki prayers at Mass"
 stages = ["missions-2026-12:abenaki-1722"]
 
-# ---- Asia, Africa and the Americas, 1753
+# ---- Asia, Africa, Oceania and the Americas, 1753
 
 [[events]]
 use = "missions"
@@ -39176,7 +39821,7 @@ id = "1753"
 title = "A Mass to Chinese music"
 stages = ["missions-2026-12:beijing-1753"]
 
-# ---- Asia, Africa and the Americas, 1755
+# ---- Asia, Africa, Oceania and the Americas, 1755
 
 [[events]]
 use = "missions"
@@ -39184,7 +39829,7 @@ id = "1755"
 title = "A rebuke for Beijing"
 stages = ["missions-2026-12:china-1755"]
 
-# ---- Asia, Africa and the Americas, 1759-china
+# ---- Asia, Africa, Oceania and the Americas, 1759-china
 
 [[events]]
 use = "missions"
@@ -39192,7 +39837,7 @@ id = "1759-china"
 title = "What the people may say aloud"
 stages = ["missions-2026-12:china-1759"]
 
-# ---- Asia, Africa and the Americas, 1759-guarani
+# ---- Asia, Africa, Oceania and the Americas, 1759-guarani
 
 [[events]]
 use = "missions"
@@ -39200,7 +39845,7 @@ id = "1759-guarani"
 title = "Mass in the Guaraní towns"
 stages = ["missions-2026-12:guarani-1759"]
 
-# ---- Asia, Africa and the Americas, 1760
+# ---- Asia, Africa, Oceania and the Americas, 1760
 
 [[events]]
 use = "missions"
@@ -39208,7 +39853,7 @@ id = "1760"
 title = "Cotton for linen"
 stages = ["missions-2026-12:cotton-1760"]
 
-# ---- Asia, Africa and the Americas, 1771
+# ---- Asia, Africa, Oceania and the Americas, 1771
 
 [[events]]
 use = "missions"
@@ -39216,7 +39861,7 @@ id = "1771"
 title = "The fourth council of Mexico"
 stages = ["missions-2026-12:mexico-1771"]
 
-# ---- Asia, Africa and the Americas, 1773
+# ---- Asia, Africa, Oceania and the Americas, 1773
 
 [[events]]
 use = "missions"
@@ -39224,7 +39869,7 @@ id = "1773"
 title = "A custom that goes on"
 stages = ["missions-2026-12:china-1773"]
 
-# ---- Asia, Africa and the Americas, 1791
+# ---- Asia, Africa, Oceania and the Americas, 1791
 
 [[events]]
 use = "missions"
@@ -39232,7 +39877,7 @@ id = "1791"
 title = "The first synod at Baltimore"
 stages = ["missions-2026-12:us-1791"]
 
-# ---- Asia, Africa and the Americas, 1797
+# ---- Asia, Africa, Oceania and the Americas, 1797
 
 [[events]]
 use = "missions"
@@ -39240,7 +39885,7 @@ id = "1797"
 title = "Cups of tin in Sichuan"
 stages = ["missions-2026-12:tin-1797"]
 
-# ---- Asia, Africa and the Americas, 1803
+# ---- Asia, Africa, Oceania and the Americas, 1803
 
 [[events]]
 use = "missions"
@@ -39248,7 +39893,7 @@ id = "1803"
 title = "The synod of Sichuan"
 stages = ["missions-2026-12:sichuan-1803"]
 
-# ---- Asia, Africa and the Americas, 1818
+# ---- Asia, Africa, Oceania and the Americas, 1818
 
 [[events]]
 use = "missions"
@@ -39256,7 +39901,7 @@ id = "1818"
 title = "A leave for Siam"
 stages = ["missions-2026-12:siam-1818"]
 
-# ---- Asia, Africa and the Americas, 1851
+# ---- Asia, Africa, Oceania and the Americas, 1851
 
 [[events]]
 use = "missions"
@@ -39264,7 +39909,7 @@ id = "1851"
 title = "The first council of Quebec"
 stages = ["global-mission-regional-2026-11:quebec-council-1851"]
 
-# ---- Asia, Africa and the Americas, 1859
+# ---- Asia, Africa, Oceania and the Americas, 1859
 
 [[events]]
 use = "missions"
@@ -39272,7 +39917,7 @@ id = "1859"
 title = "The hat begins to go"
 stages = ["missions-2026-12:china-1859"]
 
-# ---- Asia, Africa and the Americas, 1866
+# ---- Asia, Africa, Oceania and the Americas, 1866
 
 [[events]]
 use = "missions"
@@ -39280,7 +39925,7 @@ id = "1866"
 title = "The second council of Baltimore"
 stages = ["missions-2026-12:us-1866"]
 
-# ---- Asia, Africa and the Americas, 1870
+# ---- Asia, Africa, Oceania and the Americas, 1870
 
 [[events]]
 use = "missions"
@@ -39288,7 +39933,7 @@ id = "1870"
 title = "French songs at Mass in Quebec"
 stages = ["missions-2026-12:quebec-1870"]
 
-# ---- Asia, Africa and the Americas, 1873
+# ---- Asia, Africa, Oceania and the Americas, 1873
 
 [[events]]
 use = "missions"
@@ -39296,7 +39941,7 @@ id = "1873"
 title = "A melody that no book has"
 stages = ["missions-2026-12:mexico-1873"]
 
-# ---- Asia, Africa and the Americas, 1878
+# ---- Asia, Africa, Oceania and the Americas, 1878
 
 [[events]]
 use = "missions"
@@ -39304,7 +39949,7 @@ id = "1878"
 title = "A Mohawk choir book"
 stages = ["missions-2026-12:mohawk-1878"]
 
-# ---- Asia, Africa and the Americas, 1879
+# ---- Asia, Africa, Oceania and the Americas, 1879
 
 [[events]]
 use = "missions"
@@ -39312,7 +39957,7 @@ id = "1879"
 title = "No to songs in Madagascar"
 stages = ["missions-2026-12:madagascar-1879"]
 
-# ---- Asia, Africa and the Americas, 1880
+# ---- Asia, Africa, Oceania and the Americas, 1880
 
 [[events]]
 use = "missions"
@@ -39320,7 +39965,7 @@ id = "1880"
 title = "The hat may not come back"
 stages = ["missions-2026-12:china-1880"]
 
-# ---- Asia, Africa and the Americas, 1883
+# ---- Asia, Africa, Oceania and the Americas, 1883
 
 [[events]]
 use = "missions"
@@ -39328,7 +39973,7 @@ id = "1883"
 title = "Rome softens its ruling"
 stages = ["missions-2026-12:china-1883"]
 
-# ---- Asia, Africa and the Americas, 1884
+# ---- Asia, Africa, Oceania and the Americas, 1884
 
 [[events]]
 use = "missions"
@@ -39336,7 +39981,7 @@ id = "1884"
 title = "The third council of Baltimore"
 stages = ["missions-2026-12:us-1884"]
 
-# ---- Asia, Africa and the Americas, 1897
+# ---- Asia, Africa, Oceania and the Americas, 1897
 
 [[events]]
 use = "missions"
@@ -39344,7 +39989,7 @@ id = "1897"
 title = "Leaves for Latin America"
 stages = ["missions-2026-12:america-1897"]
 
-# ---- Asia, Africa and the Americas, 1902
+# ---- Asia, Africa, Oceania and the Americas, 1902
 
 [[events]]
 use = "missions"
@@ -39352,7 +39997,7 @@ id = "1902"
 title = "Mass on a ship"
 stages = ["missions-2026-12:ship-1902"]
 
-# ---- Asia, Africa and the Americas, 1910
+# ---- Asia, Africa, Oceania and the Americas, 1910
 
 [[events]]
 use = "missions"
@@ -39360,7 +40005,7 @@ id = "1910"
 title = "Incense without a deacon"
 stages = ["missions-2026-12:america-1910-stage"]
 
-# ---- Asia, Africa and the Americas, 1958
+# ---- Asia, Africa, Oceania and the Americas, 1958
 
 [[events]]
 use = "missions"
@@ -39368,7 +40013,7 @@ id = "1958"
 title = "Local music in the missions"
 stages = ["missions-2026-12:music-1958-stage"]
 
-# ---- Asia, Africa and the Americas, 1961
+# ---- Asia, Africa, Oceania and the Americas, 1961
 
 [[events]]
 use = "missions"
@@ -39376,7 +40021,7 @@ id = "1961"
 title = "Mohawk song at Kahnawake"
 stages = ["missions-2026-12:kahnawake-1961"]
 
-# ---- Asia, Africa and the Americas, 1965
+# ---- Asia, Africa, Oceania and the Americas, 1965
 
 [[events]]
 use = "missions"
@@ -39541,7 +40186,7 @@ change = 1
 use = "missions"
 part = "dawn"
 state = "removed"
-says = "The ruling for Seville arrives in the Philippines in 1680, and Archbishop Pardo forbids the Masses before Christmas in the archdiocese of Manila. A historian says that they stopped while he lived and came back later, with fewer abuses."
+says = "The ruling for Seville arrives in the Philippines in 1680, and Felipe Pardo, archbishop-elect, forbids the Masses before Christmas in the archdiocese of Manila. A historian says that they stopped while he lived and came back later, with fewer abuses."
 pin = "fdc282e98713"
 transition = "missions-2026-12:to-manila-1680"
 change = 0
@@ -39551,7 +40196,7 @@ use = "missions"
 part = "gospel"
 state = "first"
 says = "At Mass in Soyo in Kongo the count is handed a burning torch while the Gospel is read. A page holds it for him until after the priest’s Communion. When the Gospel is over, the count is given the book to kiss."
-pin = "79b6c79b75bf"
+pin = "3586db6277e0"
 transition = "missions-2026-12:to-soyo-1682"
 change = 0
 
@@ -39560,7 +40205,7 @@ use = "missions"
 part = "end"
 state = "first"
 says = "When Mass is over in Soyo in Kongo, the count goes to the altar and kneels. The priest lays his hands on his head and says a blessing over him."
-pin = "096139509537"
+pin = "1633b3303e31"
 transition = "missions-2026-12:to-soyo-1682"
 change = 1
 
@@ -39569,7 +40214,7 @@ use = "missions"
 part = "people"
 state = "first"
 says = "About eighteen churches in Soyo in Kongo have few priests. On holidays, in place of Mass, the people sing a litany, a prayer of short calls and answers. Someone brought up in the friars’ house explains the faith."
-pin = "a207e4ba170d"
+pin = "ea53d71beaa8"
 transition = "missions-2026-12:to-soyo-1682"
 change = 2
 
@@ -39978,7 +40623,7 @@ pin = "59f84a9b9cc6"
 transition = "missions-2026-12:to-asia-1965"
 change = 0
 
-# ---- Asia, Africa and the Americas, 1555
+# ---- Asia, Africa, Oceania and the Americas, 1555
 
 [[events]]
 use = "missions"
@@ -39986,7 +40631,7 @@ id = "1555"
 title = "The first council of Mexico"
 stages = ["languages-missions:mexico-1555"]
 
-# ---- Asia, Africa and the Americas, 1565
+# ---- Asia, Africa, Oceania and the Americas, 1565
 
 [[events]]
 use = "missions"
@@ -39994,7 +40639,7 @@ id = "1565"
 title = "The second council of Mexico"
 stages = ["languages-missions:mexico-1565"]
 
-# ---- Asia, Africa and the Americas, 1583
+# ---- Asia, Africa, Oceania and the Americas, 1583
 
 [[events]]
 use = "missions"
@@ -40002,7 +40647,7 @@ id = "1583"
 title = "The council of Lima"
 stages = ["global-mission-regional-2026-11:lima-council-1583-enactment"]
 
-# ---- Asia, Africa and the Americas, 1585
+# ---- Asia, Africa, Oceania and the Americas, 1585
 
 [[events]]
 use = "missions"
@@ -40010,7 +40655,7 @@ id = "1585"
 title = "The third council of Mexico"
 stages = ["global-mission-regional-2026-11:mexico-council-1585"]
 
-# ---- Asia, Africa and the Americas, 1754
+# ---- Asia, Africa, Oceania and the Americas, 1754
 
 [[events]]
 use = "missions"
@@ -47044,6 +47689,135 @@ pin = "4cf9851e635f"
 transition = "global-mission-regional-2026-11:diamper-to-latin-1606"
 change = 4
 
+[[events]]
+use = "missions"
+id = "1841"
+title = "Māori participation at Mass in the Bay of Islands"
+stages = ["missions-2026-12:garin-1841-stage"]
+
+[[events]]
+use = "missions"
+id = "1845"
+title = "A household altar and Sunday Mass in Samoa"
+stages = ["missions-2026-12:roudaire-1845"]
+
+[[events]]
+use = "missions"
+id = "1935"
+title = "The jubilee Mass on Yule Island"
+stages = ["missions-2026-12:papua-yule"]
+
+[[events]]
+use = "missions"
+id = "1954"
+title = "The Gospel heard at Mendi"
+stages = ["missions-2026-12:papua-mendi"]
+
+[[events]]
+use = "missions"
+id = "1899"
+title = "Mass at the first Latin American Plenary Council"
+stages = ["missions-2026-12:plenary-1899"]
+
+[[events]]
+use = "missions"
+id = "1953"
+title = "The Philippine plenary council on Aguinaldo Masses"
+stages = ["missions-2026-12:aguinaldo-1953"]
+
+[[events]]
+use = "missions"
+id = "1961-aguinaldo"
+title = "A five-year permission for Aguinaldo Masses"
+stages = ["missions-2026-12:aguinaldo-1961"]
+
+[[events]]
+use = "missions"
+id = "2025"
+title = "Simbang Gabi in the Archdiocese of Manila"
+stages = ["missions-2026-12:manila-2025"]
+
+[[events]]
+use = "missions"
+id = "1491"
+title = "A sung Mass after the baptism of the ruler of Soyo"
+stages = ["missions-2026-12:soyo-1491"]
+
+[[events]]
+use = "missions"
+id = "1591"
+title = "Mass at the capital of Kongo"
+stages = ["missions-2026-12:kongo-1591"]
+
+[[events]]
+use = "missions"
+id = "1649"
+title = "The ruler of Soyo loses his place at Mass"
+stages = ["missions-2026-12:soyo-1649"]
+
+[[changes]]
+use = "missions"
+part = "rules"
+state = "rubric"
+says = "A ten-year privilege for Latin America and the Philippines covers sung Masses for the living on Sundays, major feasts and during public exposition when sacred ministers are unavailable."
+pin = "0cb78333c9a8"
+transition = "missions-2026-12:plenary-incense"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "dawn"
+state = "rubric"
+says = "The Philippine council recognizes the nine votive Masses that Pardo had prohibited in Manila."
+pin = "15a7cdaa95f5"
+transition = "missions-2026-12:manila-to-plenary"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "music"
+state = "rubric"
+says = "The council includes a sung Mass with the Gloria. This does not establish permission for the earlier festive songs."
+pin = "97bfc2c98223"
+transition = "missions-2026-12:manila-to-plenary"
+change = 1
+
+[[changes]]
+use = "missions"
+part = "dawn"
+state = "rubric"
+says = "The reported permission of March 1961 covers five years of sung Aguinaldo Masses."
+pin = "9fdf90b602cf"
+transition = "missions-2026-12:aguinaldo-permission"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "feasts"
+state = "rubric"
+says = "The Sunday Mass keeps its own prayers and readings. Sunday evening cannot anticipate Monday."
+pin = "1e4bc0bd7d9c"
+transition = "missions-2026-12:aguinaldo-sunday"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "gloria"
+state = "rubric"
+says = "At Simbang Gabi the Gloria is sung or said even on Sundays. The Creed is said only on Sundays."
+pin = "b55644780d9e"
+transition = "missions-2026-12:aguinaldo-sunday"
+change = 1
+
+[[changes]]
+use = "missions"
+part = "music"
+state = "rubric"
+says = "Merolla names the interpreters among those singing Mass and puts the drums and salute after it."
+pin = "239be2cdf552"
+transition = "missions-2026-12:soyo-singing"
+change = 0
+
 [[stories]]
 id = "people-prayer"
 title = "The prayer of the people goes away and comes back"
@@ -48196,7 +48970,7 @@ title = "Praying for the dead"
 one_sentence = "Monks, knights and friars had Mass said for their dead: each morning, on one day for all, or for thirty days after a death."
 certainty = "Each step is read in a rule or a letter. That All Souls’ Day spread from Cluny is told by later historians."
 steps = [
-  { at = "benedictine/816.dead" },
+  { at = "benedictine/816.dead", says = "Each morning a public Mass" },
   { at = "benedictine/1030.dead" },
   { at = "benedictine/1080.dead" },
   { at = "canons-knights/1140.dead" },
@@ -48496,12 +49270,11 @@ steps = [
 [[stories]]
 id = "arabic-beside-the-old-tongue"
 title = "Arabic comes in beside Coptic and Syriac"
-one_sentence = "In Egypt the readings were in Arabic by the 14th century; the Catholic Missals of 1767 and 1843 print Arabic in Syriac letters, and in 1888 the Syrian bishops say where it is allowed."
-certainty = "Each step tells what one book or witness has. When Arabic was first heard at Mass is not known here."
+one_sentence = "In Egypt the readings were in Arabic by the 14th century. The Syriac missal of 1843 prints Arabic in Syriac letters. In 1888 the Syrian bishops say where it is allowed."
+certainty = "De Clercq also reports Arabic readings in Syriac letters in the Chaldean missal of 1767. The older commentary used for comparison is of uncertain date. The first use of spoken Arabic at Mass remains unknown."
 steps = [
   { at = "coptic/ibn-kabar.language" },
   { at = "coptic/vansleb.language" },
-  { at = "chaldean/1767.language" },
   { at = "syriac/1843.language" },
   { at = "coptic/1882.language" },
   { at = "syriac/1888.language" },

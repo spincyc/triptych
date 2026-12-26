@@ -1,0 +1,342 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "witnesses-rome-texts-2026-12-26",
+  "title": "Roman Communion, incunabula and the sources of modern propers",
+  "lane": "rome-texts",
+  "side": "western",
+  "checked_on": "2026-12-26",
+  "reviewed_on": "2026-12-26",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/roman-origins.json",
+  "coverage_rows": [
+    "roman-ancient",
+    "roman-curial"
+  ],
+  "baseline": "6ff183ece4",
+  "assessment": {
+    "closed": 1,
+    "narrowed": 2
+  },
+  "scope": "This review lists only questions advanced since the baseline. A dossier can contribute a new reading without retiring a question. A narrowed question retains a specific unresolved part. Closed refers to the named question alone.",
+  "uses": [
+    {
+      "use": "The Mass at Rome before the friars’ missal",
+      "inventory": "src/sources/inventories/eucharistic-stages/roman-origins.json",
+      "dispositions": [
+        {
+          "gap": "roman-origins:gap-200-350",
+          "status": "closed",
+          "finding": "Cornelius to Fabius, Rome 251 or 252, in Eusebius VI.43.18–19 describes distribution and the expected Amen at reception. This answers the request for any Roman description in the interval. The separate language and early Canon gaps remain open.",
+          "period_at_baseline": "161–355",
+          "question_at_baseline": "Any description of the Mass at Rome between Justin and Marius Victorinus."
+        }
+      ]
+    },
+    {
+      "use": "The Paris Missals and the sources of the Roman Missal of 1970",
+      "inventory": "src/sources/inventories/eucharistic-stages/sources-of-1970.json",
+      "dispositions": [
+        {
+          "gap": "sources-of-1970:missal-1970-not-in-the-list",
+          "status": "narrowed",
+          "finding": "Johnson pp. 102–104, nos. 519–531 locates all thirteen prayers for Trinity, Corpus Christi, the Sacred Heart and Christ the King with eight direct references to 1962, one comparison and four marked new. The Commons, ritual Masses, various needs and the dead remain.",
+          "period_at_baseline": "1970",
+          "question_at_baseline": "The sources of the parts that Dumas leaves out: Trinity Sunday, Corpus Christi, the Sacred Heart, Christ the King, the common Masses, and the Masses for sacraments, special needs and the dead.",
+          "remaining": "The sources of prayers in the Commons and in Masses for sacraments, special needs and the dead that Dumas leaves out."
+        }
+      ]
+    },
+    {
+      "use": "Western gaps and corrections found in the December 2026 cold review",
+      "inventory": "src/sources/inventories/eucharistic-stages/western-collations-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "western-collations-2026-12:roman-1481-1561-gap",
+          "status": "narrowed",
+          "finding": "Munich Inc.c.a. 139, images 43, 255–259, 275–281 and 559 establish an individual Roman printing of 11 September 1492 with four prayer variants against Lippe I. The Quignon editions and individual copies of Lippe’s set still need direct comparison.",
+          "period_at_baseline": "1474-1570",
+          "question_at_baseline": "Leaf-level reading of any single edition between 1474 and 1570, and of the Quignon-type missals.",
+          "remaining": "A direct comparison of the missals following the plan of Cardinal Quignon’s Breviary and of individual editions in Lippe’s comparison."
+        }
+      ]
+    }
+  ],
+  "searches": [
+    "Roman Eucharist between Justin and Victorinus, Novatian at Communion in Cornelius, Eusebius VI.43 and identification of the Roman letter",
+    "Notitiae Johnson sources of the 1970 and 1975 collects, four solemnities and the scope of the 1986–1987 lists",
+    "Missale Romanum before Trent incunable scans, Munich BSB and Zaragoza. Lippe collation and Quignon preface."
+  ],
+  "versions": [
+    {
+      "id": "roman-origins:cornelius-251",
+      "label": "Cornelius on receiving Communion at Rome",
+      "date_label": "251 or 252",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Cornelius to Fabius of Antioch, quoted by Eusebius, Church History VI.43.18–19"
+    },
+    {
+      "id": "western-collations-2026-12:roman-1492",
+      "label": "A Roman Missal printed in Italy in 1492",
+      "date_label": "11 September 1492",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Munich, Bayerische Staatsbibliothek, Inc.c.a. 139"
+    }
+  ],
+  "placements": [
+    {
+      "transition": "roman-origins:justin-to-cornelius",
+      "from_stage": "roman-origins:justin-150",
+      "to_stage": "roman-origins:cornelius-251",
+      "change_count": 1
+    },
+    {
+      "transition": "sources-of-1970:where-the-prayers-of-1970-come-from",
+      "from_stage": "roman-stages-1962-june",
+      "to_stage": "roman-stages-1969-1970",
+      "change_count": 17
+    },
+    {
+      "transition": "western-collations-2026-12:roman-1474-to-1492",
+      "from_stage": "roman-stages-1474",
+      "to_stage": "western-collations-2026-12:roman-1492",
+      "change_count": 4
+    }
+  ],
+  "review_files": {
+    "packet_sha256": "f748f10aa8a2fb9f98b7737ce52e56ed0e5d59eec30f6f47a1bb7d20ad3d3caa",
+    "assessment_sha256": "b298d02c35e46a184656c48191b59917bbeef9d62c96abe83f7496013cadaf80",
+    "cold_review_sha256": "ae7b02568069fd047a2db7bfe9402bedec43ef5e9106831552d736b4686f3d95"
+  },
+  "independent_review": "The Greek and English texts agree on the response displaced in the incident reported by Cornelius. Lippe p. 210 and Munich image 279 support the two readings in the priest’s Communion prayers. The thirteen references in Johnson were checked against the later books.",
+  "unexamined": "For open and narrowed questions, the matching gap in the named inventory gives the remaining range, required evidence and next source. No negative conclusion about an entire tradition follows from an inaccessible book.",
+  "storage": "Retain references, selected findings and hashes. No external page image or scan is reproduced here. Files with the same digest are a single acquisition even when used in more than one comparison.",
+  "acquisitions": [
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1990/notitiae-32-%281996%29/Notitiae-354-355-356-1996.pdf",
+      "sha256": "26a0c6c01f5d4e6b28ea72916bc3e58177f40d9c3b9f4c7e9516f92b2a967785",
+      "locus": "Notitiae 32 pp. 9, 102–104 and 161, PDFs 6, 99–101, 158"
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1980/notitiae-22-%281986%29/Notitiae-240-241-242-1986.pdf",
+      "sha256": "3fa22ee9cf0d26505282c6e0ffd64edfa3cd2c0ef5d9fc6e452929b01a4f54de",
+      "locus": "Search lead only, Advent and Christmas, outside target"
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1980/notitiae-23-%281987%29/Notitiae-252-253-254-1987.pdf",
+      "sha256": "8c70623d6463e88b5397664101fa414df8bc5dbd8757e9aa3ba232044b8fc58e",
+      "locus": "Search lead only, prefaces outside target"
+    },
+    {
+      "url": "https://archive.org/download/theearlyhistoryo00srawuoft/theearlyhistoryo00srawuoft.pdf",
+      "sha256": "d9d3115bdfc373289a003ffbed1c0a3a8062dbd25eb5143db530f215f6ec23a7",
+      "locus": "pp. 175–176, PDF 199–200"
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/250106.htm",
+      "sha256": "741f73b8f6ec5306ccba7998476e1a453c8bb6c0ce910bc8d8d62b50fb3fb026",
+      "locus": "Church History VI.43, parallel English version"
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/0126.htm",
+      "sha256": "06e23d20def6b31e1e819b805fda7ad65f17e5c8b6754115b37331b2131916fd",
+      "locus": "First Apology §§65 and 67"
+    },
+    {
+      "url": "https://ecclesiasticalhistory.com/eusebius/ecclesiastical-history/6/43/",
+      "sha256": "413e1c07ed163550db3655b9097fd7803130e55fc2115bc16632958d6dbd5c4b",
+      "locus": "Church History VI.43 §§18–19"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb00068102/manifest",
+      "sha256": "6998095cf17ccbcece35ccba2e566c752da9170faf6ef23e408c87a302fdbcc6",
+      "locus": "BSB shelfmark, identifiers and date"
+    },
+    {
+      "url": "https://presbytersproject.ihuw.pl/index.php?SourceID=1396&id=6",
+      "sha256": "f0b0f90953994e4f15532f986639496abff00ca09f5e5ee29aac219a5123d04f",
+      "locus": "ER 1396 heading and date"
+    },
+    {
+      "url": "https://ccel.org/ccel/schaff/npnf201/npnf201.iii.xi.xliii.html",
+      "sha256": "6be8a4a04c24158398109d37747274b2df7c4f15ed573220bda4dfb875d1a902",
+      "locus": "Church History VI.43 §§1, 3–5, 18–19"
+    },
+    {
+      "url": "https://zaguan.unizar.es/record/749",
+      "sha256": "b5e6610d0685b801a546c3d1bf871d0a458510a7f12b0d5bac76cbccd72d78d8",
+      "locus": "Search lead only, no Mass reading used"
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme02cath/missaleromanumme02cath.pdf",
+      "sha256": "ec4c43869c93debe59acc7a0feed165fa35a652a706978f6d061c9a06b1aa35a",
+      "locus": "Prefatory note p. vii and pp. 113–114, PDF 11, 125–126"
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme01cath/missaleromanumme01cath.pdf",
+      "sha256": "c6e1420df4a5345c25cc4371ddc7c09f3dc3117a6d6b27ab2d77e9e1113cc5b2",
+      "locus": "pp. 198–199, 201, 206–208, 210–211, PDF 232–233, 235, 240–242, 244–245"
+    },
+    {
+      "url": "https://ccel.org/ccel/schaff/anf01/anf01.viii.ii.lxvii.html",
+      "sha256": "224128713951dc36a92e5c27e1edfa519a63244417d03631610f9f4a5a96b320",
+      "locus": "Justin First Apology, parallel CCEL link"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00043/full/850,/0/default.jpg",
+      "sha256": "7576c8a2c3077ceefa4afb572711824a4f048a4381f953a816aafe5ab1b9c514",
+      "locus": "Munich Inc.c.a. 139, BSB image 43"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00245/full/850,/0/default.jpg",
+      "sha256": "a26ee6f421284f681252f55c2a6be5b96481c1d66d49205fbfe9cd9fd240336a",
+      "locus": "Munich Inc.c.a. 139, BSB image 245 (navigation only)"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00255/full/850,/0/default.jpg",
+      "sha256": "ce86472abc73622cbd324c1a85641128bc3ad331ad0c88652567e583bb850da9",
+      "locus": "Munich Inc.c.a. 139, BSB image 255"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00265/full/850,/0/default.jpg",
+      "sha256": "87bddb45d79ff0e4e1a1ae8742b00da9113e5ed17ec2a9576a5c97d331475d88",
+      "locus": "Munich Inc.c.a. 139, BSB image 265 (navigation only)"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00275/full/850,/0/default.jpg",
+      "sha256": "314f80ef5f37fae2a134a3cc947e85e972c264591a20dadf657070f7aff0a1c3",
+      "locus": "Munich Inc.c.a. 139, BSB image 275"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00285/full/850,/0/default.jpg",
+      "sha256": "8cfca95940f892f6bc33093d9c6c094ca552123395bf4d1891b1fe36570a286a",
+      "locus": "Munich Inc.c.a. 139, BSB image 285 (navigation only)"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00295/full/850,/0/default.jpg",
+      "sha256": "c97f5c92d758b94669b716ca70ae09e64f2aa16fa9862c05c161c43f5ba82741",
+      "locus": "Munich Inc.c.a. 139, BSB image 295 (navigation only)"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00305/full/850,/0/default.jpg",
+      "sha256": "490a73d3f552a736045222ad03087dd1802707882c88851518239a5e7bff6594",
+      "locus": "Munich Inc.c.a. 139, BSB image 305 (navigation only)"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00565/full/850,/0/default.jpg",
+      "sha256": "60a54883944245d1e2281f654719d724522fa92c7afc1fee2a01ce14e6e62f9b",
+      "locus": "Munich Inc.c.a. 139, BSB image 565 (navigation only)"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00566/full/850,/0/default.jpg",
+      "sha256": "a5febb486ded44bc4083c61a84c204a9993a2af57ba3fce122e4a751729376fd",
+      "locus": "Munich Inc.c.a. 139, BSB image 566 (navigation only)"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00256/full/950,/0/default.jpg",
+      "sha256": "795fbd8f2119b90e08c3bbe986a9f483a45451add576d8f09077b3da2b34b868",
+      "locus": "Munich Inc.c.a. 139, BSB image 256"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00257/full/950,/0/default.jpg",
+      "sha256": "9849cf2b45ec2fd9db1334fa9706ba589feb50414d5f7aef69e324ee85578754",
+      "locus": "Munich Inc.c.a. 139, BSB image 257"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00258/full/950,/0/default.jpg",
+      "sha256": "cf307ccd07bd89524510b4a183bfc73cf7e75b2c9a85dbaa9dc54c6ee2ee632e",
+      "locus": "Munich Inc.c.a. 139, BSB image 258"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00259/full/950,/0/default.jpg",
+      "sha256": "42c11465260412801bebc8ee2a7a07efe2f2f3bf854f9d979fd808e60ac977da",
+      "locus": "Munich Inc.c.a. 139, BSB image 259"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00260/full/950,/0/default.jpg",
+      "sha256": "54b432b4ce78e471de1aedb26e85282c7c5145f5b6a944315120c6688a3d1967",
+      "locus": "Munich Inc.c.a. 139, BSB image 260 (navigation only)"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00276/full/950,/0/default.jpg",
+      "sha256": "d1d75a82f8a0941dfabfa4871b5bde96175209549d1bbba2cf02e02393a3b176",
+      "locus": "Munich Inc.c.a. 139, BSB image 276"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00277/full/950,/0/default.jpg",
+      "sha256": "a36a9c5fd037331896354cac24210406c5320b0b420a8ad26f9e3d53488079f8",
+      "locus": "Munich Inc.c.a. 139, BSB image 277"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00278/full/950,/0/default.jpg",
+      "sha256": "35d1fd9ef2bfa94c002ba7dde384c30fd555c888b6344b0c8411fb9c0601e368",
+      "locus": "Munich Inc.c.a. 139, BSB image 278"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00279/full/950,/0/default.jpg",
+      "sha256": "7cb3dd27793d18e0beecf8174d86cdd3b33dd6753b678e7d6a517e208a79cb02",
+      "locus": "Munich Inc.c.a. 139, BSB image 279"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00280/full/950,/0/default.jpg",
+      "sha256": "34fe7e556185c54a022f51402f742747f28ec524ade79d0060ac4b2c02425427",
+      "locus": "Munich Inc.c.a. 139, BSB image 280"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00281/full/950,/0/default.jpg",
+      "sha256": "4528a032a9fa5abc76887474e1896f90ac70116e7f29675793fc0a8e661ca1a9",
+      "locus": "Munich Inc.c.a. 139, BSB image 281"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00282/full/950,/0/default.jpg",
+      "sha256": "1bea6574d0f7b8e06eedb66ee61e8f27560637666c633bf0473383ca4ad7f016",
+      "locus": "Munich Inc.c.a. 139, BSB image 282 (navigation only)"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00283/full/950,/0/default.jpg",
+      "sha256": "83e0667fde86b460343b046fc100908232e655506d8c28d4e67b25ef1fba9ef4",
+      "locus": "Munich Inc.c.a. 139, BSB image 283 (navigation only)"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00558/full/950,/0/default.jpg",
+      "sha256": "cc232259ee0aed937801d94a51f9d54c9531931a8c68f826c0934e178e9ede16",
+      "locus": "Munich Inc.c.a. 139, BSB image 558 (navigation only)"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00559/full/950,/0/default.jpg",
+      "sha256": "1c8412e9ec830ef6d6557fa61d876d241ba84c148afa5745ecbb5b690d15d484",
+      "locus": "Munich Inc.c.a. 139, BSB image 559"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00560/full/950,/0/default.jpg",
+      "sha256": "d56b2a374f0f3f130594fa0f01ea3577a7be3f353cac7dbddcde78383106734d",
+      "locus": "Munich Inc.c.a. 139, BSB image 560 (navigation only)"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00561/full/950,/0/default.jpg",
+      "sha256": "7c5d4780a63fbe29808925a602c649e2edb6c74c3fe341926e33bdf3d538a5a9",
+      "locus": "Munich Inc.c.a. 139, BSB image 561 (navigation only)"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00562/full/950,/0/default.jpg",
+      "sha256": "2b371c810fb9c9f95dc9e4f597806db9964fd7f129a30b1a0f47125bb56f34f0",
+      "locus": "Munich Inc.c.a. 139, BSB image 562 (navigation only)"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00258/full/800,/0/default.jpg",
+      "sha256": "112e36d5d614adef3a3340c7b3a60b538fd7b6123c4740aa16f338f953c7d8cc",
+      "locus": "Munich Inc.c.a. 139, BSB image 258"
+    },
+    {
+      "url": "https://media.churchmusicassociation.org/pdf/missale62.pdf",
+      "sha256": "648fdb8fe830ed65a08aa4a95de6f94424c533ddf2398c8fc26b18735fd3518a",
+      "locus": "PDF 453–454, 456–458, 460–462 and 778–779, numbered prayers for four feasts"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00068102_00279/full/1400,/0/default.jpg",
+      "sha256": "c7fcf99222e8ac14c987dc5b0dc02216f57819ad7ff524947178aabe6694cbfc",
+      "locus": "Munich Inc.c.a. 139, BSB image 279"
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "witnesses-mission-practice-2026-12-26",
+  "title": "Witnesses to Mass in Oceania, Africa, Manila and Latin America",
+  "lane": "mission-practice",
+  "side": "western",
+  "checked_on": "2026-12-26",
+  "reviewed_on": "2026-12-26",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/global-mission-regional-2026-11.json",
+  "coverage_rows": [
+    "modern-source-adaptations"
+  ],
+  "baseline": "6ff183ece4",
+  "assessment": {
+    "closed": 3,
+    "narrowed": 1
+  },
+  "scope": "This review lists only questions advanced since the baseline. A dossier can contribute a new reading without retiring a question. A narrowed question retains a specific unresolved part. Closed refers to the named question alone.",
+  "uses": [
+    {
+      "use": "Global geographic, missionary, and inculturated Eucharistic book states, transitions, and controls (Americas, Asia–Pacific, Africa)",
+      "inventory": "src/sources/inventories/eucharistic-stages/global-mission-regional-2026-11.json",
+      "dispositions": []
+    },
+    {
+      "use": "The Latin Mass in Asia, Africa, the Americas and Oceania",
+      "inventory": "src/sources/inventories/eucharistic-stages/missions-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "missions-2026-12:gap-kongo-1491",
+          "status": "closed",
+          "finding": "Pigafetta and Lopes pp. 133 and 160 attest wheat bread and solemn Masses at the capital after the king’s baptism. The sung baptismal Mass at Soyo pp. 142–143 preceded it. Piętek pp. 118–122 documents public Mass and the ruler’s exclusion in 1649.",
+          "period_at_baseline": "1491–1680",
+          "question_at_baseline": "How the Latin Mass was said in Kongo after the baptism of its king in 1491."
+        },
+        {
+          "gap": "missions-2026-12:gap-aguinaldo-return",
+          "status": "narrowed",
+          "finding": "Villarroel pp. 504–507 prints the prohibition and the 1953 decree and reports the five-year grant of 1961. Neither Salazar nor the later rules identifies the first permission after 1689.",
+          "period_at_baseline": "1689–1953",
+          "question_at_baseline": "How the dawn Masses before Christmas were allowed again in the Philippines.",
+          "remaining": "The first date and authority for resuming Aguinaldo Masses after Pardo’s death."
+        },
+        {
+          "gap": "missions-2026-12:gap-america-1899",
+          "status": "closed",
+          "finding": "The Spanish version of title IV, chapter I, §§338–361 supplies the rules on Mass. Section 354 requires an indult for incense without sacred ministers. The 1910 list, III, renews one. The Latin printing remains uncollated.",
+          "period_at_baseline": "1899",
+          "question_at_baseline": "The rules on Mass of the plenary council of Latin America."
+        },
+        {
+          "gap": "missions-2026-12:gap-oceania",
+          "status": "closed",
+          "finding": "Garin §§23 and 111–116 and Roudaire §§56–58 and 133–135 attest Māori and Samoan congregations. Pacific Islands Monthly, July 1935 p. 57, and Mennis II p. 507 document Papua, including the Gospel at Mendi.",
+          "period_at_baseline": "1840–1960",
+          "question_at_baseline": "Mass in the missions of Oceania, among the Māori, in Samoa and in Papua."
+        }
+      ]
+    }
+  ],
+  "searches": [
+    "Search by chapter and incipits for the 1899 Plenary Council of Latin America, followed by a comparison of two public Spanish transcriptions and the faculty of 1910.",
+    "Manila decrees and rescripts for the return of Aguinaldo Masses, historical articles and the official archdiocesan site.",
+    "Searched Marist letters and contemporary news reports for Māori congregations, Samoa and Papua, then checked the Mendi Gospel in Mennis.",
+    "Kongo missionary reports, accounts of Mass at Soyo and the court after 1491, then the historical notes in the Bal edition."
+  ],
+  "versions": [
+    {
+      "id": "missions-2026-12:manila-1680",
+      "label": "The dawn Masses in the archdiocese of Manila",
+      "date_label": "12 October 1680",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Pardo’s decree in Villarroel and the account of Vicente de Salazar"
+    },
+    {
+      "id": "missions-2026-12:soyo-1682",
+      "label": "Mass in Soyo, in Kongo",
+      "date_label": "about 1682",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Girolamo Merolla, A Voyage to Congo"
+    },
+    {
+      "id": "missions-2026-12:america-1910-stage",
+      "label": "Leaves for Latin America and the Philippines for ten years",
+      "date_label": "1910",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "List of 1 January 1910"
+    },
+    {
+      "id": "missions-2026-12:garin-1841-stage",
+      "label": "Māori participation at Mass in the Bay of Islands",
+      "date_label": "1841",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Garin, letter of June and July 1841"
+    },
+    {
+      "id": "missions-2026-12:roudaire-1845",
+      "label": "A household altar and Sunday Mass in Samoa",
+      "date_label": "1845 to January 1847",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Gilbert Roudaire, Apia, January 1847"
+    },
+    {
+      "id": "missions-2026-12:papua-yule",
+      "label": "The jubilee Mass on Yule Island",
+      "date_label": "1935",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Pacific Islands Monthly, 23 July 1935"
+    },
+    {
+      "id": "missions-2026-12:papua-mendi",
+      "label": "The Gospel heard at Mendi",
+      "date_label": "1954",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Mary Mennis, Lotu Katolik II"
+    },
+    {
+      "id": "missions-2026-12:plenary-1899",
+      "label": "Mass at the first Latin American Plenary Council",
+      "date_label": "1899 council, promulgated 1 January 1900",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Plenary council of 1899, Spanish translation of the decrees"
+    },
+    {
+      "id": "missions-2026-12:aguinaldo-1953",
+      "label": "The Philippine plenary council on Aguinaldo Masses",
+      "date_label": "1953",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "First Plenary Council of the Philippines, decree 356, via Villarroel"
+    },
+    {
+      "id": "missions-2026-12:aguinaldo-1961",
+      "label": "A five-year permission for Aguinaldo Masses",
+      "date_label": "24 March 1961",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Villarroel on the petition of Archbishop Julio Rosales"
+    },
+    {
+      "id": "missions-2026-12:manila-2025",
+      "label": "Simbang Gabi in the Archdiocese of Manila",
+      "date_label": "18 November 2025",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Manila circular 2025–99"
+    },
+    {
+      "id": "missions-2026-12:soyo-1491",
+      "label": "A sung Mass after the baptism of the ruler of Soyo",
+      "date_label": "Easter 1491, reported in 1591",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Pigafetta and Lopes, 1591, with Bal’s notes"
+    },
+    {
+      "id": "missions-2026-12:kongo-1591",
+      "label": "Mass at the capital of Kongo",
+      "date_label": "1591 account of the sixteenth century",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Pigafetta and Lopes, account published in 1591"
+    },
+    {
+      "id": "missions-2026-12:soyo-1649",
+      "label": "The ruler of Soyo loses his place at Mass",
+      "date_label": "1649",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Piętek on Bonaventura da Corella and Dom Daniel de Silva"
+    }
+  ],
+  "placements": [
+    {
+      "transition": "missions-2026-12:to-soyo-1682",
+      "from_stage": "roman-stages-1634",
+      "to_stage": "missions-2026-12:soyo-1682",
+      "change_count": 3
+    },
+    {
+      "transition": "missions-2026-12:plenary-incense",
+      "from_stage": "missions-2026-12:plenary-1899",
+      "to_stage": "missions-2026-12:america-1910-stage",
+      "change_count": 1
+    },
+    {
+      "transition": "missions-2026-12:manila-to-plenary",
+      "from_stage": "missions-2026-12:manila-1680",
+      "to_stage": "missions-2026-12:aguinaldo-1953",
+      "change_count": 2
+    },
+    {
+      "transition": "missions-2026-12:aguinaldo-permission",
+      "from_stage": "missions-2026-12:aguinaldo-1953",
+      "to_stage": "missions-2026-12:aguinaldo-1961",
+      "change_count": 1
+    },
+    {
+      "transition": "missions-2026-12:aguinaldo-sunday",
+      "from_stage": "missions-2026-12:aguinaldo-1953",
+      "to_stage": "missions-2026-12:manila-2025",
+      "change_count": 2
+    },
+    {
+      "transition": "missions-2026-12:soyo-singing",
+      "from_stage": "missions-2026-12:soyo-1491",
+      "to_stage": "missions-2026-12:soyo-1682",
+      "change_count": 1
+    }
+  ],
+  "review_files": {
+    "packet_sha256": "43c129b33d41c47f05f108782d563bc972c33c7cbeb02ed22038357660c939c2",
+    "assessment_sha256": "67478d09fa2309bd702ace0ea28707484586670f15ea02e2dc5560d07a705c17",
+    "cold_review_sha256": "e41b269880615fe5a7c6068d06c091b40a674f1ba81db1846a65edf93d87bbe6"
+  },
+  "independent_review": "The letters, the account of Soyo, the decrees and the 1899 council answer three bounded questions. The 1680 source calls Pardo archbishop-elect. His prohibition and the later reports of resumed practice do not date a restoration decree.",
+  "unexamined": "For open and narrowed questions, the matching gap in the named inventory gives the remaining range, required evidence and next source. No negative conclusion about an entire tradition follows from an inaccessible book.",
+  "storage": "Retain references, selected findings and hashes. No external page image or scan is reproduced here. Files with the same digest are a single acquisition even when used in more than one comparison.",
+  "acquisitions": [
+    {
+      "url": "https://mariststudies.org/docs/Girard0099",
+      "sha256": "af4a333d4d365e218d7eb0f7a31b57d447e0da7cead6945005f7d6d7fb19ff66",
+      "locus": "Read the source heading and §§23 and 111–116 in Mary Williamson’s translation."
+    },
+    {
+      "url": "https://mariststudies.org/docs/Girard0586",
+      "sha256": "bc25db3e2d7b989418f2ffc8ee67871e5d1c25b891ad0749cf9b83cc5f0b1a22",
+      "locus": "Read the source heading, account of leaving Wallis in August 1845 and §§56–58, 133–135 and 165 in Peter McConnell’s translation."
+    },
+    {
+      "url": "https://pacificislandsmonthly.com/articles/1935-07-23-nla.obj-311640764/106-sacred-heart-mission-celebrates.html",
+      "sha256": "7a0c475b463c73b5cdfbbc9f825bdafe0f58ad0e5a94b8cba9fdcf6523b5d6cb",
+      "locus": "Checked the page image, printed p. 57, first column, Port Moresby dispatch of 7 July. The viewer numbers the image 59."
+    },
+    {
+      "url": "https://pacificislandsmonthly.com/pages/1935-07-23-nla.obj-311640764/p0059.jpg",
+      "sha256": "ae788f31855fcef9b83a0b8cd93b5a20164a69156aa207be96539d8ecec696c9",
+      "locus": "Article image, printed p. 57, first column, nla.obj-311660602."
+    },
+    {
+      "url": "https://lci-goroka.com/wp-content/uploads/2024/08/lotu-katolik_volume-2.pdf",
+      "sha256": "16f583450c2178ecc2fa9776443ca48b336495ab1470dfcf656e4b68db711f23",
+      "locus": "Title and imprint, PDF 1 and 3, history of Port Moresby, PDF 43, and the Southern Highlands account, p. 507, PDF 205."
+    },
+    {
+      "url": "https://es.scribd.com/document/391553903/Concilio-Plenario-de-La-America-Latina",
+      "sha256": "6ae33bd4da6deb31b2750e0a27042dcb4b812496f20c0c74afcd9c493e89b67e",
+      "locus": "Read the public transcription of the letters of 27 March 1906 and 1 January 1900 and compared the Mass chapter, §§338–361, with the Fundación transcription."
+    },
+    {
+      "url": "https://fundacionsanvicenteferrer.blogspot.com/2012/07/los-decretos-del-concilio.html?m=0",
+      "sha256": "07af404f8502d9807f7bce634af78cc1d1ee1da533bc33b8ac1279a6cd958bfe",
+      "locus": "Read the Spanish text from §338 to §361 with inline references. Checked readings against the longer transcription containing the papal letters."
+    },
+    {
+      "url": "https://www.vatican.va/roman_curia/secretariat_state/archivio/documents/rc_seg-st_19100301_doc-america-lat-insulas-philippinas_lt.html",
+      "sha256": "ffb45a90d7ad1ac9f30584ed3f26dfdbd646f63c1505f3aea74041c773315f7e",
+      "locus": "Section III, Facultates decennales, introduction and faculty III"
+    },
+    {
+      "url": "https://philsacra.ust.edu.ph/admin/downloadarticle?id=FCD95527799C11F56913946F2E548266",
+      "sha256": "80895b2cf2a25dfa038e5f5fa06a70ccd698404b8916e5514d201763fb7bf35f",
+      "locus": "Read pp. 504–507, PDF 18–21, including the translated decree of 1680, council §356 and notes 34, 37–43."
+    },
+    {
+      "url": "https://rcam.org.ph/misa-de-aguinaldo-simbang-gabi-masses/",
+      "sha256": "cc29f54ff18725572c3b9804fa16042a13ccf0350beb167864b0ee999fff5836",
+      "locus": "Read the heading, date, signature and five numbered directions on the archdiocesan site."
+    },
+    {
+      "url": "https://www.clist.eu/Textes/royaume-kongo/Pigafetta%20%26%20Lopes%201591%20-%20ed.%20Bal%202002%20%28Le%20Royaume%20de%20Congo%29.pdf",
+      "sha256": "6483c273785badc9e588cc1acb1e741d0bf297ac412b5b36cd25dbaf7d517e4c",
+      "locus": "Read pp. 133, 142–143 and 160, with the notes on the baptisms at pp. 306–307, PDF 69, 74, 83 and 156."
+    },
+    {
+      "url": "https://wuw.pl/data/include/cms/Studies_in_African_2019_53.pdf",
+      "sha256": "c76f2df305e7506ff03fc044613844051768131703cb6ca115163e5613625bc0",
+      "locus": "Read pp. 117–122, PDF 118–123, especially the incident in 1649 and the separate account of court ceremonial."
+    },
+    {
+      "url": "https://archive.org/download/voyagetocongosev00mero/voyagetocongosev00mero.pdf",
+      "sha256": "c8a356250e37ea8df9f56f90886017dbd8ec8272fa060aa14eb17eca673d9967",
+      "locus": "pp. 623 and 632, right columns, PDF 37 and 46."
+    }
+  ]
+}

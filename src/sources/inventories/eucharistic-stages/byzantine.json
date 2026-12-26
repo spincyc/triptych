@@ -9,7 +9,7 @@
       "label": "Early Greek euchologia in manuscript",
       "family": "Byzantine",
       "scope": "Greek manuscripts that matter for later Byzantine history",
-      "coverage_note": "Selected prayers of Chrysostom in Barberini gr. 336 have been checked on the Vatican images and against Brightman’s edition. The intervening Greek manuscripts remain to be compared."
+      "coverage_note": "The Vatican images of Barberini gr. 336 and the Otranto book of 1177 give two sets of readings for selected prayers of Chrysostom. The earlier copy has also been checked against Brightman’s edition."
     },
     {
       "id": "byzantine-roman-greek",
@@ -1319,6 +1319,55 @@
       ],
       "limitations": "Huculak's further notes on the phelonion (folios 1v–2r and 3r) were only partly read. The handwashing and the prayer for the shouldercloth also appear in the Lviv extracts of 1842 and 1899; it is not said that one press took them from the other. Huculak's note 50 (Pochaiv 1788, opening prayers f. 1) says that the book prescribes kissing the icon of Mary only, but f. 1r as read prints the veneration of both the icon of Christ and that of the Theotokos. Whether another copy or a misreading explains this is not known, and the note is not used.",
       "reception": "Pochaiv Basilian printing; the scanned copy's later owner entries are not dated use evidence."
+    },
+    {
+      "id": "byzantine-stages:otranto-chrysostom-1177",
+      "tradition_id": "byzantine-greek-manuscript-witnesses",
+      "label": "Chrysostom in the cathedral book of Otranto",
+      "date_label": "1177",
+      "start_year": 1177,
+      "end_year": 1177,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Salento, Greek prayers of preparation, entrance, anaphora and Communion.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Vatican, Ott.gr.344, ff. 139–162",
+      "summary": "The book gives three antiphons before the entrance and a prayer for the priest during the Cherubic Hymn. A single phrase about change by the Spirit follows the two petitions for the gifts. The intercessions name the king and queen by title and put the archbishop before the city.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "byzantine-collations-2026-12:otranto-allographica",
+          "locus": "Descrizione e contenuto, first paragraph",
+          "claim": "The priest Galactione copied the Otranto cathedral book by 29 January 1177. The gatherings have become disordered."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:otranto-pinakes",
+          "locus": "Copiste and Contenu, unit 0, ff. 1–232v",
+          "claim": "The catalogue gives Galaktion as scribe and 1177 from the subscription, distinguishing the later material on ff. 233–234v."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+          "locus": "Ff. 139r–145r, 149r, 150v–152r (images 0307–0319, 0327, 0330–0333)",
+          "claim": "The preparation and antiphons precede the entrance. The heading of the prayer for the catechumens names John Chrysostom. A separate prayer accompanies the Cherubic Hymn."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+          "locus": "Ff. 154r–157r, especially 156r–157r (0341–0342, 0345)",
+          "claim": "The Creed has only an opening cue. The institution has two Amens. The words about change by the Spirit begin f. 157r after the separate petitions for the bread and cup."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+          "locus": "Ff. 158r–159r and 161r–162r (0347–0349, 0353–0355)",
+          "claim": "The king and queen precede the archbishop. The city follows on the verso. The Communion prayer names the Body and Blood, and the invitation to the people precedes the thanksgiving."
+        }
+      ],
+      "limitations": "The Creed cue cannot answer whether a procession clause was sung. The prayer of Basil at the front of the volume is a separate witness.",
+      "reception": "This book attests the Greek order at Otranto in Norman Italy. The selections do not establish how far the rubrics were followed in practice."
     }
   ],
   "transitions": [
@@ -2914,6 +2963,284 @@
       "limitations": "The link compares the printed directions in two extracts. It is not established that the editors of 1899 worked directly from the text of 1842 or that the added instructions were first issued then. Both have the handwashing before vesting and the prayer for the shouldercloth; these are not new.",
       "comparison_ids": [],
       "historical_parentage": "unestablished"
+    },
+    {
+      "id": "byzantine-stages:barberini-to-otranto-1177",
+      "from_stage": "byzantine-stages:barberini",
+      "to_stage": "byzantine-stages:otranto-chrysostom-1177",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "In the later Italian copy of Chrysostom the preparation names the heavenly bread, the words over each gift have a reply and the change by the Spirit is asked for once after both gifts. The intercessions have a different order.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "At the preparation the priest asks the spotless Lamb to look upon the bread and the cup and make them his Body and Blood.",
+          "after": "After a prayer over incense, the priest addresses God who sent Christ as bread from heaven. He asks him to bless the offering and remember the donors and those for whom they offered it.",
+          "locus_before": "Barb.gr.336, f. 23r",
+          "locus_after": "Ott.gr.344, ff. 140v–141r",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 23r",
+              "claim": "The first prayer names the Lamb, the bread and the cup before the entrance prayer."
+            },
+            {
+              "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+              "locus": "Ott.gr.344, ff. 140v–141r",
+              "claim": "The heading for the preparation follows the incense prayer. The reference to the heavenly altar runs onto f. 141r."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "In the Chrysostom section the entrance prayer begins on the same leaf as the prayer at the preparation, immediately after its ending.",
+          "after": "Before the entrance come the blessing of the kingdom, petitions in peace and prayers for the three antiphons.",
+          "locus_before": "Barb.gr.336, f. 23r",
+          "locus_after": "Ott.gr.344, ff. 141r–144v",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 23r",
+              "claim": "The placement of the entrance heading fixes the boundary of the first prayer."
+            },
+            {
+              "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+              "locus": "Ott.gr.344, ff. 141r–144v",
+              "claim": "The blessing begins on f. 141v. The three antiphon prayers start on ff. 142v, 143r and 143v."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The priest asks the Creator to receive the approaching Church, meet each person’s need, lead all to perfection and make them worthy of his kingdom.",
+          "after": "The priest recalls the ranks of angels and archangels and asks that the holy angels enter and serve with the worshippers.",
+          "locus_before": "Barb.gr.336, f. 23r–v",
+          "locus_after": "Ott.gr.344, ff. 144v–145r",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 23r–v",
+              "claim": "The entrance prayer asks for the good of the Church and each person."
+            },
+            {
+              "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+              "locus": "Ott.gr.344, ff. 144v–145r",
+              "claim": "The prayer at the entrance begins at the foot of f. 144v. The petition for the angels continues on the facing leaf."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "After the second prayer of the faithful comes the prayer over the gifts, headed for the time when they have been set down and the people have finished the hymn.",
+          "after": "While the Cherubic Hymn is sung, the priest asks Christ to cleanse him by the Spirit and enable him to serve at the holy table. The setting down of the gifts follows.",
+          "locus_before": "Barb.gr.336, ff. 27v–28r",
+          "locus_after": "Ott.gr.344, ff. 150v–152r",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, ff. 27v–28r",
+              "claim": "The heading on f. 28r refers to the completion of the hymn."
+            },
+            {
+              "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+              "locus": "Ott.gr.344, ff. 150v–152r",
+              "claim": "The prayer begins on f. 151r. The rubric after its conclusion on f. 152r marks the end of the hymn."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The deacon’s short call to stand is followed by the people’s reply. The priest’s greeting ends with all of you. The manuscript gives a reply after the invitation to lift up the heart.",
+          "after": "The call to stand includes fear and an offering in peace. The priest’s greeting ends with all of us. The people answer the invitation to lift up their hearts.",
+          "locus_before": "Barb.gr.336, ff. 28v–29r",
+          "locus_after": "Ott.gr.344, ff. 154r–v",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, ff. 28v–29r",
+              "claim": "The greeting and responses are legible above the damaged area on f. 29r."
+            },
+            {
+              "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+              "locus": "Ott.gr.344, ff. 154r–v",
+              "claim": "The call and greeting end f. 154r. The replies continue overleaf."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The cue for the hymn of victory stops at the word for singing. The next direction is for the priest to pray quietly.",
+          "after": "The cue continues with calling, crying out and saying. The response begins with the threefold Holy before the priest resumes.",
+          "locus_before": "Barb.gr.336, f. 30r",
+          "locus_after": "Ott.gr.344, ff. 155r–v",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 30r",
+              "claim": "The priest’s next prayer follows the short introduction on the same leaf."
+            },
+            {
+              "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+              "locus": "Ott.gr.344, ff. 155r–v",
+              "claim": "The four verbs introducing the hymn and the beginning of the Sanctus stand at the foot of f. 155r."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The narrative moves from the night on which Christ gave himself to his taking bread, giving thanks, blessing and breaking it.",
+          "after": "The prayer first speaks of Christ being handed over, then of his giving himself for the life of the world. It includes sanctifying the bread between blessing and breaking it.",
+          "locus_before": "Barb.gr.336, f. 30v",
+          "locus_after": "Ott.gr.344, ff. 155v–156r",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 30v",
+              "claim": "The self-giving clause immediately precedes the taking of bread."
+            },
+            {
+              "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+              "locus": "Ott.gr.344, ff. 155v–156r",
+              "claim": "The two statements about the night of the supper and the actions over the bread run across the turn of the leaf."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The words over the bread stop at “for you” and pass directly to the cup. The scribe records the people’s Amen after the cup.",
+          "after": "The words over the bread include breaking it for the forgiveness of sins. An Amen follows each saying.",
+          "locus_before": "Barb.gr.336, f. 31r",
+          "locus_after": "Ott.gr.344, f. 156r",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 31r",
+              "claim": "The transition from bread to cup and the response after the cup are visible together."
+            },
+            {
+              "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+              "locus": "Ott.gr.344, f. 156r",
+              "claim": "The first reply stands before the introduction of the cup and the second before the remembrance."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The prayer for the bread and the prayer for the cup each end with the words about change by the Holy Spirit and an Amen.",
+          "after": "An Amen follows the petition for the bread and another follows the petition for the cup. The priest then says the words about change by the Spirit once and the deacon answers Amen.",
+          "locus_before": "Barb.gr.336, f. 32r",
+          "locus_after": "Ott.gr.344, ff. 156v–157r",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 32r",
+              "claim": "The two parallel clauses each include the change and its Amen."
+            },
+            {
+              "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+              "locus": "Ott.gr.344, ff. 156v–157r",
+              "claim": "The second Amen ends f. 156v. The change clause and the deacon’s Amen open f. 157r."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The intercession for the Church names those living in chastity, those in mountains, caves and clefts of the earth, the emperors, the empress, the court and the army.",
+          "after": "After those living in chastity the prayer names the king, the queen, the court and the army.",
+          "locus_before": "Barb.gr.336, f. 33v",
+          "locus_after": "Ott.gr.344, f. 158r",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 33v",
+              "claim": "The two groups and the empress can be read together on the leaf."
+            },
+            {
+              "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+              "locus": "Ott.gr.344, f. 158r",
+              "claim": "The Greek titles for the king and queen appear between the petition for those living in chastity and the court."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The city and its inhabitants come first. A short commemoration of the archbishop precedes the prayer for travellers.",
+          "after": "The prayer for the archbishop asks for peace, health and long life. A petition for the episcopate follows before the city and its inhabitants.",
+          "locus_before": "Barb.gr.336, f. 34r",
+          "locus_after": "Ott.gr.344, ff. 158r–v",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 34r",
+              "claim": "The short commemoration stands between the two petitions."
+            },
+            {
+              "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+              "locus": "Ott.gr.344, ff. 158r–v",
+              "claim": "The archbishop and episcopate stand on f. 158r. The city opens f. 158v."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "After the name of Jesus Christ in the closing blessing the scribe passes straight to the deacon’s cue.",
+          "after": "The blessing continues through all of us. The reply about the priest’s spirit precedes the deacon’s petitions.",
+          "locus_before": "Barb.gr.336, f. 34v",
+          "locus_after": "Ott.gr.344, f. 159r",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 34v",
+              "claim": "The cue follows the abbreviated name of Christ."
+            },
+            {
+              "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+              "locus": "Ott.gr.344, f. 159r",
+              "claim": "Both the ending of the blessing and the response stand above the next litany."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The prayer asks Christ to give with his mighty hand to the ministers and through them to all the people, leaving the object of the request unstated here.",
+          "after": "The priest asks Christ to give his spotless Body and precious Blood to the ministers and through them to all the people.",
+          "locus_before": "Barb.gr.336, f. 35r",
+          "locus_after": "Ott.gr.344, f. 161r",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 35r",
+              "claim": "The line goes from the request to give to the ministers directly to the request for all the people."
+            },
+            {
+              "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+              "locus": "Ott.gr.344, f. 161r",
+              "claim": "The prayer names both gifts before the call to attend."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "byzantine-stages:barberini-images",
+          "locus": "Ff. 23r–v, 27v–29r, 30r–32r, 33v–35r",
+          "claim": "These leaves give the earlier prayers, responses and order of the intercessions."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+          "locus": "Ff. 140v–145r, 150v–152r, 154r–159r and 161r",
+          "claim": "The later copy records the entrance, Cherubic prayer, extended responses and commemorations in the Chrysostom sequence."
+        }
+      ],
+      "limitations": "The comparison concerns what the two scribes wrote in the Chrysostom sections. It does not establish direct descent or when the prayers first came into use.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished"
     }
   ],
   "gaps": [
@@ -2921,9 +3248,9 @@
       "id": "byzantine-stages:greek-medieval",
       "tradition_id": "byzantine-greek-manuscript-witnesses",
       "period": "eighth century to early print",
-      "missing": "The prayers selected from Barberini have yet to be traced through dated medieval witnesses to the earliest Greek printings.",
-      "next_source": "Parenti–Velkovska Barberini edition; Arranz, L’Eucologio costantinopolitano agli inizi del secolo XI (1996); the manuscripts in the libraries.",
-      "consequence": "The manuscript and printed books establish different readings at named places. They leave the intermediate sequence and lines of descent open."
+      "missing": "The sequence of Greek witnesses between Barberini, the Otranto book of 1177 and the earliest printed liturgies.",
+      "next_source": "Earlier southern Italian and Constantinopolitan euchologia, later dated manuscripts and early Greek editions. Check the prayer at the preparation and the positions of the invocations and replies.",
+      "consequence": "The Otranto book dates particular readings centuries before the Roman editions. Their path into print remains open."
     },
     {
       "id": "byzantine-stages:greek-original",

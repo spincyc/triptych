@@ -1,0 +1,421 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "witnesses-monastic-practice-2026-12-26",
+  "title": "Monks, mendicants, Jesuit missions and Lyon",
+  "lane": "monastic-practice",
+  "side": "western",
+  "checked_on": "2026-12-26",
+  "reviewed_on": "2026-12-26",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/orders-lyon-2026-12.json",
+  "coverage_rows": [
+    "lyon",
+    "monastic-other-orders",
+    "orders-other",
+    "servites"
+  ],
+  "baseline": "6ff183ece4",
+  "assessment": {
+    "narrowed": 3,
+    "closed": 3
+  },
+  "scope": "This review lists only questions advanced since the baseline. A dossier can contribute a new reading without retiring a question. A narrowed question retains a specific unresolved part. Closed refers to the named question alone.",
+  "uses": [
+    {
+      "use": "The Mass of the Carthusians, Cistercians, Premonstratensians, Dominicans and Carmelites, and of Lyon",
+      "inventory": "src/sources/inventories/eucharistic-stages/orders-lyon-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "orders-lyon:gap-lyon-after-2021",
+          "status": "narrowed",
+          "finding": "Saint-Just reports Lyon Masses on 5 and 12 September 2021 and 7 September 2025 (Communicantes 141, p. 4 and 185, p. 3). Saint-Georges advertises the use in December 2026. The precise legal scope remains open.",
+          "period_at_baseline": "2021–2026",
+          "question_at_baseline": "Whether and where the use of Lyon may be celebrated since July 2021.",
+          "remaining": "What permissions and limits apply specifically to the use of Lyon since July 2021?"
+        }
+      ]
+    },
+    {
+      "use": "The Mass of the Benedictines and Cluny, the Gilbertines, the friars, the Jesuits, the canons and the knightly orders",
+      "inventory": "src/sources/inventories/eucharistic-stages/orders-two-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "orders-two-2026-12:gap-early-monks",
+          "status": "closed",
+          "finding": "The Rule’s likely Sundays and solemn days (Crossley, p. 324), Gregory’s direction to appoint a priest (VI.46) and thirty consecutive offerings (Dialogi IV.55), Tunna’s repeated Masses (Bede, Imma §§4–11) and the priest-abbot Ceolfrid’s daily celebration with four exceptions (life §§69–70) document differing early monastic practices. No universal timetable is implied.",
+          "period_at_baseline": "500–816",
+          "question_at_baseline": "How often monks had Mass and who said it, before the time of Charlemagne."
+        },
+        {
+          "gap": "orders-two-2026-12:gap-servite-constitutions",
+          "status": "closed",
+          "finding": "Fonti I, ch. I, pp. 109–110 distinguishes Mary’s communal Mass on Wednesday and Saturday from an individual priest’s additional reading. Annales III, pp. 265 and 286–287 report the June votive grant, print the 15 September 1668 decree and recite both in the 1673 act on white vestments, Gloria and the last Gospel. The separate June original was not inspected.",
+          "period_at_baseline": "1250–1668",
+          "question_at_baseline": "The oldest constitutions of the Servites on the daily Mass of Mary, and the decrees of 1668."
+        },
+        {
+          "gap": "orders-two-2026-12:gap-minims",
+          "status": "narrowed",
+          "finding": "The fourth rule, IV §§12–13 and 18, specifies Mass without chant, one to three ministers, weekly confession and Communion on seven feasts for non-priests unless prevented. The draft (pp. 24–25) refers to missals without a Roman title. The adoption date remains open.",
+          "period_at_baseline": "1500–1756",
+          "question_at_baseline": "When the Minims took the Roman Missal, and what their rule says on Communion.",
+          "remaining": "When did the Minims adopt the Roman Missal for Mass?"
+        },
+        {
+          "gap": "orders-two-2026-12:gap-jesuit-practice",
+          "status": "closed",
+          "finding": "Gerard’s memoir (Morris, pp. xxxvii–xxxviii and lxix–lxxi) describes altar equipment and clandestine morning Mass in England. Lalemant’s Quebec journals (Thwaites XXVIII, pp. 249–251 and XXXII, p. 109) describe Matins, music, the elevation and the division of duties at Communion. These are witnessed practices within 1558–1773, without a claim of uniformity.",
+          "period_at_baseline": "1558–1773",
+          "question_at_baseline": "What Jesuits did at Mass in Europe and in the missions, apart from the use of other languages."
+        }
+      ]
+    },
+    {
+      "use": "Other Western religious orders: bounded missal and proper witnesses",
+      "inventory": "src/sources/inventories/eucharistic-stages/other-orders-round2.json",
+      "dispositions": [
+        {
+          "gap": "other-orders:servite-gap",
+          "status": "narrowed",
+          "finding": "BAV Pal. lat. 505 canvases 6 and 648–650 show Advent I, the additions for the dead, a Marian sequence, the Mass on Christ’s wounds and separate prayers for Francis. The 1745, 1972 and 1998 books still need comparison.",
+          "period_at_baseline": "Medieval manuscript–1998",
+          "question_at_baseline": "The Masses of Pal. lat. 505 beyond f. 1r and the additions after the first Mass at 321rb, the proper of 1745 bound with it, and the volumes of 1972/1998 have not been compared.",
+          "remaining": "The remaining Masses of Pal. lat. 505 and the printed propers of 1745, 1972 and 1998 still need comparison."
+        }
+      ]
+    }
+  ],
+  "searches": [
+    "Rule of Benedict frequency monastic Mass chapters 35 38 60, Gregory the Great public Mass monasteries bishop presbyter, Gregory Dialogues Justus thirty offerings, Bede Masses Tunna Imma, Ceolfrid daily Mass final journey Latin.",
+    "John Gerard Jesuit autobiography Mass Clink prisoners altar furniture, Journal des Jésuites Québec Christmas midnight mass elevation Quebec 1646 1648 viols Communion.",
+    "Archidiocèse Lyon décret 2021 rite propre lyonnais usage Saint Just Saint Georges, Communicantes bulletins Lyon septembre 2021 2025, annonces et horaires rit lyonnais 2026.",
+    "Servite Constitutiones antiquae missa de domina, Fonti legislative, Sette dolori decreti 1668, Annales OSM III Garbi Lucca 1725 pp. 265 and 286–287 identified in Moons note 2.",
+    "Minims office and Communion, Protoregla Francisco de Paula, Vita e regola dei frati, 1506, dates of approval, Missale Romanum.",
+    "Vat. Pal. lat. 505 IIIF manifest and leaves 1v, 321v, 322r, 322v to test the listed endpoints and read the additions."
+  ],
+  "versions": [
+    {
+      "id": "orders-lyon:lyon-2020",
+      "label": "The old Mass of Lyon in 2020",
+      "date_label": "2020",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "A news report of 18 September 2020"
+    },
+    {
+      "id": "orders-lyon:lyon-2021-2026",
+      "label": "The Lyon use at Saint-Just and Saint-Georges",
+      "date_label": "2021–2026",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Communicantes and the two church timetables"
+    },
+    {
+      "id": "orders-two-2026-12:rule-benedict",
+      "label": "The Rule of Saint Benedict",
+      "date_label": "sixth century",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Sancti Benedicti Regula Monachorum, ed. Butler, 1912"
+    },
+    {
+      "id": "orders-two-2026-12:gregory-monasteries",
+      "label": "A priest for a monastery and thirty Masses for one monk",
+      "date_label": "late sixth century (Gregory’s pontificate, 590–604)",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Letter to Felix and the Dialogues"
+    },
+    {
+      "id": "orders-two-2026-12:tunna-ceolfrid",
+      "label": "Two English abbots who said Mass",
+      "date_label": "679 and 716 (events reported)",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Bede on Imma and the life of Ceolfrid"
+    },
+    {
+      "id": "orders-two-2026-12:servite-constitutions-1289",
+      "label": "The Servites and the Mass of Saint Mary",
+      "date_label": "probably 1289, before 1295",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Constitutiones antiquae, chapters I and II"
+    },
+    {
+      "id": "orders-two-2026-12:servite-sorrows-1668",
+      "label": "The September feast of the Seven Sorrows",
+      "date_label": "9 June and 15 September 1668",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Annalium sacri Ordinis Servorum, III, pp. 265 and 286"
+    },
+    {
+      "id": "orders-two-2026-12:servite-sorrows-1673",
+      "label": "White for the Mass of the Seven Sorrows",
+      "date_label": "6 and 17 May 1673",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Decree and papal assent printed in Annales III, pp. 286–287"
+    },
+    {
+      "id": "orders-two-2026-12:minim-proto",
+      "label": "An early draft of the Minim rule",
+      "date_label": "1474 in the manuscript (date disputed)",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Paris, Arsenal 2272, in Spanish translation"
+    },
+    {
+      "id": "orders-two-2026-12:minim-rule-1506",
+      "label": "The fourth rule for Minim friars",
+      "date_label": "28 July 1506",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Vita e regola dei frati, chapter IV"
+    },
+    {
+      "id": "orders-two-2026-12:gerard-england",
+      "label": "John Gerard at lodgings and in prison",
+      "date_label": "1588–1597 (mission and imprisonment)",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "John Gerard’s autobiography, translated extracts"
+    },
+    {
+      "id": "orders-two-2026-12:quebec-1646",
+      "label": "Christmas Masses in Quebec",
+      "date_label": "Christmas 1646",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Lalemant’s journal for 1646"
+    },
+    {
+      "id": "orders-two-2026-12:quebec-1648",
+      "label": "Matins and viols at Christmas in Quebec",
+      "date_label": "Christmas 1648",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Lalemant’s journal for 1648"
+    },
+    {
+      "id": "other-orders:servite-medieval",
+      "label": "Medieval Roman-Curia missal for Servite friars",
+      "date_label": "Second half of the fourteenth century, manuscript catalogue estimate",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "BAV Pal. lat. 505"
+    },
+    {
+      "id": "other-orders:servite-pal505-additions",
+      "label": "Pal. lat. 505: Masses added later",
+      "date_label": "Later than the main hand; undated (several later textura hands and a fifteenth-century bastarda)",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "BAV Pal. lat. 505, additional Masses"
+    }
+  ],
+  "placements": [
+    {
+      "transition": "orders-lyon:lyon-2020-to-2026",
+      "from_stage": "orders-lyon:lyon-2020",
+      "to_stage": "orders-lyon:lyon-2021-2026",
+      "change_count": 0
+    },
+    {
+      "transition": "orders-two-2026-12:servites-to-1668",
+      "from_stage": "other-orders:servite-medieval",
+      "to_stage": "orders-two-2026-12:servite-sorrows-1668",
+      "change_count": 1
+    },
+    {
+      "transition": "orders-two-2026-12:rule-to-gregory",
+      "from_stage": "orders-two-2026-12:rule-benedict",
+      "to_stage": "orders-two-2026-12:gregory-monasteries",
+      "change_count": 1
+    },
+    {
+      "transition": "orders-two-2026-12:gregory-to-abbots",
+      "from_stage": "orders-two-2026-12:gregory-monasteries",
+      "to_stage": "orders-two-2026-12:tunna-ceolfrid",
+      "change_count": 0
+    },
+    {
+      "transition": "orders-two-2026-12:gregory-to-reichenau",
+      "from_stage": "orders-two-2026-12:gregory-monasteries",
+      "to_stage": "orders-two-2026-12:reichenau-letter",
+      "change_count": 1
+    },
+    {
+      "transition": "orders-two-2026-12:constitutions-to-gerard",
+      "from_stage": "orders-two-2026-12:jesuit-constitutions",
+      "to_stage": "orders-two-2026-12:gerard-england",
+      "change_count": 0
+    },
+    {
+      "transition": "orders-two-2026-12:gerard-to-quebec",
+      "from_stage": "orders-two-2026-12:gerard-england",
+      "to_stage": "orders-two-2026-12:quebec-1646",
+      "change_count": 0
+    },
+    {
+      "transition": "orders-two-2026-12:quebec-1646-to-1648",
+      "from_stage": "orders-two-2026-12:quebec-1646",
+      "to_stage": "orders-two-2026-12:quebec-1648",
+      "change_count": 2
+    },
+    {
+      "transition": "orders-two-2026-12:servite-constitutions-to-sorrows",
+      "from_stage": "orders-two-2026-12:servite-constitutions-1289",
+      "to_stage": "orders-two-2026-12:servite-sorrows-1668",
+      "change_count": 1
+    },
+    {
+      "transition": "orders-two-2026-12:servite-sorrows-1668-to-1673",
+      "from_stage": "orders-two-2026-12:servite-sorrows-1668",
+      "to_stage": "orders-two-2026-12:servite-sorrows-1673",
+      "change_count": 1
+    },
+    {
+      "transition": "orders-two-2026-12:minim-draft-to-1506",
+      "from_stage": "orders-two-2026-12:minim-proto",
+      "to_stage": "orders-two-2026-12:minim-rule-1506",
+      "change_count": 2
+    }
+  ],
+  "review_files": {
+    "packet_sha256": "45fedef4c765d7c888feb607d9fb48819aee4ed469da8285a9a2d5e3a4c7a129",
+    "assessment_sha256": "58523330c6170a64daf0f0669136d5178701554984b6acca4e1ff652f1068f39",
+    "cold_review_sha256": "b440514d41859cb293c15764dae2f10abb621dcb1bc4454a7ce13bbaa8e85a69"
+  },
+  "independent_review": "The accounts of monks and Jesuit missionaries support the specified celebrations. The Servite Sunday decree prescribes Gloria and Creed. It does not explicitly exclude them from the votive. The Minim rules were checked separately by folio.",
+  "unexamined": "For open and narrowed questions, the matching gap in the named inventory gives the remaining range, required evidence and next source. No negative conclusion about an entire tradition follows from an inaccessible book.",
+  "storage": "Retain references, selected findings and hashes. No external page image or scan is reproduced here. Files with the same digest are a single acquisition even when used in more than one comparison.",
+  "acquisitions": [
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1980/notitiae-16-%281980%29/Notitiae-167-1980.pdf",
+      "sha256": "1ee678b9f3b907414157893a68a734845f8adff6350b5decdc2710a65dfd77a0",
+      "locus": "p. 324, The Eucharist, first paragraph (PDF p. 60)"
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/360206046.htm",
+      "sha256": "d9d4f60fd3ac98490801770db59e3062527f07aafc0e5a3b4623b6e5a1547c17",
+      "locus": "Book VI, letter 46, first paragraph on John’s foundation"
+    },
+    {
+      "url": "https://la.wikisource.org/wiki/Dialogi_(Gregorius_Magnus)/Liber_IV",
+      "sha256": "69895f9190ff569ce991a0b4eafe4d3ed31db77093149c430f3a2293e50752af",
+      "locus": "IV, chapter LV, account of Justus, from Cum vero post mortem to the counting of the offerings"
+    },
+    {
+      "url": "https://monumenta.ch/latein/text.php?hide_apparatus=1&inframe=1&rumpfid=Beda+Venerabilis%2C+Historia+Ecclesiastica+Gentis+Anglorum&tabelle=Beda_Venerabilis",
+      "sha256": "c386388be65beb95a22f450a3289a303e6c9210acfe69a175a1cbfa630970357",
+      "locus": "IV, story of Imma after the battle on the Trent, §§4, 6, 9–10, and V, annal for 679 (§38)"
+    },
+    {
+      "url": "https://www.heiligenlexikon.de/ActaSanctorum/25.September.html",
+      "sha256": "8fbd243519df8035ad6e7ee3df96e1c6da8f5217230b9740671a350f38d3f64d",
+      "locus": "25 September, Ceolfrid, §§69–70, from Erat autem, quando obiit"
+    },
+    {
+      "url": "https://www.gutenberg.org/files/35501/35501-h/35501-h.html",
+      "sha256": "30f7d3008f8e4ac1c54278dc179f28be8f61ecd86a6d7ebba11259fbe5c732c9",
+      "locus": "The Life of Father John Gerard, pp. ix, xvi, xxxvii–xxxviii, lii, lxix–lxxi and xciii"
+    },
+    {
+      "url": "https://moses.creighton.edu/kripke/jesuitrelations/relations_28.html",
+      "sha256": "a7d1c01e1cf0c97707258816b2ba9379698f4888b68d69372a54600c17131e95",
+      "locus": "Journal, December 1646, Christmas, pp. 249–251"
+    },
+    {
+      "url": "https://moses.creighton.edu/kripke/jesuitrelations/relations_32.html",
+      "sha256": "ae4679585cb12d5a0a8682ac1992ee8dc418d2c1ebff1eea8d8b44bf060b2302",
+      "locus": "Document LXV, December 1648, closing Christmas entry after the p. 107 marker (p. 109)"
+    },
+    {
+      "url": "https://www.communicantes.fr/down/bulletin/communicantes_n141_octobre_2021.pdf",
+      "sha256": "76cbe334ffb535ba95de22ec8e41f9e8da1937f75f8f7a423b021432024f6243",
+      "locus": "p. 4, Chronique de la communauté, 5 and 12 September 2021"
+    },
+    {
+      "url": "https://www.communicantes.fr/down/bulletin/communicantes_n185_octobre_2025.pdf",
+      "sha256": "64f06cb761a5293514f2d51b157f41e0b67df3d66b2e3728dfd568b7cba447ac",
+      "locus": "p. 3, Chronique de la communauté, 7 September 2025"
+    },
+    {
+      "url": "https://www.communicantes.fr/horairescomplets.html",
+      "sha256": "354b911ac5c621a5e8dabe04a0b890276159f8143357c141369b9e3dec39408c",
+      "locus": "Sunday and holy day entries in both timetables and the weekday footnote"
+    },
+    {
+      "url": "https://www.eglisesaintgeorges.com/horaires/",
+      "sha256": "29b29aa2833a014593f56796dd3e5fe57d1e918a3e2b6c8247b17926fe2e0927",
+      "locus": "Horaires des messes 2023 / 2024, Dimanche et fêtes and Samedi"
+    },
+    {
+      "url": "https://www.eglisesaintgeorges.com/?p=7785",
+      "sha256": "2738e68b5862a902d65aa05eec48f53c5674674f849463d78058de8d4337f259",
+      "locus": "Annonces hebdomadaires, Sunday 20 and Saturday 26 December 2026"
+    },
+    {
+      "url": "http://servidimaria.net/sitoosm/it/storia/fontiI.pdf",
+      "sha256": "e07a19927ed07ac0896354e35ef37fd8cf4292dbb7071d3eae38e8e66f2d2547",
+      "locus": "Introduction p. 103, edition p. 108 and chapters I–II, pp. 109–111 (PDF pp. 52, 55–56)"
+    },
+    {
+      "url": "https://books.google.com/books?id=RNlhAAAAcAAJ&pg=PA265",
+      "sha256": "3a0e3af5c87d8b21345e134af80609cdc1fb7032c87d90cc2f33f6d587591d51",
+      "locus": "Centuria V, book IV, chapter XIII, p. 265, lower left to upper right, including the decree of 15 September 1668"
+    },
+    {
+      "url": "https://books.google.com/books?id=RNlhAAAAcAAJ&pg=PA286",
+      "sha256": "2069dfa701c14743d264ded4c062ef0549c803cf6b45d0ba69b2d11bb2e12200",
+      "locus": "Centuria V, book V, chapter I, p. 286, lower left and right columns"
+    },
+    {
+      "url": "https://books.google.com/books?id=RNlhAAAAcAAJ&pg=PA287",
+      "sha256": "2edfd2bd2a954dec6d2f5edf6b78e6bef23b8b710ac28fe7149da83abb4c1bfe",
+      "locus": "Book V, chapter I, p. 287, first column, decree of 6 May and papal assent of 17 May 1673"
+    },
+    {
+      "url": "http://servidimaria.net/sitoosm/it/testi-osm/documenti-osm/letgene/01.pdf",
+      "sha256": "34ffed42f8f5460418af3f855f764778f43e2d7a7444725679e9d1927932f1e3",
+      "locus": "§4, PDF p. 2 and notes 2–6, PDF p. 10"
+    },
+    {
+      "url": "https://www.estudiosminimos.eu/doc/Protoreglaencastellano.pdf",
+      "sha256": "a40e7705c593b3d5009ee6f933bd1ca73b01661e96a1f31ce1c883529b2ca4d1",
+      "locus": "Introduction p. 2, rule p. 5 (ff. 3v–4r), p. 14 (ff. 15v–16r), sacristan pp. 24–25 (ff. 27v–28v)"
+    },
+    {
+      "url": "https://www.santuariopaola.it/nuovo/index.php?Itemid=229&catid=2&id=18%3Ala-regola-dei-frati&option=com_content&view=article",
+      "sha256": "12d7f4f75e27a3c31e358437d7f9a2742a86ab3e71d0206f30418ba4b83223c1",
+      "locus": "Chapters I §1 and IV §§12–15 and 18"
+    },
+    {
+      "url": "https://www.santuariopaola.it/nuovo/index.php?Itemid=150&id=17&option=com_content&view=article",
+      "sha256": "a7f7f8834f07b1ab82b643fc94d50757c29860c28f867e092070ce38d4b89937",
+      "locus": "Final paragraph on the fourth rule, 28 July 1506"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.505/Pal.lat.505_0006_fa_0001v.jp2/full/1400,/0/default.jpg",
+      "sha256": "b5eaf7dd82e9eebb19fc5459971cca27715cb103c7905039f4ca638ce6df7272",
+      "locus": "Canvas 6, f. 1va–b, first Sunday of Advent"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.505/Pal.lat.505_0648_fa_0321v.jp2/full/1400,/0/default.jpg",
+      "sha256": "c65e42f9d71ce0516b5c6f04af805767d39733dd5397fae8384754996866bc40",
+      "locus": "Canvas 648, f. 321va, opening chants and smaller additions, and 321vb, introit and collect"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.505/Pal.lat.505_0649_fa_0322r.jp2/full/1400,/0/default.jpg",
+      "sha256": "d77745cc77e419b10aa70e21e1fae3ffd26a5ef27c50e6d22b6c0652e1ad019e",
+      "locus": "Canvas 649, f. 322ra–b, gradual to the preface heading"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.505/Pal.lat.505_0650_fa_0322v.jp2/full/1400,/0/default.jpg",
+      "sha256": "26741fe83046da108f75e571bd6b32ae71886a4b064e9678982647f5e14b4e2b",
+      "locus": "Canvas 650, f. 322v, upper three prayers and lower left column"
+    }
+  ]
+}

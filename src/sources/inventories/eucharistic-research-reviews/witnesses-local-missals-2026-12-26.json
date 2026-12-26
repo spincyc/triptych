@@ -1,0 +1,704 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "witnesses-local-missals-2026-12-26",
+  "title": "Iberian and Italian books and an American lay missal",
+  "lane": "local-missals",
+  "side": "western",
+  "checked_on": "2026-12-26",
+  "reviewed_on": "2026-12-26",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/italian-local-round2.json",
+  "coverage_rows": [
+    "iberian-index-gap",
+    "roman-lay-latin-comparison",
+    "italian-aquileia",
+    "italian-benevento"
+  ],
+  "baseline": "6ff183ece4",
+  "assessment": {
+    "narrowed": 8
+  },
+  "scope": "This review lists only questions advanced since the baseline. A dossier can contribute a new reading without retiring a question. A narrowed question retains a specific unresolved part. Closed refers to the named question alone.",
+  "uses": [
+    {
+      "use": "Italian local Eucharistic book witnesses: Aquileia, Aosta, Benevento and Messina, with Padua, Monza and Ravenna gaps",
+      "inventory": "src/sources/inventories/eucharistic-stages/italian-local-round2.json",
+      "dispositions": [
+        {
+          "gap": "italian-local-round2:aquileia-collation",
+          "status": "narrowed",
+          "finding": "The 1519 colophon, Canon and Communion are readable. Its Fiat commixtio and Domine Iesu Christe differ from 1494. The first Sunday after Pentecost was checked in three books. The Pentius Canon remains unlocated.",
+          "period_at_baseline": "before 1494 through 1519",
+          "question_at_baseline": "The text and authority of the identified printings beyond the title, preface, calendar and colophon (the colophons of Ratdolt 1494 and Pentius/Oswald 1517 have now been read); the separate edition of 1517 by Liechtenstein and the printings of Giunta 1508 and of 1519 themselves; the relation to earlier manuscripts; and local use. The Canon of 1494 (ff. XXII–XXIIII) has now been read: its Communicantes and Libera nos have the Roman lists of saints. The Canon of the BSB copy of 1517 was not found on images 252–315, so the two could not be compared.",
+          "remaining": "The manuscript predecessors and local authority, the Giunta 1508 and Liechtenstein 1517 readings, the Canon of the Pentius edition and the unsampled propers and sanctoral."
+        },
+        {
+          "gap": "italian-local-round2:benevento-identity",
+          "status": "narrowed",
+          "finding": "VI.33 contains distinct Holy Thursday and Vigil forms of the Canon. Marginal changes and later repairs attest continued use. The history of VI.29 and the dates of the changed directions remain open.",
+          "period_at_baseline": "eleventh–twelfth centuries",
+          "question_at_baseline": "The date of VI.29 from the book itself, its texts and where it was used; a word-for-word comparison of VI.33 with its facsimile; and the actual use of either book. The critical facsimile of 1983, Paléographie musicale XX, now describes the date and contents of VI.33 and its probable origin among the Benedictines of Benevento.",
+          "remaining": "The text and dating of VI.29, full collation of VI.33, dates of its marginal directions and which communities followed them."
+        }
+      ]
+    },
+    {
+      "use": "Iberian and Cosenza local Missal witnesses, a Roman Latin lay-book comparison, and a deferred Albanian control",
+      "inventory": "src/sources/inventories/eucharistic-stages/residual-western-round3.json",
+      "dispositions": [
+        {
+          "gap": "residual-western-round3:barcelona-gaps",
+          "status": "narrowed",
+          "finding": "Barcelona Inc. 46-Fol., images 147–150, and 1-VI-35, images 415–424, give three different printed conclusions in the Canon, a response sign and a longer ending at Placeat. The rest of the surviving fragment and a diocesan mandate remain open.",
+          "period_at_baseline": "before and after the 1498 printing",
+          "question_at_baseline": "The title and colophon of the printing of 1498 (lost from the only copy online), earlier Mass books of Barcelona, a bishop's authority for either printing, and a comparison of the parts of the fragment of 1498 with the Lyon printing of 1521.",
+          "remaining": "An intact title and colophon for 1498, earlier exemplars, a local mandate for either printing and comparison of the remaining surviving propers."
+        },
+        {
+          "gap": "residual-western-round3:salamanca-gaps",
+          "status": "narrowed",
+          "finding": "BG/18686, PDF 5–6 and 605, identifies the printing and a diocesan instruction. The Requiem and concluding Gospel have been read. The earlier exemplar and implementation records remain to be found.",
+          "period_at_baseline": "before and after the 1533 printing",
+          "question_at_baseline": "The title page, the bishop's pages at the front, the colophon, the readings said to be corrected, and earlier or later books.",
+          "remaining": "Which prayers or instructions changed from an earlier Salamanca exemplar, when the order took effect and what priests actually used."
+        },
+        {
+          "gap": "residual-western-round3:seville-gaps",
+          "status": "narrowed",
+          "finding": "The 1507 readings in Analecta Hymnica 37 and the 1565 rule on PDF 29 establish the shorter Assumption sequence and a restriction affecting five other feasts. The bishop’s underlying order and first dates remain open.",
+          "period_at_baseline": "before and after the 1565 printing",
+          "question_at_baseline": "A named predecessor Seville missal, exact corrected Mass readings, the full text of Valdés's order and implementation evidence.",
+          "remaining": "Direct verification of the whole 1507 book, intermediate printings, the text of Valdés’s order and parish reception."
+        },
+        {
+          "gap": "residual-western-round3:toledo-gaps",
+          "status": "narrowed",
+          "finding": "The Toledo title, printer’s address and appended directions are legible at PP5–6 and PT16–36. Requiescant precedes Placeat, the reverse of the Salamanca rubric. The advertised additions still require comparison with an earlier Toledo book.",
+          "period_at_baseline": "before and after the 1551 printing",
+          "question_at_baseline": "The title and the pages with the rites added at the end; the Masses of saints that were added; the local authorization; and an earlier Toledo book of the Roman type.",
+          "remaining": "The names and texts of the Masses of saints described as additions, an earlier Roman-type Toledo witness, an independent act of authorization and the extent of reception."
+        },
+        {
+          "gap": "residual-western-round3:cummiskey-gaps",
+          "status": "narrowed",
+          "finding": "Four passages now have a contemporary comparison. The altar edition of 1862 is too late to have served as the exemplar for the 1861 lay edition.",
+          "period_at_baseline": "1861 comparison horizon",
+          "question_at_baseline": "The Roman altar book behind the Latin columns; a new reading of the remaining lines against the identified scan; and a comparison of the parts with a Roman altar Missal whose edition is known.",
+          "remaining": "The Roman altar exemplar behind the 1861 Latin columns and the remaining unverified lines."
+        },
+        {
+          "gap": "residual-western-round3:buzuku-deferred",
+          "status": "narrowed",
+          "finding": "Photographic copies of two pages and a comparison with the Latin Mass for Apollinaris establish the order of the prayers. Neither the Vatican original nor the precise Latin exemplar or local permission has been established.",
+          "period_at_baseline": "1554–1555 and later reception",
+          "question_at_baseline": "A comparison of the incomplete Vatican original or an authorized facsimile, its Mass texts and Latin sources, a permission of the time and its actual use at Mass.",
+          "remaining": "The relation of the Shkodër photographic copies to the Vatican volume, its remaining prayers, direct Latin exemplar, contemporary permission and record of celebration."
+        }
+      ]
+    }
+  ],
+  "searches": [
+    "Memòria Digital de Catalunya, Biblioteca de Catalunya Inc. 46-Fol. and 1-VI-35, and USUARIUM entries for Barcelona, Salamanca and Toledo. Checked the scans independently of the index numbering.",
+    "USAL GREDOS handle 10366/19485, BG/18686. Google Books Toledo SJ L 013/14, title, dedication and appendix.",
+    "Digitale Sammlungen bsb10202279, the Ljubljana 1494 facsimile and Gregorio de Gregoriis, September 1519. Searched the Lenten and post-Pentecost folios, separately numbered Canon and register. The sample excludes unidentified marginal additions.",
+    "Checked an already acquired facsimile against printed introduction and reading and chant tables. No additional sources or downloads.",
+    "Missale Hispalense, Hyspalensis and divinorum, BNE R/4304, BL, Brera and Colombina, pre-1565. The references in the closing paragraph of Ruiz Jiménez led to the critical collation by Blume.",
+    "Web search for digitized Missale Romanum altar editions near 1861, including Mechlin and Pustet. Internet Archive title and year search from 1840 to 1880.",
+    "Two larger alternative downloads timed out and were not used. The independent complete 1862 PDF on missale-romanum-1862 was read from page images.",
+    "Buzuku Meshari 1555 scan facsimile Eqrem Çabej, BKSH catalogue, Shkodër item 513, Vatican R.G. Liturgia III 194, Latin sources in Italian and Albanian.",
+    "Followed Shkodër viewer through its public manifest to the run of sanctoral texts containing Apollinaris. Compared the two pages against TITUS 125."
+  ],
+  "versions": [
+    {
+      "id": "italian-local-round2:italian-aquileia-1494",
+      "label": "1494 Aquileian Missal print",
+      "date_label": "23 December 1494 printing completion, original colophon",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Aquileiense, 1494 facsimile"
+    },
+    {
+      "id": "italian-local-round2:italian-aquileia-1517",
+      "label": "1517 Aquileian Missal print",
+      "date_label": "16 September 1517 printing completion, original colophon",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Aquileiense, Venice: Pentius for Oswald 1517, BSB Res/4 Liturg. 393"
+    },
+    {
+      "id": "italian-local-round2:italian-aquileia-1519",
+      "label": "1519 Aquileian Missal print",
+      "date_label": "15 September 1519, colophon",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Aquileyensis Ecclesie, ICCU CNCE002271"
+    },
+    {
+      "id": "italian-local-round2:italian-benevento-vi33",
+      "label": "Benevento VI.33 notated Missal",
+      "date_label": "1000–1025 manuscript dating, approximate",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Benevento Chapter Library Cod. VI.33"
+    },
+    {
+      "id": "residual-western-round3:barcelona1498",
+      "label": "1498 Barcelona Missal fragment",
+      "date_label": "1498 printing, catalogue date",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Barcinonense, Biblioteca de Catalunya Inc. 46-Fol."
+    },
+    {
+      "id": "residual-western-round3:barcelona1521",
+      "label": "1521 Barcelona Missal printed at Lyon",
+      "date_label": "29 April 1521 printing (colophon read)",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale secundum usum almae sedis sanctae Crucis Barcinone, Lyon 1521; Biblioteca de Catalunya 1-VI-35"
+    },
+    {
+      "id": "residual-western-round3:salamanca1533",
+      "label": "1533 Salamanca Missal print",
+      "date_label": "22 April 1533, colophon (X Kal. Mai.)",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Salmanticense, BU Salamanca BG/18686"
+    },
+    {
+      "id": "residual-western-round3:toledo1551",
+      "label": "1551 Roman-type Toledo Missal print",
+      "date_label": "1551 title, 1550 final colophon",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Toletanum, BM Lyon SJ L 013/14"
+    },
+    {
+      "id": "residual-western-round3:seville1507",
+      "label": "The Seville sequences in Cromberger’s missal",
+      "date_label": "1507 printing as collated by Blume",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Hispalense, Seville 1507, Casanatense parchment copy, via Analecta Hymnica 37"
+    },
+    {
+      "id": "residual-western-round3:seville1565",
+      "label": "1565 Seville Missal print",
+      "date_label": "17 August 1565 printing (colophon read)",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Hispalense, BU Sevilla A Res. 10/1/06"
+    },
+    {
+      "id": "residual-western-round3:cummiskey1861",
+      "label": "1861 Cummiskey lay-book Latin Ordinary",
+      "date_label": "1861 lay-book publication",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Cummiskey 1861 Philadelphia first revised lay missal"
+    }
+  ],
+  "placements": [
+    {
+      "transition": "italian-local-round2:aquileia-1517-to-1519",
+      "from_stage": "italian-local-round2:italian-aquileia-1517",
+      "to_stage": "italian-local-round2:italian-aquileia-1519",
+      "change_count": 1
+    },
+    {
+      "transition": "italian-local-round2:aquileia-1494-to-1519-communion",
+      "from_stage": "italian-local-round2:italian-aquileia-1494",
+      "to_stage": "italian-local-round2:italian-aquileia-1519",
+      "change_count": 2
+    },
+    {
+      "transition": "residual-western-round3:barcelona-1498-to-1521",
+      "from_stage": "residual-western-round3:barcelona1498",
+      "to_stage": "residual-western-round3:barcelona1521",
+      "change_count": 5
+    },
+    {
+      "transition": "residual-western-round3:salamanca-toledo-requiem",
+      "from_stage": "residual-western-round3:salamanca1533",
+      "to_stage": "residual-western-round3:toledo1551",
+      "change_count": 1
+    },
+    {
+      "transition": "residual-western-round3:seville-1507-to-1565",
+      "from_stage": "residual-western-round3:seville1507",
+      "to_stage": "residual-western-round3:seville1565",
+      "change_count": 6
+    }
+  ],
+  "review_files": {
+    "packet_sha256": "2552a2e1ea277a1b93c8aac23b061480a884a08e57943d7185e61729ea6711f9",
+    "assessment_sha256": "368697b6abb04cd64e025276b26715301fe7af3f9d68d6f6a44f101377ef3d96",
+    "cold_review_sha256": "92d54937175d0e16e013ea73ea2d678262be67f1ef3779470da42fc1c9fde2be",
+    "benevento_evidence_sha256": "b77a05503f73cc5214e7e49a57a3c4fe2f860c3c669babe53c5bdd5eaa480c99",
+    "benevento_review_sha256": "0ef8e1c87b6fe936e1df1c818d079c775969467b69ea2b6a54c67fda5f8e7591",
+    "seville_evidence_sha256": "13cb1a994df647fb22f6b9696c5ee900ed5a182e7c4d76dce52f8ea5a2275a46",
+    "seville_review_sha256": "c17426d71f5aa7644bc0808549096fe03e95ac7ecbafe4fea9e43dac02762439",
+    "cummiskey_evidence_sha256": "2581410c20982507508da3492ad569d4dd07b3c49fa3c0a9d2d30960e673a8bd",
+    "cummiskey_review_sha256": "aa95f5ee99ba9a4447afd4a3a78652eae1dc0c1a34a414d8ad0a956fae76ed2b",
+    "buzuku_evidence_sha256": "2d3589a49eff49f7fe69e8231312f3fc135aa5f9ddb1695397c475ff236eda6c",
+    "buzuku_review_sha256": "db218e7c66a38cab67709fb1ef0abb9ba1de91353fcd35b8f330bf249eb42616"
+  },
+  "independent_review": "The reviewer confirmed the three Barcelona Amens and the response sign. Rechecking the images eliminated a proposed difference in the pronoun at Communion. The correction also distinguishes the printed and large-script parts of the Salamanca copy. The Toledo prayer follows three strikes of the breast. A second reading confirms the two Aquileian Communion variants, the restricted list in Seville and the Mass credited to Cuenca. The Benevento rubric is attributed to the editor where the plate is faint. The Pustet date and the lay book’s shorter Suscipiat were checked separately.",
+  "unexamined": "For open and narrowed questions, the matching gap in the named inventory gives the remaining range, required evidence and next source. No negative conclusion about an entire tradition follows from an inaccessible book.",
+  "storage": "Retain references, selected findings and hashes. No external page image or scan is reproduced here. Files with the same digest are a single acquisition even when used in more than one comparison.",
+  "acquisitions": [
+    {
+      "url": "https://mdc.csuc.cat/iiif/2/incunableBC:14794/full/960,/0/default.jpg",
+      "sha256": "eb08b19203b1150c4fbcdbf77bc8b1fbc1da93ea0905acde4d2cebe86dfdf56f",
+      "locus": "Barcelona Inc. 46-Fol., Canon and Communion, image 147"
+    },
+    {
+      "url": "https://mdc.csuc.cat/iiif/2/incunableBC:14795/full/960,/0/default.jpg",
+      "sha256": "b4e6fbb4faed16caa16c913aafe8a757c9cc8cf3a9a09572f5fb5097cab6bfbf",
+      "locus": "Barcelona Inc. 46-Fol., Canon and Communion, image 148"
+    },
+    {
+      "url": "https://mdc.csuc.cat/iiif/2/incunableBC:14796/full/960,/0/default.jpg",
+      "sha256": "d8645d36152347cb060418b2626147e1a96a7cf65333afdb1ec602ea67ae8d12",
+      "locus": "Barcelona Inc. 46-Fol., Canon and Communion, image 149"
+    },
+    {
+      "url": "https://mdc.csuc.cat/iiif/2/incunableBC:14797/full/960,/0/default.jpg",
+      "sha256": "67553a6552c336cf3b51fd9569cba271572f9c23c21208586a4a28312d297c26",
+      "locus": "Barcelona Inc. 46-Fol., Canon and Communion, image 150"
+    },
+    {
+      "url": "https://mdc.csuc.cat/iiif/2/llibimps16:272827/full/960,/0/default.jpg",
+      "sha256": "983d2b4a4fa14dc358f1b88aa6b01231ad7ab3623d7adc21ca4cc9a23b1e9f2f",
+      "locus": "Barcelona 1-VI-35, Canon and Communion, image 415"
+    },
+    {
+      "url": "https://mdc.csuc.cat/iiif/2/llibimps16:272828/full/960,/0/default.jpg",
+      "sha256": "a9b17385e7340e40839f63fe66994dc7d14991b2f48bdaca0f257f0aa1030d82",
+      "locus": "Barcelona 1-VI-35, Canon and Communion, image 416"
+    },
+    {
+      "url": "https://mdc.csuc.cat/iiif/2/llibimps16:272829/full/960,/0/default.jpg",
+      "sha256": "fe32b894cf6308b027d4a48da93c55b9292899cc4137e082b40d32e0e141e27e",
+      "locus": "Barcelona 1-VI-35, Canon and Communion, image 417"
+    },
+    {
+      "url": "https://mdc.csuc.cat/iiif/2/llibimps16:272830/full/960,/0/default.jpg",
+      "sha256": "9f1a1d61823142e392f664a477983f21e5cb88ee4181500de11e491048ed5cf8",
+      "locus": "Barcelona 1-VI-35, Canon and Communion, image 418"
+    },
+    {
+      "url": "https://mdc.csuc.cat/iiif/2/llibimps16:272831/full/960,/0/default.jpg",
+      "sha256": "db03bfdce308f3ffef1b1ff75977ca3b6af5b9e56f4c82ea336b1f8221556f9f",
+      "locus": "Barcelona 1-VI-35, Canon and Communion, image 419"
+    },
+    {
+      "url": "https://mdc.csuc.cat/iiif/2/llibimps16:272832/full/960,/0/default.jpg",
+      "sha256": "62077bb99d0b1f8d90e9461011543c72f369f9f2fce4ba89d5c1c03bd529c5ad",
+      "locus": "Barcelona 1-VI-35, Canon and Communion, image 420"
+    },
+    {
+      "url": "https://mdc.csuc.cat/iiif/2/llibimps16:272833/full/960,/0/default.jpg",
+      "sha256": "814bbc06c21031b1bd62e6aec0cb7f9bb85b1c425f6b266898da3b463f2183c6",
+      "locus": "Barcelona 1-VI-35, Canon and Communion, image 421"
+    },
+    {
+      "url": "https://mdc.csuc.cat/iiif/2/llibimps16:272834/full/960,/0/default.jpg",
+      "sha256": "fdfd42b04d6e27a2a4959b6e0d11adb34e651c0137562954508319eb9cf53b76",
+      "locus": "Barcelona 1-VI-35, Canon and Communion, image 422"
+    },
+    {
+      "url": "https://mdc.csuc.cat/iiif/2/llibimps16:272835/full/960,/0/default.jpg",
+      "sha256": "f190ff4d5d5b24109d89430d7e33c1e314b9bc27144b091c8ffb446d6adcf1b1",
+      "locus": "Barcelona 1-VI-35, Canon and Communion, image 423"
+    },
+    {
+      "url": "https://mdc.csuc.cat/iiif/2/llibimps16:272836/full/960,/0/default.jpg",
+      "sha256": "ad0aec65df948497e7a95543fbba43033b5e4c8cdde652835760d62fd3407da5",
+      "locus": "Barcelona 1-VI-35, Canon and Communion, image 424"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10202279_00099/full/960,/0/default.jpg",
+      "sha256": "6fcaa974b3ff3a1e2b4a004e4dbd4b29bfceff69c39e5c88ae636859f6bcd481",
+      "locus": "Munich BSB Res/4 Liturg. 393, Lenten Thursday and first Sunday after Pentecost, image 99"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10202279_00101/full/960,/0/default.jpg",
+      "sha256": "d65fb11da94ee8b82ba1f46534eacecacb764c75fe4a494a12a574deeb3f4eb5",
+      "locus": "Munich BSB Res/4 Liturg. 393, Lenten Thursday and first Sunday after Pentecost, image 101"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10202279_00102/full/960,/0/default.jpg",
+      "sha256": "08fc065262470eb0de6b76e1bfaba30682a3c5c35cca2c34f551305ed57613e2",
+      "locus": "Munich BSB Res/4 Liturg. 393, Lenten Thursday and first Sunday after Pentecost, image 102"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10202279_00103/full/960,/0/default.jpg",
+      "sha256": "47ced331eb467b1204519697f7ff69a83e8d5cb96d2213e6f3449cc1f7bbbddc",
+      "locus": "Munich BSB Res/4 Liturg. 393, Lenten Thursday and first Sunday after Pentecost, image 103"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10202279_00293/full/960,/0/default.jpg",
+      "sha256": "b7358877d80e258b36e0e34ecd93a11d98a744594af440b5a1be873e9ddd51d0",
+      "locus": "Munich BSB Res/4 Liturg. 393, Lenten Thursday and first Sunday after Pentecost, image 293"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10202279_00294/full/960,/0/default.jpg",
+      "sha256": "383b650e051d69e485190a6b65c5d6c0ca9166aa8b978df6e09b9d190f343743",
+      "locus": "Munich BSB Res/4 Liturg. 393, Lenten Thursday and first Sunday after Pentecost, image 294"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10202279_00295/full/960,/0/default.jpg",
+      "sha256": "e063ba5a2664fcd828357430e8c8befe46f9b1a6f8eeaa52340022ef602ccd7e",
+      "locus": "Munich BSB Res/4 Liturg. 393, Lenten Thursday and first Sunday after Pentecost, image 295"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10202279_00296/full/960,/0/default.jpg",
+      "sha256": "090b44583ee266f4f523bfc7c31b01baa80a6276d75411ad268bfc0ede4d09ef",
+      "locus": "Munich BSB Res/4 Liturg. 393, Lenten Thursday and first Sunday after Pentecost, image 296"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10202279_00297/full/960,/0/default.jpg",
+      "sha256": "3536a59d834535f4c07b0ddaa0c89752582070ef4327404b27bc9a5d3540a7f7",
+      "locus": "Munich BSB Res/4 Liturg. 393, Lenten Thursday and first Sunday after Pentecost, image 297"
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PP5",
+      "sha256": "da3fae10a223621b9f0b1592c02c489963e82845e170986e528abfe73631d5fa",
+      "locus": "Lyon 1551 Toledo book, page image PP5"
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PP6",
+      "sha256": "f8cfbe1e532d2b272001ffaec1cf6b279efda223701e0f3a8e5faccede900165",
+      "locus": "Lyon 1551 Toledo book, page image PP6"
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PR139",
+      "sha256": "913ac56fb426a9b1cd03b7637035fd06477f6cf6d618f817e237ba57afd4a40f",
+      "locus": "Lyon 1551 Toledo book, page image PR139"
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PT16",
+      "sha256": "7b9ed84283e57211dd48352b7f52901de05f536492905b2bb3018d090963a6ed",
+      "locus": "Lyon 1551 Toledo book, page image PT16"
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PT18",
+      "sha256": "650cd85f395a51b2311b0a5af7e7684af60d2ea689775285a14857a50e539190",
+      "locus": "Lyon 1551 Toledo book, page image PT18"
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PT29",
+      "sha256": "bd61e06e9a8f22999257285c4441ccda373b65c152c4d130b2678ed3c8a314f4",
+      "locus": "Lyon 1551 Toledo book, page image PT29"
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PT30",
+      "sha256": "e48fa074141c3a72ac775834f7524fa84522975300ff5f3d57811e20bd7edb76",
+      "locus": "Lyon 1551 Toledo book, page image PT30"
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PT31",
+      "sha256": "c4719bcfbb093d987b8ca39e741b2b9919c6dc6f4f98a0ac94325cd2e982a850",
+      "locus": "Lyon 1551 Toledo book, page image PT31"
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PT35",
+      "sha256": "bb0e3dbdab597b3287197cd63236990db2d913eb1659ba678b4f23832f7d10dd",
+      "locus": "Lyon 1551 Toledo book, page image PT35"
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PT36",
+      "sha256": "017f08db180809048cccc0b59fd466c540e9fad7be222f66c56d8be9414e6e65",
+      "locus": "Lyon 1551 Toledo book, page image PT36"
+    },
+    {
+      "url": "https://books.google.com/books?id=P1a87O1gl-EC&pg=PA47",
+      "sha256": "ccec084a79cb25fa7cf8ec70ba2681e8716c7659058d9fca4f1c7326debb6e7f",
+      "locus": "Venice 1519 Aquileian book, page image PA47"
+    },
+    {
+      "url": "https://books.google.com/books?id=P1a87O1gl-EC&pg=PA154",
+      "sha256": "d72b7b25ca8d5a0697b568a724f21459640211fb7ce31d71fa8ad87ac0e523a2",
+      "locus": "Venice 1519 Aquileian book, page image PA154"
+    },
+    {
+      "url": "https://books.google.com/books?id=P1a87O1gl-EC&pg=PA154-IA1",
+      "sha256": "675be06d32820601933df2c9baf19ff91518bc261c22846bac0121c30419e3c8",
+      "locus": "Venice 1519 Aquileian book, page image PA154-IA1"
+    },
+    {
+      "url": "https://books.google.com/books?id=P1a87O1gl-EC&pg=PA155",
+      "sha256": "6af36e9c0f863b08c452b7754a12e7926ebcbfd0541beec8b5ac474b62fc5047",
+      "locus": "Venice 1519 Aquileian book, page image PA155"
+    },
+    {
+      "url": "https://books.google.com/books?id=P1a87O1gl-EC&pg=PA155-IA1",
+      "sha256": "302e2308786b0cb272811ca55f2cfbb9713c38d7079167ec2900fe92d19a14bd",
+      "locus": "Venice 1519 Aquileian book, page image PA155-IA1"
+    },
+    {
+      "url": "https://books.google.com/books?id=P1a87O1gl-EC&pg=PA156",
+      "sha256": "b4d84d831331fd13a87c53489b28aafdf8d00eca8e79013e2188879abe03901f",
+      "locus": "Venice 1519 Aquileian book, page image PA156"
+    },
+    {
+      "url": "https://books.google.com/books?id=P1a87O1gl-EC&pg=PA156-IA1",
+      "sha256": "e18b04cf7065e0df7fc9bca7691b589bd364cfcc7feff43816d51004c6c59424",
+      "locus": "Venice 1519 Aquileian book, page image PA156-IA1"
+    },
+    {
+      "url": "https://books.google.com/books?id=P1a87O1gl-EC&pg=PA157",
+      "sha256": "c7e6c28a868dcd0d708cf7fc8b9fcd4209aedd87ad7e65cec691d3d728dc4da5",
+      "locus": "Venice 1519 Aquileian book, page image PA157"
+    },
+    {
+      "url": "https://books.google.com/books?id=P1a87O1gl-EC&pg=PA157-IA1",
+      "sha256": "f58642d88fe2240abc95b5ffedc0c0d805b2dc429f24dc8f92985dd721685d7c",
+      "locus": "Venice 1519 Aquileian book, page image PA157-IA1"
+    },
+    {
+      "url": "https://books.google.com/books?id=P1a87O1gl-EC&pg=PT39",
+      "sha256": "6474bd49495b4a6d9f6edbf9286b48787b1865359a566f4e70d65d81aa310c2c",
+      "locus": "Venice 1519 Aquileian book, page image PT39"
+    },
+    {
+      "url": "https://archive.org/download/missale-aquileiense-1494/Missale%20Aquileiense%20-%201494.pdf",
+      "sha256": "11c9f767c680d75f883dbf8b282a29cf042b60dcb0c36d68fc18077175862c7b",
+      "locus": "Ratdolt 1494, Ljubljana, PDF 277–285, 287–288 and 521."
+    },
+    {
+      "url": "https://gredos.usal.es/bitstreams/4d273462-6bb5-4217-8336-74af10c1c184/download",
+      "sha256": "f37d38ac8ef0129fdcc4d1328b3f2369a862e6e5febe068aeabd6d25f1b02d10",
+      "locus": "Salamanca BG/18686, PDF 5–7, 355, 365, 367–369, 371–373, 605, 609."
+    },
+    {
+      "url": "https://archive.org/details/palographiemusic20macq",
+      "sha256": "dc78e15cd3b64b6283bffc929cf0a133016de22d73a284cf7b3cbaef123531c4",
+      "locus": "PM XX introductory pp. 14*–17*, 19* (PDF 18–21, 23), tables 28*, 33*–37*, 49*–51*, 53*–54* (PDF 32, 37–41, 53–55, 57–58), folios 63r–66v (PDF 197–204), 68v–72v (PDF 208–216), 79r–82r (PDF 229–235) and 128r–129r (PDF 327–329). See also p. 18* and lower margins ff. 8v–9r (PDF 22, 88–89)."
+    },
+    {
+      "url": "https://archive.org/download/analectahymnicam37drev/analectahymnicam37drev.pdf",
+      "sha256": "b530064df1d845ceef144d8ed27d53c9d24e92ab9e565a3377cf5db50c211b7f",
+      "locus": "Clemens Blume and Guido Maria Dreves, Analecta Hymnica Medii Aevi 37, Sequentiae ineditae, Leipzig 1901, title PDF 6, Blume preface pp. 8–10, nos. 14, 64, 65, 236, 279, 329, printed pp. 24, 67–68, 208, 244 and 285, PDF 12–14, 28, 71–72, 212, 248 and 289."
+    },
+    {
+      "url": "https://archive.org/download/ARes10106/ARes10106.pdf",
+      "sha256": "192d2e12f71990c429d00831a449d70d850b66b7e380cc4d60fb467435034078",
+      "locus": "Seville 1565, BU Sevilla A Res. 10/1/06, PDF 13–16, 493–496, 508–510, 523–524, 528–529, 532–533 and 680. Also PDF 29, list of permitted sequences, 525, blessing of grapes, 626–628, votive Mass of the Name of Mary."
+    },
+    {
+      "url": "https://www.historicalsoundscapes.com/evento/849/sevilla",
+      "sha256": "e34c53f5a674872935181c62670ef7a4b400670e97f5ea972db45dc44ec6550a",
+      "locus": "Juan Ruiz Jiménez, Un misal hispalense impreso en Sevilla entre 1491 y 1498, article 849, final paragraph before bibliography. A lead to the 1507 print at the Casanatense and Blume."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7158/view",
+      "sha256": "91547475df51aa8417af5202e6ff002cdacb58b370bf5552227e5965d055b306",
+      "locus": "Catalogue identification, year and shelfmark only."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7159/view",
+      "sha256": "57cfacb0808f779868bcf5ad1460460d04d1dbca72ed4cb4ff11cf7be7953142",
+      "locus": "Catalogue identification, year and shelfmark only."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7160/view",
+      "sha256": "05b61f478b426d7a95777d45b8053760c86cf047e80a2936381f29ada6cb26c4",
+      "locus": "Catalogue identification, year and shelfmark only."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7161/view",
+      "sha256": "7b9e306fd6d5cc1b0f51f032eb5c96f03ed2b9a2d99f416a0fb81c3c8c71610b",
+      "locus": "Catalogue identification, year and shelfmark only."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7162/view",
+      "sha256": "cb3099552b07211037e86efc7c45dea5e94e9c1e11dff6abebf0993e348ff50d",
+      "locus": "Catalogue identification, year and shelfmark only."
+    },
+    {
+      "url": "https://archive.org/metadata/missale-romanum-1862",
+      "sha256": "e51e30606be136e9f20e42603a14b25f1a3672f891c9f76a1f05be1b6924e338",
+      "locus": "Item identity and file list, original PDF size and MD5 verified."
+    },
+    {
+      "url": "https://archive.org/download/missale-romanum-1862/Missale_romanum_1862.pdf",
+      "sha256": "be449e6900b6584a17b070eced3cba1535649ec8850659f05ba1a136c8d42745",
+      "locus": "Title PDF 8. Ordo pp. 218–219 PDF 307–308. Common preface p. 253 PDF 342. Canon pp. [255]–264 PDF 344–353. End pp. 266–267 PDF 355–356."
+    },
+    {
+      "url": "https://archive.org/download/romanmissaltran00churgoog/romanmissaltran00churgoog.pdf",
+      "sha256": "85034c90d5cbfe891f4359fb2faff907d217dbd11a30458b55e4c48eae028898",
+      "locus": "Title, approbation, preface and introduction PDF 12–17. Offertory xxiv–xxvii, common preface xxviii, Canon xxxiii and xxxv–xlv, PDF 35–39, 44 and 46–56."
+    },
+    {
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/alban/buzuku/buzuk124.htm",
+      "sha256": "bab8ddecee336c74c7ebd4c809239f412b4762d9f68ebd4f27be9727fdab9c60",
+      "locus": "TITUS part 124, page marker 326, A 087v / B 097v at line 1, continuing through line 73 before part 125."
+    },
+    {
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/alban/buzuku/buzuk125.htm",
+      "sha256": "0ff4823bad0867856b74f87788e200b96cca457b527fc17831b886b705895244",
+      "locus": "TITUS part 125, lines 74–90, then p. 328, A 088r / B 098r, lines 1–48. Apollinaris occupies lines 74–90 and 1–27, James 28–48."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme01cath/missaleromanumme01cath.pdf",
+      "sha256": "c6e1420df4a5345c25cc4371ddc7c09f3dc3117a6d6b27ab2d77e9e1113cc5b2",
+      "locus": "Lippe, Missale Romanum Mediolani 1474, vol. I (1899), rendered PDF 389–390, printed pp. 355–356. On p. 355 lines 15–19 collect, 25–37 Gospel, 38–39 offertory. On p. 356 lines 1–7 Secret and Communion, 8–12 postcommunion and 13–40 James."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/items/show/513",
+      "sha256": "8f0579f3362d5fff8279633745cd33f08cf30ff6ea0ef9617e9e34315b651b11",
+      "locus": "Arkivat Shkoder item 513, description and subject, date and author. Describes the 1555 book in photocopies."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/archive/fullsize/a04d8d79d650aa7ddb3ba58f48e39a4b.jpg",
+      "sha256": "53fd9503c10f3220855d6dfed9b634235c62021b1c52ecc9556be90542520582",
+      "locus": "Item 513, displayed photographic image. Handwritten notes on missing leaves and pagination, including Vatican shelfmark at the head. No prayer leaf visible."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/deepzoom-viewer/index/show/filename/513",
+      "sha256": "223ec3a1db9e902ef5813b5b17b300b153e5df3abd68e3dc4d637372047e1d79",
+      "locus": "Shkodër item 513, digital viewer identifies digitized/513/513.js as the source of the pages."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/513.js",
+      "sha256": "0774225eb3c242ffa9992bce271de1a6d78365cc9dedefd604d9e54aa6f651b1",
+      "locus": "University of Shkodër, Arkivat Shkoder item 513. The sequence has 244 scans. Asset output-194 is order 195, output-195 order 196. These are viewer numbers, not printed foliation."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-194.xml",
+      "sha256": "d089c3b8af297051fffa2e4ff9db405aa64d14868cbdbbc5fcecdca870920a78",
+      "locus": "Order 195, output-194, lower right column after Mary Magdalene. Heading for Apollinaris and Oratio followed by Albanian collect, reference for the Epistle, Luke 22 and beginning of Gospel. TITUS part 125 lines 74–90."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-194_files/10/0_0.jpg",
+      "sha256": "f6d8d50e995e4b1330bedc8de34cc38bbe5b919c06b5ef044cf8857e9b303ddf",
+      "locus": "Shkodër item 513 output-194, level 10, tile 0,0. Order 195, output-194, lower right column after Mary Magdalene. Heading for Apollinaris and Oratio followed by Albanian collect, reference for the Epistle, Luke 22 and beginning of Gospel. TITUS part 125 lines 74–90."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-194_files/10/0_1.jpg",
+      "sha256": "c4db62df7bd45d0cfa35f13cad060a3ba0506b84a6288970c010040a9636fb43",
+      "locus": "Shkodër item 513 output-194, level 10, tile 0,1. Order 195, output-194, lower right column after Mary Magdalene. Heading for Apollinaris and Oratio followed by Albanian collect, reference for the Epistle, Luke 22 and beginning of Gospel. TITUS part 125 lines 74–90."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-194_files/10/0_2.jpg",
+      "sha256": "2b0460d6c82dfa5946cd8bd9df4199efbf7c6edca06a9def6b258a8d11db58f3",
+      "locus": "Shkodër item 513 output-194, level 10, tile 0,2. Order 195, output-194, lower right column after Mary Magdalene. Heading for Apollinaris and Oratio followed by Albanian collect, reference for the Epistle, Luke 22 and beginning of Gospel. TITUS part 125 lines 74–90."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-194_files/10/0_3.jpg",
+      "sha256": "b0ac55ba38290df7e8be7e02e305085d7264073931e607a012784d0d624803bd",
+      "locus": "Shkodër item 513 output-194, level 10, tile 0,3. Order 195, output-194, lower right column after Mary Magdalene. Heading for Apollinaris and Oratio followed by Albanian collect, reference for the Epistle, Luke 22 and beginning of Gospel. TITUS part 125 lines 74–90."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-194_files/10/1_0.jpg",
+      "sha256": "3aaa4d0a77c7fa7a5e06d0ebdc9986011ed29a9781493d40db9562260be213d2",
+      "locus": "Shkodër item 513 output-194, level 10, tile 1,0. Order 195, output-194, lower right column after Mary Magdalene. Heading for Apollinaris and Oratio followed by Albanian collect, reference for the Epistle, Luke 22 and beginning of Gospel. TITUS part 125 lines 74–90."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-194_files/10/1_1.jpg",
+      "sha256": "97cadf257c3e5e8cf3c598ba3bc58b4e2f8a8cb0da2e66c31a5c4bf8f9a17c34",
+      "locus": "Shkodër item 513 output-194, level 10, tile 1,1. Order 195, output-194, lower right column after Mary Magdalene. Heading for Apollinaris and Oratio followed by Albanian collect, reference for the Epistle, Luke 22 and beginning of Gospel. TITUS part 125 lines 74–90."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-194_files/10/1_2.jpg",
+      "sha256": "9f3b54a3576860815f55a89732f2c275d468387f71a0bf9b9083af6448b652a2",
+      "locus": "Shkodër item 513 output-194, level 10, tile 1,2. Order 195, output-194, lower right column after Mary Magdalene. Heading for Apollinaris and Oratio followed by Albanian collect, reference for the Epistle, Luke 22 and beginning of Gospel. TITUS part 125 lines 74–90."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-194_files/10/1_3.jpg",
+      "sha256": "5cd78005ac6fb463ea2fde1985c538e2ce7d1cb39b5ee21b4149305d9d2b8248",
+      "locus": "Shkodër item 513 output-194, level 10, tile 1,3. Order 195, output-194, lower right column after Mary Magdalene. Heading for Apollinaris and Oratio followed by Albanian collect, reference for the Epistle, Luke 22 and beginning of Gospel. TITUS part 125 lines 74–90."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-194_files/10/2_0.jpg",
+      "sha256": "aa200c063729d3f8aa24d075d71427d856d7c623bff42e4eb4f51ac59dc79a0d",
+      "locus": "Shkodër item 513 output-194, level 10, tile 2,0. Order 195, output-194, lower right column after Mary Magdalene. Heading for Apollinaris and Oratio followed by Albanian collect, reference for the Epistle, Luke 22 and beginning of Gospel. TITUS part 125 lines 74–90."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-194_files/10/2_1.jpg",
+      "sha256": "ed743c29c746d507d47c80885dec501d465db1cf61fb09fff5ff4e8aa9f11892",
+      "locus": "Shkodër item 513 output-194, level 10, tile 2,1. Order 195, output-194, lower right column after Mary Magdalene. Heading for Apollinaris and Oratio followed by Albanian collect, reference for the Epistle, Luke 22 and beginning of Gospel. TITUS part 125 lines 74–90."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-194_files/10/2_2.jpg",
+      "sha256": "cd0aa1a0b430c6300ca7d08f30eb0a81c6cf0f14e52a0fa0e05030f29026f2a6",
+      "locus": "Shkodër item 513 output-194, level 10, tile 2,2. Order 195, output-194, lower right column after Mary Magdalene. Heading for Apollinaris and Oratio followed by Albanian collect, reference for the Epistle, Luke 22 and beginning of Gospel. TITUS part 125 lines 74–90."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-194_files/10/2_3.jpg",
+      "sha256": "7fd7d0914794221f4096819f857782b77d64222c7d724f795fd01cc561220042",
+      "locus": "Shkodër item 513 output-194, level 10, tile 2,3. Order 195, output-194, lower right column after Mary Magdalene. Heading for Apollinaris and Oratio followed by Albanian collect, reference for the Epistle, Luke 22 and beginning of Gospel. TITUS part 125 lines 74–90."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-195.xml",
+      "sha256": "f47ea166a3e1504faab2a4b9874f0b877ef57f457027d5e5effac4f954459c7b",
+      "locus": "Order 196, output-195, upper and middle left column. Gospel to the twelve tribes, Latin acclamation then Latin heading for the postcommunion and Albanian prayer naming Apollinaris, followed by James. TITUS part 125 p. 328 lines 1–28."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-195_files/10/0_0.jpg",
+      "sha256": "c6888c1f11c65946ef3ea846c08af6f1f68742d61c51ba00a56470f9059ae6e1",
+      "locus": "Shkodër item 513 output-195, level 10, tile 0,0. Order 196, output-195, upper and middle left column. Gospel to the twelve tribes, Latin acclamation then Latin heading for the postcommunion and Albanian prayer naming Apollinaris, followed by James. TITUS part 125 p. 328 lines 1–28."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-195_files/10/0_1.jpg",
+      "sha256": "ea712b2647dd8d75c70c319503472eef862a5a2031cd5dc5da09a4e389745ccf",
+      "locus": "Shkodër item 513 output-195, level 10, tile 0,1. Order 196, output-195, upper and middle left column. Gospel to the twelve tribes, Latin acclamation then Latin heading for the postcommunion and Albanian prayer naming Apollinaris, followed by James. TITUS part 125 p. 328 lines 1–28."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-195_files/10/0_2.jpg",
+      "sha256": "6495460cd7aed37bf336033c691d1c84bbe47016b5cce15a1eabd9a18035da37",
+      "locus": "Shkodër item 513 output-195, level 10, tile 0,2. Order 196, output-195, upper and middle left column. Gospel to the twelve tribes, Latin acclamation then Latin heading for the postcommunion and Albanian prayer naming Apollinaris, followed by James. TITUS part 125 p. 328 lines 1–28."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-195_files/10/0_3.jpg",
+      "sha256": "6e65811a805402a1ad7ecb9c1a3adae6b023bee13147cb359b8fb72dac7bb261",
+      "locus": "Shkodër item 513 output-195, level 10, tile 0,3. Order 196, output-195, upper and middle left column. Gospel to the twelve tribes, Latin acclamation then Latin heading for the postcommunion and Albanian prayer naming Apollinaris, followed by James. TITUS part 125 p. 328 lines 1–28."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-195_files/10/1_0.jpg",
+      "sha256": "827cb8809b01828ee6862e708133553a2e25b2dc16b24e119d58add8c74bfb8a",
+      "locus": "Shkodër item 513 output-195, level 10, tile 1,0. Order 196, output-195, upper and middle left column. Gospel to the twelve tribes, Latin acclamation then Latin heading for the postcommunion and Albanian prayer naming Apollinaris, followed by James. TITUS part 125 p. 328 lines 1–28."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-195_files/10/1_1.jpg",
+      "sha256": "9063e9cc391ab77605406a1c40aef118553326cefea275f3018e3d773a95789c",
+      "locus": "Shkodër item 513 output-195, level 10, tile 1,1. Order 196, output-195, upper and middle left column. Gospel to the twelve tribes, Latin acclamation then Latin heading for the postcommunion and Albanian prayer naming Apollinaris, followed by James. TITUS part 125 p. 328 lines 1–28."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-195_files/10/1_2.jpg",
+      "sha256": "c223d0feb75faa7b853389043f000f5a9374a13a898157219385c1623820cc25",
+      "locus": "Shkodër item 513 output-195, level 10, tile 1,2. Order 196, output-195, upper and middle left column. Gospel to the twelve tribes, Latin acclamation then Latin heading for the postcommunion and Albanian prayer naming Apollinaris, followed by James. TITUS part 125 p. 328 lines 1–28."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-195_files/10/1_3.jpg",
+      "sha256": "554c35af1d9de1185ea541ce82b05bd148cf28bbc75a8b36d2ddbcc5dce2569e",
+      "locus": "Shkodër item 513 output-195, level 10, tile 1,3. Order 196, output-195, upper and middle left column. Gospel to the twelve tribes, Latin acclamation then Latin heading for the postcommunion and Albanian prayer naming Apollinaris, followed by James. TITUS part 125 p. 328 lines 1–28."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-195_files/10/2_0.jpg",
+      "sha256": "884a84c194bd42231aa0a3f3664921dc0ed299e74031c264bdb4e70cf9342ce1",
+      "locus": "Shkodër item 513 output-195, level 10, tile 2,0. Order 196, output-195, upper and middle left column. Gospel to the twelve tribes, Latin acclamation then Latin heading for the postcommunion and Albanian prayer naming Apollinaris, followed by James. TITUS part 125 p. 328 lines 1–28."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-195_files/10/2_1.jpg",
+      "sha256": "8b2101378822dfc689a31cafe49735bf314602e270475e2b93e9a55b3d602326",
+      "locus": "Shkodër item 513 output-195, level 10, tile 2,1. Order 196, output-195, upper and middle left column. Gospel to the twelve tribes, Latin acclamation then Latin heading for the postcommunion and Albanian prayer naming Apollinaris, followed by James. TITUS part 125 p. 328 lines 1–28."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-195_files/10/2_2.jpg",
+      "sha256": "aefd03c52802926b7a6d88bc1e6fe5d68c23ffbdfe39b2fe951d945f6940754b",
+      "locus": "Shkodër item 513 output-195, level 10, tile 2,2. Order 196, output-195, upper and middle left column. Gospel to the twelve tribes, Latin acclamation then Latin heading for the postcommunion and Albanian prayer naming Apollinaris, followed by James. TITUS part 125 p. 328 lines 1–28."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-195_files/10/2_3.jpg",
+      "sha256": "b33d96e08db4e6522d75aa4c547f1bd023ef91ca69316ef5fa314229ba59a0d1",
+      "locus": "Shkodër item 513 output-195, level 10, tile 2,3. Order 196, output-195, upper and middle left column. Gospel to the twelve tribes, Latin acclamation then Latin heading for the postcommunion and Albanian prayer naming Apollinaris, followed by James. TITUS part 125 p. 328 lines 1–28."
+    }
+  ],
+  "related_dossiers": [
+    "languages-missions:buzuku-1555"
+  ]
+}

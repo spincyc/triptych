@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "witnesses-eastern-commentaries-2026-12-26",
+  "title": "East Syriac commentary, ancient Slavonic service books, a Greek hymn and an Armenian recognition",
+  "lane": "eastern-commentaries",
+  "side": "eastern",
+  "checked_on": "2026-12-26",
+  "reviewed_on": "2026-12-26",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/eastern-councils-2026-12.json",
+  "coverage_rows": [
+    "belarusian",
+    "croatia-serbia",
+    "ruthenian",
+    "slovak",
+    "ukrainian",
+    "armenian",
+    "maronite",
+    "chaldean"
+  ],
+  "baseline": "6ff183ece4",
+  "assessment": {
+    "narrowed": 3,
+    "closed": 1
+  },
+  "scope": "This review lists only questions advanced since the baseline. A dossier can contribute a new reading without retiring a question. A narrowed question retains a specific unresolved part. Closed refers to the named question alone.",
+  "uses": [
+    {
+      "use": "Councils of the Eastern Catholics on the Mass",
+      "inventory": "src/sources/inventories/eucharistic-stages/eastern-councils-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "eastern-councils-2026-12:gap-armenian-1911-acts",
+          "status": "narrowed",
+          "finding": "Apostolic Signatura, Prot. 4326/73 CG, p. 2 explicitly dates the recognition to 14 September 1913. The cited 1914 printing and original decree remain to be examined.",
+          "period_at_baseline": "1911–1914",
+          "question_at_baseline": "The printed acts were not opened. The day of Rome’s approval is given as 14 February and as 14 September 1913.",
+          "remaining": "The printed canons on the Mass and the original recognition decree of Propaganda Fide."
+        }
+      ]
+    },
+    {
+      "use": "How the Eastern Liturgies grew before the printed books",
+      "inventory": "src/sources/inventories/eucharistic-stages/eastern-origins-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "eastern-origins-2026-12:gap-third-hour-first-book",
+          "status": "narrowed",
+          "finding": "Afanasyeva p. 309 n. 8 identifies Vatopedi 135. The monastery dates it to 1389. This precedes the 1545 witness reported by de Meester. Earlier Greek orders and actual leaves remain to be checked.",
+          "period_at_baseline": "11th–16th century",
+          "question_at_baseline": "The first manuscript with the hymn of the third hour inside the great prayer.",
+          "remaining": "Whether any earlier surviving Greek manuscript places the third-hour hymn inside the anaphora before Vatopedi 135 of 1389."
+        },
+        {
+          "gap": "eastern-origins-2026-12:gap-kyiv-books",
+          "status": "narrowed",
+          "finding": "Zheltov no. 1 and note 1179, Orthodox Encyclopedia entry 154231. Probable Galician–Volhynian origin of Synodal 604, ordered contents and specific epiclesis responses. Exact locality and additional Kyiv and Belarusian witnesses remain open.",
+          "period_at_baseline": "11th–15th century",
+          "question_at_baseline": "Slavonic Mass books from Kyiv, Halych or Belarus before printing.",
+          "remaining": "Pre-print service books securely localized in Kyiv, Halych itself or Belarus, and the precise place of copying and early use of Synodal 604."
+        }
+      ]
+    },
+    {
+      "use": "Copts, Ethiopians, Chaldeans, Syrians and Malankara: customs of the Mass",
+      "inventory": "src/sources/inventories/eucharistic-stages/oriental-depth-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "oriental-depth-2026-12:gap-arbel-whole",
+          "status": "closed",
+          "finding": "Both volumes of Connolly’s Latin edition opened in the Toronto scans. The entire Mass tractate IV, chapters 1–30, vol. II pp. 5–87 was inspected on images. The dating and attribution remain provisional. This is not a full collation of the Syriac or a review of non-Eucharistic offices.",
+          "period_at_baseline": "945–990",
+          "question_at_baseline": "The whole text of the explanation of the services under the name of George of Arbel."
+        }
+      ]
+    }
+  ],
+  "searches": [
+    "Coptic missions of 1582 and 1595–1597, early Greek and Slavonic service books, acts of the Armenian synod under Pius X, Synodus Armenorum 1911 Propaganda Fide confirmation, George of Arbel, Expositio officiorum ecclesiae, Latin version of Connolly, third-hour troparion and Gemistos Vatopedi 135.",
+    "Archive title search returned Toronto scans expositioofficio01geor and expositioofficio02geor, distinct from later reprints. Their OCR is unreliable. Findings use visible printed pages.",
+    "Russian title and shelfmark searches for Afanasyeva, Zheltov and Synodal 604. Btrudy journal PDF and MNS manuscript collection failed certificate checks. Used the Azbyka text and the Orthodox Encyclopedia instead.",
+    "Greek, German and Russian searches for the third-hour troparion. Compared the monastery date with Afanasyeva’s specific statement of the presence of the hymn in the Greek manuscript."
+  ],
+  "versions": [
+    {
+      "id": "eastern-origins-2026-12:third-hour-hymn",
+      "label": "“Lord, who sent down your most Holy Spirit at the third hour”",
+      "date_label": "Attested in the order of Gemistos by 1389, with an earlier origin proposed",
+      "date_kind": "attestation",
+      "status": "provisional",
+      "witness_label": "Vatopedi Greek 135, a copy of the patriarchal order of Demetrios Gemistos"
+    },
+    {
+      "id": "eastern-origins-2026-12:slavonic-12c",
+      "label": "The oldest Slavonic service books",
+      "date_label": "12th century in Petrovsky’s account, with Synodal 604 also dated to the early 13th century",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "The books associated with Anthony the Roman and Varlaam of Khutyn"
+    },
+    {
+      "id": "eastern-origins-2026-12:slavonic-cyprian",
+      "label": "The Slavonic order attributed to Metropolitan Cyprian",
+      "date_label": "14th century, after 1342",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Metropolitan Cyprian brings the order of Philotheos"
+    },
+    {
+      "id": "eastern-origins-2026-12:gabriel-qatar",
+      "label": "Gabriel of Qatar explains the Mass",
+      "date_label": "early 7th century, before 649",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Gabriel of Qatar explains the Mass"
+    },
+    {
+      "id": "oriental-depth-2026-12:george-arbel",
+      "label": "The explanation attributed to George of Arbel",
+      "date_label": "Possibly ninth century, traditionally associated with George of Arbel in the tenth",
+      "date_kind": "attestation",
+      "status": "provisional",
+      "witness_label": "Anonymous Explanation of the Services, tractate IV, in Connolly’s Latin edition"
+    }
+  ],
+  "placements": [
+    {
+      "transition": "eastern-councils-2026-12:arm-1890-to-1911",
+      "from_stage": "eastern-councils-2026-12:armenian-chalcedon-1890",
+      "to_stage": "armenian-eucharistic-stages:synod-rome-1911",
+      "change_count": 4
+    },
+    {
+      "transition": "eastern-origins-2026-12:byz-third-hour-enters",
+      "from_stage": "byzantine-stages:barberini",
+      "to_stage": "eastern-origins-2026-12:third-hour-hymn",
+      "change_count": 1
+    },
+    {
+      "transition": "eastern-origins-2026-12:slav-13c-growth",
+      "from_stage": "eastern-origins-2026-12:slavonic-12c",
+      "to_stage": "eastern-origins-2026-12:slavonic-13c",
+      "change_count": 3
+    },
+    {
+      "transition": "oriental-depth-2026-12:gabriel-qatar-to-arbel",
+      "from_stage": "eastern-origins-2026-12:gabriel-qatar",
+      "to_stage": "oriental-depth-2026-12:george-arbel",
+      "change_count": 8
+    },
+    {
+      "transition": "oriental-depth-2026-12:arbel-to-east-1850",
+      "from_stage": "oriental-depth-2026-12:george-arbel",
+      "to_stage": "oriental-depth-2026-12:church-of-east-1850",
+      "change_count": 3
+    },
+    {
+      "transition": "oriental-depth-2026-12:arbel-to-1767-language",
+      "from_stage": "oriental-depth-2026-12:george-arbel",
+      "to_stage": "chaldean-east-syriac:rome1767",
+      "change_count": 1
+    }
+  ],
+  "review_files": {
+    "packet_sha256": "11fbd3f99609962d2f9c33a80882e5b4fc22e19b7f4af9fcce36ffad6b67af7b",
+    "assessment_sha256": "7e063deb0d21c2fdf5cca4d38e2d593026ccbdd20c03fb047c596110b9e5166b",
+    "cold_review_sha256": "d548ece1c060a2ece9d999ccd149a1e26fb14585039f552310e4887b04daed8f"
+  },
+  "independent_review": "The complete Mass tractate spans Connolly II, pp. 5–87. The account on pp. 70–71 differs from Gabriel §82 on who gives the celebrant Communion. The author’s identity and the date remain uncertain, so comparisons with the commentary are provisional. The identification of Vatopedi 135 comes from Afanasyeva and the date from the monastery. The Signatura gives 1913 for recognition of the Armenian synod.",
+  "unexamined": "For open and narrowed questions, the matching gap in the named inventory gives the remaining range, required evidence and next source. No negative conclusion about an entire tradition follows from an inaccessible book.",
+  "storage": "Retain references, selected findings and hashes. No external page image or scan is reproduced here. Files with the same digest are a single acquisition even when used in more than one comparison.",
+  "acquisitions": [
+    {
+      "url": "https://www.vatican.va/content/dam/romancuria/segnatura-apostolica/archive/23%29%204326.73.CG.SD.%20.pdf",
+      "sha256": "900badfe3a41d1339caf6325f78042f060f1dca348f5cd4f9c2d548960d759e4",
+      "locus": "PDF 1–2, decision of 23 November 1974, In iure on the 1911 synod and decree of recognition."
+    },
+    {
+      "url": "https://archive.org/download/expositioofficio01geor/expositioofficio01geor.pdf",
+      "sha256": "005188462b57c14e5f398682fcb3e3a38fa51c073e752a1fd8fba8d3b0c6cba5",
+      "locus": "Toronto copy PIMS volume I, images 7, 9 and 12, attribution discussion. Partial inspection only."
+    },
+    {
+      "url": "https://archive.org/download/expositioofficio02geor/expositioofficio02geor.pdf",
+      "sha256": "ee4b6dc86e943f95db61ac06e7a1a695c78e2465eaec4f267bbb25dd2cb2327a",
+      "locus": "Toronto copy PIMS volume II, images 5 and 7, preface 9–12 and complete Mass tractate IV chapters 1–30 images 13–95. Printed pp. 1–87. For the transitions see pp. 28–45, 60–61, 63, 67, 70–71, 75–79 and 81–83."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Beth-Mardutho/hugoye-data/master/pdf/vol6/HV6N2Brock.pdf",
+      "sha256": "213bcd8ae13ccab1877dc9528985ea5640910c0a6f08731384b1ef2be1697b38",
+      "locus": "Repository of Hugoye, Beth Mardutho. Gabriel §§34–86, read images 14–20, 22–25, pp. 210–216, 218–221. The printed section divisions are the loci. No claim relies on skipped p. 217."
+    },
+    {
+      "url": "https://ruslang.ru/doc/lingistoch/2012-2013/03-afanasjeva.pdf",
+      "sha256": "52a46e67a5b39bb7a775d1bf363b1e8cada9f4515c7e7272447812f6e20ab25a",
+      "locus": "Afanasyeva 2013 pp. 79–80 and 82 on the variants of the Slavonic order and date attribution, images 13, 14, 16."
+    },
+    {
+      "url": "https://www.pravenc.ru/text/154231.html?reader=1",
+      "sha256": "7ab6b562bd5433ce26addc009af6cd8b9d0e83e34dea7c99feeacda3f8b47799",
+      "locus": "Entire entry 154231, provenance, list of folios, epiclesis and fraction details."
+    },
+    {
+      "url": "https://www.pravenc.ru/data/450/461/1234/i400.jpg",
+      "sha256": "b459baf22db541ce7beac65734ca6c896e9d5b4e52b6164faa1954cbdd2fd970",
+      "locus": "Opening of Chrysostom from the Orthodox Encyclopedia, ff. 10v–11. Small image confirms layout only."
+    },
+    {
+      "url": "https://www.pravenc.ru/data/617/461/1234/i400.jpg",
+      "sha256": "acee62b18339feecc745918947f5d1f3b5d981855946c9d8255b421ec8c476ff",
+      "locus": "Opening of Basil from the Orthodox Encyclopedia, ff. 1v–2. Small image confirms layout only."
+    },
+    {
+      "url": "https://azbyka.ru/otechnik/pravoslavnye-zhurnaly/bogoslovskie-trudy-41/8",
+      "sha256": "1894b95d2210cf846103f0b9ece50a4f7e2f2e358b904ef4ac2c51299267b553",
+      "locus": "Russian article, list of Slavonic service books of Rus’ no. 1, note 1179 and §2.4."
+    },
+    {
+      "url": "https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/liturgii-ioanna-zlatousta-i-vasilija-velikogo-v-slavjanskoj-traditsii-po-sluzhebnikam-11-15-vv/1",
+      "sha256": "6c5d44fb7b1a3353ff11aed8a49ce29240a0eeb0ef00a334d2f6606a026e0a74",
+      "locus": "Comparison of Synodal 604 dating and linguistic attribution under Moscow, GIM, Synodal collection. Search control only."
+    },
+    {
+      "url": "https://www.vatopedi.gr/en/i-moni/peri-mias-litourgikis-planis/",
+      "sha256": "245de75572aa6944cf707f2fd5d4d8088c55dbed779d7e6ce800b15db29445ac",
+      "locus": "Paragraph on the order attributed to Demetrios Gemistos, dates the oldest copy Vatopedi 135 to 1389."
+    },
+    {
+      "url": "https://www.academia.edu/41518332/DAS_TROPARION_DER_DRITTEN_STUNDE_IN_DER_KIRCHENSLAVISCHEN_LITURGIE",
+      "sha256": "561be4dc033d95c901cce36be01c5777f976b7a69b48bcda6d7b44b13fbccb8a",
+      "locus": "Public HTML full text read with web.run, pp. 308–309, especially p. 309 notes 7–10. Curl returned 403. This digest covers ONLY a short extracted quotation identifying Vatopedi 135, not a full download or the manuscript."
+    }
+  ]
+}

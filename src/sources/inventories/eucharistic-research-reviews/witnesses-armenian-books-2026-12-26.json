@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "witnesses-armenian-books-2026-12-26",
+  "title": "Armenian manuscripts and legislation, and local Eastern languages",
+  "lane": "armenian-books",
+  "side": "eastern",
+  "checked_on": "2026-12-26",
+  "reviewed_on": "2026-12-26",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/armenian.json",
+  "coverage_rows": [
+    "armenian"
+  ],
+  "baseline": "6ff183ece4",
+  "assessment": {
+    "closed": 1,
+    "narrowed": 2
+  },
+  "scope": "This review lists only questions advanced since the baseline. A dossier can contribute a new reading without retiring a question. A narrowed question retains a specific unresolved part. Closed refers to the named question alone.",
+  "uses": [
+    {
+      "use": "Armenian Eucharistic book states: ancestral witnesses, Roman editions and Catholic reception",
+      "inventory": "src/sources/inventories/eucharistic-stages/armenian.json",
+      "dispositions": [
+        {
+          "gap": "armenian-eucharistic-stages:gap-1722",
+          "status": "closed",
+          "finding": "Both manuscripts are identified by direct comparison with the published descriptions and inscriptions. LOC 2015492709 images 6–7, 21–22, 29–31, 33–36, 45 and 2017481355 images 6–7, 20–22, 28–31, 34, 44 establish the selected prayers, donors, memorial insertions and destination churches in 1722. The colophons document local dedication. No inference of Catholic adoption or specific performance.",
+          "period_at_baseline": "1722",
+          "question_at_baseline": "Full LOC manuscript identity, text and reception; the exhibition does not connect it to a Catholic recension."
+        },
+        {
+          "gap": "armenian-eucharistic-stages:gap-1879",
+          "status": "narrowed",
+          "finding": "De Clercq p. 918, canon 638 and n. 1, identifies the 1879 missal retained by the 1911 synod. AAS 3 pp. 522–523 orders convocation and the Signatura at p. 2 dates recognition of the synod to 14 September 1913. The celebrant’s Ordinary, proposed corrections and any separate Roman approval of the missal remain open.",
+          "period_at_baseline": "1879–1906",
+          "question_at_baseline": "The celebrant's Ordinary of 1879 and 1904 (missing from the scan of 1879 and not found in the full volume of 1904), and what changed from 1677; the result of the examination by the bishops and of the confirmation by the Apostolic See that the declaration of 1879 asks for. The question raised by a report in Handēs of 1906 is settled: the reading of 1879 for the fourth day of Epiphany (p. 19) prints 1 John 5:4–10 with the heavenly witnesses. An earlier check, on p. 12, concerned the fourth day of the Nativity, another section of the book.",
+          "remaining": "The celebrant’s Ordinary of 1879 and 1904, its differences from 1677, the bishops’ proposed corrections and any separate approval of the book by Rome."
+        }
+      ]
+    },
+    {
+      "use": "Eastern Catholic Churches of Byzantine rite: language, Creed and the return to older use",
+      "inventory": "src/sources/inventories/eucharistic-stages/eastern-local-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "eastern-local-2026-12:ruski-krstur-ruthenian-language",
+          "status": "narrowed",
+          "finding": "RTS on 26 September 2009 explicitly reports the Liturgy in Rusyn in an account of St Nicholas, opening three paragraphs. The celebrant’s book, parts translated, permission and initial date are unknown.",
+          "period_at_baseline": "1965 to today",
+          "question_at_baseline": "The Liturgy in the Ruthenian language of the Vojvodina: book, approval and date.",
+          "remaining": "The Rusyn book used at Ruski Krstur, the parts translated, the authority for their use and the date when the practice began."
+        }
+      ]
+    }
+  ],
+  "searches": [
+    "Library of Congress Armenian missals 1722 Or zgnal Eghia Marzvantsʻi Sebastia Taxtayłalēn",
+    "Stone and Stone A Pair of Armenian Manuscript Missals, colophons and memorials",
+    "AAS 3 (1911) Vobis plane, Sacri Canones and canon 638 of 1911",
+    "Ruski Krstur, liturgija na rusinskom, црквенословенске књиге, Литурґия, Гркокатоличка, Малацко",
+    "Partial leads only for Macedonian and Elbasan language, Romanian Filioque, UGCC 2024 liturgical text and Munich arm. 6. No new prayer loci established in those searches.",
+    "Chur located Venetiarum Monachorum Armenorum, no. 2414. Read title and complete decree in the 1898 reprint. Checked the volume index under Armenorum."
+  ],
+  "versions": [
+    {
+      "id": "armenian-eucharistic-stages:vienna1879",
+      "label": "Patriarchal Armenian Catholic service book issued for episcopal examination",
+      "date_label": "Vienna, 1879",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Խորհրդատետր սրբոյ Պատարագին ըստ արարողութեան Հայաստանեայց եկեղեցւոյ (Vienna: Mekhitarist press, 1879); arar.sci.am copy (lection part); later copy: the patriarchally authorized second printing (Vienna: Mekhitarist press, 1904), Google jJIwAQAAMAAJ"
+    },
+    {
+      "id": "armenian-eucharistic-stages:synod-rome-1911",
+      "label": "National Synod of the Armenian Catholic Church in Rome",
+      "date_label": "Papal mandate of 30 August 1911, synod recognised on 14 September 1913",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Acta et decreta Concilii Nationalis Armenorum Romae habiti ad Sancti Nicolai Tolentinatis anno Domini MDCCCCXI (Rome, 1914)"
+    },
+    {
+      "id": "armenian-eucharistic-stages:loc-1722-piskeni",
+      "label": "Sahak’s missal for the monastery of St Anna at Piskeni",
+      "date_label": "5 March 1722, date of the dedication",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Library of Congress, Armenian MS 2, no. 1560, LCCN 2017481355"
+    },
+    {
+      "id": "armenian-eucharistic-stages:loc-1722-galust",
+      "label": "Galust’s missal for St Sargis at T‘akhtayghalēn",
+      "date_label": "20 September 1722, date in Galust’s hand",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Library of Congress, Armenian MS 1, no. 1561, LCCN 2015492709, exhibition item 010"
+    },
+    {
+      "id": "armenian-eucharistic-stages:venice-1751-report",
+      "label": "Private Mass among the Armenian monks in Venice",
+      "date_label": "Practices reported by 22 July 1751",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Decreta authentica II, no. 2414 (4219), p. 100"
+    },
+    {
+      "id": "armenian-eucharistic-stages:venice-1751-decree",
+      "label": "Rome orders the Armenian monks in Venice to observe their own rubrics",
+      "date_label": "22 July 1751",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Decreta authentica II, no. 2414 (4219), p. 100"
+    },
+    {
+      "id": "eastern-local-2026-12:ruski-krstur-2009",
+      "label": "Rusyn at St Nicholas in Ruski Krstur",
+      "date_label": "Reported on 26 September 2009",
+      "date_kind": "attestation",
+      "status": "provisional",
+      "witness_label": "Radio-televizija Srbije report from Ruski Krstur"
+    }
+  ],
+  "placements": [
+    {
+      "transition": "armenian-eucharistic-stages:vienna1879-to-synod1911",
+      "from_stage": "armenian-eucharistic-stages:vienna1879",
+      "to_stage": "armenian-eucharistic-stages:synod-rome-1911",
+      "change_count": 0
+    },
+    {
+      "transition": "armenian-eucharistic-stages:synod1911-to-revised1994",
+      "from_stage": "armenian-eucharistic-stages:synod-rome-1911",
+      "to_stage": "armenian-eucharistic-stages:revised1994",
+      "change_count": 0
+    },
+    {
+      "transition": "armenian-eucharistic-stages:venice-1751-correction",
+      "from_stage": "armenian-eucharistic-stages:venice-1751-report",
+      "to_stage": "armenian-eucharistic-stages:venice-1751-decree",
+      "change_count": 4
+    }
+  ],
+  "review_files": {
+    "packet_sha256": "0a5cbc5dc2c342bfe8c97dd994e727dea38d55b8012c78cbb1edc9ca822b835a",
+    "assessment_sha256": "760c00368c9b4cf0fcb47b96ccda5b3375da568dc90a9ce4d6af44508dda9afb",
+    "cold_review_sha256": "8166f166becea35e3a916fdd63f3dce8b3b8f3b328ccb0609ade2880fce7ce52",
+    "supplement_sha256": "aa95f5ee99ba9a4447afd4a3a78652eae1dc0c1a34a414d8ad0a956fae76ed2b"
+  },
+  "independent_review": "The two 1722 copies and their memorials are distinct. Competing pencil numbers account for divergent folio references. The 1911 letter directs the patriarch to convoke and preside. Decree 2414 concerns the Venetian monks and the occasions of reciting the Creed. It does not specify a language.",
+  "unexamined": "For open and narrowed questions, the matching gap in the named inventory gives the remaining range, required evidence and next source. No negative conclusion about an entire tradition follows from an inaccessible book.",
+  "storage": "Retain references, selected findings and hashes. No external page image or scan is reproduced here. Files with the same digest are a single acquisition even when used in more than one comparison.",
+  "acquisitions": [
+    {
+      "url": "https://tile.loc.gov/storage-services/service/amed/amedscd/2015492709/2015492709.pdf",
+      "sha256": "f7c18f5052ee4c86336fa5f183355d489103c02de12d795b08de09580c9d41f9",
+      "locus": "Complete 51-image PDF, inspected images 6–8, 20–22, 28–31, 33–36, 38 and 43–45. Image 34 col. 2 resolves the memorial locus. Use lower pencil numbers, f. 16v and f. 22r for the memorial and colophon. Initial partial downloads discarded as evidence."
+    },
+    {
+      "url": "https://tile.loc.gov/storage-services/service/amed/amedscd/2017481355/2017481355.pdf",
+      "sha256": "7a72c93d0c2ceee18503aa576c2b03abfcb5bdc40c5ba9593c6f9a814f1563f7",
+      "locus": "Images 6–7, 20–22, 28–34 and 44 of 48, with f. 1v at image 6. Checked by rendering the original PDF."
+    },
+    {
+      "url": "https://www.vatican.va/archive/aas/documents/AAS-03-1911-ocr.pdf",
+      "sha256": "590a78b670da67f013ea6fc0b62bb7ed347dc89a9267fbb7ddc0380f1e872f7c",
+      "locus": "PDF pp. 521–525. The date on p. 521 and complete letter on pp. 522–523 supersede the old reference to pp. 645–648."
+    },
+    {
+      "url": "https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_sacri-canones.html",
+      "sha256": "33d0c1d20e9899be47ddb30378f95d598b67966adfebef424a2229eed9cd8716",
+      "locus": "Searched the papal constitution under the former URL. No 1911, Vobis plane or quoted passage. Removed the earlier erroneous secondary attribution."
+    },
+    {
+      "url": "https://www.vatican.va/content/dam/romancuria/segnatura-apostolica/archive/23%29%204326.73.CG.SD.%20.pdf",
+      "sha256": "900badfe3a41d1339caf6325f78042f060f1dca348f5cd4f9c2d548960d759e4",
+      "locus": "P. 2 In iure, paragraph beginning Synodus Armenorum. Judicial citation of recognition, not a copy of the decree."
+    },
+    {
+      "url": "https://archive.org/download/histoiredesconci112hefele/histoiredesconci112hefele.pdf",
+      "sha256": "1cd3111badcc8b3b82b57f79124e2d6dbb23ee82e6515b3748c65cc53b1a8c31",
+      "locus": "PDF 430, p. 918, c. 638 and n. 1. Read page image. The synod retained Hassun’s missal."
+    },
+    {
+      "url": "https://www.rts.rs/lat/vesti/drustvo/181831/.html?print=true",
+      "sha256": "0889cca5622a4533e48f50794eaa19caaa3ba13fd95dd4762f8a8fee1ff55482",
+      "locus": "Date line, text after summary, paragraphs 1–3 and final paragraph. Attributed report only."
+    },
+    {
+      "url": "https://press.um.si/index.php/ump/sl/catalog/view/698/941/2399",
+      "sha256": "aca7b966145794a60a1f3386d8cac6fd0b15a4a9edd474791ea737278f303d4f",
+      "locus": "§3.5, pp. 92–93 and reference to liturgy broadcasts. Supports periodical lead only."
+    },
+    {
+      "url": "https://blogs.loc.gov/international-collections/2024/10/new-research-on-armenian-manuscripts-held-at-the-library-of-congress/",
+      "sha256": "d0b6150f6d52b2b0d037e777bf6cfdd746aac2cfe9526a1afd77bda683817cca",
+      "locus": "Library’s bibliographical link connecting its digitised missal with the article by Nira and Michael Stone."
+    },
+    {
+      "url": "https://archive.org/download/decretaauthentic02cath/decretaauthentic02cath.pdf",
+      "sha256": "188b8b5125c6ffa39705816f6061875e68f27aa9a00e7db7f3d6a3a27051efa9",
+      "locus": "Vol. II, p. 100, left column, no. 2414 (4219), Venetiarum Monachorum Armenorum, 22 July 1751. PDF image 116. Title, PDF image 9."
+    }
+  ],
+  "related_instrument": "armenian-synod-rome-1911"
+}

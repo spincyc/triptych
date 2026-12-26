@@ -53,8 +53,8 @@
       "title": "Robert Lippe, Missale Romanum Mediolani 1474, vol. II: a collation with other editions printed before 1570 (London: Henry Bradshaw Society, 1907)",
       "url": "https://archive.org/details/missaleromanumme02cath",
       "kind": "critical-edition",
-      "inspection": "Read the list of collated editions, and the collation of vol. I pp. 197-212 (vol. II pp. 98-116); page images of pp. 98, 99, 104 and 110 viewed, the rest read in the scan's OCR.",
-      "checked_on": "2026-12-23",
+      "inspection": "Read the list of collated editions, and the collation of vol. I pp. 197-212 (vol. II pp. 98-116); page images of pp. 98, 99, 104 and 110 viewed, the rest read in the scan's OCR. Also checked page images of the prefatory note p. vii and pp. 113–114.",
+      "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "A printed comparison, not the editions themselves. The Antwerp copy of 1574 of the missal of Pius V (P. 74) is expressly NOT compared for vol. I pp. 198-212, so this volume cannot give the reading of 1570 for the Ordo or Canon (note at the head of 'Page 198', p. 98)."
     },
@@ -63,8 +63,8 @@
       "title": "Robert Lippe, Missale Romanum Mediolani 1474, vol. I: text (London: Henry Bradshaw Society, 1899)",
       "url": "https://archive.org/details/missaleromanumme01cath",
       "kind": "critical-edition",
-      "inspection": "Page images of pp. 198, 201, 207-211 viewed (scan leaves n231, n234, n240-n244); pp. 199-200 read in OCR.",
-      "checked_on": "2026-12-23",
+      "inspection": "Read page images of pp. 198–199, 201 and 206–211, including the private prayers before Communion on p. 210. Read p. 200 in OCR.",
+      "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "Edited text of the Ambrosiana copy; expanded abbreviations and bracketed versicle signs are the editor's."
     },
@@ -497,6 +497,16 @@
       "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "The preliminary notes and annotations establish neither the copying date nor an affiliation with the other books."
+    },
+    {
+      "id": "western-collations-2026-12:roman-1492-bsb",
+      "title": "Missale Romanum, 11 September 1492, Munich, Bayerische Staatsbibliothek, Inc.c.a. 139, BSB-Ink M-473, GW M23901",
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb00068102",
+      "kind": "primary-book",
+      "inspection": "Checked the BSB manifest and page images 43, 255–259, 275–281 and 559 of bsb00068102. Numbers refer to the digital images. The marginal notes are separate from the printed text.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The catalogue places this edition in Italy. The colophon gives the date and use but names no printer or city. Only selected leaves were compared."
     }
   ],
   "stages": [
@@ -807,6 +817,66 @@
       ],
       "limitations": "A group of printers' editions known through one modern comparison, not one single text. Where the comparison says nothing, it is concluded from its method that they agree with 1474.",
       "reception": "Books sold for Roman use; no act of the Holy See fixed their text."
+    },
+    {
+      "id": "western-collations-2026-12:roman-1492",
+      "tradition_id": "roman-stages-curial",
+      "label": "A Roman Missal printed in Italy in 1492",
+      "date_label": "11 September 1492",
+      "start_year": 1492,
+      "end_year": 1492,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "The opening of Advent, selected prayers and directions of the Order and Canon, and the colophon.",
+      "components": [
+        "ordinary",
+        "rubrics",
+        "anaphoras",
+        "propers"
+      ],
+      "witness_ids": [],
+      "witness_label": "Munich, Bayerische Staatsbibliothek, Inc.c.a. 139",
+      "summary": "The Gloria includes phrases in honour of Mary in red. The priest invites the people to pray with the shorter Orate fratres. The closing prayer Placeat follows the blessing.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "western-collations-2026-12:roman-1492-bsb",
+          "locus": "BSB bsb00068102, image 559, red colophon",
+          "claim": "The book identifies the use of the Roman Church and dates completion to 11 September 1492."
+        },
+        {
+          "source_id": "western-collations-2026-12:roman-1492-bsb",
+          "locus": "BSB bsb00068102, image 43, opening of Advent",
+          "claim": "The opening rubric identifies the Roman Curia. The First Sunday of Advent begins with Ad te levavi and includes the collect Excita and a commemoration of Mary."
+        },
+        {
+          "source_id": "western-collations-2026-12:roman-1492-bsb",
+          "locus": "BSB bsb00068102, images 255–256, approach to the altar and Gloria",
+          "claim": "The book cues the whole psalm Iudica me, repeats Introibo, directs confession and absolution, and prints Aufer and Oramus. Red phrases interrupt the black text of the Gloria."
+        },
+        {
+          "source_id": "western-collations-2026-12:roman-1492-bsb",
+          "locus": "BSB bsb00068102, images 257–259, after the Creed",
+          "claim": "The offering of the host, mixing of water and wine, offering of the chalice, incense and washing of hands lead to Suscipe sancta Trinitas and the invitation to pray."
+        },
+        {
+          "source_id": "western-collations-2026-12:roman-1492-bsb",
+          "locus": "BSB bsb00068102, images 275–277, Te igitur to Per quem",
+          "claim": "The Canon names pope and bishop. It directs taking the host before Qui pridie, laying it down and lifting the chalice before Simili modo, and setting the chalice down after Haec quotiescumque. It directs a bow at Supplices and a breast strike at Nobis, then excludes Amen before Per quem."
+        },
+        {
+          "source_id": "western-collations-2026-12:roman-1492-bsb",
+          "locus": "BSB bsb00068102, images 277–279, Our Father through the private prayers",
+          "claim": "After the settings of the Our Father, the fraction occurs during Libera. Commingling precedes the three invocations of the Lamb of God. The peace prayer and altar kiss precede the prayer to the Son of the living God."
+        },
+        {
+          "source_id": "western-collations-2026-12:roman-1492-bsb",
+          "locus": "BSB bsb00068102, images 280–281, Perceptio through Easter",
+          "claim": "Perceptio and Panem precede the three breast strikes. The prayers at reception and purification follow. After the blessing the priest bows, says Placeat and kisses the altar. The Easter Mass follows directly in print."
+        }
+      ],
+      "limitations": "This edition lies outside the group collated by Lippe. The place of printing within Italy and the date of the handwritten notes remain uncertain.",
+      "reception": "The book states that it follows Roman use. The printed directions alone cannot establish practice in a particular church."
     },
     {
       "id": "western-collations-2026-12:dominican-cloche-1687",
@@ -1443,6 +1513,158 @@
       "limitations": "Known through a printed comparison. The editions differ among themselves and are not one line in which each comes from the last. For the words of the Canon it notes few differences; that it is silent about a word does not prove that all the editions agree.",
       "comparison_ids": [],
       "historical_parentage": "unestablished"
+    },
+    {
+      "id": "western-collations-2026-12:roman-1474-to-1492",
+      "from_stage": "roman-stages-1474",
+      "to_stage": "western-collations-2026-12:roman-1492",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "The Italian printing of 1492 differs from the edited Milan text at the Gloria, the invitation to pray, the prayer for peace and the priest’s prayer for deliverance.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The Gloria runs directly from the three acclamations of Christ as holy, Lord and most high to his name, without phrases about Mary.",
+          "after": "Red insertions call Christ the firstborn of the Virgin and say that he sanctifies, governs and crowns Mary.",
+          "locus_before": "Milan 1474, Lippe I, pp. 198–199, Gloria",
+          "locus_after": "BSB bsb00068102, image 256, column 2, Gloria",
+          "evidence": [
+            {
+              "source_id": "western-collations-2026-12:hbs-1474-text",
+              "locus": "Milan 1474, Lippe I, pp. 198–199, Gloria",
+              "claim": "The Gloria runs directly from the three acclamations of Christ as holy, Lord and most high to his name, without phrases about Mary."
+            },
+            {
+              "source_id": "western-collations-2026-12:roman-1492-bsb",
+              "locus": "BSB bsb00068102, image 256, column 2, Gloria",
+              "claim": "Red insertions call Christ the firstborn of the Virgin and say that he sanctifies, governs and crowns Mary."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The priest turns to the people and begins Orate pro me fratres.",
+          "after": "The invitation begins Orate fratres, without pro me. Those present answer Suscipiat.",
+          "locus_before": "Milan 1474, Lippe I, p. 201, lines 29–37",
+          "locus_after": "BSB bsb00068102, image 259, column 1, after Suscipe sancta Trinitas",
+          "evidence": [
+            {
+              "source_id": "western-collations-2026-12:hbs-1474-text",
+              "locus": "Milan 1474, Lippe I, p. 201, lines 29–37",
+              "claim": "The priest turns to the people and begins Orate pro me fratres."
+            },
+            {
+              "source_id": "western-collations-2026-12:roman-1492-bsb",
+              "locus": "BSB bsb00068102, image 259, column 1, after Suscipe sancta Trinitas",
+              "claim": "The invitation begins Orate fratres, without pro me. Those present answer Suscipiat."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The words about giving peace have meam. The words about leaving peace read pacem relinquo vobis.",
+          "after": "The prayer repeats meam in the second phrase, pacem meam relinquo vobis.",
+          "locus_before": "Milan 1474, Lippe I, p. 210, lines 17–18, prayer for peace",
+          "locus_after": "BSB bsb00068102, image 279, column 2, after the third Agnus Dei",
+          "evidence": [
+            {
+              "source_id": "western-collations-2026-12:hbs-1474-text",
+              "locus": "Milan 1474, Lippe I, p. 210, lines 17–18, prayer for peace",
+              "claim": "The words about giving peace have meam. The words about leaving peace read pacem relinquo vobis."
+            },
+            {
+              "source_id": "western-collations-2026-12:roman-1492-bsb",
+              "locus": "BSB bsb00068102, image 279, column 2, after the third Agnus Dei",
+              "claim": "The prayer repeats meam in the second phrase, pacem meam relinquo vobis."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "Lippe prints per hoc sacrificium corpus in the petition for deliverance.",
+          "after": "The printing reads per hoc sanctum corpus at the same point.",
+          "locus_before": "Milan 1474, Lippe I, p. 210, lines 25–28, Domine Iesu Christe fili Dei vivi",
+          "locus_after": "BSB bsb00068102, image 279, column 2, after Pax tecum and its response",
+          "evidence": [
+            {
+              "source_id": "western-collations-2026-12:hbs-1474-text",
+              "locus": "Milan 1474, Lippe I, p. 210, lines 25–28, Domine Iesu Christe fili Dei vivi",
+              "claim": "Lippe prints per hoc sacrificium corpus in the petition for deliverance."
+            },
+            {
+              "source_id": "western-collations-2026-12:roman-1492-bsb",
+              "locus": "BSB bsb00068102, image 279, column 2, after Pax tecum and its response",
+              "claim": "The printing reads per hoc sanctum corpus at the same point."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "western-collations-2026-12:hbs-1474-text",
+          "locus": "Milan 1474, Lippe I, pp. 198–199, Gloria",
+          "claim": "The Gloria runs directly from the three acclamations of Christ as holy, Lord and most high to his name, without phrases about Mary."
+        },
+        {
+          "source_id": "western-collations-2026-12:roman-1492-bsb",
+          "locus": "BSB bsb00068102, image 256, column 2, Gloria",
+          "claim": "Red insertions call Christ the firstborn of the Virgin and say that he sanctifies, governs and crowns Mary."
+        },
+        {
+          "source_id": "western-collations-2026-12:hbs-1474-text",
+          "locus": "Milan 1474, Lippe I, p. 201, lines 29–37",
+          "claim": "The priest turns to the people and begins Orate pro me fratres."
+        },
+        {
+          "source_id": "western-collations-2026-12:roman-1492-bsb",
+          "locus": "BSB bsb00068102, image 259, column 1, after Suscipe sancta Trinitas",
+          "claim": "The invitation begins Orate fratres, without pro me. Those present answer Suscipiat."
+        },
+        {
+          "source_id": "western-collations-2026-12:hbs-1474-text",
+          "locus": "Milan 1474, Lippe I, p. 210, lines 17–18, prayer for peace",
+          "claim": "The words about giving peace have meam. The words about leaving peace read pacem relinquo vobis."
+        },
+        {
+          "source_id": "western-collations-2026-12:roman-1492-bsb",
+          "locus": "BSB bsb00068102, image 279, column 2, after the third Agnus Dei",
+          "claim": "The prayer repeats meam in the second phrase, pacem meam relinquo vobis."
+        },
+        {
+          "source_id": "western-collations-2026-12:hbs-1474-text",
+          "locus": "Milan 1474, Lippe I, p. 210, lines 25–28, Domine Iesu Christe fili Dei vivi",
+          "claim": "Lippe prints per hoc sacrificium corpus in the petition for deliverance."
+        },
+        {
+          "source_id": "western-collations-2026-12:roman-1492-bsb",
+          "locus": "BSB bsb00068102, image 279, column 2, after Pax tecum and its response",
+          "claim": "The printing reads per hoc sanctum corpus at the same point."
+        },
+        {
+          "source_id": "western-collations-2026-12:hbs-1474-text",
+          "locus": "Milan 1474, Lippe I, pp. 207–208 and 211",
+          "claim": "The edited text already gives the direction to lift the chalice before Simili modo, excludes Amen before Per quem and places Placeat after the blessing."
+        },
+        {
+          "source_id": "western-collations-2026-12:roman-1492-bsb",
+          "locus": "BSB bsb00068102, images 275–277, Te igitur to Per quem",
+          "claim": "The Canon names pope and bishop. It directs taking the host before Qui pridie, laying it down and lifting the chalice before Simili modo, and setting the chalice down after Haec quotiescumque. It directs a bow at Supplices and a breast strike at Nobis, then excludes Amen before Per quem."
+        },
+        {
+          "source_id": "western-collations-2026-12:roman-1492-bsb",
+          "locus": "BSB bsb00068102, images 280–281, Perceptio through Easter",
+          "claim": "Perceptio and Panem precede the three breast strikes. The prayers at reception and purification follow. After the blessing the priest bows, says Placeat and kisses the altar. The Easter Mass follows directly in print."
+        }
+      ],
+      "limitations": "The 1474 readings are those printed by Lippe. A difference here could reflect typesetting or the expansion of an abbreviation. The comparison cannot date the introduction of a reading or establish that one edition copied the other.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
     },
     {
       "id": "western-collations-2026-12:roman-printed-1481-1561-to-1570",
@@ -2672,9 +2894,9 @@
       "id": "western-collations-2026-12:roman-1481-1561-gap",
       "tradition_id": "roman-stages-curial",
       "period": "1474-1570",
-      "missing": "Leaf-level reading of any single edition between 1474 and 1570, and of the Quignon-type missals.",
-      "next_source": "Open scans of 1496, 1501, 1516, 1533, 1543, 1550, 1558 and 1561. Lippe (HBS II, preface) knew two missals of the Quignon type and did not compare them.",
-      "consequence": "The entry for the group rests on a printed comparison."
+      "missing": "A direct comparison of the missals following the plan of Cardinal Quignon’s Breviary and of individual editions in Lippe’s comparison.",
+      "next_source": "Identify the two or more editions mentioned in Lippe II, prefatory note p. vii. Compare their Orders of Mass with Milan 1474 and the separate Italian printing of 1492.",
+      "consequence": "The Munich copy supplies one direct reading outside Lippe’s group. It cannot establish the readings of the editions he compared or the ones he set aside."
     },
     {
       "id": "western-collations-2026-12:beneventan-gap",

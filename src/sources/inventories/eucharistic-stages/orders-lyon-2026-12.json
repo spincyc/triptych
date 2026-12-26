@@ -274,6 +274,56 @@
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "A news report. What was allowed after July 2021 was not found."
+    },
+    {
+      "id": "orders-lyon:communicantes-141",
+      "title": "Communicantes, Saint-Just, Lyon, no. 141 (October 2021)",
+      "url": "https://www.communicantes.fr/down/bulletin/communicantes_n141_octobre_2021.pdf",
+      "kind": "primary-book",
+      "inspection": "p. 4, Chronique de la communauté, 5 and 12 September 2021.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "A community chronicle of two Sundays. It gives no terms of authorization."
+    },
+    {
+      "id": "orders-lyon:communicantes-185",
+      "title": "Communicantes, Saint-Just, Lyon, no. 185 (October 2025)",
+      "url": "https://www.communicantes.fr/down/bulletin/communicantes_n185_octobre_2025.pdf",
+      "kind": "primary-book",
+      "inspection": "p. 3, Chronique de la communauté, 7 September 2025.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "Only 7 September is reported here as a completed celebration."
+    },
+    {
+      "id": "orders-lyon:saint-just-horaires",
+      "title": "Collégiale Saint-Just, Lyon, Horaires habituels",
+      "url": "https://www.communicantes.fr/horairescomplets.html",
+      "kind": "primary-book",
+      "inspection": "Sunday and holy day entries in both timetables and the weekday footnote.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "Undated community timetable as consulted in December 2026."
+    },
+    {
+      "id": "orders-lyon:saint-georges-horaires",
+      "title": "Église Saint-Georges, Lyon, Horaires des messes 2023–2024",
+      "url": "https://www.eglisesaintgeorges.com/horaires/",
+      "kind": "primary-book",
+      "inspection": "Horaires des messes 2023 / 2024, Dimanche et fêtes and Samedi.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "This published timetable excludes school holidays."
+    },
+    {
+      "id": "orders-lyon:saint-georges-annonces",
+      "title": "Église Saint-Georges, Lyon, Annonces du 18 décembre 2026 au 3 janvier 2027",
+      "url": "https://www.eglisesaintgeorges.com/?p=7785",
+      "kind": "primary-book",
+      "inspection": "Annonces hebdomadaires, Sunday 20 and Saturday 26 December 2026.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "A schedule. The page can change as new notices appear."
     }
   ],
   "stages": [
@@ -1141,8 +1191,55 @@
           "claim": "Reports the two Masses."
         }
       ],
-      "limitations": "What has been allowed since July 2021 was not found.",
-      "reception": "No newer form of this Mass was found."
+      "limitations": "This report covers two celebrations in 2020. It gives no later terms of authorization.",
+      "reception": "Saint-Just’s own chronicle records later solemn celebrations."
+    },
+    {
+      "id": "orders-lyon:lyon-2021-2026",
+      "tradition_id": "lyon-romano-lugdunense",
+      "label": "The Lyon use at Saint-Just and Saint-Georges",
+      "date_label": "2021–2026",
+      "start_year": 2021,
+      "end_year": 2026,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Reported celebrations at Saint-Just and announced Masses at two churches in Lyon.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Communicantes and the two church timetables",
+      "summary": "Saint-Just reports solemn celebrations in September 2021 and 2025, including Mass with nine ministers. Both churches list the Lyon use for the 8.30 Sunday Mass. Saint-Georges also lists it on Saturdays, including 26 December 2026.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "orders-lyon:communicantes-141",
+          "locus": "p. 4, Chronique de la communauté, 5 and 12 September 2021",
+          "claim": "The community reports that Father Giard celebrated solemn Mass in the Lyon use for Saint Just on 5 September. On 12 September the ten o’clock Mass had three priests, three deacons and three subdeacons."
+        },
+        {
+          "source_id": "orders-lyon:communicantes-185",
+          "locus": "p. 3, Chronique de la communauté, 7 September 2025",
+          "claim": "The patronal feast was celebrated in the Lyon use with nine ministers. The entry also announces a further celebration on 14 September."
+        },
+        {
+          "source_id": "orders-lyon:saint-just-horaires",
+          "locus": "Sunday and holy day entries in both timetables and the weekday footnote",
+          "claim": "Both schedules list a low Mass in the Lyon use at 8.30 on Sundays and holy days of obligation. The footnote also mentions weekday feasts proper to the archdiocese."
+        },
+        {
+          "source_id": "orders-lyon:saint-georges-horaires",
+          "locus": "Horaires des messes 2023 / 2024, Dimanche et fêtes and Samedi",
+          "claim": "The church lists the Lyon use for low Mass at 8.30 on Sundays and feasts and for the Saturday Masses at nine and eleven."
+        },
+        {
+          "source_id": "orders-lyon:saint-georges-annonces",
+          "locus": "Annonces hebdomadaires, Sunday 20 and Saturday 26 December 2026",
+          "claim": "The notices list Mass in the Lyon use at 8.30 on the fourth Sunday of Advent and at nine and eleven on Saint Stephen’s day."
+        }
+      ],
+      "limitations": "The timetables show what was announced. The bulletins record particular celebrations. Neither source defines the legal scope of permission after July 2021.",
+      "reception": "Saint-Just’s timetable also names the weekday feasts proper to the archdiocese."
     }
   ],
   "transitions": [
@@ -4656,6 +4753,56 @@
       "historical_parentage": "attributed",
       "git_ancestry": false,
       "text_inheritance": false
+    },
+    {
+      "id": "orders-lyon:lyon-2020-to-2026",
+      "from_stage": "orders-lyon:lyon-2020",
+      "to_stage": "orders-lyon:lyon-2021-2026",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Local chronicles and schedules document use in Lyon after July 2021.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "orders-lyon:nlm-2020",
+          "locus": "whole report",
+          "claim": "Reports the two Masses."
+        },
+        {
+          "source_id": "orders-lyon:communicantes-141",
+          "locus": "p. 4, Chronique de la communauté, 5 and 12 September 2021",
+          "claim": "The community reports that Father Giard celebrated solemn Mass in the Lyon use for Saint Just on 5 September. On 12 September the ten o’clock Mass had three priests, three deacons and three subdeacons."
+        },
+        {
+          "source_id": "orders-lyon:communicantes-185",
+          "locus": "p. 3, Chronique de la communauté, 7 September 2025",
+          "claim": "The patronal feast was celebrated in the Lyon use with nine ministers. The entry also announces a further celebration on 14 September."
+        },
+        {
+          "source_id": "orders-lyon:saint-just-horaires",
+          "locus": "Sunday and holy day entries in both timetables and the weekday footnote",
+          "claim": "Both schedules list a low Mass in the Lyon use at 8.30 on Sundays and holy days of obligation. The footnote also mentions weekday feasts proper to the archdiocese."
+        },
+        {
+          "source_id": "orders-lyon:saint-georges-horaires",
+          "locus": "Horaires des messes 2023 / 2024, Dimanche et fêtes and Samedi",
+          "claim": "The church lists the Lyon use for low Mass at 8.30 on Sundays and feasts and for the Saturday Masses at nine and eleven."
+        },
+        {
+          "source_id": "orders-lyon:saint-georges-annonces",
+          "locus": "Annonces hebdomadaires, Sunday 20 and Saturday 26 December 2026",
+          "claim": "The notices list Mass in the Lyon use at 8.30 on the fourth Sunday of Advent and at nine and eleven on Saint Stephen’s day."
+        }
+      ],
+      "limitations": "Neither a change in the text of Mass nor the terms of a diocesan permission can be established from these notices.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
     }
   ],
   "gaps": [
@@ -4719,9 +4866,9 @@
       "id": "orders-lyon:gap-lyon-after-2021",
       "tradition_id": "lyon-romano-lugdunense",
       "period": "2021–2026",
-      "missing": "Whether and where the use of Lyon may be celebrated since July 2021.",
-      "next_source": "The archdiocese of Lyon; the calendar of the church of Saint-Just.",
-      "consequence": "The last celebration recorded here is of September 2020."
+      "missing": "What permissions and limits apply specifically to the use of Lyon since July 2021?",
+      "next_source": "A diocesan decree or particular permissions naming the use of Lyon at Saint-Just and Saint-Georges.",
+      "consequence": "The churches document practice and schedules. These alone cannot establish the legal terms or a complete list of authorized places."
     }
   ]
 }

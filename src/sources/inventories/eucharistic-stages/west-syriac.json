@@ -433,6 +433,16 @@
       "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "The identification of the Rome print as 1843 is the editor’s note. These rules alone do not establish Roman confirmation, implementation or a new edition."
+    },
+    {
+      "id": "west-syriac-stages-mercz2022",
+      "title": "András Mércz, The Syriac Correspondence of Andreas Masius and Moses of Mardin (doctoral dissertation, 2022)",
+      "url": "https://real-phd.mtak.hu/1868/2/mercz_doi.pdf",
+      "kind": "critical-edition",
+      "inspection": "Checked the meeting in Rome on p. 17, the Syriac anaphora of Basil and its Latin translation on pp. 99, 101, 103–104, the comparison in tables 6–7, especially pp. 107–108 and 114–115, the conclusion on pp. 129–130 and the edition’s translation of letters 5–8 at pp. 212, 215–217, 219, 223–224, 226, 229–230.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The letters are read through the edition. Neither the autograph letters nor the 1569 Latin publication were collated independently."
     }
   ],
   "stages": [
@@ -1422,6 +1432,54 @@
       ],
       "limitations": "'For private use' is the book's own phrase. Relation to the 2012 English book not stated on the pages read.",
       "reception": "Eparchy of St. Mary, Queen of Peace."
+    },
+    {
+      "id": "west-syriac-stages-moses-mardin1555",
+      "tradition_id": "syriac-catholic-celebrant",
+      "label": "Moses of Mardin explains the Syriac anaphora of Saint Basil to Andreas Masius",
+      "date_label": "26 March to 18 August 1555",
+      "start_year": 1555,
+      "end_year": 1555,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "A Syriac Orthodox monk helps a scholar he met in Rome to translate an anaphora. The letters precede the separate Syriac Catholic hierarchy.",
+      "components": [
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Vienna letters of Moses to Masius, Berlin, Ms. or. fol. 13 and Leiden, Or. 26.758",
+      "summary": "Moses explains how the priest breaks the bread, dips a piece in the chalice and signs the Body with it while the deacon chants. He asks Masius for the order of the parts sung or said by priest, deacon and people. His own anaphora follows a different order. In July he reports that his order of Mass is in Venice.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "west-syriac-stages-mercz2022",
+          "locus": "pp. 17, 99, 101, 103–104",
+          "claim": "Moses met Masius in Rome in 1552. The editor identifies the anaphora discussed in the letters with the Syriac Basil that Masius published in Latin in 1569."
+        },
+        {
+          "source_id": "west-syriac-stages-mercz2022",
+          "locus": "Letter 5, Vienna, 26 March 1555, Berlin, Ms. or. fol. 13, ff. 15r–16v, pp. 212, 215–217",
+          "claim": "Moses explains the fraction, dipping and signing, the deacon’s chant and the acclamation before communion."
+        },
+        {
+          "source_id": "west-syriac-stages-mercz2022",
+          "locus": "Letters 6 and 7, 19 May and 15 July 1555, pp. 219, 223–224, 226",
+          "claim": "Moses requests the sequence of speakers, distinguishes another anaphora and locates his order of Mass in Venice."
+        },
+        {
+          "source_id": "west-syriac-stages-mercz2022",
+          "locus": "Letter 8, 18 August 1555, Leiden, Or. 26.758, pp. 229–230. Tables 6–7, no. 47, pp. 107, 114",
+          "claim": "Moses distinguishes showing the bread on the paten from holding it up in the hands. The editor aligns the fraction and signing with the Latin translation p. 250 and Borg. sir. 159, f. 75r."
+        },
+        {
+          "source_id": "west-syriac-stages-mercz2022",
+          "locus": "§4.4, pp. 129–130",
+          "claim": "Mércz considers the exemplar lost and compares it with Borg. sir. 159 and Atchaneh 5/11. He favors a copy of the former."
+        }
+      ],
+      "limitations": "The seller of Masius’s booklet is unnamed. Neither the surviving Vatican manuscript nor Moses’s own book can be identified as the actual exemplar.",
+      "reception": "The letters document a translator’s consultation. They give no evidence that a Syriac Catholic authority adopted this order."
     }
   ],
   "transitions": [
@@ -2423,14 +2481,6 @@
       "missing": "Which book is the Syriac Catholic Church's approved Mass book now, and under what act.",
       "next_source": "Patriarchal liturgical commission, Sharfeh; the 2015 Mosul book.",
       "consequence": "No current book of this Church is documented on this page."
-    },
-    {
-      "id": "west-syriac-stages-gap-moses-mardin",
-      "tradition_id": "syriac-catholic-celebrant",
-      "period": "1549-1662",
-      "missing": "Eucharistic books connected with Moses of Mardin and the sixteenth-century contacts with Rome.",
-      "next_source": "Not checked: Syriac manuscripts of the Vatican connected with Moses of Mardin, known only from general knowledge.",
-      "consequence": "Nothing stands between 1444 and 1662."
     }
   ]
 }

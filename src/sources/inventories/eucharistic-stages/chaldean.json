@@ -16,7 +16,7 @@
       "label": "Chaldean Catholic recension",
       "family": "East Syriac",
       "scope": "Chaldean Catholic native book line; Syro-Malabar is owned separately.",
-      "coverage_note": "Books of 1767, 1901, 1906 (Urmia), 2007, 2014 and 2020 are described here. The revision of 1971, the text of the reprint of 1936 and early Catholic manuscripts have still to be found. The reprint of 2025 is not counted as a revision."
+      "coverage_note": "The manuscripts of 1691 and 1701 bracket a Roman copy reported for 1697. The books of 1767, 1901, 1906 (Urmia), 2007, 2014 and 2020 are described here. The text of the 1936 reprint and the revision of 1971 remain to be checked. The reprint of 2025 is not counted as a revision."
     }
   ],
   "sources": [
@@ -369,6 +369,36 @@
       "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "The chronology distinguishes profession, acceptance and confirmation but does not identify the dating clause of the bull."
+    },
+    {
+      "id": "chaldean-east-syriac:assemani1758",
+      "title": "S. E. and J. S. Assemani, Bibliothecae Apostolicae Vaticanae codicum manuscriptorum catalogus, I.2, Codices Chaldaicos sive Syriacos (Rome, 1758, Paris reprint)",
+      "url": "https://archive.org/details/AssemaniBAVI2/page/n328/mode/1up",
+      "kind": "institutional-catalogue",
+      "inspection": "Checked the title and reprint pages (PDF 7, 11) and the Syriac and Latin evidence under XLII–XLIV, especially pp. 290, 292–293, 295–296 and 301 (PDF 326, 328–329, 331–332 and 337).",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The catalogue transcribes colophons and gives the rubric and openings for XLIV. Its identification of the Roman sources for XLIII is a scholarly attribution. The manuscript of XLIII was not available here."
+    },
+    {
+      "id": "chaldean-east-syriac:vat42-images",
+      "title": "Biblioteca Apostolica Vaticana, Vat. sir. 42, Order of Priests and liturgies",
+      "url": "https://digi.vatlib.it/view/MSS_Vat.sir.42/0082",
+      "kind": "primary-book",
+      "inspection": "Selected manuscript images 55–56 and 80–84, including the sequence from the invocation to the fraction, with a check of the closing leaves on images 332–335.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The written sequence was checked at this point. The date and the description of the anaphora as a whole follow the catalogue. The colophon area on image 335 is faint and partly covered."
+    },
+    {
+      "id": "chaldean-east-syriac:vat44-images",
+      "title": "Biblioteca Apostolica Vaticana, Vat. sir. 44, baptism, Liturgy of the Apostles and Gospel readings",
+      "url": "https://digi.vatlib.it/view/MSS_Vat.sir.44/0030",
+      "kind": "primary-book",
+      "inspection": "Inspected the liturgy around f. 19, the two pages on image 30 and their context (images 29–31), and the closing entry on f. 178, image 180. On the right of image 30 checked the divisions between the rubric, the words over the Body and the words over the chalice against Assemani II p. 296.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The catalogue supplies the translation of the colophon and calls the institution passage f. 28v. The digital images are of openings, with some faded lines."
     }
   ],
   "stages": [
@@ -1136,6 +1166,105 @@
       ],
       "limitations": "English translation of the decrees (Tanner edition text as posted); the Latin and Oriental originals were not opened. A union decree is not evidence of what any congregation then did. The later fate of this community is not covered.",
       "reception": "The first union recorded here that regulates an East Syriac Eucharist, 108 years before Sulaqa. No book follows from it."
+    },
+    {
+      "id": "chaldean-east-syriac:gazarta-vat42",
+      "tradition_id": "east-syriac-ancestral",
+      "label": "Gazarta on the Tigris, Liturgy of the Apostles",
+      "date_label": "1603 according to the Vatican catalogue",
+      "start_year": 1603,
+      "end_year": 1603,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "An East Syriac comparison manuscript from outside the series of books copied by Patriarch Joseph.",
+      "components": [
+        "anaphoras"
+      ],
+      "witness_ids": [],
+      "witness_label": "Vatican Library, Vat. sir. 42, from f. 25v",
+      "summary": "The order for priests precedes the Liturgy of the Apostles. The text passes from the invocation and concluding praise to the prayers at the breaking of the bread without a recital of Christ’s words over bread and wine.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "chaldean-east-syriac:assemani1758",
+          "locus": "Codex XLII, pp. 290 no. 2 and 292, colophon",
+          "claim": "Assigns the manuscript to Gazarta and dates it to 1603. The entry for the Liturgy of the Apostles beginning on f. 25v specifically notes the absence of Christ’s words over bread and wine."
+        },
+        {
+          "source_id": "chaldean-east-syriac:vat42-images",
+          "locus": "Images 80–84, especially 82–83",
+          "claim": "After the invocation and concluding praise the priest approaches the breaking of the bread without the separate formulas over the Body and chalice found in Vat. sir. 44."
+        }
+      ],
+      "limitations": "The year follows the catalogue’s explicit Christian date on p. 292. The Greek year printed in its Latin rendering is inconsistent with it.",
+      "reception": "This manuscript provides a comparison for the Catholic books of Amida. Its use by a Catholic congregation is unproved."
+    },
+    {
+      "id": "chaldean-east-syriac:amida1691-joseph",
+      "tradition_id": "chaldean-catholic",
+      "label": "Patriarch Joseph copies the Liturgy of the Apostles at Amida",
+      "date_label": "24 June 1691",
+      "start_year": 1691,
+      "end_year": 1691,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The Liturgy of the Apostles between the baptismal order and Gospel readings.",
+      "components": [
+        "anaphoras",
+        "rubrics",
+        "lectionary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Vatican Library, Vat. sir. 44, ff. 19, 28v and 178",
+      "summary": "In the book he copied at Saint Pethion in Amida, Joseph directs the priest to say Christ’s words first over the Body and then over the chalice. The address to the Father introduces the taking of bread. The second cue begins with the cup after supper.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "chaldean-east-syriac:vat44-images",
+          "locus": "Image 30, right page, lines 4–18, continuing on the left page. Image 180, lower left",
+          "claim": "The direction to say the words over the Body and the chalice precedes the address to the Father. A separate cue introduces the words over the cup after supper. The closing entry follows the decoration on f. 178."
+        },
+        {
+          "source_id": "chaldean-east-syriac:assemani1758",
+          "locus": "Codex XLIV, p. 296 no. 2 and p. 301, colophon on f. 178",
+          "claim": "Places the Liturgy of the Apostles at f. 19, quotes the rubrics on f. 28v and compares the words with XLIII. The colophon names Joseph as scribe, Saint Pethion in Amida as the place and 24 June 1691 as the date."
+        }
+      ],
+      "limitations": "Assemani compares the words in the two books of 1691 and 1701. This does not establish that Joseph copied the Roman print directly in 1691.",
+      "reception": "The colophon locates this copy in Amida. The extent of its use elsewhere is unknown."
+    },
+    {
+      "id": "chaldean-east-syriac:rome1701-joseph",
+      "tradition_id": "chaldean-catholic",
+      "label": "Patriarch Joseph’s Roman copy with the opening of John at the end of Mass",
+      "date_label": "August 1701",
+      "start_year": 1701,
+      "end_year": 1701,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The Liturgy of the Apostles in a Chaldean missal and pontifical, as described and excerpted by the Vatican cataloguers.",
+      "components": [
+        "anaphoras",
+        "lectionary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Vatican Library, Vat. sir. 43, ff. 23v, 29, 33, 44v and 113",
+      "summary": "Assemani traces Christ’s words over bread and wine at f. 29 to the Maronite missal printed at Rome in 1592. The opening of John at the end of Mass on f. 33 is attributed separately to the Latin missal. A series of Gospel readings begins at f. 34v.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "chaldean-east-syriac:assemani1758",
+          "locus": "Codex XLIII, pp. 292–293 nos. 3–4 and pp. 295–296, inscriptions at ff. 44v and 113",
+          "claim": "Identifies the sources of the words at f. 29 and the Gospel opening at f. 33. The two inscriptions place Joseph in Rome in August 1701. The second gives 26 August."
+        },
+        {
+          "source_id": "chaldean-east-syriac:assemani1758",
+          "locus": "Codex XLIV, p. 296, heading and no. 2",
+          "claim": "The catalogue identifies the hand as the same as in XLIII and expressly compares the words of Christ in the two copies."
+        }
+      ],
+      "limitations": "The attributions are those of the cataloguers. No independent collation with the Roman print has established the wording, and neither inscription bears the date 1697.",
+      "reception": "Joseph’s copying in Rome is documented by the inscriptions. They do not show that congregations in Amida read John at the end of Mass."
     }
   ],
   "transitions": [
@@ -1703,7 +1832,7 @@
       "kind": "witness-succession",
       "status": "documented",
       "evidence_level": "scholarly-description",
-      "summary": "Sulaqa's union of 1553 set up the Chaldean Catholic patriarchate. The manuscript of Patriarch Joseph of 1697 is the earliest Catholic text compared here in which the words of the Lord in Addai and Mari follow a Roman book.",
+      "summary": "Sulaqa’s union dates to 1553. Renaudot reports that Patriarch Joseph’s Roman copy of 1697 follows a missal printed in Rome at the words of institution.",
       "components": [
         "anaphoras"
       ],
@@ -2235,6 +2364,59 @@
       "limitations": "These are selected loci in the Sunday and feast order. The other orders in 2020 were not aligned here. Brackets alone do not settle whether the clause must be recited. Earlier parallels do not establish editorial dependence. Arabic-only differences are excluded from the Syriac comparisons.",
       "comparison_ids": [],
       "historical_parentage": "unestablished"
+    },
+    {
+      "id": "chaldean-east-syriac:gazarta-amida-institution",
+      "from_stage": "chaldean-east-syriac:gazarta-vat42",
+      "to_stage": "chaldean-east-syriac:amida1691-joseph",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "The Gazarta and Amida copies of the Liturgy of the Apostles differ over the recital of Christ’s words.",
+      "components": [
+        "anaphoras"
+      ],
+      "changes": [
+        {
+          "component": "anaphoras",
+          "before": "The written order proceeds to the fraction without a recital of Christ’s words over bread and wine.",
+          "after": "Joseph writes separate directions and formulas for the Body and the chalice. The cup follows the words over the bread.",
+          "locus_before": "Vat. sir. 42, images 80–84, and Assemani II p. 290 no. 2",
+          "locus_after": "Vat. sir. 44, image 30, right page from line 4, and Assemani II p. 296 no. 2",
+          "evidence": [
+            {
+              "source_id": "chaldean-east-syriac:assemani1758",
+              "locus": "Codex XLII, pp. 290 no. 2 and 292, colophon",
+              "claim": "Assigns the manuscript to Gazarta and dates it to 1603. The entry for the Liturgy of the Apostles beginning on f. 25v specifically notes the absence of Christ’s words over bread and wine."
+            },
+            {
+              "source_id": "chaldean-east-syriac:vat42-images",
+              "locus": "Images 80–84, especially 82–83",
+              "claim": "After the invocation and concluding praise the priest approaches the breaking of the bread without the separate formulas over the Body and chalice found in Vat. sir. 44."
+            },
+            {
+              "source_id": "chaldean-east-syriac:vat44-images",
+              "locus": "Image 30, right page, lines 4–18, continuing on the left page. Image 180, lower left",
+              "claim": "The direction to say the words over the Body and the chalice precedes the address to the Father. A separate cue introduces the words over the cup after supper. The closing entry follows the decoration on f. 178."
+            },
+            {
+              "source_id": "chaldean-east-syriac:assemani1758",
+              "locus": "Codex XLIV, p. 296 no. 2 and p. 301, colophon on f. 178",
+              "claim": "Places the Liturgy of the Apostles at f. 19, quotes the rubrics on f. 28v and compares the words with XLIII. The colophon names Joseph as scribe, Saint Pethion in Amida as the place and 24 June 1691 as the date."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "chaldean-east-syriac:assemani1758",
+          "locus": "pp. 290, 293, 296, entries XLII–XLIV",
+          "claim": "The catalogue distinguishes the omission in XLII from the recital in XLIII and compares the words in XLIV with XLIII."
+        }
+      ],
+      "limitations": "A difference between written witnesses. It neither establishes oral practice at Gazarta nor identifies the exemplar used in Amida.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished"
     }
   ],
   "gaps": [
@@ -2250,9 +2432,9 @@
       "id": "chaldean-east-syriac:gap-early-catholic",
       "tradition_id": "chaldean-catholic",
       "period": "sixteenth–eighteenth centuries",
-      "missing": "Which early Catholic manuscripts show revisions, which shelfmark identifies Patriarch Joseph’s Roman copy of 1697 and which Roman print it followed.",
-      "next_source": "Compare Renaudot II p. 593 n. 16 with Vat. sir. 491 (1686), 44 (1691) and 43 (1701) and look for a Vatican or Propaganda copy dated 1697 by Patriarch Joseph I.",
-      "consequence": "Rome 1767 places the institution after the invocation and before the fraction and reciprocal signing on pp. 286–290. Those pages cannot supply the wording of Joseph’s manuscript."
+      "missing": "The shelfmark and exemplar of the Roman copy of 1697 reported by Renaudot.",
+      "next_source": "Check Vatican and Propaganda colophons for 1697 against Renaudot II p. 593 n. 16. Compare the actual words of Vat. sir. 43 f. 29 with the Maronite missal printed in Rome in 1592.",
+      "consequence": "The dates of Vat. sir. 44 and 43 are 1691 and 1701. The catalogue names the Maronite print as a source for the latter. Neither copy can be silently substituted for the one Renaudot dates to 1697."
     },
     {
       "id": "chaldean-east-syriac:gap-1767-full-collation",
@@ -2314,9 +2496,9 @@
       "id": "chaldean-east-syriac:gap-abdisho-joseph",
       "tradition_id": "chaldean-catholic",
       "period": "1555-1713",
-      "missing": "Eucharistic books under Abdisho IV and the Josephite patriarchs of Diyarbakir.",
-      "next_source": "S. Giamil, Genuinae relationes (Rome, 1902); not found openly scanned.",
-      "consequence": "Between 1553 and 1767 this page has one entry, a manuscript of 1697. The succession of patriarchs named here was not checked."
+      "missing": "Eucharistic books under Abdisho IV and evidence of which communities used the forms copied by Patriarch Joseph.",
+      "next_source": "Seek dated altar books from the period of Abdisho IV and local copies of Joseph’s formulas, beginning with the readings in Vat. sir. 44, image 30.",
+      "consequence": "The manuscripts of 1691 and 1701 establish two places where Joseph copied this liturgy. They supply no continuous history from Abdisho IV to the Catholic books of Amida."
     }
   ]
 }

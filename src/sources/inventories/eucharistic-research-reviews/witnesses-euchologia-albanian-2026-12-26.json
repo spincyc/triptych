@@ -1,0 +1,668 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "witnesses-euchologia-albanian-2026-12-26",
+  "title": "Otranto and Calabria, and Albanian propers",
+  "lane": "euchologia-albanian",
+  "side": "eastern and western",
+  "checked_on": "2026-12-26",
+  "reviewed_on": "2026-12-26",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/byzantine-collations-2026-12.json",
+  "coverage_rows": [
+    "italo-albanian",
+    "roman-historical-vernacular-witness-controls"
+  ],
+  "baseline": "6ff183ece4",
+  "assessment": {
+    "narrowed": 3,
+    "closed": 1
+  },
+  "scope": "This review lists only questions advanced since the baseline. A dossier can contribute a new reading without retiring a question. A narrowed question retains a specific unresolved part. Closed refers to the named question alone.",
+  "uses": [
+    {
+      "use": "Byzantine Catholic liturgies: collated text changes, missing acts and declared gaps (December 2026 review)",
+      "inventory": "src/sources/inventories/eucharistic-stages/byzantine-collations-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "byzantine-collations-2026-12:italo-greek-1371-1595",
+          "status": "narrowed",
+          "finding": "Barb.gr.428, a sixteenth-century Calabrian book, has a later Filioque at f. 29v and an uncancelled epiclesis at ff. 32v–33r. The addition has no firm date relative to 1595.",
+          "period_at_baseline": "1371–1595",
+          "question_at_baseline": "Dated Italo-Greek Eucharistic manuscripts showing whether the epiclesis was struck and the Filioque added after 1284 and 1371.",
+          "remaining": "The date of the addition to the Creed in Barb.gr.428 and evidence from copies securely dated before 1595 for the treatment of the epiclesis."
+        },
+        {
+          "gap": "byzantine-collations-2026-12:italo-greek-1054-1266",
+          "status": "closed",
+          "finding": "The 1177 cathedral book of Otranto supplies a Norman-period witness. Basil on ff. 3r and 6r–7v and Chrysostom on ff. 139r–162r are directly documented, including distinct epiclesis responses.",
+          "period_at_baseline": "1054–1266",
+          "question_at_baseline": "Eucharistic books that follow the southern Italian euchologia of the tenth and eleventh centuries into the Norman period."
+        }
+      ]
+    },
+    {
+      "use": "Bounded Byzantine book states: Greek, Ruthenian, Vulgata and early Slavonic witnesses",
+      "inventory": "src/sources/inventories/eucharistic-stages/byzantine.json",
+      "dispositions": [
+        {
+          "gap": "byzantine-stages:greek-medieval",
+          "status": "narrowed",
+          "finding": "Compared Barberini with the dated 1177 Otranto euchologion, including the institution, invocation and intercessions on ff. 156r–158v. The intervening books and first printings remain to be compared.",
+          "period_at_baseline": "eighth century to early print",
+          "question_at_baseline": "The prayers selected from Barberini have yet to be traced through dated medieval witnesses to the earliest Greek printings.",
+          "remaining": "The sequence of Greek witnesses between Barberini, the Otranto book of 1177 and the earliest printed liturgies."
+        }
+      ]
+    },
+    {
+      "use": "The language of the Mass and its local forms",
+      "inventory": "src/sources/inventories/eucharistic-stages/languages-missions-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "languages-missions:gap-geez-albanian",
+          "status": "narrowed",
+          "finding": "Shkodër item 513, images 195–196, agrees with TITUS 125 at the transition from the Gospel to the postcommunion. Other propers and evidence for a Roman Mass translated into Ge’ez remain open.",
+          "period_at_baseline": "16th century",
+          "question_at_baseline": "The evidence for a Roman Mass in Ge’ez, and comparison of Buzuku’s Albanian propers with the surviving copy.",
+          "remaining": "Evidence for a Roman Mass translated into Ge’ez, further Albanian propers and the precise relation of the photographed pages to the Vatican volume."
+        }
+      ]
+    }
+  ],
+  "searches": [
+    "Italian and English combinations of Italo-Greek euchologia 12th century southern Italy Otranto Calabria Galactione Parenti and Sigla Ott. gr. 344, Vat. gr. 1875, Barb. gr. 428, with Pinakes and BAV manifests. Surveyed disordered gatherings in Ott. gr. 344 to locate the Chrysostom heading on f. 149r.",
+    "Barb. gr. 428 euchologion Calabria Filioque, dating and Jacob in French and Italian and 1575, checking whether the clause is Eucharistic and whether annotation can be dated.",
+    "LOC Sinai Syrian and Arabic Melkite Chrysostom and Basil in search of pre-1612 Antioch books. No securely localizable new Antioch witness.",
+    "Czech liturgy 2006 site exarchat.cz and German 2010 Ukrainian exarchate translation. No new authenticated edition located.",
+    "Buzuku Meshari 1555 scan facsimile Eqrem Çabej, BKSH catalogue, Shkodër item 513, Vatican R.G. Liturgia III 194, Latin sources in Italian and Albanian.",
+    "Followed Shkodër viewer through its public manifest to the run of sanctoral texts containing Apollinaris. Compared the two pages against TITUS 125."
+  ],
+  "versions": [
+    {
+      "id": "byzantine-collations-2026-12:otranto-basil-1177",
+      "label": "The anaphora of Basil in the cathedral book of Otranto",
+      "date_label": "1177",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Vatican, Ott.gr.344, ff. 3r, 6r–7v"
+    },
+    {
+      "id": "byzantine-collations-2026-12:calabria-basil-late-twelfth",
+      "label": "The anaphora of Basil in a Calabrian euchologion",
+      "date_label": "late 12th century",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Vatican, Vat.gr.1875, ff. 19r–21r"
+    },
+    {
+      "id": "byzantine-collations-2026-12:calabria-chrysostom-sixteenth",
+      "label": "A corrected Creed and a surviving epiclesis in Calabria",
+      "date_label": "16th-century book, later addition undated",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Vatican, Barb.gr.428, images 0034–0042"
+    },
+    {
+      "id": "byzantine-stages:otranto-chrysostom-1177",
+      "label": "Chrysostom in the cathedral book of Otranto",
+      "date_label": "1177",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Vatican, Ott.gr.344, ff. 139–162"
+    },
+    {
+      "id": "languages-missions:buzuku-1555",
+      "label": "Gjon Buzuku’s Albanian Mass prayers",
+      "date_label": "Completed 5 January 1555",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Vatican Library, R.G. Liturgia III, 194, as transcribed in TITUS"
+    }
+  ],
+  "placements": [
+    {
+      "transition": "byzantine-collations-2026-12:otranto-to-calabria-chrysostom",
+      "from_stage": "byzantine-stages:otranto-chrysostom-1177",
+      "to_stage": "byzantine-collations-2026-12:calabria-chrysostom-sixteenth",
+      "change_count": 3
+    },
+    {
+      "transition": "byzantine-stages:barberini-to-otranto-1177",
+      "from_stage": "byzantine-stages:barberini",
+      "to_stage": "byzantine-stages:otranto-chrysostom-1177",
+      "change_count": 13
+    }
+  ],
+  "review_files": {
+    "packet_sha256": "46d1aeac5f529a0e9e1007f9a5db6de094ea4d6a557c9d1fe923a01a1fe8461a",
+    "assessment_sha256": "f0151eb29a93c9ac179e0a6585bd7974079d35f73804708fdbf8319978605fd3",
+    "cold_review_sha256": "4b2136c633293b0cb0833fdb52bce51055503314fdfc21599d2422dec0389a28",
+    "buzuku_evidence_sha256": "2d3589a49eff49f7fe69e8231312f3fc135aa5f9ddb1695397c475ff236eda6c",
+    "buzuku_review_sha256": "db218e7c66a38cab67709fb1ef0abb9ba1de91353fcd35b8f330bf249eb42616"
+  },
+  "independent_review": "The Otranto manuscript supplies the Norman-period witness. A second hand entered the Creed addition in the later Calabrian book, with no year for that action. The Shkodër photographs (images 195–196) and TITUS both pass from the Gospel acclamation to the postcommunion. Lippe prints intervening texts. The layout cannot establish what was left unsaid at Mass.",
+  "unexamined": "For open and narrowed questions, the matching gap in the named inventory gives the remaining range, required evidence and next source. No negative conclusion about an entire tradition follows from an inaccessible book.",
+  "storage": "Retain references, selected findings and hashes. No external page image or scan is reproduced here. Files with the same digest are a single acquisition even when used in more than one comparison.",
+  "acquisitions": [
+    {
+      "url": "https://pinakes.irht.cnrs.fr/notices/cote/65587/",
+      "sha256": "2e002d9cd58ff0484630f327b0178ff7d1c3b03cb3a76382a950904c93921975",
+      "locus": "Pinakes, copyist and composition no. 0, ff. 1–232v"
+    },
+    {
+      "url": "https://allographica.eu/corpus/manoscritto/view?id=3",
+      "sha256": "526f8881b7b0f76712885a30de2d1b5d50675d23cece55b84f14f701d647542e",
+      "locus": "Marco Maggiore, Descrizione e contenuto"
+    },
+    {
+      "url": "https://saltalas.com/wp-content/uploads/2024/12/salt1_13.pdf",
+      "sha256": "79cbc1ef1f635d0c3702cf47f635bdd2e834ed8e16918f9f0b51d4bbdb0c7209",
+      "locus": "Title and pp. 231–237, PDF pp. 1–8, especially pp. 232–233 and 236–237"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiif/MSS_Ott.gr.344/manifest.json",
+      "sha256": "a347ff812c55d7623e44c23e2b54ba591021d4d6a796cc84ed7e94fc4e11136c",
+      "locus": "IIIF canvas labels, Vatican Ott.gr.344"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/manifest.json",
+      "sha256": "c6678761047f4b05904fa30bcd5741db14e399070442d056377783165e131d5f",
+      "locus": "IIIF canvas labels, Vatican Barb.gr.336"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiif/MSS_Vat.gr.1875/manifest.json",
+      "sha256": "253b97c05b9000d2f7bcb8b495af6a7fe1826c2341e420c07b5efc90159d4d75",
+      "locus": "IIIF canvas labels, Vatican Vat.gr.1875"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiif/MSS_Barb.gr.428/manifest.json",
+      "sha256": "698474d69725dad042b1684a1feddc7f7cc98383271093ab99ba2db0666d012a",
+      "locus": "IIIF canvas labels, Vatican Barb.gr.428"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0015_fa_0003r.jp2/full/680,/0/default.jpg",
+      "sha256": "700f41716f338113100eb71428ddbedfed450083f0843b7d07125441108bca5a",
+      "locus": "Ott.gr.344, image 0015, f. 3r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0021_fa_0006r.jp2/full/680,/0/default.jpg",
+      "sha256": "cca81e225d945dbbc91067ec9104ee0c1c683407b59911371acf4334657e2151",
+      "locus": "Ott.gr.344, image 0021, f. 6r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0022_fa_0006v.jp2/full/680,/0/default.jpg",
+      "sha256": "dde7eb00396e02a3093cb2e049861087cba0749462bab1384cc88e9be33e104f",
+      "locus": "Ott.gr.344, image 0022, f. 6v"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0023_fa_0007r.jp2/full/680,/0/default.jpg",
+      "sha256": "b3b401a23dea53dd07ed81e001866ec7a3258b9f7381d01fe334c223ca3462d5",
+      "locus": "Ott.gr.344, image 0023, f. 7r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0024_fa_0007v.jp2/full/1024,/0/default.jpg",
+      "sha256": "0acfcd3215cc608f74bfba48a7f688a416341d3cb397736cc355eaed1c1406ec",
+      "locus": "Ott.gr.344, image 0024, f. 7v"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0307_fa_0139r.jp2/full/1150,/0/default.jpg",
+      "sha256": "2e02c910fd56820f27bff881becd57c481952872639c70358bb296285a7d2a31",
+      "locus": "Ott.gr.344, image 0307, f. 139r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0338_fa_0154v.jp2/full/1150,/0/default.jpg",
+      "sha256": "90a03c9ac9c6abddaaaa63c5e2e71bddc5970d483cfe3752a2dc35afa71ece9f",
+      "locus": "Ott.gr.344, image 0338, f. 154v"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0346_fa_0157v.jp2/full/1150,/0/default.jpg",
+      "sha256": "2a2a3f6939b5b1ef63b7eb9edc75da815b2461464ab450bab5eafafa10aa868e",
+      "locus": "Ott.gr.344, image 0346, f. 157v"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0347_fa_0158r.jp2/full/1150,/0/default.jpg",
+      "sha256": "16b2447009819dd56a50d2f884918e47a0022ff019a99fd2ab9630b7624d7aaa",
+      "locus": "Ott.gr.344, image 0347, f. 158r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0308_fa_0139v.jp2/full/700,/0/default.jpg",
+      "sha256": "075b6944f992d2e4d71135ce430f5c2ac0b2d0467ffdd741bac39e4f90978e32",
+      "locus": "Ott.gr.344, image 0308, f. 139v"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0309_fa_0140r.jp2/full/700,/0/default.jpg",
+      "sha256": "68e084a692b767d7100d91be676885ee8e1285d58c93669209073e90cb14c829",
+      "locus": "Ott.gr.344, image 0309, f. 140r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0310_fa_0140v.jp2/full/700,/0/default.jpg",
+      "sha256": "0bce1a2d4d777b21333a95b36f95e2a80bb34593028b0c44681ceef2355706a6",
+      "locus": "Ott.gr.344, image 0310, f. 140v"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0311_fa_0141r.jp2/full/700,/0/default.jpg",
+      "sha256": "2657e89d7335f51b57386d2e96dbff242bb27dc3dc6b4805bd7d126783af6bf1",
+      "locus": "Ott.gr.344, image 0311, f. 141r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0312_fa_0141v.jp2/full/700,/0/default.jpg",
+      "sha256": "5767b0fa1d87396f8b389dfe2eef237de4a79a7d2a7deb0113696b5b9fb159a9",
+      "locus": "Ott.gr.344, image 0312, f. 141v"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0313_fa_0142r.jp2/full/700,/0/default.jpg",
+      "sha256": "6d0b020eb2541d64cdd242265e9a8063c6a4080c92bb00580238f904b03a35a8",
+      "locus": "Ott.gr.344, image 0313, f. 142r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0314_fa_0142v.jp2/full/700,/0/default.jpg",
+      "sha256": "6da9f90b28a58846b333a9a03c38491b22c2d8dad76aa81a4bacf43a2641a134",
+      "locus": "Ott.gr.344, image 0314, f. 142v"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0315_fa_0143r.jp2/full/700,/0/default.jpg",
+      "sha256": "157acf5b7d9aae2e4a15a98dcc3b25a8f6366e6dd3be9db6be1c0448e8693503",
+      "locus": "Ott.gr.344, image 0315, f. 143r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0316_fa_0143v.jp2/full/700,/0/default.jpg",
+      "sha256": "af12c6666c253a0a486750461cd03a06f26eff1cdffaf2b92ff6d970a4ad86f5",
+      "locus": "Ott.gr.344, image 0316, f. 143v"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0317_fa_0144r.jp2/full/700,/0/default.jpg",
+      "sha256": "100da1de7b2b8010cb02bab5c6e1ab4eae7e77d1f8d07f126494bb5e34192e7c",
+      "locus": "Ott.gr.344, image 0317, f. 144r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0318_fa_0144v.jp2/full/700,/0/default.jpg",
+      "sha256": "5cec726058082675e94ecdb14656dc528066d7861f0edfd07ac27739bab255f8",
+      "locus": "Ott.gr.344, image 0318, f. 144v"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0319_fa_0145r.jp2/full/700,/0/default.jpg",
+      "sha256": "cd12c7e888bf383ce2d76763f60bb344ad564b640e47252a2aabb89ea647dfac",
+      "locus": "Ott.gr.344, image 0319, f. 145r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0327_fa_0149r.jp2/full/700,/0/default.jpg",
+      "sha256": "277a84904179beffef78007d39af8f9dbe66c46e0cae6dee6224d1e78e0d1564",
+      "locus": "Ott.gr.344, image 0327, f. 149r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0330_fa_0150v.jp2/full/700,/0/default.jpg",
+      "sha256": "3d7f2c997d9bfcf596cf5d4b2c454203fa80a4d7c32c3cb3a492de78c1f253a5",
+      "locus": "Ott.gr.344, image 0330, f. 150v"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0331_fa_0151r.jp2/full/700,/0/default.jpg",
+      "sha256": "70e6bee5510de04bbd551cd89a06713faedc1d2da53f523341d0cd7bfa192f09",
+      "locus": "Ott.gr.344, image 0331, f. 151r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0332_fa_0151v.jp2/full/700,/0/default.jpg",
+      "sha256": "15110af59284f8ce7294d7e42ad6f81acbd4e9ccae51c6d51fd1fabeeb5fbac1",
+      "locus": "Ott.gr.344, image 0332, f. 151v"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0333_fa_0152r.jp2/full/700,/0/default.jpg",
+      "sha256": "3b8441f63404c872465cbc20f4039c48225cc6896ca24bf8d267784be379ecdf",
+      "locus": "Ott.gr.344, image 0333, f. 152r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0337_fa_0154r.jp2/full/700,/0/default.jpg",
+      "sha256": "7d5e1fa326c739e28b8966d0bbe0e9082bf5e92ba447528045a7e0a302a5d76c",
+      "locus": "Ott.gr.344, image 0337, f. 154r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0339_fa_0155r.jp2/full/700,/0/default.jpg",
+      "sha256": "5e70655ecc4c33d6405c0b44d8de2146698b367310633d30f561cfc8e6f6ac0a",
+      "locus": "Ott.gr.344, image 0339, f. 155r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0340_fa_0155v.jp2/full/700,/0/default.jpg",
+      "sha256": "872778217bfd420cb2f837c7b457e51bf3d8271a25f5c82c5ee1e072052274d6",
+      "locus": "Ott.gr.344, image 0340, f. 155v"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0341_fa_0156r.jp2/full/700,/0/default.jpg",
+      "sha256": "36af96b7ae8a2c5fd73d12faf668d3c6350e184d85274f9bf236c462c8f4b179",
+      "locus": "Ott.gr.344, image 0341, f. 156r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0342_fa_0156v.jp2/full/700,/0/default.jpg",
+      "sha256": "ba5de0f0d89f203e439af6860acf6a2709e3994c06230a8e51f17743a9d76305",
+      "locus": "Ott.gr.344, image 0342, f. 156v"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0345_fa_0157r.jp2/full/700,/0/default.jpg",
+      "sha256": "309e41868e06b771c2b6b4a66284b77a3d52a12f630bc80bb8e5cf27cb363359",
+      "locus": "Ott.gr.344, image 0345, f. 157r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0348_fa_0158v.jp2/full/700,/0/default.jpg",
+      "sha256": "6fbbe9d6e8439dd1d6ae62fa956b9306cd3d490e32507192541340e4b9ec7ca0",
+      "locus": "Ott.gr.344, image 0348, f. 158v"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0349_fa_0159r.jp2/full/700,/0/default.jpg",
+      "sha256": "e6692c32230936f43f4ec7859ba58fe35ba50300a41b343b5521c0cee6fb8f52",
+      "locus": "Ott.gr.344, image 0349, f. 159r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0353_fa_0161r.jp2/full/700,/0/default.jpg",
+      "sha256": "3bd9d7c92cbb15917db2f9a38d572640c482ba1630c4ec4704bc2a9e9d42f6d1",
+      "locus": "Ott.gr.344, image 0353, f. 161r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0354_fa_0161v.jp2/full/700,/0/default.jpg",
+      "sha256": "742050a1d125321502dc1864dcb430e9162676c48afd26d9685358ac1d45f934",
+      "locus": "Ott.gr.344, image 0354, f. 161v"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0355_fa_0162r.jp2/full/700,/0/default.jpg",
+      "sha256": "73e44792467bfdddaabf450bda9181001ef5941ee0236fc335aafe9a458679cb",
+      "locus": "Ott.gr.344, image 0355, f. 162r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0051_fa_0023r.jp2/full/600,/0/default.jpg",
+      "sha256": "417ece9067f751e8755bbbf2b23db1aab9d0d4fc8ae87693832557e6556da37f",
+      "locus": "Barb.gr.336, image 0051, f. 23r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0052_fa_0023v.jp2/full/600,/0/default.jpg",
+      "sha256": "22e1193012fdbdb854273fb09bc74ce64c1363d695c7f25ff470759225f186a2",
+      "locus": "Barb.gr.336, image 0052, f. 23v"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0060_fa_0027v.jp2/full/600,/0/default.jpg",
+      "sha256": "8ace669e972d9e4902711cdf45f9930fff2f6a9243945a8ce39b73da2b74b5e7",
+      "locus": "Barb.gr.336, image 0060, f. 27v"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0061_fa_0028r.jp2/full/600,/0/default.jpg",
+      "sha256": "5cc277fecd59b70ecb669450ed33b32bf9b0b0881f9b8d97808258bc015c7b3a",
+      "locus": "Barb.gr.336, image 0061, f. 28r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0062_fa_0028v.jp2/full/600,/0/default.jpg",
+      "sha256": "6eaaf1e4bf2f035e2961cf4445c2a7b92aeb1c21c192fe10a8f6cbb29f3cd20a",
+      "locus": "Barb.gr.336, image 0062, f. 28v"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0063_fa_0029r.jp2/full/600,/0/default.jpg",
+      "sha256": "48f1324dd38c7078b1dc2ec6305fce7d36c12b8b832aff9dc8aaca7ae253b50e",
+      "locus": "Barb.gr.336, image 0063, f. 29r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0065_fa_0030r.jp2/full/600,/0/default.jpg",
+      "sha256": "78a7d4d14151b2e1d07ada1da1234ae322eaaa40645346fbf7ae790598ca5b85",
+      "locus": "Barb.gr.336, image 0065, f. 30r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0066_fa_0030v.jp2/full/600,/0/default.jpg",
+      "sha256": "c3112aab989ef84059bc613d0d03db8ed446d539c96138633bc70f0aeabed7f0",
+      "locus": "Barb.gr.336, image 0066, f. 30v"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0067_fa_0031r.jp2/full/600,/0/default.jpg",
+      "sha256": "8bbd48b115e62abbd548c296dc7604c5975d94db7af022261e94d01820f6b1f4",
+      "locus": "Barb.gr.336, image 0067, f. 31r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0069_fa_0032r.jp2/full/600,/0/default.jpg",
+      "sha256": "66b10128cee49423f629549149cf8aaf39e3615737592b1c6dfe27bffb093461",
+      "locus": "Barb.gr.336, image 0069, f. 32r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0072_fa_0033v.jp2/full/600,/0/default.jpg",
+      "sha256": "d0246aeafa699fbf0e6cbbf23ec82d7674744e00619ad16e86bf130dfa6f72c4",
+      "locus": "Barb.gr.336, image 0072, f. 33v"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0073_fa_0034r.jp2/full/600,/0/default.jpg",
+      "sha256": "979b5da5b926f2cc477631e72251a58af0d087d92c6a43e072bc25159cbcea91",
+      "locus": "Barb.gr.336, image 0073, f. 34r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0074_fa_0034v.jp2/full/600,/0/default.jpg",
+      "sha256": "5cbf7e8ebe55012c1c95025f1afe67ee430e0000a3c8c3cc73e078321cd87021",
+      "locus": "Barb.gr.336, image 0074, f. 34v"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0075_fa_0035r.jp2/full/600,/0/default.jpg",
+      "sha256": "85a0e872a6ed8656d757b6134db5bf75292d1a9381a6763e06fa1772fece9d5b",
+      "locus": "Barb.gr.336, image 0075, f. 35r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.gr.1875/Vat.gr.1875_0041_fa_0019r.jp2/full/800,/0/default.jpg",
+      "sha256": "c782b04c8fc10b52432dd4a3656d248fc262267d89703f6f66e4734227efb321",
+      "locus": "Vat.gr.1875, image 0041, f. 19r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.gr.1875/Vat.gr.1875_0043_fa_0020r.jp2/full/800,/0/default.jpg",
+      "sha256": "03c7a2ff9f9ceba61dc88eaf0ee6d841e1b121a8620bf2d181750d6eebbec580",
+      "locus": "Vat.gr.1875, image 0043, f. 20r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.gr.1875/Vat.gr.1875_0044_fa_0020v.jp2/full/800,/0/default.jpg",
+      "sha256": "b841919ecba039274219d58ad103417db1dedce20e6587a329d84652e12031d7",
+      "locus": "Vat.gr.1875, image 0044, f. 20v"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.gr.1875/Vat.gr.1875_0045_fa_0021r.jp2/full/800,/0/default.jpg",
+      "sha256": "2bab92f5be7f97b850c63820369b903ba43d27b15985574631b7326c7c29c79c",
+      "locus": "Vat.gr.1875, image 0045, f. 21r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.428/Barb.gr.428_0006.jp2/full/1024,/0/default.jpg",
+      "sha256": "fa318f761dda396710283c9dbf3dcd154bfcae458bb90eb3322287732d9e612a",
+      "locus": "Barb.gr.428, image 0006 (opening)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.428/Barb.gr.428_0034.jp2/full/1024,/0/default.jpg",
+      "sha256": "a58f31a0f05c469470389ab5441c37290fc1f5bc06bd703613000396c85aecc5",
+      "locus": "Barb.gr.428, image 0034 (opening)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.428/Barb.gr.428_0035.jp2/full/1024,/0/default.jpg",
+      "sha256": "e99120b329793923d8bfb4ee6707a196824882cf7a3840b7d594b3fa7866ab78",
+      "locus": "Barb.gr.428, image 0035 (opening)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.428/Barb.gr.428_0036.jp2/full/1024,/0/default.jpg",
+      "sha256": "8786a8ef17709e510572f98f1f04fc7fd4b95e0dd1e56358bf4e8a2c841ef911",
+      "locus": "Barb.gr.428, image 0036 (opening)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.428/Barb.gr.428_0038.jp2/full/1024,/0/default.jpg",
+      "sha256": "f63a99d888198e2b087bcde5c00a20dbbd8bfbb568e5ff9a73791f0a90be3d30",
+      "locus": "Barb.gr.428, image 0038 (opening)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.428/Barb.gr.428_0039.jp2/full/1024,/0/default.jpg",
+      "sha256": "44a3b794b21849452c2270ec33afd54ee987af456559073b8ed8275711078547",
+      "locus": "Barb.gr.428, image 0039 (opening)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.428/Barb.gr.428_0040.jp2/full/1024,/0/default.jpg",
+      "sha256": "48358fd72796411e95f991908d7d2bc0bea63aaeea73fde3763793df6b28c6b4",
+      "locus": "Barb.gr.428, image 0040 (opening)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.428/Barb.gr.428_0041.jp2/full/1024,/0/default.jpg",
+      "sha256": "d3ad25a91912ebaf339f180b8e51919e48d5bab745b88abc5cb0cff0cafa4689",
+      "locus": "Barb.gr.428, image 0041 (opening)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.428/Barb.gr.428_0042.jp2/full/1024,/0/default.jpg",
+      "sha256": "e0201bb61bf5d36890c1a133fc08e53a72ab60b884e98eaf42a4d0ed70da8b2d",
+      "locus": "Barb.gr.428, image 0042 (opening)"
+    },
+    {
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/alban/buzuku/buzuk124.htm",
+      "sha256": "bab8ddecee336c74c7ebd4c809239f412b4762d9f68ebd4f27be9727fdab9c60",
+      "locus": "TITUS part 124, page marker 326, A 087v / B 097v at line 1, continuing through line 73 before part 125."
+    },
+    {
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/alban/buzuku/buzuk125.htm",
+      "sha256": "0ff4823bad0867856b74f87788e200b96cca457b527fc17831b886b705895244",
+      "locus": "TITUS part 125, lines 74–90, then p. 328, A 088r / B 098r, lines 1–48. Apollinaris occupies lines 74–90 and 1–27, James 28–48."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme01cath/missaleromanumme01cath.pdf",
+      "sha256": "c6e1420df4a5345c25cc4371ddc7c09f3dc3117a6d6b27ab2d77e9e1113cc5b2",
+      "locus": "Lippe, Missale Romanum Mediolani 1474, vol. I (1899), rendered PDF 389–390, printed pp. 355–356. On p. 355 lines 15–19 collect, 25–37 Gospel, 38–39 offertory. On p. 356 lines 1–7 Secret and Communion, 8–12 postcommunion and 13–40 James."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/items/show/513",
+      "sha256": "8f0579f3362d5fff8279633745cd33f08cf30ff6ea0ef9617e9e34315b651b11",
+      "locus": "Arkivat Shkoder item 513, description and subject, date and author. Describes the 1555 book in photocopies."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/archive/fullsize/a04d8d79d650aa7ddb3ba58f48e39a4b.jpg",
+      "sha256": "53fd9503c10f3220855d6dfed9b634235c62021b1c52ecc9556be90542520582",
+      "locus": "Item 513, displayed photographic image. Handwritten notes on missing leaves and pagination, including Vatican shelfmark at the head. No prayer leaf visible."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/deepzoom-viewer/index/show/filename/513",
+      "sha256": "223ec3a1db9e902ef5813b5b17b300b153e5df3abd68e3dc4d637372047e1d79",
+      "locus": "Shkodër item 513, digital viewer identifies digitized/513/513.js as the source of the pages."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/513.js",
+      "sha256": "0774225eb3c242ffa9992bce271de1a6d78365cc9dedefd604d9e54aa6f651b1",
+      "locus": "University of Shkodër, Arkivat Shkoder item 513. The sequence has 244 scans. Asset output-194 is order 195, output-195 order 196. These are viewer numbers, not printed foliation."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-194.xml",
+      "sha256": "d089c3b8af297051fffa2e4ff9db405aa64d14868cbdbbc5fcecdca870920a78",
+      "locus": "Order 195, output-194, lower right column after Mary Magdalene. Heading for Apollinaris and Oratio followed by Albanian collect, reference for the Epistle, Luke 22 and beginning of Gospel. TITUS part 125 lines 74–90."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-194_files/10/0_0.jpg",
+      "sha256": "f6d8d50e995e4b1330bedc8de34cc38bbe5b919c06b5ef044cf8857e9b303ddf",
+      "locus": "Shkodër item 513 output-194, level 10, tile 0,0. Order 195, output-194, lower right column after Mary Magdalene. Heading for Apollinaris and Oratio followed by Albanian collect, reference for the Epistle, Luke 22 and beginning of Gospel. TITUS part 125 lines 74–90."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-194_files/10/0_1.jpg",
+      "sha256": "c4db62df7bd45d0cfa35f13cad060a3ba0506b84a6288970c010040a9636fb43",
+      "locus": "Shkodër item 513 output-194, level 10, tile 0,1. Order 195, output-194, lower right column after Mary Magdalene. Heading for Apollinaris and Oratio followed by Albanian collect, reference for the Epistle, Luke 22 and beginning of Gospel. TITUS part 125 lines 74–90."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-194_files/10/0_2.jpg",
+      "sha256": "2b0460d6c82dfa5946cd8bd9df4199efbf7c6edca06a9def6b258a8d11db58f3",
+      "locus": "Shkodër item 513 output-194, level 10, tile 0,2. Order 195, output-194, lower right column after Mary Magdalene. Heading for Apollinaris and Oratio followed by Albanian collect, reference for the Epistle, Luke 22 and beginning of Gospel. TITUS part 125 lines 74–90."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-194_files/10/0_3.jpg",
+      "sha256": "b0ac55ba38290df7e8be7e02e305085d7264073931e607a012784d0d624803bd",
+      "locus": "Shkodër item 513 output-194, level 10, tile 0,3. Order 195, output-194, lower right column after Mary Magdalene. Heading for Apollinaris and Oratio followed by Albanian collect, reference for the Epistle, Luke 22 and beginning of Gospel. TITUS part 125 lines 74–90."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-194_files/10/1_0.jpg",
+      "sha256": "3aaa4d0a77c7fa7a5e06d0ebdc9986011ed29a9781493d40db9562260be213d2",
+      "locus": "Shkodër item 513 output-194, level 10, tile 1,0. Order 195, output-194, lower right column after Mary Magdalene. Heading for Apollinaris and Oratio followed by Albanian collect, reference for the Epistle, Luke 22 and beginning of Gospel. TITUS part 125 lines 74–90."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-194_files/10/1_1.jpg",
+      "sha256": "97cadf257c3e5e8cf3c598ba3bc58b4e2f8a8cb0da2e66c31a5c4bf8f9a17c34",
+      "locus": "Shkodër item 513 output-194, level 10, tile 1,1. Order 195, output-194, lower right column after Mary Magdalene. Heading for Apollinaris and Oratio followed by Albanian collect, reference for the Epistle, Luke 22 and beginning of Gospel. TITUS part 125 lines 74–90."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-194_files/10/1_2.jpg",
+      "sha256": "9f3b54a3576860815f55a89732f2c275d468387f71a0bf9b9083af6448b652a2",
+      "locus": "Shkodër item 513 output-194, level 10, tile 1,2. Order 195, output-194, lower right column after Mary Magdalene. Heading for Apollinaris and Oratio followed by Albanian collect, reference for the Epistle, Luke 22 and beginning of Gospel. TITUS part 125 lines 74–90."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-194_files/10/1_3.jpg",
+      "sha256": "5cd78005ac6fb463ea2fde1985c538e2ce7d1cb39b5ee21b4149305d9d2b8248",
+      "locus": "Shkodër item 513 output-194, level 10, tile 1,3. Order 195, output-194, lower right column after Mary Magdalene. Heading for Apollinaris and Oratio followed by Albanian collect, reference for the Epistle, Luke 22 and beginning of Gospel. TITUS part 125 lines 74–90."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-194_files/10/2_0.jpg",
+      "sha256": "aa200c063729d3f8aa24d075d71427d856d7c623bff42e4eb4f51ac59dc79a0d",
+      "locus": "Shkodër item 513 output-194, level 10, tile 2,0. Order 195, output-194, lower right column after Mary Magdalene. Heading for Apollinaris and Oratio followed by Albanian collect, reference for the Epistle, Luke 22 and beginning of Gospel. TITUS part 125 lines 74–90."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-194_files/10/2_1.jpg",
+      "sha256": "ed743c29c746d507d47c80885dec501d465db1cf61fb09fff5ff4e8aa9f11892",
+      "locus": "Shkodër item 513 output-194, level 10, tile 2,1. Order 195, output-194, lower right column after Mary Magdalene. Heading for Apollinaris and Oratio followed by Albanian collect, reference for the Epistle, Luke 22 and beginning of Gospel. TITUS part 125 lines 74–90."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-194_files/10/2_2.jpg",
+      "sha256": "cd0aa1a0b430c6300ca7d08f30eb0a81c6cf0f14e52a0fa0e05030f29026f2a6",
+      "locus": "Shkodër item 513 output-194, level 10, tile 2,2. Order 195, output-194, lower right column after Mary Magdalene. Heading for Apollinaris and Oratio followed by Albanian collect, reference for the Epistle, Luke 22 and beginning of Gospel. TITUS part 125 lines 74–90."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-194_files/10/2_3.jpg",
+      "sha256": "7fd7d0914794221f4096819f857782b77d64222c7d724f795fd01cc561220042",
+      "locus": "Shkodër item 513 output-194, level 10, tile 2,3. Order 195, output-194, lower right column after Mary Magdalene. Heading for Apollinaris and Oratio followed by Albanian collect, reference for the Epistle, Luke 22 and beginning of Gospel. TITUS part 125 lines 74–90."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-195.xml",
+      "sha256": "f47ea166a3e1504faab2a4b9874f0b877ef57f457027d5e5effac4f954459c7b",
+      "locus": "Order 196, output-195, upper and middle left column. Gospel to the twelve tribes, Latin acclamation then Latin heading for the postcommunion and Albanian prayer naming Apollinaris, followed by James. TITUS part 125 p. 328 lines 1–28."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-195_files/10/0_0.jpg",
+      "sha256": "c6888c1f11c65946ef3ea846c08af6f1f68742d61c51ba00a56470f9059ae6e1",
+      "locus": "Shkodër item 513 output-195, level 10, tile 0,0. Order 196, output-195, upper and middle left column. Gospel to the twelve tribes, Latin acclamation then Latin heading for the postcommunion and Albanian prayer naming Apollinaris, followed by James. TITUS part 125 p. 328 lines 1–28."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-195_files/10/0_1.jpg",
+      "sha256": "ea712b2647dd8d75c70c319503472eef862a5a2031cd5dc5da09a4e389745ccf",
+      "locus": "Shkodër item 513 output-195, level 10, tile 0,1. Order 196, output-195, upper and middle left column. Gospel to the twelve tribes, Latin acclamation then Latin heading for the postcommunion and Albanian prayer naming Apollinaris, followed by James. TITUS part 125 p. 328 lines 1–28."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-195_files/10/0_2.jpg",
+      "sha256": "6495460cd7aed37bf336033c691d1c84bbe47016b5cce15a1eabd9a18035da37",
+      "locus": "Shkodër item 513 output-195, level 10, tile 0,2. Order 196, output-195, upper and middle left column. Gospel to the twelve tribes, Latin acclamation then Latin heading for the postcommunion and Albanian prayer naming Apollinaris, followed by James. TITUS part 125 p. 328 lines 1–28."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-195_files/10/0_3.jpg",
+      "sha256": "6e65811a805402a1ad7ecb9c1a3adae6b023bee13147cb359b8fb72dac7bb261",
+      "locus": "Shkodër item 513 output-195, level 10, tile 0,3. Order 196, output-195, upper and middle left column. Gospel to the twelve tribes, Latin acclamation then Latin heading for the postcommunion and Albanian prayer naming Apollinaris, followed by James. TITUS part 125 p. 328 lines 1–28."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-195_files/10/1_0.jpg",
+      "sha256": "827cb8809b01828ee6862e708133553a2e25b2dc16b24e119d58add8c74bfb8a",
+      "locus": "Shkodër item 513 output-195, level 10, tile 1,0. Order 196, output-195, upper and middle left column. Gospel to the twelve tribes, Latin acclamation then Latin heading for the postcommunion and Albanian prayer naming Apollinaris, followed by James. TITUS part 125 p. 328 lines 1–28."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-195_files/10/1_1.jpg",
+      "sha256": "9063e9cc391ab77605406a1c40aef118553326cefea275f3018e3d773a95789c",
+      "locus": "Shkodër item 513 output-195, level 10, tile 1,1. Order 196, output-195, upper and middle left column. Gospel to the twelve tribes, Latin acclamation then Latin heading for the postcommunion and Albanian prayer naming Apollinaris, followed by James. TITUS part 125 p. 328 lines 1–28."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-195_files/10/1_2.jpg",
+      "sha256": "c223d0feb75faa7b853389043f000f5a9374a13a898157219385c1623820cc25",
+      "locus": "Shkodër item 513 output-195, level 10, tile 1,2. Order 196, output-195, upper and middle left column. Gospel to the twelve tribes, Latin acclamation then Latin heading for the postcommunion and Albanian prayer naming Apollinaris, followed by James. TITUS part 125 p. 328 lines 1–28."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-195_files/10/1_3.jpg",
+      "sha256": "554c35af1d9de1185ea541ce82b05bd148cf28bbc75a8b36d2ddbcc5dce2569e",
+      "locus": "Shkodër item 513 output-195, level 10, tile 1,3. Order 196, output-195, upper and middle left column. Gospel to the twelve tribes, Latin acclamation then Latin heading for the postcommunion and Albanian prayer naming Apollinaris, followed by James. TITUS part 125 p. 328 lines 1–28."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-195_files/10/2_0.jpg",
+      "sha256": "884a84c194bd42231aa0a3f3664921dc0ed299e74031c264bdb4e70cf9342ce1",
+      "locus": "Shkodër item 513 output-195, level 10, tile 2,0. Order 196, output-195, upper and middle left column. Gospel to the twelve tribes, Latin acclamation then Latin heading for the postcommunion and Albanian prayer naming Apollinaris, followed by James. TITUS part 125 p. 328 lines 1–28."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-195_files/10/2_1.jpg",
+      "sha256": "8b2101378822dfc689a31cafe49735bf314602e270475e2b93e9a55b3d602326",
+      "locus": "Shkodër item 513 output-195, level 10, tile 2,1. Order 196, output-195, upper and middle left column. Gospel to the twelve tribes, Latin acclamation then Latin heading for the postcommunion and Albanian prayer naming Apollinaris, followed by James. TITUS part 125 p. 328 lines 1–28."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-195_files/10/2_2.jpg",
+      "sha256": "aefd03c52802926b7a6d88bc1e6fe5d68c23ffbdfe39b2fe951d945f6940754b",
+      "locus": "Shkodër item 513 output-195, level 10, tile 2,2. Order 196, output-195, upper and middle left column. Gospel to the twelve tribes, Latin acclamation then Latin heading for the postcommunion and Albanian prayer naming Apollinaris, followed by James. TITUS part 125 p. 328 lines 1–28."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-195_files/10/2_3.jpg",
+      "sha256": "b33d96e08db4e6522d75aa4c547f1bd023ef91ca69316ef5fa314229ba59a0d1",
+      "locus": "Shkodër item 513 output-195, level 10, tile 2,3. Order 196, output-195, upper and middle left column. Gospel to the twelve tribes, Latin acclamation then Latin heading for the postcommunion and Albanian prayer naming Apollinaris, followed by James. TITUS part 125 p. 328 lines 1–28."
+    }
+  ]
+}

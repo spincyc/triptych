@@ -452,6 +452,36 @@
       "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "Mabillon’s numbering as printed by Migne. The editor distinguishes later additions to XIV, whose attribution to Jacopo Gaetani is tentative. No date is assigned here to each rubric."
+    },
+    {
+      "id": "roman-origins:cornelius-eusebius-vi-43",
+      "title": "Cornelius of Rome, letter to Fabius, in Eusebius, Church History VI.43, Nicene and Post-Nicene Fathers, series 2, vol. 1",
+      "url": "https://ccel.org/ccel/schaff/npnf201/npnf201.iii.xi.xliii.html",
+      "kind": "primary-book",
+      "inspection": "Read the setting of the letter in VI.43.1–5 and the account of distribution in §§18–19 in the English translation at CCEL.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "Eusebius quotes an opponent’s account of Novatian. The original letter is not available here."
+    },
+    {
+      "id": "roman-origins:eusebius-vi-43-greek",
+      "title": "Eusebius, Ecclesiastical History VI.43, Greek text attributed to Wilhelm Dindorf’s 1871 edition",
+      "url": "https://ecclesiasticalhistory.com/eusebius/ecclesiastical-history/6/43/",
+      "kind": "primary-book",
+      "inspection": "Checked the Greek of VI.43.18–19 against the English account, particularly the distribution to each person and the response at reception of the bread.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "An online transcription. The printed edition and manuscript variants were not checked."
+    },
+    {
+      "id": "roman-origins:presbyters-1396",
+      "title": "The Presbyters Project, evidence record 1396, Cornelius on the career of Novatianus",
+      "url": "https://presbytersproject.ihuw.pl/index.php?SourceID=1396&id=6",
+      "kind": "scholarship",
+      "inspection": "Read the identification, date and transmission of the letter and the reference to VI.43.5.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The record treats the earlier account of Novatian’s career. The Communion passage comes from Eusebius directly."
     }
   ],
   "stages": [
@@ -564,6 +594,48 @@
       ],
       "limitations": "Neither the author, nor the place, nor the date is certain. It must not be used as proof of what was prayed at Rome.",
       "reception": "Its Latin text was found at Verona. Later prayers in Ethiopia and at Rome draw on it, as the page on links between rites shows."
+    },
+    {
+      "id": "roman-origins:cornelius-251",
+      "tradition_id": "roman-origins:mass-at-rome",
+      "label": "Cornelius on receiving Communion at Rome",
+      "date_label": "251 or 252",
+      "start_year": 251,
+      "end_year": 252,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Distribution of the bread in the dispute over the episcopate at Rome.",
+      "components": [
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Cornelius to Fabius of Antioch, quoted by Eusebius, Church History VI.43.18–19",
+      "summary": "Cornelius says that Novatian made each person promise loyalty in place of the Amen normally said on receiving the bread.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "roman-origins:presbyters-1396",
+          "locus": "ER 1396, heading and identification of VI.43.5",
+          "claim": "Dates the letter from Rome to 251 or 252 and identifies the rival called Novatus in Eusebius as Novatianus."
+        },
+        {
+          "source_id": "roman-origins:cornelius-eusebius-vi-43",
+          "locus": "Church History VI.43.1–5, 18–19",
+          "claim": "Cornelius tells Fabius that after the offerings Novatian gave each person a portion and held the recipient’s hands to exact a pledge never to return to Cornelius."
+        },
+        {
+          "source_id": "roman-origins:eusebius-vi-43-greek",
+          "locus": "Church History VI.43.18–19, especially §19",
+          "claim": "The contrast with the pledge places the expected Amen at the moment the recipient takes the bread, before tasting it."
+        },
+        {
+          "source_id": "roman-origins:srawley-1913",
+          "locus": "pp. 175–176",
+          "claim": "Srawley distinguishes the communicant’s Amen from the uncertain meaning of the blessing mentioned in §18."
+        }
+      ],
+      "limitations": "Cornelius accuses a rival. His accusation tells us what answer he expected, even if we cannot verify the incident. He gives no words for the blessing or the Eucharistic prayer and does not establish the language of the service.",
+      "reception": "Eusebius preserves excerpts of the letter in his account of the Roman dispute."
     },
     {
       "id": "roman-origins:victorinus-360",
@@ -2033,6 +2105,76 @@
         }
       ],
       "limitations": "It is not known whether this prayer was ever used at Rome in antiquity.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "roman-origins:justin-to-cornelius",
+      "from_stage": "roman-origins:justin-150",
+      "to_stage": "roman-origins:cornelius-251",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Cornelius describes an answer by the individual receiving the bread.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "Justin records the people’s Amen after the thanksgiving, before the distribution.",
+          "after": "Cornelius expects an Amen from the person taking the bread. He complains that Novatian required a pledge instead.",
+          "locus_before": "First Apology 65 and 67, pp. 185–186",
+          "locus_after": "Church History VI.43.18–19, especially §19",
+          "evidence": [
+            {
+              "source_id": "roman-origins:justin-anf1",
+              "locus": "First Apology 65 and 67, pp. 185–186",
+              "claim": "The people answer Amen at the end of the thanksgiving. The deacons then distribute the gifts. Justin gives no answer at reception."
+            },
+            {
+              "source_id": "roman-origins:eusebius-vi-43-greek",
+              "locus": "Church History VI.43.18–19, especially §19",
+              "claim": "The contrast with the pledge places the expected Amen at the moment the recipient takes the bread, before tasting it."
+            },
+            {
+              "source_id": "roman-origins:cornelius-eusebius-vi-43",
+              "locus": "Church History VI.43.1–5, 18–19",
+              "claim": "Cornelius tells Fabius that after the offerings Novatian gave each person a portion and held the recipient’s hands to exact a pledge never to return to Cornelius."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "roman-origins:justin-anf1",
+          "locus": "First Apology 65 and 67, pp. 185–186",
+          "claim": "The people answer Amen at the end of the thanksgiving. The deacons then distribute the gifts. Justin gives no answer at reception."
+        },
+        {
+          "source_id": "roman-origins:presbyters-1396",
+          "locus": "ER 1396, heading and identification of VI.43.5",
+          "claim": "Dates the letter from Rome to 251 or 252 and identifies the rival called Novatus in Eusebius as Novatianus."
+        },
+        {
+          "source_id": "roman-origins:cornelius-eusebius-vi-43",
+          "locus": "Church History VI.43.1–5, 18–19",
+          "claim": "Cornelius tells Fabius that after the offerings Novatian gave each person a portion and held the recipient’s hands to exact a pledge never to return to Cornelius."
+        },
+        {
+          "source_id": "roman-origins:eusebius-vi-43-greek",
+          "locus": "Church History VI.43.18–19, especially §19",
+          "claim": "The contrast with the pledge places the expected Amen at the moment the recipient takes the bread, before tasting it."
+        },
+        {
+          "source_id": "roman-origins:srawley-1913",
+          "locus": "pp. 175–176",
+          "claim": "Srawley distinguishes the communicant’s Amen from the uncertain meaning of the blessing mentioned in §18."
+        }
+      ],
+      "limitations": "The accounts describe two different points in the service. They cannot establish that the answer moved or when either use began. Justin’s account may have a wider setting than Rome.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,
@@ -4848,14 +4990,6 @@
     }
   ],
   "gaps": [
-    {
-      "id": "roman-origins:gap-200-350",
-      "tradition_id": "roman-origins:mass-at-rome",
-      "period": "161–355",
-      "missing": "Any description of the Mass at Rome between Justin and Marius Victorinus.",
-      "next_source": "None is known. New finds would be needed.",
-      "consequence": "How the prayer became fixed, and what was prayed in Greek, cannot be shown."
-    },
     {
       "id": "roman-origins:gap-language",
       "tradition_id": "roman-origins:mass-at-rome",

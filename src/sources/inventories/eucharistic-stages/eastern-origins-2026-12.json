@@ -9,7 +9,7 @@
       "label": "Slavonic service books in manuscript",
       "family": "byzantine",
       "scope": "The Liturgy of Saint John Chrysostom in Church Slavonic, in manuscripts of the 12th to the 15th century.",
-      "coverage_note": "Known here only through Petrovsky’s study of 1908, which describes books kept in Russia. Books of Kyiv, Halych and Belarus from this time still have to be looked for."
+      "coverage_note": "Petrovsky’s account is supplemented by studies of Synodal 604, a book kept at Khutyn whose language points to Galicia–Volhynia, and of later Slavonic copies of the order of Philotheos."
     }
   ],
   "sources": [
@@ -228,7 +228,7 @@
       "title": "S. P. Brock, Gabriel of Qatar’s Commentary on the Liturgy, Hugoye 6.2 (2003), pp. 197–248",
       "url": "https://hugoye.bethmardutho.org/pdf/vol6/HV6N2Brock.pdf",
       "kind": "scholarship",
-      "inspection": "Read: the introduction and sections 50–75 of the translation.",
+      "inspection": "Introduction and sections 50–75 of the translation. On 26 December 2026 the page images for pp. 210–216 and 218–221 were also checked for the order of the service from the Gospel through the closing blessing.",
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "A translation from one manuscript of the 13th century."
@@ -362,6 +362,56 @@
       "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "The heading reports agreement on the order. The date of that agreement cannot date the surviving copy or prove general observance. The other rites and the manuscript itself have not been collated."
+    },
+    {
+      "id": "eastern-origins-2026-12:afanasyeva2013",
+      "title": "T. I. Afanasyeva, On the Slavonic versions of the Diataxis of Philotheos Kokkinos and the authorship of its Old Russian version (2013)",
+      "url": "https://ruslang.ru/doc/lingistoch/2012-2013/03-afanasjeva.pdf",
+      "kind": "scholarship",
+      "inspection": "Russian article, printed pp. 79–80 and 82 (PDF images 13, 14, 16).",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "A study of manuscripts. The date proposed for the introduction of the hymn into the Russian order is an inference."
+    },
+    {
+      "id": "eastern-origins-2026-12:vatopedi-gemistos",
+      "title": "Holy Great Monastery of Vatopedi, About a liturgical error",
+      "url": "https://www.vatopedi.gr/en/i-moni/peri-mias-litourgikis-planis/",
+      "kind": "scholarship",
+      "inspection": "English article, paragraph on Demetrios Gemistos and his order for the patriarchal liturgy in the Great Church.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "Dates the copy in the monastery. The subject of the article is a different rubric."
+    },
+    {
+      "id": "eastern-origins-2026-12:afanasyeva-troparion",
+      "title": "T. I. Afanasyeva, Das Troparion der Dritten Stunde in der kirchenslavischen Liturgie",
+      "url": "https://www.academia.edu/41518332/DAS_TROPARION_DER_DRITTEN_STUNDE_IN_DER_KIRCHENSLAVISCHEN_LITURGIE",
+      "kind": "scholarship",
+      "inspection": "Public HTML text of the study, pp. 308–309, especially p. 309 and notes 7–10.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "Afanasyeva credits Alexander Rentel for the identification in Vatopedi 135. The manuscript leaves have not been checked here."
+    },
+    {
+      "id": "eastern-origins-2026-12:khutyn2009",
+      "title": "Orthodox Encyclopedia, vol. 6, The Service Book of Varlaam of Khutyn (online 2009)",
+      "url": "https://www.pravenc.ru/text/154231.html?reader=1",
+      "kind": "scholarship",
+      "inspection": "Article 154231, provenance, list of contents and rubrics of St Basil and St John Chrysostom. The two small illustrations show the openings only.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "Linguistic provenance is a scholarly attribution. The late inscription cannot establish that Varlaam owned this book."
+    },
+    {
+      "id": "eastern-origins-2026-12:zheltov41",
+      "title": "M. Zheltov, The order of the Divine Liturgy in the earliest Slavonic service books, Bogoslovskie trudy 41",
+      "url": "https://azbyka.ru/otechnik/pravoslavnye-zhurnaly/bogoslovskie-trudy-41/8",
+      "kind": "scholarship",
+      "inspection": "HTML text of the study, list of Old Rus’ manuscripts, no. 1, note 1179 on provenance and §2.4 on the anaphoras.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The survey concerns the books studied by the author and cannot establish the origin or reception of every witness."
     }
   ],
   "stages": [
@@ -782,9 +832,9 @@
       "id": "eastern-origins-2026-12:third-hour-hymn",
       "tradition_id": "byzantine-greek-manuscript-witnesses",
       "label": "“Lord, who sent down your most Holy Spirit at the third hour”",
-      "date_label": "12th or 13th century, perhaps the 11th",
-      "start_year": 1000,
-      "end_year": 1300,
+      "date_label": "Attested in the order of Gemistos by 1389, with an earlier origin proposed",
+      "start_year": 1389,
+      "end_year": 1389,
       "date_kind": "attestation",
       "status": "provisional",
       "scope": "A hymn put before the calling down of the Holy Spirit.",
@@ -792,18 +842,33 @@
         "anaphoras"
       ],
       "witness_ids": [],
-      "witness_label": "“Lord, who sent down your most Holy Spirit at the third hour”",
-      "summary": "A short hymn to Christ, who sent the Spirit to the apostles, was set inside the great prayer, just before the priest asks for the Spirit. The hymn belongs to the daily prayer of the third hour.",
+      "witness_label": "Vatopedi Greek 135, a copy of the patriarchal order of Demetrios Gemistos",
+      "summary": "A hymn from the daily prayer of the third hour asks Christ to send the Holy Spirit. Afanasyeva identifies it in the patriarchal order of Gemistos at the invocation of the Spirit in the Eucharistic Prayer.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "eastern-origins-2026-12:demeester1908",
           "locus": "p. 341 (page image)",
           "claim": "Puts its coming in the 12th or 13th century, perhaps the 11th, and names a manuscript of 1545 as the first express mention that he knows."
+        },
+        {
+          "source_id": "eastern-origins-2026-12:vatopedi-gemistos",
+          "locus": "Paragraph on the Regulation of the Patriarchal Liturgy in the Great Church",
+          "claim": "The monastery distinguishes the lost order of about 1386 from its earliest surviving copy, Vatopedi 135, written in 1389."
+        },
+        {
+          "source_id": "eastern-origins-2026-12:afanasyeva-troparion",
+          "locus": "p. 309 and nn. 7–10",
+          "claim": "Afanasyeva identifies the hymn in Vatopedi Greek 135, in Paris Greek 1326 f. 254v, dated by watermarks to 1399–1402, and in Cairo 371 of 1407."
+        },
+        {
+          "source_id": "eastern-origins-2026-12:afanasyeva2013",
+          "locus": "pp. 79–80 and 82",
+          "claim": "The study identifies the hymn at the invocation in Chrysostom. In the mid-fifteenth-century Slavonic Sophia 970 a small direction appears in the lower margin of f. 38v, apparently supplied by the same hand. Sophia 542 also includes the hymn."
         }
       ],
-      "limitations": "De Meester’s date is an estimate. The first express mention he names is of 1545. The oldest Slavonic books do not have it (Petrovsky, p. 868).",
-      "reception": "Some later Catholic books leave it out; see the Ruthenian books of 1930 and 1942."
+      "limitations": "The date belongs to a surviving copy. De Meester proposed an earlier origin for the practice and named a 1545 witness. The new evidence cannot fix the first use of the hymn.",
+      "reception": "The hymn also occurs in fifteenth-century Slavonic copies. Some later Catholic books leave it out, including the Ruthenian editions of 1930 and 1942."
     },
     {
       "id": "eastern-origins-2026-12:philotheos-order",
@@ -852,29 +917,44 @@
       "id": "eastern-origins-2026-12:slavonic-12c",
       "tradition_id": "eastern-origins-2026-12:slavonic-manuscripts",
       "label": "The oldest Slavonic service books",
-      "date_label": "12th century",
+      "date_label": "12th century in Petrovsky’s account, with Synodal 604 also dated to the early 13th century",
       "start_year": 1101,
-      "end_year": 1200,
+      "end_year": 1250,
       "date_kind": "attestation",
       "status": "documented",
-      "scope": "The Liturgy of Saint John Chrysostom in Church Slavonic, in books of Novgorod in Rus’.",
+      "scope": "Early Slavonic orders of the Mass, including Moscow, State Historical Museum, Synodal collection 604, formerly kept at Khutyn.",
       "components": [
         "ordinary",
         "rubrics"
       ],
       "witness_ids": [],
-      "witness_label": "The oldest Slavonic service books",
-      "summary": "The oldest Slavonic books bear the names of two monks, Anthony the Roman (died 1147) and Varlaam of Khutyn (died 1192). The deacon prepares one piece of bread, the Lamb. No pieces are set out for the saints, the living or the dead.",
+      "witness_label": "The books associated with Anthony the Roman and Varlaam of Khutyn",
+      "summary": "The book called Varlaam’s places Basil first but refers the celebrant to Chrysostom for parts of the service. The deacon prepares a single loaf. The two orders differ in their responses during the invocation of the Spirit.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "eastern-origins-2026-12:petrovsky1908",
           "locus": "pp. 861–870",
           "claim": "Describes the two books; the deacon prepares the gifts (863–864), only the Lamb is taken (864), there is no hymn of the third hour (868) and no hot water (870)."
+        },
+        {
+          "source_id": "eastern-origins-2026-12:khutyn2009",
+          "locus": "Opening discussion and list of contents, Synodal 604, ff. 1–9v, 10, 11–19, 19v and 20–24",
+          "claim": "Basil precedes the priest’s prayer for himself and Chrysostom. Psalm 25 for washing the hands and another prayer follow on f. 19v, then the Presanctified. The entry identifies Galicia–Volhynia from the language and describes marks of episcopal use."
+        },
+        {
+          "source_id": "eastern-origins-2026-12:khutyn2009",
+          "locus": "Separate discussions of Basil and Chrysostom following the contents",
+          "claim": "Basil has two single Amens, at the first and third signs. Chrysostom gives no Amens for the deacon there. Neither anaphora includes the third-hour hymn. The description of Chrysostom places handwashing at the Great Entrance and reports a blessing of the cup without a direction to add hot water."
+        },
+        {
+          "source_id": "eastern-origins-2026-12:zheltov41",
+          "locus": "Old Rus’ manuscripts, no. 1, and note 1179",
+          "claim": "Zheltov dates Synodal 604 to the early 13th century and calls it Galician–Volhynian."
         }
       ],
-      "limitations": "The link of the books with the two monks is by tradition of their owners. The books were not seen. They are from northern Rus’; books of Kyiv from this time were not found described.",
-      "reception": "Not established. The source shows the custom or the text, not how many churches followed it."
+      "limitations": "The old associations with the two monks do not securely date either copy. The Khutyn book’s language points to Galicia–Volhynia. Its later place of custody cannot settle where it was copied.",
+      "reception": "Marks on ff. 11v and 16v–17v indicate use at a bishop’s liturgy. They do not identify a church in Halych or Kyiv."
     },
     {
       "id": "eastern-origins-2026-12:slavonic-13c",
@@ -907,7 +987,7 @@
     {
       "id": "eastern-origins-2026-12:slavonic-cyprian",
       "tradition_id": "eastern-origins-2026-12:slavonic-manuscripts",
-      "label": "Metropolitan Cyprian brings the order of Philotheos",
+      "label": "The Slavonic order attributed to Metropolitan Cyprian",
       "date_label": "14th century, after 1342",
       "start_year": 1342,
       "end_year": 1400,
@@ -920,7 +1000,7 @@
       ],
       "witness_ids": [],
       "witness_label": "Metropolitan Cyprian brings the order of Philotheos",
-      "summary": "Metropolitan Cyprian put the rule book of Philotheos into Slavonic. For a time the old order and the new stood side by side. In the fifteenth century the new one prevailed.",
+      "summary": "The order of Philotheos circulated in several Slavonic versions alongside earlier forms of the liturgy. Afanasyeva attributes a Russian version of the 1390s to Cyprian or his circle. It gained ground during the fifteenth century.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -932,9 +1012,14 @@
           "source_id": "eastern-origins-2026-12:betancourt2015",
           "locus": "p. 534",
           "claim": "Says that Euthymius of Trnovo, a Bulgarian, also put the order into Slavonic."
+        },
+        {
+          "source_id": "eastern-origins-2026-12:afanasyeva2013",
+          "locus": "pp. 79–80 and 82",
+          "claim": "Afanasyeva distinguishes versions with and without the full prayers. She places the work of Cyprian or his circle in the 1390s and tentatively associates the addition of the hymn with Metropolitan Photius, 1408–1430."
         }
       ],
-      "limitations": "The book was not seen. The years of Cyprian were not checked; the bounds are the date of Philotheos’ order and the end of the century.",
+      "limitations": "Afanasyeva considers the attribution plausible but cautions that manuscript attributions need corroboration. Her proposed introduction of the third-hour hymn under Photius concerns a later form of the order.",
       "reception": "The base of the later printed Slavonic books is not traced here."
     },
     {
@@ -1134,6 +1219,16 @@
           "source_id": "eastern-origins-2026-12:jammo1966",
           "locus": "pp. 43–47",
           "claim": "Finds the same, and shows that later commentators who used Gabriel left out the words of Jesus."
+        },
+        {
+          "source_id": "eastern-origins-2026-12:brock2003",
+          "locus": "pp. 210–213, §§34–55",
+          "claim": "Gabriel places the cross and Gospel on the platform, gives the calls to leave, and explains the anthem of the mysteries, the seated priests, handwashing and the descent from the platform."
+        },
+        {
+          "source_id": "eastern-origins-2026-12:brock2003",
+          "locus": "pp. 218–220, §§74–86",
+          "claim": "He describes the Our Father before Communion, the consecrating priest taking Communion himself, the closing blessing and the exchange of peace."
         }
       ],
       "limitations": "The only copy is of the 13th century. Gabriel does not name the eucharistic prayer that he explains, and he does not say at which point in it the words of Jesus stood.",
@@ -2212,9 +2307,24 @@
           "source_id": "eastern-origins-2026-12:demeester1908",
           "locus": "p. 341 (page image)",
           "claim": "A later addition, of the 12th or 13th century, perhaps the 11th."
+        },
+        {
+          "source_id": "eastern-origins-2026-12:vatopedi-gemistos",
+          "locus": "Paragraph on the Regulation of the Patriarchal Liturgy in the Great Church",
+          "claim": "The monastery distinguishes the lost order of about 1386 from its earliest surviving copy, Vatopedi 135, written in 1389."
+        },
+        {
+          "source_id": "eastern-origins-2026-12:afanasyeva-troparion",
+          "locus": "p. 309 and nn. 7–10",
+          "claim": "Afanasyeva identifies the hymn in Vatopedi Greek 135, in Paris Greek 1326 f. 254v, dated by watermarks to 1399–1402, and in Cairo 371 of 1407."
+        },
+        {
+          "source_id": "eastern-origins-2026-12:afanasyeva2013",
+          "locus": "pp. 79–80 and 82",
+          "claim": "The study identifies the hymn at the invocation in Chrysostom. In the mid-fifteenth-century Slavonic Sophia 970 a small direction appears in the lower margin of f. 38v, apparently supplied by the same hand. Sophia 542 also includes the hymn."
         }
       ],
-      "limitations": "The date is de Meester’s estimate; the first express mention he names is of 1545.",
+      "limitations": "De Meester’s proposed date and his account of three repetitions are distinct from the evidence for the presence of the hymn in the 1389 copy. The frequency of recitation in that copy has not been verified.",
       "comparison_ids": [],
       "historical_parentage": "attributed"
     },
@@ -2388,7 +2498,7 @@
       "kind": "witness-succession",
       "status": "documented",
       "evidence_level": "scholarly-description",
-      "summary": "Slavonic books of the 13th century have more than those of the 12th.",
+      "summary": "The use of one loaf and of five loaves in early Slavonic books.",
       "components": [
         "ordinary"
       ],
@@ -2451,9 +2561,19 @@
           "source_id": "eastern-origins-2026-12:petrovsky1908",
           "locus": "pp. 870 and 876; p. 885",
           "claim": "Absent in the 12th century, present in a book of the 13th, still not general in the 14th."
+        },
+        {
+          "source_id": "eastern-origins-2026-12:khutyn2009",
+          "locus": "Separate discussions of Basil and Chrysostom following the contents",
+          "claim": "Basil has two single Amens, at the first and third signs. Chrysostom gives no Amens for the deacon there. Neither anaphora includes the third-hour hymn. The description of Chrysostom places handwashing at the Great Entrance and reports a blessing of the cup without a direction to add hot water."
+        },
+        {
+          "source_id": "eastern-origins-2026-12:zheltov41",
+          "locus": "Old Rus’ manuscripts, no. 1, and note 1179",
+          "claim": "Zheltov dates Synodal 604 to the early 13th century and calls it Galician–Volhynian."
         }
       ],
-      "limitations": "A comparison of a few books, not a dated reform.",
+      "limitations": "The books compared by Petrovsky may overlap in date. Zheltov puts Synodal 604 in the early 13th century. A missing direction for hot water leaves actual practice uncertain.",
       "comparison_ids": [],
       "historical_parentage": "unestablished"
     },
@@ -4021,17 +4141,17 @@
       "id": "eastern-origins-2026-12:gap-third-hour-first-book",
       "tradition_id": "byzantine-greek-manuscript-witnesses",
       "period": "11th–16th century",
-      "missing": "The first manuscript with the hymn of the third hour inside the great prayer.",
-      "next_source": "The manuscripts in Trempelas’ edition; A. Jacob’s study of the text of Chrysostom (Louvain, 1968).",
-      "consequence": "The date is an estimate of 1908, so the row is marked as not established."
+      "missing": "Whether any earlier surviving Greek manuscript places the third-hour hymn inside the anaphora before Vatopedi 135 of 1389.",
+      "next_source": "Check the invocation in Vatopedi Greek 135 against Paris Greek 1326 f. 254v, Cairo 371 and the manuscripts used by Trempelas and Jacob.",
+      "consequence": "The oldest identified copy of Gemistos’s order has the hymn. A date for its first insertion in any order remains uncertain."
     },
     {
       "id": "eastern-origins-2026-12:gap-kyiv-books",
       "tradition_id": "eastern-origins-2026-12:slavonic-manuscripts",
       "period": "11th–15th century",
-      "missing": "Slavonic Mass books from Kyiv, Halych or Belarus before printing.",
-      "next_source": "Studies of the oldest Slavonic service books by M. Zheltov and T. Afanasyeva.",
-      "consequence": "The Ruthenian page now begins with books of Novgorod."
+      "missing": "Pre-print service books securely localized in Kyiv, Halych itself or Belarus, and the precise place of copying and early use of Synodal 604.",
+      "next_source": "Check the inscriptions and episcopal service marks in Moscow, State Historical Museum, Synodal 604, ff. 1a, 1v, 11v, 16v–17v and 29v, and compare the regional language evidence with other early copies.",
+      "consequence": "The book kept at Khutyn now supplies a probable witness from Galicia–Volhynia. Its linguistic features alone cannot identify its town of origin."
     },
     {
       "id": "eastern-origins-2026-12:gap-cyril-date",

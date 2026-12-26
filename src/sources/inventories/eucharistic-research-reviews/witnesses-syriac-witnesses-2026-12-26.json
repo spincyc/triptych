@@ -1,0 +1,533 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "witnesses-syriac-witnesses-2026-12-26",
+  "title": "Syriac correspondence, Chaldean manuscripts and the Malabar lectionary",
+  "lane": "syriac-witnesses",
+  "side": "eastern",
+  "checked_on": "2026-12-26",
+  "reviewed_on": "2026-12-26",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/chaldean.json",
+  "coverage_rows": [
+    "syriac",
+    "chaldean"
+  ],
+  "baseline": "6ff183ece4",
+  "assessment": {
+    "narrowed": 3,
+    "closed": 1
+  },
+  "scope": "This review lists only questions advanced since the baseline. A dossier can contribute a new reading without retiring a question. A narrowed question retains a specific unresolved part. Closed refers to the named question alone.",
+  "uses": [
+    {
+      "use": "Chaldean Catholic book states and earlier East Syriac anaphoral witnesses",
+      "inventory": "src/sources/inventories/eucharistic-stages/chaldean.json",
+      "dispositions": [
+        {
+          "gap": "chaldean-east-syriac:gap-early-catholic",
+          "status": "narrowed",
+          "finding": "Vat. sir. 44, image 30, and Assemani II pp. 293, 296 attest separate formulas in 1691 and 1701. The 1592 attribution is explicit for 1701 alone. The 1697 shelfmark and model remain unknown.",
+          "period_at_baseline": "sixteenth–eighteenth centuries",
+          "question_at_baseline": "Which early Catholic manuscripts show revisions, which shelfmark identifies Patriarch Joseph’s Roman copy of 1697 and which Roman print it followed.",
+          "remaining": "The shelfmark and exemplar of the Roman copy of 1697 reported by Renaudot."
+        },
+        {
+          "gap": "chaldean-east-syriac:gap-abdisho-joseph",
+          "status": "narrowed",
+          "finding": "Assemani II pp. 295–296 and 301 identify Joseph’s copies at Amida in 1691 and Rome in 1701. Books under Abdisho IV and the circulation of Joseph’s changes remain open.",
+          "period_at_baseline": "1555-1713",
+          "question_at_baseline": "Eucharistic books under Abdisho IV and the Josephite patriarchs of Diyarbakir.",
+          "remaining": "Eucharistic books under Abdisho IV and evidence of which communities used the forms copied by Patriarch Joseph."
+        }
+      ]
+    },
+    {
+      "use": "Syro-Malabar book states, editorial changes and restoration reception",
+      "inventory": "src/sources/inventories/eucharistic-stages/malabar.json",
+      "dispositions": [
+        {
+          "gap": "stages-malabar-gap-before-1301",
+          "status": "narrowed",
+          "finding": "Vat. sir. 22 images 191 and 199–202 distinguish the Pauline lectionary completed in June 1301 from the later entry for Mount Tabor. A local Mass text before 1529 remains unknown.",
+          "period_at_baseline": "Before 1301, and 1301-1529 for the Mass prayers",
+          "question_at_baseline": "Any Malabar manuscript with the text of the Mass itself from before the Vatican manuscript of 1529.",
+          "remaining": "Any Malabar manuscript with the text of the Mass itself from before the Vatican manuscript of 1529."
+        }
+      ]
+    },
+    {
+      "use": "Syriac Catholic and Syro-Malankara Eucharistic book states",
+      "inventory": "src/sources/inventories/eucharistic-stages/west-syriac.json",
+      "dispositions": [
+        {
+          "gap": "west-syriac-stages-gap-moses-mardin",
+          "status": "closed",
+          "finding": "The book connection is explicit. Letters 5–8 of 1555 in Mércz pp. 212–230 explain the fraction and other directions of the Syriac Basil used for Masius’s Latin translation. His actual booklet remains unidentified (§4.4).",
+          "period_at_baseline": "1549-1662",
+          "question_at_baseline": "Eucharistic books connected with Moses of Mardin and the sixteenth-century contacts with Rome."
+        }
+      ]
+    }
+  ],
+  "searches": [
+    "Moses of Mardin, Andreas Masius, Syriac anaphora, translation of Basil, letters in Vienna in 1555, Borg. sir. 159",
+    "Vatican Syriac liturgy, Assemani BAV I.2, Chaldean Patriarch Joseph MSS Rome and Amida, Vat. sir. 491, 44, 43, 42, 431, 309, 434",
+    "Malabar dated Pauline lectionary Vat. sir. 22, catalogue and IIIF, colophon and supplementary readings"
+  ],
+  "versions": [
+    {
+      "id": "chaldean-east-syriac:gazarta-vat42",
+      "label": "Gazarta on the Tigris, Liturgy of the Apostles",
+      "date_label": "1603 according to the Vatican catalogue",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Vatican Library, Vat. sir. 42, from f. 25v"
+    },
+    {
+      "id": "chaldean-east-syriac:amida1691-joseph",
+      "label": "Patriarch Joseph copies the Liturgy of the Apostles at Amida",
+      "date_label": "24 June 1691",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Vatican Library, Vat. sir. 44, ff. 19, 28v and 178"
+    },
+    {
+      "id": "chaldean-east-syriac:rome1701-joseph",
+      "label": "Patriarch Joseph’s Roman copy with the opening of John at the end of Mass",
+      "date_label": "August 1701",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Vatican Library, Vat. sir. 43, ff. 23v, 29, 33, 44v and 113"
+    },
+    {
+      "id": "stages-malabar-vatsir22-1301",
+      "label": "Vat. sir. 22: lectionary of the Pauline epistles copied at Cranganore",
+      "date_label": "June 1301",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Vatican Library, Vat. sir. 22"
+    },
+    {
+      "id": "west-syriac-stages-moses-mardin1555",
+      "label": "Moses of Mardin explains the Syriac anaphora of Saint Basil to Andreas Masius",
+      "date_label": "26 March to 18 August 1555",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Vienna letters of Moses to Masius, Berlin, Ms. or. fol. 13 and Leiden, Or. 26.758"
+    }
+  ],
+  "placements": [
+    {
+      "transition": "chaldean-east-syriac:sulaqa1553-to-joseph1697",
+      "from_stage": "chaldean-east-syriac:sulaqa1553",
+      "to_stage": "chaldean-east-syriac:rome1697-joseph",
+      "change_count": 0
+    },
+    {
+      "transition": "chaldean-east-syriac:gazarta-amida-institution",
+      "from_stage": "chaldean-east-syriac:gazarta-vat42",
+      "to_stage": "chaldean-east-syriac:amida1691-joseph",
+      "change_count": 1
+    }
+  ],
+  "review_files": {
+    "packet_sha256": "80c1120a1b3a736199fdcbd0d17ae09c50e05b38fc899e9dd1a399189b9548fc",
+    "assessment_sha256": "007da39d2b61dac899aa132caeb6918873d166e56a85e4a9192157dbce448db7",
+    "cold_review_sha256": "d251f404ec04619eb27d9678359501695ac03f6e7039e36610c43ba30e625555"
+  },
+  "independent_review": "The four letters support the bounded finding about Moses. The dated Amida text and Assemani’s description are distinct from the unresolved book of 1697. The conflicting eras reported for the Gazarta catalogue entry are retained.",
+  "unexamined": "For open and narrowed questions, the matching gap in the named inventory gives the remaining range, required evidence and next source. No negative conclusion about an entire tradition follows from an inaccessible book.",
+  "storage": "Retain references, selected findings and hashes. No external page image or scan is reproduced here. Files with the same digest are a single acquisition even when used in more than one comparison.",
+  "acquisitions": [
+    {
+      "url": "https://digi.vatlib.it/iiif/MSS_Vat.sir.44/manifest.json",
+      "sha256": "4eb924a8d1351615b46f91c97aadbf683dcc86a46de93d06094c380317f21d96",
+      "locus": "Finding aid only. vat44.json"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiif/MSS_Vat.sir.491/manifest.json",
+      "sha256": "a114157b094607f92d5743a11d89fd24cf0184445a4027fe67d2eba07160d1d3",
+      "locus": "Finding aid only. vat491.json"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiif/MSS_Vat.sir.22/manifest.json",
+      "sha256": "ced518a8cd3ee84a0eb926531ad29db205f8d7fa323ff5f7a187b06ca56ac32f",
+      "locus": "Finding aid only. vat22.json"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiif/MSS_Vat.sir.431/manifest.json",
+      "sha256": "674d2b70ffe2bc4a0acad5a3a29b27fb297f911e6824192a1b26b46f29641c7a",
+      "locus": "Finding aid only. vat431.json"
+    },
+    {
+      "url": "https://real-phd.mtak.hu/1868/2/mercz_doi.pdf",
+      "sha256": "f6d371c1c071794db8e0759e4c0921b5d82a3c84c5017be4da3506e83ab2670b",
+      "locus": "pp. 17, 99–101, 103–104, 107–108, 114–115, 129–130, 212, 215–217, 219, 223–224, 226, 229–230"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.22/Vat.sir.22_0015_fa_0001r.jp2/full/1070,/0/default.jpg",
+      "sha256": "65709bd04517b94c8401527f04c7ecf324ecd6878c3b23c6d0c2621b44b08442",
+      "locus": "Vat. sir. 22 image 15 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0004.jp2/full/850,/0/default.jpg",
+      "sha256": "6985dd65889a933429c86555a485a57536d0e5bbdd65f47afca766f85e1ca436",
+      "locus": "Vat. sir. 44 image 4 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.22/Vat.sir.22_0016_fa_0001v.jp2/full/1070,/0/default.jpg",
+      "sha256": "66c14553b873165cfccff6fc21f33766f3afb0bf9fd94acd8bd813370caf7152",
+      "locus": "Vat. sir. 22 image 16 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0005.jp2/full/850,/0/default.jpg",
+      "sha256": "c9e7a091cefcc586030b55b28a51d99df4c3c0f881b62094f2508f18c5ca1755",
+      "locus": "Vat. sir. 44 image 5 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.491/Vat.sir.491_0003.jp2/full/850,/0/default.jpg",
+      "sha256": "3f1331cfc830b95255a5a7ec6a0d5a8ac72d65587aa12b966ee6044e34c17c6f",
+      "locus": "Vat. sir. 491 image 3 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.22/Vat.sir.22_0017_fa_0002r.jp2/full/1070,/0/default.jpg",
+      "sha256": "c3918d2a365300ffe59008f735b97c85d1b57c90b3ac45e28d1877d1fe824270",
+      "locus": "Vat. sir. 22 image 17 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0006.jp2/full/850,/0/default.jpg",
+      "sha256": "d58d48bf61d55099c0420b9c0beef38608e0ab19de75a8423552bb121432ed0a",
+      "locus": "Vat. sir. 44 image 6 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.491/Vat.sir.491_0004.jp2/full/850,/0/default.jpg",
+      "sha256": "58b5b97f6305f44b941c61f5d62209918745c1252b81c819d1698d2dff39ce7d",
+      "locus": "Vat. sir. 491 image 4 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.491/Vat.sir.491_0005.jp2/full/850,/0/default.jpg",
+      "sha256": "f51970ac47d1f6a9a5cb870c0a6e8a85c471ff4638ae965dd6686e701a1643b0",
+      "locus": "Vat. sir. 491 image 5 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.22/Vat.sir.22_0198_fa_0092v.jp2/full/1070,/0/default.jpg",
+      "sha256": "d50af341f7db11771ac034ebde4da1dbaec3dd9fefdf141016391843c306c39d",
+      "locus": "Vat. sir. 22 image 198 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.491/Vat.sir.491_0006.jp2/full/850,/0/default.jpg",
+      "sha256": "faa117297ce53926d7d5b51d32ee7b3b026f1dee16f12550f8414813790555f8",
+      "locus": "Vat. sir. 491 image 6 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0007.jp2/full/850,/0/default.jpg",
+      "sha256": "defa74eff9dcd355736be6ce25d91dd5ba0ca0445d3bbb72590fe362eb68213e",
+      "locus": "Vat. sir. 44 image 7 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.22/Vat.sir.22_0199_fa_0093r.jp2/full/1070,/0/default.jpg",
+      "sha256": "7ba8da93a4c7c885f95ecfdd4157aed616dc1cf7d360bd64e5c66fc18dc990f2",
+      "locus": "Vat. sir. 22 image 199 (selected evidence or immediate context)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.491/Vat.sir.491_0007.jp2/full/850,/0/default.jpg",
+      "sha256": "95597e49ca08d72051182c0ac3570c1f84800cf08e2c8535196235f56f23a637",
+      "locus": "Vat. sir. 491 image 7 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0008.jp2/full/850,/0/default.jpg",
+      "sha256": "25e3ed64f126dd80c813d829145319e0997a284afefb0244d427063182077f31",
+      "locus": "Vat. sir. 44 image 8 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.22/Vat.sir.22_0200_fa_0093v.jp2/full/1070,/0/default.jpg",
+      "sha256": "4c46ef47ee29430a125c96ad462940ccca2d0049dff492cdc6c0cd7477fdee99",
+      "locus": "Vat. sir. 22 image 200 (selected evidence or immediate context)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.491/Vat.sir.491_0008.jp2/full/850,/0/default.jpg",
+      "sha256": "dba9a799021ceda40f2628429aa220a657021795233cee7a26a6b4ba25f056eb",
+      "locus": "Vat. sir. 491 image 8 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0009.jp2/full/850,/0/default.jpg",
+      "sha256": "664b6c3514dda23690a46c9ea2057e27b357328962cb74a1318f8023e03c56ac",
+      "locus": "Vat. sir. 44 image 9 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.22/Vat.sir.22_0201_fa_0094r.jp2/full/1070,/0/default.jpg",
+      "sha256": "30586511a9bd8ac1dd362e609e91917226d3a7b3b356eed8ac294e811380d3ee",
+      "locus": "Vat. sir. 22 image 201 (selected evidence or immediate context)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.491/Vat.sir.491_0132.jp2/full/850,/0/default.jpg",
+      "sha256": "d38b404f95875ccafcb961caf0dd2f3bf1571027680a5dc14fb281486772975d",
+      "locus": "Vat. sir. 491 image 132 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0175.jp2/full/850,/0/default.jpg",
+      "sha256": "b51a5e0de66418222811989f3efc9c9dc3a529b518d17d11f83948ee6992c11d",
+      "locus": "Vat. sir. 44 image 175 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.491/Vat.sir.491_0133.jp2/full/850,/0/default.jpg",
+      "sha256": "6cd906b6fecd500294e63ccef0ab42517a7666760470f453028ae95160fc9e75",
+      "locus": "Vat. sir. 491 image 133 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0176.jp2/full/850,/0/default.jpg",
+      "sha256": "8ea742c87fc8a72295980d13ff0212b73e3c67bf96e0056f140c211c4ba84dce",
+      "locus": "Vat. sir. 44 image 176 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.491/Vat.sir.491_0134.jp2/full/850,/0/default.jpg",
+      "sha256": "868f23d195cff2d3306d728e3849055fea73f90e5a7a885c6c3f676b8ddf41b9",
+      "locus": "Vat. sir. 491 image 134 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.22/Vat.sir.22_0202_fa_0094v.jp2/full/1070,/0/default.jpg",
+      "sha256": "7c23fa67101497526c5386b0e966268967d2965c87336874aa579d05693f7e69",
+      "locus": "Vat. sir. 22 image 202 (selected evidence or immediate context)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0177.jp2/full/850,/0/default.jpg",
+      "sha256": "f9f0fd348b64cb0608b9fb0f178ad6fed679af2e123cfd4ef5679ad12f268ef9",
+      "locus": "Vat. sir. 44 image 177 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.491/Vat.sir.491_0135.jp2/full/850,/0/default.jpg",
+      "sha256": "498021f5d5df374bd85d79168e5e512989ed967eac4e6ae851b0a4e4d3a6c5bd",
+      "locus": "Vat. sir. 491 image 135 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://archive.org/download/AssemaniBAVI2/Assemani_BAV_I-2_djvu.txt",
+      "sha256": "c9534b1ccae32b33d35f58520e36e4538c69f91eb1cf78480998fcd395d3aac5",
+      "locus": "Finding aid only. ass_djvu.txt"
+    },
+    {
+      "url": "https://archive.org/download/AssemaniBAVI2/Assemani_BAV_I-2_scandata.xml",
+      "sha256": "f8202d341bb7afb1919399ca309916645bb63e37bd36e55932f1e6fcaa56f513",
+      "locus": "Finding aid only. ass_scandata.xml"
+    },
+    {
+      "url": "https://archive.org/metadata/AssemaniBAVI2",
+      "sha256": "768399784cefe77070c4a0ba27d30ffd9348a23a5f85b5a73ffd5366ab86d1fd",
+      "locus": "Finding aid only. ass.json"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0178.jp2/full/1200,/0/default.jpg",
+      "sha256": "aa675cab1ebfbcbe641b15f39055ef865d39d962e255b3973c516fcec5077252",
+      "locus": "Vat. sir. 44 image 178 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0179.jp2/full/1200,/0/default.jpg",
+      "sha256": "ebb7cc2f0cbfac0cc0760872ad9b13b3be054656bbcfefd7a151338c1acc6b40",
+      "locus": "Vat. sir. 44 image 179 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0180.jp2/full/1200,/0/default.jpg",
+      "sha256": "4107665b435b1f79ba4d82a6acf8e22d127e184f2f52ae9095d969c112ce2b1b",
+      "locus": "Vat. sir. 44 image 180 (selected evidence or immediate context)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0181.jp2/full/1200,/0/default.jpg",
+      "sha256": "be5d923ce1c0125ac57a596b566413532a2c49dc085405992442c9151a755caa",
+      "locus": "Vat. sir. 44 image 181 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0031.jp2/full/1300,/0/default.jpg",
+      "sha256": "045eb572b87047eb0e29bf2d7c24d225ac802cc465ed6921f89f80e56ba9dfe6",
+      "locus": "Vat. sir. 44 image 31 (selected evidence or immediate context)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0030.jp2/full/1300,/0/default.jpg",
+      "sha256": "78a43f126b7613e5c904ae9dbcf2ad1fcc6346d8415677c146ed4ad97dffb2fb",
+      "locus": "Vat. sir. 44 image 30 (selected evidence or immediate context)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0032.jp2/full/1300,/0/default.jpg",
+      "sha256": "aa9462f2a09b25edae1bd12f3fa530311068728ebc7499ff5891321d18947209",
+      "locus": "Vat. sir. 44 image 32 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0021.jp2/full/1300,/0/default.jpg",
+      "sha256": "caea6b7132e642700b403ccde07b61c2121702830ca880e9f2dcfbaa70e7ca39",
+      "locus": "Vat. sir. 44 image 21 (selected evidence or immediate context)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0022.jp2/full/1300,/0/default.jpg",
+      "sha256": "865efdc537fd81e58ae8175fe08f57cf1f930acc8ffa9f88a94eb9e69347e3e1",
+      "locus": "Vat. sir. 44 image 22 (selected evidence or immediate context)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0035.jp2/full/1300,/0/default.jpg",
+      "sha256": "3f61dd72c45a588f37ed4553b1de9ad67934affb19159ec3192ed6d369c47c79",
+      "locus": "Vat. sir. 44 image 35 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0036.jp2/full/1300,/0/default.jpg",
+      "sha256": "4cadcab124f416d8b2abd719395fbe63470d6b3d0a04cf6265ad76e3932aecc0",
+      "locus": "Vat. sir. 44 image 36 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0037.jp2/full/1300,/0/default.jpg",
+      "sha256": "1a4cbe6c3cb3e59df3d4e51cad438ef76fcfcd44080a8c429ed8e1b1b0e66065",
+      "locus": "Vat. sir. 44 image 37 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0031.jp2/full/full/0/default.jpg",
+      "sha256": "c8c9a562deaa7ae87bb97f564d895c98a78900e27b4b0508752ea4dd348177a8",
+      "locus": "Vat. sir. 44 image 31 (full size) (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0030.jp2/full/full/0/default.jpg",
+      "sha256": "3281f98cb56d060c1e2b6ff08b61c1cc9c41c7ac50c05bf3352392836745fdc2",
+      "locus": "Vat. sir. 44 image 30 (full size) (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0029.jp2/full/full/0/default.jpg",
+      "sha256": "b93edf8525dc0274635640f51ac86e4982ee56f5f0badbc5dbceb8378b86819a",
+      "locus": "Vat. sir. 44 image 29 (full size) (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0032.jp2/full/full/0/default.jpg",
+      "sha256": "b888d8de7df7f8d9a1fbb06693388cfbe2769fcda7701eabf478829cc62036ac",
+      "locus": "Vat. sir. 44 image 32 (full size) (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0033.jp2/full/full/0/default.jpg",
+      "sha256": "4849cc46f2b3929ab828ec919fe09b0f65e4042492da1ead88dbaeb94e52f061",
+      "locus": "Vat. sir. 44 image 33 (full size) (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.22/Vat.sir.22_0193_fa_0090r.jp2/full/1150,/0/default.jpg",
+      "sha256": "da587b11b437b479ccd0047612620736a0a03b87ed16d27b17e78d2e34e9def3",
+      "locus": "Vat. sir. 22 image 193 (selected evidence or immediate context)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.22/Vat.sir.22_0194_fa_0090v.jp2/full/1150,/0/default.jpg",
+      "sha256": "364fe326096a1fc74c940d54dbbf203cfe37bfb55ee2505b06d200f39d053e43",
+      "locus": "Vat. sir. 22 image 194 (selected evidence or immediate context)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0028.jp2/full/1050,/0/default.jpg",
+      "sha256": "ab6fc8f4da05567e9268fa42a4fb24bdfabddb4569d2c59a17e76312fdf3887d",
+      "locus": "Vat. sir. 44 image 28 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0029.jp2/full/1050,/0/default.jpg",
+      "sha256": "06ff6656d5bfc24d02972c644c4c3d6b08c09bf8abfcd563e2dbcd793f7a2249",
+      "locus": "Vat. sir. 44 image 29 (selected evidence or immediate context)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.44/Vat.sir.44_0030.jp2/pct:50,6,42,70/900,/0/default.jpg",
+      "sha256": "9c9994c3c3a44542fae660dd1f08fe6f45bcc5092fdfe78b6ae4da204df6b1ed",
+      "locus": "Vat. sir. 44 image 30 right page, lines 4–18 in particular"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.22/Vat.sir.22_0191_fa_0089r.jp2/full/910,/0/default.jpg",
+      "sha256": "abc5d97a3ae1375b228e2f09f5d8992960801c54c168bc9007da1dde2e710fa3",
+      "locus": "Vat. sir. 22 image 191 (selected evidence or immediate context)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.22/Vat.sir.22_0192_fa_0089v.jp2/full/910,/0/default.jpg",
+      "sha256": "980cc1fa9612a122c469313b39f25d3b3960cd6959f2b685f207da0aec744347",
+      "locus": "Vat. sir. 22 image 192 (selected evidence or immediate context)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.22/Vat.sir.22_0190_fa_0088v.jp2/full/910,/0/default.jpg",
+      "sha256": "a2b4ad21492b2706ef490eb9ff35372d082a5e7b73d4ddb683c9a617227b8aa4",
+      "locus": "Vat. sir. 22 image 190 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiif/MSS_Vat.sir.42/manifest.json",
+      "sha256": "567adec283e8850fd8884c5b054b01a2ef3807dea550ed0b593458dc7fd808f3",
+      "locus": "Finding aid only. vat42.json"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.42/Vat.sir.42_0055.jp2/full/900,/0/default.jpg",
+      "sha256": "7a0d136ae217cbe2822c645dbcadb6bdd311fcae9e47f464f0fdfb606b4de11a",
+      "locus": "Vat. sir. 42 image 55 (selected evidence or immediate context)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.42/Vat.sir.42_0056.jp2/full/900,/0/default.jpg",
+      "sha256": "4b2cf3c92ae9135b9ad40baec3e2acbb27bf6055dad041a8752cdfab0e852053",
+      "locus": "Vat. sir. 42 image 56 (selected evidence or immediate context)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.42/Vat.sir.42_0333.jp2/full/900,/0/default.jpg",
+      "sha256": "a514a732f795f146744abc5f46141b02e5b4bb325587303ce9e19d25290977d0",
+      "locus": "Vat. sir. 42 image 333 (selected evidence or immediate context)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.42/Vat.sir.42_0334.jp2/full/900,/0/default.jpg",
+      "sha256": "c2763d80fbc87d0de2dc9021cc8a2e1180434f7d76f9197c5b8239fdad414438",
+      "locus": "Vat. sir. 42 image 334 (selected evidence or immediate context)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.42/Vat.sir.42_0080.jp2/full/900,/0/default.jpg",
+      "sha256": "8111ab1b350b733035d03be1da1523a731720fb029b0ff550f0d1e22ba6acf5d",
+      "locus": "Vat. sir. 42 image 80 (selected evidence or immediate context)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.42/Vat.sir.42_0081.jp2/full/900,/0/default.jpg",
+      "sha256": "f165a1767a0fba703aa093added45efc8db7d1b2d9d180b57814694ff1f61315",
+      "locus": "Vat. sir. 42 image 81 (selected evidence or immediate context)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.42/Vat.sir.42_0082.jp2/full/900,/0/default.jpg",
+      "sha256": "9c9b762d12f3ea5beee8b0b57bb7071577ff6628e9ac63afe87a0205f55e8ad8",
+      "locus": "Vat. sir. 42 image 82 (selected evidence or immediate context)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.42/Vat.sir.42_0083.jp2/full/850,/0/default.jpg",
+      "sha256": "62ef0159a96c01c2e3e2abc30f3a40d5e9894fcfea27f3631b196ea969ce468f",
+      "locus": "Vat. sir. 42 image 83 (selected evidence or immediate context)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.42/Vat.sir.42_0084.jp2/full/850,/0/default.jpg",
+      "sha256": "b1b0fee3fbd707db901dd8deb743dd50d729daa8a5c1a6116d3b155dfbee7550",
+      "locus": "Vat. sir. 42 image 84 (selected evidence or immediate context)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.42/Vat.sir.42_0085.jp2/full/850,/0/default.jpg",
+      "sha256": "a306ac5e996e33368daac494fdb09e78884e457118cdcd71faf1181d19bcb4cd",
+      "locus": "Vat. sir. 42 image 85 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.42/Vat.sir.42_0335.jp2/full/850,/0/default.jpg",
+      "sha256": "d3db85cef300732553e8be33ebeac6bb7a49c238aef2cc66126b65eb9a3ab925",
+      "locus": "Vat. sir. 42 image 335 (selected evidence or immediate context)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.42/Vat.sir.42_0332.jp2/full/850,/0/default.jpg",
+      "sha256": "3c6d2106c9761b2082ed464376be098a3853a0c6da1230b2fd52dc87de084553",
+      "locus": "Vat. sir. 42 image 332 (selected evidence or immediate context)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.42/Vat.sir.42_0331.jp2/full/800,/0/default.jpg",
+      "sha256": "44fd7551367b1311534de98b5e872f3dadb7e82ea1085793efe7aedb8ec453f5",
+      "locus": "Vat. sir. 42 image 331 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.42/Vat.sir.42_0330.jp2/full/800,/0/default.jpg",
+      "sha256": "9ca5937698a83a3492a073e40617b71adfdaf776cf968e99ec208cd2ac31e562",
+      "locus": "Vat. sir. 42 image 330 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.42/Vat.sir.42_0329.jp2/full/800,/0/default.jpg",
+      "sha256": "317ff6d3099b0fb5f8c5ce0fd4f9fa850e8fbe0a296ba62cc61ceed150e1d598",
+      "locus": "Vat. sir. 42 image 329 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.42/Vat.sir.42_0336.jp2/full/800,/0/default.jpg",
+      "sha256": "fb1982908c5cfb1465c6d9162e8c32049a9ed9aa9282488d1bb579f5cb348861",
+      "locus": "Vat. sir. 42 image 336 (exploratory, no independent claim)"
+    },
+    {
+      "url": "https://archive.org/download/AssemaniBAVI2/Assemani_BAV_I-2.pdf",
+      "sha256": "95c8004447ea389bf9cbd45b788271d5faab755d92978ffc95a930a7fa8d2ce9",
+      "locus": "Title PDF 7, 11. Printed pages 185–188, 290, 292–293, 295–296, 301 = PDF 221–224, 326, 328–329, 331–332, 337. Original PDF MD5 matched Internet Archive metadata."
+    }
+  ]
+}

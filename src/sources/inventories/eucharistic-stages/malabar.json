@@ -328,7 +328,7 @@
       "inspection": "Page read: place, date, scribe and translated dating formula.",
       "checked_on": "2026-12-23",
       "status": "inspected",
-      "limitations": "A specialist's blog, not a catalogue. The Vatican record page was opened but lists only bibliography; images were not read."
+      "limitations": "A modern translation on a specialist’s blog. The manuscript images have a separate entry."
     },
     {
       "id": "stages-malabar-vatsir22-nasrani",
@@ -359,6 +359,26 @@
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "A reference article. The Portuguese and Malayalam acts were not compared here."
+    },
+    {
+      "id": "stages-malabar-assemani1758",
+      "title": "S. E. and J. S. Assemani, Bibliothecae Apostolicae Vaticanae codicum manuscriptorum catalogus, I.2, Codices Chaldaicos sive Syriacos (Rome, 1758, Paris reprint)",
+      "url": "https://archive.org/details/AssemaniBAVI2/page/n221/mode/1up",
+      "kind": "institutional-catalogue",
+      "inspection": "Checked the title and reprint pages (PDF 7, 11) and the lectionary entries, conclusion and Syriac colophon with Latin translation, pp. 185–188 (PDF 221–224).",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The Latin translation numbers Yahballaha fifth. The modern numbering in the account of the colophon is retained here."
+    },
+    {
+      "id": "stages-malabar-vatsir22-images",
+      "title": "Biblioteca Apostolica Vaticana, Vat. sir. 22, Pauline lectionary",
+      "url": "https://digi.vatlib.it/view/MSS_Vat.sir.22/0199",
+      "kind": "primary-book",
+      "inspection": "Compared ff. 89r–90v (images 191–194) and 93r–94v (199–202) with the catalogue. Checked the Titus heading, closing title, colophon and added reading in the left column of f. 94v.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "Inspection of selected leaves. The later entry on f. 94v has no date established here."
     }
   ],
   "stages": [
@@ -1127,13 +1147,13 @@
       "end_year": 1301,
       "date_kind": "attestation",
       "status": "documented",
-      "scope": "Covers only the event or the book named, not the full text of a book.",
+      "scope": "Pauline readings for the liturgical year and particular occasions, with a dated colophon and a later addition.",
       "components": [
         "lectionary"
       ],
       "witness_ids": [],
       "witness_label": "Vatican Library, Vat. sir. 22",
-      "summary": "The oldest Syriac manuscript known to have been copied in India: the Pauline readings in the Peshitta version, written at the church of Mar Quriaqos in Cranganore by the deacon Zakarya. The colophon dates it by the catholicos Yahballaha III and by Mar Jacob, metropolitan of India.",
+      "summary": "The oldest Syriac manuscript known to have been copied in India: the Pauline readings in the Peshitta version, written at the church of Mar Quriaqos in Cranganore by the deacon Zakarya. The colophon dates it by the catholicos Yahballaha III and by Mar Jacob, metropolitan of India. A red heading on f. 89r assigns a reading from Titus to the appointment of an archdeacon. A later hand supplied a reading from Second Thessalonians for the Transfiguration at the end of the volume.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -1145,9 +1165,19 @@
           "source_id": "stages-malabar-vatsir22-nasrani",
           "locus": "Section on MS Vatican Syriac 22",
           "claim": "Gives contents, 94 folios and the same date."
+        },
+        {
+          "source_id": "stages-malabar-vatsir22-images",
+          "locus": "f. 89r, left column, and ff. 93r–94v, images 191 and 199–202",
+          "claim": "The red heading precedes the address to Titus. The closing title of the Pauline book runs from f. 93r into f. 93v. The colophon follows, with a distinct entry in the left column of f. 94v."
+        },
+        {
+          "source_id": "stages-malabar-assemani1758",
+          "locus": "Codex XXII, p. 185 no. 15, pp. 186–188, explicit, colophon and addition",
+          "claim": "Identifies the reading for the archdeacon. The colophon places the work at the church of Saint Cyriacus in Malabar in June of Greek year 1612. The catalogue assigns the entry for Mount Tabor on f. 94v to a later hand."
         }
       ],
-      "limitations": "A book of readings; it carries no Mass prayers. Described from secondary accounts, not from the manuscript.",
+      "limitations": "The dated book witnesses readings. The later Transfiguration entry cannot be assigned to June 1301, and these leaves supply no text of the Eucharistic prayer.",
       "reception": "Shows Malabar using East Syriac readings under the catholicos of the East in 1301. Yahballaha III is also the catholicos in whose time Rabban Sauma celebrated in Rome in 1288 (chaldean-east-syriac:rome1288)."
     },
     {
@@ -2652,8 +2682,8 @@
       "tradition_id": "stages-malabar-pre-diamper",
       "period": "Before 1301, and 1301-1529 for the Mass prayers",
       "missing": "Any Malabar manuscript with the text of the Mass itself from before the Vatican manuscript of 1529.",
-      "next_source": "Page images of Vat. sir. 22; a search of catalogues for earlier Syriac manuscripts from India.",
-      "consequence": "For the first eight centuries or more, no local source for the Malabar Eucharist is recorded on this page."
+      "next_source": "Look for earlier books of the altar with a dated Indian colophon or a record of local use. Vat. sir. 22, ff. 93r–94v, identifies itself as a book of Pauline readings.",
+      "consequence": "The manuscript fixes local Pauline readings in June 1301. Neither its closing title nor its later entry for the Transfiguration supplies the missing Mass prayers."
     },
     {
       "id": "stages-malabar-gap-goa-angamaly-1583",

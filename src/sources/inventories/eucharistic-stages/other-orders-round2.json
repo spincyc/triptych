@@ -22,8 +22,8 @@
       "id": "servite-round2",
       "label": "Servite Order",
       "family": "latin",
-      "scope": "The medieval Servite-use manuscript and the two complementary 1972 Latin Mass-proper volumes.",
-      "coverage_note": "The medieval codex is Roman Curia use for Servite friars. Its additions and the 1998 second typical edition need original-page review."
+      "scope": "Servite constitutions, the medieval manuscript with later additions, the Seven Sorrows and the printed Mass propers.",
+      "coverage_note": "The manuscript follows the Roman Curia. The later additions include prayers on the wounds of Christ and of Francis. Comparison of the printed propers remains incomplete."
     },
     {
       "id": "trinitarian-round2",
@@ -220,6 +220,46 @@
       "checked_on": "2026-10-20",
       "status": "inspected",
       "limitations": "The Roman reply of 1971, the exact regional approvals and what the monasteries in fact chose have not been read. Rules in force are not a separate edition of the whole missal."
+    },
+    {
+      "id": "other-orders:pal505-advent",
+      "title": "BAV, Pal. lat. 505, f. 1v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.505/Pal.lat.505_0006_fa_0001v.jp2/full/1400,/0/default.jpg",
+      "kind": "primary-book",
+      "inspection": "Canvas 6, f. 1va–b, first Sunday of Advent.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "One leaf of the first Sunday. The offertory continues onto the next page."
+    },
+    {
+      "id": "other-orders:pal505-321v",
+      "title": "BAV, Pal. lat. 505, f. 321v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.505/Pal.lat.505_0648_fa_0321v.jp2/full/1400,/0/default.jpg",
+      "kind": "primary-book",
+      "inspection": "Canvas 648, f. 321va, opening chants and smaller additions, and 321vb, introit and collect.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "Several blocks of writing share the leaf. No date is assigned to them here."
+    },
+    {
+      "id": "other-orders:pal505-322r",
+      "title": "BAV, Pal. lat. 505, f. 322r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.505/Pal.lat.505_0649_fa_0322r.jp2/full/1400,/0/default.jpg",
+      "kind": "primary-book",
+      "inspection": "Canvas 649, f. 322ra–b, gradual to the preface heading.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The comparison concerns the prayers and readings visible here."
+    },
+    {
+      "id": "other-orders:pal505-322v",
+      "title": "BAV, Pal. lat. 505, f. 322v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.505/Pal.lat.505_0650_fa_0322v.jp2/full/1400,/0/default.jpg",
+      "kind": "primary-book",
+      "inspection": "Canvas 650, f. 322v, upper three prayers and lower left column.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The upper prayers are a separate group. Their position above the Communion does not establish the sequence in which these additions were written."
     }
   ],
   "stages": [
@@ -496,7 +536,7 @@
         "western:additional-orders-servite-pal505"
       ],
       "witness_label": "BAV Pal. lat. 505",
-      "summary": "The holding-library description identifies a Servite-use missal with Roman Curia usage, distinct from its later additions.",
+      "summary": "The holding-library description identifies a Servite-use missal with Roman Curia usage, distinct from its later additions. The first Sunday of Advent has Luke on the signs in the heavens and the offertory Ad te Domine levavi.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -508,9 +548,14 @@
           "source_id": "other-orders:servite505-images",
           "locus": "f. 1r, canvas 5",
           "claim": "Opening rubric 'Incipit ordo missalis fratrum servorum sancte Marie secundum consuetudinem Romane curie', First Sunday of Advent station at St Mary Major, with a rubric adding a daily collect of St Mary."
+        },
+        {
+          "source_id": "other-orders:pal505-advent",
+          "locus": "Canvas 6, f. 1va–b, first Sunday of Advent",
+          "claim": "After the end of the Epistle come the gradual Universi qui te exspectant, the Alleluia Ostende nobis, Luke on the signs in the heavens and the offertory Ad te Domine levavi."
         }
       ],
-      "limitations": "The years of copying are the catalogue's estimate, not years of use. The text of the Masses was not compared, and the later additions have no date of their own. The opening rubric was read on the image on 21 October 2026. That words were erased beneath the Servite wording is what the catalogue says.",
+      "limitations": "The catalogue dates the copying. The first Sunday was sampled on ff. 1r–v. The reported erasure under the heading has not been independently verified.",
       "reception": "A codex described for Servite friars; no general chapter or house adoption is established."
     },
     {
@@ -567,7 +612,7 @@
         "western:additional-orders-servite-pal505-additions"
       ],
       "witness_label": "BAV Pal. lat. 505, additional Masses",
-      "summary": "After the main hand ends the Palm Sunday procession at 321rb, another hand adds a Mass for the ruler: collect Deus temporalis vitae administrator, secret Deus qui subiectas tibi glorificas potestates and complenda Fidelem famulum tuum principem nostrum.",
+      "summary": "After the main hand ends the Palm Sunday procession at 321rb, another hand adds a Mass for the ruler: collect Deus temporalis vitae administrator, secret Deus qui subiectas tibi glorificas potestates and complenda Fidelem famulum tuum principem nostrum. On the following leaves prayers for the dead and a Marian sequence accompany a Mass on Christ’s wounds. The last leaf also has a separate group of prayers on the wounds of Francis.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -579,9 +624,24 @@
           "source_id": "other-orders:servite505",
           "locus": "Heidelberg description, Schrift and Nachträge 317va–322v",
           "claim": "Assigns 321rb–322v to several later hands, including a fifteenth-century bastarda."
+        },
+        {
+          "source_id": "other-orders:pal505-321v",
+          "locus": "Canvas 648, f. 321va, opening chants and smaller additions, and 321vb, introit and collect",
+          "claim": "The left column includes Si enim credimus, a prayer for rest and De profundis, with a Marian sequence below. The right begins Humiliavit semetipsum and a collect on the shedding of Christ’s blood and the five wounds."
+        },
+        {
+          "source_id": "other-orders:pal505-322r",
+          "locus": "Canvas 649, f. 322ra–b, gradual to the preface heading",
+          "claim": "The gradual begins Improperium. The Johannine Gospel runs from Christ’s thirst to the piercing of his side. It is followed by the offertory Insurrexerunt and a secret recalling the ascent of the cross."
+        },
+        {
+          "source_id": "other-orders:pal505-322v",
+          "locus": "Canvas 650, f. 322v, upper three prayers and lower left column",
+          "claim": "The upper prayers concern the Passion and the wounds of Francis. Below them are the Communion Foderunt manus meas and a prayer recalling the nails and the spear."
         }
       ],
-      "limitations": "The additions have no date and no fixed place in time. Only the first added Mass was read; the others, at 321v–322v, were not compared.",
+      "limitations": "Samples of the additions were read through f. 322v. The dates and the sequence of inscription of the different blocks remain uncertain.",
       "reception": "Local additions in one Servite-house codex, probably Germersheim; not an order revision."
     },
     {
@@ -747,8 +807,8 @@
       "id": "other-orders:servite-gap",
       "tradition_id": "servite-round2",
       "period": "Medieval manuscript–1998",
-      "missing": "The Masses of Pal. lat. 505 beyond f. 1r and the additions after the first Mass at 321rb, the proper of 1745 bound with it, and the volumes of 1972/1998 have not been compared.",
-      "next_source": "The other leaves of BAV Pal. lat. 505 (all the images can now be read), OSZK RK 182(3) and the opening pages and texts of the official Servite Libri Liturgici OSM 1–2 and 1–2 bis. In the yearly issues of Notitiae for 1976–2010 no confirmation of 1998 was found.",
+      "missing": "The remaining Masses of Pal. lat. 505 and the printed propers of 1745, 1972 and 1998 still need comparison.",
+      "next_source": "BAV Pal. lat. 505 beyond the Advent opening and the sampled additions, OSZK RK 182(3), and the 1972 and 1998 Servite Libri Liturgici OSM 1–2 and 1–2 bis.",
       "consequence": "No direct line from the medieval to the modern books, and no real revision from 1972 to 1998, is shown."
     },
     {

@@ -1,0 +1,348 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "witnesses-diocesan-rules-2026-12-26",
+  "title": "Prague, Poland, Lithuania and Lutsk",
+  "lane": "diocesan-rules",
+  "side": "western",
+  "checked_on": "2026-12-26",
+  "reviewed_on": "2026-12-26",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/central-europe-2026-12.json",
+  "coverage_rows": [
+    "prague",
+    "polish-uses"
+  ],
+  "baseline": "6ff183ece4",
+  "assessment": {
+    "narrowed": 3
+  },
+  "scope": "This review lists only questions advanced since the baseline. A dossier can contribute a new reading without retiring a question. A narrowed question retains a specific unresolved part. Closed refers to the named question alone.",
+  "uses": [
+    {
+      "use": "The Latin Mass in Poland, Bohemia and Moravia",
+      "inventory": "src/sources/inventories/eucharistic-stages/central-europe-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "central-europe-2026-12:gap-rorate-1628",
+          "status": "narrowed",
+          "finding": "The Lutsk synod already addresses Rorate in 1589 (pp. 38–39). Decreta authentica II, p. 101, prints 1628 and Paul V together in the Carmelites’ question. The Roman answer settles the rank of the Mass. The parallel account cited by Zdeb on p. 334 gives no year. Which provincial act did the Carmelites mean, and how did 1628 enter the wording of the question?",
+          "period_at_baseline": "1628",
+          "question_at_baseline": "The words of the rule on the Mass Rorate that the provincial synod of 1628 is said to have made.",
+          "remaining": "Which provincial act did the Carmelites mean, and how did 1628 enter the wording of the question?"
+        },
+        {
+          "gap": "central-europe-2026-12:gap-lithuania-old",
+          "status": "narrowed",
+          "finding": "Records from 1522 to 1744 identify particular Masses, singers and hours. They do not supply the full local formularies or the dates when individual churches changed books. Which missals, calendars and proper prayers did the cathedral and parishes of Vilnius and the churches of Samogitia use before the books in Lithuanian?",
+          "period_at_baseline": "1387 to 1980",
+          "question_at_baseline": "What was particular in the Mass at Vilnius and in the rest of Lithuania before the books in Lithuanian.",
+          "remaining": "Which missals, calendars and proper prayers did the cathedral and parishes of Vilnius and the churches of Samogitia use before the books in Lithuanian?"
+        },
+        {
+          "gap": "central-europe-2026-12:gap-prague-roman",
+          "status": "narrowed",
+          "finding": "In 1605 the synod still required the ceremonies of the old Prague Missal (pp. 71–72). The Prague rites of 1699 require a second sung Mass according to the Roman Missal in cathedral and collegiate churches. Neither gives a general adoption date. Which order made the Roman Missal obligatory at Prague, and what became of the Prague revision announced in 1605?",
+          "period_at_baseline": "1522 to 1690",
+          "question_at_baseline": "The act and the year by which Prague took the Roman Missal.",
+          "remaining": "Which order made the Roman Missal obligatory at Prague, and what became of the Prague revision announced in 1605?"
+        }
+      ]
+    }
+  ],
+  "searches": [
+    "Web searches for printed Prague synodal acts, local Rorate and Prague Missal orders. Checked Google Books edition JkpBAAAAcAAJ, including opening and closing of the Mass chapter. Stable page URLs identify the archived page images.",
+    "Searched Vilnius diocesan synod impressions, cathedral and parish foundations, Trakai and Grand Duchy Masses. Checked synod 1744 and Rowell including the edited Latin royal letter.",
+    "Polish propers and Casimir, 1589 synod of Lutsk, Rorate in provincial and diocesan acts, Pohl, Zdeb and the decrees of the Congregation of Rites. Rechecked old citations against direct scans.",
+    "Kilcormac MS82 Dublin DOI landing page challenged access. No claim from that record or exploratory Hartzheim searches.",
+    "Consulted the 1898 official decrees at numbers 2378 and 2417 and the comparisons of orders A–C by Kolář and Holeton. Checked the 1486 Te igitur in Holeton’s quotation."
+  ],
+  "versions": [
+    {
+      "id": "central-europe-2026-12:rorantists-1543",
+      "label": "A king pays for a Rorate Mass every day",
+      "date_label": "27 March 1543",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Foundation of King Sigismund I in Kraków cathedral"
+    },
+    {
+      "id": "central-europe-2026-12:polish-saints-1611",
+      "label": "Own Masses for the saints of Poland",
+      "date_label": "1611",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Masses for the patrons and feasts of the Kingdom of Poland, Antwerp"
+    },
+    {
+      "id": "central-europe-2026-12:rorate-1744",
+      "label": "Rome answers Kraków about the dawn Mass",
+      "date_label": "22 August 1744",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Answer of the Congregation of Rites to the diocese of Kraków"
+    },
+    {
+      "id": "central-europe-2026-12:rorate-1752",
+      "label": "A Mass for love of the people",
+      "date_label": "29 January 1752",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Answer of the Congregation of Rites to the Discalced Carmelites in Poland"
+    },
+    {
+      "id": "central-europe-2026-12:kutna-hora-1486",
+      "label": "A Mass book of the Utraquists",
+      "date_label": "1486",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Missal copied for Kutná Hora by Jan of Humpolec"
+    },
+    {
+      "id": "central-europe-2026-12:utraquist-1588",
+      "label": "The altar book of Adam of Tábor",
+      "date_label": "copied in 1588",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Handwritten altar book of the Utraquists"
+    },
+    {
+      "id": "central-europe-2026-12:synod-1605",
+      "label": "The synod of Archbishop Berka",
+      "date_label": "1605",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Synodus archidioecesana Pragensis, Prague, 1605"
+    },
+    {
+      "id": "central-europe-2026-12:trakai-1522",
+      "label": "The Advent Rorate at Trakai",
+      "date_label": "24 March 1522",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Royal foundation for six priests at Trakai"
+    },
+    {
+      "id": "central-europe-2026-12:vilnius-trinity-1534",
+      "label": "A sung Trinity Mass before dawn at Vilnius",
+      "date_label": "1534–1535",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Papal and royal confirmations for the cathedral clergy"
+    },
+    {
+      "id": "central-europe-2026-12:grodno-1561",
+      "label": "The Assumption and Trinity Masses at Grodno",
+      "date_label": "1561–1562",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Royal foundation and directions of the bishop of Vilnius"
+    },
+    {
+      "id": "central-europe-2026-12:varniai-1579",
+      "label": "Daily Mass at Varniai",
+      "date_label": "1579",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Cathedral visitation of 1579"
+    },
+    {
+      "id": "central-europe-2026-12:vilnius-dawn-1605",
+      "label": "The Masses at dawn in Vilnius",
+      "date_label": "1605",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Report of Canon Grigalius Svencickis"
+    },
+    {
+      "id": "central-europe-2026-12:vilnius-synod-1744",
+      "label": "The Holy Spirit Mass and rules for Vilnius parishes",
+      "date_label": "10–12 February 1744",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Printed acts of the diocesan synod"
+    },
+    {
+      "id": "central-europe-2026-12:lutsk-1589",
+      "label": "The diocese of Lutsk allows local chant at Mass",
+      "date_label": "February 1589",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Synodal instructions of Bishop Bernard Maciejowski"
+    }
+  ],
+  "placements": [
+    {
+      "transition": "central-europe-2026-12:to-rorate-1744",
+      "from_stage": "central-europe-2026-12:rorantists-1543",
+      "to_stage": "central-europe-2026-12:rorate-1744",
+      "change_count": 1
+    },
+    {
+      "transition": "central-europe-2026-12:to-rorate-1752",
+      "from_stage": "central-europe-2026-12:rorate-1744",
+      "to_stage": "central-europe-2026-12:rorate-1752",
+      "change_count": 1
+    },
+    {
+      "transition": "central-europe-2026-12:to-utraquist-1588",
+      "from_stage": "central-europe-2026-12:kutna-hora-1486",
+      "to_stage": "central-europe-2026-12:utraquist-1588",
+      "change_count": 1
+    },
+    {
+      "transition": "central-europe-2026-12:to-synod-1605",
+      "from_stage": "central-europe-2026-12:utraquist-1588",
+      "to_stage": "central-europe-2026-12:synod-1605",
+      "change_count": 3
+    },
+    {
+      "transition": "central-europe-2026-12:prague-1343-synod-1605",
+      "from_stage": "central-europe-2026-12:prague-1343",
+      "to_stage": "central-europe-2026-12:synod-1605",
+      "change_count": 1
+    },
+    {
+      "transition": "central-europe-2026-12:to-lutsk-1589",
+      "from_stage": "central-europe-2026-12:advice-1583",
+      "to_stage": "central-europe-2026-12:lutsk-1589",
+      "change_count": 2
+    },
+    {
+      "transition": "central-europe-2026-12:lutsk-1589-krakow-1744",
+      "from_stage": "central-europe-2026-12:lutsk-1589",
+      "to_stage": "central-europe-2026-12:rorate-1744",
+      "change_count": 1
+    }
+  ],
+  "review_files": {
+    "packet_sha256": "c26780c059a4b73e57137e2ec9b53cc0276623c792ebfe911e8c3b6103ececf9",
+    "assessment_sha256": "82ca70291409d4998518ce27847e1a08b5ac20d4d94644e78808d75fa20a908a",
+    "cold_review_sha256": "5278c1345110049853c24e8dbb585125ec4182d42e1e43bb55a88f61ca56471e",
+    "supplement_sha256": "aa95f5ee99ba9a4447afd4a3a78652eae1dc0c1a34a414d8ad0a956fae76ed2b"
+  },
+  "independent_review": "The Prague Marian reference was reassigned to the 1343 source. The short Czech form places the institution words in the preparation. It therefore cannot be equated with the dry Mass. The later Roman answer settles rank and leaves the disputed date in the submitted question unresolved.",
+  "unexamined": "For open and narrowed questions, the matching gap in the named inventory gives the remaining range, required evidence and next source. No negative conclusion about an entire tradition follows from an inaccessible book.",
+  "storage": "Retain references, selected findings and hashes. No external page image or scan is reproduced here. Files with the same digest are a single acquisition even when used in more than one comparison.",
+  "acquisitions": [
+    {
+      "url": "https://www.istorija.lt/data/public/uploads/2020/06/rowell_imitating-a-cathedral.pdf",
+      "sha256": "8d727f59332fccbd8fe984098c5a32ae33a4e39912da817d2cd125bc5e801949",
+      "locus": "pp. 149–152, 163–165, 179–181"
+    },
+    {
+      "url": "https://digital.fides.org.pl/Content/4055/Chodynski-1875-Acta-Synodi-dioecesanae-Luceoriensis.pdf",
+      "sha256": "722447d1d6032323f4024e08264290af2aaa840cf52cc6de9d714f5d38f364b2",
+      "locus": "title (PDF 5), pp. 4, 36–39 (PDF 10, 42–45)"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Synodus_dioecesana_Vilnensis_-_ab_illustrissimo%2C_excellentissimo_ac_reverendissimo_domino_Michaele_Joanne_Zienkowicz_Dei_%26_Sedis_gratia_Episcopo_Vilnensi%2C_In_Ecclesia_Cathedrali_sua%2C_an_%281744%29_--_BY-NLB-br0000387822_--_7885816.pdf",
+      "sha256": "e1555c1af2b34d72760b199dcfd6336aec16fe521fdc290a8bb49f31a444994b",
+      "locus": "title, Accessus (PDF 3, 8), pp. 14–15, 21–22 and 26 (PDF 30–31, 37–38, 42)"
+    },
+    {
+      "url": "https://archive.org/download/dbc.wroc.pl.pl-wrzno--xvii-20336_2/pl-wrzno--xvii-20336_2.pdf",
+      "sha256": "2c035cb93065f9431f7dee1a6bc9ba64a880f58ae67da2d98fc30d37ac4b3b95",
+      "locus": "title, calendar pp. 3–4, selected propers pp. 6–9, 12–19 (PDF 1–5, 7–10)"
+    },
+    {
+      "url": "https://www.brrp.org/proceedings/brrp3/holeton.pdf",
+      "sha256": "33113c594578f9b6a7ecd9193da583a09138c0b2699ef4303d7e35033f9e73a7",
+      "locus": "p. 166 n. 23 and pp. 168–170"
+    },
+    {
+      "url": "https://www.brrp.org/proceedings/brrp9/kolar.pdf",
+      "sha256": "a66d60f631147fa023b4bf7ea7652dc16f5f9dd604b02af3a87884df640d8962",
+      "locus": "pp. 225–226, 237"
+    },
+    {
+      "url": "https://theo-logos.pl/bitstreams/a52ce6f0-90a6-4ed7-81e2-60a27d0080e1/download",
+      "sha256": "7f39cd9109acbe1e92b96ac3dc7b408d333e739d37ca7aeb4dcab07b50139f96",
+      "locus": "p. 329 nn. 109–111 and pp. 333–335 nn. 141–143"
+    },
+    {
+      "url": "https://books.google.com/books?id=JkpBAAAAcAAJ&pg=PP7",
+      "sha256": "6e784844fe18d3111fa76169a9aeeca9b2f28bd371868b480d0a8a1b4d65ccec",
+      "locus": "Prague synod 1605, title"
+    },
+    {
+      "url": "https://books.google.com/books?id=JkpBAAAAcAAJ&pg=PA42",
+      "sha256": "5f2754083a1f5a8d49d69c55b8e2bdbe020bf845b58eba1fdde8e3d85d5cf8e2",
+      "locus": "Prague synod 1605, p. 42"
+    },
+    {
+      "url": "https://books.google.com/books?id=JkpBAAAAcAAJ&pg=PA67",
+      "sha256": "50904d6f0c5dafedcec481059063c30967160fd3d8e6f5f977ea3c1734a93aba",
+      "locus": "Prague synod 1605, p. 67"
+    },
+    {
+      "url": "https://books.google.com/books?id=JkpBAAAAcAAJ&pg=PA68",
+      "sha256": "761adfc55a7ff9fe3c4bbf076c3685c98ad3f3b6ac27ce60588886a1a9849fae",
+      "locus": "Prague synod 1605, p. 68"
+    },
+    {
+      "url": "https://books.google.com/books?id=JkpBAAAAcAAJ&pg=PA69",
+      "sha256": "91dbca1a435f2837c6c0c49b7bd33a0974ea248cbe1d9213f43a0d4a4c12441f",
+      "locus": "Prague synod 1605, p. 69"
+    },
+    {
+      "url": "https://books.google.com/books?id=JkpBAAAAcAAJ&pg=PA70",
+      "sha256": "a9b1da17a2197b2a1df5990c119ebeec95d87cf01cf538c553cc33948117466c",
+      "locus": "Prague synod 1605, p. 70"
+    },
+    {
+      "url": "https://books.google.com/books?id=JkpBAAAAcAAJ&pg=PA71",
+      "sha256": "ca34a98f29469687fda5bec8ab5d38ac248cba7bd8f714ed4c3a0db674e1b7b7",
+      "locus": "Prague synod 1605, p. 71"
+    },
+    {
+      "url": "https://books.google.com/books?id=JkpBAAAAcAAJ&pg=PA72",
+      "sha256": "7c0041d99521e28f6cc518f63b7c2b61e6d26bde540249f92ed2baae5dfcbab8",
+      "locus": "Prague synod 1605, p. 72"
+    },
+    {
+      "url": "https://books.google.com/books?id=JkpBAAAAcAAJ&pg=PA73",
+      "sha256": "96700d85b3df9df0a58ffa558e631c3687d5104bb9293594f4f639f2236ae103",
+      "locus": "Prague synod 1605, p. 73"
+    },
+    {
+      "url": "https://books.google.com/books?id=JkpBAAAAcAAJ&pg=PA74",
+      "sha256": "77ea33e8c224f4bdb7e20d258a086e4c7fc79ce41ba8e70b6ca34d773da2321c",
+      "locus": "Prague synod 1605, p. 74"
+    },
+    {
+      "url": "https://books.google.com/books?id=JkpBAAAAcAAJ&pg=PA75",
+      "sha256": "70922b8c533cb7bb68ecea8802b2dfd1aa239a6d577cacda131826c96b95d1b3",
+      "locus": "Prague synod 1605, p. 75"
+    },
+    {
+      "url": "https://books.google.com/books?id=JkpBAAAAcAAJ&pg=PA76",
+      "sha256": "2f77c29929b34cc7cb9c17682a1f5bd045bfb574945c96e024eff0f5ec78c838",
+      "locus": "Prague synod 1605, p. 76"
+    },
+    {
+      "url": "https://books.google.com/books?id=JkpBAAAAcAAJ&pg=PA77",
+      "sha256": "d9c8db74c787ce3e0171c28ae3447f7d9146ee092574378d8e469ffaa34dca84",
+      "locus": "Prague synod 1605, p. 77"
+    },
+    {
+      "url": "https://books.google.com/books?id=JkpBAAAAcAAJ&pg=PA78",
+      "sha256": "f1e20a2a1e390e65aa56da54eb63d37fac5703c76be896eb83735dce778f1e39",
+      "locus": "Prague synod 1605, p. 78"
+    },
+    {
+      "url": "https://books.google.com/books?id=JkpBAAAAcAAJ&pg=PA105",
+      "sha256": "14f095269ecfe8b1ea59d938697eca93c133a069eee6d80446dffe358e7bb47b",
+      "locus": "Prague synod 1605, p. 105"
+    },
+    {
+      "url": "https://www.brrp.org/proceedings/brrp2/holeton.pdf",
+      "sha256": "18411e98331b1911a8b7a819c89609a3117755b9d109a20b89483ee21d280f52",
+      "locus": "pp. 99 and 102–103, p. 102 n. 22"
+    },
+    {
+      "url": "https://archive.org/download/decretaauthentic02cath/decretaauthentic02cath.pdf",
+      "sha256": "188b8b5125c6ffa39705816f6061875e68f27aa9a00e7db7f3d6a3a27051efa9",
+      "locus": "PDF 9, 102–103, 116–117, title, printed pp. 86–87 (no. 2378) and 100–101 (no. 2417)"
+    }
+  ]
+}

@@ -194,6 +194,26 @@
       "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "The chapter list identifies the order of the liturgies. The chapter itself was not read in this volume."
+    },
+    {
+      "id": "oriental-depth-2026-12:connolly1913-arbel",
+      "title": "Anonymous, Expositio officiorum ecclesiae, attributed to George of Arbel, I, R. H. Connolly’s Latin version (Rome, 1913)",
+      "url": "https://archive.org/download/expositioofficio01geor/expositioofficio01geor.pdf",
+      "kind": "critical-edition",
+      "inspection": "University of Toronto scan, title and opening of the Latin version, especially p. 2 (PDF images 9 and 12).",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The first volume supplies the editor’s account of the attribution. Only the tractate on the Mass in volume II was read in full."
+    },
+    {
+      "id": "oriental-depth-2026-12:connolly1915-arbel",
+      "title": "Anonymous, Expositio officiorum ecclesiae, attributed to George of Arbel, II, R. H. Connolly’s Latin version (Rome, 1915)",
+      "url": "https://archive.org/download/expositioofficio02geor/expositioofficio02geor.pdf",
+      "kind": "critical-edition",
+      "inspection": "University of Toronto scan, Latin title, editorial preface pp. 1–4 and all thirty chapters of tractate IV, De Mysteriis seu Liturgia, pp. 5–87 (PDF images 7 and 9–95).",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The author uses symbolic names for bishop and deacons, reports competing interpretations and describes differences of practice. The Syriac text and manuscript variants were not collated."
     }
   ],
   "stages": [
@@ -498,29 +518,79 @@
     {
       "id": "oriental-depth-2026-12:george-arbel",
       "tradition_id": "east-syriac-ancestral",
-      "label": "George of Arbel explains the Mass",
-      "date_label": "about 945–990",
-      "start_year": 945,
+      "label": "The explanation attributed to George of Arbel",
+      "date_label": "Possibly ninth century, traditionally associated with George of Arbel in the tenth",
+      "start_year": 801,
       "end_year": 990,
       "date_kind": "attestation",
-      "status": "documented",
+      "status": "provisional",
       "scope": "An explanation of the services of the Church of the East under the name of George, metropolitan of Mosul and Arbel.",
       "components": [
         "ordinary"
       ],
       "witness_ids": [],
-      "witness_label": "Explanation of the services, book IV, known here from R. H. Connolly’s quotations",
-      "summary": "The book tells how the Mass was held in the 10th century and explains why the deacons still call out words that no longer fit.",
+      "witness_label": "Anonymous Explanation of the Services, tractate IV, in Connolly’s Latin edition",
+      "summary": "The author describes the Mass from the opening psalms to the last blessing. He explains why the deacons still tell the unbaptized to leave, reports different ways of reading the names of the living and the dead and credits Timothy with adding a final Our Father.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "oriental-depth-2026-12:connolly1909-notes",
           "locus": "pp. 75–79",
           "claim": "Connolly quotes and sums up book IV."
+        },
+        {
+          "source_id": "oriental-depth-2026-12:connolly1913-arbel",
+          "locus": "Editorial preface, p. 2",
+          "claim": "Connolly reports that Vatican Syriac 149 lacks the name of the author. A distinct work in Vatican Syriac 150 bears George’s name."
+        },
+        {
+          "source_id": "oriental-depth-2026-12:connolly1915-arbel",
+          "locus": "Editorial preface, pp. 1–4",
+          "claim": "The editor distinguishes this anonymous work from George’s Questions and identifies Timothy I, who died in 821, among the cited authorities. He finds no need to put the work after the ninth century."
+        },
+        {
+          "source_id": "oriental-depth-2026-12:connolly1915-arbel",
+          "locus": "IV.1–3, pp. 5–11",
+          "claim": "The explanation credits Isho‘yahb with a third-hour start. It describes two choices of opening psalm for Sundays and differing customs for opening the curtains before the hymn To you, Lord."
+        },
+        {
+          "source_id": "oriental-depth-2026-12:connolly1915-arbel",
+          "locus": "IV.4–10, pp. 12–26, and IV.29, pp. 84–85",
+          "claim": "Law and Prophets precede the Apostle. The cantor sings the Alleluia and the people answer. The deacon’s call before the Gospel differs on fast days and Sundays. Some kiss the Gospel as it leaves the sanctuary, others after it comes down from the platform."
+        },
+        {
+          "source_id": "oriental-depth-2026-12:connolly1915-arbel",
+          "locus": "IV.13–16, pp. 28–39, especially p. 32 and p. 36",
+          "claim": "The author reports the view that the dismissal once sent people out, then asks why the words remain. He describes the anthem, handwashing and procession. He notes that the earlier directions he discusses do not explain how to divide the bread or mix the wine."
+        },
+        {
+          "source_id": "oriental-depth-2026-12:connolly1915-arbel",
+          "locus": "IV.17–19, pp. 39–45",
+          "claim": "After the Creed the deacons lead intercessions. At the reading of names the two deacons may share both lists, or one may read the living alone before they read the departed together."
+        },
+        {
+          "source_id": "oriental-depth-2026-12:connolly1915-arbel",
+          "locus": "IV.21–23, pp. 50–56",
+          "claim": "After the greeting of grace and the call to lift up their minds, the people answer by naming the God of Abraham and Isaac. The priest begins quietly, the people sing Holy, holy, holy, and the priest resumes quietly."
+        },
+        {
+          "source_id": "oriental-depth-2026-12:connolly1915-arbel",
+          "locus": "IV.24, pp. 56–63",
+          "claim": "The deacon asks for prayer in silence. The author cites distinct conclusions associated with Theodore and Nestorius after the invocation. He describes the breaking and the signs made with the Body in the cup and the Blood over the Body."
+        },
+        {
+          "source_id": "oriental-depth-2026-12:connolly1915-arbel",
+          "locus": "IV.25–27, pp. 64–83",
+          "claim": "The petition for forgiveness leads into the Our Father. Another priest gives Communion to the celebrant. After the last blessing a further Our Father is attributed to Timothy. The clergy inside and people outside the sanctuary say it together."
+        },
+        {
+          "source_id": "oriental-depth-2026-12:connolly1915-arbel",
+          "locus": "IV.28–30, pp. 83–87",
+          "claim": "The priest kneels in the sanctuary and the deacons stand. The last chapter describes going out to the courtyard and exchanging peace on Easter Sunday."
         }
       ],
-      "limitations": "The whole book was not open to read. Whether it is by George has been doubted.",
-      "reception": "Church of the East, not in communion with Rome."
+      "limitations": "The range reflects competing accounts of the work. Connolly argues that the author could have written in the ninth century and rejects the attribution to George. The dates do not belong to any surviving copy. The author’s explanations of earlier practice are often conjectural.",
+      "reception": "The explanation describes the Church of the East. It reports differences between communities and cannot establish a common date of adoption."
     },
     {
       "id": "oriental-depth-2026-12:church-of-east-1850",
@@ -1888,66 +1958,162 @@
       "from_stage": "eastern-origins-2026-12:gabriel-qatar",
       "to_stage": "oriental-depth-2026-12:george-arbel",
       "kind": "revision",
-      "status": "documented",
+      "status": "provisional",
       "evidence_level": "scholarly-description",
-      "summary": "The Mass of the Church of the East in the 10th century.",
+      "summary": "Two explanations of the Mass in the Church of the East.",
       "components": [
         "ordinary"
       ],
       "changes": [
         {
           "component": "ordinary",
-          "before": "An older homily tells how those who are not baptised leave the church.",
-          "after": "The custom is gone, the words remain.",
-          "locus_before": "Homily XVII, as described by Connolly, p. 77",
-          "locus_after": "George of Arbel IV.13, as quoted by Connolly, pp. 77–79",
+          "before": "Gabriel gives the calls to leave after the cross and the Gospel reach the sanctuary door. He applies them to the unrepentant as well as the unbaptized.",
+          "after": "The anonymous writer asks why the calls remain if practice has changed. He describes the subdeacons closing the doors while the baptized remain inside.",
+          "locus_before": "Brock 2003, pp. 210–211, §§41–42",
+          "locus_after": "Connolly 1915, IV.13, pp. 28–33",
           "evidence": [
             {
-              "source_id": "oriental-depth-2026-12:connolly1909-notes",
-              "locus": "pp. 77–79",
-              "claim": "George asks why the words stay although the custom has changed."
+              "source_id": "eastern-origins-2026-12:brock2003",
+              "locus": "pp. 210–211, §§41–42",
+              "claim": "Gabriel gives the calls to leave after the cross and the Gospel reach the sanctuary door. He applies them to the unrepentant as well as the unbaptized."
+            },
+            {
+              "source_id": "oriental-depth-2026-12:connolly1915-arbel",
+              "locus": "IV.13, pp. 28–33",
+              "claim": "The anonymous writer asks why the calls remain if practice has changed. He describes the subdeacons closing the doors while the baptized remain inside."
             }
           ]
         },
         {
           "component": "ordinary",
-          "before": "Not told in the passages of the older writer that were opened.",
-          "after": "Everything up to the procession with the gifts is done from the platform, called bema.",
-          "locus_before": "not known",
-          "locus_after": "Connolly, p. 76 n. 2",
+          "before": "Gabriel describes taking the cross and the Gospel down from the platform without an accompanying procession.",
+          "after": "The author describes two deacons walking ahead of those who carry the cross and the Gospel. They stop at the sanctuary door while the bearers enter.",
+          "locus_before": "Brock 2003, p. 210, §§34–39",
+          "locus_after": "Connolly 1915, IV.13, pp. 28–29",
           "evidence": [
             {
-              "source_id": "oriental-depth-2026-12:connolly1909-notes",
-              "locus": "p. 76 with n. 2",
-              "claim": "The place of the bema and what was done there."
+              "source_id": "eastern-origins-2026-12:brock2003",
+              "locus": "p. 210, §§34–39",
+              "claim": "Gabriel describes taking the cross and the Gospel down from the platform without an accompanying procession."
+            },
+            {
+              "source_id": "oriental-depth-2026-12:connolly1915-arbel",
+              "locus": "IV.13, pp. 28–29",
+              "claim": "The author describes two deacons walking ahead of those who carry the cross and the Gospel. They stop at the sanctuary door while the bearers enter."
             }
           ]
         },
         {
           "component": "ordinary",
-          "before": "The older homily has the procession but no chant.",
-          "after": "A chant from the platform, then the procession.",
-          "locus_before": "Homily XVII, as described by Connolly, p. 76",
-          "locus_after": "George of Arbel IV.13–15, as quoted by Connolly, p. 76",
+          "before": "Gabriel names the anthem of the mysteries, then describes the seated priests and the washing of hands.",
+          "after": "The explanation specifies a response from the sanctuary. Four deacons bring water and towels. The bishop washes before the priests.",
+          "locus_before": "Brock 2003, pp. 212–213, §§47–50",
+          "locus_after": "Connolly 1915, IV.13–15, pp. 33–36",
           "evidence": [
             {
-              "source_id": "oriental-depth-2026-12:connolly1909-notes",
-              "locus": "p. 76",
-              "claim": "The anthem of the mysteries and the procession."
+              "source_id": "eastern-origins-2026-12:brock2003",
+              "locus": "pp. 212–213, §§47–50",
+              "claim": "Gabriel names the anthem of the mysteries, then describes the seated priests and the washing of hands."
+            },
+            {
+              "source_id": "oriental-depth-2026-12:connolly1915-arbel",
+              "locus": "IV.13–15, pp. 33–36",
+              "claim": "The explanation specifies a response from the sanctuary. Four deacons bring water and towels. The bishop washes before the priests."
             }
           ]
         },
         {
           "component": "ordinary",
-          "before": "The older homily does not mention the hymn.",
-          "after": "The hymn belongs to feasts.",
-          "locus_before": "Homily XVII, as described by Connolly, p. 77",
-          "locus_after": "George of Arbel IV.26, as quoted by Connolly, p. 77",
+          "before": "Gabriel names the hymn Fearful are you and the response before describing the celebrant’s Communion.",
+          "after": "The explanation distinguishes feasts, with Fearful are you and Your body and your blood, from ordinary Sundays with the response and verses.",
+          "locus_before": "Brock 2003, p. 219, §§81–82",
+          "locus_after": "Connolly 1915, IV.26, pp. 75–79",
           "evidence": [
             {
-              "source_id": "oriental-depth-2026-12:connolly1909-notes",
-              "locus": "p. 77",
-              "claim": "The hymn on feasts and on Sundays."
+              "source_id": "eastern-origins-2026-12:brock2003",
+              "locus": "p. 219, §§81–82",
+              "claim": "Gabriel names the hymn Fearful are you and the response before describing the celebrant’s Communion."
+            },
+            {
+              "source_id": "oriental-depth-2026-12:connolly1915-arbel",
+              "locus": "IV.26, pp. 75–79",
+              "claim": "The explanation distinguishes feasts, with Fearful are you and Your body and your blood, from ordinary Sundays with the response and verses."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The priests recite the Creed first on entering the sanctuary.",
+          "after": "The bishop begins. Those inside the sanctuary start each part and those outside answer. The author describes bows at the naming of Father, Son and Spirit.",
+          "locus_before": "Brock 2003, p. 213, §52",
+          "locus_after": "Connolly 1915, IV.17 and 19, pp. 39–40 and 44–45",
+          "evidence": [
+            {
+              "source_id": "eastern-origins-2026-12:brock2003",
+              "locus": "p. 213, §52",
+              "claim": "The priests recite the Creed first on entering the sanctuary."
+            },
+            {
+              "source_id": "oriental-depth-2026-12:connolly1915-arbel",
+              "locus": "IV.17 and 19, pp. 39–40 and 44–45",
+              "claim": "The bishop begins. Those inside the sanctuary start each part and those outside answer. The author describes bows at the naming of Father, Son and Spirit."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "Gabriel describes joining the Body to the Blood and the Blood to the Body. He rules out a further cross over the mysteries after the coming of the Spirit.",
+          "after": "The author describes the signing of the Body in the cup and the Blood over the Body as a seal on the consecrated gifts.",
+          "locus_before": "Brock 2003, p. 216, §§70–71",
+          "locus_after": "Connolly 1915, IV.24, pp. 60–61 and 63",
+          "evidence": [
+            {
+              "source_id": "eastern-origins-2026-12:brock2003",
+              "locus": "p. 216, §§70–71",
+              "claim": "Gabriel describes joining the Body to the Blood and the Blood to the Body. He rules out a further cross over the mysteries after the coming of the Spirit."
+            },
+            {
+              "source_id": "oriental-depth-2026-12:connolly1915-arbel",
+              "locus": "IV.24, pp. 60–61 and 63",
+              "claim": "The author describes the signing of the Body in the cup and the Blood over the Body as a seal on the consecrated gifts."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The priest who consecrates receives first and takes Communion himself.",
+          "after": "The priest who consecrates still receives first. Another priest gives him Communion.",
+          "locus_before": "Brock 2003, pp. 219–220, §82",
+          "locus_after": "Connolly 1915, IV.25, pp. 70–71",
+          "evidence": [
+            {
+              "source_id": "eastern-origins-2026-12:brock2003",
+              "locus": "pp. 219–220, §82",
+              "claim": "The priest who consecrates receives first and takes Communion himself."
+            },
+            {
+              "source_id": "oriental-depth-2026-12:connolly1915-arbel",
+              "locus": "IV.25, pp. 70–71",
+              "claim": "The priest who consecrates still receives first. Another priest gives him Communion."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "Gabriel describes the Our Father before Communion. His closing sequence gives a hymn, blessings and peace.",
+          "after": "The Our Father before Communion remains. The author credits Timothy with adding another Our Father at the close, said together by those inside and outside the sanctuary.",
+          "locus_before": "Brock 2003, pp. 218–220, §§75, 84–86",
+          "locus_after": "Connolly 1915, IV.25 and 27, pp. 67 and 81–83",
+          "evidence": [
+            {
+              "source_id": "eastern-origins-2026-12:brock2003",
+              "locus": "pp. 218–220, §§75, 84–86",
+              "claim": "Gabriel describes the Our Father before Communion. His closing sequence gives a hymn, blessings and peace."
+            },
+            {
+              "source_id": "oriental-depth-2026-12:connolly1915-arbel",
+              "locus": "IV.25 and 27, pp. 67 and 81–83",
+              "claim": "The Our Father before Communion remains. The author credits Timothy with adding another Our Father at the close, said together by those inside and outside the sanctuary."
             }
           ]
         }
@@ -1957,9 +2123,19 @@
           "source_id": "oriental-depth-2026-12:connolly1909-notes",
           "locus": "pp. 75–79",
           "claim": "The quotations from book IV."
+        },
+        {
+          "source_id": "eastern-origins-2026-12:brock2003",
+          "locus": "pp. 210–216 and 218–220, §§34–86",
+          "claim": "Gabriel’s descriptions of the ministers, the prayers and the order at Communion."
+        },
+        {
+          "source_id": "oriental-depth-2026-12:connolly1915-arbel",
+          "locus": "Tractate IV, chapters 13–27, pp. 28–83",
+          "claim": "The corresponding passages of the anonymous explanation."
         }
       ],
-      "limitations": "The explanation records customs. Only the end of the dismissals is told as a change.",
+      "limitations": "The two authors often describe the same sequence in different detail. The anonymous work also reports local alternatives. Only some additions are attributed to particular people. Neither commentary supplies a complete altar book. The comparison depends on the provisional dating of the anonymous commentary.",
       "comparison_ids": [],
       "historical_parentage": "attributed",
       "git_ancestry": false,
@@ -1970,7 +2146,7 @@
       "from_stage": "oriental-depth-2026-12:george-arbel",
       "to_stage": "oriental-depth-2026-12:church-of-east-1850",
       "kind": "revision",
-      "status": "documented",
+      "status": "provisional",
       "evidence_level": "scholarly-description",
       "summary": "Communion and days of Mass in the Church of the East about 1850.",
       "components": [
@@ -2027,7 +2203,7 @@
           "claim": "Points 3 and 5."
         }
       ],
-      "limitations": "Badger compares with the old service books, which are not dated.",
+      "limitations": "Badger compares with the old service books, which are not dated. The date and attribution of the earlier commentary known under George’s name are uncertain.",
       "comparison_ids": [],
       "historical_parentage": "attributed",
       "git_ancestry": false,
@@ -2174,7 +2350,7 @@
       "from_stage": "oriental-depth-2026-12:george-arbel",
       "to_stage": "chaldean-east-syriac:rome1767",
       "kind": "revision",
-      "status": "documented",
+      "status": "provisional",
       "evidence_level": "scholarly-description",
       "summary": "The languages of the Missal of 1767.",
       "components": [
@@ -2203,7 +2379,7 @@
           "claim": "De Clercq on the book of 1767."
         }
       ],
-      "limitations": "The book of 1767 was not looked at again.",
+      "limitations": "The book of 1767 was not looked at again. The date and attribution of the earlier commentary known under George’s name are uncertain.",
       "comparison_ids": [],
       "historical_parentage": "attributed",
       "git_ancestry": false,
@@ -3096,14 +3272,6 @@
       "missing": "The Arabic text of the works of Severus of Ashmunein on the Mass.",
       "next_source": "A printed edition or a manuscript of the works that Renaudot and the article quote.",
       "consequence": "The rows rest on quotations by others."
-    },
-    {
-      "id": "oriental-depth-2026-12:gap-arbel-whole",
-      "tradition_id": "east-syriac-ancestral",
-      "period": "945–990",
-      "missing": "The whole text of the explanation of the services under the name of George of Arbel.",
-      "next_source": "The Latin translation in the Corpus Scriptorum Christianorum Orientalium. The scans at archive.org are only lent out and could not be opened.",
-      "consequence": "The rows rest on quotations by R. H. Connolly."
     },
     {
       "id": "oriental-depth-2026-12:gap-chaldean-latin-customs",
