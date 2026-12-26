@@ -47,3 +47,7 @@ Cotejé de nuevo las pp. 165 y 246 del *Ordo lectionum Missae* de 1981. Después
 En `10-domingo.tex:39` y `semana-34.tex:49,70` queda clara la interrupción de las ferias por san Andrés. Probé el jueves 30 de noviembre de 2023, el [viernes de 2018](https://bible.usccb.org/es/bible/lecturas/113018.cfm) y el sábado de 2024. El santoral lleva a Rom 10, 9-18, Sal 18 (19) y Mt 4, 18-22, n. 684. En 2025 el 30 ya es el primer domingo de Adviento. Las 113 remisiones internas del texto tienen destino único, incluidas las dos al santoral.
 
 Quedan resueltos los reparos de la lectura inicial en los cambios examinados. Esta comprobación se limita al texto y sus fuentes.
+
+## Atribuciones en las semanas
+
+En la revisión de las cabeceras se añadió la atribución de Sophia Scriptura y de la licencia CC BY-SA 4.0 a las doce traducciones del latín de san Jerónimo y san Agustín. Se conservaron las citas, sus identificadores y la declaración de licencia con los enlaces en las referencias.
