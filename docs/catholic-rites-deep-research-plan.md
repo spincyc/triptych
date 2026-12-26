@@ -17,6 +17,8 @@ The baseline figures below come from an audit executed on `2026-12-03` across Tr
 
 ## Prayer and Mass history reviewed on 26 December 2026
 
+The two latest reviews closed **11 questions** and narrowed **46 others**. The [coverage inventory](../src/sources/inventories/eucharistic-stage-coverage-v1.json) still lists **524 open questions**, including the 46. The [French findings](#french-missals-and-local-observance) bring the total to 1,862 stages, 1,620 transitions and 2,924 prayer and rubric entries across 66 uses.
+
 Start with the [stage dossiers](../src/sources/inventories/eucharistic-stages) to see what each book, decree or account establishes. To follow one prayer, look up its [Mass part](../src/sources/inventories/mass-parts-v1.toml) and use the transition identifier and zero-based change number to find both passages. When a [text comparison](../src/sources/inventories/catholic-eucharistic-history-v1.toml) is available, it identifies the exact units that can be read side by side. The reviews below give the source searches, inspections and remaining gaps.
 
 ### How a prayer changes places
@@ -69,7 +71,7 @@ Across 48 revised dossiers, the review added 107 source records, including 28 pr
 
 ### Further findings from the books and accounts
 
-Of the 535 questions left at that checkpoint, **11 are now resolved and 28 have more precise evidence**. The [coverage inventory](../src/sources/inventories/eucharistic-stage-coverage-v1.json) lists **524 open questions**, including those 28. The table covers only the questions advanced in this pass. The other 496 retain their earlier assessments. Each linked review preserves the period and wording of the original questions alongside the findings. For questions still open it also records what remains to be established.
+The next review resolved **11 of the 535 questions** and supplied more precise evidence for **28 others**. The [coverage inventory](../src/sources/inventories/eucharistic-stage-coverage-v1.json) lists **524 open questions**, including those 28. The table covers only the questions advanced in this pass. The subsequent French review below takes up 18 of the other 496. Each linked review preserves the period and wording of the original questions alongside the findings. For questions still open it also records what remains to be established.
 
 | Evidence and review | Closed | Narrowed | What the witness establishes | What remains uncertain |
 |---|---:|---:|---|---|
@@ -89,7 +91,26 @@ Of the 535 questions left at that checkpoint, **11 are now resolved and 28 have 
 - **Aquileia.** At the mixing of the gifts compare [Augsburg 1494](https://archive.org/details/missale-aquileiense-1494), PDF 283, with [Venice 1519, f. 156r](https://books.google.com/books?id=P1a87O1gl-EC&pg=PA156). The ending changes from *vita eterna* to *in vitam eternam*. The intervening [Munich copy of 1517](https://www.digitale-sammlungen.de/en/view/bsb10202279?page=295) passes from Creed intonations to the first Sunday after Pentecost in the scan. That break prevents dating the variant more closely.
 - **Seville.** [Blume’s apparatus, no. 64, p. 67](https://archive.org/details/analectahymnicam37drev/page/67/mode/1up) records a reading from half-stanza 3a of the Assumption sequence in the 1507 missal. The [1565 book](https://archive.org/details/ARes10106), PDF 533, stops after 2a and a refrain cue. PDF 29 limits sequences to a named set of occasions. The year when each restriction first took effect remains open.
 
-The 22 revised dossiers add 44 stages, 28 transitions and 78 source records. One incorrect source attribution was retired. The resulting inventory has 1,837 stages and 1,608 transitions. The [index of prayers and rubrics](../src/sources/inventories/mass-parts-v1.toml) now has 2,881 entries across 66 uses. Several entries can concern one prayer, and a single event can refer to several witnesses.
+The 22 revised dossiers add 44 stages, 28 transitions and 78 source records. One incorrect source attribution was retired. That brought the inventory to 1,837 stages and 1,608 transitions. The [index of prayers and rubrics](../src/sources/inventories/mass-parts-v1.toml) then had 2,881 entries across 66 uses. Several entries can concern one prayer, and a single event can refer to several witnesses.
+
+### French missals and local observance
+
+The [French review](../src/sources/inventories/eucharistic-research-reviews/witnesses-french-missals-2026-12-26.json) narrows 18 questions across 16 dioceses. It links 140 inspected files to the research, adds 14 source records and documents 43 more comparisons of individual prayers, readings and rules. Of 25 additional stages, three remain provisional. The Avranches, Bayeux and Lisieux reports depend on machine-readable text of Fontaine’s survey. The original books and acts remain to be checked.
+
+#### Reading the prayers in parallel
+
+| Place and occasion | Earlier evidence | Later evidence | What still needs checking |
+|---|---|---|---|
+| Toulouse, first week of Advent | In the [1490 copy, ff. Ir–IIIIv](https://rosalis.bibliotheque.toulouse.fr/ark:/12148/bd6t5328010m), the Sunday Gospel ends at Luke 21.33. Five weekdays have Gospels. The Friday reading continues onto a handwritten leaf of uncertain date. | The [1774 Sunday Mass](https://books.google.com/books?id=rZCkXZ7X0VQC&pg=RA2-PA1) has a marginal theme about Christ’s final coming and extends the Gospel to verse 36. [Page 3](https://books.google.com/books?id=rZCkXZ7X0VQC&pg=RA2-PA3) allows a displaced weekday Gospel in place of John at the end of Mass. | The [1772 letter, p. 6](https://books.google.com/books?id=rZCkXZ7X0VQC&pg=PA6), says the earlier schedule varied by season. The former summary of two weekday Gospels becoming three missed the Advent exception. The letter does not identify the older edition. |
+| Paris, Holy Thursday | The [1685 postcommunion, p. 202](https://books.google.com/books?id=oBhkAAAAcAAJ&pg=RA1-PA202), begins *Refecti vitalibus alimentis*. | The [1738 postcommunion, p. 200](https://books.google.com/books?id=1x691dN8TrYC&pg=RA2-PA200), begins *Custodi, Domine*. The page shows both S.G. and M.P. | The Paris reference can point to 1685 or 1705 and can mark a transferred prayer. Compare the locations in both books before assigning a first date to the text catalogued as 1060. |
+| Autun, Mass for the dead | In the [1493 Ordinary, image 359](https://archive.org/details/OEXV158RES/page/n359/mode/1up), the Agnus Dei leads directly to the mixing of the gifts. | The [1530 Ordinary, f. 159v, image 342](https://bibnum.institutdefrance.fr/records/item/3302-missale-secundum-ritum-insignis-ecclesie-eduensis-s), prints the alternative *Dona eis requiem* at that point. Both books exclude the kiss of peace for the dead. | Which intervening printing first includes the cue there? The layout alone cannot tell us what the priest sang or said. |
+
+#### Where a rubric or mandate changes the interpretation
+
+- **Évreux.** The [1497 missal prints a notated Trinity preface](https://archive.org/details/OEXV477/page/n194/mode/1up) with an express direction against its use at Évreux. [Trinity Sunday itself](https://archive.org/details/OEXV477/page/n257/mode/1up) requires the common preface. More than three centuries later [Bergier, p. 335](https://archive.org/details/tudesliturgique00abbgoog/page/n345/mode/1up), reports that the deadline for using the Roman books moved from 30 May to 29 August 1858.
+- **Le Puy.** In the [mandate of 27 February 1858](https://upload.wikimedia.org/wikipedia/commons/1/1c/Officia_propria_Dioecesis_Aniciensis_-_a_SS._D.N._Pio_papa_IX_approbata_et_concessa_%28IA_OfficiaPropriaDioecesisAniciensis1858%29.pdf#page=11), the enlarged date reads *MDCCCLVIII*. The bishop requires the Roman Missal with the diocesan supplement beginning on the first Sunday of Advent that year. Jouve classifies cathedral uses as of 1859. His survey cannot date compliance in individual parishes.
+- **Soissons.** The [1745 missal, p. 25](https://books.google.com/books?id=JWXbxJ1ccrQC&pg=PA25), distinguishes the cathedral’s organ rules from the general provisions. [Octave Poix, pp. 111–113](https://www.examenapium.it/blog/cecsol/Congres1960.pdf#page=117), dates the postponement of the change to Advent 1852, describes the cathedral choir and reports omission of the Gradual in some parishes.
+- **Quimper and Léon.** The [synodal statutes, pp. 35–36](https://books.google.com/books?id=zSJfrkIsHvQC&pg=PA35), put the parish instruction after the Gospel and allow a fatigued priest to give it after Communion. [Section 406](https://books.google.com/books?id=zSJfrkIsHvQC&pg=PA119) gives the Proper and Missal supplement their own deadline. Dating a change of Mass book solely by the Breviary would conflate two requirements.
 
 ## Section 1 — Methodological Architecture & Four-Phase Pipeline
 

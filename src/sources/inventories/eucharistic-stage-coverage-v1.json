@@ -111,20 +111,20 @@
     {
       "id": "dossier:french-dioceses-a-batch4",
       "path": "src/sources/inventories/eucharistic-stages/french-dioceses-a-batch4.json",
-      "sha256": "ab40b7248ea695162f2d8743a0fb2a9c1da9ca8bd4a252d258e310e58904d26c",
-      "byte_size": 170469
+      "sha256": "51b5d0fc0931d69de72b1bca30927751fbcad375d5861f2b46799ec8d00438e3",
+      "byte_size": 215984
     },
     {
       "id": "dossier:french-dioceses-b-batch4",
       "path": "src/sources/inventories/eucharistic-stages/french-dioceses-b-batch4.json",
-      "sha256": "45b19858dc8f2f37ecf3e644f271070d492c384eacf60a9a9af6c9623649e4bc",
-      "byte_size": 185425
+      "sha256": "7ff8f63402a3b23659a4a62977f9fd31f9a2f73fa784db6e012c974f95565814",
+      "byte_size": 264042
     },
     {
       "id": "dossier:french-local-round2",
       "path": "src/sources/inventories/eucharistic-stages/french-local-round2.json",
-      "sha256": "5d212f0b487f08db0ec18d4913ceb5036afaa5eb998492d39a3da8f0da137544",
-      "byte_size": 109259
+      "sha256": "1cc3380bf992dc0ffbc1e2cdbe442be9a3bf553ebcc9fee11f483d13ed99fe8b",
+      "byte_size": 137677
     },
     {
       "id": "dossier:german-regional",
@@ -381,8 +381,8 @@
     {
       "id": "dossier:france-2026-12",
       "path": "src/sources/inventories/eucharistic-stages/france-2026-12.json",
-      "sha256": "535be8069c2c26e37337ee9178f60deda95ca373c507688dd78f5bf8dc20c9dd",
-      "byte_size": 193306
+      "sha256": "710cf324a3786f1d8608e8cbc0edc5acb39224191ed1e2df214353354d421d98",
+      "byte_size": 199665
     },
     {
       "id": "dossier:germany-2026-12",
@@ -9359,7 +9359,7 @@
     },
     {
       "id": "historic-le-puy-en-velay-use",
-      "label": "Le Puy diocesan missal",
+      "label": "The Mass at Le Puy",
       "dossier_id": "french-dioceses-a-batch4"
     },
     {
@@ -10746,7 +10746,7 @@
         },
         {
           "id": "historic-le-puy-en-velay-use",
-          "label": "Le Puy diocesan missal"
+          "label": "The Mass at Le Puy"
         },
         {
           "id": "historic-autun-use",
@@ -10869,10 +10869,10 @@
           "label": "Lombez diocesan missal"
         }
       ],
-      "documented_stage_count": 23,
-      "provisional_stage_count": 15,
+      "documented_stage_count": 28,
+      "provisional_stage_count": 17,
       "text_coverage_counts": {
-        "not-transcribed": 38
+        "not-transcribed": 45
       },
       "status": "canonical-bounded-dossier-snapshot",
       "title": "French dioceses A (batch 4): bounded original-book states and dated Roman-rite changes"
@@ -11005,10 +11005,10 @@
           "label": "Saintes diocesan missal"
         }
       ],
-      "documented_stage_count": 40,
+      "documented_stage_count": 57,
       "provisional_stage_count": 8,
       "text_coverage_counts": {
-        "not-transcribed": 48
+        "not-transcribed": 65
       },
       "status": "canonical-bounded-dossier-snapshot",
       "title": "French diocesan missals, batch 4 (lane B): original-book and scholarly-described book states"
@@ -11085,10 +11085,10 @@
           "label": "Saint-Remi (Reims) abbey missal"
         }
       ],
-      "documented_stage_count": 27,
+      "documented_stage_count": 28,
       "provisional_stage_count": 0,
       "text_coverage_counts": {
-        "not-transcribed": 26,
+        "not-transcribed": 27,
         "partial": 1
       },
       "status": "canonical-bounded-dossier-snapshot",
@@ -20246,23 +20246,32 @@
       "dossier_coverage": {
         "status": "selected-stages-available",
         "dossier_ids": [
-          "french-local-round2"
+          "french-local-round2",
+          "sources-of-1970"
         ],
         "stage_ids": [
           "french-local-round2-paris:book",
           "french-local-round2:paris1738",
           "french-local-round2:paris-1501-1559-prints",
-          "french-local-round2:paris-1585-gondi"
+          "french-local-round2:paris-1585-gondi",
+          "french-local-round2:paris-1666-perefixe",
+          "french-local-round2:paris-1685-harlay",
+          "french-local-round2:paris-1856-1873-roman-return",
+          "sources-of-1970:paris-1716-missel",
+          "sources-of-1970:paris-1739-quinzaine",
+          "sources-of-1970:paris-books-spread",
+          "sources-of-1970:paris-books-end"
         ],
-        "scope": "Selected bounded book states and earlier dossier stages; no continuous chronology or full regional adoption is established.",
+        "scope": "Diocesan missals of Paris, from the book with the colophon of 1481 to the return to Roman books in the nineteenth century.",
         "provisional_stage_ids": [],
         "text_coverage_counts": {
-          "not-transcribed": 3,
+          "not-transcribed": 10,
           "partial": 1
         },
         "date_limit": "Stage dates are the canonical dossier values, not an uninterrupted period of use or local adoption. Complementary-volume completion dates remain distinct from first-volume publication.",
         "gap_ids": [
-          "french-local-round2-paris:sequence-gap"
+          "french-local-round2-paris:sequence-gap",
+          "french-local-round2:paris-primary-mandements"
         ],
         "reception_limit": "Book witness or permission scope is no broader than each cited source. A mapped stage does not establish use in every locality or first implementation."
       },
@@ -20646,7 +20655,7 @@
       ],
       "component_profile": "western",
       "component_coverage": "incomplete-not-certified",
-      "missing_stage_chain": "Compare complete Paris originals, especially 1685, 1705 and 1738, to resolve the first introduction of postcommunion 1060; the 1481 witness supplies bounded original prayer and rubric evidence, not a complete version genealogy.",
+      "missing_stage_chain": "The Holy Thursday postcommunion in 1685 begins Refecti. The 1738 missal prints Custodi with two source marks. The Paris mark can refer to 1685 or 1705 and can signal a transfer. Where did the words of the Holy Thursday prayer Custodi, Domine first occur, and when were they joined in this Mass? The edition of 1685 gives Refecti in its place. The two source marks in 1738 leave the earlier location open. The dating of the earliest print, other Masses, intervening editions and local observance still need study. The opening pages and mandates of Gondi (1585), Péréfixe (1666), Sibour (May 1856) and Guibert (1 November 1873). Which acts concerned the missal itself?",
       "next_sources": {
         "inventory_source_ids": [
           "paris-usuarium",
@@ -20663,7 +20672,7 @@
           "https://usuarium.elte.hu/book/7371/view"
         ],
         "inspection": "Owning inventory and dossier metadata reviewed for this crosswalk; underlying source inspection and limits remain in their dated source records.",
-        "target": "The exact Paris 1481 witness and complete offered scan are registered. Its chronology still needs a stage dossier, predecessor/successor comparison and concrete component changes; acquisition alone supplies none of these. Compare complete Paris originals, especially 1685, 1705 and 1738, to resolve the first introduction of postcommunion 1060; the 1481 witness supplies bounded original prayer and rubric evidence, not a complete version genealogy."
+        "target": "Check Holy Thursday and other uses of both parts of Custodi in the missals of 1685 and 1705, then the editions under Noailles and the Gallican sacramentaries. For the earliest prints see Baurmeister on 1481 (1996/99, pp. 350–403), GW M24597 and M24606, and the Sainte-Geneviève copies OEXV54, OEXV597, OEXV162 and OEXV685RES. The editions of 1585 and 1666 at the Bibliothèque nationale de France, the Semaine religieuse de Paris and the archbishops’ mandates of 1856 and 1873."
       },
       "caveat": "A catalogue witness, indexed use, component relationship or dossier does not establish a complete chronological sequence.",
       "canonical_tradition_ids": []
@@ -21015,12 +21024,13 @@
         ],
         "stage_ids": [
           "french-local-round2-rouen:book",
-          "french-local-round2:rouen1728"
+          "french-local-round2:rouen1728",
+          "french-local-round2:rouen-1718"
         ],
-        "scope": "Selected bounded book states and earlier dossier stages; no continuous chronology or full regional adoption is established.",
+        "scope": "The missals of Rouen and contemporary accounts of worship at the cathedral and in the parishes.",
         "provisional_stage_ids": [],
         "text_coverage_counts": {
-          "not-transcribed": 2
+          "not-transcribed": 3
         },
         "date_limit": "Stage dates are the canonical dossier values, not an uninterrupted period of use or local adoption. Complementary-volume completion dates remain distinct from first-volume publication.",
         "gap_ids": [
@@ -21304,7 +21314,7 @@
       ],
       "component_profile": "western",
       "component_coverage": "incomplete-not-certified",
-      "missing_stage_chain": "Deduplicate catalogue records, extend witness census, acquire cleared complete witnesses and compare prayers, rubrics, calendar and order before promoting distinct versions.",
+      "missing_stage_chain": "The 1495 printing and the account published in 1718 can be compared for the celebrant’s hands in the Canon, Communion on Good Friday and the principal Sunday Mass in Eastertide. The text and mandate of the 1728 missal, its relation to the earlier printings and the first dates of use in individual churches. Which Arsenal copy does Usuarium 7461 describe, and does it match the Lyon printing?",
       "next_sources": {
         "inventory_source_ids": [
           "rouen-usuarium",
@@ -21315,7 +21325,7 @@
           "https://usuarium.elte.hu/catalogue/4/view"
         ],
         "inspection": "Owning inventory and dossier metadata reviewed for this crosswalk; underlying source inspection and limits remain in their dated source records.",
-        "target": "Deduplicate catalogue records, extend witness census, acquire cleared complete witnesses and compare prayers, rubrics, calendar and order before promoting distinct versions."
+        "target": "Compare Lyon 20390 with Arsenal FOL-T-728 and FOL-T-729 and Le Havre PHM 4° 345. Check the mandate, the rubric before Supplices, Good Friday Communion and the Masses for the third Sunday after Easter against Sainte-Geneviève OEXV 664 and the 1516 book cited by Moléon. Numelyo still showed a maintenance notice on 26 December 2026."
       },
       "caveat": "A catalogue witness, indexed use, component relationship or dossier does not establish a complete chronological sequence.",
       "canonical_tradition_ids": []
@@ -31844,7 +31854,7 @@
         "gap_ids": [
           "french-dioceses-a-batch4:angers-sequence"
         ],
-        "scope": "The SRC approval of 17 June 1857 of the Angers calendar and proper of Offices and Masses for the return to the Roman liturgy, as reprinted in the 1881 Angers Officia propria. This selects bounded attestations; it does not certify a full original book, a distinct recension or complete text.",
+        "scope": "The early Missal of Angers and the 1857 approval of a diocesan calendar and proper for the Roman liturgy.",
         "reception_limit": "No local adoption, continuous-use interval, normative revision or independent recension follows from title, printing year, origin label or catalogue membership. Mandate recipients are recorded as stated; actual compliance is not established.",
         "date_limit": "Each selected stage dates its stated event (publication, approval or mandated effectiveness). Printing, mandate, approval, first actual use and duration of use remain distinct."
       },
@@ -31978,7 +31988,7 @@
           "https://books.google.com/books?id=tf6MPdwy1g0C"
         ],
         "inspection": "Batch 4 (2026-10-21): named original pages inspected for the documented stages; see the dossier sources and the lane receipt. Earlier: Owning accepted catalogue review and source metadata reconciled only; this audit adds no external inspection event.",
-        "target": "Batch 4 documents the SRC approval of 17 June 1857 of the Angers calendar and proper of Offices and Masses for observance in Masses after the return to the Roman liturgy. Still open: every Angers missal from 1504 to 1839 at its original leaves, the restoring episcopal act and the printed Mass proper. Next: Gallica bpt6k325685z, Missale Andegavense 1717; The printed 1857 Angers proper of Masses."
+        "target": "Gallica bpt6k325685z (1717), BSG FOL Z 428 INV 313 RES or Poitiers A 1617 (1737), BnF B-0770 (1839), the 1857 Angers Mass proper and episcopal mandates of 1857–1858."
       },
       "caveat": "Catalogue clusters and first canonical witness admissions are research objects, not distinct-edition, native-recension, complete-copy or local-reception counts.",
       "inventory_status": "bounded-assigned-amiet-rows-reviewed",
@@ -31996,7 +32006,7 @@
         "french-angers-usuarium-6900",
         "french-angers-1881-officia-propria-gb-tf6mpdwy1g0c"
       ],
-      "missing_stage_chain": "Batch 4 documents the SRC approval of 17 June 1857 of the Angers calendar and proper of Offices and Masses for observance in Masses after the return to the Roman liturgy. Still open: every Angers missal from 1504 to 1839 at its original leaves, the restoring episcopal act and the printed Mass proper. Catalogue and inventory witnesses beyond the documented stages remain bibliographic candidates; a catalogue year or local title does not prove substantive revision, approval, reception or continuity of a rite. Earlier assessment retained: This entry covers the assigned frozen Amiet-table records only. Broader manuscripts, printings and complementary books remain outside this bounded review; acquire and inspect originals with an affirmative rights basis, resolve exact copy identity and compare prayers, calendar, Order and rubrics before asserting substantive revisions or reception."
+      "missing_stage_chain": "The calendar and first Mass confirm the attribution of the early Missal to Angers. Its Advent directions distinguish the weekday Mass of Mary from the Sunday formulary with proper readings. How the Angers books of 1504–1551, 1622, 1644, 1717 and 1737 and those of 1826 and 1839 differ from the early Missal. The act restoring the Roman liturgy remains unidentified. Du Lac (p. 359) reports use of the Paris liturgy from 1824. Jouve (p. 35) lists Angers among dioceses returning to the Roman liturgy in 1858."
     },
     {
       "id": "french-autun",
@@ -32025,7 +32035,7 @@
         "gap_ids": [
           "french-dioceses-a-batch4:autun-sequence"
         ],
-        "scope": "The 1493 and 1530 Paris printings of the Autun missal (Sainte-Geneviève and Mazarine copies), the 1831 Missale Aeduense of Bishop du Trousset d'Héricourt and the 1858 Autun proper Masses for use with the Roman Missal. This selects bounded attestations; it does not certify a full original book, a distinct recension or complete text.",
+        "scope": "The 1493 and 1530 Paris printings of the Autun missal (Sainte-Geneviève and Mazarine copies), the 1831 Missale Aeduense of Bishop du Trousset d'Héricourt and the 1858 Autun proper Masses for use with the Roman Missal.",
         "reception_limit": "No local adoption, continuous-use interval, normative revision or independent recension follows from title, printing year, origin label or catalogue membership. Mandate recipients are recorded as stated; actual compliance is not established.",
         "date_limit": "Each selected stage dates its stated event (publication, approval or mandated effectiveness). Printing, mandate, approval, first actual use and duration of use remain distinct; undated originals stay unpositioned."
       },
@@ -32139,7 +32149,7 @@
           "https://archive.org/details/OEXV158RES"
         ],
         "inspection": "Batch 5 (2026-10-22): named scholarly pages and original leaves inspected as the dossier sources record; see the lane receipt french-a-batch5-2026-10-22. Batch 4 (2026-10-21): named original pages inspected for the documented stages; see the dossier sources and the lane receipt. Earlier: Owning accepted catalogue review and source metadata reconciled only; this audit adds no external inspection event.",
-        "target": "Batch 5 adds the 1493 Paris printing (Sainte-Geneviève OE XV 158 RES, colophon inspected) and the 1530 Paris printing of the Autun missal (Mazarine 8° 49262, title and colophon inspected) to the 1831 missal and the 1858 Roman-rite proper documented in batch 4. Still open: the contents of the 1493 and 1530 printings beyond colophon and title, the 1505, 1518, 1523 and 1555 printings, the eighteenth-century and 1845 editions, the effective date of the Roman liturgy and the Roman Missal edition used. Next: Gallica B-27908 (1518) and B-145 (1555); BnF B-765 (1845); Pellechet, Notes sur les livres liturgiques des diocèses d'Autun, Chalon et Mâcon (1883, Google Books O0JDAAAAYAAJ); diocesan Ordos of 1856–1858. Earlier target retained: Batch 4 documents the 1831 du Trousset d'Héricourt missal and the 1858 Marguerye proper of Masses, whose 1856 mandate restores the Roman liturgy with an approved Roman-Autun calendar and propers. Still open: the sixteenth-century printings, any eighteenth-century editions, the 1845 edition, the announced effective date and Roman Missal edition, and reception. Next: Pellechet, Notes sur les livres liturgiques des diocèses d'Autun, Chalon et Mâcon, 1883 (Google Books O0JDAAAAYAAJ); Gallica originals of the 1518 and 1555 Autun missals."
+        "target": "Gallica B-27908 (1518) and B-145 (1555); BnF B-765 (1845); Pellechet, Notes sur les livres liturgiques des diocèses d'Autun, Chalon et Mâcon (1883, Google Books O0JDAAAAYAAJ); diocesan Ordos of 1856–1858."
       },
       "caveat": "Catalogue clusters and first canonical witness admissions are research objects, not distinct-edition, native-recension, complete-copy or local-reception counts.",
       "inventory_status": "bounded-assigned-amiet-rows-reviewed",
@@ -32155,7 +32165,7 @@
         "french-autun-1530-mazarine-49262",
         "french-autun-1493-bsg-oexv158"
       ],
-      "missing_stage_chain": "Batch 5 adds the 1493 Paris printing (Sainte-Geneviève OE XV 158 RES, colophon inspected) and the 1530 Paris printing of the Autun missal (Mazarine 8° 49262, title and colophon inspected) to the 1831 missal and the 1858 Roman-rite proper documented in batch 4. Still open: the contents of the 1493 and 1530 printings beyond colophon and title, the 1505, 1518, 1523 and 1555 printings, the eighteenth-century and 1845 editions, the effective date of the Roman liturgy and the Roman Missal edition used. Earlier assessment retained: Batch 4 documents the 1831 du Trousset d'Héricourt missal and the 1858 Marguerye proper of Masses, whose 1856 mandate restores the Roman liturgy with an approved Roman-Autun calendar and propers. Still open: the sixteenth-century printings, any eighteenth-century editions, the 1845 edition, the announced effective date and Roman Missal edition, and reception. Catalogue and inventory witnesses beyond the documented stages remain bibliographic candidates; a catalogue year or local title does not prove substantive revision, approval, reception or continuity of a rite. Earlier assessment retained: This entry covers the assigned frozen Amiet-table records only. Broader manuscripts, printings and complementary books remain outside this bounded review; acquire and inspect originals with an affirmative rights basis, resolve exact copy identity and compare prayers, calendar, Order and rubrics before asserting substantive revisions or reception."
+      "missing_stage_chain": "The two printed books of 1493 and 1530 differ in their directions for the Agnus Dei for the dead, in the prayers after Communion and in the cues for St Andrew. Compare the 1505, 1518, 1523 and 1555 printings at the Agnus Dei for the dead, the thanksgivings after Communion and the Creed and Preface cues on St Andrew’s day. The rest of the Ordinary, calendars and propers of 1493 and 1530 still need comparison. Check for any post-Tridentine adoption of Roman books and locate the eighteenth-century editions. Du Lac p. 359 says Bishop de Moncley gave a new breviary in 1728, that Autun took the Paris books only in 1803 and adopted later Paris changes in an 1824 edition. Identify the predecessor breviary and missal named in the 1830 mandate, the 1845 edition, the announced effective date of the Roman liturgy (Jouve p. 35 lists Autun in 1858) and the Roman Missal edition used."
     },
     {
       "id": "french-troyes",
@@ -32391,16 +32401,18 @@
         ],
         "stage_ids": [
           "french-dioceses-b-batch4:nantes-1520",
-          "french-dioceses-b-batch4:nantes-1588"
+          "french-dioceses-b-batch4:nantes-1588",
+          "french-dioceses-b-batch4:nantes-1858-letters",
+          "french-dioceses-b-batch4:nantes-1858-roman"
         ],
         "provisional_stage_ids": [],
         "text_coverage_counts": {
-          "not-transcribed": 2
+          "not-transcribed": 4
         },
         "gap_ids": [
           "french-dioceses-b-batch4:nantes-gaps"
         ],
-        "scope": "Two bounded publication attestations from Duine's descriptive bibliography (1520 Rouen print; 1588 du Bec missal with its title's Tridentine claim). Originals were not viewed.",
+        "scope": "Early Nantes missals described by Duine and the nineteenth-century restoration of Roman use.",
         "reception_limit": "Titles and episcopal mandate designate Nantes use; actual uptake, duration and conformity to the Roman Missal are not established.",
         "date_limit": "Stage years are the printings as described by Duine."
       },
@@ -32458,7 +32470,7 @@
           "https://books.google.com/books?id=ngdTayagE3UC"
         ],
         "inspection": "Batch 4 lane B (helper and owner) viewed Duine 1906 pp. 7, 114–117 and the 1849 survey pp. 245–246, 412 on 2026-10-21.",
-        "target": "Inspect BnF Rés. B.1814 and BM Nantes 1276/1277; the 1837 missal and mandate; date the 1858 Roman adoption by its mandement."
+        "target": "BnF Rés. B.1814, BM Nantes 1276/1277, the 1837 Merson missal and its mandate, and Archives diocésaines de Nantes 1E/06/0084, 0087 and 0088."
       },
       "caveat": "Catalogue clusters and first canonical witness admissions are research objects, not distinct-edition, native-recension, complete-copy or local-reception counts.",
       "inventory_status": "bounded-scholarly-stage-evidence-documented",
@@ -32468,7 +32480,7 @@
         "french-nantes-usuarium-7323",
         "french-nantes-usuarium-7324"
       ],
-      "missing_stage_chain": "Documented (scholarly description): 1520 Rouen print; 1588 du Bec missal. Missing: inspected originals, 1482 and lost 1501 editions, the c.1780 Poitiers-type liturgy, the 1837 missal, the 1858 Roman adoption act."
+      "missing_stage_chain": "Bergier distinguishes Easter at the cathedral and seminary from Trinity Sunday in the diocese in 1858. The diocesan archive identifies the relevant letters. The 1482, 1520 and 1588 originals, the lost 1501 Larchier edition and the change to the Poitiers books. The 1849 survey links Nantes to the Tours assembly of 1780. Bergier (p. 55) places the change under de La Laurencie and reports a revised liturgy in 1835. Its relation to the 1837 Missale Nannetense and the details of the 1858 Proper need checking."
     },
     {
       "id": "french-perigueux",
@@ -33403,15 +33415,16 @@
         ],
         "stage_ids": [],
         "provisional_stage_ids": [
-          "french-dioceses-a-batch4:bayeux-1862-roman"
+          "french-dioceses-a-batch4:bayeux-1862-roman",
+          "french-dioceses-a-batch4:bayeux-1743-paris"
         ],
         "text_coverage_counts": {
-          "not-transcribed": 1
+          "not-transcribed": 2
         },
         "gap_ids": [
           "french-dioceses-a-batch4:bayeux-sequence"
         ],
-        "scope": "1 provisional reported state(s) from scholarship; no documented state.",
+        "scope": "Reported reception of the Paris missal at Bayeux in 1743 and return to the Roman liturgy in 1862.",
         "reception_limit": "No local adoption, continuous-use interval, normative revision or independent recension follows from title, printing year, origin label or catalogue membership. Mandate recipients are recorded as stated; actual compliance is not established.",
         "date_limit": "Each selected stage dates its stated event (publication, approval or mandated effectiveness). Printing, mandate, approval, first actual use and duration of use remain distinct; undated originals stay unpositioned."
       },
@@ -33489,7 +33502,7 @@
           "https://books.google.com/books?id=jcozAQAAMAAJ"
         ],
         "inspection": "Batch 5 (2026-10-22): named scholarly pages and original leaves inspected as the dossier sources record; see the lane receipt french-a-batch5-2026-10-22. Batch 4 (2026-10-21): bounded searches only; no original leaf of this diocese's Mass books inspected (see the lane receipt's searches). Earlier: Owning accepted catalogue review and source metadata reconciled only; this audit adds no external inspection event.",
-        "target": "Provisional (scholarly report only): Roman liturgy introduced at Bayeux (reported 14 May 1862). Still open: The 1501, 1504, 1545, 1642, 1743 and 1790 Bayeux missals at their leaves; the eighteenth-century change of books (Du Lac p. 337 reports only that Bayeux was among the first dioceses to take the Paris breviary); and the 1862 restoration act and the Proper approved in 1860. The Mazarine 1543 'Bajocensis' book remains assigned to Bayonne after Dubarat. Batch 5 (2026-10-22) bounded searches: archive.org title and Latin-adjective queries (411 'missale' records and the Bibliothèque Sainte-Geneviève missal set), Dubarat 1891 chapters xv–xvi and bibliography, Du Lac 1849 with Jouve 1860, L'épiscopat français 1907 (in-volume search), and the Institut de France/Mazarine digital library ('missale', 'Baionensis', 'Poncher'). Gallica and HathiTrust refused automated access (HTTP 403) and BVMM timed out; no bypass was attempted. Catalogue and inventory witnesses beyond the documented stages remain bibliographic candidates; a catalogue year or local title does not prove substantive revision, approval, reception or continuity of a rite. Next: Gallica bpt6k329760s (1501) and BnF B-50038 (1642); Mazarine 2° 1162 C (1743); the Bayeux Proper of 1860. Earlier target retained: Searched 2026-10-21 without a supportable stage: the complete Numelyo (BM Lyon) 'missale' book list (124 records); the Google Books catalogue feed with Latin title queries, a full-view filter and diocesan-proper queries; the Europeana API; Tolosana and Rosalis (Toulouse); Mémoire Vive (Besançon). Gallica refused automated access (HTTP 403, Cloudflare) and so did HathiTrust; archive.org and BVMM timed out; late in the session the Google Books viewer returned a CAPTCHA page. No original title, mandate or colophon leaf of this diocese's Mass books was reachable in those bounds, so no stage is claimed; this is an access bound, not evidence that the books lack such leaves. Route-specific findings: Europeana lists Gallica bpt6k329760s (1501). Caution, as Dubarat's identification (1891, p. lxxxix, inspected), following P. Marais: a Paris missal of 1543 whose title reads 'Bajocensis' is identified there as a Bayonne missal with a misprinted title (Mazarine 1162 B, whose f. 1 reads 'Bajon.'), and a genuine 1545 Bayeux missal is reported from the same printer. The Mazarine original was not inspected; until it is, Bayeux records should not absorb the 1543 book. Numelyo holds only Bayeux breviaries of Bishop de Luynes. Next: Gallica bpt6k329760s (1501) and BnF B-50038 (1642); Mazarine 2° 1162 C (1743) and BL 1412.e.21 (1790)."
+        "target": "Check Gallica bpt6k329760s (1501), BnF B-50038 (1642), Mazarine 2° 1162 C (1743), the 1783 and 1790 copies reported by Fontaine at Saint-Sulpice and the CNPL in Paris respectively, and the Bayeux Proper of 1860."
       },
       "caveat": "Catalogue clusters and first canonical witness admissions are research objects, not distinct-edition, native-recension, complete-copy or local-reception counts.",
       "inventory_status": "bounded-amiet-table-witness-census-documented",
@@ -33501,7 +33514,7 @@
         "french-bayeux-usuarium-6943",
         "french-bayeux-usuarium-6944"
       ],
-      "missing_stage_chain": "Provisional (scholarly report only): Roman liturgy introduced at Bayeux (reported 14 May 1862). Still open: The 1501, 1504, 1545, 1642, 1743 and 1790 Bayeux missals at their leaves; the eighteenth-century change of books (Du Lac p. 337 reports only that Bayeux was among the first dioceses to take the Paris breviary); and the 1862 restoration act and the Proper approved in 1860. The Mazarine 1543 'Bajocensis' book remains assigned to Bayonne after Dubarat. Batch 5 (2026-10-22) bounded searches: archive.org title and Latin-adjective queries (411 'missale' records and the Bibliothèque Sainte-Geneviève missal set), Dubarat 1891 chapters xv–xvi and bibliography, Du Lac 1849 with Jouve 1860, L'épiscopat français 1907 (in-volume search), and the Institut de France/Mazarine digital library ('missale', 'Baionensis', 'Poncher'). Gallica and HathiTrust refused automated access (HTTP 403) and BVMM timed out; no bypass was attempted. Catalogue and inventory witnesses beyond the documented stages remain bibliographic candidates; a catalogue year or local title does not prove substantive revision, approval, reception or continuity of a rite. Earlier assessment retained: Searched 2026-10-21 without a supportable stage: the complete Numelyo (BM Lyon) 'missale' book list (124 records); the Google Books catalogue feed with Latin title queries, a full-view filter and diocesan-proper queries; the Europeana API; Tolosana and Rosalis (Toulouse); Mémoire Vive (Besançon). Gallica refused automated access (HTTP 403, Cloudflare) and so did HathiTrust; archive.org and BVMM timed out; late in the session the Google Books viewer returned a CAPTCHA page. No original title, mandate or colophon leaf of this diocese's Mass books was reachable in those bounds, so no stage is claimed; this is an access bound, not evidence that the books lack such leaves. Route-specific findings: Europeana lists Gallica bpt6k329760s (1501). Caution, as Dubarat's identification (1891, p. lxxxix, inspected), following P. Marais: a Paris missal of 1543 whose title reads 'Bajocensis' is identified there as a Bayonne missal with a misprinted title (Mazarine 1162 B, whose f. 1 reads 'Bajon.'), and a genuine 1545 Bayeux missal is reported from the same printer. The Mazarine original was not inspected; until it is, Bayeux records should not absorb the 1543 book. Numelyo holds only Bayeux breviaries of Bishop de Luynes. The existing catalogue witnesses remain bibliographic candidates; a catalogue year or local title does not prove substantive revision, approval, reception or continuity of a rite. Earlier assessment retained: This covers only the assigned records under this raw origin label in the frozen 2026-10-20 USUARIUM Amiet-table selection. Catalogue attribution does not establish actual local reception, a complete historical witness census, a substantive recension, a stage or a complete book. Broader witnesses, original title leaves, rights, exact extents and textual comparison remain open."
+      "missing_stage_chain": "Fontaine reports the Paris use in 1743 and later printings. Check the books and episcopal acts before treating the sequence as settled. Check the 1501, 1504, 1545, 1642 and 1743 books on the page. Which Masses did the local Proper supply? Fontaine lists a Caen printing of 1783 under Joseph-Dominique de Cheylus with a mandate dated 8 August 1783 and a Lyon printing of 1790. Compare both and verify the 1860 Proper and the act for 1862. The Mazarine 1543 Bajocensis is assigned to Bayonne following Dubarat. The search of 22 October 2026 covered: archive.org, by title and by the Latin names of the dioceses (411 records with the word 'missale', and the missals of the Bibliothèque Sainte-Geneviève); Dubarat 1891, chapters xv–xvi and bibliography; Du Lac 1849 with Jouve 1860; L'épiscopat français 1907, searched inside the volume; and the digital library of the Institut de France and the Mazarine ('missale', 'Baionensis', 'Poncher'). Gallica and HathiTrust refused automated access, and the BVMM site did not answer."
     },
     {
       "id": "french-evreux",
@@ -33519,16 +33532,18 @@
         ],
         "stage_ids": [
           "french-dioceses-a-batch4:evreux-1740",
-          "french-dioceses-a-batch4:evreux-1497"
+          "french-dioceses-a-batch4:evreux-1497",
+          "french-dioceses-a-batch4:evreux-1857",
+          "french-dioceses-a-batch4:evreux-1858"
         ],
         "provisional_stage_ids": [],
         "text_coverage_counts": {
-          "not-transcribed": 2
+          "not-transcribed": 4
         },
         "gap_ids": [
           "french-dioceses-a-batch4:evreux-sequence"
         ],
-        "scope": "The 1497 Rouen printing of the Évreux missal (Sainte-Geneviève copy, colophon inspected) and the 1740 Paris printing of the Missale Ebroicense issued under Pierre-Jules-César de Rochechouart, as offered by Numelyo from Lyon SJ LB 030/80. This selects bounded attestations; it does not certify a full original book, a distinct recension or complete text.",
+        "scope": "Printed Mass books of Évreux, with selected prayers and directions from Rouen 1497 and the mandate and selected pages of Paris 1740. Bergier reports the successive deadlines for the Roman liturgy in 1858.",
         "reception_limit": "No local adoption, continuous-use interval, normative revision or independent recension follows from title, printing year, origin label or catalogue membership. Mandate recipients are recorded as stated; actual compliance is not established.",
         "date_limit": "Each selected stage dates its stated event (publication, approval or mandated effectiveness). Printing, mandate, approval, first actual use and duration of use remain distinct; undated originals stay unpositioned."
       },
@@ -33614,7 +33629,7 @@
           "https://archive.org/details/OEXV477"
         ],
         "inspection": "Batch 5 (2026-10-22): named scholarly pages and original leaves inspected as the dossier sources record; see the lane receipt french-a-batch5-2026-10-22. Batch 4 (2026-10-21): named original pages inspected for the documented stages; see the dossier sources and the lane receipt. Earlier: Owning accepted catalogue review and source metadata reconciled only; this audit adds no external inspection event.",
-        "target": "Batch 5 adds the 1497 Rouen printing of the Évreux missal (Sainte-Geneviève OE XV 477, colophon inspected) to the 1740 Rochechouart missal documented in batch 4. Still open: the 1492, 1527 and 1630 printings, the 1828/1830 editions, the nineteenth-century adoption of the Roman Missal (Jouve lists Évreux in 1858), predecessor collation and actual reception. Next: Gallica/BnF and Évreux library originals of the 1630 and 1828/1830 editions; Ordo and synodal records for the return to the Roman rite; complete Lyon SJ LB 030/80 sequence. Earlier target retained: Batch 4 documents the 1740 Rochechouart missal from the Lyon original (title, complete mandate, selected preface and Canon loci). Still open: the 1492, 1527 and 1630 printings (the last titled as redacted to the Roman form), the 1828/1830 editions, the nineteenth-century adoption of the Roman Missal, predecessor collation and actual reception. Next: Gallica originals of the 1630 and 1828/1830 Évreux missals (Gallica refused automated access in this batch); Évreux diocesan synodal statutes and Ordos for the return to the Roman Missal."
+        "target": "Compare Sainte-Geneviève OE XV 477, images n18–21, n191, n194, n256–259 with the 1630 original and Lyon SJ LB 030/80 at the same feasts and in the Ordinary. Check Évreux copies of 1828/1830 and diocesan orders and synodal records for 1858. Bergier, p. 335, gives the date of the first order as 27 December 1857 and distinguishes the later postponement."
       },
       "caveat": "Catalogue clusters and first canonical witness admissions are research objects, not distinct-edition, native-recension, complete-copy or local-reception counts.",
       "inventory_status": "bounded-amiet-table-witness-census-documented",
@@ -33627,7 +33642,7 @@
         "french-evreux-usuarium-7130",
         "french-evreux-1497-bsg-oexv477"
       ],
-      "missing_stage_chain": "Batch 5 adds the 1497 Rouen printing of the Évreux missal (Sainte-Geneviève OE XV 477, colophon inspected) to the 1740 Rochechouart missal documented in batch 4. Still open: the 1492, 1527 and 1630 printings, the 1828/1830 editions, the nineteenth-century adoption of the Roman Missal (Jouve lists Évreux in 1858), predecessor collation and actual reception. Earlier assessment retained: Batch 4 documents the 1740 Rochechouart missal from the Lyon original (title, complete mandate, selected preface and Canon loci). Still open: the 1492, 1527 and 1630 printings (the last titled as redacted to the Roman form), the 1828/1830 editions, the nineteenth-century adoption of the Roman Missal, predecessor collation and actual reception. Catalogue and inventory witnesses beyond the documented stages remain bibliographic candidates; a catalogue year or local title does not prove substantive revision, approval, reception or continuity of a rite. Earlier assessment retained: This covers only the assigned records under this raw origin label in the frozen 2026-10-20 USUARIUM Amiet-table selection. Catalogue attribution does not establish actual local reception, a complete historical witness census, a substantive recension, a stage or a complete book. Broader witnesses, original title leaves, rights, exact extents and textual comparison remain open."
+      "missing_stage_chain": "The Évreux missal of 1497 prints the Trinity preface with music but excludes it from local use. Bergier reports a change of the deadline for the Roman books from May to August 1858. Which intermediate books changed the Wednesday and Friday lessons, the two invitations at the offertory, the common preface on Trinity Sunday and the Corpus Christi cue Quia per incarnati? The 1740 mandate announces a Corpus Christi preface and a restoration of weekday lessons. Compare the actual formularies with the 1497 pages and the intervening editions, particularly the 1630 missal described as ad Romani formam redactum. Check the 1828/1830 editions, the condition of the copies and the original orders for 1858 and their implementation in individual churches. Du Lac (p. 337) concerns the Paris breviary."
     },
     {
       "id": "french-le-puy-en-velay",
@@ -33644,16 +33659,17 @@
           "french-dioceses-a-batch4"
         ],
         "stage_ids": [
-          "french-dioceses-a-batch4:le-puy-1543"
+          "french-dioceses-a-batch4:le-puy-1543",
+          "french-dioceses-a-batch4:le-puy-1858"
         ],
         "provisional_stage_ids": [],
         "text_coverage_counts": {
-          "not-transcribed": 1
+          "not-transcribed": 2
         },
         "gap_ids": [
           "french-dioceses-a-batch4:le-puy-sequence"
         ],
-        "scope": "The 1543 Lyon printing of the Missale ad usum Aniciensis ecclesiae, sold at Le Puy by Jean Allard, as offered by Numelyo from Lyon Rés 129080. This selects bounded attestations; it does not certify a full original book, a distinct recension or complete text.",
+        "scope": "The local Mass book printed at Lyon in 1543 and the bishop’s instructions on the Roman Missal and diocesan supplement in 1858.",
         "reception_limit": "No local adoption, continuous-use interval, normative revision or independent recension follows from title, printing year, origin label or catalogue membership. Mandate recipients are recorded as stated; actual compliance is not established.",
         "date_limit": "Each selected stage dates its stated event (publication, approval or mandated effectiveness). Printing, mandate, approval, first actual use and duration of use remain distinct."
       },
@@ -33717,7 +33733,7 @@
           "https://numelyo.bm-lyon.fr/f_view/BML:BML_00GOO0100137001101657372/IMG00000009"
         ],
         "inspection": "Batch 4 (2026-10-21): named original pages inspected for the documented stages; see the dossier sources and the lane receipt. Earlier: Owning accepted catalogue review and source metadata reconciled only; this audit adds no external inspection event.",
-        "target": "Batch 4 adds and documents a 1543 Le Puy printing (Lyon Rés 129080) from its title, Canon and colophon. Still open: the 1511 and 1527 editions, the 1783 neo-Gallican missal, the 1847 edition, the nineteenth-century return to the Roman Missal (a 1858 Le Puy office proper mentions the Roman liturgy and is an unexamined lead) and reception. Next: Gallica originals: 1783 Missale Aniciense (BnF B-771) and 1511 (Arsenal 4-T-889); Officia propria dioecesis Aniciensis, 1858 (Google Books xKE9AAAAYAAJ), mandate leaves."
+        "target": "Gallica B-771 (1783), Arsenal 4-T-889 (1511), the 1847 original and parish or chapter records for Advent 1858. Fontaine, no. 57, pp. 149–150, gives a lead for the Paris printing of 1783 and a mandate dated 1 March. Verify it against the original."
       },
       "caveat": "Catalogue clusters and first canonical witness admissions are research objects, not distinct-edition, native-recension, complete-copy or local-reception counts.",
       "inventory_status": "bounded-amiet-table-witness-census-documented",
@@ -33728,7 +33744,7 @@
         "french-le-puy-en-velay-usuarium-5804",
         "french-le-puy-en-velay-1543-lyon-res129080"
       ],
-      "missing_stage_chain": "Batch 4 adds and documents a 1543 Le Puy printing (Lyon Rés 129080) from its title, Canon and colophon. Still open: the 1511 and 1527 editions, the 1783 neo-Gallican missal, the 1847 edition, the nineteenth-century return to the Roman Missal (a 1858 Le Puy office proper mentions the Roman liturgy and is an unexamined lead) and reception. Catalogue and inventory witnesses beyond the documented stages remain bibliographic candidates; a catalogue year or local title does not prove substantive revision, approval, reception or continuity of a rite. Earlier assessment retained: This covers only the assigned records under this raw origin label in the frozen 2026-10-20 USUARIUM Amiet-table selection. Catalogue attribution does not establish actual local reception, a complete historical witness census, a substantive recension, a stage or a complete book. Broader witnesses, original title leaves, rights, exact extents and textual comparison remain open."
+      "missing_stage_chain": "Bishop de Morlhon required the Roman Missal with the diocesan supplement from the first Sunday of Advent 1858. The imperial decree in the same volume gives the place of the ruler’s name and the prayers around Communion. How the 1543 missal relates to 1511 and 1527, any earlier adoption of Roman books after Trent, the 1783 mandate and the 1847 edition. When did clergy in particular churches carry out the order of 27 February 1858?"
     },
     {
       "id": "french-auxerre",
@@ -33939,17 +33955,22 @@
         "stage_ids": [
           "french-dioceses-b-batch4:soissons-1687",
           "french-dioceses-b-batch4:soissons-1745",
-          "france-2026-12:soissons-1857"
+          "france-2026-12:soissons-1857",
+          "french-dioceses-b-batch4:soissons-1851",
+          "french-dioceses-b-batch4:soissons-1852",
+          "french-dioceses-b-batch4:soissons-1855",
+          "french-dioceses-b-batch4:soissons-1856",
+          "french-dioceses-b-batch4:soissons-1860"
         ],
         "provisional_stage_ids": [],
         "text_coverage_counts": {
-          "not-transcribed": 3
+          "not-transcribed": 8
         },
         "gap_ids": [
           "french-dioceses-b-batch4:soissons-before-1745",
           "french-dioceses-b-batch4:soissons-after-1745"
         ],
-        "scope": "Two bounded states: a 1687 Roman Missal with Soissons proper (scholarly description) and the 1745 Fitz-James missal (inspected title and complete letter). Not a complete book, collated text or revision edge.",
+        "scope": "Diocesan Mass books, the return to the Roman liturgy and the singing of Mass at Soissons from 1687 to 1860.",
         "reception_limit": "The letter commands the named institutions and priests bound to the Soissons Office; actual uptake and duration are not established. Its report that churches had used the Roman Missal is a contemporary statement only.",
         "date_limit": "Title year 1745 and letter dated 6 January 1745 are both recorded; first use is not dated."
       },
@@ -34007,7 +34028,7 @@
           "https://books.google.com/books?id=3UUAAAAAMAAJ"
         ],
         "inspection": "Batch 4 lane B inspected Google Books JWXbxJ1ccrQC PP9 and PP11–PP13 on 2026-10-21 and viewed Leclercq de Laprairie 1852 pp. 10, 14–19 and Ledouble 1880 pp. 120, 383–385.",
-        "target": "Inspect the 1516 and 1531 prints and the post-Tridentine Soissons edition; locate the nineteenth-century Roman adoption act."
+        "target": "Gallica/BnF copies of the 1516 and 1531 missals when reachable; Soissons synodal statutes and later-sixteenth-century diocesan editions. Diocesan archives of Soissons, Fonds D. Check series E for the two acts, D for the directories, G for the liturgical books and F for visitations. Compare the Proper reported approved on 18 July 1851 with the printing available in Advent 1852."
       },
       "caveat": "Catalogue clusters and first canonical witness admissions are research objects, not distinct-edition, native-recension, complete-copy or local-reception counts.",
       "inventory_status": "bounded-original-stage-evidence-documented",
@@ -34017,7 +34038,7 @@
         "french-soissons-usuarium-7113",
         "french-soissons-1687-roman-proprium-leclercq"
       ],
-      "missing_stage_chain": "Documented: 1687 Roman Missal with Proprium Missalis Suessionensis (description); 1745 Fitz-James (original; letter 6 January 1745). Missing: 1516 and 1531 prints, the post-Tridentine Soissons missal, post-1745 printings and the 1852 Roman restoration mandement (effective Advent 1852 per Ledouble)."
+      "missing_stage_chain": "Poix records the postponement of the 1852 deadline to Advent, rules for the organ and local practice. The missal of 1745 distinguishes the cathedral from other churches. Original 1516 and 1531 prints; the Soissons missal 'printed shortly after Trent' named in the 1745 letter; dated evidence of the de facto use of the Roman Missal that the letter reports. Which later impressions continued the 1745 missal, and what do the original mandate of 27 December 1851, postponement of 13 April 1852 and diocesan Proper say about the change?"
     },
     {
       "id": "french-arras",
@@ -34027,26 +34048,26 @@
       "canonical_tradition_ids": [
         "historic-arras-use"
       ],
-      "mapping_strength": "provisional-scholarly-report-only",
+      "mapping_strength": "selected-scholarly-described-publication-attestations-no-recension-or-reception-inference",
       "dossier_coverage": {
-        "status": "no-new-researched-stage-sequence",
+        "status": "selected-stages-available",
         "dossier_ids": [
           "french-dioceses-a-batch4",
           "low-countries-2026-12"
         ],
         "stage_ids": [
-          "low-countries-2026-12:arras-1584"
+          "low-countries-2026-12:arras-1584",
+          "french-dioceses-a-batch4:arras-1851-roman",
+          "french-dioceses-a-batch4:arras-paris-1810"
         ],
-        "provisional_stage_ids": [
-          "french-dioceses-a-batch4:arras-1851-roman"
-        ],
+        "provisional_stage_ids": [],
         "text_coverage_counts": {
-          "not-transcribed": 2
+          "not-transcribed": 3
         },
         "gap_ids": [
           "french-dioceses-a-batch4:arras-sequence"
         ],
-        "scope": "1 provisional reported state(s) from scholarship; no documented state.",
+        "scope": "The Paris Missal at Arras and the timetable for its replacement by the Roman Missal in 1851–1852.",
         "reception_limit": "No local adoption, continuous-use interval, normative revision or independent recension follows from title, printing year, origin label or catalogue membership. Mandate recipients are recorded as stated; actual compliance is not established.",
         "date_limit": "Each selected stage dates its stated event (publication, approval or mandated effectiveness). Printing, mandate, approval, first actual use and duration of use remain distinct; undated originals stay unpositioned."
       },
@@ -34084,7 +34105,7 @@
           "https://books.google.com/books?id=jcozAQAAMAAJ"
         ],
         "inspection": "Batch 5 (2026-10-22): named scholarly pages and original leaves inspected as the dossier sources record; see the lane receipt french-a-batch5-2026-10-22. Batch 4 (2026-10-21): bounded searches only; no original leaf of this diocese's Mass books inspected (see the lane receipt's searches). Earlier: Owning accepted catalogue review and source metadata reconciled only; this audit adds no external inspection event.",
-        "target": "Provisional (scholarly report only): Roman liturgy restored at Arras (reported December 1851). Still open: The 1491, 1508 and 1517 Arras missals at their leaves; the post-Tridentine Roman books; the change to the Paris books about 1822–1824 (Du Lac p. 359 gives only 'about the same time' as Angers, 1824); and the December 1851 restoration act and Arras proper. Batch 5 (2026-10-22) bounded searches: archive.org title and Latin-adjective queries (411 'missale' records and the Bibliothèque Sainte-Geneviève missal set), Dubarat 1891 chapters xv–xvi and bibliography, Du Lac 1849 with Jouve 1860, L'épiscopat français 1907 (in-volume search), and the Institut de France/Mazarine digital library ('missale', 'Baionensis', 'Poncher'). Gallica and HathiTrust refused automated access (HTTP 403) and BVMM timed out; no bypass was attempted. Catalogue and inventory witnesses beyond the documented stages remain bibliographic candidates; a catalogue year or local title does not prove substantive revision, approval, reception or continuity of a rite. Next: Gallica copy of BnF B-1487 (1517); Officia propria Atrebatensis 1887 front matter (Google IqU9AAAAYAAJ); Parisis's mandates (L'épiscopat français p. 71 cites two volumes). Earlier target retained: Searched 2026-10-21 without a supportable stage: the complete Numelyo (BM Lyon) 'missale' book list (124 records); the Google Books catalogue feed with Latin title queries, a full-view filter and diocesan-proper queries; the Europeana API; Tolosana and Rosalis (Toulouse); Mémoire Vive (Besançon). Gallica refused automated access (HTTP 403, Cloudflare) and so did HathiTrust; archive.org and BVMM timed out; late in the session the Google Books viewer returned a CAPTCHA page. No original title, mandate or colophon leaf of this diocese's Mass books was reachable in those bounds, so no stage is claimed; this is an access bound, not evidence that the books lack such leaves. Route-specific findings: The 1508 Missale Atrebatense appears only as no-view Google records (eLyGQwAACAAJ, hSjTwQEACAAJ). An 1887 Arras office proper (Google IqU9AAAAYAAJ) was found but its Arras mandate was not reached. A cross-lane report (unverified here) says Arras adopted the Paris books in 1822 and returned to the Roman liturgy in December 1851. Next: Gallica copy of BnF B-1487 (1517); Officia propria Atrebatensis 1887 front matter; Arras episcopal acts of 1822 and 1851."
+        "target": "BnF B-1487 (1517), the ordinance of 1810, Parisis, Mandements et Circulaires I, pp. 28–29 and 181, parish records for Easter 1852 and the altar proper corresponding to the Offices approved in 1853."
       },
       "caveat": "Catalogue clusters and first canonical witness admissions are research objects, not distinct-edition, native-recension, complete-copy or local-reception counts.",
       "inventory_status": "bounded-amiet-table-witness-census-documented",
@@ -34092,7 +34113,7 @@
         "french-arras-usuarium-6914",
         "french-arras-usuarium-6915"
       ],
-      "missing_stage_chain": "Provisional (scholarly report only): Roman liturgy restored at Arras (reported December 1851). Still open: The 1491, 1508 and 1517 Arras missals at their leaves; the post-Tridentine Roman books; the change to the Paris books about 1822–1824 (Du Lac p. 359 gives only 'about the same time' as Angers, 1824); and the December 1851 restoration act and Arras proper. Batch 5 (2026-10-22) bounded searches: archive.org title and Latin-adjective queries (411 'missale' records and the Bibliothèque Sainte-Geneviève missal set), Dubarat 1891 chapters xv–xvi and bibliography, Du Lac 1849 with Jouve 1860, L'épiscopat français 1907 (in-volume search), and the Institut de France/Mazarine digital library ('missale', 'Baionensis', 'Poncher'). Gallica and HathiTrust refused automated access (HTTP 403) and BVMM timed out; no bypass was attempted. Catalogue and inventory witnesses beyond the documented stages remain bibliographic candidates; a catalogue year or local title does not prove substantive revision, approval, reception or continuity of a rite. Earlier assessment retained: Searched 2026-10-21 without a supportable stage: the complete Numelyo (BM Lyon) 'missale' book list (124 records); the Google Books catalogue feed with Latin title queries, a full-view filter and diocesan-proper queries; the Europeana API; Tolosana and Rosalis (Toulouse); Mémoire Vive (Besançon). Gallica refused automated access (HTTP 403, Cloudflare) and so did HathiTrust; archive.org and BVMM timed out; late in the session the Google Books viewer returned a CAPTCHA page. No original title, mandate or colophon leaf of this diocese's Mass books was reachable in those bounds, so no stage is claimed; this is an access bound, not evidence that the books lack such leaves. Route-specific findings: The 1508 Missale Atrebatense appears only as no-view Google records (eLyGQwAACAAJ, hSjTwQEACAAJ). An 1887 Arras office proper (Google IqU9AAAAYAAJ) was found but its Arras mandate was not reached. A cross-lane report (unverified here) says Arras adopted the Paris books in 1822 and returned to the Roman liturgy in December 1851. The existing catalogue witnesses remain bibliographic candidates; a catalogue year or local title does not prove substantive revision, approval, reception or continuity of a rite. Earlier assessment retained: This covers only the assigned records under this raw origin label in the frozen 2026-10-20 USUARIUM Amiet-table selection. Catalogue attribution does not establish actual local reception, a complete historical witness census, a substantive recension, a stage or a complete book. Broader witnesses, original title leaves, rights, exact extents and textual comparison remain open."
+      "missing_stage_chain": "Guillemant reports a Paris order for ceremonies and Office in 1810, restoration of the Roman liturgy at the cathedral at Christmas 1851 and a deadline of Easter 1852 for the diocese. The approval cited in 1887 concerns the proper Offices. The Arras Missals of 1491, 1508 and 1517, later Roman editions, the date of adoption of the Paris Missal, the text of Parisis’s order and the diocesan Mass proper. The reported ordinance of 1810 on ceremonies and Office predates Du Lac’s estimate of about 1824 for the change from Roman use."
     },
     {
       "id": "french-carcassonne",
@@ -34457,16 +34478,19 @@
           "french-dioceses-b-batch4"
         ],
         "stage_ids": [
-          "french-dioceses-b-batch4:saint-pol-de-leon-1526"
+          "french-dioceses-b-batch4:saint-pol-de-leon-1526",
+          "french-dioceses-b-batch4:saint-pol-de-leon-quimper-1844",
+          "french-dioceses-b-batch4:saint-pol-de-leon-quimper-1852-prone",
+          "french-dioceses-b-batch4:saint-pol-de-leon-quimper-1852-supplement"
         ],
         "provisional_stage_ids": [],
         "text_coverage_counts": {
-          "not-transcribed": 1
+          "not-transcribed": 4
         },
         "gap_ids": [
           "french-dioceses-b-batch4:saint-pol-de-leon-gaps"
         ],
-        "scope": "The 1526 publication described by Duine, with selected prayers, rubrics and the colophon checked in the digitized Quimper copy.",
+        "scope": "The 1526 Léon missal and subsequent legislation of Quimper for the territory of the former see.",
         "reception_limit": "No local adoption, continuous-use interval, normative revision or independent recension follows from title, printing year, origin label or catalogue membership.",
         "date_limit": "Witness years are structured catalogue/object chronology, not the beginning or end of liturgical use."
       },
@@ -34496,14 +34520,14 @@
           "https://archive.org/details/tudesliturgique00abbgoog"
         ],
         "inspection": "Duine, the 1849 survey and the original Quimper copy at PDF pp. 133, 139–142 and 289. See french-dioceses-b-batch4:saint-pol-de-leon-1526.",
-        "target": "Inspect BnF Rés. B.27804; establish later Léon books and the liturgy in use c.1780."
+        "target": "BnF Rés. B.27804 and contemporary Paris books, Léon synodal statutes, the Quimper circular of 2 December 1844, parish inventories and the supplement required in article 406."
       },
       "caveat": "Catalogue clusters and first canonical witness admissions are research objects, not distinct-edition, native-recension, complete-copy or local-reception counts.",
       "inventory_status": "bounded-scholarly-stage-evidence-documented",
       "candidate_ids": [
         "french-saint-pol-de-leon-usuarium-6499"
       ],
-      "missing_stage_chain": "The Quimper copy supplies the 1526 colophon and selected prayers. Check parallels in Paris, later Léon missals, eighteenth-century practice and conflicting accounts of the subsequent transition at Quimper."
+      "missing_stage_chain": "The 1852 synodal printing explicitly includes Léon. Its directions distinguish the Breviary from the Proper and Missal supplement and place the parish instruction within the Mass. Compare the Léon book with Paris, trace later Léon missals and test the reported refusal of the Tours liturgy in 1780. Identify the last use of a distinct Léon missal, the precise Roman books already in use by 1844 and the 1852 supplement’s Mass texts."
     },
     {
       "id": "french-tarbes",
@@ -34584,16 +34608,19 @@
           "french-dioceses-b-batch4:rennes-1523",
           "french-dioceses-b-batch4:rennes-1531",
           "french-dioceses-b-batch4:rennes-1588",
-          "france-2026-12:rennes-1848"
+          "france-2026-12:rennes-1848",
+          "french-dioceses-b-batch4:rennes-1803",
+          "french-dioceses-b-batch4:rennes-1843",
+          "french-dioceses-b-batch4:rennes-1848"
         ],
         "provisional_stage_ids": [],
         "text_coverage_counts": {
-          "not-transcribed": 5
+          "not-transcribed": 8
         },
         "gap_ids": [
           "french-dioceses-b-batch4:rennes-gaps"
         ],
-        "scope": "Four bounded publication attestations from Duine's descriptive bibliography: 1492 (Guibé), 1523 (Mahyeuc), 1531 (Caen) and 1588 (Hennequin). Originals were not viewed; no revision edge is asserted.",
+        "scope": "Early Rennes missals described by Duine, later recommendations and the return to Roman use.",
         "reception_limit": "Episcopal commissions and approvals are reported; actual uptake and duration are not established.",
         "date_limit": "Stage years are reported colophon/title years; the January 1492 colophon may follow a year beginning at Easter, so the 1492 stage is bounded 1492–1493."
       },
@@ -34701,7 +34728,7 @@
           "https://archive.org/details/bulletin05bretgoog"
         ],
         "inspection": "Batch 4 lane B viewed Duine 1906 pp. 7, 35–47 and the 1849 survey pp. 245–246, 381 on 2026-10-21.",
-        "target": "Inspect BnF Vélins 201, Arsenal 2742 and later originals; the 1786 missal and mandate; resolve the 1846/1848 Roman adoption by the mandement. Records 7437 and 7438 remain withheld from this route because their Rennes origin conflicts with Remensis titles (decision carried forward from the earlier census slice)."
+        "target": "BnF Vélins 201, Arsenal 2742, the Grand Séminaire 1588 copy, the 1786 Lambert missal and mandate, the Ordo for 1843 and the original mandate of 24 February 1848."
       },
       "caveat": "Catalogue clusters and first canonical witness admissions are research objects, not distinct-edition, native-recension, complete-copy or local-reception counts.",
       "inventory_status": "bounded-scholarly-stage-evidence-documented",
@@ -34716,7 +34743,7 @@
         "french-rennes-usuarium-7436",
         "french-rennes-1588-duine-hennequin"
       ],
-      "missing_stage_chain": "Documented: 1492/1493 (Guibé), 1523, 1531 and 1588 (Duine; 1531 also La Borderie). No transition is recorded: La Borderie's statement that 1531 reproduces the 1493 text with rare variants and some important additions names no change. Missing: originals, the c.1485 print, the 1731 Fougères missal (Legg: Gallican colours), the 1776/1786 and 1830/1831 missals, and the Roman adoption (1846 vs 1848)."
+      "missing_stage_chain": "Bergier distinguishes permission in 1843 from the requirement for the diocese on 29 June 1848. The early originals, including the undated print of about 1485, the 1500, 1533 and 1557 entries and the additions in 1531 relative to 1493. Check the 1731 colours reported by Legg (p. 133), the missals of 1776/1786 and 1830/1831 and the date of the cathedral concession. The 1849 survey refers to 1780, Bergier gives 1785–86 on p. 31 and 1787 on p. 55, and the Pouillé specifies the Tours breviary in 1787. What event accounts for the survey’s 1846 date?"
     },
     {
       "id": "french-amiens",
@@ -35362,19 +35389,23 @@
       "canonical_tradition_ids": [
         "historic-avranches-use"
       ],
-      "mapping_strength": "exact-repertoire-record-membership; edition-equivalence-and-local-use-unproved",
+      "mapping_strength": "provisional-scholarly-report-only",
       "dossier_coverage": {
         "status": "no-new-researched-stage-sequence",
         "dossier_ids": [
           "french-dioceses-a-batch4"
         ],
         "stage_ids": [],
-        "provisional_stage_ids": [],
-        "text_coverage_counts": {},
+        "provisional_stage_ids": [
+          "french-dioceses-a-batch4:avranches-rouen-le-blanc"
+        ],
+        "text_coverage_counts": {
+          "not-transcribed": 1
+        },
         "gap_ids": [
           "french-dioceses-a-batch4:avranches-sequence"
         ],
-        "scope": "Exact bounded catalogue witnesses; bounded batch-5 searches established no original-book or described stage. Bibliography-only route with its missing book states named in the gap row.",
+        "scope": "Mass books of Avranches before the suppression of the diocese in 1801, including a report of Rouen and Roman uses side by side.",
         "reception_limit": "No local adoption, continuous-use interval, normative revision or independent recension follows from title, printing year, origin label or catalogue membership. Mandate recipients are recorded as stated; actual compliance is not established.",
         "date_limit": "Each selected stage dates its stated event (publication, approval or mandated effectiveness). Printing, mandate, approval, first actual use and duration of use remain distinct; undated originals stay unpositioned."
       },
@@ -35408,7 +35439,7 @@
           "https://usuarium.elte.hu/book/6870/view"
         ],
         "inspection": "Batch 5 (2026-10-22): named scholarly pages and original leaves inspected as the dossier sources record; see the lane receipt french-a-batch5-2026-10-22. Batch 4 (2026-10-21): bounded searches only; no original leaf of this diocese's Mass books inspected (see the lane receipt's searches). Earlier: Owning accepted catalogue review and source metadata reconciled only; this audit adds no external inspection event.",
-        "target": "Batch 5 found no supportable stage; the route is closed as bibliography-only with its gaps named. Still open: Every Avranches Mass book at an original leaf (1505 BnF B-1786 and the 1596 Avranches copy), any post-Tridentine adoption and the eighteenth-century books; no scholarly statement was found in the sources searched (Du Lac, Jouve and Guéranger name Avranches only for breviaries or other matters). Batch 5 (2026-10-22) bounded searches: archive.org title and Latin-adjective queries (411 'missale' records and the Bibliothèque Sainte-Geneviève missal set), Dubarat 1891 chapters xv–xvi and bibliography, Du Lac 1849 with Jouve 1860, L'épiscopat français 1907 (in-volume search), and the Institut de France/Mazarine digital library ('missale', 'Baionensis', 'Poncher'). Gallica and HathiTrust refused automated access (HTTP 403) and BVMM timed out; no bypass was attempted. Catalogue and inventory witnesses beyond the documented stages remain bibliographic candidates; a catalogue year or local title does not prove substantive revision, approval, reception or continuity of a rite. Next: Gallica copy of BnF B-1786 (1505); BM Avranches (1596). Earlier target retained: Searched 2026-10-21 without a supportable stage: the complete Numelyo (BM Lyon) 'missale' book list (124 records); the Google Books catalogue feed with Latin title queries, a full-view filter and diocesan-proper queries; the Europeana API; Tolosana and Rosalis (Toulouse); Mémoire Vive (Besançon). Gallica refused automated access (HTTP 403, Cloudflare) and so did HathiTrust; archive.org and BVMM timed out; late in the session the Google Books viewer returned a CAPTCHA page. No original title, mandate or colophon leaf of this diocese's Mass books was reachable in those bounds, so no stage is claimed; this is an access bound, not evidence that the books lack such leaves. Route-specific findings: No reachable original; the 1505 missal is a BnF digitization (B-1786) on Gallica. Next: Gallica copy of BnF B-1786 (1505); BM Avranches (1596)."
+        "target": "Check E.-A. Pigeon, Les anciens livres liturgiques dans les diocèses de Coutances et d’Avranches, p. 19, cited by Fontaine at no. 10. Seek Le Blanc’s orders and parish inventories alongside BnF B-1786 (1505) and the Avranches copy of 1596."
       },
       "caveat": "Catalogue clusters and first canonical witness admissions are research objects, not distinct-edition, native-recension, complete-copy or local-reception counts.",
       "inventory_status": "selected-witness-census-documented",
@@ -35416,7 +35447,7 @@
         "french-avranches-usuarium-6867",
         "french-avranches-usuarium-6870"
       ],
-      "missing_stage_chain": "Batch 5 found no supportable stage; the route is closed as bibliography-only with its gaps named. Still open: Every Avranches Mass book at an original leaf (1505 BnF B-1786 and the 1596 Avranches copy), any post-Tridentine adoption and the eighteenth-century books; no scholarly statement was found in the sources searched (Du Lac, Jouve and Guéranger name Avranches only for breviaries or other matters). Batch 5 (2026-10-22) bounded searches: archive.org title and Latin-adjective queries (411 'missale' records and the Bibliothèque Sainte-Geneviève missal set), Dubarat 1891 chapters xv–xvi and bibliography, Du Lac 1849 with Jouve 1860, L'épiscopat français 1907 (in-volume search), and the Institut de France/Mazarine digital library ('missale', 'Baionensis', 'Poncher'). Gallica and HathiTrust refused automated access (HTTP 403) and BVMM timed out; no bypass was attempted. Catalogue and inventory witnesses beyond the documented stages remain bibliographic candidates; a catalogue year or local title does not prove substantive revision, approval, reception or continuity of a rite. Earlier assessment retained: Searched 2026-10-21 without a supportable stage: the complete Numelyo (BM Lyon) 'missale' book list (124 records); the Google Books catalogue feed with Latin title queries, a full-view filter and diocesan-proper queries; the Europeana API; Tolosana and Rosalis (Toulouse); Mémoire Vive (Besançon). Gallica refused automated access (HTTP 403, Cloudflare) and so did HathiTrust; archive.org and BVMM timed out; late in the session the Google Books viewer returned a CAPTCHA page. No original title, mandate or colophon leaf of this diocese's Mass books was reachable in those bounds, so no stage is claimed; this is an access bound, not evidence that the books lack such leaves. Route-specific findings: No reachable original; the 1505 missal is a BnF digitization (B-1786) on Gallica. The existing catalogue witnesses remain bibliographic candidates; a catalogue year or local title does not prove substantive revision, approval, reception or continuity of a rite. Earlier assessment retained: Bounded worker 3 slice of the 2026-10-20 Amiet-table census: 6867, 6870. This enumerates individually inspected catalogue identities only; broader manuscript and printing coverage, exact originals, dating, rights, reception and full-text comparison remain open."
+      "missing_stage_chain": "Fontaine reports use of Rouen and Roman books side by side. Both the date and the scope of this report remain provisional. Which churches kept Roman use when Le Blanc admitted the Rouen missal? Verify the act, date and authorized edition, the earlier local editions of 1505 and 1596 and any post-Tridentine adoption of the Roman Missal. The search of 22 October 2026 covered: archive.org, by title and by the Latin names of the dioceses (411 records with the word 'missale', and the missals of the Bibliothèque Sainte-Geneviève); Dubarat 1891, chapters xv–xvi and bibliography; Du Lac 1849 with Jouve 1860; L'épiscopat français 1907, searched inside the volume; and the digital library of the Institut de France and the Mazarine ('missale', 'Baionensis', 'Poncher'). Gallica and HathiTrust refused automated access, and the BVMM site did not answer."
     },
     {
       "id": "french-chalons-en-champagne",
@@ -36037,7 +36068,7 @@
           "french-dioceses-b-batch4:toulouse-sequence-gap",
           "french-dioceses-b-batch4:toulouse-19th-century"
         ],
-        "scope": "Two bounded publication attestations from inspected original leaves: the 1490 Kleblat printing (letter, colophon, calendar) and the 1774 Loménie de Brienne missal (title, pastoral letter, Monitum). These are not a complete sequence, a collated text or a substantive-revision edge.",
+        "scope": "Printed missals of the metropolitan church of Saint-Étienne, Toulouse, known from two copies that were read (1490 and 1774).",
         "reception_limit": "The 1490 letter exhorts the clergy to use the printed book; the 1772 letter commands the named institutions and priests bound to the Toulouse Office. Neither establishes actual uptake or duration of use.",
         "date_limit": "Stage dates are the colophon/title publication years; the 1490 letter shares the colophon date; the 1774 book's letter is dated 29 October 1772."
       },
@@ -36151,7 +36182,7 @@
           "https://books.google.com/books?id=rZCkXZ7X0VQC"
         ],
         "inspection": "Batch 4 lane B inspected Rosalis canvases 7, 20, 613 (1490) and Google Books PA1, PA3–PA9, RA1-PP14 (1774) on 2026-10-21.",
-        "target": "Locate and inspect the 1501–1552 prints and the 1832 missal; resolve 1773 vs 1774; find the dated adoption of the Roman Missal; collate 1490 ferial Gospels, prefaces and sequences against the 1772 letter's account."
+        "target": "Check the 1501 and 1524 copies at Toulouse, Res. B XVI 277 and B.XVI.36/164, for the first week of Advent. Compare the rest of Advent and the separate preface sections in the early printings. Check a second copy for f. IIII and date the handwriting in this one. Check BnF B-934 and BL L.18.b.3 for 1832. For the change of use consult the Diocese of Metz, Ma 84. Its catalogue lists “Pour le rétablissement de la liturgie Romaine” under Desprez on p. 191, with the Toulouse heading on p. 190. https://metz.catholique.fr/wp-content/uploads/sites/19/2021/09/Catalogue-des-Mandements-2021.pdf"
       },
       "caveat": "Catalogue clusters and first canonical witness admissions are research objects, not distinct-edition, native-recension, complete-copy or local-reception counts.",
       "inventory_status": "bounded-original-stage-evidence-documented",
@@ -36167,7 +36198,7 @@
         "french-toulouse-1490-rosalis-inc106",
         "french-toulouse-1774-google-ste-genevieve"
       ],
-      "missing_stage_chain": "Documented: 1490 (Kleblat; letter and colophon 24 July 1490) and 1774 (Loménie de Brienne; letter 29 October 1772). Missing: 1501–1552 prints, identity of the 'old Toulouse missal' the 1772 letter cites, 1773/1774 issue question, 1832 missal, Roman-Missal adoption date, and any text collation."
+      "missing_stage_chain": "The Advent prayers and readings differ in the two copies. Folio IIII of the early copy appears handwritten. The letter of 1772 does not identify the specific early exemplar. The printings of 1501, 1524, 1539, 1540 and 1552, the identity of the older Toulouse missal cited in 1772 and the readings, prefaces and sequences beyond the first week of Advent. The 1773 catalogue entry (identity with 1774), the 1832 Missale Tolosanum, and the dated act for the adoption of the Roman Missal. L'épiscopat français (1907, p. 626) says Archbishop Mioland prepared, and Archbishop Desprez carried out from 1861, the re-establishment of the Roman liturgy; the 1849 survey lists Toulouse as Parisian."
     },
     {
       "id": "french-tours",
@@ -36414,19 +36445,23 @@
       "canonical_tradition_ids": [
         "historic-lisieux-use"
       ],
-      "mapping_strength": "exact-repertoire-record-membership; edition-equivalence-and-local-use-unproved",
+      "mapping_strength": "provisional-scholarly-report-only",
       "dossier_coverage": {
         "status": "no-new-researched-stage-sequence",
         "dossier_ids": [
           "french-dioceses-a-batch4"
         ],
         "stage_ids": [],
-        "provisional_stage_ids": [],
-        "text_coverage_counts": {},
+        "provisional_stage_ids": [
+          "french-dioceses-a-batch4:lisieux-1752"
+        ],
+        "text_coverage_counts": {
+          "not-transcribed": 1
+        },
         "gap_ids": [
           "french-dioceses-a-batch4:lisieux-sequence"
         ],
-        "scope": "Exact bounded catalogue witnesses; bounded batch-5 searches established no original-book or described stage. Bibliography-only route with its missing book states named in the gap row.",
+        "scope": "Missals of Lisieux before suppression of the diocese in 1801, including the reported restoration of weekday readings in 1752.",
         "reception_limit": "No local adoption, continuous-use interval, normative revision or independent recension follows from title, printing year, origin label or catalogue membership. Mandate recipients are recorded as stated; actual compliance is not established.",
         "date_limit": "Each selected stage dates its stated event (publication, approval or mandated effectiveness). Printing, mandate, approval, first actual use and duration of use remain distinct; undated originals stay unpositioned."
       },
@@ -36470,7 +36505,7 @@
           "https://usuarium.elte.hu/book/7228/view"
         ],
         "inspection": "Batch 5 (2026-10-22): named scholarly pages and original leaves inspected as the dossier sources record; see the lane receipt french-a-batch5-2026-10-22. Batch 4 (2026-10-21): bounded searches only; no original leaf of this diocese's Mass books inspected (see the lane receipt's searches). Earlier: Owning accepted catalogue review and source metadata reconciled only; this audit adds no external inspection event.",
-        "target": "Batch 5 found no supportable stage; the route is closed as bibliography-only with its gaps named. Still open: Every Lisieux Mass book at an original leaf (1504 Gallica bpt6k857697c, 1517, 1547, 1752) and the date of any change of books; the Lisieux passages located in Du Lac and Guéranger (by OCR) concern breviaries or bishops only, and the archive.org Breviarium Lexoviense (1750) OCR names no missal in its opening pages. Batch 5 (2026-10-22) bounded searches: archive.org title and Latin-adjective queries (411 'missale' records and the Bibliothèque Sainte-Geneviève missal set), Dubarat 1891 chapters xv–xvi and bibliography, Du Lac 1849 with Jouve 1860, L'épiscopat français 1907 (in-volume search), and the Institut de France/Mazarine digital library ('missale', 'Baionensis', 'Poncher'). Gallica and HathiTrust refused automated access (HTTP 403) and BVMM timed out; no bypass was attempted. Catalogue and inventory witnesses beyond the documented stages remain bibliographic candidates; a catalogue year or local title does not prove substantive revision, approval, reception or continuity of a rite. Next: Gallica bpt6k857697c (1504); originals of the 1752 Missale Lexoviense. Earlier target retained: Searched 2026-10-21 without a supportable stage: the complete Numelyo (BM Lyon) 'missale' book list (124 records); the Google Books catalogue feed with Latin title queries, a full-view filter and diocesan-proper queries; the Europeana API; Tolosana and Rosalis (Toulouse); Mémoire Vive (Besançon). Gallica refused automated access (HTTP 403, Cloudflare) and so did HathiTrust; archive.org and BVMM timed out; late in the session the Google Books viewer returned a CAPTCHA page. No original title, mandate or colophon leaf of this diocese's Mass books was reachable in those bounds, so no stage is claimed; this is an access bound, not evidence that the books lack such leaves. Route-specific findings: Europeana lists Gallica bpt6k857697c (Missale Lexoviense, 1504); the 1547 printing is a no-view Google record (m3rEwQEACAAJ). Next: Gallica bpt6k857697c (1504); Originals of the 1752 Missale Lexoviense."
+        "target": "Compare Gallica bpt6k857697c (1504), the 1547 book identified by Fontaine as Bohatta 533 and the 1752 Missale Lexoviense (Bohatta 534, Paris CNPL copy reported by Fontaine), including the mandate, with Soissons 1745."
       },
       "caveat": "Catalogue clusters and first canonical witness admissions are research objects, not distinct-edition, native-recension, complete-copy or local-reception counts.",
       "inventory_status": "bounded-amiet-table-witness-census-documented",
@@ -36479,7 +36514,7 @@
         "french-lisieux-usuarium-7227",
         "french-lisieux-usuarium-7228"
       ],
-      "missing_stage_chain": "Batch 5 found no supportable stage; the route is closed as bibliography-only with its gaps named. Still open: Every Lisieux Mass book at an original leaf (1504 Gallica bpt6k857697c, 1517, 1547, 1752) and the date of any change of books; the Lisieux passages located in Du Lac and Guéranger (by OCR) concern breviaries or bishops only, and the archive.org Breviarium Lexoviense (1750) OCR names no missal in its opening pages. Batch 5 (2026-10-22) bounded searches: archive.org title and Latin-adjective queries (411 'missale' records and the Bibliothèque Sainte-Geneviève missal set), Dubarat 1891 chapters xv–xvi and bibliography, Du Lac 1849 with Jouve 1860, L'épiscopat français 1907 (in-volume search), and the Institut de France/Mazarine digital library ('missale', 'Baionensis', 'Poncher'). Gallica and HathiTrust refused automated access (HTTP 403) and BVMM timed out; no bypass was attempted. Catalogue and inventory witnesses beyond the documented stages remain bibliographic candidates; a catalogue year or local title does not prove substantive revision, approval, reception or continuity of a rite. Earlier assessment retained: Searched 2026-10-21 without a supportable stage: the complete Numelyo (BM Lyon) 'missale' book list (124 records); the Google Books catalogue feed with Latin title queries, a full-view filter and diocesan-proper queries; the Europeana API; Tolosana and Rosalis (Toulouse); Mémoire Vive (Besançon). Gallica refused automated access (HTTP 403, Cloudflare) and so did HathiTrust; archive.org and BVMM timed out; late in the session the Google Books viewer returned a CAPTCHA page. No original title, mandate or colophon leaf of this diocese's Mass books was reachable in those bounds, so no stage is claimed; this is an access bound, not evidence that the books lack such leaves. Route-specific findings: Europeana lists Gallica bpt6k857697c (Missale Lexoviense, 1504); the 1547 printing is a no-view Google record (m3rEwQEACAAJ). The existing catalogue witnesses remain bibliographic candidates; a catalogue year or local title does not prove substantive revision, approval, reception or continuity of a rite. Earlier assessment retained: This row covers only the assigned individually inspected records from the frozen Amiet-table census. It is not complete historical coverage. Check original imprints, physical extent, independent printing identities, textual contents, local approval/reception and comparison of prayers, rubrics, calendar and order. A catalogue year or local title does not prove substantive revision or continuity of a rite."
+      "missing_stage_chain": "Fontaine reports a mandate dated 1 January 1752 and the restoration of weekday readings. The original has yet to be compared. Which Wednesdays, Fridays and Mondays in the 1547 Missal have proper readings, and what did the 1752 edition actually restore? Check the report that the mandate borrows wording from Soissons in 1745 separately from the readings themselves. Inspect the local editions of 1504, 1517, 1547 and 1752 and establish when the last came into use. The search of 22 October 2026 covered: archive.org, by title and by the Latin names of the dioceses (411 records with the word 'missale', and the missals of the Bibliothèque Sainte-Geneviève); Dubarat 1891, chapters xv–xvi and bibliography; Du Lac 1849 with Jouve 1860; L'épiscopat français 1907, searched inside the volume; and the digital library of the Institut de France and the Mazarine ('missale', 'Baionensis', 'Poncher'). Gallica and HathiTrust refused automated access, and the BVMM site did not answer."
     },
     {
       "id": "french-montauban",
@@ -36581,16 +36616,20 @@
           "french-dioceses-b-batch4"
         ],
         "stage_ids": [
-          "french-dioceses-b-batch4:vannes-1535"
+          "french-dioceses-b-batch4:vannes-1535",
+          "french-dioceses-b-batch4:vannes-1783-cathedral",
+          "french-dioceses-b-batch4:vannes-1847-circular",
+          "french-dioceses-b-batch4:vannes-1848-proper",
+          "french-dioceses-b-batch4:vannes-1850-roman"
         ],
         "provisional_stage_ids": [],
         "text_coverage_counts": {
-          "not-transcribed": 1
+          "not-transcribed": 5
         },
         "gap_ids": [
           "french-dioceses-b-batch4:vannes-gaps"
         ],
-        "scope": "One state documented from La Borderie's verbatim title and colophon of the 1535 missal (Paris, Yolande Bonhomme, 10 December 1535), with Duine's printing description.",
+        "scope": "Vannes missals described by Duine and La Borderie, cathedral use and diocesan legislation.",
         "reception_limit": "The title designates Vannes use; uptake is not established.",
         "date_limit": "10 December 1535 is the colophon date as transcribed; the original was not viewed by this lane."
       },
@@ -36634,7 +36673,7 @@
           "https://archive.org/details/sacris-erudiri"
         ],
         "inspection": "Batch 5 lane B (2026-10-22): archive.org search, full-text search and page images; Gallica returned HTTP 403 (Cloudflare), BVMM timed out, HathiTrust page views returned 403 and ISTC served a bot challenge, none circumvented. La Borderie's 1891 exhibition notes read for the 1535 Vannes missal.",
-        "target": "Inspect the 1530 and 1535 originals, any later Vannes missal, and the Roman restoration mandement (1847/1848)."
+        "target": "Auray 1530, Gallica bpt6k313781z (1535), USUARIUM 860 positions 11, 240 and 249, La Borderie in the Semaine religieuse of 3 February 1887, the circular of 15 December 1847, the Proper returned in January 1848 and cathedral registers for 1849."
       },
       "caveat": "Catalogue clusters and first canonical witness admissions are research objects, not distinct-edition, native-recension, complete-copy or local-reception counts.",
       "inventory_status": "bounded-amiet-table-witness-census-documented",
@@ -36642,7 +36681,7 @@
         "french-vannes-usuarium-7631",
         "french-vannes-usuarium-860"
       ],
-      "missing_stage_chain": "Documented: 1535 (Bonhomme; transcribed title and colophon). Missing: the 1530 Regnault edition, the Paris-books phase (about 1775 to 1848) and the Roman adoption instrument."
+      "missing_stage_chain": "The account of the circular of 1847 gives 1 January 1850 for the change. Bergier separately records the return of the approved Proper in 1848. The original 1530 and 1535 books, later Vannes missals and the extent of Paris use. Reconcile Tresvaux’s approximate 1775 date and the 1849 survey’s report for 1780 with Le Mené’s cathedral date of 1783 and Évenou’s listing of a Paris missal with local Proper in 1783 (p. 519 n. 99). Verify the cathedral date of 1849 and identify the approved diocesan Proper."
     },
     {
       "id": "french-bayonne",
@@ -39078,9 +39117,9 @@
       "This audit records lane stages, transitions and gaps but creates none itself; no whole-book text, ancestry permission or local reception follows from a mapping, and final broader gates remain separate"
     ],
     "coverage_status_counts": {
-      "no-new-researched-stage-sequence": 29,
+      "no-new-researched-stage-sequence": 28,
       "related-dossier-only-local-reception-unresearched": 2,
-      "selected-stages-available": 143
+      "selected-stages-available": 144
     },
     "limit": "Dossier presence is a canonical file snapshot. Exact tradition and stage references resolve, but no count is a completeness score or proof of local reception.",
     "batch2_review": {

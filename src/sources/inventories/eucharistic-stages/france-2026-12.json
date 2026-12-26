@@ -39,10 +39,10 @@
       "title": "Missale Andegavense (Missal of Angers), about 1489",
       "url": "https://archive.org/details/OEXV598RES",
       "kind": "primary-book",
-      "inspection": "Read on the page images of the copy at the Bibliothèque Sainte-Geneviève, Paris. Order of Mass and Canon, images 264–280.",
-      "checked_on": "2026-12-23",
+      "inspection": "Read images 264–280 of the Order of Mass and Canon in the copy at the Bibliothèque Sainte-Geneviève, Paris. Also checked the September calendar (n6), first Sunday of Advent (n12–13) and Communion and conclusion (n279–280).",
+      "checked_on": "2026-12-26",
       "status": "inspected",
-      "limitations": "The year is the library’s. No other part of the book was read."
+      "limitations": "The library assigns the approximate date. The copy lacks several leaves, including part of the calendar and the end of the volume."
     },
     {
       "id": "france-2026-12:troyes-1489-book",
@@ -255,23 +255,45 @@
       "end_year": 1489,
       "date_kind": "attestation",
       "status": "documented",
-      "scope": "The Order of Mass and the Canon.",
+      "scope": "The surviving September calendar, first Sunday of Advent, Order of Mass and Canon.",
       "components": [
         "ordinary",
-        "rubrics"
+        "rubrics",
+        "propers",
+        "calendar"
       ],
       "witness_ids": [],
       "witness_label": "Paris, Bibliothèque Sainte-Geneviève, OEXV 598 RES",
-      "summary": "The Gloria has added words for Mary. No kiss of peace is given at Mass for the dead. The Mass ends with the prayer “Placeat”; no blessing and no last Gospel are printed.",
+      "summary": "The first Sunday of Advent omits the Gloria and adds Marian prayers. On Tuesday, Thursday and Saturday the Mass of Mary begins Rorate celi. The Ordinary gives a Gloria with Marian additions. At Mass for the dead the peace prayers and kiss are omitted. The priest bows for Placeat at the end of Mass.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "france-2026-12:angers-1489-book",
           "locus": "images 264–266 and 279–280",
           "claim": "Shows the Gloria, the note on the peace, and the end of Mass."
+        },
+        {
+          "source_id": "france-2026-12:angers-1489-book",
+          "locus": "n6, September calendar, Ides and octave, and n12, opening rubric",
+          "claim": "The calendar names Maurilius as bishop of Angers on 13 September. The first Sunday of Advent opens with a rubric naming the use of the church of Angers."
+        },
+        {
+          "source_id": "france-2026-12:angers-1489-book",
+          "locus": "n12–13, first Sunday of Advent, introit to dismissal",
+          "claim": "The Gloria is omitted throughout Advent. An additional Marian collect follows Excita. After Romans 13 and the chants comes the sequence Salus eterna. Matthew 21 is followed by the Creed. Mary also has a Secret and Postcommunion. The deacon says Benedicamus Domino."
+        },
+        {
+          "source_id": "france-2026-12:angers-1489-book",
+          "locus": "n13, right column after the Sunday dismissal",
+          "claim": "Monday, Wednesday and Friday take the Sunday Mass with their own readings. Tuesday, Thursday and Saturday take the Mass of Mary opening Rorate celi."
+        },
+        {
+          "source_id": "france-2026-12:angers-1489-book",
+          "locus": "n279–280, Agnus Dei through Placeat",
+          "claim": "At Mass for the dead the last Agnus Dei asks for eternal rest. The rubric excludes both peace prayers and the kiss. For his own Communion the priest says Panem celestem accipiam and Sanguinem celestem accipiam for the two species. After receiving, the priest says Corpus Domini nostri Iesu Christi quod accepi. Then come Quod ore sumpsimus, Agimus tibi gratias, the whole Nunc dimittis, Kyrie and Pater noster before the Communion of the Mass."
         }
       ],
-      "limitations": "The start of Mass was not read. A book that prints no blessing does not prove that none was given.",
+      "limitations": "The library supplies the approximate date. The Order prints no blessing or last Gospel after Placeat. This does not establish that they were never used.",
       "reception": "No later use is recorded here."
     },
     {
@@ -4069,10 +4091,10 @@
       "id": "france-2026-12:toulouse-1490-to-1774",
       "from_stage": "french-dioceses-b-batch4:toulouse-1490",
       "to_stage": "french-dioceses-b-batch4:toulouse-1774",
-      "kind": "revision",
+      "kind": "witness-succession",
       "status": "documented",
-      "evidence_level": "scholarly-description",
-      "summary": "Toulouse adds readings and titles.",
+      "evidence_level": "primary-description",
+      "summary": "The Toulouse missal of 1774 assigns three weekday Gospels throughout the year and adds headings that tell the purpose of each Mass.",
       "components": [
         "lectionary",
         "propers"
@@ -4080,29 +4102,49 @@
       "changes": [
         {
           "component": "lectionary",
-          "before": "Two weekdays have a Gospel of their own.",
-          "after": "Three have one: Monday, Wednesday and Friday.",
-          "locus_before": "letter, in Fontaine, p. 141",
-          "locus_after": "letter, in Fontaine, pp. 141–142",
+          "before": "The early copy supplies five weekday Gospels in the first week of Advent. The letter describes an older schedule that varied with the season.",
+          "after": "The 1774 book assigns Gospels to Monday, Wednesday and Friday throughout the year. On a feast the priest may use the displaced Gospel in place of John at the end of Mass.",
+          "locus_before": "Rosalis canvases 23–29, ff. Iv–IIIIv",
+          "locus_after": "Letter, p. 6 and Proper, pp. 3–5",
           "evidence": [
             {
-              "source_id": "france-2026-12:fontaine-1980",
-              "locus": "pp. 141–142",
-              "claim": "Gives the letter."
+              "source_id": "french-dioceses-b-batch4:toulouse-1490-rosalis",
+              "locus": "Rosalis canvases 23–29, ff. Iv–IIIIv",
+              "claim": "Monday through Friday each have Isaiah and a Gospel. After Friday’s Gospel the Saturday rubric refers to the Marian Mass beginning Rorate celi. These passages fall on a handwritten leaf of uncertain date."
+            },
+            {
+              "source_id": "french-dioceses-b-batch4:toulouse-1774-google",
+              "locus": "Letter of 29 October 1772, printed p. 6, His majorum vestigiis",
+              "claim": "In the old Toulouse book each weekday of Advent except Saturday had its own Gospel. In other seasons there were three in some weeks and at least two in others. The new plan provides at least three in every week."
+            },
+            {
+              "source_id": "french-dioceses-b-batch4:toulouse-1774-google",
+              "locus": "RA2-PA3–RA2-PA5, pp. 3–5, through the heading for the Second Sunday",
+              "claim": "Monday, Wednesday and Friday have paired readings. Page 3 allows a displaced weekday Gospel to take the place of John at the end of Mass."
             }
           ]
         },
         {
           "component": "propers",
-          "before": "The Masses have no titles.",
-          "after": "The aim of each Mass is printed in the margin at its start.",
-          "locus_before": "letter, in Fontaine, p. 142",
-          "locus_after": "letter, in Fontaine, pp. 142–143",
+          "before": "The opening of the First Sunday of Advent names the day without a separate marginal theme.",
+          "after": "A heading in the margin beside the First Sunday of Advent tells the reader to await Christ’s final coming.",
+          "locus_before": "Rosalis canvas 22, f. Ir, left margin beside the First Sunday of Advent",
+          "locus_after": "RA2-PA1, p. 1, left margin beside Dominica prima Adventus",
           "evidence": [
             {
               "source_id": "france-2026-12:fontaine-1980",
               "locus": "pp. 142–143",
               "claim": "Gives the letter and says that the titles come from Reims."
+            },
+            {
+              "source_id": "french-dioceses-b-batch4:toulouse-1490-rosalis",
+              "locus": "Rosalis canvas 22, f. Ir, left margin beside the First Sunday of Advent",
+              "claim": "The opening names the day and the office. There is no separate printed theme beside the heading."
+            },
+            {
+              "source_id": "french-dioceses-b-batch4:toulouse-1774-google",
+              "locus": "RA2-PA1, p. 1, left margin beside Dominica prima Adventus",
+              "claim": "The marginal heading Christi ultimus adventus expectandus directs attention to awaiting Christ’s final coming."
             }
           ]
         }
@@ -4117,9 +4159,34 @@
           "source_id": "france-2026-12:fontaine-1980",
           "locus": "pp. 142–143",
           "claim": "Gives the letter and says that the titles come from Reims."
+        },
+        {
+          "source_id": "french-dioceses-b-batch4:toulouse-1490-rosalis",
+          "locus": "Rosalis canvases 23–29, ff. Iv–IIIIv",
+          "claim": "Monday through Friday each have Isaiah and a Gospel. After Friday’s Gospel the Saturday rubric refers to the Marian Mass beginning Rorate celi. These passages fall on a handwritten leaf of uncertain date."
+        },
+        {
+          "source_id": "french-dioceses-b-batch4:toulouse-1774-google",
+          "locus": "Letter of 29 October 1772, printed p. 6, His majorum vestigiis",
+          "claim": "In the old Toulouse book each weekday of Advent except Saturday had its own Gospel. In other seasons there were three in some weeks and at least two in others. The new plan provides at least three in every week."
+        },
+        {
+          "source_id": "french-dioceses-b-batch4:toulouse-1774-google",
+          "locus": "RA2-PA3–RA2-PA5, pp. 3–5, through the heading for the Second Sunday",
+          "claim": "Monday, Wednesday and Friday have paired readings. Page 3 allows a displaced weekday Gospel to take the place of John at the end of Mass."
+        },
+        {
+          "source_id": "french-dioceses-b-batch4:toulouse-1490-rosalis",
+          "locus": "Rosalis canvas 22, f. Ir, left margin beside the First Sunday of Advent",
+          "claim": "The opening names the day and the office. There is no separate printed theme beside the heading."
+        },
+        {
+          "source_id": "french-dioceses-b-batch4:toulouse-1774-google",
+          "locus": "RA2-PA1, p. 1, left margin beside Dominica prima Adventus",
+          "claim": "The marginal heading Christi ultimus adventus expectandus directs attention to awaiting Christ’s final coming."
         }
       ],
-      "limitations": "The letter is dated 1772, the title page 1774.",
+      "limitations": "The 1772 letter describes an older book without identifying a particular copy or edition. The observations from the first week of Advent cannot establish the schedule for the entire year in 1490. The printed headings were compared at the first Sunday. The link to Reims rests on Fontaine’s account.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,

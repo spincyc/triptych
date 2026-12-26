@@ -26335,6 +26335,87 @@ pin = "b579700046ad"
 transition = "sources-of-1970:paris-books-end-step"
 change = 0
 
+[[changes]]
+use = "paris"
+part = "chant"
+state = "replaced"
+says = "On Holy Thursday the entrance chant about the Cross gives way to a passage from Hebrews about the Son learning obedience through suffering."
+pin = "fffe304561b1"
+transition = "french-local-round2:paris-1685-to-1738"
+change = 1
+
+[[changes]]
+use = "paris"
+part = "collect"
+state = "replaced"
+says = "The Holy Thursday collect once recalled Judas and the thief on the cross. It now asks us to follow Christ’s example of humility."
+pin = "44fc7a0ae657"
+transition = "french-local-round2:paris-1685-to-1738"
+change = 2
+
+[[changes]]
+use = "paris"
+part = "chant"
+state = "replaced"
+says = "The Holy Thursday Gradual changes from Christ’s obedience unto death to his compassion for our weakness."
+pin = "e9eddc183dab"
+transition = "french-local-round2:paris-1685-to-1738"
+change = 3
+
+[[changes]]
+use = "paris"
+part = "chant"
+state = "replaced"
+says = "At the Holy Thursday Offertory the words of Jesus about eating the Passover give way to Paul’s words about Christ offering himself for us."
+pin = "ff701b59b5d2"
+transition = "french-local-round2:paris-1685-to-1738"
+change = 4
+
+[[changes]]
+use = "paris"
+part = "preface"
+state = "replaced"
+says = "After the same prayer over the offerings the priest turns to a preface for Holy Thursday in place of the Preface of the Cross."
+pin = "6b44726887c6"
+transition = "french-local-round2:paris-1685-to-1738"
+change = 5
+
+[[changes]]
+use = "paris"
+part = "order"
+state = "rubric"
+says = "On Holy Thursday the bells give the last signal for Vespers at the start of the Lord’s Prayer, earlier than before. At the cathedral the signal still comes at the last Agnus Dei."
+pin = "eaf3cf720d7c"
+transition = "french-local-round2:paris-1685-to-1738"
+change = 6
+
+[[changes]]
+use = "paris"
+part = "chant"
+state = "replaced"
+says = "The Holy Thursday Communion chant now gives Christ’s words about the Passover, sung at the Offertory in 1685. They take the place of the account of the washing of feet."
+pin = "2247ba208a05"
+transition = "french-local-round2:paris-1685-to-1738"
+change = 7
+
+[[changes]]
+use = "paris"
+part = "order"
+state = "rubric"
+says = "After Communion on Holy Thursday the procession takes the longer way to the altar of repose. The celebrant takes the shorter way back to the choir."
+pin = "bd75274751f2"
+transition = "french-local-round2:paris-1685-to-1738"
+change = 8
+
+[[changes]]
+use = "paris"
+part = "post"
+state = "replaced"
+says = "On Holy Thursday the prayer after Communion now calls Christ both priest and victim. The older prayer asked that what we celebrate in this mortal life might be ours in immortality."
+pin = "922ad3673e90"
+transition = "french-local-round2:paris-1685-to-1738"
+change = 9
+
 # ============================================================================
 # How the Roman Missal came to be
 # ============================================================================
@@ -28598,7 +28679,7 @@ called = "the Mass of the French dioceses"
 group = "Dioceses and countries"
 about = "For centuries nearly every French diocese had a Missal of its own. After 1570 some took the Roman one. In the eighteenth century most had new Missals again, many of them after that of Paris. Between 1839 and 1875 they went over to Rome, though Lyon kept its old ceremonies."
 open = "1736.canon"
-traditions = ["france-2026-12:dioceses", "france-2026-12:coutances", "france-2026-12:orleans", "france-2026-12:poitiers", "french-dioceses-b-batch4:meaux", "french-dioceses-b-batch4:nimes", "french-dioceses-b-batch4:rennes", "french-dioceses-b-batch4:saint-papoul", "french-dioceses-b-batch4:sees", "french-dioceses-b-batch4:soissons", "french-dioceses-b-batch4:toulouse", "french-dioceses-b-batch4:tours", "french-dioceses-b-batch4:troyes", "french-dioceses-b-batch4:vienne", "french-local-round2-bourges", "french-local-round2-langres", "french-local-round2-reims", "french-local-round2-rouen", "french-local-round2-sens", "historic-amiens-use", "historic-angers-use", "historic-autun-use", "historic-auxerre-use", "historic-besancon-use", "historic-bordeaux-use", "historic-toul-use", "french-local-round2-cambrai", "french-local-round2-laon", "french-dioceses-b-batch4:saint-pol-de-leon"]
+traditions = ["france-2026-12:dioceses", "france-2026-12:coutances", "france-2026-12:orleans", "france-2026-12:poitiers", "french-dioceses-b-batch4:meaux", "french-dioceses-b-batch4:nimes", "french-dioceses-b-batch4:rennes", "french-dioceses-b-batch4:saint-papoul", "french-dioceses-b-batch4:sees", "french-dioceses-b-batch4:soissons", "french-dioceses-b-batch4:toulouse", "french-dioceses-b-batch4:tours", "french-dioceses-b-batch4:troyes", "french-dioceses-b-batch4:vienne", "french-local-round2-bourges", "french-local-round2-langres", "french-local-round2-reims", "french-local-round2-rouen", "french-local-round2-sens", "historic-amiens-use", "historic-angers-use", "historic-autun-use", "historic-auxerre-use", "historic-besancon-use", "historic-bordeaux-use", "historic-toul-use", "french-local-round2-cambrai", "french-local-round2-laon", "french-dioceses-b-batch4:saint-pol-de-leon", "historic-le-puy-en-velay-use", "historic-evreux-use"]
 
 [[uses.parts]]
 id = "opening"
@@ -28608,6 +28689,13 @@ group = "Opening"
 [[uses.parts]]
 id = "gloria"
 name = "Kyrie and Gloria"
+group = "Opening"
+
+[[uses.parts]]
+id = "collect"
+name = "Collect"
+original = "Oratio"
+lang = "la"
 group = "Opening"
 
 [[uses.parts]]
@@ -28628,6 +28716,13 @@ name = "Prayers over the bread and wine"
 original = "Offertorium"
 lang = "la"
 group = "Offering"
+
+[[uses.parts]]
+id = "preface"
+name = "Preface"
+original = "Praefatio"
+lang = "la"
+group = "Eucharistic Prayer"
 
 [[uses.parts]]
 id = "canon"
@@ -28654,6 +28749,13 @@ group = "Communion"
 id = "communion"
 name = "Communion"
 original = "Communio"
+lang = "la"
+group = "Communion"
+
+[[uses.parts]]
+id = "post"
+name = "Prayer after Communion"
+original = "Postcommunio"
 lang = "la"
 group = "Communion"
 
@@ -29760,8 +29862,8 @@ change = 0
 use = "france"
 part = "readings"
 state = "added"
-says = "At Toulouse three weekdays, not two, now have a Gospel of their own. If it cannot be read at Mass, the priest may read it afterwards."
-pin = "90a98078a93b"
+says = "At Toulouse the new plan assigns a Gospel to Monday, Wednesday and Friday in every week. A feast can displace the reading to the end of Mass."
+pin = "b20c1379974e"
 transition = "france-2026-12:toulouse-1490-to-1774"
 change = 0
 
@@ -29769,8 +29871,8 @@ change = 0
 use = "france"
 part = "texts"
 state = "added"
-says = "The Missal of Toulouse prints beside each Mass what it wants to teach. It takes these titles from the Missal of Reims of 1770."
-pin = "a39b7d1efe81"
+says = "The Missal of Toulouse prints a theme beside the First Sunday of Advent. The reader is to await Christ’s final coming."
+pin = "cfe185a4770b"
 transition = "france-2026-12:toulouse-1490-to-1774"
 change = 1
 
@@ -30046,6 +30148,369 @@ says = "The commemoration of the dead drops a separate mention of all the faithf
 pin = "70ed80a7891c"
 transition = "french-local-round2-cambrai:1496-to-1507-canon"
 change = 2
+
+[[events]]
+use = "france"
+id = "1718-rouen"
+title = "A traveller at Rouen"
+stages = ["french-local-round2:rouen-1718"]
+
+[[events]]
+use = "france"
+id = "soissons-1851"
+title = "Soissons sets a date for the Roman liturgy"
+stages = ["french-dioceses-b-batch4:soissons-1851"]
+
+[[events]]
+use = "france"
+id = "soissons-1852"
+title = "Soissons postpones the change until Advent"
+stages = ["french-dioceses-b-batch4:soissons-1852"]
+
+[[events]]
+use = "france"
+id = "soissons-1855"
+title = "Soissons forbids French hymns at High Mass"
+stages = ["french-dioceses-b-batch4:soissons-1855"]
+
+[[events]]
+use = "france"
+id = "soissons-1856"
+title = "The organ at solemn Mass in Soissons"
+stages = ["french-dioceses-b-batch4:soissons-1856"]
+
+[[events]]
+use = "france"
+id = "soissons-1860"
+title = "What the cathedral choir and parishes sang in Soissons"
+stages = ["french-dioceses-b-batch4:soissons-1860"]
+
+[[events]]
+use = "france"
+id = "le-puy-1543"
+title = "1543 Le Puy diocesan missal"
+stages = ["french-dioceses-a-batch4:le-puy-1543"]
+
+[[events]]
+use = "france"
+id = "le-puy-1858"
+title = "Le Puy requires the Roman Missal with a diocesan supplement"
+stages = ["french-dioceses-a-batch4:le-puy-1858"]
+
+[[events]]
+use = "france"
+id = "autun-1530"
+title = "1530 Autun missal (Paris, Jean Petit and Jean Kaerbriand)"
+stages = ["french-dioceses-a-batch4:autun-1530"]
+
+[[events]]
+use = "france"
+id = "evreux-1857"
+title = "The first deadline for the Roman books at Évreux"
+stages = ["french-dioceses-a-batch4:evreux-1857"]
+
+[[events]]
+use = "france"
+id = "evreux-1858"
+title = "The deadline at Évreux moves to August"
+stages = ["french-dioceses-a-batch4:evreux-1858"]
+
+[[changes]]
+use = "france"
+part = "canon"
+state = "reworded"
+says = "The local Missal names the king. In the decree printed with the new diocesan rules the emperor is named after the pope and bishop."
+pin = "db5bf653966e"
+transition = "french-dioceses-a-batch4:le-puy-1543-to-1858"
+change = 0
+
+[[changes]]
+use = "france"
+part = "book"
+state = "rubric"
+says = "From the first Sunday of Advent 1858 the bishop requires the Roman Missal with the supplement for Le Puy."
+pin = "f5b11ff6ef7e"
+transition = "french-dioceses-a-batch4:le-puy-1543-to-1858"
+change = 1
+
+[[changes]]
+use = "france"
+part = "canon"
+state = "rubric"
+says = "At Supplices te rogamus the priest now joins his hands. The 1495 missal calls for crossed hands, and Moléon reports the same direction in 1516."
+pin = "7f8e2ae9f866"
+transition = "french-local-round2:rouen-1495-to-1718"
+change = 0
+
+[[changes]]
+use = "france"
+part = "communion"
+state = "rubric"
+says = "The Rouen missal of 1495 allows those who wish to receive Communion on Good Friday. Moléon says that giving Communion to clergy and people that day had ceased."
+pin = "9735f762ec9d"
+transition = "french-local-round2:rouen-1495-to-1718"
+change = 1
+
+[[changes]]
+use = "france"
+part = "texts"
+state = "rubric"
+says = "Rouen has given up repeating the Easter Mass at Sunday High Mass before Ascension. In 1495 the third Sunday after Easter had Jubilate Deo at the morning Mass and Resurrexi at High Mass."
+pin = "91610aecc57f"
+transition = "french-local-round2:rouen-1495-to-1718"
+change = 2
+
+[[changes]]
+use = "france"
+part = "communion"
+state = "rubric"
+says = "At Autun the later missal prints “Grant them rest” at the Agnus Dei for the dead. Both books direct the priest to omit the kiss of peace at Mass for the dead."
+pin = "568353690ee7"
+transition = "french-dioceses-a-batch4:autun-1493-to-1530"
+change = 0
+
+[[changes]]
+use = "france"
+part = "communion"
+state = "added"
+says = "After the prayer for the departed the Autun missal of 1530 gives two further prayers of thanks for Communion. In 1493 the vigil of St Andrew follows directly."
+pin = "1102076c4e57"
+transition = "french-dioceses-a-batch4:autun-1493-to-1530"
+change = 1
+
+[[changes]]
+use = "france"
+part = "feasts"
+state = "rubric"
+says = "On St Andrew’s day the Autun missal of 1530 marks the Creed after the Gospel of the calling of the fishermen."
+pin = "61e02b19ca94"
+transition = "french-dioceses-a-batch4:autun-1493-to-1530"
+change = 2
+
+[[changes]]
+use = "france"
+part = "feasts"
+state = "rubric"
+says = "On St Andrew’s day at Autun the 1530 printing identifies the Preface of the Apostles by its opening words after the secret."
+pin = "899d86ab629c"
+transition = "french-dioceses-a-batch4:autun-1493-to-1530"
+change = 3
+
+[[changes]]
+use = "france"
+part = "texts"
+state = "reworded"
+says = "The Introit of the First Sunday of Advent adds “Domine” after “Ad te”."
+pin = "c0069d217f3e"
+transition = "french-dioceses-b-batch4:toulouse-1490-to-1774-advent"
+change = 0
+
+[[changes]]
+use = "france"
+part = "collect"
+state = "reworded"
+says = "In the collect for the First Sunday of Advent the priest adds “we ask you” after “stir up”."
+pin = "779db12b2e06"
+transition = "french-dioceses-b-batch4:toulouse-1490-to-1774-advent"
+change = 1
+
+[[changes]]
+use = "france"
+part = "readings"
+state = "reworded"
+says = "The Sunday Epistle now includes the final warning of Romans 13 as well as the call to put on Christ."
+pin = "bc8733bf6204"
+transition = "french-dioceses-b-batch4:toulouse-1490-to-1774-advent"
+change = 2
+
+[[changes]]
+use = "france"
+part = "texts"
+state = "replaced"
+says = "The chants before the Gospel now announce the saviour’s coming and call the people to raise their heads."
+pin = "093d834599f6"
+transition = "french-dioceses-b-batch4:toulouse-1490-to-1774-advent"
+change = 3
+
+[[changes]]
+use = "france"
+part = "texts"
+state = "removed"
+says = "The sequence about Gabriel’s mission to Mary drops out of the first Sunday’s Mass."
+pin = "81e037a1d6fa"
+transition = "french-dioceses-b-batch4:toulouse-1490-to-1774-advent"
+change = 4
+
+[[changes]]
+use = "france"
+part = "readings"
+state = "reworded"
+says = "The First Sunday Gospel adds Luke 21.34–36, ending with the call to watch and pray."
+pin = "1d794936f54b"
+transition = "french-dioceses-b-batch4:toulouse-1490-to-1774-advent"
+change = 5
+
+[[changes]]
+use = "france"
+part = "texts"
+state = "replaced"
+says = "The offertory chant now calls God’s holy ones together for his coming."
+pin = "de7bc34a128a"
+transition = "french-dioceses-b-batch4:toulouse-1490-to-1774-advent"
+change = 6
+
+[[changes]]
+use = "france"
+part = "offertory"
+state = "replaced"
+says = "The Secret asks that receiving the gifts may cleanse the faithful of sin as they await Christ. The book attributes the prayer to Paris."
+pin = "5765c0f9d833"
+transition = "french-dioceses-b-batch4:toulouse-1490-to-1774-advent"
+change = 7
+
+[[changes]]
+use = "france"
+part = "preface"
+state = "rubric"
+says = "The Advent Preface is prescribed through Christmas Eve, including on feasts that have no Preface of their own."
+pin = "056c4d5c1e94"
+transition = "french-dioceses-b-batch4:toulouse-1490-to-1774-advent"
+change = 8
+
+[[changes]]
+use = "france"
+part = "communion"
+state = "replaced"
+says = "At Communion the promise of the land’s fruit gives way to praise of the Lord as judge, lawgiver and king."
+pin = "61848e0f3d0c"
+transition = "french-dioceses-b-batch4:toulouse-1490-to-1774-advent"
+change = 9
+
+[[changes]]
+use = "france"
+part = "post"
+state = "replaced"
+says = "After Communion the priest asks that those rejoicing in Christ’s birth may receive eternal life when he comes again."
+pin = "7eff8cd83ac4"
+transition = "french-dioceses-b-batch4:toulouse-1490-to-1774-advent"
+change = 10
+
+[[changes]]
+use = "france"
+part = "readings"
+state = "replaced"
+says = "Monday now pairs 2 Peter with the end of Mark 13. The earlier Mass paired Isaiah with the warning about false prophets."
+pin = "83d437c288a7"
+transition = "french-dioceses-b-batch4:toulouse-1490-to-1774-advent"
+change = 11
+
+[[changes]]
+use = "france"
+part = "readings"
+state = "replaced"
+says = "Wednesday now pairs 2 Peter with Jesus’ words about the days of Noah in Luke 17."
+pin = "f9347298b8de"
+transition = "french-dioceses-b-batch4:toulouse-1490-to-1774-advent"
+change = 12
+
+[[changes]]
+use = "france"
+part = "readings"
+state = "replaced"
+says = "Friday pairs James with the continuation of Wednesday’s Gospel, beginning with the days of Lot."
+pin = "e9704f66b624"
+transition = "french-dioceses-b-batch4:toulouse-1490-to-1774-advent"
+change = 13
+
+[[changes]]
+use = "france"
+part = "readings"
+state = "removed"
+says = "Tuesday and Thursday lose their separate readings in the first week of Advent."
+pin = "69fcb944c759"
+transition = "french-dioceses-b-batch4:toulouse-1490-to-1774-advent"
+change = 14
+
+[[changes]]
+use = "france"
+part = "end"
+state = "rubric"
+says = "When a feast displaces a Monday, Wednesday or Friday reading, the priest may read the weekday Gospel in place of John at the end of Mass."
+pin = "28c77175d12b"
+transition = "french-dioceses-b-batch4:toulouse-1490-to-1774-advent"
+change = 15
+
+[[changes]]
+use = "france"
+part = "book"
+state = "rubric"
+says = "On 27 December 1851 the bishop of Soissons sets 6 June 1852 as the date for exclusive use of the Roman liturgy."
+pin = "665fcf5b6192"
+transition = "french-dioceses-b-batch4:soissons-1745-1851"
+change = 0
+
+[[changes]]
+use = "france"
+part = "book"
+state = "rubric"
+says = "On 13 April the bishop postpones the change in Soissons from June to the first Sunday of Advent 1852. The printers need more time for the diocesan Proper."
+pin = "b97e016a3535"
+transition = "french-dioceses-b-batch4:soissons-1851-1852"
+change = 0
+
+[[changes]]
+use = "france"
+part = "gloria"
+state = "rubric"
+says = "In 1745 the cathedral at Soissons excludes the organ at the Gloria. The later directions for solemn Mass provide for organ and choir to alternate."
+pin = "5ba681f0bcc7"
+transition = "french-dioceses-b-batch4:soissons-1745-1856"
+change = 0
+
+[[changes]]
+use = "france"
+part = "raising"
+state = "rubric"
+says = "At the elevation in Soissons the organ may play softly if the choir does not sing O salutaris. The earlier general rule had the choir sing the stanza without its doxology."
+pin = "dce91f0e7bd5"
+transition = "french-dioceses-b-batch4:soissons-1745-1856"
+change = 1
+
+[[changes]]
+use = "france"
+part = "texts"
+state = "rubric"
+says = "Some Soissons parishes omit the Gradual even when the organ may not replace the singers, reports Octave Poix."
+pin = "caa49faebaf7"
+transition = "french-dioceses-b-batch4:soissons-1745-1860"
+change = 0
+
+[[changes]]
+use = "france"
+part = "texts"
+state = "rubric"
+says = "The Soissons synod forbids hymns in French at High Mass. Poix still reports them at some liturgical services without specifying which ones."
+pin = "ac376e1765db"
+transition = "french-dioceses-b-batch4:soissons-1855-1860"
+change = 0
+
+[[changes]]
+use = "france"
+part = "gloria"
+state = "rubric"
+says = "At Soissons cathedral children of the choir sing the Kyrie, Gloria, Sanctus and Agnus Dei in four-part counterpoint with adult singers, chiefly on feast days."
+pin = "99cd7505f853"
+transition = "french-dioceses-b-batch4:soissons-1856-1860"
+change = 0
+
+[[changes]]
+use = "france"
+part = "book"
+state = "rubric"
+says = "At Évreux the deadline for the Roman liturgy moved from Trinity Sunday, 30 May 1858, to 29 August."
+pin = "bb57258f95f2"
+transition = "french-dioceses-a-batch4:evreux-may-to-august"
+change = 0
 
 # ============================================================================
 # Germany and its neighbours
@@ -34509,6 +34974,27 @@ says = "On Good Friday no priest of Saint-Omer may hold the service twice, not e
 pin = "579853e188b8"
 transition = "low-countries-2026-12:saint-omer-1583-to-saint-omer-1640"
 change = 1
+
+[[events]]
+use = "low-countries"
+id = "arras-paris-1810"
+title = "The Paris books at Arras"
+stages = ["french-dioceses-a-batch4:arras-paris-1810"]
+
+[[events]]
+use = "low-countries"
+id = "arras-1851-roman"
+title = "The return to the Roman Missal at Arras"
+stages = ["french-dioceses-a-batch4:arras-1851-roman"]
+
+[[changes]]
+use = "low-countries"
+part = "book"
+state = "rubric"
+says = "At Arras the Roman Missal replaces the Paris Missal. The cathedral returns at Christmas 1851 and Bishop Parisis sets Easter 1852 as the deadline for the diocese."
+pin = "b50836ba4dbb"
+transition = "french-dioceses-a-batch4:arras-paris-to-roman"
+change = 0
 
 # ============================================================================
 # Basel, Chur, Lausanne and Geneva
@@ -48499,14 +48985,14 @@ steps = [
 [[stories]]
 id = "weekday-readings-france"
 title = "Wednesday and Friday have their own readings"
-one_sentence = "Old French Missals gave Wednesdays and Fridays an Epistle and a Gospel of their own; dioceses that took the Roman Missal lost them, and the new Missals brought them back."
-certainty = "Fontaine shows the return in most of the new Missals. The readings of 1490 are described by Salvan. The lists of readings were not compared with one another."
+one_sentence = "Several French Missals give Wednesdays and Fridays their own readings. The number of weekdays varies with the book and season."
+certainty = "For Toulouse, compare the first week of Advent in the early copy with the 1774 book. The letter of 1772 describes the older schedule without identifying the edition."
 steps = [
   { at = "france/1490.readings" },
   { at = "paris/1685.readings", says = "Wednesdays and Fridays have" },
   { at = "france/1696.readings" },
   { at = "france/1715.readings" },
-  { at = "france/1774.readings" },
+  { at = "france/1774.readings", says = "At Toulouse the new plan" },
 ]
 
 [[stories]]
@@ -48519,7 +49005,7 @@ steps = [
   { at = "france/1750.texts" },
   { at = "france/1766.texts" },
   { at = "france/1767.texts", says = "Poitiers prints a list" },
-  { at = "france/1774.texts" },
+  { at = "france/1774.texts", says = "The Missal of Toulouse prints" },
   { at = "france/1831.texts" },
 ]
 
