@@ -1570,13 +1570,13 @@ static-hosting limits:
   - Tracked Git files: warn >= 25 MB, fail >= 45 MB (zero exceptions;
     `scripts/check_tracked_file_sizes.py`, wired into `make check-document-schemas`
     and `.github/workflows/repository-hygiene.yml`).
-  - GitHub Pages site (`release/pages-budget.toml`, shared by
-    `tools/public-alpha verify --deployment-target github-pages` and
-    `.github/scripts/check-pages-artifact-budget.py` before upload):
-    uncompressed warn >= 650 MB / fail >= 850 MB; compressed `tar.gz` warn >=
-    400 MB / fail >= 600 MB; file count warn >= 12,000 / fail >= 20,000; single
-    file warn >= 10 MB / fail >= 20 MB; `PUBLICATION-MANIFEST.json` and
-    `SHA256SUMS` < 5 MB each.
+  - Both `tools/public-alpha verify --deployment-target github-pages` and
+    `.github/scripts/check-pages-artifact-budget.py` check the GitHub Pages
+    site against `release/pages-budget.toml` before upload.
+    The uncompressed site warns at 650 MB and fails at 900 MB. The compressed
+    `tar.gz` warns at 400 MB and fails at 600 MB. File count warns at 12,000
+    and fails at 20,000. A single file warns at 10 MB and fails at 20 MB.
+    `PUBLICATION-MANIFEST.json` and `SHA256SUMS` must each be under 5 MB.
   - Commentary search (`scripts/_catena_search.py`, asserted by the build and by
     `tools/public-alpha`): 290 files and 28 MB.
 
@@ -1591,8 +1591,8 @@ static-hosting limits:
     | With the texts added since, on 2026-12-24 | 11,746 | 838.6 MB | about 557 MB |
 
     The last row is the first with the commentary and Source Library data of that
-    day in place of the old. It leaves 11 MB under the uncompressed limit, which is
-    the site limit nearest to being met.
+    day in place of the old. The uncompressed site was then about 11 MB below
+    the limit in force on 24 December.
 
     Search is 24.9 MB of it, for 62,227 documents, about 0.4 KB each. Its own limit
     of 28 MB leaves room for about 7,500 more.

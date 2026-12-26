@@ -332,14 +332,14 @@ class PublicAlphaPacksTest(unittest.TestCase):
         self.tool.validate_deployment_target(
             auth, "github-pages",
             topology={
-                **{f"f{i}.bin": fake_stat(10_000_000) for i in range(84)},
+                **{f"f{i}.bin": fake_stat(10_000_000) for i in range(89)},
                 "tail.bin": fake_stat(9_999_999),
             },
         )
         with self.assertRaisesRegex(self.tool.ReleaseError, "uncompressed site size"):
             self.tool.validate_deployment_target(
                 auth, "github-pages",
-                topology={f"f{i}.bin": fake_stat(10_000_000) for i in range(85)},
+                topology={f"f{i}.bin": fake_stat(10_000_000) for i in range(90)},
             )
         with self.assertRaisesRegex(self.tool.ReleaseError, "site file count"):
             self.tool.validate_deployment_target(
@@ -386,10 +386,10 @@ class PublicAlphaPacksTest(unittest.TestCase):
         summary = budget.format_summary_markdown(metrics, warnings, errors)
         self.assertIn("Compressed tar.gz", summary)
 
-        warnings, errors = budget.evaluate_budget(dict(metrics, total_bytes=849_999_999))
+        warnings, errors = budget.evaluate_budget(dict(metrics, total_bytes=899_999_999))
         self.assertTrue(any("uncompressed site size" in warning for warning in warnings))
         self.assertEqual(errors, [])
-        _, bad_uncompressed = budget.evaluate_budget(dict(metrics, total_bytes=850_000_000))
+        _, bad_uncompressed = budget.evaluate_budget(dict(metrics, total_bytes=900_000_000))
         self.assertTrue(any("uncompressed site size" in err for err in bad_uncompressed), bad_uncompressed)
 
         warnings, errors = budget.evaluate_budget(dict(metrics, tar_gz_bytes=599_999_999))

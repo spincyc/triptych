@@ -98,9 +98,11 @@ for 313 publications and 11,355 source files. Source validation reported
 zero schema errors across 571 documents and 945 outputs. The refreshed
 corpus and reader indexes passed verification against 251,947 files.
 The local site passed the content checks and all 13,676 file checksums
-matched. Both Pages checks rejected its size of 852,277,975 bytes against
-the 850,000,000-byte limit. No publication or limit was removed or changed
-to fit the budget.
+matched. Both Pages checks initially rejected the 852,277,975-byte site.
+On 26 December the maintainer raised the uncompressed limit from 850 MB
+to 900 MB. The existing site passed both size checks on remeasurement.
+Its compressed archive measured 583.50 MB against the unchanged 600 MB
+limit.
 
 Three source checks also failed on the same inputs from `origin/main`
 at `8b877f5662`. The containment inventory lacks the Gallican collection
