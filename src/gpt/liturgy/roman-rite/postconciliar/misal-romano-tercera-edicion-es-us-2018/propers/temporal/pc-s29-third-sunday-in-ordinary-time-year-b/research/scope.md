@@ -12,7 +12,7 @@ conserva las identificaciones de las seis piezas del Misal y de los ocho
 prefacios dominicales. Las dos [interpretaciones](interpretations.md)
 muestran cómo participa cada opción sin acumular cantos o prefacios.
 
-Se consultaron en el calendario estadounidense las pp. 5, 15–16 y 54,
+Se consultaron en el calendario estadounidense las pp. 5, 15–16 y 54–55,
 incluido el pasaje registrado de *Títulos litúrgicos*. Domingo verde en la
 tercera semana después del Bautismo del Señor. La memoria del 24 no
 desplaza el domingo. Se comprobó en [*Aperuit illis*, 3](https://www.vatican.va/content/francesco/es/motu_proprio/documents/papa-francesco-motu-proprio-20190930_aperuit-illis.html)
@@ -118,7 +118,7 @@ fragmento.
 | Sal 18 (19), 2 | 14 | El salmo pasa de los cielos a la ley y las faltas ocultas. Agustín I, 1-4, lee en los cielos la predicación de los evangelistas. |
 | Sal 24 (25), 4-9 | 25 | De la confianza inicial a la liberación de Israel. Agustín, 1 y 4-10, oye la voz de Cristo en nombre de la Iglesia. Belarmino I, p. 140, pide la gracia que mueve la voluntad a obedecer. Su 8 comienza en la segunda parte del 7 de Torres Amat y su 9 corresponde a 8. |
 | Sal 33 (34), 6 | 14 | El pobre invita a compartir el bien que ha probado. Agustín II, 10-12, contempla el acercamiento eucarístico en 6, antes de comentar el gusto en 9. Belarmino I, p. 204, continuación de su 5, entiende por acercamiento la mirada de fe. Al explicar el gusto, su 8 dice *insipientibus* y *proficientibus*. El 9 enlaza expresamente el comienzo, el progreso y la perfección con el acercamiento, el gusto y el temor filial. |
-| Sal 95 (96), 1. 6 | 12 | La tierra canta y espera al juez. Agustín 2 y 7 lee en el canto la edificación de la casa y en la confesión el comienzo de la hermosura. «Confesión» pertenece al texto que comenta, distinto del de Torres Amat en 6. |
+| Sal 95 (96), 1. 6 | 12 | La tierra canta y espera al juez. Agustín (1–2 y 7) imagina que sus oyentes esperaban oír hablar de piedras y cimientos. Lee en el canto la edificación de la casa y en la confesión el comienzo de la hermosura. «Confesión» pertenece al texto que comenta, distinto del de Torres Amat en 6. |
 | Sal 96 (97), 1. 4-10. 12 | 13 | El reinado del Señor, la caída de los ídolos, los ángeles y Sion, el odio al mal y el gozo final. Agustín 2-4, 8, 10-15 y 19. Entre las lecturas de la tierra devuelta figura la carne resucitada. En 13 propone a Cornelio para explicar el júbilo por la entrada de las naciones. |
 | Sal 101 (102), 16-17 | 16 | La plegaria que comienza con los días que se desvanecen termina en la permanencia de Dios. Agustín I, 16-18 distingue la edificación presente y la manifestación gloriosa. El comienzo de II recapitula la voz del pobre en Cristo y sus miembros. |
 | Sal 117 (118), 16-17 | 15 | Del cerco y el peligro de muerte a la entrada por las puertas de justicia. Agustín 11-12 aplica el levantamiento a los humildes y la supervivencia a la Iglesia perseguida. |

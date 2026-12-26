@@ -106,7 +106,7 @@ La pesca posterior a la Resurrección prueba para él que la nueva misión
 es compatible con volver a pescar. Esta secuencia es la solución de Beda
 a una dificultad entre evangelistas. Marcos por sí solo no la narra.
 
-San Gregorio Magno, al predicar sobre Mt 4 (*Homilías sobre los
+San Gregorio Magno, al comentar Mt 4 (*Homilías sobre los
 Evangelios* V, 1-2), pondera la prontitud de quienes aún no habían visto
 los milagros que podrían explicar su decisión. Beda invoca los signos
 anteriores a la prisión de Juan. Mantener distintos los argumentos evita

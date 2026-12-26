@@ -300,3 +300,7 @@ los inventarios, la comprobación independiente de las dependencias,
 la nueva conversión de las tres ediciones, las trece familias de datos
 del sitio y la validación conjunta de las autorizaciones. Este registro
 no acredita la publicación del sitio.
+
+## Revisión de diciembre, 2026-12-26
+
+El dictamen de esta revisión se conserva en `workflows/reviews/gpt-winter-handbooks-2026-12-26/guides/p29es.md`.
