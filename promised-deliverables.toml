@@ -9,80 +9,169 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "epen"
   criterion = "Research, write and independently review the 1962 Epiphany handbook in English, including every week and day, received prayers and the web edition."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/seasons/epiphany/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/seasons/epiphany/research/source-audit.md",
+    "src/gpt/liturgy/roman-rite/1962/seasons/epiphany/research/cold-review.md",
+    "src/gpt/liturgy/roman-rite/1962/seasons/epiphany/web-edition.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "epes"
   criterion = "Research, write and independently review the 1962 Epiphany handbook in U.S. Spanish, including every week and day, received prayers and the web edition."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/seasons/epiphany/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/seasons/epiphany/research/source-audit.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/seasons/epiphany/research/cold-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/seasons/epiphany/web-edition.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "oten"
   criterion = "Research, write and independently review the U.S. Ordinary Time handbook in English, including every week and day, received prayers and the web edition."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/main.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/research/source-audit.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/research/cold-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/web-edition.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "otes"
   criterion = "Research, write and independently review the U.S. Ordinary Time handbook in U.S. Spanish, including every week and day, received prayers and the web edition."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/main.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/research/source-audit.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/research/cold-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/web-edition.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "aeen"
   criterion = "Research, write and independently review the 1962 Time after Epiphany handbook in English, including every week and day, received prayers and the web edition."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/research/source-audit.md",
+    "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/research/cold-review.md",
+    "src/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany/web-edition.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "aees"
   criterion = "Research, write and independently review the 1962 Time after Epiphany handbook in U.S. Spanish, including every week and day, received prayers and the web edition."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/research/source-audit.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/research/cold-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/web-edition.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "sgen"
   criterion = "Research, write and independently review the 1962 Septuagesima handbook in English, including every week and day, received prayers and the web edition."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/seasons/septuagesima/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/seasons/septuagesima/research/source-audit.md",
+    "src/gpt/liturgy/roman-rite/1962/seasons/septuagesima/research/cold-review.md",
+    "src/gpt/liturgy/roman-rite/1962/seasons/septuagesima/web-edition.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "sges"
   criterion = "Research, write and independently review the 1962 Septuagesima handbook in U.S. Spanish, including every week and day, received prayers and the web edition."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/seasons/septuagesima/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/seasons/septuagesima/research/source-audit.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/seasons/septuagesima/research/cold-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/seasons/septuagesima/web-edition.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "tlen"
   criterion = "Research, write and independently review the 1962 Lent handbook in English, including every week and day, received prayers and the web edition."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/seasons/lent/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/seasons/lent/research/source-audit.md",
+    "src/gpt/liturgy/roman-rite/1962/seasons/lent/research/cold-review.md",
+    "src/gpt/liturgy/roman-rite/1962/seasons/lent/web-edition.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "tles"
   criterion = "Research, write and independently review the 1962 Lent handbook in U.S. Spanish, including every week and day, received prayers and the web edition."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/seasons/lent/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/seasons/lent/research/source-audit.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/seasons/lent/research/cold-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/seasons/lent/web-edition.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "plen"
   criterion = "Research, write and independently review the U.S. Lent handbook in English, including every week and day, received prayers and the web edition."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent/main.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent/research/source-audit.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent/research/cold-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/lent/web-edition.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "ples"
   criterion = "Research, write and independently review the U.S. Lent handbook in U.S. Spanish, including every week and day, received prayers and the web edition."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/main.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/research/source-audit.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/research/cold-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/web-edition.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "winter-corrections"
   criterion = "Review the proposed winter corrections against the sources, revise affected texts and check the resulting studies and companions."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "workflows/reviews/gpt-winter-handbooks-2026-12-26/readers.md",
+    "workflows/reviews/gpt-winter-handbooks-2026-12-26/guides/p09es.md",
+    "workflows/reviews/gpt-winter-handbooks-2026-12-26/guides/p29en.md",
+    "workflows/reviews/gpt-winter-handbooks-2026-12-26/guides/p29es.md",
+    "workflows/reviews/gpt-winter-handbooks-2026-12-26/guides/p30es.md",
+    "workflows/reviews/gpt-winter-handbooks-2026-12-26/guides/p31en.md",
+    "workflows/reviews/gpt-winter-handbooks-2026-12-26/guides/p31es.md",
+    "workflows/reviews/gpt-winter-handbooks-2026-12-26/guides/t10es.md",
+    "workflows/reviews/gpt-winter-handbooks-2026-12-26/guides/t12en.md",
+    "workflows/reviews/gpt-winter-handbooks-2026-12-26/guides/t18en.md",
+    "workflows/reviews/gpt-winter-handbooks-2026-12-26/guides/t18es.md",
+    "workflows/reviews/gpt-winter-handbooks-2026-12-26/guides/t19en.md",
+    "workflows/reviews/gpt-winter-handbooks-2026-12-26/guides/t19es.md",
+    "workflows/reviews/gpt-winter-handbooks-2026-12-26/guides/t20en.md",
+    "workflows/reviews/gpt-winter-handbooks-2026-12-26/guides/t20es.md",
+  ]
 
   [[deliverables.requirements]]
   id = "production"
@@ -114,8 +203,12 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "reinspection"
   criterion = "Reinspect the sixteen earlier study conversions and record how each differs from its historical receipt."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "workflows/reviews/gpt-winter-handbooks-2026-12-26/original-conversions.md",
+    "workflows/reviews/gpt-winter-handbooks-2026-12-26/readers.md",
+  ]
 
   [[deliverables.requirements]]
   id = "readers"

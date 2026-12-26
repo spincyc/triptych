@@ -33,12 +33,17 @@ accounts for all sixteen changed digests. The saved Vigil and Psalm 71
 chronology records now agree with the assembled text. The earlier reviews
 remain intact.
 
-The proposed fixes to the Gallican source record, Mass commentary worklist,
-Gemini inventory, Lectern comparison, reader table names and compression
-passed focused tests. The full checks await the twelve handbooks and the
-independent reviews. The review copies also address Gregory's fifth homily
-in both languages and the distinction between petition and prediction in
-the Spanish Sexagesima research.
+All twelve handbooks and the fourteen revised guide editions now have
+[independent reviews and Chromium inspection records](workflows/reviews/gpt-winter-handbooks-2026-12-26/readers.md).
+The two additional revisions concern the English Third Sunday and Spanish
+Sexagesima. Each catalog links to the reviewed books. The source library
+validated and the publication inventory now covers 325 GPT titles.
+
+The [maintenance record](workflows/reviews/gpt-winter-handbooks-2026-12-26/maintenance.md)
+covers the Gallican source record, Mass commentary worklist, Gemini
+inventory, Lectern comparison, table names and compression. The remaining
+checks concern the final index, the assembled site, the source and
+deployment checks, and the measured site budget.
 
 ## Local integration on 26 December 2026
 
