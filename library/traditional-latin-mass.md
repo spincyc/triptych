@@ -27,10 +27,10 @@ The 1962 Missal and Breviary are the books studied here. The Mass is also known 
 | --- | --- | --- | --- | --- |
 | **Advent**<br>First Vespers of the First Sunday of Advent | [Advent: Keeping Watch for Christ](../web/gpt/liturgy/roman-rite/1962/seasons/advent.html) | [Advent: A Primer for the Season of the Lord's Coming](../web/claude/liturgy/roman-rite/1962/seasons/advent.html) | [Keeping Advent: A Companion to the 1962 Roman Rite](../web/gemini/liturgy/roman-rite/1962/seasons/advent.html) | Mass, the Hours and daily prayer through Christmas Eve. |
 | **Christmas**<br>First Vespers of the Nativity | [Christmas: What the Shepherds Heard](../web/gpt/liturgy/roman-rite/1962/seasons/christmas.html) | [Christmas: A Primer for the Twelve Days of the Lord's Birth](../web/claude/liturgy/roman-rite/1962/seasons/christmas.html) | [Keeping Christmas: A Companion to the 1962 Roman Rite](../web/gemini/liturgy/roman-rite/1962/seasons/christmas.html) | The three Christmas Masses and the saints of the octave. |
-| **Epiphany**<br>First Vespers of Epiphany | Planned | Planned | Planned | The Magi, Christ’s baptism and the wedding at Cana. |
-| **Time after Epiphany**<br>January 14 | Planned | Planned | Planned | The Sunday Gospels before Septuagesima. |
-| **Septuagesima**<br>First Vespers of Septuagesima Sunday | Planned | Planned | Planned | Three Sundays of preparation for Lent. |
-| **Lent**<br>Matins of Ash Wednesday | Planned | Planned | Planned | The fast and preparation for baptism. |
+| **Epiphany**<br>First Vespers of Epiphany | [Epiphany: We Have Seen His Star](../web/gpt/liturgy/roman-rite/1962/seasons/epiphany.html) | Planned | Planned | The Magi, Christ’s baptism and the wedding at Cana. |
+| **Time after Epiphany**<br>January 14 | [Time after Epiphany: The Servants Knew](../web/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany.html) | Planned | Planned | The Sunday Gospels before Septuagesima. |
+| **Septuagesima**<br>First Vespers of Septuagesima Sunday | [Septuagesima: The Last Hour](../web/gpt/liturgy/roman-rite/1962/seasons/septuagesima.html) | Planned | Planned | Three Sundays of preparation for Lent. |
+| **Lent**<br>Matins of Ash Wednesday | [Lent: The Bread We Share](../web/gpt/liturgy/roman-rite/1962/seasons/lent.html) | Planned | Planned | The fast and preparation for baptism. |
 | **Passiontide**<br>First Vespers of Passion Sunday | Planned | Planned | Planned | The Passion, Holy Week and the Sacred Triduum. |
 | **Easter**<br>Mass of the Easter Vigil | Planned | Planned | Planned | Baptism, the octave and the appearances of the risen Christ. |
 | **Ascensiontide**<br>First Vespers of the Ascension | Planned | Planned | Planned | Christ’s return to the Father and the wait for Pentecost. |
