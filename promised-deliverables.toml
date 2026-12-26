@@ -6056,7 +6056,7 @@ state = "in_progress"
   evidence = ["scripts/lectern/surfaces/day.py", "scripts/lectern/surfaces/propers.py", "scripts/lectern/adapters/liturgy.js", "tools/tests/test_lectern.py"]
   check = "contains"
   path = "tools/tests/test_lectern.py"
-  needle = "def test_compare_is_the_pages_and_refuses_as_the_page_refuses"
+  needle = "def test_compare_is_the_pages_and_says_what_to_choose_first"
 
   [[deliverables.requirements]]
   id = "lectern-catena-omnia"
