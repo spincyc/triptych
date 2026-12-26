@@ -95,3 +95,7 @@ The source build and artifact gates passed at iteration 0. The build recorded co
 The manifest, live entrypoints, components, generation record and web declaration passed local checks. All three recipes converted successfully. The canonical conversion matched the reviewed Markdown byte for byte, SHA-256 `040e2a3efd8a3223d84b848eacc4cfe5c5f9e03b0d01a9bf2c4090622d3ff4fb`. Only that study has a web inspection. The synthesis and homily readers have converter checks only.
 
 The three local release decisions use `alpha` under `perpetual-public-repository-2026`. Both catalog previews matched the proposed single marker and the three Year B links in the ChatGPT cell of the Third Sunday in Ordinary Time. At this handoff, the coordinator still owns the full evidence and review checks, shared catalog and inventories, reader discovery and leaf check, thirteen browser-data families, scoped release refresh and terminal gates. No print edition or deployment was part of this installation.
+
+## December revision, 2026-12-26
+
+The separate review of this revision is in `workflows/reviews/gpt-winter-handbooks-2026-12-26/guides/p29en.md`.
