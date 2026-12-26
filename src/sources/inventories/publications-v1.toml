@@ -1,11 +1,11 @@
 inventory_schema = 1
 record_type = "publication-source-inventory"
 provider = "gpt"
-audited_on = "2026-12-24"
+audited_on = "2026-12-26"
 discovery_rule = "src/gpt/**/main.tex"
-publication_count = 307
-source_surface_file_count = 11019
-snapshot = "sha256:1b7e36d8de6061a42e4a4f9c1d298bdb7a8081645c7be5c0f1f4d0f386704067"
+publication_count = 313
+source_surface_file_count = 11153
+snapshot = "sha256:abf6c6c8c0557411ee77e3d745f44b48dd489199ae490aa6cd00f6c81384b021"
 
 [[owners]]
 id = "owner.articles.es-us.faith.four-last-things"
@@ -96,36 +96,6 @@ roots = ["src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-
 id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
 kind = "edition-proper-owner"
 roots = ["src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry", "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/shared", "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared", "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/shared"]
-
-[[owners]]
-id = "owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.12-baptism-of-the-lord"
-kind = "research-only-leaf"
-roots = ["src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
-
-[[owners]]
-id = "owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.19-sexagesima"
-kind = "research-only-leaf"
-roots = ["src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
-
-[[owners]]
-id = "owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.21-first-sunday-of-lent"
-kind = "research-only-leaf"
-roots = ["src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
-
-[[owners]]
-id = "owner.research.liturgy.roman-rite.1962.propers.temporal.21-first-sunday-of-lent"
-kind = "research-only-leaf"
-roots = ["src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
-
-[[owners]]
-id = "owner.research.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018.propers.temporal.pc-s11-first-sunday-of-lent-year-b"
-kind = "research-only-leaf"
-roots = ["src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
-
-[[owners]]
-id = "owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s11-first-sunday-of-lent-year-b"
-kind = "research-only-leaf"
-roots = ["src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[owners]]
 id = "owner.theology.es-us.mariology.shared"
@@ -1993,6 +1963,17 @@ id = "liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family"
 relationship = "local"
 
 [[documents]]
+id = "liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"
+main = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"
+relationship = "local"
+
+[[documents]]
 id = "liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany"
 main = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/main.tex"
 publication_kind = "canonical"
@@ -2015,6 +1996,17 @@ id = "liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima"
 relationship = "local"
 
 [[documents]]
+id = "liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"
+main = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"
+relationship = "local"
+
+[[documents]]
 id = "liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima"
 main = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/main.tex"
 publication_kind = "canonical"
@@ -2023,6 +2015,17 @@ inventory_state = "sources-categorized"
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"
+main = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"
 relationship = "local"
 
 [[documents]]
@@ -2268,6 +2271,17 @@ inventory_state = "sources-categorized"
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "liturgy/roman-rite/1962/propers/temporal/20-quinquagesima"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"
+main = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"
 relationship = "local"
 
 [[documents]]
@@ -2998,6 +3012,20 @@ id = "owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-
 relationship = "source-owner"
 
 [[documents]]
+id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"
+main = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/main.tex"
+publication_kind = "proper-instance"
+source_mode = "mixed"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"
+relationship = "source-owner"
+
+[[documents]]
 id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b"
 main = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/main.tex"
 publication_kind = "proper-instance"
@@ -3277,6 +3305,20 @@ inventory_state = "sources-categorized"
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "patristic", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"
+main = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/main.tex"
+publication_kind = "proper-instance"
+source_mode = "mixed"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"
 relationship = "local"
 [[documents.record_owners]]
 id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
@@ -22805,93 +22847,225 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/evaluations/blocking-findings-v1.toml"
-sha256 = "c3e2daf2e4f0655b44fc5fe18893e339e29fb80aa76f2cdb5c9aa84645773429"
+sha256 = "2746f4f7fcc57bb841e80d1d8aec6cf5a615c9a86e0fd9492f498b06096e2ab4"
 kind = "rendered-content"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.12-baptism-of-the-lord"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/generated/scriptural-date-location-page.tex"
+sha256 = "7e50619c34c1ba3fd83429750b1771033fca4ec75e4cc9f0749e7387761ba68d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/generated/scriptural-date-location.tex"
+sha256 = "1cb3707f8ec525a2e426a0898b62cfb3609e05335d1f84ad3009047efc8697bc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/homily.tex"
+sha256 = "d369f888884ea3cffad1553012511f810eabce363ed45ed1aad012dba9ee2036"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/main.tex"
+sha256 = "9c1f432b06591002672d4544eb8ed6b8fa4dbfb4a82e0d78fddb196b63a727d6"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/proper-components.toml"
+sha256 = "fbb2b0d78d373e63d468d094f986a3595f681acb643835f96b9959bc0aa17d12"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/propers/retrieved.txt"
 sha256 = "94c5fccdb2669548cc43687a4f097e415d8a294e59d6b2cbd641dca3ce1a93a5"
 kind = "local-evidence-payload"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.12-baptism-of-the-lord"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/propers/verified.md"
-sha256 = "eedf348dd43d828fa28cf9fa1dee7ed01662d2f4a3ff09be29a8e053e10e139b"
+sha256 = "36f79c1081efae1c90c124708ea32a8e1e17c841a88de0eb4c8158dfc04b38ba"
 kind = "proper-verification"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.12-baptism-of-the-lord"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/publication.toml"
+sha256 = "096d5489c4e378726a5c49ba8142c345b8047a966f91b10d10229b2c493d413e"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/chronology-annotations.tex"
-sha256 = "b383175967f7d4c1dd70c7e5da8a732402a39fb346ada8557d132877b2baa945"
+sha256 = "244d936e5310a253a52c0db369c046c2979dc32143a305d494ff01d06727e482"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.12-baptism-of-the-lord"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/chronology-profile-comparisons.toml"
 sha256 = "68562f18cd649d4a5185f08b1bd1f6390a7370cae8693767190c72779903acdb"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.12-baptism-of-the-lord"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/chronology-table.tex"
-sha256 = "442478ea19cc398d294e2729a18d09712b9e789ec7174efa41bd455c5de7621c"
+sha256 = "565ecd2cd12936503a23fe52cf9f9d1645cc1b3c325c4c56189e4993bf70d394"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.12-baptism-of-the-lord"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/chronology.toml"
-sha256 = "1e2abf7e4401abc20fa75e510b7ad3ec18c532e761e431b80d8e18eeee6a08c3"
+sha256 = "cc595c13c51983111a4e75f9c3c349313d43cb08cdfc4b04284864dc1ab53757"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.12-baptism-of-the-lord"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/context.md"
-sha256 = "f9c76ec226ecafeb97e9bac5e0973e5dcc0a74ffaeecc8283917553b1e76800f"
+sha256 = "ab63ffe7a773d095f31687311d36a72e759bc5d48ea1dbd579d693fb0080fd72"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.12-baptism-of-the-lord"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/interpretations.md"
-sha256 = "40e9467d3245c9c16c8dc4763a94a754b6b3873c3fe58930f8af28d17e306802"
+sha256 = "ed1d639ad9759d094cf01f77bd644deb723febde3ecc1254c7dedde916e41f06"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.12-baptism-of-the-lord"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/production-review.md"
+sha256 = "271959d09d7fd814d40228d8eddf22723b9c1fd0570c7f617566406cab058478"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/renderings.toml"
-sha256 = "98933375220b44000996d11f89ab272aa5162a81bee03de45212886934bdaa01"
+sha256 = "00a0bf6dbd2488c5da4b3061f2431021957e1018d997df7d59bac147b8ca790e"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.12-baptism-of-the-lord"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/review-dependencies.toml"
-sha256 = "471b409e0b8ee779c7d9d45249a5fc1be9f39e426ebedcb236e81321196fddcd"
+sha256 = "96d2eea21f68bad734366e07ffbfc3edc4c483cb61a04862d59fb0833f896367"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.12-baptism-of-the-lord"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/scope.md"
-sha256 = "e370128603f82bb0eb3ef1694e42efb60e27c6d5a4795ce3c687b8a28f93219d"
+sha256 = "6a1b744ad5e370330aa0ae4878beebe0ab4602e3d5c4976380d3040aebcb8c3a"
 kind = "research-scope"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.12-baptism-of-the-lord"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/source-bindings.toml"
-sha256 = "9eccd568c7631c90f0bbdc519d4b80f49771adca607c5484211547644bccc526"
+sha256 = "16fd7522fe38cdbf0712b7e2784fbac8ccbb9584cd892f921454a67cc0030ae9"
 kind = "source-binding"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.12-baptism-of-the-lord"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/source-dispositions.toml"
-sha256 = "9415af70a72601e6d03dfaeb981aaddce5c9c5120d92b9b4a9dea48ac21a9cd6"
+sha256 = "2e3a4831b9dfad497d10bc4332a30d039afcc9e19ec416fce76646d07996a35f"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.12-baptism-of-the-lord"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
 
 [[files]]
-path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/status.toml"
-sha256 = "7840afb0dcf783838eff561fbc3954dc036db274c242c79ce0ceac1c8b48ab3c"
-kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.12-baptism-of-the-lord"]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/00-opening.tex"
+sha256 = "b5f3a4483ccbcb3019096200c0bc4b704ebdfd86df168f620e863822f9d9fade"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/10-appointed-text.tex"
+sha256 = "5734071b8d157992ff54d555e288622402eb2676e3dd76f14addabe32babc3cc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/20-commentary.tex"
+sha256 = "fe1b4836d98e66e13738868bb9855e16b53e467fde4e8dd0366645b62e7ea37d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/30-recognition.tex"
+sha256 = "e712cba5efa19f7ade852ff0b7a6baece3d88552608377d9e4a1e1407e507a1b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/40-gifts.tex"
+sha256 = "3571a73080a170fe1aac39b0189073ad35a0c63ad9e875876f91473458c0e5e6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/50-comparison.tex"
+sha256 = "e02278ff7229a3dfe79b02f4d9737a83544bc62fbc52dfe7ed15ea5c5c6e7b50"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/90-apparatus.tex"
+sha256 = "c4263d86d7a57d7bcf95d03d1aeaa6d733cf199b04a5c4039924ac44e3854825"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/concise/01-inventory.tex"
+sha256 = "bc13d452254c4c0bfadd36d35813b8a6cf3e9029091a49255331c394fa1d9ab8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/concise/02-overview.tex"
+sha256 = "165e523236d8745f73435397b8f063be60f39b5430fe7cf4e7313c0825db4976"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/concise/04-themes.tex"
+sha256 = "9704b5efb9ca8f04526538acdcbaf6a0a0bfa8349eb37d2e2f93e83fe32cdd9c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/concise/10-commentary.tex"
+sha256 = "78192b0944432143cd134c3c92085278407fc3f85930ffe759f9b87a593358f2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/concise/90-apparatus.tex"
+sha256 = "4b036513657a8df8088b9313029bc93557da0dde8bb11086dc41293a69768bc8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/homily/10-body.tex"
+sha256 = "b8d0366544b737d3fede6ff265ebedbddb52e072df29ef892ae33862e32879de"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/homily/90-apparatus.tex"
+sha256 = "3f1d9756e332aaaccd5a5afad9639c5565ddb4e5b4bc6e25d61f1092d568909e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/synthesis.tex"
+sha256 = "19643e5e713c38cf74d3909f49692bbb882a2c536d35bbdaeaf7126365c98111"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/web-edition.toml"
+sha256 = "cf3ce75a08404e7dea6f40eb14c07033aef8a871ee08215372aa759bbbce668a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/evaluations/blocking-findings-v1.toml"
@@ -23759,87 +23933,219 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/evaluations/blocking-findings-v1.toml"
-sha256 = "eecb1f90c09f76ddd4760d0f81699371ff4d2591bfb7afae1a5a3c0ac5f66f96"
+sha256 = "a69afca4dd8c193288fb5b21b567ea9b98356b6e9e0e7cf16d4416d5683b1598"
 kind = "rendered-content"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.19-sexagesima"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/generated/scriptural-date-location-page.tex"
+sha256 = "eee8b7525c2923a30323b29b0646c34b553584e68ea7d55cb0c9d440adfde70a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/generated/scriptural-date-location.tex"
+sha256 = "483aaae7cf53bdbcb70834470b8ebd81005d00deaf595a97554fe1d7e9975851"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/homily.tex"
+sha256 = "b412bbb625cc2aed9ef939e72d51dc870e8356b27238aead22f2d128b45debd4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/main.tex"
+sha256 = "a4580523ea0663cd163edddc9944b03d254bc872e556b2918b6aee42c12dab5f"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/proper-components.toml"
+sha256 = "d0f7e70197e9977a804587ad54005cca5f413226c9e8d84d3960f6b51154463c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/propers/retrieved.txt"
 sha256 = "468240f235759351a656459b9d16d4de08aeb5c7348ba28b65c478bff0a4d706"
 kind = "local-evidence-payload"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.19-sexagesima"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/propers/verified.md"
-sha256 = "66c7ec33f6ee144917104e57bda473fe537e8aa486226ab94d492eb60a58caef"
+sha256 = "42e355eea824b0df2040ebe46442dbf81fc83ddcc5ca33984b71b9ae80221cdf"
 kind = "proper-verification"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.19-sexagesima"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/publication.toml"
+sha256 = "a6563ded279a6020bc2244fd3d9fccc791c116a53b71b125e1f1535cf60e9e69"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/chronology-annotations.tex"
 sha256 = "52b813945e1625d6c7df57ec30eb9c10571679f1023b74aa1387254ee19be70d"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.19-sexagesima"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/chronology-table.tex"
 sha256 = "2c910f8fd4df7ae661c8bf646beb2af898513277d4a371318d977a20d2aa3747"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.19-sexagesima"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/chronology.toml"
 sha256 = "bc6363b3b02d285f806b7297a42d4be600a3133b0335c0ef11e99294536ed7f9"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.19-sexagesima"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/context.md"
-sha256 = "0e8f8582ce38f37833b41385e0186f6671d6ef7dc22f833b859cb9c6bba4a95d"
+sha256 = "62da97cc0174c1bd306459dca1ae821a6894a27255452aad04e4b6276639938a"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.19-sexagesima"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/interpretations.md"
-sha256 = "d6ced09d812ce838b751401f318c78ebf2107d9b8ada9b0ec08b7c8302c898a8"
+sha256 = "763abcdcaa787f7053d8d364232757d87690ca45caab62eef641a05fc25db6db"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.19-sexagesima"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/production-review.md"
+sha256 = "55bff93805f56ccd61301efb657223b10fd7a83820e4fe10f6627444bf597a0a"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/renderings.toml"
-sha256 = "5b19fe6007c38db8f8623043b63010090bf7ba09278fbe830ae3965b99b95b89"
+sha256 = "c54ea2204beb537000fc0c62c63b34d46bb7346c4487cd37b85ea4cf7778a4d3"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.19-sexagesima"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/review-dependencies.toml"
-sha256 = "a98291d81d8a9a3998a35f773959c8b68a40204b23ef088de64bb7b2fb5f7280"
+sha256 = "41780cc9b91627964e9ccffa56a7fd158981f99682e4abd2ed148f850d01f228"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.19-sexagesima"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/scope.md"
-sha256 = "98e695fbc0af57a4ecc4b06168f0c94e4dcb449a6749a11945325530c68e97a9"
+sha256 = "f37bae9946460f829fcd1a9285e089cf0d1f02ee49653ce660c241864f67b43b"
 kind = "research-scope"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.19-sexagesima"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/source-bindings.toml"
-sha256 = "0b68e33a2790a2da37a02f6c93e0b4775b88d18be225a414a94283398fb85328"
+sha256 = "7afb2e3408adc94e3700691ffab4ee574dd082fa5f5a023682fa1d8521291189"
 kind = "source-binding"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.19-sexagesima"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/source-dispositions.toml"
-sha256 = "b83b53f2056263affe496a50285c7154580e1417d0327401ea91cd4b484ad910"
+sha256 = "9f3d8a9a37c87c6197b2c1d0c58b3cfc6ae538137192688f9611bcd514919073"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.19-sexagesima"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
 
 [[files]]
-path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/status.toml"
-sha256 = "b801d1cc96abef50b1c32a9f25ffa5c3b1de9adddbe0290025c0e2b17d996690"
-kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.19-sexagesima"]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/00-opening.tex"
+sha256 = "545659f77d5907e0ff4018df3365de18bc83af8f283e6912aa70f60052e575f3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/10-appointed-text.tex"
+sha256 = "0134a33a3e8dfb0c5c1debc80a44a809e14b901281bae2b638c46397c4bfe49b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/20-commentary.tex"
+sha256 = "94677d0c600a0ce89367c3825c0e14c38098820fa936a1fcf03214996aa4306a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/30-defense-in-weakness.tex"
+sha256 = "afb6947052b0e2b7b5fc0a6a964b6f4e8cae2b4aadbb864fb898d52aeb7128a7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/40-hearing-with-fruit.tex"
+sha256 = "e4f6b39d31a7ca4a31c0caa9b02bdc10b701c6a98aff6b3a475c0282127fd498"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/50-comparison.tex"
+sha256 = "8b737aafb51bb6f90d525b9fade121336c8feb6fef264eb70bf5c5001438f449"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/90-apparatus.tex"
+sha256 = "4302b605b1692db47b9838aa4681046e56f88ea98070aed747fa0ce3db730e1f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/concise/01-inventory.tex"
+sha256 = "7b10584cfa40ba44433d45fe6ebe88227dfd98a955f6044c24dfbbbf84fd32a0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/concise/02-overview.tex"
+sha256 = "d444811078f80c37d09b9e9a2672c306c5df76bd23c132e9f7eea6e678abe2fa"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/concise/04-themes.tex"
+sha256 = "7d6c37d3ba68cdf2d1b3d2d88075c9ee9a28f719f40ee0c351751cda5b060158"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/concise/10-commentary.tex"
+sha256 = "345e571d0333979027cc247a702f6b89bf140071074603e2b4863bfbfc22f454"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/concise/90-apparatus.tex"
+sha256 = "0272859ea17410db5650ecdb192346822fd5bbffd6516e05db7593995324a9c7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/homily/10-body.tex"
+sha256 = "d8390652072942be1ea70858c1c4ed439174b24cc46acb873d9965ff0486aa3c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/homily/90-apparatus.tex"
+sha256 = "b63a225f037a421747f27e3e8f12e73a69e4826337727ae1ce1cc819c8f8b9c3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/synthesis.tex"
+sha256 = "79f49d095f12ca8ed29da49b794717c65f0aeac67f628da9c9526dedff6d2f7b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/web-edition.toml"
+sha256 = "39ba52514a18e3dd3b41f84283b10fba35c3fa74815a15db32578d33f24f9c6d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/evaluations/blocking-findings-v1.toml"
@@ -24233,87 +24539,219 @@ owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/evaluations/blocking-findings-v1.toml"
-sha256 = "7f674a486ed0b7424b9c28aef8fbb37d276017d068f5ac39392b1cc296cf3678"
+sha256 = "5ce5ce34609a0435d1ee3aa07710e87e98acc9254770659529dd03a23b82ab62"
 kind = "rendered-content"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.21-first-sunday-of-lent"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/generated/scriptural-date-location-page.tex"
+sha256 = "3f9d7a9e3c14109d17357040cfff6cdc15a7aebeffd8c200d6c874cfb8bb58f3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/generated/scriptural-date-location.tex"
+sha256 = "581480fb9bb1cbb818d426ac38928e8b1a2637c3481921550104659142e774e4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/homily.tex"
+sha256 = "3bf27f326cf2bc63c45dc5d8efb9b6b919878eeab02e1f88a9968a71738f2a8c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/main.tex"
+sha256 = "b8c4c9ba61192cbcf96400dd24761421ce3569e67f7bd19e71b3e6c5760822d5"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/proper-components.toml"
+sha256 = "613515e2d9b67ae89291132944aac966ed4fb4fc0b565781f91b7abb64d839d6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/propers/retrieved.txt"
 sha256 = "1c3c94164652e644a8c3d36c1d4a2b32f21c4cedbcec8e9281af1d4e1385ac20"
 kind = "local-evidence-payload"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.21-first-sunday-of-lent"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/propers/verified.md"
-sha256 = "a222fae050efeb23ca74d5124c63891d683cbbce644bec71ac6d1bddc223b14d"
+sha256 = "69388e27947a11c6dac4d34a6fe83b22901f4d9ac7d32f486309ba5065eb6b49"
 kind = "proper-verification"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.21-first-sunday-of-lent"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/publication.toml"
+sha256 = "60607f80b821929ee8489e7dd5f8ba6afbcced20bd3ce941c09d30b6fc5e90a5"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/research/chronology-annotations.tex"
 sha256 = "7d75ce5561cc58e3b40d2332f68c3a8bd8061e115da718764c406a111c91d9b4"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.21-first-sunday-of-lent"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/research/chronology-table.tex"
 sha256 = "e6f4d755a605148732372a00aa69b835318f12e2c9c92b576d80df29f86aa023"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.21-first-sunday-of-lent"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/research/chronology.toml"
 sha256 = "554a9112163231dba0b3e560eddbd218289005542bfa64070dd14b244766ecd9"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.21-first-sunday-of-lent"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/research/context.md"
-sha256 = "d0fa9830770c71b575456b36047c0ad1af2a3b1be985e262a2622fca8682d527"
+sha256 = "68c1ab1177de19a0c311f5d07798332d8294c57b000eb9e9ca26d4aa674e742e"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.21-first-sunday-of-lent"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/research/interpretations.md"
-sha256 = "ce816b22de7613ef951602d9e65f869b9c700352e1dbc9d17c362062f49c360f"
+sha256 = "3230154079f7dd82d664101fb857de58033132417c5965b37398320dc8f0fb07"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.21-first-sunday-of-lent"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/research/production-review.md"
+sha256 = "f346d0a95780007527755571550ecf9ef2ce24b2f6bc1d40d7294dca020ac186"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/research/renderings.toml"
 sha256 = "a0f447b8e5d428f343113e72ccfd9a235010ef9b2638dd1cebab666bdfedbc52"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.21-first-sunday-of-lent"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/research/review-dependencies.toml"
-sha256 = "4d35645396107b59becd55e23c81d85cde41525633a02024dac1d25ffc2b9d54"
+sha256 = "fb61536845cf05143e78368d2765530e6adc6057f182ba4628de4dc629f693d4"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.21-first-sunday-of-lent"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/research/scope.md"
-sha256 = "545eda4980f46d69d384a576eed873da06fef9e6a1a44573443212b9690ea43d"
+sha256 = "3364ee304efc62549f667293df467f66314f8fbf13472c783b4331a6a30f8006"
 kind = "research-scope"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.21-first-sunday-of-lent"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/research/source-bindings.toml"
-sha256 = "3bc04b214efe0f738a4bb3345d96555e4e987c285d737b015f148810103fa970"
+sha256 = "554f401f71291abf32d066b7515c93a4bc94a5801487490dc82c7dee80c72d46"
 kind = "source-binding"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.21-first-sunday-of-lent"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/research/source-dispositions.toml"
-sha256 = "db59b480ba98b863041f5a19699ab2c930e6db92019499364822946cad0350ed"
+sha256 = "39739637d033bca9066ba9c75e1d43abd4fb930d0eb0878649ade378bcf17197"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.21-first-sunday-of-lent"]
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
 
 [[files]]
-path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/research/status.toml"
-sha256 = "565ca85ebc59a6761d165d33fe9ecbe1beab167564b7d420e3dc26ff50def593"
-kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.21-first-sunday-of-lent"]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/sections/00-opening.tex"
+sha256 = "9058778f39583d08adf29a8f8778e35f074c6b9e6c09e975066f20962c7d378e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/sections/10-appointed-text.tex"
+sha256 = "936ecdc970a165ae50b943c426dbe9102f250bb1a4592448413981512a7915f1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/sections/20-commentary.tex"
+sha256 = "72d4b06eb00989b1ef4d70a96c35e12270fd3a2d0055913ba13050ce9e9d5acb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/sections/30-refuge.tex"
+sha256 = "675ceb9dc48a5908d18653f5e320911372341d3d1610016d3539c9ae64cc48e8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/sections/40-fast.tex"
+sha256 = "bef5207fdde12f61f310228a5af17adc19aa16df0893a5eb875ac7f61cc32ef0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/sections/50-comparison.tex"
+sha256 = "ba8ee0f8fa89fb79e6f2d57ac8663345fd4c1bc2fa9d3f26fca5a1c66ad69dc6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/sections/90-apparatus.tex"
+sha256 = "1d6dae4cd998ae27e13f9aa7be2f60418c8ef6b46086c738a3c06c37e4ea1f55"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/sections/concise/01-inventory.tex"
+sha256 = "48ad2fceb22e485abc2f3f4827db4c36a4ea9a245360af88450c6e2f82fe4040"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/sections/concise/02-overview.tex"
+sha256 = "48b2177f564537d72c410f851745c4078f7e6ff1e36997b00332c438c413f518"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/sections/concise/04-themes.tex"
+sha256 = "a0beefbe4e2dfc2034670de37a49ac0697d758a9787e1ff362b582816949af53"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/sections/concise/10-commentary.tex"
+sha256 = "b5d2366f5e245fe1527ff6bc22a0481711f19c777ee5d0348060fb7c600c9baf"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/sections/concise/90-apparatus.tex"
+sha256 = "b2392b3703be541b0bd7f3e350efd6b0780125322cae4c6ab6be5147eb4478f1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/sections/homily/10-body.tex"
+sha256 = "20b77827fc47027a64b42c1a8800a7be033a811ad8c93cb4bb39537775b1cc71"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/sections/homily/90-apparatus.tex"
+sha256 = "eab01657b64e98f078025ba85cdbfdb59e0df49632f8355a56c6536ff8d51823"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/synthesis.tex"
+sha256 = "2773d195166e2a5428241fc227528e0630b96c67a28688560e7612081591230a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/web-edition.toml"
+sha256 = "db71d8bff5dde7422901aa383cdeb55410c6628e1313ca7dd924cf9ca411d3b9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/format.tex"
@@ -32945,81 +33383,213 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/20-quinquagesima"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/evaluations/blocking-findings-v1.toml"
-sha256 = "f478c09ec7cb2659a315f8c720a9026bceb544bd0fde96675a32f16e8cf8e962"
+sha256 = "518dbc5f69598f475e141255d754a466de1acd8d75868a18008ae2f74d55a82c"
 kind = "rendered-content"
-owners = ["owner.research.liturgy.roman-rite.1962.propers.temporal.21-first-sunday-of-lent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/generated/scriptural-date-location-page.tex"
+sha256 = "c8f8a4ce4bb7f7827360026b845188c70da5f4537799c49a5f9c5fc668eab90d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/generated/scriptural-date-location.tex"
+sha256 = "481d0fcc841b3fd02cb617ee17ec80f2c34c6154151ccb81e1fc0ec3dfecfd6f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/homily.tex"
+sha256 = "d16a23bcd39253d13358d100de47a8b77a45f69b73623096d39086a5874c1d52"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/main.tex"
+sha256 = "385975263650fc538febc3b054581cf5710512579dfa9562ec7cbe47aa1ee72a"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/proper-components.toml"
+sha256 = "d312c14bd08877479cebc1e39091100fc11719eeed0da396243a91cdaeb01793"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/propers/retrieved.txt"
 sha256 = "374803b8eba265082b4a1ff5142737a8e104eedf1b24ba9786fa987719934741"
 kind = "local-evidence-payload"
-owners = ["owner.research.liturgy.roman-rite.1962.propers.temporal.21-first-sunday-of-lent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/propers/verified.md"
-sha256 = "925967fa3f697a8e4185d468d2f91f2cf53163e05cc6d5a7f380ae3640e66957"
+sha256 = "7e73ed344c846bd4612dad26f19ec8de25199cf64d98a91f50dc8ada13442f56"
 kind = "proper-verification"
-owners = ["owner.research.liturgy.roman-rite.1962.propers.temporal.21-first-sunday-of-lent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/publication.toml"
+sha256 = "e615c8bb9554e4efd2e7c44cf97a3fd7de04dbf1348881a396cba7629ea9bcf3"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/research/chronology-annotations.tex"
 sha256 = "56fd541a197f7cb5cfd429b76d7c0e6d2e10b5e8b91cd039af4eafdf01b5fdb0"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.propers.temporal.21-first-sunday-of-lent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/research/chronology-table.tex"
 sha256 = "e6f4d755a605148732372a00aa69b835318f12e2c9c92b576d80df29f86aa023"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.propers.temporal.21-first-sunday-of-lent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/research/chronology.toml"
 sha256 = "8c8c7ec393ebc8dbf7f938bc778cb408bfcacf7f351077318197074bf5b7a726"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.propers.temporal.21-first-sunday-of-lent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/research/context.md"
-sha256 = "c765965a0e8a5110db970b675fcff70fff42bcedb6dbafba8c6b8a2f583bb83f"
+sha256 = "6e15e154f1d6ab2c822a258eb23cb1d30ac3cf5b4c533e6b777b18c423bdd8be"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.propers.temporal.21-first-sunday-of-lent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/research/interpretations.md"
-sha256 = "8bb3020d4bc0750ae03a3cdb3a3631a0959e454e75372390f6a1ec60d009e34a"
+sha256 = "cb9c765ee63e5d703d11f884a94ba2f33d750cbdbcbb340a7496bd5d99010426"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.propers.temporal.21-first-sunday-of-lent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/research/production-review.md"
+sha256 = "9f4cd51edfc246c1af9805ede407e4e47c6b754768ce33fd605d34d9a0bebdcd"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/research/review-dependencies.toml"
 sha256 = "19e6f593ddbc58dffea29adc64714d292f50a890ca6c4834a665fd4fdbd06c32"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.propers.temporal.21-first-sunday-of-lent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/research/scope.md"
-sha256 = "b8878ce019c462b8781101d0c8417432a846f361ce94cc45de803ba5152aa4d1"
+sha256 = "e5d96a4e2c4893e2a633c1d391a88a29075eb6b41da1ee5bafee7b4a2c299678"
 kind = "research-scope"
-owners = ["owner.research.liturgy.roman-rite.1962.propers.temporal.21-first-sunday-of-lent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/research/source-bindings.toml"
-sha256 = "dc6a81e3be0f5a48bc15878499e8e49c42a33c8fd8bd3e3e07c0dfc30ddae4bc"
+sha256 = "ec808d7a97136ff46a8124b38b3f0aa003675a572d0653e2c0906eecbe0a7ed9"
 kind = "source-binding"
-owners = ["owner.research.liturgy.roman-rite.1962.propers.temporal.21-first-sunday-of-lent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/research/source-dispositions.toml"
-sha256 = "12f216559de0a129d76177cc76cc513034e8379c0a68f37cfd5aa709d72f9586"
+sha256 = "35c186e71831a37909eab955f566e5e06c88dd5102153a30f4b014e8ca714cdc"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.propers.temporal.21-first-sunday-of-lent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
 
 [[files]]
-path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/research/status.toml"
-sha256 = "e8e82e5743dd8f03d28591af4feb0834fc6c0ab8d7daaa14c038d41073fa51f5"
-kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.propers.temporal.21-first-sunday-of-lent"]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/sections/00-opening.tex"
+sha256 = "3bfd5ae77583c2d0a4e4cf49843deb5208f921664ed50285ad0d9dcba2cd8767"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/sections/10-appointed-text.tex"
+sha256 = "a8a6583c2e4a1890ecff114c09f7f063e263c3dc6034fadd78a4265991a03138"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/sections/20-commentary.tex"
+sha256 = "49389ef0a8cce548d0bf3167bd9c9cfa612ac3f3abb3d03bedea68e837c1f105"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/sections/30-refuge.tex"
+sha256 = "c142f8996b76d8407a1a407527c4400bc40ea08ec9abaebcdbbdb01adff9818e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/sections/40-fast.tex"
+sha256 = "824d04aa79a017e262ef7f90335bf9f892b1bea7303be51323a205c003096c05"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/sections/50-comparison.tex"
+sha256 = "8289dc464753ca8ee16e4cb6dbee6bc418c4c0aca20311a044b8ea6b4f92b20d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/sections/90-apparatus.tex"
+sha256 = "beaa07faae24b3f2f5e2a678110f6cc4d99caed69bcb8fc4cacb1cb55e4b48e4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/sections/concise/01-inventory.tex"
+sha256 = "9028fdba6de6b6d5d9f4cf9a014440c40de7905428ffecea660a40f72e9cd155"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/sections/concise/02-overview.tex"
+sha256 = "30714e2a6e10914e05d1477762d6fb14abf1485fa17d9b3e9c00d95cc1f82875"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/sections/concise/04-themes.tex"
+sha256 = "99f4aaf85c062c3b84c6336ff8ace4d69147d850e861644b3d2d72f861528745"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/sections/concise/10-commentary.tex"
+sha256 = "19e0479db7c97df91a2c7441ed91553b9a490cf1407866c7e1052fe57eef9f2d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/sections/concise/90-apparatus.tex"
+sha256 = "4731f5f32b92931eab39ba5a39a68ceac8355223487f1d1a1b3d8a87a63c8c93"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/sections/homily/10-body.tex"
+sha256 = "ad6f894ec51578e3c92e1a40906c7aac2c5415e24cbe2c3ac4d73631d15e76e5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/sections/homily/90-apparatus.tex"
+sha256 = "0dacaae12c4a47d9526b64414acda7f4c03831feb004300689f063ec50265f68"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/synthesis.tex"
+sha256 = "7d2ca331129861adec2e32cd8b1db72c530642dbfcb340c6660bd987fe6967dd"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/web-edition.toml"
+sha256 = "16d7ac58508ba64bc81c305796992c203bbb7dec7b90a3f0c51a3b54f61d0b52"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/39-trinity-sunday/generated/scriptural-date-location-evidence.tex"
@@ -48725,99 +49295,237 @@ owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/evaluations/blocking-findings-v1.toml"
-sha256 = "06be878d02e3ebef474ab2e00632ab8eb06890d916a8dd3e6a29921386ca94b9"
+sha256 = "0aaba16da5470b1591c3faa5f027b5fce482f4da9051dc122ae8219ca25e930d"
 kind = "rendered-content"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/generated/scriptural-date-location-page.tex"
+sha256 = "af818fcf121184ede30163dcdb568c697a44628e454bdb1699d55c59d418c9f2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/generated/scriptural-date-location.tex"
+sha256 = "42f9d8b55377db2c6e757bdccd1e8dd0b56cbd3428d2c14cfbceb91f8efe9812"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/homily.tex"
+sha256 = "ddd500cb67a6b8cbb926aa72ec6d649d6805a59c117a6f4a1511d8ce4a778a9f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/instance/manifest.md"
 sha256 = "2183309ed91f2ad310ee1a73b47bf3952f9140fccb452ace1738e8c254680f4e"
 kind = "instance-manifest"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/main.tex"
+sha256 = "13c6e77f0a7613a0c04e08f0f450875f31073729374cdc3cd2f5c4d369aa3417"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/proper-components.toml"
+sha256 = "dc093d9e27f6262f1d69a0c31f7a9818af63912aae69031be6ae2876bc46a107"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/propers/verified.md"
-sha256 = "54056dcb8996a73c3380f8702b15d1043195f219170eb0672099a124eac55b46"
+sha256 = "79d7554e432169a7b5c081b95fac6abc7c3f7aca48ece9305c11c16b0baa0e32"
 kind = "proper-verification"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/publication.toml"
+sha256 = "80aaf38a3a13c00832103b3ba60b8cc7c4cd47d2dd88f489c7b483929e1141a9"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/acquisitions.md"
-sha256 = "319e5b52db0638912546382e088f3ab4cb636ba0c1f4045ea5b83aa48d99ed85"
+sha256 = "7455ba38f6d4cdb33aa941518af9017f4834443bdb616f51e900b41473376239"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/chronology-annotations.tex"
-sha256 = "58a4bef361b2f13bc717f326ad8b87213e1da6b8c513ef024f61c5c58d9462a3"
+sha256 = "e6823a643899676d884f2d33462da556e4fb4c25c6dbb94848d5a0bc700775d2"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/chronology-inputs.toml"
 sha256 = "ef8e98ca3e685319ea38c4b95a997b8b076c67b0aad5d865beacc81b5aa541de"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/chronology-table.tex"
 sha256 = "4ef552e46ad727afad3a76826c611273ea8f27b698e80eb402b4110de7d69481"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/chronology.toml"
-sha256 = "16a34a4f4428262f7ee4a9fa7d46d6dc2766f61966008d4c056a3b1500e14c57"
+sha256 = "8ea1550975b8a02ddaa30c56a6aa9570eaa796c015fe8d6b66d1b66a39123b2d"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/context.md"
-sha256 = "2686b51cabbc9a622dd4d76228a9cd5d84d1fa9314674ec4bcef76ee037f3bd4"
+sha256 = "1b7c23f4e5f996ae719bc42c2894ebb1f91bad9d359549bd45a4109a8e723b04"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/interpretations.md"
-sha256 = "1040ca28bcb40a76831fcfad307e10235e6d54153f39c3c1ec7abf64aef731f7"
+sha256 = "a05a7693252d7e45e3a1607f837270ec4ba7bb9aa559aee331ad45bacb0a8d9b"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/production-review.md"
+sha256 = "c4e61639236ddf4de29d1f3e2126ee119511369b0c0e21ac33c8e65df84f9ba6"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/renderings.toml"
-sha256 = "8f8723ecdfc6a86de8860de0d09de7bedabbebd478c22f4b5ff561703abee12c"
+sha256 = "e8a219d7eb4b81d53974e2e158e68c10e8cb472464d4ffc6efe067f7016648e3"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/review-dependencies.toml"
 sha256 = "41fe142c610329d0a9e07af1530981344ccb6fe81186f10990407863a8b1efdf"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/scope.md"
-sha256 = "f27a842feffac9792ac23087e3e9c856c236de0c1c663f0e3a2d57788c76db37"
+sha256 = "5d2f698f6e233670d9dfce7a2698acc0e165836f54bfc19a78edfd3b1c82816d"
 kind = "research-scope"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/source-bindings.toml"
-sha256 = "279353a345837ee3d1466c3919616dd39f7f610e72e8b774d97ce6cd7989faf7"
+sha256 = "fdbe36d16b02a104204231aa9906c47104eac66bbfd454307076fa2960cb582f"
 kind = "source-binding"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/source-dispositions.toml"
-sha256 = "d459d4d64dde5722bd6d2cc78c36dd4407e20d3160129944630bdceee0979bb4"
+sha256 = "ffa5661756a8dde342431158faa24d0b6f7da5add7f10924c236adfc73d1f9fe"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
-path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/status.toml"
-sha256 = "57478ea2aea4dff1272f8f65a0f3f92f53dcc373ead2bbf498b132643cc1ea25"
-kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/00-opening.tex"
+sha256 = "f079d2d848ef81d1c48c70120f78c39c231178003af701612f14a91d12331b35"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/01-map.tex"
+sha256 = "c5c8d9fc732ec22e902f51ed22d0be1f5db2d71b2022b3f8b721700158a24176"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/10-texts.tex"
+sha256 = "11e7c6449471b3501f9616c9cb5eb80345c663db7be3f8e4fe223f384ceb09c6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/20-treatment.tex"
+sha256 = "9467c34775da68421575116a2cb9b12056278b768b1c9bd99b3302ac79737c0b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/30-waters.tex"
+sha256 = "f1dac1d6de295493ec4e38eeaefe70686fc53c9e86ad150a0bb25d2724e92732"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/40-trial.tex"
+sha256 = "8b4aa407a206242dca9292066c4a4cc8d736386718a0ed1ba8031ae4b5916ad3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/50-comparison.tex"
+sha256 = "d3e1870d1d702865ec7a2f47072a789933d4b930d22623f6ccdae633ebf18f0d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/90-apparatus.tex"
+sha256 = "183f8b9b21e3dd6a64a1a6510b57a195d5c528feb13b052c7928647936182f6a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/homily-10-spoken.tex"
+sha256 = "04cc3e22ab857ffe306b6b53c1b90f44c0c476f4f2f0211071ab56363c53b70e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/homily-90-notes.tex"
+sha256 = "672b7d28f443beaf285c6a899726e5970660e21d84169952d81f4e6c9ddba390"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/synthesis-01-inventory.tex"
+sha256 = "4c6ee5d1d25c3dff58234231e0de7f76393ba19115c5d3ae0fd3ea2c9a388a76"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/synthesis-02-overview.tex"
+sha256 = "49c7cc48efa904999f887909486046d5ea098d8c8be36b46d96874741063c780"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/synthesis-04-themes.tex"
+sha256 = "24ec4fe187d3ed12499a4540a174d5c31fa19bf41479392e92a1c83e321aa1be"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/synthesis-05-commentary.tex"
+sha256 = "7cfcbf47ab17749c2d334ceccee011211723a450f69c7c9a472d83baf4608cab"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/synthesis-90-apparatus.tex"
+sha256 = "30aaa65edf40ff2760d092cc07912bae5796093e5b35cd6c77109af0542c3f37"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/synthesis.tex"
+sha256 = "5a7c1112962249ed096984ba8db11f9d9c45a40a22a79930e7b3945c1cf25595"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/web-edition.toml"
+sha256 = "12dd92afe4cb270a1cf0fdfd03c24d43a42a032cba91dee5d172a019685bfd4d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/evaluations/blocking-findings-v1.toml"
@@ -59291,93 +59999,231 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/evaluations/blocking-findings-v1.toml"
-sha256 = "c508da3546d8c3ed7ecf056f695a549858ee79664649811af6410940ae85ad7d"
+sha256 = "5a917d33418405b2d0693bdb35b9ee57ad041104a50389c0464b1e05a1b75aec"
 kind = "rendered-content"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/generated/scriptural-date-location-page.tex"
+sha256 = "1a053798619c720b45b91f1d6e3263af484072711ac51021d3d0aac3832ad516"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/generated/scriptural-date-location.tex"
+sha256 = "1f9aa7569a19254b098f9ef4282d2f92dcbb2bbddbf6f14d4c1c8f24a01be4cb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/homily.tex"
+sha256 = "7fc840df7b7fceaa827c6a51614d35564f47c668aee059916325eda5962c6c2d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/instance/manifest.md"
 sha256 = "7caa3a2f67c01d880b6a8d2f01a9ab38bcb5fe0cc1a34f933251a0d2f4354e6e"
 kind = "instance-manifest"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/main.tex"
+sha256 = "d64f30b8c372b7c5437965a635081b61bcab0795b6aa0faa95181dcb5cc1f7f2"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/proper-components.toml"
+sha256 = "60ed6544f1b444c0e67da9184e5354b7b76a6aad362074a17cd4c8083eb03ed8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/propers/verified.md"
-sha256 = "faa218055581982f4ea25cb25d8cb992a7c384980de7d926b5800773cb649085"
+sha256 = "ede4fe1b05d66630fb13f00a481a6aab20aad6c1f3d7aa82a499f33cdc22b786"
 kind = "proper-verification"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/publication.toml"
+sha256 = "bf19ac899e6211a2952b5374bb1a10403fc6547b860481e93f222dcb08596974"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/acquisitions.md"
-sha256 = "e7d5f19c768455d4003878a75b2f571af96fdf188b53e78288ed586e60e89dc1"
+sha256 = "b7f641fb68c26535a9039b33d73e0ede63543366c5896b9b6cb2255b9e03917a"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/chronology-annotations.tex"
-sha256 = "550226f0f6f4a68c0545f57b6b7b4a1fe52ec83dcbeb223076a5080161fe7a83"
+sha256 = "815560cc514fc1d48773a86dea151def68cc3788e113be997c3c76f65f45873b"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/chronology-inputs.toml"
 sha256 = "4928d07c8f8ef912764ac71ca05947e11c1d03fe8ad4159106c6ddc798d704a7"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/chronology-table.tex"
 sha256 = "566fd3ebe49bc4374ec03657be9fb68620e190a7746a4971a29acef3c9ec01f9"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/chronology.toml"
-sha256 = "91994995449e7b47f72c039261c31acbcd6e5f438eb4c71bcd9c81ac4c45ecc2"
+sha256 = "33cb816e0fbc0bf7ab75693869d729243bc03c2358dd2a66568947f51052389b"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/context.md"
-sha256 = "5354fccdd7a3ec39052d9763156e3a580858ac3855a1120053e5527453ef7eab"
+sha256 = "00bf880db281394346ee5f75ad5fc0da468e9d2cc1d6fc3ebbab6f6e75e5fd85"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/interpretations.md"
-sha256 = "985dceee11250f72b18ab31da96f6b7850c32f1cebbb51ae2e931fea56b739fb"
+sha256 = "cfa6fd4e7c7c0a16e909bc54eb48e6a766825dea2eba8625d5aa4743992a083b"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/production-review.md"
+sha256 = "1023a3bd041a318eba657bf44480fde0869ae36b5107ee5a8c8651729692d9db"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/review-dependencies.toml"
-sha256 = "b8465d996b0644f572cb48780b7e316fb7855bfd9f50cacad9ee01aecd73872e"
+sha256 = "c9daec884e3009404827b00fa11fa848485067c5c8de28c8e4fcee1b725bb185"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/scope.md"
-sha256 = "f4e05c3cc4d1bf0e1b0f3a2599d4001a694d6f07437a12ad9dbc3cbb9894e784"
+sha256 = "3d2342da4bb685eb863b22fb8c838bfc1c06e18656c52e2ec09c6a24b9966c36"
 kind = "research-scope"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/source-bindings.toml"
-sha256 = "37bec7365466c0c21149805397c827af156eb866beaf0930a73ca670a886ce0b"
+sha256 = "d782073d8d133c0f6675e163343a764191676bd90fbbbac33b87d3366a89cd86"
 kind = "source-binding"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/source-dispositions.toml"
-sha256 = "760c54560edc471fc2c40b7c4a376efa4e5335ef55ad2cd2e4948c50c13bd303"
+sha256 = "7ff177f9e8a0f403f5c11c3abe38727811aeba4f8c4d1d2222f8b08db1e1edd0"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
-path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/status.toml"
-sha256 = "5c833d8cbe1a22055844c4ee8ccff7b14d1e9420aafff88b5e50c841479ee50e"
-kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s11-first-sunday-of-lent-year-b"]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/00-opening.tex"
+sha256 = "1d07a635d6dd57ba7d2cd2752bdccb303c6a6c5a001783c7f6f71a2e3ceb1ff7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/01-map.tex"
+sha256 = "4b8e0e6e8ea2f91004a19abc0a7e2a332455faf9764105f38a3dafd7bf9a2a72"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/10-texts.tex"
+sha256 = "49b860ece8450c4e5f3fa9fe262d41603fb7c2a90d334c36a4f8f7dd142e4e89"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/20-treatment.tex"
+sha256 = "edb5bddb3fa8d5c2f96b11f01b53989749cc3eadb882f2cdd54b623f26a8a5ec"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/30-waters.tex"
+sha256 = "38f0847bd2262435160956344b0efd3eb831f1c98d1c5b7a019de51aa1c30de3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/40-trial.tex"
+sha256 = "3c7d14ef6910ac7cd8c9ccc039b8d99225ff509efd4edd880547a295842819c7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/50-comparison.tex"
+sha256 = "6c0b5e10ce4e94f4382a2e232cf5ad73de6ebbed74f3860746a45018dce7c227"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/90-apparatus.tex"
+sha256 = "cc8bdb174a58d6578d2c65721678ec649c24e9e5ec6bb69506b2caa122e02335"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/homily-10-spoken.tex"
+sha256 = "5da9bec8ac2f0a1cbf6c2b1094e71c12202ef87782c587f62129cb9aff75f3e1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/homily-90-notes.tex"
+sha256 = "50302bc73b7854ce967ff49eea1aaac1ca0fe2be2db0e7a69f376735da6d82b9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/synthesis-01-inventory.tex"
+sha256 = "f6de994ee4453b5298c47851b906d1e5ba3a8379b9c31cbaeca284971422d55f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/synthesis-02-overview.tex"
+sha256 = "1a362e35a2b3e15611fc1d80a352272f8925e5283ed7b96ff6368a6fab05b27a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/synthesis-04-themes.tex"
+sha256 = "e277b199d332a606f9a190eae379c827b82eae3357fd41ad4979051822c808bb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/synthesis-05-commentary.tex"
+sha256 = "af8c1be187e83998e7466834f8174699a1c180459d4ba0103f9ab0b023c93d1d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/synthesis-90-apparatus.tex"
+sha256 = "e263ca086e5e4f0dadc7868b0ad56cf577da723dcc5cf334915277d8580b6903"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/synthesis.tex"
+sha256 = "d948141374a42c771dfb09dcb7abd58e68d6a916ed593ace5c11078929d74495"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/web-edition.toml"
+sha256 = "5c257aaf7a2050ae7f0c98bd048e8c28e30563504fab01780b83bc4b04ce4e00"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s26-most-holy-trinity-year-a/generated/scriptural-date-location-evidence.tex"

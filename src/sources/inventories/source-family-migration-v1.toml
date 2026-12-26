@@ -1,14 +1,14 @@
 migration_ledger_schema = 1
 record_type = "reviewed-source-family-migration-ledger"
-audited_on = "2026-12-24"
+audited_on = "2026-12-26"
 inventory_path = "src/sources/inventories/publications-v1.toml"
-inventory_snapshot = "sha256:1b7e36d8de6061a42e4a4f9c1d298bdb7a8081645c7be5c0f1f4d0f386704067"
+inventory_snapshot = "sha256:abf6c6c8c0557411ee77e3d745f44b48dd489199ae490aa6cd00f6c81384b021"
 classification_review_path = "src/sources/inventories/classification-review-v1.toml"
-classification_snapshot = "sha256:137bcc019a04923ad53c9197766109c578640210671156ee949e3bd8bca17e17"
-canonical_catalog_snapshot = "sha256:adc3a1f1c54ca7a272485d124b30ba7dbd08f7ca549ea9308ff670be47d2efb6"
+classification_snapshot = "sha256:1b08e0f39c4afb578e5507d85752ee91c0bed318b5b951c2f6d6d4bfdf6b48e2"
+canonical_catalog_snapshot = "sha256:937a4a848c0a6e053ff2a79517d90a5179adc554ab58f598321cb1bd3e61d863"
 coverage_granularity = "owner-record-family"
 atomic_citation_coverage = false
-snapshot = "sha256:14a42777712fb682c0692b69568f01c28087ac6f1b1b595428e6f9062da9a86e"
+snapshot = "sha256:4cb66951ef497ecd916ab8a9dd9ac91ecd6b68a8263295c4554d06658d69afb9"
 families = []
 
 [[review_units]]
@@ -722,6 +722,11 @@ surface_snapshot = "sha256:440b4af0f2d3b358e62759fafe637d4302d0b706eacedfcc3d82e
 review_state = "pending"
 
 [[review_units]]
+owner_id = "liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"
+surface_snapshot = "sha256:1b9c82d87f78a5423ba94e531276b877409e6a8f438b43a958e6daa352733c94"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany"
 surface_snapshot = "sha256:b856a675a6fd83b8af30a29cbb4151461c5b52efccee0a0cf312e7f501dae3be"
 review_state = "pending"
@@ -732,8 +737,18 @@ surface_snapshot = "sha256:4c4beba6250c74d95dff0cf1cad25d31841e20da3ca41f2c61153
 review_state = "pending"
 
 [[review_units]]
+owner_id = "liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"
+surface_snapshot = "sha256:38f9497f71c1d9131d1624d063fcaee97ca176f6ed80e7c47f023101dd90e384"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima"
 surface_snapshot = "sha256:c3fa6f8db929ebecf0c2584fcd6eb42de5869f57e553d5d7e6e2373a43932dc5"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"
+surface_snapshot = "sha256:4ce1096b13d401ff65e0d3e299507d907a2a0b073e413bad026e6cf9d6631499"
 review_state = "pending"
 
 [[review_units]]
@@ -844,6 +859,11 @@ review_state = "pending"
 [[review_units]]
 owner_id = "liturgy/roman-rite/1962/propers/temporal/20-quinquagesima"
 surface_snapshot = "sha256:10c7e46a252df2a3a2b0ea08e0178627f2cf2c37da9b6ce367f4023c6bfcad9e"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"
+surface_snapshot = "sha256:91bdacb0a05d79843b67e2418b7b8d8b1ae4bb48e72322426af1d39809042bef"
 review_state = "pending"
 
 [[review_units]]
@@ -1142,6 +1162,11 @@ surface_snapshot = "sha256:99822e8a09836c3e1fb55644a6746803d2ff0753ea0783bcdb834
 review_state = "pending"
 
 [[review_units]]
+owner_id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"
+surface_snapshot = "sha256:1ed0778a173eeda3dcc6797cc73341a8eea8f8c9ab285eeb0ebf79312abb71fb"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b"
 surface_snapshot = "sha256:3a0f82badb30d96544da83ff4819f0156f37653525e875f26a4d7ba35c017f62"
 review_state = "pending"
@@ -1244,6 +1269,11 @@ review_state = "pending"
 [[review_units]]
 owner_id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b"
 surface_snapshot = "sha256:4a727182b77d9f5c394613cb19dd2fd164a3177c9484d3d840e86194964784f0"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"
+surface_snapshot = "sha256:deba5762009efcf5e46e44406e32db677697a8411a0b3087a4f0b1d1d2f4c8ce"
 review_state = "pending"
 
 [[review_units]]
@@ -1454,36 +1484,6 @@ review_state = "pending"
 [[review_units]]
 owner_id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
 surface_snapshot = "sha256:736509aae4110e4710877cff3b4c3a45946fd0a21d5f664e1606648fa86c0747"
-review_state = "pending"
-
-[[review_units]]
-owner_id = "owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.12-baptism-of-the-lord"
-surface_snapshot = "sha256:549fc236d437aaf025be0ad2ae3ce6bb9a5cf0c4634fb5e77fe38ff23198e870"
-review_state = "pending"
-
-[[review_units]]
-owner_id = "owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.19-sexagesima"
-surface_snapshot = "sha256:3710b0ed36b1be5f4ab9de6d69e244497026de18e1c07637df28974098206ee0"
-review_state = "pending"
-
-[[review_units]]
-owner_id = "owner.research.liturgy.roman-rite.1962.es-us.propers.temporal.21-first-sunday-of-lent"
-surface_snapshot = "sha256:6a372ee667b4924e719da8b8ae980eb439578b9b9dbffff71e33e800b1b3b5ab"
-review_state = "pending"
-
-[[review_units]]
-owner_id = "owner.research.liturgy.roman-rite.1962.propers.temporal.21-first-sunday-of-lent"
-surface_snapshot = "sha256:4dac2edda267166d3d3933c6e160ac7676deccc46cbb12f2a8f5c015fc4dc913"
-review_state = "pending"
-
-[[review_units]]
-owner_id = "owner.research.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018.propers.temporal.pc-s11-first-sunday-of-lent-year-b"
-surface_snapshot = "sha256:4baa76c9029a396cb7b95883f870b577564643aaeb43e1b0dc006944c4c51b59"
-review_state = "pending"
-
-[[review_units]]
-owner_id = "owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s11-first-sunday-of-lent-year-b"
-surface_snapshot = "sha256:fe1194bd04ea367fc43cadb979a6ad3734a2d65acc86f87c1a3590d8b3651245"
 review_state = "pending"
 
 [[review_units]]
