@@ -76,8 +76,15 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "t12es"
   criterion = "Prepare and independently review the 2027-01-13 U.S. Spanish study, comparison and homily for 12-baptism-of-the-lord."
-  status = "open"
-  evidence = ["PROJECT-WORK.md", "guidance/liturgy/propers-production-plan.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/publication.toml",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/evaluations/blocking-findings-v1.toml",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/evaluations/proper-study-results/0c4006a93836e40b/record.md",
+    "PROJECT-WORK.md",
+  ]
 
   [[deliverables.requirements]]
   id = "t18en"
@@ -142,8 +149,15 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "t19es"
   criterion = "Prepare and independently review the 2027-01-31 U.S. Spanish study, comparison and homily for 19-sexagesima."
-  status = "open"
-  evidence = ["PROJECT-WORK.md", "guidance/liturgy/propers-production-plan.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/publication.toml",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/evaluations/blocking-findings-v1.toml",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/evaluations/proper-study-results/5f3a0c882608d657/record.md",
+    "PROJECT-WORK.md",
+  ]
 
   [[deliverables.requirements]]
   id = "p30en"
@@ -220,26 +234,54 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "t21en"
   criterion = "Prepare and independently review the 2027-02-14 English study, comparison and homily for 21-first-sunday-of-lent."
-  status = "open"
-  evidence = ["PROJECT-WORK.md", "guidance/liturgy/propers-production-plan.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/publication.toml",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/evaluations/blocking-findings-v1.toml",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/evaluations/proper-study-results/15d2b32e43e9c14b/record.md",
+    "PROJECT-WORK.md",
+  ]
 
   [[deliverables.requirements]]
   id = "t21es"
   criterion = "Prepare and independently review the 2027-02-14 U.S. Spanish study, comparison and homily for 21-first-sunday-of-lent."
-  status = "open"
-  evidence = ["PROJECT-WORK.md", "guidance/liturgy/propers-production-plan.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/publication.toml",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/evaluations/blocking-findings-v1.toml",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/evaluations/proper-study-results/5fa867d4785e2341/record.md",
+    "PROJECT-WORK.md",
+  ]
 
   [[deliverables.requirements]]
   id = "p11en"
   criterion = "Prepare and independently review the 2027-02-14 English study, comparison and homily for pc-s11-first-sunday-of-lent-year-b."
-  status = "open"
-  evidence = ["PROJECT-WORK.md", "guidance/liturgy/propers-production-plan.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/publication.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/evaluations/blocking-findings-v1.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/evaluations/proper-study-results/089426ca82e449e1/record.md",
+    "PROJECT-WORK.md",
+  ]
 
   [[deliverables.requirements]]
   id = "p11es"
   criterion = "Prepare and independently review the 2027-02-14 U.S. Spanish study, comparison and homily for pc-s11-first-sunday-of-lent-year-b."
-  status = "open"
-  evidence = ["PROJECT-WORK.md", "guidance/liturgy/propers-production-plan.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/publication.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/evaluations/blocking-findings-v1.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/evaluations/proper-study-results/f423630f3cafcf55/record.md",
+    "PROJECT-WORK.md",
+  ]
 
   [[deliverables.requirements]]
   id = "readers"

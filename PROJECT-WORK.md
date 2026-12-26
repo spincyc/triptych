@@ -94,6 +94,15 @@ the two U.S. editions for Year B at `432bccd9d5` and `8f0c2d5606`.
 The editorial work on all six preceded the batch of site checks.
 All work is local to the assigned branch.
 
+The [review history](workflows/reviews/gpt-epiphany-to-lent-2027/CYCLES.md)
+links all 22 accepted runs. Each of the six new studies passed independent
+web review. The web converter checked their twelve companions. Commit
+`a503d52240` added the eighteen release records and updated all four
+catalogs. The inventory at `91236e4530` counts the six publications
+under their own titles. All twenty-four publication checks passed after
+preparation of the shared browser data. A second export of the six
+archives reproduced all 422 files byte for byte.
+
 The source records at `4a16a707a3` identify 29 Torres Amat scans, four
 responses from the French Ordo, four USCCB texts and two editions of
 commentary, one by Bede and one by Gregory. Each of the 39 files matched
@@ -146,8 +155,7 @@ printing of Aquinas ends its Matthew selection on page 262 at
 The continuation is on printed page 263 of the complete witness
 `adb333e0`, PDF page 281. The research distinguishes these witnesses.
 
-Research review and writing are in progress. The Spanish Baptism
-research at `1a7a3a9f87` traces Gregory’s comparisons in the Epiphany
+The Spanish Baptism research at `1a7a3a9f87` traces Gregory’s comparisons in the Epiphany
 homily. It also distinguishes the reference to Matthew 11:10 in the
 Spanish edition of Jerome from his Latin, which leaves open the parallel
 in Luke 7:27. The additional Scripture addresses in Cyril on Luke 8,
@@ -174,15 +182,16 @@ at `e770cddb7a` and [Epiphany](src/gpt/liturgy/roman-rite/1962/propers/temporal/
 at `dbcc13cac6` have also passed source review. The independent web readers
 checked the Baptism study’s 74 notes and 198 internal links and the
 Septuagesima study’s 102 table cells and 63 notes. The three readers for
-each Mass still need their catalog and release checks. A trial typesetting
-of the Septuagesima comparison places its chronology on pages 2 and 3
-and the commentary on page 6. This work covers source and web editions.
+each Mass passed their catalog and release checks in December.
+A trial typesetting of the Septuagesima comparison places its chronology
+on pages 2 and 3 and the commentary on page 6. This work covers source
+and web editions.
 
 The Spanish research for Sexagesima at `dba61e822b` distinguishes Cyril’s remarks on the sower
 from those on the storm. The evidence for the Spanish First Sunday of
 Lent at `888ff25f4a` includes the Latin and English texts of Aquinas on
-the desert, III, question 41, article 2, reply 2. The two new passage
-records and their references to Matthew 4:1 await integration.
+the desert, III, question 41, article 2, reply 2. Commit `b9d3430b1b`
+records both passages and their references to Matthew 4:1.
 
 The [Spanish Epiphany texts](src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/publication.toml)
 at `3ea239116d` and [English Sexagesima texts](src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/publication.toml)
@@ -232,7 +241,7 @@ scrolls to the right (`d761fe379d`). All thirteen Chromium tests at
 `8dbcd8649f` passed in a local preview. The Catena and Septuagint index
 at `748d2169c1` includes Aquinas on Hebrews 4:15.
 
-At this checkpoint the sixteen completed guide families (48 readers across
+At the earlier checkpoint the sixteen guide families (48 readers across
 the Epiphany Vigil, Epiphany, English Baptism of the Lord, Septuagesima,
 English Sexagesima, Quinquagesima, and the Third, Fourth and Fifth Sundays
 in Ordinary Time, Year B) have passed all independent research, study,
@@ -242,8 +251,8 @@ pairs match in liturgical elements and component order. Commit `0146d70919`
 records their local production audits, release decisions and links across
 the four English and U.S. Spanish liturgy catalogs (with mirror-parity
 English fallback links in `es/library/traditional-latin-mass.md` for
-Baptism of the Lord and Sexagesima while their Spanish counterparts remain
-unauthored). Commit `ff1ccb7129` binds all 907 scoped site inputs in
+Baptism of the Lord and Sexagesima until the Spanish guides were ready).
+Commit `ff1ccb7129` binds all 907 scoped site inputs in
 `release/public-alpha.json` and `release/rights/public-alpha-2026-07-15.md`
 (43,673 total bound site sources, zero stale bindings, 908 publications:
 906 alpha and 2 hold). Commit `05eefdb2e2` archives all sixteen
@@ -253,20 +262,10 @@ links them from the [review history](workflows/reviews/gpt-epiphany-to-lent-2027
 At the 22 December checkpoint, the six remaining families had research
 records without landing-page links. These were the Spanish 1962 Baptism
 of the Lord and Sexagesima guides and the four First Sunday of Lent guides.
-Commit
-`60a629a870` originally parked their bindings and dispositions under
-`research/pending-registration/`; the subsequent `research-only` leaf-status
-contract (`research/status.toml`, `stage = "research-only"`) restores all six
-leaves' `research/source-bindings.toml` and `research/source-dispositions.toml`
-to their canonical `research/` locations, materializes them as explicit
-`research-only-leaf` owners in `src/sources/inventories/publications-v1.toml`,
-and refreshes `classification-review-v1.toml` and
-`source-family-migration-v1.toml` so `check-source-graph`,
-`check-publication-inventories`, `check-document-schemas` and the public site
-checks all pass cleanly on a fresh checkout while those six families await
-shared commentary integration and authoring. No substantive editorial
-revisions were applied during this checkpoint recovery; pending follow-up
-proposals remain unapplied.
+Commit `60a629a870` temporarily kept the source bindings and decisions in
+`research/pending-registration/`. The research-only status subsequently
+allowed those files to return to `research/` while work continued.
+The six publications replaced those research-only entries on 26 December.
 
 ## Reconciliation of the January catalogs on 21 December 2026
 
