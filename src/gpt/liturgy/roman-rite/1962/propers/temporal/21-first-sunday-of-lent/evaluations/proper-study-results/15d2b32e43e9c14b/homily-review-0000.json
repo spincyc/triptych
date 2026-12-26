@@ -1,0 +1,187 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily/10-body.tex:156\u2013158, compared with 19-sexagesima/sections/homily/10-body.tex:138\u2013139 and 20-quinquagesima/sections/homily/10-body.tex:139\u2013141",
+      "problem": "Three Sundays in succession end with \u2018you can hope\u2019 followed by what the hearer will do in heaven with another person. The invitation to write is particular to this Sunday and the Tract fully warrants the hope of seeing Christ, but the familiar last sentence makes that hope sound rehearsed across the series.",
+      "required_result": "Vary the last sentence while keeping the hope of seeing Christ together and the distinction between a hope and a guarantee. For instance, \u2018When you ask God for one more day together, you have reason to hope that one day you will both see Christ as the angels see him now.\u2019 Or, \u2018Even as we ask for another day together, we look forward to seeing our risen Lord together in his glory.\u2019",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Bernard of Clairvaux",
+            "John Chrysostom",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "refuge"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "refuge",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "fast"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "fast",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/homily.tex": "d16a23bcd39253d13358d100de47a8b77a45f69b73623096d39086a5874c1d52",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/research/interpretations.md": "cb9c765ee63e5d703d11f884a94ba2f33d750cbdbcbb340a7496bd5d99010426",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/research/scope.md": "e5d96a4e2c4893e2a633c1d391a88a29075eb6b41da1ee5bafee7b4a2c299678",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/research/source-bindings.toml": "ec808d7a97136ff46a8124b38b3f0aa003675a572d0653e2c0906eecbe0a7ed9",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/sections/homily/10-body.tex": "ad6f894ec51578e3c92e1a40906c7aac2c5415e24cbe2c3ac4d73631d15e76e5",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/sections/homily/90-apparatus.tex": "0dacaae12c4a47d9526b64414acda7f4c03831feb004300689f063ec50265f68"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "15d2b32e43e9c14b",
+            "1c3b9f48283e2e046d31877cf87e61ccb520ae33",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "While the Door Is Still Locked passes on a continuous reading against both studies, the 1962 Missal facsimile pp. 63\u201365, the cited Douay\u2013Rheims passages, Augustine on Psalm XCI \u00a7\u00a713\u201316 and 19\u201320, and Chrysostom on Matthew XIII.4 (1,413 words at 125 per minute, about 11 minutes 18 seconds by estimate only, with no print review). Lines 65\u201377 use the pause in the Tract to show how God hears Paul while the prison door is still locked, and the news Titus brings gives the listener a reason to write to a sick friend."
+}

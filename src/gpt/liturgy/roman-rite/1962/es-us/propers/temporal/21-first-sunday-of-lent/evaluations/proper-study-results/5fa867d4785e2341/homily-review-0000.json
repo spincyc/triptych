@@ -1,0 +1,201 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-ENLACES-001",
+      "location": "sections/homily/90-apparatus.tex:16, Referencias, san Agust\u00edn, enlaces de \u00abserm\u00f3n I\u00bb y \u00abserm\u00f3n II\u00bb",
+      "problem": "Los dos enlaces p\u00fablicos abren directamente los archivos 110 y 111 de Augustinus.it, correspondientes a los sermones I y II sobre el Sal 90 (91). Las normas de enlaces de la edici\u00f3n espa\u00f1ola permiten enlazar solo la portada, como recogen research/scope.md:25 y el registro de derechos copyright-html-24f243b7 declarado en research/review-dependencies.toml. Las direcciones internas identifican los ejemplares consultados para el cotejo privado.",
+      "repair_target": "homily",
+      "required_result": "Dejar ambos lugares en texto corrido, \u00abserm\u00f3n I, 4, 6 y 10\u00bb y \u00abserm\u00f3n II, 4-5, 7-8 y 11\u00bb. Conservar el salmo, el traductor, las entidades y la indicaci\u00f3n de exposici\u00f3n indirecta. Si se ofrece un enlace, usar solo \\href{https://www.augustinus.it/}{www.augustinus.it}, como en los estudios.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "John Chrysostom",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "refuge"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "refuge",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "fast"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "fast",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/homily.tex": "3bf27f326cf2bc63c45dc5d8efb9b6b919878eeab02e1f88a9968a71738f2a8c",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/research/interpretations.md": "3230154079f7dd82d664101fb857de58033132417c5965b37398320dc8f0fb07",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/research/renderings.toml": "a0f447b8e5d428f343113e72ccfd9a235010ef9b2638dd1cebab666bdfedbc52",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/research/scope.md": "3364ee304efc62549f667293df467f66314f8fbf13472c783b4331a6a30f8006",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/research/source-bindings.toml": "554f401f71291abf32d066b7515c93a4bc94a5801487490dc82c7dee80c72d46",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/sections/homily/10-body.tex": "20b77827fc47027a64b42c1a8800a7be033a811ad8c93cb4bb39537775b1cc71",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/sections/homily/90-apparatus.tex": "b3481c525b1df663866d9ba38c2fb1db0734efac9c1452f60d3d1318a8e3594e"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "5fa867d4785e2341",
+            "1c3b9f48283e2e046d31877cf87e61ccb520ae33",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Le\u00ed de corrido la homil\u00eda del Primer Domingo de Cuaresma de 1962 y cotej\u00e9 la nota y el argumento con los estudios en espa\u00f1ol, el Misal (pp. 63-65), Torres Amat, la Vulgata, los dos sermones de san Agust\u00edn sobre el Sal 90 (91) y Belarmino (II, p. 125). Las l\u00edneas 23-27 distinguen el tropiezo de Pedro de los azotes y la l\u00ednea 37 aplica la Colecta a la defensa del ausente en una predicaci\u00f3n de 1478 palabras (10 minutos y 57 segundos a 135 palabras por minuto, sin ensayo cronometrado), pero las referencias requieren corregir dos enlaces."
+}

@@ -1,0 +1,324 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-001",
+      "location": "sections/concise/04-themes.tex, l\u00edneas 36\u201339",
+      "problem": "\u00abSanto Tom\u00e1s distingue la alegr\u00eda [\u2026] del asombro\u00bb convierte en distinci\u00f3n del comentarista la explicaci\u00f3n de los sentimientos de Jerusal\u00e9n que hace el estudio. En el Comentario a Isa\u00edas, cap. 60 [85020], sobre Is 60, 4-7, Tom\u00e1s distingue la reuni\u00f3n de los hijos dispersos, el servicio de los pueblos y la abundancia de riquezas. El asombro del coraz\u00f3n se lee en Is 60, 5. El estudio extenso (sections/20-commentary.tex, l\u00edneas 83\u201392) atribuye a Tom\u00e1s la distinci\u00f3n de los motivos de consuelo y explica por separado la alegr\u00eda de la madre.",
+      "repair_target": "synthesis",
+      "required_result": "Conservar la distinci\u00f3n de Tom\u00e1s y dejar que el lector vea en Isa\u00edas la reacci\u00f3n de la ciudad. Por ejemplo, \u00abSanto Tom\u00e1s se\u00f1ala que Jerusal\u00e9n vuelve a reunir a sus hijos dispersos antes de recibir los presentes de los pueblos. Isa\u00edas cuenta c\u00f3mo se asombra y se ensancha el coraz\u00f3n de la ciudad al ver llegar tanta gente\u00bb. Otra opci\u00f3n es \u00abEntre los motivos de consuelo que enumera santo Tom\u00e1s, el primero es el regreso de los hijos dispersos. Despu\u00e9s llegan los pueblos con sus riquezas\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-002",
+      "location": "sections/concise/10-commentary.tex, l\u00edneas 312\u2013318. Comp\u00e1rese sections/40-gifts.tex, l\u00edneas 212\u2013216",
+      "problem": "\u00abEl aviso que recibieron los Magos de regresar por otro camino\u00bb abrevia dos hechos de Mt 2, 12. Se les advirti\u00f3 que no volvieran a Herodes y ellos regresaron por otro camino. La homil\u00eda X, 3 y 7, de Gregorio distingue el aviso de lo que hicieron los Magos al recibirlo. La aplicaci\u00f3n al regreso al para\u00edso conserva su sentido.",
+      "required_result": "Para la s\u00edntesis bastar\u00eda \u00abGregorio recuerda que los Magos volvieron a su tierra por otro camino (Mt 2, 12)\u00bb. Donde se conserve la advertencia, puede decirse \u00abEn sue\u00f1os se les advirti\u00f3 que no volvieran a Herodes. Los Magos regresaron a su tierra por otro camino\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": [
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord",
+      "element_keys": [
+        "introit",
+        "collect",
+        "lesson",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Jerome",
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "recognition"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "recognition",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "Gregory the Great"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "gifts"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "gifts",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/generated/scriptural-date-location-page.tex": "7e50619c34c1ba3fd83429750b1771033fca4ec75e4cc9f0749e7387761ba68d",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/chronology-annotations.tex": "244d936e5310a253a52c0db369c046c2979dc32143a305d494ff01d06727e482",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/chronology-table.tex": "565ecd2cd12936503a23fe52cf9f9d1645cc1b3c325c4c56189e4993bf70d394",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/chronology.toml": "cc595c13c51983111a4e75f9c3c349313d43cb08cdfc4b04284864dc1ab53757",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/interpretations.md": "ed1d639ad9759d094cf01f77bd644deb723febde3ecc1254c7dedde916e41f06",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/renderings.toml": "00a0bf6dbd2488c5da4b3061f2431021957e1018d997df7d59bac147b8ca790e",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/scope.md": "6a1b744ad5e370330aa0ae4878beebe0ab4602e3d5c4976380d3040aebcb8c3a",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/source-bindings.toml": "16fd7522fe38cdbf0712b7e2784fbac8ccbb9584cd892f921454a67cc0030ae9",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/concise/01-inventory.tex": "bc13d452254c4c0bfadd36d35813b8a6cf3e9029091a49255331c394fa1d9ab8",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/concise/02-overview.tex": "165e523236d8745f73435397b8f063be60f39b5430fe7cf4e7313c0825db4976",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/concise/04-themes.tex": "ffb91d1cbc1427d9f067d68d66fa70d05e6ad0eb1508e0daa48e39c16f6c4885",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/concise/10-commentary.tex": "91df4bd9c2699bd9a512cdea9cc388f2b6013837b0a2f1cb7bf49b101b1920cd",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/concise/90-apparatus.tex": "4b036513657a8df8088b9313029bc93557da0dde8bb11086dc41293a69768bc8",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/synthesis.tex": "19643e5e713c38cf74d3909f49692bbb882a2c536d35bbdaeaf7126365c98111"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "0c4006a93836e40b",
+            "1c3b9f48283e2e046d31877cf87e61ccb520ae33",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "La s\u00edntesis espa\u00f1ola del Bautismo del Se\u00f1or distingue cu\u00e1ndo reconoci\u00f3 Juan a Jes\u00fas seg\u00fan Cris\u00f3stomo y qu\u00e9 aprendi\u00f3 de la potestad de Cristo seg\u00fan Agust\u00edn, pero el cotejo con el estudio extenso, el Misal, Torres Amat, las cuatro citas y los comentarios exige corregir una atribuci\u00f3n a Tom\u00e1s. En el texto fuente, sin revisar paginaci\u00f3n ni presentaci\u00f3n web, la tabla de Jn 1, 29-34 permite ubicar el testimonio de Juan al otro lado del Jord\u00e1n, sin fecha resuelta, y distinguirlo de la composici\u00f3n en \u00c9feso seg\u00fan la tradici\u00f3n, con propuestas hacia los a\u00f1os 90\u2013100, y de la redacci\u00f3n final probable en ese intervalo."
+}

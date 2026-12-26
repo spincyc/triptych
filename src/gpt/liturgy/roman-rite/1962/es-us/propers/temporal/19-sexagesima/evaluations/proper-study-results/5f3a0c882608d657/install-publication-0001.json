@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/web-edition.toml",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "GATE-PUBLIC-ALPHA",
+      "note": "Confirmed the formerly absent .scratch/browser-data directory is present with generated family stamps. The coordinator must finish the shared make prepare-browser-data job and rerun public-alpha through the publication gate before claiming that check passed.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/publication.toml resolves main.tex, synthesis.tex and homily.tex. The content schema passed. A fresh conversion matched build/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima.md byte for byte and matched research/web-artifact.json at SHA-256 f9d188a20ef3504693f9a921a643117299db2f89c884cd745a4c5def8b048e6c. Only the canonical study has an independent web inspection. The companions passed converter checks. The records release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima.json, 19-sexagesima-synthesis.json and 19-sexagesima-homily.json resolve to es/library/traditional-latin-mass.md, row 19. The existing production audit and inspection remain intact. No print export or site build. Completion of make prepare-browser-data, make check-sources and deployment gates remains with the coordinator.",
+  "stage": "install-publication",
+  "summary": "Rechecked all five accepted review inputs, three source outputs, three alpha records, the Spanish catalog marker and links, and all three reader conversions for Sexag\u00e9sima. The shared preparation job created the missing browser-data directory for GATE-PUBLIC-ALPHA, and no tracked change was needed."
+}

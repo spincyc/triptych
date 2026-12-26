@@ -1,0 +1,14 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/publication.toml",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "GATE-PUBLIC-ALPHA",
+      "note": "The coordinator's shared job created .scratch/browser-data and populated the first families. No tracked wiring required repair. The driver must wait for the remaining families before rerunning public-alpha.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "stage": "install-publication",
+  "summary": "Matched all five review inputs, validated src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/{main,synthesis,homily}.tex, reproduced build/web/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b.md byte for byte and confirmed all three conversions, the canonical inspection in web-edition.toml, the audit in research/production-review.md, the three alpha records at release/publications/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b{,-synthesis,-homily}.json and the Spanish Year B links in es/library/novus-ordo-liturgy.md. The shared browser-data directory now exists and the coordinator must finish make prepare-browser-data before the publication gate rerun, with make check-sources and deployment gates still owed and no site build, deployment or print export here."
+}

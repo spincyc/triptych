@@ -1,0 +1,362 @@
+{
+  "disposition": "PASS",
+  "findings": [],
+  "iteration": 2,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/10-appointed-text.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "commentary",
+          "kind": "proper-treatment",
+          "path": "sections/20-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "recognition",
+          "kind": "interpretive-lane",
+          "path": "sections/30-recognition.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "gifts",
+          "kind": "interpretive-lane",
+          "path": "sections/40-gifts.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "historical-appendix",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": [
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord",
+      "element_keys": [
+        "introit",
+        "collect",
+        "lesson",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Jerome",
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "recognition"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "recognition",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "Gregory the Great"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "gifts"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "gifts",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/generated/scriptural-date-location.tex": "1cb3707f8ec525a2e426a0898b62cfb3609e05335d1f84ad3009047efc8697bc",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/main.tex": "9c1f432b06591002672d4544eb8ed6b8fa4dbfb4a82e0d78fddb196b63a727d6",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/propers/verified.md": "36f79c1081efae1c90c124708ea32a8e1e17c841a88de0eb4c8158dfc04b38ba",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/chronology-annotations.tex": "244d936e5310a253a52c0db369c046c2979dc32143a305d494ff01d06727e482",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/chronology-table.tex": "565ecd2cd12936503a23fe52cf9f9d1645cc1b3c325c4c56189e4993bf70d394",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/chronology.toml": "cc595c13c51983111a4e75f9c3c349313d43cb08cdfc4b04284864dc1ab53757",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/interpretations.md": "ed1d639ad9759d094cf01f77bd644deb723febde3ecc1254c7dedde916e41f06",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/renderings.toml": "00a0bf6dbd2488c5da4b3061f2431021957e1018d997df7d59bac147b8ca790e",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/scope.md": "6a1b744ad5e370330aa0ae4878beebe0ab4602e3d5c4976380d3040aebcb8c3a",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/source-bindings.toml": "16fd7522fe38cdbf0712b7e2784fbac8ccbb9584cd892f921454a67cc0030ae9",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/00-opening.tex": "b5f3a4483ccbcb3019096200c0bc4b704ebdfd86df168f620e863822f9d9fade",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/10-appointed-text.tex": "5734071b8d157992ff54d555e288622402eb2676e3dd76f14addabe32babc3cc",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/20-commentary.tex": "fe1b4836d98e66e13738868bb9855e16b53e467fde4e8dd0366645b62e7ea37d",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/30-recognition.tex": "e712cba5efa19f7ade852ff0b7a6baece3d88552608377d9e4a1e1407e507a1b",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/40-gifts.tex": "3571a73080a170fe1aac39b0189073ad35a0c63ad9e875876f91473458c0e5e6",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/50-comparison.tex": "e02278ff7229a3dfe79b02f4d9737a83544bc62fbc52dfe7ed15ea5c5c6e7b50",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/90-apparatus.tex": "c4263d86d7a57d7bcf95d03d1aeaa6d733cf199b04a5c4039924ac44e3854825"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "0c4006a93836e40b",
+            "1c3b9f48283e2e046d31877cf87e61ccb520ae33",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Apruebo el texto fuente del estudio extenso en espa\u00f1ol del Bautismo del Se\u00f1or tras cotejar los once propios de 1962, las citas de Torres Amat, el regreso de los Magos (Mt 2, 12 y Gregorio X, 7) y el enlace a la portada de Augustinus.it. En Jn 1, 33 el estudio distingue con acierto el reconocimiento anterior al descenso de la paloma (Cris\u00f3stomo XVII, 3) de lo que Juan aprendi\u00f3 al verla seg\u00fan Agust\u00edn (V, 6\u201311 y 15), la potestad que Cristo conserva incluso cuando bautiza un ministro indigno."
+}

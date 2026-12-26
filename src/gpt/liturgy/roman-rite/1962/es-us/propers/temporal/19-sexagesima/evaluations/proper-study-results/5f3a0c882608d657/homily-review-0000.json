@@ -1,0 +1,211 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily/10-body.tex:7",
+      "problem": "\u00abQued\u00f3 expuesta a las pisadas de los que pasaban\u00bb deja en posibilidad lo que sucede en Lc 8, 5. El Misal (n.\u00ba 361) dice \u00abconculcatum est\u00bb y Torres Amat (IV, col. 94) dice \u00abfu\u00e9 pisoteada\u00bb. La p\u00e9rdida inmediata de esa semilla se oye mejor si se cuenta la acci\u00f3n.",
+      "required_result": "Se puede acortar la descripci\u00f3n del camino y del pedregal sin perder los dos detalles del Evangelio. \u00abLos que pasaban pisotearon la semilla que cay\u00f3 junto al camino y las aves se la comieron. La que cay\u00f3 sobre piedra brot\u00f3, pero se sec\u00f3 por falta de humedad\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/renderings.toml",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Gregory the Great"
+          ],
+          "component_keys": [
+            "defense-in-weakness"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "defense-in-weakness",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Cyril of Alexandria",
+            "Gregory the Great",
+            "Anthony of Padua"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Cyril of Alexandria",
+            "Gregory the Great",
+            "Anthony of Padua"
+          ],
+          "component_keys": [
+            "hearing-with-fruit"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "hearing-with-fruit",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/homily.tex": "b412bbb625cc2aed9ef939e72d51dc870e8356b27238aead22f2d128b45debd4",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/context.md": "62da97cc0174c1bd306459dca1ae821a6894a27255452aad04e4b6276639938a",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/interpretations.md": "763abcdcaa787f7053d8d364232757d87690ca45caab62eef641a05fc25db6db",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/renderings.toml": "c54ea2204beb537000fc0c62c63b34d46bb7346c4487cd37b85ea4cf7778a4d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/scope.md": "f37bae9946460f829fcd1a9285e089cf0d1f02ee49653ce660c241864f67b43b",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/source-bindings.toml": "7afb2e3408adc94e3700691ffab4ee574dd082fa5f5a023682fa1d8521291189",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/homily/10-body.tex": "d8390652072942be1ea70858c1c4ed439174b24cc46acb873d9965ff0486aa3c",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/homily/90-apparatus.tex": "b63a225f037a421747f27e3e8f12e73a69e4826337727ae1ce1cc819c8f8b9c3"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "5f3a0c882608d657",
+            "1c3b9f48283e2e046d31877cf87e61ccb520ae33",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/19-sexagesima",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Apruebo \u00abEl desvelo por un enfermo\u00bb, la homil\u00eda de Sexag\u00e9sima, y su nota tras cotejar el estudio, el Misal de 1962 (pp. 51-53), Torres Amat (IV, cols. 94-95 y 275-276), la Clementina (2 Co 11, 1-5) y la homil\u00eda XV completa de san Gregorio en lat\u00edn y espa\u00f1ol. En la lectura por escrito (1450 palabras, 10 min 44 s estimados a 135 palabras por minuto, sin ensayo humano cronometrado), la l\u00ednea 23 distingue la solicitud de Pablo de los afanes que ahogan la semilla y la 37 concreta la paciencia de Lc 8, 15 en el encargo del enfermo, como en el relato de S\u00e9rvulo (XV, 5)."
+}

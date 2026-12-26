@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: f423630f3cafcf55
+COMMIT: 1c3b9f48283e2e046d31877cf87e61ccb520ae33
+STAGE: homily-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-02-14","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"HOM-LOC-001","location":"sections/homily-10-spoken.tex:23","problem":"Al o\u00edr \u00abJusto ah\u00ed empieza la lectura de hoy\u00bb despu\u00e9s de la frase sobre sufrir por hacer el bien, se puede entender que esa frase de 1 Pe 3, 17 abre la lectura. El n.\u00ba 23 empieza en el v. 18, con la muerte de Cristo por los pecadores.","required_result":"Vincular la indicaci\u00f3n de comienzo a la frase siguiente. Por ejemplo, \u00abY aun haciendo el bien pueden seguir sufriendo. Al comenzar la lectura de hoy, Pedro les recuerda a quienes padecen sin culpa lo que sufri\u00f3 Cristo por los culpables\u00bb.","severity":"advisory"},{"id":"HOM-VOZ-001","location":"sections/homily-10-spoken.tex:45, \u00faltima frase. Comp\u00e1rense las homil\u00edas es-US del Bautismo del Se\u00f1or (pc-s10, l\u00ednea 47), II Domingo del Tiempo Ordinario (pc-s28, l\u00ednea 39) y V Domingo (pc-s31, l\u00ednea 45).","problem":"La esperanza de resucitar se desprende de 1 Pe 3, 21-22 y de la oraci\u00f3n sobre el pueblo. La frase final vuelve a la f\u00f3rmula \u00abDe \u00e9l esperamos que un d\u00eda nos resucite y nos conceda\u2026\u00bb, casi id\u00e9ntica a la del Bautismo del Se\u00f1or y reconocible en varios cierres de la serie. Aqu\u00ed ya se ha dado una raz\u00f3n m\u00e1s propia de este domingo al hablar de la humanidad de Cristo glorificada.","required_result":"Concluir con esa raz\u00f3n y la esperanza que suscita, sin repetir la f\u00f3rmula. Por ejemplo, \u00abHermanos, el Hijo de Dios llev\u00f3 a la gloria del Padre la humanidad que comparte con ustedes y conmigo. Por eso confiamos en que tambi\u00e9n a nosotros nos resucitar\u00e1 para vivir con \u00e9l\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

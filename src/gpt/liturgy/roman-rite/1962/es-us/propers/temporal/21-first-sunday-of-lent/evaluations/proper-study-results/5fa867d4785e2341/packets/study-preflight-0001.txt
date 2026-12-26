@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 5fa867d4785e2341
+COMMIT: 1c3b9f48283e2e046d31877cf87e61ccb520ae33
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-02-14","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-004","location":"sections/20-commentary.tex:7","problem":"En \u00ab\u00bfC\u00f3mo reconocer al hombre de quien habla Dios? Por su morada. Habita al amparo del Alt\u00edsimo\u00bb, la respuesta fragmentaria repite lo que el propio vers\u00edculo dice enseguida y frena la lectura en voz alta.","required_result":"Unir la identificaci\u00f3n del hombre con la imagen del salmo. Por ejemplo, \u00abReconocemos al hombre de quien habla Dios por el lugar donde vive, al amparo del Alt\u00edsimo\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

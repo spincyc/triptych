@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: f423630f3cafcf55
+COMMIT: 1c3b9f48283e2e046d31877cf87e61ccb520ae33
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-02-14","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-007","location":"sections/30-waters.tex:100\u2013135 y sections/10-texts.tex:169\u2013175.","problem":"La pregunta sobre cu\u00e1ndo predic\u00f3 Cristo est\u00e1 bien planteada y se distinguen las respuestas de Beda y Tom\u00e1s. Falta una ayuda para quien acaba de o\u00edr la versi\u00f3n espa\u00f1ola del d\u00eda, cuyo enlace temporal en 1 Pe 3, 18\u201319 parece situar el anuncio junto a la glorificaci\u00f3n. Torres Amat lo vincula al Esp\u00edritu y ampl\u00eda esa relaci\u00f3n en cursiva.","required_result":"Mostrar la dificultad antes de contestarla sin reproducir el Leccionario ni presentar como texto b\u00edblico la explicaci\u00f3n en cursiva. \u00abAl o\u00edr el pasaje este domingo, podemos pensar que Cristo predic\u00f3 a los esp\u00edritus al ser glorificado\u00bb. \u00abTorres Amat enlaza la predicaci\u00f3n con la acci\u00f3n del Esp\u00edritu. \u00bfPudo Cristo hablarles ya en tiempos de No\u00e9?\u00bb.","severity":"advisory"},{"id":"STU-008","location":"sections/20-treatment.tex:158\u2013160 y sections/30-waters.tex:49\u201351,200\u2013201.","problem":"En dos pasajes la sintaxis entorpece la lectura en voz alta. Tras \u00abSi queremos saber\u00bb queda en suspenso el sujeto de \u00abmuri\u00f3\u00bb y \u00abquiso\u00bb. En \u00abel que teme otra inundaci\u00f3n es cuando\u00bb se confunden la persona y el momento. Tambi\u00e9n conviene limitar \u00abla primera petici\u00f3n\u00bb al comienzo de la selecci\u00f3n responsorial, pues hay s\u00faplicas anteriores en el Sal 24 (25).","required_result":"Expresar directamente qui\u00e9n obra y situar con precisi\u00f3n las peticiones. \u00abPedro nos muestra hasta d\u00f3nde lleg\u00f3 el sufrimiento de Cristo. \u00c9l, el Justo, muri\u00f3 por los injustos para llevarlos a Dios\u00bb. \u00abQuien teme otra inundaci\u00f3n necesita m\u00e1s auxilio cuando cae la noche o se oscurece el cielo. Y entonces apenas puede ver el arco iris\u00bb. \u00abAl comenzar el salmo responsorial de este domingo, le pedimos a Dios que nos muestre sus caminos\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

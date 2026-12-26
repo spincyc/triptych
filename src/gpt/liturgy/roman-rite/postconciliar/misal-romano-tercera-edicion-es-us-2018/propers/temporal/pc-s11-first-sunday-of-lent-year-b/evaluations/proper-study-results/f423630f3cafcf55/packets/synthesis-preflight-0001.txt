@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: f423630f3cafcf55
+COMMIT: 1c3b9f48283e2e046d31877cf87e61ccb520ae33
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-02-14","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-TEX-001","location":"sections/synthesis-05-commentary.tex:111-114","problem":"La expresi\u00f3n \u00abla conciencia que Dios justifica\u00bb cambia la funci\u00f3n de \u00abDios\u00bb al describir c\u00f3mo est\u00e1 redactado 1 Pe 3, 21 en Torres Amat. El sujeto del pasaje es el bautismo y la conciencia queda justificada ante Dios (t. IV, p. 370 y sections/10-texts.tex:178-181). El texto conserva enseguida la eficacia del bautismo por la resurrecci\u00f3n, por lo que el contraste doctrinal se entiende.","required_result":"Conservar la relaci\u00f3n que expresa el vers\u00edculo y simplificar la presentaci\u00f3n de la otra versi\u00f3n. Por ejemplo, \u00abSeg\u00fan la versi\u00f3n de Torres Amat, en el bautismo la conciencia queda justificada ante Dios. La versi\u00f3n que publican los obispos para este domingo destaca el compromiso del bautizado de vivir con buena conciencia\u00bb.","severity":"advisory"},{"id":"SYN-CIT-001","location":"sections/synthesis-05-commentary.tex:239-242","problem":"La nota cita a Jer\u00f3nimo sobre Mt 4, 3-6 y 11. La explicaci\u00f3n de la respuesta de Jes\u00fas sobre tentar a Dios, que sustenta la frase inmediatamente anterior a la nota, se encuentra en su comentario al v. 7, contiguo al pasaje sobre los \u00e1ngeles.","required_result":"Incluir el v. 7 en la nota. \u00abSan Jer\u00f3nimo, Comentario a Mateo, I, sobre Mt 4, 3-7 y 11\u00bb cubre tanto el uso del salmo por el tentador como la respuesta de Jes\u00fas.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

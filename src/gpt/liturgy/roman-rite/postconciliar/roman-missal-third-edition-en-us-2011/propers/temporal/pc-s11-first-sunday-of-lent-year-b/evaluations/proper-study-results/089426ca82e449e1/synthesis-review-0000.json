@@ -1,0 +1,407 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "SYN-PREFACE-001",
+      "location": "sections/synthesis-90-apparatus.tex line 7, Eucharistic Prayer IV",
+      "problem": "The statement that Prayer IV requires its own Preface is accurate. Without the full study\u2019s explicit indication that the Sunday Preface is required, however, a reader may take IV with its own Preface as another available choice. General Instruction 365d excludes that choice here.",
+      "required_result": "Make the consequence explicit in the same space, for example, \u201cThis Sunday requires its own Preface. It can accompany Eucharistic Prayers I, II and III. Prayer IV has a fixed Preface and cannot be used here.\u201d",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simplex-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "simplex-response",
+            "simplex-response-alternative",
+            "second-reading",
+            "acclamation",
+            "gradual-tract",
+            "simplex-second-psalm",
+            "simplex-acclamation",
+            "simplex-tract",
+            "gospel",
+            "gradual-offertory",
+            "simplex-offertory",
+            "offerings",
+            "preface",
+            "communion-bread",
+            "communion-wings",
+            "gradual-communion",
+            "simplex-communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/synthesis-01-inventory.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simplex-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "simplex-response",
+            "simplex-response-alternative",
+            "second-reading",
+            "acclamation",
+            "gradual-tract",
+            "simplex-second-psalm",
+            "simplex-acclamation",
+            "simplex-tract",
+            "gospel",
+            "gradual-offertory",
+            "simplex-offertory",
+            "offerings",
+            "preface",
+            "communion-bread",
+            "communion-wings",
+            "gradual-communion",
+            "simplex-communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/synthesis-02-overview.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simplex-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "simplex-response",
+            "simplex-response-alternative",
+            "second-reading",
+            "acclamation",
+            "gradual-tract",
+            "simplex-second-psalm",
+            "simplex-acclamation",
+            "simplex-tract",
+            "gospel",
+            "gradual-offertory",
+            "simplex-offertory",
+            "offerings",
+            "preface",
+            "communion-bread",
+            "communion-wings",
+            "gradual-communion",
+            "simplex-communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simplex-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "simplex-response",
+            "simplex-response-alternative",
+            "second-reading",
+            "acclamation",
+            "gradual-tract",
+            "simplex-second-psalm",
+            "simplex-acclamation",
+            "simplex-tract",
+            "gospel",
+            "gradual-offertory",
+            "simplex-offertory",
+            "offerings",
+            "preface",
+            "communion-bread",
+            "communion-wings",
+            "gradual-communion",
+            "simplex-communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/synthesis-04-themes.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simplex-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "simplex-response",
+            "simplex-response-alternative",
+            "second-reading",
+            "acclamation",
+            "gradual-tract",
+            "simplex-second-psalm",
+            "simplex-acclamation",
+            "simplex-tract",
+            "gospel",
+            "gradual-offertory",
+            "simplex-offertory",
+            "offerings",
+            "preface",
+            "communion-bread",
+            "communion-wings",
+            "gradual-communion",
+            "simplex-communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/synthesis-05-commentary.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/synthesis-90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance",
+        "simplex-entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "gradual-response",
+        "simplex-response",
+        "simplex-response-alternative",
+        "second-reading",
+        "acclamation",
+        "gradual-tract",
+        "simplex-second-psalm",
+        "simplex-acclamation",
+        "simplex-tract",
+        "gospel",
+        "gradual-offertory",
+        "simplex-offertory",
+        "offerings",
+        "preface",
+        "communion-bread",
+        "communion-wings",
+        "gradual-communion",
+        "simplex-communion",
+        "after-communion",
+        "prayer-over-people"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Cyril of Alexandria",
+            "Gregory the Great"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "waters"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simplex-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "simplex-response",
+            "simplex-response-alternative",
+            "second-reading",
+            "acclamation",
+            "gradual-tract",
+            "simplex-second-psalm",
+            "simplex-acclamation",
+            "simplex-tract",
+            "gospel",
+            "gradual-offertory",
+            "simplex-offertory",
+            "offerings",
+            "preface",
+            "communion-bread",
+            "communion-wings",
+            "gradual-communion",
+            "simplex-communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "waters",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "What perishes in the waters of Baptism?"
+        },
+        {
+          "authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "Gregory the Great",
+            "Ambrose of Milan"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "trial"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simplex-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "simplex-response",
+            "simplex-response-alternative",
+            "second-reading",
+            "acclamation",
+            "gradual-tract",
+            "simplex-second-psalm",
+            "simplex-acclamation",
+            "simplex-tract",
+            "gospel",
+            "gradual-offertory",
+            "simplex-offertory",
+            "offerings",
+            "preface",
+            "communion-bread",
+            "communion-wings",
+            "gradual-communion",
+            "simplex-communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "trial",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Why the beloved Son goes into danger"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b",
+    "files": {
+      "src/common/chronology-passage-table.tex": "3298206e174497b2ac019d4be82bf530cd10177a205b4b00a96f66a7b3ac38ff",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/generated/scriptural-date-location-page.tex": "1a053798619c720b45b91f1d6e3263af484072711ac51021d3d0aac3832ad516",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/chronology-annotations.tex": "815560cc514fc1d48773a86dea151def68cc3788e113be997c3c76f65f45873b",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/chronology-table.tex": "566fd3ebe49bc4374ec03657be9fb68620e190a7746a4971a29acef3c9ec01f9",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/interpretations.md": "cfa6fd4e7c7c0a16e909bc54eb48e6a766825dea2eba8625d5aa4743992a083b",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/synthesis-01-inventory.tex": "f6de994ee4453b5298c47851b906d1e5ba3a8379b9c31cbaeca284971422d55f",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/synthesis-02-overview.tex": "1a362e35a2b3e15611fc1d80a352272f8925e5283ed7b96ff6368a6fab05b27a",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/synthesis-04-themes.tex": "e277b199d332a606f9a190eae379c827b82eae3357fd41ad4979051822c808bb",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/synthesis-05-commentary.tex": "af8c1be187e83998e7466834f8174699a1c180459d4ba0103f9ab0b023c93d1d",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/synthesis-90-apparatus.tex": "e263ca086e5e4f0dadc7868b0ad56cf577da723dcc5cf334915277d8580b6903",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/synthesis.tex": "d948141374a42c771dfb09dcb7abd58e68d6a916ed593ace5c11078929d74495"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "089426ca82e449e1",
+            "1c3b9f48283e2e046d31877cf87e61ccb520ae33",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "PASS for the U.S. First Sunday of Lent, Year B, concise source study, whose Psalm 40 sickbed scene (commentary 70\u201374) distinguishes repentance and restitution from hope under unjust suffering even before comparison with the expansive study. I checked all 26 appointments, the four senses and both arguments against that study, the U.S. calendar and readings, electronic Missal, both Graduals, Challoner, Ambrose, Bede (including PL 93, cols. 58\u201361), Augustine, Bellarmine, Gregory, Chrysostom and Aquinas, and located Mark 1:14\u201315 in the generated table as preaching in Galilee of unresolved date, separate from composition traditionally at Rome, AD 38\u201370 proposed (no print or web rendering, authenticated altar book, printed U.S. Lectionary or current initiation book inspected)."
+}

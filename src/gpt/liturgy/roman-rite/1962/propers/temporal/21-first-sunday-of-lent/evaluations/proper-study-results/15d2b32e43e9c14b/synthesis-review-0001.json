@@ -1,0 +1,284 @@
+{
+  "disposition": "PASS",
+  "findings": [],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Bernard of Clairvaux",
+            "John Chrysostom",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "refuge"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "refuge",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "fast"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "fast",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/generated/scriptural-date-location-page.tex": "c8f8a4ce4bb7f7827360026b845188c70da5f4537799c49a5f9c5fc668eab90d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/research/chronology-annotations.tex": "56fd541a197f7cb5cfd429b76d7c0e6d2e10b5e8b91cd039af4eafdf01b5fdb0",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/research/chronology-table.tex": "e6f4d755a605148732372a00aa69b835318f12e2c9c92b576d80df29f86aa023",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/research/chronology.toml": "8c8c7ec393ebc8dbf7f938bc778cb408bfcacf7f351077318197074bf5b7a726",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/research/interpretations.md": "cb9c765ee63e5d703d11f884a94ba2f33d750cbdbcbb340a7496bd5d99010426",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/research/scope.md": "e5d96a4e2c4893e2a633c1d391a88a29075eb6b41da1ee5bafee7b4a2c299678",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/research/source-bindings.toml": "ec808d7a97136ff46a8124b38b3f0aa003675a572d0653e2c0906eecbe0a7ed9",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/sections/concise/01-inventory.tex": "9028fdba6de6b6d5d9f4cf9a014440c40de7905428ffecea660a40f72e9cd155",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/sections/concise/02-overview.tex": "30714e2a6e10914e05d1477762d6fb14abf1485fa17d9b3e9c00d95cc1f82875",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/sections/concise/04-themes.tex": "99f4aaf85c062c3b84c6336ff8ace4d69147d850e861644b3d2d72f861528745",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/sections/concise/10-commentary.tex": "19e0479db7c97df91a2c7441ed91553b9a490cf1407866c7e1052fe57eef9f2d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/sections/concise/90-apparatus.tex": "4731f5f32b92931eab39ba5a39a68ceac8355223487f1d1a1b3d8a87a63c8c93",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/synthesis.tex": "7d2ca331129861adec2e32cd8b1db72c530642dbfcb340c6660bd987fe6967dd"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "15d2b32e43e9c14b",
+            "1c3b9f48283e2e046d31877cf87e61ccb520ae33",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "What the Angels Were Told to Do passes source review only, preserving the expansive study\u2019s distinction between demanding rescue and courting admiration (commentary lines 209\u2013220) and its test of charity at the bedside (365\u2013370), with the revised attributions confirmed in Schuster II, p. 56, Thomas III.41.4 reply 1 and Chrysostom on Second Corinthians XII \u00a72. The generated Matthew 4:1\u201311 row locates the temptations in the desert, at the Temple and on a mountain with the event date unresolved, separately from the composition proposals of c. AD 40\u201368."
+}

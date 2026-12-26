@@ -1,0 +1,366 @@
+{
+  "disposition": "PASS",
+  "findings": [],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "research/renderings.toml",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/10-appointed-text.tex",
+          "references": [
+            "research/renderings.toml",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "commentary",
+          "kind": "proper-treatment",
+          "path": "sections/20-commentary.tex",
+          "references": [
+            "research/renderings.toml",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "defense-in-weakness",
+          "kind": "interpretive-lane",
+          "path": "sections/30-defense-in-weakness.tex",
+          "references": [
+            "research/renderings.toml",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "hearing-with-fruit",
+          "kind": "interpretive-lane",
+          "path": "sections/40-hearing-with-fruit.tex",
+          "references": [
+            "research/renderings.toml",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/renderings.toml",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "historical-appendix",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/renderings.toml",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Gregory the Great"
+          ],
+          "component_keys": [
+            "defense-in-weakness"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "defense-in-weakness",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Cyril of Alexandria",
+            "Gregory the Great",
+            "Anthony of Padua"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Cyril of Alexandria",
+            "Gregory the Great",
+            "Anthony of Padua"
+          ],
+          "component_keys": [
+            "hearing-with-fruit"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "hearing-with-fruit",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/generated/scriptural-date-location.tex": "483aaae7cf53bdbcb70834470b8ebd81005d00deaf595a97554fe1d7e9975851",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/main.tex": "a4580523ea0663cd163edddc9944b03d254bc872e556b2918b6aee42c12dab5f",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/propers/verified.md": "42e355eea824b0df2040ebe46442dbf81fc83ddcc5ca33984b71b9ae80221cdf",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/chronology-annotations.tex": "52b813945e1625d6c7df57ec30eb9c10571679f1023b74aa1387254ee19be70d",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/chronology-table.tex": "2c910f8fd4df7ae661c8bf646beb2af898513277d4a371318d977a20d2aa3747",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/chronology.toml": "bc6363b3b02d285f806b7297a42d4be600a3133b0335c0ef11e99294536ed7f9",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/context.md": "62da97cc0174c1bd306459dca1ae821a6894a27255452aad04e4b6276639938a",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/interpretations.md": "763abcdcaa787f7053d8d364232757d87690ca45caab62eef641a05fc25db6db",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/renderings.toml": "c54ea2204beb537000fc0c62c63b34d46bb7346c4487cd37b85ea4cf7778a4d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/scope.md": "f37bae9946460f829fcd1a9285e089cf0d1f02ee49653ce660c241864f67b43b",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/source-bindings.toml": "7afb2e3408adc94e3700691ffab4ee574dd082fa5f5a023682fa1d8521291189",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/00-opening.tex": "545659f77d5907e0ff4018df3365de18bc83af8f283e6912aa70f60052e575f3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/10-appointed-text.tex": "0134a33a3e8dfb0c5c1debc80a44a809e14b901281bae2b638c46397c4bfe49b",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/20-commentary.tex": "94677d0c600a0ce89367c3825c0e14c38098820fa936a1fcf03214996aa4306a",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/30-defense-in-weakness.tex": "afb6947052b0e2b7b5fc0a6a964b6f4e8cae2b4aadbb864fb898d52aeb7128a7",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/40-hearing-with-fruit.tex": "e4f6b39d31a7ca4a31c0caa9b02bdc10b701c6a98aff6b3a475c0282127fd498",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/50-comparison.tex": "8b737aafb51bb6f90d525b9fade121336c8feb6fef264eb70bf5c5001438f449",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/90-apparatus.tex": "4302b605b1692db47b9838aa4681046e56f88ea98070aed747fa0ce3db730e1f"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "5f3a0c882608d657",
+            "1c3b9f48283e2e046d31877cf87e61ccb520ae33",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/19-sexagesima",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Apruebo el estudio extenso de Sexag\u00e9sima en espa\u00f1ol (Misal de 1962) tras cotejar las correcciones con Cris\u00f3stomo (XXIV, 2), Antonio de Padua (Spilsbury, \u00a7\u00a710 y 12) y Belarmino (I, pp. 278-279), sin evaluar la presentaci\u00f3n web ni impresa. La menci\u00f3n de la deshonra en 2 Co 11, 21 explica por qu\u00e9 Cris\u00f3stomo toma la bofetada como imagen del desprecio, y al comparar el uso de los dos vers\u00edculos en el serm\u00f3n de Antonio el estudio presenta el elogio de la paciencia como inferencia propia."
+}

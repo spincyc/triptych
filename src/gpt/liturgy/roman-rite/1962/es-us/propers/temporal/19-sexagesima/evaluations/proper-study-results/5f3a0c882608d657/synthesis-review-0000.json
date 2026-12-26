@@ -1,0 +1,336 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-001",
+      "location": "sections/concise/04-themes.tex:10 y sections/concise/10-commentary.tex:44",
+      "problem": "La s\u00edntesis altera dos distinciones del estudio extenso. El \u00abAh\u00ed termina\u00bb del Introito incluye \u00ablo que hizo Dios en sus d\u00edas\u00bb en el canto. El Misal de 1962, p. 51, n.\u00ba 356, se detiene en \u00abpatres nostri annuntiaverunt nobis\u00bb, antes de \u00abopus quod operatus es in diebus eorum\u00bb en Sal 43 (44), 2. En Sal 82 (83), 17 la Clementina dice \u00abImple ... et qu\u00e6rent\u00bb. La petici\u00f3n de que pasen verg\u00fcenza va seguida del anuncio de que buscar\u00e1n al Se\u00f1or. \u00abPide que ... busquen\u00bb borra el futuro que explica Agust\u00edn en el apartado 13. V\u00e9anse sections/20-commentary.tex:9 y sections/40-hearing-with-fruit.tex:7.",
+      "repair_target": "synthesis",
+      "required_result": "Restituir el final del canto y distinguir la s\u00faplica del anuncio. En los temas puede decirse \u00abLos hijos dicen que han o\u00eddo hablar a sus padres. Ah\u00ed termina el vers\u00edculo del Introito. Al seguir leyendo el salmo sabemos qu\u00e9 les contaron sus padres acerca de las obras de Dios\u00bb. En el comentario, \u00abEl salmista pide que Dios cubra de verg\u00fcenza a sus enemigos y anuncia que buscar\u00e1n su nombre\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-002",
+      "location": "sections/concise/10-commentary.tex:98",
+      "problem": "\u00abSolo en el cielo concordar\u00e1n del todo\u00bb excluye la posibilidad que Belarmino deja abierta. En el comentario al Sal 42 (43), explicaciones 5-6, Viv\u00e8s, t. I, p. 279, columna derecha, dice de las voces y las obras \u00abin hac peregrinatione raro perfecte concordant\u00bb. El estudio extenso conserva esa salvedad en sections/40-hearing-with-fruit.tex:65.",
+      "repair_target": "synthesis",
+      "required_result": "Conservar la rareza presente y la plenitud futura sin hacer absoluta la diferencia. Por ejemplo, \u00abBelarmino oye en las cuerdas de la c\u00edtara las obras de quien canta. Pocas veces concuerdan del todo en esta vida nuestras obras y nuestra alabanza. En el cielo cantaremos sin esa discordia\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-003",
+      "location": "sections/concise/10-commentary.tex:26 y 82",
+      "problem": "Dos detalles de la narraci\u00f3n se alejan innecesariamente de los t\u00e9rminos de las fuentes. \u00abLe escribi\u00f3 a Hiram\u00bb precisa un medio que 3 Reyes 5, 2-4 (\u00abMisit autem Salomon ad Hiram, dicens\u00bb) y Cris\u00f3stomo XXVI, 2 no especifican. San Antonio, Sexag\u00e9sima, apartado 12, evoca el tercer cielo al hablar de los contemplativos. \u00abEn el rapto de Pablo al para\u00edso ve\u00bb presenta la alusi\u00f3n como una explicaci\u00f3n directa de ese episodio.",
+      "required_result": "Recuperar la precisi\u00f3n del estudio extenso con \u00abCris\u00f3stomo recuerda la paz de que gozaba Salom\u00f3n cuando mand\u00f3 decir a Hiram que ya nadie le hac\u00eda la guerra\u00bb y \u00abPara hablar del ciento por uno de los contemplativos, Antonio evoca el rapto de Pablo al tercer cielo\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "research/renderings.toml",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/renderings.toml",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/renderings.toml",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/renderings.toml",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/renderings.toml",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Gregory the Great"
+          ],
+          "component_keys": [
+            "defense-in-weakness"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "defense-in-weakness",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Cyril of Alexandria",
+            "Gregory the Great",
+            "Anthony of Padua"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Cyril of Alexandria",
+            "Gregory the Great",
+            "Anthony of Padua"
+          ],
+          "component_keys": [
+            "hearing-with-fruit"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "hearing-with-fruit",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/generated/scriptural-date-location-page.tex": "eee8b7525c2923a30323b29b0646c34b553584e68ea7d55cb0c9d440adfde70a",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/chronology-annotations.tex": "52b813945e1625d6c7df57ec30eb9c10571679f1023b74aa1387254ee19be70d",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/chronology-table.tex": "2c910f8fd4df7ae661c8bf646beb2af898513277d4a371318d977a20d2aa3747",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/chronology.toml": "bc6363b3b02d285f806b7297a42d4be600a3133b0335c0ef11e99294536ed7f9",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/context.md": "62da97cc0174c1bd306459dca1ae821a6894a27255452aad04e4b6276639938a",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/interpretations.md": "763abcdcaa787f7053d8d364232757d87690ca45caab62eef641a05fc25db6db",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/renderings.toml": "c54ea2204beb537000fc0c62c63b34d46bb7346c4487cd37b85ea4cf7778a4d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/scope.md": "f37bae9946460f829fcd1a9285e089cf0d1f02ee49653ce660c241864f67b43b",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/source-bindings.toml": "7afb2e3408adc94e3700691ffab4ee574dd082fa5f5a023682fa1d8521291189",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/concise/01-inventory.tex": "7b10584cfa40ba44433d45fe6ebe88227dfd98a955f6044c24dfbbbf84fd32a0",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/concise/02-overview.tex": "d444811078f80c37d09b9e9a2672c306c5df76bd23c132e9f7eea6e678abe2fa",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/concise/04-themes.tex": "9a78e3f682d58807e9b66fad2cfbc95307deb0e2434267fe3bf2fd308d8b81d4",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/concise/10-commentary.tex": "6914ef1805241f94924546dc466da7c3bdc94ef3222df116a7ca298214645e0f",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/sections/concise/90-apparatus.tex": "0272859ea17410db5650ecdb192346822fd5bbffd6516e05db7593995324a9c7",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/synthesis.tex": "79f49d095f12ca8ed29da49b794717c65f0aeac67f628da9c9526dedff6d2f7b"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "5f3a0c882608d657",
+            "1c3b9f48283e2e046d31877cf87e61ccb520ae33",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/19-sexagesima",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "La s\u00edntesis espa\u00f1ola de Sexag\u00e9sima permite distinguir el amparo que deja a Pablo seguir cuidando de sus hermanos y la posibilidad de que el perseguidor aprenda a escuchar a Cristo, pero el cotejo con el estudio extenso, el Misal de 1962, la Clementina, las im\u00e1genes de Torres Amat y los comentarios citados exige corregir dos pasajes de los salmos y una precisi\u00f3n de Belarmino. En la tabla, 2 Co 11, 19-33 y 12, 1-9 lleva directamente a Pablo, que escribe desde Macedonia a Corinto sobre sus pruebas y la respuesta de Cristo, con el a\u00f1o 56 d. C. como propuesta de composici\u00f3n, sin que se haya evaluado la paginaci\u00f3n impresa."
+}

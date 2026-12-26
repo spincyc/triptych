@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 5fa867d4785e2341
+COMMIT: 1c3b9f48283e2e046d31877cf87e61ccb520ae33
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-02-14","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-EPISTOLA-001","location":"sections/concise/10-commentary.tex:74","problem":"\u00abLo dan por muerto\u00bb puede sugerir que a Pablo ya lo creen muerto. La expresi\u00f3n se entiende si se piensa en c\u00f3mo lo daban por perdido sus perseguidores, pero la frase remite directamente a 2 Co 6, 9. El Misal, p. 64, dice \u00abquasi morientes\u00bb y Torres Amat, IV, col. 269, \u00abCasi moribundos\u00bb. El estudio extenso conserva ese matiz justo antes de comparar al Ap\u00f3stol con los m\u00e1rtires.","required_result":"Precisar el peligro de muerte en el paso a la comparaci\u00f3n. Por ejemplo, \u00abPablo les cuenta a los corintios que, aunque parece estar a punto de morir, sigue vivo (2 Co 6, 9). Otros murieron en el tormento\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

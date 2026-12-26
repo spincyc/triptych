@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 5f3a0c882608d657
+COMMIT: 1c3b9f48283e2e046d31877cf87e61ccb520ae33
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-31","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-BELARMINO-001","location":"sections/20-commentary.tex:77 y sections/40-hearing-with-fruit.tex:63","problem":"Al lector le queda por averiguar qu\u00e9 aclara la edad de los muchachos de Daniel y cu\u00e1ndo concuerdan la voz y la c\u00edtara. En la explicaci\u00f3n del Sal 42 (43), n\u00fameros 4-6, tomo I, pp. 278-279, Belarmino descarta que Dn 1, 10 pruebe el sentido de \u00abjuventud\u00bb y admite las dos traducciones del salmo. Sit\u00faa en el cielo la concordancia perfecta de voces y obras, tan rara durante nuestra peregrinaci\u00f3n. \u00abBelarmino quiere que\u00bb pierde ese matiz al pasar a la aplicaci\u00f3n de la Poscomuni\u00f3n.","required_result":"Hacer expl\u00edcitos los dos pasos de la explicaci\u00f3n. Por ejemplo, \u00abBelarmino admite tanto el j\u00fabilo que expresa san Jer\u00f3nimo como la juventud que canta la Iglesia. El pasaje de Daniel no resuelve la duda, pues all\u00ed se dice que los muchachos tienen la misma edad\u00bb. Para la c\u00edtara, \u00abBelarmino espera que en el cielo nuestra alabanza y nuestras obras concuerden por completo. Rara vez lo logramos en esta vida. \u00bfQu\u00e9 podr\u00eda o\u00edrse de nosotros cuando ya ha terminado el canto?\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

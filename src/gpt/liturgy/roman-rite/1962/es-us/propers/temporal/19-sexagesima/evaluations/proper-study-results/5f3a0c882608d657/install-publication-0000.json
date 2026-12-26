@@ -1,0 +1,8 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/web-edition.toml",
+  "disposition": "PASS",
+  "iteration": 0,
+  "notes": "In src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima, publication.toml declares main.tex, synthesis.tex and homily.tex. The corresponding records in release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/ are 19-sexagesima.json, 19-sexagesima-synthesis.json and 19-sexagesima-homily.json. The reviewed build/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima.md matched research/web-artifact.json at SHA-256 f9d188a20ef3504693f9a921a643117299db2f89c884cd745a4c5def8b048e6c. The companions are converter-verified only. No PDF or site build. The production audit records HOM-001, WEB-LATIN-001 and the research note on Psalm 82 (83), 17 for follow-up. Reviewed inputs were left intact.",
+  "stage": "install-publication",
+  "summary": "Verified all five independent review inputs, the content schema, all three reader conversions and byte identity of the reviewed Spanish Sexagesima study, then recorded its inspection, three alpha decisions and the links and marker for row 19 of es/library/traditional-latin-mass.md. The coordinator still owes make prepare-browser-data, make check-sources and the deployment gates."
+}

@@ -20,23 +20,23 @@ remains available with the original run identifiers.
 | 2027-01-06 | 1962 | en-US | [Epiphany of the Lord](../../../src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/research/context.md) | `67e6829df7` | [`dc005b6659bcdb39`](../../../src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/evaluations/proper-study-results/dc005b6659bcdb39/record.md) |
 | 2027-01-06 | 1962 | es-US | [Epifanía del Señor](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/context.md) | `a03044d459` | [`9f607779d606be1e`](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/evaluations/proper-study-results/9f607779d606be1e/record.md) |
 | 2027-01-13 | 1962 | en-US | [Baptism of the Lord](../../../src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/context.md) | `a03044d459` | [`d3e95b1e15c1086a`](../../../src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/evaluations/proper-study-results/d3e95b1e15c1086a/record.md) |
-| 2027-01-13 | 1962 | es-US | [Bautismo del Señor](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/context.md) | `1c3b9f4828` | `0c4006a93836e40b` |
+| 2027-01-13 | 1962 | es-US | [Bautismo del Señor](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/context.md) | `1c3b9f4828` | [`0c4006a93836e40b`](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/evaluations/proper-study-results/0c4006a93836e40b/record.md) |
 | 2027-01-24 | 1962 | en-US | [Septuagesima](../../../src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/research/context.md) | `a03044d459` | [`ed84a1ae9a890a31`](../../../src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/evaluations/proper-study-results/ed84a1ae9a890a31/record.md) |
 | 2027-01-24 | 1962 | es-US | [Septuagésima](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/research/context.md) | `a03044d459` | [`fc35435c4c1c02ea`](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/evaluations/proper-study-results/fc35435c4c1c02ea/record.md) |
 | 2027-01-24 | U.S. | en-US | [Third Sunday in Ordinary Time](../../../src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/research/context.md) | `a03044d459` | [`a29ab8f886cf0d53`](../../../src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/evaluations/proper-study-results/a29ab8f886cf0d53/record.md) |
 | 2027-01-24 | U.S. | es-US | [III Domingo del Tiempo Ordinario](../../../src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/research/context.md) | `a03044d459` | [`0c7ccaffcf37799d`](../../../src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/evaluations/proper-study-results/0c7ccaffcf37799d/record.md) |
 | 2027-01-31 | 1962 | en-US | [Sexagesima](../../../src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/research/context.md) | `a03044d459` | [`dd53a0864e8a0426`](../../../src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/evaluations/proper-study-results/dd53a0864e8a0426/record.md) |
-| 2027-01-31 | 1962 | es-US | [Sexagésima](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/context.md) | `1c3b9f4828` | `5f3a0c882608d657` |
+| 2027-01-31 | 1962 | es-US | [Sexagésima](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/context.md) | `1c3b9f4828` | [`5f3a0c882608d657`](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/evaluations/proper-study-results/5f3a0c882608d657/record.md) |
 | 2027-01-31 | U.S. | en-US | [Fourth Sunday in Ordinary Time](../../../src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/research/context.md) | `a03044d459` | [`e30a64c71ce13234`](../../../src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/evaluations/proper-study-results/e30a64c71ce13234/record.md) |
 | 2027-01-31 | U.S. | es-US | [IV Domingo del Tiempo Ordinario](../../../src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/research/context.md) | `a03044d459` | [`4df724ca56bac90c`](../../../src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/evaluations/proper-study-results/4df724ca56bac90c/record.md) |
 | 2027-02-07 | 1962 | en-US | [Quinquagesima](../../../src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/research/context.md) | `a03044d459` | [`d55ee2f627395ff2`](../../../src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/evaluations/proper-study-results/d55ee2f627395ff2/record.md) |
 | 2027-02-07 | 1962 | es-US | [Quincuagésima](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/research/context.md) | `a03044d459` | [`7b79ddab643b4c59`](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/evaluations/proper-study-results/7b79ddab643b4c59/record.md) |
 | 2027-02-07 | U.S. | en-US | [Fifth Sunday in Ordinary Time](../../../src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/research/context.md) | `a03044d459` | [`f5c2aaac6c1a6df2`](../../../src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/evaluations/proper-study-results/f5c2aaac6c1a6df2/record.md) |
 | 2027-02-07 | U.S. | es-US | [V Domingo del Tiempo Ordinario](../../../src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/research/context.md) | `a03044d459` | [`4ffbbec866597095`](../../../src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/evaluations/proper-study-results/4ffbbec866597095/record.md) |
-| 2027-02-14 | 1962 | en-US | [First Sunday of Lent](../../../src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/research/context.md) | `1c3b9f4828` | `15d2b32e43e9c14b` |
-| 2027-02-14 | 1962 | es-US | [I Domingo de Cuaresma](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/research/context.md) | `1c3b9f4828` | `5fa867d4785e2341` |
-| 2027-02-14 | U.S. | en-US | [First Sunday of Lent](../../../src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/context.md) | `1c3b9f4828` | `089426ca82e449e1` |
-| 2027-02-14 | U.S. | es-US | [I Domingo de Cuaresma](../../../src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/context.md) | `1c3b9f4828` | `f423630f3cafcf55` |
+| 2027-02-14 | 1962 | en-US | [First Sunday of Lent](../../../src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/research/context.md) | `1c3b9f4828` | [`15d2b32e43e9c14b`](../../../src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/evaluations/proper-study-results/15d2b32e43e9c14b/record.md) |
+| 2027-02-14 | 1962 | es-US | [I Domingo de Cuaresma](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/research/context.md) | `1c3b9f4828` | [`5fa867d4785e2341`](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent/evaluations/proper-study-results/5fa867d4785e2341/record.md) |
+| 2027-02-14 | U.S. | en-US | [First Sunday of Lent](../../../src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/context.md) | `1c3b9f4828` | [`089426ca82e449e1`](../../../src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/evaluations/proper-study-results/089426ca82e449e1/record.md) |
+| 2027-02-14 | U.S. | es-US | [I Domingo de Cuaresma](../../../src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/context.md) | `1c3b9f4828` | [`f423630f3cafcf55`](../../../src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/evaluations/proper-study-results/f423630f3cafcf55/record.md) |
 
 ## Source checks and revisions
 
@@ -252,3 +252,25 @@ for the promise in the psalm.
 The Year B studies follow the flood and the trial in the desert. The
 revisions distinguish the effects of Communion from the petitions of
 the concluding prayer, and explain the choices in the Simple Gradual.
+
+## Local publication on 26 December
+
+All six version 26 runs reached **ACCEPTED**. The study in each set
+passed an independent web review. The converter also checked the
+comparison and homily. At `a503d52240` the four catalogs linked the
+eighteen new readers. The Spanish entries for Baptism and Sexagesima
+replaced the temporary links to the English editions. The return links
+in the notes now give their instructions in the language of the reader
+(`a68c4c297a`).
+
+The first publication check found that the shared browser data were
+missing. After preparation, the regenerated study in each set matched
+its review receipt byte for byte. The second pass succeeded on all
+twenty-four checks across the six sets. Each run has an archive of its
+own. A second export reproduced all 422 files without redactions.
+The table now links twenty-two accepted runs.
+
+The production reviews retain the readers’ suggestions. For instance,
+the Spanish Sexagesima research note on Psalm 82 (83):17 still describes
+the second clause as a petition. The study and comparison distinguish
+the petition from the future verb that follows.

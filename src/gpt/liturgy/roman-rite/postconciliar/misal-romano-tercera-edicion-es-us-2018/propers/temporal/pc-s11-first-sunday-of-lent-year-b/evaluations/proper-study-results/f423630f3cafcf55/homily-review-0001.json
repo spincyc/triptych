@@ -1,0 +1,256 @@
+{
+  "disposition": "PASS",
+  "findings": [],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simplex-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "simplex-response",
+            "simplex-response-alternative",
+            "second-reading",
+            "acclamation",
+            "gradual-tract",
+            "simplex-second-psalm",
+            "simplex-acclamation",
+            "simplex-tract",
+            "gospel",
+            "gradual-offertory",
+            "simplex-offertory",
+            "offerings",
+            "preface",
+            "communion-bread",
+            "communion-wings",
+            "gradual-communion",
+            "simplex-communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "spoken",
+          "kind": "homily",
+          "path": "sections/homily-10-spoken.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-notes",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily-90-notes.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance",
+        "simplex-entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "gradual-response",
+        "simplex-response",
+        "simplex-response-alternative",
+        "second-reading",
+        "acclamation",
+        "gradual-tract",
+        "simplex-second-psalm",
+        "simplex-acclamation",
+        "simplex-tract",
+        "gospel",
+        "gradual-offertory",
+        "simplex-offertory",
+        "offerings",
+        "preface",
+        "communion-bread",
+        "communion-wings",
+        "gradual-communion",
+        "simplex-communion",
+        "after-communion",
+        "prayer-over-people"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "waters"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simplex-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "simplex-response",
+            "simplex-response-alternative",
+            "second-reading",
+            "acclamation",
+            "gradual-tract",
+            "simplex-second-psalm",
+            "simplex-acclamation",
+            "simplex-tract",
+            "gospel",
+            "gradual-offertory",
+            "simplex-offertory",
+            "offerings",
+            "preface",
+            "communion-bread",
+            "communion-wings",
+            "gradual-communion",
+            "simplex-communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "waters",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Las aguas del diluvio y la vida del bautizado"
+        },
+        {
+          "authors": [
+            "Bede",
+            "Thomas Aquinas",
+            "Jerome",
+            "Augustine of Hippo",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Thomas Aquinas",
+            "Jerome",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "trial"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simplex-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "simplex-response",
+            "simplex-response-alternative",
+            "second-reading",
+            "acclamation",
+            "gradual-tract",
+            "simplex-second-psalm",
+            "simplex-acclamation",
+            "simplex-tract",
+            "gospel",
+            "gradual-offertory",
+            "simplex-offertory",
+            "offerings",
+            "preface",
+            "communion-bread",
+            "communion-wings",
+            "gradual-communion",
+            "simplex-communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "trial",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "El Hijo de Dios en el desierto y la prueba de los suyos"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/homily.tex": "ddd500cb67a6b8cbb926aa72ec6d649d6805a59c117a6f4a1511d8ce4a778a9f",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/interpretations.md": "a05a7693252d7e45e3a1607f837270ec4ba7bb9aa559aee331ad45bacb0a8d9b",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/renderings.toml": "e8a219d7eb4b81d53974e2e158e68c10e8cb472464d4ffc6efe067f7016648e3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/homily-10-spoken.tex": "04cc3e22ab857ffe306b6b53c1b90f44c0c476f4f2f0211071ab56363c53b70e",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/homily-90-notes.tex": "672b7d28f443beaf285c6a899726e5970660e21d84169952d81f4e6c9ddba390"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "f423630f3cafcf55",
+            "1c3b9f48283e2e046d31877cf87e61ccb520ae33",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Apruebo \u00abCuando nos toca defendernos\u00bb y su nota tras cotejar el n.\u00ba 23 de la USCCB, Torres Amat, Beda, santo Tom\u00e1s y el Misal latino de 2002 (pp. 206\u2013207), sin cotejo de los libros lit\u00fargicos impresos en espa\u00f1ol. Las l\u00edneas 25 y 33 explican por qu\u00e9 la buena conciencia de 1 Pe 3, 16 y 21 exige defenderse sin humillar, la 41 distingue el fruto de la Comuni\u00f3n de la s\u00faplica y la 45 funda la esperanza en la humanidad glorificada de Cristo (1443 palabras, 10 min 18 s a 11 min 6 s estimados, sin ensayo cronometrado)."
+}

@@ -1,0 +1,14 @@
+{
+  "disposition": "FAIL",
+  "findings": [
+    {
+      "check": "references-used",
+      "id": "GATE-REFERENCES-USED",
+      "problem": "command exited 1: check-content-preflight error: references-used (homily edition): References entry is cited nowhere in the body: Missale Romanum , edici\u00f3n t\u00edpica de 1962, 13 de enero, pp. 42\u201343. Colecta, n. 287. Ep\u00edstola, Is 60, 1-6, n. 288. Aleluya",
+      "required_result": "This edition must pass the owning references-used check.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "stage": "homily-preflight"
+}

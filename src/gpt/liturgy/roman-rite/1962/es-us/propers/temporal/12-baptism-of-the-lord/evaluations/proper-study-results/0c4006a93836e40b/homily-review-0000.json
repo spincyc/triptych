@@ -1,0 +1,207 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily/90-apparatus.tex:26\u201330, research/production-review.md:168\u2013170, research/source-bindings.toml:181\u2013187,215\u2013220 y research/source-dispositions.toml:243,287",
+      "problem": "La nota y la rese\u00f1a de producci\u00f3n identifican las consultas de Mt 3, 5-6. 13-17 y Jn 4, 1-2 en Torres Amat. Comprob\u00e9 los pasajes en los dos archivos registrados, que respaldan lo predicado. Los registros de los lugares consultados en esas mismas fuentes (22 y 26) solo enumeran Mt 2 y Jn 1, de modo que quien siga esos registros por s\u00ed solos perder\u00e1 las dos consultas adicionales.",
+      "required_result": "Cuando se actualicen los registros de investigaci\u00f3n, a\u00f1adir a la fuente 22 \u00abMt 3, 5-6. 13-17, la protesta de Juan y el descenso del Esp\u00edritu\u00bb y a la 26 \u00abJn 4, 1-2, Jes\u00fas bautiza por medio de los disc\u00edpulos\u00bb, con los lugares y las huellas correspondientes en ambos registros. La predicaci\u00f3n y sus referencias pueden conservarse.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": [
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord",
+      "element_keys": [
+        "introit",
+        "collect",
+        "lesson",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Jerome",
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "recognition"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "recognition",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "Gregory the Great"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "gifts"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "gifts",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/homily.tex": "d369f888884ea3cffad1553012511f810eabce363ed45ed1aad012dba9ee2036",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/interpretations.md": "ed1d639ad9759d094cf01f77bd644deb723febde3ecc1254c7dedde916e41f06",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/renderings.toml": "00a0bf6dbd2488c5da4b3061f2431021957e1018d997df7d59bac147b8ca790e",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/scope.md": "6a1b744ad5e370330aa0ae4878beebe0ab4602e3d5c4976380d3040aebcb8c3a",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/source-bindings.toml": "16fd7522fe38cdbf0712b7e2784fbac8ccbb9584cd892f921454a67cc0030ae9",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/homily/10-body.tex": "b8d0366544b737d3fede6ff265ebedbddb52e072df29ef892ae33862e32879de",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/homily/90-apparatus.tex": "3f1d9756e332aaaccd5a5afad9639c5565ddb4e5b4bc6e25d61f1092d568909e"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "0c4006a93836e40b",
+            "1c3b9f48283e2e046d31877cf87e61ccb520ae33",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Apruebo la homil\u00eda \u00ab\u00bfQui\u00e9n nos bautiz\u00f3?\u00bb y su nota tras cotejarlas con los dos estudios, el Misal de 1962 (pp. 42\u201343), Torres Amat y el tratado V de san Agust\u00edn. En las l\u00edneas 55\u201369, Jn 1, 33 y 4, 1-2 aclaran por qu\u00e9 Cristo sigue bautizando por medio de sus ministros, y en las l\u00edneas 111\u2013131, Is 60, 4-6 y la Colecta preparan la invitaci\u00f3n a escuchar al agraviado sin defender al sacerdote (1457 palabras, de 10 min 24 s a 11 min 12 s a 130\u2013140 palabras por minuto, sin cronometraje humano)."
+}

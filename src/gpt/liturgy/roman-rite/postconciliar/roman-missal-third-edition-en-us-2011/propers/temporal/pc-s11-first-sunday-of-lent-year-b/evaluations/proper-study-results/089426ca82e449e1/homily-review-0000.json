@@ -1,0 +1,258 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily-10-spoken.tex:31, the sickbed visitor",
+      "problem": "The retelling gives the visitor the action \u2018listens\u2019 and leaves out what he says at the bedside. In Challoner Psalm 40:7 and the Simple Gradual, p. 92, second psalm, singing verse 3, he speaks empty words inside and then speaks against the man outside. That change in his speech sharpens the choice facing the eyewitness.",
+      "required_result": "Keep the visitor's two acts of speech audible. For example, \u2018The visitor makes idle conversation at the bedside. Once outside, he speaks against the sick man to the very people who wish him dead.\u2019",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simplex-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "simplex-response",
+            "simplex-response-alternative",
+            "second-reading",
+            "acclamation",
+            "gradual-tract",
+            "simplex-second-psalm",
+            "simplex-acclamation",
+            "simplex-tract",
+            "gospel",
+            "gradual-offertory",
+            "simplex-offertory",
+            "offerings",
+            "preface",
+            "communion-bread",
+            "communion-wings",
+            "gradual-communion",
+            "simplex-communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "spoken",
+          "kind": "homily",
+          "path": "sections/homily-10-spoken.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-notes",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily-90-notes.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance",
+        "simplex-entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "gradual-response",
+        "simplex-response",
+        "simplex-response-alternative",
+        "second-reading",
+        "acclamation",
+        "gradual-tract",
+        "simplex-second-psalm",
+        "simplex-acclamation",
+        "simplex-tract",
+        "gospel",
+        "gradual-offertory",
+        "simplex-offertory",
+        "offerings",
+        "preface",
+        "communion-bread",
+        "communion-wings",
+        "gradual-communion",
+        "simplex-communion",
+        "after-communion",
+        "prayer-over-people"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Cyril of Alexandria",
+            "Gregory the Great"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "waters"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simplex-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "simplex-response",
+            "simplex-response-alternative",
+            "second-reading",
+            "acclamation",
+            "gradual-tract",
+            "simplex-second-psalm",
+            "simplex-acclamation",
+            "simplex-tract",
+            "gospel",
+            "gradual-offertory",
+            "simplex-offertory",
+            "offerings",
+            "preface",
+            "communion-bread",
+            "communion-wings",
+            "gradual-communion",
+            "simplex-communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "waters",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "What perishes in the waters of Baptism?"
+        },
+        {
+          "authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "Gregory the Great",
+            "Ambrose of Milan"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "trial"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simplex-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "simplex-response",
+            "simplex-response-alternative",
+            "second-reading",
+            "acclamation",
+            "gradual-tract",
+            "simplex-second-psalm",
+            "simplex-acclamation",
+            "simplex-tract",
+            "gospel",
+            "gradual-offertory",
+            "simplex-offertory",
+            "offerings",
+            "preface",
+            "communion-bread",
+            "communion-wings",
+            "gradual-communion",
+            "simplex-communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "trial",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Why the beloved Son goes into danger"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/homily.tex": "7fc840df7b7fceaa827c6a51614d35564f47c668aee059916325eda5962c6c2d",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/interpretations.md": "cfa6fd4e7c7c0a16e909bc54eb48e6a766825dea2eba8625d5aa4743992a083b",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/homily-10-spoken.tex": "5da9bec8ac2f0a1cbf6c2b1094e71c12202ef87782c587f62129cb9aff75f3e1",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/homily-90-notes.tex": "50302bc73b7854ce967ff49eea1aaac1ca0fe2be2db0e7a69f376735da6d82b9"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "089426ca82e449e1",
+            "1c3b9f48283e2e046d31877cf87e61ccb520ae33",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "The First Sunday of Lent, Year B, homily and notes pass with one advisory after comparison with both interpretations, four recent Ordinary Time homilies, Lectionary 23, Challoner, the Simple Gradual, the U.S. eMissal, Bede on Mark, Genesis and 1 Peter, and Aquinas III.41.1 and III.73.3. In this untimed reading of 1,347 words (an estimated 10 minutes 47 seconds at 125 words per minute), line 17 connects the clear conscience of 1 Peter 3:16 and 21 to the cost of defending a neighbor at line 37, and the closing application of the prayers extends hope even to the accuser."
+}

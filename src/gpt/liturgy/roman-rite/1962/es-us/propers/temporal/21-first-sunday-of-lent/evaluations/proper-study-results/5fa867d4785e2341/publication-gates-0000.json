@@ -1,0 +1,14 @@
+{
+  "disposition": "FAIL",
+  "findings": [
+    {
+      "check": "public-alpha",
+      "id": "GATE-PUBLIC-ALPHA",
+      "problem": "command exited 1: browser data: browser data is absent at <repo>/.scratch/browser-data; run `make prepare-browser-data` first",
+      "required_result": "Every publication record and catalog link must satisfy the public release contract.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "stage": "publication-gates"
+}

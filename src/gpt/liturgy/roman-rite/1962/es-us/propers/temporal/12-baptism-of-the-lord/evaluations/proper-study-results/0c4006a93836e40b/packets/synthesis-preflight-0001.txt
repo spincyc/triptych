@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 0c4006a93836e40b
+COMMIT: 1c3b9f48283e2e046d31877cf87e61ccb520ae33
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-13","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-002","location":"sections/concise/10-commentary.tex, l\u00edneas 312\u2013318. Comp\u00e1rese sections/40-gifts.tex, l\u00edneas 212\u2013216","problem":"\u00abEl aviso que recibieron los Magos de regresar por otro camino\u00bb abrevia dos hechos de Mt 2, 12. Se les advirti\u00f3 que no volvieran a Herodes y ellos regresaron por otro camino. La homil\u00eda X, 3 y 7, de Gregorio distingue el aviso de lo que hicieron los Magos al recibirlo. La aplicaci\u00f3n al regreso al para\u00edso conserva su sentido.","required_result":"Para la s\u00edntesis bastar\u00eda \u00abGregorio recuerda que los Magos volvieron a su tierra por otro camino (Mt 2, 12)\u00bb. Donde se conserve la advertencia, puede decirse \u00abEn sue\u00f1os se les advirti\u00f3 que no volvieran a Herodes. Los Magos regresaron a su tierra por otro camino\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

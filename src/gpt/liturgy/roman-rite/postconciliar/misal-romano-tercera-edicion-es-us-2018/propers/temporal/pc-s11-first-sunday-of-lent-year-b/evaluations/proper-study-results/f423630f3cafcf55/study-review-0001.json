@@ -1,0 +1,541 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "STU-009",
+      "location": "sections/20-treatment.tex:49\u201356. V\u00e9ase sections/10-texts.tex:61\u201363.",
+      "problem": "\u00abPide tambi\u00e9n que se nos reconozca por nuestro modo de vivir\u00bb introduce la mirada de otros en la segunda petici\u00f3n de la colecta. El inciso \u00abet effectus eius digna conversatione sectemur\u00bb del Misal latino pide que procuremos vivir conforme al misterio de Cristo, como ya explica el estudio al presentar la oraci\u00f3n.",
+      "required_result": "Mantener el acento en la conducta de quienes rezan y conservar la aplicaci\u00f3n al ayuno. Por ejemplo, \u00abEl sacerdote pide tambi\u00e9n que vivamos de acuerdo con el misterio de Cristo. Podemos aprender algo de \u00e9l mientras procuramos hacer lo que \u00e9l hace\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-010",
+      "location": "sections/20-treatment.tex:140\u2013148.",
+      "problem": "La referencia a Casiodoro despu\u00e9s de \u00abpedir con sinceridad la paz de los dem\u00e1s\u00bb puede hacer que el lector le atribuya tambi\u00e9n esa aplicaci\u00f3n del Sal 121 (122). En su exposici\u00f3n del v. 6, Casiodoro interpreta \u00abRogate\u00bb como \u00abinterrogate\u00bb. La petici\u00f3n de paz procede aqu\u00ed de la versi\u00f3n de Torres Amat, que se acaba de comentar.",
+      "required_result": "Colocar la referencia a Casiodoro tras la explicaci\u00f3n de las piedras vivas y la caridad (vv. 3 y 7). Enlazar despu\u00e9s la aplicaci\u00f3n con la versi\u00f3n citada en el estudio, por ejemplo, \u00abAl pedir la paz de Jerusal\u00e9n con las palabras de Torres Amat, podemos pensar en los hermanos a quienes nos une esa caridad\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simplex-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "simplex-response",
+            "simplex-response-alternative",
+            "second-reading",
+            "acclamation",
+            "gradual-tract",
+            "simplex-second-psalm",
+            "simplex-acclamation",
+            "simplex-tract",
+            "gospel",
+            "gradual-offertory",
+            "simplex-offertory",
+            "offerings",
+            "preface",
+            "communion-bread",
+            "communion-wings",
+            "gradual-communion",
+            "simplex-communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simplex-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "simplex-response",
+            "simplex-response-alternative",
+            "second-reading",
+            "acclamation",
+            "gradual-tract",
+            "simplex-second-psalm",
+            "simplex-acclamation",
+            "simplex-tract",
+            "gospel",
+            "gradual-offertory",
+            "simplex-offertory",
+            "offerings",
+            "preface",
+            "communion-bread",
+            "communion-wings",
+            "gradual-communion",
+            "simplex-communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "study-map",
+          "kind": "front-matter",
+          "path": "sections/01-map.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simplex-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "simplex-response",
+            "simplex-response-alternative",
+            "second-reading",
+            "acclamation",
+            "gradual-tract",
+            "simplex-second-psalm",
+            "simplex-acclamation",
+            "simplex-tract",
+            "gospel",
+            "gradual-offertory",
+            "simplex-offertory",
+            "offerings",
+            "preface",
+            "communion-bread",
+            "communion-wings",
+            "gradual-communion",
+            "simplex-communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "texts",
+          "kind": "appointed-text",
+          "path": "sections/10-texts.tex",
+          "references": [
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simplex-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "simplex-response",
+            "simplex-response-alternative",
+            "second-reading",
+            "acclamation",
+            "gradual-tract",
+            "simplex-second-psalm",
+            "simplex-acclamation",
+            "simplex-tract",
+            "gospel",
+            "gradual-offertory",
+            "simplex-offertory",
+            "offerings",
+            "preface",
+            "communion-bread",
+            "communion-wings",
+            "gradual-communion",
+            "simplex-communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "treatment",
+          "kind": "proper-treatment",
+          "path": "sections/20-treatment.tex",
+          "references": [
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simplex-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "simplex-response",
+            "simplex-response-alternative",
+            "second-reading",
+            "acclamation",
+            "gradual-tract",
+            "simplex-second-psalm",
+            "simplex-acclamation",
+            "simplex-tract",
+            "gospel",
+            "gradual-offertory",
+            "simplex-offertory",
+            "offerings",
+            "preface",
+            "communion-bread",
+            "communion-wings",
+            "gradual-communion",
+            "simplex-communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "waters",
+          "kind": "interpretive-lane",
+          "path": "sections/30-waters.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simplex-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "simplex-response",
+            "simplex-response-alternative",
+            "second-reading",
+            "acclamation",
+            "gradual-tract",
+            "simplex-second-psalm",
+            "simplex-acclamation",
+            "simplex-tract",
+            "gospel",
+            "gradual-offertory",
+            "simplex-offertory",
+            "offerings",
+            "preface",
+            "communion-bread",
+            "communion-wings",
+            "gradual-communion",
+            "simplex-communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "trial",
+          "kind": "interpretive-lane",
+          "path": "sections/40-trial.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simplex-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "simplex-response",
+            "simplex-response-alternative",
+            "second-reading",
+            "acclamation",
+            "gradual-tract",
+            "simplex-second-psalm",
+            "simplex-acclamation",
+            "simplex-tract",
+            "gospel",
+            "gradual-offertory",
+            "simplex-offertory",
+            "offerings",
+            "preface",
+            "communion-bread",
+            "communion-wings",
+            "gradual-communion",
+            "simplex-communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simplex-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "simplex-response",
+            "simplex-response-alternative",
+            "second-reading",
+            "acclamation",
+            "gradual-tract",
+            "simplex-second-psalm",
+            "simplex-acclamation",
+            "simplex-tract",
+            "gospel",
+            "gradual-offertory",
+            "simplex-offertory",
+            "offerings",
+            "preface",
+            "communion-bread",
+            "communion-wings",
+            "gradual-communion",
+            "simplex-communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "chronology",
+          "kind": "terminal-apparatus",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": [
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance",
+        "simplex-entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "gradual-response",
+        "simplex-response",
+        "simplex-response-alternative",
+        "second-reading",
+        "acclamation",
+        "gradual-tract",
+        "simplex-second-psalm",
+        "simplex-acclamation",
+        "simplex-tract",
+        "gospel",
+        "gradual-offertory",
+        "simplex-offertory",
+        "offerings",
+        "preface",
+        "communion-bread",
+        "communion-wings",
+        "gradual-communion",
+        "simplex-communion",
+        "after-communion",
+        "prayer-over-people"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "waters"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simplex-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "simplex-response",
+            "simplex-response-alternative",
+            "second-reading",
+            "acclamation",
+            "gradual-tract",
+            "simplex-second-psalm",
+            "simplex-acclamation",
+            "simplex-tract",
+            "gospel",
+            "gradual-offertory",
+            "simplex-offertory",
+            "offerings",
+            "preface",
+            "communion-bread",
+            "communion-wings",
+            "gradual-communion",
+            "simplex-communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "waters",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Las aguas del diluvio y la vida del bautizado"
+        },
+        {
+          "authors": [
+            "Bede",
+            "Thomas Aquinas",
+            "Jerome",
+            "Augustine of Hippo",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Thomas Aquinas",
+            "Jerome",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "trial"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simplex-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "simplex-response",
+            "simplex-response-alternative",
+            "second-reading",
+            "acclamation",
+            "gradual-tract",
+            "simplex-second-psalm",
+            "simplex-acclamation",
+            "simplex-tract",
+            "gospel",
+            "gradual-offertory",
+            "simplex-offertory",
+            "offerings",
+            "preface",
+            "communion-bread",
+            "communion-wings",
+            "gradual-communion",
+            "simplex-communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "trial",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "El Hijo de Dios en el desierto y la prueba de los suyos"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b",
+    "files": {
+      "src/common/chronology-passage-table.tex": "3298206e174497b2ac019d4be82bf530cd10177a205b4b00a96f66a7b3ac38ff",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/generated/scriptural-date-location.tex": "42f9d8b55377db2c6e757bdccd1e8dd0b56cbd3428d2c14cfbceb91f8efe9812",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/main.tex": "13c6e77f0a7613a0c04e08f0f450875f31073729374cdc3cd2f5c4d369aa3417",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/chronology-annotations.tex": "e6823a643899676d884f2d33462da556e4fb4c25c6dbb94848d5a0bc700775d2",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/chronology-table.tex": "4ef552e46ad727afad3a76826c611273ea8f27b698e80eb402b4110de7d69481",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/interpretations.md": "a05a7693252d7e45e3a1607f837270ec4ba7bb9aa559aee331ad45bacb0a8d9b",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/renderings.toml": "e8a219d7eb4b81d53974e2e158e68c10e8cb472464d4ffc6efe067f7016648e3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/scope.md": "5d2f698f6e233670d9dfce7a2698acc0e165836f54bfc19a78edfd3b1c82816d",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/research/source-bindings.toml": "fdbe36d16b02a104204231aa9906c47104eac66bbfd454307076fa2960cb582f",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/00-opening.tex": "f079d2d848ef81d1c48c70120f78c39c231178003af701612f14a91d12331b35",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/01-map.tex": "c5c8d9fc732ec22e902f51ed22d0be1f5db2d71b2022b3f8b721700158a24176",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/10-texts.tex": "11e7c6449471b3501f9616c9cb5eb80345c663db7be3f8e4fe223f384ceb09c6",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/20-treatment.tex": "9467c34775da68421575116a2cb9b12056278b768b1c9bd99b3302ac79737c0b",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/30-waters.tex": "f1dac1d6de295493ec4e38eeaefe70686fc53c9e86ad150a0bb25d2724e92732",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/40-trial.tex": "8b4aa407a206242dca9292066c4a4cc8d736386718a0ed1ba8031ae4b5916ad3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/50-comparison.tex": "d3e1870d1d702865ec7a2f47072a789933d4b930d22623f6ccdae633ebf18f0d",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/sections/90-apparatus.tex": "183f8b9b21e3dd6a64a1a6510b57a195d5c528feb13b052c7928647936182f6a"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "f423630f3cafcf55",
+            "1c3b9f48283e2e046d31877cf87e61ccb520ae33",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Apruebo el estudio en espa\u00f1ol del I Domingo de Cuaresma, a\u00f1o B, tras cotejar las 26 partes y las correcciones de STU-001 a STU-008 con los testimonios b\u00edblicos, lit\u00fargicos y patr\u00edsticos disponibles, sin extender el dictamen a los libros territoriales pendientes de cotejo ni a una edici\u00f3n impresa. En 30-waters, 165\u2013208, se entiende por qu\u00e9 el agua destruye la conducta pasada y salva al bautizado, y c\u00f3mo se relacionan la buena conciencia y la fe sincera (Beda, G\u00e9nesis II, 79 y comentario a 1 Pe 3, 21, PL 93, col. 60), y en 40-trial, 102\u2013117, la posibilidad de conseguir pan por medios ordinarios explica por qu\u00e9 habr\u00eda sido desordenado el milagro propuesto a Jes\u00fas, a diferencia del que aliment\u00f3 a la multitud (Tom\u00e1s, Suma teol\u00f3gica III, cuesti\u00f3n 41, art\u00edculo 4, respuesta a la primera objeci\u00f3n)."
+}

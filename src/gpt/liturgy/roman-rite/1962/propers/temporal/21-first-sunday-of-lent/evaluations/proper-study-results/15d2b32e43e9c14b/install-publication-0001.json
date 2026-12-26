@@ -1,0 +1,14 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent/research/production-review.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "GATE-PUBLIC-ALPHA",
+      "note": "The coordinator's shared make prepare-browser-data job is still running. The driver owes the publication gate retry after preparation. The repository-wide make check-sources and deployment gates remain outstanding.",
+      "outcome": "not-repaired"
+    }
+  ],
+  "iteration": 1,
+  "stage": "install-publication",
+  "summary": "All five accepted review inputs matched, the three entrypoints passed assembly and schema checks, all three readers converted, and the fresh study matched build/web/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent.md byte for byte. I preserved the existing web-edition.toml inspection, production audit, three alpha records at release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent{,-synthesis,-homily}.json and ordered links in row 21 of library/traditional-latin-mass.md while the coordinator prepares browser data for GATE-PUBLIC-ALPHA."
+}

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 5f3a0c882608d657
+COMMIT: 1c3b9f48283e2e046d31877cf87e61ccb520ae33
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-31","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-003","location":"sections/concise/10-commentary.tex:26 y 82","problem":"Dos detalles de la narraci\u00f3n se alejan innecesariamente de los t\u00e9rminos de las fuentes. \u00abLe escribi\u00f3 a Hiram\u00bb precisa un medio que 3 Reyes 5, 2-4 (\u00abMisit autem Salomon ad Hiram, dicens\u00bb) y Cris\u00f3stomo XXVI, 2 no especifican. San Antonio, Sexag\u00e9sima, apartado 12, evoca el tercer cielo al hablar de los contemplativos. \u00abEn el rapto de Pablo al para\u00edso ve\u00bb presenta la alusi\u00f3n como una explicaci\u00f3n directa de ese episodio.","required_result":"Recuperar la precisi\u00f3n del estudio extenso con \u00abCris\u00f3stomo recuerda la paz de que gozaba Salom\u00f3n cuando mand\u00f3 decir a Hiram que ya nadie le hac\u00eda la guerra\u00bb y \u00abPara hablar del ciento por uno de los contemplativos, Antonio evoca el rapto de Pablo al tercer cielo\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -1,0 +1,14 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b/publication.toml",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "GATE-PUBLIC-ALPHA",
+      "note": "The coordinator's shared make prepare-browser-data job is still running. A public-alpha retry after it completes, make check-sources and deployment gates remain owed by the batch. The shared language update in a68c4c297a changed render identities only, with all v6 review inputs unchanged.",
+      "outcome": "not-repaired"
+    }
+  ],
+  "iteration": 1,
+  "stage": "install-publication",
+  "summary": "The five reviews match current inputs, the three entrypoints and readers passed validation, and build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b.md matches the inspected bytes. I confirmed the existing web-edition.toml inspection, research/production-review.md audit, release/publications/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b{,-synthesis,-homily}.json decisions and Year B links in library/novus-ordo-liturgy.md without tracked edits."
+}

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 0c4006a93836e40b
+COMMIT: 1c3b9f48283e2e046d31877cf87e61ccb520ae33
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-13","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-003","location":"sections/40-gifts.tex:91-95","problem":"La menci\u00f3n de que \u00absus propios disc\u00edpulos recibieran un segundo bautismo\u00bb oscurece qui\u00e9n bautizar\u00eda a qui\u00e9n en la objeci\u00f3n. En el Tratado V, 18, \u00abpost te baptizent tui, si te fuerint meliores\u00bb, Agust\u00edn imagina a los seguidores del ministro como posibles administradores del segundo bautismo y pregunta si son mejores que \u00e9l. La conclusi\u00f3n sacramental que sigue en el estudio es correcta.","required_result":"Se puede conservar la condici\u00f3n de Agust\u00edn y aclarar los papeles con \u00abSi el m\u00e9rito del ministro fuera decisivo, \u00bfno tendr\u00edan sus compa\u00f1eros, si fueran mejores que \u00e9l, que bautizar de nuevo a cuantos \u00e9l hab\u00eda bautizado?\u00bb.","severity":"advisory"},{"id":"STU-004","location":"sections/20-commentary.tex:60-68","problem":"\u00abSchuster comenta la correspondencia\u00bb sugiere una explicaci\u00f3n expresa de foris e intus. En Liber Sacramentorum II, p. 201, Schuster elogia la Colecta y conserva la pareja en su versi\u00f3n italiana (\u00abesteriormente\u00bb e \u00abinteriormente\u00bb). La explicaci\u00f3n con los ojos de Juan es del estudio.","required_result":"Ajustar la atribuci\u00f3n, por ejemplo \u00abEl beato Ildefonso Schuster conserva en su versi\u00f3n de la Colecta la diferencia entre foris, por fuera, e intus, por dentro\u00bb. Citar la p. 201 junto a esa frase.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

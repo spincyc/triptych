@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 089426ca82e449e1
+COMMIT: 1c3b9f48283e2e046d31877cf87e61ccb520ae33
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-02-14","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-PSALM-001","location":"sections/20-treatment.tex:25, \u2018There is a further difference within the verse\u2019","problem":"A reader looking inside verse 10 for the earlier request to learn the Lord\u2019s ways will miss it. Bellarmine\u2019s Psalm 24, explanation 10, compares the earlier request in verses 4\u20135 with the refrain\u2019s source in verse 10. The first distinction in this paragraph, between seeking and keeping, already concerns two forms of verse 10.","required_result":"Name the two places where the sense of \u2018ways\u2019 changes. For example, \u2018In verses 4\u20135 we ask how to walk toward God. In verse 10 Bellarmine hears how God comes to us.\u2019","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)
