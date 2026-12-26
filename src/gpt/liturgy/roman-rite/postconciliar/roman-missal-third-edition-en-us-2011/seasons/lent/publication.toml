@@ -1,0 +1,32 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Lent: At the Well and at the Tomb"
+pdfsubject = "Prayer from Ash Wednesday to the beginning of the Paschal Triduum in the dioceses of the United States."
+pdfkeywords = "Lent, baptism, conversion, scrutinies, Holy Week, Roman Missal, United States Lectionary"
+title-style = "series-detail"
+series-line = "A Triptych Seasonal Handbook"
+title = "Lent"
+subtitle = "At the Well and at the Tomb"
+title-detail = "The Roman Missal and the United States Lectionary"
+body = [
+  "sections/05-finding-today",
+  "sections/10-forty-days",
+  "sections/20-praying-lent",
+  "sections/30-ashes",
+  "sections/40-first",
+  "sections/45-second",
+  "sections/50-third",
+  "sections/55-fourth",
+  "sections/60-fifth",
+  "sections/70-holy-week",
+]
+apparatus = [
+  { source = "sections/90-edition", roles = ["scope-appendix"] },
+  { source = "sections/99-references", roles = ["references"] },
+]
