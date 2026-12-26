@@ -1,0 +1,995 @@
+schema = 2
+record_type = "bindings"
+document = "articles/es-us/faith/the-catholic-canon-of-scripture"
+
+# ============================================================================
+# 1. Índices y controles de edición bíblica en dominio público (73 libros)
+# ============================================================================
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.book-index-c15f4757"
+role = "bibliographic"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9bf6225af74c7e9ab3887aa2aafd851766e14dd4b9a3f9f80864a696747b85e0"
+context = "Índice verificado de los 73 libros (46 del Antiguo Testamento y 27 del Nuevo Testamento; 1,334 capítulos; 35,807 versículos) de La Sagrada Biblia de Félix Torres Amat (Barcelona: Montaner y Simón, 1883-1884; Emendatio CC0 1.0), inspeccionado en disco (74 líneas LF)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-aliases-9faa4ed4"
+role = "bibliographic"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ffe440c780962fc45a6c73900651976830b7b3bf94f458e5a1dabbc8cbfabf78"
+context = "Tabla de equivalencias de versículos de Torres Amat (55 líneas LF) que registra los cinco capítulos con divergencias respecto a la Vulgata Clementina latVUC (incluyendo la fusión de Eclo 29, 16-18 en Eclo 29, 16)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-f5fb50f1"
+role = "bibliographic"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a29c52805cfec22d34ca4bba79e6ed492cf2f54b95f930649c92d7c030b9c23b"
+context = "Registro de cotejo de 191 versículos de Torres Amat frente a las páginas digitalizadas del impreso de 1883-1884 (192 líneas LF), incluyendo la conformidad confirmada de Bar 4, 37 y Bar 5, 7."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-26102476"
+role = "bibliographic"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:dcae97418be41f8dee31b480b3e5f54e31f7c0aabacbbb8151f2353d46957e08"
+context = "Registro de las tres lecturas con enmienda conocida respecto a las hojas escaneadas de Torres Amat (Sal 79, 15; Is 40, 10; Mc 13, 4; 4 líneas LF), verificado para confirmar que ninguna afecta los pasajes citados en este estudio."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.book-index-fcad78c2"
+role = "bibliographic"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cd732db34b9d1a0bb8482d9b65569675fc9650d599c8fb8f2e34d09a7852c4c0"
+context = "Índice verificado de los 73 libros (46 del Antiguo Testamento y 27 del Nuevo Testamento; 1,334 capítulos) de la Vulgata Sixto-Clementina (eBible latVUC; dominio público), inspeccionado en disco (74 líneas LF)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-aliases-721524f2"
+role = "bibliographic"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c3f69d2ab9fcc34b26e56cea6dd16bc74953bbc832eb2fe8141ad3a21ae210eb"
+context = "Tabla de equivalencias de versículos de la Vulgata Clementina latVUC (30 líneas LF), inspeccionada como control de correspondencias con Torres Amat y la numeración hebrea/griega."
+
+# ============================================================================
+# 2. Sagrada Escritura en español: Félix Torres Amat (1883-1884; dominio público)
+#    9 libros deuterocanónicos y más extensos + 10 protocanónicos AT + 18 NT
+# ============================================================================
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-17-tobias-32fd58bc"
+loci = ["Tob.1.20", "Tob.4.7-11", "Tob.4.16-17", "Tob.7.15", "Tob.8.9", "Tob.8.19", "Tob.12.6", "Tob.12.8-15", "Tob.13.21-23"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:80f505f18d569f2ec9be3f2d3bcc1d81be0496fe387051fa9576781e953927ab"
+context = "Texto bíblico de estudio en español (Torres Amat, 1883-1884; 17-tobias.tsv, 299 líneas LF) inspeccionado en disco para el bloque ta-tob-12-8-15 (L0245-L0246, L0249, L0252) y paralelos evangélicos, apocalípticos y litúrgicos de Tobías."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-18-judit-a628662b"
+loci = ["Jdt.1.5", "Jdt.8.11-16", "Jdt.9.16", "Jdt.13.23", "Jdt.15.10", "Jdt.15.11", "Jdt.16.17"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:37ab3cfdc3744ef819212a4291322bd98cfd9d0e56e661799e6a3a3074a3a592"
+context = "Texto bíblico de estudio en español (Torres Amat, 1883-1884; 18-judit.tsv, 347 líneas LF) inspeccionado en disco para el bloque ta-jdt-13-23-15-10 (L0275 y L0311-L0312), Jdt 1, 5 y el control de la divergencia recensional de Jdt 8, 13-14 frente al griego."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-19-ester-b6cc28fa"
+loci = ["Est.1.1", "Est.9.31", "Est.10.4", "Est.11.1", "Est.13.8-17", "Est.14.3", "Est.14.12-13", "Est.14.19", "Est.15.11", "Est.15.16-17", "Est.16.16", "Est.16.21"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6c127eddc86027375ca68aed289405880447f4cb3a23582d29ee796e43d64dc4"
+context = "Texto bíblico de estudio en español (Torres Amat, 1883-1884; 19-ester.tsv, 276 líneas LF) inspeccionado en disco para ta-est-11-1 (L0179), ta-est-13-9-14-3-19 (L0205, L0217, L0233) y verificación de la glosa del traductor «á Dios» en Est 9, 31 (L0164) ausente del latín y el hebreo."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-25-sabiduria-f85a0e31"
+loci = ["Sab.1.7", "Sab.2.12-20", "Sab.2.23-24", "Sab.3.1-7", "Sab.5.18-21", "Sab.6.8", "Sab.7.25-26", "Sab.8.7", "Sab.9.13", "Sab.9.17", "Sab.11.18", "Sab.11.24", "Sab.12.12", "Sab.12.20", "Sab.13.1-9", "Sab.14.24-27", "Sab.15.7", "Sab.16.13", "Sab.18.14-15"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:463464caaca04bff5e4d31bbf025277d468e675d6e6ffe69a05d71e5a16cc64b"
+context = "Texto bíblico de estudio en español (Torres Amat, 1883-1884; 25-sabiduria.tsv, 440 líneas LF) inspeccionado en disco para ta-sab-2-12-20 (L0029-L0037), ta-sab-7-25-26 (L0157-L0158) y paralelos neotestamentarios de Sabiduría."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-26-eclesiastico-76f3e51f"
+loci = ["Eclo.1.1", "Eclo.2.5", "Eclo.3.33", "Eclo.4.1", "Eclo.5.13", "Eclo.6.25-29", "Eclo.7.15", "Eclo.7.39", "Eclo.10.17-18", "Eclo.11.18-20", "Eclo.15.11-21", "Eclo.24.12-16", "Eclo.24.23-32", "Eclo.28.2", "Eclo.29.13", "Eclo.34.26-27", "Eclo.35.11", "Eclo.35.15-16", "Eclo.36.18", "Eclo.44.1", "Eclo.50.1", "Eclo.50.29", "Eclo.51.31-35"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fcf54d9648cbf1917d71f0f319e2b56ab494c583196a1f03e0733880ac568ace"
+context = "Texto bíblico de estudio en español (Torres Amat, 1883-1884; 26-eclesiastico.tsv, 1,591 líneas LF; omite el Prólogo) inspeccionado en disco para ta-eclo-24-12-32, ta-eclo-11-18-20, ta-eclo-51-31-35 y paralelos evangélicos y epistolares."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-30-baruc-e5db5f75"
+loci = ["Bar.3.9-12", "Bar.3.36-38", "Bar.4.1", "Bar.4.7", "Bar.4.37", "Bar.5.7", "Bar.6.1-3", "Bar.6.72"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8b4e55a4a0dd9dfa2871d2bea8fb7ec767ed87067c0abbc65e64e3e8d3606aaf"
+context = "Texto bíblico de estudio en español (Torres Amat, 1883-1884; 30-baruc.tsv, 214 líneas LF, con la Carta de Jeremías como cap. 6) inspeccionado en disco para ta-bar-3-36-38 (L0094-L0096), las lecturas vigiliares de Bar 3 y el paralelo con 1 Cor 10, 20."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-32-daniel-002a31f1"
+loci = ["Dn.3.39", "Dn.3.52", "Dn.3.57-59", "Dn.3.86-88", "Dn.12.3", "Dn.13.22-23", "Dn.13.45", "Dn.13.54-59", "Dn.13.64-65", "Dn.14.4", "Dn.14.32-37", "Dn.14.41-42"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0a4cb641931eef91a9d2e3b7d626d230f93bb1e41c4ac2097e4cc014b4079388"
+context = "Texto bíblico de estudio en español (Torres Amat, 1883-1884; 32-daniel.tsv, 532 líneas LF, con el Cántico de los Tres Jóvenes, Susana en cap. 13 y Bel y el Dragón en cap. 14) inspeccionado en disco para ta-dn-3-57-59-86-88 y controles de Daniel extenso."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-45-1-macabeos-9c031538"
+loci = ["1Mac.1.57", "1Mac.1.59-60", "1Mac.2.19-22", "1Mac.4.46", "1Mac.4.52-59", "1Mac.14.41", "1Mac.16.23-24"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:50ce3d59dcaf672205e0cf81e21d10c241a753a44bed0b81b6592e06e4da98f7"
+context = "Texto bíblico de estudio en español (Torres Amat, 1883-1884; 45-1-macabeos.tsv, 930 líneas LF) inspeccionado en disco para ta-1mac-4-52-59 (L0250-L0257) y el trasfondo histórico de la fiesta de la Dedicación (Jn 10, 22-23)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-46-2-macabeos-6d21b98a"
+loci = ["2Mac.1.10", "2Mac.1.18", "2Mac.2.13-15", "2Mac.2.24", "2Mac.6.19-30", "2Mac.7.9-36", "2Mac.10.5-8", "2Mac.12.43-46", "2Mac.13.4", "2Mac.15.14"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ec15679420e5246dbf8b113bfca08ab01f96b6e0b334737df040553f8ccc6f78"
+context = "Texto bíblico de estudio en español (Torres Amat, 1883-1884; 46-2-macabeos.tsv, 559 líneas LF) inspeccionado en disco para ta-2mac-2-13-15 (L0050-L0052), ta-2mac-7-28-29 (L0246-L0247), ta-2mac-12-43-46 (L0444-L0447) y los relatos del martirio e intercesión."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-01-genesis-52830a88"
+loci = ["Gn.47.31"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:708818f1b72c2182e1044126b26d04ffed6e645d0b6065a1c419941b48b6c763"
+context = "Control en español de Torres Amat (1883-1884; 01-genesis.tsv, L1452) para Gn 47, 31 en contraste con la cita de la Septuaginta en Heb 11, 21."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-05-deuteronomio-a85ba49b"
+loci = ["Dt.10.17", "Dt.24.14", "Dt.32.11", "Dt.32.17", "Dt.32.43"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4a3df13af7429a47d53e799ce7d09de05f43e1854909400a843c84f5f77b2218"
+context = "Control en español de Torres Amat (1883-1884; 05-deuteronomio.tsv) para Dt 10, 17; 24, 14; 32, 11. 17. 43 (en contraste con Heb 1, 6, 1 Cor 10, 20 y Mc 10, 19)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-07-jueces-a0473e70"
+loci = ["Judg.5.24"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3f19655e0a0dcec0bdde4b4300148e55fb67e0038b84e5b7753d569239f4c0e1"
+context = "Texto bíblico de estudio en español (Torres Amat, 1883-1884; 07-jueces.tsv, 619 líneas LF, L0139) inspeccionado en disco para Jue 5, 24 en contraste con Jdt 13, 23 y Lc 1, 42."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-14-2-cronicas-d25656f7"
+loci = ["2Cr.24.20-22"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4d188daf3bd6dc731235eb05f8458e0e59868cde43d63af6d2535e1e5499eb6f"
+context = "Control en español de Torres Amat (1883-1884; 14-2-cronicas.tsv, L0504-L0506) para 2 Cr 24, 20-22 en el examen de Mt 23, 35 y Lc 11, 51."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-20-job-7ad65b34"
+loci = ["Job.5.11", "Job.5.13"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a361a5d2f3f68f54f02863ebd2ba9a48843c2fcb2e2cdd00f2a6a6cead41dbcb"
+context = "Texto bíblico de estudio en español (Torres Amat, 1883-1884; 20-job.tsv, 1,071 líneas LF, L0094, L0096) inspeccionado en disco para Job 5, 11 (en contraste con Lc 1, 52 y Eclo 10, 17-18) y Job 5, 13 (citado en 1 Cor 3, 19)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+loci = ["Sal.21.8-9", "Sal.38.7", "Sal.39.7"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+context = "Control en español de Torres Amat (1883-1884; 21-salmos.tsv, numeración de la Vulgata) para Sal 21 (22), 8-9 (L0289-L0290), Sal 38 (39), 7 y Sal 39 (40), 7 (L0616, «oidos perfectos» frente a «cuerpo» en Heb 10, 5)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-22-proverbios-c3143fbe"
+loci = ["Prov.10.12", "Prov.10.25", "Prov.22.8", "Prov.25.6-7"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:015ab32962b713877b0d901b139336c4ed74f0dc3152f97e99aac0fa2cc25e3e"
+context = "Control en español de Torres Amat (1883-1884; 22-proverbios.tsv) para Prov 10, 12. 25; 22, 8 (sin la cláusula de la LXX reflejada en 2 Cor 9, 7) y 25, 6-7."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
+loci = ["Is.7.14", "Is.38.10", "Is.40.13", "Is.59.17"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
+context = "Control en español de Torres Amat (1883-1884; 27-isaias.tsv) para Is 7, 14; 38, 10; 40, 13 y 59, 17 junto a los paralelos de Sabiduría y el Nuevo Testamento."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-28-jeremias-65ceb9ac"
+loci = ["Jer.6.16", "Jer.18.6", "Jer.26.20-23"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0f800b1446db35cf3952457d2406a182527aeb995a34d5d3f6a7d87b1ef6b01c"
+context = "Control en español de Torres Amat (1883-1884; 28-jeremias.tsv) para Jer 6, 16; 18, 6 y 26, 20-23 (muerte del profeta Urías bajo Joaquín)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-42-ageo-0ee872ef"
+loci = ["Agg.2.7"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7ff6385ccce51d472b5a49ad672b8c950a992a4099c69b7d20723df8494f82ee"
+context = "Texto bíblico de estudio en español (Torres Amat, 1883-1884; 42-ageo.tsv, 39 líneas LF, L0022, correspondiente a Ag 2, 6 en la numeración hebrea citada en Heb 12, 26) inspeccionado en disco."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-47-mateo-ffe80191"
+loci = ["Mt.6.7", "Mt.6.14-15", "Mt.7.12", "Mt.11.28-30", "Mt.13.43", "Mt.16.18", "Mt.23.34-37", "Mt.25.35-40", "Mt.27.39-43"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:04e4919b2acb76f233b78b8b6fc6061f4d0fa392334ff054953545c7a7c3e446"
+context = "Texto bíblico de estudio en español (Torres Amat, 1883-1884; 47-mateo.tsv, 1,071 líneas LF) inspeccionado en disco para ta-mt-11-28-30 (L0344-L0346) y resonancias evangélicas con el deuterocanon."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-48-marcos-2985cc80"
+loci = ["Mc.10.19", "Mc.11.25"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9ffa69f2f18a74670cb12340352de5de493c3b742f4897d8d8e0128af0029a2f"
+context = "Control en español de Torres Amat (1883-1884; 48-marcos.tsv, L0392) para Mc 10, 19 («No hacer mal á nadie», frente al griego me apostereses y la Vulgata Clementina ne fraudem feceris, evitando la errata latVUC «fraudum») y Mc 11, 25."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
+loci = ["Lc.1.1-4", "Lc.1.28", "Lc.1.42", "Lc.1.52", "Lc.6.31", "Lc.11.49-51", "Lc.12.16-21", "Lc.13.34", "Lc.14.8-11", "Lc.24.44-45"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
+context = "Texto bíblico de estudio en español (Torres Amat, 1883-1884; 49-lucas.tsv, 1,152 líneas LF) inspeccionado en disco para ta-lc-12-19-20 (L0586-L0587), ta-lc-24-44 (L1143) y paralelos lucanos."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-50-juan-0467ac80"
+loci = ["Jn.6.35", "Jn.10.22-23", "Jn.10.36", "Jn.21.25"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ae8e2976b313a7f51a6539dd64fb94e1065a02e955c5cd0b5d2b0e0547bd9e3b"
+context = "Texto bíblico de estudio en español (Torres Amat, 1883-1884; 50-juan.tsv, 880 líneas LF) inspeccionado en disco para ta-jn-10-22-23 (L0461-L0462), Jn 6, 35 y Jn 21, 25."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-51-hechos-de-los-apostoles-0b020d02"
+loci = ["Hch.10.34", "Hch.16.1-3", "Hch.17.28"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c0565264b887de9ac76952edbcfae59b77b44ac3cb1918429cb020317c65737a"
+context = "Control en español de Torres Amat (1883-1884; 51-hechos-de-los-apostoles.tsv) para Hch 10, 34; 16, 1-3 y 17, 28 (cita de Arato)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-52-romanos-873e1b3c"
+loci = ["Rom.1.18-32", "Rom.2.11", "Rom.9.19-23", "Rom.11.34"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a0c4084e1ddc6597ef891a73d6bbd4b2bb8122ad2fd1d1d4f4c1050c34c3ba74"
+context = "Control en español de Torres Amat (1883-1884; 52-romanos.tsv) para los paralelos paulinos con Sabiduría y Eclesiástico en Rom 1, 18-32; 2, 11; 9, 19-23 y 11, 34."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-53-1-corintios-b8295cde"
+loci = ["1Cor.2.10-11", "1Cor.2.16", "1Cor.3.19", "1Cor.10.9-10", "1Cor.10.20", "1Cor.15.33"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:11d31a79ef79a43c77e201be7efd5bdc0d22efd94f060891232993c79330ce88"
+context = "Control en español de Torres Amat (1883-1884; 53-1-corintios.tsv) para 1 Cor 2, 10-11. 16; 3, 19; 10, 9-10. 20 y 15, 33 (cita de Menandro)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-54-2-corintios-86d847a2"
+loci = ["2Cor.9.7"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9181b25933425e3049b94bd5397726ed272127a52612bcb201fec4849639c695"
+context = "Control en español de Torres Amat (1883-1884; 54-2-corintios.tsv) para 2 Cor 9, 7 junto a Eclo 35, 11 y LXX Prov 22, 8a."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-56-efesios-4442f9e2"
+loci = ["Ef.6.11-17"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e535817aa0da47898ff00412d809a6a73c0fd831c252fdf1190b56ea439ac9fe"
+context = "Control en español de Torres Amat (1883-1884; 56-efesios.tsv) para Ef 6, 11-17 (la armadura de Dios en relación con Sab 5, 18-21 e Is 59, 17)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-60-2-tesalonicenses-fc7b2be2"
+loci = ["2Thess.2.14"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:19e111015c6acf4c114d026d794d2c4fe82558af255004ef53cf3cdcd06efaf7"
+context = "Texto bíblico de estudio en español (Torres Amat, 1883-1884; 60-2-tesalonicenses.tsv, 47 líneas LF, L0027, correspondiente a 2 Tes 2, 15 en la numeración griega) inspeccionado en disco para las tradiciones orales y escritas."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-61-1-timoteo-89760517"
+loci = ["1Tim.3.15"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c7580df7da20eead9e66cd7650ee23f15716b9373c0838cf1df16d14b74f36bf"
+context = "Texto bíblico de estudio en español (Torres Amat, 1883-1884; 61-1-timoteo.tsv, 114 líneas LF, L0051) inspeccionado en disco para 1 Tim 3, 15 («la Casa de Dios, que es la Iglesia del Dios vivo, columna y apoyo de la verdad»)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-62-2-timoteo-f460ede3"
+loci = ["2Tim.1.16-18", "2Tim.3.15-17"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b1d9b2aebd2f337ed743c62661ee4d3f7244f9e5558a0f748833228279d8bb0d"
+context = "Texto bíblico de estudio en español (Torres Amat, 1883-1884; 62-2-timoteo.tsv, 84 líneas LF) inspeccionado en disco para ta-2tim-3-15-17 (L0060-L0062) y la oración por Onesíforo en 2 Tim 1, 16-18."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-63-tito-f049bef5"
+loci = ["Tit.1.12-13"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8d28ff4508d8cf0b3c6d0829deb5bf312911c136cf17ca29199e05c5b744a77f"
+context = "Control en español de Torres Amat (1883-1884; 63-tito.tsv) para Tit 1, 12-13 (cita de Epiménides analizada junto a san Juan Crisóstomo, Hom. III sobre Tito)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-65-hebreos-88555682"
+loci = ["Heb.1.3", "Heb.1.6", "Heb.10.5", "Heb.11.21", "Heb.11.35-39", "Heb.12.26"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:28aa860831f2f230946bb7bb722600eb678339821abe4be5f1736e91657bd00f"
+context = "Texto bíblico de estudio en español (Torres Amat, 1883-1884; 65-hebreos.tsv, 304 líneas LF) inspeccionado en disco para ta-heb-11-35 (L0245) y las citas septuagintales de Heb 1, 3. 6; 10, 5; 11, 21 y 12, 26."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-66-santiago-375be859"
+loci = ["Sant.1.13-19", "Sant.5.3-6", "Sant.5.20"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:10fcdf4bef42430b490723d6d7946048df2cdc6e766582069f8d7f3c3dd7d66b"
+context = "Control en español de Torres Amat (1883-1884; 66-santiago.tsv) para los paralelos sapienciales de Santiago con Eclesiástico y Tobías."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-67-1-pedro-3d1458bc"
+loci = ["1Pe.1.6-7", "1Pe.4.8"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0241b83278712194fed181ea95a09681c49b78f60cf6e44187c878fe1e7cdb4a"
+context = "Control en español de Torres Amat (1883-1884; 67-1-pedro.tsv) para 1 Pe 1, 6-7 y 4, 8 en relación con Sab 3, 5-7, Eclo 2, 5, Prov 10, 12 y Tob 4, 11."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-72-judas-41fad5a3"
+loci = ["Jds.1.9", "Jds.1.14-15"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c1901e5f820c3495a2253fc41f7d60538f23b3d21a463d7f1737536041611748"
+context = "Control en español de Torres Amat (1883-1884; 72-judas.tsv) para Jds 9 y 14-15 en la distinción metodológica entre alusión a escritos extracanónicos y canonicidad."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-73-apocalipsis-8f520747"
+loci = ["Ap.1.4", "Ap.8.2-4", "Ap.17.14", "Ap.19.1-6", "Ap.19.16", "Ap.21.18-21"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:85778944240f5b3648306de48c97773e58f060d0f8357cd5e1edf274fb048ec4"
+context = "Control en español de Torres Amat (1883-1884; 73-apocalipsis.tsv) para los paralelos con Tob 12, 12. 15; 13, 21-22 y 2 Mac 13, 4."
+
+# ============================================================================
+# 3. Control latino bíblico y testigo directo del Prólogo de Eclesiástico:
+#    Vulgata Clementina (eBible latVUC; dominio público) — 37 libros
+# ============================================================================
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-17-tobias-3dc64cc2"
+loci = ["Tob.1.20", "Tob.4.7-11", "Tob.4.16-17", "Tob.7.15", "Tob.8.9", "Tob.8.19", "Tob.12.6", "Tob.12.8-15", "Tob.13.21-23"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fb95e09d5e28038b576a383adb4f2a20a378ad3066b404e912aa80ca939c5a30"
+context = "Control latino de la Vulgata Clementina (17-tobias.tsv, 299 líneas LF) para todos los pasajes de Tobías."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-18-judith-c271f5df"
+loci = ["Jdt.1.5", "Jdt.8.11-16", "Jdt.9.16", "Jdt.13.23", "Jdt.15.10", "Jdt.15.11", "Jdt.16.17"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9ed4805df154dede90e044e7cc6813ae6d4236ba3b5392ad34796f8e36bee0bf"
+context = "Control latino de la Vulgata Clementina (18-judith.tsv, 347 líneas LF) para Judit (L0275, L0311-L0312; Jdt 1, 5), confirmando la divergencia recensional de Jdt 8, 13-14 frente al griego."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-19-esther-eabb4220"
+loci = ["Esth.1.1", "Esth.9.31", "Esth.10.4", "Esth.11.1", "Esth.13.8-17", "Esth.14.3", "Esth.14.12-13", "Esth.14.19", "Esth.15.11", "Esth.15.16-17", "Esth.16.16", "Esth.16.21"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7d1a4dff1bd803198a4d2850170f74ad022fc5159a56d6a73c2e1aadd4070007"
+context = "Control latino de la Vulgata Clementina (19-esther.tsv, 276 líneas LF) que verifica 0 nombres divinos en Est 1, 1-10, 3 (Est 9, 31: «jejunia, et clamores») frente a 41 menciones divinas explícitas en 31 versículos de Est 10, 4-16, 24."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-25-wisdom-bfeace21"
+loci = ["Wis.1.7", "Wis.2.12-20", "Wis.2.23-24", "Wis.3.1-7", "Wis.5.18-21", "Wis.6.8", "Wis.7.25-26", "Wis.8.7", "Wis.9.13", "Wis.9.17", "Wis.11.18", "Wis.11.24", "Wis.12.12", "Wis.12.20", "Wis.13.1-9", "Wis.14.24-27", "Wis.15.7", "Wis.16.13", "Wis.18.14-15"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:01e5e218108eb21d6687c5b3827acc8fba2a63a49e0bbd1a444d9b75f0926653"
+context = "Control latino de la Vulgata Clementina (25-wisdom.tsv, 440 líneas LF) para todos los pasajes de Sabiduría."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-26-ecclesiasticus-47e0c32c"
+loci = ["Ecclus.1.1", "Ecclus.2.5", "Ecclus.3.33", "Ecclus.4.1", "Ecclus.5.13", "Ecclus.6.25-29", "Ecclus.7.15", "Ecclus.7.39", "Ecclus.10.17-18", "Ecclus.11.18-20", "Ecclus.15.11-21", "Ecclus.24.12-16", "Ecclus.24.23-32", "Ecclus.28.2", "Ecclus.29.13", "Ecclus.34.26-27", "Ecclus.35.11", "Ecclus.35.15-16", "Ecclus.36.18", "Ecclus.44.1", "Ecclus.50.1", "Ecclus.50.29", "Ecclus.51.31-35"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4684fa2aecac39a227241c498dc62c7533a1d2a760a7e2040f6ce6383ffa848e"
+context = "Testigo latino directo en dominio público (26-ecclesiasticus.tsv, 1,593 líneas LF) para la traducción propia directa del Prólogo de Eclesiástico (vulgata-eclo-prologo, incluido en L0002 bajo Ecclus 1:1) y control textual de todos los pasajes citados de Sirácida."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-30-baruch-97262d58"
+loci = ["Bar.3.9-12", "Bar.3.36-38", "Bar.4.1", "Bar.4.7", "Bar.4.37", "Bar.5.7", "Bar.6.1-3", "Bar.6.72"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6a36235533263a567ac2fd0246f3ecb787151ea1055ecf5305291da9f135f71c"
+context = "Control latino de la Vulgata Clementina (30-baruch.tsv, 214 líneas LF) para Baruc y la Carta de Jeremías (cap. 6)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-32-daniel-3ca259b5"
+loci = ["Dan.3.39", "Dan.3.52", "Dan.3.57-59", "Dan.3.86-88", "Dan.12.3", "Dan.13.22-23", "Dan.13.45", "Dan.13.54-59", "Dan.13.64-65", "Dan.14.4", "Dan.14.32-37", "Dan.14.41-42"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ae0e4b0004c2512a90fde4b632b6cfa2a0d608a71f9cd58c98d54d3aa0904cb6"
+context = "Control latino de la Vulgata Clementina (32-daniel.tsv, 532 líneas LF) para Daniel extenso (incluyendo las transliteraciones schino/prino en 13, 54-59 y la cláusula exclusivamente latina de 14, 42)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-45-1-machabees-80d0fe28"
+loci = ["1Mach.1.57", "1Mach.1.59-60", "1Mach.2.19-22", "1Mach.4.46", "1Mach.4.52-59", "1Mach.14.41", "1Mach.16.23-24"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d6431b4517be7986a86dcabac33588c31289c94aafcaa2f7417755328dff264e"
+context = "Control latino de la Vulgata Clementina (45-1-machabees.tsv, 930 líneas LF) para 1 Macabeos."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-46-2-machabees-4959f585"
+loci = ["2Mach.1.10", "2Mach.1.18", "2Mach.2.13-15", "2Mach.2.24", "2Mach.6.19-30", "2Mach.7.9-36", "2Mach.10.5-8", "2Mach.12.43-46", "2Mach.13.4", "2Mach.15.14"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:edd412041f8571573bad883b5ec88a8330a311e5908748cda7c148d49536e7b9"
+context = "Control latino de la Vulgata Clementina (46-2-machabees.tsv, 559 líneas LF) para 2 Macabeos."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-01-genesis-aef47948"
+loci = ["Gen.47.31"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5df2123b7aac068d93661dfff80cc9cd65231a5056a1e8688ade8551d006da79"
+context = "Control latino de la Vulgata Clementina (01-genesis.tsv, L1452) para Gn 47, 31."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-05-deuteronomy-d8a18f11"
+loci = ["Deut.10.17", "Deut.24.14", "Deut.32.11", "Deut.32.17", "Deut.32.43"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ae1a6fff86f123489da5aaf0ea8d91b55c8c1f5a4a19138d92fa62824f5e8eee"
+context = "Control latino de la Vulgata Clementina (05-deuteronomy.tsv) para Deuteronomio."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-07-judges-b9cc78c2"
+loci = ["Judg.5.24"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b9da1c4d6f2fec6762dd5e393a3e2bbd0e1fe96cdd7f0541778a162eb23fe39a"
+context = "Control latino de la Vulgata Clementina (07-judges.tsv, 619 líneas LF, L0139) para Jue 5, 24."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-14-2-paralipomenon-3215c20c"
+loci = ["2Par.24.20-22"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3797809559e9a4bd63ccacd9c470498e83bac1a95fdd38632ecdd5dde1ae03c9"
+context = "Control latino de la Vulgata Clementina (14-2-paralipomenon.tsv, L0504-L0506) para 2 Cr 24, 20-22."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-20-job-91c227ad"
+loci = ["Job.5.11", "Job.5.13"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4324eb4fa3c528a3881f8005b17049ab72581e9e22b493137f234a992a64a2f6"
+context = "Control latino de la Vulgata Clementina (20-job.tsv, 1,071 líneas LF, L0094, L0096) para Job 5, 11 y 5, 13."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+loci = ["Ps.21.8-9", "Ps.38.7", "Ps.39.7"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+context = "Control latino de la Vulgata Clementina (21-psalms.tsv, Salterio galicano) para Sal 21 (22), 8-9; Sal 38 (39), 7 y Sal 39 (40), 7 («aures autem perfecisti mihi»)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-22-proverbs-36a7353f"
+loci = ["Prov.10.12", "Prov.10.25", "Prov.22.8", "Prov.25.6-7"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d3e5b28e416db87362a8546947249ec430f2c20519e9ddd053a88449da263425"
+context = "Control latino de la Vulgata Clementina (22-proverbs.tsv) para Prov 10, 12. 25; 22, 8 y 25, 6-7."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+loci = ["Isa.7.14", "Isa.38.10", "Isa.40.13", "Isa.59.17"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+context = "Control latino de la Vulgata Clementina (27-isaias.tsv) para Is 7, 14; 38, 10; 40, 13 y 59, 17."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-28-jeremias-b95e824b"
+loci = ["Jer.6.16", "Jer.18.6", "Jer.26.20-23"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c98fbf3b45d0574987077decf419c93dd9b50901a4a298cd7df79eb64a54cdbe"
+context = "Control latino de la Vulgata Clementina (28-jeremias.tsv) para Jer 6, 16; 18, 6 y 26, 20-23."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-42-aggeus-c1b39678"
+loci = ["Agg.2.7"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6c9e3cabf563c74ee4be6ddd088b97e37299d34b55887efaa9bec3d27d1b0c13"
+context = "Control latino de la Vulgata Clementina (42-aggeus.tsv, 39 líneas LF, L0022) para Ag 2, 7 (hebreo Ag 2, 6)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+loci = ["Matt.6.7", "Matt.6.14-15", "Matt.7.12", "Matt.11.28-30", "Matt.13.43", "Matt.16.18", "Matt.23.34-37", "Matt.25.35-40", "Matt.27.39-43"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+context = "Control latino de la Vulgata Clementina (47-matthew.tsv) para los pasajes citados de Mateo."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-48-mark-ab7b8b95"
+loci = ["Mark.10.19", "Mark.11.25"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b735f8e604c3e75982f2a5b38d3f9340c60bf3764ae851e54be2a26cc50846fe"
+context = "Control latino de la Vulgata Clementina (48-mark.tsv) para Mc 10, 19 (ne fraudem feceris; se documenta y evita la errata tipográfica «fraudum» del archivo latVUC) y Mc 11, 25."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+loci = ["Luke.1.1-4", "Luke.1.28", "Luke.1.42", "Luke.1.52", "Luke.6.31", "Luke.11.49-51", "Luke.12.16-21", "Luke.13.34", "Luke.14.8-11", "Luke.24.44-45"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+context = "Control latino de la Vulgata Clementina (49-luke.tsv) para los pasajes citados de Lucas."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-50-john-1542486b"
+loci = ["John.6.35", "John.10.22-23", "John.10.36", "John.21.25"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c270c6a7cd8dcc3b81e1a00becf4d7749677c846e7c0f8abfa315e1b11bf210d"
+context = "Control latino de la Vulgata Clementina (50-john.tsv) para los pasajes citados de Juan."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-51-acts-d47f5064"
+loci = ["Acts.10.34", "Acts.16.1-3", "Acts.17.28"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4a21475f42acd74fc5380e8520edad4b6629b27846fba3a830ee351ba50b8baf"
+context = "Control latino de la Vulgata Clementina (51-acts.tsv) para Hechos de los Apóstoles."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-52-romans-b5092f0e"
+loci = ["Rom.1.18-32", "Rom.2.11", "Rom.9.19-23", "Rom.11.34"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ea1ee4fa64e6aba7f80af9f1c6ef053bdfaaed70f99b318dbe7d10ed2db4b697"
+context = "Control latino de la Vulgata Clementina (52-romans.tsv) para Romanos."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-53-1-corinthians-82f86d50"
+loci = ["1Cor.2.10-11", "1Cor.2.16", "1Cor.3.19", "1Cor.10.9-10", "1Cor.10.20", "1Cor.15.33"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c82beb331c7ee02b49e217eb826eb024d8c87614af17bbb662f8374cd5880b74"
+context = "Control latino de la Vulgata Clementina (53-1-corinthians.tsv) para 1 Corintios."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-54-2-corinthians-3f55ae7b"
+loci = ["2Cor.9.7"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ea2cf7fbc67cab278014e3602d0ba89a0c5fed1d0c21d075ae20d83e28ec8d61"
+context = "Control latino de la Vulgata Clementina (54-2-corinthians.tsv) para 2 Cor 9, 7."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-56-ephesians-d9b55031"
+loci = ["Eph.6.11-17"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4d2596708ce220f89b008d96cdf3fc6367d6f4698b2abe567517bac4f836648b"
+context = "Control latino de la Vulgata Clementina (56-ephesians.tsv) para Ef 6, 11-17."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-60-2-thessalonians-79eff09a"
+loci = ["2Thess.2.14", "2Thess.2.15"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e628295eb293c1ec0b965de2d0a8e23732c7db61eec3de24719aae103a3e9410"
+context = "Control latino de la Vulgata Clementina (60-2-thessalonians.tsv, 48 líneas LF, L0027-L0028) para 2 Tes 2, 14-15."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-61-1-timothy-29f12dfa"
+loci = ["1Tim.3.15"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c2c3e3ebae8df57b422225638c610e2cace440b8a39a71cf03309e98d2f729c9"
+context = "Control latino de la Vulgata Clementina (61-1-timothy.tsv, 114 líneas LF, L0051) para 1 Tim 3, 15."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-62-2-timothy-92bec3c7"
+loci = ["2Tim.1.16-18", "2Tim.3.15-17"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:895704226787e5084a7672131554a40429582137bc1644481cdb01fa71651134"
+context = "Control latino de la Vulgata Clementina (62-2-timothy.tsv) para 2 Tim 1, 16-18 y 3, 15-17."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-63-titus-83aa7065"
+loci = ["Titus.1.12-13"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4434d1e24e43571b069936a7fced03afa045cd8a94182a5e992d0268cfcb2ac7"
+context = "Control latino de la Vulgata Clementina (63-titus.tsv) para Tit 1, 12-13."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-65-hebrews-86bab25c"
+loci = ["Heb.1.3", "Heb.1.6", "Heb.10.5", "Heb.11.21", "Heb.11.35-39", "Heb.12.26"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:93020342c4fcb4cf5048061e4033bdf9d92049dc7b3ccfc354c3f892cf14e9bf"
+context = "Control latino de la Vulgata Clementina (65-hebrews.tsv) para Hebreos."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-66-james-4f2a3f26"
+loci = ["Jas.1.13-19", "Jas.5.3-6", "Jas.5.20"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:30339547e37acefe937efc4a0ed2efb34abe698a2c614aff72e0beb3c00f3a66"
+context = "Control latino de la Vulgata Clementina (66-james.tsv) para Santiago."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-67-1-peter-7398fdf6"
+loci = ["1Pet.1.6-7", "1Pet.4.8"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:07af396c4c2c2eac39b396a9531b9a9aaac458362361b50803f0ccadfaceddb8"
+context = "Control latino de la Vulgata Clementina (67-1-peter.tsv) para 1 Pedro."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-72-jude-d9bb65d4"
+loci = ["Jude.1.9", "Jude.1.14-15"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d1bd49e560b2057c4e140d20a3df22401086d7be1303469ea9e7df9ae790c724"
+context = "Control latino de la Vulgata Clementina (72-jude.tsv) para Judas 9 y 14-15."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-73-apocalypse-8f990cb5"
+loci = ["Rev.1.4", "Rev.8.2-4", "Rev.17.14", "Rev.19.1-6", "Rev.19.16", "Rev.21.18-21"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1e09288828e4aec305ad49b08772c911f0d6a98526f66f7a5c47ed359ecad92b"
+context = "Control latino de la Vulgata Clementina (73-apocalypse.tsv) para Apocalipsis."
+
+# ============================================================================
+# 4. Control griego del Nuevo Testamento en dominio público:
+#    Robinson-Pierpont 2018 Byzantine Textform (8 libros citados en disco)
+# ============================================================================
+
+[[bindings]]
+source_id = "artifact.robinson-pierpont.greek-new-testament-byzantine-textform.rp2018-byztxt-unicode-csv.ccat-csv-mat-1f31b338"
+loci = ["Mt 6, 7. 14-15", "Mt 7, 12", "Mt 11, 28-30", "Mt 13, 43", "Mt 16, 18", "Mt 23, 34-37", "Mt 25, 35-40", "Mt 27, 39-43"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:323fd6cf817d2e412c365eafe1f2c2b2b3937369be45c3e40c16803be6247e38"
+context = "Control griego bizantino en dominio público (Robinson-Pierpont 2018; MAT.csv, 1,072 líneas LF) para Mateo."
+
+[[bindings]]
+source_id = "artifact.robinson-pierpont.greek-new-testament-byzantine-textform.rp2018-byztxt-unicode-csv.ccat-csv-mar-b58af87a"
+loci = ["Mc 10, 19", "Mc 11, 25"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a8cbde064a15eeafe5098b60e3125c00580c978d4d604fae5264eeccc6384871"
+context = "Control griego bizantino en dominio público (Robinson-Pierpont 2018; MAR.csv, 679 líneas LF) para Mc 10, 19 (μὴ ἀποστερήσῃς) y Mc 11, 25."
+
+[[bindings]]
+source_id = "artifact.robinson-pierpont.greek-new-testament-byzantine-textform.rp2018-byztxt-unicode-csv.ccat-csv-luk-82225821"
+loci = ["Lc 1, 1-4. 28. 42. 52", "Lc 6, 31", "Lc 11, 49-51", "Lc 12, 16-21", "Lc 13, 34", "Lc 14, 8-11", "Lc 24, 44-45"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0dcb9cf834727b00d8e1796afb84d1fb28f251444982dd5cbc9b56cbdad7de86"
+context = "Control griego bizantino en dominio público (Robinson-Pierpont 2018; LUK.csv, 1,151 líneas LF) para Lucas."
+
+[[bindings]]
+source_id = "artifact.robinson-pierpont.greek-new-testament-byzantine-textform.rp2018-byztxt-unicode-csv.ccat-csv-joh-1e4f4305"
+loci = ["Jn 6, 35", "Jn 10, 22-23. 36", "Jn 21, 25"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:29b2daef412b8cead0025d8070cd43a52e7faa0d183c110da45e01d3c83ee0aa"
+context = "Control griego bizantino en dominio público (Robinson-Pierpont 2018; JOH.csv, 880 líneas LF) para Juan (incluyendo τὰ ἐγκαίνια en Jn 10, 22)."
+
+[[bindings]]
+source_id = "artifact.robinson-pierpont.greek-new-testament-byzantine-textform.rp2018-byztxt-unicode-csv.ccat-csv-act-4f355f70"
+loci = ["Hch 10, 34", "Hch 16, 1-3", "Hch 17, 28"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8478960f8a452c583fd7664a825aa83c4cdffeff3d55133ba2b7eeff1c349476"
+context = "Control griego bizantino en dominio público (Robinson-Pierpont 2018; ACT.csv, 1,005 líneas LF) para Hechos (incluyendo la cita de Arato en Hch 17, 28)."
+
+[[bindings]]
+source_id = "artifact.robinson-pierpont.greek-new-testament-byzantine-textform.rp2018-byztxt-unicode-csv.ccat-csv-1pe-29fd83a2"
+loci = ["1 Pe 1, 6-7", "1 Pe 4, 8"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e7e43295e5b7920cf7122f0d5dde58125efa661236c0321a5b982088d7c68cf1"
+context = "Control griego bizantino en dominio público (Robinson-Pierpont 2018; 1PE.csv, 106 líneas LF) para 1 Pedro."
+
+[[bindings]]
+source_id = "artifact.robinson-pierpont.greek-new-testament-byzantine-textform.rp2018-byztxt-unicode-csv.ccat-csv-jud-ae708604"
+loci = ["Jds 9", "Jds 14-15"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0a604e22c29a4bd03a0a5ba68f9aa0b09869648dceb414f8c44a7e6d6272cd1a"
+context = "Control griego bizantino en dominio público (Robinson-Pierpont 2018; JUD.csv, 26 líneas LF) para Judas."
+
+[[bindings]]
+source_id = "artifact.robinson-pierpont.greek-new-testament-byzantine-textform.rp2018-byztxt-unicode-csv.ccat-csv-rev-ddfbc25d"
+loci = ["Ap 1, 4", "Ap 8, 2-4", "Ap 17, 14", "Ap 19, 1-6. 16", "Ap 21, 18-21"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:dcb8eb144a219c1bef1bf3a81c2a8dbdc0a26028a78ab737e566ca9db704fbe5"
+context = "Control griego bizantino en dominio público (Robinson-Pierpont 2018; REV.csv, 405 líneas LF) para Apocalipsis (incluyendo Ἁλληλουϊά en Ap 19, 1-6)."
+
+# ============================================================================
+# 5. Testigos conciliares y papales en latín de dominio público (7 artefactos)
+# ============================================================================
+
+[[bindings]]
+source_id = "artifact.first-vatican-council.dei-filius.latin-vatican-web-2026-07-24.historical-latin-text-1577b504"
+loci = ["complete-text"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cadfa054445c5ceb7764e430f82ff9e357466ad837f0e874307239e34f4651e4"
+context = "Texto latino histórico en dominio público de la Constitución dogmática Dei Filius (Concilio Vaticano I, 24 de abril de 1870; 121 líneas LF), inspeccionado en disco en Caput II (L0039, chars 1182-2082 y L0041), Caput III (L0053) y Canon III.3 (L0103) para vaticano1-dei-filius-cap2-canon y vaticano1-dei-filius-can-3-3; se excluye expresamente Canon II.4 (L0095) por la errata «inspíralos»."
+
+[[bindings]]
+source_id = "artifact.papal.leo-xiii.hf-l-xiii-enc-18111893-providentissimus-deus.2026-10-26-vatican-la.latin-text-e09062bc4caf"
+loci = ["L0015 (Vulgata y lenguas originales)", "L0021 (Florencia, Trento y Vaticano I sobre el canon)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:21f7c74e97c4f179c1a673d8accb14cce66da1c990b5cf91a4ffa3d0db3c3847"
+context = "Texto latino histórico en dominio público de la encíclica Providentissimus Deus de León XIII (18 de noviembre de 1893; 31 líneas LF), inspeccionado en disco en L0015 (chars 2544-3480, base de leon-xiii-providentissimus-1893) y L0021 (chars 10192-11326)."
+
+[[bindings]]
+source_id = "artifact.papal.benedict-xv.hf-ben-xv-enc-15091920-spiritus-paraclitus.2026-10-26-vatican-la.latin-text-49ebcf2e9126"
+loci = ["L0027 (Vulgata aprobada en Trento)", "L0029 (San Jerónimo, cátedra de Pedro y regla eclesial)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:87426d39a7e759106678b581ba6f31947808b2a32b281fd993eacd5faa0a2b11"
+context = "Texto latino histórico en dominio público de la encíclica Spiritus Paraclitus de Benedicto XV (15 de septiembre de 1920; 343 líneas LF), inspeccionado en disco en L0027 (chars 489-997) y L0029 (chars 4025-4559, base de benedicto-xv-spiritus-paraclitus-1920)."
+
+[[bindings]]
+source_id = "artifact.bullarium-romanum.volume-05.1860-turin-latin.ocr-88dad1019102"
+loci = ["Concilio de Florencia, bula Cantate Domino (4 feb. 1442), § 6 (L008092-L008119)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2eb12c76ac4d115ee9dfa4a399af57ed27d15e41daab076494ab19245a257d4e"
+context = "Texto latino en dominio público del Bullarium Romanum vol. V (Turín, 1860; 102,520 líneas LF), inspeccionado en disco en L008092-L008119 para la traducción propia directa del canon de 73 libros en la bula Cantate Domino (florencia-cantate-domino-1442)."
+
+[[bindings]]
+source_id = "artifact.bullarium-romanum.volume-07.1862-turin-latin.reading-order-c906c8a9a6ff"
+loci = ["Pío IV, bula Benedictus Deus (26 ene. 1564; L030425-L030440)", "Pío IV, bula Iniunctum nobis (13 nov. 1564; L040493-L040503)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9106ec45f3fbc328de5cf439696c61b365851b6faed52384db85c5bfa25e0579"
+context = "Texto latino en dominio público del Bullarium Romanum vol. VII (Turín, 1862; 127,315 líneas LF), inspeccionado en disco para la confirmación papal del Concilio de Trento (Benedictus Deus) y la Profesión de Fe Tridentina sobre las Tradiciones y la Escritura (Iniunctum nobis)."
+
+[[bindings]]
+source_id = "artifact.mansi.sacrorum-conciliorum-collectio.florence-1759-tomus-3.ia-djvu-text-246aa1a1"
+loci = ["tomus-3-coll-891-892", "tomus-3-coll-1040-1042"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6225d3ff3f5666128dde8c0083e27c491d3b789e73dc7598478e612b8e8e581c"
+context = "Texto latino en dominio público de Mansi, Sacrorum conciliorum nova et amplissima collectio, t. III (Florencia, 1759; 120,903 líneas LF), inspeccionado en disco para el Concilio III de Cartago (397) can. 47 (L085342-L085375; base de cartago-397-canon-47) y la carta Consulenti tibi VII del papa san Inocencio I (405; L100341-L100388)."
+
+[[bindings]]
+source_id = "artifact.bullarium-romanum.volume-01.1857-turin-latin.ocr-decd610eee55"
+loci = ["Decretum Gelasianum (L096535-L096554 y L096579-L096608)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:de3e93f1c2e054c5eae98c58695e3100782da34cef5c9121300d92254edbe349"
+context = "Texto latino en dominio público del Bullarium Romanum vol. I (Turín, 1857; 104,392 líneas LF), inspeccionado en disco para las listas canónicas del Decretum Gelasianum."
+
+# ============================================================================
+# 6. Testigos patrísticos y escolásticos en latín y griego de dominio público
+#    (12 artefactos: 9 latinos + 3 griegos)
+# ============================================================================
+
+[[bindings]]
+source_id = "artifact.augustine.de-civitate-dei.hoffmann-csel40-2-harvard-1900.chapter-18-44-b80efec4"
+loci = ["18.44"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:461b7737edc4be59b87c500fe0338c7c7ce7f41ff99c767d6e228592be1db04c"
+context = "Texto latino crítico en dominio público de san Agustín, De civitate Dei XVIII, 44 (CSEL 40/2, Hoffmann, 1900; 1 línea LF, L0001, chars 1949-2540), base de la traducción propia directa agustin-ciudad-de-dios-18-44."
+
+[[bindings]]
+source_id = "artifact.augustine.de-civitate-dei.hoffmann-csel40-2-harvard-1900.maccabees-paragraph-cb8710ea"
+loci = ["18.36"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f80bcbfd80c5931c7a94a271de6e78c6f73d7c32b5ded9033ddd36bb60a527d0"
+context = "Texto latino crítico en dominio público de san Agustín, De civitate Dei XVIII, 36, apertura (CSEL 40/2, Hoffmann, 1900; 1 línea LF, L0001, chars 410-1135), base de la traducción propia directa agustin-ciudad-de-dios-18-36."
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-185.1845-migne-pl38.ia-djvu-text-de2c5a46"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d0a7efbe88650877087935110e9f138f9a9ced13a1d616f30f185e0754174232"
+context = "Volumen latino completo en dominio público de Migne Patrologia Latina vol. 38 (1845; 104,444 líneas LF), inspeccionado en disco en el Sermón 300 de san Agustín (In solemnitate Martyrum Machabaeorum, cols. 1376-1377, 1379-1380; cc. 1 y 6, L096659-L096700 y L096844-L096867), base de agustin-sermon-300-macabeos."
+
+[[bindings]]
+source_id = "artifact.ambrose.de-officiis.krabinger-tuebingen-1857.maccabees-sections-d9e7213b"
+loci = ["I.40-41 (L0006-L0007)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:14a232d977dad4fdd2cd3872bd23f17470f5a95c7c7f4cd3e64054b38660bef2"
+context = "Texto latino crítico en dominio público de san Ambrosio de Milán, De officiis I, 40-41 (ed. Krabinger, Tubinga, 1857; 7 líneas LF, L0006-L0007), base de la traducción propia directa ambrosio-de-officiis-macabeos."
+
+[[bindings]]
+source_id = "artifact.jerome.commentaria-in-danielem.migne-pl-25-wikisource-1845.latin-text-3fe4ba4f"
+loci = ["Prologus (L0002, chars 2701-4167)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:af19be1ff491a3bb7234fc7ccf67fe4c99b601c29a77e7ec902c416a4b20e482"
+context = "Texto latino en dominio público de san Jerónimo, Commentaria in Danielem, Prólogo (Migne PL 25, 1845; 81 líneas LF, L0002, chars 2701-4167), base de la traducción propia directa jeronimo-daniel-prologo."
+
+[[bindings]]
+source_id = "artifact.jerome.quaestiones-hebraicae-in-genesim.latin-vallarsi-migne-pl-23.quaestiones-latin-text-9924ed7b"
+loci = ["praefatio"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4da38c0c3395963bd07f31f7c9cc742d7dfa4afd1b4d0cd113ba519133257bf9"
+context = "Texto latino en dominio público de san Jerónimo, Quaestiones Hebraicae in Genesim, Praefatio (Vallarsi / Migne PL 23; 223 líneas LF, L0001, chars 2603-3145), base de la traducción propia directa jeronimo-quaestiones-hebraicae-praef."
+
+[[bindings]]
+source_id = "artifact.jerome.commentarii-in-ieremiam.2026-sophia-scriptura-csel59-latin.complete-normalized-b63ebcde"
+loci = ["0.1", "1.4"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:03682ccf80b2d8a8dc4817bb6919fcc30042bc1018288f6b7c406367344e15f7"
+context = "Texto latino en dominio público de san Jerónimo, Commentarii in Ieremiam (CSEL 59; 386 líneas LF), inspeccionado en L0001 (omisión de Baruc en el prólogo) y L0005 (cita de Sab 4, 9 como «alio propheta») como control de la práctica pastoral de san Jerónimo."
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.complete-discourses-e39141b2"
+loci = ["Hom. II (L0003)", "Hom. VII (L0008)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a64c30d93aeeadf2ca43a9bb2e503e33777ddcb7f06f20a569c2ade075e627c9"
+context = "Texto griego politónico en dominio público de san Juan Crisóstomo, Homilías sobre la Carta a los Hebreos (Migne PG 63, 1862; 35 líneas LF), inspeccionado en Hom. VII (L0008, chars 15708-15857, base de crisostomo-hebreos-hom7, citando Sab 4, 8-9 como ἡ Γραφή) y Hom. II."
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homilies-on-philippians.1860-pg62-migne-reading-room.complete-greek-homilies-35d0918c"
+loci = ["Hom. II (L0003)", "Hom. III (L0004)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9456839f4246ba299803bdf230b633790213d5df6d8c9844195d568c3dabe664"
+context = "Texto griego politónico en dominio público de san Juan Crisóstomo, Homilías sobre la Carta a los Filipenses (Migne PG 62, 1860; 16 líneas LF), inspeccionado en Hom. II (L0003) y Hom. III (L0004, chars 2458-2717, base de crisostomo-filipenses-hom3, enlazando Sal 32, 22, Eclo 2, 10 y Rom 5, 5)."
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homilies-on-titus.1860-pg62-migne-reading-room.complete-greek-homilies-3d29f0d8"
+loci = ["Hom. III (L0003)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b580f71121913ae131549beb0f007e8614ba4a4c59c3d0d25fb7d115ea87172e"
+context = "Texto griego politónico en dominio público de san Juan Crisóstomo, Homilías sobre la Carta a Tito (Migne PG 62, 1860; 6 líneas LF), inspeccionado en Hom. III (L0003, chars 498-1084, base de crisostomo-tito-hom3 sobre Epiménides y Arato)."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3001-text-6b983435"
+loci = ["II-II.5.3.corpus", "II-II.5.3.reply-2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9a9a90783e88266399f227f4add10bb45a9cf122f0919d11c984d597362fe562"
+context = "Texto latino leonino en dominio público de santo Tomás de Aquino, Summa theologiae II-II, q. 5, a. 3 (vía Corpus Thomisticum; 702 líneas LF), inspeccionado en disco en II-II, q. 5, a. 3, c. (L0300, chars 279-1098, base de tomas-st-ii-ii-5-3-iglesia) y ad 2 (L0302)."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.sth4040-text-22082723"
+loci = ["III.40.1.sed-contra"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:90468a8a923c37ce9269639d216633e12f5fb3a7c60468cdffb545bf7b32405b"
+context = "Texto latino leonino en dominio público de santo Tomás de Aquino, Summa theologiae III, q. 40, a. 1, sed contra (vía Corpus Thomisticum; 216 líneas LF, L0005), base de tomas-st-iii-40-1-baruc donde cita Bar 3, 38 como Escritura autoritativa."
+
+# ============================================================================
+# 7. Testigos litúrgicos en latín de dominio público (8 artefactos)
+# ============================================================================
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.pdf-text-layout-6ca97fd7"
+loci = ["Kalendis Augustis, Natale Machabeorum (L015990-L015997)", "Vigilia Pascual y Vigilia de Pentecostés, Baruc 3 (L009807-L009810 y L009958-L009962)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0da5f3259e645fa4908aa632beef47483824fccf4e5b83ddc7e60b0f313fe9bb"
+context = "Texto latino en dominio público del Sacramentario Gregoriano Hadrianum (ed. H. A. Wilson, 1915; 20,619 líneas LF), inspeccionado en disco para el Prefacio del 1 de agosto de los santos Macabeos (hadriano-prefacio-macabeos) y las profecías vigiliares de Baruc 3."
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.historical-book-ocr-e4500b54"
+loci = ["Liber II, xli (Natale Machabaeorum; L018397-L018417)", "Liber III, xxiv (Missa pro Itinerantibus, Tobías y Rafael; L022487-L022495)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2d64972c72d09c7bfef6a319f05023a9752ba6eb5a5da0a57c90829339f3f5b2"
+context = "Texto latino en dominio público del Antiguo Sacramentario Gelasiano (ed. H. A. Wilson, Oxford, 1894; 36,964 líneas LF), inspeccionado en disco para la Misa de los santos Macabeos y la Misa por los viajeros que invoca al arcángel san Rafael enviado a Tobías."
+
+[[bindings]]
+source_id = "artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.ia-djvu-text-3a2a496d"
+loci = ["Dominica ad Laudes, Canticum Trium Puerorum (L013025-L013032)", "Ordo Commendationis Animae (L092873-L092891)", "Itinerarium Clericorum y Tob 12, 6 (L093481-L093500 y L093892-L093898)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9a7f0f1c2f8fce50f4bdf1111e28f9e91d2bea0cb5581004cc2591a2e36fc5eb"
+context = "Texto latino en dominio público del Breviarium Romanum (Pustet, Ratisbona, 1888, Pars Hiemalis; 115,263 líneas LF), inspeccionado en disco para el Benedicite de Laudes dominicales, la Recomendación del Alma (Daniel, los Tres Jóvenes y Susana) y el Itinerarium (Tobías y san Rafael)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+loci = ["Gratiarum actio Benedicite (L010791-L010799)", "Susana en Cuaresma (L024585-L024625)", "Sábado Santo y Vigilia de Pentecostés, Baruc 3 (L035009-L035022 y L045470-L045483)", "Fiestas marianas, Eclo 24 y Jdt 13/15 (L068031-L068067 y L106252-L106264)", "1 de agosto, Ss. Macabeos (L070103-L070114)", "Misa nupcial, Tob 7-8 (L088353-L088359)", "Misa de difuntos, 2 Mac 12, 43-46 (L090435-L090456)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+context = "Texto latino en dominio público del Missale Romanum (Pustet, Ratisbona, 1862; 108,905 líneas LF), testigo litúrgico plenario inspeccionado en disco para las lecturas, antífonas y fiestas deuterocanónicas del rito romano."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.1889-tournai-desclee-leo-xiii-recognitum.ia-djvu-ocr-715f57fd"
+loci = ["Gratiarum actio Benedicite (L008986-L008990)", "Missa pro Sponso et Sponsa, Tob 7-8 (L087528-L087540)"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1e2fa64e68288f89f1e52927076ec6f28c9bbf68e9feabcb6ed4ba4235d194ce"
+context = "Texto latino en dominio público del Missale Romanum (Tournai: Desclée, 1889; 116,637 líneas LF), inspeccionado como control secundario del rito romano junto a Pustet 1862."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.venice-1570.missale-romanum-1570-text-563f4dd2"
+loci = ["Missa in Anniversario Defunctorum, 2 Mac 12, 43-46 (L082920-L082928)"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e76b722596e6d4f31cf9ec2c7d4af5d34cbac1377e03b6926b67866f545a32d4"
+context = "Texto latino en dominio público del Missale Romanum de san Pío V (Venecia, 1570, editio princeps; 84,442 líneas LF), inspeccionado como control histórico de continuidad para la lectura de 2 Mac 12, 43-46 en las misas de difuntos."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pre-1955-holy-saturday-prophecies-latin-615560cf"
+loci = ["easter-vigil/oration-after-the-sixth-prophecy (L0008)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c59195e46b7e8930c4cbcfb6aa63e8855879039b82ba00cead27830f6869b96f"
+context = "Transcripción verificada en latín de dominio público del Missale Romanum (Tours: Mame, 1922; 16 líneas LF), inspeccionada en disco en L0008 para la oración colecta tras la sexta profecía del Sábado Santo (Baruc 3; base de misal-1922-sabado-santo-baruc)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.martyrologium-romanum.rome-propaganda-fide-1902.ia-djvu-text-a536fca7"
+loci = ["Kalendis Augusti: Septem Fratres Machabaei (L015303-L015309)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:41317544b690f2a7b48fc64cf64639ae32df4b5976e5cc8461c3c65bb8f1e9e0"
+context = "Texto latino en dominio público del Martyrologium Romanum (Roma: Propaganda Fide, 1902; 33,087 líneas LF), inspeccionado en disco en L015303-L015309 sobre la fiesta del 1 de agosto y las reliquias de los santos Macabeos en San Pietro in Vincoli."
+
+# ============================================================================
+# 8. Registros bibliográficos y de contexto histórico solo a nivel catalogado
+#    (sin huella ni reproducción literal de artefactos restringidos)
+# ============================================================================
+
+[[bindings]]
+source_id = "edition.second-vatican-council.dei-verbum.latin-aas-58-1966"
+loci = ["8", "10", "11-12", "14-16", "21"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Edición oficial latina en Acta Apostolicae Sedis 58 (1966) de la Constitución dogmática Dei Verbum (Concilio Vaticano II, 18 de noviembre de 1965), vinculada estrictamente a nivel catalográfico para paráfrasis doctrinal independiente de los nn. 8, 10, 11-12, 14-16 y 21; cero citas literales ni reproducción de texto restringido."
+
+[[bindings]]
+source_id = "work.council-of-trent.canones-et-decreta"
+loci = ["sessio-4-decretum-1", "sessio-4-decretum-2"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Referencia catalográfica de los dos decretos de la Sesión IV del Concilio Ecuménico de Trento (8 de abril de 1546: Decretum de canonicis Scripturis y Decretum de editione et usu sacrorum librorum); al permanecer remoto el volumen completo latino de Tauchnitz 1887, su contenido canónico y textual se atestigua directamente en latín de dominio público mediante Dei Filius cap. 2, Providentissimus Deus, Spiritus Paraclitus y las bulas de Pío IV."
+
+[[bindings]]
+source_id = "edition.eusebius.ecclesiastical-history.greek-schwartz-mommsen-gcs-1908"
+loci = ["3.10.1", "4.26.13", "6.25.1"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Edición crítica griega en dominio público de Eusebio de Cesarea, Historia eclesiástica (GCS, ed. Schwartz-Mommsen, 1908; archivo remoto), vinculada a nivel catalográfico para la transmisión histórica de Flavio Josefo (Contra Apión I, 38-42 en HE III, 10), san Melitón de Sardes (HE IV, 26) y Orígenes (HE VI, 25) expuesta en prosa analítica."
+
+[[bindings]]
+source_id = "work.augustine.de-doctrina-christiana"
+loci = ["II.8"]
+role = "context"
+states = ["cataloged"]
+context = "Referencia catalográfica de san Agustín, De doctrina christiana II, 8 (catálogo canónico de los setenta y tres libros y criterio de recepción de las Iglesias), expuesta en prosa analítica sin artefacto latino independiente en disco."
+
+[[bindings]]
+source_id = "work.cyprian.de-mortalitate"
+loci = ["23"]
+role = "context"
+states = ["cataloged"]
+context = "Referencia catalográfica de san Cipriano de Cartago, De mortalitate (recepción prenicena africana de Tobías y Sabiduría), expuesta en prosa analítica."
+
+[[bindings]]
+source_id = "edition.thomas-aquinas.summa-theologiae.leonine-v4-1888"
+loci = ["I.1.8.reply-2"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Edición crítica latina Leonina vol. IV (Roma, 1888) de santo Tomás de Aquino, Summa theologiae I, q. 1, a. 8, ad 2 (argumentación teológica a partir de las Escrituras canónicas), expuesta en prosa analítica en la sección 08 sin traducción mediada por el inglés."
