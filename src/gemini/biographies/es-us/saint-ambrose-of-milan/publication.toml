@@ -1,0 +1,31 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "biography-v1"
+
+[document.main]
+pdftitle = "San Ambrosio de Milán: magistrado, obispo y doctor de la Iglesia"
+pdfsubject = "Biografía histórica de san Ambrosio de Milán elaborada a partir de las fuentes"
+title = "San Ambrosio de Milán"
+subtitle = "Magistrado, obispo y doctor de la Iglesia"
+kind-line = "Biografía histórica a partir de las fuentes"
+series-line = "Triptych. Estudios elaborados con IA sobre la fe, el culto y el derecho católicos"
+body = [
+  "sections/00-cuestion",
+  "sections/10-roma-y-magistratura",
+  "sections/20-eleccion-y-formacion",
+  "sections/30-hermano-pastor-y-maestro",
+  "sections/40-escritura-mistagogia-y-canto",
+  "sections/50-victoria-y-basilicas",
+  "sections/60-ambrosio-y-agustin",
+  "sections/70-teodosio-calinico-y-tesalonica",
+  "sections/80-ultimos-anos-muerte-y-recepcion",
+  "sections/90-auditoria-de-tradiciones",
+  "sections/100-conclusion",
+]
+appendix = [
+  { source = "sections/110-alcance-cronologia-y-evidencia", roles = ["scope-appendix", "chronology-display"] },
+  { source = "sections/120-referencias", roles = ["references"] },
+]

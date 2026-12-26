@@ -15,7 +15,7 @@ Estas vidas distinguen el testimonio contemporáneo de la tradición posterior. 
 
 | Biografía | ChatGPT | Claude | Gemini | Enfoque |
 | --- | --- | --- | --- | --- |
-| **San Ambrosio de Milán** | [Leer](../../web/gpt/biographies/es-us/saint-ambrose-of-milan.html) | — | Previsto · [en inglés](../../web/gemini/biographies/saint-ambrose-of-milan.html) | Magistratura, defensa de Nicea, exégesis, himnodia, el Altar de la Victoria, la crisis de la basílica, Agustín, Calínico, Tesalónica y recepción. |
+| **San Ambrosio de Milán** | [Leer](../../web/gpt/biographies/es-us/saint-ambrose-of-milan.html) | — | [Leer](../../web/gemini/biographies/es-us/saint-ambrose-of-milan.html) | Magistratura, defensa de Nicea, exégesis, himnodia, el Altar de la Victoria, la crisis de la basílica, Agustín, Calínico, Tesalónica y recepción. |
 | **San Juan Crisóstomo** | [Leer](../../web/gpt/biographies/es-us/saint-john-chrysostom.html) | — | [Leer](../../web/gemini/biographies/es-us/saint-john-chrysostom.html) | Retórica y monacato en Antioquía, sacerdocio, homilías sobre las estatuas, reforma en Constantinopla, Sínodo de la Encina, destierro y recepción. |
 | **San Jerónimo** | [Leer](../../web/gpt/biographies/es-us/saint-jerome.html) | Previsto · [en inglés](../../web/claude/biographies/saint-jerome.html) | — | Vida ascética, erudición, traducciones, controversias, Belén, culto e iconografía. |
 | **San Agustín de Hipona** | [Leer](../../web/gpt/biographies/es-us/saint-augustine-of-hippo.html) | Previsto · [en inglés](../../web/claude/biographies/saint-augustine-of-hippo.html) | — | Testimonio sobre sí mismo, episcopado, controversias, desarrollo intelectual, culto y legado discutido. |
