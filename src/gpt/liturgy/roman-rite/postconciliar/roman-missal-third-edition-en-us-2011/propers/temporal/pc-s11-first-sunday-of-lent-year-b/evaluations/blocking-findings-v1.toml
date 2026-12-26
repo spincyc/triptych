@@ -49,12 +49,24 @@ provider = "gpt"
 run_id = "089426ca82e449e1"
 workflow = "proper-study"
 workflow_version = 26
-stage = "research-review"
-iteration = 1
+stage = "homily-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "089426ca82e449e1"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -68,3 +80,51 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 1
+disposition = "PASS"
+run_id = "089426ca82e449e1"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "PASS"
+run_id = "089426ca82e449e1"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily-10-spoken.tex:31, the sickbed visitor"
+problem = "The retelling gives the visitor the action ‘listens’ and leaves out what he says at the bedside. In Challoner Psalm 40:7 and the Simple Gradual, p. 92, second psalm, singing verse 3, he speaks empty words inside and then speaks against the man outside. That change in his speech sharpens the choice facing the eyewitness."
+required_result = "Keep the visitor's two acts of speech audible. For example, ‘The visitor makes idle conversation at the bedside. Once outside, he speaks against the sick man to the very people who wish him dead.’"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-PS121-REMEMBRANCE"
+severity = "advisory"
+location = "sections/20-treatment.tex line 27, Bellarmine on Psalm 121 (122):1–2"
+problem = "“They can picture themselves standing in Jerusalem again” can sound as though Bellarmine reads verse 2 as anticipation of a future arrival. In explanation 2 he specifically connects their joy at the news of return to their memory of standing in the city before the captivity. Augustine’s anticipatory use of the verse appears later in the study."
+required_result = "Make the direction of the recollection clear, for example, “Bellarmine imagines the exiles hearing that they may return. Some were young when they were taken away and can still remember standing at the gates of Jerusalem.”"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-PREFACE-001"
+severity = "advisory"
+location = "sections/synthesis-90-apparatus.tex line 7, Eucharistic Prayer IV"
+problem = "The statement that Prayer IV requires its own Preface is accurate. Without the full study’s explicit indication that the Sunday Preface is required, however, a reader may take IV with its own Preface as another available choice. General Instruction 365d excludes that choice here."
+required_result = "Make the consequence explicit in the same space, for example, “This Sunday requires its own Preface. It can accompany Eucharistic Prayers I, II and III. Prayer IV has a fixed Preface and cannot be used here.”"

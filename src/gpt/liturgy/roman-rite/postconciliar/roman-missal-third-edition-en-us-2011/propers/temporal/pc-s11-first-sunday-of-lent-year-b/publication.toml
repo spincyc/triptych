@@ -1,0 +1,57 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'First Sunday of Lent'
+source-line = 'Roman Missal, Third Edition --- United States, Year B'
+running-head = 'First Sunday of Lent, Year B'
+
+[document.main]
+pdftitle = 'First Sunday of Lent, Year B. The waters of Baptism and the trial in the desert'
+pdfsubject = 'Study of the United States Mass for 14 February 2027'
+subtitle = 'The waters of Baptism and the trial in the desert'
+occasion-line = '14 February 2027'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'waters' },
+  { component = 'trial' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = 'First Sunday of Lent, Year B. What does God save us from?'
+pdfsubject = 'Concise study of the United States Mass for 14 February 2027'
+subtitle = 'What does God save us from?'
+occasion-line = '14 February 2027'
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = 'First Sunday of Lent, Year B. A good conscience and a bad name'
+pdfsubject = 'Homily for an adult parish assembly in the United States on 14 February 2027'
+subtitle = 'A good conscience and a bad name'
+occasion-line = 'Homily for 14 February 2027'
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]
