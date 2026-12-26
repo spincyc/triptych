@@ -84,12 +84,15 @@ reading of the 1570 Canon.
 
 <!-- promised-deliverable: gpt-epiphany-to-lent-2027 -->
 
-On 26 December the maintainer resumed the six remaining editions. These
-are the Spanish 1962 Baptism and Sexagesima guides and the English and
-Spanish First Sunday of Lent guides in both Missals. Each needs an
-independent review of its research, study, concise comparison and homily.
-Complete the editorial work on all six before building and checking the
-site as one batch. The work is local to the assigned branch.
+On 26 December the six remaining editions passed independent reviews
+of the research, full study, concise comparison and homily. The Spanish
+1962 Baptism study at `5ddeb110e0` received a further review with both
+companions after the correction at `fcef96d7ba`. The other five sets are
+the Spanish Sexagesima guide at `9a5ab1f6e3`, the English and Spanish
+1962 First Sunday of Lent guides at `566091cc45` and `d0ed921586`, and
+the two U.S. editions for Year B at `432bccd9d5` and `8f0c2d5606`.
+The editorial work on all six preceded the batch of site checks.
+All work is local to the assigned branch.
 
 The source records at `4a16a707a3` identify 29 Torres Amat scans, four
 responses from the French Ordo, four USCCB texts and two editions of
