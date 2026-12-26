@@ -7,6 +7,24 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-26.
 
+## Winter handbooks, guide corrections and maintenance
+
+<!-- promised-deliverable: gpt-winter-handbooks-and-maintenance-2026-12-26 -->
+
+On 26 December the maintainer requested twelve GPT handbooks in English
+and U.S. Spanish. The 1962 titles cover Epiphany, Time after Epiphany,
+Septuagesima and Lent. The U.S. titles cover Ordinary Time and Lent.
+Each edition needs its own sources, usable calendar, daily readings,
+prayers, independent review and local reader.
+
+The same request authorizes review and correction of the winter studies
+in the 25 December handoff. Their proposed changes cover twelve editions
+of nine celebrations. Keep the original run archives intact. Review the
+sixteen earlier conversions, validate the deployment at `4c427b8ee1`,
+reconcile the Gallican collection, Mass commentary worklist and Gemini
+inventory, repair the terminal reader and reduce the size of the site.
+The new work is local to the feature branch.
+
 ## Local integration on 26 December 2026
 
 The local merge of `origin/main` into `feature/triptych/propers` retains the

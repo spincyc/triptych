@@ -1,6 +1,126 @@
 schema_version = 1
 
 [[deliverables]]
+id = "gpt-winter-handbooks-and-maintenance-2026-12-26"
+owner = "PROJECT-WORK.md"
+promise = "Produce the twelve bilingual winter handbook editions, review and correct the earlier guides, and verify the deployment, sources, site size, terminal reader and earlier web editions."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "epen"
+  criterion = "Research, write and independently review the 1962 Epiphany handbook in English, including every week and day, received prayers and the web edition."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "epes"
+  criterion = "Research, write and independently review the 1962 Epiphany handbook in U.S. Spanish, including every week and day, received prayers and the web edition."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "oten"
+  criterion = "Research, write and independently review the U.S. Ordinary Time handbook in English, including every week and day, received prayers and the web edition."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "otes"
+  criterion = "Research, write and independently review the U.S. Ordinary Time handbook in U.S. Spanish, including every week and day, received prayers and the web edition."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "aeen"
+  criterion = "Research, write and independently review the 1962 Time after Epiphany handbook in English, including every week and day, received prayers and the web edition."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "aees"
+  criterion = "Research, write and independently review the 1962 Time after Epiphany handbook in U.S. Spanish, including every week and day, received prayers and the web edition."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "sgen"
+  criterion = "Research, write and independently review the 1962 Septuagesima handbook in English, including every week and day, received prayers and the web edition."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "sges"
+  criterion = "Research, write and independently review the 1962 Septuagesima handbook in U.S. Spanish, including every week and day, received prayers and the web edition."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "tlen"
+  criterion = "Research, write and independently review the 1962 Lent handbook in English, including every week and day, received prayers and the web edition."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "tles"
+  criterion = "Research, write and independently review the 1962 Lent handbook in U.S. Spanish, including every week and day, received prayers and the web edition."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "plen"
+  criterion = "Research, write and independently review the U.S. Lent handbook in English, including every week and day, received prayers and the web edition."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "ples"
+  criterion = "Research, write and independently review the U.S. Lent handbook in U.S. Spanish, including every week and day, received prayers and the web edition."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "winter-corrections"
+  criterion = "Review the proposed winter corrections against the sources, revise affected texts and check the resulting studies and companions."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "production"
+  criterion = "Check the Pages run for the main branch at 4c427b8ee1 and verify the affected production routes or document any deployment failure."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "sources"
+  criterion = "Reconcile containment, Mass commentary corpus and Gemini publication inventories and check the sources."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "size"
+  criterion = "Reduce the size of the delivered site, measuring total and compressed bytes under the unchanged Pages limits."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "lectern"
+  criterion = "Resolve and regression-test the three terminal liturgy adapter failures."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "reinspection"
+  criterion = "Reinspect the sixteen earlier study conversions and record how each differs from its historical receipt."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "readers"
+  criterion = "Validate the bilingual catalogs, release records, indexes, assembled readers and deployment gates after editorial work."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
 id = "gpt-epiphany-to-lent-2027"
 owner = "PROJECT-WORK.md"
 promise = "Prepare the 22 English and U.S. Spanish GPT guides from the Epiphany Vigil through the First Sunday of Lent, with independent research, studies, concise comparisons and homilies."
