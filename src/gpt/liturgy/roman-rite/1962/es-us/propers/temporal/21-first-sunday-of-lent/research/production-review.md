@@ -67,3 +67,13 @@ La conversión aislada del estudio con Pandoc y Python Markdown 3.11.4 produjo l
 26 de diciembre de 2026 · **HOM-ENLACES-001.** Se sustituyeron los dos enlaces internos de Augustinus.it por un único enlace a la portada, conforme al aviso registrado en `copyright-html-24f243b7`. La referencia conserva los dos sermones sobre el Sal 90 (91), sus apartados, el traductor, las entidades y la indicación de exposición indirecta.
 
 Se comprobó que las tres ediciones remiten a la portada. La actualización confirmó que las entradas estaban al día. El texto de la predicación no cambió. Se contaron de nuevo 1478 palabras, unos 10 minutos y 57 segundos a 135 palabras por minuto.
+
+## Revisiones y preparación de las ediciones web · install-publication-0000
+
+26 de diciembre de 2026 · proper-study v26 · 5fa867d4785e2341
+
+**Revisiones independientes.** En `research-review-0000` se aprobó la investigación tras el cotejo de los once elementos y de sus fuentes. Las primeras revisiones del estudio, de la síntesis y de la homilía pidieron las correcciones descritas arriba. Tras esas correcciones, `study-review-0001`, `synthesis-review-0001` y `homily-review-0001` aprobaron los textos. Pasó también `artifact-gates-0000`. Al preparar la publicación se validaron las tres entradas declaradas en `publication.toml` y se comprobó que los archivos y las dependencias de las cinco revisiones coincidían con los aprobados, incluida la revisión web.
+
+**Estudio extenso.** En `web-review-0000` se cotejaron el texto convertido y la cronología con las fuentes del estudio. La vista previa HTML conservó los once destinos de los propios, las doce citas con sus rótulos y cursivas, ambas tablas y las 39 notas. Se examinaron los enlaces internos y externos. La nueva conversión coincidió byte por byte con la aprobada, cuyo SHA-256 consta en `research/web-artifact.json` y en `web-edition.toml` (`7d4842da9e4b0ee8373c45879df55431828861677e3bcc8b9acaf9906b908398`).
+
+**Catálogo y alcance.** Se registraron las tres salidas con estado `alpha` y autorización `perpetual-public-repository-2026`. La fila 21 de `es/library/traditional-latin-mass.md` enlaza el estudio, la síntesis y la homilía. La declaración web y las comprobaciones de fidelidad de las tres conversiones pasaron. La síntesis y la homilía cuentan solo con esa comprobación de conversión para la web. No se examinó la presentación del sitio en el navegador ni se exportó una edición impresa. Quedan pendientes la comprobación final de la publicación y los controles conjuntos previos al despliegue.

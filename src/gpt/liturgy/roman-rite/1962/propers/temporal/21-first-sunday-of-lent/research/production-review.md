@@ -181,3 +181,52 @@ the two study entrypoints, sections, generated pages and chronology
 files were unchanged. Homily component, generation metadata and
 homily content checks passed, including the four references. This
 submission covers the homily source only.
+
+## Independent reviews, 26 December 2026
+
+In GPT proper-study run `15d2b32e43e9c14b`, research review 0 passed
+for all eleven appointments, the calendar, chronology, rights and both
+interpretations. The reviewer checked earlier unavailable web responses
+through their records. Augustine and Chrysostom disagree about whom
+the psalm addresses, yet both reject a deliberate leap from the Temple.
+
+Study review 1 cleared STU-001 and STU-002 from review 0 after the
+corrections to the limits of the Epistle and Schuster's account of
+renewal during Lent. Synthesis review 1 cleared SYN-001 and SYN-002
+after checking the revised attributions to Schuster, Thomas and
+Chrysostom. The reviewer located the temptations in the desert, at
+the Temple and on a mountain in the Matthew 4:1–11 row. The event
+date remains unresolved, separate from the dates of composition.
+
+Homily review 0 passed. The reviewer traced the image of the locked
+door to the pause in the Tract and the invitation to write to a sick
+friend to the news Titus brought Paul. [Advisory HOM-001](../evaluations/blocking-findings-v1.toml)
+remains open about the recurrence of “you can hope” at the close of
+three successive homilies.
+
+Web review 0 passed for the expansive study. The reviewer compared
+the Markdown and local article HTML with the seven TeX sections,
+including all eleven appointed texts and anchors, both lists of four
+senses, chronology, 75 notes, links and colophon. The inspection
+excluded a browser session, both companions and print.
+
+## Local publication records, 26 December 2026
+
+The 26 packet hashes and 25 prior result hashes matched the run record.
+The current inputs matched the accepted research, study, synthesis,
+homily and web reviews, including the content, evidence and three output
+identities. Artifact gates 0 passed. The content schema and generated
+entrypoints checked cleanly. A fresh conversion matched the
+[reviewed study](web-artifact.json) byte for byte, SHA-256
+`60f679c40866b4d605cbb469d6ff17da52119437cc32d67bb355a77002fbe336`.
+The [web declaration](../web-edition.toml) and conversion checks passed
+for the leaf. The synthesis and homily readers are converter-verified only.
+
+Under `release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/`,
+the separate alpha records for `21-first-sunday-of-lent`,
+`21-first-sunday-of-lent-synthesis` and `21-first-sunday-of-lent-homily`
+use `perpetual-public-repository-2026`. The ChatGPT cell in row 21 of
+`library/traditional-latin-mass.md` links the readers for `main.tex`,
+`synthesis.tex` and `homily.tex` in that order. The catalog carries
+one canonical marker. The terminal and repository-wide checks remain
+with the coordinator. No print export or deployment took place.

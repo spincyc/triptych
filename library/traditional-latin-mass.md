@@ -101,6 +101,7 @@ Pentecost. The winter guide is planned. [1962 Missal, RGMR 298](https://www.cler
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/18-septuagesima -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/19-sexagesima -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/20-quinquagesima -->
+<!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/39-trinity-sunday -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/41-second-after-pentecost -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/43-third-after-pentecost -->
@@ -172,7 +173,7 @@ Pentecost. The winter guide is planned. [1962 Missal, RGMR 298](https://www.cler
 | 18 | **Septuagesima Sunday** | [Study](../web/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima.html) · [Synthesis](../web/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima-synthesis.html) · [Homily](../web/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima-homily.html) | Planned | Planned |
 | 19 | **Sexagesima Sunday** | [Study](../web/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima.html) · [Synthesis](../web/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima-synthesis.html) · [Homily](../web/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima-homily.html) | Planned | Planned |
 | 20 | **Quinquagesima Sunday** | [Study](../web/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima.html) · [Synthesis](../web/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima-synthesis.html) · [Homily](../web/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima-homily.html) | Planned | Planned |
-| 21 | **First Sunday of Lent** | Planned | Planned | Planned |
+| 21 | **First Sunday of Lent** | [Study](../web/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent.html) · [Synthesis](../web/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent-synthesis.html) · [Homily](../web/gpt/liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent-homily.html) | Planned | Planned |
 | 22 | **Second Sunday of Lent** | Planned | Planned | Planned |
 | 23 | **Third Sunday of Lent** | Planned | Planned | Planned |
 | 24 | **Fourth Sunday of Lent** | Planned | Planned | Planned |

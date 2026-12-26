@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "0c4006a93836e40b"
 workflow = "proper-study"
 workflow_version = 26
-stage = "homily-review"
-iteration = 1
+stage = "web-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -104,3 +104,23 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "0c4006a93836e40b"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "12-baptism-of-the-lord.md lines 551–605, footnotes 1–28, rendered through scripts/_markdown_render.py lines 33 and 70–82"
+problem = "The shared footnote renderer adds the English tooltip «Jump back to footnote … in the text» to each return arrow. The Spanish notes and working links themselves are intact. This is one shared interface string outside the authored Markdown."
+required_result = "Localize the return-link title in the shared Spanish rendering path while retaining the existing fragment links, for example «Volver a la llamada de la nota 1» and «Volver a la llamada de la nota 2»."

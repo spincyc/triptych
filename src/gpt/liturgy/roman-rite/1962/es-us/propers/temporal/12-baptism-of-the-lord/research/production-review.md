@@ -312,3 +312,34 @@ homilía, los datos de generación y su correspondencia con la ejecución.
 Se comprobaron la lengua, el estilo, las citas y las restricciones de
 reproducción. Las tres referencias tienen uso en el texto. No se hizo
 prueba impresa. Queda pendiente la revisión independiente.
+
+## Revisiones independientes y registro de las tres ediciones
+
+26 de diciembre de 2026. En la ejecución `0c4006a93836e40b` se aprobó la
+investigación (`research-review-0000`). El estudio y la síntesis pasaron
+la segunda revisión tras las enmiendas consignadas arriba. La homilía
+pasó la primera. En `artifact-gates-0000` se detectó que el estudio
+había cambiado desde la revisión. Tras el nuevo cotejo del aviso a los
+Magos y de la referencia a san Agustín, se aprobaron de nuevo los tres
+textos en `study-review-0002`, `synthesis-review-0002` y
+`homily-review-0001`. Pasó `artifact-gates-0001`.
+
+La revisión independiente `web-review-0000` aprobó el estudio extenso.
+La observación WEB-001 señalaba que la indicación sobre la flecha
+de regreso de cada nota aparecía en inglés. Los enlaces de las 28
+notas funcionaban. La corrección del lector común en `a68c4c297a`
+puso las 28 indicaciones en español y conservó los destinos de los
+enlaces y el texto del estudio.
+La nueva conversión coincidió byte por byte con el
+[Markdown revisado](web-artifact.json), de suma SHA-256
+`c7aaeffa8fe6e674d805bcc0a812eaf6177de18b4328a07932a84d8ad13ebfdf`.
+Se comprobó que las fuentes y los documentos actuales corresponden a
+las cinco revisiones y que las tres entradas de [la declaración](../publication.toml)
+cumplen el esquema de contenido.
+
+Se registraron las tres ediciones con estado `alpha` y autorización
+`perpetual-public-repository-2026`. La fila 12 del catálogo español
+de la Misa de 1962 enlaza el estudio, la síntesis y la homilía.
+Las tres conversiones pasaron `web-edition check`. La inspección
+independiente de la web se limita al estudio extenso. No se examinó la
+presentación en el navegador ni se generaron ejemplares impresos.

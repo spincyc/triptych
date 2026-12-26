@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "5f3a0c882608d657"
 workflow = "proper-study"
 workflow_version = 26
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 2
 observation_count = 0
 
 [[stages]]
@@ -105,6 +105,18 @@ accepted_count = 0
 advisory_count = 0
 observation_count = 0
 
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "5f3a0c882608d657"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
 [[advisories]]
 stage = "homily-review"
 id = "HOM-001"
@@ -112,3 +124,11 @@ severity = "advisory"
 location = "sections/homily/10-body.tex:7"
 problem = "«Quedó expuesta a las pisadas de los que pasaban» deja en posibilidad lo que sucede en Lc 8, 5. El Misal (n.º 361) dice «conculcatum est» y Torres Amat (IV, col. 94) dice «fué pisoteada». La pérdida inmediata de esa semilla se oye mejor si se cuenta la acción."
 required_result = "Se puede acortar la descripción del camino y del pedregal sin perder los dos detalles del Evangelio. «Los que pasaban pisotearon la semilla que cayó junto al camino y las aves se la comieron. La que cayó sobre piedra brotó, pero se secó por falta de humedad»."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-LATIN-001"
+severity = "advisory"
+location = "19-sexagesima.md:379, sections/30-defense-in-weakness.tex:15"
+problem = "«Pablo emplea la palabra stimulus» puede dar a entender que el Apóstol escribió esa palabra latina. El Misal dice «stimulus carnis meae» (2 Co 12, 7). En el texto griego que comenta san Juan Crisóstomo en la homilía XXVI, 2, se lee «σκόλοψ τῇ σαρκί». La distinción importa aquí porque enseguida se comenta el vocabulario del pasaje."
+required_result = "Atribuir el término al texto latino. Una opción sería «En el latín de la Epístola, la palabra stimulus significa “aguijón”». Otra sería «Pablo habla de un aguijón en la carne. El Misal dice stimulus»."

@@ -132,3 +132,39 @@ against the speaker.
 The document-type refresh wrote homily.tex alone. Both study entrypoints,
 their sections and the chronology files matched their pre-refresh hashes.
 No independent homily review, print export or web inspection at this stage.
+
+## Independent reviews and local publication · 26 December 2026
+
+The following reviews passed in `proper-study` v26 run `089426ca82e449e1`
+for PC-S11-B, U.S. English.
+
+| Review | Iteration | Evidence checked |
+| --- | --- | --- |
+| Research | 1 | Lectionary 23, all 26 appointments, source bindings and dispositions, and the chronology after adding the three references for David and Isaiah. The earlier collation and ritual limits remain. |
+| Expansive study | 1 | Both interpretations and their four senses, including the revised account of Aquinas on the infant's conscience and the distinct petitions after Communion and before the blessing. |
+| Concise study | 0 | The sickbed in Psalm 40 distinguishes repentance and restitution from hope under unjust suffering. The Mark 1:14–15 entry locates the preaching in Galilee and keeps its uncertain date separate from the proposed dates of composition. |
+| Homily | 0 | The speech and notes, including the connection between 1 Peter 3:16 and 21 and the cost of defending a neighbor. Delivery remains untimed. |
+| Web study | 0 | The study and 69 notes against the TeX, 32 biblical quotations against Challoner, selected commentary and the rendered HTML checks recorded in `web-edition.toml`. |
+
+Three advisories remain in `evaluations/blocking-findings-v1.toml`. They
+concern Bellarmine's recollection of Jerusalem, the concise study's account
+of Eucharistic Prayer IV and the visitor's speech in the homily.
+
+The source build and artifact checks passed at iteration 0. At installation
+the 27 packet and 26 result hashes matched the run record. All five accepted
+reviews matched their packet inputs and the inputs recomputed from current
+sources. The content schema passed for one manifest and three outputs.
+The three output identities matched the build record, and the content and
+evidence identities matched the web review. A fresh study conversion matched
+the reviewed Markdown byte for byte, SHA-256
+`0f2882ac6716af3189d499eaffb25914da000b42ea6668ff6254c176c3749e89`.
+The declaration and all three reader conversions passed. Only the study
+received independent web inspection. The companions have converter checks
+only. No browser inspection or print export was performed.
+
+The three local records under `release/publications/gpt/` declare `alpha`
+under `perpetual-public-repository-2026`. The First Sunday of Lent row in
+`library/novus-ordo-liturgy.md` links Study, Synthesis and Homily in that
+order under Year B in the ChatGPT column, with one canonical marker.
+This records local preparation only. The terminal publication gate and
+repository-wide checks remain separate.

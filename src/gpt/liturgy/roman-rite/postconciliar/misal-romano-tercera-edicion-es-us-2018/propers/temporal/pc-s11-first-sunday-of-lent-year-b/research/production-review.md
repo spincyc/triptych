@@ -195,3 +195,26 @@ No hubo ensayo audible ni medición de una predicación humana. Se
 comprobó la vigencia de las tres entradas y, por huellas, que se
 conservaron los textos de ambos estudios. Queda pendiente la nueva
 revisión independiente de la homilía.
+
+## install-publication-0000 · 26 de diciembre de 2026
+
+En la ejecución `f423630f3cafcf55` de `proper-study` v26 pasaron la
+revisión independiente de la investigación en la primera ronda
+(`research-review-0000`) y las de los tres textos tras una revisión
+de cada uno (`study-review-0001`, `synthesis-review-0001` y
+`homily-review-0001`). Las sugerencias RES-001, STU-009 y STU-010
+constan en [el registro de evaluaciones](../evaluations/blocking-findings-v1.toml).
+Se mantienen los límites de consulta consignados arriba.
+
+Pasaron los controles de las fuentes (`artifact-gates-0000`) y la
+revisión de la edición web del estudio (`web-review-0000`). Se
+comprobó que los archivos actuales coinciden con los de las cinco
+revisiones y que el manifiesto y las tres entradas cumplen el esquema.
+La nueva conversión del estudio coincidió byte por byte con la
+[conversión revisada](web-artifact.json). El [registro de inspección](../web-edition.toml)
+describe el cotejo del estudio. Los tres documentos pasaron los controles
+de conversión. La síntesis y la homilía no tuvieron inspección web propia.
+
+Se registraron las tres ediciones con estado `alpha` y se enlazaron
+en la fila del Primer Domingo de Cuaresma, año B, del catálogo en español.
+No se generó una edición impresa ni se desplegó el sitio.
