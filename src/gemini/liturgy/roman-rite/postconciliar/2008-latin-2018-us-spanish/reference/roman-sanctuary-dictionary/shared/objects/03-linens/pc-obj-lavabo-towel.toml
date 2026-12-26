@@ -1,0 +1,78 @@
+schema_version = 1
+id = "pc-obj-lavabo-towel"
+category = "linens"
+sort_order = 305
+plate_id = "pc-plt-04-linens"
+composition_plate_ids = ["pc-plt-06-service"]
+plate_position = "Parte inferior central, paño rectangular suavemente doblado (Lámina IV); emparejado con el jarro y la jofaina del lavabo (Lámina VI)"
+preferred_spanish_name = "Manutergio"
+latin_headword = "Manutergium"
+alternate_spanish_names = ["Paño del lavabo", "Toalla del lavabo", "Paño de manos"]
+alternate_latin_names = ["Tersorium"]
+pronunciation_key = "ma-nu-TÉR-yi-um"
+
+[edition_disposition]
+edition_locale = "2008-latin-2018-us-spanish"
+as_of = "2026-12-26"
+disposition = "required"
+scope_level = "universal-roman"
+territorial_note = ""
+
+[identification]
+summary = "El manutergio es el paño blanco, suave y absorbente que se presenta junto con el jarro y la jofaina del lavabo para que el sacerdote se seque las manos después de lavárselas a un lado del altar."
+appearance = "En la parte inferior central de la Lámina IV yace un paño flexible de lino o algodón blanco, sin almidón, con pliegues suaves y sin cruz bordada, visiblemente distinto de los pliegues marcados y las cruces del corporal y del purificador. La Lámina VI muestra el jarro metálico y la jofaina redonda poco profunda del lavabo que lo acompañan."
+placement_and_use = "Dispuesto en la credencia junto al jarro y la jofaina del lavabo (IGMR 118c), este paño se utiliza en la Preparación de los dones inmediatamente después de colocar las ofrendas sobre el altar o tras la incensación. Un monaguillo o un acólito instituido vierte agua sobre las manos del sacerdote a un lado del altar y le ofrece el manutergio desplegado. Mientras se lava, el sacerdote pide en silencio la purificación interior con las palabras de Sal 50 (51), 4: «Lávame todavía mas de mi iniquidad, y límpiame de mi pecado» (IGMR 76, 145, 190)."
+liturgical_colors = "Lino o algodón blanco limpio y absorbente, sin variación de color según el tiempo litúrgico."
+
+[ministers_and_handling]
+ordinary_ministers = ["bishop", "priest"]
+prepares = ["sacristan", "instituted-acolyte", "altar-server"]
+server_boundary = "presents"
+server_boundary_summary = "Viertan el agua sobre las manos del sacerdote hacia la jofaina y ofrezcan el manutergio desplegado en la Preparación de los dones, inclinando la cabeza antes y después; devuelvan luego el jarro, la jofaina y el manutergio a la credencia."
+safety_warning = "Guarden y dispongan siempre los manutergios por separado de los purificadores sagrados para que nunca se confundan. Sostengan nivelados el jarro y la jofaina del lavabo a fin de que el agua no salpique el mantel del altar ni las gradas del presbiterio."
+
+[audience_text]
+altar_server = "Lavar las manos del sacerdote durante la Preparación de los dones es uno de sus servicios habituales en el altar. Pueden distinguir el manutergio por sus pliegues suaves sin almidón y la ausencia de cruz bordada; nunca tomen un purificador por error. Lleven el jarro, la jofaina del lavabo y el paño desplegado a un lado del altar (llevando el paño sobre el antebrazo si sirven solos, o sosteniéndolo abierto entre ambas manos si ayudan dos monaguillos). Inclinen la cabeza ante el sacerdote, viertan un chorro suave de agua sobre sus manos hacia la jofaina, ofrezcan el paño, inclínense nuevamente y devuelvan todo a la credencia."
+sacristan = "Coloquen un manutergio blanco limpio y seco junto al jarro lleno y la jofaina vacía del lavabo sobre la credencia antes de cada Misa (IGMR 118c), sustituyendo los paños húmedos entre Misas consecutivas. Como el manutergio solo toca agua limpia de lavatorio y nunca las Especies consagradas, lávenlo con la ropa común de iglesia y guárdenlo en un cajón separado de los corporales y purificadores."
+general_reader = "Después de colocar el pan y el vino sobre el altar (y después de la incensación cuando se usa incienso), un monaguillo lleva el jarro de agua, la jofaina del lavabo y este paño blanco sencillo a un lado del altar. El lavatorio de las manos expresa la súplica del sacerdote por la pureza interior antes de la Plegaria Eucarística, haciendo eco de las palabras del salmista: «Lávame todavía mas de mi iniquidad, y límpiame de mi pecado» (Sal 50 (51), 4)."
+
+[relationships]
+confusable_with = ["pc-obj-purificator", "pc-obj-corporal"]
+related_objects = ["pc-obj-credence-table", "pc-obj-cruets", "pc-obj-altar"]
+
+[symbolism]
+has_sourced_symbolism = false
+text = ""
+evidence_class = "none-practical"
+attribution = ""
+
+[counterpart_1962]
+relationship = "continued"
+locus_1962 = "Missale Romanum (1962), Rubricae Generales 528; Ritus Servandus VII, 6–7; VII, 10; Ordo Missae 1039"
+comparison = "El paño de manos (manutergium) dispuesto con el jarro y la jofaina del lavabo en la credencia continúa directamente del Misal Romano de 1962 (Rubricae Generales 528; Ritus Servandus VII, 6–7; VII, 10). En el rito posconciliar, el sacerdote se lava las manos enteras y no solo las yemas de los pulgares y los índices. Reemplaza además el Sal 25 (26), 6-12 (Lavabo inter innocentes, «Lavaré mis manos en compañía de los inocentes») por el Sal 50 (51), 4, pidiendo la purificación interior (IGMR 76, 145)."
+
+[historical_transition]
+is_superseded = false
+period_range = ""
+controlling_act = ""
+current_status = ""
+
+[audiences]
+comprehensive = true
+altar_server = true
+sacristan = true
+general_reader = true
+
+[sources]
+note_key = "N19"
+primary_loci = ["IGMR 76, 118c, 145, 190"]
+source_bindings = [
+  "edition.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002",
+  "edition.catholic-church.institutio-generalis-missalis-romani.2019-spanish-us-usccb-web",
+  "edition.catholic-church.missale-romanum.vatican-typica-1962",
+  "edition.catholic-church.rubricae-breviarii-et-missalis-romani.latin-aas-52-1960",
+  "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e",
+  "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8",
+]
+verification_state = "checked-against-primary-and-official-witness"
+rights_note = "Descripción analítica original; no se reproduce textualmente ninguna redacción litúrgica protegida por derechos de autor."

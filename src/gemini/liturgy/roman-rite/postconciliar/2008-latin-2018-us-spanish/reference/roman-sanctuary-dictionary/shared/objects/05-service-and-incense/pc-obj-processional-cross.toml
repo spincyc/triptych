@@ -1,0 +1,82 @@
+schema_version = 1
+id = "pc-obj-processional-cross"
+category = "service-and-incense"
+sort_order = 501
+plate_id = "pc-plt-06-service"
+composition_plate_ids = ["pc-plt-01-sanctuary"]
+plate_position = "Parte superior derecha, con la imagen esculpida de Cristo crucificado sobre un asta (Lámina VI); cruz del altar en el centro (Lámina I)"
+preferred_spanish_name = "Cruz procesional"
+latin_headword = "Crux processionalis"
+alternate_spanish_names = ["Cruz del altar", "Crucifijo"]
+alternate_latin_names = ["Crux cum figura Christi crucifixi"]
+pronunciation_key = "KRUKS pro-che-si-o-NÁ-lis"
+
+[edition_disposition]
+edition_locale = "2008-latin-2018-us-spanish"
+as_of = "2026-12-26"
+disposition = "required"
+scope_level = "universal-roman"
+territorial_note = ""
+
+[identification]
+summary = "La cruz procesional es el crucifijo alto montado sobre un asta que se lleva al frente de las procesiones litúrgicas y que suele colocarse junto al altar como única cruz del altar durante la Misa."
+appearance = "En la parte superior derecha de la Lámina VI, una cruz latina con la imagen esculpida de Cristo crucificado encaja en un casquillo anillado en lo alto de un asta delgada de madera o metal. Se corresponde con el crucifijo de pie colocado al centro del altar en la Lámina I."
+placement_and_use = "Durante la procesión de entrada, un acólito instituido o un monaguillo lleva la cruz procesional entre dos ministros con cirios encendidos (IGMR 120b). Al llegar al presbiterio, puede colocarse en un pedestal junto al altar para servir como única cruz del altar; de lo contrario, se retira a un lugar conveniente mientras un crucifijo distinto permanece visible sobre el altar o junto a él (IGMR 117, 122, 308). Conviene que la cruz con la imagen de Cristo crucificado permanezca cerca del altar incluso fuera de las celebraciones litúrgicas (IGMR 308)."
+liturgical_colors = "No depende de los colores litúrgicos del tiempo; se elabora en madera, latón, bronce, plata u otro metal noble, con una imagen esculpida y visible de Cristo crucificado."
+
+[ministers_and_handling]
+ordinary_ministers = ["instituted-acolyte", "altar-server"]
+prepares = ["sacristan", "altar-server"]
+server_boundary = "carries"
+server_boundary_summary = "Lleven el asta vertical con Cristo mirando hacia adelante; hagan una sencilla inclinación de cabeza en lugar de genuflexión; asegúrenla con firmeza en su pedestal."
+safety_warning = "Mantengan el asta alta alejada de dinteles bajos y lámparas colgantes, y comprueben que el pedestal con contrapeso del presbiterio esté nivelado y firme antes de soltar la cruz."
+
+[audience_text]
+altar_server = "Cuando sirvan como cruciferarios, sostengan el asta verticalmente con ambas manos a una altura constante para que la imagen de Cristo crucificado mire hacia adelante mientras encabezan a los ministros detrás del turiferario. Mientras portan la cruz, no hagan genuflexión ni inclinación profunda; hagan, en cambio, una sencilla inclinación de cabeza al reverenciar el altar o el sagrario. Al llegar al presbiterio, aseguren el asta con firmeza en su pedestal junto al altar, o déjenla aparte si ya hay un crucifijo colocado sobre el altar o junto a él."
+sacristan = "Preparen una cruz procesional con una imagen esculpida y clara de Cristo crucificado, o verifiquen que ya haya un crucifijo visible sobre el altar o junto a él (IGMR 117, 308). Ajusten bien la unión del casquillo del asta antes de la Misa y dispongan un pedestal estable y sin estorbos solo cuando la cruz llevada en procesión vaya a servir como única cruz del altar (IGMR 122)."
+general_reader = "Al comenzar la Misa, la cruz procesional guía a los ministros hacia el presbiterio y dirige la mirada de la asamblea hacia Cristo crucificado. En el rito romano posconciliar, este mismo crucifijo suele quedar junto al altar durante toda la celebración como única cruz del altar, manteniendo visible ante el pueblo la Pasión salvadora del Señor."
+
+[relationships]
+confusable_with = []
+related_objects = ["pc-obj-altar", "pc-obj-altar-candles", "pc-obj-thurible", "pc-obj-hist-1970-sanctuary-clarifications"]
+
+[symbolism]
+has_sourced_symbolism = true
+text = "La cruz con la imagen de Cristo crucificado permanece ante la asamblea durante la Misa y fuera de las celebraciones litúrgicas para recordar la Pasión salvadora del Señor (IGMR 308). San Pablo declara: «Mas nosotros predicamos sencillamente á Christo crucificado» (1 Cor 1, 23) y «Á mí líbreme Dios de gloriarme, sino en la cruz de nuestro Señor Jesu-Christo» (Gál 6, 14). Por medio de él Dios reconcilia consigo todas las cosas, «restableciendo la paz entre cielo y tierra, por medio de la sangre que derramó en la cruz» (Col 1, 20). Santo Tomás de Aquino enseña que la consagración de la Eucaristía, la aceptación del sacrificio y todos sus frutos brotan de la virtud de la Cruz de Cristo."
+evidence_class = "liturgical-source"
+attribution = "IGMR 308; 1 Cor 1, 23; Gál 6, 14; Col 1, 20; santo Tomás de Aquino, Summa Theologiae III, q. 83, a. 5, ad 3"
+
+[counterpart_1962]
+relationship = "changed use"
+locus_1962 = "Missale Romanum (1962), Rubricae Generales n. 527"
+comparison = "El Missale Romanum de 1962 exigía un crucifijo distinto en el centro del altar (Rubricae Generales 527) y no prescribía de ordinario una cruz procesional en la entrada de la Misa cantada o solemne celebrada por un presbítero. La IGMR de 2002/2008 dispone regularmente la cruz procesional en la procesión de entrada (IGMR 120b) y permite que permanezca junto al altar como única cruz del altar (IGMR 122, 308). La tercera edición típica restableció además la exigencia expresa de la imagen esculpida de Cristo crucificado, omitida en 1970 y 1975."
+
+[historical_transition]
+is_superseded = false
+period_range = ""
+controlling_act = ""
+current_status = ""
+
+[audiences]
+comprehensive = true
+altar_server = true
+sacristan = true
+general_reader = true
+
+[sources]
+note_key = "N25"
+primary_loci = ["IGMR 117", "IGMR 120b", "IGMR 122", "IGMR 188", "IGMR 274", "IGMR 308"]
+source_bindings = [
+  "edition.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002",
+  "edition.catholic-church.institutio-generalis-missalis-romani.2019-spanish-us-usccb-web",
+  "edition.catholic-church.missale-romanum.vatican-typica-tertia-reimpressio-emendata-2008",
+  "edition.catholic-church.missale-romanum.2018-spanish-us-catholic-book-publishing",
+  "edition.catholic-church.missale-romanum.vatican-typica-1962",
+  "edition.catholic-church.rubricae-breviarii-et-missalis-romani.latin-aas-52-1960",
+  "work.thomas-aquinas.summa-theologiae",
+  "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-53-1-corintios-b8295cde",
+  "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-55-galatas-9efc7ee8",
+  "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-58-colosenses-c6b18194",
+]
+verification_state = "checked-against-primary-and-official-witness"
+rights_note = "Descripción analítica original; no se reproduce literalmente texto litúrgico sujeto a derechos de autor."

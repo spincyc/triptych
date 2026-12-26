@@ -203,6 +203,9 @@ SANCTUARY_DICTIONARY_OWNER = (
 POSTCONCILIAR_SANCTUARY_DICTIONARY_OWNER = (
     "owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.roman-sanctuary-dictionary"
 )
+POSTCONCILIAR_ES_SANCTUARY_DICTIONARY_OWNER = (
+    "owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"
+)
 COMMON_TYPESETTING_OWNER = "owner.typesetting.common"
 FOUR_LAST_THINGS_OWNER = "owner.articles.faith.four-last-things"
 ES_FOUR_LAST_THINGS_OWNER = "owner.articles.es-us.faith.four-last-things"
@@ -317,6 +320,14 @@ PROVIDER_NONPUBLICATION_OWNERS = (
             "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary",
         ],
         "kind": "shared-render-owner",
+    },
+    {
+        "id": POSTCONCILIAR_ES_SANCTUARY_DICTIONARY_OWNER,
+        "roots": [
+            "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary",
+        ],
+        "kind": "shared-render-owner",
+        "providers": {"gemini"},
     },
     *(
         {
@@ -603,6 +614,21 @@ def _document_shape(document: str, provider: str = DEFAULT_PROVIDER) -> tuple[st
             {
                 "id": POSTCONCILIAR_SANCTUARY_DICTIONARY_OWNER,
                 "relationship": "source-owner",
+            }
+        )
+    if document.startswith(
+        "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/"
+    ):
+        edges.append(
+            {
+                "id": POSTCONCILIAR_ES_SANCTUARY_DICTIONARY_OWNER,
+                "relationship": "source-owner",
+            }
+        )
+        edges.append(
+            {
+                "id": POSTCONCILIAR_SANCTUARY_DICTIONARY_OWNER,
+                "relationship": "render-import",
             }
         )
     if base == "liturgy/roman-rite/1962/propers/ritual/m01-nuptial-mass":

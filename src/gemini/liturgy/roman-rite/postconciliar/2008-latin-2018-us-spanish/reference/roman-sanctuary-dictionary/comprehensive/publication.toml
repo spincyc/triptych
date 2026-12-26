@@ -1,0 +1,66 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "scope"
+data = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/research/scope.md"
+
+[[structure]]
+role = "edition-manifest"
+data = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/research/edition-manifest.md"
+
+[[structure]]
+role = "artwork-manifest"
+data = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/research/artwork-manifest.toml"
+
+[[structure]]
+role = "artwork-audit"
+data = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/research/artwork-manifest.md"
+
+[[structure]]
+role = "plate-manifest"
+data = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/research/plate-manifest.md"
+
+[[structure]]
+role = "source-audit"
+data = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/research/source-audit.md"
+
+[[structure]]
+role = "object-inventory"
+data = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/research/object-inventory.md"
+
+[[structure]]
+role = "remaining-gaps"
+data = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/research/remaining-gaps.md"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = 'Diccionario ilustrado del presbiterio romano posconciliar: Edición de referencia completa'
+pdfsubject = 'Diccionario ilustrado del presbiterio romano posconciliar para el Missale Romanum (2002/2008) y el Misal Romano, tercera edición (Estados Unidos, 2018)'
+pdfkeywords = 'rito romano, liturgia posconciliar, IGMR, Misal Romano, mobiliario del presbiterio, vasos sagrados, lienzos del altar, vestiduras'
+series-line = 'Referencia litúrgica ilustrada de Triptych'
+title = 'Diccionario ilustrado del presbiterio romano posconciliar'
+subtitle = 'Objetos, vasos sagrados, lienzos, libros, mobiliario y vestiduras del rito romano'
+title-detail = 'Edición de referencia completa --- Missale Romanum (2002/2008) y Misal Romano, tercera edición (Estados Unidos, 2018)'
+title-notice = 'Obra de estudio y preparación de Triptych; no es un libro litúrgico oficial. Véase el Apéndice E sobre alcance, vigencia y derechos.'
+title-style = "series-detail"
+closing = "footnotesize-rights"
+body = [
+  'sections/00-clave-y-presbiterio',
+  'sections/10-mobiliario-del-presbiterio',
+  'sections/20-vasos-sagrados',
+  'sections/30-lienzos-del-altar',
+  'sections/40-libros-liturgicos',
+  'sections/50-servicio-e-incienso',
+  'sections/60-vestiduras-y-ministerios',
+  'sections/70-comunion-y-ritos-conexos',
+  'sections/80-formas-posconciliares-superadas',
+]
+apparatus = [
+  { source = 'sections/90-pronunciacion-e-indices', roles = ['exposition'] },
+  { source = 'sections/95-cronologia-y-notas', roles = ['exposition'] },
+  { source = 'sections/98-alcance-y-referencias', roles = ['scope-appendix', 'references'] },
+]

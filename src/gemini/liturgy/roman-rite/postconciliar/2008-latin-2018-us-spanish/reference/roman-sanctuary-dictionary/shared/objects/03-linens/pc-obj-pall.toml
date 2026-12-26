@@ -1,0 +1,75 @@
+schema_version = 1
+id = "pc-obj-pall"
+category = "linens"
+sort_order = 304
+plate_id = "pc-plt-04-linens"
+composition_plate_ids = []
+plate_position = "Parte inferior izquierda, cuadro rígido de lino (Lámina IV)"
+preferred_spanish_name = "Palia"
+latin_headword = "Palla"
+alternate_spanish_names = ["Palia del cáliz"]
+alternate_latin_names = ["Palla calicis"]
+pronunciation_key = "PÁ-la"
+
+[edition_disposition]
+edition_locale = "2008-latin-2018-us-spanish"
+as_of = "2026-12-26"
+disposition = "optional"
+scope_level = "universal-roman"
+territorial_note = ""
+
+[identification]
+summary = "La palia es el cuadro plano y rígido de lino blanco que se coloca opcionalmente sobre la boca del cáliz para resguardar el vino y la Preciosa Sangre del polvo, las pelusas o los insectos."
+appearance = "En la parte inferior izquierda de la Lámina IV descansa un cuadro plano y rígido de lino blanco impecable, por lo común de unos quince a dieciocho centímetros de lado y rematado con un fino dobladillo. Mantiene su rigidez mediante capas de lino muy almidonadas o por una lámina rígida extraíble dentro de una funda lavable de lino."
+placement_and_use = "Dispuesta en la credencia sobre el cáliz y la patena cuando conviene, la palia figura expresamente como opcional (pro opportunitate, «según convenga») en IGMR 118c y se admite sobre el altar durante la Liturgia Eucarística (IGMR 139, 306). El sacerdote o el diácono la retira antes de verter, consagrar o beber, y vuelve a colocarla siempre que el polvo, las corrientes de aire o los insectos amenacen un cáliz destapado, sobre todo en tiempo caluroso o en Misas al aire libre."
+liturgical_colors = "Lino blanco en su cuerpo y en la cara inferior; en ocasiones la cara superior lleva un bordado blanco discreto o un ribete sobrio."
+
+[ministers_and_handling]
+ordinary_ministers = ["bishop", "priest", "deacon"]
+prepares = ["sacristan", "deacon", "instituted-acolyte", "altar-server"]
+server_boundary = "prepares"
+server_boundary_summary = "Coloquen una palia limpia sobre el cáliz vacío antes de la Misa y llévenla en la Preparación de los dones; dejen al clero ponerla y retirarla durante la Plegaria Eucarística."
+safety_warning = "Retiren cualquier lámina interior rígida antes de lavar una palia con funda desmontable. Si alguna gota de la Preciosa Sangre llegara a tocar el lino de la cara inferior, enjuaguen primero ese lino a mano vertiendo el agua en el sacrario o directamente en tierra limpia antes del lavado ordinario (Redemptionis Sacramentum 120)."
+
+[audience_text]
+altar_server = "A diferencia del corporal plegado, la palia es completamente plana y rígida para apoyarse con firmeza sobre el borde del cáliz sin hundirse en el vino. Si su parroquia la utiliza, colóquenla encima de la patena sobre el cáliz vacío en la credencia y llévenla con paso firme al altar en la Preparación de los dones. Una vez iniciada la Plegaria Eucarística, dejen al sacerdote o al diácono el colocarla y retirarla, especialmente tras la consagración cuando el cáliz contiene la Preciosa Sangre."
+sacristan = "Mantengan palias limpias y bien planas en la credencia siempre que convenga su uso (IGMR 118c), en especial durante los meses cálidos, bajo ventiladores de techo o en Misas al aire libre. Revisen la cara inferior antes de cada celebración para comprobar que no tenga manchas de vino ni deterioro."
+general_reader = "Este cuadro blanco, pulcro y rígido descansa horizontalmente sobre la boca del cáliz como una cubierta limpia de lino. Como signo sencillo de reverencia, protege el vino y la Preciosa Sangre contra el polvo o los insectos; las rúbricas posconciliares dejan su uso como opción siempre que las circunstancias lo aconsejen."
+
+[relationships]
+confusable_with = ["pc-obj-corporal", "pc-obj-purificator"]
+related_objects = ["pc-obj-chalice", "pc-obj-paten", "pc-obj-corporal", "pc-obj-credence-table"]
+
+[symbolism]
+has_sourced_symbolism = false
+text = ""
+evidence_class = "none-practical"
+attribution = ""
+
+[counterpart_1962]
+relationship = "optional"
+locus_1962 = "Missale Romanum (1962), Ritus Servandus I, 1; VII, 5; VIII, 7"
+comparison = "El Misal Romano de 1962 exigía una pequeña palia de lino bendecida en todo cáliz preparado para cubrir la hostia y el cáliz durante el Ofertorio y el Canon (Ritus Servandus I, 1; VII, 5; VIII, 7). La disciplina posconciliar la hace opcional y la prevé «según convenga» (pro opportunitate, IGMR 118c)."
+
+[historical_transition]
+is_superseded = false
+period_range = ""
+controlling_act = ""
+current_status = ""
+
+[audiences]
+comprehensive = true
+altar_server = true
+sacristan = true
+general_reader = true
+
+[sources]
+note_key = "N18"
+primary_loci = ["IGMR 118c (pro opportunitate), 139, 306", "Redemptionis Sacramentum 120"]
+source_bindings = [
+  "edition.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002",
+  "edition.catholic-church.institutio-generalis-missalis-romani.2019-spanish-us-usccb-web",
+  "edition.catholic-church.missale-romanum.vatican-typica-1962",
+]
+verification_state = "checked-against-primary-and-official-witness"
+rights_note = "Descripción analítica original; no se reproduce textualmente ninguna redacción litúrgica protegida por derechos de autor."

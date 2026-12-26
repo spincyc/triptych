@@ -1,0 +1,81 @@
+schema_version = 1
+id = "pc-obj-sanctuary-lamp"
+category = "sanctuary-furnishings"
+sort_order = 106
+plate_id = "pc-plt-02-furnishings"
+composition_plate_ids = ["pc-plt-01-sanctuary"]
+plate_position = "Suspendida junto al sagrario abajo a la derecha (Lámina II) y en el nicho del fondo (Lámina I)"
+preferred_spanish_name = "Lámpara del Santísimo"
+latin_headword = "Lampas peculiaris"
+alternate_spanish_names = ["Lámpara del sagrario", "Lámpara de la presencia"]
+alternate_latin_names = ["Lampas sanctuarii", "Lucerna"]
+pronunciation_key = "LÁM-pas pe-ku-li-Á-ris"
+
+[edition_disposition]
+edition_locale = "2008-latin-2018-us-spanish"
+as_of = "2026-12-26"
+disposition = "required"
+scope_level = "universal-roman"
+territorial_note = ""
+
+[identification]
+summary = "La lámpara del Santísimo es la lámpara especial alimentada con aceite o cera que arde sin interrupción junto al sagrario para anunciar y honrar la presencia eucarística de Cristo."
+appearance = "Abajo a la derecha de la Lámina II y junto al nicho del fondo en la Lámina I cuelga de tres cadenas un recipiente metálico. En su interior sostiene un vaso de vidrio, tradicionalmente rojo o transparente, que resguarda una llama viva de aceite o cera de abeja."
+placement_and_use = "El derecho litúrgico y canónico universal exige que junto a todo sagrario donde se reserva la Santísima Eucaristía arda día y noche una lámpara especial alimentada con aceite o cera, no una luz eléctrica (IGMR 316; Código de Derecho Canónico, c. 940). Solo se apaga cuando el sagrario queda completamente vacío, de modo especial desde la Misa vespertina de la Cena del Señor el Jueves Santo hasta que se reanuda la reserva en la Vigilia Pascual."
+liturgical_colors = "No se rige por los colores del año litúrgico; la costumbre emplea por lo general un vaso de vidrio rojo o transparente para que la llama viva destaque junto al sagrario."
+
+[ministers_and_handling]
+ordinary_ministers = ["priest", "sacristan"]
+prepares = ["sacristan"]
+server_boundary = "recognizes-only"
+server_boundary_summary = "Busquen su llama al entrar para saber que Cristo está reservado en el sagrario; nunca la enciendan, muevan ni apaguen durante la Misa."
+safety_warning = "Nunca apaguen la lámpara del Santísimo mientras el Santísimo Sacramento permanezca reservado en el sagrario. Dejen enfriar por completo los vasos de vidrio y los depósitos de aceite antes de cambiar la vela o rellenar el aceite."
+
+[audience_text]
+altar_server = "Cada vez que entren al presbiterio, dirijan primero la mirada hacia la lámpara suspendida junto al sagrario. Su llama viva y constante les indica al instante que el Santísimo Sacramento está reservado en el interior y orienta el momento de hacer genuflexión. Nunca enciendan, acomoden ni apaguen la lámpara del Santísimo durante la Misa."
+sacristan = "Revisen cada día la lámpara del Santísimo para que arda sin interrupción una llama real de aceite o cera, nunca una luz eléctrica, siempre que la Eucaristía esté reservada (IGMR 316; Código de Derecho Canónico, c. 940). Cambien los cirios de cera de siete o catorce días o rellenen el depósito de aceite antes de que la llama mengüe, y mantengan limpios los vasos y mechas de repuesto. Apaguen la lámpara únicamente cuando se vacíe por completo el sagrario, como ocurre el Viernes Santo."
+general_reader = "Encendida en silencio junto al sagrario, la lámpara del Santísimo es la señal discreta con que la Iglesia anuncia que Cristo está sacramentalmente presente en su interior. Alimentada día y noche con aceite o cera auténticos, en continuidad con la tradición bíblica y romana, su llama solitaria invita a quien entra en el templo a detenerse, hacer genuflexión y orar ante el Señor."
+
+[relationships]
+confusable_with = ["pc-obj-altar-candles"]
+related_objects = ["pc-obj-tabernacle", "pc-obj-altar-candles"]
+
+[symbolism]
+has_sourced_symbolism = true
+text = "La lámpara de aceite o cera encendida de continuo anuncia abiertamente la presencia permanente de Cristo en el sagrario y le rinde honor silencioso día y noche. El libro del Éxodo manda mantener una llama perpetua ante el santuario de la Antigua Alianza: «Da órden á los hijos de Israél que te traigan aceite de olivas el mas puro, y exprimido en mortero; para que arda siempre el candelero En el Tabernáculo del Testimonio, á fuera del velo que está pendiente delante del Arca del Testimonio» (Ex 27, 20-21). El Levítico ordena del mismo modo llevar aceite purísimo «para hacer arder continuamente las lámparas, Fuera del velo del Arca del Testamento colocada en el Tabernáculo de la Alianza» (Lv 24, 2-3)."
+evidence_class = "liturgical-source"
+attribution = "IGMR 316; Código de Derecho Canónico (1983), c. 940; Ex 27, 20-21; Lv 24, 2-3"
+
+[counterpart_1962]
+relationship = "continued"
+locus_1962 = "Codex Iuris Canonici (1917), c. 1271"
+comparison = "El derecho posconciliar continúa sin interrupción la norma de 1917 y 1962. Tanto el Código de Derecho Canónico de 1917 (c. 1271) como el de 1983 (c. 940), junto con la IGMR 316, exigen una llama viva de aceite o cera encendida de continuo cerca del sagrario mientras la Eucaristía permanezca reservada."
+
+[historical_transition]
+is_superseded = false
+period_range = ""
+controlling_act = ""
+current_status = ""
+
+[audiences]
+comprehensive = true
+altar_server = true
+sacristan = true
+general_reader = true
+
+[sources]
+note_key = "N06"
+primary_loci = [
+  "IGMR 316",
+  "Código de Derecho Canónico (1983), c. 940",
+]
+source_bindings = [
+  "edition.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002",
+  "edition.catholic-church.institutio-generalis-missalis-romani.2019-spanish-us-usccb-web",
+  "edition.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25",
+  "edition.catholic-church.codex-iuris-canonici-1983.2026-12-16-spanish-vatican-web",
+  "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-02-exodo-b5997fb6",
+  "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-03-levitico-e1dc6f49",
+]
+verification_state = "checked-against-primary-and-official-witness"
+rights_note = "Descripción analítica original; no se reproduce textualmente ninguna redacción litúrgica protegida por derechos de autor."

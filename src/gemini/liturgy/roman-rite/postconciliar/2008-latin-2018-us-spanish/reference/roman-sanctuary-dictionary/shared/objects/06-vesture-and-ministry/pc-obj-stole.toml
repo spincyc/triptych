@@ -1,0 +1,84 @@
+schema_version = 1
+id = "pc-obj-stole"
+category = "vesture-and-ministry"
+sort_order = 604
+plate_id = "pc-plt-08-vesture-ordained"
+composition_plate_ids = ["pc-plt-09-vesture-choir-solemn"]
+plate_position = "Izquierda (estola sacerdotal vertical) y centro/derecha (estola diaconal cruzada) en la Lámina VIII; derecha (estola sacerdotal bajo el paño de hombros) en la Lámina IX"
+preferred_spanish_name = "Estola"
+latin_headword = "Stola"
+alternate_spanish_names = ["Estola sacerdotal", "Estola diaconal"]
+alternate_latin_names = []
+pronunciation_key = "STÓ-la"
+
+[edition_disposition]
+edition_locale = "2008-latin-2018-us-spanish"
+as_of = "2026-12-26"
+disposition = "required"
+scope_level = "universal-roman"
+territorial_note = "El uso de la estola y su reserva exclusiva a los ministros ordenados siguen la ley universal romana (IGMR 340; Redemptionis Sacramentum 123–126). Las adaptaciones para las diócesis de los Estados Unidos permiten estolas blancas, moradas o negras en las Misas de exequias y de difuntos, y doradas o plateadas en las ocasiones más solemnes (IGMR 346e y 346h, adaptación de la USCCB)."
+
+[identification]
+summary = "La estola es la banda larga tejida del color litúrgico del día que visten únicamente los ministros ordenados —obispos, presbíteros y diáconos— como insignia exterior del Orden Sagrado."
+appearance = "En la Lámina VIII, una banda angosta con flecos en sus extremos cuelga recta en dos caídas paralelas bajo la casulla del sacerdote a la izquierda. En el diácono del centro cruza en diagonal desde el hombro izquierdo hasta el costado derecho, y en el diácono de la derecha su extremo con flecos asoma por debajo de la dalmática."
+placement_and_use = "En la Misa, el sacerdote lleva la estola alrededor del cuello cayendo recta por delante del pecho —sin cruzarla— sobre el alba y debajo de la casulla, del mismo modo que el obispo (IGMR 337, 340). El diácono la lleva cruzada en diagonal desde el hombro izquierdo sobre el pecho y la espalda, sujeta en el costado derecho y siempre debajo de la dalmática cuando viste esta (IGMR 338, 340). Ningún sacerdote o diácono puede celebrar la Misa vistiendo únicamente la estola sobre ropa común o sobre un hábito monástico, ni sustituir el alba por una sobrepelliz cuando solo lleva estola (IGMR 336; Redemptionis Sacramentum 123–126). Los fieles laicos —incluidos los acólitos instituidos, los lectores instituidos, los ministros extraordinarios de la Sagrada Comunión y los monaguillos— nunca visten estola (Redemptionis Sacramentum 126). Su color corresponde al día litúrgico (IGMR 346)."
+liturgical_colors = "Sigue los colores propios del día según la IGMR 346: blanco, rojo, verde, morado, rosado (tercer domingo de Adviento y cuarto de Cuaresma) y negro donde es costumbre para las Misas de difuntos. En los Estados Unidos se permiten además blanco, morado o negro para las exequias, y dorado o plateado en las celebraciones más solemnes (IGMR 346e y 346h, adaptación de la USCCB)."
+
+[ministers_and_handling]
+ordinary_ministers = ["bishop", "priest", "deacon"]
+prepares = ["sacristan"]
+server_boundary = "clergy-reserved"
+server_boundary_summary = "Reservada únicamente a obispos, presbíteros y diáconos; nunca la visten los monaguillos ni ningún ministro laico."
+safety_warning = ""
+
+[audience_text]
+altar_server = "La estola les indica a simple vista quién es ministro ordenado en el presbiterio. El obispo o el sacerdote la lleva alrededor del cuello, cayendo recta por delante bajo la casulla; el diácono la cruza en diagonal desde el hombro izquierdo hasta la cadera derecha bajo la dalmática. Nunca se pongan una estola, porque corresponde exclusivamente al Orden Sagrado."
+sacristan = "Dispongan la estola sacerdotal del color litúrgico junto a cada casulla y la estola diaconal (sujeta al costado derecho) junto a cada dalmática. Sigan la IGMR 346 y las adaptaciones de la USCCB sobre colores en exequias y solemnidades (IGMR 346e y 346h). Cuelguen las estolas extendidas para no marcar dobleces en los bordados y tengan a mano una estola morada y blanca para confesiones y visitas a los enfermos."
+general_reader = "Más que cualquier otra vestidura, la estola identifica de inmediato al ministro ordenado. En el rito romano posconciliar, tanto el obispo como el sacerdote la llevan cayendo recta sobre el pecho, mientras que el diácono la ciñe en diagonal desde el hombro izquierdo hasta la cadera derecha debajo de la dalmática."
+
+[relationships]
+confusable_with = ["pc-obj-cincture", "pc-obj-humeral-veil"]
+related_objects = ["pc-obj-alb", "pc-obj-chasuble", "pc-obj-dalmatic", "pc-obj-cope", "pc-obj-hist-subdeacon-tunicle-maniple"]
+
+[symbolism]
+has_sourced_symbolism = true
+text = "La estola manifiesta exteriormente el ministerio ordenado dentro del Cuerpo de Cristo, distinguiendo el orden episcopal y presbiteral del orden diaconal por la manera de llevarla (IGMR 335, 340). En la oración tradicional romana de revestimiento, el ministro pide al Señor que le devuelva la túnica de inmortalidad perdida por nuestros primeros padres. Amalario de Metz contempla además en la estola el yugo suave del Evangelio: «Tomad mi yugo sobre vosotros, y aprended de mí, que soy manso, y humilde de corazon» (Mt 11, 29; cf. Mt 11, 30)."
+evidence_class = "liturgical-source"
+attribution = "IGMR 335, 340; oración tradicional romana de revestimiento en la sacristía (Ad Stolam); Mt 11, 29-30; Amalario de Metz, Liber Officialis II, 20"
+
+[counterpart_1962]
+relationship = "changed use"
+locus_1962 = "Missale Romanum (1962), Rubricae Generales (1960/1962), nn. 133–136; Ritus Servandus I, 3–4; Praeparatio ad Missam (Ad Stolam)"
+comparison = "La estola diaconal cruzada desde el hombro izquierdo hasta el costado derecho continúa sin cambio desde 1962. En el Misal Romano de 1962, sin embargo, el presbítero que celebraba la Misa cruzaba la estola sobre el pecho y la sujetaba con el cíngulo, reservando la caída recta a los obispos y prelados (Ritus Servandus I, 3–4). Según la IGMR 340, todo sacerdote lleva la estola cayendo recta hacia abajo."
+
+[historical_transition]
+is_superseded = false
+period_range = ""
+controlling_act = ""
+current_status = ""
+
+[audiences]
+comprehensive = true
+altar_server = true
+sacristan = true
+general_reader = true
+
+[sources]
+note_key = "N34"
+primary_loci = [
+  "IGMR 119, 336, 337, 338, 340",
+  "IGMR 346 (adaptaciones de la USCCB 346e y 346h)",
+  "Redemptionis Sacramentum 123–126",
+]
+source_bindings = [
+  "edition.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002",
+  "edition.catholic-church.institutio-generalis-missalis-romani.2019-spanish-us-usccb-web",
+  "edition.catholic-church.missale-romanum.vatican-typica-tertia-reimpressio-emendata-2008",
+  "edition.catholic-church.missale-romanum.2018-spanish-us-catholic-book-publishing",
+  "edition.catholic-church.missale-romanum.vatican-typica-1962",
+  "edition.catholic-church.rubricae-breviarii-et-missalis-romani.latin-aas-52-1960",
+  "edition.amalarius-of-metz.liber-officialis.latin-migne-pl-105",
+  "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-47-mateo-ffe80191",
+]
+verification_state = "checked-against-primary-and-official-witness"
+rights_note = "Descripción analítica original; no se reproduce textualmente ninguna redacción litúrgica protegida por derechos de autor."

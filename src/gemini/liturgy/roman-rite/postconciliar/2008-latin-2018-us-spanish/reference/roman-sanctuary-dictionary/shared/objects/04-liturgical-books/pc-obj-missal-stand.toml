@@ -1,0 +1,76 @@
+schema_version = 1
+id = "pc-obj-missal-stand"
+category = "liturgical-books"
+sort_order = 405
+plate_id = "pc-plt-05-books"
+composition_plate_ids = []
+plate_position = "Parte superior izquierda, atril bajo inclinado debajo del Misal abierto (Lámina V)"
+preferred_spanish_name = "Atril del Misal"
+latin_headword = "Pulpitum"
+alternate_spanish_names = ["Atril de altar", "Cojín del Misal"]
+alternate_latin_names = ["Legile", "Cussinus"]
+pronunciation_key = "PÚL-pi-tum"
+
+[edition_disposition]
+edition_locale = "2008-latin-2018-us-spanish"
+as_of = "2026-12-26"
+disposition = "customary"
+scope_level = "customary"
+territorial_note = ""
+
+[identification]
+summary = "El atril del Misal es el soporte bajo e inclinado de madera, metal o tela acolchada que se coloca sobre el altar en la Preparación de los dones para sostener abierto el Misal Romano sin obstruir la visibilidad de la asamblea."
+appearance = "En la parte superior izquierda de la Lámina V, debajo del Misal Romano abierto, descansa un atril bajo de madera con bisagra y un reborde delantero discreto que impide que el pesado libro se deslice mientras lo mantiene muy por debajo de la línea visual."
+placement_and_use = "Aunque IGMR 118 y 306 no prescriben por su nombre un atril ni un cojín, un soporte bajo resulta costumbre muy extendida durante la Liturgia Eucarística (IGMR 139, 306). Apartado de la mesa despejada del altar durante los ritos iniciales y la Liturgia de la Palabra, se lleva al altar en la Preparación de los dones. Se coloca a la izquierda del corporal sin superponerse al lino ni impedir la visión de la asamblea (IGMR 306–307), y se retira tras la purificación de los vasos o al concluir la Misa."
+liturgical_colors = "Madera natural, latón o metal a juego con el altar; un cojín de tela para el Misal puede ser blanco o del color litúrgico del día."
+
+[ministers_and_handling]
+ordinary_ministers = ["bishop", "priest"]
+prepares = ["sacristan", "deacon", "instituted-acolyte", "altar-server"]
+server_boundary = "handles"
+server_boundary_summary = "Manténganlo fuera del altar hasta la Preparación de los dones; colóquenlo a la izquierda del corporal con la bisagra trabada y retírenlo después de la purificación."
+safety_warning = "Verifiquen que toda bisagra plegable quede firmemente trabada en un ángulo bajo antes de apoyar el pesado Misal Romano, para que el atril no pueda cerrarse durante la Plegaria Eucarística, y nunca permitan que el atril monte sobre el corporal desplegado."
+
+[audience_text]
+altar_server = "Este soporte bajo e inclinado permanece en la credencia —nunca vacío sobre el altar despejado— hasta la Preparación de los dones. Cuando lo lleven al altar, comprueben que su apoyo plegable esté bien trabado, colóquenlo recto a la izquierda del corporal desplegado, lejos de la llama de cualquier cirio, y retírenlo después de la purificación cuando se lo indiquen."
+sacristan = "Elijan un atril del Misal resistente y de perfil bajo, o un cojín firme, que soporte el peso del Misal Romano de tercera edición sin estorbar la vista que los fieles tienen del altar (IGMR 307). Revisen periódicamente las bisagras, los rebordes delanteros y las almohadillas protectoras de fieltro en la base para que no roce ni manche el mantel. Déjenlo en la credencia antes de la Misa y nunca sobre la mesa del altar (IGMR 306)."
+general_reader = "Este soporte bajo e inclinado de madera —o, en algunas iglesias, un cojín firme confeccionado a medida— sostiene el pesado Misal Romano en un ángulo cómodo de lectura para el sacerdote durante la Liturgia Eucarística. Espera fuera del altar durante la primera mitad de la Misa para que la mesa permanezca despejada, y su escasa altura deja a la vista de todos la acción eucarística."
+
+[relationships]
+confusable_with = ["pc-obj-ambo"]
+related_objects = ["pc-obj-roman-missal", "pc-obj-altar", "pc-obj-credence-table", "pc-obj-corporal"]
+
+[symbolism]
+has_sourced_symbolism = false
+text = ""
+evidence_class = "none-practical"
+attribution = ""
+
+[counterpart_1962]
+relationship = "continued"
+locus_1962 = "Missale Romanum (1962), Rubricae Generales 527; Ritus Servandus VI, 5; XI, 1"
+comparison = "El atril o cojín del Misal continúa en su forma del Misal Romano de 1962, que requería un cojín o atril sobre el altar desde el comienzo de la Misa. Entonces el monaguillo lo trasladaba entre el lado de la Epístola y el del Evangelio (Rubricae Generales 527; Ritus Servandus VI, 5; XI, 1). En el rito romano posconciliar es costumbre práctica y no mandato expreso, se coloca una sola vez en la Preparación de los dones y se retira después (IGMR 139, 306)."
+
+[historical_transition]
+is_superseded = false
+period_range = ""
+controlling_act = ""
+current_status = ""
+
+[audiences]
+comprehensive = true
+altar_server = true
+sacristan = true
+general_reader = true
+
+[sources]
+note_key = "N24"
+primary_loci = ["IGMR 139, 306–307 (costumbre práctica para sostener el Misal de altar)"]
+source_bindings = [
+  "edition.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002",
+  "edition.catholic-church.institutio-generalis-missalis-romani.2019-spanish-us-usccb-web",
+  "edition.catholic-church.missale-romanum.vatican-typica-1962",
+  "edition.catholic-church.rubricae-breviarii-et-missalis-romani.latin-aas-52-1960",
+]
+verification_state = "checked-against-primary-and-official-witness"
+rights_note = "Descripción analítica original; no se reproduce textualmente ninguna redacción litúrgica protegida por derechos de autor."

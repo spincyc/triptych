@@ -1,0 +1,84 @@
+schema_version = 1
+id = "pc-obj-amice"
+category = "vesture-and-ministry"
+sort_order = 603
+plate_id = "pc-plt-08-vesture-ordained"
+composition_plate_ids = []
+plate_position = "Alrededor del cuello del sacerdote a la izquierda y doblado con sus cintas en el detalle superior derecho (Lámina VIII)"
+preferred_spanish_name = "Amito"
+latin_headword = "Amictus"
+alternate_spanish_names = ["Paño de cuello"]
+alternate_latin_names = []
+pronunciation_key = "a-MÍK-tus"
+
+[edition_disposition]
+edition_locale = "2008-latin-2018-us-spanish"
+as_of = "2026-12-26"
+disposition = "provided"
+scope_level = "universal-roman"
+territorial_note = ""
+
+[identification]
+summary = "El amito es el paño rectangular de lino blanco provisto de dos cintas largas que se coloca sobre los hombros debajo de un alba de cuello abierto siempre que la ropa común quede visible junto al cuello."
+appearance = "Aparece alrededor del cuello del sacerdote dentro del escote de la casulla a la izquierda de la Lámina VIII, y doblado en el recuadro superior derecho. Es un lienzo blanco oblongo con dobladillo y dos cintas planas largas cosidas a sus esquinas superiores para atarlo a la cintura."
+placement_and_use = "La ley universal romana manda al ministro ponerse el amito antes del alba siempre que esta no cubra por completo el vestido común alrededor del cuello (IGMR 336; Redemptionis Sacramentum 121–122; Ceremonial de los Obispos 1984, n. 65). Apoyado sobre los hombros, sus cintas pasan bajo los brazos, se cruzan en la espalda y se atan delante antes de vestir el alba. Luego el borde superior se pliega con pulcritud sobre el escote para ocultar el cuello de la ropa común o clerical y resguardar los ornamentos exteriores."
+liturgical_colors = "Siempre de lino o algodón blanco (IGMR 336)."
+
+[ministers_and_handling]
+ordinary_ministers = ["bishop", "priest", "deacon", "instituted-acolyte", "instituted-lector", "altar-server"]
+prepares = ["sacristan", "altar-server"]
+server_boundary = "handles"
+server_boundary_summary = "Úsenlo debajo de un alba de cuello abierto que deje ver el cuello de la camisa; nunca coloquen un amito sobre el altar ni sobre la credencia."
+safety_warning = ""
+
+[audience_text]
+altar_server = "Dos cintas largas de tela cosidas en las esquinas superiores distinguen de inmediato un amito doblado de un corporal o de un manutergio. Si su alba tiene un escote amplio que deja al descubierto el cuello de la camisa, colóquense primero un amito para que la ropa de calle quede cubierta. Nunca pongan un amito sobre el altar ni sobre la credencia."
+sacristan = "Mantengan amitos limpios y planchados, doblados con pulcritud junto a las albas de cuello abierto en la cajonera de la sacristía, con las cintas recogidas dentro del doblez. Laven los amitos con la ropa blanca ordinaria de la sacristía; a diferencia de los corporales y purificadores, nunca entran en contacto con las sagradas especies y no requieren un primer enjuague en el sacrario."
+general_reader = "A menudo visible tan solo como un doblez pulcro de lino blanco que enmarca el cuello del sacerdote bajo la casulla, el amito es un paño de hombros sujeto con largas cintas a la cintura. La norma romana lo pide siempre que el escote del alba no cubre por completo la ropa ordinaria alrededor del cuello."
+
+[relationships]
+confusable_with = ["pc-obj-corporal", "pc-obj-lavabo-towel"]
+related_objects = ["pc-obj-alb", "pc-obj-cincture", "pc-obj-chasuble", "pc-obj-dalmatic"]
+
+[symbolism]
+has_sourced_symbolism = true
+text = "La oración tradicional romana de revestimiento recuerda la antigua costumbre de apoyar brevemente el amito sobre la cabeza antes de bajarlo a los hombros. Pide a Dios el yelmo de la salvación, en resonancia con san Pablo: «Tomad tambien el yelmo de la salud; y empuñad la espada espiritual ó del espíritu (que es la palabra de Dios)» (Ef 6, 17). Amalario de Metz interpreta el lienzo alrededor del cuello como custodia de la palabra, citando al salmista: «Ponia un candado en mi boca» (Sal 38 (39), 2) y «Pon, Señor, una guardia á mi boca, y un candado que cierre enteramente mis labios» (Sal 140 (141), 3)."
+evidence_class = "devotional-tradition"
+attribution = "IGMR 336; oración tradicional romana de revestimiento en la sacristía (Ad Amictum); Ef 6, 17; Sal 38 (39), 2; Sal 140 (141), 3; Amalario de Metz, Liber Officialis II, 17"
+
+[counterpart_1962]
+relationship = "optional"
+locus_1962 = "Missale Romanum (1962), Ritus Servandus I, 3; Praeparatio ad Missam (Ad Amictum)"
+comparison = "En el Misal Romano de 1962, el amito era obligatoriamente la primera vestidura del obispo, del sacerdote, del diácono y del subdiácono, quienes besaban la cruz de su centro y lo tocaban brevemente contra la cabeza antes de acomodarlo en los hombros (Ritus Servandus I, 3). En la IGMR (2002/2008), solo se exige cuando el alba deja visible la ropa común junto al cuello (IGMR 336)."
+
+[historical_transition]
+is_superseded = false
+period_range = ""
+controlling_act = ""
+current_status = ""
+
+[audiences]
+comprehensive = true
+altar_server = true
+sacristan = true
+general_reader = true
+
+[sources]
+note_key = "N33"
+primary_loci = [
+  "IGMR 336",
+  "Redemptionis Sacramentum 121–122",
+  "Ceremonial de los Obispos (1984), n. 65",
+]
+source_bindings = [
+  "edition.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002",
+  "edition.catholic-church.institutio-generalis-missalis-romani.2019-spanish-us-usccb-web",
+  "edition.catholic-church.missale-romanum.vatican-typica-tertia-reimpressio-emendata-2008",
+  "edition.catholic-church.missale-romanum.2018-spanish-us-catholic-book-publishing",
+  "edition.catholic-church.missale-romanum.vatican-typica-1962",
+  "edition.amalarius-of-metz.liber-officialis.latin-migne-pl-105",
+  "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-56-efesios-4442f9e2",
+  "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e",
+]
+verification_state = "checked-against-primary-and-official-witness"
+rights_note = "Descripción analítica original; no se reproduce textualmente ninguna redacción litúrgica protegida por derechos de autor."

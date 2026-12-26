@@ -1,0 +1,82 @@
+schema_version = 1
+id = "pc-obj-ambo"
+category = "sanctuary-furnishings"
+sort_order = 102
+plate_id = "pc-plt-02-furnishings"
+composition_plate_ids = ["pc-plt-01-sanctuary"]
+plate_position = "Arriba a la derecha (Lámina II); primer plano a la izquierda (Lámina I)"
+preferred_spanish_name = "Ambón"
+latin_headword = "Ambo"
+alternate_spanish_names = ["Atril de la Palabra"]
+alternate_latin_names = ["Lectrinum"]
+pronunciation_key = "ÁM-bo"
+
+[edition_disposition]
+edition_locale = "2008-latin-2018-us-spanish"
+as_of = "2026-12-26"
+disposition = "required"
+scope_level = "universal-roman"
+territorial_note = ""
+
+[identification]
+summary = "El ambón es la tribuna fija y estable del presbiterio reservada para proclamar la Palabra de Dios durante la liturgia."
+appearance = "La Lámina II presenta una estructura permanente de piedra con tableros moldurados sobre una base escalonada, peldaño posterior y tablero inclinado amplio para sostener el Leccionario o el Evangeliario. La Lámina I lo sitúa en el primer plano izquierdo, en armonía visual con el altar exento."
+placement_and_use = "El derecho litúrgico universal exige un ambón fijo y estable, nunca un atril ligero y portátil (IGMR 309; Ordenación de las Lecturas de la Misa 32–34). Debe situarse de modo que los fieles se vuelvan con naturalidad hacia él durante la Liturgia de la Palabra y escuchen bien las lecturas. Desde el ambón se proclaman únicamente las lecturas bíblicas, el Salmo responsorial y el Pregón pascual (Exsultet), además de la homilía y las intenciones de la Oración universal. Los avisos parroquiales, las moniciones y la dirección del canto corresponden a otro atril colocado aparte."
+liturgical_colors = "Ordinariamente se deja en piedra o madera natural; donde existe la costumbre local de colgar un frontal (antependio), este sigue el color litúrgico del día (IGMR 346)."
+
+[ministers_and_handling]
+ordinary_ministers = ["bishop", "priest", "deacon", "instituted-lector"]
+prepares = ["sacristan", "instituted-lector", "altar-server"]
+server_boundary = "recognizes-only"
+server_boundary_summary = "Flanqueen el ambón con los cirios encendidos y el incienso durante el Evangelio; no lean desde el ambón salvo que estén designados aparte como lectores."
+safety_warning = "Tengan cuidado con el peldaño posterior del ambón al desplazarse con cirios encendidos o con el incensario humeante, manteniendo las llamas alejadas del micrófono, de las páginas del Leccionario y de las vestiduras."
+
+[audience_text]
+altar_server = "El ambón fijo de piedra o madera se encuentra hacia el frente del presbiterio para la Liturgia de la Palabra. Antes de la Misa pueden comprobar que el Leccionario esté abierto en la página correspondiente sobre el tablero inclinado. Durante la procesión del Evangelio, caminen delante con los cirios encendidos o el incensario y permanezcan a los lados del ambón mirando hacia el diácono o el sacerdote. Los monaguillos no proclaman lecturas desde el ambón a menos que estén designados aparte como lectores."
+sacristan = "Antes de la Misa, coloquen el Leccionario ritual —nunca un folleto desechable— abierto en la primera lectura del día sobre el tablero del ambón (IGMR 118b, 349). Retiren avisos parroquiales, carpetas de canto y hojas sueltas, y verifiquen que la lámpara o el micrófono dejen espacio suficiente para el Evangeliario. Dispongan un atril distinto, separado del ambón, para los avisos o para quien dirige el canto (IGMR 309)."
+general_reader = "Porque la Iglesia alimenta a sus hijos en dos mesas, la mesa de la Palabra de Dios y la mesa del Cuerpo de Cristo, el presbiterio une al altar central un ambón sólido y permanente. Construido en consonancia con la dignidad del altar y no como un podio utilitario, queda reservado para la Sagrada Escritura, el Salmo responsorial, el Pregón pascual, la homilía y la Oración de los fieles."
+
+[relationships]
+confusable_with = ["pc-obj-missal-stand"]
+related_objects = ["pc-obj-lectionary", "pc-obj-book-of-the-gospels", "pc-obj-altar", "pc-obj-altar-candles", "pc-obj-thurible"]
+
+[symbolism]
+has_sourced_symbolism = true
+text = "La Iglesia une el ambón con el altar como las dos mesas de la Misa: la mesa de la Palabra de Dios y la del Cuerpo de Cristo. Así honra la Sagrada Escritura con un lugar fijo y noble hacia el cual se vuelve la asamblea. Su preeminencia recuerda la confesión del Salmo 118 (119), 105: «Antorcha para mis piés es tu palabra, y luz para mis sendas»."
+evidence_class = "liturgical-source"
+attribution = "IGMR 28, 309; Ordenación de las Lecturas de la Misa (1981), Prenotandos 32–34; Sal 118 (119), 105"
+
+[counterpart_1962]
+relationship = "newly provided"
+locus_1962 = "Missale Romanum (1962), Ritus Servandus VI, 4–5 (no se prescribe ambón fijo en el presbiterio)"
+comparison = "El Misal Romano de 1962 no prescribía un ambón fijo en el presbiterio. En la Misa rezada, el sacerdote leía la Epístola y el Evangelio en los extremos opuestos del altar, y en la Misa solemne el subdiácono y el diácono los cantaban desde el pavimento del presbiterio (Ritus Servandus VI, 4–5). La legislación posconciliar restaura un ambón fijo y dedicado como elemento propio de todo presbiterio (Inter Oecumenici 96; IGMR 309)."
+
+[historical_transition]
+is_superseded = false
+period_range = ""
+controlling_act = ""
+current_status = ""
+
+[audiences]
+comprehensive = true
+altar_server = true
+sacristan = true
+general_reader = true
+
+[sources]
+note_key = "N02"
+primary_loci = [
+  "IGMR 28, 118b, 130–136, 175, 196, 309",
+  "Ordenación de las Lecturas de la Misa (1981), Prenotandos 32–34",
+  "Inter Oecumenici (1964) 96",
+]
+source_bindings = [
+  "edition.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002",
+  "edition.catholic-church.institutio-generalis-missalis-romani.2019-spanish-us-usccb-web",
+  "edition.catholic-church.missale-romanum.2018-spanish-us-catholic-book-publishing",
+  "edition.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981",
+  "edition.catholic-church.missale-romanum.vatican-typica-1962",
+  "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e",
+]
+verification_state = "checked-against-primary-and-official-witness"
+rights_note = "Descripción analítica original; no se reproduce textualmente ninguna redacción litúrgica protegida por derechos de autor."

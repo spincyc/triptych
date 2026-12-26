@@ -383,7 +383,8 @@ _FILING = frozenset((
     "liturgy roman-rite propers temporal sanctoral ritual general-calendar ordinary reference "
     "articles faith canon-law scripture biographies theology mariology heresies history "
     "devotions novenas curriculums roman-missal-third-edition-en-us-2011 "
-    "misal-romano-tercera-edicion-es-us-2018 2008-latin-2011-us-english").split())
+    "misal-romano-tercera-edicion-es-us-2018 2008-latin-2011-us-english "
+    "2008-latin-2018-us-spanish").split())
 # Vatican page identities embed the act's date and incipit:
 # ``hf-l-xiii-enc-15051891-rerum-novarum`` (DDMMYYYY) or ``...-19260430-...``.
 _VATICAN = re.compile(r"(?:^|\.)hf-[a-z0-9-]*?-([0-9]{8})-([a-z0-9-]+?)(?:\.([a-z0-9.-]+))?\Z")

@@ -1,0 +1,341 @@
+schema_version = 1
+manifest_id = "pc-roman-sanctuary-artwork-manifest-es-us"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary"
+asset_root = "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/shared/artwork/graphite"
+status = "bounded-alpha-verified"
+as_of = "2026-12-26"
+visual_contract = "Dibujos monocromos a lápiz de grafito en escala de grises de 8 bits sobre fondo blanco puro (#FFFFFF) continuo, reutilizados directamente sin duplicar binarios desde el propietario hermano 2008-latin-2011-us-english; cero texto incrustado, letras, números, flechas, marcos ni lavados de color; TeX genera todos los títulos, claves de posición, avisos de escala y claves de colores litúrgicos en español."
+
+[[artworks]]
+id = "pc-art-01-sanctuary-composition"
+plate_id = "pc-plt-01-sanctuary"
+view = "composition"
+hard_case = "full-sanctuary-composition"
+scale_mode = "not-to-common-scale"
+boundary_treatment = "page-ground"
+object_ids = ["pc-obj-altar", "pc-obj-ambo", "pc-obj-presidential-chair", "pc-obj-credence-table", "pc-obj-tabernacle", "pc-obj-sanctuary-lamp", "pc-obj-altar-cloth", "pc-obj-altar-candles", "pc-obj-processional-cross", "pc-obj-cruets"]
+purpose = "Composición completa inicial del presbiterio posconciliar que muestra las relaciones espaciales entre el altar exento, el ambón permanente, la sede presidencial, la credencia y el sagrario en nicho con lámpara del Santísimo."
+depicted_state = "Altar exento de piedra vestido con mantel blanco de lino, dos cirios y crucifijo; ambón de piedra en primer plano izquierdo; sede presidencial de madera y credencia a la derecha; sagrario sólido en nicho posterior con lámpara del Santísimo suspendida; sin comulgatorio, gradas ni sacras."
+generator = "gemini-3.1-flash-image via Antigravity generate_image tool (reused from 2008-latin-2011-us-english without binary duplication)"
+generated_on = "2026-11-25"
+corrections = ["Ninguna corrección necesaria tras la generación inicial; la auditoría visual a tamaño completo confirmó cero texto incrustado, márgenes blancos puros y disposición posconciliar fiel."]
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
+rights = "Ilustración monocroma generada propiedad del proyecto (CC BY 4.0); no incorpora fotografías de terceros ni arte protegido."
+review_state = "approved"
+[artworks.received]
+width_px = 1200
+height_px = 896
+color_mode = "RGB"
+bytes = 602085
+sha256 = "d4002ba5f51996cf927564ee831ad0fde8c17b52e5f5de4032479c9e52e9374b"
+[artworks.normalized]
+path = "shared/artwork/graphite/pc-art-01-sanctuary-composition.png"
+width_px = 1200
+height_px = 896
+bit_depth = 8
+color_mode = "grayscale"
+bytes = 320981
+sha256 = "8d26f74fa6d8f3e44ba868b2350da042088d1d679d309cdd40cba655d4f65135"
+border_min = 255
+border_mean = 255.0
+
+[[artworks]]
+id = "pc-art-02-altar-ambo-chair"
+plate_id = "pc-plt-02-furnishings"
+view = "comparison"
+hard_case = "dense-comparison-plate"
+scale_mode = "not-to-common-scale"
+boundary_treatment = "page-ground"
+object_ids = ["pc-obj-altar", "pc-obj-ambo", "pc-obj-presidential-chair", "pc-obj-tabernacle", "pc-obj-sanctuary-lamp"]
+purpose = "Comparación arquitectónica en cuatro elementos del mobiliario principal del presbiterio posconciliar."
+depicted_state = "Arriba a la izquierda: altar exento con mantel blanco; arriba a la derecha: ambón de piedra tallada con peldaño y atril inclinado; abajo a la izquierda: sede presidencial digna de madera; abajo a la derecha: sagrario sólido de doble puerta sobre pedestal de piedra con lámpara del Santísimo suspendida."
+generator = "gemini-3.1-flash-image via Antigravity generate_image tool (reused from 2008-latin-2011-us-english without binary duplication)"
+generated_on = "2026-11-25"
+corrections = ["Ninguna corrección necesaria tras la generación inicial; aprobada en auditoría visual a tamaño completo."]
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
+rights = "Ilustración monocroma generada propiedad del proyecto (CC BY 4.0)."
+review_state = "approved"
+[artworks.received]
+width_px = 1200
+height_px = 896
+color_mode = "RGB"
+bytes = 444264
+sha256 = "7a674f76b45b66a3b19947f68df1b94f1c249e314c356ce463884a3d939d9749"
+[artworks.normalized]
+path = "shared/artwork/graphite/pc-art-02-altar-ambo-chair.png"
+width_px = 1200
+height_px = 896
+bit_depth = 8
+color_mode = "grayscale"
+bytes = 124088
+sha256 = "84e53bfbfd70a546640adde5e2ea5d5edf13678a57783bcbeeb18b72d81420cc"
+border_min = 255
+border_mean = 255.0
+
+[[artworks]]
+id = "pc-art-03-sacred-vessels"
+plate_id = "pc-plt-03-vessels"
+view = "comparison"
+hard_case = "reflective-metal-vessels"
+scale_mode = "not-to-common-scale"
+boundary_treatment = "page-ground"
+object_ids = ["pc-obj-chalice", "pc-obj-paten", "pc-obj-ciborium", "pc-obj-flagon", "pc-obj-communion-cup", "pc-obj-pyx"]
+purpose = "Lámina comparativa de metales reflectantes que distingue cáliz, patena amplia, copón con tapa, jarra de vino, cáliz de Comunión y portaviático."
+depicted_state = "Fila superior de izquierda a derecha: cáliz, patena ancha y poco profunda, copón con pie y tapa rematada con cruz; fila inferior de izquierda a derecha: jarra de vino con asa, cáliz de Comunión con pie más sencillo, portaviático con bisagra abierto."
+generator = "gemini-3.1-flash-image via Antigravity generate_image tool (reused from 2008-latin-2011-us-english without binary duplication)"
+generated_on = "2026-11-25"
+corrections = ["Ninguna corrección necesaria tras la generación inicial; reflejos metálicos y morfología de los seis vasos verificados."]
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
+rights = "Ilustración monocroma generada propiedad del proyecto (CC BY 4.0)."
+review_state = "approved"
+[artworks.received]
+width_px = 1200
+height_px = 896
+color_mode = "RGB"
+bytes = 397129
+sha256 = "9062151442eecff18cb9ccd3867c5523db43c38e8e6491616428bcb7f842caa2"
+[artworks.normalized]
+path = "shared/artwork/graphite/pc-art-03-sacred-vessels.png"
+width_px = 1200
+height_px = 896
+bit_depth = 8
+color_mode = "grayscale"
+bytes = 185917
+sha256 = "cdbba37ba00e6660aafa4f25e25e335d45911171707cae0e97bbeafd4ef3a3a9"
+border_min = 255
+border_mean = 255.0
+
+[[artworks]]
+id = "pc-art-04-white-linens"
+plate_id = "pc-plt-04-linens"
+view = "comparison"
+hard_case = "white-on-white-linens"
+scale_mode = "not-to-common-scale"
+boundary_treatment = "page-ground"
+object_ids = ["pc-obj-corporal", "pc-obj-purificator", "pc-obj-pall", "pc-obj-lavabo-towel", "pc-obj-altar-cloth"]
+purpose = "Estudio textil blanco sobre blanco que diferencia los lienzos del altar por su doblado, rigidez, dobladillo y posición de la cruz bordada."
+depicted_state = "Arriba a la izquierda: corporal cuadrado desplegado en cuadrícula 3x3 con cruz frontal junto a corporal doblado; arriba a la derecha: purificador rectangular doblado a lo largo en tercios con cruz cerca del extremo inferior; abajo a la izquierda: palia cuadrada rígida; abajo al centro: manutergio suavemente doblado; abajo a la derecha: esquina con dobladillo de mantel blanco cayendo sobre la mesa del altar."
+generator = "gemini-3.1-flash-image via Antigravity generate_image tool (reused from 2008-latin-2011-us-english without binary duplication)"
+generated_on = "2026-11-25"
+corrections = ["Ninguna corrección necesaria tras la generación inicial; los cinco lienzos mantienen lectura nítida sobre fondo blanco."]
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
+rights = "Ilustración monocroma generada propiedad del proyecto (CC BY 4.0)."
+review_state = "approved"
+[artworks.received]
+width_px = 1200
+height_px = 896
+color_mode = "RGB"
+bytes = 492886
+sha256 = "c895336d5c4435e76d2fbba71ba82acdfbc3dd84e49168794ae99f9ed49406a6"
+[artworks.normalized]
+path = "shared/artwork/graphite/pc-art-04-white-linens.png"
+width_px = 1200
+height_px = 896
+bit_depth = 8
+color_mode = "grayscale"
+bytes = 271907
+sha256 = "ff6750e0e6169acf6cc92594a83e865fb1f9dc0ff4180c402b4b733325952b9b"
+border_min = 255
+border_mean = 255.0
+
+[[artworks]]
+id = "pc-art-05-liturgical-books"
+plate_id = "pc-plt-05-books"
+view = "comparison"
+hard_case = "dense-comparison-plate"
+scale_mode = "relative-proportions-shown"
+boundary_treatment = "page-ground"
+object_ids = ["pc-obj-roman-missal", "pc-obj-missal-stand", "pc-obj-lectionary", "pc-obj-book-of-the-gospels", "pc-obj-book-of-the-chair"]
+purpose = "Comparación proporcional y de encuadernación entre el Misal Romano, el Leccionario, el Evangeliario ornamentado, el Libro de la sede (edición inglesa Excerpts from the Roman Missal de la USCCB o ediciones de sede aprobadas conforme a IGMR 118a) y el Atril del Misal."
+depicted_state = "Arriba a la izquierda: grueso Misal Romano abierto con cintas y pestañas sobre atril bajo inclinado (sombreado lineal abstracto, cero texto); arriba a la derecha: alto Leccionario cerrado; abajo a la izquierda: Evangeliario ornamentado con cantoneras metálicas y cruz en relieve; abajo a la derecha: Libro de la sede más delgado."
+generator = "gemini-3.1-flash-image via Antigravity generate_image tool (reused from 2008-latin-2011-us-english without binary duplication)"
+generated_on = "2026-11-25"
+corrections = ["El primer intento original devolvió error HTTP 503; el reintento resultó limpio con cero seudotexto en páginas abiertas y tapas."]
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
+rights = "Ilustración monocroma generada propiedad del proyecto (CC BY 4.0)."
+review_state = "approved"
+[artworks.received]
+width_px = 1200
+height_px = 896
+color_mode = "RGB"
+bytes = 695169
+sha256 = "93cc08a686833193e5bdc055908cd71cce6a68e62254a095595723d0bc9cd077"
+[artworks.normalized]
+path = "shared/artwork/graphite/pc-art-05-liturgical-books.png"
+width_px = 1200
+height_px = 896
+bit_depth = 8
+color_mode = "grayscale"
+bytes = 422821
+sha256 = "e43520dd5ba863fa46a1ef8d2c4ceee5326eb499c15eb8179054cd5204489974"
+border_min = 255
+border_mean = 255.0
+
+[[artworks]]
+id = "pc-art-06-service-cruets-bells"
+plate_id = "pc-plt-06-service"
+view = "comparison"
+hard_case = "dense-comparison-plate"
+scale_mode = "not-to-common-scale"
+boundary_treatment = "page-ground"
+object_ids = ["pc-obj-cruets", "pc-obj-lavabo-towel", "pc-obj-processional-cross", "pc-obj-sanctuary-bells", "pc-obj-aspergillum-aspersorium"]
+purpose = "Comparación de utensilios de servicio: vinajeras de vidrio, juego del lavabo, cruz procesional con imagen de Cristo, campanilla de cuatro copas e hisopo con caldereta."
+depicted_state = "Arriba a la izquierda: par de vinajeras de vidrio con tapones sobre bandeja ovalada; arriba al centro: jarro y jofaina del lavabo; arriba a la derecha: cruz procesional con imagen esculpida y remate superior liso; abajo a la izquierda: campanilla de latón de cuatro copas; abajo a la derecha: caldereta metálica e hisopo perforado."
+generator = "gemini-3.1-flash-image via Antigravity generate_image tool (reused from 2008-latin-2011-us-english without binary duplication)"
+generated_on = "2026-11-25"
+corrections = ["v1 rechazada en auditoría visual original (titulus con letras 'INRI' y dos campanillas fusionadas); regenerada como v2 limpia y aprobada."]
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
+rights = "Ilustración monocroma generada propiedad del proyecto (CC BY 4.0)."
+review_state = "approved"
+[artworks.received]
+width_px = 1200
+height_px = 896
+color_mode = "RGB"
+bytes = 431733
+sha256 = "dedd006f55fe35644a0834af26100bb9b65f1b34f05a4bffac6bcd80d500aa73"
+[artworks.normalized]
+path = "shared/artwork/graphite/pc-art-06-service-cruets-bells.png"
+width_px = 1200
+height_px = 896
+bit_depth = 8
+color_mode = "grayscale"
+bytes = 213409
+sha256 = "8a8d95838336fe810f5aa304072ffd45889b07cc1b8ff7c229adeb08603e4f27"
+border_min = 255
+border_mean = 255.0
+
+[[artworks]]
+id = "pc-art-07-incense-set"
+plate_id = "pc-plt-07-incense"
+view = "detail"
+hard_case = "reflective-metal-vessels"
+scale_mode = "not-to-common-scale"
+boundary_treatment = "page-ground"
+object_ids = ["pc-obj-thurible", "pc-obj-incense-boat"]
+purpose = "Estudio constructivo cerrado y abierto del incensario con cadenas acompañado por la naveta abierta y su cuchara."
+depicted_state = "Izquierda: incensario metálico cerrado suspendido de cadenas exteriores (dos visibles de perfil) y cadena central de tapa; centro: detalle con cúpula alzada mostrando el braserillo interior extraíble; derecha: naveta con pie y media tapa abierta mostrando granos de incienso, junto a su cuchara metálica."
+generator = "gemini-3.1-flash-image via Antigravity generate_image tool (reused from 2008-latin-2011-us-english without binary duplication)"
+generated_on = "2026-11-25"
+corrections = ["Ninguna corrección necesaria tras la generación inicial; cadenas, braserillo y bisagra de la naveta verificados."]
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
+rights = "Ilustración monocroma generada propiedad del proyecto (CC BY 4.0)."
+review_state = "approved"
+[artworks.received]
+width_px = 1200
+height_px = 896
+color_mode = "RGB"
+bytes = 443203
+sha256 = "17e7e2bb81e8472057102664dbd17a6362fad07365e7efa09cfcb5323e19d46b"
+[artworks.normalized]
+path = "shared/artwork/graphite/pc-art-07-incense-set.png"
+width_px = 1200
+height_px = 896
+bit_depth = 8
+color_mode = "grayscale"
+bytes = 203218
+sha256 = "a323e592191c7a47cf5343e3e951d0d828e7cceeea4b5c029469cb1c3832b75b"
+border_min = 255
+border_mean = 255.0
+
+[[artworks]]
+id = "pc-art-08-priest-deacon-vesture"
+plate_id = "pc-plt-08-vesture-ordained"
+view = "worn"
+hard_case = "worn-vestment-study"
+scale_mode = "common-scale-figures"
+boundary_treatment = "page-ground"
+object_ids = ["pc-obj-alb", "pc-obj-cincture", "pc-obj-amice", "pc-obj-stole", "pc-obj-chasuble", "pc-obj-dalmatic"]
+purpose = "Comparación de vestiduras puestas que establece con exactitud las diferencias posconciliares entre el presbítero (estola recta bajo la casulla) y el diácono (estola cruzada del hombro izquierdo a la cadera derecha bajo la dalmática)."
+depicted_state = "Izquierda: presbítero en alba, amito, estola recta y casulla con galón en Y; centro: diácono en alba, cíngulo y estola cruzada del hombro izquierdo a la cadera derecha sin dalmática; derecha: diácono en alba y dalmática con mangas sobre la estola cruzada que asoma bajo el ruedo derecho; recuadros derechos: amito doblado con cintas y cíngulo enrollado con borlas."
+generator = "gemini-3.1-flash-image via Antigravity generate_image tool (reused from 2008-latin-2011-us-english without binary duplication)"
+generated_on = "2026-11-25"
+corrections = [
+  "v1 rechazada en auditoría litúrgica original: la estola diaconal aparecía sobre el exterior de la dalmática contra IGMR 340.",
+  "v2 rechazada en auditoría de coherencia anatómica: la figura con dalmática mostraba el fleco de la estola bajo el lado izquierdo en lugar del derecho.",
+  "v3 corregida reubicando el fleco de la estola bajo el ruedo derecho en coincidencia con la figura central; v3 aprobada."
+]
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
+rights = "Ilustración monocroma generada propiedad del proyecto (CC BY 4.0)."
+review_state = "approved"
+[artworks.received]
+width_px = 1200
+height_px = 896
+color_mode = "RGB"
+bytes = 472946
+sha256 = "80c99ebf6e2aa267d52d016ce5eb3f177d9a0473337642d86e545aea8976c128"
+[artworks.normalized]
+path = "shared/artwork/graphite/pc-art-08-priest-deacon-vesture.png"
+width_px = 1200
+height_px = 896
+bit_depth = 8
+color_mode = "grayscale"
+bytes = 240266
+sha256 = "591ef299af54f90738064c71a864df8916f87137c3090d7cb708ed49f49d6562"
+border_min = 255
+border_mean = 255.0
+
+[[artworks]]
+id = "pc-art-09-black-cassock-surplice-cope"
+plate_id = "pc-plt-09-vesture-choir-solemn"
+view = "worn"
+hard_case = "black-garment-contrast"
+scale_mode = "common-scale-figures"
+boundary_treatment = "page-ground"
+object_ids = ["pc-obj-cassock-surplice", "pc-obj-cope", "pc-obj-humeral-veil", "pc-obj-alb", "pc-obj-stole"]
+purpose = "Lámina monocroma de alto contraste que muestra la sotana negra bajo la sobrepelliz blanca plisada junto a la capa pluvial semicircular y el paño de hombros envolviendo ambas manos."
+depicted_state = "Izquierda: hábito coral clerical (sotana negra abotonada bajo sobrepelliz blanca plisada); centro: vista posterior de tres cuartos de capa pluvial semicircular con capillo y borla sobre alba blanca; derecha: presbítero en alba y estola con paño de hombros con flecos envolviendo completamente ambas manos al sostener un copón cerrado."
+generator = "gemini-3.1-flash-image via Antigravity generate_image tool (reused from 2008-latin-2011-us-english without binary duplication)"
+generated_on = "2026-11-25"
+corrections = ["v1 rechazada en auditoría litúrgica original: el sacerdote sostenía un cáliz descubierto con las manos desnudas; regenerada como v2 con el paño de hombros envolviendo ambas manos sobre un copón cerrado con tapa; v2 aprobada."]
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
+rights = "Ilustración monocroma generada propiedad del proyecto (CC BY 4.0)."
+review_state = "approved"
+[artworks.received]
+width_px = 1200
+height_px = 896
+color_mode = "RGB"
+bytes = 545507
+sha256 = "d02a086ad6639bc0a067ea3f2ceeba00e3fcbc6d2f820510824e7af87692db32"
+[artworks.normalized]
+path = "shared/artwork/graphite/pc-art-09-black-cassock-surplice-cope.png"
+width_px = 1200
+height_px = 896
+bit_depth = 8
+color_mode = "grayscale"
+bytes = 290184
+sha256 = "cf8d77041ff8c4a3e1c4a8ac3484e7d0d3829d46c869d6f0d5b9c020e8151709"
+border_min = 255
+border_mean = 255.0
+
+[[artworks]]
+id = "pc-art-10-communion-triduum-vessels"
+plate_id = "pc-plt-10-communion-sacramental"
+view = "composition"
+hard_case = "dense-comparison-plate"
+scale_mode = "not-to-common-scale"
+boundary_treatment = "page-ground"
+object_ids = ["pc-obj-communion-cup", "pc-obj-ciborium", "pc-obj-chalice", "pc-obj-paten", "pc-obj-corporal", "pc-obj-purificator", "pc-obj-holy-oils-stocks", "pc-obj-baptismal-font"]
+purpose = "Disposición en uso para la Comunión bajo las dos especies sobre un corporal desplegado junto a las crismeras de los santos óleos y la pila bautismal octogonal de piedra."
+depicted_state = "Arriba: corporal desplegado con cáliz principal, patena, copón cerrado con velo y dos cálices de Comunión cada uno junto a un purificador doblado; abajo a la izquierda: tres crismeras metálicas cilíndricas lisas sobre bandeja (cero abreviaturas grabadas); abajo a la derecha: pila bautismal octogonal de piedra tallada con tapa abovedada ligeramente entreabierta."
+generator = "gemini-3.1-flash-image via Antigravity generate_image tool (reused from 2008-latin-2011-us-english without binary duplication)"
+generated_on = "2026-11-25"
+corrections = ["Ninguna corrección necesaria tras la generación inicial; verificadas cero abreviaturas grabadas en las crismeras y disposición limpia sobre el corporal."]
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
+rights = "Ilustración monocroma generada propiedad del proyecto (CC BY 4.0)."
+review_state = "approved"
+[artworks.received]
+width_px = 1200
+height_px = 896
+color_mode = "RGB"
+bytes = 529090
+sha256 = "f46132df06b8836ad1cef45abfd73329c08f28beeb415169834ebe6f67735f57"
+[artworks.normalized]
+path = "shared/artwork/graphite/pc-art-10-communion-triduum-vessels.png"
+width_px = 1200
+height_px = 896
+bit_depth = 8
+color_mode = "grayscale"
+bytes = 196396
+sha256 = "7e7ea6f62b73d1c13f47316e9b5a37e9af29487b843ce235155d9a39e4887ef9"
+border_min = 255
+border_mean = 255.0

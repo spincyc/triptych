@@ -1,0 +1,77 @@
+schema_version = 1
+id = "pc-obj-book-of-the-gospels"
+category = "liturgical-books"
+sort_order = 403
+plate_id = "pc-plt-05-books"
+composition_plate_ids = []
+plate_position = "Parte inferior izquierda, cubierta ornamentada con cantoneras y cruz metálica en relieve (Lámina V)"
+preferred_spanish_name = "Evangeliario"
+latin_headword = "Evangeliarium"
+alternate_spanish_names = ["Libro de los Evangelios"]
+alternate_latin_names = ["Liber Evangeliorum"]
+pronunciation_key = "e-van-ye-li-Á-ri-um"
+
+[edition_disposition]
+edition_locale = "2008-latin-2018-us-spanish"
+as_of = "2026-12-26"
+disposition = "provided"
+scope_level = "universal-roman"
+territorial_note = "En las diócesis de los Estados Unidos, el Evangeliario para las celebraciones en español reúne los Evangelios de domingos y fiestas solemnes tomados de la edición confirmada del Leccionario. Suele encuadernarse con tapas metálicas repujadas u ornamentadas conforme a la dignidad recomendada por la IGMR 349 y la Ordenación de las Lecturas de la Misa (1981), nn. 36–37."
+
+[identification]
+summary = "El Evangeliario es el volumen ritual dedicado y ricamente ornamentado que contiene únicamente los Evangelios litúrgicos y recibe el máximo honor ceremonial entre los libros del presbiterio."
+appearance = "En la parte inferior izquierda de la Lámina V, el volumen cerrado se distingue del Leccionario más sobrio por su pesada cubierta repujada, sus cantoneras metálicas esculpidas, los nervios en relieve del lomo y una prominente cruz central."
+placement_and_use = "Recomendado vivamente para catedrales y parroquias (Ordenación de las Lecturas de la Misa 36), el Evangeliario lo lleva ligeramente elevado en la procesión de entrada el diácono, o un lector instituido o designado cuando no sirve diácono. Colocado horizontalmente en el centro de la mesa del altar, es el único libro permitido sobre el altar hasta el Evangelio (IGMR 120d, 122, 172–173, 194, 306). Durante la aclamación antes del Evangelio, el diácono —o el sacerdote si no hay diácono— lo toma del altar y lo lleva al ambón escoltado por cirios encendidos e incienso. Tras incensar el libro con tres golpes dobles (IGMR 277; Ceremonial de los Obispos 92) y proclamar el Evangelio, el ministro lo besa mientras reza en silencio la súplica Per evangelica dicta por el perdón de las culpas (IGMR 134, 175)."
+liturgical_colors = "Cubiertas de plata repujada, latón dorado o tela bordada con imágenes de Cristo, la Cruz o los cuatro Evangelistas; las cubiertas no cambian según el tiempo litúrgico."
+
+[ministers_and_handling]
+ordinary_ministers = ["bishop", "priest", "deacon", "instituted-lector"]
+prepares = ["sacristan", "deacon", "instituted-lector"]
+server_boundary = "recognizes-only"
+server_boundary_summary = "Nunca lleven el Evangeliario en procesión ni lo retiren del altar; escóltenlo con cirios encendidos e incienso."
+safety_warning = "Solo el diácono —o un lector cuando no sirve diácono— lleva el Evangeliario en la procesión de entrada (IGMR 120d, 194), nunca un monaguillo. Durante la procesión del Evangelio, mantengan las llamas de los cirios bien apartadas de la cubierta y de las páginas abiertas."
+
+[audience_text]
+altar_server = "Pueden distinguir el Evangeliario a primera vista por su pesada tapa repujada, la cruz central en relieve y las cantoneras metálicas esculpidas. Los monaguillos nunca lo llevan en la procesión de entrada ni lo levantan del altar antes del Evangelio. Su honor consiste en escoltar la procesión del Evangelio con los cirios encendidos y el incensario humeante, y permanecer atentos junto al ambón mientras se proclama el Evangelio."
+sacristan = "Vivamente recomendado por la Iglesia (Ordenación de las Lecturas de la Misa 36), el Evangeliario debe sobresalir visiblemente en belleza sobre todos los demás libros del presbiterio (IGMR 349). Antes de la Misa, señalen con la cinta el pasaje evangélico del día y comprueben que sus tapas pesadas permitan que las páginas queden abiertas con estabilidad sobre el ambón sin resbalar. Dejen el volumen cerrado listo para el diácono o el lector en el punto de partida de la procesión y no sobre el ambón (IGMR 120d, 122, 306), y guárdenlo después en su estuche protector o expositor."
+general_reader = "En las Misas dominicales y festivas, el diácono —o un lector cuando no hay diácono— porta este volumen ricamente encuadernado en la procesión de entrada y lo deposita directamente sobre el altar. Es el único libro admitido sobre la mesa durante la primera mitad de la Misa. Antes de la proclamación del Evangelio, los ministros lo escoltan desde el altar hasta el ambón con cirios encendidos e incienso, honrando a Cristo mismo que habla directamente a su pueblo."
+
+[relationships]
+confusable_with = ["pc-obj-lectionary", "pc-obj-roman-missal"]
+related_objects = ["pc-obj-ambo", "pc-obj-altar", "pc-obj-lectionary", "pc-obj-altar-candles", "pc-obj-thurible"]
+
+[symbolism]
+has_sourced_symbolism = true
+text = "Primero entre todos los libros litúrgicos como signo de las realidades celestiales, el Evangeliario se lleva en alto en procesión, descansa sobre el altar y se besa con reverencia, porque Cristo mismo habla directamente a su Iglesia en el Evangelio. Santo Tomás de Aquino distingue asimismo las lecturas previas, que disponen al pueblo, del Evangelio, mediante el cual la doctrina propia de Cristo instruye a los fieles."
+evidence_class = "liturgical-source"
+attribution = "IGMR 62, 134, 175, 349; santo Tomás de Aquino, Summa Theologiae III, q. 83, a. 4, corpus"
+
+[counterpart_1962]
+relationship = "changed use"
+locus_1962 = "Missale Romanum (1962), Ritus Servandus VI, 5"
+comparison = "En el Misal Romano de 1962, un libro separado de los Evangelios (liber Evangeliorum) pertenecía a la Misa solemne. Se colocaba sobre el altar solo antes del Evangelio, lo llevaba el diácono, lo sostenía el subdiácono entre ciriales, se incensaba y lo besaba el celebrante (Ritus Servandus VI, 5). Las rúbricas posconciliares introducen el Evangeliario en las Misas dominicales y festivas ordinarias, portándolo elevado en la procesión de entrada y colocándolo sobre el altar hasta el momento del Evangelio (IGMR 120d, 122, 133–134, 306)."
+
+[historical_transition]
+is_superseded = false
+period_range = ""
+controlling_act = ""
+current_status = ""
+
+[audiences]
+comprehensive = true
+altar_server = true
+sacristan = true
+general_reader = true
+
+[sources]
+note_key = "N22"
+primary_loci = ["IGMR 62, 117, 120d, 122, 133–134, 172–175, 194–195, 277, 306, 349", "Ordenación de las Lecturas de la Misa (1981), Prenotandos 36–37"]
+source_bindings = [
+  "edition.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002",
+  "edition.catholic-church.institutio-generalis-missalis-romani.2019-spanish-us-usccb-web",
+  "edition.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981",
+  "edition.catholic-church.missale-romanum.vatican-typica-1962",
+  "work.thomas-aquinas.summa-theologiae",
+]
+verification_state = "checked-against-primary-and-official-witness"
+rights_note = "Descripción analítica original; no se reproduce textualmente ninguna redacción litúrgica protegida por derechos de autor."

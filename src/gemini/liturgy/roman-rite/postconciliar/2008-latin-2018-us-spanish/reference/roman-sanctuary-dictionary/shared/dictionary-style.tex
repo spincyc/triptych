@@ -1,0 +1,124 @@
+% Tipografía compartida de láminas monocromas y diccionario para las cuatro
+% ediciones del Diccionario ilustrado del presbiterio romano posconciliar
+% (referencia completa, monaguillos, sacristanes y lector general).
+% Propietario único de estilo; importado por el format.tex de cada hoja.
+
+\usepackage{graphicx}
+
+% Habilita las láminas de grafito monocromo en la compilación impresa nativa.
+% La conversión web (tools/web-edition) ignora automáticamente esta definición
+% y presenta la rama textual accesible \else.
+\def\TriptychPrintEdition{}
+
+\ifdefined\TriptychPrintEdition
+\providecommand{\work}[1]{\textit{#1}}
+\fi
+
+% Gris monocromo discreto para filetes y metadatos secundarios.
+\definecolor{dictrule}{gray}{0.35}
+\definecolor{dictmuted}{gray}{0.28}
+\definecolor{dicttint}{gray}{0.95}
+
+% Encabezado superior nítido para cada lámina visual (izquierda: título, derecha: aviso de escala).
+\newcommand{\PCDPlateHeader}[2]{%
+  \ifdefined\TriptychPrintEdition
+  \par\vspace{0.2em}%
+  {\small\noindent\textbf{#1}}\hfill{\footnotesize\textit{#2}}\par
+  \vspace{0.18em}%
+  {\color{dictrule}\hrule height 0.5pt}%
+  \vspace{0.45em}%
+  \else
+  \par\textbf{#1} (\textit{#2})\par
+  \fi
+}
+
+% Franja compacta de clave de posición que vincula la lámina sin rótulos con las entradas.
+\newcommand{\PCDPositionKey}[1]{%
+  \ifdefined\TriptychPrintEdition
+  \par\vspace{0.25em}%
+  {\footnotesize\noindent\textbf{Clave de la lámina:} #1\par}%
+  \vspace{0.35em}%
+  {\color{dictrule}\hrule height 0.35pt}%
+  \vspace{0.45em}%
+  \else
+  \par\textbf{Clave de la lámina:} #1\par
+  \fi
+}
+
+% Etiqueta monocroma compacta de condición normativa, legible en impresión y web.
+\newcommand{\PCDTag}[1]{\textnormal{\footnotesize[\textsc{#1}]}}
+
+% Clave de nota de fuente que mantiene las citas densas fuera de las láminas visuales.
+\newcommand{\PCDNote}[1]{\textnormal{\footnotesize[#1]}}
+
+% Encabezado de entrada: voz en español, voz latina, etiqueta normativa y clave de nota.
+\newcommand{\PCDEntryHead}[4]{%
+  \Needspace{5\baselineskip}%
+  \par\vspace{0.45em}%
+  \noindent\textbf{#1}\ \textit{#2}\ \PCDTag{#3}\ \PCDNote{#4}\par
+  \vspace{0.12em}%
+}
+
+% Encabezado de entrada para objetos sin denominación en la edición típica latina.
+\newcommand{\PCDEntryHeadPlain}[3]{%
+  \Needspace{5\baselineskip}%
+  \par\vspace{0.45em}%
+  \noindent\textbf{#1}\ \PCDTag{#2}\ \PCDNote{#3}\par
+  \vspace{0.12em}%
+}
+
+% Línea compacta de campo dentro de una entrada.
+\newcommand{\PCDField}[2]{%
+  \ifdefined\TriptychPrintEdition
+  {\footnotesize\noindent\textbf{#1:} #2\par}%
+  \vspace{0.08em}%
+  \else
+  \par\textbf{#1:} #2\par
+  \fi
+}
+
+% Aviso inmediato de reverencia y cuidado litúrgico junto al objeto correspondiente.
+\newcommand{\PCDReverence}[1]{%
+  \ifdefined\TriptychPrintEdition
+  \par\vspace{0.15em}%
+  {\footnotesize\noindent\textbf{Reverencia y cuidado:} #1\par}%
+  \vspace{0.18em}%
+  \else
+  \par\textbf{Reverencia y cuidado:} #1\par
+  \fi
+}
+
+% Aviso inmediato de cuidado y seguridad física (fuego, carbón, cera, tropiezos, libros pesados).
+\newcommand{\PCDSafety}[1]{%
+  \ifdefined\TriptychPrintEdition
+  \par\vspace{0.15em}%
+  {\footnotesize\noindent\textbf{Cuidado y seguridad:} #1\par}%
+  \vspace{0.18em}%
+  \else
+  \par\textbf{Cuidado y seguridad:} #1\par
+  \fi
+}
+
+% Filete delgado entre entradas sin recuadros de tarjeta.
+\newcommand{\PCDEntryRule}{%
+  \ifdefined\TriptychPrintEdition
+  \par\vspace{0.28em}%
+  {\color{dictrule}\hrule height 0.25pt}%
+  \vspace{0.18em}%
+  \else
+  \fi
+}
+
+% Encabezado de forma históricamente superada (sección cronológica estrictamente separada).
+\newcommand{\PCDHistHead}[4]{%
+  \ifdefined\TriptychPrintEdition
+  \Needspace{6\baselineskip}%
+  \par\vspace{0.55em}%
+  \noindent\textbf{#1}\ \textit{#2}\ \PCDTag{superado}\ \PCDNote{#4}\par
+  {\footnotesize\noindent\textbf{Período y transición:} #3\par}%
+  \vspace{0.15em}%
+  \else
+  \par\textbf{#1} \textit{#2} \PCDTag{superado} \PCDNote{#4}\par
+  \par\textbf{Período y transición:} #3\par
+  \fi
+}

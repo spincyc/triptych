@@ -1,0 +1,82 @@
+schema_version = 1
+id = "pc-obj-credence-table"
+category = "sanctuary-furnishings"
+sort_order = 104
+plate_id = "pc-plt-01-sanctuary"
+composition_plate_ids = ["pc-plt-01-sanctuary"]
+plate_position = "Extremo derecho, junto a la sede presidencial (Lámina I)"
+preferred_spanish_name = "Credencia"
+latin_headword = "Abacus"
+alternate_spanish_names = ["Mesa auxiliar del presbiterio", "Mesa de credencia"]
+alternate_latin_names = ["Credentia", "Mensa credentiae"]
+pronunciation_key = "Á-ba-kus"
+
+[edition_disposition]
+edition_locale = "2008-latin-2018-us-spanish"
+as_of = "2026-12-26"
+disposition = "required"
+scope_level = "universal-roman"
+territorial_note = ""
+
+[identification]
+summary = "La credencia es la mesa auxiliar dispuesta a un lado del presbiterio para sostener los vasos sagrados, los lienzos del altar, las vinajeras y los utensilios del lavabo hasta el momento de utilizarlos."
+appearance = "En el extremo derecho de la Lámina I, junto a la sede presidencial, se alza una mesa auxiliar de madera de cuatro patas con entrepaño inferior; sobre la cubierta descansan las dos vinajeras de vidrio en su bandeja y debajo los lienzos blancos doblados."
+placement_and_use = "En toda Misa con pueblo, la credencia (abacus) sostiene el cáliz, el corporal doblado, el purificador, la palia y el velo del cáliz opcionales, la patena y los copones (IGMR 118c). También recibe las vinajeras del vino y del agua cuando no se llevan en la procesión de las ofrendas, el recipiente con agua para el rito dominical de aspersión, la bandeja de la Comunión y el jarro y la jofaina del lavabo con el manutergio. Tener estos objetos a un lado mantiene despejada la mesa del altar hasta la Preparación de los dones (IGMR 139, 306). Después de la Comunión o al concluir la Misa, el sacerdote, el diácono o el acólito instituido pueden purificar allí los vasos sagrados (IGMR 279)."
+liturgical_colors = "Ordinariamente cubierta con un mantel de lino blanco limpio y sencillo, sin variaciones de color según el tiempo litúrgico."
+
+[ministers_and_handling]
+ordinary_ministers = ["priest", "deacon", "instituted-acolyte"]
+prepares = ["sacristan", "instituted-acolyte", "altar-server"]
+server_boundary = "prepares"
+server_boundary_summary = "Ordenen los vasos sin consagrar, los lienzos, las vinajeras y el lavabo antes de la Misa; llévenlos en la Preparación de los dones y nunca toquen vasos sin purificar."
+safety_warning = "Nunca purifiquen los vasos sagrados en la credencia ni muevan vasos usados dejados cubiertos sobre un corporal; la purificación corresponde únicamente al sacerdote, al diácono o al acólito instituido (IGMR 279; Redemptionis Sacramentum 119; Normas de la USCCB 53)."
+
+[audience_text]
+altar_server = "La credencia a un lado del presbiterio es el lugar donde cada objeto aguarda hasta que se requiere en el altar. Antes de la Misa, comprueben que el cáliz vacío, los lienzos doblados, las vinajeras, el juego del lavabo y la bandeja de la Comunión estén ordenados con espacio suficiente para trabajar. En la Preparación de los dones, lleven estos objetos al altar y devuelvan de inmediato las vinajeras vacías a la credencia para no recargar el mantel del altar. Después de la Comunión, acerquen la vinajera del agua si se les pide, sin tocar ningún vaso usado que haya quedado sobre un corporal."
+sacristan = "Vistan la credencia con un mantel de lino blanco limpio y ordenen los elementos prescritos por la IGMR 118c. Dispongan el cáliz principal bendecido con el corporal doblado, el purificador y, si se emplean, la palia y el velo, junto con la patena y los copones o cálices de Comunión adicionales con un purificador cada uno. Añadan las vinajeras tapadas sobre su bandeja, el jarro y la jofaina del lavabo con el manutergio, la bandeja de la Comunión y el acetre con agua bendita cuando corresponda. Dejen espacio libre para que el sacerdote, el diácono o el acólito instituido puedan purificar después los vasos sobre un corporal (IGMR 279)."
+general_reader = "Dispuesta discretamente a un costado del presbiterio, la credencia reúne el cáliz, la patena, las vinajeras, el jarro y la jofaina del lavabo y los lienzos blancos antes de llevarlos al altar en la Preparación de los dones. Al tener todo al alcance sin recargar la mesa del altar, permite que este permanezca sereno y despejado hasta que comienza la Liturgia Eucarística."
+
+[relationships]
+confusable_with = ["pc-obj-altar"]
+related_objects = ["pc-obj-chalice", "pc-obj-paten", "pc-obj-cruets", "pc-obj-corporal", "pc-obj-purificator", "pc-obj-lavabo-towel"]
+
+[symbolism]
+has_sourced_symbolism = false
+text = ""
+evidence_class = "none-practical"
+attribution = ""
+
+[counterpart_1962]
+relationship = "continued"
+locus_1962 = "Missale Romanum (1962), Rubricae Generales 528; Ritus Servandus II, 5; Ceremonial de los Obispos (1948) I, 12"
+comparison = "Tanto el Misal Romano de 1962 (Rubricae Generales 528; Ritus Servandus II, 5) como la IGMR de 2008/2018 (118c, 139, 279) disponen una mesa auxiliar en el presbiterio para las vinajeras, el lavabo, la bandeja de la Comunión y los vasos. En la Misa posconciliar con pueblo su servicio se amplía, porque el cáliz y los lienzos aguardan también allí hasta la Preparación de los dones, en lugar de llevarlos el sacerdote al comenzar la Misa rezada. Además, los vasos suelen purificarse allí después de la Comunión o al terminar la Misa (IGMR 279)."
+
+[historical_transition]
+is_superseded = false
+period_range = ""
+controlling_act = ""
+current_status = ""
+
+[audiences]
+comprehensive = true
+altar_server = true
+sacristan = true
+general_reader = true
+
+[sources]
+note_key = "N04"
+primary_loci = [
+  "IGMR 118c, 139, 163, 178, 190, 192, 279, 306",
+  "Redemptionis Sacramentum (2004) 119",
+  "Normas de la USCCB para la distribución y recepción de la Sagrada Comunión bajo las dos especies (2011), n. 53",
+]
+source_bindings = [
+  "edition.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002",
+  "edition.catholic-church.institutio-generalis-missalis-romani.2019-spanish-us-usccb-web",
+  "edition.catholic-church.missale-romanum.2018-spanish-us-catholic-book-publishing",
+  "edition.catholic-church.missale-romanum.vatican-typica-1962",
+  "edition.catholic-church.rubricae-breviarii-et-missalis-romani.latin-aas-52-1960",
+  "edition.catholic-church.caeremoniale-episcoporum.marietti-third-after-typical-1948",
+]
+verification_state = "checked-against-primary-and-official-witness"
+rights_note = "Descripción analítica original; no se reproduce textualmente ninguna redacción litúrgica protegida por derechos de autor."

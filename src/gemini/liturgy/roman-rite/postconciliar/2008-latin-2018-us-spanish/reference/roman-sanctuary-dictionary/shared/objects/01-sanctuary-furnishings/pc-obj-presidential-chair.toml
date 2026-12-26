@@ -1,0 +1,81 @@
+schema_version = 1
+id = "pc-obj-presidential-chair"
+category = "sanctuary-furnishings"
+sort_order = 103
+plate_id = "pc-plt-02-furnishings"
+composition_plate_ids = ["pc-plt-01-sanctuary"]
+plate_position = "Abajo a la izquierda (Lámina II); al fondo a la derecha (Lámina I)"
+preferred_spanish_name = "Sede presidencial"
+latin_headword = "Sedes sacerdotis celebrantis"
+alternate_spanish_names = ["Sede del sacerdote celebrante", "Sede"]
+alternate_latin_names = ["Sedes"]
+pronunciation_key = "SÉ-des sa-cher-DÓ-tis che-le-BRÁN-tis"
+
+[edition_disposition]
+edition_locale = "2008-latin-2018-us-spanish"
+as_of = "2026-12-26"
+disposition = "required"
+scope_level = "universal-roman"
+territorial_note = ""
+
+[identification]
+summary = "La sede presidencial es el asiento único reservado al sacerdote celebrante mientras preside la asamblea y dirige las oraciones iniciales y finales."
+appearance = "Abajo a la izquierda de la Lámina II aparece un sillón de madera con respaldo de tablero arqueado, brazos y patas cuadradas. Situada al fondo a la derecha en la Lámina I junto a la credencia, se distingue con claridad de los asientos de los monaguillos, pero carece de baldaquino o adornos propios de un trono."
+placement_and_use = "El derecho litúrgico universal coloca la sede al fondo del presbiterio de cara al pueblo, salvo que la distancia arquitectónica o un sagrario situado en el centro aconsejen otro lugar más adecuado (IGMR 310). Desde este asiento el sacerdote preside los Ritos iniciales y la Oración colecta, escucha las lecturas, puede predicar la homilía, dirige la Oración universal y concluye la Misa con la Oración después de la Comunión y la despedida (IGMR 124, 127–130, 165–167). Junto a ella espera el Misal Romano o, cuando se emplea un volumen separado para las oraciones presidenciales, un libro de la sede autorizado conforme a la IGMR 118a. En la catedral, el obispo diocesano preside desde su cátedra episcopal fija y no desde una sede presbiteral (Ceremonial de los Obispos 1984)."
+liturgical_colors = "Madera natural o tapizado sobrio, sin cambios de color según el tiempo litúrgico."
+
+[ministers_and_handling]
+ordinary_ministers = ["priest", "bishop"]
+prepares = ["sacristan", "altar-server"]
+server_boundary = "clergy-reserved"
+server_boundary_summary = "Reservada al sacerdote celebrante; nunca se sienten en ella y acérquense solo para sostener el Misal Romano o el Libro de la sede."
+safety_warning = ""
+
+[audience_text]
+altar_server = "Este sillón individual de madera pertenece exclusivamente al sacerdote que preside; los monaguillos nunca se sientan en él, ni siquiera antes o después de la Misa. Cuando desempeñen el servicio de llevar el libro, acérquense con prontitud delante o al lado del sacerdote al ponerse de pie para la Oración colecta, el final de la Oración de los fieles y la Oración después de la Comunión. Sostengan firme el Misal Romano o el Libro de la sede a una inclinación cómoda para leer sin obstaculizar la vista hacia la asamblea."
+sacristan = "Antes de la Misa, coloquen el Misal Romano señalado —o, cuando esté en uso, el Libro de la sede— junto con un himnario en una mesita auxiliar al lado de la sede presidencial (IGMR 118a). Dejen despejado el espacio frente a la sede para quien sostiene el libro y retiren papeles sueltos, botellas de agua o cualquier objeto ajeno a la celebración."
+general_reader = "En la Misa, el sacerdote celebrante dirige las oraciones iniciales, escucha la Liturgia de la Palabra y pronuncia la bendición final desde una sede individual bien diferenciada antes de pasar al altar para la Liturgia Eucarística. Su noble sencillez manifiesta el oficio espiritual de guiar en oración a la comunidad reunida sin imitar las insignias de un trono terrenal."
+
+[relationships]
+confusable_with = []
+related_objects = ["pc-obj-book-of-the-chair", "pc-obj-roman-missal", "pc-obj-credence-table", "pc-obj-altar"]
+
+[symbolism]
+has_sourced_symbolism = true
+text = "La sede presidencial significa el oficio del sacerdote de presidir la asamblea reunida y dirigir su oración, y por norma litúrgica excluye toda apariencia de trono (IGMR 310)."
+evidence_class = "liturgical-source"
+attribution = "IGMR 310"
+
+[counterpart_1962]
+relationship = "materially changed"
+locus_1962 = "Missale Romanum (1962), Ritus Servandus VI, 4; Ceremonial de los Obispos (1948) I, 12–13"
+comparison = "En el Rito Romano de 1962, los ministros sagrados se sentaban en una banca de tres asientos (sedilia) al lado de la Epístola durante los cantos y lecturas, mientras todas las oraciones se rezaban en el altar. La normativa posconciliar sustituye aquella banca lateral por una sede única desde la cual el sacerdote dirige los Ritos iniciales, la Liturgia de la Palabra y el Rito de conclusión (Inter Oecumenici 92; IGMR 310)."
+
+[historical_transition]
+is_superseded = false
+period_range = ""
+controlling_act = ""
+current_status = ""
+
+[audiences]
+comprehensive = true
+altar_server = true
+sacristan = true
+general_reader = true
+
+[sources]
+note_key = "N03"
+primary_loci = [
+  "IGMR 118a, 124, 127–130, 165–167, 310",
+  "Inter Oecumenici (1964) 92",
+  "Ceremonial de los Obispos (1984)",
+]
+source_bindings = [
+  "edition.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002",
+  "edition.catholic-church.institutio-generalis-missalis-romani.2019-spanish-us-usccb-web",
+  "edition.catholic-church.missale-romanum.2018-spanish-us-catholic-book-publishing",
+  "edition.catholic-church.missale-romanum.vatican-typica-1962",
+  "edition.catholic-church.caeremoniale-episcoporum.marietti-third-after-typical-1948",
+]
+verification_state = "checked-against-primary-and-official-witness"
+rights_note = "Descripción analítica original; no se reproduce textualmente ninguna redacción litúrgica protegida por derechos de autor."

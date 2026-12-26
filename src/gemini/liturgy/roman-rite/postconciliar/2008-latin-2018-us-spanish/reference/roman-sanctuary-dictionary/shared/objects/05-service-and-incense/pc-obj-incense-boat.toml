@@ -1,0 +1,77 @@
+schema_version = 1
+id = "pc-obj-incense-boat"
+category = "service-and-incense"
+sort_order = 506
+plate_id = "pc-plt-07-incense"
+composition_plate_ids = []
+plate_position = "Derecha, recipiente en forma de barquilla con la media tapa abisagrada abierta y la cucharilla junto a la base (Lámina VII)"
+preferred_spanish_name = "Naveta"
+latin_headword = "Navicula"
+alternate_spanish_names = ["Naveta y cucharilla"]
+alternate_latin_names = ["Navicula cum cochleari"]
+pronunciation_key = "na-VÍ-ku-la"
+
+[edition_disposition]
+edition_locale = "2008-latin-2018-us-spanish"
+as_of = "2026-12-26"
+disposition = "optional"
+scope_level = "universal-roman"
+territorial_note = ""
+
+[identification]
+summary = "La naveta es el pequeño recipiente metálico con tapa y cucharilla acompañante que guarda los granos de incienso de resina para depositarlos sobre el carbón encendido del incensario."
+appearance = "A la derecha de la Lámina VII, el recipiente adopta la forma del casco de una pequeña embarcación sobre pie de pedestal. Su media tapa abisagrada se levanta mediante una perilla lateral para dejar a la vista los granos de resina, acompañado por una cucharilla metálica de mango largo."
+placement_and_use = "Siempre que se emplea incienso en la Misa, en la Bendición con el Santísimo Sacramento o en la Liturgia de las Horas solemne (IGMR 120, 276–277), la naveta acompaña al incensario. Un navetero, o el propio turiferario cuando sirve solo, presenta el recipiente abierto para que el sacerdote tome los granos con la cucharilla, los deposite sobre las brasas y los bendiga en silencio con la Señal de la Cruz (IGMR 277)."
+liturgical_colors = "No depende de los colores litúrgicos del tiempo; se termina en latón, bronce, peltre o plata a juego con el incensario."
+
+[ministers_and_handling]
+ordinary_ministers = ["priest", "deacon", "instituted-acolyte", "altar-server"]
+prepares = ["sacristan", "altar-server"]
+server_boundary = "presents"
+server_boundary_summary = "Abran la tapa y ofrezcan el mango de la cucharilla hacia el sacerdote en cada imposición de incienso, y cierren la tapa antes de caminar."
+safety_warning = ""
+
+[audience_text]
+altar_server = "Caminen con serenidad junto al turiferario llevando la naveta cerrada hasta situarse ante el sacerdote o el diácono. Levanten la media tapa abisagrada y ofrezcan el mango de la cucharilla hacia el sacerdote para que deposite el incienso sobre el carbón; cierren después la tapa antes de retirarse para que los granos duros de resina nunca se derramen sobre los escalones."
+sacristan = "Llenen la naveta aproximadamente hasta la mitad con granos secos de resina antes de la Misa; llenarla en exceso traba la tapa y provoca derrames durante las procesiones. Guarden la cucharilla junto con la naveta y limpien periódicamente con un cepillo el polvo de resina del gozne para que la tapa abra con suavidad."
+general_reader = "Llamada navicula («pequeña nave») en latín por la silueta de su casco en miniatura, la naveta acompaña siempre al incensario. Llena de granos aromáticos de incienso o mirra y provista de una cucharilla delgada, permite al sacerdote poner incienso fresco sobre las brasas antes de cada incensación."
+
+[relationships]
+confusable_with = []
+related_objects = ["pc-obj-thurible"]
+
+[symbolism]
+has_sourced_symbolism = false
+text = ""
+evidence_class = "none-practical"
+attribution = ""
+
+[counterpart_1962]
+relationship = "continued"
+locus_1962 = "Missale Romanum (1962), Ritus Servandus IV, 4; VII, 10"
+comparison = "Tanto el Missale Romanum de 1962 (Ritus Servandus IV, 4; VII, 10) como la IGMR de 2002/2008 (nn. 120 y 276–277) unen la naveta y su cucharilla al incensario. En la práctica posconciliar, el sacerdote impone el incienso con una Señal de la Cruz en silencio en lugar de recitar la oración de bendición de 1962, y no se besan ni la cucharilla ni la mano del sacerdote."
+
+[historical_transition]
+is_superseded = false
+period_range = ""
+controlling_act = ""
+current_status = ""
+
+[audiences]
+comprehensive = true
+altar_server = true
+sacristan = true
+general_reader = true
+
+[sources]
+note_key = "N30"
+primary_loci = ["IGMR 120", "IGMR 144", "IGMR 276", "IGMR 277", "Ceremonial de los Obispos (1984)"]
+source_bindings = [
+  "edition.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002",
+  "edition.catholic-church.institutio-generalis-missalis-romani.2019-spanish-us-usccb-web",
+  "edition.catholic-church.missale-romanum.vatican-typica-tertia-reimpressio-emendata-2008",
+  "edition.catholic-church.missale-romanum.2018-spanish-us-catholic-book-publishing",
+  "edition.catholic-church.missale-romanum.vatican-typica-1962",
+]
+verification_state = "checked-against-primary-and-official-witness"
+rights_note = "Descripción analítica original; no se reproduce literalmente texto litúrgico sujeto a derechos de autor."

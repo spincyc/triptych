@@ -1,0 +1,79 @@
+schema_version = 1
+id = "pc-obj-altar-cloth"
+category = "linens"
+sort_order = 301
+plate_id = "pc-plt-04-linens"
+composition_plate_ids = ["pc-plt-01-sanctuary", "pc-plt-02-furnishings"]
+plate_position = "Esquina inferior derecha, paño caído sobre el borde del altar (Lámina IV); revistiendo el altar (Láminas I–II)"
+preferred_spanish_name = "Mantel del altar"
+latin_headword = "Mappa"
+alternate_spanish_names = ["Mantel blanco del altar", "Paño del altar"]
+alternate_latin_names = ["Mappa altaris", "Mappae", "Tobalea"]
+pronunciation_key = "MÁ-pa"
+
+[edition_disposition]
+edition_locale = "2008-latin-2018-us-spanish"
+as_of = "2026-12-26"
+disposition = "required"
+scope_level = "universal-roman"
+territorial_note = "En las diócesis de los Estados Unidos, la adaptación confirmada de IGMR 304 permite colocar otros manteles debajo o junto al mantel blanco con colores propios del sentido festivo cristiano, siempre que el mantel superior que cubre la mesa del altar sea blanco."
+
+[identification]
+summary = "El mantel del altar es el lienzo blanco y limpio que reviste la superficie superior del altar en toda celebración de la Misa."
+appearance = "En la esquina inferior derecha de la Lámina IV, una esquina finamente dobladillada de lino blanco liso cae sobre el borde de piedra de la mesa del altar (mensa). Las Láminas I y II lo muestran revistiendo por completo el altar exento, proporcionado a su forma y dimensiones con un dobladillo discreto o un encaje sobrio."
+placement_and_use = "Tendido con esmero sobre la mesa del altar antes de la Misa, al menos un mantel blanco limpio cubre siempre la mesa del sacrificio (IGMR 117, 304). Cualquier mantel inferior, incluidos los manteles festivos de color admitidos en las diócesis de los Estados Unidos, queda bien alisado debajo del mantel blanco superior. Hasta la Preparación de los dones, el altar revestido permanece despejado de vinajeras, atriles o papeles sueltos (IGMR 306)."
+liturgical_colors = "Siempre blanco para el mantel superior (IGMR 117, 304); en los Estados Unidos, los manteles inferiores adicionales pueden llevar colores litúrgicos festivos (IGMR para los Estados Unidos 304)."
+
+[ministers_and_handling]
+ordinary_ministers = ["bishop", "priest", "deacon"]
+prepares = ["sacristan", "instituted-acolyte", "altar-server"]
+server_boundary = "prepares"
+server_boundary_summary = "Ayuden a tender o alisar el mantel limpio antes de la Misa con las manos limpias; apaguen las velas con apagavelas y avisen de inmediato si se derrama la Preciosa Sangre."
+safety_warning = "Nunca sequen ni laven por cuenta propia una gota de la Preciosa Sangre caída sobre el mantel del altar. Avisen de inmediato al sacerdote o al diácono para lavar el lugar con agua y verterla en el sacrario (IGMR 280; Redemptionis Sacramentum 120). Protejan el lino de las llamas y del goteo de cera."
+
+[audience_text]
+altar_server = "Este mantel liso de lino blanco cubre la mesa del altar en cada Misa. Si les piden ayudar a tender o alisar un mantel limpio antes de la celebración, asegúrense de llevar las manos impecables y no se apoyen nunca sobre el altar revestido. Después de la Misa, usen siempre un apagavelas metálico para extinguir los cirios del altar y evitar que la cera derretida salpique el lino."
+sacristan = "Antes de cada Misa, verifiquen que al menos un mantel limpio, blanco y recién planchado se ajuste suavemente a la mesa del altar (mensa) (IGMR 117, 304). Cuando se empleen manteles inferiores de color festivo conforme a la IGMR para los Estados Unidos 304, alineen los dobladillos con pulcritud y sin arrugas. Revisen el lienzo con frecuencia por si presenta manchas o gotas de cera. Si la Preciosa Sangre ha tocado el mantel, enjuaguen primero a mano la zona afectada y viertan esa agua en el sacrario o en tierra limpia antes del lavado ordinario (IGMR 280; Redemptionis Sacramentum 120)."
+general_reader = "Antes de comenzar la Misa, el altar de piedra o de madera se reviste con lino blanco limpio. La Iglesia prescribe al menos un mantel blanco en señal de reverencia hacia el memorial del sacrificio de Cristo y el banquete eucarístico que se ofrece sobre él. En los Estados Unidos, las parroquias pueden disponer manteles festivos de color debajo, conservando siempre el blanco encima."
+
+[relationships]
+confusable_with = ["pc-obj-corporal", "pc-obj-lavabo-towel"]
+related_objects = ["pc-obj-altar", "pc-obj-corporal", "pc-obj-altar-candles"]
+
+[symbolism]
+has_sourced_symbolism = true
+text = "El mantel blanco del altar manifiesta la reverencia debida al memorial del Señor y al banquete sagrado en que se ofrecen su Cuerpo y su Sangre. Santo Tomás de Aquino advierte que el lino limpio evoca asimismo la sábana sepulcral de Cristo —«Joseph pues, tomando el cuerpo de Jesus, envolvióle en una sábana limpia» (Mt 27, 59)—, recordando la pureza de conciencia y la Pasión del Señor."
+evidence_class = "liturgical-source"
+attribution = "IGMR 304; santo Tomás de Aquino, Summa Theologiae III, q. 83, a. 3, ad 7; Mt 27, 59"
+
+[counterpart_1962]
+relationship = "materially changed"
+locus_1962 = "Missale Romanum (1962), Rubricae Generales 526"
+comparison = "El Misal Romano de 1962 exigía tres manteles blancos de lino bendecidos cubriendo el altar, de modo que el mantel superior llegara hasta el suelo por ambos extremos (Rubricae Generales 526). La norma posconciliar prescribe al menos un mantel blanco acomodado a la forma y dimensiones del altar (IGMR 117, 304), y en los Estados Unidos admite manteles inferiores de color festivo debajo del mantel blanco superior."
+
+[historical_transition]
+is_superseded = false
+period_range = ""
+controlling_act = ""
+current_status = ""
+
+[audiences]
+comprehensive = true
+altar_server = true
+sacristan = true
+general_reader = true
+
+[sources]
+note_key = "N15"
+primary_loci = ["IGMR 117, 304 (con adaptación territorial de la USCCB)", "IGMR 280, 306", "Redemptionis Sacramentum 120"]
+source_bindings = [
+  "edition.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002",
+  "edition.catholic-church.institutio-generalis-missalis-romani.2019-spanish-us-usccb-web",
+  "edition.catholic-church.missale-romanum.vatican-typica-1962",
+  "edition.catholic-church.rubricae-breviarii-et-missalis-romani.latin-aas-52-1960",
+  "work.thomas-aquinas.summa-theologiae",
+  "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-47-mateo-ffe80191",
+  "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d",
+]
+verification_state = "checked-against-primary-and-official-witness"
+rights_note = "Descripción analítica original; no se reproduce textualmente ninguna redacción litúrgica protegida por derechos de autor."

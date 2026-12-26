@@ -1,0 +1,79 @@
+schema_version = 1
+id = "pc-obj-lectionary"
+category = "liturgical-books"
+sort_order = 402
+plate_id = "pc-plt-05-books"
+composition_plate_ids = []
+plate_position = "Parte superior derecha, volumen alto cerrado con cruz en la portada (Lámina V)"
+preferred_spanish_name = "Leccionario"
+latin_headword = "Lectionarium"
+alternate_spanish_names = ["Leccionario de la Misa"]
+alternate_latin_names = ["Ordo lectionum Missae"]
+pronunciation_key = "lek-tsi-o-NÁ-ri-um"
+
+[edition_disposition]
+edition_locale = "2008-latin-2018-us-spanish"
+as_of = "2026-12-26"
+disposition = "required"
+scope_level = "universal-roman"
+territorial_note = "En las diócesis de los Estados Unidos no está en vigor un Leccionario en español propio de la conferencia estadounidense (el proyecto aprobado en 2009 fue abandonado posteriormente). En las celebraciones en español se emplean habitualmente los Leccionarios I, II y III de la Comisión Episcopal de Pastoral Litúrgica de la Conferencia del Episcopado Mexicano, admitidos por las normas de la USCCB como ediciones confirmadas por la Sede Apostólica. Siguen la segunda edición típica latina (1981) de la Ordenación de las Lecturas de la Misa (Ordo lectionum Missae), y los misalitos desechables o folletos dominicales nunca reemplazan al Leccionario ritual sobre el ambón (IGMR 349; Ordenación de las Lecturas de la Misa 35–37)."
+
+[identification]
+summary = "El Leccionario es el libro ritual oficial de la Sagrada Escritura para la Misa. Contiene la primera y la segunda lectura, los salmos responsoriales, las aclamaciones antes del Evangelio y los Evangelios, distribuidos en el ciclo dominical trienal (A, B y C) y el ferial bienal (años I y II)."
+appearance = "En la parte superior derecha de la Lámina V se alza un volumen alto y sólido de tapa dura, estampado con un marco sobrio y una cruz central sencilla, visiblemente menos ornamentado que el Evangeliario con aplicaciones metálicas situado debajo."
+placement_and_use = "El Leccionario permanece abierto en las lecturas del día sobre el ambón fijo antes de que comience la Misa (IGMR 118b). Los lectores instituidos y los lectores designados proclaman desde él la primera y la segunda lectura, y el diácono o el sacerdote proclama allí el Evangelio cuando no se utiliza un Evangeliario separado. Conforme a las rúbricas romanas universales (IGMR 120d, 194), el Leccionario nunca se lleva en la procesión de entrada; esa procesión corresponde exclusivamente al Evangeliario."
+liturgical_colors = "Encuadernado en tela o piel resistente, por lo común de color borgoña, rojo oscuro, marrón o verde bosque; el color de la cubierta no varía con el tiempo litúrgico."
+
+[ministers_and_handling]
+ordinary_ministers = ["bishop", "priest", "deacon", "instituted-lector"]
+prepares = ["sacristan", "instituted-lector", "altar-server"]
+server_boundary = "prepares"
+server_boundary_summary = "Verifiquen que el Leccionario quede abierto en las lecturas del día sobre el ambón antes de la Misa; nunca lo lleven en la procesión de entrada."
+safety_warning = "Nunca lleven el Leccionario en la procesión de entrada; IGMR 120d y 194 reservan la procesión del libro al Evangeliario. Nunca sustituyan el Leccionario ritual sobre el ambón por hojas sueltas ni por misalitos desechables o folletos dominicales (IGMR 349)."
+
+[audience_text]
+altar_server = "El Leccionario es el volumen alto de tapa dura con una cruz sencilla en la portada, distinto del Evangeliario ricamente repujado. Antes de la Misa, pueden ayudar a comprobar que permanezca abierto sobre el ambón en el domingo exacto (ciclos A, B o C) o en la feria correspondiente (años I o II). Recuerden que el Leccionario aguarda siempre en el ambón antes de empezar la celebración y nunca entra en la procesión."
+sacristan = "Antes de cada Misa, verifiquen el volumen exacto y el ciclo litúrgico: domingos de los ciclos A, B o C, ferias de los años I o II, o bien el Propio de los Santos y las Misas rituales. Señalen los pasajes con la cinta y dejen el Leccionario abierto sobre el ambón antes de la procesión de entrada (IGMR 118b). Cuiden que su encuadernación se conserve limpia e íntegra, y nunca coloquen en su lugar folletos de papel desechables ni hojas sueltas sobre el ambón (IGMR 349; Ordenación de las Lecturas de la Misa 35–37)."
+general_reader = "Abierto sobre el ambón antes de iniciar la Misa, el Leccionario despliega un rico tesoro de pasajes del Antiguo Testamento, los salmos, los escritos apostólicos y los Evangelios a lo largo de tres años dominicales y dos años feriales. Junto con el altar, el ambón y el Leccionario preparan la mesa de la Palabra de Dios, en la que Cristo alimenta a su Iglesia antes de invitarla a la mesa de su Cuerpo."
+
+[relationships]
+confusable_with = ["pc-obj-book-of-the-gospels", "pc-obj-roman-missal"]
+related_objects = ["pc-obj-ambo", "pc-obj-book-of-the-gospels", "pc-obj-roman-missal"]
+
+[symbolism]
+has_sourced_symbolism = true
+text = "La Iglesia honra el Leccionario junto al Evangeliario como signo de las realidades celestiales, nutriendo a los fieles en la mesa de la Palabra de Dios antes de acercarlos a la mesa del Cuerpo de Cristo. Como expresa el salmista: «Antorcha para mis piés es tu palabra, y luz para mis sendas» (Sal 118 (119), 105)."
+evidence_class = "liturgical-source"
+attribution = "IGMR 28, 349; Ordenación de las Lecturas de la Misa (1981), Prenotandos 35; Sal 118 (119), 105"
+
+[counterpart_1962]
+relationship = "materially changed"
+locus_1962 = "Missale Romanum (1962), Ritus Servandus VI, 4"
+comparison = "En el Misal Romano de 1962, el ciclo anual único de Epístolas y Evangelios venía impreso dentro del propio Misal, con un libro opcional separado de Epístolas (liber Epistolarum) para el subdiácono en la Misa solemne (Ritus Servandus VI, 4). La reforma posconciliar creó un Leccionario independiente en varios volúmenes que abarca tres ciclos dominicales y dos feriales, colocado abierto sobre el ambón en cada Misa con pueblo (IGMR 118b; Ordenación de las Lecturas de la Misa 1981)."
+
+[historical_transition]
+is_superseded = false
+period_range = ""
+controlling_act = ""
+current_status = ""
+
+[audiences]
+comprehensive = true
+altar_server = true
+sacristan = true
+general_reader = true
+
+[sources]
+note_key = "N21"
+primary_loci = ["IGMR 28, 118b, 120d, 172, 194, 349", "Ordenación de las Lecturas de la Misa (1981), Prenotandos 35–37, 69, 103–107"]
+source_bindings = [
+  "edition.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002",
+  "edition.catholic-church.institutio-generalis-missalis-romani.2019-spanish-us-usccb-web",
+  "edition.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981",
+  "edition.catholic-church.missale-romanum.vatican-typica-1962",
+  "work.united-states-conference-of-catholic-bishops.guidelines-publication-liturgical-books",
+  "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e",
+  "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8",
+]
+verification_state = "checked-against-primary-and-official-witness"
+rights_note = "Descripción analítica original; no se reproduce textualmente ninguna redacción litúrgica protegida por derechos de autor."
