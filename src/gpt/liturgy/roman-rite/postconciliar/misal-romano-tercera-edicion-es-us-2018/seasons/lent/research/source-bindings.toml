@@ -4,7 +4,7 @@ document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-
 
 [[bindings]]
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
-loci = ["Salmo 22, 1-6", "Salmo 26, 1. 7-9. 13-14", "Salmo 30, 2-6", "Salmo 41, 2-4", "Salmo 42, 3-4", "Salmo 50, 3-19", "Salmo 90, 1-16", "Salmo 94, 6-9", "Salmo 129, 1-8"]
+loci = ["Ps.22.1-6", "Ps.26.1", "Ps.26.7-9", "Ps.26.13-14", "Ps.30.2-6", "Ps.41.2-4", "Ps.42.3-4", "Ps.50.3-19", "Ps.90.1-16", "Ps.94.6-9", "Ps.129.1-8"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
@@ -13,7 +13,7 @@ context = "Lectura doméstica. Copia del texto de cada versículo con su numerac
 
 [[bindings]]
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
-loci = ["Lucas 1, 68-79", "Lucas 1, 46-55", "Lucas 2, 29-32"]
+loci = ["Luke.1.68-79", "Luke.1.46-55", "Luke.2.29-32"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
@@ -31,7 +31,7 @@ context = "Misal de los fieles, 1925, pp. 5 y 77-78. Se sustituyen los signos de
 
 [[bindings]]
 source_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-holy-week-hymns-latin-2f677ed2"
-loci = ["good-friday/hymn-at-the-return-of-the-sacrament"]
+loci = ["good-friday-hymn-at-the-return-of-the-sacrament"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:0cff2dcd618caff61c11da8c2f548fe18ba302dcd0ff8066e263f7c4d9b434c8"
@@ -112,7 +112,7 @@ context = "Propio de Ceniza y tres Evangelios de san Juan en las ferias antiguas
 
 [[bindings]]
 source_id = "artifact.catholic-church.codex-iuris-canonici-1983.2026-12-26-spanish-vatican-web.cann1244-1245-sp-html-abca8fc3"
-loci = ["1244-1245"]
+loci = ["canon-1244", "canon-1245"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:4b0b948326a77e2b6f07f7079dff67cb8090456e17dd51f1ef2795bb7e125ba6"
@@ -121,7 +121,7 @@ context = "Dispensa y conmutación particulares."
 
 [[bindings]]
 source_id = "artifact.catholic-church.codex-iuris-canonici-1983.2026-12-26-spanish-vatican-web.cann1246-1248-sp-html-2a81b995"
-loci = ["1246-1248"]
+loci = ["canon-1246", "canon-1247", "canon-1248"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:cbd126dea9ecfa31a6eac30108e6ce714c1bafdc00dc89ed28aa85e33d725491"
@@ -130,7 +130,7 @@ context = "Días de precepto y autoridad de las conferencias episcopales."
 
 [[bindings]]
 source_id = "artifact.catholic-church.codex-iuris-canonici-1983.2026-12-26-spanish-vatican-web.cann1249-1253-sp-html-b256c10b"
-loci = ["1249-1253"]
+loci = ["canon-1249", "canon-1250", "canon-1251", "canon-1252", "canon-1253"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:ff1f82ffcbe4adcc3b7c7fdbcb430c744adbe045113910ed89333e71cee076c0"
@@ -139,7 +139,7 @@ context = "Ayuno y abstinencia. El c. 1252 en español precisa la edad."
 
 [[bindings]]
 source_id = "artifact.catholic-church.codex-iuris-canonici-1983.2026-12-26-spanish-vatican-web.cann912-923-sp-html-f4a4c973"
-loci = ["912-923"]
+loci = ["canon-912", "canon-913", "canon-914", "canon-915", "canon-916", "canon-917", "canon-918", "canon-919", "canon-920", "canon-921", "canon-922", "canon-923"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:63ff566ab26ab183ea75b5b3d6d284b822cb8b5412858ce6149d6782eaf16e56"
@@ -265,7 +265,7 @@ context = "Cómputo del ayuno, limosna y deudas. Versión española de Inversion
 
 [[bindings]]
 source_id = "edition.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002"
-loci = ["53-54", "62", "68", "137", "305", "313", "346", "355", "357"]
+loci = ["53", "54", "62", "68", "137", "305", "313", "346", "355", "357"]
 role = "context"
 states = ["cataloged"]
 claim_keys = ["igmr"]
@@ -297,7 +297,7 @@ context = "Promulgación del calendario."
 
 [[bindings]]
 source_id = "edition.paul-vi.missale-romanum-constitutio.latin-missale-romanum-typica-tertia-2002"
-loci = ["Missale Romanum"]
+loci = ["complete-text"]
 role = "context"
 states = ["cataloged"]
 claim_keys = ["historia"]
