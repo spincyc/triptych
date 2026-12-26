@@ -1,0 +1,33 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Lent: The Bread We Share"
+pdfsubject = "Lent in the 1962 Roman Rite from Matins of Ash Wednesday through None on the Saturday before Passion Sunday, with readings and prayers for each day."
+pdfkeywords = "Lent, Ash Wednesday, Ember Days, Laetare Sunday, Roman stations, Roman Missal, Divine Office, baptism"
+title-style = "series-detail"
+series-line = "A Triptych Seasonal Handbook"
+title = "Lent"
+subtitle = "The Bread We Share"
+title-detail = '''A handbook for the 1962 Roman Rite'''
+body = [
+  "sections/05-to-the-reader",
+  "sections/10-return-to-me",
+  "sections/15-how-rome-kept-the-fast",
+  "sections/20-in-church-and-at-home",
+  "sections/30-four-days-of-ashes",
+  "sections/35-the-bread-of-the-desert",
+  "sections/40-hear-him",
+  "sections/45-a-well-at-noon",
+  "sections/50-bread-for-the-multitude",
+]
+apparatus = [
+  "sections/90-the-daily-course",
+  "sections/92-prayers",
+  { source = "sections/95-about", roles = ["scope-appendix"] },
+  { source = "sections/99-references", roles = ["references"] },
+]
