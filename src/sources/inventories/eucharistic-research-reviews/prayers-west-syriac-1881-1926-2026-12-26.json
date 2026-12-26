@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "prayers-west-syriac-1881-1926-2026-12-26",
+  "title": "Syriac Catholic ministers’ prayers at Mosul, Sharfeh and Beirut",
+  "lane": "west-syriac-1881-1926",
+  "side": "eastern",
+  "checked_on": "2026-12-26",
+  "reviewed_on": "2026-12-26",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/west-syriac.json",
+  "coverage_rows": [
+    "syriac"
+  ],
+  "uses": [
+    {
+      "use": "Syriac Catholic diaconicon",
+      "disposition": "Compare twelve positions twice. The 1905 volume has both longer and shorter Syriac series. The registered comparison uses the first series."
+    }
+  ],
+  "searches": [
+    "ULB Bonn Syriac diaconicon sharfeh 1905 Mosul 1881 Syriac Catholic diaconicon Mass",
+    "site:digitale-sammlungen.ulb.uni-bonn.de \"Diaconale\" 1905 1881 Charfé Diaconicon Syriac",
+    "site:digitale-sammlungen.ulb.uni-bonn.de \"Diaconale\" Mossoul Syriac Catholic 1881"
+  ],
+  "versions": [
+    {
+      "id": "west-syriac-stages-mosul1881-service",
+      "label": "Mosul service book for the deacon and server",
+      "date_label": "1881",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Ketābā de-tešmeštā de-qurābā be-kullkēn dīlējātā le-fut teksā de-ʿēdtā qaddīštā de-Surjājē; French title Service de la Messe selon le rit syrien avec les prières qui se disent pour les morts, Nouvelle édition, Mossoul: Imprimerie des Pères Dominicains, 1881",
+      "witness_ids": [
+        "eastern:syr-mosul-1881"
+      ],
+      "text_binding": "native-book:syriac-1881-diaconicon-qurbono"
+    },
+    {
+      "id": "west-syriac-stages-sharfeh1905-diaconicon",
+      "label": "Rahmani's Sharfeh book for the deacon and server",
+      "date_label": "1905",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Kitab khidmat al-quddas hasab taqs al-kanisa al-suryaniyya al-antakiyya, compiled by Ignatius Ephrem II Rahmani, Sharfeh: Syriac patriarchal press, 1905",
+      "witness_ids": [
+        "eastern:syriac-malankara-syr-sharfeh-1905"
+      ],
+      "text_binding": "native-book:syriac-1905-diaconicon-qurbono"
+    },
+    {
+      "id": "west-syriac-stages-beirut1926-service",
+      "label": "Beirut short book for the deacon and server, with Rahmani's order to conform to it",
+      "date_label": "1926 (patriarchal conformity declaration 15 May 1926)",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Khidmat al-quddas al-suryani (Beirut: Syriac Press, 1926; ULB Bonn 4156832)",
+      "witness_ids": [
+        "eastern:syriac-malankara-syr-beirut-1926"
+      ]
+    }
+  ],
+  "review_files": {
+    "packet_sha256": "57ad35988e07011dcba63956b01fa973cf96a48def3edf9634a06dd131e57a35",
+    "cold_review_sha256": "1ebc4e599c3a287d6894eecb6128b047bb70752073a62d5ae8b877686f680fee"
+  },
+  "independent_review": "Independent readings distinguished the Syriac alternatives, the Arabic material and the parts of the priest and ministers. Both sequences of twelve were reconciled. Corrected the alternative marker and the wording of the responses. A former description of excluded matter as seasonal in the sealed 1905 text record supplies no evidence of season. The assignment of the shorter prayers to a particular season remains open.",
+  "placements": [
+    {
+      "transition": "west-syriac-stages-mosul1881-to-sharfeh1905",
+      "evidence_level": "text-collated",
+      "change_count": 12,
+      "parts": {
+        "creed": 1,
+        "deacon": 6,
+        "sanctus": 1,
+        "remembrance": 1,
+        "epiclesis": 1,
+        "naming": 1,
+        "councils": 1
+      }
+    },
+    {
+      "transition": "west-syriac-stages-sharfeh1905-to-beirut1926",
+      "evidence_level": "text-collated",
+      "change_count": 12,
+      "parts": {
+        "creed": 1,
+        "deacon": 6,
+        "sanctus": 1,
+        "remembrance": 1,
+        "epiclesis": 1,
+        "naming": 1,
+        "councils": 1
+      }
+    }
+  ],
+  "remaining_gaps": [
+    {
+      "id": "west-syriac-stages-mosul-role-line",
+      "missing": "The first Mosul edition of 1868, the undated reprint approved by the patriarch and the earlier Beirut book have not been seen. The pencil note on the Sharfeh title gives Beirut 1884 and Brightman (p. lvi) gives 1888. Rahmani’s preface leaves the prior edition unnamed."
+    },
+    {
+      "id": "west-syriac-stages-beirut1926-exemplar",
+      "missing": "The approved exemplar behind the Beirut declaration of 15 May 1926 remains unidentified. The comparison leaves the opening of the service, Communion, dismissal and seasonal material outside its scope."
+    }
+  ],
+  "unexamined": [],
+  "storage": "Retain bibliographic metadata, image or page locators, findings and checksums here. New research copies and review packets are temporary. Previously registered sources and transcriptions retain their own storage and rights records. No new right to distribute images or texts is inferred.",
+  "acquisitions": [
+    {
+      "source_id": "west-syriac-stages-service1881",
+      "witness_id": "eastern:syr-mosul-1881",
+      "url": "https://digitale-sammlungen.ulb.uni-bonn.de/download/pdf/310934",
+      "catalogue": "https://digitale-sammlungen.ulb.uni-bonn.de/content/titleinfo/310934",
+      "bytes": 39383271,
+      "sha256": "1089aee7ced25a8ed3c091ce31b063f5772d05becf0e44778de5599704b3e773",
+      "pdf_pages": 391,
+      "inspected": "French title PDF 388. Context p. 14 PDF 375. Compared Syriac ordinary pp. 15–16 and 19–29, PDF 374–373 and 370–360.",
+      "limits": "Other pages outside the present collation, including the Arabic Creed, opening, Communion, dismissal and variable material. Previous dossier inspection of the approval, contents and other pages preserved."
+    },
+    {
+      "source_id": "west-syriac-stages-diaconicon1905",
+      "witness_id": "eastern:syriac-malankara-syr-sharfeh-1905",
+      "url": "https://digitale-sammlungen.ulb.uni-bonn.de/download/pdf/3724368",
+      "catalogue": "https://digitale-sammlungen.ulb.uni-bonn.de/content/titleinfo/3724368",
+      "bytes": 101944759,
+      "sha256": "a6e0d3174445bfa192f6693bcfe78a838881f1d0a7fbc5f3596f5ecdfec9903f",
+      "pdf_pages": 465,
+      "inspected": "Arabic title PDF 461, preface opening PDF 459–458, Syriac title PDF 445. Inspected pp. 8–36 PDF 437–409, focusing on the Syriac units, both series of intercessions and the relevant Arabic alternatives and surrounding headings.",
+      "limits": "The earlier twelve-unit selection covers the first Syriac set only. The second Syriac set pp. 28–31 and selected Arabic passages are compared from images here without adding transcribed text. Other sections, including Communion, dismissal, the variable chants and seasonal hymns, are outside this collation."
+    },
+    {
+      "source_id": "west-syriac-stages-beirut1926-service-src",
+      "witness_id": "eastern:syriac-malankara-syr-beirut-1926",
+      "url": "https://digitale-sammlungen.ulb.uni-bonn.de/download/pdf/4156832",
+      "catalogue": "https://digitale-sammlungen.ulb.uni-bonn.de/content/titleinfo/4156832",
+      "bytes": 14544410,
+      "sha256": "fcf06a2045fcc1928f837a4b6e7a7264213833be011a4f13b5cfb6bf0a03cd5c",
+      "pdf_pages": 71,
+      "inspected": "Title and declaration PDF 67–66 (IIIF 66–65). Compared pp. 15–32 PDF 53–36, Syriac and selected Arabic. Sampled PDF 65, 60, 55–54, 35 to navigate.",
+      "limits": "Only these specific prayers, headings and alternatives were compared. Opening, Communion, dismissal, other prayers, the 1922 celebrant book and whole-book coverage remain outside scope. Retained in scratch for independent source inspection only."
+    },
+    {
+      "url": "https://digitale-sammlungen.ulb.uni-bonn.de/i3f/v20/4156832/manifest",
+      "sha256": "3bb40294152c40d90f470e958c2647cb1b2fd0ee7e52308bf6eb1b1d9bdf0bf2",
+      "finding": "The 70 numbered canvases correspond to PDF pages 2–71. The Bonn catalogue describes 63 printed pages in Syriac and Arabic."
+    }
+  ],
+  "dispositions": [
+    "Bonn lists 3724368 under 1912. The Arabic and Syriac titles on PDF 461 and 445 give 1905. Use the printed date and preserve the catalogue disagreement.",
+    "Exclude differently attributed or distinct rites, including 4148156 (1912) and 317192 (Maronite). They cannot supply the unresolved earlier Beirut service book.",
+    "The 1905 foreword describes revision against manuscripts. Neither the pencil note on the Arabic title nor Brightman’s 1888 bibliography identifies a unique immediate predecessor.",
+    "The longer and shorter Syriac series are both present in 1905. Compare 1881 to the first as in the recorded transcription. Use both series for 1926. Do not attribute the first shortening to 1926.",
+    "Beirut certifies conformity but the declaration names no specific edition. Do not infer historical parentage, actual recitation or an exact first-use date from print.",
+    "1926 has page evidence only. The 1881 and 1905 transcriptions exclude Arabic, rubrics, red alternative markers, speaker sigla, full priestly prayers and vocalization. Print layout and alternatives were checked in the images."
+  ]
+}

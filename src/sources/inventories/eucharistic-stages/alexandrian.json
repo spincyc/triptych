@@ -16,7 +16,7 @@
       "label": "Coptic Catholic Euchologion",
       "family": "Alexandrian",
       "scope": "Coptic and received Arabic Catholic liturgical books; 1736, 1898 and 1971 attested states.",
-      "coverage_note": "The whole scan of the book of 1736 is at hand. The exact medieval manuscript it follows, a full comparison with 1898/1971 and the later books that were received are still to be studied."
+      "coverage_note": "Nicolotti identifies Vat.copt.17 as a basis for the 1736 edition. The Creed, prayers of reconciliation and parts of Basil have been compared at specific places. The Catholic editions of 1898 and 1971 still await comparison from the books themselves."
     },
     {
       "id": "geez-aksumite-euchologion",
@@ -84,10 +84,10 @@
       "title": "Raphael Tuki, Missale copto arabicum, Rome 1736; ULB Bonn digital copy",
       "url": "https://digitale-sammlungen.ulb.uni-bonn.de/content/titleinfo/253288",
       "kind": "primary-book",
-      "inspection": "Entire Bonn IIIF manifest and all 676 default JPEG images acquired, each hashed and preserved in provider order; lossless 676-page PDF derivative independently checked by recovering and byte-comparing every JPEG stream. Title, incense openings, part II pp. 3, 86–87, 110–111, 212–213, 262, 272, 277, 282, 287–290 and 317, and the final colophon inspected. Creed printed II p. 86 / artifact 379 directly includes procession from the Father and Son in Coptic and Arabic. Colophon artifact 672 gives 3 Baunah / 13 June 1736. PDF SHA-256 add039d0fa12b9379035c2820e10ff6df042dc49651628a7dc7f3e9f6b5f375f; ZIP SHA-256 a09b63688e35e0b4a372063ea1f26bdf5f990686c17358483820383f42461eed; exact manifest SHA-256 ea71e2eecf1a4183e7c69fd75a6a6e93178ded0ed8f9aaa299cc7ab78c6131c6. Complete Arabic Creed II pp. 85–87 / artifacts 378–380 independently word-checked and retained as a 139-word unvocalized reading transcription; normalized-text SHA-256 79536f9cec56d16b9a1740b9baf9db7353b435577320b60983ffa674b4f9563e. The five errata leaves, artifacts 667–671, were checked for this component; no listed correction to its Arabic words was identified.",
-      "checked_on": "2026-10-17",
+      "inspection": "Entire Bonn IIIF manifest and all 676 default JPEG images acquired, each hashed and preserved in provider order; lossless 676-page PDF derivative independently checked by recovering and byte-comparing every JPEG stream. Title, incense openings, part II pp. 3, 86–87, 110–111, 212–213, 262, 272, 277, 282, 287–290 and 317, and the final colophon inspected. Creed printed II p. 86 / artifact 379 directly includes procession from the Father and Son in Coptic and Arabic. Colophon artifact 672 gives 3 Baunah / 13 June 1736. PDF SHA-256 add039d0fa12b9379035c2820e10ff6df042dc49651628a7dc7f3e9f6b5f375f; ZIP SHA-256 a09b63688e35e0b4a372063ea1f26bdf5f990686c17358483820383f42461eed; exact manifest SHA-256 ea71e2eecf1a4183e7c69fd75a6a6e93178ded0ed8f9aaa299cc7ab78c6131c6. Complete Arabic Creed II pp. 85–87 / artifacts 378–380 independently word-checked and retained as a 139-word unvocalized reading transcription; normalized-text SHA-256 79536f9cec56d16b9a1740b9baf9db7353b435577320b60983ffa674b4f9563e. The five errata leaves, artifacts 667–671, were checked for this component; no listed correction to its Arabic words was identified. The Bohairic text from Basil’s opening dialogue through the prayer for the fruits of communion was also transcribed and reviewed (Part II pp. 96–116). A fresh check of the Bonn images on 26 December 2026 covered Part II pp. 85–127 (images 378–420) and the errata. The new 676-image manifest has SHA-256 623d6ea2987cd4c108751340336f66a4c062f90448588b307bb5ea7869c692dc.",
+      "checked_on": "2026-12-26",
       "status": "inspected",
-      "limitations": "All the images offered (1000 pixels wide) are at hand. It is not established that the volume itself is complete, and the book was not fully transcribed or compared. The notes in blue on the leaves of Basil's words over the cup were written by a reader and are not part of the print. The medieval manuscript that Tuki used is not known, and a full comparison with 1898 has not been made. Bonn's catalogue gives 288, 479 pages, which does not agree with the 676 images; in Part I the printed p. 288 is image 293, the errata begin at 667 and the colophon is on 672."
+      "limitations": "All the images offered (1000 pixels wide) are at hand. It is not established that the volume itself is complete, and the book was not fully transcribed or compared. The notes in blue on the leaves of Basil's words over the cup were written by a reader and are not part of the print. Nicolotti names Vat.copt.17 as a basis for the print. The extent of its use remains uncertain. The Catholic edition of 1898 has yet to be seen. Bonn's catalogue gives 288, 479 pages, which does not agree with the 676 images; in Part I the printed p. 288 is image 293, the errata begin at 667 and the colophon is on 672."
     },
     {
       "id": "alexandrian-stages-lietzmann1926",
@@ -114,10 +114,30 @@
       "title": "Biblioteca Apostolica Vaticana, Vat.copt.17 digital manuscript",
       "url": "https://digi.vatlib.it/mss/detail/Vat.copt.17",
       "kind": "institutional-catalogue",
-      "inspection": "IIIF manifest metadata and 133 canvases inspected; shelfmark confirmed. Manuscript text itself has not been inspected in this pass.",
+      "inspection": "The catalogue and IIIF manifest confirm the shelfmark and 133 canvases. The separate facsimile record describes the later reading of selected leaves.",
       "checked_on": "2026-10-16",
       "status": "inspected",
-      "limitations": "The date and contents given here come from Brightman, because the library's own record says little. The images are under the copyright of the Vatican Library, and none was copied."
+      "limitations": "The catalogue supplies little description. The date and list of anaphoras here come from Brightman."
+    },
+    {
+      "id": "alexandrian-stages-vat17-facsimile",
+      "title": "Biblioteca Apostolica Vaticana, Vat.copt.17, Bohairic and Arabic Euchologion, digital facsimile",
+      "url": "https://digi.vatlib.it/view/MSS_Vat.copt.17/0034",
+      "kind": "primary-book",
+      "inspection": "Read the page images from the prayer for the assemblies through Basil’s commemorations (IIIF canvases 0029–0048). The four digits identify a whole opening. Left and right refer to the sides of the displayed image. Manifest SHA-256 26dafc5d631eb1ab1bdc5cbb130ede69ff43dc328ae545c54d2f72cd3fbbfbe2.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "Selected passages of the main text only. No full transcription, dating of individual hands or account of later annotations. The Vatican Library reserves rights to the images. None is reproduced here."
+    },
+    {
+      "id": "alexandrian-stages-nicolotti2023",
+      "title": "Andrea Nicolotti, Una nuova edizione dell’eucologio copto ortodosso, Studi sull’Oriente Cristiano 27/2 (2023), pp. 199–207",
+      "url": "https://iris.unito.it/retrieve/e8cd34d8-0f83-482c-b55d-e64b175cfc33/Nicolotti%2C%20Una%20nuova%20edizione%20dell%E2%80%99eucologio%20copto%20ortodosso.pdf",
+      "kind": "scholarship",
+      "inspection": "Read pp. 199–202 of the University of Turin copy. Checked the manuscript attribution, editions and report of the 1997 decision on the page images at pp. 201–202 (PDF pp. 4–5). PDF SHA-256 655099ec4d45e92bef3061152e8c09148f72208c47b50801acf6c594964b4592.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "Nicolotti identifies the manuscript at book level. He gives no collation of individual prayers with Tuki here. His date of 1897 for a Catholic edition needs checking against the reports of 1898. The 1997 Coptic Orthodox commission decision is known here through his account."
     },
     {
       "id": "alexandrian-stages-bausi2020",
@@ -444,8 +464,8 @@
       "title": "Pi-ǧōm nte pieukhologion ethouab / Kitāb al-Khūlājī al-muqaddas (Cairo: ʿAyn Shams press, pub. Claudius Labib, ed. Hegumen ʿAbd al-Masīḥ Ṣalīb al-Masʿūdī al-Baramūsī, 1618 AM / 1902 AD); ULB Bonn digital copy 1703331",
       "url": "https://digitale-sammlungen.ulb.uni-bonn.de/content/titleinfo/1703331",
       "kind": "primary-book",
-      "inspection": "Read earlier for this site: complete 793-page Bonn PDF (title page PDF p. 8 visually read 2026-10-19) and corroborated 2026-12-08 via Brill/scholarly bibliographic records confirming that ʿAbd al-Masīḥ Ṣalīb was the editor/corrector and Claudius Labib (Iqladiyus Labib) was the publisher/printer of this single landmark 1902 Cairo Orthodox Euchologion (778 pp., Kammerer 1414).",
-      "checked_on": "2026-12-08",
+      "inspection": "Read earlier for this site: complete 793-page Bonn PDF (title page PDF p. 8 visually read 2026-10-19) and corroborated 2026-12-08 via Brill/scholarly bibliographic records confirming that ʿAbd al-Masīḥ Ṣalīb was the editor/corrector and Claudius Labib (Iqladiyus Labib) was the publisher/printer of this single landmark 1902 Cairo Orthodox Euchologion (778 pp., Kammerer 1414). On 26 December 2026 the Bonn PDF was retrieved again and the title, errata, Creed and selected prayers of Basil read on PDF pp. 8, 10, 301–306, 323–324, 345–346, 350–355 and 365–366. PDF SHA-256 4f7e97cd090512510e748ca29ee010242593fe6cca957f141af640399526be30.",
+      "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "A Coptic Orthodox book, shown for comparison; it is not a Catholic edition. (Google and HathiTrust wrongly date the copy with Oxford barcode 308011427Q to 1898.) The prayers have not been fully compared with Tuki 1736 and Cairo 1898."
     },
@@ -550,8 +570,9 @@
       "end_year": 1288,
       "date_kind": "attestation",
       "status": "documented",
-      "scope": "Basil, Gregory and Cyril anaphoras in Vat.copt.17.",
+      "scope": "Common order and anaphoras of Basil, Gregory and Cyril in Vat.copt.17.",
       "components": [
+        "ordinary",
         "anaphoras",
         "rubrics"
       ],
@@ -559,7 +580,7 @@
         "eastern:alex-coptic-vat17"
       ],
       "witness_label": "Biblioteca Apostolica Vaticana, Vat.copt.17",
-      "summary": "A dated medieval manuscript with the three anaphoras named; it gives the background to the later printed books.",
+      "summary": "The manuscript cues the Creed and gives two prayers of reconciliation before Basil. Its invocation of the Holy Spirit already addresses Christ, as does the Catholic printing of 1736.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -571,10 +592,30 @@
           "source_id": "alexandrian-stages-vat17",
           "locus": "IIIF manifest metadata",
           "claim": "Holding-library shelfmark confirmed."
+        },
+        {
+          "source_id": "alexandrian-stages-vat17-facsimile",
+          "locus": "Canvas 0030 left through 0034 left",
+          "claim": "A cue for the profession of faith precedes the prayer of reconciliation and its alternative. Basil begins after the kiss of peace."
+        },
+        {
+          "source_id": "alexandrian-stages-vat17-facsimile",
+          "locus": "Canvases 0034–0042, especially 0041 right",
+          "claim": "The dialogue, thanksgiving, institution narrative and remembrance lead to a petition addressed to Christ for the descent of the Spirit on the assembly and the gifts."
+        },
+        {
+          "source_id": "alexandrian-stages-vat17-facsimile",
+          "locus": "Canvases 0043–0047",
+          "claim": "Prayers for the Church, its ministers and the fruits of the earth precede the commemoration of the saints."
+        },
+        {
+          "source_id": "alexandrian-stages-nicolotti2023",
+          "locus": "Printed p. 201, second and third paragraphs and note 6",
+          "claim": "Nicolotti dates Vat.copt.17 to 1288 and identifies it as the basis for the first printed edition, edited by Tuki in 1736."
         }
       ],
-      "limitations": "It is not said that Tuki used this very manuscript, that it is a Catholic book or that it fully shows the practice of the thirteenth century. The leaves have not been read yet.",
-      "reception": "A medieval Coptic manuscript; that Catholics received it is not established."
+      "limitations": "Only selected leaves of the common order and Basil have been compared. The Creed cue gives no text of the procession clause. A response absent here may have been sung or supplied from a different book.",
+      "reception": "This is evidence of a medieval Bohairic text. Nicolotti’s account of its use in preparing a later Catholic book leaves the history of its use in worship open."
     },
     {
       "id": "alexandrian-stages-coptic1736",
@@ -595,7 +636,7 @@
         "eastern:alex-coptic-1736"
       ],
       "witness_label": "Raphael Tuki, Missale copto arabicum, [Rome] 1736",
-      "summary": "Contains Basil, Gregory and Cyril. The original Creed prints procession from the Father and the Son in both Coptic and Arabic. The Cyril section retains intercessions inside the anaphora. Brightman additionally describes revised commemorations including Chalcedon and extra Arabic rubrics.",
+      "summary": "The Creed gives procession from the Father and the Son in both columns. Before Basil, Tuki includes a prayer ascribed to James. Within Basil he prints hymns before the Sanctus and professions of faith at the bread and cup. The invocation addresses Christ. Cyril retains intercessions within the anaphora.",
       "text_coverage": "partial",
       "evidence": [
         {
@@ -631,10 +672,30 @@
         {
           "source_id": "alexandrian-stages-tuki1736",
           "locus": "Part II pp. 85–87, Arabic right columns / artifact pages 378–380; passage.coptic-catholic-church.missale-copto-arabicum.1736-rome-tuki.creed-arabic",
-          "claim": "The Arabic Creed was checked in full and its spelling regularized, as noted. The rest of the Coptic and Arabic text was not transcribed."
+          "claim": "The complete Arabic Creed has a checked reading transcription with regularized spelling."
+        },
+        {
+          "source_id": "alexandrian-stages-tuki1736",
+          "locus": "Part II pp. 87–96 (images 380–389)",
+          "claim": "The prayers of reconciliation include a prayer headed with the name of James. Salutations precede the opening of Basil."
+        },
+        {
+          "source_id": "alexandrian-stages-tuki1736",
+          "locus": "Part II pp. 96–116 (images 389–409), Coptic column",
+          "claim": "The checked Bohairic text covers the opening dialogue, preface, hymns, Sanctus, post-Sanctus, institution narrative, remembrance and invocation through the petition for the fruits of communion."
+        },
+        {
+          "source_id": "alexandrian-stages-tuki1736",
+          "locus": "Part II pp. 116–126 (images 409–419)",
+          "claim": "Basil’s intercessions follow the invocation. Two lists of saints give different sequences of names after Mark."
+        },
+        {
+          "source_id": "alexandrian-stages-nicolotti2023",
+          "locus": "Printed p. 201 and note 6",
+          "claim": "Nicolotti identifies Vat.copt.17 as a basis for the first printed Bohairic Euchologion and names Tuki as editor."
         }
       ],
-      "limitations": "The words of the Creed, and the place of the Cyril intercessions that were sampled, were read on the page images. How they differ from Tuki's manuscript, which is not known, was not compared. What is said of Chalcedon and of names left out of the commemorations is Brightman's description; no particular name removed, and no addition of the pope, is stated. Only the Arabic Creed was transcribed and checked in full (139 words on three pages), not the Coptic beside it, the rubrics or the rest of the book.",
+      "limitations": "The transcriptions cover the Arabic Creed and part of Basil in Bohairic. The comparison with Vat.copt.17 concerns selected passages only. Brightman reports the commemoration of Chalcedon and additional Arabic rubrics. The lists compared here do not establish who altered any name or when. The blue handwritten notes beside the cup narrative are excluded.",
       "reception": "Brightman expressly identifies Tuki and derivatives as the Coptic Catholic modified rite; no parish adoption date established.",
       "text_bindings": [
         "native-book:tuki-1736-arabic-creed",
@@ -697,9 +758,14 @@
           "source_id": "alexandrian-stages-synod1898",
           "locus": "Decretum recognitionis, p. 266",
           "claim": "Dates the synod (18 January–3 June 1898) and its Roman recognition (examined 27 February 1899, approved in papal audience 23 April 1899, decree 1 May 1899)."
+        },
+        {
+          "source_id": "alexandrian-stages-nicolotti2023",
+          "locus": "Printed p. 202, opening paragraph",
+          "claim": "Nicolotti gives 1897 for a Catholic edition between 1736 and 1971. Whether this refers to the volume dated 1898 by other writers remains unresolved."
         }
       ],
-      "limitations": "The title, page numbers and revised prayer of the book of 1898 have not been read. It is known that a book was published in 1898; the intercession may have been moved earlier. The acts of the synod of 1898 were read. They set the rules for the Catholic Euchologion in the same year: three anaphoras with the offices of incense, agreement with old books approved by the Apostolic See, a printed book at every celebration, and rubrics of adoration at the consecration and the invocation of the Spirit. They do not mention the printing of 1898 or the moving of the intercession, so they neither date nor confirm what Lietzmann describes. No copy of the book has been found.",
+      "limitations": "The title, page numbers and revised prayer of the book of 1898 have not been read. It is known that a book was published in 1898; the intercession may have been moved earlier. The acts of the synod of 1898 were read. They set the rules for the Catholic Euchologion in the same year: three anaphoras with the offices of incense, agreement with old books approved by the Apostolic See, a printed book at every celebration, and rubrics of adoration at the consecration and the invocation of the Spirit. They do not mention the printing of 1898 or the moving of the intercession, so they neither date nor confirm what Lietzmann describes. No copy of the book has been found. The isolated date of 1897 cannot yet be assigned to a distinct edition.",
       "reception": "Chaîne names the Catholic Patriarchate as the publisher, and Hammerschmidt independently lists it as a Catholic edition. The synod of the Coptic Catholic bishops of 1898, recognized at Rome in 1899, makes the printed Euchologion obligatory at every celebration and allows only its three anaphoras. When the parishes began to use the printing of 1898 is not known."
     },
     {
@@ -1358,17 +1424,52 @@
         "eastern:alex-coptic1902-comparison"
       ],
       "witness_label": "Pi-ǧōm nte pieukhologion ethouab / Kitāb al-Khūlājī al-muqaddas (Cairo: ʿAyn Shams press, 1618 AM / 1902 AD); ULB Bonn 1703331",
-      "summary": "An important practical and critical edition of the Coptic Orthodox Euchologion with three anaphoras. It is the main non-Catholic text to compare with Cairo 1898 and Tuki 1736. The names ʿAbd al-Masīḥ Ṣalīb and Claudius Labib, both cited for 1902, are the editor and the publisher of the same volume.",
+      "summary": "In this Orthodox edition the Creed speaks of procession from the Father alone. Basil’s invocation addresses the Lord, where both Vat.copt.17 and Tuki address Christ. The people give different responses to the petitions over the bread and cup.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "alexandrian-stages-coptic1902-bonn",
           "locus": "Title page (Bonn PDF p. 8); Kammerer 1414",
           "claim": "Confirms Coptic/Arabic title, three-anaphora contents, editor ʿAbd al-Masīḥ Ṣalīb, publisher Claudius Labib / ʿAyn Shams press, and dual date 1618 AM / 1902 AD."
+        },
+        {
+          "source_id": "alexandrian-stages-coptic1902-bonn",
+          "locus": "Printed pp. 290–295, especially p. 294 (PDF pp. 301–306, especially p. 305)",
+          "claim": "Both columns name the Father alone in the procession clause. The following clause names both Father and Son in speaking of glorification."
+        },
+        {
+          "source_id": "alexandrian-stages-coptic1902-bonn",
+          "locus": "Printed p. 312 (PDF p. 323) and pp. 334–335 (PDF pp. 345–346)",
+          "claim": "At Basil’s opening the deacon gives the invitation to offer once. The people respond with the formula of mercy and peace. The cup narrative describes mixing and tasting."
+        },
+        {
+          "source_id": "alexandrian-stages-coptic1902-bonn",
+          "locus": "Printed pp. 339–344 (PDF pp. 350–355)",
+          "claim": "The invocation addresses the Lord and asks for the descent of the Spirit on the assembly and gifts. In the Coptic column the second profession of belief, at the cup, adds an adverb of repetition."
+        },
+        {
+          "source_id": "alexandrian-stages-coptic1902-bonn",
+          "locus": "Printed pp. 354–355 (PDF pp. 365–366), Coptic column",
+          "claim": "Mark is followed by Severus, Dioscorus, Athanasius, Peter and John Chrysostom. The text also names the councils of Nicaea, Constantinople and Ephesus."
+        },
+        {
+          "source_id": "alexandrian-stages-tuki1736",
+          "locus": "Part II pp. 86, 96, 109–110, 114–115, 122 and 124",
+          "claim": "Tuki names Father and Son in the procession clause, repeats the opening verb of the invitation to offer, also describes the mixed cup and the tasting, addresses Christ, gives the same profession twice and places Athanasius immediately after Mark in two lists."
+        },
+        {
+          "source_id": "alexandrian-stages-vat17-facsimile",
+          "locus": "Canvases 0041 right and 0046 right–0047",
+          "claim": "The manuscript addresses Christ at the invocation. In the commemoration Severus follows Mark."
+        },
+        {
+          "source_id": "alexandrian-stages-nicolotti2023",
+          "locus": "Printed p. 202 and note 8",
+          "claim": "Nicolotti reports that Ṣalīb compared printed books and about twenty manuscripts. He describes the Coptic Orthodox Holy Synod’s liturgical commission directing priests on 14 June 1997 to follow Ṣalīb’s text with specified exceptions."
         }
       ],
-      "limitations": "An Orthodox book, shown only for comparison; it is not a Catholic liturgical book. The whole book has not been compared with Tuki 1736 and Cairo 1898.",
-      "reception": "Widely received as the standard text in the Coptic Orthodox Church; Catholics did not receive it as binding."
+      "limitations": "The selections come from one Coptic Orthodox edition. They cannot date a Catholic change or supply the missing Catholic printing of 1898. The commission’s own record of 1997 has yet to be seen.",
+      "reception": "Nicolotti reports a Coptic Orthodox direction in 1997. Actual use in individual churches and any Catholic adoption remain unverified."
     },
     {
       "id": "alexandrian-stages-coptic1990-basil-revision",
@@ -1590,6 +1691,288 @@
     }
   ],
   "transitions": [
+    {
+      "id": "alexandrian-stages-coptic1288-1736-basil",
+      "from_stage": "alexandrian-stages-coptic1288",
+      "to_stage": "alexandrian-stages-coptic1736",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "From the Creed to Basil’s commemorations, the 1736 print gives fuller prayers and responses at several places where the manuscript of 1288 is brief. Both address Christ at the invocation of the Spirit. Their lists of saints differ after Mark.",
+      "components": [
+        "ordinary",
+        "anaphoras"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The manuscript cues the Creed and goes on to the prayer of reconciliation. It gives no wording for the procession of the Spirit at this point.",
+          "after": "The full Creed stands before the prayer of reconciliation. Both Coptic and Arabic name the Father and the Son in the procession clause.",
+          "locus_before": "Vat.copt.17, canvas 0030 left",
+          "locus_after": "Tuki 1736, Part II pp. 85–87 (images 378–380)",
+          "evidence": [
+            {
+              "source_id": "alexandrian-stages-vat17-facsimile",
+              "locus": "canvas 0030 left",
+              "claim": "The heading for the faith is followed by the opening of the prayer about creation and death."
+            },
+            {
+              "source_id": "alexandrian-stages-tuki1736",
+              "locus": "Part II pp. 85–87 (images 378–380)",
+              "claim": "Both columns on p. 86 name Father and Son in the procession clause. The separate clause about glorification continues on p. 87."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "Two prayers of reconciliation precede Basil. One recalls creation and the defeat of death. The alternative speaks of heavenly gifts beyond words. The deacon calls for the kiss of peace.",
+          "after": "After these two prayers the print gives a further prayer under the name of James. It joins the holy kiss to the petition for one body and one spirit. Salutations follow before Basil begins.",
+          "locus_before": "Vat.copt.17, canvases 0030 left–0034 left",
+          "locus_after": "Tuki 1736, Part II pp. 87–96 (images 380–389)",
+          "evidence": [
+            {
+              "source_id": "alexandrian-stages-vat17-facsimile",
+              "locus": "canvases 0030 left–0034 left",
+              "claim": "The alternative begins on 0031 right. The call to exchange the kiss on 0033 right leads into the heading of Basil."
+            },
+            {
+              "source_id": "alexandrian-stages-tuki1736",
+              "locus": "Part II pp. 87–96 (images 380–389)",
+              "claim": "The heading on p. 92 introduces the prayer ascribed to James. The salutations include Mary and the archangels Michael, Gabriel and Raphael."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "At the opening of Basil the deacon gives the invitation to offer once and calls the assembly to face east. The people answer about mercy, peace and the sacrifice of praise.",
+          "after": "The deacon repeats the opening verb three times. The words about mercy, peace and the sacrifice of praise appear in both the deacon’s part and the people’s answer.",
+          "locus_before": "Vat.copt.17, canvas 0034 left",
+          "locus_after": "Tuki 1736, Part II p. 96 (image 389)",
+          "evidence": [
+            {
+              "source_id": "alexandrian-stages-vat17-facsimile",
+              "locus": "canvas 0034 left",
+              "claim": "The change of speaker follows the direction to face east."
+            },
+            {
+              "source_id": "alexandrian-stages-tuki1736",
+              "locus": "Part II p. 96 (image 389)",
+              "claim": "The Coptic column gives the formula on either side of the cue for the people."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "After the ranks of angels and their song of praise the people go straight into the Sanctus.",
+          "after": "Between the account of the angels’ song and the people’s Sanctus stand hymns that include an invitation to the table and a salutation to Mary.",
+          "locus_before": "Vat.copt.17, canvases 0035 right–0036 left",
+          "locus_after": "Tuki 1736, Part II pp. 98–103 (images 391–396)",
+          "evidence": [
+            {
+              "source_id": "alexandrian-stages-vat17-facsimile",
+              "locus": "canvases 0035 right–0036 left",
+              "claim": "The mention of cherubim and seraphim leads to the people’s threefold acclamation of holiness."
+            },
+            {
+              "source_id": "alexandrian-stages-tuki1736",
+              "locus": "Part II pp. 98–103 (images 391–396)",
+              "claim": "The table occurs on p. 99 and Mary on p. 101. The people’s Sanctus stands on p. 103."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "After the Sanctus the account of the Incarnation continues directly from the mention of the Holy Spirit and Mary. Later, the account of Christ’s descent leads straight to his resurrection.",
+          "after": "The people answer Amen after the mention of the Holy Spirit and Mary. They profess their belief between the account of Christ’s descent and his resurrection.",
+          "locus_before": "Vat.copt.17, canvases 0037 left–0038 left",
+          "locus_after": "Tuki 1736, Part II pp. 104–105 (images 397–398)",
+          "evidence": [
+            {
+              "source_id": "alexandrian-stages-vat17-facsimile",
+              "locus": "canvases 0037 left–0038 left",
+              "claim": "The priest’s narrative runs through both places without an intervening reply."
+            },
+            {
+              "source_id": "alexandrian-stages-tuki1736",
+              "locus": "Part II pp. 104–105 (images 397–398)",
+              "claim": "The column marks the people’s responses at both points."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "As Christ takes bread the narrative continues to his lifting his eyes to heaven. The replies to the thanksgiving, blessing and sanctification end with an Amen before he breaks the bread.",
+          "after": "The people profess their faith between the taking of bread and the lifting of the eyes. After the three replies they say Amen three more times and profess their faith before the breaking.",
+          "locus_before": "Vat.copt.17, canvases 0038 right–0039 left",
+          "locus_after": "Tuki 1736, Part II pp. 107–108 (images 400–401)",
+          "evidence": [
+            {
+              "source_id": "alexandrian-stages-vat17-facsimile",
+              "locus": "canvases 0038 right–0039 left",
+              "claim": "The three short replies stand within the sequence from taking to breaking the bread."
+            },
+            {
+              "source_id": "alexandrian-stages-tuki1736",
+              "locus": "Part II pp. 107–108 (images 400–401)",
+              "claim": "The Coptic column marks further professions before the upward gaze and before the breaking."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "In the account of the mixed cup, the last Amen after sanctification leads into Christ’s tasting of the cup before he gives it to the disciples.",
+          "after": "The people answer with a further threefold Amen and profession of faith before Christ tastes the cup and gives it to the disciples.",
+          "locus_before": "Vat.copt.17, canvas 0039 right",
+          "locus_after": "Tuki 1736, Part II pp. 109–110 (images 402–403)",
+          "evidence": [
+            {
+              "source_id": "alexandrian-stages-vat17-facsimile",
+              "locus": "canvas 0039 right",
+              "claim": "The account of the cup after supper includes the mixing, blessing and tasting."
+            },
+            {
+              "source_id": "alexandrian-stages-tuki1736",
+              "locus": "Part II pp. 109–110 (images 402–403)",
+              "claim": "The printed Coptic text on p. 110 has the further reply before the tasting. Handwritten notes are excluded."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The command to remember Christ over the cup is followed by a single Amen before the words about eating and drinking.",
+          "after": "The response to the command has an affirmation between two Amens. The priest then continues with the words about eating and drinking.",
+          "locus_before": "Vat.copt.17, canvas 0040 left–right",
+          "locus_after": "Tuki 1736, Part II pp. 111–112 (images 404–405)",
+          "evidence": [
+            {
+              "source_id": "alexandrian-stages-vat17-facsimile",
+              "locus": "canvas 0040 left–right",
+              "claim": "The short reply separates the command of remembrance from its explanation."
+            },
+            {
+              "source_id": "alexandrian-stages-tuki1736",
+              "locus": "Part II pp. 111–112 (images 404–405)",
+              "claim": "The people’s longer reply falls at the same point in the narrative."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "After the remembrance and offering, the deacon calls for worship in fear and trembling. The priest next addresses Christ and asks for the Holy Spirit to descend upon the assembly and gifts.",
+          "after": "The people have a prayer of praise after the deacon’s call. The priest’s invocation still addresses Christ and asks for the Spirit upon the assembly and gifts.",
+          "locus_before": "Vat.copt.17, canvases 0040 right–0041 right",
+          "locus_after": "Tuki 1736, Part II pp. 112–114 (images 405–407)",
+          "evidence": [
+            {
+              "source_id": "alexandrian-stages-vat17-facsimile",
+              "locus": "canvases 0040 right–0041 right",
+              "claim": "The commemoration through the second coming leads to the offering. The invocation starts on 0041 right."
+            },
+            {
+              "source_id": "alexandrian-stages-tuki1736",
+              "locus": "Part II pp. 112–114 (images 405–407)",
+              "claim": "The people’s praise stands between the call to worship and the invocation on p. 114."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "At the petitions over the bread and cup, the naming of the body and of the blood of the new covenant leads directly into the titles of Jesus Christ.",
+          "after": "The people profess their belief twice, once at the body and once at the blood, before the priest gives the titles of Jesus Christ.",
+          "locus_before": "Vat.copt.17, canvas 0042 left",
+          "locus_after": "Tuki 1736, Part II pp. 114–115 (images 407–408)",
+          "evidence": [
+            {
+              "source_id": "alexandrian-stages-vat17-facsimile",
+              "locus": "canvas 0042 left",
+              "claim": "Both petitions continue without a separate reply at this point."
+            },
+            {
+              "source_id": "alexandrian-stages-tuki1736",
+              "locus": "Part II pp. 114–115 (images 407–408)",
+              "claim": "The Coptic column explicitly assigns the same short profession to the people twice."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "After the petition for the fruits of communion, the prayer for the Church continues directly to the words about Christ acquiring her by his blood.",
+          "after": "The deacon asks for peace for the Church and the people ask for mercy before the priest resumes the prayer about Christ’s blood.",
+          "locus_before": "Vat.copt.17, canvases 0042 right–0043 left",
+          "locus_after": "Tuki 1736, Part II pp. 116–117 (images 409–410)",
+          "evidence": [
+            {
+              "source_id": "alexandrian-stages-vat17-facsimile",
+              "locus": "canvases 0042 right–0043 left",
+              "claim": "The reference to the Church and the clause about her purchase stand together."
+            },
+            {
+              "source_id": "alexandrian-stages-tuki1736",
+              "locus": "Part II pp. 116–117 (images 409–410)",
+              "claim": "The bidding and answer divide the prayer. The priest receives directions to point to the blood and then the body."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The prayer names priests, deacons and other ministers together.",
+          "after": "Within the prayer for the ministers the deacon gives a separate bidding for their ranks and the people reply.",
+          "locus_before": "Vat.copt.17, canvases 0043–0044",
+          "locus_after": "Tuki 1736, Part II p. 118 (image 411)",
+          "evidence": [
+            {
+              "source_id": "alexandrian-stages-vat17-facsimile",
+              "locus": "canvases 0043–0044",
+              "claim": "The priest continues through the list of ministers."
+            },
+            {
+              "source_id": "alexandrian-stages-tuki1736",
+              "locus": "Part II p. 118 (image 411)",
+              "claim": "A separate bidding and answer appear between the petitions for the clergy."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "In the commemoration of the saints the names after Mark run from Severus to Cyril, Basil and Gregory.",
+          "after": "The first list gives Athanasius, Cyril, Basil and Gregory after Mark. A second list places Athanasius, John Chrysostom and Peter between Mark and Cyril.",
+          "locus_before": "Vat.copt.17, canvases 0046 right–0047",
+          "locus_after": "Tuki 1736, Part II pp. 121–124 (images 414–417)",
+          "evidence": [
+            {
+              "source_id": "alexandrian-stages-vat17-facsimile",
+              "locus": "canvases 0046 right–0047",
+              "claim": "The Coptic list puts Severus immediately after Mark."
+            },
+            {
+              "source_id": "alexandrian-stages-tuki1736",
+              "locus": "Part II pp. 121–124 (images 414–417)",
+              "claim": "The sequences after Mark occur on pp. 122 and 124, with a rubric between the two lists."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "alexandrian-stages-vat17-facsimile",
+          "locus": "Canvases 0030–0047",
+          "claim": "The Creed cue, reconciliation and portions of Basil through the saints provide the earlier readings."
+        },
+        {
+          "source_id": "alexandrian-stages-tuki1736",
+          "locus": "Part II pp. 85–124 (images 378–417)",
+          "claim": "Both columns of the Creed and selected passages of the Coptic text through Basil’s commemorations provide the later readings."
+        },
+        {
+          "source_id": "alexandrian-stages-nicolotti2023",
+          "locus": "Printed p. 201 and note 6",
+          "claim": "Nicolotti identifies Vat.copt.17 as a basis for the 1736 edition. This attribution concerns the book as a whole."
+        }
+      ],
+      "limitations": "These are differences between the two books at the places shown. The attribution to Vat.copt.17 does not identify which readings Tuki took from it. Missing responses could occur elsewhere or have been sung from memory. The dates of the books do not establish when any prayer entered use.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed"
+    },
     {
       "id": "alexandrian-stages-coptic1736-1898-intercession",
       "from_stage": "alexandrian-stages-coptic1736",
@@ -2165,9 +2548,9 @@
       "id": "alexandrian-stages-gap-coptic-exemplar",
       "tradition_id": "coptic-catholic",
       "period": "Medieval manuscripts→1736",
-      "missing": "The manuscript that Tuki used, a full comparison of the diptychs, and the exact words of the Creed and the rubrics before the printing. In the book of 1736 the Creed and the place of the Cyril intercessions that were sampled have been read.",
-      "next_source": "The Bonn copy of Tuki 1736 and the papers of its editors at Propaganda Fide. Chaîne 1912 p. 228 n. 2 describes a thirteenth-century manuscript in the Vatican as Tuki's source, without a shelfmark. Vat.copt.17 (https://digi.vatlib.it/mss/detail/Vat.copt.17) should be compared only after that manuscript is identified.",
-      "consequence": "The printing of 1736 is documented on certain pages. It is not shown that Tuki's text comes from Vat.copt.17."
+      "missing": "How the editors used Vat.copt.17, whether they consulted other copies, and where they found the full Creed. The manuscript gives only a cue here. The remaining rubrics, commemorations, Gregory and Cyril still need comparison.",
+      "next_source": "Compare the rest of the Vatican facsimile and the Bonn print against the editorial papers at Propaganda Fide. Chaîne (1912, p. 228 n. 2) describes a thirteenth-century Vatican manuscript. Nicolotti (2023, p. 201) gives the shelfmark Vat.copt.17.",
+      "consequence": "The two books can be compared at named passages. The attribution of the manuscript as a basis for the print leaves the source and date of each difference open."
     },
     {
       "id": "alexandrian-stages-gap-coptic1898",

@@ -1,0 +1,446 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "prayers-chaldean-1767-2020-2026-12-26",
+  "title": "Chaldean prayers of Addai and Mari from Rome to Mosul and Baghdad",
+  "lane": "chaldean-1767-2020",
+  "side": "eastern",
+  "checked_on": "2026-12-26",
+  "reviewed_on": "2026-12-26",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/chaldean.json",
+  "coverage_rows": [
+    "chaldean"
+  ],
+  "uses": [
+    {
+      "use": "Chaldean Catholic Qurbana",
+      "disposition": "Compare the petitions, Gospel, institution narrative and rubrics. Separate evidence for preparation, printing, release and reception."
+    }
+  ],
+  "searches": [
+    "Charles de Clercq Histoire des conciles Rome Mossoul missel chaldéen 1936, Éditions orientales, p. 1023",
+    "Missale juxta ritum Ecclesiae Chaldaeorum 1936, Mosul, Mausili, Mossoul, Chaldean press, Rome",
+    "طقس القداس الكلداني ١٩٣٦ مطبعة النجم الكلدانية سليمان الصائغ",
+    "Addai Mari 1767 consecration fraction, 1901, Macomber sigla Cm01 Cm36 Cr",
+    "Chaldean catholic holy mass text Arabic Syriac 2014, رتبة القداس بحسب الطقس الكلداني, Addai and Mari 2020, 2025 reprint"
+  ],
+  "versions": [
+    {
+      "id": "chaldean-east-syriac:mar-eshaya",
+      "label": "Mar Eshaya: anaphora without written private prayers",
+      "date_label": "tenth–eleventh century original manuscript portion",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Mosul, Mar Eshaya Hudra, Apostles anaphora manuscript pp. 463–466",
+      "witness_ids": []
+    },
+    {
+      "id": "chaldean-east-syriac:diarbekir-hudra",
+      "label": "Diarbekir: private prayers written with the anaphora",
+      "date_label": "twelfth century",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Diarbekir Hudra, surviving second volume, Macomber siglum A",
+      "witness_ids": []
+    },
+    {
+      "id": "chaldean-east-syriac:rome1767",
+      "label": "Rome: Catholic Propaganda missal recension",
+      "date_label": "1767 printing",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Chaldaicum ex decreto Sacrae Congregationis de Propaganda Fide editum (Rome, 1767)",
+      "witness_ids": [
+        "eastern:chald-1767"
+      ],
+      "text_binding": "native-book:chaldean-1767-addai-mari"
+    },
+    {
+      "id": "chaldean-east-syriac:mosul1901",
+      "label": "Mosul: ordinary and complementary propers",
+      "date_label": "1901 imprint, issued in 1902 according to Delly",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale juxta ritum Ecclesiae Syrorum Orientalium, id est Chaldaeorum; companion Proprium missarum de tempore et de sanctis (Mosul, Dominican press, 1901)",
+      "witness_ids": [
+        "eastern:chald-1901",
+        "eastern:chald-proper-1901"
+      ],
+      "text_binding": "native-book:chaldean-1901-addai-mari"
+    },
+    {
+      "id": "chaldean-east-syriac:reform2007",
+      "label": "Reformed Taksa associated with Jammo",
+      "date_label": "2007 announced implementation",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Reformed Takhsa d-Raze, approved in 2005 and recognized in 2006 according to Jammo; the Syriac edition has not been seen",
+      "witness_ids": []
+    },
+    {
+      "id": "chaldean-east-syriac:baghdad2014",
+      "label": "Baghdad: five-year trial order of the Apostles",
+      "date_label": "2014 publication; recognitio 20 October 2014",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "رتبة القداس بحسب الطقس الكلداني / The Order of the Mass: The Liturgy of the Blessed Apostles (Baghdad, 2014), Syriac/Arabic",
+      "witness_ids": [
+        "eastern:chald-2014"
+      ]
+    },
+    {
+      "id": "chaldean-east-syriac:baghdad2020",
+      "label": "Baghdad: revised collection with new Thomas order",
+      "date_label": "2020 typical edition; decree No. 31 of 17 February 2020, effective 5 April 2020",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "رُتب القداس بحسب الطقس الكلداني (Baghdad, 2020), digital copy and official 2025 reprint",
+      "witness_ids": [
+        "eastern:chald-2020",
+        "eastern:chald-2025-reprint"
+      ]
+    },
+    {
+      "id": "chaldean-east-syriac:mosul1936-reset",
+      "label": "Mosul, 1936 reprint of the Chaldean missal",
+      "date_label": "1936",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale juxta ritum Ecclesiae Chaldaeorum (Mosul, 1936), Addai and Mari pp. 24–36 according to Macomber, Cm36",
+      "witness_ids": [
+        "eastern:chaldean-mosul1936-reprint"
+      ]
+    },
+    {
+      "id": "chaldean-east-syriac:baghdad1971",
+      "label": "Baghdad 1971 synodally shortened Taksa under Patriarch Paul II Cheikho",
+      "date_label": "1971",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Taksa d-Raze (Baghdad, 1971; Najm al-Mashriq T/404/66)",
+      "witness_ids": [
+        "eastern:chaldean-baghdad1971"
+      ]
+    }
+  ],
+  "review_files": {
+    "packet_sha256": "785e88e5e6c0b4ebd16fb4a8d4b9c3282f034524b894db6498667f38f7a61e07",
+    "cold_review_sha256": "0b9ccca28f703c870b39fd9b27c78f1cbf8597d11fcdec0d4c0fdc02830a3fee"
+  },
+  "independent_review": "The second reading reconciled nine transitions and checked the proposed twenty placements. Rome p. 285 corresponds to PDF 333. The imprint and imprimatur of 1901 and the reported release in 1902 are separate observations. The evidence for a Mosul printing in 1936 is indirect. A revision prepared in Rome would not establish a Roman imprint.",
+  "placements": [
+    {
+      "transition": "chaldean-east-syriac:written-kushshaphe",
+      "evidence_level": "scholarly-description",
+      "change_count": 4,
+      "parts": {
+        "thanksgiving": 1,
+        "second": 1,
+        "intercession": 1,
+        "before-peace": 1
+      }
+    },
+    {
+      "transition": "chaldean-east-syriac:life-giving-gospel",
+      "evidence_level": "text-collated",
+      "change_count": 1,
+      "parts": {
+        "intercession": 1
+      }
+    },
+    {
+      "transition": "chaldean-east-syriac:institution-repositioned",
+      "evidence_level": "scholarly-description",
+      "change_count": 1,
+      "parts": {
+        "institution": 1
+      }
+    },
+    {
+      "transition": "chaldean-east-syriac:opening-lord-prayer-removed",
+      "evidence_level": "text-collated",
+      "change_count": 2,
+      "parts": {
+        "dismissal": 1,
+        "opening": 1
+      }
+    },
+    {
+      "transition": "chaldean-east-syriac:mosul1901-to-mosul1936",
+      "evidence_level": "text-collated",
+      "change_count": 2,
+      "parts": {
+        "before-peace": 1,
+        "intercession": 1
+      }
+    },
+    {
+      "transition": "chaldean-east-syriac:mosul1936-to-baghdad1971",
+      "evidence_level": "primary-description",
+      "change_count": 0,
+      "parts": {}
+    },
+    {
+      "transition": "chaldean-east-syriac:rome-mosul-prayers",
+      "evidence_level": "text-collated",
+      "change_count": 5,
+      "parts": {
+        "thanksgiving": 1,
+        "institution": 1,
+        "second": 1,
+        "intercession": 2
+      }
+    },
+    {
+      "transition": "chaldean-east-syriac:institution-before-commemorations",
+      "evidence_level": "scholarly-description",
+      "change_count": 1,
+      "parts": {
+        "institution": 1
+      }
+    },
+    {
+      "transition": "chaldean-east-syriac:apostles-prayers2020",
+      "evidence_level": "text-collated",
+      "change_count": 5,
+      "parts": {
+        "thanksgiving": 1,
+        "institution": 1,
+        "remembrance": 1,
+        "fraction": 2
+      }
+    }
+  ],
+  "remaining_gaps": [
+    {
+      "id": "chaldean-east-syriac:gap-1767-full-collation",
+      "missing": "A full comparison of the ordinary, remaining private prayers, rubrics and reported borrowings, and direct verification of the reported omission of the second and third anaphoras from the Roman book."
+    },
+    {
+      "id": "chaldean-east-syriac:gap-1890-1971",
+      "missing": "Patriarch Elias XII Abolionan's missal lithographed in Egypt (undated, before 1894; reported by Delly from a 1894 Apostolic Delegate letter and never authorized by Propaganda), the manuscript missal of 1885–1890 compiled with Clément Joseph David, the original 1936 Mosul reprint and the 1971 synodal revision copied by Toma Hanuna with its exact removed prayers. On the evidence at hand on 22 October 2026, the 1890 Urmia printing of the three anaphoras is the Anglican mission edition (Delly pp. 161 n. 5 and 165: Thomas Audo's 1895 critique of the missal printed at Urmia by the Anglicans; the Anglicans published a missal for the Nestorians in 1890), and Vosté (pp. 68–73) shows that Propaganda withdrew Paul Bedjan's commission for the Chaldean missal on 24 March 1890, after which he no longer worked on liturgical books, so Sako's attribution of a 1890 Urmia printing of the three Masses to Bedjan is contradicted by Vosté's account from the archives and unsupported by Delly, who names only the Anglican 1890 missal; no Bedjan printing is recorded, though neither study lists every Urmia imprint of 1890."
+    },
+    {
+      "id": "chaldean-east-syriac:gap-2007-book-reception",
+      "missing": "Approved native Syriac Taksa, original recognitio of 18 February 2006, synodal statement and local adoption evidence; reconciliation of Jammo and Sako’s accounts."
+    },
+    {
+      "id": "chaldean-east-syriac:gap-2020-act",
+      "missing": "The printed 2020 edition, the letter of recognition (21 November 2019 according to the decree, 20 November according to Sako), and the remaining differences within each order. The comparison of the trial book with the digital Sunday and feast order covers selected prayers and the instructions."
+    },
+    {
+      "id": "chaldean-east-syriac:gap-translations",
+      "missing": "The history of the Arabic, Sureth, English and French translations, with the Arabic booklet of 1936; and exactly which book Fides reported in 2022."
+    }
+  ],
+  "unexamined": [
+    "Original 1936 title/imprint, colophon, contents and full comparison to 1901. No Roman decree located. Exact identity of the two press labels, reported Roman revision and Arabic booklet unresolved.",
+    "The diocesan distribution of each physical printing, original 1971 contents, 2007 Syriac edition and letter, November 2019 act, 2020 printed edition and actual practice.",
+    "Original Mar Eshaya and Diarbekir codices not directly viewed. Depend on Macomber’s identification, text and notes. Unreviewed rubrics, other orders and intervening dates remain open."
+  ],
+  "storage": "Retain bibliographic metadata, image or page locators, findings and checksums here. New research copies and review packets are temporary. Previously registered sources and transcriptions retain their own storage and rights records. No new right to distribute images or texts is inferred.",
+  "acquisitions": [
+    {
+      "url": "https://archive.org/download/histoiredesconci112hefele/page/n534_w1000.jpg",
+      "sha256": "31679d759e68e5551e727259c748c008c9140797b44478a4bac39d0d053cbffe",
+      "byte_size": 313695,
+      "disposition": "Inspected p. 1023 §VI first paragraph on revision in Rome. Separate image for control against PDF 535."
+    },
+    {
+      "url": "https://archive.org/download/histoiredesconci112hefele/page/n536_w1000.jpg",
+      "sha256": "5b53cac91066c2872b1e13d57a464957fa652b58ba0c281c59ef377c8a43a745",
+      "byte_size": 312464,
+      "disposition": "Inspected p. 1025, a disciplinary passage. No support here for the place of issue."
+    },
+    {
+      "url": "https://mc.dlib.nyu.edu/files/books/columbia_aco002811/columbia_aco002811_lo.pdf",
+      "sha256": "0fcf800b0521c1896f796554006cef34fb156525b1d579a4528de762d7dc519c",
+      "byte_size": 17345966,
+      "disposition": "Inspected print listings p. 91/PDF 107 for the two 96-page orders in 1901 and 1936, p. 45/PDF 61 for the 223-page bilingual book. A catalogue cannot substitute for an imprint."
+    },
+    {
+      "url": "https://chaldeanpatriarchate.com/2025/08/27/%D8%A7%D9%84%D9%82%D8%AF%D8%A7%D8%B3-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%84%D8%A3%D8%AF%D9%91%D8%A7%D9%8A-%D9%88%D9%85%D8%A7%D8%B1%D9%8A-%D8%A7%D9%84%D8%A3%D8%B5%D8%A7%D9%84%D8%A9-%D9%88%D8%A7%D9%84/",
+      "sha256": "2d183f007d3fb17bb6028b6897471225cc85004abebdd2e455399a26c73f33d1",
+      "byte_size": 144451,
+      "disposition": "Inspected the August retrospective. See طبعات الرتبة on the reprint, booklet and 1971 synod. See تجديد2005 and الكلام الجوهري for the limits of the account of the reform."
+    },
+    {
+      "url": "https://azioneromana.com/it/article/libri-liturgici",
+      "sha256": "329c52bd46e8acf7b9f5ad7bb9ddfff21ed9650395bcc6845c33d4225c957cbc",
+      "byte_size": 105944,
+      "disposition": "Inspected the Italian entry, section 4, Rito dei Misteri. Its report of three anaphoras should be tested against the actual contents. No count promoted."
+    },
+    {
+      "url": "https://www.academia.edu/39105539/Restoration_and_Reform_of_Syro_Malabar_Missal_Important_Documents_from_1954_to_1969",
+      "disposition": "Academia file transfer failed with HTTP 403. Web preview identifies Pallath p. 366 n. 15 as a possible contrary account of 1936 contents. Excluded as evidence."
+    },
+    {
+      "url": "https://www.liturgia.it/content/addaicongress/en/bib/biblio1_en.pdf",
+      "sha256": "7143a813f283a366527c2fba21a43d63b0ade03cae60f8e523398673d5518c1c",
+      "byte_size": 116341,
+      "disposition": "Inspected the first bibliography p. 1, no. 9. Bibliographical control only, with no claim that the books have identical contents."
+    },
+    {
+      "url": "https://archive.org/download/lamessacaldeadet00cath/page/n0_w650.jpg",
+      "sha256": "0b4ff1f4920a7f5914935d948cb52cc28ff8a3623b5e5c1b8cab4616a0474ad3",
+      "byte_size": 92033,
+      "disposition": "Inspected the title. A separately dated Italian publication, excluded from the 1936 witness."
+    },
+    {
+      "url": "https://media.chaldeanpatriarchate.com/2025/08/Urmia-1890-768x1024.jpg",
+      "sha256": "64977a8b6d7e374ce423546dcdeea4381593bd78368c94147fab7b6019d7c834",
+      "byte_size": 115058,
+      "disposition": "Inspected the illustration for Urmia 1890. No inference concerning the contents of 1936."
+    },
+    {
+      "url": "https://media.chaldeanpatriarchate.com/2025/08/%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D9%82%D8%AF%D8%A7%D8%B3-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-677x1024-1.jpg",
+      "sha256": "41c6b191f9798ac11054a0fdc0fa2777ad06fc242eae5934658010b54df777ac",
+      "byte_size": 225361,
+      "disposition": "Inspected the illustration for Mosul 1901. No inference concerning the contents of 1936."
+    },
+    {
+      "url": "https://media.chaldeanpatriarchate.com/2025/08/%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D9%82%D8%AF%D8%A7%D8%B3-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85-768x1024-1.jpg",
+      "sha256": "f22f46b469f79f55fde85712b6562083970906277cbf9cf66d07b555c2729ed7",
+      "byte_size": 162449,
+      "disposition": "Inspected the illustration for 1971 title page. No inference concerning the contents of 1936."
+    },
+    {
+      "url": "https://media.chaldeanpatriarchate.com/2025/08/%D8%B1%D8%AA%D8%A8-%D8%A7%D9%84%D9%82%D8%AF%D8%A7%D8%B3-%D8%A7%D9%84%D8%A7%D8%AD%D9%85%D8%B1-%D8%A7%D9%84%D8%BA%D8%A7%D9%85%D9%82-1-712x1024.jpg",
+      "sha256": "d5289f982015c57e73901524006f4a6ece485bd0299dc6ebd366ab7cd64f6d7d",
+      "byte_size": 191089,
+      "disposition": "Inspected the illustration for 2014 cover. No inference concerning the contents of 1936."
+    },
+    {
+      "url": "https://media.chaldeanpatriarchate.com/2025/08/%D8%B1%D8%AA%D8%A8-%D8%A7%D9%84%D9%82%D8%AF%D8%A7%D8%B3-2020-1-751x1024.jpg",
+      "sha256": "ea8657994692617d7f4c9bf5e8bf4b45611460482940342ea4abc412b61c92a7",
+      "byte_size": 128170,
+      "disposition": "Inspected the illustration for 2020 cover. No inference concerning the contents of 1936."
+    },
+    {
+      "url": "https://chaldeanpatriarchate.com/2025/11/09/%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%B7%D8%A8%D8%B9-%D8%B1%D9%8F%D8%AA%D9%8E%D8%A8-%D8%A7%D9%84%D9%82%D8%AF%D9%91%D8%A7%D8%B3-%D8%A8%D8%AD%D8%B3%D8%A8-%D8%A7%D9%84%D8%B7%D9%82%D8%B3-%D8%A7%D9%84/",
+      "sha256": "ef668562bd9e8a361486271c6c712f056fede4d29f0de89d30de8457a439dccf",
+      "byte_size": 108886,
+      "disposition": "Discovery and control of the later reprint only. No new claims."
+    },
+    {
+      "url": "https://media.chaldeanpatriarchate.com/2025/11/%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D9%82%D8%AF%D8%A7%D8%B3-%D8%B7%D8%A8%D8%B9%D8%A9-%D8%AA1-2025.pdf",
+      "sha256": "3c9c805e7cc523ee01a852beb50098b11ea0d7b433413236579f6a72120db4fe",
+      "byte_size": 518866283,
+      "disposition": "Full later reprint retained for review. Excluded as a surrogate for either earlier edition. No new claims from its text."
+    },
+    {
+      "url": "https://www.marabrahamcc.org/documents/english-mass-2020.pdf",
+      "sha256": "35a29648e79b684069bc18b26b491c9d094127357667671cd1b0ebf4d02fbeed",
+      "byte_size": 1672570,
+      "disposition": "Separate English aid. Excluded from the Syriac comparisons."
+    },
+    {
+      "url": "https://thecmsindia.org/StaticFiles/docs/pdf/Chaldean-catholic-holy-mass-text-with-arabic-and-syriac.pdf",
+      "sha256": "5410579d4a7b974fc95cd6599adf84a4d542955ef8d89383f2c1915e89420a16",
+      "byte_size": 1961029,
+      "disposition": "The present CMSIndia download is a seven-page sample. Checked its first and last pages, superseded by the complete archive copy for comparison."
+    },
+    {
+      "url": "https://syriac-anaphoras.org/catalogue/pdf/macomber_2.pdf",
+      "sha256": "340c430f6238814326fd03206fa636cb8bf3ac1e71612b129a6514b3ec185ee2",
+      "byte_size": 27159,
+      "disposition": "Downloaded for discovery. No assertions depend on this summary."
+    },
+    {
+      "url": "https://www.liturgia.it/content/addaicongress/en/study/1Macomber.pdf",
+      "sha256": "3d70395b89d34471dc532ce166e181cec7ebbba83498e546537bc592c11c2606",
+      "byte_size": 1674955,
+      "disposition": "Inspected pp. 354–371 (PDF 11–19), sigla, notes, Syriac, apparatus and Latin. Identical by SHA-256 to the canonical PDF in the dossier."
+    },
+    {
+      "url": "https://www.liturgia.it/content/addaicongress/en/study/4Raes_fr.pdf",
+      "sha256": "9935772a92675918006640565971df15fc48c3393f81ac38cdbeee65057d57ea",
+      "byte_size": 1077879,
+      "disposition": "Discovery only. No claims from this paper."
+    },
+    {
+      "url": "https://www.liturgia.it/content/addaicongress/en/study/6Raes_ocp.pdf",
+      "sha256": "40cfdb7baa09600557e4b3cc0ebcaa9bb079f46164eb6eac35a73a994021bffe",
+      "byte_size": 582291,
+      "disposition": "Discovery only. No claims from this paper."
+    },
+    {
+      "url": "https://www.liturgia.it/content/addaicongress/en/study/5Jammo_en.pdf",
+      "sha256": "a93e2ccc86eeb61a98dc0c3702799f2370e54cfefcb2728c81d75a45d1797d15",
+      "byte_size": 1384844,
+      "disposition": "Discovery only. No new claims from this file."
+    },
+    {
+      "url": "https://archive.org/download/histoiredesconci112hefele/histoiredesconci112hefele.pdf",
+      "sha256": "1cd3111badcc8b3b82b57f79124e2d6dbb23ee82e6515b3748c65cc53b1a8c31",
+      "byte_size": 41278202,
+      "disposition": "Primary scan of secondary study. Inspected PDF 535 (p. 1023) and controlled the passage against the two separate page images. No claim of a Roman printer or approval."
+    },
+    {
+      "url": "https://archive.org/download/lamessacaldeadet00cath/lamessacaldeadet00cath.pdf",
+      "sha256": "dade1d23988bab34f450d3d9b228e61df6e73e151eb4281932fa8780d4a73b6a",
+      "byte_size": 3718118,
+      "disposition": "Whole file for the 1935 Italian publication. Only its title used for exclusion."
+    },
+    {
+      "url": "https://www.liturgia.it/content/addaicongress/studi/1Macomber.pdf",
+      "sha256": "3d70395b89d34471dc532ce166e181cec7ebbba83498e546537bc592c11c2606",
+      "byte_size": 1674955,
+      "disposition": "Canonical copy. Compare pp. 354, 356–357, 358–359, 360–361, 362–363, 364–365 and 366–367 with the second URL, byte-identical."
+    },
+    {
+      "url": "https://files.ecatholic.com/32718/documents/2022/8/03%20Arabic%20Mass%20-%202020%20-%20St%20Peters.pdf?t=1659997972000",
+      "sha256": "c14144d8df98aa3d075affcd841775a7fc95b434d86df12abd978ecfe7a6cb74",
+      "byte_size": 5237835,
+      "disposition": "Inspected the Sunday and feast order PDF 22–40, especially PDF 25–27, 29–37. The file is a digital witness. No retrojection from 2025."
+    },
+    {
+      "url": "https://digitale-sammlungen.ulb.uni-bonn.de/download/pdf/3058397",
+      "sha256": "dbc2a822e960ec581479e864968f6a4441dcf7ccf78fddd3fa28e89ef6a8abca",
+      "byte_size": 25095094,
+      "disposition": "Inspected PDF 97–96, 78–66, 59–45. Key printed pages 24, 28–31, 34–36, 43–44 and 49–50. Does not identify a surviving 1936 copy."
+    },
+    {
+      "url": "https://archive.org/download/bub_gb_PSttGL9Rf08C_2/bub_gb_PSttGL9Rf08C.pdf",
+      "sha256": "4d048b311c7f585e3824061d2d00727ad2e6e236f86ae6a876e4c36036348b5e",
+      "byte_size": 37928725,
+      "disposition": "Inspected PDF 328–347, including the folio-number series in headers.jpg. Key pages 337–335, 333–329. The earlier reference to PDF 339 is wrong. See corrections.md."
+    },
+    {
+      "url": "https://www.liturgia.it/content/addaicongress/en/bib/biblio2_en.pdf",
+      "sha256": "4031afd962dfd245529d82231ba40da00d0562bfaa870824f6b4756a6f2c2546",
+      "byte_size": 161376,
+      "disposition": "Inspected p. 1 no. 13 for Baghdad 1971. Does not supply a shelfmark or a list of omitted prayers."
+    },
+    {
+      "url": "https://archive.org/download/orientalia-christiana-periodica_1957_23/orientalia-christiana-periodica_1957_23.pdf",
+      "sha256": "22a6329b52b51b2463a7120dfda0fccabfb03b70493fbb8fac52f16690e48a86",
+      "byte_size": 28582176,
+      "disposition": "Read PDF 164 and 170 on images. Used for the place of the consecration and the exact scope of the report on 1936 and current diocesan use."
+    },
+    {
+      "url": "https://archive.org/download/chaldeancatholicholymasstextwitharabicandsyriac/Chaldean-catholic-holy-mass-text-with-arabic-and-syriac.pdf",
+      "sha256": "befa5cd5e70763c6e86286791c2c57067961db86eb1dc2b2f7f60a731e44cbdf",
+      "byte_size": 2865880,
+      "disposition": "The complete 35-page file matches the 22 October 2026 acquisition by size and full hash. Inspected title, p. 2, p. 8 and pp. 19–35, including blessing alternatives through the last page."
+    },
+    {
+      "url": "https://news.assyrianchurch.org/wp-content/uploads/2020/04/The_Pearl_of_Great_Price_the_Assyrian_An.pdf",
+      "sha256": "18f3dc50c3f62257648e40aa3dd1ab563a1a7aa95a5de17a47941b41a9302319",
+      "byte_size": 238568,
+      "disposition": "Checked p. 20 n. 48 against the 2014 trial book pp. 22–25. Different position of the narrative acknowledged, exact reform edition remains to be established."
+    },
+    {
+      "url": "https://chaldeanpatriarchate.com/2025/08/10/%D8%B3%D8%A4%D8%A7%D9%84-%D9%88%D8%AC%D9%88%D8%A7%D8%A8/",
+      "sha256": "e2edc3f7348f4d6ebbf7e3df4de89f6f0d1df4fd69d4900a3661a3899bd9ef2b",
+      "byte_size": 103874,
+      "disposition": "Checked synodal period 2014–2019 in Arabic alongside book images. No exact implementation date inferred."
+    }
+  ],
+  "dispositions": [
+    "Do not count search snippets or the project site as evidentiary witnesses. Maḥmūd 91 places the title beside 1901, both 96 pp. The 223-page bilingual title is separate. De Clercq p. 1023 locates making a revision in Rome, Delly p. 170 explicitly locates reprinting at Mosul. Macomber p. 356 identifies the title, place and pp. 24–36 of both. None substitutes for the original 1936 imprint and contents.",
+    "The project catalogue links Najm al-Mashriq T/404/66 with 1971 and T/404/60 with 1961. No new external verification of those shelfmarks or attribution to 1936.",
+    "The 1767 sequence goes from p. 280 (PDF 338) to p. 289 (PDF 329). The 1901 institution at PDF 72–71 differs in position. Check the exact line after the teaching clause on PDF 333 of Rome and PDF 67 of Mosul. Compare the notes and paired forms at Macomber lines 2, 27, 36, 44, 51–53.",
+    "The 2014 complete copy matches SHA-256 and size recorded in src/sources/inventories/eucharistic-research-reviews/eastern-gaps-batch5-2026-10-22.json. Distinguish the earlier seven-page sample downloaded today. Compare 2014 p. 21 to 2020 PDF 25, 2014 p. 22 to PDF 27, 2014 pp. 24–26 to PDF 30–33, 2014 pp. 26–27 to PDF 33–37. No Arabic-only additions projected onto Syriac."
+  ]
+}

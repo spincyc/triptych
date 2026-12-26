@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "prayers-armenian-1642-1858-2026-12-26",
+  "title": "Armenian Creed, anaphora, ministers’ responses and Gospel endings, 1642–1858",
+  "lane": "armenian-1642-1858",
+  "side": "eastern",
+  "checked_on": "2026-12-26",
+  "reviewed_on": "2026-12-26",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/armenian.json",
+  "coverage_rows": [
+    "armenian"
+  ],
+  "uses": [
+    {
+      "use": "Armenian Catholic Badarak",
+      "disposition": "Check Rome 1642 and 1677, the composite image sequence of A/711, Venice 1823 and Vienna 1858. Keep the readings of the celebrant and the ministers separate."
+    }
+  ],
+  "searches": [
+    "Armenian Catholic Pataragamadoyc 1642 1677 Rome printed Sacramentary liturgy text anaphora 1823 1858 armenian missal Rome pdf",
+    "Armenian Catholic liturgy Filioque 1677 Armenian Catholic missals epiclesis Rome 1642 1677 Armenian anaphora critical history texts",
+    "site:haygirk.nla.am 1858 Խորհրդատետր Վենետիկ Պատարագին",
+    "site:haygirk.nla.am 1823 Խորհրդատետր Վենետիկ Պատարագին 1677",
+    "site:haygirk.nla.am 1642 Հռոմ Պատարագին Խորհրդատետր",
+    "John 21:19 Peter death 21:20 beloved site:bible.usccb.org"
+  ],
+  "versions": [
+    {
+      "id": "armenian-eucharistic-stages:ordo1642-state",
+      "label": "Roman edition with Western-form Creed",
+      "date_label": "Rome, 1642",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Կարգեալ սուրբ խորհուրդ պատարագի հայոց / Ordo divinae missae Armenorum, Rome 1642",
+      "witness_ids": [
+        "eastern:arm-1642-ordo"
+      ],
+      "text_binding": "native-book:armenian-1642-badarak-anaphora"
+    },
+    {
+      "id": "armenian-eucharistic-stages:rome1677-state",
+      "label": "Complementary Roman Armenian service books",
+      "date_label": "Rome, 1677",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Խորհրդատետր պատարագին հայոց / Lyturgia Armena (20 pp.) + Սպասաւորութիւն պատարագի / Ministerium Missae (30 pp.)",
+      "witness_ids": [
+        "eastern:arm-1677-liturgia",
+        "eastern:arm-1677-ministerium"
+      ],
+      "text_binding": "native-book:armenian-1677-badarak-anaphora"
+    },
+    {
+      "id": "armenian-eucharistic-stages:venice1823-state",
+      "label": "Enlarged printing that follows the Roman edition of 1677",
+      "date_label": "Venice, 1823: publication",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Խորհրդատետր սրբոյ Պատարագին, Venice: San Lazzaro, 1823, Michigan 80-page copy",
+      "witness_ids": [
+        "eastern:arm-1823"
+      ],
+      "text_binding": "native-book:armenian-1823-badarak-anaphora"
+    },
+    {
+      "id": "armenian-eucharistic-stages:vienna1858-state",
+      "label": "Khorhrdatetr of the Mekhitarists of Vienna, 1858, following the Roman edition",
+      "date_label": "Vienna, 1858: publication",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Խորհրդատետր սրբոյ Պատարագին ... ըստ օրինակին տպելոյ ի Հռոմ (Vienna: Mekhitarist monastery, 1858); arar.sci.am copy",
+      "witness_ids": [
+        "eastern:armenian-vienna1858"
+      ]
+    }
+  ],
+  "review_files": {
+    "packet_sha256": "e56aa7ff33df0ac6d7fb1b46ce30941b3ad4ae879c11739b9d52545648c6cca5",
+    "cold_review_sha256": "243058ff603df2145c754cba26c404f52b4a7c3c4d315a4c5a5438e52e02e972"
+  },
+  "independent_review": "The independent list of six units in each of three transcriptions matched the inspected openings. The comparison with the second booklet accounts for A/711 pp. 7–19. There is no evidence here for a resetting of those pages. The Venice reading ends at John 21:19. The Creed and Gospel comparisons stand on their own page evidence outside the six anaphora units.",
+  "placements": [
+    {
+      "transition": "armenian-eucharistic-stages:creed1642-1677",
+      "evidence_level": "text-collated",
+      "change_count": 1,
+      "parts": {
+        "creed": 1
+      }
+    },
+    {
+      "transition": "armenian-eucharistic-stages:anaphora1642-1677",
+      "evidence_level": "text-collated",
+      "change_count": 14,
+      "parts": {
+        "dialogue": 1,
+        "thanksgiving": 1,
+        "sanctus": 1,
+        "institution": 5,
+        "remembrance": 2,
+        "epiclesis": 4
+      }
+    },
+    {
+      "transition": "armenian-eucharistic-stages:rome1677-venice1823-reception",
+      "evidence_level": "text-collated",
+      "change_count": 2,
+      "parts": {
+        "last": 2
+      }
+    },
+    {
+      "transition": "armenian-eucharistic-stages:anaphora1677-1823",
+      "evidence_level": "text-collated",
+      "change_count": 5,
+      "parts": {
+        "dialogue": 1,
+        "sanctus": 1,
+        "institution": 1,
+        "remembrance": 1,
+        "epiclesis": 1
+      }
+    },
+    {
+      "transition": "armenian-eucharistic-stages:venice1823-to-vienna1858",
+      "evidence_level": "text-collated",
+      "change_count": 5,
+      "parts": {
+        "dialogue": 2,
+        "sanctus": 1,
+        "epiclesis": 1,
+        "last": 1
+      }
+    }
+  ],
+  "remaining_gaps": [
+    {
+      "id": "armenian-eucharistic-stages:gap-1642-ancestry",
+      "missing": "Which books the edition was made from, and the papers on how it was revised. Ohanjanyan's reference to 1646 (n. 121) gives the same pages for the Creed, 46–49, and the same review by Riccardus of 1636 and licence by Molino as the book of 1642. It very probably means this edition or a copy of it; no separate printing of 1646 has been found."
+    },
+    {
+      "id": "armenian-eucharistic-stages:gap-1823",
+      "missing": "A comparison of the rest of the service, including the intercessions and Communion, and of the Michigan printing with other forms of the book of 1823. Rome 1677 p. 8 and Venice 1823 p. 40 agree on before all ages, consubstantial and procession from the Father and the Son. The anaphora also shows changes. The Yerevan images from p. 7 match the Ministerium. The history of that assembly and the date of entry 104 of the bibliography remain open."
+    }
+  ],
+  "unexamined": [
+    "The physical assembly of A/711, the 1642–1677 exemplar, Vienna 1834 and fuller Vienna 1879 and 1904 witnesses need investigation.",
+    "No legal or theological motive inferred. No new text bindings, downloads in tracked files, textual ancestry or line of enforcement. Dates are printings only. Historical parentage remains unestablished for 1642 to 1677 and 1823 to 1858. The 1823 title establishes its declared edition level dependence alone.",
+    "No complete collation of whole books, propers, intercessions, Communion or later forms. Still need the other 1823 formats, bibliography entry 104 and 1879 Ordinary. The Yerevan images establish a change of booklets in the displayed sequence, without date or explanation."
+  ],
+  "storage": "Retain bibliographic metadata, image or page locators, findings and checksums here. New research copies and review packets are temporary. Previously registered sources and transcriptions retain their own storage and rights records. No new right to distribute images or texts is inferred.",
+  "acquisitions": [
+    {
+      "source_id": "armenian-eucharistic-stages:ordo1642",
+      "url": "https://books.google.com/books?id=ct5lAAAAcAAJ",
+      "sha256": "9faf9690874ce2797d0cf1e7344711dbf2e76da33082488e0685e881e2d5a8bc",
+      "loci": "PDF 5, 58–61 and 82–84,89–92,85–88 in printed order (title, Creed, pp. 70–80)",
+      "disposition": "Armenian opening through final petition including facing Latin at the paired description of the Son. Latin p. 75 labels the prayer to the Father Sacerdos so Armenian attribution was left open.",
+      "origin_url": "https://books.google.com/books?id=ct5lAAAAcAAJ",
+      "archive_member": "src/sources/works/armenian-church/ordo-divinae-missae-armenorum/editions/1642-rome-propaganda/artifacts/google-pdf-9faf9690/1642-google-pages.pdf",
+      "archive_sha256": "55f36035c5412493e6d9a84393af841d7be46f1a4d727f1df297032ed1636224",
+      "archive_url": "https://github.com/spincyc/triptych-artifacts/releases/download/evidence-2026-11-02-v1/triptych-binaries-0003-55f36035c5412493.tar"
+    },
+    {
+      "source_id": "armenian-eucharistic-stages:rome1677",
+      "url": "https://books.google.com/books?id=ZYYB9ymm0iAC",
+      "sha256": "5f0b9eb92edbc3b2028e72e5017158be1942d89603917e1c00feca490f4462bc",
+      "loci": "PDF 41–52, 54–57, 63–64, 67–96. Lyturgia pp. 1–8, 10–13, 19–20. Ministerium pp. 2–30, especially p. 12 (PDF 78)",
+      "disposition": "Lyturgia and Ministerium paired by booklet, page, column, chant and rubric. Closing direction on Lyturgia 20 right includes ending of John 1:14. Ministerium pp. 21–30 checked for layout only.",
+      "origin_url": "https://books.google.com/books?id=ZYYB9ymm0iAC",
+      "archive_member": "src/sources/works/armenian-church/armenian-eucharistic-books-bound-volume/editions/1677-rome-propaganda-bound-copy/artifacts/google-pdf-5f0b9eb9/1677-google-pages.pdf",
+      "archive_sha256": "aa01e3f95e43b871b18ea6937080b8c06bd2b026467ad520540795385360bd5f",
+      "archive_url": "https://github.com/spincyc/triptych-artifacts/releases/download/evidence-2026-11-02-v1/triptych-binaries-0002-aa01e3f95e43b871.tar"
+    },
+    {
+      "source_id": "armenian-eucharistic-stages:eap1677",
+      "url": "https://eap.bl.uk/archive-file/EAP180-1-1-12",
+      "sha256": "e3c221aa50bd46721be3cfe337c8f2b183a8ae4003bc78dd410019e1daa8fa12",
+      "loci": "EAP180/1/1/12 A/711 frames 2–18. Especially frame 6 left to right, frame 9 left, frames 12–13 and 18.",
+      "disposition": "Direct layout matches Lyturgia through p. 6 followed by Ministerium p. 7 through the concluding corrections. Same page sizes, layout and text at selected loci cannot date the assembly or establish physical provenance. Metadata only, CC BY-NC images excluded.",
+      "origin_url": "https://eap.bl.uk/archive-file/EAP180-1-1-12/manifest",
+      "archive_member": "src/sources/works/armenian-church/lyturgia-armena/editions/1677-rome-propaganda-19-page-setting/artifacts/eap-native-facsimile-e3c221aa/eap180-1-1-12-native-facsimile.pdf",
+      "archive_sha256": "55f36035c5412493e6d9a84393af841d7be46f1a4d727f1df297032ed1636224",
+      "archive_url": "https://github.com/spincyc/triptych-artifacts/releases/download/evidence-2026-11-02-v1/triptych-binaries-0003-55f36035c5412493.tar"
+    },
+    {
+      "source_id": "armenian-eucharistic-stages:venice1823",
+      "url": "https://books.google.com/books?id=r7gzAAAAMAAJ",
+      "sha256": "81812bd4c2895111788582de47144fabb2500f9f923b22bb441274cbee7a8bb6",
+      "loci": "PDF 5,44–45,50–57,72–75 (title, pp. 40–41,46–53,68–71)",
+      "disposition": "Title cites Rome 1677. Direct comparison includes prayer after Sanctus, vocal direction on p. 53, conclusion ending at John 21:19 on p. 70.",
+      "origin_url": "https://books.google.com/books?id=r7gzAAAAMAAJ",
+      "archive_member": "src/sources/works/armenian-church/lyturgia-armena/editions/1823-venice-san-lazzaro/artifacts/google-pdf-81812bd4/1823-google-pages.pdf",
+      "archive_sha256": "55f36035c5412493e6d9a84393af841d7be46f1a4d727f1df297032ed1636224",
+      "archive_url": "https://github.com/spincyc/triptych-artifacts/releases/download/evidence-2026-11-02-v1/triptych-binaries-0003-55f36035c5412493.tar"
+    },
+    {
+      "source_id": "armenian-eucharistic-stages:vienna1858-scan",
+      "url": "https://arar.sci.am/dlibra/publication/292692/edition/268727",
+      "sha256": "35f6e0a284208deb3602bd9791180e4f178a98a3f1cdc13d56d0e64583c05d53",
+      "loci": "PDF 3,33–34,38–44,55–58 (title, pp. 31–32,36–42,53–[56])",
+      "disposition": "Rome without a year. Full Sanctus in celebrant’s order, repeated blessings and audible closing petition. Short cue from John 1:1. No text import.",
+      "origin_url": "https://arar.sci.am/Content/268727/xorhrdatetr1858.pdf",
+      "metadata_sha256": "653b9dd0568d2da3fe38658443ab11dcc11834839bb4278c22f975f26f8b4ce9"
+    },
+    {
+      "source_id": "armenian-eucharistic-stages:ohanjanyan2020",
+      "url": "https://societyforarmenianstudies.com/wp-content/uploads/2025/05/JSAS-Vol-27-1.pdf",
+      "sha256": "a9adb10569fad65ba1ff88a5a9c498ae881e1a1a892c93e4eae0a76914875953",
+      "loci": "p. 39 (PDF 43), notes 119–121",
+      "disposition": "Scholarly check of Creed distinction and earlier date discrepancy only. No proof of a separate 1646 edition. Modern publication, no text reproduced."
+    }
+  ],
+  "additional_catalogue_checks": [
+    "https://bible.usccb.org/bible/john/1 verse 14, and https://bible.usccb.org/bible/john/21 verses 15–22 via indexed result, for verse boundaries only. The 1823 reading ends after the death prediction and first invitation to follow. No exchange concerning another disciple.",
+    "https://www.loc.gov/exhibits/armenian-literary-tradition/exhibition-items.html provides context only. No equation of another 1823 copy with the Michigan exemplar.",
+    "https://haygirk.nla.am/cgi-bin/koha/opac-detail.pl?biblionumber=117998 is a 1832 bilingual lead, not one of the requested witnesses. An 1862 English translation is also outside this comparison."
+  ]
+}

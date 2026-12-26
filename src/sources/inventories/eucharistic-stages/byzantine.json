@@ -9,14 +9,14 @@
       "label": "Early Greek euchologia in manuscript",
       "family": "Byzantine",
       "scope": "Greek manuscripts that matter for later Byzantine history",
-      "coverage_note": "One manuscript, identified from a catalogue; no unbroken line leads from it to the Roman Greek editions."
+      "coverage_note": "Selected prayers of Chrysostom in Barberini gr. 336 have been checked on the Vatican images and against Brightman’s edition. The intervening Greek manuscripts remain to be compared."
     },
     {
       "id": "byzantine-roman-greek",
       "label": "Roman Greek Euchologion",
       "family": "Byzantine",
-      "scope": "Greek books corrected and issued under Roman authority",
-      "coverage_note": "All the images offered of the Greek books of 1738, 1754 and 1873 are at hand; the leaves of the prefaces and of the intercessions were compared. No unbroken line from the Middle Ages is shown, and the whole books were not compared."
+      "scope": "Greek liturgical books printed at Rome and a collection attributed to Rome",
+      "coverage_note": "The comparison follows selected prayers of Chrysostom from preparation to dismissal. The anaphora can be read in ten parts in each of three printings. The books do not establish which exemplar each printer followed or how widely the services were celebrated."
     },
     {
       "id": "byzantine-early-slavonic-mixed",
@@ -49,7 +49,27 @@
       "inspection": "Directly fetched HTML; contents/date/provenance and Basil/Chrysostom folio entries read.",
       "checked_on": "2026-10-16",
       "status": "inspected",
-      "limitations": "A catalogue was read; the text of the manuscript was not compared."
+      "limitations": "The catalogue supplies the date, provenance and contents. The Vatican images are cited separately for the words of the prayers."
+    },
+    {
+      "id": "byzantine-stages:barberini-images",
+      "title": "Biblioteca Apostolica Vaticana, Barb.gr.336, Greek euchologion",
+      "url": "https://digi.vatlib.it/view/MSS_Barb.gr.336",
+      "kind": "primary-book",
+      "inspection": "Inspected the Greek manuscript on Vatican Library images, ff. 23r–37v (images 0051–0080). Compared selected prayers with Brightman’s Chrysostom text, including the response after the offering on f. 31v and the short blessing on f. 34v.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The folio references follow the Vatican viewer. Older page numbers on ff. 35–36 run out of order. Abbreviated responses and directions leave open what was said or sung. No manuscript images are reproduced here."
+    },
+    {
+      "id": "byzantine-stages:brightman-barberini",
+      "title": "F. E. Brightman, Liturgies Eastern and Western, I, Oxford, 1896, Byzantine Rite",
+      "url": "https://archive.org/download/b29353233/b29353233.pdf",
+      "kind": "critical-edition",
+      "inspection": "Read the title, editorial practice on p. ci, source key on p. 308 and the Chrysostom passages on pp. 309–344 against the Vatican images. PDF pp. 415–450 correspond to printed pp. 309–344. SHA-256 254f7d21b44436bdbac565b6f932d9e38d6ef8a062d9a8d944957e1a5d607ef0.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "Brightman sets Basil beside Chrysostom. The comparison follows the Chrysostom column, shared lines and the readings marked for Chrysostom. The editor sometimes expands cues. The linked text is an excerpt from this edition, so the images control claims about what the scribe wrote."
     },
     {
       "id": "byzantine-stages:miklas",
@@ -186,7 +206,7 @@
       "title": "Ἀκολουθίαι τῶν ἀνωνύμων, 1738",
       "url": "https://books.google.com/books?id=9M7HYcUH61oC",
       "kind": "primary-book",
-      "inspection": "All 202 offered images acquired and hashed in a retained ZIP, with an independently pixel-verified PDF derivative. Exact provider roster retained separately. Title and named bounded liturgical loci inspected in Greek. Edition: edition.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda; PDF: artifact.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda.google-pdf-eeef890f; SHA-256 eeef890f56167d39bc77604028f2f5032048aa75c2d0c69a083a0548fd705bab.",
+      "inspection": "All 202 offered images acquired and hashed in a retained ZIP, with an independently pixel-verified PDF derivative. Exact provider roster retained separately. Title and named bounded liturgical loci inspected in Greek. Edition: edition.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda; PDF: artifact.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda.google-pdf-eeef890f; SHA-256 eeef890f56167d39bc77604028f2f5032048aa75c2d0c69a083a0548fd705bab. On 26 December 2026 the comparison also checked the first pagination, pp. 1–44 (PP7–PP50), through the end of Chrysostom.",
       "checked_on": "2026-10-17",
       "status": "inspected",
       "limitations": "All the images offered are at hand; it is not known whether the volume itself is complete, and the whole text was not checked. There is no machine-read text or full transcription, and it is not said which book it was made from. Rome and Propaganda are named only in brackets in the imprint of the BnF catalogue, not in the title. The catalogue gives 128+100 pages, which does not agree with the copy shown."
@@ -196,17 +216,17 @@
       "title": "Εὐχολόγιον, Rome, 1754",
       "url": "https://books.google.com/books?id=B9BRAAAAcAAJ",
       "kind": "primary-book",
-      "inspection": "All 488 offered images acquired and hashed in a retained ZIP, with an independently pixel-verified PDF derivative. Exact provider roster retained separately. Title and named bounded liturgical loci inspected in Greek. Edition: edition.holy-see.euchologion.1754-rome-propaganda; PDF: artifact.holy-see.euchologion.1754-rome-propaganda.google-pdf-32071a7a; SHA-256 32071a7ac54a13a1ac24a0c6c101b5b523dbd0fe0ef5511649916c260038340d.",
+      "inspection": "All 488 offered images acquired and hashed in a retained ZIP, with an independently pixel-verified PDF derivative. Exact provider roster retained separately. Title and named bounded liturgical loci inspected in Greek. Edition: edition.holy-see.euchologion.1754-rome-propaganda; PDF: artifact.holy-see.euchologion.1754-rome-propaganda.google-pdf-32071a7a; SHA-256 32071a7ac54a13a1ac24a0c6c101b5b523dbd0fe0ef5511649916c260038340d. On 26 December 2026 the comparison also checked pp. 49–63 (PA49–PA63), from the kiss of peace to the end of Chrysostom.",
       "checked_on": "2026-10-17",
       "status": "inspected",
-      "limitations": "All the images offered are at hand; it is not known whether the volume itself is complete, and the whole text was not checked. There is no machine-read text or full transcription, and it is not said which book it was made from."
+      "limitations": "All the images offered are at hand; it is not known whether the volume itself is complete, and the whole text was not checked. There is no machine-read text or full transcription, and it is not said which book it was made from. On p. 53 the abbreviated pronouns in the petition for an individual who has died admit conflicting expansions in the transcriptions. No change of gender is inferred."
     },
     {
       "id": "byzantine-stages:greek-book-1873",
       "title": "Εὐχολόγιον τὸ μέγα, Rome, 1873",
       "url": "https://books.google.com/books?id=m2TsEVn4SzcC",
       "kind": "primary-book",
-      "inspection": "All 596 offered images acquired and hashed in a retained ZIP, with an independently pixel-verified PDF derivative. Exact provider roster retained separately. Title and named bounded liturgical loci inspected in Greek. Edition: edition.holy-see.euchologion.1873-rome-propaganda; PDF: artifact.holy-see.euchologion.1873-rome-propaganda.google-pdf-50c485b5; SHA-256 50c485b5fd723a0bdc894dcfb8e587cab666bd8724f51b0c0ae3f57cd33b2323.",
+      "inspection": "All 596 offered images acquired and hashed in a retained ZIP, with an independently pixel-verified PDF derivative. Exact provider roster retained separately. Title and named bounded liturgical loci inspected in Greek. Edition: edition.holy-see.euchologion.1873-rome-propaganda; PDF: artifact.holy-see.euchologion.1873-rome-propaganda.google-pdf-50c485b5; SHA-256 50c485b5fd723a0bdc894dcfb8e587cab666bd8724f51b0c0ae3f57cd33b2323. On 26 December 2026 the comparison also checked selected opening prayers and pp. 61–78 (PA61–PA78), through the end of Chrysostom.",
       "checked_on": "2026-10-17",
       "status": "inspected",
       "limitations": "All the images offered are at hand; it is not known whether the volume itself is complete, and the whole text was not checked. There is no machine-read text or full transcription, and it is not said which book it was made from."
@@ -352,7 +372,7 @@
       "end_year": 800,
       "date_kind": "attestation",
       "status": "documented",
-      "scope": "Identified manuscript contents, not a reconstructed complete medieval rite",
+      "scope": "Catalogued liturgies of Basil and Chrysostom, with selected prayers of Chrysostom checked from preparation through Communion",
       "components": [
         "ordinary",
         "anaphoras",
@@ -364,16 +384,26 @@
         "eastern:byz-brightman1896-chrysostom"
       ],
       "witness_label": "Vatican, Barberini gr. 336",
-      "summary": "Basil ff. 1–22v and Chrysostom ff. 23–43v; Basil has a catalogued lacuna.",
+      "summary": "Pinakes lists Basil on ff. 1–22v with a lacuna and Chrysostom on ff. 23–43v. The latter opens with a prayer to the spotless Lamb. The anaphora gives separate petitions for the change of the bread and of the cup and places the city before the archbishop.",
       "text_coverage": "partial",
       "evidence": [
         {
           "source_id": "byzantine-stages:pinakes",
           "locus": "Contents unit 0; witnesses CPG 2905 and 4686",
           "claim": "Dated s.08(2/2), copied in Calabria; identified Eucharistic sections."
+        },
+        {
+          "source_id": "byzantine-stages:barberini-images",
+          "locus": "Ff. 23r–26r, 27r–35v, especially 31v–32r, 34r–v",
+          "claim": "The prayer at the preparation, the change of each gift, the order of the intercessions and the abbreviated blessing can be read on the leaves."
+        },
+        {
+          "source_id": "byzantine-stages:brightman-barberini",
+          "locus": "P. ci, p. 308 no. 1 and pp. 309, 312–317, 319, 321–323, 327–333, 335–337, 341–342",
+          "claim": "The edition identifies the manuscript under its older shelfmark and prints the two liturgies in parallel. The blessing on p. 337 extends beyond the words on f. 34v."
         }
       ],
-      "limitations": "The date of the copy is not the date when the text was composed. No book before or after it is named.",
+      "limitations": "The date belongs to this copy. The linked text follows Brightman’s edition of the anaphora. On f. 34v the scribe goes from the name of Jesus Christ to the deacon’s next cue. The ending of the blessing and the reply on Brightman p. 337 cannot be read back into that space.",
       "reception": "An old Greek book; that Catholics later received this exact text is not established.",
       "text_binding": "native-book:byzantine-barberini-336-brightman-1896-chrysostom-anaphora"
     },
@@ -388,7 +418,7 @@
       "date_label": "1754 publication, described in 1756 act",
       "start_year": 1754,
       "end_year": 1754,
-      "scope": "Original Greek preliminary instructions, Chrysostom epiclesis approach and intercession",
+      "scope": "Prefatory directions and selected prayers of Chrysostom from the kiss of peace through the dismissal",
       "components": [
         "rubrics",
         "ordinary",
@@ -414,9 +444,14 @@
           "source_id": "byzantine-stages:greek-book-1754",
           "locus": "Printed p. 52, provider PA52 (PDF p. 68)",
           "claim": "After the ekphonesis Τὰ σὰ ἐκ τῶν σῶν the printing passes directly to the priest's prayer; the Third Hour troparion appears only with its opening words inside the deacon's rubric."
+        },
+        {
+          "source_id": "byzantine-stages:greek-book-1754",
+          "locus": "Printed pp. 49–55 (PA49–PA55) and 56–63 (PA56–PA63)",
+          "claim": "The book keeps the two choir Amens at the institution and the named petitions. The Lord’s Prayer, canticle of Simeon and hymn of Chrysostom are given by their openings here."
         }
       ],
-      "limitations": "Only short Greek passages and certain images were compared. It is not said that the naming of the pope and the choir's hymn began in these years. The complete book was not compared with those before and after it.",
+      "limitations": "The comparison concerns selected prayers and directions. On p. 53 the printed abbreviations in the individual petition for rest are disputed. The comparison uses the position of the petitions and leaves the expansion open. The printing alone cannot date the introduction of a commemoration or a chant.",
       "text_binding": "native-book:byzantine-1754-chrysostom-anaphora"
     },
     {
@@ -913,13 +948,13 @@
       "date_kind": "publication",
       "status": "documented",
       "text_coverage": "partial",
-      "reception": "A Roman Greek edition; that every Catholic Greek community in fact used it is not established.",
+      "reception": "The catalogue attributes the printing to Rome and Propaganda Fide. The title supplies the date. Neither identifies the communities that used this copy.",
       "id": "byzantine-stages:greek1738",
       "label": "Greek service collection with three Byzantine liturgies",
       "date_label": "April 1738 printing; Roman imprint attributed by catalogue",
       "start_year": 1738,
       "end_year": 1738,
-      "scope": "The title and where each service begins and ends in the Greek copy",
+      "scope": "Contents of the collection and selected prayers of Chrysostom from the preparation through the dismissal",
       "components": [
         "ordinary",
         "anaphoras",
@@ -929,12 +964,22 @@
         "eastern:byz-greek-1738"
       ],
       "witness_label": "Ἀκολουθίαι τῶν ἀνωνύμων, 1738",
-      "summary": "The title names the liturgies of Chrysostom, Basil and the Presanctified gifts. All the images offered of a Greek copy are at hand.",
+      "summary": "The book contains Chrysostom, Basil and the Presanctified gifts. In Chrysostom the prayer at the preparation names the heavenly bread. The choir answers Amen after the words over each gift. The priest can name the living and the dead, and a note already requires communion with Old Rome for the hierarch named.",
       "evidence": [
         {
           "source_id": "byzantine-stages:greek-book-1738",
           "locus": "Title PP5; diataxis PP7; Presanctified ending PP97–PP98; second pagination PP99–PP198",
           "claim": "The Greek title and the beginning and end of each service were read; the title prints April 1738."
+        },
+        {
+          "source_id": "byzantine-stages:greek-book-1738",
+          "locus": "First pagination, pp. 11, 13, 17–20, 22–26, 28–29 (PP17, PP19, PP23–PP26, PP28–PP32, PP34–PP35)",
+          "claim": "The book gives the preparation prayer under the Chrysostom heading and prints the entrance, Trisagion, Gospel and Cherubic Hymn prayers."
+        },
+        {
+          "source_id": "byzantine-stages:greek-book-1738",
+          "locus": "First pagination, pp. 30–36 (PP36–PP42) and 37–44 (PP43–PP50)",
+          "claim": "The two Amens on p. 32, named petitions on p. 34 and condition on p. 35 precede the Communion rites. The thanksgiving stands before the people’s invitation on p. 42."
         }
       ],
       "limitations": "Rome and Propaganda Fide are catalogue attributions. Physical completeness, the catalogue 128+100 extent and a direct relationship to the 1754 Euchologion are unresolved.",
@@ -951,7 +996,7 @@
       "date_label": "1873 publication",
       "start_year": 1873,
       "end_year": 1873,
-      "scope": "Original Greek preliminary instructions, Chrysostom epiclesis approach and intercession",
+      "scope": "Prefatory directions, selected preparatory prayers and the order of Chrysostom from the kiss of peace through the dismissal",
       "components": [
         "rubrics",
         "ordinary",
@@ -972,6 +1017,11 @@
           "source_id": "byzantine-stages:greek-book-1873",
           "locus": "Printed p. 64, provider PA64 (PDF p. 71)",
           "claim": "A Χορός rubric prints Σὲ ὑμνοῦμεν after the ekphonesis, and the Third Hour troparion and its verses are printed in full."
+        },
+        {
+          "source_id": "byzantine-stages:greek-book-1873",
+          "locus": "Printed pp. 29, 45, 48, 61–63, 67–78 (PA29, PA45, PA48, PA61–PA63, PA67–PA78)",
+          "claim": "The choir has replies at the greeting, the Sanctus, the intercessions, the blessing, Communion and departure. The book also gives the canticle and hymn as the priest takes off his vestments."
         }
       ],
       "limitations": "This notes what the book prints. It is not the first use of the hymn, nor proof of a new anaphora. The whole book was not compared, and it is not established which book it was set from.",
@@ -1777,16 +1827,529 @@
       "historical_parentage": "established"
     },
     {
+      "id": "byzantine-stages:barberini-to-greek1738-chrysostom",
+      "from_stage": "byzantine-stages:barberini",
+      "to_stage": "byzantine-stages:greek1738",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "At the preparation, Little Entrance and Trisagion, the 1738 Chrysostom has prayers with parallels in the manuscript’s Basil liturgy. Within the anaphora the two witnesses differ in the thanksgiving, the words over the gifts and the order of intercession.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "At the preparation the priest asks the spotless Lamb to look upon the bread and the cup and make them his Body and Blood.",
+          "after": "The prayer addresses God who sent Christ as bread from heaven. It asks him to bless the offering, receive it at his heavenly altar and remember those who offered it and those for whom they offered it.",
+          "locus_before": "Barb.gr.336, f. 23r, Brightman p. 309",
+          "locus_after": "1738 first pagination pp. 11, 13 (PP17, PP19)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 23r",
+              "claim": "The first prayer names the Lamb, the bread and the cup before the entrance prayer."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1738",
+              "locus": "1738 first pagination pp. 11, 13 (PP17, PP19)",
+              "claim": "The direction on p. 11 points to the prayer printed under Chrysostom on p. 13."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "In the Chrysostom section the entrance prayer begins on the same leaf as the prayer at the preparation, immediately after its ending.",
+          "after": "Between these prayers the book gives the opening blessing, litany and prayers for three antiphons. The third asks God to fulfil the petitions of those praying together.",
+          "locus_before": "Barb.gr.336, f. 23r, Brightman pp. 309–312",
+          "locus_after": "1738 first pagination pp. 13–17 (PP19–PP23)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 23r",
+              "claim": "The placement of the entrance heading fixes the boundary of the first prayer."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1738",
+              "locus": "1738 first pagination pp. 13–17 (PP19–PP23)",
+              "claim": "Three numbered antiphon prayers lead into the entrance with the Gospel."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The priest asks the Creator to receive the approaching Church, meet each person’s need, lead all to perfection and make them worthy of his kingdom.",
+          "after": "The priest recalls the ranks of angels and archangels and asks that holy angels enter, serve and glorify God with those entering.",
+          "locus_before": "Barb.gr.336, f. 23r–v, Brightman p. 312",
+          "locus_after": "1738 first pagination p. 17 (PP23)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 23r–v",
+              "claim": "The entrance prayer asks for the good of the Church and each person."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1738",
+              "locus": "1738 first pagination p. 17 (PP23)",
+              "claim": "The prayer at the entrance with the Gospel asks for the ministry of the angels."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The prayer recounts the praise of the four-formed creatures, angels, cherubim and seraphim. It asks God to accept the hymn of the people and send down mercy.",
+          "after": "The prayer also asks God to accept the hymn. It recalls creation in God’s image and the gift of repentance, then asks forgiveness for voluntary and involuntary sins and the sanctification of souls and bodies.",
+          "locus_before": "Barb.gr.336, ff. 23v–25r, Brightman pp. 313–314",
+          "locus_after": "1738 first pagination pp. 18–19 (PP24–PP25)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, ff. 23v–25r",
+              "claim": "The repeated addresses to the holy God culminate in the petition for mercy."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1738",
+              "locus": "1738 first pagination pp. 18–19 (PP24–PP25)",
+              "claim": "The petition for pardon stands between the hymn and the request for sanctification."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The prayer at the seat is followed on the leaf by the prayer of fervent supplication. The manuscript gives no separate prayer before the Gospel between the two.",
+          "after": "The book places the Epistle, Alleluia, the priest’s prayer for understanding, the Gospel and the opening of the litany between the corresponding prayers.",
+          "locus_before": "Barb.gr.336, f. 25r, Brightman pp. 314–315",
+          "locus_after": "1738 first pagination pp. 19–22 (PP25–PP28)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 25r",
+              "claim": "The two successive headings locate the interval. Brightman distinguishes supplementary directions for the readings."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1738",
+              "locus": "1738 first pagination pp. 19–22 (PP25–PP28)",
+              "claim": "The prayer before the Gospel starts on p. 20, between the prayer at the seat and the fervent supplication."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "After the second prayer of the faithful comes the prayer over the gifts, headed for the time when they have been set down and the people have finished the hymn.",
+          "after": "A prayer for the priest himself stands between these two prayers. The priest asks Christ to cleanse him and enable him to serve at the holy table as the Cherubic Hymn is sung.",
+          "locus_before": "Barb.gr.336, ff. 27v–28r, Brightman pp. 317–319",
+          "locus_after": "1738 first pagination pp. 25–28 (PP31–PP34)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, ff. 27v–28r",
+              "claim": "The heading on f. 28r refers to the end of the hymn. Brightman prints the prayer during the hymn under Basil on p. 318."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1738",
+              "locus": "1738 first pagination pp. 25–28 (PP31–PP34)",
+              "claim": "The priest’s quiet prayer on pp. 25–26 precedes the entrance. The prayer after the gifts are set down begins on p. 28."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The deacon’s short call to stand is followed by the people’s reply. The priest’s greeting ends with all of you. The manuscript gives a reply after the invitation to lift up the heart.",
+          "after": "The deacon calls for reverence and an offering in peace. The greeting ends with all of us. The invitation to lift up the heart runs directly into the invitation to give thanks.",
+          "locus_before": "Barb.gr.336, ff. 28v–29r, Brightman p. 321",
+          "locus_after": "1738 first pagination p. 30 (PP36)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, ff. 28v–29r",
+              "claim": "The greeting and responses are legible above the damaged area on f. 29r."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1738",
+              "locus": "1738 first pagination p. 30 (PP36)",
+              "claim": "The directions for the veil and fan lead into the greeting and the two consecutive invitations."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "After thanking God for benefits known and unknown, the priest asks him to deign to accept this service from our hands.",
+          "after": "The priest gives thanks for the service God has deigned to accept from our hands.",
+          "locus_before": "Barb.gr.336, f. 30r, Brightman p. 322",
+          "locus_after": "1738 first pagination p. 31 (PP37)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 30r",
+              "claim": "The prayer for acceptance uses the imperative before the reference to the angels."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1738",
+              "locus": "1738 first pagination p. 31 (PP37)",
+              "claim": "The corresponding verb looks back on acceptance already granted."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The cue for the hymn of victory stops at the word for singing. The next direction is for the priest to pray quietly.",
+          "after": "The introduction continues with calling, crying out and saying. The deacon takes up the asterisk, makes the sign of the cross over the disk, kisses the asterisk and puts it aside before the next prayer.",
+          "locus_before": "Barb.gr.336, f. 30r, Brightman p. 323",
+          "locus_after": "1738 first pagination p. 31 (PP37)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 30r",
+              "claim": "The priest’s next prayer follows the short introduction on the same leaf."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1738",
+              "locus": "1738 first pagination p. 31 (PP37)",
+              "claim": "The red direction for the asterisk stands between the introduction and the next prayer."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The narrative moves from the night on which Christ gave himself to his taking bread, giving thanks, blessing and breaking it.",
+          "after": "The narrative begins with Christ being handed over, then explains his self-giving for the life of the world. It includes sanctifying the bread after blessing it.",
+          "locus_before": "Barb.gr.336, f. 30v, Brightman pp. 327–328",
+          "locus_after": "1738 first pagination p. 31 (PP37)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 30v",
+              "claim": "The self-giving clause immediately precedes the taking of bread."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1738",
+              "locus": "1738 first pagination p. 31 (PP37)",
+              "claim": "The passive and active forms follow one another before Christ takes the bread."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The words over the bread stop at “for you” and pass directly to the cup. The scribe records the people’s Amen after the cup.",
+          "after": "The words over the bread continue with its breaking for the forgiveness of sins. The printer assigns an Amen to the choir after each of the two sayings.",
+          "locus_before": "Barb.gr.336, f. 31r, Brightman p. 328",
+          "locus_after": "1738 first pagination p. 32 (PP38)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 31r",
+              "claim": "The transition from bread to cup and the response after the cup are visible together."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1738",
+              "locus": "1738 first pagination p. 32 (PP38)",
+              "claim": "A choir label and response follow each saying."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "After recalling the saving events through the second coming, the priest uses a participle for the act of offering God his own gifts.",
+          "after": "The recollection covers the same events. The priest uses a finite verb in the first person plural for the offering.",
+          "locus_before": "Barb.gr.336, f. 31r–v, Brightman pp. 328–329",
+          "locus_after": "1738 first pagination p. 32 (PP38)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 31r–v",
+              "claim": "The offering on f. 31v has the participial ending."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1738",
+              "locus": "1738 first pagination p. 32 (PP38)",
+              "claim": "The proclamation before the next prayer uses the verb for “we offer”."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The invocation of the Spirit upon the worshippers and gifts leads immediately to the direction for the priest to rise and make the sign of the cross.",
+          "after": "The deacon sets down the fan. Both ministers bow three times, with cues for the Third Hour prayer and verses, before the deacon points to the bread.",
+          "locus_before": "Barb.gr.336, ff. 31v–32r, Brightman pp. 329–330",
+          "locus_after": "1738 first pagination pp. 32–33 (PP38–PP39)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, ff. 31v–32r",
+              "claim": "The end of f. 31v joins the invocation to the priest’s action."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1738",
+              "locus": "1738 first pagination pp. 32–33 (PP38–PP39)",
+              "claim": "The directions run over the page break and end with the deacon’s request to bless the bread."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The prayer for the bread and the prayer for the cup each end with the words about change by the Holy Spirit and an Amen.",
+          "after": "The deacon answers Amen after the bread and again after the cup. He asks for a blessing of both gifts together. The priest then says the words about change by the Holy Spirit, and the deacon answers Amen three times.",
+          "locus_before": "Barb.gr.336, f. 32r, Brightman p. 330",
+          "locus_after": "1738 first pagination p. 33 (PP39)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 32r",
+              "claim": "The two parallel clauses each include the change and its Amen."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1738",
+              "locus": "1738 first pagination p. 33 (PP39)",
+              "claim": "The single clause about change follows the direction to bless both gifts."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The list begins with the fathers and patriarchs. The commemoration of Mary goes straight into that of John the Forerunner.",
+          "after": "Forefathers precede fathers and patriarchs. The deacon censes the holy table before the commemoration of Mary and commemorates the diptychs of the dead before the priest names John.",
+          "locus_before": "Barb.gr.336, f. 32v, Brightman p. 331",
+          "locus_after": "1738 first pagination pp. 33–34 (PP39–PP40)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 32v",
+              "claim": "The list and the transition from Mary to John occupy the same leaf."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1738",
+              "locus": "1738 first pagination pp. 33–34 (PP39–PP40)",
+              "claim": "The new heading in red between Mary and John identifies the deacon and the diptychs of the departed."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "After asking for rest in the light of God’s face for all who have died in hope of resurrection, the priest turns to the bishops.",
+          "after": "Between that collective request and the bishops come forms for naming the living and the departed. The priest asks for salvation and pardon for the living and rest in the light of God’s face for the dead.",
+          "locus_before": "Barb.gr.336, f. 33r, Brightman p. 332",
+          "locus_after": "1738 first pagination p. 34 (PP40)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 33r",
+              "claim": "The collective request is followed directly by the petition for the hierarchy."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1738",
+              "locus": "1738 first pagination p. 34 (PP40)",
+              "claim": "The rubric for the priest and both individual forms stand before the petition for the hierarchy."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The intercession for the Church names those living in chastity, those in mountains, caves and clefts of the earth, the emperors, the empress, the court and the army.",
+          "after": "The prayer passes from those living in chastity to the faithful, Christ-loving rulers, their court and their army. Neither the mountain dwellers nor the empress has a separate mention here.",
+          "locus_before": "Barb.gr.336, f. 33v, Brightman pp. 332–333",
+          "locus_after": "1738 first pagination pp. 34–35 (PP40–PP41)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 33v",
+              "claim": "The two groups and the empress can be read together on the leaf."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1738",
+              "locus": "1738 first pagination pp. 34–35 (PP40–PP41)",
+              "claim": "The words across the page break establish the sequence of the petitions."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The city and its inhabitants come first. A short commemoration of the archbishop precedes the prayer for travellers.",
+          "after": "The priest asks for peace, health and long life for the archbishop. The deacon names a hierarch and commemorates the living from the diptychs. Then the priest prays for the city and travellers.",
+          "locus_before": "Barb.gr.336, f. 34r, Brightman pp. 335–336",
+          "locus_after": "1738 first pagination p. 35 (PP41)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 34r",
+              "claim": "The short commemoration stands between the two petitions."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1738",
+              "locus": "1738 first pagination p. 35 (PP41)",
+              "claim": "The two clerical parts precede the petitions for the city and those who travel."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The prayer asks Christ to give with his mighty hand to the ministers and through them to all the people, leaving the object of the request unstated here.",
+          "after": "The priest asks Christ to give his spotless Body and precious Blood to the ministers and through them to all the people.",
+          "locus_before": "Barb.gr.336, f. 35r, Brightman p. 341",
+          "locus_after": "1738 first pagination p. 38 (PP44)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 35r",
+              "claim": "The line goes from the request to give to the ministers directly to the request for all the people."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1738",
+              "locus": "1738 first pagination p. 38 (PP44)",
+              "claim": "The names of both gifts stand between the references to the ministers and the people."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The instruction for the priest’s quiet thanksgiving specifies that all have received Communion and the deacon is saying the prayer.",
+          "after": "The priest gives thanks after the Communion of the clergy. The doors then open and the deacon raises the chalice and invites the people to approach.",
+          "locus_before": "Barb.gr.336, f. 35v, Brightman p. 342",
+          "locus_after": "1738 first pagination pp. 41–42 (PP47–PP48)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 35v",
+              "claim": "The rubric before the thanksgiving explicitly places it after all have received."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1738",
+              "locus": "1738 first pagination pp. 41–42 (PP47–PP48)",
+              "claim": "The end of the clergy’s Communion, the thanksgiving and the invitation establish their order."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "byzantine-stages:barberini-images",
+          "locus": "Ff. 23r–28r, 28v–34v, 35r–v",
+          "claim": "The leaves preserve the order of the priest’s prayers and some short responses and directions."
+        },
+        {
+          "source_id": "byzantine-stages:brightman-barberini",
+          "locus": "Pp. 309–310, 312–319, 321–323, 327–333, 335–337, 341–342",
+          "claim": "The parallel columns distinguish the prayers found under Basil from the ones written under Chrysostom."
+        },
+        {
+          "source_id": "byzantine-stages:greek-book-1738",
+          "locus": "First pagination, pp. 11–13, 17–29, 30–36, 37–44 (PP17–PP19, PP23–PP50)",
+          "claim": "These pages locate the prayers before the Gospel, at the entrance with the gifts, in the anaphora and around Communion."
+        }
+      ],
+      "limitations": "These are readings of two books separated by many centuries. A parallel under Basil cannot establish the path by which a prayer came to stand under Chrysostom. Short cues may stand for longer recitation. The linked text comparison covers the anaphora alone. The other prayers were checked separately on the images.",
+      "comparison_ids": [
+        "byzantine-barberini-to-1738-chrysostom"
+      ],
+      "historical_parentage": "unestablished"
+    },
+    {
+      "id": "byzantine-stages:greek1738-to-greek1754-chrysostom",
+      "from_stage": "byzantine-stages:greek1738",
+      "to_stage": "byzantine-stages:greek1754",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "Both books give the choir two Amens at the institution, allow individual commemorations and require communion with Rome for the hierarch. They differ in the type used for Christ’s words, the collective prayer for the dead and the direction to consult the opening instructions.",
+      "components": [
+        "rubrics",
+        "anaphoras"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "Christ’s words over the bread and cup appear in mixed case under red headings. The choir answers Amen after each.",
+          "after": "Both sayings are set in capitals. Both Amens remain assigned to the choir.",
+          "locus_before": "1738 first pagination p. 32 (PP38)",
+          "locus_after": "1754 printed p. 51 (PA51)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:greek-book-1738",
+              "locus": "1738 first pagination p. 32 (PP38)",
+              "claim": "The two choir rubrics can be seen beside the mixed-case sayings."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1754",
+              "locus": "1754 printed p. 51 (PA51)",
+              "claim": "Capital letters distinguish the sayings from the surrounding narrative."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "After remembering all who died in hope of resurrection the priest asks for them to rest in the light of God’s face. A later request repeats that image for an individual.",
+          "after": "The general remembrance ends with the hope of resurrection to eternal life. The rubric for individual names follows immediately. The request for rest in the light of God’s face remains in the individual prayer.",
+          "locus_before": "1738 first pagination p. 34 (PP40)",
+          "locus_after": "1754 printed p. 53 (PA53)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:greek-book-1738",
+              "locus": "1738 first pagination p. 34 (PP40)",
+              "claim": "The collective and individual petitions for rest are visible on the same page."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1754",
+              "locus": "1754 printed p. 53 (PA53)",
+              "claim": "The place of the rubric and the surviving individual petition establish which clause is missing, regardless of how the abbreviated pronouns are read."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The footnote makes the commemoration of the archbishop conditional on communion with the Church of Old Rome.",
+          "after": "The note keeps the condition and directs the reader to what was said at the beginning of the book.",
+          "locus_before": "1738 first pagination p. 35 (PP41)",
+          "locus_after": "1754 printed p. 54 (PA54)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:greek-book-1738",
+              "locus": "1738 first pagination p. 35 (PP41)",
+              "claim": "The footnote ends with Old Rome."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1754",
+              "locus": "1754 printed p. 54 (PA54)",
+              "claim": "A further line directs the reader back to the opening instructions."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1754",
+              "locus": "Preliminary PP9–PP10",
+              "claim": "The preliminary instructions direct that the pope and Catholic hierarchy be commemorated."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "byzantine-stages:greek-book-1738",
+          "locus": "First pagination, pp. 32–35 (PP38–PP41)",
+          "claim": "The earlier printing shows the two Amens, a collective petition followed by individual petitions, and the footnote at the archbishop’s name."
+        },
+        {
+          "source_id": "byzantine-stages:greek-book-1754",
+          "locus": "Preliminary PP9–PP10 and printed pp. 51–54 (PA51–PA54)",
+          "claim": "The later printing retains the individual petitions and adds a cross-reference to the opening instructions."
+        }
+      ],
+      "limitations": "The Venetian book of 1745 is a separate comparison. It cannot stand for this 1738 printing. The two books compared here do not establish an editorial relationship, a date of first use or local observance. The disputed abbreviations on p. 53 are left unresolved.",
+      "comparison_ids": [
+        "byzantine-1738-to-1754-chrysostom"
+      ],
+      "historical_parentage": "unestablished"
+    },
+    {
       "id": "byzantine-stages:greek1754-to-1873-choir-printing",
       "from_stage": "byzantine-stages:greek1754",
       "to_stage": "byzantine-stages:greek1873",
       "kind": "revision",
       "status": "documented",
       "evidence_level": "text-collated",
-      "summary": "The 1873 printing supplies explicitly assigned choir texts at two anaphora points where the 1754 printing gives none: after the ekphonesis Τὰ σὰ ἐκ τῶν σῶν and at the Marian intercession.",
+      "summary": "The 1873 book prints more of the choir’s part from the kiss of peace to the dismissal, including the replies at the opening of the anaphora, the Sanctus and the hymns after the offering and at the commemoration of Mary.",
       "components": [
         "ordinary",
-        "rubrics"
+        "rubrics",
+        "anaphoras"
       ],
       "changes": [
         {
@@ -1826,6 +2389,215 @@
               "claim": "Choir rubric and hymn intervene before the priest's prayer."
             }
           ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The priest’s greeting of peace leads directly to the deacon’s call to love one another and then to the direction to venerate the covered gifts.",
+          "after": "The choir answers the greeting. After the call to love one another it names the three persons of the undivided Trinity before the same direction.",
+          "locus_before": "1754 printed p. 49 (PA49)",
+          "locus_after": "1873 printed p. 61 (PA61)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:greek-book-1754",
+              "locus": "1754 printed p. 49 (PA49)",
+              "claim": "Two consecutive invitations lead into the direction for the priest to bow."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1873",
+              "locus": "1873 printed p. 61 (PA61)",
+              "claim": "Choir labels and replies intervene at both points before the Creed."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The call to offer in peace leads to directions about the veil and fan. The priest’s greeting and invitations to lift up the heart and give thanks appear together without printed replies.",
+          "after": "The choir answers the deacon’s call, the priest’s greeting and the invitation to lift up the heart. Its response to the invitation to give thanks is printed by its opening words.",
+          "locus_before": "1754 printed pp. 49–50 (PA49–PA50)",
+          "locus_after": "1873 printed p. 61 (PA61)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:greek-book-1754",
+              "locus": "1754 printed pp. 49–50 (PA49–PA50)",
+              "claim": "The page break falls between the deacon’s call and directions for the ministers."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1873",
+              "locus": "1873 printed p. 61 (PA61)",
+              "claim": "The four choir labels mark the responses before the thanksgiving."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "At the opening greeting and in the blessing after the doxology the priest says “all of us”.",
+          "after": "The opening greeting ends with “all of you”. The blessing after the doxology retains “all of us”.",
+          "locus_before": "1754 printed pp. 50, 55 (PA50, PA55)",
+          "locus_after": "1873 printed pp. 61, 67 (PA61, PA67)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:greek-book-1754",
+              "locus": "1754 printed pp. 50, 55 (PA50, PA55)",
+              "claim": "Both endings use the first person plural."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1873",
+              "locus": "1873 printed pp. 61, 67 (PA61, PA67)",
+              "claim": "Only the first of these two endings uses the second person plural."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The introduction to the hymn of victory leads immediately to the deacon’s direction to take the asterisk from the disk.",
+          "after": "The choir’s Sanctus, with the blessing of the one who comes and both Hosannas, stands between that introduction and the direction for the asterisk.",
+          "locus_before": "1754 printed pp. 50–51 (PA50–PA51)",
+          "locus_after": "1873 printed p. 62 (PA62)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:greek-book-1754",
+              "locus": "1754 printed pp. 50–51 (PA50–PA51)",
+              "claim": "The rubric about the asterisk begins on p. 50 and continues on p. 51."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1873",
+              "locus": "1873 printed p. 62 (PA62)",
+              "claim": "The Sanctus and its choir assignment are printed between the two corresponding items."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The archbishop’s petition ends with his teaching the word of truth. The next direction is for the deacon at the door.",
+          "after": "The choir answers for all, using both masculine and feminine forms, between the priest’s prayer for the archbishop and the deacon’s part.",
+          "locus_before": "1754 printed p. 54 (PA54)",
+          "locus_after": "1873 printed p. 67 (PA67)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:greek-book-1754",
+              "locus": "1754 printed p. 54 (PA54)",
+              "claim": "The deacon’s direction immediately follows the archbishop’s petition."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1873",
+              "locus": "1873 printed p. 67 (PA67)",
+              "claim": "The choir’s short response separates the two clerical parts."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The concluding praise and blessing stand together, followed by the deacon’s direction to go out and begin the litany.",
+          "after": "The choir gives an Amen after the concluding praise and answers the blessing before the direction for the deacon.",
+          "locus_before": "1754 printed p. 55 (PA55)",
+          "locus_after": "1873 printed pp. 67–68 (PA67–PA68)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:greek-book-1754",
+              "locus": "1754 printed p. 55 (PA55)",
+              "claim": "The two proclamations lead into the litany without printed responses."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1873",
+              "locus": "1873 printed pp. 67–68 (PA67–PA68)",
+              "claim": "The Amen is on p. 67 and the reply to the blessing opens p. 68."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The deacon’s petitions before the Lord’s Prayer appear in succession. The conclusion of the Lord’s Prayer goes directly into the greeting of peace.",
+          "after": "The choir has repeated petitions for mercy and for the granting of each request. The choir answers Amen at the end of the Lord’s Prayer.",
+          "locus_before": "1754 printed pp. 55–56 (PA55–PA56)",
+          "locus_after": "1873 printed pp. 68–69 (PA68–PA69)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:greek-book-1754",
+              "locus": "1754 printed pp. 55–56 (PA55–PA56)",
+              "claim": "The list of petitions and the transition to the peace give the two boundaries."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1873",
+              "locus": "1873 printed pp. 68–69 (PA68–PA69)",
+              "claim": "Choir responses alternate with the petitions, and a final Amen follows the priest’s doxology."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The deacon calls for attention. The priest raises the bread and proclaims the holy gifts for the holy. The next direction concerns the deacon’s stole.",
+          "after": "The choir invokes help for devout and orthodox Christians after the call for attention, then acclaims Jesus Christ as the one holy Lord after the elevation.",
+          "locus_before": "1754 printed p. 57 (PA57)",
+          "locus_after": "1873 printed p. 71 (PA71)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:greek-book-1754",
+              "locus": "1754 printed p. 57 (PA57)",
+              "claim": "The priest’s proclamation lies between the call and the direction about the stole."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1873",
+              "locus": "1873 printed p. 71 (PA71)",
+              "claim": "Two choir replies intervene before the direction about the stole."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The invitation to approach the chalice leads to the blessing of the people, then to the return to the altar and the incensing.",
+          "after": "The choir answers the invitation with a double Amen and a blessing of the one who comes. After the priest blesses the people the choir sings of the true light, the Spirit and the true faith.",
+          "locus_before": "1754 printed p. 61 (PA61)",
+          "locus_after": "1873 printed p. 75 (PA75)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:greek-book-1754",
+              "locus": "1754 printed p. 61 (PA61)",
+              "claim": "The invitation and blessing precede the return to the holy table."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1873",
+              "locus": "1873 printed p. 75 (PA75)",
+              "claim": "The choir’s two passages stand before and after the blessing."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The call to depart in peace is followed by the deacon’s invitation to pray. The prayer behind the ambo ends with an unassigned Amen. The priest goes to the table of preparation.",
+          "after": "The choir answers both invitations. After the prayer behind the ambo it answers Amen and repeats the blessing of the Lord’s name three times before the priest returns.",
+          "locus_before": "1754 printed p. 62 (PA62)",
+          "locus_after": "1873 printed pp. 76–77 (PA76–PA77)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:greek-book-1754",
+              "locus": "1754 printed p. 62 (PA62)",
+              "claim": "The prayer outside the sanctuary and the priest’s return fix the position of the responses."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1873",
+              "locus": "1873 printed pp. 76–77 (PA76–PA77)",
+              "claim": "The first two replies are on p. 76. The direction for three repetitions is on p. 77."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "After the dismissal the rubric for removing the vestments gives cues for the canticle of Simeon and the hymn of Chrysostom.",
+          "after": "The printer gives the canticle in full and continues the hymn of Chrysostom across the page break before the final directions.",
+          "locus_before": "1754 printed p. 63 (PA63)",
+          "locus_after": "1873 printed pp. 77–78 (PA77–PA78)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:greek-book-1754",
+              "locus": "1754 printed p. 63 (PA63)",
+              "claim": "The short openings occur before the end of Chrysostom’s liturgy."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1873",
+              "locus": "1873 printed pp. 77–78 (PA77–PA78)",
+              "claim": "Both texts occur in the corresponding rubric before the end of the liturgy."
+            }
+          ]
         }
       ],
       "evidence": [
@@ -1848,11 +2620,135 @@
           "source_id": "byzantine-stages:greek-book-1873",
           "locus": "Printed p. 64, provider PA64",
           "claim": "The words before the epiclesis in the later printing, read on the page image on 21 October 2026."
+        },
+        {
+          "source_id": "byzantine-stages:greek-book-1754",
+          "locus": "Printed pp. 49–55, 56–57, 61–63 (PA49–PA55, PA56–PA57, PA61–PA63)",
+          "claim": "The order of the priest’s and deacon’s parts locates the places where the choir’s replies are left unprinted."
+        },
+        {
+          "source_id": "byzantine-stages:greek-book-1873",
+          "locus": "Printed pp. 61–62, 67–71, 75–78 (PA61–PA62, PA67–PA71, PA75–PA78)",
+          "claim": "Printed replies, directions and prayers can be checked in the sequence from the peace to the end of Chrysostom."
         }
       ],
-      "limitations": "Revision means here that more is printed at this place. That the hymn is missing in 1754 does not show that it was not sung, and 1873 is not the date when it came in. It is not said that this copy of 1754 was the model, or that the whole anaphora or the whole book is the same. On the same pages 1873 also prints the troparion of the Third Hour and its verses in full, where 1754 gives only their opening words inside the deacon's rubric. That is a fuller printing of something already there, not a change in the liturgy, and it is not counted. The Greek books printed at Rome between 1754 and 1873 were not checked.",
+      "limitations": "The revision concerns what the two printings give at these places. Silence on the page cannot establish silence in church. A fuller printing cannot date the first use of a chant. The Third Hour prayer and verses printed in full on p. 64 have cues in 1754 on p. 52. Neither direct dependence on the 1754 copy nor revision of the whole book has been established. The intervening printings still need comparison. The linked text covers only the anaphora.",
       "comparison_ids": [
         "byzantine-1754-1873-chrysostom-anaphora"
+      ],
+      "historical_parentage": "unestablished"
+    },
+    {
+      "id": "byzantine-stages:barberini-to-greek1873-chrysostom",
+      "from_stage": "byzantine-stages:barberini",
+      "to_stage": "byzantine-stages:greek1873",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "The manuscript records some of the people’s replies in just a few words. The Roman book spells out the choir’s part. The two witnesses also differ in the directions for breaking the bread and putting the bread in the chalice or chalices.",
+      "components": [
+        "anaphoras",
+        "ordinary",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "anaphoras",
+          "before": "The people’s response to the call to stand consists of two nouns, mercy and peace, both in the nominative.",
+          "after": "The choir gives peace in the genitive after mercy and adds a sacrifice of praise.",
+          "locus_before": "Barb.gr.336, f. 29r, Brightman p. 321",
+          "locus_after": "1873 printed p. 61 (PA61)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 29r",
+              "claim": "The two words at the top of the leaf precede the priest’s greeting."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1873",
+              "locus": "1873 printed p. 61 (PA61)",
+              "claim": "The expanded response precedes the directions for the deacon and priest."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The scribe gives just the opening two Greek words of the people’s praise before the priest’s quiet prayer. Brightman brackets the continuation.",
+          "after": "The choir’s printed answer continues through blessing, thanksgiving and petition before the priest’s quiet prayer.",
+          "locus_before": "Barb.gr.336, f. 31v, Brightman p. 329",
+          "locus_after": "1873 printed p. 64 (PA64)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 31v",
+              "claim": "The people’s cue ends before the instruction for the priest. The continuation in the edition is editorial."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1873",
+              "locus": "1873 printed p. 64 (PA64)",
+              "claim": "The choir’s text continues to the petition addressed to God."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The scribe shortens the closing praise and gives the blessing only as far as the name of Jesus Christ, then cues the deacon. Brightman prints a longer form ending with “all of you” and a response.",
+          "after": "The blessing ends with “all of us” and the choir replies before the deacon begins. The manuscript leaves the pronoun at this point unwritten.",
+          "locus_before": "Barb.gr.336, f. 34v, Brightman p. 337",
+          "locus_after": "1873 printed pp. 67–68 (PA67–PA68)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 34v",
+              "claim": "The manuscript has the deacon’s cue immediately after the abbreviated name of Christ. The longer text on p. 337 belongs to the edition."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1873",
+              "locus": "1873 printed pp. 67–68 (PA67–PA68)",
+              "claim": "The blessing closes p. 67 and its response opens p. 68."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "After the people’s acclamation the priest takes portions of the holy Body and puts them in the chalices. The rubric gives no count.",
+          "after": "The deacon asks the priest to break the bread. The priest divides it into four and uses the upper portion to trace a cross over the chalice before dropping it in.",
+          "locus_before": "Barb.gr.336, f. 35v, Brightman p. 341",
+          "locus_after": "1873 printed p. 71 (PA71)",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:barberini-images",
+              "locus": "Barb.gr.336, f. 35v",
+              "claim": "The text has both portions and chalices in the plural."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1873",
+              "locus": "1873 printed p. 71 (PA71)",
+              "claim": "The size of the division and the direction for the upper portion are explicit."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "byzantine-stages:barberini-images",
+          "locus": "Ff. 29r, 31v, 34v and 35v",
+          "claim": "The manuscript gives a short opening response, a cue after the offering, a short blessing and instructions for the portions."
+        },
+        {
+          "source_id": "byzantine-stages:brightman-barberini",
+          "locus": "Pp. 321, 329, 337, 341",
+          "claim": "The editor marks a supplied continuation of the praise on p. 329. The ending printed on p. 337 also needs to be checked against f. 34v."
+        },
+        {
+          "source_id": "byzantine-stages:greek-book-1873",
+          "locus": "Printed pp. 61, 64, 67–68 and 71 (PA61, PA64, PA67–PA68, PA71)",
+          "claim": "The book assigns the replies to the choir and describes the priest’s handling of the bread and chalice."
+        }
+      ],
+      "limitations": "This comparison goes directly from the manuscript to the 1873 book. It leaves open when the fuller forms were first used or printed. The manuscript’s abbreviations do not give the length of a sung response. The directions at Communion fall outside the linked anaphora.",
+      "comparison_ids": [
+        "byzantine-barberini-to-1873-chrysostom"
       ],
       "historical_parentage": "unestablished"
     },
@@ -1910,17 +2806,17 @@
       "id": "byzantine-stages:greek-medieval",
       "tradition_id": "byzantine-greek-manuscript-witnesses",
       "period": "eighth century to early print",
-      "missing": "Dated medieval manuscripts, and a critical study that links the changes with exact places in them.",
+      "missing": "The prayers selected from Barberini have yet to be traced through dated medieval witnesses to the earliest Greek printings.",
       "next_source": "Parenti–Velkovska Barberini edition; Arranz, L’Eucologio costantinopolitano agli inizi del secolo XI (1996); the manuscripts in the libraries.",
-      "consequence": "The Barberini manuscript stands by itself; it is not shown to be the source of the edition of 1754."
+      "consequence": "The manuscript and printed books establish different readings at named places. They leave the intermediate sequence and lines of descent open."
     },
     {
       "id": "byzantine-stages:greek-original",
       "tradition_id": "byzantine-roman-greek",
       "period": "1738–1873, beyond the bounded inspected loci",
-      "missing": "Whether the copy of 1738 is complete; which book the edition of 1754 was made from; and a comparison of the whole books beyond the places already checked: the intercession, the part before the epiclesis (1754 p. 52 against 1873 p. 64) and the opening. The book of 1738 has not been read at these places.",
-      "next_source": "All the images offered of the books of 1738, 1754 and 1873 (202/488/596) are at hand. The BnF catalogue gives the book of 1738 as [2]-128-100, which does not agree with the 202 images; another copy is needed to settle this. The differences between 1754 pp. 52–53 and 1873 pp. 64–66 were checked on the pages (the choir's texts after the priest's words sung aloud and at the commemoration of Mary; the troparion of the Third Hour printed in full). Still to be compared are the book of 1738 at these places, the printings between and other sections (prothesis, dismissal).",
-      "consequence": "It is established that 1873 prints more than 1754 at these places. This does not show when the hymn was first sung, that the whole edition was revised or which book it was set from."
+      "missing": "The physical extent of the 1738 copy, the exemplars behind the later printings, and changes outside the selected Chrysostom prayers and directions still need investigation.",
+      "next_source": "Compare a second 1738 copy against the BnF extent of [2]-128-100 and the 202 images here. Inspect the intervening Greek printings, the two abbreviated forms in the 1754 petition for rest on p. 53 and the corresponding places in Basil and the Presanctified gifts.",
+      "consequence": "The comparisons establish how much each of these copies prints at selected places. The first appearance of these forms, their actual use and the revision history of the entire books remain open."
     },
     {
       "id": "byzantine-stages:sinai-followers",

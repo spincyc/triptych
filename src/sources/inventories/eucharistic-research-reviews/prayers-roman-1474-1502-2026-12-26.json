@@ -1,0 +1,647 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "prayers-roman-1474-1502-2026-12-26",
+  "title": "Milan 1474 and Rome 1502 from the entrance to Placeat",
+  "lane": "roman-1474-1502",
+  "side": "western",
+  "checked_on": "2026-12-26",
+  "reviewed_on": "2026-12-26",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/roman.json",
+  "coverage_rows": [
+    "roman-curial"
+  ],
+  "uses": [
+    {
+      "use": "Roman Order of Mass",
+      "disposition": "Compare all 66 units of the Milan Order as printed by Lippe against the 132 units of the read Mass in Legg. Preserve chant and ministerial distinctions. Test the later readings directly against BSB 4 Liturg. 490."
+    }
+  ],
+  "searches": [
+    "Internet Archive scans of Lippe I and Legg, including apparatus and the extent of the Ordo in each edition.",
+    "Munich Digitale Sammlungen and the BSB IIIF record for Burckardus, Ordo Missae, Rome 1502, BV001542202. Checked title, privilege, heading, colophon, printed foliation and passages against the editions.",
+    "All Latin books in the registered Eucharistic texts, at the apostolic list of the Communicantes."
+  ],
+  "versions": [
+    {
+      "id": "roman-stages-1474",
+      "label": "Printed Roman-curial missal",
+      "date_label": "1474",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Milan 1474, Ambrosiana S.Q.N.III.14 as described in Lippe 1899",
+      "witness_ids": [
+        "western:roman-1474"
+      ],
+      "text_binding": "native-book:roman-1474-ordo-missae"
+    },
+    {
+      "id": "roman-stages-1502",
+      "label": "Expanded Burchard ceremonial",
+      "date_label": "29 August 1502",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Rome, Johann de Besicken, 1502. BSB 4 Liturg. 490 and BM C.52.d.14 as edited by Legg.",
+      "witness_ids": [
+        "western:burchard-ordo-1502"
+      ],
+      "text_binding": "native-book:burchard-1502-ordo-missae"
+    }
+  ],
+  "review_files": {
+    "packet_sha256": "8d768b1e337a192a36261dbba9c38660954c4aa781ddc108187198cbd73888a9",
+    "cold_review_sha256": "898de1248e7bf2a1b71782030da91bcf02d8ac72ca6ab60e6b079df42911f5fb",
+    "image_manifest_review_sha256": "0601fd0546617c1f83b637b1ba91e7ae03bb20e4d7f136916be8c3d9014519e8",
+    "copy_identification_sha256": "e6b52a5e72d1a40073f6c66af2d4845df2cf174d74898278cf886eacad391a89",
+    "copy_review_sha256": "451dca5999530edae84900bfe80204e654e18ef04deb23268db8eb688c955aa4",
+    "latin_list_review_sha256": "d255513773cb1787003c597e6d45ce2c5fd0c84d75b42ab00fd90953f1586bac",
+    "original_readings": [
+      {
+        "first_change": 0,
+        "last_change": 15,
+        "reading_sha256": "ac792e054a015f457be36028a6997041611c22ed309e727c5029ab5e8d2445e1",
+        "review_sha256": "2a5d43f6f0b5d1bf83f63110e595392df7ed3dd28079b02db190794e377974c5"
+      },
+      {
+        "first_change": 16,
+        "last_change": 30,
+        "reading_sha256": "361905d9826ac16348479d275a252ee5224b9a19162babd5566a87582fc8fc3b",
+        "review_sha256": "34534048fdae73aec4f520379ad9687ef7d905682db944fbd8103e38b73b0115"
+      },
+      {
+        "first_change": 31,
+        "last_change": 45,
+        "reading_sha256": "2bdb68042dc71bcea2b67f104fa920c896c98b973685d41cf8a53d7857a2800e",
+        "review_sha256": "cd714387b001b9c701e3438d2b9ed54859d9360d4037987f1934df3620bfec80"
+      },
+      {
+        "first_change": 46,
+        "last_change": 65,
+        "reading_sha256": "325e3b2e4a6e6f336fd7d307cf55008b07236acbbb0c716021f0932863d1ce3a",
+        "review_sha256": "c87252f7359d6fecedc4b40dfed9c2a679776b5a6922a759afce789d7fbfcc74"
+      }
+    ]
+  },
+  "independent_review": "The independent inventory found 59 common units and one direction corresponding to six units including an alternative confession. Two tone headings and four prayers at the incensation have only a bounded comparison of the surrounding sequence. The printed service differs. Revised the line references on Lippe p. 199 and included both pages of Legg pp. 153–154 for the Sanctus. The later check of the Munich impression located all 66 passages or intervals in two readings each. This confirms the jump in the apostolic list. A separate check of 47 Latin bindings yielded the same 28 comparable lists.",
+  "placements": [
+    {
+      "transition": "roman-stages-milan-1474-burchard-1502-prayers",
+      "evidence_level": "text-collated",
+      "change_count": 66,
+      "parts": {
+        "foot": 9,
+        "entrance": 1,
+        "gloria": 1,
+        "collect": 1,
+        "readings": 2,
+        "creed": 2,
+        "offertory": 13,
+        "preface": 2,
+        "canon": 15,
+        "pater": 5,
+        "communion": 14,
+        "dismissal": 1
+      }
+    }
+  ],
+  "remaining_gaps": [],
+  "unexamined": [
+    "Check Milan 1474 beyond Lippe’s plate, other copies or states of the Besicken printing and the Venetian text of 1501. Both directions were subsequently compared with the Ritus of 1570. See the review of the concluding Placeat across Latin witnesses. No reconstruction of descent or customary practice."
+  ],
+  "storage": "Retain bibliographic metadata, image or page locators, findings and checksums here. New research copies and review packets are temporary. Previously registered sources and transcriptions retain their own storage and rights records. No new right to distribute images or texts is inferred.",
+  "acquisitions": [
+    {
+      "url": "https://archive.org/download/missaleromanumme01cath/missaleromanumme01cath.pdf",
+      "book": "roman-1474-ordo-missae",
+      "sha256": "c6e1420df4a5345c25cc4371ddc7c09f3dc3117a6d6b27ab2d77e9e1113cc5b2",
+      "byte_size": 38998508,
+      "extent": "The Order of Mass with the Canon in the Missal printed at Milan, Antonio Zarotto, 6 December 1474, as edited by Robert Lippe (Henry Bradshaw Society XVII, London 1899): pp. 198-202 and 205-211 of the edition of 1899, from the direction before \"Introibo ad altare dei\" on p. 198 to the prayer \"Placeat tibi\" on p. 211. It has 66 units, with prayers and directions on separate lines. The Canon is part of this book, between the Sanctus and the introduction to the Lord’s Prayer. The book of 1474 itself was not seen, except folio 83 recto in a photograph. The text is Lippe’s: he expands contractions without marking them, adds words in square brackets (left out here), and marks misprints with an obelus. A word that rests on his expansion is not evidence for 1474; this holds above all for \"sacrificium corpus\" (p. 210). On the one page that can be tested, his words are right but two spellings are not. Where the book prints only first words, or cuts a conclusion short, only the printed words are given (4 units). Neither the whole Missal nor chant pitches are claimed."
+    },
+    {
+      "url": "https://archive.org/download/tractsonmass00leggrich/tractsonmass00leggrich.pdf",
+      "book": "burchard-1502-ordo-missae",
+      "sha256": "a1a16ac57394754ff36e509a7c7d9cb88e1274cc7022fc183c33ce1e87516309",
+      "byte_size": 22171170,
+      "extent": "The Order of Mass with the Canon in John Burchard’s \"Ordo Missae\" printed at Rome by Johann Besicken, 29 August 1502, as J. Wickham Legg printed it in 1904: pp. 126-174 of the edition of 1904, from the words on what this order is and who keeps it, p. 126 to the Mass said for a sick person, p. 174. It has 132 units, with prayers and directions on separate lines. The Canon is part of this book, between the Preface and the introduction to the Lord’s Prayer. The registered transcription was made before the separate inspection of the Munich copy. The text is that of Legg’s reprint, where italic type stands for the red letters. The readings of the Venice Missal of 1501, which Legg gives in his notes, are not part of this text. Neither the front matter of the book nor the text of the other printings is claimed."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10164323/manifest",
+      "sha256": "22f86c7ededbd2bcc4148d2c6de3b817840a8969586a87b56fe7121a16becbb0",
+      "shelfmark": "München, BSB 4 Liturg. 490",
+      "extent": "The 94 image hashes identify the 1000-pixel derivatives. The stage and its 66 comparisons identify the selected readings. Numbers are IIIF canvas positions.",
+      "image_url_pattern": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164323_{image:05d}/full/1000,/0/default.jpg",
+      "image_sha256": {
+        "1": "14dea7995dff6efb76c642f9ad41f94d803b185ec6832d353dd7bfd791a424bb",
+        "2": "ff55543f729663a2012cfd8f0ceb28bda45e2870326dcf86ed42db57a5f1eac7",
+        "3": "b68da25d9565612c4f2e7877e30b1c13f2414b3b1de124364533c7f9f4245b62",
+        "4": "87d2df2efaf815b90c27ab053b86113f80a54440f6ed87c2f0a8bfa19bbbe881",
+        "5": "2a9358e62a9671ebc24a93cc41eb7abd38c75244ae257f0c0c67728582ad4e3c",
+        "6": "e15ab5cec53a965877ce6ba5b728c4ff2fc3733f924e67233458a74a1315289e",
+        "7": "dc7c1fc978536fe88a3fa63f738c83faef99bf77d3714b0df34fe3414cf85f58",
+        "8": "1bd295eaff89aaa27080f8547bdfcf53e85687d2dbb636fd9c1b28360789f669",
+        "9": "9f1a081cc30e3998e5d131e9d10d9cdf417a4546f158109ddb4568c7e2a5f305",
+        "10": "e54c53bfa1c93f7abc95d22e2394267f52a036ae049b0fa4e88c456f73850063",
+        "11": "1d4a4c026047597340d46847ab1c6300e9ce601e6c3c98d1ebf04c05764e3066",
+        "12": "c7ac31f9825631578b14e3b5af9a7841ec3c2d123fd7d98829ee996331a9e668",
+        "13": "22b23a61e1855b9d657056bde37b3f7ccce231ba7e72dd544066ee127fcf74b9",
+        "14": "aa456b66092c43c596ff761f8c80753907d986b5b64a9bdff1665cb9dd3163d6",
+        "15": "cfad1f20a7b3b2edc92d4f5b40cc995a7a5f519c93f70247581e86e6fd286db3",
+        "16": "62a51ef07ca9debf1dbb92c05b0d66b99cd94414ffb54ba1d3cd7df4b5a1a824",
+        "17": "c02e8d896c3cff576173763455b09741f273765fd464331771d6839552431e53",
+        "18": "63f405941770e9e2a73f741b49b81bf34612a94048dd0d8bd3e954d673f38507",
+        "19": "8051f2a796cdf1d5d34acc3292440b72be736a546e6fc1e05035d6b270de3c87",
+        "20": "dd509de72648b7ff2385cfd19d41309bf194683c63647e8c839ac514bffaad95",
+        "21": "b98e0db44a834041d36284bbb6e6fb72c736fb06722a6bd69df3cf0973f8ba31",
+        "22": "2362735827950c2bd1f506eac8caf0c6d395b1f8e61218fcced28b2cb480b134",
+        "23": "9728bf70e78a72f0c45b93df9d7f639ee8dc068b27fbf7d60bb13526c8182f2f",
+        "24": "288396d10c81112d29bb182b5dc3e3ff93710e4eaac5c25c616374b5218861be",
+        "25": "75850ce2c19810375ab8fb8a225820ebde9e7774b4b80e72e40c577e48b87eac",
+        "26": "aa5ae70ad29e9e531ee1b547883ee48045c2fe64e8822e1b55a5d26935c8b127",
+        "27": "3c0757b89f45b905bf65bf01dd7b3a2409908d3f1825fbce76197d3a0b520788",
+        "28": "b59ef42414a3e8c3b08c4a66a113fdf6558275913b85b92672ae443e68aae869",
+        "29": "783c675cbe40502456534d99089c7687eca079c544a0b7824eb5185a8a977161",
+        "30": "91224fe13ab4fe17d8c9a0eb0869bdae2392b86981064a7944df26001ccf7678",
+        "31": "17becfded20faaac41374a272943c00923bd3828908a4f9ad4d317b866e8488a",
+        "32": "f16636ffd7ebf123f003f814acdcad6afd884db0db9b97e3b3c2bd7713e4fd17",
+        "33": "6d71d0ff7f9c0cce66d76b0797f305e2bce9e7ed8106a1530387f5a0e4cdb4e0",
+        "34": "9b900d893ec22c6da2f919e2524494dcbb8501c9f433e2937e2595058162eb2e",
+        "35": "02048ae295e045fb5b9d4c71cd8d0f5232662fd12ff4d2be80b47ab07c2b4ee7",
+        "36": "e47baf232352ab9027e80c0eac032b71baa15d19b47895e2f78060a6c5d8c589",
+        "37": "a2739bb1ee0dbabd35562bc325d95d4a7fffe70e008811517ac91f7d20d0c5ab",
+        "38": "27bef030dcf41790e4529fa3f3fd32570b71b0ce4e1950d4f91a5718d38eb00c",
+        "39": "09cb04930e632363238ed9d46db382ee08e1638e67f921e44e1441019539f3cc",
+        "40": "f9dd3ab01976a4595e65bc8ba2647b1560a43e46ebc45087ae69c824cfa2da8d",
+        "41": "5e768180196fb5e983ba4303ed0d2b64036283d63b9348b05c2b85a167637382",
+        "42": "55e0ca580b9c609854c91888bbe1147ed1cdb27159cf85ed97cdf150f440462c",
+        "43": "99b4fdcac3311cd5b48b71af61049ec3b8abf3305c6504ec1f5455574ab34fd5",
+        "44": "ffaa5209c9bafc9696340ccc2e5163187d99dcaa974256f5157d1d5e28a4553e",
+        "45": "2ce979e57ca0546f76b45c0aa8c7b3d6ee807ee34df4e171d9ecd834980e73c3",
+        "46": "567e08babcdbf077d8d73d014fc0626fbf4f9cf101b1869eb1dd3c99fd80a4bb",
+        "47": "c3bc1a1016da0ae0aaf5b0540c5044ea38641a7e0f6ea021c01535a120a0dbeb",
+        "48": "858997574f8794bc6a62d6b520c7d35cbfb9420a59b049316293de8941dcacc8",
+        "49": "f33124b22173a103adac0183f6ceb7997ab790206b1bd7d8be66ffbd6f8819f9",
+        "50": "476034ba5198cae038c1abf4519e9153cf95a1a07e659f3bfa90d5453cf72c98",
+        "51": "e69cd79b4662acd75b91eb5d4c12ac71363eeb83d88ec39ff842507774bafd3f",
+        "52": "78eba01c013b3268427ebd6d2218ada9a7a0ad91dec6013069bb2a011a81c9a1",
+        "53": "251afa937b1338c719cf0add38b1860a26b0afc7ae0944569ca2840dfa6a0dc4",
+        "54": "7c205317f1f8afd6c047c8b9a6f9fd3f9a179df5f5a3db00e37ebe19449a8102",
+        "55": "36a20d420eea2a7cde38bf481b70bbd43271d0e79c71615b8813aa294a2ff219",
+        "56": "077098f8f3260a8c4900f1374932590802dd87001f01bc6f07d06ad48440e241",
+        "57": "974eb9091805e028941f7259465a1011906d59b08bc20aed81b506a1791edff3",
+        "58": "8980bc18f8472087099bea8d2f0a61400fdb32b0c8a74e192f3ad314d14b84c1",
+        "59": "83299e0704cd61c051d65ce735a0c19e461fa5268072585c3accad413c50801e",
+        "60": "8e91f2f7c5d44f01e97c3150fcc39ec429b27dee13b1db4a47f6ecb0a0f8c16f",
+        "61": "ba6379ba9975778cb7d477fd0a7038bb15c123ac782d7704ec0b7e5efeb6e021",
+        "62": "b224b0091e2a105cbf430e4c0f111beb0e945e130cd93a68f7367fdafc6d58da",
+        "63": "15ae1d517cea7ef174fb9905abc667cb25135146cd45a04ff9ed3538590473f0",
+        "64": "39fb3a10fce637552a44fe337339a3eff3d3c8c5e1722262460e4a9a30fdcbb3",
+        "65": "638bfac8f8cedb912e52e0a781e2e02706aac1d76c8da19697a78bfe10df3cdc",
+        "66": "a09a9d16b3744750dcf986ae48cfd5993ade97f139e08567674d0f3b7c4eb9d6",
+        "67": "d4ae25538ed971e944fe505d18d69eb68ca5e3157f7ff01a9f203c4551c49046",
+        "68": "61c0237bfc9923a73a75f757dac69d06777ec9bb828578173bb8c82879daa62c",
+        "69": "5fb1daefd2f4bb605889829dc75e054e94444adb928f67508edd45d3960c0aa9",
+        "70": "cd038df2383de8b329e3a090d9f9c4a0ca2fb326d15d568e6ffd0f3a2c5008f2",
+        "71": "3d311791568eebb86251d2aa0d60142119f8861de148bc6081243bdd1913f096",
+        "72": "8cece71cd5ac7f392c6ab138b54722cfdbe0af8f444e9166135707b969d840a1",
+        "73": "16184a0c2772e49df54287a80699818a91bbaca8be5319c1840be6916427eb67",
+        "74": "6fa18174b7a38b0b45e876323e4900dee2710ce38fb8a426d8d07aab00edbb09",
+        "75": "89af9d2291e1bbd686482cc3aafcfd8e885635afb37bd3a04d6c50143c7a56b8",
+        "76": "6cc91db99ae5745798363b7d47590c9dc083ef946104ee6dd63c8ab1e0f3dbd9",
+        "77": "bb12cea308de2a94c9ba07a7a692086cd6957981e2007147ff2d99e8e83c234c",
+        "78": "8812f45f4753cc21bea2b635fb2455c03edf48c2df004e30541cee8e89c70ef3",
+        "79": "dce77ae0188da8210edfc11ebad232acc660c72eb4e8c77f0b6117010ad9d140",
+        "80": "7927819f4e535453ea9f17b574135a174cf5828efe7687555c4169fd6080c2bf",
+        "81": "8b3ae8c405702919258e34e7705eedd4200b122adaf933215c1889aa5e9732e2",
+        "82": "11ea2dba727bb5ee41b6b095f5c3aa6d829b40b717bd748f25ef8996dea2e158",
+        "83": "428c20293b1e09f425917115a7a33ebf65817106ac8f36c14857605006051c4f",
+        "84": "c108f7714505edeb98e39d2db2f7ee49233fd3720074e88cc16a7758927be511",
+        "85": "cf19bc0603aa34e7103bdb78f496616e97cc2f4531bf8df1886451dd9f6620b6",
+        "86": "95fbbd86625462c6475c49fbfacdc1694dc8474f451aec61c72e4aec1f0a72f0",
+        "87": "a71e9dea27706a1f6d28e847ab215f919b64a01952c423d8cfccd8dfd90f404d",
+        "88": "e4fe66826cc046c16f9e72566ca61f9f855b000d863811bd70df162113a71ebd",
+        "89": "e6162507676fc4be096a58a7f270b2a5d8238c6e30327aa7e367c1ecf72e3464",
+        "90": "285dae3d224a6d8fd1ffb063c4959718ab8f2837b1edb37d1286b92cb552778c",
+        "91": "fd16a56f97b2623697322e6b3a2b99bcfadf5d68511416d54876e32fcdab7345",
+        "92": "23962d985893dc5304a179bf07071f0cede3079bf6caa5d55d47ede70733a65d",
+        "93": "8ec798764c594e87e70d98f1729345536fcaa6b4e560b4c245391e78180a2ed4",
+        "94": "ce9ae04f4ebace330dd87d795fb813ed01f3ae3c45e9f6c54d1db0c92d58ec00"
+      }
+    }
+  ],
+  "communicantes": {
+    "question": "Where does Matthew occur in the list of the Communicantes?",
+    "method": "Checked the source artifact and unit SHA-256 digests of 2,088 units in all 47 Latin bindings. Compared the apostolic list in each Communicantes, including the Cistercian continuation. Spelling variants were retained. Page ranges refer to the registered source file of each unit. The separate Stowe diptychs of the dead are outside this question.",
+    "finding": "Of 28 comparable lists, 27 have Matthew between Bartholomew and Simon. The sole exception is Legg’s edition of the Ordo of 1502. The left column of the Munich copy confirms the same sequence at printed f. xxvi verso. This group includes different uses and edited witnesses. It cannot establish practice, independence, intent or the date of a change.",
+    "lists": [
+      {
+        "book": "ambrosian-1640-ordo-missae",
+        "date": "Printed at Milan, 1640",
+        "passage": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-canon-communicantes",
+        "pages": [
+          [
+            14,
+            14
+          ]
+        ],
+        "text_sha256": "0e25bc9fa4afd505fd1c9cb01755b7744b93326cd08daa954d77e3ec1e89d62a",
+        "sequence": "Bartholomaei, Matthaei, Simonis"
+      },
+      {
+        "book": "ambrosian-1712-ordo-missae",
+        "date": "Printed at Milan, 1712",
+        "passage": "passage.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordo-canon-communicantes",
+        "pages": [
+          [
+            12,
+            13
+          ]
+        ],
+        "text_sha256": "fb6d4049bef4728504e3237e0820722b2e03bcea5811be71a6f82e05c725fea3",
+        "sequence": "Bartholomaei, Matthaei, Simonis"
+      },
+      {
+        "book": "ambrosian-1902-ordo-missae",
+        "date": "Published 1902; read here in the edition of 1913",
+        "passage": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-canon-communicantes",
+        "pages": [
+          [
+            10,
+            11
+          ]
+        ],
+        "text_sha256": "cb82f13f915203419ba85f259e88efcfad3deeaf476f939f7915cbb378e9db4a",
+        "sequence": "Bartholomaei, Matthaei, Simonis"
+      },
+      {
+        "book": "ambrosian-biasca-ordo-missae",
+        "date": "Manuscript of the 9th century, in the dating of the edition of 1913, in which it is read here",
+        "passage": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.biasca-canon-communicantes",
+        "pages": [
+          [
+            5,
+            5
+          ]
+        ],
+        "text_sha256": "07d13ba8dfc46af139c701d69555393b9e5a2f9b17f16af3a156125fd1a165ba",
+        "sequence": "Bartholomaei Mattaei Simonis"
+      },
+      {
+        "book": "bremen-1511-canon-missae",
+        "date": "12 September 1511 Strasbourg publication (Renatus Beck colophon; 31 August 1511 archiepiscopal commission)",
+        "passage": "passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-communicantes",
+        "pages": [
+          [
+            262,
+            262
+          ],
+          [
+            263,
+            263
+          ]
+        ],
+        "text_sha256": "c7c7ac6a3e33372de8aea3f02954eab019a37361dce4b697a982fb04b7af29e8",
+        "sequence": "Bartholomei Mathei Simonis"
+      },
+      {
+        "book": "burchard-1502-ordo-missae",
+        "date": "Printed at Rome, 29 August 1502; read here in the edition of 1904",
+        "passage": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-canon-communicantes",
+        "pages": [
+          [
+            33,
+            33
+          ]
+        ],
+        "text_sha256": "7cf9443f42b99dc6a0b9a198a9a35efb98737213b4c5b3687adc8e2c60808ec3",
+        "sequence": "Bartholomei Symonis"
+      },
+      {
+        "book": "cistercian-1606-canon",
+        "date": "1606 Paris publication",
+        "passage": "passage.cistercian-order.missale-cisterciense.paris-marnef-cavellat-1606.canon-communicantes-continuation",
+        "pages": [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "text_sha256": "4232cdba59598162c22cf3a07ad076e8b7307e74137fe9be6de9118e69d41d7a",
+        "sequence": "Bartholomæi, Matthæi, Simónis"
+      },
+      {
+        "book": "cistercian-1657-canon",
+        "date": "Paris Cramoisy printing of 1657; distinct from Vaussin’s mandate of 1655",
+        "passage": "passage.cistercian-order.missale-cisterciense.paris-cramoisy-1657.canon-main-communicantes",
+        "pages": [
+          [
+            10,
+            11
+          ]
+        ],
+        "text_sha256": "27c2b12e3be3aa661c7cdc96374368f14d510b8c79b6ada01f8357586e312148",
+        "sequence": "Bartholomǽi, Matthǽi, Simónis"
+      },
+      {
+        "book": "dominican-1484-ordo-missae",
+        "date": "1484 Venice publication",
+        "passage": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-canon-communicantes",
+        "pages": [
+          [
+            9,
+            9
+          ]
+        ],
+        "text_sha256": "863d76a6906f160a8667aee15f6e3735e9bee679f0978190810db0c0b8059179",
+        "sequence": "bartholomei. matthei. simonis"
+      },
+      {
+        "book": "dominican-1550-canon",
+        "date": "1550 Venice publication",
+        "passage": "passage.order-of-preachers.missale.1550-venice.canon-communicantes",
+        "pages": [
+          [
+            3,
+            3
+          ]
+        ],
+        "text_sha256": "d6d20ccc7b7445e5d4fb8ee607ba355cf50585ad797e080700fe67ac1f315d0a",
+        "sequence": "Bartholomei/ Matthaei/ Simonis"
+      },
+      {
+        "book": "dominican-1553-canon",
+        "date": "1553 Venice publication",
+        "passage": "passage.order-of-preachers.missale.1553-venice-giunta.canon-communicantes",
+        "pages": [
+          [
+            3,
+            4
+          ]
+        ],
+        "text_sha256": "fbd2967f8c9d60fe5da00048eee4e6fb076e41cca4057c732ada71a204ccc811",
+        "sequence": "Bartholomaei: Matthaei: Simonis"
+      },
+      {
+        "book": "dominican-1603-canon",
+        "date": "1603 Rome publication",
+        "passage": "passage.order-of-preachers.missale.1603-rome-ciacconi.canon-communicantes",
+        "pages": [
+          [
+            5,
+            6
+          ]
+        ],
+        "text_sha256": "0be888e3ac83f3168a3389f8000ad11c66f2a6f75e6f10c0e11b0f027fe1e167",
+        "sequence": "Bartholomaei, Matthaei, Simonis"
+      },
+      {
+        "book": "dominican-1604-canon",
+        "date": "1604 Rome publication",
+        "passage": "passage.order-of-preachers.missale.1604-rome-xavierre.canon-communicantes",
+        "pages": [
+          [
+            5,
+            6
+          ]
+        ],
+        "text_sha256": "e24b33d89465c67bda445ed1f0bf1c156f80f74435c7d1f1516d559982c4a6f9",
+        "sequence": "Bartholomaei, Matthaei, Simonis"
+      },
+      {
+        "book": "gilbertine-woolley-1921-canon-missae",
+        "date": "1922 Vol. II publication (Woolley 1921–1922 HBS LX; main text Lincoln MS 115 ca. 1175–1200 collated with Cambridge St John's MS 239 ca. 1260)",
+        "passage": "passage.gilbertine-order.gilbertine-rite.woolley-1921-1922.canon-missae-communicantes",
+        "pages": [
+          [
+            103,
+            103
+          ]
+        ],
+        "text_sha256": "095697f138d419051e84153ebf4d0c30445ef093efbddd4ae278275b7a295c47",
+        "sequence": "Bartholomei. Mathei. Simonis"
+      },
+      {
+        "book": "gregorian-wilson-1915-canon-missae",
+        "date": "1915 critical edition (mediating ninth-century Hadrianum witnesses R, C, O)",
+        "passage": "passage.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.canon-missae-communicantes",
+        "pages": [
+          [
+            60,
+            60
+          ]
+        ],
+        "text_sha256": "e122be2b66cf62df1183a23f58ef508866481cd2ebf3763b2f1861fadb9e739c",
+        "sequence": "bartholomaei. matthei. simonis"
+      },
+      {
+        "book": "hereford-1502-ordo-missae",
+        "date": "Printed at Rouen, 1 September 1502; read here in the edition of 1874",
+        "passage": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-canon-communicantes",
+        "pages": [
+          [
+            17,
+            17
+          ]
+        ],
+        "text_sha256": "be22828ee528e48109ad2fa741d25e53edc93e76bab0c25b6fa80a755b039a41",
+        "sequence": "Bartholomaei, Matthaei, Simonis"
+      },
+      {
+        "book": "krakow-1484-ordo-missae",
+        "date": "Printed at Mainz, 10 November 1484",
+        "passage": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-canon-communicantes",
+        "pages": [
+          [
+            6,
+            6
+          ]
+        ],
+        "text_sha256": "4a92f20b72c2e410cf36d2cbb7de7e4806b212a4f190978f572e07da0a670fd9",
+        "sequence": "Bartholomei Mathei Simonis"
+      },
+      {
+        "book": "krakow-1532-ordo-missae",
+        "date": "Printed at Venice, August 1532",
+        "passage": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-canon-communicantes",
+        "pages": [
+          [
+            5,
+            5
+          ]
+        ],
+        "text_sha256": "ff3c602e0915205904777e91a6df6e083e50c5e1e050439db11cdd51415c43f3",
+        "sequence": "Bartholomei, Matthei, Simonis"
+      },
+      {
+        "book": "liege-1499-canon-missae",
+        "date": "24 November 1499 Paris publication (Johannes Higman colophon)",
+        "passage": "passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-communicantes",
+        "pages": [
+          [
+            23,
+            23
+          ]
+        ],
+        "text_sha256": "d8def5b32e2bb5c3844e2898adb1685c5f813cf80eb60965ff2152f0685ffdd5",
+        "sequence": "Bartholomei Mathei Simonis"
+      },
+      {
+        "book": "paris-1481-canon-missae",
+        "date": "22 September 1481 Paris publication (Dupré and Huym colophon)",
+        "passage": "passage.diocese-of-paris.missale-parisiense.1481-paris-dupre-huym.canon-missae-communicantes",
+        "pages": [
+          [
+            180,
+            180
+          ]
+        ],
+        "text_sha256": "f2bcd4f0ad0de4960d7b163541917a851de09cee464dc268a3d21cf76939ca28",
+        "sequence": "Bartholomei. Mathei. Symonis"
+      },
+      {
+        "book": "roman-1474-ordo-missae",
+        "date": "Printed at Milan, 6 December 1474; read here in the edition of 1899",
+        "passage": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-canon-communicantes",
+        "pages": [
+          [
+            8,
+            9
+          ],
+          [
+            16,
+            16
+          ]
+        ],
+        "text_sha256": "202d184aaeb15cf22d83d670b8ede1430b73769931e2d87b7b623ac17c189642",
+        "sequence": "Bartolomei Mathei Simonis"
+      },
+      {
+        "book": "roman-1570-canon-missae",
+        "date": "1570 Rome publication",
+        "passage": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-communicantes",
+        "pages": [
+          [
+            2,
+            2
+          ]
+        ],
+        "text_sha256": "9c2ff34157db4a6dbbcb84ab8686fc8ce3dbda60093898375d71a6aa6a24b6c1",
+        "sequence": "Bartholomaei, Matthaei, Simonis"
+      },
+      {
+        "book": "roman-1604-canon-missae",
+        "date": "1604 Rome, Typographia Vaticana publication (title MDCIIII); Cum sanctissimum dated 7 July 1604",
+        "passage": "passage.catholic-church.missale-romanum.vatican-typica-1604.canon-communicantes",
+        "pages": [
+          [
+            3,
+            3
+          ]
+        ],
+        "text_sha256": "b7f2cf179a6501e27bb0317846da0c7c9c1c62970b252ee8387085398f2d977c",
+        "sequence": "Bartholomaei, Matthaei, Simonis"
+      },
+      {
+        "book": "roman-1635-canon-missae",
+        "date": "1635 Rome, Typographia Vaticana printing (title and colophon MDCXXXV) of the Urbanian recension approved by Si quid est, 2 September 1634",
+        "passage": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.canon-communicantes",
+        "pages": [
+          [
+            6,
+            6
+          ]
+        ],
+        "text_sha256": "84d8bbf331fe877d88af4d97bcc59600edb777867fadbe2b0a03e186b1cebcad",
+        "sequence": "Bartholomaei, Matthaei, Simonis"
+      },
+      {
+        "book": "sarum-crawford-ordo-missae",
+        "date": "Manuscript of the 13th century; read here in the edition of 1916",
+        "passage": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-canon-communicantes",
+        "pages": [
+          [
+            9,
+            9
+          ]
+        ],
+        "text_sha256": "0fa98272f27430c9532f614995c680848d33ce8954f5728590c13b60be993426",
+        "sequence": "Bartholomei. Mathei. Simonis"
+      },
+      {
+        "book": "stowe-warner-1915-canon-missae",
+        "date": "1915 critical edition (mediating Stowe core copied ca. 792, catalogue bounds 780-820, with undated Moelcaich revisions)",
+        "passage": "passage.catholic-church.stowe-missal.warner-1915-vol-2.canon-missae-communicantes",
+        "pages": [
+          [
+            97,
+            97
+          ],
+          [
+            98,
+            98
+          ]
+        ],
+        "text_sha256": "af88c163d6200dbcf1a5e54488becb1f3bbc382ca43c6325a28a449acb7771af",
+        "sequence": "bartholomái mathei simonis"
+      },
+      {
+        "book": "tarazona-1500-canon-missae",
+        "date": "13 February 1500 Pamplona publication (Brocar colophon)",
+        "passage": "passage.diocese-of-tarazona.missale-tirasonense.1500-pamplona-brocar.canon-missae-communicantes",
+        "pages": [
+          [
+            350,
+            350
+          ],
+          [
+            351,
+            351
+          ]
+        ],
+        "text_sha256": "2d8c9227c036e64ef32e2fcc5c9354899fe6ffdfce4205d9b005776d4b06a612",
+        "sequence": "Bartholomei Mathei. Symonis"
+      },
+      {
+        "book": "york-printed-ordo-missae",
+        "date": "Printed editions of about 1509 to 1533; read here in the edition of 1874",
+        "passage": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-canon-communicantes",
+        "pages": [
+          [
+            12,
+            12
+          ]
+        ],
+        "text_sha256": "be943194be9dce2decee6b7e4a765660524d165ddc7affe69e3ec994fce97614",
+        "sequence": "Bartholomaei, Matthaei, Simonis"
+      }
+    ],
+    "bindings_without_a_comparable_list": [
+      "cistercian-1606-offertory",
+      "cistercian-1606-post-canon",
+      "cistercian-1657-offertory",
+      "cistercian-1657-pater-noster",
+      "dominican-1553-ordo-missae",
+      "dominican-1603-ordo-missae",
+      "dominican-1604-ordo-missae",
+      "mainz-1458-canon-missae",
+      "mozarabic-1500-benedictio-panis",
+      "mozarabic-1500-ordo-missae",
+      "mozarabic-1755-benedictio-panis",
+      "mozarabic-1755-ordo-missae",
+      "mozarabic-1804-benedictio-panis",
+      "mozarabic-1804-ordo-missae",
+      "roman-1570-ordo-missae",
+      "roman-1604-ordo-missae",
+      "roman-1635-ordo-missae",
+      "roman-1922-ordo-missae",
+      "verona-feltoe-1896-nativity-propers"
+    ],
+    "limits": "A book division outside the transcription supplies no negative evidence. In particular the Mainz leaves do not preserve this part of the Canon. The displayed date labels distinguish prints, manuscripts and the editions mediating them."
+  },
+  "other_versions": [
+    "Venice 1501 is represented in Legg’s apparatus. Its complete text and the other states of the Ordo have not been collated here."
+  ]
+}

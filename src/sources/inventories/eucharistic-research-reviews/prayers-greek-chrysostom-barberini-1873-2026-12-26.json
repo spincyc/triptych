@@ -1,0 +1,1138 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "prayers-greek-chrysostom-barberini-1873-2026-12-26",
+  "title": "Greek prayers of Chrysostom from Barberini gr. 336 to the print of 1873",
+  "lane": "greek-chrysostom-barberini-1873",
+  "side": "eastern",
+  "checked_on": "2026-12-26",
+  "reviewed_on": "2026-12-26",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/byzantine.json",
+  "coverage_rows": [
+    "greek"
+  ],
+  "uses": [
+    {
+      "use": "Greek Byzantine witnesses",
+      "disposition": "Compare manuscript, editorial expansion and successive printed forms. Distinguish the words of the priest from the interpolation or fuller printing of a choral response."
+    }
+  ],
+  "searches": [
+    "Searched web for Brightman Liturgies Eastern and Western 1896 Barberini III.55, Vatican Barberini gr.336 Greek euchologion and 1738 Akolouthiai Rome Greek service books 1754/1873. Inspected https://archive.org/details/b29353233 and BAV viewer https://digi.vatlib.it/view/MSS_Barb.gr.336 and used the image and manifest URLs listed here. Google viewer page retrieval succeeded. Full Google PDF links for 1738 and 1873 returned HTTP 429.",
+    "Additional Vatican leaves ff. 253v–254v and 257r–258r screened, not used to complete the earlier Chrysostom section. The ONB 1754 Vienna copy corroborates the Google image. Other unstated preparatory ONB page samples were not used."
+  ],
+  "versions": [
+    {
+      "id": "byzantine-stages:barberini",
+      "label": "Basil and Chrysostom in an early Greek euchologion",
+      "date_label": "second half of eighth century",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Vatican, Barberini gr. 336",
+      "witness_ids": [
+        "eastern:byz-barberini336",
+        "eastern:byz-brightman1896-chrysostom"
+      ],
+      "text_binding": "native-book:byzantine-barberini-336-brightman-1896-chrysostom-anaphora"
+    },
+    {
+      "id": "byzantine-stages:greek1754",
+      "label": "Greek Euchologion with prefatory instructions and commemoration condition",
+      "date_label": "1754 publication, described in 1756 act",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Εὐχολόγιον, Rome, Propaganda Fide, 1754",
+      "witness_ids": [
+        "eastern:byz-greek-1754"
+      ],
+      "text_binding": "native-book:byzantine-1754-chrysostom-anaphora"
+    },
+    {
+      "id": "byzantine-stages:greek1738",
+      "label": "Greek service collection with three Byzantine liturgies",
+      "date_label": "April 1738 printing; Roman imprint attributed by catalogue",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Ἀκολουθίαι τῶν ἀνωνύμων, 1738",
+      "witness_ids": [
+        "eastern:byz-greek-1738"
+      ],
+      "text_binding": "native-book:byzantine-1738-chrysostom-anaphora"
+    },
+    {
+      "id": "byzantine-stages:greek1873",
+      "label": "Greek Euchologion printing with explicit choir hymn at the intercession",
+      "date_label": "1873 publication",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Εὐχολόγιον τὸ μέγα, Rome, Propaganda Fide, 1873",
+      "witness_ids": [
+        "eastern:byz-greek-1873"
+      ],
+      "text_binding": "native-book:byzantine-1873-chrysostom-anaphora"
+    }
+  ],
+  "review_files": {
+    "packet_sha256": "697e54f647af0ff7633b690f4c596cb4c86b74d8c249394bb9d11840272b892d",
+    "cold_review_sha256": "b7bb0a223e51a6d57da3dc8541ee542038f6a671e6665a0e745e6e4770526337"
+  },
+  "independent_review": "The independent rereading found both abbreviated praise and a blessing on f. 34v. It distinguishes the text there from Brightman’s expansion. The plural portions and chalices on f. 35v were checked again. The conflicting pronoun readings for 1754 p. 53 remain unresolved. The imprint attribution for the volume dated 1738 is qualified.",
+  "placements": [
+    {
+      "transition": "byzantine-stages:barberini-to-greek1738-chrysostom",
+      "evidence_level": "text-collated",
+      "change_count": 20,
+      "parts": {
+        "preparation": 1,
+        "opening": 2,
+        "entrances": 2,
+        "readings": 1,
+        "dialogue": 1,
+        "thanksgiving": 1,
+        "sanctus": 1,
+        "institution": 2,
+        "offering": 1,
+        "epiclesis": 2,
+        "saints": 1,
+        "departed": 2,
+        "living": 1,
+        "communion": 2
+      }
+    },
+    {
+      "transition": "byzantine-stages:greek1738-to-greek1754-chrysostom",
+      "evidence_level": "text-collated",
+      "change_count": 3,
+      "parts": {
+        "institution": 1,
+        "departed": 1,
+        "living": 1
+      }
+    },
+    {
+      "transition": "byzantine-stages:greek1754-to-1873-choir-printing",
+      "evidence_level": "text-collated",
+      "change_count": 13,
+      "parts": {
+        "peace": 1,
+        "dialogue": 2,
+        "sanctus": 1,
+        "living": 1,
+        "doxology": 1,
+        "communion": 3,
+        "directions": 2,
+        "offering": 1,
+        "saints": 1
+      }
+    },
+    {
+      "transition": "byzantine-stages:barberini-to-greek1873-chrysostom",
+      "evidence_level": "text-collated",
+      "change_count": 4,
+      "parts": {
+        "dialogue": 1,
+        "offering": 1,
+        "doxology": 1,
+        "communion": 1
+      }
+    }
+  ],
+  "remaining_gaps": [
+    {
+      "id": "byzantine-stages:greek-medieval",
+      "missing": "The prayers selected from Barberini have yet to be traced through dated medieval witnesses to the earliest Greek printings."
+    },
+    {
+      "id": "byzantine-stages:greek-original",
+      "missing": "The physical extent of the 1738 copy, the exemplars behind the later printings, and changes outside the selected Chrysostom prayers and directions still need investigation."
+    }
+  ],
+  "unexamined": [
+    "Remaining manuscript, complete intervening manuscript history, unexamined sections of all volumes, full alternate copies, textual ancestry, dates of introduction, performance or reception, all other anaphoras.",
+    "No claim of fresh access to the original Google entire-volume ZIP or PDF. Existing pixel-verified inventories are distinct from the re-inspected viewer images here."
+  ],
+  "storage": "Retain bibliographic metadata, image or page locators, findings and checksums here. New research copies and review packets are temporary. Previously registered sources and transcriptions retain their own storage and rights records. No new right to distribute images or texts is inferred.",
+  "acquisitions": [
+    {
+      "url": "https://archive.org/download/b29353233/b29353233.pdf",
+      "sha256": "254f7d21b44436bdbac565b6f932d9e38d6ef8a062d9a8d944957e1a5d607ef0",
+      "bytes": 46643304,
+      "pages": "PDF 5, 103, 414–450 correspond to title, p. ci, p. 308 (key), pp. 309–344. Selected Chrysostom passages only, excluding Basil and supplements. Blank Chrysostom columns not separately reviewed."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/manifest.json",
+      "sha256": "c6678761047f4b05904fa30bcd5741db14e399070442d056377783165e131d5f",
+      "bytes": 692812,
+      "pages": "manifest"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0051_fa_0023r.jp2/full/800,/0/default.jpg",
+      "sha256": "29db111d5adbb70a69b6ac9550a7ee33ff4378be517879fb6ee47f9a8ddae155",
+      "bytes": 138103,
+      "manifest_position": 51,
+      "label": "23r",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0051"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0052_fa_0023v.jp2/full/800,/0/default.jpg",
+      "sha256": "86a1d003ae458aba6fd692919b0c1ac5ec33b97703fdf9db72adb333f2df2a12",
+      "bytes": 128652,
+      "manifest_position": 52,
+      "label": "23v",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0052"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0053_fa_0024r.jp2/full/800,/0/default.jpg",
+      "sha256": "80b30d4a73d62778c90c001b1b01e134247b4662e91a90cce8342eec8701ed2e",
+      "bytes": 126978,
+      "manifest_position": 53,
+      "label": "24r",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0053"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0054_fa_0024v.jp2/full/800,/0/default.jpg",
+      "sha256": "c9a20ebd2f565ccc1e429baaf7e27db676d97d7770a2484bad37996d22e4ebb2",
+      "bytes": 153495,
+      "manifest_position": 54,
+      "label": "24v",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0054"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0055_fa_0025r.jp2/full/800,/0/default.jpg",
+      "sha256": "e145fee273fd533c0cf7f8b821bb5ddda3b5a8f37b14e74c6de87694ae5c6cd6",
+      "bytes": 145784,
+      "manifest_position": 55,
+      "label": "25r",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0055"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0056_fa_0025v.jp2/full/800,/0/default.jpg",
+      "sha256": "eb9e6e478f7f6bae97cef7a80d664a867cdcf83cc7b5ac9a57bc9e775eb887f2",
+      "bytes": 133538,
+      "manifest_position": 56,
+      "label": "25v",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0056"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0057_fa_0026r.jp2/full/800,/0/default.jpg",
+      "sha256": "2e3a5017f54ecc00d811376b9ceb77b3f438f0d76e9a68ef5c27c6bef2d08870",
+      "bytes": 128715,
+      "manifest_position": 57,
+      "label": "26r",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0057"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0058_fa_0026v.jp2/full/800,/0/default.jpg",
+      "sha256": "2c78eec70719c14cb4e4e79dac33446c7bd98356bf93d321de7403cea3782fde",
+      "bytes": 143624,
+      "manifest_position": 58,
+      "label": "26v",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0058"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0059_fa_0027r.jp2/full/800,/0/default.jpg",
+      "sha256": "76aa11d5c58a38ca160b762e575026314946622bb6782c7c421d564d7e8ba553",
+      "bytes": 143206,
+      "manifest_position": 59,
+      "label": "27r",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0059"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0060_fa_0027v.jp2/full/800,/0/default.jpg",
+      "sha256": "715124afc1452d4c29d75c13540891631bb9f6c2a5efae7732732d62c81f0fa7",
+      "bytes": 134530,
+      "manifest_position": 60,
+      "label": "27v",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0060"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0061_fa_0028r.jp2/full/800,/0/default.jpg",
+      "sha256": "093d30814cf5a1e5d579f580b6c97feb4a226aa22195eee4e06dd97e225f4194",
+      "bytes": 132454,
+      "manifest_position": 61,
+      "label": "28r",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0061"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0062_fa_0028v.jp2/full/800,/0/default.jpg",
+      "sha256": "4a088a947654a4278cef9e183ae0b290555665a0b25f3375fb5fc1d5b349b785",
+      "bytes": 146231,
+      "manifest_position": 62,
+      "label": "28v",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0062"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0063_fa_0029r.jp2/full/800,/0/default.jpg",
+      "sha256": "fa138fedd44e60f03fedd9a4a6a8beed9c144ab975f3059f5f3a2d7020c71154",
+      "bytes": 145584,
+      "manifest_position": 63,
+      "label": "29r",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0063"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0064_fa_0029v.jp2/full/800,/0/default.jpg",
+      "sha256": "a5ff66c34f4c8959fffe94fe0145a3cbfb2263130b338e7bd7eb019278af334b",
+      "bytes": 138764,
+      "manifest_position": 64,
+      "label": "29v",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0064"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0065_fa_0030r.jp2/full/800,/0/default.jpg",
+      "sha256": "6a0ed18a0e812e3bb917c7eb584b17d167460cbf33dcbb75dcff4f876a1dd137",
+      "bytes": 123425,
+      "manifest_position": 65,
+      "label": "30r",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0065"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0066_fa_0030v.jp2/full/800,/0/default.jpg",
+      "sha256": "d09776deb904e73b58aada9850835a0b7f5b1df8989f7caf333d2fbbcebc58bd",
+      "bytes": 139067,
+      "manifest_position": 66,
+      "label": "30v",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0066"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0067_fa_0031r.jp2/full/800,/0/default.jpg",
+      "sha256": "ad37eac1cef6b1a449638989d9efdc8cd08c2b3707d66399c21c146ef985e962",
+      "bytes": 135862,
+      "manifest_position": 67,
+      "label": "31r",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0067"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0068_fa_0031v.jp2/full/800,/0/default.jpg",
+      "sha256": "ced73dcd82340cfc0622bbde156f9df870fa3faccb5d90753b1d1237893c4e73",
+      "bytes": 135237,
+      "manifest_position": 68,
+      "label": "31v",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0068"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0069_fa_0032r.jp2/full/800,/0/default.jpg",
+      "sha256": "06d7fe3c893615c0285324b9ac0eb43afaa1a6bf8b62b5069df00590debabf68",
+      "bytes": 125546,
+      "manifest_position": 69,
+      "label": "32r",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0069"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0070_fa_0032v.jp2/full/800,/0/default.jpg",
+      "sha256": "f737cd015bf59e31b0305bbbb580727bd19db2662e2200b1b3234fda6ff65501",
+      "bytes": 150756,
+      "manifest_position": 70,
+      "label": "32v",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0070"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0071_fa_0033r.jp2/full/800,/0/default.jpg",
+      "sha256": "ea35006383f21328b0d664a9adb31559391af3126929fa93bc7cfdbea7a35f05",
+      "bytes": 139556,
+      "manifest_position": 71,
+      "label": "33r",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0071"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0072_fa_0033v.jp2/full/800,/0/default.jpg",
+      "sha256": "839fd0006d6c2891f2ff61f5d1f1e5231edd1401b1a35f245f76cabdf20722ff",
+      "bytes": 148517,
+      "manifest_position": 72,
+      "label": "33v",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0072"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0073_fa_0034r.jp2/full/full/0/default.jpg",
+      "sha256": "c1170959e76761a5b2b6aca1dda09a186ac53a3346c7f165282e853c0d879cac",
+      "bytes": 293759,
+      "manifest_position": 73,
+      "label": "34r",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0073"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0074_fa_0034v.jp2/full/800,/0/default.jpg",
+      "sha256": "cb1ee6a7dfd6b27161bd3bc57f69841653dc13db0dfd9911eab298b7bc85ccdb",
+      "bytes": 141751,
+      "manifest_position": 74,
+      "label": "34v",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0074"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0075_fa_0035r.jp2/full/800,/0/default.jpg",
+      "sha256": "8a930dc38bb7113133ab1b9e50e6a083479868f5229bda7f975817c236c7f6e6",
+      "bytes": 128298,
+      "manifest_position": 75,
+      "label": "35r",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0075"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0076_fa_0035v.jp2/full/800,/0/default.jpg",
+      "sha256": "56d2aa1ea4a0766f4ce46f60fbaacf4f2584f0d5623c6ae3fc0aee1a5c0fd5dc",
+      "bytes": 144537,
+      "manifest_position": 76,
+      "label": "35v",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0076"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0077_fa_0036r.jp2/full/800,/0/default.jpg",
+      "sha256": "6a4c2cd93a17b782e77bbde93174d94fec5e4ed02efbe8013bc7f31386c63eff",
+      "bytes": 123703,
+      "manifest_position": 77,
+      "label": "36r",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0077"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0078_fa_0036v.jp2/full/800,/0/default.jpg",
+      "sha256": "1459c4281be4ae579050fdc38344ed0bb0ec50dc1f0bea2a3e301e9f83a7b107",
+      "bytes": 130477,
+      "manifest_position": 78,
+      "label": "36v",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0078"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0079_fa_0037r.jp2/full/800,/0/default.jpg",
+      "sha256": "b38a419d26b03c94a0954892f7d2f4e95865bac41d65af2919c53c3726d8e2a2",
+      "bytes": 128439,
+      "manifest_position": 79,
+      "label": "37r",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0079"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.336/Barb.gr.336_0080_fa_0037v.jp2/full/800,/0/default.jpg",
+      "sha256": "7a50ccb3573a3a390882253ed1df7c590ac0b2dd972f6c6a259473bf226ff814",
+      "bytes": 131417,
+      "manifest_position": 80,
+      "label": "37v",
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Barb.gr.336/canvas/p0080"
+    },
+    {
+      "url": "https://iiif.onb.ac.at/presentation/ABO/Z157749701/manifest",
+      "sha256": "7b303e1823929306688f509c0e7580efc3da25c0df8c89c7baadc2e7083767cf",
+      "bytes": 1384990,
+      "pages": "manifest"
+    },
+    {
+      "url": "https://iiif.onb.ac.at/images/ABO/Z157749701/00000007/full/1050,/0/default.jpg",
+      "sha256": "e7d9778c181122ab730a4c617f2f5076c126d9c5671aa3bd1a483acc9b4374a5",
+      "bytes": 291520,
+      "manifest_position": 7,
+      "label": "page7",
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z157749701/canvas/page7"
+    },
+    {
+      "url": "https://iiif.onb.ac.at/images/ABO/Z157749701/00000009/full/1050,/0/default.jpg",
+      "sha256": "07c0d3984b096835d8eb2ffb0fd5a0c915c711679b6856f7b37c03a04acbdcb6",
+      "bytes": 378942,
+      "manifest_position": 9,
+      "label": "page9",
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z157749701/canvas/page9"
+    },
+    {
+      "url": "https://iiif.onb.ac.at/images/ABO/Z157749701/00000010/full/1050,/0/default.jpg",
+      "sha256": "b4074ae27568a67513e997c9dfe8998cb6008b6dcd2f0d5c1726a69a532a01e0",
+      "bytes": 233027,
+      "manifest_position": 10,
+      "label": "page10",
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z157749701/canvas/page10"
+    },
+    {
+      "url": "https://iiif.onb.ac.at/images/ABO/Z157749701/00000065/full/1050,/0/default.jpg",
+      "sha256": "731a054a24b261aa8e17dc4d7bdf82ac2837574f57a303ccbc6dbcd52b3c6a9f",
+      "bytes": 366934,
+      "manifest_position": 65,
+      "label": "page65",
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z157749701/canvas/page65"
+    },
+    {
+      "url": "https://iiif.onb.ac.at/images/ABO/Z157749701/00000065/150,2250,1900,450/full/0/default.jpg",
+      "sha256": "d66212a403c86622cd8cbe99d01833d5b662355c4bdb256e48b0c4bef918b13d",
+      "bytes": 126659,
+      "manifest_position": 65,
+      "label": "page65"
+    },
+    {
+      "url": "https://iiif.onb.ac.at/images/ABO/Z157749701/00000066/full/1050,/0/default.jpg",
+      "sha256": "bdb18ca25d20fffbb438afa4e5820f9e03ebd5d59b3b5ce4a04288f357d973d2",
+      "bytes": 351053,
+      "manifest_position": 66,
+      "label": "page66",
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z157749701/canvas/page66"
+    },
+    {
+      "url": "https://iiif.onb.ac.at/images/ABO/Z157749701/00000067/full/1050,/0/default.jpg",
+      "sha256": "ea00c94c17e947f8ebb7ca622af967ab1daf097160a64ab0d556b50f93df1806",
+      "bytes": 366292,
+      "manifest_position": 67,
+      "label": "page67",
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z157749701/canvas/page67"
+    },
+    {
+      "url": "https://iiif.onb.ac.at/images/ABO/Z157749701/00000067/120,500,1850,420/full/0/default.jpg",
+      "sha256": "aabe589a2c6a45c7c40aa5f5eb10677d1ee78e6a7768ca9f601034b289a4a3c0",
+      "bytes": 160186,
+      "manifest_position": 67,
+      "label": "page67"
+    },
+    {
+      "url": "https://iiif.onb.ac.at/images/ABO/Z157749701/00000067/120,100,1850,270/full/0/default.jpg",
+      "sha256": "337994e58b3012c1de4a536211d82fe4de282733aeb3b8c9d8264c8b0b42d27d",
+      "bytes": 73876,
+      "manifest_position": 67,
+      "label": "page67"
+    },
+    {
+      "url": "https://iiif.onb.ac.at/images/ABO/Z157749701/00000067/150,320,1750,200/full/0/default.jpg",
+      "sha256": "91a45b849d671b3aed8f1d932e2ce8a91836058373a20ddb56fd6988b4a532d4",
+      "bytes": 69962,
+      "manifest_position": 67,
+      "label": "page67"
+    },
+    {
+      "url": "https://iiif.onb.ac.at/images/ABO/Z157749701/00000068/full/1050,/0/default.jpg",
+      "sha256": "fde889080fd13f92aa50feb7e86656a94d1464a0a452b144b6f1088187f428e7",
+      "bytes": 354130,
+      "manifest_position": 68,
+      "label": "page68",
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z157749701/canvas/page68"
+    },
+    {
+      "url": "https://iiif.onb.ac.at/images/ABO/Z157749701/00000069/full/1050,/0/default.jpg",
+      "sha256": "36275253a9379ea365c27a50f89c3cf5d59a1de9cc73c4585ea462bfd711328f",
+      "bytes": 380292,
+      "manifest_position": 69,
+      "label": "page69",
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z157749701/canvas/page69"
+    },
+    {
+      "url": "https://iiif.onb.ac.at/images/ABO/Z157749701/00000069/180,2100,1850,500/full/0/default.jpg",
+      "sha256": "e7667ecddb0b7b479684b56144b5292a43cea8f010ad8f6079cea05f29b8099a",
+      "bytes": 196890,
+      "manifest_position": 69,
+      "label": "page69"
+    },
+    {
+      "url": "https://iiif.onb.ac.at/images/ABO/Z157749701/00000069/150,380,1850,900/full/0/default.jpg",
+      "sha256": "8db38e8e68d45bf79c56a1774b64ba275a00ffc7e8f53baa633c82e6e6dfd090",
+      "bytes": 337108,
+      "manifest_position": 69,
+      "label": "page69"
+    },
+    {
+      "url": "https://iiif.onb.ac.at/images/ABO/Z157749701/00000070/full/1050,/0/default.jpg",
+      "sha256": "ae765354955faa5a5fa711d8875e1e4f030257ded7835e711b0ad783365dc710",
+      "bytes": 344160,
+      "manifest_position": 70,
+      "label": "page70",
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z157749701/canvas/page70"
+    },
+    {
+      "url": "https://iiif.onb.ac.at/images/ABO/Z157749701/00000071/full/1050,/0/default.jpg",
+      "sha256": "68a213fa042f24ebe04f7bb74ad3c9fad25e3376d01595c899313c29be2d5e6c",
+      "bytes": 348504,
+      "manifest_position": 71,
+      "label": "page71",
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z157749701/canvas/page71"
+    },
+    {
+      "url": "https://iiif.onb.ac.at/images/ABO/Z157749701/00000076/full/1050,/0/default.jpg",
+      "sha256": "b0f00ecfbc170e68f7caa7e161364a7a8cfb03e915e038a61a37abc51992d866",
+      "bytes": 362638,
+      "manifest_position": 76,
+      "label": "page76",
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z157749701/canvas/page76"
+    },
+    {
+      "url": "https://iiif.onb.ac.at/images/ABO/Z157749701/00000077/full/800,/0/default.jpg",
+      "sha256": "7e261d72ee79cc4e613225db151253ee3ad3f9a39e13fc9c854ce0b60752f589",
+      "bytes": 231546,
+      "manifest_position": 77,
+      "label": "page77",
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z157749701/canvas/page77"
+    },
+    {
+      "url": "https://iiif.onb.ac.at/images/ABO/Z157749701/00000078/full/800,/0/default.jpg",
+      "sha256": "c5c7380b5afd4512aac2228e3053a48edcbdbf97a0f94aa3e990d48d690c6986",
+      "bytes": 225339,
+      "manifest_position": 78,
+      "label": "page78",
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z157749701/canvas/page78"
+    },
+    {
+      "url": "https://iiif.onb.ac.at/images/ABO/Z157749701/00000079/full/800,/0/default.jpg",
+      "sha256": "6c3b996f774d73a07debd0639961d69f1db37a86a39220f252e2e1a146237b22",
+      "bytes": 189583,
+      "manifest_position": 79,
+      "label": "page79",
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z157749701/canvas/page79"
+    },
+    {
+      "url": "https://iiif.onb.ac.at/images/ABO/Z157749701/00000080/full/800,/0/default.jpg",
+      "sha256": "068d32524df3cb05badfc87c91765b9dddf034e989271bb70abdcc51b0cb2cbc",
+      "bytes": 205662,
+      "manifest_position": 80,
+      "label": "page80",
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z157749701/canvas/page80"
+    },
+    {
+      "url": "https://iiif.onb.ac.at/images/ABO/Z157749701/00000081/full/800,/0/default.jpg",
+      "sha256": "75ed00d28066a8cd179d5a45d0f0ea1e29961ef822cc603f09b16ae2ca301dce",
+      "bytes": 226218,
+      "manifest_position": 81,
+      "label": "page81",
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z157749701/canvas/page81"
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP10",
+      "sha256": "2bccd7de48f88d7e861775770343065a285426eac0cc62fc7313517159861737",
+      "bytes": 114131,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP11",
+      "sha256": "d2241bc0113f29bdfa2855b3fad791da0473f0eff02c0a8a37e3e72eaf8ff24a",
+      "bytes": 115608,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP12",
+      "sha256": "0d17962c1aa2b93d05ec2de8769d4aa2acbb3d22f8e5121ce080c9a26b0a2073",
+      "bytes": 110314,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP13",
+      "sha256": "e014416a05188ea515badcde5a732aa30cec46587337885fca2e2365318cfe42",
+      "bytes": 115270,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP14",
+      "sha256": "e5fe13af48664612a9ee946871a732c915be9c5a28e3091ab8d6dc4401bfbc0a",
+      "bytes": 116534,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP15",
+      "sha256": "0d842f04bf0dcf3d76c00b11092396c77f4a9f8adfa88a9099c1caf578753052",
+      "bytes": 112168,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP16",
+      "sha256": "de300929c805afa0c5e6530b4db71b0cb6cf3e3f951b42f3c3dac46d53e96577",
+      "bytes": 107133,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP17",
+      "sha256": "d8323f37a42611bffb14fe1a586f001e223d46a965eb8a5199fd1398a8be59b4",
+      "bytes": 111923,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP18",
+      "sha256": "5af866fb71f787ca83f41e81836f1c9c6a411c1a64d92ce194b868238dc37485",
+      "bytes": 111021,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP19",
+      "sha256": "472656ca99b078cb6e8456701a4581368ca7ee1921ad769986e86e35d695e085",
+      "bytes": 106612,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP20",
+      "sha256": "bee7574b086d887ace1df3925bfb22408ae0b55c2041ce3f01548f2486505952",
+      "bytes": 109421,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP21",
+      "sha256": "df18e4328d0f134db08649a471ebdd525d9fc5f3d84565d9c573801a46927424",
+      "bytes": 111949,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP22",
+      "sha256": "c7a234054203cbd6ef98af427391b993d048d5121ba699f3b203e42f6023cf62",
+      "bytes": 111247,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP23",
+      "sha256": "565be4ea3b4e5a2c2460e62d287349006b756dfe297bf5695784c23fba30697f",
+      "bytes": 112479,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP24",
+      "sha256": "ed161d8db75defc0f2e0ffbafedefcdd9d4ba7f41f45614af2314479ba689977",
+      "bytes": 113176,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP25",
+      "sha256": "d98de78c298f863ececb5e4997b0d2258726ff20ab5906047e07e3da0ee1d271",
+      "bytes": 122413,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP26",
+      "sha256": "5d6615fd809c4640cb5fb8eb6fe3ba9f9d18d5f6514cd088d20930a34da5d453",
+      "bytes": 116769,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP27",
+      "sha256": "4a8d807a3e996f53ebfe7554d90c0e5b0a7175606ec857d7573c462f2b5a958c",
+      "bytes": 119357,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP28",
+      "sha256": "ed0de698f50c0d4ae84239e32ffdd2e4bc2938e08d8393d79799487e01eca79f",
+      "bytes": 121793,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP29",
+      "sha256": "8ff5eb8f2fe635fcc2daf53468d96026fc8b4105d06b0d8b694049d3bee7ba57",
+      "bytes": 118911,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP30",
+      "sha256": "bb9dbfbfa2416bb0eb5f7e0a5cfe415e6df3d6f3a5c5cf9b792689d080e2bd07",
+      "bytes": 120428,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP31",
+      "sha256": "e21d13dd8d4eca4b26524ec81761ce6483cba3242b5f20899118b676dd0533f6",
+      "bytes": 128245,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP32",
+      "sha256": "96e8cebad0e6c3bc41312be045ef348ffc5be22d060d1b4cb0447a765f707501",
+      "bytes": 129179,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP33",
+      "sha256": "18fd658159012c13ea4c855cf2f27f738b3133cd8d7a1e366a985a3af8f965a2",
+      "bytes": 125147,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP34",
+      "sha256": "e299d0525173c09ca8c93f423fab8aaf0d248e707784ccea52aec8a0562c7778",
+      "bytes": 129112,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP35",
+      "sha256": "ef0255b0eea6595313e7735b8b655e5a8f8fb8c31b18c475f8a1d8b2ac8a2e43",
+      "bytes": 124382,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP36",
+      "sha256": "3251121f21b80df824ffc5dde051343d44c84c29f4fbd52cea85256d0cf20ac5",
+      "bytes": 117939,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP37",
+      "sha256": "a3671fafcd6ec70f55dfc069739b2496ecbdb0ec61aa50d990116b71f4096f6f",
+      "bytes": 128427,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP38",
+      "sha256": "a41b9f46e4755a677c56c9f342924584add56b5eff08ecfe0e4018ea2d5b8083",
+      "bytes": 117614,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP39",
+      "sha256": "c8b38bf273c80a36636a0c28bcfb71069c348e7cfcb3345aadefad42d973bc22",
+      "bytes": 122758,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP40",
+      "sha256": "4c72b3b531658b255b24abcdaf51cba226cd4832f6bc5e60a43267ea376b0bd1",
+      "bytes": 125296,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP41",
+      "sha256": "3981caf13959e4add5bdf0569347e6363a43c2885bfdd85d08ab4ab383eb796a",
+      "bytes": 116994,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP42",
+      "sha256": "e31b1d19069eee6f8451a6c967e052e2ac4649436fd33f0ef1601eab9e465089",
+      "bytes": 116576,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP43",
+      "sha256": "19d3ffc46dcffcc7876dfbf730c686d97612c25e7815eab33858d0a15af22c2d",
+      "bytes": 119278,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP44",
+      "sha256": "3afade525cfb7cbc6e9673742a0b994462494b8690e212b66af3ee86913bda72",
+      "bytes": 122053,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP45",
+      "sha256": "5a9f869d51ad7aed6aabe1fe98c11a0333b2d6c73dabda9b489674ef418816e7",
+      "bytes": 124376,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP46",
+      "sha256": "6f4f388059d1835e4073db61d6093707f4832747416f35cbacb3df8d194c9907",
+      "bytes": 121494,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP47",
+      "sha256": "2f0d03344bd262866703d7e4f03741b4a538dbfeced705a5a435369c05ad2192",
+      "bytes": 121209,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP48",
+      "sha256": "5de283aa9fa613fac6d7233892e96534e4a2b5338bd2ed3563b88f0a3fd29bcd",
+      "bytes": 115191,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP49",
+      "sha256": "5948e28ee0f823447d9b2e0039af3cdfaa23e0ee25aad4379a19706a6a42410e",
+      "bytes": 114623,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP5",
+      "sha256": "d14a764d77c7b5108d276d6314c0e5c7ec6f8912c41ad01cf504bd9cb85c2f0b",
+      "bytes": 100236,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP50",
+      "sha256": "6f39db3f333b0f58430a6e16b16c9f0814b01adece7342513ff635902b03d913",
+      "bytes": 108598,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP51",
+      "sha256": "5b28ab4e8a5d05cb9a6d6090a981764ca348f5d5223c8596c39e3a2668b4c02d",
+      "bytes": 109190,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP52",
+      "sha256": "c5e2a6743153c5a9c25508e02b89017ec74a9659381bf55f880d636de2927af2",
+      "bytes": 105693,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP7",
+      "sha256": "a55ec35beffa58893612454deb871ed900008a2aebf2b77b6e3cc45eb40528d6",
+      "bytes": 109566,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP8",
+      "sha256": "a4348dcbe5dca5fc53a244b70b84a52d6302dc4b4788abb4db1e0328625121cf",
+      "bytes": 114044,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC&pg=PP9",
+      "sha256": "db934217110ce85ba7dc4fee69821d82f6a5790c347d402deb12c3ad58f5a10a",
+      "bytes": 109652,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=B9BRAAAAcAAJ&pg=PA49",
+      "sha256": "a0466e7330913c039d94acc109847d831a1575c8974396bcf852f2e21ce7bbab",
+      "bytes": 112611,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=B9BRAAAAcAAJ&pg=PA50",
+      "sha256": "f02d9ab09af92c2174944caa17534da817322b262335d3dfd3a85696eff01e5e",
+      "bytes": 108863,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=B9BRAAAAcAAJ&pg=PA51",
+      "sha256": "1b71003aa54f94688caeffdb40312d2e2394f571e28ce74a2abdee0778e7b7ae",
+      "bytes": 111588,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=B9BRAAAAcAAJ&pg=PA52",
+      "sha256": "908473ed5485b9a10d96fda9787cf3b562c87977c97ea8f67aace85fe8d31770",
+      "bytes": 108503,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=B9BRAAAAcAAJ&pg=PA53",
+      "sha256": "6dee69304f1d4d2d5428b26cbf0677f30d207dad5cbecbeb7249f0737d0ef228",
+      "bytes": 118403,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=B9BRAAAAcAAJ&pg=PA54",
+      "sha256": "a208568b02e95ba44e2d9753565949e1f7d52f07febe32beb432c2742804125a",
+      "bytes": 107169,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=B9BRAAAAcAAJ&pg=PA55",
+      "sha256": "ad3fd29b4556c9d457b5fa012d0d5948ddd8527d2930b554b23ca620ad7a8ebc",
+      "bytes": 109803,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=B9BRAAAAcAAJ&pg=PA56",
+      "sha256": "24eb4bce93fd9f78af9eb65dd11c4f2d0477818f5b7a4a9f94d9e031443b0d1b",
+      "bytes": 104681,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=B9BRAAAAcAAJ&pg=PA57",
+      "sha256": "1b9a054f08bd6e0bc55c916e3eea22ef08f5e643a007bf48656fc070444fb0d6",
+      "bytes": 116810,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=B9BRAAAAcAAJ&pg=PA58",
+      "sha256": "c643af7c75adfa7f8aa1210d3bb9bf8d1f8ac340d5a36c26cca5e2126cd453ae",
+      "bytes": 108359,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=B9BRAAAAcAAJ&pg=PA59",
+      "sha256": "c11fdeedb259685797359a4a0c1661269d783758e1fe113e142a26017a688d72",
+      "bytes": 118443,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=B9BRAAAAcAAJ&pg=PA60",
+      "sha256": "9ee4d7bfe9bbf2ae439fbe3d48cb588de6ecc86ab795944461be2d333479fd3b",
+      "bytes": 109097,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=B9BRAAAAcAAJ&pg=PA61",
+      "sha256": "337f3f518c60ae9542a817fc118991163d756730f7a10ef26b54ddfccbb1c0b8",
+      "bytes": 106925,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=B9BRAAAAcAAJ&pg=PA62",
+      "sha256": "566c2c26b91e8cb54fe3fef1c4550c00385d6237d5a0556cbf9e3430ce6ac700",
+      "bytes": 108043,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=B9BRAAAAcAAJ&pg=PA63",
+      "sha256": "347d33d53abb99b9de582c47ac991d77496beae7c297c0429ab11a212338d818",
+      "bytes": 85925,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PA29",
+      "sha256": "f3acb269de7eb5068aa84e0cb64ab09a0526a9756a466bd2d04dd26a679f0361",
+      "bytes": 62017,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PA35",
+      "sha256": "9c44190bd93b4a567cdbf9a4915fc613f5a8b3ba830c2aae0d688075f1e8b6e4",
+      "bytes": 66347,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PA41",
+      "sha256": "0574a28b16e8dbc2afc9d1020685c82f865e7f5d2da0def85e1073a1dcad7314",
+      "bytes": 68439,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PA45",
+      "sha256": "dc50fbdefe115adb2031542fc1f8bf217674202b032725e55b2ac7dc103a76b6",
+      "bytes": 67289,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PA48",
+      "sha256": "dda911bb530729a6d1b77ea35a585bdb092a5b522d91cd78c7b05be644dc77b7",
+      "bytes": 66484,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PA54",
+      "sha256": "a3e0e8b413e6e45e862dbd7de65054f5bd6b78da3f4db74a1029cd92659372c3",
+      "bytes": 63993,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PA58",
+      "sha256": "93ab35e36ab600465025f876906e3b6f921eb456520a76b9ba2f3b6b0f9b54ac",
+      "bytes": 61727,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PA61",
+      "sha256": "10450fe95dea527ee824b9d555e259e016f248d74a18b6b32b005ddd6ad90b37",
+      "bytes": 57798,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PA62",
+      "sha256": "c3e0ccdcacebe39d57fd855f52a4903dc9d08f6d8f2f8e042919387257538b91",
+      "bytes": 67206,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PA63",
+      "sha256": "41119ea6423ab42579cf6fc4e5d701124e83c860692119a6502cb6a29f542e27",
+      "bytes": 64175,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PA64",
+      "sha256": "cfed622d828720898f342c190e435126deaadd1f87e55f6a9bedc84e6b348830",
+      "bytes": 40683,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PA65",
+      "sha256": "ae4d6cc63e7e7fce86b7e17c68c6a4ce7993998420d348b53276ad44fb6de2d4",
+      "bytes": 71626,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PA66",
+      "sha256": "8f207a0bd246dae24fb64be15abeb927f7bcb76fa1c4f46fa7dcbce00bb9180c",
+      "bytes": 70998,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PA67",
+      "sha256": "f09cccdcb7395868b057d160a9476e496fc3079d759e4f8af5ecf9c60f59591b",
+      "bytes": 63565,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PA68",
+      "sha256": "2f550d0c381db185dcba23f5dbe924ed6915fe13caac37cfa5c0fbdfca9b445c",
+      "bytes": 69281,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PA69",
+      "sha256": "9664be7ec16b8d6f40c8e92a5c5bbf6e653d8c15ade534459ab4f48ab3113edd",
+      "bytes": 62982,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PA70",
+      "sha256": "7dbbcbc043f8b12392ce5cb515d9f31eac62d4e32e6ff585810c022931ffd4ef",
+      "bytes": 63203,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PA71",
+      "sha256": "ca407c4d001b6a53413ff38e203a51a5a5fc3e6ff92cb08bc0517fe87ae6cfee",
+      "bytes": 63565,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PA72",
+      "sha256": "89eeb6f67871a4519dd2012cb0e1cf5145ed9dc86b93734c92c8aa31347b8c9f",
+      "bytes": 75313,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PA73",
+      "sha256": "35481977daa410942f89909e1cf161687556137b68288ee284bb4edc0a466d8d",
+      "bytes": 69876,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PA74",
+      "sha256": "1ce73b409ac1edf61848543ab4cc00924d70e23609e9b09512d0edb59923e386",
+      "bytes": 69100,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PA75",
+      "sha256": "ca17bd6988c1a80de194e6d1eecd3b20625c0af645b95ee33bd4ddd83a1fb50d",
+      "bytes": 62954,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PA76",
+      "sha256": "5e55ec73abeebd4beec0775ec63f1c72b4d9d3e02501ad05e24c33ce9c990b74",
+      "bytes": 65100,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PA77",
+      "sha256": "8dc46dac69817f095cdac5ecab08d8260141844fc1df6b13acfb41e5e870648b",
+      "bytes": 65261,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PA78",
+      "sha256": "2a9cdeb5742b0167cb03f126714e1e3c06d2b1464e80ae2a42e8d780664aeeb8",
+      "bytes": 51486,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PA79",
+      "sha256": "31f9ce94715ce440617fc21d117d2bd6d960f0f75378f969d07ea171a6d24bad",
+      "bytes": 57298,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PA80",
+      "sha256": "13c848b5eaab4b1628f62356a169aee50dea752f220ee6fd1c2e475dfc66a70e",
+      "bytes": 47381,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PA81",
+      "sha256": "06f6062e300bc1bfff613a0a9551b89161f44f0f2297ea05b3c478444cb53311",
+      "bytes": 60155,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    },
+    {
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC&pg=PP7",
+      "sha256": "8e7fb606b90a73bedf9d4ecb086348e33a1402f86c65d496e2de5f825115eb15",
+      "bytes": 17650,
+      "description": "Stable viewer page. Hash is of the retrieved viewer image, not of the embedding HTML."
+    }
+  ],
+  "dispositions": [
+    "Admit the BAV images for study and citation only, with no image publication. Brightman 1896 serves as the edition of the linked text. His source key and unmarked expansions matter especially at f.34v. The date remains Pinakes s. VIII 2/2, rather than the date of Brightman’s heading or edition.",
+    "Compare the 1738 collection under its dated title. Rome and Propaganda are catalogue attributions. Keep the three printed book acquisition records. Newly checked individual page images are hashed separately.",
+    "Keep existing Venice 1745 → Rome 1754 comparison distinct. The 1738 text already has choir Amens and named commemorations plus the Old Rome note, unlike that Venetian witness. Do not pool features by date. Corroborated the 1754 instructions and footnote with the independently fetched ONB manifest cited by byzantine-small-2026-12:rome1754.",
+    "1754 p.53 individual petition has conflicting pronoun expansions in tracked reading and checked versions. ONB canvas 69 magnification suggests the superscript resembles the feminine article before holy table on that page, unlike the masculine form on p.51. Leave the gender open. Compare the placement of the missing collective request without depending on that expansion.",
+    "Cross-reading byzantine-stages:barberini-to-greek1873-chrysostom distinguishes a cue attested f.31v and abbreviated blessing f.34v from the 1873 choir printing. These do not date first performance. 1754→1873 comparison separately treats what was printed at both ends of that interval."
+  ]
+}

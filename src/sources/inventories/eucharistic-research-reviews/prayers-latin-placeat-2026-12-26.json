@@ -1,0 +1,543 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "prayers-latin-placeat-2026-12-26",
+  "title": "Placeat tibi and the dismissal for the dead in Latin books",
+  "lane": "latin-placeat",
+  "side": "western",
+  "checked_on": "2026-12-26",
+  "reviewed_on": "2026-12-26",
+  "coverage_rows": [
+    "roman-curial",
+    "roman-modern",
+    "swiss-uses",
+    "mainz",
+    "sarum",
+    "hereford",
+    "york",
+    "polish-uses",
+    "dominican",
+    "cistercian",
+    "ambrosian"
+  ],
+  "target_inventory": "src/sources/inventories/catholic-eucharistic-history-v1.toml",
+  "uses": [
+    {
+      "use": "Roman",
+      "disposition": "Milan as printed by Lippe puts the blessing first. Burchard puts it after the prayer in the ordinary order. For the dead, the two directions of 1502 are at odds. The Roman Ritus of 1570 has an explicit sequence that the 1570 dismissal chants alone cannot establish. The specific directions on pp. 259, 255 and 356 respectively in the Roman books of 1604, 1635 and 1922 also give Requiescant, Placeat, kiss, John, without a blessing."
+    },
+    {
+      "use": "Chur",
+      "disposition": "The blessing on image 337 precedes Placeat on 338, with hoc obsequium and placens et acceptabile. The short Johannine text on 337 is distinct from John 1:1–14 on 339. The ending on 335–340 has no Requiescant. The direction at the end of 588 treats the priest’s blessing as the termination of Mass."
+    },
+    {
+      "use": "Mexico City",
+      "disposition": "In 1561 the ordinary sequence puts Placeat before the blessing. The paragraph for the dead gives Requiescant, Amen and a blessing beginning Deus vita vivorum, with its own Amen. It does not specify a new position for Placeat. No Last Gospel appears between these directions and the sacristy thanksgiving."
+    },
+    {
+      "use": "Mainz",
+      "disposition": "The incomplete Columbia witness at f. 100r associates the kiss with the words. The prayer asks that the sacrifice be placens. Only the registered fragment has been searched."
+    },
+    {
+      "use": "Sarum",
+      "disposition": "The Crawford text in Legg, pp. 228–229, has sacrificium laudis and optuli. After the prayer the priest rises, kisses the altar and signs himself."
+    },
+    {
+      "use": "Hereford",
+      "disposition": "Henderson, p. 135, prints Requiescant and Amen for the dead before the direction to bow and say Placeat. The notated series is separate."
+    },
+    {
+      "use": "York",
+      "disposition": "The composite main reading specifies a quiet voice on p. 204. The direction for the dead on p. 211 belongs to MS D in the C and D series. No attribution of that direction to a particular printed edition."
+    },
+    {
+      "use": "Kraków",
+      "disposition": "The registered orders of 1484 and 1532 differ in the bow, word order, hoc, ego and the ending. Neither contains a Requiescant direction in the covered extent. The 1532 Agnus for the dead is a different locus."
+    },
+    {
+      "use": "Dominican",
+      "disposition": "The abbreviated Qui of 1484, full form of 1553 and Per Christum of 1603 and 1604 are distinguished. The last three witnesses have Requiescant in a series of settings. Its printed location does not fix the point of recitation."
+    },
+    {
+      "use": "Cistercian",
+      "disposition": "The 1606 text has sancta Trinitas vnus Deus. The separate 1657 Pater noster selection does not reach Placeat."
+    },
+    {
+      "use": "Ambrosian",
+      "disposition": "The 1640, 1712 and 1902 books say Deus and servitutis nostrae. The later books specify more gestures. The 1902 direction adds profunde to the bow. For the dead the petition beginning Animae istorum includes requiescant in pace before Placeat and the blessing is omitted."
+    }
+  ],
+  "searches": [
+    "All 47 registered Latin bindings, 2,088 checked units. Searched the concluding prayer separately from the words placeat tibi in the offertory. Checked the petition for mercy and both singular offering verbs. Compared the address, possessor, opening of the conclusion and attached directions.",
+    "Masses for the dead in the registered material. Read the separate rules in Burchard, the 1570 Ritus, the general and special directions in the 1962 copy, and the endings at Chur and Mexico. A chant list alone cannot fix the order of actions."
+  ],
+  "findings": [
+    "Twenty bindings contain the concluding prayer. Sixteen address the Trinity alone, one adds unus Deus and three address Deus. The three with Deus have nostrae and the other seventeen have meae or mee. All twenty have two first person singular offering verbs, including optuli in Sarum. Servitutis itself remains singular.",
+    "Address, possessive and ending are comparison labels normalized for case, ligatures, accents and u/v. Qui denotes a family of conclusions including short cues. The unit and passage identify the witness wording in each case."
+  ],
+  "versions": [
+    {
+      "book": "ambrosian-1640-ordo-missae",
+      "unit": "ordo.conclusio.placeat-tibi",
+      "record": "western:ambrosian-1640-print",
+      "ref": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile",
+      "locus": "p. 210",
+      "unit_sha256": "e1c427028b857241b6c1f7f1f18b0ae4060628f98a4151649293e0b533936898",
+      "passage": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-conclusio-oratio-placeat-tibi",
+      "date": "Printed at Milan, 1640",
+      "address": "Deus",
+      "possessive": "nostrae",
+      "offering": "obtuli",
+      "closing": "Per Christum"
+    },
+    {
+      "book": "ambrosian-1712-ordo-missae",
+      "unit": "ordo.conclusio.placeat-tibi",
+      "record": "western:ambrosian-1712-bsb-liturg-182",
+      "ref": "passage.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordo-facsimile",
+      "locus": "p. 158",
+      "unit_sha256": "a29b637bc5dee4db2d3b10d832a83277794f59f166533f0884be4260d4cd97fb",
+      "passage": "passage.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordo-conclusio-oratio-placeat-tibi",
+      "date": "Printed at Milan, 1712",
+      "address": "Deus",
+      "possessive": "nostrae",
+      "offering": "obtuli",
+      "closing": "Per Christum"
+    },
+    {
+      "book": "ambrosian-1902-ordo-missae",
+      "unit": "ordo.conclusio.placeat-tibi",
+      "record": "western:ambrosian-1751-1902",
+      "ref": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile",
+      "locus": "p. 248",
+      "unit_sha256": "237b75534b82e9d8f13b7af6e6aaa6a4d1c57c219ccef33b6ef742f6f292b554",
+      "passage": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-conclusio-oratio-placeat-tibi",
+      "date": "Published 1902; read here in the edition of 1913",
+      "address": "Deus",
+      "possessive": "nostrae",
+      "offering": "obtuli",
+      "closing": "Per Christum"
+    },
+    {
+      "book": "burchard-1502-ordo-missae",
+      "unit": "ordo.conclusio.placeat-tibi",
+      "record": "western:burchard-ordo-1502",
+      "ref": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile",
+      "locus": "p. 166",
+      "unit_sha256": "bfac92ab860887e554bc595a3c56797d88c598e56e7fb3370fdfa89fbe42e2fa",
+      "passage": "passage.johannes-burchard.ordo-missae.1904-london-legg.ordo-conclusio-oratio-placeat-tibi",
+      "date": "Printed at Rome, 29 August 1502; read here in the edition of 1904",
+      "address": "sancta Trinitas",
+      "possessive": "mee",
+      "offering": "obtuli",
+      "closing": "Per Christum"
+    },
+    {
+      "book": "cistercian-1606-post-canon",
+      "unit": "unit.cistercian-1606.post-canon.placeat-tibi",
+      "record": "western:cistercian-1606",
+      "ref": "passage.cistercian-order.missale-cisterciense.paris-marnef-cavellat-1606.post-canon-facsimile",
+      "locus": "Printed 199",
+      "unit_sha256": "87afcf27c1ef89e7ec6ce8157271a6b6a531cd357c4ef3949f0c3dba9ca40e52",
+      "passage": "passage.cistercian-order.missale-cisterciense.paris-marnef-cavellat-1606.post-canon-placeat-tibi",
+      "date": "1606 Paris publication",
+      "address": "sancta Trinitas unus Deus",
+      "possessive": "meae",
+      "offering": "obtuli",
+      "closing": "Qui"
+    },
+    {
+      "book": "dominican-1484-ordo-missae",
+      "unit": "ordo.conclusio.placeat-tibi",
+      "record": "latin-missal:praedicatorum-venetiis-1484",
+      "ref": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-facsimile",
+      "locus": "f. 118r col. 1",
+      "unit_sha256": "cc552b0f13cd227399fd19fd6362c939d11873869aea2e2cb47eb4f0f85016b9",
+      "passage": "passage.order-of-preachers.missale.1484-venice-frankfordia.ordo-conclusio-oratio-placeat-tibi",
+      "date": "1484 Venice publication",
+      "address": "sancta Trinitas",
+      "possessive": "mee",
+      "offering": "obtuli",
+      "closing": "Qui"
+    },
+    {
+      "book": "dominican-1553-ordo-missae",
+      "unit": "ordo.conclusio.placeat-tibi",
+      "record": "western:dominican-1553-venice-giunta",
+      "ref": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile",
+      "locus": "recto numbered 92, col. 2",
+      "unit_sha256": "994fb8516f08fab5509e4e3749bc1fd8bdaa2e4e05f6ee1d20764e286fd01b65",
+      "passage": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-conclusio-oratio-placeat-tibi",
+      "date": "1553 Venice publication",
+      "address": "sancta Trinitas",
+      "possessive": "meae",
+      "offering": "obtuli",
+      "closing": "Qui"
+    },
+    {
+      "book": "dominican-1603-ordo-missae",
+      "unit": "ordo.conclusio.placeat-tibi",
+      "record": "western:dominican-1603-rome-ciacconi",
+      "ref": "passage.order-of-preachers.missale.1603-rome-ciacconi.ordo-facsimile",
+      "locus": "p. 201 col. 2",
+      "unit_sha256": "fa050146aced793061ba3b314da5fbd61f8afa5026552c34856dfbb0f22729bc",
+      "passage": "passage.order-of-preachers.missale.1603-rome-ciacconi.ordo-conclusio-oratio-placeat-tibi",
+      "date": "1603 Rome publication",
+      "address": "sancta Trinitas",
+      "possessive": "meae",
+      "offering": "obtuli",
+      "closing": "Per Christum"
+    },
+    {
+      "book": "dominican-1604-ordo-missae",
+      "unit": "ordo.conclusio.placeat-tibi",
+      "record": "latin-missal:praedicatorum-xavierre-1604",
+      "ref": "passage.order-of-preachers.missale.1604-rome-xavierre.ordo-facsimile",
+      "locus": "p. 189 col. 2 - p. 190 col. 1",
+      "unit_sha256": "c7807df606d7c33dda42521fd355d9cdf0c1ec8060fdf7f1f51868ff4f5ac663",
+      "passage": "passage.order-of-preachers.missale.1604-rome-xavierre.ordo-conclusio-oratio-placeat-tibi",
+      "date": "1604 Rome publication",
+      "address": "sancta Trinitas",
+      "possessive": "meae",
+      "offering": "obtuli",
+      "closing": "Per Christum"
+    },
+    {
+      "book": "hereford-1502-ordo-missae",
+      "unit": "ordo.conclusio.placeat-tibi",
+      "record": "western:hereford-1502",
+      "ref": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile",
+      "locus": "p. 135",
+      "unit_sha256": "3c468824cba15808279c50899d03923e8ee97795a197d3ae27e638f87774b7ad",
+      "passage": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-conclusio-oratio-placeat-tibi",
+      "date": "Printed at Rouen, 1 September 1502; read here in the edition of 1874",
+      "address": "sancta Trinitas",
+      "possessive": "meae",
+      "offering": "obtuli",
+      "closing": "Qui"
+    },
+    {
+      "book": "krakow-1484-ordo-missae",
+      "unit": "ordo.conclusio.placeat-tibi",
+      "record": "western:ce-krakow-krakow-1484",
+      "ref": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile",
+      "locus": "f. 96r",
+      "unit_sha256": "206113e0719d47295e26b546aa4089456035c9e5aeb9cc431340c08f7cafa6ba",
+      "passage": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-conclusio-oratio-placeat-tibi",
+      "date": "Printed at Mainz, 10 November 1484",
+      "address": "sancta Trinitas",
+      "possessive": "mee",
+      "offering": "obtuli",
+      "closing": "Qui"
+    },
+    {
+      "book": "krakow-1532-ordo-missae",
+      "unit": "ordo.conclusio.placeat-tibi",
+      "record": "western:ce-krakow-krakow-1532",
+      "ref": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-second-copy",
+      "locus": "f. 192r",
+      "unit_sha256": "d1edbdc2988d1c2aaa485292d43797ec448c3a5dfd9a18b48fa054350e0374cb",
+      "passage": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-conclusio-oratio-placeat-tibi",
+      "date": "Printed at Venice, August 1532",
+      "address": "sancta Trinitas",
+      "possessive": "mee",
+      "offering": "obtuli",
+      "closing": "Per Christum"
+    },
+    {
+      "book": "mainz-1458-canon-missae",
+      "unit": "ordo.conclusio.placeat-tibi",
+      "record": "western:mainz-canon-missae-1458",
+      "ref": "passage.catholic-church.canon-missae.1458-mainz-fust-schoeffer.ordo-facsimile",
+      "locus": "f. 100r",
+      "unit_sha256": "0d4629709b7115cfa4fd931d7b00be53d28e177e878f3e233aceb48df6376621",
+      "passage": "passage.catholic-church.canon-missae.1458-mainz-fust-schoeffer.ordo-conclusio-oratio-placeat-tibi",
+      "date": "Printed at Mainz about 1458; the book has no date",
+      "address": "sancta Trinitas",
+      "possessive": "mee",
+      "offering": "obtuli",
+      "closing": "Per Christum"
+    },
+    {
+      "book": "roman-1474-ordo-missae",
+      "unit": "ordo.conclusio.placeat-tibi",
+      "record": "western:roman-1474",
+      "ref": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile",
+      "locus": "Lippe p. 211 ll. 32-39",
+      "unit_sha256": "2999dd38004f3eab3fd751ba1ba08ce784ae534d021232cdf8b97e6116d17e58",
+      "passage": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-conclusio-oratio-placeat-tibi",
+      "date": "Printed at Milan, 6 December 1474; read here in the edition of 1899",
+      "address": "sancta Trinitas",
+      "possessive": "mee",
+      "offering": "obtuli",
+      "closing": "Per Christum"
+    },
+    {
+      "book": "roman-1570-ordo-missae",
+      "unit": "ordo.conclusio.placeat-tibi",
+      "record": "western:roman-1570-rome-faletti-varisco",
+      "ref": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile",
+      "locus": "p. 291 cols. 1-2",
+      "unit_sha256": "f2c5ca99954a1d71d92dd586b31eaad63502f09b9ffeaecc35bf0525fefecf5d",
+      "passage": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-conclusio-oratio-placeat-tibi",
+      "date": "1570 Rome publication",
+      "address": "sancta Trinitas",
+      "possessive": "meae",
+      "offering": "obtuli",
+      "closing": "Per Christum"
+    },
+    {
+      "book": "roman-1604-ordo-missae",
+      "unit": "ordo.conclusio.placeat-tibi",
+      "record": "western:roman-1604-rome-vatican-bncr-aappauhry9ic",
+      "ref": "passage.catholic-church.missale-romanum.vatican-typica-1604.ordo-facsimile",
+      "locus": "p. 259 cols. 1-2",
+      "unit_sha256": "22b845de5f358b93c688e9551b9a05a3642948e4ee69229bf4909c8415a8e216",
+      "passage": "passage.catholic-church.missale-romanum.vatican-typica-1604.ordo-conclusio-oratio-placeat-tibi",
+      "date": "1604 Rome, Typographia Vaticana publication (title MDCIIII); Cum sanctissimum dated 7 July 1604",
+      "address": "sancta Trinitas",
+      "possessive": "meae",
+      "offering": "obtuli",
+      "closing": "Per Christum"
+    },
+    {
+      "book": "roman-1635-ordo-missae",
+      "unit": "ordo.conclusio.placeat-tibi",
+      "record": "western:roman-modern-1635-vatican-gb-xnc4a07qpqqc",
+      "ref": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile",
+      "locus": "p. 255 col. 2",
+      "unit_sha256": "3675a9b2363a51f476272cae1e9f7a2a0b3663a0fdc38724845faf6c127e9bd4",
+      "passage": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-conclusio-oratio-placeat-tibi",
+      "date": "1635 Rome, Typographia Vaticana printing (title and colophon MDCXXXV) of the Urbanian recension approved by Si quid est, 2 September 1634",
+      "address": "sancta Trinitas",
+      "possessive": "meae",
+      "offering": "obtuli",
+      "closing": "Per Christum"
+    },
+    {
+      "book": "roman-1922-ordo-missae",
+      "unit": "ordo.conclusio.placeat-tibi",
+      "record": "western:roman-1922-tours-mame-editio-quarta",
+      "ref": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-facsimile",
+      "locus": "p. 355 col. 1",
+      "unit_sha256": "d3b291292636fd91efae844729a9b904724fbacf1840a91204892cd7fd04da23",
+      "passage": "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-conclusio-oratio-placeat-tibi",
+      "date": "1922 Tours imprint (MCMXXII); approved by the Archbishop of Tours, 17 May 1922",
+      "address": "sancta Trinitas",
+      "possessive": "meae",
+      "offering": "obtuli",
+      "closing": "Per Christum"
+    },
+    {
+      "book": "sarum-crawford-ordo-missae",
+      "unit": "ordo.conclusio.placeat-tibi",
+      "record": "western:sarum-crawford-latin24",
+      "ref": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile",
+      "locus": "p. 228",
+      "unit_sha256": "1e1a67d11b8094b46ffee28b9237da751a0f48911159a0555400806d4d949c59",
+      "passage": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-conclusio-oratio-placeat-tibi",
+      "date": "Manuscript of the 13th century; read here in the edition of 1916",
+      "address": "sancta Trinitas",
+      "possessive": "mee",
+      "offering": "optuli",
+      "closing": "Qui"
+    },
+    {
+      "book": "york-printed-ordo-missae",
+      "unit": "ordo.conclusio.placeat-tibi",
+      "record": "western:york-printing-series",
+      "ref": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile",
+      "locus": "p. 204",
+      "unit_sha256": "0154e8f70f9447b5b91e215c3516c332c708f30fb8080d3dfb9da7d8ac575c64",
+      "passage": "passage.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-conclusio-oratio-placeat-tibi",
+      "date": "Printed editions of about 1509 to 1533; read here in the edition of 1874",
+      "address": "sancta Trinitas",
+      "possessive": "meae",
+      "offering": "obtuli",
+      "closing": "Qui"
+    }
+  ],
+  "additional_readings": [
+    {
+      "witness": "Chur 1497",
+      "locus": "BSB 2 Inc.c.a. 3508 m, images 335–340 and 588",
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb00043555?page=338"
+    },
+    {
+      "witness": "Besicken 1502, Munich copy",
+      "locus": "BSB 4 Liturg. 490, images 75 and 83",
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb10164323?page=75"
+    },
+    {
+      "witness": "Mexico 1561",
+      "locus": "John Carter Brown Library, f. 141r, n260",
+      "url": "https://archive.org/details/missaleromanumor00cath/page/n260/mode/1up"
+    },
+    {
+      "witness": "Rome 1570, Ritus compared with Order",
+      "locus": "Opening 014 right, sig. **2, both columns. Opening 174 right, p. 291. The separate chant on p. 292 was checked in the registered text.",
+      "url": "https://bc.dominikanie.pl/Content/176/download/"
+    },
+    {
+      "witness": "Roman Missal of 1962, copy with Joseph already in the Canon",
+      "locus": "Ritus XII.1, 4–5, XIII.1, PDF 66–67. General Rubrics §510e, PDF 33. All Souls, PDF 788 and funerals, PDF 937, 943.",
+      "url": "https://media.churchmusicassociation.org/pdf/missale62.pdf",
+      "finding": "Requiescant and Amen before a quiet Placeat and altar kiss. No blessing. The Last Gospel on All Souls contrasts with the direction to omit it when funeral absolution follows immediately. The facsimile does not give an unamended June state."
+    }
+  ],
+  "comparisons": [
+    "placeat-mainz-1458-and-roman-1474",
+    "placeat-burchard-1502-and-roman-1570",
+    "placeat-roman-1570-and-roman-1604",
+    "placeat-roman-1604-and-roman-1635",
+    "placeat-roman-1635-and-roman-1922",
+    "placeat-dominican-1484-and-dominican-1553",
+    "placeat-dominican-1553-and-dominican-1603",
+    "placeat-dominican-1603-and-dominican-1604",
+    "placeat-krakow-1484-and-krakow-1532",
+    "placeat-ambrosian-1640-and-ambrosian-1712",
+    "placeat-ambrosian-1712-and-ambrosian-1902",
+    "placeat-sarum-crawford-and-hereford-1502",
+    "placeat-hereford-1502-and-york-printed",
+    "placeat-roman-1474-and-krakow-1484",
+    "placeat-krakow-1484-and-dominican-1484",
+    "placeat-dominican-1553-and-cistercian-1606",
+    "placeat-hereford-1502-and-burchard-1502",
+    "placeat-roman-1635-and-ambrosian-1640",
+    "milan-1474-burchard-1502-placeat-tibi"
+  ],
+  "placements": [
+    {
+      "transition": "roman-stages-burchard-1502-to-1570",
+      "change": 4,
+      "part": "dismissal"
+    }
+  ],
+  "excluded_bindings": [
+    "ambrosian-biasca-ordo-missae",
+    "bremen-1511-canon-missae",
+    "cistercian-1606-canon",
+    "cistercian-1606-offertory",
+    "cistercian-1657-canon",
+    "cistercian-1657-offertory",
+    "cistercian-1657-pater-noster",
+    "dominican-1550-canon",
+    "dominican-1553-canon",
+    "dominican-1603-canon",
+    "dominican-1604-canon",
+    "gilbertine-woolley-1921-canon-missae",
+    "gregorian-wilson-1915-canon-missae",
+    "liege-1499-canon-missae",
+    "mozarabic-1500-benedictio-panis",
+    "mozarabic-1500-ordo-missae",
+    "mozarabic-1755-benedictio-panis",
+    "mozarabic-1755-ordo-missae",
+    "mozarabic-1804-benedictio-panis",
+    "mozarabic-1804-ordo-missae",
+    "paris-1481-canon-missae",
+    "roman-1570-canon-missae",
+    "roman-1604-canon-missae",
+    "roman-1635-canon-missae",
+    "stowe-warner-1915-canon-missae",
+    "tarazona-1500-canon-missae",
+    "verona-feltoe-1896-nativity-propers"
+  ],
+  "remaining_gaps": [
+    "The other 27 bindings supply no comparable concluding text in their registered extent. Several cover only the Canon, an offertory or another prayer. This says nothing about the rest of each book.",
+    "Check intervening manuscripts and impressions, especially other states of the 1502 printing and the 1501 Venetian text. No date for the resolution of the contrary directions, origin of Placeat or evidence of actual performance follows from the sequence observed here."
+  ],
+  "review_files": {
+    "packet_sha256": "1427025f8f225c0af389171566997bcb9cd4922125439811fe412a4a39a6aae2",
+    "cold_review_sha256": "b84bc3396f14fb697e2329447dd34ba20607b5ee93c6cf1f5b797a5228a2bab3",
+    "supplemental_readings": {
+      "rome_1570": "383b65d95bff2c521e30c7b1f4d6f696a515cf382bcb307c1a227df219a0a3fa",
+      "roman_1962": "2a6c9006a81ddfc559b1306161a3d345432be29dc8d1ce60803a370792dcec93",
+      "chur_1497": "eb98e103c9475f3311cf20d4113f992fb52fb5542f47c6b9a029e600aca1a2bd",
+      "mexico_1561": "24884872793277676de7690f3934d7ed0533b54d26b0286ef1f625a92cd0a96c",
+      "ambrosian": "3995e25d3f2b238b09b7fc64a0d2c9d6990abcb2c411dbcb7b86b833de9b6790",
+      "dominican_krakow": "9468c188035e3796502072268f88725bd653953b63bbf91cfcc8ad979e60a230",
+      "mainz_english": "05ae11cd42c10521da084aa9fc2d297456ed5492e0be151ccb763034564affdc"
+    }
+  },
+  "independent_review": "An independent count agreed on all 20 bindings, the three forms of address and singular offering verbs. Separate checks of the closing directions distinguish the 1570 chant entry in the bound text from the explicit rule on opening 014. The two passages of 1502 were checked both in Legg and in the original printing. Editorial witnesses, individual manuscripts and the special paragraphs for the dead are kept distinct.",
+  "storage": "The existing readings keep their original bindings. The new comparisons refer to checked passages. Retain these locators and digests. Additional inspection copies and review files are temporary.",
+  "acquisitions": [
+    {
+      "url": "https://archive.org/download/missaleromanumor00cath/missaleromanumor00cath.pdf",
+      "sha256": "aaa4055976c2a5e265a3acebc9413e37cd8447427494dac5fe2ebe771a298068"
+    },
+    {
+      "url": "https://media.churchmusicassociation.org/pdf/missale62.pdf",
+      "sha256": "648fdb8fe830ed65a08aa4a95de6f94424c533ddf2398c8fc26b18735fd3518a",
+      "bytes": 82815941
+    },
+    {
+      "id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.scan-014-png-eeb5415d",
+      "sha256": "eeb5415d8364a0e2f54a488e39237db61dd8cf11e444be7621fe1a783e910a95",
+      "member": "src/sources/works/catholic-church/missale-romanum/editions/rome-faletti-varisco-1570/artifacts/scan-014-png-eeb5415d/page.png",
+      "url": "https://github.com/spincyc/triptych-artifacts/releases/download/evidence-2026-11-02-v1/triptych-binaries-0004-ddc6d1ec4b8c25f9.tar"
+    },
+    {
+      "id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.scan-174-png-db429ac5",
+      "sha256": "db429ac53336ae2f0f910c349845684ef4f67d4bac2304d64f88d555d830ef87",
+      "member": "src/sources/works/catholic-church/missale-romanum/editions/rome-faletti-varisco-1570/artifacts/scan-174-png-db429ac5/page.png",
+      "url": "https://github.com/spincyc/triptych-artifacts/releases/download/evidence-2026-11-02-v1/triptych-binaries-0004-ddc6d1ec4b8c25f9.tar"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00043555/manifest",
+      "sha256": "3ef711c6c0fd201fbb86fdc50db3e2b42039cb7ef0724cc386d2b52207b1cd01"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00043555_00335/full/850,/0/default.jpg",
+      "sha256": "8ed7f8cc90611cafed88758f7f465f55be9217e338e7ec69ebdfa9d3bc458ff1"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00043555_00336/full/850,/0/default.jpg",
+      "sha256": "c8be65245c7557da4a5cf579573e13bf093ffd669ba3832fe2d45c95d1cd4077"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00043555_00337/full/1100,/0/default.jpg",
+      "sha256": "9e5f9bf261ab3df60ec28f136c4063e301dd39000274c6f72951a10e847ee74f"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00043555_00338/full/1100,/0/default.jpg",
+      "sha256": "63e78a9b14c7d915680fd7030c876c103db36b1c6c8a8804949adfa0beefb298"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00043555_00587/full/750,/0/default.jpg",
+      "sha256": "e3c4a96b0f052d6f2ebeff1ada19754ca629b0c659c953d03a35875971f6cd30"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00043555_00588/full/750,/0/default.jpg",
+      "sha256": "5b9eb1450f60daeaa70f4c51c5451132a9d6b1eb34dfc405faede2ddd860762c"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00043555_00337/full/1400,/0/default.jpg",
+      "sha256": "78f55e944e58cdad38c7f613b1e97e7acc6402ff0a63c9877054c31f8e6d5572"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00043555_00338/full/1450,/0/default.jpg",
+      "sha256": "09e42dc20463d4ce5f72024d0efaca4f5afb576a57b4022d19012facbe60679d"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00043555_00339/full/860,/0/default.jpg",
+      "sha256": "80268163aae7e703ef8927588d53134c7fc80ddea4d3082596055c84bd55c2f7"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00043555_00340/full/700,/0/default.jpg",
+      "sha256": "c09d255bd0fa174db0e784ac6cac74f460bf6afdf8f0c02117d4d470d5b597e2"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00043555_00588/full/1150,/0/default.jpg",
+      "sha256": "33892f64521f484314b6f120ac765874458579b28c0734fe668e1bb644c2c69f"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164323_00075/full/1000,/0/default.jpg",
+      "sha256": "89af9d2291e1bbd686482cc3aafcfd8e885635afb37bd3a04d6c50143c7a56b8"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164323_00083/full/1000,/0/default.jpg",
+      "sha256": "428c20293b1e09f425917115a7a33ebf65817106ac8f36c14857605006051c4f"
+    }
+  ]
+}

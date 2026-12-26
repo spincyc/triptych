@@ -3,32 +3,32 @@
   "record_type": "eucharistic-book-stage-coverage-audit",
   "audit_id": "stage-coverage-v1",
   "title": "Coverage limits and next evidence for the Eucharistic book-stage chronology",
-  "checked_on": "2026-12-24",
+  "checked_on": "2026-12-26",
   "scope": "Coverage crosswalk of the canonical candidate inventories and stage dossiers at the input hashes below. This audit reconciles their declared evidence, witnesses and gaps; it creates no stages, transitions, local reception claims or text-completion claims.",
   "inputs": [
     {
       "id": "presentation",
       "path": "src/sources/inventories/catholic-eucharistic-history-v1.toml",
-      "sha256": "eac9a9e3866e2b67a809174a1341af132d00583707c57604bbe425770367b9bc",
-      "byte_size": 694667
+      "sha256": "3dc5900122153c456586b0fc3c412e7b429a41d5e3dc0ad850ffd6420da885a2",
+      "byte_size": 786706
     },
     {
       "id": "eastern",
       "path": "src/sources/inventories/eastern-eucharistic-books-timeline-v1.toml",
-      "sha256": "ffc399ed73ec6eb6f6f5301da0fc7997a7900429cb70302a6fa2efc7c86d4fd3",
-      "byte_size": 1540565
+      "sha256": "bb06aa6635b7785aab471769abe56e19da90af35a868028d0b1257891303c7fe",
+      "byte_size": 1540815
     },
     {
       "path": "src/sources/inventories/eastern-liturgies-acts-v1.toml",
-      "sha256": "f68a791f5e2afd0d7035f45a805ed31976ccf956bae77d8d1c34f6819c5be3d1",
-      "byte_size": 299476,
+      "sha256": "1878b0c3dabd510886630e76a4b16bc4336876b6d5c136dd37cb9c52f0f90d1a",
+      "byte_size": 299684,
       "id": "eastern-liturgies"
     },
     {
       "id": "dossier:alexandrian-stages",
       "path": "src/sources/inventories/eucharistic-stages/alexandrian.json",
-      "sha256": "71485fff6b8428840fa937a243df86f40e8fdea20ecc8ef36e919f160bbafd08",
-      "byte_size": 154331
+      "sha256": "fce2d7758d1d06aa72511bc2e2f5b0f5f6b1757b10eeb29c15fa161ccb12bd1f",
+      "byte_size": 178280
     },
     {
       "id": "dossier:ambrosian",
@@ -39,8 +39,8 @@
     {
       "id": "dossier:armenian-eucharistic-stages",
       "path": "src/sources/inventories/eucharistic-stages/armenian.json",
-      "sha256": "5f390e27e5a7a29074d085e3cb10d625533d14727aa10a1251aa737e7e4a2b01",
-      "byte_size": 173553
+      "sha256": "b444d95c414f464343e78bc1a721bae293c011005c7995ac06c35d6390274d90",
+      "byte_size": 207847
     },
     {
       "id": "dossier:bursfelde",
@@ -57,8 +57,8 @@
     {
       "id": "dossier:byzantine-stages",
       "path": "src/sources/inventories/eucharistic-stages/byzantine.json",
-      "sha256": "881c8b4bf2e07c5ebe91abb0f0008c35066a1220b2c0946d331a2cbdace2e2b5",
-      "byte_size": 116936
+      "sha256": "eb0f97bf42361171eebff72ac975a2a5bc6019743566b65b87759962fbcc321e",
+      "byte_size": 169067
     },
     {
       "id": "dossier:canonical-orders",
@@ -75,8 +75,8 @@
     {
       "id": "dossier:chaldean-east-syriac",
       "path": "src/sources/inventories/eucharistic-stages/chaldean.json",
-      "sha256": "040fb2d98468b0265489bedb6645ef1df6c3de5f96a3cdca468b00e04e706370",
-      "byte_size": 109439
+      "sha256": "5847ec2a5382bbe2c41d50c44fab778ecf2ccd76ecb34edaf7990392baf1b5b3",
+      "byte_size": 140822
     },
     {
       "id": "dossier:cistercian-1606-1657",
@@ -135,8 +135,8 @@
     {
       "id": "dossier:global-mission-regional-2026-11",
       "path": "src/sources/inventories/eucharistic-stages/global-mission-regional-2026-11.json",
-      "sha256": "418e998510f284b4abdaa40e8504a791d2fabb99997fe6f538695a0ab6f4fe76",
-      "byte_size": 178174
+      "sha256": "40e67e6b8de062a0f7445845f7d66ebd594bcf097d4467d7846a4e8d573a6857",
+      "byte_size": 254874
     },
     {
       "id": "dossier:greek-italo-local-reception",
@@ -255,8 +255,8 @@
     {
       "id": "dossier:roman-stages",
       "path": "src/sources/inventories/eucharistic-stages/roman.json",
-      "sha256": "6f69f11729a9f347391e96308758dd2572697e4d6a5e5f05115619db58b6050c",
-      "byte_size": 234891
+      "sha256": "7266d1ea189988c22da75041155214990553863244aafc6464c83716f74184c1",
+      "byte_size": 400435
     },
     {
       "id": "dossier:romanian-blaj",
@@ -273,8 +273,8 @@
     {
       "id": "dossier:west-syriac-stages",
       "path": "src/sources/inventories/eucharistic-stages/west-syriac.json",
-      "sha256": "366e516691e171ed23a61dd6ffdeb4b767f52ae5a494a12984fe30d4c5d92c8f",
-      "byte_size": 122954
+      "sha256": "53b07b0669c8f7669789341623ef0b9763c26790612574c417425349b6ba6ef0",
+      "byte_size": 156344
     },
     {
       "id": "dossier:western-orders-2026-12",
@@ -297,14 +297,14 @@
     {
       "id": "legacy_latin",
       "path": "src/sources/inventories/latin-missal-acts-v1.toml",
-      "sha256": "c341d7fde225c27c007da5a3fd804dfafa40cc0ab93d47f248e75bba73c1ec1f",
-      "byte_size": 599902
+      "sha256": "8be0421f7b1815b1d44a95ca57a63b42fd7a64e76324764528e5269d4b59393d",
+      "byte_size": 599996
     },
     {
       "id": "western",
       "path": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
-      "sha256": "b268fbd23eb843fcfd13e16a8d096f86bb427c1a7ae99e691433f319c220c851",
-      "byte_size": 3062483
+      "sha256": "f1ae547d43f69bc4e4167ce296f02633def2412aa768ee80e28232764432201e",
+      "byte_size": 3063983
     },
     {
       "id": "dossier:byzantine-collations-2026-12",
@@ -405,8 +405,8 @@
     {
       "id": "dossier:low-countries-2026-12",
       "path": "src/sources/inventories/eucharistic-stages/low-countries-2026-12.json",
-      "sha256": "b511e3dde2a49055a4e239184cf8a92d1aa6c5d617fdbdf42d630ab2b328aa26",
-      "byte_size": 203064
+      "sha256": "f1c67c8840654c3c2f7ffa52c9f02660afec3097752d7e1bf2401585c36aee37",
+      "byte_size": 258759
     },
     {
       "id": "dossier:missions-2026-12",
@@ -11467,10 +11467,10 @@
     {
       "dossier_id": "low-countries-2026-12",
       "title": "The Mass in the Low Countries, Basel, Chur, Lausanne and Geneva",
-      "documented_stage_count": 37,
+      "documented_stage_count": 41,
       "provisional_stage_count": 0,
       "text_coverage_counts": {
-        "not-transcribed": 37
+        "not-transcribed": 41
       },
       "traditions": [
         {
@@ -12127,10 +12127,10 @@
           "label": "Postconciliar Latin Roman Missal"
         }
       ],
-      "documented_stage_count": 38,
+      "documented_stage_count": 39,
       "provisional_stage_count": 2,
       "text_coverage_counts": {
-        "not-transcribed": 34,
+        "not-transcribed": 35,
         "partial": 6
       },
       "status": "canonical-bounded-dossier-snapshot",
@@ -14327,7 +14327,7 @@
           "https://digitale-sammlungen.ulb.uni-bonn.de/i3f/v20/324533/manifest"
         ],
         "inspection": "Owning inventory and dossier metadata reviewed for this crosswalk; underlying source inspection and limits remain in their dated source records.",
-        "target": "The 1736 Arabic Creed is a checked complete constituent, with partial whole-book coverage. Identify Tuki’s exact exemplar, inspect original 1898/1934/1971 books and establish precise rubric, anaphora and later reception changes. Current owning route limit: Inspect the original 1898 and 1934 books and later Coptic/Arabic revisions; preserve 1934 as bibliography-only and Vat.copt.17 as collateral, without asserted Catholic reception or direct parentage. Coptic lane addition (2026-10-19): retrieve the full-view 1898 copy (HathiTrust oxu1.308011427) and the 1898 synodal acts; inspect the Rome 1971 book and the 1990 Basil liturgy with its patriarchal preface, and establish how the 1987–2009 Basil printings relate to the 1975–1990 revision; check images of the two Catholic manuscript Euchologia (Coptic Museum Liturgy 265 and BnF Arabe 5969), keeping the later correction layer of Liturgy 265 distinct. eastern-gaps batch 4 (2026-10-21): HathiTrust oxu1.308011427 is the 1902 Orthodox Euchologion of ʿAbd al-Masīḥ Ṣalīb, not the 1898 Catholic book, and no longer counts as a route to it; the 1898, 1934 and 1971 originals remain unlocated online. eastern-gaps batch 5 (2026-10-22): the 1898 synod acts (Rome 1899; Bonn copy) are read as the normative frame of the Catholic Euchologion (three anaphoras with incense offices, approved exemplars, obligatory printed exemplar, consecration and invocation rubrics). The 1898 book itself was not found in the HathiTrust catalogue API, archive.org, BnF or ULB Bonn's 92-title Coptic section; the Oxford HathiTrust item is the 1902 Orthodox Euchologion."
+        "target": "The 1736 Arabic Creed is a checked complete constituent, with partial whole-book coverage. Check the scholarly attribution to Vat.copt.17 at further loci, inspect original 1898/1934/1971 books and establish precise rubric, anaphora and later reception changes. Current owning route limit: Inspect the original 1898 and 1934 books and later Coptic/Arabic revisions; preserve 1934 as bibliography-only and Vat.copt.17 as collateral, without asserted Catholic reception or direct parentage. Coptic lane addition (2026-10-19): retrieve the full-view 1898 copy (HathiTrust oxu1.308011427) and the 1898 synodal acts; inspect the Rome 1971 book and the 1990 Basil liturgy with its patriarchal preface, and establish how the 1987–2009 Basil printings relate to the 1975–1990 revision; check images of the two Catholic manuscript Euchologia (Coptic Museum Liturgy 265 and BnF Arabe 5969), keeping the later correction layer of Liturgy 265 distinct. eastern-gaps batch 4 (2026-10-21): HathiTrust oxu1.308011427 is the 1902 Orthodox Euchologion of ʿAbd al-Masīḥ Ṣalīb, not the 1898 Catholic book, and no longer counts as a route to it; the 1898, 1934 and 1971 originals remain unlocated online. eastern-gaps batch 5 (2026-10-22): the 1898 synod acts (Rome 1899; Bonn copy) are read as the normative frame of the Catholic Euchologion (three anaphoras with incense offices, approved exemplars, obligatory printed exemplar, consecration and invocation rubrics). The 1898 book itself was not found in the HathiTrust catalogue API, archive.org, BnF or ULB Bonn's 92-title Coptic section; the Oxford HathiTrust item is the 1902 Orthodox Euchologion."
       },
       "caveat": "No claim of universal adoption, present obligation, complete chronology or a required unique Church edition.",
       "contextual_ancestry_candidates": [
@@ -14684,7 +14684,7 @@
         },
         {
           "candidate_id": "arm-1677-liturgia-eap-fsl-19-page-setting",
-          "label": "Խորհրդատետր [Khorhrdatetr] / Lyturgia Armena, Rome 1677: FSL A/711, distinct 19-page setting with correction appendices",
+          "label": "Խորհրդատետր / Lyturgia Armena and Ministerium Missae, Rome 1677, mixed sequence in FSL A/711",
           "start_year": 1677,
           "end_year": 1677,
           "date_role": "publication-year-on-title",
@@ -14693,7 +14693,7 @@
       ],
       "component_profile": "armenian",
       "component_coverage": "incomplete-not-certified",
-      "missing_stage_chain": "Need medieval Armenian witnesses, fuller comparison beyond the checked 1642/1677/1823 Creed passages, later altar books and modern original-language recension. The 1642 Armenian liturgical identity is established; its specific reception and whole-book parentage remain unverified. Distinguish Armenian-rite books from Roman-rite translations into Armenian. Armenian lane (2026-10-19): Rome 1777, Venice 1741, Trieste 1803, Venice 1809, Vienna 1858, the patriarchal Vienna 1879 book (title and 6 January 1879 declaration inspected; ordinary section not in the delivered scan), its 1904 second printing, the 1994 prescription and the complementary deacons', clerks' and low-Mass server books are now labelled; Rome 1670, Rome 1686, Venice and Trieste 1808, Vienna 1884 and Venice 1895 remain unconfirmed leads. Textual collation of 1677, 1879 and 1994 is still open. eastern-gaps batch 4 (2026-10-21): the 1879 book is read as an examination exemplar for the bishops and the 1904 printing as an authorized second printing of the same text (a later witness of the 1879 stage) (permission no. 1093 of 17 May 1903); a 2007 patriarchal low-Mass book attests the classical text with a Creed lacking the Western readings and anathema of 1677/1823 (date of change unknown); medieval manuscripts are known from Brightman only. Still open: the 1879/1904 ordinary, the 1994 decree and book, Lviv MS 669 images. eastern-gaps batch 5 (2026-10-22): the Rome 1677 Google copy is bibliography entry 103; EAP FSL A/711 is a mixed copy whose reset pp. 7-19 agree with it at the Creed, not attached to the 1677 stage (cold review 2026-10-22: reset pages uncollated beyond the Creed); entry 104 uninspected. The Creed with Western readings and anathema is still printed in Vienna 1858, 1880 and 1892 books, so the change seen in 2007 postdates 1892 in that line. The 1879 Epiphany lection prints 1 John 5:7 with the heavenly witnesses. Still open: the 1879/1904 ordinary, the 1994 decree and book, medieval manuscript images, Lviv MS 669 and the 1722 missals.",
+      "missing_stage_chain": "Need medieval Armenian witnesses, fuller comparison beyond the checked 1642/1677/1823 Creed passages, later altar books and modern original-language recension. The 1642 Armenian liturgical identity is established; its specific reception and whole-book parentage remain unverified. Distinguish Armenian-rite books from Roman-rite translations into Armenian. Armenian lane (2026-10-19): Rome 1777, Venice 1741, Trieste 1803, Venice 1809, Vienna 1858, the patriarchal Vienna 1879 book (title and 6 January 1879 declaration inspected; ordinary section not in the delivered scan), its 1904 second printing, the 1994 prescription and the complementary deacons', clerks' and low-Mass server books are now labelled; Rome 1670, Rome 1686, Venice and Trieste 1808, Vienna 1884 and Venice 1895 remain unconfirmed leads. Textual collation of 1677, 1879 and 1994 is still open. eastern-gaps batch 4 (2026-10-21): the 1879 book is read as an examination exemplar for the bishops and the 1904 printing as an authorized second printing of the same text (a later witness of the 1879 stage) (permission no. 1093 of 17 May 1903); a 2007 patriarchal low-Mass book attests the classical text with a Creed lacking the Western readings and anathema of 1677/1823 (date of change unknown); medieval manuscripts are known from Brightman only. Still open: the 1879/1904 ordinary, the 1994 decree and book, Lviv MS 669 images. eastern-gaps batch 5 (2026-10-22): the Rome 1677 Google copy is bibliography entry 103; entry 104 remains uninspected. A check on 26 December 2026 identifies the change of booklet at FSL A/711 frame 6. Its pp. 7–19 match the Ministerium of the Angelica set. The 1642, 1677 and 1823 anaphoras are compared at selected prayers. The Creed with Western readings and anathema is still printed in Vienna 1858, 1880 and 1892 books, so the change seen in 2007 postdates 1892 in that line. The 1879 Epiphany lection prints 1 John 5:7 with the heavenly witnesses. Still open: the 1879/1904 ordinary, the 1994 decree and book, medieval manuscript images, Lviv MS 669 and the 1722 missals.",
       "next_sources": {
         "inventory_source_ids": [
           "armenia-1677",
@@ -14712,9 +14712,9 @@
           "https://armeniancatholic.org/wp-content/uploads/2017/07/Khorhrtadedre-Sourp-Badaraki.pdf"
         ],
         "inspection": "Owning inventory and dossier metadata reviewed for this crosswalk; underlying source inspection and limits remain in their dated source records.",
-        "target": "Need medieval Armenian witnesses, fuller comparison beyond the checked 1642/1677/1823 Creed passages, later altar books and modern original-language recension. The 1642 Armenian liturgical identity is established; its specific reception and whole-book parentage remain unverified. Distinguish Armenian-rite books from Roman-rite translations into Armenian. Current owning route limit: Need medieval Armenian witnesses, fuller comparison beyond the checked 1642/1677/1823 Creed passages, later altar books and modern original-language recension. The 1642 Armenian liturgical identity is established; its specific reception and whole-book parentage remain unverified. Distinguish Armenian-rite books from Roman-rite translations into Armenian. Armenian lane (2026-10-19): Rome 1777, Venice 1741, Trieste 1803, Venice 1809, Vienna 1858, the patriarchal Vienna 1879 book (title and 6 January 1879 declaration inspected; ordinary section not in the delivered scan), its 1904 second printing, the 1994 prescription and the complementary deacons', clerks' and low-Mass server books are now labelled; Rome 1670, Rome 1686, Venice and Trieste 1808, Vienna 1884 and Venice 1895 remain unconfirmed leads. Textual collation of 1677, 1879 and 1994 is still open. eastern-gaps batch 4 (2026-10-21): the 1879 book is read as an examination exemplar for the bishops and the 1904 printing as an authorized second printing of the same text (a later witness of the 1879 stage) (permission no. 1093 of 17 May 1903); a 2007 patriarchal low-Mass book attests the classical text with a Creed lacking the Western readings and anathema of 1677/1823 (date of change unknown); medieval manuscripts are known from Brightman only. Still open: the 1879/1904 ordinary, the 1994 decree and book, Lviv MS 669 images. eastern-gaps batch 5 (2026-10-22): the Rome 1677 Google copy is bibliography entry 103; EAP FSL A/711 is a mixed copy whose reset pp. 7-19 agree with it at the Creed, not attached to the 1677 stage (cold review 2026-10-22: reset pages uncollated beyond the Creed); entry 104 uninspected. The Creed with Western readings and anathema is still printed in Vienna 1858, 1880 and 1892 books, so the change seen in 2007 postdates 1892 in that line. The 1879 Epiphany lection prints 1 John 5:7 with the heavenly witnesses. Still open: the 1879/1904 ordinary, the 1994 decree and book, medieval manuscript images, Lviv MS 669 and the 1722 missals."
+        "target": "Need medieval Armenian witnesses, fuller comparison beyond the checked 1642/1677/1823 Creed passages, later altar books and modern original-language recension. The 1642 Armenian liturgical identity is established; its specific reception and whole-book parentage remain unverified. Distinguish Armenian-rite books from Roman-rite translations into Armenian. Current owning route limit: Need medieval Armenian witnesses, fuller comparison beyond the checked 1642/1677/1823 Creed passages, later altar books and modern original-language recension. The 1642 Armenian liturgical identity is established; its specific reception and whole-book parentage remain unverified. Distinguish Armenian-rite books from Roman-rite translations into Armenian. Armenian lane (2026-10-19): Rome 1777, Venice 1741, Trieste 1803, Venice 1809, Vienna 1858, the patriarchal Vienna 1879 book (title and 6 January 1879 declaration inspected; ordinary section not in the delivered scan), its 1904 second printing, the 1994 prescription and the complementary deacons', clerks' and low-Mass server books are now labelled; Rome 1670, Rome 1686, Venice and Trieste 1808, Vienna 1884 and Venice 1895 remain unconfirmed leads. Textual collation of 1677, 1879 and 1994 is still open. eastern-gaps batch 4 (2026-10-21): the 1879 book is read as an examination exemplar for the bishops and the 1904 printing as an authorized second printing of the same text (a later witness of the 1879 stage) (permission no. 1093 of 17 May 1903); a 2007 patriarchal low-Mass book attests the classical text with a Creed lacking the Western readings and anathema of 1677/1823 (date of change unknown); medieval manuscripts are known from Brightman only. Still open: the 1879/1904 ordinary, the 1994 decree and book, Lviv MS 669 images. eastern-gaps batch 5 (2026-10-22): the Rome 1677 Google copy is bibliography entry 103; entry 104 remains uninspected. A check on 26 December 2026 identifies the change of booklet at FSL A/711 frame 6. Its pp. 7–19 match the Ministerium of the Angelica set. The 1642, 1677 and 1823 anaphoras are compared at selected prayers. The Creed with Western readings and anathema is still printed in Vienna 1858, 1880 and 1892 books, so the change seen in 2007 postdates 1892 in that line. The 1879 Epiphany lection prints 1 John 5:7 with the heavenly witnesses. Still open: the 1879/1904 ordinary, the 1994 decree and book, medieval manuscript images, Lviv MS 669 and the 1722 missals."
       },
-      "caveat": "No claim of universal adoption, present obligation, complete chronology or a required unique Church edition. The distinct FSL A/711 EAP 1677 19-page setting is an additional witness only; existing stages retain their Google-controlled source identities. No qualified Armenian transcription, new stage, substantive recension or ancestry is supplied by its acquired images.",
+      "caveat": "No claim of universal adoption, present obligation, complete chronology or a required unique Church edition. The offered FSL A/711 sequence combines parts of the 1677 Lyturgia and Ministerium. The two complete booklets in the Angelica scan control the comparison. No qualified Armenian transcription, new stage, substantive recension or ancestry is supplied by its acquired images.",
       "contextual_ancestry_candidates": [
         "arm-khorhrdatetr1686",
         "armenian-xosrov-commentary",
@@ -14979,7 +14979,8 @@
           "west-syriac-stages-early-manuscript-reception",
           "west-syriac-stages-rome1843-collation",
           "west-syriac-stages-mosul-role-line",
-          "west-syriac-stages-later-syriac"
+          "west-syriac-stages-later-syriac",
+          "west-syriac-stages-beirut1926-exemplar"
         ]
       },
       "witnesses": [
@@ -15010,7 +15011,7 @@
       ],
       "component_profile": "syriac",
       "component_coverage": "incomplete-not-certified",
-      "missing_stage_chain": "Collate the retained 1843 and 1922 native prayer bodies beyond the checked repertoire labels and openings; complete earlier/later local reception and common-order/anaphora-selection chronology. The 1843 provider file, title and approval leaves are acquired; physical completeness remains distinct from the provider page count. Syriac-Malankara lane addition (2026-10-19): Obtain the reported post-1922 celebrant books (Hayek 1978; Musa, Baghdad 2003; Mosul 2015) and the 1868 and undated Mosul deacon books; compare the acquired 1905 Sharfeh deacon book with 1881. eastern-gaps batch 4 (2026-10-21): the fraction formula change between Rome 1843 (printed 29) and Sharfeh 1922 (printed 81 and 134) is page-collated; Wright's catalogue identifies Add. 17128, the manuscript Rahmani cites, as a tenth- or eleventh-century sacerdotal. Still open: entrance prayers and Presanctified collation, the Mosul 1868 book and later Syriac/Arabic missals. eastern-gaps batch 5 (2026-10-22): Rahmani's 1905 Sharfeh minister's book is documented from its title and preface; the 1922 Presanctified order is located at printed p. 225. Still open: 1843/1922 entrance-prayer and Presanctified collation, Mosul 1868 and its undated reprint, the Beirut minister's book (1884 per the Bonn pencil note, 1888 per Brightman p. lvi) and later Syriac/Arabic missals.",
+      "missing_stage_chain": "Collate the retained 1843 and 1922 native prayer bodies beyond the checked repertoire labels and openings; complete earlier/later local reception and common-order/anaphora-selection chronology. The 1843 provider file, title and approval leaves are acquired; physical completeness remains distinct from the provider page count. Syriac-Malankara lane addition (2026-10-19): Obtain the reported post-1922 celebrant books (Hayek 1978; Musa, Baghdad 2003; Mosul 2015) and the 1868 and undated Mosul deacon books; extend the twelve comparisons of Mosul 1881, Sharfeh 1905 and Beirut 1926 to the opening of the service, Communion and dismissal. eastern-gaps batch 4 (2026-10-21): the fraction formula change between Rome 1843 (printed 29) and Sharfeh 1922 (printed 81 and 134) is page-collated; Wright's catalogue identifies Add. 17128, the manuscript Rahmani cites, as a tenth- or eleventh-century sacerdotal. Still open: entrance prayers and Presanctified collation, the Mosul 1868 book and later Syriac/Arabic missals. eastern-gaps batch 5 (2026-10-22): Rahmani's 1905 Sharfeh minister's book is documented from its title and preface; the 1922 Presanctified order is located at printed p. 225. Still open: 1843/1922 entrance-prayer and Presanctified collation, Mosul 1868 and its undated reprint, the Beirut minister's book (1884 per the Bonn pencil note, 1888 per Brightman p. lvi) and later Syriac/Arabic missals.",
       "next_sources": {
         "inventory_source_ids": [
           "bonn-syr1881",
@@ -15044,7 +15045,7 @@
           "https://books.google.com/books?id=CWtoAAAAcAAJ&pg=PA226"
         ],
         "inspection": "Owning inventory and dossier metadata reviewed for this crosswalk; underlying source inspection and limits remain in their dated source records.",
-        "target": "Collate the retained 1843 and 1922 native prayer bodies beyond the checked repertoire labels and openings; complete earlier/later local reception and common-order/anaphora-selection chronology. The 1843 provider file, title and approval leaves are acquired; physical completeness remains distinct from the provider page count. Current owning route limit: Collate the retained 1843 and 1922 native prayer bodies beyond the checked repertoire labels and openings; complete earlier/later local reception and common-order/anaphora-selection chronology. The 1843 provider file, title and approval leaves are acquired; physical completeness remains distinct from the provider page count. Syriac-Malankara lane addition (2026-10-19): Obtain the reported post-1922 celebrant books (Hayek 1978; Musa, Baghdad 2003; Mosul 2015) and the 1868 and undated Mosul deacon books; compare the acquired 1905 Sharfeh deacon book with 1881. eastern-gaps batch 4 (2026-10-21): the fraction formula change between Rome 1843 (printed 29) and Sharfeh 1922 (printed 81 and 134) is page-collated; Wright's catalogue identifies Add. 17128, the manuscript Rahmani cites, as a tenth- or eleventh-century sacerdotal. Still open: entrance prayers and Presanctified collation, the Mosul 1868 book and later Syriac/Arabic missals. eastern-gaps batch 5 (2026-10-22): Rahmani's 1905 Sharfeh minister's book is documented from its title and preface; the 1922 Presanctified order is located at printed p. 225. Still open: 1843/1922 entrance-prayer and Presanctified collation, Mosul 1868 and its undated reprint, the Beirut minister's book (1884 per the Bonn pencil note, 1888 per Brightman p. lvi) and later Syriac/Arabic missals."
+        "target": "Collate the retained 1843 and 1922 native prayer bodies beyond the checked repertoire labels and openings; complete earlier/later local reception and common-order/anaphora-selection chronology. The 1843 provider file, title and approval leaves are acquired; physical completeness remains distinct from the provider page count. Current owning route limit: Collate the retained 1843 and 1922 native prayer bodies beyond the checked repertoire labels and openings; complete earlier/later local reception and common-order/anaphora-selection chronology. The 1843 provider file, title and approval leaves are acquired; physical completeness remains distinct from the provider page count. Syriac-Malankara lane addition (2026-10-19): Obtain the reported post-1922 celebrant books (Hayek 1978; Musa, Baghdad 2003; Mosul 2015) and the 1868 and undated Mosul deacon books; extend the twelve comparisons of Mosul 1881, Sharfeh 1905 and Beirut 1926 to the opening of the service, Communion and dismissal. eastern-gaps batch 4 (2026-10-21): the fraction formula change between Rome 1843 (printed 29) and Sharfeh 1922 (printed 81 and 134) is page-collated; Wright's catalogue identifies Add. 17128, the manuscript Rahmani cites, as a tenth- or eleventh-century sacerdotal. Still open: entrance prayers and Presanctified collation, the Mosul 1868 book and later Syriac/Arabic missals. eastern-gaps batch 5 (2026-10-22): Rahmani's 1905 Sharfeh minister's book is documented from its title and preface; the 1922 Presanctified order is located at printed p. 225. Still open: 1843/1922 entrance-prayer and Presanctified collation, Mosul 1868 and its undated reprint, the Beirut minister's book (1884 per the Bonn pencil note, 1888 per Brightman p. lvi) and later Syriac/Arabic missals."
       },
       "caveat": "No claim of universal adoption, present obligation, complete chronology or a required unique Church edition.",
       "contextual_ancestry_candidates": [
@@ -16597,7 +16598,8 @@
           "missions-2026-12:quebec-1870",
           "missions-2026-12:mexico-1873",
           "missions-2026-12:japan-1965",
-          "roman-stages-2008-good-friday"
+          "roman-stages-2008-good-friday",
+          "roman-stages-1964-communion"
         ],
         "assigned_family": "Roman Missal: 1570–1962 editions and later supplements; Postconciliar Latin Roman Missal",
         "scope": "General Roman books, separately dated component books, corrigenda and optional supplementary rules; the 1965–1968 components are not complete typical missals.",
@@ -16605,7 +16607,7 @@
           "roman-stages-1759-trinity-preface"
         ],
         "text_coverage_counts": {
-          "not-transcribed": 62,
+          "not-transcribed": 63,
           "partial": 4
         },
         "date_limit": "Stage dates are the canonical dossier values, not an uninterrupted period of use or local adoption. Complementary-volume completion dates remain distinct from first-volume publication.",
@@ -38405,7 +38407,7 @@
         "lectionary",
         "chant"
       ],
-      "rule": "Identify celebrant and minister/choir books and complementary volumes. Do not turn Latin translations or two 1677 components into successive Armenian-rite whole missals. Keep the existing Google-controlled 1677 Lyturgia/Ministerium and the distinct FSL A/711 EAP 19-page setting separate; native wording, book completeness, reception and ancestry require their own evidence."
+      "rule": "Identify celebrant and minister/choir books and complementary volumes. Do not turn Latin translations or two 1677 components into successive Armenian-rite whole missals. Keep the existing Google-controlled 1677 Lyturgia/Ministerium and the mixed FSL A/711 EAP image sequence separate. Their native wording, book completeness, reception and ancestry require their own evidence."
     },
     "syriac": {
       "required": [
