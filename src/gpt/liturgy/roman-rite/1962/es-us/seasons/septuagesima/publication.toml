@@ -1,0 +1,33 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Septuagésima. A última hora"
+pdfsubject = "Los tres domingos antes de la Cuaresma en el rito romano de 1962, desde las primeras Vísperas de Septuagésima hasta las Completas del martes de Quincuagésima. Lecturas y oraciones para cada día."
+pdfkeywords = "Septuagésima, Sexagésima, Quincuagésima, Misal romano de 1962, Breviario romano, Génesis, san Gregorio Magno"
+title-style = "series-detail"
+series-line = "Manual de los tiempos litúrgicos de Triptych"
+title = "Septuagésima"
+subtitle = "A última hora"
+title-detail = "Rito romano de 1962"
+body = [
+  "sections/05-to-the-reader",
+  "sections/10-the-last-hour",
+  "sections/15-three-sundays-at-rome",
+  "sections/20-at-home",
+  "sections/25-first-vespers",
+  "sections/30-septuagesima",
+  "sections/40-sexagesima",
+  "sections/50-quinquagesima",
+  "sections/60-before-the-ashes",
+]
+apparatus = [
+  "sections/90-daily-course",
+  "sections/92-prayers",
+  { source = "sections/95-books-and-calendar", roles = ["scope-appendix"] },
+  { source = "sections/99-references", roles = ["references"] },
+]
