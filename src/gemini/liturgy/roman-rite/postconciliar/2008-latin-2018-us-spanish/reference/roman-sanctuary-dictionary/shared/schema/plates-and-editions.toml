@@ -179,19 +179,27 @@ sanctuary_role = "Prepara los vasos sagrados, lienzos, libros litúrgicos, vesti
 
 [editions.comprehensive]
 edition_noun = "edición de referencia completa"
+edition_article = "La"
+edition_de_article = "de la"
 opening_prose = "Todo objeto reunido en un presbiterio católico sirve al único sacrificio de Cristo hecho presente sobre el altar y a la proclamación de la Palabra de Dios que dispone a los fieles a participar en él. Desde la mesa exenta de piedra del altar (la mensa) y el ambón permanente hasta el más sencillo purificador de lino, el rito romano dispone las cosas visibles con orden nítido para que la mirada reconozca lo que la Iglesia celebra sin distracción. Las diez láminas de grafito presentan cuarenta piezas de mobiliario, vasos sagrados, lienzos, libros, utensilios de servicio y vestiduras regidas por la Instrucción General del Misal Romano (IGMR), distinguiendo el derecho romano universal de las adaptaciones aprobadas por la Conferencia de Obispos Católicos de los Estados Unidos (USCCB) y comparando cada pieza con su equivalente en el Misal Romano de 1962."
 sanctuary_reading_prose = "Conviene abarcar primero el conjunto del presbiterio en la Lámina I. En la disposición posconciliar del rito romano (IGMR 296--318), el espacio es sobrio y despejado. El altar exento se alza en el centro para que los ministros puedan rodearlo y celebrar de cara al pueblo donde la arquitectura lo permita (IGMR 299). El ambón permanente honra la proclamación de la Palabra de Dios (IGMR 309), y la única sede presidencial significa el oficio del sacerdote que preside la oración de la asamblea sin asemejarse a un trono real (IGMR 310). A un lado, la credencia mantiene los vasos y lienzos fuera de la mesa del altar hasta la Preparación de los dones (IGMR 118c, 306). Dispuesto aparte del altar de la celebración, el sagrario sólido con cerradura y la lámpara de aceite o cera que arde sin interrupción honran al Santísimo Sacramento reservado (IGMR 314--316)."
 
 [editions.altar-server]
 edition_noun = "diccionario visual para monaguillos"
+edition_article = "El"
+edition_de_article = "del"
 opening_prose = "Servir en la Misa los acerca al altar donde se ofrece el sacrificio de Cristo. Un buen monaguillo conoce no solo los objetos que porta en procesión o presenta al sacerdote, sino también los vasos, libros y vestiduras consagrados y reservados al clero; los reconoce con serena reverencia y sabe qué no debe tocar. Comiencen por la Lámina I para conocer la disposición del presbiterio y recorran luego cada lámina para ver cómo luce cada objeto, cuándo se emplea y cómo manejarlo con cuidado."
 
 [editions.sacristan]
 edition_noun = "diccionario visual para sacristanes"
+edition_article = "El"
+edition_de_article = "del"
 opening_prose = "La preparación serena y cuidadosa en la sacristía permite que la sagrada liturgia se desarrolle sin prisa ni confusión. La Instrucción General del Misal Romano (IGMR) confía al sacristán (nn. 105, 117--119, 304--349) la disposición de los manteles del altar, la credencia, los vasos sagrados, los lienzos doblados, los libros litúrgicos marcados, los cirios, el incienso y las vestiduras del color del día antes de la Misa, así como el cuidado reverente de los lienzos y vasos al terminar. Cada lámina une la identificación visual clara con las normas de preparación del Misal Romano latino (2008), del Misal Romano en español para los Estados Unidos (2018) y de las adaptaciones de la Conferencia de Obispos Católicos de los Estados Unidos (USCCB)."
 
 [editions.general-reader]
-edition_noun = "diccionario visual para el lector general"
+edition_noun = "diccionario visual para el público general"
+edition_article = "El"
+edition_de_article = "del"
 opening_prose = "Al entrar en un templo católico antes de la Misa, todo cuanto se presenta a la vista —piedra, lino, metal, cera, libros encuadernados y vestiduras tejidas— está dispuesto con orden para el culto de Dios. Las diez láminas de grafito reúnen cuarenta piezas de mobiliario, vasos, lienzos, libros, utensilios de servicio y vestiduras del presbiterio romano posconciliar. Cada entrada muestra qué es el objeto, cómo lo emplea la Iglesia en la Misa, qué ven en él la liturgia y los Padres, y cuál es su relación con el Misal Romano de 1962."
 
 [category_intros]
@@ -205,12 +213,12 @@ sacramental-adjacent = "La Lámina X muestra los vasos dispuestos sobre un corpo
 superseded-postconciliar = "El derecho litúrgico posconciliar se desarrolló a lo largo de tres ediciones típicas del Misal Romano (1970, 1975 y 2002/2008), junto con actos pontificios e instrucciones de la Curia Romana. Las tres entradas históricas que siguen registran disposiciones y usos posconciliares anteriores que fueron luego suprimidos, aclarados o prohibidos; constan aquí como historia, nunca como norma vigente."
 
 [general_reader_continuity]
-opening = "Quien compara el presbiterio romano posconciliar con el Misal Romano de 1962 descubre mucha más continuidad que ruptura, junto con cambios reales nacidos del deseo del Concilio Vaticano II de una proclamación más abundante de la Sagrada Escritura, una distinción más clara de los ministerios y la Comunión bajo las dos especies. Agrupar los cuarenta objetos del presbiterio según su estado en 1962 hace visible ese panorama de un vistazo."
+opening = "Quien compara el presbiterio romano posconciliar con el Misal Romano de 1962 descubre mucha más continuidad que ruptura. Al mismo tiempo, percibe cambios reales nacidos del deseo del Concilio Vaticano II de una proclamación más abundante de la Sagrada Escritura, una distinción más clara de los ministerios y la Comunión bajo las dos especies. Agrupar los cuarenta objetos del presbiterio según su estado en 1962 hace visible ese panorama de un vistazo."
 groups = [
-  { label = "Continuados directamente", items = "Credencia, Lámpara del Santísimo, Copón, Portaviático, Vinajeras, Corporal, Purificador, Manutergio, Atril del Misal, Naveta, Casulla, Dalmática, Capa pluvial", summary = "Los vasos principales, los lienzos del altar, la lámpara del Santísimo, la naveta y las vestiduras mayores continúan directamente desde 1962 en forma y finalidad, con ajustes sobrios como preparar el cáliz en la credencia o disponer un purificador junto a cada cáliz de Comunión." },
-  { label = "Modificados en forma, colocación o uso", items = "Altar, Sede presidencial, Sagrario, Pila bautismal, Cáliz, Patena, Mantel del altar, Misal Romano, Leccionario, Evangeliario, Cruz procesional, Cirios del altar, Hisopo y caldereta, Incensario, Alba, Estola, Sotana y sobrepelliz, Paño de hombros, Santos óleos y crismeras", summary = "Objetos conocidos asumieron funciones más claras o amplias: el altar exento y el sagrario aparte distinguen la celebración de la reserva; el Misal y el Leccionario separan las oraciones de las lecturas; los presbíteros llevan la estola recta y no cruzada; el incienso se permite en cualquier Misa; y el alba pasa a ser la vestidura común de ministros ordenados e instituidos." },
-  { label = "Hechos opcionales o condicionales", items = "Palia, Campanilla del presbiterio, Cíngulo, Amito", summary = "Cuatro elementos exigidos universalmente en 1962 dependen ahora de la conveniencia pastoral, la costumbre local o el corte del alba: la palia cuando conviene, la campanilla según costumbre local, el cíngulo salvo que el alba esté entallada, y el amito siempre que el alba deje visible el cuello de la ropa común." },
-  { label = "Previstos de nuevo o sin equivalente en 1962", items = "Ambón, Cáliz de Comunión, Jarra de vino, Libro de la sede", summary = "Cuatro elementos responden a desarrollos propios de la reforma posconciliar: el ambón permanente para la Liturgia de la Palabra restaurada, los cálices suplementarios y la jarra previa a la consagración para la Comunión bajo las dos especies, y —para las oraciones dichas desde la sede conforme a IGMR 118a— el volumen complementario en inglés Excerpts from the Roman Missal (USCCB, 2018), cuya función cumplen en las parroquias hispanohablantes el Misal Romano completo (2018) o ediciones de sede debidamente aprobadas." },
+  { label = "Continuados directamente", items = "Credencia, Lámpara del Santísimo, Copón, Portaviático, Vinajeras, Corporal, Purificador, Manutergio, Atril del Misal, Naveta, Casulla, Dalmática, Capa pluvial", summary = "El copón, el portaviático, las vinajeras, los lienzos de los vasos y del lavabo (corporal, purificador y manutergio), la lámpara del Santísimo, la naveta y las vestiduras mayores continúan directamente desde 1962 en forma y finalidad. Solo se añadieron ajustes sobrios, como preparar el cáliz en la credencia o disponer un purificador junto a cada cáliz de Comunión." },
+  { label = "Modificados en forma, colocación o uso", items = "Altar, Sede presidencial, Sagrario, Pila bautismal, Cáliz, Patena, Mantel del altar, Misal Romano, Leccionario, Evangeliario, Cruz procesional, Cirios del altar, Hisopo y caldereta, Incensario, Alba, Estola, Sotana y sobrepelliz, Paño de hombros, Santos óleos y crismeras", summary = "Objetos conocidos asumieron funciones más claras o amplias: el altar exento y el sagrario aparte distinguen la celebración de la reserva, y el Misal y el Leccionario separan las oraciones de las lecturas. Además, los presbíteros llevan la estola recta y no cruzada, el incienso se permite en cualquier Misa y el alba pasa a ser la vestidura común de ministros ordenados e instituidos." },
+  { label = "Hechos opcionales o condicionales", items = "Palia, Campanilla del presbiterio, Cíngulo, Amito", summary = "Cuatro elementos exigidos universalmente en 1962 dependen ahora de la conveniencia pastoral, la costumbre local o el corte del alba. La palia se usa cuando conviene, la campanilla según costumbre local, el cíngulo salvo que el alba esté entallada y el amito siempre que quede visible el cuello de la ropa común." },
+  { label = "Previstos de nuevo o sin equivalente en 1962", items = "Ambón, Cáliz de Comunión, Jarra de vino, Libro de la sede", summary = "Cuatro elementos responden a desarrollos propios de la reforma posconciliar: el ambón permanente para la Liturgia de la Palabra restaurada, y los cálices suplementarios con la jarra previa a la consagración para la Comunión bajo las dos especies. Para las oraciones en la sede conforme a IGMR 118a, la USCCB publicó en inglés Excerpts from the Roman Missal (2018), cuya función cumplen en las parroquias hispanohablantes el Misal Romano completo (2018) o ediciones de sede debidamente aprobadas." },
 ]
 
 # ============================================================================
@@ -239,7 +247,7 @@ sanctuary_effect = "Promulga el Misal Romano renovado, tres nuevas Plegarias euc
 
 [[chronology]]
 date = "26 mar 1970"
-act = "Missale Romanum, editio typica prima (Decreto Celebrationis eucharisticae, Prot. 166/70)"
+act = "Missale Romanum, editio typica prima (Decreto Celebrationis eucharisticae, Prot. n. 166/70)"
 sanctuary_effect = "Publica la primera edición típica posconciliar y su Instrucción General. Conserva brevemente al subdiácono (nn. 142--152) y la tunicela (n. 301), omite mencionar el velo del cáliz y la imagen en la cruz del altar, y emplea una redacción amplia sobre los materiales de los vasos sagrados."
 
 [[chronology]]
@@ -284,12 +292,12 @@ sanctuary_effect = "Codifica las ceremonias episcopales y solemnes, la Misa Cris
 
 [[chronology]]
 date = "20 abr 2000 / 2002"
-act = "Missale Romanum, editio typica tertia y Respuesta de la Congregación para el Culto Divino (25 sept 2000, Prot. N. 2036/00/L)"
+act = "Missale Romanum, editio typica tertia y Respuesta de la Congregación para el Culto Divino (25 sept 2000, Prot. n. 2036/00/L)"
 sanctuary_effect = "Restablece la imagen de Cristo crucificado requerida en la cruz (IGMR 308), el metal precioso como norma primaria de los vasos sagrados (328--330), el elogio explícito del velo del cáliz opcional (118c), dos opciones equivalentes para el sagrario discernidas por el obispo diocesano (314--315), y aclara que IGMR 299 no prohíbe los altares históricos adosados al muro."
 
 [[chronology]]
 date = "22 mar 2002"
-act = "Normas de la USCCB para la Sagrada Comunión bajo las dos especies (Prot. 1383/01/L; revisadas en 2011)"
+act = "Normas de la USCCB para la Sagrada Comunión bajo las dos especies (Prot. n. 1383/01/L; revisadas en 2011)"
 sanctuary_effect = "Establecen el derecho particular para las diócesis de los Estados Unidos sobre la Comunión bajo las dos especies; inicialmente acompañadas de un indulto trienal para la purificación de vasos por ministros extraordinarios cuya no renovación confirmó la Congregación para el Culto Divino en octubre de 2006."
 
 [[chronology]]
@@ -363,16 +371,32 @@ items = [
 
 [[references]]
 heading = "Libros litúrgicos y derecho posconciliar vigente"
-editions = ["comprehensive", "altar-server", "sacristan", "general-reader"]
+editions = ["comprehensive"]
 entries = [
   "Missale Romanum, ex decreto Sacrosancti Oecumenici Concilii Vaticani II instauratum, auctoritate Pauli PP. VI promulgatum, Ioannis Pauli PP. II cura recognitum, editio typica tertia (Typis Vaticanis, 2002); reimpressio emendata (Typis Vaticanis / Libreria Editrice Vaticana, 2008; anunciada en Notitiae 44 [2008], nn. 503--504, pp. 367--388), con la Institutio Generalis Missalis Romani.",
   "Misal Romano, tercera edición, para las diócesis de los Estados Unidos de América (texto base conjunto de la USCCB y la Conferencia del Episcopado Mexicano, 2014; textos propios y adaptaciones para los Estados Unidos, USCCB, 2017; confirmación de la Congregación para el Culto Divino el 1 de julio de 2016, Prot. n. 170/14; obligatorio desde el 2 de diciembre de 2018), junto con la Instrucción General del Misal Romano (IGMR, edición en español de la USCCB, 2019, con las adaptaciones estadounidenses confirmadas en 2010/2011 y las enmiendas de 2021, Prot. n. 228/20 y Prot. n. 394/21 del 22 de octubre de 2021).",
-  "Conferencia de Obispos Católicos de los Estados Unidos (USCCB), Normas para la distribución y recepción de la Sagrada Comunión bajo las dos especies en las diócesis de los Estados Unidos de América (Norms for the Distribution and Reception of Holy Communion under Both Kinds in the Dioceses of the United States of America; aprobadas el 15 de junio de 2001; recognitio del 22 de marzo de 2002, Prot. 1383/01/L; revisadas en 2011; con la decisión de octubre de 2006 de la Congregación para el Culto Divino sobre la purificación de los vasos).",
+  "Conferencia de Obispos Católicos de los Estados Unidos (USCCB), Normas para la distribución y recepción de la Sagrada Comunión bajo las dos especies en las diócesis de los Estados Unidos de América (Norms for the Distribution and Reception of Holy Communion under Both Kinds in the Dioceses of the United States of America; aprobadas el 15 de junio de 2001; recognitio del 22 de marzo de 2002, Prot. n. 1383/01/L; revisadas en 2011; con la decisión de octubre de 2006 de la Congregación para el Culto Divino sobre la purificación de los vasos).",
   "Conferencia de Obispos Católicos de los Estados Unidos (USCCB), Excerpts from the Roman Missal (volumen complementario de sede en lengua inglesa; confirmado por la Congregación para el Culto Divino y la Disciplina de los Sacramentos el 1 de marzo de 2017, Prot. n. 103/16; Washington, DC: USCCB, 2018; en parroquias hispanohablantes de los Estados Unidos se emplea el Misal Romano completo de 2018 o ediciones de sede debidamente aprobadas conforme a IGMR 118a).",
-  "Congregación para el Culto Divino y la Disciplina de los Sacramentos, Carta circular sobre la preparación y la celebración de las fiestas pascuales Paschales Solemnitatis (16 de enero de 1988); Respuesta sobre el n. 299 de la IGMR (25 de septiembre de 2000, Prot. N. 2036/00/L; Notitiae 36 [2000] y Communicationes 32 [2000], pp. 171--173); Instrucción Redemptionis Sacramentum (25 de marzo de 2004; Acta Apostolicae Sedis 96 [2004], pp. 549--601); Decreto que aplica las disposiciones del c. 838 del Código de Derecho Canónico, Postquam Summus Pontifex (22 de octubre de 2021).",
+  "Congregación para el Culto Divino y la Disciplina de los Sacramentos, Carta circular sobre la preparación y la celebración de las fiestas pascuales Paschales Solemnitatis (16 de enero de 1988); Respuesta sobre el n. 299 de la IGMR (25 de septiembre de 2000, Prot. n. 2036/00/L; Notitiae 36 [2000] y Communicationes 32 [2000], pp. 171--173); Instrucción Redemptionis Sacramentum (25 de marzo de 2004; Acta Apostolicae Sedis 96 [2004], pp. 549--601); Decreto que aplica las disposiciones del c. 838 del Código de Derecho Canónico, Postquam Summus Pontifex (22 de octubre de 2021).",
   "Ordo lectionum Missae, editio typica altera (Libreria Editrice Vaticana, 21 de enero de 1981), Praenotanda nn. 1--125, junto con el Leccionario mexicano (Comisión Episcopal de Pastoral Litúrgica de la Conferencia del Episcopado Mexicano) empleado en las diócesis de los Estados Unidos.",
-  "Caeremoniale Episcoporum, ex decreto Sacrosancti Oecumenici Concilii Vaticani II instauratum, editio typica (Typis Polyglottis Vaticanis, 14 de septiembre de 1984).",
+  "Ceremonial de los Obispos (Caeremoniale Episcoporum, ex decreto Sacrosancti Oecumenici Concilii Vaticani II instauratum, editio typica, Typis Polyglottis Vaticanis, 14 de septiembre de 1984).",
   "Codex Iuris Canonici (Código de Derecho Canónico) promulgado por autoridad de san Juan Pablo II (25 de enero de 1983; Acta Apostolicae Sedis 75/II [1983]), cann. 230 (reformado por el papa Francisco mediante el motu proprio Spiritus Domini, 10 de enero de 2021), 838, 847, 858, 861, 882, 910, 924, 938--940, 999, 1003 y 1235--1239.",
+  "Catecismo de la Iglesia Católica (Catechismus Catholicae Ecclesiae, edición típica latina de 1997, Libreria Editrice Vaticana; texto oficial en español de la Santa Sede).",
+  "Sagrada Congregación para el Culto Divino, Ordo Baptismi Parvulorum (editio typica, 1969; editio typica altera, 1973); Ordo benedicendi oleum catechumenorum et infirmorum et conficiendi chrisma (3 de diciembre de 1970); De sacra communione et de cultu mysterii eucharistici extra Missam (21 de junio de 1973); Congregación para el Culto Divino, De Benedictionibus (Bendicional, editio typica, 31 de mayo de 1984).",
+]
+
+[[references]]
+heading = "Libros litúrgicos y derecho posconciliar vigente"
+editions = ["altar-server", "sacristan", "general-reader"]
+entries = [
+  "Missale Romanum, ex decreto Sacrosancti Oecumenici Concilii Vaticani II instauratum, auctoritate Pauli PP. VI promulgatum, Ioannis Pauli PP. II cura recognitum, editio typica tertia (Typis Vaticanis, 2002); reimpressio emendata (Typis Vaticanis / Libreria Editrice Vaticana, 2008; anunciada en Notitiae 44 [2008], nn. 503--504, pp. 367--388), con la Institutio Generalis Missalis Romani.",
+  "Misal Romano, tercera edición, para las diócesis de los Estados Unidos de América (texto base conjunto de la USCCB y la Conferencia del Episcopado Mexicano, 2014; textos propios y adaptaciones para los Estados Unidos, USCCB, 2017; confirmación de la Congregación para el Culto Divino el 1 de julio de 2016, Prot. n. 170/14; obligatorio desde el 2 de diciembre de 2018), junto con la Instrucción General del Misal Romano (IGMR, edición en español de la USCCB, 2019, con las adaptaciones estadounidenses confirmadas en 2010/2011 y las enmiendas de 2021, Prot. n. 228/20 y Prot. n. 394/21 del 22 de octubre de 2021).",
+  "Conferencia de Obispos Católicos de los Estados Unidos (USCCB), Normas para la distribución y recepción de la Sagrada Comunión bajo las dos especies en las diócesis de los Estados Unidos de América (Norms for the Distribution and Reception of Holy Communion under Both Kinds in the Dioceses of the United States of America; aprobadas el 15 de junio de 2001; recognitio del 22 de marzo de 2002, Prot. n. 1383/01/L; revisadas en 2011; con la decisión de octubre de 2006 de la Congregación para el Culto Divino sobre la purificación de los vasos).",
+  "Conferencia de Obispos Católicos de los Estados Unidos (USCCB), Excerpts from the Roman Missal (volumen complementario de sede en lengua inglesa; confirmado por la Congregación para el Culto Divino y la Disciplina de los Sacramentos el 1 de marzo de 2017, Prot. n. 103/16; Washington, DC: USCCB, 2018; en parroquias hispanohablantes de los Estados Unidos se emplea el Misal Romano completo de 2018 o ediciones de sede debidamente aprobadas conforme a IGMR 118a).",
+  "Congregación para el Culto Divino y la Disciplina de los Sacramentos, Carta circular sobre la preparación y la celebración de las fiestas pascuales Paschales Solemnitatis (16 de enero de 1988); Respuesta sobre el n. 299 de la IGMR (25 de septiembre de 2000, Prot. n. 2036/00/L; Notitiae 36 [2000] y Communicationes 32 [2000], pp. 171--173); Instrucción Redemptionis Sacramentum (25 de marzo de 2004; Acta Apostolicae Sedis 96 [2004], pp. 549--601); Decreto que aplica las disposiciones del c. 838 del Código de Derecho Canónico, Postquam Summus Pontifex (22 de octubre de 2021).",
+  "Ordo lectionum Missae, editio typica altera (Libreria Editrice Vaticana, 21 de enero de 1981), Praenotanda nn. 1--125, junto con el Leccionario mexicano (Comisión Episcopal de Pastoral Litúrgica de la Conferencia del Episcopado Mexicano) empleado en las diócesis de los Estados Unidos.",
+  "Ceremonial de los Obispos (Caeremoniale Episcoporum, ex decreto Sacrosancti Oecumenici Concilii Vaticani II instauratum, editio typica, Typis Polyglottis Vaticanis, 14 de septiembre de 1984).",
+  "Codex Iuris Canonici (Código de Derecho Canónico) promulgado por autoridad de san Juan Pablo II (25 de enero de 1983; Acta Apostolicae Sedis 75/II [1983]), cann. 230 (reformado por el papa Francisco mediante el motu proprio Spiritus Domini, 10 de enero de 2021), 838, 847, 858, 861, 882, 924, 938--940, 999, 1003 y 1235--1239.",
   "Catecismo de la Iglesia Católica (Catechismus Catholicae Ecclesiae, edición típica latina de 1997, Libreria Editrice Vaticana; texto oficial en español de la Santa Sede).",
   "Sagrada Congregación para el Culto Divino, Ordo Baptismi Parvulorum (editio typica, 1969; editio typica altera, 1973); Ordo benedicendi oleum catechumenorum et infirmorum et conficiendi chrisma (3 de diciembre de 1970); De sacra communione et de cultu mysterii eucharistici extra Missam (21 de junio de 1973); Congregación para el Culto Divino, De Benedictionibus (Bendicional, editio typica, 31 de mayo de 1984).",
 ]
@@ -384,7 +408,7 @@ entries = [
   "Concilio Vaticano II, Constitución sobre la sagrada liturgia Sacrosanctum Concilium (4 de diciembre de 1963; Acta Apostolicae Sedis 56 [1964], pp. 97--138).",
   "Sagrada Congregación de Ritos y Consilium, Instrucción Inter Oecumenici (26 de septiembre de 1964; Acta Apostolicae Sedis 56 [1964], pp. 877--900), Instrucción Tres abhinc annos (4 de mayo de 1967; Acta Apostolicae Sedis 59 [1967], pp. 442--448) e Instrucción Eucharisticum Mysterium (25 de mayo de 1967; Acta Apostolicae Sedis 59 [1967], pp. 539--573).",
   "San Pablo VI, Constitución apostólica Missale Romanum (3 de abril de 1969; Acta Apostolicae Sedis 61 [1969], pp. 217--222); Motu proprio Ministeria quaedam (15 de agosto de 1972; Acta Apostolicae Sedis 64 [1972], pp. 529--534).",
-  "Sagrada Congregación para el Culto Divino, Missale Romanum, editio typica prima (26 de marzo de 1970, Prot. 166/70) y editio typica altera (27 de marzo de 1975); Sagrada Congregación para la Disciplina de los Sacramentos, Instrucción Immensae caritatis (29 de enero de 1973; Acta Apostolicae Sedis 65 [1973], pp. 264--271).",
+  "Sagrada Congregación para el Culto Divino, Missale Romanum, editio typica prima (26 de marzo de 1970, Prot. n. 166/70) y editio typica altera (27 de marzo de 1975); Sagrada Congregación para la Disciplina de los Sacramentos, Instrucción Immensae caritatis (29 de enero de 1973; Acta Apostolicae Sedis 65 [1973], pp. 264--271).",
 ]
 
 [[references]]
@@ -394,7 +418,7 @@ entries = [
   "Concilio Vaticano II, Constitución sobre la sagrada liturgia Sacrosanctum Concilium (4 de diciembre de 1963; Acta Apostolicae Sedis 56 [1964], pp. 97--138).",
   "Sagrada Congregación de Ritos y Consilium, Instrucción Inter Oecumenici (26 de septiembre de 1964; Acta Apostolicae Sedis 56 [1964], pp. 877--900), Instrucción Tres abhinc annos (4 de mayo de 1967; Acta Apostolicae Sedis 59 [1967], pp. 442--448) e Instrucción Eucharisticum Mysterium (25 de mayo de 1967; Acta Apostolicae Sedis 59 [1967], pp. 539--573).",
   "San Pablo VI, Motu proprio Ministeria quaedam (15 de agosto de 1972; Acta Apostolicae Sedis 64 [1972], pp. 529--534).",
-  "Sagrada Congregación para el Culto Divino, Missale Romanum, editio typica prima (26 de marzo de 1970, Prot. 166/70) y editio typica altera (27 de marzo de 1975).",
+  "Sagrada Congregación para el Culto Divino, Missale Romanum, editio typica prima (26 de marzo de 1970, Prot. n. 166/70) y editio typica altera (27 de marzo de 1975).",
 ]
 
 [[references]]
@@ -402,7 +426,7 @@ heading = "Fuentes del Misal Romano de 1962, Sagrada Escritura y tradición lit�
 editions = ["comprehensive", "general-reader"]
 entries = [
   "Missale Romanum, editio typica (Typis Polyglottis Vaticanis, 1962), con las Rubricae Generales Missalis Romani (1960/1962) y el Ritus Servandus in Celebratione Missae; junto con el Codex Iuris Canonici (1917), el Rituale Romanum (1925/1952) y el Pontificale Romanum (edición típica de León XIII, 1888/1895; Parte II revisada en 1961/1962).",
-  "Caeremoniale Episcoporum, editio typica (1886; 3.ª ed. tras la típica, Turín: Marietti, 1948).",
+  "Ceremonial de los Obispos (Caeremoniale Episcoporum, editio typica, 1886; 3.ª ed. tras la típica, Turín: Marietti, 1948).",
   "Félix Torres Amat (trad.), La Sagrada Biblia, nuevamente traducida de la Vulgata latina al español (Barcelona: Montaner y Simón, 1883--1884; dominio público), cotejada con el texto latino de la Vulgata Clementina.",
   "San Cirilo de Jerusalén, Catequesis mistagógicas (II, 4); santo Tomás de Aquino, Summa Theologiae, Tertia Pars, q. 83, aa. 3--5 (sobre los vasos sagrados, los lienzos, las vestiduras y los ritos del altar); Amalario de Metz, Liber Officialis (De ecclesiasticis officiis, Patrologia Latina, vol. 105); oraciones tradicionales romanas de revestimiento del Missale Romanum.",
 ]

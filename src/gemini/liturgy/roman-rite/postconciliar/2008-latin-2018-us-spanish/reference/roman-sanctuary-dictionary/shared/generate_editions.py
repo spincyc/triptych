@@ -53,6 +53,7 @@ WORK_TITLES = (
     "General Instruction of the Roman Missal",
     "Institutio Generalis Missalis Romani",
     "Instrucción General del Misal Romano",
+    "Ritual de la Sagrada Comunión y del Culto a la Eucaristía fuera de la Misa",
     "Ordenación General del Misal Romano",
     "Ordenación de las Lecturas de la Misa",
     "Ritus Servandus in Celebratione Missae",
@@ -99,12 +100,14 @@ WORK_TITLES = (
     "Suma de Teología",
     "Book of the Chair",
     "Rituale Romanum",
+    "Ritual Romano",
     "Missale Romanum",
     "Spiritus Domini",
     "Ritus Servandus",
     "Communicationes",
     "Misal Romano",
     "Nova Vulgata",
+    "Ordo Missae",
     "Bendicional",
     "Notitiae",
 )
@@ -138,6 +141,8 @@ LATIN_TERMS = (
     "Vigilia Paschalis",
     "armarium oleorum",
     "extensis manibus",
+    "liber Evangeliorum",
+    "liber Epistolarum",
     "Missa Chrismatis",
     "Sanctum Chrisma",
     "Quam oblationem",
@@ -149,24 +154,33 @@ LATIN_TERMS = (
     "Velum calicis",
     "velum calicis",
     "Altare fixum",
+    "Pater Noster",
     "Mensa Domini",
     "Supplementum",
     "Asperges me",
     "Hanc igitur",
+    "manutergium",
     "Praenotanda",
+    "Tertia Pars",
     "Ad Cingulum",
     "Ad Amictum",
     "Ad Casulam",
+    "Libera nos",
     "Vidi aquam",
     "recognitio",
     "Ad Stolam",
     "Ad Albam",
+    "ampullae",
     "conopeum",
     "Exsultet",
+    "navicula",
+    "pluviale",
     "Gaudete",
     "Laetare",
     "pyxides",
+    "Sanctus",
     "sedilia",
+    "urceoli",
     "expedit",
     "ad orientem",
     "abacus",
@@ -177,8 +191,10 @@ LATIN_TERMS = (
     "nodus",
     "pyxis",
     "vimpa",
+    "vas",
     "OS",
     "OC",
+    "OI",
     "SC",
 )
 
@@ -678,7 +694,7 @@ def render_disposition_key(include_superseded: bool = True, define_acronyms: boo
     if define_acronyms:
         lead = (
             "Cada entrada lleva entre corchetes una etiqueta que indica su condición normativa según la "
-            "\\work{Instrucción General del Misal Romano} (IGMR, 2008) y el "
+            "\\work{Instrucción General del Misal Romano} (IGMR, 2002/2008) y el "
             "\\work{Misal Romano}, tercera edición, para los Estados Unidos (2018)."
         )
         usccb_phrase = "la Conferencia de Obispos Católicos de los Estados Unidos (USCCB)"
@@ -1082,9 +1098,11 @@ def render_scope_and_references(
         refs_blocks.append("\\end{itemize}")
 
     ed_noun = tex_escape(edition_meta["edition_noun"])
+    ed_art = edition_meta.get("edition_article", "La")
+    ed_de_art = edition_meta.get("edition_de_article", "de la")
     if superseded_count > 0:
         coverage_para = (
-            f"\\textbf{{Cobertura y límites.}} La {ed_noun} documenta {current_count} piezas principales del mobiliario, "
+            f"\\textbf{{Cobertura y límites.}} {ed_art} {ed_noun} documenta {current_count} piezas principales del mobiliario, "
             f"vasos sagrados, lienzos, libros litúrgicos, utensilios de servicio y vestiduras de la Misa y sus ritos conexos, "
             f"junto con {superseded_count} disposiciones posconciliares históricamente superadas. "
             "Quedan fuera las insignias episcopales y pontificias (mitra, báculo pastoral, cruz pectoral, anillo, solideo, gremial y bugía). "
@@ -1108,7 +1126,7 @@ def render_scope_and_references(
         )
     else:
         coverage_para = (
-            f"\\textbf{{Cobertura y límites.}} La {ed_noun} documenta {current_count} piezas principales del mobiliario, "
+            f"\\textbf{{Cobertura y límites.}} {ed_art} {ed_noun} documenta {current_count} piezas principales del mobiliario, "
             "vasos sagrados, lienzos, libros litúrgicos, utensilios de servicio y vestiduras para el servicio parroquial activo. "
             "Las formas posconciliares históricamente superadas y las comparaciones completas con el \\work{Misal Romano} de 1962 "
             "se reúnen aparte en la edición de referencia completa. "
@@ -1130,20 +1148,20 @@ def render_scope_and_references(
 
     return "\n".join([
         "\\section{Alcance, edición y precisiones}",
-        f"\\textbf{{Edición normativa y jurisdicción.}} Las entradas de la {ed_noun} exponen el rito romano según el \\work{{Missale Romanum}}, \\latin{{editio typica tertia}} (2002; \\latin{{reimpressio emendata}}, 2008), y su \\work{{Institutio Generalis Missalis Romani}} (IGMR). "
+        f"\\textbf{{Edición normativa y jurisdicción.}} Las entradas {ed_de_art} {ed_noun} exponen el rito romano según el \\work{{Missale Romanum}}, \\latin{{editio typica tertia}} (2002; \\latin{{reimpressio emendata}}, 2008), y su \\work{{Institutio Generalis Missalis Romani}} (IGMR). "
         "Incorporan el \\work{Misal Romano}, tercera edición, aprobado para las diócesis de los Estados Unidos de América y confirmado por la Congregación para el Culto Divino y la Disciplina de los Sacramentos el 1 de julio de 2016 (Prot.~n.~170/14). "
         "Ese misal reúne el texto base conjunto de la Conferencia de Obispos Católicos de los Estados Unidos (USCCB) y la Conferencia del Episcopado Mexicano (2014) con las adaptaciones propias de la USCCB (2017). "
         "Entró en uso facultativo en Pentecostés de 2018 y pasó a ser obligatorio desde el Primer Domingo de Adviento, 2 de diciembre de 2018. "
         "Completan este marco la traducción estadounidense de la \\work{Instrucción General del Misal Romano} (USCCB, 2019), con sus adaptaciones confirmadas en 2010/2011 y las enmiendas de 2021 (Prot.~n.~228/20 y Prot.~n.~394/21 del 22 de octubre de 2021). "
         "Se atienden asimismo el Leccionario mexicano empleado en los Estados Unidos y la reforma del c.~230 \\S\\,1 del \\work{Código de Derecho Canónico} (\\work{Spiritus Domini}, 10 de enero de 2021). "
-        "Las normas constan al 2026-12-26.",
+        "Las normas constan al 26 de diciembre de 2026.",
         "",
         coverage_para,
         "",
         "\\textbf{Derecho universal, adaptación territorial y costumbre.} Cada entrada distingue el derecho universal de la edición típica latina "
         "---incluidas las decisiones confiadas al obispo diocesano, como la ubicación del sagrario (IGMR 315)--- "
         "de las opciones locales y la costumbre parroquial documentada. "
-        "Se identifican por separado las adaptaciones aprobadas para los Estados Unidos: altares fijos de madera sólida (IGMR 301), manteles inferiores festivos (IGMR 304), "
+        "Se identifican por separado las adaptaciones aprobadas para los Estados Unidos: altares fijos de madera maciza (IGMR 301), manteles inferiores festivos (IGMR 304), "
         "materiales de los vasos sagrados (IGMR 329) y vestimenta de los ministros laicos (IGMR 339). "
         "A estas se suman la Comunión bajo las dos especies (IGMR 283 y las Normas de la USCCB correspondientes) y los colores litúrgicos para exequias y ocasiones solemnes (IGMR 346e y 346h). "
         f"{c62_sentence}",

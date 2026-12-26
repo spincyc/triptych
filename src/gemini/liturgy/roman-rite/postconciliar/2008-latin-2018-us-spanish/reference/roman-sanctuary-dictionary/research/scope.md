@@ -17,10 +17,10 @@
 
 Un único inventario estructurado canónico en español (`shared/objects/**/*.toml`, 43 registros) y las diez láminas de grafito monocromo compartidas sin duplicación binaria desde `2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/shared/artwork/graphite/*.png` alimentan mediante el validador y motor determinista `shared/generate_editions.py` la familia coordinada de hojas:
 
-1. **`comprehensive/`** *(activa en esta entrega)* — Edición de referencia completa para adultos (40 objetos vigentes del presbiterio en 7 áreas funcionales + 3 formas posconciliares históricamente superadas en sección cronológica separada + aparato terminal completo).
-2. **`altar-server/`** *(planificada en entrega siguiente)* — Diccionario visual para monaguillos.
-3. **`sacristan/`** *(planificada en entrega siguiente)* — Diccionario visual para sacristanes.
-4. **`general-reader/`** *(planificada en entrega siguiente)* — Diccionario visual para el lector general.
+1. **`comprehensive/`** *(activa — Documento #11)* — Edición de referencia completa para adultos (40 objetos vigentes del presbiterio en 7 áreas funcionales + 3 formas posconciliares históricamente superadas en sección cronológica separada + aparato terminal completo).
+2. **`general-reader/`** *(activa — Documento #12)* — Diccionario visual para el público general (40 objetos vigentes + cuadro de continuidad con 1962 + 3 formas históricamente superadas + aparato terminal).
+3. **`sacristan/`** *(planificada en entrega siguiente — Documento #13)* — Diccionario visual para sacristanes.
+4. **`altar-server/`** *(planificada en entrega siguiente — Documento #14)* — Diccionario visual para monaguillos.
 
 ## Límites del corpus acotado
 
@@ -32,5 +32,5 @@ Los libros litúrgicos posconciliares modernos (*Missale Romanum* de Libreria Ed
 
 ## Estado de revisión y verificación (`2026-12-26`)
 
-- **Revisiones frías independientes y remediación:** El `2026-12-26` se completaron dos revisiones frías ciegas independientes (auditoría de fuentes primarias, derecho litúrgico, derechos, Escritura y vínculos; y auditoría editorial en español, claridad de lectura, terminología `es-US` y accesibilidad) junto con la remediación íntegra de todos los hallazgos bloqueantes y de mejora (`B1`–`B6`, `A1`–`A8`, `E-B1`–`E-B9`, `E-A1`–`E-A5`), cuya trazabilidad completa consta en `research/cold-review.md` (`## Registro de disposición`).
+- **Revisiones frías independientes y remediación:** El `2026-12-26` se completaron dos revisiones frías ciegas independientes del Documento #11 (`comprehensive/`, cerrando `B1`–`B6`, `A1`–`A8`, `E-B1`–`E-B9` y `E-A1`–`E-A5`) y una revisión fría ciega independiente del Documento #12 (`general-reader/`, cerrando `GR-B1`–`GR-B5` y `GR-A1`–`GR-A7`, incluida la validación `tools/web-edition check` en ambas hojas), cuya trazabilidad completa consta en `research/cold-review.md`.
 - **Compilaciones visuales diferidas:** Las compilaciones consolidadas de PDF, edición web y verificación visual del sitio completo quedan diferidas a la pasada final consolidada del repositorio.
