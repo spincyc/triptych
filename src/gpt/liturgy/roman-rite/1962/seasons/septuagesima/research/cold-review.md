@@ -1,0 +1,43 @@
+# Septuagesima in the 1962 Roman books
+
+I read the English handbook from the invitation through the references, all thirteen sections in publication order, before consulting the research records. Line numbers refer to the section files at 42d7b1d185. The household course works through the last Tuesday. Three passages need correction before readers can rely on the account of the sources.
+
+## Corrections
+
+- `30-septuagesima.tex:47–55,69` puts the overthrow in the desert within earshot of the congregation. The Epistle ends at *sed non in pluribus eorum beneplacitum est Deo* (1962 Missal, p. 50, no. 348). Mark where the Mass stops and let the reader finish 1 Corinthians 10:5 in the Bible. Adjust the recollections at `10-the-last-hour.tex:57` and `50-quinquagesima.tex:93` accordingly. Likewise the waters at `30-septuagesima.tex:23` belong to the wider Psalm 17, absent from no. 346. At `40-sexagesima.tex:17` no. 356 has the belly clinging to the earth. In Psalm 43:25 the soul is humbled to the dust. Keep the images distinct.
+- `50-quinquagesima.tex:7` reverses the blessing. All the kindreds of the earth shall **be blessed in** Abram (Genesis 12:3, Pustet winter Breviary, 1888, p. 343). At line 73, Luke 18:39 and the Sext antiphon attest the crowd's attempt to silence the beggar. Neither says he kept people from hearing Jesus.
+- `15-three-sundays-at-rome.tex:31–33` makes one prayer of two and twice adds a petition for tears. In Wilson's *Gelasian Sacramentary* I.15, p. 14, *Domine Deus noster* asks mercy for a man confessing grave sin. In *Precor* the man already persists in tearful confession. The priest asks for pardon, amendment and return to the altar. That last petition takes up the earlier meditation on Communion.
+
+## Finding a week and a day
+
+On February 2, 1964, Candlemas took Sexagesima. From `05-to-the-reader.tex:11` I reached *Keeping the seed* (`40-sexagesima.tex:81–85`), opened Luke 8:4–15, went back to Gregory's Servulus at lines 73–79 and found *A clean heart* in the prayers. The listener chooses what his visitor will read. Servulus has just shown how a man dependent on other people's hands can be a host and a giver.
+
+I followed Sunday through Saturday in `90-daily-course.tex:73–129`. On Wednesday, February 5, St Agatha took the liturgical day. Lines 99–105 still led me to 2 Corinthians 11:23–33, Chrysostom on the basket at Damascus (`40-sexagesima.tex:37–41`) and *My footsteps* (`92-prayers.tex:39–49`, Psalm 16:5–7). Finding the number for a priest in an emergency gives the meditation a practical end. All eighteen entries supply Scripture, a meditation and a received prayer. All 72 internal references resolved.
+
+## Saturday evening and the limits of the season
+
+- The Missal's table gives February 2 for Septuagesima in 1969. On Saturday evening the farewell to Alleluia falls at First Vespers of the Purification, with no Sunday commemoration. At church the Adam antiphon and vineyard Gospel give way. Sunday has the *Nunc dimittis* Tract and Luke 2:22–32 (Missal no. 2112). At home I could still use Genesis 2, Augustine and *A clean heart* on Saturday and Matthew 20, Chrysostom and Psalm 129 on Sunday.
+- In 1980 Candlemas fell on Saturday before Septuagesima. The feast's Mass still has Alleluia (no. 2111). Its own Vespers prevail without a Sunday commemoration, followed by the farewell. The vineyard comes on Sunday. A short pointer from `05-to-the-reader.tex:7` to `95-books-and-calendar.tex:37–43` would cover both exceptions. On February 24, 1962, St Matthias instead kept Vespers **with** the privileged commemoration of Sexagesima. See General Rubrics 16, 73–77, 104–112, Breviary rubric 174 and *Liber usualis*, pp. lxxxvi, 496.
+- With Easter March 22, the course runs January 17 to February 3 in a common year and January 18 to February 4 in a leap year. With Easter April 25 it starts February 20 or 21 respectively and ends March 9. In 2028 the final Tuesday is February 29. Lines 149–155 gave me Luke 18:35–43, Gregory 2.8 and *Lord, that I may see*. Ash Wednesday lies outside the course. These are trials of the general rules. A particular church's calendar may differ.
+
+## Editorial advice
+
+The voice is confident in the faith it teaches. The examination after Baptism (`30-septuagesima.tex:63–65`) reaches the neighbour who needs a ride to Mass without apologetic qualification. *Introit* and *Tract* are explained as the reader encounters them. The recurrent calls of the vineyard owner and the beggar carry the story through the Hours. At `50-quinquagesima.tex:69` give Gregory's actual interpretation beyond the lesson. In Homily 2.1 the blind man is humanity exiled from Paradise in Adam and enlightened by the Redeemer. At `90-daily-course.tex:119` distinguish Paul's “thrice” from Chrysostom's “oftentimes” (2 Corinthians 26.3).
+
+Read aloud, the citation after Abel at `30-septuagesima.tex:15` interrupts the story. Shorten it and replace “instruments of comparison” at line 85 with the penny the men can see. At `15-three-sundays-at-rome.tex:11` keep Schuster's question about the walk and omit the guess about his habits of imagination (II, p. 31). Correct “Telchide” at `99-references.tex:16` to Telchilde de Montessus as signed on [p. 274](https://www.persee.fr/doc/scrip_0036-9772_1974_num_28_2_1063). Her note 4 entertains a later date conditionally. Present the mid-eighth-century date at `15-three-sundays-at-rome.tex:27` as an estimate.
+
+The household advice protects children, privacy and the scrupulous (`10-the-last-hour.tex:41–43`, `20-at-home.tex:35,43–45`). The 1917 discipline, [current Latin law](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann1244-1253_en.html) and [American norm](https://www.usccb.org/beliefs-and-teachings/what-we-believe/canon-law/complementary-norms/canons-1252-and-1253-observance-of-fast-and-abstinence) are distinguished at `95-books-and-calendar.tex:51–61`. Add the [bishops' practical guidance](https://www.usccb.org/resources/Fasting-Lent-Info.pdf) for illness, pregnancy and nursing before the referral to a pastor.
+
+## Evidence and limits
+
+The 27 artifacts whose digests I checked matched their registered SHA-256 values. I compared the six printed prayer extracts with Challoner, the longer quotations with the cited editions or registered transcriptions, and the Roman texts with the Missal, Breviary, *Liber usualis* and 1960 rubrics. The older Breviary needs those rubrics for the lessons and responsories. I checked the sacramentary passages and the old-law extracts, not a complete 1917 Code. The public-domain texts and the contributor transcription have separate source and attribution records. The handbook does not distribute the scans with unresolved rights. This review covers the source text and its links, without a local Ordo or a rendered edition.
+
+## Verification of the revisions
+
+I compared the English Septuagesima changes with each finding above. All three substantive corrections hold. The Epistle stops at God's displeasure, with the rest of 1 Corinthians 10:5 marked for home reading. The earlier preview, closing recollection and source audit agree. The two Introits now keep their own images. The families receive the blessing in Abram, the crowd tries to silence the beggar, and *Domine Deus noster* and *Precor* have distinct petitions. The penitent weeps as he confesses and the priest asks for his return to the altar.
+
+Gregory's reading of Adam's exile now follows the Matins excerpt as further reading. Chrysostom's interpretation of “thrice” is explicit. The shorter citation after Abel, visible penny, account of Schuster's question, qualified dating, corrected author name and U.S. bishops' guidance on illness, pregnancy and nursing address the other editorial advice.
+
+All 73 internal references resolve. The Saturday and Sunday Candlemas rules cover both calendar trials. Two small refinements would help at the opening. The link at `05-to-the-reader.tex:7` leads to the top of the appendix. Aim it at “When a feast and a Sunday meet” (`95-books-and-calendar.tex:33`). At line 39 name the Mass of the Purification again when introducing Simeon's Tract, so a reader in the Saturday case will know that the following Sunday has its own Tract.
+
+The opening link now reaches the Candlemas subsection directly, and line 39 assigns Simeon's Tract expressly to the Purification. The St Blaise example at line 23 correctly leaves the conventual option open. On a fourth-class feria, unless otherwise prescribed, the saint's Mass may itself be conventual (1962 Missal, 289a, 303b, 304a). The 1962 text omits the commemoration of the feria required in *Acta Apostolicae Sedis* 52, p. 646, no. 289. Both permit the choice.
