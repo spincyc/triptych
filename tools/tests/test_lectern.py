@@ -293,6 +293,37 @@ class LiturgyAdapterTests(unittest.TestCase):
                  if "compare-calendar-name" in block["classes"]]
         self.assertEqual(names, ["Second Sunday after the Nativity", "The Most Holy Name of Jesus"])
 
+    def test_dated_memorial_keeps_its_gospel_but_takes_the_weekday_reading_and_psalm(self) -> None:
+        # Holy Guardian Angels on Friday of week 26, Year II.
+        date = "2026-10-02"
+        reading = "Job 38:1, 12-21; 40:3-5"
+        psalm = "Psalm 139:1-3, 7-8, 9-10, 13-14ab"
+        gospel = "Matthew 18:1-5, 10"
+
+        def runs(unit):
+            return [run["text"] for block in unit["blocks"] for run in block["runs"]]
+
+        day = bridge.call("liturgy", "day", "postconciliar", date, {})
+        events = {event["slot"]: runs(event) for event in day["rows"][0]["events"] if "blocks" in event}
+        self.assertIn(reading, events["First Reading"])
+        self.assertIn(psalm, events["Responsorial Psalm"])
+        self.assertIn(gospel, events["Gospel"])
+
+        for left, right in (("postconciliar", "roman-1962"), ("roman-1962", "postconciliar")):
+            with self.subTest(left=left):
+                pair = bridge.call("liturgy", "compare", left, right, date, {})
+                sections = {unit["id"]: runs(unit) for unit in pair["sections"]}
+                self.assertIn(reading, sections["compare/proper/reading-1"])
+                self.assertIn("Exodus 23:20-23", sections["compare/proper/reading-1"])
+                self.assertIn(psalm, sections["compare/proper/responsorial-psalm"])
+                self.assertIn(gospel, sections["compare/proper/gospel"])
+
+        # The same session can still open the saint's undated suggestions.
+        propers = bridge.call("liturgy", "propers", "postconciliar", "holy-guardian-angels", {})
+        first = next(event for event in propers["events"] if event["slot"] == "First Reading")
+        self.assertIn("Exodus 23:20-23", runs(first))
+        self.assertNotIn(reading, runs(first))
+
     def test_the_defaults_are_the_pages(self) -> None:
         opening = bridge.call("liturgy", "opening")
         self.assertEqual((opening["defaultBible"], opening["defaultOrations"]), ("douay-rheims", "la"))

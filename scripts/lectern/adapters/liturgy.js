@@ -26,6 +26,7 @@ module.exports = function liturgy(realm) {
   const ChoiceControls = liturgyModel('source-choice-controls.js');
   const Study = liturgyModel('reader-study-view.js');
   const Payload = liturgyModel('reader-proper-payload.js');
+  const Memorials = liturgyModel('memorial-readings.js');
 
   /* The readers' own words, sliced out of the pages (page-slice.js): the Day
    * page's title, its coverage notice and its "Why this Mass", and the
@@ -162,6 +163,14 @@ module.exports = function liturgy(realm) {
   // A selected weekday-oration owner is read beside the day's own Masses.
   function dayRootsFor(derived, state) {
     return Payload.dayRoots(derived, state.mass, state.orationMass, state.ordinary ? ordinaryOf(derived.calendar) : null);
+  }
+
+  // Join the weekday readings only for a dated Mass. Like the Day reader,
+  // keep the unmodified formulary available to date-independent Propers.
+  function dayStructure(calendar, derived, roots = Payload.dayRoots(derived)) {
+    return Memorials.prepare({
+      structure: structure(calendar, roots), derived, hydrate: Payload.hydrate, load: data,
+    });
   }
 
   function selectedDay(calendar, iso, state) {
@@ -371,7 +380,7 @@ module.exports = function liturgy(realm) {
     };
   }
 
-  async function events(result, calendar, mass, bible, state, ordinary, probe, day) {
+  async function events(result, calendar, mass, bible, state, ordinary, probe, day, owner = structure(calendar)) {
     if (state.sourceLocal1970) {
       const offered = [];
       function visit(event) {
@@ -389,7 +398,6 @@ module.exports = function liturgy(realm) {
       }
       state = Object.assign({}, state, {sourceLocalActorTarget: offered[0].id});
     }
-    const owner = structure(calendar);
     const lastGospel = (result.events || []).filter((event) => /^last-gospel\//.test(event.id))
       .map((event) => sourceProper(event, owner));
     const fragments = mass ? await T.fetchFragments(bible,
@@ -551,8 +559,7 @@ module.exports = function liturgy(realm) {
     });
   }
 
-  function massContext(calendar, key) {
-    const owner = structure(calendar, key);
+  function massContext(calendar, key, owner = structure(calendar, key)) {
     const mass = (owner.masses || []).find((one) => one.key === key) || null;
     if (!mass) return { mass: null, context: null };
     const recension = T.recensionContext(owner, mass, editionName);
@@ -738,11 +745,11 @@ module.exports = function liturgy(realm) {
     return realm.dom.read(fragment);
   }
 
-  function studyDay(calendar, iso, options) {
+  async function studyDay(calendar, iso, options) {
     const state = normal(options);
     const bible = bibleFor(state.bible);
     const derived = selectedDay(calendar, iso, state);
-    const owner = structure(calendar, dayRootsFor(derived, state));
+    const owner = await dayStructure(calendar, derived, dayRootsFor(derived, state));
     const ordinary = ordinaryFor(calendar, state);
     const branches = state.territory ? derived.options.filter((one) => one.option === state.territory) : derived.options;
     if (!branches.length) throw new Error('the requested territorial branch is not held');
@@ -891,7 +898,7 @@ module.exports = function liturgy(realm) {
     const state = normal(options);
     const bible = bibleFor(state.bible);
     const derived = selectedDay(calendar, iso, state);
-    const owner = structure(calendar, dayRootsFor(derived, state));
+    const owner = await dayStructure(calendar, derived, dayRootsFor(derived, state));
     const ordinary = ordinaryFor(calendar, state);
     const rubrics = rubricsOf(calendar);
     const page = dayReader();
@@ -922,7 +929,7 @@ module.exports = function liturgy(realm) {
       if (choice && state.sourceLocal1970) throw new Error('Choose an exact formulary and form before selecting a historical source-local reading.');
       const properFormChoice = choice && /^proper-form:/.test(choice.id);
       const key = choice && !properFormChoice ? null : resolvedKey(adapted);
-      const { mass, context } = key ? massContext(calendar, key) : { mass: null, context: null };
+      const { mass, context } = key ? massContext(calendar, key, owner) : { mass: null, context: null };
       const row = {
         option: branch.option || null,
         prefix: page.locationPrefix(branch, multiple),
@@ -1000,7 +1007,7 @@ module.exports = function liturgy(realm) {
       }));
       const probe = choiceProbe(asked, request => A.adaptDayReading({request, derived, structure: owner, ordinary, rubrics}));
       row.events = await events(adapted, calendar, mass, bible, branchState, ordinary, probe,
-        { date: derived.date, anchors: derived.liturgicalYear && derived.liturgicalYear.anchors || null });
+        { date: derived.date, anchors: derived.liturgicalYear && derived.liturgicalYear.anchors || null }, owner);
       row.ordinaryWitnessLinks = T.ordinaryWitnessLinks(ordinary, adapted.events);
       const framed = adapted.events.some(event => event.kind === 'ordinary-section' || event.kind === 'ordinary-element');
       if (state.ordinary && ordinary && framed) {
@@ -1214,8 +1221,8 @@ module.exports = function liturgy(realm) {
         // would request the site's packed year from the logical JSON reader.
         state: asked, derived, peerDerived, rubrics: rubricsOf(primary), offerChoices: true,
         structures: {
-          [primary]: structure(primary, Payload.dayRoots(derived)),
-          [peer]: structure(peer, Payload.dayRoots(peerDerived)),
+          [primary]: await dayStructure(primary, derived),
+          [peer]: await dayStructure(peer, peerDerived),
         },
         load: (where) => Promise.resolve(data(where)), Model: M, Adapters: A, T,
         bibles: bibles(), missals, isCurrent: () => true,
@@ -1280,7 +1287,7 @@ module.exports = function liturgy(realm) {
         if (state.form) asked.form = state.form;
         // Validation follows the same independent territorial adaptations as Day.
         const derived = selectedDay(calendar, anchor, state);
-        const owner = structure(calendar, dayRootsFor(derived, state));
+        const owner = await dayStructure(calendar, derived, dayRootsFor(derived, state));
         for (const branch of derived.options) {
           const branchRequest = A.dayBranchRequest(asked, branch, derived.options);
           A.adaptDayReading({ request: branchRequest, derived, structure: owner, rubrics: rubricsOf(calendar),
@@ -1322,9 +1329,11 @@ module.exports = function liturgy(realm) {
       orationMass: parsed.recognized['oration-mass'], mass: parsed.recognized.mass,
       orationTerritory: parsed.recognized['oration-territory'], territory: parsed.recognized.territory,
     }) : null;
-    const owner = structure(calendar, derived
-      ? dayRootsFor(derived, { mass: parsed.recognized.mass, orationMass: parsed.recognized['oration-mass'] })
-      : parsed.recognized.mass);
+    const owner = derived
+      ? await dayStructure(calendar, derived, dayRootsFor(derived, {
+        mass: parsed.recognized.mass, orationMass: parsed.recognized['oration-mass'],
+      }))
+      : structure(calendar, parsed.recognized.mass);
     const structures = { [calendar]: owner };
     const peer = parsed.recognized['peer-missal'];
     if (peer && data('structure/propers/index.json').missals.some((one) => one.id === peer)) {
