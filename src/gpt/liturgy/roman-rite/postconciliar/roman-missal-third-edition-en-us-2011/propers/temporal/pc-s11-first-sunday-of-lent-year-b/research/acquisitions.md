@@ -1,6 +1,6 @@
-# Witness receipts · U.S. English · 21–22 December 2026
+# Witness receipts · U.S. English · 21–22 and 26 December 2026
 
-The [bindings](source-bindings.toml) specify inspection by locus and role. Each digest below was checked against the complete registered payload. Dates are the registry retrieval dates. Local extracts retain the source URL or point to their registered provenance. The [shared owner](../../shared/formularies/pc-s11-first-sunday-of-lent/propers/verified.md) alone records the Missal collation. No redistribution permission is inferred from availability.
+The [bindings](source-bindings.toml) specify inspection by locus and role. The table preserves the complete delivery hashes from the original acquisitions. Dates are the registry retrieval dates. Local extracts retain the source URL or point to their registered provenance. The [shared owner](../../shared/formularies/pc-s11-first-sunday-of-lent/propers/verified.md) alone records the Missal collation. No redistribution permission is inferred from availability.
 
 On 22 December the comparison of Augustine's two examples used the
 registered Challoner texts of Daniel and 2 Machabees. The check of
@@ -9,13 +9,55 @@ article text extracted on 2 September. The August retrieval date
 belongs to the parent delivery. The digest below identifies the
 extract. No fresh inspection of that HTML or of the preface itself.
 
+On 26 December the calendar, dated Lectionary browser extraction,
+Latin Order of Readings, English Introduction, *Notitiae*, U.S. newsletter,
+ICEL policy, eMissal, both FDLC files, Bede’s PL 93 scan and AAS 4
+matched the recorded hashes. The local biblical, commentary and
+encyclopedia text files also matched. The Psalms introduction below
+includes a separate numbered extraction of all 325 lines, with the
+chronological statement at L310. After initial HTTP 403 responses,
+both U.S. introductions were recovered as complete HTML with new
+digests. The 26 December responses are separate from the earlier
+HTML states. Compare Psalms L915–916 with L309–310 of the extraction
+and Isaiah L746–749, 754 with the chronology evidence.
+
+The Corbett volume matched the registered PDF. I checked the page
+image at PDF p. 722 (printed p. 642) against the article extract.
+The 26 December download of Aquinas on Isaiah, chapters 50–66, matched
+the complete HTML registered on 23 November. I read chapter 58 in
+Latin at L112, §85018.
+The Parma volume 14 holdings include OCR and checked selections from
+other chapters. They supply no checked transcription of chapter 58.
+On 26 December I checked the English translation record for *Expositio
+super Isaiam ad litteram* in [the translation inventory](../../../../../../../../../../src/sources/commentary/translation-absences.yaml).
+Web searches for “Commentary on Isaiah” and “In Isaiam prophetam
+expositio” with Aquinas, chapter 58, English translation and public
+domain returned modern translation leads, including the
+[Aquinas Institute catalogue](https://aquinasinstitute.org/aquinas-opera-omnia).
+I found no English text of this chapter cleared for redistribution.
+The study uses only the registered Latin at this locus.
+
+The shared owner’s Missal comparison and the 21 December Gradual
+page audit remain the sources for the units they identify. I checked
+the sung biblical references against the psalms and Gospel passages.
+I did not repeat the inspection of the two Gradual scans, the Latin
+and U.S. Missal PDFs or the Antiphonary.
+The inspection states in the bindings preserve the work across the
+dates above.
+
 | Edition and delivery | Retrieved | Bytes | SHA-256 | U.S. rights status |
 | --- | --- | ---: | --- | --- |
 | [`united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57`](https://www.usccb.org/resources/2027cal.pdf) | 2026-07-25 | 662348 | `d7997b57de96fdbf6433af917a65597b108c720c930f3c39356bf0f5058074ce` | restricted |
 | [`united-states-conference-of-catholic-bishops.daily-readings.2026-12-21-page-for-2027-02-14.lectionary-23-web-text-001d58c8`](https://bible.usccb.org/bible/readings/021427.cfm?amp=) | 2026-12-21 | 3897 | `001d58c844afb7af971633fcf5d4832b36f189fead864a058a1dd7f3aabe9c81` | restricted |
 | [`catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e`](https://archive.org/download/OLM1981/Ordo%20lectionum%20Missae%20%28editio%20typica%20altera%2C%201981%29.pdf) | 2026-07-25 | 21487058 | `ed4bc14e6c5f885be9cb220f4edbdd23c1db749b53c1489058d6e54cfaf7fd0d` | restricted |
 | [`catholic-church.ordo-lectionum-missae.english-liturgy-office-web-2026-07-25.liturgy-office-pdf-d286cb13`](https://www.liturgyoffice.org.uk/Resources/GIRM/Documents/Lectionary.pdf) | 2026-07-25 | 298474 | `d286cb135d608cebc47a398e7c8c3040384f9bd5e58cca01b9b96902c32fb9f1` | unresolved |
+| [`catholic-church.missale-romanum.2011-english-us-unidentified-digital-printing.third-party-pdf-1cf11339`](https://archive.org/download/Roman-Missal-Third-Edition/Roman%20Missal.pdf) | 2026-11-05 | 56408992 | `1cf11339cb0c3a25d78dd8d1fd94c88a50e7175d7122cd562cfb02863df9cb7b` | restricted |
+| [`catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944`](https://media.musicasacra.com/books/latin_missal2002.pdf) | 2026-07-23 | 3333382 | `0b458944824d2ee92854b9664f83e553af0342e0b15a9dc14b00e846405523d7` | restricted |
+| [`holy-see.notitiae.volume-44-numbers-503-504-2008.official-pdf-74c8d174`](https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/2000/notitiae-44-%282008%29/Notitiae-503-504-2008.pdf) | 2026-07-23 | 1280566 | `74c8d1740284984d0f4d64b2223edf805dadfa55aec8a92f8cfba9ab901eca0f` | restricted |
+| [`united-states-conference-of-catholic-bishops.divine-worship-newsletter-2021-02.2021-february-official-pdf.official-pdf-e06d7b65`](https://www.usccb.org/resources/newsletter-2021-02.pdf) | 2026-10-26 | 229588 | `e06d7b6583dfd651b33155359634d11bd2dd338b5b45d8b5a90163a31a40f638` | restricted |
 | [`international-commission-on-english-in-the-liturgy.publication-policies.2013-amended-booklet.publication-policies-pdf`](https://www.icelweb.org/PubPolicy.PDF) | 2026-08-21 | 304444 | `e2ec59f7d46f0673f40239a1185c7005f955959e0cb5eeb40e5daa55f2a254e7` | unresolved |
+| [`catholic-church.missale-romanum.2010-english-icel-antiphonary.antiphonary-pdf`](https://www.liturgyoffice.org.uk/Missal/Music/Antiphonary.pdf) | 2026-08-21 | 1120199 | `e6b82741acc77fb5e0d7c887813f6f2652b4ec088abc8526f5c77320e9762aca` | restricted |
+| [`catholic-church.missale-romanum.australian-liturgy-us-emissal-2021.publisher-html-4ea52314`](https://rmhealey.com/docs/RMU/) | 2026-11-24 | 2384887 | `4ea523145c47a76a36b5c943f02b6a2ae5f992868867ec04904b63247ac0139d` | restricted |
 | [`catholic-church.graduale-romanum.1979-solesmes.gr1974-36b3038c`](https://archive.ccwatershed.org/media/pdfs/14/03/03/10-57-11_0.pdf) | 2026-11-30 | 75448259 | `36b3038c5eb7e1f908beeaa900f984c4b787c7d4fa11efbeef110752fde9ffd4` | restricted |
 | [`catholic-church.graduale-simplex.2007-vatican-reprint.gs-5d424f69`](https://media.churchmusicassociation.org/books/graduale_simplex.pdf) | 2026-11-30 | 88131781 | `5d424f69f8e29b5863c5eb2b29378402b5b6569f41f1ad0dbf2aae56cf253b14` | restricted |
 | [`federation-of-diocesan-liturgical-commissions.rite-of-election-within-mass.2021-year-b.fdlc-pdf-bc0607e7`](https://fdlc.org/wp-content/uploads/2021/09/Rite-of-Election-Order-of-Service-within-Mass.pdf) | 2026-12-21 | 150938 | `bc0607e74ba23b3712ba9441efee53c06a6fcc862c008e08cb559ee046c0123d` | restricted |
@@ -59,3 +101,7 @@ extract. No fresh inspection of that HTML or of the preface itself.
 | [`holy-see.acta-apostolicae-sedis.volume-4-1912.internet-archive-vatican-ocr-pdf-e071e825`](https://archive.org/download/AAS-04-1912/AAS-04-1912.pdf) | 2026-08-21 | 3842356 | `e071e825cbd2e9e4c1ca55932340882b52da72173045cc8de592706a208857b7` | public-domain |
 | [`united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-15-usccb-web.isaiah-introduction-beb1cbd6`](https://bible.usccb.org/bible/isaiah/0) | 2026-12-15 | 64551 | `beb1cbd658a53f4efa8e4a19aee70ee575de0c6f23fdb8fc1bd1e0e56009d6b5` | restricted |
 | [`united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-21-usccb-web.psalms-introduction-html-ed6c06b1`](https://bible.usccb.org/bible/psalms/0) | 2026-12-21 | 74502 | `ed6c06b1b4aa2e85db8023cd006bd7505e519f530e7b07092ce862d222d0b305` | restricted |
+| [`united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-26-usccb-web.psalms-introduction-numbered-8e3fcf45`](https://bible.usccb.org/bible/psalms/0) | 2026-12-26 | 10739 | `8e3fcf4514dea03ea9b720726d96df378b60d12b36fcd4ff521de53a1a8afc67` | restricted |
+| [`united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-26-usccb-web.psalms-introduction-0940c05d`](https://bible.usccb.org/bible/psalms/0) | 2026-12-26 | 74502 | `0940c05d3ebc21777c8287c6681cb72d5e581314c5cebd995628c2a7f29799bd` | restricted |
+| [`united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-26-usccb-web.isaiah-introduction-551fd04f`](https://bible.usccb.org/bible/isaiah/0) | 2026-12-26 | 64551 | `551fd04fd9d461f2b48c11405c635f54ca0d4c78a967ed0bce5d9bde31cfc315` | restricted |
+| [`thomas-aquinas.expositio-super-isaiam-ad-litteram.2026-11-23-corpus-thomisticum.chapters-50-66-5300798b`](https://www.corpusthomisticum.org/cis50.html) | 2026-11-23 | 151512 | `5300798b1f6652de2630e6e2fdab15d9b3b64ead517c44bf12b4c02163494f3a` | unresolved |

@@ -27,8 +27,10 @@ conjunto de la tierra. Ambrosio, *De Noe* 27, 101–102, lee con cuidado
 «toda carne». Sigue habiendo inundaciones. Queda excluida la destrucción de
 la tierra entera de ese modo. Tampoco extiende sin más la promesa física
 a la salvación individual. En su lectura moral, quien despojó a una viuda
-puede todavía restituir lo robado. El ejemplo de Zaqueo explica qué obra
-puede suscitar la esperanza en la gracia.
+puede todavía restituir lo robado. Ambrosio recuerda lo que prometió
+Zaqueo. Daría la mitad de sus bienes a los pobres y devolvería cuatro
+veces lo defraudado. La esperanza en la gracia se reconoce aquí en el
+compromiso concreto que asume el que despojó a otro.
 
 ¿Qué arco se ve entre las nubes? En 103–104 Ambrosio rechaza identificar
 la señal con el iris ordinario. Objeta que la oscuridad de la tormenta
@@ -57,7 +59,19 @@ maderas significa para él la Iglesia que reúne a los fieles. Mantiene la
 severidad de la cifra de los pocos y advierte contra la confianza en la
 sola posesión exterior del sacramento. El ocho remite además al día
 siguiente al sábado. La resurrección inaugura la conducta nueva. El agua
-por sí sola no explica la buena conciencia del v. 21.
+por sí sola no explica la buena conciencia del v. 21. Beda pide una fe
+sincera a quien responde en el bautismo. Al comentar el v. 22 distingue
+además la humanidad de Cristo, exaltada sobre los ángeles, y su divinidad,
+a la que los ángeles han estado siempre sometidos.
+
+La comparación del v. 21 precisa qué se pide al bautizado. En la página
+española de la USCCB el compromiso de vivir con buena conciencia responde
+al don recibido. Torres Amat habla de la justificación de la conciencia.
+Beda relaciona la conciencia con la sinceridad de la fe (col. 60).
+Los tres remiten a la resurrección de Cristo. Al explicar el v. 22,
+Beda comenta además la imagen de Cristo que devora la muerte. También
+la trae Torres Amat. La página española de la USCCB pasa directamente
+a la exaltación del Señor.
 
 También importa cuándo y a quién predicó Cristo. Beda, cols. 57–59,
 comenta el encierro en la carne y conoce la variante de la prisión.
@@ -74,6 +88,8 @@ muertos. Prefiere, siguiendo a Agustín, la inspiración interior y el aviso
 exterior por los justos antes del diluvio. En la primera posibilidad se
 manifiesta una victoria ya decidida. En la segunda se revela cuánto duró
 la paciencia mientras se construía el arca. Esta última es afín a Beda.
+La imagen de la cárcel tiene en Tomás un sentido propio. Es la condición
+mortal del cuerpo en que vivían entonces los contemporáneos de Noé.
 No hay fundamento aquí para prometer otra ocasión de convertirse después
 de la muerte ni para negar el descenso si Pedro habla de un momento anterior.
 
@@ -139,6 +155,8 @@ En esas circunstancias habría sido desordenado buscar un milagro solo
 para saciar su hambre. Distinto fue el caso de los israelitas que
 recibieron el maná y de la multitud a la que Jesús dio de comer en el
 desierto. Ninguno de ellos podía conseguir alimento por otros medios.
+Al final de la respuesta Tomás precisa qué calculaba el diablo. Suponía que,
+si Jesús fuera un mero hombre, pecaría al buscar de ese modo el alimento.
 
 San Jerónimo, *Comentario a Mateo* I, sobre Mt 4, 3-6, se pregunta qué
 quería averiguar el tentador. Al proponer a Jesús que convirtiera las
@@ -161,11 +179,22 @@ afecta a quién se refiere el pasaje. Ambos rechazan que el creyente tenga
 que provocar un milagro. La continuación del tracto romano permite oír
 el verso que el tentador calla.
 
+¿Por qué tropiezan los pies? Para Agustín (§8) la piedra recuerda las
+tablas de la Ley. Quien obra solo por temor puede caer al sentir un
+miedo mayor. Pedro negó a Cristo por miedo. Después de recibir el
+Espíritu siguió predicando aun cuando lo azotaron. El amor había cambiado
+su modo de cumplir la Ley. Belarmino (II, pp. 122–123) lee en los dos
+pies el amor y el temor. La tentación puede venir del bien que se desea
+alcanzar o del mal que se busca evitar. Para reconocer una caída pregunta
+si el caminante consentiría en pecar por cualquiera de esos motivos.
+
 El Sal 90, 15 reúne escucha y presencia en la tribulación. La entrada
 abrevia el verso. El tracto da ocasión de oírlo entero. En los §§10–12
 Agustín compara a los jóvenes que salen vivos del horno y a los mártires
-macabeos. Dios puede librar de modos distintos y a una hora distinta de
-la que se esperaba. Así la promesa de larga vida del v. 16 alcanza para
+macabeos. La liberación visible de los primeros confunde a los incrédulos.
+La de los mártires, escondida a los ojos, anima a otros a imitarlos.
+Dios puede librar de modos distintos y a una hora distinta de la que se
+esperaba. Así la promesa de larga vida del v. 16 alcanza para
 él la vida eterna. Esta lectura permite hablar a quien sigue padeciendo
 sin imputarle falta de fe.
 
@@ -209,6 +238,17 @@ sin imputarle falta de fe.
 | 11b y 11c · GR y GS | El GR reúne protección y gratitud por la vida. Sal 5 conduce del templo a la morada de Dios en sus fieles según Agustín. | El GR prolonga el cuidado del camino. El escudo final de Sal 5 se opone a la desesperación. |
 | 12 · Poscomunión | El pan recibido alimenta las virtudes de la vida nueva. | El hambre de Cristo y la escucha de la palabra prolongan la respuesta de Jesús. |
 | 13 · Oración sobre el pueblo | La vida recibida apunta a la redención eterna. | La petición de fuerza confirma que la prueba puede continuar después de comulgar. |
+
+La opción 6c permite precisar la diferencia. En Lc 8, 9 los discípulos
+preguntan por el sentido de la parábola. El canto recoge de la respuesta
+del v. 10 el don de conocer el misterio y la referencia a las parábolas.
+En la primera interpretación, Beda (PL 92, 431A) ayuda a entender
+por qué, aun recibido el don, se puede pedir a Dios que abra los ojos.
+En la segunda, la semilla que brota y se pierde en la prueba (v. 13)
+explica por qué el comienzo de la fe pide perseverancia. Este último
+paso procede del contexto de Lucas, fuera del canto. También lo excede
+la imagen de la lámpara con que Beda (432D) explica el deber de comunicar
+a otros la luz recibida.
 
 Si se escoge uno de los salmos comunes, la súplica de perdón de Sal 50
 (51), la confianza de Sal 90 (91) o la espera de Sal 129 (130) acentúan

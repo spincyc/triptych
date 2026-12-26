@@ -1,6 +1,6 @@
 # Alcance del cotejo · PC-S11-B
 
-21 y 22 de diciembre de 2026. *Misal Romano* estadounidense en español,
+21, 22 y 26 de diciembre de 2026. *Misal Romano* estadounidense en español,
 tercera edición, I Domingo de Cuaresma, año B. El [contexto](context.md)
 conserva el encargo y las tareas iniciales. El [inventario](../instance/manifest.md)
 y el [cotejo particular](../propers/verified.md) resuelven los límites del
@@ -23,18 +23,20 @@ y 23 sustenta la relación de la lectura apostólica con las otras dos.
 El salmo responde a la primera y el versículo aclama el Evangelio. Estos
 últimos vínculos son responsorial y aclamatorio. La proximidad del arco
 y las fieras, del agua y el Espíritu o de la esperanza y la tribulación
-se propone en [las lecturas de conjunto](interpretations.md) con su grado
+se propone en [las interpretaciones de conjunto](interpretations.md) con su grado
 de apoyo. La Misa sirve a los tres ciclos.
 
-No hubo entrega previa de una investigación cerrada. Se contrastaron con
-el investigador de la edición inglesa las claves y las referencias, incluidas
-las dos series de cantos. Se conservaron ambas preguntas de interpretación.
-Se comprobó en latín la indicación sobre Ambrosio y Beda y se siguieron
-directamente en latín los dos lugares de Tomás. La carta de Agustín
-a Evodio se documenta por la exposición de Tomás, sin cita directa de la carta.
-Se añadió la discusión de Beda sobre el texto latino de Pedro y la diferencia
-entre la respuesta mexicana y su rúbrica. No se usó prosa publicada en inglés
-como testimonio español.
+Sin una entrega previa de investigación, se tomaron como pistas las dos
+preguntas y las referencias del registro de interpretaciones de la edición
+inglesa. Se conservan ambas preguntas. Se cotejaron Ambrosio y Beda en
+latín, los argumentos de Tomás sobre la tentación y el descenso y los dos
+graduales. Se añadió la diferencia entre la respuesta mexicana y su
+rúbrica, y entre las variantes latinas de Pedro que comenta Beda. Para
+Mateo y Marcos se emplean también las versiones españolas identificadas
+abajo. La carta de Agustín a Evodio se conoce aquí por la exposición de
+Tomás. No se retienen como fuentes directas esa carta, la concordancia
+evangélica de Agustín, las cuestiones III, 68 y 73 de Tomás ni las
+homilías de Gregorio. No se consultó la prosa de los estudios ingleses.
 
 Quedan abiertos el cotejo de los impresos territoriales y las circunstancias
 de la parroquia. El índice del editor permite ubicar el domingo y la elección,
@@ -62,7 +64,10 @@ El vínculo entre las dos Comuniones y la poscomunión es observación textual.
 Para los pasajes se empleó `commentary-work-index discover --numbering vulgate --max-results 0`.
 La cifra indica obras devueltas, incluidas coincidencias de extensión.
 Se buscaron las unidades enteras que comprenden los fragmentos, también
-las opciones discontiguas. GR y GS siguen la numeración del inventario.
+las opciones discontiguas. El 26 se repitieron las diecisiete consultas.
+Para Sal 40 (41) se incluyeron los vv. 5-13 y para Sal 5 (5) los vv. 2-13.
+Los intervalos de búsqueda incluyen por tanto versos que se omiten en los
+cantos. GR y GS siguen la numeración del inventario.
 El archivo de búsqueda abarca índices patrísticos griegos y latinos,
 comentarios corridos, homilías, exposiciones medievales y autores posteriores.
 La columna de pistas distingue los resultados del índice del examen de texto.
@@ -116,9 +121,14 @@ de la llamada a los pescadores junto al mar. No fija el lugar de las fieras
 ni cuánto pasó hasta que encarcelaron a Juan. Mt 3, 13–4, 17 añade la ciudad
 santa y el monte en el contexto amplio. El pan del v. 4 corresponde al
 desierto. En Mt 6, 1-18 la limosna precede a la oración y al ayuno. En
-Lc 8, 4-18 los oyentes preguntan por la semilla y su fruto. Compárese Mc 4,
-10-12 sin intercambiar versiones. Is 58, 1-14 dirige el reproche a la casa de
-Jacob y promete reconstrucción a quien socorre al hambriento.
+Lc 8, 4-8 Jesús cuenta la parábola del sembrador a la multitud. En el
+v. 9 sus discípulos le preguntan qué significa. A ellos dirige Jesús la
+respuesta del v. 10. En los vv. 11-15 identifica la semilla con la palabra
+de Dios y describe el fruto de quienes la guardan con paciencia. La
+indicación de que estaban a solas procede del paralelo de Mc 4, 10-12.
+La lámpara de Lc 8, 16 pertenece al contexto que comenta Beda. El canto
+6c solo toma palabras del v. 10. Is 58, 1-14 dirige el reproche a la
+casa de Jacob y promete reconstrucción a quien socorre al hambriento.
 
 Se examinaron las unidades y fuentes de `src/sources/chronology/` en
 `composition.yaml`, `events.yaml` y la proyección de `orientation.yaml`
@@ -170,7 +180,14 @@ En [las citas](renderings.toml) constan los cortes y las cursivas de las
 quince imágenes de la Universidad de Sevilla identificadas con Emendatio.
 La revisión de `scan-collation-f5fb50f1` y `scan-corrections-26102476`
 precede al cotejo de imágenes. No hay corrección publicada que afecte a
-las citas previstas. La hoja AI159 0336 distingue la lectura y sus notas.
+las citas previstas. El 26 se cotejaron las quince hojas. El índice
+del escaneo y la página impresa son datos distintos. En AI159 0050,
+primera página de Marcos, sin foliar y con signatura IV.–8, las palabras
+«mismo» y «alta» de Mc 1, 12 y 14 van en cursiva. La mención de las
+noches en el v. 13 va en redonda. Estas tres diferencias respecto de
+la página española del día se conservan en la cita de estudio.
+En AI159 0082 se distinguen la pregunta de los discípulos en Lc 8, 9 y
+la respuesta del v. 10. La hoja AI159 0336 distingue la lectura y sus notas.
 
 En el tomo IV, pp. 369–370, la nota 11 a 1 Pe 3, 19 compara el anuncio de
 la liberación a los justos en el descenso de Cristo y la predicación del
@@ -197,7 +214,7 @@ y los giros antiguos. No se incorporan glosas a la voz del escritor sagrado.
 
 En el primer uso y en el apéndice se identifica a Félix Torres Amat,
 Barcelona, Montaner y Simón, 1883–1884, texto bíblico de estudio de dominio
-público, transcripción de Emendatio, CC0. El Leccionario rige la
+público en los Estados Unidos, transcripción de Emendatio, CC0. El Leccionario rige la
 proclamación. Los controles litúrgicos restringidos se limitan a referencias,
 descripciones independientes, título de la fiesta e inicios latinos breves
 según los inventarios de derechos. No se ofrecen traducciones para la oración.
@@ -220,6 +237,6 @@ los días de Agustín tampoco se estableció una edición española libre para
 estas citas. Se descartan traducciones modernas restringidas. Cada una de
 esas entradas usa traducción propia del latín, identificada como tal. El
 HTML de III, 52, 2 se usa solo para examen de su argumento. Se recuperó
-de nuevo el 21 de diciembre y coincide con la huella del 14 de diciembre.
+de nuevo el 21 y el 26 de diciembre y coincide con la huella del 14 de diciembre.
 La consulta no acredita por sí sola una sentencia de catena ni autoriza
 redistribuir los archivos restringidos.

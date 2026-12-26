@@ -57,17 +57,39 @@ a person who robbed another can return what was taken.
    He also reads the small number as a warning. Neither the public
    covenant with all living things nor the historical eight supplies
    a count of the finally saved.
-4. **When did Christ preach?** The succession of death, enlivening
-   and preaching in 3:18–19 invites a descent reading. Augustine,
+4. **When did Christ preach?** In the U.S. reading the person put
+   to death and brought to life in 3:18 is Christ. So too in Challoner.
+   The succession of death, enlivening and preaching in 3:18–19
+   invites a descent reading. Augustine,
    Ep. 164 §§1–2,14–18,20–21, asks why in that case the text singles
    out the disobedient of Noah's day. Affirming Christ's descent, he
    offers a different referent here. While mercy delays punishment,
    Christ in spirit addresses people imprisoned in ignorance, even
    through the building of the ark. The labor that warns them also
-   gives them time. Bede (58–59) comments first on a variant placing
-   them in flesh, understood as slavery to carnal desire. He then
+   gives them time. In §20 (lines 48883–48901) Augustine can retain
+   the singular of v. 18. Christ's soul never died through sin or
+   condemnation. Only his flesh died. The Spirit who raises that flesh
+   could already have preached before the Incarnation. On this reading
+   the continuity lies in who acts, even as the account turns back
+   to Noah's day.
+
+   Bede has a different starting point. In the Latin he first explains
+   (PL 93, 58A–C), Christ offers **us** to the Father, and the plural
+   participles describe what happens to us. Bede sees the outward
+   wasting and inward renewal of people who endure suffering for Christ.
+   He also knows a version with singular forms referring to Christ
+   (59D). The difference matters for the transition to v. 19. In the
+   first account the Spirit already gives life to the faithful. Christ
+   can have spoken through that same Spirit in Noah and the other holy
+   people of his day.
+
+   Bede (58–59) first reads that the disobedient were shut up in
+   flesh. He understands this as slavery to carnal desire. He then
    reads the prison variant of other copies as a present darkness of
-   mind. The witness of Noah's life already preaches. His treatment
+   mind. Why distinguish this from the distress of imprisonment?
+   Paul and Silas can sing for joy in chains (59A–B). Visible bonds
+   alone cannot tell us whom Peter means. The witness of Noah's life
+   already preaches. His treatment
    of the rejected consolation of unbelievers in the underworld must
    be distinguished from his assertion of the descent itself.
    Aquinas III.52.2 ad 3 allows a disclosure of Christ's power to the
@@ -87,7 +109,11 @@ a person who robbed another can return what was taken.
    for which the infant cannot yet perform a conscious act. This
    excludes making articulate self-assessment the saving power. It
    does not settle the translation of the appeal in the U.S. text.
-   The determining words in both witnesses refer to the resurrection.
+   Both Challoner and the U.S. reading end v. 21 by referring to
+   Christ’s resurrection. The objection Aquinas answers stops before
+   that clause.
+   Bede (60C) explains it by joining the Lord’s ascent to the opening
+   of the way into heaven for the baptized.
    Bede (60D–61A) locates the exaltation of 3:22 in the humanity
    assumed by the Son, since the angels were already subject to him.
    Aquinas III.73.3 uses the ark for ecclesial unity. Baptism opens
@@ -132,9 +158,12 @@ without making the timing or visible manner of rescue a condition of faith.
 2. **Why submit at all?** Aquinas III.41.1 sees assistance to the
    tempted, warning against security after Baptism, instruction in
    resistance and grounds for confidence in a Lord acquainted with
-   trial. At 41.3 ad 2 he considers how attack during the forty days
-   and open temptation after fasting might both be true. The sequence
-   is a harmonization. Mark's compressed report requires no three
+   trial. At 41.3 ad 2 he offers two ways to reconcile the Gospels.
+   One takes Mark’s forty days as the time in the desert, with the
+   temptation following the fast. On Bede’s reading, temptation
+   continues throughout the forty days. Aquinas suggests that other
+   assaults during the fast could have preceded the visible encounters
+   that Matthew and Luke describe. Mark's compressed report requires no three
    visible scenes. Augustine, *Harmony* II.16.33, observes that
    Mark preserves the angels without recording the dialogue. The other
    evangelists leave the sequence of the two later tests uncertain for
@@ -154,15 +183,24 @@ without making the timing or visible manner of rescue a condition of faith.
    Adam answering the adversary's suggestion patiently with Scripture
    when he could have replied with power. The refusal therefore tests
    the source of counsel, the use of means and the spirit of the reply.
-   It gives no excuse for withholding food. Isaiah's fast requires
-   the opposite action.
+   In Psalm 90 §14 Augustine asks how anyone who accepts the feeding
+   of the multitude could doubt the Lord’s power to make bread from
+   stones. He sees that power even in the harvest from
+   a few seeds. Christ refuses so that a hungry Christian will know
+   how to answer the suggestion that God must have deserted him.
+   Isaiah’s fast requires feeding the hungry.
 4. **Can trusting a psalm be a temptation?** The very angels of Ps
    90:11–12 are quoted in Mt 4:6. Augustine on 90 §15 grants that
    angels could indeed have caught the Lord. The false step is to
    demand a miracle to establish one's belonging to God. Bellarmine
    at 11–12 emphasizes guardians provided along the way. These readings
-   complement each other. The traveler has help for the road. A jump
-   contrived to force a sign invents a different road. At §§17–18
+   complement each other. Augustine (§16) also reads the angels
+   bearing Christ as an escort honoring their king at his Ascension.
+   Bede’s distinction between Christ’s humanity and his authority
+   over angels at 1 Pet 3:22 helps explain how the one they carry
+   can be their Lord. The traveler has help for the road.
+   A jump contrived to force a sign invents a different road.
+   At §§17–18
    Augustine distinguishes open attack from hidden deception and the
    exalted Head from members still struggling on earth. The serpent
    in the Preface therefore has a particularly apt parallel in the
@@ -181,6 +219,16 @@ without making the timing or visible manner of rescue a condition of faith.
    the promised sight of salvation as seeing Christ. This leaves room
    for bodily rescue. An assurance that faithful people always survive
    an ordeal would collapse before Peter's righteous sufferer.
+
+   Bellarmine faces a further objection at 90.10. How can evil be
+   kept away if David himself fell? He allows a fall to teach humility
+   and the need for vigilance. He also remembers the scourging of
+   Christ. Suffering alone cannot tell us who has sinned. At 90.15
+   he distinguishes four gifts. God hears the cry and is present in
+   trouble even while deliverance and glory lie ahead. For Bellarmine
+   the last three gifts unfold in the Passion, the rest in the tomb
+   and the Resurrection. The distinction matters when a prayer for
+   help seems to have failed on the very day it was made.
 
 **Four senses.** Literally Jesus undergoes temptation and preaches in
 Galilee after John's arrest. Allegorically the obedient new Adam carries
@@ -203,11 +251,11 @@ actually made. The [audit](../propers/verified.md) governs substitutions.
 | --- | --- | --- |
 | `entrance` | The promise of a hearing makes the guilty person's first cry possible. | Deliverance and honor are promised before their manner is known. |
 | `gradual-entrance` | The opening verse supplies a house in which the rescued can live. | The dweller entrusts himself to the Most High before any proof is offered. |
-| `simplex-entrance` | Cyril on Is 58:8–9 connects prompt answer with bread and shelter given to the poor. The accompanying psalm makes the giver also a dependent. | The fast is tested by the hungry neighbor. Ps 90 adds both angels and dangers to the road. |
+| `simplex-entrance` | Cyril on Is 58:8–9 connects prompt answer with bread and shelter given to the poor. The accompanying psalm makes the giver also a dependent. | Aquinas on Is 58 (§85018) asks what good it does to fast for a hearing while oppressing another. Lift the unjust burden and share bread. Ps 90 adds both angels and dangers to the road. |
 | `collect` | A repeated Lent lets the fruit of a single initiation become visible in conduct. | Progress in understanding Christ includes learning his manner of answering provocation. |
 | `first-reading` | The covenant concerns all creatures. Its nonrecurrence supplies Bede's figure of the single washing. | The scope of the pledge leaves particular storms possible. Ambrose prevents a promise of universal personal safety. |
-| `psalm` | Augustine on 24 hears mercy meeting a wanderer and righteousness asking fruit. Bellarmine's guiding hand answers a sinner who cannot teach himself. Divine remembrance in Genesis becomes a petition. | The humble ask to be taught a path. The response commits them to keeping it when other counsel appeals. |
-| `gradual-response` | The preserved family gives way to an individual whose very foot is carried. | This is the tempter's proof text. Hear the promise before asking who is choosing the risk. |
+| `psalm` | Augustine on 24 hears mercy meeting a wanderer and righteousness asking fruit. Bellarmine's guiding hand answers a sinner who cannot teach himself. Divine remembrance in Genesis becomes a petition. | The humble ask to be taught a path. In Bellarmine 24.9–10 grace first makes them teachable. Seeking the covenant aims at observing it. The response asks singers to reckon with that obligation. |
+| `gradual-response` | The preserved family gives way to an individual whose very foot is carried. | Compare Ps 90:11 with Mt 4:6. The tempter cites the angels and the foot but leaves out the phrase about guarding a person in all his ways. Who chose the road on which protection is sought? |
 | `simplex-response` | The covering of the weak leads through angelic care to the divine answer and salvation at the end of the psalm. | The apparent immunity of v. 10 must be held with God's company in trouble at 15. |
 | `simplex-response-alternative` | Augustine on 121 sees holy love gathering companions toward a shared city. The ark's people now have a destination. | The pilgrim must seek peace for companions amid the city's judgments. Protection acquires a public object. |
 | `second-reading` | Peter supplies the comparison explicitly and names the resurrection as its power. | The innocent one suffers before his humanity is exalted over angels. Humiliation cannot decide the Father's verdict. |
@@ -217,12 +265,12 @@ actually made. The [audit](../propers/verified.md) governs substitutions.
 | `simplex-acclamation` | Gregory 15 treats the received explanation like food to be retained. The cry for healing gives the hearer something to do with that gift. | Aquinas III.42.3 gives the instructed disciples a task of transmission. Amid hostile speech the word must endure and bear fruit, as Gregory stresses. |
 | `simplex-tract` | Confession at 5 and upheld innocence at 13 can meet in one restored life. | Whispering enemies lose the final word. The abrupt leap to 13 gives God's judgment precedence. |
 | `gospel` | The Spirit leads from the Jordan toward a call to abandon dead works. Repentance describes what must perish. | The one driven out still commands belief. John in custody sharpens the cost of that command. |
-| `gradual-offertory` | Bellarmine's wings shelter the helpless and truth shields the more mature. Both can bring gifts. | Dependence and defense belong together when giving exposes a person to loss. |
+| `gradual-offertory` | Bellarmine’s wings shelter the helpless and truth shields the more mature. For Augustine (§6) the two images describe a single protection. God distinguishes the sinner who confesses from one who presumes on his survival. | Dependence and defense belong together when giving exposes a person to loss. |
 | `simplex-offertory` | Augustine on 50 turns attention to one's own wrong. Bellarmine allows habits to need cleansing even after pardon. The giver still needs mercy. | Chrysostom XIX.2 pushes secrecy almost to hiding the gift from oneself. The desire for an audience becomes another temptation. |
 | `offerings` | The Church asks for the fitness to give that no repayment can buy. Aquinas on alms distinguishes bodily benefit from charity's fruit. | The offering submits the giver to God's judgment and relinquishes the claim to display virtue. |
 | `preface` | The victory over the serpent gives content to baptismal renunciation and leads toward the coming Pasch. | The Lord's fast furnishes the Church's pattern of resistance and sets a horizon beyond victory in a single encounter. |
 | `communion-bread` | Baptism opens the life that Christ feeds. Aquinas on Eucharistic unity returns the recipients to the ark. | A gift received from the Father answers the challenge to supply bread on the adversary's orders. |
-| `communion-wings` | Augustine's young birds need to remain near the shelter that gave them life. | Receiving shelter is compatible with admitting weakness, even at the table. |
+| `communion-wings` | Augustine (§5) sees the hen weaken herself for her chicks. In the Incarnation divine Wisdom shares the weakness of those he shelters. | Receiving shelter is compatible with admitting weakness, even at the table. |
 | `gradual-communion` | The offered verses move from escape from a snare to a saving presence that lasts. | The angels return in verses alongside the promise in trouble. The communicant can now hear them without the demand to jump. |
 | `simplex-communion` | Augustine hears the inheriting Church's inward cry. Access to God's house in v. 8 rests on mercy. | Bellarmine explains the appeal when help seems distant. Amid deceit the singer asks for a straight road and joy for all who trust. |
 | `after-communion` | The three virtues give the new life its durable form. The hunger that remains is directed to Christ. | Even the wings choice leads back to life by God's word. Dependence survives a meal. |

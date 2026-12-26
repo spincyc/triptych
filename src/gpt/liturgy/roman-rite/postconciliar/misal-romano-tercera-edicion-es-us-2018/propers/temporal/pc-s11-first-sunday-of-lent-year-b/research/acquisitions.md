@@ -1,6 +1,16 @@
-# Testigos cotejados el 21 y el 22 de diciembre de 2026
+# Testigos cotejados el 21, el 22 y el 26 de diciembre de 2026
 
 Identificación abreviada por el nombre único del artefacto. Véanse la edición, el contexto y la huella de cada registro en [los vínculos](source-bindings.toml), en el mismo orden. La fecha indica la recuperación registrada de los bytes. Los enlaces remiten al original o al antecedente digital del derivado. Para datos elaborados o conservados localmente rige la ruta del registro. Los pasajes heredan los datos del artefacto. La huella y la extensión corresponden al archivo íntegro, el cotejo a los lugares indicados. Alcance de lectura, límites de cita y controles negativos en [el informe](scope.md).
+
+El 26 se recuperaron los quince archivos JPEG íntegros de Sevilla y la página
+latina de Beda sobre Lucas. Sus huellas y tamaños difieren de los de las
+descargas anteriores en las mismas direcciones. Las fichas nuevas identifican
+las entregas examinadas en esta revisión. Las anteriores siguen registradas
+bajo la misma edición. La tabla conserva las fechas originales de los
+demás archivos cuando se volvió a obtener la misma secuencia de bytes.
+En la página española de la USCCB la medida corresponde a las líneas
+0–85 de la extracción completa, sin la cabecera del navegador. Para los
+capítulos II y VII de la IGMR se midió el HTML descomprimido.
 
 | Artefacto | Fecha | Bytes | SHA-256 | Derechos | Lugares |
 | --- | --- | --- | --- | --- | --- |
@@ -24,21 +34,21 @@ Identificación abreviada por el nombre único del artefacto. Véanse la edició
 | [verse-text-48-marcos-2985cc80](https://emendatio.reverdin.eu/scarica/es-torres-amat-1884.usfm.zip) | 2026-12-12 | 91737 | `2985cc8035a2f978707e8f7ebe99f9a32eafebb305f1259bc8e6a0b9672f6bc9` | public-domain | Mark.1.1-20, Mark.4.10-12 |
 | [verse-text-49-lucas-4892c304](https://emendatio.reverdin.eu/scarica/es-torres-amat-1884.usfm.zip) | 2026-12-12 | 156887 | `4892c304e73d2626358c3e8ed8220398f98b247a07ac6ce97464a91e7906afb8` | public-domain | Luke.8.4-18 |
 | [verse-text-67-1-pedro-3d1458bc](https://emendatio.reverdin.eu/scarica/es-torres-amat-1884.usfm.zip) | 2026-12-12 | 17137 | `3d1458bcb0c34b5c4dd6b3b421b6bcb6e8e5a76b3ea90df5868c9ef0b99e4ef9` | public-domain | 1Pet.1.3-5, 1Pet.3.8-4.11 |
-| [ia-ai156-leaf-0026-e7c85fc2](https://iiif.archive.org/image/iiif/3/AI156%2fAI156_jp2.zip%2fAI156_jp2%2fAI156_0026.jp2/full/max/0/default.jpg) | 2026-12-21 | 3619232 | `e7c85fc2ed3dc4cd4112546204f3016606f3ed7b3aa7b81162cb73bddd2a65b1` | public-domain | Gen.9.8-15 |
-| [ia-ai158-leaf-0015-aad89f07](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0015.jp2/full/max/0/default.jpg) | 2026-12-16 | 3749305 | `aad89f0741508358b43b5cdea59a72ab56445411a67d69d02589dc716f392b62` | public-domain | Ps.5.2-9, Ps.5.12-13 |
-| [ia-ai158-leaf-0022-63e3562b](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0022.jp2/full/max/0/default.jpg) | 2026-12-15 | 3346962 | `63e3562b20ca1241495cddb5a66d25601b0b91b7a04944dec3a0da2e758e04d6` | public-domain | Ps.24.4-10 |
-| [ia-ai158-leaf-0030-5bceeae2](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0030.jp2/full/max/0/default.jpg) | 2026-12-15 | 3627796 | `5bceeae234bbd43cc781e8032d1a70331613b4e3c46a12c533cf6c2053cf17af` | public-domain | Ps.40.5-10, Ps.40.13 |
-| [ia-ai158-leaf-0033-f4ba24cb](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0033.jp2/full/max/0/default.jpg) | 2026-12-21 | 3750122 | `f4ba24cb8f515b7dd362d729630ea43606e2e8eac43cd8647295ecbb3cbcb594` | public-domain | Ps.50.3-5 |
-| [ia-ai158-leaf-0052-aa35e824](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0052.jp2/full/max/0/default.jpg) | 2026-12-15 | 3656465 | `aa35e8245ed1fc7d711fdbc66d3f0c9a3e91ba28739a261c3549ed292513b83f` | public-domain | Ps.90.1 |
-| [ia-ai158-leaf-0053-2921184f](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0053.jp2/full/max/0/default.jpg) | 2026-12-15 | 3819120 | `2921184f1d908388a489b18c473f137e2dd547e46c4911a8cf37067862f1a5b9` | public-domain | Ps.90.2-16 |
-| [ia-ai158-leaf-0067-3efb0db7](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0067.jp2/full/max/0/default.jpg) | 2026-12-21 | 3431466 | `3efb0db7e2f4f36372f542ea402eae166481ca6523849853b6d812c3fd338efa` | public-domain | Ps.121.1-6 |
-| [ia-ai158-leaf-0068-e26fdf5e](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0068.jp2/full/max/0/default.jpg) | 2026-12-15 | 3257814 | `e26fdf5e6d8a21914d3ebad1b5f7fa2fea75310427d38146bc890d30c39d7058` | public-domain | Ps.121.7-9 |
-| [ia-ai158-leaf-0212-7112a00e](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0212.jp2/full/max/0/default.jpg) | 2026-12-21 | 3040296 | `7112a00e03a7ff359d7ba11b04d520a6d3d15e297a71f748f5d3c7936c31f390` | public-domain | Is.58.9 |
-| [ia-ai159-leaf-0016-536248e7](https://iiif.archive.org/image/iiif/3/AI159%2fAI159_jp2.zip%2fAI159_jp2%2fAI159_0016.jp2/full/max/0/default.jpg) | 2026-12-15 | 3637029 | `536248e73f2ac2b3b058ce802d76f650af40a1d71eba8b6cb38e684c72d769a1` | public-domain | Matt.4.4 |
-| [ia-ai159-leaf-0017-05117b22](https://iiif.archive.org/image/iiif/3/AI159%2fAI159_jp2.zip%2fAI159_jp2%2fAI159_0017.jp2/full/max/0/default.jpg) | 2026-12-21 | 3768899 | `05117b22bb621f3795ef46649b4854b7de3017f607eb351114e35207214d6520` | public-domain | Matt.6.3 |
-| [ia-ai159-leaf-0050-58fd3dd6](https://iiif.archive.org/image/iiif/3/AI159%2fAI159_jp2.zip%2fAI159_jp2%2fAI159_0050.jp2/full/max/0/default.jpg) | 2026-12-13 | 2840083 | `58fd3dd6f59d7224fcfc44e023235a99c6a9d1d4172858a3fd0d7b1eb4383c20` | public-domain | Mark.1.12-15 |
-| [ia-ai159-leaf-0082-713a0130](https://iiif.archive.org/image/iiif/3/AI159%2fAI159_jp2.zip%2fAI159_jp2%2fAI159_0082.jp2/full/max/0/default.jpg) | 2026-12-21 | 3496456 | `713a01300802de8d2a16c3849de17719e1427561a61cd9a63e3a4f0965ab2bd6` | public-domain | Luke.8.10 |
-| [ia-ai159-leaf-0336-c1c0fa54](https://iiif.archive.org/image/iiif/3/AI159%2fAI159_jp2.zip%2fAI159_jp2%2fAI159_0336.jp2/full/max/0/default.jpg) | 2026-12-21 | 3544816 | `c1c0fa544422b4bf1d3997fcb73b6152ec09a036169b020a958db36fd63a651d` | public-domain | 1Pet.3.18-22 |
+| [ia-ai156-leaf-0026-19a5218e](https://iiif.archive.org/image/iiif/3/AI156%2fAI156_jp2.zip%2fAI156_jp2%2fAI156_0026.jp2/full/max/0/default.jpg) | 2026-12-26 | 3619922 | `19a5218e5fb9b847d718b326e7488f5384c18e9cce450028b7e41a24cf04ad8d` | public-domain | Gen.9.8-15 |
+| [ia-ai158-leaf-0015-3eebb22a](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0015.jp2/full/max/0/default.jpg) | 2026-12-26 | 3749059 | `3eebb22a908b657b178bd5cf2b94b69b5dc2628d9e0550aca79e7c88d58916be` | public-domain | Ps.5.2-9, Ps.5.12-13 |
+| [ia-ai158-leaf-0022-da42a3b8](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0022.jp2/full/max/0/default.jpg) | 2026-12-26 | 3348672 | `da42a3b8d13252b52b1197186fe8fbdc9c92a6dd65ce343315a46ca41751c81b` | public-domain | Ps.24.4-10 |
+| [ia-ai158-leaf-0030-46417aa7](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0030.jp2/full/max/0/default.jpg) | 2026-12-26 | 3629233 | `46417aa78b1c804ee88d88f7b5094e922e0a6c163b7dcb203f659a5164c6cc0e` | public-domain | Ps.40.5-10, Ps.40.13 |
+| [ia-ai158-leaf-0033-fb9d6eff](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0033.jp2/full/max/0/default.jpg) | 2026-12-26 | 3751313 | `fb9d6eff575acf6e3285ad23bfe9a1ac97a9d32bbf11aa042cb135c04318bf63` | public-domain | Ps.50.3-5 |
+| [ia-ai158-leaf-0052-de052d43](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0052.jp2/full/max/0/default.jpg) | 2026-12-26 | 3656899 | `de052d435b1ac3aaf6580b14335258e65fc6ddc85c287b52f3aec7e70a12ad51` | public-domain | Ps.90.1 |
+| [ia-ai158-leaf-0053-de687148](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0053.jp2/full/max/0/default.jpg) | 2026-12-26 | 3819745 | `de6871489414b1cf72fc63e3640d330719a55a0e2acba261f0fe5c7723b826d8` | public-domain | Ps.90.2-16 |
+| [ia-ai158-leaf-0067-06484bfc](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0067.jp2/full/max/0/default.jpg) | 2026-12-26 | 3432677 | `06484bfc10a67c7e784d6f705869d6ab6acf5f9d54d3caa51ae49164c3e54b30` | public-domain | Ps.121.1-6 |
+| [ia-ai158-leaf-0068-e72d96e7](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0068.jp2/full/max/0/default.jpg) | 2026-12-26 | 3259347 | `e72d96e78f9440c8f790df0ddf7ad4d41f6b3c003cbf84abe22583c6535bb6f2` | public-domain | Ps.121.7-9 |
+| [ia-ai158-leaf-0212-d0279cf8](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0212.jp2/full/max/0/default.jpg) | 2026-12-26 | 3042125 | `d0279cf87e32efd08c96ca576bb18f7908f4b8cde1dd900d695b6793f38d945c` | public-domain | Is.58.9 |
+| [ia-ai159-leaf-0016-79bb831d](https://iiif.archive.org/image/iiif/3/AI159%2fAI159_jp2.zip%2fAI159_jp2%2fAI159_0016.jp2/full/max/0/default.jpg) | 2026-12-26 | 3637508 | `79bb831d7b40f28fd99cc7e331245e3f32b2fcae38f228d0aea62dbefdb03e11` | public-domain | Matt.4.4 |
+| [ia-ai159-leaf-0017-d1ef8178](https://iiif.archive.org/image/iiif/3/AI159%2fAI159_jp2.zip%2fAI159_jp2%2fAI159_0017.jp2/full/max/0/default.jpg) | 2026-12-26 | 3769787 | `d1ef81785e4638c5232de15b43a87a18493fa1676fe90f5efe52c6e31836c02d` | public-domain | Matt.6.3 |
+| [ia-ai159-leaf-0050-a50b740e](https://iiif.archive.org/image/iiif/3/AI159%2fAI159_jp2.zip%2fAI159_jp2%2fAI159_0050.jp2/full/max/0/default.jpg) | 2026-12-26 | 2841860 | `a50b740e6fce54343373bf8c66a399d2b88af8cef0d331c9d48e57d9ad5827fc` | public-domain | Mark.1.12-15 |
+| [ia-ai159-leaf-0082-ee3ce389](https://iiif.archive.org/image/iiif/3/AI159%2fAI159_jp2.zip%2fAI159_jp2%2fAI159_0082.jp2/full/max/0/default.jpg) | 2026-12-26 | 3497990 | `ee3ce3898bf9d6a5a9fa1d740d6c2d5a965f384836003ae490b5624784f39757` | public-domain | Luke.8.10 |
+| [ia-ai159-leaf-0336-208ef3b3](https://iiif.archive.org/image/iiif/3/AI159%2fAI159_jp2.zip%2fAI159_jp2%2fAI159_0336.jp2/full/max/0/default.jpg) | 2026-12-26 | 3546383 | `208ef3b30c98cd6815a3da04a31e1ffb6d6fe517fcf54609b692c61084708eb9` | public-domain | 1Pet.3.18-22 |
 | [emendatio-bible-pages-3eac55e2](https://emendatio.reverdin.eu/api/v1/bible-pages/es-torres-amat-1884.json) | 2026-12-16 | 1572637 | `3eac55e2aeaf1b4f2c647a6ae58b0177287f236208b77b14ae9875cd9389fbb4` | unresolved | Gen.9.8-15, Ps.5.2-9, Ps.5.12-13, Ps.24.4-10, Ps.40.5-10, Ps.40.13, Ps.50.3-5, Ps.90.1, Ps.90.2-16, Ps.121.1-6, Ps.121.7-9, Is.58.9, Matt.4.4, Matt.6.3, Mark.1.12-15, Luke.8.10, 1Pet.3.18-22 |
 | `scan-collation-f5fb50f1` | 2026-12-14 | 29321 | `f5fb50f1e56a04d370c2b4461dd3f397fa3359d0c5ca9fb1dbf5084701782552` | project-created | Ps.24.4, Mark.1.12-15 |
 | `scan-corrections-26102476` | 2026-12-14 | 602 | `26102476f3ac7a5a38d79211665507698ad80d7285eceef1bb720869842aaeb6` | project-created | Ps.24.4, Mark.1.12-15 |
@@ -52,7 +62,7 @@ Identificación abreviada por el nombre único del artefacto. Véanse la edició
 | [sth4040-text-22082723](https://www.corpusthomisticum.org/sth4040.html) | 2026-12-15 | 128984 | `22082723b1cc66d891e9d7004ded5b433080d23a0bb4cd235d433ca80bda13dc` | public-domain | III.41.1.corpus, III.41.1.reply-2, III.41.1.reply-3, III.41.3.corpus, III.41.3.reply-2, III.41.4.corpus, III.41.4.reply-1 |
 | [wikisource-part-3-raw-7dc03d0b](https://la.wikisource.org/w/index.php?title=Enarrationes_in_Psalmos_%28ed._Migne%29/3&action=raw) | 2026-12-12 | 127039 | `7dc03d0b9f24a34022f1318480f81d410a7b334192887bc19d7125840a0e8948` | licensed | 24.1-22 |
 | [wikisource-part-10-latin-text](https://la.wikisource.org/w/index.php?title=Enarrationes_in_Psalmos_%28ed._Migne%29/10&action=raw) | 2026-09-05 | 420075 | `981a7a6b6eb86923b54248cd5033b7e156787a8e026967ac722730fecfbb27b8` | public-domain | 90.7-8, 90.10-12 |
-| [latin-html-c41cf7e8](https://la.wikisource.org/wiki/In_Evangelium_S._Lucae_%28Beda%29) | 2026-12-16 | 1031837 | `c41cf7e89dee271a36ee25ab24e826fa0034ec2113c43ef7b8d0aefd9d55fdf3` | unresolved | Lc.8.10, Lc.8.16 |
+| [latin-html-52293023](https://la.wikisource.org/wiki/In_Evangelium_S._Lucae_%28Beda%29) | 2026-12-26 | 1031810 | `52293023061bb61ce7783c9109b5177b047f6de9ca40f02b057f17bda468066f` | unresolved | Lc.8.10, Lc.8.16 |
 | [chapters-50-66-5300798b](https://www.corpusthomisticum.org/cis50.html) | 2026-11-23 | 151512 | `5300798b1f6652de2630e6e2fdab15d9b3b64ead517c44bf12b4c02163494f3a` | unresolved | Is 58, §85018 |
 | [complete-normalized-431d312b](https://sophiascriptura.com/fathers/jerome-commentarii-isaiam/read/) | 2026-12-08 | 1737253 | `431d312bddcc4884a2aba7bc8ab622318f1e350aa5b60441960247a34485e21c` | licensed | Is 58, 8-9, línea 492 |
 | [complete-normalized-e1ea800c](https://sophiascriptura.com/fathers/augustine-sermone-domini/read/) | 2026-12-09 | 227762 | `e1ea800c79700a19c167f087e9d8329d94e53082f448dd1e78f886cc3bfc7a33` | licensed | Libro II, Mt 6, 2-4, línea 25 |
@@ -65,14 +75,28 @@ Identificación abreviada por el nombre único del artefacto. Véanse la edició
 | [wikisource-part-5-latin](https://la.wikisource.org/w/index.php?title=Enarrationes_in_Psalmos_%28ed._Migne%29/5&action=raw) | 2026-10-23 | 392799 | `1ee71bb7cb370491355bb675968e16e019740ac5261e3e07356bbca171728e84` | licensed | 50.6-7 |
 | [monumenta-ps121-apparatus-latin-text](https://www.monumenta.ch/latein/text.php?domain=&hide_apparatus=0&inframe=1&lang=0&level=4&links=1&rumpfid=Cassiodorus%2C+Expositio+in+Psalterium%2C+3%2C++121&tabelle=Cassiodorus&translation_links=1) | 2026-09-22 | 15149 | `38f93abcbbc67b9714b809884010d8cf5566c03a86e7cb5a42a4d47f1cd4bb92` | public-domain | 121.1-16 |
 | [spanish-paragraphs-b942c0d9](https://www.sabbatismus.com/content/books/commentarium-in-isaiam-jeronimo/commentarium-in-isaiam-jeronimo-bi-es.epub) | 2026-12-16 | 1958818 | `b942c0d968fd5b956dae3fc10c6d52534a52411c0352903c5e041dccbe32d7bd` | licensed | 16.58.8, línea 1325 |
-| [ia-ai159-leaf-0336-c1c0fa54](https://iiif.archive.org/image/iiif/3/AI159%2fAI159_jp2.zip%2fAI159_jp2%2fAI159_0336.jp2/full/max/0/default.jpg) | 2026-12-21 | 3544816 | `c1c0fa544422b4bf1d3997fcb73b6152ec09a036169b020a958db36fd63a651d` | public-domain | Tomo IV, pp. 369–370, notas 11–12 a 1 Pe 3, 19-20 |
+| [ia-ai159-leaf-0336-208ef3b3](https://iiif.archive.org/image/iiif/3/AI159%2fAI159_jp2.zip%2fAI159_jp2%2fAI159_0336.jp2/full/max/0/default.jpg) | 2026-12-26 | 3546383 | `208ef3b30c98cd6815a3da04a31e1ffb6d6fe517fcf54609b692c61084708eb9` | public-domain | Tomo IV, pp. 369–370, notas 11–12 a 1 Pe 3, 19-20 |
 | [newadvent-04642b-f1c0bed3-article-text](https://www.newadvent.org/cathen/04642b.htm) | 2026-08-26 | 16322 | `9ec755b99fe64e052da036362ebc20990d002c8e59a6bd219b0467e6dd981279` | public-domain | John Corbett, *King David*, líneas 3, 5 y 13–17 |
+
+La página de Beda contiene la [revisión 263991 de Wikisource en latín](https://la.wikisource.org/w/index.php?title=In_Evangelium_S._Lucae_(Beda)&oldid=263991).
+El pie de página fecha la última edición del texto el 28 de abril de 2026.
+El 26 de diciembre se cotejaron las columnas 431A y 432D de la transcripción.
+La huella de la tabla identifica el HTML completo de ese día.
 
 ## Versiones españolas y derechos
 
 Para las citas bíblicas se comprobó la edición de Torres Amat, de dominio
-público en los Estados Unidos. La transcripción de Emendatio se ofrece
-bajo CC0. Para las traducciones y alineaciones de Beda sobre Marcos y de
+público en los Estados Unidos. Esta determinación para las quince imágenes
+se limita a esa jurisdicción. El servicio IIIF puede generar otra imagen
+JPEG de una misma hoja. Para identificar el archivo consultado hay que
+comparar la huella y el tamaño con la tabla. Las quince imágenes suman
+52 602 520 bytes. Se registran como remotas por el tamaño del conjunto
+y porque el archivo de distribución de la biblioteca no incluye estas
+entregas. Una nueva descarga puede mostrar la misma hoja sin reproducir
+el archivo exacto. La hoja AI159 0336 se cuenta una vez aunque se haya
+consultado tanto para los versículos como para las notas.
+La transcripción de Emendatio
+se ofrece bajo CC0. Para las traducciones y alineaciones de Beda sobre Marcos y de
 Jerónimo sobre Mateo e Isaías, © 2026 Inversiones San Juan Diego (Sabbatismus),
 rige [CC BY-SA 4.0 Internacional](https://creativecommons.org/licenses/by-sa/4.0/)
 (`rights_jurisdiction = "International"`). En los dos comentarios de Jerónimo

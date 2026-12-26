@@ -1,4 +1,4 @@
-# Composition audit · PC-S11-B · U.S. English · 21 December 2026
+# Composition audit · PC-S11-B · U.S. English · 21 and 26 December 2026
 
 The [instance and ordered inventory](../instance/manifest.md) and
 [calendar and ritual record](../research/context.md) identify the violet
@@ -25,20 +25,26 @@ Lectionary copy was available to test page furniture or punctuation.
   selected petitions. For the Challoner text omit the opening imprecation
   in 4, the last waiting clause of 5 and the first petition of 7. The
   adapted response from v. 10 is distinct. The study text speaks of
-  seeking the covenant, the U.S. response of keeping it. Do not use
-  the 2021 Election outline's different response.
+  seeking the covenant, the U.S. response of keeping it. The Latin
+  response in no. 23 already has *custodientibus*. The difference
+  predates the English rendering. Do not use the 2021 Election
+  outline's different response.
 * 1 Pet 3:18–22 (L60–81) runs from the once-for-all suffering to the
   submission of the powers. The address is liturgical. Challoner has
   dying and examination of conscience where the dated page expresses
-  suffering and an appeal. Preserve the distinct terms and the dependence
-  on the resurrection.
+  suffering and an appeal. At v. 20 Challoner makes the disobedient
+  wait for God’s patience. In the U.S. reading God waits. At v. 22
+  exclude the longer study clause on death and inheritance from any
+  account of what the congregation hears. Both texts ground the saving
+  work of Baptism in the resurrection.
 * Mt 4:4b (L82–87) gives the answer's citation without its introductory
   speech, as directed back to no. 22 in the Latin book. The Missal's
   first Communion option cites the whole verse as basis. Neither use
   makes Matthew this Sunday's Gospel.
 * Mk 1:12–15 (L88–101) starts with the Spirit's action, without the
   preceding baptism or the narrative connective of the continuous text.
-  Stop before Simon and Andrew. The U.S. form of v. 14 speaks of God's
+  Stop before Simon and Andrew. The nights in Challoner v. 13 are absent
+  from the dated page. The U.S. form of v. 14 speaks of God's
   gospel where Challoner includes the kingdom. No dialogue with Satan
   appears here. All three lessons are required (GIRM 357). The Year A
   permission in the Introduction to the Lectionary 97 concerns later

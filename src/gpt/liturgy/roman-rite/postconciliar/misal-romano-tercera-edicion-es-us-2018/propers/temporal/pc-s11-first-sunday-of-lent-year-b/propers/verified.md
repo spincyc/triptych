@@ -1,6 +1,6 @@
 # PC-S11-B · Composición del I Domingo de Cuaresma
 
-Cotejo del 21 de diciembre de 2026 para el 14 de febrero de 2027.
+Cotejo del 21 y del 26 de diciembre de 2026 para el 14 de febrero de 2027.
 El [inventario](../instance/manifest.md) fija los límites y el orden.
 Rigen el [contexto territorial](../research/context.md) y el
 [formulario único del Misal](../../shared/formularies/pc-s11-first-sunday-of-lent/propers/verified.md)
@@ -48,6 +48,9 @@ catecúmenos atañe a los domingos III a V.
 No consta ninguna elección local. Las referencias a la IGMR corresponden
 a la edición española de los Estados Unidos. El [contexto](../research/context.md)
 detalla los cantos abiertos y los salmos comunes del tiempo.
+Para la bendición (IGMR 90 b), el capítulo II de la página española
+omite el número 90. Véase «D) Rito de conclusión», inciso b, después
+del n.º 89. La rúbrica propia del domingo determina el uso de la oración.
 
 | Rama | Estado y fundamento | Aplicación |
 | --- | --- | --- |

@@ -1,6 +1,6 @@
 # First Sunday of Lent, Year B · U.S. English research
 
-21–22 December 2026. **Rights-limited** local project for 14 February 2027.
+21–22 and 26 December 2026. **Rights-limited** local project for 14 February 2027.
 The [instance](../instance/manifest.md) fixes the identity and order.
 The [context](context.md) and [composition audit](../propers/verified.md)
 control the branches and the exact extracts, including sung alternatives.
@@ -72,7 +72,8 @@ introductory narrative of Mt 4:4 is context. Use the saying for comparison.
   constrain the sacramental reading. Later the righteous suffer too
   (4:12–19). At 3:18 the study translation speaks of death and offering
   us to God, the U.S. passage of suffering and leading the hearers.
-  At 21 distinguish the older examination language from the proclaimed
+  At v. 20 God waits in the U.S. reading. In Challoner the people
+  wait for his patience. At 21 distinguish the older examination language from the proclaimed
   appeal. At 22 the older clause about overcoming death and heirs of
   eternal life has no counterpart on the dated page. Never quietly insert
   it into the U.S. conclusion.
@@ -131,6 +132,16 @@ canonical verse envelopes and repeated ranges counted once.
 | Ps 121:1–9, 50:3–5, 5:2–9 + 12–13 | 15 | Augustine and Bellarmine |
 | Ps 40:5–10, 5–8 + 13 | 14 | Same pair on the difficulty at 5 |
 
+On 26 December all 25 uncapped queries, including the separate
+strophes, response and combined Ps 24:4–10, returned the counts above.
+Seven further checks gave 16 for Mt 4:1–11, 13 for the whole of Ps 90,
+25 each for Ps 24:4–5, 6–7 and 8–9, 15 for Lk 8:4–15 and 12 for
+Is 58:3–9. The formulary search again listed no match among forty
+loci. Compare the fuller Gospel setting, Mt 4:1–11, in Augustine’s exposition of
+Ps 90:11–12. He treats both tests from Matthew, although the day’s
+verse gives only the first reply. No inference about the Gospel
+appointed here follows from his allusion to a reading he heard.
+
 The second search followed Latin and Greek book titles, variant numbering,
 verse phrases, collections and cross-references beyond the direct lists.
 The Noah question led from Genesis to the epistle, from there to the
@@ -138,7 +149,9 @@ descent question in the Summa and Evodius's difficulty. The psalm's
 angels led back to Matthew and to the distinction between temptations
 during and after the fast. A separate check of the Latin Gradual against
 Luke and Mark led to Gregory on hearing. In the Greek Isaiah witness the
-damaged text confines the finding to its broad sense. Unexamined leads
+damaged text confines the finding to its broad sense. Following the
+chapter division of Aquinas’s *Super Isaiam* in the Latin collection
+yielded a direct gloss on the promise at 58:9. Unexamined leads
 include the Genesis holdings under Theodoret and Rabanus, the Clement
 adumbrations and Cassiodorus on the epistles, and psalm fragments under
 Eusebius, Hesychius and Origen. Their index entries alone settle neither
@@ -155,14 +168,14 @@ or Latin. The other names in the last column are index leads only.
 | Passage and uses | Ancient witness inspected | Medieval or later saintly check and limits |
 | --- | --- | --- |
 | Gen 9, first reading | Ambrose 27.101–104, Latin on universality and bow | Bede II.79–80, Latin on unrepeatability and visible rainbow. No resolution from the Cyril or Ephrem leads. |
-| Ps 24, stanzas and response | Augustine 24 §§1,4–10, English on mercy and instruction | Bellarmine 24.4–8, English on grace and remembrance. Neither expounds the U.S. adaptation. |
+| Ps 24, stanzas and response | Augustine 24 §§1,4–10, English on mercy and instruction | Bellarmine 24.4–10, English on grace, remembrance and keeping the covenant. Neither expounds the U.S. adaptation. |
 | 1 Pet 3, second reading | Augustine Ep. 164, English on prison and the ark | Bede PL 93, Latin on both variants and eight. Aquinas III.52,68,73, English on descent, conscience and Church. No ancient lexical verdict on the English appeal. |
 | Mt 4:4, verse and Missal bread Communion | Chrysostom XIII.3, English and Gregory 16, Latin on Christ's refusal | Aquinas III.41, English on means of procuring food. Augustine II.16.33 compares narratives. No secure order of the other two trials from these parallels. |
 | Mk 1, Gospel | Augustine, *Harmony of the Gospels* II.16.33 and 18.42, NPNF I.6, English, explicitly distinguishes Mark's silence on the dialogue and his mention of angels. He proposes separate Galilean journeys to explain the arrest notice. | Bede I, Latin, both lemmata, on the Spirit and the call to repent. Aquinas III.41 illuminates the chronology. No need to assume a particular interval. |
-| Ps 90, Missal Entrance and wings Communion, all five GR chants, GS Entrance verses and first psalm | Augustine 90 §§5,15,17–20, English on wings, angels, snake, rescue and length of life | Bellarmine 90.1–16, English on dependence and guardianship. No commentary found on these exact chant cuts. |
+| Ps 90, Missal Entrance and wings Communion, all five GR chants, GS Entrance verses and first psalm | Augustine 90 §§5–6,14–20, English on wings, angels, snake, rescue and length of life | Bellarmine 90.1–16, English on dependence and guardianship. No commentary found on these exact chant cuts. |
 | Ps 121, GS alternative first psalm | Augustine 121 §§1–3, English on desire and ascent | Bellarmine 121.1–2, English on a possible return. The heading alone cannot establish that event. |
 | Ps 40, GS second psalm, acclamation verses and tract | Augustine 40 §5, English on confession without imputing sin to Christ | Bellarmine 40.4, English on Christ speaking for members. These arguments do not identify the sick man's enemies historically. |
-| Is 58:9a, GS Entrance | Cyril V.4.1, Greek, rapid response after mercy | Aquinas II-II.147, English on the earlier verses only. No later direct gloss on 9a verified from the Jerome, Albert or Lyra leads. |
+| Is 58:9a, GS Entrance | Cyril V.4.1, Greek, rapid response after mercy | Aquinas, *Super Isaiam* 58 §85018, Latin on justice, mercy and the hearing of prayer. II-II.147, English, concerns the earlier verses. No verified direct gloss from the Jerome, Albert or Lyra leads. |
 | Lk 8:10a, GS acclamation | Gregory 15, Latin on figures and the sower | Aquinas III.42, English, related explanation of teaching through figures. No independent attribution from the Mk 4 parallel. |
 | Mt 6:3, GS Offertory | Chrysostom XIX.2, English on concealing gifts | Aquinas II-II.32, English on alms as illumination only. No settlement of the chant wording from the Hilary or Jerome leads. |
 | Ps 50, GS Offertory verses | Augustine 50 §§7–8, English on facing one's own fault | Bellarmine 50.2, English on lingering habits. Forgiveness and the need for further washing can coexist. |
@@ -197,12 +210,20 @@ or another Gospel does not supply a second passage of direct exposition.
 * Bede, *In primam epistolam S. Petri* III into IV, PL 93, cols. 57–61,
   scan 25–27. Checked images, including flesh at 58 and variant prison
   at 59, the eight and resurrection at 60 and the return to patient
-  conduct at 61. The inherited wording at 3:18,22 differs from the
-  U.S. text. Augustine, Ep. 164 to Evodius §§1–2,14–18,20–21,
+  conduct at 61. At 3:18 the plural *mortificatos* and *vivificatos* of 58A–C
+  concern those offered to the Father. The separate *alia translatio*
+  (59D) makes Christ the subject with *mortificatus* and *vivus factus*.
+  Compare the two accounts before citing Bede on death and new life.
+  At 3:22 he also comments on the longer clause about death.
+  The U.S. text has the singular in 3:18 and lacks that clause in 3:22.
+  Augustine, Ep. 164 to Evodius §§1–2,14–18,20–21,
   Cunningham in NPNF I.1, on 1 Pet 3:18–21 and the related problem
   at 4:6. Aquinas, *Summa* III.52.2 ad 3, III.68.9 objection 3,
   body and replies 1 and 3, III.73.3 body, English Dominican Fathers.
-  Distinguish the prison, infant Baptism and the necessity of Eucharist.
+  In III.68.9 objection 3 the citation of 1 Pet 3:21 ends at
+  “towards God” (lines 35892–35897). The reply distinguishes the
+  disposition given by grace from the conscious act (35967–35972).
+  For the resurrection clause itself see Bede, 60C.
 * Bede, *In Marci evangelium* I at 1:12–13 and 14–15, direct Latin
   exposition. For Mt 4:4 and 6:3, Chrysostom, *Homilies on Matthew*
   XIII.3 and XIX.2, Prevost revised by Riddle, NPNF I.10. Gregory,
@@ -211,18 +232,33 @@ or another Gospel does not supply a second passage of direct exposition.
   body and ad 1 on the Gospel harmonization and temptation by bread.
   No direct identification of Gregory's Mass with this one.
 * Augustine, *Expositions*, NPNF I.8, Vulgate 5 §§1–2, 24 §§1,4–10,
-  40 §5, 50 §§7–8, 90 §§5,15,17–20, 121 §§1–3. English headings
+  40 §5, 50 §§7–8, 90 §§5–6,14–20, 121 §§1–3. English headings
   increase the number by one except for 5. Bellarmine, O'Sullivan
-  translation, explanations 1–2 at 5, 4–8 at 24, 4 at 40, 2 at 50,
+  translation, explanations 1–2 at 5, 4–10 at 24, 4 at 40, 2 at 50,
   1–16 at 90 and 1–2 at 121. Explanation numbers need not equal
   Challoner's verses. Differences concern the speaker of the confession,
   the work of grace, the meaning of divine protection and pilgrimage.
+  At Ps 24:10 Augustine (NPNF Psalm XXV §§8,10) puts pardon before
+  good works and reads the two advents in mercy and judgment.
+  Bellarmine 24.9–10 (lines 861, 863) says grace makes the proud meek.
+  The ways that people learn to walk at v. 4 become God's ways of
+  dealing with them at v. 10. He promises in mercy and fulfills his
+  promise in truth. People seek the covenant in order to observe it.
+  This explains a relation between the study verse and the response
+  without identifying their wording.
   At Ps 40:5, NPNF Psalm XLI §5 (lines 13678–13687) contrasts the
   Only-Begotten who suffered without sin with the sinner who turns to
   God for mercy and healing. Bellarmine's explanation 4 (line 1531)
   gives the specific reading of Christ taking his members' sins on
   himself. He also offers a Passion reading. In both he appeals to
   Christ's innocence.
+* In Psalm XCI §§5–6 (lines 45704–45756), Augustine moves from the
+  hen’s weakness to the Incarnation and then from wings to a shield.
+  Both images signify protection. In §§14–16 (45945–46062), he
+  connects hunger with the temptation to doubt God’s care and explains
+  the angels’ service by the honor due their king. His applications to
+  the feeding of the multitude and the Ascension belong to his account.
+  They supply no additional scene in Mark’s desert.
 * In Psalm XCI §19 (lines 46094–46108), Augustine reads Ps 90:15
   through the storm and two rescues. Compare Mt 8:23–27 and the notes
   at lines 46206–46210. Note 4321 prints “Dan. iii. 29, 30.” In
@@ -236,9 +272,29 @@ or another Gospel does not supply a second passage of direct exposition.
   groups differently. The first rescue confounds unbelievers. The
   second gives believers an example to follow. Both narratives serve
   as comparisons outside the Sunday lessons.
+* Bellarmine 90.10 (line 3267) tests the claim of safety against
+  David’s fall and the scourging of Christ. Complete immunity belongs
+  to heaven. In this life a fall can teach humility and caution, and
+  temporal suffering can serve the good of the sufferer. At 90.15
+  (line 3277) he distinguishes hearing, presence, deliverance and
+  glorification. He reads present companionship in trouble against the
+  future verbs of rescue and glory. The last three promises find their
+  pattern in Good Friday, the Sabbath rest in the tomb and the rising
+  on Sunday. A deliverance in this life can be brief.
 * Cyril of Alexandria on Isaiah V.4.1, Greek line 561 near 58:8–9,
   checked beside the generated English aid, lines 1652–53. No independent
-  authority for the aid. Aquinas II-II.147.1 body and ad 1 concerns
+  authority for the aid. The Greek stresses an answer while the
+  petitioner still speaks. That detail is absent from Challoner.
+  In [*Super Isaiam*, cap. 58](https://www.corpusthomisticum.org/cis50.html#85018)
+  §85018 (Latin, HTML line 112), Aquinas reads the whole chapter.
+  Oppressors fast in vain to gain a hearing. At vv. 6–9 he separates
+  releasing burdens, including false charges against the poor, from
+  giving food even from a small store, shelter and clothing. Among the
+  fruits of that change he identifies the efficacy of prayer at the
+  very words of the Entrance. This reading puts a question to those
+  fasting. It cannot diagnose injustice in a sufferer awaiting rescue.
+  Compare Augustine on Ps 90 §19.
+  Aquinas II-II.147.1 body and ad 1 concerns
   fasting, with Is 58:3–4, earlier than the Entrance. II-II.32.4 body
   and ad 2 concerns effects of alms. Apply by analogy to the Offertory.
   Gregory 15.1–4 expounds Luke's sower. Aquinas III.42.3 body concerns
@@ -267,7 +323,9 @@ The single Gospel divides at the arrest. Whole-verse lookups for a half
 verse describe the biblical setting. They cannot date the adaptation.
 Nonbiblical prayers receive no borrowed dates.
 
-* Gen 9:8–15 gives covenant and bow. The mountains of Armenia in
+* Gen 9:8–15 gives covenant and bow. The episode description's
+  rainbow is an interpretation of the bow in the clouds. Challoner’s
+  wording leaves room for Ambrose's objection. The mountains of Armenia in
   Challoner 8:4 locate the resting ark, leaving the precise place of
   the promise open. A.D. 1598 is textual attestation in the Clementine
   edition only. No year of the flood, speech or writing established.
@@ -277,16 +335,20 @@ Nonbiblical prayers receive no borrowed dates.
   morning cry, the plea for guidance, sickbed or shelter. For all five
   headings the table places David's reign at 1055–1015 B.C. in Corbett's
   usual chronology, first in Hebron and then in Jerusalem. He also
-  reports estimates 30–50 years later. Only 50
-  names Nathan and Bethsabee. Compare 2 Kings 12:1–13. The Jerusalem
-  reign c. 1048–1015 on that reckoning bounds the remembered episode
-  by inference. No precise year for that confrontation or the poem.
+  reports estimates 30–50 years later. In Challoner, 2 Kings 5:5 gives
+  seven years and six months in Hebron and thirty-three years in Jerusalem.
+  Only Ps 50 names Nathan and Bethsabee. David stayed in Jerusalem while
+  Joab besieged Rabba (2 Kings 11:1). Nathan rebuked David and David
+  confessed his sin (12:1–13). On Corbett’s reckoning the Jerusalem reign,
+  c. 1048–1015 B.C., bounds the remembered episode by inference. The year
+  of Nathan’s rebuke and the date of the poem remain unknown.
   Ps 121's Latin ascent heading supplies no author or year. The city,
   tribes and thrones are in the song. Bellarmine's postexilic proposal
   remains a conjecture. The NABRE introduction's limit before c. 165 B.C.
   concerns the collection's latest composition, never a particular occasion.
-* The Is 58 cry answers the people. Isaiah's traditional ministry
-  c. 740–701 B.C. in Judah and Jerusalem and the postexilic placement
+* The Is 58 cry answers the people. Is 1:1 identifies Judah and Jerusalem
+  as the subjects of Isaiah’s vision under four kings. Isaiah's traditional
+  ministry c. 740–701 B.C. in Judah and Jerusalem and the postexilic placement
   of the oracles in 56–66 answer different questions. Compare the
   *Catholic Encyclopedia* article 08179b and the NABRE introduction.
 * The desert after the Jordan and the Galilee preaching in Mk 1 have
@@ -323,8 +385,15 @@ Nonbiblical prayers receive no borrowed dates.
   differed in bytes. The July and September NABRE witnesses cited in
   the chronology were controlled through their records and independently
   compared in the December introductions identified in the bindings.
-  The older Psalms reader was unavailable in matching bytes. No claim
-  of fresh inspection of those earlier deliveries.
+  The older Psalms reader was unavailable in matching bytes.
+  The 26 December Psalms HTML (lines 915–916) agrees with the numbered
+  extraction (309–310) on titles, numbering, the limit for the Psalter
+  and uncertainty about individual dates. In the new Isaiah HTML
+  (747, 749, 754), the call falls in 742 B.C. The ministry extends at
+  least to the siege in 701, possibly beyond Hezekiah's death in 687.
+  The placement after the exile concerns the oracles in 56–66.
+  I checked Corbett's extract at line 3 against the image of printed
+  p. 642 (PDF p. 722), including the alternative chronology.
 
 ## Rights and unresolved evidence
 
@@ -340,7 +409,9 @@ The Sophia Scriptura Greek and English aid carry the recorded CC0 dedication. Th
 argument only. Preserve the artifact-level distinctions between historical
 text, edition, modern apparatus, model aid and restricted digital carrier.
 Do not publish the model rendering or treat a catalog attribution as
-fragment admission.
+fragment admission. No right to redistribute the modern *Corpus
+Thomisticum* presentation has been established. Use the finding and
+locus only.
 
 Current U.S. ritual and printed Lectionary, publisher-authenticated altar
 book and 2008 Latin reprint still require direct checks. Searches for
