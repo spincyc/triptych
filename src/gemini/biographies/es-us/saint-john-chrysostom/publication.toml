@@ -1,0 +1,31 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "biography-v1"
+
+[document.main]
+pdftitle = "San Juan Crisóstomo: predicador de Antioquía, arzobispo de Constantinopla y doctor de la Iglesia"
+pdfsubject = "Biografía histórica de san Juan Crisóstomo elaborada a partir de las fuentes"
+title = "San Juan Crisóstomo"
+subtitle = "Predicador de Antioquía, arzobispo de Constantinopla y doctor de la Iglesia"
+kind-line = "Biografía histórica a partir de las fuentes"
+series-line = "Triptych. Estudios elaborados con IA sobre la fe, el culto y el derecho católicos"
+body = [
+  "sections/00-cuestion",
+  "sections/10-antioquia-juventud-y-ascenso",
+  "sections/20-sacerdocio-y-estatuas",
+  "sections/30-doce-anos-en-antioquia",
+  "sections/40-discursos-contra-judaizantes",
+  "sections/50-constantinopla-reforma-y-eutropio",
+  "sections/60-teofilo-encina-y-destierros",
+  "sections/70-cucuso-inocencio-y-comana",
+  "sections/80-traslado-culto-y-recepcion",
+  "sections/90-auditoria-de-tradiciones",
+  "sections/100-conclusion",
+]
+appendix = [
+  { source = "sections/110-alcance-cronologia-y-evidencia", roles = ["scope-appendix", "chronology-display"] },
+  { source = "sections/120-referencias", roles = ["references"] },
+]
