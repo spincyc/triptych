@@ -19,7 +19,7 @@ Un único inventario estructurado canónico en español (`shared/objects/**/*.to
 
 1. **`comprehensive/`** *(activa — Documento #11)* — Edición de referencia completa para adultos (40 objetos vigentes del presbiterio en 7 áreas funcionales + 3 formas posconciliares históricamente superadas en sección cronológica separada + aparato terminal completo).
 2. **`general-reader/`** *(activa — Documento #12)* — Diccionario visual para el público general (40 objetos vigentes + cuadro de continuidad con 1962 + 3 formas históricamente superadas + aparato terminal).
-3. **`sacristan/`** *(planificada en entrega siguiente — Documento #13)* — Diccionario visual para sacristanes.
+3. **`sacristan/`** *(activa — Documento #13)* — Diccionario visual para sacristanes (40 objetos vigentes + lista de preparación por momento litúrgico + aparato terminal).
 4. **`altar-server/`** *(planificada en entrega siguiente — Documento #14)* — Diccionario visual para monaguillos.
 
 ## Límites del corpus acotado
@@ -32,5 +32,5 @@ Los libros litúrgicos posconciliares modernos (*Missale Romanum* de Libreria Ed
 
 ## Estado de revisión y verificación (`2026-12-26`)
 
-- **Revisiones frías independientes y remediación:** El `2026-12-26` se completaron dos revisiones frías ciegas independientes del Documento #11 (`comprehensive/`, cerrando `B1`–`B6`, `A1`–`A8`, `E-B1`–`E-B9` y `E-A1`–`E-A5`) y una revisión fría ciega independiente del Documento #12 (`general-reader/`, cerrando `GR-B1`–`GR-B5` y `GR-A1`–`GR-A7`, incluida la validación `tools/web-edition check` en ambas hojas), cuya trazabilidad completa consta en `research/cold-review.md`.
+- **Revisiones frías independientes y remediación:** El `2026-12-26` se completaron revisiones frías ciegas independientes del Documento #11 (`comprehensive/`, cerrando `B1`–`B6`, `A1`–`A8`, `E-B1`–`E-B9` y `E-A1`–`E-A5`), del Documento #12 (`general-reader/`, cerrando `GR-B1`–`GR-B5` y `GR-A1`–`GR-A7`) y del Documento #13 (`sacristan/`, cerrando `SAC-B1`–`SAC-B6` y `SAC-A1`–`SAC-A6`), incluida la validación `tools/web-edition check` en las tres hojas; la trazabilidad completa consta en `research/cold-review.md`.
 - **Compilaciones visuales diferidas:** Las compilaciones consolidadas de PDF, edición web y verificación visual del sitio completo quedan diferidas a la pasada final consolidada del repositorio.

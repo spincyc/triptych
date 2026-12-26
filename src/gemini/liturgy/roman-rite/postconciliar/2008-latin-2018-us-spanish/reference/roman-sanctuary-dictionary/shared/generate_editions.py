@@ -190,7 +190,10 @@ LATIN_TERMS = (
     "mensa",
     "nodus",
     "pyxis",
+    "vimpas",
     "vimpa",
+    "CHR",
+    "INF",
     "vas",
     "OS",
     "OC",
@@ -1138,13 +1141,7 @@ def render_scope_and_references(
             "Las comparaciones detalladas con el \\work{Misal Romano} de 1962 y las formas posconciliares históricamente superadas figuran en "
             "la edición de referencia completa; las normas de 1962 nunca se importan aquí como disciplina posconciliar."
         )
-        scripture_sentence = (
-            " Cuando aparecen referencias de salmos, se usa la numeración de la Vulgata, "
-            "acompañada entre paréntesis por la numeración hebrea moderna. "
-            "En Sal 38 (39) y Sal 50 (51), esa numeración cuenta el título del salmo como primer versículo "
-            "---como el texto hebreo masorético y la \\work{Nova Vulgata}---, "
-            "frente a biblias o leccionarios que dejan sin numerar el encabezamiento."
-        )
+        scripture_sentence = ""
 
     return "\n".join([
         "\\section{Alcance, edición y precisiones}",

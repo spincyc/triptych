@@ -6,16 +6,16 @@
 
 Este registro mantiene la declaración de alcance estrictamente dentro del corpus verificado (`guidance/liturgy/postconciliar-pictorial-dictionaries.md`).
 
-## 1. Completado en la etapa actual (Documentos #11–#12)
+## 1. Completado en la etapa actual (Documentos #11–#13)
 
 - **40 objetos nucleares vigentes del presbiterio posconciliar** en las siete áreas funcionales canónicas de `research/object-inventory.md` (**Mobiliario del presbiterio [6]**, **Vasos sagrados y de Comunión [6]**, **Lienzos [5]**, **Libros litúrgicos y atriles [5]**, **Servicio e incienso [7]**, **Vestiduras y distinciones ministeriales [9]**, **Objetos sacramentales conexos [2: Santos óleos y crismeras; Pila bautismal]**).
 - **3 formas posconciliares históricamente superadas** (tunicela del subdiácono y manípulo, 1967–1972; vasos frágiles, trasvase con jarra y purificación laica, 1970–2006; precisiones sobre presbiterio, cruz, sagrario, sacras y velo, 1970–1975), separadas cronológicamente.
 - **10 láminas de grafito monocromo en escala de grises de 8 bits** reutilizadas directamente sin duplicar binarios desde `2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/shared/artwork/graphite/`, verificadas por SHA-256 y tamaño en bytes.
-- **Hojas `comprehensive/` (Edición de referencia completa) y `general-reader/` (Diccionario visual para el público general)** proyectadas de forma determinista por `shared/generate_editions.py` con soporte completo para las dos hojas derivadas restantes (`sacristan`, `altar-server`).
+- **Hojas `comprehensive/` (Edición de referencia completa), `general-reader/` (Diccionario visual para el público general) y `sacristan/` (Diccionario visual para sacristanes)** proyectadas de forma determinista por `shared/generate_editions.py` con soporte completo para la hoja derivada restante (`altar-server`).
 
 ## 2. Hojas derivadas y categorías diferidas
 
-1. **Hojas derivadas planificadas (Documentos #13–#14):** Las hojas `sacristan/` (sacristanes) y `altar-server/` (monaguillos) se crearán a continuación; el generador `shared/generate_editions.py` y los campos de audiencia en `shared/objects/**/*.toml` ya dejan lista su proyección sin duplicar prosa.
+1. **Hoja derivada planificada (Documento #14):** La hoja `altar-server/` (monaguillos) se creará a continuación; el generador `shared/generate_editions.py` y los campos de audiencia en `shared/objects/**/*.toml` ya dejan lista su proyección sin duplicar prosa.
 2. **Insignias y mobiliario episcopal y pontifical:** Mitra (*mitra*), báculo pastoral (*baculus pastoralis*), cruz pectoral (*crux pectoralis*), anillo episcopal (*anulus*), solideo (*pileolus*), cátedra, gremial, dalmática pontifical bajo la casulla, bugía, vimpa (distinta del paño de hombros eucarístico) y la futura guía visual episcopal.
 3. **Edición derivada para maestros de ceremonias y formadores:** Queda reservada para una fase posterior cuando el inventario incorpore objetos episcopales y del Triduo Pascual.
 4. **Aparato completo del Triduo Pascual y Semana Santa:** Cirio pascual (*cereus paschalis*) y candelero, brasero del fuego nuevo, granos de incienso y punzón, monumento del Jueves Santo, matraca (*crotalus*), velo de la cruz del Viernes Santo y palmas del Domingo de Ramos.
