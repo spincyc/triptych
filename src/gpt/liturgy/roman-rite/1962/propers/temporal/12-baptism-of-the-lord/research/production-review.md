@@ -69,3 +69,7 @@ Web review 0 passed for the expansive study. The reviewer compared 340 blocks an
 All 36 preceding result hashes matched the run record. The research review’s 1,960 file hashes, 16 chronology inputs and eight source admission inputs matched, as did the 19 study, 16 concise and ten homily file hashes. The engine’s source output and generated document checks passed at artifact gates 0. The content schema resolved three outputs. A fresh conversion matched the [reviewed Markdown](web-artifact.json) byte for byte, SHA-256 `a903da3a0b0af0a2758fd8bfc9317bf8d2f1869125b95da2e32bdc4965d85ce4`. Only the study carries an inspection in [the web declaration](../web-edition.toml).
 
 The three local alpha decisions in `release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/` use `perpetual-public-repository-2026`. Each reader recipe selects its own entrypoint. Both catalog previews place Full Study Guide, Synthesis and Homily in the ChatGPT column of row 12 in `library/traditional-latin-mass.md`, with one canonical marker. The coordinated publication checks cover the final catalog, the three reader conversions together, the inventories, all thirteen browser data families, release bindings and terminal gates. Those checks were pending at this handoff. No print export or deployment took place in this step.
+
+## December revision, 2026-12-26
+
+The separate review of this revision is in `workflows/reviews/gpt-winter-handbooks-2026-12-26/guides/t12en.md`.

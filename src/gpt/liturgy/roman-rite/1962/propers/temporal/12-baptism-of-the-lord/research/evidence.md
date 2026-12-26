@@ -123,7 +123,7 @@ Inspection date 2026-12-21. The artifact identifiers include the work and editio
 
 [Source](https://www.gutenberg.org/ebooks/1581.txt.utf-8) · 2026-07-25 · 132769 bytes · public-domain · SHA-256 `dd0ba183f5fd1e020e733233abfb8f3f97a8c0aded6c518266f8eeed44b6c327`
 
-- Mt 2:2, 28 and full chapter. Challoner study Scripture and context, TSV lines including header.
+- Mt 2:2 (line 28) and full chapter. The homily cites Mt 3:13–17 (lines 62–66) and 28:19 (line 1070), checked again on December 22, 2026. It quotes 3:14. Challoner TSV lines include the header.
 
 ### artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d
 
