@@ -25,6 +25,21 @@ reconcile the Gallican collection, Mass commentary worklist and Gemini
 inventory, repair the terminal reader and reduce the size of the site.
 The new work is local to the feature branch.
 
+The [previous deployment](workflows/reviews/gpt-winter-handbooks-2026-12-26/deployment.md)
+served the six earlier guide sets in both catalogs for each language.
+The production checks covered the manifest, the eighteen readers and the four
+catalogs. The [comparison of the original studies](workflows/reviews/gpt-winter-handbooks-2026-12-26/original-conversions.md)
+accounts for all sixteen changed digests. The saved Vigil and Psalm 71
+chronology records now agree with the assembled text. The earlier reviews
+remain intact.
+
+The proposed fixes to the Gallican source record, Mass commentary worklist,
+Gemini inventory, Lectern comparison, reader table names and compression
+passed focused tests. The full checks await the twelve handbooks and the
+independent reviews. The review copies also address Gregory's fifth homily
+in both languages and the distinction between petition and prediction in
+the Spanish Sexagesima research.
+
 ## Local integration on 26 December 2026
 
 The local merge of `origin/main` into `feature/triptych/propers` retains the
