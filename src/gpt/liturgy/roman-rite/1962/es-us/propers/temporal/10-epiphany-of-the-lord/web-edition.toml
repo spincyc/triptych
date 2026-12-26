@@ -3,7 +3,17 @@ record_type = "web-edition"
 document = "liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"
 eligibility = "eligible"
 blocking_constructs = []
-reviewed = "2026-12-22"
-inspected = "2026-12-22"
-inspected_by = "OpenAI GPT, proper-study v22, 9f607779d606be1e, web-review-0001"
-inspection = "Estudio completo, Markdown SHA-256 bc3f143589fd5297cb183673e98e72f545dda0de05ebb5f868789d74487498e2. La revisión cotejó el texto y las 29 notas con el TeX. En una vista previa aislada de Chromium a 1366, 390 y 320 píxeles de ancho se comprobaron las dos tablas, las dos interpretaciones con sus cuatro sentidos, las rúbricas, las cursivas y la navegación interna."
+reviewed = "2026-12-26"
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, revisión de invierno"
+inspection = "Vista local en Chromium con la conversión de la edición en TeX, el lector y los estilos del sitio. Se comprobaron los 118 enlaces internos, los títulos y la disposición de la página a 320, 390 y 1280 píxeles. Se verificaron los enlaces de regreso de las notas (29). Se desplazó la primera tabla ancha con el teclado a 390 píxeles. Markdown SHA-256 5f9b01cf9df41b918c7f28e272a69d7e99198c27808ee6eec8658055b435242a."
+
+[companions.synthesis]
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, revisión de invierno"
+inspection = "Vista local en Chromium con la conversión de la edición en TeX, el lector y los estilos del sitio. Se comprobaron los 63 enlaces internos, los títulos y la disposición de la página a 320, 390 y 1280 píxeles. Se verificaron los enlaces de regreso de las notas (23). Se desplazó la primera tabla ancha con el teclado a 390 píxeles. Markdown SHA-256 8b681bc58142f7ca66e4c41d963bec6b4f8a1d16b52b9ec6c1253674e6f7ca5c."
+
+[companions.homily]
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, revisión de invierno"
+inspection = "Vista local en Chromium con la conversión de la edición en TeX, el lector y los estilos del sitio. Se comprobaron los 2 enlaces internos, los títulos y la disposición de la página a 320, 390 y 1280 píxeles. Markdown SHA-256 35fefbce135a92eee842278110bc20a68033965fc6906b61e37562376c6e7b74."

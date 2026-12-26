@@ -5,5 +5,15 @@ eligibility = "eligible"
 blocking_constructs = []
 reviewed = "2026-12-26"
 inspected = "2026-12-26"
-inspected_by = "GPT, proper-study v26, 5f3a0c882608d657, web-review-0000"
-inspection = "Cotejo de las siete secciones en TeX, los once textos latinos, 49 versículos de Torres Amat con sus cursivas, las dos interpretaciones, la cronología, 53 notas y las referencias. Se comprobaron los 115 enlaces internos al convertir el Markdown y las respuestas HTTP de siete destinos externos. Sin inspección en navegador. SHA-256 f9d188a20ef3504693f9a921a643117299db2f89c884cd745a4c5def8b048e6c."
+inspected_by = "OpenAI GPT-6, Codex, revisión de invierno"
+inspection = "Vista local en Chromium con la conversión de la edición en TeX, el lector y los estilos del sitio. Se comprobaron los 162 enlaces internos, los títulos y la disposición de la página a 320, 390 y 1280 píxeles. Se verificaron los enlaces de regreso de las notas (53). Se desplazó la primera tabla ancha con el teclado a 390 píxeles. Markdown SHA-256 46cafe486309b305f23e43dfc8588e89a7d67231301efe7256ef725af0b99c7a."
+
+[companions.synthesis]
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, revisión de invierno"
+inspection = "Vista local en Chromium con la conversión de la edición en TeX, el lector y los estilos del sitio. Se comprobaron los 71 enlaces internos, los títulos y la disposición de la página a 320, 390 y 1280 píxeles. Se verificaron los enlaces de regreso de las notas (28). Se desplazó la primera tabla ancha con el teclado a 390 píxeles. Markdown SHA-256 ea3427800077987c04d2bf00e748470b05c07d9813e84a42aa9a6bbd35378157."
+
+[companions.homily]
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, revisión de invierno"
+inspection = "Vista local en Chromium con la conversión de la edición en TeX, el lector y los estilos del sitio. Se comprobaron los 2 enlaces internos, los títulos y la disposición de la página a 320, 390 y 1280 píxeles. Markdown SHA-256 5b66b4598841eef6856a72df082cd41c1dc554e7a0dac271c6a2c92764e5c45f."

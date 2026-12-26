@@ -4,7 +4,17 @@ document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-
 
 eligibility = "eligible"
 blocking_constructs = []
-reviewed = "2026-12-22"
-inspected = "2026-12-22"
-inspected_by = "OpenAI GPT-6, Codex, proper-study v22, 6e6465f9fef6ae28, web-review-0000"
-inspection = "Se cotejó con el original en TeX el estudio completo de la vigilia (Markdown, SHA-256 81f03e154da56713e9d9903e35ff8acbab7354ef5360f4d78fc9088eb2824b4f), incluidas las dos interpretaciones con sus cuatro sentidos, las 24 citas, las 24 notas, los enlaces y las dos tablas. En Chromium, a 320, 390 y 1440 píxeles de ancho, se probaron la navegación interna y el desplazamiento por el inventario. Se comprobaron las direcciones de los enlaces externos sin probar su disponibilidad."
+reviewed = "2026-12-26"
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, revisión de invierno"
+inspection = "Vista local en Chromium con la conversión de la edición en TeX, el lector y los estilos del sitio. Se comprobaron los 110 enlaces internos, los títulos y la disposición de la página a 320, 390 y 1280 píxeles. Se verificaron los enlaces de regreso de las notas (24). Se desplazó la primera tabla ancha con el teclado a 390 píxeles. Markdown SHA-256 f700c3166dbfcd8dcbc68d0179ce7e4ad09602def1db2543f8fed6369a875d9f."
+
+[companions.synthesis]
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, revisión de invierno"
+inspection = "Vista local en Chromium con la conversión de la edición en TeX, el lector y los estilos del sitio. Se comprobaron los 62 enlaces internos, los títulos y la disposición de la página a 320, 390 y 1280 píxeles. Se verificaron los enlaces de regreso de las notas (23). Se desplazó la primera tabla ancha con el teclado a 390 píxeles. Markdown SHA-256 83dc86d5affa3f73aeb86da6f162aae23895ada5534b314266d88dea090315f0."
+
+[companions.homily]
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, revisión de invierno"
+inspection = "Vista local en Chromium con la conversión de la edición en TeX, el lector y los estilos del sitio. Se comprobaron los 2 enlaces internos, los títulos y la disposición de la página a 320, 390 y 1280 píxeles. Markdown SHA-256 2d63525972a71d34e30fdaaf1884b57d56419d784f334de8ba6a2d34b1776d1a."

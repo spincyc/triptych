@@ -3,7 +3,17 @@ record_type = "web-edition"
 document = "liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima"
 eligibility = "eligible"
 blocking_constructs = []
-reviewed = "2026-12-22"
-inspected = "2026-12-22"
-inspected_by = "GPT, proper-study v22, fc35435c4c1c02ea, web-review-0000"
-inspection = "Cotejo con el TeX completo, el latín verificado, las imágenes de Torres Amat y comentarios escogidos. En Chromium a 1280 y 375 px se comprobaron las dos tablas, las notas y los 89 enlaces internos. SHA-256 48fbba4451ae27965009935886cba45c77c794c8925cd338d716236c6bb1aea6."
+reviewed = "2026-12-26"
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, revisión de invierno"
+inspection = "Vista local en Chromium con la conversión de la edición en TeX, el lector y los estilos del sitio. Se comprobaron los 89 enlaces internos, los títulos y la disposición de la página a 320, 390 y 1280 píxeles. Se verificaron los enlaces de regreso de las notas (17). Se desplazó la primera tabla ancha con el teclado a 390 píxeles. Markdown SHA-256 55bc9c4f3213064d12ad2bbda4e51944801bf6bfa748f6834989d560298c3092."
+
+[companions.synthesis]
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, revisión de invierno"
+inspection = "Vista local en Chromium con la conversión de la edición en TeX, el lector y los estilos del sitio. Se comprobaron los 51 enlaces internos, los títulos y la disposición de la página a 320, 390 y 1280 píxeles. Se verificaron los enlaces de regreso de las notas (17). Se desplazó la primera tabla ancha con el teclado a 390 píxeles. Markdown SHA-256 14f1449f0ba457990c29747749db179547027657de30a2e577532b7bfcf1e4cc."
+
+[companions.homily]
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, revisión de invierno"
+inspection = "Vista local en Chromium con la conversión de la edición en TeX, el lector y los estilos del sitio. Se comprobaron los 2 enlaces internos, los títulos y la disposición de la página a 320, 390 y 1280 píxeles. Markdown SHA-256 06d6bc981cd4d42e3a6e282cee2cd88ddff6c9c84ddbe261d79fd52af3d780f4."

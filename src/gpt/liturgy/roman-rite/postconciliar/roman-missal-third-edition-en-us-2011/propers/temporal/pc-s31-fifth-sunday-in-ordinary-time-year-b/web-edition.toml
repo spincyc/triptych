@@ -3,7 +3,17 @@ record_type = "web-edition"
 document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b"
 eligibility = "eligible"
 blocking_constructs = []
-reviewed = "2026-12-22"
-inspected = "2026-12-22"
-inspected_by = "GPT, proper-study v22 run f5c2aaac6c1a6df2, web-review 0000"
-inspection = "Compared the complete study conversion with its TeX and all 16 Scripture blocks with Challoner. Checked three tables, 51 contents targets, 25 appointed anchors and 88 note pairs in an isolated Chromium preview at 1366, 390 and 320 CSS pixels. Markdown SHA-256 d7a3e2a707dfcdc3218fd778e8b5d9b3a7bbb9817a06fa07f01bd55cb6e30583."
+reviewed = "2026-12-26"
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, winter reader review"
+inspection = "Local Chromium preview of the converted TeX edition using the site renderer and reader styles. Checked 228 internal links, headings and page fit at 320, 390 and 1280 pixels. Checked all 88 note returns. Scrolled the first wide table by keyboard at 390 pixels. Markdown SHA-256 d477e798b7dae98017753270b187a36556a5e9d4173caf48832cb4d5a6c150cd."
+
+[companions.synthesis]
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, winter reader review"
+inspection = "Local Chromium preview of the converted TeX edition using the site renderer and reader styles. Checked 94 internal links, headings and page fit at 320, 390 and 1280 pixels. Checked all 39 note returns. Scrolled the first wide table by keyboard at 390 pixels. Markdown SHA-256 58b3279aa4f2d0e1288dd2d8162ec8adb6141db530a842076c2836e8f18e1d9d."
+
+[companions.homily]
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, winter reader review"
+inspection = "Local Chromium preview of the converted TeX edition using the site renderer and reader styles. Checked 2 internal links, headings and page fit at 320, 390 and 1280 pixels. Markdown SHA-256 26b4da1aa119adde2d4dfb812cef67bc348fdd64d74eaae0afdf1cbddc226eb6."

@@ -3,7 +3,17 @@ record_type = "web-edition"
 document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b"
 eligibility = "eligible"
 blocking_constructs = []
-reviewed = "2026-12-22"
-inspected = "2026-12-22"
-inspected_by = "GPT, proper-study v22 run e30a64c71ce13234, web-review 0000"
-inspection = "Compared the rendered study with its TeX, including both interpretations, their four senses, three tables and 14 Challoner passages. In an isolated Chromium preview at 1366, 320 and 390 CSS pixels, checked 50 contents links, 24 appointed anchors, 69 note pairs, chronology reflow and local table scrolling. Markdown SHA-256 a18478d2f500e8298ac15f2d1512b53e9295d118750d390e68d036e1f0098492."
+reviewed = "2026-12-26"
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, winter reader review"
+inspection = "Local Chromium preview of the converted TeX edition using the site renderer and reader styles. Checked 189 internal links, headings and page fit at 320, 390 and 1280 pixels. Checked all 69 note returns. Scrolled the first wide table by keyboard at 390 pixels. Markdown SHA-256 066463c7d30cbcdfd7ddf0a166fb1269de278e8e151eeac659667fbfc7d04cdf."
+
+[companions.synthesis]
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, winter reader review"
+inspection = "Local Chromium preview of the converted TeX edition using the site renderer and reader styles. Checked 109 internal links, headings and page fit at 320, 390 and 1280 pixels. Checked all 44 note returns. Scrolled the first wide table by keyboard at 390 pixels. Markdown SHA-256 e3bc1761f75936c35d3dfbfc05650df0937422e772985dc85c93c0476b6e1b30."
+
+[companions.homily]
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, winter reader review"
+inspection = "Local Chromium preview of the converted TeX edition using the site renderer and reader styles. Checked 2 internal links, headings and page fit at 320, 390 and 1280 pixels. Markdown SHA-256 913e065731dbc7a6a5355fbccfdc0a3b6188d4f27673e8298384c365a30127b2."

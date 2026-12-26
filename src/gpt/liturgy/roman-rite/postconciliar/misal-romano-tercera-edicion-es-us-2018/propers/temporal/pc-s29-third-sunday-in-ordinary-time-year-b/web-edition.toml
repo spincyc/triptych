@@ -3,7 +3,17 @@ record_type = "web-edition"
 document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b"
 eligibility = "eligible"
 blocking_constructs = []
-reviewed = "2026-12-22"
-inspected = "2026-12-22"
-inspected_by = "OpenAI GPT-6, Codex, proper-study v22, 0c7ccaffcf37799d, web-review-0000"
-inspection = "Se cotejó con el TeX y las fuentes el estudio completo (SHA-256 ac0cbcc93f3c56328518f020689204f4df14a7160a8c2440f99bffde4dcede97), incluidos los cuatro sentidos de ambas interpretaciones, las 31 citas en bloque, las 32 notas y las tres tablas. En Chromium local, a 320, 390 y 1366 px, se comprobaron la navegación interna, las cursivas y la lista del salmo 118 (119) en la cronología. Se usó la copia fechada de las lecturas de la USCCB porque el sitio devolvió HTTP 403."
+reviewed = "2026-12-26"
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, revisión de invierno"
+inspection = "Vista local en Chromium con la conversión de la edición en TeX, el lector y los estilos del sitio. Se comprobaron los 116 enlaces internos, los títulos y la disposición de la página a 320, 390 y 1280 píxeles. Se verificaron los enlaces de regreso de las notas (32). Se desplazó la primera tabla ancha con el teclado a 390 píxeles. Markdown SHA-256 4951db29919c3856cfe8d73989249940c83d3bcedf0bbd6a415314429dc1d962."
+
+[companions.synthesis]
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, revisión de invierno"
+inspection = "Vista local en Chromium con la conversión de la edición en TeX, el lector y los estilos del sitio. Se comprobaron los 57 enlaces internos, los títulos y la disposición de la página a 320, 390 y 1280 píxeles. Se verificaron los enlaces de regreso de las notas (19). Se desplazó la primera tabla ancha con el teclado a 390 píxeles. Markdown SHA-256 c9a918d5084fe1cb1f29af5e3b2a809bec14f32fce639180542799e3a6c9b982."
+
+[companions.homily]
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, revisión de invierno"
+inspection = "Vista local en Chromium con la conversión de la edición en TeX, el lector y los estilos del sitio. Se comprobaron los 2 enlaces internos, los títulos y la disposición de la página a 320, 390 y 1280 píxeles. Markdown SHA-256 3e338fd5895fa6fbb86ce0c56cd2667bcb872076ef3f07129534834ef3e778fc."

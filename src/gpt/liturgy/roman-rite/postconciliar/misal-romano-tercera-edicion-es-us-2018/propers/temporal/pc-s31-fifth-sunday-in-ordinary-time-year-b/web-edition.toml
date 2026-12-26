@@ -3,7 +3,17 @@ record_type = "web-edition"
 document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b"
 eligibility = "eligible"
 blocking_constructs = []
-reviewed = "2026-12-22"
-inspected = "2026-12-22"
-inspected_by = "GPT · proper-study v22 · 4ffbbec866597095 · web-review-0000"
-inspection = "Cotejo del Markdown completo y del texto renderizado con el TeX del estudio. En Chromium, a 1440, 1024, 768, 393, 390 y 320 píxeles CSS, se comprobaron 62 destinos internos, la navegación de las notas y la lectura de las tablas. SHA-256 del Markdown b874a0754c44b20531c14517668376bbb36ff0b5e1f80e6e436068066f672399."
+reviewed = "2026-12-26"
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, revisión de invierno"
+inspection = "Vista local en Chromium con la conversión de la edición en TeX, el lector y los estilos del sitio. Se comprobaron los 112 enlaces internos, los títulos y la disposición de la página a 320, 390 y 1280 píxeles. Se verificaron los enlaces de regreso de las notas (25). Se desplazó la primera tabla ancha con el teclado a 390 píxeles. Markdown SHA-256 8ac500b93e33db464bf20c5baf8f3793ea633777667fe1b3aae5075950fa3bc0."
+
+[companions.synthesis]
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, revisión de invierno"
+inspection = "Vista local en Chromium con la conversión de la edición en TeX, el lector y los estilos del sitio. Se comprobaron los 54 enlaces internos, los títulos y la disposición de la página a 320, 390 y 1280 píxeles. Se verificaron los enlaces de regreso de las notas (18). Se desplazó la primera tabla ancha con el teclado a 390 píxeles. Markdown SHA-256 ac3f5caae290a7b687c8fd640e49dfcfba58b858c324a70229756555d01a834f."
+
+[companions.homily]
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, revisión de invierno"
+inspection = "Vista local en Chromium con la conversión de la edición en TeX, el lector y los estilos del sitio. Se comprobaron los 2 enlaces internos, los títulos y la disposición de la página a 320, 390 y 1280 píxeles. Markdown SHA-256 1f8f9dcdb6092c150d6c61f6f8ccd7e2f65f175c10486a8fd03c67a8a0b97f1d."

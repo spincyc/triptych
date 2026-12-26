@@ -3,7 +3,17 @@ record_type = "web-edition"
 document = "liturgy/roman-rite/1962/propers/temporal/20-quinquagesima"
 eligibility = "eligible"
 blocking_constructs = []
-reviewed = "2026-12-22"
-inspected = "2026-12-22"
-inspected_by = "GPT, proper-study run d55ee2f627395ff2, web review 0"
-inspection = "Compared the whole study with eight TeX components, including tables, both sets of four senses, 57 notes, references, revision and rights. Tested 47 section targets and note navigation in an isolated Chromium preview at 1440, 390 and 320 px. Markdown SHA-256 17817fad832a488384ced1b4f518c22b3c74a7432e4d527fcc03c93d56662088."
+reviewed = "2026-12-26"
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, winter reader review"
+inspection = "Local Chromium preview of the converted TeX edition using the site renderer and reader styles. Checked 170 internal links, headings and page fit at 320, 390 and 1280 pixels. Checked all 57 note returns. Scrolled the first wide table by keyboard at 390 pixels. Markdown SHA-256 c7b56216e7454c09245f2fcbdb9938bf4aecbc5744377526d6c72a40c3c9a765."
+
+[companions.synthesis]
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, winter reader review"
+inspection = "Local Chromium preview of the converted TeX edition using the site renderer and reader styles. Checked 91 internal links, headings and page fit at 320, 390 and 1280 pixels. Checked all 38 note returns. Scrolled the first wide table by keyboard at 390 pixels. Markdown SHA-256 20ecad7aad40fb5dfc95618415d2432df9c310f45d98570b34fd645d9545d3c9."
+
+[companions.homily]
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, winter reader review"
+inspection = "Local Chromium preview of the converted TeX edition using the site renderer and reader styles. Checked 2 internal links, headings and page fit at 320, 390 and 1280 pixels. Markdown SHA-256 b557c2253bbc9dc90f0a5ded38bbb6ab209fcd1db438bab7dd26b37ec8f655cf."

@@ -3,7 +3,17 @@ record_type = "web-edition"
 document = "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"
 eligibility = "eligible"
 blocking_constructs = []
-reviewed = "2026-12-22"
-inspected = "2026-12-22"
-inspected_by = "GPT, proper-study v22 run dc005b6659bcdb39, web-review 0000"
-inspection = "Compared the full study with its TeX, including the twelve bilingual appointments, tables, notes and terminal material. Checked 190 links in an isolated Chromium preview with the site renderer at 1440 and 390 px and keyboard scrolling of the inventory at 390 and 320 px. Markdown SHA-256 210ac5030d02849c43ed4b2d8e847d863d1b6478b3967f4d2f86ab4aeb442d13."
+reviewed = "2026-12-26"
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, winter reader review"
+inspection = "Local Chromium preview of the converted TeX edition using the site renderer and reader styles. Checked 199 internal links, headings and page fit at 320, 390 and 1280 pixels. Checked all 72 note returns. Scrolled the first wide table by keyboard at 390 pixels. Markdown SHA-256 c100978694af2dec99372bf3be00d4f17dd4c4ea6e488047f1f3fcdc88062ac5."
+
+[companions.synthesis]
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, winter reader review"
+inspection = "Local Chromium preview of the converted TeX edition using the site renderer and reader styles. Checked 113 internal links, headings and page fit at 320, 390 and 1280 pixels. Checked all 49 note returns. Scrolled the first wide table by keyboard at 390 pixels. Markdown SHA-256 e56227f389295292ca083f5c1357c6fc15bb76b5318565e3ae4c98b4bb06b24d."
+
+[companions.homily]
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, winter reader review"
+inspection = "Local Chromium preview of the converted TeX edition using the site renderer and reader styles. Checked 2 internal links, headings and page fit at 320, 390 and 1280 pixels. Markdown SHA-256 66fea8332c4bd1fffeadae3a92891a177a6a6a1b4cff01763acc9aee6fe8957b."

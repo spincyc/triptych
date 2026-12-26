@@ -3,7 +3,17 @@ record_type = "web-edition"
 document = "liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima"
 eligibility = "eligible"
 blocking_constructs = []
-reviewed = "2026-12-22"
-inspected = "2026-12-22"
-inspected_by = "GPT · proper-study 7b79ddab643b4c59 · web-review-0000"
-inspection = "Cotejo de las siete secciones del estudio con el TeX, incluidas las dos interpretaciones, sus cuatro sentidos, las tablas y las 29 notas. En Chromium a 320, 390 y 1366 px se comprobaron los 115 destinos internos y el regreso de las notas al texto. SHA-256 6ac2e6b5f64486696225139f3a5ef6bb784c1cb99352beaaede1be380a268c5d."
+reviewed = "2026-12-26"
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, revisión de invierno"
+inspection = "Vista local en Chromium con la conversión de la edición en TeX, el lector y los estilos del sitio. Se comprobaron los 114 enlaces internos, los títulos y la disposición de la página a 320, 390 y 1280 píxeles. Se verificaron los enlaces de regreso de las notas (29). Se desplazó la primera tabla ancha con el teclado a 390 píxeles. Markdown SHA-256 a65c2e00ae166ff59e288841d06a88675a4a867396d469800aa8be61c4192aa1."
+
+[companions.synthesis]
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, revisión de invierno"
+inspection = "Vista local en Chromium con la conversión de la edición en TeX, el lector y los estilos del sitio. Se comprobaron los 54 enlaces internos, los títulos y la disposición de la página a 320, 390 y 1280 píxeles. Se verificaron los enlaces de regreso de las notas (20). Se desplazó la primera tabla ancha con el teclado a 390 píxeles. Markdown SHA-256 bb130bce99fb82800dc047777127bc6327e43b8b6cbc6e3eeb57651a69b0f976."
+
+[companions.homily]
+inspected = "2026-12-26"
+inspected_by = "OpenAI GPT-6, Codex, revisión de invierno"
+inspection = "Vista local en Chromium con la conversión de la edición en TeX, el lector y los estilos del sitio. Se comprobaron los 2 enlaces internos, los títulos y la disposición de la página a 320, 390 y 1280 píxeles. Markdown SHA-256 3bc65b4ec20d953bc7227c06f45485dde23a9a93aa65075532605ea964c51535."
