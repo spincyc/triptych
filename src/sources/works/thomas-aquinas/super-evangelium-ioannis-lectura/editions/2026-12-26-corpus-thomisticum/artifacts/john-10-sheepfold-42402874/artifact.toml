@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-26-corpus-thomisticum.john-10-sheepfold-42402874"
+edition_id = "edition.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-26-corpus-thomisticum"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This selection contains Aquinas’s medieval Latin alone. It excludes the electronic edition’s markup, navigation and editorial apparatus."
+rights_jurisdiction = "United States"
+provenance = "Super Ioannem, chapter 10, lecture 1, anchor 87483, physical line 159 of the registered HTML. The complete file matched its recorded size and SHA-256 on 26 December 2026."
+derived_from = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-26-corpus-thomisticum.chapters-7-11-dcc9a13a"
+transformation = "Decode ISO-8859-1, remove tags from the lecture body and decode character references. Transcribe from “Addit autem ascendit” up to but excluding “Et secundum hanc expositionem, continuatur”. Preserve punctuation, trim surrounding whitespace and end the line with LF."
+retrieved = "2026-12-26"
+sha256 = "4240287439b200964c9d60b1d5076c28ef5cd899baf782c46704efddaca728b4"
+byte_size = 613
+indexable = true
+path = "src/sources/works/thomas-aquinas/super-evangelium-ioannis-lectura/editions/2026-12-26-corpus-thomisticum/artifacts/john-10-sheepfold-42402874/source.txt"
+encoding = "utf-8"

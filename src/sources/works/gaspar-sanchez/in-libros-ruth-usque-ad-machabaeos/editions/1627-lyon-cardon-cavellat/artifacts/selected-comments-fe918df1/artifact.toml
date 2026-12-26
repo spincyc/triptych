@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.gaspar-sanchez.in-libros-ruth-usque-ad-machabaeos.1627-lyon-cardon-cavellat.selected-comments-fe918df1"
+edition_id = "edition.gaspar-sanchez.in-libros-ruth-usque-ad-machabaeos.1627-lyon-cardon-cavellat"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "The selected Latin paragraphs were published in Lyon in 1627. The transcription reproduces only the historical text."
+source_url = "https://archive.org/download/bub_gb_R1c6hlp9ZFkC/bub_gb_R1c6hlp9ZFkC.pdf"
+provenance = "Three marginally numbered sections read from the Rome copy, printed pp. 145 and 236, PDF pp. 163 and 256. OCR served only to locate pages."
+retrieved = "2026-12-26"
+sha256 = "fe918df12c8016c59b774382dfd5165e69ccfbc866037454af3eb875720b8bf9"
+byte_size = 1206
+path = "src/sources/works/gaspar-sanchez/in-libros-ruth-usque-ad-machabaeos/editions/1627-lyon-cardon-cavellat/artifacts/selected-comments-fe918df1/comments.txt"
+encoding = "utf-8"
+indexable = true
+derived_from = "artifact.gaspar-sanchez.in-libros-ruth-usque-ad-machabaeos.1627-lyon-cardon-cavellat.rome-pdf-9df7823e"
+transformation = "Transcribe one complete numbered comment per line. Omit the marginal number and running head, expand abbreviations and nasal bars, render long s as s, join line breaks and regularize spacing. Preserve the closing bracket that separates each lemma from the explanation."

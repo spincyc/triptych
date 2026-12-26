@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-02-corpus-thomisticum.john-1-lectio-9-aaeeadb5"
+edition_id = "edition.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-02-corpus-thomisticum"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The selection reproduces only the medieval Latin lecture. It excludes the modern electronic presentation, apparatus, section labels and markup."
+rights_jurisdiction = "United States"
+provenance = "The complete registered Corpus Thomisticum delivery for chapter 1 was retrieved again on 26 December 2026. Its byte count and SHA-256 match the parent artifact. Chapter 1, lecture 9 occupies the paragraph at anchor 87427 on physical line 113."
+derived_from = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-02-corpus-thomisticum.chapter-1-cbd03990"
+transformation = "Extract the body of the paragraph at anchor 87427 after the section label. Remove italic tags, decode character references and insert line breaks at divisions of the exposition. Retain the wording, punctuation and references."
+notes = "One complete lecture checked against the Latin electronic witness. No collation with the Turin printing is claimed."
+retrieved = "2026-12-26"
+sha256 = "aaeeadb5237b6d6d77f4cce0eb9d26a3cd4a93f7c002858062d12c88dc8e1c6d"
+byte_size = 6539
+indexable = true
+path = "src/sources/works/thomas-aquinas/super-evangelium-ioannis-lectura/editions/2026-12-02-corpus-thomisticum/artifacts/john-1-lectio-9-aaeeadb5/source.txt"
+encoding = "utf-8"

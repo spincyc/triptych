@@ -701,7 +701,14 @@ def report(root=_catena.ROOT, *, book=None, work=None):
         members = [r for r in selected if token in r["books"]]
         if work and not members:
             continue
+        spans = []
+        for member in members:
+            for pid in member["books"][token].get("admitted_passages", []):
+                edge = edges[pid]
+                spans.append((edge["work_id"], [e for e in _catena.fragment_extents(edge) if e.token == token]))
+        _, counts = _catena_audit.book_coverage(root, b, spans)
         books.append({"token": token, "name": b["name"], "testament": b["testament"],
+                      "verses_by_work_count": counts,
                       "queue_entries": len(members), "registered_works": sum(bool(r["work_id"]) for r in members),
                       "admitted_passages": sum(len(r["books"][token].get("admitted_passages", [])) for r in members),
                       "scope": dict(Counter(r["scope"] for r in members)),
@@ -749,6 +756,8 @@ def collection_register(root, payload, output):
 
     lines = [
         "# Catena collection by book", "",
+        "[Verse counts by number of works](#verse-counts-by-number-of-works) · "
+        "[Old Testament](#old-testament) · [New Testament](#new-testament)", "",
         f"Dated catalogue searches cover {len(searches)} of {len(books)} books. Each link gives the sources searched, "
         "the prior queue, the identities reviewed and the limits of that search.", "",
         "The queue includes distinct works and unresolved bibliographic identities. Pending standing means that the "
@@ -759,6 +768,28 @@ def collection_register(root, payload, output):
         "Use `tools/tpt commentary-work-index queue --book Gen` with the token shown in the table to read the "
         "work-level evidence, outstanding acquisition actions and recorded translation limits.", "",
     ]
+    lines.extend([
+        "## Verse counts by number of works", "",
+        "Read the **one work** column to find where a second commentary would help the most. "
+        "Each printed Clementine verse counts once. Multiple excerpts and translations of the same work "
+        "count as one work. A passage may cover a verse as part of a wider argument. "
+        "The counts measure the reach of the recorded passages. The depth of explanation varies.", "",
+        "| Book | Verses | No work | One work | Two works | Three or more |",
+        "| --- | ---: | ---: | ---: | ---: | ---: |",
+    ])
+    totals = Counter()
+    def verse_row(name, counts):
+        total = sum(counts.values())
+        zero, one, two = (counts.get(str(n), 0) for n in range(3))
+        return f"| {name} | {total} | {zero} | {one} | {two} | {total - zero - one - two} |"
+    def priority(b):
+        counts = b["verses_by_work_count"]
+        return tuple(-counts.get(str(n), 0) for n in range(3))
+    for item in sorted(books.values(), key=priority):
+        counts = item["verses_by_work_count"]
+        lines.append(verse_row(item["name"], counts))
+        totals.update(counts)
+    lines.extend([verse_row("**All books**", totals), ""])
     for testament, title in (("old", "Old Testament"), ("new", "New Testament")):
         lines.extend([f"## {title}", "",
                       "| Book | Catalogue search | Queued | Eligible | Pending standing | Excluded | Verified original | Verified English | Fragments |",

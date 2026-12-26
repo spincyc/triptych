@@ -131,6 +131,14 @@ records retain their separate authority. The audit's `indexed` classification
 means membership in Catena's scripture edge, not a source-library evidence
 state or a new verification event.
 
+To choose the next passage for research, read `verses_by_work_count` in the
+audit totals or a book row. The key `"1"` counts verses linked to one distinct
+commentary work. Each chapter’s `works_per_verse` gives the count at each
+printed Clementine verse. Translations, overlapping ranges and multiple
+excerpts from the same work count once. Look first for a second or third
+work where the surviving evidence permits. A link can include a verse in
+a broader reading without explaining that verse individually.
+
 `make check-catena-accounting` runs the audit without writing a report and is
 part of `make check-sources`. A newly inspected eligible passage with explicit
 text must have either its reviewed Scripture edge or a current applicability

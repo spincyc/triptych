@@ -100,13 +100,17 @@ class TestCollectionRegister(unittest.TestCase):
             path.write_text(json.dumps(audit))
             verified = {"state": "all-units-and-edges-verified", "role": "original-english"}
             books = [{"token": t, "testament": "old", "name": name, "queue_entries": 2,
-                      "scope": {"eligible": 1, "unreviewed": 1}, "admitted_passages": 3}
+                      "scope": {"eligible": 1, "unreviewed": 1}, "admitted_passages": 3,
+                      "verses_by_work_count": {"1": 1, "2": 2, "4": 3} if t == "Gen" else {"0": 2, "1": 4}}
                      for t, name in (("Gen", "Genesis"), ("Ex", "Exodus"))]
             payload = {"books": books, "works": [{"books": {"Gen": {}, "Ex": {}}, "expressions": [
                 verified, dict(verified, role="english-translation"), dict(verified, state="pending")]}]}
             output = root / "docs" / "catena-collection.md"
             rendered = queue.collection_register(root, payload, output)
             self.assertIn("cover 1 of 2 books", rendered)
+            self.assertIn("| **All books** | 12 | 2 | 5 | 2 | 3 |", rendered)
+            self.assertLess(rendered.index("| Exodus | 6 | 2 | 4 | 0 | 0 |"),
+                            rendered.index("| Genesis | 6 | 0 | 1 | 2 | 3 |"))
             self.assertIn("[2026-12-03](../src/sources/commentary/acquisitions/book-search.json)", rendered)
             self.assertIn("| Exodus (`Ex`) | Pending | 2 | 1 | 1 | 0 | 1 | 1 | 3 |", rendered)
             audit["queue_review"]["rows"] = [{"key": "one"}, {"key": "one"}]

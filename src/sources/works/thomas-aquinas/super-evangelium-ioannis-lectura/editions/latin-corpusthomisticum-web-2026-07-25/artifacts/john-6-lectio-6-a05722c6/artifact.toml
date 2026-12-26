@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.latin-corpusthomisticum-web-2026-07-25.john-6-lectio-6-a05722c6"
+edition_id = "edition.thomas-aquinas.super-evangelium-ioannis-lectura.latin-corpusthomisticum-web-2026-07-25"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+artifact_type = "checked-transcription"
+rights_status = "public-domain"
+rights_basis = "Only the medieval Latin of this lecture is reproduced. The website’s navigation, electronic apparatus and markup are excluded, as in the checked selections from chapter 20 of this edition."
+rights_jurisdiction = "United States"
+provenance = "The registered Corpus Thomisticum chapter 6 delivery was retrieved in full and matched in size and SHA-256 on 26 December 2026. The paragraph under anchor 87463 on physical line 96 stands between lectures 5 and 7."
+derived_from = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.latin-corpusthomisticum-web-2026-07-25.corpusthomisticum-cih06-f285f01e"
+transformation = "Extract the paragraph following the section label in the HTML for lecture 6. Remove tags, decode character references and separate the opening division and five successive explanations with line breaks. Preserve the words, punctuation and references."
+notes = "Checked against the electronic text. Its reference infra LI, 26 is retained as given."
+retrieved = "2026-12-26"
+sha256 = "a05722c6781c03c46adb0be2e05e0601e147bbd5ef4dedd0cb2a3ac5ae3cdffe"
+byte_size = 12805
+indexable = true
+path = "src/sources/works/thomas-aquinas/super-evangelium-ioannis-lectura/editions/latin-corpusthomisticum-web-2026-07-25/artifacts/john-6-lectio-6-a05722c6/source.txt"
+encoding = "utf-8"

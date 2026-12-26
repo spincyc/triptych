@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-26-corpus-thomisticum.john-12-supper-cabf2475"
+edition_id = "edition.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-26-corpus-thomisticum"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This selection contains Aquinas’s medieval Latin alone. It excludes the electronic edition’s markup, navigation and editorial apparatus."
+rights_jurisdiction = "United States"
+provenance = "Super Ioannem, chapter 12, lecture 1, anchor 87497, physical line 82 of the registered HTML. The complete file matched its recorded size and SHA-256 on 26 December 2026."
+derived_from = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-26-corpus-thomisticum.chapter-12-db7f1020"
+transformation = "Decode ISO-8859-1, remove tags from the lecture body and decode character references. Transcribe from “Deinde cum dicit fecerunt autem ei coenam ibi” up to but excluding “Deinde ponuntur tres personae”. Preserve punctuation, trim surrounding whitespace and end the line with LF."
+retrieved = "2026-12-26"
+sha256 = "cabf247563892d84190c8ce33025aaf4bff4cb13b6f4bcc50507192efeaef93c"
+byte_size = 513
+indexable = true
+path = "src/sources/works/thomas-aquinas/super-evangelium-ioannis-lectura/editions/2026-12-26-corpus-thomisticum/artifacts/john-12-supper-cabf2475/source.txt"
+encoding = "utf-8"

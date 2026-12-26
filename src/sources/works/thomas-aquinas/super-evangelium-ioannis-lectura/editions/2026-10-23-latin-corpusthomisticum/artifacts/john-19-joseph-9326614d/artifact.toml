@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.latin-corpusthomisticum-web-2026-10-23.john-19-joseph-9326614d"
+edition_id = "edition.thomas-aquinas.super-evangelium-ioannis-lectura.latin-corpusthomisticum-web-2026-10-23"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This selection contains Aquinas’s medieval Latin alone. It excludes the electronic edition’s markup, navigation and editorial apparatus."
+rights_jurisdiction = "United States"
+provenance = "Super Ioannem, chapter 19, lecture 6, anchor 87551, physical line 120 of the registered HTML. The complete file matched its recorded size and SHA-256 on 26 December 2026."
+derived_from = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.latin-corpusthomisticum-web-2026-10-23.cih18-html-ed660055"
+transformation = "Decode ISO-8859-1, remove tags from the lecture body and decode character references. Transcribe from “Dicit ergo post haec, scilicet passionem” up to but excluding “Quantum ad secundum dicit venit ergo”. Preserve punctuation, trim surrounding whitespace and end the line with LF."
+retrieved = "2026-12-26"
+sha256 = "9326614d0b8101abc6ce6d5d78e6e64d4103c5363014aac85a15f20f86387cf4"
+byte_size = 910
+indexable = true
+path = "src/sources/works/thomas-aquinas/super-evangelium-ioannis-lectura/editions/2026-10-23-latin-corpusthomisticum/artifacts/john-19-joseph-9326614d/source.txt"
+encoding = "utf-8"

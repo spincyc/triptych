@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.latin-corpusthomisticum-web-2026-10-23.john-18-lectio-6-9da7b0f8"
+edition_id = "edition.thomas-aquinas.super-evangelium-ioannis-lectura.latin-corpusthomisticum-web-2026-10-23"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The selection reproduces only the medieval Latin lecture. It excludes the modern electronic presentation, apparatus, section labels and markup."
+rights_jurisdiction = "United States"
+provenance = "The complete registered Corpus Thomisticum delivery for chapters 18–19 was retrieved again on 26 December 2026. Its byte count and SHA-256 match the parent artifact. Chapter 18, lecture 6 occupies the paragraph at anchor 87545 on physical line 100."
+derived_from = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.latin-corpusthomisticum-web-2026-10-23.cih18-html-ed660055"
+transformation = "Extract the body of the paragraph at anchor 87545 after the section label. Remove italic tags, decode character references and insert line breaks at divisions of the exposition. Retain the wording, punctuation and references."
+notes = "One complete lecture checked against the Latin electronic witness. No collation with the Turin printing is claimed."
+retrieved = "2026-12-26"
+sha256 = "9da7b0f8dd7d54b164b13dc955a4d7626b04a8eeda96b69ead593a1fed891258"
+byte_size = 15738
+indexable = true
+path = "src/sources/works/thomas-aquinas/super-evangelium-ioannis-lectura/editions/2026-10-23-latin-corpusthomisticum/artifacts/john-18-lectio-6-9da7b0f8/source.txt"
+encoding = "utf-8"

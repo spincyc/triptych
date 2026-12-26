@@ -992,8 +992,9 @@ basis = "The same segment's context: 'excludes the following On the Gift of Pers
 author = "Augustine of Hippo"
 title = "De gratia et libero arbitrio"
 work_id = "work.augustine.de-gratia-et-libero-arbitrio"
-locator = "in this volume, as its own English edition records"
-basis = "edition.augustine.de-gratia-et-libero-arbitrio.english-npnf1-5-new-advent-web-2026-09-05."
+locator = "CCEL NPNF1-5, lines 43797–46235"
+whole = true
+basis = "The title, all 46 chapters, the concluding prayer and notes precede On Rebuke and Grace in segment.augustine.de-gratia-et-libero-arbitrio.ccel-web-2026-09-17.complete-work."
 
 [[containers.constituents]]
 author = "Augustine of Hippo"
@@ -66716,8 +66717,8 @@ basis = "The checked Oxford readings preserve excerpts of Ambrose II.26, II.41 a
 author = "Bede the Venerable"
 title = "In Lucae evangelium expositio"
 work_id = "work.bede.in-lucae-evangelium-expositio"
-locator = "Luke 2:7, selected quotations"
-basis = "The excerpts on swaddling, the manger and the inn preserve successive portions of Bede’s Latin exegesis."
+locator = "Luke 2:7 and 22:18–20, selected quotations"
+basis = "The excerpts on swaddling, the manger and the inn preserve successive portions of Bede’s Latin exegesis. In part II the comments marked Bede on the Paschal meal, the bread and the cup (text-fd4db8a0, lines 4294, 4296, 4299, 4305, 4309 and 4311) correspond to selections from In Lucam VI, PL 92, 596A–597C."
 
 [[containers.constituents]]
 author = "Gregory the Great"
@@ -70194,3 +70195,37 @@ work_id = "work.sedulius.carmen-paschale"
 locator = "Physical lines 3703-13111: the heading SEDVLII PASCHALIS CARMINIS at line 3703, PRAEFATIO, LIBER PRIMVS at 3836, LIBER SECVNDVS at 5727 (printed p. 44), to the line before HYMNVS I at 13112; what stands between book II's end and that line was not surveyed. Book II, lines 63-69, at physical lines 5992-6050 (printed pp. 48-49)."
 extent_unresolved = "Only the opening heading, book II's boundaries and the line before HYMNVS I were read; the close of book V was not checked, so the record does not assert that the poem is printed whole here."
 basis = "Headings read in the text layer on 2026-12-16 at the lines named in the locator; book II was read from its heading to line 300, Ora lupi uitaque frui per pascua Christi (line 7101)."
+
+[[containers]]
+id = "work.albert-the-great.opera-omnia-volume-18"
+manifest_sha256 = "b27c1b13de1eefb5286fe27b365c8451b70945d10c1b4f24191a8c8e4dd903bd"
+status = "resolved"
+basis = "The half-title verso (PDF p. 6) lists all four constituents. The page spans agree with the Borgnet XVIII entry at https://www.arts.uwaterloo.ca/~albertus/Downloading.html."
+
+[[containers.constituents]]
+author = "Albert the Great"
+title = "Liber de muliere forti"
+locator = "pp. 1–242"
+basis = "First title on the contents leaf, followed on p. 243 by the commentary on Lamentations."
+
+[[containers.constituents]]
+author = "Albert the Great"
+title = "Postilla super Threnos"
+locator = "pp. 243–353"
+basis = "Borgnet XVIII, pp. 243–353. The index on p. 353 lists chapters I–V and names the Oratio Jeremiæ on p. 328."
+work_id = "work.albert-the-great.super-threnos"
+scripture = ["Lamentations 1:1-5:22"]
+
+[[containers.constituents]]
+author = "Albert the Great"
+title = "Commentarii in Baruch"
+locator = "pp. 355–445"
+basis = "Borgnet XVIII, pp. 355–445. The index on p. 445 lists chapters I–VI and names the Epistola Jeremiæ on p. 409."
+work_id = "work.albert-the-great.super-baruch"
+scripture = ["Baruch 1:1-6:72"]
+
+[[containers.constituents]]
+author = "Albert the Great"
+title = "Commentarii in Danielem"
+locator = "pp. 447–653"
+basis = "Fourth title on the contents leaf, following the Baruch index on p. 445."

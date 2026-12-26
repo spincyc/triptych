@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.albert-the-great.opera-omnia-volume-18.1893-borgnet.bar-6-1-68-bd2bd539"
+edition_id = "edition.albert-the-great.opera-omnia-volume-18.1893-borgnet"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The Latin works were printed in Paris in 1893, before 1931, and are in the public domain in the United States. The University of Waterloo also identifies Borgnet’s printing as freely redistributable at https://www.arts.uwaterloo.ca/~albertus/Downloading.html. The plain transcription reproduces historical wording alone."
+rights_jurisdiction = "United States"
+provenance = "Collated on 26 December 2026 against artifact.albert-the-great.opera-omnia-volume-18.1893-borgnet.toronto-bd523cd8, PDF pp. 421–439. The scan governs where the parallel OCR misreads words or interleaves columns."
+retrieved = "2026-12-26"
+sha256 = "bd2bd5394637b7e1d6ac8b24cda42c21ff9530b2b5515a505b57635a4d15809c"
+byte_size = 63165
+derived_from = "artifact.albert-the-great.opera-omnia-volume-18.1893-borgnet.toronto-bd523cd8"
+transformation = "Transcribe the commentary in column order with a line for each paragraph. Join line-end divisions and normalize spacing, displaying small capitals in uppercase and verse signs as ℣. Omit headings, sidenotes, marginal numbering, redundant quotation marks at line starts, reference marks and footnotes. Retain the printed wording and references, including apparent errors."
+path = "src/sources/works/albert-the-great/opera-omnia-volume-18/editions/1893-borgnet/artifacts/bar-6-1-68-bd2bd539/readings.txt"
+encoding = "utf-8"
+indexable = true
+notes = "The chapter division on printed p. 413a occupies the first three lines. The explanations of Baruch 6:1–68 follow. The biblical text preceding the commentary is omitted. The final four explanations are in the closing sections transcription."

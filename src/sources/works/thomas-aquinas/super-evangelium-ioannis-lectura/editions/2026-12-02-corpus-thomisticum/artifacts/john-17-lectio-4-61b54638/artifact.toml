@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-02-corpus-thomisticum.john-17-lectio-4-61b54638"
+edition_id = "edition.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-02-corpus-thomisticum"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The selection reproduces only the medieval Latin lecture. It excludes the modern electronic presentation, apparatus, section labels and markup."
+rights_jurisdiction = "United States"
+provenance = "The complete registered Corpus Thomisticum delivery for chapters 13–17 was retrieved again on 26 December 2026. Its byte count and SHA-256 match the parent artifact. Chapter 17, lecture 4 occupies the paragraph at anchor 87537 on physical line 208."
+derived_from = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-02-corpus-thomisticum.chapters-13-17-74f9d4a6"
+transformation = "Extract the body of the paragraph at anchor 87537 after the section label. Remove italic tags, decode character references and insert line breaks at divisions of the exposition. Retain the wording, punctuation and references."
+notes = "One complete lecture checked against the Latin electronic witness. No collation with the Turin printing is claimed."
+retrieved = "2026-12-26"
+sha256 = "61b54638d260e86bc7e37aaa89b30e49c844757dc8dbec95c6aa86ad98207115"
+byte_size = 3747
+indexable = true
+path = "src/sources/works/thomas-aquinas/super-evangelium-ioannis-lectura/editions/2026-12-02-corpus-thomisticum/artifacts/john-17-lectio-4-61b54638/source.txt"
+encoding = "utf-8"

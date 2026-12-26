@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-15-corpus-thomisticum.john-2-lectio-1-79df5eb2"
+edition_id = "edition.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-15-corpus-thomisticum"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The selection reproduces only the medieval Latin lecture. It excludes the modern electronic presentation, apparatus, section labels and markup."
+rights_jurisdiction = "United States"
+provenance = "The complete registered Corpus Thomisticum delivery for chapter 2 was retrieved again on 26 December 2026. Its byte count and SHA-256 match the parent artifact. Chapter 2, lecture 1 occupies the paragraph at anchor 87435 on physical line 76."
+derived_from = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-15-corpus-thomisticum.chapter-2-f0cb0f77"
+transformation = "Extract the body of the paragraph at anchor 87435 after the section label. Remove italic tags, decode character references and insert line breaks at divisions of the exposition. Retain the wording, punctuation and references."
+notes = "One complete lecture checked against the Latin electronic witness. No collation with the Turin printing is claimed."
+retrieved = "2026-12-26"
+sha256 = "79df5eb2c548c1d629d27954723004c62b8d8012053403efff597990562f457d"
+byte_size = 25441
+indexable = true
+path = "src/sources/works/thomas-aquinas/super-evangelium-ioannis-lectura/editions/2026-12-15-corpus-thomisticum/artifacts/john-2-lectio-1-79df5eb2/source.txt"
+encoding = "utf-8"

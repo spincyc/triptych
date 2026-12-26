@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.latin-corpusthomisticum-web-2026-07-25.john-21-peter-fbc3e6e4"
+edition_id = "edition.thomas-aquinas.super-evangelium-ioannis-lectura.latin-corpusthomisticum-web-2026-07-25"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This selection contains Aquinas’s medieval Latin alone. It excludes the electronic edition’s markup, navigation and editorial apparatus."
+rights_jurisdiction = "United States"
+provenance = "Super Ioannem, chapter 21, lecture 4, anchor 87561, physical line 113 of the registered HTML. The complete file matched its recorded size and SHA-256 on 26 December 2026."
+derived_from = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.latin-corpusthomisticum-web-2026-07-25.corpusthomisticum-cih20-689e7cd9"
+transformation = "Decode ISO-8859-1, remove tags from the lecture body and decode character references. Transcribe from “Supra commisit dominus Petro pastorale officium” up to but excluding “Conditio autem Petri praeterita fuit”. Preserve punctuation, trim surrounding whitespace and end the line with LF."
+retrieved = "2026-12-26"
+sha256 = "fbc3e6e47984ef7e8d45f60c8b7cb90ec872a0cee77f980aec5f816a7e30a756"
+byte_size = 593
+indexable = true
+path = "src/sources/works/thomas-aquinas/super-evangelium-ioannis-lectura/editions/latin-corpusthomisticum-web-2026-07-25/artifacts/john-21-peter-fbc3e6e4/source.txt"
+encoding = "utf-8"

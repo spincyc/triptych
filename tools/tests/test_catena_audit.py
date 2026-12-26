@@ -18,6 +18,19 @@ from _commentary import chapter_loci, key_extents, overlapping_keys
 
 
 class ReferenceExtentTests(unittest.TestCase):
+    def test_verse_depth_counts_works_across_languages_and_overlapping_extents(self):
+        whole = _catena.Extent("Gen", 1, 8, 2, 4)
+        part = _catena.Extent("Gen", 2, 2, 2, 4)
+        rows = [
+            ("a", [whole, part]),
+            ("a", [whole]),
+            ("b", [part]),
+        ]
+        chapter = audit.chapter_coverage(2, [1, 2, 4, 5], rows)
+        self.assertEqual(chapter["fragments"], 3)
+        self.assertEqual(chapter["verses_with_fragments"], 3)
+        self.assertEqual(chapter["works_per_verse"], {"1": 1, "2": 2, "4": 2, "5": 0})
+
     def test_intermediate_chapters_are_discovered(self):
         self.assertEqual(chapter_loci("Genesis 1:20-4:3"),
                          ["Genesis 1", "Genesis 2", "Genesis 3", "Genesis 4"])
@@ -194,6 +207,8 @@ class HeldCorpusAuditTests(unittest.TestCase):
         self.assertEqual(first["totals"]["passages_by_index_state"],
                          {"indexed": 1, "parallel": 1, "unindexed": 1})
         self.assertEqual(first["totals"]["verses_with_fragments"], 15)
+        self.assertEqual(first["totals"]["verses_by_work_count"], {"0": 15, "1": 15})
+        self.assertEqual(first["books"][0]["verses_by_work_count"], {"0": 15, "1": 15})
         mapped = next(row for row in first["passages"] if row["passage_id"] == "mapped")
         self.assertEqual(mapped["owning_work_id"], "container")
         self.assertEqual(mapped["commentator_work_id"], "w")

@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-02-corpus-thomisticum.john-13-lectio-7-38468a81"
+edition_id = "edition.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-02-corpus-thomisticum"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The selection reproduces only the medieval Latin lecture. It excludes the modern electronic presentation, apparatus, section labels and markup."
+rights_jurisdiction = "United States"
+provenance = "The complete registered Corpus Thomisticum delivery for chapters 13–17 was retrieved again on 26 December 2026. Its byte count and SHA-256 match the parent artifact. Chapter 13, lecture 7 occupies the paragraph at anchor 87511 on physical line 126."
+derived_from = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-02-corpus-thomisticum.chapters-13-17-74f9d4a6"
+transformation = "Extract the body of the paragraph at anchor 87511 after the section label. Remove italic tags, decode character references and insert line breaks at divisions of the exposition. Retain the wording, punctuation and references."
+notes = "One complete lecture checked against the Latin electronic witness. No collation with the Turin printing is claimed."
+retrieved = "2026-12-26"
+sha256 = "38468a81a8af3830792289c9f8c2d888b53d5bb66d63fed7ead974d192feacd8"
+byte_size = 9994
+indexable = true
+path = "src/sources/works/thomas-aquinas/super-evangelium-ioannis-lectura/editions/2026-12-02-corpus-thomisticum/artifacts/john-13-lectio-7-38468a81/source.txt"
+encoding = "utf-8"

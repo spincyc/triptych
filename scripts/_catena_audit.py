@@ -165,6 +165,42 @@ def is_current(payload: dict[str, Any], path: Path) -> bool:
         return all(handle.read(len(piece)) == piece for piece in _rendered(payload)) and not handle.read(1)
 
 
+def chapter_coverage(chapter: int, verses: list[int], selected: list) -> dict:
+    """A translation or another passage from the same work adds no second work."""
+    works = {v: set() for v in verses}
+    fragments = 0
+    for work_id, extents in selected:
+        spans = [e for e in extents if e.touches(chapter)]
+        if not spans:
+            continue
+        fragments += 1
+        for extent in spans:
+            for verse in verses:
+                if extent.start <= (chapter, verse) <= extent.end:
+                    works[verse].add(work_id)
+    return {"chapter": chapter, "verses": len(verses), "fragments": fragments,
+            "verses_with_fragments": sum(bool(ids) for ids in works.values()),
+            "works_per_verse": {str(v): len(ids) for v, ids in works.items()}}
+
+
+def book_coverage(root: Path, book: dict, selected: list, errors: list[str] | None = None):
+    """Count extents for one book against the printed verse keys, including gaps."""
+    token = book["token"]
+    chapter_rows = []
+    for chapter in range(1, book["last_chapter"] + 1):
+        path = root / _catena.BIBLES_RELATIVE / _catena.CANONICAL_BIBLE / "chapters" / token / f"{chapter}.json"
+        try:
+            verses = sorted(int(key) for key in json.loads(path.read_text())["verses"])
+        except (OSError, ValueError, KeyError) as error:
+            if errors is None:
+                raise
+            errors.append(f"{path.relative_to(root)}: cannot enumerate verses ({type(error).__name__})")
+            verses = []
+        chapter_rows.append(chapter_coverage(chapter, verses, selected))
+    counts = Counter(n for row in chapter_rows for n in row["works_per_verse"].values())
+    return chapter_rows, {str(n): counts[n] for n in sorted(counts)}
+
+
 def report(root: Path = _catena.ROOT) -> dict[str, Any]:
     root = root.resolve()
     manifests, kinds, errors = inventory(root)
@@ -328,24 +364,17 @@ def report(root: Path = _catena.ROOT) -> dict[str, Any]:
     for book in _catena.canon(root):
         token = book["token"]
         selected = indexed_books.get(token, [])
-        chapter_rows = []
-        for chapter in range(1, book["last_chapter"] + 1):
-            path = root / _catena.BIBLES_RELATIVE / _catena.CANONICAL_BIBLE / "chapters" / token / f"{chapter}.json"
-            try:
-                verses = sorted(int(key) for key in json.loads(path.read_text())["verses"])
-            except (OSError, ValueError, KeyError) as error:
-                errors.append(f"{path.relative_to(root)}: cannot enumerate verses ({type(error).__name__})")
-                verses = []
-            touched = [extents for _, extents in selected if any(e.touches(chapter) for e in extents)]
-            spans = [e for extents in touched for e in extents if e.touches(chapter)]
-            covered = [verse for verse in verses if any(
-                e.start <= (chapter, verse) <= e.end for e in spans)]
-            chapter_rows.append({"chapter": chapter, "verses": len(verses),
-                                 "verses_with_fragments": len(covered), "fragments": len(touched)})
+        spans = [(row["commentator_work_id"], extents) for row, extents in selected]
+        chapter_rows, counts = book_coverage(root, book, spans, errors)
         books.append({"token": token, "name": book["name"], "fragments": len(selected),
+                      "verses_by_work_count": counts,
                       "languages": dict(sorted(Counter(row["language"] for row, _ in selected).items())),
                       "chapters": chapter_rows})
+    distribution = Counter()
+    for book in books:
+        distribution.update(book["verses_by_work_count"])
     totals = {
+        "verses_by_work_count": dict(sorted(distribution.items(), key=lambda item: int(item[0]))),
         "manifests": len(manifests),
         "records_by_type": dict(sorted(Counter(row.get("record_type") if isinstance(row.get("record_type"), str)
                                                else "unreadable-or-malformed" for row in manifests).items())),
@@ -374,6 +403,7 @@ def report(root: Path = _catena.ROOT) -> dict[str, Any]:
             "edges": _catena.EDGES_RELATIVE.as_posix(),
             "native_edges": _septuagint.NATIVE_FRAGMENTS.as_posix(),
             "scope": "All registrations and languages; biblical coverage counts only eligible typed fragments.",
+            "works_per_verse": "Count distinct commentary work IDs whose admitted extents include each printed Clementine verse. A range can cover a verse without discussing it separately.",
             "unindexed_means": "No canonical fragment edge; biblical applicability is unestablished unless separately reviewed. This is not proof of a missing commentary or of no Scripture relevance.",
             "gates_mean": "Recorded impediments, not a complete admission checklist or a new verification event.",
             "container_scope": "For unmapped anthology passages, scope describes the owning registration, not an inferred constituent author.",
