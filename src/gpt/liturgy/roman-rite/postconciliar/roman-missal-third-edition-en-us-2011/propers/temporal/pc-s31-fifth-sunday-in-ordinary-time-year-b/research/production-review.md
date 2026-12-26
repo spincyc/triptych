@@ -348,3 +348,7 @@ and identities, integrate and check the shared catalog and inventories,
 run reader discovery and the individual web conversion check, validate
 all thirteen browser-data families, refresh the scoped release bindings
 and run the terminal gates. This installation made no deployment.
+
+## December revision, 2026-12-26
+
+The separate review of this revision is in `workflows/reviews/gpt-winter-handbooks-2026-12-26/guides/p31en.md`.

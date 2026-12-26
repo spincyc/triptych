@@ -112,3 +112,7 @@ La revisión independiente del estudio en pantalla pasó en la iteración 0. Inc
 | `homily.tex` | `8d7198c47d1bf366f7acfdb265802c350c2801658b5053b45d12e38a564c5efa` |
 
 Se registraron las tres decisiones locales de distribución `alpha` bajo `perpetual-public-repository-2026`. En ambas vistas previas de `es/library/novus-ordo-liturgy.md` coinciden el marcador del estudio y los enlaces de GPT para el año B. Al entregar estos registros a la coordinación quedan pendientes la integración y la comprobación del catálogo definitivo, la validación completa de las fuentes y sus dependencias, la comprobación de los lectores con `web-edition check --leaf`, los inventarios, las trece familias de datos del navegador, la actualización de las autorizaciones para este grupo y las pruebas finales de publicación.
+
+## Revisión de diciembre, 2026-12-26
+
+El dictamen de esta revisión se conserva en `workflows/reviews/gpt-winter-handbooks-2026-12-26/guides/p31es.md`.
