@@ -73,3 +73,7 @@ All 35 packet hashes and 34 preceding result hashes matched the run record at in
 The local alpha decisions for `18-septuagesima`, `18-septuagesima-synthesis` and `18-septuagesima-homily` under `release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/` use `perpetual-public-repository-2026`. Each reader recipe selected its own entrypoint. Both previews of `library/traditional-latin-mass.md` placed Full Study Guide, Synthesis and Homily in the ChatGPT cell of row 18 with one canonical marker.
 
 At handoff, coordinated checks remained pending for review closure, final catalog integration, discovery and conversion of the three readers together, document and source inventories, all thirteen browser data families, scoped release bindings and terminal gates. This step included no print export or deployment. The draft pagination issue above remains open for print.
+
+## December revision, 2026-12-26
+
+The separate review of this revision is in `workflows/reviews/gpt-winter-handbooks-2026-12-26/guides/t18en.md`.
