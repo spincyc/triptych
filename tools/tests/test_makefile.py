@@ -453,6 +453,16 @@ printf 'test PDF for %s\\n' "$job_name" > "$output_directory/$job_name.pdf"
         self.assertEqual(self.lines(self.latex_log), [])
         self.assertEqual(len(self.lines(self.check_log)), 3)  # global + two sources
 
+    def test_mass_ordinary_checks_seating_after_both_browser_products(self) -> None:
+        self.environment.pop("TRIPTYCH_BROWSER_DATA_PREPARED", None)
+        (self.root / "tools/mass-ordinary").write_text(
+            "#!/bin/sh\n"
+            'test "$1" = check && test -f data/.stamps/ordinary.stamp && '
+            "test -f data/.stamps/propers.stamp\n",
+            encoding="utf-8",
+        )
+        self.run_make("-j4", "BROWSER_DATA_DIR=data", "check-mass-ordinary")
+
     def test_check_sources_invokes_validation_without_building(self) -> None:
         inventory = self.root / "src/sources/inventories/publications-v1.toml"
         inventory.parent.mkdir(parents=True, exist_ok=True)

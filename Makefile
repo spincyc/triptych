@@ -1223,10 +1223,10 @@ check-propers-census:
 	else echo "PyYAML missing; skipping propers-census check"; fi
 
 # The Ordinary of the Mass: validates the two ordo-missae inventories against
-# the artifacts they draw on and against the source library's own rights record,
+# the source artifacts and rights records, checks seating against the Propers,
 # and refuses a browser file that no longer matches. Needs no third-party
 # module, so it is a plain failure and never a skip.
-check-mass-ordinary: | browser-data-ordinary
+check-mass-ordinary: | browser-data-ordinary browser-data-propers
 	@$(PYTHON) tools/tpt mass-ordinary check
 
 # An indexed bible is keyed by the reference strings the calendars actually
