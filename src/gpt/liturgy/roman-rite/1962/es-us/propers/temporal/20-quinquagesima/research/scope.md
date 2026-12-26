@@ -34,9 +34,11 @@ de Pustet de 1862, incluidas las fórmulas comunes. Se aplica el inventario
 de derechos del facsímil y, para las oraciones, las tres entradas
 `quinquagesima` de procedencia del latín. Quedan fuera las imágenes de T y P,
 el diseño, el texto nuevo de las rúbricas y toda versión española protegida de
-un misal. No se redactan oraciones en español. Las indicaciones del Credo y
-el Canon se limitan a su lugar en la celebración. No se ha añadido una
-oración del Ordinario como propio del domingo.
+un misal. No se redactan oraciones en español. La indicación del Canon se
+limita a su lugar en la celebración. Para el comentario del Credo se
+cotejó además el Ordinario de la Misa el 22 de diciembre de 2026
+(T, p. 220, n.º 1029, PDF 301). No se ha añadido una oración del
+Ordinario como propio del domingo.
 
 ### Cotejo bíblico
 

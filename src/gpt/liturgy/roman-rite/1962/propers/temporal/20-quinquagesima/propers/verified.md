@@ -144,7 +144,7 @@ T 55 right, P 51 right, L 215. Ps 77 (78):29–30a. T drops Et, adds Dominus and
 
 Manducaverunt, et saturati sunt nimis, et desiderium eorum attulit eis Dominus: non sunt fraudati a desiderio suo.
 
-L. They did eat, and were filled exceedingly, and the Lord gave them their desire; they were not defrauded of that which they craved.
+L. They did eat, and were filled exceedingly, and the Lord gave them their desire: they were not defrauded of that which they craved.
 
 **D**
 

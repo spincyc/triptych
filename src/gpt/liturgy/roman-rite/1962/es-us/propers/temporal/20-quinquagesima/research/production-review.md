@@ -277,3 +277,7 @@ la conversión actual de los tres lectores, la comparación con el estudio
 inspeccionado, los inventarios, la preparación y comprobación de las
 trece familias de datos web y la actualización de las autorizaciones
 correspondientes antes de la validación final.
+
+## Revisión de diciembre, 2026-12-26
+
+El dictamen de esta revisión se conserva en `workflows/reviews/gpt-winter-handbooks-2026-12-26/guides/t20es.md`.

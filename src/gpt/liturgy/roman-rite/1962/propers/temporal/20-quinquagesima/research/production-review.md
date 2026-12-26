@@ -129,3 +129,7 @@ All 34 packet hashes and 33 prior result hashes agreed with the run record. The 
 The local alpha records under `release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/` cover `20-quinquagesima`, `20-quinquagesima-synthesis` and `20-quinquagesima-homily` under `perpetual-public-repository-2026`. Their reader recipes selected `main.tex`, `synthesis.tex` and `homily.tex` respectively. Both previews of `library/traditional-latin-mass.md` showed one canonical marker and the three links in that order in the ChatGPT cell of row 20.
 
 At handoff the coordinator still had to check the full review closure, final catalog, global discovery and conversion of all three readers, document and source inventories, all thirteen browser data families, scoped release bindings and terminal gates. This installation included no print export or deployment.
+
+## December revision, 2026-12-26
+
+The separate review of this revision is in `workflows/reviews/gpt-winter-handbooks-2026-12-26/guides/t20en.md`.
