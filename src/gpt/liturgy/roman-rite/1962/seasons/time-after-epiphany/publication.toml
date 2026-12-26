@@ -1,0 +1,36 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Time after Epiphany: The Servants Knew"
+pdfsubject = "The 1962 Roman Rite from January 14 through None on the Saturday before Septuagesima, with Scripture, spiritual reading and prayer for each day."
+pdfkeywords = "Epiphany, Cana, Purification, Candlemas, Roman Missal, Divine Office, Septuagesima"
+title-style = "series-detail"
+series-line = "A Triptych Seasonal Handbook"
+title = "Time after Epiphany"
+subtitle = "The Servants Knew"
+title-detail = '''A handbook for the 1962 Roman Rite'''
+body = [
+  "sections/05-to-the-reader",
+  "sections/10-the-servants-knew",
+  "sections/15-six-sundays",
+  "sections/20-prayer-at-home",
+  "sections/25-before-the-second-sunday",
+  "sections/30-at-the-wedding",
+  "sections/35-only-say-the-word",
+  "sections/40-the-sleep-of-christ",
+  "sections/45-the-light-in-the-temple",
+  "sections/50-the-field",
+  "sections/55-the-meal",
+  "sections/60-the-last-saturday",
+]
+apparatus = [
+  "sections/90-the-daily-course",
+  "sections/92-prayers",
+  { source = "sections/95-about", roles = ["scope-appendix"] },
+  { source = "sections/99-references", roles = ["references"] },
+]
