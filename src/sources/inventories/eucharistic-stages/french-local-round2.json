@@ -43,8 +43,8 @@
       "id": "french-local-round2-cambrai",
       "label": "Cambrai diocesan missal",
       "family": "latin",
-      "scope": "The Missale Cameracense of Cambrai 1507, a local Mass book in Latin. Related books of the diocese are kept separate until they have been compared.",
-      "coverage_note": "One printing is known here; the entry for it says how. The whole book was not transcribed, it was not compared with an earlier one, and its use in the diocese is still to be studied."
+      "scope": "The Cambrai missals of 1495/96 and 1507, with a separate account of the manuscript leaves bound into the Liège volume.",
+      "coverage_note": "The printed colophons and selected prayers have been compared. The independent parchment insert cannot be dated by the imprint."
     },
     {
       "id": "french-local-round2-chartres",
@@ -57,8 +57,8 @@
       "id": "french-local-round2-laon",
       "label": "Laon diocesan missal",
       "family": "latin",
-      "scope": "The Missale Laudunense of Laon 1491, a local Mass book in Latin. Related books of the diocese are kept separate until they have been compared.",
-      "coverage_note": "One printing is known here; the entry for it says how. The whole book was not transcribed, it was not compared with an earlier one, and its use in the diocese is still to be studied."
+      "scope": "The Laon missals of 1491, 1702 and 1773 and the letter of 1772.",
+      "coverage_note": "An earlier catalogue record, the bishop’s account of the 1702 edition and the 1773 title and mandate have different evidentiary weight."
     },
     {
       "id": "french-local-round2-reims",
@@ -107,14 +107,14 @@
       "label": "Marmoutier abbey missal",
       "family": "latin",
       "scope": "The printed missal of the Benedictine abbey of Marmoutier near Tours.",
-      "coverage_note": "Only missing evidence is listed: the printing of 1508 is known from a catalogue and was not read."
+      "coverage_note": "The Tours copy is described through its colophon and later repairs. The BnF copy has an indexed Ordinary and Canon."
     },
     {
       "id": "french-local-round2-vendome",
       "label": "Vendôme Trinité abbey missal",
       "family": "latin",
       "scope": "The printed missal of the Benedictine abbey of the Trinity at Vendôme.",
-      "coverage_note": "Only missing evidence is listed: the printing of 1536 is known from a catalogue and was not read."
+      "coverage_note": "A history of local printing describes the monks’ exemplar and the closing letter of 1536."
     },
     {
       "id": "french-local-round2-saint-remi",
@@ -270,10 +270,10 @@
       "title": "Université de Liège, XVA 44, Missale Cameracense, Paris: Johann Higman for Johannes de Campis, February 1495/96 (DONum 2268.1/6923)",
       "url": "https://donum.uliege.be/handle/2268.1/6923",
       "kind": "primary-book",
-      "inspection": "Page images from the DONum viewer (570 images) viewed 2026-10-21: image 2 (manuscript flyleaf with ownership and contents list), image 3 (January calendar), image 566 (printed colophon and manuscript purchase note).",
-      "checked_on": "2026-10-21",
+      "inspection": "Page images from the DONum viewer (570 images) viewed 2026-10-21: image 2 (manuscript flyleaf with ownership and contents list), image 3 (January calendar), image 566 (printed colophon and manuscript purchase note). Rechecked the catalogue description, colophon image 566, and selected images 309–311 and 325–330 of the manuscript insert. Viewer page images are served as separate PDFs. Also inspected the printed Ordinary and Canon, images 291–292, 301–302 and the Mass ending on 308. These precede the parchment insert.",
+      "checked_on": "2026-12-26",
       "status": "inspected",
-      "limitations": "Only some of the images were seen, and the text was not compared. The library's site (DONum) shows the pages one by one in a viewer."
+      "limitations": "The library explicitly describes the 15 parchment leaves between ff. 153 and 154 as an independent manuscript Canon. The catalogue gives 27 February 1495 in brackets. The colophon gives the penultimate day of February 1495."
     },
     {
       "id": "french-local-round2-uzes:gw-m24821",
@@ -404,6 +404,66 @@
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "It speaks of the breviary, not of the missal."
+    },
+    {
+      "id": "french-local-round2:tours-1500-89",
+      "title": "Tours 1500, capitale des arts, exhibition catalogue, no. 89, Missel de Marmoutier",
+      "url": "https://www.bookilluminators.nl/wp-content/uploads/2021/03/Tours_1500_Capitale_des_Arts_cat_dexp_Mu-1.pdf#page=330",
+      "kind": "scholarship",
+      "inspection": "Read catalogue entry 89 on printed p. 331 (PDF 330), including the description of the colophon and later repairs.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The description concerns Tours Rés. 7565. It does not describe the state of every copy."
+    },
+    {
+      "id": "french-local-round2:tachot-2006",
+      "title": "Frédéric Tachot on the printing trade in Vendôme, Bulletin de la Société archéologique du Vendômois (2006), p. 94",
+      "url": "https://www.vendomois.fr/societeArcheologique/ressources/bulletins/Bulletin2006.pdf#page=94",
+      "kind": "scholarship",
+      "inspection": "Read p. 94, right column, distinguishing two works printed by Jehan Rousset and describing the letter at the close of the missal.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The author discusses who prepared the exemplar and where the press may have worked. The letter itself remains to be read."
+    },
+    {
+      "id": "french-local-round2:marmoutier-index",
+      "title": "USUARIUM 5831, Marmoutier missal, BnF Vélins 819",
+      "url": "https://usuarium.elte.hu/book/5831/view",
+      "kind": "institutional-catalogue",
+      "inspection": "Read the bibliographical record and public index of the prayer sections before and after Mass and the Canon.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "Index positions do not supply the wording or establish the completeness of the copy."
+    },
+    {
+      "id": "french-local-round2:vendome-index",
+      "title": "USUARIUM 5834, missal of the Trinity, Vendôme Inc. 6",
+      "url": "https://usuarium.elte.hu/book/5834/view",
+      "kind": "institutional-catalogue",
+      "inspection": "Read the record of the abbey, date, shelfmark and bibliographical identifiers.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "Identification only."
+    },
+    {
+      "id": "french-local-round2-cambrai:lyon-1507",
+      "title": "Missale parvum for Cambrai, 1507, Lyon SJ Inc. 317, Google Books BZIjGYEhNEUC",
+      "url": "https://books.google.com/books?id=BZIjGYEhNEUC&pg=PP9",
+      "kind": "primary-book",
+      "inspection": "Read the title, PP285–287, PP297–300, and colophon PP528. The PP numbers locate individual images in the digitization.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "A small missal. Its title compares it to a larger book without identifying a particular copy of that book."
+    },
+    {
+      "id": "french-local-round2-laon:laon-1773",
+      "title": "Missale ecclesiae Laudunensis, Laon, Jean Calvet, 1773, Google Books hXS-6BIxyw0C",
+      "url": "https://books.google.com/books?id=hXS-6BIxyw0C&pg=PP11",
+      "kind": "primary-book",
+      "inspection": "Read the title PP11 and Rochechouart’s letter PP13–17, especially the history of the previous book, rules on texts and feasts, and final direction for use.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The printed letter dates the prescription. It does not document local compliance or every change of text."
     }
   ],
   "stages": [
@@ -611,16 +671,56 @@
           "source_id": "french-local-round2-cambrai:liege-xva44",
           "locus": "DONum images 3 (January calendar) and 566 (colophon)",
           "claim": "The colophon and calendar were read."
+        },
+        {
+          "source_id": "french-local-round2-cambrai:liege-xva44",
+          "locus": "DONum, Description, Identification de l’exemplaire",
+          "claim": "An independent manuscript Canon on parchment was inserted between ff. 153 and 154. The following manuscript observations apply only to this copy."
+        },
+        {
+          "source_id": "french-local-round2-cambrai:liege-xva44",
+          "locus": "Manuscript insert, images 309–310",
+          "claim": "The Gloria incorporates Marian additions in red. The Creed names the Father and the Son at the procession of the Spirit."
+        },
+        {
+          "source_id": "french-local-round2-cambrai:liege-xva44",
+          "locus": "Manuscript insert, image 311",
+          "claim": "Suscipe sancta Trinitas recalls Passion, Resurrection and Ascension. It names Mary and includes the living and the dead before the preface dialogue."
+        },
+        {
+          "source_id": "french-local-round2-cambrai:liege-xva44",
+          "locus": "Manuscript insert, images 325–327",
+          "claim": "Te igitur marks places for pope, bishop and king. A rubric at the Memento directs the naming of the living. After Communicantes the priest is directed to bow at Hanc igitur."
+        },
+        {
+          "source_id": "french-local-round2-cambrai:liege-xva44",
+          "locus": "Manuscript insert, images 328–330",
+          "claim": "A direction to clean the fingers precedes Qui pridie. After the words over the bread comes the direction to take the cup. The cup is raised before Hec quotienscumque. Extension of the arms precedes Unde et memores."
+        },
+        {
+          "source_id": "french-local-round2-cambrai:liege-xva44",
+          "locus": "Printed ff. 136r–v, images 291–292",
+          "claim": "Four intonations and an unexpanded Gloria precede the Creed with Filioque. Then comes a separate Gloria with red Marian interpolations, continuing on the verso."
+        },
+        {
+          "source_id": "french-local-round2-cambrai:liege-xva44",
+          "locus": "Printed ff. 141r–v, images 301–302",
+          "claim": "The living and dead each have an inclusive clause for all the faithful. The priest is to extend his hands at Hanc igitur and to raise and show the Host. At Unde et memores he extends his arms like a cross."
+        },
+        {
+          "source_id": "french-local-round2-cambrai:liege-xva44",
+          "locus": "Printed image 308, both columns",
+          "claim": "There is already a Mass concerning pregnant women, including the passage on the woman in labour from John 16 and the postcommunion beginning Beatissime. The 1507 advertisement alone cannot date the introduction of this Mass."
         }
       ],
-      "limitations": "The colophon year 1495 is old style (the Paris year then began at Easter), so the penultimate day of February 1495 falls in February 1496 by modern reckoning; GW gives 27/28 February 1495/96. The 1496 bounds express this conversion only, not a period of use. Not compared with the 1507 Lyon-held print, which was unavailable.",
+      "limitations": "The colophon year 1495 is old style (the Paris year then began at Easter), so the penultimate day of February 1495 falls in February 1496 by modern reckoning; GW gives 27/28 February 1495/96. The 1496 bounds express this conversion only, not a period of use. The 15 manuscript leaves have no demonstrated date from the imprint or direction of borrowing relative to 1507. Their contents are recorded separately from the printed matter.",
       "reception": "A manuscript note records purchase by an abbot named Gerard; diocesan use is not dated."
     },
     {
       "id": "french-local-round2-cambrai:book",
       "tradition_id": "french-local-round2-cambrai",
       "label": "1507 Cambrai Missale Cameracense",
-      "date_label": "1507 (printing, from the catalogue)",
+      "date_label": "30 September 1507, colophon",
       "start_year": 1507,
       "end_year": 1507,
       "date_kind": "publication",
@@ -637,16 +737,56 @@
         "western:french-cambrai-usuarium-88"
       ],
       "witness_label": "1507 Cambrai Missale Cameracense",
-      "summary": "The 1507 printed Cambrai-use book is identifiable as a small missal; its form cannot be treated as the entire diocesan ceremonial corpus.",
+      "summary": "Henri Estienne printed this small missal for the use of Cambrai. The title advertises six Masses absent from the larger missal. The book supplies two forms of the Gloria and directions for showing the Host and chalice.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "french-local-round2-cambrai:source",
           "locus": "Book 88 identity lines 11–21; contents pp. 9–31, 135–166, 285–305 and 457–528",
           "claim": "The title specifies a small missal for Cambrai church use; the index locates calendar, Mass cycles, Ordinary, prefaces, Canon and colophon."
+        },
+        {
+          "source_id": "french-local-round2-cambrai:lyon-1507",
+          "locus": "PP9 and PP528",
+          "claim": "The six additions concern the Compassion of Mary, pregnant women, Roch, Claude, Sebastian and Anthony. The closing leaf gives Henri Estienne and the last day of September 1507."
+        },
+        {
+          "source_id": "french-local-round2-cambrai:lyon-1507",
+          "locus": "PP285, f. 131r",
+          "claim": "Introibo is assigned to entry into choir. Aufer a nobis follows. The deacon’s blessing for the Gospel invokes heart and lips. Two prayers for washing the hands after the offertory are given."
+        },
+        {
+          "source_id": "french-local-round2-cambrai:lyon-1507",
+          "locus": "PP286, f. 131v",
+          "claim": "Suscipe sancta Trinitas mentions Passion, Resurrection and Ascension, Mary, the saints and all the faithful living and dead. Veni invisibilis sanctificator and the invitation to pray precede four Gloria intonations."
+        },
+        {
+          "source_id": "french-local-round2-cambrai:lyon-1507",
+          "locus": "PP287, f. 132r",
+          "claim": "An unexpanded Gloria and the Creed with Filioque precede a separately headed Marian Gloria. Its interpolations are in red. The insert in Liège instead interleaves the additions in the Gloria before the Creed."
+        },
+        {
+          "source_id": "french-local-round2-cambrai:lyon-1507",
+          "locus": "PP297–298, ff. 137r–v",
+          "claim": "Te igitur includes the king as well as pope and bishop. The rubric at Hanc igitur directs extension of the hands. The direction before Qui pridie calls for taking the bread."
+        },
+        {
+          "source_id": "french-local-round2-cambrai:lyon-1507",
+          "locus": "PP298–299, ff. 137v–138r",
+          "claim": "After the words over the bread the priest is to raise and show the Body to the people with great reverence. The chalice is raised before Hec quotienscumque. Once it is replaced, the arms extend in the form of a cross at Unde et memores."
+        },
+        {
+          "source_id": "french-local-round2-cambrai:lyon-1507",
+          "locus": "PP300, f. 138v, left column",
+          "claim": "An N. appears after pacis before the direction to pray mentally for the dead."
+        },
+        {
+          "source_id": "french-local-round2-cambrai:lyon-1507",
+          "locus": "PP528, Mass for pregnant women",
+          "claim": "The Gospel is from John 16. The postcommunion begins Beatissime, as on Liège image 308."
         }
       ],
-      "limitations": "Book size and indexed headings do not show a revision from earlier Cambrai sources or date actual use.",
+      "limitations": "The title does not identify the larger missal with the Liège printing. Differences from its inserted Canon are differences between witnesses. The date of the insert and the first use of the formulas remain unknown.",
       "reception": "The title names the diocese or church for which the book was meant. Whether every church there took it up, and how long it was used, is not established."
     },
     {
@@ -1168,6 +1308,145 @@
       ],
       "limitations": "The two acts were not read. The date of 1873 is given for the breviary; that the missal followed it is likely but not shown.",
       "reception": "Ended the separate Paris books of the seventeenth and eighteenth centuries."
+    },
+    {
+      "id": "french-local-round2:marmoutier-1509",
+      "tradition_id": "french-local-round2-marmoutier",
+      "label": "Marmoutier missal, Mathieu Latheron, Tours",
+      "date_label": "15 February 1508 in the older reckoning, 1509 new style",
+      "start_year": 1509,
+      "end_year": 1509,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Preparation of the printing and the order of selected sections.",
+      "components": [
+        "ordinary",
+        "anaphoras"
+      ],
+      "witness_ids": [
+        "western:french-marmoutier-usuarium-5831"
+      ],
+      "witness_label": "Marmoutier missal, Mathieu Latheron, Tours",
+      "summary": "Latheron’s colophon as reported in the exhibition catalogue describes collation of several manuscripts. The almoner Valentin de Lodieriis led the work with five other officers of the abbey.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "french-local-round2:tours-1500-89",
+          "locus": "No. 89, p. 331, heading and both columns",
+          "claim": "The entry gives both dates, identifies the Tours copy, names the prior, cantor, seneschal, infirmarer and librarian as collaborators and reports later replacement of missing leaves from a paper copy."
+        },
+        {
+          "source_id": "french-local-round2:marmoutier-index",
+          "locus": "Record, index positions 12, 271, 273 and 279",
+          "claim": "The Paris copy is catalogued under 1508. The index locates thanksgiving after Mass, the Ordinary, preparation and Canon."
+        }
+      ],
+      "limitations": "The arms of Mathieu Gautier on f. 49 attest later ownership. His abbacy began in 1512. The arms cannot supply the original mandate. No textual identity between the two copies is assumed.",
+      "reception": "Local implementation remains undated."
+    },
+    {
+      "id": "french-local-round2:vendome-1536",
+      "tradition_id": "french-local-round2-vendome",
+      "label": "Trinity abbey missal, Vendôme, 1536",
+      "date_label": "1536, published missal",
+      "start_year": 1536,
+      "end_year": 1536,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Preparation of the Latin missal by the monks and Jehan Rousset.",
+      "components": [
+        "governance"
+      ],
+      "witness_ids": [
+        "western:french-vendome-trinite-usuarium-5834"
+      ],
+      "witness_label": "Trinity abbey missal, Vendôme, 1536",
+      "summary": "The monks prepared the manuscript model. Rousset dated his closing letter from Tours. Tachot distinguishes this Latin missal from the separate Messe de la Saincte Lerne.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "french-local-round2:tachot-2006",
+          "locus": "P. 94, right column, discussion of Rousset",
+          "claim": "Tachot reports the 1536 missal, the manuscript prepared by the monks and the letter dated from Tours."
+        },
+        {
+          "source_id": "french-local-round2:vendome-index",
+          "locus": "Bibliographical record",
+          "claim": "Vendôme Inc. 6 is identified with Amiet 1705 and USTC 111562."
+        }
+      ],
+      "limitations": "The place from which Rousset dated the letter cannot settle where every sheet was printed. The prayer texts, abbatial mandate and parish or monastic use remain unchecked.",
+      "reception": "Local implementation remains undated."
+    },
+    {
+      "id": "french-local-round2-laon:book-1702",
+      "tradition_id": "french-local-round2-laon",
+      "label": "The Laon missal of 1702",
+      "date_label": "1702, reported in the letter of 1772",
+      "start_year": 1702,
+      "end_year": 1702,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Earlier missal identified retrospectively by the bishop.",
+      "components": [
+        "governance"
+      ],
+      "witness_ids": [],
+      "witness_label": "The Laon missal of 1702",
+      "summary": "Rochechouart reports that many copies of the missal issued in 1702 remained when a new breviary appeared in 1748. He explains the decision to defer a new missal in part by the burden on poorer churches.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "french-local-round2-laon:laon-1773",
+          "locus": "PP15, second paragraph",
+          "claim": "The bishop distinguishes the 1702 missal from the 1748 breviary."
+        }
+      ],
+      "limitations": "An account of the earlier printing. The bishop does not specify an exemplar or date every custom to 1702.",
+      "reception": "Local implementation remains undated."
+    },
+    {
+      "id": "french-local-round2-laon:book-1773",
+      "tradition_id": "french-local-round2-laon",
+      "label": "Missale ecclesiae Laudunensis, Jean Calvet, Laon, 1773",
+      "date_label": "1773 title, mandate dated 21 September 1772",
+      "start_year": 1773,
+      "end_year": 1773,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "The bishop’s account of the revision and prescriptive scope.",
+      "components": [
+        "rubrics",
+        "lectionary",
+        "propers",
+        "calendar",
+        "chant"
+      ],
+      "witness_ids": [
+        "western:french-laon-usuarium-5819"
+      ],
+      "witness_label": "Missale ecclesiae Laudunensis, Jean Calvet, Laon, 1773",
+      "summary": "Cardinal de Rochechouart, with chapter consent, orders those bound to the Laon use to take the revised missal and excludes other books even for Masses outside solemn celebrations.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "french-local-round2-laon:laon-1773",
+          "locus": "PP11 and PP17",
+          "claim": "The title gives the chapter’s consent, Laon, Calvet and 1773. The letter dated 21 September 1772 addresses churches and communities and clergy bound by law or custom to the Laon Office."
+        },
+        {
+          "source_id": "french-local-round2-laon:laon-1773",
+          "locus": "PP15, last three paragraphs",
+          "claim": "The bishop says existing rites and chants have been retained. He ends the custom of frequent votive Masses and simple octaves."
+        },
+        {
+          "source_id": "french-local-round2-laon:laon-1773",
+          "locus": "PP16, paragraphs on Maundy Thursday and Mass texts",
+          "claim": "The Mass and Vespers of Maundy Thursday take the greater double rite. Introits are drawn from the Psalter. Collects gather the petitions of priest and faithful. Distinct readings remain for free Wednesdays and Fridays."
+        }
+      ],
+      "limitations": "The letter describes aims and directions. Their execution in individual formularies needs verification against both editions.",
+      "reception": "Local implementation remains undated."
     }
   ],
   "transitions": [
@@ -1365,6 +1644,92 @@
       "historical_parentage": "unestablished",
       "git_ancestry": false,
       "text_inheritance": false
+    },
+    {
+      "id": "french-local-round2-cambrai:1496-to-1507-canon",
+      "from_stage": "french-local-round2-cambrai:book-1496",
+      "to_stage": "french-local-round2-cambrai:book",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "The small missal has shorter readings at both commemorations and at Quam oblationem. Both printed books distinguish an ordinary and a Marian Gloria.",
+      "components": [
+        "anaphoras"
+      ],
+      "changes": [
+        {
+          "component": "anaphoras",
+          "before": "After those present the priest also names all faithful Christians before quorum tibi fides cognita est.",
+          "after": "The text passes from circumastantium directly to quorum. The additional reference to all faithful Christians at this point is absent.",
+          "locus_before": "Liège XV.A44, f. 141r, image 301, Memento of the living",
+          "locus_after": "Lyon SJ Inc. 317, f. 137r, PP297, Memento of the living",
+          "evidence": [
+            {
+              "source_id": "french-local-round2-cambrai:liege-xva44",
+              "locus": "Printed f. 141r, image 301, Memento of the living",
+              "claim": "After those present the priest also names all faithful Christians before quorum tibi fides cognita est."
+            },
+            {
+              "source_id": "french-local-round2-cambrai:lyon-1507",
+              "locus": "f. 137r, PP297, Memento of the living",
+              "claim": "The text passes from circumastantium directly to quorum. The additional reference to all faithful Christians at this point is absent."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The opening addresses God as almighty, tu Deus omnipotens in omnibus.",
+          "after": "The opening has tu Deus in omnibus, omitting omnipotens.",
+          "locus_before": "Liège XV.A44, f. 141r, image 301, Quam oblationem",
+          "locus_after": "Lyon SJ Inc. 317, f. 137v, PP298, Quam oblationem",
+          "evidence": [
+            {
+              "source_id": "french-local-round2-cambrai:liege-xva44",
+              "locus": "Printed f. 141r, image 301, Quam oblationem",
+              "claim": "The opening addresses God as almighty, tu Deus omnipotens in omnibus."
+            },
+            {
+              "source_id": "french-local-round2-cambrai:lyon-1507",
+              "locus": "f. 137v, PP298, Quam oblationem",
+              "claim": "The opening has tu Deus in omnibus, omitting omnipotens."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "N. follows tuarum. The prayer adds all the faithful departed before qui nos praecesserunt.",
+          "after": "The prayer goes directly from tuarum to qui nos praecesserunt. The place for a name follows pacis, just before the instruction for mental prayer.",
+          "locus_before": "Liège XV.A44, f. 141v, image 302, Memento of the dead",
+          "locus_after": "Lyon SJ Inc. 317, f. 138v, PP300, Memento of the dead",
+          "evidence": [
+            {
+              "source_id": "french-local-round2-cambrai:liege-xva44",
+              "locus": "Printed f. 141v, image 302, Memento of the dead",
+              "claim": "N. follows tuarum. The prayer adds all the faithful departed before qui nos praecesserunt."
+            },
+            {
+              "source_id": "french-local-round2-cambrai:lyon-1507",
+              "locus": "f. 138v, PP300, Memento of the dead",
+              "claim": "The prayer goes directly from tuarum to qui nos praecesserunt. The place for a name follows pacis, just before the instruction for mental prayer."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "french-local-round2-cambrai:liege-xva44",
+          "locus": "Printed ff. 136r–v and 141r–v, images 291–292 and 301–302",
+          "claim": "The printed leaves contain the two forms of the Gloria and the longer readings in the Canon."
+        },
+        {
+          "source_id": "french-local-round2-cambrai:lyon-1507",
+          "locus": "PP286–287 and PP297–300",
+          "claim": "The small book also separates the two Glorias and supplies the shorter readings in the Canon."
+        }
+      ],
+      "limitations": "These are printed variants. The separate manuscript insert in Liège is excluded. Neither descent of the small book from the other nor a diocesan decree imposing the readings is established.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished"
     }
   ],
   "gaps": [
@@ -1412,9 +1777,9 @@
       "id": "french-local-round2-cambrai:sequence-gap",
       "tradition_id": "french-local-round2-cambrai",
       "period": "1496–1507 and later",
-      "missing": "A Paris print dated February 1496 has now been read in the original. Still missing are the Lyon copy of 1507, a comparison of the two prints, earlier manuscripts and evidence of use.",
-      "next_source": "BM Lyon SJ Inc. 317 (1507) when the Numelyo site can be used again; DONum XVA 44, Masses of the seasons and saints; Cambrai manuscripts BM Cambrai 181, 183 and 234.",
-      "consequence": "Nothing is said of a revision, of a separate version of the text, of the book it comes from or of how long it was used."
+      "missing": "Dating and origin of the inserted parchment Canon in Liège, earlier Cambrai manuscripts, the exact large book referred to by the small missal of 1507 and evidence of actual use.",
+      "next_source": "Compare the insert with other Cambrai manuscripts and another copy of the 1495/96 impression. Check the six additions in a large missal contemporary with Lyon SJ Inc. 317.",
+      "consequence": "The two printed Canons differ in at least three places. The undated manuscript section supplies an additional witness but no terminus for a printed change."
     },
     {
       "id": "french-local-round2-chartres:sequence-gap",
@@ -1428,9 +1793,9 @@
       "id": "french-local-round2-laon:sequence-gap",
       "tradition_id": "french-local-round2-laon",
       "period": "Before and after this witnessed printing",
-      "missing": "A comparison of the book itself; exactly what changed from the book before and to the book after; legal acts; and the dates when it was received locally.",
-      "next_source": "Gallica copy of the 1491 Du Pré Laon print (GW M2445410, bpt6k8728863m; Gallica refused access on 21 October 2026); Laon BM copy; later Laon books. The Arsenal copy FOL-T-689 (listed by GW M2445410 for the 1491 print) should be read at its title, its decree and the main parts of the Mass.",
-      "consequence": "Nothing is said of a revision, of a separate version of the text, of the book it comes from or of how long it was used."
+      "missing": "The 1491 decree, intervening editions, an original 1702 copy, passage-by-passage comparison with 1773 and separate evidence of reception.",
+      "next_source": "Examine the Arsenal copy FOL-T-689 of the 1491 printing and a 1702 copy. Compare Maundy Thursday, votive Masses and weekday readings against the 1773 book and church inventories.",
+      "consequence": "The 1772 mandate fixes the scope of the order. It does not identify the first local celebration under it."
     },
     {
       "id": "french-local-round2-reims:sequence-gap",
@@ -1465,28 +1830,12 @@
       "consequence": "One printed book, known from a single rubric."
     },
     {
-      "id": "french-local-round2-marmoutier:gap",
-      "tradition_id": "french-local-round2-marmoutier",
-      "period": "1508 and after",
-      "missing": "Any evidence read about the Marmoutier missal of 1508 (Tours, Mathieu Latheron). Analecta hymnica 54 (p. 156) lists 'Miss. S. Martini Maioris Monasterii impr. Turonibus 1508' only as a book not compared. Its title leaf, its colophon and the abbot's authority were not seen.",
-      "next_source": "BnF Vélins 819 when Gallica is reachable; Marmoutier histories describing the book.",
-      "consequence": "The missal of Marmoutier has no entry here; only the catalogue lists it."
-    },
-    {
-      "id": "french-local-round2-vendome:gap",
-      "tradition_id": "french-local-round2-vendome",
-      "period": "1536 and after",
-      "missing": "Any evidence read about the missal of the Trinité at Vendôme of 1536. Searches of the full texts at archive.org on 22 October 2026 found no scholar who describes it and no edition of sequences that cites it.",
-      "next_source": "BM Vendôme Inc. 6; the marquis de Rochambeau's 'Les imprimeurs vendomois' (1881) and Vendôme abbey histories.",
-      "consequence": "The missal of Vendôme has no entry here; only the catalogue lists it."
-    },
-    {
       "id": "french-local-round2:monastic-house-prints-remaining",
       "tradition_id": "french-local-round2-chezal-benoit",
       "period": "1508 to 1556",
-      "missing": "For the Marmoutier missal of 1508 (Analecta hymnica 54 p. 156 lists it only as a book not compared) and the missal of the Trinité at Vendôme of 1536, no evidence was read. For all six printed missals of these houses the title leaves, colophons and abbots' mandates were not seen. For no house is it known when it later took the Missale monasticum or the Roman Missal.",
-      "next_source": "BnF Vélins 819 (Marmoutier) and Vélins 926 (Chezal-Benoît) when Gallica is reachable; BM Vendôme Inc. 6; BM Reims CR I 53 G Rés.; BnF B-28975 (La Chaise-Dieu).",
-      "consequence": "Four monastic books are known only from a sequence or one rubric; for Marmoutier and Vendôme only the missing evidence is listed."
+      "missing": "The original title leaves and colophons of the six monastic printings, evidence of abbatial authority, a comparison of their prayers and the dates when each house adopted a later monastic or Roman Missal.",
+      "next_source": "Compare Tours Rés. 7565 with BnF Vélins 819, allowing for replaced leaves. Read Rousset’s closing letter in Vendôme Inc. 6. Consult BnF Vélins 926, Reims CR I 53 G Rés., BnF B-28975 and the houses’ records.",
+      "consequence": "All six printings have some evidence beyond a catalogue entry. The evidence ranges from individual chants to reports of book production. It cannot establish a common revision or reception date."
     },
     {
       "id": "french-local-round2:paris-primary-mandements",

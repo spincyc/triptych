@@ -15,7 +15,7 @@
       "id": "central-europe-2026-12:bohemia",
       "label": "The Mass in Bohemia and Moravia, as rules, chronicles and Missals show it",
       "family": "latin",
-      "scope": "What chronicles, rules of bishops, Missals and acts say about the Mass at Prague and Olomouc from 967 to 1977, with the people who received the cup.",
+      "scope": "What chronicles, rules of bishops, Missals and acts say about the Mass at Prague and Olomouc from 967 to 2015, with the people who received the cup.",
       "coverage_note": "The followers of the cup were at times at peace with Rome and at times not; each record says what is known. The Missals of Olomouc and the Roman-Bohemian Missal keep their own records."
     },
     {
@@ -29,8 +29,8 @@
       "id": "central-europe-2026-12:slovakia",
       "label": "The Roman Missal in Slovak",
       "family": "latin",
-      "scope": "The Slovak Roman Missal of 2021 for the Latin Church.",
-      "coverage_note": "Only one step is recorded. This is the Latin Church and not the Slovak Greek Catholic Church."
+      "scope": "The Roman Mass in Slovak from the first permissions after the Council to the third typical edition.",
+      "coverage_note": "The diocesan circulars and the bishops’ commission concern the Latin Church."
     }
   ],
   "sources": [
@@ -363,6 +363,56 @@
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "Carafa was the papal envoy and writes about his own work. Read in the text layer of the scan, which has reading errors."
+    },
+    {
+      "id": "central-europe-2026-12:cz-commission-history",
+      "title": "Czech Bishops’ Conference, Liturgical Commission, Dějiny přípravy liturgických knih v češtině",
+      "url": "https://www.liturgie.cz/liturgicka-komise-ceske-biskupske-konference/dejiny-pripravy-liturgickych-knih-v-cestine",
+      "kind": "official-retrospective",
+      "inspection": "Opening two entries on Matějka and the 2015 reissue.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "Bibliographical history of the complete edition and reissue. No direct collation of the printed volumes."
+    },
+    {
+      "id": "central-europe-2026-12:cz-commission-list",
+      "title": "Czech Bishops’ Conference, Liturgical Commission, České liturgické knihy",
+      "url": "https://www.liturgie.cz/liturgicka-komise-ceske-biskupske-konference/ceske-liturgicke-knihy",
+      "kind": "institutional-catalogue",
+      "inspection": "Current bibliography, entry for Český misál, ISBN 978-80-7195-810-9.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The commission lists the latest editions. Individual impressions are not enumerated."
+    },
+    {
+      "id": "central-europe-2026-12:cz-reissue-2015",
+      "title": "Czech Bishops’ Conference, Představujeme reedici Českého misálu, 27 November 2015",
+      "url": "https://www.cirkev.cz/archiv/151126-predstavujeme-reedici-ceskeho-misalu",
+      "kind": "official-retrospective",
+      "inspection": "The notice drawing on Jan Vokál’s account, paragraphs on the date, source volumes, diocesan propers and Eucharistic Prayers.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "Announces the start of use and describes the contents. No parish observations."
+    },
+    {
+      "id": "central-europe-2026-12:sk-juhaniak",
+      "title": "Marián Juhaniak, Začiatky uplatňovania liturgickej reformy Druhého vatikánskeho koncilu v Banskobystrickej diecéze, Acta 2 (2023)",
+      "url": "https://frcth.uniba.sk/fileadmin/rkcmbf/casopis_acta/ACTA-2023_2.pdf",
+      "kind": "scholarship",
+      "inspection": "Page images of pp. 61–62 and 66, including notes 26, 27 and 45–46.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "A study of the diocesan circulars and the Missal. The circulars and book have not been independently examined."
+    },
+    {
+      "id": "central-europe-2026-12:sk-commission-missal",
+      "title": "Liturgical Commission of the Slovak Bishops’ Conference, Rímsky misál",
+      "url": "https://liturgia.kbs.sk/sekcia/misal",
+      "kind": "official-retrospective",
+      "inspection": "Introduction on the approvals, promulgation and changes for worshippers.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The commission reports the decrees and the changes. No modern prayer text is reproduced."
     }
   ],
   "stages": [
@@ -2194,6 +2244,190 @@
       ],
       "limitations": "Known from the bishops’ own yearly guide; the Missal was not seen.",
       "reception": "In use in the Latin dioceses of Slovakia."
+    },
+    {
+      "id": "central-europe-2026-12:czech-1983",
+      "tradition_id": "central-europe-2026-12:bohemia",
+      "label": "The complete Czech Missal",
+      "date_label": "1983",
+      "start_year": 1983,
+      "end_year": 1983,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "The complete Czech Roman Missal printed in Rome.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "propers"
+      ],
+      "witness_ids": [],
+      "witness_label": "Czech liturgical commission’s history",
+      "summary": "Jan Matějka coordinated translation and publication. The complete Czech Missal appeared in Rome in 1983.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "central-europe-2026-12:cz-commission-history",
+          "locus": "Opening entry on Matějka",
+          "claim": "The commission identifies the collected edition as Rome, 1983."
+        },
+        {
+          "source_id": "central-europe-2026-12:cz-reissue-2015",
+          "locus": "Second paragraph",
+          "claim": "The chair of the commission names the 1983 Missal among the sources of the 2015 volume."
+        }
+      ],
+      "limitations": "The bibliographic date does not establish a first celebration.",
+      "reception": "The book supplied the base for the later reissue."
+    },
+    {
+      "id": "central-europe-2026-12:czech-2015",
+      "tradition_id": "central-europe-2026-12:bohemia",
+      "label": "A revised Czech Missal for the first Sunday of Advent",
+      "date_label": "29 November 2015",
+      "start_year": 2015,
+      "end_year": 2015,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "All dioceses of Bohemia and Moravia.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "propers",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Český misál, Kostelní Vydří, Karmelitánské nakladatelství, 2015",
+      "summary": "The revised volume brings together the 1983 Missal, Eucharistic Prayers issued in 1992, the 2008 supplement and approved diocesan propers.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "central-europe-2026-12:cz-reissue-2015",
+          "locus": "Opening and paragraphs on contents and Eucharistic Prayers",
+          "claim": "The notice sets the date. The book includes the four principal prayers, those for various needs and reconciliation and those for Masses with children. Each has directions for its use. Additions include the preface of St Adalbert and a prayer for St John XXIII."
+        },
+        {
+          "source_id": "central-europe-2026-12:cz-commission-list",
+          "locus": "Český misál, ISBN 978-80-7195-810-9",
+          "claim": "The commission lists the 2015 volume as the latest Czech Missal."
+        }
+      ],
+      "limitations": "The diocesan calendars determine the rank of local celebrations. The scheduled start does not prove use in each parish.",
+      "reception": "The bishops’ notice of 27 November announced the start two days later."
+    },
+    {
+      "id": "central-europe-2026-12:slovakia-1965",
+      "tradition_id": "central-europe-2026-12:slovakia",
+      "label": "Slovak enters the Mass in stages",
+      "date_label": "18 July 1965",
+      "start_year": 1965,
+      "end_year": 1965,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "Banská Bystrica under the Czechoslovak bishops’ decree.",
+      "components": [
+        "ordinary",
+        "lectionary",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Banská Bystrica diocesan circulars as reported by Juhaniak",
+      "summary": "The decree of 4 May 1965 took effect on 18 July. The bishops asked parishes to introduce the language as approved translations became available.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "central-europe-2026-12:sk-juhaniak",
+          "locus": "pp. 61–62, especially notes 26–27",
+          "claim": "The pastoral letter was read on 11 July. In 1966 the diocese asked whether the lesson and Gospel were read or sung in Slovak at every Mass."
+        }
+      ],
+      "limitations": "The questionnaire supplies no answers. It cannot date a complete Slovak Ordinary.",
+      "reception": "The diocesan circulars record a gradual introduction."
+    },
+    {
+      "id": "central-europe-2026-12:slovakia-1976",
+      "tradition_id": "central-europe-2026-12:slovakia",
+      "label": "A selection from the Slovak Missal for trial",
+      "date_label": "1976",
+      "start_year": 1976,
+      "end_year": 1976,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Slovak translation of the renewed Roman Missal.",
+      "components": [
+        "propers"
+      ],
+      "witness_ids": [],
+      "witness_label": "Omše slovenského misála, reported by Juhaniak",
+      "summary": "A selection from the translation completed in 1975 appeared in 1976 for practical testing.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "central-europe-2026-12:sk-juhaniak",
+          "locus": "p. 66, note 45",
+          "claim": "Names the extract, its year of issue and its purpose."
+        }
+      ],
+      "limitations": "The extract itself was not inspected. Its individual formularies remain to be compared.",
+      "reception": "A trial preceded the complete volume."
+    },
+    {
+      "id": "central-europe-2026-12:slovakia-1980",
+      "tradition_id": "central-europe-2026-12:slovakia",
+      "label": "The Vatican press prints the Slovak Missal",
+      "date_label": "1980",
+      "start_year": 1980,
+      "end_year": 1980,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Latin dioceses using Slovak.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "propers"
+      ],
+      "witness_ids": [],
+      "witness_label": "Rímsky misál, Vatican press, 1980",
+      "summary": "Rome confirmed the bishops’ approved translation on 1 December 1979. The Vatican press issued it in 1980, for use as soon as copies were available.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "central-europe-2026-12:sk-juhaniak",
+          "locus": "p. 66 and note 46, citing the Missal, p. 7*",
+          "claim": "The definitive text took account of the second typical edition. Juhaniak reports that this book remained binding through 31 December 2021."
+        }
+      ],
+      "limitations": "The report gives no single delivery date for every parish.",
+      "reception": "The successor took effect on 1 January 2022."
+    },
+    {
+      "id": "central-europe-2026-12:slovakia-2022",
+      "tradition_id": "central-europe-2026-12:slovakia",
+      "label": "The new Slovak Missal takes effect",
+      "date_label": "1 January 2022",
+      "start_year": 2022,
+      "end_year": 2022,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "Latin dioceses using Slovak.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "propers",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Slovak liturgical commission’s notice",
+      "summary": "Rome approved the Order of Mass and Eucharistic Prayers in 2016 and gave its assent to the remaining sections in August 2020. The bishops set the start of use for 1 January 2022.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "central-europe-2026-12:sk-commission-missal",
+          "locus": "Opening paragraphs on the translation and promulgation, then changes to the texts",
+          "claim": "The notice names new texts including prayers over the people for each day of Lent. Among the people’s responses it singles out an adjustment at the preparation of the gifts when there is no singing."
+        }
+      ],
+      "limitations": "The printed volume appeared in 2021. The date here is its prescribed start.",
+      "reception": "The decree applies to the Slovak Roman Missal."
     }
   ],
   "transitions": [
@@ -5468,8 +5702,8 @@
       "tradition_id": "central-europe-2026-12:poland",
       "period": "1519 to 1738",
       "missing": "The act and the year by which Wrocław gave up its own Missal for the Roman one.",
-      "next_source": "Synods of the diocese of Wrocław after 1570 and the acts of the cathedral chapter.",
-      "consequence": "The page says only that the change is made by 1738."
+      "next_source": "Check the 1592 synod and Wrocław chapter minutes against Hoeynck, p. 292 n. 5, cited under central-orders-2026-12:wroclaw-1592.",
+      "consequence": "Hoeynck gives 1592 for Roman books generally. The 1738 propers establish a later link to the Roman Missal. Neither establishes the act replacing the diocesan Missal."
     },
     {
       "id": "central-europe-2026-12:gap-rorate-1628",
@@ -5493,31 +5727,23 @@
       "period": "1522 to 1690",
       "missing": "The act and the year by which Prague took the Roman Missal.",
       "next_source": "The printed synod of Prague of 1605 and the acts of Archbishops Medek and Berka.",
-      "consequence": "The page says only that the change is made in the printed book of 1735; a book of 1690 is known."
+      "consequence": "The Prague synod of 1605 as quoted concerns Rorate and other rules. By 1699 the Prague book of rites already presupposes use of the Roman Missal for the second sung Mass in cathedrals and collegiate churches. Neither passage supplies the first adoption decree."
     },
     {
       "id": "central-europe-2026-12:gap-olomouc-roman",
       "tradition_id": "central-europe-2026-12:bohemia",
       "period": "1505 to 1712",
       "missing": "The act and the year by which Olomouc took the Roman Missal.",
-      "next_source": "Synods of Olomouc after 1570.",
-      "consequence": "Nothing is said about it on the page."
-    },
-    {
-      "id": "central-europe-2026-12:gap-czech-missal-today",
-      "tradition_id": "central-europe-2026-12:bohemia",
-      "period": "1983 to today",
-      "missing": "The complete Czech Missal and its later editions.",
-      "next_source": "The Czech liturgical commission and its printed Missals.",
-      "consequence": "The page ends for Czech with the Missal for Sundays of 1977."
+      "next_source": "Check the 1591 Olomouc synodal and chapter records against Hoeynck, p. 292 n. 5, cited under central-orders-2026-12:olomouc-1591.",
+      "consequence": "The reported 1591 date concerns Roman books generally. The 1694 Rorate direction presupposes a Mass from the Roman Missal but gives no adoption act."
     },
     {
       "id": "central-europe-2026-12:gap-slovak-first",
       "tradition_id": "central-europe-2026-12:slovakia",
-      "period": "1965 to 2020",
-      "missing": "The first books in Slovak at the altar.",
-      "next_source": "Acts of the bishops of Slovakia.",
-      "consequence": "Slovakia has one event on the page."
+      "period": "1965 to 1976",
+      "missing": "Identify the first Slovak altar fascicles issued as the vernacular decree took effect, before the 1976 trial selection.",
+      "next_source": "Banská Bystrica circulars 11/1965 and 7/1966 and the approved texts distributed with the circulars. Check the title leaves and permissions of surviving altar copies.",
+      "consequence": "The effective date, the diocesan survey, the trial selection and the complete 1980 Missal are dated. The first individual altar publications remain uncertain."
     }
   ]
 }

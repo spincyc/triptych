@@ -526,6 +526,56 @@
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "A press report. The decree that approved the text was not seen."
+    },
+    {
+      "id": "languages-missions:kyiv-folia-lmu",
+      "title": "Kyiv Folia, Glagolitic text, commentary and images of the Vernadsky National Library copy, Digital Editions, LMU Munich",
+      "url": "https://www.punco.slavistik.lmu.de/chapter_view.php?chapter=kvf&corpus=lt&cyr=1",
+      "kind": "critical-edition",
+      "inspection": "Read the digital edition and compared the page divisions, initials and red headings against the linked facsimiles, ff. 1v–4v and 7v. The glosses guide the identification of the prayers.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The editors suggest tenth-century Pannonia. Several red headings are faint. The glosses do not establish where or by whom this manuscript was used."
+    },
+    {
+      "id": "languages-missions:kuhar-glagolitic",
+      "title": "K. Kuhar, Slavenski liturgijski izvori od IX. do XIII. stoljeća, Diacovensia 22 (2014), pp. 363–379",
+      "url": "https://hrcak.srce.hr/file/191572",
+      "kind": "scholarship",
+      "inspection": "Read printed pp. 371–372 (PDF 9–10) on the Kyiv and Vienna fragments and the distinction between Roman and Byzantine collections.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "Kuhar dates the Kyiv leaves later than the Munich edition does. He leaves their origins open. The Vienna leaves were not compared directly."
+    },
+    {
+      "id": "languages-missions:buzuku-titus",
+      "title": "Gjon Buzuku, Missale, TITUS digital edition, part 125",
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/alban/buzuku/buzuk125.htm",
+      "kind": "critical-edition",
+      "inspection": "Read the electronic text for Apollinaris, lines 74–90 and p. 328, lines 1–27, through the start of James at line 28.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "This is a transcription. The leaf references follow the edition. The Vatican original was not inspected for these prayers."
+    },
+    {
+      "id": "languages-missions:buzuku-bksh",
+      "title": "Biblioteka Kombëtare e Shqipërisë, Libri shqip 1555–1912, entry 1",
+      "url": "https://www.bksh.al/bksh/Libri%201555-1912.pdf",
+      "kind": "institutional-catalogue",
+      "inspection": "Checked printed pp. 65–67 (PDF 33–34), including the reproduced closing notice, the state of the copy and the library’s identification.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The title leaf is lost. The dates are those reported from the closing notice."
+    },
+    {
+      "id": "languages-missions:ceama-marco",
+      "title": "CEAMA, Núcleo del Rito Amazónico, Marco general del Rito Amazónico, Documento de Trabajo",
+      "url": "https://ceama.org/wp-content/uploads/2025/08/ES_Rito-Amazonico.pdf",
+      "kind": "official-retrospective",
+      "inspection": "Read the cover, contents and introduction, especially p. 11, and checked the conference’s presentation of the document.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "A working document. The file path gives no date of approval."
     }
   ],
   "stages": [
@@ -1179,9 +1229,14 @@
           "source_id": "languages-missions:mediator-dei",
           "locus": "number 60",
           "claim": "Says both things."
+        },
+        {
+          "source_id": "languages-missions:notitiae-2011-vernacular",
+          "locus": "Pp. 559–562 (PDF 113–116)",
+          "claim": "Ward dates the Vienna Collectio rituum to 10 April 1935, approval of the French Ritual to 28 November 1947 and the German edition to 21 March 1950. The Quimper extract is for baptism and anointing. He separately describes permission for readings at Mass."
         }
       ],
-      "limitations": "It speaks of rites in general. The books that followed were for baptism, marriage and burial, not for the Mass.",
+      "limitations": "The permissions for the Ritual in Vienna (1935), France (1947) and Germany (1950) concern other rites. They do not by themselves authorize any change to the language of Mass.",
       "reception": "Not looked into: how far this was followed in the parishes is not told here."
     },
     {
@@ -1743,9 +1798,14 @@
           "source_id": "languages-missions:querida-amazonia",
           "locus": "number 82",
           "claim": "Speaks of native song, dance, gestures and symbols."
+        },
+        {
+          "source_id": "languages-missions:ceama-marco",
+          "locus": "Cover and p. 11",
+          "claim": "The working group describes this document as a basis for preparing sacramental rites, initiation, the Hours and the liturgical year."
         }
       ],
-      "limitations": "A search in December 2026 found reports of work on a text, but no approval.",
+      "limitations": "The later CEAMA framework identifies work to be done. It supplies neither a Eucharistic formulary for use at the altar nor permission for a trial.",
       "reception": "Not looked into: how far this was followed in the parishes is not told here."
     },
     {
@@ -1802,6 +1862,132 @@
       ],
       "limitations": "The decree of approval and the booklet were not seen.",
       "reception": "Replaced by the Missal of 2015."
+    },
+    {
+      "id": "languages-missions:kyiv-folia",
+      "tradition_id": "languages-missions:language",
+      "label": "The Kyiv leaves of a Slavonic Mass book",
+      "date_label": "Tenth or eleventh century",
+      "start_year": 901,
+      "end_year": 1100,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Glagolitic manuscript fragments of Roman Mass prayers in Old Church Slavonic.",
+      "components": [
+        "propers",
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Kyiv, Vernadsky National Library, Kyiv Folia",
+      "summary": "The surviving leaves give prayers for Clement and Felicitas and a series of other Masses. Clement’s preface recalls Peter. The petition over the offerings and the prayer after Communion are in Slavonic.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:kyiv-folia-lmu",
+          "locus": "Ff. 1v–2r, Clement and Felicitas",
+          "claim": "The prayer over Clement’s offerings asks God to sanctify the gifts. The preface recalls his relation to Peter. A prayer after Communion follows on f. 2r, then the prayers for Felicitas."
+        },
+        {
+          "source_id": "languages-missions:kyiv-folia-lmu",
+          "locus": "Ff. 2v–4v, especially 3r–v and 4r–v",
+          "claim": "The prayers continue through successive Masses with headings for the offering, preface and prayer after Communion. The third Mass begins on f. 4r and its prayer after Communion opens f. 4v."
+        },
+        {
+          "source_id": "languages-missions:kuhar-glagolitic",
+          "locus": "Pp. 371–372, Kijevski listići and Bečki listići",
+          "claim": "Kuhar assigns the Kyiv prayers to the Roman tradition and dates the leaves to the eleventh century. He distinguishes the Vienna fragment for apostles."
+        }
+      ],
+      "limitations": "Munich suggests the tenth century, Kuhar the eleventh. The surviving prayers cannot identify the book used by Methodius or supply the whole Order of Mass.",
+      "reception": "No celebrant or community has been established for these leaves."
+    },
+    {
+      "id": "languages-missions:buzuku-1555",
+      "tradition_id": "languages-missions:language",
+      "label": "Gjon Buzuku’s Albanian Mass prayers",
+      "date_label": "Completed 5 January 1555",
+      "start_year": 1555,
+      "end_year": 1555,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The proper for Apollinaris in a collection of Albanian liturgical texts.",
+      "components": [
+        "propers",
+        "lectionary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Vatican Library, R.G. Liturgia III, 194, as transcribed in TITUS",
+      "summary": "Buzuku gives the opening prayer, Gospel and prayer after Communion for Apollinaris in Albanian. The Epistle refers the reader to the common. The Gospel concludes with a Latin acclamation.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:buzuku-bksh",
+          "locus": "Entry 1, pp. 65–67",
+          "claim": "The catalogue identifies Vatican R.G. Liturgia III, 194, describes the missing title and dates completion to 5 January 1555. The volume contains other material alongside the Masses."
+        },
+        {
+          "source_id": "languages-missions:buzuku-titus",
+          "locus": "Part 125, lines 74–90, then p. 328, A 88r / B 98r, lines 1–28",
+          "claim": "For Apollinaris the Latin prayer heading introduces Albanian. A reference to the common for one martyr precedes the Gospel from Luke 22. A Latin acclamation and heading separate the Gospel from the Albanian prayer after Communion."
+        }
+      ],
+      "limitations": "This selection gives no authority to infer the language of the Canon or the use of the book at the altar. The original imprint is missing.",
+      "reception": "The text shows what a reader could find in Albanian. It does not establish permission or a parish practice."
+    },
+    {
+      "id": "languages-missions:persia-1624-1627",
+      "tradition_id": "languages-missions:language",
+      "label": "Requests from Persia for Arabic and Armenian",
+      "date_label": "1624 and 1627",
+      "start_year": 1624,
+      "end_year": 1627,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Mission requests about languages of the Roman Mass in Persia.",
+      "components": [
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Propaganda decisions reported by Anthony Ward",
+      "summary": "Ward reports permission for Arabic in 1624 but refusal of Armenian in 1627. He notes uncertainty about what the missionaries originally requested and whether an Arabic missal resulted.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:notitiae-2011-vernacular",
+          "locus": "P. 553 and n. 23 (PDF 107)",
+          "claim": "Ward reports that the 1624 answer for Persia allowed Arabic and that the 1627 request for Armenian was refused. He questions whether the Arabic missal was ever produced."
+        }
+      ],
+      "limitations": "The decisions are known here through Ward’s account of Kowalsky. No printed book has been identified from this permission.",
+      "reception": "Permission does not demonstrate use."
+    },
+    {
+      "id": "languages-missions:georgia-1631",
+      "tradition_id": "languages-missions:language",
+      "label": "Missionaries ask for Georgian and Armenian",
+      "date_label": "1631",
+      "start_year": 1631,
+      "end_year": 1631,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Roman review of the language of the Mass in the Georgian mission.",
+      "components": [
+        "ordinary",
+        "lectionary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Special commission reported by Anthony Ward",
+      "summary": "The commission declined the request for the time being. It distinguished the part of Mass intended for instruction as a possible place for the local language.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:notitiae-2011-vernacular",
+          "locus": "Pp. 553–554 and n. 24 (PDF 107–108)",
+          "claim": "The commission declined the Georgian and Armenian request for the time being. Its view that vernacular use might be allowed in the instructional part of Mass was distinct from granting this request."
+        }
+      ],
+      "limitations": "The quotation in Ward does not authorize a Georgian or Armenian edition.",
+      "reception": "The later concession of 1757 specifically concerns the sung readings."
     }
   ],
   "transitions": [
@@ -4684,6 +4870,102 @@
       "historical_parentage": "unestablished",
       "git_ancestry": false,
       "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:885-to-kyiv-folia",
+      "from_stage": "languages-missions:stephen-v-885",
+      "to_stage": "languages-missions:kyiv-folia",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The prohibition in the letter and the later Mass prayers are different kinds of evidence for Slavonic worship.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "Stephen V’s letter forbids Mass in Slavonic in Moravia.",
+          "after": "The later Kyiv leaves preserve Slavonic prayers for the offering, the preface and after Communion. Their place of use is uncertain.",
+          "locus_before": "Letter to Svatopluk, no. 1, p. 357",
+          "locus_after": "Kyiv Folia, ff. 1v–4v",
+          "evidence": [
+            {
+              "source_id": "languages-missions:mgh-epp-7",
+              "locus": "P. 357, letter no. 1",
+              "claim": "Stephen V forbids celebration in Slavonic in his letter to Svatopluk."
+            },
+            {
+              "source_id": "languages-missions:kyiv-folia-lmu",
+              "locus": "Ff. 1v–2r, Clement and Felicitas",
+              "claim": "The prayer over Clement’s offerings asks God to sanctify the gifts. The preface recalls his relation to Peter. A prayer after Communion follows on f. 2r, then the prayers for Felicitas."
+            },
+            {
+              "source_id": "languages-missions:kyiv-folia-lmu",
+              "locus": "Ff. 2v–4v, especially 3r–v and 4r–v",
+              "claim": "The prayers continue through successive Masses with headings for the offering, preface and prayer after Communion. The third Mass begins on f. 4r and its prayer after Communion opens f. 4v."
+            },
+            {
+              "source_id": "languages-missions:kuhar-glagolitic",
+              "locus": "Pp. 371–372, Kijevski listići and Bečki listići",
+              "claim": "Kuhar assigns the Kyiv prayers to the Roman tradition and dates the leaves to the eleventh century. He distinguishes the Vienna fragment for apostles."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:mgh-epp-7",
+          "locus": "P. 357, letter no. 1",
+          "claim": "Stephen V forbids celebration in Slavonic in his letter to Svatopluk."
+        },
+        {
+          "source_id": "languages-missions:kyiv-folia-lmu",
+          "locus": "Ff. 1v–2r, Clement and Felicitas",
+          "claim": "The prayer over Clement’s offerings asks God to sanctify the gifts. The preface recalls his relation to Peter. A prayer after Communion follows on f. 2r, then the prayers for Felicitas."
+        },
+        {
+          "source_id": "languages-missions:kyiv-folia-lmu",
+          "locus": "Ff. 2v–4v, especially 3r–v and 4r–v",
+          "claim": "The prayers continue through successive Masses with headings for the offering, preface and prayer after Communion. The third Mass begins on f. 4r and its prayer after Communion opens f. 4v."
+        },
+        {
+          "source_id": "languages-missions:kuhar-glagolitic",
+          "locus": "Pp. 371–372, Kijevski listići and Bečki listići",
+          "claim": "Kuhar assigns the Kyiv prayers to the Roman tradition and dates the leaves to the eleventh century. He distinguishes the Vienna fragment for apostles."
+        }
+      ],
+      "limitations": "A manuscript of prayers cannot show the territorial reach of the letter or a subsequent permission.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished"
+    },
+    {
+      "id": "languages-missions:georgia-1631-to-1757",
+      "from_stage": "languages-missions:georgia-1631",
+      "to_stage": "languages-missions:georgia-1757",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "The refusal of 1631 precedes a limited permission for the readings in Georgia.",
+      "components": [
+        "lectionary"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "languages-missions:notitiae-2011-vernacular",
+          "locus": "Pp. 553–554 and n. 24 (PDF 107–108)",
+          "claim": "The commission declined the Georgian and Armenian request for the time being. Its view that vernacular use might be allowed in the instructional part of Mass was distinct from granting this request."
+        },
+        {
+          "source_id": "languages-missions:notitiae-2011-vernacular",
+          "locus": "P. 556 and n. 33 (PDF 110)",
+          "claim": "In 1757 the celebrant could repeat the Epistle and Gospel in literary Georgian or Armenian after singing the Latin. In 1784 the concession extended to the collect."
+        }
+      ],
+      "limitations": "Ward reports the two Roman decisions. No continuity of local personnel or books is assumed.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished"
     }
   ],
   "gaps": [
@@ -4691,9 +4973,9 @@
       "id": "languages-missions:gap-kiev-folia",
       "tradition_id": "languages-missions:language",
       "period": "9th–11th century",
-      "missing": "No manuscript of the Mass that Methodius sang has been read here. The Kyiv leaves and the Glagolitic leaves of Vienna are known only from studies.",
-      "next_source": "Pantelić, Slovo 35 (1985), and an edition of the Kyiv leaves.",
-      "consequence": "The page tells what popes allowed and forbade, not what the Mass looked like."
+      "missing": "A book demonstrably used by Methodius and the prayers on the Vienna Glagolitic leaves checked from images.",
+      "next_source": "Compare V. Jagić, Glagolitica (Vienna, 1890), cited by Kuhar p. 372 n. 42, with the Vienna leaves. Check the dating arguments against J. Schaeken, Die Kiever Blätter (1987).",
+      "consequence": "The Kyiv leaves give Slavonic prayers for particular Masses. They postdate Methodius and cannot identify the text he sang."
     },
     {
       "id": "languages-missions:gap-china-use",
@@ -4715,25 +4997,17 @@
       "id": "languages-missions:gap-geez-albanian",
       "tradition_id": "languages-missions:language",
       "period": "16th century",
-      "missing": "The Latin Mass in Ge’ez, and the Mass texts in the Albanian book of Gjon Buzuku (1555).",
-      "next_source": "The Ge’ez printing of 1549 at Rome; an edition of Buzuku.",
-      "consequence": "No row was written for either."
+      "missing": "The evidence for a Roman Mass in Ge’ez, and comparison of Buzuku’s Albanian propers with the surviving copy.",
+      "next_source": "Compare Vatican R.G. Liturgia III, 194 with TITUS part 125. For Ge’ez distinguish the Ethiopian rites in alexandrian-stages-geez1548 from Modus baptizandi (Rome, 1549). Its title in https://books.google.com/books?id=AjT7zwEACAAJ describes a translation from Ethiopic into Latin. Seek evidence for the opposite direction in mission records.",
+      "consequence": "The Apollinaris prayers and Gospel establish selected Albanian texts. They do not settle the language of the Canon. Neither the Ethiopian book nor its translation into Latin identifies a Roman Mass translated into Ge’ez."
     },
     {
       "id": "languages-missions:gap-refusals",
       "tradition_id": "languages-missions:language",
       "period": "1615–1900",
-      "missing": "Other missions asked and were refused or partly heard: Persia 1624, Georgia 1631, North America.",
-      "next_source": "Archive of Propaganda; the article of 2011, pp. 551–557.",
-      "consequence": "The page shows single answers, not all of them."
-    },
-    {
-      "id": "languages-missions:gap-rituals-1947-1950",
-      "tradition_id": "languages-missions:language",
-      "period": "1935–1950",
-      "missing": "The books of Vienna, France and Germany in the language of the people are for baptism, marriage and burial. They are not Mass books, so they have no row.",
-      "next_source": "The article of 2011, pp. 559–562.",
-      "consequence": "A reader may miss them; the row of 1947 speaks of rites in general."
+      "missing": "The original answers for Persia and Georgia, the terms of the Persian request and the North American cases.",
+      "next_source": "Follow Ward, pp. 553–554 nn. 23–24, to N. Kowalsky, Römische Entscheidungen, pp. 243–246, and the Propaganda archives.",
+      "consequence": "The decisions for Persia and Georgia are reported from a historical article. Their wording, scope and local execution still need the records."
     },
     {
       "id": "languages-missions:gap-knox-1975",
@@ -4747,9 +5021,9 @@
       "id": "languages-missions:gap-philippines",
       "tradition_id": "global-mission-philippines-adaptations",
       "period": "1975–1980",
-      "missing": "No source on the Mass of the Filipino people was opened that shows a Roman answer.",
-      "next_source": "The archive of the Philippine bishops.",
-      "consequence": "No row was written."
+      "missing": "The revised Misa ng Bayang Pilipino submitted in June 1976 and the reply from Rome, if any.",
+      "next_source": "Check the files of the Philippine bishops and the Roman office for worship for the June submission described in Boletin Eclesiastico de Filipinas 54 (1980), p. 41, cited in global-mission-regional-2026-11:philippines-mbp-1976.",
+      "consequence": "The report distinguishes the bishops’ January acceptance and June submission from the experimental prayer for First Communion of 1971. It records no approval of the Filipino Mass."
     },
     {
       "id": "languages-missions:gap-broome-rome",
@@ -4763,9 +5037,9 @@
       "id": "languages-missions:gap-amazon-text",
       "tradition_id": "languages-missions:amazon",
       "period": "2019–2026",
-      "missing": "An official text of an Amazonian rite, or an act that allows its trial.",
-      "next_source": "The church conference of the Amazon (CEAMA).",
-      "consequence": "The page gives the request only."
+      "missing": "A proposed Eucharistic formulary and a decree specifying where and when any trial is authorized.",
+      "next_source": "Look for the sacramental texts anticipated on p. 11 of CEAMA’s Marco general and for a dated decision from the competent authority.",
+      "consequence": "The framework states the programme for preparing rites. It does not supply the prayers or establish an authorized celebration."
     },
     {
       "id": "languages-missions:gap-ordinariate-2013-decree",

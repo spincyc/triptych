@@ -134,6 +134,26 @@
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "The book quotes the letter of 1934 from an archive; the letter itself was not seen."
+    },
+    {
+      "id": "eastern-thin-2026-12:coptic-euchologion-2013",
+      "title": "Catholic Church of Alexandria, من التراث القبطي, 12 April 2013",
+      "url": "https://coptcatholic.net/1403/",
+      "kind": "official-retrospective",
+      "inspection": "Read the heading on the Coptic Mass and section 2 on the Euchologion. The account calls Cyril II Maqar our patriarch, distinguishes the Orthodox printing and describes when the three Liturgies are said.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "An explanation of Coptic practice on the Catholic church’s website. It does not set out a binding calendar."
+    },
+    {
+      "id": "eastern-thin-2026-12:coptic-ibrahim-2013",
+      "title": "Antonios Maqar Ibrahim, قداسات الكنيسة القبطية- 1, Catholic Church of Alexandria, 12 April 2013",
+      "url": "https://coptcatholic.net/1326/",
+      "kind": "official-retrospective",
+      "inspection": "Read the sections on Gregory and Cyril, including the distinction between the greater and lesser feasts of the Lord.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The author describes the Coptic rite generally and gives no count of celebrations in Catholic parishes."
     }
   ],
   "stages": [
@@ -327,6 +347,39 @@
       ],
       "limitations": "No copy was seen. The Church’s own list of its books names the Missal of 1898 but not one of 1902; for that year it has two books of readings.",
       "reception": "Not known."
+    },
+    {
+      "id": "eastern-thin-2026-12:coptic-days-2013",
+      "tradition_id": "coptic-catholic",
+      "label": "When Copts pray the Liturgies of Gregory and Cyril",
+      "date_label": "12 April 2013",
+      "start_year": 2013,
+      "end_year": 2013,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Two accounts of the three Liturgies published by the Catholic Church of Alexandria.",
+      "components": [
+        "anaphoras",
+        "calendar"
+      ],
+      "witness_ids": [],
+      "witness_label": "Two Arabic articles on the Coptic Mass",
+      "summary": "One account gives Basil for daily use, Gregory for the nights of the seven great feasts of the Lord and Cyril for fast days. Father Ibrahim speaks more broadly of feasts and days of joy for Gregory. For Cyril he names Great Lent.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "eastern-thin-2026-12:coptic-euchologion-2013",
+          "locus": "Section 2 on the Euchologion, entries for Basil, Gregory and Mark",
+          "claim": "The nights named for Gregory are those of the Annunciation, Nativity, Epiphany, Palm Sunday, Resurrection, Ascension and Pentecost. The prayer of Mark, also called Cyril’s, is said on fast days."
+        },
+        {
+          "source_id": "eastern-thin-2026-12:coptic-ibrahim-2013",
+          "locus": "Sections on the Liturgies of Gregory and Cyril",
+          "claim": "Gregory’s prayer is addressed to the Son and used on feasts and days of joy. The account names Great Lent for the use of Cyril’s prayer."
+        }
+      ],
+      "limitations": "The two accounts describe Coptic custom. Neither gives a decree or establishes how often Catholics follow it in each parish. They do not settle the use of Cyril on the feast of Saint Mark.",
+      "reception": "The Catholic Church of Alexandria published both accounts in 2013."
     },
     {
       "id": "eastern-thin-2026-12:geez-mendes-1626",
@@ -1480,7 +1533,7 @@
           "claim": "Quotes the preface."
         }
       ],
-      "limitations": "No rule of today for Gregory and Cyril was found. The book of 1990 has only Basil; the last known book with all three is that of Rome 1971.",
+      "limitations": "The 1990 book covers Basil alone. Rome printed all three Liturgies in 1971. The accounts of 2013 describe when Gregory and Cyril are used but give no binding rule.",
       "comparison_ids": [],
       "historical_parentage": "attributed",
       "git_ancestry": false,
@@ -3722,14 +3775,6 @@
       "consequence": "The date of the change stays open."
     },
     {
-      "id": "eastern-thin-2026-12:gap-coptic-gregory-cyril",
-      "tradition_id": "coptic-catholic",
-      "period": "1971–2026",
-      "missing": "A rule or report of today that says when Coptic Catholics use the Liturgies of Gregory and Cyril.",
-      "next_source": "The yearly ordo of the patriarchate at Cairo and the acts of the synod of 1957.",
-      "consequence": "The use today is known only for Basil."
-    },
-    {
       "id": "eastern-thin-2026-12:gap-geez-amharic",
       "tradition_id": "geez-catholic",
       "period": "1965–2026",
@@ -3765,9 +3810,9 @@
       "id": "eastern-thin-2026-12:gap-romanian-epiclesis",
       "tradition_id": "romanian-blaj:historical",
       "period": "1756–2014",
-      "missing": "Whether the prayer for the Holy Spirit after the words of Jesus was ever changed in the books of Blaj.",
-      "next_source": "The page of that prayer in the books of 1756, 1870, 1905, 1931 and 2014.",
-      "consequence": "No source that was read speaks of a change. Nothing can be shown."
+      "missing": "When the Blaj editions changed the invocation’s wording or the deacon’s role after the early printings.",
+      "next_source": "Compare Blaj 1870, 1905, 1931, 1996 and 2014 with 1756 pp. 114–116, 1775 pp. 103–104 and 1807 pp. 93–95.",
+      "consequence": "All three early books give the deacon’s requests for blessings. Cluj-Gherla 2024 pp. 33–34 omits them and uses Spirit for Duh. This does not identify the intervening Blaj edition."
     },
     {
       "id": "eastern-thin-2026-12:gap-romanian-filioque",
@@ -3775,7 +3820,7 @@
       "period": "1807–2014",
       "missing": "Whether “and the Son” was ever printed in the Creed of a Romanian Greek Catholic book.",
       "next_source": "The Creed in the books of 1870, 1905 and 1931.",
-      "consequence": "Only the books of 1756, 1775 and 1807 were seen to be without it."
+      "consequence": "The early Blaj printings and the Cluj-Gherla orders of 2024 and 2026 all name only the Father for procession. The intervening altar books remain unchecked."
     },
     {
       "id": "eastern-thin-2026-12:gap-macedonian-book",
@@ -3805,9 +3850,9 @@
       "id": "eastern-thin-2026-12:gap-belarusian-approval",
       "tradition_id": "eastern-expansion-2026-11:belarusian-uniate",
       "period": "1970–2023",
-      "missing": "A Roman act that approves the Belarusian Liturgy, and the printed books of Nadson.",
+      "missing": "A Roman act approving the Belarusian translation and the relationship between Minsk 2004 and the reported London book of 2005.",
       "next_source": "The Francis Skaryna library at London and the notices of the Congregation for the Eastern Churches.",
-      "consequence": "The approval rests on a newspaper."
+      "consequence": "The newspaper reports Roman approval. The Minsk book gives a general ecclesiastical blessing on PDF p. 3 without identifying the authority."
     }
   ]
 }

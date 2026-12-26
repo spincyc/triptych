@@ -124,6 +124,76 @@
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "A law for all the Eastern Churches. It names no book."
+    },
+    {
+      "id": "eastern-local-2026-12:zrndk-2023",
+      "title": "ZRNDK 2023, Hungarian Greek Catholic pilgrimage booklet",
+      "url": "https://www.gorogkatolikus.hu/zarandokfuzet.pdf",
+      "kind": "primary-book",
+      "inspection": "Read the Liturgy of the faithful on printed pp. 42–44, from the Cherubic Hymn through the offering.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "A booklet for participants. It cannot identify the edition on the altar."
+    },
+    {
+      "id": "eastern-local-2026-12:metropolia-2025",
+      "title": "Görögkatolikus Metropólia, Szeptember 1-jétől visszatérünk a Hiszekegy eredeti szövegéhez, 29 August 2025",
+      "url": "https://hd.gorogkatolikus.hu/Szeptember-1-jetol-visszaterunk-a-Hiszekegy-eredeti-szovegehez-2025-augusztus-29",
+      "kind": "official-retrospective",
+      "inspection": "Read the announcement of the Council of Hierarchs’ decision, the date it takes effect and both numbered changes.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "An official announcement. The signed resolution and any Roman act remain separate questions."
+    },
+    {
+      "id": "eastern-local-2026-12:hajdudorog-chrysostom",
+      "title": "Hajdúdorog archeparchy, Aranyszájú Szent János liturgiája",
+      "url": "https://hd.gorogkatolikus.hu/liturgia-aranyszaju-szent-janos-liturgiaja",
+      "kind": "primary-book",
+      "inspection": "Read the displayed Creed, the surrounding responses and the invocation of the Holy Spirit. The superseded Creed readings remain in HTML comments.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The archeparchy publishes this order online without identifying a printed edition or dating the update."
+    },
+    {
+      "id": "eastern-local-2026-12:minsk-2004",
+      "title": "Службоўнік, Minsk 2004, Belarusian Greek Catholic service book",
+      "url": "https://casasloviec.co.uk/uploads/pdf/Liturgikon2004.pdf",
+      "kind": "primary-book",
+      "inspection": "Read the title and blessing, the contents and closing credit, and the Creeds and epicleses of Chrysostom and Basil on the PDF images.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The blessing names no authority. The closing credit concerns the edition. The translator is identified separately on the download page."
+    },
+    {
+      "id": "eastern-local-2026-12:casasloviec-download",
+      "title": "Часасловец, Матэрыялы для запампаваньня",
+      "url": "https://casasloviec.co.uk/index.php-do%3Dstatic%26page%3Ddownload_pdf.htm",
+      "kind": "institutional-catalogue",
+      "inspection": "Read the Службоўнік entry and followed its Liturgikon2004.pdf file reference.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The site credits the translation to Fr A. Nadson. It supplies no Roman approval or identification with the London listing of 2005."
+    },
+    {
+      "id": "eastern-local-2026-12:ukrainian-basil-1980",
+      "title": "Священна і Божественна Літургія во святих отця нашого Василія Великого, Rome, 1980",
+      "url": "https://diasporiana.org.ua/wp-content/uploads/books/9141/file.pdf",
+      "kind": "primary-book",
+      "inspection": "Read the title, letter of 14 October 1980, Great Entrance, Creed, institution, invocation, commemorations and selected dismissals in the page images, PDF 3, 5–8, 53, 59–60, 65–70, 72–73 and 98–99.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "A Ukrainian text of Basil. Its readings cannot establish those of the Chrysostom book of 1968."
+    },
+    {
+      "id": "eastern-local-2026-12:ukrainian-presanctified-1984",
+      "title": "Божественна Літургія Передшеосвячених Дарів, Rome, title dated 1984, printing completed May 1991",
+      "url": "https://diasporiana.org.ua/wp-content/uploads/books/9142/file.pdf",
+      "kind": "primary-book",
+      "inspection": "Read the title and printer’s line, Josyf’s letter, Sunday preparation and the rubrics and prayers from the second prayer of the faithful through the Lord’s Prayer, PDF 3–11 and 65–74.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The title date and the date of this printing differ. Collation with a copy printed in 1984 remains open."
     }
   ],
   "stages": [
@@ -487,7 +557,7 @@
       ],
       "witness_ids": [],
       "witness_label": "Чин Священної і Божественної Літургії, Rome 1968",
-      "summary": "Chrysostom was printed in Rome in 1968, Basil in 1980 and the Presanctified in 1984. They were translated from the Slavonic book of Rome 1942 and the Greek book of Rome 1950.",
+      "summary": "Chrysostom appeared in Ukrainian at Rome in 1968, followed by Basil in 1980 and the Presanctified in 1984. Basil brackets “and the Son” in the Creed. In the Presanctified Liturgy the priest carries both gifts in silence while the deacon goes ahead with incense.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -499,10 +569,35 @@
           "source_id": "eastern-local-2026-12:philadelphia-books",
           "locus": "whole page",
           "claim": "Also gives 1968 for the full Ukrainian translation."
+        },
+        {
+          "source_id": "eastern-local-2026-12:ukrainian-basil-1980",
+          "locus": "Title and pp. 5–8",
+          "claim": "Josyf’s letter of 14 October 1980 presents the intereparchial commission’s translation for Ukrainian Catholic use. It commends retaining expressions from Church Slavonic."
+        },
+        {
+          "source_id": "eastern-local-2026-12:ukrainian-basil-1980",
+          "locus": "Basil, pp. 53, 59–60 and 72–73",
+          "claim": "At the Great Entrance and in the anaphora the pope of Rome precedes the patriarch. The Creed places the words for “and the Son” in square brackets."
+        },
+        {
+          "source_id": "eastern-local-2026-12:ukrainian-basil-1980",
+          "locus": "Basil, pp. 65–68",
+          "claim": "After the words over the bread and cup, the memorial and the offering, the priest invokes the Spirit upon the people and the gifts. The deacon asks for blessings of the bread and cup. The priest blesses both while speaking of the blood poured out for the life of the world. The deacon answers Amen three times."
+        },
+        {
+          "source_id": "eastern-local-2026-12:ukrainian-presanctified-1984",
+          "locus": "Title, printer’s line and pp. 5–10",
+          "claim": "The letter dated 6/19 January 1984 names a Rome Liturgikon of 1941 as the principal text. The commission added the psalms for the congregation. Josyf reports that many small parishes abroad had ceased to celebrate this Liturgy and urges its revival. The printer dates this copy to May 1991."
+        },
+        {
+          "source_id": "eastern-local-2026-12:ukrainian-presanctified-1984",
+          "locus": "Presanctified, pp. 65–74",
+          "claim": "The priest carries the diskos on his head and the cup at his breast. The deacon precedes him with incense. Neither speaks on the way. After the entrance, petitions and a prayer for those who receive Communion lead to the Lord’s Prayer without an anaphora."
         }
       ],
-      "limitations": "The books were not opened, so their Creed and anaphora are not described here.",
-      "reception": "Made in exile, then reprinted in Ukraine and used in thousands of new parishes after 1990."
+      "limitations": "The 1968 Chrysostom remains unread. The later foreword names the Slavonic book of 1942 and the Greek book of 1950. The 1984 letter gives 1941 for its own principal source. The precise copies behind the translations remain unidentified.",
+      "reception": "Josyf calls for the Presanctified Liturgy to be restored in communities abroad. The later foreword reports reprinting and widespread use of Ukrainian translations in Ukraine after 1990."
     },
     {
       "id": "eastern-local-2026-12:russian-books-before-1940",
@@ -532,6 +627,109 @@
       ],
       "limitations": "No particular printing is named, and none was opened.",
       "reception": "They were replaced by the Roman books of 1940 and 1942."
+    },
+    {
+      "id": "eastern-local-2026-12:hungarian-creed-2023",
+      "tradition_id": "hungarian-reception:hajdudorog",
+      "label": "Hungarian Creed in a pilgrimage booklet",
+      "date_label": "2023",
+      "start_year": 2023,
+      "end_year": 2023,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Creed in the Liturgy of the faithful.",
+      "components": [
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "ZRNDK 2023, p. 43",
+      "summary": "The people confess the Son as one in being with the Father using egyvalóságú. The Spirit proceeds from the Father and the Son.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "eastern-local-2026-12:zrndk-2023",
+          "locus": "Printed pp. 42–44, especially p. 43",
+          "claim": "The Creed between the call to guard the doors and the anaphora has egyvalóságú and includes the Son in the procession of the Spirit."
+        }
+      ],
+      "limitations": "This reading establishes the wording in the booklet. The earlier altar editions still need comparison.",
+      "reception": "Published for pilgrims. Recitation at a particular service is unverified."
+    },
+    {
+      "id": "eastern-local-2026-12:hungarian-creed-2025",
+      "tradition_id": "hungarian-reception:hajdudorog",
+      "label": "The Hungarian Council of Hierarchs revises two clauses of the Creed",
+      "date_label": "Effective 1 September 2025, announced 29 August",
+      "start_year": 2025,
+      "end_year": 2025,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "Hungarian Greek Catholic Creed, also printed online in the Liturgy of Chrysostom.",
+      "components": [
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Announcement of the metropolia and the archeparchy’s order of Chrysostom",
+      "summary": "The Council removes “and the Son” from the procession clause and replaces the Hungarian word for consubstantial. The archeparchy’s text keeps both changes within the Creed.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "eastern-local-2026-12:metropolia-2025",
+          "locus": "Opening and numbered sections 1 and 2",
+          "claim": "The metropolia gives the Council’s decision, the effective date and the two changes to the Creed."
+        },
+        {
+          "source_id": "eastern-local-2026-12:hajdudorog-chrysostom",
+          "locus": "Hiszek egy Istenben, clauses on the Son and the Holy Spirit",
+          "claim": "The displayed Creed has egylényegű and gives the Father alone as the source of procession. It names Father and Son together in the clause on worship."
+        }
+      ],
+      "limitations": "The decision concerns the Creed. It does not establish Roman approval of an entire liturgy or uniform use in every parish.",
+      "reception": "The archeparchy of Hajdúdorog gives both readings in its public order."
+    },
+    {
+      "id": "eastern-local-2026-12:belarusian-minsk-2004",
+      "tradition_id": "eastern-expansion-2026-11:belarusian-uniate",
+      "label": "Belarusian service book of Minsk",
+      "date_label": "Minsk 2004",
+      "start_year": 2004,
+      "end_year": 2004,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Two Creeds and two invocations of the Holy Spirit in the Belarusian service book.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Службоўнік, Minsk 2004",
+      "summary": "Both Chrysostom and Basil give the Creed without the Filioque. Each permits the Third Hour prayer according to custom. The priest’s words over both gifts differ between the two anaphoras.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "eastern-local-2026-12:minsk-2004",
+          "locus": "PDF 2–3 and 270–271",
+          "claim": "The book names Minsk and 2004 and states that it has an ecclesiastical blessing. It lists Chrysostom, Basil and the Presanctified. The final credit names Сяргей Стасевіч and Аляксандар Трафіменка for work on the edition."
+        },
+        {
+          "source_id": "eastern-local-2026-12:casasloviec-download",
+          "locus": "Службоўнік entry linking Liturgikon2004.pdf",
+          "claim": "The site attributes the translation to Alexander Nadson."
+        },
+        {
+          "source_id": "eastern-local-2026-12:minsk-2004",
+          "locus": "Chrysostom p. 62 and Basil p. 140, PDF 61 and 139",
+          "claim": "The priest says the Creed with the people. Both texts name only the Father for procession and name the Father and Son together for worship."
+        },
+        {
+          "source_id": "eastern-local-2026-12:minsk-2004",
+          "locus": "Chrysostom pp. 67–68 and Basil pp. 148–150, PDF 66–67 and 147–149",
+          "claim": "Both allow the Third Hour prayer where customary after three bows. At the joint blessing Chrysostom asks for change by the Holy Spirit and Basil speaks of blood poured out for the life of the world. The deacon answers Amen three times in both."
+        }
+      ],
+      "limitations": "The blessing names no issuing body or date. The website credits the translation to Nadson. Its relation to the 2005 London listing is unresolved.",
+      "reception": "The book identifies the Belarusian Greek Catholic Church. The edition used for the Minsk service of 1990 remains unknown."
     }
   ],
   "transitions": [
@@ -2348,6 +2546,90 @@
       "historical_parentage": "established",
       "git_ancestry": false,
       "text_inheritance": false
+    },
+    {
+      "id": "eastern-local-2026-12:hungarian-creed-2023-to-2025",
+      "from_stage": "eastern-local-2026-12:hungarian-creed-2023",
+      "to_stage": "eastern-local-2026-12:hungarian-creed-2025",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "The announcement dates the two changes seen by comparing the pilgrimage booklet with the archeparchy’s order.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The Creed uses egyvalóságú for the Son’s unity of being with the Father.",
+          "after": "The Creed uses egylényegű for the Son’s unity of being with the Father.",
+          "locus_before": "ZRNDK 2023, p. 43, clause on the Son",
+          "locus_after": "Hajdúdorog, Chrysostom, Creed, clause on the Son",
+          "evidence": [
+            {
+              "source_id": "eastern-local-2026-12:zrndk-2023",
+              "locus": "Printed pp. 42–44, especially p. 43",
+              "claim": "The Creed between the call to guard the doors and the anaphora has egyvalóságú and includes the Son in the procession of the Spirit."
+            },
+            {
+              "source_id": "eastern-local-2026-12:metropolia-2025",
+              "locus": "Opening and numbered sections 1 and 2",
+              "claim": "The metropolia gives the Council’s decision, the effective date and the two changes to the Creed."
+            },
+            {
+              "source_id": "eastern-local-2026-12:hajdudorog-chrysostom",
+              "locus": "Hiszek egy Istenben, clauses on the Son and the Holy Spirit",
+              "claim": "The displayed Creed has egylényegű and gives the Father alone as the source of procession. It names Father and Son together in the clause on worship."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The Spirit proceeds from the Father and the Son.",
+          "after": "The Spirit proceeds from the Father. The Son is still named with the Father in the clause on worship.",
+          "locus_before": "ZRNDK 2023, p. 43, clause on the Holy Spirit",
+          "locus_after": "Hajdúdorog, Chrysostom, Creed, clause on the Holy Spirit",
+          "evidence": [
+            {
+              "source_id": "eastern-local-2026-12:zrndk-2023",
+              "locus": "Printed pp. 42–44, especially p. 43",
+              "claim": "The Creed between the call to guard the doors and the anaphora has egyvalóságú and includes the Son in the procession of the Spirit."
+            },
+            {
+              "source_id": "eastern-local-2026-12:metropolia-2025",
+              "locus": "Opening and numbered sections 1 and 2",
+              "claim": "The metropolia gives the Council’s decision, the effective date and the two changes to the Creed."
+            },
+            {
+              "source_id": "eastern-local-2026-12:hajdudorog-chrysostom",
+              "locus": "Hiszek egy Istenben, clauses on the Son and the Holy Spirit",
+              "claim": "The displayed Creed has egylényegű and gives the Father alone as the source of procession. It names Father and Son together in the clause on worship."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "eastern-local-2026-12:zrndk-2023",
+          "locus": "Printed pp. 42–44, especially p. 43",
+          "claim": "The Creed between the call to guard the doors and the anaphora has egyvalóságú and includes the Son in the procession of the Spirit."
+        },
+        {
+          "source_id": "eastern-local-2026-12:metropolia-2025",
+          "locus": "Opening and numbered sections 1 and 2",
+          "claim": "The metropolia gives the Council’s decision, the effective date and the two changes to the Creed."
+        },
+        {
+          "source_id": "eastern-local-2026-12:hajdudorog-chrysostom",
+          "locus": "Hiszek egy Istenben, clauses on the Son and the Holy Spirit",
+          "claim": "The displayed Creed has egylényegű and gives the Father alone as the source of procession. It names Father and Son together in the clause on worship."
+        }
+      ],
+      "limitations": "The Council identifies the earlier wording. The booklet is a witness to it. There is no evidence the editors used this copy.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
     }
   ],
   "gaps": [
@@ -2363,9 +2645,9 @@
       "id": "eastern-local-2026-12:hungarian-creed-today",
       "tradition_id": "hungarian-reception:hajdudorog",
       "period": "1882 to today",
-      "missing": "The Creed in the altar books of 1882, 1920 and later, and whether “and the Son” is said now; any Roman approval of the Hungarian Liturgy.",
-      "next_source": "The library of the Saint Athanasius college at Nyíregyháza. The Holy See’s register for 2004–2013 and the yearly reports of the Congregation that were searched have none.",
-      "consequence": "The page can tell of the people’s prayer books only."
+      "missing": "The Creed in the printed altar books of 1882 and 1920 and their successors, and any Roman approval for the Hungarian Liturgy.",
+      "next_source": "Compare the 1882 book and the 1920 Liturgikon at Saint Athanasius College, Nyíregyháza, with the 1949 replacement and subsequent altar books. Locate the approval file separately.",
+      "consequence": "The Hungarian rule from September 2025 and the archeparchy’s displayed text are clear. The 2023 pilgrimage booklet cannot date the earlier altar wording."
     },
     {
       "id": "eastern-local-2026-12:bulgarian-book-changes",
@@ -2387,9 +2669,9 @@
       "id": "eastern-local-2026-12:belarusian-nadson-books",
       "tradition_id": "eastern-expansion-2026-11:belarusian-uniate",
       "period": "1970s to today",
-      "missing": "The Belarusian translations of Alexander Nadson, their approval and their Creed.",
-      "next_source": "The Skaryna Library in London. The bibliography used before is no longer online.",
-      "consequence": "The page can tell of the old Slavonic books only."
+      "missing": "The Roman act for Nadson’s translations, the first editions and the relationship of the Minsk book to the reported London issue of 2005.",
+      "next_source": "Compare the title, approval and both Creeds in the London copy at the Skaryna Library with Minsk 2004, pp. 62 and 140.",
+      "consequence": "The Creed is known for both liturgies in Minsk 2004. The generic ecclesiastical blessing cannot identify a Roman act."
     },
     {
       "id": "eastern-local-2026-12:ruski-krstur-ruthenian-language",
@@ -2411,9 +2693,9 @@
       "id": "eastern-local-2026-12:ukrainian-abroad-creed",
       "tradition_id": "byzantine-ruthenian",
       "period": "1968 to today",
-      "missing": "The Creed and the anaphora in the Ukrainian books of 1968, 1988 and 2024, and the English text of 1988.",
-      "next_source": "The printed book of 2024; the bilingual book of 1988.",
-      "consequence": "The page can tell of the language, but not of these words."
+      "missing": "The Creed and anaphora of the Ukrainian Chrysostom books of 1968 and 2024 and the corresponding English leaves of the Toronto printing of 1988.",
+      "next_source": "Compare Rome 1968 and the full 2024 service book with Toronto 1988, Ukrainian pp. 50–59. Check the English section of ISBN 0-9618683-0-9 against Edmonton 2012, pp. 79–89.",
+      "consequence": "Basil 1980 and Chrysostom 1988 both bracket “and the Son” in Ukrainian. Edmonton 2012 names the 1988 translation but leaves the words out in both languages. Its English Creed cannot be assumed to reproduce the earlier printing exactly."
     },
     {
       "id": "eastern-local-2026-12:russian-decree-1908",

@@ -4359,6 +4359,45 @@ transition = "roman-stages-restore-holyweek"
 change = 0
 why = "The same change is given from the act’s own list of differences."
 
+[[events]]
+use = "roman"
+id = "2021-translations"
+title = "Approving translations of the Missal"
+stages = ["western-collations-2026-12:translation-2021"]
+
+[[events]]
+use = "roman"
+id = "2024-teresa"
+title = "St Teresa of Calcutta"
+stages = ["western-collations-2026-12:teresa-2024"]
+
+[[changes]]
+use = "roman"
+part = "rubrics"
+state = "rubric"
+says = "The bishops’ conference approves the translation. The Holy See confirms the acts. The decree singles out the Eucharistic Prayers and the people’s responses for particular care."
+pin = "5445090adf58"
+transition = "western-collations-2026-12:translation-2021-change"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "feasts"
+state = "added"
+says = "An optional memorial of St Teresa of Calcutta enters the General Roman Calendar on 5 September."
+pin = "12853f272509"
+transition = "western-collations-2026-12:teresa-2024-change"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "collect"
+state = "added"
+says = "The new collect recalls Christ’s thirst and asks that we may serve him in those who suffer."
+pin = "36f6932f61d9"
+transition = "western-collations-2026-12:teresa-2024-change"
+change = 1
+
 # ============================================================================
 # Ruthenian and Ukrainian
 # ============================================================================
@@ -5101,8 +5140,8 @@ stages = ["eastern-councils-2026-12:ruthenian-lviv-1891"]
 use = "ruthenian"
 part = "communion"
 state = "rubric"
-says = "Babies and small children are no longer to receive Communion, where this can end without scandal. The bishops say themselves that the East has always given it to them."
-pin = "e656e7252d51"
+says = "Where this can be done without scandal, the newly baptised are no longer to taste the Blood and children are to wait until they have been taught, examined and found able to discern the body of Christ."
+pin = "9bda29be8ec2"
 transition = "eastern-councils-2026-12:ruth-1692-to-zamosc"
 change = 0
 
@@ -5146,8 +5185,8 @@ change = 4
 use = "ruthenian"
 part = "creed"
 state = "rubric"
-says = "“And the Son” must always be said in the Creed."
-pin = "2f8569bf7c89"
+says = "The Vilnius book of 1692 already prints “and the Son”. Zamość requires the addition in print and in public and private recitation of the Creed."
+pin = "98e07101bee1"
 transition = "eastern-councils-2026-12:ruth-1692-to-zamosc-creed"
 change = 0
 
@@ -5201,6 +5240,39 @@ why = "This is a difference in the size of the letters, not in the words."
 transition = "byzantine-collations-2026-12:lviv-1929-to-1930-small-liturgikon"
 change = 2
 why = "The same change is shown against the book of 1899."
+
+[[events]]
+use = "ruthenian"
+id = "canada-2005"
+title = "The Creed in Ukrainian Catholic parishes in Canada"
+stages = ["byzantine-collations-2026-12:ukrainian-canada-creed-2005"]
+
+[[changes]]
+use = "ruthenian"
+part = "entrances"
+state = "rubric"
+says = "At the Great Entrance the pope must be identified unambiguously. The Vilnius book already names him first."
+pin = "da8ce1cdd03b"
+transition = "byzantine-collations-2026-12:vilnius-1692-to-zamosc"
+change = 0
+
+[[changes]]
+use = "ruthenian"
+part = "communion"
+state = "rubric"
+says = "The priest must consecrate the particles offered in honour of Mary and the saints and distribute them at Communion. The synod reports that some missals said otherwise."
+pin = "d06241244659"
+transition = "byzantine-collations-2026-12:vilnius-1692-to-zamosc"
+change = 1
+
+[[changes]]
+use = "ruthenian"
+part = "creed"
+state = "removed"
+says = "In Canada the Ukrainian Catholic bishops direct that “and the Son” be omitted from the Creed. Some people already say it this way."
+pin = "b779d17c067d"
+transition = "byzantine-collations-2026-12:ruth1942-to-canada-2005"
+change = 0
 
 # ============================================================================
 # Greek, printed at Rome
@@ -6804,7 +6876,7 @@ use = "melkite"
 part = "book"
 state = "rubric"
 says = "Rome writes in 1838 that only Missals which it has approved may be used. They must follow the Greek book printed at Rome in 1754 and have the direction to pray for the pope."
-pin = "5b905fcd3b35"
+pin = "68e5195f662a"
 transition = "eastern-councils-2026-12:mel-1806-to-1835"
 change = 4
 
@@ -6922,6 +6994,21 @@ transition = "eastern-expansion-2026-11:melkite-badaouy-to-office1997"
 change = 1
 why = "These are books of the daily offices, not of the Liturgy."
 
+[[events]]
+use = "melkite"
+id = "1838"
+title = "Rome directs the Melkites to follow the Greek book of 1754"
+stages = ["eastern-councils-2026-12:melkite-standard-1838"]
+
+[[changes]]
+use = "melkite"
+part = "naming"
+state = "rubric"
+says = "In a letter to Patriarch Mazlum, Propaganda requires a rubric directing priests to commemorate the pope at Mass."
+pin = "f1c9f29d71fe"
+transition = "eastern-councils-2026-12:greek-1754-to-melkite-1838"
+change = 0
+
 # ============================================================================
 # Romanian
 # ============================================================================
@@ -6934,6 +7021,11 @@ group = "Byzantine"
 about = "The Liturgy of the Romanian Greek Catholics. They joined Rome between 1697 and 1700 and kept the rite of the Eastern Church. Their books were printed at Blaj from 1756, in Romanian, and the search for the right words is part of their history."
 open = "1870.institution"
 traditions = ["romanian-blaj:historical"]
+
+[[uses.parts]]
+id = "epiclesis"
+name = "Invocation of the Holy Spirit"
+group = "Eucharistic Prayer"
 
 [[uses.parts]]
 id = "creed"
@@ -7245,6 +7337,33 @@ says = "Each altar has only one Mass a day, unless the bishop allows more. Pries
 pin = "d52decb0bf14"
 transition = "eastern-councils-2026-12:ro-1872-to-1900-altar"
 change = 0
+
+[[events]]
+use = "romanian"
+id = "2024"
+title = "Cluj-Gherla publishes the Liturgy for St Nicholas"
+stages = ["romanian-blaj:cluj-2024"]
+
+[[changes]]
+use = "romanian"
+part = "naming"
+state = "added"
+transition = "romanian-blaj:1756-to-cluj-2024"
+change = 0
+
+[[changes]]
+use = "romanian"
+part = "epiclesis"
+state = "reworded"
+transition = "romanian-blaj:1756-to-cluj-2024"
+change = 1
+
+[[changes]]
+use = "romanian"
+part = "epiclesis"
+state = "rubric"
+transition = "romanian-blaj:1756-to-cluj-2024"
+change = 2
 
 # ============================================================================
 # Hungarian
@@ -7781,6 +7900,32 @@ says = "Rome approves new Hungarian Gospel texts on trial. They slowly take the 
 pin = "cb6ac94fe2b1"
 transition = "byzantine-small-2026-12:gospel-1925-to-2017"
 change = 0
+
+[[events]]
+use = "hungarian"
+id = "2023"
+title = "The Creed in a pilgrimage booklet"
+stages = ["eastern-local-2026-12:hungarian-creed-2023"]
+
+[[events]]
+use = "hungarian"
+id = "2025"
+title = "The bishops change two clauses of the Creed"
+stages = ["eastern-local-2026-12:hungarian-creed-2025"]
+
+[[changes]]
+use = "hungarian"
+part = "creed"
+state = "reworded"
+transition = "eastern-local-2026-12:hungarian-creed-2023-to-2025"
+change = 0
+
+[[changes]]
+use = "hungarian"
+part = "creed"
+state = "removed"
+transition = "eastern-local-2026-12:hungarian-creed-2023-to-2025"
+change = 1
 
 # ============================================================================
 # Slovak
@@ -9494,6 +9639,12 @@ pin = "cc372a3e9190"
 transition = "byzantine-small-2026-12:exarchate-1940-to-dispersed-1945"
 change = 0
 
+[[events]]
+use = "belarusian"
+id = "2004"
+title = "The Minsk service book in Belarusian"
+stages = ["eastern-local-2026-12:belarusian-minsk-2004"]
+
 # ============================================================================
 # Georgian
 # ============================================================================
@@ -10856,6 +11007,24 @@ transition = "stages-malabar-restoration-to-reception"
 change = 1
 why = "This repeats what the books of 1960 had already done."
 
+[[changes]]
+use = "malabar"
+part = "anaphora"
+state = "moved"
+says = "The gathered servants offer the memorial before the words over the bread and cup in 2021. In the Raza of 1986 they appear after the command to remember."
+pin = "78f604108d01"
+transition = "stages-malabar-raza-third-ghanta"
+change = 0
+
+[[changes]]
+use = "malabar"
+part = "directions"
+state = "rubric"
+says = "At the bread and at the cup the 2021 Malayalam Raza prints one cross where the 1986 book prints three. Each formula still ends with Amen."
+pin = "dc67ba5e264f"
+transition = "stages-malabar-raza-third-ghanta"
+change = 1
+
 # ============================================================================
 # Maronite
 # ============================================================================
@@ -11326,8 +11495,8 @@ stages = ["eastern-councils-2026-12:mar-bkerke-1856"]
 use = "maronite"
 part = "creed"
 state = "rubric"
-says = "The synod accepts the Creed of the Latin Mass, with the words “and the Son”. It is to be sung on Sundays and feasts."
-pin = "a2d3f25ce798"
+says = "The synod accepts the Creed of the Latin Mass, with the words “and the Son”. It is to be sung or read at least on Sundays and greater solemnities."
+pin = "209f338c1728"
 transition = "eastern-councils-2026-12:mar-1500-to-1580"
 change = 0
 
@@ -11344,8 +11513,8 @@ change = 1
 use = "maronite"
 part = "book"
 state = "replaced"
-says = "The Missal printed at Rome is to be used everywhere. The pope’s envoy had brought two hundred copies."
-pin = "7b44fe11397c"
+says = "All are to use the newly printed Missal from Rome. Another copy must be corrected to match it, signed and sealed by the patriarch."
+pin = "782d617f19d0"
 transition = "eastern-councils-2026-12:mar-1580-to-1596"
 change = 0
 
@@ -11353,8 +11522,8 @@ change = 0
 use = "maronite"
 part = "communion"
 state = "rubric"
-says = "The priest receives Communion first and then gives it to those present, both the bread and the cup."
-pin = "db819435ec9c"
+says = "The priest receives both kinds first, then distributes Communion in both kinds, including by dipping portions in the chalice."
+pin = "39c61dfba862"
 transition = "eastern-councils-2026-12:mar-1580-to-1596"
 change = 1
 
@@ -13519,6 +13688,12 @@ transition = "armenian-eucharistic-stages:lviv-torosowicz-to-theatine"
 change = 0
 why = "This is a plan for a common Missal. Its result is not known."
 
+[[events]]
+use = "armenian"
+id = "transylvania-1689"
+title = "The Transylvanian profession leaves the Creed unsettled"
+stages = ["armenian-eucharistic-stages:transylvania-1689"]
+
 # ============================================================================
 # Coptic Catholic
 # ============================================================================
@@ -14210,8 +14385,8 @@ change = 0
 use = "coptic"
 part = "elevation"
 state = "rubric"
-says = "The priest lifts up the middle piece of the bread, and candles and a cross are lifted with it. The people uncover their heads. On Sundays they kneel, on other days they bow down to the ground."
-pin = "898f7271c17d"
+says = "The people answer the deacon twice with “Lord, have mercy”. The priest raises the middle piece with both hands and proclaims “Holy things to the holy”. The people bow their heads."
+pin = "a15f8a714623"
 transition = "oriental-depth-2026-12:ibn-kabar-to-gabriel-v"
 change = 1
 
@@ -14274,7 +14449,7 @@ use = "coptic"
 part = "communion"
 state = "rubric"
 says = "People always stand to receive Communion. In church they kneel only on the day of Pentecost."
-pin = "90e129bb4049"
+pin = "b6259eed7f35"
 transition = "oriental-depth-2026-12:gabriel-v-to-vansleb"
 change = 4
 
@@ -14331,6 +14506,12 @@ says = "Basil’s prayer is said on all days of the year but four. Gregory’s i
 pin = "a158b21558f5"
 transition = "oriental-depth-2026-12:1736-to-1882-daily-use"
 change = 3
+
+[[events]]
+use = "coptic"
+id = "2013"
+title = "When Gregory and Cyril are prayed"
+stages = ["eastern-thin-2026-12:coptic-days-2013"]
 
 # ============================================================================
 # Ge’ez (Ethiopian and Eritrean)
@@ -14936,8 +15117,8 @@ change = 0
 use = "geez"
 part = "creed"
 state = "rubric"
-says = "The manuscripts have the Creed without “and the Son”. Among the texts that Samuel Mercer compared, only the book printed at Rome in 1548 has these words. Otherwise the Creed is nearly the same in all."
-pin = "e624affe2095"
+says = "The Creed leaf is missing from Or. 545. Or. 546 and Mercer’s translation give procession from the Father alone. The Roman book of 1548 and the Catholic printing at Asmara name Father and Son."
+pin = "29ea16779528"
 transition = "oriental-depth-2026-12:1670-to-1914"
 change = 1
 
@@ -14949,6 +15130,42 @@ says = "This manuscript has fourteen great prayers: that of the Apostles, which 
 pin = "1ae1e97d36d4"
 transition = "oriental-depth-2026-12:1670-to-1914"
 change = 2
+
+[[changes]]
+use = "geez"
+part = "words"
+state = "reworded"
+says = "The Roman printing names the bread in the words of Christ. Asmara names it in the account of the Supper and gives a shorter formula, with a profession of faith after Christ takes bread."
+pin = "01fc59d5b91c"
+transition = "alexandrian-stages-geez1548-asmara-apostles"
+change = 0
+
+[[changes]]
+use = "geez"
+part = "words"
+state = "reworded"
+says = "In the words over the cup Asmara likewise leaves the name of the vessel in the preceding account. The priest blesses the cup three times."
+pin = "bcc0fc5dbb7a"
+transition = "alexandrian-stages-geez1548-asmara-apostles"
+change = 1
+
+[[changes]]
+use = "geez"
+part = "words"
+state = "reworded"
+says = "Rome recalls the death and resurrection of Christ in words addressed to him. Asmara recalls them in a prayer to the Father about his Son."
+pin = "1d7611fcb88f"
+transition = "alexandrian-stages-geez1548-asmara-apostles"
+change = 2
+
+[[changes]]
+use = "geez"
+part = "epiclesis"
+state = "reworded"
+says = "In Rome the priest asks for the Spirit and power upon the bread and cup. In Asmara he asks that they be sent to us at the receiving of the gifts."
+pin = "7f7fd8be80ae"
+transition = "alexandrian-stages-geez1548-asmara-apostles"
+change = 3
 
 # ============================================================================
 # Ambrosian
@@ -15078,7 +15295,7 @@ use = "ambrosian"
 part = "feasts"
 state = "removed"
 says = "The Mass of Saint Veronica, printed in 1475, is no longer in the book. When it was taken out is not known."
-pin = "33b7b8a33c1d"
+pin = "12b748099656"
 transition = "ambrosian-veronica-removal"
 change = 0
 
@@ -15618,7 +15835,7 @@ change = 1
 use = "ambrosian"
 part = "names"
 state = "removed"
-says = "Ten names leave the great prayer, and Ambrose himself is one of them. The list of saints now stops at Calimerius, an early bishop of Milan."
+says = "The ten names absent in 1594, including Ambrose, are still absent. The list ends at Calimerius."
 pin = "d0c0edcb3411"
 transition = "ambrosian-italy-2026-12:1560-to-1609-order"
 change = 0
@@ -15897,7 +16114,7 @@ change = 3
 use = "ambrosian"
 part = "names"
 state = "added"
-says = "Ambrose is named again in the first eucharistic prayer. His name had been missing there since the Missal of 1609."
+says = "Ambrose is named again in the first eucharistic prayer. His name was already absent there in the Missal of 1594."
 pin = "ea4afc153ab0"
 transition = "ambrosian-italy-2026-12:1954-to-1976-order"
 change = 4
@@ -15916,6 +16133,131 @@ why = "A scholar’s account of a change that we have since compared in the book
 transition = "ambrosian-nativity-preface-revision"
 change = 2
 why = "A scholar’s account of a change that we have since compared in the books."
+
+[[changes]]
+use = "ambrosian"
+part = "opening"
+state = "rubric"
+says = "Priest and ministers still alternate the verses of Judica me."
+pin = "60acc60436ad"
+transition = "ambrosian-1594-to-1609-order"
+change = 0
+
+[[set_aside]]
+transition = "ambrosian-1594-to-1609-order"
+change = 1
+why = "The source comparison records continuity at this point. The priest names Ambrose twice in the Confiteor."
+
+[[set_aside]]
+transition = "ambrosian-1594-to-1609-order"
+change = 2
+why = "The source comparison records continuity at this point. In Te igitur both books include the emperor and the king and duke."
+
+[[changes]]
+use = "ambrosian"
+part = "canon"
+state = "rubric"
+says = "After the two names the priest prays briefly with hands joined."
+pin = "2ea699bd6517"
+transition = "ambrosian-1594-to-1609-order"
+change = 3
+
+[[set_aside]]
+transition = "ambrosian-1594-to-1609-order"
+change = 4
+why = "The source comparison records continuity at this point. The list in Communicantes ends with Calimerius already in 1594."
+
+[[changes]]
+use = "ambrosian"
+part = "canon"
+state = "rubric"
+says = "The book of 1609 prints seasonal alternatives between Communicantes and the common Hanc igitur."
+pin = "de96d1c117c9"
+transition = "ambrosian-1594-to-1609-order"
+change = 5
+
+[[changes]]
+use = "ambrosian"
+part = "canon"
+state = "rubric"
+says = "The priest washes his fingers in silence between Quam oblationem and Qui pridie."
+pin = "4b2ce37883d5"
+transition = "ambrosian-1594-to-1609-order"
+change = 6
+
+[[set_aside]]
+transition = "ambrosian-1594-to-1609-order"
+change = 7
+why = "The source comparison records continuity at this point. The memorial command at the showing of the cup still names death, resurrection and the return of Christ."
+
+[[changes]]
+use = "ambrosian"
+part = "breaking"
+state = "rubric"
+says = "The breaking and the mixing both come before the Lord’s Prayer."
+pin = "76565a369cba"
+transition = "ambrosian-1594-to-1609-order"
+change = 8
+
+[[set_aside]]
+transition = "ambrosian-1594-to-1609-order"
+change = 9
+why = "The source comparison records continuity at this point. Before taking the Host the priest asks what he shall return and answers that he will take the bread of heaven."
+
+[[changes]]
+use = "ambrosian"
+part = "end"
+state = "rubric"
+says = "For the dead, Requiescant precedes Placeat and the blessing is omitted."
+pin = "e7e26c773667"
+transition = "ambrosian-1594-to-1609-order"
+change = 10
+
+[[set_aside]]
+transition = "ambrosian-1594-to-1609-order"
+change = 11
+why = "The source comparison records continuity at this point. Placeat addresses God and says “our service” in both books."
+
+[[changes]]
+use = "ambrosian"
+part = "opening"
+state = "removed"
+says = "In 1640 the opening moves directly from the reply to Introibo to Confitemini."
+pin = "1353e0f8e5b8"
+transition = "ambrosian-1609-to-1640-order"
+change = 0
+
+[[set_aside]]
+transition = "ambrosian-1609-to-1640-order"
+change = 1
+why = "The source comparison records continuity at this point. The common list in Communicantes still ends at Calimerius."
+
+[[changes]]
+use = "ambrosian"
+part = "end"
+state = "rubric"
+says = "The priest is now explicitly named as the alternative speaker at Procedamus."
+pin = "6f98f4fdfbe6"
+transition = "ambrosian-1609-to-1640-order"
+change = 2
+
+[[changes]]
+use = "ambrosian"
+part = "end"
+state = "reworded"
+says = "For the dead, the dismissal adds “these” before “all the faithful departed”."
+pin = "25995dc5cfcd"
+transition = "ambrosian-1609-to-1640-order"
+change = 3
+
+[[changes]]
+use = "ambrosian"
+part = "names"
+state = "removed"
+says = "In 1475 the Canon names Ambrose after Calimerius. By 1594 the list ends at Calimerius, though the priest still names Ambrose in the Confiteor."
+pin = "94e53ad252b4"
+transition = "ambrosian-1475-to-1594-saints"
+change = 0
 
 # ============================================================================
 # Mozarabic
@@ -19447,8 +19789,8 @@ change = 0
 use = "benedictine"
 part = "masses"
 state = "rubric"
-says = "Pope Benedict XII wants monks who are priests to say Mass two or three times a week, and once a week in small houses or at the schools. In 1303 a Paris abbey had asked for one Mass a month at least."
-pin = "bb85f30375b0"
+says = "In 1336 Benedict XII urges priests living in conventual houses to say Mass twice or three times a week and those elsewhere at least weekly. He preserves more frequent local customs."
+pin = "32fa86df0fae"
 transition = "orders-two-2026-12:peter-to-benedict12"
 change = 0
 
@@ -19568,6 +19910,31 @@ says = "Rome approves the Trappists’ own Latin Masses in 1975. Trappists are C
 pin = "51d75e7328c1"
 transition = "orders-two-2026-12:cistercian-to-ocso-1975"
 change = 0
+
+[[set_aside]]
+transition = "bursfelde:1498-1518-succession"
+change = 0
+why = "The source comparison records continuity at this point. In both books the priest prays over the wine and water and signs the cup before the opening psalm."
+
+[[set_aside]]
+transition = "bursfelde:1498-1518-succession"
+change = 1
+why = "The source comparison records continuity at this point. Both books have the priest confess to God, Mary, the saints and his brother, naming pride and sins of thought, word, deed and omission."
+
+[[set_aside]]
+transition = "bursfelde:1498-1518-succession"
+change = 2
+why = "The source comparison records continuity at this point. In both books the priest asks for mercy three times and says “Lord, I am not worthy” once."
+
+[[set_aside]]
+transition = "bursfelde:1498-1518-succession"
+change = 3
+why = "The source comparison records continuity at this point. Both books include “May they rest in peace” among the dismissals and omit the following prayer for the faithful departed at Masses for the dead."
+
+[[set_aside]]
+transition = "bursfelde:1498-1518-succession"
+change = 4
+why = "The source comparison records continuity at this point. In both books the blessing comes before Placeat tibi, which calls the offering a sacrifice of praise and precedes the opening of John’s Gospel."
 
 # ============================================================================
 # Gilbertine
@@ -22988,7 +23355,7 @@ change = 0
 use = "esztergom"
 part = "book"
 state = "replaced"
-says = "The Roman Missal is now in use in the cathedral of Esztergom and in many other churches of Hungary. Cardinal Pázmány asks the other bishops to bring it into their cathedrals too."
+says = "Cardinal Pázmány reports approval of the Masses of the Hungarian saints and use of the Roman Missal in his cathedral and many other churches. He asks other bishops to introduce it in their cathedrals."
 pin = "64ee5ccc86f9"
 transition = "north-danube-2026-12:to-patron-masses-1632"
 change = 1
@@ -23082,6 +23449,36 @@ says = "The bishop orders that in towns of Transylvania where people speak sever
 pin = "753088f78c0f"
 transition = "north-danube-2026-12:to-transylvania-1970"
 change = 1
+
+[[events]]
+use = "esztergom"
+id = "1631"
+title = "Rome allows the Hungarian propers"
+stages = ["latin-uses:esztergom-rites-1631"]
+
+[[events]]
+use = "esztergom"
+id = "1632-vienna"
+title = "A printing of the Hungarian proper"
+stages = ["latin-uses:esztergom-proper-1632"]
+
+[[changes]]
+use = "esztergom"
+part = "feasts"
+state = "rubric"
+says = "The Congregation of Rites permits the corrected Masses in Hungary."
+pin = "bfefb57320a5"
+transition = "latin-uses:esztergom-1630-to-1631"
+change = 0
+
+[[changes]]
+use = "esztergom"
+part = "book"
+state = "first"
+says = "The printed proper names Pázmány and the Congregation and cites the authority of Urban VIII."
+pin = "3722acf0d733"
+transition = "latin-uses:esztergom-1631-to-1632"
+change = 0
 
 # ============================================================================
 # Trier
@@ -27727,7 +28124,7 @@ called = "the Mass of the French dioceses"
 group = "Dioceses and countries"
 about = "For centuries nearly every French diocese had a Missal of its own. After 1570 some took the Roman one. In the eighteenth century most had new Missals again, many of them after that of Paris. Between 1839 and 1875 they went over to Rome, though Lyon kept its old ceremonies."
 open = "1736.canon"
-traditions = ["france-2026-12:dioceses", "france-2026-12:coutances", "france-2026-12:orleans", "france-2026-12:poitiers", "french-dioceses-b-batch4:meaux", "french-dioceses-b-batch4:nimes", "french-dioceses-b-batch4:rennes", "french-dioceses-b-batch4:saint-papoul", "french-dioceses-b-batch4:sees", "french-dioceses-b-batch4:soissons", "french-dioceses-b-batch4:toulouse", "french-dioceses-b-batch4:tours", "french-dioceses-b-batch4:troyes", "french-dioceses-b-batch4:vienne", "french-local-round2-bourges", "french-local-round2-langres", "french-local-round2-reims", "french-local-round2-rouen", "french-local-round2-sens", "historic-amiens-use", "historic-angers-use", "historic-autun-use", "historic-auxerre-use", "historic-besancon-use", "historic-bordeaux-use", "historic-toul-use"]
+traditions = ["france-2026-12:dioceses", "france-2026-12:coutances", "france-2026-12:orleans", "france-2026-12:poitiers", "french-dioceses-b-batch4:meaux", "french-dioceses-b-batch4:nimes", "french-dioceses-b-batch4:rennes", "french-dioceses-b-batch4:saint-papoul", "french-dioceses-b-batch4:sees", "french-dioceses-b-batch4:soissons", "french-dioceses-b-batch4:toulouse", "french-dioceses-b-batch4:tours", "french-dioceses-b-batch4:troyes", "french-dioceses-b-batch4:vienne", "french-local-round2-bourges", "french-local-round2-langres", "french-local-round2-reims", "french-local-round2-rouen", "french-local-round2-sens", "historic-amiens-use", "historic-angers-use", "historic-autun-use", "historic-auxerre-use", "historic-besancon-use", "historic-bordeaux-use", "historic-toul-use", "french-local-round2-cambrai", "french-local-round2-laon", "french-dioceses-b-batch4:saint-pol-de-leon"]
 
 [[uses.parts]]
 id = "opening"
@@ -29119,6 +29516,63 @@ pin = "0cbe0e97a3a4"
 transition = "france-2026-12:france-1962-to-today"
 change = 0
 
+[[events]]
+use = "france"
+id = "1496"
+title = "The Cambrai Missal printed by Higman"
+stages = ["french-local-round2-cambrai:book-1496"]
+
+[[events]]
+use = "france"
+id = "1507"
+title = "The small missal of Cambrai"
+stages = ["french-local-round2-cambrai:book"]
+
+[[events]]
+use = "france"
+id = "1526"
+title = "The Missal of Léon"
+stages = ["french-dioceses-b-batch4:saint-pol-de-leon-1526"]
+
+[[events]]
+use = "france"
+id = "1702-laon"
+title = "The earlier Laon Missal recalled in 1772"
+stages = ["french-local-round2-laon:book-1702"]
+
+[[events]]
+use = "france"
+id = "1773-laon"
+title = "The Laon Missal ordered in 1772"
+stages = ["french-local-round2-laon:book-1773"]
+
+[[changes]]
+use = "france"
+part = "canon"
+state = "reworded"
+says = "In the commemoration of the living, the small missal leaves out a separate mention of all faithful Christians after those present."
+pin = "552f0db35162"
+transition = "french-local-round2-cambrai:1496-to-1507-canon"
+change = 0
+
+[[changes]]
+use = "france"
+part = "canon"
+state = "reworded"
+says = "In Quam oblationem the small missal says God where the earlier book says almighty God."
+pin = "6ff27cfe6042"
+transition = "french-local-round2-cambrai:1496-to-1507-canon"
+change = 1
+
+[[changes]]
+use = "france"
+part = "canon"
+state = "reworded"
+says = "The commemoration of the dead drops a separate mention of all the faithful departed and puts the place for a name after the words about sleeping in peace."
+pin = "70ed80a7891c"
+transition = "french-local-round2-cambrai:1496-to-1507-canon"
+change = 2
+
 # ============================================================================
 # Germany and its neighbours
 # ============================================================================
@@ -29918,6 +30372,15 @@ state = "added"
 says = "The diocese of Speyer prints a second, larger edition of the Masses for its own saints, and with it a book of their readings."
 pin = "49250bc28866"
 transition = "germany-2026-12:own-masses-to-speyer-2023"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "book"
+state = "rubric"
+says = "The Constance Missal of 1505 marks two openings of the Gloria for Sundays. In 1603 it assigns Sundays the same opening as semidouble feasts and octaves other than those of Mary."
+pin = "c23d91f783a4"
+transition = "central-orders-2026-12:constance-1505-1603"
 change = 0
 
 # ============================================================================
@@ -36439,6 +36902,36 @@ pin = "2ccd44848a8d"
 transition = "spain-portugal-2026-12:to-spain-2026"
 change = 0
 
+[[events]]
+use = "iberia"
+id = "1975"
+title = "Communion in the hand in Portugal"
+stages = ["spain-portugal-2026-12:portugal-hand"]
+
+[[events]]
+use = "iberia"
+id = "1976"
+title = "Communion in the hand in Spain"
+stages = ["spain-portugal-2026-12:spain-hand"]
+
+[[changes]]
+use = "iberia"
+part = "communion"
+state = "rubric"
+says = "The Portuguese bishops direct the minister to place the Host in the hand of those who ask. They consume it before returning to their places."
+pin = "c2f4e58b2537"
+transition = "spain-portugal-2026-12:portugal-hand-reception"
+change = 0
+
+[[changes]]
+use = "iberia"
+part = "communion"
+state = "rubric"
+says = "In Barcelona the communicant may receive on the palm and bring the Host to the mouth with the other hand. The minister leaves time for the reply Amen."
+pin = "f765d847703c"
+transition = "spain-portugal-2026-12:spain-hand-reception"
+change = 0
+
 # ============================================================================
 # Congo (Zaire)
 # ============================================================================
@@ -37588,6 +38081,21 @@ pin = "70a056f34ad0"
 transition = "languages-missions:2001-to-2017"
 change = 0
 
+[[events]]
+use = "language"
+id = "kyiv-folia"
+title = "Prayers in Slavonic on the Kyiv leaves"
+stages = ["languages-missions:kyiv-folia"]
+
+[[changes]]
+use = "language"
+part = "whole"
+state = "added"
+says = "The Kyiv leaves preserve Mass prayers in Slavonic. For Clement they include a prayer over the gifts, a preface recalling Peter and a prayer after Communion."
+pin = "234893c652e6"
+transition = "languages-missions:885-to-kyiv-folia"
+change = 0
+
 # ============================================================================
 # Local forms
 # ============================================================================
@@ -37858,11 +38366,26 @@ change = 0
 [[uses]]
 id = "missions"
 title = "Asia, Africa and the Americas"
-called = "the Latin Mass in Asia, Africa and the Americas"
+called = "the Mass in Asia, Africa and the Americas"
 group = "By language and place"
-about = "The Latin Mass outside Europe up to the Second Vatican Council: what missionaries and their people did, and what bishops and Rome allowed, refused or took back. Later local forms and the Mass of Congo have pages of their own, and the page on language tells more of Mass in Chinese."
+about = "The Latin Mass outside Europe and the changes prescribed for the East Syriac Mass at Diamper. The records show what missionaries and their people did, and what bishops and Rome allowed, refused or took back. Later local forms and the Mass of Congo have pages of their own, and the page on language tells more of Mass in Chinese."
 open = "1615.head"
-traditions = ["global-mission-new-spain-roman", "global-mission-peru-lima-roman", "global-mission-japan-nagasaki-control", "global-mission-china-roman", "missions-2026-12:nine-masses", "missions-2026-12:mission-rules", "missions-2026-12:first-nations", "global-mission-philippines-adaptations", "missions-2026-12:africa", "global-mission-quebec-roman", "missions-2026-12:guarani", "missions-2026-12:united-states", "missions-2026-12:asia", "missions-2026-12:latin-america"]
+traditions = ["global-mission-new-spain-roman", "global-mission-peru-lima-roman", "global-mission-japan-nagasaki-control", "global-mission-china-roman", "missions-2026-12:nine-masses", "missions-2026-12:mission-rules", "missions-2026-12:first-nations", "global-mission-philippines-adaptations", "missions-2026-12:africa", "global-mission-quebec-roman", "missions-2026-12:guarani", "missions-2026-12:united-states", "missions-2026-12:asia", "missions-2026-12:latin-america", "global-mission-goa-diamper"]
+
+[[uses.parts]]
+id = "malabar-start"
+name = "Prayer before the Trisagion in Malabar"
+group = "Opening"
+
+[[uses.parts]]
+id = "malabar-litany"
+name = "Litany and commemorations in Malabar"
+group = "Word"
+
+[[uses.parts]]
+id = "malabar-anaphora"
+name = "Anaphora in Malabar"
+group = "Eucharistic Prayer"
 
 [[uses.parts]]
 id = "foot"
@@ -46115,7 +46638,7 @@ epiclesis = [
 id = "opening"
 title = "How Mass begins"
 about = "Prayers of preparation, the confession of sins, the greeting and the entrance."
-parts = ["opening", "start", "foot", "confession", "penance", "entrance", "greeting", "altar", "esztergom/preparation", "switzerland-savoy/preparation"]
+parts = ["malabar-start", "opening", "start", "foot", "confession", "penance", "entrance", "greeting", "altar", "esztergom/preparation", "switzerland-savoy/preparation"]
 
 [[themes]]
 id = "songs"
@@ -46139,7 +46662,7 @@ parts = ["creed"]
 id = "named"
 title = "Who is prayed for, and who is named"
 about = "Popes, bishops, rulers, saints, the living and the dead, and the councils a Church accepts."
-parts = ["faithful", "litany", "litanies", "ruler", "intercession", "living", "departed", "saints", "names", "naming", "pope", "councils"]
+parts = ["malabar-litany", "faithful", "litany", "litanies", "ruler", "intercession", "living", "departed", "saints", "names", "naming", "pope", "councils"]
 also = [
   { at = "ruthenian/1692.entrances", says = "The pope is named" },
   { at = "melkite/1839.anaphora", says = "The book printed at Rome" },
@@ -46158,7 +46681,7 @@ parts = ["offertory", "offerings", "gifts", "preparation", "cup", "hands", "pray
 id = "great-prayer"
 title = "The great prayer over bread and wine"
 about = "The Canon of the West and the anaphoras of the East: their words, their number, and the prefaces before them."
-parts = ["canon", "anaphora", "anaphoras", "preface", "prefaces", "dialogue", "sanctus", "thanksgiving", "second", "after", "invocation", "offering", "remembrance", "doxology", "aloud", "cistercian/season", "voice", "grapes", "chaldean/before-peace"]
+parts = ["malabar-anaphora", "canon", "anaphora", "anaphoras", "preface", "prefaces", "dialogue", "sanctus", "thanksgiving", "second", "after", "invocation", "offering", "remembrance", "doxology", "aloud", "cistercian/season", "voice", "grapes", "chaldean/before-peace"]
 
 [[themes]]
 id = "consecration"
@@ -46250,6 +46773,276 @@ id = "gestures"
 title = "Directions and gestures"
 about = "What priest and people do: standing, kneeling, moving, and the rules printed for them."
 parts = ["directions", "rubrics", "rules", "gestures", "movement", "people", "deacon", "private", "colours", "masses", "friars/altar", "canons-knights/altar", "benedictine/altar", "gilbertine/altar", "head", "place", "elevation"]
+
+[[events]]
+use = "missions"
+id = "1852"
+title = "Sunday solemnities in Quebec"
+stages = ["global-mission-regional-2026-11:quebec-solemnities-1852"]
+
+[[events]]
+use = "missions"
+id = "1854"
+title = "The second council of Quebec"
+stages = ["global-mission-regional-2026-11:quebec-council-1854"]
+
+[[events]]
+use = "missions"
+id = "1567"
+title = "The first council of Goa"
+stages = ["missions-2026-12:goa-1567"]
+
+[[events]]
+use = "missions"
+id = "1575"
+title = "Night Mass in Goa"
+stages = ["missions-2026-12:goa-1575"]
+
+[[events]]
+use = "missions"
+id = "1585-goa"
+title = "The reformed Missal and sung Mass in Goa"
+stages = ["missions-2026-12:goa-1585"]
+
+[[events]]
+use = "missions"
+id = "1592"
+title = "Who may approach the altar in Goa"
+stages = ["missions-2026-12:goa-1592"]
+
+[[events]]
+use = "missions"
+id = "1606"
+title = "Bishops, rulers and communicants in Goa"
+stages = ["missions-2026-12:goa-1606"]
+
+[[events]]
+use = "missions"
+id = "1599"
+title = "Diamper orders corrections in Malabar"
+stages = ["global-mission-regional-2026-11:goa-diamper-1599"]
+
+[[events]]
+use = "missions"
+id = "1606-malabar"
+title = "The corrected Malabar Mass in Latin"
+stages = ["global-mission-regional-2026-11:goa-latin-1606"]
+
+[[changes]]
+use = "missions"
+part = "feasts"
+state = "rubric"
+says = "The listed feasts may have solemn Mass on the following Sunday with commemorations. A church without a sung Mass has one Mass of the feast."
+pin = "693aac4cda4a"
+transition = "global-mission-regional-2026-11:quebec-1851-to-solemnities"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "communion"
+state = "rubric"
+says = "The second council asks for Communion during Mass when possible. A reasonable cause is needed to distribute it before or after Mass."
+pin = "b77489bca4a6"
+transition = "global-mission-regional-2026-11:quebec-1851-to-1854"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "rules"
+state = "rubric"
+says = "Priests are to study the rubrics and explain the ceremonies frequently during Mass."
+pin = "f6842daa6764"
+transition = "global-mission-regional-2026-11:quebec-1851-to-1854"
+change = 1
+
+[[changes]]
+use = "missions"
+part = "book"
+state = "rubric"
+says = "The council of Goa orders secular priests to follow Roman use. It recommends the same to religious in their convents where possible. The order predates the Roman Missal of 1570."
+pin = "26e52c29086f"
+transition = "missions-2026-12:to-goa-1567"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "vessels"
+state = "rubric"
+says = "Goa requires pure grape wine for Mass, bought when the ships arrive from Portugal or from someone who can vouch for its purity."
+pin = "10f04eb3b29c"
+transition = "missions-2026-12:to-goa-1567"
+change = 1
+
+[[changes]]
+use = "missions"
+part = "place"
+state = "rubric"
+says = "On feasts in Goa the Mass of the day belongs at the high altar even for a confraternity attached to another altar."
+pin = "1d26a37ea47f"
+transition = "missions-2026-12:to-goa-1567"
+change = 2
+
+[[changes]]
+use = "missions"
+part = "rules"
+state = "rubric"
+says = "Goa forbids Mass at night except at Christmas. The Easter procession begins at daybreak."
+pin = "de59a5fcc5e2"
+transition = "missions-2026-12:to-goa-1575"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "book"
+state = "rubric"
+says = "In Goa the council reports incomplete observance and requires clergy to conform to the reformed Missal and Breviary."
+pin = "544d6aee2f65"
+transition = "missions-2026-12:to-goa-1585"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "preface"
+state = "rubric"
+says = "In Goa sing the Preface at the sung Mass of the day on Sundays and feasts. The decree allows recitation in urgent necessity and at Masses for the dead with a sung litany."
+pin = "f48f47fe42bb"
+transition = "missions-2026-12:to-goa-1585"
+change = 1
+
+[[changes]]
+use = "missions"
+part = "creed"
+state = "rubric"
+says = "In Goa the Creed is to be sung. Recitation and playing it on the organ are forbidden."
+pin = "897daea90a89"
+transition = "missions-2026-12:to-goa-1585"
+change = 2
+
+[[changes]]
+use = "missions"
+part = "pater"
+state = "rubric"
+says = "At the sung Mass of the day on Sundays and feasts Goa requires the Our Father to be sung. The decree allows recitation in urgent necessity and at Masses for the dead with a sung litany."
+pin = "c011f47543e4"
+transition = "missions-2026-12:to-goa-1585"
+change = 3
+
+[[changes]]
+use = "missions"
+part = "vessels"
+state = "rubric"
+says = "In Goa the council renews the first council’s rule on wine. Provide unadulterated wine for vicars sent far away and inquire at visitations."
+pin = "2482c8e11ce4"
+transition = "missions-2026-12:to-goa-1585"
+change = 4
+
+[[changes]]
+use = "missions"
+part = "language"
+state = "rubric"
+says = "For the Christians of Malabar the council of Goa proposes translating the reformed Roman Missal and Breviary into Chaldean while Latin cannot be used. It also directs a review of existing Chaldean books."
+pin = "988c92e6b61e"
+transition = "missions-2026-12:to-goa-1585"
+change = 5
+
+[[changes]]
+use = "missions"
+part = "people"
+state = "rubric"
+says = "In Goa the council excludes enslaved and local laymen from handling sacred things and going up to the altar. It requires strict observance in city and collegiate churches and leaves other cases to the prelate as circumstances permit."
+pin = "bcedb6988e3f"
+transition = "missions-2026-12:to-goa-1592"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "rules"
+state = "rubric"
+says = "In directing churches to close at night the council of Goa refers expressly to the second council’s action III, decree 6."
+pin = "2beedf46a3bc"
+transition = "missions-2026-12:to-goa-1592"
+change = 1
+
+[[changes]]
+use = "missions"
+part = "book"
+state = "rubric"
+says = "In Goa the council receives the Ceremonial of Bishops of Clement VIII and recommends cathedral masters of ceremonies."
+pin = "3ab0dffc2e8e"
+transition = "missions-2026-12:to-goa-1606"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "rules"
+state = "rubric"
+says = "In the commemoration at Mass in Goa the pope and local bishop come before the king and viceroy. The council cites the Canon as one model."
+pin = "1786009995db"
+transition = "missions-2026-12:to-goa-1606"
+change = 1
+
+[[changes]]
+use = "missions"
+part = "communion"
+state = "rubric"
+says = "In Goa a local Christian is to show the minister a written or printed token from the confessor unless already known to be fit to receive Communion."
+pin = "58c3ac64d5ea"
+transition = "missions-2026-12:to-goa-1606"
+change = 2
+
+[[changes]]
+use = "missions"
+part = "book"
+state = "rubric"
+says = "Goa had proposed a translation of the Roman books. Diamper orders corrections to the local missals before they can be used, pending new directions or printed books from Rome."
+pin = "9caacaafef63"
+transition = "global-mission-regional-2026-11:goa-1585-to-diamper"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "malabar-start"
+state = "reworded"
+says = "The Latin translation follows the decree of Diamper in speaking of bodies illumined by the splendour of truth. The decree gives an older prayer about souls and knowledge of truth."
+pin = "70bd5b95a721"
+transition = "global-mission-regional-2026-11:diamper-to-latin-1606"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "malabar-litany"
+state = "reworded"
+says = "The deacon names pope and bishop where the decree of Diamper reports the patriarch of Babylon and bishop. The Latin translation leaves out the proposed title of pastor of the whole Catholic Church."
+pin = "998747c502c3"
+transition = "global-mission-regional-2026-11:diamper-to-latin-1606"
+change = 1
+
+[[changes]]
+use = "missions"
+part = "malabar-litany"
+state = "reworded"
+says = "The commemoration calls Mary mother of the living God, Saviour and Redeemer. It lacks the adjective meaning true in the proposed correction at Diamper."
+pin = "523ff90791d5"
+transition = "global-mission-regional-2026-11:diamper-to-latin-1606"
+change = 2
+
+[[changes]]
+use = "missions"
+part = "malabar-anaphora"
+state = "reworded"
+says = "The Latin order has the words for eternal and mystery of faith that Diamper ordered in the chalice formula. The celebrant kneels and shows each of the consecrated gifts to the people."
+pin = "a0bb2d44478b"
+transition = "global-mission-regional-2026-11:diamper-to-latin-1606"
+change = 3
+
+[[changes]]
+use = "missions"
+part = "malabar-anaphora"
+state = "moved"
+says = "Diamper moved the clause about the pledge out of the words over the chalice. The Latin order has it after the priest replaces the chalice. The pledge is for us until the end of the age."
+pin = "4cf9851e635f"
+transition = "global-mission-regional-2026-11:diamper-to-latin-1606"
+change = 4
 
 [[stories]]
 id = "people-prayer"
@@ -47268,7 +48061,7 @@ steps = [
   { at = "maronite/1596.communion" },
   { at = "armenian/1689.communion", says = "Babies no longer" },
   { at = "armenian/1689.communion", says = "At the Armenian Mass" },
-  { at = "ruthenian/zamosc.communion", says = "Babies and small" },
+  { at = "ruthenian/zamosc.communion", says = "Where this can be done without scandal" },
   { at = "maronite/1736.communion", says = "Lay people receive" },
   { at = "hungarian/1748.communion", says = "Babies receive" },
   { at = "melkite/1790.communion", says = "Priests may not" },
@@ -47300,12 +48093,13 @@ steps = [
 [[stories]]
 id = "names-in-milan-canon"
 title = "Kings, saints and Ambrose himself leave Milan’s great prayer"
-one_sentence = "The oldest books of Milan prayed for kings with their wives and children and named Ambrose; by 1609 his name was gone, the Missal of 1902 names no ruler, and since 1976 the first eucharistic prayer names Ambrose again."
-certainty = "Each name was checked in a book or in the edition of 1913, except those of 1499 and 1609, which rest on Le Brun and the editors of 1913. The names may have been changed already in 1594, in a missal that was not seen."
+one_sentence = "The oldest books of Milan prayed for kings with their wives and children and named Ambrose; by 1594 his name was gone, the Missal of 1902 names no ruler, and since 1976 the first eucharistic prayer names Ambrose again."
+certainty = "The list ends at Calimerius in both 1594 and 1609. The interval before 1594 still depends in part on Le Brun and the editors of 1913. The first omission has no certain date."
 steps = [
   { at = "ambrosian/biasca.names" },
   { at = "ambrosian/1475.names" },
   { at = "ambrosian/1499.names" },
+  { at = "ambrosian/1594.names" },
   { at = "ambrosian/1609.names" },
   { at = "ambrosian/1640.names" },
   { at = "ambrosian/1902.names" },
@@ -47620,7 +48414,7 @@ title = "May people bow to bread that is not yet consecrated?"
 one_sentence = "Ruthenian bishops in 1720 and Melkite bishops in 1751 forbade people to worship the bread and wine as they are carried to the altar; Benedict XIV told the Greeks in 1756 that the custom may stay and that priests must teach what it means."
 certainty = "The two synods are known from their acts and the letter of 1756 from an English translation. None of them tells whether people obeyed."
 steps = [
-  { at = "ruthenian/zamosc.entrances" },
+  { at = "ruthenian/zamosc.entrances", says = "Nobody may kneel" },
   { at = "melkite/1751.entrances" },
   { at = "greek/1756.entrances" },
 ]

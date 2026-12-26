@@ -1,0 +1,1381 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "gaps-central-northern-2026-12-26",
+  "title": "Central and northern Europe and the Low Countries",
+  "lane": "central-northern",
+  "side": "western",
+  "checked_on": "2026-12-26",
+  "reviewed_on": "2026-12-26",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/central-europe-2026-12.json",
+  "coverage_rows": [
+    "augsburg-bamberg-bremen-eichstatt",
+    "tournai"
+  ],
+  "baseline": "a380c76d37",
+  "assessment": {
+    "narrowed": 9,
+    "open": 49,
+    "closed": 3
+  },
+  "scope": "All questions in the listed dossiers at the baseline. An open question may have only a check against existing records. A narrowed question retains a specific unresolved part. Closed refers to the named question alone.",
+  "uses": [
+    {
+      "use": "The Latin Mass in Poland, Bohemia and Moravia",
+      "inventory": "src/sources/inventories/eucharistic-stages/central-europe-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "central-europe-2026-12:gap-wroclaw-roman",
+          "status": "narrowed",
+          "finding": "Hoeynck p. 292 n. 5 supplies 1592 for Roman books at Wrocław. The scope and legal date for Mass require the diocesan instrument."
+        },
+        {
+          "gap": "central-europe-2026-12:gap-rorate-1628",
+          "status": "open",
+          "finding": "The 1752 question reports an earlier Piotrków rule. The Prague synod quotation on Rorate is from 1605 and cannot supply the 1628 wording."
+        },
+        {
+          "gap": "central-europe-2026-12:gap-lithuania-old",
+          "status": "open",
+          "finding": "Vilnius evidence for Eastern rites, including the 1583 and 1692 print lines, cannot supply the medieval Latin Ordinary."
+        },
+        {
+          "gap": "central-europe-2026-12:gap-prague-roman",
+          "status": "open",
+          "finding": "The Prague directions of 1699 already presuppose an additional sung Mass according to the Roman Missal. The quoted 1605 synod passages do not date adoption."
+        },
+        {
+          "gap": "central-europe-2026-12:gap-olomouc-roman",
+          "status": "narrowed",
+          "finding": "Hoeynck p. 292 n. 5 points to 1591 for Roman books. The direction for Mass in 1694 presupposes the Missal but the episcopal instrument remains outstanding."
+        },
+        {
+          "gap": "central-europe-2026-12:gap-czech-missal-today",
+          "status": "closed",
+          "finding": "The Czech liturgical commission dates the complete book to Rome 1983 and documents the components and start of the 2015 reissue."
+        },
+        {
+          "gap": "central-europe-2026-12:gap-slovak-first",
+          "status": "narrowed",
+          "finding": "Juhaniak distinguishes the 1965 permission, the diocesan survey and the 1976 trial Missal from the full 1980 edition. Individual early altar fascicles remain uncollated."
+        }
+      ]
+    },
+    {
+      "use": "Named Mainz, Olomouc, German, Hungarian, Adriatic, Utrecht and Riga book witnesses",
+      "inventory": "src/sources/inventories/eucharistic-stages/central-europe-round3.json",
+      "dispositions": [
+        {
+          "gap": "central-europe-round3:gap-mainz-series",
+          "status": "open",
+          "finding": "The 1482 mandate and selected months compared with the Prüss print leave the later Mainz series untested."
+        },
+        {
+          "gap": "central-europe-round3:gap-olomouc-series",
+          "status": "open",
+          "finding": "The two surviving leaves in the 1499 BSB object cannot supply a full comparator to the 1488 mandate and calendar."
+        },
+        {
+          "gap": "central-europe-round3:gap-german-prints",
+          "status": "narrowed",
+          "finding": "Augsburg 1489, both 1510 editions and 1555 directly compared. Thum’s extra printed Trinity Preface clause, cancelled in the examined copy, documents a real difference. The catalogue supplies publication place and year. Appendices and timing of adoption remain open."
+        },
+        {
+          "gap": "central-europe-round3:gap-bamberg-prints",
+          "status": "open",
+          "finding": "The Bamberg 1490 and 1499 calendar checks do not supply the unread preliminaries or the 1507 text."
+        },
+        {
+          "gap": "central-europe-round3:gap-bremen-manuscripts",
+          "status": "open",
+          "finding": "The Bremen 1511 printing lacks a page-level match here with the manuscripts indexed at Usuarium 6975 and 6976."
+        },
+        {
+          "gap": "central-europe-round3:gap-eichstatt-print-series",
+          "status": "open",
+          "finding": "The second half of the Eichstätt calendars was compared. A different 1486 copy is needed for the missing first six months."
+        },
+        {
+          "gap": "central-europe-round3:gap-pecs-series",
+          "status": "open",
+          "finding": "The Pécs 1487 and 1499 records identify prints but do not align the surviving fragment leaves to both editions."
+        },
+        {
+          "gap": "central-europe-round3:gap-eger-context",
+          "status": "open",
+          "finding": "The Eger 1394 manuscript record and the 1509 ordinal do not establish manuscript provenance or the 1514 and 1563 contents."
+        },
+        {
+          "gap": "central-europe-round3:gap-split-layers",
+          "status": "open",
+          "finding": "The early leaves in Cod. 624 D have to be treated separately from the body. Neither dates reception at Split."
+        },
+        {
+          "gap": "central-europe-round3:gap-zadar-context",
+          "status": "open",
+          "finding": "The October and November leaves in Reg. lat. 2049 do not establish local use of the gradual itself."
+        },
+        {
+          "gap": "central-europe-round3:gap-utrecht-series",
+          "status": "open",
+          "finding": "The calendar of the second Snellaert copy and the Order of 1514 do not give matching passages for a textual comparison."
+        },
+        {
+          "gap": "central-europe-round3:gap-riga-dating",
+          "status": "open",
+          "finding": "The conflicting datings of Riga R 2665 require direct checks of the ownership note and changes of hand."
+        },
+        {
+          "gap": "central-europe-round3:split-post12c-and-clmae334",
+          "status": "open",
+          "finding": "Clmae 334 has been assigned to Zadar. Assigning it to Split would obscure the break after Cod. 624 D."
+        }
+      ]
+    },
+    {
+      "use": "Salzburg and Münster books and German-speaking diocesan Mass propers",
+      "inventory": "src/sources/inventories/eucharistic-stages/german-regional.json",
+      "dispositions": [
+        {
+          "gap": "german-regional:salzburg-collation",
+          "status": "open",
+          "finding": "January and September in 1498 and 1605 leave the 1596 permission and the 1642 propers unverified."
+        },
+        {
+          "gap": "german-regional:muenster-collation",
+          "status": "open",
+          "finding": "The 1632 and 1784 Münster records do not show the original decree image or a full alignment with the earlier rubrics."
+        },
+        {
+          "gap": "german-regional:modern-propers",
+          "status": "open",
+          "finding": "The shared 1975 decision and the separate Speyer evidence do not print the individual Mass texts confirmed."
+        },
+        {
+          "gap": "german-regional:swiss-propers",
+          "status": "open",
+          "finding": "The 1972 Swiss calendar confirmation and later local records must be kept apart from the German-language list in 1975."
+        },
+        {
+          "gap": "german-regional:cologne-propers",
+          "status": "open",
+          "finding": "The summaries of the 1975 and 2002 confirmations for Cologne cannot substitute for pages in the Missal and Lectionary."
+        }
+      ]
+    },
+    {
+      "use": "The Mass in the dioceses of Germany, Austria, Switzerland and the Low Countries",
+      "inventory": "src/sources/inventories/eucharistic-stages/germany-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "germany-2026-12:gap-lay-cup-end",
+          "status": "open",
+          "finding": "The letter to Passau in 1568 cannot date withdrawal in all the Austrian and German dioceses."
+        },
+        {
+          "gap": "germany-2026-12:gap-adoption-other-dioceses",
+          "status": "open",
+          "finding": "A local report such as Würzburg 1693 does not give the separate binding instruments for the listed dioceses."
+        },
+        {
+          "gap": "germany-2026-12:gap-low-countries-books",
+          "status": "open",
+          "finding": "The Utrecht Order of 1514 is a starting point. The 1495 calendar sample supplies neither a parallel Order nor Dutch Republic practice."
+        },
+        {
+          "gap": "germany-2026-12:gap-german-general-decree-1964",
+          "status": "closed",
+          "finding": "Notitiae 1 (1965), pp. 7, 9 and 16–17 identifies the German confirmation of 20 November 1964 and distinguishes the extension of 3 April 1965."
+        }
+      ]
+    },
+    {
+      "use": "Hungarian Greek Catholic revised Liturgikon and Chrysostom replacement extract, with scoped approval and reception",
+      "inventory": "src/sources/inventories/eucharistic-stages/hungarian-reception.json",
+      "dispositions": [
+        {
+          "gap": "hungarian-reception:early-local-reception",
+          "status": "open",
+          "finding": "The Nyírderzs and Habina reports concern ownership. They cannot date celebrations or resolve the place-name in the 1666 note."
+        },
+        {
+          "gap": "hungarian-reception:originals-and-approval",
+          "status": "open",
+          "finding": "The 1920 and 1949 extracts do not resolve the permission number or distinguish all the approvals from printing licences."
+        },
+        {
+          "gap": "hungarian-reception:later-operative-sequence",
+          "status": "open",
+          "finding": "The 1954 hymnbook cannot supply the rubrics of Dudás circular 819 or establish whether later books superseded the 1984 print."
+        }
+      ]
+    },
+    {
+      "use": "The Mass in the Low Countries, Basel, Chur, Lausanne and Geneva",
+      "inventory": "src/sources/inventories/eucharistic-stages/low-countries-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "low-countries-2026-12:gap-liege-roman-adoption",
+          "status": "open",
+          "finding": "The 1574 Liège print and 1618 synod evidence do not date the final local Missal or supply the Roman adoption act."
+        },
+        {
+          "gap": "low-countries-2026-12:gap-utrecht-roman-adoption",
+          "status": "open",
+          "finding": "Utrecht books of 1495 and 1514 document earlier textual transmission. They do not date replacement."
+        },
+        {
+          "gap": "low-countries-2026-12:gap-tournai-order",
+          "status": "closed",
+          "finding": "The Ghent copy in the verified archive supplies the complete central run PP 298–313 and the separate preparation and offertory on PP 578–580. The attested order can be followed through Placeat."
+        },
+        {
+          "gap": "low-countries-2026-12:gap-chur-1589",
+          "status": "open",
+          "finding": "The 1497 Chur printing and later synod reports leave both the 1589 changes and the 1598 order to be read directly."
+        },
+        {
+          "gap": "low-countries-2026-12:gap-chur-reception",
+          "status": "open",
+          "finding": "The reported fine and transfers in Chur do not supply the dated visitation text or establish the last parish celebration."
+        },
+        {
+          "gap": "low-countries-2026-12:gap-lausanne-geneva-books",
+          "status": "open",
+          "finding": "The 1522 Lausanne and 1603 Geneva leads cannot establish which Missal was used continuously up to 1854."
+        },
+        {
+          "gap": "low-countries-2026-12:gap-corpus-christi-latin",
+          "status": "open",
+          "finding": "Translated correspondence about the institution of the feast at Liège cannot establish the wording of the Latin letters or identify the first Mass text."
+        }
+      ]
+    },
+    {
+      "use": "The Latin Mass in the North, round the Baltic, in Hungary, Croatia and Slovenia",
+      "inventory": "src/sources/inventories/eucharistic-stages/north-danube-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "north-danube-2026-12:gap-roskilde-schleswig",
+          "status": "narrowed",
+          "finding": "Copenhagen supplies a Roskilde Lenten leaf, and catalogues distinguish the Odense fragments and Linköping A 97. The Ordinaries need separate inspection."
+        },
+        {
+          "gap": "north-danube-2026-12:gap-nordic-1965",
+          "status": "narrowed",
+          "finding": "Notitiae 1 (1965), pp. 13–14, 23–24 and 30 supplies distinct authorizations. Mission inventories and evidence for first celebrations remain outstanding."
+        },
+        {
+          "gap": "north-danube-2026-12:gap-latvia",
+          "status": "narrowed",
+          "finding": "The Latvian 1987 book and the 2025 change are documented. A Tallinn schedule attests a planned language of Mass, leaving the first Estonian books and reception open."
+        },
+        {
+          "gap": "north-danube-2026-12:gap-hungary-1564-1604",
+          "status": "open",
+          "finding": "Leave in 1564 and prohibition in 1604 do not measure actual distribution of the chalice in Hungary."
+        },
+        {
+          "gap": "north-danube-2026-12:gap-hungary-1967-1970",
+          "status": "narrowed",
+          "finding": "Verbényi dates permission for the Hungarian Canon to 3 March 1968. Pákozdi quotes the 1970 circular making receipt of the books the condition for obligatory use of the new Order. Parish dates remain unknown."
+        },
+        {
+          "gap": "north-danube-2026-12:gap-croatia-1965",
+          "status": "narrowed",
+          "finding": "The 1964 Croatian Order, 1965 handbook and 1968 Canon decisions distinguish stages of translation. The first celebrations in each diocese remain to be dated."
+        },
+        {
+          "gap": "north-danube-2026-12:gap-zagreb-1687",
+          "status": "open",
+          "finding": "The Zagreb 1689 report distinguishes cathedral and diocese. The reserved customs cannot be itemized from it."
+        }
+      ]
+    },
+    {
+      "use": "Bounded northern and central European Latin missal book states",
+      "inventory": "src/sources/inventories/eucharistic-stages/northern-central-regional.json",
+      "dispositions": [
+        {
+          "gap": "northern-central-regional:nidaros-reception",
+          "status": "open",
+          "finding": "The earlier Nidaros ordinal and the 1519 print lack an aligned comparison. An Icelandic witness alone does not establish local reception throughout the province."
+        },
+        {
+          "gap": "northern-central-regional:turku-copies",
+          "status": "open",
+          "finding": "The 1488 Turku calendar sample and small scans do not identify the text of all copies or settle manuscript relationships."
+        },
+        {
+          "gap": "northern-central-regional:zagreb-acts",
+          "status": "open",
+          "finding": "The Zagreb 1689 and 1788 summaries do not reproduce the synod and chapter acts or trace separate cathedral and Jesuit reception."
+        },
+        {
+          "gap": "northern-central-regional:prague-original",
+          "status": "open",
+          "finding": "The reported Prague propers of 1690 and the Roman rule of 1699 leave direct comparison with the 1735 and 1845 printings open."
+        },
+        {
+          "gap": "northern-central-regional:halberstadt-collation",
+          "status": "open",
+          "finding": "Only January is matched between the Halberstadt 1498 and 1511 books. The remainder and imprint require direct inspection."
+        },
+        {
+          "gap": "northern-central-regional:zagreb-1788-primary-decree",
+          "status": "open",
+          "finding": "The report of Vrhovac’s 1788 prohibition supplies no title or date for the actual directive."
+        }
+      ]
+    },
+    {
+      "use": "British local, Danish, Icelandic, Schleswig and Norwegian Mass-book witnesses",
+      "inventory": "src/sources/inventories/eucharistic-stages/northwest-round2.json",
+      "dispositions": [
+        {
+          "gap": "northwest-round2:british-local-gaps",
+          "status": "open",
+          "finding": "The Aberdeen, Canterbury and Dublin witnesses are different books with distinct provenance. No uniform British sequence follows from the catalogue matches."
+        },
+        {
+          "gap": "northwest-round2:irish-layer-gap",
+          "status": "open",
+          "finding": "The description of Kilcormac, TCD MS 82 separates two sections. The dated colophon and the break between them still need a folio check."
+        },
+        {
+          "gap": "northwest-round2:danish-print-gap",
+          "status": "open",
+          "finding": "The Copenhagen 1510 colophon and a Roskilde Lenten leaf do not provide comparable Mass passages across the four Danish print lines."
+        },
+        {
+          "gap": "northwest-round2:roskilde1484-gap",
+          "status": "open",
+          "finding": "The 74-image Roskilde object has a located Lenten text. This does not identify all fragments or compare the same text in another holding."
+        },
+        {
+          "gap": "northwest-round2:iceland-extra-gap",
+          "status": "open",
+          "finding": "The Scardense and Gufudal records do not align the added texts of Þorlákr and Magnus with the fragment groups."
+        },
+        {
+          "gap": "northwest-round2:norway-reception-gap",
+          "status": "open",
+          "finding": "Reuse of northern Norwegian fragments does not prove celebration from the books in Bergen."
+        },
+        {
+          "gap": "northwest-round2:swedish-sequence-gap",
+          "status": "open",
+          "finding": "The Uppsala vetus and 1513 edition, Petri and Linköping A 97 have different coverage. The printed and manuscript Ordinaries have not been aligned."
+        },
+        {
+          "gap": "northwest-round2:nordic-direct-text-collation",
+          "status": "open",
+          "finding": "A catalogue correction for Odense 1501 and the Roskilde attribution do not compare the surviving leaves to the earlier books."
+        }
+      ]
+    },
+    {
+      "use": "Historic Polish Latin Diocesan Uses (Wrocław, Kraków, Gniezno, Poznań, Płock, Warmia)",
+      "inventory": "src/sources/inventories/eucharistic-stages/polish-historic-uses.json",
+      "dispositions": [
+        {
+          "gap": "polish-historic-uses:piotrkow-primary-acts-and-collation",
+          "status": "open",
+          "finding": "The Piotrków summaries and Kraków Order evidence leave the two original synod texts and matching Warmia and Kraków propers to be checked."
+        }
+      ]
+    }
+  ],
+  "searches": [
+    "Cross-inventory comparison by jurisdiction and reported dates and editions, including Piotrków, Wrocław, Olomouc and Prague, Zagreb, Roskilde and Tournai.",
+    "Consilium Summarium decretorum, Notitiae 1 (1965), introductory model and country headings Germania, Dania, Finnia, Islandia, Jugoslavia, Norvegia.",
+    "Český misál reedice 2015, Česká biskupská konference, Matějka and complete edition 1983.",
+    "Slovak Rímsky misál 1965 1976 1980, Juhaniak and KBS Liturgia.",
+    "Magyarul kánon 1968, Misekönyv 1970, the bishops’ circulars and the translation. Verbényi PPEK pp. 108–110 and Pákozdi pp. 66–67 inspected as images. The chronology mirror hunhist.html is a lead only.",
+    "Hrvatski misni red 1965, kanon 1968, Pažin.",
+    "Latvian Missal introduction and Creed decree, Latvian bishops and Estonian-language services on the Tallinn cathedral Christmas schedule.",
+    "Tornacense 1498, Usuarium 117, Ghent BHSL.RES.1379, registered record and Google images HldPAAAAcAAJ via triptych-artifacts.",
+    "MDZ direct IIIF comparison for Augsburg. Read bsb00030055 images 16–18 and 316–320, bsb00017896 images 238–239 and 241–246, bsb00004910 images 253–258, 261–262 and 266–272 and bsb00084486 images 390–393, 399–400, 407–412 and 440–442. Further images include exploratory samples for locating these sections. Compare thum-271a.jpg to au1510-245-940.jpg, au1489-318-890.jpg and au1555-440-930.jpg. Other appendices, intervening editions and date or authority of handwritten corrections remain open."
+  ],
+  "versions": [
+    {
+      "id": "central-europe-2026-12:czech-1983",
+      "label": "The complete Czech Missal",
+      "date_label": "1983",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Czech liturgical commission’s history"
+    },
+    {
+      "id": "central-europe-2026-12:czech-2015",
+      "label": "A revised Czech Missal for the first Sunday of Advent",
+      "date_label": "29 November 2015",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Český misál, Kostelní Vydří, Karmelitánské nakladatelství, 2015"
+    },
+    {
+      "id": "central-europe-2026-12:slovakia-1965",
+      "label": "Slovak enters the Mass in stages",
+      "date_label": "18 July 1965",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Banská Bystrica diocesan circulars as reported by Juhaniak"
+    },
+    {
+      "id": "central-europe-2026-12:slovakia-1976",
+      "label": "A selection from the Slovak Missal for trial",
+      "date_label": "1976",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Omše slovenského misála, reported by Juhaniak"
+    },
+    {
+      "id": "central-europe-2026-12:slovakia-1980",
+      "label": "The Vatican press prints the Slovak Missal",
+      "date_label": "1980",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Rímsky misál, Vatican press, 1980"
+    },
+    {
+      "id": "central-europe-2026-12:slovakia-2022",
+      "label": "The new Slovak Missal takes effect",
+      "date_label": "1 January 2022",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Slovak liturgical commission’s notice"
+    },
+    {
+      "id": "central-europe-round3:stage-augsburg-1510",
+      "label": "1510 Missale secundum ritum Augustensis ecclesiae",
+      "date_label": "1510 publication date",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "1510 Missale secundum ritum Augustensis ecclesiae"
+    },
+    {
+      "id": "central-europe-round3:stage-augsburg-1510-basel",
+      "label": "1510 Liber Missalis secundum ritum ecclesie Augustensis, for Christoph Thum",
+      "date_label": "1 March 1510 mandate; printing [Basel, 1510] as catalogued",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "1510 Liber Missalis secundum ritum ecclesie Augustensis, for Christoph Thum"
+    },
+    {
+      "id": "central-europe-round3:stage-augsburg-1555",
+      "label": "1555 Missale secundum ritum Augustensis ecclesie, Dillingen",
+      "date_label": "1555 title-page year",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "1555 Missale secundum ritum Augustensis ecclesie, Dillingen"
+    },
+    {
+      "id": "germany-2026-12:german-texts-1965",
+      "label": "The new forms of 1965 in German lands",
+      "date_label": "7 March to 30 October 1965",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Reports and lists in Notitiae"
+    },
+    {
+      "id": "germany-2026-12:augsburg-1489",
+      "label": "The first printed Missal of Augsburg",
+      "date_label": "1489",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Dillingen, Johann Sensenschmidt, 1489, Munich BSB bsb00030055"
+    },
+    {
+      "id": "germany-2026-12:german-approval-1964",
+      "label": "The first general permission for German in Germany",
+      "date_label": "20 November 1964 and 3 April 1965",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Consilium, Germania, protocols 3023/64 and 1605/65"
+    },
+    {
+      "id": "low-countries-2026-12:tournai-1498-order",
+      "label": "How the Tournai Missal orders the Mass",
+      "date_label": "20 October 1498",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Missale Tornacense, Ghent BHSL.RES.1379"
+    },
+    {
+      "id": "north-danube-2026-12:norway-1964",
+      "label": "Norwegian at Mass in Norway",
+      "date_label": "4 November 1964",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Consilium, protocol 2281/64"
+    },
+    {
+      "id": "north-danube-2026-12:denmark-1964",
+      "label": "Danish at Mass in Denmark",
+      "date_label": "17 November 1964",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Consilium, protocol 1672/64"
+    },
+    {
+      "id": "north-danube-2026-12:finland-1965",
+      "label": "Finnish and Swedish at Mass in Finland",
+      "date_label": "11 February 1965",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Consilium, protocol 524/65"
+    },
+    {
+      "id": "north-danube-2026-12:iceland-1965",
+      "label": "Icelandic at Mass in Iceland",
+      "date_label": "3 April 1965",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Consilium, protocol 1578/65"
+    },
+    {
+      "id": "north-danube-2026-12:croatian-1964",
+      "label": "Croatian in the Order of Mass",
+      "date_label": "12 July 1964 to 5 February 1965",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Consilium, Jugoslavia, and the diocesan liturgical committee’s handbook"
+    },
+    {
+      "id": "north-danube-2026-12:croatian-canon-1968",
+      "label": "The Roman Canon in Croatian",
+      "date_label": "27 June 1968",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Kanon mise, Zagreb, 1968, reported by Pažin"
+    },
+    {
+      "id": "north-danube-2026-12:latvia-1987",
+      "label": "The Latvian Missal of 1987",
+      "date_label": "1987",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Retrospective notice from the Latvian Catholic Church"
+    },
+    {
+      "id": "north-danube-2026-12:latvia-2025",
+      "label": "A new Latvian Missal with the existing Creed retained for the time being",
+      "date_label": "30 November 2025",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Two notices of the Latvian Catholic Church"
+    },
+    {
+      "id": "north-danube-2026-12:tallinn-2026",
+      "label": "Estonian at Tallinn cathedral",
+      "date_label": "24–25 December 2026",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Christmas programme published by the Catholic Church in Estonia"
+    },
+    {
+      "id": "north-danube-2026-12:hungary-canon-1968",
+      "label": "The Roman Canon in Hungarian",
+      "date_label": "3 March 1968",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Verbényi and the Esztergom circulars reported by Pákozdi"
+    },
+    {
+      "id": "north-danube-2026-12:hungary-order-1969",
+      "label": "Esztergom recommends the new Order",
+      "date_label": "30 November 1969 recommended",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Esztergom circulars as reported by Pákozdi"
+    },
+    {
+      "id": "north-danube-2026-12:hungary-order-1970",
+      "label": "The new Order becomes obligatory as the books arrive",
+      "date_label": "29 November 1970 circular, renewed in 1971",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "The bishops’ circular as quoted by Pákozdi and the books described by Verbényi"
+    },
+    {
+      "id": "north-danube-2026-12:hungary-missal-1991",
+      "label": "A Hungarian Missal with the propers bound in",
+      "date_label": "1991",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Misekönyv, Budapest, as described by Verbényi"
+    }
+  ],
+  "placements": [],
+  "review_files": {
+    "packet_sha256": "d3fb59a8bdddcfa8b92bbbee34968dad07c9547bca1085b0288271e3588b801b",
+    "assessment_sha256": "5cf47af4c3199403b535cd14fb05e528d8243defc45a109bfa6316424c5a470f",
+    "cold_review_sha256": "196a3340e854ee2b3fb584c30239652b202d9ea420ed3f2f3bb5d052d5d9387c",
+    "additional_review_sha256": "fcbe6bfc3fed17792d0c4707b143ebfc19d63ed9720dc60cf38af92d2b4ded7b",
+    "additional_evidence_sha256": "31c4ae3d689be3eb5a23dd95c25e03c527cb1d21da5953e1f363ffcc1d867756"
+  },
+  "independent_review": "Tournai, the German approval and the Czech reprints were checked separately. The crossed-out rubric is present in the Thum impression. The Augsburg Advent direction applies to Sundays. The 1555 Gospel ends here with plenum gratia et veritate.",
+  "unexamined": "For open and narrowed questions, the matching gap in the named inventory gives the remaining range, required evidence and next source. No negative conclusion about an entire tradition follows from an inaccessible book.",
+  "storage": "Retain references, selected findings and hashes. No external page image or scan is reproduced here. Files with the same digest are a single acquisition even when used in more than one comparison.",
+  "acquisitions": [
+    {
+      "url": "https://books.google.com/books?id=HldPAAAAcAAJ",
+      "sha256": "1c403b1cf1e0ca3c9d69c63f2f9bdb190e342cfa342358a9fb5624831ce40332",
+      "member": "src/sources/works/diocese-of-tournai/missale-tornacense/editions/1498-paris-higman-ghent-bhsl-res1379/artifacts/google-images-1c403b1c/tournai-1498-google-images.zip"
+    },
+    {
+      "url": "https://www.djkbf.unios.hr/wp-content/uploads/2025/07/Misal_Pavla_VI_i_Misal_Pija_V.pdf",
+      "sha256": "1506cfd029060dfd17a101be4a159847a0d686909c92e47debe8dc937328a332"
+    },
+    {
+      "url": "https://www.liturgie.cz/liturgicka-komise-ceske-biskupske-konference/dejiny-pripravy-liturgickych-knih-v-cestine",
+      "sha256": "ee229429efcc8fd3b2d69a0396f070c8c8b9e57aa88502c129507fdd83b71293"
+    },
+    {
+      "url": "https://www.cirkev.cz/archiv/151126-predstavujeme-reedici-ceskeho-misalu",
+      "sha256": "edb75a254a6dcdf1b179630946b936757596d98401776057550bf8c49b24bc9a"
+    },
+    {
+      "url": "https://www.liturgie.cz/liturgicka-komise-ceske-biskupske-konference/ceske-liturgicke-knihy",
+      "sha256": "4abb5cbca0efa8891e137c2aa4ecfea5469bece30df1abeb33a694e5c67d3ef3"
+    },
+    {
+      "url": "https://tar.liturgia.hu/Praeconia/Praec2013_2.pdf",
+      "sha256": "7e50ca5ffc94ea6cc6b4fc9965955e9bc465ffdea4d015204c3e8cf230cfefee"
+    },
+    {
+      "url": "https://ppek.hu/konyvek/Tavlatok_27_28_1.pdf",
+      "sha256": "f5130941bb45ac809fc0bf6c4b2f90d4d1298f8a1e5f093d2c178aefe0e5b5ba"
+    },
+    {
+      "url": "https://ertekkereso.hu/doc/info/szentszeki_dok/hist_mag.htm",
+      "sha256": "98edf398fdeb48b79140a53d9323546e603753be3faed508e70509f354d3894a"
+    },
+    {
+      "url": "https://katolis.lv/2025/08/izdots-jaunais-misales-tulkojums-lidz-30-novembrim-vel-var-izmantot-ieprieksejo-izdevumu/",
+      "sha256": "ffff3d37002f6c50c55ae479099666502105316678f16edc4755d4e7e5d3dcd0"
+    },
+    {
+      "url": "https://katolis.lv/2025/10/dekrets-par-jaunas-misales-ieviesanu/",
+      "sha256": "a7e36ae741d085d86e5e3cbc94a1b9281dcb261834110f07408c1d6d0c0ef4d5"
+    },
+    {
+      "url": "https://liturgia.kbs.sk/sekcia/misal",
+      "sha256": "8f46e240740c8c7107c7f637c7762d46608ae6a72145ea08a83b103762e89f2d"
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1960/notitiae-01-%281965%29/Notitiae-001-004-1965.pdf",
+      "sha256": "019692a341e648282c62fd0f9276a3611454b28767f7083eb87926458a013d92"
+    },
+    {
+      "url": "https://frcth.uniba.sk/fileadmin/rkcmbf/casopis_acta/ACTA-2023_2.pdf",
+      "sha256": "49d689662825c892abeeeb6b3c1c85e1c439fee82e5e953e4d5e453499692708"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/117/view",
+      "sha256": "962638abff64d06227fc315b4fc3d086093b29544319c18996ddf9c0896f9a40"
+    },
+    {
+      "url": "https://github.com/spincyc/triptych-artifacts/releases/download/evidence-2026-11-02-v1/triptych-binaries-0007-788f49ab53075b86.tar",
+      "sha256": "788f49ab53075b86ed6c384bda6c4e4da89e286900381a02c68fa8449bc9c2d7"
+    },
+    {
+      "url": "https://archive.org/download/bub_gb_DBIVAAAAQAAJ/bub_gb_DBIVAAAAQAAJ.pdf",
+      "sha256": "5c9ade8694fe870b8092a058018f362078703fef08f058a811961ae943e4cf58",
+      "note": "Acquired and checked as images in the separate Mexico review. PDF pp. 240, 307, 316, 321, 331 correspond to printed 232, 299, 308, 313, 323."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00010/full/820,/0/default.jpg",
+      "sha256": "d0c5cf1d0c75efc6e0d9bf7da948c4696413e014be6f23856f409ad27b596db8"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00016/full/380,/0/default.jpg",
+      "sha256": "67885d2af93bb474ca31484919674b8f505f5b0588d3ce650534b76fdae960a7"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00016/full/890,/0/default.jpg",
+      "sha256": "d12532fa28fbbbe7d12998e5d6ba8035a69e325490fb13a6077288c8ba7553b0"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00017/full/820,/0/default.jpg",
+      "sha256": "8bb605a3182f1ecd14a26a08d70bcd61734b1d40d592f4f5ebbc66c0b74d2976"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00017/full/890,/0/default.jpg",
+      "sha256": "97ef829db382e5c2b6fd1b1d97f5badb2ad177e5ee693d9233e878e9a05d7467"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00018/full/820,/0/default.jpg",
+      "sha256": "890667f2c0702279310f7ca7635033bcc91911b25a3996087ad8a41a7df891a1"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00019/full/820,/0/default.jpg",
+      "sha256": "3f35a3e77ceb049e11209189702ebe16ae230a7cdad5e90b7f5fccbe2e43b620"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00020/full/820,/0/default.jpg",
+      "sha256": "f7af7dc50daebc47f207bc3726bb7820df7eec839bf2d931fa1ab4f462001748"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00022/full/820,/0/default.jpg",
+      "sha256": "25aa75175999b1b8527e785b189bb3d8e83f6e3ca5d7b8e1072901be4e741f42"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00270/full/380,/0/default.jpg",
+      "sha256": "5f86aad91ea299f3e91035548357c89634b3950f57c65c93d0e33be169cca948"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00285/full/380,/0/default.jpg",
+      "sha256": "d8f1522f96e9ae2c56718e1120de95f8a69bc793eb5c66f6b2bfd58e989badf1"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00290/full/940,/0/default.jpg",
+      "sha256": "49960084e819e6dcbb47837fadebbaa150bedd3f7f935a8aa9f00eed2d6401ad"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00291/full/940,/0/default.jpg",
+      "sha256": "2c99332a4a0c0030c30f06f04d604b6984cb66b6fcbc62091fa57542e95aaf5c"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00292/full/940,/0/default.jpg",
+      "sha256": "b148d413cda95436c1996a321f383703490b59474b518856b38337bad37f103b"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00293/full/940,/0/default.jpg",
+      "sha256": "8db35f5b5c1180702cf0d1bf4f839b8cd03cc64bfe6a5971a9d0a01d6aa2c208"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00294/full/940,/0/default.jpg",
+      "sha256": "75c160f0956eb47c8a7872e12c83052ff73d59a6147b23413e8a10154605ff77"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00295/full/820,/0/default.jpg",
+      "sha256": "2141cdf6451b1cfe36a1f60e06db136908c3a948abbac7bd1e2dcb2d9d129950"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00296/full/820,/0/default.jpg",
+      "sha256": "74c6f6e77c5f83399c93c726f5277c4b5be325a351a3ce65e642ed157fedcb42"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00297/full/800,/0/default.jpg",
+      "sha256": "57471d3d06e35353f75d08c4da5532d9b8d7721e7e3babf82e1fa597da9b8b87"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00298/full/800,/0/default.jpg",
+      "sha256": "8da5ae97c0cffc7a322d26abc1c6bd7172bbe4b26db8ce6924e5cc939d7526a3"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00299/full/800,/0/default.jpg",
+      "sha256": "c7288ff149e1e5f251e9d377360f421a479f4ee161459a29236b0897646406ef"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00003/full/930,/0/default.jpg",
+      "sha256": "8955310b9834e3e81fc57988998ec1ee0ca7b0e8ad138b3636b4414688407068"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00300/full/380,/0/default.jpg",
+      "sha256": "5d67251c6f636cd12c67a208a0317dad90d988e13a514d7f1c5ca3a1b95680ee"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00315/full/380,/0/default.jpg",
+      "sha256": "1209651bb9217704de11c763b45650a64a296328b2d46b002d700b608bdf636f"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00315/full/800,/0/default.jpg",
+      "sha256": "7b3071f521f4629440ab8aa2601a997b46d93afa4265c484d1a149bab75dd058"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00316/full/890,/0/default.jpg",
+      "sha256": "32d6608c199a768d295d425059a7bdc3560b538445d83b5b7d71de26ff927ec3"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00317/full/940,/0/default.jpg",
+      "sha256": "bf8b22be8da01d80f5ee4c7bd80096e7b45f9b8cc7a556bbe34168814dd82e02"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00318/full/890,/0/default.jpg",
+      "sha256": "e854810f0fcfb5282661bc4121abf2b940da8156932705071d3d29c39ac5487c"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00319/full/940,/0/default.jpg",
+      "sha256": "d77ad4de2b013ccf2045c7f96460946a3053b45012bded99e0cadff6d7f08df6"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00320/full/890,/0/default.jpg",
+      "sha256": "a4b837a56d3a80121303abd247fe273675402135c13bcfcfc5f4ca74038c9fda"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00322/full/890,/0/default.jpg",
+      "sha256": "738f44c217a6aabcfd4f5a62842ad30695983b450c21cd28b059c502dc141f60"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00324/full/890,/0/default.jpg",
+      "sha256": "8b764689f5e532a9d63f4e2b2f02dc82fa16160ac8ece9e28ef0f1940923d671"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00326/full/890,/0/default.jpg",
+      "sha256": "343dca8ffd22a3c64f3c3d27d367e3b50e021b15b43d8c9e84ffd452f2ee88da"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00328/full/890,/0/default.jpg",
+      "sha256": "c578d16ac0c94235a809bbdc80015d627ab05b51dd8ed96db639a2c16ea8e8f6"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00330/full/380,/0/default.jpg",
+      "sha256": "7a9dfc14fe19b4d45d3ebca11ffd582682abe1a58cba6977ca35bbc7b6061710"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00345/full/380,/0/default.jpg",
+      "sha256": "7ca3a5bdb7522357e2a76469869ef6b6bdb5e17544bdc5bb06143a1230c4e9df"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00360/full/380,/0/default.jpg",
+      "sha256": "c069915af22eb808905b8ab840a23feb9f0e2ed07dbf158456b57050837eb4e0"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00004/full/380,/0/default.jpg",
+      "sha256": "1e33f24da584835c1b05fe682da968397daa27d96e5d6624c0a023d2fdd85e5a"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00004/full/820,/0/default.jpg",
+      "sha256": "27437523dcf601d46fc76722fe52cf47b8e791696ec065f099e33dfc0ba24021"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00005/full/820,/0/default.jpg",
+      "sha256": "4c896e1cff3d94e4668a9142c4e4f88808bc71a1725926515000e28936c5e985"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00622/full/380,/0/default.jpg",
+      "sha256": "d2f255d1fb0e8991f2d92f86cc3e0e88d4722fa694e1aef5c42c2cd02bb106bf"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00631/full/380,/0/default.jpg",
+      "sha256": "ce86ae63ae2df6bcc213e89541ca48d86f87dc0016347042f2caebdad286cb65"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00632/full/930,/0/default.jpg",
+      "sha256": "734f64a45f3b1381c6bcd1b3e6dd779314be0ba09438ed97286dea496b43d176"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00633/full/930,/0/default.jpg",
+      "sha256": "79399342f131c3b57107c84e3d2174d48630f98af5157254dfcf43d23a762941"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017896_00217/full/380,/0/default.jpg",
+      "sha256": "8849dd2442a897a23d648b004ad1b1df0fba970a417a9a355a623d1d64305565"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017896_00217/full/800,/0/default.jpg",
+      "sha256": "86439fdceacb6ad684f2eee45152e00b27c09c630894f076f58c70e9675b8547"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017896_00222/full/380,/0/default.jpg",
+      "sha256": "79fdb3454b3e12822839bf5435b776b740e4cb0d50bc614de27473a47514bff5"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017896_00228/full/380,/0/default.jpg",
+      "sha256": "23969d3e84c9709e6c9723e721e8e6fe374f435ca0222aa6bf5a19f28ed5ae8a"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017896_00234/full/380,/0/default.jpg",
+      "sha256": "9a2b5931bca537b47e6f66ef836ac57cb21656460ee51921d247c60e33bb118d"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017896_00238/full/800,/0/default.jpg",
+      "sha256": "ad8145fce5412b6457a97fb69dbe89693230375817633426dab0833c73c1cdf1"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017896_00238/full/890,/0/default.jpg",
+      "sha256": "3283edb1536d2ef5cdf4d548e0974a4832fd3eea71ba8dce8bc1b341923ccf19"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017896_00239/full/940,/0/default.jpg",
+      "sha256": "0cf91fb0c970b752f9e42082c5cece36f0ef865788bbb8087df58c90b57c194c"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017896_00240/full/890,/0/default.jpg",
+      "sha256": "d693cd44e400cf9479bbcc265ceea50d6c158c8d0eb7233f07569aacc3fc9405"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017896_00241/full/940,/0/default.jpg",
+      "sha256": "e6e575d82b6e0175feb828cdfa7d8af6a8d442af6f48a07ab3f557650de2ab81"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017896_00242/full/890,/0/default.jpg",
+      "sha256": "95a734781558276d41d38eb22848d7aa033c490abed351625be4930abd994376"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017896_00243/full/940,/0/default.jpg",
+      "sha256": "249cbe2c0e41c9e5ad35156b977b63260461e9037797cffd6c5793d21432fccc"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017896_00244/full/890,/0/default.jpg",
+      "sha256": "21ad49d325f2af4d21dfbdfcb759ba8e24c98ca0c277542a77e26d7f042625e1"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017896_00244/full/940,/0/default.jpg",
+      "sha256": "12448ef9c5f295bbfc05463edc563d7f667dba98273990908319cb4f5043ca93"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017896_00245/full/800,/0/default.jpg",
+      "sha256": "8a6f9fa6e6ff42b6c141e1deb111c010d1efff5dcd0ff287568f01c31359e349"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017896_00245/full/940,/0/default.jpg",
+      "sha256": "2d947174e554dc5637e783eced5a62df883a5fbc9bcfcb7cc536e2105cc3baac"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017896_00246/full/890,/0/default.jpg",
+      "sha256": "ee5525651da892ace14146d2fc84291ccb7e39f8547f8e3c3c1eedc096568302"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017896_00247/full/800,/0/default.jpg",
+      "sha256": "f0bb773f91e209b6c88dda70553d8f06c712bbc8d71ed891da48da981744d5d9"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017896_00248/full/890,/0/default.jpg",
+      "sha256": "af17454e89188c102f4c87dcaed26ea39c0ba7699c7131d09287b5f0c22c1ad3"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017896_00250/full/890,/0/default.jpg",
+      "sha256": "606c186298d380790bc159b870e8bc6d42ebb1c41c61ceecf037ddd67ca7e794"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017896_00252/full/890,/0/default.jpg",
+      "sha256": "f5c5ebc80d39abdff40e08d0a84316abb1fcecf46fda9d2396c29c50a8548853"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017896_00459/full/800,/0/default.jpg",
+      "sha256": "708891416e5b1b16cd96a688f25f5944d09f2c75cbf2c0560309e77cba9080de"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017896_00460/full/380,/0/default.jpg",
+      "sha256": "8bc24cb1821406a731951ca114ca9c13b1c13e0fee5bc6daee2c6406eb8fedb6"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017896_00484/full/380,/0/default.jpg",
+      "sha256": "f187b5af8cdf6f3d14c9641fbd91b4b1c218d3889b8d2424976ecc6caf9aada1"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00350/full/890,/0/default.jpg",
+      "sha256": "5d14f86fa00ce5530749d69068e235b14c28c40ab028c332194cd9d55a9e18a5"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00359/full/800,/0/default.jpg",
+      "sha256": "55e50779452a36f75d06b0383fc0b4fae3ec93b844a7e80d4fe88f47ee25b62c"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00360/full/890,/0/default.jpg",
+      "sha256": "36379b248b287fbd88b64a8106e7e4490059f03dd1c0e1cf92944126b6bfa318"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00361/full/800,/0/default.jpg",
+      "sha256": "2c388501c7e8c109acb024e39719e1ab81a96982ee2eeaad9f967c6fef2a38ac"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00363/full/800,/0/default.jpg",
+      "sha256": "8bef04f074050594d01e86563d07d5f746d005bf528321863dff0edd745ac054"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00365/full/800,/0/default.jpg",
+      "sha256": "89ca60602e738d9eb8a3de83abf2e296be3246cadb3e0736bbe3ca350112a44d"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00367/full/800,/0/default.jpg",
+      "sha256": "d90a6d37402315bd8d67e73325151ee82455279017ae901bbd852dfd896bbde7"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00369/full/800,/0/default.jpg",
+      "sha256": "74cece336694c4c65f7aa6d7046b87c03d0a8a86a3c4d42fa31c84f40a894de3"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00370/full/890,/0/default.jpg",
+      "sha256": "1a4dbbbcba20fbaa02f9bd280fab40c1e93fde3f8f26d49d5917814537f7ec7e"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00371/full/800,/0/default.jpg",
+      "sha256": "b9f582137dc8d29267b6a115495a8d71b08dae6e24288709e4919cc01180e20a"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00373/full/800,/0/default.jpg",
+      "sha256": "23b775428056b3e2ecfc7850cc83433a7a02e90d34efdf3de54ae0d6955311ac"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00378/full/890,/0/default.jpg",
+      "sha256": "0a713d36ce7940ae871dd5bb158eb4515da2dac5196446eb6db1c687ea3a7a4d"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00384/full/890,/0/default.jpg",
+      "sha256": "be4e7531ed57c54fde5b2a50e5d5fd4ce0b8e43303fd6ec3095f29a067d4a166"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00390/full/940,/0/default.jpg",
+      "sha256": "44c7225fa7c356c79ba6c82b56a6e14b0a72c75b771c98fda9de3163e9e0c198"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00391/full/930,/0/default.jpg",
+      "sha256": "e63f9a2b720a95eb051e49d09708d368c3d6b8aaa316ba2b92ef62fda11c05d2"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00392/full/890,/0/default.jpg",
+      "sha256": "9edfa52f5ee3926380a5bc335d147c770081edb7b0edd69d953e784c66bc8bd1"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00392/full/930,/0/default.jpg",
+      "sha256": "2e7c45ad0d4824580f692a00a5578496b92c141010da0179b421e29aebe54162"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00393/full/930,/0/default.jpg",
+      "sha256": "1e809de581f2b560b54983a033953597cd27ae5f56bf8ab0e6457d2c092d8f04"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00394/full/940,/0/default.jpg",
+      "sha256": "30fc5aec38e84d4558284c97bb07eee947d2380368fd57547bd91e6729bd9c0a"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00396/full/940,/0/default.jpg",
+      "sha256": "09eaefe9456ef010fd1b613335cdf0d0579e31605a81804fc727502da84e259f"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00398/full/940,/0/default.jpg",
+      "sha256": "619ca70faec780282e1406c3fbc84eb2190c4862922ce6e007d59b4dbee13753"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00399/full/820,/0/default.jpg",
+      "sha256": "138a4321bf8770c5a966ae1753e543b5ba3bb98f426baa3b99c9950f65ac5d37"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00399/full/930,/0/default.jpg",
+      "sha256": "953d81d478e0970e416adcd3c02616cb6f7d85876b4473fa9d53c33d5543c397"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00400/full/890,/0/default.jpg",
+      "sha256": "ceaf2b50a2a3f124482fea96780a397998976492cb1d5ceff981b4f0f841f1fb"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00400/full/930,/0/default.jpg",
+      "sha256": "b33b1efa4a8778fdd81e054426e6d135fdbc9f984f3add0a1502dd8543b69545"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00401/full/930,/0/default.jpg",
+      "sha256": "a98869491927755ffbbf9aa99dcb89a3e64e898e31f1a08aee732f987b667569"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00402/full/930,/0/default.jpg",
+      "sha256": "9354596b5f9779ca34a84f58229d15881de9af10cd5c9c3c035daa8860a9d8a1"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00403/full/940,/0/default.jpg",
+      "sha256": "363c839078b13a22b95f77c9ce5a027b31b4876c49a7d1549cf84dce19e0e8f1"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00404/full/890,/0/default.jpg",
+      "sha256": "bbfd4149f542923d5088fcb5bd343b58a32d525abbdd6f8c249fe9d14f47d676"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00404/full/930,/0/default.jpg",
+      "sha256": "3782fdee0a44371f9970fc0f47bc0e111dab5a89a2cbea6cfa3af25cfe516eb9"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00405/full/940,/0/default.jpg",
+      "sha256": "8566885c4d768837256a57f09facb9c81449e0dde2491d35c61abd7595525700"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00406/full/940,/0/default.jpg",
+      "sha256": "08192f0faaafd511e63be70cd83dbe0033055cbde9064ec528c0af9ebe613ee6"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00407/full/940,/0/default.jpg",
+      "sha256": "dd0bc32444a5e2c94632c7e5334b7cc42035fa32ada9c50cf1748b42a6c824e7"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00408/full/890,/0/default.jpg",
+      "sha256": "8216d9cae532a5a5ba7c2f1eebd3fca7a578defa93ea52fbf6dfdd0a114eab97"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00408/full/930,/0/default.jpg",
+      "sha256": "96e22bfefae45da0e0880cb0121488fc61c4492c7abd035314c38eed56e3ce28"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00409/full/890,/0/default.jpg",
+      "sha256": "442ea6c0cc9dea24a5573417bec9b3311699789e2171918ee64163f1a3d0043b"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00409/full/930,/0/default.jpg",
+      "sha256": "800fc5176cd34368da97f6873d0e41ce232632e11ab4beb879fca2896079484f"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00410/full/380,/0/default.jpg",
+      "sha256": "4f6faa42707a005f13566015ab42f06f9a4030f211693a79cfea70526f3be070"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00410/full/890,/0/default.jpg",
+      "sha256": "63e38fe679ceada0926e9779e174afd74849c6fde7921b94cb903a4353dbee6c"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00410/full/930,/0/default.jpg",
+      "sha256": "941e02c2ce24ef06031b9ca8769e000e1c3552b52e7a9f2be8e6a3a69eb2087e"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00411/full/890,/0/default.jpg",
+      "sha256": "d0f8dbb9e1c68f872f05eec1c83184deed16c26943bc6be040f917b669d76053"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00411/full/930,/0/default.jpg",
+      "sha256": "af3190f32644c5a76e7157269b447467294762cee65324421e4f9788d3d41f82"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00412/full/890,/0/default.jpg",
+      "sha256": "3f095a954fb23d3321dee26a82a33e0819f2761942e56063a809ba6c5871c53c"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00412/full/930,/0/default.jpg",
+      "sha256": "6e710c2267142939b341b25f45b10c539be31f05157e8d37ce5c6820dc20273b"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00413/full/940,/0/default.jpg",
+      "sha256": "c98f4302fdb54505eff495d816e7c41267aeac2ab1136d78948d0d28c1fef810"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00417/full/940,/0/default.jpg",
+      "sha256": "a277a6775b9c0a90216172bfa327c6748e626b174fcaa76da3e76fbf480d6076"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00420/full/940,/0/default.jpg",
+      "sha256": "c9e80e5ffad114e4d5bf3880953da762750a64d6f106e2e28e12e8c15404746f"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00424/full/940,/0/default.jpg",
+      "sha256": "b699f728c60578caf8e4261653ee2918eb4ce7b4a4ffe06d1151f4b22e41c1f8"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00435/full/380,/0/default.jpg",
+      "sha256": "160f7049d9ead3cef5e9dd96f6ea8fccef20d76412a678c10bae3d21e223ab32"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00438/full/930,/0/default.jpg",
+      "sha256": "6e076cb04044b6295a143e176f9a5ef254ca985c882cbbcf240c698b520f9b86"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00440/full/930,/0/default.jpg",
+      "sha256": "c586adc090d861a938c1524cae4c20a36e2a734be82bc7ae88b23340722159f5"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00441/full/910,/0/default.jpg",
+      "sha256": "ccc0688c5b73a43ee28c6ab9379d1ccef64e2fe91834b281a644629113d7e17c"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00442/full/930,/0/default.jpg",
+      "sha256": "53507aa7eae29b9fed7a05ad03a6f71d56a956c446536f825bccab2155eb111b"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00444/full/930,/0/default.jpg",
+      "sha256": "553da8389ccca93a33b388e89c1f3e908be343596e48e3d0a1699cd8bcf0923a"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00446/full/930,/0/default.jpg",
+      "sha256": "c3c25f083bd00af3c9d03132469c2e2d75c7b59a3d93020c96d8b9f7be7dff94"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00448/full/930,/0/default.jpg",
+      "sha256": "b90c9fd70cef70481e09cb217b8361f5554060073913512993c0f641ab2d8a12"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00460/full/380,/0/default.jpg",
+      "sha256": "46094bbd9f70d9f1422b9a1f65dd91f10d16b5b4b63e488941c36dfd189c9353"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00485/full/380,/0/default.jpg",
+      "sha256": "89bd0daab29442a68b5207572513d124a34ed89a95ac8b885cb3f329959e759e"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00510/full/380,/0/default.jpg",
+      "sha256": "4c17a21bff59f7aba6123ad55b541e3d5d7214236bd415b2dc259b98cae09b6e"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00535/full/380,/0/default.jpg",
+      "sha256": "70016d2952790a534c40e526259a6ef0817d6bcc3515efd1d1d6c8de15e13e7b"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_00560/full/380,/0/default.jpg",
+      "sha256": "901ee4d036ba03758beb7feb5050601290bc9dc0fd58db46ae939d5cc13e1923"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00224/full/820,/0/default.jpg",
+      "sha256": "4c38469e2b2884bf005dee39bced5990d06f4effe7107f228c063848dc4767f4"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00233/full/820,/0/default.jpg",
+      "sha256": "c5803bea3eec56d035568482eebf277ba96390263672a9bbead64a3e8a0f6727"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00241/full/820,/0/default.jpg",
+      "sha256": "eb26765761d2c19b4c0772bcd29b4fdee306ec5da6ddc17f6ab6cd230f94c18a"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00249/full/820,/0/default.jpg",
+      "sha256": "c758c0e490670f38e8578d2d54db9343024d7043ac34ce262fcbc9ca6357ea31"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00249/full/930,/0/default.jpg",
+      "sha256": "f3117aa683d818f24d1e6753bd67c920f6f989c077ba7287d26f45a72266935a"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00250/full/930,/0/default.jpg",
+      "sha256": "e87ae1beaebef3a191261660fa7f0f583ee5aed47970b8edaae0e382902acb45"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00251/full/930,/0/default.jpg",
+      "sha256": "2497710d5c89a902f03f1277bb1b7e077572f580eceec3fe5266a18a2e0b59eb"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00252/full/930,/0/default.jpg",
+      "sha256": "63d6f836da025e2d592e01ec8617a9ee9374bd445595d91eee0d547e65552947"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00253/full/930,/0/default.jpg",
+      "sha256": "2fbe3b87e374de6af062917823ea039e6cc8a2b1557f2352ca635995ed8247f5"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00254/full/820,/0/default.jpg",
+      "sha256": "c4b3aa92d649cf553e092387542ac47190fe95deb1885c726493769599326367"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00254/full/930,/0/default.jpg",
+      "sha256": "6e073948947b4074af6fccbf43e7b07c4f8c2fd483440dea5bf1c55443c243fe"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00255/full/930,/0/default.jpg",
+      "sha256": "d536a7f48b995e6e6323d4cd758012621115e39b21039f484939a2a65a14122d"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00256/full/800,/0/default.jpg",
+      "sha256": "dbbeca92d823985a6a31e3108a2942af8488540e4a27022a91f4afe303f7cd1c"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00257/full/800,/0/default.jpg",
+      "sha256": "07ff1f6170b4d78fb7b4e6fccf8557380eab38c9a090b0e525a71e82ff5d3e0f"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00258/full/800,/0/default.jpg",
+      "sha256": "a5a723ba0bc5fc437a637b9ecb956d7129a7dc93aa699c54f4ddc5ab73945ef8"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00259/full/800,/0/default.jpg",
+      "sha256": "7d99c8385c83ae064f7db7ee8510440ebaac73b1baf04c2e3666d68a361777ce"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00260/full/820,/0/default.jpg",
+      "sha256": "11ee83e511d110d7d98d2e60d952dac4cff06d94c42d7d72a93133147d1bed68"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00261/full/800,/0/default.jpg",
+      "sha256": "2593ad0805a95490c5dc1ad4e7b9d67a0f7232a673bfa1f34203322cffc84388"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00262/full/800,/0/default.jpg",
+      "sha256": "683628529204224c8d4723109c380707d40f3c3c7ed0f240650637db4f98ba81"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00263/full/800,/0/default.jpg",
+      "sha256": "ddcc3b5b76c9cfcf58d668c79d1516f2627f8a5b21167ffaf50fa4c652623a8c"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00264/full/800,/0/default.jpg",
+      "sha256": "089b79fc787833f5ea2aaef13450cbed261bd9819dab35ff7c19339fa2fe8b64"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00265/full/800,/0/default.jpg",
+      "sha256": "7d8441ac17a59f834ec928bc92956a0d8ccfa2a3b0bbb370cd43658817c3e2ec"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00266/full/820,/0/default.jpg",
+      "sha256": "ab76c0f3cc6e87aff18075545e87ab25162abe7dcdf26364a4649794bbf9b472"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00267/full/800,/0/default.jpg",
+      "sha256": "fc507d447600e4fae7b162675835eba944e1a926a7e7e148ce6ee9089dbb31e0"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00268/full/800,/0/default.jpg",
+      "sha256": "e8a1039a70f1bbeedffb6adfabd45e287bf83972ee40026355572b549f7a19a2"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00269/full/800,/0/default.jpg",
+      "sha256": "04bbf2a19436bb7ae3187eed11171683e7eeea9c5c7c359c36ce3d9e81bbbbe5"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00270/full/940,/0/default.jpg",
+      "sha256": "aa91d622ce17c3455846ffbf98af3417e7a811efe015761bc204046c446626df"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00271/full/800,/0/default.jpg",
+      "sha256": "06c4bf6bcf1876414576eb685ec450bd8fb5d05d5be972b6dba5e146c41c5446"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00272/full/940,/0/default.jpg",
+      "sha256": "250ada56048cbfbc2ed890e591e7bc089a45b9d370dfe92d4427f37bed4c3dbe"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00273/full/940,/0/default.jpg",
+      "sha256": "9bf4c28cac17a036081fda9a935cdf08020781d303ea604b189c5d12f17794df"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00274/full/940,/0/default.jpg",
+      "sha256": "33ed6ad00838324395231eda48a25c0dfb2377eac9e2f993cf040e160243e19c"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00275/full/820,/0/default.jpg",
+      "sha256": "e146ad209a65a7fb950251e0ca756879b81fbf60e525d2c9fa4d80ff5e765c8c"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00276/full/940,/0/default.jpg",
+      "sha256": "883025834ff3c3f3293d98d15187b2de34d81103fa04d33bb3cebdca6f6f143c"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00277/full/940,/0/default.jpg",
+      "sha256": "332a3f26f0bbad9ea9fa6f3a1fc86992cafdead0d48fcd5e9eaa409baa2edb8f"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00278/full/940,/0/default.jpg",
+      "sha256": "5fe96e68a45a32a7fdcc2c3c0a42fe8476a56ae796d7a6fcd07703013e59a5e1"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00279/full/940,/0/default.jpg",
+      "sha256": "cc22befe9393bf0e2aab2228bdc45b3918d4deb7ab0ff0f3184ebd621521f41b"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00280/full/940,/0/default.jpg",
+      "sha256": "23780aa97c683ec0346369858229c41ac908aca4e09abea593e15cc14aacceb4"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00282/full/940,/0/default.jpg",
+      "sha256": "50f694d3a9550a208d617add7015262ef96e98021ac0f4f295f37f3705a0bb3f"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00030055/manifest",
+      "sha256": "538b2312f590671c6e80e2c201c423ecfbe51c7d560846a2136f17ef9c022154"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00017896/manifest",
+      "sha256": "8f86e76834da5ec0562b30b584e2a805f4c0a6965c22a73bff37a7612db6ccaa"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00084486/manifest",
+      "sha256": "5df4d8cc92e5efaddada4e70afb36645460c5786dffd998dc0cbd0523de616f1"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00271/full/1650,/0/default.jpg",
+      "sha256": "9101a49fd2782f09470c420be9e327663416b805f8f0caa0ae178d79687b377d"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00271/pct:0,20,60,40/1400,/0/default.jpg",
+      "sha256": "309ab49bdb331bfdea21afd9d0dcb89fb3ef2e8468f108070710e1b7cc0be911"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00271/pct:40,55,60,25/1300,/0/default.jpg",
+      "sha256": "e573f79f68ed8d8eabd4c3d6d38f479464a94b9e23817f3cba9c5806f0655aa2"
+    }
+  ]
+}

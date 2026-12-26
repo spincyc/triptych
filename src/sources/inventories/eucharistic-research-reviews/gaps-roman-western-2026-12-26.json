@@ -1,0 +1,748 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "gaps-roman-western-2026-12-26",
+  "title": "Early Roman and Western books and modern Roman legislation",
+  "lane": "roman-western",
+  "side": "western",
+  "checked_on": "2026-12-26",
+  "reviewed_on": "2026-12-26",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/early-roman-books-2026-12.json",
+  "coverage_rows": [
+    "roman-ancient",
+    "gallican-insular",
+    "roman-curial",
+    "roman-modern",
+    "slavonic-roman"
+  ],
+  "baseline": "a380c76d37",
+  "assessment": {
+    "open": 39,
+    "narrowed": 12,
+    "closed": 1
+  },
+  "scope": "All questions in the listed dossiers at the baseline. An open question may have only a check against existing records. A narrowed question retains a specific unresolved part. Closed refers to the named question alone.",
+  "uses": [
+    {
+      "use": "How the Roman Mass book came to be, from the Verona collection to the first printed Missal",
+      "inventory": "src/sources/inventories/eucharistic-stages/early-roman-books-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "early-roman-books-2026-12:gap-lent-and-spring-verona",
+          "status": "open",
+          "finding": "Feltoe’s Christmas prayers and the Verona descriptions in both early Roman dossiers give no recovery of the missing spring leaves."
+        },
+        {
+          "gap": "early-roman-books-2026-12:gap-roman-books-1100-1474",
+          "status": "narrowed",
+          "finding": "Sedda’s study of Assisi 607 identifies two hands at the Mass of Anthony. The sequence before and after this witness remains open."
+        },
+        {
+          "gap": "early-roman-books-2026-12:gap-deshusses",
+          "status": "open",
+          "finding": "The Gregorian inventory on Ottob. lat. 313 refers to Deshusses. A citation cannot substitute for the requested comparison of the three volumes."
+        },
+        {
+          "gap": "early-roman-books-2026-12:gap-full-missals",
+          "status": "narrowed",
+          "finding": "Benevento VI.33 demonstrates the combination of a notated Missal and Canon. Milan L 77 remains to be read."
+        }
+      ]
+    },
+    {
+      "use": "Selected ancient Roman, Roman-Frankish, Gallican and insular manuscript book states",
+      "inventory": "src/sources/inventories/eucharistic-stages/early-western-round2.json",
+      "dispositions": [
+        {
+          "gap": "early-western-round2-gap-roman-libelli",
+          "status": "open",
+          "finding": "The parallel Verona stage describes the printed collection. It cannot assign the manuscript leaves to the continuator."
+        },
+        {
+          "gap": "early-western-round2-gap-gelasian",
+          "status": "narrowed",
+          "finding": "Read the opening of Book III and the Canon on IIIF images and compared selected prayers with Wilson. The detached Paris leaves, date of the hands and age of the individual prayers remain open."
+        },
+        {
+          "gap": "early-western-round2-gap-frankish-gelasian",
+          "status": "open",
+          "finding": "The St Gall 348 sample cannot establish the additions in Gellone, Rheinau 30, Angoulême or St Gall 350."
+        },
+        {
+          "gap": "early-western-round2-gap-gregorian",
+          "status": "open",
+          "finding": "The Hadrian order in roman-origins and Wilson’s Gregorian edition do not distinguish all correctors or resolve the Cambrai dating."
+        },
+        {
+          "gap": "early-western-round2-gap-gallicanum",
+          "status": "open",
+          "finding": "The catalogue for Pal. lat. 493 separates the two parts. No additional binding or quire evidence resolves the join."
+        },
+        {
+          "gap": "early-western-round2-gap-bobbio",
+          "status": "narrowed",
+          "finding": "Compared the daily Mass in the facsimile and HBS 58 with the prayers for the ruler and the added material. Corrected the incipit at f. 251r. The parallel on f. 255 goes further than the text on f. 253r. The dating of the additions and readings on f. 295v remain open."
+        },
+        {
+          "gap": "early-western-round2-gap-stowe",
+          "status": "narrowed",
+          "finding": "Warner 1915 distinguishes erasures and additions around Communion in the treatment of Móel Caích. Independent dating remains open."
+        }
+      ]
+    },
+    {
+      "use": "Ravenna-attributed Mass-book fragments: bounded attestations and unresolved local reception",
+      "inventory": "src/sources/inventories/eucharistic-stages/ravenna-fragments.json",
+      "dispositions": [
+        {
+          "gap": "ravenna-fragments:local-reception",
+          "status": "open",
+          "finding": "The Ravenna narrative and Agnellus cannot identify the copying place or use of the individual fragments."
+        },
+        {
+          "gap": "ravenna-fragments:canon-extent",
+          "status": "open",
+          "finding": "The fragment records identify holdings. Extent of the Canon and the conflicting estimates for Ink. 15370 still need images and palaeography."
+        },
+        {
+          "gap": "ravenna-fragments:archive011",
+          "status": "open",
+          "finding": "The Ravenna inventory identifies Archive 011 without a read colophon or locally diagnostic calendar."
+        },
+        {
+          "gap": "ravenna-fragments:roll-and-context",
+          "status": "open",
+          "finding": "Ceriani’s Advent assessment still needs a comparison with Mass formularies. References to his work on Milan address another question."
+        }
+      ]
+    },
+    {
+      "use": "The Mass at Rome before the friars’ missal",
+      "inventory": "src/sources/inventories/eucharistic-stages/roman-origins.json",
+      "dispositions": [
+        {
+          "gap": "roman-origins:gap-200-350",
+          "status": "open",
+          "finding": "The disputed origin of Apostolic Tradition prevents treating it as a dated description of Mass at Rome in this interval."
+        },
+        {
+          "gap": "roman-origins:gap-language",
+          "status": "open",
+          "finding": "The documentation of languages in use supplies no dated act ordering a general change."
+        },
+        {
+          "gap": "roman-origins:gap-gelasius-mass",
+          "status": "open",
+          "finding": "The attributions of prayers to Gelasius do not recover the copy of the Canon sent under Vigilius."
+        },
+        {
+          "gap": "roman-origins:gap-other-ordines",
+          "status": "narrowed",
+          "finding": "Mabillon II § 10 and III §§ 15–16 distinguish the direction for silence from one for posture. The manuscript recensions remain."
+        },
+        {
+          "gap": "roman-origins:gap-court-order",
+          "status": "open",
+          "finding": "Innocent’s commentary predates his pontificate and Assisi 607 is later. Neither supplies the actual pre-1227 court text."
+        },
+        {
+          "gap": "roman-origins:gap-chalice-elevation",
+          "status": "narrowed",
+          "finding": "Mabillon XIV ch. 71 prescribes showing the chalice before the memorial command. The date of that layer remains to be established."
+        }
+      ]
+    },
+    {
+      "use": "Roman missal states: bounded book and component revisions",
+      "inventory": "src/sources/inventories/eucharistic-stages/roman.json",
+      "dispositions": [
+        {
+          "gap": "roman-stages-curial-descent",
+          "status": "narrowed",
+          "finding": "Assisi 607 A2 supplies one concrete case of revision after 1244. It cannot establish the descent of 1474 or 1570."
+        },
+        {
+          "gap": "roman-stages-pre-pian-delta",
+          "status": "open",
+          "finding": "The BSB 1502 ceremonial now supports individual readings. A comparison of all chapters with 1570 is still outstanding."
+        },
+        {
+          "gap": "roman-stages-urbanian-to-pian-reform",
+          "status": "open",
+          "finding": "The discrete acts of 1714 through 1919 and selected editions leave intermediate calendar and textual changes unresolved."
+        },
+        {
+          "gap": "roman-stages-holyweek-components",
+          "status": "open",
+          "finding": "The six AAS rubrics provide a comparison of directives, without establishing the full contents of the two Vigil booklets."
+        },
+        {
+          "gap": "roman-stages-1969-private-communion",
+          "status": "open",
+          "finding": "Fontaine p. 309 § 114 is a separate witness to 1969. A complete accessible copy of the booklet itself still needs collation with 1970."
+        },
+        {
+          "gap": "roman-stages-transitional-books",
+          "status": "open",
+          "finding": "The 1965 monastic material and the 1968 evidence in the Roman dossier leave the separate concelebration booklet and music unchecked."
+        },
+        {
+          "gap": "roman-stages-later-books",
+          "status": "open",
+          "finding": "Local witnesses to 1975 do not replace the full set of Latin reprints and altar books requested here."
+        },
+        {
+          "gap": "roman-stages-gap-2020-saints",
+          "status": "open",
+          "finding": "Cum sanctissima anticipates a supplement. The decree about prefaces concerns a different addition to the 1962 book."
+        }
+      ]
+    },
+    {
+      "use": "The Paris Missals and the sources of the Roman Missal of 1970",
+      "inventory": "src/sources/inventories/eucharistic-stages/sources-of-1970.json",
+      "dispositions": [
+        {
+          "gap": "sources-of-1970:paris-1685-inside",
+          "status": "open",
+          "finding": "The Paris 1685 Harlay evidence in french-local-round2 does not supply the missing Mass texts from both printings."
+        },
+        {
+          "gap": "sources-of-1970:paris-1777",
+          "status": "open",
+          "finding": "The 1777 item for Tulle is a different diocesan book. No interior comparison of the Paris printing emerged."
+        },
+        {
+          "gap": "sources-of-1970:paris-calendar-1738",
+          "status": "open",
+          "finding": "The Paris 1738 witness and its new prefaces do not establish a feast-by-feast calendar comparison."
+        },
+        {
+          "gap": "sources-of-1970:paris-last-missal",
+          "status": "open",
+          "finding": "Sibour and Guibert studies and Breviary references do not establish the day when the Paris Missal ceased to be used."
+        },
+        {
+          "gap": "sources-of-1970:missal-1970-not-in-the-list",
+          "status": "open",
+          "finding": "The models for the 1968 prayers do not extend Dumas to the requested feast, Common and sacramental formularies."
+        }
+      ]
+    },
+    {
+      "use": "Western gaps and corrections found in the December 2026 cold review",
+      "inventory": "src/sources/inventories/eucharistic-stages/western-collations-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "western-collations-2026-12:crosier-gap",
+          "status": "open",
+          "finding": "The inventory discussion of the Crosiers still lacks a verified Missal or the wording of the 1248 act."
+        },
+        {
+          "gap": "western-collations-2026-12:bangor-gap",
+          "status": "open",
+          "finding": "Maskell’s English orders do not provide a Missal identified as Bangor use."
+        },
+        {
+          "gap": "western-collations-2026-12:lincoln-gap",
+          "status": "open",
+          "finding": "No verified use of Lincoln Missal emerged among the English orders. Local association alone would be insufficient."
+        },
+        {
+          "gap": "western-collations-2026-12:ordines-romani-gap",
+          "status": "narrowed",
+          "finding": "Printed orders II and III supply additional actions during the Canon and fraction. The Rhenish prayers still need manuscript work."
+        },
+        {
+          "gap": "western-collations-2026-12:lateran-gap",
+          "status": "narrowed",
+          "finding": "Azevedo pp. 108–116 supply the Canon and closing order, with reported additions. The separate earlier prayers and incomplete Communion readings remain."
+        },
+        {
+          "gap": "western-collations-2026-12:innocent-iii-gap",
+          "status": "open",
+          "finding": "Printed XIV is a later composite and Innocent’s commentary describes an earlier setting. Neither supplies the requested court order."
+        },
+        {
+          "gap": "western-collations-2026-12:roman-1481-1561-gap",
+          "status": "open",
+          "finding": "Lippe groups the intermediate Missals. The separately examined Burchard ceremonial is a different kind of book."
+        },
+        {
+          "gap": "western-collations-2026-12:beneventan-gap",
+          "status": "open",
+          "finding": "Benevento VI.33 is a Romano-Frankish witness. Its shelfmark alone cannot isolate the older local Mass layer."
+        },
+        {
+          "gap": "western-collations-2026-12:glagolitic-manuscripts-gap",
+          "status": "narrowed",
+          "finding": "Pelc identifies three preprint examples. Vatican notes in Borg. ill. 4 have differing dates. Berlin and the actual prayer variants remain."
+        },
+        {
+          "gap": "western-collations-2026-12:roman-after-2025-gap",
+          "status": "closed",
+          "finding": "Both named decrees read. Checked the revisions to the General Instruction and the annex for Teresa’s memorial, prayers and readings."
+        },
+        {
+          "gap": "western-collations-2026-12:krakow-1484-second-reader",
+          "status": "narrowed",
+          "finding": "The joint 1492 edition supplies the printed commixture, peace and Communion formulas. The independent diocesan editions remain to date changes."
+        }
+      ]
+    },
+    {
+      "use": "Western local missals: bounded original-book and scholarly-described witnesses",
+      "inventory": "src/sources/inventories/eucharistic-stages/western-originals-batch3.json",
+      "dispositions": [
+        {
+          "gap": "western-originals-batch3:beauvais-predecessor-reception",
+          "status": "open",
+          "finding": "The BnF record for the 1625 predecessor is insufficient to compare its Masses with 1756 or prove reception."
+        },
+        {
+          "gap": "western-originals-batch3:toul-text-and-reception",
+          "status": "open",
+          "finding": "The later Nancy material does not resolve the exact predecessor of the Toul book or the extent of that mandate."
+        },
+        {
+          "gap": "western-originals-batch3:tournai-text-and-reception",
+          "status": "open",
+          "finding": "The Tournai 1600 stage concerns a later book. It gives no gathering-by-gathering check of the earlier copy."
+        },
+        {
+          "gap": "western-originals-batch3:liege-text-and-reception",
+          "status": "open",
+          "finding": "The Liège catalogue and the 1496 witness leave the specific missing a1 in the Munich copy and reception unverified."
+        },
+        {
+          "gap": "western-originals-batch3:tarazona-text-and-reception",
+          "status": "open",
+          "finding": "No second matching Tarazona copy or independent act surfaced in the dossier and inventory comparison."
+        },
+        {
+          "gap": "western-originals-batch3:huesca-text-and-reception",
+          "status": "open",
+          "finding": "The Zaragoza references do not reproduce the 1488 Huesca copy or establish its extent."
+        },
+        {
+          "gap": "western-originals-batch3:besancon-text-and-reception",
+          "status": "open",
+          "finding": "Later Besançon books in 1766 and 1874 do not supply the full early facsimile or its commissioning act."
+        }
+      ]
+    }
+  ],
+  "searches": [
+    "Keyword searches of the 70 dossiers and sibling inventory JSON for each question, with review of relevant records. Search was selective and cannot establish the absence of other witnesses.",
+    "Web and original-source searches for canon 838 implementing decree, Prot. 703/24 with annex, PL 78, Lateran Canon, manuscript Croatian Missals and Gniezno and Kraków joint 1492 printing.",
+    "Targeted follow-up on Reg. lat. 316, its Canon, IIIF folio images and Wilson 1894. Compared the Bobbio 1917 facsimile and HBS 58, including the ruler’s Mass and adjacent gatherings. Attempts to obtain HBS 61 and St Gall manifests did not yield additional evidence."
+  ],
+  "versions": [
+    {
+      "id": "early-roman-books-2026-12:full-missals",
+      "label": "How the prayers, readings and songs came together",
+      "date_label": "tenth and eleventh centuries",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Manuscripts seen by Adalbert Ebner, above all in Italy"
+    },
+    {
+      "id": "early-western-round2-old-gelasian",
+      "label": "Old Gelasian manuscript in two present holdings",
+      "date_label": "manuscript copied in the early to middle eighth century (BAV record 'Sec. VIII in.'; ELMSS VIII med., 726–775)",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Vatican Reg. lat. 316 with Paris BnF lat. 7193 ff. 41–56"
+    },
+    {
+      "id": "early-western-round2-bobbio",
+      "label": "Bobbio manuscript sacramentary core",
+      "date_label": "copied in the late seventh or early eighth century; the manuscript catalogue says eighth century",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Paris BnF Latin 13246, the so-called Bobbio Missal"
+    },
+    {
+      "id": "roman-origins:odo-elevation",
+      "label": "Odo of Sully’s rule for the priests of Paris",
+      "date_label": "1196–1208",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Odo of Sully, Common Precepts, no. 28"
+    },
+    {
+      "id": "roman-stages-haymo",
+      "label": "Haymo-associated missal ordinal",
+      "date_label": "1243 presentation reported",
+      "date_kind": "attestation",
+      "status": "provisional",
+      "witness_label": "Ordo Missalis associated with Haymo; critical editions cited by O’Carroll"
+    },
+    {
+      "id": "western-collations-2026-12:ordo-romanus-i",
+      "label": "Ordo Romanus I: the papal stational Mass",
+      "date_label": "687-790 (contested)",
+      "date_kind": "reconstruction",
+      "status": "documented",
+      "witness_label": "Ordo Romanus primus, known only from Frankish copies"
+    },
+    {
+      "id": "western-collations-2026-12:lateran-missal",
+      "label": "The Lateran Missal printed by Azevedo",
+      "date_label": "11th-12th century",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Lateran archive codex printed by Azevedo, 1754"
+    },
+    {
+      "id": "western-collations-2026-12:translation-2021",
+      "label": "How translations of the Missal are approved",
+      "date_label": "22 October 2021 decree",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "General executive decree on canon 838"
+    },
+    {
+      "id": "western-collations-2026-12:teresa-2024",
+      "label": "St Teresa of Calcutta on 5 September",
+      "date_label": "24 December 2024 decree",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Decree Prot. 703/24 and Latin annex"
+    },
+    {
+      "id": "western-collations-2026-12:glagolitic-before-print",
+      "label": "Glagolitic Missals before the first printing",
+      "date_label": "1368–1456, three manuscripts",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Vienna Cod. Slav. 8, Hrvoje’s Missal in Istanbul and the first Vrbnik Missal"
+    }
+  ],
+  "placements": [
+    {
+      "transition": "roman-origins:vigilius-to-ordo-1",
+      "from_stage": "roman-origins:vigilius-538",
+      "to_stage": "western-collations-2026-12:ordo-romanus-i",
+      "change_count": 1
+    },
+    {
+      "transition": "western-collations-2026-12:krakow-1484-to-1532",
+      "from_stage": "polish-historic-uses:krakow-1484",
+      "to_stage": "western-collations-2026-12:krakow-1532-tomicki",
+      "change_count": 8
+    },
+    {
+      "transition": "western-collations-2026-12:translation-2021-change",
+      "from_stage": "roman-stages-2008",
+      "to_stage": "western-collations-2026-12:translation-2021",
+      "change_count": 1
+    },
+    {
+      "transition": "western-collations-2026-12:teresa-2024-change",
+      "from_stage": "western-collations-2026-12:bethany-2021",
+      "to_stage": "western-collations-2026-12:teresa-2024",
+      "change_count": 2
+    }
+  ],
+  "review_files": {
+    "packet_sha256": "189411c9bac1998baa97c00906cf1731981e47debbabef941b3f918eb28e05a0",
+    "assessment_sha256": "7d810a5d7db984733ae0a022219dd2723db3f9c480300923922effcbe80cc217",
+    "cold_review_sha256": "7f938c2d5839f39dbb2d34be202cbf3190ce122c54bc0c8ca034a567cf6f34ec",
+    "additional_review_sha256": "027b3bafff15a679e4448c8831cd98a6a276d6b0eab2a97001cf88f1ba038336",
+    "additional_evidence_sha256": "9dbfd2b0010e06d35abd9315c74f72ac01067c2faff84e0e5855418858e57419"
+  },
+  "independent_review": "The ordines, the Calcutta decree and the rules on translations were checked against their sources. The Bobbio facsimile of 1917 is distinguished from Lowe’s 1920 text. The manuscript and Wilson’s printed Gelasian Canon reverse two words.",
+  "unexamined": "For open and narrowed questions, the matching gap in the named inventory gives the remaining range, required evidence and next source. No negative conclusion about an entire tradition follows from an inaccessible book.",
+  "storage": "Retain references, selected findings and hashes. No external page image or scan is reproduced here. Files with the same digest are a single acquisition even when used in more than one comparison.",
+  "acquisitions": [
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/attivit%C3%A0/2025/madre-teresa-calendario-generale/Decretum-de-celebratione-sanctae-Teresiae-de-Calcutta-LAT-ENG-FR-GER-ESP-ITA-POR.pdf",
+      "sha256": "4e20b46fc7909f6e47fee9d9ab5fdb8456c9ed6846bf5b985aceabd77deb11e2",
+      "inspection": "p. 1, Prot. 703/24, date, rank, implementation",
+      "disposition": "evidence or context"
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/attivit%C3%A0/2025/madre-teresa-calendario-generale/Adnexus-decreto-diei-24-decembris-2024-Prot-N-703-24-LAT.pdf",
+      "sha256": "cc28ad73e4e9a4392aa620573cd6c4749d230253c61703e8b7792181cd06da04",
+      "inspection": "p. 1, 5 September, Missal and no. 635a",
+      "disposition": "evidence or context"
+    },
+    {
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/10/22/211022b.html",
+      "sha256": "fbc4de41f78247dfcacfe7fe2a388d3bf11c7d12fd5d7a78fee30e2ca5006943",
+      "inspection": "Introduction, I nos. 25, 34, 37–39, 41–42, 45–48 and II, GIRM 389–391, closing date",
+      "disposition": "evidence or context"
+    },
+    {
+      "url": "https://archive.org/download/bub_gb_RkSPxArF-N4C/bub_gb_RkSPxArF-N4C.pdf",
+      "sha256": "85b09b8283a19ceca589855a900f62fb324b980dffd2bf17b8633d312f93e341",
+      "inspection": "PDF 200–208, printed 108–116 including notes",
+      "disposition": "evidence or context"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00054991/manifest",
+      "sha256": "9975cb6e7558484123e85cf9ee353d713b8936c7151259f0806d18b2d47a6359",
+      "inspection": "BSB manifest, identification of the joint edition",
+      "disposition": "evidence or context"
+    },
+    {
+      "url": "https://www.nsk.hr/wp-content/uploads/2023/10/Book-Art-in-Croatia.pdf",
+      "sha256": "000de3300c5328315162ed01e3a5a67822749022085f95e5ea334634253d1ffa",
+      "inspection": "PDF 31, 33–34, print 29, 31–32, three manuscript entries and the 1483 printing",
+      "disposition": "evidence or context"
+    },
+    {
+      "url": "https://archive.org/metadata/patrologiaecurs78migngoog",
+      "sha256": "ea3183784745f77f236c2bc8582921440a5451a555918188fa3260cc4b5d1570",
+      "inspection": "Exploratory retrieval only. No reliance on this item.",
+      "disposition": "excluded"
+    },
+    {
+      "url": "https://archive.org/metadata/patrologiaecurs78migne",
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "inspection": "Exploratory retrieval only. No reliance on this item.",
+      "disposition": "excluded"
+    },
+    {
+      "url": "https://archive.org/metadata/PatrologiaLatina/PL%20078_djvu.txt",
+      "sha256": "8f2c71345134135c442e9053b37dc0095ac07ce207d30f31d8f9fa0c2aa383c7",
+      "inspection": "Exploratory retrieval only. No reliance on this item.",
+      "disposition": "excluded"
+    },
+    {
+      "url": "https://archive.org/download/patrologiaecursu78mign/patrologiaecursu78mign.pdf",
+      "sha256": "21c082e99495da11d59011ec4d824a437dc79e4978560f7192261dd072d567b3",
+      "inspection": "PDF 7, 491, 495, 565, 597–599. Ordo II § 10, III §§ 15–16, XIV editorial note and ch. 71",
+      "disposition": "evidence or context"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00054991_00185/full/1000,/0/default.jpg",
+      "sha256": "381390605e882d10c3ddc3010dec2436b8d9ed11c7d0d77fdaaeaba100523888",
+      "inspection": "Canon beginning, context only",
+      "disposition": "evidence or context"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00054991_00192/full/1000,/0/default.jpg",
+      "sha256": "0ee38899e75544a49dc81c605996b219d5a3f47a2ce39de49a0917d3d8fc8746",
+      "inspection": "f. 89v prayer at mixing after Agnus Dei",
+      "disposition": "evidence or context"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00054991_00193/full/1000,/0/default.jpg",
+      "sha256": "1659c4307d3e285ae983a0becb67971c7991816aebaef899562ee408e2e8a4d2",
+      "inspection": "f. 90r peace formulas and obedire",
+      "disposition": "evidence or context"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00054991_00194/full/1000,/0/default.jpg",
+      "sha256": "5c337748475fc7b596bd1bafc1e4d3466a0d915fc3525f8b84c2556ed7258ab0",
+      "inspection": "f. 90v printed formulas and marginal Perceptio",
+      "disposition": "evidence or context"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00054991_00195/full/1200,/0/default.jpg",
+      "sha256": "fac84958107ac39dfab97d37f12b31fb991cfb36557866aec567b3d0282a6387",
+      "inspection": "f. 91r ablutio, Placeat",
+      "disposition": "evidence or context"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00054991_00196/full/1000,/0/default.jpg",
+      "sha256": "0c513877cf40fedeb0c97b7c37191b315adabb7682469de5959d5381f23a9583",
+      "inspection": "f. 91v context, thanksgiving",
+      "disposition": "evidence or context"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00054991_00317/full/1200,/0/default.jpg",
+      "sha256": "3436dde1c4c51cacb699be2f5cfb2845011efaf397945437589dd93c4a7fd04f",
+      "inspection": "Exploratory retrieval only. No reliance on this item.",
+      "disposition": "excluded"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00054991_00318/full/1000,/0/default.jpg",
+      "sha256": "74dd257294cbd5f2ef47a8514a0288b82fa7a397caaa4fa1eca893250c1a95e7",
+      "inspection": "Exploratory retrieval only. No reliance on this item.",
+      "disposition": "excluded"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiif/MSS_Borg.ill.4/manifest.json",
+      "sha256": "1aaa72b3c708f3aeadea150872288b3fdb4f9c2f387c4bf0c96cfaa66dabe719",
+      "inspection": "Vatican manuscript manifest, label and image sequence",
+      "disposition": "evidence or context"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Borg.ill.4/Borg.ill.4_0002_ba_controguardia.anteriore.jp2/full/880,/0/default.jpg",
+      "sha256": "f585c5c22aa0c401dc0263da411311030d903c2568b8fe9fc3c57c07b9a68eb9",
+      "inspection": "Inside board note and old spine label",
+      "disposition": "evidence or context"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Borg.ill.4/Borg.ill.4_0003_cr_0001r.jp2/full/880,/0/default.jpg",
+      "sha256": "4cfbd1d09b5215de56d75fea24549a92f636ff68e457c7369a080bfa289255ad",
+      "inspection": "Blank guard leaf recto",
+      "disposition": "evidence or context"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Borg.ill.4/Borg.ill.4_0004_cr_0001v.jp2/full/880,/0/default.jpg",
+      "sha256": "d574f13a98e0919989d3c5740a5508dda23c4d69a74f44b0e8e0e1f794bbdd2f",
+      "inspection": "Exploratory retrieval only. No reliance on this item.",
+      "disposition": "excluded"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Borg.ill.4/Borg.ill.4_0005_fa_0001r.jp2/full/880,/0/default.jpg",
+      "sha256": "6840528d7e236cf9ce3dd8fb4907960435e346b4eb86b6d31633c040bb632f03",
+      "inspection": "Folio 1r date annotation and written columns",
+      "disposition": "evidence or context"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Borg.ill.4/Borg.ill.4_0018_fa_0007v.jp2/full/880,/0/default.jpg",
+      "sha256": "cbe21deb1cf6ee5fddf06b075686eef0f79e11924d5aa18f3a3aa0feb908205a",
+      "inspection": "Exploratory retrieval only. No reliance on this item.",
+      "disposition": "excluded"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Borg.ill.4/Borg.ill.4_0019_fa_0008r.jp2/full/880,/0/default.jpg",
+      "sha256": "426e9d373b55701b687b638322c76d89c43e0e245454275cd0f8df2335dd14ba",
+      "inspection": "Exploratory retrieval only. No reliance on this item.",
+      "disposition": "excluded"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Borg.ill.4/Borg.ill.4_0204_fa_0100v.jp2/full/880,/0/default.jpg",
+      "sha256": "50f634c162bfe2877caa10311d0ed4728f544cfa7383eb885b52157d414b175e",
+      "inspection": "Exploratory retrieval only. No reliance on this item.",
+      "disposition": "excluded"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Borg.ill.4/Borg.ill.4_0235_fa_0116r.jp2/full/880,/0/default.jpg",
+      "sha256": "12d8db1e093ee3fe7af15d7ee89b6b800dfc844e0514c3149373bc37c12951e9",
+      "inspection": "Exploratory retrieval only. No reliance on this item.",
+      "disposition": "excluded"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Borg.ill.4/Borg.ill.4_0251_fa_0124r.jp2/full/880,/0/default.jpg",
+      "sha256": "281c00af1689e05a06c1a31f7ed10b17911cee08b1a416686791df176b63203e",
+      "inspection": "Exploratory retrieval only. No reliance on this item.",
+      "disposition": "excluded"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Borg.ill.4/Borg.ill.4_0269_fa_0133r.jp2/full/880,/0/default.jpg",
+      "sha256": "b149aa46cfa790628160ade99b5058c9ce71c17d13caac1c2bbca0d2ca4c3522",
+      "inspection": "Exploratory retrieval only. No reliance on this item.",
+      "disposition": "excluded"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiif/MSS_Reg.lat.316/manifest.json",
+      "sha256": "34aac935216e604534dfbc8729091e63de83f5de6848e82680c3f926f8c8f18e",
+      "inspection": "Manifest and canvas labels for ff. 172r–173v, 179r–183v.",
+      "disposition": "navigation only"
+    },
+    {
+      "url": "https://archive.org/download/gelasiansacrame00wilsgoog/gelasiansacrame00wilsgoog.pdf",
+      "sha256": "404f7df5d06059676cacccaca05f997ca59407d0bff74b6a867c509eeefac72b",
+      "inspection": "Printed pp. 224 and 233–240, PDFs 317 and 326–333. Compared selected passages with Vatican IIIF canvases.",
+      "disposition": "image evidence"
+    },
+    {
+      "url": "https://archive.org/download/bobbiomissalgall0058cath/bobbiomissalgall0058cath.pdf",
+      "sha256": "94ef8fca7d98c0e13358c8120efff473ff9436b7e5b210c5cacc2704f29e95d3",
+      "inspection": "PDF 5 and 7, 17–26, 167–170 and 193–196 including apparatus on the hands and editorial headings.",
+      "disposition": "image evidence"
+    },
+    {
+      "url": "https://archive.org/download/bobbiomissalgall01cath/bobbiomissalgall01cath.pdf",
+      "sha256": "697f4c50c17691a677dd28ecc6eb28165fe52eeff18fd0be58c383c3783e1023",
+      "inspection": "Facsimile PDF 13, 23–25, 28, 31–36, 512–522 and 594–602 compared with HBS 58.",
+      "disposition": "image evidence"
+    },
+    {
+      "url": "https://archive.org/download/gelasiansacrame00wilsgoog/gelasiansacrame00wilsgoog_djvu.txt",
+      "sha256": "039123ca029bf1684b2e8b0dec014cc3fa9057ecb30da3494f7165cb89684d84",
+      "inspection": "Search for Canon actionis to locate printed pages. Evidence taken from PDF images.",
+      "disposition": "navigation only"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Reg.lat.316/Reg.lat.316_0355_fa_0172r.jp2/full/950,/0/default.jpg",
+      "sha256": "e27eda986da6eaa65af74b9b42f54da02c18b84bc5add8efca557dde9ff26e03",
+      "inspection": "DigiVatLib Reg. lat. 316, inspected canvas 355 (f. 172r).",
+      "disposition": "image evidence"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Reg.lat.316/Reg.lat.316_0356_fa_0172v.jp2/full/950,/0/default.jpg",
+      "sha256": "358eb2f97e5da9364b229447cb5e04248e57bbe05a6eccb76e24a2d1a3db1cfe",
+      "inspection": "DigiVatLib Reg. lat. 316, inspected canvas 356 (f. 172v).",
+      "disposition": "image evidence"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Reg.lat.316/Reg.lat.316_0357_fa_0173r.jp2/full/950,/0/default.jpg",
+      "sha256": "625a8845b4e495ab8fd8f4034df20f73d7e4223ed2e0ff2e9b2b06fccfceead9",
+      "inspection": "DigiVatLib Reg. lat. 316, inspected canvas 357 (f. 173r).",
+      "disposition": "image evidence"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Reg.lat.316/Reg.lat.316_0358_fa_0173v.jp2/full/950,/0/default.jpg",
+      "sha256": "1d0d872b08f363dd3990b55bdd58eba638adb98f76fc6382ab63f07c62bc70e4",
+      "inspection": "DigiVatLib Reg. lat. 316, inspected canvas 358 (f. 173v).",
+      "disposition": "image evidence"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Reg.lat.316/Reg.lat.316_0369_fa_0179r.jp2/full/950,/0/default.jpg",
+      "sha256": "143980675a041e447334d6dc81e20eb1e9eb2ec0ecb201f4712b0da2c500f469",
+      "inspection": "DigiVatLib Reg. lat. 316, inspected canvas 369 (f. 179r).",
+      "disposition": "image evidence"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Reg.lat.316/Reg.lat.316_0370_fa_0179v.jp2/full/950,/0/default.jpg",
+      "sha256": "0da42d66e9a28ca400766dac7b81d7831d0770ff77008bcd4f1aeb5cf1da58f4",
+      "inspection": "DigiVatLib Reg. lat. 316, inspected canvas 370 (f. 179v).",
+      "disposition": "image evidence"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Reg.lat.316/Reg.lat.316_0371_fa_0180r.jp2/full/950,/0/default.jpg",
+      "sha256": "969b3bc0e3e959b09751aff835a87d3463e4a1c9d42279b8471e7a7f97da72c3",
+      "inspection": "DigiVatLib Reg. lat. 316, inspected canvas 371 (f. 180r).",
+      "disposition": "image evidence"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Reg.lat.316/Reg.lat.316_0372_fa_0180v.jp2/full/950,/0/default.jpg",
+      "sha256": "7938fa73fdaa2034aaf8758f62d31d43983ff85f028b7cfd709471e68e6123b9",
+      "inspection": "DigiVatLib Reg. lat. 316, inspected canvas 372 (f. 180v).",
+      "disposition": "image evidence"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Reg.lat.316/Reg.lat.316_0373_fa_0181r.jp2/full/950,/0/default.jpg",
+      "sha256": "21201d4b733ad2038f58a78a3580dcbea6445c45779be1cd521782ba40b468af",
+      "inspection": "DigiVatLib Reg. lat. 316, inspected canvas 373 (f. 181r).",
+      "disposition": "image evidence"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Reg.lat.316/Reg.lat.316_0374_fa_0181v.jp2/full/950,/0/default.jpg",
+      "sha256": "9dcf2c4edf03690c72e6c7bae9becd567e28eb181f5410d5d9286feb4fdfec9e",
+      "inspection": "DigiVatLib Reg. lat. 316, inspected canvas 374 (f. 181v).",
+      "disposition": "image evidence"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Reg.lat.316/Reg.lat.316_0375_fa_0182r.jp2/full/950,/0/default.jpg",
+      "sha256": "4f2c50833516cd2b7b4a7c01a3a13517183acaa34cb6b5ec17b040b5cec31cfd",
+      "inspection": "DigiVatLib Reg. lat. 316, inspected canvas 375 (f. 182r).",
+      "disposition": "image evidence"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Reg.lat.316/Reg.lat.316_0376_fa_0182v.jp2/full/950,/0/default.jpg",
+      "sha256": "507bd83b7c6a5f1edb5a6f8c282ed0a37d688f88556c121b0c5a0efa0d4cbbe9",
+      "inspection": "DigiVatLib Reg. lat. 316, inspected canvas 376 (f. 182v).",
+      "disposition": "image evidence"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Reg.lat.316/Reg.lat.316_0377_fa_0183r.jp2/full/950,/0/default.jpg",
+      "sha256": "daa2777375a8dba4fd1413a9c0cf9affe884645ab551dbb60051c2a78b3fbe43",
+      "inspection": "DigiVatLib Reg. lat. 316, inspected canvas 377 (f. 183r).",
+      "disposition": "image evidence"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Reg.lat.316/Reg.lat.316_0378_fa_0183v.jp2/full/950,/0/default.jpg",
+      "sha256": "9c82893ee41ce4199cf69d7c9c38990c1a6fde195886f21dd2e99a4646995d71",
+      "inspection": "DigiVatLib Reg. lat. 316, inspected canvas 378 (f. 183v).",
+      "disposition": "image evidence"
+    }
+  ]
+}

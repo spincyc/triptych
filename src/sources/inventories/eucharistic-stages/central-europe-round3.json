@@ -22,8 +22,8 @@
       "id": "central-europe-round3:augsburg",
       "label": "Augsburg diocesan Missal",
       "family": "latin",
-      "scope": "The 1510 Augsburg print, distinct from similarly named Aosta books.",
-      "coverage_note": "Earlier and later Augsburg printings require comparison; the title mentions added Masses without dating their introduction."
+      "scope": "Augsburg diocesan Missals, including the Dillingen and Augsburg printings and the edition ordered by Thum.",
+      "coverage_note": "Selected chants and Sunday prayers are compared from 1489 to 1555. The two books catalogued for 1510 differ over the Trinity Preface. The additions named in mandates and titles remain to be identified individually."
     },
     {
       "id": "central-europe-round3:bamberg",
@@ -449,6 +449,36 @@
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "A catalogue; printer and date are supplied, not printed in the book."
+    },
+    {
+      "id": "central-europe-round3:mdz-augsburg-1510-prayers",
+      "title": "Missale Augustanum, Augsburg, Erhard Ratdolt, 1510 (BSB bsb00017896)",
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb00017896?page=241",
+      "kind": "primary-book",
+      "inspection": "MDZ images 238–239 and 241–246. Compared chants, offertory, Prefaces and the first Sunday after the octave of Pentecost.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The scan moves from the verso of fol. CVIII to fol. CXV. It cannot establish what the complete printing contained in between."
+    },
+    {
+      "id": "central-europe-round3:mdz-augsburg-1510-basel-prayers",
+      "title": "Missale Augustanum, for Christoph Thum, [Basel, 1510] (BSB bsb00004910)",
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb00004910?page=271",
+      "kind": "primary-book",
+      "inspection": "MDZ images 253–258, 261–262 and 266–272. Read the chant, offertory, Prefaces, selected Canon and Communion prayers, dismissal rites and Sunday propers. Enlarged the rubric on image 271.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The printed rubric can be distinguished beneath a stroke of ink. No date or attribution for the annotation is visible. The place and year follow the catalogue."
+    },
+    {
+      "id": "central-europe-round3:mdz-augsburg-1555-prayers",
+      "title": "Missale Augustanum, Dillingen, 1555 (BSB bsb00084486)",
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb00084486?page=392",
+      "kind": "primary-book",
+      "inspection": "MDZ images 390–393, 399–400, 407–412, 440–442. Read the offertory, opening of the Canon, Communion and concluding prayers, thanksgiving and selected Sunday propers.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The books show points of agreement and difference. These samples do not identify the first book containing each change."
     }
   ],
   "stages": [
@@ -628,7 +658,7 @@
       "end_year": 1510,
       "date_kind": "publication",
       "status": "documented",
-      "scope": "One 1510 Augsburg book; title-level additions only.",
+      "scope": "Selected chants, Ordinary, Prefaces and Sunday propers from Ratdolt’s 1510 print.",
       "components": [
         "calendar",
         "propers",
@@ -639,7 +669,7 @@
         "western:german-swiss-augsburg-usuarium-19"
       ],
       "witness_label": "1510 Missale secundum ritum Augustensis ecclesiae",
-      "summary": "Ratdolt’s print is dated 1510, while introduction dates of its named additions are unknown.",
+      "summary": "The mandate of 1 February commissions corrected books. The printed offertory gives separate prayers for raising and setting down the paten and chalice. The rubric after the Sunday collect differs from Thum’s.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -651,9 +681,29 @@
           "source_id": "central-europe-round3:source-mdz-augsburg1510-ratdolt",
           "locus": "MDZ bsb00017896 canvas 3 (title) and canvas 5 (mandate dated Dillingen 1 February 1510)",
           "claim": "The title advertises added new Masses and an Office of the dead; Bishop Heinrich commands Ratdolt to print corrected copies consonant with those of his predecessor Friedrich."
+        },
+        {
+          "source_id": "central-europe-round3:mdz-augsburg-1510-prayers",
+          "locus": "MDZ bsb00017896, images 238–239",
+          "claim": "The solemn and ferial settings of the Pater noster both end with in tentationem. The latter leads directly to Per omnia and Pax Domini with three crosses."
+        },
+        {
+          "source_id": "central-europe-round3:mdz-augsburg-1510-prayers",
+          "locus": "Images 241–242, fol. CVII",
+          "claim": "After Gloria the Credo has one intonation and a cross at Et homo factus est. The offertory gives In spiritu humilitatis, Tibi Domino creatori meo for raising the paten with the host, Sanctifica for setting it down, Offerimus tibi for raising the chalice, Oblatum tibi for setting it down, then Veni creator et sanctificator and Suscipe sancta Trinitas."
+        },
+        {
+          "source_id": "central-europe-round3:mdz-augsburg-1510-prayers",
+          "locus": "Images 242–244, fols. CVIIv–CVIIIv",
+          "claim": "After incense, Orate pro me peccatore addresses brothers and sisters. The Christmas Preface follows without a printed response here. The Easter Preface abbreviates the ending with ut supra."
+        },
+        {
+          "source_id": "central-europe-round3:mdz-augsburg-1510-prayers",
+          "locus": "Images 245–246, fol. CXV, first Sunday after the octave of Pentecost",
+          "claim": "After Deus in te sperantium fortitudo the rubric includes Trinity and Corpus Christi and ends at sub secunda conclusione. Next come 1 John 4, Benedicta for this Sunday alone, Luke 16, the Secret Hostias nostras and the postcommunion Tantis Domine repleti muneribus."
         }
       ],
-      "limitations": "The title speaks of added Masses; this is not shown as a change from an earlier book.",
+      "limitations": "The title alone does not date the added Masses. The jump in foliation after the Sanctus prevents comparison of the full Canon in this copy.",
       "reception": "The indexed episcopal preface does not by itself establish dates or extent of diocesan implementation."
     },
     {
@@ -664,26 +714,64 @@
       "start_year": 1510,
       "end_year": 1510,
       "date_kind": "publication",
-      "status": "provisional",
-      "scope": "A second Augsburg edition of 1510 under the same bishop. It is a different edition from Ratdolt's; that its text differs is not established.",
+      "status": "documented",
+      "scope": "The Augsburg printing for Christoph Thum. Its printed rubric for the first Sunday after the octave of Pentecost differs from Ratdolt’s.",
       "components": [
-        "propers"
+        "propers",
+        "ordinary",
+        "rubrics",
+        "chant"
       ],
       "witness_ids": [
         "western:ce-augsburg-1510-basel-thum-bsb00004910"
       ],
       "witness_label": "1510 Liber Missalis secundum ritum ecclesie Augustensis, for Christoph Thum",
-      "summary": "Bishop Heinrich von Lichtenau's mandate of 1 March 1510 entrusts this edition to Christoph Thum; a letter of Caspar Hasslach to the Augsburg priests is dated at Basel on 24 February 1510.",
+      "summary": "Heinrich’s mandate of 1 March 1510 entrusts this edition to Thum. The printed Sunday rubric adds an instruction for the Trinity Preface. Someone struck through that clause in this copy.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "central-europe-round3:source-mdz-augsburg1510-basel",
           "locus": "MDZ bsb00004910 canvas 5 (title), canvases 11–12 (mandate and Hasslach letter) and canvas 509 (colophon)",
           "claim": "Title, mandate naming Thum, the Basel-dated letter and the colophon (made at Thum's command and expense, undated) identify a separate 1510 edition."
+        },
+        {
+          "source_id": "central-europe-round3:mdz-augsburg-1510-basel-prayers",
+          "locus": "MDZ bsb00004910, images 253–256",
+          "claim": "The two Pater settings end with in tentationem. There is one Credo intonation and a cross at Et homo factus est. After In spiritu humilitatis the paten prayers begin Tibi Domino and Sanctifica, the chalice prayers Offerimus tibi and Oblatum tibi."
+        },
+        {
+          "source_id": "central-europe-round3:mdz-augsburg-1510-basel-prayers",
+          "locus": "Images 256–258",
+          "claim": "The Christmas Preface follows the invitation Orate without a printed reply here. The Easter Preface spells out the angelic conclusion. A red cross marks the Benedictus."
+        },
+        {
+          "source_id": "central-europe-round3:mdz-augsburg-1510-basel-prayers",
+          "locus": "Images 261–262, Te igitur and Communicantes",
+          "claim": "The king follows the pope and bishop. The martyrs include Chrysogonus after Lawrence, then John and Paul, Cosmas and Damian."
+        },
+        {
+          "source_id": "central-europe-round3:mdz-augsburg-1510-basel-prayers",
+          "locus": "Images 266–269",
+          "claim": "Libera nos and the fraction into three precede Pax Domini and commingling. After the Agnus and prayer for peace the priest kisses altar and crucifix. Domine non sum dignus closes with salvum me fac et salvus ero quoniam laus mea tu es. Ave in eternum celestis potus follows reception of the host."
+        },
+        {
+          "source_id": "central-europe-round3:mdz-augsburg-1510-basel-prayers",
+          "locus": "Images 269–270",
+          "claim": "After the chalice come Corpus tuum and Quod ore sumpsimus, then Et verbum caro and Mel et lac after washing. The blessing precedes Placeat, which reads placens et acceptabile. A cue to In principio refers to fol. X before the altar kiss and thanksgiving."
+        },
+        {
+          "source_id": "central-europe-round3:mdz-augsburg-1510-basel-prayers",
+          "locus": "Images 271–272, first Sunday after the octave of Pentecost, especially fol. CXIXr, left column",
+          "claim": "After Deus in te sperantium fortitudo the printed rubric continues beyond sub secunda conclusione with et prefatione de trinitate. A stroke of ink crosses out the additional words. The Mass has 1 John 4, Benedicta for this Sunday alone, Luke 16, Hostias nostras and Tantis Domine repleti muneribus."
+        },
+        {
+          "source_id": "central-europe-round3:mdz-augsburg-1510-prayers",
+          "locus": "Ratdolt, MDZ bsb00017896, image 245, fol. CXVr, left column",
+          "claim": "At the same point Ratdolt ends the rubric after sub secunda conclusione and goes straight to the Epistle."
         }
       ],
-      "limitations": "Not confirmed: it is not established that the text differs from the other edition. The book was ordered in the same year and under the same bishop as Ratdolt's edition, and its mandate repeats the general words on correction of the mandate of 1496. Its text was not compared with Ratdolt 1510. The year 1510 and [Basel] come from the catalogue. The mandate (1 March 1510) and the letter dated from Basel (24 February 1510) show only that it was not printed earlier. The colophon (image 509, read on 22 October 2026) names Thum as the man who ordered the book but gives no date, place or printer. To confirm the entry, a difference in the text from Ratdolt's edition of 1510 must be shown.",
-      "reception": "No reception evidence."
+      "limitations": "The textual distinction is secure. The colophon on image 509 names Thum but gives no date, place or printer. The catalogue supplies [Basel, 1510]. Hasslach’s letter dated at Basel on 24 February 1510 and the mandate of 1 March 1510 do not establish the printing day or the order of the two editions.",
+      "reception": "The cancellation and marginal additions show intervention in this copy. They do not identify a diocesan order or date the performance of the prayers."
     },
     {
       "id": "central-europe-round3:stage-augsburg-1555",
@@ -694,7 +782,7 @@
       "end_year": 1555,
       "date_kind": "publication",
       "status": "documented",
-      "scope": "Dillingen edition under Cardinal Otto Truchsess von Waldburg; mandate claims emendation and additions.",
+      "scope": "Dillingen edition under Cardinal Otto Truchsess von Waldburg. Selected passages of the Ordinary and Sunday propers compared with the earlier printings.",
       "components": [
         "ordinary",
         "propers",
@@ -711,9 +799,54 @@
           "source_id": "central-europe-round3:source-mdz-augsburg1555",
           "locus": "MDZ bsb00084486 canvas 5 (title) and canvases 7–8 (mandate)",
           "claim": "The year 1555 in the title, and the mandate's account of how books were compared and texts added."
+        },
+        {
+          "source_id": "central-europe-round3:mdz-augsburg-1555-prayers",
+          "locus": "MDZ bsb00084486, images 390–393",
+          "claim": "Two Credo intonations are printed. The book keeps the cross at Et homo factus est and the paten and chalice prayers from Tibi Domino through Oblatum tibi. After Orate the priest has Suscipiat with de manibus meis. Ministers or others present can say it with tuis in place of meis."
+        },
+        {
+          "source_id": "central-europe-round3:mdz-augsburg-1555-prayers",
+          "locus": "Images 399–400, fol. 170",
+          "claim": "Te igitur provides for the king after pope and bishop. Communicantes names Lawrence, Chrysogonus, John and Paul, Cosmas and Damian in that order."
+        },
+        {
+          "source_id": "central-europe-round3:mdz-augsburg-1555-prayers",
+          "locus": "Images 407–409",
+          "claim": "The priest kisses the altar and crucifix. Domine non sum dignus ends with salvum me fac et salvus ero quoniam laus mea tu es. After the host comes Ave in eternum celestis potus. The chalice and washing prayers include Corpus tuum, Quod ore sumpsimus, Et verbum caro and Mel et lac."
+        },
+        {
+          "source_id": "central-europe-round3:mdz-augsburg-1555-prayers",
+          "locus": "Images 409–412, fols. 175–176",
+          "claim": "Ite missa est or Benedicamus Domino precedes the blessing and Placeat. The latter has sit tibi acceptabile. John 1 is printed here through plenum gratia et veritate. The thanksgiving includes prayers to the Trinity and to each of the divine persons."
+        },
+        {
+          "source_id": "central-europe-round3:mdz-augsburg-1555-prayers",
+          "locus": "Images 440–442, first Sunday after the octave of Pentecost",
+          "claim": "After Deus in te sperantium fortitudo the rubric includes Trinity and Corpus Christi and ends with sub secunda conclusione. After 1 John 4 the book assigns Benedicta to this Sunday alone. The introduction to Luke 16 addresses the crowds of Jews and the Pharisees. The Gospel of the rich man and Lazarus is followed by the offertory, Secret Hostias nostras, Communion and postcommunion Tantis Domine repleti muneribus."
+        },
+        {
+          "source_id": "central-europe-round3:mdz-augsburg-1510-prayers",
+          "locus": "Ratdolt, images 241–243",
+          "claim": "One Credo intonation is printed. The Christmas Preface follows Orate directly."
+        },
+        {
+          "source_id": "central-europe-round3:mdz-augsburg-1510-basel-prayers",
+          "locus": "Thum, images 255–256 and 270",
+          "claim": "Thum also gives one Credo intonation and moves directly from Orate to the Christmas Preface. His Placeat has placens et acceptabile and the Gospel is given by reference."
+        },
+        {
+          "source_id": "central-europe-round3:mdz-augsburg-1510-prayers",
+          "locus": "Ratdolt, image 245, bottom right",
+          "claim": "The introduction to Luke 16 addresses the disciples."
+        },
+        {
+          "source_id": "central-europe-round3:mdz-augsburg-1510-basel-prayers",
+          "locus": "Thum, image 271, bottom right",
+          "claim": "Here too Jesus addresses the disciples in the introduction to Luke 16."
         }
       ],
-      "limitations": "The additions are what the mandate claims. No place in an earlier and this book was compared, so no change is shown.",
+      "limitations": "The mandate claims additions without identifying them all. The prayer comparisons do not date the first use of these forms.",
       "reception": "No reception evidence; the mandate is undated within the year."
     },
     {
@@ -1720,9 +1853,9 @@
       "id": "central-europe-round3:gap-german-prints",
       "tradition_id": "central-europe-round3:augsburg",
       "period": "1489–1555",
-      "missing": "The mandates of 1491 (which reprints that of 1489), of 1496, of both editions of 1510 and of 1555 have been read. The months of the calendar compared for 1491/1496/1510 show no difference. Not yet compared: the Dillingen edition of 1489, the Masses, the added Masses and Office of the dead named in the title of 1510, and the additions that the mandate of 1555 claims. The colophon of the Basel book of 1510 (MDZ bsb00004910, image 509) has no date, so the year 1510 and Basel still rest on the catalogue.",
-      "next_source": "MDZ bsb00030055 (1489), paired Mass bodies and appended Masses in bsb00017896, bsb00004910 and bsb00084486.",
-      "consequence": "Edition sequence and episcopal claims are recorded; changes in the Order of Mass between 1386, 1510 and 1555 are documented from Hoeynck’s printed texts, not from the books themselves."
+      "missing": "The mandate of 1489 and selected passages of the Ordinary and Sunday propers have been compared. The added Masses and Office of the dead named in 1510 and the additions claimed in 1555 still need identification. The year and place of Thum’s book rest on the catalogue. The undated colophon on image 509 supplies neither.",
+      "next_source": "Compare the appendices of MDZ bsb00030055, bsb00043368, bsb00030057, bsb00017896, bsb00004910 and bsb00084486. Seek another copy of Ratdolt 1510 covering fols. CIX–CXIV.",
+      "consequence": "On the first Sunday after the octave of Pentecost only Thum among the four printings compared adds the Trinity Preface instruction after the collect. The 1555 offertory supplies Suscipiat where both 1510 printings proceed to the Preface. These readings do not establish when individual churches adopted them."
     },
     {
       "id": "central-europe-round3:gap-bamberg-prints",

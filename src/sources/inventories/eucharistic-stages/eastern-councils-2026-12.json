@@ -10,7 +10,7 @@
       "title": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio, vol. 46: Synodi Melchitarum 1716–1902, ed. L. Petit and J. B. Martin (Paris, 1911)",
       "url": "https://archive.org/details/sacrorumconcilio0046joan",
       "kind": "primary-act",
-      "inspection": "Text layer read: cols. 25–30, 89–92, 331–336, 434–438, 451–454, 627–634, 733–740, 985–992, 1007–1008, 1033–1038, 1087–1096, 1125–1126 and 1133–1140. Page images read: cols. 631–634, 737–738 and 1093–1096.",
+      "inspection": "Text layer read: cols. 25–30, 89–92, 331–336, 434–438, 451–454, 627–634, 733–740, 985–992, 1007–1008, 1033–1038, 1087–1096, 1125–1126 and 1133–1140. Page images read: cols. 631–634, 737–738 and 1093–1096. On 26 December 2026 the images of cols. 335 and 1007–1008 were read for the printing order and the direction about the approved Missal.",
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "An edition of the acts in Latin and Italian. Most of the synods were held in Arabic, so the texts read here are translations."
@@ -54,6 +54,36 @@
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "The Latin acts, the only text with the force of law. The rest of the chapters on Mass was read in de Clercq."
+    },
+    {
+      "id": "eastern-councils-2026-12:vat-lat-5528",
+      "title": "Biblioteca Apostolica Vaticana, Vat.lat.5528, ff. 74r–86r, Latin acts of the Maronite synod under Patriarch Michael",
+      "url": "https://digi.vatlib.it/view/MSS_Vat.lat.5528/0151",
+      "kind": "primary-act",
+      "inspection": "Read images 151–152, 155, 163–164, 172 and 174–176 against the Vatican foliation and Dib’s apparatus. The folio numbers at the foot of the rectos agree with the IIIF canvas labels.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "This is a Latin copy. The statements of subscription do not establish that these are autograph signatures."
+    },
+    {
+      "id": "eastern-councils-2026-12:dib1945-synod",
+      "title": "Pierre Dib, Quelques documents pour servir à l’histoire des Maronites (Paris, 1945), Le concile maronite de 1580, texte latin",
+      "url": "https://tpsalomonreinach.mom.fr/files/original/ca33373d6febbda48e6c6cac608298b3a942bcd7.pdf",
+      "kind": "primary-act",
+      "inspection": "Read the title, introduction on pp. 3 and 6–8, canons on pp. 11–15, 20–21 and 27 and conclusion on pp. 28–30. Dib edits the Jesuit manuscript G with variants from the Vatican manuscript V.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The Jesuit manuscript and the Arabic text have not been collated here. The printed dates of the sessions and the later certificate must be distinguished."
+    },
+    {
+      "id": "eastern-councils-2026-12:beggiani1963",
+      "title": "Seely Joseph Beggiani, The Relations of the Holy See and the Maronites from the Papacy of Pope Gregory XIII (1572–1585) to the Synod of Mount Lebanon in 1736 (Catholic University of America, 1963)",
+      "url": "https://thehiddenpearl.org/wp-content/uploads/2013/03/the_relations_of_the_holy_see_and_the_maronites_from_the_papacy_of_pope_gregory_xiii_1572_1585_to_the_synod_of_mount_lebanon_in_1736.pdf",
+      "kind": "scholarship",
+      "inspection": "Read the identification page and pp. 78–79, especially notes 74–76 (PDF 88–89).",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The author describes the orders given before the synod. Their full wording has not been checked."
     }
   ],
   "stages": [
@@ -110,9 +140,14 @@
           "source_id": "eastern-councils-2026-12:mansi46",
           "locus": "cols. 91–92, 332–335 and 434–438",
           "claim": "The Latin and Italian texts of the three acts."
+        },
+        {
+          "source_id": "eastern-councils-2026-12:mansi46",
+          "locus": "Demandatam, col. 335, top",
+          "claim": "Benedict XIV reports that he has ordered Propaganda to print a Missal for the Melkites in accordance with the ancient rubrics."
         }
       ],
-      "limitations": "The Missal that the pope promised in 1743 is not described here.",
+      "limitations": "The order to print does not identify a particular surviving copy as the promised Missal.",
       "reception": "In 1746 the pope himself made an exception for the crowded church of Aleppo."
     },
     {
@@ -232,10 +267,53 @@
           "source_id": "eastern-councils-2026-12:declercq1949",
           "locus": "pp. 382–390",
           "claim": "The changes asked by Rome and the approval in general form."
+        },
+        {
+          "source_id": "eastern-councils-2026-12:mansi46",
+          "locus": "Letter to Patriarch Mazlum, 29 May 1838, cols. 1005–1008, especially col. 1008 on canon 8",
+          "claim": "Propaganda requires the bishops to admit only approved books. The Missal is to conform to the Greek Euchologion printed at Rome in 1754 and must include the rubric for commemoration of the Roman pontiff at Mass."
         }
       ],
       "limitations": "The Arabic edition of 1841, with the corrections, was not opened.",
       "reception": "Approved in general form on 28 August 1841. This is the weaker kind of approval: the rules stay those of the council."
+    },
+    {
+      "id": "eastern-councils-2026-12:melkite-standard-1838",
+      "tradition_id": "eastern-local-round2:melkite",
+      "label": "Rome specifies the Greek model for Melkite Missals",
+      "date_label": "29 May 1838",
+      "start_year": 1838,
+      "end_year": 1838,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The book to be followed and the rubric for naming the pope at Mass.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Propaganda to Patriarch Mazlum on canon 8 of Aïn-Traz, with the Greek Euchologion of Rome, 1754",
+      "summary": "Propaganda directs the Melkite bishops to admit only approved books and to require conformity to the Greek Euchologion printed at Rome in 1754. The Missal must direct the priest to commemorate the pope.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "eastern-councils-2026-12:mansi46",
+          "locus": "Letter to Patriarch Mazlum, 29 May 1838, cols. 1005–1008, especially col. 1008 on canon 8",
+          "claim": "Propaganda requires the bishops to admit only approved books. The Missal is to conform to the Greek Euchologion printed at Rome in 1754 and must include the rubric for commemoration of the Roman pontiff at Mass."
+        },
+        {
+          "source_id": "byzantine-stages:greek-book-1754",
+          "locus": "Title PP7, instructions PP9–PP10, Chrysostom p. 54",
+          "claim": "The Roman Greek book directs commemoration of the pope and Catholic hierarchy. The note on the local hierarch requires communion with old Rome."
+        },
+        {
+          "source_id": "eastern-expansion-2026-11:charon1908",
+          "locus": "pp. 565–575 and table p. 591",
+          "claim": "Charon describes a Greek–Arabic Liturgikon printed by Propaganda in 1839 with papal commemoration."
+        }
+      ],
+      "limitations": "The letter names a model. It does not establish the line of descent of the Greek–Arabic text or identify the promised printing of 1743.",
+      "reception": "The direction concerns the Melkite bishops. Charon reports papal commemoration in the 1839 book. Parish use and the extent of compliance remain open."
     },
     {
       "id": "eastern-councils-2026-12:melkite-jerusalem-1849",
@@ -301,35 +379,80 @@
       "id": "eastern-councils-2026-12:mar-qannoubin-1580",
       "tradition_id": "maronite-antiochene",
       "label": "First synod of Qannoubin",
-      "date_label": "15–17 August 1580",
+      "date_label": "15–16 August 1580",
       "start_year": 1580,
       "end_year": 1580,
       "date_kind": "approval",
       "status": "documented",
-      "scope": "Rules on the Creed and on Communion.",
+      "scope": "The Creed and Trisagion at Mass, the Eucharistic elements and words of consecration, Communion and the approval of books.",
       "components": [
         "ordinary",
         "rubrics"
       ],
       "witness_ids": [],
-      "witness_label": "Acts described by de Clercq",
-      "summary": "Two Jesuits sent by the pope hold a synod with the Maronite bishops. It accepts the Creed with “and the Son” and ends Communion for small children.",
+      "witness_label": "Qannoubin, Latin acts in Vat.lat.5528 and the edition of Pierre Dib",
+      "summary": "Patriarch Michael and the bishops meet with the papal envoys Eliano and Bruno. The synod requires the Creed with “and the Son” to be sung or read at Mass at least on Sundays and greater solemnities. It forbids the customary addition about the Crucifixion in the Trisagion and orders an end to Communion for children who have not reached the use of reason.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "eastern-councils-2026-12:declercq1949",
           "locus": "pp. 11–15",
           "claim": "The canons and what became of them."
+        },
+        {
+          "source_id": "eastern-councils-2026-12:beggiani1963",
+          "locus": "pp. 78–79, nn. 74–76",
+          "claim": "Beggiani distinguishes Mercurian’s April instruction on a synod and catechism from Carafa’s direction of 7 May on the synod and the distribution of books and altar furnishings."
+        },
+        {
+          "source_id": "eastern-councils-2026-12:dib1945-synod",
+          "locus": "Introduction, pp. 3, 6–8 and subscriptions, pp. 29–30",
+          "claim": "Dib dates the sessions to 15–16 August and identifies the reading XVII for XVI in Rabbath. The certificate of the translation into Arabic dated 20 September is a separate item, missing in V."
+        },
+        {
+          "source_id": "eastern-councils-2026-12:vat-lat-5528",
+          "locus": "ff. 74r–v, canon I (images 151–152)",
+          "claim": "The heading names Michael, Eliano and Bruno. The canon gives the Creed with the Filioque and allows singing or reading it in all Maronite churches at least on Sundays and greater solemnities."
+        },
+        {
+          "source_id": "eastern-councils-2026-12:vat-lat-5528",
+          "locus": "f. 76r, canons V–VI (image 155)",
+          "claim": "The synod describes the addition about being crucified for us as customary. It rejects the addition because it understands the Trisagion to address the Trinity. The next canon counts the sacrifice of the Mass among the suffrages for the dead."
+        },
+        {
+          "source_id": "eastern-councils-2026-12:vat-lat-5528",
+          "locus": "f. 80r, De sacramento Eucharistiae (image 163)",
+          "claim": "The canon specifies wheat bread, wine from the vine and a little water mixed before consecration. Its chalice formula names the new and eternal covenant and the shedding of blood for you and for many for forgiveness of sins. It does not insert the words about the mystery of faith."
+        },
+        {
+          "source_id": "eastern-councils-2026-12:dib1945-synod",
+          "locus": "pp. 20–21, De sacramento Eucharistiae §§I–III, especially p. 20 n. 2",
+          "claim": "Dib prints the verb est in the words over the bread. His apparatus records the omission in V, visible on f. 80r."
+        },
+        {
+          "source_id": "eastern-councils-2026-12:vat-lat-5528",
+          "locus": "f. 80v, end of De sacramento Eucharistiae (image 164)",
+          "claim": "The canon describes the admission of children before the use of reason as an existing custom and orders its abolition."
+        },
+        {
+          "source_id": "eastern-councils-2026-12:vat-lat-5528",
+          "locus": "f. 84v (image 172), compared with Dib p. 27, De reformatione XI",
+          "claim": "Possession of sacred books requires examination and approval by the patriarch or his delegates. Scribes must have approval to copy or offer them for sale."
+        },
+        {
+          "source_id": "eastern-councils-2026-12:vat-lat-5528",
+          "locus": "ff. 85v–86r (images 174–175), subscriptions",
+          "claim": "The date is 16 August 1580 at the church of St Mary at Qannoubin. The patriarch accepts the Arabic and Latin canons on Eliano’s assurance that the two agree. The bishop of the Maronites of Cyprus records his later assent after missing the meeting."
         }
       ],
-      "limitations": "The acts were not opened.",
+      "limitations": "The Vatican copy and Dib’s text date the acts to 16 August. Dib explains why he rejects 17 August. The Latin form of consecration in the canons does not establish what any one priest said or what stood in a Syriac missal. The original instructions to the envoys remain to be compared.",
       "reception": "De Clercq says that most of it remained a dead letter, because habits were hard to change."
     },
     {
       "id": "eastern-councils-2026-12:mar-synods-1596-1598",
       "tradition_id": "maronite-antiochene",
       "label": "Synods under Patriarch Joseph Risi",
-      "date_label": "13 November 1596 and 1598",
+      "date_label": "3 November 1596 in Dandini, 13 November in de Clercq, and 1598",
       "start_year": 1596,
       "end_year": 1598,
       "date_kind": "approval",
@@ -340,7 +463,7 @@
         "rubrics"
       ],
       "witness_ids": [],
-      "witness_label": "Acts described by de Clercq",
+      "witness_label": "Dandini’s Latin addition of November 1596 and de Clercq’s accounts of both synods",
       "summary": "Priests are to put on their vestments before they prepare the gifts, and to say the words of consecration as the Roman print has them.",
       "text_coverage": "not-transcribed",
       "evidence": [
@@ -348,9 +471,14 @@
           "source_id": "eastern-councils-2026-12:declercq1949",
           "locus": "pp. 24–26",
           "claim": "The canons of both synods."
+        },
+        {
+          "source_id": "maronite-dandini1656",
+          "locus": "Book I, pp. 128–130, addition under Joseph Peter, canon I and closing date",
+          "claim": "The canon describes two practices for offering bread and wine and requires the priest to approach the altar vested. The text closes on 3 November 1596."
         }
       ],
-      "limitations": "The acts were not opened.",
+      "limitations": "The two November dates are ten days apart. The rules of 1598 still rest on de Clercq’s account.",
       "reception": "A synod at Harache in 1644 set the age for Communion at nine."
     },
     {
@@ -1043,7 +1171,7 @@
         {
           "component": "rubrics",
           "before": "The canons of 1806 tell priests to follow the Missal and name no edition.",
-          "after": "Only approved Missals, after the Roman book of 1754.",
+          "after": "In 1838 Propaganda requires approved Missals following the Roman Greek book of 1754, with a rubric for commemoration of the pope.",
           "locus_before": "Mansi 46, col. 736",
           "locus_after": "Mansi 46, cols. 1007–1008",
           "evidence": [
@@ -1051,6 +1179,16 @@
               "source_id": "eastern-councils-2026-12:mansi46",
               "locus": "cols. 1007–1008",
               "claim": "“a norma di quello stampato nell eucologio greco dalla medesima approvato ed impresso in Roma nel 1754”."
+            },
+            {
+              "source_id": "byzantine-stages:greek-book-1754",
+              "locus": "Title PP7, instructions PP9–PP10, Chrysostom p. 54",
+              "claim": "The Roman Greek book directs commemoration of the pope and Catholic hierarchy. The note on the local hierarch requires communion with old Rome."
+            },
+            {
+              "source_id": "eastern-councils-2026-12:mansi46",
+              "locus": "Letter to Patriarch Mazlum, 29 May 1838, cols. 1005–1008, especially col. 1008 on canon 8",
+              "claim": "Propaganda requires the bishops to admit only approved books. The Missal is to conform to the Greek Euchologion printed at Rome in 1754 and must include the rubric for commemoration of the Roman pontiff at Mass."
             }
           ]
         }
@@ -1065,6 +1203,56 @@
       "limitations": "Only the canons on Mass were compared.",
       "comparison_ids": [],
       "historical_parentage": "attributed",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "eastern-councils-2026-12:greek-1754-to-melkite-1838",
+      "from_stage": "byzantine-stages:greek1754",
+      "to_stage": "eastern-councils-2026-12:melkite-standard-1838",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The letter of 1838 applies the Roman Greek precedent to the approval of Melkite altar books.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The Greek Euchologion printed at Rome directs commemoration of the pope and the Catholic hierarchy.",
+          "after": "Propaganda explicitly requires a rubric for commemoration of the pope in approved Melkite Missals conforming to that Greek book.",
+          "locus_before": "Rome 1754, PP9–PP10 and p. 54",
+          "locus_after": "Mansi 46, col. 1008, on canon 8",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:greek-book-1754",
+              "locus": "Title PP7, instructions PP9–PP10, Chrysostom p. 54",
+              "claim": "The Roman Greek book directs commemoration of the pope and Catholic hierarchy. The note on the local hierarch requires communion with old Rome."
+            },
+            {
+              "source_id": "eastern-councils-2026-12:mansi46",
+              "locus": "Letter to Patriarch Mazlum, 29 May 1838, cols. 1005–1008, especially col. 1008 on canon 8",
+              "claim": "Propaganda requires the bishops to admit only approved books. The Missal is to conform to the Greek Euchologion printed at Rome in 1754 and must include the rubric for commemoration of the Roman pontiff at Mass."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "byzantine-stages:greek-book-1754",
+          "locus": "Title PP7, instructions PP9–PP10, Chrysostom p. 54",
+          "claim": "The Roman Greek book directs commemoration of the pope and Catholic hierarchy. The note on the local hierarch requires communion with old Rome."
+        },
+        {
+          "source_id": "eastern-councils-2026-12:mansi46",
+          "locus": "Letter to Patriarch Mazlum, 29 May 1838, cols. 1005–1008, especially col. 1008 on canon 8",
+          "claim": "Propaganda requires the bishops to admit only approved books. The Missal is to conform to the Greek Euchologion printed at Rome in 1754 and must include the rubric for commemoration of the Roman pontiff at Mass."
+        }
+      ],
+      "limitations": "The letter attests a requirement. It supplies neither a Melkite text of the prayer nor evidence that every priest followed the direction.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
       "git_ancestry": false,
       "text_inheritance": false
     },
@@ -1307,14 +1495,19 @@
         {
           "component": "ordinary",
           "before": "The books before the synod were not compared here.",
-          "after": "The Creed as in the Latin Mass, sung on Sundays and feasts.",
+          "after": "At least on Sundays and greater solemnities, the Creed with the Filioque is to be sung or read at Mass.",
           "locus_before": "not compared",
-          "locus_after": "de Clercq XI/1, p. 12",
+          "locus_after": "Vat. lat. 5528, ff. 74r–v, canon I",
           "evidence": [
             {
               "source_id": "eastern-councils-2026-12:declercq1949",
               "locus": "p. 12",
               "claim": "Chapter 1."
+            },
+            {
+              "source_id": "eastern-councils-2026-12:vat-lat-5528",
+              "locus": "Canon I, ff. 74r–v, images 151–152",
+              "claim": "The direction permits singing or reading and gives Sundays and greater solemnities as a minimum."
             }
           ]
         },
@@ -1338,6 +1531,11 @@
           "source_id": "eastern-councils-2026-12:declercq1949",
           "locus": "pp. 11–15",
           "claim": "The canons."
+        },
+        {
+          "source_id": "eastern-councils-2026-12:vat-lat-5528",
+          "locus": "Canon I, ff. 74r–v, images 151–152",
+          "claim": "The direction permits singing or reading and gives Sundays and greater solemnities as a minimum."
         }
       ],
       "limitations": "What was done before is known only from the rules themselves.",
@@ -1361,28 +1559,38 @@
         {
           "component": "ordinary",
           "before": "Handwritten Missals are in use.",
-          "after": "The printed Missal of 1592 is to be followed everywhere.",
+          "after": "All are to use the newly printed Missal from Rome. Another copy may be used only after it is brought to the patriarch, corrected to match the Roman book, signed by him and sealed.",
           "locus_before": "de Clercq XI/1, p. 26 n. 4",
-          "locus_after": "de Clercq XI/1, p. 20, canon 8",
+          "locus_after": "Dandini, pp. 102 and 125, canon VIII",
           "evidence": [
             {
               "source_id": "eastern-councils-2026-12:declercq1949",
               "locus": "pp. 20 and 26 n. 4",
               "claim": "Canon 8 and the two hundred copies; the older handwritten Missals."
+            },
+            {
+              "source_id": "maronite-dandini1656",
+              "locus": "Book I, p. 102, no. 8 and p. 125, canon VIII",
+              "claim": "Dandini reports bringing two hundred Missals. Both versions allow a different book after correction to the Roman print, signature by the patriarch and sealing."
             }
           ]
         },
         {
           "component": "ordinary",
           "before": "The synod of 1580 does not speak of it.",
-          "after": "The priest receives first; the people receive in both kinds.",
+          "after": "The priest receives both kinds first and then distributes Communion in both kinds.",
           "locus_before": "de Clercq XI/1, pp. 11–15",
-          "locus_after": "de Clercq XI/1, p. 21, canon 11",
+          "locus_after": "Dandini, p. 126, canon XI",
           "evidence": [
             {
               "source_id": "eastern-councils-2026-12:declercq1949",
               "locus": "p. 21",
               "claim": "Canon 11."
+            },
+            {
+              "source_id": "maronite-dandini1656",
+              "locus": "Book I, p. 126, canon XI",
+              "claim": "The priest first receives both kinds and then distributes portions dipped in the chalice or with a portion of the Blood."
             }
           ]
         }
@@ -1392,9 +1600,24 @@
           "source_id": "eastern-councils-2026-12:declercq1949",
           "locus": "pp. 16–22",
           "claim": "The canons of 28 September 1596."
+        },
+        {
+          "source_id": "maronite-dandini1656",
+          "locus": "Book I, p. 102, no. 8 and p. 125, canon VIII",
+          "claim": "Dandini reports bringing two hundred Missals. Both versions allow a different book after correction to the Roman print, signature by the patriarch and sealing."
+        },
+        {
+          "source_id": "maronite-dandini1656",
+          "locus": "Book I, p. 126, canon XI",
+          "claim": "The priest first receives both kinds and then distributes portions dipped in the chalice or with a portion of the Blood."
+        },
+        {
+          "source_id": "maronite-dandini1656",
+          "locus": "Book I, p. 128, close of the synod",
+          "claim": "The Latin text dates the close to 20 September 1596."
         }
       ],
-      "limitations": "It is not known whether the pope confirmed the synod, as Dandini had promised.",
+      "limitations": "Dandini dates the close to 20 September. De Clercq dates the canons to 28 September. The papal confirmation requested at the close remains unverified.",
       "comparison_ids": [],
       "historical_parentage": "attributed",
       "git_ancestry": false,
@@ -1418,12 +1641,17 @@
           "before": "Two customs: some priests vest before the preparation, some after it.",
           "after": "All vest before it.",
           "locus_before": "de Clercq XI/1, p. 24 n. 2",
-          "locus_after": "de Clercq XI/1, p. 24",
+          "locus_after": "Dandini, p. 128, canon I of the addition",
           "evidence": [
             {
               "source_id": "eastern-councils-2026-12:declercq1949",
               "locus": "p. 24 with n. 2",
               "claim": "Canon 1 of 13 November 1596 and Dandini’s report of the two customs."
+            },
+            {
+              "source_id": "maronite-dandini1656",
+              "locus": "Book I, pp. 128–130, addition under Joseph Peter, canon I and closing date",
+              "claim": "The canon describes two practices for offering bread and wine and requires the priest to approach the altar vested. The text closes on 3 November 1596."
             }
           ]
         },
@@ -1461,6 +1689,11 @@
           "source_id": "eastern-councils-2026-12:declercq1949",
           "locus": "pp. 24–26",
           "claim": "The canons."
+        },
+        {
+          "source_id": "maronite-dandini1656",
+          "locus": "Book I, pp. 128–130, addition under Joseph Peter, canon I and closing date",
+          "claim": "The canon describes two practices for offering bread and wine and requires the priest to approach the altar vested. The text closes on 3 November 1596."
         }
       ],
       "limitations": "How far they were obeyed is not told.",
@@ -1679,7 +1912,7 @@
       "kind": "revision",
       "status": "documented",
       "evidence_level": "primary-description",
-      "summary": "The rules of 1720 on Mass and Communion, read in the reprint of the Latin acts.",
+      "summary": "The rules of 1720 on Mass and Communion in the Roman edition of 1724 and the later collection of acts.",
       "components": [
         "ordinary",
         "rubrics"
@@ -1688,7 +1921,7 @@
         {
           "component": "ordinary",
           "before": "“apud Orientales perpetuo servata fuerit, et nunc etiam servetur consuetudo admittendi infantes”.",
-          "after": "Children wait until they can tell what they receive.",
+          "after": "Where this can be done without scandal, newly baptised infants are no longer to taste the Blood. Children are to wait until examination and instruction show they can discern the body of Christ.",
           "locus_before": "Mansi 35, col. 1492",
           "locus_after": "Mansi 35, col. 1492",
           "evidence": [
@@ -1701,6 +1934,11 @@
               "source_id": "eastern-councils-2026-12:declercq1949",
               "locus": "p. 165",
               "claim": "The same rule."
+            },
+            {
+              "source_id": "byzantine-depth-2026-12:zamosc-acts-1724",
+              "locus": "Title III, §§ 1, 3, pp. 67 and 70",
+              "claim": "The synod qualifies both directions about the newly baptised and children with a condition about avoiding scandal."
             }
           ]
         },
@@ -1720,6 +1958,11 @@
               "source_id": "eastern-councils-2026-12:declercq1949",
               "locus": "p. 166 n. 2",
               "claim": "The Missal of 1692 already recommended not to use the sponge."
+            },
+            {
+              "source_id": "byzantine-depth-2026-12:zamosc-acts-1724",
+              "locus": "Title III, § 4, p. 74",
+              "claim": "The finger replaces the sponge for wiping the paten."
             }
           ]
         },
@@ -1734,6 +1977,11 @@
               "source_id": "eastern-councils-2026-12:mansi35",
               "locus": "col. 1492",
               "claim": "Title III, § 3, on the bread for the sick."
+            },
+            {
+              "source_id": "byzantine-depth-2026-12:zamosc-acts-1724",
+              "locus": "Title III, § 3, pp. 70–71",
+              "claim": "Renew the reserve for the sick every eight days or at least every fifteen days."
             }
           ]
         },
@@ -1753,6 +2001,11 @@
               "source_id": "eastern-councils-2026-12:declercq1949",
               "locus": "p. 166",
               "claim": "The same rule."
+            },
+            {
+              "source_id": "byzantine-depth-2026-12:zamosc-acts-1724",
+              "locus": "Title III, § 4, p. 75",
+              "claim": "The synod forbids pouring warm water into the chalice after consecration and before Communion."
             }
           ]
         },
@@ -1772,6 +2025,11 @@
               "source_id": "eastern-councils-2026-12:declercq1949",
               "locus": "p. 166 n. 3",
               "claim": "The reproach of idolatry in the 17th century; the Missal of 1692 already ruled in this sense."
+            },
+            {
+              "source_id": "byzantine-depth-2026-12:zamosc-acts-1724",
+              "locus": "Title III, § 4, p. 74",
+              "claim": "The prohibition concerns kneeling or bowing during the transfer of the bread for the offering."
             }
           ]
         }
@@ -1786,6 +2044,31 @@
           "source_id": "eastern-councils-2026-12:declercq1949",
           "locus": "pp. 162–190",
           "claim": "The other rules and the approval."
+        },
+        {
+          "source_id": "byzantine-depth-2026-12:zamosc-acts-1724",
+          "locus": "Title III, §§ 1, 3, pp. 67 and 70",
+          "claim": "The synod qualifies both directions about the newly baptised and children with a condition about avoiding scandal."
+        },
+        {
+          "source_id": "byzantine-depth-2026-12:zamosc-acts-1724",
+          "locus": "Title III, § 4, p. 74",
+          "claim": "The finger replaces the sponge for wiping the paten."
+        },
+        {
+          "source_id": "byzantine-depth-2026-12:zamosc-acts-1724",
+          "locus": "Title III, § 3, pp. 70–71",
+          "claim": "Renew the reserve for the sick every eight days or at least every fifteen days."
+        },
+        {
+          "source_id": "byzantine-depth-2026-12:zamosc-acts-1724",
+          "locus": "Title III, § 4, p. 75",
+          "claim": "The synod forbids pouring warm water into the chalice after consecration and before Communion."
+        },
+        {
+          "source_id": "byzantine-depth-2026-12:zamosc-acts-1724",
+          "locus": "Title III, § 4, p. 74",
+          "claim": "The prohibition concerns kneeling or bowing during the transfer of the bread for the offering."
         }
       ],
       "limitations": "Rome approved the synod in 1724 with the clause that nothing in it should weaken what popes and councils had decided on the Greek rites. Scholars do not agree on what the clause meant.",
@@ -1800,23 +2083,33 @@
       "to_stage": "byzantine-depth-2026-12:synod-of-zamosc-1720-1724",
       "kind": "revision",
       "status": "documented",
-      "evidence_level": "scholarly-description",
-      "summary": "The rule of 1720 on the Creed, read in de Clercq.",
+      "evidence_level": "primary-description",
+      "summary": "Zamość extends the rule about the Creed to print and recitation in public and in private.",
       "components": [
         "ordinary"
       ],
       "changes": [
         {
           "component": "ordinary",
-          "before": "The book of 1692 prints the words.",
-          "after": "The words are made law.",
-          "locus_before": "Vilnius book of 1692",
-          "locus_after": "de Clercq XI/1, p. 162",
+          "before": "Vilnius prints “and the Son” in the procession clause.",
+          "after": "Zamość requires the addition in print and in public and private recitation of the Creed.",
+          "locus_before": "Vilnius 1692, Chrysostom f. 91v",
+          "locus_after": "Rome 1724, Title I, pp. 56–57",
           "evidence": [
             {
               "source_id": "eastern-councils-2026-12:declercq1949",
               "locus": "p. 162",
               "claim": "Title I, rule 2."
+            },
+            {
+              "source_id": "byzantine-collations-2026-12:vilnius-1692-chrysostom-images",
+              "locus": "Chrysostom f. 91v (image 218)",
+              "claim": "The printed Creed already names Father and Son in the procession clause."
+            },
+            {
+              "source_id": "byzantine-depth-2026-12:zamosc-acts-1724",
+              "locus": "Title I, pp. 56–57",
+              "claim": "The synod requires Filioque in future printings of the Creed and in public and private recitation. The next provision on p. 57 requires explicit commemoration of the Roman pontiff, especially during the transfer of the offerings."
             }
           ]
         }
@@ -1826,9 +2119,19 @@
           "source_id": "eastern-councils-2026-12:declercq1949",
           "locus": "p. 162",
           "claim": "Title I, rule 2."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:vilnius-1692-chrysostom-images",
+          "locus": "Chrysostom f. 91v (image 218)",
+          "claim": "The printed Creed already names Father and Son in the procession clause."
+        },
+        {
+          "source_id": "byzantine-depth-2026-12:zamosc-acts-1724",
+          "locus": "Title I, pp. 56–57",
+          "claim": "The synod requires Filioque in future printings of the Creed and in public and private recitation. The next provision on p. 57 requires explicit commemoration of the Roman pontiff, especially during the transfer of the offerings."
         }
       ],
-      "limitations": "This part of the Latin acts was not read.",
+      "limitations": "A printed clause and a synodal command are documented. The extent of observance remains open.",
       "comparison_ids": [],
       "historical_parentage": "attributed",
       "git_ancestry": false,
@@ -2444,14 +2747,6 @@
       "missing": "The Latin acts of 1910, printed for the examiners, were not opened. Which rules on Mass bishops put into practice is not known.",
       "next_source": "A copy of the Latin acts, or the Arabic text.",
       "consequence": "The rows for 1909 show what a council wished, not what was done."
-    },
-    {
-      "id": "eastern-councils-2026-12:gap-melkite-missal-1754",
-      "tradition_id": "eastern-local-round2:melkite",
-      "period": "1743–1838",
-      "missing": "The Greek book printed at Rome in 1754, which Rome names as the standard in 1838, has no record of its own on the Melkite side.",
-      "next_source": "The Euchologion of 1754, with its direction to name the pope.",
-      "consequence": "The link between the promise of 1743 and the Missal of 1839 is not shown."
     },
     {
       "id": "eastern-councils-2026-12:gap-lviv-1891-acts",

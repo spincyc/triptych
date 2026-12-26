@@ -50,8 +50,8 @@
       "id": "french-dioceses-b-batch4:saint-pol-de-leon",
       "label": "Léon (Saint-Pol-de-Léon) diocesan missal",
       "family": "latin",
-      "scope": "The 1526 Missale Leonense as described by Duine 1906.",
-      "coverage_note": "One publication state is documented from scholarly description; later Léon books and the see's suppression in 1790/1801 are outside the evidence."
+      "scope": "The missal of 1526 in the Quimper copy and Duine’s description.",
+      "coverage_note": "Selected prayers and rubrics and the colophon checked in the original. Later Léon use remains unresolved."
     },
     {
       "id": "french-dioceses-b-batch4:sees",
@@ -702,6 +702,46 @@
       "checked_on": "2026-10-22",
       "status": "inspected",
       "limitations": "One sentence: a prose discussed in the reviewed book is found in the 1753 Mirepoix missal; the prose is not named on this page."
+    },
+    {
+      "id": "french-dioceses-b-batch4:saint-pol-de-leon-quimper",
+      "title": "Missale Leonense, Paris, Nicolas Prévost, 1526, Quimper diocesan library, USUARIUM 6499",
+      "url": "https://bibliotheque.diocese-quimper.fr/files/original/24f34c4290f0829d55086bd0531ea470.pdf",
+      "kind": "primary-book",
+      "inspection": "Read the facing pages in the diocesan scan, PDF 133, 139–142 and 289. The final leaf is on the left of spread 289. The viewer and the USUARIUM index count different units.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "Selected readings of a worn copy. The place of printing cannot decide the origin of individual formulas."
+    },
+    {
+      "id": "french-dioceses-b-batch4:index-860",
+      "title": "USUARIUM 860, Vannes diocesan missal (1535)",
+      "url": "https://usuarium.elte.hu/book/860/view",
+      "kind": "institutional-catalogue",
+      "inspection": "Read the public index. Selected locations include decree 11 (1r), Mass ordinary 240 (114v), Canon of the Mass 249.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The numbers are catalogue positions with folios where supplied. Neither an individual rubric nor the date or status of a printing is established by an index label alone."
+    },
+    {
+      "id": "french-dioceses-b-batch4:index-87",
+      "title": "USUARIUM 87, Thérouanne (Morinensis) diocesan missal (1491)",
+      "url": "https://usuarium.elte.hu/book/87/view",
+      "kind": "institutional-catalogue",
+      "inspection": "Read the public index. Selected locations include Mass ordinary 21, Mass ordinary 289 (135r), Canon of the Mass 299.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The numbers are catalogue positions with folios where supplied. Neither an individual rubric nor the date or status of a printing is established by an index label alone."
+    },
+    {
+      "id": "french-dioceses-b-batch4:index-749",
+      "title": "USUARIUM 749, Mende diocesan missal (1530)",
+      "url": "https://usuarium.elte.hu/book/749/view",
+      "kind": "institutional-catalogue",
+      "inspection": "Read the public index. Selected locations include Mass ordinary 334, Canon of the Mass 356, colophon 618.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The numbers are catalogue positions with folios where supplied. Neither an individual rubric nor the date or status of a printing is established by an index label alone."
     }
   ],
   "stages": [
@@ -1157,29 +1197,71 @@
       "id": "french-dioceses-b-batch4:saint-pol-de-leon-1526",
       "tradition_id": "french-dioceses-b-batch4:saint-pol-de-leon",
       "label": "1526 Léon missal (Paris, Nicolas Prévost)",
-      "date_label": "1526 printing at Paris, per the last leaf as reported by Duine",
+      "date_label": "14 July 1526, colophon",
       "start_year": 1526,
       "end_year": 1526,
       "date_kind": "publication",
       "status": "documented",
-      "scope": "One identified printing, its last-leaf statement and Order-of-Mass remarks reported by Duine.",
+      "scope": "Colophon, selected prayers from the preparation through Communion, and rubrics in the Quimper copy.",
       "components": [
-        "ordinary"
+        "ordinary",
+        "anaphoras",
+        "rubrics"
       ],
       "witness_ids": [
         "western:french-saint-pol-de-leon-usuarium-6499"
       ],
       "witness_label": "Missale Leonense, Paris 1526: edition described by Duine no. 63 (he names copies at the BnF, Rés. B.27804, and the Quimper Grand Séminaire); catalogue no. 6499 is the copy of the Quimper diocesan library, the same edition",
-      "summary": "Duine reports from the last leaf that the missal was printed in 1526 at Paris by Nicolas Prévost at the cost of Yves Quilleveré. He quotes the phrase 'prefateque ecclesie ritui adaptatum', which he interprets as adapting the Léon liturgy to the Paris liturgy. He notes a Confiteor that does not copy the Roman formula, two different Glorias and farced Kyries.",
+      "summary": "The colophon names St Paul, patron of the church of Léon, and refers the adaptation to the rite and customs of that church. It gives Paris as the place of printing. Duine interprets the passage as adaptation to Paris. The text does not name Paris as the model.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "french-dioceses-b-batch4:duine-1906",
           "locus": "PA171, printed p. 171, no. 63",
           "claim": "Printing facts from the last leaf; quoted adaptation phrase; Confiteor, Gloria and Kyrie remarks."
+        },
+        {
+          "source_id": "french-dioceses-b-batch4:saint-pol-de-leon-quimper",
+          "locus": "PDF 289, last leaf, lines 1–8 and final three lines",
+          "claim": "After naming the patron of the church of Léon, the text says that the missal was printed in Paris and adapted to the rite of the church just mentioned. It invokes its constitutions, customs and feasts. The closing date is 1526, day XIV of July."
+        },
+        {
+          "source_id": "french-dioceses-b-batch4:saint-pol-de-leon-quimper",
+          "locus": "PDF 133, left, first column",
+          "claim": "Introibo, Judica and the versicles lead into a confession which enumerates sins of thought, speech, action and omission. A response and a second confession follow."
+        },
+        {
+          "source_id": "french-dioceses-b-batch4:saint-pol-de-leon-quimper",
+          "locus": "PDF 133, right, f. 125r",
+          "claim": "Suscipe sancta Trinitas includes the Passion, Resurrection and Ascension. Veni ineffabilis sanctificator precedes the washing of hands. In spiritu humilitatis and an invitation to brothers and sisters follow."
+        },
+        {
+          "source_id": "french-dioceses-b-batch4:saint-pol-de-leon-quimper",
+          "locus": "PDF 139, left and f. 131r",
+          "claim": "Te igitur commemorates pope, bishop and king. The living are remembered before Communicantes. Matthew stands between Bartholomew and Simon."
+        },
+        {
+          "source_id": "french-dioceses-b-batch4:saint-pol-de-leon-quimper",
+          "locus": "PDF 140, left, then f. 132r",
+          "claim": "Elevation of the Host follows the words over the bread. The cup is raised at the memorial command. At Unde et memores the arms are extended like a cross. Supra quae and Supplices precede the commemoration of the dead."
+        },
+        {
+          "source_id": "french-dioceses-b-batch4:saint-pol-de-leon-quimper",
+          "locus": "PDF 141, left and f. 133r",
+          "claim": "Nobis quoque directs a single breast strike and names Matthias after Stephen. The concluding doxology leads to the Lord’s Prayer. The paten is taken up for Libera nos."
+        },
+        {
+          "source_id": "french-dioceses-b-batch4:saint-pol-de-leon-quimper",
+          "locus": "PDF 142, left, Agnus Dei and Pax",
+          "claim": "The three petitions for the dead ask successively for rest, pardon and everlasting rest. The kiss of peace is omitted for the dead."
+        },
+        {
+          "source_id": "french-dioceses-b-batch4:saint-pol-de-leon-quimper",
+          "locus": "PDF 142, f. 134r",
+          "claim": "Separate formulas accompany reception of the Body and of the Body and Blood. Quod ore sumpsimus is said while washing fingers and chalice."
         }
       ],
-      "limitations": "The quoted Latin phrase literally refers to the rite of 'the aforesaid church'; Duine's reading of it as Paris use is his interpretation and is not adopted here. Original not viewed.",
+      "limitations": "The colophon identifies the intended church. A textual debt to Paris would require a separate comparison. The last lines are worn. The attribution to Prévost and Quill(e)véré also rests on Duine.",
       "reception": "Not established."
     },
     {
@@ -2356,16 +2438,16 @@
       "tradition_id": "french-dioceses-b-batch4:vannes",
       "period": "1530 to 1848",
       "missing": "Inspected originals of the 1530 (Regnault) and 1535 missals; any later Vannes missal; the eighteenth-century change (Tresvaux, quoted by Duine, dates the adoption of the Paris rite to about 1775; the 1849 survey says Vannes kept its Paris books in 1780; Évenou (2009, p. 519 n. 99) lists 'Vannes 1783' among dioceses that adopted the Paris missal with a Proper of local saints); and the Roman adoption, 1847 (1849 survey p. 381) against 1848 (Duine, Google copy p. 7 = archive.org copy p. 3 note, and p. 114: in 1848 Vannes abandoned the Paris breviary for the Roman liturgy).",
-      "next_source": "Gallica bpt6k313781z (1535) when reachable; the Auray 1530 copy; La Borderie's article in the Semaine religieuse du diocèse de Vannes of 3 February 1887; the Vannes mandement restoring the Roman liturgy.",
+      "next_source": "Gallica bpt6k313781z (1535) when reachable; the Auray 1530 copy; La Borderie's article in the Semaine religieuse du diocèse de Vannes of 3 February 1887; the Vannes mandement restoring the Roman liturgy. Check the indexed positions in USUARIUM 860 (decree 11 (1r), Mass ordinary 240 (114v), Canon of the Mass 249) against the original.",
       "consequence": "The missal of 1535 is known from scholars' transcriptions. The time of the Paris books and the adoption of the Roman liturgy were not checked, and the sources disagree on the years."
     },
     {
       "id": "french-dioceses-b-batch4:saint-pol-de-leon-gaps",
       "tradition_id": "french-dioceses-b-batch4:saint-pol-de-leon",
       "period": "1526 to the suppression of the see",
-      "missing": "The full colophon text and the referent of 'prefate ecclesie'; any later Léon missal; the 1849 survey's report of the bishop's 1780 refusal of the Tours liturgy ('Nous ne tenons à Rome que par un fil'), which suggests but does not state Roman use. After 1801 the territory belongs to Quimper, where the sources conflict: Duine (archive.org copy p. 3 note) says Bishop de Poulpiquet was introducing the Parisian rite about 1835 and that Quimper rallied to the Roman liturgy in 1852; Bergier (1860, p. 109) says that, by Poulpiquet's circular of 2 December 1844, public office continued with the Roman missal, gradual and vesperal 'as in the past' while the Paris-type breviary was kept, and that by 1846 the clergy had returned to Roman unity.",
-      "next_source": "BnF Rés. B.27804 and the Quimper Grand Séminaire copy; Léon synodal statutes; Poulpiquet's circular of 2 December 1844 and the Quimper mandement of 1852.",
-      "consequence": "One book of the sixteenth century is known from a description. The later liturgy of Léon is not known here."
+      "missing": "A comparison with Paris to test Duine’s inference of borrowing, any later Léon missal; the 1849 survey's report of the bishop's 1780 refusal of the Tours liturgy ('Nous ne tenons à Rome que par un fil'), which suggests but does not state Roman use. After 1801 the territory belongs to Quimper, where the sources conflict: Duine (archive.org copy p. 3 note) says Bishop de Poulpiquet was introducing the Parisian rite about 1835 and that Quimper rallied to the Roman liturgy in 1852; Bergier (1860, p. 109) says that, by Poulpiquet's circular of 2 December 1844, public office continued with the Roman missal, gradual and vesperal 'as in the past' while the Paris-type breviary was kept, and that by 1846 the clergy had returned to Roman unity.",
+      "next_source": "BnF Rés. B.27804 and contemporary Paris missals for comparison, then Léon synodal statutes, Poulpiquet’s circular of 2 December 1844 and the Quimper mandate of 1852.",
+      "consequence": "The 1526 colophon and selected prayers are directly attested. Neither a later replacement nor the date of a change of use follows from them."
     },
     {
       "id": "french-dioceses-b-batch4:sees-gaps",
@@ -2380,7 +2462,7 @@
       "tradition_id": "french-dioceses-b-batch4:therouanne",
       "period": "1491 to 1559",
       "missing": "The books themselves; the catalogue's 1491 entry (no Thérouanne 1491 edition appears in the Saint-Omer bibliography search or Weale's Morinensis entries, while Weale lists a 1491 Arras missal); Weale's 1523 Rouen edition; the use followed in the successor dioceses after the 1559 partition.",
-      "next_source": "Saint-Omer and Brussels copies of the 1516/1518/1523 editions; reconcile USUARIUM 87 (1491) against the Arras 1491 missal.",
+      "next_source": "Saint-Omer and Brussels copies of the 1516/1518/1523 editions; reconcile USUARIUM 87 (1491) against the Arras 1491 missal. Check the indexed positions in USUARIUM 87 (Mass ordinary 21, Mass ordinary 289 (135r), Canon of the Mass 299) against the original.",
       "consequence": "Two printings are known from descriptions. The history ends with the see (1553/1559). The date 1491 is not confirmed: neither bibliography searched lists such a book. It may be a confusion with the Arras missal of 1491 that Weale lists, printed by Jean du Pré, whom USUARIUM also names; this should be checked. The point rests on silence in the lists and does not settle whose book it is."
     },
     {
@@ -2468,7 +2550,7 @@
       "tradition_id": "french-dioceses-b-batch4:mende",
       "period": "whole recorded sequence",
       "missing": "Any missal of Mende seen in the original (1530, 1764, 1766, 1825, 1840/1841). The change to a neo-Gallican liturgy is dated 1763 by Pascal (Gabalum christianum, 1853, pp. 154, 266, read for this page) and by the mandate of the breviary, 'De novo Breviario instituendo', dated at Mende on the first Sunday of Advent 1763 (Breviarium Mimatense, 1764, p. 17, original leaf read for this page; for the breviary only). The Mende history of 1859 says 'vers l'an 1768'. Bergier (p. 351) reports the mandate of Bishop Foulquier of 16 July 1859, which made the Roman liturgy obligatory from 1 January 1860, after the Mende Proper was approved in Rome in 1858; L'épiscopat français (pp. 353–354) also gives 1860.",
-      "next_source": "Originals of the 1764/1766 and 1840/1841 missals and their mandates (Arch. dép. Lozère 4-Z-198 for 1825 is reported digitised on CCFr); Foulquier's mandement of 16 July 1859.",
+      "next_source": "Originals of the 1764/1766 and 1840/1841 missals and their mandates (Arch. dép. Lozère 4-Z-198 for 1825 is reported digitised on CCFr); Foulquier's mandement of 16 July 1859. Check the indexed positions in USUARIUM 749 (Mass ordinary 334, Canon of the Mass 356, colophon 618) against the original.",
       "consequence": "Two missals are known from scholarship (the colours of 1766, the additions of 1840). No change from one to the other is shown."
     },
     {

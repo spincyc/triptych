@@ -157,13 +157,13 @@
     },
     {
       "id": "western-orders-2026-12:src-premon-notitiae-lead",
-      "title": "Notitiae reports on Premonstratensian (14 Sept 1965 Prot. 3566/65; 19 July 1977 Prot. CD 48/77) and Pauline (10 Dec 1965 Prot. 4159/65) postconciliar liturgical approvals",
-      "url": "https://www.cultodivino.va/it/rivista-notitiae.html",
-      "kind": "official-retrospective",
-      "inspection": "Live search lead on 2026-12-08 pointing to Notitiae 1 (1965) no. 11 (Prot. 3566/65, 14 September 1965, Ordo Praemonstratensis), Notitiae 2 (1966) nos. 15–16 (Prot. 4159/65, 10 December 1965, Ordo S. Pauli Primi Eremitae), and Notitiae 13 (1977) Calendaria particularia (Prot. CD 48/77, 19 July 1977, Ordo Praemonstratensis).",
-      "checked_on": "2026-12-08",
-      "status": "lead",
-      "limitations": "The exact pages of Notitiae of 1965, 1966 and 1977 have not been seen. It must still be checked whether the approvals of 1965 concern the move to the vernacular and its rubrics, or proper texts. Until then this is not counted as documented."
+      "title": "Notitiae 1 (1965), no. 11, p. 330, permissions to omit Prime",
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1960/notitiae-01-%281965%29/Notitiae-011-1965.pdf",
+      "kind": "primary-act",
+      "inspection": "The heading and the Premonstratensian entry were read on PDF 12. Protocol 3566/65 is dated 14 September 1965.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The notice concerns the Divine Office. It supplies no approval of a Mass text."
     },
     {
       "id": "western-orders-2026-12:src-servite-1745-oszk",
@@ -234,6 +234,26 @@
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "It confirms existing books; it does not print them."
+    },
+    {
+      "id": "western-orders-2026-12:src-pauline-notitiae-1966",
+      "title": "Notitiae 2 (1966), nos. 15–16, p. 75, permissions to omit Prime",
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1960/notitiae-02-%281966%29/Notitiae-015-016-1966.pdf",
+      "kind": "primary-act",
+      "inspection": "The heading and the Pauline entry were read on PDF 13. Protocol 4159/65 is dated 10 December 1965.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The permission concerns Prime. It provides no evidence for the adoption or revision of a missal."
+    },
+    {
+      "id": "western-orders-2026-12:src-notitiae-propers-1977",
+      "title": "Notitiae 13 (1977), nos. 133–135, pp. 454–455, proper texts and particular calendars",
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-13-%281977%29/Notitiae-133-134-135-1977.pdf",
+      "kind": "primary-act",
+      "inspection": "Read sections II and III on PDF 106–107. The Carmelite notice appears among confirmations of proper texts. The Premonstratensian entry follows under particular calendars.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The brief entries establish the object and date of each notice. The texts of the decrees, books and calendar are outside these pages."
     }
   ],
   "stages": [
@@ -676,32 +696,34 @@
     {
       "id": "western-orders-2026-12:premon-1965-1977-postconciliar",
       "tradition_id": "premonstratensian",
-      "label": "1965–1977 Premonstratensian change after the Council and confirmation of the proper calendar (not confirmed)",
-      "date_label": "14 September 1965 (Prot. 3566/65); 1968–1970 General Chapter; 19 July 1977 (Prot. CD 48/77)",
-      "start_year": 1965,
+      "label": "The particular calendar of the Premonstratensians",
+      "date_label": "19 July 1977",
+      "start_year": 1977,
       "end_year": 1977,
-      "date_kind": "approval",
-      "status": "provisional",
-      "scope": "How the Order passed after Vatican II from the Missale Praemonstratense of 1936 to the reformed Roman Missal with a Norbertine calendar and Proprium Missarum.",
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The Premonstratensian calendar listed after the Council.",
       "components": [
-        "ordinary",
-        "propers",
-        "calendar",
-        "rubrics"
+        "calendar"
       ],
       "witness_ids": [],
-      "witness_label": "Notitiae reports (Prot. 3566/65 of 14 Sept 1965; 1968–1970 General Chapter under Abbot General Norbert Calmels; Prot. CD 48/77 of 19 July 1977)",
-      "summary": "Bibliographies and later writers report three steps: an approval for the time of transition on 14 September 1965 (Prot. n. 3566/65); the adoption of the postconciliar Roman Missal by the General Chapter (1968–1970, under Abbot General Norbert Calmels); and the confirmation of the Order's proper calendar on 19 July 1977 (Prot. CD 48/77, Notitiae 13 (1977)).",
+      "witness_label": "Notitiae 13 (1977), pp. 454–455, CD 48/77",
+      "summary": "The Congregation lists a particular calendar for the Premonstratensians on 19 July 1977. Their earlier permission of 14 September 1965 concerned omission of Prime in the Divine Office.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
+          "source_id": "western-orders-2026-12:src-notitiae-propers-1977",
+          "locus": "Section III, pp. 454–455 (PDF 106–107), Familiae religiosae",
+          "claim": "Ordo Praemonstratensis appears under particular calendars with date 19 July 1977 and protocol CD 48/77."
+        },
+        {
           "source_id": "western-orders-2026-12:src-premon-notitiae-lead",
-          "locus": "Notitiae 1 (1965) no. 11 (Prot. 3566/65) and Notitiae 13 (1977) Calendaria particularia (Prot. CD 48/77)",
-          "claim": "Names the Vatican decrees of 14 September 1965 and 19 July 1977 for the Ordo Praemonstratensis. The pages of Notitiae have not been seen yet."
+          "locus": "p. 330 (PDF 12), heading on Prime and second entry below it",
+          "claim": "The permission of 14 September 1965, 3566/65, concerns omission of Prime."
         }
       ],
-      "limitations": "Not confirmed: it rests on references to Notitiae found by searching, not on pages that were seen. The decrees of the chapters of 1968–1970 in Acta Ordinis Praemonstratensis and the printed postconciliar Proprium Missarum have still to be found.",
-      "reception": "Transitioned daily conventual Premonstratensian celebration to the postconciliar Roman Missal supplemented by proper Norbertine feasts."
+      "limitations": "The notice lists no feasts and gives no date for a change of missal. The General Chapter acts and the printed proper remain to be checked.",
+      "reception": "The published entry records the calendar decision. Use in individual houses remains to be established."
     },
     {
       "id": "western-orders-2026-12:benedictine-1506-cassinese",
@@ -834,34 +856,6 @@
       ],
       "limitations": "The official decrees in Notitiae and the opening pages of the book of 1975 were checked. The supplements of single congregations or abbeys (e.g., Solesmes, Helvetic) and the full texts of the Masses are not covered here.",
       "reception": "Standard postconciliar Latin proper companion to the Roman Missal across the Benedictine Confederation (distinct from the 1977 Thesaurus Liturgiae Horarum Monasticae for the Office)."
-    },
-    {
-      "id": "western-orders-2026-12:pauline-1965-proper-lead",
-      "tradition_id": "pauline",
-      "label": "1965 approval for the Pauline Order (Prot. n. 4159/65, not confirmed)",
-      "date_label": "10 December 1965 (Prot. n. 4159/65; Notitiae 2 (1966) nos. 15–16, not yet seen)",
-      "start_year": 1965,
-      "end_year": 1965,
-      "date_kind": "approval",
-      "status": "provisional",
-      "scope": "Post-Vatican II liturgical approval for the Order of Saint Paul the First Hermit (OSPPE).",
-      "components": [
-        "propers",
-        "calendar"
-      ],
-      "witness_ids": [],
-      "witness_label": "Prot. n. 4159/65 (10 December 1965), cited in Notitiae 2 (1966) nos. 15–16",
-      "summary": "A Vatican notice, seen through a search index, records the approval of 10 December 1965 (Prot. n. 4159/65) for the Ordo Sancti Pauli Primi Eremitae, reported in Notitiae 2 (1966).",
-      "text_coverage": "not-transcribed",
-      "evidence": [
-        {
-          "source_id": "western-orders-2026-12:src-premon-notitiae-lead",
-          "locus": "Notitiae 2 (1966) nos. 15–16 (Prot. n. 4159/65, 10 December 1965)",
-          "claim": "Reports an approval of 10 December 1965 for the Pauline Order. The page itself has not been seen yet."
-        }
-      ],
-      "limitations": "Not confirmed: the page of Notitiae 2 (1966) was not seen, and neither was any later Pauline Proprium Missarum from after 1970.",
-      "reception": "Not known until Notitiae itself is read."
     },
     {
       "id": "western-orders-2026-12:servite-1745-vienna",
@@ -2016,13 +2010,11 @@
       "to_stage": "western-orders-2026-12:premon-1965-1977-postconciliar",
       "kind": "reception",
       "status": "provisional",
-      "evidence_level": "scholarly-description",
-      "summary": "Not confirmed: the change from the Missale Praemonstratense of 1936 to the postconciliar Roman Missal with a Norbertine calendar and propers (reports of 1965–1977).",
+      "evidence_level": "primary-description",
+      "summary": "The 1936 Mechelen missal precedes the particular calendar listed in 1977. When the Order began using the reformed Roman Missal and its own proper remains uncertain.",
       "components": [
-        "ordinary",
-        "propers",
         "calendar",
-        "rubrics"
+        "propers"
       ],
       "changes": [],
       "evidence": [
@@ -2032,14 +2024,19 @@
           "claim": "The Mechelen missal of 1936, before the Council."
         },
         {
+          "source_id": "western-orders-2026-12:src-notitiae-propers-1977",
+          "locus": "Section III, pp. 454–455 (PDF 106–107), Familiae religiosae",
+          "claim": "Ordo Praemonstratensis appears under particular calendars with date 19 July 1977 and protocol CD 48/77."
+        },
+        {
           "source_id": "western-orders-2026-12:src-premon-notitiae-lead",
-          "locus": "Notitiae 1 (1965) Prot. 3566/65 & Notitiae 13 (1977) Prot. CD 48/77",
-          "claim": "Names the Vatican approvals for the Premonstratensians after the Council. The pages have not been checked yet."
+          "locus": "p. 330 (PDF 12), heading on Prime and second entry below it",
+          "claim": "The permission of 14 September 1965, 3566/65, concerns omission of Prime."
         }
       ],
-      "limitations": "Not confirmed until the pages of Notitiae of 1965 and 1977 and the Acta Ordinis Praemonstratensis of 1968–1970 are read.",
+      "limitations": "The calendar notice gives no adoption date for the missal. The General Chapter acts and postconciliar printed proper are still needed.",
       "comparison_ids": [],
-      "historical_parentage": "attributed"
+      "historical_parentage": "unestablished"
     },
     {
       "id": "western-orders-2026-12:benedictine-1481-to-1506",
@@ -2366,37 +2363,14 @@
           "source_id": "canonical-orders:pauline1514-catalogue",
           "locus": "USUARIUM 472",
           "claim": "Catalogues the 1514 Venice Petrus Liechtenstein Pauline missal."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-pauline-notitiae-1966",
+          "locus": "Notitiae 2 (1966), p. 75 (PDF 13), list of permissions to omit Prime",
+          "claim": "The later notice for the Pauline Order dated 10 December 1965, 4159/65, concerns the Office and cannot date any revision of the Pauline Mass."
         }
       ],
       "limitations": "The texts of c. 1490 and 1514 have not been compared.",
-      "comparison_ids": [],
-      "historical_parentage": "unestablished"
-    },
-    {
-      "id": "western-orders-2026-12:pauline-1514-to-1965-provisional",
-      "from_stage": "canonical-orders:pauline-1514",
-      "to_stage": "western-orders-2026-12:pauline-1965-proper-lead",
-      "kind": "reception",
-      "status": "provisional",
-      "evidence_level": "bibliographic-only",
-      "summary": "Not confirmed: from the Pauline missal of the early sixteenth century to the approval reported for 10 December 1965 (Prot. n. 4159/65), after the Council.",
-      "components": [
-        "propers"
-      ],
-      "changes": [],
-      "evidence": [
-        {
-          "source_id": "canonical-orders:pauline1514-catalogue",
-          "locus": "USUARIUM 472",
-          "claim": "1514 Venice Pauline missal."
-        },
-        {
-          "source_id": "western-orders-2026-12:src-premon-notitiae-lead",
-          "locus": "Notitiae 2 (1966) nos. 15–16, Prot. n. 4159/65",
-          "claim": "Reports a Pauline liturgical approval of 10 December 1965."
-        }
-      ],
-      "limitations": "Not confirmed until the Pauline books of the 16th–20th centuries and Notitiae 2 (1966) are read.",
       "comparison_ids": [],
       "historical_parentage": "unestablished"
     },
@@ -2811,9 +2785,9 @@
       "id": "western-orders-2026-12:gap-premon-pauline-notitiae-pdfs",
       "tradition_id": "premonstratensian",
       "period": "1965–1980",
-      "missing": "A reading of the pages of Notitiae 1 (1965) no. 11 (Prot. 3566/65), Notitiae 2 (1966) nos. 15–16 (Pauline Prot. 4159/65), Notitiae 13 (1977) (Prot. CD 48/77) and Acta Ordinis Praemonstratensis 1968–1970, and the printed postconciliar Premonstratensian Proprium Missarum.",
-      "next_source": "Dicastery for Divine Worship Notitiae PDF archive (1965, 1966, 1977 issues) and Analecta Praemonstratensia (1968–1978).",
-      "consequence": "The Premonstratensian and Pauline propers after the Council stay marked as not confirmed until these pages are read."
+      "missing": "The General Chapter acts of 1968–1970 on adoption of the reformed Roman Missal and the printed postconciliar Premonstratensian Proprium Missarum.",
+      "next_source": "Acta Ordinis Praemonstratensis for 1968–1970, Analecta Praemonstratensia for 1968–1978 and the first printed proper after the Council.",
+      "consequence": "Notitiae 1 (1965), p. 330 and 2 (1966), p. 75 concern permission to omit Prime for the Premonstratensians and Paulines respectively. Neither dates a change to Mass. Notitiae 13 (1977), pp. 454–455 places CD 48/77 under particular calendars."
     },
     {
       "id": "western-orders-2026-12:gap-monasticum-1615-1634-1962",

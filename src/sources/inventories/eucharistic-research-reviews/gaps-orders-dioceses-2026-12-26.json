@@ -1,0 +1,1062 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "gaps-orders-dioceses-2026-12-26",
+  "title": "Religious orders and diocesan books in the Latin West",
+  "lane": "orders-dioceses",
+  "side": "western",
+  "checked_on": "2026-12-26",
+  "reviewed_on": "2026-12-26",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/bursfelde.json",
+  "coverage_rows": [
+    "carmelite",
+    "cistercian",
+    "premonstratensian",
+    "monastic-other-orders",
+    "teutonic",
+    "central-amiet-additional-german-uses"
+  ],
+  "baseline": "a380c76d37",
+  "assessment": {
+    "open": 52,
+    "narrowed": 10,
+    "closed": 1
+  },
+  "scope": "All questions in the listed dossiers at the baseline. An open question may have only a check against existing records. A narrowed question retains a specific unresolved part. Closed refers to the named question alone.",
+  "uses": [
+    {
+      "use": "Bursfelde Benedictine missal: bounded 1498 and 1518 book states",
+      "inventory": "src/sources/inventories/eucharistic-stages/bursfelde.json",
+      "dispositions": [
+        {
+          "gap": "bursfelde:authority-and-reception-gap",
+          "status": "open",
+          "finding": "The dated Speyer colophon identifies the editor and printer. The Saint Anne addition on image 591 names no house, so chapter approval and dated reception remain open."
+        },
+        {
+          "gap": "bursfelde:textual-relation-gap",
+          "status": "narrowed",
+          "finding": "Selected opening, Communion and dismissal prayers have been compared in all three Munich scans, including Speyer 1498. An original of the reported 1534 printing remains outside this comparison."
+        }
+      ]
+    },
+    {
+      "use": "Canonical and other religious-order Eucharistic book states",
+      "inventory": "src/sources/inventories/eucharistic-stages/canonical-orders.json",
+      "dispositions": [
+        {
+          "gap": "canonical-orders:premon-original-comparison",
+          "status": "open",
+          "finding": "The BSB 1622 paten rubric permits comparison with earlier copies. The Requiem lesson cycle, sequences and subsequent ordinal still rely on King."
+        },
+        {
+          "gap": "canonical-orders:gilbertine-originals",
+          "status": "open",
+          "finding": "The three Lincoln layers and St John’s 239 are distinct in canonical-orders. A description of scribal hands cannot substitute for examining the manuscripts and their distribution."
+        },
+        {
+          "gap": "canonical-orders:pauline-original-revisions",
+          "status": "open",
+          "finding": "The dated Pauline item 4159/65 concerns the Office only. The 1514 title identifies the order without establishing a change to the Roman Missal."
+        },
+        {
+          "gap": "canonical-orders:regular-canonical-diversity",
+          "status": "open",
+          "finding": "Windesheim 1521 and Pal. lat. 479 give separate points of reference. Later confirmations for Latin propers do not establish the relationship between these books or other congregations."
+        },
+        {
+          "gap": "canonical-orders:teutonic-medieval-modern-bridge",
+          "status": "open",
+          "finding": "Strehlke nos. 471 and 536 transmit the letters. Proper prayers in the print of about 1499 and the later 1903 and 2003 records leave the date of Roman adoption unresolved."
+        }
+      ]
+    },
+    {
+      "use": "German and Polish dioceses, Benedictines and other orders: how their Mass books moved to the Roman Missal",
+      "inventory": "src/sources/inventories/eucharistic-stages/central-orders-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "central-orders-2026-12:trier-gap",
+          "status": "open",
+          "finding": "Trier’s 1549 rules and the 1802 cathedral change concern usage. Neither supplies the missing proper texts, the 1547 book or Korum’s instrument."
+        },
+        {
+          "gap": "central-orders-2026-12:cologne-gap",
+          "status": "open",
+          "finding": "Cologne’s 1612 and 1627 mandates distinguish which missal to use. They do not resolve the textual relationship of the 1625 and 1626 books or later supplements."
+        },
+        {
+          "gap": "central-orders-2026-12:constance-gap",
+          "status": "narrowed",
+          "finding": "Constance 1505 supplies Advent rubrics, eight Gloria openings, Prefaces and part of the Lord’s Prayer. The jump between images 270 and 271 still prevents comparison of the full Ordinary."
+        },
+        {
+          "gap": "central-orders-2026-12:passau-gap",
+          "status": "open",
+          "finding": "The regional books and later confirmations of diocesan propers set bounds on local usage. A Roman proper cannot date an earlier diocesan order adopting the Missal."
+        }
+      ]
+    },
+    {
+      "use": "Cistercian corrected missals: 1487, 1606 and 1657 witnesses",
+      "inventory": "src/sources/inventories/eucharistic-stages/cistercian.json",
+      "dispositions": [
+        {
+          "gap": "cistercian-1606-1657-pre1606",
+          "status": "narrowed",
+          "finding": "The first two Advent Sunday Masses in 1487 and 1606 share their offertories and Secrets. The order of the Agnus Dei and the commingling prayer differs, and both books retain the Placeat and the prayer at the altar kiss. The medieval offertory prayers and original chapter acts remain open."
+        },
+        {
+          "gap": "cistercian-1606-1657-wide-revision",
+          "status": "open",
+          "finding": "The March comparison establishes calendar differences within that month. The remaining months, Holy Week and Pentecost cycle require separate collation."
+        },
+        {
+          "gap": "cistercian-1606-1657-reception",
+          "status": "open",
+          "finding": "The added Joseph entry belongs to only one Munich copy. The date of its insertion and the reception of the printed calendar in other houses remain separate."
+        },
+        {
+          "gap": "cistercian-1606-1657-post-canon-source-damage",
+          "status": "open",
+          "finding": "The damaged FIDES images concern specific portions of the fraction and Perceptio. Earlier intact witnesses cannot supply independent testimony to the 1657 readings."
+        }
+      ]
+    },
+    {
+      "use": "OCSO Latin proper: branch-specific confirmations and the shared 1983 book",
+      "inventory": "src/sources/inventories/eucharistic-stages/ocso-next.json",
+      "dispositions": [
+        {
+          "gap": "ocso-early-distinct-branch-reception-gap",
+          "status": "open",
+          "finding": "The OCSO vernacular confirmations of 1966–1969 establish part of the later chronology. The specific Latin books used after separation in 1892 remain unidentified."
+        },
+        {
+          "gap": "ocso-original-books-and-instruments-gap",
+          "status": "open",
+          "finding": "The 1971 and 1972 notices conflict with the later Praenotanda on protocols or dates. The 1983 bibliography does not resolve the earlier archival references."
+        },
+        {
+          "gap": "ocso-web-lectionary-and-later-use-gap",
+          "status": "open",
+          "finding": "The 1983 Gabriella addition is a discrete authorization. Neither it nor the 1980 permissions identify the edition behind the web file or its use at named houses."
+        }
+      ]
+    },
+    {
+      "use": "The Mass of the Carthusians, Cistercians, Premonstratensians, Dominicans and Carmelites, and of Lyon",
+      "inventory": "src/sources/inventories/eucharistic-stages/orders-lyon-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "orders-lyon:gap-carthusian-first-books",
+          "status": "open",
+          "finding": "Guigo’s 1127 testimony concerns frequency of Mass. It gives no full early Carthusian Ordinary to compare with Lyon and Grenoble witnesses."
+        },
+        {
+          "gap": "orders-lyon:gap-carthusian-1981",
+          "status": "open",
+          "finding": "The 2021 book and retrospective evidence for Roman recognition do not supply the 1981 text or the instruments of approval."
+        },
+        {
+          "gap": "orders-lyon:gap-cistercian-early-forms",
+          "status": "open",
+          "finding": "Dijon 114 and the later dated chapter prescriptions establish individual customs. Their dates cannot establish the first recension of each rule."
+        },
+        {
+          "gap": "orders-lyon:gap-dominican-before-1256",
+          "status": "open",
+          "finding": "The chapter of 1245 and the 1256 prototype concern reform and the resulting book. Neither identifies a complete prior Ordinary or the instrument requiring elevation of the cup."
+        },
+        {
+          "gap": "orders-lyon:gap-premonstratensian-ordinary",
+          "status": "narrowed",
+          "finding": "Both early Premonstratensian printings were read for the opening, offertory, Our Father and close. They already have the mixing prayer and the opening psalm cue, with separate bread and cup directions at Strasbourg and a shared heading in Paris. The oldest form of the Ordinary still needs comparison."
+        },
+        {
+          "gap": "orders-lyon:gap-carmelite-sibert-1587",
+          "status": "open",
+          "finding": "The Carmelite books of 1574 and 1621 bracket the reported 1587 reform. They cannot substitute for the 1587 original or for the earlier Sibert and Dublin ordinals."
+        },
+        {
+          "gap": "orders-lyon:gap-lyon-missals",
+          "status": "open",
+          "finding": "Regional records distinguish 1487, 1620, 1737, 1866 and a 1902 witness. The 1902 book alone cannot settle the 1904 reading or complete the requested earlier Orders."
+        },
+        {
+          "gap": "orders-lyon:gap-lyon-after-2021",
+          "status": "open",
+          "finding": "The Lyon 2020 stage precedes the July 2021 change. A dated later diocesan authorization and actual local celebration remain separate tests."
+        }
+      ]
+    },
+    {
+      "use": "The Mass of the Benedictines and Cluny, the Gilbertines, the friars, the Jesuits, the canons and the knightly orders",
+      "inventory": "src/sources/inventories/eucharistic-stages/orders-two-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "orders-two-2026-12:gap-early-monks",
+          "status": "open",
+          "finding": "The Rule of Benedict establishes authority for an individual monk’s celebration. The later Reichenau schedule cannot date the frequency of earlier monastic Masses."
+        },
+        {
+          "gap": "orders-two-2026-12:gap-bursfelde-1498",
+          "status": "narrowed",
+          "finding": "The 1498 opening, Communion verses and conclusion agree with the 1481 and 1518 selections. The Ordinarius and intervening parts of the Mass still need direct comparison."
+        },
+        {
+          "gap": "orders-two-2026-12:gap-benedict12-text",
+          "status": "closed",
+          "finding": "Bullarium Romanum IV no. VI, chapter XXVII on p. 382, distinguishes priests in conventual houses from those elsewhere. The date is explicit on p. 387, Avignon, 20 June 1336."
+        },
+        {
+          "gap": "orders-two-2026-12:gap-gilbertine-date",
+          "status": "open",
+          "finding": "The Gilbertine Institutes give distinct reception schedules. Dating the layers of the Lincoln missal does not date each provision of the Institutes."
+        },
+        {
+          "gap": "orders-two-2026-12:gap-franciscan-books",
+          "status": "open",
+          "finding": "Narbonne 1260 and the later chapter acts identify legislative steps. They do not yield a matched pair of pre- and post-correction Franciscan missals."
+        },
+        {
+          "gap": "orders-two-2026-12:gap-osa-german-prayers",
+          "status": "open",
+          "finding": "The colophon fixes the printed book to 1491. A handwritten date elsewhere in the volume cannot establish who added the alternative prayers or when."
+        },
+        {
+          "gap": "orders-two-2026-12:gap-servite-constitutions",
+          "status": "open",
+          "finding": "The Seven Sorrows notice distinguishes the order’s feast from its later extension. It does not supply the earliest rule prescribing a daily Marian Mass."
+        },
+        {
+          "gap": "orders-two-2026-12:gap-minims",
+          "status": "open",
+          "finding": "The 1756 and 1976 Minim propers attest feasts. They leave the earlier date of Roman adoption and the rule on reception uncertain."
+        },
+        {
+          "gap": "orders-two-2026-12:gap-jesuit-practice",
+          "status": "open",
+          "finding": "The Exercises and Constitutions address obligations, remuneration and frequency. Evidence of practice in particular European and mission houses would require local records."
+        },
+        {
+          "gap": "orders-two-2026-12:gap-teutonic-canon",
+          "status": "narrowed",
+          "finding": "The Teutonic Easter, Ascension and Pentecost Canon variants survive on CXXXVI. The scan proceeds to CXL after the daily Preface, leaving the full Canon and Communion unresolved."
+        },
+        {
+          "gap": "orders-two-2026-12:gap-knights-dates",
+          "status": "open",
+          "finding": "The 1598 Santiago gloss contrasts Sunday permission and a later threefold schedule. It cannot date the Sunday provision to 1175 or date individual Templar articles."
+        },
+        {
+          "gap": "orders-two-2026-12:gap-humiliati-mass",
+          "status": "open",
+          "finding": "The 1310 rules concern elevation and Communion. A catalogue record for the 1504 missal does not supply its actual Order of Mass."
+        }
+      ]
+    },
+    {
+      "use": "Other Western religious orders: bounded missal and proper witnesses",
+      "inventory": "src/sources/inventories/eucharistic-stages/other-orders-round2.json",
+      "dispositions": [
+        {
+          "gap": "other-orders:osa-gap",
+          "status": "open",
+          "finding": "Pal. lat. 500 and the printed 1491 date are partially established. The 1975 confirmation alone cannot identify all intervening printed propers or the source of the 2006 Latin text."
+        },
+        {
+          "gap": "other-orders:merced-gap",
+          "status": "open",
+          "finding": "The Madrid 1617 and Barcelona 1641 proper booklets are distinguished by the catalogue records, including the binding with 1560. Their texts and the 1694 printing remain to be compared."
+        },
+        {
+          "gap": "other-orders:servite-gap",
+          "status": "open",
+          "finding": "The Servite 1745 Vienna proper is documented as a separate bound work. Its entry supplies no supporting text for the medieval additions or a 1972–1998 comparison."
+        },
+        {
+          "gap": "other-orders:trinitarian-gap",
+          "status": "open",
+          "finding": "The BnF Latin 1022 record supplements the 1529 Provins openings. It leaves the manuscript layers, printed colophon and text behind the 1975 confirmation undetermined."
+        },
+        {
+          "gap": "other-orders:hosp-gap",
+          "status": "open",
+          "finding": "The Strasbourg 1505 record concerns a different printing from 1553. The later confirmation does not supply the 1987 and 2005 books or records of house use."
+        }
+      ]
+    },
+    {
+      "use": "Cluniac, Humiliati, Minim, Discalced Carmelite and Santiago Mass-book witnesses",
+      "inventory": "src/sources/inventories/eucharistic-stages/residual-orders-round3.json",
+      "dispositions": [
+        {
+          "gap": "residual-orders-round3:cluny-gap",
+          "status": "open",
+          "finding": "The sequence of Cluny printings and Peter’s earlier legislation establish different kinds of evidence. Neither resolves the 1493 copies or supplies the 1717 General Chapter text."
+        },
+        {
+          "gap": "residual-orders-round3:hum-gap",
+          "status": "open",
+          "finding": "The 1571 suppression concerns the men’s order. Neither that event nor continued use by sisters verifies the Venegono manuscript’s provenance or the Milan printing’s colophon."
+        },
+        {
+          "gap": "residual-orders-round3:minim-gap",
+          "status": "open",
+          "finding": "The 1756 opening and index identify Masses and the 1976 notice confirms languages. Neither identifies the contents of the 1569 Manuale or proves local use."
+        },
+        {
+          "gap": "residual-orders-round3:ocd-gap",
+          "status": "open",
+          "finding": "Notitiae 1977 p. 454 distinguishes the O.Carm. Mass proper from the Discalced entry for religious profession. It cannot supply the 1933 and 1973 Discalced Mass texts."
+        },
+        {
+          "gap": "residual-orders-round3:santiago-gap",
+          "status": "open",
+          "finding": "The 1598 gloss belongs to the rule tradition. It cannot date editions of the Santiago missal or identify the act ordering its correction."
+        }
+      ]
+    },
+    {
+      "use": "Western Religious Order Liturgical Rites — Promulgations, Editions, Revisions, and Transitions Expansion (2026-12-08)",
+      "inventory": "src/sources/inventories/eucharistic-stages/western-orders-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "western-orders-2026-12:gap-dominican-1596-primary",
+          "status": "open",
+          "finding": "The Dominican 1603 witness establishes a later arrangement. The 1921 Preface record concerns one section and leaves the 1595–1596 placement of Suscepimus Deus unresolved."
+        },
+        {
+          "gap": "western-orders-2026-12:gap-cistercian-1618-1951",
+          "status": "open",
+          "finding": "The 1617 Paris entry and the 1657 comparison identify particular witnesses. The 1971 Roman permissions cannot substitute for the actual 1965 chapter proceedings."
+        },
+        {
+          "gap": "western-orders-2026-12:gap-premon-pauline-notitiae-pdfs",
+          "status": "narrowed",
+          "finding": "The three Notitiae entries were checked. Two deal only with Prime and CD 48/77 is a calendar decision. The Chapter acts and printed Premonstratensian proper remain outstanding."
+        },
+        {
+          "gap": "western-orders-2026-12:gap-monasticum-1615-1634-1962",
+          "status": "open",
+          "finding": "The 1615 record and 1937 rubric extract cannot supply the text of the 1634–1635 revision or the complete twentieth-century altar editions."
+        }
+      ]
+    },
+    {
+      "use": "Western Diocesan Uses (Iberian, French, German) and Religious-Order Liturgical Depth",
+      "inventory": "src/sources/inventories/eucharistic-stages/western-uses-orders-2026-11.json",
+      "dispositions": [
+        {
+          "gap": "western-uses-orders-2026-11:gap-lubeck-reconciliation",
+          "status": "narrowed",
+          "finding": "Sehling prints the 1531 provisions and distinguishes the cathedral in 1530. Council and chapter records remain necessary, as does comparison of both USTC entries."
+        },
+        {
+          "gap": "western-uses-orders-2026-11:gap-merseburg-scan",
+          "status": "open",
+          "finding": "USUARIUM 7271 identifies the Leipzig copy and incipit. Its catalogue record cannot establish the full episcopal mandate or how long the book remained in use."
+        },
+        {
+          "gap": "western-uses-orders-2026-11:gap-benedictine-congregations",
+          "status": "open",
+          "finding": "The 1481 colophon confirms place and date. The Cassinese title and 1937 extract cannot support a full comparison with Rome 1570 or supply the later Confederation books."
+        },
+        {
+          "gap": "western-uses-orders-2026-11:gap-dominican-intermediate",
+          "status": "open",
+          "finding": "The Cloche 1687 comparison and 1921 Preface make two intermediate points visible. They do not replace the missing 1482 image, other editions or CD 98/69."
+        },
+        {
+          "gap": "western-uses-orders-2026-11:gap-carmelite-modern",
+          "status": "open",
+          "finding": "The 1977 confirmation of Spanish O.Carm. Mass texts supplies evidence of reception but identifies no specific Latin printing. The 1935 title and 1974 decree remain necessary."
+        },
+        {
+          "gap": "western-uses-orders-2026-11:gap-carthusian-1517-1883-1981",
+          "status": "open",
+          "finding": "The inspected 1679 and earlier Carthusian books bound the sequence. They cannot verify the reported 1517 edition or date the modern recognitions."
+        },
+        {
+          "gap": "western-uses-orders-2026-11:gap-premon-1890-1900-postvatican2",
+          "status": "narrowed",
+          "finding": "CD 48/77 is a particular calendar decision. Neither it nor the 1936 preface fixes the adoption date or the exact wording and chant in the two Westmalle editions."
+        },
+        {
+          "gap": "western-uses-orders-2026-11:gap-osa-texts",
+          "status": "open",
+          "finding": "The Augustinian 1491 colophon resolves a date, while the 1975 Latin confirmation addresses a different text from the shared 2006 proper. A complete leaf comparison remains outstanding."
+        },
+        {
+          "gap": "western-uses-orders-2026-11:gap-servite-1998-text",
+          "status": "open",
+          "finding": "The 1745 Vienna supplement and the bibliography for the two 1998 volumes establish identities. The texts and their decree of confirmation still require direct inspection."
+        },
+        {
+          "gap": "western-uses-orders-2026-11:gap-curial-franciscan-prints",
+          "status": "open",
+          "finding": "The Assisi layers and separate early print entries do not amount to a direct reading of fols. 58v and 79 or a Milan 1474 to Rotingo 1482 comparison."
+        },
+        {
+          "gap": "western-uses-orders-2026-11:lubeck-1486-primary-inspection",
+          "status": "narrowed",
+          "finding": "Sehling V no. 65 supplies the 1531 church order’s Holy Week prescriptions. His p. 348 cross-reference and the Brandis catalogue point to separate original print checks."
+        }
+      ]
+    }
+  ],
+  "searches": [
+    "Inventory check for overlapping orders, episcopal witnesses, source IDs and available full book units.",
+    "Benedict XII Summi Magistri dignatio and monastic celebration frequency, Bullarium Romanum, Internet Archive Turin IV. Used text to locate the pages then checked the images.",
+    "Notitiae protocols 3566/65, 4159/65, CD 48/77, official 1965, 1966 and 1977 issues. Checked headings and adjacent orders.",
+    "BSB IIIF image sequences, colophons and gaps in foliation for Bamberg 1481, Speyer 1498, Hagenau 1518, Teutonic ca. 1499 and Constance 1505 and 1603.",
+    "Lübeck 1531 Bugenhagen Kirchenordnung Gottesdienst Messe Abendmahl digital Sehling and Der Keyserliken Stadt Lübeck Christlike Ordeninge. Leipzig viewer for VD16 L 3159 was unavailable. Checked Sehling’s edition and Zietz.",
+    "BSB bsb00044164 and bsb10496382. Checked the first two Sunday offertories of Advent, the embolism, the position of the three Agnus invocations and the Communion prayers through the kiss of the altar. Looked at the boundary with the 1487 devotions and the later vesting and confession section.",
+    "Early Premonstratensian Ordinary, Lefèvre edition of 1941 and Paris lat. 833, then BSB bsb00002021 and bsb10164241. On the printed pages checked the opening psalm, Confiteor, mixing, offering, Glorias, Our Father, Communion, Placeat and following thanksgiving. The Paris handwritten Perceptio corporis, Domine Iesu Christe is separate from the printed Perceptio corporis et sanguinis."
+  ],
+  "versions": [
+    {
+      "id": "bursfelde:1498",
+      "label": "1498 Bursfelde observance missal",
+      "date_label": "30 July 1498, Speyer",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale ordinis sancti Benedicti, Speyer, Peter Drach, 1498; BSB 2 Inc.c.a. 3665 s"
+    },
+    {
+      "id": "bursfelde:1518",
+      "label": "1518 Hagenau re-emended Bursfelde missal",
+      "date_label": "January 1518 (colophon); recognitor's letter dated 1518",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale ... Ordinis sancti Benedicti reformatorum nigrorum monachorum Bursfeldensium, Hagenau, Thomas Anshelm, 1518; BSB Res/2 Liturg. 451 q"
+    },
+    {
+      "id": "canonical-orders:teutonic-ca1499",
+      "label": "Missale Dominorum Teutonicorum, Nuremberg, ca. 1499",
+      "date_label": "c. 1499",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Dominorum Teutonicorum, Nuremberg, ca. 1499"
+    },
+    {
+      "id": "central-orders-2026-12:constance-1505",
+      "label": "The Constance Missal printed at Augsburg",
+      "date_label": "1505",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Bavarian State Library, MDZ bsb00017927"
+    },
+    {
+      "id": "central-orders-2026-12:constance-1603",
+      "label": "The Constance Missal in Roman form",
+      "date_label": "preface 13 November 1602, printed 1603",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Bavarian State Library, MDZ bsb10869678"
+    },
+    {
+      "id": "cistercian-1606-1657-1487",
+      "label": "1487 corrected Cistercian missal",
+      "date_label": "4 September 1487",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Cisterciense, Strasbourg, Johann Grüninger, 1487; BSB 2 Inc.c.a. 1921, bsb 00044164; USUARIUM 423"
+    },
+    {
+      "id": "cistercian-1606-1657-1606",
+      "label": "1606 Romanizing Cistercian missal",
+      "date_label": "1606",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale ad usum Sacri Ordinis Cisterciensis, Paris, Dionysia Cavellat, 1606; BSB 2 Liturg. 205 a"
+    },
+    {
+      "id": "orders-two-2026-12:benedict12-priests",
+      "label": "Pope Benedict XII on how often monks say Mass",
+      "date_label": "20 June 1336, Avignon",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Benedict XII, Summi Magistri dignatio, chapter XXVII"
+    },
+    {
+      "id": "western-orders-2026-12:premon-1965-1977-postconciliar",
+      "label": "The particular calendar of the Premonstratensians",
+      "date_label": "19 July 1977",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Notitiae 13 (1977), pp. 454–455, CD 48/77"
+    },
+    {
+      "id": "western-uses-orders-2026-11:carmelite-1974-proper",
+      "label": "1974 postconciliar Carmelite Proprium Missarum & Lectionary",
+      "date_label": "1974 (editio typica, known from a bibliography)",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Proprium Missarum una cum lectionario OCarm, editio typica (1974)"
+    },
+    {
+      "id": "western-uses-orders-2026-11:premon-1510-1530",
+      "label": "c. 1510 Strasbourg and 1530 Paris Premonstratensian prints",
+      "date_label": "c. 1510–1530 (two verified early printings)",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Ordo missalis Premonstratensis (Strasbourg, c. 1510) & Missale Praemonstratense (Paris, 1530)"
+    },
+    {
+      "id": "western-uses-orders-2026-11:benedictine-1481-usuarium469",
+      "label": "Printed Missale Benedictinum of 1481 (Usuarium 469)",
+      "date_label": "31 July 1481, near Bamberg",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Benedictinum (1481; Usuarium 469)"
+    },
+    {
+      "id": "western-uses-orders-2026-11:lubeck-1531-kirchenordnung",
+      "label": "Lübeck’s Lutheran church order",
+      "date_label": "1531, printed by Johann Balhorn",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Johannes Bugenhagen, Der Keyserliken Stadt Lübeck Christlike Ordeninge, Lübeck, 1531"
+    }
+  ],
+  "placements": [
+    {
+      "transition": "bursfelde:1498-1518-succession",
+      "from_stage": "bursfelde:1498",
+      "to_stage": "bursfelde:1518",
+      "change_count": 5
+    },
+    {
+      "transition": "central-orders-2026-12:constance-1505-1603",
+      "from_stage": "central-orders-2026-12:constance-1505",
+      "to_stage": "central-orders-2026-12:constance-1603",
+      "change_count": 1
+    },
+    {
+      "transition": "orders-lyon:ordinary-to-1578",
+      "from_stage": "orders-lyon:premon-ordinary-1485",
+      "to_stage": "canonical-orders:premon-1578-embolism",
+      "change_count": 5
+    },
+    {
+      "transition": "orders-two-2026-12:peter-to-benedict12",
+      "from_stage": "orders-two-2026-12:peter-statutes",
+      "to_stage": "orders-two-2026-12:benedict12-priests",
+      "change_count": 1
+    },
+    {
+      "transition": "orders-two-2026-12:dominican-to-teutonic-1499",
+      "from_stage": "western-uses-orders-2026-11:dominican-1256-prototype",
+      "to_stage": "canonical-orders:teutonic-ca1499",
+      "change_count": 2
+    },
+    {
+      "transition": "western-orders-2026-12:premon-1936-to-1965-1977-provisional",
+      "from_stage": "western-uses-orders-2026-11:premon-1936-mechelen",
+      "to_stage": "western-orders-2026-12:premon-1965-1977-postconciliar",
+      "change_count": 0
+    },
+    {
+      "transition": "western-orders-2026-12:pauline-1490-to-1514",
+      "from_stage": "canonical-orders:pauline-ca1490",
+      "to_stage": "canonical-orders:pauline-1514",
+      "change_count": 0
+    },
+    {
+      "transition": "western-uses-orders-2026-11:lubeck-1486-to-c1505",
+      "from_stage": "western-uses-orders-2026-11:lubeck-1486-brandis",
+      "to_stage": "western-uses-orders-2026-11:lubeck-c1505",
+      "change_count": 0
+    },
+    {
+      "transition": "western-uses-orders-2026-11:lubeck-c1505-to-1531",
+      "from_stage": "western-uses-orders-2026-11:lubeck-c1505",
+      "to_stage": "western-uses-orders-2026-11:lubeck-1531-kirchenordnung",
+      "change_count": 0
+    }
+  ],
+  "review_files": {
+    "packet_sha256": "d90b3ec65914bf05b292036e3b3aa0935e22489b96a7b9bfe844c91710e85b93",
+    "assessment_sha256": "ce352db90d72d538a507e67b036970c5c521a8012c1edf38b52b59ac9227ada7",
+    "cold_review_sha256": "0808f5cb597a7679e184a8f93ba210cc5a01269186eff850bf470a20e14caac2",
+    "additional_review_sha256": "cc4ef0a444cd8f935b9bbbc903661db6f2708b60b9d9022c10966e25b97b9db3",
+    "additional_evidence_sha256": "f8e665503274026124c53d8c14db52803ddcefa97e3af806667e02416694f479"
+  },
+  "independent_review": "The rule of Benedict XII concerns Mass. The two permissions about Prime concern the Office. The scan at Constance jumps after the celebrant’s chant. The Premonstratensian and Cistercian comparisons were checked at the named passages, with the second Secret of 1606 limited to its opening.",
+  "unexamined": "For open and narrowed questions, the matching gap in the named inventory gives the remaining range, required evidence and next source. No negative conclusion about an entire tradition follows from an inaccessible book.",
+  "storage": "Retain references, selected findings and hashes. No external page image or scan is reproduced here. Files with the same digest are a single acquisition even when used in more than one comparison.",
+  "acquisitions": [
+    {
+      "url": "https://archive.org/download/bullarumdiplomat04cath/bullarumdiplomat04cath.pdf",
+      "sha256": "8ec28845c525445f9629188b9202bd91114294154ac7184c1fa12d47221c991f",
+      "locus": "Turin IV, pp. 347–348, 382, 387, PDF 355–356, 390, 395"
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1960/notitiae-01-%281965%29/Notitiae-011-1965.pdf",
+      "sha256": "54c41b2ea223817487701008bfd9b5c5d53e883b1ffc9897533d3f161c6f3d14",
+      "locus": "p. 330, PDF 12"
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1960/notitiae-02-%281966%29/Notitiae-015-016-1966.pdf",
+      "sha256": "c42c726001e3e3d2d554072829e803ed5079936586e2e70fd8d561b1ee0f008b",
+      "locus": "p. 75, PDF 13"
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-13-%281977%29/Notitiae-133-134-135-1977.pdf",
+      "sha256": "5257b672328e3f6253babde187fa72b7d66e7b1bdf0f2e4c74f54475a63de55c",
+      "locus": "pp. 454–455, PDF 106–107"
+    },
+    {
+      "url": "https://www.uni-wittenberg.de/wp-content/uploads/application/pdf/Zietz-1834_Johannes-Bugenhagen.pdf",
+      "sha256": "bd9c6878fd1d8a736c81e757553b882e35b1f0b6103c58ee20e354a47bf8b015",
+      "locus": "p. 143, PDF 144"
+    },
+    {
+      "url": "https://www.niederdeutsche-literatur.de/werke/einzeltitel-nd.php?T_ID=16600",
+      "sha256": "46a566097814e6ec9bf5d8e4136d0bff5f7d6a87bf2505f59ad36b20fb413fa9",
+      "locus": "VD16 L 3159 and link to Leipzig viewer"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb00030076/manifest",
+      "sha256": "f07a499c49d27ef97d570092cdaab9b29c8c85c25823ddd326510c23a26a9a1d",
+      "locus": "BSB manifest and image addresses"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030076_00260/full/950,/0/default.jpg",
+      "sha256": "14224823184696e444cd7b27027ee7f2ad94b32831dde892d702ba641b7ddfb9",
+      "locus": "BSB bsb00030076 image 260"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030076_00261/full/950,/0/default.jpg",
+      "sha256": "6af4cdfd5356c7a91589b071664d1fe3065c31b85dd65c34199105317e561dca",
+      "locus": "BSB bsb00030076 image 261"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030076_00302/full/950,/0/default.jpg",
+      "sha256": "497e8f020b0283fa45991e4aab45eeb5494017d098e22a3cc1f370bbbe802b78",
+      "locus": "BSB bsb00030076 image 302"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030076_00303/full/950,/0/default.jpg",
+      "sha256": "e7d3d735528bd80e0ecd63079bad4fa1bbbb4b72bc4b09560c3c3811239665e4",
+      "locus": "BSB bsb00030076 image 303"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030076_00304/full/950,/0/default.jpg",
+      "sha256": "2ef121c2a47c04ef1a7b1dd9fd277bdb3156f8206f7a11dfaba321ee9185e420",
+      "locus": "BSB bsb00030076 image 304"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030076_00516/full/880,/0/default.jpg",
+      "sha256": "231d3a8035926be5a7bece454c81db351968f9d6efc62a03d790a7420301f554",
+      "locus": "BSB bsb00030076 image 516"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb00030079/manifest",
+      "sha256": "e6af2b3c469dbf786ec6bd8423f5e86d00f1f0aac674adfd1300d819770ff41c",
+      "locus": "BSB manifest and image addresses"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00030079_00304/full/1100,/0/default.jpg",
+      "sha256": "dbec7816f12d1c1f670ee2b613bc2534f8f2b535f379d1d6da6a795fec3da4d1",
+      "locus": "BSB bsb00030079 image 304"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030079_00305/full/1000,/0/default.jpg",
+      "sha256": "df00326b4dadc56728200238c6787f3a2520676a3ef5f59d9ec2f266a239f52f",
+      "locus": "BSB bsb00030079 image 305"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030079_00307/full/1000,/0/default.jpg",
+      "sha256": "f16a0e42cdf7c7b6d12879b1ce8b3ccd4915fd3c9c2c9444f1437dbb40180eb0",
+      "locus": "BSB bsb00030079 image 307"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030079_00308/full/1000,/0/default.jpg",
+      "sha256": "e05213af37a0798754f6a06d80d68e37ece859f174b89df4822012d925576abb",
+      "locus": "BSB bsb00030079 image 308"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00030079_00340/full/1100,/0/default.jpg",
+      "sha256": "9fbe574449554967bd33652b894c1ec43a7ee87b4ba2c26f90bbc9018eabdb58",
+      "locus": "BSB bsb00030079 image 340"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030079_00341/full/1000,/0/default.jpg",
+      "sha256": "072170775eb5b57a4c84ca289b36f0d3bb5ad34824b11ad88b88751dd7731df7",
+      "locus": "BSB bsb00030079 image 341"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00030079_00342/full/1100,/0/default.jpg",
+      "sha256": "4d38a57be5410462fde0c06a08d9be0301b2f343424ee20053cb710e3e879aa6",
+      "locus": "BSB bsb00030079 image 342"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030079_00343/full/1000,/0/default.jpg",
+      "sha256": "55334f196b871b2a90f4d3a8ef428e921176601cb99f2cc3c54659a3a612639b",
+      "locus": "BSB bsb00030079 image 343"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030079_00590/full/760,/0/default.jpg",
+      "sha256": "521dbceed946dbf54052ad7b8b8b3aa7c3eddb2e87d63bce4068dce24323d6c3",
+      "locus": "BSB bsb00030079 image 590"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030079_00591/full/760,/0/default.jpg",
+      "sha256": "742159a56a2d2439fd598b930a06e3a390f186033b402caf2ae169b126e96f35",
+      "locus": "BSB bsb00030079 image 591"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb10197473/manifest",
+      "sha256": "aa456cd1b2879e82cbbcd8018a197de8dae9865e752873adab8c0957cd890fd8",
+      "locus": "BSB manifest and image addresses"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10197473_00289/full/950,/0/default.jpg",
+      "sha256": "c3c1e1a87995738b3c4df99e5dd4dd5a7acfe3993022fc16c5032133535eaa7b",
+      "locus": "BSB bsb10197473 image 289"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10197473_00290/full/950,/0/default.jpg",
+      "sha256": "48bf2691d7824d64a22a174407d857957ed737e8c846d45e0eb940d0fd93689f",
+      "locus": "BSB bsb10197473 image 290"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10197473_00328/full/950,/0/default.jpg",
+      "sha256": "21230edfeb2b42f0df6d2a85cec46eeb75758800423cc5d8936cba874983f845",
+      "locus": "BSB bsb10197473 image 328"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10197473_00329/full/950,/0/default.jpg",
+      "sha256": "64cfa910f77e9b2af2028807dbb1c1becb23466121374122a8996fe3050cdd46",
+      "locus": "BSB bsb10197473 image 329"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb00032846/manifest",
+      "sha256": "262b73b44273d274ca6242c724355772214a92ce5c86f69c55847e535ba09c5b",
+      "locus": "BSB manifest and image addresses"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032846_00303/full/950,/0/default.jpg",
+      "sha256": "9b2577d5343f66bd993ce64daf763730233640351a0b8d47081a8e6116227dcf",
+      "locus": "BSB bsb00032846 image 303"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032846_00304/full/950,/0/default.jpg",
+      "sha256": "08b82af3ac767a85ed973e21395b4a11a5ec4751d0b24f42693d870ec341d8ab",
+      "locus": "BSB bsb00032846 image 304"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032846_00305/full/950,/0/default.jpg",
+      "sha256": "237eb5a7925c3ee41e461ff82bb4fa50356d878902502625285e97d967c7e3b5",
+      "locus": "BSB bsb00032846 image 305"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032846_00306/full/950,/0/default.jpg",
+      "sha256": "d2eac258ad211b51bbe9cbb37ee52e0513dfd95781d47cca651c53220bb52b9b",
+      "locus": "BSB bsb00032846 image 306"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032846_00307/full/950,/0/default.jpg",
+      "sha256": "9fd98156e4fc0857517aa55fb99933de05be4bf7539bad2b4186b9606aa680d1",
+      "locus": "BSB bsb00032846 image 307"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032846_00308/full/950,/0/default.jpg",
+      "sha256": "8d04a0e8d483bd2f0b50bc184463f1a5a5cba338b8379ed1b2be414c30f13e62",
+      "locus": "BSB bsb00032846 image 308"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb00017927/manifest",
+      "sha256": "8a31370be5f1e55f60fed73a19ecc5f7fb82a595e048f4f2bc8e692816bc3d6c",
+      "locus": "BSB manifest and image addresses"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017927_00007/full/560,/0/default.jpg",
+      "sha256": "151c63983dff312e0a329adb9474bb3df3de66badf7d0b7f8e14e7a97bdec82d",
+      "locus": "BSB bsb00017927 image 7"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017927_00255/full/560,/0/default.jpg",
+      "sha256": "d1b2d1ca7956a31eb82992da3e5edff92a0cabea5306c3c89707f333fcbe16b6",
+      "locus": "BSB bsb00017927 image 255"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017927_00260/full/560,/0/default.jpg",
+      "sha256": "537689cd591b7059ae8a447b8616c7b606b9b9c60d07c8b3063fdee389946a5d",
+      "locus": "BSB bsb00017927 image 260"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017927_00265/full/560,/0/default.jpg",
+      "sha256": "8925ef2985b677deb3f9db18a57d9de031cdcf3f0f513d463920f72c4344b4e5",
+      "locus": "BSB bsb00017927 image 265"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017927_00270/full/560,/0/default.jpg",
+      "sha256": "c5a400f9bc692912724d4045caf9500e7600e9a0016e0b711a1cda1003066298",
+      "locus": "BSB bsb00017927 image 270"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017927_00271/full/850,/0/default.jpg",
+      "sha256": "c21a366f963687c1bc44f91979c88744e6accc8d94d95063d571a2123d1fbd57",
+      "locus": "BSB bsb00017927 image 271"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb10869678/manifest",
+      "sha256": "c47d72e0975f22bb03e089453c64584984eb542a9f8605f308ed8af163c7d909",
+      "locus": "BSB manifest and image addresses"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10869678_00005/full/950,/0/default.jpg",
+      "sha256": "c721c71e0c20dca17fad99eb0d636595f9aacf054ef349d9d079b14e51b73248",
+      "locus": "BSB bsb10869678 image 5"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10869678_00007/full/700,/0/default.jpg",
+      "sha256": "181e36abda91bf20c87a508d2fada2fde215842d1df6558309d97095759f86d7",
+      "locus": "BSB bsb10869678 image 7"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10869678_00009/full/950,/0/default.jpg",
+      "sha256": "02de31982da045e3b2ffff8782f0abc8e4be916219a12134ae187003cab886e3",
+      "locus": "BSB bsb10869678 image 9"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10869678_00010/full/950,/0/default.jpg",
+      "sha256": "ddcbbbc542dec5268f23b1900435df055074b99fef08bab8f9f648f0f1ca4043",
+      "locus": "BSB bsb10869678 image 10"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10869678_00274/full/950,/0/default.jpg",
+      "sha256": "106c6fa5aac4ac2a624e58038c139cb4c8ffdce434b45d9558ab708903b86947",
+      "locus": "BSB bsb10869678 image 274"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10869678_00275/full/950,/0/default.jpg",
+      "sha256": "c701ffc6412995d132c64f5c815d7ee00444e73181178d1c76fa6532d79fccc7",
+      "locus": "BSB bsb10869678 image 275"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10869678_00276/full/950,/0/default.jpg",
+      "sha256": "5804d68df4674276c1683a90a563d5f0f56b2b90de51d98f6a14ae03f8830879",
+      "locus": "BSB bsb10869678 image 276"
+    },
+    {
+      "url": "https://digi.ub.uni-heidelberg.de/diglitData/image/eko5/1/00_327.jpg",
+      "sha256": "59ceea321158d4d069f42565dc984b45e3ddf13ba8c30882c488336df6569c37",
+      "locus": "Sehling V, p. 327"
+    },
+    {
+      "url": "https://digi.ub.uni-heidelberg.de/diglitData/image/eko5/1/00_328.jpg",
+      "sha256": "c75b603027821c501f9d49982b6e16e8075879465914f73e912fdfee213965f2",
+      "locus": "Sehling V, p. 328"
+    },
+    {
+      "url": "https://digi.ub.uni-heidelberg.de/diglitData/image/eko5/1/00_334.jpg",
+      "sha256": "f1d9db4abafa3bc05fd64543348b3cfc11206228865863ee532c4551b3112010",
+      "locus": "Sehling V, p. 334"
+    },
+    {
+      "url": "https://digi.ub.uni-heidelberg.de/diglitData/image/eko5/4/00_348.jpg",
+      "sha256": "94afe3021917f661a3d0f1b2d8ed4ae314a849db60e40aca8826ed9c729909b7",
+      "locus": "Sehling V, p. 348"
+    },
+    {
+      "url": "https://digi.ub.uni-heidelberg.de/diglitData/image/eko5/4/00_352.jpg",
+      "sha256": "836269f308fd97bd62cd7d1d6d6b55c940b5353588d44f6b694a73f3c8f00450",
+      "locus": "Sehling V, p. 352"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb00044164/manifest",
+      "sha256": "16c586880327e816241749960c9d229e2b4db0704dbbf704d1984d2f41f4e3ac",
+      "locus": "BSB bsb00044164 IIIF manifest"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00044164_00025/full/1120,/0/default.jpg",
+      "sha256": "740af2a0ed71b3f5da888c7dbd917fae12cab9e46764fccb4ece07f5871892e2",
+      "locus": "BSB bsb00044164, canvas 25"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00044164_00026/full/1120,/0/default.jpg",
+      "sha256": "d8e345cd41ee7633ac17b42e6a568559dc7147e3882f0efe945008591eea2136",
+      "locus": "BSB bsb00044164, canvas 26"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00044164_00027/full/765,/0/default.jpg",
+      "sha256": "a06a94934da58e0bd13c399ec7daf66871d54f9e2ef9034aa6acffc753218094",
+      "locus": "BSB bsb00044164, canvas 27"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00044164_00228/full/850,/0/default.jpg",
+      "sha256": "3eadc6c901680099c428c1448775caff3bbfde7d6b1681286d3f38e305c034f5",
+      "locus": "BSB bsb00044164, canvas 228"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00044164_00229/full/1120,/0/default.jpg",
+      "sha256": "dc8c9cf909d7f600e9b9e13fbdea4e2e7fbae4233619ed079338ce657bc93324",
+      "locus": "BSB bsb00044164, canvas 229"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00044164_00230/full/950,/0/default.jpg",
+      "sha256": "32b5aee204b22cb9613a11ff4136780162e6dd5f43bd270ff7a4d24dcdff73cc",
+      "locus": "BSB bsb00044164, canvas 230"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00044164_00233/full/850,/0/default.jpg",
+      "sha256": "2404d17ead684813f65bf99354a8e183d08ce1b8db471bd847a04c8355ecb48f",
+      "locus": "BSB bsb00044164, canvas 233"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00044164_00234/full/820,/0/default.jpg",
+      "sha256": "4431b48ef67711c7c7aaccfb0d3bcfd60ed5a2b25d56a72dee58e7c93a33c8ec",
+      "locus": "BSB bsb00044164, canvas 234"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb10496382/manifest",
+      "sha256": "7b76be977f10b44e634195f05d00ef3f87cc3026b3ac4229668133fd1bb7abe3",
+      "locus": "BSB bsb10496382 IIIF manifest"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496382_00051/full/820,/0/default.jpg",
+      "sha256": "785921140a3039e358fbd35b3ceadea5a022a796b522592f1982720a61b7fa8a",
+      "locus": "BSB bsb10496382, canvas 51"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496382_00052/full/820,/0/default.jpg",
+      "sha256": "0536dc33a8184b59251cf581f96f18f59e366b3f0695169b5eb1cbf3c9db162e",
+      "locus": "BSB bsb10496382, canvas 52"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496382_00251/full/850,/0/default.jpg",
+      "sha256": "263e57cda877e81951fe1fbe0ff538576147a42abcd2043318b451edbca8cb4a",
+      "locus": "BSB bsb10496382, canvas 251"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496382_00252/full/850,/0/default.jpg",
+      "sha256": "3a9a1324816b5bcd44d487ca647660860fb0357a24e11568e18396e4cd976a68",
+      "locus": "BSB bsb10496382, canvas 252"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496382_00253/full/850,/0/default.jpg",
+      "sha256": "b4eb6df1b897f6b731302bfefdb91d28556dc74870625eaffeaae61d1a4bff9c",
+      "locus": "BSB bsb10496382, canvas 253"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb00002021/manifest",
+      "sha256": "4c7143a921ab817278a3e1c6aadde08584592adce376c7f761d614022d4f05a8",
+      "locus": "BSB bsb00002021 IIIF manifest"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00002021_00017/full/765,/0/default.jpg",
+      "sha256": "c86e4617e73a2e6b94c0941b8ea64b321bf4cf8dd5c41b702b1995e3b4fea677",
+      "locus": "BSB bsb00002021, canvas 17"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00002021_00018/full/1120,/0/default.jpg",
+      "sha256": "96ce4360cdcf487e766a9c05cfd8ce812bab2da9b89c751f4496c8e38d5a12f4",
+      "locus": "BSB bsb00002021, canvas 18"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00002021_00321/full/1024,/0/default.jpg",
+      "sha256": "4dc1bbd831aee75fdbaf1dac0ec6b4ca7c69f52adbaa25f95d5c8ef9acf0fcaf",
+      "locus": "BSB bsb00002021, canvas 321"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00002021_00322/full/830,/0/default.jpg",
+      "sha256": "7ac325157bf6471002ed69af1ffcc98db7980139595e0fe596655d455b844682",
+      "locus": "BSB bsb00002021, canvas 322"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00002021_00345/full/820,/0/default.jpg",
+      "sha256": "efbb7996957f07ef905b108078849df400f74e4fdd14907e3d937f424a9f3c8a",
+      "locus": "BSB bsb00002021, canvas 345"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00002021_00346/full/950,/0/default.jpg",
+      "sha256": "f044f8fddd85f83fe569412b76355dde5340bd43b6090606aef9e027476939a1",
+      "locus": "BSB bsb00002021, canvas 346"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00002021_00347/full/990,/0/default.jpg",
+      "sha256": "48683302e0034033be32fd6be0f8f4b4e3a1143b39a6ce5df27c48ac3ab68f15",
+      "locus": "BSB bsb00002021, canvas 347"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00002021_00348/full/950,/0/default.jpg",
+      "sha256": "b52fb65b4072a03263e31c917212d701f3a6db05c340077e31cbb5440b002785",
+      "locus": "BSB bsb00002021, canvas 348"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00002021_00349/full/990,/0/default.jpg",
+      "sha256": "ffbd35c95dd58932cd3cdda28cd83388e41037ae74241a573aa9fa1ea54ee4b0",
+      "locus": "BSB bsb00002021, canvas 349"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00002021_00350/full/1024,/0/default.jpg",
+      "sha256": "b00836cd0d98f88f44dfc47446cbc188c7e08ade934e0856e22c97cc289f8937",
+      "locus": "BSB bsb00002021, canvas 350"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00002021_00351/full/1024,/0/default.jpg",
+      "sha256": "5dc980d32dcc5702dc9a5bd5e6c592ea50972c9732fab7bd69e731c08cffd6ad",
+      "locus": "BSB bsb00002021, canvas 351"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb10164241/manifest",
+      "sha256": "972abda0785b64d6c28b50d4872c453ffc72fd3a881def1c35176e54bf580da0",
+      "locus": "BSB bsb10164241 IIIF manifest"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164241_00255/full/850,/0/default.jpg",
+      "sha256": "8a139acae24b3b59c782bb991c2ebd513ce457e71f0ff5d98e2c1ca2ed273b7c",
+      "locus": "BSB bsb10164241, canvas 255"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164241_00256/full/990,/0/default.jpg",
+      "sha256": "f90f2cd5153a4a9db396af669e11ab9e3c7a8d1eebc9a1ae451a8111ca3303d9",
+      "locus": "BSB bsb10164241, canvas 256"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164241_00257/full/990,/0/default.jpg",
+      "sha256": "d1a2fcfc9986d554f6bbac7c863bf7db88277880d2902dafa3d9b05b501f20a3",
+      "locus": "BSB bsb10164241, canvas 257"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164241_00258/full/990,/0/default.jpg",
+      "sha256": "76fdb27847b10d1bd6ffe07f8a96cf11bb6671e763ba3ff0b3b5766e3514a363",
+      "locus": "BSB bsb10164241, canvas 258"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164241_00275/full/850,/0/default.jpg",
+      "sha256": "734dd77e05327f552ae4f1ca23d4c0397e8797ae4580eb347ec8bea784a70dba",
+      "locus": "BSB bsb10164241, canvas 275"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164241_00276/full/990,/0/default.jpg",
+      "sha256": "5133c7f24c3ef52254f1e358084ae749bd606352087fbf4de66a32e4a69185ce",
+      "locus": "BSB bsb10164241, canvas 276"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164241_00277/full/950,/0/default.jpg",
+      "sha256": "be1b16be0842625bcaaf3ef7ee6a3f08351f219e3842e3fc31db43a26bd6b89a",
+      "locus": "BSB bsb10164241, canvas 277"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164241_00278/full/850,/0/default.jpg",
+      "sha256": "cb001aa5f02c0b38e30f8c4ecb47009d6bbdd391a4ae0f9a225347ef23f6ce13",
+      "locus": "BSB bsb10164241, canvas 278"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164241_00279/full/950,/0/default.jpg",
+      "sha256": "6b62a4780d3c704b78c3c86a6ba2cd623850de58f9a1e49df4cd39847df10312",
+      "locus": "BSB bsb10164241, canvas 279"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164241_00280/full/850,/0/default.jpg",
+      "sha256": "4c01b4488dea595ace5c3ff281cc7f14638365e5977c5ffe1cb498f5597609d4",
+      "locus": "BSB bsb10164241, canvas 280"
+    }
+  ]
+}

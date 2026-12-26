@@ -22,8 +22,8 @@
       "id": "central-orders-2026-12:constance",
       "label": "Mass books of Constance",
       "family": "latin",
-      "scope": "The Missal of the diocese of Constance after it took the Roman form in 1603.",
-      "coverage_note": "The title, the preface and the Order of Mass of 1603 were read. No older Order of Mass of Constance was found."
+      "scope": "The diocesan missals of Constance before and after the adoption of the Roman form.",
+      "coverage_note": "The printed directions for the Gloria can be compared in 1505 and 1603. The earlier scan skips from the chant of the Lord’s Prayer to a Gospel in the Masses of saints. The complete older Order of Mass remains to be located."
     },
     {
       "id": "central-orders-2026-12:passau",
@@ -109,10 +109,10 @@
       "title": "Missale Constantiense ad Romani formam et normam revocatum (1603), Bavarian State Library (MDZ bsb10869678)",
       "url": "https://www.digitale-sammlungen.de/en/view/bsb10869678",
       "kind": "primary-book",
-      "inspection": "Machine text of the title, of the preface (images 7–12) and of pages 213–218 (images 273–278) read.",
-      "checked_on": "2026-12-23",
+      "inspection": "The initial reading used machine text from the title, preface and pp. 213–218. The title on image 5, the bishop’s preface on images 9–10 and the Gloria and Creed on images 274–276 were checked on the page.",
+      "checked_on": "2026-12-26",
       "status": "inspected",
-      "limitations": "Read in machine text, not on the page images."
+      "limitations": "Parts of p. 214 are obscured by paper repairs. The title reports papal approval. The separate act of Clement VIII remains to be located."
     },
     {
       "id": "central-orders-2026-12:passau-1491-book",
@@ -193,6 +193,16 @@
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "It is openly critical of Nicolás Doria. The act of 1586 is not quoted."
+    },
+    {
+      "id": "central-orders-2026-12:constance-1505-book",
+      "title": "Missale Constantiense, Augsburg, Ratdolt, 1505, Bavarian State Library, MDZ bsb00017927",
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb00017927",
+      "kind": "primary-book",
+      "inspection": "The catalogue supplies the imprint and year. Read the Mass for the First Sunday of Advent on image 7, Gloria openings on 255, Prefaces on 260 and 265, and the transition from the Lord’s Prayer to the saints’ Masses on 270–271.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The catalogue lists eight leaves after CXXXII and then CXXXIII. Images 270–271 pass straight from CXXXII verso to CXXXIIII recto. No complete Ordinary can be recovered from this sequence alone."
     }
   ],
   "stages": [
@@ -763,6 +773,50 @@
       "reception": "In use until about 1900. In 1852 the diocese of Würzburg still sold a hundred copies of the printing of 1742 to Mainz."
     },
     {
+      "id": "central-orders-2026-12:constance-1505",
+      "tradition_id": "central-orders-2026-12:constance",
+      "label": "The Constance Missal printed at Augsburg",
+      "date_label": "1505",
+      "start_year": 1505,
+      "end_year": 1505,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "The diocesan use named at the opening of the temporal cycle.",
+      "components": [
+        "ordinary",
+        "rubrics",
+        "propers"
+      ],
+      "witness_ids": [],
+      "witness_label": "Bavarian State Library, MDZ bsb00017927",
+      "summary": "The First Sunday of Advent gives rules for the Gloria and Creed. The book supplies eight ways to begin the Gloria and music for the Prefaces and the Lord’s Prayer.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "central-orders-2026-12:constance-1505-book",
+          "locus": "BSB bsb00017927, image 7, fol. I recto, First Sunday of Advent",
+          "claim": "The opening names the use of Constance. The Gloria is omitted until Christmas except on double feasts. The Creed is said on Sundays even when the Mass is of a saint."
+        },
+        {
+          "source_id": "central-orders-2026-12:constance-1505-book",
+          "locus": "BSB bsb00017927, image 255, fol. CXXV recto",
+          "claim": "Eight openings of the Gloria include one for Easter, one for Mary, one for apostles and two for Sundays."
+        },
+        {
+          "source_id": "central-orders-2026-12:constance-1505-book",
+          "locus": "BSB bsb00017927, images 260, 265 and 270–271, fols. CXXVII verso, CXXX recto, CXXXII verso and CXXXIIII recto",
+          "claim": "The Easter Preface names Christ the true Lamb. The book also gives the Preface of the Holy Cross. The scan passes directly from the sung Lord’s Prayer to a Gospel among the saints’ Masses."
+        },
+        {
+          "source_id": "central-orders-2026-12:constance-1505-book",
+          "locus": "BSB manifest, fields Published, Date and Extent",
+          "claim": "The library dates the Ratdolt printing at Augsburg to 1505 and lists eight leaves after CXXXII before the numbered sequence resumes with CXXXIII."
+        }
+      ],
+      "limitations": "The scan passes from the chant ending with Et ne nos inducas in tentationem to the middle of a Gospel among the Masses of saints. This gap cannot establish what the complete edition contained.",
+      "reception": "The opening specifies the use of Constance. The book alone cannot date its introduction in individual parishes."
+    },
+    {
       "id": "central-orders-2026-12:constance-1603",
       "tradition_id": "central-orders-2026-12:constance",
       "label": "The Constance Missal in Roman form",
@@ -779,21 +833,36 @@
       ],
       "witness_ids": [],
       "witness_label": "Bavarian State Library, MDZ bsb10869678",
-      "summary": "Bishop Johann Georg orders this Missal and no other. The title says that it was brought back to the Roman form and approved by Clement VIII. The Order of Mass is the Roman one. Masses of the diocese’s own patrons are kept.",
+      "summary": "Bishop Johann Georg prescribes this Missal alone for public and private Masses. Its rubrics prevail where the older Agenda differs. The title reports approval by Clement VIII. The book follows Roman usage and retains proper Masses of the diocesan patrons.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "central-orders-2026-12:constance-1603-book",
-          "locus": "title and preface, images 7–12",
-          "claim": "The Roman form, the pope’s approval, and the order to use only this book."
+          "locus": "BSB bsb10869678, image 5, title and imprint",
+          "claim": "The title reports conformity to the Roman Missal and approval by Clement VIII. Nikolaus Kalt printed the book in Constance in 1603."
+        },
+        {
+          "source_id": "central-orders-2026-12:constance-1603-book",
+          "locus": "BSB bsb10869678, images 9–10, bishop’s preface, final paragraphs and date",
+          "claim": "Johann Georg describes the gradual introduction of Roman usage, retains proper Masses of the local patrons and orders this Missal alone for public and private Masses. Its rubrics prevail over conflicting directions in the earlier Agenda. The letter is dated 13 November 1602."
         },
         {
           "source_id": "central-orders-2026-12:constance-1603-book",
           "locus": "pp. 213–218 (images 273–278)",
           "claim": "The Roman Order of Mass."
+        },
+        {
+          "source_id": "central-orders-2026-12:constance-1603-book",
+          "locus": "BSB bsb10869678, pp. 214–215, images 274–275, Gloria",
+          "claim": "The book gives a separate opening for Masses of Mary, groups Sundays with semidoubles and non-Marian octaves and gives another for simple feasts. The rubric applies the printed words of the Gloria even to Masses of Mary."
+        },
+        {
+          "source_id": "central-orders-2026-12:constance-1603-book",
+          "locus": "BSB bsb10869678, p. 216, image 276, foot of left column and head of right",
+          "claim": "The priest genuflects at Et incarnatus est until Crucifixus and signs himself at Et vitam venturi."
         }
       ],
-      "limitations": "Read in machine text. The pope’s letter was not seen.",
+      "limitations": "The title and the diocesan order were read on the page. Clement VIII’s separate instrument of approval remains unchecked.",
       "reception": "The preface says that the bishop before, Cardinal Andreas of Austria, had led the clergy to the Roman rite little by little."
     },
     {
@@ -2769,6 +2838,62 @@
       "historical_parentage": "unestablished",
       "git_ancestry": false,
       "text_inheritance": false
+    },
+    {
+      "id": "central-orders-2026-12:constance-1505-1603",
+      "from_stage": "central-orders-2026-12:constance-1505",
+      "to_stage": "central-orders-2026-12:constance-1603",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "The printed assignments for singing the Gloria differ. The bishop’s preface separately states how the Roman form was to govern the diocese.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The page gives eight openings of the Gloria, including two marked for Sundays and one for Mary.",
+          "after": "Sundays share an opening with semidoubles and non-Marian octaves. Masses of Mary have their own opening but use the same words of the hymn.",
+          "locus_before": "BSB bsb00017927, image 255, fol. CXXV recto",
+          "locus_after": "BSB bsb10869678, pp. 214–215, images 274–275, Gloria",
+          "evidence": [
+            {
+              "source_id": "central-orders-2026-12:constance-1505-book",
+              "locus": "BSB bsb00017927, image 255, fol. CXXV recto",
+              "claim": "Eight openings of the Gloria include one for Easter, one for Mary, one for apostles and two for Sundays."
+            },
+            {
+              "source_id": "central-orders-2026-12:constance-1603-book",
+              "locus": "BSB bsb10869678, pp. 214–215, images 274–275, Gloria",
+              "claim": "The book gives a separate opening for Masses of Mary, groups Sundays with semidoubles and non-Marian octaves and gives another for simple feasts. The rubric applies the printed words of the Gloria even to Masses of Mary."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "central-orders-2026-12:constance-1505-book",
+          "locus": "BSB bsb00017927, image 255, fol. CXXV recto",
+          "claim": "Eight openings of the Gloria include one for Easter, one for Mary, one for apostles and two for Sundays."
+        },
+        {
+          "source_id": "central-orders-2026-12:constance-1603-book",
+          "locus": "BSB bsb10869678, images 9–10, bishop’s preface, final paragraphs and date",
+          "claim": "Johann Georg describes the gradual introduction of Roman usage, retains proper Masses of the local patrons and orders this Missal alone for public and private Masses. Its rubrics prevail over conflicting directions in the earlier Agenda. The letter is dated 13 November 1602."
+        },
+        {
+          "source_id": "central-orders-2026-12:constance-1603-book",
+          "locus": "BSB bsb10869678, pp. 214–215, images 274–275, Gloria",
+          "claim": "The book gives a separate opening for Masses of Mary, groups Sundays with semidoubles and non-Marian octaves and gives another for simple feasts. The rubric applies the printed words of the Gloria even to Masses of Mary."
+        }
+      ],
+      "limitations": "The comparison concerns the printed openings. It cannot establish when singers changed practice, whether the words differed in 1505 or which intervening editions the compilers used.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
     }
   ],
   "gaps": [
@@ -2792,9 +2917,9 @@
       "id": "central-orders-2026-12:constance-gap",
       "tradition_id": "central-orders-2026-12:constance",
       "period": "before 1603",
-      "missing": "An Order of Mass of Constance from before the change.",
-      "next_source": "The Missal of 1505 (MDZ bsb00017927), where the pages tried show Masses and no prayers over the gifts; manuscripts of the diocese.",
-      "consequence": "It cannot be said here which prayers were given up in 1603."
+      "missing": "The complete Order of Mass before the Roman revision, particularly the offertory, Canon and Communion prayers.",
+      "next_source": "Another copy of Ratdolt’s 1505 printing, especially the eight leaves listed after CXXXII and fol. CXXXIII, or a diocesan manuscript with the complete Ordinary.",
+      "consequence": "The Gloria openings and selected directions survive. The break between images 270 and 271 of bsb00017927 prevents a continuous comparison through the Canon and Communion."
     },
     {
       "id": "central-orders-2026-12:passau-gap",

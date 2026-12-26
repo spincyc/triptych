@@ -1,0 +1,1688 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "gaps-milan-france-italy-2026-12-26",
+  "title": "Milan, French dioceses and abbeys, Italian uses and related Western books",
+  "lane": "milan-france-italy",
+  "side": "western",
+  "checked_on": "2026-12-26",
+  "reviewed_on": "2026-12-26",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/ambrosian-italy-2026-12.json",
+  "coverage_rows": [
+    "ambrosian",
+    "french-northern-uses",
+    "french-monastic-house-prints",
+    "french-saint-pol-de-leon"
+  ],
+  "baseline": "a380c76d37",
+  "assessment": {
+    "narrowed": 10,
+    "open": 107,
+    "closed": 2
+  },
+  "scope": "All questions in the listed dossiers at the baseline. An open question may have only a check against existing records. A narrowed question retains a specific unresolved part. Closed refers to the named question alone.",
+  "uses": [
+    {
+      "use": "The Mass of Milan act by act, and old local uses of Italy",
+      "inventory": "src/sources/inventories/eucharistic-stages/ambrosian-italy-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "ambrosian-italy-2026-12:gap-milan-1594-1618",
+          "status": "narrowed",
+          "finding": "The 1594 and 1609 openings both retain Psalm 42. The next test is Venegono 3K VI 105 FA, the 1618 printing. The 1640 text lacks it."
+        },
+        {
+          "gap": "ambrosian-italy-2026-12:gap-milan-language",
+          "status": "open",
+          "finding": "Leave in 1965 and a bilingual printing in 1966 cannot date first use at Milan. A national direction for the Roman Canon needs a separate Ambrosian application."
+        },
+        {
+          "gap": "ambrosian-italy-2026-12:gap-milan-calendar-1970",
+          "status": "open",
+          "finding": "The account of 1970 still depends on later testimony. Recover Colombo’s dated letter and its calendar attachment."
+        },
+        {
+          "gap": "ambrosian-italy-2026-12:gap-milan-lugano-bergamo",
+          "status": "open",
+          "finding": "A Milanese order cannot establish the boundaries of use in Ticino and Bergamo. Check each valley’s jurisdiction and books."
+        },
+        {
+          "gap": "ambrosian-italy-2026-12:gap-monte-cassino-gifts",
+          "status": "open",
+          "finding": "The Cassino witness at about 1100 does not identify the whole regional order or establish a uniform offertory."
+        },
+        {
+          "gap": "ambrosian-italy-2026-12:gap-sicily-manuscripts",
+          "status": "open",
+          "finding": "The Palermo and Nicosia descriptions lie over two centuries apart. French dependence needs a comparable French prayer text."
+        },
+        {
+          "gap": "ambrosian-italy-2026-12:gap-aosta-1828",
+          "status": "open",
+          "finding": "The 1828 account still lacks the instrument and a comparison of local propers with Roman books."
+        },
+        {
+          "gap": "ambrosian-italy-2026-12:gap-monza-order-mass",
+          "status": "narrowed",
+          "finding": "The Monza H14 excerpts in monza-local-next give local directions at Christmas and Easter. The two measures of 1578 do not identify the entire preceding Order."
+        }
+      ]
+    },
+    {
+      "use": "Ambrosian book states: bounded calendar and prayer revisions",
+      "inventory": "src/sources/inventories/eucharistic-stages/ambrosian.json",
+      "dispositions": [
+        {
+          "gap": "ambrosian-gap-duplex",
+          "status": "open",
+          "finding": "The readings published in 1913 cannot establish the whole text of either 1751 or 1902. Keep the editions separate."
+        },
+        {
+          "gap": "ambrosian-gap-1594",
+          "status": "narrowed",
+          "finding": "The title and mandate and selected prayers of 1594 are now readable. Neither the exact printer’s role in each catalogued copy nor the complete collation to 1751 follows."
+        },
+        {
+          "gap": "ambrosian-gap-first-reform",
+          "status": "open",
+          "finding": "The 1954 certificate and 1974–76 approvals do not supply every intervening supplement or a copy of each experimental book."
+        },
+        {
+          "gap": "ambrosian-gap-second",
+          "status": "open",
+          "finding": "The 2026 prepress text still needs comparison with the final printing. Lectionary approval dates alone cannot identify the component texts."
+        },
+        {
+          "gap": "ambrosian-gap-images",
+          "status": "narrowed",
+          "finding": "The 1594 February proper can now be checked against the original. The 1902 typical edition at the loci cited by Ward is outstanding."
+        },
+        {
+          "gap": "ambrosian-gap-additional-prefaces",
+          "status": "open",
+          "finding": "The parallels reported by Ward need witnesses in chronological order and evidence for direction of borrowing."
+        },
+        {
+          "gap": "ambrosian-gap-medieval-collation",
+          "status": "open",
+          "finding": "The printed Canon comparisons do not resolve the manuscript relationships of Biasca, Bergamo and the other early books."
+        }
+      ]
+    },
+    {
+      "use": "The Mass in the dioceses of France, from the printed Missals of the fifteenth century to the return to the Roman Missal",
+      "inventory": "src/sources/inventories/eucharistic-stages/france-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "france-2026-12:gap-after-councils",
+          "status": "open",
+          "finding": "The provincial directions in 1581–85 are insufficient to identify a changed prayer in each revised book."
+        },
+        {
+          "gap": "france-2026-12:gap-1709-1736-books",
+          "status": "open",
+          "finding": "The Meaux and Troyes records in french-dioceses-b-batch4 separate accounts and print dates. The relevant leaves of 1709 and 1736 remain necessary."
+        },
+        {
+          "gap": "france-2026-12:gap-last-diocese",
+          "status": "open",
+          "finding": "A report of return to Roman use does not establish the mandate’s original wording or the first day of compliance in each church."
+        },
+        {
+          "gap": "france-2026-12:gap-today",
+          "status": "open",
+          "finding": "The historic diocesan books cannot identify the scope of a current supplement. Compare the latest approved propers."
+        },
+        {
+          "gap": "france-2026-12:gap-low-countries",
+          "status": "narrowed",
+          "finding": "The Mons council of 1586 and the other Low Countries stages resolve the provincial rule. Cathedral choices and parish compliance remain separate questions."
+        }
+      ]
+    },
+    {
+      "use": "French dioceses A (batch 4): bounded original-book states and dated Roman-rite changes",
+      "inventory": "src/sources/inventories/eucharistic-stages/french-dioceses-a-batch4.json",
+      "dispositions": [
+        {
+          "gap": "french-dioceses-a-batch4:evreux-sequence",
+          "status": "open",
+          "finding": "Évreux 1497 and 1740 do not identify the immediate predecessor used by the revisers."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:lodeve-sequence",
+          "status": "open",
+          "finding": "The title and opening of the 1776 Lodève book also appear in Google Books YHN300j6MP8C. This leaves the older book and exact Paris model unidentified."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:le-puy-sequence",
+          "status": "open",
+          "finding": "Le Puy 1543 supplies one endpoint. Compare the local Ordinary and calendar at both sides of that printing."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:autun-sequence",
+          "status": "open",
+          "finding": "The Autun material of 1493 and 1530 cannot stand for each of the intervening and later printings."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:chalon-sequence",
+          "status": "open",
+          "finding": "The 1765 Chalon record does not establish which earlier rite was displaced."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:couserans-sequence",
+          "status": "open",
+          "finding": "Couserans 1753 leaves an earlier adoption of the Roman book undecided."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:albi-sequence",
+          "status": "open",
+          "finding": "Albi 1766 cannot establish whether the separate 1764 notice represents the same printing."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:lucon-sequence",
+          "status": "open",
+          "finding": "The 1891 Luçon record postdates the books needed to resolve the eighteenth-century sequence."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:elne-sequence",
+          "status": "open",
+          "finding": "Public indexes locate both Elne books, including separate Ordinaries and Canons. Compare the relevant leaves before attributing any difference to abridgment."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:angers-sequence",
+          "status": "open",
+          "finding": "The early Angers evidence of 1489 and the report from 1857 leave the intervening missals uncollated."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:bayonne-sequence",
+          "status": "open",
+          "finding": "The Bayonne sequence does not settle the title and colophon dates of the early impression."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:agde-sequence",
+          "status": "open",
+          "finding": "A book for a neighbouring see cannot establish the contents of an Agde missal. Seek its local proper and mandate."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:amiens-sequence",
+          "status": "open",
+          "finding": "The 1614, 1752 and 1853 evidence does not identify the intervening textual revisions at Amiens."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:arras-sequence",
+          "status": "open",
+          "finding": "The nineteenth-century record at Arras cannot backdate local practice to the three early printings."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:auch-sequence",
+          "status": "open",
+          "finding": "The Auch books of the eighteenth and nineteenth centuries cannot authenticate the 1491 printing."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:auxerre-sequence",
+          "status": "open",
+          "finding": "The two undated records and the 1738 witness do not supply a dated colophon for the disputed editions."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:avranches-sequence",
+          "status": "open",
+          "finding": "The Avranches copy record remains a location for inspection. No local prayer reading can be assigned from its date."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:bayeux-sequence",
+          "status": "open",
+          "finding": "The 1862 Bayeux evidence cannot distinguish successive calendar and Ordinary revisions."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:bazas-sequence",
+          "status": "open",
+          "finding": "USUARIUM 201 locates the Canon at f. 102r in BL c.107.f.15. The report of a change of breviary does not establish a new missal."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:beziers-sequence",
+          "status": "open",
+          "finding": "Béziers 1535 has an indexed colophon at position 584. The heading indexed at 354 needs checking against the start of the Canon."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:bordeaux-sequence",
+          "status": "open",
+          "finding": "The 1543 index locates Te igitur. A council in 1582 cannot establish what that page says or what later revisers changed."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:cahors-sequence",
+          "status": "open",
+          "finding": "The 1854 Cahors account supplies no medieval formula to compare with the modern use."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:carcassonne-sequence",
+          "status": "open",
+          "finding": "The 1842 and 1854 evidence at Carcassonne cannot supply the 1749 title and mandate."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:chalons-sequence",
+          "status": "open",
+          "finding": "The 1854 Châlons record does not identify the prayers in the two earlier books. Distinguish Châlons from Chalon."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:comminges-sequence",
+          "status": "open",
+          "finding": "The Comminges holding needs identification from its own title or incipit before the sequence can begin."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:condom-sequence",
+          "status": "open",
+          "finding": "A notice of the Condom missal in 1764 does not establish authorization or its Order."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:dax-sequence",
+          "status": "open",
+          "finding": "The Dax record for 1779 does not supply a reading of the whole missal or establish the revision sequence."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:frejus-sequence",
+          "status": "open",
+          "finding": "The account from 1845 leaves both the Fréjus book before 1782 and the implementation of its successor unresolved."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:grenoble-sequence",
+          "status": "open",
+          "finding": "The 1869 Grenoble evidence concerns a later use. The 1497 Ordinary requires direct inspection."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:lavaur-sequence",
+          "status": "open",
+          "finding": "Lavaur 1758 needs its mandate read separately from the bibliographic record."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:lescar-sequence",
+          "status": "open",
+          "finding": "The Lescar record for 1627 gives no basis for dating prayers in the Pamplona print."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:lisieux-sequence",
+          "status": "open",
+          "finding": "A digitization reference for Lisieux does not establish the prayers or their later replacement."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:lombez-sequence",
+          "status": "open",
+          "finding": "The Lombez title of 1773 remains a candidate pending original leaves and evidence of local use."
+        }
+      ]
+    },
+    {
+      "use": "French diocesan missals, batch 4 (lane B): original-book and scholarly-described book states",
+      "inventory": "src/sources/inventories/eucharistic-stages/french-dioceses-b-batch4.json",
+      "dispositions": [
+        {
+          "gap": "french-dioceses-b-batch4:toulouse-sequence-gap",
+          "status": "open",
+          "finding": "The 1490 and 1774 endpoints do not fill the sequence of sixteenth-century Toulouse printings."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:toulouse-19th-century",
+          "status": "open",
+          "finding": "Compare the 1773 and 1774 titles before assigning two editions. A later restoration requires separate diocesan evidence."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:soissons-before-1745",
+          "status": "open",
+          "finding": "Soissons 1687 cannot identify the readings of 1516 and 1531 or the order in which they changed."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:soissons-after-1745",
+          "status": "open",
+          "finding": "The 1745 Soissons edition cannot date reception of later editions or restoration of Roman use."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:vienne-later-sequence",
+          "status": "open",
+          "finding": "Vienne 1519 and 1782 leave the intervening sequence and the immediate model unresolved."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:nantes-gaps",
+          "status": "open",
+          "finding": "Other Breton books do not establish when Nantes replaced its own Ordinary."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:rennes-gaps",
+          "status": "open",
+          "finding": "The authority and implementation dates for Rennes require diocesan witnesses alongside the known descriptions."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:vannes-gaps",
+          "status": "open",
+          "finding": "The Vannes public index locates a decree at 1r and the Ordinary at 114v. Its legal scope and the 1535 title require page inspection."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:saint-pol-de-leon-gaps",
+          "status": "narrowed",
+          "finding": "The Quimper copy’s colophon names Léon as the church of adaptation. Duine’s proposed Parisian influence remains a separate textual question, and later Quimper evidence conflicts."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:sees-gaps",
+          "status": "open",
+          "finding": "The two Sées accounts do not identify the missing printings. Collate the titles and mandating pages separately."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:therouanne-gaps",
+          "status": "open",
+          "finding": "The 1491 Thérouanne listing indexes a Canon at 299 but supplies no incipit. It cannot by itself settle the date or comparison with 1516 and 1518."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:saint-omer-gaps",
+          "status": "open",
+          "finding": "A Thérouanne witness cannot be silently transferred to its successor Saint-Omer."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:troyes-gaps",
+          "status": "open",
+          "finding": "The records from 1497 to 1736 leave the uninspected editions and precise sequence of rubrical changes open."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:macon-gaps",
+          "status": "open",
+          "finding": "The 1532 Mâcon record is insufficient to date the printing assigned to about 1494."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:verdun-gaps",
+          "status": "open",
+          "finding": "The Verdun records of 1509 and 1554 do not settle the two dates proposed for the earlier book."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:meaux-gaps",
+          "status": "open",
+          "finding": "The Meaux dossier distinguishes the 1709 report from later testimony. The actual missal and the 1492 witness still require inspection."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:noyon-gaps",
+          "status": "open",
+          "finding": "The accounts at Noyon do not yield the original readings of the early editions."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:sisteron-gaps",
+          "status": "open",
+          "finding": "The Sisteron record of 1785 lacks the full mandate and a dated predecessor for comparison."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:montauban-gaps",
+          "status": "open",
+          "finding": "The Montauban notice of 1779 cannot establish whether the Masses for the dead issued in 1774 depend on a specific 1773 edition."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:rieux-gaps",
+          "status": "open",
+          "finding": "The Rieux account of 1776 does not identify which Roman edition preceded it."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:nimes-gaps",
+          "status": "open",
+          "finding": "The Nîmes endpoints of 1511 and 1827 do not establish uninterrupted use of either text."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:mende-gaps",
+          "status": "open",
+          "finding": "The 1530 Mende index places Te igitur at 356. Neither that incipit nor later accounts can supply the text of the Canon."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:perigueux-gaps",
+          "status": "open",
+          "finding": "No manuscript or printed leaf of Périgueux was identified from the neighbouring diocesan evidence."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:tours-gaps",
+          "status": "open",
+          "finding": "The exhibition account of Marmoutier concerns an abbey near Tours. It cannot replace the Tours diocesan missals."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:tarbes-gaps",
+          "status": "open",
+          "finding": "A Tarbes holding must be verified independently of neighbouring sees and later diocesan boundaries."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:tulle-gaps",
+          "status": "open",
+          "finding": "The Tulle account of 1777 does not supply the text of that edition."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:pamiers-gaps",
+          "status": "open",
+          "finding": "The 1782 Pamiers account cannot establish the precise Roman book previously in use."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:mirepoix-gaps",
+          "status": "open",
+          "finding": "Mirepoix 1753 remains without an original collation or identifiable replacement sequence."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:saint-papoul-gaps",
+          "status": "open",
+          "finding": "Saint-Papoul’s relation to Toulouse in 1774 does not settle the older local texts."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:sarlat-gaps",
+          "status": "open",
+          "finding": "A late Sarlat catalogue title cannot supply first-hand evidence for the diocesan Order."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:tarentaise-gaps",
+          "status": "open",
+          "finding": "The Tarentaise record of 1520 leaves the earlier date and printing unconfirmed."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:saintes-gaps",
+          "status": "open",
+          "finding": "The 1491 Higman identification at Saintes still requires its own copy. Higman’s Cambrai colophon concerns another church."
+        }
+      ]
+    },
+    {
+      "use": "French local-use missal book states: Paris, Rouen, Langres, Uzès and selected diocesan prints",
+      "inventory": "src/sources/inventories/eucharistic-stages/french-local-round2.json",
+      "dispositions": [
+        {
+          "gap": "french-local-round2-paris:sequence-gap",
+          "status": "open",
+          "finding": "Printed comparisons through the Paris sequence do not supply all rubrics and prayers in the intervening books."
+        },
+        {
+          "gap": "french-local-round2-rouen:sequence-gap",
+          "status": "open",
+          "finding": "The Rouen records and indexes separate several possible witnesses. Physical comparison and the approval of each revision remain outstanding."
+        },
+        {
+          "gap": "french-local-round2-langres:sequence-gap",
+          "status": "open",
+          "finding": "Langres 1520 still requires the text of its mandate and direct comparison with neighbouring editions."
+        },
+        {
+          "gap": "french-local-round2-uzes:sequence-gap",
+          "status": "open",
+          "finding": "The Uzès index has two Ordinary locations with inconsistent folio order. Check the copy before assigning a sequence."
+        },
+        {
+          "gap": "french-local-round2-bourges:sequence-gap",
+          "status": "open",
+          "finding": "The Bourges 1547 record and indexed Canon cannot by themselves establish a revision from another book."
+        },
+        {
+          "gap": "french-local-round2-cambrai:sequence-gap",
+          "status": "narrowed",
+          "finding": "Both printed Canons were compared. The Liège insert is a distinct manuscript. Neither the larger exemplar mentioned in 1507 nor the date of that insert has been established."
+        },
+        {
+          "gap": "french-local-round2-chartres:sequence-gap",
+          "status": "open",
+          "finding": "Chartres 1490 needs direct comparison with the other indexed copies and a source for implementation."
+        },
+        {
+          "gap": "french-local-round2-laon:sequence-gap",
+          "status": "narrowed",
+          "finding": "Rochechouart identifies the 1702 book, explains the delay and orders the revised missal in 1772. The 1773 title confirms issue. The earlier decree and date of parish reception remain open."
+        },
+        {
+          "gap": "french-local-round2-reims:sequence-gap",
+          "status": "open",
+          "finding": "Multiple Reims indexes identify places to start a collation. They cannot show that each witness changed the Ordinary."
+        },
+        {
+          "gap": "french-local-round2-sens:sequence-gap",
+          "status": "open",
+          "finding": "Sens has distinct catalogue positions for Mass texts. Their succession and normative status require the original titles and mandates."
+        },
+        {
+          "gap": "french-local-round2-saint-ruf:sequence-gap",
+          "status": "open",
+          "finding": "The Saint-Ruf 1508 evidence needs comparison with the manuscript ordinaries cited by Chevalier."
+        },
+        {
+          "gap": "french-local-round2-saint-victor:sequence-gap",
+          "status": "open",
+          "finding": "Saint-Victor 1529 still requires the title and closing matter of the print."
+        },
+        {
+          "gap": "french-local-round2-marmoutier:gap",
+          "status": "closed",
+          "finding": "The Tours catalogue describes the Marmoutier colophon and production. The BnF index identifies the Ordinary and Canon. Original leaves and authority remain in monastic-house-prints-remaining."
+        },
+        {
+          "gap": "french-local-round2-vendome:gap",
+          "status": "closed",
+          "finding": "Tachot describes the monks’ exemplar and Rousset’s letter for the Latin missal of 1536. The original and authorization remain in monastic-house-prints-remaining."
+        },
+        {
+          "gap": "french-local-round2:monastic-house-prints-remaining",
+          "status": "narrowed",
+          "finding": "All six books now have evidence beyond a listing. The abbots’ mandates, original readings and later adoption dates remain separate questions."
+        },
+        {
+          "gap": "french-local-round2:paris-primary-mandements",
+          "status": "open",
+          "finding": "Laon’s order of 1772 cannot supply the Paris mandates, even when editions have parallel texts."
+        }
+      ]
+    },
+    {
+      "use": "Italian local Eucharistic book witnesses: Aquileia, Aosta, Benevento and Messina, with Padua, Monza and Ravenna gaps",
+      "inventory": "src/sources/inventories/eucharistic-stages/italian-local-round2.json",
+      "dispositions": [
+        {
+          "gap": "italian-local-round2:aquileia-collation",
+          "status": "open",
+          "finding": "The four Aquileia printings remain distinct witnesses. Locate the Canon of the 1517 copy before claiming a textual succession."
+        },
+        {
+          "gap": "italian-local-round2:aosta-authority",
+          "status": "open",
+          "finding": "The Aosta reports do not establish the wording of the 1617 decree or its relationship to the 1733 printing."
+        },
+        {
+          "gap": "italian-local-round2:benevento-identity",
+          "status": "open",
+          "finding": "VI.33 cannot supply the date, text or proven use of Benevento VI.29."
+        },
+        {
+          "gap": "italian-local-round2:messina-remaining",
+          "status": "open",
+          "finding": "The three Messina descriptions still require comparison of the openings and Canons of each printing."
+        },
+        {
+          "gap": "italian-local-round2:aquileia-1596-primary-text",
+          "status": "open",
+          "finding": "The Aquileia suppression account does not replace Clement VIII’s confirmation or the separate brief for Como."
+        }
+      ]
+    },
+    {
+      "use": "Monza local Roman ceremonial order: H14, with sacramentary and reception gaps",
+      "inventory": "src/sources/inventories/eucharistic-stages/monza-local-next.json",
+      "dispositions": [
+        {
+          "gap": "monza-local-next:h14-text",
+          "status": "open",
+          "finding": "The H14 extracts give festival practice. Check ff. 47r–74v for the recurring order, distinguishing later editorial additions."
+        },
+        {
+          "gap": "monza-local-next:sacramentary-identity-use",
+          "status": "open",
+          "finding": "H14 cannot establish the date, numbering or local use of the parts of F.1/101."
+        },
+        {
+          "gap": "monza-local-next:1578-instruments",
+          "status": "open",
+          "finding": "The June and October orders are reported in ambrosian-italy-2026-12. Their dates do not supply the originals or identify every replacement prayer."
+        }
+      ]
+    },
+    {
+      "use": "Padua cathedral Eucharistic rubrics and Roman Mass-book witnesses",
+      "inventory": "src/sources/inventories/eucharistic-stages/padua-local-round3.json",
+      "dispositions": [
+        {
+          "gap": "padua-local-round3:e57-originals",
+          "status": "open",
+          "finding": "E.57 supplies selected rubrics through an edition. Further readings require folio references and separation of editorial additions."
+        },
+        {
+          "gap": "padua-local-round3:d30-date-use",
+          "status": "open",
+          "finding": "D.30’s chant evidence does not resolve the competing datings or identify later additions to the calendar."
+        },
+        {
+          "gap": "padua-local-round3:local-books-sequence",
+          "status": "open",
+          "finding": "Neither E.57 nor D.30 settles which parts survive in B.26, B.31 and C.47/D.34."
+        }
+      ]
+    },
+    {
+      "use": "Iberian and Cosenza local Missal witnesses, a Roman Latin lay-book comparison, and a deferred Albanian control",
+      "inventory": "src/sources/inventories/eucharistic-stages/residual-western-round3.json",
+      "dispositions": [
+        {
+          "gap": "residual-western-round3:barcelona-gaps",
+          "status": "open",
+          "finding": "The 1521 Barcelona print cannot restore the missing opening and ending of the 1498 copy. A second copy or independent contemporary record is needed."
+        },
+        {
+          "gap": "residual-western-round3:salamanca-gaps",
+          "status": "open",
+          "finding": "The 1533 Salamanca identification still lacks the title and episcopal preliminaries at the cited library."
+        },
+        {
+          "gap": "residual-western-round3:seville-gaps",
+          "status": "open",
+          "finding": "Seville 1565 needs a named earlier witness and aligned readings. No parent is inferred from the description of correction."
+        },
+        {
+          "gap": "residual-western-round3:toledo-gaps",
+          "status": "open",
+          "finding": "Verify the Toledo 1551 additional rites in their own gathering and distinguish them from the Masses."
+        },
+        {
+          "gap": "residual-western-round3:cosenza-gaps",
+          "status": "open",
+          "finding": "The Cosenza 1549 witness remains without the complete local text and a verified succession."
+        },
+        {
+          "gap": "residual-western-round3:cummiskey-gaps",
+          "status": "open",
+          "finding": "The 1861 Cummiskey volume is a lay witness. Its Latin columns need comparison with an identified altar book."
+        },
+        {
+          "gap": "residual-western-round3:buzuku-deferred",
+          "status": "narrowed",
+          "finding": "The Albanian Apollinaris prayers and Gospel are documented in languages-missions:buzuku-1555. The original, Latin exemplar and use still require collation and records."
+        }
+      ]
+    }
+  ],
+  "searches": [
+    "Milan missal imprints, title and issue letters, 1594, 1609 and 1618. Compared the names, Communion, dismissal and calendar with the registered 1475 and 1640 readings.",
+    "French diocesan and monastic witness routes in the Western inventory, USUARIUM public indexes, copies in Liège, Lyon, Quimper and Laon. Catalogue locations are separated from original readings.",
+    "Marmoutier and Vendôme in Tours exhibition literature and regional printing histories.",
+    "Italian uses, French adoption accounts and Iberian and Albanian texts checked against other stages. Access to some first editions and archival acts remains outstanding."
+  ],
+  "versions": [
+    {
+      "id": "ambrosian-1475",
+      "label": "The first printed Missal of Milan",
+      "date_label": "1475",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Ambrosianum, Milan, Antonio Zarotto, 1475; British Library IB. 25954; compare Vatican Inc. III. 420."
+    },
+    {
+      "id": "ambrosian-1594",
+      "label": "Visconti’s Ambrosian Missal",
+      "date_label": "1594, with letter of 1 March",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Milan 1594, apud Pacificum Pontium, Google Books D_crbn8sgpgC"
+    },
+    {
+      "id": "ambrosian-1609",
+      "label": "Federico Borromeo's revised Milan missal",
+      "date_label": "1609: engraved title and Venetian colophon",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Ambrosianum, Venice 1609, Federico Borromeo; Národní knihovna Praha 33 B 22"
+    },
+    {
+      "id": "french-dioceses-b-batch4:saint-pol-de-leon-1526",
+      "label": "1526 Léon missal (Paris, Nicolas Prévost)",
+      "date_label": "14 July 1526, colophon",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Leonense, Paris 1526: edition described by Duine no. 63 (he names copies at the BnF, Rés. B.27804, and the Quimper Grand Séminaire); catalogue no. 6499 is the copy of the Quimper diocesan library, the same edition"
+    },
+    {
+      "id": "french-local-round2-cambrai:book-1496",
+      "label": "1496 Missale Cameracense, Higman for de Campis",
+      "date_label": "Penultimate day of February 1495 by the colophon (old style; 1496 new style)",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Liège University Library XVA 44"
+    },
+    {
+      "id": "french-local-round2-cambrai:book",
+      "label": "1507 Cambrai Missale Cameracense",
+      "date_label": "30 September 1507, colophon",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "1507 Cambrai Missale Cameracense"
+    },
+    {
+      "id": "french-local-round2:marmoutier-1509",
+      "label": "Marmoutier missal, Mathieu Latheron, Tours",
+      "date_label": "15 February 1508 in the older reckoning, 1509 new style",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Marmoutier missal, Mathieu Latheron, Tours"
+    },
+    {
+      "id": "french-local-round2:vendome-1536",
+      "label": "Trinity abbey missal, Vendôme, 1536",
+      "date_label": "1536, published missal",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Trinity abbey missal, Vendôme, 1536"
+    },
+    {
+      "id": "french-local-round2-laon:book-1702",
+      "label": "The Laon missal of 1702",
+      "date_label": "1702, reported in the letter of 1772",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "The Laon missal of 1702"
+    },
+    {
+      "id": "french-local-round2-laon:book-1773",
+      "label": "Missale ecclesiae Laudunensis, Jean Calvet, Laon, 1773",
+      "date_label": "1773 title, mandate dated 21 September 1772",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale ecclesiae Laudunensis, Jean Calvet, Laon, 1773"
+    }
+  ],
+  "placements": [
+    {
+      "transition": "ambrosian-italy-2026-12:1560-to-1609-order",
+      "from_stage": "ambrosian-1560",
+      "to_stage": "ambrosian-1609",
+      "change_count": 2
+    },
+    {
+      "transition": "ambrosian-italy-2026-12:1582-to-1640-judica",
+      "from_stage": "ambrosian-italy-2026-12:borromeo-1582",
+      "to_stage": "ambrosian-1640",
+      "change_count": 1
+    },
+    {
+      "transition": "ambrosian-veronica-removal",
+      "from_stage": "ambrosian-1475",
+      "to_stage": "ambrosian-1594",
+      "change_count": 1
+    },
+    {
+      "transition": "ambrosian-1475-to-1609-veronica",
+      "from_stage": "ambrosian-1475",
+      "to_stage": "ambrosian-1609",
+      "change_count": 1
+    },
+    {
+      "transition": "ambrosian-1475-to-1640-veronica",
+      "from_stage": "ambrosian-1475",
+      "to_stage": "ambrosian-1640",
+      "change_count": 1
+    },
+    {
+      "transition": "ambrosian-1594-to-1609-order",
+      "from_stage": "ambrosian-1594",
+      "to_stage": "ambrosian-1609",
+      "change_count": 12
+    },
+    {
+      "transition": "ambrosian-1609-to-1640-order",
+      "from_stage": "ambrosian-1609",
+      "to_stage": "ambrosian-1640",
+      "change_count": 4
+    },
+    {
+      "transition": "ambrosian-1475-to-1594-saints",
+      "from_stage": "ambrosian-1475",
+      "to_stage": "ambrosian-1594",
+      "change_count": 1
+    },
+    {
+      "transition": "french-local-round2-cambrai:1496-to-1507-canon",
+      "from_stage": "french-local-round2-cambrai:book-1496",
+      "to_stage": "french-local-round2-cambrai:book",
+      "change_count": 3
+    }
+  ],
+  "review_files": {
+    "packet_sha256": "87f79dfd5212b459aec9a58b7eda0365b6d254660e439f2df56e276eb431b262",
+    "assessment_sha256": "0c5cd365d65b0917cf8a016b46b854ac98e8e3abfb522335fdce9c922a4b207d",
+    "cold_review_sha256": "e60ea39ee374b9c7c6f0852f3eee37bd6aec38f8ebe1b5728a73d0dd451cff93",
+    "additional_review_sha256": "7fd6df17624faa059682541108a78153fac4576f5414a2c4bbe6b9bedd20ac9a"
+  },
+  "independent_review": "The mandate of 1594 and selected Ambrosian prayers were checked against the Milan and Prague pages. The 1594 rubric directs a brief prayer with joined hands. Checks of the French books distinguish the inserted manuscript in Liège from the printed Canon, a printing date from a mandate and the abbey catalogue descriptions from the original leaves.",
+  "unexamined": "For open and narrowed questions, the matching gap in the named inventory gives the remaining range, required evidence and next source. No negative conclusion about an entire tradition follows from an inaccessible book.",
+  "storage": "Retain references, selected findings and hashes. No external page image or scan is reproduced here. Files with the same digest are a single acquisition even when used in more than one comparison.",
+  "acquisitions": [
+    {
+      "url": "https://usuarium.elte.hu/book/3043/view",
+      "sha256": "e4e180060dcb10cb35ea282ffb728a9b3205f381ec6e07f40d8e33b01d63551e",
+      "locus": "elne, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7139/view",
+      "sha256": "5ad97d08f5bd8b2f17cf3005413f3809b379613d42921c576b9d88c848262109",
+      "locus": "elne, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/201/view",
+      "sha256": "bbc37177f5d560456ad01ad6492735d5783ffa83e9eee168bc5ac279c7a201b1",
+      "locus": "bazas, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/5811/view",
+      "sha256": "2d96d8ba791c6ecbf908eeee2326657c42ceae9ce4a8a441ad9044d2c0118212",
+      "locus": "beziers, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/5812/view",
+      "sha256": "915d950ca7559d932b3aca41ec170dfe6cdc950baf46f16f929e013e037d2b8b",
+      "locus": "bordeaux, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/860/view",
+      "sha256": "07ed3ce3c8811d5489f6532c96f5487f4c6a9a484491c9554196ff1ac9d0d865",
+      "locus": "vannes, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/6499/view",
+      "sha256": "61f8dbb76d200c6dbb611864784fb2ff85ed16d404f2e20fed27c6122ae64e5f",
+      "locus": "saint-pol-de-leon, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/87/view",
+      "sha256": "9a6cd4e7566fb68fd96ef4a1388c240f13f8956eecc7f2a5df44751ba811ec5f",
+      "locus": "therouanne, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/749/view",
+      "sha256": "6a9c2c1a6dc361ccf5517690f070e93ea8d3ea74d8c52aa53f2cc26267cbc8ac",
+      "locus": "mende, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/81/view",
+      "sha256": "502d6aec924d3715e566c3bda0bfa803fd344cad1884c54c0aa6d4a31ca671bc",
+      "locus": "rouen, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/2632/view",
+      "sha256": "83e2b3cf26a642a028b7465122e3497e97687b2b6ac16df8004ae4d8f998c7b0",
+      "locus": "rouen, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/2651/view",
+      "sha256": "f64376c1263bf07db24a495facd8b7c49a988cd463d07d1adaba208e9dddd286",
+      "locus": "rouen, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/2654/view",
+      "sha256": "357129130664466f03a5eb1af98aa78a8a08cc31c1098c3883810f4f330815c4",
+      "locus": "rouen, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/3292/view",
+      "sha256": "d1d7a1ff4e243c2b945778801a1f363b30c372897e467a95577c45783d97eb83",
+      "locus": "rouen, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/318/view",
+      "sha256": "5e8b91bafb556ac31a1a625d8839bf838adea5a5e317d4e93b010c3e17d8704a",
+      "locus": "langres, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/2591/view",
+      "sha256": "f217e2b0bfc064e38716e469cacd9adfae21fe22636eb93bd92a6894e88692a0",
+      "locus": "langres, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/663/view",
+      "sha256": "163a40987875375c4d4760d1d675fb98ec949a87c45eea2fd812065f23c6209f",
+      "locus": "uzes, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/74/view",
+      "sha256": "e4ae0baa2600b816b97a36c011cf20a3de385d6d42304c6fd87b2ce5e587a63c",
+      "locus": "bourges, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/88/view",
+      "sha256": "e77d311f09d089f7cde1effb73e13c577612f348bd6380741073a7ee7ca5388a",
+      "locus": "cambrai, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/2221/view",
+      "sha256": "84e3b0556a61c750c02b1159a68cd0ad68883acbed19ee2ca318ac45eb65495e",
+      "locus": "cambrai, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/3288/view",
+      "sha256": "624c5906ec443251d817d277a39dd4ee1dd08387ff8a8bd191a930a51a578d52",
+      "locus": "cambrai, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/233/view",
+      "sha256": "eb8f0a3e45a2e83fe3dc27a7aa7ab1132694f767c8f9b33d64c9db30f9202bb8",
+      "locus": "chartres, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/3287/view",
+      "sha256": "3d0e0a0508ada50903b7bcd67ab4df8b326277e0789f7f663241f8026b705b27",
+      "locus": "chartres, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/320/view",
+      "sha256": "700e875be61742365334bea45704fd198963cde5df0aebba4f705e233bb7f1a2",
+      "locus": "laon, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/111/view",
+      "sha256": "efe0accf16f6ff928f6863affc3a31bf02894a61048af4b1151173177843747b",
+      "locus": "reims, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/2575/view",
+      "sha256": "8ebdf81b236d5e7b1ac959ed887c84f3480b4190021912e0d040714accd674a2",
+      "locus": "reims, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/2576/view",
+      "sha256": "5ff14c68b5f8701780b495bd0c67cc68194f22d1e8d02eea9e946174cf6f36e4",
+      "locus": "reims, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/2581/view",
+      "sha256": "f2c1f0f25974dc3f2e0c7cd4f6c2ab7303ddd79e5f7ddb6e16d37b2bcf32cc45",
+      "locus": "reims, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/583/view",
+      "sha256": "a42178bf204b563e81117513e1c43b3ff82603aaed82e9c90ef08b7ecbf4210c",
+      "locus": "sens, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/584/view",
+      "sha256": "0efa1f4b1451eb8846be219f69ff6408483c48ac8c987a51c5c516c6cf2f3cbc",
+      "locus": "sens, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/821/view",
+      "sha256": "1ed9e7f8273714fdc6d977fb7f93a2fab236a1c2df72cd079309c4c80aa38013",
+      "locus": "sens, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/1196/view",
+      "sha256": "c2d5837d0834f73011067a9b35c5fc063dc703277ede57dd7b0a6ac7ce346f2a",
+      "locus": "sens, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/2555/view",
+      "sha256": "e6624b175440d3ed402227ab7e15a20a0cb7ac15d11914995cd73693b06dea05",
+      "locus": "sens, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/2671/view",
+      "sha256": "4f453aaffe74831faeadbb447700e7b73bc9798ec9bed3c9a9b75b7c8db867fb",
+      "locus": "sens, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/2672/view",
+      "sha256": "df573809c2a519638a74bd24dc364a099468001c243380539d1b406e126cd087",
+      "locus": "sens, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/4998/view",
+      "sha256": "8b823e90cb8721a4a9018c5d05b04afb4cfb35585d30465f5c4a82fb1ed1f986",
+      "locus": "sens, public index only"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/8264/view",
+      "sha256": "c949df7d00e96081f0ce62105bc34a80755a7e0e05e8295a046242f4f51cf1f9",
+      "locus": "chezal-benoit, public index only"
+    },
+    {
+      "url": "https://books.google.com/books?id=D_crbn8sgpgC&pg=PP5",
+      "sha256": "95b6ea50f22b28ff21116ae8e698d076a9db581781bba15280748bd35664de8a",
+      "locus": "Page image PP5"
+    },
+    {
+      "url": "https://books.google.com/books?id=D_crbn8sgpgC&pg=PP7",
+      "sha256": "e20d92cd91529f0c83c4b27d061df2a07a9a9c804e3e436b9311592a862f44f6",
+      "locus": "Page image PP7"
+    },
+    {
+      "url": "https://books.google.com/books?id=D_crbn8sgpgC&pg=PP8",
+      "sha256": "edebca3107ae2fa105edf99310a3208ed302c44b80f527834c34686ceb7c0e5b",
+      "locus": "Page image PP8"
+    },
+    {
+      "url": "https://books.google.com/books?id=D_crbn8sgpgC&pg=PP10",
+      "sha256": "477498a9d5b8bf98596729ce6ee62421bbfe2887e9cdc2c57054651758b68b4c",
+      "locus": "Page image PP10"
+    },
+    {
+      "url": "https://books.google.com/books?id=D_crbn8sgpgC&pg=PA106",
+      "sha256": "daec9ac0c502dc0f499b19cad470eaa1eafbf36c10d647b94a4f81d3c0975c58",
+      "locus": "Page image PA106"
+    },
+    {
+      "url": "https://books.google.com/books?id=D_crbn8sgpgC&pg=PA106-IA1",
+      "sha256": "1ddfad213c3bc2194aa1eecff2a44e1b53815a70adef8fe90bca67ddcd80425a",
+      "locus": "Page image PA106-IA1"
+    },
+    {
+      "url": "https://books.google.com/books?id=D_crbn8sgpgC&pg=PA112",
+      "sha256": "62fde129f1a25ef3656d466a690e69120e5e47b7c2903900ac5bb879723113b6",
+      "locus": "Page image PA112"
+    },
+    {
+      "url": "https://books.google.com/books?id=D_crbn8sgpgC&pg=PA112-IA1",
+      "sha256": "587437a4497049ea84dd86702c8e22a0cd2d307a315447794289ebbd3ee9bf9d",
+      "locus": "Page image PA112-IA1"
+    },
+    {
+      "url": "https://books.google.com/books?id=D_crbn8sgpgC&pg=PA113",
+      "sha256": "b018e96eabe883d601b0b0021a6f69a18cad35b18c4a40974faceae06d4d4287",
+      "locus": "Page image PA113"
+    },
+    {
+      "url": "https://books.google.com/books?id=D_crbn8sgpgC&pg=PA113-IA1",
+      "sha256": "f2d0d915055ba9402b7797e6dce0c5664b584801a9d6bec34e20e0e8b40576ae",
+      "locus": "Page image PA113-IA1"
+    },
+    {
+      "url": "https://books.google.com/books?id=D_crbn8sgpgC&pg=PA115",
+      "sha256": "5b997158ee6494d2fcb23e5c8562c94a29266a5c2aed798a4a64071cc84c0276",
+      "locus": "Page image PA115"
+    },
+    {
+      "url": "https://books.google.com/books?id=D_crbn8sgpgC&pg=PA115-IA1",
+      "sha256": "197ceb16b6d557a3469c92cacef5c5edd048a6fc76807ca95fe8c71f550837c8",
+      "locus": "Page image PA115-IA1"
+    },
+    {
+      "url": "https://books.google.com/books?id=D_crbn8sgpgC&pg=PA116",
+      "sha256": "0c3ead02a51e541c23ee6e051936b0f4ddd47373060a2d1c1b39108805e7bc38",
+      "locus": "Page image PA116"
+    },
+    {
+      "url": "https://books.google.com/books?id=D_crbn8sgpgC&pg=PA206",
+      "sha256": "9cfa34b1157c8b8393cddfff8d76f3c0a3a13f0896aa0564d8219751fef07f00",
+      "locus": "Page image PA206"
+    },
+    {
+      "url": "https://books.google.com/books?id=D_crbn8sgpgC&pg=PA206-IA1",
+      "sha256": "8a4bd0cb4d4ba4ac77347bde9f0b53f5b24f67b6f071be3d736d6d8316d71973",
+      "locus": "Page image PA206-IA1"
+    },
+    {
+      "url": "https://books.google.com/books?id=D_crbn8sgpgC&pg=PT1",
+      "sha256": "102ba458e78311e376acee4842b353e1ac3850483d527e3e3fc309480426a4e3",
+      "locus": "Page image PT1"
+    },
+    {
+      "url": "https://books.google.com/books?id=BZIjGYEhNEUC&pg=PP9",
+      "sha256": "214e5cdb40292f6d161cb71c15807ef40a9bb49a5356594bdc931a9af11d96ef",
+      "locus": "Page image PP9"
+    },
+    {
+      "url": "https://books.google.com/books?id=BZIjGYEhNEUC&pg=PP285",
+      "sha256": "c13b332c783bbf0751220c04d90e5b94ef5faab8e760d4da073e0395235da699",
+      "locus": "Page image PP285"
+    },
+    {
+      "url": "https://books.google.com/books?id=BZIjGYEhNEUC&pg=PP286",
+      "sha256": "b0ff52c70d97b65b1e43270d9e86c39c1918468eba81efbcd9ca1b427fc780d5",
+      "locus": "Page image PP286"
+    },
+    {
+      "url": "https://books.google.com/books?id=BZIjGYEhNEUC&pg=PP287",
+      "sha256": "36089bf69dde5e27bdb7faabece503edb2233c74b3c630377b1ebc93b07f3062",
+      "locus": "Page image PP287"
+    },
+    {
+      "url": "https://books.google.com/books?id=BZIjGYEhNEUC&pg=PP297",
+      "sha256": "f20a289ea61e0a7a4185e22241f8dc5223bd9e9e5ca51675c1e1d813840ee576",
+      "locus": "Page image PP297"
+    },
+    {
+      "url": "https://books.google.com/books?id=BZIjGYEhNEUC&pg=PP298",
+      "sha256": "545aaf796a216079d1098ddf15f7337013214b2777985ece58355ba5a48971bc",
+      "locus": "Page image PP298"
+    },
+    {
+      "url": "https://books.google.com/books?id=BZIjGYEhNEUC&pg=PP299",
+      "sha256": "c95ebc0c1063f3f84b141b0bad8c39c35d99d9f5f2e46ce8d8c471fa4abca1c0",
+      "locus": "Page image PP299"
+    },
+    {
+      "url": "https://books.google.com/books?id=BZIjGYEhNEUC&pg=PP300",
+      "sha256": "a5541354f62aac389f0049bda7af85c524d2bb5c9372e73e1b7b66da715c518e",
+      "locus": "Page image PP300"
+    },
+    {
+      "url": "https://books.google.com/books?id=BZIjGYEhNEUC&pg=PP528",
+      "sha256": "a5f1a8d099d45d9559af508ecf047b2a702f2abe8220be02c34df1bc12ab9fac",
+      "locus": "Page image PP528"
+    },
+    {
+      "url": "https://books.google.com/books?id=hXS-6BIxyw0C&pg=PP11",
+      "sha256": "72515d5986adb4fd930e0d1eae6b9338dafab311eb5f268b8b040914f584dddb",
+      "locus": "Page image PP11"
+    },
+    {
+      "url": "https://books.google.com/books?id=hXS-6BIxyw0C&pg=PP13",
+      "sha256": "6aad7a5552ac32209a327e3f38ff7ff44a96cfcc2cba3c5fdf0a0296700c81d1",
+      "locus": "Page image PP13"
+    },
+    {
+      "url": "https://books.google.com/books?id=hXS-6BIxyw0C&pg=PP14",
+      "sha256": "fc49df50a148b06c3d940cbcedf835c3c28eeb7916f820090e77886b15257f18",
+      "locus": "Page image PP14"
+    },
+    {
+      "url": "https://books.google.com/books?id=hXS-6BIxyw0C&pg=PP15",
+      "sha256": "12f18ffbdb1e52faea366ba9ad321810c976a409b5755cc52be074c3c2d3a6d9",
+      "locus": "Page image PP15"
+    },
+    {
+      "url": "https://books.google.com/books?id=hXS-6BIxyw0C&pg=PP16",
+      "sha256": "7faa4277b5ba6949d3408e425b239ebab6a45fe7de72c5be23b21ad8e1c51190",
+      "locus": "Page image PP16"
+    },
+    {
+      "url": "https://books.google.com/books?id=hXS-6BIxyw0C&pg=PP17",
+      "sha256": "21082476febf3b6ca860f22ff30ccb7ad93566ecfce7bc36a6c7231b2933a93c",
+      "locus": "Page image PP17"
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__33_B_000022_2Y1YFN1-cs/IMG00000156/full/850,/0/default.jpg",
+      "sha256": "2089267043de1cb9d2f5a93196ee856d2595066492a79e85a01e2edfba8217eb",
+      "locus": "Prague NK 33 B 22, image 156"
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__33_B_000022_2Y1YFN1-cs/IMG00000163/full/850,/0/default.jpg",
+      "sha256": "2938681b31e9dea3ae6c9d4bf3a826d6379141ba648fd345b3c5f18666df870d",
+      "locus": "Prague NK 33 B 22, image 163"
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__33_B_000022_2Y1YFN1-cs/IMG00000164/full/850,/0/default.jpg",
+      "sha256": "69f48611fec0d9762797aa74b0aa340fd4d9a2379337520d6887973133c88004",
+      "locus": "Prague NK 33 B 22, image 164"
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__33_B_000022_2Y1YFN1-cs/IMG00000165/full/850,/0/default.jpg",
+      "sha256": "9a74ee66a405f32cf30114beeb0adf17be378f680f05fac13f6bd43203befc54",
+      "locus": "Prague NK 33 B 22, image 165"
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__33_B_000022_2Y1YFN1-cs/IMG00000166/full/850,/0/default.jpg",
+      "sha256": "c7361e69ed0faf71f50969faa9b4318d079e0410b1bf2e45f55c6e4f5a6879bf",
+      "locus": "Prague NK 33 B 22, image 166"
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__33_B_000022_2Y1YFN1-cs/IMG00000168/full/850,/0/default.jpg",
+      "sha256": "2aa482e0fc58d90fa301bd14a881b7a052525949f16684099d1b569fa1622681",
+      "locus": "Prague NK 33 B 22, image 168"
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__33_B_000022_2Y1YFN1-cs/IMG00000169/full/850,/0/default.jpg",
+      "sha256": "d10e2fd909334197b8a9b08112ffcb27396663b8df853dadc298bb8bfd74d741",
+      "locus": "Prague NK 33 B 22, image 169"
+    },
+    {
+      "url": "https://donum.uliege.be/public/bitstream/15/76/71/33254/pg-291.pdf",
+      "sha256": "3981905a5fdaa8c99d1f32c54aae7b436a9749bcf60b5feceb8876164324f99d",
+      "locus": "Liège XV.A44, image 291"
+    },
+    {
+      "url": "https://donum.uliege.be/public/bitstream/15/76/71/33254/pg-292.pdf",
+      "sha256": "eabb3e0d0be8e5c9d61c2e6c50f15f7b12505300c13a36f4abe807e7ba7bebc7",
+      "locus": "Liège XV.A44, image 292"
+    },
+    {
+      "url": "https://donum.uliege.be/public/bitstream/15/76/71/33254/pg-301.pdf",
+      "sha256": "4972e658158feb049cceddce9013083c9eaaabc5feb34d0602c1110e8007770b",
+      "locus": "Liège XV.A44, image 301"
+    },
+    {
+      "url": "https://donum.uliege.be/public/bitstream/15/76/71/33254/pg-302.pdf",
+      "sha256": "332eb155759716ce8e4da98cb2833f5f6eb872229bc33a4855d94c4603db14b9",
+      "locus": "Liège XV.A44, image 302"
+    },
+    {
+      "url": "https://donum.uliege.be/public/bitstream/15/76/71/33254/pg-308.pdf",
+      "sha256": "d2e4798cbc275c6d600e592e86efa2130db3380df24601e72293bcef45143569",
+      "locus": "Liège XV.A44, image 308"
+    },
+    {
+      "url": "https://donum.uliege.be/public/bitstream/15/76/71/33254/pg-309.pdf",
+      "sha256": "7ffdc21cfa195a8d44b9b540793fc8b73e0a7b59607fdc5cf5ab2337ba04ef13",
+      "locus": "Liège XV.A44, image 309"
+    },
+    {
+      "url": "https://donum.uliege.be/public/bitstream/15/76/71/33254/pg-310.pdf",
+      "sha256": "1ed18a45b0d4b76925b0aba268a94a2ca2198675bb4fd1683758169a082f93ee",
+      "locus": "Liège XV.A44, image 310"
+    },
+    {
+      "url": "https://donum.uliege.be/public/bitstream/15/76/71/33254/pg-311.pdf",
+      "sha256": "b6423fd3282ec0a67a01fa8cb9d48a7886f41851b544d448076983b9eb4a878b",
+      "locus": "Liège XV.A44, image 311"
+    },
+    {
+      "url": "https://donum.uliege.be/public/bitstream/15/76/71/33254/pg-325.pdf",
+      "sha256": "311d7b94f4dbd3052e41b24d58ca0070d5f7855de237623402a0b691d4706433",
+      "locus": "Liège XV.A44, image 325"
+    },
+    {
+      "url": "https://donum.uliege.be/public/bitstream/15/76/71/33254/pg-326.pdf",
+      "sha256": "08cfff82463b21ab676f47c6193bad166274c86ed6c653e60b7607c860c6835e",
+      "locus": "Liège XV.A44, image 326"
+    },
+    {
+      "url": "https://donum.uliege.be/public/bitstream/15/76/71/33254/pg-327.pdf",
+      "sha256": "aea795c264e3fb7f71e69a7529db45f196f7d7e3f80928347acc04bec81d4ec3",
+      "locus": "Liège XV.A44, image 327"
+    },
+    {
+      "url": "https://donum.uliege.be/public/bitstream/15/76/71/33254/pg-328.pdf",
+      "sha256": "804fe9c811fc89f7c7c913e14a49e7cb7d67ec85d26daba5da29ee7e291aafeb",
+      "locus": "Liège XV.A44, image 328"
+    },
+    {
+      "url": "https://donum.uliege.be/public/bitstream/15/76/71/33254/pg-329.pdf",
+      "sha256": "4269c344ffc260a459e92764f866ba02ba36e7373ac0a589c1025967173d4580",
+      "locus": "Liège XV.A44, image 329"
+    },
+    {
+      "url": "https://donum.uliege.be/public/bitstream/15/76/71/33254/pg-330.pdf",
+      "sha256": "6f152b83ab6cd56c1fd133c4a26c0164a9cc5eadc9a396d0bdfc519744ce034e",
+      "locus": "Liège XV.A44, image 330"
+    },
+    {
+      "url": "https://donum.uliege.be/public/bitstream/15/76/71/33254/pg-566.pdf",
+      "sha256": "d3a57bd3ebbbb409dcdf3cbe33e3ee546df629cf861c8a9874b91606a91b50ef",
+      "locus": "Liège XV.A44, image 566"
+    },
+    {
+      "url": "https://donum.uliege.be/handle/2268.1/6923",
+      "sha256": "896c8416922c856e2e3a412770958aac0bf38a2aa7d4b858a577e1de6700e56b",
+      "locus": "Physical description of XV.A44 and inserted manuscript"
+    },
+    {
+      "url": "https://www.bookilluminators.nl/wp-content/uploads/2021/03/Tours_1500_Capitale_des_Arts_cat_dexp_Mu-1.pdf",
+      "sha256": "c35357814673a6685872c530ac07a9d5763a3cea3f690dc0858fca74c5bee1b4",
+      "locus": "Read catalogue entry 89 on printed p. 331 (PDF 330), including the description of the colophon and later repairs."
+    },
+    {
+      "url": "https://www.vendomois.fr/societeArcheologique/ressources/bulletins/Bulletin2006.pdf",
+      "sha256": "54843ced87b58a982b727ff351fe78e92948db8fbd44a1ae0b273e9cadb61e76",
+      "locus": "Read p. 94, right column, distinguishing two works printed by Jehan Rousset and describing the letter at the close of the missal."
+    },
+    {
+      "url": "https://bibliotheque.diocese-quimper.fr/files/original/24f34c4290f0829d55086bd0531ea470.pdf",
+      "sha256": "7e6b3c2c787a8affb6e4257ee000fc2ba235099ccdbb443ad946a5bc84c668ac",
+      "locus": "Read the facing pages in the diocesan scan, PDF 133, 139–142 and 289. The final leaf is on the left of spread 289. The viewer and the USUARIUM index count different units."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/5831/view",
+      "sha256": "4915f09cb59e61b97e4a6fe2741c83faf94c513bfff33ca4ab074fe1fae894ea",
+      "locus": "Read the bibliographical record and public index of the prayer sections before and after Mass and the Canon."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/5834/view",
+      "sha256": "2b80a11356c3c8815bfbd108275598b41d11223c32cf0f5238c0e5029af30c05",
+      "locus": "Read the record of the abbey, date, shelfmark and bibliographical identifiers."
+    }
+  ],
+  "index_scope": "These are positions in the public USUARIUM indexes, with reported folios in parentheses. They are aids to finding the Ordinary and Canon. They establish neither the wording nor actual use.",
+  "catalogue_locations": {
+    "french-dioceses-a-batch4:elne-sequence": [
+      {
+        "usuarium": "3043",
+        "catalogued_date": "1506",
+        "positions": [
+          "Mass ordinary 363",
+          "Canon of the Mass 375"
+        ]
+      },
+      {
+        "usuarium": "7139",
+        "catalogued_date": "1511",
+        "positions": [
+          "Mass ordinary 434",
+          "Canon of the Mass 458"
+        ]
+      }
+    ],
+    "french-dioceses-a-batch4:bazas-sequence": [
+      {
+        "usuarium": "201",
+        "catalogued_date": "1503",
+        "positions": [
+          "Mass ordinary 208 (94r)",
+          "Mass ordinary 210 (95r)",
+          "Canon of the Mass 230 (102r)",
+          "Mass ordinary 234 (103r)",
+          "colophon 383 (24v)"
+        ]
+      }
+    ],
+    "french-dioceses-a-batch4:beziers-sequence": [
+      {
+        "usuarium": "5811",
+        "catalogued_date": "1535",
+        "positions": [
+          "Mass ordinary 326",
+          "Canon of the Mass 354",
+          "colophon 584"
+        ]
+      }
+    ],
+    "french-dioceses-a-batch4:bordeaux-sequence": [
+      {
+        "usuarium": "5812",
+        "catalogued_date": "1543",
+        "positions": [
+          "Mass ordinary 23",
+          "Canon of the Mass 238",
+          "Mass ordinary 462"
+        ]
+      }
+    ],
+    "french-dioceses-b-batch4:vannes-gaps": [
+      {
+        "usuarium": "860",
+        "catalogued_date": "1535",
+        "positions": [
+          "decree 11 (1r)",
+          "Mass ordinary 240 (114v)",
+          "Canon of the Mass 249"
+        ]
+      }
+    ],
+    "french-dioceses-b-batch4:saint-pol-de-leon-gaps": [
+      {
+        "usuarium": "6499",
+        "catalogued_date": "1526",
+        "positions": [
+          "Mass ordinary 265",
+          "Canon of the Mass 276",
+          "colophon 576"
+        ]
+      }
+    ],
+    "french-dioceses-b-batch4:therouanne-gaps": [
+      {
+        "usuarium": "87",
+        "catalogued_date": "1491",
+        "positions": [
+          "Mass ordinary 21",
+          "Mass ordinary 289 (135r)",
+          "Canon of the Mass 299"
+        ]
+      }
+    ],
+    "french-dioceses-b-batch4:mende-gaps": [
+      {
+        "usuarium": "749",
+        "catalogued_date": "1530",
+        "positions": [
+          "Mass ordinary 334",
+          "Canon of the Mass 356",
+          "colophon 618"
+        ]
+      }
+    ],
+    "french-local-round2-rouen:sequence-gap": [
+      {
+        "usuarium": "81",
+        "catalogued_date": "1495",
+        "positions": [
+          "Mass ordinary 22",
+          "Mass ordinary 179",
+          "Canon of the Mass 191",
+          "colophon 437"
+        ]
+      },
+      {
+        "usuarium": "2632",
+        "catalogued_date": "1350-1400",
+        "positions": [
+          "Mass ordinary 198 (97v)",
+          "Canon of the Mass 199 (98r)"
+        ]
+      },
+      {
+        "usuarium": "2651",
+        "catalogued_date": "1231-1245",
+        "positions": [
+          "Mass ordinary 294 (148r)",
+          "Canon of the Mass 319 (160v)",
+          "Mass ordinary 731 (366r)"
+        ]
+      },
+      {
+        "usuarium": "2654",
+        "catalogued_date": "1326 (about)",
+        "positions": [
+          "Mass ordinary 36 (13v)",
+          "Canon of the Mass 53",
+          "colophon 83"
+        ]
+      },
+      {
+        "usuarium": "3292",
+        "catalogued_date": "1450-1475",
+        "positions": [
+          "Mass ordinary 254 (126v)",
+          "Canon of the Mass 270 (133v)"
+        ]
+      }
+    ],
+    "french-local-round2-langres:sequence-gap": [
+      {
+        "usuarium": "318",
+        "catalogued_date": "1520",
+        "positions": [
+          "Mass ordinary 23",
+          "Mass ordinary 356 (159v)",
+          "Canon of the Mass 363",
+          "colophon 618 (46v)"
+        ]
+      },
+      {
+        "usuarium": "2591",
+        "catalogued_date": "1200-1500",
+        "positions": [
+          "Mass ordinary 28",
+          "Mass ordinary 37",
+          "Mass ordinary 143 (64r)",
+          "Canon of the Mass 149 (67r)"
+        ]
+      }
+    ],
+    "french-local-round2-uzes:sequence-gap": [
+      {
+        "usuarium": "663",
+        "catalogued_date": "1495",
+        "positions": [
+          "Mass ordinary 160 (72v)",
+          "Canon of the Mass 165 (72r)",
+          "colophon 396",
+          "Mass ordinary 470"
+        ]
+      }
+    ],
+    "french-local-round2-bourges:sequence-gap": [
+      {
+        "usuarium": "74",
+        "catalogued_date": "1547",
+        "positions": [
+          "Mass ordinary 34",
+          "Mass ordinary 313 (136r)",
+          "Canon of the Mass 331"
+        ]
+      }
+    ],
+    "french-local-round2-cambrai:sequence-gap": [
+      {
+        "usuarium": "88",
+        "catalogued_date": "1507",
+        "positions": [
+          "Mass ordinary 285 (131r)",
+          "Canon of the Mass 297 (137r)",
+          "colophon 528 (36v)"
+        ]
+      },
+      {
+        "usuarium": "2221",
+        "catalogued_date": "1241",
+        "positions": [
+          "Canon of the Mass 235 (101r)"
+        ]
+      },
+      {
+        "usuarium": "3288",
+        "catalogued_date": "1300-1325",
+        "positions": [
+          "Canon of the Mass 361 (174r)",
+          "Mass ordinary 369 (178r)",
+          "Mass ordinary 509 (248v)"
+        ]
+      }
+    ],
+    "french-local-round2-chartres:sequence-gap": [
+      {
+        "usuarium": "233",
+        "catalogued_date": "1490",
+        "positions": [
+          "Canon of the Mass 175",
+          "Mass ordinary 373 (13r)",
+          "colophon 411"
+        ]
+      },
+      {
+        "usuarium": "3287",
+        "catalogued_date": "1275-1300",
+        "positions": [
+          "Mass ordinary 332",
+          "Canon of the Mass 351",
+          "Mass ordinary 654"
+        ]
+      }
+    ],
+    "french-local-round2-laon:sequence-gap": [
+      {
+        "usuarium": "320",
+        "catalogued_date": "1491",
+        "positions": [
+          "decree 6",
+          "Mass ordinary 152",
+          "Canon of the Mass 156",
+          "colophon 256 (222v)"
+        ]
+      }
+    ],
+    "french-local-round2-reims:sequence-gap": [
+      {
+        "usuarium": "111",
+        "catalogued_date": "1505",
+        "positions": [
+          "decree 19",
+          "Mass ordinary 215 (98r)",
+          "Canon of the Mass 223 (102r)",
+          "colophon 436"
+        ]
+      },
+      {
+        "usuarium": "2575",
+        "catalogued_date": "1100-1500",
+        "positions": [
+          "Mass ordinary 21",
+          "Mass ordinary 258",
+          "Canon of the Mass 260"
+        ]
+      },
+      {
+        "usuarium": "2576",
+        "catalogued_date": "1200-1500",
+        "positions": [
+          "Mass ordinary 7",
+          "Mass ordinary 143",
+          "Mass ordinary 149",
+          "Canon of the Mass 152"
+        ]
+      },
+      {
+        "usuarium": "2581",
+        "catalogued_date": "1300-1400",
+        "positions": [
+          "Mass ordinary 323",
+          "Canon of the Mass 328",
+          "Mass ordinary 336",
+          "Mass ordinary 524",
+          "Mass ordinary 557"
+        ]
+      }
+    ],
+    "french-local-round2-sens:sequence-gap": [
+      {
+        "usuarium": "583",
+        "catalogued_date": "1400-1500",
+        "positions": [
+          "Mass ordinary 203 (93r)",
+          "Canon of the Mass 223 (103r)"
+        ]
+      },
+      {
+        "usuarium": "584",
+        "catalogued_date": "1400-1500",
+        "positions": [
+          "Mass ordinary 265 (122r)",
+          "Canon of the Mass 280"
+        ]
+      },
+      {
+        "usuarium": "821",
+        "catalogued_date": "1575",
+        "positions": [
+          "decree 10",
+          "Mass ordinary 470 (213v)",
+          "Canon of the Mass 495 (226r)"
+        ]
+      },
+      {
+        "usuarium": "1196",
+        "catalogued_date": "1506",
+        "positions": [
+          "Mass ordinary 288 (132v)",
+          "Canon of the Mass 303 (140r)"
+        ]
+      },
+      {
+        "usuarium": "2555",
+        "catalogued_date": "1223-1500",
+        "positions": [
+          "Mass ordinary 24 (9r)",
+          "Canon of the Mass 120 (57r)",
+          "Mass ordinary 129 (61v)"
+        ]
+      },
+      {
+        "usuarium": "2671",
+        "catalogued_date": "1220 (before)",
+        "positions": [
+          "Mass ordinary 147",
+          "Mass ordinary 166 (161)",
+          "Canon of the Mass 168 (163)"
+        ]
+      },
+      {
+        "usuarium": "2672",
+        "catalogued_date": "1200-1250",
+        "positions": [
+          "Mass ordinary 235 (229)",
+          "Canon of the Mass 238 (232)",
+          "Mass ordinary 241 (235)"
+        ]
+      },
+      {
+        "usuarium": "4998",
+        "catalogued_date": "1200-1400",
+        "positions": [
+          "Mass ordinary 159 (78r)"
+        ]
+      }
+    ],
+    "french-local-round2:monastic-house-prints-remaining": [
+      {
+        "usuarium": "8264",
+        "catalogued_date": "1513",
+        "positions": [
+          "Canon of the Mass 309",
+          "Mass ordinary 468",
+          "colophon 474"
+        ]
+      }
+    ]
+  }
+}

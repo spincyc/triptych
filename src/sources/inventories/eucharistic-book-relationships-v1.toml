@@ -70,6 +70,14 @@ family = "West Syriac/Maronite"
 basis = "The cited account explicitly names this textual context."
 limitations = "Contextual entity only: no exact donor or receiving edition and no introduction date are inferred."
 
+[[sources]]
+id = "dc-bsb-geez-1548"
+title = "Missale in the Ge’ez New Testament, Rome 1548, Munich BSB bsb10199036"
+url = "https://www.digitale-sammlungen.de/de/view/bsb10199036?page=358"
+inspection_status = "inspected"
+inspection = "The Creed at f. 163v, right column, lines 1–3, read in the page image. See also alexandrian-stages-bsb1548."
+checked_on = "2026-12-26"
+
 [[relationships]]
 id = "roman-institution-to-maronite-first-print"
 kind = "borrowing"
@@ -7026,9 +7034,10 @@ from = "eucharistic-books:entity:dc-roman-creed"
 to = "eastern:geez-1548-rome-tasfa-seyon"
 certainty = "sourced"
 scope = "The word filioque in the Creed."
-basis = "Brightman reports that the text was latinised so far that the filioque was inserted."
-limitations = "Brightman’s report; the 1548 page was not opened."
+basis = "The Ge’ez Creed printed in Rome gives procession from the Father and the Son. Brightman attributes the addition to Latin influence."
+limitations = "The print establishes the reading. The direction of borrowing rests on Brightman. The print alone cannot identify a particular Latin model, date first use or show later reception."
 evidence = [
+  { source_id = "dc-bsb-geez-1548", locus = "Image 358, f. 163v, right column, lines 1–3" },
   { source_id = "dc-brightman-1896", locus = "p. lxxii" },
 ]
 comparison_ids = []

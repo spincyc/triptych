@@ -459,10 +459,10 @@
       "title": "Munich copy of the Teutonic Missal of about 1499: page images",
       "url": "https://www.digitale-sammlungen.de/en/view/bsb00032846",
       "kind": "primary-book",
-      "inspection": "Images 302–305 and 308 were read on the page (leaves CXXXIV–CXXXV and CXL).",
-      "checked_on": "2026-12-23",
+      "inspection": "Images 302–308 were read. The sequence jumps directly from fol. CXXXVI verso on image 307 to fol. CXL recto on image 308.",
+      "checked_on": "2026-12-26",
       "status": "inspected",
-      "limitations": "One copy. The leaves with the Canon and the Communion were not found in it. The year is that of the library catalogue."
+      "limitations": "The digital sequence has a gap in foliation. Proper prayers of the Canon survive before the break. The continuous Canon and Communion prayers still require another witness or misplaced leaves."
     },
     {
       "id": "orders-two-2026-12:legg-tracts-dominican",
@@ -493,6 +493,16 @@
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "The editor gives them to Master Beltramus II, who led the order from 1309 to 1317."
+    },
+    {
+      "id": "orders-two-2026-12:benedict12-summi-magistri",
+      "title": "Benedict XII, Summi Magistri dignatio, Bullarium Romanum, Turin edition, IV, no. VI, pp. 347–387",
+      "url": "https://archive.org/download/bullarumdiplomat04cath/bullarumdiplomat04cath.pdf",
+      "kind": "primary-act",
+      "inspection": "Read the title of the constitution, chapter list and opening on pp. 347–348 (PDF 355–356), chapter XXVII on p. 382 (PDF 390) and the dating clause on p. 387 (PDF 395).",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The printed edition gives the wording and date of the act. Local observance and the date when individual houses received it remain separate questions."
     }
   ],
   "stages": [
@@ -697,10 +707,10 @@
       "id": "orders-two-2026-12:benedict12-priests",
       "tradition_id": "benedictine-monastic",
       "label": "Pope Benedict XII on how often monks say Mass",
-      "date_label": "between 1334 and 1342",
-      "start_year": 1334,
-      "end_year": 1342,
-      "date_kind": "effective",
+      "date_label": "20 June 1336, Avignon",
+      "start_year": 1336,
+      "end_year": 1336,
+      "date_kind": "attestation",
       "status": "documented",
       "scope": "How often priests among the monks should say Mass.",
       "components": [
@@ -708,22 +718,27 @@
         "rubrics"
       ],
       "witness_ids": [],
-      "witness_label": "Constitution of Benedict XII, chapter 17, quoted by Martène",
-      "summary": "The pope wants monks who are priests to say Mass two or three times a week.",
+      "witness_label": "Benedict XII, Summi Magistri dignatio, chapter XXVII",
+      "summary": "Benedict XII urges Benedictine priests living in conventual houses to celebrate Mass twice or three times a week. Those in nonconventual houses, at school or elsewhere should celebrate at least weekly. On solemn feasts the superior is to celebrate the principal conventual Mass. Other monks are to receive Communion monthly, with provision for an authorized exception. More frequent local observances remain in force.",
       "text_coverage": "not-transcribed",
       "evidence": [
+        {
+          "source_id": "orders-two-2026-12:benedict12-summi-magistri",
+          "locus": "Bullarium Romanum IV, pp. 347–348 and 387 (PDF 355–356 and 395), heading, opening and closing date",
+          "claim": "The edition identifies the Benedictine reform, opens with Summi Magistri dignatio and gives Avignon, 20 June 1336."
+        },
+        {
+          "source_id": "orders-two-2026-12:benedict12-summi-magistri",
+          "locus": "Bullarium Romanum IV, no. VI, chapter XXVII, p. 382 (PDF 390), both columns",
+          "claim": "The chapter distinguishes priests living in community from those elsewhere. It provides for monthly Communion for other monks and preserves more frequent local observances."
+        },
         {
           "source_id": "orders-two-2026-12:martene-1690-book",
           "locus": "book II, chapter 6, pp. 204–206",
           "claim": "Quotes the constitution and other rules of 1303 to 1629."
-        },
-        {
-          "source_id": "orders-two-2026-12:ce-benedict12",
-          "locus": "introduction and last paragraphs",
-          "claim": "Benedict XII was pope from December 1334 to April 1342 and reformed the monasteries."
         }
       ],
-      "limitations": "The papal text was not opened, and the exact year was not found in a source opened here.",
+      "limitations": "The date is that of the constitution. It does not establish when any particular community put the provisions into practice.",
       "reception": "English and French chapters repeated it, says Martène."
     },
     {
@@ -2261,8 +2276,8 @@
       "to_stage": "orders-two-2026-12:benedict12-priests",
       "kind": "witness-succession",
       "status": "documented",
-      "evidence_level": "scholarly-description",
-      "summary": "A pope says how often monks who are priests should say Mass.",
+      "evidence_level": "primary-description",
+      "summary": "Peter’s statute regulates the time of private Mass in relation to high Mass. In 1336 Benedict XII sets different weekly expectations according to where Benedictine priests live.",
       "components": [
         "rubrics"
       ],
@@ -2270,9 +2285,9 @@
         {
           "component": "rubrics",
           "before": "Priests say their own Masses, but not during the high Mass.",
-          "after": "Monks who are priests should say Mass two or three times a week, in small houses or at the schools once a week.",
+          "after": "Benedict XII urges priests in conventual houses to celebrate twice or three times a week, those elsewhere at least once a week. More frequent local customs remain in force.",
           "locus_before": "Statute VI, col. 1027",
-          "locus_after": "Martène, pp. 204–206",
+          "locus_after": "Bullarium Romanum IV, no. VI, chapter XXVII, p. 382 (PDF 390), both columns",
           "evidence": [
             {
               "source_id": "orders-two-2026-12:peter-statutes-book",
@@ -2283,6 +2298,11 @@
               "source_id": "orders-two-2026-12:martene-1690-book",
               "locus": "book II, chapter 6, pp. 204–206",
               "claim": "Quotes the pope, and rules of single houses that ask for one or two Masses a month."
+            },
+            {
+              "source_id": "orders-two-2026-12:benedict12-summi-magistri",
+              "locus": "Bullarium Romanum IV, no. VI, chapter XXVII, p. 382 (PDF 390), both columns",
+              "claim": "The chapter distinguishes priests living in community from those elsewhere. It provides for monthly Communion for other monks and preserves more frequent local observances."
             }
           ]
         }
@@ -2297,9 +2317,14 @@
           "source_id": "orders-two-2026-12:martene-1690-book",
           "locus": "book II, chapter 6, pp. 204–206",
           "claim": "Quotes the pope, and rules of single houses that ask for one or two Masses a month."
+        },
+        {
+          "source_id": "orders-two-2026-12:benedict12-summi-magistri",
+          "locus": "Bullarium Romanum IV, no. VI, chapter XXVII, p. 382 (PDF 390), both columns",
+          "claim": "The chapter distinguishes priests living in community from those elsewhere. It provides for monthly Communion for other monks and preserves more frequent local observances."
         }
       ],
-      "limitations": "The two do not come from one another. They are set side by side because they follow in time. The papal text is read in a quotation.",
+      "limitations": "The two rules concern related questions. Their chronological order alone cannot establish textual dependence or a change in the practice of any one house.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,
@@ -5158,9 +5183,19 @@
           "source_id": "orders-two-2026-12:teutonic-1499-pages",
           "locus": "leaf CXXXIV, scan image 303",
           "claim": "Prints the added words."
+        },
+        {
+          "source_id": "orders-two-2026-12:teutonic-1499-pages",
+          "locus": "BSB bsb00032846, image 306, fol. CXXXVI recto, both columns",
+          "claim": "The Easter Hanc igitur mentions those reborn of water and the Holy Spirit. Ascension has its own Communicantes. At Pentecost the Communicantes recalls the tongues of fire and the Hanc igitur again mentions the newly baptized."
+        },
+        {
+          "source_id": "orders-two-2026-12:teutonic-1499-pages",
+          "locus": "BSB bsb00032846, images 307–308, fols. CXXXVI verso and CXL recto",
+          "claim": "The daily Preface and the Sanctus with Benedictus precede the break in foliation. The sequence resumes with the Common of Saints, at the vigil of an apostle."
         }
       ],
-      "limitations": "The Missal of about 1499 is compared with a Dominican text of about 1260. The leaves with the Canon were not found.",
+      "limitations": "The Dominican comparison concerns the offering. Proper prayers within the Teutonic Canon survive on fol. CXXXVI. The gap after that leaf prevents a continuous comparison through Communion in this sequence.",
       "comparison_ids": [],
       "historical_parentage": "attributed",
       "git_ancestry": false,
@@ -5458,17 +5493,9 @@
       "id": "orders-two-2026-12:gap-bursfelde-1498",
       "tradition_id": "bursfelde-observance",
       "period": "1481–1518",
-      "missing": "The Order of Mass in the Bursfelde Missal of 1498, and the rule book of the group, from which Martène quotes.",
-      "next_source": "Bavarian State Library, bsb00030079; the Ordinarius of Bursfelde.",
-      "consequence": "That the books of 1481 and 1518 share their words is certain. Which group of monasteries made the text is not known."
-    },
-    {
-      "id": "orders-two-2026-12:gap-benedict12-text",
-      "tradition_id": "benedictine-monastic",
-      "period": "1334–1342",
-      "missing": "The text of Benedict XII’s constitution for the monks and its exact date.",
-      "next_source": "A bullarium of the fourteenth century.",
-      "consequence": "The rule is known here through Martène."
+      "missing": "The Bursfelde Ordinarius quoted by Martène and the remaining portions of the 1498 Ordinary, particularly the full offertory and Canon.",
+      "next_source": "The Bursfelde Ordinarius and the intervening leaves of bsb00030079 between images 308 and 340.",
+      "consequence": "The selected prayers at the cup, confession, Communion and dismissal now agree across 1481, 1498 and 1518. Their origin within a particular monastic congregation remains uncertain."
     },
     {
       "id": "orders-two-2026-12:gap-gilbertine-date",
@@ -5522,9 +5549,9 @@
       "id": "orders-two-2026-12:gap-teutonic-canon",
       "tradition_id": "teutonic",
       "period": "1244–1499",
-      "missing": "The Canon and the Communion prayers in the Missal of about 1499, and an older manuscript Missal of the Order.",
-      "next_source": "The Munich copy, bsb00032846; the manuscripts of the Order at Vienna and in Poland.",
-      "consequence": "How much of the Dominican Mass the Order kept can be shown for the offering only."
+      "missing": "The continuous text of the Canon and the Communion prayers of the printing of about 1499 and an earlier manuscript Missal of the Order.",
+      "next_source": "Another copy of GW M24184, especially fols. CXXXVII–CXXXIX and any unnumbered Canon leaves. Check for displaced leaves in bsb00032846 and compare the Order’s manuscripts in Vienna and Poland.",
+      "consequence": "The proper Canon prayers on fol. CXXXVI survive. Images 307–308 pass straight to fol. CXL, so this sequence cannot establish what the Order retained at the consecration or Communion."
     },
     {
       "id": "orders-two-2026-12:gap-knights-dates",

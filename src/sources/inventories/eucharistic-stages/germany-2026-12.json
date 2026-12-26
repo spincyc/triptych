@@ -312,6 +312,26 @@
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "A list of decrees; the decree itself is not printed there."
+    },
+    {
+      "id": "germany-2026-12:notitiae-1965-summary",
+      "title": "Consilium, Summarium decretorum, Notitiae 1 (1965), nos. 1–4",
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1960/notitiae-01-%281965%29/Notitiae-001-004-1965.pdf",
+      "kind": "official-retrospective",
+      "inspection": "Page images of the preliminary notes and model decree on pp. 7 and 9 and the Germany entry on pp. 16–17.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The official summary groups confirmations by country. The model lists the parts allowed at Mass with a congregation. Dates of first local use require separate evidence."
+    },
+    {
+      "id": "germany-2026-12:mdz-augsburg-1489-prayers",
+      "title": "Missale Augustanum, Dillingen, Johann Sensenschmidt, 1489 (BSB bsb00030055)",
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb00030055?page=16",
+      "kind": "primary-book",
+      "inspection": "MDZ catalogue details and images 16–18 and 316–320. Read the mandate, Advent opening, sung Lord’s Prayer and the first Sunday after the octave of Pentecost.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "Selected leaves. The letter dates the bishop’s decision. The imprint information comes from the catalogue."
     }
   ],
   "stages": [
@@ -1068,7 +1088,7 @@
           "claim": "Lists the decree."
         }
       ],
-      "limitations": "The decrees are known from summaries. The first general permission for Germany was not opened.",
+      "limitations": "These notices report individual permissions. The earlier general confirmation for Germany has its own entry.",
       "reception": "The whole Missal in German was confirmed in 1974."
     },
     {
@@ -1859,14 +1879,16 @@
       "end_year": 1489,
       "date_kind": "publication",
       "status": "documented",
-      "scope": "The songs, readings and Prefaces of the year.",
+      "scope": "The episcopal mandate and selected chants, prayers, readings and rubrics of the Augsburg Missal.",
       "components": [
         "propers",
-        "chant"
+        "chant",
+        "ordinary",
+        "rubrics"
       ],
       "witness_ids": [],
-      "witness_label": "Described by Hoeynck",
-      "summary": "The first printed Missal shows the full use of Augsburg.",
+      "witness_label": "Dillingen, Johann Sensenschmidt, 1489, Munich BSB bsb00030055",
+      "summary": "Friedrich von Zollern commissioned corrected copies to bring divergent books into conformity with the cathedral use. The book gives seasonal rules for the Gloria and dismissal and two settings of the Lord’s Prayer.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -1878,10 +1900,30 @@
           "source_id": "germany-2026-12:hoeynck-book",
           "locus": "pp. 72–73",
           "claim": "Compares the two Missals."
+        },
+        {
+          "source_id": "germany-2026-12:mdz-augsburg-1489-prayers",
+          "locus": "MDZ bsb00030055, images 16–17",
+          "claim": "Friedrich describes divergent copies and provides for corrected missals. The mandate closes at Dillingen on the fourth day before the Ides of January 1489, 10 January."
+        },
+        {
+          "source_id": "germany-2026-12:mdz-augsburg-1489-prayers",
+          "locus": "Image 18, first Sunday of Advent",
+          "claim": "The opening follows the choir of Augsburg. The rubric after the introit excludes Gloria and Ite missa est on Sundays until Christmas except on solemn feasts."
+        },
+        {
+          "source_id": "germany-2026-12:mdz-augsburg-1489-prayers",
+          "locus": "Images 316–317, solemn and ferial settings",
+          "claim": "After the ferial Pater noster the book gives Sed libera nos a malo and Amen, then Per omnia and Pax Domini with three crosses."
+        },
+        {
+          "source_id": "germany-2026-12:mdz-augsburg-1489-prayers",
+          "locus": "Images 318–320, first Sunday after the octave of Pentecost",
+          "claim": "After Deus in te sperantium fortitudo the rubric includes Trinity and Corpus Christi and ends with sub secunda conclusione. The book gives 1 John 4, Benedicta for this Sunday alone, Luke 16, Hostias nostras as Secret and Tantis Domine repleti muneribus as postcommunion."
         }
       ],
-      "limitations": "Known from Hoeynck’s description.",
-      "reception": "The printing of 1555 is the last."
+      "limitations": "The date of the mandate does not establish the day of printing. Only selected Masses and chants were compared.",
+      "reception": "The bishop authorizes use throughout the diocese. The mandate supplies no dates of adoption by individual churches."
     },
     {
       "id": "germany-2026-12:augsburg-1548",
@@ -2066,6 +2108,42 @@
       ],
       "limitations": "The book was not opened.",
       "reception": "The Roman Missal came in 1888."
+    },
+    {
+      "id": "germany-2026-12:german-approval-1964",
+      "tradition_id": "germany-2026-12:german-dioceses",
+      "label": "The first general permission for German in Germany",
+      "date_label": "20 November 1964 and 3 April 1965",
+      "start_year": 1964,
+      "end_year": 1965,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "The Roman Mass celebrated with the people in Germany.",
+      "components": [
+        "ordinary",
+        "lectionary",
+        "propers",
+        "chant",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Consilium, Germania, protocols 3023/64 and 1605/65",
+      "summary": "The first German entry in the Consilium’s series of general confirmations dates from 20 November 1964. The summary lists a second document on 3 April 1965.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "germany-2026-12:notitiae-1965-summary",
+          "locus": "pp. 7, 9 §1 and 16, Germania I–III",
+          "claim": "The summary covers confirmations from 25 April 1964. Germany follows the model decree except for the dialogue before the preface. It permits German for readings, the common prayer, sung parts, responses, the Lord’s Prayer with its introduction and embolism, Communion formulas and specified presidential prayers."
+        },
+        {
+          "source_id": "germany-2026-12:notitiae-1965-summary",
+          "locus": "p. 17, Germania IV–V",
+          "claim": "The list names the bishops’ texts for the prayers, the small missals of Bomm and Schott and two German books of readings. A separate entry for Meissen concerns Sorbian."
+        }
+      ],
+      "limitations": "The summary does not allocate each provision between the two documents. It gives no permission for the Canon.",
+      "reception": "The dates concern Roman confirmation. They do not date first celebration in each diocese."
     }
   ],
   "transitions": [
@@ -6312,14 +6390,6 @@
       "missing": "A comparison of the Order of Mass in the Missals of Utrecht with those of Cologne, and the Mass of Catholics in the Dutch Republic.",
       "next_source": "The Utrecht Missal of 1495 on the page images of the Vatican Library.",
       "consequence": "The Order of Mass of the Utrecht Missal of 1514 is on the page of the Low Countries. It is not compared with Cologne or with the Missal of 1495, and the Mass of Catholics in the Dutch Republic is still missing."
-    },
-    {
-      "id": "germany-2026-12:gap-german-general-decree-1964",
-      "tradition_id": "germany-2026-12:german-dioceses",
-      "period": "1964–1965",
-      "missing": "The first general permission for German at Mass after the Council.",
-      "next_source": "Notitiae 1 (1965), no. 1, and the bishops’ official gazettes.",
-      "consequence": "The rows of 1965 name later single permissions and do not call them the first."
     }
   ]
 }

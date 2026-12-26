@@ -1,0 +1,680 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "gaps-syriac-malabar-2026-12-26",
+  "title": "East and West Syriac, Maronite and Syro-Malabar orders",
+  "lane": "syriac-malabar",
+  "side": "eastern",
+  "checked_on": "2026-12-26",
+  "reviewed_on": "2026-12-26",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/chaldean.json",
+  "coverage_rows": [
+    "maronite",
+    "syriac",
+    "chaldean",
+    "syro-malabar"
+  ],
+  "baseline": "a380c76d37",
+  "assessment": {
+    "open": 35,
+    "narrowed": 9,
+    "closed": 3
+  },
+  "scope": "All questions in the listed dossiers at the baseline. An open question may have only a check against existing records. A narrowed question retains a specific unresolved part. Closed refers to the named question alone.",
+  "uses": [
+    {
+      "use": "Chaldean Catholic book states and earlier East Syriac anaphoral witnesses",
+      "inventory": "src/sources/inventories/eucharistic-stages/chaldean.json",
+      "dispositions": [
+        {
+          "gap": "chaldean-east-syriac:gap-early-codices",
+          "status": "open",
+          "finding": "Macomber’s three witnesses and descriptions of the incomplete Hudra are already separated. They do not provide new shelfmarks or distinguish every hand."
+        },
+        {
+          "gap": "chaldean-east-syriac:gap-early-catholic",
+          "status": "narrowed",
+          "finding": "The Rome fraction and reciprocal signing are now located on pp. 289–290. Renaudot still supplies a description only for 1697, with no manuscript identification."
+        },
+        {
+          "gap": "chaldean-east-syriac:gap-1767-full-collation",
+          "status": "narrowed",
+          "finding": "Rome 1767 pp. 289–290 and Mosul 1901 pp. 38–40 now extend the comparison through the two signs. A complete check of Rome for other anaphoras and collation of the remaining ordinary are outstanding."
+        },
+        {
+          "gap": "chaldean-east-syriac:gap-1890-1971",
+          "status": "open",
+          "finding": "The 1936 catalogue record and statements of Macomber, Delly and de Clercq already distinguish likely Mosul printing from possible Roman work. None supplies the title leaf or colophon. Other reported books in this interval also lack complete copies."
+        },
+        {
+          "gap": "chaldean-east-syriac:gap-2007-book-reception",
+          "status": "open",
+          "finding": "The two English aids at reform2007 do not establish the Syriac wording, the text approved by Rome or when individual parishes adopted it."
+        },
+        {
+          "gap": "chaldean-east-syriac:gap-2020-act",
+          "status": "open",
+          "finding": "Baghdad2020 distinguishes the digital text, its 2025 reprint and two reported dates for the 2019 letter. The original letter and initial printed copy remain necessary."
+        },
+        {
+          "gap": "chaldean-east-syriac:gap-translations",
+          "status": "open",
+          "finding": "The Arabic booklet mentioned by Sako cannot be identified with the bilingual 1936 volume or the 2022 report from the surviving catalogue descriptions."
+        },
+        {
+          "gap": "chaldean-east-syriac:sulaqa-giamil-gap",
+          "status": "narrowed",
+          "finding": "Murre-van den Berg p. 250 distinguishes recognition and confirmation. Orioli p. 95 quotes the pallium clause but gives a different date from Kokkaravalayil p. 80. Giamil pp. 17–23 and the papal register are still required."
+        },
+        {
+          "gap": "chaldean-east-syriac:gap-cyprus-book",
+          "status": "open",
+          "finding": "Cyprus1445 cites the union decree in translation. Neither its text nor the other book entries identify a Cypriot altar book."
+        },
+        {
+          "gap": "chaldean-east-syriac:gap-abdisho-joseph",
+          "status": "open",
+          "finding": "The early-codex records and the 1697 description do not furnish a book attributable to Abdisho IV or demonstrate its use under the Josephites."
+        }
+      ]
+    },
+    {
+      "use": "Syro-Malabar book states, editorial changes and restoration reception",
+      "inventory": "src/sources/inventories/eucharistic-stages/malabar.json",
+      "dispositions": [
+        {
+          "gap": "stages-malabar-early-exemplars",
+          "status": "open",
+          "finding": "The Roman exemplar named at Puttenpalli in 1906 supplies retrospective dates. It cannot settle 1844 versus 1845 or stand for copies of the 1774 and 1775 volumes."
+        },
+        {
+          "gap": "stages-malabar-new-masses",
+          "status": "narrowed",
+          "finding": "The 1906 book reuses the earlier Passion readings on 62*–64*. The Heart of Mary, Joachim and the final supplement have been located and selected readings identified. Further entries and the July 1905 letter remain outstanding."
+        },
+        {
+          "gap": "stages-malabar-1946-comparison",
+          "status": "open",
+          "finding": "The registered 1946 excerpt and the report of its Roman exemplar leave the complete RR-105/JT ordinary and propers unverified."
+        },
+        {
+          "gap": "stages-malabar-restoration-originals",
+          "status": "open",
+          "finding": "The 1960 sheets in the 1962 copy and the Supplementum index do not supply the original 1955 study, Latin Ordo of 1959 or the archive approvals."
+        },
+        {
+          "gap": "stages-malabar-1962-copy",
+          "status": "open",
+          "finding": "The bound Syriac pages preserve the older imprimatur. They alone do not decide reuse of sheets or the relationship to the separate CMS scan."
+        },
+        {
+          "gap": "stages-malabar-2003-revision",
+          "status": "open",
+          "finding": "The two 2003 fragments account for the title and part of the text, leaving the decree, initial leaves and textual dependence unverified."
+        },
+        {
+          "gap": "stages-malabar-roz1603-gap",
+          "status": "open",
+          "finding": "The Chavara Archives manuscript reference in the eastern books inventory identifies a lead. It cannot establish the order or wording of the 1603 Qurbana."
+        },
+        {
+          "gap": "stages-malabar-gap-before-1301",
+          "status": "open",
+          "finding": "The 1301 manuscript and 1599 quotations are evidence of different kinds. Neither supplies a complete earlier Mass text than the 1529 witness."
+        },
+        {
+          "gap": "stages-malabar-gap-goa-angamaly-1583",
+          "status": "narrowed",
+          "finding": "Rivara pp. 148–149 now supply the 1585 Goa proposal to translate Roman books and review existing Chaldean books. The 28 earlier chapters are mentioned without demonstrating their date or their text on the missal."
+        },
+        {
+          "gap": "stages-malabar-gap-1986-1989-ghanta",
+          "status": "narrowed",
+          "finding": "The Malayalam pages of 1986 and 2021 show the gathered servants on opposite sides of the institution and different printed cross signs. Direct inspection of the 1989 Taksa is outstanding."
+        }
+      ]
+    },
+    {
+      "use": "Maronite Qurbono: bounded manuscript and printed-book stages",
+      "inventory": "src/sources/inventories/eucharistic-stages/maronite.json",
+      "dispositions": [
+        {
+          "gap": "maronite-preprint",
+          "status": "open",
+          "finding": "The notice for BnF syr. 71 in the 1454 stage and the six anaphoras reported by Macomber do not verify the manuscript leaves, including the separately reported earlier fragments."
+        },
+        {
+          "gap": "maronite-ms-parentage",
+          "status": "open",
+          "finding": "The single Vatican opening in ms1566 does not establish the Florence colophon or how the corrected and supplementary leaves are related."
+        },
+        {
+          "gap": "maronite-1608-copies",
+          "status": "open",
+          "finding": "Jabbour’s groups in rome1608-beta still lack named copies with the corresponding leaves for independent comparison."
+        },
+        {
+          "gap": "maronite-1716-primary",
+          "status": "open",
+          "finding": "Gemayel’s list and Kaufhold’s description of a fragment do not supply the pages of the 1716 book or establish how to count the chalice rite across copies."
+        },
+        {
+          "gap": "maronite-1763-count",
+          "status": "open",
+          "finding": "The Vienna copy has Eustathius at image 116. The legislation of 1736 supplies criteria for approval but no second copy to resolve the dispute over James and the count."
+        },
+        {
+          "gap": "maronite-lebanese-printings",
+          "status": "open",
+          "finding": "The two Lebanese printing stages rely on reports and do not locate the physical boundaries of the Gospel appendix and later additions in each printing."
+        },
+        {
+          "gap": "maronite-script1959",
+          "status": "open",
+          "finding": "The accounts of script and reception at jounieh1959 cannot establish the approval printed in each issue or identify the exemplar."
+        },
+        {
+          "gap": "maronite-experiments",
+          "status": "open",
+          "finding": "The 2005 introduction and 2012 reproduction attest reports of the experiment. The earlier native books and the original 1973 decree are still needed."
+        },
+        {
+          "gap": "maronite-1992-primary",
+          "status": "open",
+          "finding": "The introductory account at bkerke1992 is insufficient to check every anaphora, service and rubric in the native edition."
+        },
+        {
+          "gap": "maronite-later2005",
+          "status": "open",
+          "finding": "The people’s volume and English successor differ in scope from the two celebrant’s books. The 2008 Sharar booklet also remains a distinct witness."
+        },
+        {
+          "gap": "maronite-qannubin1596-acts-gap",
+          "status": "closed",
+          "finding": "Dandini’s account at pp. 79–82, 102–103 and Latin acts at pp. 121, 125–126, 128–130 establish the Roman standard and the signed and sealed alternative, with the November confirmation. Mansi 38 cols. 275–276 corroborates."
+        },
+        {
+          "gap": "maronite-1736-part2-collation-gap",
+          "status": "narrowed",
+          "finding": "Mansi 38 II.XII §§8–9 and II.XIII §5 specify review of formulas and patriarchal approval. The full parallel collation with Lacensis II and the 1762–1763 editorial papers remain outstanding."
+        },
+        {
+          "gap": "maronite-gap-1580-synod",
+          "status": "narrowed",
+          "finding": "Vat.lat.5528 ff. 74r–v, 76r and 80r–v and Dib 1945 establish the Creed, Trisagion and Eucharistic canons. The 16 August date is visible on f. 85v. The prior instructions to the envoys remain a distinct question."
+        },
+        {
+          "gap": "maronite-gap-1736-acts",
+          "status": "closed",
+          "finding": "Mansi 38 contains the Latin acts, including the Mass rules at cols. 117–118 and 125–126, and the complete confirming brief at cols. 341–346. The original Lacensis link remains a lead only."
+        }
+      ]
+    },
+    {
+      "use": "Syriac Catholic and Syro-Malankara Eucharistic book states",
+      "inventory": "src/sources/inventories/eucharistic-stages/west-syriac.json",
+      "dispositions": [
+        {
+          "gap": "west-syriac-stages-early-manuscript-reception",
+          "status": "open",
+          "finding": "Rahmani’s explicit use of Add. 17128 in 1922 does not establish earlier Catholic reception. No earlier record in the holdings identifies a chain of use."
+        },
+        {
+          "gap": "west-syriac-stages-rome1843-collation",
+          "status": "open",
+          "finding": "The 1843 and 1922 fraction and anaphora selections already have comparisons. The editor’s statement about shortening is insufficient to reconstruct every entrance prayer."
+        },
+        {
+          "gap": "west-syriac-stages-mosul-role-line",
+          "status": "open",
+          "finding": "The 1881 service book and the subsequent roles of the ministers do not identify the early Beirut print, 1868 Mosul edition and intervening reprint."
+        },
+        {
+          "gap": "west-syriac-stages-beirut1926-exemplar",
+          "status": "open",
+          "finding": "The abridged intercessions are attested before 1926. They cannot identify the exemplar behind the approval at Beirut or establish the rest of the service."
+        },
+        {
+          "gap": "west-syriac-stages-later-syriac",
+          "status": "open",
+          "finding": "The reported 1978 and 2015 stages have no confirmed texts, leaving the sequence of authorized Syriac and Arabic repertoires open."
+        },
+        {
+          "gap": "west-syriac-stages-pampakuda1934-original",
+          "status": "open",
+          "finding": "The 1934 Creed evidence in eastern-thin and accounts of the reunion do not show the Pampakuda title, authorization or anaphora leaves."
+        },
+        {
+          "gap": "west-syriac-stages-malankara-presanctified",
+          "status": "open",
+          "finding": "The books mentioned in the earlier correspondence and the reported use in 1930 do not identify the Presanctified of 1934. King’s report remains unconfirmed against a copy."
+        },
+        {
+          "gap": "west-syriac-stages-malankara1966-origin",
+          "status": "open",
+          "finding": "The Tiruvalla and 1966 Malayalam stage entries in eastern-expansion document the surrounding editions. The 1966 source text is unidentified without a comparison of the bodies."
+        },
+        {
+          "gap": "west-syriac-stages-malankara2007-taksa",
+          "status": "open",
+          "finding": "The recorded Decision II.6 and 2007 directions distinguish the Malayalam printing from the rubrics and describe its intended anaphoras. They cannot establish the wording printed or local adoption."
+        },
+        {
+          "gap": "west-syriac-stages-1853-sharfeh-gap",
+          "status": "closed",
+          "finding": "De Clercq’s French acts, pp. 1050–1052 and 1065, identify Rome as the recent print, call the anaphora already corrected and delegate further revision. They do not establish another printing."
+        },
+        {
+          "gap": "west-syriac-stages-post1922-editions-gap",
+          "status": "narrowed",
+          "finding": "The 1888 stage records exact pages of the 1896 print already read for service books and Communion. The feast rule and physical altar books after 1922 remain unverified."
+        },
+        {
+          "gap": "west-syriac-stages-gap-current-syriac-book",
+          "status": "open",
+          "finding": "The reported Mosul 2015 volume is a bibliographic lead. No authorizing instrument for the currently prescribed missal was identified."
+        },
+        {
+          "gap": "west-syriac-stages-gap-moses-mardin",
+          "status": "open",
+          "finding": "The sixteenth-century contacts and early manuscript records do not identify a Eucharistic manuscript owned, copied or received through Moses of Mardin."
+        }
+      ]
+    }
+  ],
+  "searches": [
+    "Cross-dossier search through the Eucharistic stages and book and act inventories for names, shelfmarks, dates and prior comparisons, including eastern-thin, eastern-origins, eastern-councils and eastern-expansion. No unseen shelfmark treated as a book.",
+    "Giamil Genuinae relationes 1902, Collectio Lacensis II, Synodus Libanensis, Synodus Sciarfensis, Qannubin, Dandini and Mansi in web or Archive title and OCR searches. No positive claim based on a search excerpt.",
+    "Compared page images in prior Chaldean holdings and reacquired the two Raza books and Puttenpalli scan. Looked for opening words, rubrics, printed signs and backward references.",
+    "Search for the 1580 Maronite synod and instructions to Eliano in French and Italian, including Rabbath I and Kuri. Dib’s apparatus identifies the Vatican copy. IA documentsinedits0001rabb is a restricted reprint of I. The public download documentsindits00rabbgoog is II. Beggiani distinguishes the instructions on pp. 145–151 from the acts on pp. 152–169 of Rabbath I.",
+    "Sulaqa, Giamil, Divina disponente clementia and Habbi in English, Latin and Italian. The CMS India scan of Giamil contains excerpts only. The Latin excerpt in Orioli concerns the pallium. No original date clause read."
+  ],
+  "versions": [
+    {
+      "id": "chaldean-east-syriac:rome1767",
+      "label": "Rome: Catholic Propaganda missal recension",
+      "date_label": "1767 printing",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Chaldaicum ex decreto Sacrae Congregationis de Propaganda Fide editum (Rome, 1767)"
+    },
+    {
+      "id": "chaldean-east-syriac:mosul1901",
+      "label": "Mosul: ordinary and complementary propers",
+      "date_label": "1901 imprint, issued in 1902 according to Delly",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale juxta ritum Ecclesiae Syrorum Orientalium, id est Chaldaeorum; companion Proprium missarum de tempore et de sanctis (Mosul, Dominican press, 1901)"
+    },
+    {
+      "id": "chaldean-east-syriac:sulaqa1553",
+      "label": "Pope Julius III confirmation of Mar Yohannan Sulaqa as first Chaldean Catholic Patriarch",
+      "date_label": "1553",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Sulaqa’s appointment in Rome in 1553, with a reported passage on the pallium"
+    },
+    {
+      "id": "stages-malabar-puttenpalli-1906",
+      "label": "Reorganized travel missal with appended Masses",
+      "date_label": "1906",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Ordo chaldaicus rituum et lectionum, Puttenpalli, Mar Thoma Sliha Press, 1906"
+    },
+    {
+      "id": "stages-malabar-raza-1985-1986",
+      "label": "Restored Solemn Raza approved by Rome (1985) and inaugurated by John Paul II at Kottayam (1986)",
+      "date_label": "19 December 1985 approval (Prot. N. 955/65); 8 February 1986 inauguration and imprimatur",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Congregation Decree Prot. N. 955/65 (AAS 78 [1986], 588-589) and Trivandrum 1986 Solemn Raza print"
+    },
+    {
+      "id": "stages-malabar-uniform-2021",
+      "label": "2021 revised Malayalam editio typica (Raza Qurbana Taksa) and uniform-mode directive",
+      "date_label": "2021 (recognitio 9 June; papal letter 3 July; Synod directive 27 August; Decree Prot. No. 0775/2021 8 September; effective 28 November 2021)",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Seeromalabar Sabhayude Qurbana / Raza Qurbana Taksa (Kakkanad, 2021; 544 pp. official PDF)"
+    },
+    {
+      "id": "maronite-qannubin1596",
+      "label": "Qannubin requires the Rome missal or a copy corrected against it",
+      "date_label": "September 1596 (follow-up sessions November 1596)",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Synod of Qannubin (September 1596) receiving the 1592-1594 Rome Medici Missal; complemented by Rome 1596 Liber Ministri"
+    },
+    {
+      "id": "maronite-lebanon1736",
+      "label": "Synod of Mount Lebanon (1736) and Benedict XIV in forma specifica approval (1741)",
+      "date_label": "30 September-2 October 1736; papal approval Singularis Romanorum 1 September 1741",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Synodus provincialis anno 1736 in Monte Libano celebrata (Louaizeh, 30 Sept-2 Oct 1736); Benedict XIV Singularis Romanorum (1 Sept 1741)"
+    },
+    {
+      "id": "west-syriac-stages-rome1843",
+      "label": "Rome missal with seven named anaphoras",
+      "date_label": "1843",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale syriacum juxta ritum ecclesiae Antiochenae Syrorum, Rome: Typis S. Congregationis de Propaganda Fide, 1843"
+    }
+  ],
+  "placements": [
+    {
+      "transition": "chaldean-east-syriac:rome-mosul-prayers",
+      "from_stage": "chaldean-east-syriac:rome1767",
+      "to_stage": "chaldean-east-syriac:mosul1901",
+      "change_count": 5
+    },
+    {
+      "transition": "stages-malabar-1989-to-2021",
+      "from_stage": "stages-malabar-taksa-1989",
+      "to_stage": "stages-malabar-uniform-2021",
+      "change_count": 2
+    },
+    {
+      "transition": "stages-malabar-raza-third-ghanta",
+      "from_stage": "stages-malabar-raza-1985-1986",
+      "to_stage": "stages-malabar-uniform-2021",
+      "change_count": 2
+    },
+    {
+      "transition": "maronite-1594-to-qannubin1596",
+      "from_stage": "maronite-rome1592-1594",
+      "to_stage": "maronite-qannubin1596",
+      "change_count": 0
+    }
+  ],
+  "review_files": {
+    "packet_sha256": "55b080a9b351f877e88f8e1e853ac4029656cc73649c5d972901f2641857d720",
+    "assessment_sha256": "54772c3c31e3381155cbe0b996f09f611e8e4b9bfc228838075a72646d18da44",
+    "cold_review_sha256": "6a15932346e55b2b45041135e72a6b4f6d9b54e546f8fc4077cbdeed8374d04c",
+    "additional_review_sha256": "cfe1bd88a256759127e2b85cb1b3e3a4eb089ffc4949bf817a392846284dc0f7",
+    "additional_evidence_sha256": "b4213f4f0d3deffb2b2f004bc5a5235b3cd72391abaa6487886f969d371d194f"
+  },
+  "independent_review": "The Maronite synod texts, Sharfeh, the Malabar appendix and Raza comparisons were checked at the named loci. The Vatican copy confirms the date of 16 August and permits singing or reading the Creed. The accounts of the Sulaqa document remain in conflict.",
+  "unexamined": "For open and narrowed questions, the matching gap in the named inventory gives the remaining range, required evidence and next source. No negative conclusion about an entire tradition follows from an inaccessible book.",
+  "storage": "Retain references, selected findings and hashes. No external page image or scan is reproduced here. Files with the same digest are a single acquisition even when used in more than one comparison.",
+  "acquisitions": [
+    {
+      "url": "https://artifacts.keraladigitalarchive.org/public/1986-syro-malabar-aghoshapoorvamaya-rasakramam/1986-syro-malabar-aghoshapoorvamaya-rasakramam.pdf",
+      "sha256": "e20701ce953292c3c0189dc18513dacb64768753fadee46ad16721e2de4368a8",
+      "locus": "pp. 103–106, PDF 119–122",
+      "disposition": "Third prayer, printed signs and order in Malayalam."
+    },
+    {
+      "url": "https://www.syromalabarliturgy.org/assets/uploads/pdfs/a337c-syro-malabar-raza-qurbana-taksa.pdf",
+      "sha256": "df420e8b4a99db3b601d636e74811220d1fdb9f1c274ea5a238f70a1904e050c",
+      "locus": "pp. 76–79, PDF 98–101",
+      "disposition": "Malayalam prayer and institution, visual comparison only."
+    },
+    {
+      "url": "https://digitale-sammlungen.ulb.uni-bonn.de/download/pdf/3724391",
+      "sha256": "4c93c36dcc7527b8099d24f102235fe9c45bc40871eff550eebe0fe319c9fd6f",
+      "locus": "PDF 69–46, 41–23, 90–85, especially 62–60 vs 89–88, 52, 47, 40, 36–34, 30–23",
+      "disposition": "Selected Syriac calendar entries and reading openings. In the earlier appendix PDF 89–88 = 37*–38*. In the new section PDF 69–23 = 55*–101*. The offset differs. No full collation."
+    },
+    {
+      "url": "https://archive.org/download/bub_gb_T5TPhzEBjA4C/bub_gb_T5TPhzEBjA4C.pdf",
+      "sha256": "216f9030d0c592a8b8ca91df09dfd5814f0345dc01300bdf280e89d7ea809d87",
+      "locus": "pp. 78–82, 102–103, 121, 125–126, 128–130, PDF 118–122, 142–143, 161, 165–166, 168–170",
+      "disposition": "September 1596 canon VIII on the authorized book and corrected alternatives. Canon XI and November addition I distinguish Communion and vesting."
+    },
+    {
+      "url": "https://archive.org/download/collectioconcili0038ioan/collectioconcili0038ioan.pdf",
+      "sha256": "ace0b0c6c096a2413e2028659d39792a255a7680a859a44cfdecf737e8249df6",
+      "locus": "cols. 103–106, 117–118, 125–126, 275–276, 341–346, PDF 64–65, 71, 75, 150, 184–186",
+      "disposition": "Latin legislation and full brief checked on images. The 1596 acts in the appendix are separate."
+    },
+    {
+      "url": "https://archive.org/download/bub_gb_xilqS9mJXmMC/bub_gb_xilqS9mJXmMC.pdf",
+      "sha256": "ca32d3688c7d1e551068a47b39262610d951e02cbf9e615a36a021673e3ecad2",
+      "locus": "Title matter and OCR",
+      "disposition": "Volume I. Do not use for 1736."
+    },
+    {
+      "url": "https://archive.org/download/sacrorumconcilio0035joan/sacrorumconcilio0035joan.pdf",
+      "sha256": "cc834bb6ac114822bc32c2f922bd286321eded03c80358b64b5e9c4443328f1d",
+      "locus": "OCR search for Qannubin and synonyms",
+      "disposition": "No cited passages. Mansi 38 had the needed acts."
+    },
+    {
+      "url": "https://archive.org/download/histoiredesconci112hefele/histoiredesconci112hefele.pdf",
+      "sha256": "1cd3111badcc8b3b82b57f79124e2d6dbb23ee82e6515b3748c65cc53b1a8c31",
+      "locus": "pp. 1050–1052 and 1065, PDF 562–564 and 577",
+      "disposition": "French version of Sharfeh canons, including II.1 on books. Year 1843 comes from editor’s footnote."
+    },
+    {
+      "url": "https://archive.org/download/bub_gb_PSttGL9Rf08C_2/bub_gb_PSttGL9Rf08C.pdf",
+      "sha256": "4d048b311c7f585e3824061d2d00727ad2e6e236f86ae6a876e4c36036348b5e",
+      "locus": "pp. 289–295, PDF 329–323, especially 329–328",
+      "disposition": "Syriac institution, fraction and reciprocal signs."
+    },
+    {
+      "url": "https://digitale-sammlungen.ulb.uni-bonn.de/download/pdf/3058397",
+      "sha256": "dbc2a822e960ec581479e864968f6a4441dcf7ccf78fddd3fa28e89ef6a8abca",
+      "locus": "pp. 37–41, PDF 65–61, especially 64–62",
+      "disposition": "Separate fraction, same order of signs. No historical dependence inferred."
+    },
+    {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28Genuinae+relationes%29&fl=identifier%2Ctitle%2Cdate%2Cvolume&rows=60&output=json",
+      "sha256": "8aa82f1d63606f096de3fbaa3505d1269968b2c01ec1a14f6a3d6d844d71f1d9",
+      "locus": "Catalogue query",
+      "disposition": "0 results. Discovery only."
+    },
+    {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28collectio+lacensis%29&fl=identifier%2Ctitle%2Cdate%2Cvolume&rows=60&output=json",
+      "sha256": "fc2f7032fc812f08462955c1b827f1cca6b0b125238763ee71d167a10e15375f",
+      "locus": "Catalogue query",
+      "disposition": "1 results. Discovery only."
+    },
+    {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28acta+et+decreta+sacrorum+conciliorum+recentiorum%29&fl=identifier%2Ctitle%2Cdate%2Cvolume&rows=60&output=json",
+      "sha256": "55c39f2d76f9235d56f7d7eb067f44f92f39913b808d6ccc3598193cacb1ad85",
+      "locus": "Catalogue query",
+      "disposition": "1 results. Discovery only."
+    },
+    {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28Synodus+Sciarfensis%29&fl=identifier%2Ctitle%2Cdate%2Cvolume&rows=60&output=json",
+      "sha256": "6bb38557339f180157bb94f18973fde27301669988ee6f3271d58f6385c06022",
+      "locus": "Catalogue query",
+      "disposition": "0 results. Discovery only."
+    },
+    {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28synodus+libanensis%29&fl=identifier%2Ctitle%2Cdate%2Cvolume&rows=60&output=json",
+      "sha256": "8d65604470de8e108618d05c4b207e1fe75929ab391cd138e5b9d8ecc4047112",
+      "locus": "Catalogue query",
+      "disposition": "0 results. Discovery only."
+    },
+    {
+      "url": "https://archive.org/metadata/collectioconcili0038ioan",
+      "sha256": "82627d1fe12ad4e4ec0c2d073a4d7daee1cae07045d2f5bcbd075f78cb6bf540",
+      "locus": "Title metadata",
+      "disposition": "Volume 38 and date."
+    },
+    {
+      "url": "https://archive.org/download/collectioconcili0038ioan/collectioconcili0038ioan_djvu.txt",
+      "sha256": "920b2ffb2c8172a133abfab200ca70b02032f66da9900dfe895f2c55e9f2cc8f",
+      "locus": "Machine-readable layer",
+      "disposition": "For discovery. Dossier claims based on images."
+    },
+    {
+      "url": "https://archive.org/download/sacrorumconcilio0035joan/sacrorumconcilio0035joan_djvu.txt",
+      "sha256": "5ccb5218b437c83ecbe99cf96a966cf0b8ab53a0457ef22ce2468454dd9195ee",
+      "locus": "Machine-readable layer",
+      "disposition": "For discovery. Dossier claims based on images."
+    },
+    {
+      "url": "https://www.macaumemory.mo/uploads/images/b0003093/1773630919608.pdf",
+      "sha256": "dd84204d81d9d218083cbb473cde7d61191934c2d35eea393dca93a1a32a06e0",
+      "locus": "Rivara, Goa III decrees 6–7, pp. 148–149, PDF 160–161",
+      "disposition": "Consulted independently in the Mexico research materials. The 1585 stage in missions-2026-12 addresses one part of the Angamaly gap."
+    },
+    {
+      "url": "https://www.thecmsindia.org/StaticFiles/docs/pdf/GENUINE-RELATIONSHIP-BETWEEN-ROME-and-SYRIANS.pdf",
+      "sha256": "674a242d7b48140712fd875f1ba8cc733f1b93ed40c398ca6f34a216d6d5bf79",
+      "locus": "PDF 1–6",
+      "disposition": "Title and extracts only. No attestation of the disputed dating clause."
+    },
+    {
+      "url": "https://archive.org/download/documentsindits00rabbgoog/documentsindits00rabbgoog.pdf",
+      "sha256": "536dc6fff219f1786cb1d93cc179996fbb3579f184d517068900a5f6290f5b28",
+      "locus": "PDF 10, 168",
+      "disposition": "The public scan is the second volume. No reliance on it for the 1580 acts."
+    },
+    {
+      "url": "https://tpsalomonreinach.mom.fr/files/original/ca33373d6febbda48e6c6cac608298b3a942bcd7.pdf",
+      "sha256": "2d90e74262aaa0cd62993b9703430a0043ede23604c3ce6cf721167a194a3cb0",
+      "locus": "pp. 3, 6–8, 11–15, 20–21, 27–30",
+      "disposition": "Latin acts, critical apparatus, date and attestations."
+    },
+    {
+      "url": "https://thehiddenpearl.org/wp-content/uploads/2013/03/the_relations_of_the_holy_see_and_the_maronites_from_the_papacy_of_pope_gregory_xiii_1572_1585_to_the_synod_of_mount_lebanon_in_1736.pdf",
+      "sha256": "883f76f7422c27caaca0dc55a3215263789a6c3cc2407aedc02777a659ab80dc",
+      "locus": "pp. 78–79, PDF 88–89",
+      "disposition": "Secondary description and locators of the preceding instructions."
+    },
+    {
+      "url": "https://www.delegumtextibus.va/content/dam/testilegislativi/PUBBLICAZIONI/nuntia/2.pdf",
+      "sha256": "d888d516eceb7cb8da83a0be2d486d5e868bc4f26862d761374b2472d2e54dd0",
+      "locus": "p. 95 n. 44, PDF 97",
+      "disposition": "Reported pallium clause and February date."
+    },
+    {
+      "url": "https://console.syromalabarchurch.in/uploads/documents/2023_October-_Correct1.pdf",
+      "sha256": "27b754c0749da7258507e0287d4e0e6e8f2b614b7a471202cc4dc62603ee7f78",
+      "locus": "pp. 61, 80 nn. 31–32",
+      "disposition": "Reported April dates."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Beth-Mardutho/hugoye-data/master/pdf/vol2/HV2N2VanDenBerg.pdf",
+      "sha256": "8064fa9696fdc9e35a5000987e4b6138561b11f3c33a662241bf9f1ab9a4010b",
+      "locus": "pp. 235, 250, PDF 1, 16",
+      "disposition": "Profession, its recognition and later confirmation."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiif/MSS_Vat.lat.5528/manifest.json",
+      "sha256": "96b88d3a0d53161042d24aa4d46b91496034f5b4d61d85efea5eb436d20c8b36",
+      "locus": "IIIF canvases 151–176",
+      "disposition": "Manuscript identification and foliation."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.5528/Vat.lat.5528_0010_fa_0003v.jp2/full/1050,/0/default.jpg",
+      "sha256": "31cbdaa7989e2a251d7b3d7a8e9fa1da96ac9e1b8bcf93b2bd6d3a08369e0bef",
+      "locus": "Vat.lat.5528 f. 3v, canvas 10",
+      "disposition": "Context or locator search only. No claim filed."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.5528/Vat.lat.5528_0148_fa_0072v.jp2/full/1050,/0/default.jpg",
+      "sha256": "6eeed4b14e4cfe2cfcadcae8c95912cd96eec9e2e7c12b41d9e781394d223e7b",
+      "locus": "Vat.lat.5528 f. 72v, canvas 148",
+      "disposition": "Context or locator search only. No claim filed."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.5528/Vat.lat.5528_0149_fa_0073r.jp2/full/1050,/0/default.jpg",
+      "sha256": "5e67bda304188e50bcbfc7f2db80d40726a03378a23f77abae850236d04c34c3",
+      "locus": "Vat.lat.5528 f. 73r, canvas 149",
+      "disposition": "Context or locator search only. No claim filed."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.5528/Vat.lat.5528_0151_fa_0074r.jp2/full/1050,/0/default.jpg",
+      "sha256": "a14ad16993a32f2cc810681a9e0a01202013646c72ad435aa6fb1eaab2d55bd8",
+      "locus": "Vat.lat.5528 f. 74r, canvas 151",
+      "disposition": "Heading and Creed."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.5528/Vat.lat.5528_0152_fa_0074v.jp2/full/1050,/0/default.jpg",
+      "sha256": "11135ec703d7e6c952e652794f92c6ec58b92ad1f66fa810301a98469ace1e33",
+      "locus": "Vat.lat.5528 f. 74v, canvas 152",
+      "disposition": "Creed at Mass."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.5528/Vat.lat.5528_0154_fa_0075v.jp2/full/1050,/0/default.jpg",
+      "sha256": "4c3409467a33b83a718230dd85d981444143ee8ee5843236ba1976b3a0c5b5da",
+      "locus": "Vat.lat.5528 f. 75v, canvas 154",
+      "disposition": "Context or locator search only. No claim filed."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.5528/Vat.lat.5528_0155_fa_0076r.jp2/full/1050,/0/default.jpg",
+      "sha256": "935fec3c6b817fb15b42fe169fb2481b1df7880708fd0781d7a1415f00c95168",
+      "locus": "Vat.lat.5528 f. 76r, canvas 155",
+      "disposition": "Trisagion and suffrages."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.5528/Vat.lat.5528_0156_fa_0076v.jp2/full/1050,/0/default.jpg",
+      "sha256": "f4d082634f215a30fe8e59f4296f03d0921688957febb3f7f082d139bc804249",
+      "locus": "Vat.lat.5528 f. 76v, canvas 156",
+      "disposition": "Context or locator search only. No claim filed."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.5528/Vat.lat.5528_0162_fa_0079v.jp2/full/1050,/0/default.jpg",
+      "sha256": "3f4ab3ededc2831b1785c6065bfd27e3f98c40f4f7f9b206f21531fda48fcf14",
+      "locus": "Vat.lat.5528 f. 79v, canvas 162",
+      "disposition": "Context or locator search only. No claim filed."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.5528/Vat.lat.5528_0163_fa_0080r.jp2/full/1050,/0/default.jpg",
+      "sha256": "692ee743d854cd65896b1ef6877ab03dd6402ff9707c623ad5a451a112d21755",
+      "locus": "Vat.lat.5528 f. 80r, canvas 163",
+      "disposition": "Elements, bread and chalice."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.5528/Vat.lat.5528_0164_fa_0080v.jp2/full/1050,/0/default.jpg",
+      "sha256": "4357659b717f2699b8a023813def86464f047af8f97caafb9da0a23f7c9ab6c1",
+      "locus": "Vat.lat.5528 f. 80v, canvas 164",
+      "disposition": "Communion of children."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.5528/Vat.lat.5528_0172_fa_0084v.jp2/full/1050,/0/default.jpg",
+      "sha256": "1436b55b75e2e1e7df478f0fcfcc12ff090ec6fbb8efa3547683734795986490",
+      "locus": "Vat.lat.5528 f. 84v, canvas 172",
+      "disposition": "Approval of books."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.5528/Vat.lat.5528_0174_fa_0085v.jp2/full/1050,/0/default.jpg",
+      "sha256": "220e239b6841afa1246910562e11652dd1d4bf8c79f5f74a29baaa7d90911874",
+      "locus": "Vat.lat.5528 f. 85v, canvas 174",
+      "disposition": "Date and subscriptions."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.5528/Vat.lat.5528_0175_fa_0086r.jp2/full/1050,/0/default.jpg",
+      "sha256": "b2dcb629352bd2def383cee937acd93e3f88e04d9174050e2a3f35b7ec6dffbe",
+      "locus": "Vat.lat.5528 f. 86r, canvas 175",
+      "disposition": "Subscriptions."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.5528/Vat.lat.5528_0176_fa_0086v.jp2/full/1050,/0/default.jpg",
+      "sha256": "e24d2db16c0bb3968970a76dcc70c780ebeb26a5e3c85bb8e3ddadd0e4f90ed7",
+      "locus": "Vat.lat.5528 f. 86v, canvas 176",
+      "disposition": "Blank verso."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.5528/Vat.lat.5528_0005_fa_0001r.jp2/full/1050,/0/default.jpg",
+      "sha256": "3bd7126c6a22b8be4186c8183d51f3f4fb1b72d2e75c6a41a09355c27e6eb87f",
+      "locus": "Vat.lat.5528 f. 1r, canvas 5",
+      "disposition": "Context or locator search only. No claim filed."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.5528/Vat.lat.5528_0007_fa_0002r.jp2/full/1050,/0/default.jpg",
+      "sha256": "122f823a20e3e8712dd384738bfb82d49e7eb3eaac066471c47ab51115335e68",
+      "locus": "Vat.lat.5528 f. 2r, canvas 7",
+      "disposition": "Context or locator search only. No claim filed."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.5528/Vat.lat.5528_0008_fa_0002v.jp2/full/1050,/0/default.jpg",
+      "sha256": "9fffa06353e80d902f000637df0503404482d8a46a5f5077d54f30ba8362c2f1",
+      "locus": "Vat.lat.5528 f. 2v, canvas 8",
+      "disposition": "Context or locator search only. No claim filed."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.5528/Vat.lat.5528_0009_fa_0003r.jp2/full/1050,/0/default.jpg",
+      "sha256": "1aac3bcaae788352ca0bd7f114dcf6474d71e23f4ea77030d9739131c86af43b",
+      "locus": "Vat.lat.5528 f. 3r, canvas 9",
+      "disposition": "Context or locator search only. No claim filed."
+    }
+  ]
+}

@@ -300,6 +300,16 @@
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "It quotes the decrees by subject and gives the synod by a number. For the rule on carols it prints no number."
+    },
+    {
+      "id": "low-countries-2026-12:tournai-ghent-order",
+      "title": "Missale Tornacense, Paris, 1498, Ghent BHSL.RES.1379, Order of Mass",
+      "url": "https://books.google.com/books?id=HldPAAAAcAAJ",
+      "kind": "primary-book",
+      "inspection": "Images PP 5, 21, 295–313 and 578–582, including the whole Canon and the preparation at the back of the book.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "PP numbers identify the images offered by Google Books. The placement of prayers in the volume differs from the order in which the priest was to say them. No complete transcription or examination of the gatherings."
     }
   ],
   "stages": [
@@ -1838,6 +1848,82 @@
       ],
       "limitations": "Mayer describes a change to Office readings. Neither an edition of this Proper nor any corresponding Mass text was inspected.",
       "reception": "The bishop published the approved Proper on 19 February 1879."
+    },
+    {
+      "id": "low-countries-2026-12:tournai-1498-order",
+      "tradition_id": "historic-tournai-use",
+      "label": "How the Tournai Missal orders the Mass",
+      "date_label": "20 October 1498",
+      "start_year": 1498,
+      "end_year": 1498,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Instructions for the priest and clergy in the Ghent copy.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [
+        "western:tournai-1498-ghent-higman"
+      ],
+      "witness_label": "Missale Tornacense, Ghent BHSL.RES.1379",
+      "summary": "The priest prepares the chalice before vesting. At the offertory he raises it with the paten and host. The Canon makes room for the king’s name. The priest gives the blessing before saying Placeat.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "low-countries-2026-12:tournai-ghent-order",
+          "locus": "PP 5, 21 and 582, title, First Sunday of Advent and colophon",
+          "claim": "The heading assigns the Missal to Tournai. Johannes Higman completed the printing at Paris on 20 October 1498."
+        },
+        {
+          "source_id": "low-countries-2026-12:tournai-ghent-order",
+          "locus": "PP 578–579, preparation at the end of the volume",
+          "claim": "The priest adds water to the chalice before putting on the amice. After vesting he begins Judica me with the antiphon Introibo. Priest and clergy take turns in the confession. The priest then approaches the altar with Aufer a nobis."
+        },
+        {
+          "source_id": "low-countries-2026-12:tournai-ghent-order",
+          "locus": "PP 579–580, Gospel and offertory",
+          "claim": "After the blessing for the deacon the priest begins the Creed if it is appointed. At the offertory he raises the chalice together with the paten and host. The single Suscipe sancta Trinitas recalls the Incarnation, Nativity, Passion, Resurrection, Ascension and coming of the Holy Spirit."
+        },
+        {
+          "source_id": "low-countries-2026-12:tournai-ghent-order",
+          "locus": "PP 580–581, after Suscipe sancta Trinitas",
+          "claim": "The priest sets the host in front of the chalice. Two invocations of the Spirit flank the washing of hands. In spiritu humilitatis follows. The priest kisses the altar, turns and asks the brothers and sisters to pray for him. The secrets precede a separate thanksgiving for after Mass."
+        },
+        {
+          "source_id": "low-countries-2026-12:tournai-ghent-order",
+          "locus": "PP 298–304, after the end of the Temporal",
+          "claim": "Several intonations and two forms of the Gloria, one in honour of Mary, precede the Creed and the prefaces. The preface for the dead and the common preface each print the dialogue with music. The Sanctus and Benedictus follow."
+        },
+        {
+          "source_id": "low-countries-2026-12:tournai-ghent-order",
+          "locus": "PP 305–307, variants, Crucifixion and opening of the Canon",
+          "claim": "The variants include forms of Communicantes, Hanc igitur and Qui pridie for Holy Thursday. Te igitur provides for the names of the pope, bishop and king. The priest remembers living friends in the first Memento."
+        },
+        {
+          "source_id": "low-countries-2026-12:tournai-ghent-order",
+          "locus": "PP 307–310, Communicantes to Per ipsum",
+          "claim": "The priest shows first the Body and then the chalice to the people. After Supplices he remembers deceased friends. The Canon proper ends with the sung conclusion and Amen before the introduction to the Lord’s Prayer."
+        },
+        {
+          "source_id": "low-countries-2026-12:tournai-ghent-order",
+          "locus": "PP 310–311, Pater noster to the peace",
+          "claim": "During Libera nos the priest brings the paten to his mouth and eyes. The host is broken in three. Pax Domini and Agnus Dei precede the dropping of a particle into the chalice. A prayer for peace follows the commingling, then the priest gives the peace."
+        },
+        {
+          "source_id": "low-countries-2026-12:tournai-ghent-order",
+          "locus": "PP 311–312, Communion and ablutions",
+          "claim": "Greetings to the Body and Blood precede prayers addressed to the Father and the Son. After Communion come Quod ore sumpsimus, Perceptio corporis and, on washing the fingers, Corpus tuum."
+        },
+        {
+          "source_id": "low-countries-2026-12:tournai-ghent-order",
+          "locus": "PP 312–313, closing directions and start of the Common",
+          "claim": "The dismissal varies with the Gloria and the kind of Mass. For the dead the book gives Requiescant in pace. After the blessing the priest bows for Placeat. The cue for the Song of the Three Children and further prayers follow before the Common of Apostles."
+        }
+      ],
+      "limitations": "These are the directions and prayers in a single printing. The later synod of 1600 prescribes Roman ceremonies but does not date the end of each local practice.",
+      "reception": "No celebration at a particular church is established."
     }
   ],
   "transitions": [
@@ -5634,14 +5720,6 @@
       "missing": "When the clergy of Utrecht took the Roman Missal.",
       "next_source": "The papers of the vicars apostolic for the Dutch mission.",
       "consequence": "The page has the Missal of 1514 and then nothing for Utrecht."
-    },
-    {
-      "id": "low-countries-2026-12:gap-tournai-order",
-      "tradition_id": "historic-tournai-use",
-      "period": "1498–1600",
-      "missing": "The Order of Mass of the Missal of Tournai of 1498.",
-      "next_source": "The copy at Ghent, BHSL.RES.1379. Its page images on the web refused to load.",
-      "consequence": "Tournai has only the synod of 1600 on this page."
     },
     {
       "id": "low-countries-2026-12:gap-chur-1589",

@@ -30,10 +30,10 @@
       "title": "E. Renaudot, Liturgiarum Orientalium Collectio I (Frankfurt, 1847; first printed at Paris, 1716)",
       "url": "https://archive.org/details/bub_gb_uqEeV317lJAC",
       "kind": "scholarship",
-      "inspection": "Read in the text layer of the scan (OCR, not checked on the page image): pp. LXXIX, 224–225, 245–246, 254–256, 261–263 and 271–273.",
+      "inspection": "Read the scan text layer at pp. LXXIX, 224–225, 245–246, 254–256, 261–263 and 271–273. Checked printed pp. 224, 245–246 and 261–262 on page images (PDF images 380, 401–402, 417–418).",
       "checked_on": "2026-12-23",
       "status": "inspected",
-      "limitations": "Renaudot quotes the guide of Abu’l-Barakat (Ibn Kabar), the Ritual Order of Patriarch Gabriel V and Severus of Ashmunein in Latin from manuscripts. Those books were not opened."
+      "limitations": "Renaudot quotes several authors in Latin. On pp. 245–246 he passes from Gabriel to the author of the Scientia ecclesiastica and then to Severus. The Arabic order attributed to Gabriel was checked separately in ʿAbdallah’s edition."
     },
     {
       "id": "oriental-depth-2026-12:riedel1900",
@@ -80,10 +80,10 @@
       "title": "S. A. B. Mercer, The Ethiopic Liturgy (Milwaukee and London, 1915)",
       "url": "https://archive.org/details/ethiopicliturgyi00mercuoft",
       "kind": "scholarship",
-      "inspection": "Read in the text layer of the scan (OCR, not checked on the page image): pp. 5–7, 146, 152–153, 178–180 and 215–216. The live records have the same book under two other ids.",
+      "inspection": "Read in the text layer of the scan (OCR, not checked on the page image): pp. 5–7, 146, 152–153, 178–180 and 215–216. The live records have the same book under two other ids. On 26 December 2026 the page images were checked for the translation at the opening and Creed (PDF pp. 313, 366–367), the contents of Mercer 3 and the opening in facsimile (printed pp. 392–394).",
       "checked_on": "2026-12-23",
       "status": "inspected",
-      "limitations": "Mercer compared manuscripts from the 17th century on with the book of 1548 and with a manuscript sent from Addis Ababa. The manuscripts were not opened here."
+      "limitations": "The opening of Mercer 3 was checked in the published facsimile. The Creed is cited from Mercer’s translation. Mercer’s descriptions of the other manuscripts have to be distinguished from readings verified in an edition."
     },
     {
       "id": "oriental-depth-2026-12:connolly1909-notes",
@@ -174,6 +174,26 @@
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "A text under copyright. It is described, not quoted."
+    },
+    {
+      "id": "oriental-depth-2026-12:bezold1884",
+      "title": "C. Bezold, The Ordinary Canon of the Mass, in C. A. Swainson, The Greek Liturgies (Cambridge, 1884), appendix",
+      "url": "https://archive.org/details/greekliturgies00swai/page/392/mode/2up",
+      "kind": "critical-edition",
+      "inspection": "Read the opening with the note identifying A and B, and pp. 392–394 with the notes marking the missing leaf in A and the return to its text (PDF pp. 409, 452–454).",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The heading calls the use Coptic. The text is Ethiopic. Bezold prints Or. 545 (A) with readings from Or. 546 (B) and editorial emendations. This is an edition, with English translation."
+    },
+    {
+      "id": "oriental-depth-2026-12:ibn-kabar1950",
+      "title": "Abu’l-Barakat Ibn Kabar, Lamp of Darkness, part I (Arabic, 1950)",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/nyu_aco001034/display?lang=ar",
+      "kind": "primary-book",
+      "inspection": "Arabic Collections Online, NYU, nyu_aco001034. Title and pp. 3–4, including the list of chapters, then samples near the end of the volume (PDF images 7, 25–26, 179, 181 and 183).",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "The chapter list identifies the order of the liturgies. The chapter itself was not read in this volume."
     }
   ],
   "stages": [
@@ -323,7 +343,7 @@
         "rubrics"
       ],
       "witness_ids": [],
-      "witness_label": "“Lamp of Darkness”, known here from Renaudot’s Latin quotations",
+      "witness_label": "The Arabic chapter list of the Lamp of Darkness and Renaudot’s Latin quotations",
       "summary": "The guide tells which parts are in Arabic and how further cups are filled for the Communion of many people.",
       "text_coverage": "not-transcribed",
       "evidence": [
@@ -336,9 +356,14 @@
           "source_id": "oriental-depth-2026-12:riedel1900",
           "locus": "p. 122",
           "claim": "Riedel sets a compiler of canons who seems to come after Abu’l-Barakat in the first half of the 14th century."
+        },
+        {
+          "source_id": "oriental-depth-2026-12:ibn-kabar1950",
+          "locus": "part I, p. 4 (PDF image 26), chapters 16–18",
+          "claim": "The list places the order of the liturgies in chapter 17, after daily and nightly prayers and before the Great Fast and Holy Week."
         }
       ],
-      "limitations": "The Arabic guide was not opened. The live records say that it is about a century older than the Ritual Order of Gabriel V.",
+      "limitations": "The order of the liturgies is chapter 17 in the Arabic list. The details of the readings and additional cups are still known here through Renaudot.",
       "reception": "Coptic Church, not in communion with Rome."
     },
     {
@@ -450,9 +475,24 @@
           "source_id": "oriental-depth-2026-12:mercer1915",
           "locus": "pp. 5–7, 178–180 and 215–216",
           "claim": "The manuscript and the comparison."
+        },
+        {
+          "source_id": "oriental-depth-2026-12:mercer1915",
+          "locus": "Facsimile pp. 393–394, junction of MS pp. 34b and 35a, and translation at PDF p. 313, lines 8–11",
+          "claim": "The priest says the prayer of penitence and a psalm of David. No list of six intervenes before the prayer addressing God as alone holy."
+        },
+        {
+          "source_id": "oriental-depth-2026-12:mercer1915",
+          "locus": "Translation pp. 348–349, especially p. 349, lines 5–8",
+          "claim": "The Spirit proceeds from the Father. Both Father and Son occur in the following clause about worship."
+        },
+        {
+          "source_id": "oriental-depth-2026-12:mercer1915",
+          "locus": "p. 392, contents and description of Mercer 3",
+          "claim": "The common order occupies pp. 34b–84a and the Apostles pp. 84a–106b. Thirteen further anaphoras are listed."
         }
       ],
-      "limitations": "One manuscript stands for the use of its day. It was not opened here.",
+      "limitations": "Mercer reproduces the common order and the Apostles in facsimile. Only the opening is cited here directly from the manuscript image. The Creed is cited in his translation. This manuscript cannot establish uniform practice.",
       "reception": "Ethiopian Orthodox Church, not in communion with Rome."
     },
     {
@@ -1101,15 +1141,20 @@
         },
         {
           "component": "rubrics",
-          "before": "Severus tells of the lifting up in the 10th century, without candles and cross.",
-          "after": "The middle piece is held up with candles and cross while the priest calls “Holy things to the holy”; the people answer “Lord, have mercy”.",
+          "before": "Severus describes the elevation in the tenth century without mentioning candles or a cross.",
+          "after": "The people answer the deacon twice with Lord, have mercy. The priest then raises the central piece with both hands and proclaims Holy things to the holy. The people bow their heads.",
           "locus_before": "Renaudot 1847, p. 246",
-          "locus_after": "Ritual Order, as quoted by Renaudot, p. 246",
+          "locus_after": "ʿAbdallah, p. 194, f. 67v and Renaudot 1847, p. 245",
           "evidence": [
             {
+              "source_id": "eastern-origins-2026-12:abdallah1962",
+              "locus": "p. 194, ff. 67v–68r",
+              "claim": "With heads uncovered and hands raised, the people answer the deacon twice with Lord, have mercy. The priest raises the central piece with both hands and calls Holy things to the holy. The people bow their heads. The priest then uses the piece dipped in the Blood to make a cross over the Body."
+            },
+            {
               "source_id": "oriental-depth-2026-12:renaudot1847-i",
-              "locus": "pp. 245–246",
-              "claim": "Quotation from the Ritual Order and from Severus."
+              "locus": "pp. 245–246, from Gabriel Patriarcha in Rituali to the account of Severus",
+              "claim": "Gabriel’s passage has the response before the elevation. Renaudot mentions a raised cross as an addition in a later copy. At the foot of p. 245 he introduces the author of the Scientia ecclesiastica. That account gives candles, a cross, a subsequent response and kneeling on Sundays. Severus follows separately on p. 246."
             }
           ]
         },
@@ -1147,9 +1192,29 @@
           "source_id": "oriental-depth-2026-12:renaudot1847-i",
           "locus": "pp. 224, 245–246 and 261–262",
           "claim": "Renaudot quotes and sums up the Ritual Order."
+        },
+        {
+          "source_id": "eastern-origins-2026-12:abdallah1962",
+          "locus": "pp. 188–190, ff. 61r–64r, including p. 189 n. 1",
+          "claim": "The priest makes three signs over the loaf and three over the cup in the account of the Last Supper. During the invocation he makes another three over each before calling it the holy Body or the precious Blood. The order then forbids further priestly blessings. The editor flags a cancelled repetition at f. 61v."
+        },
+        {
+          "source_id": "eastern-origins-2026-12:abdallah1962",
+          "locus": "p. 194, ff. 67v–68r",
+          "claim": "With heads uncovered and hands raised, the people answer the deacon twice with Lord, have mercy. The priest raises the central piece with both hands and calls Holy things to the holy. The people bow their heads. The priest then uses the piece dipped in the Blood to make a cross over the Body."
+        },
+        {
+          "source_id": "eastern-origins-2026-12:abdallah1962",
+          "locus": "pp. 196–198, ff. 69v–72r",
+          "claim": "The priest receives the Body and drinks from the cup. Some servers receive dipped portions. For others the priest gives the Body and the deacon gives the Blood by spoon. There are different words for giving both together and for giving the Body alone."
+        },
+        {
+          "source_id": "oriental-depth-2026-12:renaudot1847-i",
+          "locus": "pp. 245–246, from Gabriel Patriarcha in Rituali to the account of Severus",
+          "claim": "Gabriel’s passage has the response before the elevation. Renaudot mentions a raised cross as an addition in a later copy. At the foot of p. 245 he introduces the author of the Scientia ecclesiastica. That account gives candles, a cross, a subsequent response and kneeling on Sundays. Severus follows separately on p. 246."
         }
       ],
-      "limitations": "The Ritual Order was read only as quoted by Renaudot. It is said to be the work of Gabriel V.",
+      "limitations": "The Arabic order attributed to Gabriel was checked for St Basil. The three ways of receiving Communion are Renaudot’s classification. His quotation on p. 261 and his general account on p. 262 describe the minister’s part differently. Ibn Kabar’s chapter remains unchecked.",
       "comparison_ids": [],
       "historical_parentage": "attributed",
       "git_ancestry": false,
@@ -1225,15 +1290,25 @@
         },
         {
           "component": "rubrics",
-          "before": "Gabriel V has people kneel on Sundays when the bread is lifted up.",
+          "before": "The order attributed to Gabriel has the people bow their heads at the elevation. A separate account specifies Sunday kneeling.",
           "after": "Standing at Communion.",
-          "locus_before": "Renaudot 1847, p. 246",
+          "locus_before": "ʿAbdallah, p. 194, f. 67v and Renaudot 1847, pp. 245–246",
           "locus_after": "Vansleb 1677, p. 97",
           "evidence": [
             {
               "source_id": "oriental-depth-2026-12:vansleb1677",
               "locus": "p. 97",
               "claim": "Custom 6 on Communion."
+            },
+            {
+              "source_id": "eastern-origins-2026-12:abdallah1962",
+              "locus": "p. 194, ff. 67v–68r",
+              "claim": "With heads uncovered and hands raised, the people answer the deacon twice with Lord, have mercy. The priest raises the central piece with both hands and calls Holy things to the holy. The people bow their heads. The priest then uses the piece dipped in the Blood to make a cross over the Body."
+            },
+            {
+              "source_id": "oriental-depth-2026-12:renaudot1847-i",
+              "locus": "pp. 245–246, from Gabriel Patriarcha in Rituali to the account of Severus",
+              "claim": "Gabriel’s passage has the response before the elevation. Renaudot mentions a raised cross as an addition in a later copy. At the foot of p. 245 he introduces the author of the Scientia ecclesiastica. That account gives candles, a cross, a subsequent response and kneeling on Sundays. Severus follows separately on p. 246."
             }
           ]
         },
@@ -1257,9 +1332,29 @@
           "source_id": "oriental-depth-2026-12:vansleb1677",
           "locus": "pp. 93–99",
           "claim": "The chapters on the Mass."
+        },
+        {
+          "source_id": "eastern-origins-2026-12:abdallah1962",
+          "locus": "pp. 181–182, ff. 55r–56r",
+          "claim": "The Pauline and Catholic Epistles have a Coptic reading and Arabic explanation. Acts is read in Coptic and Arabic. The Trisagion and the petition for the Gospel follow. The Gospel also receives an Arabic explanation."
+        },
+        {
+          "source_id": "eastern-origins-2026-12:abdallah1962",
+          "locus": "p. 194, ff. 67v–68r",
+          "claim": "With heads uncovered and hands raised, the people answer the deacon twice with Lord, have mercy. The priest raises the central piece with both hands and calls Holy things to the holy. The people bow their heads. The priest then uses the piece dipped in the Blood to make a cross over the Body."
+        },
+        {
+          "source_id": "eastern-origins-2026-12:abdallah1962",
+          "locus": "p. 200, end of the order of St Basil, including f. 74v",
+          "claim": "The priest washes the cup three times and cleans the spoon and paten. Near the dismissal he may read in Arabic if he has not memorized the Coptic words."
+        },
+        {
+          "source_id": "oriental-depth-2026-12:renaudot1847-i",
+          "locus": "pp. 245–246, from Gabriel Patriarcha in Rituali to the account of Severus",
+          "claim": "Gabriel’s passage has the response before the elevation. Renaudot mentions a raised cross as an addition in a later copy. At the foot of p. 245 he introduces the author of the Scientia ecclesiastica. That account gives candles, a cross, a subsequent response and kneeling on Sundays. Severus follows separately on p. 246."
         }
       ],
-      "limitations": "The book tells customs, not when they began.",
+      "limitations": "Vansleb describes customs without dating their origins. Bowing at the elevation and standing at Communion concern different moments. The order attributed to Gabriel also allows Arabic near the dismissal.",
       "comparison_ids": [],
       "historical_parentage": "attributed",
       "git_ancestry": false,
@@ -1611,13 +1706,23 @@
           "component": "ordinary",
           "before": "Gregory’s account does not tell it. The book of 1548 has a chant made of verses from several psalms.",
           "after": "Psalms 25, 61, 102, 103, 130 and 131.",
-          "locus_before": "1548, as described by Mercer, p. 152",
-          "locus_after": "British Library Or. 545, as described by Mercer, p. 152",
+          "locus_before": "Rome 1548, f. 158r (image 347)",
+          "locus_after": "Bezold, opening rubric (PDF p. 409) and Mercer, p. 152",
           "evidence": [
             {
               "source_id": "oriental-depth-2026-12:mercer1915",
               "locus": "p. 152",
               "claim": "The psalms at the beginning."
+            },
+            {
+              "source_id": "alexandrian-stages-bsb1548",
+              "locus": "f. 158r, left column (image 347)",
+              "claim": "Under INTROITVS MISSE the prayer joins verses about entering God’s house in his mercy and priests clothed with righteousness."
+            },
+            {
+              "source_id": "oriental-depth-2026-12:bezold1884",
+              "locus": "Opening rubric and note on the manuscripts, PDF p. 409",
+              "claim": "The text based on Or. 545 calls for a penitential prayer and six psalms. The translation numbers them 24, 60, 101, 102, 129 and 130."
             }
           ]
         },
@@ -1641,6 +1746,16 @@
           "source_id": "oriental-depth-2026-12:mercer1915",
           "locus": "pp. 6–7 and 152–153",
           "claim": "The manuscripts and the comparison of the opening prayers."
+        },
+        {
+          "source_id": "alexandrian-stages-bsb1548",
+          "locus": "f. 158r, left column (image 347)",
+          "claim": "Under INTROITVS MISSE the prayer joins verses about entering God’s house in his mercy and priests clothed with righteousness."
+        },
+        {
+          "source_id": "oriental-depth-2026-12:bezold1884",
+          "locus": "Opening rubric and note on the manuscripts, PDF p. 409",
+          "claim": "The text based on Or. 545 calls for a penitential prayer and six psalms. The translation numbers them 24, 60, 101, 102, 129 and 130."
         }
       ],
       "limitations": "Gregory’s account says nothing about these prayers. The printed book of 1548 is older than the manuscripts; what it leaves out need not be a later addition.",
@@ -1656,7 +1771,7 @@
       "kind": "revision",
       "status": "documented",
       "evidence_level": "scholarly-description",
-      "summary": "Mercer compares the manuscript of his day with older ones.",
+      "summary": "In the opening rubric Or. 545 lists six psalms after the prayer of penitence. Mercer 3 calls for a psalm of David. The Creed leaf of Or. 545 is lost.",
       "components": [
         "anaphoras",
         "ordinary"
@@ -1678,15 +1793,30 @@
         },
         {
           "component": "ordinary",
-          "before": "The Creed of the 17th-century manuscripts and of the book of 1548.",
-          "after": "Practically the same text; the Eastern Creed lacks “and the Son”.",
-          "locus_before": "Mercer, pp. 215–216",
-          "locus_after": "Mercer, pp. 215–216",
+          "before": "The Creed leaf is missing from Or. 545. Bezold’s other manuscript, Or. 546, names only the Father in the procession clause. The print of 1548 names both Father and Son there.",
+          "after": "Mercer’s translation names only the Father in the procession clause and both Father and Son in the words about worship.",
+          "locus_before": "Bezold, pp. 392–394 and Rome 1548, f. 163v (image 358)",
+          "locus_after": "Mercer, translation pp. 348–349",
           "evidence": [
             {
               "source_id": "oriental-depth-2026-12:mercer1915",
               "locus": "pp. 215–216",
               "claim": "The Creed and the words of 1548."
+            },
+            {
+              "source_id": "oriental-depth-2026-12:bezold1884",
+              "locus": "Opening note, PDF p. 409, and pp. 392 n. a, 393, 394 n. a",
+              "claim": "The leaf with the Creed is missing in A (Or. 545). The edition draws here on B (Or. 546). The text on p. 393 gives procession from the Father and worship with Father and Son."
+            },
+            {
+              "source_id": "alexandrian-stages-bsb1548",
+              "locus": "f. 163v, foot of left column and head of right (image 358)",
+              "claim": "The procession clause names the Father and the Son (እምአብ ወወልድ) before the separate clause about worship with the Father and the Son."
+            },
+            {
+              "source_id": "oriental-depth-2026-12:mercer1915",
+              "locus": "Translation pp. 348–349, especially p. 349, lines 5–8",
+              "claim": "The Spirit proceeds from the Father. Both Father and Son occur in the following clause about worship."
             }
           ]
         },
@@ -1695,12 +1825,17 @@
           "before": "The number in the manuscript of about 1670 was not looked up.",
           "after": "The Anaphora of the Apostles and thirteen others.",
           "locus_before": "not compared",
-          "locus_after": "Mercer, p. 5",
+          "locus_after": "Mercer, pp. 5 and 392",
           "evidence": [
             {
               "source_id": "oriental-depth-2026-12:mercer1915",
               "locus": "p. 5",
               "claim": "The anaphoras in the manuscript."
+            },
+            {
+              "source_id": "oriental-depth-2026-12:mercer1915",
+              "locus": "p. 392, contents and description of Mercer 3",
+              "claim": "The common order occupies pp. 34b–84a and the Apostles pp. 84a–106b. Thirteen further anaphoras are listed."
             }
           ]
         }
@@ -1710,9 +1845,39 @@
           "source_id": "oriental-depth-2026-12:mercer1915",
           "locus": "pp. 5, 178–180 and 215–216",
           "claim": "The comparison."
+        },
+        {
+          "source_id": "alexandrian-stages-bsb1548",
+          "locus": "f. 158r, left column (image 347)",
+          "claim": "Under INTROITVS MISSE the prayer joins verses about entering God’s house in his mercy and priests clothed with righteousness."
+        },
+        {
+          "source_id": "oriental-depth-2026-12:bezold1884",
+          "locus": "Opening rubric and note on the manuscripts, PDF p. 409",
+          "claim": "The text based on Or. 545 calls for a penitential prayer and six psalms. The translation numbers them 24, 60, 101, 102, 129 and 130."
+        },
+        {
+          "source_id": "oriental-depth-2026-12:mercer1915",
+          "locus": "Facsimile pp. 393–394, junction of MS pp. 34b and 35a, and translation at PDF p. 313, lines 8–11",
+          "claim": "The priest says the prayer of penitence and a psalm of David. No list of six intervenes before the prayer addressing God as alone holy."
+        },
+        {
+          "source_id": "oriental-depth-2026-12:bezold1884",
+          "locus": "Opening note, PDF p. 409, and pp. 392 n. a, 393, 394 n. a",
+          "claim": "The leaf with the Creed is missing in A (Or. 545). The edition draws here on B (Or. 546). The text on p. 393 gives procession from the Father and worship with Father and Son."
+        },
+        {
+          "source_id": "alexandrian-stages-bsb1548",
+          "locus": "f. 163v, foot of left column and head of right (image 358)",
+          "claim": "The procession clause names the Father and the Son (እምአብ ወወልድ) before the separate clause about worship with the Father and the Son."
+        },
+        {
+          "source_id": "oriental-depth-2026-12:mercer1915",
+          "locus": "Translation pp. 348–349, especially p. 349, lines 5–8",
+          "claim": "The Spirit proceeds from the Father. Both Father and Son occur in the following clause about worship."
         }
       ],
-      "limitations": "Only the manuscripts that Mercer used and the book of 1548 are meant. The later Catholic Missals were not compared.",
+      "limitations": "The opening can be compared in the Roman print, Bezold’s edition and the facsimile of Mercer 3. The Creed is a separate comparison with Or. 546 and Mercer’s translation. The other comparisons follow Mercer. These books need not descend from one another.",
       "comparison_ids": [],
       "historical_parentage": "attributed",
       "git_ancestry": false,
@@ -2920,9 +3085,9 @@
       "id": "oriental-depth-2026-12:gap-kabar-gabriel-arabic",
       "tradition_id": "coptic-bohairic-manuscripts",
       "period": "1301–1427",
-      "missing": "The Arabic text of the guide of Ibn Kabar and of the Ritual Order of Gabriel V.",
-      "next_source": "A printed edition or a manuscript of the guide, and A. ‘Abdallah’s edition of the Ritual Order (Cairo, 1962), which the live records name.",
-      "consequence": "The rows rest on quotations by Renaudot."
+      "missing": "The Arabic passages of Ibn Kabar on the languages of the readings and the filling of additional cups.",
+      "next_source": "Chapter 17 of Ibn Kabar’s Lamp of Darkness in an Arabic edition or a manuscript, identified in the 1950 first part, p. 4.",
+      "consequence": "The order of St Basil attributed to Gabriel V has been checked in Arabic. The corresponding details for Ibn Kabar still rest on Renaudot’s Latin account."
     },
     {
       "id": "oriental-depth-2026-12:gap-severus-arabic",
@@ -2931,14 +3096,6 @@
       "missing": "The Arabic text of the works of Severus of Ashmunein on the Mass.",
       "next_source": "A printed edition or a manuscript of the works that Renaudot and the article quote.",
       "consequence": "The rows rest on quotations by others."
-    },
-    {
-      "id": "oriental-depth-2026-12:gap-or545-compared",
-      "tradition_id": "geez-orthodox-manuscripts",
-      "period": "1548–1915",
-      "missing": "A direct comparison of British Library Or. 545, the book of 1548 and the manuscript of 1914.",
-      "next_source": "Pictures of Or. 545; C. Bezold’s text in Swainson, The Greek Liturgies (1884), which Mercer says was printed from it.",
-      "consequence": "The rows rest on Mercer’s comparison."
     },
     {
       "id": "oriental-depth-2026-12:gap-arbel-whole",

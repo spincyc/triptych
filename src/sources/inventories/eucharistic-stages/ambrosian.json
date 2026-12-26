@@ -51,7 +51,7 @@
       "inspection": "Complete publisher PDF acquired. Page 169/PDF 5, including notes 12–13, visually inspected against its page image on 2026-10-17.",
       "checked_on": "2026-10-17",
       "status": "inspected",
-      "limitations": "The author's own comparison of the books. His evidence for the Veronica Mass in 1475 was also checked in the Vatican images. Its removal in 1594 rests on him alone, because the book of 1594 was not read. The reason he suggests for the removal is, as he says himself, only probable."
+      "limitations": "Lang compares the 1475, 1499 and 1594 books. Independent readings of the Vatican copy of 1475 and the digital copy of 1594 confirm the contrast at 4 February. The reason for the change remains conjectural."
     },
     {
       "id": "ambrosian-ward-1996",
@@ -188,8 +188,8 @@
       "title": "Missale Ambrosianum Federici Card. Borromaei iussu recognitum et editum, Venice: Ioannes Zanettus (engraved frame: Io. Iacobus Comus), 1609; Národní knihovna České republiky, 33 B 22 (Manuscriptorium)",
       "url": "http://www.manuscriptorium.com/apps/index.php?direct=record&pid=NKCR__-NKCR__33_B_000022_2Y1YFN1-cs",
       "kind": "primary-book",
-      "inspection": "Institutional IIIF images retrieved 2026-10-22 and viewed: IMG 9 engraved title (Missale Ambrosianum ... Federici Card. Borromaei ... Iussu recognitum, & editum; frame imprint Venetiis apud Io. Iacobum Comum M.D.C.IX; Prague ownership inscription of 1630); IMG 11 Federico Borromeo's letter to the Milanese clergy (no dateline); IMG 16 February calendar; IMG 290 Sanctoral for early February; IMG 444, fol. 202v, register and colophon Venetiis apud Ioannem Zanettum M.DC.IX.",
-      "checked_on": "2026-10-22",
+      "inspection": "Institutional IIIF images retrieved 2026-10-22 and viewed: IMG 9 engraved title (Missale Ambrosianum ... Federici Card. Borromaei ... Iussu recognitum, & editum; frame imprint Venetiis apud Io. Iacobum Comum M.D.C.IX; Prague ownership inscription of 1630); IMG 11 Federico Borromeo's letter to the Milanese clergy (no dateline); IMG 16 February calendar; IMG 290 Sanctoral for early February; IMG 444, fol. 202v, register and colophon Venetiis apud Ioannem Zanettum M.DC.IX. Reopened the digitized Prague witness and read selected passages in the Order, including images 156, 163–166 and 168–169. Image 163 is printed f. 62r. Image 169 is f. 65r.",
+      "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "Only some images were read; they may not be used commercially. The frame of the title and the colophon name different printers of Venice. A Missa S. Caroli printed at Milan in 1611 is bound in after fol. 202 and does not belong to the book of 1609."
     },
@@ -282,6 +282,16 @@
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "A reference article of 1907. Nothing on this page rests on it."
+    },
+    {
+      "id": "ambrosian-visconti-1594-book",
+      "title": "Missale Ambrosianum Gasparis, Milan, 1594, apud Pacificum Pontium, Google Books D_crbn8sgpgC",
+      "url": "https://books.google.com/books?id=D_crbn8sgpgC&pg=PP5",
+      "kind": "primary-book",
+      "inspection": "Read title PP5, letter PP7–8, February calendar PP10, selected openings from the Order and Canon ff. 106r–116r, saints ff. 206r–v and final register PT1. The Google viewer numbers versos with the suffix -IA1. The letter dated 1 March 1594 orders adoption within one or two months from publication. The catalogue associates the book with Vincenzo Sabbio. The title reads apud Pacificum Pontium. The register gives Milan and 1594.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "No equation with BL Legg 137 or Rome Y g 5 from catalogue metadata alone. The title names the house of issue. These pages do not independently establish the press operator. The February sequence supplies evidence at one date only."
     }
   ],
   "stages": [
@@ -320,36 +330,56 @@
           "claim": "Original images directly attest the Veronica proper, Gospel sequence and ending before the Agatha proper."
         }
       ],
-      "limitations": "This one Mass was read on the page. Its date in the calendar comes from a scholar, and its removal in 1594 was not checked independently. The book of 1499 has it too, which does not show that the two books are the same.",
+      "limitations": "The proper was checked on the page, the date in the earlier calendar rests on Lang. The Mass is reported in 1499. It is absent from the corresponding February sequence in the 1594 copy examined.",
       "reception": "Historical Latin Ambrosian use of the Milanese Church; no claim of universal Roman reception or continuous unchanged use."
     },
     {
       "id": "ambrosian-1594",
       "tradition_id": "ambrosian-milan",
-      "label": "Masses of the saints after the Council of Trent",
-      "date_label": "1594",
+      "label": "Visconti’s Ambrosian Missal",
+      "date_label": "1594, with letter of 1 March",
       "start_year": 1594,
       "end_year": 1594,
       "date_kind": "publication",
       "status": "documented",
-      "scope": "Veronica removal only; other revision contents remain unexamined.",
+      "scope": "Mandate, February calendar and proper, selected parts of the Order and Canon.",
       "components": [
         "calendar",
-        "propers"
+        "propers",
+        "ordinary",
+        "anaphoras",
+        "rubrics"
       ],
-      "witness_ids": [],
-      "witness_label": "Missale Ambrosianum, Milan, 1594; British Library Legg 137, described by Lang as Pacifico Da Ponte.",
-      "summary": "The feast of Veronica is no longer in the book cited.",
+      "witness_ids": [
+        "latin-missal:ambrosianum-visconti-1594"
+      ],
+      "witness_label": "Milan 1594, apud Pacificum Pontium, Google Books D_crbn8sgpgC",
+      "summary": "Gaspare Visconti orders clergy bound to the Ambrosian rite to use the revised Missal. On 4 February it directs the reader to the Mass of the Chair of Peter. The priest and ministers alternate Judica me. The names in Communicantes stop at Calimerius.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "ambrosian-lang-2017",
           "locus": "p. 169 n. 13",
           "claim": "Names the 1594 comparator for removal."
+        },
+        {
+          "source_id": "ambrosian-visconti-1594-book",
+          "locus": "PP5, PP7–8 and PT1",
+          "claim": "The title names Gaspar and Pacificus Pontius. In the letter Gaspar says that his predecessor Charles began the revision. He reports consulting old books and manuscripts. He orders the use of this Missal instead of others in private, solemn and conventual Masses. The city has one month from publication and the rest of the diocese two."
+        },
+        {
+          "source_id": "ambrosian-visconti-1594-book",
+          "locus": "PP10 and f. 206r–v, PA206 and PA206-IA1",
+          "claim": "Blaise, the Chair of Peter at Antioch and Agatha occupy 3–5 February. The middle entry refers to the Roman Chair in January at f. 196."
+        },
+        {
+          "source_id": "ambrosian-visconti-1594-book",
+          "locus": "ff. 106r–v, 112r and 115r–116r",
+          "claim": "The Order includes the psalm at the entrance, the shorter list of local saints in the Canon and separate directions for the dead at the dismissal."
         }
       ],
-      "limitations": "The printer differs from the catalogue entries that name Sabbio; the exact shelfmark must be used to find the copy. It is not said that 1594 was the first book without the Mass of Veronica. The Institutio of 1981, n. 7, looking back, says that the Missal of 1594 is not far from the printing of 1475 but takes some items from Pius V's Missal; it does not list them. The edition of 1640, which was read, lacks the Mass of Veronica; this fits a removal in 1594 but does not prove it. The letter of 1609 says that Archbishop Gaspar (Visconti) had the missal corrected, printed and promulgated, and that Federico kept the changes of the latest edition in common use. It gives no year, so by itself it does not date that edition to 1594. The book of 1609 already lacks the Mass of Veronica. The two printers' names can be explained: the Missale Ambrosianum of 1594 was issued under Archbishop Gaspare Visconti by the publisher of the curia, Pacifico da Ponte (apud Pacificum Pontium), and printed by Vincenzo Sabbio (Impressum per Vincentium Sabbium). St. Charles Borromeo's books of 1582 and 1588 were Ambrosian Breviaries, not Missals. Visconti's edition of 1594 completed the revision of the Missal after Trent that Borromeo had planned.",
-      "reception": "Historical Latin Ambrosian use of the Milanese Church; no claim of universal Roman reception or continuous unchanged use."
+      "limitations": "The decree dates the instruction. The book gives a year of publication, so the two deadlines cannot safely be expressed as fixed calendar dates. Sabbio is a catalogue attribution. The Mass of Veronica is absent at the date examined. Its removal cannot yet be assigned to a particular decree or explained by a stated motive.",
+      "reception": "The archbishop addresses clergy including regulars bound to the rite. The mandate distinguishes those in the city from those elsewhere in the diocese. The dates of actual local compliance are unknown."
     },
     {
       "id": "ambrosian-1609",
@@ -365,7 +395,8 @@
         "calendar",
         "propers",
         "rubrics",
-        "anaphoras"
+        "anaphoras",
+        "ordinary"
       ],
       "witness_ids": [
         "western:ambrosian-1609-prague-33b22"
@@ -388,9 +419,14 @@
           "source_id": "ambrosian-1609-book",
           "locus": "IMG 16 February calendar; IMG 290 Sanctoral",
           "claim": "4 February is the Chair of Peter at Antioch; no Veronica proper between Blaise and Agatha."
+        },
+        {
+          "source_id": "ambrosian-1609-book",
+          "locus": "Images 156, 163–166 and 168–169",
+          "claim": "The entrance still has Judica me. The Canon names the emperor as well as the king and duke. Before receiving the Host the priest says Panem caelestem accipiam."
         }
       ],
-      "limitations": "The letter names kinds of change but no single Mass, and has no date. Only the images named were read; the book was not compared with 1594 or 1640. Frame and colophon name different printers (Comus, Zanettus).",
+      "limitations": "The letter is undated and names categories of change. Only selected passages were compared with 1594 and 1640. The title frame and colophon name Comus and Zanettus respectively.",
       "reception": "The letter urges the priests of the Milanese Church to use the book; actual use is not established. The copy was in Prague by 1630."
     },
     {
@@ -1044,8 +1080,8 @@
       "to_stage": "ambrosian-1594",
       "kind": "revision",
       "status": "documented",
-      "evidence_level": "scholarly-description",
-      "summary": "Veronica feast and proper Mass disappear.",
+      "evidence_level": "text-collated",
+      "summary": "By 1594 the Feast of the Chair of Peter at Antioch occupies Veronica’s former February date.",
       "components": [
         "calendar",
         "propers"
@@ -1053,15 +1089,25 @@
       "changes": [
         {
           "component": "propers",
-          "before": "Veronica Mass with Mark 5: 21–43.",
-          "after": "The Mass is removed.",
-          "locus_before": "1475 ff. 35 r–36 r; 1499 f. 35 r–v",
-          "locus_after": "1594 British Library Legg 137; exact page not supplied",
+          "before": "The proper of Veronica includes the Gospel beginning at Mark 5:21. The Mass of Agatha follows.",
+          "after": "The calendar and proper give the Chair of Peter at Antioch on 4 February. Its Mass is taken from the January feast at f. 196.",
+          "locus_before": "Vatican Inc. III. 420, ff. 35r–36r (canvases 76–78)",
+          "locus_after": "Milan 1594, February calendar and f. 206v (PP10 and PA206-IA1)",
           "evidence": [
             {
               "source_id": "ambrosian-lang-2017",
               "locus": "p. 169 nn. 12–13",
               "claim": "Comparative description of removal."
+            },
+            {
+              "source_id": "ambrosian-vatican-1475",
+              "locus": "Vatican Inc. III. 420 ff. 35r–36r, canvases 76–78",
+              "claim": "The Veronica proper closes before Agatha."
+            },
+            {
+              "source_id": "ambrosian-visconti-1594-book",
+              "locus": "February calendar PP10 and PA206-IA1, left column",
+              "claim": "The Chair of Peter at Antioch between Blaise and Agatha refers to the January Mass. There is no Veronica entry at this date."
             }
           ]
         }
@@ -1071,9 +1117,19 @@
           "source_id": "ambrosian-lang-2017",
           "locus": "p. 169",
           "claim": "Reports feast excision."
+        },
+        {
+          "source_id": "ambrosian-vatican-1475",
+          "locus": "Vatican Inc. III. 420 ff. 35r–36r, canvases 76–78",
+          "claim": "The Veronica proper closes before Agatha."
+        },
+        {
+          "source_id": "ambrosian-visconti-1594-book",
+          "locus": "February calendar PP10 and PA206-IA1, left column",
+          "claim": "The Chair of Peter at Antioch between Blaise and Agatha refers to the January Mass. There is no Veronica entry at this date."
         }
       ],
-      "limitations": "Known from a scholar; the books were not searched or compared again here. The editions between were not examined, so the one book does not follow directly on the other. The reason for the removal is Lang's probable explanation.",
+      "limitations": "The February entries were checked against the images. The calendar date in 1475 and the witness of 1499 come from Lang. The first omission and its cause remain unknown.",
       "comparison_ids": [],
       "historical_parentage": "attributed"
     },
@@ -1121,7 +1177,7 @@
           "claim": "The later book was read on the page."
         }
       ],
-      "limitations": "Both books were read, but only for this Mass. The entry in the calendar of 1475 is given by Lang and is not counted as a change that was compared. The edition of 1594 between them has not been seen. The removal therefore falls between 1499 (Lang) and 1609, and its date is not known. The one book does not follow directly on the other. Image 290 and all twelve months of the calendar (images 15–26) were read again: Veronica appears nowhere in the calendar of 1609.",
+      "limitations": "Only the specified proper was compared. Lang reports Veronica in 1499. The 1594 calendar and f. 206v attest the other observance by that date. No direct dependence between these two editions is inferred.",
       "comparison_ids": [],
       "historical_parentage": "unestablished"
     },
@@ -1169,7 +1225,7 @@
           "claim": "The later book was read on the page."
         }
       ],
-      "limitations": "Both books were read, but only for one Mass, over 165 years, with editions between that were not seen (1594 and others). This does not date the removal, and 1640 is not the first book without the Mass. Lang's report for 1594 and the calendar date of 1475 rest on him. The one book does not follow directly on the other. Federico Borromeo's printing of 1609, which was read, already lacks the Mass of Veronica, so 1640 is not the earliest book read without it.",
+      "limitations": "Only the specified proper was compared. Lang reports Veronica in 1499. The 1594 calendar and f. 206v attest the other observance by that date. No direct dependence between these two editions is inferred.",
       "comparison_ids": [],
       "historical_parentage": "unestablished"
     },
@@ -1632,6 +1688,425 @@
       "limitations": "What changed between Pozzobonelli’s missal of 1751 and that of 1902 was read in the edition of 1913 for the Order of Mass, the Canon and Holy Thursday only. The rest has still to be compared.",
       "comparison_ids": [],
       "historical_parentage": "attributed"
+    },
+    {
+      "id": "ambrosian-1594-to-1609-order",
+      "from_stage": "ambrosian-1594",
+      "to_stage": "ambrosian-1609",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "The psalm, confession and shorter list of saints remain. The Canon of 1609 sets out seasonal variants between the common forms.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "After Introibo the priest and ministers alternate Psalm 42. For the dead and from Palm Sunday inclusive until Holy Saturday exclusive the psalm, doxology and repeated antiphon drop out.",
+          "after": "The same exchange and exceptions remain. In the shorter form Introibo leads to Confitemini and confession.",
+          "locus_before": "1594, f. 106r–v (PA106 and PA106-IA1)",
+          "locus_after": "1609, image 156, left column and top right",
+          "evidence": [
+            {
+              "source_id": "ambrosian-visconti-1594-book",
+              "locus": "f. 106r–v (PA106 and PA106-IA1)",
+              "claim": "After Introibo the priest and ministers alternate Psalm 42. For the dead and from Palm Sunday inclusive until Holy Saturday exclusive the psalm, doxology and repeated antiphon drop out."
+            },
+            {
+              "source_id": "ambrosian-1609-book",
+              "locus": "image 156, left column and top right",
+              "claim": "The same exchange and exceptions remain. In the shorter form Introibo leads to Confitemini and confession."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The priest names Ambrose after Peter and Paul both when confessing and when asking for intercession. The ministers answer Deo gratias and Misereatur.",
+          "after": "Ambrose stands at both points. The ministers again say Deo gratias before Misereatur.",
+          "locus_before": "1594, f. 106v, left column",
+          "locus_after": "1609, image 156, right column",
+          "evidence": [
+            {
+              "source_id": "ambrosian-visconti-1594-book",
+              "locus": "f. 106v, left column",
+              "claim": "The priest names Ambrose after Peter and Paul both when confessing and when asking for intercession. The ministers answer Deo gratias and Misereatur."
+            },
+            {
+              "source_id": "ambrosian-1609-book",
+              "locus": "image 156, right column",
+              "claim": "Ambrose stands at both points. The ministers again say Deo gratias before Misereatur."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "After the pope and the local pontiff the text gives a place for the emperor and one for Rege Duce nostro.",
+          "after": "The same two secular commemorations follow the pope and pontiff. The comparison concerns the print, excluding handwritten annotations.",
+          "locus_before": "1594, f. 112r (PA112), left column",
+          "locus_after": "1609, image 163, f. 62r, left column",
+          "evidence": [
+            {
+              "source_id": "ambrosian-visconti-1594-book",
+              "locus": "f. 112r (PA112), left column",
+              "claim": "After the pope and the local pontiff the text gives a place for the emperor and one for Rege Duce nostro."
+            },
+            {
+              "source_id": "ambrosian-1609-book",
+              "locus": "image 163, f. 62r, left column",
+              "claim": "The same two secular commemorations follow the pope and pontiff. The comparison concerns the print, excluding handwritten annotations."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "N. and N. follow famulorum famularumque tuarum before the direction to pray briefly with hands joined.",
+          "after": "The corresponding place has N. and N. before the pause.",
+          "locus_before": "1594, f. 112r, Memento",
+          "locus_after": "1609, image 163, f. 62r, Memento",
+          "evidence": [
+            {
+              "source_id": "ambrosian-visconti-1594-book",
+              "locus": "f. 112r, Memento",
+              "claim": "N. and N. follow famulorum famularumque tuarum before the direction to pray briefly with hands joined."
+            },
+            {
+              "source_id": "ambrosian-1609-book",
+              "locus": "image 163, f. 62r, Memento",
+              "claim": "The corresponding place has N. and N. before the pause."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The apostolic list includes Matthew between Bartholomew and Simon. The last three named saints are Nabor, Felix and Calimerius. The text then commemorates all the saints.",
+          "after": "Matthew remains in the list. The columns end with Nabor, Felix and Calimerius and pass to all the saints.",
+          "locus_before": "1594, f. 112r, right column",
+          "locus_after": "1609, image 163, f. 62r, columns of names",
+          "evidence": [
+            {
+              "source_id": "ambrosian-visconti-1594-book",
+              "locus": "f. 112r, right column",
+              "claim": "The apostolic list includes Matthew between Bartholomew and Simon. The last three named saints are Nabor, Felix and Calimerius. The text then commemorates all the saints."
+            },
+            {
+              "source_id": "ambrosian-1609-book",
+              "locus": "image 163, f. 62r, columns of names",
+              "claim": "Matthew remains in the list. The columns end with Nabor, Felix and Calimerius and pass to all the saints."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The next heading after the common Communicantes directs the hands over the gifts for Hanc igitur.",
+          "after": "This interval contains special forms for Christmas, Epiphany, Easter, Ascension and Pentecost, including petitions for the newly baptized at Easter and Pentecost. The common Hanc igitur follows.",
+          "locus_before": "1594, ff. 112r–v (PA112 and PA112-IA1)",
+          "locus_after": "1609, images 163–164, f. 62r–v",
+          "evidence": [
+            {
+              "source_id": "ambrosian-visconti-1594-book",
+              "locus": "ff. 112r–v (PA112 and PA112-IA1)",
+              "claim": "The next heading after the common Communicantes directs the hands over the gifts for Hanc igitur."
+            },
+            {
+              "source_id": "ambrosian-1609-book",
+              "locus": "images 163–164, f. 62r–v",
+              "claim": "This interval contains special forms for Christmas, Epiphany, Easter, Ascension and Pentecost, including petitions for the newly baptized at Easter and Pentecost. The common Hanc igitur follows."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "After Quam oblationem the priest goes to the corner of the altar, washes and dries his fingers without speaking and returns to the middle.",
+          "after": "The same silent washing and return precede Qui pridie.",
+          "locus_before": "1594, f. 112v, left column",
+          "locus_after": "1609, image 164, f. 62v, right column",
+          "evidence": [
+            {
+              "source_id": "ambrosian-visconti-1594-book",
+              "locus": "f. 112v, left column",
+              "claim": "After Quam oblationem the priest goes to the corner of the altar, washes and dries his fingers without speaking and returns to the middle."
+            },
+            {
+              "source_id": "ambrosian-1609-book",
+              "locus": "image 164, f. 62v, right column",
+              "claim": "The same silent washing and return precede Qui pridie."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "After the words over the cup the priest genuflects, rises and shows it. The command beginning Mandans quoque speaks of Christ’s death, resurrection and return.",
+          "after": "The same three elements follow the direction to show the cup. The priest replaces and covers it and adores again.",
+          "locus_before": "1594, f. 112v, right column",
+          "locus_after": "1609, image 165, f. 63r, left column",
+          "evidence": [
+            {
+              "source_id": "ambrosian-visconti-1594-book",
+              "locus": "f. 112v, right column",
+              "claim": "After the words over the cup the priest genuflects, rises and shows it. The command beginning Mandans quoque speaks of Christ’s death, resurrection and return."
+            },
+            {
+              "source_id": "ambrosian-1609-book",
+              "locus": "image 165, f. 63r, left column",
+              "claim": "The same three elements follow the direction to show the cup. The priest replaces and covers it and adores again."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The priest says Corpus tuum frangitur as he divides the Host, Sanguis tuus while detaching a particle and Commixtio when putting it in the chalice. The Confractorium leads to the Lord’s Prayer.",
+          "after": "The three formulas keep that order before the Confractorium and the introduction to the Lord’s Prayer.",
+          "locus_before": "1594, f. 113v (PA113-IA1)",
+          "locus_after": "1609, image 166, f. 63v",
+          "evidence": [
+            {
+              "source_id": "ambrosian-visconti-1594-book",
+              "locus": "f. 113v (PA113-IA1)",
+              "claim": "The priest says Corpus tuum frangitur as he divides the Host, Sanguis tuus while detaching a particle and Commixtio when putting it in the chalice. The Confractorium leads to the Lord’s Prayer."
+            },
+            {
+              "source_id": "ambrosian-1609-book",
+              "locus": "image 166, f. 63v",
+              "claim": "The three formulas keep that order before the Confractorium and the introduction to the Lord’s Prayer."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "After Domine non sum dignus three times, the priest holds both parts of the Host. Quid retribuam leads to Panem caelestem accipiam.",
+          "after": "The question and the answer about bread remain before reception. The question returns with the answer about the cup after the Host.",
+          "locus_before": "1594, f. 115r (PA115), right column",
+          "locus_after": "1609, image 168, right column",
+          "evidence": [
+            {
+              "source_id": "ambrosian-visconti-1594-book",
+              "locus": "f. 115r (PA115), right column",
+              "claim": "After Domine non sum dignus three times, the priest holds both parts of the Host. Quid retribuam leads to Panem caelestem accipiam."
+            },
+            {
+              "source_id": "ambrosian-1609-book",
+              "locus": "image 168, right column",
+              "claim": "The question and the answer about bread remain before reception. The question returns with the answer about the cup after the Host."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "Without the Kyrie, Requiem aeternam and its response lead to Animae omnium fidelium defunctorum. After requiescant in pace and Amen the priest says Placeat and gives no blessing.",
+          "after": "The same sequence omits the Kyrie and the blessing. The prayer includes all the faithful departed.",
+          "locus_before": "1594, f. 115v (PA115-IA1), column break",
+          "locus_after": "1609, image 169, f. 65r, left column",
+          "evidence": [
+            {
+              "source_id": "ambrosian-visconti-1594-book",
+              "locus": "f. 115v (PA115-IA1), column break",
+              "claim": "Without the Kyrie, Requiem aeternam and its response lead to Animae omnium fidelium defunctorum. After requiescant in pace and Amen the priest says Placeat and gives no blessing."
+            },
+            {
+              "source_id": "ambrosian-1609-book",
+              "locus": "image 169, f. 65r, left column",
+              "claim": "The same sequence omits the Kyrie and the blessing. The prayer includes all the faithful departed."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The priest bows with hands joined. Placeat addresses Deus and has servitutis nostrae with two singular forms of obtuli. In the ordinary order the blessing and John follow.",
+          "after": "The same possessive and verbs remain. The opening of John again marks a genuflection at the Incarnation.",
+          "locus_before": "1594, ff. 115v–116r",
+          "locus_after": "1609, image 169, f. 65r",
+          "evidence": [
+            {
+              "source_id": "ambrosian-visconti-1594-book",
+              "locus": "ff. 115v–116r",
+              "claim": "The priest bows with hands joined. Placeat addresses Deus and has servitutis nostrae with two singular forms of obtuli. In the ordinary order the blessing and John follow."
+            },
+            {
+              "source_id": "ambrosian-1609-book",
+              "locus": "image 169, f. 65r",
+              "claim": "The same possessive and verbs remain. The opening of John again marks a genuflection at the Incarnation."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "ambrosian-visconti-1594-book",
+          "locus": "ff. 106r–v, 112r–113v, 115r–116r",
+          "claim": "Selected readings in the Order of Mass of 1594."
+        },
+        {
+          "source_id": "ambrosian-1609-book",
+          "locus": "Prague 33 B 22, images 156, 163–166, 168–169",
+          "claim": "Corresponding passages in the Order of Mass of 1609."
+        }
+      ],
+      "limitations": "The comparison covers only the passages identified. An adjacent heading can govern a prayer without being part of its wording. These books do not by themselves date the first change or establish practice in a particular church. No inference of descent.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished"
+    },
+    {
+      "id": "ambrosian-1609-to-1640-order",
+      "from_stage": "ambrosian-1609",
+      "to_stage": "ambrosian-1640",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "The opening loses the psalm. The commemoration of the dead and the instructions for the dismissal become more specific.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "A full Judica me, doxology and repeated antiphon normally intervene before Confitemini.",
+          "after": "The reply to Introibo leads directly to Confitemini and the confession in the printed Order.",
+          "locus_before": "1609, image 156",
+          "locus_after": "1640, p. 191",
+          "evidence": [
+            {
+              "source_id": "ambrosian-1609-book",
+              "locus": "image 156",
+              "claim": "A full Judica me, doxology and repeated antiphon normally intervene before Confitemini."
+            },
+            {
+              "source_id": "ambrosian-1640-book",
+              "locus": "p. 191",
+              "claim": "The reply to Introibo leads directly to Confitemini and the confession in the printed Order."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The last three names in the columns are Nabor, Felix and Calimerius.",
+          "after": "The same three names precede the collective commemoration of all the saints.",
+          "locus_before": "1609, image 163, f. 62r",
+          "locus_after": "1640, p. 202",
+          "evidence": [
+            {
+              "source_id": "ambrosian-1609-book",
+              "locus": "image 163, f. 62r",
+              "claim": "The last three names in the columns are Nabor, Felix and Calimerius."
+            },
+            {
+              "source_id": "ambrosian-1640-book",
+              "locus": "p. 202",
+              "claim": "The same three names precede the collective commemoration of all the saints."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The deacon is marked at Procedamus cum pace.",
+          "after": "The instruction assigns the verse to the deacon or, failing him, the priest himself.",
+          "locus_before": "1609, image 169, f. 65r",
+          "locus_after": "1640, pp. 210–211, ordinary dismissal",
+          "evidence": [
+            {
+              "source_id": "ambrosian-1609-book",
+              "locus": "image 169, f. 65r",
+              "claim": "The deacon is marked at Procedamus cum pace."
+            },
+            {
+              "source_id": "ambrosian-1640-book",
+              "locus": "pp. 210–211, ordinary dismissal",
+              "claim": "The instruction assigns the verse to the deacon or, failing him, the priest himself."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "After the response to Requiem aeternam the petition begins Animae omnium fidelium defunctorum.",
+          "after": "The petition begins Animae istorum et omnium fidelium defunctorum. The rubric also mentions the response to Dominus vobiscum explicitly. The blessing is still omitted.",
+          "locus_before": "1609, image 169, f. 65r",
+          "locus_after": "1640, p. 210, dismissal for the dead",
+          "evidence": [
+            {
+              "source_id": "ambrosian-1609-book",
+              "locus": "image 169, f. 65r",
+              "claim": "After the response to Requiem aeternam the petition begins Animae omnium fidelium defunctorum."
+            },
+            {
+              "source_id": "ambrosian-1640-book",
+              "locus": "p. 210, dismissal for the dead",
+              "claim": "The petition begins Animae istorum et omnium fidelium defunctorum. The rubric also mentions the response to Dominus vobiscum explicitly. The blessing is still omitted."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "ambrosian-1609-book",
+          "locus": "Prague 33 B 22, images 156, 163 and 169",
+          "claim": "Selected readings in the Order of Mass of 1609."
+        },
+        {
+          "source_id": "ambrosian-1640-book",
+          "locus": "pp. 191, 202, 210–211",
+          "claim": "Corresponding passages in the Order of Mass of 1640."
+        }
+      ],
+      "limitations": "The comparison covers only the passages identified. An adjacent heading can govern a prayer without being part of its wording. These books do not by themselves date the first change or establish practice in a particular church. No inference of descent.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished"
+    },
+    {
+      "id": "ambrosian-1475-to-1594-saints",
+      "from_stage": "ambrosian-1475",
+      "to_stage": "ambrosian-1594",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "Ambrose disappears from the list of the Communicantes by 1594. He still appears in the confession.",
+      "components": [
+        "anaphoras"
+      ],
+      "changes": [
+        {
+          "component": "anaphoras",
+          "before": "The list continues after Calimerius and includes Ambrose.",
+          "after": "After Calimerius the text passes directly to the collective commemoration of all the saints.",
+          "locus_before": "1475, f. 112r, Communicantes",
+          "locus_after": "1594, f. 112r, right column, PA112",
+          "evidence": [
+            {
+              "source_id": "ambrosian-vatican-1475",
+              "locus": "f. 112r, Communicantes",
+              "claim": "The list continues after Calimerius and includes Ambrose."
+            },
+            {
+              "source_id": "ambrosian-visconti-1594-book",
+              "locus": "f. 112r, right column, PA112",
+              "claim": "After Calimerius the text passes directly to the collective commemoration of all the saints."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "ambrosian-vatican-1475",
+          "locus": "f. 112r, Communicantes",
+          "claim": "The list continues after Calimerius and includes Ambrose."
+        },
+        {
+          "source_id": "ambrosian-visconti-1594-book",
+          "locus": "f. 112r, right column, PA112",
+          "claim": "After Calimerius the text passes directly to the collective commemoration of all the saints."
+        },
+        {
+          "source_id": "ambrosian-visconti-1594-book",
+          "locus": "f. 106v",
+          "claim": "The name of Ambrose remains in the Confiteor."
+        }
+      ],
+      "limitations": "This comparison establishes a latest date for the shorter list. The 1560 text is still known here through scholarship. No date of first removal or textual descent is inferred.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished"
     }
   ],
   "gaps": [
@@ -1647,9 +2122,9 @@
       "id": "ambrosian-gap-1594",
       "tradition_id": "ambrosian-milan",
       "period": "1475–1751",
-      "missing": "The book of 1594 itself (the removal of Veronica, the two printers' names and what was taken from Pius V), and exactly which Masses changed among 1594, 1609, 1640, 1712 and 1751. Federico Borromeo's edition of 1609 now has its own entry (Prague 33 B 22). Its letter says that Archbishop Gaspar, the successor of Charles Borromeo, had the missal corrected, printed and promulgated. (The letter gives no year; that this is the printing of 1594 rests on the years when Gaspare Visconti was archbishop and on Lang's report for 1594.) The letter lists the kinds of change made in 1609, and the book lacks the Mass of Veronica. Archinto's edition of 1712 now has its own entry; its Order of Mass was compared with 1640 and 1751 (copy BSB Res/2 Liturg. 182), and its letter describes a corrected reprint.",
-      "next_source": "BL Legg 137 or Alessandrina Y g 5 (1594); the 1609 prefaces named as restored, compared with 1594 and 1640; 1751 title photographs on archive.org (exsultet-1669, unidentified copy) are not confirmed. Searches of B3Kat, archive.org and Europeana on 22 October 2026 found no digital copy of 1594, 1751 or 1902.",
-      "consequence": "The Mass of Veronica was removed between 1499 (Lang) and the book of 1609, which was read. There is no complete line from 1475 to 1751."
+      "missing": "The full differences among the editions of 1594, 1609, 1640, 1712 and 1751 and the sources of the changes attributed to the Roman Missal of Pius V. The title of this 1594 copy names Pacifico da Ponte. A separate imprint or press record for Vincenzo Sabbio is still needed.",
+      "next_source": "Compare original copies BL Legg 137 and Rome, Biblioteca Alessandrina Y g 5, against D_crbn8sgpgC, especially the final register and preliminary leaves. Check each restored preface mentioned in 1609.",
+      "consequence": "The February proper and the selected prayers can be dated to individual books. The first year of omission of Veronica and a complete collation remain open."
     },
     {
       "id": "ambrosian-gap-first-reform",
@@ -1671,8 +2146,8 @@
       "id": "ambrosian-gap-images",
       "tradition_id": "ambrosian-milan",
       "period": "All sampled transitions",
-      "missing": "Images of the typical edition of 1902 and of the book of 1594. The books of 1954 and 1981 have now been compared for four texts, and the Mass of Veronica in 1475 and 1640 was compared on the pages.",
-      "next_source": "A copy of the typical edition of 1902 in a library (Ward cites pp. 330 and 401–402), to test at those places the censor's certificate that the book of 1954 agrees with it; the book of 1594, BL Legg 137.",
+      "missing": "Images of the 1902 typical edition itself at the places cited by Ward. The Order in a conforming printing and the later certificate do not supply those pages in the original. The 1594 copy and its 4 February entry are now directly checked.",
+      "next_source": "The typical edition of 1902, pp. 330 and 401–402, to compare with the certified reprint of 1954.",
       "consequence": "The texts have been compared only at certain places. No transcription and no liturgical text is reprinted here."
     },
     {

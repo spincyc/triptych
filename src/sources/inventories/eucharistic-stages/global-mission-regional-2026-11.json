@@ -57,8 +57,8 @@
       "id": "global-mission-goa-diamper",
       "label": "Goa Padroado & Synod of Diamper Cross-Rite Intersection",
       "family": "latin",
-      "scope": "Portuguese Padroado / Archdiocese of Goa legislative intervention (Synod of Diamper 1599, Coimbra 1606) imposing Latinizing modifications on the East Syriac Qurbana in Malabar.",
-      "coverage_note": "A law made under the Latin see of Goa that reached into another rite, recorded here beside Gouvea's book of 1606 on the Malabar page. It is not part of the series of Syriac books printed for the Syro-Malabar Church."
+      "scope": "The five provincial councils of Goa and the intervention of the archbishop of Goa in the East Syriac Qurbana at Diamper.",
+      "coverage_note": "The Roman rules for the Latin clergy, the proposed translation of Roman books and the prescribed changes to the Malabar Mass have distinct scopes."
     },
     {
       "id": "global-mission-india-adaptations",
@@ -602,10 +602,10 @@
       "title": "Concilia provinciae Quebecensis I–IV (Québec: Delisle, 1870)",
       "url": "https://archive.org/details/cihm_02900",
       "kind": "primary-act",
-      "inspection": "Page 20 (image n24) was read in the text layer: decree V of the first council, 1851. All churches of the province are to keep the Roman Breviary and Missal, 'received long since in the Church of Quebec'. The printing of 1852 (cihm_22335) has the same.",
-      "checked_on": "2026-12-23",
+      "inspection": "Read the title and the printed pages 20, 30, 36, 49–50, 61–62, 64, 66–67 and 97 as images. Compared the provision on the Missal with p. 55 of the 1852 printing.",
+      "checked_on": "2026-12-26",
       "status": "inspected",
-      "limitations": "Text layer only."
+      "limitations": "A collected edition of the reviewed acts. Decree numbers differ between printings."
     },
     {
       "id": "global-mission-regional-2026-11:quebec1853-turgeon",
@@ -626,6 +626,16 @@
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "A reference article."
+    },
+    {
+      "id": "global-mission-regional-2026-11:quebec-acts-1852",
+      "title": "Acta et decreta primi concilii provinciae Quebecensis (Quebec, Augustin Côté, 1852)",
+      "url": "https://archive.org/download/cihm_22335/cihm_22335.pdf",
+      "kind": "primary-act",
+      "inspection": "Read the title, decree on the Missal p. 55, review and permissions pp. 75–77, 80, 82 on the images.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "This printing includes appendices with petitions and responses. A petition by itself is no proof that the request was granted."
     }
   ],
   "stages": [
@@ -790,19 +800,35 @@
       "scope": "Decree of the first council of Quebec on the Roman Breviary and Missal, and the order to use only the Roman Ritual.",
       "components": [
         "rubrics",
-        "chant"
+        "chant",
+        "propers"
       ],
       "witness_ids": [
         "western:quebec-provincial-council-1851-roman-transition"
       ],
-      "witness_label": "First Provincial Council of Quebec, 1851, decree V (printed 1852 and 1870)",
+      "witness_label": "First Provincial Council of Quebec, decree on the Missal (II in the 1852 printing, V in 1870)",
       "summary": "The first council of Quebec (1851) ordered all churches of the province to keep the Roman Breviary and Missal. It says that both had long been received in the Church of Quebec, so this was no new Mass. The change came in the other rites: from 1 January 1854 only the Roman Ritual was to be used.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
+          "source_id": "global-mission-regional-2026-11:quebec-acts-1852",
+          "locus": "1852 printing, p. 55, II, Decretum de Breviario ac Missali",
+          "claim": "The council requires the long-received Roman books, preserves religious privileges and provides for offices granted by Rome."
+        },
+        {
           "source_id": "global-mission-regional-2026-11:quebec1851-concilia",
-          "locus": "P. 20, decree V",
-          "claim": "Orders the Roman Breviary and Missal, 'received long since', to be kept in the whole province."
+          "locus": "1870 collection, p. 20, decree V",
+          "claim": "The same rule on the Missal appears under a different number."
+        },
+        {
+          "source_id": "global-mission-regional-2026-11:quebec1851-concilia",
+          "locus": "1870 collection, p. 30, decree XXI",
+          "claim": "The bishops ask to add the word immaculate in the prayers and preface for the Conception of Mary."
+        },
+        {
+          "source_id": "global-mission-regional-2026-11:quebec-acts-1852",
+          "locus": "1852 printing, pp. 75–77",
+          "claim": "The Roman instruction distinguishes review from positive approval of every decree. The Propaganda decree of 6 July 1852 requires modifications."
         },
         {
           "source_id": "global-mission-regional-2026-11:quebec1853-turgeon",
@@ -1115,9 +1141,39 @@
           "source_id": "global-mission-regional-2026-11:gedsh-diamper",
           "locus": "Whole entry",
           "claim": "Reports that Ros wrote in 1604 that Menezes had altered the acts sent to Rome."
+        },
+        {
+          "source_id": "missions-2026-12:rivara-goa",
+          "locus": "Diamper, action V, p. 380",
+          "claim": "Pending other directions or printed books from Rome, correct the existing missals before allowing their use."
+        },
+        {
+          "source_id": "missions-2026-12:rivara-goa",
+          "locus": "Diamper, action V, pp. 381–382",
+          "claim": "Remove the clause about the pledge from the words over the chalice. After the elevation say that it is a pledge for us until the end of the age, changing vobis to nobis and the time expression."
+        },
+        {
+          "source_id": "missions-2026-12:rivara-goa",
+          "locus": "Diamper, action V, p. 382, first Item",
+          "claim": "In the chalice formula insert aeterni and mysterium fidei. Follow the Roman Canon in the words and the Roman Missal in the bows and acts of adoration."
+        },
+        {
+          "source_id": "missions-2026-12:rivara-goa",
+          "locus": "Diamper, action V, p. 382, second Item",
+          "claim": "In the prayer about judgment speak of our bodies illumined by the splendour of truth, in place of our souls illumined by knowledge of truth."
+        },
+        {
+          "source_id": "missions-2026-12:rivara-goa",
+          "locus": "Diamper, action V, p. 383, first two items",
+          "claim": "In two petitions the deacon must name pope and local bishop in place of the patriarch of Babylon and bishop. The first calls the pope pastor of the whole Catholic Church."
+        },
+        {
+          "source_id": "missions-2026-12:rivara-goa",
+          "locus": "Diamper, action V, p. 383, third item",
+          "claim": "The deacon is to commemorate Mary as mother of the living and true God in place of mother of Christ."
         }
       ],
-      "limitations": "Read in English, from the Portuguese acts. The printed acts may differ from what was decided in June 1599. The Syriac books changed after the synod were not seen.",
+      "limitations": "The printed acts were read in Portuguese through Rivara and in Geddes’s English. They may differ from the decisions of June 1599. The Syriac books in use after the synod were not examined.",
       "reception": "Enforced under Portuguese Padroado governance in Malabar and resisted in the 1653 Coonan Cross schism; later partially reversed by 20th-century Syro-Malabar liturgical restoration."
     },
     {
@@ -1769,6 +1825,145 @@
       ],
       "limitations": "The signed letter and the printed booklet were not seen. The Dicastery's entry does not name the diocese of San Cristóbal de las Casas.",
       "reception": "Authorizes optional local use strictly within the five named indigenous communities of San Cristobal de las Casas."
+    },
+    {
+      "id": "global-mission-regional-2026-11:quebec-solemnities-1852",
+      "tradition_id": "global-mission-quebec-roman",
+      "label": "The Sunday Mass of a feast in Quebec",
+      "date_label": "20 June 1852",
+      "start_year": 1852,
+      "end_year": 1852,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Province of Quebec, solemnities kept on the Sunday after the feast.",
+      "components": [
+        "propers",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Propaganda Fide, decree reporting the audience of Pius IX",
+      "summary": "The pope permits the Mass of specified feasts on the following Sunday. In churches without a sung Mass one Mass may use the festal prayers.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "global-mission-regional-2026-11:quebec-acts-1852",
+          "locus": "1852 printing, p. 80, decree on solemnities, audience of 20 June",
+          "claim": "The concession covers the Purification, Joseph, John the Baptist, the Assumption, Mary’s Nativity, Michael and the parish patron or title. The feast may have solemn Mass and Vespers on the following Sunday even on a Sunday of the second class, with the required commemorations."
+        },
+        {
+          "source_id": "global-mission-regional-2026-11:quebec-acts-1852",
+          "locus": "1852 printing, p. 80, second clause",
+          "claim": "Where Mass is not sung one Mass of the feast is celebrated with its commemorations. The decree cites the precedent for the Assumption of 13 May 1819."
+        },
+        {
+          "source_id": "global-mission-regional-2026-11:quebec-acts-1852",
+          "locus": "1852 printing, p. 82, audience of 29 February",
+          "claim": "A separate remedy for omitted Masses for the people requires the number of Masses set by the local ordinary."
+        }
+      ],
+      "limitations": "The decree specifies a list of feasts. It does not establish what every parish celebrated.",
+      "reception": "A Roman concession answering the provincial bishops."
+    },
+    {
+      "id": "global-mission-regional-2026-11:quebec-council-1854",
+      "tradition_id": "global-mission-quebec-roman",
+      "label": "Communion during Mass in Quebec",
+      "date_label": "28 May–4 June 1854, Roman review in 1855",
+      "start_year": 1854,
+      "end_year": 1855,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Second Provincial Council of Quebec, decrees VI and X.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Concilia provinciae Quebecensis, II",
+      "summary": "The council asks priests to explain the ceremonies, encourages frequent Communion and directs them to distribute it during Mass whenever possible.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "global-mission-regional-2026-11:quebec1851-concilia",
+          "locus": "Second council, decree VI, pp. 49–50",
+          "claim": "The approved rites include the rubrics of the Missal. They are to be observed exactly at Mass."
+        },
+        {
+          "source_id": "global-mission-regional-2026-11:quebec1851-concilia",
+          "locus": "Decree X §2, pp. 61–62",
+          "claim": "The council encourages frequent sacramental Communion and cautions preachers against frightening away those properly disposed."
+        },
+        {
+          "source_id": "global-mission-regional-2026-11:quebec1851-concilia",
+          "locus": "Decree X §4, p. 64",
+          "claim": "Give Communion during Mass whenever possible. Giving it before or after Mass requires a reasonable cause."
+        },
+        {
+          "source_id": "global-mission-regional-2026-11:quebec1851-concilia",
+          "locus": "Decree X §8, pp. 66–67",
+          "claim": "Priests are to avoid haste, study the rubrics and frequently explain the ceremonies during Mass."
+        },
+        {
+          "source_id": "global-mission-regional-2026-11:quebec1851-concilia",
+          "locus": "Propaganda Fide decree, p. 97",
+          "claim": "The council met from 28 May to 4 June 1854. Pius IX approved the congregation’s decision on 13 May 1855. The decree of 7 July calls for publication in accordance with the instruction."
+        }
+      ],
+      "limitations": "These are provincial norms. They do not measure how often people received Communion.",
+      "reception": "The Roman decree of 7 July 1855 records the papal audience."
+    },
+    {
+      "id": "global-mission-regional-2026-11:goa-latin-1606",
+      "tradition_id": "global-mission-goa-diamper",
+      "label": "The corrected Malabar Mass in Latin",
+      "date_label": "1606",
+      "start_year": 1606,
+      "end_year": 1606,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "A Latin translation of the East Syriac order printed with the account of Diamper.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Coimbra edition of 1606 through Rivara’s reprint",
+      "summary": "The Latin order follows several of the prescribed changes, including the move of the pledge clause after showing the chalice. In the petitions it omits two expressions in the directions.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "missions-2026-12:rivara-goa",
+          "locus": "Prologue and p. 529, title",
+          "claim": "Rivara reproduces the material published with Gouvea in Coimbra in 1606. The Mass claims to translate the corrected Syriac order into Latin."
+        },
+        {
+          "source_id": "missions-2026-12:rivara-goa",
+          "locus": "Malabar Mass, p. 533, before the Trisagion",
+          "claim": "The priest speaks of bodies illumined by the splendour of truth."
+        },
+        {
+          "source_id": "missions-2026-12:rivara-goa",
+          "locus": "Malabar Mass, pp. 533–534, petitions",
+          "claim": "The deacon names pope and bishop in both places. The first omits the proposed title of pastor of the whole Catholic Church."
+        },
+        {
+          "source_id": "missions-2026-12:rivara-goa",
+          "locus": "Malabar Mass, p. 534, Commemoremus",
+          "claim": "The commemoration calls Mary mother of the living God, Saviour and Redeemer. It lacks the adjective meaning true in the proposed correction."
+        },
+        {
+          "source_id": "missions-2026-12:rivara-goa",
+          "locus": "Malabar Mass, p. 547, words over the gifts",
+          "claim": "The chalice formula includes aeterni and mysterium fidei. The celebrant kneels and shows the consecrated gifts to the people in turn."
+        },
+        {
+          "source_id": "missions-2026-12:rivara-goa",
+          "locus": "Malabar Mass, pp. 547–548, after showing the chalice",
+          "claim": "After replacing the chalice the priest calls it a pledge for us until the end of the age and continues with three acclamations of glory."
+        }
+      ],
+      "limitations": "The comparison concerns two sections of a later reprint. It does not establish the readings of a Syriac altar book.",
+      "reception": "The translation documents a published order. It does not show how often the priests followed it."
     }
   ],
   "transitions": [
@@ -3411,7 +3606,7 @@
       "to_stage": "global-mission-regional-2026-11:quebec-council-1851",
       "kind": "reception",
       "status": "provisional",
-      "evidence_level": "scholarly-description",
+      "evidence_level": "primary-description",
       "summary": "The ritual of 1703 already has Mass said by the Roman Missal. The council of 1851 ordered that Missal to be kept, as long received. Only the ritual for the other sacraments changed, in 1854.",
       "components": [
         "rubrics"
@@ -3424,9 +3619,14 @@
           "claim": "Has Mass said according to the rubrics of the Roman Missal."
         },
         {
+          "source_id": "global-mission-regional-2026-11:quebec-acts-1852",
+          "locus": "1852 printing, p. 55, II, Decretum de Breviario ac Missali",
+          "claim": "The council requires the long-received Roman books, preserves religious privileges and provides for offices granted by Rome."
+        },
+        {
           "source_id": "global-mission-regional-2026-11:quebec1851-concilia",
-          "locus": "P. 20, decree V",
-          "claim": "Orders the Roman Missal to be kept, as long received."
+          "locus": "1870 collection, p. 20, decree V",
+          "claim": "The same rule on the Missal appears under a different number."
         }
       ],
       "limitations": "No missals from Quebec parishes were seen, so use in practice is not shown.",
@@ -4123,6 +4323,378 @@
       "historical_parentage": "established",
       "git_ancestry": false,
       "text_inheritance": false
+    },
+    {
+      "id": "global-mission-regional-2026-11:quebec-1851-to-solemnities",
+      "from_stage": "global-mission-regional-2026-11:quebec-council-1851",
+      "to_stage": "global-mission-regional-2026-11:quebec-solemnities-1852",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Rome specifies Sunday observance for a group of feasts.",
+      "components": [
+        "propers",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "propers",
+          "before": "The council orders the Roman books with the offices granted for the province.",
+          "after": "The listed feasts may have solemn Mass on the following Sunday with commemorations. A church without a sung Mass has one Mass of the feast.",
+          "locus_before": "1852 printing, p. 55, II, Decretum de Breviario ac Missali",
+          "locus_after": "1852 printing, p. 80, decree on solemnities, audience of 20 June",
+          "evidence": [
+            {
+              "source_id": "global-mission-regional-2026-11:quebec-acts-1852",
+              "locus": "1852 printing, p. 55, II, Decretum de Breviario ac Missali",
+              "claim": "The council requires the long-received Roman books, preserves religious privileges and provides for offices granted by Rome."
+            },
+            {
+              "source_id": "global-mission-regional-2026-11:quebec-acts-1852",
+              "locus": "1852 printing, p. 80, decree on solemnities, audience of 20 June",
+              "claim": "The concession covers the Purification, Joseph, John the Baptist, the Assumption, Mary’s Nativity, Michael and the parish patron or title. The feast may have solemn Mass and Vespers on the following Sunday even on a Sunday of the second class, with the required commemorations."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "global-mission-regional-2026-11:quebec-acts-1852",
+          "locus": "1852 printing, p. 55, II, Decretum de Breviario ac Missali",
+          "claim": "The council requires the long-received Roman books, preserves religious privileges and provides for offices granted by Rome."
+        },
+        {
+          "source_id": "global-mission-regional-2026-11:quebec-acts-1852",
+          "locus": "1852 printing, p. 80, decree on solemnities, audience of 20 June",
+          "claim": "The concession covers the Purification, Joseph, John the Baptist, the Assumption, Mary’s Nativity, Michael and the parish patron or title. The feast may have solemn Mass and Vespers on the following Sunday even on a Sunday of the second class, with the required commemorations."
+        },
+        {
+          "source_id": "global-mission-regional-2026-11:quebec-acts-1852",
+          "locus": "1852 printing, p. 80, second clause",
+          "claim": "Where Mass is not sung one Mass of the feast is celebrated with its commemorations. The decree cites the precedent for the Assumption of 13 May 1819."
+        }
+      ],
+      "limitations": "The grant concerns these solemnities only.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "global-mission-regional-2026-11:quebec-1851-to-1854",
+      "from_stage": "global-mission-regional-2026-11:quebec-council-1851",
+      "to_stage": "global-mission-regional-2026-11:quebec-council-1854",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The second council gives directions for carrying out the Roman rites.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The first council requires the Roman Missal already received in the province.",
+          "after": "The second council asks for Communion during Mass when possible. A reasonable cause is needed to distribute it before or after Mass.",
+          "locus_before": "1870 collection, p. 20, decree V",
+          "locus_after": "Decree X §4, p. 64",
+          "evidence": [
+            {
+              "source_id": "global-mission-regional-2026-11:quebec1851-concilia",
+              "locus": "1870 collection, p. 20, decree V",
+              "claim": "The same rule on the Missal appears under a different number."
+            },
+            {
+              "source_id": "global-mission-regional-2026-11:quebec1851-concilia",
+              "locus": "Decree X §4, p. 64",
+              "claim": "Give Communion during Mass whenever possible. Giving it before or after Mass requires a reasonable cause."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The first council names the books to keep.",
+          "after": "Priests are to study the rubrics and explain the ceremonies frequently during Mass.",
+          "locus_before": "1870 collection, p. 20, decree V",
+          "locus_after": "Decree X §8, pp. 66–67",
+          "evidence": [
+            {
+              "source_id": "global-mission-regional-2026-11:quebec1851-concilia",
+              "locus": "1870 collection, p. 20, decree V",
+              "claim": "The same rule on the Missal appears under a different number."
+            },
+            {
+              "source_id": "global-mission-regional-2026-11:quebec1851-concilia",
+              "locus": "Decree X §8, pp. 66–67",
+              "claim": "Priests are to avoid haste, study the rubrics and frequently explain the ceremonies during Mass."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "global-mission-regional-2026-11:quebec1851-concilia",
+          "locus": "1870 collection, p. 20, decree V",
+          "claim": "The same rule on the Missal appears under a different number."
+        },
+        {
+          "source_id": "global-mission-regional-2026-11:quebec1851-concilia",
+          "locus": "Second council, decree VI, pp. 49–50",
+          "claim": "The approved rites include the rubrics of the Missal. They are to be observed exactly at Mass."
+        },
+        {
+          "source_id": "global-mission-regional-2026-11:quebec1851-concilia",
+          "locus": "Decree X §2, pp. 61–62",
+          "claim": "The council encourages frequent sacramental Communion and cautions preachers against frightening away those properly disposed."
+        },
+        {
+          "source_id": "global-mission-regional-2026-11:quebec1851-concilia",
+          "locus": "Decree X §4, p. 64",
+          "claim": "Give Communion during Mass whenever possible. Giving it before or after Mass requires a reasonable cause."
+        },
+        {
+          "source_id": "global-mission-regional-2026-11:quebec1851-concilia",
+          "locus": "Decree X §8, pp. 66–67",
+          "claim": "Priests are to avoid haste, study the rubrics and frequently explain the ceremonies during Mass."
+        },
+        {
+          "source_id": "global-mission-regional-2026-11:quebec1851-concilia",
+          "locus": "Propaganda Fide decree, p. 97",
+          "claim": "The council met from 28 May to 4 June 1854. Pius IX approved the congregation’s decision on 13 May 1855. The decree of 7 July calls for publication in accordance with the instruction."
+        }
+      ],
+      "limitations": "The second decree adds directions. Earlier parish practice remains to be checked.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "global-mission-regional-2026-11:goa-1585-to-diamper",
+      "from_stage": "missions-2026-12:goa-1585",
+      "to_stage": "global-mission-regional-2026-11:goa-diamper-1599",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The provincial proposal to translate the Roman Missal and the diocesan order to correct existing books differ.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "For the Christians of Malabar the council proposes translating the reformed Roman Missal and Breviary into Chaldean while Latin cannot be used. It also directs a review of existing Chaldean books.",
+          "after": "Pending other directions or printed books from Rome, correct the existing missals before allowing their use.",
+          "locus_before": "Goa III, pp. 148–149, decrees 6–7",
+          "locus_after": "Diamper, action V, p. 380",
+          "evidence": [
+            {
+              "source_id": "missions-2026-12:rivara-goa",
+              "locus": "Goa III, pp. 148–149, decrees 6–7",
+              "claim": "For the Christians of Malabar the council proposes translating the reformed Roman Missal and Breviary into Chaldean while Latin cannot be used. It also directs a review of existing Chaldean books."
+            },
+            {
+              "source_id": "missions-2026-12:rivara-goa",
+              "locus": "Diamper, action V, p. 380",
+              "claim": "Pending other directions or printed books from Rome, correct the existing missals before allowing their use."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "missions-2026-12:rivara-goa",
+          "locus": "Goa III, pp. 148–149, decrees 6–7",
+          "claim": "For the Christians of Malabar the council proposes translating the reformed Roman Missal and Breviary into Chaldean while Latin cannot be used. It also directs a review of existing Chaldean books."
+        },
+        {
+          "source_id": "missions-2026-12:rivara-goa",
+          "locus": "Diamper, action V, p. 380",
+          "claim": "Pending other directions or printed books from Rome, correct the existing missals before allowing their use."
+        }
+      ],
+      "limitations": "These are two distinct projects. The decree gives no evidence of a completed translation of the Roman Missal.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "global-mission-regional-2026-11:diamper-to-latin-1606",
+      "from_stage": "global-mission-regional-2026-11:goa-diamper-1599",
+      "to_stage": "global-mission-regional-2026-11:goa-latin-1606",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The Latin order agrees in the consecration and the prayer about judgment. Two petitions are shorter than the instructions.",
+      "components": [
+        "ordinary",
+        "anaphoras"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "In the prayer about judgment speak of our bodies illumined by the splendour of truth, in place of our souls illumined by knowledge of truth.",
+          "after": "The priest speaks of bodies illumined by the splendour of truth.",
+          "locus_before": "Diamper, action V, p. 382, second Item",
+          "locus_after": "Malabar Mass, p. 533, before the Trisagion",
+          "evidence": [
+            {
+              "source_id": "missions-2026-12:rivara-goa",
+              "locus": "Diamper, action V, p. 382, second Item",
+              "claim": "In the prayer about judgment speak of our bodies illumined by the splendour of truth, in place of our souls illumined by knowledge of truth."
+            },
+            {
+              "source_id": "missions-2026-12:rivara-goa",
+              "locus": "Malabar Mass, p. 533, before the Trisagion",
+              "claim": "The priest speaks of bodies illumined by the splendour of truth."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "In two petitions the deacon must name pope and local bishop in place of the patriarch of Babylon and bishop. The first calls the pope pastor of the whole Catholic Church.",
+          "after": "The deacon names pope and bishop in both places. The first omits the proposed title of pastor of the whole Catholic Church.",
+          "locus_before": "Diamper, action V, p. 383, first two items",
+          "locus_after": "Malabar Mass, pp. 533–534, petitions",
+          "evidence": [
+            {
+              "source_id": "missions-2026-12:rivara-goa",
+              "locus": "Diamper, action V, p. 383, first two items",
+              "claim": "In two petitions the deacon must name pope and local bishop in place of the patriarch of Babylon and bishop. The first calls the pope pastor of the whole Catholic Church."
+            },
+            {
+              "source_id": "missions-2026-12:rivara-goa",
+              "locus": "Malabar Mass, pp. 533–534, petitions",
+              "claim": "The deacon names pope and bishop in both places. The first omits the proposed title of pastor of the whole Catholic Church."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The deacon is to commemorate Mary as mother of the living and true God in place of mother of Christ.",
+          "after": "The commemoration calls Mary mother of the living God, Saviour and Redeemer. It lacks the adjective meaning true in the proposed correction.",
+          "locus_before": "Diamper, action V, p. 383, third item",
+          "locus_after": "Malabar Mass, p. 534, Commemoremus",
+          "evidence": [
+            {
+              "source_id": "missions-2026-12:rivara-goa",
+              "locus": "Diamper, action V, p. 383, third item",
+              "claim": "The deacon is to commemorate Mary as mother of the living and true God in place of mother of Christ."
+            },
+            {
+              "source_id": "missions-2026-12:rivara-goa",
+              "locus": "Malabar Mass, p. 534, Commemoremus",
+              "claim": "The commemoration calls Mary mother of the living God, Saviour and Redeemer. It lacks the adjective meaning true in the proposed correction."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "In the chalice formula insert aeterni and mysterium fidei. Follow the Roman Canon in the words and the Roman Missal in the bows and acts of adoration.",
+          "after": "The chalice formula includes aeterni and mysterium fidei. The celebrant kneels and shows the consecrated gifts to the people in turn.",
+          "locus_before": "Diamper, action V, p. 382, first Item",
+          "locus_after": "Malabar Mass, p. 547, words over the gifts",
+          "evidence": [
+            {
+              "source_id": "missions-2026-12:rivara-goa",
+              "locus": "Diamper, action V, p. 382, first Item",
+              "claim": "In the chalice formula insert aeterni and mysterium fidei. Follow the Roman Canon in the words and the Roman Missal in the bows and acts of adoration."
+            },
+            {
+              "source_id": "missions-2026-12:rivara-goa",
+              "locus": "Malabar Mass, p. 547, words over the gifts",
+              "claim": "The chalice formula includes aeterni and mysterium fidei. The celebrant kneels and shows the consecrated gifts to the people in turn."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "Remove the clause about the pledge from the words over the chalice. After the elevation say that it is a pledge for us until the end of the age, changing vobis to nobis and the time expression.",
+          "after": "After replacing the chalice the priest calls it a pledge for us until the end of the age and continues with three acclamations of glory.",
+          "locus_before": "Diamper, action V, pp. 381–382",
+          "locus_after": "Malabar Mass, pp. 547–548, after showing the chalice",
+          "evidence": [
+            {
+              "source_id": "missions-2026-12:rivara-goa",
+              "locus": "Diamper, action V, pp. 381–382",
+              "claim": "Remove the clause about the pledge from the words over the chalice. After the elevation say that it is a pledge for us until the end of the age, changing vobis to nobis and the time expression."
+            },
+            {
+              "source_id": "missions-2026-12:rivara-goa",
+              "locus": "Malabar Mass, pp. 547–548, after showing the chalice",
+              "claim": "After replacing the chalice the priest calls it a pledge for us until the end of the age and continues with three acclamations of glory."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "missions-2026-12:rivara-goa",
+          "locus": "Diamper, action V, p. 380",
+          "claim": "Pending other directions or printed books from Rome, correct the existing missals before allowing their use."
+        },
+        {
+          "source_id": "missions-2026-12:rivara-goa",
+          "locus": "Diamper, action V, pp. 381–382",
+          "claim": "Remove the clause about the pledge from the words over the chalice. After the elevation say that it is a pledge for us until the end of the age, changing vobis to nobis and the time expression."
+        },
+        {
+          "source_id": "missions-2026-12:rivara-goa",
+          "locus": "Diamper, action V, p. 382, first Item",
+          "claim": "In the chalice formula insert aeterni and mysterium fidei. Follow the Roman Canon in the words and the Roman Missal in the bows and acts of adoration."
+        },
+        {
+          "source_id": "missions-2026-12:rivara-goa",
+          "locus": "Diamper, action V, p. 382, second Item",
+          "claim": "In the prayer about judgment speak of our bodies illumined by the splendour of truth, in place of our souls illumined by knowledge of truth."
+        },
+        {
+          "source_id": "missions-2026-12:rivara-goa",
+          "locus": "Diamper, action V, p. 383, first two items",
+          "claim": "In two petitions the deacon must name pope and local bishop in place of the patriarch of Babylon and bishop. The first calls the pope pastor of the whole Catholic Church."
+        },
+        {
+          "source_id": "missions-2026-12:rivara-goa",
+          "locus": "Diamper, action V, p. 383, third item",
+          "claim": "The deacon is to commemorate Mary as mother of the living and true God in place of mother of Christ."
+        },
+        {
+          "source_id": "missions-2026-12:rivara-goa",
+          "locus": "Prologue and p. 529, title",
+          "claim": "Rivara reproduces the material published with Gouvea in Coimbra in 1606. The Mass claims to translate the corrected Syriac order into Latin."
+        },
+        {
+          "source_id": "missions-2026-12:rivara-goa",
+          "locus": "Malabar Mass, p. 533, before the Trisagion",
+          "claim": "The priest speaks of bodies illumined by the splendour of truth."
+        },
+        {
+          "source_id": "missions-2026-12:rivara-goa",
+          "locus": "Malabar Mass, pp. 533–534, petitions",
+          "claim": "The deacon names pope and bishop in both places. The first omits the proposed title of pastor of the whole Catholic Church."
+        },
+        {
+          "source_id": "missions-2026-12:rivara-goa",
+          "locus": "Malabar Mass, p. 534, Commemoremus",
+          "claim": "The commemoration calls Mary mother of the living God, Saviour and Redeemer. It lacks the adjective meaning true in the proposed correction."
+        },
+        {
+          "source_id": "missions-2026-12:rivara-goa",
+          "locus": "Malabar Mass, p. 547, words over the gifts",
+          "claim": "The chalice formula includes aeterni and mysterium fidei. The celebrant kneels and shows the consecrated gifts to the people in turn."
+        },
+        {
+          "source_id": "missions-2026-12:rivara-goa",
+          "locus": "Malabar Mass, pp. 547–548, after showing the chalice",
+          "claim": "After replacing the chalice the priest calls it a pledge for us until the end of the age and continues with three acclamations of glory."
+        }
+      ],
+      "limitations": "The two sections appear in the same reprint. Their agreement cannot independently verify either the proceedings of 1599 or local performance.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
     }
   ],
   "gaps": [
@@ -4146,9 +4718,9 @@
       "id": "global-mission-regional-2026-11:gap-quebec-missals",
       "tradition_id": "global-mission-quebec-roman",
       "period": "1659–1854",
-      "missing": "Copies of the Missale Parisiense (and of Rouen and other French diocesan missals) from parishes of New France; the exact decrees on the Mass of the Quebec Provincial Councils of 1851/1854; and the rescripts of Pius IX.",
-      "next_source": "Actes et décrets du premier et second Concile provincial de Québec (1851, 1854) and BAnQ/Archdiocese of Quebec parish altar missal inventories.",
-      "consequence": "That Quebec moved from Gallican to Roman usage is shown by the diocesan Rituals (1703, 1853), not yet by comparing Missals from parish altars."
+      "missing": "Dated altar missals with parish provenance in New France, including evidence for or against the use of Paris, Rouen or other French diocesan editions.",
+      "next_source": "BAnQ and archdiocesan inventories of parish altar books, with ownership inscriptions and additions in surviving copies.",
+      "consequence": "The provincial decrees and Roman replies establish rules. They do not demonstrate that parish churches changed from a French diocesan missal to the Roman Missal."
     },
     {
       "id": "global-mission-regional-2026-11:gap-chiapas-and-amazonia",
@@ -4186,9 +4758,9 @@
       "id": "global-mission-regional-2026-11:gap-goa-diamper-collation",
       "tradition_id": "global-mission-goa-diamper",
       "period": "1567–1775",
-      "missing": "A comparison of the decrees of the Provincial Councils of Goa on receiving the Latin Roman Missal (1567-1606, Archivo Portuguez-Oriental Fasc. 4), of Action V of Diamper and Gouvea's Latin Qurbana (Coimbra 1606), and of Francisco Roz's Syriac manuscript of 1603 with the Syriac editions of Rome 1774-1775.",
-      "next_source": "All of Action V in BNP purl.pt/17493; Archivo Portuguez-Oriental Fasc. 4; a study of the manuscript of Roz of 1603 at the Chavara Archives, Mannanam.",
-      "consequence": "Diamper (1599/1606) is documented as a law of the Portuguese patronage of Goa that brought in Latin usages. It is not said that an unbroken line of texts leads from it to 1774-1775."
+      "missing": "A check against the Coimbra printing itself of the rest of action V and the Latin Mass, and a comparison of Roz’s Syriac manuscript of 1603 with the Rome editions of 1774–1775.",
+      "next_source": "Coimbra 1606 at BNP purl.pt/17493, the Syriac manuscript at the Chavara Archives, Mannanam, and the Roman editions.",
+      "consequence": "Rivara permits a comparison of Goa, the Portuguese orders at Diamper and their partial counterparts in the Latin text. The relation to the later Syriac books remains unestablished."
     },
     {
       "id": "global-mission-regional-2026-11:gap-india-postconciliar",

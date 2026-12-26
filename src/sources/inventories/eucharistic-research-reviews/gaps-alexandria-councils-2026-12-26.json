@@ -1,0 +1,676 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "gaps-alexandria-councils-2026-12-26",
+  "title": "Alexandrian orders, Geʽez witnesses and Eastern councils",
+  "lane": "alexandria-councils",
+  "side": "eastern",
+  "checked_on": "2026-12-26",
+  "reviewed_on": "2026-12-26",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/alexandrian.json",
+  "coverage_rows": [
+    "melkite",
+    "ethiopian",
+    "eritrean",
+    "maronite"
+  ],
+  "baseline": "a380c76d37",
+  "assessment": {
+    "open": 35,
+    "narrowed": 8,
+    "closed": 3
+  },
+  "scope": "All questions in the listed dossiers at the baseline. An open question may have only a check against existing records. A narrowed question retains a specific unresolved part. Closed refers to the named question alone.",
+  "uses": [
+    {
+      "use": "Coptic and Ge’ez: documented Catholic states and bounded transitions",
+      "inventory": "src/sources/inventories/eucharistic-stages/alexandrian.json",
+      "dispositions": [
+        {
+          "gap": "alexandrian-stages-gap-coptic-exemplar",
+          "status": "open",
+          "finding": "Nicolotti identifies Vat.copt.17 as a basis. The cue on canvas 0030 cannot account for the full Creed in Tuki II, pp. 85–87. No editorial working copy has been identified."
+        },
+        {
+          "gap": "alexandrian-stages-gap-coptic1898",
+          "status": "open",
+          "finding": "The copy at Oxford is the 1902 Orthodox control. The secondary evidence at coptic1898 cannot substitute for the Catholic approval or its pages."
+        },
+        {
+          "gap": "alexandrian-stages-gap-coptic1934-modern",
+          "status": "open",
+          "finding": "The bibliography at coptic1971 and the 1990 Basil revision address individual books. They leave the 1934–1971 rubric comparison and acts outstanding."
+        },
+        {
+          "gap": "alexandrian-stages-gap-geez-ancient-reception",
+          "status": "narrowed",
+          "finding": "BSB bsb10199036 images 347, 358, 362 and 379 identify the opening, procession, invocation and incense. Comparison with Asmara PDF pp. 38 and 44–45 does not settle UM-039, the names omitted or editorial sources."
+        },
+        {
+          "gap": "alexandrian-stages-gap-geez1945",
+          "status": "open",
+          "finding": "The Keren comparison reported at geez1945 still needs the 1945 originals and commission papers. The new reading of Asmara supplies only the earlier side."
+        },
+        {
+          "gap": "alexandrian-stages-gap-geez-1945-2025",
+          "status": "narrowed",
+          "finding": "Tigrinya texts in 1968, 1988 and 2002 and the Keren Blin translation approved in 2008 provide intermediate controls. The 1973 notice is about a celebration. No complete 1945–2024 comparison follows."
+        },
+        {
+          "gap": "alexandrian-stages-gap-geez1890-1913",
+          "status": "open",
+          "finding": "The 1890 decree and the approbatio at Asmara PDF p. 13 identify decisions. The Bonn book has a later imprint and cannot supply Keren 1890 readings."
+        },
+        {
+          "gap": "alexandrian-stages-gap-geez2024-approval",
+          "status": "open",
+          "finding": "The publisher and presentation in geez2025 identify the project and date. Neither supplies a dated act of approval or its entry into force."
+        },
+        {
+          "gap": "alexandrian-stages-gap-coptic-1582-1595",
+          "status": "open",
+          "finding": "Florence 1442 and the vicariate of 1741 are chronologically distinct. No rubric or Mass book tied to the intervening union contacts was identified in these inventories."
+        },
+        {
+          "gap": "alexandrian-stages-gap-ethiopia-florence",
+          "status": "open",
+          "finding": "The Florence decree and the Santo Stefano connection in 1548 do not place that printed rite at the delegation’s Masses."
+        }
+      ]
+    },
+    {
+      "use": "Councils of the Eastern Catholics on the Mass",
+      "inventory": "src/sources/inventories/eucharistic-stages/eastern-councils-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "eastern-councils-2026-12:gap-melkite-1909-acts",
+          "status": "open",
+          "finding": "De Clercq’s assessment in melkite-ain-traz-1909 and Mansi 46 covering earlier councils give no act-by-act record of implementation or the Latin printing of 1910."
+        },
+        {
+          "gap": "eastern-councils-2026-12:gap-melkite-missal-1754",
+          "status": "closed",
+          "finding": "The 1838 Melkite reception record names the observed Greek model and records the explicit papal rubric. Mansi 46 col. 1008, the 1754 preliminaries and p. 54, and Charon’s 1839 description distinguish rule, book and reported printing."
+        },
+        {
+          "gap": "eastern-councils-2026-12:gap-lviv-1891-acts",
+          "status": "open",
+          "finding": "The 1895 Latin Acta title appears in the 247-page Google Books record. The 1896 Lviv edition catalogued at Kyiv is distinct. Neither catalogue supplies the requested Latin list of Missal changes."
+        },
+        {
+          "gap": "eastern-councils-2026-12:gap-armenian-1911-acts",
+          "status": "open",
+          "finding": "The 1911 Armenian stage identifies confirmation in 1913. The competing months still require the actual act of approval. Vobis plane concerns the earlier convocation."
+        }
+      ]
+    },
+    {
+      "use": "Eastern Catholic liturgical-book expansion: Melkite, Romanian Blaj, Syro-Malankara, Belarusian, Croatia–Serbia (Križevci), Hungarian, Bulgarian, Macedonian, Albanian, and Georgian-context bounds",
+      "inventory": "src/sources/inventories/eucharistic-stages/eastern-expansion-2026-11.json",
+      "dispositions": [
+        {
+          "gap": "eastern-expansion-2026-11:albanian-elbasan-mission-books-1900-1946",
+          "status": "open",
+          "finding": "The report at albanian-elbasan-greek establishes the language in the mission period. Inter regiones establishes jurisdiction. Neither identifies an altar book."
+        },
+        {
+          "gap": "eastern-expansion-2026-11:albanian-post-1991-southern-albania-liturgy",
+          "status": "open",
+          "finding": "The Elbasan Mesha catalogue lead has an uncertain date during the ban on worship. A church visit after 1991 does not identify an edition in use."
+        },
+        {
+          "gap": "eastern-expansion-2026-11:macedonian-printed-book-and-exemplar-gap",
+          "status": "open",
+          "finding": "The 2009 recognitio and the 2018 eparchy record cannot identify the textual model, resolve the titles or show a dated parish use."
+        },
+        {
+          "gap": "eastern-expansion-2026-11:melkite-18th-century-shuwayr-and-mid20c-harissa-gap",
+          "status": "open",
+          "finding": "The order of 1838 describes a norm. It supplies no Arabic edition or page comparison. Charon’s 1759–1787 Choueir items concern different books."
+        },
+        {
+          "gap": "eastern-expansion-2026-11:romanian-blaj-originals-and-1937-control",
+          "status": "open",
+          "finding": "The 2014 Blaj stage identifies authority and editorial comments. It does not provide a full set of the original Liturghiers, synodal acts or dates of reception at Oradea."
+        },
+        {
+          "gap": "eastern-expansion-2026-11:syro-malankara-scope-and-use-gap",
+          "status": "open",
+          "finding": "Pampakuda 1934 is described bibliographically. The 2007 rubrics concern ministerial roles. English texts of 2012 and 2023 cannot supply the missing Malayalam originals or dated celebration evidence."
+        },
+        {
+          "gap": "eastern-expansion-2026-11:belarusian-1796-1839-and-modern-approval-gap",
+          "status": "narrowed",
+          "finding": "The Minsk 2004 PDF at eastern-local-2026-12:belarusian-minsk-2004 gives the title, credits, blessing and prayer samples. Its issuer and date of blessing, the London books, exemplars and earlier Slavonic printings still need examination."
+        },
+        {
+          "gap": "eastern-expansion-2026-11:krizevci-pre1942-and-serbia-ruski-krstur-gap",
+          "status": "open",
+          "finding": "Križevci 1947 and Vojvodina 2024 attest languages without identifying editions. The Ljubljana booklet and the Croatian permission do not establish pre-1942 altar books, post-2023 renewal or a Serbian title."
+        },
+        {
+          "gap": "eastern-expansion-2026-11:bulgarian-vulgata-and-title-leaves-gap",
+          "status": "open",
+          "finding": "Slavonic use reported for 1912 and 1947 cannot identify the Recensio Vulgata. The Eldarov record still needs its original title and approval."
+        },
+        {
+          "gap": "eastern-expansion-2026-11:hungarian-post1954-modern-editions-gap",
+          "status": "narrowed",
+          "finding": "The decision effective 1 September 2025 and the archeparchy’s text document the revised Hungarian Creed. Identification of a complete post-1984 revised Liturgikon and the earlier originals and circulars remains open."
+        },
+        {
+          "gap": "eastern-expansion-2026-11:georgian-constantinople-press-books",
+          "status": "open",
+          "finding": "The Feriköy press and congregation are attested. Their existence does not determine the rite of each Georgian title or establish any particular altar book."
+        }
+      ]
+    },
+    {
+      "use": "How the Eastern Liturgies grew before the printed books",
+      "inventory": "src/sources/inventories/eucharistic-stages/eastern-origins-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "eastern-origins-2026-12:gap-philotheos-text",
+          "status": "narrowed",
+          "finding": "Papadimitriou p. 73 supplies Greek text of the Little Entrance from Vatopedi 480. Full directions on particles and the dating discrepancy remain unresolved. PG 154 has a distinct office order."
+        },
+        {
+          "gap": "eastern-origins-2026-12:gap-third-hour-first-book",
+          "status": "open",
+          "finding": "The 1754 Greek printing has the hymn cue in the rubric. It is too late to identify the first manuscript. The third-hour-hymn stage still relies on an estimate."
+        },
+        {
+          "gap": "eastern-origins-2026-12:gap-kyiv-books",
+          "status": "open",
+          "finding": "The Slavonic and Cyprian stages describe transmission. The Vilnius and later Ruthenian book readings give no securely localized pre-print Kyiv, Halych or Belarusian manuscript."
+        },
+        {
+          "gap": "eastern-origins-2026-12:gap-cyril-date",
+          "status": "open",
+          "finding": "The Jerusalem lectures stage presents the competing attribution. No independent dated authorship evidence was located in the registered books."
+        },
+        {
+          "gap": "eastern-origins-2026-12:gap-jacob-text",
+          "status": "open",
+          "finding": "The Greek and Syriac James stages identify antecedents and separate witnesses. No identified edition of Jacob’s own recension has been aligned line by line with the Greek."
+        },
+        {
+          "gap": "eastern-origins-2026-12:gap-first-taksa",
+          "status": "open",
+          "finding": "The Mar Aba and early East Syriac commentary stages describe reception. They cannot stand for surviving early copies containing the two complete prayers."
+        },
+        {
+          "gap": "eastern-origins-2026-12:gap-maronite-manuscripts",
+          "status": "narrowed",
+          "finding": "The colophon record dates BnF syr. 71. The divided 1566 manuscript is reconstructed by Jabbour. The earlier Sharar leaves and other dated Missals need a fuller census."
+        },
+        {
+          "gap": "eastern-origins-2026-12:gap-basil-parchment",
+          "status": "open",
+          "finding": "The Sahidic Basil stage records the fragment’s distinctive prayers. Other Egyptian fragments do not independently date the Louvain parchment."
+        },
+        {
+          "gap": "eastern-origins-2026-12:gap-coptic-preparation",
+          "status": "narrowed",
+          "finding": "The attributed order, pp. 173–179 and particularly p. 174 f. 48r, puts the chosen bread at the right of the altar. Neither the first use nor the date of the move from the side room is established."
+        },
+        {
+          "gap": "eastern-origins-2026-12:gap-gabriel-v-text",
+          "status": "closed",
+          "finding": "The requested 1962 Arabic edition is open. Inspected Paris Arabe 98 heading f. 1r and the entire St Basil section pp. 171–200, PDF 69–98. Textual witness supplied, not a binding or a claim of universal observance. See gabriel-v and the three transition updates."
+        },
+        {
+          "gap": "eastern-origins-2026-12:gap-armenian-latin-first-books",
+          "status": "open",
+          "finding": "The contact period in latin-beginning-and-end is not a manuscript date. The later Armenian printed witnesses cannot locate the first occurrences."
+        },
+        {
+          "gap": "eastern-origins-2026-12:gap-armenian-sources",
+          "status": "open",
+          "finding": "The Step‘anos stage and later accounts present extracts or reports. No full set of all three commentaries was found among the Mass books."
+        },
+        {
+          "gap": "eastern-origins-2026-12:gap-ethiopic-between",
+          "status": "open",
+          "finding": "UM-039 and the prayer of Mary bound parts of this history. Rome 1548 and later manuscripts are too late to fill the intervening centuries."
+        }
+      ]
+    },
+    {
+      "use": "Copts, Ethiopians, Chaldeans, Syrians and Malankara: customs of the Mass",
+      "inventory": "src/sources/inventories/eucharistic-stages/oriental-depth-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "oriental-depth-2026-12:gap-kabar-gabriel-arabic",
+          "status": "narrowed",
+          "finding": "Arabic St Basil section under Gabriel V checked, pp. 171–200. The Arabic volume of Ibn Kabar, part I p. 4, explicitly identifies chapter 17. The text of chapter 17 on the liturgies has not been inspected."
+        },
+        {
+          "gap": "oriental-depth-2026-12:gap-severus-arabic",
+          "status": "open",
+          "finding": "The account at severus-ashmunein gives the elevation and response indirectly. Later witnesses cannot replace the Arabic works."
+        },
+        {
+          "gap": "oriental-depth-2026-12:gap-or545-compared",
+          "status": "closed",
+          "finding": "Compared Rome f. 158r, Or. 545 in Bezold’s opening rubric and Mercer 3 in facsimile pp. 393–394. The missing leaf prevents attributing Bezold’s Creed to Or. 545. The comparison is confined to those loci."
+        },
+        {
+          "gap": "oriental-depth-2026-12:gap-arbel-whole",
+          "status": "open",
+          "finding": "The george-arbel record gives a description of the obsolete calls. The entire commentary is outside the present East Syriac book readings."
+        },
+        {
+          "gap": "oriental-depth-2026-12:gap-chaldean-latin-customs",
+          "status": "open",
+          "finding": "Rome 1767 pp. 289–290 identify the sequence after the cup, not the adoption of all three customs. Badger’s observations of 1842–1850 date their report."
+        },
+        {
+          "gap": "oriental-depth-2026-12:gap-syriac-catholic-manuscripts",
+          "status": "open",
+          "finding": "The Rome 1843 and Sharfeh 1922 books can bound an inquiry. Neither can supply a Catholic manuscript before the 1843 printing."
+        },
+        {
+          "gap": "oriental-depth-2026-12:gap-heavenly-bread-1171-1922",
+          "status": "open",
+          "finding": "Bar Salibi’s account and the 1922 book give endpoints. An intervening source needs to attest this particular fraction formula."
+        },
+        {
+          "gap": "oriental-depth-2026-12:gap-malankara-books-examined",
+          "status": "open",
+          "finding": "Pallath documents 46 and 52 show an instruction and a reported celebration. The 1934 Creed notice cannot identify the results of the two bishops’ examination."
+        }
+      ]
+    }
+  ],
+  "searches": [
+    "1548 Testamentum Novum Missale Aethiops Valerius Doricus digitale sammlungen, BSB bsb10199036",
+    "Mercer The Ethiopic Liturgy 1915 and Bezold in Swainson The Greek Liturgies appendix Or. 545 and 546",
+    "Mansi 46 Melkite synods Demandatam, Greek Euchologion 1754 and 1838 Propaganda reply",
+    "Greek Diataxis Philotheou, Trempelas, Krasnoseltsev, Vatopedi 480 and Patrologia Graeca 154",
+    "Acta et decreta Concilii Nationalis Armenorum 1911 1913, competing dates unresolved",
+    "Acta et decreta synodi provincialis Ruthenorum Galiciae 1895, Чинности и решеня руского провинціяльного собора 1891. Google Books -s3DoQEACAAJ title record, Kyiv dlib.ukma.edu.ua/document/460 and www.dlib.kiev.ua/items/show/140 records for distinct Lviv 1896 edition, no Latin book pages established.",
+    "Arabic searches for the Ritual Order of Gabriel V, ʿAbdallah Cairo 1962, Paris BnF Arabe 98. The BnF Gallica manifest was inaccessible here (403). A scan of the Arabic edition supplies the heading and the order of Basil. No direct manuscript collation or claim about its date. Original files and gab-069.jpg through gab-098.jpg retained in round2.",
+    "Arabic searches for Ibn Kabar, Lamp of Darkness, order of the liturgies. NYU Arabic Collections Online nyu_aco001034 supplies the chapter index. Need chapter 17 itself for readings and cups.",
+    "Checked Renaudot 1847 I by page image against Arabic ʿAbdallah. P. 245 Gabriel has the Kyrie before the elevation. Renaudot introduces a separate author at the foot of p. 245 before the candles, cross, following Kyrie and Sunday kneeling of p. 246. Corrected ibn-kabar-to-gabriel-v/1 and gabriel-v-to-vansleb/4.",
+    "Arabic searches for Severus, Kitab al-Idah and BYU microfilm 26. The sampled manuscript pages did not establish the required passages on elevation and invocation. No change to the Severus gap.",
+    "Checked Dib’s 1580 synod edition, pp. 11–12, 14 and 20–21 in the shared scan. Chaldean is filing this material independently."
+  ],
+  "versions": [
+    {
+      "id": "alexandrian-stages-geez1548",
+      "label": "Ethiopian liturgy printed in Rome with the New Testament",
+      "date_label": "Rome, 1548 (title and printer’s colophon); afterword dated 1549",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Testamentum Novum … Missale cum benedictione incensi cerae et c. (Rome: Valerius and Ludovicus Doricus of Brescia, 1548; afterword 1549); Google copy jXZRAAAAcAAJ"
+    },
+    {
+      "id": "alexandrian-stages-geez1913",
+      "label": "Asmara Catholic Ge’ez missal approved by Propaganda Fide",
+      "date_label": "Approbation 25 February 1913; imprimatur Asmara 12 April 1913; imprint Ethiopian year ፲፱፻፯ (1914/15)",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "ሥርዓተ፡ ቅዳሴ፡ ዘቤተ፡ ክርስቲያን፡ ካቶሊካዊት፡ እንተ፡ በኢትዮጵያ። (Asmara, Catholic press, Ethiopian year ፲፱፻፯); ULB Bonn copy"
+    },
+    {
+      "id": "alexandrian-stages-geez1670-bl-or545",
+      "label": "British Library Or. 545 dated Mäṣḥafä Qəddase control",
+      "date_label": "1670–1675: manuscript",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "British Library Or. 545 (1670–1675), with later 1779–1796 control EAP286/1/1/385"
+    },
+    {
+      "id": "eastern-councils-2026-12:melkite-1743",
+      "label": "Rome annuls the changes",
+      "date_label": "31 March 1729; 24 December 1743; 10 March 1746",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Decree of Propaganda of 1729; Benedict XIV, Demandatam, 1743; brief to the archbishop of Aleppo, 1746"
+    },
+    {
+      "id": "eastern-councils-2026-12:melkite-ain-traz-1835",
+      "label": "First council of Aïn-Traz",
+      "date_label": "13 to 18 December 1835; approved by Rome 28 August 1841",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Acts in Italian translation, Mansi 46"
+    },
+    {
+      "id": "eastern-councils-2026-12:melkite-standard-1838",
+      "label": "Rome specifies the Greek model for Melkite Missals",
+      "date_label": "29 May 1838",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Propaganda to Patriarch Mazlum on canon 8 of Aïn-Traz, with the Greek Euchologion of Rome, 1754"
+    },
+    {
+      "id": "eastern-councils-2026-12:mar-qannoubin-1580",
+      "label": "First synod of Qannoubin",
+      "date_label": "15–16 August 1580",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Qannoubin, Latin acts in Vat.lat.5528 and the edition of Pierre Dib"
+    },
+    {
+      "id": "eastern-councils-2026-12:mar-synods-1596-1598",
+      "label": "Synods under Patriarch Joseph Risi",
+      "date_label": "3 November 1596 in Dandini, 13 November in de Clercq, and 1598",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Dandini’s Latin addition of November 1596 and de Clercq’s accounts of both synods"
+    },
+    {
+      "id": "eastern-expansion-2026-11:melkite-rome-1839",
+      "label": "Propaganda Fide Greek–Arabic Liturgikon",
+      "date_label": "1839 publication",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Greek–Arabic Liturgikon (Rome: Propaganda Fide, 1839), 280 pp."
+    },
+    {
+      "id": "eastern-expansion-2026-11:belarusian-nadson-2005",
+      "label": "Modern Belarusian Liturgikon (Fr. Alexander Nadson, London; not confirmed)",
+      "date_label": "2005 reported publication, after the priest’s book of 1999 and the Minsk edition of 2004",
+      "date_kind": "publication",
+      "status": "provisional",
+      "witness_label": "Літургікон (London: Božym Šlacham, 2005; Fr. Alexander Nadson translation)"
+    },
+    {
+      "id": "eastern-origins-2026-12:philotheos-order",
+      "label": "Philotheos of Mount Athos writes a rule book for the Liturgy",
+      "date_label": "between spring 1342 and June 1345",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Philotheos of Mount Athos writes a rule book for the Liturgy"
+    },
+    {
+      "id": "eastern-origins-2026-12:gabriel-v",
+      "label": "The Ritual Order attributed to Gabriel V",
+      "date_label": "between 1409 and 1427 (Gabriel patriarch); the book is often dated 1411",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Paris Arabe 98 in ʿAbdallah’s 1962 edition"
+    },
+    {
+      "id": "oriental-depth-2026-12:ibn-kabar-guide",
+      "label": "The guide of Ibn Kabar",
+      "date_label": "first half of the 14th century",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "The Arabic chapter list of the Lamp of Darkness and Renaudot’s Latin quotations"
+    },
+    {
+      "id": "oriental-depth-2026-12:mercer3-1914",
+      "label": "A manuscript sent from Addis Ababa",
+      "date_label": "about 1914",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Manuscript “Mercer 3”, known from S. A. B. Mercer, The Ethiopic Liturgy, 1915"
+    }
+  ],
+  "placements": [
+    {
+      "transition": "alexandrian-stages-geez1548-asmara-apostles",
+      "from_stage": "alexandrian-stages-geez1548",
+      "to_stage": "alexandrian-stages-geez1913",
+      "change_count": 4
+    },
+    {
+      "transition": "eastern-councils-2026-12:mel-1806-to-1835",
+      "from_stage": "eastern-councils-2026-12:melkite-qarqafa-1806",
+      "to_stage": "eastern-councils-2026-12:melkite-ain-traz-1835",
+      "change_count": 5
+    },
+    {
+      "transition": "eastern-councils-2026-12:greek-1754-to-melkite-1838",
+      "from_stage": "byzantine-stages:greek1754",
+      "to_stage": "eastern-councils-2026-12:melkite-standard-1838",
+      "change_count": 1
+    },
+    {
+      "transition": "eastern-councils-2026-12:mar-1500-to-1580",
+      "from_stage": "eastern-origins-2026-12:preparation-1500",
+      "to_stage": "eastern-councils-2026-12:mar-qannoubin-1580",
+      "change_count": 2
+    },
+    {
+      "transition": "eastern-councils-2026-12:mar-1580-to-1596",
+      "from_stage": "eastern-councils-2026-12:mar-qannoubin-1580",
+      "to_stage": "maronite-qannubin1596",
+      "change_count": 2
+    },
+    {
+      "transition": "eastern-councils-2026-12:mar-1596-to-1598",
+      "from_stage": "maronite-qannubin1596",
+      "to_stage": "eastern-councils-2026-12:mar-synods-1596-1598",
+      "change_count": 3
+    },
+    {
+      "transition": "eastern-councils-2026-12:ruth-1692-to-zamosc",
+      "from_stage": "byzantine-stages:vilnius1692",
+      "to_stage": "byzantine-depth-2026-12:synod-of-zamosc-1720-1724",
+      "change_count": 5
+    },
+    {
+      "transition": "eastern-councils-2026-12:ruth-1692-to-zamosc-creed",
+      "from_stage": "byzantine-stages:vilnius1692",
+      "to_stage": "byzantine-depth-2026-12:synod-of-zamosc-1720-1724",
+      "change_count": 1
+    },
+    {
+      "transition": "eastern-origins-2026-12:byz-philotheos-orders",
+      "from_stage": "eastern-origins-2026-12:lamb-cut-out",
+      "to_stage": "eastern-origins-2026-12:philotheos-order",
+      "change_count": 2
+    },
+    {
+      "transition": "eastern-origins-2026-12:alex-gabriel-v-order",
+      "from_stage": "alexandrian-stages-coptic1288",
+      "to_stage": "eastern-origins-2026-12:gabriel-v",
+      "change_count": 1
+    },
+    {
+      "transition": "oriental-depth-2026-12:ibn-kabar-to-gabriel-v",
+      "from_stage": "oriental-depth-2026-12:ibn-kabar-guide",
+      "to_stage": "eastern-origins-2026-12:gabriel-v",
+      "change_count": 4
+    },
+    {
+      "transition": "oriental-depth-2026-12:gabriel-v-to-vansleb",
+      "from_stage": "eastern-origins-2026-12:gabriel-v",
+      "to_stage": "oriental-depth-2026-12:vansleb-1677",
+      "change_count": 6
+    },
+    {
+      "transition": "oriental-depth-2026-12:gregory-to-1670-opening",
+      "from_stage": "oriental-depth-2026-12:gregory-1649",
+      "to_stage": "alexandrian-stages-geez1670-bl-or545",
+      "change_count": 2
+    },
+    {
+      "transition": "oriental-depth-2026-12:1670-to-1914",
+      "from_stage": "alexandrian-stages-geez1670-bl-or545",
+      "to_stage": "oriental-depth-2026-12:mercer3-1914",
+      "change_count": 3
+    }
+  ],
+  "review_files": {
+    "packet_sha256": "121a2d44a10b6968bfa2d9c9fc3fd995ac7edd91d63988f0c4dcbfd93b49e5e1",
+    "assessment_sha256": "e23aa42668509271044f57b3dd3e4a909bb20cd26d5a4b8eb6e71200923ea144",
+    "cold_review_sha256": "df25d71784c20d570444fcfcf377da7c5eb1eea91622369af68fac4bb8d50ae2",
+    "additional_review_sha256": "0ec16a6eff6d13dd84dd0673afb2526f86146501fad5a54f653e1e34e5cbd354",
+    "additional_evidence_sha256": "ef02e182dd2987a0ef3c863e03c889d91256aeb33aaca0d17e847ff597fc3224"
+  },
+  "independent_review": "The text of the 1548 Creed was checked in the Munich scan. Bezold explicitly marks the missing Creed leaf of Or. 545. Mansi 46 col. 1008 identifies the Greek model. The Arabic order and Renaudot distinguish Gabriel’s elevation rubric from a separate account.",
+  "unexamined": "For open and narrowed questions, the matching gap in the named inventory gives the remaining range, required evidence and next source. No negative conclusion about an entire tradition follows from an inaccessible book.",
+  "storage": "Retain references, selected findings and hashes. No external page image or scan is reproduced here. Files with the same digest are a single acquisition even when used in more than one comparison.",
+  "acquisitions": [
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10199036/manifest",
+      "sha256": "9d97842fcc623e35cd1ae9e0ba91fabfb963105949221a96f62b3a96246cbc2a",
+      "loci": "IIIF canvas-to-image map"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10199036_00347/full/1280,/0/default.jpg",
+      "sha256": "80362bf985c8e0bdea84ee09248cc52384e815cddb871ed3b6f9b2a8984d6596",
+      "loci": "f. 158r opening"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10199036_00355/full/1280,/0/default.jpg",
+      "sha256": "46b188e8d45fc20ad9c744451d9f53d6d9177bf62984681c55f2832151ffd37d",
+      "loci": "surrounding order only"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10199036_00357/full/1280,/0/default.jpg",
+      "sha256": "9f2ccf1bcc4a9acfb429f5a599d373bbe618b5a89052eb6b8b1c2fe14620eb2f",
+      "loci": "surrounding order only"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10199036_00358/full/1280,/0/default.jpg",
+      "sha256": "43d7e23a3de1a5387d518293b0ffdc7ff92ab71eb64bb96856c6c5b367d5e56f",
+      "loci": "f. 163v procession, left foot and right head"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10199036_00359/full/1280,/0/default.jpg",
+      "sha256": "909f3aaa7ec1cadfacdec0a1af13d947372146d747abe7094bc8bc9376070baf",
+      "loci": "surrounding order only"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10199036_00360/full/1280,/0/default.jpg",
+      "sha256": "d06c96091cde418773b08894fbc4d14cd33bab6eb9febb95cb13a646149cc5f7",
+      "loci": "surrounding order only"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10199036_00361/full/1280,/0/default.jpg",
+      "sha256": "04e0cf98634e12b9d6483a094e1819ac5768397a53c28126a5c184936d99beb6",
+      "loci": "surrounding order only"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10199036_00362/full/1280,/0/default.jpg",
+      "sha256": "c29a58f4a0df9156e29ae2361fbc55f97b63ef24c8c8dd05c3ec784c0c18efd7",
+      "loci": "f. 165v left Supper, right memorial and epiclesis"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10199036_00379/full/1280,/0/default.jpg",
+      "sha256": "f32420f728c5efb67a885861f1b39cef4cceb7b926c4b20060bf30cbca12bcaa",
+      "loci": "f. 174r incense after ornament"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10199036_00362/full/full/0/default.jpg",
+      "sha256": "c4e847e2c212f758fae7a974a3fa591fec8085106435af4f76081925156e08d8",
+      "loci": "f. 165v larger view"
+    },
+    {
+      "url": "https://digitale-sammlungen.ulb.uni-bonn.de/download/pdf/3222909",
+      "sha256": "b126e66ae9150799dac65757a503d7d9ebad0ac0368110a1c07847d315dd7c01",
+      "loci": "PDF pp. 35–40, especially 38 right, and pp. 44–45"
+    },
+    {
+      "url": "https://archive.org/download/sacrorumconcilio0046joan/sacrorumconcilio0046joan.pdf",
+      "sha256": "1d67b99b5b3a0c3e0e215d2145afa512d4eb2563804fcc1ab53bd0ea9a138782",
+      "loci": "46 cols. 335 and 1007–1008 on images, heading and date in PDF p. 523 text layer"
+    },
+    {
+      "url": "https://archive.org/download/ethiopicliturgyi00mercuoft/ethiopicliturgyi00mercuoft.pdf",
+      "sha256": "aaee45cf7a2434c8e880771e61e4f9a8bfe6bc69b9263506a21f7bad8e022bae",
+      "loci": "Printed pp. 5–6, 146, 214–216, translation at PDF 313 and 366–367, printed pp. 392–394 facsimile. Later facsimile samples do not support an independent Creed reading."
+    },
+    {
+      "url": "https://archive.org/download/greekliturgies00swai/greekliturgies00swai.pdf",
+      "sha256": "d118c1137dc16b3149b936d0a01bf58fe43ec13bac89fd59be1419b79347343d",
+      "loci": "Bezold opening, PDF p. 409, and pp. 392–394, notes at pp. 392 and 394"
+    },
+    {
+      "url": "https://analogion.gr/typikon/liturgy-articles/258-liturgy-ms-v480-1334",
+      "sha256": "5e6ca07bbfa351a70177c0e1d6cabaf9774126b31beeb6ecabe3eb3bf2b64061",
+      "loci": "landing and link"
+    },
+    {
+      "url": "https://analogion.gr/images/articles/ecclesia/V.480/V480_Liturgy1334AgiouFilotheou-201229-v2-draft.pdf",
+      "sha256": "6429e04468be0fb6b71e125fdce604fce2f177b30e21ad2efd49d31c3155c5aa",
+      "loci": "Printed pp. 72–74, especially p. 73 image and Greek text at ff. 311v–312"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Patrologia_Graeca_Vol._154.pdf",
+      "sha256": "1dae76f55c05d484542660a2db52427e5ac7d4a738a890630a1de50b6a6864a2",
+      "loci": "PDF 389, 391, 397, 399. Distinct Diataxis of Hierodiakonia, excluded."
+    },
+    {
+      "url": "https://archive.org/download/bub_gb_T5TPhzEBjA4C/bub_gb_T5TPhzEBjA4C.pdf",
+      "sha256": "216f9030d0c592a8b8ca91df09dfd5814f0345dc01300bdf280e89d7ea809d87",
+      "loci": "Printed pp. 102, 125–126 and 128–130, shared page images"
+    },
+    {
+      "url": "https://books.google.com/books?id=Jnt_a1GRX-UC&pg=PA56",
+      "sha256": "ad386512f7c97fd9e34e5166e266fa71d038a5d86e661c74591985f3b1814695",
+      "loci": "Printed p. 56 from shared scan. Digest of page image."
+    },
+    {
+      "url": "https://books.google.com/books?id=Jnt_a1GRX-UC&pg=PA57",
+      "sha256": "2536fcfeab89985be907423c2a1e4614f887fa167aaf6d82d598bb851a22a940",
+      "loci": "Printed p. 57 from shared scan. Digest of page image."
+    },
+    {
+      "url": "https://books.google.com/books?id=Jnt_a1GRX-UC&pg=PA67",
+      "sha256": "0544fe8b1e503256f8ca7ff66dcd16b5ff9a16b730d41c3ee444b925bc790fc8",
+      "loci": "Printed p. 67 from shared scan. Digest of page image."
+    },
+    {
+      "url": "https://books.google.com/books?id=Jnt_a1GRX-UC&pg=PA69",
+      "sha256": "60d4d5771ff9a3993f30a0e905e8112f8ae52561df72814cd3b0e2eae8d770e0",
+      "loci": "Printed p. 69 from shared scan. Digest of page image."
+    },
+    {
+      "url": "https://books.google.com/books?id=Jnt_a1GRX-UC&pg=PA70",
+      "sha256": "2791b9702cbaea08c86628d14f9e892c45491ea23fe9ad14fad3b89a29625fe1",
+      "loci": "Printed p. 70 from shared scan. Digest of page image."
+    },
+    {
+      "url": "https://books.google.com/books?id=Jnt_a1GRX-UC&pg=PA71",
+      "sha256": "1830540a3925624f774af47d21d81bb97a3c464dc859ac6bc19a1d577a9317b4",
+      "loci": "Printed p. 71 from shared scan. Digest of page image."
+    },
+    {
+      "url": "https://books.google.com/books?id=Jnt_a1GRX-UC&pg=PA74",
+      "sha256": "86512e102e867a75b5ce4761338d366a5cad19d12ad05ea328cb6200be8d1541",
+      "loci": "Printed p. 74 from shared scan. Digest of page image."
+    },
+    {
+      "url": "https://books.google.com/books?id=Jnt_a1GRX-UC&pg=PA75",
+      "sha256": "4283c54e7590887dcd199f5dec7bbec7b71be939712b24ba629b079fda01f9ae",
+      "loci": "Printed p. 75 from shared scan. Digest of page image."
+    },
+    {
+      "url": "https://www.christianlib.com/30894.html/",
+      "sha256": "6e495139982b4bc0b2bcdf03e1d2a0921ad8ee19c2e37dbc188b55952598c328",
+      "loci": "Landing page of the scan of ʿAbdallah 1962."
+    },
+    {
+      "url": "https://www.mediafire.com/file_premium/dky023mraklux6q/",
+      "sha256": "4e0bf0f619fd0e41a7ce4662ccc4edcbf755e397455165a06035cc6b2cfd4c3f",
+      "loci": "1962 Arabic edition, title and date images 1 and 5, heading image 8 f. 1r, pp. 171–200 images 69–98, ff. 45r–74v. Consult pp. 173–175 (f. 48r), 180–182, 186–190, 194 (f. 67v), 196–198 and 200. Edition only."
+    },
+    {
+      "url": "https://mc.dlib.nyu.edu/files/books/nyu_aco001034/nyu_aco001034_lo.pdf",
+      "sha256": "691915525949566e4dd79a5f011793083bba0ff1807005d5b4626983825a0125",
+      "loci": "Part I title, preface and contents, pp. 3–4. PDF 7, 25–26 and sampled 179, 181, 183. Landing https://sites.dlib.nyu.edu/viewer/books/nyu_aco001034/display?lang=ar"
+    },
+    {
+      "url": "https://archive.org/download/bub_gb_uqEeV317lJAC/bub_gb_uqEeV317lJAC.pdf",
+      "sha256": "781d499004f7f4bf455cd8cf19fbb3ba3044216f46fdfed61755ddd8cee8db4d",
+      "loci": "1847 vol. I, printed pp. 224, 245–246, 261–262, PDF 380, 401–402, 417–418. Text layer used to find each page, readings on image."
+    },
+    {
+      "url": "https://archive.org/download/COP26-1/COP%2026-1%20Theology%2092.pdf",
+      "sha256": "d6b401babbf83c7f90b54f133d9ea5e520a9f3a8a08a22987d1a676312bbfc30",
+      "loci": "Title and record near start of film, samples around image 140. No proposed source row."
+    },
+    {
+      "url": "https://tpsalomonreinach.mom.fr/files/original/ca33373d6febbda48e6c6cac608298b3a942bcd7.pdf",
+      "sha256": "2d90e74262aaa0cd62993b9703430a0043ede23604c3ce6cf721167a194a3cb0",
+      "loci": "Shared Dib 1945 scan, printed pp. 11–12, 14, 20–21. Filing by Chaldean."
+    }
+  ]
+}

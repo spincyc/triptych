@@ -347,6 +347,16 @@
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "In copyright: described, not quoted. The act of 1828 is not cited there."
+    },
+    {
+      "id": "ambrosian-italy-2026-12:venegono-1618",
+      "title": "Seminario Arcivescovile di Milano, record 90949, Venegono 3K VI 105 FA",
+      "url": "https://seminario.atcult.it/semarc/download?format=pdf&id=90949",
+      "kind": "institutional-catalogue",
+      "inspection": "The published catalogue record identifies a 1618 Milan edition under Federico Borromeo, from the heirs of Pacifico Pontio and Giovanni Battista Piccaleo. The record notes repeated pagination 145–160.",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "Read the catalogue entry online. The local copy of the catalogue PDF could not be retrieved. No text of the missal was seen."
     }
   ],
   "stages": [
@@ -2584,6 +2594,16 @@
               "source_id": "ambrosian-vatican-1475",
               "locus": "f. 112r",
               "claim": "Has the long list."
+            },
+            {
+              "source_id": "ambrosian-visconti-1594-book",
+              "locus": "f. 112r, PA112, right column",
+              "claim": "The saints end with Calimerius already in 1594."
+            },
+            {
+              "source_id": "ambrosian-1609-book",
+              "locus": "Prague 33 B 22, image 163, f. 62r",
+              "claim": "The two columns also end at Calimerius in 1609."
             }
           ]
         },
@@ -2624,7 +2644,7 @@
           "claim": "Quotes the rule of the missal of 1609."
         }
       ],
-      "limitations": "Le Brun did not see the missal of 1594, so these changes may have been made there.",
+      "limitations": "The shorter list can now be seen by 1594. Restoration of the readings is a separate question. The comparison with 1560 still depends on Le Brun.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,
@@ -2663,6 +2683,16 @@
               "source_id": "ambrosian-italy-2026-12:nce-ambrosian",
               "locus": "Mass section",
               "claim": "Says that the psalm was in the missal of 1594 and was left out from 1618."
+            },
+            {
+              "source_id": "ambrosian-visconti-1594-book",
+              "locus": "f. 106r–v, PA106 and PA106-IA1",
+              "claim": "Judica me follows the first exchange."
+            },
+            {
+              "source_id": "ambrosian-1609-book",
+              "locus": "Prague 33 B 22, image 156",
+              "claim": "The priest and ministers alternate verses."
             }
           ]
         }
@@ -2682,9 +2712,14 @@
           "source_id": "ambrosian-italy-2026-12:nce-ambrosian",
           "locus": "Mass section",
           "claim": "Says that the psalm was in the missal of 1594 and was left out from 1618."
+        },
+        {
+          "source_id": "ambrosian-italy-2026-12:venegono-1618",
+          "locus": "Record 90949, copy 3K VI 105 FA",
+          "claim": "Identifies the 1618 witness needed to date the change. It gives no reading of the Order."
         }
       ],
-      "limitations": "Le Brun writes that all missals after 1576 have the psalm (p. 171). The missal of 1640, which was read here, does not.",
+      "limitations": "The psalm remains in the Order in 1594 and 1609 but is absent at the opening in 1640. The report of a change in 1618 awaits inspection of the book.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,
@@ -5029,10 +5064,10 @@
     {
       "id": "ambrosian-italy-2026-12:gap-milan-1594-1618",
       "tradition_id": "ambrosian-milan",
-      "period": "1594–1618",
-      "missing": "The Order of Mass in the Missals of 1594 and 1618.",
-      "next_source": "Rome, Biblioteca Alessandrina, Y g 5; London, British Library, Legg 137; the reprint of 1618.",
-      "consequence": "It is not known here whether the bishops left the Canon in 1594 or in 1609, and when the psalm Judica me came into a printed missal and went out again. The New Catholic Encyclopedia gives 1594 and 1618; Le Brun says that all later missals have the psalm, but that of 1640 does not."
+      "period": "1609–1640",
+      "missing": "The opening of the 1618 Missal. Both the Milan book of 1594 and the Venetian book of 1609 print Judica me. In both books the list in Communicantes already ends with Calimerius.",
+      "next_source": "Venegono 3K VI 105 FA, catalogue 90949, Milan 1618. Compare the opening of the Order with 1594 f. 106r, Prague 33 B 22 image 156 and 1640 p. 191.",
+      "consequence": "The short list is attested by 1594. The psalm is present in 1609 and absent in 1640. The reported omission in 1618 still needs verification on the page."
     },
     {
       "id": "ambrosian-italy-2026-12:gap-milan-language",
@@ -5086,9 +5121,9 @@
       "id": "ambrosian-italy-2026-12:gap-monza-order-mass",
       "tradition_id": "monza-local-next:monza-local-roman-order",
       "period": "1101–1578",
-      "missing": "What was special in the Mass of Monza before 1578.",
-      "next_source": "The edition of the order book of Monza (2003); the letters of Charles Borromeo in the Biblioteca Ambrosiana.",
-      "consequence": "The letter of 1578 forbids local ceremonies without naming them."
+      "missing": "Which of the local ceremonies in H14 and the later Monza books were still in use immediately before 1578 and which were suppressed.",
+      "next_source": "Compare Monza H14, ff. 47–74, with later local ordinaries, the full critical edition and the letters of Charles Borromeo in the Biblioteca Ambrosiana.",
+      "consequence": "The excerpts at monza-local-next:h14-local-order give Christmas and Easter directions. The prohibition in 1578 does not enumerate the practices it affected."
     }
   ]
 }

@@ -1,0 +1,978 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "gaps-missions-iberia-2026-12-26",
+  "title": "Mission councils, Iberian, English and Central European books",
+  "lane": "missions-iberia",
+  "side": "western",
+  "checked_on": "2026-12-26",
+  "reviewed_on": "2026-12-26",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/global-mission-regional-2026-11.json",
+  "coverage_rows": [
+    "ruthenian",
+    "roman-modern",
+    "modern-source-adaptations",
+    "braga",
+    "york",
+    "esztergom",
+    "historic-tarragona-use",
+    "historic-valencia-use"
+  ],
+  "baseline": "a380c76d37",
+  "assessment": {
+    "open": 63,
+    "narrowed": 9,
+    "closed": 3
+  },
+  "scope": "All questions in the listed dossiers at the baseline. An open question may have only a check against existing records. A narrowed question retains a specific unresolved part. Closed refers to the named question alone.",
+  "uses": [
+    {
+      "use": "England, the North, Aquileia, Hungary and Braga: how local uses came in and went out",
+      "inventory": "src/sources/inventories/eucharistic-stages/england-north.json",
+      "dispositions": [
+        {
+          "gap": "england-north:lisbon-sarum-gap",
+          "status": "open",
+          "finding": "The English origin of the bishop in spain-portugal-2026-12:lisbon-1147 is not evidence of the Ordinary of a Lisbon altar book."
+        },
+        {
+          "gap": "england-north:nidaros-ordo-edition-gap",
+          "status": "open",
+          "finding": "The early ordinal is described in england-north:nidaros-ordo. Neither the 1237 rule nor the 1519 Missal supplies Gjerløw’s full ordinal."
+        },
+        {
+          "gap": "england-north:iceland-end-gap",
+          "status": "open",
+          "finding": "The Danish ordinance of 1537 does not establish the dates of implementation in Skálholt and Hólar separately."
+        },
+        {
+          "gap": "england-north:venice-1456-act-gap",
+          "status": "open",
+          "finding": "The account at england-north:venice-1456 still requires a register or edition of the grant. The subsequent Holy Week customs of Saint Mark’s do not identify its wording."
+        },
+        {
+          "gap": "england-north:zagreb-1689-act-gap",
+          "status": "open",
+          "finding": "The 1638 synod addresses Zagreb and Kalocsa. The 1635 letter in Tusor concerns resistance. Neither supplies the later 1689 agreement."
+        }
+      ]
+    },
+    {
+      "use": "Évora printed missal and bounded diocesan reception evidence",
+      "inventory": "src/sources/inventories/eucharistic-stages/evora.json",
+      "dispositions": [
+        {
+          "gap": "evora:sequence-gap",
+          "status": "open",
+          "finding": "USUARIUM 103 identifies the cup preparation and a greeting before Communion. Those entries do not resolve the 1509 imprint versus 1519 dating or actual implementation after 1565."
+        }
+      ]
+    },
+    {
+      "use": "Global geographic, missionary, and inculturated Eucharistic book states, transitions, and controls (Americas, Asia–Pacific, Africa)",
+      "inventory": "src/sources/inventories/eucharistic-stages/global-mission-regional-2026-11.json",
+      "dispositions": [
+        {
+          "gap": "global-mission-regional-2026-11:gap-new-spain-missals",
+          "status": "open",
+          "finding": "The 1561 versus 1474 collation documents selected prayers in one Mexican copy. The council of 1585 does not identify its exemplar or prove continued parish use."
+        },
+        {
+          "gap": "global-mission-regional-2026-11:gap-peru-lima-propers",
+          "status": "open",
+          "finding": "The Lima council of 1583 precedes Rose’s canonization. Evidence for its rules does not supply her Peruvian proper or annotated parish copies."
+        },
+        {
+          "gap": "global-mission-regional-2026-11:gap-quebec-missals",
+          "status": "narrowed",
+          "finding": "The 1852 printing and 1870 collection now establish both Quebec councils’ Mass decrees and Roman replies. Parish ownership remains unverified."
+        },
+        {
+          "gap": "global-mission-regional-2026-11:gap-chiapas-and-amazonia",
+          "status": "open",
+          "finding": "Chiapas recognition is documented in a bishops’ notice. The signed act, the booklet and a dated first use cannot be inferred from it or from consultations concerning the Amazon."
+        },
+        {
+          "gap": "global-mission-regional-2026-11:gap-brazil-ep5",
+          "status": "open",
+          "finding": "The 1974 protocol and 1991 wording history come from studies. The 2023 promulgation alone does not supply three successive text leaves or a Manaus booklet."
+        },
+        {
+          "gap": "global-mission-regional-2026-11:gap-china-archival-acts",
+          "status": "open",
+          "finding": "The Buglio printing is described. The 1615 faculty and the 1949 indult have different scopes and do not establish Buglio’s Latin exemplar or a later altar edition."
+        },
+        {
+          "gap": "global-mission-regional-2026-11:gap-japan-korea-vietnam",
+          "status": "open",
+          "finding": "The Nagasaki handbook and Japan’s 1965 record do not identify imported altar missals or supply the Vietnamese and Korean propers."
+        },
+        {
+          "gap": "global-mission-regional-2026-11:gap-goa-diamper-collation",
+          "status": "narrowed",
+          "finding": "The five Goa councils and five passages of the Latin Mass against action V have now been read through Rivara. Full Coimbra and Syriac manuscript and print comparison still needed."
+        },
+        {
+          "gap": "global-mission-regional-2026-11:gap-india-postconciliar",
+          "status": "open",
+          "finding": "The national permission and the account of the experiment distinguish concessions from proposals. Neither verifies diocesan uptake or the text of later Roman replies."
+        },
+        {
+          "gap": "global-mission-regional-2026-11:gap-philippines-mbp",
+          "status": "open",
+          "finding": "Ibanag approval and a reported submission of the Filipino Mass are separate. Neither establishes its approval or the text or withdrawal of the First Communion trial."
+        },
+        {
+          "gap": "global-mission-regional-2026-11:gap-broome-recognitio",
+          "status": "open",
+          "finding": "The 1973, 2018 and 2024 records give a sequence of local and national actions. They do not show the complete versions or a final Roman decree."
+        },
+        {
+          "gap": "global-mission-regional-2026-11:gap-north-africa-lost-books",
+          "status": "open",
+          "finding": "North African conciliar and literary testimony does not supply a full local eucharistic manuscript. No inference of destruction follows from this search."
+        },
+        {
+          "gap": "global-mission-regional-2026-11:gap-keren-wider-reception",
+          "status": "open",
+          "finding": "The Keren evidence gives the imprimatur and local inauguration, without the 442-page comparison or an authorization for other eparchies."
+        },
+        {
+          "gap": "global-mission-regional-2026-11:gap-bdw-2003-2013-collation",
+          "status": "open",
+          "finding": "The 1987 decrees and the 2003 book establish intervening stages. They do not replace the provisional forms of 1984 and 2013 or a full 2015 comparison."
+        }
+      ]
+    },
+    {
+      "use": "The Latin Masses of Spain, Gaul and Ireland before the Roman books",
+      "inventory": "src/sources/inventories/eucharistic-stages/hispanic-gallican.json",
+      "dispositions": [
+        {
+          "gap": "hispanic-gallican:gap-spanish-words",
+          "status": "open",
+          "finding": "The 633 council and Isidore describe order. Later Silos and León witnesses do not independently establish individual prayer texts before 700."
+        },
+        {
+          "gap": "hispanic-gallican:gap-liber-ordinum",
+          "status": "open",
+          "finding": "A search by title and author produced no verified inspectable copy of Férotin 1904. The Silos witnesses do not stand in for that edition."
+        },
+        {
+          "gap": "hispanic-gallican:gap-burgos-1080",
+          "status": "open",
+          "finding": "Gregory VII’s correspondence and the later account of change in Castile support the general chronology, without the Burgos acts or a grant naming the Toledo churches."
+        },
+        {
+          "gap": "hispanic-gallican:gap-gaul-end",
+          "status": "open",
+          "finding": "The order of 789 and Walafrid’s account differ from the missing Pippin instrument. Neither resolves attribution of the later account of Toledo."
+        },
+        {
+          "gap": "hispanic-gallican:gap-gaul-letters-date",
+          "status": "open",
+          "finding": "The prayers and sequence described in the two letters do not independently identify their author. The attribution requires manuscript and textual analysis."
+        },
+        {
+          "gap": "hispanic-gallican:gap-ireland-before",
+          "status": "open",
+          "finding": "The Columbanus and Adomnán material reports practice. It cannot serve as a dated Irish altar book earlier than Stowe."
+        },
+        {
+          "gap": "hispanic-gallican:gap-stowe-erased",
+          "status": "open",
+          "finding": "The second hand at Stowe is evidence of intervention. Recovering the first hand beneath erasures requires direct examination or enhanced images."
+        }
+      ]
+    },
+    {
+      "use": "Iberian historic local uses: Zaragoza, Valencia, Tarragona and Urgell original-book states",
+      "inventory": "src/sources/inventories/eucharistic-stages/iberian-historic-batch4.json",
+      "dispositions": [
+        {
+          "gap": "iberian-historic-batch4:zaragoza-sequence",
+          "status": "open",
+          "finding": "The 1498 Ordinary is indexed separately in USUARIUM 63. It cannot reconcile the colophon and gathering count in H-1-152 or date later reception."
+        },
+        {
+          "gap": "iberian-historic-batch4:valencia-sequence",
+          "status": "narrowed",
+          "finding": "USUARIUM 62 now supplies the 1492 Ordinary in outline. The original leaves, later diocesan authority and full comparison are still needed."
+        },
+        {
+          "gap": "iberian-historic-batch4:tarragona-originals",
+          "status": "narrowed",
+          "finding": "USUARIUM 59 identifies the offering and December 18. Those extracts cannot authenticate the original title or colophon or establish textual change from Reus."
+        },
+        {
+          "gap": "iberian-historic-batch4:urgell-originals",
+          "status": "open",
+          "finding": "The printing contract describes corrections. Its wording and a reproduced title do not identify a changed prayer across Urgell issues."
+        }
+      ]
+    },
+    {
+      "use": "Bounded Western local and monastic Eucharistic book states",
+      "inventory": "src/sources/inventories/eucharistic-stages/latin-uses.json",
+      "dispositions": [
+        {
+          "gap": "latin-uses:dominican-intermediates",
+          "status": "open",
+          "finding": "The Dominican chapter of 1589 concerns the Last Gospel. It does not date the change of collect and Gospel for Suscepimus Deus."
+        },
+        {
+          "gap": "latin-uses:carmelite-interventions",
+          "status": "open",
+          "finding": "The 1584 printing privilege names no feast. Earlier reform under Audet and the later 1680 Elijah direction do not date the Teresa entry."
+        },
+        {
+          "gap": "latin-uses:braga-primary-pairs",
+          "status": "narrowed",
+          "finding": "Two original pages of 1558 recovered in facsimile. The opening rites and Palm blessing still require the fuller copy."
+        },
+        {
+          "gap": "latin-uses:braga-1924-reform",
+          "status": "narrowed",
+          "finding": "Both festal dismissal options and a different disposition of the settings for the dead verified at both endpoints. Attribution to the 1924 editors remains open."
+        },
+        {
+          "gap": "latin-uses:braga-layer-map",
+          "status": "open",
+          "finding": "A separation of inserts is recorded but not independently repeated here. New image checks of the introduction and approval dates remain necessary."
+        },
+        {
+          "gap": "latin-uses:carthusian-revisions",
+          "status": "open",
+          "finding": "The 1517 Lyon report and 1679 letter supplement the 1561 and 1627 extracts without providing complete early books or the whole ordinance."
+        },
+        {
+          "gap": "latin-uses:carthusian-modern",
+          "status": "open",
+          "finding": "The 1981 lead remains bibliographic. The Order confirms recognition without a date and the 2018 calendar is a different instrument."
+        },
+        {
+          "gap": "latin-uses:sarum-print-boundary",
+          "status": "open",
+          "finding": "The dated Sarum prints from 1487 onward do not identify Legg’s comparison set. Manuscript changes cannot be dated by edition proximity."
+        },
+        {
+          "gap": "latin-uses:hereford-local-versus-diocesan",
+          "status": "open",
+          "finding": "Hereford 1502 offers a printed comparator for Whitchurch. A diocesan instruction or an independent manuscript family is needed to attribute local features."
+        },
+        {
+          "gap": "latin-uses:york-manuscript-identities",
+          "status": "narrowed",
+          "finding": "Volume II corrects B and D. James dates the latter to 1460–1480. The parallel columns now give distinct rubrics from Te igitur to the ablutions."
+        },
+        {
+          "gap": "latin-uses:esztergom-intermediate-revisions",
+          "status": "open",
+          "finding": "Kovács lists the printings. The new national acts concern later adoption and cannot resolve the reduction of sequences before 1518."
+        },
+        {
+          "gap": "latin-uses:braga-1498-1512-collation",
+          "status": "open",
+          "finding": "The Lisbon 1498 and Salamanca 1512 entries provide edition identities. Neither identifies the textual differences or the intermediate manuscript sequence."
+        },
+        {
+          "gap": "latin-uses:sarum-intermediate-prints-1500-1533",
+          "status": "open",
+          "finding": "The 1526 Regnault entry and Marian legal record do not supply Pynson’s intervening editions or collate the Marian propers."
+        },
+        {
+          "gap": "latin-uses:esztergom-nagyszombat-primary-acts",
+          "status": "closed",
+          "finding": "Péterffy distinguishes October 1629 and April 1630. Tusor prints the November 1631 permission for Masses. The Vienna 1632 title identifies the separate Hungarian proper. This establishes the early printing, without asserting absolute priority or collating its contents."
+        }
+      ]
+    },
+    {
+      "use": "The Latin Mass in Asia, Africa and the Americas",
+      "inventory": "src/sources/inventories/eucharistic-stages/missions-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "missions-2026-12:gap-kongo-1491",
+          "status": "open",
+          "finding": "The 1682 Soyo witness is later than the target period. It cannot describe worship at the Kongo court after the royal baptism."
+        },
+        {
+          "gap": "missions-2026-12:gap-goa-councils",
+          "status": "closed",
+          "finding": "Rivara’s fourth fascicle now supplies all five provincial councils, from the Roman-use rule of 1567 to the commemoration and Communion directions in 1606. The rules have been sampled for Mass, without claiming universal enforcement."
+        },
+        {
+          "gap": "missions-2026-12:gap-hat-end",
+          "status": "open",
+          "finding": "The change in the Roman answer in 1883 does not document a last wearing or the action of a subsequent Chinese council."
+        },
+        {
+          "gap": "missions-2026-12:gap-meinardi",
+          "status": "open",
+          "finding": "The Beijing practice of 1753 and ruling of 1755 do not identify the person rebuked. A name needs the underlying file."
+        },
+        {
+          "gap": "missions-2026-12:gap-mohawk-leave",
+          "status": "open",
+          "finding": "The 1878 Mohawk choir book shows a tradition of sung texts. The later Kahnawake testimony cannot date a prior Roman permission."
+        },
+        {
+          "gap": "missions-2026-12:gap-aguinaldo-return",
+          "status": "open",
+          "finding": "The Manila restriction of 1680 and earlier Azorean custom describe different jurisdictions. A Philippine restoration act is still needed."
+        },
+        {
+          "gap": "missions-2026-12:gap-america-1899",
+          "status": "open",
+          "finding": "The 1897 and 1910 concessions do not substitute for the plenary decrees. Catalogue and Archive searches failed to yield a verified readable volume of the Latin American acts."
+        },
+        {
+          "gap": "missions-2026-12:gap-oceania",
+          "status": "open",
+          "finding": "The general mission music direction of 1958 is not a local Oceanian Mass witness. Later vernacular permissions fall outside the requested period."
+        },
+        {
+          "gap": "missions-2026-12:gap-ndzon-melen",
+          "status": "open",
+          "finding": "The 1994 instruction and the approved Zaire order are distinct from the Yaoundé experiment. No exact Cameroonian order follows from them."
+        }
+      ]
+    },
+    {
+      "use": "Hispano-Mozarabic manuscript witnesses, printed transmission and modern critical reform",
+      "inventory": "src/sources/inventories/eucharistic-stages/mozarabic.json",
+      "dispositions": [
+        {
+          "gap": "hispano-mozarabic-gap-a-manuscripts",
+          "status": "open",
+          "finding": "Toledo 35.3 is identified as tradition A. The dated Silos and León witnesses do not settle its palaeography or direct modern borrowings."
+        },
+        {
+          "gap": "hispano-mozarabic-gap-b-exemplars",
+          "status": "open",
+          "finding": "The attribution of the James Mass remains disputed. A separate Toledo tradition B witness cannot rule out a reading shared with London Add. 30844."
+        },
+        {
+          "gap": "hispano-mozarabic-gap-1500-collation",
+          "status": "open",
+          "finding": "Two agreeing passages in the 1500 and 1755 books do not authenticate all 973 images or establish textual identity elsewhere."
+        },
+        {
+          "gap": "hispano-mozarabic-gap-1804-complete",
+          "status": "open",
+          "finding": "Moving the blessing and changing the Advent IV rubric are two positive comparisons. Other differences still require classification across both editions."
+        },
+        {
+          "gap": "hispano-mozarabic-gap-modern-formulas",
+          "status": "open",
+          "finding": "The modern edition and confirmation notices do not attribute individual additions to manuscripts. A full authorized text comparison is still required."
+        },
+        {
+          "gap": "hispano-mozarabic-gap-modern-dates",
+          "status": "open",
+          "finding": "The protocol sequence favours 203/86. A summary of CD 763/92 is distinct from the signed decree and cannot verify language and binding of the volumes."
+        },
+        {
+          "gap": "hispano-mozarabic-gap-late-medieval-1300-1499",
+          "status": "open",
+          "finding": "The later 1551 Toledo order and the Arabic Gospel book cannot date the Latin preparatory prayers incorporated in 1500."
+        }
+      ]
+    },
+    {
+      "use": "Bounded regional Eucharistic book states and approved component sets",
+      "inventory": "src/sources/inventories/eucharistic-stages/regional-variants.json",
+      "dispositions": [
+        {
+          "gap": "regional-variants:lyon-gap",
+          "status": "open",
+          "finding": "The earlier Lyon accounts and the 1864 brief do not supply the Congregation’s own decree or the missing front and seasonal leaves of 1866."
+        },
+        {
+          "gap": "regional-variants:lyon-1902-gap",
+          "status": "open",
+          "finding": "The date of approval in 1902 does not date the reported printing. The modern Lyon celebration in 2020 gives no comparison of 1866, 1904 and 1956."
+        },
+        {
+          "gap": "regional-variants:poland-gap",
+          "status": "open",
+          "finding": "Official summaries distinguish three protocols of 1984. They do not settle the expanded printings, the nominal date 2013 or the text of the later supplements."
+        },
+        {
+          "gap": "regional-variants:pittsburgh-gap",
+          "status": "narrowed",
+          "finding": "Five word comparisons and four rubric comparisons in the Byzantine and Eastern dossiers identify the 1964 base and changes for the people. Direct collation of earlier and 2007 clergy books remains."
+        },
+        {
+          "gap": "regional-variants:zaire-gap",
+          "status": "open",
+          "finding": "The five additional comparisons in languages-missions and the papal testimony document the order and a celebration. Neither verifies the full published edition, calendar or commencement."
+        },
+        {
+          "gap": "regional-variants:divineworship-gap",
+          "status": "narrowed",
+          "finding": "The published 2003 contents and official replacement notices establish two forms giving way to one. The 2015 approval leaf, prayer sources and later additions still need direct comparison."
+        },
+        {
+          "gap": "regional-variants:lyon-1864-bullarium-and-1904-print",
+          "status": "open",
+          "finding": "The 1864 papal brief and 1902 approval are separate from the still missing Congregation decree and physical printing attributed to 1904."
+        }
+      ]
+    },
+    {
+      "use": "Spain and Portugal: the Latin Mass outside the old Spanish rite and Braga",
+      "inventory": "src/sources/inventories/eucharistic-stages/spain-portugal-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "spain-portugal-2026-12:gap-first-roman-books",
+          "status": "open",
+          "finding": "The Sahagún and San Millán entries identify Castilian witnesses. Their prayer texts have not been matched with specified southern French copies."
+        },
+        {
+          "gap": "spain-portugal-2026-12:gap-toledo-before-1551",
+          "status": "open",
+          "finding": "The 1551 Ordinary and the earlier Toledo chant and saints records do not replace an original pre-1551 missal or verify the 1499 text."
+        },
+        {
+          "gap": "spain-portugal-2026-12:gap-all-souls-origin",
+          "status": "open",
+          "finding": "The papal retrospective identifies a custom in Aragon. The Cluny rule about the dead concerns a different question and cannot date multiple Masses in Aragon."
+        },
+        {
+          "gap": "spain-portugal-2026-12:gap-blue-decree",
+          "status": "open",
+          "finding": "Reports disagree between 1817 and 1819. The 1690 request for more facts is not the grant to Seville or its later extension."
+        },
+        {
+          "gap": "spain-portugal-2026-12:gap-vernacular",
+          "status": "open",
+          "finding": "The Mallorca notices and subsequent national editions document use. They do not establish the earliest approved texts in all five languages."
+        },
+        {
+          "gap": "spain-portugal-2026-12:gap-communion-hand",
+          "status": "closed",
+          "finding": "Official summaries date Portugal to 11 July 1975 and Spain to 12 February 1976. The October Portuguese pastoral note and April Barcelona directions are distinct later local documents."
+        },
+        {
+          "gap": "spain-portugal-2026-12:gap-lisbon-books",
+          "status": "open",
+          "finding": "The bishop’s origin in 1147 and report of the patriarchate in 1716 do not give a pre-1570 altar book or the text of the bull."
+        }
+      ]
+    }
+  ],
+  "searches": [
+    "Comparison across the mission and regional dossiers. Follow-up on 1964, Parma, Passaic, Levkulic, revised rubrics, official ordinariate notice, 2003 contents, Valencia and Tarragona conspectuses.",
+    "Web and official Notitiae issue searches for Portuguese and Spanish Communion in the hand. Distinguish local announcements and decrees from dates of Roman permissions.",
+    "Web and Archive title searches for Férotin Liber Ordinum 1904, 1899 plenary acts of Latin America and provincial councils of Quebec. Only the two Quebec printings were used from this group.",
+    "Search by Hungarian patrons, Pázmány, Nagyszombat, Congregation and 1631, 1632 and 1662 printings. Checked Péterffy, Tusor and an original photographed title.",
+    "Web and Archive searches for Archivo Portuguez-Oriental fascicle 4. Macau Memory furnished the full 1992 reissue of Rivara. File goafull.pdf assembled with HTTP ranges, incomplete goa.pdf discarded as evidence.",
+    "Additional searches for Braga 1558 facsimiles, dismissals, BNP catalogues and Braga 1924. Gozzi reproduces Trento FSM 44 ff. CXXVv–CXXVIr. The 1924 missal allowed a direct comparison.",
+    "Henderson York edition volumes I and II, errata, British Library description, James Sidney Sussex catalogue, York theses on medieval clergy and the book trade. No direct inspection of the York manuscripts."
+  ],
+  "versions": [
+    {
+      "id": "global-mission-regional-2026-11:quebec-council-1851",
+      "label": "1851 Quebec council: the Roman Missal is to be kept",
+      "date_label": "1851 council; Roman Ritual alone from 1 January 1854",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "First Provincial Council of Quebec, decree on the Missal (II in the 1852 printing, V in 1870)"
+    },
+    {
+      "id": "global-mission-regional-2026-11:goa-diamper-1599",
+      "label": "1599 Synod of Diamper, called by the archbishop of Goa",
+      "date_label": "20–26 June 1599",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Synod of Diamper, Session V, in Geddes (London, 1694), pp. 231–247"
+    },
+    {
+      "id": "global-mission-regional-2026-11:quebec-solemnities-1852",
+      "label": "The Sunday Mass of a feast in Quebec",
+      "date_label": "20 June 1852",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Propaganda Fide, decree reporting the audience of Pius IX"
+    },
+    {
+      "id": "global-mission-regional-2026-11:quebec-council-1854",
+      "label": "Communion during Mass in Quebec",
+      "date_label": "28 May–4 June 1854, Roman review in 1855",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Concilia provinciae Quebecensis, II"
+    },
+    {
+      "id": "global-mission-regional-2026-11:goa-latin-1606",
+      "label": "The corrected Malabar Mass in Latin",
+      "date_label": "1606",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Coimbra edition of 1606 through Rivara’s reprint"
+    },
+    {
+      "id": "latin-uses:braga-1558",
+      "label": "Limpo’s revised Braga missal",
+      "date_label": "1558",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale juxta usum et ordinem Almae Bracarensis Ecclesiae, Lyon: Petrus Fradin, 1558; BnF B-1478 and Trento, Biblioteca musicale L. Feininger, FSM 44"
+    },
+    {
+      "id": "latin-uses:braga-1924",
+      "label": "Braga typical edition approved in December 1924",
+      "date_label": "1924",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Bracarense, Rome: Typis Polyglottis Vaticanis, 1924; title edition distinct from the digitized copy’s later supplements"
+    },
+    {
+      "id": "latin-uses:york-medieval-mss",
+      "label": "Medieval York missals in manuscript (14th and 15th centuries)",
+      "date_label": "14th–15th centuries",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Huntington HM 1067; TCD MS 83; BL Add MS 43380 (with 1554–1558 Marian reconciliation collects) and, through Henderson, York Minster XVI.A.9 (B) and Sidney Sussex College MS 33 (D)"
+    },
+    {
+      "id": "latin-uses:esztergom-1629-1630-nagyszombat",
+      "label": "The bishops choose the Roman Missal on one condition",
+      "date_label": "14–16 April 1630",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "National synod of Nagyszombat, 1630"
+    },
+    {
+      "id": "latin-uses:esztergom-rites-1631",
+      "label": "Rome allows the Hungarian propers",
+      "date_label": "22 November 1631",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Congregation of Rites, minutes transcribed by Tusor"
+    },
+    {
+      "id": "latin-uses:esztergom-proper-1632",
+      "label": "Masses of the Hungarian saints in print",
+      "date_label": "1632",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missae in festis propriis sanctorum Regni Hungariae, Vienna"
+    },
+    {
+      "id": "missions-2026-12:goa-1567",
+      "label": "Goa orders conformity with Roman use",
+      "date_label": "1567",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "First Provincial Council of Goa"
+    },
+    {
+      "id": "missions-2026-12:goa-1575",
+      "label": "When Goa permits Mass at night",
+      "date_label": "1575",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Second Provincial Council of Goa"
+    },
+    {
+      "id": "missions-2026-12:goa-1585",
+      "label": "The reformed Missal and the sung Mass in Goa",
+      "date_label": "1585",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Third Provincial Council of Goa"
+    },
+    {
+      "id": "missions-2026-12:goa-1592",
+      "label": "Who may approach the altar in Goa",
+      "date_label": "1592",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Fourth Provincial Council of Goa"
+    },
+    {
+      "id": "missions-2026-12:goa-1606",
+      "label": "In what order to name the rulers in Goa",
+      "date_label": "1606",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Fifth Provincial Council of Goa"
+    },
+    {
+      "id": "regional-variants:divineworship2015",
+      "label": "Divine Worship: The Missal, 2015",
+      "date_label": "May 2015 approval; printed 2015; use from 29 November 2015",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Divine Worship: The Missal, 2015 printing, described by USCCB"
+    },
+    {
+      "id": "spain-portugal-2026-12:portugal-hand",
+      "label": "Communion in the hand in Portugal",
+      "date_label": "11 July 1975",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Roman grant and local directions"
+    },
+    {
+      "id": "spain-portugal-2026-12:spain-hand",
+      "label": "Communion in the hand in Spain",
+      "date_label": "12 February 1976",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Roman grant and local directions"
+    }
+  ],
+  "placements": [
+    {
+      "transition": "global-mission-regional-2026-11:quebec1703-to-1853",
+      "from_stage": "global-mission-regional-2026-11:quebec-rituel-1703",
+      "to_stage": "global-mission-regional-2026-11:quebec-council-1851",
+      "change_count": 0
+    },
+    {
+      "transition": "global-mission-regional-2026-11:quebec-1851-to-solemnities",
+      "from_stage": "global-mission-regional-2026-11:quebec-council-1851",
+      "to_stage": "global-mission-regional-2026-11:quebec-solemnities-1852",
+      "change_count": 1
+    },
+    {
+      "transition": "global-mission-regional-2026-11:quebec-1851-to-1854",
+      "from_stage": "global-mission-regional-2026-11:quebec-council-1851",
+      "to_stage": "global-mission-regional-2026-11:quebec-council-1854",
+      "change_count": 2
+    },
+    {
+      "transition": "global-mission-regional-2026-11:goa-1585-to-diamper",
+      "from_stage": "missions-2026-12:goa-1585",
+      "to_stage": "global-mission-regional-2026-11:goa-diamper-1599",
+      "change_count": 1
+    },
+    {
+      "transition": "global-mission-regional-2026-11:diamper-to-latin-1606",
+      "from_stage": "global-mission-regional-2026-11:goa-diamper-1599",
+      "to_stage": "global-mission-regional-2026-11:goa-latin-1606",
+      "change_count": 5
+    },
+    {
+      "transition": "latin-uses:esztergom-1518-to-1629-nagyszombat",
+      "from_stage": "latin-uses:esztergom-1490-1518-prints",
+      "to_stage": "latin-uses:esztergom-1629-1630-nagyszombat",
+      "change_count": 0
+    },
+    {
+      "transition": "latin-uses:esztergom-1630-to-1631",
+      "from_stage": "latin-uses:esztergom-1629-1630-nagyszombat",
+      "to_stage": "latin-uses:esztergom-rites-1631",
+      "change_count": 1
+    },
+    {
+      "transition": "latin-uses:esztergom-1631-to-1632",
+      "from_stage": "latin-uses:esztergom-rites-1631",
+      "to_stage": "latin-uses:esztergom-proper-1632",
+      "change_count": 1
+    },
+    {
+      "transition": "missions-2026-12:to-goa-1567",
+      "from_stage": "roman-stages-1474",
+      "to_stage": "missions-2026-12:goa-1567",
+      "change_count": 3
+    },
+    {
+      "transition": "missions-2026-12:to-goa-1575",
+      "from_stage": "missions-2026-12:goa-1567",
+      "to_stage": "missions-2026-12:goa-1575",
+      "change_count": 1
+    },
+    {
+      "transition": "missions-2026-12:to-goa-1585",
+      "from_stage": "missions-2026-12:goa-1567",
+      "to_stage": "missions-2026-12:goa-1585",
+      "change_count": 6
+    },
+    {
+      "transition": "missions-2026-12:to-goa-1592",
+      "from_stage": "missions-2026-12:goa-1575",
+      "to_stage": "missions-2026-12:goa-1592",
+      "change_count": 2
+    },
+    {
+      "transition": "missions-2026-12:to-goa-1606",
+      "from_stage": "missions-2026-12:goa-1585",
+      "to_stage": "missions-2026-12:goa-1606",
+      "change_count": 3
+    },
+    {
+      "transition": "spain-portugal-2026-12:portugal-hand-reception",
+      "from_stage": "roman-stages-1964-communion",
+      "to_stage": "spain-portugal-2026-12:portugal-hand",
+      "change_count": 1
+    },
+    {
+      "transition": "spain-portugal-2026-12:spain-hand-reception",
+      "from_stage": "roman-stages-1964-communion",
+      "to_stage": "spain-portugal-2026-12:spain-hand",
+      "change_count": 1
+    }
+  ],
+  "review_files": {
+    "packet_sha256": "05854c5ef215afcf9f6fbf6d4807067084b5cbdd76cf433f451ae525b1a7f505",
+    "assessment_sha256": "941d3c6e49f8b477b54dac7b10b0416c1464457e1079fda824ffc722f7d1fc4e",
+    "cold_review_sha256": "327dd111948ce722c7da740eea32067133b66ca7616d263888ec3f8da3328897",
+    "additional_review_sha256": "7003b9572046d5e966ee18b474e1f739dfb33489d1d010f39462c24825b9d6b2",
+    "additional_evidence_sha256": "025494dab1ffb787fa6cbbd3e4126e1694316581c6eb58c9a1722baf518bc6a5"
+  },
+  "independent_review": "The council texts for Goa and Diamper, the Hungarian permission and the Spanish and Portuguese rules support the distinctions in the dossiers. The York comparison uses Henderson’s corrected manuscript key. The sign in C is located before Per quem.",
+  "unexamined": "For open and narrowed questions, the matching gap in the named inventory gives the remaining range, required evidence and next source. No negative conclusion about an entire tradition follows from an inaccessible book.",
+  "storage": "Retain references, selected findings and hashes. No external page image or scan is reproduced here. Files with the same digest are a single acquisition even when used in more than one comparison.",
+  "acquisitions": [
+    {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28archivo+portuguez+oriental%29&fl%5B%5D=identifier%2Ctitle%2Cvolume&rows=100&output=json",
+      "sha256": "71c015419c295058213a2b165b6a7e4596d3577871494e72b1397152a90683e0",
+      "disposition": "discovery only",
+      "scope": "Candidate or catalogue search. Not relied upon for a text or date."
+    },
+    {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28concilii+plenarii+americae%29+OR+title%3A%28concilio+plenario+america+latina%29&fl%5B%5D=identifier%2Ctitle%2Cvolume&rows=100&output=json",
+      "sha256": "f8dc4d9ac029bfa0e46756e70dcff99c34564757b1272e75e5d2dae79530a71a",
+      "disposition": "discovery only",
+      "scope": "Candidate or catalogue search. Not relied upon for a text or date."
+    },
+    {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28liber+ordinum%29+OR+title%3A%28monumenta+ecclesiae+liturgica%29&fl%5B%5D=identifier%2Ctitle%2Cvolume&rows=100&output=json",
+      "sha256": "e73b9a443c6992cc97fd3509458e1ae59eebe349b5938b8085679d311839fbfc",
+      "disposition": "discovery only",
+      "scope": "Candidate or catalogue search. Not relied upon for a text or date."
+    },
+    {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28concilii+provincialis+quebecensis%29+OR+title%3A%28conciles+provinciaux+qu%C3%A9bec%29&fl%5B%5D=identifier%2Ctitle%2Cvolume&rows=100&output=json",
+      "sha256": "a0e85855c4873169e507c2dd1531b09067108c0639270f49005844fa3420d4b7",
+      "disposition": "discovery only",
+      "scope": "Candidate or catalogue search. Not relied upon for a text or date."
+    },
+    {
+      "url": "https://openlibrary.org/works/OL42967950W/Acta_et_decreta_Concilii_plenarii_Americae_latinae_in_urbe_celebrati_anno_domini_MDCCCXCIX",
+      "sha256": "101727921ba42f03a26e4732d0ba6a9cd487da1a042ca710c5a047300cd37797",
+      "disposition": "discovery only",
+      "scope": "Candidate or catalogue search. Not relied upon for a text or date."
+    },
+    {
+      "url": "https://www.macaumemory.mo/entries_9f6606ef2378417d94c872bb174f5c2d?lgType=pt",
+      "sha256": "6f3712324560203e4651ce8c012442e3f553838e7607891ec9e8991d8e611a70",
+      "disposition": "discovery only",
+      "scope": "Macau Memory discovery page"
+    },
+    {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28portuguez%29+AND+title%3A%28oriental%29+OR+title%3A%28archivo%29+AND+title%3A%28oriental%29&fl%5B%5D=identifier%2Ctitle%2Cvolume&rows=100&output=json",
+      "sha256": "ee79954e1c6f2f6c6cb6e0b00a3d3718f8e1c67e1de8b921e37297d77c0c0fb7",
+      "disposition": "discovery only",
+      "scope": "Candidate or catalogue search. Not relied upon for a text or date."
+    },
+    {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28plenarii%29+AND+title%3A%28acta%29+OR+title%3A%28plenario%29+AND+title%3A%28decretos%29&fl%5B%5D=identifier%2Ctitle%2Cvolume&rows=100&output=json",
+      "sha256": "1c4f76d0cf5dcfb18c9513af1f16dd0795ab9159318d5870fef374f013ae9b0b",
+      "disposition": "discovery only",
+      "scope": "Candidate or catalogue search. Not relied upon for a text or date."
+    },
+    {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28ordinum%29+AND+title%3A%28wisigothique%29&fl%5B%5D=identifier%2Ctitle%2Cvolume&rows=100&output=json",
+      "sha256": "90a99b6aa87fe580c2618407ff24da3eba5061a8639d4e634283da7d91710899",
+      "disposition": "discovery only",
+      "scope": "Candidate or catalogue search. Not relied upon for a text or date."
+    },
+    {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28concile%29+AND+title%3A%28quebec%29+AND+date%3A%5B1851+TO+1878%5D&fl%5B%5D=identifier%2Ctitle%2Cvolume&rows=100&output=json",
+      "sha256": "5de68ce5e5d2fa51702fc58d05e1028085d07156bb68c46734002e203eb226f7",
+      "disposition": "discovery only",
+      "scope": "Candidate or catalogue search. Not relied upon for a text or date."
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-11-(1975)/Notitiae-108-109-1975.pdf",
+      "sha256": "6d10019470e720c8cbb46c86ff59b06c384604bc0701a955e16ab49d99cf45e5",
+      "disposition": "primary or edited source inspected",
+      "scope": "PDF 35, p. 237 III Lusitania"
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-11-(1975)/Notitiae-110-1975.pdf",
+      "sha256": "5784fafa9474b0fa08157e1c0d16314f4f543fac9dd7f86fd3ff483e1171774f",
+      "disposition": "discovery only",
+      "scope": "Candidate or catalogue search. Not relied upon for a text or date."
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-11-(1975)/Notitiae-111-112-1975.pdf",
+      "sha256": "93c2c915aeb4e42c24321f9205e3ba8ef4a4b532fa0268ac7b2195cc7c4c5e3f",
+      "disposition": "discovery only",
+      "scope": "Candidate or catalogue search. Not relied upon for a text or date."
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-12-(1976)/Notitiae-114-1976.pdf",
+      "sha256": "5a8a4915c8292013b38eb2b76a5201249413595ee915a5f6ce3fb3ef2edbdd20",
+      "disposition": "discovery only",
+      "scope": "Candidate or catalogue search. Not relied upon for a text or date."
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-12-(1976)/Notitiae-115-1976.pdf",
+      "sha256": "354c4a1f916fb28c015d04777915712e9f51919f0fbd7fbe5c5db94924284561",
+      "disposition": "discovery only",
+      "scope": "Candidate or catalogue search. Not relied upon for a text or date."
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-12-(1976)/Notitiae-116-1976.pdf",
+      "sha256": "c75fb17602c7bdc35752559e532e10dd54f7cfa3796b313a979ebee54beea20c",
+      "disposition": "primary or edited source inspected",
+      "scope": "PDF 14, p. 96 III Hispania"
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-12-(1976)/Notitiae-117-1976.pdf",
+      "sha256": "ed2ad3d65d93952cf5014645dff61958af84db91d703af36130aad79d4a3acef",
+      "disposition": "discovery only",
+      "scope": "Candidate or catalogue search. Not relied upon for a text or date."
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-12-(1976)/Notitiae-118-1976.pdf",
+      "sha256": "ebb5d6f2890111a78aa308693220cf3e96b83f14f7f1b4ee076d9b52fd4bcbd5",
+      "disposition": "discovery only",
+      "scope": "Candidate or catalogue search. Not relied upon for a text or date."
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-12-(1976)/Notitiae-121-122-1976.pdf",
+      "sha256": "2d093652c5efb6a0874164e6eb70fc20c9273c0f2767bbf2d2f5efa18c57b070",
+      "disposition": "discovery only",
+      "scope": "Candidate or catalogue search. Not relied upon for a text or date."
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-12-(1976)/Notitiae-123-1976.pdf",
+      "sha256": "098c820bc47636d3e60ef59ad817cbc894891e27f910c53700037b504c3b1831",
+      "disposition": "discovery only",
+      "scope": "Candidate or catalogue search. Not relied upon for a text or date."
+    },
+    {
+      "url": "https://archive.org/download/bub_gb_DBIVAAAAQAAJ/bub_gb_DBIVAAAAQAAJ.pdf",
+      "sha256": "5c9ade8694fe870b8092a058018f362078703fef08f058a811961ae943e4cf58",
+      "disposition": "primary or edited source inspected",
+      "scope": "PDF 240, 307, 316, 321, 331. pp. 232, 299, 308, 313, 323"
+    },
+    {
+      "url": "https://www.macaumemory.mo/www/item/showLiterature_78fb35313ce6496a8b6b89b2bba84ba3",
+      "sha256": "1205b102baecd912f6fc647b2bd110c5f10474be2aa4b8253cb473651887443b",
+      "disposition": "discovery only",
+      "scope": "Macau Memory viewer and download route"
+    },
+    {
+      "url": "https://www.fatima.pt/files/upload/voz_da_fatima/VF0638_1975-11-13.pdf",
+      "sha256": "501adef774294bb80aacc87a2776b7ddbdb9eacf951fc57915764dec24b894c4",
+      "disposition": "primary or edited source inspected",
+      "scope": "PDF 2, note §§1–4"
+    },
+    {
+      "url": "https://esglesia.barcelona/es/normativa/decret-dabril-de-1976-comunio-a-la-ma/",
+      "sha256": "d75ded47d44d3f580357ab6537418d0998dfa50263c870fb8d0c8aa5db5489f0",
+      "disposition": "primary or edited source inspected",
+      "scope": "April 1976 decree, sole paragraph"
+    },
+    {
+      "url": "https://esglesia.barcelona/es/normativa/nota-esclaridora-dabril-de-1976-comunio-a-la-ma/",
+      "sha256": "62b34e4fa716e42b55ee94dd15e38502cb27f64734921786e283adfbb8f175f6",
+      "disposition": "primary or edited source inspected",
+      "scope": "April 1976 clarification, ending"
+    },
+    {
+      "url": "https://archive.org/download/cihm_02900/cihm_02900.pdf",
+      "sha256": "27974242ee6b8b5d14c9654825ccbcb67b10443454350cdb29595aee75a1f9af",
+      "disposition": "primary or edited source inspected",
+      "scope": "pp. 20, 30, 36, 49–50, 61–62, 64, 66–67, 97. PDF 21 and 65 particularly"
+    },
+    {
+      "url": "https://archive.org/download/cihm_22335/cihm_22335.pdf",
+      "sha256": "b8d5222771ccf86aa1ce4b6b58ffa258b8b02f552e32f9bdb8a20328f6b57990",
+      "disposition": "primary or edited source inspected",
+      "scope": "PDF 58, 78–80, 83, 85, pp. 55, 75–77, 80, 82"
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1960/notitiae-05-(1969)/Notitiae-048-1969.pdf",
+      "sha256": "f31becd3adaba007d9509c5c1d78b6546da7331e52eb3686277cc9cfb64c2f8e",
+      "disposition": "primary or edited source inspected",
+      "scope": "Model letter and instruction, Notitiae pp. 350–353, PDF 24–29 vicinity"
+    },
+    {
+      "url": "https://institutumfraknoi.hu/sites/default/files/2019-01/magyaregyhaztortenetivazlatok_1999_pages35-66.pdf",
+      "sha256": "5e39dabad1ddf0d52a73ec9b7ed0e3c20745b17c1b71a45438f9ccf286d9011d",
+      "disposition": "primary or edited source inspected",
+      "scope": "pp. 37 n. 15 and 54–55. PDF 5, 22, 23"
+    },
+    {
+      "url": "https://publikacio.ppke.hu/id/eprint/2388/1/losy_lippay_szelepcheny.pdf",
+      "sha256": "64d0fd7abc4ed10afd6110e26d9b093f224f637e11f1742a07b99bba4a602b85",
+      "disposition": "discovery only",
+      "scope": "p. 140 n. 147 (PDF 142) reports 1662. The title of the separate 1632 Vienna printing is direct evidence of an earlier issue. No assertion of definitive precedence."
+    },
+    {
+      "url": "https://kozpontiantikvarium.hu/hu/product/missae-festis-propriis-sanctorum-regni-hungariae-ab-petro-cardinale-pazmany-archiepiscopo",
+      "sha256": "fdb51e98cb9a55aa0db9bc468ac5b8bcd92c3c752f40b3a6df81e85bac50fb89",
+      "disposition": "discovery only",
+      "scope": "Központi Antikvárium auction 150 lot 126. Dealer describes a supplement bound with a later Missal. Only the photographed title supplies dated primary evidence."
+    },
+    {
+      "url": "https://kozpontiantikvarium.hu/sites/default/files/48884-126_0.jpg",
+      "sha256": "06aa7c95edc1e50c0fd5eadd8d1a3ce35f46d106d47ac4f143ab4715de091db6",
+      "disposition": "primary or edited source inspected",
+      "scope": "Whole title and dated imprint. Separately titled 1632 Vienna printing with approval"
+    },
+    {
+      "url": "https://www.macaumemory.mo/uploads/images/b0003093/1773630919608.pdf",
+      "sha256": "dd84204d81d9d218083cbb473cde7d61191934c2d35eea393dca93a1a32a06e0",
+      "disposition": "primary or edited source inspected",
+      "scope": "PDF 9, 11, 13, 45, 51–52, 56, 89, 113–114, 126, 160–161, 172, 184, 197, 206–207, 209, 213, 233, 246, 392–395, 541, 545–546, 559–560. Printed page equals PDF minus 12 for the relevant chapters."
+    },
+    {
+      "url": "https://www.polifoniejournal.it/wp-content/uploads/2020/08/2002_II_It-Gozzi.pdf",
+      "sha256": "4baa61e104fcc589acb54aa8cd3c2dd447c31aaa8d89bcb60907b4e10e77036c",
+      "disposition": "Additional evidence in latin-uses.json",
+      "scope": "Read pp. 123–125 and the reproduction of two facing pages of the Lyon 1558 missal on p. 145, example 6a (PDF 17–19 and 39)."
+    },
+    {
+      "url": "https://archive.org/download/missale-bracarense-1924/Missale%20Bracarense%20%281924%29.pdf",
+      "sha256": "2be6474d75f495f79a74eac962355aa880d08b326915c3a3547ae7be82930841",
+      "disposition": "Additional evidence in latin-uses.json",
+      "scope": "Rechecked the closing rites on PDF 61, §11, printed p. 20 (PDF 113) and pp. 330–338 (PDF 423–431)."
+    },
+    {
+      "url": "https://archive.org/download/missaleadusumin00churgoog/missaleadusumin00churgoog.pdf",
+      "sha256": "39dbd19339950525847ff3e39bc895e547636eba80387735d2bb02cef5a90e73",
+      "disposition": "Additional evidence in latin-uses.json",
+      "scope": "Rechecked I, pp. vi–xii and 182–203 (PDF 11–17 and 235–256) including the separate columns, footnotes and omissions."
+    },
+    {
+      "url": "https://archive.org/download/missaleadusumin01churgoog/missaleadusumin01churgoog.pdf",
+      "sha256": "c589dcb2c443f86e6e6bcf7d20c998ca57e77b58cf914980309b52e10b377349",
+      "disposition": "Additional evidence in latin-uses.json",
+      "scope": "Read the Corrigenda for volume I, p. vi, and sampled pp. 2 and 358 (PDF 29, 31 and 387)."
+    },
+    {
+      "url": "https://archive.org/download/cu31924029604802/cu31924029604802.pdf",
+      "sha256": "16a7a7fe4b7c40496a106dbf8cd1ef0c8fd01eec608864c54bd5b6452a65be0f",
+      "disposition": "Additional evidence in latin-uses.json",
+      "scope": "Read title, p. viii and p. 16, MS 33 (PDF 7, 12 and 28)."
+    },
+    {
+      "url": "https://etheses.whiterose.ac.uk/id/eprint/791/1/Thesis_Final.pdf",
+      "sha256": "b746f95662181910757150ed8631ae6393d64cadf0bbcb42ee62f625021249bd",
+      "disposition": "Additional evidence in latin-uses.json",
+      "scope": "Checked p. 190, especially notes 86–87, for the manuscripts and Te igitur rubrics."
+    },
+    {
+      "url": "https://etheses.whiterose.ac.uk/id/eprint/9792/1/311009.pdf",
+      "sha256": "65f183a6cb60d20a33592f4783483a575dfe385a19b6c4e15a604c0fb6e148c4",
+      "disposition": "Additional evidence in latin-uses.json",
+      "scope": "Checked p. 61, especially note 94 (PDF 69), on the date and calendar of MS 33."
+    },
+    {
+      "url": "https://searcharchives.bl.uk/catalog/032-002056261",
+      "sha256": "e09b7d74067009a308130d3fce21333062d6dd444b4c5c42a3d4ebd90568ad11",
+      "disposition": "Additional evidence in latin-uses.json",
+      "scope": "Rechecked the introductory note identifying the other books designated C, D and G by Henderson."
+    }
+  ]
+}

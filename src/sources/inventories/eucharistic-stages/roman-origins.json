@@ -442,6 +442,16 @@
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "A short account for general readers by a specialist."
+    },
+    {
+      "id": "roman-origins:mabillon-pl78",
+      "title": "Roman orders in the appendix to Gregory the Great, Patrologia Latina 78, Paris, Garnier, 1895",
+      "url": "https://archive.org/download/patrologiaecursu78mign/patrologiaecursu78mign.pdf",
+      "kind": "critical-edition",
+      "inspection": "Title PDF p. 7. Read Ordo II § 10, cols. 973–974, Ordo III §§ 15–16, cols. 981–982, and Ordo XIV, editorial note and ch. 71, cols. 1121–1122 and 1185–1190 (PDF pp. 491, 495, 565, 597–599).",
+      "checked_on": "2026-12-26",
+      "status": "inspected",
+      "limitations": "Mabillon’s numbering as printed by Migne. The editor distinguishes later additions to XIV, whose attribution to Jacopo Gaetani is tentative. No date is assigned here to each rubric."
     }
   ],
   "stages": [
@@ -1668,10 +1678,20 @@
           "source_id": "roman-origins:fortescue-1914",
           "locus": "pp. 338–341",
           "claim": "Calls Odo the first bishop known to have ordered it and follows its spread: the Cistercians in 1215, Trier in 1227, Worcester in 1240."
+        },
+        {
+          "source_id": "roman-origins:mabillon-pl78",
+          "locus": "Ordo XIV, ch. 71, cols. 1185–1189, PDF pp. 597–599",
+          "claim": "In the papal order for the second Mass of Christmas the priest shows the host after its consecration. He lifts the chalice for the people to adore after the words over it and replaces it while saying the memorial command."
+        },
+        {
+          "source_id": "roman-origins:mabillon-pl78",
+          "locus": "Editorial notice to Ordo XIV, cols. 1121–1122, PDF p. 565",
+          "claim": "The editor qualifies his attribution to Jacopo Gaetani and identifies later additions. The order is a composite witness."
         }
       ],
       "limitations": "The rule is for the diocese of Paris. It takes the lifting itself as a habit that already exists.",
-      "reception": "Rome took it up during the thirteenth century. The lifting of the cup came later and more slowly; no exact date is known."
+      "reception": "The papal order in Ordo XIV, ch. 71, explicitly directs the elevation of both host and chalice for adoration. It gives no date for the introduction of either gesture at Rome."
     },
     {
       "id": "roman-origins:court-ordinal",
@@ -3422,6 +3442,16 @@
               "source_id": "roman-origins:batiffol-1919",
               "locus": "p. 209",
               "claim": "A later order says “tacite intrat in canonem”: he enters it silently."
+            },
+            {
+              "source_id": "roman-origins:mabillon-pl78",
+              "locus": "Ordo II § 10, cols. 973–974, PDF p. 491",
+              "claim": "After the Sanctus the pontiff alone rises and starts the Canon silently. The text specifies an audible Nobis quoque peccatoribus, six groups of crosses and the archdeacon raising the chalice by its handles at Per ipsum."
+            },
+            {
+              "source_id": "roman-origins:mabillon-pl78",
+              "locus": "Ordo III §§ 15–16, cols. 981–982, PDF p. 495",
+              "claim": "The parallel passage also has the pontiff rise alone, without the adverb tacite at this point. It describes the archdeacon lifting the cup at Per ipsum and the breaking of the bread after the peace."
             }
           ]
         }
@@ -3436,9 +3466,19 @@
           "source_id": "roman-origins:batiffol-1919",
           "locus": "p. 209",
           "claim": "A later order says “tacite intrat in canonem”: he enters it silently."
+        },
+        {
+          "source_id": "roman-origins:mabillon-pl78",
+          "locus": "Ordo II § 10, cols. 973–974, PDF p. 491",
+          "claim": "After the Sanctus the pontiff alone rises and starts the Canon silently. The text specifies an audible Nobis quoque peccatoribus, six groups of crosses and the archdeacon raising the chalice by its handles at Per ipsum."
+        },
+        {
+          "source_id": "roman-origins:mabillon-pl78",
+          "locus": "Ordo III §§ 15–16, cols. 981–982, PDF p. 495",
+          "claim": "The parallel passage also has the pontiff rise alone, without the adverb tacite at this point. It describes the archdeacon lifting the cup at Per ipsum and the breaking of the bread after the peace."
         }
       ],
-      "limitations": "The word “silently” is in the second Ordo, known here only through Batiffol.",
+      "limitations": "In the printed orders the direction tacite belongs to II § 10. Neither I § 16 nor III § 15 specifies the volume of the opening in that clause. The numbering gives no chronology of the custom.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,
@@ -4836,9 +4876,9 @@
       "id": "roman-origins:gap-other-ordines",
       "tradition_id": "roman-origins:mass-at-rome",
       "period": "750–1100",
-      "missing": "The Roman orders after the first: the silent Canon, the private prayers, and the bread.",
-      "next_source": "Michel Andrieu, Les Ordines Romani; Patrologia Latina 78.",
-      "consequence": "The word “silently” in the second order is known here only through Batiffol."
+      "missing": "The distribution of the directions about silence, private prayers and the breaking of bread across copies of the later Roman orders.",
+      "next_source": "Compare the corresponding recensions and manuscript variants in Andrieu with Mabillon II § 10 and III §§ 15–16, PL 78, cols. 973–974 and 981–982.",
+      "consequence": "The printed text of II explicitly distinguishes the silent opening from the louder Nobis quoque. III gives directions for the fraction. Neither establishes when the practices began."
     },
     {
       "id": "roman-origins:gap-court-order",
@@ -4852,9 +4892,9 @@
       "id": "roman-origins:gap-chalice-elevation",
       "tradition_id": "roman-origins:mass-at-rome",
       "period": "1200–1400",
-      "missing": "The first order to lift the cup.",
-      "next_source": "V. L. Kennedy’s studies on the elevation; the fourteenth Roman order.",
-      "consequence": "The timeline can only say that it came later than the lifting of the host."
+      "missing": "The earliest securely dated direction to show the consecrated chalice to the people for adoration.",
+      "next_source": "Compare the manuscripts and strata of Ordo XIV ch. 71 against the evidence assembled by V. L. Kennedy. Distinguish the elevation at the doxology in Ordo II § 10.",
+      "consequence": "The order printed at PL 78, col. 1189, locates the elevation before the memorial command. It cannot establish the first use or the date of the rubric."
     }
   ]
 }
