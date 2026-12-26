@@ -1,0 +1,36 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Tiempo después de Epifanía. Lo sabían los sirvientes"
+pdfsubject = "El rito romano de 1962 desde el 14 de enero hasta Nona del sábado anterior a Septuagésima. La Misa, el Oficio y la oración de cada día."
+pdfkeywords = "Epifanía, Caná, Purificación, Candelaria, Misal romano de 1962, Oficio divino, Septuagésima"
+title-style = "series-detail"
+series-line = "Manual de los tiempos litúrgicos de Triptych"
+title = "Tiempo después de Epifanía"
+subtitle = "Lo sabían los sirvientes"
+title-detail = "Rito romano de 1962"
+body = [
+  "sections/05-to-the-reader",
+  "sections/10-the-servants-knew",
+  "sections/15-six-sundays",
+  "sections/20-prayer-at-home",
+  "sections/25-before-the-second-sunday",
+  "sections/30-at-the-wedding",
+  "sections/35-only-say-the-word",
+  "sections/40-the-sleep-of-christ",
+  "sections/45-the-light-in-the-temple",
+  "sections/50-the-field",
+  "sections/55-the-meal",
+  "sections/60-the-last-saturday",
+]
+apparatus = [
+  "sections/90-the-daily-course",
+  "sections/92-prayers",
+  { source = "sections/95-about", roles = ["scope-appendix"] },
+  { source = "sections/99-references", roles = ["references"] },
+]
