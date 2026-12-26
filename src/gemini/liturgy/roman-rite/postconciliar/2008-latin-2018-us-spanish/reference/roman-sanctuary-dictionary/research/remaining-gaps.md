@@ -6,23 +6,22 @@
 
 Este registro mantiene la declaración de alcance estrictamente dentro del corpus verificado (`guidance/liturgy/postconciliar-pictorial-dictionaries.md`).
 
-## 1. Completado en la etapa actual (Documentos #11–#13)
+## 1. Completado en la etapa actual (Documentos #11–#14)
 
 - **40 objetos nucleares vigentes del presbiterio posconciliar** en las siete áreas funcionales canónicas de `research/object-inventory.md` (**Mobiliario del presbiterio [6]**, **Vasos sagrados y de Comunión [6]**, **Lienzos [5]**, **Libros litúrgicos y atriles [5]**, **Servicio e incienso [7]**, **Vestiduras y distinciones ministeriales [9]**, **Objetos sacramentales conexos [2: Santos óleos y crismeras; Pila bautismal]**).
 - **3 formas posconciliares históricamente superadas** (tunicela del subdiácono y manípulo, 1967–1972; vasos frágiles, trasvase con jarra y purificación laica, 1970–2006; precisiones sobre presbiterio, cruz, sagrario, sacras y velo, 1970–1975), separadas cronológicamente.
 - **10 láminas de grafito monocromo en escala de grises de 8 bits** reutilizadas directamente sin duplicar binarios desde `2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/shared/artwork/graphite/`, verificadas por SHA-256 y tamaño en bytes.
-- **Hojas `comprehensive/` (Edición de referencia completa), `general-reader/` (Diccionario visual para el público general) y `sacristan/` (Diccionario visual para sacristanes)** proyectadas de forma determinista por `shared/generate_editions.py` con soporte completo para la hoja derivada restante (`altar-server`).
+- **Las cuatro hojas de la familia —`comprehensive/`, `general-reader/`, `sacristan/` y `altar-server/`—** proyectadas de forma determinista por `shared/generate_editions.py` sin duplicación de prosa ni binarios y validadas con revisiones frías ciegas independientes.
 
-## 2. Hojas derivadas y categorías diferidas
+## 2. Categorías y ediciones futuras diferidas
 
-1. **Hoja derivada planificada (Documento #14):** La hoja `altar-server/` (monaguillos) se creará a continuación; el generador `shared/generate_editions.py` y los campos de audiencia en `shared/objects/**/*.toml` ya dejan lista su proyección sin duplicar prosa.
-2. **Insignias y mobiliario episcopal y pontifical:** Mitra (*mitra*), báculo pastoral (*baculus pastoralis*), cruz pectoral (*crux pectoralis*), anillo episcopal (*anulus*), solideo (*pileolus*), cátedra, gremial, dalmática pontifical bajo la casulla, bugía, vimpa (distinta del paño de hombros eucarístico) y la futura guía visual episcopal.
-3. **Edición derivada para maestros de ceremonias y formadores:** Queda reservada para una fase posterior cuando el inventario incorpore objetos episcopales y del Triduo Pascual.
-4. **Aparato completo del Triduo Pascual y Semana Santa:** Cirio pascual (*cereus paschalis*) y candelero, brasero del fuego nuevo, granos de incienso y punzón, monumento del Jueves Santo, matraca (*crotalus*), velo de la cruz del Viernes Santo y palmas del Domingo de Ramos.
-5. **Exequias y Misas de difuntos:** Palio fúnebre (*palla funebris*), colocación del cirio pascual junto al féretro y comparación histórica con el catafalco.
-6. **Culto eucarístico ampliado fuera de la Misa:** Custodia u ostensorio (*ostensorium*), viril (*lunula*), portacustodia (*custodia*), palio procesional (*baldachinum*) y umbela para el Corpus Christi, y trono de exposición.
-7. **Accesorios opcionales o consuetudinarios adicionales de la Misa:** Velo del cáliz (*velum calicis*, elogiado en IGMR 118c y explicado en la entrada del cáliz y en la sección histórica sin lámina aislada propia), bolsa (*bursa*, consuetudinaria), bandeja de Comunión (*patina pro Communione fidelium*, tratada dentro de la entrada de la patena), gong o carillón, estandartes procesionales y libros de canto (*Graduale Romanum*, *Graduale Simplex*).
-8. **Otras conferencias episcopales hispanohablantes:** El esquema separa la identidad universal de `edition_disposition` para que otras ediciones-regiones hispanohablantes (México, España, Colombia, Argentina, etc.) puedan añadirse después sin reescribir los objetos base.
+1. **Insignias y mobiliario episcopal y pontifical:** Mitra (*mitra*), báculo pastoral (*baculus pastoralis*), cruz pectoral (*crux pectoralis*), anillo episcopal (*anulus*), solideo (*pileolus*), cátedra, gremial, dalmática pontifical bajo la casulla, bugía, vimpa (distinta del paño de hombros eucarístico) y la futura guía visual episcopal.
+2. **Edición derivada para maestros de ceremonias y formadores:** Queda reservada para una fase posterior cuando el inventario incorpore objetos episcopales y del Triduo Pascual.
+3. **Aparato completo del Triduo Pascual y Semana Santa:** Cirio pascual (*cereus paschalis*) y candelero, brasero del fuego nuevo, granos de incienso y punzón, monumento del Jueves Santo, matraca (*crotalus*), velo de la cruz del Viernes Santo y palmas del Domingo de Ramos.
+4. **Exequias y Misas de difuntos:** Palio fúnebre (*palla funebris*), colocación del cirio pascual junto al féretro y comparación histórica con el catafalco.
+5. **Culto eucarístico ampliado fuera de la Misa:** Custodia u ostensorio (*ostensorium*), viril (*lunula*), portacustodia (*custodia*), palio procesional (*baldachinum*) y umbela para el Corpus Christi, y trono de exposición.
+6. **Accesorios opcionales o consuetudinarios adicionales de la Misa:** Velo del cáliz (*velum calicis*, elogiado en IGMR 118c y explicado en la entrada del cáliz y en la sección histórica sin lámina aislada propia), bolsa (*bursa*, consuetudinaria), bandeja de Comunión (*patina pro Communione fidelium*, tratada dentro de la entrada de la patena), gong o carillón, estandartes procesionales y libros de canto (*Graduale Romanum*, *Graduale Simplex*).
+7. **Otras conferencias episcopales hispanohablantes:** El esquema separa la identidad universal de `edition_disposition` para que otras ediciones-regiones hispanohablantes (México, España, Colombia, Argentina, etc.) puedan añadirse después sin reescribir los objetos base.
 
 ## 3. Estado y brechas de registro en la biblioteca compartida de fuentes (`src/sources/works/`)
 

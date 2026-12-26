@@ -141,6 +141,8 @@ LATIN_TERMS = (
     "Vigilia Paschalis",
     "armarium oleorum",
     "extensis manibus",
+    "Acolythus institutus",
+    "Lector institutus",
     "liber Evangeliorum",
     "liber Epistolarum",
     "Missa Chrismatis",
@@ -170,6 +172,11 @@ LATIN_TERMS = (
     "recognitio",
     "Ad Stolam",
     "Ad Albam",
+    "Episcopus",
+    "Ministrans",
+    "Presbyter",
+    "Diaconus",
+    "Sacrista",
     "ampullae",
     "conopeum",
     "Exsultet",
@@ -278,14 +285,14 @@ MINISTER_LABELS = {
 }
 
 SERVER_BOUNDARY_LABELS = {
-    "handles": "Lo maneja directamente el monaguillo",
-    "carries": "Lo porta el monaguillo en procesión",
-    "presents": "Lo porta y lo presenta al sacerdote o al diácono",
-    "prepares": "Lo prepara antes de la Misa o lo lleva en la Preparación de los dones",
-    "moves-only-by-direction": "Lo mueve solo cuando se lo indica el clero o el sacristán",
-    "recognizes-only": "Lo reconoce con reverencia; no lo manejan los monaguillos",
-    "clergy-reserved": "Reservado al clero",
-    "superseded-historical": "Históricamente superado; ya no se usa",
+    "handles": "Manejo directo del monaguillo",
+    "carries": "Porte en procesión por el monaguillo",
+    "presents": "Porte y presentación al celebrante o al diácono",
+    "prepares": "Preparación previa o traslado en la Preparación de los dones",
+    "moves-only-by-direction": "Traslado solo por indicación del clero o del sacristán",
+    "recognizes-only": "Reconocimiento reverente; sin manejo por los monaguillos",
+    "clergy-reserved": "Uso exclusivo del clero",
+    "superseded-historical": "Forma históricamente superada; ya no se usa",
 }
 
 # Objetos cuyo aviso es de seguridad física (\PCDSafety -> "Cuidado y seguridad:")
@@ -334,17 +341,21 @@ def spanish_sort_key(text: str) -> str:
 
 
 def server_role_label(obj: dict) -> str:
-    """Devuelve una etiqueta precisa y sin contradicciones del papel del monaguillo."""
+    """Devuelve una etiqueta precisa, sin discordancias de género ni contradicciones del papel del monaguillo."""
     oid = obj["id"]
     if oid == "pc-obj-cope":
-        return "Lo reviste el clero; los monaguillos ayudan a abrocharlo o a sostener sus bordes cuando se les indica"
+        return "Vestidura del clero; asistencia para abrochar o sostener los bordes cuando se indique"
     if oid == "pc-obj-humeral-veil":
-        return "Lo reviste el clero; los monaguillos lo colocan y abrochan sobre los hombros del celebrante cuando se les indica"
+        return "Vestidura del clero; colocación y abrochado sobre los hombros del celebrante cuando se indique"
+    if oid == "pc-obj-credence-table":
+        return "Ordenación previa y servicio desde la credencia"
+    if oid in ("pc-obj-altar-cloth", "pc-obj-lectionary"):
+        return "Preparación o verificación antes de la Misa"
     boundary = obj["ministers_and_handling"]["server_boundary"]
     if boundary == "clergy-reserved":
         if obj["category"] == "vesture-and-ministry":
-            return "Lo reviste exclusivamente el clero; nunca lo llevan los monaguillos"
-        return "Reservado al clero"
+            return "Vestidura exclusiva del clero; nunca para monaguillos"
+        return "Uso exclusivo del clero"
     return SERVER_BOUNDARY_LABELS[boundary]
 
 
@@ -603,6 +614,7 @@ def load_and_validate() -> tuple[dict, dict, dict, dict[str, dict], list[str]]:
             ("edition_disposition.territorial_note", ed.get("territorial_note", "")),
             ("ministers_and_handling.server_boundary_summary", mh.get("server_boundary_summary", "")),
             ("ministers_and_handling.safety_warning", mh.get("safety_warning", "")),
+            ("ministers_and_handling.server_safety_warning", mh.get("server_safety_warning", "")),
             ("audience_text.altar_server", aud.get("altar_server", "")),
             ("audience_text.sacristan", aud.get("sacristan", "")),
             ("audience_text.general_reader", aud.get("general_reader", "")),
@@ -725,8 +737,12 @@ def render_disposition_key(include_superseded: bool = True, define_acronyms: boo
     ])
 
 
-def render_caution_macro(obj: dict) -> str:
-    warning = obj["ministers_and_handling"].get("safety_warning", "").strip()
+def render_caution_macro(obj: dict, edition: str = "comprehensive") -> str:
+    mh = obj["ministers_and_handling"]
+    if edition == "altar-server":
+        warning = mh.get("server_safety_warning", "").strip() or mh.get("safety_warning", "").strip()
+    else:
+        warning = mh.get("safety_warning", "").strip()
     if not warning:
         return ""
     macro = "\\PCDSafety" if obj["id"] in PHYSICAL_SAFETY_IDS else "\\PCDReverence"
@@ -787,7 +803,7 @@ def render_object_entry(obj: dict, objects: dict[str, dict], edition: str, editi
     has_color = bool(color_text) and color_text.casefold() not in (
         "no aplicable.", "no aplicable", "not applicable.", "not applicable"
     )
-    caution_line = render_caution_macro(obj)
+    caution_line = render_caution_macro(obj, edition)
 
     if edition == "comprehensive":
         lines.append(f"{tex_escape(ident['summary'])} {tex_escape(ident['appearance'])}")
@@ -904,8 +920,14 @@ def render_superseded_entry(obj: dict, edition: str = "comprehensive") -> str:
 def render_ministry_table(plates_cfg: dict) -> str:
     rows = []
     for row in plates_cfg["ministry_distinctions"]:
+        raw_min = row["minister"]
+        if " (" in raw_min and raw_min.endswith(")"):
+            esp_min, lat_min = raw_min.split(" (", 1)
+            min_cell = f"\\textbf{{{tex_escape(esp_min)}}} ({tex_escape(lat_min[:-1])})"
+        else:
+            min_cell = f"\\textbf{{{tex_escape(raw_min)}}}"
         rows.append(
-            f"\\textbf{{{tex_escape(row['minister'])}}} & {tex_escape(row['vesture'])} & {tex_escape(row['sanctuary_role'])} \\\\"
+            f"{min_cell} & {tex_escape(row['vesture'])} & {tex_escape(row['sanctuary_role'])} \\\\"
         )
     return "\n".join([
         "\\subsection*{Ministros distintos en el presbiterio posconciliar}",
