@@ -1,6 +1,6 @@
 # Two readings of Sexagesima
 
-The [source audit](scope.md) identifies the editions, native numbering, and evidence for each author. Both whole-Mass arguments below are editorial. Only Anthony explicitly aligns this Introit, Paul’s opening and the sower. Gregory supplies direct preaching at the station. Their interpretations are evidence for what they expounded. Neither speaks for all eleven appointments of 1962.
+The [source audit](scope.md) identifies the editions, native numbering, and evidence for each author. Both whole-Mass arguments below are editorial. Only Anthony explicitly aligns this Introit, Paul’s opening and the sower. Gregory supplies a homily for this station. Their interpretations are evidence for what they expounded. Neither speaks for all eleven appointments of 1962.
 
 ## I. What does Paul’s protection secure when his own prayer fails to remove the sting?
 
