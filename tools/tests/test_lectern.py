@@ -232,13 +232,15 @@ class LiturgyAdapterTests(unittest.TestCase):
     def test_an_optional_memorial_is_left_to_the_reader(self) -> None:
         view = bridge.call("liturgy", "day", "postconciliar", "2026-10-22", {"orations": "en"})
         (row,) = view["rows"]
-        self.assertTrue(row["unresolvedChoices"])
+        (choice,) = row["unresolvedChoices"]
+        self.assertEqual(choice["id"], "calendar-formulary")
+        self.assertCountEqual([option["id"] for option in choice["options"]],
+                              ["saint-john-paul-ii-pope", "ot-29-thursday"])
         self.assertEqual(row["events"], [])
         self.assertIsNone(row["mass"])
-        # The page titles an open formulary choice so (day-reader.js
-        # unresolvedChoiceDocument) and keeps its coverage notice.
+        self.assertIsNone(row["resolved"])
         self.assertEqual(view["title"], "Choose a formulary")
-        self.assertIn("has not selected one silently", row["notice"])
+        self.assertEqual(row["notice"], "Choose a Mass first.")
 
     def test_the_choice_once_made_is_read(self) -> None:
         options = {"orations": "en", "mass": "ot-29-thursday"}
@@ -257,24 +259,39 @@ class LiturgyAdapterTests(unittest.TestCase):
     def test_a_borrowing_feria_is_titled_by_the_day_and_says_whose_mass_it_takes(self) -> None:
         view = bridge.call("liturgy", "day", "roman-1962", "2026-10-22", {})
         self.assertEqual(view["title"], "a feria after Pentecost")
-        said = " ".join(run["text"] for block in view["rows"][0]["reasoning"] for run in block["runs"])
-        self.assertIn("This day takes Twenty-first Sunday after Pentecost.", said)
+        (row,) = view["rows"]
+        self.assertEqual(row["mass"]["key"], "pentecost-21")
+        self.assertEqual(row["branch"]["winner"]["formulary"]["kind"], "borrowed")
+        said = ["".join(run["text"] for run in block["runs"]) for block in row["reasoning"]]
+        self.assertIn("This weekday has no Mass of its own and takes another: Twenty-first Sunday after Pentecost. "
+                      "(General Rubrics of the Missal 299)", said)
 
     def test_compare_is_the_pages_and_says_what_to_choose_first(self) -> None:
         built = bridge.call("liturgy", "compare", "roman-1962", "roman-pre-1955", "2026-10-25", {})
+        self.assertNotIn("refused", built)
         said = [" ".join(run["text"] for run in block["runs"]) for block in built["blocks"]]
         self.assertEqual(built["title"], "Two missals, side by side")
+        self.assertIn("Roman Missal, 1962 typical edition", said)
         self.assertIn("Roman Missal, 1920 typical edition", said)
+        self.assertEqual(said.count("Our Lord Jesus Christ, King"), 2)
         self.assertTrue(any(one.startswith("Both missals are opened at this day") for one in said))
         for peer, date, said in (("roman-1962", "2026-01-04", "Choose a place first."),
                                  ("roman-1962", "2026-12-25", "more than one Mass on this day")):
             refused = bridge.call("liturgy", "compare", "postconciliar", peer, date, {})
             self.assertIn(said, refused["refused"])
             self.assertNotIn("blocks", refused)
+
+    def test_compare_keeps_distinct_calendar_results_for_the_same_date_and_place(self) -> None:
         kept = bridge.call("liturgy", "compare", "postconciliar", "roman-1962", "2026-01-04",
                            {"territory": "epiphany-january-6"})
+        self.assertNotIn("refused", kept)
         self.assertIn("Where the Epiphany is kept on 6 January", kept["metadata"])
         self.assertEqual(sorted(kept["places"]), ["epiphany-january-6", "epiphany-transferred-to-sunday"])
+        calendar = kept["sections"][0]
+        self.assertEqual(calendar["id"], "compare/calendar-result")
+        names = ["".join(run["text"] for run in block["runs"]) for block in calendar["blocks"]
+                 if "compare-calendar-name" in block["classes"]]
+        self.assertEqual(names, ["Second Sunday after the Nativity", "The Most Holy Name of Jesus"])
 
     def test_the_defaults_are_the_pages(self) -> None:
         opening = bridge.call("liturgy", "opening")

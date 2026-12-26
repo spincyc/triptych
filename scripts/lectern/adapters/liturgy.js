@@ -1210,7 +1210,9 @@ module.exports = function liturgy(realm) {
     let built;
     try {
       built = await D.build({
-        state: asked, derived, rubrics: data('structure/rubrics/' + primary + '.json'), offerChoices: true,
+        // Reuse both resolved days as the page does. Reopening the peer here
+        // would request the site's packed year from the logical JSON reader.
+        state: asked, derived, peerDerived, rubrics: rubricsOf(primary), offerChoices: true,
         structures: {
           [primary]: structure(primary, Payload.dayRoots(derived)),
           [peer]: structure(peer, Payload.dayRoots(peerDerived)),

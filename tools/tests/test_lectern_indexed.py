@@ -98,7 +98,8 @@ class IndexedDataTests(unittest.TestCase):
     def test_absence_and_traversal_do_not_generate_other_products(self):
         reader = ReaderData(self.root)
         self.assertIsNone(reader.read("structure/missing.json"))
-        for name in ("../secrets.json", "/absolute.json", "structure//x.json", "x.txt"):
+        for name in ("../secrets.json", "/absolute.json", "structure//x.json", "x.txt",
+                     "structure/calendar/roman-pre-1955/2026.json.gz"):
             with self.subTest(name=name), self.assertRaises(ValueError):
                 reader.read(name)
         self.assertEqual(self.calls, ["structure/missing.json"])
