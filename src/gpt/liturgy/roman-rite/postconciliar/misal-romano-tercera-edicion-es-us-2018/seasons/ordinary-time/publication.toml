@@ -1,0 +1,62 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Tiempo Ordinario. De domingo en domingo"
+pdfsubject = "Las treinta y cuatro semanas del Tiempo Ordinario en el Misal Romano y el Leccionario en español para las diócesis de Estados Unidos."
+pdfkeywords = "Tiempo Ordinario, domingo, Leccionario, Misal Romano, Liturgia de las Horas, Cristo Rey"
+title-style = "series-detail"
+series-line = "Manual de los tiempos litúrgicos de Triptych"
+title = "Tiempo Ordinario"
+subtitle = "De domingo en domingo"
+title-detail = "Misal Romano, tercera edición (2018) y Leccionario en español para las diócesis de Estados Unidos"
+body = [
+  "sections/05-hoy",
+  "sections/10-domingo",
+  "sections/20-misa-horas",
+  "sections/30-fiestas",
+  "sections/40-casa",
+  "sections/45-oraciones",
+  "sections/semana-01",
+  "sections/semana-02",
+  "sections/semana-03",
+  "sections/semana-04",
+  "sections/semana-05",
+  "sections/semana-06",
+  "sections/semana-07",
+  "sections/semana-08",
+  "sections/semana-09",
+  "sections/semana-10",
+  "sections/semana-11",
+  "sections/semana-12",
+  "sections/semana-13",
+  "sections/semana-14",
+  "sections/semana-15",
+  "sections/semana-16",
+  "sections/semana-17",
+  "sections/semana-18",
+  "sections/semana-19",
+  "sections/semana-20",
+  "sections/semana-21",
+  "sections/semana-22",
+  "sections/semana-23",
+  "sections/semana-24",
+  "sections/semana-25",
+  "sections/semana-26",
+  "sections/semana-27",
+  "sections/semana-28",
+  "sections/semana-29",
+  "sections/semana-30",
+  "sections/semana-31",
+  "sections/semana-32",
+  "sections/semana-33",
+  "sections/semana-34",
+]
+apparatus = [
+  { source = "sections/90-libros", roles = ["scope-appendix"] },
+  { source = "sections/99-referencias", roles = ["references"] },
+]
