@@ -1,0 +1,34 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Epiphany: We Have Seen His Star"
+pdfsubject = "Epiphany in the 1962 Roman Rite from First Vespers on January 5 through Compline on January 13, with readings and prayers for each day."
+pdfkeywords = "Epiphany, Magi, Holy Family, Baptism of the Lord, Roman Missal, Divine Office, Church Fathers"
+title-style = "series-detail"
+series-line = "A Triptych Seasonal Handbook"
+title = "Epiphany"
+subtitle = "We Have Seen His Star"
+title-detail = '''A handbook for the 1962 Roman Rite'''
+body = [
+  "sections/05-to-the-reader",
+  "sections/10-the-wedding-guests",
+  "sections/15-keeping-january-sixth",
+  "sections/20-a-place-for-prayer",
+  "sections/25-first-vespers",
+  "sections/30-the-mass-at-saint-peters",
+  "sections/35-the-weekdays",
+  "sections/40-the-holy-family",
+  "sections/45-after-sunday",
+  "sections/50-at-the-jordan",
+]
+apparatus = [
+  "sections/90-the-daily-course",
+  "sections/92-prayers",
+  { source = "sections/95-about", roles = ["scope-appendix"] },
+  { source = "sections/99-references", roles = ["references"] },
+]
