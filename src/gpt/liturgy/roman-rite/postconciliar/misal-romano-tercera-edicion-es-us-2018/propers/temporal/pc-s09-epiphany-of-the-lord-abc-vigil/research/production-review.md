@@ -140,3 +140,7 @@ comprobación local quedaban para la integración conjunta el catálogo
 definitivo, los inventarios, la nueva verificación de las fuentes y las
 conversiones, los datos del navegador y la comprobación de las autorizaciones
 del conjunto. Esta revisión no acredita el despliegue del sitio.
+
+## Revisión de diciembre, 2026-12-26
+
+El dictamen de esta revisión se conserva en `workflows/reviews/gpt-winter-handbooks-2026-12-26/guides/p09es.md`.
