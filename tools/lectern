@@ -66,7 +66,8 @@ are kept in .scratch/reader-data; the local lookup index lives outside Git under
 build/corpus-index (or TRIPTYCH_CORPUS_INDEX_ROOT) and is built or refreshed
 lazily on startup. An absent local environment uses the current Python. A broken
 local environment is refused. Reading stays offline and never installs tools.
-You can also run tools/corpus-index refresh --readers explicitly at any time.
+To refresh the index directly, use the same Python environment.
+  .scratch/lectern-venv/bin/python tools/corpus-index refresh --readers
 Publication revision stamps require unshallow history; partial clones retain it.
 """
 

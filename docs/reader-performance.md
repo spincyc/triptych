@@ -83,8 +83,8 @@ refreshes it lazily on startup; you can also invoke the maintenance commands
 explicitly:
 
 ```sh
-tools/corpus-index refresh --readers
-tools/corpus-index check --readers
+.scratch/lectern-venv/bin/python tools/corpus-index refresh --readers
+.scratch/lectern-venv/bin/python tools/corpus-index check --readers
 ```
 
 `refresh --readers` uses each surface's input fingerprint to update changed
