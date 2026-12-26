@@ -798,6 +798,29 @@ class PublisherTest(unittest.TestCase):
         self.assertEqual(self.tool.publication_catalog(("claude", EN_LEAF), {"catalog": "library/novus-ordo-liturgy.md"}),
                          "library/novus-ordo-liturgy.md")
 
+    def test_reader_footnote_backlinks_use_the_publication_language(self):
+        from unittest import mock
+        markdown = "A[^a] B[^b] C[^a]\n\n[^a]: A\n[^b]: B\n"
+        original = self.tool.render_markdown(markdown, ROOT)
+        spanish, count = re.subn(r'title="Jump back to footnote (\d+) in the text"',
+                                 r'title="Volver a la llamada de la nota \1 en el texto"', original)
+        self.assertEqual(count, 3)
+        cases = {EN_1962_LEAF: original, ES_1962_LEAF: spanish, ES_LEAF + "-homily": spanish}
+
+        def check():
+            for leaf, expected in cases.items():
+                self.assertEqual(self.tool._page_markdown_html(f"web/gpt/{leaf}.md", markdown), expected)
+
+        check()
+        with (mock.patch.object(self.tool, "browser_products_declared", return_value=False),
+              self.tool.held_repository_inputs(),
+              mock.patch("_native_print.admitted_documents", return_value={"publication:gpt/" + k for k in cases}),
+              mock.patch.object(self.tool, "web_edition_products", return_value={("gpt", k) for k in cases}),
+              mock.patch.object(self.tool, "web_edition_record", return_value={"markdown": markdown})):
+            self.tool.prefetch_reader_markdown()
+            with mock.patch.object(self.tool, "render_markdown", side_effect=AssertionError("prefetch missed")):
+                check()
+
     def test_page_language(self):
         self.assertEqual(self.tool.page_language("", f"web/claude/{ES_LEAF}-homily.html"), "es-US")
         self.assertEqual(self.tool.page_language("", f"print/claude/{ES_LEAF}.html"), "es-US")

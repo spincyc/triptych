@@ -7627,6 +7627,11 @@ def _prefetched_readers() -> _ReaderSpool | None:
     return None
 
 
+def _render_reader_markdown(source: str, markdown_text: str) -> str:
+    tag = page_language(source, source.removesuffix(".md") + ".html")
+    return render_markdown(markdown_text, ROOT, footnote_backlink=site_strings(tag)["reader_footnote_backlink"])
+
+
 def prefetch_reader_markdown() -> None:
     """Convert checked reader Markdown while the Pages writer awaits native source."""
     from _native_print import admitted_documents
@@ -7649,7 +7654,7 @@ def prefetch_reader_markdown() -> None:
         try:
             prepared.rendered[source] = (
                 hashlib.sha256(rewritten.encode("utf-8")).digest(),
-                prepared.write(render_markdown(rewritten, ROOT)),
+                prepared.write(_render_reader_markdown(source, rewritten)),
             )
         except MarkdownRenderError as exc:
             raise ReleaseError(str(exc)) from exc
@@ -7665,6 +7670,7 @@ def _page_markdown_html(source_relative: str, markdown_text: str) -> str:
         if item is not None and item[0] == hashlib.sha256(markdown_text.encode("utf-8")).digest():
             require_locked_markdown_dependency()
             return prepared.read(item[1])
+        return _render_reader_markdown(source_relative, markdown_text)
     return render_markdown(page_body_markdown(source_relative, markdown_text), ROOT)
 
 

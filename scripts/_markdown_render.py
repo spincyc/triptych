@@ -67,7 +67,7 @@ def require_locked_markdown_dependency(root: Path) -> None:
         )
 
 
-def render_markdown(markdown_text: str, root: Path) -> str:
+def render_markdown(markdown_text: str, root: Path, *, footnote_backlink: str | None = None) -> str:
     """Render article HTML with the site's exact extensions and dependency pin."""
     try:
         import markdown
@@ -76,9 +76,13 @@ def render_markdown(markdown_text: str, root: Path) -> str:
             "Python Markdown is required; install requirements-public-alpha.txt in an isolated environment"
         ) from exc
     require_locked_markdown_dependency(root)
+    configs = {"toc": {"toc_depth": "2-2"}}
+    if footnote_backlink is not None:
+        # Python-Markdown supplies the note number as a positional argument.
+        configs["footnotes"] = {"BACKLINK_TITLE": footnote_backlink.format(number="{0}")}
     return markdown.markdown(
         markdown_text,
         extensions=MARKDOWN_EXTENSIONS,
-        extension_configs={"toc": {"toc_depth": "2-2"}},
+        extension_configs=configs,
         output_format="html5",
     )

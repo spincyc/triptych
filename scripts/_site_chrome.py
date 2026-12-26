@@ -39,6 +39,7 @@ class SiteChrome:
 # brace in a string is an error.
 PLACEHOLDERS = {
     "footer_licensing": ({"license", "third_party"}, {"planned"}),
+    "reader_footnote_backlink": ({"number"}, set()),
     "reader_subsections_of": ({"label"}, set()),
     "propers_cycle_status_all": ({"published", "total"}, set()),
     "propers_cycle_status_one": ({"cycle", "published", "total"}, set()),
