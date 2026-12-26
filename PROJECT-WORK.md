@@ -84,6 +84,31 @@ reading of the 1570 Canon.
 
 <!-- promised-deliverable: gpt-epiphany-to-lent-2027 -->
 
+The local site built at `2375cf1047` contains all 66 readers, 33 in each
+language. Each has one link in its catalog, an alpha release record,
+a reader index entry and a print route. The six new study conversions
+match their review receipts. The sixteen earlier conversions differ
+from their historical receipts. Chromium checked all 66 current pages
+at widths of 390 and 1440 pixels. All 132 views passed the checks for
+language, titles, headings, navigation, local links and overflow.
+The print routes were checked for presence. No PDF was inspected.
+
+The release binding check found zero stale bindings. The GPT inventory accounts
+for 313 publications and 11,355 source files. Source validation reported
+zero schema errors across 571 documents and 945 outputs. The refreshed
+corpus and reader indexes passed verification against 251,947 files.
+The local site passed the content checks and all 13,676 file checksums
+matched. Both Pages checks rejected its size of 852,277,975 bytes against
+the 850,000,000-byte limit. No publication or limit was removed or changed
+to fit the budget.
+
+Three source checks also failed on the same inputs from `origin/main`
+at `8b877f5662`. The containment inventory lacks the Gallican collection
+of Neale and Forbes. The commentary worklist still lists 1,097 Masses
+where the generator now finds 1,239. The Gemini inventory omits six
+publications. The GPT review records retain their original evidence.
+These findings remain open for the shared collections.
+
 On 26 December the six remaining editions passed independent reviews
 of the research, full study, concise comparison and homily. The Spanish
 1962 Baptism study at `5ddeb110e0` received a further review with both
@@ -10940,6 +10965,15 @@ wording; this register and the ledger own the subsequent closure.
 ## Terminal reader (lectern), 2026-10-22
 
 <!-- promised-deliverable: terminal-reader-lectern-2026-10-22 -->
+
+On 26 December the ledger reference at `4e008ace43` followed the
+Compare test renamed in `193e117693`. Nine of the twelve liturgy
+adapter tests passed with the index built at `2375cf1047`. The
+optional memorial and borrowed weekday tests expected earlier wording.
+For 25 October 2026 the indexed comparison of 1962 and 1920 returned
+“reader data must name a JSON record”. The same comparison produced
+text blocks with the browser data snapshot. These three discrepancies
+remain open.
 
 **Integrated and published; maintainer terminal acceptance remains open.**
 The upstream work records a maintainer request for a comprehensive, elegant,

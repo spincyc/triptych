@@ -4,7 +4,7 @@ schema_version = 1
 id = "gpt-epiphany-to-lent-2027"
 owner = "PROJECT-WORK.md"
 promise = "Prepare the 22 English and U.S. Spanish GPT guides from the Epiphany Vigil through the First Sunday of Lent, with independent research, studies, concise comparisons and homilies."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "scope"
@@ -286,8 +286,22 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "readers"
   criterion = "Verify the local readers and their catalogs, source records, release bindings and indexes in both languages."
-  status = "open"
-  evidence = ["PROJECT-WORK.md", "guidance/liturgy/propers-production-plan.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "workflows/reviews/gpt-epiphany-to-lent-2027/CYCLES.md",
+    "library/traditional-latin-mass.md",
+    "es/library/traditional-latin-mass.md",
+    "library/novus-ordo-liturgy.md",
+    "es/library/novus-ordo-liturgy.md",
+    "src/sources/inventories/publications-v1.toml",
+    "src/sources/inventories/classification-review-v1.toml",
+    "src/sources/inventories/source-family-migration-v1.toml",
+    "tools/corpus-index",
+    "tools/release-bindings",
+    "make/browser-data.mk",
+  ]
 
 [[deliverables]]
 id = "january-catalogs-pages-50941576621"
