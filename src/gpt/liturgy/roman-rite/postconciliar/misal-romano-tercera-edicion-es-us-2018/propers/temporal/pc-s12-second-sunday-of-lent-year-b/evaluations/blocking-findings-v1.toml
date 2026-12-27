@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "30fc2257f40b0fbd"
 workflow = "proper-study"
 workflow_version = 26
-stage = "study-review"
-iteration = 1
+stage = "synthesis-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 4
+advisory_count = 6
 observation_count = 0
 
 [[stages]]
@@ -79,6 +79,18 @@ workflow_version = 26
 standing = 0
 accepted_count = 0
 advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "PASS"
+run_id = "30fc2257f40b0fbd"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 2
 observation_count = 0
 
 [[advisories]]
@@ -112,3 +124,19 @@ severity = "advisory"
 location = "sections/90-fuentes.tex:11"
 problem = "«La posible adición de sal bendita» deja sin precisar cuándo se contempla esa opción según el apéndice II, n.º 3 del Misal latino."
 required_result = "Nombrar la condición de la rúbrica. «Para la Cuaresma, el apéndice II del Misal latino ofrece dos bendiciones del agua. Si lo aconsejan las circunstancias del lugar o la costumbre del pueblo, el sacerdote puede bendecir sal y añadirla al agua»."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-SALMO-001"
+severity = "advisory"
+location = "sections/synthesis-05-commentary.tex, líneas 88 y 90"
+problem = "La explicación del silencio de los tres discípulos pasa a la relación entre creer y hablar en Sal 115 (116), 10 sin identificar en ese punto la versión bíblica. La distinción está implícita en las citas y en la explicación anterior de la respuesta. En la página española del domingo la estrofa habla de confianza en la desgracia, mientras que Torres Amat, tomo III, col. 84, y el salmo que comentan Agustín y Belarmino expresan la relación entre creer y hablar."
+required_result = "Hacer explícito el cambio de versión en el pasaje donde importa. En la línea 88 cabría «En la Biblia de Torres Amat, en cambio, el hombre abatido del Sal 115 (116), 10 habla porque cree». En la línea 90, «Belarmino lee esas palabras a continuación del Sal 114 (116), 9, donde el orante espera agradar al Señor en la tierra de los vivos»."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-ENTRADA-001"
+severity = "advisory"
+location = "sections/synthesis-90-fuentes.tex, líneas 7 y 9"
+problem = "Al abreviar las indicaciones sobre la entrada se pierde el motivo de distinguir la entrada ordinaria y se presenta la recitación sin canto junto con la de la Comunión. La norma general está bien resumida, pero en la entrada el sacerdote también puede adaptar la antífona como monición, según la Instrucción General del Misal Romano, n.º 48. El estudio explica además el caso de la procesión estacional descrito en el Misal latino, Tiempo de Cuaresma, n.º 1."
+required_result = "Si se retoca el alcance, distinguir brevemente ambos casos. «Si hay procesión estacional, después de venerar el altar se omiten los ritos iniciales y se mantiene la colecta del domingo». «Si no hay canto, se recitan las antífonas del Misal. El sacerdote puede adaptar la de entrada como monición inicial»."
