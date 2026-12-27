@@ -1,0 +1,367 @@
+% Láminas monocromas de grafito de la Misa solemne con diácono (Rito Romano
+% posconciliar, latín de 2008 / español de 2018 para los Estados Unidos):
+% escenas en vista frontal fija desde la nave, estudios de vestiduras,
+% utensilios, vasos, libros e incensario, y planos cenitales del presbiterio
+% con altar exento e indicadores direccionales explícitos en cada ministro.
+
+\newcommand{\SDKeyNum}[1]{%
+  \mbox{\setlength{\fboxsep}{0.9pt}%
+    \colorbox{black}{\textcolor{white}{\sffamily\bfseries\fontsize{6.6}{7.4}\selectfont\vphantom{0}\kern1.3pt#1\kern1.3pt}}}%
+}
+
+\tikzset{
+  sd pin/.style={draw=black, fill=black, text=white, rounded corners=1.2pt,
+    inner xsep=2.4pt, inner ysep=1.0pt, font=\sffamily\bfseries\fontsize{6.8}{7.4}\selectfont},
+  sd caption/.style={anchor=north, text width=0.96\linewidth, align=center,
+    font=\sffamily\fontsize{7.4}{9.4}\selectfont, inner sep=1pt,
+    execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}},
+  sd plan wall/.style={draw=black, line width=1.05pt},
+  sd plan line/.style={draw=black!75, line width=0.55pt},
+  sd plan faint/.style={draw=black!35, line width=0.45pt},
+  sd plan route/.style={draw=black, line width=0.92pt, -{Stealth[length=2.1mm]}},
+  sd plan dash/.style={draw=black!80, line width=0.78pt, densely dashed, -{Stealth[length=1.9mm]}},
+  sd cue pill/.style={draw=black, fill=white, rounded corners=1.2pt, line width=0.55pt,
+    inner xsep=2.2pt, inner ysep=1.0pt, font=\sffamily\bfseries\fontsize{5.2}{6.0}\selectfont,
+    execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}},
+  sd note/.style={fill=white, inner xsep=2pt, inner ysep=0.9pt,
+    font=\sffamily\fontsize{5.6}{6.5}\selectfont,
+    execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}},
+  sd multileft/.style={fill=white, inner xsep=2pt, inner ysep=0.9pt,
+    font=\sffamily\fontsize{5.5}{6.4}\selectfont,
+    execute at begin node={\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000\relax}},
+}
+
+% === FICHAS ARQUITECTÓNICAS DIRECCIONALES DE MINISTROS (VISTA FIJA DESDE LA NAVE) ===
+% Ángulos: 90=ARRIBA (Altar/Sagrario), 270=ABAJO (Nave/Asamblea), 180=IZQUIERDA (Ambón), 0=DERECHA (Sede/Credencia)
+\newcommand{\SDClergy}[5]{%
+  \begin{scope}[shift={(#2,#3)}]
+    \fill[black] (#4:0.42) -- (#4+27:0.24) -- (#4-27:0.24) -- cycle;
+    \fill[white] (0,0) circle[radius=0.25];
+    \draw[black, line width=0.95pt] (0,0) circle[radius=0.25];
+    \draw[black, line width=0.42pt] (0,0) circle[radius=0.195];
+    \node[inner sep=0pt, font=\sffamily\bfseries\fontsize{5.8}{6.2}\selectfont] (#1) at (0,0) {#5};
+  \end{scope}%
+}
+
+\newcommand{\SDServer}[5]{%
+  \begin{scope}[shift={(#2,#3)}]
+    \fill[black] (#4:0.42) -- (#4+26:0.23) -- (#4-26:0.23) -- cycle;
+    \fill[black] (0,0) circle[radius=0.24];
+    \node[inner sep=0pt, text=white, font=\sffamily\bfseries\fontsize{5.2}{5.6}\selectfont] (#1) at (0,0) {#5};
+  \end{scope}%
+}
+
+\newcommand{\SDGhost}[5]{%
+  \begin{scope}[shift={(#2,#3)}]
+    \draw[black!65, fill=white, line width=0.55pt] (#4:0.36) -- (#4+25:0.20) -- (#4-25:0.20) -- cycle;
+    \draw[black!65, fill=white, densely dashed, line width=0.65pt] (0,0) circle[radius=0.21];
+    \node[inner sep=0pt, text=black!75, font=\sffamily\fontsize{5.0}{5.4}\selectfont] (#1) at (0,0) {#5};
+  \end{scope}%
+}
+
+% === 1. LÁMINAS DE GRAFITO MONOCROMO EN VISTA FIJA Y ESTUDIOS DE OBJETOS ===
+
+\newcommand{\SDDeaconAltarDiagram}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=5.0cm]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-12-solemn-deacon-altar.png}};
+    \node[sd pin] at ($(art.north west)!0.38!(art.north east)+(0,-9.5mm)$) {1};
+    \node[sd pin] at ($(art.north west)!0.50!(art.north east)+(0,-7.5mm)$) {2};
+    \node[sd pin] at ($(art.south west)!0.50!(art.south east)+(0,1.2mm)$) {3};
+    \node[sd pin] at ($(art.south west)!0.88!(art.south east)+(0,1.2mm)$) {4};
+    \node[sd caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \textbf{Doxología final (IGMR~116, 180, 208):}\enspace
+      \SDKeyNum{1}~Diácono (cáliz, derecha de \textbf{P})\nobreak\enspace\textperiodcentered\enspace
+      \SDKeyNum{2}~Sacerdote (Hostia)\nobreak\enspace\textperiodcentered\enspace
+      \SDKeyNum{3}~\textbf{H1}--\textbf{H4} de rodillas\nobreak\enspace\textperiodcentered\enspace
+      \SDKeyNum{4}~\textbf{TU} hacia el altar};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SDVestureDiagram}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=4.4cm]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-19-priest-deacon-vesture.png}};
+    \node[sd pin] at ($(art.south west)!0.18!(art.south east)+(0,1.2mm)$) {1};
+    \node[sd pin] at ($(art.south west)!0.47!(art.south east)+(0,1.2mm)$) {2};
+    \node[sd pin] at ($(art.south west)!0.75!(art.south east)+(0,1.2mm)$) {3};
+    \node[sd pin] at ($(art.north west)!0.92!(art.north east)+(0,-18.0mm)$) {4};
+    \node[sd pin] at ($(art.south west)!0.93!(art.south east)+(0,3.0mm)$) {5};
+    \node[sd caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SDKeyNum{1}~Sacerdote (casulla)\nobreak\enspace\textperiodcentered\enspace
+      \SDKeyNum{2}~Diácono (alba y estola cruzada)\nobreak\enspace\textperiodcentered\enspace
+      \SDKeyNum{3}~Diácono (dalmática)\nobreak\enspace\textperiodcentered\enspace
+      \SDKeyNum{4}~Amito\nobreak\enspace\textperiodcentered\enspace
+      \SDKeyNum{5}~Cíngulo};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SDIncenseSetDiagram}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=4.3cm]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-18-incense-set.png}};
+    \node[sd pin] at ($(art.south west)!0.20!(art.south east)+(0,1.2mm)$) {1};
+    \node[sd pin] at ($(art.south west)!0.48!(art.south east)+(0,1.2mm)$) {2};
+    \node[sd pin] at ($(art.south west)!0.78!(art.south east)+(0,1.2mm)$) {3};
+    \node[sd caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SDKeyNum{1}~Incensario cerrado (\textbf{TU} lo entrega a \textbf{D})\nobreak\enspace\textperiodcentered\enspace
+      \SDKeyNum{2}~Braserillo abierto para el carbón\nobreak\enspace\textperiodcentered\enspace
+      \SDKeyNum{3}~Naveta abierta y cucharilla (\textbf{NV})\\
+      {\fontsize{6.6}{8.4}\selectfont Golpes (IGMR~178--179, 276a--e, 277; CE~91--94, 96, 149): 3\texttimes 2 Santísimo, cruz, Evangelio, ofrendas, \textbf{P}, concelebrantes juntos y pueblo \textperiodcentered\ 2\texttimes 2 santos \textperiodcentered\ sencillos rodeando 360\textdegree\ el altar exento}};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SDBooksDiagram}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=4.2cm]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-16-liturgical-books.png}};
+    \node[sd pin] at ($(art.north west)!0.28!(art.north east)+(0,-0.8mm)$) {1};
+    \node[sd pin] at ($(art.north west)!0.80!(art.north east)+(0,-0.8mm)$) {2};
+    \node[sd pin] at ($(art.south west)!0.28!(art.south east)+(0,1.2mm)$) {3};
+    \node[sd pin] at ($(art.south west)!0.76!(art.south east)+(0,1.2mm)$) {4};
+    \node[sd caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SDKeyNum{1}~\emph{Misal Romano} en su atril (\textbf{LB})\nobreak\enspace\textperiodcentered\enspace
+      \SDKeyNum{2}~\emph{Leccionario}\nobreak\enspace\textperiodcentered\enspace
+      \SDKeyNum{3}~\emph{Evangeliario} (\textbf{D})\nobreak\enspace\textperiodcentered\enspace
+      \SDKeyNum{4}~Libro de la sede (si se usa)};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SDPreparedCorporalDiagram}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=4.1cm]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-20-prepared-corporal.png}};
+    \node[sd pin] at ($(art.south west)!0.17!(art.south east)+(0,1.2mm)$) {1};
+    \node[sd pin] at ($(art.south west)!0.48!(art.south east)+(0,1.2mm)$) {2};
+    \node[sd pin] at ($(art.south west)!0.66!(art.south east)+(0,1.2mm)$) {3};
+    \node[sd pin] at ($(art.south west)!0.84!(art.south east)+(0,1.2mm)$) {4};
+    \node[sd caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SDKeyNum{1}~Purificador y corporal desplegado\nobreak\enspace\textperiodcentered\enspace
+      \SDKeyNum{2}~Cáliz y patena (\textbf{D} los dispone)\nobreak\enspace\textperiodcentered\enspace
+      \SDKeyNum{3}~Copón con velo\nobreak\enspace\textperiodcentered\enspace
+      \SDKeyNum{4}~Cálices adicionales / concelebración};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SDServiceGearDiagram}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=4.3cm]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-17-service-cruets-bells.png}};
+    \node[sd pin] at ($(art.north west)!0.18!(art.north east)+(0,-1.8mm)$) {1};
+    \node[sd pin] at ($(art.north west)!0.52!(art.north east)+(0,-1.8mm)$) {2};
+    \node[sd pin] at ($(art.north west)!0.86!(art.north east)+(0,-1.8mm)$) {3};
+    \node[sd pin] at ($(art.south west)!0.26!(art.south east)+(0,1.2mm)$) {4};
+    \node[sd pin] at ($(art.south west)!0.66!(art.south east)+(0,1.2mm)$) {5};
+    \node[sd caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SDKeyNum{1}~Vinajeras (entregadas a \textbf{D})\nobreak\enspace\textperiodcentered\enspace
+      \SDKeyNum{2}~Jarro y jofaina del lavabo\nobreak\enspace\textperiodcentered\enspace
+      \SDKeyNum{3}~Cruz procesional~(\textbf{CR})\\
+      \SDKeyNum{4}~Campanilla (costumbre, IGMR~150)\nobreak\enspace\textperiodcentered\enspace
+      \SDKeyNum{5}~Hisopo y caldereta (en aspersión)};
+  \end{tikzpicture}
+  \end{center}
+}
+
+% === 2. ESQUEMA DE PROCESIÓN EN VISTA FIJA Y ALIAS DE DIAGRAMAS (TIKZ PURO) ===
+
+\newcommand{\SDProcessionDiagram}{%
+  \begin{center}
+  \resizebox{0.92\linewidth}{!}{%
+  \begin{tikzpicture}
+    \draw[sd plan faint] (-0.25,-0.56) rectangle (11.55,2.84);
+    \node[font=\sffamily\bfseries\fontsize{5.8}{6.4}\selectfont, text=black!75] at (5.65,2.60) {ORDEN DE ENTRADA EN MISA SOLEMNE CON DIÁCONO (MARCHA HACIA LA DERECHA $\rightarrow$ ALTAR EXENTO)};
+    \draw[sd plan route] (10.05,1.28) -- (11.25,1.28);
+    \node[sd cue pill] at (10.52,1.94) {ALTAR ADELANTE};
+    \SDClergy{p}{0.65}{1.28}{0}{P}
+    \SDGhost{c2}{1.82}{1.68}{0}{C2}
+    \SDGhost{c1}{1.82}{0.88}{0}{C1}
+    \SDClergy{d}{3.02}{1.28}{0}{D}
+    \SDServer{mc}{4.22}{1.28}{0}{MC}
+    \SDServer{lb}{5.32}{1.28}{0}{LB}
+    \SDServer{ac2}{6.82}{1.90}{0}{Ac2}
+    \SDServer{cr}{6.82}{1.28}{0}{CR}
+    \SDServer{ac1}{6.82}{0.66}{0}{Ac1}
+    \SDServer{nv}{8.35}{1.28}{0}{NV}
+    \SDServer{tu}{9.52}{1.28}{0}{TU}
+    \node[sd note, font=\sffamily\fontsize{4.9}{5.5}\selectfont] at (1.82,0.38) {Si concelebran (CE~128)};
+    \node[font=\sffamily\fontsize{5.2}{6.2}\selectfont, text=black!75, align=center,
+      execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}] at (5.65,-0.16) {%
+      Cabeza: TU y NV (incl.\ de cabeza, sin genuflexión con brasas, CE~70) \textperiodcentered\ Cruz y ciriales: Ac2--CR--Ac1 (solo incl.\ de cabeza) \textperiodcentered\ LB y MC\\
+      D (\emph{Evangeliario} elevado; precede a C1--C2 si concelebran, CE~128, o a P, IGMR~172) \textperiodcentered\ P al final \textperiodcentered\ H1--H4 entran en el Prefacio};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SDDeaconGospelDiagram}{%
+  \SDGospelPlanDiagram
+}
+
+\newcommand{\SDIncenseDiagram}{%
+  \SDOffertoryPlanDiagram
+}
+
+% === 3. PLANOS CENITALES DEL PRESBITERIO EN VISTA FIJA (6 DIAGRAMAS) ===
+
+\newcommand{\SDFloorPlanBase}[1]{%
+  \draw[sd plan faint] (-0.32,-0.46) rectangle (10.80,4.74);
+  \node[font=\sffamily\bfseries\fontsize{5.5}{6.1}\selectfont, text=black!75] at (5.24,4.52) {VISTA DESDE LA NAVE (ALTAR EXENTO) \enspace\textperiodcentered\enspace #1};
+  \draw[sd plan line, fill=white] (4.20,3.86) rectangle (6.40,4.22);
+  \node[font=\sffamily\bfseries\fontsize{5.6}{6.2}\selectfont] at (5.30,4.04) {SAGRARIO};
+  \draw[sd plan wall, fill=black!3] (3.35,2.14) rectangle (7.25,2.96);
+  \node[font=\sffamily\bfseries\fontsize{6.3}{7.1}\selectfont, align=center] at (5.30,2.44) {ALTAR EXENTO\\[-1pt]{\fontsize{5.2}{5.8}\selectfont (6 CIRIOS)}};
+  \foreach \cx in {3.56, 3.80, 4.04, 6.56, 6.80, 7.04} {
+    \draw[black, fill=white, line width=0.5pt] (\cx,2.83) circle[radius=0.055];
+    \fill[black] (\cx,2.83) circle[radius=0.018];
+  }
+  \draw[sd plan line, fill=black!4] (0.64,1.98) rectangle (1.80,2.78);
+  \node[font=\sffamily\bfseries\fontsize{6.1}{6.9}\selectfont] at (1.22,2.38) {AMBÓN};
+  \draw[sd plan line, fill=black!4] (8.55,3.28) rectangle (9.70,3.90);
+  \node[font=\sffamily\bfseries\fontsize{6.0}{6.8}\selectfont] at (9.125,3.59) {SEDE};
+  \draw[sd plan line, fill=black!4] (9.35,1.26) rectangle (10.50,2.10);
+  \node[font=\sffamily\bfseries\fontsize{6.0}{6.8}\selectfont] at (9.925,1.68) {CRED.};
+  \draw[sd plan wall] (0.10,0.80) -- (10.50,0.80);
+  \node[font=\sffamily\bfseries\fontsize{5.2}{5.8}\selectfont, text=black!75, fill=white, inner xsep=2pt, inner ysep=1.0pt] at (1.80,0.80) {GRADAS DEL PRESBITERIO};
+  \node[font=\sffamily\fontsize{4.9}{5.5}\selectfont, text=black!75] at (5.24,-0.25) {Cuña = mirada\nobreak\hspace{2.5pt}\textperiodcentered\hspace{2.5pt}Sólido = ruta principal\nobreak\hspace{2.5pt}\textperiodcentered\hspace{2.5pt}Punteado = entrega / regreso\nobreak\hspace{2.5pt}\textperiodcentered\hspace{2.5pt}\textbf{P} = sacerdote\nobreak\hspace{2.5pt}\textperiodcentered\hspace{2.5pt}\textbf{D} = diácono\nobreak\hspace{2.5pt}\textperiodcentered\hspace{2.5pt}\textbf{I} = incl.\ profunda\nobreak\hspace{2.5pt}\textperiodcentered\hspace{2.5pt}\textbf{G} = genuflexión};
+}
+
+\newcommand{\SDFloorPlanDiagram}{%
+  \begin{center}
+  \resizebox{0.92\linewidth}{!}{%
+  \begin{tikzpicture}
+    \SDFloorPlanBase{PUESTOS PRINCIPALES Y ZONAS DEL DIÁCONO}
+    \SDClergy{p}{5.70}{3.46}{270}{P}
+    \SDClergy{d}{4.50}{3.46}{270}{D}
+    \SDServer{mc}{7.90}{2.58}{180}{MC}
+    \SDServer{lb}{9.45}{2.72}{110}{LB}
+    \SDServer{ac1}{8.55}{1.92}{180}{Ac1}
+    \SDServer{ac2}{8.55}{1.30}{180}{Ac2}
+    \SDServer{tu}{9.15}{0.36}{90}{TU}
+    \SDServer{nv}{9.95}{0.36}{90}{NV}
+    \SDServer{h1}{2.45}{1.32}{90}{H1}
+    \SDServer{h2}{3.95}{1.32}{90}{H2}
+    \SDServer{h3}{5.45}{1.32}{90}{H3}
+    \SDServer{h4}{6.95}{1.32}{90}{H4}
+    \draw[sd plan route, rounded corners=5pt] (4.18,3.46) -- (2.45,3.46) -- (2.45,2.38) -- (1.88,2.38);
+    \draw[sd plan dash] (8.20,1.98) -- (7.32,2.24);
+    \node[sd note, align=center, font=\sffamily\fontsize{5.2}{6.1}\selectfont] at (4.10,0.32) {%
+      D a la derecha de P (izq.\ desde la nave)\\
+      Ac1 y Ac2 entregan a D \textperiodcentered\ H1--H4 hacia el altar};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SDEntrancePlanDiagram}{%
+  \begin{center}
+  \resizebox{0.92\linewidth}{!}{%
+  \begin{tikzpicture}
+    \SDFloorPlanBase{ENTRADA SOLEMNE CON EVANGELIARIO (IGMR~172--173)}
+    \SDServer{tu}{4.74}{1.66}{90}{TU}
+    \SDServer{nv}{5.86}{1.66}{90}{NV}
+    \SDServer{ac2}{4.10}{1.14}{90}{Ac2}
+    \SDServer{cr}{5.30}{1.14}{90}{CR}
+    \SDServer{ac1}{6.50}{1.14}{90}{Ac1}
+    \SDClergy{d}{3.52}{0.46}{90}{D}
+    \draw[sd plan route] (3.52,0.94) -- (3.52,2.04);
+    \SDClergy{p}{5.30}{0.34}{90}{P}
+    \SDServer{lb}{6.35}{0.34}{90}{LB}
+    \SDServer{mc}{7.25}{0.34}{90}{MC}
+    \node[sd cue pill, align=center] at (1.58,1.44) {CR / Ac1 / Ac2:\\SOLO INCL.\ DE CABEZA};
+    \node[sd cue pill, align=center] at (8.92,2.68) {TU / NV: INCL.\ DE CABEZA\\(SIN GENUFLEXIÓN, CE~70)};
+    \node[sd note] at (1.42,0.34) {D: \emph{Evangeliario} elevado (sin incl.)};
+    \node[sd cue pill] at (9.18,0.34) {MANOS LIBRES: G / I};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SDGospelPlanDiagram}{%
+  \begin{center}
+  \resizebox{0.92\linewidth}{!}{%
+  \begin{tikzpicture}
+    \SDFloorPlanBase{PROCESIÓN DEL EVANGELIO Y AMBÓN (IGMR~175)}
+    \SDClergy{d}{1.22}{3.28}{280}{D}
+    \SDServer{ac2}{0.14}{2.38}{0}{Ac2}
+    \SDServer{ac1}{2.38}{2.38}{180}{Ac1}
+    \SDServer{tu}{2.78}{3.14}{180}{TU}
+    \SDClergy{p}{9.125}{2.86}{215}{P}
+    \SDServer{mc}{7.92}{2.52}{180}{MC}
+    \SDServer{nv}{8.75}{1.65}{180}{NV}
+    \draw[sd plan route, rounded corners=4pt] (5.30,3.44) -- (1.62,3.44);
+    \node[sd cue pill] at (5.30,1.38) {Ac1 / Ac2 CON CIRIALES: SIN TRIPLE CRUZ};
+    \node[sd note, align=center, font=\sffamily\fontsize{5.2}{6.1}\selectfont] at (5.24,0.32) {%
+      D recibe bendición de P, toma el \emph{Evangeliario} del altar\\
+      e inciensa (3\texttimes 2) \textperiodcentered\ Ac2 y Ac1 flanquean hacia adentro};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SDOffertoryPlanDiagram}{%
+  \begin{center}
+  \resizebox{0.92\linewidth}{!}{%
+  \begin{tikzpicture}
+    \SDFloorPlanBase{ALTAR POR D, INCIENSO 360\textdegree\ E INCENSACIONES (IGMR~178)}
+    \SDClergy{p}{5.70}{3.46}{270}{P}
+    \SDClergy{d}{7.55}{2.54}{0}{D}
+    \SDServer{mc}{7.95}{3.42}{180}{MC}
+    \SDServer{ac1}{8.58}{2.54}{180}{Ac1}
+    \SDServer{ac2}{8.58}{1.88}{180}{Ac2}
+    \SDServer{tu}{9.48}{2.54}{180}{TU}
+    \SDServer{nv}{8.86}{1.18}{135}{NV}
+    \draw[sd plan route, rounded corners=5pt] (5.36,3.46) -- (2.96,3.46) -- (2.96,1.80) -- (7.55,1.80) -- (7.55,2.18);
+    \node[sd cue pill] at (4.70,1.30) {D: INCL.\ PROFUNDA (I) ANTES Y DESPUÉS (IGMR~277; CE~91--92)};
+    \node[sd note, align=center, font=\sffamily\fontsize{5.3}{6.2}\selectfont] at (5.24,0.32) {%
+      Ac1 y Ac2 entregan vasos y vinajeras a D (sin besar) \textperiodcentered\ P inciensa el altar 360\textdegree\ (golpes sencillos)\\
+      D inciensa a P (3\texttimes 2), concelebrantes juntos (3\texttimes 2, CE~96, 149) y pueblo (3\texttimes 2) \textperiodcentered\ Lavabo};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SDElevationDoxologyPlanDiagram}{%
+  \begin{center}
+  \resizebox{0.92\linewidth}{!}{%
+  \begin{tikzpicture}
+    \SDFloorPlanBase{ELEVACIONES Y DOXOLOGÍA FINAL (IGMR~116, 179--180, 208)}
+    \SDClergy{p}{5.70}{3.46}{270}{P}
+    \SDClergy{d}{4.50}{3.46}{270}{D}
+    \SDServer{h1}{2.45}{1.36}{90}{H1}
+    \SDServer{h2}{3.95}{1.36}{90}{H2}
+    \SDServer{h3}{5.45}{1.36}{90}{H3}
+    \SDServer{h4}{6.95}{1.36}{90}{H4}
+    \SDServer{tu}{8.45}{1.36}{145}{TU}
+    \SDServer{mc}{7.90}{2.54}{135}{MC}
+    \node[sd cue pill, align=center] at (1.58,3.55) {ELEVACIONES (IGMR~179; CE~94):\\D DE RODILLAS JUNTO A P;\\TU INCIENSA 3\texttimes 2 (O 2.\textsuperscript{o}\ D)};
+    \node[sd note, align=center, font=\sffamily\fontsize{5.2}{6.1}\selectfont] at (5.24,0.32) {%
+      Doxología (IGMR~116, 180, 208): P eleva la Hostia y D (siempre, aun con concelebrantes) eleva el Cáliz\\
+      H1--H4 y TU de rodillas erguidos hasta el Gran Amén (IGMR~43 EE.\,UU.) \textperiodcentered\ Ac1: campanilla (costumbre, IGMR~150)};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SDCommunionExitPlanDiagram}{%
+  \begin{center}
+  \resizebox{0.92\linewidth}{!}{%
+  \begin{tikzpicture}
+    \SDFloorPlanBase{COMUNIÓN (HOSTIA Y CÁLIZ), PURIFICACIÓN Y SALIDA}
+    \SDServer{tu}{2.25}{1.42}{270}{TU}
+    \SDServer{nv}{2.98}{1.42}{270}{NV}
+    \SDGhost{ac1g}{3.80}{1.46}{270}{Ac1}
+    \SDClergy{p}{4.65}{1.46}{270}{P}
+    \SDClergy{d}{5.95}{1.46}{270}{D}
+    \SDServer{mc}{7.55}{1.42}{270}{MC}
+    \SDServer{lb}{8.35}{1.42}{270}{LB}
+    \SDServer{ac2}{4.15}{0.40}{270}{Ac2}
+    \SDServer{cr}{5.30}{0.40}{270}{CR}
+    \SDServer{ac1}{6.45}{0.40}{270}{Ac1}
+    \draw[sd plan dash] (7.28,2.44) -- (9.28,1.80);
+    \node[sd note, font=\sffamily\fontsize{5.2}{5.9}\selectfont] at (8.32,2.52) {Retiro tras purificación};
+    \node[sd cue pill, align=center, font=\sffamily\bfseries\fontsize{4.9}{5.7}\selectfont] at (2.10,3.58) {SOLO P, D O ACÓLITO INSTITUIDO\\PURIFICAN VASOS SAGRADOS\\(IGMR~163, 183, 192, 247, 279; RS~119)};
+    \node[sd multileft, text width=2.0cm, font=\sffamily\fontsize{5.1}{5.9}\selectfont] at (0.86,1.42) {Comunión:\\P (Hostia), D (Cáliz),\\Ac1/Ac2 (bandeja)};
+    \node[sd note, align=center, font=\sffamily\fontsize{5.1}{5.9}\selectfont] at (1.82,0.32) {Salida: CR y Ac1/Ac2 (incl.\ de cabeza)\\Sin \emph{Evangeliario} (IGMR~169, 175, 186, 193)};
+    \node[sd note, align=center, font=\sffamily\fontsize{5.1}{5.9}\selectfont] at (8.68,0.32) {Manos libres: G / I antes de girar\\(sin incensario humeante)};
+  \end{tikzpicture}}
+  \end{center}
+}
