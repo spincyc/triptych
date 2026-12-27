@@ -121,3 +121,59 @@ Markdown conversion retained the inventory, four overview rows,
 and rendered inspection remain separate. No print export was made.
 The long date alternatives warrant particular attention to the
 page-two limit at any future print inspection.
+
+## Homily · 27 December 2026 · derive-homily 0
+
+*The last response to the psalm* addresses an adult U.S. parish assembly
+after the Passion on 21 March 2027. The 1,340 words in the spoken
+component alone give an estimated 10 minutes 43 seconds at 125 words
+per minute. Palm Sunday no. 22 calls for brevity. This is near the
+lower end of the series range, with no claim to a timed human delivery
+or a particular parish's choice of length. This is separate from the
+optional homily in no. 8.
+
+The homily follows *How the Son prays for us in his distress*, with the
+mockers' test from *Why the king stays on the cross*. In the U.S.
+Lectionary, second typical edition, vol. I, no. 38, the appeal to
+praise God in Psalm 22:23–24 (Hebrew numbering) is followed by the
+question in 2a when the response is sung. The divided garments and
+the plea for prompt help occur together at 19–20. In Mark 15:34 Jesus
+asks that question in the course of the obedience Paul describes in
+Philippians 2:6–9. Patience could seem to require silence after Mark
+15:1–5. At the cross we can hear the obedient Son speak his grief.
+The invitation to bring one's own question silently to the intercessions
+follows from that distinction. It makes no promise of immediate relief.
+
+I checked both Passion endings in the U.S. bishops' text for 21 March.
+Both include Mark 15:24–26, 29–39, including the pause after verse 37.
+The short form ends with the centurion. The speech refers to Mark
+11:8–10 (no. 37) as Mark's account, without assuming an entrance
+Gospel, or that this congregation heard the psalm or Philippians.
+The priest is the subject of the thanksgiving at the Preface.
+See Palm Sunday nos. 20, 22, 24, 26–27, compared with the Latin
+2002 Missal, pp. 281–284. The shared owner's limits on collation
+of the U.S. altar book remain. There is no liturgical transcription.
+
+I checked Bede's Latin on Mark 11:9 and 15:26, 31–32, 34, Augustine's
+*Expositions on the Psalms*, Psalm XXII, sections 1, 19–20, 23–24
+(condensed Oxford translation), and Thomas's Latin on Psalm 21,
+no. 1 and *Summa theologiae* III.47.3 and III.48.3, bodies, and
+III.50.2, reply 1. The Resurrection as the prompt help sought is
+Augustine's interpretation. The comparison with the welcome on the
+road and the application to the prayers of this Mass are editorial.
+
+In a silent reading for oral clarity I checked the order of the two
+cries, the distinction between the bystanders and the chief priests
+and scribes, and the return to the parishioner at the end. I compared
+the invitations and endings of the U.S. English Lent II–V homilies.
+This one addresses the person hesitant to speak at Mass. The last
+paragraph places that person among those to whom the risen Lord
+declares his Father's name.
+
+The generated entrypoints were current. The three-output content
+schema, homily component check and content preflight, metadata and web
+declaration passed. All five references were used. The 79 bindings
+include 32 restricted sources. All 30 spoken paragraphs matched the
+isolated Markdown conversion after normalizing apostrophes. The
+delivery note agrees with the final count. This author check included
+no independent review, rendered inspection or print proof.
