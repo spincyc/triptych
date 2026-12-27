@@ -83,3 +83,41 @@ the 25 appointed targets in order. Its Markdown SHA-256 was
 `f29c87f1429d38636f3f36b7bf8158d8415a4c92ed2021dd61f09eb1b37fd793`.
 Independent review of the revision and web edition remains separate.
 No print proof was requested.
+
+## Concise study · 27 December 2026 · derive-synthesis 0
+
+The thematic pages and commentary contain 3,522 words (718 and 2,804).
+The count splits the prose at whitespace after excluding headings,
+markers, page breaks and footnotes. It excludes the two opening tables,
+the chronology and the terminal notes.
+
+In the reading test the difference was clearest at Mark 15:31–39.
+The mockers want to see a living man come down. Bede sees in the
+centurion's confession recognition of the power to surrender life.
+The same confession identifies the man whose prayer the bystanders
+misunderstood. Augustine explains how the sinner can hear his own
+distress in that prayer. Thomas distinguishes the bodily rescue in the
+petition from the salvation Jesus brings to sinners.
+
+I compared Bede's Latin on Mark 11, 14 and 15, especially lines
+436–440, 491, 494–495, 498 and 501–503, with the study. The taunt
+he examines here is that of the chief priests and scribes. He
+affirms fear while denying that dread of death caused Christ's sorrow.
+The second petition in Chrysostom on Matthew 83.1 expresses assent.
+The third confirms the Incarnation. The comparison with the soldiers
+belongs to this study, the robe illustration to Chrysostom on
+Philippians 7. The two earlier advisories are addressed in the
+concise prose. Isaiah 50:4 first describes service to the weary,
+then the morning lesson. Pilate questions Jesus and the soldiers
+mock his kingship. No accepted study or research text changed.
+
+The selected synthesis manifest loaded with 13 nonempty records.
+All six components are synthesis-only, with the 25 appointments
+on the inventory. The current assembly, component check, metadata,
+content preflight and web declaration passed. The 79 bindings include
+32 restricted sources. All eight references are used. The isolated
+Markdown conversion retained the inventory, four overview rows,
+41 chronology rows and 38 paired footnotes. Independent review
+and rendered inspection remain separate. No print export was made.
+The long date alternatives warrant particular attention to the
+page-two limit at any future print inspection.

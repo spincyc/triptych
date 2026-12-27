@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "b677a64a3a297e36"
 workflow = "proper-study"
 workflow_version = 26
-stage = "study-review"
-iteration = 1
+stage = "synthesis-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 4
 observation_count = 0
 
 [[stages]]
@@ -79,6 +79,18 @@ workflow_version = 26
 standing = 0
 accepted_count = 0
 advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "PASS"
+run_id = "b677a64a3a297e36"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 2
 observation_count = 0
 
 [[advisories]]
@@ -96,3 +108,19 @@ severity = "advisory"
 location = "sections/30-crown.tex:35–37"
 problem = "“The answer the soldiers want is easy to supply” leaves the reader looking for a question from the soldiers. In Mark 15:2–5 Pilate questions Jesus. In 15:16–20 the soldiers stage their own mock salute."
 required_result = "Give the transition a clear speaker and question, for example, “The soldiers make a joke of Pilate’s question about kingship. They dress the prisoner in purple and salute him as king.”"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-001"
+severity = "advisory"
+location = "sections/synthesis-04-themes.tex:27–29"
+problem = "The last man named in the Passion paragraph is the Roman officer. At the preparation of the gifts, the reader has to supply the priest as the subject of both “he asks” and “he thanks.”"
+required_result = "Name the speaker when the scene changes. “In the Prayer over the Offerings the priest asks for our reconciliation with God. In the Preface he thanks the Father for what the innocent Christ has done for us sinners.”"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-002"
+severity = "advisory"
+location = "sections/synthesis-01-inventory.tex:10"
+problem = "The arrival row correctly allows a substitute chant in each form, but “another suitable chant in either form” leaves the subject of the chant implicit. Palm Sunday no. 10 specifies the Lord’s entrance for the Procession. No. 14 uses the broader direction for the Solemn Entrance. Both can be checked in The Lord’s Entrance, p. 308."
+required_result = "Distinguish the two directions in the arrival row. For example, “10. Responsory or another chant about the Lord’s entrance. 14. At the Solemn Entrance, the same responsory or another suitable chant.”"
