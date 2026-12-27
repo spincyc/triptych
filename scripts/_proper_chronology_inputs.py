@@ -186,11 +186,21 @@ def replacement_disposition(root: Path, proper_root: Path, target: RegisteredTar
     _file(root, (proper_root / target.owner).relative_to(root).as_posix())
 
 
-def _canonical_locus(system: str, locus: str, key: str) -> str:
+def _canonical_locus(system: str, locus: str, key: str, *, restart: bool = False) -> str:
     token, chapter, verse = locus.split(".")
     converted = _chronology.to_canonical(system, token, int(chapter), int(verse))
     if isinstance(converted, _chronology.Unresolved):
         raise ValueError(f"{key}: {converted.status}: {converted.reason}")
+    if restart:
+        # The concordance follows Challoner's continuous verse numbers.
+        # Only these two collated second halves restart at one in the
+        # Clementine witness used for chronology. Never shift the response
+        # in the preceding psalm, even at a boundary within one citation.
+        if system != "hebrew" or token != "Ps" or converted.chapter not in (115, 147):
+            raise ValueError(f"{key}: unsupported psalm division for this citation")
+        import _psalms
+        first, _ = _psalms.psalm_extent(converted.chapter, "vulgate")
+        converted = converted._replace(verse=converted.verse - first + 1)
     if not 1 <= converted.verse <= _chronology.verse_counts().get((converted.token, converted.chapter), 0):
         raise ValueError(f"{key}: citation outside canonical verse bounds: {converted}")
     return str(converted)
@@ -307,6 +317,11 @@ def load(document: str, root: Path, provider: str, loci_of) -> Appointments:
                 for span in passage["ranges"]
             ):
                 raise ValueError(f"{key}: Hebrew psalm queries require closed single-chapter ranges")
+            restart = citation.get("division") == "clementine-restart"
+            if restart and (kind != "appointed" or system != "hebrew" or len({
+                span["begin"]["chapter"] for span in passage["ranges"]
+            }) != 1):
+                raise ValueError(f"{key}: unsupported psalm division for this citation")
             # Expansion can erase an invalid edge of a cross-chapter span:
             # Matthew 20:100-21:2 otherwise becomes only Matthew 21:1-2.
             # Validate the parser's original endpoints before expanding, using
@@ -316,12 +331,17 @@ def load(document: str, root: Path, provider: str, loci_of) -> Appointments:
                     point = {"book": passage["book"],
                              "ranges": [{"begin": endpoint, "end": endpoint}]}
                     for locus in loci_of(point, key):
-                        _canonical_locus(system, locus, key)
-            queries = [_canonical_locus(system, locus, key) for locus in loci_of(passage, key)]
+                        _canonical_locus(system, locus, key, restart=restart)
+            queries = [_canonical_locus(system, locus, key, restart=restart)
+                       for locus in loci_of(passage, key)]
             partial = any(endpoint.get("part") for span in passage["ranges"] for endpoint in span.values())
             boundary = ("whole-verse query envelope, not subverse chronology or appointed wording."
                         if partial else "canonical verse queries, not appointed wording.")
-            if "division" in citation:
+            if restart:
+                boundary = ("Clementine verse numbers restart at one in the second half of "
+                            "this divided psalm. The printed citation and the concordance "
+                            "retain the continuous numbering. " + boundary)
+            elif "division" in citation:
                 # The U.S. Epiphany psalm and Graduale Romanum count the
                 # petitions separately. The Clementine and Challoner witnesses
                 # put the inscription in 71:1 and both petitions in 71:2.

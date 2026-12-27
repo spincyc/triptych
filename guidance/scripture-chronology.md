@@ -1784,6 +1784,13 @@ orientation table; existing dossiers retain their original interface.
   numbering. The chronology queries 71:2 once for either or both petitions
   and records that it excluded the inscription. This applies only to
   citations confined to that psalm and including its first verse.
+- For an appointed Hebrew citation wholly within Psalm 116:10–19 or
+  147:12–20, use `division = "clementine-restart"` after checking the
+  two witnesses. Challoner retains these verse numbers in Psalms 115
+  and 147. The tracked Clementine numbers the same lines 1–10 and
+  1–9. The reader keeps the printed appointment. Only the chronology
+  query uses the restarted numbers. Give the response at 116:9 its own
+  citation without this field. The ordinary concordance still applies.
 - Citation encoding belongs to `tools/citations`; the adapter calls that parser
   rather than inventing another. Each citation declares `vulgate`, or `hebrew`
   for a closed Psalm range converted through the canonical chronology

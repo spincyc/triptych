@@ -2111,6 +2111,13 @@ def _envelope_citations(loci: tuple[str, ...]) -> tuple[Citation, ...]:
     books = {token: book for book, token in _tokens().items()}
     citations = []
     for token, chapter, spans in _passage_spans(loci):
+        # Only a split display is rebuilt from Clementine query envelopes.
+        # Restore the continuous verse numbers of the printed concordance
+        # before asking for their Hebrew equivalents (see the adapter).
+        if token == "Ps" and chapter in (115, 147):
+            import _psalms
+            start, _ = _psalms.psalm_extent(chapter, REQUIRED_NUMBERING)
+            spans = [(a + start - 1, b + start - 1) for a, b in spans]
         ranges = tuple(((chapter, first, ""), (chapter, last, "")) for first, last in spans)
         citations.append(Citation(_spell_spans(token, chapter, spans), books.get(token, token),
                                   REQUIRED_NUMBERING, ranges))

@@ -171,6 +171,41 @@ class PostconciliarChronologyTests(unittest.TestCase):
         self.write(self.input, self.input_text())
         self.assertIn("Ps.71.1", self.dossier().element("responsorial-psalm").loci)
 
+    def test_clementine_restart_preserves_printed_verses_and_separate_response(self):
+        for ref, chapter, verses in (("Psalm 116:10,15,16-17,18-19", 115, (1, 6, 7, 8, 9, 10)),
+                                     ("Psalm 147:12-20", 147, range(1, 10))):
+            with self.subTest(ref=ref):
+                citations = [(ref, "hebrew", "appointed")]
+                expected = tuple(f"Ps.{chapter}.{v}" for v in verses)
+                if chapter == 115:
+                    citations.append(("Psalm 116:9", "hebrew", "response"))
+                    expected += ("Ps.114.9",)
+                self.rows[3] = ("responsorial-psalm", self.local_owner, citations)
+                row = f'ref = "{ref}"'
+                self.write(self.input, self.input_text().replace(row, row + ', division = "clementine-restart"'))
+                found = self.dossier()
+                psalm = found.element("responsorial-psalm")
+                self.assertEqual(psalm.refs[0], ref)
+                self.assertEqual(psalm.loci, expected)
+                self.assertIn("Clementine verse numbers", " ".join(found.appointment_notes))
+                projection = chronology.annotations(found, presentation=chronology.ORIENTATION_V4)
+                chronology.render_orientation_table(projection)
+                closed, = chronology._envelope_citations((expected[0],))
+                self.assertEqual(closed.ref, "Ps 115:10" if chapter == 115 else "Ps 147:12")
+                chronology.psalm_numbering_note(closed)
+
+    def test_restart_refuses_an_uncollated_address(self):
+        for ref, system, kind in (("Psalm 116:9-10", "hebrew", "appointed"),
+                                  ("Psalm 115:10", "vulgate", "appointed"),
+                                  ("Psalm 116:10", "hebrew", "response"),
+                                  ("Psalm 147:11", "hebrew", "appointed"),
+                                  ("Psalm 115:11", "hebrew", "appointed")):
+            with self.subTest(ref=ref), self.assertRaisesRegex(ValueError, "unsupported psalm division"):
+                self.rows[3] = ("responsorial-psalm", self.local_owner, [(ref, system, kind)])
+                row = f'ref = "{ref}"'
+                self.write(self.input, self.input_text().replace(row, row + ', division = "clementine-restart"'))
+                self.dossier()
+
     def test_psalm_division_requires_the_collated_opening(self):
         for ref, division in (("Psalm 71:1", "unknown"), ("Psalm 71:11", "separate-petitions"),
                               ("Psalm 28:1", "separate-petitions")):
