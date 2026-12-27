@@ -193,6 +193,34 @@ class ResourcePlanningTests(unittest.TestCase):
             )
             self.assertTrue(review.unified_cgroup_member(cgroup_file))
 
+    def test_namespace_root_uses_unique_pid_at_mount_depth(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            mount = root / "cgroup"
+            parent = mount / "group"
+            leaf = parent / "session"
+            leaf.mkdir(parents=True)
+            membership = root / "self.cgroup"
+            membership.write_text("0::/\n", encoding="utf-8")
+            info = root / "mountinfo"
+            info.write_text(f"1 0 0:1 /../.. {mount} rw - cgroup2 cgroup2 rw\n", encoding="utf-8")
+            pid = str(os.getpid())
+            (parent / "cgroup.procs").write_text(pid, encoding="ascii")
+            self.assertIsNone(review.cgroup2_location(membership, info))
+            members = leaf / "cgroup.procs"
+            members.write_text(f"{pid}0\n", encoding="ascii")
+            self.assertIsNone(review.cgroup2_location(membership, info))
+            members.write_text(f"0\n{pid}\n", encoding="ascii")
+            self.assertEqual(review.cgroup2_location(membership, info), (mount, leaf))
+            for directory, limit in ((leaf, "900"), (parent, "600")):
+                (directory / "memory.current").write_text("100", encoding="ascii")
+                (directory / "memory.high").write_text("max", encoding="ascii")
+                (directory / "memory.max").write_text(limit, encoding="ascii")
+            self.assertEqual(review.cgroup_memory_probe(mount, leaf), (500, True))
+            (parent / "other").mkdir()
+            (parent / "other/cgroup.procs").write_text(pid, encoding="ascii")
+            self.assertIsNone(review.cgroup2_location(membership, info))
+
     def test_memory_and_cpu_choose_the_strictest_bound(self) -> None:
         plan = review.make_plan(8 * review.GIB, 3 * review.GIB, 14)
         self.assertEqual(plan.effective_available, 3 * review.GIB)

@@ -185,6 +185,27 @@ def cgroup_limit(path: Path) -> tuple[int | None, bool]:
     return int(value), True
 
 
+def namespace_root_member(mount: Path, depth: int) -> Path | None:
+    """Resolve a namespace root below a mount exposing its ancestors."""
+    pid = str(os.getpid())
+    match = None
+    for directory, children, _ in os.walk(mount):
+        candidate = Path(directory)
+        if len(candidate.relative_to(mount).parts) < depth:
+            continue
+        children.clear()
+        try:
+            with (candidate / "cgroup.procs").open(encoding="ascii") as members:
+                if not any(line.strip() == pid for line in members):
+                    continue
+        except (OSError, UnicodeError):
+            continue
+        if match is not None:
+            return None
+        match = candidate
+    return match
+
+
 def cgroup2_location(
     cgroup_file: Path = Path("/proc/self/cgroup"),
     mountinfo_file: Path = Path("/proc/self/mountinfo"),
@@ -211,6 +232,15 @@ def cgroup2_location(
         mount = Path(fields[4])
         mount_root = Path(fields[3])
         cgroup_path = Path(relative)
+        if not cgroup_path.is_absolute() or ".." in cgroup_path.parts:
+            return None
+        if ".." in mount_root.parts:
+            # A namespace may report 0::/ but mount the host hierarchy at
+            # /../.., for example. The mount itself is not the process leaf.
+            if relative != "/" or not re.fullmatch(r"(?:/\.\.)+", fields[3]):
+                return None
+            leaf = namespace_root_member(mount, len(mount_root.parts) - 1)
+            return (mount, leaf) if leaf is not None else None
         try:
             inside_mount = cgroup_path.relative_to(mount_root)
         except ValueError:
