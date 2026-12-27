@@ -160,6 +160,15 @@ arrival in the fifth month of the nineteenth year of Nabuchodonosor.
 Kings gives day seven and Jeremias day ten. All 30 focused tests passed.
 The English and Spanish Lent III chronology outputs are unchanged.
 
+The English 1962 research for Palm Sunday now distinguishes all seven
+procession antiphons from the other chants. All fifty admitted passages
+passed independent review. The English 1962 studies of Lent II through
+IV passed. A later correction of three Augustine entries in the Psalm
+index requires fresh research review for the Spanish 1962 Lent II
+and III studies, which depend on the whole file. The [First Scrutiny
+record](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/ritual/shared/formularies/celebration-of-the-scrutinies/propers/verified.md#L111)
+now distinguishes both addresses in each form of the exorcism.
+
 ## Winter handbooks, guide corrections and maintenance
 
 <!-- promised-deliverable: gpt-winter-handbooks-and-maintenance-2026-12-26 -->
