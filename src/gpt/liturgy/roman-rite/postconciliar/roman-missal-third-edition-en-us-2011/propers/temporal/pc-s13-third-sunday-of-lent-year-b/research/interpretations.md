@@ -150,16 +150,27 @@ At R, Ezekiel's renewal or Isaiah's invitation to the penniless opens
 a Mass asking restoration of lost dignity and praise. Jerome on Is 55
 hears the gift of the Spirit. Thomas [85015] begins with the destitute
 and reads water also as teaching that cleanses and satisfies. After the
-homily the elect and the faithful pray in silence. In the
-Owensboro form of 153 A the faithful pray for families and ask for
-grace to do works of charity. B recalls the woman's witness and asks
-that those who lack God's word may hear Christ's Gospel.
-Exorcism A appeals to Christ against deception and hidden wounds, B to
-adoption and faith working in love. Optional hands and chant accompany
-prayer for a gift. Dismissal A anticipates another Scrutiny, B reflection
-on the word. C allows presence without Communion. D ends the celebration
-without the Eucharist. The gift cannot be bought or anticipated by
-claiming a right to receive it.
+homily the elect and the faithful pray in silence. Among the petitions
+in Owensboro, no. 153, the faithful ask for hope for families and grace
+to do works of charity. The petitions about the Samaritan woman recall
+her witness and ask that those who lack God's word may hear the Gospel.
+
+In no. 154 A (pp. 5–6) the celebrant asks God to free the elect from
+deception so that they can recognize their sins. In the address to
+Christ the elect have opened their hearts and disclosed their wounds.
+The celebrant asks Christ to heal them and recalls his victory over the evil
+spirit in the resurrection. In B (p. 7) the elect desire adoption as
+God's children through the sacraments. The celebrant asks the Father
+to free them from sin and Satan so they can take up Christ's yoke.
+He then asks Christ to convert their hearts by the Holy Spirit so that
+they may know the Father through faith expressed in charity.
+For this interpretation, the man who asked for water at the well is
+the risen Lord who can free those who thirst. Even the person who
+brings a friend to the font depends on him for that gift.
+
+Dismissal A anticipates another Scrutiny, B reflection on the word.
+C allows presence without Communion for serious reasons. D ends the
+celebration without the Eucharist.
 
 Where Mass continues, the Universal Prayer and Creed follow the ritual
 order subject to its omissions. The offering prayer asks mercy to go
@@ -323,15 +334,26 @@ Communion leads to the petition for completion and the blessing.
 With R the gift of a new spirit or Isaiah's free water makes a beginning possible.
 Thomas on Is 55:1 sees instruction among the gifts of water. The
 Collect asks for restored dignity expressed in praise. Elect and
-faithful pray silently after the homily. In the Owensboro petitions
-A includes confession of sin, family life and works of charity. B
-recalls testimony and true worship. Those who have heard Christ now
-pray that people deprived of God's word may hear him too.
-Exorcism A asks healing where self-knowledge fails, B looks to adoption
-and faith active in love. The sponsor's hand, the possible laying on
-of hands and the optional chant mark the community's care. The elect
-may leave looking toward the next Scrutiny (A) or reflecting on the
-word (B). Serious cause may keep them present without Communion (C).
+faithful pray silently after the homily. At the intercessions the
+godparent rests the right hand on the shoulder of the person sponsored.
+Among the intentions in Owensboro, no. 153, are acknowledgment of
+sin and true worship. Those who have heard Christ pray that people
+deprived of God's word may hear him too.
+
+In no. 154 A (pp. 5–6) the celebrant asks God to guard the elect
+against deception and help them recognize their sins. He asks Christ
+to heal them once they have opened their hearts in faith and shown
+him their wounds. We infer that trust is already at work in the
+disclosure. The prayer gives no reason to suppose the wounds remain
+unknown to the elect. In B (p. 7) they already long for adoption
+through the sacraments. The celebrant asks the Father for deliverance
+from sin and Satan. He then asks Christ to convert their hearts and
+bring them to know the Father in a faith they express in charity.
+Both forms let us distinguish the faith the elect already profess
+from the gifts for which the Church still prays.
+
+The elect may leave looking toward the next Scrutiny (A) or reflecting
+on the word (B). Serious cause may keep them present without Communion (C).
 If all are dismissed without Eucharist (D), stop there. Augustine's
 distinction gives positive content to the waiting.
 

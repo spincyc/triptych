@@ -52,10 +52,18 @@ direct reception from combinations proposed for this particular Mass.
   no authority in this comparison.
 * For R the LTP preview decree and pp. 103–104, 107, 115 bound
   applicability, purpose and order. The intervening options are checked
-  in the Owensboro First Scrutiny aid, pp. 1–9. A diocesan script
-  supports comparison only. No claim of complete ritual book collation,
-  chosen wording of adaptable intentions, particular Eucharistic Prayer,
-  station or chant, or transfer of the Sunday concluding prayer to R.
+  in the Owensboro First Scrutiny aid, pp. 1–9. At no. 153 the LTP
+  rubric on p. 107 and the aid on p. 1 specify A or B. The aid marks
+  A on p. 2 but prints no B heading before the petitions about the
+  Samaritan woman on pp. 4–5. Their grouping as B is inferred.
+  At no. 154 both headings are explicit. In each form the celebrant
+  may lay hands silently on each of the elect between the prayer
+  with hands joined and the address to Christ with hands extended
+  (A, pp. 5–6, B, p. 7). The optional chant follows on p. 8.
+  A diocesan script supports comparison only. No claim of complete
+  ritual book collation, chosen wording of adaptable intentions,
+  particular Eucharistic Prayer, station or chant, or transfer of the
+  Sunday concluding prayer to R.
 * Treat CCD Lectionary selections and adaptations, ICEL antiphons,
   refrains, orations and rites, the copyrighted editions, page images
   and website presentations as unavailable for republication here.
@@ -188,7 +196,11 @@ Gospel, theme and ritual occasion gave the following narrower results.
   singing their own rules. Consult the resolution for the conditional
   openings, GIRM options, Creed, Universal Prayer and Reconciliation
   rubric. None establishes a local text to add to the appointed
-  inventory. A further check of the CMAA textual index, p. 2, Third
+  inventory. In particular, Vulgate Psalms 50 and 129 are examples
+  for the optional chant in Owensboro, p. 8. Neither is selected here.
+  The revised entries for Augustine on these psalms leave the matches
+  for Psalms 18, 24, 83 and 94 unchanged.
+  A further check of the CMAA textual index, p. 2, Third
   Sunday in Lent, yielded leads to Oculi mei, Exsurge Domine,
   Ad te levavi, Iustitiae Domini and Qui biberit aquam. The table
   does not resolve Gospel-dependent options. No direct verification
@@ -320,6 +332,10 @@ records.
   to gather and cleanse Israel and give a new heart and a new spirit.
   Neither the day of the promise nor the date of its fulfillment
   follows from the order of these passages.
+  The two dates for Nabuzardan's arrival before the burning of the
+  Temple belong to a separate event in the shared chronology.
+  Neither enters the two Ezekiel rows for the Sunday entrance or
+  the two for the ritual entrance.
 * John places Passover at Jerusalem, the night conversation after the
   signs, the well at Sychar in Samaria and the bread discourse at
   Capharnaum. No absolute episode dates were established. Keep Durand's
