@@ -1,0 +1,833 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion"
+numbering = "vulgate"
+
+[[sources]]
+id = "missale-1962"
+binding_index = 1
+binding_sha256 = "7ce69514ad3658fcf4a74f55ef28303b710cfa18760bed9a7b0f0835a772a025"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+locus = "M. Vatican 1962. Passion I, pp. 118–119, 287, nos. 753–762, 1076. Also PDF 10, 14–18, 29–34, 48, 198, 297, 302–303, 1040 as in context."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Controlling Latin formulary and rubrics for the day."
+
+[[sources]]
+id = "missale-pustet"
+binding_index = 2
+binding_sha256 = "2fa35ccafc3bff0292174cf209a9362295433c90cdca5ba6c3ed28959277e394"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+locus = "P. Latin control, Pustet 1862, pp. 115–118, 248, 2 (PDF 201–204, 334, 88)."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical wording and boundaries of the inherited Latin texts."
+
+[[sources]]
+id = "lasance-walsh"
+binding_index = 3
+binding_sha256 = "bbfcd48c8108ca4e3b5b96fdc6794f020b3b99aa0fb20fa4e757cd08e68d691a"
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+source_fingerprint = "sha256:376ca4e5db5bd3291c6c11b085c73dafdd1a09a8a7af523652257183cc25d645"
+locus = "L. Lasance and Walsh, Benziger revised 1945, later impression, pp. 359–360, 362–363, 772, 803–804, 819."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical English orations and Preface of the Holy Cross."
+
+[[sources]]
+id = "icrsp-march"
+binding_index = 4
+binding_sha256 = "3589a8bc83136131bfab4b12fe194712c24f29af5ecec85d2740b60c14d1e98d"
+source_id = "artifact.icrsp-france.ordo.2026-12-27-web.html-af6a59af"
+source_fingerprint = "sha256:ecb6a8e643e574bdf1913be7da6064b0431416e3bc35e0107b4758ca72c5eb69"
+locus = "ICRSP France, March 2027, lines 784–850, 1299–1312, 1441–1443. Occurrence only."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Dated calendar comparison for the French province."
+
+[[sources]]
+id = "challoner-volume"
+binding_index = 5
+binding_sha256 = "9c6edc6abf09f85e2cfc6a94ae5a88fe9c2865eb0d3e3ec2ed7145721d5a680e"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.gutenberg-text-7d10da78"
+source_fingerprint = "sha256:192362da4273317daa469770d5b137a16215f015fc72fae410c0ece2bf70e03f"
+locus = "D. Douay–Rheims Challoner, Gutenberg 1581. Context and notes in Psalms 17, 42, 110, 118, 128, 142, John 8, Hebrews 9 and 1 Corinthians 11."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The base text and its notes distinguish the biblical wording from editorial matter."
+
+[[sources]]
+id = "challoner-saul"
+binding_index = 6
+binding_sha256 = "70de0cfd7ad2f015306d00cb347296bcb8f2cbd4671b46d7dcafe4201c396710"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-09-1-kings-7f8a0c63"
+source_fingerprint = "sha256:2625f554ce298f823d5de124e8d5b3ba904cf57387e5ef8276199dd99d6513be"
+locus = "D. 1 Kings 13:1 and its context, Saul."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical witness for wording, context or verse boundaries."
+
+[[sources]]
+id = "challoner-david"
+binding_index = 7
+binding_sha256 = "f6242783f6e039eb4bb81d537e7c89fc976694deaf9dde46cc8b0f21b8ed2cba"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-10-2-kings-43e91e43"
+source_fingerprint = "sha256:061272147044e3f69c09a97f95c580308b2ef47bfbb3f353a01b1cbbb345e106"
+locus = "D. 2 Kings 5:4–5, 15:13–30, 22:1. David."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical witness for wording, context or verse boundaries."
+
+[[sources]]
+id = "challoner-psalms"
+binding_index = 8
+binding_sha256 = "eb70fb658453e5e3da7ef7ac03d5d41ac998187f53f6179adb41d77e3c31e548"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+locus = "D. Psalms 3:1, 7:1, 17:1,48–49, 18:10, 42:1–3, 68:5, 110:1, 118:17,107, 128:1–4, 142:1,9–10."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical witness for wording, context or verse boundaries."
+
+[[sources]]
+id = "challoner-john"
+binding_index = 9
+binding_sha256 = "b76551304fb6911439633f6e8271da9e3b5ed14915031c0587929c4115fdbf48"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-50-john-27b8f3ed"
+source_fingerprint = "sha256:4498ea55e49e3577649969ed0bcf456423b8aec2f9edda55586c37190dfe77a4"
+locus = "D. John 8:46–59. The comparison with 4:12 comes from Chrysostom."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical witness for wording, context or verse boundaries."
+
+[[sources]]
+id = "challoner-corinthians"
+binding_index = 10
+binding_sha256 = "f4e92e72a201b24fc94abcb4be7cf209331176dca8621d04e202ac0461ac627e"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-53-1-corinthians-ffc4f260"
+source_fingerprint = "sha256:86aa4aafa5cb1a66218d81b3f7735715d33eac0a1b62c9c471499728c0838a11"
+locus = "D. 1 Corinthians 11:23–26."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical witness for wording, context or verse boundaries."
+
+[[sources]]
+id = "challoner-hebrews"
+binding_index = 11
+binding_sha256 = "a29a5abc8af64ec7e1b387fa5227f115c7a5110c977285c9522c2a8d5f3528b0"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-65-hebrews-78520956"
+source_fingerprint = "sha256:0c686e9320485622fa117ab272c9fdd8858abc5e2473747a5b8ee6557bd89d3b"
+locus = "D. Hebrews 9:11–15."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical witness for wording, context or verse boundaries."
+
+[[sources]]
+id = "clementine-psalms"
+binding_index = 12
+binding_sha256 = "e9a315728a6cf0573875f8d7684dfd7303f9257165f44448897b676ddb58e17b"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "V. Psalms 17:48–49, 42:1–3, 110:1, 118:17,107, 128:1–4, 142:9–10."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical witness for wording, context or verse boundaries."
+
+[[sources]]
+id = "clementine-john"
+binding_index = 13
+binding_sha256 = "f5ae0909854bba6d76da6d6147e4830a1991218b3222272ed22b5c2200849e1e"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-50-john-1542486b"
+source_fingerprint = "sha256:c270c6a7cd8dcc3b81e1a00becf4d7749677c846e7c0f8abfa315e1b11bf210d"
+locus = "V. John 8:46–59."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical witness for wording, context or verse boundaries."
+
+[[sources]]
+id = "clementine-corinthians"
+binding_index = 14
+binding_sha256 = "8c2e4b8a7473b09fc81d1092912162178c13e0afab3ec6e93788a0684d7f5198"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-53-1-corinthians-82f86d50"
+source_fingerprint = "sha256:c82beb331c7ee02b49e217eb826eb024d8c87614af17bbb662f8374cd5880b74"
+locus = "V. 1 Corinthians 11:24–25."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical witness for wording, context or verse boundaries."
+
+[[sources]]
+id = "clementine-hebrews"
+binding_index = 15
+binding_sha256 = "eea705901e76557f8dfbc1135d9019035479ff8ab3069baa70c98198d5b259ba"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-65-hebrews-86bab25c"
+source_fingerprint = "sha256:93020342c4fcb4cf5048061e4033bdf9d92049dc7b3ccfc354c3f892cf14e9bf"
+locus = "V. Hebrews 9:11–15."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical witness for wording, context or verse boundaries."
+
+[[sources]]
+id = "augustine-psalm-17"
+binding_index = 16
+binding_sha256 = "6daac5b81245a6271e77687050f2c042adaa00b3ea2190d2630da80d2cc0db15"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "Augustine, Expositions, NPNF I.8, XVIII §§48–49, lines 5917–5925."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Passion and exaltation of Christ."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.psalm-17-coxe-48", "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.psalm-17-coxe-49"]
+
+[[sources]]
+id = "augustine-psalm-42"
+binding_index = 16
+binding_sha256 = "6daac5b81245a6271e77687050f2c042adaa00b3ea2190d2630da80d2cc0db15"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "Augustine, Expositions, NPNF I.8, XLIII §§2–4, lines 14562–14635."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The appeal for discernment and the light and truth of Christ."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-42-coxe-2", "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-42-coxe-3", "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-42-coxe-4"]
+
+[[sources]]
+id = "augustine-psalm-110"
+binding_index = 16
+binding_sha256 = "6daac5b81245a6271e77687050f2c042adaa00b3ea2190d2630da80d2cc0db15"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "Augustine, Expositions, NPNF I.8, CXI §§1–2, lines 55146–55182."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Praise and confession in the assembly."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-wilkins-coxe.psalm-110-coxe-1", "passage.augustine.enarrationes-in-psalmos.1888-wilkins-coxe.psalm-110-coxe-2"]
+
+[[sources]]
+id = "augustine-psalm-118"
+binding_index = 16
+binding_sha256 = "6daac5b81245a6271e77687050f2c042adaa00b3ea2190d2630da80d2cc0db15"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "Augustine, Expositions, NPNF I.8, CXIX §§15–16, 106, lines 56996–57014 and 58612–58631."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The gift of life precedes obedience, and the oath to keep the law meets persecution."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-wilkins-coxe.psalm-118-coxe-15", "passage.augustine.enarrationes-in-psalmos.1888-wilkins-coxe.psalm-118-coxe-16", "passage.augustine.enarrationes-in-psalmos.1888-wilkins-coxe.psalm-118-coxe-106"]
+
+[[sources]]
+id = "augustine-psalm-128"
+binding_index = 16
+binding_sha256 = "6daac5b81245a6271e77687050f2c042adaa00b3ea2190d2630da80d2cc0db15"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "Augustine, Expositions, NPNF I.8, CXXIX §§2, 7, lines 61974–61989 and 62053–62073."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Church from Abel and the necks of those who excuse their sin."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-128-coxe-2", "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-128-coxe-7"]
+
+[[sources]]
+id = "augustine-psalm-142"
+binding_index = 16
+binding_sha256 = "6daac5b81245a6271e77687050f2c042adaa00b3ea2190d2630da80d2cc0db15"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "Augustine, Expositions, NPNF I.8, CXLIII §§11–12, lines 66069–66103."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Flight to God and learning to do his will."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-142-coxe-11", "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-142-coxe-12"]
+
+[[sources]]
+id = "bellarmine-psalm-17"
+binding_index = 17
+binding_sha256 = "ace4f0e0531304243f67b4daaf58988e2a6cc2a9ed2dc0765c7482d23955ab41"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "O’Sullivan’s abridgment, Psalm 17, explanation 47–48."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Saul and Absalom supply the examples of rescue. The explanations follow the English verse count here."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-17-explanation-47", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-17-explanation-48"]
+
+[[sources]]
+id = "bellarmine-psalm-42"
+binding_index = 17
+binding_sha256 = "ace4f0e0531304243f67b4daaf58988e2a6cc2a9ed2dc0765c7482d23955ab41"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "O’Sullivan’s abridgment, Psalm 42, explanation 1–3."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Bellarmine distinguishes temporal aid from the heavenly goal."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-42-explanation-3", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-42-explanation-1", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-42-explanation-2"]
+
+[[sources]]
+id = "bellarmine-psalm-110"
+binding_index = 17
+binding_sha256 = "ace4f0e0531304243f67b4daaf58988e2a6cc2a9ed2dc0765c7482d23955ab41"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "O’Sullivan’s abridgment, Psalm 110, explanation 1."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The whole heart in praise."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-110-explanation-1"]
+
+[[sources]]
+id = "bellarmine-psalm-118"
+binding_index = 17
+binding_sha256 = "ace4f0e0531304243f67b4daaf58988e2a6cc2a9ed2dc0765c7482d23955ab41"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "O’Sullivan’s abridgment, Psalm 118, explanation 107."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The promise of final life."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-118-explanation-107"]
+
+[[sources]]
+id = "bellarmine-psalm-128"
+binding_index = 17
+binding_sha256 = "ace4f0e0531304243f67b4daaf58988e2a6cc2a9ed2dc0765c7482d23955ab41"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "O’Sullivan’s abridgment, Psalm 128, explanation 1–5."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Persecution of Israel and the Church and the judgment of hardened sinners."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-128-explanation-1", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-128-explanation-2", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-128-explanation-3", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-128-explanation-4-5"]
+
+[[sources]]
+id = "bellarmine-psalm-142"
+binding_index = 17
+binding_sha256 = "ace4f0e0531304243f67b4daaf58988e2a6cc2a9ed2dc0765c7482d23955ab41"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "O’Sullivan’s abridgment, Psalm 142, explanation 9–11."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Temptation and the need for instruction in action."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-142-verses-9-11"]
+
+[[sources]]
+id = "bellarmine-118-17-uncorrected"
+binding_index = 17
+binding_sha256 = "ace4f0e0531304243f67b4daaf58988e2a6cc2a9ed2dc0765c7482d23955ab41"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "O’Sullivan, Psalm 118, explanation 17, line 4161 of the historical text."
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "The printed reading preserved in the corrected selection transposes two words here. Use its verified paragraph instead."
+scripture_extents = [{ token = "Ps", first_chapter = 118, first_verse = 17, last_chapter = 118, last_verse = 17 }]
+missing_criteria = ["Agreement with the corrected reading “if even” at Duffy p. 380."]
+
+[[sources]]
+id = "theodoret-psalms"
+binding_index = 18
+binding_sha256 = "420a51e10d7503cfa06d489fcac985a86167018c1c065f34fb57760410bf47bb"
+source_id = "artifact.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.complete-normalized-41352a32"
+source_fingerprint = "sha256:92b485f295f1c1f4a2606408d2d2e6cdc73ddc95744b374a6f04d5c75694c3cc"
+locus = "Theodoret, Interpretatio in Psalmos, Greek PG 80, 17:48–49, 118:107, 142:10, lines 179, 1595, 1845."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "These Greek units contain the appeals for deliverance, life and help in doing God’s will. Only the identified lines supply context here."
+passage_ids = ["passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.psalm-17-vv-37-51", "passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.psalm-118-14-nun", "passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.psalm-142"]
+
+[[sources]]
+id = "innes-tractate-42"
+binding_index = 19
+binding_sha256 = "6c037e9583d1a19e8f8660d3bb980f6cc65eaad5faef7df036549707c31f824b"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-7.ccel-web-2026-09-17.ccel-text-266502c9"
+source_fingerprint = "sha256:10294711891b3ca7163bf578e02d0a027dbd110257bdaf2fb0b89b65ffe858de"
+locus = "Tractate XLII §§14–15, Innes, NPNF I.7 lines 19083–19134."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Augustine distinguishes the source of a lie from truth and human nature from the evil of sin."
+passage_ids = ["passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.42.14", "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.42.15"]
+
+[[sources]]
+id = "innes-tractate-43"
+binding_index = 19
+binding_sha256 = "6c037e9583d1a19e8f8660d3bb980f6cc65eaad5faef7df036549707c31f824b"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-7.ccel-web-2026-09-17.ccel-text-266502c9"
+source_fingerprint = "sha256:10294711891b3ca7163bf578e02d0a027dbd110257bdaf2fb0b89b65ffe858de"
+locus = "Tractate XLIII §§1–18, Innes, NPNF I.7 lines 19196–19554 and notes."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The complete sequence follows the insult, judgment, promise of life, Abraham’s joy and the attempted stoning."
+passage_ids = ["passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.43.1-2", "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.43.3", "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.43.4-9", "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.43.10-13", "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.43.14-15", "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.43.16", "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.43.17-18"]
+
+[[sources]]
+id = "augustine-latin-43"
+binding_index = 20
+binding_sha256 = "480a034bcf6083d8832b6ab88c9c80472d4f036be5f255e4831683a1db35b433"
+source_id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.complete-normalized-7305191e"
+source_fingerprint = "sha256:e9fa51e69d508ddf56c998e057b5bd066f03e9e6a36ff8e0221db5ffb457971d"
+locus = "Augustine, In Iohannis evangelium 43.9, PL 35 Latin, line 617. Psalm 42:1 in explanation of John 8:50."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The checked Latin paragraph interprets the prayer for judgment in Psalm 42 while explaining the Father’s judgment."
+passage_ids = ["passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-043"]
+
+[[sources]]
+id = "augustine-machine-43"
+binding_index = 21
+binding_sha256 = "94e8d7c8594f0b334c4173a0928763173788980e2f8d20a016af1f760fedc8c5"
+source_id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-claude.complete-normalized-51f21d5d"
+source_fingerprint = "sha256:bf0e90d8afcbc63e039728ed71c1fd7f4e800d5f106e7bff8b55f85cff24a801"
+locus = "Sophia Scriptura machine English, incidental parallel lookup at Tractate 43.9–10, lines 617–618. Excluded as evidence."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The registered unit identifies the machine translation encountered in the parallel search. It supplies no evidence for the study."
+passage_ids = ["passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-claude.tractate-043"]
+
+[[sources]]
+id = "chrysostom-john-55"
+binding_index = 22
+binding_sha256 = "bae7c60b53abbab8fe0779e32f325886c62c1d1892c5e43e8aae676aa26f4320"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-14.ccel-web-2026-12-03.ccel-text-e26f55f8"
+source_fingerprint = "sha256:3b305996f48b80c1fd796b6606f16b1b244871a5d0795c46f5e839719ef8786e"
+locus = "Chrysostom, Homilies on John LV.1–2, NPNF I.14, John 8:48–59."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The homily runs from the insult to the stones, including the comparison with the Samaritan woman. The English figure at v. 57 has its own editorial note."
+passage_ids = ["passage.john-chrysostom.homilies-on-john.ccel-web-2026-12-03.55.abraham"]
+
+[[sources]]
+id = "chrysostom-corinthians-27"
+binding_index = 23
+binding_sha256 = "24af3a31725c33e3cf41c5e63f4904589445eeecdd061366a9c26b75126257cb"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-12.ccel-web-2026-09-28.ccel-text-10a3454d"
+source_fingerprint = "sha256:c72d9f88324042269c8b3ece8011d4a9732317bb6ce9105acd5d3690f1794509"
+locus = "Chrysostom, Homilies on First Corinthians XXVII.5 and the opening of §6, NPNF I.12, lines 14222–14324. He treats 11:23–26 in the argument from 11:17 ff."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Section 5 and the opening of section 6 through v. 26 explain the common table and the command to remember."
+passage_ids = ["passage.john-chrysostom.homilies-on-first-corinthians.ccel-web-2026-09-28.27.5", "passage.john-chrysostom.homilies-on-first-corinthians.ccel-web-2026-09-28.27.6"]
+
+[[sources]]
+id = "chrysostom-hebrews-15-16"
+binding_index = 24
+binding_sha256 = "97c8543001f958e83887dc60e5c153b1b2a36deb24327a08614fa87b2e513737"
+source_id = "artifact.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.complete-discourses-e39141b2"
+source_fingerprint = "sha256:a64c30d93aeeadf2ca43a9bb2e503e33777ddcb7f06f20a569c2ade075e627c9"
+locus = "Chrysostom, Homilies on Hebrews XV.2 and XVI.1, Greek PG 63, lines 16–17, Heb 9:11–17."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The two Greek homilies cover the transition from purification to the mediator’s death. Only XV.2 and XVI.1 were used."
+passage_ids = ["passage.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.homily-15", "passage.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.homily-16"]
+
+[[sources]]
+id = "aquinas-john-8"
+binding_index = 25
+binding_sha256 = "cdc04c06d7a9a8b576874d6f471f7c2437ce5bdcf8b667fa0cf689377ba60098"
+source_id = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-27-corpus-thomisticum.chapters-7-11-dcc9a13a"
+source_fingerprint = "sha256:7b5b6f9f1453131e99da7e9b398ba8542e9acf2826f42d82f0cfd9ac3ee6e53b"
+locus = "Aquinas, Super Ioannem 8 lect. 8 [87478], John 8:56, 58. Abraham saw Christ’s day by faith. His joy led him to desire the second vision, seeing Christ openly."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The eighth lecture follows the promise about death through the departure from the temple. The registered Corpus Thomisticum response is restricted."
+scripture_extents = [{ token = "John", first_chapter = 8, first_verse = 51, last_chapter = 8, last_verse = 59 }]
+missing_criteria = ["Establish permission for this electronic text or collate this unit in a redistributable edition."]
+
+[[sources]]
+id = "aquinas-hebrews-9"
+binding_index = 26
+binding_sha256 = "587607d8e6aee9e1f90ca2df5b45ef93d084c818623d72b0fdde56d765ea9c78"
+source_id = "artifact.thomas-aquinas.super-hebraeos.latin-corpusthomisticum-web-capita-7-10-2026-08-21.che07-html-bb2f5c97"
+source_fingerprint = "sha256:c1eeb0455846cc22330e632bb2f3a7ce875bd69fce46dd9e42c602bede8723ae"
+locus = "Aquinas, Super Hebraeos 9 lect. 3, [87959], Heb 9:11–14. The opening of lect. 4 [87960] marks the start of v. 15."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Lecture 3 treats the sanctuary, blood, conscience and service. Lecture 4 begins with the mediator in v. 15. The registered Corpus Thomisticum response is restricted."
+scripture_extents = [{ token = "Heb", first_chapter = 9, first_verse = 11, last_chapter = 9, last_verse = 14 }]
+missing_criteria = ["Establish permission for this electronic text or collate this unit in a redistributable edition."]
+
+[[sources]]
+id = "aquinas-corinthians-11"
+binding_index = 27
+binding_sha256 = "56465d0433b6cb2491037d91783a88e728bf8ba69aeaa74ed4fbd7d40afc3ae6"
+source_id = "artifact.thomas-aquinas.super-i-ad-corinthios.latin-corpusthomisticum-web-2026-07-26.c1r-html-69b559c1"
+source_fingerprint = "sha256:dbc0c182154f6441760679b93d20c55ed446e44e2b6c40d1ad1f6473d49fee29"
+locus = "Aquinas, Super I ad Corinthios 11, [87607], 11:25 and Heb 9:12,15."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The lecture on the cup uses Hebrews to illuminate the two meanings of testament. The registered Corpus Thomisticum response is restricted."
+scripture_extents = [{ token = "1Cor", first_chapter = 11, first_verse = 25, last_chapter = 11, last_verse = 25 }]
+missing_criteria = ["Establish permission for this electronic text or collate this unit in a redistributable edition."]
+
+[[sources]]
+id = "aquinas-cross"
+binding_index = 28
+binding_sha256 = "ebbf8c1a3dee24bfff46ad722eb125c434a153c50d7bbce352faffb71660b66e"
+source_id = "artifact.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.pg19950-body-4597132e"
+source_fingerprint = "sha256:44bb2918bacdd01a424eae980d78ad285fcea31c85426a00800aafd120952178"
+locus = "Aquinas, Summa theologiae III q. 46 a. 4, corpus, second reason. English Dominicans, lines 23080–23104. Cross analogue."
+relationship = "analogue"
+disposition = "admitted"
+reason = "Thomas reads the psalm in light of Adam’s taking and Christ’s restitution. The application to the Preface is analogical."
+passage_ids = ["passage.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.iii-46-4-second-reason"]
+
+[[sources]]
+id = "schuster-benziger"
+binding_index = 29
+binding_sha256 = "257474623a0367c542e9149d81486af0cac2f3f6aa5f937edaa2565dafc251f1"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-benziger-volume-2-english.isidore-machine-text-4f45cab9"
+source_fingerprint = "sha256:78ae492cc7d2542c62db179f3a6a41cc6e8cf66a5c7ccc7aa383fe65f77d157f"
+locus = "Schuster, The Sacramentary II, Benziger machine text, Passion Sunday, lines 9385–9566. Locator only."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The machine text locates the heading only. The London impression controls the reading."
+
+[[sources]]
+id = "schuster-introit"
+binding_index = 30
+binding_sha256 = "b19014aa309ab082b4f41d7fae1077269322f54264bad190da135cddfdfa1b14"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-burns-oates-washbourne-volume-2-english.ia-volume-2-pdf-c17c9a9e"
+source_fingerprint = "sha256:91ceb4b79ca4ad1c0e9f9dad0087c95332ea35c744d803b9487119a078b765e2"
+locus = "The Sacramentary II, Passion Sunday, London printing, p. 146, Introit."
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Christ appeals to his Father as his enemies plot his death (v. 1). The Father will vindicate him at the resurrection, when the light and truth of v. 3 will be revealed. The London scan supplies page images. The separate Benziger OCR cannot control this wording."
+scripture_extents = [{ token = "Ps", first_chapter = 42, first_verse = 1, last_chapter = 42, last_verse = 1 }, { token = "Ps", first_chapter = 42, first_verse = 3, last_chapter = 42, last_verse = 3 }]
+missing_criteria = ["Reconcile the work’s language list with the London title page (PDF 9), which credits Arthur Levelis-Marke with translating from Italian.", "Verify a line-addressed transcription against the London printing."]
+
+[[sources]]
+id = "schuster-lesson"
+binding_index = 30
+binding_sha256 = "b19014aa309ab082b4f41d7fae1077269322f54264bad190da135cddfdfa1b14"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-burns-oates-washbourne-volume-2-english.ia-volume-2-pdf-c17c9a9e"
+source_fingerprint = "sha256:91ceb4b79ca4ad1c0e9f9dad0087c95332ea35c744d803b9487119a078b765e2"
+locus = "The Sacramentary II, Passion Sunday, London printing, pp. 146–147, Lesson."
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The annual entrance and the single sacrifice. The London scan supplies page images. The separate Benziger OCR cannot control this wording."
+scripture_extents = [{ token = "Heb", first_chapter = 9, first_verse = 11, last_chapter = 9, last_verse = 15 }]
+missing_criteria = ["Reconcile the work’s language list with the London title page (PDF 9), which credits Arthur Levelis-Marke with translating from Italian.", "Verify a line-addressed transcription against the London printing."]
+
+[[sources]]
+id = "schuster-gradual"
+binding_index = 30
+binding_sha256 = "b19014aa309ab082b4f41d7fae1077269322f54264bad190da135cddfdfa1b14"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-burns-oates-washbourne-volume-2-english.ia-volume-2-pdf-c17c9a9e"
+source_fingerprint = "sha256:91ceb4b79ca4ad1c0e9f9dad0087c95332ea35c744d803b9487119a078b765e2"
+locus = "The Sacramentary II, Passion Sunday, London printing, p. 147, Gradual."
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The prayer for rescue and the hope of resurrection. The London scan supplies page images. The separate Benziger OCR cannot control this wording."
+scripture_extents = [{ token = "Ps", first_chapter = 142, first_verse = 9, last_chapter = 142, last_verse = 9 }, { token = "Ps", first_chapter = 17, first_verse = 48, last_chapter = 17, last_verse = 49 }]
+missing_criteria = ["Reconcile the work’s language list with the London title page (PDF 9), which credits Arthur Levelis-Marke with translating from Italian.", "Verify a line-addressed transcription against the London printing."]
+
+[[sources]]
+id = "schuster-tract"
+binding_index = 30
+binding_sha256 = "b19014aa309ab082b4f41d7fae1077269322f54264bad190da135cddfdfa1b14"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-burns-oates-washbourne-volume-2-english.ia-volume-2-pdf-c17c9a9e"
+source_fingerprint = "sha256:91ceb4b79ca4ad1c0e9f9dad0087c95332ea35c744d803b9487119a078b765e2"
+locus = "The Sacramentary II, Passion Sunday, London printing, p. 147, Tract."
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Schuster connects the blows on the back with the scourging. The London scan supplies page images. The separate Benziger OCR cannot control this wording."
+scripture_extents = [{ token = "Ps", first_chapter = 128, first_verse = 1, last_chapter = 128, last_verse = 4 }]
+missing_criteria = ["Reconcile the work’s language list with the London title page (PDF 9), which credits Arthur Levelis-Marke with translating from Italian.", "Verify a line-addressed transcription against the London printing."]
+
+[[sources]]
+id = "schuster-gospel"
+binding_index = 30
+binding_sha256 = "b19014aa309ab082b4f41d7fae1077269322f54264bad190da135cddfdfa1b14"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-burns-oates-washbourne-volume-2-english.ia-volume-2-pdf-c17c9a9e"
+source_fingerprint = "sha256:91ceb4b79ca4ad1c0e9f9dad0087c95332ea35c744d803b9487119a078b765e2"
+locus = "The Sacramentary II, Passion Sunday, London printing, p. 147, Gospel."
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "He treats the challenge concerning sin, the refusal to hear and the accusation of possession. The London scan supplies page images. The separate Benziger OCR cannot control this wording."
+scripture_extents = [{ token = "John", first_chapter = 8, first_verse = 46, last_chapter = 8, last_verse = 48 }]
+missing_criteria = ["Reconcile the work’s language list with the London title page (PDF 9), which credits Arthur Levelis-Marke with translating from Italian.", "Verify a line-addressed transcription against the London printing."]
+
+[[sources]]
+id = "schuster-offertory"
+binding_index = 30
+binding_sha256 = "b19014aa309ab082b4f41d7fae1077269322f54264bad190da135cddfdfa1b14"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-burns-oates-washbourne-volume-2-english.ia-volume-2-pdf-c17c9a9e"
+source_fingerprint = "sha256:91ceb4b79ca4ad1c0e9f9dad0087c95332ea35c744d803b9487119a078b765e2"
+locus = "The Sacramentary II, Passion Sunday, London printing, p. 147, Offertory."
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "He reads the repeated plea for life in light of the Resurrection. He names only Psalm 118. The London scan supplies page images. The separate Benziger OCR cannot control this wording."
+scripture_extents = [{ token = "Ps", first_chapter = 118, first_verse = 17, last_chapter = 118, last_verse = 17 }, { token = "Ps", first_chapter = 118, first_verse = 107, last_chapter = 118, last_verse = 107 }]
+missing_criteria = ["Reconcile the work’s language list with the London title page (PDF 9), which credits Arthur Levelis-Marke with translating from Italian.", "Verify a line-addressed transcription against the London printing."]
+
+[[sources]]
+id = "schuster-secret"
+binding_index = 30
+binding_sha256 = "b19014aa309ab082b4f41d7fae1077269322f54264bad190da135cddfdfa1b14"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-burns-oates-washbourne-volume-2-english.ia-volume-2-pdf-c17c9a9e"
+source_fingerprint = "sha256:91ceb4b79ca4ad1c0e9f9dad0087c95332ea35c744d803b9487119a078b765e2"
+locus = "The Sacramentary II, Passion Sunday, London printing, pp. 147–148, Secret."
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "He explains slavery to sin in connection with the bonds named in the prayer. The London scan supplies page images. The separate Benziger OCR cannot control this wording."
+scripture_extents = [{ token = "John", first_chapter = 8, first_verse = 34, last_chapter = 8, last_verse = 34 }]
+missing_criteria = ["Reconcile the work’s language list with the London title page (PDF 9), which credits Arthur Levelis-Marke with translating from Italian.", "Verify a line-addressed transcription against the London printing."]
+
+[[sources]]
+id = "schuster-communion"
+binding_index = 30
+binding_sha256 = "b19014aa309ab082b4f41d7fae1077269322f54264bad190da135cddfdfa1b14"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-burns-oates-washbourne-volume-2-english.ia-volume-2-pdf-c17c9a9e"
+source_fingerprint = "sha256:91ceb4b79ca4ad1c0e9f9dad0087c95332ea35c744d803b9487119a078b765e2"
+locus = "The Sacramentary II, Passion Sunday, London printing, p. 148, Communion."
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The adapted Pauline words commemorate the Passion. The London scan supplies page images. The separate Benziger OCR cannot control this wording."
+scripture_extents = [{ token = "1Cor", first_chapter = 11, first_verse = 24, last_chapter = 11, last_verse = 25 }]
+missing_criteria = ["Reconcile the work’s language list with the London title page (PDF 9), which credits Arthur Levelis-Marke with translating from Italian.", "Verify a line-addressed transcription against the London printing."]
+
+[[sources]]
+id = "schuster-station-prayers"
+binding_index = 30
+binding_sha256 = "b19014aa309ab082b4f41d7fae1077269322f54264bad190da135cddfdfa1b14"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-burns-oates-washbourne-volume-2-english.ia-volume-2-pdf-c17c9a9e"
+source_fingerprint = "sha256:91ceb4b79ca4ad1c0e9f9dad0087c95332ea35c744d803b9487119a078b765e2"
+locus = "The Sacramentary II, London title page (PDF 9) and Passion Sunday, pp. 145–146 and 148."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The title page identifies the translation. The station, preparatory omissions, Collect and Postcommunion concern ritual usage and the prayers themselves."
+
+[[sources]]
+id = "haydock-chronology"
+binding_index = 31
+binding_sha256 = "9e1130fb1c8993df9e02a1e24869915a995c3b1649ec03874ec6cbcc385352bd"
+source_id = "artifact.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.ia-facsimile-pdf-9d2dd602"
+source_fingerprint = "sha256:0f81f5f8d2eae9368c5d657c2cb700344530e21f00fa20daf13f882870824158"
+locus = "Haydock, Catalogue PDF 20, 2 Kings 15–18 PDF 430–434, Psalm 70 PDF 776, Hebrews PDF 1667 and chronological index PDF 1748."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Chronological annotations, signatures and editorial book introductions serve as evidence for received dates."
+
+[[sources]]
+id = "haydock-118"
+binding_index = 31
+binding_sha256 = "9e1130fb1c8993df9e02a1e24869915a995c3b1649ec03874ec6cbcc385352bd"
+source_id = "artifact.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.ia-facsimile-pdf-9d2dd602"
+source_fingerprint = "sha256:0f81f5f8d2eae9368c5d657c2cb700344530e21f00fa20daf13f882870824158"
+locus = "Haydock, Psalm 118, introduction and note on verse 17, p. 781, PDF 817."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The opening note and the note on v. 17 report attribution and textual alternatives. The modern reprint has unresolved rights."
+scripture_extents = [{ token = "Ps", first_chapter = 118, first_verse = 17, last_chapter = 118, last_verse = 17 }]
+missing_criteria = ["Identify the precise note attribution and verify its wording in a redistributable historical printing."]
+
+[[sources]]
+id = "lapide-chronology"
+binding_index = 32
+binding_sha256 = "74edaed905963d06a6aacc225afcbcf1551763efd9fccc5e8459c1298950bf98"
+source_id = "artifact.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.internet-archive-google-facsimile-pdf-6a83dd45"
+source_fingerprint = "sha256:947388310c5a62410270b80fc1102de375fe0c8b073b12f715e79f263c28375a"
+locus = "Lapide, Antwerp 1614, Argumentum in Epistolas S. Pauli, p. 15 right, PDF 31, seventh note, third and fourteenth letters."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The introductory list dates the letters, without expounding their verses."
+
+[[sources]]
+id = "usccb-psalms"
+binding_index = 33
+binding_sha256 = "bc0e984d8d46022ec35e9563e0ba8b33121704d68c74cc8f1f5c4b089727bdf7"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-26-usccb-web.psalms-introduction-0940c05d"
+source_fingerprint = "sha256:ee0711679d41516ab4a66bf24ddba50fb3cf65dd7a519b0ee48363efc33ffb7e"
+locus = "USCCB, Psalms introduction, line 916. Broad limit on composition."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Used for historical chronology, attribution or setting in the orientation table."
+
+[[sources]]
+id = "usccb-john"
+binding_index = 34
+binding_sha256 = "3fc9308f23f5f2f5a18d5a89505fbb36756d2fe9f90c69ea589d8a9297206485"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-27-usccb-web.john-introduction-html-05da16d9"
+source_fingerprint = "sha256:1d350b50ef35ccf4ea4e3a6ed718a5840ea0414d483e1340b38fa0e875b92d23"
+locus = "USCCB, John introduction, line 679. Final editing and alternative locations."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Used for historical chronology, attribution or setting in the orientation table."
+
+[[sources]]
+id = "ce-john"
+binding_index = 35
+binding_sha256 = "6e528f4026fd16d7be709dbfa3db36dc919005d83999c1537fad2ab8d7fafbf7"
+source_id = "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08438a-7620a92c-article-text"
+source_fingerprint = "sha256:2d7748398f07ac0668c1cedf99f2140fdcbbeee432e46056d379c5b1e6d4dcfb"
+locus = "Catholic Encyclopedia, 08438a, line 95. John."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Used for historical chronology, attribution or setting in the orientation table."
+
+[[sources]]
+id = "ce-cyrus"
+binding_index = 36
+binding_sha256 = "dd999fda9299de520f12f0882ef97e6c46de295df957d97c62076d49004eb9ef"
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03315a-9cb437e2-article-text"
+source_fingerprint = "sha256:3254b80370b68a4603c9cb337e17cd9c051ebbe56f5de893a18193d614dafc83"
+locus = "Catholic Encyclopedia, 03315a, line 45. Cyrus and the edict."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Used for historical chronology, attribution or setting in the orientation table."
+
+[[sources]]
+id = "ce-isaias"
+binding_index = 37
+binding_sha256 = "461c18daf78ba63bc2d583e04d0592e58c0ec867d80fba5b29821ff7594386f3"
+source_id = "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08179b-d4ee13fd-article-text"
+source_fingerprint = "sha256:f4d698ee3bc68e9257a7106cb2a663c8b5a4d2c78d05e3b3ad9cc535e938c5c8"
+locus = "Catholic Encyclopedia, 08179b, lines 9, 11, 25. Isaias and Ozias."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Used for historical chronology, attribution or setting in the orientation table."
+
+[[sources]]
+id = "challoner-matthew"
+binding_index = 38
+binding_sha256 = "ca6aa7b3f0b69dc55fe2ef6f641140d0052093176cd6de0705fca027b1f1e6ee"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-47-matthew-dd0ba183"
+source_fingerprint = "sha256:ed47ecb092ecb6256fb84450e8ad39d0debf2efe6c65442199a76a7fb1a8b98b"
+locus = "D. Matthew 2:1, Bethlehem as the Christian referent."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Geographic identification from the biblical text."
+
+[[sources]]
+id = "ce-david"
+binding_index = 39
+binding_sha256 = "a4ffc0087186fd19c8bb5e080f1cf0e66838f002e544444be7ab5be24f1d7939"
+source_id = "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3-article-text"
+source_fingerprint = "sha256:f6d97140146a6cb3adcbb583db08c82f18a5f42f59b85e884f8feabb8380640d"
+locus = "Catholic Encyclopedia, 04642b, line 3. Reign of David."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Used for historical chronology, attribution or setting in the orientation table."
+
+[[sources]]
+id = "ce-psalms"
+binding_index = 40
+binding_sha256 = "3b12f355e725f9d28cd6d85cff529f89f7fcc847eb2535ce94caa1587fd9301e"
+source_id = "artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25-article-text"
+source_fingerprint = "sha256:fb390d86dc25dc07c596f9fc077086505507490f09a054b5a5c25ff17ab4c7f7"
+locus = "Catholic Encyclopedia, 12533a, lines 80, 176, 303. Davidic titles, Korahites and Messianic reading."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Used for historical chronology, attribution or setting in the orientation table."
+
+[[sources]]
+id = "ce-corinthians"
+binding_index = 41
+binding_sha256 = "dd68440e5642860790fe0fa2c1a069c26da72ace24deb7cde31627bf44d127cc"
+source_id = "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04364a-2b6b401d-article-text"
+source_fingerprint = "sha256:2c5a67a9de90b5b450ea940a7cb51ea9be20294327949032898093fe32b1f20c"
+locus = "Catholic Encyclopedia, 04364a, line 23. First Corinthians."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Used for historical chronology, attribution or setting in the orientation table."
+
+[[sources]]
+id = "ce-chronology"
+binding_index = 42
+binding_sha256 = "17c69adf616d7e22bfcbe02076a08f69a8020ea8dd688303b1a227f019334988"
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03731a-f5f96f04-article-text"
+source_fingerprint = "sha256:f8dd64daaeb2a33bcb9843f89a3b9572d7dda801f56a3c8092c534c536cc7eed"
+locus = "Catholic Encyclopedia, 03731a, lines 179, 191. First return and Nativity estimate."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Used for historical chronology, attribution or setting in the orientation table."
+
+[[sources]]
+id = "ce-writings"
+binding_index = 43
+binding_sha256 = "066d9654c20a0f1310c2d916f4c98cf50a8ecdf7821ee671974ba0a57ef6042e"
+source_id = "artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c-article-text"
+source_fingerprint = "sha256:0a5a9e3b92db7d3a9953343ff8b1a04ec7baa2a01adbf31eadc28dc4e8f410d4"
+locus = "Catholic Encyclopedia, 14530a, line 35. Johannine writings."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Used for historical chronology, attribution or setting in the orientation table."
+
+[[sources]]
+id = "ce-paul"
+binding_index = 44
+binding_sha256 = "117c950951560c44d50e4f346ec635bd016c51b773ccbc51000b46bc8e9633ac"
+source_id = "artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8-article-text"
+source_fingerprint = "sha256:83263e9b6b864dbc2776538285f276ac7740d8e39098d077148ce421ca998f4f"
+locus = "Catholic Encyclopedia, 11567b, line 45. Pauline chronology."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Used for historical chronology, attribution or setting in the orientation table."
+
+[[sources]]
+id = "ce-hebrews"
+binding_index = 45
+binding_sha256 = "e0c74be5d503722a2bdb06a5cb7c97598d02ab06361ae1924c81142630f3de08"
+source_id = "artifact.catholic-encyclopedia.volume-7.new-york-1910.newadvent-07181a-f2f73f92-article-text"
+source_fingerprint = "sha256:3c799246c27ddc499bf9ee4cc1c64086da761164f1c8776e9e5f3be5a6d47216"
+locus = "Catholic Encyclopedia, 07181a, lines 71–73. Hebrews."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Used for historical chronology, attribution or setting in the orientation table."
+
+[[sources]]
+id = "ce-nativity"
+binding_index = 46
+binding_sha256 = "1835ef2ffff74143a79f6bbff773c4f0807a009d3cde38d1295d819e51f4a6ba"
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03738a-5eb03e5b-article-text"
+source_fingerprint = "sha256:f05c8e31ca06decdffb3ed7f5260eb25a1908d50ba9984368d7937e7044f6edf"
+locus = "Catholic Encyclopedia, 03738a, line 33. Alternative Nativity calculation."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Used for historical chronology, attribution or setting in the orientation table."
+
+[[sources]]
+id = "missale-orations"
+binding_index = 47
+binding_sha256 = "b018ce88e1aa46efd78fd19d177c9e1ec6236ccbf58c06d481dd1ea5e028485b"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-passion-sunday-orations"
+source_fingerprint = "sha256:c45bd27e24ac5d3bfed499cac0803d1d4bf49c83e987d97d6808ce97b8d1d3f9"
+locus = "M. Registered prayer loci at nos. 754, 760 and 762. Checked on the pages of 648fdb8f."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Printed locations of the Collect, Secret and Postcommunion."
+
+[[sources]]
+id = "bellarmine-118-17"
+binding_index = 48
+binding_sha256 = "1d0b78e38388cc1543ab51c41d631221271a38f91986761e24f9a9246c4efc12"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.checked-psalms-87737858"
+source_fingerprint = "sha256:914151570a2b0e81e25ebd91abfb7b47d2b680747565cdd04ca521f084d736dd"
+locus = "Bellarmine, O’Sullivan’s abridgment, Psalm 118, explanation 17. Corrected selection line 187 compared with the uncorrected line 4161."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The corrected paragraph gives spiritual death as the obstacle to keeping the commandments."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-118-explanation-17"]
+
+[[sources]]
+id = "challoner-genesis"
+binding_index = 49
+binding_sha256 = "a4e62718c04d6cd016fcb68c17fd0cd0471ed91655e6b15da20e808c5c880b31"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-01-genesis-4f9a0975"
+source_fingerprint = "sha256:aba8e34331af3fc19e272bdef11140f842ca4e75fb2d097f1c8211b637d4fe94"
+locus = "D. Genesis 3:6 and 24:2–4. The forbidden fruit in Thomas and the oath in Augustine."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Checked the fruit and the oath as references in the commentary."
+
+[[sources]]
+id = "challoner-deuteronomy"
+binding_index = 50
+binding_sha256 = "237c89feaea4367e9909cdbd2ad1e3e263e86ad6054772220b75923c8ce937ad"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-05-deuteronomy-c99711de"
+source_fingerprint = "sha256:0d26c51a579102bfca198ef65eb9bdf23f21f93834ddb3582b391fb0eacb8c98"
+locus = "D. Deuteronomy 13:3. Augustine distinguishes testing from deception."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The wording of the trial supplies the comparison with James."
