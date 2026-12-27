@@ -49,11 +49,11 @@ provider = "gpt"
 run_id = "c6286bdee089138e"
 workflow = "proper-study"
 workflow_version = 26
-stage = "study-review"
+stage = "synthesis-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
-accepted_count = 0
+accepted_count = 1
 advisory_count = 3
 observation_count = 0
 
@@ -80,6 +80,27 @@ standing = 0
 accepted_count = 0
 advisory_count = 3
 observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "PASS"
+run_id = "c6286bdee089138e"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 1
+advisory_count = 0
+observation_count = 0
+
+[[accepted]]
+stage = "synthesis-review"
+id = "SYN-001"
+severity = "accepted"
+location = "sections/synthesis-04-themes.tex:8, compared with sections/20-treatment.tex:9"
+problem = "The concise version adds that Bellarmine credits Augustine for the two kinds of fear. The expansive study explains the same distinction under Bellarmine alone. The credit comes from O’Sullivan’s Bellarmine on Psalm 26:8–9, line 941, and the cited condensed Augustine on Psalm 27 §§8–9 does not spell it out."
+required_result = "For strict verbal alignment with the expansive study, introduce the example with ‘St. Robert Bellarmine distinguishes two kinds of fear.’"
+accepted_because = "The sentence accurately reports what Bellarmine says in the very passage the expansive study uses. It marks the attribution as indirect and adds no independent appeal to Augustine. Removing the credit would trade a true, more precise attribution for a less informative one."
 
 [[advisories]]
 stage = "study-review"

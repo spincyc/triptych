@@ -39,3 +39,33 @@ passed. Its 14 appointed headings agree with the ordered keys. Author
 probe Markdown SHA-256
 `8797734edc4dc2ce3d01b58db6f672b55b8418038f9446c7eaef6859aa72fdbf`.
 No print export, independent study review or web inspection at this stage.
+
+## Concise study · 27 December 2026 · derive-synthesis 0
+
+The two thematic pages contain 716 words and the developed comparison
+2,659, for 3,375 substantive words by whitespace count excluding headings,
+footnotes, presentation commands, opening tables, generated chronology
+and apparatus. The six synthesis components already declared in the common
+manifest match the generated entrypoint. The accepted study is unchanged.
+
+In the author reading test, the injunction at the altar tests confidence
+in the promise through Isaac and the ability to stop when the angel
+speaks. At Peter's offer, fear for Jesus in Chrysostom on Matthew and
+delight in his presence in Bede on Mark require different acts of trust.
+The disagreement on Psalm 116:11 concerns a verse outside the Sunday
+stanzas. The concise account credits Augustine through Bellarmine on
+the two fears, includes the rebuke as well as the confirmation in
+Augustine on the oath, and states the subject and duration of the
+silence on descent. I checked these points against O'Sullivan on Psalm
+26:8–9, Dods XVI.32, the dated Gospel and Bede on Mark 9:8.
+
+The dated U.S. page and the 2002 Latin Sunday prayers were compared
+again. The limits on direct collation in the study still apply.
+The selected synthesis manifest loaded with thirteen nonempty source
+records. The generated files, component membership and content,
+generation metadata and synthesis preflight passed, including all
+53 bindings, 16 chronology rows and nine references. The isolated
+conversion from synthesis.tex passed. Author probe Markdown SHA-256
+`1fb908fd710638a46eab62995d894a6d6b10a72307da46ad0301ad38a4954b47`.
+No print export or independent review of the concise study at this
+stage. Whole-family validation awaits the homily.
