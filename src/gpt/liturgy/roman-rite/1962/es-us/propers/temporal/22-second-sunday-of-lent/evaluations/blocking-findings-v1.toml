@@ -49,10 +49,10 @@ provider = "gpt"
 run_id = "ce0723e62d49a038"
 workflow = "proper-study"
 workflow_version = 26
-stage = "research-review"
-iteration = 2
+stage = "study-review"
+iteration = 1
 disposition = "PASS"
-standing = 2
+standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
@@ -71,30 +71,12 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "ce0723e62d49a038"
 workflow = "proper-study"
 workflow_version = 26
-standing = 2
+standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
-
-[[findings]]
-stage = "study-review"
-id = "STU-001"
-severity = "blocking"
-location = "research/review-dependencies.toml:8–10 y src/sources/commentary/fragment-loci/Ps.yaml:143186–143193, 160962–160980"
-problem = "Los 22 archivos del estudio coinciden con los de esta revisión, pero solo 207 de los 208 archivos de la última revisión de investigación conservan su huella. El índice completo de salmos pasó de 2e04ad60fd6b a a7c05a1de9fe en b9646e7388. Cambiaron tres delimitaciones de Agustín en la edición de Coxe, Sal 50, apartado 17, y Sal 129, apartados 7 y 8. Ninguna coincide con los salmos de la Misa, pero la búsqueda por versículo consultó el libro entero y la revisión anterior no abarca el índice actual."
-required_result = "Conservar la dependencia del índice completo. Repetir con la versión vigente la búsqueda de comentarios para los pasajes de los Sal 5, 24, 105 y 118, contrastar los resultados con las selecciones y exclusiones registradas y dejar constancia del resultado aunque se mantengan todas las atribuciones. Someter de nuevo la investigación a revisión independiente con los archivos actuales antes de volver a evaluar el estudio."
-repair_target = "research"
-
-[[findings]]
-stage = "study-review"
-id = "STU-002"
-severity = "blocking"
-location = "sections/00-opening.tex:15 y sections/20-commentary.tex:23,45, en relación con sections/10-appointed-text.tex:26–29 y Santo Tomás, Super Psalmo 24, n. 12 [87004]"
-problem = "En la Colecta y el Gradual se atribuyen a las fuentes aplicaciones del estudio. El cuadro desplaza «por dentro y por fuera» de la petición de amparo al conocimiento de la debilidad. El comentario atribuye a «las primeras palabras de la Colecta» la intención secreta de defraudar al hermano. Allí Dios ve nuestra falta de fuerzas. La petición de purificar la mente viene después y da pie al ejemplo. En el Gradual, «el esfuerzo que le cuesta perseverar» ocupa el lugar de la explicación de Tomás sobre el trabajo del versículo 18. Para él es la manifestación exterior de la humildad, distinta de la paciencia con que se sobrellevan las tribulaciones impuestas."
-required_result = "Distinguir lo que dice cada fuente de los ejemplos que se proponen al lector. Para el cuadro serviría «Dios ve que nos faltan las fuerzas. Le pedimos que nos guarde por dentro y por fuera». Para la Colecta, «Cuando pedimos que Dios nos limpie de los malos pensamientos, podemos pensar en esa intención de engañar al hermano antes de que él sospeche nada». Para el Gradual, «Santo Tomás ve en el trabajo del salmista la humildad que se manifiesta en las obras. Al pedir perdón, el salmista puede presentar a Dios también las tribulaciones que ha sobrellevado con paciencia». Si se conserva el ejemplo de la perseverancia, distinguirlo de la explicación de Tomás."
-repair_target = "study"
