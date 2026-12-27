@@ -551,10 +551,11 @@ The Latin extracts from [volume I](https://canadienfrancais.org/wp-content/uploa
 (pp. 28–29, 53, 55, 83, 92–94, 110, 130, 133–135, 140, 166, 176–177, 179,
 203–204, 260, 266–267, 278, 338, 416–417 and 419)
 and [volume II](https://canadienfrancais.org/wp-content/uploads/editions/pdf/CorneliusALapide-CommentariaInScripturamSacram-T23-RobertiBellarminiExplanatioInPsalmos-canadienfrancais.org.pdf)
-(pp. 7–8, 21–22, 34–35, 56–58, 122–126, 128–129, 145–146, 151, 168–169, 209, 227,
-234–236, 268, 283, 311–312, 342, 371–373, 409, 463 and 470) reproduce the
-historical commentary, checked against the page images. Augustin Crampon supplied the accompanying
-translation from the Hebrew and its notes. The nineteenth-century imprint
+(pp. 7–8, 21–22, 34–35, 56–58, 122–126, 128–129, 145–146, 151, 168–169, 209,
+220–221, 227, 234–236, 268, 280–283, 311–312, 317, 342, 371–373, 409, 463
+and 470) reproduce the historical commentary, checked against the page
+images. Augustin Crampon supplied the accompanying translation from the
+Hebrew and its notes. The nineteenth-century imprint
 is public domain in the United States. The scans remain with the host.
 The commentary retains its own status outside Triptych's CC BY 4.0 grant.
 
