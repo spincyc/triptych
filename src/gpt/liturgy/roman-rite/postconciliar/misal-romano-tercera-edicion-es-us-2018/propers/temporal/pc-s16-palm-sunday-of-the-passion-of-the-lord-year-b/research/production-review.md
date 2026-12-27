@@ -97,3 +97,62 @@ enmiendas en la conversión de prueba a Markdown, con huella SHA-256
 La validación conjunta indicó que todavía falta la homilía. Queda
 pendiente la revisión independiente de las enmiendas. No se preparó
 una prueba impresa.
+
+## Homilía en español · derive-homily-0000
+
+Se cuentan 1425 palabras en el cuerpo hablado, sin el título y la nota.
+A 130–140 palabras por minuto se calculan 10 min 11 s a 10 min 58 s.
+Es una estimación. La lectura de prueba fue silenciosa, sin ensayo
+humano ni cronometraje. El n. 22 del Domingo de Ramos en el Misal
+latino de 2002 prevé la brevedad según convenga. Se trata de la
+homilía después de la Pasión, distinta de la que cabe en la procesión.
+
+Se dirige a una asamblea parroquial hispana de adultos en los Estados
+Unidos, con las tres lecturas y el salmo con respuesta del n.º 38 B.
+En las dos formas de la página española del 21 de marzo de 2027 la
+pausa de rodillas sigue a Mc 15, 37 y precede al velo y la confesión.
+La promesa y la negación de Pedro y el huerto (Mc 14, 29-40. 66-72)
+se identifican como parte de la forma larga. En la breve sirven de
+contexto. La antífona de Mt 26, 42 se explica sin darla por cantada.
+
+La primera interpretación, «El Rey ofrece su vida por su pueblo»,
+explica la libertad del sacrificio por el que se pide la reconciliación.
+Se distingue a los transeúntes de los sumos sacerdotes en Mc 15, 29-32.
+Se cotejó a Beda, *Exposición del Evangelio de Marcos*, IV, sobre
+Mc 15, 26. 31-32. 34. 39 y Mc 14, 33-36, versión de Sabbatismus.
+En Torres Amat, IV, cols. 73 y 75–76, se comprobaron la nota cuarta
+de Mc 14, 36, la cursiva en Mc 15, 2 y las diferencias de 31 y 39.
+La respuesta a Pilato es directa en ambas formas de la página del día.
+La homilía distingue la segunda oración del huerto de la invocación
+doble que Beda comenta y que Torres Amat explica por el afecto.
+
+La segunda interpretación, «El Hijo de Dios hace suyo nuestro clamor»,
+guía la aplicación. Mc 14, 39 precisa que Jesús repite su oración
+después de aceptar la voluntad de su Padre. Al que oye pedir alivio
+otra vez le puede parecer que el enfermo aún tiene que resignarse.
+El orden de esas palabras de Jesús permite entender que el enfermo
+puede haber aceptado ya la voluntad de Dios. La invitación a quedarse
+a pedir con él el alivio que desea es propia de la homilía.
+
+Se cotejaron Flp 2, 6-11, Sal 21 (22), 2a. 8-9. 19-20. 23-24
+(en Torres Amat hasta 25a) y la *Exposición primera del salmo 21*
+de Agustín, especialmente 19–20 y 23–25. La relación de estos textos
+con la colecta y las oraciones sobre las ofrendas y después de la
+Comunión es de la homilía (Misal latino, pp. 173–174 del archivo,
+nn. 20, 23, 25 y 26). Se mantienen los límites de cotejo del estudio.
+
+Se repasaron las transiciones del centurión al juicio y de la promesa
+de Pedro a su sueño. Al leer de corrido se aclaró qué grupo prometía
+creer y en qué ocasión Jesús pidió a los discípulos que rezaran.
+Se compararon los comienzos, las aplicaciones y los finales de las
+cuatro homilías anteriores de Cuaresma en español para esta edición.
+Aquí se pide acompañar al enfermo en su petición repetida.
+
+Pasaron las 17 comprobaciones de contenido de la homilía, incluidas
+las de las cinco referencias y los 97 vínculos, la validación de
+componentes y procedencia y la comprobación del esquema de las tres
+ediciones. La conversión de prueba a Markdown conservó las palabras
+del cuerpo en el mismo orden, con huella SHA-256 del archivo
+`876ff6858f4afccfefa86a00e29cd8a80592957a7d292f0911e9fb7eddbabcb8`.
+Quedan pendientes la revisión independiente y la inspección de la
+edición web. No se preparó prueba impresa.

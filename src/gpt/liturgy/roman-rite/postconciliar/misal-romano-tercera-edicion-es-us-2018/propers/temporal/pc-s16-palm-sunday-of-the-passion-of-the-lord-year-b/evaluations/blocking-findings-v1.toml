@@ -49,12 +49,24 @@ provider = "gpt"
 run_id = "a58fac11da71afe8"
 workflow = "proper-study"
 workflow_version = 26
-stage = "synthesis-review"
-iteration = 1
+stage = "homily-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 3
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "a58fac11da71afe8"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -92,6 +104,14 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily-10-spoken.tex:53-54"
+problem = "«En el patio del sumo sacerdote» describe el comienzo de las negaciones, pero la frase sitúa allí precisamente el juramento. En la forma larga de la USCCB y en Torres Amat, IV, cols. 74–75, Pedro sale hacia el zaguán tras la primera negación (Mc 14, 66-68) y jura después (v. 71). No se cuenta que haya vuelto al patio."
+required_result = "Basta nombrar la casa para conservar la secuencia y la comparación con la promesa. «A las pocas horas, en casa del sumo sacerdote, Pedro llegó a jurar que ni siquiera conocía a Jesús»."
 
 [[advisories]]
 stage = "research-review"
