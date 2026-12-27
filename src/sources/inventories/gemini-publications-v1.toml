@@ -1,11 +1,11 @@
 inventory_schema = 1
 record_type = "publication-source-inventory"
 provider = "gemini"
-audited_on = "2026-12-26"
+audited_on = "2026-12-27"
 discovery_rule = "src/gemini/**/main.tex"
-publication_count = 164
-source_surface_file_count = 4932
-snapshot = "sha256:9fed2efc4fc22afa4bd04e3b84fbb5e61d84cc28c2ffe36259d7791273b70563"
+publication_count = 178
+source_surface_file_count = 5191
+snapshot = "sha256:08218cdcbe8e9470a95a5934823c0b3e7b6a973a4600fd1ee5189b0b915a8a07"
 
 [[owners]]
 id = "owner.articles.es-us.faith.four-last-things"
@@ -71,6 +71,16 @@ roots = ["src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english
 id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.roman-sanctuary-dictionary"
 kind = "shared-render-owner"
 roots = ["src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary"]
+
+[[owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"
+kind = "server-training-source-owner"
+roots = ["src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/research", "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/shared"]
+
+[[owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"
+kind = "shared-render-owner"
+roots = ["src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary"]
 
 [[owners]]
 id = "owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"
@@ -215,6 +225,17 @@ id = "articles/es-us/faith/ontological-vertigo"
 relationship = "local"
 
 [[documents]]
+id = "articles/es-us/faith/reading-metaphysics"
+main = "src/gemini/articles/es-us/faith/reading-metaphysics/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["classical", "patristic", "scholastic"]
+[[documents.record_owners]]
+id = "articles/es-us/faith/reading-metaphysics"
+relationship = "local"
+
+[[documents]]
 id = "articles/es-us/faith/that-great-and-terrible-commerce"
 main = "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/main.tex"
 publication_kind = "canonical"
@@ -223,6 +244,17 @@ inventory_state = "sources-categorized"
 source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture"]
 [[documents.record_owners]]
 id = "articles/es-us/faith/that-great-and-terrible-commerce"
+relationship = "local"
+
+[[documents]]
+id = "articles/es-us/faith/the-catholic-canon-of-scripture"
+main = "src/gemini/articles/es-us/faith/the-catholic-canon-of-scripture/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "articles/es-us/faith/the-catholic-canon-of-scripture"
 relationship = "local"
 
 [[documents]]
@@ -467,6 +499,34 @@ source_categories = ["classical", "historical-primary", "magisterial", "patristi
 [[documents.record_owners]]
 id = "articles/scripture/the-linen-cloths-at-the-empty-tomb"
 relationship = "local"
+
+[[documents]]
+id = "biographies/es-us/saint-ambrose-of-milan"
+main = "src/gemini/biographies/es-us/saint-ambrose-of-milan/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "liturgical", "patristic"]
+[[documents.record_owners]]
+id = "biographies/es-us/saint-ambrose-of-milan"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.biographies.es-us.shared"
+relationship = "render-import"
+
+[[documents]]
+id = "biographies/es-us/saint-gregory-the-great"
+main = "src/gemini/biographies/es-us/saint-gregory-the-great/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "liturgical", "patristic", "secondary"]
+[[documents.record_owners]]
+id = "biographies/es-us/saint-gregory-the-great"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.biographies.es-us.shared"
+relationship = "render-import"
 
 [[documents]]
 id = "biographies/es-us/saint-john-chrysostom"
@@ -1404,6 +1464,176 @@ relationship = "local"
 [[documents.record_owners]]
 id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.roman-sanctuary-dictionary"
 relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass"
+main = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"
+relationship = "source-owner"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"
+relationship = "render-import"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-flash-cards"
+main = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-flash-cards/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "institutional-current", "liturgical", "magisterial", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-flash-cards"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"
+relationship = "source-owner"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"
+relationship = "render-import"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-trainer-manual"
+main = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-trainer-manual/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-trainer-manual"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"
+relationship = "source-owner"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"
+relationship = "render-import"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass"
+main = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "institutional-current", "liturgical", "magisterial", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"
+relationship = "source-owner"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"
+relationship = "render-import"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass-cue-cards"
+main = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass-cue-cards/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "institutional-current", "liturgical", "magisterial", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass-cue-cards"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"
+relationship = "source-owner"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"
+relationship = "render-import"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/03-solemn-mass-with-deacon"
+main = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/03-solemn-mass-with-deacon/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "institutional-current", "liturgical", "magisterial", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/03-solemn-mass-with-deacon"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"
+relationship = "source-owner"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"
+relationship = "render-import"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/altar-server"
+main = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/altar-server/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "institutional-current", "liturgical"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/altar-server"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"
+relationship = "source-owner"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.roman-sanctuary-dictionary"
+relationship = "render-import"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive"
+main = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "scholastic", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"
+relationship = "source-owner"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.roman-sanctuary-dictionary"
+relationship = "render-import"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/general-reader"
+main = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/general-reader/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["institutional-current", "liturgical", "magisterial", "scholastic"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/general-reader"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"
+relationship = "source-owner"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.roman-sanctuary-dictionary"
+relationship = "render-import"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/sacristan"
+main = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/sacristan/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "institutional-current", "liturgical"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/sacristan"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"
+relationship = "source-owner"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.roman-sanctuary-dictionary"
+relationship = "render-import"
 
 [[documents]]
 id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"
@@ -3346,6 +3576,144 @@ kind = "rendered-content"
 owners = ["articles/es-us/faith/ontological-vertigo"]
 
 [[files]]
+path = "src/gemini/articles/es-us/faith/reading-metaphysics/format.tex"
+sha256 = "4b6063e7b63c18803b84c233a3188f77e76e91c8a811a936a6f1073f714a58d1"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/reading-metaphysics"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/reading-metaphysics/main.tex"
+sha256 = "73d9817daa5f40bab81e413e0009c23cf91b05dd2bd65fc3ee151f5a89472334"
+kind = "publication-main"
+owners = ["articles/es-us/faith/reading-metaphysics"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/reading-metaphysics/publication.toml"
+sha256 = "b272190caddb9475cf6b6eaa2aaed7f406bf710217b090e778967ba393b5aac1"
+kind = "publication-contract"
+owners = ["articles/es-us/faith/reading-metaphysics"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/reading-metaphysics/research/cold-review.md"
+sha256 = "d7a92e93e0621127ade31262473dbc6a786f434936740b809e791340430ae50c"
+kind = "research-record"
+owners = ["articles/es-us/faith/reading-metaphysics"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/reading-metaphysics/research/renderings.toml"
+sha256 = "ae1176118c2726f36d24610da66a675ba6b96beaa8f053ce55bf2240b1d89453"
+kind = "research-record"
+owners = ["articles/es-us/faith/reading-metaphysics"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/reading-metaphysics/research/scope.md"
+sha256 = "7629fd7d593ec9ba8ad62e3c302a468f238ee435335da1f8215f1bd30cad2a74"
+kind = "research-scope"
+owners = ["articles/es-us/faith/reading-metaphysics"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/reading-metaphysics/research/source-audit.md"
+sha256 = "7f9992d3072fbbea2149c90bec5808d291807f539bbb894ed90c3dae7672daf4"
+kind = "legacy-source-audit"
+owners = ["articles/es-us/faith/reading-metaphysics"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/reading-metaphysics/research/source-bindings.toml"
+sha256 = "ccaad6ea5152e6b075614e7be9dfed638887663189aaa34e2ec01eb8113f69ec"
+kind = "source-binding"
+owners = ["articles/es-us/faith/reading-metaphysics"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/reading-metaphysics/sections/00-apertura.tex"
+sha256 = "5a8467dce90868965ae3bbab2fb8667080e090dd6fa3da3a09a3aee38c1c9c37"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/reading-metaphysics"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/reading-metaphysics/sections/01-leccion-0.tex"
+sha256 = "2a3ebf766c3e2728b5b97d0fd5c4ce9675579d2b7c59923bafe404ffac23ce45"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/reading-metaphysics"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/reading-metaphysics/sections/02-leccion-1.tex"
+sha256 = "603abb4bb7b9a955e60258b57dc55c4c46c5d6701af75d6ab0a0680bd116f341"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/reading-metaphysics"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/reading-metaphysics/sections/03-leccion-2.tex"
+sha256 = "e8b419366ab0ffbc7e098f48d8d0e3e9de9a5a75a5d17b79caa9d0edf588800d"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/reading-metaphysics"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/reading-metaphysics/sections/04-leccion-3.tex"
+sha256 = "8138671b2ad8bafe63c61ef5be805cb62380977df26150a1d9dab429a4202013"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/reading-metaphysics"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/reading-metaphysics/sections/05-leccion-4.tex"
+sha256 = "ac8ebba2a33f94aa8161ed0b30960ce73c4076798f3140681190f5ef470b93c9"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/reading-metaphysics"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/reading-metaphysics/sections/06-leccion-5.tex"
+sha256 = "6c02b9481f5f4ae6db86f1009ce18e4b8b87d70b65fb2db59b0363a01b0c4853"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/reading-metaphysics"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/reading-metaphysics/sections/07-leccion-6.tex"
+sha256 = "c1f9f3f06d7d278c491874053898ac2dfd359b34b9b8169c711aff93bc6ff40d"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/reading-metaphysics"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/reading-metaphysics/sections/08-leccion-7.tex"
+sha256 = "25e99ccc865cf42be025a27ba0e6107f99044e6f389f324a5c31463a9a9f34bf"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/reading-metaphysics"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/reading-metaphysics/sections/09-leccion-8.tex"
+sha256 = "532833e1cabd0486022fe3c4fa042a5a50cb264a2ef958a8db31a9da3fed38fa"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/reading-metaphysics"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/reading-metaphysics/sections/80-apendice-fuentes-historicas.tex"
+sha256 = "e47d0e4779ed96d384f4cc1701c8a0922679ab5fbe9edc3f15da77144c364df2"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/reading-metaphysics"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/reading-metaphysics/sections/85-apendice-hoja-de-lectura.tex"
+sha256 = "89015990ee9caa7964027d1b572286507503d2c11bde918e23339e4fdcfb704c"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/reading-metaphysics"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/reading-metaphysics/sections/90-alcance-metodo-y-precisiones.tex"
+sha256 = "71593b947668eedfdb11243ccc55960e06000273f767c0416fa2cee02fff5150"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/reading-metaphysics"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/reading-metaphysics/sections/99-referencias.tex"
+sha256 = "f50448a139dca794002b8d8fed3971d86522e191471798e94143c905116fc036"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/reading-metaphysics"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/reading-metaphysics/web-edition.toml"
+sha256 = "178d6c33f6a68f312e4b1ef9ee7b671fbe1ed816d5003cdfca365e7e58764a37"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/reading-metaphysics"]
+
+[[files]]
 path = "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/format.tex"
 sha256 = "49392d346b94ff1fa64b1d0718ea051ff39a995fb44a0a128134a2997a7b3e9d"
 kind = "rendered-content"
@@ -3458,6 +3826,138 @@ path = "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/web-edi
 sha256 = "9fd867cbd9d7db95a77ee720293fa45f03ebbb3f7a7e499a9833aa9dde240c0c"
 kind = "rendered-content"
 owners = ["articles/es-us/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-catholic-canon-of-scripture/format.tex"
+sha256 = "b0d112046d5785a83802ce4bd6f005dca760adefe904d52027327338693100b7"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-catholic-canon-of-scripture/main.tex"
+sha256 = "8120b5da886a84aa25a7b8a70c1ac2cc35d678a483e098862eab4d3e2c0a2ab0"
+kind = "publication-main"
+owners = ["articles/es-us/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-catholic-canon-of-scripture/publication.toml"
+sha256 = "4d3f0c73607c08ced3901dbd4cae45d33018ddaa4c61811bac9d964f5e10cc55"
+kind = "publication-contract"
+owners = ["articles/es-us/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-catholic-canon-of-scripture/research/cold-review.md"
+sha256 = "6160c03fdbfd923cb2d0689e330f3066abaaa2096137c2c45dec033a561d0d7b"
+kind = "research-record"
+owners = ["articles/es-us/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-catholic-canon-of-scripture/research/renderings.toml"
+sha256 = "ac2827d73a4e21d1ecf1859e4d5ce65e826c5b8beb96a2c08d1378dbf4a41b2c"
+kind = "research-record"
+owners = ["articles/es-us/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-catholic-canon-of-scripture/research/scope.md"
+sha256 = "424e883347d74ecb174d3243ca32114fa500d6443ca245519d6137ee1fb4db3e"
+kind = "research-scope"
+owners = ["articles/es-us/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-catholic-canon-of-scripture/research/source-audit.md"
+sha256 = "fa85bd9b92d5a3844657d3abf903b027cb593726b9478b11865f4900aa45be28"
+kind = "legacy-source-audit"
+owners = ["articles/es-us/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-catholic-canon-of-scripture/research/source-bindings.toml"
+sha256 = "628f2edf6a31f6d33b76dd5684d6e4fc47bdb95ab1e70550cc90fa4044bfd928"
+kind = "source-binding"
+owners = ["articles/es-us/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-catholic-canon-of-scripture/sections/01-sinopsis-una-iglesia-un-canon.tex"
+sha256 = "2af05a70e39664c9662bff21fbed6a6fb621bacecaf65e0081ceb20cd1eaf00d"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-catholic-canon-of-scripture/sections/02-por-que-solo-existe-un-canon.tex"
+sha256 = "f1d4a5abc7e517a8ba947e0ee402ec3fe5ef2cda5ac8dd668d6df948462744e1"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-catholic-canon-of-scripture/sections/03-judaismo-segundo-templo-y-septuaginta.tex"
+sha256 = "0c1a4bb63eda4e54b584fb8a07f99ed05d484bb99ec7f74ea9fa3e92ae29bbd3"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-catholic-canon-of-scripture/sections/04-los-siete-libros-y-escrituras-mas-extensas.tex"
+sha256 = "59de945f7cabfbf1e5abffbe10e911265935d1dffb473ce065ed463ac849369d"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-catholic-canon-of-scripture/sections/05-cristo-y-el-deuterocanon.tex"
+sha256 = "e184e94437be05c016c74c36d0c08c9ff8305b8861011b06ce1118af74743235"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-catholic-canon-of-scripture/sections/06-procedencia-interbiblica-nuevo-testamento.tex"
+sha256 = "aab852c0ce7c96e4df0212cbfa75129c9bfe809afa9ea9dda07e0f92ecc71398"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-catholic-canon-of-scripture/sections/07-testimonio-apostolico-y-patristico.tex"
+sha256 = "085938b387e9a625c1db792936aee1f14178ba93dd0d3221252f6a1c86c7e767"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-catholic-canon-of-scripture/sections/08-culto-tradicion-y-recepcion-popular.tex"
+sha256 = "79dd16178da03f142450852fc303a3964166701af7e6b80394dd1eebda595b9a"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-catholic-canon-of-scripture/sections/09-definiciones-conciliares-y-autoridad-magisterial.tex"
+sha256 = "385ad7c593ffdea4d544a84e3e222f69afe6fad8710ad7466f6be1a516ff0e28"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-catholic-canon-of-scripture/sections/10-truncamiento-siglo-xvi-y-un-solo-canon.tex"
+sha256 = "30b971ad1573ed4ed80e3245b1e885ca43287404e1891cea76ba172366fd44e5"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-catholic-canon-of-scripture/sections/90-los-setenta-y-tres-libros-completos.tex"
+sha256 = "401eade52e050d429cc296038b566d1d07f3e4a5156b96241b3e6df99b17c66d"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-catholic-canon-of-scripture/sections/95-alcance-metodo-y-precisiones.tex"
+sha256 = "1140aa30df9106e05503fb7024f4830b0051b37d02c117ff0c37cdf8478228af"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-catholic-canon-of-scripture/sections/99-referencias.tex"
+sha256 = "9582a2bf6bd2f34d64317798a9e8581f3af7008b2e2b42bab21ae6d8b74139ce"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-catholic-canon-of-scripture/web-edition.toml"
+sha256 = "762173f21c923d83620ab2969c965f102c03140a6b4c2938cec1fdba3852b5c6"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/the-catholic-canon-of-scripture"]
 
 [[files]]
 path = "src/gemini/articles/es-us/faith/the-due-return/format.tex"
@@ -5828,6 +6328,288 @@ path = "src/gemini/articles/scripture/the-linen-cloths-at-the-empty-tomb/web-edi
 sha256 = "6d83ca97c0b5e7856c32955ef20cfecd5e4d804a5d5f98f15921f9bf52e003a5"
 kind = "rendered-content"
 owners = ["articles/scripture/the-linen-cloths-at-the-empty-tomb"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-ambrose-of-milan/main.tex"
+sha256 = "f9ffb243e295dc0a93d1bd62997cc2c6fa465425f81f4bc26f50ef3feaece4da"
+kind = "publication-main"
+owners = ["biographies/es-us/saint-ambrose-of-milan"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-ambrose-of-milan/publication.toml"
+sha256 = "557ba876afc624a1b94cf2cc52b80cefe83c9b8178f6943b856f582ade7de088"
+kind = "publication-contract"
+owners = ["biographies/es-us/saint-ambrose-of-milan"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-ambrose-of-milan/research/chronology.md"
+sha256 = "d5e2f0f1ccbabb7c593152d368fbadcb87fe5058dec23b6b06b76c9a24fbb14e"
+kind = "research-record"
+owners = ["biographies/es-us/saint-ambrose-of-milan"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-ambrose-of-milan/research/cold-review.md"
+sha256 = "1f84ee54a4960479e5f5da6132bdf7936629a073bc4120f7900e525c975738fa"
+kind = "research-record"
+owners = ["biographies/es-us/saint-ambrose-of-milan"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-ambrose-of-milan/research/renderings.toml"
+sha256 = "c36d52943fb5b0f401ff0f8a0cdcca7fb9b1612b03c8be71d41d3e2b8af9575f"
+kind = "research-record"
+owners = ["biographies/es-us/saint-ambrose-of-milan"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-ambrose-of-milan/research/scope.md"
+sha256 = "58a0a5391e53c0cf37bf3b3454048c3873983581b3858f1b137783cc8ec3ad8f"
+kind = "research-scope"
+owners = ["biographies/es-us/saint-ambrose-of-milan"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-ambrose-of-milan/research/source-audit.md"
+sha256 = "ccdec65e5eb3b70a7c8e18d43fb61116a64d848c82c7b561065755001733fa8d"
+kind = "legacy-source-audit"
+owners = ["biographies/es-us/saint-ambrose-of-milan"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-ambrose-of-milan/research/source-bindings.toml"
+sha256 = "ca298725c5df8261807664fb8e54fc616d63efde8c6fa2145df1888b4afa0f97"
+kind = "source-binding"
+owners = ["biographies/es-us/saint-ambrose-of-milan"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-ambrose-of-milan/research/tradition-audit.md"
+sha256 = "575510ea61b5f0cfc29ae43c2216491fa1d0af6862f80eb7c78548089d1e39cc"
+kind = "research-record"
+owners = ["biographies/es-us/saint-ambrose-of-milan"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-ambrose-of-milan/sections/00-cuestion.tex"
+sha256 = "7a860f232301c911490c6b4f909e0118249d67292e7013c357f76550a8b5a44e"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-ambrose-of-milan"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-ambrose-of-milan/sections/10-roma-y-magistratura.tex"
+sha256 = "f6b1d9f9f1b5666929e41fc0c801e04f8739f5933f00e9dff9f0a48f4d2fda37"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-ambrose-of-milan"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-ambrose-of-milan/sections/100-conclusion.tex"
+sha256 = "b2cee13235d6400e887c15476990ec11aa5f3c5d578e753343a0928d85ad1834"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-ambrose-of-milan"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-ambrose-of-milan/sections/110-alcance-cronologia-y-evidencia.tex"
+sha256 = "468d3abbcacc750d669d29690d2aae31f93fb6b46323847e4325970b0fd9e02e"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-ambrose-of-milan"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-ambrose-of-milan/sections/120-referencias.tex"
+sha256 = "864639935d4a9168817e28b0fc442530cd9de327bc260e93f4f4955d9b1b3092"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-ambrose-of-milan"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-ambrose-of-milan/sections/20-eleccion-y-formacion.tex"
+sha256 = "fc25c51e588c36db6fe143f896079c10f4a7e18932f358dae05a6f5eef06cccc"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-ambrose-of-milan"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-ambrose-of-milan/sections/30-hermano-pastor-y-maestro.tex"
+sha256 = "371cf4ff3e7a2d08da72cc5eddd1941006892082025b74b0186f1eb3a5786c9c"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-ambrose-of-milan"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-ambrose-of-milan/sections/40-escritura-mistagogia-y-canto.tex"
+sha256 = "7e58033f3cab859dc89e82facb3b7ccc65ae6609cef1e923f3fe3b1a8f914038"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-ambrose-of-milan"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-ambrose-of-milan/sections/50-victoria-y-basilicas.tex"
+sha256 = "0164f645887bf07944c5f830b2b75bac4943cc51f073a156abd01e3c605a5637"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-ambrose-of-milan"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-ambrose-of-milan/sections/60-ambrosio-y-agustin.tex"
+sha256 = "c86b82166ae335aba2a10a650fc090563cff3eac480dbb787d189d3cf735d480"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-ambrose-of-milan"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-ambrose-of-milan/sections/70-teodosio-calinico-y-tesalonica.tex"
+sha256 = "272321d2119fe1ed2e99c7f22e05a3611e7cc2b8d9b29ddedac432c0aaadafea"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-ambrose-of-milan"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-ambrose-of-milan/sections/80-ultimos-anos-muerte-y-recepcion.tex"
+sha256 = "8eb90af891688a07f11b0cf02e619c5e3c505b84414ab6958d670d8e0d979b48"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-ambrose-of-milan"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-ambrose-of-milan/sections/90-auditoria-de-tradiciones.tex"
+sha256 = "81023809e1ecd87176b900d169e8ea7a8126d878a3f1abe3b56e006ae08ac35e"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-ambrose-of-milan"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-ambrose-of-milan/web-edition.toml"
+sha256 = "f95538739a8bcf4436d260af08343a80beaf5dd1c331893bfbfe15f5bbb53745"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-ambrose-of-milan"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-gregory-the-great/main.tex"
+sha256 = "14251375729321d82a604aea5335443b2b57f9b19ca2c4096395ff3fa2575a9d"
+kind = "publication-main"
+owners = ["biographies/es-us/saint-gregory-the-great"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-gregory-the-great/publication.toml"
+sha256 = "e1e70ac162121a8de11276d1e1eeb8cde1aeb744a4f838eb6ed3daa4194e269e"
+kind = "publication-contract"
+owners = ["biographies/es-us/saint-gregory-the-great"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-gregory-the-great/research/chronology.md"
+sha256 = "055631844ea393ed333402ecccc105af336c8659b739434ae97b34a3deb62534"
+kind = "research-record"
+owners = ["biographies/es-us/saint-gregory-the-great"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-gregory-the-great/research/cold-review.md"
+sha256 = "c97de4335846602c973e4ed4e79132088c79b1c5e024f453b2d5a4f2b39d96a4"
+kind = "research-record"
+owners = ["biographies/es-us/saint-gregory-the-great"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-gregory-the-great/research/renderings.toml"
+sha256 = "8a4bf7362d267296f8f305d5d11b9e03c9d7d495abd84b42d6b7aaa8663cdf74"
+kind = "research-record"
+owners = ["biographies/es-us/saint-gregory-the-great"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-gregory-the-great/research/scope.md"
+sha256 = "6d778b8f5c600690d725f28f3e8cf2bcc2a20c538553415d47ad16c10b0c9d61"
+kind = "research-scope"
+owners = ["biographies/es-us/saint-gregory-the-great"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-gregory-the-great/research/source-audit.md"
+sha256 = "486effa23dd40663e1fa4e285adbb6464b8890e1e6ac6b8677904efba5537a84"
+kind = "legacy-source-audit"
+owners = ["biographies/es-us/saint-gregory-the-great"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-gregory-the-great/research/source-bindings.toml"
+sha256 = "9f47fd9dd4bf2ff3e923368dd5c689bb0f6eabec16b461160c2824482b508818"
+kind = "source-binding"
+owners = ["biographies/es-us/saint-gregory-the-great"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-gregory-the-great/research/tradition-audit.md"
+sha256 = "960515b0cbea21614a5c2c32f19bd6cd75032943f7edd033442f2f09f1efefc1"
+kind = "research-record"
+owners = ["biographies/es-us/saint-gregory-the-great"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-gregory-the-great/sections/00-cuestion.tex"
+sha256 = "adaf3deb4a9911040dcaba5a251bd854f5674340dfe97fb3bc0d3253a77fb21e"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-gregory-the-great"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-gregory-the-great/sections/10-roma-y-familia.tex"
+sha256 = "f72c2c8034beea085b0afc1b1acc66dfc77e927cf4bf966de222eca856405b78"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-gregory-the-great"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-gregory-the-great/sections/100-auditoria-de-tradiciones.tex"
+sha256 = "a8bf01b4371b8a91d13875c36335664a449b2dfdeb35d7b0b89aa959b5da216b"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-gregory-the-great"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-gregory-the-great/sections/110-conclusion.tex"
+sha256 = "d96a788734276dd17ef45234835a38a0a325c1123779665b0aba2fced0051177"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-gregory-the-great"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-gregory-the-great/sections/120-alcance-cronologia-y-evidencia.tex"
+sha256 = "fd3c4193563633d40e00ed494189b1e6e51f30aefac8bea07ba54fbecca76a04"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-gregory-the-great"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-gregory-the-great/sections/130-referencias.tex"
+sha256 = "4289f34eff95fa4600f888863fa7643f4b9fb959b4b39e723c5b19627fbd746d"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-gregory-the-great"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-gregory-the-great/sections/20-conversion-y-constantinopla.tex"
+sha256 = "063cb8c6e53b46142325d35b763b1c5ddc2c29419ab12126d2c77863292ae371"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-gregory-the-great"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-gregory-the-great/sections/30-inundacion-peste-y-eleccion.tex"
+sha256 = "400d3d26a019e9930ba4e54c786939776ab7916a70e3aed6f69a33053fbe5bba"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-gregory-the-great"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-gregory-the-great/sections/40-regula-pastoralis.tex"
+sha256 = "5c732d80e336e8f5ebc44c78e8ec989a2cfbcbeaca12cf1c57a6250e4eedb7a9"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-gregory-the-great"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-gregory-the-great/sections/50-pastor-y-estadista.tex"
+sha256 = "85df2b5b5bad11e1c750274571baeee63087045207b5259c150086be7ca035e4"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-gregory-the-great"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-gregory-the-great/sections/60-mision-a-los-anglos.tex"
+sha256 = "33450b339096f365f664f7ee5661c6dfda9f9f9e48da3d47ffbd35f1276ee5d1"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-gregory-the-great"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-gregory-the-great/sections/70-exegeta-predicador-y-hagiografo.tex"
+sha256 = "e1b8a84a186ca595a76e61139b25aac2791f376e1a1d872e48e7220dad5f3b2c"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-gregory-the-great"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-gregory-the-great/sections/80-liturgia-y-canto.tex"
+sha256 = "5ecd63cc0c5f72cf91aa2fd2ccbc2cb6064d4c9751fd0b7029f131fcb31b239e"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-gregory-the-great"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-gregory-the-great/sections/90-muerte-y-recepcion.tex"
+sha256 = "1149695f2945aba303004a220006da553d214ac4e239e342cfd5606aafb72581"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-gregory-the-great"]
+
+[[files]]
+path = "src/gemini/biographies/es-us/saint-gregory-the-great/web-edition.toml"
+sha256 = "6e85cfd6c05417706ff9a77aaf46f6c9fb24f8baff7557ae53f7b942cd756aed"
+kind = "rendered-content"
+owners = ["biographies/es-us/saint-gregory-the-great"]
 
 [[files]]
 path = "src/gemini/biographies/es-us/saint-john-chrysostom/main.tex"
@@ -18626,6 +19408,1008 @@ path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/r
 sha256 = "400bdec1e100179270c8bfa0831f79810e2072440595678e0f9cf22b08ada180"
 kind = "shared-source-or-render"
 owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-flash-cards/format.tex"
+sha256 = "eb83e7d86b9b2666bc4dc7ce79b0393905910310b072b49cabbda9fb38bb2df6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-flash-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-flash-cards/main.tex"
+sha256 = "ebf04831623abc310bfda23c36011417d4dd52fdac3207ac93f513ed5a5bf266"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-flash-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-flash-cards/publication.toml"
+sha256 = "0d3ffa92a5466df59f119bfa8d9c767451d2f61072a4a90bb164d2707aa95f8d"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-flash-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-flash-cards/research/guide-map.md"
+sha256 = "db53742bae7e12734fd5b668b1fd254e40b84243c2a3699b34accbd9fc1f7692"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-flash-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-flash-cards/research/source-bindings.toml"
+sha256 = "c057200a8717b1241771a7ccaaa7a384ca5bb6f323df77c0a1b20ce3280ae717"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-flash-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-flash-cards/sections/cue-cards.tex"
+sha256 = "9252a9dc4ebd1019f8c63a26ffcc1314c0a06cba8631c07aae49d10caea0eb82"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-flash-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-flash-cards/web-edition.toml"
+sha256 = "379eb5a858a6fff05a43e086aec5dfadb19579cb3d38a5a66928ac584a8dc328"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-flash-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-trainer-manual/main.tex"
+sha256 = "a13f7befc0e86caa033c2c805941a3f8e5019b84f445583f284fff4996cf0c3e"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-trainer-manual"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-trainer-manual/publication.toml"
+sha256 = "56e8967aa606c0b20c42c8597ce91548eadc0acda832a09228f1dcb2d4277a19"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-trainer-manual"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-trainer-manual/research/guide-map.md"
+sha256 = "2622b659d5400f57abaa70ffc6190ef7e4b9fe993687f024121eb791cc97a77c"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-trainer-manual"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-trainer-manual/research/source-bindings.toml"
+sha256 = "f043211a80850ff7be28ffdaa97e110ca3490a0527cc91d74309ff0766a7bf31"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-trainer-manual"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-trainer-manual/web-edition.toml"
+sha256 = "273bb4474a5102e05aae1d169dbe8d3b7be918c8a1780348066202e676b8fb60"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-trainer-manual"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass/main.tex"
+sha256 = "492478583afe5564b5bcc18daa23e9b8dc8a32fbf2623900149f93a9a84f3505"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass/publication.toml"
+sha256 = "d77c1a79ad40624a3595647d7ccc5e92caa490c7be0ce51be6a44e9e49f3fe3e"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass/research/guide-map.md"
+sha256 = "50144f6d56f3fe1371434704849a67f97f9ee24b8b02ae82fd13c8269a88392b"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass/research/source-bindings.toml"
+sha256 = "8f768c928dbdd16410748fda67f961ea2b34939eed2fd45a4fdfdb1422d267ae"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass/web-edition.toml"
+sha256 = "171b7c6e69aba7b98e380f271ca6db0839ddc5dfee348fad2c6b7c6a847962cc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass-cue-cards/main.tex"
+sha256 = "e4e30e7cc8e404058a9a8453c521ba46a767936cb85334790bc54e9b215a7089"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass-cue-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass-cue-cards/publication.toml"
+sha256 = "1c95810b3e32d213a7801a82e836258f7717055080486ebef7530e515222e7c3"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass-cue-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass-cue-cards/research/guide-map.md"
+sha256 = "a2f25d4f009f360bcf6a911eeb7ed36fb15dcfdaf5db725798a3ae11e4daf04a"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass-cue-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass-cue-cards/research/source-bindings.toml"
+sha256 = "a809aa352f4e3081b8db998e84f95934de9f38b96037a2f5692c31e4d09211ab"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass-cue-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass-cue-cards/web-edition.toml"
+sha256 = "fa0645a3e1ea1b21c613c26d52e661c6ac50efd7c5464786856b55345029ea35"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass-cue-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass/main.tex"
+sha256 = "99ebb9e104d7e7c8fe63dedf4586227686e1a0f2cedec9d1fa8c8e424ed1e774"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass/publication.toml"
+sha256 = "e96dc6530224c38928196c40056d9e5e8fa3a19faf93b5475701f7021dc7eed6"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass/research/guide-map.md"
+sha256 = "2f25f534aa260ef50d004e0f560b8a0db41406b22ec8229118b6df573509a92d"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass/research/source-bindings.toml"
+sha256 = "116ee48e9a9882e9d2f52618740c04e8010977e63a8e887261bb12a378ddb3ea"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass/sections/00-begin.tex"
+sha256 = "4793e6128868d8b914b5d82ddda26cbf57e4b5934af1497591b1e7f520d5262d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass/web-edition.toml"
+sha256 = "32550aacf489d896bb0620fbf8ccccad174b0dab37211a88791bfec3d060820c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/03-solemn-mass-with-deacon/main.tex"
+sha256 = "6801f6e8e1bccc821777420c0ecaab3fea2d4db51ff6fa831d3c02a0affb2287"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/03-solemn-mass-with-deacon"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/03-solemn-mass-with-deacon/publication.toml"
+sha256 = "7d074787ac29bfd344b481b0f817eece7782b7db48ca8b0a130d8046db61af97"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/03-solemn-mass-with-deacon"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/03-solemn-mass-with-deacon/research/guide-map.md"
+sha256 = "07e1aa4df119db22b47aa9b79b599644e60253cc834c315564b6da689b84bc13"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/03-solemn-mass-with-deacon"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/03-solemn-mass-with-deacon/research/source-bindings.toml"
+sha256 = "04c6a1b71d463c6860d12086f95ab4c5b94a272bcef62668c8ddf7753ca00571"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/03-solemn-mass-with-deacon"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/03-solemn-mass-with-deacon/sections/00-begin.tex"
+sha256 = "b26f2e02da529d6c736bc4b2c4456f9e7e2dfc428e46d645c682dc4540546629"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/03-solemn-mass-with-deacon"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/03-solemn-mass-with-deacon/web-edition.toml"
+sha256 = "7f2fa69ddfdda4706eabe5a767f0faffdbc4c0a20779ece8dcd3de8ec64caef1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/03-solemn-mass-with-deacon"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/research/artwork-manifest.md"
+sha256 = "a05cf4aaab53c14378fde98f95f6f4f3030561f9a0b416de4a2ccc3139d9efc4"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/research/ceremonial-inventory.md"
+sha256 = "b618a660d866f206094b43a090e6003a69600e22bbafca4f404a5c5fa9ba2c02"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/research/cold-review.md"
+sha256 = "cded9c3386b8fc4791ef0c176dbfccf40b085b7116b00fd7707c871a4affd3cb"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/research/edition-manifest.md"
+sha256 = "ac4f43d7d977975b0e3a4bcd12784bbcb32172a0128df148a6aca227dfe1639e"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/research/flash-card-manifest.md"
+sha256 = "e8e1c3df6a1a9319476f0080383fe246e813b80219b5f2a9a0dd662e17e30fa0"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/research/presentation-research.md"
+sha256 = "4c42826c1510501962f7ff0184394f3afff64d741bb116049a5c172052f13f93"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/research/production-manifest.md"
+sha256 = "d2ec062babf32ac689c02fd10a74d2f253da009c6655833cc8675fc502205ad8"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/research/pronunciation-audit.md"
+sha256 = "4416ce0777d7679aa0e6044841a198ad387b9099f4ec789bef9fb842dfc4c300"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/research/response-inventory.md"
+sha256 = "70768fc5798f609902ae559c917f6b092e92d1dfb50dd4cbd1769b92bbeb7f22"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/research/scope.md"
+sha256 = "578d01b86b746fb580bc1005a02565e55f8dac9aa72d89b06419f3cac32eac4d"
+kind = "research-scope"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/research/source-audit.md"
+sha256 = "460da22fb2935bdb7352a50e4a49d4480a42774f4b25ab063e71e3bb37d1e319"
+kind = "legacy-source-audit"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/shared/cue-reference.tex"
+sha256 = "a61367612372cba7898fcd14340be8992fddcb2170cca470b67844b683b5d216"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/shared/pictograms.tex"
+sha256 = "e16e3ea8daf59c505e7eaab241bb87cb676121d2273825486ad8d4b7984d76cc"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/shared/server-guide-format.tex"
+sha256 = "65c73a85f610a794a673d403d461a254bb16ebba885767140aa2a5bcbf896323"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/shared/simple-mass-book-format.tex"
+sha256 = "503144ac78a3903d228c43361a8601cac6ea08a1164cb0fc983254a2f78d6dba"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/shared/simple-mass-ceremony.tex"
+sha256 = "c61701184cbbfd502284ab28b846211049a8c9c0cc4b99e5b0da57a68fb6d66c"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/shared/simple-mass-diagrams.tex"
+sha256 = "373285398fbd252669a2d0beeb15757e536ae96a7500b6457faec500c1e28f10"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/shared/solemn-deacon-ceremony.tex"
+sha256 = "d9fca7d8beead9ed254a392f477c6b7e84764819560a1b3beb185b3b88cae3fb"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/shared/solemn-deacon-diagrams.tex"
+sha256 = "f5c258c44c8fe51b3922b797ecaf0117ab7da265b38f35848c314140e58b48af"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/shared/solemn-deacon-role-sheets.tex"
+sha256 = "fcf860df2586abb597185d5aec75c9b27ec5cf1812265d4964a192fb1c51b5e1"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/shared/sung-parish-action-cards.tex"
+sha256 = "f1a9858bfa73119e8c7ccfc71838717e10d4ec1af235279fd1e8fac48301f1c6"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/shared/sung-parish-ceremony.tex"
+sha256 = "0af8ddc6bb73ce9a55f33dd9435ea6eb5780c3779a984e63a0e5d76621f3cd4c"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/shared/sung-parish-diagrams.tex"
+sha256 = "13a44d56855d887887290114390124e2de3e4ef37469880002b84f7db84557c2"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/shared/sung-parish-role-sheets.tex"
+sha256 = "fcd850b99244312088264d3266eef43d695c1dd973257281c20cb8e2397b7f95"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/shared/terminal-apparatus.tex"
+sha256 = "52e5872b9260a2410618770962d19c8b999b9c22f64ab6f52e11524c2e1e42e3"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/altar-server/format.tex"
+sha256 = "b3f4a0562ad90e7e32f5cec978a55ff03b6db72947c8d57a45736689eb7476ef"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/altar-server"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/altar-server/main.tex"
+sha256 = "8841d4d56106dbadeff5517ce355109d6b5561084defebf3f42d809d40cff32f"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/altar-server"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/altar-server/publication.toml"
+sha256 = "34db9ea259d82cbafac047b248c9ea3d12a5a669475f242715ec0b215b22fdf7"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/altar-server"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/altar-server/research/guide-map.md"
+sha256 = "7eafffa0833602f95b0a80cee286ac91117b86f0b3c6b89c557fe567474f4103"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/altar-server"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/altar-server/research/source-bindings.toml"
+sha256 = "9c8c10198b922380187a2ff5352880bb08cf57f5c4c7ac248fcfcf6efa0ba524"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/altar-server"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/altar-server/sections/00-clave-y-presbiterio-monaguillo.tex"
+sha256 = "44360fc0721a56539e669fc6893ee9111cabff5efec632655120551ffdac9463"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/altar-server"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/altar-server/sections/10-mobiliario-del-presbiterio.tex"
+sha256 = "bf944f88cefc0c3618333d1aa7fca1ac09ccac72adb74cc59caeae86e2beebb2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/altar-server"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/altar-server/sections/20-vasos-y-lienzos.tex"
+sha256 = "53593aaa48e253394599cd69c25b5dec31ae4bdd34796ffaf4aff29e838ea010"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/altar-server"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/altar-server/sections/30-libros-servicio-e-incienso.tex"
+sha256 = "35eefa97d091de87507a43a6845986bae04703e2cd5b2a0bb7cd822b5d0f16fd"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/altar-server"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/altar-server/sections/40-vestiduras-y-ministros.tex"
+sha256 = "e9e65c90cf3ac7f8abd807cf90fb3b308a16d278f0e306aa316d7d33b4233510"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/altar-server"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/altar-server/sections/90-aparato.tex"
+sha256 = "79a0e0e9a4fd1d32f418a5cfef2bee7a0dff8005e156f85b8809dc2da9dd8e41"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/altar-server"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/altar-server/web-edition.toml"
+sha256 = "065435b49c4aaee7776fcb009b161ded657855a46f368183b63a407427e2883b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/altar-server"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive/format.tex"
+sha256 = "b3f4a0562ad90e7e32f5cec978a55ff03b6db72947c8d57a45736689eb7476ef"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive/main.tex"
+sha256 = "05c2ebda001e14cb20cd27443530f4d49ff39b8236c848ca6d342f37c4c15597"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive/publication.toml"
+sha256 = "2fc2e3584bf3fe43bd0a3911442a67b32b04414a557c2189ca952062cea5c617"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive/research/guide-map.md"
+sha256 = "9076c70e8ba9cb31ba2621b9406f82347f4fc606df45f87555efbc0b49ae4673"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive/research/source-bindings.toml"
+sha256 = "e66219de557efcef42a55ce86f7fdace490c4c3cab492f4d0435d9e5e8282681"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive/sections/00-clave-y-presbiterio.tex"
+sha256 = "27291e411b15d80b5115689394652f880ac76a1ecb45cd0f333a3fe77406e8ad"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive/sections/10-mobiliario-del-presbiterio.tex"
+sha256 = "f6359ec173ae8d917ea1da5f2b8798754577921bc5c3cb27e8a4ab4d3701be9b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive/sections/20-vasos-sagrados.tex"
+sha256 = "b13c3f1420b4932473296bcfeb1ae6d64f0e3a02d06d64c84744ce316d3d2456"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive/sections/30-lienzos-del-altar.tex"
+sha256 = "031c034d39c6901edf8b71a013822896e4a9db62be7f910f80ad48739321128d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive/sections/40-libros-liturgicos.tex"
+sha256 = "a4cbbc7a07940030ce6226eea2701b7702325e110268322e5c682b58c6fd782d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive/sections/50-servicio-e-incienso.tex"
+sha256 = "b0c7c79c52778b5996e93bce4f2484f2a438aeeacd512d49137412b809972111"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive/sections/60-vestiduras-y-ministerios.tex"
+sha256 = "59b8a3cc6ba88db348bf75bced1bd9b868b0bb646b6cd91cf5cb0ee3a7c60150"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive/sections/70-comunion-y-ritos-conexos.tex"
+sha256 = "f4f0556106f0ea7506b8d437a848d4b40445da30b10a054252c0fc9923d7af26"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive/sections/80-formas-posconciliares-superadas.tex"
+sha256 = "0296c6c102da1501c5892d1b3a92daf1838f99bba9b6a1da0ccf3f5dd6ff9aec"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive/sections/90-pronunciacion-e-indices.tex"
+sha256 = "a597e9139d7c8bf5d993f92fa6e922fe83f9d9c44a7f935a2546f3e06cf77b89"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive/sections/95-cronologia-y-notas.tex"
+sha256 = "ec54e46f7f02040fd2d892ba3e80fc446da0c0b1665c9cf46f423d6ff6e60c7d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive/sections/98-alcance-y-referencias.tex"
+sha256 = "243b1a44c1dc5d0ba013a33bcc648159b65e757f9cca3b98d37ab75e5fa65c97"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive/web-edition.toml"
+sha256 = "97f7808df7116aa6754a0809f4f379d8424da4ca8b3c34e45d2e37b5dd8dcc16"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/general-reader/format.tex"
+sha256 = "b3f4a0562ad90e7e32f5cec978a55ff03b6db72947c8d57a45736689eb7476ef"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/general-reader"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/general-reader/main.tex"
+sha256 = "077d434ce701e060523b8205854272f9e253de9d53652281955a894af005eb8c"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/general-reader"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/general-reader/publication.toml"
+sha256 = "7e6fc3c04f0ed26959b60d297d623d112f5f3e559aa854df1050de7158f0b60a"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/general-reader"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/general-reader/research/guide-map.md"
+sha256 = "76c742f87542de80b268a6c8197764b706b4003ee0adb8664ef446126106a665"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/general-reader"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/general-reader/research/source-bindings.toml"
+sha256 = "d5af42c74f2a974f7d03965688c918841ccde008489c3cbec1596564832db48b"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/general-reader"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/general-reader/sections/00-presbiterio-y-mobiliario.tex"
+sha256 = "d2a33e6666a1dc5880db3ccee0382fa99aac87c57c01b057d68d53d63ae3b334"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/general-reader"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/general-reader/sections/10-vasos-y-lienzos.tex"
+sha256 = "abb35c73186a26d0d03b9a1f68ee4885fe55a3bb201d510a3c98f24f8847affa"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/general-reader"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/general-reader/sections/20-libros-servicio-e-incienso.tex"
+sha256 = "967157fecdf9128159a85b5d128c7a1badb581bd6c5d77a25abe16820a496e9a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/general-reader"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/general-reader/sections/30-vestiduras-y-comunion.tex"
+sha256 = "bd0505899b81d2145a232403886d43504e7f02ec96521f2776a0fcf3fa3f8303"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/general-reader"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/general-reader/sections/40-continuidad-posconciliar.tex"
+sha256 = "bce2bd3a854afe316487d82b4d6af597433c7dcc9fa9f9ace577920b464a2a10"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/general-reader"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/general-reader/sections/90-aparato.tex"
+sha256 = "bf3f288cf3a5af8356f9d2a82a5cc4c4b7ca7f4220928237699816b6afd1e99c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/general-reader"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/general-reader/web-edition.toml"
+sha256 = "58294039518712e7e27121c4551660fe2d0e207ac03f87dc7044e9964ed5df9b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/general-reader"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/research/artwork-manifest.md"
+sha256 = "5a32a7a06367a698e642e9a9b50c73413968079d0ba1f1ea6b49d1fd3fdeebdc"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/research/artwork-manifest.toml"
+sha256 = "444889104ecb5335f392fc984fbef05cf61ad1fa6cb33aa3e69c1f60afbd1259"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/research/cold-review.md"
+sha256 = "9f13cbfda2bfce7c272566ce4b18e14ca90984c3ff4a4d978533323fd91e7f13"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/research/edition-manifest.md"
+sha256 = "1cff5da7f5f5beafa6a49e0b4cd11ca3b7f11cf8cc6a3924323cd3f74b9c0589"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/research/object-inventory.md"
+sha256 = "3b72906ae9d90964ebbe75a4bf67499753557acd257ec959d239bd6e58693374"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/research/plate-manifest.md"
+sha256 = "66807496b404d709ba50bb51ea05513e7d31d98c9477db0dcd636edf427e352f"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/research/remaining-gaps.md"
+sha256 = "2cc0fcb5d4b4c00e7523b777b6976e8b35779811a53bce2b46f99d075aacee07"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/research/scope.md"
+sha256 = "8494c90298076763aad4f7feaaea62f4ade98d098b4f5e7ee70d2c1db025792b"
+kind = "research-scope"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/research/source-audit.md"
+sha256 = "96b2d4a1b0767272e95a08608417ce318d8154d7d28ebdf3948dd765bfcea6b7"
+kind = "legacy-source-audit"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/sacristan/format.tex"
+sha256 = "b3f4a0562ad90e7e32f5cec978a55ff03b6db72947c8d57a45736689eb7476ef"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/sacristan"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/sacristan/main.tex"
+sha256 = "c50d2b2b22fc5e7bdf2a8ba2309a9b78228dac3f81b55b8dc50010d208cad999"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/sacristan"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/sacristan/publication.toml"
+sha256 = "91ae9fd51867c80b024e3d95abd48c9a5f6cba5e6486ff66a5f58289521ece44"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/sacristan"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/sacristan/research/guide-map.md"
+sha256 = "1bddfc6391c55a2852836221144e23956e3093dc4879db428c40f086a778de69"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/sacristan"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/sacristan/research/source-bindings.toml"
+sha256 = "1c35815cdd028b64202714dc887c1a16439ac854e3f56ca02f50485483055dc9"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/sacristan"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/sacristan/sections/00-clave-y-presbiterio-sacristan.tex"
+sha256 = "95fda01a75fde64b162828a2d4ae3e9e2d2a9e623596c130ca2ca4b8875943f6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/sacristan"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/sacristan/sections/10-vasos-y-comunion.tex"
+sha256 = "7bcb54645f5124bd4797ca6081c3f5175fcbf133fe8bb97de56e9c45e518f093"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/sacristan"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/sacristan/sections/20-lienzos-y-libros.tex"
+sha256 = "9a7f9c7e093bf62263dd1f5a607aee791f5d8e14bdc6ee239f6e85db6065c1f0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/sacristan"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/sacristan/sections/30-servicio-incienso-y-vestiduras.tex"
+sha256 = "3d83b1f2983396bfca628da0e1bc31da1c370f6bb9edb294d9fabd163e852901"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/sacristan"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/sacristan/sections/90-aparato.tex"
+sha256 = "8eb2cb72bf2f633120696a3b654465ab2797c70b1c5fb81d30cad85934933c55"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/sacristan"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/sacristan/web-edition.toml"
+sha256 = "4bc4cbc9282f51c1d2a235064a795fc8c457b7e5aba2986dd589d90f966abc30"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/sacristan"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/dictionary-style.tex"
+sha256 = "1fc38a0b86282089229855e7fa0580c60487dd9df48bd53d25172d9b8d3d48c7"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/01-sanctuary-furnishings/pc-obj-altar.toml"
+sha256 = "f03f907ac8ec6965ce7c94e31abed062b5522af844163713ef27fd1723de546f"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/01-sanctuary-furnishings/pc-obj-ambo.toml"
+sha256 = "d9a1897b1851c5e58b04485906de811b0f1ecb63ea46adc80cd6f15611627753"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/01-sanctuary-furnishings/pc-obj-baptismal-font.toml"
+sha256 = "a9d21232981ab8e0086a38d8c4b00a359e8316c1fb9ef428ff6139a384cfbe3b"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/01-sanctuary-furnishings/pc-obj-credence-table.toml"
+sha256 = "cced5f8e185b2a4f05c83e9c1697a1275195eefe251ba9f97fe0a2f591e1e19d"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/01-sanctuary-furnishings/pc-obj-presidential-chair.toml"
+sha256 = "837141656b18aa3a9786a90c154989e9569270869be87c877bed8513a032b16e"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/01-sanctuary-furnishings/pc-obj-sanctuary-lamp.toml"
+sha256 = "f8daa25f36cba2b5628a517df504c35ca634aa712a97d4ff23b5598a0a73dae6"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/01-sanctuary-furnishings/pc-obj-tabernacle.toml"
+sha256 = "7e63bebe0c4db74fa6970631c0276b1c3992404a1091eea9652814d557723c21"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/02-sacred-vessels/pc-obj-chalice.toml"
+sha256 = "d344de99c28d4b8d8d89c19352e5ed2d8ea628243794589af5ebfeb4544487dd"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/02-sacred-vessels/pc-obj-ciborium.toml"
+sha256 = "000b27f9d55fba16c2e0b2ae1953601526b42540d3c092d2fa81f39b3236402c"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/02-sacred-vessels/pc-obj-communion-cup.toml"
+sha256 = "5d5e146566f7c46e80159cba3a27252ae508719e50b595a69e72e06a1bf5d0e3"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/02-sacred-vessels/pc-obj-cruets.toml"
+sha256 = "6bca43d717dac2a15aeb50627d3bf807d9cfbb14078a72963fb6bf2e79c2d7b3"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/02-sacred-vessels/pc-obj-flagon.toml"
+sha256 = "114778479533868c92877e41dfa40ca7bcc5a6322dc3494c84c8d0611d473308"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/02-sacred-vessels/pc-obj-paten.toml"
+sha256 = "9b81d7c813c8afccb4404b224be938da74d91467396509b98fa891b4b463a3f4"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/02-sacred-vessels/pc-obj-pyx.toml"
+sha256 = "6a37f9c0e8bae2f020b5c3f23c75e006e0414da91f3556190e18ff57853ea9da"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/03-linens/pc-obj-altar-cloth.toml"
+sha256 = "edf68436bdbee39e631a79b6f51db3e715f8b20ca97e72b10054f1958978e52c"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/03-linens/pc-obj-corporal.toml"
+sha256 = "b2ea2b9c53e0af83e205285a60530d738092327090bf33561d94dfdf6487228b"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/03-linens/pc-obj-lavabo-towel.toml"
+sha256 = "3df0149b48826d07e8e84116a0d461917dfeb1b1f723ba438250932c7474a9d6"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/03-linens/pc-obj-pall.toml"
+sha256 = "fb275b6e52458c4b669d53476f257f85e5f73ee1dddcb25c8212a852b4311e66"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/03-linens/pc-obj-purificator.toml"
+sha256 = "a1fa9af35c3f693bc961f070269ab6512d3dbeb3666b07d444b52cd084111be7"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/04-liturgical-books/pc-obj-book-of-the-chair.toml"
+sha256 = "3d40491548fc69a2d4db5fca60dc5f57bcb2da95441226a3597a2a71a1b703a9"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/04-liturgical-books/pc-obj-book-of-the-gospels.toml"
+sha256 = "0aac34957db03bb055df40e7b84dc13c9a7ca7f872df1cf969af45c5e7d339eb"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/04-liturgical-books/pc-obj-lectionary.toml"
+sha256 = "6a6854933d89507a14178f647566166acfa9cfc2dada73cbeb5e1b0c27c7fd71"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/04-liturgical-books/pc-obj-missal-stand.toml"
+sha256 = "08bed57c892e46a2cfdc51aed3ceb38aa054c8e9f469c65caaf516ce82b18693"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/04-liturgical-books/pc-obj-roman-missal.toml"
+sha256 = "b8db0614b4e279b809834ca6cec08f2a17c485aaca3a5e20c3438f6aa4cea993"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/05-service-and-incense/pc-obj-altar-candles.toml"
+sha256 = "08cdfe8cc468f5141f3d05efa837d503f4df12a94412c317f6fcabeec9fb5f81"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/05-service-and-incense/pc-obj-aspergillum-aspersorium.toml"
+sha256 = "e00900974f72568d8b436008116bf7a86fb296679395fb1d450333c56b0653cc"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/05-service-and-incense/pc-obj-incense-boat.toml"
+sha256 = "7f622f6914449d8db4ead6a1ec4b5353fddccfdfefde7348dfd95164a6ecd1c0"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/05-service-and-incense/pc-obj-processional-cross.toml"
+sha256 = "f08059b5ef10a6c04611858b86797c04804e3a097205aa2252144f1b7806a374"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/05-service-and-incense/pc-obj-sanctuary-bells.toml"
+sha256 = "acd0aae36d0cecbded408fffa7166d5687b3f56a640cbf006a3e1d38de7f633a"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/05-service-and-incense/pc-obj-thurible.toml"
+sha256 = "4ebc47b0996af41a2fdef4dd99ac5552a74197726f3da2c3a37e43b954024eee"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/06-vesture-and-ministry/pc-obj-alb.toml"
+sha256 = "852295837a13f7257a2f849ea0aba93c75cfc226ff9fb022ba3cf89a326ed188"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/06-vesture-and-ministry/pc-obj-amice.toml"
+sha256 = "b529c939734ed9d27cbb6dfe2ed2b441ed4d075f147a521f3dfb55d8f91f6104"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/06-vesture-and-ministry/pc-obj-cassock-surplice.toml"
+sha256 = "9b987cfa848a4689563018ceb05858dac93a80bc806db12ce51be8f38c6414af"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/06-vesture-and-ministry/pc-obj-chasuble.toml"
+sha256 = "d117063cd629ff1a9360c3dd81f17fd48a35484449de442199bc6ab00bd5c319"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/06-vesture-and-ministry/pc-obj-cincture.toml"
+sha256 = "0534b054af8f47d05c4b8fcdda968678e55b0862450ff426ca11a73a10a5c373"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/06-vesture-and-ministry/pc-obj-cope.toml"
+sha256 = "c62a7e538218b620c5cbe81b60f95cf6b74d4cdc7f12c369a5566cf74c6ec224"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/06-vesture-and-ministry/pc-obj-dalmatic.toml"
+sha256 = "5297e94c8394af7a05aaa6fb4e568db6e648e3fc72a4c3897379cce903a7587c"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/06-vesture-and-ministry/pc-obj-humeral-veil.toml"
+sha256 = "5e7305be5837d2724e152a94ca354ae956097dab80dcba377f61b17a17ba7879"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/06-vesture-and-ministry/pc-obj-stole.toml"
+sha256 = "68da061681d0f59777bf440cd6d7962f6d446456e3139edd58e9208c43bed6aa"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/07-sacramental-adjacent/pc-obj-holy-oils-stocks.toml"
+sha256 = "ce2637945e570848fa1a8e56f1d53bc996d74afe97c8670ed07e0f85b7bdff10"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/08-superseded-postconciliar/pc-obj-hist-1970-sanctuary-clarifications.toml"
+sha256 = "7e4d06ab95c883137439273380f50bf1f937ffd3d3f4a8e7df21e4b93a95f94d"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/08-superseded-postconciliar/pc-obj-hist-fragile-vessels-pouring.toml"
+sha256 = "65058925b433fcb5174737325e395e0a4eaad6a5cbeb981e3fdaf92bf25df434"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/objects/08-superseded-postconciliar/pc-obj-hist-subdeacon-tunicle-maniple.toml"
+sha256 = "91acc203e0e8954209aae9fba92210c4330e9e07b1d37616d2c96707c6e472e2"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/schema/inventory-schema.toml"
+sha256 = "360b49aacfc915f2001b36b9f9fc4338e30c7453b8e64610db8b75a4421c0a7d"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/shared/schema/plates-and-editions.toml"
+sha256 = "fff9b0086295464b12cc61f3d92393a7c63e2ad5d920442611351ce25ba734a8"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.roman-sanctuary-dictionary"]
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/generated/scriptural-date-location-page.tex"

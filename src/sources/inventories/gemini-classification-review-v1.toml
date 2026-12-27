@@ -1,8 +1,8 @@
 classification_schema = 1
 record_type = "publication-source-classification-review"
-audited_on = "2026-12-26"
-publication_snapshot = "sha256:c0a50fbb2b84ab31622bc3ab69c046e7b0e9e6bf4fe06505665d2be0deb1f250"
-classification_snapshot = "sha256:7faad24f14cd7ccef77c924aed060bc60200795a6a6bcf236d2cc3fd290f606c"
+audited_on = "2026-12-27"
+publication_snapshot = "sha256:3dd48ccdb6fd6eb63e82e914b4b9cff85887e4ffdc70aba25ff72e34e10b3772"
+classification_snapshot = "sha256:3d46046c54ac533113493aa2bf95086044f52fbfc0db67b7f62480f9eafa881c"
 
 [[classifications]]
 document = "articles/canon-law/natural-positive-divine-human-law"
@@ -45,8 +45,16 @@ document = "articles/es-us/faith/ontological-vertigo"
 source_categories = ["classical", "historical-primary", "magisterial", "patristic", "scholastic", "scripture"]
 
 [[classifications]]
+document = "articles/es-us/faith/reading-metaphysics"
+source_categories = ["classical", "patristic", "scholastic"]
+
+[[classifications]]
 document = "articles/es-us/faith/that-great-and-terrible-commerce"
 source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture"]
+
+[[classifications]]
+document = "articles/es-us/faith/the-catholic-canon-of-scripture"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
 
 [[classifications]]
 document = "articles/es-us/faith/the-due-return"
@@ -131,6 +139,14 @@ source_categories = ["historical-primary", "liturgical", "magisterial", "patrist
 [[classifications]]
 document = "articles/scripture/the-linen-cloths-at-the-empty-tomb"
 source_categories = ["classical", "historical-primary", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
+document = "biographies/es-us/saint-ambrose-of-milan"
+source_categories = ["historical-primary", "liturgical", "patristic"]
+
+[[classifications]]
+document = "biographies/es-us/saint-gregory-the-great"
+source_categories = ["historical-primary", "liturgical", "patristic", "secondary"]
 
 [[classifications]]
 document = "biographies/es-us/saint-john-chrysostom"
@@ -426,6 +442,46 @@ source_categories = ["institutional-current", "liturgical", "magisterial", "scho
 
 [[classifications]]
 document = "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/sacristan"
+source_categories = ["canon-law", "institutional-current", "liturgical"]
+
+[[classifications]]
+document = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "secondary"]
+
+[[classifications]]
+document = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-flash-cards"
+source_categories = ["historical-primary", "institutional-current", "liturgical", "magisterial", "secondary"]
+
+[[classifications]]
+document = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-trainer-manual"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "secondary"]
+
+[[classifications]]
+document = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass"
+source_categories = ["historical-primary", "institutional-current", "liturgical", "magisterial", "secondary"]
+
+[[classifications]]
+document = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/02-sung-parish-mass-cue-cards"
+source_categories = ["historical-primary", "institutional-current", "liturgical", "magisterial", "secondary"]
+
+[[classifications]]
+document = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/03-solemn-mass-with-deacon"
+source_categories = ["historical-primary", "institutional-current", "liturgical", "magisterial", "secondary"]
+
+[[classifications]]
+document = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/altar-server"
+source_categories = ["canon-law", "institutional-current", "liturgical"]
+
+[[classifications]]
+document = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/comprehensive"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "scholastic", "secondary"]
+
+[[classifications]]
+document = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/general-reader"
+source_categories = ["institutional-current", "liturgical", "magisterial", "scholastic"]
+
+[[classifications]]
+document = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/roman-sanctuary-dictionary/sacristan"
 source_categories = ["canon-law", "institutional-current", "liturgical"]
 
 [[classifications]]

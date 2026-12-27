@@ -16,6 +16,10 @@ PC_BASE = (
     "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english"
     "/reference/altar-server-guides"
 )
+PC_ES_BASE = (
+    "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish"
+    "/reference/altar-server-guides"
+)
 
 GEMINI_LEAVES = {
     f"gemini/{TLM_BASE}/01-low-mass": ("server-low-mass", "server-booklet-v1"),
@@ -53,6 +57,30 @@ GEMINI_LEAVES = {
         "server-postconciliar-cards",
         "server-postconciliar-cue-cards-v1",
     ),
+    f"gemini/{PC_ES_BASE}/01-simple-mass": (
+        "server-postconciliar-simple",
+        "server-postconciliar-booklet-v1",
+    ),
+    f"gemini/{PC_ES_BASE}/01-simple-mass-trainer-manual": (
+        "server-postconciliar-trainer",
+        "server-postconciliar-booklet-v1",
+    ),
+    f"gemini/{PC_ES_BASE}/01-simple-mass-flash-cards": (
+        "server-postconciliar-cards",
+        "server-postconciliar-flash-cards-v1",
+    ),
+    f"gemini/{PC_ES_BASE}/02-sung-parish-mass": (
+        "server-postconciliar-sung",
+        "server-postconciliar-sung-guide-v1",
+    ),
+    f"gemini/{PC_ES_BASE}/02-sung-parish-mass-cue-cards": (
+        "server-postconciliar-cards",
+        "server-postconciliar-cue-cards-v1",
+    ),
+    f"gemini/{PC_ES_BASE}/03-solemn-mass-with-deacon": (
+        "server-postconciliar-sung",
+        "server-postconciliar-sung-guide-v1",
+    ),
 }
 
 
@@ -86,20 +114,22 @@ class GeminiAltarServerGuidesTests(unittest.TestCase):
                 )
 
     def test_postconciliar_tex_contains_zero_prohibited_icel_triggers(self):
-        pc_root = ROOT / "src/gemini" / PC_BASE
-        for tex_path in sorted(pc_root.rglob("*.tex")):
-            lowered = liturgy._text(tex_path).lower()
-            for phrase in liturgy._POSTCONCILIAR_ICEL_TRIGGERS:
-                with self.subTest(file=tex_path.name, phrase=phrase):
-                    self.assertNotIn(phrase, lowered)
+        for root_base in (PC_BASE, PC_ES_BASE):
+            pc_root = ROOT / "src/gemini" / root_base
+            for tex_path in sorted(pc_root.rglob("*.tex")):
+                lowered = liturgy._text(tex_path).lower()
+                for phrase in liturgy._POSTCONCILIAR_ICEL_TRIGGERS:
+                    with self.subTest(file=tex_path.name, phrase=phrase):
+                        self.assertNotIn(phrase, lowered)
 
     def test_card_companions_omit_reader_facing_alpha_status_text(self):
-        for root_base in (TLM_BASE, PC_BASE):
+        for root_base in (TLM_BASE, PC_BASE, PC_ES_BASE):
             owner = ROOT / "src/gemini" / root_base
             for tex_path in sorted(owner.glob("shared/*action-cards.tex")):
                 text = tex_path.read_text(encoding="utf-8")
                 with self.subTest(file=tex_path.name):
                     self.assertNotIn("Alpha", text)
+                    self.assertNotIn("Alfa", text)
 
 
 if __name__ == "__main__":
