@@ -45,6 +45,12 @@ records Durand’s qualification and the two overlapping dates. The shared
 source now gives the exception in both presentations. The eighteen affected
 study and synthesis tables and all 405 verses passed the focused checks.
 
+All twenty Sunday identities passed the production scope check. The
+source library records the two French provincial Ordo witnesses as dated
+comparisons and the twenty-two U.S. reading and selection pages as
+restricted witnesses. The full response sizes and digests were checked
+before recording metadata. The studies retain their own collation duties.
+
 ## Winter handbooks, guide corrections and maintenance
 
 <!-- promised-deliverable: gpt-winter-handbooks-and-maintenance-2026-12-26 -->
