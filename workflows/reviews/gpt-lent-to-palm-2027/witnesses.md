@@ -97,6 +97,26 @@ IV, both dated 1884. The registry identifier uses the first year's date.
   and the [Missal review](us-missal.md) for the three entrance forms
   and the parts of the Passion.
 
+### Looking up a verse in Torres Amat
+
+The [Lent handbook](../../../src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/sections/90-libros.tex)
+identifies the numbers on the printed page and in the transcription.
+For example, the line about the death of the Lord’s faithful in the
+psalm on Lent II is at Sal 115,15 in print and Sal 115,6 in the
+digital verse files. The [Passiontide prayer](../../../src/gpt/liturgy/roman-rite/1962/es-us/seasons/passiontide/sections/92-prayers.tex)
+includes that line in the passage on the cup. Its printed reference is
+Sal 115,12-17, corresponding to 3-8 in the transcription.
+
+| Vol. III, Barcelona, 1884 | AI158 images | Printed verses | Emendatio and Clementine |
+| --- | --- | --- | --- |
+| Sal 42, col. 30 | 30 | 1–5 | 1–5 |
+| Sal 115, cols. 84–85 | 63, 64 | 10–19 | 1–10 |
+| Sal 147, cols. 104–105 | 73, 76 | 12–20 | 1–9 |
+
+The last row records the two ends of the psalm. These image numbers
+follow the scan, including intervening leaves. The handbook bindings
+record the individual files used for comparison.
+
 ## The U.S. initiation ritual
 
 I read the numbered rites in the [preview](https://books.google.com/books?id=bXAlEQAAQBAJ&pg=PR1)

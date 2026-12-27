@@ -172,20 +172,26 @@ class PostconciliarChronologyTests(unittest.TestCase):
         self.assertIn("Ps.71.1", self.dossier().element("responsorial-psalm").loci)
 
     def test_clementine_restart_preserves_printed_verses_and_separate_response(self):
-        for ref, chapter, verses in (("Psalm 116:10,15,16-17,18-19", 115, (1, 6, 7, 8, 9, 10)),
-                                     ("Psalm 147:12-20", 147, range(1, 10))):
-            with self.subTest(ref=ref):
-                citations = [(ref, "hebrew", "appointed")]
+        for system, ref, chapter, verses in (
+            ("hebrew", "Psalm 116:10,15,16-17,18-19", 115, (1, 6, 7, 8, 9, 10)),
+            ("vulgate", "Psalm 115:10,15-19", 115, (1, 6, 7, 8, 9, 10)),
+            ("hebrew", "Psalm 147:12-20", 147, range(1, 10)),
+            ("vulgate", "Psalm 147:12-20", 147, range(1, 10)),
+        ):
+            with self.subTest(ref=ref, system=system):
+                citations = [(ref, system, "appointed")]
                 expected = tuple(f"Ps.{chapter}.{v}" for v in verses)
                 if chapter == 115:
-                    citations.append(("Psalm 116:9", "hebrew", "response"))
+                    response = "Psalm 116:9" if system == "hebrew" else "Psalm 114:9"
+                    citations.append((response, system, "response"))
                     expected += ("Ps.114.9",)
                 self.rows[3] = ("responsorial-psalm", self.local_owner, citations)
                 row = f'ref = "{ref}"'
                 self.write(self.input, self.input_text().replace(row, row + ', division = "clementine-restart"'))
                 found = self.dossier()
                 psalm = found.element("responsorial-psalm")
-                self.assertEqual(psalm.refs[0], ref)
+                self.assertEqual(psalm.refs, tuple(row[0] for row in citations))
+                self.assertEqual(psalm.citations[0].system, system)
                 self.assertEqual(psalm.loci, expected)
                 self.assertIn("Clementine verse numbers", " ".join(found.appointment_notes))
                 projection = chronology.annotations(found, presentation=chronology.ORIENTATION_V4)
@@ -194,9 +200,25 @@ class PostconciliarChronologyTests(unittest.TestCase):
                 self.assertEqual(closed.ref, "Ps 115:10" if chapter == 115 else "Ps 147:12")
                 chronology.psalm_numbering_note(closed)
 
+    def test_vulgate_115_10_needs_explicit_evidence_to_select_the_opening(self):
+        ref = "Psalm 115:10"
+        self.rows[3] = ("responsorial-psalm", self.local_owner, [(ref, "vulgate", "appointed")])
+        self.write(self.input, self.input_text())
+        self.assertEqual(self.dossier().element("responsorial-psalm").loci, ("Ps.115.10",))
+        row = f'ref = "{ref}"'
+        self.write(self.input, self.input_text().replace(row, row + ', division = "clementine-restart"'))
+        self.assertEqual(self.dossier().element("responsorial-psalm").loci, ("Ps.115.1",))
+
     def test_restart_refuses_an_uncollated_address(self):
         for ref, system, kind in (("Psalm 116:9-10", "hebrew", "appointed"),
-                                  ("Psalm 115:10", "vulgate", "appointed"),
+                                  ("Psalm 115:9-10", "vulgate", "appointed"),
+                                  ("Psalm 115:19-20", "vulgate", "appointed"),
+                                  ("Psalm 115", "vulgate", "appointed"),
+                                  ("Psalm 114:9-115:10", "vulgate", "appointed"),
+                                  ("Psalm 147:11", "vulgate", "appointed"),
+                                  ("Psalm 147:21", "vulgate", "appointed"),
+                                  ("Psalm 115:10", "vulgate", "response"),
+                                  ("Isaiah 115:10", "vulgate", "appointed"),
                                   ("Psalm 116:10", "hebrew", "response"),
                                   ("Psalm 147:11", "hebrew", "appointed"),
                                   ("Psalm 115:11", "hebrew", "appointed")):

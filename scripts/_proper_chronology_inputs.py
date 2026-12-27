@@ -192,14 +192,17 @@ def _canonical_locus(system: str, locus: str, key: str, *, restart: bool = False
     if isinstance(converted, _chronology.Unresolved):
         raise ValueError(f"{key}: {converted.status}: {converted.reason}")
     if restart:
-        # The concordance follows Challoner's continuous verse numbers.
+        # The concordance, Challoner and the Barcelona printing of Torres
+        # Amat all retain the continuous verse numbers in these psalms.
         # Only these two collated second halves restart at one in the
         # Clementine witness used for chronology. Never shift the response
         # in the preceding psalm, even at a boundary within one citation.
-        if system != "hebrew" or token != "Ps" or converted.chapter not in (115, 147):
+        if token != "Ps" or converted.chapter not in (115, 147):
             raise ValueError(f"{key}: unsupported psalm division for this citation")
         import _psalms
-        first, _ = _psalms.psalm_extent(converted.chapter, "vulgate")
+        first, last = _psalms.psalm_extent(converted.chapter, "vulgate")
+        if not first <= converted.verse <= last:
+            raise ValueError(f"{key}: unsupported psalm division for this citation")
         converted = converted._replace(verse=converted.verse - first + 1)
     if not 1 <= converted.verse <= _chronology.verse_counts().get((converted.token, converted.chapter), 0):
         raise ValueError(f"{key}: citation outside canonical verse bounds: {converted}")
@@ -318,10 +321,13 @@ def load(document: str, root: Path, provider: str, loci_of) -> Appointments:
             ):
                 raise ValueError(f"{key}: Hebrew psalm queries require closed single-chapter ranges")
             restart = citation.get("division") == "clementine-restart"
-            if restart and (kind != "appointed" or system != "hebrew" or len({
-                span["begin"]["chapter"] for span in passage["ranges"]
-            }) != 1):
-                raise ValueError(f"{key}: unsupported psalm division for this citation")
+            if restart:
+                endpoints = [point for span in passage["ranges"]
+                             for point in (span["begin"], span["end"])]
+                if (kind != "appointed" or passage["book"] != "Psalms"
+                        or len({p.get("chapter") for p in endpoints}) != 1
+                        or any(p.get("verse") is None for p in endpoints)):
+                    raise ValueError(f"{key}: unsupported psalm division for this citation")
             # Expansion can erase an invalid edge of a cross-chapter span:
             # Matthew 20:100-21:2 otherwise becomes only Matthew 21:1-2.
             # Validate the parser's original endpoints before expanding, using

@@ -1810,13 +1810,17 @@ orientation table; existing dossiers retain their original interface.
   numbering. The chronology queries 71:2 once for either or both petitions
   and records that it excluded the inscription. This applies only to
   citations confined to that psalm and including its first verse.
-- For an appointed Hebrew citation wholly within Psalm 116:10–19 or
-  147:12–20, use `division = "clementine-restart"` after checking the
-  two witnesses. Challoner retains these verse numbers in Psalms 115
-  and 147. The tracked Clementine numbers the same lines 1–10 and
-  1–9. The reader keeps the printed appointment. Only the chronology
-  query uses the restarted numbers. Give the response at 116:9 its own
-  citation without this field. The ordinary concordance still applies.
+- For appointed verses with continuous numbering wholly within Hebrew
+  Psalm 116:10–19 (Vulgate 115:10–19) or Psalm 147:12–20 in either
+  system, use `division = "clementine-restart"` after collation. Keep
+  the psalm number and verse numbers of the printed appointment.
+  Challoner and Torres Amat (Barcelona, 1884, vol. III, cols. 84–85,
+  104–105) retain these verse numbers in Psalms 115 and 147. The
+  tracked Clementine and the Emendatio transcription of Torres Amat
+  number the same lines 1–10 and 1–9. Only the chronology query uses
+  the restarted numbers. Give the response at Hebrew 116:9 or Vulgate
+  114:9 its own citation without this field. The ordinary concordance
+  still applies.
   Where a refrain crosses the division or needs a separate address,
   distinguishing it as an element in the instance and inputs keeps the
   printed verse and its function visible beside the stanzas.
