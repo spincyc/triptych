@@ -60,3 +60,25 @@ For present law see the 1983 canons linked in References, the American decree un
 The seven printed prayers were compared by exact string after joining the verses and normalizing whitespace with the registered Challoner TSV (578f023d…), at Psalms 50:3–4, 24:5, 26:8, 41:2–3, 85:4–5, 129:1–8, 30:6. The two Palm texts were compared the same way with lines 11 and 13 of the registered Mame 1922 table (87480a9d…), preserving the pointing of the older Latin. These are established historical public-domain witnesses in the United States. No chant notation, liturgical translation, musical setting, protected facsimile or Office text is printed. A source match alone confers no permission. The approved books are consulted by the reader for modern words in church.
 
 Canon 920 sets the universal precept. For an example of its application see the [2026 Lenten regulations for Newark](https://rcan.org/archdiocese-of-newark-lenten-regulations-2026/), February 22 through May 31, and compare the [Archdiocese for the Military Services, *Priest Manual*, §4.3.9.1, p. 17 (PDF p. 23)](https://files.milarch.org/clergy/ams-priest-manual.pdf#page=23). The dated example belongs to Newark. The reader is referred to the directions of the local diocese.
+
+## Collation on 27 December 2026
+
+I checked nos. 744–747 on [PDF p. 401 of the 1981 Ordo lectionum Missae](https://archive.org/download/OLM1981/Ordo%20lectionum%20Missae%20%28editio%20typica%20altera%2C%201981%29.pdf#page=401). Election on the First Sunday allows any of its three sets of readings. The Scrutinies refer to nos. 28, 31 and 34 with their chants. No. 746 alone offers Ex 13:21–22 as an alternative first reading. See also [Evansville, p. 3](https://www.evdio.org/uploads/2/6/3/0/26308718/notes.2025.lent_and_holy_week.pdf#page=3) on the distinction between this choice and the texts printed in the volume. The publisher's sample omits p. 250. No claim is made about the exact layout or wording in the U.S. book.
+
+SHA-256 (OLM) ed4bc14e6c5f885be9cb220f4edbdd23c1db749b53c1489058d6e54cfaf7fd0d.
+
+### The Sunday Mass and the Scrutiny at the same church
+
+I read the directions for the Prefaces on PDF pp. 142, 149 and 157 of
+the Latin *Missale Romanum* of 2002, SHA-256
+`0b458944824d2ee92854b9664f83e553af0342e0b15a9dc14b00e846405523d7`.
+The Gospel of the Samaritan woman, of the man born blind or of Lazarus
+has its own Preface. The priest uses Preface I or II of Lent with the
+other Gospel choices. Compare Ritual Masses I.2 A–C, printed pp. 973–977
+(PDF pp. 594–598). The opening of B is Psalm 24:15–16 in the Missal,
+Psalm 25:15–16 in the U.S. Bible. The Fourth Sunday has Isaiah 66.
+On the Fifth Sunday compare the prayer for membership in Christ
+after Communion with the petition for those awaiting rebirth at
+the close of C. The latter begins on PDF p. 598. The handbook
+describes the prayers in its own words. The revised record has
+38 bindings.

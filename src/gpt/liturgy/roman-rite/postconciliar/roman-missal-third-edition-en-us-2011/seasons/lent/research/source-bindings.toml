@@ -325,3 +325,22 @@ states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:3fa260fed2c5d0cb3e8ca948129765f5877888b2594d07202ecf71b31eb48edd"
 claim_keys = ["penance"]
 context = "Present Latin discipline of penitential days read with the U.S. bishops’ application."
+
+[[bindings]]
+source_id = "passage.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.initiation-rites-744-747"
+verified_on = "2026-12-27"
+loci = ["initiation-rites-744-747"]
+role = "direct-witness"
+states = ["cataloged", "inspected", "verified"]
+source_fingerprint = "sha256:b3a6a599fe0fc3ec10f9cc93c7688e2b73e6ff948009171c184b63a67b7971da"
+claim_keys = ["initiation"]
+context = "Election and the readings for the three Scrutinies, including Ex 13:21–22 at the second."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944"
+loci = ["PDF 142", "PDF 149–150", "PDF 157–158", "PDF 594–598"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1cb25c1744f5977f70958c52c1b0cd3ee4aa100bdf216e36ae0da42b092fbce4"
+claim_keys = ["missal"]
+context = "The Fourth Sunday, the Preface choices and the second and third Scrutinies, checked in the 2002 Latin text."

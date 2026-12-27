@@ -37,3 +37,36 @@ The four calendars, both Missals, Wilson and Augustine scans matched their recor
 * The revised accounts of the readings distinguish what is proclaimed from the wider narratives in Genesis, 1 Peter, Luke and Daniel. The readings at Mass, the Election and Fourth Sunday Collects, the Second Sunday blessing and the end of the daily prayers over the people agree with the sources cited in the first review. The paragraph now describes what the priest asks throughout the blessing. The movement from ashes to the oil of rejoicing now gives the last morning of Lent a connection to the first.
 * I checked the printed calendar pages for the Annunciation in 2024 and 2027 (21 and 23) and the Chair in 2025 (18). The 1888 Augustine references now include the complete passages in 15.7 and 10 (100–102), 33.5 (198–199), 49.24 (277–278) and 84.1–2 (349–351). The quoted sentences by Gibb remain on pp. 101 and 198. The audit and bindings agree.
 * The dated example in `90-edition.tex:73` agrees with [Newark’s 2026 regulations](https://rcan.org/archdiocese-of-newark-lenten-regulations-2026/), February 22 through May 31. The text distinguishes the local dates from [canon 920](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann879-958_en.html). The comparison in the audit is at [Military Services, *Priest Manual*, §4.3.9.1](https://files.milarch.org/clergy/ams-priest-manual.pdf#page=23), printed p. 17.
+
+## Independent review of the Election and the Scrutinies, 27 December 2026
+
+I read the English U.S. Lent changes since `352ee86a4a` with the directions for finding the day, the Sunday entries for weeks I and III–V, the edition notes and the cited evidence. Both new reading options are sound. I recommend clarifying the Fourth Sunday before release. Line numbers refer to the text first reviewed.
+
+### Following the readings
+
+* On February 14, 2027 the calendar leads to Year B, no. 23. At the Election that Sunday I could follow any one of nos. 22–24 in `sections/40-first.tex:11–13,30`. The Collect for the Election concerns both those awaiting baptism and the baptized. The paragraph at line 34 on the ordinary Sunday Mass correctly describes its own Collect and Prayer after Communion. For someone stopping at the first list, a brief pointer to the Election at `sections/05-finding-today.tex:21` would help.
+* For March 7 I could follow no. 32, choose no. 31 with the parish, or follow the Second Scrutiny. Only the last route allows Exodus 13:21–22 in place of 1 Samuel 16. Psalm 23, Ephesians 5 and John 9 remain. The new qualification at `sections/55-fourth.tex:26` preserves the connection with Aaron without assuming everyone heard of David. The weekday set at line 46 remains distinct.
+
+The [1981 Ordo lectionum Missae](https://archive.org/download/OLM1981/Ordo%20lectionum%20Missae%20%28editio%20typica%20altera%2C%201981%29.pdf#page=401), nos. 744–747, refers the three Scrutinies to nos. 28, 31 and 34 with their chants. I checked the page image and the digest recorded in the audit. [OCIA 164](https://owensborodiocese.org/wp-content/uploads/04-SECOND-SCRUTINY.pdf#page=1) directs the celebrant to no. 746. [Evansville, p. 3](https://www.evdio.org/uploads/2/6/3/0/26308718/notes.2025.lent_and_holy_week.pdf#page=3), expressly identifies the first reading as the one Exodus may replace.
+
+### Sunday and Ritual Masses
+
+1. **Clarify the entrance, high confidence.** At `sections/55-fourth.tex:6` the opening makes Isaiah 66 sound common to both Masses. The Sunday antiphon gives Laetare its name. The entrance for the Second Scrutiny turns to the Lord for rescue in Psalm 25:15–16, numbered 24 in the Missal. Identify both. Compare the [ICEL Antiphonary, p. 27](https://www.liturgyoffice.org.uk/Missal/Music/Antiphonary.pdf#page=35) and [p. 178](https://www.liturgyoffice.org.uk/Missal/Music/Antiphonary.pdf#page=186). Line 8 already distinguishes the Collects.
+2. **Complete the Preface directions, high confidence.** At `sections/55-fourth.tex:28` the Preface of the Man Born Blind goes with John 9 whether or not a scrutiny takes place. With John 3 or Luke 15 the Missal specifies Preface I or II of Lent. Add that direction as on Sundays III and V. See the [Latin Missal, Fourth Sunday](https://media.musicasacra.com/books/latin_missal2002.pdf#page=149), the rubric before the Preface, and Ritual Masses I.2.B.
+3. **Two smaller ambiguities.** At `sections/50-third.tex:19` point from the general rule to the single exception at `sections/55-fourth.tex:16`. At `sections/60-fifth.tex:24` a Mass with the Third Scrutiny can itself be a Sunday Mass. Specify that the petition to be counted among Christ’s members is the Prayer after Communion without the scrutiny. The prayer in I.2.C asks the faithful to intercede for those awaiting baptism. The two Masses share the Communion antiphon with John 11. I found no comparable confusion over the entrances or Collects on III and V, or the Prayer after Communion on III.
+
+### Evidence and limits
+
+The [U.S. volume IV sample](https://b2c-cbp-assets.s3.amazonaws.com/pdfs/9780899420202.pdf#page=3) lists these rites on p. 250 but omits that page. The caution at `research/source-audit.md:66` is justified. Identify the sample there by publisher and volume. The 36 bindings at line 3 describe the earlier review. All 37 current bindings passed scoped validation.
+
+The additions read naturally aloud. The image of walking by night helps explain the sign in Exodus. I found no defensive aside, internal editorial language or new reproduction of protected liturgical wording. I compared the U.S. calendar and the bishops’ Year A and B reading lists for Sundays III–V in 2027, the Latin Missal and the English antiphonary. I did not examine a complete printed U.S. Lectionary or Missal, repeat the whole-volume review, or inspect a rendered edition.
+
+### Recheck of Sundays III–V, 27 December 2026
+
+**Passed.** I reread the revised Sunday entries and their evidence. No material issue remains in these changes.
+
+* `sections/50-third.tex:19` now leads to the exception at `sections/55-fourth.tex:18`. Only at the Second Scrutiny may Exodus 13:21–22 replace the account of David’s anointing. The rest of no. 31 stands. Compare [OCIA 164](https://owensborodiocese.org/wp-content/uploads/04-SECOND-SCRUTINY.pdf#page=1) and [Evansville, p. 3](https://www.evdio.org/uploads/2/6/3/0/26308718/notes.2025.lent_and_holy_week.pdf#page=3).
+* `sections/55-fourth.tex:6–10,30` distinguishes Isaiah 66 from the Second Scrutiny entrance, [Psalm 25:15–16](https://bible.usccb.org/bible/psalms/25), numbered 24 in the Missal. The Gospel determines the Preface on all three Sundays, including when the parish uses Year A without a scrutiny.
+* `sections/60-fifth.tex:24` correctly distinguishes the two Prayers after Communion. At the Third Scrutiny the people pray for those awaiting baptism. Both formularies give John 11:26 at Communion when Lazarus is read.
+
+I checked the 2002 Latin Missal at PDF pp. 142, 149–150, 157–158 and 594–598, the ICEL Antiphonary at printed pp. 27 and 178–179 and the U.S. bishops’ Year A and B lists. The revised audit gives the correct pages and digest. All 38 bindings passed scoped validation. This recheck covers the manuscript and source records only.
