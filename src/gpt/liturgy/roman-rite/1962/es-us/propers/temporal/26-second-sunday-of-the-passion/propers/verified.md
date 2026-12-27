@@ -18,9 +18,9 @@ Saludo, respuesta y *Oremus*. Según la rúbrica 7 se especifican *hos palmarum 
 
 Benedic, quaesumus, Domine, hos palmarum (seu olivarum aut aliarum arborum) ramos: et praesta; ut, quod populus tuus in tui venerationem hodierno die corporaliter agit, hoc spiritualiter summa devotione perficiat, de hoste victoriam reportando et opus misericordiae summopere diligendo. Per Christum Dominum nostrum.
 
-P, p. 134, presenta *hodierna*, palma u olivo y otra conclusión. Para 827 y 838 conservar con la reproducción la advertencia de uso condicionado de las adaptaciones exactas. Texto de control del aviso en inglés.
-
 Qualified United States editorial assessment of this exact adaptation under publication policy section 1 priority 6; moderate confidence. The source record preserves the opposing originality argument. This is not holder permission or an unqualified public-domain claim. Triptych owns only its editorial carrier.
+
+P, p. 134, presenta *hodierna*, palma u olivo y otra conclusión.
 
 ## 828–829 · Primera antífona de la distribución y Sal 23 (24) · 131
 
@@ -80,7 +80,11 @@ El primer dístico es el estribillo. El coro lo entona y canta las cinco estrofa
 
 Omnes collaudant nomen tuum, et dicunt: « Benedictus qui venit in nomine Domini: Hosanna in excelsis ».
 
-Cf. Mt 21, 9. PL 78, 763B, tiene *dicent* en lugar de *dicunt*. Conservar el aviso de 827. En *Lauda, Ierusalem* se omiten los aleluyas inicial y final. M dice *Quod firmavit*, *medulla tritici*, *coram frigore eius aquae rigescunt* y *statuta et praecepta*. Compárese la pregunta del v. 17 en TA. V y TA digital reinician en 1-9. Aquí se da la numeración de TA impresa, coincidente con la hebrea en este tramo.
+Qualified United States editorial assessment of this exact adaptation under publication policy section 1 priority 6; moderate confidence. The source record preserves the opposing originality argument. This is not holder permission or an unqualified public-domain claim. Triptych owns only its editorial carrier.
+
+Cf. Mt 21, 9. PL 78, 763B, tiene *dicent* en lugar de *dicunt*.
+
+En *Lauda, Ierusalem* se omiten los aleluyas inicial y final. M dice *Quod firmavit*, *medulla tritici*, *coram frigore eius aquae rigescunt* y *statuta et praecepta*. Compárese la pregunta del v. 17 en TA. V y TA digital reinician en 1-9. Aquí se da la numeración de TA impresa, coincidente con la hebrea en este tramo.
 
 **TA · Sal 147**  **12** Aleluya. Alaba al Señor, oh Jerusalem; alaba, oh Sion, á tu Dios. **13** Porque él ha asegurado con fuertes barras *ó cerrojos* tus puertas; ha llenado de bendicion á tus hijos, que moran dentro de tí. **14** Ha establecido la paz en tu territorio, y te alimenta de la flor de harina. **15** Él despacha sus órdenes á la tierra; órdenes que se comunican velocísimamente. **16** Él *nos* da la nieve como *copos de* lana: esparce la escarcha como ceniza. **17** Él despide el granizo en menudos pedazos: al rigor de su frio ¿quién resistirá? **18** *Pero luego* despacha sus órdenes, y derrite estas cosas: hace soplar su viento, y fluyen las aguas. **19** Él anuncia su palabra á Jacob, sus preceptos y *ocultos* juicios á Israél. **20** No ha hecho otro tanto con las demás naciones: ni les ha manifestado á ellas sus juicios *ó preceptos*. Aleluya.
 
