@@ -1,0 +1,2306 @@
+# Generated. Do not edit.
+#
+# What the Scripture chronology corpus answers about this proper's appointed
+# loci, written by `tools/tpt proper-chronology record` and held
+# against the corpus by `check-content-preflight`. Every field
+# here is the corpus's, carried so that the guide's prose can be regenerated
+# without re-researching the fact: `guidance/scripture-chronology.md` §14.
+#
+# `formulary` is `appointed` when the calendar appoints this identity a Mass
+# formulary, and `no-calendar-formulary` when it does not — a ritual Mass,
+# appointed by a rite rather than by a day, which the calendar sources here do
+# not encode. In that state the record lists no element, `formulary_reason`
+# says why, and no date may be supplied from anywhere else to fill the gap.
+#
+# `label` is the source's own words and the only value a manually authored
+# guide may display. `date` is the normalized form, for comparison and never
+# for a manual page. The sole permitted display exception is the deterministic
+# `tools/tpt proper-chronology annotations` projection: it may render its
+# concise `display_label` because the same generated contract retains the raw
+# `label` and claim `profile`. No manual consumer may mint or edit one. An
+# element's `claims` are the full audit union of assertions resolved at any of
+# its appointed loci; each claim's nested `reaches` records every locus, corpus
+# scope, and inheritance route by which it was returned. `publication_claims`
+# is the exact across-all-loci intersection that the generated one-cell
+# annotation may display. `status` and `reason` summarize the audit answer;
+# `publication_status` and `publication_reason` describe that safe
+# intersection. An element with no `status` cites no Scripture; one whose
+# publication status is
+# `undated-in-tradition` or `research-pending` has no date to print, and the
+# guide states that absence rather than filling it. `nonuniform` means its loci
+# have chronology but share no one assertion an element-wide Date cell could
+# truthfully print.
+
+
+schema = 2
+record_type = "proper-chronology"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent"
+calendar = "roman-1962"
+mass = "lent-4"
+system = "vulgate"
+profile = "catholic-comprehensive-v1"
+formulary = "appointed"
+formulary_reason = ""
+generated_by = "tools/tpt proper-chronology record"
+
+[[elements]]
+key = "introit"
+name = "Introit"
+refs = ["Isaiah 66:10-11", "Psalm 121:1"]
+loci = ["Is.66.10", "Is.66.11", "Ps.121.1"]
+status = "composition-only"
+reason = ""
+publication_status = "nonuniform"
+publication_reason = "No single chronology assertion applies across every appointed locus (Is.66.10=composition-only, Is.66.11=composition-only, Ps.121.1=composition-only); the element-wide Date cell must not print a locus-specific claim."
+
+[[elements.claims]]
+relation = "composition"
+subject = "critical.psalms.latest-composition-boundary"
+title = "The latest composition boundary shared by the Psalms"
+label = "there is no sure way of dating any Psalm. […] not as late as the Maccabean period (ca. 165)"
+date = "before c. 165 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction", "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"]
+
+[[elements.claims.reaches]]
+locus = "Ps.121.1"
+inherited = true
+scope = "Ps"
+
+[[elements.claims]]
+relation = "composition"
+subject = "critical.third-isaiah-oracles"
+title = "Oracles in Isaiah 56–66"
+label = "postexilic period"
+date = "after the Babylonian exile"
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-09-21.isaiah-introduction"]
+
+[[elements.claims.reaches]]
+locus = "Is.66.10"
+inherited = true
+scope = "Is.56 Is.57 Is.58 Is.59 Is.60 Is.61 Is.62 Is.63 Is.64 Is.65 Is.66"
+
+[[elements.claims.reaches]]
+locus = "Is.66.11"
+inherited = true
+scope = "Is.56 Is.57 Is.58 Is.59 Is.60 Is.61 Is.62 Is.63 Is.64 Is.65 Is.66"
+
+[[elements.claims]]
+relation = "traditional-attribution"
+subject = "israel.prophets.isaias-traditional-era"
+title = "Isaias (ministry in Souvay's traditional account)"
+label = "no prophecies appear to be later than 701 B.C."
+date = "740 B.C.-701 B.C."
+precision = "range"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08179b-d4ee13fd-article-text"]
+
+[[elements.claims.reaches]]
+locus = "Is.66.10"
+inherited = true
+scope = "Is"
+
+[[elements.claims.reaches]]
+locus = "Is.66.11"
+inherited = true
+scope = "Is"
+
+[[elements]]
+key = "collect"
+name = "Collect"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "epistle"
+name = "Epistle"
+refs = ["Galatians 4:22-31"]
+loci = ["Gal.4.22", "Gal.4.23", "Gal.4.24", "Gal.4.25", "Gal.4.26", "Gal.4.27", "Gal.4.28", "Gal.4.29", "Gal.4.30", "Gal.4.31"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "A.D. 49-50"
+date = "49 A.D. to 50 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-6.new-york-1909.newadvent-06336a-508d2398"]
+
+[[elements.claims.reaches]]
+locus = "Gal.4.22"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.23"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.24"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.25"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.26"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.27"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.28"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.29"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.30"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.31"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "about A.D. 53, 54"
+date = "53 A.D. to 54 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-6.new-york-1909.newadvent-06336a-508d2398"]
+
+[[elements.claims.reaches]]
+locus = "Gal.4.22"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.23"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.24"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.25"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.26"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.27"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.28"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.29"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.30"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.31"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "the year of Christ 55"
+date = "55 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-introduction"]
+
+[[elements.claims.reaches]]
+locus = "Gal.4.22"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.23"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.24"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.25"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.26"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.27"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.28"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.29"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.30"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.31"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "(1 and 2 Corinthians; Galatians), 56"
+date = "56 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8"]
+
+[[elements.claims.reaches]]
+locus = "Gal.4.22"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.23"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.24"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.25"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.26"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.27"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.28"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.29"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.30"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.31"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "He writes to the Galatians."
+date = "56 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-chronological-index"]
+
+[[elements.claims.reaches]]
+locus = "Gal.4.22"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.23"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.24"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.25"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.26"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.27"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.28"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.29"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.30"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.31"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "A.D. 57 or 58"
+date = "57 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-6.new-york-1909.newadvent-06336a-508d2398"]
+
+[[elements.claims.reaches]]
+locus = "Gal.4.22"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.23"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.24"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.25"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.26"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.27"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.28"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.29"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.30"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.31"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "A.D. 57 or 58"
+date = "58 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-6.new-york-1909.newadvent-06336a-508d2398"]
+
+[[elements.claims.reaches]]
+locus = "Gal.4.22"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.23"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.24"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.25"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.26"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.27"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.28"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.29"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.30"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.31"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "anno Christi 58"
+date = "58 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo", "passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.epistola-ad-galatas-argumentum"]
+
+[[elements.claims.reaches]]
+locus = "Gal.4.22"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.23"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.24"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.25"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.26"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.27"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.28"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.29"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.30"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.31"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "56"
+date = "about 56 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-catalogue"]
+
+[[elements.claims.reaches]]
+locus = "Gal.4.22"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.23"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.24"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.25"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.26"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.27"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.28"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.29"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.30"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.31"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "about twenty-three years after our Lord’s ascension"
+date = "about twenty-three years after the Ascension"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-introduction"]
+
+[[elements.claims.reaches]]
+locus = "Gal.4.22"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.23"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.24"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.25"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.26"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.27"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.28"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.29"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.30"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.31"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "the council of Jerusalem, four years before"
+date = "four years after the council of Jerusalem"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-introduction"]
+
+[[elements.claims.reaches]]
+locus = "Gal.4.22"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.23"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.24"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.25"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.26"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.27"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.28"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.29"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.30"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.31"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "A.D. 49-50"
+date = "49 A.D. to 50 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-6.new-york-1909.newadvent-06336a-508d2398"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.22"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.23"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.24"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.25"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.26"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.27"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.28"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.29"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.30"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.31"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "about A.D. 53, 54"
+date = "53 A.D. to 54 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-6.new-york-1909.newadvent-06336a-508d2398"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.22"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.23"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.24"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.25"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.26"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.27"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.28"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.29"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.30"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.31"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "the year of Christ 55"
+date = "55 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-introduction"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.22"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.23"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.24"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.25"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.26"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.27"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.28"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.29"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.30"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.31"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "(1 and 2 Corinthians; Galatians), 56"
+date = "56 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.22"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.23"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.24"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.25"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.26"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.27"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.28"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.29"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.30"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.31"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "He writes to the Galatians."
+date = "56 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-chronological-index"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.22"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.23"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.24"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.25"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.26"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.27"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.28"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.29"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.30"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.31"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "A.D. 57 or 58"
+date = "57 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-6.new-york-1909.newadvent-06336a-508d2398"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.22"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.23"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.24"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.25"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.26"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.27"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.28"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.29"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.30"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.31"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "A.D. 57 or 58"
+date = "58 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-6.new-york-1909.newadvent-06336a-508d2398"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.22"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.23"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.24"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.25"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.26"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.27"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.28"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.29"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.30"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.31"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "anno Christi 58"
+date = "58 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo", "passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.epistola-ad-galatas-argumentum"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.22"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.23"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.24"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.25"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.26"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.27"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.28"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.29"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.30"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.31"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "56"
+date = "about 56 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-catalogue"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.22"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.23"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.24"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.25"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.26"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.27"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.28"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.29"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.30"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.31"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "about twenty-three years after our Lord’s ascension"
+date = "about twenty-three years after the Ascension"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-introduction"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.22"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.23"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.24"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.25"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.26"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.27"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.28"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.29"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.30"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.31"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "the council of Jerusalem, four years before"
+date = "four years after the council of Jerusalem"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-introduction"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.22"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.23"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.24"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.25"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.26"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.27"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.28"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.29"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.30"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.31"
+inherited = true
+scope = "Gal"
+
+[[elements]]
+key = "gradual"
+name = "Gradual"
+refs = ["Psalm 121:1, 7"]
+loci = ["Ps.121.1", "Ps.121.7"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "critical.psalms.latest-composition-boundary"
+title = "The latest composition boundary shared by the Psalms"
+label = "there is no sure way of dating any Psalm. […] not as late as the Maccabean period (ca. 165)"
+date = "before c. 165 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction", "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"]
+
+[[elements.claims.reaches]]
+locus = "Ps.121.1"
+inherited = true
+scope = "Ps"
+
+[[elements.claims.reaches]]
+locus = "Ps.121.7"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "critical.psalms.latest-composition-boundary"
+title = "The latest composition boundary shared by the Psalms"
+label = "there is no sure way of dating any Psalm. […] not as late as the Maccabean period (ca. 165)"
+date = "before c. 165 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction", "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.121.1"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.121.7"
+inherited = true
+scope = "Ps"
+
+[[elements]]
+key = "tract"
+name = "Tract"
+refs = ["Psalm 124:1-2"]
+loci = ["Ps.124.1", "Ps.124.2"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "critical.psalms.latest-composition-boundary"
+title = "The latest composition boundary shared by the Psalms"
+label = "there is no sure way of dating any Psalm. […] not as late as the Maccabean period (ca. 165)"
+date = "before c. 165 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction", "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"]
+
+[[elements.claims.reaches]]
+locus = "Ps.124.1"
+inherited = true
+scope = "Ps"
+
+[[elements.claims.reaches]]
+locus = "Ps.124.2"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "critical.psalms.latest-composition-boundary"
+title = "The latest composition boundary shared by the Psalms"
+label = "there is no sure way of dating any Psalm. […] not as late as the Maccabean period (ca. 165)"
+date = "before c. 165 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction", "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.124.1"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.124.2"
+inherited = true
+scope = "Ps"
+
+[[elements]]
+key = "gospel"
+name = "Gospel"
+refs = ["John 6:1-15"]
+loci = ["John.6.1", "John.6.2", "John.6.3", "John.6.4", "John.6.5", "John.6.6", "John.6.7", "John.6.8", "John.6.9", "John.6.10", "John.6.11", "John.6.12", "John.6.13", "John.6.14", "John.6.15"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "from the year 90 to 100 (approximately)"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.claims.reaches]]
+locus = "John.6.1"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.10"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.11"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.12"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.13"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.14"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.15"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.2"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.3"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.4"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.5"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.6"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.7"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.8"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.9"
+inherited = true
+scope = "John"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "96 or one of the succeeding years"
+date = "96 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08438a-7620a92c"]
+
+[[elements.claims.reaches]]
+locus = "John.6.1"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.10"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.11"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.12"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.13"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.14"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.15"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.2"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.3"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.4"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.5"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.6"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.7"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.8"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.9"
+inherited = true
+scope = "John"
+
+[[elements.claims]]
+relation = "final-formation"
+subject = "critical.gospel-of-john.final-editing"
+title = "Final editing of John"
+label = "probably dates from between A.D. 90 and 100"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-16-usccb-web.john-introduction-numbered-613511e2"]
+
+[[elements.claims.reaches]]
+locus = "John.6.1"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.10"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.11"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.12"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.13"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.14"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.15"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.2"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.3"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.4"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.5"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.6"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.7"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.8"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.6.9"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "from the year 90 to 100 (approximately)"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.1"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.10"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.11"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.12"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.13"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.14"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.15"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.2"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.3"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.4"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.5"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.6"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.7"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.8"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.9"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "96 or one of the succeeding years"
+date = "96 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08438a-7620a92c"]
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.1"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.10"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.11"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.12"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.13"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.14"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.15"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.2"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.3"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.4"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.5"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.6"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.7"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.8"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.9"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims]]
+relation = "final-formation"
+subject = "critical.gospel-of-john.final-editing"
+title = "Final editing of John"
+label = "probably dates from between A.D. 90 and 100"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-16-usccb-web.john-introduction-numbered-613511e2"]
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.1"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.10"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.11"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.12"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.13"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.14"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.15"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.2"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.3"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.4"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.5"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.6"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.7"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.8"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.6.9"
+inherited = true
+scope = "John"
+
+[[elements]]
+key = "offertory"
+name = "Offertory"
+refs = ["Psalm 134:3, 6"]
+loci = ["Ps.134.3", "Ps.134.6"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "critical.psalms.latest-composition-boundary"
+title = "The latest composition boundary shared by the Psalms"
+label = "there is no sure way of dating any Psalm. […] not as late as the Maccabean period (ca. 165)"
+date = "before c. 165 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction", "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"]
+
+[[elements.claims.reaches]]
+locus = "Ps.134.3"
+inherited = true
+scope = "Ps"
+
+[[elements.claims.reaches]]
+locus = "Ps.134.6"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "critical.psalms.latest-composition-boundary"
+title = "The latest composition boundary shared by the Psalms"
+label = "there is no sure way of dating any Psalm. […] not as late as the Maccabean period (ca. 165)"
+date = "before c. 165 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction", "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.134.3"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.134.6"
+inherited = true
+scope = "Ps"
+
+[[elements]]
+key = "secret"
+name = "Secret"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "communion"
+name = "Communion"
+refs = ["Psalm 121:3-4"]
+loci = ["Ps.121.3", "Ps.121.4"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "critical.psalms.latest-composition-boundary"
+title = "The latest composition boundary shared by the Psalms"
+label = "there is no sure way of dating any Psalm. […] not as late as the Maccabean period (ca. 165)"
+date = "before c. 165 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction", "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"]
+
+[[elements.claims.reaches]]
+locus = "Ps.121.3"
+inherited = true
+scope = "Ps"
+
+[[elements.claims.reaches]]
+locus = "Ps.121.4"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "critical.psalms.latest-composition-boundary"
+title = "The latest composition boundary shared by the Psalms"
+label = "there is no sure way of dating any Psalm. […] not as late as the Maccabean period (ca. 165)"
+date = "before c. 165 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction", "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.121.3"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.121.4"
+inherited = true
+scope = "Ps"
+
+[[elements]]
+key = "postcommunion"
+name = "Postcommunion"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
