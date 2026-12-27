@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "1a89b7e467e30160"
 workflow = "proper-study"
 workflow_version = 26
-stage = "research-review"
+stage = "synthesis-review"
 iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 2
 observation_count = 0
 
 [[stages]]
@@ -68,3 +68,43 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 0
+disposition = "PASS"
+run_id = "1a89b7e467e30160"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 1
+disposition = "PASS"
+run_id = "1a89b7e467e30160"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[advisories]]
+stage = "study-review"
+id = "STU-001"
+severity = "advisory"
+location = "sections/00-opening.tex:22–25"
+problem = "‘Now Paul asks what our brother has to fear from us’ attributes the study’s question to Paul. The question arises when we hear his prohibition of wronging a brother in 1 Thessalonians 4:6 after praying for our own protection in the Introit."
+required_result = "Keep the question in the reader’s voice and the command in Paul’s. For example, ‘Paul warns us on the authority of the Lord Jesus against wronging a brother. Having prayed for protection ourselves, we can ask what our brother has to fear from us.’"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-002"
+severity = "advisory"
+location = "sections/10-appointed-text.tex:118 and propers/verified.md:138"
+problem = "The Lasance and Walsh Gospel excerpt carries an extra comma after ‘Peter’ in both transcriptions. Page 266 reads ‘Peter and James, and John his brother’. The words and meaning are intact."
+required_result = "Match page 266 in both copies of the English excerpt by removing the comma after ‘Peter’ and keeping the one after ‘James’. Leave the Latin punctuation intact."
