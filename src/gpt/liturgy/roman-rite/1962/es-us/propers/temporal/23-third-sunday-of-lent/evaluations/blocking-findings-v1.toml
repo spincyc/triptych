@@ -50,37 +50,76 @@ run_id = "047d629e28c0351b"
 workflow = "proper-study"
 workflow_version = 26
 stage = "research-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
-standing = 0
+standing = 3
 accepted_count = 0
 advisory_count = 2
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "047d629e28c0351b"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 1
 observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "047d629e28c0351b"
+workflow = "proper-study"
+workflow_version = 26
+standing = 3
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[findings]]
+stage = "study-review"
+id = "STU-001"
+severity = "blocking"
+location = "research/review-dependencies.toml:22, research/scope.md:33–35, research/source-bindings.toml:346–352 y research/source-dispositions.toml:534–545"
+problem = "Al cotejar los 246 archivos de REVIEW_INPUTS de research-review, iteración 1, encontré tres cambios. El SHA-256 de src/sources/commentary/fragment-loci/Ps.yaml pasó de 2e04ad60fd6b… a a7c05a1de9fe… y el registro de las consultas aún corresponde al primero. El cambio b9646e7388 corrige únicamente tres pasajes de Agustín en Coxe, Sal 50, § 17, y 129, §§ 7–8, ajenos a esta Misa. También cambiaron source-bindings.toml y source-dispositions.toml. La ficha 44 y su disposición concuerdan ahora entre sí. Cotejé la sección 31 de J. I. M. (1978), líneas 35–36, con el latín de Tomás, Super Ephesios V, lección 3, § 87818. El estudio sigue el latín al tratar la idolatría y la herencia y respeta la reserva de la versión española. Los tres archivos actuales quedan fuera de la revisión anterior."
+required_result = "Conservar la dependencia completa de Ps.yaml y el uso de la ficha 44 como contexto de comparación, con su exclusión de la Catena. Repetir con el índice vigente las nueve consultas sin límite y la consulta de formulario de roman-1962 lent-3, documentar la versión y el resultado efectivo en scope.md y comprobar las disposiciones afectadas. Someter la investigación con los tres archivos vigentes a una nueva revisión independiente."
+repair_target = "research"
+
+[[findings]]
+stage = "study-review"
+id = "STU-002"
+severity = "blocking"
+location = "sections/20-commentary.tex:35, en relación con sections/30-stronger.tex:39–43 y research/scope.md:52"
+problem = "El comentario del Gradual hace depender el posible discipulado de que Agustín distinga al cabecilla de sus seguidores. En la Exposición del Sal 9, § 4, Agustín ensaya dos sentidos del mismo singular. Prefiere ver en el enemigo al diablo, pero, si se trata del pecador, el retroceso puede ser un bien para ese mismo hombre. Solo después, en el § 5, explica el plural por los impíos y evoca a Pablo en Ga 2, 20. La primera explicación cambia el razonamiento que el estudio sí presenta fielmente más adelante."
+required_result = "Distinguir las dos posibilidades del singular de la explicación del plural al presentar el Gradual y remitir a los §§ 4–5. Puede decirse «San Agustín ve ante todo en ese enemigo al diablo. Si se trata de un pecador, ir detrás de Cristo puede ser para él la dicha de empezar a seguirlo. Al pasar al plural, Agustín piensa en los impíos y en lo que sucede cuando uno de ellos se convierte»."
+repair_target = "study"
+
+[[findings]]
+stage = "study-review"
+id = "STU-003"
+severity = "blocking"
+location = "sections/20-commentary.tex:49, sections/30-stronger.tex:5 y sections/40-keepers.tex:31, 55, 61"
+problem = "Varias frases ponen en boca del comentarista un paso que da el estudio. En Lc 11, 14 es la nota 2 de Torres Amat (AI159, hoja 0088) la que explica el nombre del demonio por el efecto en el poseso. Beda compara la curación con Mt 12, 22 y enumera los tres prodigios (PL 92, 475D–476A). Al identificar al fuerte con el diablo explica su dominio sin resistencia (477C–478A). La invitación a volver a la multitud para oír el fin de esa paz es del estudio. Asimismo, «Agustín encuentra en el Tracto», «En el Gradual, Agustín» y «Agustín se pregunta por qué en la Comunión» sitúan la reflexión de Agustín en los cantos de esta Misa. Sus exposiciones tratan los Sal 122, 9 y 83, respectivamente."
+required_result = "Atribuir la aclaración sobre el mudo a la nota de Torres Amat y distinguir las aplicaciones a la escena y a la Misa de lo que enseñan los Padres en sus comentarios. Por ejemplo, «Torres Amat explica en una nota que el demonio impedía hablar al hombre. Al comparar este pasaje con el de san Mateo, Beda distingue tres prodigios». En la primera interpretación, «San Beda reconoce en el hombre armado al diablo, que dominaba sin encontrar resistencia. Volvamos ahora a la multitud. La voz del hombre libre nos deja oír lo que el diablo ha perdido». En la segunda, indicar qué salmo comenta Agustín en cada caso, como en «En la Comunión cantamos el salmo del gorrión y la tórtola. Al comentar el salmo, Agustín se fija en que solo de la tórtola se mencionan las crías»."
+repair_target = "study"
 
 [[advisories]]
 stage = "research-review"
 id = "RES-BEDA-480C"
 severity = "advisory"
-location = "research/scope.md:64,127 y research/source-dispositions.toml:466"
-problem = "La referencia general a Beda termina en 480D, pero el comentario a Lc 11, 28 termina en 480C, línea 1087 del testimonio latino registrado. La marca 480D aparece en la línea 1088, ya en la explicación del signo de Jonás. Las líneas indicadas y el pasaje elegido para la versión española sí delimitan bien la lectura."
-required_result = "Precisar el intervalo de la unidad como PL 92, 475D–480C en los tres lugares y conservar la referencia a las líneas 1065–1087."
+location = "research/scope.md, líneas 78 y 141, y research/source-dispositions.toml, línea 466"
+problem = "La referencia a la unidad de Beda sobre Lc 11, 14-28 llega hasta 480D. En el testimonio latino, la explicación del v. 28 termina en 480C, línea 1087. La marca 480D aparece en la línea siguiente, al tratar ya del signo de Jonás. Los números de línea, la traducción y la referencia del estudio delimitan bien el pasaje."
+required_result = "Acotar las tres referencias a PL 92, 475D–480C y mantener las líneas 1065–1087 del testimonio latino."
 
 [[advisories]]
-stage = "research-review"
-id = "RES-SCHUSTER-HEADING"
+stage = "study-review"
+id = "STU-004"
 severity = "advisory"
-location = "research/scope.md:41–43"
-problem = "La comparación identifica los elementos del formulario de Schuster y el error en el número del salmo del Gradual. El título de la sección figura en el registro de decisiones, pero falta junto a la comparación en el informe de alcance. La página 95 comienza con el final de la Misa anterior."
-required_result = "Añadir a la referencia de Schuster en el informe de alcance el encabezamiento de la página 95, «The Third Sunday in Lent», con el subtítulo «Station at St Lawrence Without the Walls»."
+location = "sections/20-commentary.tex:27, Ef 5, 6"
+problem = "La interpretación en presente es sólida, pero al lector que compara «descargó» con el latín del Misal le falta una pista. La grafía venit, sin indicación de cantidad vocálica, puede corresponder al presente o al perfecto. El texto griego que comenta el Crisóstomo en la homilía XVIII, primera parte, línea 4051 de la edición consultada, lleva el presente ἔρχεται."
+required_result = "Dar al lector la razón para entender el verbo en presente. Por ejemplo, «En el texto griego que comenta san Juan Crisóstomo, san Pablo habla en presente. Así podemos entender también el latín de la Epístola. La ira de Dios viene sobre los desobedientes»."

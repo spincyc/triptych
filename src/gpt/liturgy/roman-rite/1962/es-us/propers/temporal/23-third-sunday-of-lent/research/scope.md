@@ -30,9 +30,23 @@ Las citas conservan grafía y formas verbales de TA. Los textos modernos de apoy
 
 ## Investigación de la recepción
 
-El 27 de diciembre de 2026 consulté el índice de comentarios sin límite de resultados, en numeración de la Vulgata. En el orden de la Misa, *discover* devolvió 25 obras para cada grupo de Sal 24, 12 para Ef 5, 16 para cada uno de los dos lugares de Sal 9, 17 para Sal 122, 15 para Lc 11, 14 para Sal 18 y 12 para Sal 83. La consulta *formulary* de *roman-1962 lent-3* comparó 40 lugares, sin correspondencia declarada ni estructural. Estas cifras no equivalen a comentarios verificados.
+El 27 de diciembre de 2026 repetí las nueve consultas de `commentary-work-index discover` con `--numbering vulgate --max-results 0`. La suma SHA-256 del índice completo `src/sources/commentary/fragment-loci/Ps.yaml` fue `a7c05a1de9fe04a0ce01a26cef3f6f1f8b254e0282de408900a2605509d9e89f`. Las cifras indican obras localizadas, sin dar por verificados todos los comentarios.
 
-Repetí las nueve consultas sin límite y la del formulario con la versión de `fragment-loci/Ps.yaml` cuya suma SHA-256 es `2e04ad60fd6b1e3e1714e6a284d56486cbe2235af8c0647e55e0a3f63bb13b17`. Las quince adiciones a la versión anterior conciernen a Agustín sobre los Sal 21, 23 y 46 de la Vulgata. Ninguno se canta en esta Misa. Coinciden las obras y los recuentos de las nueve consultas y sigue sin haber coincidencias de formulario. Frente a la búsqueda inicial constan ahora también cuatro pasajes latinos de Belarmino sobre el Sal 122 (123), ya cotejados en la p. 347 y registrados en *source-dispositions.toml*.
+| Pieza | Pasaje consultado | Obras |
+| --- | --- | ---: |
+| Introito, antífona | Sal 24 (25), 15-16 | 25 |
+| Introito, versículo | Sal 24 (25), 1-2 | 25 |
+| Epístola | Ef 5, 1-9 | 12 |
+| Gradual | Sal 9, 20 | 16 |
+| Gradual, versículo | Sal 9, 4 | 16 |
+| Tracto | Sal 122 (123), 1-3 | 17 |
+| Evangelio | Lc 11, 14-28 | 15 |
+| Ofertorio | Sal 18 (19), 9-12 | 14 |
+| Comunión | Sal 83 (84), 4-5 | 12 |
+
+Repetí también la consulta `formulary --calendar roman-1962 --mass lent-3`. De 40 lugares comparados, ninguno correspondía al formulario por indicación expresa ni por la combinación de sus elementos.
+
+Los resultados de ambas búsquedas coinciden byte por byte con los obtenidos con el índice anterior (`2e04ad60fd6b1e3e1714e6a284d56486cbe2235af8c0647e55e0a3f63bb13b17`). Las tres correcciones delimitan pasajes de Agustín en la edición de Coxe sobre Sal 50 (51), § 17, y Sal 129 (130), §§ 7–8. Ninguno de estos salmos se canta en esta Misa. Se mantienen las cuatro referencias a Belarmino sobre Sal 122 (123), cotejadas en la p. 347 y admitidas en *source-dispositions.toml*.
 
 Una segunda búsqueda por los títulos dominicales en latín e inglés en los fondos de Schuster, Tomás, Beda, Ambrosio, Agustín y Belarmino permitió situar la sección en el OCR de Benziger. Verifiqué el domingo entero en las páginas impresas de Londres, sin usar el OCR como autoridad. Para la Secreta y el Prefacio, donde ese comentario deja lagunas, volví al texto de P y M y busqué en las exposiciones de la oblación de Ef 5, 2 y del ayuno en la *Suma*. En los fondos examinados no encontré una exposición patrística segura de las palabras mismas de las tres oraciones ni del Prefacio como partes de esta Misa. Las correspondencias propuestas tienen el alcance indicado abajo. El registro de fuentes no confiere por sí solo admisión a la Catena.
 
@@ -57,7 +71,7 @@ El testimonio patrístico directo es Agustín, *Exposiciones sobre los salmos*, 
 
 ### Las dos lecturas
 
-En Tomás, *Super Ephesios* V, lecciones 1–4, §§ 87816–87819, se siguió el razonamiento latino desde el perdón de 4, 32 hasta los frutos de la luz. Su lectura de la idolatría y la única herencia se contrastó con la sección 31 de la traducción directa del latín de J. I. M., Editorial Tradición, México, abril de 1978. Se reserva el castellano de esa edición. El original atribuye a la vida de Cristo la oblación y a su muerte la condición de víctima. El parentesco con el lenguaje sacrificial de 611 es una comparación del estudio.
+En Tomás, *Super Ephesios* V, lecciones 1–4, §§ 87816–87819, se siguió el razonamiento latino desde el perdón de 4, 32 hasta los frutos de la luz. Para Ef 5, 5 cotejé la lección 3, § 87818, con la traducción directa del latín de J. I. M., Editorial Tradición, México, abril de 1978. La página de Biblia Clerus titulada «Aquino: Efesios 31» comienza en el n.º 31. El pasaje cotejado figura en el n.º 33, lección 3, líneas 35–36 de la extracción. Ambos testimonios distinguen el culto intencional a la criatura de la idolatría en que incurre el avaro por su amor desordenado y explican que por Cristo recibimos una sola herencia, Dios mismo. El estudio sigue el latín. La versión española sirve solo para el cotejo (ficha 44) y queda excluida de la Catena por falta de permiso para redistribuirla. El original atribuye a la vida de Cristo la oblación y a su muerte la condición de víctima. El parentesco con el lenguaje sacrificial de 611 es una comparación del estudio.
 
 De san Juan Crisóstomo se leyó íntegra la homilía XVIII sobre Ef 5, 5-14 en el texto griego de University of the Aegean, Department of Cultural Technology and Communication © 2006, líneas 4048–4272. Uso con reconocimiento de fuente. En α explica la gracia de la luz, el engaño y la corrección. Su lema en 5, 9 da fruto del Espíritu y antepone justicia a bondad. Mantener en M *fructus lucis* y el orden de la lectura latina. En β–γ discute con un cristiano imaginario que alega su participación en los misterios, y en δ insiste en dar a los pobres en vida y corregir por amistad. La homilía rebasa 5, 9. La muestra de Ciudad Nueva, traducción de Marcelo Merino Rodríguez, BPa 120, 2021, solo permite situar XVII y XVIII en las pp. 295 y 306. El OCR alternativo de PG 62 presenta errores manifiestos. No se apoya la exégesis en él ni se retiene la XVII por esa vía.
 
@@ -130,7 +144,7 @@ Se consultaron el 27 de diciembre de 2026. El registro de fuentes identifica la 
 | [complete-normalized-3f0e1c66](<https://sophiascriptura.com/fathers/chrysostom-hom-ephesios/read/>) | Homilías XVII–XVIII, líneas 42–47 | licensed | 2026-12-09 | 884570 | `3f0e1c665fb1c9aa9668d38b0be49c399fc1c13f046ab4f3296f19dfd1cc383e` |
 | [cep-html-9dad10c5](<https://www.corpusthomisticum.org/cep.html>) | Cap. 5, lect. 1–4, §§ 87816–87819 | unresolved | 2026-09-05 | 351481 | `9dad10c5c2dde8cf5f74fbc4b8ecb62bb4808d6e98dd6510759ac7f6ef932e6e` |
 | [opening-a083b703](<https://www.clerus.org/bibliaclerusonline/es/job.htm>) | Portada y datos de edición | restricted | 2026-12-27 | 42672 | `a083b70320d7df6485c1997e104d6163626260fb8535aca31064819924a5c184` |
-| [section-31-561c58ac](<https://www.clerus.org/bibliaclerusonline/es/joi.htm>) | Sección 31, cap. V, pasaje sobre 5, 5 | restricted | 2026-12-27 | 38735 | `561c58ac5bb80fa5a025589637b6e461212d9740c1ab2aa3d12531bbe607d4c4` |
+| [section-31-561c58ac](<https://www.clerus.org/bibliaclerusonline/es/joi.htm>) | Página que comienza en el n.º 31, n.º 33, cap. V, lección 3, sobre Ef 5, 5 | restricted | 2026-12-27 | 38735 | `561c58ac5bb80fa5a025589637b6e461212d9740c1ab2aa3d12531bbe607d4c4` |
 | `sth3146-text-bcabbb79` | II-II, q. 147, a. 1, sed contra, cuerpo y ad 1–2 | public-domain | 2026-12-03 | 199353 | `bcabbb79f5caf4a01a4a847169f54bb6e8dfb9c94e6bdc8a265f817da8356a5a` |
 | [isidore-machine-text-4f45cab9](<https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/11a.%20Liturgy/The%20Sacramentary-%20Bl.%20Ildefonso%20Schuster/d-v.2-%20The%20Sacramentary-%20Schuster_OCR.pdf>) | II, líneas 6876–7004 | public-domain | 2026-11-09 | 1102241 | `4f45cab9874d3a356dc367ecf6473ce0f263b9fc952fb9af8744937dde1443b9` |
 | [ia-volume-2-pdf-c17c9a9e](<https://archive.org/download/LiberSacramentorum/The%20Sacramentary%20%28Liber%20Sacramentorum%29%3A%20Historical%20%26%20Liturgical%20Notes%20on%20the%20Roman%20Missal%20%28vol.%202%29.pdf>) | II, pp. 95–98, PDF 111–114 | public-domain | 2026-12-21 | 154315512 | `c17c9a9eae1d4bba922622a7f52302632d12bbc87c3226b39d361f8562a5b66c` |
