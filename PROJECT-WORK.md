@@ -98,6 +98,21 @@ for the Psalm numbering and for the readings from John and Romans.
 The 1962 English Lent II research passed independent review on its
 second examination. The other Sunday records remain in progress.
 
+Both Missals and both languages now have dated context records for all
+five Sundays. The English research for both Lent II studies passed its
+second review. Independent review of the 1962 English study accepted
+both interpretations and left two advisories on the opening and the
+punctuation of an excerpt. The 1962 Spanish and U.S. Spanish Lent II
+source registrations passed, as did the whole-library recheck after
+concurrent edits to the two Spanish sets of bindings.
+
+A Lent IV commentary search showed that a file containing several
+passages returned only the first discovery. The corrected command
+returned the same lists for John 3:14–21, John 9:1–41 and Psalm 22:1–6
+as the individual queries. The seven focused tests passed. All three
+indexed versions of Bede on Mark 15 now resume with the chief priests
+and scribes at verse 31.
+
 ## Winter handbooks, guide corrections and maintenance
 
 <!-- promised-deliverable: gpt-winter-handbooks-and-maintenance-2026-12-26 -->
